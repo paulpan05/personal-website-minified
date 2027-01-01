@@ -1,0 +1,748 @@
+{
+ "id": "E11",
+ "slug": "igneous-rocks-textures-classification",
+ "title": "Igneous rocks: textures, classification, emplacement",
+ "half": "earth",
+ "sectionId": "earth-b",
+ "sectionTitle": "B. Minerals, rocks, petrology",
+ "prereqs": [
+  "E09"
+ ],
+ "accelerated": false,
+ "hours": 3,
+ "question": "How do texture and mineralogy classify igneous rocks and reveal where and how magma solidified?",
+ "summary": "Cooling rate writes texture, composition writes mineralogy, and together they name igneous rocks and reconstruct emplacement. Intrusive bodies, lava flows, and pyroclastic deposits each leave diagnostic geometry and grain patterns.",
+ "entry": {
+  "invitation": "An igneous rock is frozen magma, and its grain size is a thermometer for how fast it froze.",
+  "whyItMatters": "Texture plus composition is a complete field language: coarse granite cooled slowly underground, glassy obsidian quenched at the surface, and porphyritic andesite records two-stage cooling. Naming the rock reconstructs its history.",
+  "shortAnswer": "Igneous rocks solidify from magma or lava, and classification uses texture and composition together. Slow cooling underground lets crystals grow large, producing coarse phaneritic textures in plutonic rocks such as granite and gabbro; rapid surface cooling yields fine aphanitic basalt or glassy obsidian; two-stage cooling produces porphyritic texture with large phenocrysts in fine groundmass. Composition runs from felsic, silica-rich and pale, through intermediate to mafic and ultramafic, dark and iron-magnesium-rich, tracked by quartz and feldspar versus olivine and pyroxene proportions and by silica weight percent. Granite pairs with rhyolite, diorite with andesite, and gabbro with basalt as intrusive and volcanic equivalents of similar magma. Emplacement geometry adds history: batholiths and stocks are large plutons, dikes cut across layering, sills intrude parallel to it, laccoliths dome overlying strata, and volcanic necks, flows, domes, and pyroclastic deposits (fragmental volcanic material) record eruption styles. Vesicles from exsolved gas, flow banding, columnar joints from contraction, and chilled margins against host rock each diagnose conditions. Correct naming therefore states mineral proportions, grain size, and structures, not colour alone, and predicts density, strength, and weathering behaviour.",
+  "canSay": [
+   "Texture records cooling rate: coarse slow, fine fast, glassy quenched.",
+   "Composition runs felsic to ultramafic by silica and mineral proportions.",
+   "Intrusive and volcanic pairs share magma composition, differ in texture.",
+   "Geometry — dike, sill, batholith, flow — records emplacement history."
+  ],
+  "shouldNotClaim": [
+   "Do not name igneous rocks by colour alone without texture and minerals.",
+   "Do not call every coarse rock granite; gabbro and diorite are also coarse.",
+   "Do not treat glass as crystalline rock or obsidian as a mineral."
+  ],
+  "whereThisLands": "Texture times composition names the rock and reconstructs where magma froze."
+ },
+ "claims": [
+  {
+   "id": "C01",
+   "claim": "Slow subsurface cooling produces coarse phaneritic textures."
+  },
+  {
+   "id": "C02",
+   "claim": "Rapid surface cooling produces fine aphanitic or glassy textures."
+  },
+  {
+   "id": "C03",
+   "claim": "Porphyritic texture records two-stage cooling histories."
+  },
+  {
+   "id": "C04",
+   "claim": "Composition ranges felsic to ultramafic with decreasing silica content."
+  },
+  {
+   "id": "C05",
+   "claim": "Granite-rhyolite, diorite-andesite, gabbro-basalt are intrusive-volcanic pairs."
+  },
+  {
+   "id": "C06",
+   "claim": "Dikes cut across layering; sills intrude parallel to layering."
+  },
+  {
+   "id": "C07",
+   "claim": "Batholiths are large composite plutonic bodies."
+  },
+  {
+   "id": "C08",
+   "claim": "Vesicles record gas exsolution during eruption and cooling."
+  },
+  {
+   "id": "C09",
+   "claim": "Columnar joints form by contraction during cooling of flows and sills."
+  },
+  {
+   "id": "C10",
+   "claim": "Chilled margins and baked contacts mark intrusion boundaries."
+  },
+  {
+   "id": "C11",
+   "claim": "Modal mineral proportions, not colour alone, classify coarse igneous rocks."
+  }
+ ],
+ "sections": [
+  {
+   "id": "mechanism",
+   "title": "Cooling rate, nucleation, and texture",
+   "bullets": [
+    {
+     "text": "Crystal size balances nucleation against growth. Deep underground, magma cools slowly, few nuclei form, and each grows for millennia into millimetre-to-centimetre crystals visible unaided, a phaneritic texture. At the surface, lava loses heat in days to years, nuclei abound, and crystals stay microscopic, an aphanitic texture requiring magnification to resolve.",
+     "claimIds": [
+      "C01",
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "chapters on igneous rocks and textures"
+      }
+     ]
+    },
+    {
+     "text": "Extreme quenching, as when lava meets water or erupts explosively, freezes melt to volcanic glass such as obsidian or pumice froth before crystals nucleate. Glass is metastable and devitrifies over geologic time, which is why ancient obsidian flows are rare and glassy textures imply geologically young or well-preserved eruptions.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "chapters on igneous rocks and textures"
+      }
+     ]
+    },
+    {
+     "text": "Porphyritic texture, large phenocrysts suspended in fine groundmass, records magma that crystallized slowly at depth, then erupted or intruded shallowly where remaining melt froze quickly. Phenocryst mineralogy samples the deep stage, groundmass the shallow stage, and zoning within phenocrysts tracks changing melt composition during ascent and storage.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "chapters on igneous rocks and textures"
+      }
+     ]
+    },
+    {
+     "text": "Other textures diagnose process: vesicular basalt and scoria trap gas bubbles, pumice is frothy felsic glass light enough to float initially, pegmatite crystals reach metres in volatile-rich residual melts, and cumulate textures record crystals settling or floating in magma chambers, concentrating olivine or feldspar into layered intrusions.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "chapters on igneous rocks and textures"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "Composition and classification",
+   "bullets": [
+    {
+     "text": "Modal classification counts mineral volume percentages: quartz, alkali feldspar, and plagioclase proportions name felsic plutonic rocks on the QAPF diagram, while olivine, pyroxene, and plagioclase name mafic ones. Colour index, the percentage of dark minerals, correlates with composition but misleads where alteration or glass dominates, so modes arbitrate.",
+     "claimIds": [
+      "C11",
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "chapters on igneous classification and plutons"
+      }
+     ]
+    },
+    {
+     "text": "Silica content organizes chemistry: felsic rocks exceed about sixty-five weight percent silica, intermediate rocks span fifty-two to sixty-five, mafic rocks forty-five to fifty-two, and ultramafic rocks below forty-five. Silica governs melt viscosity and mineralogy together, linking classification to eruption behaviour examined in later units.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "chapters on igneous classification and plutons"
+      }
+     ]
+    },
+    {
+     "text": "Intrusive-volcanic pairs share composition across texture: granite with rhyolite, granodiorite with dacite, diorite with andesite, gabbro with basalt, peridotite with komatiite in ancient terranes. A porphyritic andesite and a diorite may sample one magmatic system at different levels, which field relations and geochemistry test.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "chapters on igneous classification and plutons"
+      }
+     ]
+    },
+    {
+     "text": "Geochemical classification supplements modes where rocks are glassy or fine: total alkali versus silica diagrams name volcanic rocks from whole-rock analysis. Alteration mobilizes alkalis, so immobile-element ratios check names in ancient terranes. Classification is thus a hypothesis about magma composition, revisable as analyses improve.",
+     "claimIds": [
+      "C11",
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "chapters on igneous classification and plutons"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quantitative",
+   "title": "Emplacement geometry and cooling scales",
+   "bullets": [
+    {
+     "text": "Intrusive geometry records magma pathways: dikes, tabular bodies cutting across layering, feed eruptions and record extension direction; sills spread parallel to bedding, sometimes inflating into laccoliths that dome strata; stocks and batholiths, the latter exceeding one hundred square kilometres exposed, are composite plutons assembled from many magma pulses over millions of years.",
+     "claimIds": [
+      "C06",
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "chapters on intrusive bodies and volcanic rocks"
+      }
+     ]
+    },
+    {
+     "text": "Cooling time scales with thickness squared. A one-metre dike solidifies in days to weeks, a hundred-metre sill in centuries, and a ten-kilometre pluton in millions of years, explaining grain-size gradients from chilled margins to coarse interiors. Thermal models using diffusivity near 10⁻⁶ square metres per second predict these scales quantitatively.",
+     "claimIds": [
+      "C01",
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "chapters on intrusive bodies and volcanic rocks"
+      }
+     ]
+    },
+    {
+     "text": "Columnar joints polygonally fracture cooling lava flows and shallow intrusions as contraction stresses organize into hexagonal columns perpendicular to cooling surfaces, spectacularly at the Giant's Causeway and Devils Tower. Column diameter correlates with cooling rate, narrower where cooling was faster, giving a field-measurable thermal indicator.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "chapters on intrusive bodies and volcanic rocks"
+      }
+     ]
+    },
+    {
+     "text": "Contacts order events and conditions: chilled fine margins against baked, recrystallized host rock prove intrusion into cooler solid rock, xenoliths sample wall rock and deeper levels, and contact aureoles of metamorphosed host map the thermal footprint. Flow tops, by contrast, oxidize, vesiculate, and weather before burial by the next flow.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "chapters on intrusive bodies and volcanic rocks"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "limits",
+   "title": "Classification pitfalls",
+   "bullets": [
+    {
+     "text": "Colour alone misnames rocks: dark glassy obsidian is felsic rhyolite composition, pale anorthosite is feldspar cumulate, and altered basalt reddens with oxidation. Texture, mineral identification, and where needed chemistry must override colour impressions, especially for volcanic rocks whose groundmass hides mineralogy from the naked eye.",
+     "claimIds": [
+      "C11",
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "chapters on igneous rocks and field identification"
+      }
+     ]
+    },
+    {
+     "text": "Pyroclastic rocks blur igneous-sedimentary boundaries: welded tuff and ignimbrite deposit from hot ash flows and compact like lava, while reworked volcanic sediment classifies with sedimentary rocks. Grain shapes, welding, and shard textures distinguish primary pyroclastic deposits, with consequences for eruption reconstruction and hazard assessment.",
+     "claimIds": [],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "chapters on igneous rocks and field identification"
+      }
+     ]
+    },
+    {
+     "text": "Plutons assemble incrementally rather than as single magma chambers of batholith size; geochronology shows pulses spanning millions of years, and internal contacts, dikes, and compositional zoning record the assembly. Treating a batholith as one cooling body misestimates thermal history and magma volumes.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "chapters on igneous rocks and field identification"
+      }
+     ]
+    },
+    {
+     "text": "Textbooks agree on texture-composition classification and emplacement terminology. Debates concern magma chamber dynamics, assembly rates, and classification boundaries in continuous compositional series, where names discretize nature. Reporting modes, textures, and analyses alongside names keeps interpretations testable as schemes evolve over time.",
+     "claimIds": [
+      "C11"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "chapters on igneous rocks and field identification"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "diagrams": [
+  {
+   "id": "d1",
+   "title": "Classification by texture and composition",
+   "kind": "plot",
+   "spec": "Grid x silica wt percent 40-75 felsic to ultramafic reversed, y grain size mm log scale; fields granite/rhyolite, diorite/andesite, gabbro/basalt, peridotite; annotate phaneritic above 1 mm, aphanitic below, glass at quench edge.",
+   "alt": "Texture and composition jointly name igneous rocks."
+  },
+  {
+   "id": "d2",
+   "title": "Intrusive geometry cross-section",
+   "kind": "cross-section",
+   "spec": "Section 10 km wide, 4 km deep: batholith, stock, dike cutting strata, sill parallel to bedding, laccolith doming strata, volcanic neck and flow above; chilled margins and baked aureole shaded; scale bar and no vertical exaggeration.",
+   "alt": "Geometry records magma pathways and emplacement level."
+  }
+ ],
+ "code": null,
+ "practice": {
+  "title": "Name the rocks",
+  "prompt": "Specimen A: coarse crystals of quartz, pink feldspar, and biotite, grains 5 mm. Specimen B: black, fine-grained, olivine and pyroxene phenocrysts, vesicles. Specimen C: large plagioclase phenocrysts in fine grey groundmass. Name each, give intrusive or volcanic, and justify.",
+  "checker": {
+   "type": "rubric"
+  },
+  "rubric": [
+   "Names A granite, plutonic, from coarse felsic mineralogy.",
+   "Names B basalt, volcanic, from mafic phenocrysts, fine grain, vesicles.",
+   "Names C porphyritic andesite, two-stage cooling.",
+   "Uses texture plus mineralogy, not colour alone."
+  ],
+  "solution": "A is granite: phaneritic texture and quartz-feldspar-biotite mineralogy, slow subsurface cooling. B is basalt: aphanitic mafic lava with olivine-pyroxene phenocrysts and vesicles. C is porphyritic andesite: phenocrysts grew at depth, groundmass froze rapidly after eruption."
+ },
+ "cards": [
+  {
+   "id": "k1",
+   "front": "Phaneritic texture implies what cooling?",
+   "back": "Slow subsurface cooling; crystals grew large enough to see unaided.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "chapters on igneous rocks"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "front": "Aphanitic and glassy textures imply?",
+   "back": "Rapid surface cooling or quenching before crystals could grow large or nucleate.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "chapters on igneous classification"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "front": "Porphyritic texture records what history?",
+   "back": "Two-stage cooling: slow at depth forming phenocrysts, fast shallow forming groundmass.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "chapters on igneous rocks"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "front": "Silica ranges: felsic, mafic?",
+   "back": "Felsic above ~65 wt% silica; mafic about 45-52 wt%; ultramafic below 45.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "chapters on igneous rocks"
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "front": "Intrusive-volcanic pairs?",
+   "back": "Granite-rhyolite, diorite-andesite, gabbro-basalt share composition, differ in texture.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "chapters on igneous classification"
+    }
+   ]
+  },
+  {
+   "id": "k6",
+   "front": "Dike versus sill geometry?",
+   "back": "Dikes cut across layering; sills intrude parallel to bedding.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "chapters on igneous rocks"
+    }
+   ]
+  },
+  {
+   "id": "k7",
+   "front": "What is a batholith?",
+   "back": "Large composite plutonic body, over 100 km² exposed, assembled from many pulses.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "chapters on igneous rocks"
+    }
+   ]
+  },
+  {
+   "id": "k8",
+   "front": "Vesicles record what process?",
+   "back": "Gas exsolution and bubble trapping during eruption and cooling.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "chapters on igneous classification"
+    }
+   ]
+  },
+  {
+   "id": "k9",
+   "front": "Columnar joints form by what?",
+   "back": "Contraction fracturing perpendicular to cooling surfaces in flows and sills.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "chapters on igneous rocks"
+    }
+   ]
+  },
+  {
+   "id": "k10",
+   "front": "Chilled margin plus baked host proves?",
+   "back": "Magma intruded cooler solid host rock; margin froze fast, host heated.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "chapters on igneous rocks"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "question": "Coarse 5 mm quartz and feldspar crystals indicate:",
+   "options": [
+    "Quenched volcanic glass",
+    "Explosive ash deposition",
+    "Rapid surface lava cooling",
+    "Slow subsurface cooling at depth"
+   ],
+   "answerIndex": 3,
+   "explanation": "Phaneritic texture requires slow cooling underground.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "chapters on igneous classification"
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "question": "Large phenocrysts in fine groundmass define which texture?",
+   "options": [
+    "Porphyritic, two-stage texture",
+    "Glassy quench texture",
+    "Cumulate layered texture",
+    "Vesicular froth texture"
+   ],
+   "answerIndex": 0,
+   "explanation": "Phenocrysts grew deep; groundmass froze shallow.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "chapters on igneous rocks"
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "question": "Gabbro and basalt are related as:",
+   "options": [
+    "Different compositions entirely",
+    "Intrusive-volcanic equivalents",
+    "Sedimentary and igneous pair",
+    "Metamorphic grades of granite"
+   ],
+   "answerIndex": 1,
+   "explanation": "Same mafic magma, different cooling rates.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "chapters on igneous rocks"
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "question": "A tabular intrusion parallel to bedding is a:",
+   "options": [
+    "Dike cutting across strata",
+    "Volcanic neck conduit",
+    "Sill parallel to bedding",
+    "Batholith composite pluton"
+   ],
+   "answerIndex": 2,
+   "explanation": "Sills spread along layering planes.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "chapters on igneous classification"
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "question": "Dark glassy obsidian is usually which composition?",
+   "options": [
+    "Ultramafic, olivine-rich",
+    "Felsic, rhyolite composition",
+    "Mafic, basalt composition",
+    "Carbonate, calcite-rich"
+   ],
+   "answerIndex": 1,
+   "explanation": "Colour misleads; obsidian is quenched felsic melt.",
+   "claimIds": [
+    "C11"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "chapters on igneous classification"
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "question": "Columnar joints orient perpendicular to:",
+   "options": [
+    "Regional stress direction",
+    "Bedding in host strata",
+    "Magnetic field lines",
+    "Cooling surfaces of flows"
+   ],
+   "answerIndex": 3,
+   "explanation": "Contraction columns grow from cooling surfaces.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "chapters on igneous rocks"
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "question": "Batholiths are best understood as:",
+   "options": [
+    "Single instantly cooled chambers",
+    "Eroded volcanic cones only",
+    "Composite bodies of many pulses",
+    "Sediment-filled basin deposits"
+   ],
+   "answerIndex": 2,
+   "explanation": "Geochronology shows incremental assembly over millions of years.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "chapters on igneous classification"
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "question": "Vesicles in basalt record:",
+   "options": [
+    "Gas exsolution from melt",
+    "Crystal settling in chambers",
+    "Weathering after burial",
+    "Compaction under sediment"
+   ],
+   "answerIndex": 0,
+   "explanation": "Bubbles trapped as lava solidified.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "chapters on igneous rocks"
+    }
+   ]
+  }
+ ],
+ "coverage": [
+  {
+   "claimId": "C01",
+   "cardIds": [
+    "k1"
+   ],
+   "quizIds": [
+    "q1"
+   ]
+  },
+  {
+   "claimId": "C02",
+   "cardIds": [
+    "k2"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C03",
+   "cardIds": [
+    "k3"
+   ],
+   "quizIds": [
+    "q2"
+   ]
+  },
+  {
+   "claimId": "C04",
+   "cardIds": [
+    "k4"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C05",
+   "cardIds": [
+    "k5"
+   ],
+   "quizIds": [
+    "q3"
+   ]
+  },
+  {
+   "claimId": "C06",
+   "cardIds": [
+    "k6"
+   ],
+   "quizIds": [
+    "q4"
+   ]
+  },
+  {
+   "claimId": "C07",
+   "cardIds": [
+    "k7"
+   ],
+   "quizIds": [
+    "q7"
+   ]
+  },
+  {
+   "claimId": "C08",
+   "cardIds": [
+    "k8"
+   ],
+   "quizIds": [
+    "q8"
+   ]
+  },
+  {
+   "claimId": "C09",
+   "cardIds": [
+    "k9"
+   ],
+   "quizIds": [
+    "q6"
+   ]
+  },
+  {
+   "claimId": "C10",
+   "cardIds": [
+    "k10"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C11",
+   "cardIds": [],
+   "quizIds": [
+    "q5"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "sourceId": "earle-physical-geology-2e",
+   "note": "Open igneous texture and classification treatment"
+  },
+  {
+   "sourceId": "marshak-earth-7e",
+   "note": "Plutons, classification, field relations"
+  }
+ ],
+ "datedFacts": [],
+ "codeNaReason": "Identification unit: texture, mineral modes, and field geometry are observational; quantitative magma modelling begins in E12."
+}

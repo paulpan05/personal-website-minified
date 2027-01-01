@@ -1,0 +1,758 @@
+{
+ "id": "AS93",
+ "slug": "astrostatistics-inference",
+ "title": "Astrostatistics: inference, hierarchical models, systematics",
+ "half": "astronomy",
+ "sectionId": "astronomy-i",
+ "sectionTitle": "Multi-messenger & data",
+ "prereqs": [
+  "AS12"
+ ],
+ "accelerated": true,
+ "hours": 4.0,
+ "question": "How do astronomers draw defensible conclusions from noisy, selected, systematics-dominated data?",
+ "summary": "Likelihoods, priors, hierarchical models, and selection functions are the machinery behind every measurement in this site. The unit separates statistical from systematic error and Bayesian from frequentist answers on the same data.",
+ "entry": {
+  "invitation": "Astronomical data arrive noisy, incomplete, and biased toward the bright and the nearby. Astrostatistics is how we turn that into measurements with honest error bars instead of wishful thinking.",
+  "whyItMatters": "Every claim in earlier units—distances, populations, tensions—rests on inference choices. Understanding priors, likelihoods, and selection effects is what lets a reader judge whether a quoted sigma means anything.",
+  "shortAnswer": "Inference starts with a likelihood: the probability of the data given parameters, encoding measurement noise. Frequentist methods ask how often an estimator would err over repeated experiments, giving confidence intervals with coverage properties. Bayesian methods combine likelihood with a prior to get a posterior probability for parameters given this data, summarised by credible intervals. With weak priors and Gaussian noise the two agree numerically; with boundaries, small samples, or informative priors they can differ, and the difference is information about assumptions, not a contradiction. Hierarchical models add a population level: individual objects draw parameters from a distribution whose hyperparameters are fitted jointly, pooling strength across noisy objects while propagating uncertainty, as in gravitational-wave populations. Selection effects enter through the detection probability: the likelihood must be normalised by the fraction of the population the survey would detect, or bright-object bias masquerades as astrophysics. Systematics—calibration, modelling, foregrounds—are handled as nuisance parameters with priors, marginalised rather than ignored. Model comparison via evidence or cross-validation penalises flexibility, guarding against overfitting. The practical skill is auditing an analysis: what was the likelihood, prior, selection model, and systematics budget, and would conclusions survive reasonable changes to each?",
+  "canSay": [
+   "Likelihood plus prior gives posterior; frequentist intervals answer a different question.",
+   "Hierarchical models pool noisy objects while propagating uncertainty.",
+   "Selection normalisation and systematics marginalisation are not optional extras."
+  ],
+  "shouldNotClaim": [
+   "Do not equate a credible interval with a confidence interval.",
+   "Do not quote sigma without asking about priors and systematics.",
+   "Do not fit populations without a selection model."
+  ],
+  "whereThisLands": "Good astrostatistics makes assumptions explicit and testable; the numbers are only as defensible as the likelihood, prior, and selection model behind them."
+ },
+ "claims": [
+  {
+   "id": "C01",
+   "claim": "The likelihood encodes probability of data given parameters and is the common core of both inference schools."
+  },
+  {
+   "id": "C02",
+   "claim": "Bayesian posteriors combine likelihood with prior; credible intervals state parameter probability given data and prior."
+  },
+  {
+   "id": "C03",
+   "claim": "Frequentist confidence intervals have coverage over repeated experiments and are not posterior probabilities."
+  },
+  {
+   "id": "C04",
+   "claim": "With weak priors and Gaussian noise, Bayesian and frequentist intervals nearly coincide; boundaries and informative priors separate them."
+  },
+  {
+   "id": "C05",
+   "claim": "Hierarchical models fit population hyperparameters jointly with individual object parameters, pooling information."
+  },
+  {
+   "id": "C06",
+   "claim": "Selection effects require normalising by detection probability, or biases masquerade as population properties."
+  },
+  {
+   "id": "C07",
+   "claim": "Systematic uncertainties are modelled as nuisance parameters and marginalised, not added as afterthoughts."
+  },
+  {
+   "id": "C08",
+   "claim": "Model evidence penalises flexibility automatically; cross-validation checks predictive performance."
+  },
+  {
+   "id": "C09",
+   "claim": "Look-elsewhere effects inflate significance when many hypotheses or sky positions are searched."
+  },
+  {
+   "id": "C10",
+   "claim": "Posterior predictive checks and simulation-based calibration test whether an inference pipeline recovers known truths."
+  }
+ ],
+ "sections": [
+  {
+   "id": "mechanism",
+   "title": "Likelihoods, priors, posteriors",
+   "bullets": [
+    {
+     "text": "A likelihood function assigns probability to the observed data for each parameter value, built from the noise model: Gaussian errors give the familiar chi-squared form, Poisson counts give a different shape, and correlated noise needs a covariance matrix. Getting the likelihood right, including correlations between data points, is prior to any school of inference.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "ch. on likelihood and inference"
+      }
+     ]
+    },
+    {
+     "text": "Bayes' theorem multiplies likelihood by prior probability of parameters and normalises to a posterior. Priors encode genuine prior knowledge, physical bounds such as non-negative flux, or deliberate weakness; the posterior then supports direct probability statements, credible intervals, and marginalisation over nuisance parameters by integration.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "baumann-cosmology",
+       "locator": "ch. on Bayesian inference"
+      }
+     ]
+    },
+    {
+     "text": "Frequentist confidence intervals are constructed so that, over repeated experiments, the interval contains the true value a stated fraction of the time. A single realised ninety-five percent interval either contains the truth or not; assigning it ninety-five percent probability is the Bayesian statement, and conflating the two misreads both.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ryden-peterson",
+       "locator": "ch. on statistical inference"
+      }
+     ]
+    },
+    {
+     "text": "For a Gaussian measurement with a flat prior, posterior mean and interval match the frequentist estimate and confidence interval numerically. Differences appear with informative priors, parameter boundaries, non-Gaussian likelihoods, or many nuisance parameters, where the frameworks answer their different questions with visibly different numbers that must each be interpreted correctly.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "ch. on Bayesian versus frequentist methods"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "Hierarchy and selection in action",
+   "bullets": [
+    {
+     "text": "Hierarchical models have two levels: each object's parameters draw from a population distribution, and hyperparameters describing that distribution are fitted to all objects jointly. Noisy individual measurements shrink toward the population mean by an amount the data themselves determine, improving estimates without pretending objects are identical.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "baumann-cosmology",
+       "locator": "ch. on hierarchical models"
+      }
+     ]
+    },
+    {
+     "text": "Selection enters as a normalisation: the probability of detecting an object with given parameters, integrated over the population, divides the likelihood. Omitting it in a flux-limited survey biases inferred luminosities high and space densities low, the statistical root of Malmquist bias from the distance-ladder unit.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on selection effects"
+      }
+     ]
+    },
+    {
+     "text": "Systematics become nuisance parameters with priors from calibration measurements: a photometric zero-point offset, a foreground amplitude, a waveform-model error scale. Marginalising over them widens posteriors honestly and propagates correlations, instead of the common failure of quoting statistical errors while systematics dominate the budget.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "ch. on systematic uncertainties"
+      }
+     ]
+    },
+    {
+     "text": "Gravitational-wave populations, exoplanet occurrence rates, and supernova cosmology all use this machinery: hyperparameters for mass spectra or occurrence, selection from injection campaigns, nuisance parameters for calibration. The shared structure is why astrostatistics is a unit of its own rather than a footnote in each field.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "baumann-cosmology",
+       "locator": "ch. on population inference"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quantitative",
+   "title": "Worked inference arithmetic",
+   "bullets": [
+    {
+     "text": "Combining a Gaussian prior, mean seventy width five, with a Gaussian measurement seventy-three width one, precisions add: posterior variance is one over one plus one twenty-fifth, and the mean is precision-weighted, about 72.9. The measurement dominates because its precision is twenty-five times the prior's, a concrete sense of prior influence.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ryden-peterson",
+       "locator": "ch. on Bayesian updating"
+      }
+     ]
+    },
+    {
+     "text": "Significance must account for trials: a three-sigma fluctuation somewhere in a thousand independent sky positions or frequency bins is expected, not a discovery. The look-elsewhere correction converts local significance at the best spot to global significance over the search, often costing one to two sigma in transient and line searches.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "longair-high-energy-3e",
+       "locator": "ch. on detection significance"
+      }
+     ]
+    },
+    {
+     "text": "Model evidence integrates likelihood over prior volume, automatically penalising models that spread predictions thinly over parameter space. A flexible model must fit substantially better to beat a simple one, which is the quantitative form of Occam's razor; cross-validation instead scores out-of-sample prediction directly.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "ch. on model comparison"
+      }
+     ]
+    },
+    {
+     "text": "Simulation-based calibration validates a pipeline end to end: draw parameters from priors, simulate data, run inference, and check that posterior ranks of true values are uniform. Non-uniform ranks expose biased likelihoods, sampler failures, or selection mis-modelling before the pipeline touches real data and produces confident nonsense.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "baumann-cosmology",
+       "locator": "ch. on inference validation"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "limits",
+   "title": "Failure modes and audits",
+   "bullets": [
+    {
+     "text": "Priors are assumptions with consequences: an informative prior from a disputed measurement can drag posteriors, and improper flat priors in high dimensions can concentrate volume in strange regions. Sensitivity analysis, repeating inference under reasonable prior variants, is part of reporting a result rather than an optional robustness appendix.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "ch. on priors"
+      }
+     ]
+    },
+    {
+     "text": "Underestimated systematics are the classic route to false tensions: formal sigma grows while the actual error floor stays fixed by calibration. The H nought discussion in AS86 is the type example, where significance arithmetic is only as good as two independent systematics budgets that cannot be verified from inside either analysis.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "ch. on the Hubble tension"
+      }
+     ]
+    },
+    {
+     "text": "Overfitting flexible models to noise produces apparent structure, such as spurious spectral lines or population features, that vanishes in new data. Held-out validation, evidence penalties, and pre-registered analysis choices are defences; unblinding discipline in cosmology surveys exists precisely because analyst degrees of freedom inflate significance.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "baumann-cosmology",
+       "locator": "ch. on model selection"
+      }
+     ]
+    },
+    {
+     "text": "Auditing any result means asking four questions: what likelihood and noise model, what priors, what selection function, and what systematics were marginalised. A paper answering all four lets readers recompute conclusions under their own assumptions; one answering none asks for trust, which is not a statistical method.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "ch. on statistical practice"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "diagrams": [
+  {
+   "id": "d1",
+   "title": "Prior, likelihood, posterior",
+   "kind": "plot",
+   "spec": "x: parameter H0 (km/s/Mpc) 55 to 85; y: probability density (arbitrary units); curves computed as Gaussians: prior mean 70 sd 5, likelihood mean 73 sd 1, posterior mean 72.9 sd 0.98; shade posterior 68% credible interval; annotate precision weighting.",
+   "alt": "A precise measurement overwhelms a broad prior; posterior sits near the likelihood."
+  },
+  {
+   "id": "d2",
+   "title": "Selection bias in a flux-limited sample",
+   "kind": "plot",
+   "spec": "x: luminosity (arbitrary units, log scale declared) 0.1 to 100; y: number density (arbitrary units, log scale declared); curves: true population power law, detected sample with flux-limit cutoff suppressing low luminosity and boosting mean; annotate Malmquist bias direction; schematic.",
+   "alt": "Flux limits distort the detected population; inference must normalise by detection probability."
+  }
+ ],
+ "code": {
+  "language": "python",
+  "title": "Bayesian versus frequentist on one measurement",
+  "code": "import numpy as np\n\n# Measurement 73 +- 1, prior 70 +- 5 (Gaussian)\nx, s = 73.0, 1.0\nmu0, s0 = 70.0, 5.0\npost_var = 1.0/(1/s**2 + 1/s0**2)\npost_mean = post_var*(x/s**2 + mu0/s0**2)\nprint(f\"Bayesian posterior: {post_mean:.2f} +- {np.sqrt(post_var):.2f}\")\nprint(f\"Frequentist estimate: {x:.2f} +- {s:.2f} (68% confidence interval)\")\n# Weak prior limit\npost_var_w = 1.0/(1/s**2 + 1/100.0**2)\npost_mean_w = post_var_w*(x/s**2 + mu0/100.0**2)\nprint(f\"Weak prior posterior: {post_mean_w:.2f} +- {np.sqrt(post_var_w):.2f}\")",
+  "explanation": "Gaussian conjugacy makes the arithmetic exact: precisions add, the precise measurement dominates, and a weak prior recovers the frequentist numbers."
+ },
+ "practice": {
+  "title": "Precision-weighted posterior",
+  "prompt": "A parameter has Gaussian prior mean 70, sd 5. A measurement gives 73 ± 1 (Gaussian). Compute the posterior mean. State why it lies close to the measurement.",
+  "checker": {
+   "type": "numeric",
+   "expected": 72.88,
+   "tolerance": 0.2,
+   "unit": "same units as parameter"
+  },
+  "rubric": [
+   "Adds precisions 1/25 + 1",
+   "Precision-weights the means",
+   "Obtains about 72.9",
+   "Explains measurement precision is 25x the prior's"
+  ],
+  "solution": "Posterior precision = 1/1 + 1/25 = 1.04, variance 0.96. Mean = (73/1 + 70/25)/1.04 = 75.8/1.04 ≈ 72.9. The measurement dominates because its precision is 25 times the prior precision."
+ },
+ "cards": [
+  {
+   "id": "k1",
+   "front": "What is a likelihood?",
+   "back": "Probability of the data given parameters, from the noise model.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dodelson-schmidt-3e",
+     "locator": "ch. on likelihood and inference"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "front": "Bayesian posterior recipe?",
+   "back": "Likelihood × prior, normalised; credible intervals from posterior mass.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "baumann-cosmology",
+     "locator": "ch. on Bayesian inference"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "front": "Confidence interval meaning?",
+   "back": "Coverage over repeated experiments, not probability for this interval.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ryden-peterson",
+     "locator": "ch. on statistical inference"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "front": "When do schools agree numerically?",
+   "back": "Weak priors, Gaussian noise, no boundaries.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dodelson-schmidt-3e",
+     "locator": "ch. on Bayesian versus frequentist methods"
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "front": "Hierarchical model structure?",
+   "back": "Objects draw from a population; hyperparameters fitted jointly.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "baumann-cosmology",
+     "locator": "ch. on hierarchical models"
+    }
+   ]
+  },
+  {
+   "id": "k6",
+   "front": "Selection normalisation role?",
+   "back": "Divides likelihood by detectable population fraction; prevents Malmquist bias.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on selection effects"
+    }
+   ]
+  },
+  {
+   "id": "k7",
+   "front": "How are systematics handled?",
+   "back": "Nuisance parameters with priors, marginalised over.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dodelson-schmidt-3e",
+     "locator": "ch. on systematic uncertainties"
+    }
+   ]
+  },
+  {
+   "id": "k8",
+   "front": "Why does evidence penalise flexibility?",
+   "back": "It integrates likelihood over prior volume; spread predictions score lower.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dodelson-schmidt-3e",
+     "locator": "ch. on model comparison"
+    }
+   ]
+  },
+  {
+   "id": "k9",
+   "front": "Look-elsewhere effect?",
+   "back": "Searching many positions inflates local significance; global correction needed.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "longair-high-energy-3e",
+     "locator": "ch. on detection significance"
+    }
+   ]
+  },
+  {
+   "id": "k10",
+   "front": "Simulation-based calibration checks?",
+   "back": "Posterior ranks of true values should be uniform over simulations.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "baumann-cosmology",
+     "locator": "ch. on inference validation"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "question": "A 95% credible interval means, given data and prior:",
+   "options": [
+    "the data had 95% probability under the model",
+    "95% posterior probability parameter lies inside",
+    "systematics contribute exactly 5% of error",
+    "95% of repeated experiments contain the truth"
+   ],
+   "answerIndex": 1,
+   "explanation": "That is the Bayesian statement; coverage is frequentist.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "baumann-cosmology",
+     "locator": "ch. on Bayesian inference"
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "question": "Omitting selection normalisation in a flux-limited survey biases:",
+   "options": [
+    "nothing, if the sample is large",
+    "inferred luminosities low and densities high",
+    "only the quoted statistical errors",
+    "inferred luminosities high and densities low"
+   ],
+   "answerIndex": 3,
+   "explanation": "Bright objects are over-represented: Malmquist bias.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "locator": "ch. on selection effects"
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "question": "Hierarchical shrinkage means noisy objects are:",
+   "options": [
+    "forced to equal the population mean exactly",
+    "excluded from the population fit entirely",
+    "pulled toward the population mean by the data",
+    "given flat priors regardless of population"
+   ],
+   "answerIndex": 2,
+   "explanation": "Partial pooling improves estimates without assuming identity.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "baumann-cosmology",
+     "locator": "ch. on hierarchical models"
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "question": "A 3σ peak in 1000 independent bins is:",
+   "options": [
+    "expected; global significance lower",
+    "impossible under Gaussian noise",
+    "proof of a new spectral line",
+    "a discovery at exactly 3σ global"
+   ],
+   "answerIndex": 0,
+   "explanation": "Trials factor inflates local significance.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "longair-high-energy-3e",
+     "locator": "ch. on detection significance"
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "question": "Marginalising a calibration nuisance parameter:",
+   "options": [
+    "requires the calibration to be exact",
+    "removes the systematic from the budget",
+    "converts systematics into statistical error",
+    "widens posteriors, propagates errors"
+   ],
+   "answerIndex": 3,
+   "explanation": "Integration over the nuisance prior is the honest treatment.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dodelson-schmidt-3e",
+     "locator": "ch. on systematic uncertainties"
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "question": "Model evidence prefers simpler models when fits are equal because:",
+   "options": [
+    "simple models always fit data better",
+    "flexible models spread prior volume",
+    "likelihoods ignore parameter count",
+    "priors are forbidden in model comparison"
+   ],
+   "answerIndex": 1,
+   "explanation": "Occam factor from integrating over prior volume.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "dodelson-schmidt-3e",
+     "locator": "ch. on model comparison"
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "question": "Prior mean 70 sd 5, measurement 73 sd 1: posterior mean is near:",
+   "options": [
+    "72.9, measurement-dominated",
+    "70.0, dominated by the prior",
+    "73.0 exactly, prior ignored wholly",
+    "71.5, midway between the two"
+   ],
+   "answerIndex": 0,
+   "explanation": "Precision weighting: measurement precision is 25× prior.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ryden-peterson",
+     "locator": "ch. on Bayesian updating"
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "question": "Simulation-based calibration failure shows as:",
+   "options": [
+    "credible intervals matching confidence intervals",
+    "posteriors wider than the prior always",
+    "non-uniform posterior ranks of true values",
+    "likelihoods exceeding one somewhere"
+   ],
+   "answerIndex": 2,
+   "explanation": "Uniform ranks are the calibration signature.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "baumann-cosmology",
+     "locator": "ch. on inference validation"
+    }
+   ]
+  }
+ ],
+ "coverage": [
+  {
+   "claimId": "C01",
+   "cardIds": [
+    "k1"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C02",
+   "cardIds": [
+    "k2"
+   ],
+   "quizIds": [
+    "q1",
+    "q7"
+   ]
+  },
+  {
+   "claimId": "C03",
+   "cardIds": [
+    "k3"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C04",
+   "cardIds": [
+    "k4"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C05",
+   "cardIds": [
+    "k5"
+   ],
+   "quizIds": [
+    "q3"
+   ]
+  },
+  {
+   "claimId": "C06",
+   "cardIds": [
+    "k6"
+   ],
+   "quizIds": [
+    "q2"
+   ]
+  },
+  {
+   "claimId": "C07",
+   "cardIds": [
+    "k7"
+   ],
+   "quizIds": [
+    "q5"
+   ]
+  },
+  {
+   "claimId": "C08",
+   "cardIds": [
+    "k8"
+   ],
+   "quizIds": [
+    "q6"
+   ]
+  },
+  {
+   "claimId": "C09",
+   "cardIds": [
+    "k9"
+   ],
+   "quizIds": [
+    "q4"
+   ]
+  },
+  {
+   "claimId": "C10",
+   "cardIds": [
+    "k10"
+   ],
+   "quizIds": [
+    "q8"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "sourceId": "dodelson-schmidt-3e",
+   "note": "Inference, systematics, and model comparison."
+  },
+  {
+   "sourceId": "baumann-cosmology",
+   "note": "Bayesian, hierarchical, and validation methods."
+  },
+  {
+   "sourceId": "ryden-peterson",
+   "note": "Introductory statistical reasoning."
+  },
+  {
+   "sourceId": "carroll-ostlie-2e",
+   "note": "Selection effects background."
+  },
+  {
+   "sourceId": "longair-high-energy-3e",
+   "note": "Detection significance and trials factors."
+  }
+ ],
+ "datedFacts": [
+  {
+   "fact": "Formal H0 tension near 4.9 sigma from Planck 2018 inference versus SH0ES 2022 ladder, used here as the systematics example",
+   "asOf": "2022 (SH0ES) and 2020 (Planck 2018 results VI)",
+   "sourceId": "dodelson-schmidt-3e"
+  }
+ ]
+}

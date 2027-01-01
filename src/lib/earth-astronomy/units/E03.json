@@ -1,0 +1,805 @@
+{
+ "id": "E03",
+ "slug": "quantitative-earth-uncertainty",
+ "title": "Quantitative Earth: units, rates, budgets, uncertainty",
+ "half": "earth",
+ "sectionId": "earth-a",
+ "sectionTitle": "A. Foundations, evidence, time",
+ "prereqs": [
+  "E01"
+ ],
+ "accelerated": true,
+ "hours": 3,
+ "question": "How are Earth rates, budgets, and uncertainties computed so that numbers can be compared and trusted?",
+ "summary": "Earth science numbers carry units, averaging intervals, and uncertainty or they mislead. Dimensional analysis, rate conversion, error propagation, and honest significant figures separate measurement from numerology.",
+ "entry": {
+  "invitation": "A number without units and uncertainty is an opinion wearing a lab coat.",
+  "whyItMatters": "Rates decide whether a process matters: millimetres per year of sea-level rise, centimetres per year of plate motion, gigatonnes per year of carbon. Handling units and error correctly is what lets measurements from different methods confirm or refute each other.",
+  "shortAnswer": "Quantitative Earth science begins with units. A rate is an amount divided by a time interval, and converting between millimetres per year, metres per thousand years, and kilometres per million years is often the whole problem: plate motion of five centimetres per year equals fifty kilometres per million years, fast enough to open an ocean basin. Budgets add a second discipline, requiring every term in the same units over the same area and interval before inputs and outputs can be compared. Uncertainty is the third discipline. Measurements carry random error, which averages down with repetition, and systematic error, which does not; a miscalibrated gauge stays wrong however many readings are taken. When quantities combine, uncertainties propagate: adding independent measurements adds their variances (variance is the square of the standard uncertainty), while multiplying adds relative variances. Significant figures then report only the precision the data support, so a shoreline retreat of 3.2 plus or minus 1.5 metres per year must not be quoted to three decimal places. Finally, averages hide variability, and extremes, trends, and return periods (average intervals between events of a given size) each need their own statistics rather than a single mean.",
+  "canSay": [
+   "Convert every term to common units and a common interval before comparing.",
+   "State uncertainty with every rate, and say whether it is random or systematic.",
+   "Propagate errors through the actual formula used, not by guesswork.",
+   "Report significant figures the measurement precision can support."
+  ],
+  "shouldNotClaim": [
+   "Do not compare rates averaged over different intervals without noting it.",
+   "Do not treat model output precision as measurement accuracy.",
+   "Do not average away extremes when the hazard lives in the tail."
+  ],
+  "whereThisLands": "Units, interval, and uncertainty travel with every number in this course."
+ },
+ "claims": [
+  {
+   "id": "C01",
+   "claim": "Dimensional consistency is required before quantities can be added or compared."
+  },
+  {
+   "id": "C02",
+   "claim": "Plate motion of centimetres per year equals tens of kilometres per million years."
+  },
+  {
+   "id": "C03",
+   "claim": "Random error averages down with repetition; systematic error does not."
+  },
+  {
+   "id": "C04",
+   "claim": "Variances of independent quantities add when the quantities are summed."
+  },
+  {
+   "id": "C05",
+   "claim": "Relative variances add for products and quotients of independent quantities."
+  },
+  {
+   "id": "C06",
+   "claim": "Significant figures must reflect measurement precision, not calculator output."
+  },
+  {
+   "id": "C07",
+   "claim": "Averages conceal variability, extremes, and trends within a record."
+  },
+  {
+   "id": "C08",
+   "claim": "Rates depend on the averaging interval over which they are measured."
+  },
+  {
+   "id": "C09",
+   "claim": "Budget closure requires common units, area, and time interval for all terms."
+  },
+  {
+   "id": "C10",
+   "claim": "Uncertainty intervals, not point values, are the proper basis for comparison."
+  },
+  {
+   "id": "C11",
+   "claim": "Order-of-magnitude estimates test plausibility before detailed modelling."
+  }
+ ],
+ "sections": [
+  {
+   "id": "mechanism",
+   "title": "Units, rates, and dimensional thinking",
+   "bullets": [
+    {
+     "text": "Dimensional analysis catches errors before arithmetic begins. Discharge in cubic metres per second cannot be added to rainfall in millimetres until rainfall is multiplied by catchment area and divided by time. Checking that both sides of an equation carry identical units is the cheapest quality control in Earth science and exposes most unit-conversion mistakes immediately.",
+     "claimIds": [
+      "C01",
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "iau-codata",
+       "locator": "SI units and dimensional conventions"
+      },
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "Ch. 17, Streams and Floods (discharge)"
+      }
+     ]
+    },
+    {
+     "text": "Geologic rates look slow only in human units. Five centimetres per year of plate separation becomes fifty kilometres per million years and five thousand kilometres in one hundred million years, the width of an ocean. Conversely, erosion at 0.1 millimetres per year removes one hundred metres in a million years, enough to reshape a mountain range.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "Ch. 4, The Way the Earth Works: Plate Tectonics"
+      }
+     ]
+    },
+    {
+     "text": "A rate always implies an averaging interval, and measured rates often shrink as the interval lengthens because pauses and reversals are included. Sedimentation measured over a decade in a delta can exceed the million-year average severalfold because longer records include hiatuses and erosion that remove section, while compaction thins what remains; subsidence, by contrast, creates accommodation space that helps preserve section. Comparing rates therefore requires matching intervals or explicitly modelling the difference.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "Ch. 12, Deep Time"
+      }
+     ]
+    },
+    {
+     "text": "Order-of-magnitude estimation disciplines speculation. Multiplying a plausible flux by a plausible area and time shows whether a proposed process can supply the observed mass or energy within a factor of a few. Estimates that miss by orders of magnitude are rejected cheaply, while those that land close earn the detailed measurement or modelling effort.",
+     "claimIds": [
+      "C11"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "turcotte-schubert-3e",
+       "locator": "Appendix A, Symbols and Units; Ch. 1, Plate Tectonics (flux and rate scales)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "Where uncertainty comes from",
+   "bullets": [
+    {
+     "text": "Random error scatters repeated measurements around the true value and shrinks as one over the square root of sample size. Systematic error, such as a datum shift, a miscalibrated sensor, or sampling only fair-weather days, biases every measurement the same way. Only the first kind yields to simply collecting more of the same data.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "usgs",
+       "locator": "NWIS stream-gauge records"
+      },
+      {
+       "sourceId": "ipcc-ar6",
+       "locator": "WG1 Ch. 1, Framing, Context and Methods (uncertainty treatment)"
+      }
+     ]
+    },
+    {
+     "text": "Instrument records document their own limits. Stream gauges convert water level to discharge through a rating curve whose scatter grows at flood stage, tide gauges move with the land they sit on, and satellite altimeters drift unless calibrated against ground targets. Agency metadata from USGS and NOAA state these corrections and residual uncertainties for each record.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "usgs",
+       "locator": "NWIS stream-gauge records"
+      },
+      {
+       "sourceId": "noaa-ncei",
+       "locator": "tide-gauge and climate records"
+      }
+     ]
+    },
+    {
+     "text": "Sampling design is an uncertainty source as real as instrument noise. A carbon flux tower samples a wind-dependent footprint commonly extending hundreds of metres upwind, often well over a hectare and varying with stability, a rain gauge one point in a storm, and a borehole one column of aquifer. Extrapolating to regions requires a model of spatial variability, and that model's assumptions belong in the reported error budget.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "usgs",
+       "locator": "NWIS stream-gauge records"
+      }
+     ]
+    },
+    {
+     "text": "Independent methods agreeing within uncertainty is the strongest evidence a quantity is known. Sea-level rise from tide gauges, satellite altimetry, and the sum of ocean mass plus thermal expansion converge at a few millimetres per year for recent decades, each with different systematic errors. Comparison should use the difference between estimates divided by its combined uncertainty: overlapping 95 percent intervals can still differ significantly, so interval overlap alone is not a significance test. Persistent disagreement instead locates the faulty assumption.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6",
+       "locator": "WG1 Ch. 9, Ocean, Cryosphere and Sea Level Change"
+      },
+      {
+       "sourceId": "nasa-earthdata",
+       "locator": "satellite altimetry sea-level products"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quantitative",
+   "title": "Propagating error through calculations",
+   "bullets": [
+    {
+     "text": "When independent quantities add or subtract, their variances add: the uncertainty of a sum is the square root of summed squared uncertainties. Two fluxes of 10 plus or minus 2 and 6 plus or minus 1 gigatonnes per year give a total of 16 plus or minus about 2.2, not plus or minus 3, because errors partly cancel.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6",
+       "locator": "WG1 Ch. 1, Framing, Context and Methods (uncertainty treatment)"
+      }
+     ]
+    },
+    {
+     "text": "For products and quotients, relative uncertainties combine the same way. Density from mass uncertain by two percent and volume uncertain by three percent carries about 3.6 percent uncertainty, the square root of two squared plus three squared. The largest relative error dominates, so improving the already-precise term wastes effort until the dominant term improves.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6",
+       "locator": "WG1 Ch. 1, Framing, Context and Methods (uncertainty treatment)"
+      }
+     ]
+    },
+    {
+     "text": "Monte Carlo propagation handles nonlinear formulas and skewed distributions by sampling inputs from their uncertainty distributions thousands of times and recording the output spread. With a fixed random seed the calculation is reproducible, and percentiles of the output give an interval that analytic formulas may misstate when errors are large or asymmetric.",
+     "claimIds": [
+      "C04",
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6",
+       "locator": "WG1 Ch. 1, Framing, Context and Methods (uncertainty treatment)"
+      }
+     ]
+    },
+    {
+     "text": "Significant figures communicate precision honestly. A retreat rate of 3.2 plus or minus 1.5 metres per year has two significant figures at most, and quoting 3.214 metres per year fabricates knowledge. As a rule, the uncertainty gets one or two significant figures and the value is rounded to the same decimal place.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6",
+       "locator": "WG1 Ch. 1, Framing, Context and Methods (uncertainty treatment)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "limits",
+   "title": "Averages, extremes, and false precision",
+   "bullets": [
+    {
+     "text": "A mean conceals the distribution that produced it. Mean annual rainfall of eight hundred millimetres can arrive as gentle weekly rain or as three destructive storms, with opposite consequences for erosion and flooding. Reporting variability, extremes, and the shape of the distribution alongside the mean is necessary whenever impacts or processes depend on tails.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "noaa-ncei",
+       "locator": "GHCN station climate records"
+      }
+     ]
+    },
+    {
+     "text": "Trends fitted to short, noisy records carry wide uncertainty, and autocorrelation — wet years clustering, ocean oscillations persisting — reduces the effective sample size below the count of years. Ignoring autocorrelation makes confidence intervals too narrow and manufactures significant trends. Honest trend analysis states the interval, the period, and how serial correlation was handled.",
+     "claimIds": [
+      "C07",
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "noaa-ncei",
+       "locator": "GHCN station climate records"
+      },
+      {
+       "sourceId": "ipcc-ar6",
+       "locator": "WG1 Ch. 2, Changing State of the Climate System (trend assessment)"
+      }
+     ]
+    },
+    {
+     "text": "Model output inherits input and structural uncertainty, however many decimals the software prints. A groundwater model predicting drawdown to the millimetre from hydraulic conductivity known within a factor of three is precise but not accurate. Sensitivity analysis, varying inputs across their plausible ranges, converts a single answer into a defensible range of answers.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "usgs",
+       "locator": "NWIS groundwater and stream-gauge records"
+      },
+      {
+       "sourceId": "ipcc-ar6",
+       "locator": "WG1 Ch. 1, Framing, Context and Methods (uncertainty treatment)"
+      }
+     ]
+    },
+    {
+     "text": "Textbooks and agency records agree on the discipline even where values are debated: common units, stated intervals, propagated uncertainty, and precision matched to evidence. Arguments in the literature are usually about which systematic errors remain and how large they are, which is exactly the argument the uncertainty budget is designed to make explicit.",
+     "claimIds": [
+      "C01",
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6",
+       "locator": "WG1 Ch. 1, Framing, Context and Methods (uncertainty treatment)"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "diagrams": [
+  {
+   "id": "d1",
+   "title": "Rate conversion ladder",
+   "kind": "plot",
+   "spec": "Log scale of rates in m/yr from 1e-6 to 1e1; markers: erosion 1e-4, sea-level rise 3.5e-3, plate motion 5e-2, glacier flow 1e2 off-scale arrow, river incision 1e-3; twin axis km per million years computed as rate x 1e3.",
+   "alt": "Centimetres per year become tens of kilometres per million years."
+  },
+  {
+   "id": "d2",
+   "title": "Error bars and agreement",
+   "kind": "plot",
+   "spec": "Forest plot of sea-level rise estimates in mm/yr with 95 percent intervals: tide gauges 3.2±0.4, altimetry 3.6±0.3, mass+expansion sum 3.4±0.5 (illustrative values labelled as such); vertical band showing overlap region.",
+   "alt": "Independent methods agreeing within intervals is stronger evidence than one precise value; interval overlap alone is not a significance test."
+  }
+ ],
+ "code": {
+  "language": "python",
+  "title": "Monte Carlo error propagation",
+  "code": "import numpy as np\nrng = np.random.default_rng(42)\nmass = rng.normal(2700.0, 54.0, 200000)    # kg, 2 percent\nvolume = rng.normal(1.0, 0.03, 200000)     # m3, 3 percent\ndensity = mass / volume\nprint(f'density = {density.mean():.0f} +/- {density.std():.0f} kg/m3')\nprint(f'relative uncertainty = {100*density.std()/density.mean():.2f} percent')",
+  "explanation": "Sampling input distributions propagates uncertainty through nonlinear formulas reproducibly."
+ },
+ "practice": {
+  "title": "Combining flux uncertainties",
+  "prompt": "Two independent sediment fluxes are 20 ± 6 Mt/yr and 9 ± 3 Mt/yr (one standard deviation). Compute the total flux and its one-sigma uncertainty, and report the one-sigma uncertainty in Mt/yr as the numeric answer.",
+  "checker": {
+   "type": "numeric",
+   "expected": 6.71,
+   "tolerance": 0.05,
+   "unit": "Mt/yr uncertainty"
+  },
+  "rubric": [
+   "Adds central values to get 29 Mt/yr.",
+   "Adds variances: sqrt(6² + 3²).",
+   "Reports uncertainty near 6.7 Mt/yr, not 9.",
+   "States independence assumption."
+  ],
+  "solution": "Total = 29 Mt/yr. Independent variances add, so sigma = sqrt(36 + 9) = sqrt(45) ≈ 6.71 Mt/yr, giving 29 ± 6.7 Mt/yr."
+ },
+ "cards": [
+  {
+   "id": "k1",
+   "front": "First check before adding two quantities?",
+   "back": "Dimensional consistency: identical units, area, and time interval for every term.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "iau-codata",
+     "locator": "SI units and dimensional conventions"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "front": "Convert 5 cm/yr to km per million years.",
+   "back": "50 km/Myr: 0.05 m/yr × 10⁶ yr = 50,000 m.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "Ch. 4, The Way the Earth Works: Plate Tectonics"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "front": "Random versus systematic error?",
+   "back": "Random error averages down with repetition; systematic error biases every measurement alike.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ipcc-ar6",
+     "locator": "WG1 Ch. 1, Framing, Context and Methods (uncertainty treatment)"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "front": "Uncertainty of a sum of independent quantities?",
+   "back": "Square root of summed variances: sigma = sqrt(sigma1² + sigma2²).",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ipcc-ar6",
+     "locator": "WG1 Ch. 1, Framing, Context and Methods (uncertainty treatment)"
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "front": "Uncertainty of a product or quotient?",
+   "back": "Relative variances add; the largest relative error dominates the result.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ipcc-ar6",
+     "locator": "WG1 Ch. 1, Framing, Context and Methods (uncertainty treatment)"
+    }
+   ]
+  },
+  {
+   "id": "k6",
+   "front": "How many figures for 3.2 ± 1.5 m/yr?",
+   "back": "Two at most; round the value to the uncertainty's decimal place.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ipcc-ar6",
+     "locator": "WG1 Ch. 1, Framing, Context and Methods (uncertainty treatment)"
+    }
+   ]
+  },
+  {
+   "id": "k7",
+   "front": "Why report more than the mean rainfall?",
+   "back": "Distribution shape and extremes control flooding and erosion, which the mean conceals.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "noaa-ncei",
+     "locator": "GHCN station climate records"
+    }
+   ]
+  },
+  {
+   "id": "k8",
+   "front": "Why do short-interval sedimentation rates exceed long ones?",
+   "back": "Longer averages include hiatuses and erosion that remove section and compaction that thins it; subsidence creates accommodation and preserves section, so it does not lower the net rate.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "Ch. 12, Deep Time"
+    }
+   ]
+  },
+  {
+   "id": "k9",
+   "front": "What does budget closure require?",
+   "back": "All terms in common units over the same area and time interval.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "iau-codata",
+     "locator": "SI units and dimensional conventions"
+    }
+   ]
+  },
+  {
+   "id": "k10",
+   "front": "Proper basis for comparing two measurements?",
+   "back": "Compare the difference with its combined uncertainty; overlapping 95 percent intervals can still differ significantly, so overlap alone is not a significance test.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ipcc-ar6",
+     "locator": "WG1 Ch. 1, Framing, Context and Methods (uncertainty treatment)"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "question": "Plate motion of 4 cm/yr sustained for 10 million years moves a continent:",
+   "options": [
+    "40 kilometres from its start",
+    "4,000 kilometres from its start",
+    "40,000 kilometres from its start",
+    "400 kilometres from its start"
+   ],
+   "answerIndex": 3,
+   "explanation": "0.04 m/yr × 10⁷ yr = 400,000 m = 400 km.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "Ch. 4, The Way the Earth Works: Plate Tectonics"
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "question": "Collecting more identical measurements reduces which error type?",
+   "options": [
+    "Scatter among repeated readings",
+    "Offset shared by every reading",
+    "Bias from fair-weather sampling",
+    "Offset from a miscalibrated sensor"
+   ],
+   "answerIndex": 0,
+   "explanation": "Random error shrinks with sample size; systematic error does not.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ipcc-ar6",
+     "locator": "WG1 Ch. 1, Framing, Context and Methods (uncertainty treatment)"
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "question": "Independent fluxes 8 ± 3 and 5 ± 4 units sum to 13 with uncertainty:",
+   "options": [
+    "±1 unit by subtracting the errors",
+    "±5 units by variance addition",
+    "±7 units by adding errors directly",
+    "±12 units by multiplication"
+   ],
+   "answerIndex": 1,
+   "explanation": "sqrt(3² + 4²) = 5.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ipcc-ar6",
+     "locator": "WG1 Ch. 1, Framing, Context and Methods (uncertainty treatment)"
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "question": "Mass known to 1 percent and volume to 4 percent give density uncertainty near:",
+   "options": [
+    "1 percent, set by the mass term alone",
+    "3 percent, by subtracting relative errors",
+    "4.1 percent, dominated by volume",
+    "5 percent, by direct addition"
+   ],
+   "answerIndex": 2,
+   "explanation": "sqrt(1² + 4²) ≈ 4.1 percent.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ipcc-ar6",
+     "locator": "WG1 Ch. 1, Framing, Context and Methods (uncertainty treatment)"
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "question": "Quoting retreat as 3.214 m/yr when uncertainty is ±1.5 m/yr is:",
+   "options": [
+    "Appropriate use of calculator output",
+    "False precision beyond the data",
+    "Required for budget closure",
+    "A correction for systematic error"
+   ],
+   "answerIndex": 1,
+   "explanation": "Significant figures must match measurement precision.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ipcc-ar6",
+     "locator": "WG1 Ch. 1, Framing, Context and Methods (uncertainty treatment)"
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "question": "Two regions share mean rainfall but differ in flood damage. The missing statistic is:",
+   "options": [
+    "The datum used for station coordinates",
+    "The projection of the rain map",
+    "The residence time of vapour",
+    "Distribution shape and extreme values"
+   ],
+   "answerIndex": 3,
+   "explanation": "Impacts depend on variability and tails, not only the mean.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "noaa-ncei",
+     "locator": "GHCN station climate records"
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "question": "A decade-long delta sedimentation rate exceeding the million-year rate illustrates:",
+   "options": [
+    "A datum shift offsets every gauge reading",
+    "Units differ between the two budget terms",
+    "Measured rate changes with averaging interval",
+    "Feedback amplifies the sedimentation rate"
+   ],
+   "answerIndex": 2,
+   "explanation": "Longer intervals include hiatuses, erosion, and compaction; subsidence preserves section by creating accommodation.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "Ch. 12, Deep Time"
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "question": "An order-of-magnitude estimate is most useful for:",
+   "options": [
+    "Testing plausibility of a mechanism",
+    "Replacing detailed measurement",
+    "Eliminating systematic error from records",
+    "Setting significant figures exactly"
+   ],
+   "answerIndex": 0,
+   "explanation": "It rejects impossible mechanisms cheaply before detailed work.",
+   "claimIds": [
+    "C11"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "turcotte-schubert-3e",
+     "locator": "Appendix A, Symbols and Units"
+    }
+   ]
+  }
+ ],
+ "coverage": [
+  {
+   "claimId": "C01",
+   "cardIds": [
+    "k1"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C02",
+   "cardIds": [
+    "k2"
+   ],
+   "quizIds": [
+    "q1"
+   ]
+  },
+  {
+   "claimId": "C03",
+   "cardIds": [
+    "k3"
+   ],
+   "quizIds": [
+    "q2"
+   ]
+  },
+  {
+   "claimId": "C04",
+   "cardIds": [
+    "k4"
+   ],
+   "quizIds": [
+    "q3"
+   ]
+  },
+  {
+   "claimId": "C05",
+   "cardIds": [
+    "k5"
+   ],
+   "quizIds": [
+    "q4"
+   ]
+  },
+  {
+   "claimId": "C06",
+   "cardIds": [
+    "k6"
+   ],
+   "quizIds": [
+    "q5"
+   ]
+  },
+  {
+   "claimId": "C07",
+   "cardIds": [
+    "k7"
+   ],
+   "quizIds": [
+    "q6"
+   ]
+  },
+  {
+   "claimId": "C08",
+   "cardIds": [
+    "k8"
+   ],
+   "quizIds": [
+    "q7"
+   ]
+  },
+  {
+   "claimId": "C09",
+   "cardIds": [
+    "k9"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C10",
+   "cardIds": [
+    "k10"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C11",
+   "cardIds": [],
+   "quizIds": [
+    "q8"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "sourceId": "marshak-earth-7e",
+   "note": "Plate rates, deep time, discharge examples"
+  },
+  {
+   "sourceId": "usgs",
+   "note": "NWIS gauge records and their limits"
+  },
+  {
+   "sourceId": "noaa-ncei",
+   "note": "Climate and tide-gauge records"
+  },
+  {
+   "sourceId": "nasa-earthdata",
+   "note": "Satellite altimetry sea-level products"
+  },
+  {
+   "sourceId": "ipcc-ar6",
+   "note": "Uncertainty treatment and assessed sea-level rates"
+  },
+  {
+   "sourceId": "iau-codata",
+   "note": "SI units and dimensional conventions"
+  },
+  {
+   "sourceId": "turcotte-schubert-3e",
+   "note": "Units, symbols, and geodynamic rate scales"
+  }
+ ],
+ "datedFacts": [
+  {
+   "fact": "IPCC AR6 assessed global mean sea-level rise at about 3.7 mm/yr for 2006-2018, faster than earlier assessed intervals; that figure is not a rate for the most recent decade alone",
+   "asOf": "2006-2018 interval, assessed in AR6 (2021)",
+   "sourceId": "ipcc-ar6"
+  }
+ ]
+}
