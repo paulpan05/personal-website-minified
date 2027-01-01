@@ -250,6 +250,7 @@ export function SignInForm({
     | 'literature'
     | 'art'
     | 'history'
+    | 'faithtech'
   /** Same-site path to land on after sign-in (validated server-side). */
   next?: string
 }) {
@@ -418,6 +419,7 @@ export function SignUpForm({
     | 'literature'
     | 'art'
     | 'history'
+    | 'faithtech'
   next?: string
 }) {
   const [name, setName] = useState('')
@@ -718,6 +720,7 @@ export function AccountPanel({
     | 'literature'
     | 'art'
     | 'history'
+    | 'faithtech'
 } = {}) {
   const router = useRouter()
   const [user, setUser] = useState<SessionUser | null | undefined>(undefined)

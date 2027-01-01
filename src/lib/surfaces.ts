@@ -86,6 +86,13 @@ export function publicSurfacesForHost(host: string): PublicSurface[] {
 			audience: "For self-learners who want to see, make, and judge art.",
 		},
 		{
+			label: "Faith Tech",
+			href: site.faithtechHref,
+			blurb:
+				"Technology in service of the church: theology of technology, Bible software, AI ethics, church media, missions, discipleship, privacy, and tentmaking.",
+			audience: "For Christians building and governing church and mission technology.",
+		},
+		{
 			label: "Apologetics",
 			href: site.apologeticsHref,
 			blurb:

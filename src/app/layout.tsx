@@ -12,6 +12,7 @@ import { headers } from 'next/headers'
 import SiteChrome from '@/components/StudyChrome/StudyChrome'
 import {
   apologeticsHomeHref,
+  faithtechHomeHref,
   biologyBaseHref,
   etchHomeHref,
   geographyHomeHref,
@@ -27,6 +28,7 @@ import {
   historyHomeHref,
   isMathHost,
   isLiteratureHost,
+  isFaithTechHost,
   isStudyHost,
   literatureHomeHref,
   isTravelHost,
@@ -289,6 +291,21 @@ export async function generateMetadata(): Promise<Metadata> {
       twitter: { card: 'summary', title: 'Art' },
     }
   }
+  if (isFaithTechHost(host)) {
+    const bare = host.split(':')[0]
+    return {
+      ...PERSONAL_METADATA,
+      metadataBase: new URL(`https://${bare}`),
+      alternates: { canonical: './' },
+      manifest: '/manifest.webmanifest',
+      title: 'Faith Tech',
+      description:
+        'Technology in service of the church: theology, Bible software, AI ethics, media, missions, discipleship, privacy, and tentmaking.',
+      robots: { index: false, follow: false },
+      openGraph: { title: 'Faith Tech', type: 'website' },
+      twitter: { card: 'summary', title: 'Faith Tech' },
+    }
+  }
   if (isStudyHost(host)) {
     return {
       ...PERSONAL_METADATA,
@@ -368,6 +385,8 @@ export default async function RootLayout({
           literatureHomeHref={literatureHomeHref(host)}
           artHost={isArtHost(host)}
           artHomeHref={artHomeHref(host)}
+          faithtechHost={isFaithTechHost(host)}
+          faithtechHomeHref={faithtechHomeHref(host)}
           travelHost={isTravelHost(host)}
           parentSite={parentSiteForHost(host)}
           mainSite={mainSiteForHost(host)}

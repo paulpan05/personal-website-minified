@@ -26,6 +26,7 @@ import {
   isHistoryHost,
   isMathHost,
   isLiteratureHost,
+  isFaithTechHost,
   isStudyHost,
   isTravelHost,
   isWritingHost,
@@ -68,6 +69,14 @@ export async function generateMetadata(): Promise<Metadata> {
       title: 'Apologetics',
       description:
         'Apologetics training for Christians: argument-shaped units, flashcards, quiz, and practice judged on accuracy and gentleness.',
+      robots: { index: false, follow: false },
+    }
+  }
+  if (isFaithTechHost(host)) {
+    return {
+      title: 'Faith Tech',
+      description:
+        'Technology in service of the church: theology, Bible software, AI ethics, media, missions, discipleship, privacy, and tentmaking.',
       robots: { index: false, follow: false },
     }
   }
@@ -191,6 +200,15 @@ export default async function Home() {
   if (isArtHost(host)) {
     const { ArtHub } = await import('@/components/Art/ArtHub')
     return <ArtHub homeHref="/" />
+  }
+  if (isFaithTechHost(host)) {
+    const { FaithTechHome } = await import('@/components/FaithTech/FaithTechApp')
+    const { FAITHTECH_SECTIONS, FAITHTECH_SUMMARIES, ROLE_PATHS, rolePathUnits } =
+      await import('@/lib/faithtech/content')
+    return (
+      <FaithTechHome homeHref="/" sections={FAITHTECH_SECTIONS} units={FAITHTECH_SUMMARIES}
+        rolePaths={ROLE_PATHS.map((r) => ({ ...r, units: rolePathUnits(r.sections) }))} />
+    )
   }
   if (isEtchHost(host)) {
     const { EtchHome } = await import('@/components/Etch/EtchApp')

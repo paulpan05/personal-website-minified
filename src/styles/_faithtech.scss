@@ -1,0 +1,19 @@
+@use 'tokens' as *;
+// Faith Tech reuses the apologetics page shell; these rules cover
+// diagrams, tables, code, scripture, cards, quiz, and practice.
+.faithtech-page {
+  textarea, input[type='text'] { width: 100%; font: inherit; }
+  video { width: 100%; max-width: 100%; }
+  .faithtech-views { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: $section-gap; }
+  .faithtech-unit-list li { margin-bottom: 0.75rem; }
+  .faithtech-diagram, .faithtech-code, .faithtech-objection, .faithtech-scripture, .faithtech-model {
+    border: 1px solid $border; border-radius: $radius; padding: $card-pad; margin: 1rem 0;
+  }
+  .faithtech-table-wrap { overflow-x: auto; }
+  table { border-collapse: collapse; min-width: 100%; }
+  th, td { border: 1px solid $border; padding: 0.4rem 0.6rem; text-align: left; }
+  pre { overflow-x: auto; max-width: 100%; }
+  .faithtech-card { display: block; width: 100%; min-height: 8rem; text-align: left; padding: $card-pad; margin: 0.5rem 0; }
+  .faithtech-option { display: block; margin: 0.4rem 0; }
+  fieldset { border: 1px solid $border; border-radius: $radius; margin: 1rem 0; min-width: 0; }
+}

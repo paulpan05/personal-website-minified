@@ -59,6 +59,10 @@ import { parentSiteForHost, surfaceForHost } from './hosts'
  *                   https://art.paulpan.net/api/auth/callback/google
  *                   and https://art.panpaul.com/api/auth/callback/google;
  *                   inert until that console setup exists)
+ *     faithtech     FAITHTECH_GOOGLE_CLIENT_ID +
+ *                   FAITHTECH_GOOGLE_CLIENT_SECRET (own project;
+ *                   redirect URIs on both faithtech hosts under /api/auth/callback/google;
+ *                   inert until console setup)
  *   (dev-serving hosts — localhost, Workers previews — use the
  *   study GOOGLE_* pair, as before.) Until BOTH of a surface's
  *   secrets are set, that surface's provider and button stay off
@@ -169,6 +173,10 @@ export function getAuthEnv(): AuthEnv {
     ),
     ART_GOOGLE_CLIENT_ID: clean(process.env.ART_GOOGLE_CLIENT_ID),
     ART_GOOGLE_CLIENT_SECRET: clean(process.env.ART_GOOGLE_CLIENT_SECRET),
+    FAITHTECH_GOOGLE_CLIENT_ID: clean(process.env.FAITHTECH_GOOGLE_CLIENT_ID),
+    FAITHTECH_GOOGLE_CLIENT_SECRET: clean(
+      process.env.FAITHTECH_GOOGLE_CLIENT_SECRET,
+    ),
   }
   try {
     const { env } = getCloudflareContext()
@@ -234,6 +242,12 @@ export function getAuthEnv(): AuthEnv {
       ART_GOOGLE_CLIENT_SECRET:
         clean(cf.ART_GOOGLE_CLIENT_SECRET) ??
         fromProcess.ART_GOOGLE_CLIENT_SECRET,
+      FAITHTECH_GOOGLE_CLIENT_ID:
+        clean(cf.FAITHTECH_GOOGLE_CLIENT_ID) ??
+        fromProcess.FAITHTECH_GOOGLE_CLIENT_ID,
+      FAITHTECH_GOOGLE_CLIENT_SECRET:
+        clean(cf.FAITHTECH_GOOGLE_CLIENT_SECRET) ??
+        fromProcess.FAITHTECH_GOOGLE_CLIENT_SECRET,
     }
   } catch {
     return fromProcess
@@ -260,6 +274,8 @@ function appNameForHost(host: string): string {
           ? 'Literature'
         : surface === 'art'
           ? 'Art'
+          : surface === 'faithtech'
+            ? 'Faith Tech'
           : 'Study Hub'
 }
 
@@ -285,7 +301,9 @@ function originForHost(host: string): string {
     h === 'literature.paulpan.net' ||
     h === 'literature.panpaul.com' ||
     h === 'art.paulpan.net' ||
-    h === 'art.panpaul.com'
+    h === 'art.panpaul.com' ||
+    h === 'faithtech.paulpan.net' ||
+    h === 'faithtech.panpaul.com'
   ) {
     return `https://${h}`
   }
@@ -393,6 +411,8 @@ export function createAuth(requestHeaders: Headers) {
       'https://literature.panpaul.com',
       'https://art.paulpan.net',
       'https://art.panpaul.com',
+      'https://faithtech.paulpan.net',
+      'https://faithtech.panpaul.com',
       originForHost(host),
     ],
     database: { db, type: 'sqlite' },

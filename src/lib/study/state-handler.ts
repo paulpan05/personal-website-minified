@@ -26,6 +26,7 @@ import {
   isHistoryHost,
   isMathHost,
   isLiteratureHost,
+  isFaithTechHost,
   isStudyHost,
 } from '@/lib/study/hosts'
 
@@ -65,6 +66,7 @@ function surfaceSectionAllowed(
   if (isMathHost(host)) return section === 'math'
   if (isBiologyHost(host)) return section === 'biology'
   if (isLiteratureHost(host)) return section === 'literature'
+  if (isFaithTechHost(host)) return section === 'faithtech'
   if (isStudyHost(host)) {
     return (
       section !== 'big-ideas' &&
@@ -74,7 +76,8 @@ function surfaceSectionAllowed(
       section !== 'math' &&
       section !== 'biology' &&
       section !== 'literature' &&
-      section !== 'art'
+      section !== 'art' &&
+      section !== 'faithtech'
     )
   }
   if (isArtHost(host)) return section === 'art'

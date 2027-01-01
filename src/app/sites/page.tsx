@@ -10,6 +10,7 @@ import {
   isEtchHost,
   isHistoryHost,
   isMathHost,
+  isFaithTechHost,
   isStudyHost,
   isTravelHost,
   isWritingHost,
@@ -55,6 +56,7 @@ export default async function SitesHubPage() {
     isHistoryHost(host) ||
     isMathHost(host) ||
     isArtHost(host) ||
+    isFaithTechHost(host) ||
     isTravelHost(host)
   ) {
     notFound()

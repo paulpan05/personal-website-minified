@@ -10,6 +10,7 @@ import {
   etchHomeHref,
   geographyHomeHref,
   artHomeHref,
+  faithtechHomeHref,
   mathHomeHref,
 } from '@/lib/study/hosts'
 
@@ -53,6 +54,8 @@ export default async function Page() {
                   ? biologyBaseHref(host)
                   : surface === 'art'
                     ? artHomeHref(host)
+                    : surface === 'faithtech'
+                      ? faithtechHomeHref(host)
                     : '/'
       }
       backLabel={
@@ -70,6 +73,8 @@ export default async function Page() {
                     ? 'Biology'
                     : surface === 'art'
                       ? 'Art'
+                      : surface === 'faithtech'
+                        ? 'Faith Tech'
                       : 'Study'
       }
       mergePrompt={!cooking}
