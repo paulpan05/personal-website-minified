@@ -7,6 +7,7 @@ import { biologySection, biologySectionData } from '@/lib/biology/registry'
 import { WritingArticle } from '@/components/Writing/WritingApp'
 import { findTrack } from '@/lib/big-ideas/tracks'
 import { findRenderablePiece } from '@/lib/writing/series'
+import { loadWritingPiece } from '@/lib/writing/unit-data'
 import { writingArticleMetadata } from '@/lib/writing/metadata'
 import { surfaceNotFoundMetadata } from '@/components/NotFound/SurfaceNotFound'
 import {
@@ -139,7 +140,8 @@ export default async function Page({
     return <EtchTrack track={track} homeHref={etchHomeHref(host)} />
   }
   if (isWritingHost(host)) {
-    const piece = findRenderablePiece(slug)
+    if (!findRenderablePiece(slug)) notFound()
+    const piece = await loadWritingPiece(slug)
     if (!piece) notFound()
     return <WritingArticle host={host} piece={piece} />
   }

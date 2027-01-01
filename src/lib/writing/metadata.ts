@@ -1,6 +1,10 @@
 import type { Metadata } from "next";
 import { isWritingHost, writingArticleHref, writingHomeHref } from "@/lib/study/hosts";
-import { SERIES_DEK, SERIES_TITLE, type WritingPiece } from "./series";
+import {
+	SERIES_DEK,
+	SERIES_TITLE,
+	type WritingPieceMeta,
+} from "./series";
 
 // Per-page Writing metadata. Canonical is self per host — the same
 // convention as the other subdomain surfaces in layout.tsx (each
@@ -43,7 +47,7 @@ export function writingIndexMetadata(host: string): Metadata {
 
 export function writingArticleMetadata(
 	host: string,
-	piece: WritingPiece | undefined,
+	piece: WritingPieceMeta | undefined,
 ): Metadata {
 	if (!piece) return writingNotFoundMetadata(host);
 	return writingPageMetadata(

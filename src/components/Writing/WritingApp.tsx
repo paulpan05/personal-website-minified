@@ -4,14 +4,15 @@ import {
 	SERIES_PUBLISHED_LABEL,
 	SERIES_TITLE,
 	WRITING_PIECES,
-	WRITING_TERMS,
 	findWritingPiece,
 	writingCrossRefSlugs,
 	writingNeighbors,
 	writingSectionId,
 	type WritingParagraph,
 	type WritingPiece,
+	type WritingTerm,
 } from "@/lib/writing/series";
+import { loadWritingSeries } from "@/lib/writing/unit-data";
 import {
 	mainSiteForHost,
 	writingArticleHref,
@@ -79,11 +80,11 @@ function SkipLink() {
  * copy). Surface terms link to that surface on the serving
  * domain; external terms link to the named site.
  */
-function WritingTerms({ host }: { host: string }) {
+function WritingTerms({ host, terms }: { host: string; terms: WritingTerm[] }) {
 	const site = mainSiteForHost(host);
 	return (
 		<dl className="writing-terms">
-			{WRITING_TERMS.map((entry) => {
+			{terms.map((entry) => {
 				const href =
 					entry.href ??
 					(entry.surface === "etch"
@@ -102,7 +103,8 @@ function WritingTerms({ host }: { host: string }) {
 	);
 }
 
-export function WritingIndex({ host }: { host: string }) {
+export async function WritingIndex({ host }: { host: string }) {
+	const { terms } = await loadWritingSeries();
 	const anchor = WRITING_PIECES.filter((piece) => piece.kind === "anchor");
 	const deepDives = WRITING_PIECES.filter(
 		(piece) => piece.kind === "deep-dive",
@@ -162,7 +164,7 @@ export function WritingIndex({ host }: { host: string }) {
 				</section>
 				<section aria-labelledby="writing-terms-heading">
 					<h2 id="writing-terms-heading">Terms used in this series</h2>
-					<WritingTerms host={host} />
+					<WritingTerms host={host} terms={terms} />
 				</section>
 			</main>
 		</>
@@ -195,7 +197,7 @@ export function WritingArticle({
 	);
 	const related = relatedSlugs
 		.map((slug) => findWritingPiece(slug))
-		.filter((p): p is WritingPiece => p?.status === "published");
+		.filter((p) => p?.status === "published");
 	return (
 		<>
 			<SkipLink />
@@ -244,7 +246,7 @@ export function WritingArticle({
 				))}
 				<details className="writing-terms-details">
 					<summary>Terms used in this series</summary>
-					<WritingTerms host={host} />
+					<WritingTerms host={host} terms={terms} />
 				</details>
 				<nav className="writing-piece-nav" aria-label="More in this series">
 					{piece.kind !== "anchor" && anchor ? (

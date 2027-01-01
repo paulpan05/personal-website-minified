@@ -246,8 +246,10 @@ Workers via OpenNext. Canonical origin:
   an auth serving host (`/sign-in`/`/account`/`/api/auth` 404
   there, no account chrome link), so no Google Cloud project.
   `/privacy` serves a Writing-specific page there (previews:
-  `/writing/privacy`); shared auth is untouched. Content is typed data in
-  `src/lib/writing/series.ts`, counts derived. Writing boundary:
+  `/writing/privacy`); shared auth is untouched. Prose ships as a static asset in
+  `public/writing-content/series.json` (metadata + pin in
+  `src/lib/writing/`, loaded server-side, never imported),
+  counts derived. Writing boundary:
   Dec 19, 2026 rule was owner-written only (agent =
   editor/researcher; Phase 0 draft-marked outline packets); on
   Dec 30, 2026 the owner superseded it for this series ("write
