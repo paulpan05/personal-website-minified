@@ -1554,7 +1554,7 @@
     },
     {
       "id": "semiconductors-doping-pn-junctions-diodes-transistors-physics-of",
-      "title": "Semiconductors: doping, p–n junctions, diodes & transistors (physics of)",
+      "title": "Semiconductors: doping, p–n junctions, diodes & transistors",
       "entry": "Silicon is a poor conductor when pure, yet adding one impurity atom in a million turns it into the material of modern electronics. The trick is control: dopants donate or accept electrons, creating mobile carriers whose density engineers can set over many orders of magnitude. Joining electron-rich and hole-rich regions creates a p-n junction that rectifies current, and adding a third terminal makes a transistor that amplifies and switches. This unit explains the physics behind those devices from band diagrams.",
       "study": [
         {

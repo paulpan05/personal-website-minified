@@ -1849,7 +1849,7 @@
   },
   {
    "id": "laser-cooling-trapping-optical-lattices-laser-safety-framing",
-   "title": "Laser cooling & trapping, optical lattices (laser safety framing)",
+   "title": "Laser cooling & trapping, optical lattices, laser safety",
    "entry": "Laser light can slow atoms from hundreds of metres per second to millimetres per second, creating the ultracold samples behind atomic clocks, quantum simulators and precision tests. This unit explains Doppler cooling, magneto-optical traps, sub-Doppler mechanisms and optical lattices. Laser safety framing is integral: cooling lasers are typically Class 3B or 4, invisible near-infrared beams can injure eyes before blink reflex, and work requires rated eyewear, beam blocks, interlocks and training. Never view beams or specular reflections directly, and treat fibre outputs as live beams.",
    "study": [
     {

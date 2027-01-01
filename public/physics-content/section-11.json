@@ -2124,7 +2124,7 @@
   },
   {
    "id": "lasers-gain-cavity-modes-threshold-beam-properties-laser-safety",
-   "title": "Lasers: gain, cavity modes, threshold, beam properties (laser safety framing)",
+   "title": "Lasers: gain, cavity modes, threshold, beam properties, laser safety",
    "entry": "A laser turns stored energy into a beam of remarkable directionality, coherence, and spectral purity by amplifying light inside an optical cavity. The same concentration of energy makes laser beams an eye and skin hazard, so this unit treats safety as part of the physics, not a footnote. It covers population inversion, gain and threshold, cavity modes, Gaussian beams, and the safe-handling rules that follow from beam properties.",
    "study": [
     {
@@ -3330,7 +3330,7 @@
   },
   {
    "id": "optical-instruments-microscopy-telescopes-spectroscopy-physics-o",
-   "title": "Optical instruments: microscopy, telescopes, spectroscopy (physics of)",
+   "title": "Optical instruments: microscopy, telescopes and spectroscopy",
    "entry": "Microscopes, telescopes, and spectrometers are the same physics — lenses, apertures, diffraction, and detectors — arranged for opposite ends of scale. Understanding them means tracking magnification, resolution, light gathering, and throughput together, because improving one usually costs another. This unit derives the governing limits for each instrument family and the detector considerations that decide what is actually recorded. Detector noise and sampling complete every design.",
    "study": [
     {

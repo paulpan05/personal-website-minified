@@ -215,6 +215,35 @@ function validateCorpus(corpus) {
       }
       if (mUnit?.accelerated) stats.accelerated += 1
       if (!unit.title?.trim()) failures.push(`${where}: empty title`)
+      // Label/body agreement: manifest label, corpus title, slug,
+      // and diagram label must describe the same unit.
+      if (mUnit && mUnit.title !== unit.title) {
+        failures.push(`${where}: manifest title disagrees with content title`)
+      }
+      if (/\((physics of|laser safety framing)\)\s*$/.test(unit.title ?? '')) {
+        failures.push(`${where}: editorial shorthand in title`)
+      }
+      const slugified = (unit.title ?? '')
+        .normalize('NFD')
+        .replace(/[\u0300-\u036f]/g, '')
+        .toLowerCase()
+        .replace(/[^a-z0-9]+/g, '-')
+        .replace(/^-|-$/g, '')
+      // Slugs drop '&', compound hyphens, and diacritics, and cap
+      // at 64 chars; compare hyphen-insensitively as a prefix.
+      const flatTitle = slugified.replace(/-/g, '')
+      const flatSlug = (unit.id ?? '').replace(/-/g, '')
+      // Legacy slugs kept for URL/R2 stability after title cleanup
+      // removed editorial shorthand from the label.
+      const LEGACY_SLUGS = new Set([
+        'optical-instruments-microscopy-telescopes-spectroscopy-physics-o',
+        'laser-cooling-trapping-optical-lattices-laser-safety-framing',
+        'semiconductors-doping-pn-junctions-diodes-transistors-physics-of',
+        'lasers-gain-cavity-modes-threshold-beam-properties-laser-safety',
+      ])
+      if (unit.id && !LEGACY_SLUGS.has(unit.id) && !flatTitle.startsWith(flatSlug)) {
+        failures.push(`${where}: slug does not derive from title`)
+      }
       if (!unit.entry?.trim()) failures.push(`${where}: empty entry`)
       if (!Array.isArray(unit.study) || unit.study.length === 0) {
         failures.push(`${where}: no study blocks`)
@@ -530,6 +559,29 @@ function selfTest(corpus) {
             }
           }
         }
+      },
+    ],
+    [
+      'editorial shorthand title',
+      (c) => {
+        c.sections[0].units[0].title += ' (physics of)'
+        c.manifest.sections[0].units[0].title = c.sections[0].units[0].title
+        c.sections[0].manifest.units[0].title = c.sections[0].units[0].title
+      },
+    ],
+    [
+      'manifest title mismatch',
+      (c) => {
+        c.manifest.sections[0].units[0].title = 'A different label entirely'
+        c.sections[0].manifest.units[0].title = 'A different label entirely'
+      },
+    ],
+    [
+      'slug not derived from title',
+      (c) => {
+        c.sections[0].units[0].id = 'zzz-unrelated-slug'
+        c.manifest.sections[0].units[0].id = 'zzz-unrelated-slug'
+        c.sections[0].manifest.units[0].id = 'zzz-unrelated-slug'
       },
     ],
     [

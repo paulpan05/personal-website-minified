@@ -1223,7 +1223,7 @@
     },
     {
      "n": 8,
-     "title": "Lasers: gain, cavity modes, threshold, beam properties (laser safety framing)",
+     "title": "Lasers: gain, cavity modes, threshold, beam properties, laser safety",
      "id": "lasers-gain-cavity-modes-threshold-beam-properties-laser-safety",
      "accelerated": false,
      "diagram": true,
@@ -1259,7 +1259,7 @@
     },
     {
      "n": 12,
-     "title": "Optical instruments: microscopy, telescopes, spectroscopy (physics of)",
+     "title": "Optical instruments: microscopy, telescopes and spectroscopy",
      "id": "optical-instruments-microscopy-telescopes-spectroscopy-physics-o",
      "accelerated": false,
      "diagram": true,
@@ -1646,7 +1646,7 @@
     },
     {
      "n": 7,
-     "title": "Laser cooling & trapping, optical lattices (laser safety framing)",
+     "title": "Laser cooling & trapping, optical lattices, laser safety",
      "id": "laser-cooling-trapping-optical-lattices-laser-safety-framing",
      "accelerated": false,
      "diagram": true,
@@ -1736,7 +1736,7 @@
     },
     {
      "n": 6,
-     "title": "Semiconductors: doping, p\u2013n junctions, diodes & transistors (physics of)",
+     "title": "Semiconductors: doping, p\u2013n junctions, diodes & transistors",
      "id": "semiconductors-doping-pn-junctions-diodes-transistors-physics-of",
      "accelerated": true,
      "diagram": true,
