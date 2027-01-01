@@ -1,0 +1,44 @@
+import type { Metadata } from 'next'
+import { headers } from 'next/headers'
+import { notFound } from 'next/navigation'
+import { LiteratureModulePage } from '@/components/Literature/LiteratureApp'
+import { literatureModule, sectionOfModule } from '@/lib/literature/content'
+import { assertLiteratureHost } from '@/lib/study/host-guard'
+import { literatureHomeHref } from '@/lib/study/hosts'
+
+export const dynamic = 'force-dynamic'
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ section: string; unit: string }>
+}): Promise<Metadata> {
+  const { unit } = await params
+  const m = literatureModule(unit)
+  return {
+    title: m ? `${m.code} · ${m.title} · Literature` : 'Literature',
+    description: m?.entry.invitation,
+    robots: { index: false, follow: false },
+  }
+}
+
+export default async function Page({
+  params,
+  searchParams,
+}: {
+  params: Promise<{ section: string; unit: string }>
+  searchParams: Promise<Record<string, string | string[] | undefined>>
+}) {
+  await assertLiteratureHost()
+  const { section, unit } = await params
+  const m = literatureModule(unit)
+  if (!m || sectionOfModule(m)?.slug !== section) notFound()
+  const tab = (await searchParams).tab
+  return (
+    <LiteratureModulePage
+      module={m}
+      homeHref={literatureHomeHref((await headers()).get('host') ?? '')}
+      initialTab={typeof tab === 'string' ? tab : undefined}
+    />
+  )
+}
