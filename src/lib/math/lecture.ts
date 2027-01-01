@@ -6,7 +6,7 @@ import {
   sanitizeUnitLectures,
   type UnitLectures,
 } from '@/lib/study/lectures'
-import { findMathUnit, isMathSectionId } from './registry'
+import { findMathUnitSummary, isMathSectionId } from './registry'
 
 /**
  * Math lecture serving (lecture-pipeline §9): objects live in the
@@ -40,7 +40,7 @@ export function parseMathLectureKey(
   file: string,
 ): MathLectureKey | null {
   if (!isMathSectionId(section)) return null
-  if (!findMathUnit(section, unitId)) return null
+  if (!findMathUnitSummary(section, unitId)) return null
   if (!(LECTURE_FILES as readonly string[]).includes(file)) return null
   const f = file as LectureFile
   return {
@@ -91,7 +91,7 @@ export function parseMathMetadataKey(
     return null
   }
   const [, section, unitId] = parts
-  if (!findMathUnit(section, unitId)) return null
+  if (!findMathUnitSummary(section, unitId)) return null
   return { section, unitId, key }
 }
 
@@ -138,7 +138,7 @@ export function normalizeMathVideoMetadata(
     for (const [unitId, tiers] of Object.entries(
       byUnit as Record<string, unknown>,
     )) {
-      if (!findMathUnit(section, unitId)) continue
+      if (!findMathUnitSummary(section, unitId)) continue
       const unit = sanitizeUnitLectures(tiers)
       if (!unit) continue
       metadata.math[section] ??= {}

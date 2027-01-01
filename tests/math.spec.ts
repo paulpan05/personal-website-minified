@@ -49,6 +49,24 @@ import { publicSurfacesForHost } from "../src/lib/surfaces";
 
 const ORIGIN = process.env.TEST_ORIGIN ?? "http://127.0.0.1:3100";
 
+// Full sections read synchronously from content files (test-only;
+// app code loads them lazy per section via unit-data.ts).
+const FULL_SECTIONS: MathSection[] = (() => {
+	const byId = new Map<string, MathSection>();
+	for (const name of readdirSync(join(process.cwd(), "src/lib/math/content")).sort()) {
+		const file = JSON.parse(readFileSync(join(process.cwd(), "src/lib/math/content", name), "utf8"));
+		const existing = byId.get(file.section.id);
+		if (!existing) {
+			byId.set(file.section.id, { ...file.section, sources: [...file.sources], units: [...file.units] });
+		} else {
+			const known = new Set(existing.sources.map((s: { id: string }) => s.id));
+			for (const s of file.sources) if (!known.has(s.id)) existing.sources.push(s);
+			existing.units.push(...file.units);
+		}
+	}
+	return [...byId.values()].sort((a, b) => a.number - b.number);
+})();
+
 test("registry: sections/units derived, ids unique, plans present", () => {
 	const counts = mathCounts();
 	expect(counts.sections).toBe(MATH_SECTIONS.length);
@@ -68,18 +86,18 @@ test("registry: sections/units derived, ids unique, plans present", () => {
 });
 
 test("content gates pass: citations, diagrams, KaTeX strict, absence", () => {
-	expect(mathContentErrors(MATH_SECTIONS)).toEqual([]);
+	expect(mathContentErrors(FULL_SECTIONS)).toEqual([]);
 });
 
 test("quiz cueing at chance", () => {
-	const cueing = quizCueing(MATH_SECTIONS);
+	const cueing = quizCueing(FULL_SECTIONS);
 	expect(cueing.total).toBeGreaterThan(0);
-	expect(quizCueingErrors(MATH_SECTIONS)).toEqual([]);
+	expect(quizCueingErrors(FULL_SECTIONS)).toEqual([]);
 });
 
 test("known-bad fixtures fail every gate class", () => {
 	const clone = (): MathSection[] =>
-		JSON.parse(JSON.stringify(MATH_SECTIONS)) as MathSection[];
+		JSON.parse(JSON.stringify(FULL_SECTIONS)) as MathSection[];
 
 	// Unresolved citation.
 	const badCite = clone();
@@ -416,7 +434,7 @@ test("rich solutions: fenced/model code blocks, inline code, bold, paragraphs", 
 	expect(listed).toContain("<p>Second.</p>");
 	// Every fenced/model-code solution in the registry renders
 	// without visible fences.
-	for (const section of MATH_SECTIONS) {
+	for (const section of FULL_SECTIONS) {
 		for (const unit of section.units) {
 			for (const item of unit.practice) {
 				const html = renderRichText(item.solution);
@@ -440,7 +458,7 @@ test("raw-TeX gate: known-bad fixtures fail, rendered math passes", () => {
 	).toEqual([]);
 	// Content gate: bad TeX in a source-note synthesis fails.
 	const clone = (): MathSection[] =>
-		JSON.parse(JSON.stringify(MATH_SECTIONS)) as MathSection[];
+		JSON.parse(JSON.stringify(FULL_SECTIONS)) as MathSection[];
 	const badSynthesis = clone();
 	badSynthesis[0].units[0].cards[0].sourceRefs = [
 		{ synthesis: "Extension to $\\definitelynotacommand{x}$ here." },
@@ -572,7 +590,7 @@ test("rendered solution: code block with indentation, no fences", async ({
 }) => {
 	// First unit (registry order) whose solution fences indented code.
 	let target: { section: string; unit: string; index: number } | null = null;
-	for (const section of MATH_SECTIONS) {
+	for (const section of FULL_SECTIONS) {
 		for (const unit of section.units) {
 			const index = unit.practice.findIndex(
 				(item) => item.solution.includes("```") && /\n {4,}\S/.test(item.solution),

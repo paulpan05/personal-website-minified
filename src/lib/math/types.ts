@@ -147,3 +147,22 @@ export interface MathSection extends MathSectionMeta {
   sources: MathSource[]
   units: MathUnit[]
 }
+
+/** Metadata-only unit summary for hub/section/plan rendering.
+ * Full unit content loads server-side per section (unit-data.ts). */
+export interface MathUnitSummary {
+  id: string
+  title: string
+  minutes: number
+  accelerated: boolean
+  prereqs: string[]
+  entry: string
+  cards: number
+  quiz: number
+  practice: number
+}
+
+export interface MathSectionSummary extends MathSectionMeta {
+  sources: MathSource[]
+  units: MathUnitSummary[]
+}

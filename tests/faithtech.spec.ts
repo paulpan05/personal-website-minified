@@ -1,6 +1,7 @@
 import { expect, test } from "@playwright/test";
 import { FAITHTECH_SECTIONS, FAITHTECH_SOURCES, FAITHTECH_SUMMARIES } from "../src/lib/faithtech/content";
-import { loadAllFaithtechUnits } from "../src/lib/faithtech/unit-data";
+import { readFileSync, readdirSync } from "node:fs";
+import { join } from "node:path";
 import { faithtechGateErrors } from "../src/lib/faithtech/gates";
 import { parseFaithtechLectureKey } from "../src/lib/faithtech/lecture";
 import { faithtechHomeHref, faithtechHostForMainHost, isAuthServingHost, isFaithTechHost, isFaithTechServingHost, mainSiteForHost } from "../src/lib/study/hosts";
@@ -21,8 +22,11 @@ test("faithtech hosts pair by domain and guard both ways", () => {
   expect(surfaces.find((s) => s.label === "Faith Tech")?.href).toBe("https://faithtech.panpaul.com");
 });
 
-test("faithtech content counts are derived and gates pass with fixtures failing", async () => {
-  const FAITHTECH_UNITS = await loadAllFaithtechUnits();
+test("faithtech content counts are derived and gates pass with fixtures failing", () => {
+  const FAITHTECH_UNITS = readdirSync(join(process.cwd(), "src/lib/faithtech"))
+    .filter((f) => f.startsWith("units-") && f.endsWith(".json"))
+    .flatMap((f) => JSON.parse(readFileSync(join(process.cwd(), "src/lib/faithtech", f), "utf8")))
+    .sort((a: { section: number; id: string }, b: { section: number; id: string }) => a.section - b.section || a.id.localeCompare(b.id));
   expect(FAITHTECH_UNITS.length).toBe(FAITHTECH_SUMMARIES.length);
   expect(FAITHTECH_UNITS.filter((u) => u.accelerated).length).toBeGreaterThan(0);
   expect(new Set(FAITHTECH_UNITS.map((u) => u.id)).size).toBe(FAITHTECH_UNITS.length);

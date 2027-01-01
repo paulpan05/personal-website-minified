@@ -7,16 +7,16 @@ import type { FaithTechUnit } from './types'
  * Dec 31, 2026). Never import this from a client component.
  */
 const SECTION_LOADERS: Record<string, () => Promise<FaithTechUnit[]>> = {
-  '1-foundations': async () => (await import('./units-1-foundations.json', { with: { type: 'json' } })).default as FaithTechUnit[],
-  '2-theology-of-technology': async () => (await import('./units-2-theology-of-technology.json', { with: { type: 'json' } })).default as FaithTechUnit[],
-  '3-bible-software-and-digital-scripture': async () => (await import('./units-3-bible-software-and-digital-scripture.json', { with: { type: 'json' } })).default as FaithTechUnit[],
-  '4-ai-ethics-and-the-theology-of-ai': async () => (await import('./units-4-ai-ethics-and-the-theology-of-ai.json', { with: { type: 'json' } })).default as FaithTechUnit[],
-  '5-church-media-and-worship-technology': async () => (await import('./units-5-church-media-and-worship-technology.json', { with: { type: 'json' } })).default as FaithTechUnit[],
-  '6-missions-technology': async () => (await import('./units-6-missions-technology.json', { with: { type: 'json' } })).default as FaithTechUnit[],
-  '7-digital-discipleship-and-formation': async () => (await import('./units-7-digital-discipleship-and-formation.json', { with: { type: 'json' } })).default as FaithTechUnit[],
-  '8-privacy-security-and-safety': async () => (await import('./units-8-privacy-security-and-safety.json', { with: { type: 'json' } })).default as FaithTechUnit[],
-  '9-product-tentmaking-and-ministry-economics': async () => (await import('./units-9-product-tentmaking-and-ministry-economics.json', { with: { type: 'json' } })).default as FaithTechUnit[],
-  '10-capstone': async () => (await import('./units-10-capstone.json', { with: { type: 'json' } })).default as FaithTechUnit[],
+  '1-foundations': async () => (await import('./units-1-foundations.json')).default as FaithTechUnit[],
+  '2-theology-of-technology': async () => (await import('./units-2-theology-of-technology.json')).default as FaithTechUnit[],
+  '3-bible-software-and-digital-scripture': async () => (await import('./units-3-bible-software-and-digital-scripture.json')).default as FaithTechUnit[],
+  '4-ai-ethics-and-the-theology-of-ai': async () => (await import('./units-4-ai-ethics-and-the-theology-of-ai.json')).default as FaithTechUnit[],
+  '5-church-media-and-worship-technology': async () => (await import('./units-5-church-media-and-worship-technology.json')).default as FaithTechUnit[],
+  '6-missions-technology': async () => (await import('./units-6-missions-technology.json')).default as FaithTechUnit[],
+  '7-digital-discipleship-and-formation': async () => (await import('./units-7-digital-discipleship-and-formation.json')).default as FaithTechUnit[],
+  '8-privacy-security-and-safety': async () => (await import('./units-8-privacy-security-and-safety.json')).default as FaithTechUnit[],
+  '9-product-tentmaking-and-ministry-economics': async () => (await import('./units-9-product-tentmaking-and-ministry-economics.json')).default as FaithTechUnit[],
+  '10-capstone': async () => (await import('./units-10-capstone.json')).default as FaithTechUnit[],
 }
 
 export async function loadFaithtechUnit(

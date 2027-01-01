@@ -38,9 +38,9 @@ export async function generateMetadata({
   const { topic, lesson: lessonId } = await params
   const host = (await headers()).get('host') ?? ''
   if (isMathHost(host)) {
-    const { findMathUnit } = await import('@/lib/math/registry')
+    const { findMathUnitSummary } = await import('@/lib/math/registry')
     const { mathUnitMetadata } = await import('@/lib/math/page-meta')
-    const loc = findMathUnit(topic, lessonId)
+    const loc = findMathUnitSummary(topic, lessonId)
     return loc
       ? mathUnitMetadata(loc.section, loc.unit)
       : surfaceNotFoundMetadata(host)
@@ -84,9 +84,9 @@ export default async function Page({
   const { topic, lesson: lessonId } = await params
   const host = (await headers()).get('host') ?? ''
   if (isMathHost(host)) {
-    const { findMathUnit } = await import('@/lib/math/registry')
+    const { loadMathUnit } = await import('@/lib/math/unit-data')
     const { MathUnitPage } = await import('@/components/Math/MathApp')
-    const loc = findMathUnit(topic, lessonId)
+    const loc = await loadMathUnit(topic, lessonId)
     if (!loc) notFound()
     return (
       <MathUnitPage section={loc.section} unit={loc.unit} basePath="" />
