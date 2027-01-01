@@ -307,14 +307,16 @@
    "title": "Transit light curves by planet size and chord",
    "kind": "plot",
    "spec": "Axes: x time from mid-transit in hours, -6 to 6; y relative flux, parts per million offset. Computed curves for period 10 days, scaled semimajor axis a/R_star = 20, quadratic limb darkening u1 = 0.3, u2 = 0.2, radius ratios 0.0092 (Earth-Sun, 84 ppm), 0.04 (Neptune-like, 1600 ppm), 0.1 (Jupiter-like, 10000 ppm, separate broken axis declared), each at impact parameters 0 and 0.8. Duration from T = (P/pi) arcsin[(R_star/a) sqrt((1+k)^2 - b^2)] (about 3.9 hours central for the smallest case); depth from k^2 with limb-darkening weighting, so the b = 0.8 chord is shorter and slightly shallower, not yet grazing. Noise band ±30 ppm per 30-minute bin.",
-   "alt": "Depth scales as radius ratio squared; higher impact parameter shortens the chord and, through limb darkening, slightly shallows the dip."
+   "caption": "Depth scales as radius ratio squared; higher impact parameter shortens the chord and, through limb darkening, slightly shallows the dip.",
+   "alt": "Schematic plot figure — Transit light curves by planet size and chord: Depth scales as radius ratio squared; higher impact parameter shortens the chord and, through limb darkening, slightly shallows the dip."
   },
   {
    "id": "d2",
    "title": "Transit probability versus orbital distance",
    "kind": "plot",
    "spec": "Axes: x semimajor axis 0.01 to 3 astronomical units, log scale; y transit probability percent, log scale. Computed line probability = R_star/a for Sun-like star, with band for stellar radius 0.5 to 1.5 solar radii. Mark 3-day, 100-day, and 1-year orbits.",
-   "alt": "Close-in planets transit often; Earth analogues almost never align, driving survey design."
+   "caption": "Close-in planets transit often; Earth analogues almost never align, driving survey design.",
+   "alt": "Schematic plot figure — Transit probability versus orbital distance: Close-in planets transit often; Earth analogues almost never align, driving survey design."
   }
  ],
  "code": {

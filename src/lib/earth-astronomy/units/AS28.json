@@ -9,7 +9,7 @@
   "AS10",
   "AS27"
  ],
- "accelerated": false,
+ "accelerated": true,
  "hours": 3.5,
  "question": "How do stellar wobble, lensing magnification, and direct light each measure a different slice of planet mass and orbit?",
  "summary": "Radial velocity and astrometry read the star's reflex motion, microlensing reads gravitational magnification by a foreground system, and direct imaging separates planet light from starlight. Each method has a distinct mass, separation, and inclination sensitivity.",
@@ -308,14 +308,16 @@
    "title": "Method sensitivity in mass-separation space",
    "kind": "plot",
    "spec": "Axes: x semimajor axis 0.01 to 100 astronomical units, log scale; y planet mass 0.1 Earth to 10 Jupiter masses, log scale. Computed radial-velocity lines from K = 28.4 m/s (Mp sin i / Jupiter mass) (P/1 year)^(-1/3) (M_star/solar mass)^(-2/3) with P from Kepler's law P^2 = a^3 for a solar-mass host, drawn at K = 1 and 0.1 m/s; microlensing band 1-10 AU peaking at 2-5 AU for mass ratios above about 10^-5; imaging region above 5 AU and above about 1 Jupiter mass for young systems (contrast near 10^-6); astrometry line for 10 microarcsecond signature at 10 parsecs, alpha = (Mp/M_star)(a/d). Bands are schematic sensitivity boundaries, not survey completeness. Shade overlap regions.",
-   "alt": "Methods tile different mass-separation regions; gaps are selection, not absence."
+   "caption": "Methods tile different mass-separation regions; gaps are selection, not absence. Schematic figure with illustrative values, not a measured dataset.",
+   "alt": "Schematic plot figure — Method sensitivity in mass-separation space: Methods tile different mass-separation regions; gaps are selection, not absence."
   },
   {
    "id": "d2",
    "title": "Microlensing light curve with planet anomaly",
    "kind": "plot",
    "spec": "Axes: x time in days, -40 to 40; y magnification 1 to 10, log scale. Computed single-lens curve A=(u²+2)/(u sqrt(u²+4)) with u from impact parameter 0.3 and Einstein time 25 days, plus a schematic planet anomaly A_total = A [1 + 0.08 exp(-(t-2 days)^2/(2 (0.64 days)^2))], an 8 percent bump of 1.5-day full width at half maximum near peak; real anomalies are caustic-shaped, not Gaussian. Error bars 1 percent photometry.",
-   "alt": "Schematic: a brief anomaly on a smooth achromatic event encodes mass ratio and projected separation."
+   "caption": "Schematic: a brief anomaly on a smooth achromatic event encodes mass ratio and projected separation. Values are illustrative, not a measured dataset.",
+   "alt": "Schematic plot figure — Microlensing light curve with planet anomaly: Schematic: a brief anomaly on a smooth achromatic event encodes mass ratio and projected separation."
   }
  ],
  "code": {

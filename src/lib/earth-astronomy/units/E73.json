@@ -4,7 +4,7 @@
  "title": "Boundary layer, land–atmosphere/ocean fluxes",
  "half": "earth",
  "sectionId": "earth-h",
- "sectionTitle": "H. Atmosphere and weather",
+ "sectionTitle": "Atmosphere and weather",
  "prereqs": [
   "E70",
   "E71"
@@ -16,12 +16,12 @@
  "entry": {
   "invitation": "Stand outside at midday and at dawn: the air touching your skin is being mixed, heated, cooled, and moistened by the ground or water beneath it.",
   "whyItMatters": "Almost all weather people feel, crops experience, and pollutants disperse through happens in this layer. Its fluxes also feed back on climate, because wet soil, dry soil, forest, and ocean return the same sunlight to the air in very different forms.",
-  "shortAnswer": "The boundary layer is the part of the atmosphere stirred directly by friction and heating at the surface, usually reaching from about 100 metres on a calm clear night to 1–2 kilometres on a sunny afternoon. Sunlight absorbed at the surface is partitioned into heating the air directly, evaporating water, warming the soil or ocean, and emitting infrared radiation. Turbulent eddies carry these fluxes upward, so temperature and humidity become nearly uniform through a daytime mixed layer, while at night cooling near the ground creates a shallow stable layer with sharp gradients. Over the ocean, evaporation and sensible heat transfer follow bulk formulas using wind speed and air–sea differences in humidity and temperature. Over land, soil moisture and vegetation strongly control the split between heating and evaporation, measured by the Bowen ratio. These fluxes set fog, low cloud, heat extremes, and the supply of moisture to storms, which is why forecast and climate models parameterise them carefully rather than resolving every eddy.",
+  "shortAnswer": "The boundary layer is the part of the atmosphere stirred directly by friction and heating at the surface, usually reaching from about 100 metres on a calm clear night to 1–2 kilometres on a sunny afternoon. Sunlight absorbed at the surface is partitioned into heating the air directly, evaporating water, warming the soil or ocean, and emitting infrared radiation. Turbulent eddies carry these fluxes upward, so potential temperature (temperature adjusted to a standard pressure) and water-vapour mixing ratio become nearly uniform through a daytime mixed layer — actual temperature still falls with height, near the dry-adiabatic rate of about 9.8 K per kilometre — while at night cooling near the ground creates a shallow stable layer with sharp gradients. Over the ocean, evaporation and sensible heat transfer follow bulk formulas using wind speed and air–sea differences in humidity and temperature. Over land, soil moisture and vegetation strongly control the split between heating and evaporation, measured by the Bowen ratio. These fluxes set fog, low cloud, heat extremes, and the supply of moisture to storms, which is why forecast and climate models parameterise them carefully rather than resolving every eddy.",
   "canSay": [
    "Daytime boundary layers are typically 1–2 km deep and well mixed; stable night layers can be under 200 m.",
    "Surface net radiation is partitioned among sensible heat, latent heat, and ground or ocean heat storage.",
    "Bulk formulas estimate ocean fluxes from wind speed and air–sea temperature and humidity differences.",
-   "Soil moisture shifts energy from evaporation toward direct heating, raising afternoon temperature."
+   "Drying soil shifts energy from evaporation toward direct heating, raising afternoon temperature; wetter soil favours evaporative cooling."
   ],
   "shouldNotClaim": [
    "That the boundary layer has one fixed depth through the day.",
@@ -107,7 +107,7 @@
      ]
     },
     {
-     "text": "The Bowen ratio compares sensible to latent heat flux. Over oceans and wet vegetation it is often below 0.5, so most energy evaporates water, whereas dry desert or parched soil can exceed 2, sending most energy into direct heating and producing much hotter, deeper, drier boundary layers.",
+     "text": "The Bowen ratio compares sensible to latent heat flux. Over oceans and wet vegetation it is often below 0.5, so most of the turbulent heat transfer evaporates water (over the ocean at midday most net radiation instead goes into storage in the upper water column), whereas dry desert or parched soil can exceed 2, sending most energy into direct heating and producing much hotter, deeper, drier boundary layers.",
      "claimIds": [
       "C03"
      ],
@@ -331,14 +331,16 @@
    "title": "Idealised diurnal boundary-layer profiles",
    "kind": "profile",
    "spec": "Idealised profiles (values chosen for illustration, not observations from a named day). Two panels sharing height axis 0-2.5 km. Potential temperature (K) and mixing ratio (g/kg) profiles: night stable layer (potential temperature surface 285 K rising to 292 K at 0.2 km, then 3 K/km; mixing ratio 6 g/kg at surface falling to 4 g/kg at 0.2 km), midday mixed layer (constant 300 K and 10 g/kg to 1.5 km, jump +4 K and -4 g/kg at cap). Mark layer depths.",
-   "alt": "Idealised profiles: daytime mixing makes potential temperature and humidity uniform to about 1.5 km, while night cooling traps a shallow stable layer near the ground."
+   "caption": "Idealised profiles: daytime mixing makes potential temperature and mixing ratio nearly uniform to about 1.5 km (actual temperature still decreases with height), while night cooling traps a shallow stable layer near the ground. Values are illustrative, not observations from a named day.",
+   "alt": "Schematic profile figure — Idealised diurnal boundary-layer profiles: daytime mixing makes potential temperature and mixing ratio nearly uniform to about 1.5 km while actual temperature falls with height; night cooling traps a shallow stable layer near the ground."
   },
   {
    "id": "d2",
    "title": "Illustrative surface energy partitioning by surface type",
    "kind": "budget",
    "spec": "Illustrative stacked bars of midday net radiation normalised to 500 W/m2 for ocean, wet forest, dry soil: sensible/latent/storage splits (10/120/370), (150/300/50), (350/50/100) W/m2; annotate Bowen ratios 0.08, 0.5, 7. Note that over ocean most midday net radiation is stored in the upper water column and released later, while evaporation continues through the day. Linear axes.",
-   "alt": "Illustrative partitioning: at midday the ocean stores most net radiation in the water column, wet land spends it mainly on evaporation, and dry land on direct heating, with much higher Bowen ratios."
+   "caption": "Illustrative partitioning: at midday the ocean stores most net radiation in the water column, wet land spends it mainly on evaporation, and dry land on direct heating, with much higher Bowen ratios. Values are illustrative, not a measured dataset.",
+   "alt": "Schematic budget figure — Illustrative surface energy partitioning by surface type: Illustrative partitioning: at midday the ocean stores most net radiation in the water column, wet land spends it mainly on evaporation, and dry land on direct heating, with much higher Bowen ratios."
   }
  ],
  "code": {

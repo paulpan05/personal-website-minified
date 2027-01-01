@@ -4,7 +4,7 @@
  "title": "Galaxy clusters: virial/X-ray/lensing mass estimators",
  "half": "astronomy",
  "sectionId": "astronomy-g",
- "sectionTitle": "G Galaxies & extragalactic",
+ "sectionTitle": "Galaxies & extragalactic",
  "prereqs": [
   "AS69"
  ],
@@ -303,14 +303,16 @@
    "title": "Mass components within r500",
    "kind": "budget",
    "spec": "Stacked bar for a cluster with M500 = 5e14 solar masses: stars 1e13 (2 percent), hot gas 6e13 (12 percent), dark matter 4.3e14 (86 percent). Linear mass axis in solar masses with percentage labels; second bar shows cosmic baryon fraction 0.156 for comparison.",
-   "alt": "Gas outweighs stars severalfold, yet both together are only about 15 percent of cluster mass."
+   "caption": "Gas outweighs stars severalfold, yet both together are only about 15 percent of cluster mass.",
+   "alt": "Schematic budget figure — Mass components within r500: Gas outweighs stars severalfold, yet both together are only about 15 percent of cluster mass."
   },
   {
    "id": "d2",
    "title": "Hydrostatic mass profile from temperature and density slopes",
    "kind": "profile",
    "spec": "Plot radius 0.1 to 2 Mpc (log) versus enclosed mass 10^13 to 10^15 solar masses (log). Series computed from M(r) = -(kT r / G mu m_p)(d ln rho/d ln r + d ln T/d ln r) with kT = 8 keV falling to 5 keV, density slope -1 to -2.5; mark r500 and r200; shaded band plus/minus 20 percent for non-thermal pressure bias.",
-   "alt": "Enclosed mass grows with radius; hydrostatic estimates carry a systematic band from non-thermal pressure."
+   "caption": "Enclosed mass grows with radius; hydrostatic estimates carry a systematic band from non-thermal pressure.",
+   "alt": "Schematic profile figure — Hydrostatic mass profile from temperature and density slopes: Enclosed mass grows with radius; hydrostatic estimates carry a systematic band from non-thermal pressure."
   }
  ],
  "code": {

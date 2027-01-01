@@ -11,11 +11,11 @@
  "accelerated": true,
  "hours": 3.0,
  "question": "What do mass and radius together reveal about interiors, and why is there a valley between rocky planets and sub-Neptunes?",
- "summary": "Mass-radius relations separate rocky, water-rich, and gas-enveloped planets only probabilistically because interiors degenerate. The radius valley near 1.5-2 Earth radii records atmospheric loss sculpting small planets over billions of years.",
+ "summary": "Mass-radius relations separate rocky, water-rich, and gas-enveloped planets only probabilistically because interiors degenerate. The radius valley near 1.5-2 Earth radii is widely interpreted as a record of atmospheric loss sculpting small planets over billions of years — a leading explanation, with formation-based alternatives still in play.",
  "entry": {
   "invitation": "Weigh a planet and measure its size and you know its average density, but not uniquely what it is made of; the pattern across many planets tells the deeper story.",
   "whyItMatters": "Interior inference decides whether a world is rock, water, or gas, and the radius valley is a fossil of atmospheric escape. Both require honest degeneracy: density constrains families of compositions, and valley location tests loss mechanisms.",
-  "shortAnswer": "Bulk density follows from mass over volume and must be compared with models at the same mass: compression raises Earth-like rocky density from 5.5 grams per cubic centimetre at Earth mass to about 7.5 at five Earth masses, so 5.5 at that mass already suggests volatiles or a low iron content, while 1 to 2 grams per cubic centimetre must hold substantial volatiles or hydrogen-helium gas. But the mapping is many-to-one: a water-rich interior, a rocky core with a thin gas envelope, and mixed compositions can share one mass and radius. Interior models therefore return probability families given priors, not a unique recipe. Across the population, radii cluster into super-Earths below about 1.5 Earth radii and sub-Neptunes above about 2, with a sparsely populated valley between. The valley's position shifts with orbital period and stellar mass in ways predicted if many sub-Neptunes lose hydrogen-helium envelopes, through stellar high-energy radiation driving photoevaporation or through core-powered mass loss from internal heat. Stripped cores become super-Earths; planets retaining envelopes stay sub-Neptunes. Distinguishing those loss mechanisms uses ages and stellar-mass dependence more than period slope, which both predict similarly, an active quantitative comparison rather than a slogan.",
+  "shortAnswer": "Bulk density follows from mass over volume and must be compared with models at the same mass: compression raises Earth-like rocky density from 5.5 grams per cubic centimetre at Earth mass to about 7.5 at five Earth masses, so 5.5 at that mass already suggests volatiles or a low iron content, while 1 to 2 grams per cubic centimetre must hold substantial volatiles or hydrogen-helium gas. But the mapping is many-to-one: a water-rich interior, a rocky core with a thin gas envelope, and mixed compositions can share one mass and radius. Interior models therefore return probability families given priors, not a unique recipe. Across the population, radii cluster into super-Earths below about 1.5 Earth radii and sub-Neptunes above about 2, with a sparsely populated valley between. The valley's position shifts with orbital period and stellar mass in ways predicted by the leading explanation, that many sub-Neptunes lose hydrogen-helium envelopes, through stellar high-energy radiation driving photoevaporation or through core-powered mass loss from internal heat. Stripped cores become super-Earths; planets retaining envelopes stay sub-Neptunes. Distinguishing those loss mechanisms uses ages and stellar-mass dependence more than period slope, which both predict similarly, an active quantitative comparison rather than a slogan.",
   "canSay": [
    "Density constrains composition families, not a unique interior recipe.",
    "The radius valley separates likely stripped cores from envelope-retaining sub-Neptunes.",
@@ -27,7 +27,7 @@
    "That every super-Earth was once a sub-Neptune.",
    "That the valley alone chooses between photoevaporation and core-powered loss."
   ],
-  "whereThisLands": "Read interiors probabilistically and the valley as population evidence for atmospheric loss, tested by how its location moves."
+  "whereThisLands": "Read interiors probabilistically and the valley as population evidence favouring atmospheric loss as the leading explanation, tested by how its location moves and against formation alternatives."
  },
  "claims": [
   {
@@ -144,8 +144,12 @@
      ],
      "sourceRefs": [
       {
+       "sourceId": "fulton-radius-gap-2017",
+       "locator": "AJ 154, 109: California-Kepler Survey radius gap"
+      },
+      {
        "sourceId": "lissauer-depater-2019",
-       "locator": "ch. on extrasolar planets: small-planet populations, radius valley, and atmospheric loss"
+       "locator": "ch. on extrasolar planets: small-planet populations"
       }
      ]
     },
@@ -155,6 +159,10 @@
       "C06"
      ],
      "sourceRefs": [
+      {
+       "sourceId": "owen-wu-photoevap-2017",
+       "locator": "ApJ 847, 29: evaporation valley model"
+      },
       {
        "sourceId": "heng-exoplanet-atmospheres",
        "locator": "topic: atmospheric escape and photoevaporation"
@@ -168,8 +176,12 @@
      ],
      "sourceRefs": [
       {
+       "sourceId": "gupta-schlichting-2019",
+       "locator": "MNRAS 487: core-powered sculpting of the valley"
+      },
+      {
        "sourceId": "lissauer-depater-2019",
-       "locator": "ch. on extrasolar planets: small-planet populations, radius valley, and atmospheric loss"
+       "locator": "ch. on extrasolar planets: loss-model comparison"
       }
      ]
     },
@@ -307,14 +319,16 @@
    "title": "Mass-radius diagram with composition curves",
    "kind": "plot",
    "spec": "Axes: x planet mass 0.3 to 30 Earth masses, log scale; y radius 0.7 to 6 Earth radii, log scale. Schematic curves (offsets illustrative, not equations of state): Earth-like rock R = M^0.27 Earth radii; water-rich R = 1.25 M^0.27; rocky core plus about 1 percent hydrogen-helium R = 1.4 M^0.27; plus about 5 percent R = 1.8 M^0.27, M in Earth masses. Illustrative points at (M,R) = (1,1), (5,1.55), (8,2.6), (6,3.2) with error bars 20 percent mass, 5 percent radius. No archive census implied.",
-   "alt": "Same mass and radius can match water-rich or gas-enveloped interiors; density gives families."
+   "caption": "Same mass and radius can match water-rich or gas-enveloped interiors; density gives families. Schematic figure with illustrative values, not a measured dataset.",
+   "alt": "Schematic plot figure — Mass-radius diagram with composition curves: Same mass and radius can match water-rich or gas-enveloped interiors; density gives families."
   },
   {
    "id": "d2",
    "title": "Radius distribution and valley shift",
    "kind": "plot",
    "spec": "Axes: x radius 0.8 to 4 Earth radii; y occurrence per star per log radius interval. Illustrative model curves, not raw counts: occurrence per log radius = A exp[-(log10(R/1.3))^2/(2×0.07^2)] + B exp[-(log10(R/2.4))^2/(2×0.10^2)] with A = 0.20, B = 0.25 for 10-day period (valley near 1.7 Earth radii), and peaks shifted to 1.25 and 2.2 with A = 0.16, B = 0.22 for 100-day period (valley near 1.6). No error bars, since normalisation is illustrative.",
-   "alt": "Illustrative bimodal radii with a period-shifting valley, as envelope-loss models predict for small planets."
+   "caption": "Illustrative bimodal radii with a period-shifting valley, as envelope-loss models predict for small planets. Values are illustrative, not a measured dataset.",
+   "alt": "Schematic plot figure — Radius distribution and valley shift: Illustrative bimodal radii with a period-shifting valley, as envelope-loss models predict for small planets."
   }
  ],
  "code": {
@@ -336,7 +350,7 @@
    "Density scales as mass over radius cubed from Earth anchor",
    "Result near 2.5 grams per cubic centimetre",
    "States water-rich and rocky-plus-gas families both remain plausible",
-   "Notes radius error cubed dominates density uncertainty"
+   "Compares fractional errors — density fractional error ≈ mass fractional error + 3 × radius fractional error — and states which dominates for the errors given, rather than assuming radius always does"
   ],
   "solution": "Density = 5.51 × 7.0 / 2.5³ = 5.51 × 7.0/15.625 ≈ 2.47 g/cm³. That is far below rocky Earth-like density, requiring substantial volatiles by volume: either a water-rich interior or a rocky core with a hydrogen-helium envelope of order a percent by mass, or a mixture. Density alone does not choose between them; atmospheric spectra and formation context are needed."
  },
@@ -508,7 +522,7 @@
   },
   {
    "id": "q2",
-   "question": "The radius valley is best interpreted as evidence for:",
+   "question": "The radius valley is best interpreted, as the leading current explanation, as evidence for:",
    "options": [
     "envelope loss sculpting small planets",
     "absence of planets below two radii",
@@ -516,7 +530,7 @@
     "a gap in telescope sensitivity"
    ],
    "answerIndex": 0,
-   "explanation": "Bimodality with period-dependent valley location matches atmospheric-loss models.",
+   "explanation": "Bimodality with period-dependent valley location matches atmospheric-loss models; formation alternatives are not excluded by the valley alone.",
    "claimIds": [
     "C05",
     "C08"
@@ -769,18 +783,30 @@
   },
   {
    "sourceId": "lissauer-depater-2019",
-   "note": "Extrasolar-planets chapter (2019, postdates the 2017 radius-valley resolution); cited for valley population, period shift and loss-model comparison"
+   "note": "Extrasolar-planets chapter (2019) for valley population context; primary valley papers cited directly"
   },
   {
    "sourceId": "ryden-peterson",
-   "note": "Occurrence, populations, solar interior and activity context"
+   "note": "Exoplanet mass–radius measurement background"
+  },
+  {
+   "sourceId": "fulton-radius-gap-2017",
+   "note": "Original radius-gap population analysis (2017)"
+  },
+  {
+   "sourceId": "owen-wu-photoevap-2017",
+   "note": "Photoevaporation valley model (2017)"
+  },
+  {
+   "sourceId": "gupta-schlichting-2019",
+   "note": "Core-powered mass-loss valley model (2019)"
   }
  ],
  "datedFacts": [
   {
    "fact": "Radius valley, resolved in 2017, near 1.5 to 2 Earth radii between super-Earth and sub-Neptune peaks for periods under about 100 days",
-   "asOf": "2019",
-   "sourceId": "lissauer-depater-2019"
+   "asOf": "2017",
+   "sourceId": "fulton-radius-gap-2017"
   },
   {
    "fact": "Photoevaporation and core-powered loss both remain candidate valley-sculpting mechanisms",

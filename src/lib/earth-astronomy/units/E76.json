@@ -4,12 +4,12 @@
  "title": "Severe convection, thunderstorms, tornadoes",
  "half": "earth",
  "sectionId": "earth-h",
- "sectionTitle": "H. Atmosphere and weather",
+ "sectionTitle": "Atmosphere and weather",
  "prereqs": [
   "E71",
   "E72"
  ],
- "accelerated": false,
+ "accelerated": true,
  "hours": 3,
  "question": "What ingredients turn an ordinary thunderstorm into a supercell, hailstorm, or tornado producer?",
  "summary": "Severe convection requires instability, moisture, lift, and vertical wind shear in combination. CAPE measures buoyant energy, shear organises rotating supercells and squall lines, and tornadoes concentrate rotation to small scales, with predictability limits that keep warnings probabilistic.",
@@ -309,14 +309,16 @@
    "title": "Supercell structure",
    "kind": "cross-section",
    "spec": "Vertical section x -20 to 20 km, z 0-14 km: rotating updraft tilted with shear, mesocyclone marked 5 km wide, anvil spreading downwind, hail core in updraft, rain shaft and downdraft behind, tornado vortex at ground beneath wall cloud; inflow arrows at surface, storm motion vector.",
-   "alt": "Shear tilts and rotates the supercell updraft, separating it from the downdraft and sustaining hail and possible tornadoes."
+   "caption": "Shear tilts and rotates the supercell updraft, separating it from the downdraft and sustaining hail and possible tornadoes.",
+   "alt": "Schematic cross-section figure — Supercell structure: Shear tilts and rotates the supercell updraft, separating it from the downdraft and sustaining hail and possible tornadoes."
   },
   {
    "id": "d2",
    "title": "Hodograph and CAPE sounding",
    "kind": "plot",
    "spec": "Left: hodograph u-v wind components m/s at 0 km (2,-6), 1 km (8,-4), 3 km (14,2), 6 km (20,10) showing turning shear, storm motion marked, helicity shading. Right: skew-T style profile temperature/dewpoint vs pressure 1000-200 hPa log, parcel path, CAPE area shaded 2500 J/kg, cap layer labelled.",
-   "alt": "Turning shear on the hodograph plus large CAPE area on the sounding mark a supercell-favourable environment."
+   "caption": "Turning shear on the hodograph plus large CAPE area on the sounding mark a supercell-favourable environment.",
+   "alt": "Schematic plot figure — Hodograph and CAPE sounding: Turning shear on the hodograph plus large CAPE area on the sounding mark a supercell-favourable environment."
   }
  ],
  "code": {

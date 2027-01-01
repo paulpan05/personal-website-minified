@@ -16,10 +16,10 @@
  "entry": {
   "invitation": "Europa, Enceladus, and their kin sit in deep cold, yet evidence points to oceans of liquid water beneath their ice.",
   "whyItMatters": "The heat source is gravity itself: giant planets flex these moons as they orbit, and friction from that flexing melts ice from below.",
-  "shortAnswer": "A moon in an eccentric orbit is stretched by its planet's tides by varying amounts around each orbit; the flexing dissipates energy as internal heat. Io shows the extreme, resurfaced by silicate volcanism, while icy moons dissipate enough heat to maintain subsurface oceans beneath ice shells kilometres to tens of kilometres thick. Eccentricity would damp away without forcing, so resonances sustain it: Europa, Io, and Ganymede are locked in a 4:2:1 Laplace resonance, and Enceladus is forced by Dione. Oceans are detected indirectly: Jupiter's varying magnetic field induces currents in Europa's conductive salty ocean, detected by Galileo; Cassini found Enceladus spraying ocean water through south-polar fractures; gravity and libration measurements constrain ice-shell thickness. These oceans, with water, chemistry, and energy, are prime places to search for habitable conditions beyond Earth. Ocean moons are now leading targets in the search for habitable environments, precisely because tidal heating can sustain liquid water far outside the Sun's habitable zone, provided chemistry and energy gradients cooperate.",
+  "shortAnswer": "A moon in an eccentric orbit is stretched by its planet's tides by varying amounts around each orbit; the flexing dissipates energy as internal heat. Io shows the extreme, resurfaced by silicate volcanism, while icy moons dissipate enough heat to maintain subsurface oceans beneath ice shells kilometres to tens of kilometres thick. Eccentricity would damp away without forcing, so resonances sustain it: Io, Europa, and Ganymede are locked in the Laplace resonance, with mean motions in 4:2:1 ratio (orbital periods 1:2:4), and Enceladus is forced by Dione. Oceans are detected indirectly: Jupiter's varying magnetic field induces currents in Europa's conductive salty ocean, detected by Galileo; Cassini found Enceladus spraying ocean water through south-polar fractures; gravity and libration measurements constrain ice-shell thickness. These oceans, with water, chemistry, and energy, are prime places to search for habitable conditions beyond Earth. Ocean moons are now leading targets in the search for habitable environments, precisely because tidal heating can sustain liquid water far outside the Sun's habitable zone, provided chemistry and energy gradients cooperate.",
   "canSay": [
    "Tidal flexing in eccentric orbits heats icy moons from within.",
-   "Resonances sustain the eccentricities that tidal heating requires.",
+   "Resonances sustain the eccentricities that eccentricity-driven synchronous tidal heating requires; obliquity tides and asynchronous rotation can also heat a moon without eccentricity forcing.",
    "Magnetic induction reveals conductive subsurface oceans.",
    "Enceladus plumes sample ocean water directly."
   ],
@@ -33,7 +33,7 @@
  "claims": [
   {
    "id": "C01",
-   "claim": "Tidal heating scales steeply with eccentricity, moon radius, and inverse orbital distance."
+   "claim": "Synchronous eccentricity tidal heating scales as e² R⁵ n / a⁶ (mean motion n included), an overall a^-15/2 distance dependence at fixed dissipation parameters."
   },
   {
    "id": "C02",
@@ -53,7 +53,7 @@
   },
   {
    "id": "C06",
-   "claim": "Ganymede, Callisto, Titan, and Triton have varying evidence for subsurface oceans or layers."
+   "claim": "Ganymede, Callisto, Titan, and Triton have varying evidence for subsurface oceans or layers; for Titan a 2025 Cassini reanalysis argues against a global ocean."
   },
   {
    "id": "C07",
@@ -78,7 +78,7 @@
    "title": "Tidal heating: gravity as furnace",
    "bullets": [
     {
-     "text": "Tidal heating arises because a moon on an eccentric orbit experiences varying tidal stretch: closer to the planet it is pulled into a more elongated shape, farther away it relaxes. If the interior is not perfectly elastic, flexing lags the forcing and mechanical energy converts to heat, at a rate scaling with eccentricity squared, radius to the fifth power, and inverse sixth power of orbital distance for a simple model.",
+     "text": "Tidal heating arises because a moon on an eccentric orbit experiences varying tidal stretch: closer to the planet it is pulled into a more elongated shape, farther away it relaxes. If the interior is not perfectly elastic, flexing lags the forcing and mechanical energy converts to heat, at a rate given for a synchronous moon at low eccentricity by P = (21/2)(k₂/Q) G M_p² R⁵ n e² / a⁶, where n is the orbital mean motion: eccentricity squared, radius to the fifth power, mean motion to the first power, and inverse sixth power of orbital distance. Because n itself falls as a^-3/2 for a given planet, the overall distance dependence at fixed dissipation parameters is a^-15/2, steeper than the a^-6 factor alone suggests.",
      "claimIds": [
       "C01"
      ],
@@ -168,7 +168,7 @@
      ]
     },
     {
-     "text": "Libration and gravity test for hidden liquid: a shell decoupled from the core by an ocean librates with larger forced amplitude than a solid-coupled shell, as Enceladus does, and gravity harmonics and tidal response constrain how mass and rigidity are layered. Titan's gravity and rotation indicate an ocean beneath ice tens of kilometres thick; Callisto's induction signal suggests a possible ocean despite its ancient cratered surface.",
+     "text": "Libration and gravity test for hidden liquid: a shell decoupled from the core by an ocean librates with larger forced amplitude than a solid-coupled shell, as Enceladus does, and gravity harmonics and tidal response constrain how mass and rigidity are layered. Titan's large tidal response was long read as an ocean beneath ice tens of kilometres thick, but a 2025 reanalysis of Cassini radiometric data found strong tidal dissipation (Q ≈ 5, about 3–4 TW) that a global ocean would suppress, favouring instead a slushy high-pressure ice layer with melt pockets — Titan's ocean is now contested, not established; Callisto's induction signal suggests a possible ocean despite its ancient cratered surface.",
      "claimIds": [
       "C06",
       "C08"
@@ -181,6 +181,10 @@
       {
        "sourceId": "lissauer-depater-2019",
        "locator": "ch. on libration and gravity constraints"
+      },
+      {
+       "sourceId": "petricca-titan-2025",
+       "locator": "Nature 648, 556–561 (2025): Titan tidal dissipation precludes a subsurface ocean"
       }
      ]
     }
@@ -227,7 +231,7 @@
      ]
     },
     {
-     "text": "Radiogenic heating in rocky cores scales with moon mass and composition; for Europa it contributes of order 10^11 watts, comparable to tidal estimates. Small moons such as Enceladus have little radiogenic heat, making their activity almost purely tidal and therefore sensitive to resonance history.",
+     "text": "Radiogenic heating in rocky cores scales with moon mass and composition; for Europa it contributes of order 10^11 watts — about an order of magnitude below the roughly 10^12 watts implied by a 0.05 W/m^2 tidal flux averaged over Europa's whole surface, so tidal heating dominates Europa's budget in that estimate. Small moons such as Enceladus have little radiogenic heat, making their activity almost purely tidal and therefore sensitive to resonance history.",
      "claimIds": [
       "C07"
      ],
@@ -301,33 +305,35 @@
    "id": "d1",
    "title": "Tidal heating scaling across moons",
    "kind": "plot",
-   "spec": "Log-log plot: x orbital distance in planetary radii 4-30, y tidal heat flux W/m^2 (log 10^-4 to 10). Points Io about 2, Europa about 0.05 (range bar), Enceladus south polar terrain about 0.2 local average, Ganymede and Titan lower with uncertainty bars; annotate eccentricity values.",
-   "alt": "Heating falls steeply with distance; resonances keep eccentricities, and oceans, alive."
+   "spec": "Log-log plot: x orbital distance in planetary radii 4-30, y tidal heat flux W/m^2 (log 10^-4 to 10). Points Io about 2, Europa about 0.05 (range bar), Enceladus south-polar terrain about 0.2 as a LOCAL average over the south-polar terrain only (labelled local, not a global mean; the other moons are global averages), Ganymede and Titan lower with uncertainty bars; annotate eccentricity values.",
+   "caption": "Tidal heat flux against orbital distance for Io, Europa, Enceladus, Ganymede, and Titan. Enceladus is plotted as a local south-polar average, while the other moons are global averages — the two are not directly comparable. Heating falls steeply with distance; resonances keep eccentricities, and oceans, alive. Values are schematic with uncertainty ranges.",
+   "alt": "Schematic plot figure — Tidal heating scaling across moons: heat flux falls steeply with orbital distance, with Enceladus shown as a local south-polar average rather than a global mean."
   },
   {
    "id": "d2",
    "title": "Ice shell and ocean cross-sections",
    "kind": "cross-section",
    "spec": "Cross-sections of Europa and Enceladus to scale: ice shell thickness ranges, ocean depth, rocky core, plume at Enceladus south pole, induced magnetic field lines at Europa; annotate shell thickness uncertainty ranges in km.",
-   "alt": "Oceans hide under ice shells whose thickness balances heating against conduction."
+   "caption": "Oceans hide under ice shells whose thickness balances heating against conduction.",
+   "alt": "Schematic cross-section figure — Ice shell and ocean cross-sections: Oceans hide under ice shells whose thickness balances heating against conduction."
   }
  ],
  "practice": {
   "title": "Scaling tidal heating between moons",
-  "prompt": "Given: tidal heat flux scales as F ∝ e^2 R^3 / a^6 in this simplified exercise (per unit area, same interior properties), with e eccentricity, R moon radius, a orbital distance. Moon A: e=0.010, R=1,560 km, a=671,000 km, measured F=0.05 W/m^2. Moon B: e=0.005, R=2,630 km, a=1,070,000 km. (a) Compute F for Moon B. (b) Which factor dominates the difference? (c) State two reasons real moons deviate from this scaling.",
+  "prompt": "Given: the tidal heat flux per unit area scales as F ∝ e^2 R^3 n / a^6 for moons with the same interior properties, where n is the mean motion; since n ∝ a^-3/2 for moons of one planet, F ∝ e^2 R^3 / a^(15/2). Here e is eccentricity, R moon radius, a orbital distance. Moon A: e=0.010, R=1,560 km, a=671,000 km, measured F=0.05 W/m^2. Moon B: e=0.005, R=2,630 km, a=1,070,000 km. (a) Compute F for Moon B. (b) Which factor dominates the difference? (c) State two reasons real moons deviate from this scaling.",
   "checker": {
    "type": "numeric",
-   "expected": 0.0036,
-   "tolerance": 0.0008,
+   "expected": 0.0018,
+   "tolerance": 0.0004,
    "unit": "W/m^2 tidal heat flux of Moon B"
   },
   "rubric": [
    "Scaling ratio computed factor by factor",
-   "Dominant factor identified from exponents",
+   "Dominant factor identified by comparing the numerical factor ratios, not the exponents alone",
    "Result stated with units and comparison to Moon A",
    "Real-world deviations tied to rheology or resonance history"
   ],
-  "solution": "(a) Ratio F_B/F_A = (0.005/0.010)^2 × (2630/1560)^3 × (671/1070)^6 = 0.25 × 4.80 × 0.061 ≈ 0.073. So F_B ≈ 0.05 × 0.073 ≈ 0.0037 W/m^2, about 0.0036 W/m^2. (b) The distance factor, a^-6, dominates, overwhelming Moon B's larger radius. (c) Real interiors differ in rheology and melt fraction, changing dissipation efficiency by orders of magnitude; heating location, ice shell versus rocky core, and time-variable eccentricity from resonance evolution also break the simple scaling."
+  "solution": "(a) Ratio F_B/F_A = (0.005/0.010)^2 × (2630/1560)^3 × (671/1070)^(15/2) = 0.25 × 4.80 × 0.030 ≈ 0.036. So F_B ≈ 0.05 × 0.036 ≈ 0.0018 W/m^2. The a^(15/2) combines the a^6 tidal-amplitude factor with the mean motion n ∝ a^-3/2: the more distant moon is also flexed less often. (b) Compare the three numerical factors: eccentricity contributes 0.25, radius 4.80, and distance 0.030. The distance factor is the largest change, overwhelming Moon B's larger radius; dominance is decided by these ratios, not by the exponents alone. (c) Real interiors differ in rheology and melt fraction, changing dissipation efficiency by orders of magnitude; heating location, ice shell versus rocky core, and time-variable eccentricity from resonance evolution also break the simple scaling."
  },
  "cards": [
   {
@@ -559,15 +565,15 @@
   },
   {
    "id": "q5",
-   "question": "In the scaling F ∝ e^2 R^3 / a^6, doubling orbital distance changes heating by:",
+   "question": "For moons of one planet, tidal heat flux scales as F ∝ e^2 R^3 / a^(15/2) once the mean motion n ∝ a^-3/2 is included. Doubling orbital distance changes heating by:",
    "options": [
-    "A factor of 2",
-    "A factor of 8",
-    "A factor of 64 downward",
+    "A factor of 2 downward",
+    "A factor of 8 downward",
+    "A factor of about 181 downward",
     "No change if eccentricity is fixed"
    ],
    "answerIndex": 2,
-   "explanation": "a^-6 gives 2^-6 = 1/64.",
+   "explanation": "a^-(15/2) gives 2^-(15/2) ≈ 1/181: the a^-6 tidal factor times the slower flexing rate n ∝ a^-3/2. Dropping n would give only 1/64.",
    "claimIds": [
     "C01"
    ],
@@ -746,6 +752,10 @@
   {
    "sourceId": "carroll-ostlie-2e",
    "note": "General astrophysics background for definitions and order-of-magnitude checks"
+  },
+  {
+   "sourceId": "petricca-titan-2025",
+   "note": "Titan tidal dissipation reanalysis arguing against a global ocean (2025)"
   }
  ],
  "datedFacts": [
@@ -761,5 +771,5 @@
   }
  ],
  "code": null,
- "codeNaReason": "Registry marks AS22 diagram-only (D); the practice is a hand tidal-heating scaling calculation with worked-calculation layout in place of runnable code."
+ "codeNaReason": "The quantitative work here is a hand hand tidal-heating scaling calculation in the practice problem; the diagrams carry the geometry and scaling."
 }

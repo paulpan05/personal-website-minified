@@ -323,14 +323,16 @@
    "title": "GW170817 multi-messenger timeline",
    "kind": "timeline",
    "spec": "x: log time since merger (s) from 10^-1 to 10^8, log scale declared; merger t = 0 shown as a labelled origin arrow at the left edge, not as a point on the log axis; markers: GRB 170817A +1.7 s, kilonova found about 11 h (about 4 x 10^4 s), X-ray/radio rise to about 150 d (about 1.3 x 10^7 s), VLBI motion about 230 d (about 2.0 x 10^7 s); annotate messenger and facility class for each; values as reported for the 2017 event.",
-   "alt": "Waves, gamma rays, kilonova, and afterglow arrived on timescales from seconds to months."
+   "caption": "Waves, gamma rays, kilonova, and afterglow arrived on timescales from seconds to months.",
+   "alt": "Schematic timeline figure \u2014 GW170817 multi-messenger timeline: Waves, gamma rays, kilonova, and afterglow arrived on timescales from seconds to months."
   },
   {
    "id": "d2",
    "title": "Kilonova colour evolution schematic",
    "kind": "spectrum",
    "spec": "x: wavelength 300 to 2500 nm, log scale declared; y: relative flux (arbitrary units); curves at 1 d (blue peak), 3 d (intermediate), 7 d (red/infrared peak) computed as blackbody-like curves with falling temperature 8000 K to 3000 K plus high red opacity; label schematic, broad features not shown.",
-   "alt": "The kilonova reddened within days as lanthanide-rich ejecta dominated, unlike ordinary supernovae."
+   "caption": "The kilonova reddened within days as lanthanide-rich ejecta dominated, unlike ordinary supernovae. Schematic figure with illustrative values, not a measured dataset.",
+   "alt": "Schematic spectrum figure \u2014 Kilonova colour evolution schematic: The kilonova reddened within days as lanthanide-rich ejecta dominated, unlike ordinary supernovae."
   }
  ],
  "code": null,
@@ -837,5 +839,5 @@
    "sourceId": "dodelson-schmidt-3e"
   }
  ],
- "codeNaReason": "Registry marks AS91 diagram-only (D); the quantitative work is the delay/speed-constraint calculation in practice, and waveform analysis is covered in AS89."
+ "codeNaReason": "The quantitative work here is the delay/speed-constraint calculation in the practice problem; waveform analysis is covered in AS89."
 }

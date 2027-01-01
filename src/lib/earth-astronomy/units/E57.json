@@ -4,7 +4,7 @@
  "title": "Ice sheets, mass balance, sea-level contribution",
  "half": "earth",
  "sectionId": "earth-f",
- "sectionTitle": "F. Hydrology, groundwater, cryosphere",
+ "sectionTitle": "Hydrology, groundwater, cryosphere",
  "prereqs": [
   "E47",
   "E56"
@@ -300,14 +300,16 @@
    "title": "Mass-balance components",
    "kind": "budget",
    "spec": "Bar budget gigatonnes per year, Greenland 2010-2019 average consistent with the assessed net loss: accumulation +700, melt runoff -500, discharge -443, net -243 Gt/yr with uncertainty whiskers 40 Gt on each component term; annotate net equals about 0.67 mm/yr sea level. Component split is rounded and illustrative; the net is the AR6-assessed rate.",
-   "alt": "Net loss is a small residual of large opposing fluxes."
+   "caption": "Net loss is a small residual of large opposing fluxes. Schematic figure with illustrative values, not a measured dataset.",
+   "alt": "Schematic budget figure — Mass-balance components: Net loss is a small residual of large opposing fluxes."
   },
   {
    "id": "d2",
    "title": "Grounding-line retreat on reverse slope",
    "kind": "cross-section",
    "spec": "Cross-section 0-100 km inland, bed elevation -800 to 500 m, sea level datum: grounded ice thinning toward grounding line, floating shelf beyond, bed deepening inland, arrows showing retreat into thicker ice and increased discharge; stable case on seaward-deepening bed inset.",
-   "alt": "Retreat into deeper, thicker ice can sustain itself; bed slope decides."
+   "caption": "Retreat into deeper, thicker ice can sustain itself; bed slope decides.",
+   "alt": "Schematic cross-section figure — Grounding-line retreat on reverse slope: Retreat into deeper, thicker ice can sustain itself; bed slope decides."
   }
  ],
  "code": {

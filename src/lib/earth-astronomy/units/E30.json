@@ -4,7 +4,7 @@
  "title": "Geomagnetic field, paleomagnetism, reversals",
  "half": "earth",
  "sectionId": "earth-c",
- "sectionTitle": "C. Structure, tectonics, solid-Earth geophysics",
+ "sectionTitle": "Structure, tectonics, solid-Earth geophysics",
  "prereqs": [
   "E24",
   "E29"
@@ -299,14 +299,16 @@
    "title": "Dipole field geometry and inclination",
    "kind": "profile",
    "spec": "Earth circle with tilted dipole axis about 10 degrees from rotation axis, field lines looping pole to pole, surface points at latitudes 0, 30, 60 degrees with inclination arrows 0, 49, 74 degrees computed from tan I = 2 tan latitude. Labels for declination and inclination at one site.",
-   "alt": "Inclination steepens with latitude in a dipole field, letting rocks record paleolatitude."
+   "caption": "Inclination steepens with latitude in a dipole field, letting rocks record paleolatitude.",
+   "alt": "Schematic profile figure \u2014 Dipole field geometry and inclination: Inclination steepens with latitude in a dipole field, letting rocks record paleolatitude."
   },
   {
    "id": "d2",
    "title": "Geomagnetic polarity timescale excerpt",
    "kind": "timeline",
    "spec": "Horizontal time axis 0 to 10 Ma before present, black bars normal polarity, white bars reversed, bar widths proportional to chron durations, Brunhes normal chron 0 to 0.773 Ma labelled, Matuyama reversed with subchrons. Note irregular interval lengths.",
-   "alt": "Reversal intervals are irregular, from tens of thousands to millions of years."
+   "caption": "Reversal intervals are irregular, from tens of thousands to millions of years.",
+   "alt": "Schematic timeline figure \u2014 Geomagnetic polarity timescale excerpt: Reversal intervals are irregular, from tens of thousands to millions of years."
   }
  ],
  "code": {

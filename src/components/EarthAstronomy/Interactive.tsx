@@ -8,7 +8,7 @@ import {
 } from 'react'
 import type { SectionContext } from '@/components/Study/StudySection'
 import type {
-  EarthAstronomyUnit,
+  UnitInteractiveData,
   UnitSummary,
 } from '@/lib/earth-astronomy/types'
 import { EarthAstronomyLecturePlayer } from './LecturePlayer'
@@ -24,7 +24,8 @@ import {
  * lists with progress status, and the unit page's interactive layer
  * (progress controls, lecture, practice, flashcards, quiz). Reading
  * content is server-rendered and passed in as children; only the
- * single unit (or slim summaries) crosses to the client.
+ * slim interactive slice of the unit (practice/cards/quiz) or slim
+ * summaries cross to the client.
  */
 
 export function unitHref(basePath: string, unit: UnitSummary): string {
@@ -141,7 +142,7 @@ export function UnitInteractive({
   unit,
   children,
 }: {
-  unit: EarthAstronomyUnit
+  unit: UnitInteractiveData
   children: ReactNode
 }) {
   const { ctx, error } = useEarthAstronomyState()
@@ -162,7 +163,7 @@ function ProgressControls({
   unit,
   ctx,
 }: {
-  unit: EarthAstronomyUnit
+  unit: UnitInteractiveData
   ctx: SectionContext | null
 }) {
   const status = unitStatus(ctx, unit.id)
@@ -218,7 +219,7 @@ function Practice({
   unit,
   ctx,
 }: {
-  unit: EarthAstronomyUnit
+  unit: UnitInteractiveData
   ctx: SectionContext | null
 }) {
   const practice = unit.practice
@@ -227,6 +228,7 @@ function Practice({
   const [checked, setChecked] = useState<boolean[]>(() =>
     practice.rubric.map(() => false),
   )
+  const [showRubric, setShowRubric] = useState(false)
   const [showSolution, setShowSolution] = useState(false)
   const [hydrated, setHydrated] = useState(false)
   if (ctx && !hydrated) {
@@ -313,6 +315,23 @@ function Practice({
             : 'Not yet — recheck the inputs, units, and arithmetic, or reveal the worked solution.'}
         </p>
       )}
+      {/* Staged like Study rubric practice: attempt first, rubric (which
+          names expected values) only on explicit reveal, worked
+          solution behind its own reveal. */}
+      {!showRubric && (
+        <p className="ea-actions">
+          <button
+            type="button"
+            className="ea-button ea-button-ghost"
+            aria-expanded={showRubric}
+            onClick={() => setShowRubric(true)}
+          >
+            Reveal rubric to self-check
+          </button>
+        </p>
+      )}
+      {showRubric && (
+        <>
       <h3>Self-check against the rubric</h3>
       <ul className="ea-rubric">
         {practice.rubric.map((criterion, i) => (
@@ -332,6 +351,8 @@ function Practice({
         {checked.filter(Boolean).length} of {practice.rubric.length} criteria
         checked
       </p>
+        </>
+      )}
       <p className="ea-actions">
         <button
           type="button"
@@ -358,7 +379,7 @@ function Flashcards({
   unit,
   ctx,
 }: {
-  unit: EarthAstronomyUnit
+  unit: UnitInteractiveData
   ctx: SectionContext | null
 }) {
   const [index, setIndex] = useState(0)
@@ -487,7 +508,7 @@ function Quiz({
   unit,
   ctx,
 }: {
-  unit: EarthAstronomyUnit
+  unit: UnitInteractiveData
   ctx: SectionContext | null
 }) {
   const [answers, setAnswers] = useState<Record<string, number>>({})

@@ -8,7 +8,7 @@
  "prereqs": [
   "E03"
  ],
- "accelerated": false,
+ "accelerated": true,
  "hours": 3,
  "question": "Why do long ocean swells outrun short chop, and why do waves steepen and break as they reach shore?",
  "summary": "Gravity waves disperse because phase speed depends on wavelength in deep water, sorting storm waves into swell. In shallow water speed depends on depth, so waves shoal, refract, steepen, and break when particle motion and height exceed stability limits, delivering energy to coasts.",
@@ -307,14 +307,16 @@
    "title": "Dispersion curves",
    "kind": "plot",
    "spec": "Computed plot: x-axis period 2-20 s, y-axis phase speed and group velocity 0-35 m/s; deep-water c=gT/(2pi), cg=c/2; shallow-water curves for h=10 m and h=50 m from omega^2=gk tanh(kh) solved numerically; annotate 10 s deep-water wavelength 156 m. Linear axes.",
-   "alt": "Longer-period waves travel faster in deep water, while shallow-water speed is capped by depth."
+   "caption": "Longer-period waves travel faster in deep water, while shallow-water speed is capped by depth.",
+   "alt": "Schematic plot figure \u2014 Dispersion curves: Longer-period waves travel faster in deep water, while shallow-water speed is capped by depth."
   },
   {
    "id": "d2",
    "title": "Shoaling cross-section",
    "kind": "cross-section",
    "spec": "Computed section: x-axis distance offshore 0-500 m, depth profile from 20 m to 0 m linear beach slope 0.04; wave height from shoaling coefficient Ks=(cg0/cg)^0.5 with initial H=1 m, T=10 s, capped by breaking H=0.78h; plot height in metres on secondary axis and wavelength shortening; mark breaking point. Linear axes.",
-   "alt": "As depth falls, wavelength shortens and height grows until depth-limited breaking dissipates energy."
+   "caption": "As depth falls, wavelength shortens and height grows until depth-limited breaking dissipates energy.",
+   "alt": "Schematic cross-section figure \u2014 Shoaling cross-section: As depth falls, wavelength shortens and height grows until depth-limited breaking dissipates energy."
   }
  ],
  "code": {

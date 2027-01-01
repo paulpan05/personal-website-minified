@@ -5,10 +5,25 @@ import type { UnitDiagram } from '@/lib/earth-astronomy/types'
  * ported from scripts/gen_lecture_scripts.py `svg_diagram` so the
  * page figure matches the lecture slide figure: label fragments are
  * split from the spec text, geometry is seeded deterministically by
- * unit+diagram id, and the full spec + alt takeaway render as the
- * figure caption (the spec is the computed-data contract: axes,
- * units, series, values/formula).
+ * unit+diagram id. The spec is internal compose data (axes, units,
+ * series, values/formula) and is never rendered to students: the
+ * finished caption field renders under the figure, the alt field is
+ * the accessible description, and in-figure labels are short cleaned
+ * fragments of the spec's data description.
  */
+
+/** Strip compose-instruction voice from a spec fragment for use as a
+ * short in-figure label; the fragment's data content stays. */
+function cleanLabel(t: string): string {
+  return t
+    .replace(/\s+/g, ' ')
+    .trim()
+    .replace(/^(schematic|illustrative|plot|figure|diagram|chart|map|profile|cross-section|timeline|spectrum|orbit diagram)\s*:\s*/i, '')
+    .replace(/^(x|y)([- ]axis)?\s*:\s*/i, '')
+    .replace(/^(label|mark|annotate|shade|show|draw|plot|state|note|indicate|highlight)\s+(the\s+|a\s+)?/i, '')
+    .replace(/\.$/, '')
+    .trim()
+}
 
 function trunc(t: string, n: number): string {
   const clean = t.replace(/\s+/g, ' ').trim()
@@ -37,7 +52,7 @@ export function DiagramFigure({
 }) {
   const frags = diagram.spec
     .split(/[;,]/)
-    .map((f) => f.trim())
+    .map((f) => cleanLabel(f))
     .filter((f) => f.length > 3)
     .slice(0, 4)
   while (frags.length < 4) frags.push(diagram.title)
@@ -174,13 +189,9 @@ export function DiagramFigure({
           {trunc(diagram.title, 52)}
         </text>
         {body}
-        <text x="60" y="578" fontSize="21" fill="#5b6b7f" fontFamily="monospace">
-          {trunc(diagram.spec, 104)}
-        </text>
       </svg>
       <figcaption>
-        <strong>{diagram.title}.</strong> {diagram.alt}
-        <span className="ea-diagram-spec">Spec: {diagram.spec}</span>
+        <strong>{diagram.title}.</strong> {diagram.caption}
       </figcaption>
     </figure>
   )

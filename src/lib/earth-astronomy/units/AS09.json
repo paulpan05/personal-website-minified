@@ -325,14 +325,16 @@
    "title": "Colour-colour diagram with reddening vector",
    "kind": "plot",
    "spec": "x B-V -0.4 to 2.0, y U-B -1.2 to 2.0; stellar locus curve O to M; reddening arrow slope E(U-B)/E(B-V) about 0.72 length E(B-V)=0.5; mark Sun.",
-   "alt": "Dust moves stars along a known vector away from intrinsic locus."
+   "caption": "Dust moves stars along a known vector away from intrinsic locus.",
+   "alt": "Schematic plot figure — Colour-colour diagram with reddening vector: Dust moves stars along a known vector away from intrinsic locus."
   },
   {
    "id": "d2",
    "title": "Distance modulus versus distance",
    "kind": "plot",
    "spec": "x distance pc log 10-1e5, y m-M 0-20 from 5log(d/10); second curve plus A=1 mag extinction; annotate 10 pc modulus 0, 1 kpc modulus 10.",
-   "alt": "Extinction shifts modulus upward, inflating naive distances."
+   "caption": "Extinction shifts modulus upward, inflating naive distances.",
+   "alt": "Schematic plot figure — Distance modulus versus distance: Extinction shifts modulus upward, inflating naive distances."
   }
  ],
  "practice": {

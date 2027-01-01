@@ -4,12 +4,12 @@
  "title": "Crustal composition, geochemical reservoirs",
  "half": "earth",
  "sectionId": "earth-b",
- "sectionTitle": "B. Minerals, rocks, petrology",
+ "sectionTitle": "Minerals, rocks, petrology",
  "prereqs": [
   "E09",
   "E12"
  ],
- "accelerated": false,
+ "accelerated": true,
  "hours": 3,
  "question": "What is the crust made of, and how do reservoirs exchange elements?",
  "summary": "Continental crust is andesitic on average, oceanic crust basaltic, and both are extracted from mantle reservoirs. Mass balance and isotope tracers track differentiation, recycling and residence times.",
@@ -308,14 +308,16 @@
    "title": "Reservoir box and flux diagram",
    "kind": "budget",
    "spec": "Boxes: depleted mantle, continental crust, sediment, ocean, atmosphere with inventories labelled; arrows subduction, arc magmatism, weathering, burial with flux orders of magnitude; note steady-state assumption",
-   "alt": "Inventories and fluxes together give residence times and recycling rates."
+   "caption": "Inventories and fluxes together give residence times and recycling rates.",
+   "alt": "Schematic budget figure \u2014 Reservoir box and flux diagram: Inventories and fluxes together give residence times and recycling rates."
   },
   {
    "id": "d2",
    "title": "Crust composition comparison",
    "kind": "profile",
    "spec": "Two columns depth 0-45 km: oceanic 7 km basalt/gabbro density 2.9, continental 38 km upper granitic/lower mafic density 2.7; silica wt% profile beside each",
-   "alt": "Thickness, density and silica contrast explains elevation and longevity differences."
+   "caption": "Thickness, density and silica contrast explains elevation and longevity differences.",
+   "alt": "Schematic profile figure \u2014 Crust composition comparison: Thickness, density and silica contrast explains elevation and longevity differences."
   }
  ],
  "practice": {

@@ -1,282 +1,422 @@
 [
- {
-  "id": "earle-physical-geology-2e",
-  "half": "earth",
-  "cite": "Earle, Physical Geology 2nd ed. (BCcampus 2019, CC BY 4.0)"
- },
- {
-  "id": "marshak-earth-7e",
-  "half": "earth",
-  "cite": "Marshak, Earth: Portrait of a Planet 7th ed. (Norton 2022)"
- },
- {
-  "id": "turcotte-schubert-3e",
-  "half": "earth",
-  "cite": "Turcotte & Schubert, Geodynamics 3rd ed. (Cambridge 2014)"
- },
- {
-  "id": "fossen-structural-2e",
-  "half": "earth",
-  "cite": "Fossen, Structural Geology 2nd ed. (Cambridge 2016)"
- },
- {
-  "id": "kearey-global-tectonics-3e",
-  "half": "earth",
-  "cite": "Kearey, Klepeis & Vine, Global Tectonics 3rd ed. (Wiley-Blackwell 2009)"
- },
- {
-  "id": "dingman-hydrology-3e",
-  "half": "earth",
-  "cite": "Dingman, Physical Hydrology 3rd ed. (Waveland 2015)"
- },
- {
-  "id": "freeze-cherry-groundwater",
-  "half": "earth",
-  "cite": "Freeze & Cherry, Groundwater (1979; free Groundwater Project edition)"
- },
- {
-  "id": "fetter-hydrogeology-4e",
-  "half": "earth",
-  "cite": "Fetter, Applied Hydrogeology 4th ed. (Waveland 2018)"
- },
- {
-  "id": "cuffey-paterson-glaciers-4e",
-  "half": "earth",
-  "cite": "Cuffey & Paterson, The Physics of Glaciers 4th ed. (Academic 2010)"
- },
- {
-  "id": "talley-oceanography-6e",
-  "half": "earth",
-  "cite": "Talley et al., Descriptive Physical Oceanography 6th ed. (Academic 2011)"
- },
- {
-  "id": "wallace-hobbs-2e",
-  "half": "earth",
-  "cite": "Wallace & Hobbs, Atmospheric Science 2nd ed. (Academic 2006)"
- },
- {
-  "id": "holton-hakim-5e",
-  "half": "earth",
-  "cite": "Holton & Hakim, Dynamic Meteorology 5th ed. (Academic 2013)"
- },
- {
-  "id": "vallis-fluid-dynamics-2e",
-  "half": "earth",
-  "cite": "Vallis, Atmospheric and Oceanic Fluid Dynamics 2nd ed. (Cambridge 2017)"
- },
- {
-  "id": "ruddiman-climate-3e",
-  "half": "earth",
-  "cite": "Ruddiman, Earth's Climate Past and Future 3rd ed. (Freeman 2014)"
- },
- {
-  "id": "bradley-paleoclimatology-3e",
-  "half": "earth",
-  "cite": "Bradley, Paleoclimatology 3rd ed. (Academic 2015)"
- },
- {
-  "id": "langmuir-broecker-habitable",
-  "half": "earth",
-  "cite": "Langmuir & Broecker, How to Build a Habitable Planet, rev. ed. (Princeton 2012)"
- },
- {
-  "id": "robb-ore-2e",
-  "half": "earth",
-  "cite": "Robb, Introduction to Ore-Forming Processes 2nd ed. (Wiley 2020)"
- },
- {
-  "id": "usgs",
-  "half": "earth",
-  "cite": "USGS (National Geologic Map Database, earthquake catalog, NWIS gauges)"
- },
- {
-  "id": "noaa-ncei",
-  "half": "earth",
-  "cite": "NOAA/NCEI (GHCN, tide gauges, HURDAT2, climate records)"
- },
- {
-  "id": "nasa-earthdata",
-  "half": "earth",
-  "cite": "NASA Earthdata/EOSDIS (satellite, GRACE, sea level products)"
- },
- {
-  "id": "ecmwf-era5",
-  "half": "earth",
-  "cite": "ECMWF/Copernicus ERA5 reanalysis (model+observations)"
- },
- {
-  "id": "ipcc-ar6",
-  "half": "earth",
-  "cite": "IPCC AR6 WG1 (2021) + Synthesis Report (2023), DOI 10.59327/IPCC/AR6-9789291691647"
- },
- {
-  "id": "earthscope-iris",
-  "half": "earth",
-  "cite": "EarthScope/IRIS + UNAVCO/GAGE seismic and GNSS data (NSF consortia)"
- },
- {
-  "id": "argo",
-  "half": "earth",
-  "cite": "Argo international ocean profile program"
- },
- {
-  "id": "iugs-timescale",
-  "half": "earth",
-  "cite": "IUGS International Chronostratigraphic Chart"
- },
- {
-  "id": "nsidc",
-  "half": "earth",
-  "cite": "NSIDC sea-ice and snow records (NASA/NSF)"
- },
- {
-  "id": "carroll-ostlie-2e",
-  "half": "astronomy",
-  "cite": "Carroll & Ostlie, An Introduction to Modern Astrophysics 2nd ed. (Cambridge 2017)"
- },
- {
-  "id": "ryden-peterson",
-  "half": "astronomy",
-  "cite": "Ryden & Peterson, Foundations of Astrophysics (Cambridge 2020)"
- },
- {
-  "id": "openstax-astronomy-2e",
-  "half": "astronomy",
-  "cite": "Fraknoi, Morrison & Wolff, Astronomy 2e (OpenStax 2022)"
- },
- {
-  "id": "ryden-cosmology-2e",
-  "half": "astronomy",
-  "cite": "Ryden, Introduction to Cosmology 2nd ed. (Cambridge 2017)"
- },
- {
-  "id": "lissauer-depater-2019",
-  "half": "astronomy",
-  "cite": "Lissauer & de Pater, Fundamental Planetary Science (Cambridge 2019)"
- },
- {
-  "id": "depater-lissauer-2e",
-  "half": "both",
-  "cite": "de Pater & Lissauer, Planetary Sciences updated 2nd ed. (Cambridge 2015)"
- },
- {
-  "id": "heng-exoplanet-atmospheres",
-  "half": "astronomy",
-  "cite": "Heng, Exoplanetary Atmospheres (Princeton 2017)"
- },
- {
-  "id": "seager-exoplanets",
-  "half": "astronomy",
-  "cite": "Seager (ed.), Exoplanets (Univ. Arizona Press 2011)"
- },
- {
-  "id": "kippenhahn-stellar-2e",
-  "half": "astronomy",
-  "cite": "Kippenhahn, Weigert & Weiss, Stellar Structure and Evolution 2nd ed. (Springer 2012)"
- },
- {
-  "id": "rybicki-lightman",
-  "half": "astronomy",
-  "cite": "Rybicki & Lightman, Radiative Processes in Astrophysics (Wiley 1979)"
- },
- {
-  "id": "longair-high-energy-3e",
-  "half": "astronomy",
-  "cite": "Longair, High Energy Astrophysics 3rd ed. (Cambridge 2011)"
- },
- {
-  "id": "draine-ism",
-  "half": "astronomy",
-  "cite": "Draine, Physics of the Interstellar and Intergalactic Medium (Princeton 2011)"
- },
- {
-  "id": "binney-tremaine-2e",
-  "half": "astronomy",
-  "cite": "Binney & Tremaine, Galactic Dynamics 2nd ed. (Princeton 2008)"
- },
- {
-  "id": "mo-galaxy-formation",
-  "half": "astronomy",
-  "cite": "Mo, van den Bosch & White, Galaxy Formation and Evolution (Cambridge 2010)"
- },
- {
-  "id": "sparke-gallagher-2e",
-  "half": "astronomy",
-  "cite": "Sparke & Gallagher, Galaxies in the Universe 2nd ed. (Cambridge 2007)"
- },
- {
-  "id": "baumann-cosmology",
-  "half": "astronomy",
-  "cite": "Baumann, Cosmology (Cambridge 2022)"
- },
- {
-  "id": "dodelson-schmidt-3e",
-  "half": "astronomy",
-  "cite": "Dodelson & Schmidt, Modern Cosmology 3rd ed. (Academic 2025)"
- },
- {
-  "id": "condon-ransom-radio",
-  "half": "astronomy",
-  "cite": "Condon & Ransom, Essential Radio Astronomy (Princeton/NRAO, free online)"
- },
- {
-  "id": "thompson-interferometry-3e",
-  "half": "astronomy",
-  "cite": "Thompson, Moran & Swenson, Interferometry and Synthesis in Radio Astronomy 3rd ed. (Springer 2017, CC BY-NC)"
- },
- {
-  "id": "nasa-exoplanet-archive",
-  "half": "astronomy",
-  "cite": "NASA Exoplanet Archive (Caltech/IPAC; access-dated counts)"
- },
- {
-  "id": "esa-gaia-dr3",
-  "half": "astronomy",
-  "cite": "ESA Gaia DR3 (released 2022-06-13)"
- },
- {
-  "id": "planck-2018-vi",
-  "half": "astronomy",
-  "cite": "Planck Collaboration 2018 results VI, A&A 641 A6 (2020)"
- },
- {
-  "id": "iau-codata",
-  "half": "both",
-  "cite": "IAU nomenclature/constants conventions; CODATA/NIST constants"
- },
- {
-  "id": "helmi-gse-2018",
-  "half": "astronomy",
-  "cite": "Helmi et al., The merger that led to the formation of the Milky Way's inner stellar halo and thick disk, Nature 563, 85 (2018)"
- },
- {
-  "id": "antoja-phase-spiral-2018",
-  "half": "astronomy",
-  "cite": "Antoja et al., A dynamically young and perturbed Milky Way disk, Nature 561, 360 (2018)"
- },
- {
-  "id": "eht-sgra-2022",
-  "half": "astronomy",
-  "cite": "Event Horizon Telescope Collaboration, First Sagittarius A* Event Horizon Telescope Results I, ApJL 930, L12 (2022)"
- },
- {
-  "id": "gravity-collab-2018",
-  "half": "astronomy",
-  "cite": "GRAVITY Collaboration, Detection of the gravitational redshift in the orbit of the star S2 near the Galactic centre massive black hole, A&A 615, L15 (2018)"
- },
- {
-  "id": "gravity-collab-2020",
-  "half": "astronomy",
-  "cite": "GRAVITY Collaboration, Detection of the Schwarzschild precession in the orbit of the star S2 near the Galactic centre massive black hole, A&A 636, L5 (2020)"
- },
- {
-  "id": "su-fermi-bubbles-2010",
-  "half": "astronomy",
-  "cite": "Su, Slatyer & Finkbeiner, Giant Gamma-ray Bubbles from Fermi-LAT, ApJ 724, 1044 (2010)"
- },
- {
-  "id": "ruan-changing-look-2016",
-  "half": "astronomy",
-  "cite": "Ruan et al., A New Population of Changing-look Quasars, ApJ 826, 188 (2016)"
- }
+  {
+    "id": "earle-physical-geology-2e",
+    "half": "earth",
+    "cite": "Earle, Physical Geology 2nd ed. (BCcampus 2019, CC BY 4.0)"
+  },
+  {
+    "id": "marshak-earth-7e",
+    "half": "earth",
+    "cite": "Marshak, Earth: Portrait of a Planet 7th ed. (Norton 2022)"
+  },
+  {
+    "id": "turcotte-schubert-3e",
+    "half": "earth",
+    "cite": "Turcotte & Schubert, Geodynamics 3rd ed. (Cambridge 2014)"
+  },
+  {
+    "id": "fossen-structural-2e",
+    "half": "earth",
+    "cite": "Fossen, Structural Geology 2nd ed. (Cambridge 2016)"
+  },
+  {
+    "id": "kearey-global-tectonics-3e",
+    "half": "earth",
+    "cite": "Kearey, Klepeis & Vine, Global Tectonics 3rd ed. (Wiley-Blackwell 2009)"
+  },
+  {
+    "id": "dingman-hydrology-3e",
+    "half": "earth",
+    "cite": "Dingman, Physical Hydrology 3rd ed. (Waveland 2015)"
+  },
+  {
+    "id": "freeze-cherry-groundwater",
+    "half": "earth",
+    "cite": "Freeze & Cherry, Groundwater (1979; free Groundwater Project edition)"
+  },
+  {
+    "id": "fetter-hydrogeology-4e",
+    "half": "earth",
+    "cite": "Fetter, Applied Hydrogeology 4th ed. (Waveland 2018)"
+  },
+  {
+    "id": "cuffey-paterson-glaciers-4e",
+    "half": "earth",
+    "cite": "Cuffey & Paterson, The Physics of Glaciers 4th ed. (Academic 2010)"
+  },
+  {
+    "id": "talley-oceanography-6e",
+    "half": "earth",
+    "cite": "Talley et al., Descriptive Physical Oceanography 6th ed. (Academic 2011)"
+  },
+  {
+    "id": "wallace-hobbs-2e",
+    "half": "earth",
+    "cite": "Wallace & Hobbs, Atmospheric Science 2nd ed. (Academic 2006)"
+  },
+  {
+    "id": "holton-hakim-5e",
+    "half": "earth",
+    "cite": "Holton & Hakim, Dynamic Meteorology 5th ed. (Academic 2013)"
+  },
+  {
+    "id": "vallis-fluid-dynamics-2e",
+    "half": "earth",
+    "cite": "Vallis, Atmospheric and Oceanic Fluid Dynamics 2nd ed. (Cambridge 2017)"
+  },
+  {
+    "id": "ruddiman-climate-3e",
+    "half": "earth",
+    "cite": "Ruddiman, Earth's Climate Past and Future 3rd ed. (Freeman 2014)"
+  },
+  {
+    "id": "bradley-paleoclimatology-3e",
+    "half": "earth",
+    "cite": "Bradley, Paleoclimatology 3rd ed. (Academic 2015)"
+  },
+  {
+    "id": "langmuir-broecker-habitable",
+    "half": "earth",
+    "cite": "Langmuir & Broecker, How to Build a Habitable Planet, rev. ed. (Princeton 2012)"
+  },
+  {
+    "id": "robb-ore-2e",
+    "half": "earth",
+    "cite": "Robb, Introduction to Ore-Forming Processes 2nd ed. (Wiley 2020)"
+  },
+  {
+    "id": "usgs",
+    "half": "earth",
+    "cite": "USGS (National Geologic Map Database, earthquake catalog, NWIS gauges)"
+  },
+  {
+    "id": "noaa-ncei",
+    "half": "earth",
+    "cite": "NOAA/NCEI (GHCN, tide gauges, HURDAT2, climate records)"
+  },
+  {
+    "id": "nasa-earthdata",
+    "half": "earth",
+    "cite": "NASA Earthdata/EOSDIS (satellite, GRACE, sea level products)"
+  },
+  {
+    "id": "ecmwf-era5",
+    "half": "earth",
+    "cite": "ECMWF/Copernicus ERA5 reanalysis (model+observations)"
+  },
+  {
+    "id": "ipcc-ar6",
+    "half": "earth",
+    "cite": "IPCC AR6 Working Group I, The Physical Science Basis (2021), DOI 10.1017/9781009157896"
+  },
+  {
+    "id": "earthscope-iris",
+    "half": "earth",
+    "cite": "EarthScope/IRIS + UNAVCO/GAGE seismic and GNSS data (NSF consortia)"
+  },
+  {
+    "id": "argo",
+    "half": "earth",
+    "cite": "Argo international ocean profile program"
+  },
+  {
+    "id": "iugs-timescale",
+    "half": "earth",
+    "cite": "IUGS International Chronostratigraphic Chart"
+  },
+  {
+    "id": "nsidc",
+    "half": "earth",
+    "cite": "NSIDC sea-ice and snow records (NASA/NSF)"
+  },
+  {
+    "id": "carroll-ostlie-2e",
+    "half": "astronomy",
+    "cite": "Carroll & Ostlie, An Introduction to Modern Astrophysics 2nd ed. (Cambridge 2017)"
+  },
+  {
+    "id": "ryden-peterson",
+    "half": "astronomy",
+    "cite": "Ryden & Peterson, Foundations of Astrophysics (Cambridge 2020)"
+  },
+  {
+    "id": "openstax-astronomy-2e",
+    "half": "astronomy",
+    "cite": "Fraknoi, Morrison & Wolff, Astronomy 2e (OpenStax 2022)"
+  },
+  {
+    "id": "ryden-cosmology-2e",
+    "half": "astronomy",
+    "cite": "Ryden, Introduction to Cosmology 2nd ed. (Cambridge 2017)"
+  },
+  {
+    "id": "lissauer-depater-2019",
+    "half": "astronomy",
+    "cite": "Lissauer & de Pater, Fundamental Planetary Science (Cambridge 2019)"
+  },
+  {
+    "id": "depater-lissauer-2e",
+    "half": "both",
+    "cite": "de Pater & Lissauer, Planetary Sciences updated 2nd ed. (Cambridge 2015)"
+  },
+  {
+    "id": "heng-exoplanet-atmospheres",
+    "half": "astronomy",
+    "cite": "Heng, Exoplanetary Atmospheres (Princeton 2017)"
+  },
+  {
+    "id": "seager-exoplanets",
+    "half": "astronomy",
+    "cite": "Seager (ed.), Exoplanets (Univ. Arizona Press 2011)"
+  },
+  {
+    "id": "kippenhahn-stellar-2e",
+    "half": "astronomy",
+    "cite": "Kippenhahn, Weigert & Weiss, Stellar Structure and Evolution 2nd ed. (Springer 2012)"
+  },
+  {
+    "id": "rybicki-lightman",
+    "half": "astronomy",
+    "cite": "Rybicki & Lightman, Radiative Processes in Astrophysics (Wiley 1979)"
+  },
+  {
+    "id": "longair-high-energy-3e",
+    "half": "astronomy",
+    "cite": "Longair, High Energy Astrophysics 3rd ed. (Cambridge 2011)"
+  },
+  {
+    "id": "draine-ism",
+    "half": "astronomy",
+    "cite": "Draine, Physics of the Interstellar and Intergalactic Medium (Princeton 2011)"
+  },
+  {
+    "id": "binney-tremaine-2e",
+    "half": "astronomy",
+    "cite": "Binney & Tremaine, Galactic Dynamics 2nd ed. (Princeton 2008)"
+  },
+  {
+    "id": "mo-galaxy-formation",
+    "half": "astronomy",
+    "cite": "Mo, van den Bosch & White, Galaxy Formation and Evolution (Cambridge 2010)"
+  },
+  {
+    "id": "sparke-gallagher-2e",
+    "half": "astronomy",
+    "cite": "Sparke & Gallagher, Galaxies in the Universe 2nd ed. (Cambridge 2007)"
+  },
+  {
+    "id": "baumann-cosmology",
+    "half": "astronomy",
+    "cite": "Baumann, Cosmology (Cambridge 2022)"
+  },
+  {
+    "id": "dodelson-schmidt-3e",
+    "half": "astronomy",
+    "cite": "Dodelson & Schmidt, Modern Cosmology 3rd ed. (Academic 2025)"
+  },
+  {
+    "id": "condon-ransom-radio",
+    "half": "astronomy",
+    "cite": "Condon & Ransom, Essential Radio Astronomy (Princeton/NRAO, free online)"
+  },
+  {
+    "id": "thompson-interferometry-3e",
+    "half": "astronomy",
+    "cite": "Thompson, Moran & Swenson, Interferometry and Synthesis in Radio Astronomy 3rd ed. (Springer 2017, CC BY-NC)"
+  },
+  {
+    "id": "nasa-exoplanet-archive",
+    "half": "astronomy",
+    "cite": "NASA Exoplanet Archive (Caltech/IPAC; access-dated counts)"
+  },
+  {
+    "id": "esa-gaia-dr3",
+    "half": "astronomy",
+    "cite": "ESA Gaia DR3 (released 2022-06-13)"
+  },
+  {
+    "id": "planck-2018-vi",
+    "half": "astronomy",
+    "cite": "Planck Collaboration 2018 results VI, A&A 641 A6 (2020)"
+  },
+  {
+    "id": "iau-codata",
+    "half": "both",
+    "cite": "IAU nomenclature/constants conventions; CODATA/NIST constants"
+  },
+  {
+    "id": "helmi-gse-2018",
+    "half": "astronomy",
+    "cite": "Helmi et al., The merger that led to the formation of the Milky Way's inner stellar halo and thick disk, Nature 563, 85 (2018)"
+  },
+  {
+    "id": "antoja-phase-spiral-2018",
+    "half": "astronomy",
+    "cite": "Antoja et al., A dynamically young and perturbed Milky Way disk, Nature 561, 360 (2018)"
+  },
+  {
+    "id": "eht-sgra-2022",
+    "half": "astronomy",
+    "cite": "Event Horizon Telescope Collaboration, First Sagittarius A* Event Horizon Telescope Results I, ApJL 930, L12 (2022)"
+  },
+  {
+    "id": "gravity-collab-2018",
+    "half": "astronomy",
+    "cite": "GRAVITY Collaboration, Detection of the gravitational redshift in the orbit of the star S2 near the Galactic centre massive black hole, A&A 615, L15 (2018)"
+  },
+  {
+    "id": "gravity-collab-2020",
+    "half": "astronomy",
+    "cite": "GRAVITY Collaboration, Detection of the Schwarzschild precession in the orbit of the star S2 near the Galactic centre massive black hole, A&A 636, L5 (2020)"
+  },
+  {
+    "id": "su-fermi-bubbles-2010",
+    "half": "astronomy",
+    "cite": "Su, Slatyer & Finkbeiner, Giant Gamma-ray Bubbles from Fermi-LAT, ApJ 724, 1044 (2010)"
+  },
+  {
+    "id": "ruan-changing-look-2016",
+    "half": "astronomy",
+    "cite": "Ruan et al., A New Population of Changing-look Quasars, ApJ 826, 188 (2016)"
+  },
+  {
+    "id": "ipcc-ar6-synthesis",
+    "half": "earth",
+    "cite": "IPCC AR6 Synthesis Report (2023), DOI 10.59327/IPCC/AR6-9789291691647"
+  },
+  {
+    "id": "clark-lgm-2009",
+    "half": "earth",
+    "cite": "Clark et al., The Last Glacial Maximum, Science 325, 710\u2013714 (2009)"
+  },
+  {
+    "id": "lambeck-sealevel-2014",
+    "half": "earth",
+    "cite": "Lambeck et al., Sea level and global ice volumes from the Last Glacial Maximum to the Holocene, PNAS 111, 15296\u201315303 (2014)"
+  },
+  {
+    "id": "peltier-ice6g-2015",
+    "half": "earth",
+    "cite": "Peltier, Argus & Drummond, Space geodesy constrains ice age terminal deglaciation: the global ICE-6G_C (VM5a) model, J. Geophys. Res. Solid Earth 120, 450\u2013487 (2015)"
+  },
+  {
+    "id": "hays-orbital-1976",
+    "half": "earth",
+    "cite": "Hays, Imbrie & Shackleton, Variations in the Earth\u2019s orbit: pacemaker of the ice ages, Science 194, 1121\u20131132 (1976)"
+  },
+  {
+    "id": "musselman-rainonsnow-2018",
+    "half": "earth",
+    "cite": "Musselman et al., Projected increases and shifts in rain-on-snow flood risk over western North America, Nature Climate Change 8, 808\u2013812 (2018)"
+  },
+  {
+    "id": "stewart-streamflow-2005",
+    "half": "earth",
+    "cite": "Stewart, Cayan & Dettinger, Changes toward earlier streamflow timing across western North America, J. Climate 18, 1136\u20131155 (2005)"
+  },
+  {
+    "id": "mote-snowpack-2018",
+    "half": "earth",
+    "cite": "Mote et al., Dramatic declines in snowpack in the western US, npj Climate and Atmospheric Science 1, 2 (2018)"
+  },
+  {
+    "id": "gravity-collab-2022",
+    "half": "astronomy",
+    "cite": "GRAVITY Collaboration, Mass distribution in the Galactic Center based on interferometric astrometry of multiple stellar orbits, A&A 657, L12 (2022)"
+  },
+  {
+    "id": "carniani-jades-z14-2024",
+    "half": "astronomy",
+    "cite": "Carniani et al., Spectroscopic confirmation of two luminous galaxies at a redshift of 14, Nature 633, 318\u2013322 (2024)"
+  },
+  {
+    "id": "schouws-jades-z14-2025",
+    "half": "astronomy",
+    "cite": "Schouws et al., Detection of [O III] 88 \u03bcm in JADES-GS-z14-0 at z = 14.1793, ApJ 988, 19 (2025)"
+  },
+  {
+    "id": "bunker-gnz11-2023",
+    "half": "astronomy",
+    "cite": "Bunker et al., JADES NIRSpec spectroscopy of GN-z11, A&A 677, A88 (2023)"
+  },
+  {
+    "id": "finkelstein-ceers-2023",
+    "half": "astronomy",
+    "cite": "Finkelstein et al., A long time ago in a galaxy far, far away: a candidate z \u2248 12 galaxy in early JWST CEERS imaging, ApJL 940, L55 (2022)"
+  },
+  {
+    "id": "harikane-jwst-lf-2023",
+    "half": "astronomy",
+    "cite": "Harikane et al., A comprehensive study of galaxies at z \u2248 9\u201316 found in the early JWST data, ApJS 265, 5 (2023)"
+  },
+  {
+    "id": "abbott-gw150914-2016",
+    "half": "astronomy",
+    "cite": "Abbott et al. (LIGO/Virgo), Observation of gravitational waves from a binary black hole merger, Phys. Rev. Lett. 116, 061102 (2016)"
+  },
+  {
+    "id": "fulton-radius-gap-2017",
+    "half": "astronomy",
+    "cite": "Fulton et al., The California-Kepler Survey III: a gap in the radius distribution of small planets, AJ 154, 109 (2017)"
+  },
+  {
+    "id": "owen-wu-photoevap-2017",
+    "half": "astronomy",
+    "cite": "Owen & Wu, The evaporation valley in the Kepler planets, ApJ 847, 29 (2017)"
+  },
+  {
+    "id": "gupta-schlichting-2019",
+    "half": "astronomy",
+    "cite": "Gupta & Schlichting, Sculpting the valley in the radius distribution of small exoplanets as a by-product of planet formation, MNRAS 487 (2019)"
+  },
+  {
+    "id": "gaia-dr3-summary-2023",
+    "half": "astronomy",
+    "cite": "Gaia Collaboration, Gaia Data Release 3: summary of the content and survey properties, A&A 674, A1 (2023)"
+  },
+  {
+    "id": "naidu-mom-z14-2025",
+    "half": "astronomy",
+    "cite": "Naidu et al., A cosmic miracle: a remarkably luminous galaxy at z_spec = 14.44 confirmed with JWST, arXiv:2505.11263 (2025); Open Journal of Astrophysics 9 (2026)"
+  },
+  {
+    "id": "arrabal-haro-ceers-2023",
+    "half": "astronomy",
+    "cite": "Arrabal Haro et al., \u201cConfirmation and refutation of very luminous galaxies in the early Universe,\u201d Nature 622, 707\u2013711 (2023)"
+  },
+  {
+    "id": "maggiore-gw-vol1",
+    "half": "astronomy",
+    "cite": "Maggiore, Gravitational Waves, Vol. 1: Theory and Experiments (Oxford University Press, 2008)"
+  },
+  {
+    "id": "maggiore-gw-vol2",
+    "half": "astronomy",
+    "cite": "Maggiore, Gravitational Waves, Vol. 2: Astrophysics and Cosmology (Oxford University Press, 2018)"
+  },
+  {
+    "id": "advanced-ligo-2015",
+    "half": "astronomy",
+    "cite": "LIGO Scientific Collaboration, \u201cAdvanced LIGO,\u201d Classical and Quantum Gravity 32, 074001 (2015)"
+  },
+  {
+    "id": "abbott-gw170817-siren-2017",
+    "half": "astronomy",
+    "cite": "Abbott et al. (LIGO/Virgo + partner collaborations), \u201cA gravitational-wave standard siren measurement of the Hubble constant,\u201d Nature 551, 85\u201388 (2017)"
+  },
+  {
+    "id": "lisiecki-raymo-2005",
+    "half": "earth",
+    "cite": "Lisiecki & Raymo, \u201cA Pliocene-Pleistocene stack of 57 globally distributed benthic \u03b418O records,\u201d Paleoceanography 20, PA1003 (2005)"
+  },
+  {
+    "id": "petricca-titan-2025",
+    "half": "astronomy",
+    "cite": "Petricca et al., \u201cTitan\u2019s strong tidal dissipation precludes a subsurface ocean,\u201d Nature 648, 556\u2013561 (2025)"
+  },
+  {
+    "id": "bastian-lardo-2018",
+    "half": "astronomy",
+    "cite": "Bastian & Lardo, \u201cMultiple Stellar Populations in Globular Clusters,\u201d Annual Review of Astronomy and Astrophysics 56, 83\u2013136 (2018)"
+  }
 ]

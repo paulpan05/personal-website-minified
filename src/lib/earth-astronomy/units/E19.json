@@ -4,11 +4,11 @@
  "title": "Stress, strain, rheology, rock deformation",
  "half": "earth",
  "sectionId": "earth-c",
- "sectionTitle": "C. Structure, tectonics, solid-Earth geophysics",
+ "sectionTitle": "Structure, tectonics, solid-Earth geophysics",
  "prereqs": [
   "E11"
  ],
- "accelerated": false,
+ "accelerated": true,
  "hours": 3.5,
  "question": "How do rocks respond to force, from elastic bending to flowing?",
  "summary": "Stress drives strain through elastic, brittle and ductile mechanisms depending on temperature, pressure, fluids and time. Rheology links laboratory deformation to faults, folds and mantle flow.",
@@ -302,14 +302,16 @@
    "title": "Yield strength envelope",
    "kind": "profile",
    "spec": "x: differential stress MPa 0-600; y: depth 0-40 km inverted; brittle line rising with depth, ductile curves for quartz/feldspar/olivine falling with T; mark brittle-ductile transition 10-15 km, earthquake zone",
-   "alt": "Strength peaks mid-crust where brittle and ductile curves cross."
+   "caption": "Strength peaks mid-crust where brittle and ductile curves cross.",
+   "alt": "Schematic profile figure \u2014 Yield strength envelope: Strength peaks mid-crust where brittle and ductile curves cross."
   },
   {
    "id": "d2",
    "title": "Mohr circle failure diagram",
    "kind": "plot",
    "spec": "x: normal stress MPa 0-300; y: shear stress MPa 0-150; Mohr circles for increasing differential stress touching Coulomb line tau=C+mu sigma_n; show pore pressure shifting circle left",
-   "alt": "Failure when circle touches envelope; fluids shift effective stress toward failure."
+   "caption": "Failure when circle touches envelope; fluids shift effective stress toward failure.",
+   "alt": "Schematic plot figure \u2014 Mohr circle failure diagram: Failure when circle touches envelope; fluids shift effective stress toward failure."
   }
  ],
  "practice": {

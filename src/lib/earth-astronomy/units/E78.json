@@ -4,7 +4,7 @@
  "title": "Atmospheric chemistry, aerosols, ozone interface",
  "half": "earth",
  "sectionId": "earth-h",
- "sectionTitle": "H. Atmosphere and weather",
+ "sectionTitle": "Atmosphere and weather",
  "prereqs": [
   "E69",
   "E70"
@@ -311,14 +311,16 @@
    "title": "Lifetime versus spatial scale",
    "kind": "plot",
    "spec": "Log-log style scatter x lifetime seconds to centuries (log scale declared), y typical mixing scale km (log): hydroxyl 1 s / 1 km local, aerosols 1 week / 1,000 km regional, methane 10 yr / 10,000 km hemispheric-global, nitrous oxide 110 yr / 20,000 km global, carbon dioxide perturbation centuries / 20,000 km global. Annotate each species.",
-   "alt": "Longer atmospheric lifetime means wider spatial influence, from local radicals to global long-lived gases."
+   "caption": "Longer atmospheric lifetime means wider spatial influence, from local radicals to global long-lived gases.",
+   "alt": "Schematic plot figure — Lifetime versus spatial scale: Longer atmospheric lifetime means wider spatial influence, from local radicals to global long-lived gases."
   },
   {
    "id": "d2",
    "title": "Ozone profile and catalytic cycle",
    "kind": "profile",
    "spec": "Left: ozone concentration vs altitude 0-50 km peaking near 25 km, tropospheric values low. Right: catalytic cycle diagram chlorine + ozone -> chlorine monoxide + oxygen; chlorine monoxide + oxygen atom -> chlorine + oxygen, net ozone destruction, polar stratospheric cloud activation noted.",
-   "alt": "Ozone peaks in the stratosphere where chlorine catalysis can destroy many molecules per atom."
+   "caption": "Ozone peaks in the stratosphere where chlorine catalysis can destroy many molecules per atom.",
+   "alt": "Schematic profile figure — Ozone profile and catalytic cycle: Ozone peaks in the stratosphere where chlorine catalysis can destroy many molecules per atom."
   }
  ],
  "code": {

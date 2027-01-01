@@ -4,7 +4,7 @@
  "title": "Geologic maps, cross-sections, stereonets",
  "half": "earth",
  "sectionId": "earth-c",
- "sectionTitle": "C. Structure, tectonics, solid-Earth geophysics",
+ "sectionTitle": "Structure, tectonics, solid-Earth geophysics",
  "prereqs": [
   "E02",
   "E20"
@@ -303,14 +303,16 @@
    "title": "Rule of Vs map pattern",
    "kind": "map",
    "spec": "Topographic valley contours V upstream, contacts for horizontal, vertical, downstream-dipping 30 and upstream-dipping 60 beds; north arrow, scale bar 1 km; annotate V direction versus dip",
-   "alt": "Outcrop pattern encodes dip relative to valley gradient."
+   "caption": "Outcrop pattern encodes dip relative to valley gradient.",
+   "alt": "Schematic map figure \u2014 Rule of Vs map pattern: Outcrop pattern encodes dip relative to valley gradient."
   },
   {
    "id": "d2",
    "title": "Stereonet pi diagram",
    "kind": "plot",
    "spec": "Equal-area lower-hemisphere net, poles to folded bedding along great-circle girdle, fold axis point labelled trend/plunge, limb great circles intersecting at axis; angular grid 10 degrees",
-   "alt": "Pole girdle normal gives fold axis from many bedding orientations."
+   "caption": "Pole girdle normal gives fold axis from many bedding orientations.",
+   "alt": "Schematic plot figure \u2014 Stereonet pi diagram: Pole girdle normal gives fold axis from many bedding orientations."
   }
  ],
  "practice": {

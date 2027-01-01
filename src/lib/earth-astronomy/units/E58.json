@@ -4,7 +4,7 @@
  "title": "Sea ice, permafrost, cryosphere feedbacks",
  "half": "earth",
  "sectionId": "earth-f",
- "sectionTitle": "F. Hydrology, groundwater, cryosphere",
+ "sectionTitle": "Hydrology, groundwater, cryosphere",
  "prereqs": [
   "E01"
  ],
@@ -294,7 +294,7 @@
      "sourceRefs": [
       {
        "sourceId": "ipcc-ar6",
-       "locator": "Synthesis Report (2023); WG1 ch. 9, permafrost thaw"
+       "locator": "WG1 ch. 9, permafrost thaw"
       }
      ]
     }
@@ -307,14 +307,16 @@
    "title": "Seasonal sea-ice extent, both poles",
    "kind": "plot",
    "spec": "Month 1-12 x-axis, extent million km2 y-axis 0-20: schematic monthly climatology curves, Arctic maximum about 15 in March and minimum about 6.5 in September for 1981-2010, with September monthly means for 2015–2024, about 4.0–5.0 million km2, marked as a band; Antarctic opposite phase, maximum about 18 in September, minimum about 3 in February. Schematic seasonal shape from NSIDC records, not a single named year.",
-   "alt": "The poles are out of phase and behaving differently; Arctic September decline is the clear signal."
+   "caption": "The poles are out of phase and behaving differently; Arctic September decline is the clear signal. Schematic figure with illustrative values, not a measured dataset.",
+   "alt": "Schematic plot figure — Seasonal sea-ice extent, both poles: The poles are out of phase and behaving differently; Arctic September decline is the clear signal."
   },
   {
    "id": "d2",
    "title": "Illustrative permafrost profile and active layer",
    "kind": "profile",
    "spec": "Illustrative profile for a hypothetical site (values chosen for illustration, not measurements from a named location). Depth 0-30 m vertical, temperature -8 to 4 C horizontal: summer profile crossing 0 C at 1.2 m active layer, winter profile, permafrost below with warming trend dashed, zero annual amplitude depth near 15 m; annotate that most permafrost carbon sits in the upper metres, with a deep tail in ice-rich deposits.",
-   "alt": "Illustrative profile: seasonal thaw deepens into carbon-rich frozen ground as climate warms."
+   "caption": "Illustrative profile: seasonal thaw deepens into carbon-rich frozen ground as climate warms. Values are illustrative, not a measured dataset.",
+   "alt": "Schematic profile figure — Illustrative permafrost profile and active layer: Illustrative profile: seasonal thaw deepens into carbon-rich frozen ground as climate warms."
   }
  ],
  "code": {

@@ -4,7 +4,7 @@
  "title": "Deserts, wind transport, dust",
  "half": "earth",
  "sectionId": "earth-e",
- "sectionTitle": "E. Surface processes and geomorphology",
+ "sectionTitle": "Surface processes and geomorphology",
  "prereqs": [
   "E15"
  ],
@@ -302,14 +302,16 @@
    "title": "Threshold velocity versus grain size",
    "kind": "plot",
    "spec": "X grain diameter 0.001-10 mm log scale, y threshold friction velocity 0-1.6 m/s. Gravity branch u*t=0.1*sqrt(((2650-1.2)/1.2)*9.81*d), d in metres: checkpoints 0.1 mm=0.15, 0.25=0.23, 0.5=0.33, 1=0.47, 2=0.66, 5=1.04, 10=1.47 m/s. Cohesion branch below 0.1 mm drawn rising to about 0.5 m/s at 0.01 mm and 1.0 m/s at 0.001 mm, labelled schematic. Mark minimum near 0.1 mm; label creep, saltation, suspension fields.",
-   "alt": "Fine dust is hard to lift directly; fine sand moves first. Cohesion branch is schematic."
+   "caption": "Fine dust is hard to lift directly; fine sand moves first. Cohesion branch is schematic. Values are illustrative, not a measured dataset.",
+   "alt": "Schematic plot figure \u2014 Threshold velocity versus grain size: Fine dust is hard to lift directly; fine sand moves first. Cohesion branch is schematic."
   },
   {
    "id": "d2",
    "title": "Dune types and migration",
    "kind": "cross-section",
    "spec": "Plan and section panels, schematic scale bars in metres: barchan (horns downwind), transverse ridges, linear dunes, star dune, each with wind arrows. Section: windward erosion slope, brink, lee slip face at 34 degrees, migration arrow, cross-bed foresets dipping downwind. Label schematic forms.",
-   "alt": "Dune form encodes wind variability and sand supply; slip faces record migration."
+   "caption": "Dune form encodes wind variability and sand supply; slip faces record migration. Schematic figure with illustrative values, not a measured dataset.",
+   "alt": "Schematic cross-section figure \u2014 Dune types and migration: Dune form encodes wind variability and sand supply; slip faces record migration."
   }
  ],
  "practice": {

@@ -4,7 +4,7 @@
  "title": "ISM II: dust, extinction curves, infrared emission",
  "half": "astronomy",
  "sectionId": "astronomy-f",
- "sectionTitle": "F ISM & Milky Way",
+ "sectionTitle": "ISM & Milky Way",
  "prereqs": [
   "AS09",
   "AS59"
@@ -298,14 +298,16 @@
    "title": "Extinction curves",
    "kind": "spectrum",
    "spec": "Schematic plot, both curves on the same normalisation: x = inverse wavelength 0 to 8 per micrometre, y = A_lambda/E(B-V) 0 to 18. Anchor points (inverse wavelength, Milky Way with R_V = 3.1, SMC with R_V ≈ 2.7), schematic shapes after the extinction-curve discussion in Draine, not measured data: (0, 0, 0), (1.8, 3.1, 2.7) at V, (2.3, 4.1, 3.7) at B, (2.7, 5.0, 4.7), (3.5, 6.2, 6.8), (4.6, 9.0, 8.2) at the 2175-angstrom bump, where the Milky Way bumps and the SMC rises smoothly, (6, 8.0, 11.3), (8, 10.0, 17.0) far-ultraviolet rise; mark B and V bands. The SMC sits lower at V because its R_V is smaller, then far higher in the far ultraviolet because its curve is steeper.",
-   "alt": "On a common A_lambda/E(B-V) scale, the SMC curve starts below the Milky Way at V, lacks its ultraviolet bump, then rises far more steeply into the far ultraviolet."
+   "caption": "On a common A_lambda/E(B-V) scale, the SMC curve starts below the Milky Way at V, lacks its ultraviolet bump, then rises far more steeply into the far ultraviolet. Schematic figure with illustrative values, not a measured dataset.",
+   "alt": "Schematic spectrum figure — Extinction curves: On a common A_lambda/E(B-V) scale, the SMC curve starts below the Milky Way at V, lacks its ultraviolet bump, then rises far more steeply into the far ultraviolet."
   },
   {
    "id": "d2",
    "title": "Dust infrared spectrum",
    "kind": "spectrum",
    "spec": "Log-log schematic plot: x = wavelength 1 to 1000 micrometres, y = flux density arbitrary units. PAH spikes at 3.3, 6.2, 7.7, 11.3 micrometres, warm continuum, and a cold modified-blackbody continuum F_lambda proportional to lambda^-beta times the Planck function with emissivity index beta = 1.5, peaking near 123 micrometres for 18 K grains (a pure blackbody, beta = 0, would peak near 162 micrometres); annotate silicate absorption at 9.7 micrometres.",
-   "alt": "Absorbed starlight re-emerges as PAH bands plus thermal far-infrared continuum."
+   "caption": "Absorbed starlight re-emerges as PAH bands plus thermal far-infrared continuum. Schematic figure with illustrative values, not a measured dataset.",
+   "alt": "Schematic spectrum figure — Dust infrared spectrum: Absorbed starlight re-emerges as PAH bands plus thermal far-infrared continuum."
   }
  ],
  "practice": {

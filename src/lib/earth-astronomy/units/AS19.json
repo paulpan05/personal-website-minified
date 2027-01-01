@@ -297,14 +297,16 @@
    "title": "Giant planet energy balance",
    "kind": "budget",
    "spec": "Grouped bars for Jupiter and Saturn: absorbed solar power versus emitted infrared power in W/m^2 (Jupiter about 8.2 absorbed, 13.6 emitted; Saturn about 2.4 absorbed, 4.6 emitted), ratio labels 1.6 and 1.9; annotate internal heat flux as difference.",
-   "alt": "Both giants radiate substantially more than they absorb, proving internal heat sources."
+   "caption": "Both giants radiate substantially more than they absorb, proving internal heat sources.",
+   "alt": "Schematic budget figure — Giant planet energy balance: Both giants radiate substantially more than they absorb, proving internal heat sources."
   },
   {
    "id": "d2",
    "title": "Interior structure of Jupiter and Saturn",
    "kind": "cross-section",
    "spec": "Side-by-side cross-sections to scale: molecular hydrogen envelope, metallic hydrogen region, dilute heavy-element core; annotate pressure in megabars and temperature in kelvin at centre, magnetic field lines tilted 10 degrees for Jupiter and near-aligned for Saturn.",
-   "alt": "Metallic hydrogen hosts the dynamo; heavy elements are dilute, not a compact core."
+   "caption": "Metallic hydrogen hosts the dynamo; heavy elements are dilute, not a compact core.",
+   "alt": "Schematic cross-section figure — Interior structure of Jupiter and Saturn: Metallic hydrogen hosts the dynamo; heavy elements are dilute, not a compact core."
   }
  ],
  "practice": {
@@ -757,5 +759,5 @@
   }
  ],
  "code": null,
- "codeNaReason": "Registry marks AS19 diagram-only (D); the practice is a hand internal-heat estimate with worked-calculation layout in place of runnable code."
+ "codeNaReason": "The quantitative work here is a hand hand internal-heat estimate in the practice problem; the diagrams carry the geometry and scaling."
 }

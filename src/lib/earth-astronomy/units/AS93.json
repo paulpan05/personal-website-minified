@@ -294,14 +294,16 @@
    "title": "Prior, likelihood, posterior",
    "kind": "plot",
    "spec": "x: parameter H0 (km/s/Mpc) 55 to 85; y: probability density (arbitrary units); curves computed as Gaussians: prior mean 70 sd 5, likelihood mean 73 sd 1, posterior mean 72.9 sd 0.98; shade posterior 68% credible interval; annotate precision weighting.",
-   "alt": "A precise measurement overwhelms a broad prior; posterior sits near the likelihood."
+   "caption": "A precise measurement overwhelms a broad prior; posterior sits near the likelihood. Schematic figure with illustrative values, not a measured dataset.",
+   "alt": "Schematic plot figure — Prior, likelihood, posterior: A precise measurement overwhelms a broad prior; posterior sits near the likelihood."
   },
   {
    "id": "d2",
    "title": "Selection bias in a flux-limited sample",
    "kind": "plot",
    "spec": "x: luminosity (arbitrary units, log scale declared) 0.1 to 100; y: number density (arbitrary units, log scale declared); curves: true population power law, detected sample with flux-limit cutoff suppressing low luminosity and boosting mean; annotate Malmquist bias direction; schematic.",
-   "alt": "Flux limits distort the detected population; inference must normalise by detection probability."
+   "caption": "Flux limits distort the detected population; inference must normalise by detection probability. Schematic figure with illustrative values, not a measured dataset.",
+   "alt": "Schematic plot figure — Selection bias in a flux-limited sample: Flux limits distort the detected population; inference must normalise by detection probability."
   }
  ],
  "code": {

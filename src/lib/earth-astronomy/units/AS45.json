@@ -295,14 +295,16 @@
    "title": "Hayashi and Henyey tracks to the main sequence",
    "kind": "hr",
    "spec": "Computed schematic HR diagram: x-axis effective temperature 3,000–10,000 K decreasing rightward logarithmic; y-axis luminosity 10⁻²–10³ L☉ logarithmic. Series: tracks for 0.5, 1, 2 M☉ starting at large radius/high L, descending near-vertically (Hayashi) then turning left (Henyey) to main-sequence points; main-sequence band marked; age ticks at 0.1, 1, 10, 30 Myr along 1 M☉ track through approximate anchors (4,000 K, 10 L☉), (4,300 K, 3 L☉), (5,000 K, 1.2 L☉), (5,772 K, 1 L☉); 0.5 M☉ ends near (3,800 K, 0.05 L☉), 2 M☉ near (9,000 K, 16 L☉); declared schematic from standard track behaviour.",
-   "alt": "Young stars contract down Hayashi tracks, then heat along Henyey tracks onto the main sequence."
+   "caption": "Young stars contract down Hayashi tracks, then heat along Henyey tracks onto the main sequence. Schematic figure with illustrative values, not a measured dataset.",
+   "alt": "Schematic hr figure — Hayashi and Henyey tracks to the main sequence: Young stars contract down Hayashi tracks, then heat along Henyey tracks onto the main sequence."
   },
   {
    "id": "d2",
    "title": "Spectral energy distributions by class",
    "kind": "spectrum",
    "spec": "Computed plot: x-axis wavelength 0.5–1,000 μm logarithmic; y-axis λF_λ normalised at 2.2 μm, logarithmic. Series: Class I rising to far-infrared peak near 100 μm; Class II flat-to-falling with 10 μm silicate feature schematic; Class III photospheric fall beyond near-infrared. Shade 2.2–10 μm interval used for spectral index α; annotate α ranges per class and example slopes in the shaded interval: Class I α≈+1, Class II α≈−1, Class III α≈−2.5.",
-   "alt": "Infrared slope orders envelope, disk and photosphere dominance, subject to inclination and extinction."
+   "caption": "Infrared slope orders envelope, disk and photosphere dominance, subject to inclination and extinction. Schematic figure with illustrative values, not a measured dataset.",
+   "alt": "Schematic spectrum figure — Spectral energy distributions by class: Infrared slope orders envelope, disk and photosphere dominance, subject to inclination and extinction."
   }
  ],
  "practice": {
@@ -745,5 +747,5 @@
   }
  ],
  "code": null,
- "codeNaReason": "Diagram-only unit: practice is a spectral-index calculation from stated photometry; computed diagrams carry the tracks and SEDs, and no runnable-code requirement applies."
+ "codeNaReason": "The quantitative work here is a spectral-index calculation from stated photometry in the practice problem; the diagrams carry the tracks and SEDs."
 }

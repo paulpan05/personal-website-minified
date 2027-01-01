@@ -4,7 +4,7 @@
  "title": "Tropical cyclones: energetics, tracks, hazards",
  "half": "earth",
  "sectionId": "earth-h",
- "sectionTitle": "H. Atmosphere and weather",
+ "sectionTitle": "Atmosphere and weather",
  "prereqs": [
   "E60",
   "E74"
@@ -308,14 +308,16 @@
    "title": "Tropical cyclone cross-section",
    "kind": "cross-section",
    "spec": "Radial section radius 0-400 km, height 0-16 km: eye subsidence at centre, eyewall updraft at 30 km, spiral rainbands, inflow layer at surface, outflow aloft; pressure profile inset 920 hPa centre to 1010 hPa at 400 km; wind profile peaking 65 m/s at eyewall.",
-   "alt": "The eyewall rings a calm eye, with inflow below, outflow aloft, and maximum winds at small radius."
+   "caption": "The eyewall rings a calm eye, with inflow below, outflow aloft, and maximum winds at small radius.",
+   "alt": "Schematic cross-section figure — Tropical cyclone cross-section: The eyewall rings a calm eye, with inflow below, outflow aloft, and maximum winds at small radius."
   },
   {
    "id": "d2",
    "title": "Track density and genesis regions",
    "kind": "map",
    "spec": "World map, genesis density computed as counts per 5x5 degree box from HURDAT2/IBTrACS best tracks 1980-2023, shaded in tropical ocean basins between 5 and 30 deg latitude both hemispheres; schematic typical recurving tracks poleward and eastward drawn as arrows (not data); equator band marked low genesis; scale and north arrow included.",
-   "alt": "Cyclones form over warm tropical oceans away from the equator and typically recurve poleward."
+   "caption": "Cyclones form over warm tropical oceans away from the equator and typically recurve poleward. Schematic figure with illustrative values, not a measured dataset.",
+   "alt": "Schematic map figure — Track density and genesis regions: Cyclones form over warm tropical oceans away from the equator and typically recurve poleward."
   }
  ],
  "code": {

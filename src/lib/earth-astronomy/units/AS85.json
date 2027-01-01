@@ -295,14 +295,16 @@
    "title": "Distance modulus versus redshift for w models",
    "kind": "plot",
    "spec": "x: redshift z 0 to 1.5 linear; y: distance modulus mu (mag) 38 to 45; series computed by numerical integration of 1/E(z) with H0=70 km/s/Mpc, Omega_m=0.30: flat matter-only, w=-1, w=-0.8, w=-1.2; annotate mu difference at z=0.5 between w=-0.8 and w=-1 as about -0.07 mag; schematic supernova points with 0.15 mag error bars labelled illustrative.",
-   "alt": "Supernova distances separate matter-only expansion clearly, but w variants differ by only hundredths of a magnitude."
+   "caption": "Supernova distances separate matter-only expansion clearly, but w variants differ by only hundredths of a magnitude. Schematic figure with illustrative values, not a measured dataset.",
+   "alt": "Schematic plot figure — Distance modulus versus redshift for w models: Supernova distances separate matter-only expansion clearly, but w variants differ by only hundredths of a magnitude."
   },
   {
    "id": "d2",
    "title": "Degeneracy breaking in the Omega_m-w plane",
    "kind": "plot",
    "spec": "x: Omega_m 0.15 to 0.5; y: w -1.6 to -0.4; draw elongated illustrative confidence ellipses for SNe alone (diagonal), BAO alone (different slope), CMB alone (near-vertical), and combined (small ellipse near 0.31, -1); label ellipses schematic, not fitted posteriors.",
-   "alt": "Each probe allows a different degenerate strip; their intersection is what constrains dark energy."
+   "caption": "Each probe allows a different degenerate strip; their intersection is what constrains dark energy. Schematic figure with illustrative values, not a measured dataset.",
+   "alt": "Schematic plot figure — Degeneracy breaking in the Omega_m-w plane: Each probe allows a different degenerate strip; their intersection is what constrains dark energy."
   }
  ],
  "code": {

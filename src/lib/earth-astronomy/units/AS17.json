@@ -8,7 +8,7 @@
  "prereqs": [
   "AS16"
  ],
- "accelerated": false,
+ "accelerated": true,
  "hours": 3.5,
  "question": "Three rocky planets started with similar ingredients; why did one become a furnace, one stay temperate, and one freeze and dry out?",
  "summary": "Atmospheric fate is set by greenhouse physics, water feedbacks, carbon cycling, and escape. Venus ran away to a hot CO2 state, Earth stabilised through the carbonate-silicate cycle, and Mars lost air and water as its interior and dynamo faded.",
@@ -297,14 +297,16 @@
    "title": "Surface temperature versus equilibrium temperature",
    "kind": "budget",
    "spec": "Bar chart for Venus, Earth, Mars: equilibrium temperature (K) beside actual mean surface temperature (K): Venus 232 vs 737, Earth 255 vs 288, Mars 210 vs 215. Annotate greenhouse warming in K and surface pressure in bar above each pair; y axis 0-800 K.",
-   "alt": "Greenhouse opacity, not sunlight alone, separates the three climates; Venus warms by about 500 K."
+   "caption": "Greenhouse opacity, not sunlight alone, separates the three climates; Venus warms by about 500 K.",
+   "alt": "Schematic budget figure — Surface temperature versus equilibrium temperature: Greenhouse opacity, not sunlight alone, separates the three climates; Venus warms by about 500 K."
   },
   {
    "id": "d2",
    "title": "Carbon partitioning among air and rock",
    "kind": "budget",
    "spec": "Stacked bars (log scale, bar-equivalent CO2): Venus atmosphere 92 bar; Earth atmosphere 0.0004 bar plus carbonate rock reservoir of order 60 bar-equivalent; Mars atmosphere 0.006 bar plus polar/sequestered component. Y axis log10 bar-equivalent from 10^-4 to 10^2.",
-   "alt": "Similar carbon inventories partition differently: Venus keeps carbon in air, Earth buries it in rock."
+   "caption": "Similar carbon inventories partition differently: Venus keeps carbon in air, Earth buries it in rock.",
+   "alt": "Schematic budget figure — Carbon partitioning among air and rock: Similar carbon inventories partition differently: Venus keeps carbon in air, Earth buries it in rock."
   }
  ],
  "practice": {
@@ -762,5 +764,5 @@
   }
  ],
  "code": null,
- "codeNaReason": "Registry marks AS17 diagram-only (D); the practice is a hand scale-height and greenhouse estimate with worked-calculation layout in place of runnable code."
+ "codeNaReason": "The quantitative work here is a hand hand scale-height and greenhouse estimate in the practice problem; the diagrams carry the geometry and scaling."
 }

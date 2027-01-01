@@ -4,12 +4,12 @@
  "title": "Earth's energy sources: internal heat, external radiation",
  "half": "earth",
  "sectionId": "earth-a",
- "sectionTitle": "A. Foundations, evidence, time",
+ "sectionTitle": "Foundations, evidence, time",
  "prereqs": [
   "E01",
   "E03"
  ],
- "accelerated": false,
+ "accelerated": true,
  "hours": 3,
  "question": "What energy sources drive Earth's interior and surface processes, and how large is each?",
  "summary": "Sunlight powers weather, oceans, and life at the surface, while internal heat from accretion and radioactivity drives mantle convection and plate tectonics. Comparing fluxes in watts per square metre keeps the two engines in proportion.",
@@ -313,14 +313,16 @@
    "title": "Planetary energy budget",
    "kind": "budget",
    "spec": "Bars in W/m2 log scale: incoming solar 340, reflected 100, absorbed 240, outgoing infrared 240, internal heat 0.09, tidal 0.007; annotate imbalance <1 W/m2; log axis declared.",
-   "alt": "Sunlight throughput dwarfs internal heat flow at the surface."
+   "caption": "Sunlight throughput dwarfs internal heat flow at the surface.",
+   "alt": "Schematic budget figure — Planetary energy budget: Sunlight throughput dwarfs internal heat flow at the surface."
   },
   {
    "id": "d2",
    "title": "Heat-flow map pattern",
    "kind": "map",
    "spec": "World schematic with heat flow in mW/m2: ridges 100-300, arcs 80-150, shields 35-45, ocean basins 50-70; colour scale labelled, projection equal-area stated, north arrow and scale bar.",
-   "alt": "Heat flow maps tectonic setting: high at ridges and arcs, low on shields."
+   "caption": "Heat flow maps tectonic setting: high at ridges and arcs, low on shields. Schematic figure with illustrative values, not a measured dataset.",
+   "alt": "Schematic map figure — Heat-flow map pattern: Heat flow maps tectonic setting: high at ridges and arcs, low on shields."
   }
  ],
  "code": {

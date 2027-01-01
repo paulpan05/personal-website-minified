@@ -4,7 +4,7 @@
  "title": "Soils: formation, profiles, landscape position",
  "half": "earth",
  "sectionId": "earth-e",
- "sectionTitle": "E. Surface processes and geomorphology",
+ "sectionTitle": "Surface processes and geomorphology",
  "prereqs": [
   "E39"
  ],
@@ -296,14 +296,16 @@
    "title": "Catena across a hillslope",
    "kind": "cross-section",
    "spec": "Slope cross-section 0-200 m horizontal, 0-20 m elevation, with an inset profile column at each position whose horizon thickness is vertically exaggerated about twentyfold so horizons are visible; inset depths are labelled with true values and marked not to scale: ridge A 0-0.15 m over C/R; backslope A 0-0.25 m, B 0.25-0.7 m; footslope A 0-0.4 m, clay-rich B 0.4-1.2 m; depression A 0-0.3 m, gleyed B below 0.3 m with water table at 0.3 m depth. Arrows for runoff, throughflow, and deposition. Label the profile insets schematic with exaggerated thickness.",
-   "alt": "Schematic catena: landscape position redistributes water and sediment, so one climate yields a soil sequence."
+   "caption": "Schematic catena: landscape position redistributes water and sediment, so one climate yields a soil sequence. Values are illustrative, not a measured dataset.",
+   "alt": "Schematic cross-section figure \u2014 Catena across a hillslope: Schematic catena: landscape position redistributes water and sediment, so one climate yields a soil sequence."
   },
   {
    "id": "d2",
    "title": "Texture triangle with water behaviour",
    "kind": "plot",
    "spec": "Ternary diagram of sand-silt-clay percentages summing to 100, with standard texture-class fields. Plot pinned samples (sand/silt/clay): 80/10/10 (sandy loam near the loamy-sand boundary), 40/40/20, 20/30/50. Annotate typical approximate available water capacity 0.10, 0.20, 0.18 m3/m3 respectively, labelled typical approximate values, not measurements of these samples.",
-   "alt": "Texture predicts water storage and permeability better than colour alone."
+   "caption": "Texture predicts water storage and permeability better than colour alone.",
+   "alt": "Schematic plot figure \u2014 Texture triangle with water behaviour: Texture predicts water storage and permeability better than colour alone."
   }
  ],
  "practice": {

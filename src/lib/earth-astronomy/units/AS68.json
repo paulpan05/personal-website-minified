@@ -4,7 +4,7 @@
  "title": "Magnetic fields and cosmic-ray transport in galaxies",
  "half": "astronomy",
  "sectionId": "astronomy-f",
- "sectionTitle": "F ISM & Milky Way",
+ "sectionTitle": "ISM & Milky Way",
  "prereqs": [
   "AS58",
   "AS59"
@@ -332,14 +332,16 @@
    "title": "Field tracers and weightings",
    "kind": "cross-section",
    "spec": "Disk cross-section radius 0-15 kpc, height -3 to 3 kpc; spiral ordered field lines in plane, turbulent tangles, halo field opening upward; annotate synchrotron (electrons x B_perp), RM (n_e B_parallel), dust polarization (orientation).",
-   "alt": "Each tracer weights the field differently; together they constrain structure."
+   "caption": "Each tracer weights the field differently; together they constrain structure.",
+   "alt": "Schematic cross-section figure — Field tracers and weightings: Each tracer weights the field differently; together they constrain structure."
   },
   {
    "id": "d2",
    "title": "Cosmic-ray spectrum and escape",
    "kind": "spectrum",
    "spec": "log-log x-axis energy 1e9-1e18 eV, y-axis flux E^2.7 scaled; power law steepening at knee 3e15 eV; annotate diffusion coefficient rising with energy and residence 15 Myr at GeV.",
-   "alt": "Spectrum steepening reflects energy-dependent escape and source limits."
+   "caption": "Spectrum steepening reflects energy-dependent escape and source limits.",
+   "alt": "Schematic spectrum figure — Cosmic-ray spectrum and escape: Spectrum steepening reflects energy-dependent escape and source limits."
   }
  ],
  "code": null,

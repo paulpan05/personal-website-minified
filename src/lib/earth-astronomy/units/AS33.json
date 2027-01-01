@@ -307,14 +307,16 @@
    "title": "Habitable zone insolation limits by stellar type",
    "kind": "plot",
    "spec": "Axes: x stellar effective temperature 3000 to 7000 kelvin; y insolation relative to Earth, log scale. Schematic curves through stated anchor points (stellar effective temperature, inner moist-greenhouse insolation, outer maximum-greenhouse insolation, relative to Earth): (3000 K, 0.95, 0.28), (4000 K, 1.00, 0.32), (5800 K, 1.02, 0.35), (7000 K, 1.05, 0.38), log-linear interpolation between anchors; illustrative model spread, not a named climate-model table. Equilibrium-temperature contours T_eq = 255 S^(1/4) kelvin for albedo 0.3 and 278 S^(1/4) for albedo 0. Shade zone band and mark Earth (S = 1), Venus (1.9), Mars (0.43) insolation.",
-   "alt": "Zone is a model insolation band whose edges move with stellar spectrum and assumptions."
+   "caption": "Zone is a model insolation band whose edges move with stellar spectrum and assumptions. Schematic figure with illustrative values, not a measured dataset.",
+   "alt": "Schematic plot figure — Habitable zone insolation limits by stellar type: Zone is a model insolation band whose edges move with stellar spectrum and assumptions."
   },
   {
    "id": "d2",
    "title": "Biosignature evidence chain",
    "kind": "feedback",
    "spec": "Flow diagram boxes in order: insolation in zone, mass-radius composition constrained, atmosphere detected, water and climate context, candidate gas abundance, abiotic routes excluded, disequilibrium or pattern, independent confirmation. Annotate failure modes in order: airless or Venus-like despite insolation; mass-radius degeneracy unresolved, or a sub-Neptune envelope hides the surface; flat spectrum from clouds or no air; dry or carbon-monoxide-rich context favours abiotic oxygen; abundance posterior too wide to need replenishment flux; serpentinisation or photolysis supplies the gas; single gas without disequilibrium partner; systematics or stellar contamination not reproduced by a second instrument.",
-   "alt": "Claim strength is capped by the weakest completed link in the evidence chain."
+   "caption": "Claim strength is capped by the weakest completed link in the evidence chain.",
+   "alt": "Schematic feedback figure — Biosignature evidence chain: Claim strength is capped by the weakest completed link in the evidence chain."
   }
  ],
  "code": null,

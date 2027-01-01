@@ -4,7 +4,7 @@
  "title": "Climate feedbacks, climate sensitivity",
  "half": "earth",
  "sectionId": "earth-i",
- "sectionTitle": "I. Climate system, paleoclimate, modern change",
+ "sectionTitle": "Climate system, paleoclimate, modern change",
  "prereqs": [
   "E57",
   "E64",
@@ -311,14 +311,16 @@
    "title": "Feedback contributions to sensitivity",
    "kind": "budget",
    "spec": "Horizontal bar chart of IPCC AR6 assessed feedback parameters W/m2/K: Planck -3.22, water vapour plus lapse rate combined +1.30, surface albedo +0.35, cloud +0.42, other -0.01, with very likely range whiskers; net -1.16. Annotate ECS ≈ 3.9/1.16 ≈ 3.4 °C (illustrative arithmetic from assessed feedbacks and AR6 effective forcing; AR6 best estimate 3 °C).",
-   "alt": "Amplifying feedbacks offset much of Planck damping, leaving net feedback near 1.16 W/m2 per kelvin; dividing AR6 effective forcing 3.9 by it gives an illustrative 3.4 degrees, above the AR6 best estimate of 3 degrees."
+   "caption": "Amplifying feedbacks offset much of Planck damping, leaving net feedback near 1.16 W/m2 per kelvin; dividing AR6 effective forcing 3.9 by it gives an illustrative 3.4 degrees, above the AR6 best estimate of 3 degrees. Values are illustrative, not a measured dataset.",
+   "alt": "Schematic budget figure — Feedback contributions to sensitivity: Amplifying feedbacks offset much of Planck damping, leaving net feedback near 1.16 W/m2 per kelvin; dividing AR6 effective forcing 3.9 by it gives an illustrative 3.4 degrees, above the AR6 best estimate of 3 degrees."
   },
   {
    "id": "d2",
    "title": "Equilibrium versus transient warming",
    "kind": "plot",
    "spec": "Time series years 0-300, forcing ramp to doubling at year 70 then constant; surface warming curve reaching TCR ~1.8 °C at doubling and approaching ECS 3 °C asymptotically; ocean heat uptake shading. Linear axes.",
-   "alt": "Ocean heat uptake delays warming, so transient response at doubling is well below equilibrium sensitivity."
+   "caption": "Ocean heat uptake delays warming, so transient response at doubling is well below equilibrium sensitivity.",
+   "alt": "Schematic plot figure — Equilibrium versus transient warming: Ocean heat uptake delays warming, so transient response at doubling is well below equilibrium sensitivity."
   }
  ],
  "code": {

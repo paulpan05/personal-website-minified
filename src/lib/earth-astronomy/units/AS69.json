@@ -4,7 +4,7 @@
  "title": "Galaxy types, scaling relations, mass functions",
  "half": "astronomy",
  "sectionId": "astronomy-g",
- "sectionTitle": "G Galaxies & extragalactic",
+ "sectionTitle": "Galaxies & extragalactic",
  "prereqs": [
   "AS63"
  ],
@@ -296,14 +296,16 @@
    "title": "Tully-Fisher relation",
    "kind": "plot",
    "spec": "x-axis rotation speed 50-350 km/s log scale, y-axis absolute magnitude -16 to -23 inverted; relation M=-21-7.5log10(v/200) with 0.3 mag scatter band; points schematic.",
-   "alt": "Disk luminosity rises steeply with rotation speed, enabling distances."
+   "caption": "Disk luminosity rises steeply with rotation speed, enabling distances. Schematic figure with illustrative values, not a measured dataset.",
+   "alt": "Schematic plot figure \u2014 Tully-Fisher relation: Disk luminosity rises steeply with rotation speed, enabling distances."
   },
   {
    "id": "d2",
    "title": "Stellar mass function and efficiency",
    "kind": "plot",
    "spec": "x-axis stellar mass 1e7-1e12 Msun log, left y-axis number density per dex log Schechter curve turnover 1e11 Msun; right curve efficiency versus halo mass peaking 20% at 1e12 Msun halo.",
-   "alt": "Census turns over at high mass; efficiency peaks at intermediate halos."
+   "caption": "Census turns over at high mass; efficiency peaks at intermediate halos.",
+   "alt": "Schematic plot figure \u2014 Stellar mass function and efficiency: Census turns over at high mass; efficiency peaks at intermediate halos."
   }
  ],
  "code": {

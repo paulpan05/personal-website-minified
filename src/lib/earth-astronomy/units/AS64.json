@@ -4,7 +4,7 @@
  "title": "Milky Way II: Gaia-era dynamics, streams, merger history",
  "half": "astronomy",
  "sectionId": "astronomy-f",
- "sectionTitle": "F ISM & Milky Way",
+ "sectionTitle": "ISM & Milky Way",
  "prereqs": [
   "AS50",
   "AS63"
@@ -12,7 +12,7 @@
  "accelerated": false,
  "hours": 3.5,
  "question": "How do precise stellar motions turn the Milky Way into an archaeological record of its assembly?",
- "summary": "Gaia astrometry, pinned here to DR3, maps positions and velocities for over a billion stars, revealing streams, phase spirals and debris from past mergers. Integrals of motion and chemical tagging separate accreted populations from stars born in the disk.",
+ "summary": "Gaia astrometry, here using DR3, maps positions and velocities for over a billion stars, revealing streams, phase spirals and debris from past mergers. Integrals of motion and chemical tagging separate accreted populations from stars born in the disk.",
  "entry": {
   "invitation": "Every star carries its orbit like a fingerprint, and precise measurements let us read which stars arrived together.",
   "whyItMatters": "Galaxies grow by merging, and the Milky Way's merger history is written in stellar streams and velocity substructure now measurable star by star. Reading it tests how disk galaxies assemble and how dark halos are shaped.",
@@ -296,14 +296,16 @@
    "title": "Energy-angular momentum clustering",
    "kind": "plot",
    "spec": "x-axis Lz -2000 to 2000 kpc km/s, y-axis energy in 1e5 km2/s2 from -2.5 to -0.5; disk cluster near Lz=1800, Gaia-Sausage-Enceladus near Lz=0 high eccentricity, Sagittarius clump offset; schematic computed points with stated spreads.",
-   "alt": "Accreted debris clusters in conserved quantities long after spreading on the sky."
+   "caption": "Accreted debris clusters in conserved quantities long after spreading on the sky. Schematic figure with illustrative values, not a measured dataset.",
+   "alt": "Schematic plot figure \u2014 Energy-angular momentum clustering: Accreted debris clusters in conserved quantities long after spreading on the sky."
   },
   {
    "id": "d2",
    "title": "Vertical phase spiral",
    "kind": "plot",
    "spec": "x-axis vertical position z -0.6 to 0.6 kpc, y-axis vertical velocity -40 to 40 km/s; Archimedean spiral density ridge winding twice, generated parametrically; annotate perturbation clock.",
-   "alt": "A wound phase spiral proves recent disk perturbation and disequilibrium."
+   "caption": "A wound phase spiral proves recent disk perturbation and disequilibrium.",
+   "alt": "Schematic plot figure \u2014 Vertical phase spiral: A wound phase spiral proves recent disk perturbation and disequilibrium."
   }
  ],
  "code": {

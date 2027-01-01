@@ -4,7 +4,7 @@
  "title": "Floodplains, deltas, alluvial architecture",
  "half": "earth",
  "sectionId": "earth-e",
- "sectionTitle": "E. Surface processes and geomorphology",
+ "sectionTitle": "Surface processes and geomorphology",
  "prereqs": [
   "E16",
   "E42"
@@ -295,14 +295,16 @@
    "title": "Floodplain cross-section and avulsion",
    "kind": "cross-section",
    "spec": "Valley cross-section 0-2 km wide, elevation 0-15 m, schematic: active channel bed at 8 m elevation, levee crests 12 m, distal floodplain 9 m, crevasse splay wedge 0.5-2 m thick, abandoned channel mud plug, older channel-belt sandstone ribbon 5 m thick encased in mudstone below 5 m. Annotate active-belt superelevation about 3 m above distal floodplain. Label schematic.",
-   "alt": "Schematic section: levee growth superelevates the belt until avulsion relocates the channel."
+   "caption": "Schematic section: levee growth superelevates the belt until avulsion relocates the channel. Values are illustrative, not a measured dataset.",
+   "alt": "Schematic cross-section figure \u2014 Floodplain cross-section and avulsion: Schematic section: levee growth superelevates the belt until avulsion relocates the channel."
   },
   {
    "id": "d2",
    "title": "Delta dominance ternary and budget",
    "kind": "plot",
    "spec": "Ternary river-wave-tide influence (percent, summing to 100) with illustrative positions: river-dominated 70/15/15, wave-dominated 20/65/15, tide-dominated 20/15/65, labelled illustrative. Beside it budget bars in million m3/yr for the pinned example: supply 62, wave/tide removal 15, accommodation 40, net +7 (progradation).",
-   "alt": "Delta shape follows process dominance; growth follows the volume budget."
+   "caption": "Delta shape follows process dominance; growth follows the volume budget. Schematic figure with illustrative values, not a measured dataset.",
+   "alt": "Schematic plot figure \u2014 Delta dominance ternary and budget: Delta shape follows process dominance; growth follows the volume budget."
   }
  ],
  "practice": {
@@ -739,5 +741,5 @@
   }
  ],
  "code": null,
- "codeNaReason": "Interpretation unit: map and stratigraphic-architecture reading is the assessed method, and no computation is required by the registry for this unit."
+ "codeNaReason": "Interpretation unit: map and stratigraphic-architecture reading is the assessed method."
 }

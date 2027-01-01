@@ -306,14 +306,16 @@
    "title": "Equatorial and horizon coordinates",
    "kind": "orbit",
    "spec": "Celestial sphere schematic: equator, ecliptic tilted 23.44 deg, poles, observer horizon at latitude 40 deg; mark declination, right ascension from equinox, hour angle to meridian; angles in degrees.",
-   "alt": "Two coordinate systems share one sky: equatorial coordinates are fixed to the stars, horizon coordinates rotate with the observer."
+   "caption": "Two coordinate systems share one sky: equatorial coordinates are fixed to the stars, horizon coordinates rotate with the observer. Schematic figure with illustrative values, not a measured dataset.",
+   "alt": "Schematic orbit figure — Equatorial and horizon coordinates: Two coordinate systems share one sky: equatorial coordinates are fixed to the stars, horizon coordinates rotate with the observer."
   },
   {
    "id": "d2",
    "title": "Noon solar altitude and day length versus date",
    "kind": "plot",
    "spec": "x: day of year 0-365; left y: noon altitude deg at latitude 40 from 90-|40-dec|, dec=23.44 sin curve; right y: day length hours from cosH=-tan40 tan(dec); mark solstices and equinoxes with values.",
-   "alt": "Tilt makes noon Sun height and day length vary together, reinforcing seasonal heating contrast at mid-latitudes."
+   "caption": "Tilt makes noon Sun height and day length vary together, reinforcing seasonal heating contrast at mid-latitudes.",
+   "alt": "Schematic plot figure — Noon solar altitude and day length versus date: Tilt makes noon Sun height and day length vary together, reinforcing seasonal heating contrast at mid-latitudes."
   }
  ],
  "practice": {

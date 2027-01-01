@@ -297,14 +297,16 @@
    "title": "Saturn ring structure and resonances",
    "kind": "orbit",
    "spec": "Schematic radial profile (not a measured trace): x distance from Saturn centre 65,000-145,000 km, y optical depth (log). Draw plateau ranges of roughly tau 0.05-0.15 in the C ring, 0.4 to above 2 in the B ring, 0.05-0.15 in the Cassini Division, and 0.4-1 in the A ring, dropping near zero in the Encke Gap (Pan) and Keeler Gap (Daphnis). Mark the B-ring outer edge / Cassini Division inner boundary at about 117,500 km labelled Mimas 2:1 resonance (edge only, not the full division width), and a vertical line at the Roche-limit estimate of about 134,000 km for solid-ice particle density, noting the value depends on assumed particle density.",
-   "alt": "Resonances and moonlets carve gaps in an otherwise continuous particle disk."
+   "caption": "Resonances and moonlets carve gaps in an otherwise continuous particle disk. Schematic figure with illustrative values, not a measured dataset.",
+   "alt": "Schematic orbit figure — Saturn ring structure and resonances: Resonances and moonlets carve gaps in an otherwise continuous particle disk."
   },
   {
    "id": "d2",
    "title": "Roche limit and ring confinement",
    "kind": "cross-section",
    "spec": "Schematic: planet centre, Roche limit circle at 2.44 planetary radii (fluid, equal density), ring particles inside, moons outside; annotate tidal stretching exceeding self-gravity inside, accretion possible outside, and note that narrow rings outside the Roche limit require confinement against spreading; inset shepherd moons flanking a narrow ring with torque arrows.",
-   "alt": "Inside the Roche limit material stays as particles; shepherds confine narrow rings at edges."
+   "caption": "Inside the Roche limit material stays as particles; shepherds confine narrow rings at edges. Schematic figure with illustrative values, not a measured dataset.",
+   "alt": "Schematic cross-section figure — Roche limit and ring confinement: Inside the Roche limit material stays as particles; shepherds confine narrow rings at edges."
   }
  ],
  "practice": {

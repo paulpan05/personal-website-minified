@@ -591,8 +591,11 @@ Workers via OpenNext. Canonical origin:
   surface-scoped. Content is typed JSON in
   `src/lib/earth-astronomy/units/` + `sources.json` (generated index
   via `scripts/gen-earth-astronomy-index.mjs`; sections/plans/counts/
-  hours derived, `astro-*` authoring ids normalized to
-  `astronomy-*`), server-rendered reading layer with KaTeX
+  hours derived, canonical `sectionId`/`sectionTitle` and
+  prerequisite-closed accelerated plan gate-enforced by
+  `scripts/earth-astronomy-gates.mjs`; diagram `spec` is internal
+  compose data never rendered, finished `caption` renders),
+  server-rendered reading layer with KaTeX
   htmlAndMathml strict for `$...$` spans, client islands for
   search/progress/lecture/practice/cards/quiz. Lectures short/deep in
   private R2 under `earth-astronomy/<unit>/` with `metadata.json`

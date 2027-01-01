@@ -3,8 +3,8 @@
  "slug": "core-collapse-neutron-stars-pulsars-magnetars",
  "title": "Core collapse, neutron stars, pulsars, magnetars",
  "half": "astronomy",
- "sectionId": "astro-e",
- "sectionTitle": "E Compact objects & high-energy",
+ "sectionId": "astronomy-e",
+ "sectionTitle": "Compact objects & high-energy",
  "prereqs": [
   "AS48",
   "AS51"
@@ -303,14 +303,16 @@
    "title": "Core-collapse sequence",
    "kind": "timeline",
    "spec": "Timeline with log time axis from 0.01 s to 10 s: iron core collapse, bounce at nuclear density, shock stall near 150 km at 0.1 s, neutrino heating and shock revival near 0.5 s, proto-neutron star cooling over 10 s. Annotate energies: neutrinos 10^53 erg, kinetic 10^51 erg, light 10^49 erg.",
-   "alt": "Collapse is fast, the shock stalls, and neutrino heating over the next second decides the explosion."
+   "caption": "Collapse is fast, the shock stalls, and neutrino heating over the next second decides the explosion.",
+   "alt": "Schematic timeline figure \u2014 Core-collapse sequence: Collapse is fast, the shock stalls, and neutrino heating over the next second decides the explosion."
   },
   {
    "id": "d2",
    "title": "Pulsar period-period-derivative diagram",
    "kind": "plot",
    "spec": "Plot: x = period 0.001 to 10 s (log), y = period derivative 10^-21 to 10^-10 (log). Diagonal lines of constant field 10^8, 10^12, 10^15 gauss from B = 3.2 x 10^19 sqrt(P Pdot) gauss; clusters marked millisecond pulsars, ordinary pulsars, magnetars; diagonal characteristic-age lines tau = P/(2 Pdot) at 10^3 and 10^7 years.",
-   "alt": "One diagram separates recycled, ordinary, and magnetar populations by field and age."
+   "caption": "One diagram separates recycled, ordinary, and magnetar populations by field and age.",
+   "alt": "Schematic plot figure \u2014 Pulsar period-period-derivative diagram: One diagram separates recycled, ordinary, and magnetar populations by field and age."
   }
  ],
  "practice": {
@@ -762,5 +764,5 @@
   }
  ],
  "code": null,
- "codeNaReason": "Diagram-only unit in the registry (D): spin-down and field estimates are worked calculations; no runnable code is required for this tier."
+ "codeNaReason": "Spin-down and field estimates are worked by hand in the practice problem; the diagrams carry the geometry and scaling."
 }

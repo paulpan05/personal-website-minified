@@ -4,7 +4,7 @@
  "title": "Disk and elliptical dynamics; dark-matter halos",
  "half": "astronomy",
  "sectionId": "astronomy-g",
- "sectionTitle": "G Galaxies & extragalactic",
+ "sectionTitle": "Galaxies & extragalactic",
  "prereqs": [
   "AS63",
   "AS69"
@@ -304,14 +304,16 @@
    "title": "Rotation curve decomposition",
    "kind": "plot",
    "spec": "x-axis radius 0-30 kpc, y-axis speed 0-260 km/s; observed flat points with errors; stellar disk component peaking 150 km/s at 7 kpc declining; gas component low; halo component rising to 200; total flat.",
-   "alt": "Components sum to flat total; disk-halo trade-off is the degeneracy."
+   "caption": "Components sum to flat total; disk-halo trade-off is the degeneracy.",
+   "alt": "Schematic plot figure \u2014 Rotation curve decomposition: Components sum to flat total; disk-halo trade-off is the degeneracy."
   },
   {
    "id": "d2",
    "title": "Cusp versus core in dwarfs",
    "kind": "plot",
    "spec": "log-log x-axis radius 0.1-10 kpc, y-axis density; NFW cusp slope -1 inner, cored profile flat inner; inset rotation speed rising steeply versus slowly.",
-   "alt": "Inner density slope distinguishes cusped from cored halos in dwarfs."
+   "caption": "Inner density slope distinguishes cusped from cored halos in dwarfs.",
+   "alt": "Schematic plot figure \u2014 Cusp versus core in dwarfs: Inner density slope distinguishes cusped from cored halos in dwarfs."
   }
  ],
  "code": {

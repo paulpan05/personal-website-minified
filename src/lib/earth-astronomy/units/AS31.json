@@ -9,7 +9,7 @@
   "AS05",
   "AS27"
  ],
- "accelerated": false,
+ "accelerated": true,
  "hours": 4.0,
  "question": "How does starlight filtering through, or disappearing behind, a planet reveal atmospheric composition and temperature?",
  "summary": "Transmission spectroscopy measures wavelength-dependent transit radius through the terminator atmosphere; emission spectroscopy measures dayside thermal light in secondary eclipse. Scale height, clouds, stellar contamination, and retrieval degeneracy set what can be claimed.",
@@ -305,14 +305,16 @@
    "title": "Transmission spectrum, clear versus cloudy",
    "kind": "spectrum",
    "spec": "Axes: x wavelength 0.6 to 5 micrometres, log scale; y transit depth offset in parts per million relative to continuum. Schematic Gaussian bands in log wavelength, offset = sum over bands of A exp[-(ln(lambda/lambda0))^2/(2×0.08^2)] with lambda0 = 1.4, 1.9, 2.7 micrometres (water), A = 250 ppm clear and A = 60 ppm with a cloud deck at 1 millibar; flat line at 0 for high mean molecular weight. Error bars 30 ppm per bin. Band positions and amplitudes are schematic, not a retrieved spectrum.",
-   "alt": "Clouds truncate molecular features; flat spectra remain ambiguous between clouds and compact air."
+   "caption": "Clouds truncate molecular features; flat spectra remain ambiguous between clouds and compact air. Schematic figure with illustrative values, not a measured dataset.",
+   "alt": "Schematic spectrum figure — Transmission spectrum, clear versus cloudy: Clouds truncate molecular features; flat spectra remain ambiguous between clouds and compact air."
   },
   {
    "id": "d2",
    "title": "Signal size versus scale height",
    "kind": "plot",
    "spec": "Axes: x scale height 5 to 1000 kilometres, log scale; y transmission feature amplitude parts per million, log scale. Computed lines amplitude per scale height = 2 (H/R_p) (R_p/R_star)^2 in ppm: Earth-Sun (R_p = 6371 km, ratio 0.0092, slope 0.027 ppm per km of H), sub-Neptune around K dwarf (R_p = 16000 km, ratio 0.04, slope 0.20), hot Jupiter around Sun (R_p = 70000 km, ratio 0.1, slope 0.29). Mark systematics floors at 10 and 50 ppm.",
-   "alt": "Puffy hydrogen atmospheres are loud; temperate rocky atmospheres whisper below systematics floors."
+   "caption": "Puffy hydrogen atmospheres are loud; temperate rocky atmospheres whisper below systematics floors.",
+   "alt": "Schematic plot figure — Signal size versus scale height: Puffy hydrogen atmospheres are loud; temperate rocky atmospheres whisper below systematics floors."
   }
  ],
  "code": {

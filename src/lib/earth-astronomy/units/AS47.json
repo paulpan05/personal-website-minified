@@ -8,7 +8,7 @@
  "prereqs": [
   "AS46"
  ],
- "accelerated": false,
+ "accelerated": true,
  "hours": 3.0,
  "question": "How do dying low-mass stars shed their envelopes, enrich the interstellar medium, and leave white dwarfs behind?",
  "summary": "Asymptotic-giant-branch stars burn hydrogen and helium in alternating shells, pulse thermally, dredge up carbon and s-process elements, and drive dusty winds that eject the envelope. The exposed hot core ionises the ejecta as a planetary nebula before cooling as a white dwarf.",
@@ -295,14 +295,16 @@
    "title": "AGB to planetary nebula to white dwarf track",
    "kind": "hr",
    "spec": "Computed schematic HR diagram: x-axis effective temperature 2,500–150,000 K decreasing rightward logarithmic; y-axis luminosity 10⁻²–10⁴·⁵ L☉ logarithmic. Series: AGB ascent to ~10⁴ L☉ at 3,000 K with thermal-pulse loops schematic; constant-luminosity heating track to 100,000 K; white-dwarf cooling descent. Mark planetary-nebula visibility window where T>30,000 K and envelope still dense, declared schematic.",
-   "alt": "Envelope loss ends the AGB; the core heats, ionises ejecta, then cools as a white dwarf."
+   "caption": "Envelope loss ends the AGB; the core heats, ionises ejecta, then cools as a white dwarf. Schematic figure with illustrative values, not a measured dataset.",
+   "alt": "Schematic hr figure — AGB to planetary nebula to white dwarf track: Envelope loss ends the AGB; the core heats, ionises ejecta, then cools as a white dwarf."
   },
   {
    "id": "d2",
    "title": "Nebular expansion age and size",
    "kind": "plot",
    "spec": "Computed plot: x-axis expansion velocity 10–50 km/s; y-axis age in years logarithmic 10³–10⁵. Series: age = r/v for nebular radii r=0.1, 0.3, 1.0 pc. Mark typical point 0.3 pc at 20 km/s ≈ 14,700 yr. Annotate visibility window roughly 10⁴ yr before dispersal and central-star fading.",
-   "alt": "Expansion ages of order ten thousand years match nebular visibility lifetimes."
+   "caption": "Expansion ages of order ten thousand years match nebular visibility lifetimes.",
+   "alt": "Schematic plot figure — Nebular expansion age and size: Expansion ages of order ten thousand years match nebular visibility lifetimes."
   }
  ],
  "practice": {
@@ -742,5 +744,5 @@
   }
  ],
  "code": null,
- "codeNaReason": "Diagram-only unit: practice is a nebular expansion-age calculation; computed diagrams carry the track and age relation, and no runnable-code requirement applies."
+ "codeNaReason": "The quantitative work here is a nebular expansion-age calculation in the practice problem; the diagrams carry the track and age relation."
 }

@@ -305,14 +305,16 @@
    "title": "Butterfly diagram schematic",
    "kind": "plot",
    "spec": "Axes: x time years 0 to 33 covering three cycles; y emergence latitude -40 to 40 degrees. Schematic generated points, not observations: 60 points per cycle per hemisphere at deterministic pseudo-random times (seed 11), latitude magnitude = 32 - 26×(cycle phase) degrees plus Gaussian scatter of 4 degrees, polarity colour alternating by cycle, point size proportional to a drawn spot area. Declare schematic in the figure caption.",
-   "alt": "Schematic butterfly diagram: spots migrate equatorward each cycle while polarity reverses, giving a 22-year magnetic period."
+   "caption": "Schematic butterfly diagram: spots migrate equatorward each cycle while polarity reverses, giving a 22-year magnetic period. Values are illustrative, not a measured dataset.",
+   "alt": "Schematic plot figure — Butterfly diagram schematic: Schematic butterfly diagram: spots migrate equatorward each cycle while polarity reverses, giving a 22-year magnetic period."
   },
   {
    "id": "d2",
    "title": "Coronal temperature and wind speed profile",
    "kind": "profile",
    "spec": "Axes: x heliocentric distance 1 to 10 solar radii, log scale; left y temperature kelvin, log scale, through anchor points (1.0 R, 5770 K), (1.01 R, 20000 K chromosphere), (1.05 R, 500000 K transition region), (1.5 R, 1.5 MK corona), (10 R, 1 MK), log-linear interpolation; right y wind speed km/s, schematic Parker-like curves v = v_inf sqrt(1-exp(-(r/R-1)/2)) with v_inf = 400 slow and 700 fast. Mark chromosphere and transition region.",
-   "alt": "Temperature rises outward into corona while wind accelerates along open field lines."
+   "caption": "Temperature rises outward into corona while wind accelerates along open field lines. Schematic figure with illustrative values, not a measured dataset.",
+   "alt": "Schematic profile figure — Coronal temperature and wind speed profile: Temperature rises outward into corona while wind accelerates along open field lines."
   }
  ],
  "code": {

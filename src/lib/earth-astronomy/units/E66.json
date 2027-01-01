@@ -312,14 +312,16 @@
    "title": "Harmonic tide synthesis",
    "kind": "plot",
    "spec": "Computed plot: x-axis time 0-15 days, y-axis height -2 to 2 m; series M2 amplitude 1.2 m period 12.42 h, S2 amplitude 0.4 m period 12.00 h, sum showing spring range 3.2 m near day 0 and neap range 1.6 m near day 7.4; annotate beat period 14.8 days. Linear axes.",
-   "alt": "Two constituents beating together produce the spring-neap cycle in tidal range."
+   "caption": "Two constituents beating together produce the spring-neap cycle in tidal range.",
+   "alt": "Schematic plot figure \u2014 Harmonic tide synthesis: Two constituents beating together produce the spring-neap cycle in tidal range."
   },
   {
    "id": "d2",
    "title": "Amphidromic system schematic",
    "kind": "map",
    "spec": "Map schematic of rectangular basin 0-60E, 0-40N with scale bar and north arrow: amphidromic point at centre with range 0 m, cotidal lines radiating labelled high-water phase 0-11 h rotating anticlockwise (Northern Hemisphere), corange contours 0.2, 0.5, 1.0, 2.0 m increasing toward coasts; annotate resonance amplification at bay head.",
-   "alt": "Schematic map: tidal waves rotate around amphidromic points; range grows toward coasts and resonant bays."
+   "caption": "Schematic map: tidal waves rotate around amphidromic points; range grows toward coasts and resonant bays. Values are illustrative, not a measured dataset.",
+   "alt": "Schematic map figure \u2014 Amphidromic system schematic: Schematic map: tidal waves rotate around amphidromic points; range grows toward coasts and resonant bays."
   }
  ],
  "code": {

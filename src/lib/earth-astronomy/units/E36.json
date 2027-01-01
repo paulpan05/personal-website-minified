@@ -4,7 +4,7 @@
  "title": "Cenozoic Earth: cooling, gateways, icehouse onset",
  "half": "earth",
  "sectionId": "earth-d",
- "sectionTitle": "D. Earth history",
+ "sectionTitle": "Earth history",
  "prereqs": [
   "E08",
   "E26"
@@ -304,14 +304,16 @@
    "title": "Cenozoic temperature and ice volume curve",
    "kind": "plot",
    "spec": "Plot x axis age 66 to 0 Ma reversed, y axis benthic oxygen isotope per mil 0 to 5 increasing upward labelled colder and more ice, schematic curve, not plotted data: low in Eocene, step up at 34 Ma, Miocene variation, rise after 2.7 Ma with glacial oscillations. Events PETM 56, Eocene-Oligocene 34, Panama 3 Ma annotated.",
-   "alt": "Stepwise cooling and ice growth replaced Eocene warmth over the Cenozoic."
+   "caption": "Stepwise cooling and ice growth replaced Eocene warmth over the Cenozoic. Schematic figure with illustrative values, not a measured dataset.",
+   "alt": "Schematic plot figure \u2014 Cenozoic temperature and ice volume curve: Stepwise cooling and ice growth replaced Eocene warmth over the Cenozoic."
   },
   {
    "id": "d2",
    "title": "Gateway changes map",
    "kind": "map",
    "spec": "World map Mollweide projection, scale bar, north arrow, modern continents faint, arrows showing Drake Passage circumpolar flow, Panama closure blocking Pacific-Caribbean flow, Tethys closure, Himalaya and Andes uplift hatched, Antarctic ice cap white. Labels with approximate ages.",
-   "alt": "Gateways and uplift reorganized circulation and weathering as climate cooled."
+   "caption": "Gateways and uplift reorganized circulation and weathering as climate cooled.",
+   "alt": "Schematic map figure \u2014 Gateway changes map: Gateways and uplift reorganized circulation and weathering as climate cooled."
   }
  ],
  "code": {

@@ -8,7 +8,7 @@
  "prereqs": [
   "E69"
  ],
- "accelerated": false,
+ "accelerated": true,
  "hours": 3.5,
  "question": "When does rising air keep rising into thunderstorms, and when does the atmosphere suppress vertical motion?",
  "summary": "Air parcels cool adiabatically as they rise, dry at about 9.8 kelvin per kilometre and moist at roughly half that once condensation releases latent heat. Comparing parcel and environmental lapse rates determines stability, cloud base, and convective energy available to storms.",
@@ -324,14 +324,16 @@
    "title": "Parcel versus environment lapse rates",
    "kind": "profile",
    "spec": "Computed profile for a stated illustrative sounding: x-axis temperature -60 to 35 C, y-axis height 0-12 km; environment 30 C at the surface lapsing at 7.0 K/km throughout; parcel starting at 33 C with dewpoint 24 C, dry-adiabatic at 9.8 K/km to the LCL near 1.1 km, then moist-adiabatic at 5.5 K/km to 5 km, 7.0 K/km from 5 to 8 km, and 9.0 K/km above 8 km as little vapour remains to condense. The parcel is slightly colder than the environment just above the LCL, crosses it at the level of free convection near 1.2 km, stays warmer through the middle troposphere, and crosses back at the equilibrium level near 10.8 km. Shade the positive-buoyancy area between the curves from the level of free convection to the equilibrium level and label it CAPE (about 1,350 J/kg for this illustrative sounding); a second dashed scenario adds an inversion warming of 2 K between 2 and 2.5 km. Linear axes.",
-   "alt": "Illustrative computed profile: above the lifting condensation level the parcel cools more slowly than the environment through the middle troposphere, then faster above about 8 km, so the curves cross at the level of free convection near 1.2 km and again at the equilibrium level near 10.8 km; the enclosed positive-buoyancy area is the CAPE."
+   "caption": "Illustrative computed profile: above the lifting condensation level the parcel cools more slowly than the environment through the middle troposphere, then faster above about 8 km, so the curves cross at the level of free convection near 1.2 km and again at the equilibrium level near 10.8 km; the enclosed positive-buoyancy area is the CAPE. Values are illustrative, not a measured dataset.",
+   "alt": "Schematic profile figure — Parcel versus environment lapse rates: Illustrative computed profile: above the lifting condensation level the parcel cools more slowly than the environment through the middle troposphere, then faster above about 8 km, so the curves cross at the level of free convection near 1.2 km and again at the equilibrium level near 10.8 km; the enclosed positive-buoyancy area is the CAPE."
   },
   {
    "id": "d2",
    "title": "Skew-T style sounding schematic",
    "kind": "plot",
    "spec": "Schematic skew-T: x-axis temperature skewed, y-axis pressure log scale 1000-200 hPa declared logarithmic; sounding temperature and dewpoint curves, dry adiabats and moist adiabats faint, parcel path highlighted, markers for LCL near 850 hPa, LFC 800 hPa, equilibrium level 250 hPa, cap inversion shaded. Label schematic, not operational chart.",
-   "alt": "Schematic sounding diagram: cloud base, cap, and buoyant layer for parcel ascent."
+   "caption": "Schematic sounding diagram: cloud base, cap, and buoyant layer for parcel ascent. Values are illustrative, not a measured dataset.",
+   "alt": "Schematic plot figure — Skew-T style sounding schematic: Schematic sounding diagram: cloud base, cap, and buoyant layer for parcel ascent."
   }
  ],
  "code": {

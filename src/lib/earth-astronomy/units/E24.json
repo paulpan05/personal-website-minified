@@ -4,12 +4,12 @@
  "title": "Mid-ocean ridges, oceanic lithosphere",
  "half": "earth",
  "sectionId": "earth-c",
- "sectionTitle": "C. Structure, tectonics, solid-Earth geophysics",
+ "sectionTitle": "Structure, tectonics, solid-Earth geophysics",
  "prereqs": [
   "E12",
   "E22"
  ],
- "accelerated": false,
+ "accelerated": true,
  "hours": 3,
  "question": "How is oceanic lithosphere created, cooled, and structured at ridges?",
  "summary": "Ridges accrete crust by magmatic and tectonic extension, then lithosphere cools, thickens, subsides and hydrates as it ages. Depth-age, heat flow and seismic structure test cooling models.",
@@ -303,14 +303,16 @@
    "title": "Depth-age cooling curve",
    "kind": "plot",
    "spec": "x: age Ma 0-160; y: depth m 2000-6500 inverted; half-space curve d=2500+350 sqrt(t) for t under 70 Ma, plate-model curve d=6400-3200 exp(-t/62.8) flattening at older ages, both computed from those formulas; annotate heat flow twin curve q=510/sqrt(t) mW/m2",
-   "alt": "Depth follows square-root cooling then flattens for old lithosphere."
+   "caption": "Depth follows square-root cooling then flattens for old lithosphere.",
+   "alt": "Schematic plot figure \u2014 Depth-age cooling curve: Depth follows square-root cooling then flattens for old lithosphere."
   },
   {
    "id": "d2",
    "title": "Ridge cross-sections by spreading rate",
    "kind": "cross-section",
    "spec": "Two panels fast axial high with magma lens, slow axial valley with detachment fault and core complex; crust layers, dikes, hydrothermal circulation arrows, scale km",
-   "alt": "Spreading rate controls morphology and magmatic versus tectonic extension."
+   "caption": "Spreading rate controls morphology and magmatic versus tectonic extension.",
+   "alt": "Schematic cross-section figure \u2014 Ridge cross-sections by spreading rate: Spreading rate controls morphology and magmatic versus tectonic extension."
   }
  ],
  "practice": {

@@ -4,7 +4,7 @@
  "title": "Abrupt climate change, tipping elements: evidence",
  "half": "earth",
  "sectionId": "earth-i",
- "sectionTitle": "I. Climate system, paleoclimate, modern change",
+ "sectionTitle": "Climate system, paleoclimate, modern change",
  "prereqs": [
   "E64",
   "E81"
@@ -227,7 +227,7 @@
      ],
      "sourceRefs": [
       {
-       "sourceId": "ipcc-ar6",
+       "sourceId": "ipcc-ar6-synthesis",
        "locator": "AR6 Synthesis Report (2023), warm-water coral reefs"
       },
       {
@@ -314,15 +314,17 @@
    "id": "d1",
    "title": "Dansgaard–Oeschger sawtooth pattern (illustrative)",
    "kind": "plot",
-   "spec": "Illustrative synthetic sawtooth, not ice-core data: a schematic Greenland temperature-anomaly curve against age from 60 to 25 ka, drawn from the stated pattern of repeated abrupt warmings of about +8 C within decades followed by gradual cooling over 1-2 ka, with cold stadials marked and a schematic Younger Dryas inset from 13 to 11.5 ka. No measured dataset is plotted; label the figure 'illustrative pattern, not a record'. Linear axes.",
-   "alt": "Illustrative schematic, not measured ice-core data: glacial Greenland warmed abruptly many times in a sawtooth pattern, showing fast reorganisation under glacial conditions."
+   "spec": "Illustrative synthetic sawtooth, not ice-core data: a schematic Greenland temperature-anomaly curve against age from 60 to 25 ka, drawn from the stated pattern of repeated abrupt warmings of about +8 C within decades followed by gradual cooling over 1-2 ka, with cold stadials marked and a schematic Younger Dryas inset from 13 to 11.5 ka. No measured dataset is plotted; The figure is labelled 'illustrative pattern, not a record'. Linear axes.",
+   "caption": "Illustrative schematic, not measured ice-core data: glacial Greenland warmed abruptly many times in a sawtooth pattern, showing fast reorganisation under glacial conditions. Values are illustrative, not a measured dataset.",
+   "alt": "Schematic plot figure — Dansgaard–Oeschger sawtooth pattern (illustrative): Illustrative schematic, not measured ice-core data: glacial Greenland warmed abruptly many times in a sawtooth pattern, showing fast reorganisation under glacial conditions."
   },
   {
    "id": "d2",
    "title": "Hysteresis stability diagram (schematic)",
    "kind": "feedback",
-   "spec": "Schematic hysteresis diagram with illustrative values: x-axis freshwater forcing from 0 to 1 in arbitrary units; y-axis overturning strength from 0 to 20 Sv (1 Sv, one sverdrup, is a flow of one million cubic metres per second). An upper strong branch near 15 Sv ends at an illustrative collapse fold at forcing 0.65; a lower weak branch near 3 Sv ends at an illustrative recovery fold at forcing 0.35; an unstable middle branch is dashed between the folds, with arrows tracing the hysteresis loop. Annotate the salt-advection feedback and label the figure 'schematic'.",
-   "alt": "Schematic hysteresis diagram with illustrative values: overturning can have two stable states, so recovery may require forcing to fall well below the collapse threshold."
+   "spec": "Schematic hysteresis diagram with illustrative values: x-axis freshwater forcing from 0 to 1 in arbitrary units; y-axis overturning strength from 0 to 20 Sv (1 Sv, one sverdrup, is a flow of one million cubic metres per second). An upper strong branch near 15 Sv ends at an illustrative collapse fold at forcing 0.65; a lower weak branch near 3 Sv ends at an illustrative recovery fold at forcing 0.35; an unstable middle branch is dashed between the folds, with arrows tracing the hysteresis loop. Annotate the salt-advection feedback and The figure is labelled 'schematic'.",
+   "caption": "Schematic hysteresis diagram with illustrative values: overturning can have two stable states, so recovery may require forcing to fall well below the collapse threshold. Values are illustrative, not a measured dataset.",
+   "alt": "Schematic feedback figure — Hysteresis stability diagram (schematic): Schematic hysteresis diagram with illustrative values: overturning can have two stable states, so recovery may require forcing to fall well below the collapse threshold."
   }
  ],
  "code": {
@@ -442,7 +444,7 @@
    ],
    "sourceRefs": [
     {
-     "sourceId": "ipcc-ar6",
+     "sourceId": "ipcc-ar6-synthesis",
      "locator": "AR6 Synthesis Report (2023), warm-water coral reefs"
     }
    ]
@@ -613,7 +615,7 @@
    ],
    "sourceRefs": [
     {
-     "sourceId": "ipcc-ar6",
+     "sourceId": "ipcc-ar6-synthesis",
      "locator": "AR6 Synthesis Report (2023), warm-water coral reefs"
     }
    ]

@@ -4,7 +4,7 @@
  "title": "Galaxy evolution: Madau plot, quenching, mergers",
  "half": "astronomy",
  "sectionId": "astronomy-g",
- "sectionTitle": "G Galaxies & extragalactic",
+ "sectionTitle": "Galaxies & extragalactic",
  "prereqs": [
   "AS71",
   "AS73"
@@ -305,14 +305,16 @@
    "title": "Madau plot: cosmic star formation density",
    "kind": "plot",
    "spec": "Plot log SFR density (Msun/yr/Mpc^3) versus redshift 0 to 8 (reversed axis, time increasing right to left optional): values approx z=0:0.01, z=1:0.06, z=2:0.10 peak, z=3:0.08, z=4:0.05, z=6:0.015, z=8:0.005. Shaded uncertainty band factor 1.5; annotate integrated stellar mass density check.",
-   "alt": "Star formation density peaks near redshift 2 at ten times today's value."
+   "caption": "Star formation density peaks near redshift 2 at ten times today's value.",
+   "alt": "Schematic plot figure — Madau plot: cosmic star formation density: Star formation density peaks near redshift 2 at ten times today's value."
   },
   {
    "id": "d2",
    "title": "Main sequence and quenching departure",
    "kind": "plot",
    "spec": "Log-log SFR (0.01 to 300 Msun/yr) versus stellar mass (10^8 to 10^12 Msun): main-sequence lines at z=2 (SFR approx 3e-9 x Mstar per year) and z=0 (SFR approx 1e-10 x Mstar per year, thirty times lower), scatter band 0.3 dex, quenched cloud 1-2 dex below sequence at high mass, arrow showing quenching path through green valley.",
-   "alt": "Galaxies grow along a main sequence that sinks with time; quenched systems fall well below it."
+   "caption": "Galaxies grow along a main sequence that sinks with time; quenched systems fall well below it.",
+   "alt": "Schematic plot figure — Main sequence and quenching departure: Galaxies grow along a main sequence that sinks with time; quenched systems fall well below it."
   }
  ],
  "code": null,
@@ -768,5 +770,5 @@
    "sourceId": "openstax-astronomy-2e"
   }
  ],
- "codeNaReason": "Diagram-only unit in the registry; practice is a quantitative Madau-plot and specific-SFR reading worked in the solution."
+ "codeNaReason": "The quantitative work here is a quantitative Madau-plot and specific-SFR reading in the practice problem, worked through in its solution; the diagrams carry the geometry and scaling."
 }

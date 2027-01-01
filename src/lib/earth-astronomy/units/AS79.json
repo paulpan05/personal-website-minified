@@ -4,7 +4,7 @@
  "title": "Expanding universe: Hubble-Lemaitre, FLRW, distance measures",
  "half": "astronomy",
  "sectionId": "astronomy-h",
- "sectionTitle": "H Cosmology",
+ "sectionTitle": "Cosmology",
  "prereqs": [
   "AS12"
  ],
@@ -321,14 +321,16 @@
    "title": "Scale factor history by component era",
    "kind": "plot",
    "spec": "Plot a(t) 0 to 1 versus time 0 to 14 Gyr for flat LambdaCDM Omega_m=0.315, H0=67.4: computed by integrating Friedmann equation; mark radiation-matter equality (a=1/3400, t=50 kyr, inset log), matter-Lambda equality a=0.77, present day slope H0. Dashed matter-only curve reaching a=1 at 9.7 Gyr (2/(3H0) for H0=67.4) for comparison.",
-   "alt": "Expansion decelerated under matter, then accelerated as Lambda came to dominate."
+   "caption": "Expansion decelerated under matter, then accelerated as Lambda came to dominate.",
+   "alt": "Schematic plot figure — Scale factor history by component era: Expansion decelerated under matter, then accelerated as Lambda came to dominate."
   },
   {
    "id": "d2",
    "title": "Distance measures versus redshift",
    "kind": "plot",
    "spec": "Log-linear plot distance in Gpc versus z 0 to 5: comoving distance integral c dz/H(z), luminosity distance (1+z)x comoving, angular-diameter distance comoving/(1+z) peaking near z=1.5. Flat LambdaCDM parameters as d1. Annotate z=1 values 3.4, 6.8, 1.7 Gpc.",
-   "alt": "The three distances coincide locally and diverge strongly by redshift 1."
+   "caption": "The three distances coincide locally and diverge strongly by redshift 1.",
+   "alt": "Schematic plot figure — Distance measures versus redshift: The three distances coincide locally and diverge strongly by redshift 1."
   }
  ],
  "code": {

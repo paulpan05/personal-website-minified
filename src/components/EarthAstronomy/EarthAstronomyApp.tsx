@@ -301,7 +301,16 @@ export function EarthAstronomyUnitPage({
         </p>
       </section>
 
-      <UnitInteractive unit={unit}>
+      <UnitInteractive
+        unit={{
+          id: unit.id,
+          slug: unit.slug,
+          sectionId: unitSectionId(unit),
+          practice: unit.practice,
+          cards: unit.cards,
+          quiz: unit.quiz,
+        }}
+      >
         <section aria-label="Study layer">
           <h2 className="ea-section-title">Go deeper</h2>
           {unit.sections.map((studySection) => (
@@ -342,8 +351,8 @@ export function EarthAstronomyUnitPage({
             </p>
           </section>
         ) : unit.codeNaReason ? (
-          <section className="ea-card" aria-label="Code">
-            <p className="ea-eyebrow">Code</p>
+          <section className="ea-card" aria-label="Quantitative work">
+            <p className="ea-eyebrow">Quantitative work</p>
             <p>{unit.codeNaReason}</p>
           </section>
         ) : null}

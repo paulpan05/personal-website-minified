@@ -4,7 +4,7 @@
  "title": "Midlatitude cyclones, fronts, weather maps",
  "half": "earth",
  "sectionId": "earth-h",
- "sectionTitle": "H. Atmosphere and weather",
+ "sectionTitle": "Atmosphere and weather",
  "prereqs": [
   "E74"
  ],
@@ -310,14 +310,16 @@
    "title": "Cyclone surface and upper-air map",
    "kind": "map",
    "spec": "Plan map 3000x2000 km, north arrow, scale bar. Surface low 980 hPa centre, isobars every 4 hPa, warm front east, cold front southwest, occluded/bent-back front north; 500 hPa trough dashed west of low, jet axis 40 m/s; precipitation shield shaded ahead of warm front, narrow band on cold front.",
-   "alt": "A growing cyclone couples a surface low and fronts to an upper trough displaced westward, organising broad and narrow precipitation zones."
+   "caption": "A growing cyclone couples a surface low and fronts to an upper trough displaced westward, organising broad and narrow precipitation zones.",
+   "alt": "Schematic map figure — Cyclone surface and upper-air map: A growing cyclone couples a surface low and fronts to an upper trough displaced westward, organising broad and narrow precipitation zones."
   },
   {
    "id": "d2",
    "title": "Frontal cross-sections",
    "kind": "cross-section",
    "spec": "Two vertical sections height 0-8 km, distance -500 to 500 km across front: warm front slope 1:100 with stratiform cloud above cold wedge; cold front slope 1:50 with convective towers at leading edge. Temperature contours every 4 K, arrows for relative airflow.",
-   "alt": "Warm fronts slope gently with broad layered cloud; cold fronts are steeper with narrow, stronger lift."
+   "caption": "Warm fronts slope gently with broad layered cloud; cold fronts are steeper with narrow, stronger lift.",
+   "alt": "Schematic cross-section figure — Frontal cross-sections: Warm fronts slope gently with broad layered cloud; cold fronts are steeper with narrow, stronger lift."
   }
  ],
  "code": {

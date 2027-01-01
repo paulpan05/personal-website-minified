@@ -4,7 +4,7 @@
  "title": "Earthquakes, fault mechanics, seismic hazard",
  "half": "earth",
  "sectionId": "earth-c",
- "sectionTitle": "C. Structure, tectonics, solid-Earth geophysics",
+ "sectionTitle": "Structure, tectonics, solid-Earth geophysics",
  "prereqs": [
   "E20",
   "E22"
@@ -317,14 +317,16 @@
    "title": "Fault cycle: locking, strain, rupture",
    "kind": "cross-section",
    "spec": "Cross-section across a strike-slip fault, horizontal axis distance -50 to +50 km, surface displacement profile curves for interseismic locking showing arctangent shape with 30 mm/yr far-field, coseismic step of 3 m at fault, postseismic relaxation dashed. Depth to locking 15 km marked.",
-   "alt": "Strain accumulates across a locked fault and releases as a displacement step in rupture."
+   "caption": "Strain accumulates across a locked fault and releases as a displacement step in rupture.",
+   "alt": "Schematic cross-section figure \u2014 Fault cycle: locking, strain, rupture: Strain accumulates across a locked fault and releases as a displacement step in rupture."
   },
   {
    "id": "d2",
    "title": "Gutenberg-Richter frequency-magnitude plot",
    "kind": "plot",
    "spec": "Plot x axis magnitude 3 to 8, y axis log10 cumulative number per year 3 to -2 decreasing. Straight line slope b=1 passing through 1000 events at M3 and 0.01 at M8, points below completeness threshold M4.5 greyed, extrapolation dashed beyond largest observed. Axes labelled with units.",
-   "alt": "Tenfold fewer earthquakes occur per magnitude unit, with completeness limits at small magnitudes."
+   "caption": "Tenfold fewer earthquakes occur per magnitude unit, with completeness limits at small magnitudes.",
+   "alt": "Schematic plot figure \u2014 Gutenberg-Richter frequency-magnitude plot: Tenfold fewer earthquakes occur per magnitude unit, with completeness limits at small magnitudes."
   }
  ],
  "code": {

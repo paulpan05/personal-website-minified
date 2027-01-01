@@ -4,7 +4,7 @@
  "title": "Plate motions: Euler poles, GPS, reconstructions",
  "half": "earth",
  "sectionId": "earth-c",
- "sectionTitle": "C. Structure, tectonics, solid-Earth geophysics",
+ "sectionTitle": "Structure, tectonics, solid-Earth geophysics",
  "prereqs": [
   "E22"
  ],
@@ -15,7 +15,7 @@
  "entry": {
   "invitation": "A plate does not slide in one direction everywhere; it rotates on a sphere. One pole and one angular rate describe motion at every point.",
   "whyItMatters": "Euler-pole models predict boundary rates, earthquake slip budgets and past continent positions. Reconstruction errors propagate into paleoclimate, resource and tectonic interpretations.",
-  "shortAnswer": "Motion of a rigid plate on a spherical Earth is a rotation about an axis through Earth's centre, specified by an Euler pole latitude and longitude and an angular velocity in degrees per million years. Surface velocity at any point is the cross product of angular velocity and position vector, zero at the pole and maximum ninety degrees away, directed along small circles, circles of constant angular distance, about the pole. Fracture zones follow those small circles and magnetic anomaly spacing gives rates; transform fault azimuths (directions) are tangent to the small circles, so the great circles perpendicular to those azimuths intersect at the pole, together solving for poles. GPS now measures velocities directly in a global reference frame, while paleomagnetism, the record of ancient field direction frozen into rocks, gives paleolatitude and orientation but not paleolongitude. Finite rotations, single pole-plus-angle rotations, reconstruct past positions, while stage poles describe motion over the interval between dated magnetic anomalies. Uncertainties grow backward in time, especially before ocean floor records exist, where paleomagnetism, geology and hotspot tracks must substitute for the missing ocean record, with correspondingly larger stated uncertainties in every reconstructed position.",
+  "shortAnswer": "Motion of a rigid plate on a spherical Earth is a rotation about an axis through Earth's centre, specified by an Euler pole latitude and longitude and an angular velocity in degrees per million years. Surface velocity at any point is the cross product of angular velocity and position vector, zero at the pole and maximum ninety degrees away, directed along small circles, circles of constant angular distance, about the pole. Fracture zones follow those small circles \u2014 their bends can preserve the traces of changing historical Euler poles \u2014 and magnetic anomaly spacing on one flank gives half-spreading rates; transform fault azimuths (directions) are tangent to the small circles, so the great circles perpendicular to those azimuths intersect at the pole, together solving for poles. GPS now measures velocities directly in a global reference frame, while paleomagnetism, the record of ancient field direction frozen into rocks, gives paleolatitude and orientation but not paleolongitude. Finite rotations, single pole-plus-angle rotations, reconstruct past positions, while stage poles describe motion over the interval between dated magnetic anomalies. Uncertainties grow backward in time, especially before ocean floor records exist, where paleomagnetism, geology and hotspot tracks must substitute for the missing ocean record, with correspondingly larger stated uncertainties in every reconstructed position.",
   "canSay": [
    "Euler pole plus angular velocity specifies rigid plate motion everywhere.",
    "Velocity magnitude varies with angular distance from the pole.",
@@ -43,7 +43,7 @@
   },
   {
    "id": "C04",
-   "claim": "Magnetic anomaly spacing and ages give spreading rates for stage poles."
+   "claim": "Magnetic anomaly spacing and ages give half-spreading rates (one flank) for stage poles; full opening rates combine both flanks."
   },
   {
    "id": "C05",
@@ -150,7 +150,7 @@
      ]
     },
     {
-     "text": "Magnetic anomaly spacing divided by the age difference from the reversal timescale gives spreading rates, and dated anomalies give finite rotations: anomaly 5, about 11 million years, positions reconstruct ocean basins at that time. Stage poles between successive anomalies capture motion changes, such as Pacific direction shifts recorded in fracture zone bends.",
+     "text": "Magnetic anomaly spacing on one ridge flank divided by the age difference from the reversal timescale gives a half-spreading rate \u2014 the rate at which that flank moves away from the axis; the full relative opening rate between the two plates is the sum of the two half-rates (twice the half-rate for symmetric spreading), and the two must not be conflated. Dated anomalies give finite rotations: Anomaly 5, about 11 million years, positions reconstruct ocean basins at that time. Stage poles between successive anomalies capture motion changes, such as Pacific direction shifts recorded in fracture zone bends.",
      "claimIds": [
       "C04"
      ],
@@ -228,7 +228,7 @@
      ]
     },
     {
-     "text": "Before about 200 million years, ocean floor is gone, so reconstructions rely on paleomagnetism, matching geology, fossil provinces and hotspot tracks where available. Pangea assembly near 300 million years is well constrained in latitude and relative fit, less so in absolute longitude.",
+     "text": "Before about 200 million years, ocean floor is gone, so reconstructions rely on paleomagnetism, matching geology, and fossil provinces; hotspot tracks help only where they survive, and usable tracks rarely extend beyond about 130 million years, so they cannot substitute for seafloor records at greater ages. Pangea assembly near 300 million years is well constrained in latitude and relative fit, less so in absolute longitude.",
      "claimIds": [
       "C10"
      ],
@@ -301,15 +301,17 @@
    "id": "d1",
    "title": "Euler pole velocity field (schematic plate, computed values)",
    "kind": "map",
-   "spec": "Schematic generic plate outline (not a named plate) in a relative-motion frame with the neighbouring plate held fixed. Euler pole at the left edge; small-circle flow lines about the pole; angular velocity 0.5 degrees per million years. Sample points at angular distances 0, 30, 60 and 90 degrees from the pole carry computed speeds 0, 27.8, 48.1 and 55.6 mm/yr (55.6 times the sine of angular distance), with arrows scaled to those values. State the relative-motion frame on the figure.",
-   "alt": "Schematic plate: velocity varies across a plate, zero at the pole and maximum 90 degrees away."
+   "spec": "Schematic generic plate outline (not a named plate) in a relative-motion frame with the neighbouring plate held fixed. Euler pole at the left edge; small-circle flow lines about the pole; angular velocity 0.5 degrees per million years. Sample points at angular distances 0, 30, 60 and 90 degrees from the pole carry computed speeds 0, 27.8, 48.1 and 55.6 mm/yr (55.6 times the sine of angular distance), with arrows scaled to those values. The relative-motion frame is stated on the figure.",
+   "caption": "Schematic plate: velocity varies across a plate, zero at the pole and maximum 90 degrees away. Values are illustrative, not a measured dataset.",
+   "alt": "Schematic map figure \u2014 Euler pole velocity field (schematic plate, computed values): Schematic plate: velocity varies across a plate, zero at the pole and maximum 90 degrees away."
   },
   {
    "id": "d2",
    "title": "Reconstruction sequence (synthetic example)",
    "kind": "map",
-   "spec": "Synthetic illustrative example only, not a real plate pair or measured reconstruction: two generic continental blocks A and B in three panels at 0, 50 and 100 Ma, with invented finite rotations of block B relative to its present position labelled each stage (0 Ma: angle 0 degrees; 50 Ma: pole 20 N, 30 W, angle 12 degrees; 100 Ma: pole 25 N, 35 W, angle 24 degrees). Conjugate margins close and matching magnetic anomaly picks align as age increases; uncertainty shading widens qualitatively with age. Label the figure synthetic with invented rotations.",
-   "alt": "Synthetic example: finite rotations restore margins, and uncertainty grows with age."
+   "spec": "Synthetic illustrative example only, not a real plate pair or measured reconstruction: two generic continental blocks A and B in three panels at 0, 50 and 100 Ma, with invented finite rotations of block B relative to its present position labelled each stage (0 Ma: angle 0 degrees; 50 Ma: pole 20 N, 30 W, angle 12 degrees; 100 Ma: pole 25 N, 35 W, angle 24 degrees). Conjugate margins close and matching magnetic anomaly picks align as age increases; uncertainty shading widens qualitatively with age. The figure is synthetic, with invented rotations.",
+   "caption": "Synthetic illustrative example with invented rotations, not a real plate pair or measured reconstruction: finite rotations restore conjugate margins across three stages, and uncertainty grows with age.",
+   "alt": "Schematic map figure \u2014 Reconstruction sequence (synthetic example): two generic blocks rotate back into alignment over 100 million years, with widening uncertainty shading."
   }
  ],
  "practice": {

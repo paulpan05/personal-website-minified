@@ -98,7 +98,11 @@ test("registry is derived: sections, plans, counts, hours", () => {
 	expect(ACCELERATED_PLAN.hours).toBeCloseTo(
 		accelerated.reduce((n, u) => n + u.hours, 0),
 	);
-	// astro-* authoring ids normalize to astronomy-* routes.
+	// Source sectionIds are canonical (gate-enforced); legacy astro-*
+	// route segments still normalize to astronomy-*.
+	for (const unit of UNITS) {
+		expect(unit.sectionId, unit.id).toMatch(/^(earth|astronomy)-[a-z]$/);
+	}
 	expect(normalizeSectionId("astro-d")).toBe("astronomy-d");
 	expect(sectionById("astro-d")?.id).toBe("astronomy-d");
 	for (const section of SECTIONS) {
@@ -202,7 +206,11 @@ test("host matrix: hub/section/unit on earth hosts, 404 elsewhere", async ({
 		expect(unit.status(), `${host} unit`).toBe(200);
 		const unitHtml = await unit.text();
 		expect(unitHtml).toContain(first.entry.invitation.slice(0, 40));
-		expect(unitHtml).toContain("Spec:");
+		// Finished captions render; internal diagram spec and production
+	// residue never reach the page.
+	expect(unitHtml).not.toContain("Spec:");
+	expect(unitHtml).toContain(first.diagrams[0].caption.slice(0, 40));
+	expect(unitHtml).not.toMatch(/diagram-only|Registry marks/);
 		expect(unitHtml).toContain("Flashcards");
 		expect(unitHtml).toContain("Quiz");
 
@@ -295,6 +303,14 @@ test("hub search, quiz/cards/practice interaction and persistence", async ({
 	await page.goto(`${ORIGIN}/earth-astronomy/earth-a/${first.slug}`);
 	// Lecture degrades gracefully with no media sidecar in tests.
 	await expect(page.getByText(/No lecture media/)).toBeVisible();
+
+	// Practice rubric (with expected values) is hidden until revealed,
+	// matching Study staged reveal; solution stays separately hidden.
+	await expect(page.getByText(first.practice.rubric[0])).toBeHidden();
+	await page
+		.getByRole("button", { name: "Reveal rubric to self-check" })
+		.click();
+	await expect(page.getByText(first.practice.rubric[0])).toBeVisible();
 
 	// Practice numeric checker (E01 residence time).
 	if (first.practice.checker.type === "numeric") {

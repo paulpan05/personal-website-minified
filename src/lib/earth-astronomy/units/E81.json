@@ -4,13 +4,13 @@
  "title": "Paleoclimate proxies, archives",
  "half": "earth",
  "sectionId": "earth-i",
- "sectionTitle": "I. Climate system, paleoclimate, modern change",
+ "sectionTitle": "Climate system, paleoclimate, modern change",
  "prereqs": [
   "E05",
   "E16",
   "E46"
  ],
- "accelerated": false,
+ "accelerated": true,
  "hours": 3.5,
  "question": "How do ice, mud, wood, and shells record climates from before thermometers existed?",
  "summary": "Paleoclimate proxies are measurable properties of natural archives that respond to climate. Ice cores, tree rings, corals, speleothems, and sediments each record different variables, seasons, and resolutions, and calibration plus age models with stated uncertainty turn them into climate evidence.",
@@ -310,14 +310,16 @@
    "title": "Proxy archives by resolution and span",
    "kind": "plot",
    "spec": "Log-log scatter x record span years 100 to 10 million (log), y resolution years per sample 1 to 10000 (log): tree rings annual/1000yr, ice cores annual-decadal/800k, corals annual/centuries, speleothems decadal/100k, marine sediment centennial-millennial/millions. Log scales declared.",
-   "alt": "Archives trade resolution against span: tree rings are annual but short, sediments span millions of years but smooth signals."
+   "caption": "Archives trade resolution against span: tree rings are annual but short, sediments span millions of years but smooth signals.",
+   "alt": "Schematic plot figure — Proxy archives by resolution and span: Archives trade resolution against span: tree rings are annual but short, sediments span millions of years but smooth signals."
   },
   {
    "id": "d2",
    "title": "Ice-core carbon dioxide and temperature",
    "kind": "plot",
    "spec": "Dual time series 800 ka to present: Antarctic isotope temperature anomaly degC and bubble CO2 ppm 180-300, glacial minima near 190 ppm and -8 C, interglacial near 280 ppm; modern CO2 about 425 ppm (2024 annual mean) marked off-scale arrow.",
-   "alt": "Ice cores show carbon dioxide and Antarctic temperature rising and falling together through glacial cycles."
+   "caption": "Ice cores show carbon dioxide and Antarctic temperature rising and falling together through glacial cycles.",
+   "alt": "Schematic plot figure — Ice-core carbon dioxide and temperature: Ice cores show carbon dioxide and Antarctic temperature rising and falling together through glacial cycles."
   }
  ],
  "code": {

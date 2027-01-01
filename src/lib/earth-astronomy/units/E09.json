@@ -4,7 +4,7 @@
  "title": "Minerals: crystal structure, chemistry, solid solution",
  "half": "earth",
  "sectionId": "earth-b",
- "sectionTitle": "B. Minerals, rocks, petrology",
+ "sectionTitle": "Minerals, rocks, petrology",
  "prereqs": [
   "E01"
  ],
@@ -304,14 +304,16 @@
    "title": "Silicate polymerization series",
    "kind": "cross-section",
    "spec": "Tetrahedra diagrams: isolated (olivine) Si:O 1:4, single chain (pyroxene) 1:3, double chain (amphibole) 4:11, sheet (mica) 2:5, framework (quartz) 1:2; annotate shared corners 0-4 and weathering resistance arrow.",
-   "alt": "More shared oxygens mean fewer cations and greater weathering resistance."
+   "caption": "More shared oxygens mean fewer cations and greater weathering resistance.",
+   "alt": "Schematic cross-section figure — Silicate polymerization series: More shared oxygens mean fewer cations and greater weathering resistance."
   },
   {
    "id": "d2",
    "title": "Solid solution and charge balance",
    "kind": "plot",
    "spec": "Olivine composition axis forsterite Mg2SiO4 to fayalite Fe2SiO4, mole percent Fo 0-100; density line 3.22 to 4.39 g/cm3 and melting temperature 1890 to 1205 C computed by linear interpolation labelled as approximation.",
-   "alt": "Substitution varies properties continuously between end-members."
+   "caption": "Substitution varies properties continuously between end-members.",
+   "alt": "Schematic plot figure — Solid solution and charge balance: Substitution varies properties continuously between end-members."
   }
  ],
  "code": {

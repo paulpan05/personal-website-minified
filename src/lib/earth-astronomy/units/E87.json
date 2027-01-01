@@ -4,7 +4,7 @@
  "title": "Geochemistry, isotope systems as tracers",
  "half": "earth",
  "sectionId": "earth-j",
- "sectionTitle": "J. Geochemistry, resources, planetary interface, capstone",
+ "sectionTitle": "Geochemistry, resources, planetary interface, capstone",
  "prereqs": [
   "E05",
   "E18"
@@ -302,14 +302,16 @@
    "title": "Strontium-neodymium mantle array",
    "kind": "plot",
    "spec": "Scatter plot, x-axis 87Sr/86Sr from 0.700 to 0.730, y-axis epsilon Nd from \u221220 to +15. Computed schematic fields: depleted mantle near (0.7025, +10), enriched mantle near (0.7055, 0), old continental crust near (0.720, \u221215), seawater near (0.7092, \u22128). Draw concentration-weighted mixing hyperbola between depleted mantle and crust, curved, plus dashed straight line for comparison. Label fields as schematic.",
-   "alt": "Mantle and crust occupy distinct strontium-neodymium fields, and mixing between them follows a curved, concentration-weighted path."
+   "caption": "Mantle and crust occupy distinct strontium-neodymium fields, and mixing between them follows a curved, concentration-weighted path. Schematic figure with illustrative values, not a measured dataset.",
+   "alt": "Schematic plot figure \u2014 Strontium-neodymium mantle array: Mantle and crust occupy distinct strontium-neodymium fields, and mixing between them follows a curved, concentration-weighted path."
   },
   {
    "id": "d2",
    "title": "Rayleigh rainout isotope depletion",
    "kind": "plot",
    "spec": "Line plot, x-axis fraction of vapour remaining from 1.0 to 0.05 (reversed), y-axis delta oxygen-18 of vapour in per mil from 0 to \u221240. Computed from Rayleigh equation delta = delta0 + 1000*(alpha\u22121)*ln(f) with alpha\u22121 = 0.010, delta0 = \u221210 per mil. Mark tropical, mid-latitude, and polar snow values along the curve.",
-   "alt": "As vapour rains out, remaining moisture becomes progressively depleted in oxygen-18, explaining polar snow values near minus thirty per mil."
+   "caption": "As vapour rains out, remaining moisture becomes progressively depleted in oxygen-18, explaining polar snow values near minus thirty per mil.",
+   "alt": "Schematic plot figure \u2014 Rayleigh rainout isotope depletion: As vapour rains out, remaining moisture becomes progressively depleted in oxygen-18, explaining polar snow values near minus thirty per mil."
   }
  ],
  "code": {
@@ -319,7 +321,7 @@
   "explanation": "Because crust carries three times the strontium concentration, 10 percent crustal contamination gives a ratio of 0.7069 rather than the naive linear 0.7042, and 50 percent gives 0.7156 rather than 0.7112 \u2014 concentration weighting pulls the mixture toward the concentrated endmember."
  },
  "practice": {
-  "title": "Mixing proportion from pinned isotope data",
+  "title": "Mixing proportion from given isotope data",
   "prompt": "A basalt has 87Sr/86Sr = 0.7050 and Sr = 200 ppm. Pinned endmembers: mantle melt ratio 0.7025, Sr 100 ppm; crust ratio 0.7200, Sr 300 ppm. (a) Using concentration-weighted mixing, solve for the crustal mass fraction f. (b) Compute what fraction a naive linear interpolation of ratios would give. (c) Explain in one or two sentences why the answers differ.",
   "checker": {
    "type": "numeric",

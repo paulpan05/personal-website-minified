@@ -4,11 +4,11 @@
  "title": "Glacial landforms, Quaternary deposits",
  "half": "earth",
  "sectionId": "earth-e",
- "sectionTitle": "E. Surface processes and geomorphology",
+ "sectionTitle": "Surface processes and geomorphology",
  "prereqs": [
   "E04"
  ],
- "accelerated": false,
+ "accelerated": true,
  "hours": 3,
  "question": "How do we reconstruct vanished ice sheets from the landforms and sediments they left behind?",
  "summary": "Glaciers erode by abrasion and plucking, transport debris, and deposit unsorted till and sorted meltwater sediment. Moraines, drumlins, eskers, outwash plains, and varved lake sediments map former ice extent, flow direction, and retreat history. Quaternary deposits record repeated glaciations over the last 2.58 million years.",
@@ -227,7 +227,15 @@
      "sourceRefs": [
       {
        "sourceId": "iugs-timescale",
-       "locator": "International Chronostratigraphic Chart: Quaternary Period"
+       "locator": "International Chronostratigraphic Chart: Quaternary boundary age, 2.58 Ma"
+      },
+      {
+       "sourceId": "hays-orbital-1976",
+       "locator": "Science 194, 1121\u20131132: orbital pacing of ice ages"
+      },
+      {
+       "sourceId": "lisiecki-raymo-2005",
+       "locator": "Paleoceanography 20, PA1003: LR04 stack, 41 kyr early cycles to ~100 kyr later cycles"
       }
      ]
     }
@@ -244,12 +252,12 @@
      ],
      "sourceRefs": [
       {
-       "sourceId": "nsidc",
-       "locator": "cryosphere and ice-sheet records"
+       "sourceId": "clark-lgm-2009",
+       "locator": "Science 325, 710\u2013714: LGM extent and timing"
       },
       {
-       "sourceId": "iugs-timescale",
-       "locator": "International Chronostratigraphic Chart: Quaternary Period"
+       "sourceId": "lambeck-sealevel-2014",
+       "locator": "PNAS 111, 15296\u201315303: LGM sea level about 120 m below present"
       }
      ]
     },
@@ -260,8 +268,8 @@
      ],
      "sourceRefs": [
       {
-       "sourceId": "iugs-timescale",
-       "locator": "International Chronostratigraphic Chart: Quaternary Period"
+       "sourceId": "peltier-ice6g-2015",
+       "locator": "JGR Solid Earth 120, 450\u2013487: ICE-6G_C glacial-isostatic adjustment and rebound"
       }
      ]
     },
@@ -278,14 +286,18 @@
      ]
     },
     {
-     "text": "Multiple glaciations overprint one another: younger ice erodes or buries older deposits, and the most extensive advance may not be the most recent. Interglacial soils and sediments between tills prove separate glaciations where a single advance might otherwise be assumed.",
+     "text": "Multiple glaciations overprint one another: younger ice erodes or buries older deposits, and the most extensive advance may not be the most recent. A buried soil or sediment layer between two tills demonstrates an interval of exposure and soil formation between depositional events, separating the advances stratigraphically; establishing that the interval was a full interglacial, rather than a shorter ice-free episode, requires additional evidence such as dating, pollen, or regional correlation.",
      "claimIds": [
       "C08"
      ],
      "sourceRefs": [
       {
-       "sourceId": "iugs-timescale",
-       "locator": "International Chronostratigraphic Chart: Quaternary Period"
+       "sourceId": "marshak-earth-7e",
+       "locator": "glaciation and ice ages: stacked tills and interglacial deposits"
+      },
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "glacial deposits"
       }
      ]
     }
@@ -297,15 +309,17 @@
    "id": "d1",
    "title": "Glacial landform map",
    "kind": "map",
-   "spec": "Plan map 0-50 km, north arrow, scale bar, schematic layout: terminal moraine arc at x=40 km, recessional arcs at x=32 and 24 km, drumlin swarm oriented NW-SE in centre, esker sinuous ridge running NW-SE, outwash plain SE of terminal moraine, kettle lakes, erratic train from marked source at NW corner. Ice-flow arrows NW to SE. Label schematic map.",
-   "alt": "Schematic map: margin positions and flow direction are read from landform assemblages."
+   "spec": "Plan map 0-50 km, north arrow, scale bar, schematic layout: terminal moraine arc at x=40 km, recessional arcs at x=32 and 24 km, drumlin swarm oriented NW-SE in centre, esker sinuous ridge running NW-SE, outwash plain SE of terminal moraine, kettle lakes, erratic train from marked source at NW corner. Ice-flow arrows NW to SE. The map is schematic.",
+   "caption": "Schematic map: margin positions and flow direction are read from landform assemblages. Values are illustrative, not a measured dataset.",
+   "alt": "Schematic map figure \u2014 Glacial landform map: Schematic map: margin positions and flow direction are read from landform assemblages."
   },
   {
    "id": "d2",
    "title": "Till versus stratified drift sections",
    "kind": "cross-section",
-   "spec": "Two measured-style schematic sections 0-10 m deep: left, 0-6 m unsorted matrix-supported till (clay to boulders, striated clasts) over striated bedrock at 6 m; right, 0-8 m layered sorted outwash sand/gravel with cross-bedding, kettle fill lens 2-5 m. Grain-size annotations each layer. Label schematic sections.",
-   "alt": "Schematic sections: sorting and structure distinguish direct ice deposition from meltwater deposition."
+   "spec": "Two measured-style schematic sections 0-10 m deep: left, 0-6 m unsorted matrix-supported till (clay to boulders, striated clasts) over striated bedrock at 6 m; right, 0-8 m layered sorted outwash sand/gravel with cross-bedding, kettle fill lens 2-5 m. Grain-size annotations each layer. The sections is schematic.",
+   "caption": "Schematic sections: sorting and structure distinguish direct ice deposition from meltwater deposition. Values are illustrative, not a measured dataset.",
+   "alt": "Schematic cross-section figure \u2014 Till versus stratified drift sections: Schematic sections: sorting and structure distinguish direct ice deposition from meltwater deposition."
   }
  ],
  "practice": {
@@ -444,8 +458,8 @@
    ],
    "sourceRefs": [
     {
-     "sourceId": "nsidc",
-     "locator": "cryosphere and ice-sheet records"
+     "sourceId": "lambeck-sealevel-2014",
+     "locator": "PNAS 111, 15296\u201315303: LGM sea level about 120 m below present"
     }
    ]
   },
@@ -491,9 +505,9 @@
    "question": "Drumlin steep ends face:",
    "options": [
     "Up-flow, tails pointing down-flow",
-    "Down-flow, with tails pointing up-flow always",
-    "Perpendicular to ice flow in every swarm",
-    "Toward the nearest moraine regardless of flow"
+    "Down-flow, with tails pointing up-flow",
+    "Perpendicular to ice flow, along the margin",
+    "Toward the nearest moraine, whatever the flow"
    ],
    "answerIndex": 0,
    "explanation": "Streamlining records flow direction.",
@@ -513,7 +527,7 @@
    "options": [
     "River transport from the nearest cliff face",
     "Volcanic ejection from a local vent nearby",
-    "Human placement in every documented case",
+    "Downslope creep from an adjacent hillside",
     "Ice transport from a distant outcrop"
    ],
    "answerIndex": 3,
@@ -532,10 +546,10 @@
    "id": "q4",
    "question": "Eskers can run uphill because subglacial water:",
    "options": [
-    "Always flows toward higher surface elevation",
-    "Is pushed by wind across the ice surface",
+    "Subglacial water flows toward higher surface elevation",
+    "Wind pushes water across the ice surface",
     "Pressurized flow follows hydraulic potential",
-    "Freezes and expands along the channel bed"
+    "Freezing expansion drives water along the channel bed"
    ],
    "answerIndex": 2,
    "explanation": "Pressurized flow need not follow surface slope.",
@@ -575,8 +589,8 @@
    "question": "Recessional moraines form during:",
    "options": [
     "Maximum advance beyond all older moraines",
-    "Complete absence of debris in the ice",
-    "Subglacial flooding beneath thick ice only",
+    "A period with no debris supplied to the ice",
+    "Subglacial flooding beneath thick ice",
     "Stillstands in overall ice-margin retreat"
    ],
    "answerIndex": 3,
@@ -607,22 +621,22 @@
    ],
    "sourceRefs": [
     {
-     "sourceId": "nsidc",
-     "locator": "cryosphere and ice-sheet records"
+     "sourceId": "lambeck-sealevel-2014",
+     "locator": "PNAS 111, 15296\u201315303: LGM sea level about 120 m below present"
     }
    ]
   },
   {
    "id": "q8",
-   "question": "Interglacial soil between two tills proves:",
+   "question": "Two till layers separated by a developed buried soil support, at minimum:",
    "options": [
     "One continuous glaciation with no retreat",
-    "Separate glaciations, ice-free interval between",
+    "Two depositional events separated by an exposure interval",
     "Till deposited by rivers rather than ice",
     "Soil formed beneath thick moving ice"
    ],
    "answerIndex": 1,
-   "explanation": "Weathering requires exposure between advances.",
+   "explanation": "A developed soil requires exposure and soil formation between the two depositional events; calling the interval a full interglacial needs further evidence such as dating or pollen.",
    "claimIds": [
     "C08"
    ],
@@ -735,21 +749,42 @@
    "note": "Glacier process depth"
   },
   {
-   "sourceId": "nsidc",
-   "note": "Ice records provenance"
-  },
-  {
    "sourceId": "iugs-timescale",
    "note": "Quaternary boundary age"
+  },
+  {
+   "sourceId": "clark-lgm-2009",
+   "note": "Last Glacial Maximum extent and timing (2009)"
+  },
+  {
+   "sourceId": "lambeck-sealevel-2014",
+   "note": "LGM-to-Holocene sea-level reconstruction (2014)"
+  },
+  {
+   "sourceId": "peltier-ice6g-2015",
+   "note": "Glacial-isostatic adjustment / crustal rebound model (2015)"
+  },
+  {
+   "sourceId": "hays-orbital-1976",
+   "note": "Orbital pacing of glacial cycles (1976)"
+  },
+  {
+   "sourceId": "lisiecki-raymo-2005",
+   "note": "LR04 benthic stack: 41 kyr to 100 kyr cycle pacing (2005)"
   }
  ],
  "datedFacts": [
   {
-   "fact": "Quaternary Period spans the last 2.58 million years; last glacial maximum sea level about 120 m below present near 20,000 years ago",
-   "asOf": "2026-12-31",
+   "fact": "Quaternary Period spans the last 2.58 million years (IUGS chart boundary age)",
+   "asOf": "IUGS International Chronostratigraphic Chart",
    "sourceId": "iugs-timescale"
+  },
+  {
+   "fact": "Last glacial maximum sea level about 120 m below present, near 20,000 years ago",
+   "asOf": "Lambeck et al. (2014) sea-level reconstruction",
+   "sourceId": "lambeck-sealevel-2014"
   }
  ],
  "code": null,
- "codeNaReason": "Identification and interpretation unit: landform and sediment diagnosis from maps and sections is the assessed method, and no computation is required by the registry for this unit."
+ "codeNaReason": "Identification and interpretation unit: landform and sediment diagnosis from maps and sections is the assessed method."
 }

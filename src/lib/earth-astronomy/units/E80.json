@@ -4,7 +4,7 @@
  "title": "Climate variability: ENSO, modes of variability",
  "half": "earth",
  "sectionId": "earth-i",
- "sectionTitle": "I. Climate system, paleoclimate, modern change",
+ "sectionTitle": "Climate system, paleoclimate, modern change",
  "prereqs": [
   "E62",
   "E74"
@@ -308,14 +308,16 @@
    "title": "ENSO phases in the equatorial Pacific",
    "kind": "cross-section",
    "spec": "Two longitude-depth sections 120E-80W, depth 0-300 m: normal/La Nina steep thermocline, cold east, strong trades, convection west; El Nino flat thermocline, warm east, weak trades, convection central-east. SST anomaly shading, Walker circulation arrows.",
-   "alt": "El Niño flattens the thermocline and shifts warm water and convection east; La Niña steepens it with stronger trades."
+   "caption": "El Niño flattens the thermocline and shifts warm water and convection east; La Niña steepens it with stronger trades.",
+   "alt": "Schematic cross-section figure — ENSO phases in the equatorial Pacific: El Niño flattens the thermocline and shifts warm water and convection east; La Niña steepens it with stronger trades."
   },
   {
    "id": "d2",
    "title": "Niño3.4 index time series",
    "kind": "plot",
    "spec": "Line plot years 1950-2024, Niño3.4 anomaly degC, thresholds +/-0.5 shaded bands, major El Nino peaks 1982-83, 1997-98, 2015-16 labelled near +2 to +2.5, La Nina troughs below -1. Data source NOAA index definition stated.",
-   "alt": "ENSO oscillates irregularly every few years, with major warm events exceeding plus two degrees in Niño3.4."
+   "caption": "ENSO oscillates irregularly every few years, with major warm events exceeding plus two degrees in Niño3.4.",
+   "alt": "Schematic plot figure — Niño3.4 index time series: ENSO oscillates irregularly every few years, with major warm events exceeding plus two degrees in Niño3.4."
   }
  ],
  "code": {

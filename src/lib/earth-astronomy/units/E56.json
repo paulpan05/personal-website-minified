@@ -4,11 +4,11 @@
  "title": "Glacier flow: deformation, sliding, surging",
  "half": "earth",
  "sectionId": "earth-f",
- "sectionTitle": "F. Hydrology, groundwater, cryosphere",
+ "sectionTitle": "Hydrology, groundwater, cryosphere",
  "prereqs": [
   "E19"
  ],
- "accelerated": false,
+ "accelerated": true,
  "hours": 3.5,
  "question": "How does solid ice flow downhill, sometimes slowly and sometimes in a surge?",
  "summary": "Glaciers move by internal deformation under their own weight, described by Glen's flow law, plus basal sliding lubricated by meltwater and deformable sediment. Driving stress, thickness, temperature, and basal conditions set velocity from metres per year to kilometres per year in surges.",
@@ -299,14 +299,16 @@
    "title": "Velocity profile through ice",
    "kind": "profile",
    "spec": "Depth 0-200 m vertical axis, velocity 0-60 m/yr horizontal: deformation-only curve u(z) rising from 0 at bed to 40 m/yr at surface, steepest near bed (Glen exponent 3 profile), depth-average 32 m/yr marked; sliding case offset by 20 m/yr at bed reaching 60 at surface, depth-average 52 m/yr marked.",
-   "alt": "Deformation shears most near the bed; sliding adds a uniform offset."
+   "caption": "Deformation shears most near the bed; sliding adds a uniform offset.",
+   "alt": "Schematic profile figure — Velocity profile through ice: Deformation shears most near the bed; sliding adds a uniform offset."
   },
   {
    "id": "d2",
    "title": "Seasonal velocity and melt input",
    "kind": "plot",
    "spec": "Schematic seasonal cycle, month 1-12 x-axis, velocity m/day left axis 0-2 and melt input mm/day right axis: velocity baseline 0.5, spring speed-up peak 1.8 as melt reaches bed, late-summer decline to 0.7 as channels form, small rain-event spikes. Schematic magnitudes for a temperate valley glacier, not a named glacier.",
-   "alt": "Schematic: basal water pressure, tracked by melt timing, modulates sliding seasonally."
+   "caption": "Schematic: basal water pressure, tracked by melt timing, modulates sliding seasonally. Values are illustrative, not a measured dataset.",
+   "alt": "Schematic plot figure — Seasonal velocity and melt input: Schematic: basal water pressure, tracked by melt timing, modulates sliding seasonally."
   }
  ],
  "code": {

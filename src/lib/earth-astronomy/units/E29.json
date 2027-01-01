@@ -4,7 +4,7 @@
  "title": "Gravity, magnetics, heat flow, tomography",
  "half": "earth",
  "sectionId": "earth-c",
- "sectionTitle": "C. Structure, tectonics, solid-Earth geophysics",
+ "sectionTitle": "Structure, tectonics, solid-Earth geophysics",
  "prereqs": [
   "E28"
  ],
@@ -299,14 +299,16 @@
    "title": "Gravity anomaly over a buried sphere",
    "kind": "plot",
    "spec": "Line plot: x axis horizontal distance -6 to +6 km, y axis gravity anomaly 0 to 2.5 mGal. Curve 1: sphere radius 1 km, contrast 300 kg/m3, centre depth 2 km, peaking near 2.1 mGal. Curve 2 (dashed): concentric sphere radius 1.26 km, contrast 150 kg/m3, same centre depth and same excess mass, overlaying curve 1. Legend distinguishes models and labels the size-density trade-off at fixed depth.",
-   "alt": "Different buried bodies can fit the same gravity profile; potential-field models are non-unique."
+   "caption": "Different buried bodies can fit the same gravity profile; potential-field models are non-unique.",
+   "alt": "Schematic plot figure — Gravity anomaly over a buried sphere: Different buried bodies can fit the same gravity profile; potential-field models are non-unique."
   },
   {
    "id": "d2",
    "title": "Schematic tomographic section through a subduction zone",
    "kind": "cross-section",
    "spec": "Schematic illustration, not a data model: cross-section horizontal distance 0 to 2000 km, depth 0 to 1000 km. Colour scale velocity perturbation -3 to +3 percent, blue fast slab dipping to 660 km, red slow wedge and back-arc, grey where ray coverage poor masked. Depth lines at 410 and 660 km labelled. Title and caption must state 'schematic'.",
-   "alt": "Schematic only: fast slabs and slow hot regions appear as percent-level velocity anomalies, masked where data cannot resolve structure."
+   "caption": "Schematic only: fast slabs and slow hot regions appear as percent-level velocity anomalies, masked where data cannot resolve structure. Values are illustrative, not a measured dataset.",
+   "alt": "Schematic cross-section figure — Schematic tomographic section through a subduction zone: Schematic only: fast slabs and slow hot regions appear as percent-level velocity anomalies, masked where data cannot resolve structure."
   }
  ],
  "code": {

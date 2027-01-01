@@ -9,7 +9,7 @@
   "AS04",
   "AS05"
  ],
- "accelerated": false,
+ "accelerated": true,
  "hours": 4.0,
  "question": "How do relativistic particles and hot thin gas radiate without a blackbody spectrum?",
  "summary": "Synchrotron, bremsstrahlung, and Compton processes produce power-law and exponential-cutoff spectra. Spectral index, polarization, and cooling breaks diagnose particle energies, magnetic fields, and gas temperature.",
@@ -335,14 +335,16 @@
    "title": "Synchrotron spectrum with cooling break",
    "kind": "spectrum",
    "spec": "Log-log x frequency Hz 1e7-1e18, y nu F_nu; power-law segments alpha=0.6 below break 1e14 Hz, alpha=1.1 above; mark self-absorption turnover low end.",
-   "alt": "Cooling steepens the synchrotron spectrum by half a power above the break."
+   "caption": "Cooling steepens the synchrotron spectrum by half a power above the break.",
+   "alt": "Schematic spectrum figure — Synchrotron spectrum with cooling break: Cooling steepens the synchrotron spectrum by half a power above the break."
   },
   {
    "id": "d2",
    "title": "Bremsstrahlung spectra at cluster temperatures",
    "kind": "spectrum",
    "spec": "x photon energy keV 0.1-20 log, y emissivity; curves kT=2,5,10 keV flat then exp(-E/kT) cutoff; iron line spike near 6.7 keV marked.",
-   "alt": "The exponential cutoff reads hot-gas temperature directly."
+   "caption": "The exponential cutoff reads hot-gas temperature directly.",
+   "alt": "Schematic spectrum figure — Bremsstrahlung spectra at cluster temperatures: The exponential cutoff reads hot-gas temperature directly."
   }
  ],
  "practice": {
@@ -804,5 +806,5 @@
   }
  ],
  "code": null,
- "codeNaReason": "Registry marks AS06 diagram-only (D, no C); practice is spectral-index and cooling-time calculation with pinned inputs and numeric checker, and diagrams carry computed spectral specs."
+ "codeNaReason": "The quantitative work here is a hand spectral-index and cooling-time calculation in the practice problem; the diagrams carry the geometry and scaling."
 }

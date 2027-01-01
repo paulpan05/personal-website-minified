@@ -305,14 +305,16 @@
    "title": "Magnetopause standoff across planets",
    "kind": "plot",
    "spec": "Computed plot, log-log: x equatorial surface field 10^-7 to 10^-3 tesla, y subsolar standoff in planetary radii, 1 to 120. Curves R/Rp = (2 B0^2/(mu0 P))^(1/6) (boundary field twice the dipole value, as in the practice) drawn separately for each planet's stated wind pressure: Mercury 7, Earth 1, Jupiter 0.04 and Saturn 0.01 nanopascals, each curve labelled with its pressure. Markers show observed standoff, with an open symbol at the dipole-only prediction from the same inputs: Mercury B0 200 nT, predicted 1.45, observed about 1.4 radii; Earth 30 microtesla, predicted 10.6 at 1 nanopascal, observed about 10; Jupiter 430 microtesla, predicted 44, observed about 50-100 (drawn as a range bar); Saturn 21 microtesla, predicted 20.3, observed about 20. Annotate only Jupiter as lying outside its dipole-only prediction, inflated by internal Io plasma and rapid rotation; Saturn's observed standoff matches the dipole estimate despite Enceladus plasma. Wind pressure varies with time, so markers move along their pressure curves.",
-   "alt": "Standoff grows only as the sixth root of the pressure ratio; Jupiter alone sits well outside its dipole-only prediction, while Mercury, Earth and Saturn match theirs."
+   "caption": "Standoff grows only as the sixth root of the pressure ratio; Jupiter alone sits well outside its dipole-only prediction, while Mercury, Earth and Saturn match theirs.",
+   "alt": "Schematic plot figure — Magnetopause standoff across planets: Standoff grows only as the sixth root of the pressure ratio; Jupiter alone sits well outside its dipole-only prediction, while Mercury, Earth and Saturn match theirs."
   },
   {
    "id": "d2",
    "title": "Magnetosphere cross-section",
    "kind": "cross-section",
    "spec": "Meridian-plane schematic, labelled as schematic. Inner field lines (inside about 6 Earth radii) computed from a centred dipole; outer field lines drawn schematically to show a compressed dayside and stretched tail, not computed dipole lines, and none crossing the magnetopause. Bow shock at 13 Earth radii, magnetopause at 10 radii subsolar flaring to 15 at the flanks, tail extending beyond 60 radii with a declared broken axis. Annotate auroral oval footpoints at 70 degrees magnetic latitude and radiation-belt peaks near 1.5 and 4 radii.",
-   "alt": "Geometry shows cavity, tail, belts, and auroral mapping in one pressure-balanced structure."
+   "caption": "Geometry shows cavity, tail, belts, and auroral mapping in one pressure-balanced structure. Schematic figure with illustrative values, not a measured dataset.",
+   "alt": "Schematic cross-section figure — Magnetosphere cross-section: Geometry shows cavity, tail, belts, and auroral mapping in one pressure-balanced structure."
   }
  ],
  "code": null,

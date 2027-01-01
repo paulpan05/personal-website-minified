@@ -3,13 +3,13 @@
  "slug": "gamma-ray-bursts-and-relativistic-transients",
  "title": "Gamma-ray bursts and relativistic transients",
  "half": "astronomy",
- "sectionId": "astro-e",
- "sectionTitle": "E Compact objects & high-energy",
+ "sectionId": "astronomy-e",
+ "sectionTitle": "Compact objects & high-energy",
  "prereqs": [
   "AS06",
   "AS53"
  ],
- "accelerated": false,
+ "accelerated": true,
  "hours": 3.5,
  "question": "What powers the brightest explosions in the universe, and how does beaming change their energy budget?",
  "summary": "Gamma-ray bursts are relativistic jets from stellar collapse or compact mergers, seen when the jet points at Earth. Isotropic-equivalent energies overstate true energies by the beaming factor, and the 2017 gravitational-wave, short-burst and kilonova coincidence confirmed the merger channel directly.",
@@ -332,14 +332,16 @@
    "title": "Beaming geometry and energy correction",
    "kind": "orbit",
    "spec": "Schematic: central engine, two opposed cones of half-angle theta = 0.1 rad, observer inside one cone. Annotate isotropic-equivalent energy 10^53 erg, beaming factor theta^2/2 = 0.005, true energy 5 x 10^50 erg; off-axis observer arrow seeing only late afterglow.",
-   "alt": "Narrow beaming inflates apparent energy and hides most events from gamma-ray view."
+   "caption": "Narrow beaming inflates apparent energy and hides most events from gamma-ray view. Schematic figure with illustrative values, not a measured dataset.",
+   "alt": "Schematic orbit figure — Beaming geometry and energy correction: Narrow beaming inflates apparent energy and hides most events from gamma-ray view."
   },
   {
    "id": "d2",
    "title": "Afterglow light curve with jet break",
    "kind": "plot",
    "spec": "Illustrative, not data: log-log plot, x = time 1 to 10^7 s, y = flux arbitrary units. Power-law decay slope -1 steepening to -2.2 after jet break at 10^5 s, same break in X-ray, optical, radio series offset vertically; mark prompt phase before about 10 s.",
-   "alt": "Illustrative light curve: an achromatic steepening marks the jet edge entering view and measures opening angle."
+   "caption": "Illustrative light curve: an achromatic steepening marks the jet edge entering view and measures opening angle. Values are illustrative, not a measured dataset.",
+   "alt": "Schematic plot figure — Afterglow light curve with jet break: Illustrative light curve: an achromatic steepening marks the jet edge entering view and measures opening angle."
   }
  ],
  "practice": {
