@@ -62,6 +62,13 @@ test("host mapping", () => {
 		etchHref: "https://etch.paulpan.net",
 		writingHref: "https://writing.paulpan.net",
 		apologeticsHref: "https://apologetics.paulpan.net",
+		geographyHref: "https://geography.paulpan.net",
+		historyHref: "https://history.paulpan.net",
+		mathHref: "https://math.paulpan.net",
+		biologyHref: "https://biology.paulpan.net",
+		literatureHref: "https://literature.paulpan.net",
+		artHref: "https://art.paulpan.net",
+		faithtechHref: "https://faithtech.paulpan.net",
 		physicsHref: "https://physics.paulpan.net",
 		sitesHubHref: "https://paulpan.net/sites",
 	});
@@ -72,6 +79,13 @@ test("host mapping", () => {
 		etchHref: "https://etch.panpaul.com",
 		writingHref: "https://writing.panpaul.com",
 		apologeticsHref: "https://apologetics.panpaul.com",
+		geographyHref: "https://geography.panpaul.com",
+		historyHref: "https://history.panpaul.com",
+		mathHref: "https://math.panpaul.com",
+		biologyHref: "https://biology.panpaul.com",
+		literatureHref: "https://literature.panpaul.com",
+		artHref: "https://art.panpaul.com",
+		faithtechHref: "https://faithtech.panpaul.com",
 		physicsHref: "https://physics.panpaul.com",
 		sitesHubHref: "https://panpaul.com/sites",
 	});
@@ -194,7 +208,6 @@ test("host mapping", () => {
 	// Writing home/article links: root + /<slug> on writing hosts,
 	// /writing + /writing/<slug> on dev/preview hosts.
 	expect(writingHomeHref("writing.paulpan.net")).toBe("/");
-
 	// Physics host pairing mirrors apologetics.
 	expect(physicsHostForMainHost("paulpan.net")).toBe("physics.paulpan.net");
 	expect(physicsHostForMainHost("panpaul.com")).toBe("physics.panpaul.com");
@@ -211,7 +224,8 @@ test("host mapping", () => {
 	expect(mainSiteForHost("physics.panpaul.com").domain).toBe("panpaul.com");
 	expect(physicsHomeHref("physics.paulpan.net")).toBe("/");
 	expect(physicsHomeHref("physics.panpaul.com")).toBe("/");
-	expect(physicsHomeHref("localhost:3100")).toBe("/physics");	expect(writingHomeHref("writing.panpaul.com")).toBe("/");
+	expect(physicsHomeHref("localhost:3100")).toBe("/physics");
+	expect(writingHomeHref("writing.panpaul.com")).toBe("/");
 	expect(writingHomeHref("localhost:3100")).toBe("/writing");
 	expect(writingHomeHref("127.0.0.1:3100")).toBe("/writing");
 	expect(
@@ -559,8 +573,8 @@ test("writing subdomains serve the series at the root, 404 other apps and auth",
 		expect(homeHtml, host).toContain("How I Work With a Personal AI Agent");
 		expect(homeHtml, host).not.toContain("Draft — owner rewrite pending");
 		expect(homeHtml, host).not.toContain("[OWNER");
-		expect(homeHtml, host).toContain("AI drafted this series on December 30, 2026");
-		expect(homeHtml, host).toContain("free access to Muse as a dogfooder");
+		// Disclosure wording removed everywhere Dec 31, 2026 (owner).
+		expect(homeHtml, host).not.toContain("AI drafted this series");
 		expect(homeHtml, host).toContain("noindex");
 		expect(homeHtml, host).toContain(`rel="canonical" href="https://${host}`);
 		expect(homeHtml, host).toContain(`href="https://${parent}/sites"`);
@@ -579,7 +593,7 @@ test("writing subdomains serve the series at the root, 404 other apps and auth",
 		expect(articleHtml, host).toContain("Commissioning, Gates, and Postmortems");
 		expect(articleHtml, host).not.toContain("Draft — owner rewrite pending");
 		expect(articleHtml, host).not.toContain("[OWNER");
-		expect(articleHtml, host).toContain("AI drafted this series on December 30, 2026");
+		expect(articleHtml, host).not.toContain("AI drafted this series");
 		expect(articleHtml, host).toContain('href="/"');
 		expect(articleHtml, host).not.toContain('href="/writing"');
 		// Per-article share metadata: canonical self per host at the
@@ -1047,8 +1061,8 @@ test("sites hub lists public surfaces domain-paired, hides Travel, subdomain bac
 test("main nav has Sites Hub only, no individual surfaces; footer keeps them", async ({
 	request,
 }) => {
-	const surfaces = ["study", "cooking", "etch", "writing", "apologetics"];
-	const labels = ["Study", "Cooking", "Etch", "Writing", "Apologetics"];
+	const surfaces = ["study", "cooking", "etch", "writing", "geography", "apologetics"];
+	const labels = ["Study", "Cooking", "Etch", "Writing", "Geography", "Apologetics"];
 	function navFailures(html: string, domain: string): string[] {
 		const failures: string[] = [];
 		const nav = html.match(/<nav class="site-nav"[\s\S]*?<\/nav>/)?.[0];

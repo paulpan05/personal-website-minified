@@ -44,6 +44,55 @@ export function publicSurfacesForHost(host: string): PublicSurface[] {
 			audience: "For people building with AI agents.",
 		},
 		{
+			label: "Geography",
+			href: site.geographyHref,
+			blurb:
+				"College geography — physical, human, and regional geography plus GIS, cartography, and methods — with maps, plans, flashcards, quiz, practice, and lectures.",
+			audience: "For self-learners studying place, space, and human-environment systems.",
+		},
+		{
+			label: "History",
+			href: site.historyHref,
+			blurb:
+				"College-level world history, c. 15,000 BCE to 2000: every region, cited study layers, maps, timelines, flashcards, quiz, and source-criticism practice.",
+			audience: "For anyone studying history itself, in depth.",
+		},
+		{
+			label: "Math",
+			href: site.mathHref,
+			blurb:
+				"University mathematics from proof foundations through calculus, linear algebra, discrete mathematics, and probability — plans, flashcards, quiz, and practice from vetted textbooks.",
+			audience: "For self-learners and engineers building real fluency.",
+		},
+		{
+			label: "Biology",
+			href: site.biologyHref,
+			blurb:
+				"College biology from molecules to ecosystems: mechanism-first units with diagrams, flashcards, quiz, practice, and lectures.",
+			audience: "For self-learners studying biology at college depth.",
+		},
+		{
+			label: "Literature",
+			href: site.literatureHref,
+			blurb:
+				"College-level literature across the world's traditions — close reading, form, theory, and criticism in named editions and translations, with plans, flashcards, quiz, practice, and lectures.",
+			audience: "For readers studying literature in depth.",
+		},
+		{
+			label: "Art",
+			href: site.artHref,
+			blurb:
+				"Visual art as a college survey: seeing, materials, global history, architecture, design and film, studio practice, theory, and museums — with cited study layers, cards, quiz, and lectures.",
+			audience: "For self-learners who want to see, make, and judge art.",
+		},
+		{
+			label: "Faith Tech",
+			href: site.faithtechHref,
+			blurb:
+				"Technology in service of the church: theology of technology, Bible software, AI ethics, church media, missions, discipleship, privacy, and tentmaking.",
+			audience: "For Christians building and governing church and mission technology.",
+		},
+		{
 			label: "Physics",
 			href: site.physicsHref,
 			blurb:

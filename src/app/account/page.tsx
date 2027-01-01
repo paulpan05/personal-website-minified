@@ -4,7 +4,18 @@ import { AccountPanel } from '@/components/Study/AuthForms'
 import { authAppName, authSurface } from '@/lib/study/auth-surface'
 import { headers } from 'next/headers'
 import { assertAuthHost } from '@/lib/study/host-guard'
-import { apologeticsHomeHref, etchHomeHref, physicsHomeHref } from '@/lib/study/hosts'
+import {
+  apologeticsHomeHref,
+  biologyBaseHref,
+  etchHomeHref,
+  geographyHomeHref,
+  artHomeHref,
+  faithtechHomeHref,
+  historyHomeHref,
+  literatureHomeHref,
+  physicsHomeHref,
+  mathHomeHref,
+} from '@/lib/study/hosts'
 
 export const dynamic = 'force-dynamic'
 
@@ -38,9 +49,23 @@ export default async function Page() {
           ? etchHomeHref(host)
           : surface === 'apologetics'
             ? apologeticsHomeHref(host)
-            : surface === 'physics'
-              ? physicsHomeHref(host)
-              : '/'
+            : surface === 'geography'
+              ? geographyHomeHref(host)
+              : surface === 'math'
+                ? mathHomeHref(host)
+                : surface === 'biology'
+                  ? biologyBaseHref(host)
+                  : surface === 'art'
+                    ? artHomeHref(host)
+                    : surface === 'faithtech'
+                      ? faithtechHomeHref(host)
+                      : surface === 'history'
+                        ? historyHomeHref(host)
+                        : surface === 'literature'
+                          ? literatureHomeHref(host)
+                          : surface === 'physics'
+                            ? physicsHomeHref(host)
+                            : '/'
       }
       backLabel={
         cooking
@@ -49,9 +74,23 @@ export default async function Page() {
             ? 'Etch'
             : surface === 'apologetics'
               ? 'Apologetics'
-              : surface === 'physics'
-                ? 'Physics'
-                : 'Study'
+              : surface === 'geography'
+                ? 'Geography'
+                : surface === 'math'
+                  ? 'Math'
+                  : surface === 'biology'
+                    ? 'Biology'
+                    : surface === 'art'
+                      ? 'Art'
+                      : surface === 'faithtech'
+                        ? 'Faith Tech'
+                        : surface === 'history'
+                          ? 'History'
+                          : surface === 'literature'
+                            ? 'Literature'
+                            : surface === 'physics'
+                              ? 'Physics'
+                              : 'Study'
       }
       mergePrompt={!cooking}
     >

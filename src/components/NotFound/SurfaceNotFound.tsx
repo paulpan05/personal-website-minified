@@ -2,8 +2,15 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import {
   isApologeticsHost,
+  isBiologyHost,
+  isArtHost,
   isCookingHost,
   isEtchHost,
+  isGeographyHost,
+  isHistoryHost,
+  isMathHost,
+  isLiteratureHost,
+  isFaithTechHost,
   isPhysicsHost,
   isStudyHost,
   isTravelHost,
@@ -16,6 +23,13 @@ export function surfaceNameForHost(host: string): string | null {
   if (isEtchHost(host)) return 'Etch'
   if (isWritingHost(host)) return 'Writing'
   if (isApologeticsHost(host)) return 'Apologetics'
+  if (isGeographyHost(host)) return 'Geography'
+  if (isBiologyHost(host)) return 'Biology'
+  if (isArtHost(host)) return 'Art'
+  if (isHistoryHost(host)) return 'History'
+  if (isMathHost(host)) return 'Math'
+  if (isLiteratureHost(host)) return 'Literature'
+  if (isFaithTechHost(host)) return 'Faith Tech'
   if (isPhysicsHost(host)) return 'Physics'
   if (isTravelHost(host)) return 'Travel'
   if (isStudyHost(host)) return 'Study Hub'

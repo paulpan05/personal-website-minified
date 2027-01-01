@@ -44,6 +44,13 @@ function isEtchRoute(pathname: string): boolean {
     'recipes',
     'writing',
     'apologetics',
+    'geography',
+    'history',
+    'math',
+    'biology',
+    'literature',
+    'art',
+    'faithtech',
     'physics',
     'destinations',
     'knowledge',
@@ -66,12 +73,48 @@ function isApologeticsRoute(pathname: string): boolean {
   return pathname === '/apologetics' || pathname.startsWith('/apologetics/')
 }
 
+/** Routes that only exist on geography-serving hosts. */
+function isGeographyRoute(pathname: string): boolean {
+  return pathname === '/geography' || pathname.startsWith('/geography/')
+}
+
+/** Biology preview routes on dev hosts; biology hosts decide by host prop. */
+function isBiologyRoute(pathname: string): boolean {
+  return pathname === '/biology' || pathname.startsWith('/biology/')
+}
+
+/** Routes that only exist on history-serving hosts. */
+function isHistoryRoute(pathname: string): boolean {
+  return pathname === '/history' || pathname.startsWith('/history/')
+}
+
+/** Routes that only exist on literature-serving hosts. */
+function isLiteratureRoute(pathname: string): boolean {
+  return pathname === '/literature' || pathname.startsWith('/literature/')
+}
+
+/** Routes that only exist on art-serving hosts. */
+function isArtRoute(pathname: string): boolean {
+  return pathname === '/art' || pathname.startsWith('/art/')
+}
+
+function isFaithTechRoute(pathname: string): boolean {
+  return pathname === '/faithtech' || pathname.startsWith('/faithtech/')
+}
+
 /** Routes that only exist on physics-serving hosts. */
 function isPhysicsRoute(pathname: string): boolean {
   return pathname === '/physics' || pathname.startsWith('/physics/')
 }
 
 /** Routes that only exist on travel hosts (+ localhost dev). */
+/** Routes that only exist on math-serving hosts (preview paths;
+ * on math hosts the hub is `/` and sections are /<section>,
+ * decided by the mathHost prop instead of the path). */
+function isMathRoute(pathname: string): boolean {
+  return pathname === '/math' || pathname.startsWith('/math/')
+}
+
 function isTravelRoute(pathname: string): boolean {
   return (
     pathname === '/travel' ||
@@ -761,6 +804,532 @@ function ApologeticsFooter({
  */
 
 
+function GeographyNav({
+  parentSite,
+  homeHref,
+}: {
+  parentSite: ParentSite
+  homeHref: string
+}) {
+  const pathname = usePathname()
+  const [menuOpen, setMenuOpen] = useState(false)
+  const [menuPathname, setMenuPathname] = useState(pathname)
+  if (pathname !== menuPathname) {
+    setMenuPathname(pathname)
+    setMenuOpen(false)
+  }
+  const homeActive = pathname === homeHref
+  const unitsActive = pathname.startsWith('/geography/')
+  return (
+    <nav
+      className="site-nav study-nav geography-nav"
+      aria-label="Geography"
+      onKeyDown={(event) => {
+        if (event.key === 'Escape') {
+          setMenuOpen(false)
+        }
+      }}
+    >
+      <Link
+        href={homeHref}
+        className={`site-wordmark${homeActive ? ' active' : ''}`}
+        aria-current={homeActive ? 'page' : undefined}
+      >
+        Geography
+      </Link>
+      <span
+        id="geography-nav-menu"
+        className={`site-links${menuOpen ? ' open' : ''}`}
+        onClick={() => setMenuOpen(false)}
+      >
+        <Link
+          href={homeHref}
+          aria-current={homeActive ? 'page' : undefined}
+          className={[homeActive ? 'active' : '', 'collapsible']
+            .join(' ')
+            .trim()}
+        >
+          Hub
+        </Link>
+        <Link
+          href={`${homeHref === '/' ? '' : homeHref}#sections`}
+          aria-current={unitsActive ? 'page' : undefined}
+          className={[unitsActive ? 'active' : '', 'collapsible']
+            .join(' ')
+            .trim()}
+        >
+          Sections
+        </Link>
+        <AccountLink />
+        <a className="study-external collapsible" href={parentSite.href}>
+          {parentSite.hubLabel} <span aria-hidden="true">↗</span>
+        </a>
+      </span>
+      <button
+        type="button"
+        className="nav-toggle"
+        aria-expanded={menuOpen}
+        aria-controls="geography-nav-menu"
+        onClick={() => setMenuOpen((open) => !open)}
+      >
+        Menu <span aria-hidden="true">▾</span>
+      </button>
+    </nav>
+  )
+}
+
+function GeographyFooter({
+  parentSite,
+  homeHref,
+  mainSite,
+}: {
+  parentSite: ParentSite
+  homeHref: string
+  mainSite: MainSite
+}) {
+  return (
+    <footer className="site-footer study-footer geography-footer">
+      <Link href={homeHref} className="site-wordmark" aria-label="Geography home">
+        Geography
+      </Link>
+      <nav className="site-links" aria-label="Geography footer">
+        <Link href={homeHref}>Hub</Link>
+        <Link href="/privacy">Privacy</Link>
+        <a href={mainSite.studyHref}>Study</a>
+        <a href={mainSite.apologeticsHref}>Apologetics</a>
+        <a href={mainSite.etchHref}>Etch</a>
+        <a href={parentSite.href}>
+          {parentSite.hubLabel} <span aria-hidden="true">↗</span>
+        </a>
+      </nav>
+    </footer>
+  )
+}
+
+function HistoryNav({
+  parentSite,
+  homeHref,
+}: {
+  parentSite: ParentSite
+  homeHref: string
+}) {
+  const pathname = usePathname()
+  const [menuOpen, setMenuOpen] = useState(false)
+  const [menuPathname, setMenuPathname] = useState(pathname)
+  if (pathname !== menuPathname) {
+    setMenuPathname(pathname)
+    setMenuOpen(false)
+  }
+  const homeActive = pathname === homeHref
+  const unitsActive = pathname.startsWith('/history/')
+  return (
+    <nav
+      className="site-nav study-nav history-nav"
+      aria-label="History"
+      onKeyDown={(event) => {
+        if (event.key === 'Escape') setMenuOpen(false)
+      }}
+    >
+      <Link
+        href={homeHref}
+        className={`site-wordmark${homeActive ? ' active' : ''}`}
+        aria-current={homeActive ? 'page' : undefined}
+      >
+        History
+      </Link>
+      <span
+        id="history-nav-menu"
+        className={`site-links${menuOpen ? ' open' : ''}`}
+        onClick={() => setMenuOpen(false)}
+      >
+        <Link
+          href={homeHref}
+          aria-current={homeActive ? 'page' : undefined}
+          className={[homeActive ? 'active' : '', 'collapsible'].join(' ').trim()}
+        >
+          Sections
+        </Link>
+        <Link
+          href="/history/review"
+          className="collapsible"
+        >
+          Review
+        </Link>
+        <AccountLink />
+        <a className="study-external collapsible" href={parentSite.href}>
+          {parentSite.hubLabel} <span aria-hidden="true">↗</span>
+        </a>
+      </span>
+      <button
+        type="button"
+        className="nav-toggle"
+        aria-expanded={menuOpen}
+        aria-controls="history-nav-menu"
+        onClick={() => setMenuOpen((open) => !open)}
+      >
+        Menu <span aria-hidden="true">▾</span>
+      </button>
+    </nav>
+  )
+}
+
+function HistoryFooter({
+  parentSite,
+  homeHref,
+  mainSite,
+}: {
+  parentSite: ParentSite
+  homeHref: string
+  mainSite: MainSite
+}) {
+  return (
+    <footer className="site-footer study-footer history-footer">
+      <Link href={homeHref} className="site-wordmark" aria-label="History home">
+        History
+      </Link>
+      <nav className="site-links" aria-label="History footer">
+        <Link href={homeHref}>Sections</Link>
+        <Link href="/privacy">Privacy</Link>
+        <a href={mainSite.studyHref}>Study</a>
+        <a href={mainSite.apologeticsHref}>Apologetics</a>
+        <a href={parentSite.href}>
+          {parentSite.hubLabel} <span aria-hidden="true">↗</span>
+        </a>
+      </nav>
+    </footer>
+  )
+}
+
+function ArtNav({
+  parentSite,
+  homeHref,
+}: {
+  parentSite: ParentSite
+  homeHref: string
+}) {
+  const pathname = usePathname()
+  const [menuOpen, setMenuOpen] = useState(false)
+  const [menuPathname, setMenuPathname] = useState(pathname)
+  if (pathname !== menuPathname) {
+    setMenuPathname(pathname)
+    setMenuOpen(false)
+  }
+  const homeActive = pathname === homeHref
+  const sectionsActive = pathname.startsWith('/art/')
+  return (
+    <nav
+      className="site-nav study-nav art-nav"
+      aria-label="Art"
+      onKeyDown={(event) => {
+        if (event.key === 'Escape') setMenuOpen(false)
+      }}
+    >
+      <Link
+        href={homeHref}
+        className={`site-wordmark${homeActive ? ' active' : ''}`}
+        aria-current={homeActive ? 'page' : undefined}
+      >
+        Art
+      </Link>
+      <span
+        id="art-nav-menu"
+        className={`site-links${menuOpen ? ' open' : ''}`}
+        onClick={() => setMenuOpen(false)}
+      >
+        <Link
+          href={homeHref}
+          aria-current={homeActive ? 'page' : undefined}
+          className={[homeActive ? 'active' : '', 'collapsible']
+            .join(' ')
+            .trim()}
+        >
+          Sections
+        </Link>
+        <Link
+          href={`${homeHref}#paths`}
+          aria-current={sectionsActive ? 'page' : undefined}
+          className={[sectionsActive ? 'active' : '', 'collapsible']
+            .join(' ')
+            .trim()}
+        >
+          Paths
+        </Link>
+        <AccountLink />
+        <a className="study-external collapsible" href={parentSite.href}>
+          {parentSite.hubLabel} <span aria-hidden="true">↗</span>
+        </a>
+      </span>
+      <button
+        type="button"
+        className="nav-toggle"
+        aria-expanded={menuOpen}
+        aria-controls="art-nav-menu"
+        onClick={() => setMenuOpen((open) => !open)}
+      >
+        Menu <span aria-hidden="true">▾</span>
+      </button>
+    </nav>
+  )
+}
+
+function ArtFooter({
+  parentSite,
+  homeHref,
+  mainSite,
+}: {
+  parentSite: ParentSite
+  homeHref: string
+  mainSite: MainSite
+}) {
+  return (
+    <footer className="site-footer study-footer art-footer">
+      <Link href={homeHref} className="site-wordmark" aria-label="Art home">
+        Art
+      </Link>
+      <nav className="site-links" aria-label="Art footer">
+        <Link href={homeHref}>Sections</Link>
+        <Link href="/privacy">Privacy</Link>
+        <a href={mainSite.studyHref}>Study</a>
+        <a href={mainSite.etchHref}>Etch</a>
+        <a href={mainSite.cookingHref}>Cooking</a>
+        <a href={parentSite.href}>
+          {parentSite.hubLabel} <span aria-hidden="true">↗</span>
+        </a>
+      </nav>
+    </footer>
+  )
+}
+
+function MathNav({
+  parentSite,
+  homeHref,
+}: {
+  parentSite: ParentSite
+  homeHref: string
+}) {
+  const pathname = usePathname()
+  const [menuOpen, setMenuOpen] = useState(false)
+  const [menuPathname, setMenuPathname] = useState(pathname)
+  if (pathname !== menuPathname) {
+    setMenuPathname(pathname)
+    setMenuOpen(false)
+  }
+  const homeActive = pathname === homeHref
+  return (
+    <nav
+      className="site-nav study-nav math-nav"
+      aria-label="Math"
+      onKeyDown={(event) => {
+        if (event.key === 'Escape') {
+          setMenuOpen(false)
+        }
+      }}
+    >
+      <Link
+        href={homeHref}
+        className={`site-wordmark${homeActive ? ' active' : ''}`}
+        aria-current={homeActive ? 'page' : undefined}
+      >
+        Math
+      </Link>
+      <span
+        id="math-nav-menu"
+        className={`site-links${menuOpen ? ' open' : ''}`}
+        onClick={() => setMenuOpen(false)}
+      >
+        <Link
+          href={homeHref}
+          aria-current={homeActive ? 'page' : undefined}
+          className={[homeActive ? 'active' : '', 'collapsible']
+            .join(' ')
+            .trim()}
+        >
+          Sections
+        </Link>
+        <AccountLink />
+        <a className="study-external collapsible" href={parentSite.href}>
+          {parentSite.hubLabel} <span aria-hidden="true">↗</span>
+        </a>
+      </span>
+      <button
+        type="button"
+        className="nav-toggle"
+        aria-expanded={menuOpen}
+        aria-controls="math-nav-menu"
+        onClick={() => setMenuOpen((open) => !open)}
+      >
+        Menu <span aria-hidden="true">▾</span>
+      </button>
+    </nav>
+  )
+}
+
+function FaithTechNav({ parentSite, homeHref }: { parentSite: ParentSite; homeHref: string }) {
+  const pathname = usePathname()
+  const [menuOpen, setMenuOpen] = useState(false)
+  const [menuPathname, setMenuPathname] = useState(pathname)
+  if (pathname !== menuPathname) { setMenuPathname(pathname); setMenuOpen(false) }
+  const homeActive = pathname === homeHref
+  return (
+    <nav className="site-nav study-nav faithtech-nav" aria-label="Faith Tech"
+      onKeyDown={(e) => { if (e.key === 'Escape') setMenuOpen(false) }}>
+      <Link href={homeHref} className={`site-wordmark${homeActive ? ' active' : ''}`} aria-current={homeActive ? 'page' : undefined}>Faith Tech</Link>
+      <span id="faithtech-nav-menu" className={`site-links${menuOpen ? ' open' : ''}`} onClick={() => setMenuOpen(false)}>
+        <Link href={homeHref} aria-current={homeActive ? 'page' : undefined} className={[homeActive ? 'active' : '', 'collapsible'].join(' ').trim()}>Sections</Link>
+        <Link href="/faithtech/glossary" className="collapsible">Glossary</Link>
+        <Link href="/faithtech/sources" className="collapsible">Sources</Link>
+        <AccountLink />
+        <a className="study-external collapsible" href={parentSite.href}>{parentSite.hubLabel} <span aria-hidden="true">↗</span></a>
+      </span>
+      <button type="button" className="nav-toggle" aria-expanded={menuOpen} aria-controls="faithtech-nav-menu" onClick={() => setMenuOpen((o) => !o)}>
+        Menu <span aria-hidden="true">▾</span>
+      </button>
+    </nav>
+  )
+}
+
+function MathFooter({
+  parentSite,
+  homeHref,
+  mainSite,
+}: {
+  parentSite: ParentSite
+  homeHref: string
+  mainSite: MainSite
+}) {
+  return (
+    <footer className="site-footer study-footer math-footer">
+      <Link href={homeHref} className="site-wordmark" aria-label="Math home">
+        Math
+      </Link>
+      <nav className="site-links" aria-label="Math footer">
+        <Link href={homeHref}>Sections</Link>
+        <Link href="/privacy">Privacy</Link>
+        <a href={mainSite.studyHref}>Study</a>
+        <a href={mainSite.apologeticsHref}>Apologetics</a>
+        <a href={mainSite.etchHref}>Etch</a>
+        <a href={parentSite.href}>
+          {parentSite.hubLabel} <span aria-hidden="true">↗</span>
+        </a>
+      </nav>
+    </footer>
+  )
+}
+
+
+function LiteratureNav({
+  parentSite,
+  homeHref,
+}: {
+  parentSite: ParentSite
+  homeHref: string
+}) {
+  const pathname = usePathname()
+  const [menuOpen, setMenuOpen] = useState(false)
+  const [menuPathname, setMenuPathname] = useState(pathname)
+  if (pathname !== menuPathname) {
+    setMenuPathname(pathname)
+    setMenuOpen(false)
+  }
+  const homeActive = pathname === homeHref
+  const unitsActive = pathname.startsWith('/literature/')
+  return (
+    <nav
+      className="site-nav study-nav literature-nav"
+      aria-label="Literature"
+      onKeyDown={(event) => {
+        if (event.key === 'Escape') setMenuOpen(false)
+      }}
+    >
+      <Link
+        href={homeHref}
+        className={`site-wordmark${homeActive ? ' active' : ''}`}
+        aria-current={homeActive ? 'page' : undefined}
+      >
+        Literature
+      </Link>
+      <span
+        id="literature-nav-menu"
+        className={`site-links${menuOpen ? ' open' : ''}`}
+        onClick={() => setMenuOpen(false)}
+      >
+        <Link
+          href={homeHref}
+          aria-current={homeActive ? 'page' : undefined}
+          className={[homeActive ? 'active' : '', 'collapsible'].join(' ').trim()}
+        >
+          Sections
+        </Link>
+        <Link
+          href={`${homeHref}#plans`}
+          aria-current={unitsActive ? 'page' : undefined}
+          className={[unitsActive ? 'active' : '', 'collapsible'].join(' ').trim()}
+        >
+          Plans
+        </Link>
+        <AccountLink />
+        <a className="study-external collapsible" href={parentSite.href}>
+          {parentSite.hubLabel} <span aria-hidden="true">↗</span>
+        </a>
+      </span>
+      <button
+        type="button"
+        className="nav-toggle"
+        aria-expanded={menuOpen}
+        aria-controls="literature-nav-menu"
+        onClick={() => setMenuOpen((open) => !open)}
+      >
+        Menu <span aria-hidden="true">▾</span>
+      </button>
+    </nav>
+  )
+}
+
+function LiteratureFooter({
+  parentSite,
+  homeHref,
+  mainSite,
+}: {
+  parentSite: ParentSite
+  homeHref: string
+  mainSite: MainSite
+}) {
+  return (
+    <footer className="site-footer study-footer literature-footer">
+      <Link href={homeHref} className="site-wordmark" aria-label="Literature home">
+        Literature
+      </Link>
+      <nav className="site-links" aria-label="Literature footer">
+        <Link href={homeHref}>Sections</Link>
+        <Link href="/privacy">Privacy</Link>
+        <a href={mainSite.studyHref}>Study</a>
+        <a href={mainSite.apologeticsHref}>Apologetics</a>
+        <a href={parentSite.href}>
+          {parentSite.hubLabel} <span aria-hidden="true">↗</span>
+        </a>
+      </nav>
+    </footer>
+  )
+}
+
+
+function FaithTechFooter({ parentSite, homeHref, mainSite }: { parentSite: ParentSite; homeHref: string; mainSite: MainSite }) {
+  return (
+    <footer className="site-footer study-footer faithtech-footer">
+      <Link href={homeHref} className="site-wordmark" aria-label="Faith Tech home">Faith Tech</Link>
+      <nav className="site-links" aria-label="Faith Tech footer">
+        <Link href={homeHref}>Sections</Link>
+        <Link href="/faithtech/glossary">Glossary</Link>
+        <Link href="/faithtech/sources">Sources</Link>
+        <Link href="/privacy">Privacy</Link>
+        <a href={mainSite.apologeticsHref}>Apologetics</a>
+        <a href={mainSite.studyHref}>Study</a>
+        <a href={parentSite.href}>{parentSite.hubLabel} <span aria-hidden="true">↗</span></a>
+      </nav>
+    </footer>
+  )
+}
+
 function PhysicsNav({
   parentSite,
   homeHref,
@@ -877,6 +1446,7 @@ function PhysicsFooter({
   )
 }
 
+
 function TravelNav({ parentSite }: { parentSite: ParentSite }) {
   const pathname = usePathname()
   const [menuOpen, setMenuOpen] = useState(false)
@@ -955,6 +1525,93 @@ function TravelFooter({ parentSite }: { parentSite: ParentSite }) {
   )
 }
 
+function BiologyNav({
+  parentSite,
+  homeHref,
+}: {
+  parentSite: ParentSite
+  homeHref: string
+}) {
+  const pathname = usePathname()
+  const [menuOpen, setMenuOpen] = useState(false)
+  const [menuPathname, setMenuPathname] = useState(pathname)
+  if (pathname !== menuPathname) {
+    setMenuPathname(pathname)
+    setMenuOpen(false)
+  }
+  const homeActive = pathname === homeHref
+  return (
+    <nav
+      className="site-nav study-nav biology-nav"
+      aria-label="Biology"
+      onKeyDown={(event) => {
+        if (event.key === 'Escape') setMenuOpen(false)
+      }}
+    >
+      <Link
+        href={homeHref}
+        className={`site-wordmark${homeActive ? ' active' : ''}`}
+        aria-current={homeActive ? 'page' : undefined}
+      >
+        Biology
+      </Link>
+      <span
+        id="biology-nav-menu"
+        className={`site-links${menuOpen ? ' open' : ''}`}
+        onClick={() => setMenuOpen(false)}
+      >
+        <Link
+          href={homeHref}
+          aria-current={homeActive ? 'page' : undefined}
+          className={[homeActive ? 'active' : '', 'collapsible'].join(' ').trim()}
+        >
+          Sections
+        </Link>
+        <AccountLink />
+        <a className="study-external collapsible" href={parentSite.href}>
+          {parentSite.hubLabel} <span aria-hidden="true">↗</span>
+        </a>
+      </span>
+      <button
+        type="button"
+        className="nav-toggle"
+        aria-expanded={menuOpen}
+        aria-controls="biology-nav-menu"
+        onClick={() => setMenuOpen((open) => !open)}
+      >
+        Menu <span aria-hidden="true">▾</span>
+      </button>
+    </nav>
+  )
+}
+
+function BiologyFooter({
+  parentSite,
+  homeHref,
+  mainSite,
+}: {
+  parentSite: ParentSite
+  homeHref: string
+  mainSite: MainSite
+}) {
+  return (
+    <footer className="site-footer study-footer biology-footer">
+      <Link href={homeHref} className="site-wordmark" aria-label="Biology home">
+        Biology
+      </Link>
+      <nav className="site-links" aria-label="Biology footer">
+        <Link href={homeHref}>Sections</Link>
+        <Link href="/privacy">Privacy</Link>
+        <a href={mainSite.studyHref}>Study</a>
+        <a href={mainSite.apologeticsHref}>Apologetics</a>
+        <a href={parentSite.href}>
+          {parentSite.hubLabel} <span aria-hidden="true">↗</span>
+        </a>
+      </nav>
+    </footer>
+  )
+}
+
 export default function SiteChrome({
   studyHost,
   cookingHost,
@@ -964,6 +1621,20 @@ export default function SiteChrome({
   writingHomeHref,
   apologeticsHost,
   apologeticsHomeHref,
+  geographyHost,
+  geographyHomeHref,
+  historyHost,
+  historyHomeHref,
+  mathHost,
+  mathHomeHref,
+  biologyHost,
+  biologyHomeHref,
+  literatureHost,
+  literatureHomeHref,
+  artHost,
+  artHomeHref,
+  faithtechHost,
+  faithtechHomeHref,
   physicsHost,
   physicsHomeHref,
   travelHost,
@@ -982,6 +1653,26 @@ export default function SiteChrome({
   apologeticsHost: boolean
   /** Apologetics home: `/` on its hosts, `/apologetics` on previews. */
   apologeticsHomeHref: string
+  geographyHost: boolean
+  /** Geography home: `/` on its hosts, `/geography` on previews. */
+  geographyHomeHref: string
+  historyHost: boolean
+  /** History home: `/` on its hosts, `/history` on previews. */
+  historyHomeHref: string
+  mathHost: boolean
+  /** Math home: `/` on its hosts, `/math` on previews. */
+  mathHomeHref: string
+  biologyHost: boolean
+  /** Biology hub: `/` on its hosts, `/biology` on previews. */
+  biologyHomeHref: string
+  literatureHost: boolean
+  /** Literature home: `/` on its hosts, `/literature` on previews. */
+  literatureHomeHref: string
+  artHost: boolean
+  /** Art home: `/` on its hosts, `/art` on previews. */
+  artHomeHref: string
+  faithtechHost: boolean
+  faithtechHomeHref: string
   physicsHost: boolean
   /** Physics home: `/` on its hosts, `/physics` on previews. */
   physicsHomeHref: string
@@ -995,24 +1686,94 @@ export default function SiteChrome({
   const travel = travelHost || isTravelRoute(pathname)
   const cooking = !travel && (cookingHost || isCookingRoute(pathname))
   const writing = !cooking && (writingHost || isWritingRoute(pathname))
-  const apologetics =
-    !cooking && !writing && (apologeticsHost || isApologeticsRoute(pathname))
+  const faithtech =
+    !cooking && !writing && (faithtechHost || isFaithTechRoute(pathname))
   const physics =
     !cooking &&
     !writing &&
-    !apologetics &&
+    !faithtech &&
     (physicsHost || isPhysicsRoute(pathname))
+  const apologetics =
+    !cooking && !writing && !faithtech && !physics && (apologeticsHost || isApologeticsRoute(pathname))
+  const geography =
+    !cooking &&
+    !writing &&
+    !faithtech &&
+    !physics &&
+    !apologetics &&
+    (geographyHost || isGeographyRoute(pathname))
+  const history =
+    !cooking &&
+    !writing &&
+    !faithtech &&
+    !physics &&
+    !apologetics &&
+    !geography &&
+    (historyHost || isHistoryRoute(pathname))
+  const math =
+    !cooking &&
+    !writing &&
+    !faithtech &&
+    !physics &&
+    !apologetics &&
+    !geography &&
+    !history &&
+    (mathHost || isMathRoute(pathname))
+  const biology =
+    !cooking &&
+    !writing &&
+    !faithtech &&
+    !physics &&
+    !apologetics &&
+    !geography &&
+    !history &&
+    (biologyHost || isBiologyRoute(pathname))
+  const literature =
+    !cooking &&
+    !writing &&
+    !faithtech &&
+    !physics &&
+    !apologetics &&
+    !geography &&
+    !history &&
+    !math &&
+    (literatureHost || isLiteratureRoute(pathname))
+  const art =
+    !cooking &&
+    !writing &&
+    !faithtech &&
+    !physics &&
+    !apologetics &&
+    !geography &&
+    !history &&
+    !math &&
+    !literature &&
+    (artHost || isArtRoute(pathname))
   const etch =
     !cooking &&
     !writing &&
-    !apologetics &&
+    !faithtech &&
     !physics &&
+    !apologetics &&
+    !geography &&
+    !history &&
+    !math &&
+    !biology &&
+    !literature &&
+    !art &&
     (etchHost || isEtchRoute(pathname))
   const study =
     !cooking &&
     !writing &&
-    !apologetics &&
+    !faithtech &&
     !physics &&
+    !apologetics &&
+    !geography &&
+    !history &&
+    !math &&
+    !biology &&
+    !literature &&
+    !art &&
     !etch &&
     (studyHost || isStudyRoute(pathname))
   return (
@@ -1023,10 +1784,24 @@ export default function SiteChrome({
         <CookingNav parentSite={parentSite} />
       ) : writing ? (
         <WritingNav parentSite={parentSite} homeHref={writingHomeHref} />
-      ) : apologetics ? (
-        <ApologeticsNav parentSite={parentSite} homeHref={apologeticsHomeHref} />
+      ) : faithtech ? (
+        <FaithTechNav parentSite={parentSite} homeHref={faithtechHomeHref} />
       ) : physics ? (
         <PhysicsNav parentSite={parentSite} homeHref={physicsHomeHref} />
+      ) : apologetics ? (
+        <ApologeticsNav parentSite={parentSite} homeHref={apologeticsHomeHref} />
+      ) : geography ? (
+        <GeographyNav parentSite={parentSite} homeHref={geographyHomeHref} />
+      ) : history ? (
+        <HistoryNav parentSite={parentSite} homeHref={historyHomeHref} />
+      ) : math ? (
+        <MathNav parentSite={parentSite} homeHref={mathHomeHref} />
+      ) : biology ? (
+        <BiologyNav parentSite={parentSite} homeHref={biologyHomeHref} />
+      ) : literature ? (
+        <LiteratureNav parentSite={parentSite} homeHref={literatureHomeHref} />
+      ) : art ? (
+        <ArtNav parentSite={parentSite} homeHref={artHomeHref} />
       ) : etch ? (
         <EtchNav parentSite={parentSite} homeHref={etchHomeHref} />
       ) : study ? (
@@ -1041,16 +1816,54 @@ export default function SiteChrome({
         <CookingFooter parentSite={parentSite} />
       ) : writing ? (
         <WritingFooter parentSite={parentSite} homeHref={writingHomeHref} />
+      ) : faithtech ? (
+        <FaithTechFooter parentSite={parentSite} homeHref={faithtechHomeHref} mainSite={mainSite} />
+      ) : physics ? (
+        <PhysicsFooter
+          parentSite={parentSite}
+          homeHref={physicsHomeHref}
+          mainSite={mainSite}
+        />
       ) : apologetics ? (
         <ApologeticsFooter
           parentSite={parentSite}
           homeHref={apologeticsHomeHref}
           mainSite={mainSite}
         />
-      ) : physics ? (
-        <PhysicsFooter
+      ) : geography ? (
+        <GeographyFooter
           parentSite={parentSite}
-          homeHref={physicsHomeHref}
+          homeHref={geographyHomeHref}
+          mainSite={mainSite}
+        />
+      ) : history ? (
+        <HistoryFooter
+          parentSite={parentSite}
+          homeHref={historyHomeHref}
+          mainSite={mainSite}
+        />
+      ) : math ? (
+        <MathFooter
+          parentSite={parentSite}
+          homeHref={mathHomeHref}
+          mainSite={mainSite}
+        />
+      ) : biology ? (
+        <BiologyFooter
+          parentSite={parentSite}
+          homeHref={biologyHomeHref}
+          mainSite={mainSite}
+        />
+      ) : literature ? (
+        <LiteratureFooter
+          parentSite={parentSite}
+          homeHref={literatureHomeHref}
+          mainSite={mainSite}
+        />
+      ) : art ? (
+        <ArtFooter
+          parentSite={parentSite}
+          homeHref={artHomeHref}
           mainSite={mainSite}
         />
       ) : etch ? (
@@ -1064,6 +1877,13 @@ export default function SiteChrome({
           etchHref={mainSite.etchHref}
           writingHref={mainSite.writingHref}
           apologeticsHref={mainSite.apologeticsHref}
+          geographyHref={mainSite.geographyHref}
+          historyHref={mainSite.historyHref}
+          mathHref={mainSite.mathHref}
+          biologyHref={mainSite.biologyHref}
+          artHref={mainSite.artHref}
+          faithtechHref={mainSite.faithtechHref}
+          literatureHref={mainSite.literatureHref}
           physicsHref={mainSite.physicsHref}
         />
       )}
