@@ -8,18 +8,18 @@ import { LocalMergePrompt } from '@/components/Study/AuthForms'
 import { CitationLine } from '@/components/Study/CitationLine'
 import { RubricAttemptView, RubricPromptList } from '@/components/Study/RubricPractice'
 import type { SectionContext, SectionState } from '@/components/Study/StudySection'
-import { HISTORY_PATHS, HISTORY_SECTIONS, HISTORY_UNITS, historyCounts, historySection, projectedFinishWeeks, schedulePath, unitsInSection, type HistoryPathId } from '@/lib/history/content'
-import { historyCardPool, nextUnits } from '@/lib/history/platform'
-import type { HistoryCard, HistoryUnit } from '@/lib/history/types'
+import type { HistoryCard, HistoryHomeData, HistoryPathId, HistoryReviewData, HistoryUnit, HistoryUnitNav, } from '@/lib/history/types'
 import { applyLocalAction, loadLocalState } from '@/lib/study/local-state'
 import { buildCardQueue, DEFAULT_NEW_CARDS_PER_DAY, dueCardCounts, gradeCardSm2, introducedTodayKey } from '@/lib/study/polish-logic'
 
 /** History client surfaces. Progress under section key `history` via
  * shared section-keyed state: signed-out localStorage, merged at
  * sign-in (LocalMergePrompt), signed-in via /api/state. Public
- * reading; sign-in only to save and sync progress. */
+ * reading; sign-in only to save and sync progress. Server pages
+ * pass summary view models as props; this client component must
+ * not import history/content (Worker bundle duplication). */
 const SECTION = 'history' as const
-export const unitHref = (unit: HistoryUnit) => `/history/${unit.id}`
+export const unitHref = (unit: Pick<HistoryUnit, 'id'>) => `/history/${unit.id}`
 const reviewHref = (homeHref: string) => homeHref === '/' ? '/history/review' : `${homeHref}/review`
 
 function useHistoryState(): { ctx: SectionContext | null; error: string } {
@@ -52,7 +52,7 @@ function useHistoryState(): { ctx: SectionContext | null; error: string } {
 function SyncNotice({ error }: { error: string }) {
   return error ? <p className="history-alert" role="alert">Sync unavailable ({error}) — progress is kept in this browser for now.</p> : null
 }
-function unitStatus(ctx: SectionContext | null, unit: HistoryUnit): string {
+function unitStatus(ctx: SectionContext | null, unit: Pick<HistoryUnit, 'id'>): string {
   const topic = ctx?.state.topics.find(t => t.topic_id === unit.id)
   return topic?.status === 'done' ? 'completed' : topic?.status === 'in-progress' ? 'in progress' : 'not started'
 }
@@ -61,17 +61,24 @@ function Shell({ homeHref, children }: { homeHref: string; children: ReactNode }
 }
 
 /* ------------------------------- Home ------------------------------- */
-export function HistoryHome({ homeHref }: { homeHref: string }) {
+export function HistoryHome({ homeHref, data }: { homeHref: string; data: HistoryHomeData }) {
   const { ctx, error } = useHistoryState()
-  const counts = historyCounts()
+  const counts = data.counts
   const [path, setPath] = useState<HistoryPathId>('chronological')
   const [plan, setPlan] = useState<'normal' | 'accelerated'>('normal')
   const [weeklyHours, setWeeklyHours] = useState(5)
   const [missedWeeks, setMissedWeeks] = useState(0)
   const [query, setQuery] = useState('')
-  const schedule = useMemo(() => schedulePath(path, plan, weeklyHours), [path, plan, weeklyHours])
-  const done = HISTORY_UNITS.filter(u => unitStatus(ctx, u) === 'completed').length
-  const visible = query.trim() ? HISTORY_UNITS.filter(u => `${u.title} ${u.summary} ${u.question}`.toLowerCase().includes(query.trim().toLowerCase())) : null
+  const schedule = useMemo(() => {
+    const pathUnits = data.paths.find(p => p.id === path)?.normal ?? []
+    const ordered = plan === 'accelerated' ? pathUnits.filter(u => u.accelerated) : pathUnits
+    const rate = Math.max(1, weeklyHours); let elapsed = 0
+    return ordered.map((unit, i) => { const startWeek = Math.floor(elapsed / rate) + 1; elapsed += unit.hours; return { unit, position: i + 1, startWeek, endWeek: Math.max(startWeek, Math.ceil(elapsed / rate)) } })
+  }, [data.paths, path, plan, weeklyHours])
+  const finishWeeks = (schedule.length ? schedule[schedule.length - 1].endWeek : 0) + Math.max(0, missedWeeks)
+  const allUnits = data.sections.flatMap(s => s.units)
+  const done = allUnits.filter(u => unitStatus(ctx, u) === 'completed').length
+  const visible = query.trim() ? allUnits.filter(u => `${u.title} ${u.summary} ${u.question}`.toLowerCase().includes(query.trim().toLowerCase())) : null
   return (
     <main className="history-home">
       <LocalMergePrompt />
@@ -84,26 +91,26 @@ export function HistoryHome({ homeHref }: { homeHref: string }) {
         <SyncNotice error={error} />
         <label>Search units <input type="search" value={query} onChange={e => setQuery(e.target.value)} placeholder="Title, place, theme…" /></label>
       </header>
-      {visible ? <section aria-labelledby="history-search"><h2 id="history-search">Matching units ({visible.length})</h2><ul>{visible.map(u => <li key={u.id}><Link href={unitHref(u)}>{u.title}</Link> — {historySection(u.sectionId).title} · {u.period.dateRange}</li>)}</ul></section> : null}
+      {visible ? <section aria-labelledby="history-search"><h2 id="history-search">Matching units ({visible.length})</h2><ul>{visible.map(u => <li key={u.id}><Link href={unitHref(u)}>{u.title}</Link> — {u.sectionTitle} · {u.dateRange}</li>)}</ul></section> : null}
       <section aria-labelledby="history-paths">
         <h2 id="history-paths">Paths and plans</h2>
         <div className="history-controls">
-          <label>Path <select value={path} onChange={e => setPath(e.target.value as HistoryPathId)}>{HISTORY_PATHS.map(p => <option key={p.id} value={p.id}>{p.title}</option>)}</select></label>
+          <label>Path <select value={path} onChange={e => setPath(e.target.value as HistoryPathId)}>{data.paths.map(p => <option key={p.id} value={p.id}>{p.title}</option>)}</select></label>
           <label>Plan <select value={plan} onChange={e => setPlan(e.target.value as 'normal' | 'accelerated')}><option value="normal">Normal (all published units)</option><option value="accelerated">Accelerated (flagged subset)</option></select></label>
           <label>Hours/week <input type="number" min={1} max={40} value={weeklyHours} onChange={e => setWeeklyHours(Math.max(1, Number(e.target.value) || 1))} /></label>
           <label>Missed weeks <input type="number" min={0} max={52} value={missedWeeks} onChange={e => setMissedWeeks(Math.max(0, Number(e.target.value) || 0))} /></label>
         </div>
-        <p>{HISTORY_PATHS.find(p => p.id === path)?.blurb} Scheduling is path-relative: position comes from the selected path, plan, and weekly hours; missed weeks shift the projected finish ({projectedFinishWeeks(path, plan, weeklyHours, missedWeeks)} weeks) and never drop units silently. Accelerated covers {counts.accelerated} published units ({counts.acceleratedHours}h) of {counts.units} ({counts.hours}h); skipped units remain as reference.</p>
+        <p>{data.paths.find(p => p.id === path)?.blurb} Scheduling is path-relative: position comes from the selected path, plan, and weekly hours; missed weeks shift the projected finish ({finishWeeks} weeks) and never drop units silently. Accelerated covers {counts.accelerated} published units ({counts.acceleratedHours}h) of {counts.units} ({counts.hours}h); skipped units remain as reference.</p>
         <ol className="history-schedule">{schedule.slice(0, 30).map(s => <li key={s.unit.id}>Week {s.startWeek}{s.endWeek !== s.startWeek ? `–${s.endWeek}` : ''}: <Link href={unitHref(s.unit)}>{s.unit.title}</Link> <span className="history-meta">({s.unit.hours}h · {unitStatus(ctx, s.unit)})</span></li>)}</ol>
         {schedule.length > 30 ? <p className="history-meta">First 30 of {schedule.length} scheduled units shown; full order is the section list below.</p> : null}
       </section>
       <section aria-labelledby="history-sections">
         <h2 id="history-sections">Sections</h2>
-        <div className="history-grid">{HISTORY_SECTIONS.map(section => {
-          const present = unitsInSection(section.id)
+        <div className="history-grid">{data.sections.map(section => {
+          const present = section.units
           return <article key={section.id} className="history-card"><h3>{section.title}</h3><p>{section.blurb}</p>
             <p className="history-meta">{present.length} of {section.plannedUnits} units published{present.length ? ` · ${present.filter(u => u.accelerated).length} accelerated` : ''}</p>
-            {present.length ? <ul>{present.map(u => <li key={u.id}><Link href={unitHref(u)}>{u.title}</Link> <span className="history-meta">{u.period.dateRange} · {u.hours}h{u.accelerated ? ' · accelerated' : ''} · {unitStatus(ctx, u)}</span></li>)}</ul> : <p className="history-meta">In preparation.</p>}
+            {present.length ? <ul>{present.map(u => <li key={u.id}><Link href={unitHref(u)}>{u.title}</Link> <span className="history-meta">{u.dateRange} · {u.hours}h{u.accelerated ? ' · accelerated' : ''} · {unitStatus(ctx, u)}</span></li>)}</ul> : <p className="history-meta">In preparation.</p>}
           </article>
         })}</div>
       </section>
@@ -112,16 +119,16 @@ export function HistoryHome({ homeHref }: { homeHref: string }) {
 }
 
 /* ------------------------------- Unit ------------------------------- */
-export function HistoryModulePage({ module: unit, homeHref }: { module: HistoryUnit; homeHref: string }) {
+export function HistoryModulePage({ module: unit, homeHref, nav }: { module: HistoryUnit; homeHref: string; nav: HistoryUnitNav }) {
   const { ctx, error } = useHistoryState()
   const e = unit.entry
   const status = unitStatus(ctx, unit)
   const setStatus = (next: string) => { if (ctx) void ctx.post({ type: 'setTopic', topicId: unit.id, status: next }) }
-  const prereqs = unit.prerequisites.map(id => HISTORY_UNITS.find(u => u.id === id)).filter(Boolean) as HistoryUnit[]
-  const next = nextUnits(unit)
+  const prereqs = nav.prerequisites
+  const next = nav.next
   return (
     <Shell homeHref={homeHref}>
-      <p className="history-eyebrow">{historySection(unit.sectionId).title} · {unit.period.dateRange} · {unit.hours}h{unit.accelerated ? ' · accelerated' : ''} · {status}</p>
+      <p className="history-eyebrow">{nav.sectionTitle} · {unit.period.dateRange} · {unit.hours}h{unit.accelerated ? ' · accelerated' : ''} · {status}</p>
       <h1>{unit.title}</h1>
       <p className="history-question">{unit.question}</p>
       <p>{unit.summary}</p>
@@ -210,8 +217,8 @@ export function HistoryCards({ module: unit, homeHref }: { module: HistoryUnit; 
       finishedActions={restart => <><button type="button" onClick={restart}>Review again</button> <Link href={`${unitHref(unit)}/quiz`}>Take the quiz</Link> <Link href={unitHref(unit)}>Back to unit</Link></>} />
   </Shell>
 }
-function reviewQueue(ctx: SectionContext | null, nowMs: number) {
-  const pool = historyCardPool(); const poolIds = new Set(pool.map(c => c.id))
+function reviewQueue(ctx: SectionContext | null, nowMs: number, pool: HistoryCard[]) {
+  const poolIds = new Set(pool.map(c => c.id))
   const rows = (ctx?.state.cards ?? []).filter(r => poolIds.has(r.card_id))
   const rowById = new Map(rows.map(r => [r.card_id, r]))
   const capRaw = ctx?.state.settings[`${SECTION}.newCardsPerDay`]
@@ -219,15 +226,15 @@ function reviewQueue(ctx: SectionContext | null, nowMs: number) {
   let introduced = 0; try { introduced = Number(localStorage.getItem(introducedTodayKey(SECTION, nowMs)) ?? 0) || 0 } catch {}
   return { pool, rows, cap, queue: buildCardQueue(pool, rowById, nowMs, cap, introduced), counts: dueCardCounts(pool.length, rows, nowMs) }
 }
-export function HistoryReview({ homeHref }: { homeHref: string }) {
+export function HistoryReview({ homeHref, data }: { homeHref: string; data: HistoryReviewData }) {
   const { ctx, error } = useHistoryState()
   const [sessionKey, setSessionKey] = useState(0)
   const [now, setNow] = useState(() => Date.now())
-  const review = ctx ? reviewQueue(ctx, now) : null
-  const unitById = new Map(HISTORY_UNITS.map(u => [u.id, u]))
+  const review = ctx ? reviewQueue(ctx, now, data.cards) : null
+  const unitById = new Map(data.unitTitles.map(u => [u.id, u]))
   return <Shell homeHref={homeHref}><p className="history-eyebrow">Keep it fresh</p><h1>Cards to review</h1><SyncNotice error={error} />
     {!ctx || !review ? <p role="status">Loading your review queue…</p> : <>
-      <p className="history-meta" role="status">{review.queue.dueReviews} to review · {review.queue.newIncluded} new today{review.queue.newHeldBack > 0 ? ` (${review.queue.newHeldBack} new held back by the daily cap)` : ''} · {review.counts.newCards} new in total · {review.pool.length} cards across {HISTORY_UNITS.length} units</p>
+      <p className="history-meta" role="status">{review.queue.dueReviews} to review · {review.queue.newIncluded} new today{review.queue.newHeldBack > 0 ? ` (${review.queue.newHeldBack} new held back by the daily cap)` : ''} · {review.counts.newCards} new in total · {review.pool.length} cards across {data.unitCount} units</p>
       <p><label>New cards/day <select value={review.cap} onChange={e => { void ctx.post({ type: 'setSetting', key: `${SECTION}.newCardsPerDay`, value: e.target.value }).then(() => setSessionKey(k => k + 1)) }}>{[5, 10, 20, 40].map(n => <option key={n} value={n}>{n}</option>)}<option value={0}>No cap</option></select></label> <span className="history-meta">Reviews are never capped.</span></p>
       <SrsSession key={sessionKey} initialCards={review.queue.queue as HistoryCard[]} ctx={ctx}
         cardMeta={(card, pos) => { const u = unitById.get(card.unitId); return <>{pos}{u ? <> · <Link href={unitHref(u)}>{u.title}</Link></> : null}</> }}

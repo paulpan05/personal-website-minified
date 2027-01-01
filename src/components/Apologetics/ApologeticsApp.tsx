@@ -21,25 +21,21 @@ import type {
   SectionState,
 } from '@/components/Study/StudySection'
 import { applyLocalAction, loadLocalState } from '@/lib/study/local-state'
-import {
-  APOLOGETICS_TRACKS,
-  APOLOGETICS_UNITS,
-} from '@/lib/apologetics/content'
-import { apologeticsLectureFor } from '@/lib/apologetics/lecture'
+import type { ApologeticsLectureEntry } from '@/lib/apologetics/lecture'
 import { ApologeticsLecturePlayer } from '@/components/Apologetics/LecturePlayer'
 import type {
   ApologeticsCard,
+  ApologeticsHomeData,
+  ApologeticsReviewData,
   ApologeticsUnit,
 } from '@/lib/apologetics/types'
 import {
-  apologeticsCardPool,
   argumentMapEdges,
   argumentSectionAnchor,
   filterObjections,
-  objectionIndex,
   objectionSettings,
-  START_HERE,
   entryReadingMinutes,
+  type ObjectionIndexEntry,
 } from '@/lib/apologetics/platform'
 import { APOLOGETICS_GLOSSARY, GLOSSARY_BY_TERM } from '@/lib/apologetics/glossary'
 import { entryText, glossaryTermsUsed, wordCount } from '@/lib/apologetics/readability'
@@ -76,7 +72,7 @@ const SOURCE_KIND_LABELS: Record<string, string> = {
 
 const SECTION = 'apologetics' as const
 
-export function unitHref(unit: ApologeticsUnit): string {
+export function unitHref(unit: Pick<ApologeticsUnit, 'id'>): string {
   return `/apologetics/${unit.id}`
 }
 
@@ -105,8 +101,11 @@ function introducedToday(nowMs: number): number {
  * allowance. Rows for cards no longer in the pool are ignored so
  * counts stay derived from current content.
  */
-function reviewQueue(ctx: SectionContext | null, nowMs: number) {
-  const pool = apologeticsCardPool(APOLOGETICS_UNITS)
+function reviewQueue(
+  ctx: SectionContext | null,
+  nowMs: number,
+  pool: ApologeticsCard[],
+) {
   const poolIds = new Set(pool.map((c) => c.id))
   const rows = (ctx?.state.cards ?? []).filter((r) => poolIds.has(r.card_id))
   const rowById = new Map(rows.map((r) => [r.card_id, r]))
@@ -196,7 +195,7 @@ function SyncNotice({ error }: { error: string }) {
 
 function unitStatus(
   ctx: SectionContext | null,
-  unit: ApologeticsUnit,
+  unit: Pick<ApologeticsUnit, 'id'>,
 ): string {
   const topic = ctx?.state.topics.find((t) => t.topic_id === unit.id)
   if (topic?.status === 'done') return 'completed'
@@ -206,24 +205,30 @@ function unitStatus(
 
 /* ------------------------------- Home ------------------------------- */
 
-export function ApologeticsHome({ homeHref }: { homeHref: string }) {
+export function ApologeticsHome({
+  homeHref,
+  data,
+}: {
+  homeHref: string
+  data: ApologeticsHomeData
+}) {
   const { ctx, error } = useApologeticsState()
   const [now] = useState(() => Date.now())
-  const totalCards = APOLOGETICS_UNITS.reduce((n, u) => n + u.cards.length, 0)
-  const totalQuiz = APOLOGETICS_UNITS.reduce((n, u) => n + u.quiz.length, 0)
-  const totalPrompts = APOLOGETICS_UNITS.reduce(
-    (n, u) => n + u.prompts.length,
-    0,
-  )
-  const done = APOLOGETICS_UNITS.filter(
-    (u) => unitStatus(ctx, u) === 'completed',
-  ).length
-  const objections = objectionIndex(APOLOGETICS_UNITS)
-  const review = ctx ? reviewQueue(ctx, now) : null
-  const startHere = START_HERE.map((step) => ({
-    ...step,
-    unit: APOLOGETICS_UNITS.find((u) => u.id === step.unitId),
-  })).filter((step) => step.unit)
+  const totalCards = data.counts.cards
+  const totalQuiz = data.counts.quiz
+  const totalPrompts = data.counts.prompts
+  const done = data.tracks
+    .flatMap((t) => t.units)
+    .filter((u) => unitStatus(ctx, u) === 'completed').length
+  const dueReviews = ctx
+    ? (() => {
+        const poolIds = new Set(data.cardIds)
+        return ctx.state.cards.filter(
+          (r) => poolIds.has(r.card_id) && new Date(r.due_at).getTime() <= now,
+        ).length
+      })()
+    : null
+  const startHere = data.startHere
 
   return (
     <main className="apologetics-page">
@@ -273,14 +278,14 @@ export function ApologeticsHome({ homeHref }: { homeHref: string }) {
             <li key={step.unitId} className="apologetics-card">
               <p className="apologetics-meta">Step {i + 1}</p>
               <h3>
-                <Link href={unitHref(step.unit!)}>{step.unit!.title}</Link>
+                <Link href={unitHref({ id: step.unitId })}>{step.title}</Link>
               </h3>
               <p>{step.note}</p>
               <p className="apologetics-meta">
-                {step.unit!.entry
-                  ? `About ${entryReadingMinutes(wordCount(entryText(step.unit!.entry)))} minutes for the short version`
+                {step.readingMinutes !== null
+                  ? `About ${step.readingMinutes} minutes for the short version`
                   : 'Short version first, evidence underneath'}{' '}
-                · {unitStatus(ctx, step.unit!)}
+                · {unitStatus(ctx, { id: step.unitId })}
               </p>
             </li>
           ))}
@@ -296,11 +301,11 @@ export function ApologeticsHome({ homeHref }: { homeHref: string }) {
         </p>
         <p className="apologetics-actions">
           <Link href={OBJECTION_FINDER_HREF} className="apologetics-button">
-            Find what they say ({objections.length} objections)
+            Find what they say ({data.objectionCount} objections)
           </Link>
           <Link href={REVIEW_HREF} className="apologetics-button apologetics-button-ghost">
-            {review
-              ? `Keep it fresh (${review.queue.dueReviews} cards to review)`
+            {dueReviews !== null
+              ? `Keep it fresh (${dueReviews} cards to review)`
               : 'Keep it fresh'}
           </Link>
         </p>
@@ -308,8 +313,8 @@ export function ApologeticsHome({ homeHref }: { homeHref: string }) {
 
       <section id="units" aria-label="Topics by track">
         <h2 className="apologetics-section-title">Browse by topic</h2>
-        {APOLOGETICS_TRACKS.map((track) => {
-          const units = APOLOGETICS_UNITS.filter((u) => u.trackId === track.id)
+        {data.tracks.map((track) => {
+          const units = track.units
           return (
             <article key={track.id} className="apologetics-card">
               <h3>{track.title}</h3>
@@ -365,9 +370,9 @@ export function ApologeticsHome({ homeHref }: { homeHref: string }) {
       </section>
 
       <p className="apologetics-meta">
-        <Link href={homeHref}>Apologetics home</Link> · {APOLOGETICS_UNITS.length}{' '}
+        <Link href={homeHref}>Apologetics home</Link> · {data.counts.units}{' '}
         topics · {totalCards} flashcards · {totalQuiz} quiz questions ·{' '}
-        {totalPrompts} practice prompts · {done}/{APOLOGETICS_UNITS.length}{' '}
+        {totalPrompts} practice prompts · {done}/{data.counts.units}{' '}
         topics completed. Teaching sections include Scripture
         references and sources for further checking.
       </p>
@@ -522,12 +527,15 @@ function UnitEntryLayer({ unit }: { unit: ApologeticsUnit }) {
 export function ApologeticsUnitPage({
   unit,
   homeHref,
+  trackTitle,
+  lecture,
 }: {
   unit: ApologeticsUnit
   homeHref: string
+  trackTitle: string
+  lecture: ApologeticsLectureEntry | null
 }) {
   const { ctx, error } = useApologeticsState()
-  const track = APOLOGETICS_TRACKS.find((t) => t.id === unit.trackId)
   const status = unitStatus(ctx, unit)
 
   return (
@@ -538,7 +546,7 @@ export function ApologeticsUnitPage({
         </Link>
       </p>
       <header className="apologetics-header">
-        <p className="apologetics-eyebrow">{track ? track.title : ''}</p>
+        <p className="apologetics-eyebrow">{trackTitle}</p>
         <h1>{unit.title}</h1>
         <p className="apologetics-question-line">{unit.question}</p>
         <p>{unit.summary}</p>
@@ -570,9 +578,7 @@ export function ApologeticsUnitPage({
 
       <UnitEntryLayer unit={unit} />
 
-      {apologeticsLectureFor(unit.id) && (
-        <ApologeticsLecturePlayer lecture={apologeticsLectureFor(unit.id)!} />
-      )}
+      {lecture && <ApologeticsLecturePlayer lecture={lecture} />}
 
       <section aria-label="Go deeper" className="apologetics-deeper">
         <h2 className="apologetics-section-title">Go deeper</h2>
@@ -930,12 +936,15 @@ export function ApologeticsCards({
  */
 export function ApologeticsObjectionFinder({
   homeHref,
+  index,
+  unitCount,
 }: {
   homeHref: string
+  index: ObjectionIndexEntry[]
+  unitCount: number
 }) {
   const [query, setQuery] = useState('')
   const [setting, setSetting] = useState('')
-  const index = objectionIndex(APOLOGETICS_UNITS)
   const settings = objectionSettings(index)
   const results = filterObjections(index, query, setting)
 
@@ -956,7 +965,7 @@ export function ApologeticsObjectionFinder({
         </p>
           <p className="apologetics-meta" role="status">
           {results.length} of {index.length} objections ·{' '}
-          {APOLOGETICS_UNITS.length} units · {settings.length} settings
+          {unitCount} units · {settings.length} settings
         </p>
         <div className="apologetics-finder-controls">
           <label className="apologetics-finder-field">
@@ -1045,11 +1054,17 @@ export function ApologeticsObjectionFinder({
  * Signed out, rows come from the local-state mirror; signed in,
  * from /api/state section=apologetics. Same schema either way.
  */
-export function ApologeticsReview({ homeHref }: { homeHref: string }) {
+export function ApologeticsReview({
+  homeHref,
+  data,
+}: {
+  homeHref: string
+  data: ApologeticsReviewData
+}) {
   const { ctx, error } = useApologeticsState()
   const [sessionKey, setSessionKey] = useState(0)
   const [now, setNow] = useState(() => Date.now())
-  const review = ctx ? reviewQueue(ctx, now) : null
+  const review = ctx ? reviewQueue(ctx, now, data.cards) : null
   const cap = newCardsPerDay(ctx)
   const nextDue = review
     ? review.rows
@@ -1057,7 +1072,7 @@ export function ApologeticsReview({ homeHref }: { homeHref: string }) {
         .filter((d) => new Date(d).getTime() > now)
         .sort()[0]
     : undefined
-  const unitById = new Map(APOLOGETICS_UNITS.map((u) => [u.id, u]))
+  const unitById = new Map(data.unitTitles.map((u) => [u.id, u]))
 
   return (
     <main className="apologetics-page">
@@ -1091,7 +1106,7 @@ export function ApologeticsReview({ homeHref }: { homeHref: string }) {
               ? ` (${review.queue.newHeldBack} new held back by the daily cap)`
               : ''}{' '}
             · {review.counts.newCards} new in total ·{' '}
-            {review.pool.length} cards across {APOLOGETICS_UNITS.length}{' '}
+            {review.pool.length} cards across {data.unitCount}{' '}
             units
           </p>
           <p className="apologetics-review-cap">

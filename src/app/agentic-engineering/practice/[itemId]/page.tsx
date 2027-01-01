@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import StudyGate from '@/components/Study/StudyGate'
 import { AgenticProblem } from '@/components/Study/AgenticEngineeringSection'
-import { PRACTICE, UNITS } from '@/lib/study/agentic-engineering/content'
+import { AGENTIC_RUBRICS, PRACTICE, UNITS } from '@/lib/study/agentic-engineering/content'
 import { assertStudyHost } from '@/lib/study/host-guard'
 import { studyMetadata } from '@/lib/study/page-meta'
 
@@ -31,7 +31,7 @@ export default async function AgenticProblemPage({ params }: { params: Promise<{
       title={prompt.title}
       intro={<p>Agentic Engineering practice prompt, judged by you against a scoring rubric. Answers autosave as a draft while you write.{unit ? ` · ${unit.title}` : ''}</p>}
     >
-      <AgenticProblem promptId={itemId} />
+      <AgenticProblem promptId={itemId} practice={PRACTICE} rubrics={AGENTIC_RUBRICS} />
     </StudyGate>
   )
 }

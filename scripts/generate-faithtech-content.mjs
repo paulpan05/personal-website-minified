@@ -49,12 +49,32 @@ for (const file of files) {
   }
 }
 units.sort((a, b) => a.section - b.section || a.id.localeCompare(b.id))
-const out = {
+// Split output (bundle dedupe Dec 31, 2026): metadata registry
+// (sections/sources/summaries/glossary) + one units file per
+// section, lazy-loaded server-side by unit-data.ts. A single
+// content-data.json duplicated the whole corpus across the SSR
+// and server chunks of the single Worker bundle.
+const summaries = units.map((u) => ({
+  id: u.id, slug: u.slug, title: u.title, question: u.question, minutes: u.minutes,
+  accelerated: u.accelerated, section: u.section, sectionSlug: u.sectionSlug,
+  sectionTitle: u.sectionTitle, cards: u.cards.length, quiz: u.quiz.length,
+}))
+const glossaryMap = new Map()
+for (const u of units) for (const g of u.glossary ?? [])
+  if (!glossaryMap.has(g.term.toLowerCase())) glossaryMap.set(g.term.toLowerCase(), { ...g, unitId: u.id })
+const meta = {
   generatedFrom: files,
   sections: [...sections.values()].sort((a, b) => a.number - b.number),
   sources: [...sourceRegistry.values()].sort((a, b) => a.id.localeCompare(b.id, undefined, { numeric: true })),
-  units,
+  summaries,
+  glossary: [...glossaryMap.values()].sort((a, b) => a.term.localeCompare(b.term)),
 }
 mkdirSync(join(repo, 'src/lib/faithtech'), { recursive: true })
-writeFileSync(join(repo, 'src/lib/faithtech/content-data.json'), JSON.stringify(out))
-console.log(`faithtech content: ${units.length} units, ${out.sections.length} sections, ${out.sources.length} sources from ${files.length} files`)
+writeFileSync(join(repo, 'src/lib/faithtech/meta-data.json'), JSON.stringify(meta))
+for (const section of meta.sections) {
+  writeFileSync(
+    join(repo, `src/lib/faithtech/units-${section.slug}.json`),
+    JSON.stringify(units.filter((u) => u.sectionSlug === section.slug)),
+  )
+}
+console.log(`faithtech content: ${units.length} units, ${meta.sections.length} sections, ${meta.sources.length} sources from ${files.length} files`)

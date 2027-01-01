@@ -1,10 +1,15 @@
 // Faith Tech gates over converted content + mutation fixtures.
 // node scripts/faithtech-gates.mjs  (exit 1 on any failure)
-import { readFileSync } from 'node:fs'
+import { readFileSync, readdirSync } from 'node:fs'
 import { dirname, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 const repo = resolve(dirname(fileURLToPath(import.meta.url)), '..')
-const data = JSON.parse(readFileSync(join(repo, 'src/lib/faithtech/content-data.json'), 'utf8'))
+const meta = JSON.parse(readFileSync(join(repo, 'src/lib/faithtech/meta-data.json'), 'utf8'))
+const units = readdirSync(join(repo, 'src/lib/faithtech'))
+  .filter((f) => f.startsWith('units-') && f.endsWith('.json'))
+  .flatMap((f) => JSON.parse(readFileSync(join(repo, 'src/lib/faithtech', f), 'utf8')))
+  .sort((a, b) => a.section - b.section || a.id.localeCompare(b.id))
+const data = { sections: meta.sections, sources: meta.sources, units }
 // Mirror of src/lib/faithtech/gates.ts (script runs without TS);
 // patterns come from the same gate-patterns.json gates.ts reads,
 // so the two implementations cannot diverge silently.

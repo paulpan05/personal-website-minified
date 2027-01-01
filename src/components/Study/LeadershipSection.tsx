@@ -7,15 +7,19 @@ import {
   RubricProblemPage,
   RubricPromptList,
 } from '@/components/Study/RubricPractice'
-import { CARDS, PRACTICE, QUIZ, UNITS } from '@/lib/study/leadership/content'
 import { practiceRoute } from '@/lib/study/sections'
-import { LEADERSHIP_REFERENCE } from '@/lib/study/leadership/reference'
+import type { LeadershipReferenceEntry } from '@/lib/study/leadership/reference'
 import { dedupeSources } from '@/lib/study/source-list'
-import { LEADERSHIP_RUBRICS } from '@/lib/study/leadership/rubrics'
+import type { SectionContentProps } from '@/lib/study/types'
+
+export interface LeadershipSectionProps extends SectionContentProps {
+  reference: Record<string, LeadershipReferenceEntry>
+}
 
 const SECTION = 'leadership' as const
 
-export default function LeadershipSection() {
+export default function LeadershipSection(props: LeadershipSectionProps) {
+  const { units: UNITS, cards: CARDS, quiz: QUIZ, practice: PRACTICE, reference: LEADERSHIP_REFERENCE } = props
   return (
     <StudySection
       section={SECTION}
@@ -67,17 +71,17 @@ export default function LeadershipSection() {
       practiceTab={{
         id: 'practice',
         label: 'Practice',
-        render: (ctx) => <Practice ctx={ctx} />,
+        render: (ctx) => <Practice ctx={ctx} practice={PRACTICE} />,
       }}
       extraTabs={[
-        { id: 'reference', label: 'Reference', render: () => <Reference /> },
+        { id: 'reference', label: 'Reference', render: () => <Reference units={UNITS} reference={LEADERSHIP_REFERENCE} /> },
       ]}
       footerNote="Practitioner books are experience reports, not controlled evidence; frameworks are hypotheses to test on your current team. Rubrics and model answers are original synthesis traceable to the cited sources; scenario figures are hypothetical exercise assumptions."
     />
   )
 }
 
-function Practice({ ctx }: { ctx: SectionContext }) {
+function Practice({ ctx, practice: PRACTICE }: { ctx: SectionContext; practice: SectionContentProps['practice'] }) {
   return (
     <RubricPromptList
       section={SECTION}
@@ -102,7 +106,7 @@ function Practice({ ctx }: { ctx: SectionContext }) {
 }
 
 /** Standalone per-prompt page body (/leadership/practice/[promptId]). */
-export function LeadershipProblem({ promptId }: { promptId: string }) {
+export function LeadershipProblem({ promptId, practice: PRACTICE, rubrics: LEADERSHIP_RUBRICS }: { promptId: string; practice: SectionContentProps['practice']; rubrics: SectionContentProps['rubrics'] }) {
   return (
     <RubricProblemPage
       rubrics={LEADERSHIP_RUBRICS}
@@ -114,7 +118,7 @@ export function LeadershipProblem({ promptId }: { promptId: string }) {
   )
 }
 
-function Reference() {
+function Reference({ units: UNITS, reference: LEADERSHIP_REFERENCE }: { units: SectionContentProps['units']; reference: Record<string, LeadershipReferenceEntry> }) {
   return (
     <section className="study-section study-reference">
       <h2>Reference — frameworks for every unit</h2>

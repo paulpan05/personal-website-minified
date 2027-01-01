@@ -3,6 +3,7 @@ import { notFound } from 'next/navigation'
 import StudyGate from '@/components/Study/StudyGate'
 import { LeadershipProblem } from '@/components/Study/LeadershipSection'
 import { PRACTICE } from '@/lib/study/leadership/content'
+import { LEADERSHIP_RUBRICS } from '@/lib/study/leadership/rubrics'
 import { assertStudyHost } from '@/lib/study/host-guard'
 import { studyMetadata } from '@/lib/study/page-meta'
 
@@ -45,7 +46,7 @@ export default async function LeadershipProblemPage({
         </p>
       }
     >
-      <LeadershipProblem promptId={promptId} />
+      <LeadershipProblem promptId={promptId} practice={PRACTICE} rubrics={LEADERSHIP_RUBRICS} />
     </StudyGate>
   )
 }

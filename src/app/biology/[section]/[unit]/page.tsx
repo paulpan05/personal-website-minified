@@ -2,7 +2,9 @@ import type { Metadata } from 'next'
 import { headers } from 'next/headers'
 import { notFound } from 'next/navigation'
 import { BiologyUnitPage } from '@/components/Biology/BiologyApp'
-import { biologyUnit } from '@/lib/biology/registry'
+import { biologyUnitMeta, biologyUnitNav } from '@/lib/biology/registry'
+import { loadBiologyUnit } from '@/lib/biology/unit-data'
+import { biologyLecturesFor } from '@/lib/biology/lecture'
 import { isDevServingHost } from '@/lib/study/hosts'
 
 export const dynamic = 'force-dynamic'
@@ -13,7 +15,7 @@ export async function generateMetadata({
   params: Promise<{ section: string; unit: string }>
 }): Promise<Metadata> {
   const { section, unit: unitId } = await params
-  const unit = biologyUnit(section, unitId)
+  const unit = biologyUnitMeta(section, unitId)
   return {
     title: unit ? `${unit.title} · Biology` : 'Biology',
     description: unit?.summary,
@@ -30,7 +32,14 @@ export default async function Page({
   const host = (await headers()).get('host') ?? ''
   if (!isDevServingHost(host)) notFound()
   const { section, unit: unitId } = await params
-  const unit = biologyUnit(section, unitId)
+  const unit = await loadBiologyUnit(section, unitId)
   if (!unit) notFound()
-  return <BiologyUnitPage base="/biology" unit={unit} />
+  return (
+    <BiologyUnitPage
+      base="/biology"
+      unit={unit}
+      nav={biologyUnitNav(unit)}
+      lectures={biologyLecturesFor(unit.sectionId, unit.id)}
+    />
+  )
 }

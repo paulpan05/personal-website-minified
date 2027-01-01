@@ -23,10 +23,16 @@ node scripts/biology-gates.mjs --self-test
 directory. With zero content files the generator emits the sample
 fixture (`src/lib/biology/sample-fixture.json`,
 `BIOLOGY_SAMPLE_FIXTURE = true`); real content replaces it.
-Generated files: `src/lib/biology/data.ts` (units + sha256
-fingerprints) and `src/lib/biology/lecture.ts` (lecture manifest +
-serving helpers). Counts, plans, and paths derive in
-`src/lib/biology/registry.ts` — never hardcode them.
+Generated files: `src/lib/biology/data-<section>.ts` (slim units +
+sha256 fingerprints over the full authoring JSON; lecture
+narration/items are NOT shipped — outline only, transcripts live
+in R2), `src/lib/biology/meta.ts` (metadata-only unit index), and
+`src/lib/biology/lecture.ts` (lecture manifest + serving helpers).
+Counts, plans, and paths derive from metadata in
+`src/lib/biology/registry.ts` — never hardcode them. Full unit
+data loads server-side per section via `src/lib/biology/unit-data.ts`;
+client components must never import the data files (bundle limit:
+the corpus in a client chunk pushed the Worker past 64 MiB).
 
 Gates: citation coverage, quiz cueing, absence wording
 (disclosure/labels/verdict = 0), biosafety keyword sweep, entry

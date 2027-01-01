@@ -3,7 +3,9 @@ import { Suspense } from 'react'
 import { notFound } from 'next/navigation'
 import { BiologyUnitPage } from '@/components/Biology/BiologyApp'
 import { EtchLesson } from '@/components/Etch/EtchApp'
-import { biologyUnit } from '@/lib/biology/registry'
+import { biologyUnitMeta, biologyUnitNav } from '@/lib/biology/registry'
+import { loadBiologyUnit } from '@/lib/biology/unit-data'
+import { biologyLecturesFor } from '@/lib/biology/lecture'
 import { findLesson } from '@/lib/big-ideas/tracks'
 import { headers } from 'next/headers'
 import { assertEtchHost } from '@/lib/study/host-guard'
@@ -34,7 +36,7 @@ export async function generateMetadata({
       : surfaceNotFoundMetadata(host)
   }
   if (isBiologyHost(host)) {
-    const unit = biologyUnit(topic, lessonId)
+    const unit = biologyUnitMeta(topic, lessonId)
     return {
       title: unit ? `${unit.title} · Biology` : 'Biology',
       description: unit?.summary,
@@ -72,9 +74,16 @@ export default async function Page({
   }
   if (isBiologyHost(host)) {
     // Biology unit at /<section>/<unit> on biology hosts.
-    const unit = biologyUnit(topic, lessonId)
+    const unit = await loadBiologyUnit(topic, lessonId)
     if (!unit) notFound()
-    return <BiologyUnitPage base="/" unit={unit} />
+    return (
+      <BiologyUnitPage
+        base="/"
+        unit={unit}
+        nav={biologyUnitNav(unit)}
+        lectures={biologyLecturesFor(unit.sectionId, unit.id)}
+      />
+    )
   }
   await assertEtchHost()
   const lesson = findLesson(topic, lessonId)

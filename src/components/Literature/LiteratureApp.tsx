@@ -1,21 +1,20 @@
 'use client'
 
 import Link from 'next/link'
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import { useCallback, useEffect, useRef, useState } from 'react'
 import { LocalMergePrompt } from '@/components/Study/AuthForms'
 import { RubricAttemptView } from '@/components/Study/RubricPractice'
 import type { SectionContext, SectionState } from '@/components/Study/StudySection'
-import {
-  LITERATURE_MODULES,
-  LITERATURE_PROMPTS,
-  LITERATURE_RUBRICS,
-  literatureModuleByCode,
-  modulesForSection,
-  sectionOfModule,
-} from '@/lib/literature/content'
-import { literatureLectureFor } from '@/lib/literature/lecture'
-import { LITERATURE_SECTIONS, literatureSection } from '@/lib/literature/sections'
-import type { LitModule, LitSourceRef } from '@/lib/literature/types'
+import type { LitLectureEntry } from '@/lib/literature/lecture'
+import type {
+  LitModule,
+  LitModuleSummary,
+  LitSourceRef,
+  LiteratureHomeData,
+  LiteratureModuleNav,
+  LiteratureSectionData,
+} from '@/lib/literature/types'
+import type { PracticePrompt, PromptRubric } from '@/lib/study/types'
 import { applyLocalAction, loadLocalState } from '@/lib/study/local-state'
 import { gradeCardSm2 } from '@/lib/study/polish-logic'
 import { LiteratureLecturePlayer } from './LecturePlayer'
@@ -89,10 +88,13 @@ function useLiteratureState(): { ctx: SectionContext | null; error: string } {
   return { ctx: { state, signedOut: localMode, post, reload: load, openUnit: () => {} }, error }
 }
 
-function moduleHref(m: LitModule): string {
-  return `/literature/${sectionOfModule(m)?.slug}/${m.slug}`
+function moduleHref(m: LitModuleSummary): string {
+  return `/literature/${m.sectionSlug}/${m.slug}`
 }
-function statusOf(ctx: SectionContext | null, m: LitModule): string {
+function statusOf(
+  ctx: SectionContext | null,
+  m: Pick<LitModule, 'slug'>,
+): string {
   return ctx?.state.topics.find((t) => t.topic_id === m.slug)?.status ?? 'not-started'
 }
 function CitationLine({ m, refs }: { m: LitModule; refs: LitSourceRef[] }) {
@@ -107,14 +109,21 @@ function CitationLine({ m, refs }: { m: LitModule; refs: LitSourceRef[] }) {
   return <p className="literature-citation">{parts.join('; ')}</p>
 }
 
-export function LiteratureHome({ homeHref }: { homeHref: string }) {
+export function LiteratureHome({
+  homeHref,
+  data,
+}: {
+  homeHref: string
+  data: LiteratureHomeData
+}) {
   const { ctx, error } = useLiteratureState()
-  const total = LITERATURE_MODULES.length
-  const normalHours = LITERATURE_MODULES.reduce((a, m) => a + m.hours, 0)
-  const accelerated = LITERATURE_MODULES.filter((m) => m.accelerated)
-  const acceleratedHours = accelerated.reduce((a, m) => a + m.hours, 0)
+  const total = data.total
+  const normalHours = data.normalHours
+  const acceleratedHours = data.acceleratedHours
   const done = ctx
-    ? LITERATURE_MODULES.filter((m) => statusOf(ctx, m) === 'completed').length
+    ? data.sections
+        .flatMap((s) => s.modules)
+        .filter((m) => statusOf(ctx, m) === 'completed').length
     : 0
   return (
     <main className="literature-page">
@@ -122,7 +131,7 @@ export function LiteratureHome({ homeHref }: { homeHref: string }) {
         <p className="literature-eyebrow">College literature, worldwide</p>
         <h1>Literature</h1>
         <p>
-          {total} modules across {LITERATURE_SECTIONS.length} sections: close
+          {total} modules across {data.sections.length} sections: close
           reading, form, theory, and criticism from the world&apos;s literary
           traditions, each built from named editions, translations, and
           scholarship. Read everything signed out; sign in only to sync
@@ -146,7 +155,7 @@ export function LiteratureHome({ homeHref }: { homeHref: string }) {
           {Math.round(normalHours)} hours of reading and practice.
         </p>
         <p>
-          <strong>Accelerated:</strong> {accelerated.length} spine modules,
+          <strong>Accelerated:</strong> {data.acceleratedCount} spine modules,
           about {Math.round(acceleratedHours)} hours.
         </p>
         <p>
@@ -154,8 +163,8 @@ export function LiteratureHome({ homeHref }: { homeHref: string }) {
           or the theory section — prerequisites are listed on each module.
         </p>
       </section>
-      {LITERATURE_SECTIONS.map((def) => {
-        const mods = modulesForSection(def.slug)
+      {data.sections.map((def) => {
+        const mods = def.modules
         return (
           <section key={def.slug} className="literature-card" aria-label={def.title}>
             <h2>
@@ -186,16 +195,14 @@ export function LiteratureHome({ homeHref }: { homeHref: string }) {
 }
 
 export function LiteratureSectionPage({
-  sectionSlug,
+  section: def,
   homeHref,
 }: {
-  sectionSlug: string
+  section: LiteratureSectionData
   homeHref: string
 }) {
   const { ctx } = useLiteratureState()
-  const def = literatureSection(sectionSlug)
-  if (!def) return null
-  const mods = modulesForSection(sectionSlug)
+  const mods = def.modules
   return (
     <main className="literature-page">
       <p className="literature-meta">
@@ -492,28 +499,26 @@ export function LiteratureModulePage({
   module: m,
   homeHref,
   initialTab,
+  nav,
+  prompt,
+  rubric,
+  lecture,
 }: {
   module: LitModule
   homeHref: string
   initialTab?: string
+  nav: LiteratureModuleNav
+  prompt: PracticePrompt | null
+  rubric: PromptRubric | null
+  lecture: LitLectureEntry | null
 }) {
   const { ctx, error } = useLiteratureState()
   const [tab, setTab] = useState<Tab>(
     TABS.includes(initialTab as Tab) ? (initialTab as Tab) : 'read',
   )
-  const def = sectionOfModule(m)
-  const idx = LITERATURE_MODULES.findIndex((x) => x.code === m.code)
-  const prev = idx > 0 ? LITERATURE_MODULES[idx - 1] : null
-  const next = idx >= 0 && idx + 1 < LITERATURE_MODULES.length ? LITERATURE_MODULES[idx + 1] : null
-  const lecture = literatureLectureFor(m.slug)
-  const prompt = useMemo(
-    () => LITERATURE_PROMPTS.find((p) => p.id === m.practice.id),
-    [m.practice.id],
-  )
-  const rubric = useMemo(
-    () => LITERATURE_RUBRICS.find((r) => r.promptId === m.practice.id),
-    [m.practice.id],
-  )
+  const def = nav.section
+  const prev = nav.prev
+  const next = nav.next
   return (
     <main className="literature-page">
       <p className="literature-meta">
@@ -533,15 +538,12 @@ export function LiteratureModulePage({
         {m.prereqs.length ? (
           <>
             {' · Prerequisites: '}
-            {m.prereqs.map((code, i) => {
-              const p = literatureModuleByCode(code)
-              return (
-                <span key={code}>
-                  {i ? ', ' : ''}
-                  {p ? <Link href={moduleHref(p)}>{code}</Link> : code}
-                </span>
-              )
-            })}
+            {nav.prereqs.map(({ code, href }, i) => (
+              <span key={code}>
+                {i ? ', ' : ''}
+                {href ? <Link href={href}>{code}</Link> : code}
+              </span>
+            ))}
           </>
         ) : null}
       </p>
@@ -572,7 +574,7 @@ export function LiteratureModulePage({
               key={prompt.id}
               section={SECTION}
               prompt={prompt}
-              rubric={rubric}
+              rubric={rubric ?? undefined}
               ctx={ctx}
             />
           ) : (

@@ -3,6 +3,10 @@ import { headers } from 'next/headers'
 import { notFound } from 'next/navigation'
 import { LiteratureModulePage } from '@/components/Literature/LiteratureApp'
 import { literatureModule, sectionOfModule } from '@/lib/literature/content'
+import {
+  literatureModuleNav,
+  literatureModulePractice,
+} from '@/lib/literature/view'
 import { assertLiteratureHost } from '@/lib/study/host-guard'
 import { literatureHomeHref } from '@/lib/study/hosts'
 
@@ -37,6 +41,8 @@ export default async function Page({
   return (
     <LiteratureModulePage
       module={m}
+      nav={literatureModuleNav(m)}
+      {...literatureModulePractice(m)}
       homeHref={literatureHomeHref((await headers()).get('host') ?? '')}
       initialTab={typeof tab === 'string' ? tab : undefined}
     />

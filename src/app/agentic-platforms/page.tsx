@@ -5,7 +5,7 @@ import { SectionFallback } from '@/components/Study/SectionFallback'
 import AgenticPlatformsSection from '@/components/Study/AgenticPlatformsSection'
 import { assertStudyHost } from '@/lib/study/host-guard'
 import { sectionPageTitle, studyMetadata } from '@/lib/study/page-meta'
-import { UNITS } from '@/lib/study/agentic-platforms/content'
+import { CARDS, PLATFORM_RUBRICS, PLATFORM_SOURCES, PRACTICE, QUIZ, UNITS } from '@/lib/study/agentic-platforms/content'
 
 export const dynamic = 'force-dynamic'
 
@@ -30,7 +30,7 @@ export default async function AgenticPlatformsPage() {
       intro={<p>Operate, configure, bound, debug and migrate between real agent platforms — coding, research, knowledge work, data, browser use, personal agents, operations and frameworks. Normal and Accelerated plans, flashcards, quiz, and practice you judge yourself against a scoring rubric. Units are coded AP1–AP34 in the text; each unit heading shows its code. Vendor documentation is specification for its own system only; status as of December 31, 2026, refreshed quarterly.</p>}
     >
       <Suspense fallback={<SectionFallback route="/agentic-platforms" />}>
-        <AgenticPlatformsSection />
+        <AgenticPlatformsSection units={UNITS} cards={CARDS} quiz={QUIZ} practice={PRACTICE} rubrics={PLATFORM_RUBRICS} sources={Object.values(PLATFORM_SOURCES)} />
       </Suspense>
     </StudyGate>
   )
