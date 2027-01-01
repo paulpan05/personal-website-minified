@@ -1,0 +1,3942 @@
+{
+ "sectionId": "comparative-environments",
+ "units": [
+  {
+   "id": "t5",
+   "sectionId": "comparative-environments",
+   "title": "Environmental history — states and water",
+   "question": "What do the Aswan High Dam and the Aral Sea disaster teach about development, displacement and unintended consequences?",
+   "summary": "Egyptian and Soviet water megaprojects compared, with premodern irrigation antecedents.",
+   "entry": {
+    "invitation": "A dam that tamed the Nile and a sea that vanished for cotton: state water projects promised development and delivered displacement and ecological surprise.",
+    "whyItMatters": "Comparing Aswan and the Aral Sea matters because both were justified by national development, yet their benefits, victims and reversibility differed sharply.",
+    "shortAnswer": "Egypt's Aswan High Dam, completed in 1970 with Soviet support, controlled Nile floods, generated electricity and expanded irrigation, while flooding Nubian homelands, displacing some 100,000 Nubians, trapping sediment and increasing salinity and schistosomiasis, a parasitic disease spread through water contact, risks downstream. The Soviet diversion of the Amu Darya and Syr Darya for Central Asian cotton from the 1960s shrank the Aral Sea catastrophically, salinising land, destroying fisheries and exposing toxic dust, in one of the world's worst human-made ecological disasters. Both projects embodied high-modernist faith, confidence that centralised engineering could remake society, in planning, marginalising local and Indigenous knowledge. Their comparison distinguishes managed trade-offs, however unjust, from systemic ecological collapse, and asks who decides, who benefits and who can refuse. That comparison also disciplines present policy: renewable, irrigation and mining megaprojects still distribute benefits and harms unevenly, and affected peoples' consent, compensation and knowledge remain tests of legitimacy that engineering output, national aggregates and climate necessity alone cannot satisfy or replace.",
+    "canSay": [
+     "Aswan controlled floods and generated power while displacing Nubians and trapping sediment.",
+     "Aral diversion for cotton caused sea shrinkage, salinisation and fishery collapse.",
+     "Both marginalised local knowledge under centralised development planning.",
+     "Consent matters in development.",
+     "Compensation remains contested.",
+     "Local knowledge was marginalised.",
+     "Remedy differs by case."
+    ],
+    "shouldNotClaim": [
+     "That megaprojects are simply good or simply bad.",
+     "That Nubian displacement was a minor side effect.",
+     "That the Aral disaster was unforeseeable in principle."
+    ],
+    "sixtySeconds": "Aswan gave Egypt flood control and power, flooded Nubian homelands and trapped Nile sediment. Soviet cotton diversion shrank the Aral Sea and poisoned its shores. Both show planning that marginalised local knowledge, with very different scales of collapse.",
+    "whereThisLands": "Development's water bargains must be judged by benefits, victims and reversibility together."
+   },
+   "hours": 5,
+   "accelerated": false,
+   "period": {
+    "primary": "P7",
+    "dateRange": "1952–2000 (with premodern antecedents)"
+   },
+   "prerequisites": [
+    "a16",
+    "f16"
+   ],
+   "sections": [
+    {
+     "id": "narrative",
+     "title": "Narrative",
+     "bullets": [
+      {
+       "text": "Gamal Abdel Nasser made the Aswan High Dam a symbol of Egyptian sovereignty after the 1956 Suez crisis, accepting Soviet finance when Western funding was withdrawn. The dam, built 1960 to 1970, created Lake Nasser, regulated the Nile, expanded perennial irrigation and supplied much of Egypt's electricity. Nubian villages in Egypt and Sudan were flooded, Abu Simbel temples were moved by UNESCO campaign, and downstream sediment loss eroded the delta and required fertiliser substitution.",
+       "claimIds": [
+        "C01",
+        "C02",
+        "C07"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "burke-pomeranz-environment-and-world-history",
+         "locator": "Environment and world history volume: aswan dam, displacement and sediment"
+        }
+       ]
+      },
+      {
+       "text": "Soviet planners expanded irrigated cotton in Uzbekistan and Turkmenistan, diverting the Amu Darya and Syr Darya through canals such as the Karakum Canal. Inflows to the Aral Sea fell from the 1960s, the sea split and shrank to a fraction of its 1960 area, salinity rose, fisheries collapsed, and salt and pesticide dust blew from exposed seabed onto farms and lungs. Kazakh and Karakalpak communities bore costs for cotton targets set in Moscow.",
+       "claimIds": [
+        "C03",
+        "C04",
+        "C07"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "mcneill-something-new-under-the-sun",
+         "locator": "Twentieth-century environmental history: aral diversion and ecological collapse"
+        }
+       ]
+      },
+      {
+       "text": "Responses diverged: Egypt manages Aswan's trade-offs within a functioning, if contested, system of irrigation, power and flood protection, with Nubian return and compensation still claimed. Aral restoration is partial at best, Kazakhstan's Kokaral Dam reviving the North Aral while the South continues shrinking. Comparing reversibility, and who can demand remedy, is central to environmental judgement.",
+       "claimIds": [
+        "C08",
+        "C02"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "burke-pomeranz-environment-and-world-history",
+         "locator": "Environment and world history volume: remedy and reversibility compared"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "society",
+     "title": "Society, economy and culture",
+     "bullets": [
+      {
+       "text": "Displacement was ethnic and political: Nubians, whose language and villages straddled Egypt and Sudan, were resettled in Kom Ombo and New Halfa with inadequate land and cultural loss, while national narratives celebrated unity and modernity. Aral fishing communities, Karakalpaks and Kazakhs, lost livelihoods and health while cotton revenues and textile industry benefited distant centres. Development's victims were minorities with little veto power.",
+       "claimIds": [
+        "C02",
+        "C07"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "burke-pomeranz-environment-and-world-history",
+         "locator": "Environment and world history volume: displacement and unequal distribution"
+        }
+       ]
+      },
+      {
+       "text": "Premodern antecedents rebalance modern emphasis. Nile basin irrigation for millennia used flood timing, basins and local maintenance to manage variability without stopping the river; Central Asian qanat, underground channel, canal and oasis systems likewise negotiated scarcity through community institutions. Neither was idyllic, both involved hierarchy and labour, but scale and centralisation changed feedback: local failure stayed local, megaproject failure became systemic.",
+       "claimIds": [
+        "C06",
+        "C05"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "hughes-environmental-history-of-the-world",
+         "locator": "Environmental history survey: premodern water management antecedents"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "evidence",
+     "title": "Evidence dossier",
+     "bullets": [
+      {
+       "text": "Evidence combines engineering records, satellite imagery of Aral shrinkage, sediment and salinity measurements, resettlement files and Nubian, Karakalpak and Kazakh testimony. State development archives celebrate output, kilowatt-hours, cotton tons, and minimise displacement and health. Satellite time series make Aral change undeniable; attributing health effects requires epidemiology that Soviet and post-Soviet states long suppressed. Health claims need cohort and exposure evidence.",
+       "claimIds": [
+        "C03",
+        "C04"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "mcneill-something-new-under-the-sun",
+         "locator": "Twentieth-century environmental history: satellite, archive and testimony evidence"
+        }
+       ]
+      },
+      {
+       "text": "Counterfactuals need care: Egypt without Aswan would face flood variability, power shortage and food imports under population growth; Central Asia without diversion would grow less cotton with different livelihoods. Comparing project with no project, rather than with an ideal alternative, and stating whose welfare counts, disciplines both celebration and condemnation. Alternatives actually proposed deserve comparison too.",
+       "claimIds": [
+        "C01",
+        "C08"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "burke-pomeranz-environment-and-world-history",
+         "locator": "Environment and world history volume: counterfactual reasoning"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "interpretations",
+     "title": "Competing interpretations",
+     "bullets": [
+      {
+       "text": "High-modernist interpretations, associated with James Scott, see both projects as authoritarian planning overriding local knowledge. Defenders cite flood deaths prevented, electricity, irrigation and cotton employment as real gains. The cases diverge on whether gains required the specific design and displacement chosen, and whether affected peoples consented or could refuse, questions output statistics cannot answer. Consent and compensation are separate criteria.",
+       "claimIds": [
+        "C05",
+        "C01"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "burke-pomeranz-environment-and-world-history",
+         "locator": "Environment and world history volume: high modernism and development defence"
+        }
+       ]
+      },
+      {
+       "text": "Environmental historians debate foreseeability: Aral shrinkage was predicted by some Soviet scientists and accepted as cost, while salinity and dust consequences exceeded plans. Aswan sediment and disease effects were debated before construction. Foreseeability therefore distributes responsibility to planners and political systems that suppressed dissent, not to engineering knowledge in the abstract. Suppressed dissent is itself evidence.",
+       "claimIds": [
+        "C04",
+        "C02"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "burke-pomeranz-environment-and-world-history",
+         "locator": "Environment and world history volume: foreseeability and responsibility"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "limits",
+     "title": "Honest limits",
+     "bullets": [
+      {
+       "text": "This unit's modern megaproject emphasis is deliberate, rebalanced by premodern Nile and Central Asian water antecedents. Two cases cannot represent all dams or irrigation: small-scale, community-governed and run-of-river projects differ. Generalisation must specify scale, centralisation, consent and ecological feedback, not technology alone. Community-governed projects provide instructive contrasts in consent, scale and ecological feedback.",
+       "claimIds": [
+        "C06",
+        "C05"
+       ],
+       "synthesis": {
+        "justification": "Synthesis: this scope disclosure, modern megaproject emphasis rebalanced by premodern antecedents, concerns the curriculum's case selection, not a finding of the environmental histories cited elsewhere."
+       }
+      },
+      {
+       "text": "Nubian, Karakalpak and Kazakh testimony is evidence and claim, not illustration of statistics. Compensation, return and cultural survival remain live issues. Historians should cite affected communities' scholarship and organisations, state health and displacement estimate provenance, and avoid treating national development aggregates as welfare proof. Cultural survival cannot be priced in kilowatt-hours or cotton tons without remainder.",
+       "claimIds": [
+        "C02",
+        "C07"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "burke-pomeranz-environment-and-world-history",
+         "locator": "Environment and world history volume: testimony, compensation and aggregates"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "id": "t5-card-1",
+     "unitId": "t5",
+     "front": "What did Aswan deliver?",
+     "back": "Flood control, Lake Nasser storage, expanded irrigation and much of Egypt's electricity.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "burke-pomeranz-environment-and-world-history",
+       "locator": "Environment and world history volume chapters on Aswan deliver Flood control lake nasser"
+      }
+     ]
+    },
+    {
+     "id": "t5-card-2",
+     "unitId": "t5",
+     "front": "What did Aswan cost Nubians?",
+     "back": "Flooding of homelands, displacement of some 100,000 people, cultural and land loss.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "burke-pomeranz-environment-and-world-history",
+       "locator": "Environment and world history volume chapters on Aswan cost Nubians flooding homelands displacement"
+      }
+     ]
+    },
+    {
+     "id": "t5-card-3",
+     "unitId": "t5",
+     "front": "Why did the Aral Sea shrink?",
+     "back": "Soviet diversion of Amu Darya and Syr Darya for Central Asian cotton irrigation.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "burke-pomeranz-environment-and-world-history",
+       "locator": "Environment and world history volume chapters on Aral Sea shrink soviet diversion amu"
+      }
+     ]
+    },
+    {
+     "id": "t5-card-4",
+     "unitId": "t5",
+     "front": "What followed Aral shrinkage?",
+     "back": "Salinisation, fishery collapse, toxic salt and pesticide dust, health damage.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "burke-pomeranz-environment-and-world-history",
+       "locator": "Environment and world history volume chapters on followed Aral shrinkage salinisation fishery collapse"
+      }
+     ]
+    },
+    {
+     "id": "t5-card-5",
+     "unitId": "t5",
+     "front": "How did premodern irrigation differ?",
+     "back": "Basin, qanat and oasis systems managed variability locally; failure stayed local.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "burke-pomeranz-environment-and-world-history",
+       "locator": "Environment and world history volume chapters on premodern irrigation differ basin qanat oasis"
+      }
+     ]
+    },
+    {
+     "id": "t5-card-6",
+     "unitId": "t5",
+     "front": "What is high modernism here?",
+     "back": "Centralised planning faith overriding local knowledge in state development projects.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "burke-pomeranz-environment-and-world-history",
+       "locator": "Environment and world history volume chapters on high modernism here centralised planning faith"
+      }
+     ]
+    },
+    {
+     "id": "t5-card-7",
+     "unitId": "t5",
+     "front": "How does reversibility differ?",
+     "back": "Aswan trade-offs are managed; Aral collapse is largely irreversible except North Aral revival.",
+     "claimIds": [
+      "C08",
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "burke-pomeranz-environment-and-world-history",
+       "locator": "Environment and world history volume chapters on reversibility differ Aswan trade-offs managed aral"
+      }
+     ]
+    },
+    {
+     "id": "t5-card-8",
+     "unitId": "t5",
+     "front": "Why do output statistics mislead?",
+     "back": "Kilowatt-hours and cotton tons hide displacement, health and distribution.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "burke-pomeranz-environment-and-world-history",
+       "locator": "Environment and world history volume chapters on output statistics mislead kilowatt-hours cotton tons"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "t5-quiz-1",
+     "unitId": "t5",
+     "question": "Aswan High Dam was completed in 1970 with support from:",
+     "options": [
+      "Britain and France after the Suez crisis",
+      "The World Bank as principal lender",
+      "The United States after withdrawing earlier offers",
+      "The Soviet Union after Western withdrawal"
+     ],
+     "correct": 3,
+     "explanation": "Soviet finance followed Suez-era Western withdrawal.",
+     "claimIds": [
+      "C01",
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "burke-pomeranz-environment-and-world-history",
+       "locator": "Environment and world history volume chapters on Aswan High Dam completed support soviet"
+      }
+     ]
+    },
+    {
+     "id": "t5-quiz-2",
+     "unitId": "t5",
+     "question": "Nubian displacement resulted from:",
+     "options": [
+      "Delta erosion and salinity alone",
+      "Lake Nasser flooding homelands",
+      "Cotton expansion in the Nile delta",
+      "Salinity in downstream irrigation"
+     ],
+     "correct": 1,
+     "explanation": "Reservoir flooding resettled Egyptian and Sudanese Nubians.",
+     "claimIds": [
+      "C02",
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "burke-pomeranz-environment-and-world-history",
+       "locator": "Environment and world history volume chapters on Nubian displacement resulted reservoir flooding resettled"
+      }
+     ]
+    },
+    {
+     "id": "t5-quiz-3",
+     "unitId": "t5",
+     "question": "Aral Sea shrinkage was caused mainly by:",
+     "options": [
+      "Drought alone, without increased irrigation",
+      "Overfishing and pollution from shoreline cities",
+      "River diversion for cotton irrigation",
+      "Sediment trapping by upstream dams"
+     ],
+     "correct": 2,
+     "explanation": "Amu and Syr Darya inflows were diverted to fields.",
+     "claimIds": [
+      "C03",
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "burke-pomeranz-environment-and-world-history",
+       "locator": "Environment and world history volume chapters on Aral Sea shrinkage caused amu syr"
+      }
+     ]
+    },
+    {
+     "id": "t5-quiz-4",
+     "unitId": "t5",
+     "question": "Premodern Nile basin irrigation differed by:",
+     "options": [
+      "Storing floodwater behind a high dam",
+      "Managing flood variability through basins and local maintenance",
+      "Exporting grain to distant imperial capitals and garrisons",
+      "Generating power for towns and industry"
+     ],
+     "correct": 1,
+     "explanation": "Local systems negotiated variability without megadam centralisation.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "hughes-environmental-history-of-the-world",
+       "locator": "Environmental history survey chapters on Premodern Nile basin irrigation differed local"
+      }
+     ]
+    },
+    {
+     "id": "t5-quiz-5",
+     "unitId": "t5",
+     "question": "Satellite imagery of the Aral Sea provides:",
+     "options": [
+      "Cotton yields in irrigated districts",
+      "Proof of responsibility for diversion",
+      "Nubian testimony on flooding and resettlement",
+      "Undeniable time series of shrinkage"
+     ],
+     "correct": 3,
+     "explanation": "Remote sensing documents area and shoreline change.",
+     "claimIds": [
+      "C05",
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "burke-pomeranz-environment-and-world-history",
+       "locator": "Environment and world history volume chapters on Satellite imagery Aral sea provides remote"
+      }
+     ]
+    },
+    {
+     "id": "t5-quiz-6",
+     "unitId": "t5",
+     "question": "Kokaral Dam revived part of which sea?",
+     "options": [
+      "The Caspian Sea east of the Caucasus",
+      "Lake Balkhash in Central Asia",
+      "The North Aral Sea in Kazakhstan",
+      "Lake Nasser reservoir above Aswan"
+     ],
+     "correct": 2,
+     "explanation": "Kazakhstan's dam partially restored the North Aral.",
+     "claimIds": [
+      "C06",
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "burke-pomeranz-environment-and-world-history",
+       "locator": "Environment and world history volume chapters on Kokaral Dam revived part sea kazakhstan's"
+      }
+     ]
+    }
+   ],
+   "prompts": [
+    {
+     "id": "t5-prompt-1",
+     "title": "Cross-region comparison: dam and diversion",
+     "kind": "cross-region",
+     "promptKind": "cross-region",
+     "difficulty": "Core",
+     "clarifying": [
+      "Who could refuse or demand compensation in each case?",
+      "What alternatives were available to planners?"
+     ],
+     "outline": [
+      "Set evaluation criteria explicitly",
+      "Trace Aswan benefits, displacement and sediment",
+      "Trace Aral cotton, shrinkage and health",
+      "Compare knowledge, dissent and consent",
+      "Conclude with differentiated judgements"
+     ],
+     "scenario": "Compare Aswan and Aral projects on benefits, victims, consent, foreseeability and reversibility. What judgement distinguishes managed trade-off from systemic collapse?",
+     "claimIds": [
+      "C01",
+      "C03",
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "burke-pomeranz-environment-and-world-history",
+       "locator": "Environment and world history volume chapters on Cross-region comparison dam diversion compare aswan"
+      }
+     ],
+     "sources": [
+      {
+       "title": "Edmund Burke III and Kenneth Pomeranz, eds., The Environment and World History (University of California Press, 2009)",
+       "url": "https://www.ucpress.edu/books/the-environment-and-world-history/paper",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Edmund Burke III and Kenneth Pomeranz, eds., The Environment and World History (University of California Press, 2009)",
+       "url": "https://www.ucpress.edu/books/the-environment-and-world-history/paper",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Edmund Burke III and Kenneth Pomeranz, eds., The Environment and World History (University of California Press, 2009)",
+       "url": "https://www.ucpress.edu/books/the-environment-and-world-history/paper",
+       "kind": "academic-book"
+      }
+     ],
+     "unitId": "t5",
+     "answerSections": [
+      {
+       "id": "steelman",
+       "label": "Strongest alternative reading",
+       "placeholder": "State the strongest alternative interpretation of the evidence fairly, and concede what it gets right…"
+      },
+      {
+       "id": "answer",
+       "label": "Evidence-based answer",
+       "placeholder": "Give your answer from the evidence, naming provenance and dating…"
+      },
+      {
+       "id": "limits",
+       "label": "Honest limits",
+       "placeholder": "Name what the evidence does not establish, where scholars disagree, and what would change your mind…"
+      },
+      {
+       "id": "tone",
+       "label": "Precision and next step",
+       "placeholder": "Distinguish observation from inference, avoid overclaiming, and name a concrete next source or test…"
+      }
+     ]
+    },
+    {
+     "id": "t5-prompt-2",
+     "title": "Sources under unequal power: testimony and output statistics",
+     "kind": "unequal-power",
+     "promptKind": "unequal-power",
+     "difficulty": "Core",
+     "clarifying": [
+      "What do output records systematically omit?",
+      "How is testimony dated, translated and archived?"
+     ],
+     "outline": [
+      "Establish provenance of each evidence type",
+      "Extract testable claims on displacement and health",
+      "Compare satellite, sediment and salinity series",
+      "Add compensation and return claims",
+      "Write conclusions crediting affected communities"
+     ],
+     "scenario": "How should historians combine Nubian and Aral testimony with engineering output records and satellite imagery?",
+     "claimIds": [
+      "C03",
+      "C05",
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "burke-pomeranz-environment-and-world-history",
+       "locator": "Environment and world history volume chapters on Sources unequal power testimony output statistics"
+      }
+     ],
+     "sources": [
+      {
+       "title": "Edmund Burke III and Kenneth Pomeranz, eds., The Environment and World History (University of California Press, 2009)",
+       "url": "https://www.ucpress.edu/books/the-environment-and-world-history/paper",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Edmund Burke III and Kenneth Pomeranz, eds., The Environment and World History (University of California Press, 2009)",
+       "url": "https://www.ucpress.edu/books/the-environment-and-world-history/paper",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Edmund Burke III and Kenneth Pomeranz, eds., The Environment and World History (University of California Press, 2009)",
+       "url": "https://www.ucpress.edu/books/the-environment-and-world-history/paper",
+       "kind": "academic-book"
+      }
+     ],
+     "unitId": "t5",
+     "answerSections": [
+      {
+       "id": "steelman",
+       "label": "Strongest alternative reading",
+       "placeholder": "State the strongest alternative interpretation of the evidence fairly, and concede what it gets right…"
+      },
+      {
+       "id": "answer",
+       "label": "Evidence-based answer",
+       "placeholder": "Give your answer from the evidence, naming provenance and dating…"
+      },
+      {
+       "id": "limits",
+       "label": "Honest limits",
+       "placeholder": "Name what the evidence does not establish, where scholars disagree, and what would change your mind…"
+      },
+      {
+       "id": "tone",
+       "label": "Precision and next step",
+       "placeholder": "Distinguish observation from inference, avoid overclaiming, and name a concrete next source or test…"
+      }
+     ]
+    }
+   ],
+   "rubrics": [
+    {
+     "promptId": "t5-prompt-1",
+     "totalPoints": 100,
+     "modelAnswer": {
+      "answer": "Distribution and reversibility separate the cases. Aswan's gains were national while some 100,000 Nubians in Egypt and Sudan lost flooded homelands, sediment trapped behind the dam eroded the delta, and compensation and return remain claimed, yet the system functions and trade-offs are managed. Aral diversion destroyed the sea itself: salinity, fishery collapse and toxic dust, with only Kazakhstan's Kokaral Dam reviving the North Aral while the South shrinks. Neither Nubians nor Karakalpaks and Kazakhs could refuse; foreseeability, Soviet scientists predicted shrinkage, assigns responsibility to planners who suppressed dissent.",
+      "limits": "Health attribution needs cohort and exposure evidence states long suppressed, and counterfactuals, Egypt without Aswan, Central Asia without diversion, cannot be observed. Alternatives actually proposed deserve comparison, not an ideal alternative invented afterward.",
+      "steelman": "Development defenders cite real gains. Aswan controlled Nile floods, generated much of Egypt's electricity and expanded perennial irrigation; Aral cotton employed Central Asians and supplied Soviet textile industry. Egypt without the dam would face flood variability, power shortage and food imports under population growth.",
+      "tone": "State whose welfare counts in every aggregate claim, cite Nubian, Karakalpak and Kazakh testimony and scholarship as evidence and claim, and never price cultural survival in kilowatt-hours or cotton tons."
+     },
+     "sources": [
+      {
+       "title": "Edmund Burke III and Kenneth Pomeranz, eds., The Environment and World History (University of California Press, 2009)",
+       "url": "https://www.ucpress.edu/books/the-environment-and-world-history/paper",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Edmund Burke III and Kenneth Pomeranz, eds., The Environment and World History (University of California Press, 2009)",
+       "url": "https://www.ucpress.edu/books/the-environment-and-world-history/paper",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Edmund Burke III and Kenneth Pomeranz, eds., The Environment and World History (University of California Press, 2009)",
+       "url": "https://www.ucpress.edu/books/the-environment-and-world-history/paper",
+       "kind": "academic-book"
+      }
+     ],
+     "criteria": [
+      {
+       "id": "t5-prompt-1-steelman",
+       "section": "steelman",
+       "criterion": "States development defence fairly: flood control, power, irrigation and cotton employment were real gains",
+       "points": 15,
+       "guidance": "Full marks: the alternative is stated as its own proponents would state it, with its best evidence named. Half: an alternative is mentioned but weakened or unattributed. None: only your own reading appears, or the alternative is a caricature."
+      },
+      {
+       "id": "t5-prompt-1-concession",
+       "section": "steelman",
+       "criterion": "Concedes Egypt without Aswan faced flood variability and power shortage",
+       "points": 10,
+       "guidance": "Full marks: you name specifically what the other reading gets right and let it narrow your answer. Half: a general concession (\"both sides have a point\") with no specific. None: no concession, or concession immediately withdrawn."
+      },
+      {
+       "id": "t5-prompt-1-answer",
+       "section": "answer",
+       "criterion": "Compares Aswan and Aral on benefits, victims, consent, foreseeability and reversibility with named peoples",
+       "points": 20,
+       "guidance": "Full marks: a direct answer to the set question, carried by named people, places, dates and mechanisms from this unit. Half: an answer is present but generic, or evidence is listed without being connected to the claim. None: process description (\"one must weigh evidence\") instead of an answer."
+      },
+      {
+       "id": "t5-prompt-1-sources",
+       "section": "answer",
+       "criterion": "Combines engineering, satellite, sediment and testimony evidence with provenance stated",
+       "points": 10,
+       "guidance": "Full marks: each load-bearing claim is tied to a named source whose provenance (who made it, when, for whom) you state. Half: sources are named but provenance or the claim-to-source link is missing. None: unattributed assertion, or a source cited for something it cannot show."
+      },
+      {
+       "id": "t5-prompt-1-limits",
+       "section": "limits",
+       "criterion": "Names health-attribution and counterfactual uncertainty in both cases",
+       "points": 15,
+       "guidance": "Full marks: you name what the surviving evidence cannot establish here and where scholars actually disagree. Half: generic caution (\"evidence is incomplete\") with no specific gap. None: certainty throughout, or limits that contradict your own answer."
+      },
+      {
+       "id": "t5-prompt-1-no-overclaim",
+       "section": "limits",
+       "criterion": "Avoids simply-good or simply-bad megaproject verdicts; distinguishes trade-off from collapse",
+       "points": 10,
+       "guidance": "Full marks: numbers carry ranges or methods, probability is not stated as fact, and silence is not treated as proof. Half: one overclaim that does not carry the argument. None: the conclusion depends on an exact figure, motive or intention the evidence cannot support."
+      },
+      {
+       "id": "t5-prompt-1-tone",
+       "section": "tone",
+       "criterion": "Cites Nubian, Karakalpak and Kazakh testimony as evidence and claim, not illustration",
+       "points": 10,
+       "guidance": "Full marks: past people, including opponents and descendant communities, are described precisely and without caricature or euphemism. Half: loaded shorthand appears but is corrected elsewhere. None: moral verdicts substitute for evidence, or violence is euphemised."
+      },
+      {
+       "id": "t5-prompt-1-next-step",
+       "section": "tone",
+       "criterion": "Names compensation, return or restoration evidence that would change the judgement",
+       "points": 10,
+       "guidance": "Full marks: a concrete next source, comparison or test is named, with what result would change your answer. Half: a direction is named (\"more research\") without a test. None: no next step, or a step that could not change anything."
+      }
+     ]
+    },
+    {
+     "promptId": "t5-prompt-2",
+     "totalPoints": 100,
+     "modelAnswer": {
+      "answer": "Output archives alone cannot measure what they were built to omit. Kilowatt-hours and cotton tons celebrate production while minimising displacement, health and cultural loss; resettlement files count Nubians as cases, not as a people whose language and villages straddled Egypt and Sudan. Testimony supplies testable claims about flooding, compensation, illness and return, and the meaning of loss, which satellite, sediment and salinity series then corroborate or bound. Triangulation, each source attributed by provenance, translation and archive, is the method.",
+      "limits": "Satellites show change, not responsibility or consent; health causation needs epidemiology, not imagery; testimony is dated and archived under present compensation politics that shape, without invalidating, what is remembered.",
+      "steelman": "Engineers note testimony alone cannot quantify sediment, salinity or shoreline change. Satellite time series make Aral shrinkage undeniable, engineering records date construction and output, and sediment measurements test delta erosion claims with a precision memory cannot supply.",
+      "tone": "Credit affected communities' organisations and scholarship in conclusions, state estimate provenance for displacement and health, and treat testimony as evidence and claim, not illustration of statistics."
+     },
+     "sources": [
+      {
+       "title": "Edmund Burke III and Kenneth Pomeranz, eds., The Environment and World History (University of California Press, 2009)",
+       "url": "https://www.ucpress.edu/books/the-environment-and-world-history/paper",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Edmund Burke III and Kenneth Pomeranz, eds., The Environment and World History (University of California Press, 2009)",
+       "url": "https://www.ucpress.edu/books/the-environment-and-world-history/paper",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Edmund Burke III and Kenneth Pomeranz, eds., The Environment and World History (University of California Press, 2009)",
+       "url": "https://www.ucpress.edu/books/the-environment-and-world-history/paper",
+       "kind": "academic-book"
+      }
+     ],
+     "criteria": [
+      {
+       "id": "t5-prompt-2-steelman",
+       "section": "steelman",
+       "criterion": "States engineers' case fairly: testimony alone cannot quantify sediment, salinity or shoreline",
+       "points": 15,
+       "guidance": "Full marks: the alternative is stated as its own proponents would state it, with its best evidence named. Half: an alternative is mentioned but weakened or unattributed. None: only your own reading appears, or the alternative is a caricature."
+      },
+      {
+       "id": "t5-prompt-2-concession",
+       "section": "steelman",
+       "criterion": "Concedes satellite series make Aral shrinkage undeniable",
+       "points": 10,
+       "guidance": "Full marks: you name specifically what the other reading gets right and let it narrow your answer. Half: a general concession (\"both sides have a point\") with no specific. None: no concession, or concession immediately withdrawn."
+      },
+      {
+       "id": "t5-prompt-2-answer",
+       "section": "answer",
+       "criterion": "Shows output records omitting displacement, culture and health, and testimony supplying testable claims",
+       "points": 20,
+       "guidance": "Full marks: a direct answer to the set question, carried by named people, places, dates and mechanisms from this unit. Half: an answer is present but generic, or evidence is listed without being connected to the claim. None: process description (\"one must weigh evidence\") instead of an answer."
+      },
+      {
+       "id": "t5-prompt-2-sources",
+       "section": "answer",
+       "criterion": "Attributes testimony by date, translation and archive; engineering records by producing institution",
+       "points": 10,
+       "guidance": "Full marks: each load-bearing claim is tied to a named source whose provenance (who made it, when, for whom) you state. Half: sources are named but provenance or the claim-to-source link is missing. None: unattributed assertion, or a source cited for something it cannot show."
+      },
+      {
+       "id": "t5-prompt-2-limits",
+       "section": "limits",
+       "criterion": "Names satellites showing change, not responsibility, consent or health causation",
+       "points": 15,
+       "guidance": "Full marks: you name what the surviving evidence cannot establish here and where scholars actually disagree. Half: generic caution (\"evidence is incomplete\") with no specific gap. None: certainty throughout, or limits that contradict your own answer."
+      },
+      {
+       "id": "t5-prompt-2-no-overclaim",
+       "section": "limits",
+       "criterion": "Avoids treating national aggregates as welfare proof",
+       "points": 10,
+       "guidance": "Full marks: numbers carry ranges or methods, probability is not stated as fact, and silence is not treated as proof. Half: one overclaim that does not carry the argument. None: the conclusion depends on an exact figure, motive or intention the evidence cannot support."
+      },
+      {
+       "id": "t5-prompt-2-tone",
+       "section": "tone",
+       "criterion": "Credits affected communities' scholarship and organisations in conclusions",
+       "points": 10,
+       "guidance": "Full marks: past people, including opponents and descendant communities, are described precisely and without caricature or euphemism. Half: loaded shorthand appears but is corrected elsewhere. None: moral verdicts substitute for evidence, or violence is euphemised."
+      },
+      {
+       "id": "t5-prompt-2-next-step",
+       "section": "tone",
+       "criterion": "Names epidemiological or sediment evidence that would test a testimony claim",
+       "points": 10,
+       "guidance": "Full marks: a concrete next source, comparison or test is named, with what result would change your answer. Half: a direction is named (\"more research\") without a test. None: no next step, or a step that could not change anything."
+      }
+     ]
+    }
+   ],
+   "coverage": [
+    {
+     "claimId": "C01",
+     "claim": "Aswan High Dam, completed 1970, controlled Nile floods and generated electricity.",
+     "cardIds": [
+      "t5-card-1"
+     ],
+     "quizIds": [
+      "t5-quiz-1",
+      "t5-quiz-6"
+     ],
+     "promptIds": [
+      "t5-prompt-1"
+     ]
+    },
+    {
+     "claimId": "C02",
+     "claim": "Nubian displacement and sediment trapping were major Aswan costs.",
+     "cardIds": [
+      "t5-card-2"
+     ],
+     "quizIds": [
+      "t5-quiz-2"
+     ],
+     "promptIds": []
+    },
+    {
+     "claimId": "C03",
+     "claim": "Soviet river diversion for cotton shrank the Aral Sea from the 1960s.",
+     "cardIds": [
+      "t5-card-3"
+     ],
+     "quizIds": [
+      "t5-quiz-3"
+     ],
+     "promptIds": [
+      "t5-prompt-1",
+      "t5-prompt-2"
+     ]
+    },
+    {
+     "claimId": "C04",
+     "claim": "Aral shrinkage salinised land, destroyed fisheries and exposed toxic dust.",
+     "cardIds": [
+      "t5-card-4"
+     ],
+     "quizIds": [
+      "t5-quiz-1"
+     ],
+     "promptIds": []
+    },
+    {
+     "claimId": "C05",
+     "claim": "Centralised planning marginalised local and Indigenous water knowledge in both cases.",
+     "cardIds": [
+      "t5-card-5",
+      "t5-card-6"
+     ],
+     "quizIds": [
+      "t5-quiz-2",
+      "t5-quiz-5"
+     ],
+     "promptIds": [
+      "t5-prompt-2"
+     ]
+    },
+    {
+     "claimId": "C06",
+     "claim": "Premodern irrigation, Nile basin and Central Asian, managed variability differently.",
+     "cardIds": [],
+     "quizIds": [
+      "t5-quiz-3",
+      "t5-quiz-4",
+      "t5-quiz-6"
+     ],
+     "promptIds": []
+    },
+    {
+     "claimId": "C07",
+     "claim": "Benefits and victims were distributed unequally by nation, region and ethnicity.",
+     "cardIds": [
+      "t5-card-7"
+     ],
+     "quizIds": [],
+     "promptIds": []
+    },
+    {
+     "claimId": "C08",
+     "claim": "Reversibility distinguishes Aswan trade-offs from Aral systemic collapse.",
+     "cardIds": [
+      "t5-card-7",
+      "t5-card-8"
+     ],
+     "quizIds": [
+      "t5-quiz-5"
+     ],
+     "promptIds": [
+      "t5-prompt-1",
+      "t5-prompt-2"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "Edmund Burke III and Kenneth Pomeranz, eds., The Environment and World History (University of California Press, 2009)",
+     "url": "https://www.ucpress.edu/books/the-environment-and-world-history/paper",
+     "kind": "academic-book",
+     "note": "Environment, development and water projects compared.",
+     "sourceId": "burke-pomeranz-environment-and-world-history"
+    },
+    {
+     "title": "J. R. McNeill, Something New Under the Sun: An Environmental History of the Twentieth-Century World (W. W. Norton, 2000) — trade/scholarly synthesis; exception, pair with peer-reviewed sources",
+     "url": "https://search.worldcat.org/title/269250913",
+     "kind": "trade-book",
+     "note": "Twentieth-century dams, diversion and ecological change.",
+     "sourceId": "mcneill-something-new-under-the-sun"
+    },
+    {
+     "title": "J. Donald Hughes, An Environmental History of the World, 2nd edition (Routledge, 2009)",
+     "url": "https://www.routledge.com/An-Environmental-History-of-the-World-Humankinds-Changing-Role-in-the/Hughes/p/book/9780415481502",
+     "kind": "academic-book",
+     "note": "Premodern irrigation and long-run water management.",
+     "sourceId": "hughes-environmental-history-of-the-world"
+    }
+   ],
+   "map": {
+    "title": "Aswan and Aral water projects",
+    "dateLabel": "1960–2000",
+    "caveat": "Reservoir and shrinkage zones are schematic; displacement and dust effects extended far beyond project sites.",
+    "places": [
+     {
+      "name": "Aswan High Dam / Lake Nasser",
+      "note": "Flood control, power, Nubian flooding",
+      "certainty": "attested"
+     },
+     {
+      "name": "Nubian resettlement areas",
+      "note": "Kom Ombo and New Halfa",
+      "certainty": "attested"
+     },
+     {
+      "name": "Amu Darya / Syr Darya deltas",
+      "note": "Diversion for cotton irrigation",
+      "certainty": "attested"
+     },
+     {
+      "name": "Aral Sea",
+      "note": "Shrinkage, salinity, exposed seabed",
+      "certainty": "attested"
+     },
+     {
+      "name": "Karakum Canal",
+      "note": "Central Asian irrigation expansion",
+      "certainty": "attested"
+     }
+    ],
+    "routes": [
+     {
+      "from": "Amu Darya / Syr Darya deltas",
+      "to": "Aral Sea",
+      "note": "Reduced inflows shrink the sea"
+     }
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "burke-pomeranz-environment-and-world-history",
+      "locator": "Environment and world history volume chapters on Aswan Aral water projects"
+     }
+    ]
+   },
+   "timeline": [
+    {
+     "dateLabel": "1956",
+     "label": "Suez crisis",
+     "note": "Aswan finance becomes Cold War contest"
+    },
+    {
+     "dateLabel": "1960–1970",
+     "label": "Aswan High Dam built",
+     "note": "Lake Nasser floods Nubia"
+    },
+    {
+     "dateLabel": "1960s",
+     "label": "Aral inflows fall",
+     "note": "Cotton diversion expands"
+    },
+    {
+     "dateLabel": "1980s",
+     "label": "Aral split and salinisation",
+     "note": "Fisheries collapse"
+    },
+    {
+     "dateLabel": "2000",
+     "label": "Nubian return claims continue",
+     "note": "Compensation unresolved"
+    },
+    {
+     "dateLabel": "2005",
+     "label": "Kokaral Dam completed",
+     "note": "North Aral partially revives"
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "sectionId": "comparative-environments",
+   "title": "Urban history — different routes to city life",
+   "question": "What do Jenné-jeno and Cahokia reveal about urbanism without kings, writing or monumental stone?",
+   "summary": "West African and Mississippian cities compared: settlement, production, authority and population evidence.",
+   "entry": {
+    "invitation": "Mud-brick clusters on the Niger floodplain and earthen mounds by the Mississippi: cities can grow without palaces, writing or a single plan.",
+    "whyItMatters": "Jenné-jeno and Cahokia matter because they break the equation of urbanism with states and monuments, showing other ways thousands lived, worked and governed together.",
+    "shortAnswer": "Jenné-jeno, in Mali's Inland Niger Delta, flourished from about 250 BCE to 1400 CE. Its mound cluster housed perhaps 10,000 to 27,000 people at peak, with specialised craft production and trade in gold, salt and ceramics. No clear palace, temple or fortification has been found. Cahokia, near modern St Louis, rose rapidly after 1050 CE around Monks Mound, plazas, palisades and neighbourhoods, housing perhaps 10,000 to 20,000 people, then declined by 1400. Both were urban by density, specialisation and regional centrality, yet authority differed. Jenné-jeno looks heterarchical, organised through several overlapping centres of kin, craft and religious groups. Cahokia shows stronger hierarchy, ritual centralisation and coercion. Comparison redefines city by function and interaction, not by European form. Their independent histories therefore contribute to global urban theory. Coordination can be heterarchical or hierarchical, monumental or dispersed. Decline can mean reorganisation rather than failure. Archaeology recovers those lessons only by comparing settlement, production, burial and hinterland evidence together.",
+    "canSay": [
+     "Jenné-jeno housed thousands with craft specialisation and no clear palace.",
+     "Cahokia centred on Monks Mound, plazas and palisades after 1050 CE.",
+     "Urbanism can be heterarchical or hierarchical; form does not dictate authority."
+    ],
+    "shouldNotClaim": [
+     "That cities require kings, writing or stone monuments.",
+     "That population estimates for either city are exact.",
+     "That Jenné-jeno was simply pre-urban because it lacked a centre."
+    ],
+    "sixtySeconds": "Jenné-jeno clustered mounds, crafts and trade without a palace; Cahokia raised Monks Mound over plazas and neighbourhoods. Both housed thousands and organised regions, one heterarchically, one hierarchically. City life has multiple routes.",
+    "whereThisLands": "Density, specialisation and centrality, not palaces, define these urbanisms."
+   },
+   "hours": 5,
+   "accelerated": true,
+   "period": {
+    "primary": "P3",
+    "secondary": "P4",
+    "dateRange": "250 BCE–1400 CE"
+   },
+   "prerequisites": [
+    "b06",
+    "k08"
+   ],
+   "sections": [
+    {
+     "id": "narrative",
+     "title": "Narrative",
+     "bullets": [
+      {
+       "text": "Jenné-jeno, excavated by Roderick and Susan McIntosh from the 1970s, grew as some forty mounds across the floodplain, occupied over sixteen centuries. Iron, copper, ceramics, beads and rice agriculture supported specialists exchanging with Saharan salt and gold networks. No central palace or temple emerged despite extensive excavation, challenging assumptions that West African urbanism awaited Islam, kings or trans-Saharan trade to begin.",
+       "claimIds": [
+        "C01",
+        "C02"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "mcintosh-ancient-middle-niger",
+         "locator": "Ancient Middle Niger study: jenné-jeno excavation and urbanism"
+        }
+       ]
+      },
+      {
+       "text": "Cahokia's rapid growth after 1050 CE, the 'Big Bang' in archaeological shorthand, built Monks Mound, the largest pre-Columbian earthen structure north of Mexico, a grand plaza, causeways, palisade walls and residential neighbourhoods. Maize agriculture, craft production and ritual gatherings drew people from the Mississippi valley. Decline after 1200 and abandonment by about 1400 preceded European contact by a century.",
+       "claimIds": [
+        "C03",
+        "C06"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "clark-oxford-handbook-of-cities-in-world-history",
+         "locator": "Cities in world history handbook: cahokia growth and decline"
+        }
+       ]
+      },
+      {
+       "text": "Both cities declined without European conquest. Jenné-jeno's abandonment around 1400, as nearby Djenné rose under Islamic trade, involved shifting river channels, trade routes and political organisation. Cahokia's decline involved drought, flooding, deforestation, political fragmentation and migration. Urban collapse was reorganisation and dispersal, not necessarily population death, in both cases. People, skills and memory persisted beyond the abandoned urban core.",
+       "claimIds": [
+        "C07",
+        "C01"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "yoffee-cambridge-world-history-vol-3",
+         "locator": "Early cities volume (4000 BCE–1200 CE): decline and reorganisation compared"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "society",
+     "title": "Society, economy and culture",
+     "bullets": [
+      {
+       "text": "Authority differed sharply. Jenné-jeno's mound clusters, craft quarters and absence of elite palace suggest heterarchy: kin, occupational and religious groups coordinating without a single ruler, a model Susan McIntosh developed for West African urbanism. Cahokia's mound-top elite residences, burials with sacrificed attendants at Mound 72, and palisades indicate hierarchy and coercion, though neighbourhood and kin organisation persisted beneath central ritual.",
+       "claimIds": [
+        "C02",
+        "C04"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "mcintosh-ancient-middle-niger",
+         "locator": "Ancient Middle Niger study: heterarchy and hierarchy compared"
+        }
+       ]
+      },
+      {
+       "text": "Production and food systems integrated regions: Jenné-jeno rice, fish, iron and ceramics exchanged across floodplain and desert edge; Cahokia maize, deer, fish and craft goods moved through Mississippian networks of shell, copper and stone. Women's farming, processing and craft labour sustained both cities, largely invisible in mound-centred narratives. Urbanism rested on hinterland households as much as central monuments.",
+       "claimIds": [
+        "C06",
+        "C02"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "yoffee-cambridge-world-history-vol-3",
+         "locator": "Early cities volume (4000 BCE–1200 CE): production, food and gendered labour"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "evidence",
+     "title": "Evidence dossier",
+     "bullets": [
+      {
+       "text": "Population estimates derive from mound area, house counts, density assumptions and contemporaneity corrections, yielding wide ranges, Jenné-jeno perhaps 10,000 to 27,000, Cahokia 10,000 to 20,000. Not all mounds or neighbourhoods were occupied simultaneously. Honest urban comparison states ranges, methods and peak dates rather than ranking cities by single dramatic totals. Peak and average populations differ greatly.",
+       "claimIds": [
+        "C05",
+        "C01"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "yoffee-cambridge-world-history-vol-3",
+         "locator": "Early cities volume (4000 BCE–1200 CE): population estimation methods"
+        }
+       ]
+      },
+      {
+       "text": "Absence of palace at Jenné-jeno is meaningful because excavation and survey were extensive, yet unexcavated mounds remain and perishable elite architecture could vanish. Cahokia's hierarchy rests on burials, mound labour and palisades, stronger positive evidence. Comparing absence in one case with presence in another requires stating excavation coverage and preservation in both. Perishable architecture biases monumental comparisons.",
+       "claimIds": [
+        "C02",
+        "C04"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "yoffee-cambridge-world-history-vol-3",
+         "locator": "Early cities volume (4000 BCE–1200 CE): absence and presence as evidence"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "interpretations",
+     "title": "Competing interpretations",
+     "bullets": [
+      {
+       "text": "Urban definitions divide scholars: demographic, economic, political and sociological criteria rank Jenné-jeno and Cahokia differently. Yoffee's comparative early-cities framework stresses that cities emerge in varied political forms and need not follow Mesopotamian or European sequences. Heterarchy versus hierarchy is thus a contribution to urban theory, not a deficiency to explain away. African urbanism needs no European template.",
+       "claimIds": [
+        "C08",
+        "C02"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "clark-oxford-handbook-of-cities-in-world-history",
+         "locator": "Cities in world history handbook: urban definitions and comparative theory"
+        }
+       ]
+      },
+      {
+       "text": "Cahokia is interpreted as chiefdom, early state, pilgrimage centre or confederation, depending on weight given to mound labour, burials, palisades and neighbourhood autonomy. Jenné-jeno similarly tests whether trade and craft integration without centralisation counts as urban. Definitions chosen in advance decide verdicts; evidence should revise definitions, not merely fill them. Cahokia may fit several forms over time.",
+       "claimIds": [
+        "C04",
+        "C08"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "clark-oxford-handbook-of-cities-in-world-history",
+         "locator": "Cities in world history handbook: cahokia political form debate"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "limits",
+     "title": "Honest limits",
+     "bullets": [
+      {
+       "text": "Chronologies are local: Jenné-jeno's sixteen centuries dwarf Cahokia's rapid three, and Niger floodplain and Mississippi environments posed different risks. Comparison by function must not synchronise stages or imply diffusion between unconnected cities. Their value is analytical, showing independent routes, not historical contact. Analytical comparison must state its criteria before ranking either city.",
+       "claimIds": [
+        "C01",
+        "C03"
+       ],
+       "synthesis": {
+        "justification": "Synthesis: comparing Jenné-jeno and Cahokia by function without implying contact or synchronised stages is this unit's analytical framing, drawn across the two archaeological literatures."
+       }
+      },
+      {
+       "text": "Descendant and local communities, Malian and Native American, hold heritage claims to Djenné and Cahokia, where excavation, tourism and development pressures continue. Indigenous and local scholarship and stewardship belong in citations and site governance. Urban pasts are not ownerless laboratories for comparative theory. Site governance should include descendant nations and local communities as authorities.",
+       "claimIds": [
+        "C07",
+        "C08"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "yoffee-cambridge-world-history-vol-3",
+         "locator": "Early cities volume (4000 BCE–1200 CE): heritage and stewardship"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "id": "t6-card-1",
+     "unitId": "t6",
+     "front": "Where and when was Jenné-jeno?",
+     "back": "Inland Niger Delta, Mali, c. 250 BCE–1400 CE, a cluster of some forty mounds.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "yoffee-cambridge-world-history-vol-3",
+       "locator": "Early cities volume (4000 BCE–1200 CE) chapters on Jenné-jeno Inland Niger delta mali cluster"
+      }
+     ]
+    },
+    {
+     "id": "t6-card-2",
+     "unitId": "t6",
+     "front": "Why is Jenné-jeno heterarchical?",
+     "back": "Craft, kin and religious groups coordinated without clear palace, temple or fortification.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "yoffee-cambridge-world-history-vol-3",
+       "locator": "Early cities volume (4000 BCE–1200 CE) chapters on Jenné-jeno heterarchical Craft kin religious groups"
+      }
+     ]
+    },
+    {
+     "id": "t6-card-3",
+     "unitId": "t6",
+     "front": "What is Monks Mound?",
+     "back": "Cahokia's great earthen platform, largest pre-Columbian structure north of Mexico.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "yoffee-cambridge-world-history-vol-3",
+       "locator": "Early cities volume (4000 BCE–1200 CE) chapters on Monks Mound Cahokia's great earthen platform"
+      }
+     ]
+    },
+    {
+     "id": "t6-card-4",
+     "unitId": "t6",
+     "front": "How did Cahokia show hierarchy?",
+     "back": "Mound-top elites, Mound 72 sacrificed burials, palisades and ritual centralisation.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "yoffee-cambridge-world-history-vol-3",
+       "locator": "Early cities volume (4000 BCE–1200 CE) chapters on Cahokia show hierarchy mound-top elites mound"
+      }
+     ]
+    },
+    {
+     "id": "t6-card-5",
+     "unitId": "t6",
+     "front": "How are populations estimated?",
+     "back": "Mound and house area with density and contemporaneity assumptions, yielding wide ranges.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "yoffee-cambridge-world-history-vol-3",
+       "locator": "Early cities volume (4000 BCE–1200 CE) chapters on populations estimated Mound house area density"
+      }
+     ]
+    },
+    {
+     "id": "t6-card-6",
+     "unitId": "t6",
+     "front": "What integrated each city's region?",
+     "back": "Rice, fish, iron, salt and gold at Jenné-jeno; maize, shell, copper and craft at Cahokia.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "yoffee-cambridge-world-history-vol-3",
+       "locator": "Early cities volume (4000 BCE–1200 CE) chapters on integrated city's region rice fish iron"
+      }
+     ]
+    },
+    {
+     "id": "t6-card-7",
+     "unitId": "t6",
+     "front": "Why did each city decline?",
+     "back": "River, trade and political shifts at Jenné-jeno; drought, flood and fragmentation at Cahokia.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "yoffee-cambridge-world-history-vol-3",
+       "locator": "Early cities volume (4000 BCE–1200 CE) chapters on city decline River trade political shifts"
+      }
+     ]
+    },
+    {
+     "id": "t6-card-8",
+     "unitId": "t6",
+     "front": "How should city be defined here?",
+     "back": "By density, specialisation and regional centrality, not palaces or writing.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "yoffee-cambridge-world-history-vol-3",
+       "locator": "Early cities volume (4000 BCE–1200 CE) chapters on should city defined here density specialisation"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "t6-quiz-1",
+     "unitId": "t6",
+     "question": "Jenné-jeno lacked clear evidence of:",
+     "options": [
+      "Craft specialisation and trade",
+      "Rice farming, fishing and ironworking",
+      "Palace, temple and fortification",
+      "Mound settlement sustained over many centuries"
+     ],
+     "correct": 2,
+     "explanation": "Heterarchical urbanism proceeded without central monumental authority.",
+     "claimIds": [
+      "C01",
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "yoffee-cambridge-world-history-vol-3",
+       "locator": "Early cities volume (4000 BCE–1200 CE) chapters on Jenné-jeno lacked clear evidence heterarchical urbanism"
+      }
+     ]
+    },
+    {
+     "id": "t6-quiz-2",
+     "unitId": "t6",
+     "question": "Cahokia rose rapidly after:",
+     "options": [
+      "1800 CE",
+      "1050 CE",
+      "250 BCE",
+      "1492 CE"
+     ],
+     "correct": 1,
+     "explanation": "Monks Mound and neighbourhoods grew in the eleventh century.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "yoffee-cambridge-world-history-vol-3",
+       "locator": "Early cities volume (4000 BCE–1200 CE) chapters on Cahokia rose rapidly monks mound neighbourhoods"
+      }
+     ]
+    },
+    {
+     "id": "t6-quiz-3",
+     "unitId": "t6",
+     "question": "Mound 72 burials at Cahokia indicate:",
+     "options": [
+      "Colonial-era cemetery of European settlers",
+      "Equal burial treatment across neighbourhoods",
+      "Absence of central ritual gatherings",
+      "Hierarchy and sacrificed attendants"
+     ],
+     "correct": 3,
+     "explanation": "Elite burial with attendants shows coercive hierarchy.",
+     "claimIds": [
+      "C03",
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "yoffee-cambridge-world-history-vol-3",
+       "locator": "Early cities volume (4000 BCE–1200 CE) chapters on Mound burials Cahokia indicate elite burial"
+      }
+     ]
+    },
+    {
+     "id": "t6-quiz-4",
+     "unitId": "t6",
+     "question": "Population estimates for both cities are:",
+     "options": [
+      "Ranges from area, density and contemporaneity assumptions",
+      "Identical in both cases and periods",
+      "Written in surviving registers, tribute lists and censuses",
+      "Exact totals from house-by-house excavation"
+     ],
+     "correct": 0,
+     "explanation": "Methods and simultaneous occupation drive wide ranges.",
+     "claimIds": [
+      "C04",
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "yoffee-cambridge-world-history-vol-3",
+       "locator": "Early cities volume (4000 BCE–1200 CE) chapters on Population estimates cities methods simultaneous occupation"
+      }
+     ]
+    },
+    {
+     "id": "t6-quiz-5",
+     "unitId": "t6",
+     "question": "Heterarchy means authority organised:",
+     "options": [
+      "Only by merchant lineages controlling trade",
+      "By a king and palace administration",
+      "Through multiple kin, craft and religious groups",
+      "Without coordination, markets, shared ritual or exchange"
+     ],
+     "correct": 2,
+     "explanation": "Jenné-jeno coordinated without single central ruler.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "yoffee-cambridge-world-history-vol-3",
+       "locator": "Early cities volume (4000 BCE–1200 CE) chapters on Heterarchy means authority organised jenné-jeno coordinated"
+      }
+     ]
+    },
+    {
+     "id": "t6-quiz-6",
+     "unitId": "t6",
+     "question": "Decline of both cities meant:",
+     "options": [
+      "European conquest",
+      "Death or departure of whole populations",
+      "Immediate replacement by a single successor city",
+      "Reorganisation, dispersal and migration"
+     ],
+     "correct": 3,
+     "explanation": "Abandonment reorganised settlement rather than ending peoples.",
+     "claimIds": [
+      "C06",
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "yoffee-cambridge-world-history-vol-3",
+       "locator": "Early cities volume (4000 BCE–1200 CE) chapters on Decline cities meant abandonment reorganised settlement"
+      }
+     ]
+    }
+   ],
+   "prompts": [
+    {
+     "id": "t6-prompt-1",
+     "title": "Cross-region comparison: two urbanisms",
+     "kind": "cross-region",
+     "promptKind": "cross-region",
+     "difficulty": "Core",
+     "clarifying": [
+      "Which criteria are demographic, economic or political?",
+      "How certain are population and palace-absence claims?"
+     ],
+     "outline": [
+      "Define urbanism explicitly",
+      "Compare settlement form and population ranges",
+      "Compare production and regional exchange",
+      "Compare heterarchy and hierarchy evidence",
+      "Conclude with revised urban definition"
+     ],
+     "scenario": "Compare Jenné-jeno and Cahokia on density, production, authority, hinterland and decline. What definition of city fits both without flattening difference?",
+     "claimIds": [
+      "C01",
+      "C03",
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "yoffee-cambridge-world-history-vol-3",
+       "locator": "Early cities volume (4000 BCE–1200 CE) chapters on Cross-region comparison urbanisms compare jenné-jeno cahokia"
+      }
+     ],
+     "sources": [
+      {
+       "title": "Norman Yoffee, ed., The Cambridge World History, Vol. 3: Early Cities in Comparative Perspective, 4000 BCE-1200 CE (Cambridge University Press, 2015)",
+       "url": "https://www.cambridge.org/core/series/cambridge-world-history/A705EC90261EE6FE5976108DAA2A2B40",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Norman Yoffee, ed., The Cambridge World History, Vol. 3: Early Cities in Comparative Perspective, 4000 BCE-1200 CE (Cambridge University Press, 2015)",
+       "url": "https://www.cambridge.org/core/series/cambridge-world-history/A705EC90261EE6FE5976108DAA2A2B40",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Norman Yoffee, ed., The Cambridge World History, Vol. 3: Early Cities in Comparative Perspective, 4000 BCE-1200 CE (Cambridge University Press, 2015)",
+       "url": "https://www.cambridge.org/core/series/cambridge-world-history/A705EC90261EE6FE5976108DAA2A2B40",
+       "kind": "academic-book"
+      }
+     ],
+     "unitId": "t6",
+     "answerSections": [
+      {
+       "id": "steelman",
+       "label": "Strongest alternative reading",
+       "placeholder": "State the strongest alternative interpretation of the evidence fairly, and concede what it gets right…"
+      },
+      {
+       "id": "answer",
+       "label": "Evidence-based answer",
+       "placeholder": "Give your answer from the evidence, naming provenance and dating…"
+      },
+      {
+       "id": "limits",
+       "label": "Honest limits",
+       "placeholder": "Name what the evidence does not establish, where scholars disagree, and what would change your mind…"
+      },
+      {
+       "id": "tone",
+       "label": "Precision and next step",
+       "placeholder": "Distinguish observation from inference, avoid overclaiming, and name a concrete next source or test…"
+      }
+     ]
+    },
+    {
+     "id": "t6-prompt-2",
+     "title": "Archaeological evidence: counting a city",
+     "kind": "archaeological-evidence",
+     "promptKind": "archaeological-evidence",
+     "difficulty": "Core",
+     "clarifying": [
+      "Were all mounds and neighbourhoods occupied simultaneously?",
+      "What density assumptions produce each total?"
+     ],
+     "outline": [
+      "Reconstruct area and house-count methods",
+      "Test contemporaneity corrections",
+      "Compare peak dates and durations",
+      "Add hinterland and seasonal population",
+      "Rewrite with ranges and methods"
+     ],
+     "scenario": "A headline claims '27,000 people lived at Jenné-jeno, larger than Cahokia'. Evaluate population methods and contemporaneity for both cities and rewrite defensibly.",
+     "claimIds": [
+      "C03",
+      "C05",
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "yoffee-cambridge-world-history-vol-3",
+       "locator": "Early cities volume (4000 BCE–1200 CE) chapters on Archaeological evidence counting city headline claims"
+      }
+     ],
+     "sources": [
+      {
+       "title": "Norman Yoffee, ed., The Cambridge World History, Vol. 3: Early Cities in Comparative Perspective, 4000 BCE-1200 CE (Cambridge University Press, 2015)",
+       "url": "https://www.cambridge.org/core/series/cambridge-world-history/A705EC90261EE6FE5976108DAA2A2B40",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Norman Yoffee, ed., The Cambridge World History, Vol. 3: Early Cities in Comparative Perspective, 4000 BCE-1200 CE (Cambridge University Press, 2015)",
+       "url": "https://www.cambridge.org/core/series/cambridge-world-history/A705EC90261EE6FE5976108DAA2A2B40",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Norman Yoffee, ed., The Cambridge World History, Vol. 3: Early Cities in Comparative Perspective, 4000 BCE-1200 CE (Cambridge University Press, 2015)",
+       "url": "https://www.cambridge.org/core/series/cambridge-world-history/A705EC90261EE6FE5976108DAA2A2B40",
+       "kind": "academic-book"
+      }
+     ],
+     "unitId": "t6",
+     "answerSections": [
+      {
+       "id": "steelman",
+       "label": "Strongest alternative reading",
+       "placeholder": "State the strongest alternative interpretation of the evidence fairly, and concede what it gets right…"
+      },
+      {
+       "id": "answer",
+       "label": "Evidence-based answer",
+       "placeholder": "Give your answer from the evidence, naming provenance and dating…"
+      },
+      {
+       "id": "limits",
+       "label": "Honest limits",
+       "placeholder": "Name what the evidence does not establish, where scholars disagree, and what would change your mind…"
+      },
+      {
+       "id": "tone",
+       "label": "Precision and next step",
+       "placeholder": "Distinguish observation from inference, avoid overclaiming, and name a concrete next source or test…"
+      }
+     ]
+    }
+   ],
+   "rubrics": [
+    {
+     "promptId": "t6-prompt-1",
+     "totalPoints": 100,
+     "modelAnswer": {
+      "answer": "Jenné-jeno still breaks the palace criterion. Some forty mounds in Mali's Inland Niger Delta housed perhaps 10,000 to 27,000 people over sixteen centuries, with iron, copper, ceramics, rice and Saharan salt and gold trade, and no clear palace, temple or fortification despite extensive excavation. Authority looks heterarchical, kin, craft and religious groups coordinating without a single ruler. A definition by density, specialisation and regional centrality fits both, while authority, heterarchy against hierarchy, remains the variable comparison explains.",
+      "limits": "Absence of palace depends on excavation coverage and perishable architecture vanishing; Cahokia's hierarchy rests on stronger positive evidence. Population ranges and peak dates differ so much, Jenné-jeno's sixteen centuries against Cahokia's rapid three, that stage-by-stage synchronisation misleads.",
+      "steelman": "State-centred definitions note Cahokia's real centralisation: Monks Mound, grand plaza, palisades, mound-top elites and Mound 72 burials with sacrificed attendants show hierarchy, ritual centralisation and coercion after 1050 CE. Calling both simply cities can flatten that difference.",
+      "tone": "State ranges, coverage and criteria before ranking urban complexity, and include Malian and Native American descendant stewardship in site governance and citations."
+     },
+     "sources": [
+      {
+       "title": "Norman Yoffee, ed., The Cambridge World History, Vol. 3: Early Cities in Comparative Perspective, 4000 BCE-1200 CE (Cambridge University Press, 2015)",
+       "url": "https://www.cambridge.org/core/series/cambridge-world-history/A705EC90261EE6FE5976108DAA2A2B40",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Norman Yoffee, ed., The Cambridge World History, Vol. 3: Early Cities in Comparative Perspective, 4000 BCE-1200 CE (Cambridge University Press, 2015)",
+       "url": "https://www.cambridge.org/core/series/cambridge-world-history/A705EC90261EE6FE5976108DAA2A2B40",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Norman Yoffee, ed., The Cambridge World History, Vol. 3: Early Cities in Comparative Perspective, 4000 BCE-1200 CE (Cambridge University Press, 2015)",
+       "url": "https://www.cambridge.org/core/series/cambridge-world-history/A705EC90261EE6FE5976108DAA2A2B40",
+       "kind": "academic-book"
+      }
+     ],
+     "criteria": [
+      {
+       "id": "t6-prompt-1-steelman",
+       "section": "steelman",
+       "criterion": "States state-centred case fairly: Cahokia's mounds, palisades and sacrificed burials show coercive hierarchy",
+       "points": 15,
+       "guidance": "Full marks: the alternative is stated as its own proponents would state it, with its best evidence named. Half: an alternative is mentioned but weakened or unattributed. None: only your own reading appears, or the alternative is a caricature."
+      },
+      {
+       "id": "t6-prompt-1-concession",
+       "section": "steelman",
+       "criterion": "Concedes absence-of-palace evidence depends on excavation coverage and perishable architecture",
+       "points": 10,
+       "guidance": "Full marks: you name specifically what the other reading gets right and let it narrow your answer. Half: a general concession (\"both sides have a point\") with no specific. None: no concession, or concession immediately withdrawn."
+      },
+      {
+       "id": "t6-prompt-1-answer",
+       "section": "answer",
+       "criterion": "Compares density, production, authority, hinterland and decline; defines city by function, not European form",
+       "points": 20,
+       "guidance": "Full marks: a direct answer to the set question, carried by named people, places, dates and mechanisms from this unit. Half: an answer is present but generic, or evidence is listed without being connected to the claim. None: process description (\"one must weigh evidence\") instead of an answer."
+      },
+      {
+       "id": "t6-prompt-1-sources",
+       "section": "answer",
+       "criterion": "States excavation coverage, population methods and preservation for both cities",
+       "points": 10,
+       "guidance": "Full marks: each load-bearing claim is tied to a named source whose provenance (who made it, when, for whom) you state. Half: sources are named but provenance or the claim-to-source link is missing. None: unattributed assertion, or a source cited for something it cannot show."
+      },
+      {
+       "id": "t6-prompt-1-limits",
+       "section": "limits",
+       "criterion": "Names sixteen-century against three-century durations defeating stage synchronisation",
+       "points": 15,
+       "guidance": "Full marks: you name what the surviving evidence cannot establish here and where scholars actually disagree. Half: generic caution (\"evidence is incomplete\") with no specific gap. None: certainty throughout, or limits that contradict your own answer."
+      },
+      {
+       "id": "t6-prompt-1-no-overclaim",
+       "section": "limits",
+       "criterion": "Gives population ranges and avoids diffusion claims between unconnected cities",
+       "points": 10,
+       "guidance": "Full marks: numbers carry ranges or methods, probability is not stated as fact, and silence is not treated as proof. Half: one overclaim that does not carry the argument. None: the conclusion depends on an exact figure, motive or intention the evidence cannot support."
+      },
+      {
+       "id": "t6-prompt-1-tone",
+       "section": "tone",
+       "criterion": "Includes Malian and Native American descendant stewardship in governance and citations",
+       "points": 10,
+       "guidance": "Full marks: past people, including opponents and descendant communities, are described precisely and without caricature or euphemism. Half: loaded shorthand appears but is corrected elsewhere. None: moral verdicts substitute for evidence, or violence is euphemised."
+      },
+      {
+       "id": "t6-prompt-1-next-step",
+       "section": "tone",
+       "criterion": "Names survey or excavation evidence that would test heterarchy at Jenné-jeno",
+       "points": 10,
+       "guidance": "Full marks: a concrete next source, comparison or test is named, with what result would change your answer. Half: a direction is named (\"more research\") without a test. None: no next step, or a step that could not change anything."
+      }
+     ]
+    },
+    {
+     "promptId": "t6-prompt-2",
+     "totalPoints": 100,
+     "modelAnswer": {
+      "answer": "Peak totals assume what evidence cannot guarantee: all forty Jenné-jeno mounds and all Cahokia neighbourhoods occupied simultaneously, at assumed house densities, at the same peak moment. Jenné-jeno flourished from about 250 BCE to 1400 CE, Cahokia rose after 1050 and declined by 1400, so durations, hinterlands and seasonal populations differ. The defensible rewrite gives ranges with methods, peak dates and contemporaneity corrections for both, and declines to rank them by single dramatic totals.",
+      "limits": "House counts, mound area and density assumptions drive the ranges, unexcavated mounds remain, and hinterland or seasonal residents may swell gatherings beyond resident counts in both cases.",
+      "steelman": "The headline stresses African urban scale long underestimated, and Jenné-jeno's upper estimate of 27,000 does rival Cahokia's 10,000 to 20,000. Correcting a Eurocentric urban canon is a legitimate aim, and both cities housed thousands without writing or stone palaces.",
+      "tone": "Publish ranges, dates and assumptions with every total, and credit McIntosh excavation and descendant stewardship rather than treating either city as a trophy in a size contest."
+     },
+     "sources": [
+      {
+       "title": "Norman Yoffee, ed., The Cambridge World History, Vol. 3: Early Cities in Comparative Perspective, 4000 BCE-1200 CE (Cambridge University Press, 2015)",
+       "url": "https://www.cambridge.org/core/series/cambridge-world-history/A705EC90261EE6FE5976108DAA2A2B40",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Norman Yoffee, ed., The Cambridge World History, Vol. 3: Early Cities in Comparative Perspective, 4000 BCE-1200 CE (Cambridge University Press, 2015)",
+       "url": "https://www.cambridge.org/core/series/cambridge-world-history/A705EC90261EE6FE5976108DAA2A2B40",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Norman Yoffee, ed., The Cambridge World History, Vol. 3: Early Cities in Comparative Perspective, 4000 BCE-1200 CE (Cambridge University Press, 2015)",
+       "url": "https://www.cambridge.org/core/series/cambridge-world-history/A705EC90261EE6FE5976108DAA2A2B40",
+       "kind": "academic-book"
+      }
+     ],
+     "criteria": [
+      {
+       "id": "t6-prompt-2-steelman",
+       "section": "steelman",
+       "criterion": "States headline's legitimate aim fairly: African urban scale was long underestimated",
+       "points": 15,
+       "guidance": "Full marks: the alternative is stated as its own proponents would state it, with its best evidence named. Half: an alternative is mentioned but weakened or unattributed. None: only your own reading appears, or the alternative is a caricature."
+      },
+      {
+       "id": "t6-prompt-2-concession",
+       "section": "steelman",
+       "criterion": "Concedes Jenné-jeno's upper range rivals Cahokia's estimated population",
+       "points": 10,
+       "guidance": "Full marks: you name specifically what the other reading gets right and let it narrow your answer. Half: a general concession (\"both sides have a point\") with no specific. None: no concession, or concession immediately withdrawn."
+      },
+      {
+       "id": "t6-prompt-2-answer",
+       "section": "answer",
+       "criterion": "Reconstructs area, house-count, density and contemporaneity methods for both cities, then rewrites the claim",
+       "points": 20,
+       "guidance": "Full marks: a direct answer to the set question, carried by named people, places, dates and mechanisms from this unit. Half: an answer is present but generic, or evidence is listed without being connected to the claim. None: process description (\"one must weigh evidence\") instead of an answer."
+      },
+      {
+       "id": "t6-prompt-2-sources",
+       "section": "answer",
+       "criterion": "States peak dates, durations and hinterland or seasonal population assumptions",
+       "points": 10,
+       "guidance": "Full marks: each load-bearing claim is tied to a named source whose provenance (who made it, when, for whom) you state. Half: sources are named but provenance or the claim-to-source link is missing. None: unattributed assertion, or a source cited for something it cannot show."
+      },
+      {
+       "id": "t6-prompt-2-limits",
+       "section": "limits",
+       "criterion": "Names unexcavated mounds and density assumptions driving wide ranges",
+       "points": 15,
+       "guidance": "Full marks: you name what the surviving evidence cannot establish here and where scholars actually disagree. Half: generic caution (\"evidence is incomplete\") with no specific gap. None: certainty throughout, or limits that contradict your own answer."
+      },
+      {
+       "id": "t6-prompt-2-no-overclaim",
+       "section": "limits",
+       "criterion": "Declines ranking by single totals; publishes ranges with methods",
+       "points": 10,
+       "guidance": "Full marks: numbers carry ranges or methods, probability is not stated as fact, and silence is not treated as proof. Half: one overclaim that does not carry the argument. None: the conclusion depends on an exact figure, motive or intention the evidence cannot support."
+      },
+      {
+       "id": "t6-prompt-2-tone",
+       "section": "tone",
+       "criterion": "Credits excavation and descendant stewardship, not size-contest framing",
+       "points": 10,
+       "guidance": "Full marks: past people, including opponents and descendant communities, are described precisely and without caricature or euphemism. Half: loaded shorthand appears but is corrected elsewhere. None: moral verdicts substitute for evidence, or violence is euphemised."
+      },
+      {
+       "id": "t6-prompt-2-next-step",
+       "section": "tone",
+       "criterion": "Names dating evidence for simultaneous occupation that would narrow either range",
+       "points": 10,
+       "guidance": "Full marks: a concrete next source, comparison or test is named, with what result would change your answer. Half: a direction is named (\"more research\") without a test. None: no next step, or a step that could not change anything."
+      }
+     ]
+    }
+   ],
+   "coverage": [
+    {
+     "claimId": "C01",
+     "claim": "Jenné-jeno flourished c. 250 BCE–1400 CE in the Inland Niger Delta.",
+     "cardIds": [
+      "t6-card-1"
+     ],
+     "quizIds": [
+      "t6-quiz-1",
+      "t6-quiz-6"
+     ],
+     "promptIds": [
+      "t6-prompt-1"
+     ]
+    },
+    {
+     "claimId": "C02",
+     "claim": "Craft quarters and specialised production integrated Jenné-jeno without clear palace or fortification.",
+     "cardIds": [
+      "t6-card-2"
+     ],
+     "quizIds": [
+      "t6-quiz-5"
+     ],
+     "promptIds": []
+    },
+    {
+     "claimId": "C03",
+     "claim": "Cahokia rose after 1050 CE around Monks Mound, plazas and palisades.",
+     "cardIds": [
+      "t6-card-3"
+     ],
+     "quizIds": [
+      "t6-quiz-2",
+      "t6-quiz-3"
+     ],
+     "promptIds": [
+      "t6-prompt-1",
+      "t6-prompt-2"
+     ]
+    },
+    {
+     "claimId": "C04",
+     "claim": "Cahokia shows stronger hierarchy, ritual centralisation and coercion than Jenné-jeno.",
+     "cardIds": [
+      "t6-card-4"
+     ],
+     "quizIds": [
+      "t6-quiz-1",
+      "t6-quiz-4"
+     ],
+     "promptIds": []
+    },
+    {
+     "claimId": "C05",
+     "claim": "Population estimates for both cities are ranges from settlement evidence.",
+     "cardIds": [
+      "t6-card-5"
+     ],
+     "quizIds": [],
+     "promptIds": [
+      "t6-prompt-2"
+     ]
+    },
+    {
+     "claimId": "C06",
+     "claim": "Both cities organised regional exchange in food, craft goods and valuables.",
+     "cardIds": [
+      "t6-card-6"
+     ],
+     "quizIds": [
+      "t6-quiz-3",
+      "t6-quiz-6"
+     ],
+     "promptIds": []
+    },
+    {
+     "claimId": "C07",
+     "claim": "Decline involved environmental, political and trade shifts in both cases.",
+     "cardIds": [
+      "t6-card-7"
+     ],
+     "quizIds": [
+      "t6-quiz-4"
+     ],
+     "promptIds": []
+    },
+    {
+     "claimId": "C08",
+     "claim": "Urban definition by density, specialisation and centrality fits both cities.",
+     "cardIds": [
+      "t6-card-8"
+     ],
+     "quizIds": [],
+     "promptIds": [
+      "t6-prompt-1",
+      "t6-prompt-2"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "Norman Yoffee, ed., The Cambridge World History, Vol. 3: Early Cities in Comparative Perspective, 4000 BCE-1200 CE (Cambridge University Press, 2015)",
+     "url": "https://www.cambridge.org/core/series/cambridge-world-history/A705EC90261EE6FE5976108DAA2A2B40",
+     "kind": "academic-book",
+     "note": "Early cities compared across political forms.",
+     "sourceId": "yoffee-cambridge-world-history-vol-3"
+    },
+    {
+     "title": "Roderick J. McIntosh, Ancient Middle Niger: Urbanism and the Self-Organizing Landscape, Cambridge University Press, 2005",
+     "url": "https://search.worldcat.org/search?q=Roderick%20J.%20McIntosh%2C%20Ancient%20Middle%20Niger%3A%20Urbanism%20and%20the%20Self-Organizing%20Landscape%2C%20Cambridge%20University%20Press",
+     "kind": "academic-book",
+     "note": "Jenné-jeno, heterarchy and West African urbanism.",
+     "sourceId": "mcintosh-ancient-middle-niger"
+    },
+    {
+     "title": "Peter Clark, ed., The Oxford Handbook of Cities in World History (Oxford University Press, 2013)",
+     "url": "https://www.oup.com.au/books/higher-education/history/9780199589531",
+     "kind": "academic-book",
+     "note": "Cahokia and cities in world history compared.",
+     "sourceId": "clark-oxford-handbook-of-cities-in-world-history"
+    }
+   ],
+   "map": {
+    "title": "Jenné-jeno and Cahokia",
+    "dateLabel": "250 BCE–1400 CE",
+    "caveat": "Two independent urbanisms on different continents; no contact or diffusion is implied by comparison.",
+    "places": [
+     {
+      "name": "Jenné-jeno, Mali",
+      "note": "Mound clusters, craft and trade",
+      "certainty": "attested"
+     },
+     {
+      "name": "Djenné, Mali",
+      "note": "Later Islamic trading city nearby",
+      "certainty": "attested"
+     },
+     {
+      "name": "Cahokia, Illinois",
+      "note": "Monks Mound, plaza, palisades",
+      "certainty": "attested"
+     },
+     {
+      "name": "Mississippi valley hinterland",
+      "note": "Maize, craft and ritual networks",
+      "certainty": "approximate"
+     },
+     {
+      "name": "Inland Niger Delta",
+      "note": "Rice, fish and floodplain exchange",
+      "certainty": "attested"
+     }
+    ],
+    "routes": [
+     {
+      "from": "Jenné-jeno, Mali",
+      "to": "Inland Niger Delta",
+      "note": "Floodplain production and trade"
+     },
+     {
+      "from": "Cahokia, Illinois",
+      "to": "Mississippi valley hinterland",
+      "note": "Food, craft and pilgrimage networks"
+     }
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "yoffee-cambridge-world-history-vol-3",
+      "locator": "Early cities volume (4000 BCE–1200 CE) chapters on Jenné-jeno Cahokia"
+     }
+    ]
+   },
+   "timeline": [
+    {
+     "dateLabel": "c. 250 BCE",
+     "label": "Jenné-jeno settlement begins",
+     "note": "Mound occupation in Niger Delta"
+    },
+    {
+     "dateLabel": "c. 500 CE",
+     "label": "Jenné-jeno craft and trade expand",
+     "note": "Iron, ceramics, salt and gold"
+    },
+    {
+     "dateLabel": "1050 CE",
+     "label": "Cahokia rapid growth",
+     "note": "Monks Mound and neighbourhoods"
+    },
+    {
+     "dateLabel": "1200 CE",
+     "label": "Cahokia decline begins",
+     "note": "Drought, flood, fragmentation"
+    },
+    {
+     "dateLabel": "1400 CE",
+     "label": "Both cities abandoned",
+     "note": "Reorganisation and dispersal"
+    },
+    {
+     "dateLabel": "1970s",
+     "label": "McIntosh excavations",
+     "note": "Jenné-jeno urbanism recognised"
+    }
+   ]
+  },
+  {
+   "id": "t7",
+   "sectionId": "comparative-environments",
+   "title": "History of science and technology — navigation and knowledge",
+   "question": "Whose knowledge made eighteenth-century Pacific exploration possible, and how was it credited?",
+   "summary": "Instruments, institutions and Indigenous expertise in Pacific voyaging, with premodern navigation antecedents.",
+   "entry": {
+    "invitation": "A Tahitian navigator read stars, swells and birds while European officers charted with sextants: Pacific exploration ran on Indigenous knowledge Europeans barely credited.",
+    "whyItMatters": "Navigation history matters because credit for science follows power; recovering Indigenous expertise changes who counts as a knower, not only what was known.",
+    "shortAnswer": "Eighteenth-century Pacific exploration joined European institutions, navies, academies, instrument makers, botanists and artists, with Indigenous navigators, interpreters and hosts whose knowledge of stars, winds, currents, reefs and island locations made voyaging survivable. Tupaia, the Tahitian priest-navigator who sailed with Cook in 1769, guided the Endeavour through Polynesia and drew on vast geographic knowledge Europeans recorded imperfectly. Chronometers, precision clocks for longitude, sextants, angle-measuring instruments, charts and natural-history collecting systematised European claims, while Māori, Tahitian, Hawaiian and Aboriginal knowledge governed encounters, food, water and safe anchorage. Premodern Polynesian wayfinding, settled across the Pacific centuries earlier, was the deeper navigation achievement on which European voyages depended. Recovering that dependence is not antiquarian credit-sharing; it changes method, requiring Indigenous scholarship, language, place names, oral tradition and material culture alongside journals and charts, and it changes ethics, because specimens, remains and knowledge taken under empire remain subject to return and protocol. That ethical dimension belongs inside intellectual history. Names and credit must be restored carefully.",
+    "canSay": [
+     "Tupaia and other Indigenous navigators guided European Pacific voyages.",
+     "Chronometers and charts systematised European claims to knowledge.",
+     "Polynesian wayfinding had settled the Pacific centuries before Europeans."
+    ],
+    "shouldNotClaim": [
+     "That Europeans discovered inhabited Pacific islands.",
+     "That instruments alone made exploration scientific.",
+     "That Indigenous knowledge was merely local assistance."
+    ],
+    "sixtySeconds": "Tupaia guided Cook through Polynesia with star, wind and island knowledge Europeans recorded badly. Sextants and chronometers charted coasts, but Indigenous hosts, interpreters and navigators made voyages survivable. Polynesians had settled the Pacific long before.",
+    "whereThisLands": "Pacific science was co-produced under unequal credit and power. Credit is therefore a historical question. So is consent."
+   },
+   "hours": 5,
+   "accelerated": false,
+   "period": {
+    "primary": "P6",
+    "secondary": "P4",
+    "dateRange": "1500–1800 (Polynesian antecedents earlier)"
+   },
+   "prerequisites": [
+    "d11",
+    "j11"
+   ],
+   "sections": [
+    {
+     "id": "narrative",
+     "title": "Narrative",
+     "bullets": [
+      {
+       "text": "Polynesian navigators settled a triangle from Hawai'i to Rapa Nui to Aotearoa New Zealand by about 1300, using star compasses, swell patterns, bird flight, cloud and current knowledge transmitted through trained memory. This was systematic, teachable science without instruments or writing. European arrival in the sixteenth century and intensive exploration in the eighteenth entered an already mapped, inhabited ocean.",
+       "claimIds": [
+        "C01",
+        "C05"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "kirch-on-the-road-of-the-winds",
+         "locator": "Pacific voyaging history: polynesian wayfinding and settlement"
+        }
+       ]
+      },
+      {
+       "text": "Cook's Endeavour voyage, 1768 to 1771, carried astronomers to observe the Transit of Venus, botanist Joseph Banks and artists, and embarked Tupaia at Tahiti. Tupaia's knowledge of islands, winds and languages guided navigation to Ra'iatea, New Zealand and Australia, and his chart of Polynesian islands, recorded by Europeans, preserves Indigenous geography in mediated form. He died at Batavia in 1770, largely uncredited in official accounts.",
+       "claimIds": [
+        "C02",
+        "C07"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "salmond-two-worlds",
+         "locator": "Māori–European encounters (1642–1772): tupaia and the Endeavour voyage"
+        }
+       ]
+      },
+      {
+       "text": "Later voyages by Cook, Bougainville, La Pérouse and Vancouver deployed chronometers for longitude, sextants, surveying and botanical gardens' collecting networks. Richard Drayton shows science and imperial improvement intertwined: plants, charts and specimens moved to Kew and academies, classifying Pacific nature for empire. Indigenous collectors, guides and cultivators supplied specimens and knowledge that European names then claimed.",
+       "claimIds": [
+        "C03",
+        "C04",
+        "C06"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "drayton-natures-government",
+         "locator": "Science and empire study: instruments, collecting and empire"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "society",
+     "title": "Society, economy and culture",
+     "bullets": [
+      {
+       "text": "Shipboard society was hierarchical and intercultural: officers, sailors, servants, enslaved people, Indigenous interpreters and women in ports negotiated food, sex, trade and violence. Māori and Tahitian hosts set terms, demanded reciprocity and sometimes resisted, as Anne Salmond's encounter histories show. Knowledge exchange occurred within diplomacy and coercion, not in a neutral republic of letters. Translation itself was political work.",
+       "claimIds": [
+        "C05",
+        "C08"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "salmond-two-worlds",
+         "locator": "Māori–European encounters (1642–1772): encounters, diplomacy and shipboard society"
+        }
+       ]
+      },
+      {
+       "text": "Premodern antecedents rebalance European novelty. Polynesian navigation schools, Māori whakapapa, genealogy, and place knowledge, Aboriginal songlines, sung routes through country, and seasonal calendars, and Asian maritime traditions all systematised environment before European instruments. Eighteenth-century science should be compared with these knowledge systems on accuracy, transmission and purpose, not assumed superior by institutional form. Accuracy and transmission are testable across knowledge systems without assuming hierarchy.",
+       "claimIds": [
+        "C01",
+        "C06"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "porter-cambridge-history-of-science-vol-4",
+         "locator": "Eighteenth-century science volume: premodern knowledge systems compared"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "evidence",
+     "title": "Evidence dossier",
+     "bullets": [
+      {
+       "text": "Voyage journals, charts, specimens and published accounts were edited for European audiences, crediting captains and naturalists. Tupaia's chart, Māori oral traditions, place names and later Indigenous scholarship recover other knowers. Reading journals against oral history and material culture, and naming mediation and translation, is essential source criticism for exploration history. Place names preserve Indigenous geography.",
+       "claimIds": [
+        "C02",
+        "C07"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "salmond-two-worlds",
+         "locator": "Māori–European encounters (1642–1772): journals, charts and oral traditions"
+        }
+       ]
+      },
+      {
+       "text": "Instruments leave precise records, latitude, longitude, magnetic variation, that can mislead about knowledge completeness: a charted coast may hide reef knowledge, seasonal winds and political permission that Indigenous hosts supplied. Specimen labels similarly erase collectors. Provenance research in museums and herbaria now restores names and returns knowledge to descendant communities in some projects. Digital return raises protocol questions too.",
+       "claimIds": [
+        "C04",
+        "C06"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "drayton-natures-government",
+         "locator": "Science and empire study: instrument records and specimen provenance"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "interpretations",
+     "title": "Competing interpretations",
+     "bullets": [
+      {
+       "text": "Heroic discovery interpretations credit Cook and European science with opening the Pacific. Encounter and Indigenous-history interpretations stress co-production, prior settlement and unequal credit. Evidence supports co-production under power: European surveying was genuinely systematic, and it depended on Indigenous geography, provisioning and diplomacy without which voyages failed, as many did. Failure cases test dependence claims where hosts withheld food or guidance.",
+       "claimIds": [
+        "C07",
+        "C02"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "salmond-two-worlds",
+         "locator": "Māori–European encounters (1642–1772): discovery versus co-production"
+        }
+       ]
+      },
+      {
+       "text": "Science and empire interpretations divide between disinterested inquiry and imperial instrument. Drayton and others show botany, navigation and classification serving trade, colonisation and improvement ideology while also producing durable knowledge. Motive and validity are separate questions; imperial purpose does not falsify a chart, and accuracy does not absolve dispossession. Both judgements can stand together in a single historical account.",
+       "claimIds": [
+        "C03",
+        "C06"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "drayton-natures-government",
+         "locator": "Science and empire study: science and empire debate"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "limits",
+     "title": "Honest limits",
+     "bullets": [
+      {
+       "text": "This unit's eighteenth-century emphasis is deliberate, rebalanced by Polynesian and other premodern navigation antecedents as the deeper achievement. Pacific diversity, Melanesia, Micronesia, Polynesia, Aboriginal Australia, resists single encounter models. Local chronologies of settlement and contact must precede ocean-wide synthesis. Contact dates differ by island group and colonial power.",
+       "claimIds": [
+        "C01",
+        "C05"
+       ],
+       "synthesis": {
+        "justification": "Synthesis: this scope disclosure, eighteenth-century emphasis rebalanced by premodern navigation antecedents, concerns the curriculum's case selection, not a finding of the Pacific histories cited elsewhere."
+       }
+      },
+      {
+       "text": "Indigenous knowledge is living heritage, some restricted, held by descendant communities with rights over recording and use. Historians must cite Indigenous scholars, respect protocols, and support repatriation of specimens, remains and data. Recovering credit without returning authority repeats extraction in scholarly form. Credit without authority is insufficient remedy for extractive collecting.",
+       "claimIds": [
+        "C07",
+        "C06"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "salmond-two-worlds",
+         "locator": "Māori–European encounters (1642–1772): knowledge rights and repatriation"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "id": "t7-card-1",
+     "unitId": "t7",
+     "front": "What did Polynesian wayfinding achieve?",
+     "back": "Settlement of Hawai'i–Rapa Nui–Aotearoa triangle by c. 1300 using stars, swells, birds and currents.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "kirch-on-the-road-of-the-winds",
+       "locator": "Pacific voyaging history chapters on Polynesian wayfinding achieve settlement hawai'i rapa"
+      }
+     ]
+    },
+    {
+     "id": "t7-card-2",
+     "unitId": "t7",
+     "front": "Who was Tupaia?",
+     "back": "Tahitian priest-navigator who guided Cook's Endeavour through Polynesia in 1769.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "salmond-two-worlds",
+       "locator": "Māori–European encounters (1642–1772) chapters on Tupaia Tahitian priest-navigator guided cook's endeavour"
+      }
+     ]
+    },
+    {
+     "id": "t7-card-3",
+     "unitId": "t7",
+     "front": "What did chronometers enable?",
+     "back": "Longitude determination, improving European coastal charting claims.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "porter-cambridge-history-of-science-vol-4",
+       "locator": "Eighteenth-century science volume chapters on chronometers enable Longitude determination improving european"
+      }
+     ]
+    },
+    {
+     "id": "t7-card-4",
+     "unitId": "t7",
+     "front": "How did Indigenous hosts govern encounters?",
+     "back": "Through diplomacy, provisioning, interpretation, anchorage knowledge and resistance.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "salmond-two-worlds",
+       "locator": "Māori–European encounters (1642–1772) chapters on Indigenous hosts govern encounters diplomacy provisioning"
+      }
+     ]
+    },
+    {
+     "id": "t7-card-5",
+     "unitId": "t7",
+     "front": "How did collecting depend on Indigenous knowledge?",
+     "back": "Guides, collectors and cultivators supplied specimens and ecological knowledge Europeans named.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "drayton-natures-government",
+       "locator": "Science and empire study chapters on collecting depend Indigenous knowledge guides collectors"
+      }
+     ]
+    },
+    {
+     "id": "t7-card-6",
+     "unitId": "t7",
+     "front": "Why is 'discovery' misleading?",
+     "back": "Pacific islands were inhabited, mapped and governed long before European arrival.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "porter-cambridge-history-of-science-vol-4",
+       "locator": "Eighteenth-century science volume chapters on discovery misleading Pacific islands inhabited mapped"
+      }
+     ]
+    },
+    {
+     "id": "t7-card-7",
+     "unitId": "t7",
+     "front": "What does Tupaia's chart show?",
+     "back": "Indigenous Polynesian geography recorded in mediated European form.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "salmond-two-worlds",
+       "locator": "Māori–European encounters (1642–1772) chapters on Tupaia's chart show indigenous polynesian geography"
+      }
+     ]
+    },
+    {
+     "id": "t7-card-8",
+     "unitId": "t7",
+     "front": "How were science and empire linked?",
+     "back": "Botany, charts and classification served trade, colonisation and improvement ideology.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "drayton-natures-government",
+       "locator": "Science and empire study chapters on science empire linked botany charts classification"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "t7-quiz-1",
+     "unitId": "t7",
+     "question": "Tupaia sailed with Cook as:",
+     "options": [
+      "Botanist collecting for Kew Gardens",
+      "Astronomer observing the Transit of Venus",
+      "Interpreter recruited at Batavia port",
+      "Tahitian priest-navigator and guide"
+     ],
+     "correct": 3,
+     "explanation": "His island, wind and language knowledge guided the Endeavour.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "salmond-two-worlds",
+       "locator": "Māori–European encounters (1642–1772) chapters on Tupaia sailed Cook island wind language"
+      }
+     ]
+    },
+    {
+     "id": "t7-quiz-2",
+     "unitId": "t7",
+     "question": "Polynesian settlement of the Pacific was achieved by:",
+     "options": [
+      "Printed charts, lighthouses and harbour pilots",
+      "Star, swell, bird and current wayfinding",
+      "Chronometers, sextants and printed charts",
+      "Missionary schools, seminaries and catechists"
+     ],
+     "correct": 1,
+     "explanation": "Trained memory and environmental reading navigated vast ocean.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "kirch-on-the-road-of-the-winds",
+       "locator": "Pacific voyaging history chapters on Polynesian settlement Pacific achieved trained memory"
+      }
+     ]
+    },
+    {
+     "id": "t7-quiz-3",
+     "unitId": "t7",
+     "question": "Chronometers primarily helped Europeans determine:",
+     "options": [
+      "Longitude by comparing local and reference time",
+      "Indigenous place names, island geographies and routes",
+      "Latitude from noon sun observations",
+      "Reef passages without local pilotage"
+     ],
+     "correct": 0,
+     "explanation": "Accurate timekeeping enabled longitude calculation.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "porter-cambridge-history-of-science-vol-4",
+       "locator": "Eighteenth-century science volume chapters on Chronometers helped Europeans determine accurate timekeeping"
+      }
+     ]
+    },
+    {
+     "id": "t7-quiz-4",
+     "unitId": "t7",
+     "question": "Specimen labels in European herbaria often:",
+     "options": [
+      "Erase collectors and knowledge suppliers",
+      "Return specimens to source communities",
+      "Record Māori whakapapa and custodians",
+      "Credit Indigenous collectors and guides fully"
+     ],
+     "correct": 0,
+     "explanation": "Provenance research now restores erased names.",
+     "claimIds": [
+      "C04",
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "salmond-two-worlds",
+       "locator": "Māori–European encounters (1642–1772) chapters on Specimen labels European herbaria provenance research"
+      }
+     ]
+    },
+    {
+     "id": "t7-quiz-5",
+     "unitId": "t7",
+     "question": "Anne Salmond's encounter histories stress:",
+     "options": [
+      "Peaceful contact without coercion or violence",
+      "Māori agency, diplomacy and reciprocity",
+      "Instruments, charts and surveying technique",
+      "European discovery of uninhabited islands"
+     ],
+     "correct": 1,
+     "explanation": "Hosts set terms and negotiated encounters.",
+     "claimIds": [
+      "C05",
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "salmond-two-worlds",
+       "locator": "Māori–European encounters (1642–1772) chapters on Anne Salmond's encounter histories stress hosts"
+      }
+     ]
+    },
+    {
+     "id": "t7-quiz-6",
+     "unitId": "t7",
+     "question": "Imperial purpose and scientific validity are:",
+     "options": [
+      "Settled by the precision of instruments",
+      "Identical questions with a single answer",
+      "Separate questions: motive and accuracy differ",
+      "Both irrelevant to historical judgement and ethics today"
+     ],
+     "correct": 2,
+     "explanation": "Drayton links science to empire without reducing knowledge to propaganda.",
+     "claimIds": [
+      "C06",
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "drayton-natures-government",
+       "locator": "Science and empire study chapters on Imperial purpose scientific validity drayton links"
+      }
+     ]
+    }
+   ],
+   "prompts": [
+    {
+     "id": "t7-prompt-1",
+     "title": "Cross-region comparison: wayfinding and surveying",
+     "kind": "cross-region",
+     "promptKind": "cross-region",
+     "difficulty": "Core",
+     "clarifying": [
+      "How was knowledge taught and tested in each system?",
+      "What errors could each system detect or hide?"
+     ],
+     "outline": [
+      "Define knowledge-system criteria explicitly",
+      "Describe Polynesian navigation and settlement",
+      "Describe European instruments and institutions",
+      "Compare Tupaia encounter as co-production",
+      "Conclude on credit and authority"
+     ],
+     "scenario": "Compare Polynesian wayfinding and European surveying on accuracy, transmission, purpose and credit. What counts as science in each system?",
+     "claimIds": [
+      "C01",
+      "C03",
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "drayton-natures-government",
+       "locator": "Science and empire study chapters on Cross-region comparison wayfinding surveying compare polynesian"
+      }
+     ],
+     "sources": [
+      {
+       "title": "Anne Salmond, Two Worlds: First Meetings Between Maori and Europeans, 1642–1772, University of Hawai'i Press, 1991",
+       "url": "https://search.worldcat.org/search?q=Anne%20Salmond%2C%20Two%20Worlds%3A%20First%20Meetings%20Between%20Maori%20and%20Europeans%2C%201642%E2%80%931772%2C%20University%20of%20Hawai%27i%20Press",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Richard Drayton, Nature's Government: Science, Imperial Britain, and the \"Improvement\" of the World, Yale University Press, 2000",
+       "url": "https://openlibrary.org/works/OL511666W",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Roy Porter, ed., The Cambridge History of Science, Vol. 4: Eighteenth-Century Science (Cambridge University Press, 2003)",
+       "url": "https://doi.org/10.1017/CHOL9780521572439",
+       "kind": "academic-book"
+      }
+     ],
+     "unitId": "t7",
+     "answerSections": [
+      {
+       "id": "steelman",
+       "label": "Strongest alternative reading",
+       "placeholder": "State the strongest alternative interpretation of the evidence fairly, and concede what it gets right…"
+      },
+      {
+       "id": "answer",
+       "label": "Evidence-based answer",
+       "placeholder": "Give your answer from the evidence, naming provenance and dating…"
+      },
+      {
+       "id": "limits",
+       "label": "Honest limits",
+       "placeholder": "Name what the evidence does not establish, where scholars disagree, and what would change your mind…"
+      },
+      {
+       "id": "tone",
+       "label": "Precision and next step",
+       "placeholder": "Distinguish observation from inference, avoid overclaiming, and name a concrete next source or test…"
+      }
+     ]
+    },
+    {
+     "id": "t7-prompt-2",
+     "title": "Sources under unequal power: reading Cook's journal",
+     "kind": "unequal-power",
+     "promptKind": "unequal-power",
+     "difficulty": "Core",
+     "clarifying": [
+      "Who edited journals for which audience?",
+      "What does each source know that others cannot?"
+     ],
+     "outline": [
+      "Establish provenance and editing of journals",
+      "Extract navigation and encounter claims",
+      "Compare Tupaia chart and oral traditions",
+      "Add material culture and place names",
+      "State citation practice crediting Indigenous knowers"
+     ],
+     "scenario": "How should historians use Cook's journal and Tupaia's chart with Māori and Tahitian oral traditions to write encounter history?",
+     "claimIds": [
+      "C03",
+      "C05",
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "salmond-two-worlds",
+       "locator": "Māori–European encounters (1642–1772) chapters on Sources unequal power reading cook's journal"
+      }
+     ],
+     "sources": [
+      {
+       "title": "Anne Salmond, Two Worlds: First Meetings Between Maori and Europeans, 1642–1772, University of Hawai'i Press, 1991",
+       "url": "https://search.worldcat.org/search?q=Anne%20Salmond%2C%20Two%20Worlds%3A%20First%20Meetings%20Between%20Maori%20and%20Europeans%2C%201642%E2%80%931772%2C%20University%20of%20Hawai%27i%20Press",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Richard Drayton, Nature's Government: Science, Imperial Britain, and the \"Improvement\" of the World, Yale University Press, 2000",
+       "url": "https://openlibrary.org/works/OL511666W",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Roy Porter, ed., The Cambridge History of Science, Vol. 4: Eighteenth-Century Science (Cambridge University Press, 2003)",
+       "url": "https://doi.org/10.1017/CHOL9780521572439",
+       "kind": "academic-book"
+      }
+     ],
+     "unitId": "t7",
+     "answerSections": [
+      {
+       "id": "steelman",
+       "label": "Strongest alternative reading",
+       "placeholder": "State the strongest alternative interpretation of the evidence fairly, and concede what it gets right…"
+      },
+      {
+       "id": "answer",
+       "label": "Evidence-based answer",
+       "placeholder": "Give your answer from the evidence, naming provenance and dating…"
+      },
+      {
+       "id": "limits",
+       "label": "Honest limits",
+       "placeholder": "Name what the evidence does not establish, where scholars disagree, and what would change your mind…"
+      },
+      {
+       "id": "tone",
+       "label": "Precision and next step",
+       "placeholder": "Distinguish observation from inference, avoid overclaiming, and name a concrete next source or test…"
+      }
+     ]
+    }
+   ],
+   "rubrics": [
+    {
+     "promptId": "t7-prompt-1",
+     "totalPoints": 100,
+     "modelAnswer": {
+      "answer": "Polynesian wayfinding had already settled a triangle from Hawai'i to Rapa Nui to Aotearoa by about 1300, using star compasses, swell patterns, bird flight, cloud and currents transmitted through trained memory: systematic, teachable science without instruments or writing. Eighteenth-century voyages then depended on that achievement. Tupaia guided the Endeavour through Polynesia in 1769, hosts governed food, water and anchorage, and collectors supplied specimens Europeans named. Accuracy, transmission and purpose can be compared across systems; credit followed power, captains and naturalists named, Indigenous knowers marginalised.",
+      "limits": "European journals and charts mediate the Indigenous knowledge they marginalised, Tupaia's chart surviving in European-recorded form, while oral traditions and place names carry their own genres, protocols and restrictions.",
+      "steelman": "Instrument advocates note chronometer longitude genuinely transformed European charting: sextants, surveying and academies systematised coastal mapping, and botanical collecting networks classified Pacific nature at scale. That systematicity was real, and Pacific peoples themselves adopted and adapted European tools.",
+      "tone": "Cite Indigenous scholars, respect knowledge protocols and repatriation claims, and restore names carefully rather than repeating extraction as credit-sharing."
+     },
+     "sources": [
+      {
+       "title": "Anne Salmond, Two Worlds: First Meetings Between Maori and Europeans, 1642–1772, University of Hawai'i Press, 1991",
+       "url": "https://search.worldcat.org/search?q=Anne%20Salmond%2C%20Two%20Worlds%3A%20First%20Meetings%20Between%20Maori%20and%20Europeans%2C%201642%E2%80%931772%2C%20University%20of%20Hawai%27i%20Press",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Richard Drayton, Nature's Government: Science, Imperial Britain, and the \"Improvement\" of the World, Yale University Press, 2000",
+       "url": "https://openlibrary.org/works/OL511666W",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Roy Porter, ed., The Cambridge History of Science, Vol. 4: Eighteenth-Century Science (Cambridge University Press, 2003)",
+       "url": "https://doi.org/10.1017/CHOL9780521572439",
+       "kind": "academic-book"
+      }
+     ],
+     "criteria": [
+      {
+       "id": "t7-prompt-1-steelman",
+       "section": "steelman",
+       "criterion": "States instrument case fairly: chronometer longitude and surveying genuinely systematised European charting",
+       "points": 15,
+       "guidance": "Full marks: the alternative is stated as its own proponents would state it, with its best evidence named. Half: an alternative is mentioned but weakened or unattributed. None: only your own reading appears, or the alternative is a caricature."
+      },
+      {
+       "id": "t7-prompt-1-concession",
+       "section": "steelman",
+       "criterion": "Concedes European surveying was systematic, not merely propagandistic",
+       "points": 10,
+       "guidance": "Full marks: you name specifically what the other reading gets right and let it narrow your answer. Half: a general concession (\"both sides have a point\") with no specific. None: no concession, or concession immediately withdrawn."
+      },
+      {
+       "id": "t7-prompt-1-answer",
+       "section": "answer",
+       "criterion": "Compares wayfinding and surveying on accuracy, transmission, purpose and credit, with Tupaia as co-production case",
+       "points": 20,
+       "guidance": "Full marks: a direct answer to the set question, carried by named people, places, dates and mechanisms from this unit. Half: an answer is present but generic, or evidence is listed without being connected to the claim. None: process description (\"one must weigh evidence\") instead of an answer."
+      },
+      {
+       "id": "t7-prompt-1-sources",
+       "section": "answer",
+       "criterion": "Reads journals and charts against oral tradition, place names and material culture",
+       "points": 10,
+       "guidance": "Full marks: each load-bearing claim is tied to a named source whose provenance (who made it, when, for whom) you state. Half: sources are named but provenance or the claim-to-source link is missing. None: unattributed assertion, or a source cited for something it cannot show."
+      },
+      {
+       "id": "t7-prompt-1-limits",
+       "section": "limits",
+       "criterion": "Names European mediation of Indigenous knowledge and restricted-heritage protocols",
+       "points": 15,
+       "guidance": "Full marks: you name what the surviving evidence cannot establish here and where scholars actually disagree. Half: generic caution (\"evidence is incomplete\") with no specific gap. None: certainty throughout, or limits that contradict your own answer."
+      },
+      {
+       "id": "t7-prompt-1-no-overclaim",
+       "section": "limits",
+       "criterion": "Avoids discovery language for inhabited, mapped islands",
+       "points": 10,
+       "guidance": "Full marks: numbers carry ranges or methods, probability is not stated as fact, and silence is not treated as proof. Half: one overclaim that does not carry the argument. None: the conclusion depends on an exact figure, motive or intention the evidence cannot support."
+      },
+      {
+       "id": "t7-prompt-1-tone",
+       "section": "tone",
+       "criterion": "Cites Indigenous scholars and supports repatriation, not credit alone",
+       "points": 10,
+       "guidance": "Full marks: past people, including opponents and descendant communities, are described precisely and without caricature or euphemism. Half: loaded shorthand appears but is corrected elsewhere. None: moral verdicts substitute for evidence, or violence is euphemised."
+      },
+      {
+       "id": "t7-prompt-1-next-step",
+       "section": "tone",
+       "criterion": "Names provenance or oral-history evidence that would restore a specific knower's name",
+       "points": 10,
+       "guidance": "Full marks: a concrete next source, comparison or test is named, with what result would change your answer. Half: a direction is named (\"more research\") without a test. None: no next step, or a step that could not change anything."
+      }
+     ]
+    },
+    {
+     "promptId": "t7-prompt-2",
+     "totalPoints": 100,
+     "modelAnswer": {
+      "answer": "Official accounts were edited for European audiences and marginalised the people who made voyages survivable. Tupaia's island, wind and language knowledge guided the Endeavour to Ra'iatea, New Zealand and Australia, yet he died at Batavia in 1770 largely uncredited; Māori and Tahitian hosts set terms, demanded reciprocity and sometimes resisted. Tupaia's chart preserves Indigenous geography in mediated form, oral traditions and place names preserve other knowers, and material culture tests both. Triangulating journal, chart, oral history and provenance, naming translation and editing at each step, writes encounter history without a transparent source.",
+      "limits": "Oral traditions carry genres and purposes of their own, some knowledge is restricted heritage, and specimen labels erase collectors, so recovery depends on museum provenance research and descendant-community authority.",
+      "steelman": "Journal defenders value dated, detailed observation: Cook's records fix encounters, anchorages and exchanges in sequence, and instrument readings of latitude, longitude and magnetic variation remain testable against modern data in ways later tradition sometimes is not.",
+      "tone": "Credit Indigenous knowers by name where evidence allows, cite Indigenous scholarship, and support return of specimens, remains and data rather than credit alone."
+     },
+     "sources": [
+      {
+       "title": "Anne Salmond, Two Worlds: First Meetings Between Maori and Europeans, 1642–1772, University of Hawai'i Press, 1991",
+       "url": "https://search.worldcat.org/search?q=Anne%20Salmond%2C%20Two%20Worlds%3A%20First%20Meetings%20Between%20Maori%20and%20Europeans%2C%201642%E2%80%931772%2C%20University%20of%20Hawai%27i%20Press",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Richard Drayton, Nature's Government: Science, Imperial Britain, and the \"Improvement\" of the World, Yale University Press, 2000",
+       "url": "https://openlibrary.org/works/OL511666W",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Roy Porter, ed., The Cambridge History of Science, Vol. 4: Eighteenth-Century Science (Cambridge University Press, 2003)",
+       "url": "https://doi.org/10.1017/CHOL9780521572439",
+       "kind": "academic-book"
+      }
+     ],
+     "criteria": [
+      {
+       "id": "t7-prompt-2-steelman",
+       "section": "steelman",
+       "criterion": "States journal case fairly: dated observation and instrument readings remain testable",
+       "points": 15,
+       "guidance": "Full marks: the alternative is stated as its own proponents would state it, with its best evidence named. Half: an alternative is mentioned but weakened or unattributed. None: only your own reading appears, or the alternative is a caricature."
+      },
+      {
+       "id": "t7-prompt-2-concession",
+       "section": "steelman",
+       "criterion": "Concedes oral traditions carry their own genres and purposes",
+       "points": 10,
+       "guidance": "Full marks: you name specifically what the other reading gets right and let it narrow your answer. Half: a general concession (\"both sides have a point\") with no specific. None: no concession, or concession immediately withdrawn."
+      },
+      {
+       "id": "t7-prompt-2-answer",
+       "section": "answer",
+       "criterion": "Uses Cook's journal, Tupaia's chart and Māori and Tahitian traditions together, naming editing and translation",
+       "points": 20,
+       "guidance": "Full marks: a direct answer to the set question, carried by named people, places, dates and mechanisms from this unit. Half: an answer is present but generic, or evidence is listed without being connected to the claim. None: process description (\"one must weigh evidence\") instead of an answer."
+      },
+      {
+       "id": "t7-prompt-2-sources",
+       "section": "answer",
+       "criterion": "States provenance, audience and mediation for journal, chart and oral sources",
+       "points": 10,
+       "guidance": "Full marks: each load-bearing claim is tied to a named source whose provenance (who made it, when, for whom) you state. Half: sources are named but provenance or the claim-to-source link is missing. None: unattributed assertion, or a source cited for something it cannot show."
+      },
+      {
+       "id": "t7-prompt-2-limits",
+       "section": "limits",
+       "criterion": "Names erased collectors and restricted knowledge limiting recovery",
+       "points": 15,
+       "guidance": "Full marks: you name what the surviving evidence cannot establish here and where scholars actually disagree. Half: generic caution (\"evidence is incomplete\") with no specific gap. None: certainty throughout, or limits that contradict your own answer."
+      },
+      {
+       "id": "t7-prompt-2-no-overclaim",
+       "section": "limits",
+       "criterion": "Treats no source as transparent; failure cases test dependence claims",
+       "points": 10,
+       "guidance": "Full marks: numbers carry ranges or methods, probability is not stated as fact, and silence is not treated as proof. Half: one overclaim that does not carry the argument. None: the conclusion depends on an exact figure, motive or intention the evidence cannot support."
+      },
+      {
+       "id": "t7-prompt-2-tone",
+       "section": "tone",
+       "criterion": "Credits Indigenous knowers by name and descendant-community authority",
+       "points": 10,
+       "guidance": "Full marks: past people, including opponents and descendant communities, are described precisely and without caricature or euphemism. Half: loaded shorthand appears but is corrected elsewhere. None: moral verdicts substitute for evidence, or violence is euphemised."
+      },
+      {
+       "id": "t7-prompt-2-next-step",
+       "section": "tone",
+       "criterion": "Names museum provenance research that would change an attribution",
+       "points": 10,
+       "guidance": "Full marks: a concrete next source, comparison or test is named, with what result would change your answer. Half: a direction is named (\"more research\") without a test. None: no next step, or a step that could not change anything."
+      }
+     ]
+    }
+   ],
+   "coverage": [
+    {
+     "claimId": "C01",
+     "claim": "Polynesian wayfinding settled the Pacific centuries before European voyages.",
+     "cardIds": [
+      "t7-card-1",
+      "t7-card-6"
+     ],
+     "quizIds": [
+      "t7-quiz-2",
+      "t7-quiz-6"
+     ],
+     "promptIds": [
+      "t7-prompt-1"
+     ]
+    },
+    {
+     "claimId": "C02",
+     "claim": "Tupaia guided Cook's Endeavour through Polynesia in 1769.",
+     "cardIds": [
+      "t7-card-2"
+     ],
+     "quizIds": [
+      "t7-quiz-1"
+     ],
+     "promptIds": []
+    },
+    {
+     "claimId": "C03",
+     "claim": "European navies, academies and instrument makers systematised exploration knowledge.",
+     "cardIds": [
+      "t7-card-3"
+     ],
+     "quizIds": [],
+     "promptIds": [
+      "t7-prompt-1",
+      "t7-prompt-2"
+     ]
+    },
+    {
+     "claimId": "C04",
+     "claim": "Chronometers, sextants and charts enabled longitude and coastal mapping claims.",
+     "cardIds": [],
+     "quizIds": [
+      "t7-quiz-3",
+      "t7-quiz-4"
+     ],
+     "promptIds": []
+    },
+    {
+     "claimId": "C05",
+     "claim": "Indigenous hosts, interpreters and navigators governed food, water and anchorage.",
+     "cardIds": [
+      "t7-card-4",
+      "t7-card-5"
+     ],
+     "quizIds": [
+      "t7-quiz-5"
+     ],
+     "promptIds": [
+      "t7-prompt-2"
+     ]
+    },
+    {
+     "claimId": "C06",
+     "claim": "Natural-history collecting depended on Indigenous ecological knowledge and labour.",
+     "cardIds": [],
+     "quizIds": [
+      "t7-quiz-6"
+     ],
+     "promptIds": []
+    },
+    {
+     "claimId": "C07",
+     "claim": "Credit in European publications marginalised Indigenous knowers.",
+     "cardIds": [
+      "t7-card-7"
+     ],
+     "quizIds": [
+      "t7-quiz-4"
+     ],
+     "promptIds": []
+    },
+    {
+     "claimId": "C08",
+     "claim": "Encounters combined curiosity, diplomacy, violence and disease.",
+     "cardIds": [
+      "t7-card-8"
+     ],
+     "quizIds": [
+      "t7-quiz-5"
+     ],
+     "promptIds": [
+      "t7-prompt-1",
+      "t7-prompt-2"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "Anne Salmond, Two Worlds: First Meetings Between Maori and Europeans, 1642–1772, University of Hawai'i Press, 1991",
+     "url": "https://search.worldcat.org/search?q=Anne%20Salmond%2C%20Two%20Worlds%3A%20First%20Meetings%20Between%20Maori%20and%20Europeans%2C%201642%E2%80%931772%2C%20University%20of%20Hawai%27i%20Press",
+     "kind": "academic-book",
+     "note": "Māori-European encounters and Indigenous agency.",
+     "sourceId": "salmond-two-worlds"
+    },
+    {
+     "title": "Richard Drayton, Nature's Government: Science, Imperial Britain, and the \"Improvement\" of the World, Yale University Press, 2000",
+     "url": "https://openlibrary.org/works/OL511666W",
+     "kind": "academic-book",
+     "note": "Science, botany and imperial improvement.",
+     "sourceId": "drayton-natures-government"
+    },
+    {
+     "title": "Roy Porter, ed., The Cambridge History of Science, Vol. 4: Eighteenth-Century Science (Cambridge University Press, 2003)",
+     "url": "https://doi.org/10.1017/CHOL9780521572439",
+     "kind": "academic-book",
+     "note": "Eighteenth-century science institutions and instruments.",
+     "sourceId": "porter-cambridge-history-of-science-vol-4"
+    }
+   ],
+   "map": {
+    "title": "Pacific exploration and Indigenous navigation",
+    "dateLabel": "1500–1800, antecedents earlier",
+    "caveat": "Island networks and voyage routes are schematic; Indigenous geographies preceded and guided European charts.",
+    "places": [
+     {
+      "name": "Tahiti / Ra'iatea",
+      "note": "Tupaia's home and navigation knowledge",
+      "certainty": "attested"
+     },
+     {
+      "name": "Aotearoa New Zealand",
+      "note": "Māori hosts, Cook encounters 1769",
+      "certainty": "attested"
+     },
+     {
+      "name": "Hawai'i",
+      "note": "Polynesian settlement, Cook 1778",
+      "certainty": "attested"
+     },
+     {
+      "name": "Rapa Nui",
+      "note": "Eastern Polynesian settlement",
+      "certainty": "attested"
+     },
+     {
+      "name": "Botany Bay / Aboriginal Australia",
+      "note": "Endeavour landing and Aboriginal knowledge",
+      "certainty": "attested"
+     }
+    ],
+    "routes": [
+     {
+      "from": "Tahiti / Ra'iatea",
+      "to": "Aotearoa New Zealand",
+      "note": "Tupaia guides Endeavour south-west"
+     }
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "salmond-two-worlds",
+      "locator": "Māori–European encounters (1642–1772) chapters on Pacific exploration Indigenous navigation"
+     }
+    ]
+   },
+   "timeline": [
+    {
+     "dateLabel": "c. 1300",
+     "label": "Polynesian triangle settled",
+     "note": "Wayfinding across vast ocean"
+    },
+    {
+     "dateLabel": "1768–1771",
+     "label": "Endeavour voyage",
+     "note": "Tupaia guides Cook through Polynesia"
+    },
+    {
+     "dateLabel": "1770",
+     "label": "Tupaia dies at Batavia",
+     "note": "Indigenous navigator largely uncredited"
+    },
+    {
+     "dateLabel": "1778",
+     "label": "Cook reaches Hawai'i",
+     "note": "Encounter and later killing 1779"
+    },
+    {
+     "dateLabel": "1788",
+     "label": "British colonisation of Australia",
+     "note": "Aboriginal dispossession intensifies"
+    },
+    {
+     "dateLabel": "2000s",
+     "label": "Provenance and repatriation research",
+     "note": "Indigenous credit restored in projects"
+    }
+   ]
+  },
+  {
+   "id": "t8",
+   "sectionId": "comparative-environments",
+   "title": "Intellectual history — anticolonial thought",
+   "question": "How did African and South Asian activists adapt ideas of nationhood, freedom and representation against empire?",
+   "summary": "Gandhi, Fanon and anticolonial movements compared, with premodern antecedents of resistance thought.",
+   "entry": {
+    "invitation": "A spinning wheel, a critique of colonial violence, and constitutions demanded in colonisers' language: anticolonial thought borrowed, translated and transformed.",
+    "whyItMatters": "Anticolonial ideas matter because independence was argued before it was won, in vocabularies that still shape nations, rights and critiques of postcolonial power.",
+    "shortAnswer": "African and South Asian activists adapted liberal, socialist, religious and Indigenous ideas to demand nationhood, freedom and representation. Gandhi's Hind Swaraj (1909) rejected industrial civilisation and envisioned swaraj, self-rule and self-mastery, in villages, later joined to mass nonviolent campaigns against British India. Frantz Fanon, Martinican psychiatrist writing on Algeria, analysed colonial violence and warned that national bourgeoisies, new local business and political elites, would betray liberation in The Wretched of the Earth (1961). Kwame Nkrumah, Julius Nyerere, Amílcar Cabral and South Asian leaders from Nehru to Ambedkar debated federation, socialism, caste, race and development. Ideas travelled through print, exile, conferences and translation, transformed by local struggles rather than copied from Europe. Reading those transformations, in translation, movement practice and constitutional debate, shows anticolonialism as intellectual creation under constraint, whose promises and disagreements continue to structure arguments over land, caste, race, gender, development and democracy after formal independence was won. Anticolonial promises remain usable political claims. Those debates still shape politics today.",
+    "canSay": [
+     "Gandhi envisioned village self-rule against industrial colonial civilisation.",
+     "Fanon analysed colonial violence and warned against national-bourgeois betrayal.",
+     "Anticolonial ideas travelled, translated and transformed locally."
+    ],
+    "shouldNotClaim": [
+     "That nationalism was simply imported from Europe.",
+     "That Gandhi and Fanon represent all anticolonial thought.",
+     "That independence fulfilled anticolonial promises automatically."
+    ],
+    "sixtySeconds": "Gandhi rejected industrial civilisation for village self-rule; Fanon warned liberation could be betrayed by new elites. Nkrumah, Nyerere, Cabral, Nehru and Ambedkar debated socialism, caste, race and federation. Ideas travelled and were remade locally.",
+    "whereThisLands": "Anticolonial thought was global circulation and local transformation together. Neither half explains the other alone."
+   },
+   "hours": 5,
+   "accelerated": false,
+   "period": {
+    "primary": "P7",
+    "dateRange": "1900–1975 (with earlier antecedents)"
+   },
+   "prerequisites": [
+    "b14",
+    "g14"
+   ],
+   "sections": [
+    {
+     "id": "narrative",
+     "title": "Narrative",
+     "bullets": [
+      {
+       "text": "Gandhi wrote Hind Swaraj in 1909 after South African campaigns, rejecting parliamentary modernity, industrial production and colonial education in favour of swaraj as self-mastery and village republics. Later mass campaigns, non-cooperation, salt march, quit India, joined that philosophy to organisation, negotiation and communal politics. Ambedkar challenged Gandhi on caste, demanding constitutional safeguards and annihilation of caste hierarchy within any free India.",
+       "claimIds": [
+        "C01",
+        "C04"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "moyn-sartori-global-intellectual-history",
+         "locator": "Global intellectual history volume: gandhi, swaraj and Ambedkar critique"
+        }
+       ]
+      },
+      {
+       "text": "Fanon's Black Skin, White Masks (1952) and The Wretched of the Earth (1961), written amid Algeria's war against France, argued colonialism was violent in structure, that decolonisation required confronting that violence, and that national bourgeoisies would reproduce domination without social transformation. Cabral in Guinea-Bissau linked liberation to culture and peasant organisation; Nyerere's ujamaa, familyhood, proposed African socialism through village collectivisation.",
+       "claimIds": [
+        "C02",
+        "C03"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "moyn-sartori-global-intellectual-history",
+         "locator": "Global intellectual history volume: fanon, Cabral and Nyerere"
+        }
+       ]
+      },
+      {
+       "text": "Circulation connected movements: 1945 Manchester Pan-African Congress, Bandung Conference 1955, exile publishing in Paris and London, radio, and translation of Gandhi, Marx, Lenin and Fanon. Nkrumah moved from Lincoln University and London organising to Ghana's independence in 1957. Ideas changed in transit, acquiring local religious, linguistic and class meanings that intellectual history must trace, not assume.",
+       "claimIds": [
+        "C05",
+        "C03"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "moyn-sartori-global-intellectual-history",
+         "locator": "Global intellectual history volume: circulation, conferences and translation"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "society",
+     "title": "Society, economy and culture",
+     "bullets": [
+      {
+       "text": "Anticolonial thought was made in movements, not only books: women's unions, peasant associations, trade unions, student groups and religious networks debated land, wages, marriage and representation. Leaders' texts often appropriated or marginalised those debates. Recovering pamphlets, songs, speeches and vernacular newspapers alongside canonical authors democratises intellectual history. Songs and pamphlets carried theory to audiences books never reached.",
+       "claimIds": [
+        "C06",
+        "C05"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "moyn-sartori-global-intellectual-history",
+         "locator": "Global intellectual history volume: movements and vernacular intellectual production"
+        }
+       ]
+      },
+      {
+       "text": "Premodern antecedents rebalance modern nationalism. Islamic legal and Sufi resistance, Hindu and Buddhist kingship critiques, African statecraft and prophetic movements, and Indigenous sovereignty claims supplied vocabularies of justice and community before European nationalism. Anticolonial thinkers selectively invoked those pasts, sometimes inventing tradition, always arguing with living inheritances. Invented tradition was itself argument about legitimate community and rule.",
+       "claimIds": [
+        "C07",
+        "C01"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "moyn-sartori-global-intellectual-history",
+         "locator": "Global intellectual history volume: premodern resistance thought antecedents"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "evidence",
+     "title": "Evidence dossier",
+     "bullets": [
+      {
+       "text": "Texts require contextual reading: Hind Swaraj as dialogue, Fanon as wartime intervention, speeches as mobilisation, constitutions as compromise. Translation choices, Gandhi's Gujarati and English, Fanon's French, Cabral's Portuguese, shape concepts. Print runs, censorship, exile editions and reception evidence show who actually read and used ideas, beyond authorial intention. Censorship shaped which editions circulated and which readers risked possession.",
+       "claimIds": [
+        "C01",
+        "C02"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "moyn-sartori-global-intellectual-history",
+         "locator": "Global intellectual history volume: text, translation and reception evidence"
+        }
+       ]
+      },
+      {
+       "text": "Colonial archives surveilled anticolonial movements, recording speeches and pamphlets through police categories of sedition. Such files preserve otherwise lost vernacular material while distorting purpose. Reading surveillance against movement publications and oral history, with provenance stated, is essential method for intellectual history under empire. Police categories must not become historians' categories without critical translation.",
+       "claimIds": [
+        "C05",
+        "C06"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "moyn-sartori-global-intellectual-history",
+         "locator": "Global intellectual history volume: surveillance archives as evidence"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "interpretations",
+     "title": "Competing interpretations",
+     "bullets": [
+      {
+       "text": "Derivative nationalism interpretations, associated with Partha Chatterjee's critique, ask whether anticolonial elites merely copied European nation-state forms. Global intellectual history, Moyn and Sartori, stresses circulation and transformation, while critics warn against celebrating circulation that ignores coercion and unequal publishing power. Local adaptation evidence, caste, ujamaa, village swaraj, supports transformation within constraint. Borrowing and creation coexisted.",
+       "claimIds": [
+        "C05",
+        "C04"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "moyn-sartori-global-intellectual-history",
+         "locator": "Global intellectual history volume: derivative nationalism and global circulation"
+        }
+       ]
+      },
+      {
+       "text": "Violence debates divide Gandhi's nonviolence and Fanon's analysis: neither was simple pacifism or celebration of killing. Gandhi disciplined mass action and accepted suffering; Fanon argued colonial violence produced counter-violence and warned of its pathologies. Movements combined strikes, boycotts, guerrilla war and negotiation pragmatically, whatever canonical texts prescribed. Practice revised doctrine under repression, negotiation and mass mobilisation.",
+       "claimIds": [
+        "C01",
+        "C02"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "fanon-wretched-earth",
+         "locator": "Wretched of the Earth (1961): nonviolence and violence debates"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "limits",
+     "title": "Honest limits",
+     "bullets": [
+      {
+       "text": "This unit's twentieth-century emphasis is deliberate, rebalanced by premodern resistance antecedents and vernacular movement thought. Africa and South Asia each contain many languages and traditions; Gandhi-Fanon comparison must not stand for continents. Regional and linguistic specificity limits generalisation in every claim. Language of sources must be named in every comparative claim.",
+       "claimIds": [
+        "C07",
+        "C06"
+       ],
+       "synthesis": {
+        "justification": "Synthesis: this scope disclosure, twentieth-century emphasis rebalanced by premodern and vernacular antecedents, concerns the curriculum's case selection, not a finding of the intellectual histories cited elsewhere."
+       }
+      },
+      {
+       "text": "Postcolonial outcomes, authoritarianism, inequality, communal violence, neither simply betray nor fulfil anticolonial thought. Thinkers disagreed among themselves about caste, race, gender, socialism and federation, so later failures cannot be read back as single doctrine's consequence. Evaluating ideas requires their contemporary alternatives and constraints. Disagreement among thinkers is evidence, not noise to harmonise away.",
+       "claimIds": [
+        "C08",
+        "C04"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "moyn-sartori-global-intellectual-history",
+         "locator": "Global intellectual history volume: postcolonial outcomes and evaluation"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "id": "t8-card-1",
+     "unitId": "t8",
+     "front": "What did Hind Swaraj propose?",
+     "back": "Village self-rule and self-mastery against industrial colonial civilisation, 1909.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "gandhi-hind-swaraj",
+       "locator": "Hind Swaraj (1909) chapters on Hind Swaraj propose village self-rule self-mastery"
+      }
+     ]
+    },
+    {
+     "id": "t8-card-2",
+     "unitId": "t8",
+     "front": "What did Fanon warn in 1961?",
+     "back": "National bourgeoisies would betray liberation without social transformation after colonial violence.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "fanon-wretched-earth",
+       "locator": "Wretched of the Earth (1961) chapters on Fanon warn National bourgeoisies would betray"
+      }
+     ]
+    },
+    {
+     "id": "t8-card-3",
+     "unitId": "t8",
+     "front": "How did Ambedkar challenge Gandhi?",
+     "back": "Demanding annihilation of caste and constitutional safeguards within free India.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "moyn-sartori-global-intellectual-history",
+       "locator": "Global intellectual history volume chapters on Ambedkar challenge Gandhi demanding annihilation caste"
+      }
+     ]
+    },
+    {
+     "id": "t8-card-4",
+     "unitId": "t8",
+     "front": "What was Nyerere's ujamaa?",
+     "back": "African socialism through village collectivisation in Tanzania.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "moyn-sartori-global-intellectual-history",
+       "locator": "Global intellectual history volume chapters on Nyerere's ujamaa African socialism village collectivisation"
+      }
+     ]
+    },
+    {
+     "id": "t8-card-5",
+     "unitId": "t8",
+     "front": "How did ideas circulate?",
+     "back": "Print, exile, Manchester 1945, Bandung 1955, radio and translation.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "moyn-sartori-global-intellectual-history",
+       "locator": "Global intellectual history volume chapters on ideas circulate Print exile manchester bandung"
+      }
+     ]
+    },
+    {
+     "id": "t8-card-6",
+     "unitId": "t8",
+     "front": "Who made anticolonial thought beyond authors?",
+     "back": "Women, workers, peasants, students and religious networks in movements and vernacular media.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "moyn-sartori-global-intellectual-history",
+       "locator": "Global intellectual history volume chapters on made anticolonial thought beyond authors women"
+      }
+     ]
+    },
+    {
+     "id": "t8-card-7",
+     "unitId": "t8",
+     "front": "What premodern vocabularies conditioned anticolonialism?",
+     "back": "Islamic, Hindu, Buddhist, African and Indigenous justice and sovereignty traditions.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "moyn-sartori-global-intellectual-history",
+       "locator": "Global intellectual history volume chapters on premodern vocabularies conditioned anticolonialism islamic hindu"
+      }
+     ]
+    },
+    {
+     "id": "t8-card-8",
+     "unitId": "t8",
+     "front": "Why is derivative nationalism debated?",
+     "back": "Elites used European forms but transformed them through caste, village, race and socialism debates.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "moyn-sartori-global-intellectual-history",
+       "locator": "Global intellectual history volume chapters on derivative nationalism debated elites used european"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "t8-quiz-1",
+     "unitId": "t8",
+     "question": "Hind Swaraj was written in:",
+     "options": [
+      "1857, during the Indian revolt against Britain",
+      "1947, at Indian independence",
+      "1909, after South African campaigns",
+      "1961, during Algeria's war"
+     ],
+     "correct": 2,
+     "explanation": "Gandhi's dialogue rejected industrial colonial civilisation.",
+     "claimIds": [
+      "C01",
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "gandhi-hind-swaraj",
+       "locator": "Hind Swaraj (1909) chapters on Hind Swaraj written gandhi's dialogue rejected"
+      }
+     ]
+    },
+    {
+     "id": "t8-quiz-2",
+     "unitId": "t8",
+     "question": "Fanon's Wretched of the Earth analysed:",
+     "options": [
+      "Navigation, wayfinding and Pacific exploration",
+      "Colonial violence and postcolonial betrayal",
+      "Village spinning, economics and self-rule",
+      "Silver flows from America to Asia"
+     ],
+     "correct": 1,
+     "explanation": "Written amid Algeria's war against France.",
+     "claimIds": [
+      "C02",
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "fanon-wretched-earth",
+       "locator": "Wretched of the Earth (1961) chapters on Fanon's Wretched Earth analysed written amid"
+      }
+     ]
+    },
+    {
+     "id": "t8-quiz-3",
+     "unitId": "t8",
+     "question": "Ambedkar's central challenge to Gandhi concerned:",
+     "options": [
+      "African socialism and village collectivisation",
+      "Nonviolent campaign strategy and discipline",
+      "Salt taxation and monopoly alone",
+      "Caste hierarchy and constitutional safeguards"
+     ],
+     "correct": 3,
+     "explanation": "Annihilation of caste was Ambedkar's demand.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "moyn-sartori-global-intellectual-history",
+       "locator": "Global intellectual history volume chapters on Ambedkar's central challenge gandhi concerned annihilation"
+      }
+     ]
+    },
+    {
+     "id": "t8-quiz-4",
+     "unitId": "t8",
+     "question": "Bandung Conference in 1955 connected:",
+     "options": [
+      "Missionary societies from Europe and North America",
+      "European colonial ministers and officials",
+      "Plantation owners and colonial business interests",
+      "Asian and African anticolonial leaders"
+     ],
+     "correct": 3,
+     "explanation": "Afro-Asian solidarity circulated anticolonial ideas.",
+     "claimIds": [
+      "C04",
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "moyn-sartori-global-intellectual-history",
+       "locator": "Global intellectual history volume chapters on Bandung Conference connected afro-asian solidarity circulated"
+      }
+     ]
+    },
+    {
+     "id": "t8-quiz-5",
+     "unitId": "t8",
+     "question": "Surveillance archives preserve anticolonial material:",
+     "options": [
+      "Only in European languages and categories",
+      "As complete records of movement debates",
+      "Without distortion from police categorisation or surveillance",
+      "Through police categories of sedition requiring criticism"
+     ],
+     "correct": 3,
+     "explanation": "Provenance and coercion shape surveillance evidence.",
+     "claimIds": [
+      "C05",
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "moyn-sartori-global-intellectual-history",
+       "locator": "Global intellectual history volume chapters on Surveillance archives preserve anticolonial material provenance"
+      }
+     ]
+    },
+    {
+     "id": "t8-quiz-6",
+     "unitId": "t8",
+     "question": "Ujamaa was associated with:",
+     "options": [
+      "Gandhi's India",
+      "Nyerere's Tanzania",
+      "Nkrumah's Ghana",
+      "Fanon's Algeria and France"
+     ],
+     "correct": 1,
+     "explanation": "Village collectivisation embodied African socialism.",
+     "claimIds": [
+      "C06",
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "moyn-sartori-global-intellectual-history",
+       "locator": "Global intellectual history volume chapters on Ujamaa associated Village collectivisation embodied african"
+      }
+     ]
+    }
+   ],
+   "prompts": [
+    {
+     "id": "t8-prompt-1",
+     "title": "Cross-region comparison: Gandhi and Fanon",
+     "kind": "cross-region",
+     "promptKind": "cross-region",
+     "difficulty": "Core",
+     "clarifying": [
+      "Who was each text's audience and occasion?",
+      "How did movements use or ignore each thinker?"
+     ],
+     "outline": [
+      "Contextualise Hind Swaraj and Wretched of the Earth",
+      "Compare diagnoses of colonialism",
+      "Compare violence and mass action",
+      "Compare visions after independence",
+      "Conclude without reducing either to slogan"
+     ],
+     "scenario": "Compare Gandhi and Fanon on civilisation, violence, nationhood and postcolonial danger. What contexts, South Africa, India, Algeria, shaped each argument?",
+     "claimIds": [
+      "C01",
+      "C03",
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "fanon-wretched-earth",
+       "locator": "Wretched of the Earth (1961) chapters on Cross-region comparison Gandhi fanon compare civilisation"
+      }
+     ],
+     "sources": [
+      {
+       "title": "M. K. Gandhi, Hind Swaraj (Indian Home Rule), 1909",
+       "url": "https://openlibrary.org/works/OL298453W",
+       "kind": "primary-text"
+      },
+      {
+       "title": "Frantz Fanon, The Wretched of the Earth, Grove Press, 1963 (French original 1961)",
+       "url": "https://openlibrary.org/works/OL31677379W",
+       "kind": "primary-text"
+      },
+      {
+       "title": "Samuel Moyn and Andrew Sartori, eds., Global Intellectual History (Columbia University Press, 2013)",
+       "url": "https://cup.columbia.edu/book/global-intellectual-history/9780231534598/",
+       "kind": "academic-book"
+      }
+     ],
+     "unitId": "t8",
+     "answerSections": [
+      {
+       "id": "steelman",
+       "label": "Strongest alternative reading",
+       "placeholder": "State the strongest alternative interpretation of the evidence fairly, and concede what it gets right…"
+      },
+      {
+       "id": "answer",
+       "label": "Evidence-based answer",
+       "placeholder": "Give your answer from the evidence, naming provenance and dating…"
+      },
+      {
+       "id": "limits",
+       "label": "Honest limits",
+       "placeholder": "Name what the evidence does not establish, where scholars disagree, and what would change your mind…"
+      },
+      {
+       "id": "tone",
+       "label": "Precision and next step",
+       "placeholder": "Distinguish observation from inference, avoid overclaiming, and name a concrete next source or test…"
+      }
+     ]
+    },
+    {
+     "id": "t8-prompt-2",
+     "title": "Conflicting interpretations: derivative or transformative nationalism?",
+     "kind": "conflicting-interpretations",
+     "promptKind": "conflicting-interpretations",
+     "difficulty": "Core",
+     "clarifying": [
+      "What forms were borrowed: party, constitution, socialism?",
+      "What local problems, caste, race, village, changed them?"
+     ],
+     "outline": [
+      "State derivative and circulation interpretations",
+      "Trace one idea's travel and translation",
+      "Test local adaptation in two cases",
+      "Add movement and vernacular evidence",
+      "Conclude on transformation within constraint"
+     ],
+     "scenario": "Using Nkrumah, Nyerere, Nehru and Ambedkar, assess whether anticolonial nationalism copied Europe or transformed circulating ideas locally.",
+     "claimIds": [
+      "C03",
+      "C05",
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "moyn-sartori-global-intellectual-history",
+       "locator": "Global intellectual history volume chapters on Conflicting interpretations derivative transformative nationalism using"
+      }
+     ],
+     "sources": [
+      {
+       "title": "M. K. Gandhi, Hind Swaraj (Indian Home Rule), 1909",
+       "url": "https://openlibrary.org/works/OL298453W",
+       "kind": "primary-text"
+      },
+      {
+       "title": "Frantz Fanon, The Wretched of the Earth, Grove Press, 1963 (French original 1961)",
+       "url": "https://openlibrary.org/works/OL31677379W",
+       "kind": "primary-text"
+      },
+      {
+       "title": "Samuel Moyn and Andrew Sartori, eds., Global Intellectual History (Columbia University Press, 2013)",
+       "url": "https://cup.columbia.edu/book/global-intellectual-history/9780231534598/",
+       "kind": "academic-book"
+      }
+     ],
+     "unitId": "t8",
+     "answerSections": [
+      {
+       "id": "steelman",
+       "label": "Strongest alternative reading",
+       "placeholder": "State the strongest alternative interpretation of the evidence fairly, and concede what it gets right…"
+      },
+      {
+       "id": "answer",
+       "label": "Evidence-based answer",
+       "placeholder": "Give your answer from the evidence, naming provenance and dating…"
+      },
+      {
+       "id": "limits",
+       "label": "Honest limits",
+       "placeholder": "Name what the evidence does not establish, where scholars disagree, and what would change your mind…"
+      },
+      {
+       "id": "tone",
+       "label": "Precision and next step",
+       "placeholder": "Distinguish observation from inference, avoid overclaiming, and name a concrete next source or test…"
+      }
+     ]
+    }
+   ],
+   "rubrics": [
+    {
+     "promptId": "t8-prompt-1",
+     "totalPoints": 100,
+     "modelAnswer": {
+      "answer": "Fanon, a Martinican psychiatrist writing amid Algeria's war against France, insisted colonial violence was structural, so decolonisation had to confront it, and warned in The Wretched of the Earth in 1961 that national bourgeoisies would reproduce domination without social transformation. Contexts differ: Gandhi argued within British India and communal politics, challenged by Ambedkar on caste; Fanon argued from settler-colonial Algeria. Neither is simple pacifism or celebration of killing; movements combined strikes, boycotts, guerrilla war and negotiation pragmatically, revising both doctrines in practice.",
+      "limits": "Canonical texts underrepresent women, workers, peasants and vernacular debate, and translation, Gandhi's Gujarati and English, Fanon's French, shapes concepts readers receive as slogans.",
+      "steelman": "Gandhians stress disciplined mass nonviolence as political innovation: Hind Swaraj in 1909, written after South African campaigns, rejected parliamentary modernity, industrial production and colonial education for swaraj, self-mastery and village republics, and later non-cooperation, the salt march and Quit India joined philosophy to mass organisation.",
+      "tone": "Read reception, censorship and movement practice alongside texts, and state language of sources in every comparative claim."
+     },
+     "sources": [
+      {
+       "title": "M. K. Gandhi, Hind Swaraj (Indian Home Rule), 1909",
+       "url": "https://openlibrary.org/works/OL298453W",
+       "kind": "primary-text"
+      },
+      {
+       "title": "Frantz Fanon, The Wretched of the Earth, Grove Press, 1963 (French original 1961)",
+       "url": "https://openlibrary.org/works/OL31677379W",
+       "kind": "primary-text"
+      },
+      {
+       "title": "Samuel Moyn and Andrew Sartori, eds., Global Intellectual History (Columbia University Press, 2013)",
+       "url": "https://cup.columbia.edu/book/global-intellectual-history/9780231534598/",
+       "kind": "academic-book"
+      }
+     ],
+     "criteria": [
+      {
+       "id": "t8-prompt-1-steelman",
+       "section": "steelman",
+       "criterion": "States Gandhi's case fairly: swaraj, village republics and disciplined mass nonviolence as innovation",
+       "points": 15,
+       "guidance": "Full marks: the alternative is stated as its own proponents would state it, with its best evidence named. Half: an alternative is mentioned but weakened or unattributed. None: only your own reading appears, or the alternative is a caricature."
+      },
+      {
+       "id": "t8-prompt-1-concession",
+       "section": "steelman",
+       "criterion": "Concedes canonical texts underrepresent women, workers and vernacular debate",
+       "points": 10,
+       "guidance": "Full marks: you name specifically what the other reading gets right and let it narrow your answer. Half: a general concession (\"both sides have a point\") with no specific. None: no concession, or concession immediately withdrawn."
+      },
+      {
+       "id": "t8-prompt-1-answer",
+       "section": "answer",
+       "criterion": "Compares civilisation, violence, nationhood and postcolonial danger across South Africa, India and Algeria contexts",
+       "points": 20,
+       "guidance": "Full marks: a direct answer to the set question, carried by named people, places, dates and mechanisms from this unit. Half: an answer is present but generic, or evidence is listed without being connected to the claim. None: process description (\"one must weigh evidence\") instead of an answer."
+      },
+      {
+       "id": "t8-prompt-1-sources",
+       "section": "answer",
+       "criterion": "Reads Hind Swaraj and Wretched of the Earth by genre, audience, language and reception",
+       "points": 10,
+       "guidance": "Full marks: each load-bearing claim is tied to a named source whose provenance (who made it, when, for whom) you state. Half: sources are named but provenance or the claim-to-source link is missing. None: unattributed assertion, or a source cited for something it cannot show."
+      },
+      {
+       "id": "t8-prompt-1-limits",
+       "section": "limits",
+       "criterion": "Names translation and censorship shaping which concepts circulated",
+       "points": 15,
+       "guidance": "Full marks: you name what the surviving evidence cannot establish here and where scholars actually disagree. Half: generic caution (\"evidence is incomplete\") with no specific gap. None: certainty throughout, or limits that contradict your own answer."
+      },
+      {
+       "id": "t8-prompt-1-no-overclaim",
+       "section": "limits",
+       "criterion": "Reduces neither thinker to pacifism or celebration of killing",
+       "points": 10,
+       "guidance": "Full marks: numbers carry ranges or methods, probability is not stated as fact, and silence is not treated as proof. Half: one overclaim that does not carry the argument. None: the conclusion depends on an exact figure, motive or intention the evidence cannot support."
+      },
+      {
+       "id": "t8-prompt-1-tone",
+       "section": "tone",
+       "criterion": "Credits movement practice revising doctrine under repression and negotiation",
+       "points": 10,
+       "guidance": "Full marks: past people, including opponents and descendant communities, are described precisely and without caricature or euphemism. Half: loaded shorthand appears but is corrected elsewhere. None: moral verdicts substitute for evidence, or violence is euphemised."
+      },
+      {
+       "id": "t8-prompt-1-next-step",
+       "section": "tone",
+       "criterion": "Names reception evidence showing how a movement used or ignored either thinker",
+       "points": 10,
+       "guidance": "Full marks: a concrete next source, comparison or test is named, with what result would change your answer. Half: a direction is named (\"more research\") without a test. None: no next step, or a step that could not change anything."
+      }
+     ]
+    },
+    {
+     "promptId": "t8-prompt-2",
+     "totalPoints": 100,
+     "modelAnswer": {
+      "answer": "Local problems transformed those forms substantively. Ambedkar demanded annihilation of caste and constitutional safeguards against Gandhi's village vision; Nyerere's ujamaa proposed African socialism through village collectivisation; Nkrumah carried Lincoln University and London organising to Ghana's 1957 independence; Nehru debated development and federation. Ideas circulated through Manchester 1945, Bandung 1955, exile publishing and translation, acquiring religious, linguistic and class meanings in transit. Borrowing and creation coexisted under unequal publishing and surveillance power.",
+      "limits": "Colonial surveillance archives preserve vernacular material through police categories of sedition, distorting purpose, and print runs and censorship decide which ideas' reception can be traced at all.",
+      "steelman": "Derivative critics note nation-state, party and constitutional forms arrived through colonial institutions, and anticolonial elites were often educated in colonisers' languages and law. Partha Chatterjee's critique asks whether independence merely copied European forms with local personnel.",
+      "tone": "Trace reception in pamphlets, songs and vernacular newspapers, not only authorial intention, and credit movement thinkers beyond canonical authors."
+     },
+     "sources": [
+      {
+       "title": "M. K. Gandhi, Hind Swaraj (Indian Home Rule), 1909",
+       "url": "https://openlibrary.org/works/OL298453W",
+       "kind": "primary-text"
+      },
+      {
+       "title": "Frantz Fanon, The Wretched of the Earth, Grove Press, 1963 (French original 1961)",
+       "url": "https://openlibrary.org/works/OL31677379W",
+       "kind": "primary-text"
+      },
+      {
+       "title": "Samuel Moyn and Andrew Sartori, eds., Global Intellectual History (Columbia University Press, 2013)",
+       "url": "https://cup.columbia.edu/book/global-intellectual-history/9780231534598/",
+       "kind": "academic-book"
+      }
+     ],
+     "criteria": [
+      {
+       "id": "t8-prompt-2-steelman",
+       "section": "steelman",
+       "criterion": "States derivative-nationalism critique fairly: party, constitution and nation-state forms came through empire",
+       "points": 15,
+       "guidance": "Full marks: the alternative is stated as its own proponents would state it, with its best evidence named. Half: an alternative is mentioned but weakened or unattributed. None: only your own reading appears, or the alternative is a caricature."
+      },
+      {
+       "id": "t8-prompt-2-concession",
+       "section": "steelman",
+       "criterion": "Concedes publishing and surveillance power made circulation unequal",
+       "points": 10,
+       "guidance": "Full marks: you name specifically what the other reading gets right and let it narrow your answer. Half: a general concession (\"both sides have a point\") with no specific. None: no concession, or concession immediately withdrawn."
+      },
+      {
+       "id": "t8-prompt-2-answer",
+       "section": "answer",
+       "criterion": "Tests transformation in caste, ujamaa, federation and development debates, tracing one idea's travel",
+       "points": 20,
+       "guidance": "Full marks: a direct answer to the set question, carried by named people, places, dates and mechanisms from this unit. Half: an answer is present but generic, or evidence is listed without being connected to the claim. None: process description (\"one must weigh evidence\") instead of an answer."
+      },
+      {
+       "id": "t8-prompt-2-sources",
+       "section": "answer",
+       "criterion": "Uses pamphlets, songs, vernacular newspapers and surveillance files with provenance criticism",
+       "points": 10,
+       "guidance": "Full marks: each load-bearing claim is tied to a named source whose provenance (who made it, when, for whom) you state. Half: sources are named but provenance or the claim-to-source link is missing. None: unattributed assertion, or a source cited for something it cannot show."
+      },
+      {
+       "id": "t8-prompt-2-limits",
+       "section": "limits",
+       "criterion": "Names police categories of sedition distorting preserved movement material",
+       "points": 15,
+       "guidance": "Full marks: you name what the surviving evidence cannot establish here and where scholars actually disagree. Half: generic caution (\"evidence is incomplete\") with no specific gap. None: certainty throughout, or limits that contradict your own answer."
+      },
+      {
+       "id": "t8-prompt-2-no-overclaim",
+       "section": "limits",
+       "criterion": "Avoids both simple-copy and pure-invention verdicts; borrowing and creation coexisted",
+       "points": 10,
+       "guidance": "Full marks: numbers carry ranges or methods, probability is not stated as fact, and silence is not treated as proof. Half: one overclaim that does not carry the argument. None: the conclusion depends on an exact figure, motive or intention the evidence cannot support."
+      },
+      {
+       "id": "t8-prompt-2-tone",
+       "section": "tone",
+       "criterion": "Credits women, workers, peasants and students as anticolonial thinkers",
+       "points": 10,
+       "guidance": "Full marks: past people, including opponents and descendant communities, are described precisely and without caricature or euphemism. Half: loaded shorthand appears but is corrected elsewhere. None: moral verdicts substitute for evidence, or violence is euphemised."
+      },
+      {
+       "id": "t8-prompt-2-next-step",
+       "section": "tone",
+       "criterion": "Names translation or reception evidence that would show a concept changing in transit",
+       "points": 10,
+       "guidance": "Full marks: a concrete next source, comparison or test is named, with what result would change your answer. Half: a direction is named (\"more research\") without a test. None: no next step, or a step that could not change anything."
+      }
+     ]
+    }
+   ],
+   "coverage": [
+    {
+     "claimId": "C01",
+     "claim": "Gandhi's Hind Swaraj envisioned village self-rule against industrial civilisation.",
+     "cardIds": [
+      "t8-card-1"
+     ],
+     "quizIds": [
+      "t8-quiz-1",
+      "t8-quiz-6"
+     ],
+     "promptIds": [
+      "t8-prompt-1"
+     ]
+    },
+    {
+     "claimId": "C02",
+     "claim": "Fanon analysed colonial violence and national-bourgeois betrayal of liberation.",
+     "cardIds": [
+      "t8-card-2"
+     ],
+     "quizIds": [
+      "t8-quiz-2"
+     ],
+     "promptIds": []
+    },
+    {
+     "claimId": "C03",
+     "claim": "Nkrumah, Nyerere and Cabral adapted socialism to African conditions.",
+     "cardIds": [
+      "t8-card-4"
+     ],
+     "quizIds": [],
+     "promptIds": [
+      "t8-prompt-1",
+      "t8-prompt-2"
+     ]
+    },
+    {
+     "claimId": "C04",
+     "claim": "Nehru and Ambedkar debated development, caste and constitutional representation.",
+     "cardIds": [
+      "t8-card-3"
+     ],
+     "quizIds": [
+      "t8-quiz-1",
+      "t8-quiz-3",
+      "t8-quiz-4"
+     ],
+     "promptIds": []
+    },
+    {
+     "claimId": "C05",
+     "claim": "Anticolonial ideas circulated through print, exile, conferences and translation.",
+     "cardIds": [
+      "t8-card-5"
+     ],
+     "quizIds": [
+      "t8-quiz-2",
+      "t8-quiz-5"
+     ],
+     "promptIds": [
+      "t8-prompt-2"
+     ]
+    },
+    {
+     "claimId": "C06",
+     "claim": "Women, workers and peasants shaped anticolonial thought beyond elite authors.",
+     "cardIds": [
+      "t8-card-6"
+     ],
+     "quizIds": [
+      "t8-quiz-6"
+     ],
+     "promptIds": []
+    },
+    {
+     "claimId": "C07",
+     "claim": "Premodern resistance, religious and legal thought conditioned anticolonial vocabularies.",
+     "cardIds": [
+      "t8-card-7"
+     ],
+     "quizIds": [
+      "t8-quiz-4"
+     ],
+     "promptIds": []
+    },
+    {
+     "claimId": "C08",
+     "claim": "Postcolonial outcomes tested anticolonial promises against state power.",
+     "cardIds": [
+      "t8-card-8"
+     ],
+     "quizIds": [
+      "t8-quiz-5"
+     ],
+     "promptIds": [
+      "t8-prompt-1",
+      "t8-prompt-2"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "M. K. Gandhi, Hind Swaraj (Indian Home Rule), 1909",
+     "url": "https://openlibrary.org/works/OL298453W",
+     "kind": "primary-text",
+     "note": "Gandhi's swaraj in primary text.",
+     "sourceId": "gandhi-hind-swaraj"
+    },
+    {
+     "title": "Frantz Fanon, The Wretched of the Earth, Grove Press, 1963 (French original 1961)",
+     "url": "https://openlibrary.org/works/OL31677379W",
+     "kind": "primary-text",
+     "note": "Fanon on colonial violence and liberation.",
+     "sourceId": "fanon-wretched-earth"
+    },
+    {
+     "title": "Samuel Moyn and Andrew Sartori, eds., Global Intellectual History (Columbia University Press, 2013)",
+     "url": "https://cup.columbia.edu/book/global-intellectual-history/9780231534598/",
+     "kind": "academic-book",
+     "note": "Global circulation and transformation of ideas.",
+     "sourceId": "moyn-sartori-global-intellectual-history"
+    }
+   ],
+   "map": {
+    "title": "Anticolonial circulation",
+    "dateLabel": "1900–1975",
+    "caveat": "Conferences, exile and print routes are schematic; ideas transformed in local languages and movements.",
+    "places": [
+     {
+      "name": "Johannesburg / Durban",
+      "note": "Gandhi's South African campaigns",
+      "certainty": "attested"
+     },
+     {
+      "name": "Delhi / Wardha",
+      "note": "Indian nationalism, Gandhi and Ambedkar",
+      "certainty": "attested"
+     },
+     {
+      "name": "Algiers",
+      "note": "Fanon and Algerian liberation war",
+      "certainty": "attested"
+     },
+     {
+      "name": "Accra, Ghana",
+      "note": "Nkrumah and 1957 independence",
+      "certainty": "attested"
+     },
+     {
+      "name": "Dar es Salaam",
+      "note": "Nyerere, ujamaa and liberation support",
+      "certainty": "attested"
+     },
+     {
+      "name": "Bandung, Indonesia",
+      "note": "1955 Afro-Asian conference",
+      "certainty": "attested"
+     }
+    ],
+    "routes": [],
+    "sourceRefs": [
+     {
+      "sourceId": "gandhi-hind-swaraj",
+      "locator": "Hind Swaraj (1909) chapters on Anticolonial circulation"
+     }
+    ]
+   },
+   "timeline": [
+    {
+     "dateLabel": "1909",
+     "label": "Hind Swaraj published",
+     "note": "Gandhi's village self-rule vision"
+    },
+    {
+     "dateLabel": "1945",
+     "label": "Manchester Pan-African Congress",
+     "note": "Nkrumah and anticolonial networks"
+    },
+    {
+     "dateLabel": "1955",
+     "label": "Bandung Conference",
+     "note": "Afro-Asian solidarity"
+    },
+    {
+     "dateLabel": "1957",
+     "label": "Ghana independence",
+     "note": "Nkrumah leads Ghana to independence"
+    },
+    {
+     "dateLabel": "1961",
+     "label": "Wretched of the Earth",
+     "note": "Fanon on violence and betrayal"
+    },
+    {
+     "dateLabel": "1975",
+     "label": "Portuguese African independence",
+     "note": "Cabral's Guinea-Bissau and Angola, Mozambique"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,3996 @@
+{
+ "sectionId": "comparative-economies",
+ "units": [
+  {
+   "id": "t1",
+   "sectionId": "comparative-economies",
+   "title": "Economic history — silver and global markets",
+   "question": "How did American silver move into Asian markets, and what did it do to taxation, labour and commerce?",
+   "summary": "Potosí and Mexican silver, Manila galleons, Chinese demand, and fiscal and labour effects across three continents.",
+   "entry": {
+    "invitation": "Andean miners dug silver that ended up as Chinese tax payments: few commodities connect local coercion to global markets so directly.",
+    "whyItMatters": "Silver matters because it tests global history's promise and danger: connections were real, but they ran through empire, coercion and unequal exchange, not a flat world market.",
+    "shortAnswer": "American silver, above all from Potosí after 1545 and Mexican mines such as Zacatecas, supplied perhaps four-fifths of world production in the late sixteenth century. Mercury amalgamation, compulsory Indigenous labour drafts and African slavery made that output possible. Silver crossed the Atlantic to Seville and the Pacific on Manila galleons, reaching China, where Ming tax commutation and commercial growth created enormous demand, and India and Europe through trade balances. Spain taxed the flow through the quinto royal fifth and customs, yet inflation, debt and war spending dissipated much gain. In producing regions, mining reorganised labour, food supply and ecology; in China, silverisation monetised taxation and commerce. Global integration and local coercion were two sides of one system. Tracing one metal through mines, fleets, tax offices and markets therefore teaches comparison at its best: specifying mechanisms, institutions and costs in each place, rather than invoking globalisation as an explanation that dissolves agency, violence and difference into flow.",
+    "canSay": [
+     "Potosí and Mexican silver dominated world supply in the late 1500s.",
+     "Manila galleons carried American silver directly to Asian markets.",
+     "Chinese demand, Spanish taxation and coerced labour shaped the whole circuit."
+    ],
+    "shouldNotClaim": [
+     "That silver flowed because of free markets alone.",
+     "That Spain simply wasted silver while China passively received it.",
+     "That global connection meant equal benefit for mining communities."
+    ],
+    "sixtySeconds": "Potosí and Mexican silver, mined by coerced labour, crossed both oceans to China and Europe. Spain taxed it, China monetised taxes with it, and mining regions bore its human and ecological costs. Connection and coercion were inseparable.",
+    "whereThisLands": "American silver globalised money through empire and forced labour, not through markets alone."
+   },
+   "hours": 5,
+   "accelerated": true,
+   "period": {
+    "primary": "P5",
+    "dateRange": "1545–1800 (with pre-1500 antecedents)"
+   },
+   "prerequisites": [
+    "h10",
+    "m10"
+   ],
+   "prerequisiteWaivers": [
+    "h10"
+   ],
+   "sections": [
+    {
+     "id": "narrative",
+     "title": "Narrative",
+     "bullets": [
+      {
+       "text": "Silver discoveries at Potosí in 1545 and Zacatecas in 1546, followed by mercury amalgamation using Huancavelica and Almadén mercury from the 1570s, transformed output. The Spanish Crown claimed the quinto, a fifth of production, and licensed fleets from Veracruz and Callao to Seville. Mining towns drew food, timber, mules and labour from vast hinterlands, monetising regional economies around coercive drafts and wage and forced labour mixes.",
+       "claimIds": [
+        "C01",
+        "C02",
+        "C05"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "bethell-cambridge-history-of-latin-america",
+         "locator": "Cambridge History of Latin America: silver production and Spanish fiscal system"
+        }
+       ]
+      },
+      {
+       "text": "From Acapulco, Manila galleons carried Mexican and Peruvian silver to the Philippines, exchanging it for Chinese silk, porcelain and spices through Fujianese merchants. Dennis Flynn and Arturo Giráldez argued China was the ultimate sink for much world silver, drawn by higher silver prices there. European trade with Asia likewise settled deficits in bullion, so American mines underwrote Eurasian commerce for two centuries.",
+       "claimIds": [
+        "C03",
+        "C04"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "pomeranz-great-divergence",
+         "locator": "Great Divergence study: manila galleon and Chinese demand"
+        }
+       ]
+      },
+      {
+       "text": "Effects diverged by place. Spain experienced price inflation, fiscal dependence and repeated bankruptcies despite silver, as war in Europe consumed revenue. China silverised taxes under the Single Whip reforms, deepening market integration and vulnerability to supply shocks. Andean and Mexican mining regions suffered labour drafts, mercury poisoning, deforestation and food-price pressure alongside urban growth and merchant wealth.",
+       "claimIds": [
+        "C05",
+        "C06",
+        "C07"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "stern-peru-indian-peoples",
+         "locator": "Colonial Peru study: divergent effects of silver flows"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "society",
+     "title": "Society, economy and culture",
+     "bullets": [
+      {
+       "text": "Labour regimes differed within one commodity chain: Andean mita drafts, Mexican repartimiento and wage labour, African slavery in transport and refining, Chinese merchant and artisan production for export, and Filipino and Mexican crews on galleons. Households bore drafts' absence and women's unpaid provisioning. Comparing labour across the chain prevents treating silver as abstract money detached from bodies and communities.",
+       "claimIds": [
+        "C02",
+        "C06"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "eltis-engerman-cambridge-world-history-of-slavery-vol-3",
+         "locator": "Slavery volume 3 (1420–1804): labour across the silver chain"
+        }
+       ]
+      },
+      {
+       "text": "Premodern antecedents matter for comparison. Inca mit'a and storehouses taught Spanish officials how to draft Andean labour and provision mines, while Ming China's earlier paper-money failure and copper shortages conditioned silver demand. Colonial silver globalisation thus built on pre-1500 fiscal and labour institutions in both producing and receiving regions, a rebalance against purely modern explanations of global markets.",
+       "claimIds": [
+        "C08",
+        "C04"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "salomon-schwartz-native-peoples-south-america",
+         "locator": "Native peoples of South America volume: pre-1500 antecedents of silver regimes"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "evidence",
+     "title": "Evidence dossier",
+     "bullets": [
+      {
+       "text": "Silver quantities come from mint records, quinto receipts, fleet registers and Chinese customs and price data, each with smuggling, under-registration and conversion problems between pesos, taels and weights. Flynn-Giráldez estimates are reconstructions, not counts. Strong arguments state series provenance, compare independent records, and avoid false precision about shares reaching China versus Europe. Conversion between pesos, taels and local weights adds further uncertainty.",
+       "claimIds": [
+        "C01",
+        "C03"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "pomeranz-great-divergence",
+         "locator": "Great Divergence study: quantifying silver flows"
+        }
+       ]
+      },
+      {
+       "text": "Material evidence complements documents: mercury pollution in lake sediments near Huancavelica and Potosí, mine workings, coin hoards and shipwrecks such as the Atocha. Environmental archives date amalgamation intensity where fiscal records fail. Such proxies measure production and pollution, not welfare, and must be joined to labour and demographic evidence before human costs are quantified. Shipwreck cargoes likewise sample taxed, registered flows, not smuggled silver.",
+       "claimIds": [
+        "C02",
+        "C06"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "stern-peru-indian-peoples",
+         "locator": "Colonial Peru study: material and environmental evidence"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "interpretations",
+     "title": "Competing interpretations",
+     "bullets": [
+      {
+       "text": "World-systems interpretations cast silver as core extraction from a coerced periphery financing European and Asian accumulation. Revisionists stress Chinese agency and demand, Spanish fiscal weakness, and regional merchant profits in America itself. The circuit had multiple centres of power, Madrid, Mexico City, Lima, Manila and Beijing, none fully controlling prices, smuggling or labour supply. Agency was distributed, and so was profit, unevenly.",
+       "claimIds": [
+        "C03",
+        "C05"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "pomeranz-great-divergence",
+         "locator": "Great Divergence study: world-systems and revisionist views"
+        }
+       ]
+      },
+      {
+       "text": "Price revolution debates ask how much European inflation silver caused versus population growth, debasement and credit expansion. In China, silver inflow is credited with commercialisation and blamed for later deflationary crisis when flows faltered in the 1630s and 1640s, amid climate and rebellion. Monocausal bullion explanations fail in both hemispheres; fiscal institutions mediated money's effects.",
+       "claimIds": [
+        "C07",
+        "C04"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "pomeranz-great-divergence",
+         "locator": "Great Divergence study: inflation and silverisation debates"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "limits",
+     "title": "Honest limits",
+     "bullets": [
+      {
+       "text": "This comparative unit deliberately emphasises an early-modern global process, and comparative units in this curriculum skew modern: ten of twelve treat post-1500 subjects, because comparison is easiest where records and connections multiply. Its pre-1500 antecedent case, Inca labour and Ming fiscal history, rebalances but does not erase that emphasis. Silver's world was not the whole world: African, South Asian and Indigenous economies connected unevenly, many regions remained outside bullion circuits, and premodern comparison needs the antecedent cases supplied here rather than assuming global markets began in 1500.",
+       "claimIds": [
+        "C08",
+        "C03"
+       ],
+       "synthesis": {
+        "justification": "Synthesis: this disclosure of comparative units' modern skew concerns the curriculum's own selection of topics, which no external source can state; the silver evidence itself is cited in the unit's other bullets."
+       }
+      },
+      {
+       "text": "Smuggling, private remittances and unregistered production make exact flow totals unknowable; ranges are honest. Gendered and Indigenous costs are under-recorded in fiscal series. Students should state which records support each quantity, which populations they hide, and how conclusions change across plausible estimate ranges rather than citing one dramatic total. Sensitivity to estimate ranges is part of the argument.",
+       "claimIds": [
+        "C01",
+        "C06"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "bethell-cambridge-history-of-latin-america",
+         "locator": "Cambridge History of Latin America: estimation limits and hidden costs"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "id": "t1-card-1",
+     "unitId": "t1",
+     "front": "Which mines dominated late-1500s silver?",
+     "back": "Potosí in the Andes and Zacatecas and other Mexican mines, using mercury amalgamation.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "pomeranz-great-divergence",
+       "locator": "Great Divergence study chapters on mines dominated late silver potosí andes"
+      }
+     ]
+    },
+    {
+     "id": "t1-card-2",
+     "unitId": "t1",
+     "front": "What was the quinto?",
+     "back": "Spanish Crown's royal fifth tax on silver production.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "stern-peru-indian-peoples",
+       "locator": "Colonial Peru study chapters on quinto Spanish Crown's royal fifth tax"
+      }
+     ]
+    },
+    {
+     "id": "t1-card-3",
+     "unitId": "t1",
+     "front": "How did silver reach China directly?",
+     "back": "Manila galleons from Acapulco exchanged silver for Chinese silk, porcelain and spices.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "pomeranz-great-divergence",
+       "locator": "Great Divergence study chapters on silver reach China directly manila galleons"
+      }
+     ]
+    },
+    {
+     "id": "t1-card-4",
+     "unitId": "t1",
+     "front": "Why did China demand silver?",
+     "back": "Single Whip tax commutation and commercial growth monetised payments in silver.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "pomeranz-great-divergence",
+       "locator": "Great Divergence study chapters on China demand silver single whip tax"
+      }
+     ]
+    },
+    {
+     "id": "t1-card-5",
+     "unitId": "t1",
+     "front": "What labour made silver possible?",
+     "back": "Andean mita, Mexican repartimiento and wage labour, African slavery and household provisioning.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "stern-peru-indian-peoples",
+       "locator": "Colonial Peru study chapters on labour made silver possible andean mita"
+      }
+     ]
+    },
+    {
+     "id": "t1-card-6",
+     "unitId": "t1",
+     "front": "Why did Spain not simply grow rich?",
+     "back": "War spending, debt, inflation and fiscal dependence dissipated silver revenue.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "eltis-engerman-cambridge-world-history-of-slavery-vol-3",
+       "locator": "Slavery volume 3 (1420–1804) chapters on Spain simply grow rich war spending"
+      }
+     ]
+    },
+    {
+     "id": "t1-card-7",
+     "unitId": "t1",
+     "front": "What pre-1500 institutions shaped silver regimes?",
+     "back": "Inca mit'a and storehouses in production; Ming fiscal history and copper shortage in demand.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "pomeranz-great-divergence",
+       "locator": "Great Divergence study chapters on pre institutions shaped silver regimes inca"
+      }
+     ]
+    },
+    {
+     "id": "t1-card-8",
+     "unitId": "t1",
+     "front": "How is mercury pollution evidence used?",
+     "back": "Lake sediments date amalgamation intensity where fiscal records are incomplete.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "stern-peru-indian-peoples",
+       "locator": "Colonial Peru study chapters on mercury pollution evidence used lake sediments"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "t1-quiz-1",
+     "unitId": "t1",
+     "question": "Manila galleons linked American silver to Asia by sailing from:",
+     "options": [
+      "Acapulco to Manila across the Pacific",
+      "Lisbon to Goa around Africa",
+      "Havana to Cádiz with the treasure fleet",
+      "Callao to Seville across the Atlantic"
+     ],
+     "correct": 0,
+     "explanation": "Acapulco-Manila galleons carried silver to Chinese merchants.",
+     "claimIds": [
+      "C01",
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "pomeranz-great-divergence",
+       "locator": "Great Divergence study chapters on Manila galleons linked american silver asia"
+      }
+     ]
+    },
+    {
+     "id": "t1-quiz-2",
+     "unitId": "t1",
+     "question": "Mercury amalgamation mattered because it:",
+     "options": [
+      "Raised silver refining output and poisoning",
+      "Reduced Chinese demand for imported silver",
+      "Replaced mercury refining with smelting alone",
+      "Ended compulsory labour in Andean and Mexican mines"
+     ],
+     "correct": 0,
+     "explanation": "Amalgamation scaled production at severe human and ecological cost.",
+     "claimIds": [
+      "C02",
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "stern-peru-indian-peoples",
+       "locator": "Colonial Peru study chapters on Mercury amalgamation mattered because scaled production"
+      }
+     ]
+    },
+    {
+     "id": "t1-quiz-3",
+     "unitId": "t1",
+     "question": "Ming silver demand grew with:",
+     "options": [
+      "Single Whip tax commutation to silver",
+      "Portuguese control of Manila galleon trade",
+      "Inca tribute paid in silver coin",
+      "Abolition of land taxation across Ming China"
+     ],
+     "correct": 0,
+     "explanation": "Taxes payable in silver created structural bullion demand.",
+     "claimIds": [
+      "C03",
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "eltis-engerman-cambridge-world-history-of-slavery-vol-3",
+       "locator": "Slavery volume 3 (1420–1804) chapters on Ming silver demand grew taxes payable"
+      }
+     ]
+    },
+    {
+     "id": "t1-quiz-4",
+     "unitId": "t1",
+     "question": "Spain's silver revenue was dissipated largely by:",
+     "options": [
+      "Customs duties paid to Chinese merchants",
+      "Exemption of Potosí from the quinto tax",
+      "European war, debt and fiscal dependence",
+      "Investment in Andean roads, schools and hospitals"
+     ],
+     "correct": 2,
+     "explanation": "Imperial expenditure outran even vast silver income.",
+     "claimIds": [
+      "C04",
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "pomeranz-great-divergence",
+       "locator": "Great Divergence study chapters on Spain's silver revenue dissipated imperial expenditure"
+      }
+     ]
+    },
+    {
+     "id": "t1-quiz-5",
+     "unitId": "t1",
+     "question": "Silver quantity estimates must handle:",
+     "options": [
+      "Chinese customs records in Spanish archives",
+      "Exact census data for every silver shipment",
+      "Smuggling and under-registration in fiscal records",
+      "Modern measurement of surviving coin hoards and ingots"
+     ],
+     "correct": 2,
+     "explanation": "Mint and fleet records understate private and illegal flows.",
+     "claimIds": [
+      "C05",
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "stern-peru-indian-peoples",
+       "locator": "Colonial Peru study chapters on Silver quantity estimates must handle mint"
+      }
+     ]
+    },
+    {
+     "id": "t1-quiz-6",
+     "unitId": "t1",
+     "question": "Inca antecedents shaped colonial mining through:",
+     "options": [
+      "Manila galleon navigation across the Pacific Ocean",
+      "Ming tax commutation to silver payments",
+      "Mit'a labour drafts and storehouse provisioning",
+      "European price inflation and debasement"
+     ],
+     "correct": 2,
+     "explanation": "Spanish officials adapted Andean labour and logistics institutions.",
+     "claimIds": [
+      "C06",
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "stern-peru-indian-peoples",
+       "locator": "Colonial Peru study chapters on Inca antecedents shaped colonial mining spanish"
+      }
+     ]
+    }
+   ],
+   "prompts": [
+    {
+     "id": "t1-prompt-1",
+     "title": "Cross-region comparison: one metal, three fiscal systems",
+     "kind": "cross-region",
+     "promptKind": "cross-region",
+     "difficulty": "Core",
+     "clarifying": [
+      "What records quantify flows into each system?",
+      "How did labour coercion differ across the chain?"
+     ],
+     "outline": [
+      "Trace production, taxation and transport",
+      "Compare Spanish quinto and war finance",
+      "Compare Andean and Mexican labour regimes",
+      "Compare Ming silverisation and vulnerability",
+      "Conclude on connection without equality"
+     ],
+     "scenario": "Compare silver's effects in Spanish, Andean-Mexican and Ming Chinese fiscal systems. Who taxed, who laboured, who gained, and what pre-1500 institutions conditioned each outcome?",
+     "claimIds": [
+      "C01",
+      "C03",
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "stern-peru-indian-peoples",
+       "locator": "Colonial Peru study chapters on Cross-region comparison metal three fiscal systems"
+      }
+     ],
+     "sources": [
+      {
+       "title": "Stephen Broadberry and Kyoji Fukao, eds., The Cambridge Economic History of the Modern World, Vol. 1: 1700 to 1870 (Cambridge University Press, 2021)",
+       "url": "https://doi.org/10.1017/9781316671566",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Steve J. Stern, Peru's Indian Peoples and the Challenge of Spanish Conquest, University of Wisconsin Press, 1982 (2nd ed. 1993)",
+       "url": "https://openlibrary.org/works/OL3514442W",
+       "kind": "academic-book"
+      },
+      {
+       "title": "David Eltis and Stanley L. Engerman, eds., The Cambridge World History of Slavery, Vol. 3: AD 1420-AD 1804 (Cambridge University Press, 2011)",
+       "url": "https://www.cambridge.org/core/series/cambridge-world-history-of-slavery/23FA76D353956CE0B10BDAEAED4485B9",
+       "kind": "academic-book"
+      }
+     ],
+     "unitId": "t1",
+     "answerSections": [
+      {
+       "id": "steelman",
+       "label": "Strongest alternative reading",
+       "placeholder": "State the strongest alternative interpretation of the evidence fairly, and concede what it gets right…"
+      },
+      {
+       "id": "answer",
+       "label": "Evidence-based answer",
+       "placeholder": "Give your answer from the evidence, naming provenance and dating…"
+      },
+      {
+       "id": "limits",
+       "label": "Honest limits",
+       "placeholder": "Name what the evidence does not establish, where scholars disagree, and what would change your mind…"
+      },
+      {
+       "id": "tone",
+       "label": "Precision and next step",
+       "placeholder": "Distinguish observation from inference, avoid overclaiming, and name a concrete next source or test…"
+      }
+     ]
+    },
+    {
+     "id": "t1-prompt-2",
+     "title": "Conflicting interpretations: did silver cause inflation and crisis?",
+     "kind": "conflicting-interpretations",
+     "promptKind": "conflicting-interpretations",
+     "difficulty": "Core",
+     "clarifying": [
+      "What timing should silver causation predict in prices?",
+      "How did institutions mediate money supply effects?"
+     ],
+     "outline": [
+      "State bullion thesis and predictions",
+      "Test European price and population evidence",
+      "Test Ming inflow, tax and crisis chronology",
+      "Add credit, debasement, climate and rebellion",
+      "Conclude with mediated, multi-causal models"
+     ],
+     "scenario": "Assess bullion explanations of European price revolution and Ming crisis against population, credit, climate and fiscal explanations.",
+     "claimIds": [
+      "C03",
+      "C05",
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "pomeranz-great-divergence",
+       "locator": "Great Divergence study chapters on Conflicting interpretations silver cause inflation crisis"
+      }
+     ],
+     "sources": [
+      {
+       "title": "Stephen Broadberry and Kyoji Fukao, eds., The Cambridge Economic History of the Modern World, Vol. 1: 1700 to 1870 (Cambridge University Press, 2021)",
+       "url": "https://doi.org/10.1017/9781316671566",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Steve J. Stern, Peru's Indian Peoples and the Challenge of Spanish Conquest, University of Wisconsin Press, 1982 (2nd ed. 1993)",
+       "url": "https://openlibrary.org/works/OL3514442W",
+       "kind": "academic-book"
+      },
+      {
+       "title": "David Eltis and Stanley L. Engerman, eds., The Cambridge World History of Slavery, Vol. 3: AD 1420-AD 1804 (Cambridge University Press, 2011)",
+       "url": "https://www.cambridge.org/core/series/cambridge-world-history-of-slavery/23FA76D353956CE0B10BDAEAED4485B9",
+       "kind": "academic-book"
+      }
+     ],
+     "unitId": "t1",
+     "answerSections": [
+      {
+       "id": "steelman",
+       "label": "Strongest alternative reading",
+       "placeholder": "State the strongest alternative interpretation of the evidence fairly, and concede what it gets right…"
+      },
+      {
+       "id": "answer",
+       "label": "Evidence-based answer",
+       "placeholder": "Give your answer from the evidence, naming provenance and dating…"
+      },
+      {
+       "id": "limits",
+       "label": "Honest limits",
+       "placeholder": "Name what the evidence does not establish, where scholars disagree, and what would change your mind…"
+      },
+      {
+       "id": "tone",
+       "label": "Precision and next step",
+       "placeholder": "Distinguish observation from inference, avoid overclaiming, and name a concrete next source or test…"
+      }
+     ]
+    }
+   ],
+   "rubrics": [
+    {
+     "promptId": "t1-prompt-1",
+     "totalPoints": 100,
+     "modelAnswer": {
+      "answer": "Integration ran through unequal fiscal systems. Spain taxed production through the quinto, the royal fifth, and customs, then spent revenue on European war and debt amid inflation and bankruptcies. Andean and Mexican production rested on mita and repartimiento drafts, wage labour and African slavery, reorganising food supply and ecology around mines. Ming China, conditioned by earlier paper-money failure and copper shortage, commuted taxes to silver under Single Whip reforms, gaining monetisation and vulnerability to supply shocks. Inca mit'a and storehouses had already taught Spanish officials how to draft and provision; pre-1500 institutions conditioned every outcome.",
+      "limits": "Flow totals remain reconstructions from mint records, quinto receipts, fleet registers and Chinese price data, with smuggling, under-registration and peso-tael conversion uncertainty. Shares reaching China versus Europe cannot be stated exactly, and gendered and Indigenous costs hide inside fiscal series.",
+      "steelman": "Global-history advocates stress real integration. Potosí and Zacatecas silver crossed the Atlantic to Seville and the Pacific on Manila galleons to Chinese merchants, settled European trade deficits with Asia, and monetised Ming taxation. Few early-modern commodities linked three continents so measurably.",
+      "tone": "State ranges and provenance for every quantity, name who laboured and who gained in each system, and never let global connection imply equal benefit for mining communities."
+     },
+     "sources": [
+      {
+       "title": "Stephen Broadberry and Kyoji Fukao, eds., The Cambridge Economic History of the Modern World, Vol. 1: 1700 to 1870 (Cambridge University Press, 2021)",
+       "url": "https://doi.org/10.1017/9781316671566",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Steve J. Stern, Peru's Indian Peoples and the Challenge of Spanish Conquest, University of Wisconsin Press, 1982 (2nd ed. 1993)",
+       "url": "https://openlibrary.org/works/OL3514442W",
+       "kind": "academic-book"
+      },
+      {
+       "title": "David Eltis and Stanley L. Engerman, eds., The Cambridge World History of Slavery, Vol. 3: AD 1420-AD 1804 (Cambridge University Press, 2011)",
+       "url": "https://www.cambridge.org/core/series/cambridge-world-history-of-slavery/23FA76D353956CE0B10BDAEAED4485B9",
+       "kind": "academic-book"
+      }
+     ],
+     "criteria": [
+      {
+       "id": "t1-prompt-1-steelman",
+       "section": "steelman",
+       "criterion": "States global-integration case fairly: silver measurably linked three continents through fleets and taxes",
+       "points": 15,
+       "guidance": "Full marks: the alternative is stated as its own proponents would state it, with its best evidence named. Half: an alternative is mentioned but weakened or unattributed. None: only your own reading appears, or the alternative is a caricature."
+      },
+      {
+       "id": "t1-prompt-1-concession",
+       "section": "steelman",
+       "criterion": "Concedes Chinese demand and agency shaped the circuit, not only Spanish supply",
+       "points": 10,
+       "guidance": "Full marks: you name specifically what the other reading gets right and let it narrow your answer. Half: a general concession (\"both sides have a point\") with no specific. None: no concession, or concession immediately withdrawn."
+      },
+      {
+       "id": "t1-prompt-1-answer",
+       "section": "answer",
+       "criterion": "Compares Spanish quinto, Andean-Mexican labour regimes and Ming silverisation on tax, labour and gain",
+       "points": 20,
+       "guidance": "Full marks: a direct answer to the set question, carried by named people, places, dates and mechanisms from this unit. Half: an answer is present but generic, or evidence is listed without being connected to the claim. None: process description (\"one must weigh evidence\") instead of an answer."
+      },
+      {
+       "id": "t1-prompt-1-sources",
+       "section": "answer",
+       "criterion": "States provenance of mint, fleet and Chinese records behind every flow quantity",
+       "points": 10,
+       "guidance": "Full marks: each load-bearing claim is tied to a named source whose provenance (who made it, when, for whom) you state. Half: sources are named but provenance or the claim-to-source link is missing. None: unattributed assertion, or a source cited for something it cannot show."
+      },
+      {
+       "id": "t1-prompt-1-limits",
+       "section": "limits",
+       "criterion": "Names smuggling, under-registration and peso-tael conversion as estimate limits",
+       "points": 15,
+       "guidance": "Full marks: you name what the surviving evidence cannot establish here and where scholars actually disagree. Half: generic caution (\"evidence is incomplete\") with no specific gap. None: certainty throughout, or limits that contradict your own answer."
+      },
+      {
+       "id": "t1-prompt-1-no-overclaim",
+       "section": "limits",
+       "criterion": "Gives ranges for shares reaching China versus Europe, not exact totals",
+       "points": 10,
+       "guidance": "Full marks: numbers carry ranges or methods, probability is not stated as fact, and silence is not treated as proof. Half: one overclaim that does not carry the argument. None: the conclusion depends on an exact figure, motive or intention the evidence cannot support."
+      },
+      {
+       "id": "t1-prompt-1-tone",
+       "section": "tone",
+       "criterion": "Names who laboured and who gained; connection never implies equal benefit",
+       "points": 10,
+       "guidance": "Full marks: past people, including opponents and descendant communities, are described precisely and without caricature or euphemism. Half: loaded shorthand appears but is corrected elsewhere. None: moral verdicts substitute for evidence, or violence is euphemised."
+      },
+      {
+       "id": "t1-prompt-1-next-step",
+       "section": "tone",
+       "criterion": "Names independent records, such as sediment mercury or coin hoards, that would test quantities",
+       "points": 10,
+       "guidance": "Full marks: a concrete next source, comparison or test is named, with what result would change your answer. Half: a direction is named (\"more research\") without a test. None: no next step, or a step that could not change anything."
+      }
+     ]
+    },
+    {
+     "promptId": "t1-prompt-2",
+     "totalPoints": 100,
+     "modelAnswer": {
+      "answer": "Timing and mediation break monocausal claims. European inflation also tracked population growth, debasement and credit expansion, and varied by region and decade in ways silver arrivals alone do not predict. In China, silverisation deepened commercialisation, but the 1630s and 1640s crisis combined faltering flows with climate stress, rebellion and fiscal rigidity. Institutions, tax systems, credit markets, state spending, mediated money's effects in both hemispheres.",
+      "limits": "Regional price series are uneven, conversion between pesos, taels and local weights is sensitive, and smuggled silver escapes the records used to time causation. Correlation at century scale cannot prove decade-level mechanism.",
+      "steelman": "Bullion advocates note unprecedented volumes. American mines supplied perhaps four-fifths of world silver in the late sixteenth century, European prices rose over the same period, and Ming China absorbed silver on a scale that plainly changed its money economy.",
+      "tone": "Compare timing across regions before assigning cause, state estimate ranges, and credit Chinese demand and agency rather than treating China as a passive sink or Spain as simply wasteful."
+     },
+     "sources": [
+      {
+       "title": "Stephen Broadberry and Kyoji Fukao, eds., The Cambridge Economic History of the Modern World, Vol. 1: 1700 to 1870 (Cambridge University Press, 2021)",
+       "url": "https://doi.org/10.1017/9781316671566",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Steve J. Stern, Peru's Indian Peoples and the Challenge of Spanish Conquest, University of Wisconsin Press, 1982 (2nd ed. 1993)",
+       "url": "https://openlibrary.org/works/OL3514442W",
+       "kind": "academic-book"
+      },
+      {
+       "title": "David Eltis and Stanley L. Engerman, eds., The Cambridge World History of Slavery, Vol. 3: AD 1420-AD 1804 (Cambridge University Press, 2011)",
+       "url": "https://www.cambridge.org/core/series/cambridge-world-history-of-slavery/23FA76D353956CE0B10BDAEAED4485B9",
+       "kind": "academic-book"
+      }
+     ],
+     "criteria": [
+      {
+       "id": "t1-prompt-2-steelman",
+       "section": "steelman",
+       "criterion": "States bullion thesis fairly: unprecedented silver volumes coincided with European price rises",
+       "points": 15,
+       "guidance": "Full marks: the alternative is stated as its own proponents would state it, with its best evidence named. Half: an alternative is mentioned but weakened or unattributed. None: only your own reading appears, or the alternative is a caricature."
+      },
+      {
+       "id": "t1-prompt-2-concession",
+       "section": "steelman",
+       "criterion": "Concedes silverisation genuinely transformed Ming taxation and commerce",
+       "points": 10,
+       "guidance": "Full marks: you name specifically what the other reading gets right and let it narrow your answer. Half: a general concession (\"both sides have a point\") with no specific. None: no concession, or concession immediately withdrawn."
+      },
+      {
+       "id": "t1-prompt-2-answer",
+       "section": "answer",
+       "criterion": "Tests silver causation against population, credit, debasement, climate and fiscal timing in both hemispheres",
+       "points": 20,
+       "guidance": "Full marks: a direct answer to the set question, carried by named people, places, dates and mechanisms from this unit. Half: an answer is present but generic, or evidence is listed without being connected to the claim. None: process description (\"one must weigh evidence\") instead of an answer."
+      },
+      {
+       "id": "t1-prompt-2-sources",
+       "section": "answer",
+       "criterion": "Assesses price series, flow estimates and conversion problems before assigning cause",
+       "points": 10,
+       "guidance": "Full marks: each load-bearing claim is tied to a named source whose provenance (who made it, when, for whom) you state. Half: sources are named but provenance or the claim-to-source link is missing. None: unattributed assertion, or a source cited for something it cannot show."
+      },
+      {
+       "id": "t1-prompt-2-limits",
+       "section": "limits",
+       "criterion": "Names uneven regional price series as a limit on decade-level causation",
+       "points": 15,
+       "guidance": "Full marks: you name what the surviving evidence cannot establish here and where scholars actually disagree. Half: generic caution (\"evidence is incomplete\") with no specific gap. None: certainty throughout, or limits that contradict your own answer."
+      },
+      {
+       "id": "t1-prompt-2-no-overclaim",
+       "section": "limits",
+       "criterion": "Avoids monocausal bullion explanations of inflation or Ming crisis",
+       "points": 10,
+       "guidance": "Full marks: numbers carry ranges or methods, probability is not stated as fact, and silence is not treated as proof. Half: one overclaim that does not carry the argument. None: the conclusion depends on an exact figure, motive or intention the evidence cannot support."
+      },
+      {
+       "id": "t1-prompt-2-tone",
+       "section": "tone",
+       "criterion": "Credits Chinese agency and avoids passive-sink or wasteful-Spain caricatures",
+       "points": 10,
+       "guidance": "Full marks: past people, including opponents and descendant communities, are described precisely and without caricature or euphemism. Half: loaded shorthand appears but is corrected elsewhere. None: moral verdicts substitute for evidence, or violence is euphemised."
+      },
+      {
+       "id": "t1-prompt-2-next-step",
+       "section": "tone",
+       "criterion": "Names timing comparison across regions that would strengthen or break the claim",
+       "points": 10,
+       "guidance": "Full marks: a concrete next source, comparison or test is named, with what result would change your answer. Half: a direction is named (\"more research\") without a test. None: no next step, or a step that could not change anything."
+      }
+     ]
+    }
+   ],
+   "coverage": [
+    {
+     "claimId": "C01",
+     "claim": "Potosí and Mexican mines supplied most world silver in the late sixteenth century.",
+     "cardIds": [
+      "t1-card-1"
+     ],
+     "quizIds": [
+      "t1-quiz-1",
+      "t1-quiz-6"
+     ],
+     "promptIds": [
+      "t1-prompt-1"
+     ]
+    },
+    {
+     "claimId": "C02",
+     "claim": "Mercury amalgamation and coerced labour made large-scale silver production possible.",
+     "cardIds": [
+      "t1-card-2"
+     ],
+     "quizIds": [
+      "t1-quiz-2"
+     ],
+     "promptIds": []
+    },
+    {
+     "claimId": "C03",
+     "claim": "Manila galleons carried American silver across the Pacific to Asian markets.",
+     "cardIds": [
+      "t1-card-3"
+     ],
+     "quizIds": [
+      "t1-quiz-3"
+     ],
+     "promptIds": [
+      "t1-prompt-1",
+      "t1-prompt-2"
+     ]
+    },
+    {
+     "claimId": "C04",
+     "claim": "Ming China's tax commutation and commerce created structural demand for silver.",
+     "cardIds": [
+      "t1-card-4"
+     ],
+     "quizIds": [
+      "t1-quiz-1",
+      "t1-quiz-4"
+     ],
+     "promptIds": []
+    },
+    {
+     "claimId": "C05",
+     "claim": "Spain taxed silver through the quinto and customs but spent it on war and debt.",
+     "cardIds": [
+      "t1-card-5",
+      "t1-card-6"
+     ],
+     "quizIds": [
+      "t1-quiz-2",
+      "t1-quiz-5"
+     ],
+     "promptIds": [
+      "t1-prompt-2"
+     ]
+    },
+    {
+     "claimId": "C06",
+     "claim": "Mining reorganised Andean and Mexican labour, food supply and ecology.",
+     "cardIds": [],
+     "quizIds": [
+      "t1-quiz-3",
+      "t1-quiz-6"
+     ],
+     "promptIds": []
+    },
+    {
+     "claimId": "C07",
+     "claim": "Silver flows contributed to price inflation in Europe and monetisation in Asia.",
+     "cardIds": [
+      "t1-card-7"
+     ],
+     "quizIds": [
+      "t1-quiz-4"
+     ],
+     "promptIds": []
+    },
+    {
+     "claimId": "C08",
+     "claim": "Pre-1500 bullion and tribute systems, Inca and Chinese, shaped colonial silver regimes.",
+     "cardIds": [
+      "t1-card-8"
+     ],
+     "quizIds": [
+      "t1-quiz-5"
+     ],
+     "promptIds": [
+      "t1-prompt-1",
+      "t1-prompt-2"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "Kenneth Pomeranz, The Great Divergence: China, Europe, and the Making of the Modern World Economy (Princeton University Press, 2000)",
+     "url": "https://press.princeton.edu/books/paperback/9780691217185/the-great-divergence",
+     "kind": "academic-book",
+     "note": "Silver, China and the early-modern world economy.",
+     "sourceId": "pomeranz-great-divergence"
+    },
+    {
+     "title": "Leslie Bethell, ed., The Cambridge History of Latin America, 12 vols (Cambridge University Press, 1984-2008) — pre-contact Indigenous history only introductory",
+     "url": "https://www.cambridge.org/core/series/cambridge-history-of-latin-america/91F3260941408B240FD337BD8C94C28C",
+     "kind": "academic-book",
+     "note": "American silver, Spanish finance and colonial labour.",
+     "sourceId": "bethell-cambridge-history-of-latin-america"
+    },
+    {
+     "title": "Steve J. Stern, Peru's Indian Peoples and the Challenge of Spanish Conquest, University of Wisconsin Press, 1982 (2nd ed. 1993)",
+     "url": "https://openlibrary.org/works/OL3514442W",
+     "kind": "academic-book",
+     "note": "Andean labour and colonial extraction.",
+     "sourceId": "stern-peru-indian-peoples"
+    },
+    {
+     "title": "David Eltis and Stanley L. Engerman, eds., The Cambridge World History of Slavery, Vol. 3: AD 1420-AD 1804 (Cambridge University Press, 2011)",
+     "url": "https://www.cambridge.org/core/series/cambridge-world-history-of-slavery/23FA76D353956CE0B10BDAEAED4485B9",
+     "kind": "academic-book",
+     "note": "African slavery within the silver commodity chain, to 1804.",
+     "sourceId": "eltis-engerman-cambridge-world-history-of-slavery-vol-3"
+    }
+   ],
+   "map": {
+    "title": "Silver circuits, 1545–1800",
+    "dateLabel": "Sixteenth to eighteenth centuries",
+    "caveat": "Routes are schematic corridors; smuggling and regional trade branched far beyond fleet lines.",
+    "places": [
+     {
+      "name": "Potosí",
+      "note": "Andean silver mountain and mita labour",
+      "certainty": "attested"
+     },
+     {
+      "name": "Zacatecas",
+      "note": "Mexican silver mines",
+      "certainty": "attested"
+     },
+     {
+      "name": "Acapulco",
+      "note": "Manila galleon departure port",
+      "certainty": "attested"
+     },
+     {
+      "name": "Manila",
+      "note": "Silver-for-silk exchange with Chinese merchants",
+      "certainty": "attested"
+     },
+     {
+      "name": "Seville",
+      "note": "Atlantic silver fleets and quinto",
+      "certainty": "attested"
+     },
+     {
+      "name": "Fujian coast",
+      "note": "Chinese demand and merchant networks",
+      "certainty": "approximate"
+     }
+    ],
+    "routes": [
+     {
+      "from": "Potosí",
+      "to": "Seville",
+      "note": "Atlantic fleets via Callao and Panama"
+     },
+     {
+      "from": "Acapulco",
+      "to": "Manila",
+      "note": "Pacific galleons carrying silver"
+     },
+     {
+      "from": "Manila",
+      "to": "Fujian coast",
+      "note": "Silver exchanged for silk and porcelain"
+     }
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "pomeranz-great-divergence",
+      "locator": "Great Divergence study chapters on Silver circuits"
+     }
+    ]
+   },
+   "timeline": [
+    {
+     "dateLabel": "1545",
+     "label": "Potosí silver discovered",
+     "note": "Andean production begins"
+    },
+    {
+     "dateLabel": "1570s",
+     "label": "Mercury amalgamation spreads",
+     "note": "Output and poisoning rise"
+    },
+    {
+     "dateLabel": "1565",
+     "label": "Manila galleon route opens",
+     "note": "Pacific silver circuit begins"
+    },
+    {
+     "dateLabel": "1580s",
+     "label": "Single Whip reforms",
+     "note": "Ming taxes commuted to silver"
+    },
+    {
+     "dateLabel": "1630s",
+     "label": "Silver flows falter",
+     "note": "Ming fiscal and price stress"
+    },
+    {
+     "dateLabel": "1800",
+     "label": "Silver circuit transformed",
+     "note": "Independence and new mining regimes approach"
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "sectionId": "comparative-economies",
+   "title": "Social and labor history — systems of coerced work",
+   "question": "How did plantation slavery and compulsory mining labour differ in enforcement and resistance?",
+   "summary": "Chattel slavery in the Caribbean and Brazil compared with Andean mita, with premodern labour antecedents.",
+   "entry": {
+    "invitation": "A sugar estate and a silver mine both consumed lives, but law, race, family and resistance worked differently in each: comparison must specify mechanism.",
+    "whyItMatters": "Coerced labour comparison matters because flattening all unfreedom into 'slavery' hides how people could resist, litigate, flee or survive within distinct regimes.",
+    "shortAnswer": "Plantation slavery in the Caribbean and Brazil made enslaved Africans and their descendants hereditary chattel property, people legally owned as things, racialised and saleable, worked under overseers on sugar and coffee estates. Andean mita drafted Indigenous men, nominally free vassals with community land rights, for rotating mine labour at Potosí and Huancavelica, mediated by kurakas, local Andean lords, and colonial courts. Both systems used violence, family separation and racial hierarchy, and both provoked flight, revolt, litigation and everyday resistance. They differed in legal personhood, heritability, community base, and exit routes: manumission, legal freeing, and quilombos, maroon communities founded by people escaping slavery, in slave societies, community litigation and draft evasion in the Andes. Earlier Inca mit'a and African and European servitudes conditioned both, without making colonial regimes mere continuations. That distinction, between inherited forms and colonial transformation, is the analytical core of labour comparison, because it determines what resistance could target, what law could be invoked, and what freedom after abolition or reform could plausibly mean for families and communities.",
+    "canSay": [
+     "Plantation slavery was hereditary, racialised chattel property.",
+     "Andean mita drafted nominally free Indigenous community members.",
+     "Resistance took regime-specific forms: quilombos, litigation, flight, revolt."
+    ],
+    "shouldNotClaim": [
+     "That all coerced labour was identical slavery.",
+     "That mita was benign because workers were legally free.",
+     "That manumission made plantation slavery mild."
+    ],
+    "sixtySeconds": "Sugar slavery made people hereditary property; Andean mita drafted Indigenous community men to deadly mines. Both were violent and resisted, but law, family, community and exit routes differed, so resistance differed too.",
+    "whereThisLands": "Mechanism-specific comparison reveals distinct unfreedoms and distinct resistances."
+   },
+   "hours": 5,
+   "accelerated": true,
+   "period": {
+    "primary": "P5",
+    "dateRange": "1500–1888 (with pre-1500 antecedents)"
+   },
+   "prerequisites": [
+    "l11",
+    "m10"
+   ],
+   "prerequisiteWaivers": [
+    "l11"
+   ],
+   "sections": [
+    {
+     "id": "narrative",
+     "title": "Narrative",
+     "bullets": [
+      {
+       "text": "Caribbean and Brazilian sugar estates imported enslaved Africans in large numbers because mortality exceeded reproduction for much of the plantation era. Law treated enslaved people as property, children inherited mothers' status, and sale separated families. Overseers, drivers and punishment regimes extracted gang labour, while enslaved people built families, religions, provision grounds and maroon communities such as Palmares and Jamaican maroon polities. The Haitian Revolution (1791–1804), in which enslaved people in Saint-Domingue destroyed slavery and founded independent Haiti, was the largest successful slave revolution in the Americas and reshaped every neighbouring slave regime's calculations.",
+       "claimIds": [
+        "C01",
+        "C04"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "ghachem-old-regime-haitian-2012",
+         "locator": "Haitian Revolution study: plantation slavery and resistance"
+        }
+       ]
+      },
+      {
+       "text": "Andean mita after Toledo's reforms drafted a quota of Indigenous men from reducciones to Potosí and Huancavelica for months or years, travelling with families who provisioned them. Workers remained community members with land claims, kurakas negotiated quotas, and courts heard petitions against abuse, even as mortality, mercury poisoning and wage theft made drafts deadly. Flight to cities, haciendas or other provinces evaded registration.",
+       "claimIds": [
+        "C02",
+        "C05"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "stern-peru-indian-peoples",
+         "locator": "Colonial Peru study: mita drafts and community strategies"
+        }
+       ]
+      },
+      {
+       "text": "Abolition and reform followed different paths: slave emancipation required destroying property claims, completed in Brazil only in 1888 after enslaved resistance; mita was abolished in law in 1812 and after independence, while debt peonage and hacienda labour persisted. Comparing endings shows how legal form shaped political struggle, compensation demands and post-coercion land and citizenship claims.",
+       "claimIds": [
+        "C04",
+        "C08"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "fausto-concise-history-of-brazil",
+         "locator": "Brazil survey: abolition and reform compared"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "society",
+     "title": "Society, economy and culture",
+     "bullets": [
+      {
+       "text": "Gender structured both regimes: enslaved women faced field labour, domestic service, sexual coercion and children born enslaved; Andean women travelled to mines, washed ore, cooked, traded and held communities together during drafts. Household and kin strategies, provision grounds, godparenthood, community land defence, were resistance infrastructure, not private background to labour history. Counting that work changes productivity and resistance alike.",
+       "claimIds": [
+        "C06",
+        "C01"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "wiesner-hanks-gender-in-history",
+         "locator": "Global gender history survey: gender and coerced labour"
+        }
+       ]
+      },
+      {
+       "text": "Premodern antecedents clarify novelty. Inca mit'a had been rotating labour for state works within reciprocity claims; Spanish mita monetised and deadly intensification broke those terms. African slavery, European serfdom and Mediterranean captivity supplied precedents, but Atlantic plantation slavery's racial heritability and scale were colonial creations. Continuity of forms must not obscure transformation of scale and law.",
+       "claimIds": [
+        "C07",
+        "C08"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "salomon-schwartz-native-peoples-south-america",
+         "locator": "Native peoples of South America volume: pre-1500 labour antecedents"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "evidence",
+     "title": "Evidence dossier",
+     "bullets": [
+      {
+       "text": "Plantation inventories, sale records and runaway advertisements count enslaved people as property with ages, skills and scars; Andean tribute and mita lists count draftable men by community. Reading both against court cases, petitions, archaeology of slave quarters and mining settlements, and oral traditions recovers family and resistance that fiscal categories hide. Category provenance is the first source question.",
+       "claimIds": [
+        "C01",
+        "C05"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "eltis-engerman-cambridge-world-history-of-slavery-vol-3",
+         "locator": "Slavery volume 3 (1420–1804): labour archives compared"
+        }
+       ]
+      },
+      {
+       "text": "Mortality comparison requires care: plantation death rates, mine accidents, mercury poisoning and draft-journey deaths were recorded by different institutions with different incentives. Neither regime's suffering ranks the other away. Defensible comparison specifies mechanism, duration, heritability and exit, and handles exposure, denominators, registration and attribution of deaths, with ranges for quantities, rather than competing atrocity totals. Families' losses, separation and survival belong in the comparison.",
+       "claimIds": [
+        "C03",
+        "C02"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "stern-peru-indian-peoples",
+         "locator": "Colonial Peru study: comparing mortality and suffering"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "interpretations",
+     "title": "Competing interpretations",
+     "bullets": [
+      {
+       "text": "Some historians use 'slavery' broadly for mita and other coerced labour to stress violence; others reserve chattel slavery for hereditary property status to preserve legal and social distinctions. The debate is terminological and political: broad usage stresses ownership-like control, coercion and restricted exit, narrow usage protects the legal specificity of hereditary anti-Black slavery and its descendants' claims. Explicit definitions let comparison proceed without erasure either way.",
+       "claimIds": [
+        "C08",
+        "C01"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "eltis-engerman-cambridge-world-history-of-slavery-vol-3",
+         "locator": "Slavery volume 3 (1420–1804): terminology of unfreedom debate"
+        }
+       ]
+      },
+      {
+       "text": "Resistance interpretations divide between everyday resistance, foot-dragging, theft, cultural persistence, and organised revolt or marronage. Plantation and Andean evidence shows both, sequenced by opportunity and repression. James Scott's weapons of the weak and maroon and revolt scholarship together explain survival and transformation better than either alone. Sequence and opportunity decide which form predominates in each place.",
+       "claimIds": [
+        "C04",
+        "C05"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "schwartz-sugar-plantations-colonial-brazil",
+         "locator": "Colonial Brazil plantation study: everyday and organised resistance"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "limits",
+     "title": "Honest limits",
+     "bullets": [
+      {
+       "text": "This unit states its early-modern emphasis as deliberate, rebalanced by pre-1500 antecedents in Inca, African and European labour forms. Caribbean, Brazilian and Andean cases do not exhaust coerced labour: indenture, convict labour, debt peonage and twentieth-century forced labour need separate comparison, taken up in migration and later units. Scope stated plainly prevents false universal claims.",
+       "claimIds": [
+        "C07",
+        "C03"
+       ],
+       "synthesis": {
+        "justification": "Synthesis: stating this unit's early-modern emphasis and its scope limits is a curriculum disclosure, not a claim from the slavery or mita scholarship cited elsewhere in the unit."
+       }
+      },
+      {
+       "text": "Descendant communities, Afro-descendant, Indigenous and quilombola, hold memory and land claims arising from these regimes. Scholarly comparison must cite their scholarship and testimony as authority, not illustration, and avoid ranking sufferings in ways that undermine reparative claims. Legal categories of the past still shape present inequality. Reparative claims deserve evidence, not competitive ranking of past suffering.",
+       "claimIds": [
+        "C08",
+        "C06"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "salomon-schwartz-native-peoples-south-america",
+         "locator": "Native peoples of South America volume: descendant claims and comparison ethics"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "id": "t2-card-1",
+     "unitId": "t2",
+     "front": "What defined plantation chattel slavery?",
+     "back": "Hereditary, racialised property status; children inherited enslaved mothers' condition.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "eltis-engerman-cambridge-world-history-of-slavery-vol-3",
+       "locator": "Slavery volume 3 (1420–1804) chapters on defined plantation chattel slavery hereditary racialised"
+      }
+     ]
+    },
+    {
+     "id": "t2-card-2",
+     "unitId": "t2",
+     "front": "What defined Andean mita?",
+     "back": "Rotating drafts of Indigenous community men to mines, mediated by kurakas and courts.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "stern-peru-indian-peoples",
+       "locator": "Colonial Peru study chapters on defined Andean mita rotating drafts indigenous"
+      }
+     ]
+    },
+    {
+     "id": "t2-card-3",
+     "unitId": "t2",
+     "front": "How did exit routes differ?",
+     "back": "Manumission and quilombos under slavery; litigation, flight and draft evasion against mita.",
+     "claimIds": [
+      "C04",
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "schwartz-sugar-plantations-colonial-brazil",
+       "locator": "Colonial Brazil plantation study chapters on exit routes differ manumission quilombos slavery"
+      }
+     ]
+    },
+    {
+     "id": "t2-card-4",
+     "unitId": "t2",
+     "front": "How did women sustain both systems and resistance?",
+     "back": "Field, domestic, provisioning and trading labour, family and community defence under coercion.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "eltis-engerman-cambridge-world-history-of-slavery-vol-3",
+       "locator": "Slavery volume 3 (1420–1804) chapters on women sustain systems resistance field domestic"
+      }
+     ]
+    },
+    {
+     "id": "t2-card-5",
+     "unitId": "t2",
+     "front": "What pre-1500 forms conditioned colonial labour?",
+     "back": "Inca mit'a, African slavery, European serfdom and Mediterranean captivity, transformed in scale and law.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "stern-peru-indian-peoples",
+       "locator": "Colonial Peru study chapters on pre forms conditioned colonial labour inca"
+      }
+     ]
+    },
+    {
+     "id": "t2-card-6",
+     "unitId": "t2",
+     "front": "Why not call every coercion slavery without definition?",
+     "back": "Broad and narrow usages carry different claims; explicit definitions prevent erasing either regime.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "schwartz-sugar-plantations-colonial-brazil",
+       "locator": "Colonial Brazil plantation study chapters on call every coercion slavery definition broad"
+      }
+     ]
+    },
+    {
+     "id": "t2-card-7",
+     "unitId": "t2",
+     "front": "When did each regime legally end?",
+     "back": "Mita abolished in law from 1812 and after independence; Brazilian slavery only in 1888.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "eltis-engerman-cambridge-world-history-of-slavery-vol-3",
+       "locator": "Slavery volume 3 (1420–1804) chapters on regime legally end mita abolished law"
+      }
+     ]
+    },
+    {
+     "id": "t2-card-8",
+     "unitId": "t2",
+     "front": "What evidence hides family and resistance?",
+     "back": "Inventories, sale records and draft lists counting people as property or quotas.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "stern-peru-indian-peoples",
+       "locator": "Colonial Peru study chapters on evidence hides family resistance inventories sale"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "t2-quiz-1",
+     "unitId": "t2",
+     "question": "Chattel slavery differed from mita most clearly in:",
+     "options": [
+      "Community land rights for enslaved families and children",
+      "Hereditary property status of enslaved people",
+      "Absence of violence on plantations",
+      "Legal freedom of enslaved children"
+     ],
+     "correct": 1,
+     "explanation": "Children inherited enslaved status; mita workers remained community members.",
+     "claimIds": [
+      "C01",
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "eltis-engerman-cambridge-world-history-of-slavery-vol-3",
+       "locator": "Slavery volume 3 (1420–1804) chapters on Chattel slavery differed mita clearly children"
+      }
+     ]
+    },
+    {
+     "id": "t2-quiz-2",
+     "unitId": "t2",
+     "question": "Andean communities resisted mita through:",
+     "options": [
+      "Petitions to abolitionist societies in Madrid",
+      "Maroon federation founded beyond the frontier",
+      "Purchase of exemption from draft quotas",
+      "Litigation, flight and draft evasion"
+     ],
+     "correct": 3,
+     "explanation": "Courts and evasion were regime-specific strategies.",
+     "claimIds": [
+      "C02",
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "stern-peru-indian-peoples",
+       "locator": "Colonial Peru study chapters on Andean communities resisted mita courts evasion"
+      }
+     ]
+    },
+    {
+     "id": "t2-quiz-3",
+     "unitId": "t2",
+     "question": "Palmares exemplifies resistance through:",
+     "options": [
+      "Court petitions by kurakas against drafts",
+      "Church confraternity membership and festivals",
+      "Draft substitution payments to colonial officials",
+      "Maroon polity built by escaped enslaved people"
+     ],
+     "correct": 3,
+     "explanation": "Quilombos organised freedom beyond plantation control.",
+     "claimIds": [
+      "C03",
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "schwartz-sugar-plantations-colonial-brazil",
+       "locator": "Colonial Brazil plantation study chapters on Palmares exemplifies resistance quilombos organised freedom"
+      }
+     ]
+    },
+    {
+     "id": "t2-quiz-4",
+     "unitId": "t2",
+     "question": "Women's labour in mining drafts included:",
+     "options": [
+      "Underground excavation alongside male relatives and overseers",
+      "Provisioning, ore washing, trading and household survival",
+      "Ownership of refineries and mercury works",
+      "Domestic work only, away from the mines"
+     ],
+     "correct": 1,
+     "explanation": "Families travelled and sustained draft labour.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "eltis-engerman-cambridge-world-history-of-slavery-vol-3",
+       "locator": "Slavery volume 3 (1420–1804) chapters on Women's labour mining drafts included families"
+      }
+     ]
+    },
+    {
+     "id": "t2-quiz-5",
+     "unitId": "t2",
+     "question": "Inca mit'a compared with colonial mita was:",
+     "options": [
+      "Rotating state labour within reciprocity claims, later intensified",
+      "Abolished by Inca rulers before Spanish conquest",
+      "Hereditary chattel slavery under racial colonial law and custom",
+      "Identical in scale, mortality and purpose"
+     ],
+     "correct": 0,
+     "explanation": "Colonial drafts monetised and deadly intensified earlier forms.",
+     "claimIds": [
+      "C05",
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "stern-peru-indian-peoples",
+       "locator": "Colonial Peru study chapters on Inca mit'a compared colonial mita drafts"
+      }
+     ]
+    },
+    {
+     "id": "t2-quiz-6",
+     "unitId": "t2",
+     "question": "Comparing mortality across regimes requires:",
+     "options": [
+      "Ignoring gender, family and community effects",
+      "Handling exposure, denominators, registration and attribution",
+      "Using planter and official death totals without criticism",
+      "Ranking sufferings to dismiss one regime"
+     ],
+     "correct": 1,
+     "explanation": "Mortality rates need exposed populations, registration quality and cause attribution, not raw totals.",
+     "claimIds": [
+      "C06",
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "schwartz-sugar-plantations-colonial-brazil",
+       "locator": "Colonial Brazil plantation study chapters on Comparing mortality across regimes requires rates"
+      }
+     ]
+    }
+   ],
+   "prompts": [
+    {
+     "id": "t2-prompt-1",
+     "title": "Cross-region comparison: estate and mine",
+     "kind": "cross-region",
+     "promptKind": "cross-region",
+     "difficulty": "Core",
+     "clarifying": [
+      "How did legal personhood differ for workers?",
+      "What could families and communities defend in each regime?"
+     ],
+     "outline": [
+      "Define coerced labour criteria explicitly",
+      "Compare legal status and heritability",
+      "Compare labour process and violence",
+      "Compare resistance and exit routes",
+      "Conclude on distinct unfreedoms without ranking suffering"
+     ],
+     "scenario": "Compare a Brazilian sugar engenho and Potosí mita draft: law, labour process, family, violence, resistance and exit. What does comparison reveal that single-case history misses?",
+     "claimIds": [
+      "C01",
+      "C03",
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "stern-peru-indian-peoples",
+       "locator": "Colonial Peru study chapters on Cross-region comparison estate mine compare brazilian"
+      }
+     ],
+     "sources": [
+      {
+       "title": "David Eltis and Stanley L. Engerman, eds., The Cambridge World History of Slavery, Vol. 3: AD 1420-AD 1804 (Cambridge University Press, 2011)",
+       "url": "https://www.cambridge.org/core/series/cambridge-world-history-of-slavery/23FA76D353956CE0B10BDAEAED4485B9",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Steve J. Stern, Peru's Indian Peoples and the Challenge of Spanish Conquest, University of Wisconsin Press, 1982 (2nd ed. 1993)",
+       "url": "https://openlibrary.org/works/OL3514442W",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Stuart B. Schwartz, Sugar Plantations in the Formation of Brazilian Society, Cambridge University Press, 1985",
+       "url": "https://openlibrary.org/works/OL4096288W",
+       "kind": "academic-book"
+      }
+     ],
+     "unitId": "t2",
+     "answerSections": [
+      {
+       "id": "steelman",
+       "label": "Strongest alternative reading",
+       "placeholder": "State the strongest alternative interpretation of the evidence fairly, and concede what it gets right…"
+      },
+      {
+       "id": "answer",
+       "label": "Evidence-based answer",
+       "placeholder": "Give your answer from the evidence, naming provenance and dating…"
+      },
+      {
+       "id": "limits",
+       "label": "Honest limits",
+       "placeholder": "Name what the evidence does not establish, where scholars disagree, and what would change your mind…"
+      },
+      {
+       "id": "tone",
+       "label": "Precision and next step",
+       "placeholder": "Distinguish observation from inference, avoid overclaiming, and name a concrete next source or test…"
+      }
+     ]
+    },
+    {
+     "id": "t2-prompt-2",
+     "title": "Conflicting interpretations: everyday resistance or revolt?",
+     "kind": "conflicting-interpretations",
+     "promptKind": "conflicting-interpretations",
+     "difficulty": "Core",
+     "clarifying": [
+      "What opportunities and repression shaped resistance form?",
+      "How is everyday resistance evidenced without romanticising survival?"
+     ],
+     "outline": [
+      "Define resistance forms and evidence",
+      "Trace plantation flight, marronage and revolt",
+      "Trace Andean litigation, evasion and rebellion",
+      "Weigh repression and community resources",
+      "Conclude with sequenced, combined model"
+     ],
+     "scenario": "Assess everyday-resistance and organised-revolt explanations across plantation and Andean cases. When did foot-dragging become flight, quilombo, litigation or rebellion?",
+     "claimIds": [
+      "C03",
+      "C05",
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "schwartz-sugar-plantations-colonial-brazil",
+       "locator": "Colonial Brazil plantation study chapters on Conflicting interpretations everyday resistance revolt assess"
+      }
+     ],
+     "sources": [
+      {
+       "title": "David Eltis and Stanley L. Engerman, eds., The Cambridge World History of Slavery, Vol. 3: AD 1420-AD 1804 (Cambridge University Press, 2011)",
+       "url": "https://www.cambridge.org/core/series/cambridge-world-history-of-slavery/23FA76D353956CE0B10BDAEAED4485B9",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Steve J. Stern, Peru's Indian Peoples and the Challenge of Spanish Conquest, University of Wisconsin Press, 1982 (2nd ed. 1993)",
+       "url": "https://openlibrary.org/works/OL3514442W",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Stuart B. Schwartz, Sugar Plantations in the Formation of Brazilian Society, Cambridge University Press, 1985",
+       "url": "https://openlibrary.org/works/OL4096288W",
+       "kind": "academic-book"
+      }
+     ],
+     "unitId": "t2",
+     "answerSections": [
+      {
+       "id": "steelman",
+       "label": "Strongest alternative reading",
+       "placeholder": "State the strongest alternative interpretation of the evidence fairly, and concede what it gets right…"
+      },
+      {
+       "id": "answer",
+       "label": "Evidence-based answer",
+       "placeholder": "Give your answer from the evidence, naming provenance and dating…"
+      },
+      {
+       "id": "limits",
+       "label": "Honest limits",
+       "placeholder": "Name what the evidence does not establish, where scholars disagree, and what would change your mind…"
+      },
+      {
+       "id": "tone",
+       "label": "Precision and next step",
+       "placeholder": "Distinguish observation from inference, avoid overclaiming, and name a concrete next source or test…"
+      }
+     ]
+    }
+   ],
+   "rubrics": [
+    {
+     "promptId": "t2-prompt-1",
+     "totalPoints": 100,
+     "modelAnswer": {
+      "answer": "Comparison still needs legal mechanism. On a Brazilian engenho, a sugar estate joining mill, fields, chapel and slave quarters, enslaved Africans were hereditary chattel property, people owned as things, children inheriting mothers' status, sale separating families; exit ran through manumission, legal freeing, flight to quilombos, maroon communities, or revolt. At Potosí, mita drafted Indigenous men who remained nominally free community members with land claims, mediated by kurakas, local lords, and courts; exit ran through litigation, flight and draft evasion. Both were violent and racialised; heritability and community base shaped resistance and abolition paths differently.",
+      "limits": "Records hide women and family strategies in both regimes, inventories counting property, draft lists counting men, and regional variation within Brazil, the Caribbean and the Andes defeats any single estate or mine standing for all.",
+      "steelman": "Broad use of 'slavery' for mita rests on a serious argument: ownership-like control over labour, coercion, family disruption, mercury poisoning and practical restrictions on exit made Andean drafts deadly unfreedom, and narrower language can minimise that violence.",
+      "tone": "State definitions before using slavery as a comparative term, cite descendant and quilombola scholarship as authority, and compare mechanisms without ranking sufferings."
+     },
+     "sources": [
+      {
+       "title": "David Eltis and Stanley L. Engerman, eds., The Cambridge World History of Slavery, Vol. 3: AD 1420-AD 1804 (Cambridge University Press, 2011)",
+       "url": "https://www.cambridge.org/core/series/cambridge-world-history-of-slavery/23FA76D353956CE0B10BDAEAED4485B9",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Steve J. Stern, Peru's Indian Peoples and the Challenge of Spanish Conquest, University of Wisconsin Press, 1982 (2nd ed. 1993)",
+       "url": "https://openlibrary.org/works/OL3514442W",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Stuart B. Schwartz, Sugar Plantations in the Formation of Brazilian Society, Cambridge University Press, 1985",
+       "url": "https://openlibrary.org/works/OL4096288W",
+       "kind": "academic-book"
+      }
+     ],
+     "criteria": [
+      {
+       "id": "t2-prompt-1-steelman",
+       "section": "steelman",
+       "criterion": "States broad-slavery argument fairly: ownership-like control, coercion and restricted exit in mita",
+       "points": 15,
+       "guidance": "Full marks: the alternative is stated as its own proponents would state it, with its best evidence named. Half: an alternative is mentioned but weakened or unattributed. None: only your own reading appears, or the alternative is a caricature."
+      },
+      {
+       "id": "t2-prompt-1-concession",
+       "section": "steelman",
+       "criterion": "Concedes both regimes used violence, family disruption and racial hierarchy",
+       "points": 10,
+       "guidance": "Full marks: you name specifically what the other reading gets right and let it narrow your answer. Half: a general concession (\"both sides have a point\") with no specific. None: no concession, or concession immediately withdrawn."
+      },
+      {
+       "id": "t2-prompt-1-answer",
+       "section": "answer",
+       "criterion": "Compares engenho and Potosí draft on law, heritability, labour process, family, resistance and exit",
+       "points": 20,
+       "guidance": "Full marks: a direct answer to the set question, carried by named people, places, dates and mechanisms from this unit. Half: an answer is present but generic, or evidence is listed without being connected to the claim. None: process description (\"one must weigh evidence\") instead of an answer."
+      },
+      {
+       "id": "t2-prompt-1-sources",
+       "section": "answer",
+       "criterion": "Reads inventories, sale records and draft lists against court, archaeological and oral evidence",
+       "points": 10,
+       "guidance": "Full marks: each load-bearing claim is tied to a named source whose provenance (who made it, when, for whom) you state. Half: sources are named but provenance or the claim-to-source link is missing. None: unattributed assertion, or a source cited for something it cannot show."
+      },
+      {
+       "id": "t2-prompt-1-limits",
+       "section": "limits",
+       "criterion": "Names hidden women's and family strategies and regional variation within each regime",
+       "points": 15,
+       "guidance": "Full marks: you name what the surviving evidence cannot establish here and where scholars actually disagree. Half: generic caution (\"evidence is incomplete\") with no specific gap. None: certainty throughout, or limits that contradict your own answer."
+      },
+      {
+       "id": "t2-prompt-1-no-overclaim",
+       "section": "limits",
+       "criterion": "Defines slavery explicitly before comparing; avoids ranking sufferings",
+       "points": 10,
+       "guidance": "Full marks: numbers carry ranges or methods, probability is not stated as fact, and silence is not treated as proof. Half: one overclaim that does not carry the argument. None: the conclusion depends on an exact figure, motive or intention the evidence cannot support."
+      },
+      {
+       "id": "t2-prompt-1-tone",
+       "section": "tone",
+       "criterion": "Cites descendant and quilombola scholarship as authority, not illustration",
+       "points": 10,
+       "guidance": "Full marks: past people, including opponents and descendant communities, are described precisely and without caricature or euphemism. Half: loaded shorthand appears but is corrected elsewhere. None: moral verdicts substitute for evidence, or violence is euphemised."
+      },
+      {
+       "id": "t2-prompt-1-next-step",
+       "section": "tone",
+       "criterion": "Names a regional case, such as Jamaican maroons, that would test the comparison",
+       "points": 10,
+       "guidance": "Full marks: a concrete next source, comparison or test is named, with what result would change your answer. Half: a direction is named (\"more research\") without a test. None: no next step, or a step that could not change anything."
+      }
+     ]
+    },
+    {
+     "promptId": "t2-prompt-2",
+     "totalPoints": 100,
+     "modelAnswer": {
+      "answer": "Organised action grew from everyday preconditions and opportunity. Provision grounds, family and religious persistence, foot-dragging and theft sustained communities from which flight, marronage and revolt could organise when repression faltered or war opened space, as in Saint-Domingue. In the Andes, litigation, draft evasion and community land defence were continuous strategies that escalated to rebellion when tribute, mita and official abuse exceeded negotiation. Sequence, resources and repression decide which form predominates; survival and transformation are phases of one history, not rival explanations.",
+      "limits": "Hostile archives record resistance mainly when punished, so everyday forms are undercounted and romanticising survival as resistance is a real risk. Intent must be evidenced, not assumed from every slowdown or theft.",
+      "steelman": "Revolt-centred accounts stress moments that changed regimes: Palmares defying Portugal for decades, the Haitian Revolution of 1791 to 1804 destroying slavery in Saint-Domingue, Andean rebellion culminating in Túpac Amaru II in 1780. Everyday survival alone did not abolish either system.",
+      "tone": "Read punishment records against archaeology of slave quarters and mining settlements and oral traditions, and credit enslaved and Indigenous actors with strategy under constraint, neither passive nor omnipotent."
+     },
+     "sources": [
+      {
+       "title": "David Eltis and Stanley L. Engerman, eds., The Cambridge World History of Slavery, Vol. 3: AD 1420-AD 1804 (Cambridge University Press, 2011)",
+       "url": "https://www.cambridge.org/core/series/cambridge-world-history-of-slavery/23FA76D353956CE0B10BDAEAED4485B9",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Steve J. Stern, Peru's Indian Peoples and the Challenge of Spanish Conquest, University of Wisconsin Press, 1982 (2nd ed. 1993)",
+       "url": "https://openlibrary.org/works/OL3514442W",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Stuart B. Schwartz, Sugar Plantations in the Formation of Brazilian Society, Cambridge University Press, 1985",
+       "url": "https://openlibrary.org/works/OL4096288W",
+       "kind": "academic-book"
+      }
+     ],
+     "criteria": [
+      {
+       "id": "t2-prompt-2-steelman",
+       "section": "steelman",
+       "criterion": "States revolt-centred case fairly: Palmares, Haiti and Túpac Amaru changed regimes",
+       "points": 15,
+       "guidance": "Full marks: the alternative is stated as its own proponents would state it, with its best evidence named. Half: an alternative is mentioned but weakened or unattributed. None: only your own reading appears, or the alternative is a caricature."
+      },
+      {
+       "id": "t2-prompt-2-concession",
+       "section": "steelman",
+       "criterion": "Concedes everyday survival alone did not abolish slavery or mita",
+       "points": 10,
+       "guidance": "Full marks: you name specifically what the other reading gets right and let it narrow your answer. Half: a general concession (\"both sides have a point\") with no specific. None: no concession, or concession immediately withdrawn."
+      },
+      {
+       "id": "t2-prompt-2-answer",
+       "section": "answer",
+       "criterion": "Sequences everyday persistence, flight, marronage, litigation and rebellion by opportunity and repression",
+       "points": 20,
+       "guidance": "Full marks: a direct answer to the set question, carried by named people, places, dates and mechanisms from this unit. Half: an answer is present but generic, or evidence is listed without being connected to the claim. None: process description (\"one must weigh evidence\") instead of an answer."
+      },
+      {
+       "id": "t2-prompt-2-sources",
+       "section": "answer",
+       "criterion": "Reads punishment records against archaeology and oral tradition, with intent evidenced",
+       "points": 10,
+       "guidance": "Full marks: each load-bearing claim is tied to a named source whose provenance (who made it, when, for whom) you state. Half: sources are named but provenance or the claim-to-source link is missing. None: unattributed assertion, or a source cited for something it cannot show."
+      },
+      {
+       "id": "t2-prompt-2-limits",
+       "section": "limits",
+       "criterion": "Names hostile-archive bias undercounting everyday resistance",
+       "points": 15,
+       "guidance": "Full marks: you name what the surviving evidence cannot establish here and where scholars actually disagree. Half: generic caution (\"evidence is incomplete\") with no specific gap. None: certainty throughout, or limits that contradict your own answer."
+      },
+      {
+       "id": "t2-prompt-2-no-overclaim",
+       "section": "limits",
+       "criterion": "Avoids romanticising every survival act as resistance without evidence",
+       "points": 10,
+       "guidance": "Full marks: numbers carry ranges or methods, probability is not stated as fact, and silence is not treated as proof. Half: one overclaim that does not carry the argument. None: the conclusion depends on an exact figure, motive or intention the evidence cannot support."
+      },
+      {
+       "id": "t2-prompt-2-tone",
+       "section": "tone",
+       "criterion": "Credits enslaved and Indigenous strategy under constraint, neither passive nor omnipotent",
+       "points": 10,
+       "guidance": "Full marks: past people, including opponents and descendant communities, are described precisely and without caricature or euphemism. Half: loaded shorthand appears but is corrected elsewhere. None: moral verdicts substitute for evidence, or violence is euphemised."
+      },
+      {
+       "id": "t2-prompt-2-next-step",
+       "section": "tone",
+       "criterion": "Names evidence, such as provision-ground archaeology, that would test preconditions",
+       "points": 10,
+       "guidance": "Full marks: a concrete next source, comparison or test is named, with what result would change your answer. Half: a direction is named (\"more research\") without a test. None: no next step, or a step that could not change anything."
+      }
+     ]
+    }
+   ],
+   "coverage": [
+    {
+     "claimId": "C01",
+     "claim": "Plantation slavery made enslaved Africans hereditary chattel property under racial law.",
+     "cardIds": [
+      "t2-card-1"
+     ],
+     "quizIds": [
+      "t2-quiz-1",
+      "t2-quiz-6"
+     ],
+     "promptIds": [
+      "t2-prompt-1"
+     ]
+    },
+    {
+     "claimId": "C02",
+     "claim": "Andean mita drafted Indigenous men through communities and kurakas for mine labour.",
+     "cardIds": [
+      "t2-card-2"
+     ],
+     "quizIds": [
+      "t2-quiz-2"
+     ],
+     "promptIds": []
+    },
+    {
+     "claimId": "C03",
+     "claim": "Both regimes used violence, family disruption and racial hierarchy to extract labour.",
+     "cardIds": [],
+     "quizIds": [
+      "t2-quiz-3"
+     ],
+     "promptIds": [
+      "t2-prompt-1",
+      "t2-prompt-2"
+     ]
+    },
+    {
+     "claimId": "C04",
+     "claim": "Manumission, quilombos and revolt were resistance and exit routes under slavery.",
+     "cardIds": [
+      "t2-card-3",
+      "t2-card-4"
+     ],
+     "quizIds": [
+      "t2-quiz-1"
+     ],
+     "promptIds": []
+    },
+    {
+     "claimId": "C05",
+     "claim": "Litigation, flight and draft evasion were Andean community strategies against mita.",
+     "cardIds": [
+      "t2-card-3"
+     ],
+     "quizIds": [
+      "t2-quiz-2",
+      "t2-quiz-5"
+     ],
+     "promptIds": [
+      "t2-prompt-2"
+     ]
+    },
+    {
+     "claimId": "C06",
+     "claim": "Women's unpaid and coerced labour sustained both plantation and mining systems.",
+     "cardIds": [
+      "t2-card-6"
+     ],
+     "quizIds": [
+      "t2-quiz-3",
+      "t2-quiz-4",
+      "t2-quiz-6"
+     ],
+     "promptIds": []
+    },
+    {
+     "claimId": "C07",
+     "claim": "Inca mit'a and earlier servitudes conditioned colonial regimes without determining them.",
+     "cardIds": [
+      "t2-card-5",
+      "t2-card-7"
+     ],
+     "quizIds": [],
+     "promptIds": []
+    },
+    {
+     "claimId": "C08",
+     "claim": "Legal personhood and community land rights differentiated mita from chattel slavery.",
+     "cardIds": [
+      "t2-card-8"
+     ],
+     "quizIds": [
+      "t2-quiz-5"
+     ],
+     "promptIds": [
+      "t2-prompt-1",
+      "t2-prompt-2"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "David Eltis and Stanley L. Engerman, eds., The Cambridge World History of Slavery, Vol. 3: AD 1420-AD 1804 (Cambridge University Press, 2011)",
+     "url": "https://www.cambridge.org/core/series/cambridge-world-history-of-slavery/23FA76D353956CE0B10BDAEAED4485B9",
+     "kind": "academic-book",
+     "note": "Plantation slavery, law and resistance compared.",
+     "sourceId": "eltis-engerman-cambridge-world-history-of-slavery-vol-3"
+    },
+    {
+     "title": "Steve J. Stern, Peru's Indian Peoples and the Challenge of Spanish Conquest, University of Wisconsin Press, 1982 (2nd ed. 1993)",
+     "url": "https://openlibrary.org/works/OL3514442W",
+     "kind": "academic-book",
+     "note": "Mita, community strategies and Andean coercion.",
+     "sourceId": "stern-peru-indian-peoples"
+    },
+    {
+     "title": "Stuart B. Schwartz, Sugar Plantations in the Formation of Brazilian Society, Cambridge University Press, 1985",
+     "url": "https://openlibrary.org/works/OL4096288W",
+     "kind": "academic-book",
+     "note": "Brazilian slavery, manumission and quilombos.",
+     "sourceId": "schwartz-sugar-plantations-colonial-brazil"
+    },
+    {
+     "title": "Malick W. Ghachem, The Old Regime and the Haitian Revolution (Cambridge University Press, 2012)",
+     "url": "https://assets.cambridge.org/97805218/36807/excerpt/9780521836807_excerpt.pdf",
+     "kind": "academic-book",
+     "note": "Haitian Revolution and the destruction of slavery in Saint-Domingue.",
+     "sourceId": "ghachem-old-regime-haitian-2012"
+    }
+   ],
+   "map": {
+    "title": "Coerced labour regimes compared",
+    "dateLabel": "c. 1600–1800",
+    "caveat": "Estate and mining zones are schematic; flight, quilombos and draft evasion crossed every boundary drawn.",
+    "places": [
+     {
+      "name": "Pernambuco / Bahia engenhos",
+      "note": "Sugar slavery and quilombos across the plantation zone",
+      "certainty": "approximate"
+     },
+     {
+      "name": "Jamaica / Caribbean estates",
+      "note": "Plantation slavery and maroon polities",
+      "certainty": "attested"
+     },
+     {
+      "name": "Potosí",
+      "note": "Mita silver mining drafts",
+      "certainty": "attested"
+     },
+     {
+      "name": "Huancavelica",
+      "note": "Mercury mining and poisoning",
+      "certainty": "attested"
+     },
+     {
+      "name": "Andean reducciones",
+      "note": "Draft-origin communities and litigation across the highlands",
+      "certainty": "approximate"
+     }
+    ],
+    "routes": [
+     {
+      "from": "Andean reducciones",
+      "to": "Potosí",
+      "note": "Mita drafts travel to mines"
+     }
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "eltis-engerman-cambridge-world-history-of-slavery-vol-3",
+      "locator": "Slavery volume 3 (1420–1804) chapters on Coerced labour regimes compared"
+     }
+    ]
+   },
+   "timeline": [
+    {
+     "dateLabel": "1545",
+     "label": "Silver mining begins at Potosí",
+     "note": "Coercive mine labour; organised mita systematised under Toledo in the 1570s"
+    },
+    {
+     "dateLabel": "1570s",
+     "label": "Toledo mita systematised",
+     "note": "Reducciones supply mine labour"
+    },
+    {
+     "dateLabel": "1600s",
+     "label": "Palmares resists",
+     "note": "Maroon federation defies Portugal"
+    },
+    {
+     "dateLabel": "1791–1804",
+     "label": "Haitian Revolution",
+     "note": "Enslaved people destroy slavery and found independent Haiti"
+    },
+    {
+     "dateLabel": "1812",
+     "label": "Mita abolished in law",
+     "note": "Cortes decree, uneven enforcement"
+    },
+    {
+     "dateLabel": "1833–38",
+     "label": "British Caribbean emancipation",
+     "note": "Plantation slavery ends by law"
+    },
+    {
+     "dateLabel": "1888",
+     "label": "Brazil abolishes slavery",
+     "note": "Last American abolition"
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "sectionId": "comparative-economies",
+   "title": "Gender and family history — households under colonial rule",
+   "question": "How did migrant labour, property rules and colonial employment reshape household authority and unpaid work?",
+   "summary": "Households in colonial Africa and Asia compared, with premodern household antecedents and gendered labour.",
+   "entry": {
+    "invitation": "When men migrated to mines and plantations, who headed households, owned land, and did the unpaid work that kept everyone alive?",
+    "whyItMatters": "Household history matters because colonial economies ran on unpaid and underpaid care, farming and provisioning that wage and tax records hide, mostly by women.",
+    "shortAnswer": "Colonial rule reshaped households through male labour migration to mines, plantations and cities, property and marriage law, and employment that recognised men as workers and taxpayers while depending on women's farming, care and informal trade. In eastern and southern Africa, migrant labour to South African mines left women managing rural households under customary law codified by colonial officials. In South and Southeast Asia, plantation, military and clerical employment, inheritance rules and purdah, female seclusion, and related practices varied by religion, caste and class. Households adapted: women headed families, traded, litigated and migrated themselves, while patriarchal authority was both undermined by absence and reinforced by law. Premodern household forms, extended kin, polygyny, joint families, conditioned colonial change without determining it. Household history thus connects intimate life to political economy: marriage law, migration contracts and tax categories reached into kitchens, fields and bedrooms, while women's work and kin obligations quietly subsidised the mines, plantations and offices that colonial accounts celebrated as productive enterprise.",
+    "canSay": [
+     "Male labour migration left women managing households and farms.",
+     "Colonial law recognised male taxpayers while depending on women's unpaid work.",
+     "Households adapted through female headship, trade, litigation and migration."
+    ],
+    "shouldNotClaim": [
+     "That colonial households simply became nuclear and male-headed.",
+     "That women were passive victims of migration and law.",
+     "That unpaid work was outside colonial economies."
+    ],
+    "sixtySeconds": "Colonial mines, plantations and offices drew men away and taxed them as workers, while women farmed, traded, cared and headed households. Law reinforced patriarchy even as absence undermined it, and women adapted, litigated and migrated.",
+    "whereThisLands": "Households absorbed colonial labour demands through gendered, unequal adaptation."
+   },
+   "hours": 5,
+   "accelerated": false,
+   "period": {
+    "primary": "P6",
+    "secondary": "P5",
+    "dateRange": "1800–1960 (with premodern antecedents)"
+   },
+   "prerequisites": [
+    "c13",
+    "i13"
+   ],
+   "sections": [
+    {
+     "id": "narrative",
+     "title": "Narrative",
+     "bullets": [
+      {
+       "text": "South African mining from the 1880s recruited men from Mozambique, Lesotho, Malawi and rural South Africa on contracts, housing them in compounds and leaving wives and mothers to farm, raise children and maintain homesteads on shrinking land. Remittances, visits and eventual return were irregular; desertion, new unions and female headship followed. Colonial and apartheid law treated African women as dependents under customary guardianship even as they ran households.",
+       "claimIds": [
+        "C01",
+        "C03",
+        "C04"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "wiesner-hanks-gender-in-history",
+         "locator": "Global gender history survey: migrant labour and African households"
+        }
+       ]
+      },
+      {
+       "text": "In colonial South and Southeast Asia, plantation coolie lines, military cantonments, railway and clerical employment similarly separated spouses, while inheritance law, Hindu, Muslim, Buddhist and colonial codes, allocated property by gender and religion. Seclusion practices, caste status and class shaped whether women traded publicly, worked plantations, or managed joint-family property. No single Asian household model fits these variations.",
+       "claimIds": [
+        "C05",
+        "C03"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "wiesner-hanks-gender-in-history",
+         "locator": "Global gender history survey: asian households, law and employment"
+        }
+       ]
+      },
+      {
+       "text": "Missionaries and colonial reformers campaigned against polygyny, child marriage, widow remarriage bans and bridewealth, presenting nuclear Christian or modern families as civilisation. Women and families selectively used missions, schools and courts for education, divorce, inheritance or protection, while resisting interference. Family reform was thus both colonial discipline and a resource in local gender struggles. Converts and critics alike used family language for local ends.",
+       "claimIds": [
+        "C08",
+        "C04"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "wiesner-hanks-gender-in-history",
+         "locator": "Global gender history survey: missionary family reform and appropriation"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "society",
+     "title": "Society, economy and culture",
+     "bullets": [
+      {
+       "text": "Unpaid work subsidised colonial economies: women grew food for migrant families, provisioned workers, cared for children, sick and elderly, fetched water and fuel, and traded informally. Wage rates for men assumed rural households bore reproduction costs. Counting only formal employment therefore understates labour and misattributes productivity to mines and plantations alone. Social reproduction was economic production.",
+       "claimIds": [
+        "C02",
+        "C04"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "wiesner-hanks-gender-in-history",
+         "locator": "Global gender history survey: unpaid work and colonial economies"
+        }
+       ]
+      },
+      {
+       "text": "Premodern antecedents rebalance modern emphasis. Extended kin compounds, polygynous households, South Asian joint families and Southeast Asian bilateral kinship organised authority, property and care before colonialism, with women's recognised roles in trade, ritual and land. Colonial codification often froze flexible custom into patriarchal rules, inventing tradition that disadvantaged women in courts. Flexible custom had allowed negotiation codification closed.",
+       "claimIds": [
+        "C06",
+        "C03"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "wiesner-hanks-gender-in-history",
+         "locator": "Global gender history survey: premodern households and codified custom"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "evidence",
+     "title": "Evidence dossier",
+     "bullets": [
+      {
+       "text": "Household evidence is scattered: census headship categories, marriage and divorce court cases, mission registers, tax lists, letters and oral histories. Censuses undercount women's work and define heads as men; court cases over-represent conflict and property. Reading across sources, and attending to who could appear in court or census at all, reconstructs adaptation without romanticising resilience.",
+       "claimIds": [
+        "C04",
+        "C03"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "wiesner-hanks-gender-in-history",
+         "locator": "Global gender history survey: household sources and categories"
+        }
+       ]
+      },
+      {
+       "text": "Domestic service records, employer accounts and servants' testimony reveal racial and class hierarchy inside colonial homes, where African and Asian women and men cooked, cleaned and raised employers' children while their own families lived apart. Such intimate labour is economic history, not private background, and its archives are shaped by employer power. Servants' own families and remittances rarely enter those accounts.",
+       "claimIds": [
+        "C07",
+        "C02"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "wiesner-hanks-gender-in-history",
+         "locator": "Global gender history survey: domestic service evidence"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "interpretations",
+     "title": "Competing interpretations",
+     "bullets": [
+      {
+       "text": "Modernisation interpretations expected nuclear families, female domesticity and male breadwinners to follow wage labour. Evidence instead shows extended, female-headed and translocal households persisting and adapting. Gender historians stress colonial law and labour demand actively produced household forms, rather than tradition simply surviving or modernity arriving complete. Household form was actively made, not inherited passively.",
+       "claimIds": [
+        "C05",
+        "C01"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "wiesner-hanks-gender-in-history",
+         "locator": "Global gender history survey: modernisation thesis critique"
+        }
+       ]
+      },
+      {
+       "text": "Agency and victimhood debates recur: women litigating, trading and heading households demonstrate agency within constraints of land loss, guardianship law and violence. Celebrating resilience without naming those constraints repeats colonial burden-shifting. The strongest accounts hold adaptation and inequality together, specifying which women, by class, caste, race and age, gained or lost. Age and marital status further segmented women's options.",
+       "claimIds": [
+        "C04",
+        "C03"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "wiesner-hanks-gender-in-history",
+         "locator": "Global gender history survey: agency within constraint"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "limits",
+     "title": "Honest limits",
+     "bullets": [
+      {
+       "text": "This unit's colonial-modern emphasis is stated as a choice, rebalanced by premodern household antecedents and by comparing regions rather than treating one colony as universal. Household change also occurred through war, urbanisation and postcolonial policy beyond colonial employment, which comparison must not attribute to empire alone. War and urbanisation reshaped households independently too.",
+       "claimIds": [
+        "C06",
+        "C05"
+       ],
+       "synthesis": {
+        "justification": "Synthesis: stating this unit's colonial-modern emphasis and attribution limits is a curriculum disclosure comparing the African and Asian household cases, not a claim from one cited work."
+       }
+      },
+      {
+       "text": "Intimacy, sexuality and care leave uneven records, and oral histories carry present-day family politics. Historians must protect living descendants' privacy, attribute testimony, and avoid turning women's survival strategies into timeless cultural traits. Racial, caste and class segmentation within households, servants versus mistresses, senior versus junior wives, must not be flattened. Seniority among wives and servants structured daily authority.",
+       "claimIds": [
+        "C07",
+        "C04"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "wiesner-hanks-gender-in-history",
+         "locator": "Global gender history survey: intimacy, privacy and segmentation"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "id": "t3-card-1",
+     "unitId": "t3",
+     "front": "How did mine migration reshape African households?",
+     "back": "Men lived in compounds on contracts; women farmed, headed homesteads and raised children on shrinking land.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "wiesner-hanks-gender-in-history",
+       "locator": "Global gender history survey chapters on mine migration reshape african households men"
+      }
+     ]
+    },
+    {
+     "id": "t3-card-2",
+     "unitId": "t3",
+     "front": "What unpaid work subsidised colonial economies?",
+     "back": "Women's farming, care, provisioning, water and fuel work bore reproduction costs wages assumed.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "wiesner-hanks-gender-in-history",
+       "locator": "Global gender history survey chapters on unpaid work subsidised colonial economies women's"
+      }
+     ]
+    },
+    {
+     "id": "t3-card-3",
+     "unitId": "t3",
+     "front": "How did codified custom affect women?",
+     "back": "Colonial courts froze flexible custom into patriarchal guardianship and property rules.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "wiesner-hanks-gender-in-history",
+       "locator": "Global gender history survey chapters on codified custom affect women colonial courts"
+      }
+     ]
+    },
+    {
+     "id": "t3-card-4",
+     "unitId": "t3",
+     "front": "How did Asian household forms vary?",
+     "back": "By religion, caste, class and employment; joint families, seclusion and plantation lines differed.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "wiesner-hanks-gender-in-history",
+       "locator": "Global gender history survey chapters on Asian household forms vary religion caste"
+      }
+     ]
+    },
+    {
+     "id": "t3-card-5",
+     "unitId": "t3",
+     "front": "How did women use missions and courts?",
+     "back": "Selectively, for education, divorce, inheritance and protection, while resisting discipline.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "wiesner-hanks-gender-in-history",
+       "locator": "Global gender history survey chapters on women use missions courts selectively education"
+      }
+     ]
+    },
+    {
+     "id": "t3-card-6",
+     "unitId": "t3",
+     "front": "What premodern forms conditioned change?",
+     "back": "Extended kin, polygyny, joint families and bilateral kinship with recognised women's roles.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "wiesner-hanks-gender-in-history",
+       "locator": "Global gender history survey chapters on premodern forms conditioned change extended kin"
+      }
+     ]
+    },
+    {
+     "id": "t3-card-7",
+     "unitId": "t3",
+     "front": "Why do censuses hide women's work?",
+     "back": "Headship and occupation categories defined men as workers and heads.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "wiesner-hanks-gender-in-history",
+       "locator": "Global gender history survey chapters on censuses hide women's work headship occupation"
+      }
+     ]
+    },
+    {
+     "id": "t3-card-8",
+     "unitId": "t3",
+     "front": "What was domestic service's hierarchy?",
+     "back": "Racialised servants raised employers' children while separated from their own families.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "wiesner-hanks-gender-in-history",
+       "locator": "Global gender history survey chapters on domestic service's hierarchy racialised servants raised"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "t3-quiz-1",
+     "unitId": "t3",
+     "question": "South African mine compounds depended on rural households because:",
+     "options": [
+      "Wages assumed families bore reproduction costs",
+      "Customary law recognised women as household heads",
+      "Women's remittances funded the mining compounds",
+      "Mines paid family allowances covering rural costs"
+     ],
+     "correct": 0,
+     "explanation": "Migrant wages externalised care and food production to women.",
+     "claimIds": [
+      "C01",
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "wiesner-hanks-gender-in-history",
+       "locator": "Global gender history survey chapters on South African mine compounds depended rural"
+      }
+     ]
+    },
+    {
+     "id": "t3-quiz-2",
+     "unitId": "t3",
+     "question": "Codified customary law often:",
+     "options": [
+      "Allowed women to testify without guardians",
+      "Recorded custom as women elders stated it",
+      "Granted widows equal inheritance shares with sons",
+      "Froze flexible custom into patriarchal rules"
+     ],
+     "correct": 3,
+     "explanation": "Officials and male elders codified disadvantageous tradition.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "wiesner-hanks-gender-in-history",
+       "locator": "Global gender history survey chapters on Codified customary law officials male elders"
+      }
+     ]
+    },
+    {
+     "id": "t3-quiz-3",
+     "unitId": "t3",
+     "question": "Women's adaptation to male migration included:",
+     "options": [
+      "Refusing mine remittances from husbands",
+      "Heading households, trading and litigating",
+      "Dissolving extended kin networks into nuclear families",
+      "Withdrawal from trade into seclusion at home"
+     ],
+     "correct": 1,
+     "explanation": "Female headship and enterprise sustained families.",
+     "claimIds": [
+      "C03",
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "wiesner-hanks-gender-in-history",
+       "locator": "Global gender history survey chapters on Women's adaptation male migration included female"
+      }
+     ]
+    },
+    {
+     "id": "t3-quiz-4",
+     "unitId": "t3",
+     "question": "Missionary family reform was:",
+     "options": [
+      "Accepted unchanged wherever missions campaigned",
+      "Both colonial discipline and a resource women selectively used",
+      "Confined to schooling, never marriage law",
+      "Discipline that women could not turn to any advantage"
+     ],
+     "correct": 1,
+     "explanation": "Schools and courts served local gender struggles too.",
+     "claimIds": [
+      "C04",
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "wiesner-hanks-gender-in-history",
+       "locator": "Global gender history survey chapters on Missionary family reform schools courts served"
+      }
+     ]
+    },
+    {
+     "id": "t3-quiz-5",
+     "unitId": "t3",
+     "question": "Census headship categories bias history by:",
+     "options": [
+      "Interviewing women heads of household first",
+      "Recording informal trade and care work",
+      "Counting women's unpaid work in occupation tables",
+      "Defining men as heads and workers"
+     ],
+     "correct": 3,
+     "explanation": "Categories hide female headship and unpaid labour.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "wiesner-hanks-gender-in-history",
+       "locator": "Global gender history survey chapters on Census headship categories bias history hide"
+      }
+     ]
+    },
+    {
+     "id": "t3-quiz-6",
+     "unitId": "t3",
+     "question": "Premodern joint and extended households show that:",
+     "options": [
+      "Colonialism invented extended family organisation",
+      "Nuclear families predominated before colonialism",
+      "Household forms conditioned, not determined, colonial change",
+      "Women held no property or ritual roles before colonial rule"
+     ],
+     "correct": 2,
+     "explanation": "Earlier kin forms shaped adaptation paths.",
+     "claimIds": [
+      "C06",
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "wiesner-hanks-gender-in-history",
+       "locator": "Global gender history survey chapters on Premodern joint extended households show earlier"
+      }
+     ]
+    }
+   ],
+   "prompts": [
+    {
+     "id": "t3-prompt-1",
+     "title": "Cross-region comparison: migrant households",
+     "kind": "cross-region",
+     "promptKind": "cross-region",
+     "difficulty": "Core",
+     "clarifying": [
+      "How did property and marriage law differ?",
+      "Who counted as household head in records?"
+     ],
+     "outline": [
+      "Set comparison criteria: absence, law, work, adaptation",
+      "Describe African migrant household economy",
+      "Describe Asian household and employment regime",
+      "Compare unpaid work and female headship",
+      "Conclude without a single colonial family model"
+     ],
+     "scenario": "Compare a southern African mine-migrant household and a South or Southeast Asian plantation or clerical household: absence, law, women's work and adaptation.",
+     "claimIds": [
+      "C01",
+      "C03",
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "wiesner-hanks-gender-in-history",
+       "locator": "Global gender history survey chapters on Cross-region comparison migrant households compare southern"
+      }
+     ],
+     "sources": [
+      {
+       "title": "Merry E. Wiesner-Hanks, Gender in History: Global Perspectives, 3rd edition (Wiley-Blackwell, 2021)",
+       "url": "https://www.wiley.com/en-us/Gender+in+History%3A+Global+Perspectives%2C+3rd+Edition-p-9781119719205",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Frank Salomon and Stuart B. Schwartz, eds., The Cambridge History of the Native Peoples of the Americas, Vol. 3: South America (Cambridge University Press, 1999) — dated",
+       "url": "https://doi.org/10.1017/CHOL9780521630757",
+       "kind": "academic-book"
+      },
+      {
+       "title": "David Eltis and Stanley L. Engerman, eds., The Cambridge World History of Slavery, Vol. 3: AD 1420-AD 1804 (Cambridge University Press, 2011)",
+       "url": "https://www.cambridge.org/core/series/cambridge-world-history-of-slavery/23FA76D353956CE0B10BDAEAED4485B9",
+       "kind": "academic-book"
+      }
+     ],
+     "unitId": "t3",
+     "answerSections": [
+      {
+       "id": "steelman",
+       "label": "Strongest alternative reading",
+       "placeholder": "State the strongest alternative interpretation of the evidence fairly, and concede what it gets right…"
+      },
+      {
+       "id": "answer",
+       "label": "Evidence-based answer",
+       "placeholder": "Give your answer from the evidence, naming provenance and dating…"
+      },
+      {
+       "id": "limits",
+       "label": "Honest limits",
+       "placeholder": "Name what the evidence does not establish, where scholars disagree, and what would change your mind…"
+      },
+      {
+       "id": "tone",
+       "label": "Precision and next step",
+       "placeholder": "Distinguish observation from inference, avoid overclaiming, and name a concrete next source or test…"
+      }
+     ]
+    },
+    {
+     "id": "t3-prompt-2",
+     "title": "Sources under unequal power: reading a divorce case",
+     "kind": "unequal-power",
+     "promptKind": "unequal-power",
+     "difficulty": "Core",
+     "clarifying": [
+      "Who could bring cases, in what language, at what cost?",
+      "Which women never reach court records?"
+     ],
+     "outline": [
+      "Establish court, law and translation provenance",
+      "Extract claims on property, marriage and work",
+      "Compare census and mission records",
+      "Add oral history with privacy safeguards",
+      "State defensible conclusions and silences"
+     ],
+     "scenario": "A colonial court divorce or inheritance case records a woman's claims through male officials and interpreters. What can it teach about household authority, and what does it distort?",
+     "claimIds": [
+      "C03",
+      "C05",
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "wiesner-hanks-gender-in-history",
+       "locator": "Global gender history survey chapters on Sources unequal power reading divorce case"
+      }
+     ],
+     "sources": [
+      {
+       "title": "Merry E. Wiesner-Hanks, Gender in History: Global Perspectives, 3rd edition (Wiley-Blackwell, 2021)",
+       "url": "https://www.wiley.com/en-us/Gender+in+History%3A+Global+Perspectives%2C+3rd+Edition-p-9781119719205",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Frank Salomon and Stuart B. Schwartz, eds., The Cambridge History of the Native Peoples of the Americas, Vol. 3: South America (Cambridge University Press, 1999) — dated",
+       "url": "https://doi.org/10.1017/CHOL9780521630757",
+       "kind": "academic-book"
+      },
+      {
+       "title": "David Eltis and Stanley L. Engerman, eds., The Cambridge World History of Slavery, Vol. 3: AD 1420-AD 1804 (Cambridge University Press, 2011)",
+       "url": "https://www.cambridge.org/core/series/cambridge-world-history-of-slavery/23FA76D353956CE0B10BDAEAED4485B9",
+       "kind": "academic-book"
+      }
+     ],
+     "unitId": "t3",
+     "answerSections": [
+      {
+       "id": "steelman",
+       "label": "Strongest alternative reading",
+       "placeholder": "State the strongest alternative interpretation of the evidence fairly, and concede what it gets right…"
+      },
+      {
+       "id": "answer",
+       "label": "Evidence-based answer",
+       "placeholder": "Give your answer from the evidence, naming provenance and dating…"
+      },
+      {
+       "id": "limits",
+       "label": "Honest limits",
+       "placeholder": "Name what the evidence does not establish, where scholars disagree, and what would change your mind…"
+      },
+      {
+       "id": "tone",
+       "label": "Precision and next step",
+       "placeholder": "Distinguish observation from inference, avoid overclaiming, and name a concrete next source or test…"
+      }
+     ]
+    }
+   ],
+   "rubrics": [
+    {
+     "promptId": "t3-prompt-1",
+     "totalPoints": 100,
+     "modelAnswer": {
+      "answer": "The dominant pattern was adaptation, not nuclearisation. In Lesotho, Mozambique and rural South Africa, men on mine contracts lived in compounds while women farmed, headed homesteads and raised children on shrinking land, under customary guardianship law that treated them as dependents. In South and Southeast Asian plantation, military and clerical households, joint families, seclusion practices such as purdah, female seclusion, caste and inheritance codes allocated work and property differently again. In both, women's unpaid farming, care, provisioning and trade subsidised wages that assumed households bore reproduction costs.",
+      "limits": "Census headship categories define men as heads and workers, hiding female headship and unpaid labour in both regions, while court and mission records over-represent conflict and converts. Class, caste, race and age segmented which women gained or lost.",
+      "steelman": "Modernisation accounts note real change: wage labour, schooling, mission Christianity and urban life altered aspirations, marriage timing and household size in both southern Africa and Asia, and some families did become smaller, more nuclear and male-breadwinner in form.",
+      "tone": "Triangulate court, mission, tax and oral evidence with censuses, name the specific colony and law in each claim, and avoid a single colonial family model."
+     },
+     "sources": [
+      {
+       "title": "Merry E. Wiesner-Hanks, Gender in History: Global Perspectives, 3rd edition (Wiley-Blackwell, 2021)",
+       "url": "https://www.wiley.com/en-us/Gender+in+History%3A+Global+Perspectives%2C+3rd+Edition-p-9781119719205",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Frank Salomon and Stuart B. Schwartz, eds., The Cambridge History of the Native Peoples of the Americas, Vol. 3: South America (Cambridge University Press, 1999) — dated",
+       "url": "https://doi.org/10.1017/CHOL9780521630757",
+       "kind": "academic-book"
+      },
+      {
+       "title": "David Eltis and Stanley L. Engerman, eds., The Cambridge World History of Slavery, Vol. 3: AD 1420-AD 1804 (Cambridge University Press, 2011)",
+       "url": "https://www.cambridge.org/core/series/cambridge-world-history-of-slavery/23FA76D353956CE0B10BDAEAED4485B9",
+       "kind": "academic-book"
+      }
+     ],
+     "criteria": [
+      {
+       "id": "t3-prompt-1-steelman",
+       "section": "steelman",
+       "criterion": "States modernisation case fairly: wages, schooling and urban life changed aspirations and household size",
+       "points": 15,
+       "guidance": "Full marks: the alternative is stated as its own proponents would state it, with its best evidence named. Half: an alternative is mentioned but weakened or unattributed. None: only your own reading appears, or the alternative is a caricature."
+      },
+      {
+       "id": "t3-prompt-1-concession",
+       "section": "steelman",
+       "criterion": "Concedes some families did become smaller and more nuclear in form",
+       "points": 10,
+       "guidance": "Full marks: you name specifically what the other reading gets right and let it narrow your answer. Half: a general concession (\"both sides have a point\") with no specific. None: no concession, or concession immediately withdrawn."
+      },
+      {
+       "id": "t3-prompt-1-answer",
+       "section": "answer",
+       "criterion": "Compares southern African mine-migrant and Asian plantation or clerical households on absence, law, work, adaptation",
+       "points": 20,
+       "guidance": "Full marks: a direct answer to the set question, carried by named people, places, dates and mechanisms from this unit. Half: an answer is present but generic, or evidence is listed without being connected to the claim. None: process description (\"one must weigh evidence\") instead of an answer."
+      },
+      {
+       "id": "t3-prompt-1-sources",
+       "section": "answer",
+       "criterion": "Triangulates census, court, mission, tax and oral evidence, naming category bias in each",
+       "points": 10,
+       "guidance": "Full marks: each load-bearing claim is tied to a named source whose provenance (who made it, when, for whom) you state. Half: sources are named but provenance or the claim-to-source link is missing. None: unattributed assertion, or a source cited for something it cannot show."
+      },
+      {
+       "id": "t3-prompt-1-limits",
+       "section": "limits",
+       "criterion": "Names census headship definitions hiding female headship and unpaid labour",
+       "points": 15,
+       "guidance": "Full marks: you name what the surviving evidence cannot establish here and where scholars actually disagree. Half: generic caution (\"evidence is incomplete\") with no specific gap. None: certainty throughout, or limits that contradict your own answer."
+      },
+      {
+       "id": "t3-prompt-1-no-overclaim",
+       "section": "limits",
+       "criterion": "Avoids a single colonial family model across Africa and Asia",
+       "points": 10,
+       "guidance": "Full marks: numbers carry ranges or methods, probability is not stated as fact, and silence is not treated as proof. Half: one overclaim that does not carry the argument. None: the conclusion depends on an exact figure, motive or intention the evidence cannot support."
+      },
+      {
+       "id": "t3-prompt-1-tone",
+       "section": "tone",
+       "criterion": "Segments women by class, caste, race and age rather than treating them as one group",
+       "points": 10,
+       "guidance": "Full marks: past people, including opponents and descendant communities, are described precisely and without caricature or euphemism. Half: loaded shorthand appears but is corrected elsewhere. None: moral verdicts substitute for evidence, or violence is euphemised."
+      },
+      {
+       "id": "t3-prompt-1-next-step",
+       "section": "tone",
+       "criterion": "Names oral or court evidence that would strengthen the weaker-documented household case",
+       "points": 10,
+       "guidance": "Full marks: a concrete next source, comparison or test is named, with what result would change your answer. Half: a direction is named (\"more research\") without a test. None: no next step, or a step that could not change anything."
+      }
+     ]
+    },
+    {
+     "promptId": "t3-prompt-2",
+     "totalPoints": 100,
+     "modelAnswer": {
+      "answer": "The record is filtered three ways. Codified customary or personal law froze flexible custom into patriarchal rules before she spoke; male officials and interpreters translated her claims into colonial categories; and only women with property, kin support or mission connections could reach court at all. Cases therefore over-represent conflict and litigable property, and under-represent everyday authority, senior wives, servants and women who negotiated without litigating. Compared with census, mission registers and oral history, a case teaches how household authority was contested in public, not how it ordinarily worked.",
+      "limits": "Intimacy, sexuality and care leave uneven records, oral histories carry present family politics, and living descendants' privacy limits what should be published from intimate testimony.",
+      "steelman": "Legal historians value case testimony because it is dated, detailed and adversarial: a divorce or inheritance case can record a woman's claims about property, marriage, bridewealth, marriage payments, and work in her own contested words, where censuses record only a male head.",
+      "tone": "Cite mediation explicitly in every quotation or paraphrase, who interpreted, under what law, at what cost, and state which women never reach the record."
+     },
+     "sources": [
+      {
+       "title": "Merry E. Wiesner-Hanks, Gender in History: Global Perspectives, 3rd edition (Wiley-Blackwell, 2021)",
+       "url": "https://www.wiley.com/en-us/Gender+in+History%3A+Global+Perspectives%2C+3rd+Edition-p-9781119719205",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Frank Salomon and Stuart B. Schwartz, eds., The Cambridge History of the Native Peoples of the Americas, Vol. 3: South America (Cambridge University Press, 1999) — dated",
+       "url": "https://doi.org/10.1017/CHOL9780521630757",
+       "kind": "academic-book"
+      },
+      {
+       "title": "David Eltis and Stanley L. Engerman, eds., The Cambridge World History of Slavery, Vol. 3: AD 1420-AD 1804 (Cambridge University Press, 2011)",
+       "url": "https://www.cambridge.org/core/series/cambridge-world-history-of-slavery/23FA76D353956CE0B10BDAEAED4485B9",
+       "kind": "academic-book"
+      }
+     ],
+     "criteria": [
+      {
+       "id": "t3-prompt-2-steelman",
+       "section": "steelman",
+       "criterion": "States legal historians' case fairly: dated, detailed, adversarial testimony about property and marriage",
+       "points": 15,
+       "guidance": "Full marks: the alternative is stated as its own proponents would state it, with its best evidence named. Half: an alternative is mentioned but weakened or unattributed. None: only your own reading appears, or the alternative is a caricature."
+      },
+      {
+       "id": "t3-prompt-2-concession",
+       "section": "steelman",
+       "criterion": "Concedes cases can record women's contested claims where censuses record only male heads",
+       "points": 10,
+       "guidance": "Full marks: you name specifically what the other reading gets right and let it narrow your answer. Half: a general concession (\"both sides have a point\") with no specific. None: no concession, or concession immediately withdrawn."
+      },
+      {
+       "id": "t3-prompt-2-answer",
+       "section": "answer",
+       "criterion": "Shows codified law, interpreters and access costs filtering what a divorce or inheritance case teaches",
+       "points": 20,
+       "guidance": "Full marks: a direct answer to the set question, carried by named people, places, dates and mechanisms from this unit. Half: an answer is present but generic, or evidence is listed without being connected to the claim. None: process description (\"one must weigh evidence\") instead of an answer."
+      },
+      {
+       "id": "t3-prompt-2-sources",
+       "section": "answer",
+       "criterion": "Establishes court, law, language and translation provenance for every claim extracted",
+       "points": 10,
+       "guidance": "Full marks: each load-bearing claim is tied to a named source whose provenance (who made it, when, for whom) you state. Half: sources are named but provenance or the claim-to-source link is missing. None: unattributed assertion, or a source cited for something it cannot show."
+      },
+      {
+       "id": "t3-prompt-2-limits",
+       "section": "limits",
+       "criterion": "Names women who never reach court and privacy limits on intimate testimony",
+       "points": 15,
+       "guidance": "Full marks: you name what the surviving evidence cannot establish here and where scholars actually disagree. Half: generic caution (\"evidence is incomplete\") with no specific gap. None: certainty throughout, or limits that contradict your own answer."
+      },
+      {
+       "id": "t3-prompt-2-no-overclaim",
+       "section": "limits",
+       "criterion": "Avoids treating litigated conflict as ordinary household authority",
+       "points": 10,
+       "guidance": "Full marks: numbers carry ranges or methods, probability is not stated as fact, and silence is not treated as proof. Half: one overclaim that does not carry the argument. None: the conclusion depends on an exact figure, motive or intention the evidence cannot support."
+      },
+      {
+       "id": "t3-prompt-2-tone",
+       "section": "tone",
+       "criterion": "Cites mediation explicitly in quotation and paraphrase; protects descendants' privacy",
+       "points": 10,
+       "guidance": "Full marks: past people, including opponents and descendant communities, are described precisely and without caricature or euphemism. Half: loaded shorthand appears but is corrected elsewhere. None: moral verdicts substitute for evidence, or violence is euphemised."
+      },
+      {
+       "id": "t3-prompt-2-next-step",
+       "section": "tone",
+       "criterion": "Names census, mission or oral comparison that would test the case's representativeness",
+       "points": 10,
+       "guidance": "Full marks: a concrete next source, comparison or test is named, with what result would change your answer. Half: a direction is named (\"more research\") without a test. None: no next step, or a step that could not change anything."
+      }
+     ]
+    }
+   ],
+   "coverage": [
+    {
+     "claimId": "C01",
+     "claim": "Colonial labour migration separated men from rural households for long periods.",
+     "cardIds": [
+      "t3-card-1"
+     ],
+     "quizIds": [
+      "t3-quiz-1",
+      "t3-quiz-6"
+     ],
+     "promptIds": [
+      "t3-prompt-1"
+     ]
+    },
+    {
+     "claimId": "C02",
+     "claim": "Tax and employment systems recognised men as workers while depending on women's unpaid labour.",
+     "cardIds": [
+      "t3-card-2"
+     ],
+     "quizIds": [
+      "t3-quiz-5"
+     ],
+     "promptIds": []
+    },
+    {
+     "claimId": "C03",
+     "claim": "Codified customary and personal law reinforced patriarchal property and marriage authority.",
+     "cardIds": [
+      "t3-card-3"
+     ],
+     "quizIds": [
+      "t3-quiz-2",
+      "t3-quiz-3"
+     ],
+     "promptIds": [
+      "t3-prompt-1",
+      "t3-prompt-2"
+     ]
+    },
+    {
+     "claimId": "C04",
+     "claim": "Women headed households, farmed, traded, litigated and migrated in adaptation.",
+     "cardIds": [],
+     "quizIds": [
+      "t3-quiz-1",
+      "t3-quiz-4"
+     ],
+     "promptIds": []
+    },
+    {
+     "claimId": "C05",
+     "claim": "Household forms varied by religion, caste, class and region under colonial rule.",
+     "cardIds": [
+      "t3-card-4",
+      "t3-card-5"
+     ],
+     "quizIds": [],
+     "promptIds": [
+      "t3-prompt-2"
+     ]
+    },
+    {
+     "claimId": "C06",
+     "claim": "Premodern extended kin, polygyny and joint families conditioned colonial change.",
+     "cardIds": [
+      "t3-card-6"
+     ],
+     "quizIds": [
+      "t3-quiz-3",
+      "t3-quiz-6"
+     ],
+     "promptIds": []
+    },
+    {
+     "claimId": "C07",
+     "claim": "Domestic service and informal work employed women under racial and class hierarchy.",
+     "cardIds": [
+      "t3-card-7",
+      "t3-card-8"
+     ],
+     "quizIds": [
+      "t3-quiz-4"
+     ],
+     "promptIds": []
+    },
+    {
+     "claimId": "C08",
+     "claim": "Missionary and reform campaigns targeted marriage, sexuality and family form, including polygyny, one man having several wives.",
+     "cardIds": [],
+     "quizIds": [],
+     "promptIds": [
+      "t3-prompt-1",
+      "t3-prompt-2"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "Merry E. Wiesner-Hanks, Gender in History: Global Perspectives, 3rd edition (Wiley-Blackwell, 2021)",
+     "url": "https://www.wiley.com/en-us/Gender+in+History%3A+Global+Perspectives%2C+3rd+Edition-p-9781119719205",
+     "kind": "academic-book",
+     "note": "Gender, households and colonial labour compared.",
+     "sourceId": "wiesner-hanks-gender-in-history"
+    },
+    {
+     "title": "Frederick Cooper, Africa since 1940: The Past of the Present (Cambridge University Press, 2002)",
+     "url": "https://revistas.comillas.edu/internationalrelations/es/article/download/15161/13571/34049",
+     "kind": "academic-book",
+     "note": "African households, migration and colonial labour.",
+     "sourceId": "cooper-africa-since-1940-2002"
+    },
+    {
+     "title": "Barbara D. Metcalf and Thomas R. Metcalf, A Concise History of Modern India, 3rd edition (Cambridge University Press, 2012)",
+     "url": "https://doi.org/10.1017/CBO9781139207805",
+     "kind": "textbook",
+     "note": "South Asian households, law and colonial employment.",
+     "sourceId": "metcalf-concise-history-of-modern-india"
+    },
+    {
+     "title": "Donna R. Gabaccia, general ed., The Cambridge History of Global Migrations, 2 vols (Cambridge University Press, 2023)",
+     "url": "https://www.cambridge.org/core/books/the-cambridge-history-of-global-migrations/70450275F1934892BA242F395D55A89D",
+     "kind": "academic-book",
+     "note": "Migrant labour regimes and household separation compared.",
+     "sourceId": "cambridge-history-of-global-migrations"
+    }
+   ],
+   "map": {
+    "title": "Colonial households and labour migration",
+    "dateLabel": "c. 1880–1960",
+    "caveat": "Migration corridors are schematic; households were translocal, spanning compounds, plantations and rural homes.",
+    "places": [
+     {
+      "name": "South African mines",
+      "note": "Compound migrant labour system",
+      "certainty": "attested"
+     },
+     {
+      "name": "Lesotho / Mozambique homesteads",
+      "note": "Women-headed rural households",
+      "certainty": "approximate"
+     },
+     {
+      "name": "South Asian plantation districts",
+      "note": "Coolie lines and separated families",
+      "certainty": "attested"
+     },
+     {
+      "name": "Southeast Asian ports and estates",
+      "note": "Clerical, military and plantation employment",
+      "certainty": "approximate"
+     },
+     {
+      "name": "Mission stations",
+      "note": "Family reform, schools and courts",
+      "certainty": "approximate"
+     }
+    ],
+    "routes": [
+     {
+      "from": "Lesotho / Mozambique homesteads",
+      "to": "South African mines",
+      "note": "Contract migration and remittances"
+     }
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "wiesner-hanks-gender-in-history",
+      "locator": "Global gender history survey chapters on Colonial households labour migration"
+     }
+    ]
+   },
+   "timeline": [
+    {
+     "dateLabel": "1880s",
+     "label": "South African mining expands",
+     "note": "Compound migrant labour system"
+    },
+    {
+     "dateLabel": "1900s",
+     "label": "Customary law codified",
+     "note": "Guardianship and property rules hardened"
+    },
+    {
+     "dateLabel": "1920s",
+     "label": "Mission family campaigns",
+     "note": "Polygyny and marriage reform targeted"
+    },
+    {
+     "dateLabel": "1940s",
+     "label": "War and urbanisation",
+     "note": "Household migration intensifies"
+    },
+    {
+     "dateLabel": "1950s",
+     "label": "Women's political mobilisation",
+     "note": "Anti-pass and independence movements"
+    },
+    {
+     "dateLabel": "1960",
+     "label": "Decolonisation accelerates",
+     "note": "Household law contested anew"
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "sectionId": "comparative-economies",
+   "title": "Migration history — indenture and diasporas",
+   "question": "How did Indian indenture create overseas communities, and how free was contracted migration?",
+   "summary": "Recruitment, contracts, voyages and settlement of Indian indentured workers in Fiji and the Pacific, with earlier diaspora antecedents.",
+   "entry": {
+    "invitation": "A thumbprint on a contract, a ship to Fiji, and villages rebuilt around temples and cane fields: indenture was neither slavery nor free migration.",
+    "whyItMatters": "Indenture matters because it tests categories of freedom and coercion, and because diaspora communities it created remain central to Pacific and Caribbean societies.",
+    "shortAnswer": "After British abolition of slavery, planters recruited indentured workers, above all from India, under contracts typically of five years, to Fiji, Mauritius, Natal, Trinidad, Guyana and elsewhere. Recruitment through depots at Calcutta and Madras involved deception, debt and sometimes coercion alongside genuine seeking of wages and escape from caste or famine. Voyages, plantation discipline, penal sanctions for absence, and restrictions on movement made indenture coercive, while wages, legal complaint, return passages and eventual settlement distinguished it from chattel slavery. In Fiji, girmitiyas, from 'agreement', built villages, temples, schools and unions, transforming demography and politics. Earlier Indian Ocean diasporas of merchants, soldiers and labourers preceded indenture and shaped its networks. Comparing indenture with slavery, free migration and earlier diasporas, dimension by dimension, avoids both minimising coercion and erasing the legal and social distinctions that shaped how workers resisted, settled, returned and claimed belonging in new homelands across the Pacific and Caribbean.",
+    "canSay": [
+     "Indian indenture supplied plantations after slavery abolition, under five-year contracts.",
+     "Recruitment mixed deception and coercion with wage-seeking and escape.",
+     "Fiji girmitiyas built enduring villages, temples, schools and unions."
+    ],
+    "shouldNotClaim": [
+     "That indenture was simply slavery by another name.",
+     "That signed contracts prove free and informed migration.",
+     "That diaspora communities preserved India unchanged."
+    ],
+    "sixtySeconds": "Indian workers signed or thumbprinted five-year contracts for Fiji and other colonies, recruited through deception and need, disciplined by penal law, yet able to complain, return or settle. In Fiji they built villages and institutions that transformed the islands.",
+    "whereThisLands": "Indenture was coercive contracted migration creating creative diaspora communities."
+   },
+   "hours": 5,
+   "accelerated": false,
+   "period": {
+    "primary": "P6",
+    "secondary": "P7",
+    "dateRange": "1834–1920 (with earlier diaspora antecedents)"
+   },
+   "prerequisites": [
+    "g13",
+    "j13"
+   ],
+   "sections": [
+    {
+     "id": "narrative",
+     "title": "Narrative",
+     "bullets": [
+      {
+       "text": "British Guiana received Indian indentured workers from 1838, Mauritius and Natal followed, and Fiji from 1879, after cession to Britain and sugar development under the Colonial Sugar Refining Company. Recruiters, arkatis, promised wages and return, sometimes misrepresenting destination and work; depots registered emigrants by caste, district and ship. Some 60,000 Indians arrived in Fiji by 1916, when recruitment ended amid Indian nationalist campaigning.",
+       "claimIds": [
+        "C01",
+        "C02",
+        "C08"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "carter-coolitude",
+         "locator": "Indian indenture study: recruitment and Fiji indenture"
+        }
+       ]
+      },
+      {
+       "text": "Plantation life meant task work, low wages, deductions, overseer violence and prosecution for absence or desertion under indenture ordinances. Workers complained to inspectors, struck, deserted, and formed religious and kin networks. After contracts, many leased land as cane farmers, built settlements, temples and schools, and entered Fijian politics, while Indigenous Fijian land and chiefly institutions structured the colony's racial order.",
+       "claimIds": [
+        "C03",
+        "C05"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "hoerder-cultures-in-contact",
+         "locator": "World migrations survey: plantation discipline and settlement"
+        }
+       ]
+      },
+      {
+       "text": "Indenture ended through combined pressure: Indian nationalists such as Gandhi, who had campaigned in South Africa, condemned the system; scandals over women's treatment and mortality mobilised opinion; and colonial governments recalculated labour needs. Abolition in 1917 to 1920 left diaspora communities to negotiate citizenship, land and belonging in Fiji, Trinidad, Mauritius and elsewhere through the twentieth century.",
+       "claimIds": [
+        "C08",
+        "C05"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "carter-coolitude",
+         "locator": "Indian indenture study: abolition of indenture"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "society",
+     "title": "Society, economy and culture",
+     "bullets": [
+      {
+       "text": "Women were recruited in smaller numbers, colonial quotas requiring a proportion of females, and faced sexual coercion by overseers and competition in distorted sex ratios, alongside new possibilities to escape unhappy marriages or caste constraints. Households formed across caste and region, widow remarriage and intermarriage occurred, and women sustained religious and kin life. Gender history prevents treating girmitiyas as undifferentiated male labour units.",
+       "claimIds": [
+        "C06",
+        "C02"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "wiesner-hanks-gender-in-history",
+         "locator": "Global gender history survey: women, households and indenture"
+        }
+       ]
+      },
+      {
+       "text": "Premodern antecedents rebalance modern framing: Indian merchants, soldiers, sailors and labourers had moved around the Indian Ocean and Southeast Asia for centuries, creating diasporas before indenture. Colonial contracts systematised and racialised that mobility under plantation capitalism. Comparing merchant diasporas, free migration and indenture specifies what contracts, penal law and plantation discipline added. Racial classification of labour was central.",
+       "claimIds": [
+        "C07",
+        "C01"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "hoerder-cultures-in-contact",
+         "locator": "World migrations survey: earlier Indian Ocean diasporas"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "evidence",
+     "title": "Evidence dossier",
+     "bullets": [
+      {
+       "text": "Emigration passes, ship lists, plantation registers and inspectors' reports record indentured people through colonial categories of caste, district and conduct. Letters, songs, oral histories and Fiji Indian literature, including Brij Lal's scholarship, recover girmitiya memory and meaning. 'Girmit' itself, from agreement, encodes how workers named the system. Provenance and language of each source must be stated.",
+       "claimIds": [
+        "C02",
+        "C05"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "carter-coolitude",
+         "locator": "Indian indenture study: indenture archives and memory"
+        }
+       ]
+      },
+      {
+       "text": "Mortality, wages and return rates are calculable from registers but hide unrecorded illness, deductions and family separation in India. Return migration figures likewise miss remittances, visits and circular movement. Quantitative comparison with slavery or free migration requires matching definitions of coercion, duration and heritability, not only death or wage rates. Family separation in India is largely uncounted.",
+       "claimIds": [
+        "C03",
+        "C04"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "hoerder-cultures-in-contact",
+         "locator": "World migrations survey: quantifying indenture"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "interpretations",
+     "title": "Competing interpretations",
+     "bullets": [
+      {
+       "text": "Indenture is interpreted as a new system of slavery, in Hugh Tinker's phrase, or as coerced but distinct contracted migration with legal personhood and settlement outcomes. Evidence supports coercion in recruitment and discipline and real distinctions in heritability, wages, complaint and return. Terminology should specify which dimension, recruitment, contract, plantation, aftermath, is being compared. Fiji evidence differs from Natal or Trinidad in outcome.",
+       "claimIds": [
+        "C04",
+        "C03"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "carter-coolitude",
+         "locator": "Indian indenture study: new system of slavery debate"
+        }
+       ]
+      },
+      {
+       "text": "Diaspora culture is read as preservation, loss or creolisation: Fiji Hindi, temples, festivals and caste practices transformed through plantation lines, intermarriage and Fijian encounter. Brij Lal and others stress girmitiya creativity and political claim-making, neither unchanged India nor rootless assimilation. Homeland nationalism later claimed diasporas it had once condemned indenture for creating. Diaspora politics thus looked both ways.",
+       "claimIds": [
+        "C05",
+        "C07"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "hoerder-cultures-in-contact",
+         "locator": "World migrations survey: diaspora culture interpretations"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "limits",
+     "title": "Honest limits",
+     "bullets": [
+      {
+       "text": "This unit's modern plantation emphasis is deliberate, rebalanced by earlier Indian Ocean diasporas and by Pacific Indigenous context. Fiji, Trinidad, Mauritius and Natal differed in land, demography and Indigenous sovereignty; Indian indenture also interacted with Chinese, Melanesian and African migration that single-diaspora history can obscure. Pacific labour trades overlapped in the same colonies.",
+       "claimIds": [
+        "C07",
+        "C05"
+       ],
+       "synthesis": {
+        "justification": "Synthesis: this scope disclosure, modern plantation emphasis rebalanced by earlier diasporas, concerns the curriculum's selection of cases rather than a finding of the indenture scholarship cited elsewhere."
+       }
+      },
+      {
+       "text": "Descendant communities in Fiji and elsewhere hold citizenship and land claims shaped by indenture and later coups and constitutions. Scholarly history must cite Indo-Fijian and Indigenous Fijian scholarship and testimony, distinguish girmit memory from colonial record, and avoid treating diaspora as foreign in lands communities have made home for generations. Belonging claims are historical evidence and present politics.",
+       "claimIds": [
+        "C05",
+        "C08"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "carter-coolitude",
+         "locator": "Indian indenture study: descendant claims and belonging"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "id": "t4-card-1",
+     "unitId": "t4",
+     "front": "Why did indenture expand after 1834?",
+     "back": "Planters sought contracted labour after slavery abolition in British colonies.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carter-coolitude",
+       "locator": "Indian indenture study chapters on indenture expand Planters sought contracted labour"
+      }
+     ]
+    },
+    {
+     "id": "t4-card-2",
+     "unitId": "t4",
+     "front": "How were workers recruited in India?",
+     "back": "Arkatis and depots at Calcutta and Madras, mixing deception, debt, coercion and wage-seeking.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "hoerder-cultures-in-contact",
+       "locator": "World migrations survey chapters on workers recruited India arkatis depots calcutta"
+      }
+     ]
+    },
+    {
+     "id": "t4-card-3",
+     "unitId": "t4",
+     "front": "What made indenture coercive?",
+     "back": "Penal sanctions, movement restrictions, overseer violence and contract enforcement.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carter-coolitude",
+       "locator": "Indian indenture study chapters on made indenture coercive penal sanctions movement"
+      }
+     ]
+    },
+    {
+     "id": "t4-card-4",
+     "unitId": "t4",
+     "front": "How did indenture differ from chattel slavery?",
+     "back": "Wages, legal personhood, fixed term, complaint, return passage and settlement; not hereditary property.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carter-coolitude",
+       "locator": "Indian indenture study chapters on indenture differ chattel slavery wages legal"
+      }
+     ]
+    },
+    {
+     "id": "t4-card-5",
+     "unitId": "t4",
+     "front": "Who were girmitiyas?",
+     "back": "Fiji Indian indentured workers, from 'agreement', who built villages, temples, schools and unions.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "hoerder-cultures-in-contact",
+       "locator": "World migrations survey chapters on girmitiyas Fiji Indian indentured workers agreement"
+      }
+     ]
+    },
+    {
+     "id": "t4-card-6",
+     "unitId": "t4",
+     "front": "How did women experience indenture?",
+     "back": "Scarcity, sexual coercion and new household possibilities across caste and region.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "wiesner-hanks-gender-in-history",
+       "locator": "Global gender history survey chapters on women experience indenture scarcity sexual coercion"
+      }
+     ]
+    },
+    {
+     "id": "t4-card-7",
+     "unitId": "t4",
+     "front": "What ended indenture?",
+     "back": "Indian nationalist pressure, scandal and colonial recalculation, 1917–1920.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carter-coolitude",
+       "locator": "Indian indenture study chapters on ended indenture Indian nationalist pressure scandal"
+      }
+     ]
+    },
+    {
+     "id": "t4-card-8",
+     "unitId": "t4",
+     "front": "What diasporas preceded indenture?",
+     "back": "Indian merchants, soldiers, sailors and labourers around the Indian Ocean for centuries.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "hoerder-cultures-in-contact",
+       "locator": "World migrations survey chapters on diasporas preceded indenture indian merchants soldiers"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "t4-quiz-1",
+     "unitId": "t4",
+     "question": "Fiji indenture began in 1879 mainly to supply:",
+     "options": [
+      "Natal sugar estates and coal mines",
+      "Mauritian sugar estates after emancipation",
+      "Sugar plantations under colonial companies",
+      "Trinidad cocoa and sugar plantations"
+     ],
+     "correct": 2,
+     "explanation": "Colonial Sugar Refining Company plantations drove Fiji recruitment.",
+     "claimIds": [
+      "C01",
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carter-coolitude",
+       "locator": "Indian indenture study chapters on Fiji indenture began supply colonial sugar"
+      }
+     ]
+    },
+    {
+     "id": "t4-quiz-2",
+     "unitId": "t4",
+     "question": "Indenture contracts typically lasted:",
+     "options": [
+      "Until return passage was purchased by workers",
+      "About five years, with return passage terms",
+      "For life, with children bound by contract",
+      "One year, renewable only by workers"
+     ],
+     "correct": 1,
+     "explanation": "Fixed term distinguished indenture from chattel slavery.",
+     "claimIds": [
+      "C02",
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "hoerder-cultures-in-contact",
+       "locator": "World migrations survey chapters on Indenture contracts typically lasted fixed term"
+      }
+     ]
+    },
+    {
+     "id": "t4-quiz-3",
+     "unitId": "t4",
+     "question": "Recruitment through arkatis involved:",
+     "options": [
+      "Deception, debt and coercion alongside wage-seeking",
+      "Informed choice documented at emigration depots",
+      "Selection by village councils and kin groups",
+      "Abolitionist supervision of recruitment depots in India"
+     ],
+     "correct": 0,
+     "explanation": "Consent was compromised by recruiters and need.",
+     "claimIds": [
+      "C03",
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "wiesner-hanks-gender-in-history",
+       "locator": "Global gender history survey chapters on Recruitment arkatis involved consent compromised recruiters"
+      }
+     ]
+    },
+    {
+     "id": "t4-quiz-4",
+     "unitId": "t4",
+     "question": "Girmit derives from:",
+     "options": [
+      "'Agreement', as workers named indenture",
+      "Hindi word for plantation task work",
+      "Fijian term for cane-farming settlements",
+      "Portuguese word for sugar plantation estate"
+     ],
+     "correct": 0,
+     "explanation": "Girmitiya memory encodes the contract system.",
+     "claimIds": [
+      "C04",
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carter-coolitude",
+       "locator": "Indian indenture study chapters on Girmit derives Girmitiya memory encodes contract"
+      }
+     ]
+    },
+    {
+     "id": "t4-quiz-5",
+     "unitId": "t4",
+     "question": "Women in indenture faced:",
+     "options": [
+      "Land grants equal to male migrants'",
+      "Equal numbers with legal protection from overseers",
+      "Migration only as wives of recruited men",
+      "Scarcity, coercion and new household formation"
+     ],
+     "correct": 3,
+     "explanation": "Gender shaped recruitment, plantation life and settlement.",
+     "claimIds": [
+      "C05",
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "hoerder-cultures-in-contact",
+       "locator": "World migrations survey chapters on Women indenture faced gender shaped recruitment"
+      }
+     ]
+    },
+    {
+     "id": "t4-quiz-6",
+     "unitId": "t4",
+     "question": "Indenture ended largely through:",
+     "options": [
+      "Fijian cession to Britain in 1874",
+      "Planter preference for Melanesian labour alone",
+      "Indian nationalist pressure and scandal",
+      "Mechanisation of Fijian sugar harvesting"
+     ],
+     "correct": 2,
+     "explanation": "Campaigning in India and colonies forced abolition.",
+     "claimIds": [
+      "C06",
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carter-coolitude",
+       "locator": "Indian indenture study chapters on Indenture ended Campaigning india colonies forced"
+      }
+     ]
+    }
+   ],
+   "prompts": [
+    {
+     "id": "t4-prompt-1",
+     "title": "Conflicting interpretations: new slavery or contracted migration?",
+     "kind": "conflicting-interpretations",
+     "promptKind": "conflicting-interpretations",
+     "difficulty": "Core",
+     "clarifying": [
+      "Which dimensions are compared: consent, heritability, discipline, exit?",
+      "What evidence do girmitiya voices supply?"
+     ],
+     "outline": [
+      "Define slavery and indenture criteria",
+      "Test recruitment and contract consent",
+      "Test plantation discipline and penal law",
+      "Test wages, complaint, return and settlement",
+      "Conclude dimension by dimension"
+     ],
+     "scenario": "Adjudicate Tinker's 'new system of slavery' against distinct-contract interpretations across recruitment, voyage, plantation and settlement in Fiji.",
+     "claimIds": [
+      "C01",
+      "C03",
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "hoerder-cultures-in-contact",
+       "locator": "World migrations survey chapters on Conflicting interpretations new slavery contracted migration"
+      }
+     ],
+     "sources": [
+      {
+       "title": "Marina Carter, Coolitude: An Anthology of the Indian Labour Diaspora, Anthem Press, 2002",
+       "url": "https://doi.org/10.7135/upo9781843313670",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Dirk Hoerder, Cultures in Contact: World Migrations in the Second Millennium (Duke University Press, 2002)",
+       "url": "https://www.dukeupress.edu/Cultures-in-Contact",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Merry E. Wiesner-Hanks, Gender in History: Global Perspectives, 3rd edition (Wiley-Blackwell, 2021)",
+       "url": "https://www.wiley.com/en-us/Gender+in+History%3A+Global+Perspectives%2C+3rd+Edition-p-9781119719205",
+       "kind": "academic-book"
+      }
+     ],
+     "unitId": "t4",
+     "answerSections": [
+      {
+       "id": "steelman",
+       "label": "Strongest alternative reading",
+       "placeholder": "State the strongest alternative interpretation of the evidence fairly, and concede what it gets right…"
+      },
+      {
+       "id": "answer",
+       "label": "Evidence-based answer",
+       "placeholder": "Give your answer from the evidence, naming provenance and dating…"
+      },
+      {
+       "id": "limits",
+       "label": "Honest limits",
+       "placeholder": "Name what the evidence does not establish, where scholars disagree, and what would change your mind…"
+      },
+      {
+       "id": "tone",
+       "label": "Precision and next step",
+       "placeholder": "Distinguish observation from inference, avoid overclaiming, and name a concrete next source or test…"
+      }
+     ]
+    },
+    {
+     "id": "t4-prompt-2",
+     "title": "Cross-region comparison: diasporas before and under indenture",
+     "kind": "cross-region",
+     "promptKind": "cross-region",
+     "difficulty": "Core",
+     "clarifying": [
+      "How did plantation contracts racialise mobility?",
+      "What institutions did each diaspora build?"
+     ],
+     "outline": [
+      "Describe earlier merchant and labour diasporas",
+      "Describe indenture recruitment and discipline",
+      "Compare family, religion and language formation",
+      "Compare citizenship and land claims",
+      "Conclude on continuity and colonial transformation"
+     ],
+     "scenario": "Compare premodern Indian Ocean merchant diasporas with Fiji girmitiya settlement: mobility, law, family, religion and belonging.",
+     "claimIds": [
+      "C03",
+      "C05",
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "hoerder-cultures-in-contact",
+       "locator": "World migrations survey chapters on Cross-region comparison diasporas indenture compare premodern"
+      }
+     ],
+     "sources": [
+      {
+       "title": "Marina Carter, Coolitude: An Anthology of the Indian Labour Diaspora, Anthem Press, 2002",
+       "url": "https://doi.org/10.7135/upo9781843313670",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Dirk Hoerder, Cultures in Contact: World Migrations in the Second Millennium (Duke University Press, 2002)",
+       "url": "https://www.dukeupress.edu/Cultures-in-Contact",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Merry E. Wiesner-Hanks, Gender in History: Global Perspectives, 3rd edition (Wiley-Blackwell, 2021)",
+       "url": "https://www.wiley.com/en-us/Gender+in+History%3A+Global+Perspectives%2C+3rd+Edition-p-9781119719205",
+       "kind": "academic-book"
+      }
+     ],
+     "unitId": "t4",
+     "answerSections": [
+      {
+       "id": "steelman",
+       "label": "Strongest alternative reading",
+       "placeholder": "State the strongest alternative interpretation of the evidence fairly, and concede what it gets right…"
+      },
+      {
+       "id": "answer",
+       "label": "Evidence-based answer",
+       "placeholder": "Give your answer from the evidence, naming provenance and dating…"
+      },
+      {
+       "id": "limits",
+       "label": "Honest limits",
+       "placeholder": "Name what the evidence does not establish, where scholars disagree, and what would change your mind…"
+      },
+      {
+       "id": "tone",
+       "label": "Precision and next step",
+       "placeholder": "Distinguish observation from inference, avoid overclaiming, and name a concrete next source or test…"
+      }
+     ]
+    }
+   ],
+   "rubrics": [
+    {
+     "promptId": "t4-prompt-1",
+     "totalPoints": 100,
+     "modelAnswer": {
+      "answer": "Dimension by dimension, indenture was distinct contracted migration. Consent was compromised but contracts ran about five years; workers retained legal personhood, received wages, could complain to inspectors, strike and desert, and held return-passage terms, with many settling as cane farmers building villages, temples, schools and unions. Children were not born hereditary property. Chattel slavery's racial heritability and sale of persons were absent; recruitment deception and plantation discipline were present. The phrase works as indictment, not as legal description.",
+      "limits": "Registers hide family separation in India, unrecorded illness, deductions and sexual coercion of women recruited in smaller numbers, and Fiji outcomes differed from Natal or Trinidad in land and demography.",
+      "steelman": "Hugh Tinker's 'new system of slavery' stresses coercion planters and officials minimised. Recruitment by arkatis through Calcutta and Madras depots involved deception, debt and sometimes force; voyages, task work, overseer violence, penal sanctions for absence and movement restrictions governed Fiji plantation life from 1879.",
+      "tone": "Specify dimension and colony in every comparative claim, and cite girmitiya voices, letters, songs, oral history and Brij Lal's scholarship, beside emigration passes and inspectors' reports."
+     },
+     "sources": [
+      {
+       "title": "Marina Carter, Coolitude: An Anthology of the Indian Labour Diaspora, Anthem Press, 2002",
+       "url": "https://doi.org/10.7135/upo9781843313670",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Dirk Hoerder, Cultures in Contact: World Migrations in the Second Millennium (Duke University Press, 2002)",
+       "url": "https://www.dukeupress.edu/Cultures-in-Contact",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Merry E. Wiesner-Hanks, Gender in History: Global Perspectives, 3rd edition (Wiley-Blackwell, 2021)",
+       "url": "https://www.wiley.com/en-us/Gender+in+History%3A+Global+Perspectives%2C+3rd+Edition-p-9781119719205",
+       "kind": "academic-book"
+      }
+     ],
+     "criteria": [
+      {
+       "id": "t4-prompt-1-steelman",
+       "section": "steelman",
+       "criterion": "States Tinker's phrase fairly: recruitment deception and penal plantation discipline were minimised by officials",
+       "points": 15,
+       "guidance": "Full marks: the alternative is stated as its own proponents would state it, with its best evidence named. Half: an alternative is mentioned but weakened or unattributed. None: only your own reading appears, or the alternative is a caricature."
+      },
+      {
+       "id": "t4-prompt-1-concession",
+       "section": "steelman",
+       "criterion": "Concedes consent was compromised by recruiters, debt and need",
+       "points": 10,
+       "guidance": "Full marks: you name specifically what the other reading gets right and let it narrow your answer. Half: a general concession (\"both sides have a point\") with no specific. None: no concession, or concession immediately withdrawn."
+      },
+      {
+       "id": "t4-prompt-1-answer",
+       "section": "answer",
+       "criterion": "Adjudicates dimension by dimension: consent, term, heritability, wages, complaint, return, settlement in Fiji",
+       "points": 20,
+       "guidance": "Full marks: a direct answer to the set question, carried by named people, places, dates and mechanisms from this unit. Half: an answer is present but generic, or evidence is listed without being connected to the claim. None: process description (\"one must weigh evidence\") instead of an answer."
+      },
+      {
+       "id": "t4-prompt-1-sources",
+       "section": "answer",
+       "criterion": "Uses girmitiya voices beside emigration passes, registers and inspectors' reports, with provenance",
+       "points": 10,
+       "guidance": "Full marks: each load-bearing claim is tied to a named source whose provenance (who made it, when, for whom) you state. Half: sources are named but provenance or the claim-to-source link is missing. None: unattributed assertion, or a source cited for something it cannot show."
+      },
+      {
+       "id": "t4-prompt-1-limits",
+       "section": "limits",
+       "criterion": "Names hidden family separation, sexual coercion and colony-to-colony outcome variation",
+       "points": 15,
+       "guidance": "Full marks: you name what the surviving evidence cannot establish here and where scholars actually disagree. Half: generic caution (\"evidence is incomplete\") with no specific gap. None: certainty throughout, or limits that contradict your own answer."
+      },
+      {
+       "id": "t4-prompt-1-no-overclaim",
+       "section": "limits",
+       "criterion": "Avoids slavery-by-another-name and free-contract conclusions alike",
+       "points": 10,
+       "guidance": "Full marks: numbers carry ranges or methods, probability is not stated as fact, and silence is not treated as proof. Half: one overclaim that does not carry the argument. None: the conclusion depends on an exact figure, motive or intention the evidence cannot support."
+      },
+      {
+       "id": "t4-prompt-1-tone",
+       "section": "tone",
+       "criterion": "Treats girmitiyas as claim-makers and community builders, not labour units",
+       "points": 10,
+       "guidance": "Full marks: past people, including opponents and descendant communities, are described precisely and without caricature or euphemism. Half: loaded shorthand appears but is corrected elsewhere. None: moral verdicts substitute for evidence, or violence is euphemised."
+      },
+      {
+       "id": "t4-prompt-1-next-step",
+       "section": "tone",
+       "criterion": "Names Natal or Trinidad comparison that would test Fiji-specific conclusions",
+       "points": 10,
+       "guidance": "Full marks: a concrete next source, comparison or test is named, with what result would change your answer. Half: a direction is named (\"more research\") without a test. None: no next step, or a step that could not change anything."
+      }
+     ]
+    },
+    {
+     "promptId": "t4-prompt-2",
+     "totalPoints": 100,
+     "modelAnswer": {
+      "answer": "Colonial indenture transformed scale, race and coercion. Premodern diasporas moved through trade, service and kinship under varied local sovereignties; Fiji girmitiyas, from girmit, agreement, arrived under penal contracts to sugar districts where Indigenous Fijian land and chiefly institutions structured a racial order, and built Fiji Hindi, temples, festivals and unions through plantation lines, intermarriage and encounter. Family formation across caste and region, widow remarriage and women's negotiation were creations of indenture conditions, not survivals unchanged from India.",
+      "limits": "Indigenous Fijian sovereignty structures girmitiya belonging claims, and later coups and constitutions contested citizenship that settlement had made home over generations. Merchant diaspora evidence is also thinner and more elite than indenture registers.",
+      "steelman": "Continuity accounts note centuries of Indian Ocean mobility before indenture: merchants, soldiers, sailors and labourers built diasporas across Southeast Asia and the western Indian Ocean, with temples, kin networks and languages travelling long before plantation contracts.",
+      "tone": "Cite Indo-Fijian and Indigenous Fijian scholarship together, distinguish girmit memory from colonial record, and never treat diaspora communities as foreign in lands they have made home."
+     },
+     "sources": [
+      {
+       "title": "Marina Carter, Coolitude: An Anthology of the Indian Labour Diaspora, Anthem Press, 2002",
+       "url": "https://doi.org/10.7135/upo9781843313670",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Dirk Hoerder, Cultures in Contact: World Migrations in the Second Millennium (Duke University Press, 2002)",
+       "url": "https://www.dukeupress.edu/Cultures-in-Contact",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Merry E. Wiesner-Hanks, Gender in History: Global Perspectives, 3rd edition (Wiley-Blackwell, 2021)",
+       "url": "https://www.wiley.com/en-us/Gender+in+History%3A+Global+Perspectives%2C+3rd+Edition-p-9781119719205",
+       "kind": "academic-book"
+      }
+     ],
+     "criteria": [
+      {
+       "id": "t4-prompt-2-steelman",
+       "section": "steelman",
+       "criterion": "States continuity case fairly: Indian Ocean merchant and labour diasporas preceded indenture by centuries",
+       "points": 15,
+       "guidance": "Full marks: the alternative is stated as its own proponents would state it, with its best evidence named. Half: an alternative is mentioned but weakened or unattributed. None: only your own reading appears, or the alternative is a caricature."
+      },
+      {
+       "id": "t4-prompt-2-concession",
+       "section": "steelman",
+       "criterion": "Concedes temples, kin networks and languages travelled before plantation contracts",
+       "points": 10,
+       "guidance": "Full marks: you name specifically what the other reading gets right and let it narrow your answer. Half: a general concession (\"both sides have a point\") with no specific. None: no concession, or concession immediately withdrawn."
+      },
+      {
+       "id": "t4-prompt-2-answer",
+       "section": "answer",
+       "criterion": "Compares mobility, law, family, religion and belonging between merchant diasporas and Fiji girmitiya settlement",
+       "points": 20,
+       "guidance": "Full marks: a direct answer to the set question, carried by named people, places, dates and mechanisms from this unit. Half: an answer is present but generic, or evidence is listed without being connected to the claim. None: process description (\"one must weigh evidence\") instead of an answer."
+      },
+      {
+       "id": "t4-prompt-2-sources",
+       "section": "answer",
+       "criterion": "Combines indenture registers with letters, songs, oral history and Indo-Fijian scholarship",
+       "points": 10,
+       "guidance": "Full marks: each load-bearing claim is tied to a named source whose provenance (who made it, when, for whom) you state. Half: sources are named but provenance or the claim-to-source link is missing. None: unattributed assertion, or a source cited for something it cannot show."
+      },
+      {
+       "id": "t4-prompt-2-limits",
+       "section": "limits",
+       "criterion": "Names Indigenous Fijian sovereignty and thinner elite merchant evidence as limits",
+       "points": 15,
+       "guidance": "Full marks: you name what the surviving evidence cannot establish here and where scholars actually disagree. Half: generic caution (\"evidence is incomplete\") with no specific gap. None: certainty throughout, or limits that contradict your own answer."
+      },
+      {
+       "id": "t4-prompt-2-no-overclaim",
+       "section": "limits",
+       "criterion": "Avoids unchanged-India and rootless-assimilation diaspora claims",
+       "points": 10,
+       "guidance": "Full marks: numbers carry ranges or methods, probability is not stated as fact, and silence is not treated as proof. Half: one overclaim that does not carry the argument. None: the conclusion depends on an exact figure, motive or intention the evidence cannot support."
+      },
+      {
+       "id": "t4-prompt-2-tone",
+       "section": "tone",
+       "criterion": "Cites Indo-Fijian and Indigenous Fijian scholarship together on belonging",
+       "points": 10,
+       "guidance": "Full marks: past people, including opponents and descendant communities, are described precisely and without caricature or euphemism. Half: loaded shorthand appears but is corrected elsewhere. None: moral verdicts substitute for evidence, or violence is euphemised."
+      },
+      {
+       "id": "t4-prompt-2-next-step",
+       "section": "tone",
+       "criterion": "Names land or citizenship evidence that would test belonging claims by 1920",
+       "points": 10,
+       "guidance": "Full marks: a concrete next source, comparison or test is named, with what result would change your answer. Half: a direction is named (\"more research\") without a test. None: no next step, or a step that could not change anything."
+      }
+     ]
+    }
+   ],
+   "coverage": [
+    {
+     "claimId": "C01",
+     "claim": "Indenture expanded after slavery abolition to supply plantation labour.",
+     "cardIds": [
+      "t4-card-1"
+     ],
+     "quizIds": [
+      "t4-quiz-1",
+      "t4-quiz-6"
+     ],
+     "promptIds": [
+      "t4-prompt-1"
+     ]
+    },
+    {
+     "claimId": "C02",
+     "claim": "Recruitment in India mixed deception, debt, coercion and wage-seeking.",
+     "cardIds": [
+      "t4-card-2"
+     ],
+     "quizIds": [
+      "t4-quiz-2"
+     ],
+     "promptIds": []
+    },
+    {
+     "claimId": "C03",
+     "claim": "Contracts, penal sanctions and movement restrictions made indenture coercive.",
+     "cardIds": [
+      "t4-card-3"
+     ],
+     "quizIds": [
+      "t4-quiz-3"
+     ],
+     "promptIds": [
+      "t4-prompt-1",
+      "t4-prompt-2"
+     ]
+    },
+    {
+     "claimId": "C04",
+     "claim": "Wages, complaint, return passage and settlement distinguished indenture from chattel slavery.",
+     "cardIds": [
+      "t4-card-4"
+     ],
+     "quizIds": [
+      "t4-quiz-1",
+      "t4-quiz-4"
+     ],
+     "promptIds": []
+    },
+    {
+     "claimId": "C05",
+     "claim": "Fiji girmitiyas built villages, temples, schools and unions after contracts.",
+     "cardIds": [
+      "t4-card-5"
+     ],
+     "quizIds": [
+      "t4-quiz-2",
+      "t4-quiz-5"
+     ],
+     "promptIds": [
+      "t4-prompt-2"
+     ]
+    },
+    {
+     "claimId": "C06",
+     "claim": "Women migrants faced recruitment scarcity, sexual coercion and new household forms.",
+     "cardIds": [
+      "t4-card-6"
+     ],
+     "quizIds": [
+      "t4-quiz-3",
+      "t4-quiz-6"
+     ],
+     "promptIds": []
+    },
+    {
+     "claimId": "C07",
+     "claim": "Earlier Indian Ocean diasporas preceded and shaped indenture networks.",
+     "cardIds": [
+      "t4-card-7"
+     ],
+     "quizIds": [
+      "t4-quiz-4"
+     ],
+     "promptIds": []
+    },
+    {
+     "claimId": "C08",
+     "claim": "Indenture's end followed Indian nationalist pressure and colonial scandal.",
+     "cardIds": [
+      "t4-card-8"
+     ],
+     "quizIds": [
+      "t4-quiz-5"
+     ],
+     "promptIds": [
+      "t4-prompt-1",
+      "t4-prompt-2"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "Marina Carter, Coolitude: An Anthology of the Indian Labour Diaspora, Anthem Press, 2002",
+     "url": "https://doi.org/10.7135/upo9781843313670",
+     "kind": "academic-book",
+     "note": "Indenture, Fiji and girmitiya history.",
+     "sourceId": "carter-coolitude"
+    },
+    {
+     "title": "Dirk Hoerder, Cultures in Contact: World Migrations in the Second Millennium (Duke University Press, 2002)",
+     "url": "https://www.dukeupress.edu/Cultures-in-Contact",
+     "kind": "academic-book",
+     "note": "World migrations and diaspora comparison.",
+     "sourceId": "hoerder-cultures-in-contact"
+    },
+    {
+     "title": "Merry E. Wiesner-Hanks, Gender in History: Global Perspectives, 3rd edition (Wiley-Blackwell, 2021)",
+     "url": "https://www.wiley.com/en-us/Gender+in+History%3A+Global+Perspectives%2C+3rd+Edition-p-9781119719205",
+     "kind": "academic-book",
+     "note": "Women, households and migrant labour.",
+     "sourceId": "wiesner-hanks-gender-in-history"
+    }
+   ],
+   "map": {
+    "title": "Indian indenture and Pacific settlement",
+    "dateLabel": "1879–1920",
+    "caveat": "Routes are schematic; return, remittance and later diaspora movement branched beyond plantation colonies.",
+    "places": [
+     {
+      "name": "Calcutta / Madras depots",
+      "note": "Recruitment and emigration registration",
+      "certainty": "attested"
+     },
+     {
+      "name": "Fiji sugar districts",
+      "note": "Girmitiya plantation labour and settlement",
+      "certainty": "attested"
+     },
+     {
+      "name": "Mauritius",
+      "note": "Early indenture sugar colony",
+      "certainty": "attested"
+     },
+     {
+      "name": "Trinidad / Guyana",
+      "note": "Caribbean indenture and settlement",
+      "certainty": "attested"
+     },
+     {
+      "name": "Natal, South Africa",
+      "note": "Indenture and Gandhi's campaigns",
+      "certainty": "attested"
+     }
+    ],
+    "routes": [
+     {
+      "from": "Calcutta / Madras depots",
+      "to": "Fiji sugar districts",
+      "note": "Indenture voyages to Pacific plantations"
+     },
+     {
+      "from": "Calcutta / Madras depots",
+      "to": "Trinidad / Guyana",
+      "note": "Atlantic indenture migration"
+     }
+    ],
+    "sourceRefs": [
+     {
+      "sourceId": "carter-coolitude",
+      "locator": "Indian indenture study chapters on Indian indenture Pacific settlement"
+     }
+    ]
+   },
+   "timeline": [
+    {
+     "dateLabel": "1838",
+     "label": "Indian indenture to British Guiana",
+     "note": "Post-abolition labour system expands"
+    },
+    {
+     "dateLabel": "1879",
+     "label": "First indentured ship to Fiji",
+     "note": "Sugar plantation recruitment begins"
+    },
+    {
+     "dateLabel": "1916",
+     "label": "Last Fiji indenture arrivals",
+     "note": "Recruitment ends amid pressure"
+    },
+    {
+     "dateLabel": "1917–1920",
+     "label": "Indenture abolished",
+     "note": "Indian nationalist campaign succeeds"
+    },
+    {
+     "dateLabel": "1920s",
+     "label": "Girmitiya settlement consolidates",
+     "note": "Villages, temples, schools, unions"
+    },
+    {
+     "dateLabel": "1970",
+     "label": "Fiji independence",
+     "note": "Diaspora citizenship contested anew"
+    }
+   ]
+  }
+ ]
+}
