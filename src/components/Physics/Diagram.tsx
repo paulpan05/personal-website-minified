@@ -41,7 +41,7 @@ function curve(
 }
 
 function axisLabels(spec: string): { x: string; y: string } {
-  const xMatch = spec.match(/x:\s*([^;]+?)(?:,\s*y:|$)/i)
+  const xMatch = spec.match(/x:\s*([^;,]+?)(?:[;,]\s*y:|$)/i)
   const yMatch = spec.match(/y:\s*([^;]+)/i)
   const clean = (s: string | undefined, fallback: string) =>
     (s ?? fallback).trim().slice(0, 44)
@@ -180,7 +180,58 @@ function GeometryDiagram({ diagram }: { diagram: PhysicsDiagram }) {
   const cx = W / 2
   const cy = H / 2
 
-  if (/lens|mirror|focal|image formation/.test(text)) {
+  if (/minkowski|simultaneity|spacetime diagram/.test(text)) {
+    // Minkowski diagram: S axes plus tilted S' axes toward ct = x.
+    const o: Pt = [cx - 130, cy + 120]
+    return (
+      <g className="physics-diagram-shape">
+        <Arrow from={o} to={[o[0] + 300, o[1]]} label="x" />
+        <Arrow from={o} to={[o[0], o[1] - 240]} label="ct" />
+        <line x1={o[0]} y1={o[1]} x2={o[0] + 240} y2={o[1] - 240} className="physics-diagram-axis-line" />
+        <Arrow from={o} to={[o[0] + 280, o[1] - 84]} label="x'" dashed />
+        <Arrow from={o} to={[o[0] + 84, o[1] - 240]} label="ct'" dashed />
+        <line x1={o[0] + 40} y1={o[1] - 150} x2={o[0] + 280} y2={o[1] - 222} className="physics-diagram-axis-line" />
+        <text x={o[0] + 238} y={o[1] - 248}>ct = x</text>
+      </g>
+    )
+  }
+  if (/phase portrait|phase space|phase-space/.test(text)) {
+    // Phase portrait: nested energy contours in the (q, p) plane.
+    return (
+      <g className="physics-diagram-shape">
+        <Axes xLabel="q" yLabel="p" />
+        {[0.35, 0.62, 0.9].map((f) => (
+          <ellipse key={f} cx={cx} cy={cy} rx={215 * f} ry={118 * f} />
+        ))}
+        <path d={`M ${cx - 230} ${cy + 60} Q ${cx} ${cy - 150} ${cx + 230} ${cy + 60}`} className="physics-diagram-axis-line" />
+        <text x={cx + 150} y={cy - 108}>separatrix</text>
+        <text x={cx - 58} y={cy - 128}>H(q, p) = E</text>
+      </g>
+    )
+  }
+  if (/energy level|level splitting|energy ladder|spectral term|fine structure|hyperfine/.test(text)) {
+    // Energy-level ladder: gross level splitting into components.
+    const levels: Array<[number, string]> = [
+      [86, '2P3/2'],
+      [150, '2P1/2'],
+      [196, '2S1/2'],
+    ]
+    return (
+      <g className="physics-diagram-shape">
+        <Axes xLabel="" yLabel="energy" />
+        <line x1={170} y1={150} x2={300} y2={150} />
+        <text x={176} y={138}>n = 2 (gross)</text>
+        {levels.map(([y, label]) => (
+          <g key={label}>
+            <line x1={400} y1={y} x2={520} y2={y} />
+            <line x1={300} y1={150} x2={400} y2={y} className="physics-diagram-axis-line" />
+            <text x={528} y={y + 4}>{label}</text>
+          </g>
+        ))}
+      </g>
+    )
+  }
+  if (/geometrical optics|lenses|mirrors imaging|image formation|thin lens/.test(text)) {
     return (
       <g className="physics-diagram-shape">
         <line x1={70} y1={cy} x2={W - 70} y2={cy} className="physics-diagram-axis-line" />
@@ -208,7 +259,7 @@ function GeometryDiagram({ diagram }: { diagram: PhysicsDiagram }) {
       </g>
     )
   }
-  if (/orbit|ellipse|kepler|planet|satellite/.test(text)) {
+  if (/kepler|orbital mechanics|two-body|central.force orbit|satellite orbit/.test(text)) {
     return (
       <g className="physics-diagram-shape">
         <ellipse cx={cx} cy={cy} rx={215} ry={118} />
@@ -235,7 +286,7 @@ function GeometryDiagram({ diagram }: { diagram: PhysicsDiagram }) {
       </g>
     )
   }
-  if (/incline|ramp|slope|wedge/.test(text)) {
+  if (/incline|ramp|wedge|free-body/.test(text)) {
     return (
       <g className="physics-diagram-shape">
         <path d={`M 110 ${H - 70} L ${W - 130} ${H - 70} L ${W - 130} 105 z`} />
@@ -258,7 +309,7 @@ function GeometryDiagram({ diagram }: { diagram: PhysicsDiagram }) {
       </g>
     )
   }
-  if (/slit|diffraction|interference|barrier/.test(text)) {
+  if (/double.slit|single.slit|diffraction grating|slit/.test(text)) {
     return (
       <g className="physics-diagram-shape">
         {[0, 1, 2].map((i) => (
@@ -289,6 +340,19 @@ function GeometryDiagram({ diagram }: { diagram: PhysicsDiagram }) {
   const tuples = [...diagram.spec.matchAll(/\((-?\d+(?:\.\d+)?),\s*(-?\d+(?:\.\d+)?)\)/g)]
     .map((m) => [Number(m[1]), Number(m[2])] as Pt)
     .filter(([a, b]) => Math.abs(a) <= 20 && Math.abs(b) <= 20)
+  if (tuples.length < 2 && !/vector|component|resultant/.test(text)) {
+    // No plottable coordinates and not a vector diagram: an honest
+    // labelled schematic on the spec's own axes, with no invented
+    // subject labels.
+    const { x, y } = axisLabels(diagram.spec)
+    return (
+      <g className="physics-diagram-shape">
+        <Axes xLabel={x} yLabel={y} />
+        <polyline points={curve((v) => 1 - Math.exp(-v * 2.4), 0, 1, 1.1)} className="physics-diagram-curve" />
+        <polyline points={curve((v) => v * 0.85, 0, 1, 1.1)} className="physics-diagram-curve physics-diagram-curve-alt" />
+      </g>
+    )
+  }
   const vectors: Pt[] = tuples.length >= 2 ? tuples.slice(0, 3) : [[3, 2], [1, 3]]
   const maxAbs = Math.max(4, ...vectors.flatMap(([a, b]) => [Math.abs(a), Math.abs(b)]))
   const scale = 105 / maxAbs
@@ -531,10 +595,6 @@ export function PhysicsDiagramFigure({
           Schematic computed from the unit specification, not to scale
           unless coordinates are stated.
         </span>
-        <details className="physics-diagram-spec">
-          <summary>Diagram specification</summary>
-          <code>{diagram.spec}</code>
-        </details>
       </figcaption>
     </figure>
   )

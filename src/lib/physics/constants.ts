@@ -38,12 +38,21 @@ export function formatConstantValue(entry: PhysicsConstant): string {
   if (Number.isInteger(value) && Math.abs(value) < 1e15) {
     return value.toLocaleString('en-US')
   }
+  // Preserve enough digits that the displayed value is consistent
+  // with its stated uncertainty (measured) or defining relation
+  // (exact, where the decimal display itself is rounded).
+  const relative = entry.exact || entry.uncertainty === 0
+    ? 0
+    : entry.uncertainty / Math.abs(value)
+  const sigFigs = relative > 0
+    ? Math.min(15, Math.max(10, Math.ceil(-Math.log10(relative)) + 2))
+    : 15
   const exponent = Math.floor(Math.log10(Math.abs(value)))
   if (exponent >= -3 && exponent <= 6) {
-    return String(Number(value.toPrecision(10)))
+    return String(Number(value.toPrecision(sigFigs)))
   }
   const mantissa = value / 10 ** exponent
-  return `${Number(mantissa.toPrecision(10))} × 10^${exponent}`
+  return `${Number(mantissa.toPrecision(sigFigs))} × 10^${exponent}`
 }
 
 export function formatConstantUncertainty(

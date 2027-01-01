@@ -297,8 +297,10 @@ export function PhysicsCardsPage({
       <header className="physics-header">
         <h1>Flashcards — {unit.title}</h1>
         <p className="physics-meta">
-          {unit.cards.length} cards, spaced repetition. Grades save
-          signed out in this browser and sync when signed in.
+          {unit.cards.length} cards, spaced repetition. Try to recall
+          each answer before revealing it, then grade your recall to
+          schedule the next review. Grades save signed out in this
+          browser and sync when signed in.
         </p>
       </header>
       <PhysicsCards
@@ -480,9 +482,9 @@ export function PhysicsConstantsPage() {
         <h1>Physical constants</h1>
         <p className="physics-intro">
           {PHYSICS_CONSTANTS.length} constants from one registry: SI
-          defining constants are exact; measured values follow CODATA
-          2022 with their uncertainties. Units use these values
-          throughout.
+          defining constants are exact (their decimal displays may be
+          rounded); measured values follow CODATA 2022 with their
+          uncertainties. Units use these values throughout.
         </p>
       </header>
       <div className="physics-table-wrap">
@@ -542,7 +544,7 @@ export function PhysicsSourcesPage() {
             <h2>{source.title}</h2>
             <p className="physics-meta">
               {source.authors.join(', ')}
-              {source.edition ? ` · ${source.edition} edition` : ''}
+              {source.edition ? ` · ${source.edition}${/edition$/i.test(source.edition) ? '' : ' edition'}` : ''}
               {source.year ? ` · ${source.year}` : ''} · {source.kind} ·{' '}
               {source.licence}
             </p>
