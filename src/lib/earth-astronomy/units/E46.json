@@ -1,0 +1,755 @@
+{
+ "id": "E46",
+ "slug": "glacial-landforms-quaternary-deposits",
+ "title": "Glacial landforms, Quaternary deposits",
+ "half": "earth",
+ "sectionId": "earth-e",
+ "sectionTitle": "E. Surface processes and geomorphology",
+ "prereqs": [
+  "E04"
+ ],
+ "accelerated": false,
+ "hours": 3,
+ "question": "How do we reconstruct vanished ice sheets from the landforms and sediments they left behind?",
+ "summary": "Glaciers erode by abrasion and plucking, transport debris, and deposit unsorted till and sorted meltwater sediment. Moraines, drumlins, eskers, outwash plains, and varved lake sediments map former ice extent, flow direction, and retreat history. Quaternary deposits record repeated glaciations over the last 2.58 million years.",
+ "entry": {
+  "invitation": "Boulders sitting on bedrock of a different rock type, far from any cliff, are receipts for transport by ice.",
+  "whyItMatters": "Ice sheets covered much of northern continents repeatedly, shaping soils, lakes, coasts, and groundwater aquifers. Their deposits date landscape evolution and calibrate how ice responds to climate change recorded in the Quaternary.",
+  "shortAnswer": "Glaciers erode bedrock by abrasion, where debris-laden ice grinds and striates surfaces, and by plucking, where freeze-on and pressure changes quarry jointed blocks. Erosional forms include cirques, aretes, horns, U-shaped valleys, hanging valleys, and fjords. Deposition produces till, unsorted sediment from clay to boulders dropped directly by ice, and stratified drift sorted by meltwater into outwash plains, eskers, and kames. Moraines mark former ice margins, terminal at maximum extent and recessional during pauses in retreat, while drumlins and striations record flow direction. Erratics, boulders of foreign lithology, trace transport paths from source outcrops. Proglacial lakes deposit varves, annual couplets of summer silt and winter clay, and dropstones from icebergs. The Quaternary Period, the last 2.58 million years, saw repeated glacial-interglacial cycles, with ice sheets reaching mid-latitudes and sea level falling about 120 metres at the last glacial maximum around 20,000 years ago. Dating by radiocarbon, luminescence, and cosmogenic nuclides ties landforms to that chronology.",
+  "canSay": [
+   "Distinguish till from stratified drift by sorting and structure.",
+   "Use moraines, drumlins, striations, and erratics to reconstruct ice flow and extent.",
+   "Explain varves and dropstones as proglacial lake evidence."
+  ],
+  "shouldNotClaim": [
+   "Call every unsorted deposit glacial till without context.",
+   "Assume one moraine means one glaciation.",
+   "Date a landform by freshness of appearance alone."
+  ],
+  "whereThisLands": "Glacial deposits are a map and archive: form gives flow and margin position, sediment gives process, and dating gives retreat chronology."
+ },
+ "claims": [
+  {
+   "id": "C01",
+   "claim": "Glaciers erode by abrasion and plucking, producing striations, cirques, and U-shaped valleys."
+  },
+  {
+   "id": "C02",
+   "claim": "Till is unsorted sediment deposited directly by ice; stratified drift is sorted by meltwater."
+  },
+  {
+   "id": "C03",
+   "claim": "Moraines mark former ice margins; recessional moraines record pauses during retreat."
+  },
+  {
+   "id": "C04",
+   "claim": "Drumlins, striations, and erratics record ice-flow direction and transport paths."
+  },
+  {
+   "id": "C05",
+   "claim": "Eskers are sinuous ridges of sorted sediment from subglacial meltwater channels."
+  },
+  {
+   "id": "C06",
+   "claim": "Outwash plains and valley trains deposit sorted sand and gravel beyond ice margins."
+  },
+  {
+   "id": "C07",
+   "claim": "Varves are annual lake couplets; dropstones record ice-rafted debris."
+  },
+  {
+   "id": "C08",
+   "claim": "Quaternary glaciations repeated over 2.58 million years with large sea-level swings."
+  },
+  {
+   "id": "C09",
+   "claim": "Last glacial maximum sea level was about 120 m lower, near 20,000 years ago."
+  },
+  {
+   "id": "C10",
+   "claim": "Radiocarbon, luminescence, and cosmogenic dating constrain deglaciation chronology."
+  }
+ ],
+ "sections": [
+  {
+   "id": "mechanism",
+   "title": "Mechanisms: erosion, transport, deposition",
+   "bullets": [
+    {
+     "text": "Abrasion occurs where rock debris embedded in basal ice grinds bedrock, producing striations, grooves, and polished surfaces aligned with flow. Abrasion rate depends on debris supply, ice velocity, and effective pressure at the bed, and it generates fine rock flour.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "cuffey-paterson-glaciers-4e",
+       "locator": "glacial erosion processes"
+      }
+     ]
+    },
+    {
+     "text": "Plucking quarries jointed bedrock where water freezes onto blocks or pressure fluctuations loosen them, especially on lee sides of bumps. The resulting roches moutonnees are smooth and striated up-flow, steep and quarried down-flow, giving flow direction at a glance.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "cuffey-paterson-glaciers-4e",
+       "locator": "glacial erosion processes"
+      }
+     ]
+    },
+    {
+     "text": "Mountain glaciation carves cirques at valley heads, sharp aretes between cirques, pyramidal horns, and U-shaped troughs with hanging tributary valleys and truncated spurs. Fjords are glacial troughs drowned by postglacial sea-level rise, often overdeepened below sea level.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "cuffey-paterson-glaciers-4e",
+       "locator": "glacial erosion processes"
+      }
+     ]
+    },
+    {
+     "text": "Till is sediment deposited directly by ice without water sorting: a matrix of clay, silt, and sand supporting pebbles and boulders of mixed lithology. Lodgement till plastered beneath moving ice is dense and fissile; ablation till from melting stagnant ice is looser and hummocky.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "glacial deposits"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "Evidence: landforms and sediment diagnosis",
+   "bullets": [
+    {
+     "text": "Stratified drift is sorted and layered by meltwater: outwash sand and gravel beyond margins, eskers in subglacial channels, kames from sediment let down from ice-surface ponds, and deltaic deposits where streams entered proglacial lakes. Sorting is the diagnostic contrast with till.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "glacial deposits"
+      }
+     ]
+    },
+    {
+     "text": "End moraines accumulate at ice margins where debris delivery balances melting, terminal moraines at maximum extent and recessional moraines at stillstands during retreat. Lateral moraines line valley-glacier edges and merge into medial moraines where tributaries join.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "glacial landforms"
+      }
+     ]
+    },
+    {
+     "text": "Drumlins are streamlined hills of till or bedrock, steep at the up-flow end and tapered down-flow, occurring in swarms that map fast ice flow. Their orientation, with striations and erratic trains, reconstructs flow patterns of vanished ice sheets.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "glaciation and ice ages"
+      }
+     ]
+    },
+    {
+     "text": "Erratics are boulders whose lithology matches a distant source outcrop, transported by ice and dropped on foreign bedrock. Mapping erratic dispersal fans traces flow paths and can identify ice divides where transport directions diverge.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "glaciation and ice ages"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quantitative",
+   "title": "Quantitative reasoning: extent, sea level, chronology",
+   "bullets": [
+    {
+     "text": "Eskers are sinuous ridges of sand and gravel deposited in subglacial or englacial meltwater tunnels, preserved when ice melts away. They can run uphill over topography because pressurized water flow follows hydraulic potential, not simply surface slope.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "glacial deposits and meltwater"
+      }
+     ]
+    },
+    {
+     "text": "Proglacial lakes form where ice dams drainage, depositing varves: coarser silt in summer melt season and fine clay settling under winter ice cover. Counting varve couplets gives annual chronologies, and dropstones piercing laminae record icebergs calving into the lake.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "glacial lakes and deposits"
+      }
+     ]
+    },
+    {
+     "text": "Kettle lakes occupy depressions left when buried ice blocks melt within outwash or till, producing pitted topography. Hummocky dead-ice terrain with kettles, kames, and chaotic drainage records stagnant ice wasting rather than orderly margin retreat.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "glacial deposits and meltwater"
+      }
+     ]
+    },
+    {
+     "text": "The Quaternary Period spans the last 2.58 million years, with dozens of glacial-interglacial cycles paced by orbital variations and amplified by feedbacks. Earlier cycles were about 41,000 years, later ones roughly 100,000 years with larger ice sheets.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "iugs-timescale",
+       "locator": "International Chronostratigraphic Chart: Quaternary Period"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "limits",
+   "title": "Limits: multiple glaciations and preservation",
+   "bullets": [
+    {
+     "text": "At the last glacial maximum, about 20,000 years ago, ice covered much of northern North America and Eurasia and sea level stood about 120 metres below present, exposing continental shelves and land bridges. Deglaciation raised sea level and rebounded depressed crust isostatically.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "nsidc",
+       "locator": "cryosphere and ice-sheet records"
+      },
+      {
+       "sourceId": "iugs-timescale",
+       "locator": "International Chronostratigraphic Chart: Quaternary Period"
+      }
+     ]
+    },
+    {
+     "text": "Crust depressed hundreds of metres beneath ice sheets rebounds after unloading, tilting former lake shorelines and raising beaches. Raised shoreline elevations therefore record both sea-level change and isostatic recovery, which must be separated before interpreting either.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "iugs-timescale",
+       "locator": "International Chronostratigraphic Chart: Quaternary Period"
+      }
+     ]
+    },
+    {
+     "text": "Dating ties landforms to chronology: radiocarbon on organic material bracketing tills, luminescence on outwash sand last exposed to light, and cosmogenic nuclide exposure ages on moraine boulders. Each dates a different event, so agreement among methods strengthens a retreat history.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "glaciation, dating, and ice ages"
+      }
+     ]
+    },
+    {
+     "text": "Multiple glaciations overprint one another: younger ice erodes or buries older deposits, and the most extensive advance may not be the most recent. Interglacial soils and sediments between tills prove separate glaciations where a single advance might otherwise be assumed.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "iugs-timescale",
+       "locator": "International Chronostratigraphic Chart: Quaternary Period"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "diagrams": [
+  {
+   "id": "d1",
+   "title": "Glacial landform map",
+   "kind": "map",
+   "spec": "Plan map 0-50 km, north arrow, scale bar, schematic layout: terminal moraine arc at x=40 km, recessional arcs at x=32 and 24 km, drumlin swarm oriented NW-SE in centre, esker sinuous ridge running NW-SE, outwash plain SE of terminal moraine, kettle lakes, erratic train from marked source at NW corner. Ice-flow arrows NW to SE. Label schematic map.",
+   "alt": "Schematic map: margin positions and flow direction are read from landform assemblages."
+  },
+  {
+   "id": "d2",
+   "title": "Till versus stratified drift sections",
+   "kind": "cross-section",
+   "spec": "Two measured-style schematic sections 0-10 m deep: left, 0-6 m unsorted matrix-supported till (clay to boulders, striated clasts) over striated bedrock at 6 m; right, 0-8 m layered sorted outwash sand/gravel with cross-bedding, kettle fill lens 2-5 m. Grain-size annotations each layer. Label schematic sections.",
+   "alt": "Schematic sections: sorting and structure distinguish direct ice deposition from meltwater deposition."
+  }
+ ],
+ "practice": {
+  "title": "Reconstruct ice flow",
+  "prompt": "A map shows striations trending NW-SE, drumlins with steep ends facing NW, an arcuate moraine convex toward SE, and granite erratics whose only source outcrop lies 80 km NW. State ice-flow direction, margin position meaning, and one dating method for the moraine with what event it dates.",
+  "checker": {
+   "type": "rubric"
+  },
+  "rubric": [
+   "Infers flow from NW to SE using at least two indicators",
+   "Identifies moraine as former margin position",
+   "Names a valid dating method",
+   "States correctly what event that method dates"
+  ],
+  "solution": "Flow was NW to SE: drumlin steep ends face up-flow NW, erratics travelled from NW source, moraine convex SE marks margin. Cosmogenic nuclide exposure dating of moraine boulders dates surface exposure after ice retreat; radiocarbon on organics above/below till brackets deposition."
+ },
+ "cards": [
+  {
+   "id": "k1",
+   "front": "Abrasion versus plucking?",
+   "back": "Debris-laden ice grinding and striating versus quarrying jointed blocks, especially lee sides.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "cuffey-paterson-glaciers-4e",
+     "locator": "glacial erosion processes"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "front": "Till versus stratified drift?",
+   "back": "Unsorted, matrix-supported, direct ice deposition versus sorted, layered meltwater sediment.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "glacial deposits"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "front": "What do end moraines mark?",
+   "back": "Former ice-margin positions; terminal at maximum, recessional at retreat stillstands.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "glacial landforms"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "front": "How do drumlins show flow direction?",
+   "back": "Steep end up-flow, tapered tail down-flow, in oriented swarms.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "glaciation and ice ages"
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "front": "What is an esker?",
+   "back": "Sinuous sorted ridge from a subglacial meltwater channel, preserved after ice melts.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "glacial deposits and meltwater"
+    }
+   ]
+  },
+  {
+   "id": "k6",
+   "front": "Where does outwash deposit?",
+   "back": "Beyond the margin in plains and valley trains of sorted sand and gravel.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "glacial deposits and meltwater"
+    }
+   ]
+  },
+  {
+   "id": "k7",
+   "front": "What are varves and dropstones?",
+   "back": "Annual summer silt/winter clay lake couplets; stones dropped from icebergs into laminae.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "glacial lakes and deposits"
+    }
+   ]
+  },
+  {
+   "id": "k8",
+   "front": "How long is the Quaternary?",
+   "back": "Last 2.58 million years of repeated glacial-interglacial cycles.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "iugs-timescale",
+     "locator": "International Chronostratigraphic Chart: Quaternary Period"
+    }
+   ]
+  },
+  {
+   "id": "k9",
+   "front": "Last glacial maximum sea level?",
+   "back": "About 120 m below present, around 20,000 years ago.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "nsidc",
+     "locator": "cryosphere and ice-sheet records"
+    }
+   ]
+  },
+  {
+   "id": "k10",
+   "front": "Name three deglaciation dating methods.",
+   "back": "Radiocarbon, luminescence, and cosmogenic nuclide exposure dating.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "glaciation, dating, and ice ages"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "question": "Till is distinguished from outwash mainly by:",
+   "options": [
+    "Red colour versus grey colour in all cases",
+    "Presence of fossils versus absence of fossils",
+    "Deposition in lakes versus deposition on land",
+    "Unsorted matrix-supported versus sorted layers"
+   ],
+   "answerIndex": 3,
+   "explanation": "Sorting records water versus direct ice deposition.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "glacial deposits"
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "question": "Drumlin steep ends face:",
+   "options": [
+    "Up-flow, tails pointing down-flow",
+    "Down-flow, with tails pointing up-flow always",
+    "Perpendicular to ice flow in every swarm",
+    "Toward the nearest moraine regardless of flow"
+   ],
+   "answerIndex": 0,
+   "explanation": "Streamlining records flow direction.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "glaciation and ice ages"
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "question": "An erratic boulder indicates:",
+   "options": [
+    "River transport from the nearest cliff face",
+    "Volcanic ejection from a local vent nearby",
+    "Human placement in every documented case",
+    "Ice transport from a distant outcrop"
+   ],
+   "answerIndex": 3,
+   "explanation": "Foreign lithology traces transport paths.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "glaciation and ice ages"
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "question": "Eskers can run uphill because subglacial water:",
+   "options": [
+    "Always flows toward higher surface elevation",
+    "Is pushed by wind across the ice surface",
+    "Pressurized flow follows hydraulic potential",
+    "Freezes and expands along the channel bed"
+   ],
+   "answerIndex": 2,
+   "explanation": "Pressurized flow need not follow surface slope.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "glacial deposits and meltwater"
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "question": "Varve couplets record:",
+   "options": [
+    "Annual summer silt, winter clay settling",
+    "Daily tides in a proglacial lake basin",
+    "Single floods separated by soil horizons",
+    "Volcanic eruptions in successive years"
+   ],
+   "answerIndex": 0,
+   "explanation": "Seasonal deposition gives annual counts.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "glacial lakes and deposits"
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "question": "Recessional moraines form during:",
+   "options": [
+    "Maximum advance beyond all older moraines",
+    "Complete absence of debris in the ice",
+    "Subglacial flooding beneath thick ice only",
+    "Stillstands in overall ice-margin retreat"
+   ],
+   "answerIndex": 3,
+   "explanation": "Pauses build ridges inside the terminal moraine.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "glacial landforms"
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "question": "Last glacial maximum sea level was about:",
+   "options": [
+    "12 metres above present near 20,000 years ago",
+    "120 m below present near 20,000 years ago",
+    "Exactly present level throughout glaciation",
+    "120 metres above present at maximum ice"
+   ],
+   "answerIndex": 1,
+   "explanation": "Water stored in ice sheets lowered oceans.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "nsidc",
+     "locator": "cryosphere and ice-sheet records"
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "question": "Interglacial soil between two tills proves:",
+   "options": [
+    "One continuous glaciation with no retreat",
+    "Separate glaciations, ice-free interval between",
+    "Till deposited by rivers rather than ice",
+    "Soil formed beneath thick moving ice"
+   ],
+   "answerIndex": 1,
+   "explanation": "Weathering requires exposure between advances.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "iugs-timescale",
+     "locator": "International Chronostratigraphic Chart: Quaternary Period"
+    }
+   ]
+  }
+ ],
+ "coverage": [
+  {
+   "claimId": "C01",
+   "cardIds": [
+    "k1"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C02",
+   "cardIds": [
+    "k2"
+   ],
+   "quizIds": [
+    "q1"
+   ]
+  },
+  {
+   "claimId": "C03",
+   "cardIds": [
+    "k3"
+   ],
+   "quizIds": [
+    "q6"
+   ]
+  },
+  {
+   "claimId": "C04",
+   "cardIds": [
+    "k4"
+   ],
+   "quizIds": [
+    "q2",
+    "q3"
+   ]
+  },
+  {
+   "claimId": "C05",
+   "cardIds": [
+    "k5"
+   ],
+   "quizIds": [
+    "q4"
+   ]
+  },
+  {
+   "claimId": "C06",
+   "cardIds": [
+    "k6"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C07",
+   "cardIds": [
+    "k7"
+   ],
+   "quizIds": [
+    "q5"
+   ]
+  },
+  {
+   "claimId": "C08",
+   "cardIds": [
+    "k8"
+   ],
+   "quizIds": [
+    "q8"
+   ]
+  },
+  {
+   "claimId": "C09",
+   "cardIds": [
+    "k9"
+   ],
+   "quizIds": [
+    "q7"
+   ]
+  },
+  {
+   "claimId": "C10",
+   "cardIds": [
+    "k10"
+   ],
+   "quizIds": []
+  }
+ ],
+ "sources": [
+  {
+   "sourceId": "earle-physical-geology-2e",
+   "note": "Open landform treatment"
+  },
+  {
+   "sourceId": "marshak-earth-7e",
+   "note": "Landscape context"
+  },
+  {
+   "sourceId": "cuffey-paterson-glaciers-4e",
+   "note": "Glacier process depth"
+  },
+  {
+   "sourceId": "nsidc",
+   "note": "Ice records provenance"
+  },
+  {
+   "sourceId": "iugs-timescale",
+   "note": "Quaternary boundary age"
+  }
+ ],
+ "datedFacts": [
+  {
+   "fact": "Quaternary Period spans the last 2.58 million years; last glacial maximum sea level about 120 m below present near 20,000 years ago",
+   "asOf": "2026-12-31",
+   "sourceId": "iugs-timescale"
+  }
+ ],
+ "code": null,
+ "codeNaReason": "Identification and interpretation unit: landform and sediment diagnosis from maps and sections is the assessed method, and no computation is required by the registry for this unit."
+}

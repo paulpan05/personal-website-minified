@@ -1,0 +1,767 @@
+{
+ "id": "E35",
+ "slug": "mesozoic-earth-breakup-warm-oceans-life",
+ "title": "Mesozoic Earth: breakup, warm oceans, life interface",
+ "half": "earth",
+ "sectionId": "earth-d",
+ "sectionTitle": "D. Earth history",
+ "prereqs": [
+  "E08",
+  "E27"
+ ],
+ "accelerated": false,
+ "hours": 3,
+ "question": "How did Pangea break apart into modern continents in a warm world without polar ice caps?",
+ "summary": "From 252 to 66 million years ago, Pangea rifted into Laurasia and Gondwana and then toward modern continents. Warm greenhouse climate, high sea level, chalk seas, and dinosaur-dominated terrestrial ecosystems ended with the Chicxulub impact extinction.",
+ "entry": {
+  "invitation": "One supercontinent, no ice caps, seas flooding continental interiors, and dinosaurs on land: the Mesozoic world was recognizably Earth, arranged very differently.",
+  "whyItMatters": "Mesozoic breakup created the Atlantic and Indian oceans, passive margins, and much of the hydrocarbon record. Its greenhouse climate is a natural experiment in high carbon dioxide, and its ending impact is the best-documented mass extinction mechanism.",
+  "shortAnswer": "The Mesozoic Era spans Triassic, Jurassic, and Cretaceous periods, 252 to 66 million years ago. Pangea began rifting in the Triassic, opening the Central Atlantic in the Jurassic and progressively fragmenting Gondwana into South America, Africa, Antarctica, Australia, and India, which raced northward. Fast seafloor spreading and abundant volcanism maintained high atmospheric carbon dioxide, warm poles, and little or no permanent polar ice. Sea level stood perhaps 100 to 200 metres above present in the Cretaceous, flooding continental interiors with shallow seas that deposited chalk and limestone. Marine reptiles, ammonites, and later flowering plants diversified; dinosaurs dominated terrestrial ecosystems while mammals remained mostly small. Oceanic anoxic events buried organic carbon in black shales during warm, stratified oceans. The Cretaceous-Paleogene boundary at 66 million years ago is marked globally by an iridium-rich clay, shocked quartz, and the Chicxulub crater in Yucatan, recording an asteroid impact that caused mass extinction including non-avian dinosaurs. Magnetic stripes and fracture zones let Mesozoic plate motions be reconstructed quantitatively, unlike earlier eras.",
+  "canSay": [
+   "Atlantic opening is recorded by magnetic stripes and matching passive margins.",
+   "Cretaceous sea level was high, flooding continents with chalk-depositing seas.",
+   "The end-Cretaceous extinction is tied to the Chicxulub impact by global boundary evidence."
+  ],
+  "shouldNotClaim": [
+   "That dinosaurs were killed by gradual climate change alone, ignoring impact evidence.",
+   "That Mesozoic warmth means uniform climate; seasonality and arid belts existed.",
+   "That India was always attached to Asia; it rafted north from Gondwana."
+  ],
+  "whereThisLands": "Breakup of Pangea in a greenhouse world set modern geography in motion, and an impact ended the era in a geological instant."
+ },
+ "claims": [
+  {
+   "id": "C01",
+   "claim": "The Mesozoic spans 252 to 66 million years ago: Triassic, Jurassic, Cretaceous."
+  },
+  {
+   "id": "C02",
+   "claim": "Pangea rifted progressively, opening Atlantic and Indian oceans and fragmenting Gondwana."
+  },
+  {
+   "id": "C03",
+   "claim": "India separated from Gondwana and moved rapidly north toward Asia."
+  },
+  {
+   "id": "C04",
+   "claim": "Greenhouse climate with high carbon dioxide kept poles warm and largely ice-free."
+  },
+  {
+   "id": "C05",
+   "claim": "Cretaceous sea level stood 100 to 200 metres above present, flooding continental interiors."
+  },
+  {
+   "id": "C06",
+   "claim": "Chalk and limestone deposition characterized warm shallow epicontinental seas."
+  },
+  {
+   "id": "C07",
+   "claim": "Oceanic anoxic events buried organic carbon as black shales in stratified oceans."
+  },
+  {
+   "id": "C08",
+   "claim": "Dinosaurs dominated terrestrial ecosystems; mammals and birds diversified within them."
+  },
+  {
+   "id": "C09",
+   "claim": "Flowering plants diversified in the Cretaceous, transforming terrestrial ecosystems."
+  },
+  {
+   "id": "C10",
+   "claim": "Chicxulub impact at 66 million years ago caused Cretaceous-Paleogene mass extinction."
+  },
+  {
+   "id": "C11",
+   "claim": "Magnetic stripes enable quantitative Mesozoic plate reconstructions."
+  }
+ ],
+ "sections": [
+  {
+   "id": "mechanism",
+   "title": "Mechanism: breakup and greenhouse climate",
+   "bullets": [
+    {
+     "text": "The Mesozoic Era spans about 252 to 66 million years ago and comprises the Triassic, Jurassic, and Cretaceous periods. During it, Pangea rifted along older sutures and new weaknesses: Triassic rift basins formed along the future Atlantic, Jurassic spreading opened the Central Atlantic, and Cretaceous South Atlantic opening separated South America from Africa, unzipping south to north.",
+     "claimIds": [
+      "C02",
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "kearey-global-tectonics-3e",
+       "locator": "topic: Pangea breakup and ocean opening"
+      },
+      {
+       "sourceId": "iugs-timescale",
+       "locator": "topic: International Chronostratigraphic Chart, Mesozoic boundaries"
+      }
+     ]
+    },
+    {
+     "text": "Gondwana fragmentation sent India northward at rates up to about 15 to 20 centimetres per year in the Late Cretaceous, among the fastest plate motions known, before collision with Asia slowed it. Paleomagnetic latitudes and Indian Ocean magnetic stripes track this flight quantitatively.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "kearey-global-tectonics-3e",
+       "locator": "topic: India northward flight and plate reconstructions"
+      }
+     ]
+    },
+    {
+     "text": "High carbon dioxide from volcanism, including large igneous provinces and fast spreading ridges, plus reduced weathering feedback in a warm world, maintained greenhouse conditions. Polar forests in Antarctica and Alaska, and absence of glacial deposits, indicate winters well above freezing at high latitudes for much of the era.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "topic: Mesozoic greenhouse climate and carbon dioxide"
+      }
+     ]
+    },
+    {
+     "text": "Warm oceans stratified more readily, and nutrient input plus sluggish circulation produced oceanic anoxic events, notably near 120 and 94 million years ago, when organic-rich black shales accumulated across ocean basins. These events buried carbon, drawing down carbon dioxide in a negative feedback on warming.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "topic: oceanic anoxic events and black shales"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "Evidence: stripes, chalk, boundary clay",
+   "bullets": [
+    {
+     "text": "Magnetic anomaly stripes in the Atlantic match symmetrically and date ocean floor back to Jurassic time, while fracture zones record spreading direction changes. Rotating continents back along these constraints closes the Atlantic with remarkable fit of margins, geology, and fossil provinces such as Glossopteris flora.",
+     "claimIds": [
+      "C11"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "kearey-global-tectonics-3e",
+       "locator": "topic: magnetic stripes and plate reconstructions"
+      }
+     ]
+    },
+    {
+     "text": "Cretaceous chalk cliffs of England and France, composed of coccolithophore plates, record warm, clear, shallow seas over flooded continents. The Western Interior Seaway split North America, depositing marine shale and limestone from Gulf of Mexico to Arctic, with mosasaurs and ammonites as characteristic fauna.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "topic: chalk seas and epicontinental deposits"
+      }
+     ]
+    },
+    {
+     "text": "Black shale carbon isotope excursions fingerprint oceanic anoxic events globally, correlating sections between oceans. Their coincidence with large igneous province volcanism, such as Ontong Java, supports volcanic forcing of warming, nutrient supply, and deoxygenation, though exact causal chains per event are still refined.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "topic: oceanic anoxic events and black shales"
+      }
+     ]
+    },
+    {
+     "text": "The boundary clay worldwide contains iridium enrichment orders of magnitude above crustal background, shocked quartz, and spherules, with a crater about 180 kilometres wide buried under Yucatan dated to 66 million years ago. Tsunami deposits and abrupt fossil turnover complete a consilience no gradual mechanism matches.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "topic: Chicxulub impact and end-Cretaceous extinction"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quantitative",
+   "title": "Quantitative: spreading rates and sea level",
+   "bullets": [
+    {
+     "text": "Atlantic half-spreading rates averaged roughly 1 to 2 centimetres per year over 180 million years to open an ocean thousands of kilometres wide, while Indian plate motion peaked far faster. Rate changes recorded in stripe spacing date plate reorganizations and collisions with million-year precision in good records.",
+     "claimIds": [
+      "C11"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "kearey-global-tectonics-3e",
+       "locator": "topic: magnetic stripes and plate reconstructions"
+      }
+     ]
+    },
+    {
+     "text": "Sea-level estimates from flooded continental area and margin stratigraphy put Cretaceous highstand 100 to 200 metres above present, with uncertainty from dynamic topography and isostatic corrections. Thermal expansion and ice absence explain only part; younger, shallower ocean basins from fast spreading displaced water onto continents.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "topic: Cretaceous sea level and flooded continents"
+      }
+     ]
+    },
+    {
+     "text": "Carbon dioxide proxies, including stomatal index, paleosols, and boron isotopes, suggest Mesozoic levels commonly 1000 to 2000 parts per million, several times present, with wide scatter. Temperature proxies from oxygen isotopes and TEX86 indicate tropical seas perhaps 30 degrees Celsius or more, warmer than modern tropics.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "topic: Mesozoic greenhouse climate and carbon dioxide"
+      }
+     ]
+    },
+    {
+     "text": "Large igneous province volumes, such as Ontong Java at tens of millions of cubic kilometres, imply volatile release rates that models translate into warming of several degrees. Eruption tempo from dating determines climate impact more than total volume, and dating precision limits forcing estimates for older provinces.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "topic: Mesozoic greenhouse climate and carbon dioxide"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "limits",
+   "title": "Limits and open questions",
+   "bullets": [
+    {
+     "text": "Whether Deccan Traps volcanism, erupting across the boundary interval, preconditioned ecosystems or compounded impact effects is actively researched. The impact's role as primary extinction trigger is supported by global synchroneity; Deccan contribution magnitude and timing relative to boundary remain quantified with uncertainty.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "topic: Chicxulub impact and end-Cretaceous extinction"
+      }
+     ]
+    },
+    {
+     "text": "Oceanic anoxic event mechanisms combine warming, stratification, nutrient runoff, and circulation change in proportions varying by event. Treating all black shales as one mechanism repeated ignores regional differences in basin restriction and productivity that sediment geochemistry can distinguish.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "topic: oceanic anoxic events and black shales"
+      }
+     ]
+    },
+    {
+     "text": "Flowering plants diversified through the Cretaceous, transforming terrestrial ecosystems, food webs, and interactions with pollinating insects long before the era ended. Dinosaur extinction selectivity at that boundary, why birds survived while other dinosaurs did not, involved size, diet, habitat, and reproduction; freshwater and detritus-based food webs buffered some groups, but no single trait fits all clades.",
+     "claimIds": [
+      "C08",
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "topic: dinosaurs, mammals and Mesozoic ecosystems"
+      },
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "topic: Cretaceous flowering plant diversification"
+      }
+     ]
+    },
+    {
+     "text": "Mesozoic climate models struggle to match proxy warmth at poles without high carbon dioxide or changed cloud and vegetation feedbacks, the equable climate problem. Model-proxy disagreement identifies missing processes rather than invalidating either alone, and both carry stated uncertainty.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "topic: Mesozoic greenhouse climate and carbon dioxide"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "diagrams": [
+  {
+   "id": "d1",
+   "title": "Pangea breakup sequence",
+   "kind": "map",
+   "spec": "Three world maps Mollweide projection, scale bar, north arrow: Triassic 220 Ma Pangea intact, Jurassic 170 Ma Central Atlantic opening, Cretaceous 90 Ma South Atlantic open and India rafting north, continents labelled, spreading ridges marked. Latitude lines every 30 degrees.",
+   "alt": "Pangea fragmented progressively into the modern continental arrangement."
+  },
+  {
+   "id": "d2",
+   "title": "Sea level and carbon dioxide through the Mesozoic",
+   "kind": "plot",
+   "spec": "Plot x axis age 250 to 66 Ma reversed, left y axis sea level relative present 0 to 250 m schematic curve rising to Cretaceous highstand, not a data compilation,, right y axis carbon dioxide 0 to 2500 ppm proxy band shaded with uncertainty, oceanic anoxic events marked at 120 and 94 Ma.",
+   "alt": "Warm greenhouse conditions and high sea level characterized much of the Mesozoic."
+  }
+ ],
+ "code": null,
+ "practice": {
+  "title": "Reconstructing breakup from evidence",
+  "prompt": "Evidence set: matching Glossopteris fossils in South America and Africa, magnetic stripes symmetric about the Mid-Atlantic Ridge, Cretaceous chalk in England, iridium clay at 66 Ma. For each, state what it shows about Mesozoic Earth and one limitation.",
+  "checker": {
+   "type": "rubric"
+  },
+  "rubric": [
+   "Links Glossopteris to former Gondwana connection.",
+   "Links stripes to seafloor spreading and Atlantic opening rates.",
+   "Links chalk to warm flooded continental seas and high sea level.",
+   "Links iridium clay to impact extinction, noting crater evidence completes case."
+  ],
+  "solution": "Glossopteris provinces show South America and Africa were joined in Gondwana, though fossils alone do not give exact fit. Symmetric magnetic stripes date Atlantic spreading quantitatively, limited to preserved ocean floor. English chalk records warm shallow seas flooding continents at high sea level, with exact elevation uncertain. Iridium clay marks the Chicxulub impact horizon; crater, shocked quartz, and fossil turnover together establish extinction mechanism."
+ },
+ "cards": [
+  {
+   "id": "k1",
+   "front": "Mesozoic time span and periods?",
+   "back": "252 to 66 million years ago: Triassic, Jurassic, and Cretaceous periods.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "iugs-timescale",
+     "locator": "topic: International Chronostratigraphic Chart, Mesozoic boundaries"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "front": "How did the Atlantic open?",
+   "back": "Pangea rifting then seafloor spreading, Central Atlantic Jurassic, South Atlantic Cretaceous.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "kearey-global-tectonics-3e",
+     "locator": "topic: Pangea breakup and ocean opening"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "front": "India's Mesozoic journey?",
+   "back": "Separated from Gondwana and rafted rapidly north toward Asia, up to about 20 cm per year.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "kearey-global-tectonics-3e",
+     "locator": "topic: India northward flight and plate reconstructions"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "front": "Cretaceous sea level?",
+   "back": "About 100 to 200 metres above present, flooding continental interiors.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "topic: Cretaceous sea level and flooded continents"
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "front": "What are oceanic anoxic events?",
+   "back": "Intervals of widespread ocean deoxygenation burying organic carbon as black shale.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "langmuir-broecker-habitable",
+     "locator": "topic: oceanic anoxic events and black shales"
+    }
+   ]
+  },
+  {
+   "id": "k6",
+   "front": "Chalk composition and meaning?",
+   "back": "Coccolithophore plates from warm shallow seas over flooded continents.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "topic: chalk seas and epicontinental deposits"
+    }
+   ]
+  },
+  {
+   "id": "k7",
+   "front": "Chicxulub evidence?",
+   "back": "180 km Yucatan crater, global iridium clay, shocked quartz, spherules, abrupt extinction at 66 Ma.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "topic: Chicxulub impact and end-Cretaceous extinction"
+    }
+   ]
+  },
+  {
+   "id": "k8",
+   "front": "Which animals dominated Mesozoic land ecosystems?",
+   "back": "Dinosaurs dominated terrestrial ecosystems, while mammals remained mostly small and birds diversified within dinosaur lineages.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "topic: dinosaurs, mammals and Mesozoic ecosystems"
+    }
+   ]
+  },
+  {
+   "id": "k9",
+   "front": "Mesozoic carbon dioxide levels?",
+   "back": "Commonly estimated 1000 to 2000 ppm, several times present, with wide proxy scatter.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "langmuir-broecker-habitable",
+     "locator": "topic: Mesozoic greenhouse climate and carbon dioxide"
+    }
+   ]
+  },
+  {
+   "id": "k10",
+   "front": "When did flowering plants diversify?",
+   "back": "In the Cretaceous, transforming terrestrial ecosystems and food webs alongside pollinating insects.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "topic: Cretaceous flowering plant diversification"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "question": "Magnetic stripes symmetric about the Mid-Atlantic Ridge directly record what process?",
+   "options": [
+    "Glacial erosion carving the Atlantic Ocean floor in shallow seas",
+    "Seafloor spreading opening the Atlantic Ocean basin",
+    "Impact cratering across the Atlantic Ocean floor across the ocean",
+    "Subduction closing the Atlantic Ocean basin slowly in the Mesozoic"
+   ],
+   "answerIndex": 1,
+   "explanation": "Stripes date spreading and ocean opening.",
+   "claimIds": [
+    "C11"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "kearey-global-tectonics-3e",
+     "locator": "topic: magnetic stripes and plate reconstructions"
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "question": "Cretaceous chalk in England indicates deposition in which environment?",
+   "options": [
+    "Glacial lake dammed by continental ice sheets",
+    "Warm shallow sea flooding the continental interior",
+    "Deep ocean trench beside a subduction zone",
+    "Arid desert basin with evaporite mineral beds in the Mesozoic"
+   ],
+   "answerIndex": 1,
+   "explanation": "Coccolith chalk accumulates in warm epicontinental seas.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "topic: chalk seas and epicontinental deposits"
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "question": "India's rapid northward motion is tracked most quantitatively by which data?",
+   "options": [
+    "Written records from Mesozoic coastal settlements across the ocean",
+    "Tree rings preserved in Cretaceous forest deposits in shallow seas",
+    "Indian Ocean magnetic stripes and paleomagnetic latitudes",
+    "Modern GPS measurements extrapolated without correction in the Mesozoic"
+   ],
+   "answerIndex": 2,
+   "explanation": "Stripes and paleolatitudes reconstruct the flight.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "kearey-global-tectonics-3e",
+     "locator": "topic: India northward flight and plate reconstructions"
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "question": "Oceanic anoxic events are recognized in sections by which characteristic deposit?",
+   "options": [
+    "Evaporite beds of gypsum and rock salt",
+    "Tillite with striated clasts from ice sheets in shallow seas",
+    "Red sandstone with desert dune cross-bedding in the Mesozoic",
+    "Organic-rich black shale with carbon isotope excursion"
+   ],
+   "answerIndex": 3,
+   "explanation": "Black shales record deoxygenated carbon burial.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "langmuir-broecker-habitable",
+     "locator": "topic: oceanic anoxic events and black shales"
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "question": "Global iridium enrichment at 66 Ma is attributed to what source?",
+   "options": [
+    "Glacial grinding of iridium-rich bedrock areas",
+    "Volcanic ash from a single continental eruption",
+    "Asteroid impact delivering extraterrestrial material worldwide",
+    "Ocean currents concentrating iridium from seawater"
+   ],
+   "answerIndex": 2,
+   "explanation": "Iridium anomaly plus crater identify impact.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "topic: Chicxulub impact and end-Cretaceous extinction"
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "question": "High Cretaceous sea level was caused partly by ocean basins being what?",
+   "options": [
+    "Filled entirely with sediment from continents",
+    "Frozen at poles storing water as ice sheets",
+    "Deeper and larger from slow seafloor spreading",
+    "Younger and shallower from fast seafloor spreading"
+   ],
+   "answerIndex": 3,
+   "explanation": "Young shallow basins displace water onto continents.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "topic: Cretaceous sea level and flooded continents"
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "question": "Polar forests in Mesozoic Antarctica indicate high-latitude climate that was what?",
+   "options": [
+    "Warm enough for trees, largely ice-free poles",
+    "Identical to modern Antarctic desert conditions",
+    "Tropical with coral reefs at the south pole",
+    "Colder than present with permanent ice caps"
+   ],
+   "answerIndex": 0,
+   "explanation": "Fossil forests require above-freezing growing seasons.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "langmuir-broecker-habitable",
+     "locator": "topic: Mesozoic greenhouse climate and carbon dioxide"
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "question": "Deccan Traps research at the boundary mainly debates which question?",
+   "options": [
+    "How much volcanism compounded impact extinction effects",
+    "Whether India was part of Gondwana originally in shallow seas",
+    "Whether basalt can erupt on continental crust",
+    "Whether dinosaurs existed before the boundary time in the Mesozoic"
+   ],
+   "answerIndex": 0,
+   "explanation": "Impact primacy is supported; volcanic contribution is quantified.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "topic: Chicxulub impact and end-Cretaceous extinction"
+    }
+   ]
+  }
+ ],
+ "coverage": [
+  {
+   "claimId": "C01",
+   "cardIds": [
+    "k1"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C02",
+   "cardIds": [
+    "k2"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C03",
+   "cardIds": [
+    "k3"
+   ],
+   "quizIds": [
+    "q3"
+   ]
+  },
+  {
+   "claimId": "C04",
+   "cardIds": [
+    "k9"
+   ],
+   "quizIds": [
+    "q7"
+   ]
+  },
+  {
+   "claimId": "C05",
+   "cardIds": [
+    "k4"
+   ],
+   "quizIds": [
+    "q6"
+   ]
+  },
+  {
+   "claimId": "C06",
+   "cardIds": [
+    "k6"
+   ],
+   "quizIds": [
+    "q2"
+   ]
+  },
+  {
+   "claimId": "C07",
+   "cardIds": [
+    "k5"
+   ],
+   "quizIds": [
+    "q4"
+   ]
+  },
+  {
+   "claimId": "C08",
+   "cardIds": [
+    "k8"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C09",
+   "cardIds": [
+    "k10"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C10",
+   "cardIds": [
+    "k7"
+   ],
+   "quizIds": [
+    "q5",
+    "q8"
+   ]
+  },
+  {
+   "claimId": "C11",
+   "cardIds": [],
+   "quizIds": [
+    "q1"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "sourceId": "kearey-global-tectonics-3e",
+   "note": "Atlantic opening and plate reconstructions"
+  },
+  {
+   "sourceId": "langmuir-broecker-habitable",
+   "note": "Early Earth, oxygenation and carbon-cycle synthesis"
+  },
+  {
+   "sourceId": "marshak-earth-7e",
+   "note": "Mesozoic breakup, greenhouse climate, extinction"
+  },
+  {
+   "sourceId": "iugs-timescale",
+   "note": "Mesozoic period boundary ages"
+  }
+ ],
+ "datedFacts": [
+  {
+   "fact": "As of the 2024 International Chronostratigraphic Chart, the Cretaceous-Paleogene boundary is dated at 66.0 million years ago.",
+   "asOf": "2024",
+   "sourceId": "iugs-timescale"
+  }
+ ],
+ "codeNaReason": "Identification and map-interpretation unit: practice is reconstruction and facies interpretation from given descriptions, where computation is not the method."
+}

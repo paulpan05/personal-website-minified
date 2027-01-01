@@ -1,0 +1,763 @@
+{
+ "id": "E47",
+ "slug": "coasts-shoreline-processes-relative-sea-level",
+ "title": "Coasts: shoreline processes, relative sea level",
+ "half": "earth",
+ "sectionId": "earth-e",
+ "sectionTitle": "E. Surface processes and geomorphology",
+ "prereqs": [
+  "E42",
+  "E67"
+ ],
+ "accelerated": true,
+ "hours": 3,
+ "question": "Why do some shorelines erode, others build seaward, and how is relative sea-level change measured?",
+ "summary": "Coasts balance sediment supply, wave and tide energy, and relative sea-level change from ocean volume and land movement. Beaches, spits, barrier islands, cliffs, and estuaries record that balance. Tide gauges, satellite altimetry, and dated shoreline deposits measure change at different timescales, and separating land motion from ocean change is essential.",
+ "entry": {
+  "invitation": "A beach can lose metres in one storm and regain them over a summer, while the shoreline trend over decades moves the other way.",
+  "whyItMatters": "Coastal populations and infrastructure face erosion, flooding, and sea-level rise. Predicting shoreline change requires sediment budgets and relative sea level at the specific coast, not a global average applied blindly.",
+  "shortAnswer": "Waves refract, shoal, and break, driving longshore currents that move sand alongshore and cross-shore exchange that builds berms in calm seasons and cuts scarps in storms. Where sediment supply exceeds losses, beaches prograde and spits and barrier islands grow; where supply is cut by dams or cliff protection, or relative sea level rises, shorelines retreat and barriers migrate landward by overwash and inlet processes. Rocky coasts erode by wave quarrying, abrasion, and weathering into cliffs, platforms, and stacks. Relative sea level is ocean surface height relative to local land: global ocean volume change from thermal expansion and ice melt plus regional ocean dynamics, minus or plus vertical land motion from glacial rebound, subsidence, compaction, and tectonics. Tide gauges measure relative sea level at coasts over decades to centuries; satellite altimetry measures geocentric ocean height since the early 1990s; dated corals, marsh sediments, and beach ridges extend records over millennia. Rates must state period, datum, and land-motion correction.",
+  "canSay": [
+   "Construct a coastal sediment budget and predict shoreline trend.",
+   "Separate global sea-level change from vertical land motion.",
+   "Compare tide-gauge, altimetry, and geologic sea-level records."
+  ],
+  "shouldNotClaim": [
+   "Apply a global mean sea-level rate as the local relative rate.",
+   "Judge long-term trend from one storm or one season.",
+   "Assume hard defences create sediment rather than redistribute erosion."
+  ],
+  "whereThisLands": "Shoreline change is a budget outcome: sediment supply and energy set form, relative sea level sets the moving baseline against which budgets play out."
+ },
+ "claims": [
+  {
+   "id": "C01",
+   "claim": "Wave refraction and longshore currents redistribute sand alongshore; storms and calm seasons exchange it cross-shore."
+  },
+  {
+   "id": "C02",
+   "claim": "Shorelines prograde when sediment supply exceeds losses and retreat when supply falls or relative sea level rises."
+  },
+  {
+   "id": "C03",
+   "claim": "Barrier islands migrate landward by overwash, inlet migration, and aeolian transport during sea-level rise."
+  },
+  {
+   "id": "C04",
+   "claim": "Rocky coasts erode by wave quarrying, abrasion, and weathering into cliffs and shore platforms."
+  },
+  {
+   "id": "C05",
+   "claim": "Relative sea level combines ocean height change with vertical land motion of opposite sign."
+  },
+  {
+   "id": "C06",
+   "claim": "Tide gauges measure relative sea level; satellite altimetry measures geocentric ocean height."
+  },
+  {
+   "id": "C07",
+   "claim": "Global mean sea level rose about 20 cm from 1901 to 2018, accelerating in recent decades, as assessed by IPCC AR6."
+  },
+  {
+   "id": "C08",
+   "claim": "Glacial isostatic rebound can make relative sea level fall where land rises faster than ocean."
+  },
+  {
+   "id": "C09",
+   "claim": "Delta and city subsidence from compaction and groundwater withdrawal can exceed global ocean rise locally."
+  },
+  {
+   "id": "C10",
+   "claim": "Sediment budgets must include rivers, cliffs, offshore, longshore, dredging, and nourishment terms."
+  }
+ ],
+ "sections": [
+  {
+   "id": "mechanism",
+   "title": "Mechanisms: waves, sediment budgets, landforms",
+   "bullets": [
+    {
+     "text": "Waves approaching shore at an angle refract as shallow parts slow, bending crests toward shore-parallel while still driving a longshore current in the surf zone. That current plus swash zigzag moves sand alongshore, building spits across bays and starving downdrift beaches when interrupted.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "talley-oceanography-6e",
+       "locator": "coastal oceanography and waves"
+      }
+     ]
+    },
+    {
+     "text": "Cross-shore exchange is seasonal in many settings: gentle swell moves sand onshore building a wide berm, steep storm waves cut the beach and store sand in offshore bars, which then migrate back during calm periods. Short-term cut and recovery can mask longer trends.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "talley-oceanography-6e",
+       "locator": "coastal oceanography and waves"
+      }
+     ]
+    },
+    {
+     "text": "Beach profile shape reflects grain size and wave energy: coarse gravel beaches are steep and reflective, fine sand beaches are flat and dissipative with wide surf zones and bars. The same storm therefore erodes different coasts by different mechanisms and amounts.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "coasts and shoreline processes"
+      }
+     ]
+    },
+    {
+     "text": "Barrier islands are elongated sand bodies separated from mainland by lagoons, built from shoreface and inlet sediment. During relative sea-level rise they migrate landward by storm overwash carrying sand across the island and by inlet dynamics, if sediment and space allow.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "barrier islands and coasts"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "Evidence: gauges, altimetry, dated shorelines",
+   "bullets": [
+    {
+     "text": "Estuaries drown river valleys as sea level rises, trapping sediment where river and tidal flows meet. Salt marshes accrete vertically by trapping mud and growing peat; if accretion keeps pace with relative sea-level rise they persist, otherwise they drown or migrate inland.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "coasts and shoreline processes"
+      }
+     ]
+    },
+    {
+     "text": "Rocky coasts retreat by wave impact quarrying jointed rock, abrasion by sediment tools, and weathering between storms. Cliff erosion supplies sediment to adjacent beaches, so armouring a cliff can starve the very beach that protects neighbouring property. Independent records at different timescales check one another for consistency.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "rocky coasts and shoreline erosion"
+      }
+     ]
+    },
+    {
+     "text": "Relative sea level is what a coast experiences: ocean surface change minus land uplift, or plus land subsidence. Where glacial isostatic rebound raises land faster than the ocean surface rises, relative sea level therefore falls, even during global ocean rise; a compacting delta coast under the same ocean change can show the opposite, amplified rise.",
+     "claimIds": [
+      "C05",
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6",
+       "locator": "AR6 WG1 ch. 9: ocean, cryosphere, and sea level change"
+      }
+     ]
+    },
+    {
+     "text": "Tide gauges record sea level relative to a land benchmark, hourly to monthly, some for over a century, after removing tides and seasonal cycles. Their trends include land motion, which is exactly what coastal planning needs but not a pure ocean signal.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "noaa-ncei",
+       "locator": "tide gauge records"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quantitative",
+   "title": "Quantitative reasoning: trends and budgets",
+   "bullets": [
+    {
+     "text": "Satellite altimetry since the early 1990s measures ocean surface height relative to Earth's centre, giving global mean sea-level change independent of land motion. Comparing altimetry with tide gauges and GPS land-motion estimates separates ocean and land contributions at a coast. Sediment supply and wave energy together determine the shoreline response.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "noaa-ncei",
+       "locator": "tide gauge records"
+      },
+      {
+       "sourceId": "nasa-earthdata",
+       "locator": "satellite altimetry sea-level products"
+      }
+     ]
+    },
+    {
+     "text": "IPCC AR6 assessed global mean sea level rose about 20 centimetres between 1901 and 2018, with rate accelerating from about 1.3 millimetres per year for 1901 to 1971 to about 3.7 millimetres per year for 2006 to 2018, with stated uncertainty ranges.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6",
+       "locator": "AR6 WG1 ch. 9: ocean, cryosphere, and sea level change"
+      }
+     ]
+    },
+    {
+     "text": "Geologic indicators extend records: dated coral terraces, marsh peat layers, beach ridges, and submerged forests record former relative sea levels over millennia. Their elevations need corrections for indicative meaning, the offset between indicator and former mean sea level.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6",
+       "locator": "AR6 WG1 ch. 9: ocean, cryosphere, and sea level change"
+      }
+     ]
+    },
+    {
+     "text": "Trend fitting must handle autocorrelation and datum shifts. Annual mean sea level varies with ocean-atmosphere modes by centimetres, so a decade of data can mislead; linear trends over thirty years or more, with uncertainty, are the defensible comparison.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "noaa-ncei",
+       "locator": "tide gauge records"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "limits",
+   "title": "Limits: storms, defences, local rates",
+   "bullets": [
+    {
+     "text": "A sediment budget sums inputs from rivers, cliff erosion, offshore transport, and nourishment against outputs to longshore export, offshore loss, dredging, and inlet storage. Persistent deficit of, say, 50,000 cubic metres per year over a 5 kilometre beach implies retreat once profile geometry is included.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "coasts, sediment budgets, and shoreline change"
+      }
+     ]
+    },
+    {
+     "text": "Groynes trap sand updrift and starve downdrift beaches; seawalls fix the backshore while the beach in front can narrow as sea level rises; beach nourishment adds sediment but requires repeated supply. Defences redistribute or import sediment, they do not repeal the budget.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "coasts, sediment budgets, and shoreline change"
+      }
+     ]
+    },
+    {
+     "text": "Subsiding deltas and cities can experience relative sea-level rise several times the global ocean rate where compaction and groundwater withdrawal lower land by millimetres to centimetres per year. Reducing withdrawal can slow that component, unlike global ocean change.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6",
+       "locator": "AR6 WG1 ch. 9: ocean, cryosphere, and sea level change"
+      }
+     ]
+    },
+    {
+     "text": "Storm surge and waves ride on mean sea level, so small mean rises increase flood frequency disproportionately where land is low and flat. Hazard assessment combines mean trend, tide, surge return levels, wave runup, and land elevation with stated vertical datum.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6",
+       "locator": "AR6 WG1 ch. 9: ocean, cryosphere, and sea level change"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "diagrams": [
+  {
+   "id": "d1",
+   "title": "Coastal profile and sediment budget",
+   "kind": "cross-section",
+   "spec": "Profile dune/beach berm through surf-zone bars to offshore, horizontal 0-500 m, elevation -10 to +5 m relative to mean sea level, schematic profile points: dune crest +5 m at 0 m, berm +2 m at 60 m, shoreline 0 m at 120 m, bar crest -2 m at 220 m, offshore -10 m at 500 m. Budget arrows with pinned example values: river/cliff supply +30,000, longshore net -20,000, offshore loss -10,000, nourishment 0, net 0 m3/yr (illustrative, labelled). Storm-cut and recovery envelopes dashed.",
+   "alt": "Schematic profile: shoreline position follows the sediment budget across the active profile."
+  },
+  {
+   "id": "d2",
+   "title": "Relative sea-level records compared",
+   "kind": "plot",
+   "spec": "X year 1900-2020, y cumulative relative sea-level change mm, schematic series (labelled schematic, not gauge data): global mean reaching +200 mm by 2018 (IPCC AR6 assessed 1901-2018); rebounding-coast gauge falling at -5 mm/yr to -600 mm by 2020; subsiding-delta gauge rising at +8 mm/yr to +960 mm by 2020. Annotate rates with periods; note satellite altimetry begins early 1990s; uncertainty bands schematic.",
+   "alt": "Schematic series: local relative trends differ from global ocean change by land motion."
+  }
+ ],
+ "practice": {
+  "title": "Fit a relative sea-level trend",
+  "prompt": "Annual mean sea level (mm, relative to 1990) at a gauge: 1990: 0, 2000: 34, 2010: 68, 2020: 105. Estimate trend in mm/yr by endpoints 1990-2020, and state why a full regression with uncertainty and land-motion data would be preferred.",
+  "checker": {
+   "type": "numeric",
+   "expected": 3.5,
+   "tolerance": 0.2,
+   "unit": "mm/yr"
+  },
+  "rubric": [
+   "Uses 105 mm over 30 years",
+   "Reports about 3.5 mm/yr",
+   "Notes interannual variability affects endpoints",
+   "Mentions GPS land-motion separation"
+  ],
+  "solution": "105/30 = 3.5 mm/yr endpoint trend. Regression uses all years, quantifies uncertainty under autocorrelated variability, and GPS separates land subsidence or uplift from ocean change."
+ },
+ "cards": [
+  {
+   "id": "k1",
+   "front": "What drives longshore sand transport?",
+   "back": "Waves approaching at an angle, refraction, surf-zone longshore current, and swash zigzag.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "talley-oceanography-6e",
+     "locator": "coastal oceanography and waves"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "front": "When does a shoreline prograde?",
+   "back": "When sediment supply exceeds longshore, offshore, and other losses over time.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "coasts and shoreline processes"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "front": "How do barrier islands migrate landward?",
+   "back": "Storm overwash, inlet migration, and wind transport roll sand across the island.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "barrier islands and coasts"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "front": "Rocky coast erosion processes?",
+   "back": "Wave quarrying, sediment abrasion, and weathering forming cliffs and platforms.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "rocky coasts and shoreline erosion"
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "front": "Define relative sea level.",
+   "back": "Ocean height change relative to local land, including vertical land motion.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ipcc-ar6",
+     "locator": "AR6 WG1 ch. 9: ocean, cryosphere, and sea level change"
+    }
+   ]
+  },
+  {
+   "id": "k6",
+   "front": "Tide gauge versus altimetry?",
+   "back": "Gauges measure relative to land; altimetry measures geocentric ocean height since early 1990s.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "noaa-ncei",
+     "locator": "tide gauge records"
+    }
+   ]
+  },
+  {
+   "id": "k7",
+   "front": "IPCC AR6 global rise 1901-2018?",
+   "back": "About 20 cm, accelerating to about 3.7 mm/yr for 2006-2018.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ipcc-ar6",
+     "locator": "AR6 WG1 ch. 9: ocean, cryosphere, and sea level change"
+    }
+   ]
+  },
+  {
+   "id": "k8",
+   "front": "Why can relative sea level fall locally?",
+   "back": "Glacial rebound uplift exceeds ocean rise at that coast.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ipcc-ar6",
+     "locator": "AR6 WG1 ch. 9: ocean, cryosphere, and sea level change"
+    }
+   ]
+  },
+  {
+   "id": "k9",
+   "front": "Why do some deltas sink fast?",
+   "back": "Compaction and groundwater withdrawal add subsidence to ocean rise.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ipcc-ar6",
+     "locator": "AR6 WG1 ch. 9: ocean, cryosphere, and sea level change"
+    }
+   ]
+  },
+  {
+   "id": "k10",
+   "front": "What terms belong in a sediment budget?",
+   "back": "Rivers, cliffs, offshore, longshore, dredging, inlet storage, and nourishment.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "coasts, sediment budgets, and shoreline change"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "question": "A beach retreats persistently when its sediment budget is:",
+   "options": [
+    "In deficit, losses exceeding supply",
+    "In surplus, supply exceeding all losses",
+    "Exactly balanced with no longshore transport",
+    "Dominated by calm-season berm building only"
+   ],
+   "answerIndex": 0,
+   "explanation": "Budget sign sets shoreline trend.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "coasts and shoreline processes"
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "question": "Relative sea level at a rebounding coast can fall because:",
+   "options": [
+    "Ocean volume falls globally during rebound",
+    "Tide gauges stop recording after uplift",
+    "Land uplift exceeds ocean rise there",
+    "Waves cease refracting along that shoreline"
+   ],
+   "answerIndex": 2,
+   "explanation": "Land motion enters with opposite sign.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ipcc-ar6",
+     "locator": "AR6 WG1 ch. 9: ocean, cryosphere, and sea level change"
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "question": "Satellite altimetry differs from tide gauges by measuring:",
+   "options": [
+    "Sea level relative to a harbour benchmark",
+    "Only storm surge during extreme events",
+    "Beach width change along sandy shorelines",
+    "Geocentric ocean height, land motion excluded"
+   ],
+   "answerIndex": 3,
+   "explanation": "Altimetry references Earth's centre.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "noaa-ncei",
+     "locator": "tide gauge records"
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "question": "Barrier island landward migration occurs mainly by:",
+   "options": [
+    "Overwash and inlets rolling sand landward",
+    "Cliff erosion supplying coarse gravel to lagoons",
+    "River channels cutting through the island centre",
+    "Glacial rebound lifting the island upward"
+   ],
+   "answerIndex": 0,
+   "explanation": "Storms move sand across the island.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "barrier islands and coasts"
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "question": "Groynes commonly cause downdrift erosion by:",
+   "options": [
+    "Creating new sediment from wave energy itself",
+    "Raising relative sea level along the coast",
+    "Stopping all cross-shore storm exchange",
+    "Trapping longshore sand bound downdrift"
+   ],
+   "answerIndex": 3,
+   "explanation": "Interrupting longshore transport starves downdrift.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "coasts, sediment budgets, and shoreline change"
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "question": "IPCC AR6 assessed 1901-2018 global mean rise as about:",
+   "options": [
+    "2 centimetres with decelerating rate",
+    "20 centimetres, rate accelerating",
+    "2 metres with constant rate throughout",
+    "No change within measurement uncertainty"
+   ],
+   "answerIndex": 1,
+   "explanation": "About 20 cm, faster in recent decades.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "ipcc-ar6",
+     "locator": "AR6 WG1 ch. 9: ocean, cryosphere, and sea level change"
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "question": "Salt marshes survive sea-level rise if they:",
+   "options": [
+    "Are cut off from all sediment supply",
+    "Accrete vertically or migrate inland",
+    "Experience increased groundwater withdrawal nearby",
+    "Are fronted by vertical seawalls everywhere"
+   ],
+   "answerIndex": 1,
+   "explanation": "Accretion must keep pace with relative rise.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "coasts and shoreline processes"
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "question": "A ten-year tide-gauge trend can mislead because:",
+   "options": [
+    "Tides cannot be removed from gauge records",
+    "Sea level never changes over short periods",
+    "Benchmarks always move exactly with ocean",
+    "Interannual variability is centimetre-scale"
+   ],
+   "answerIndex": 3,
+   "explanation": "Longer records with uncertainty are defensible.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "noaa-ncei",
+     "locator": "tide gauge records"
+    }
+   ]
+  }
+ ],
+ "coverage": [
+  {
+   "claimId": "C01",
+   "cardIds": [
+    "k1"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C02",
+   "cardIds": [
+    "k2"
+   ],
+   "quizIds": [
+    "q1",
+    "q7"
+   ]
+  },
+  {
+   "claimId": "C03",
+   "cardIds": [
+    "k3"
+   ],
+   "quizIds": [
+    "q4"
+   ]
+  },
+  {
+   "claimId": "C04",
+   "cardIds": [
+    "k4"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C05",
+   "cardIds": [
+    "k5"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C06",
+   "cardIds": [
+    "k6"
+   ],
+   "quizIds": [
+    "q3",
+    "q8"
+   ]
+  },
+  {
+   "claimId": "C07",
+   "cardIds": [
+    "k7"
+   ],
+   "quizIds": [
+    "q6"
+   ]
+  },
+  {
+   "claimId": "C08",
+   "cardIds": [
+    "k8"
+   ],
+   "quizIds": [
+    "q2"
+   ]
+  },
+  {
+   "claimId": "C09",
+   "cardIds": [
+    "k9"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C10",
+   "cardIds": [
+    "k10"
+   ],
+   "quizIds": [
+    "q5"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "sourceId": "talley-oceanography-6e",
+   "note": "Ocean process"
+  },
+  {
+   "sourceId": "noaa-ncei",
+   "note": "Gauge data provenance"
+  },
+  {
+   "sourceId": "marshak-earth-7e",
+   "note": "Landform context"
+  },
+  {
+   "sourceId": "ipcc-ar6",
+   "note": "Assessed rates with uncertainty"
+  },
+  {
+   "sourceId": "nasa-earthdata",
+   "note": "Altimetry provenance"
+  }
+ ],
+ "datedFacts": [
+  {
+   "fact": "Global mean sea level rose about 20 cm from 1901 to 2018, rate about 3.7 mm/yr for 2006-2018",
+   "asOf": "IPCC AR6 WG1 2021 assessment period ending 2018",
+   "sourceId": "ipcc-ar6"
+  }
+ ],
+ "code": {
+  "language": "python",
+  "title": "Tide-gauge trend fit",
+  "code": "import numpy as np\nyears=np.arange(1990,2021)\nnp.random.seed(3)\nlevel=3.0*(years-1990)+np.random.normal(0,8,len(years))\nslope,intercept=np.polyfit(years,level,1)\nprint('trend mm/yr',round(slope,2))",
+  "explanation": "Fits a linear trend to synthetic annual sea level with noise, illustrating rate estimation."
+ }
+}

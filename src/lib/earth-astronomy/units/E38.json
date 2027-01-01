@@ -1,0 +1,760 @@
+{
+ "id": "E38",
+ "slug": "fossil-record-evolution-evidence",
+ "title": "Fossil record, evolution evidence (Earth-history interface)",
+ "half": "earth",
+ "sectionId": "earth-d",
+ "sectionTitle": "D. Earth history",
+ "prereqs": [
+  "E04",
+  "E08"
+ ],
+ "accelerated": false,
+ "hours": 3,
+ "question": "What does the fossil record actually show about the history of life, given that fossilization is rare and sampling is uneven?",
+ "summary": "Fossils are a biased sample filtered by anatomy, environment, burial, rock survival, exposure, and collecting. Read with stratigraphy and sampling correction, they show ordered first and last appearances, transitional combinations of traits, and changing diversity through time. The record is incomplete in detail and still decisive about sequence and relatedness.",
+ "entry": {
+  "invitation": "Most organisms leave no fossil at all, yet the fossils that survive appear in a consistent order in rocks worldwide.",
+  "whyItMatters": "This unit separates what the rock record can prove from what it cannot: exact ancestry of every species is usually beyond reach, while succession, transitions, and diversity change are testable with counts, ranges, and independent dating.",
+  "shortAnswer": "Fossilization favours organisms with hard parts, living where sediment accumulates, buried quickly, and later exposed in accessible rock. Soft-bodied, upland, rare, or small organisms are systematically under-recorded, so absence from a bed is weak evidence of absence from Earth. Even so, superposition and radiometric dating show a repeatable global order: trilobites before dinosaurs, dinosaurs before hominins, flowering plants expanding only in the Cretaceous. Transitional fossils combine traits in mosaic fashion, such as feathered dinosaurs with teeth and clawed hands, or early whales with land-mammal ankles and reduced hind limbs; they need not be direct ancestors to document trait acquisition. Diversity curves must correct for rock area, sampling intensity, and taxonomic practice, using methods such as rarefaction and occurrence-based standardization. First appearances underestimate true origins and last appearances predate true extinctions, an effect called range truncation. With those corrections stated, the fossil record, comparative anatomy, biogeography, and molecular phylogenies converge on common descent with modification over deep time.",
+  "canSay": [
+   "Explain the main biases between a living community and a fossil assemblage.",
+   "Use range charts, first and last appearances, and sampling correction correctly.",
+   "Describe transitional fossils as trait mosaics, not half-formed organisms."
+  ],
+  "shouldNotClaim": [
+   "Claim a gap in sampling disproves an otherwise ordered succession.",
+   "Name a particular fossil as the direct ancestor without exceptional evidence.",
+   "Compare raw fossil counts between intervals with very different rock records."
+  ],
+  "whereThisLands": "The fossil record is a filtered archive: incomplete for individuals, powerful for sequence, transitions, and diversity when sampling is treated quantitatively."
+ },
+ "claims": [
+  {
+   "id": "C01",
+   "claim": "Fossilization favours hard parts, rapid burial, sedimentary settings, rock survival, exposure, and collecting effort."
+  },
+  {
+   "id": "C02",
+   "claim": "Superposition and radiometric dating give a globally repeatable order of first and last appearances."
+  },
+  {
+   "id": "C03",
+   "claim": "Transitional fossils show mosaic combinations of ancestral and derived traits, not half-formed organisms."
+  },
+  {
+   "id": "C04",
+   "claim": "A transitional fossil documents trait acquisition and need not be a direct ancestor of a later group."
+  },
+  {
+   "id": "C05",
+   "claim": "First appearances postdate true origins and last appearances predate true extinctions because sampling is finite."
+  },
+  {
+   "id": "C06",
+   "claim": "Raw diversity counts track rock area and sampling intensity as well as biological diversity."
+  },
+  {
+   "id": "C07",
+   "claim": "Rarefaction and occurrence standardization compare diversity at equal sampling effort."
+  },
+  {
+   "id": "C08",
+   "claim": "Exceptional deposits preserve soft tissues and narrow, but do not remove, preservation bias."
+  },
+  {
+   "id": "C09",
+   "claim": "Fossil succession, anatomy, biogeography, and molecular phylogeny independently converge on common descent."
+  },
+  {
+   "id": "C10",
+   "claim": "Extinction and origination rates from ranges require correction for truncation and uneven intervals."
+  }
+ ],
+ "sections": [
+  {
+   "id": "mechanism",
+   "title": "Mechanisms: from living community to fossil assemblage",
+   "bullets": [
+    {
+     "text": "Decay, scavenging, dissolution, and transport destroy most remains before burial. Shells, bones, teeth, wood, and pollen survive disproportionately, so a fossil assemblage over-represents hard-bodied, abundant organisms from depositional environments such as floodplains, deltas, lakes, and shallow seas.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "fossils and preservation"
+      }
+     ]
+    },
+    {
+     "text": "Burial is only the first filter. Sediment must lithify, escape erosion and metamorphism, be uplifted or drilled, and then be found and identified. Each step varies by basin and interval, which is why fossil abundance maps geology and research effort as well as biology.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "fossils and preservation"
+      }
+     ]
+    },
+    {
+     "text": "Relative dating orders assemblages within a section, and radiometric ages tie sections to numerical time. The same succession recurs on different continents: Cambrian trilobite faunas precede Devonian fishes with limbs, which precede Mesozoic dinosaurs, which precede Cenozoic mammal radiations.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "geologic time and fossil succession"
+      },
+      {
+       "sourceId": "iugs-timescale",
+       "locator": "International Chronostratigraphic Chart: Phanerozoic boundaries"
+      }
+     ]
+    },
+    {
+     "text": "That order is a prediction test, not a filing convention. A verified rabbit in undisturbed Cambrian strata would overturn the succession; instead, new discoveries repeatedly fall inside or modestly extend known ranges, as feathered dinosaurs did within theropod history.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "geologic time and fossil succession"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "Evidence: succession and transitional traits",
+   "bullets": [
+    {
+     "text": "Transitional forms combine traits mosaically. Archaeopteryx had feathers and wings with teeth, clawed fingers, and a long bony tail; early whales retained land-mammal ankle structure while limbs reduced and nostrils migrated. Evolution modifies systems piecemeal, so mosaics are expected.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "fossil record and evolution"
+      }
+     ]
+    },
+    {
+     "text": "A fossil on a side branch still documents the order in which traits evolved. Direct ancestry is rarely demonstrable because unsampled populations intervene; the assessable claim is that forms with intermediate trait combinations existed at intermediate times in plausible environments.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "fossil record and evolution"
+      }
+     ]
+    },
+    {
+     "text": "Exceptional deposits such as Burgess Shale-type faunas, Solnhofen limestone, and amber preserve soft anatomy, behaviour traces, or colour-pattern evidence. They reveal diversity invisible elsewhere and warn that ordinary assemblages are minimum estimates, especially for soft-bodied groups.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "exceptional fossil preservation"
+      }
+     ]
+    },
+    {
+     "text": "Trace fossils record activity rather than bodies: tracks, burrows, borings, coprolites, and root traces. They extend evidence to organisms and behaviours rarely preserved directly, but assigning a trace to a precise maker usually carries larger uncertainty than identifying body fossils.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "exceptional fossil preservation"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quantitative",
+   "title": "Quantitative reasoning: sampling and ranges",
+   "bullets": [
+    {
+     "text": "Finite sampling truncates ranges. If a taxon is found at five horizons, its true origin is probably before the first find and its extinction after the last, with the likely extension shrinking as occurrences become denser and more evenly spaced.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "fossil ranges and geologic time"
+      }
+     ]
+    },
+    {
+     "text": "Raw genus counts per interval rise with the area of sedimentary rock available and the number of collections made. Comparing a well-exposed, intensely studied interval with a poorly exposed one without correction confuses archive size with biological diversity.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "fossil record and diversity"
+      }
+     ]
+    },
+    {
+     "text": "Rarefaction asks how many taxa would be expected in a subsample of fixed size drawn from each assemblage. Standardizing to equal occurrences removes part of the effort effect, though it cannot recover taxa from environments never preserved or sampled.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "fossil diversity and sampling"
+      }
+     ]
+    },
+    {
+     "text": "Rates need time denominators. Ten originations in a two-million-year stage and ten in a ten-million-year stage imply fivefold different per-million-year rates, and stage durations themselves carry dating uncertainty that propagates into the rate estimate.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "fossil ranges and geologic time"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "limits",
+   "title": "Limits: gaps, ancestors, and convergence",
+   "bullets": [
+    {
+     "text": "Absence claims need a sampling model. Missing soft-bodied upland organisms from marine shale says little, whereas repeated absence of abundant hard-shelled taxa from many suitable, well-collected beds is stronger evidence they had not yet evolved or had disappeared.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "fossil ranges and geologic time"
+      }
+     ]
+    },
+    {
+     "text": "Phylogeny from anatomy and molecules predicts fossil order independently of stratigraphy. When molecular divergence estimates, morphological trees, and first appearances broadly agree, and disagreements localize to poorly sampled groups, the convergence strengthens common-descent inference.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "history of life and evolution"
+      }
+     ]
+    },
+    {
+     "text": "Biogeography adds a geographic test: marsupial dominance in Australia, endemic island radiations, and fossil relatives on formerly connected continents match plate reconstructions. Distribution is historical evidence, not merely present climate preference, because related forms track past connections.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "history of life and evolution"
+      }
+     ]
+    },
+    {
+     "text": "The record cannot usually resolve generation-by-generation change or prove that one named fossil population parented another. It resolves sequence, trait order, rates at geologic resolution, and ecological turnover, which are the claims this unit assesses.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "fossil record and evolution"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "diagrams": [
+  {
+   "id": "d1",
+   "title": "Range chart with truncation",
+   "kind": "timeline",
+   "spec": "Range chart, x-axis age Ma 500 to 0 (reversed). Illustrative schematic taxa (labelled schematic, not measured ranges), observed first-last Ma and occurrence count n: A 480-420, n=12; B 450-380, n=6; C 400-300, n=20; D 360-250, n=8; E 300-200, n=15; F 250-66, n=25; G 200-100, n=7; H 150-0, n=30; I 100-0, n=18; J 66-0, n=22. Pale extension each end = observed range/(n-1) Ma (heuristic, stated on figure). Mark two exceptional-deposit horizons at 508 Ma and 150 Ma.",
+   "alt": "Schematic range chart: observed ranges are minimum ranges; denser sampling narrows the likely extension."
+  },
+  {
+   "id": "d2",
+   "title": "Rarefaction curves",
+   "kind": "plot",
+   "spec": "Rarefaction plot, x subsample occurrences 0-118, y expected taxa. Assemblage A counts [40,30,20,10,5,5,3,2,2,1] (N=118, 10 taxa); assemblage B counts [80,15,8,5,4,3,2,1] (N=118, 8 taxa). Compute E[S_n]=sum_i (1 - C(N-Ni,n)/C(N,n)). Checkpoints: n=10, A=4.77, B=3.42; n=30, A=7.24, B=5.66; n=50, A=8.45, B=6.73; n=80, A=9.44, B=7.53. Mark comparison at n=50.",
+   "alt": "Equal-effort comparison can reverse a raw-count diversity ranking."
+  }
+ ],
+ "practice": {
+  "title": "Rarefy two assemblages",
+  "prompt": "Assemblage A has taxon counts [50,50]; assemblage B has counts [34,33,33]. Both total 100 occurrences. Which has higher expected richness in a subsample of 2 occurrences drawn without replacement? Compute both expectations.",
+  "checker": {
+   "type": "numeric",
+   "expected": 1.67,
+   "tolerance": 0.05,
+   "unit": "taxa (assemblage B)"
+  },
+  "rubric": [
+   "Computes probability both draws are same taxon",
+   "Uses without-replacement combinations",
+   "Reports expected richness for both assemblages",
+   "Identifies B as richer at equal effort"
+  ],
+  "solution": "A: P(same)=2*C(50,2)/C(100,2)=0.495, expected richness 1.505. B: P(same)=[C(34,2)+2*C(33,2)]/C(100,2)=0.327, expected 1.673. B is richer at equal effort despite equal totals."
+ },
+ "cards": [
+  {
+   "id": "k1",
+   "front": "Which organisms fossilize most readily?",
+   "back": "Abundant hard-bodied organisms buried quickly in accumulating sediment, in rock later exposed and collected.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "fossils and preservation"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "front": "What does global fossil succession show?",
+   "back": "A repeatable order of first and last appearances, tied by superposition and radiometric dating across continents.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "geologic time and fossil succession"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "front": "What is a transitional fossil?",
+   "back": "A form with a mosaic of ancestral and derived traits, documenting piecemeal trait acquisition.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "fossil record and evolution"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "front": "Must a transitional fossil be a direct ancestor?",
+   "back": "No. Side-branch forms still show intermediate trait combinations existed at intermediate times.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "fossil record and evolution"
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "front": "What is range truncation?",
+   "back": "Finite sampling makes first appearances postdate origins and last appearances predate true extinctions.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "fossil ranges and geologic time"
+    }
+   ]
+  },
+  {
+   "id": "k6",
+   "front": "Why can raw diversity counts mislead?",
+   "back": "They track rock area, exposure, and collecting effort as well as biological diversity.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "fossil record and diversity"
+    }
+   ]
+  },
+  {
+   "id": "k7",
+   "front": "What does rarefaction do?",
+   "back": "It estimates expected taxa at a fixed subsample size so assemblages compare at equal effort.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "fossil diversity and sampling"
+    }
+   ]
+  },
+  {
+   "id": "k8",
+   "front": "What do exceptional deposits add?",
+   "back": "Soft tissues and behaviours invisible in ordinary assemblages, narrowing but not removing bias.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "exceptional fossil preservation"
+    }
+   ]
+  },
+  {
+   "id": "k9",
+   "front": "Name independent lines converging on common descent.",
+   "back": "Fossil succession, comparative anatomy, biogeography, and molecular phylogeny.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "langmuir-broecker-habitable",
+     "locator": "history of life and evolution"
+    }
+   ]
+  },
+  {
+   "id": "k10",
+   "front": "Why do rates need stage durations?",
+   "back": "Counts per interval must divide by millions of years, with dating uncertainty propagated.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "fossil ranges and geologic time"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "question": "A fossil assemblage most strongly over-represents organisms that were:",
+   "options": [
+    "Soft-bodied, rare, and living on high uplands",
+    "Tiny, solitary, and dissolved before burial",
+    "Nocturnal, migratory, and avoiding all sediment",
+    "Hard-bodied, abundant, and buried in sediment"
+   ],
+   "answerIndex": 3,
+   "explanation": "Preservation filters favour hard parts and burial.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "fossils and preservation"
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "question": "Global fossil succession is best described as:",
+   "options": [
+    "A repeatable order confirmed by dating",
+    "A random order differing on every continent",
+    "An ordering imposed by museum display choices",
+    "A sequence known only from one local quarry"
+   ],
+   "answerIndex": 0,
+   "explanation": "Superposition plus radiometric ages repeat worldwide.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "geologic time and fossil succession"
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "question": "Archaeopteryx is transitional because it combines:",
+   "options": [
+    "A beak and hollow bones with mammal fur",
+    "Scales and gills with fully modern bird anatomy",
+    "Four walking legs with a whale-like fluke tail",
+    "Feathers and wings with teeth and clawed fingers"
+   ],
+   "answerIndex": 3,
+   "explanation": "Mosaic traits are the expected pattern.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "fossil record and evolution"
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "question": "A side-branch transitional fossil still demonstrates:",
+   "options": [
+    "Direct parentage of every later descendant",
+    "That evolution proceeded in a single straight line",
+    "Intermediate trait combinations existed in time",
+    "Exact generation counts between two species"
+   ],
+   "answerIndex": 2,
+   "explanation": "Trait order does not require direct ancestry.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "fossil record and evolution"
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "question": "If sampling is sparse, a taxon's observed range will usually:",
+   "options": [
+    "Underestimate its true temporal range",
+    "Exactly equal its true temporal range",
+    "Extend beyond its origin and extinction",
+    "Reveal soft tissues in every interval"
+   ],
+   "answerIndex": 0,
+   "explanation": "First and last finds truncate true ranges.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "fossil ranges and geologic time"
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "question": "Raw fossil counts can rise in an interval because:",
+   "options": [
+    "Every species necessarily became more diverse",
+    "Fossilization stopped filtering by anatomy",
+    "Dating uncertainty vanished entirely",
+    "More rock exposed and more collecting done"
+   ],
+   "answerIndex": 3,
+   "explanation": "Archive size affects counts; correction is needed.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "fossil record and diversity"
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "question": "Rarefaction compares assemblages by:",
+   "options": [
+    "Total rock volume in each basin sampled",
+    "Expected taxa at equal subsample size",
+    "Age of the oldest fossil in each place",
+    "Number of museums holding the specimens"
+   ],
+   "answerIndex": 1,
+   "explanation": "Equal effort removes part of sampling bias.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "fossil diversity and sampling"
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "question": "Which combination independently supports common descent?",
+   "options": [
+    "Succession alone with no other evidence lines",
+    "Succession, anatomy, biogeography, molecular trees",
+    "Present climate preference and body size only",
+    "Museum labels and textbook chapter order"
+   ],
+   "answerIndex": 1,
+   "explanation": "Independent methods converge on the same history.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "langmuir-broecker-habitable",
+     "locator": "history of life and evolution"
+    }
+   ]
+  }
+ ],
+ "coverage": [
+  {
+   "claimId": "C01",
+   "cardIds": [
+    "k1"
+   ],
+   "quizIds": [
+    "q1"
+   ]
+  },
+  {
+   "claimId": "C02",
+   "cardIds": [
+    "k2"
+   ],
+   "quizIds": [
+    "q2"
+   ]
+  },
+  {
+   "claimId": "C03",
+   "cardIds": [
+    "k3"
+   ],
+   "quizIds": [
+    "q3"
+   ]
+  },
+  {
+   "claimId": "C04",
+   "cardIds": [
+    "k4"
+   ],
+   "quizIds": [
+    "q4"
+   ]
+  },
+  {
+   "claimId": "C05",
+   "cardIds": [
+    "k5"
+   ],
+   "quizIds": [
+    "q5"
+   ]
+  },
+  {
+   "claimId": "C06",
+   "cardIds": [
+    "k6"
+   ],
+   "quizIds": [
+    "q6"
+   ]
+  },
+  {
+   "claimId": "C07",
+   "cardIds": [
+    "k7"
+   ],
+   "quizIds": [
+    "q7"
+   ]
+  },
+  {
+   "claimId": "C08",
+   "cardIds": [
+    "k8"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C09",
+   "cardIds": [
+    "k9"
+   ],
+   "quizIds": [
+    "q8"
+   ]
+  },
+  {
+   "claimId": "C10",
+   "cardIds": [
+    "k10"
+   ],
+   "quizIds": []
+  }
+ ],
+ "sources": [
+  {
+   "sourceId": "marshak-earth-7e",
+   "note": "Succession and cases"
+  },
+  {
+   "sourceId": "earle-physical-geology-2e",
+   "note": "Open entry treatment"
+  },
+  {
+   "sourceId": "iugs-timescale",
+   "note": "Numerical timescale"
+  },
+  {
+   "sourceId": "langmuir-broecker-habitable",
+   "note": "Earth-life context"
+  }
+ ],
+ "datedFacts": [
+  {
+   "fact": "Phanerozoic succession order (trilobite faunas before dinosaurs before hominins) tied to numerical boundary ages",
+   "asOf": "2026-12-31",
+   "sourceId": "iugs-timescale"
+  }
+ ],
+ "code": {
+  "language": "python",
+  "title": "Rarefaction by simulation",
+  "code": "import random\nrandom.seed(7)\ncounts=[40,30,20,10,5,5,3,2,2,1]\npool=[]\nfor taxon,c in enumerate(counts): pool += [taxon]*c\nfor n in [10,30,50,80]:\n    trials=[len(set(random.sample(pool,n))) for _ in range(2000)]\n    print(n, round(sum(trials)/len(trials),2))",
+  "explanation": "Estimates expected taxa in subsamples of fixed size, showing diversity saturating as effort grows."
+ }
+}

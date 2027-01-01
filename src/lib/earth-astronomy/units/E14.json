@@ -1,0 +1,783 @@
+{
+ "id": "E14",
+ "slug": "volcanism-eruption-styles-deposits-hazards",
+ "title": "Volcanism: eruption styles, deposits, hazards",
+ "half": "earth",
+ "sectionId": "earth-b",
+ "sectionTitle": "B. Minerals, rocks, petrology",
+ "prereqs": [
+  "E12"
+ ],
+ "accelerated": true,
+ "hours": 3,
+ "question": "What decides whether a volcano pours lava or explodes, and what hazards follow?",
+ "summary": "Eruption style emerges from magma viscosity, volatile content and exsolution, ascent rate, and conduit geometry. Deposits record those processes and are the primary evidence for forecasting hazard footprints.",
+ "entry": {
+  "invitation": "Some eruptions build broad lava shields over centuries. Others fragment magma into ash that circles the globe in days.",
+  "whyItMatters": "Volcanic hazards kill through flows, ash, gases, lahars and tsunamis, each with different warning signs and safe distances. Matching deposit type to mechanism turns past eruptions into hazard maps rather than anecdotes.",
+  "shortAnswer": "Magma rising to lower pressure exsolves, meaning releases from solution as bubbles, dissolved water and carbon dioxide into bubbles. If the melt is fluid basalt and bubbles escape, lava fountains and flows result. If the melt is viscous, crystal-rich, or rises fast, bubbles cannot escape, pressure builds, and magma fragments into ash and pumice in an explosive eruption. Silica content matters because it polymerizes melt and raises viscosity by orders of magnitude, but temperature, crystals and bubbles matter too. Explosive columns can collapse into pyroclastic density currents, fast ground-hugging flows of hot gas and rock fragments, while ash fall, ballistics, lava flows, lahars (volcanic mudflows) and volcanic gases each threaten different areas on different timescales. Geologists read deposits, from welded ignimbrites, deposits of those currents, to fine ash layers, to reconstruct past magnitude and reach. Monitoring deformation, gas and seismicity tracks magma movement, yet forecasting exact timing and size remains uncertain, so hazard planning uses scenarios and exclusion zones. The safest interpretation combines deposit history with present monitoring, because neither past behaviour nor current unrest alone specifies the next eruption.",
+  "canSay": [
+   "Viscosity plus volatile exsolution and ascent rate jointly set eruption style.",
+   "Each hazard type has a distinct footprint, speed and warning sign.",
+   "Deposits are the archive used to map future hazard zones."
+  ],
+  "shouldNotClaim": [
+   "Silica content alone determines explosivity.",
+   "An extinct-looking volcano is safe on human timescales.",
+   "Monitoring can predict exact eruption time and size."
+  ],
+  "whereThisLands": "Volcanism is fluid mechanics with geology: bubbles, viscosity and conduit flow decide style, and deposits record the outcome."
+ },
+ "claims": [
+  {
+   "id": "C01",
+   "claim": "Melt viscosity rises strongly with silica polymerization and crystal content and falls with temperature and dissolved water."
+  },
+  {
+   "id": "C02",
+   "claim": "Decompression exsolves volatiles; bubble growth can fragment magma when gas volume fraction reaches roughly 70 to 80 percent."
+  },
+  {
+   "id": "C03",
+   "claim": "Effusive basaltic eruptions build shields and lava fields; explosive silicic eruptions produce columns, fall deposits and ignimbrites."
+  },
+  {
+   "id": "C04",
+   "claim": "Volcanic Explosivity Index is a logarithmic volume scale, each step roughly tenfold in erupted bulk volume."
+  },
+  {
+   "id": "C05",
+   "claim": "Pyroclastic density currents are fast, hot, ground-hugging mixtures and among the most lethal hazards."
+  },
+  {
+   "id": "C06",
+   "claim": "Lahars can occur during or long after eruptions when water mobilizes loose volcanic sediment."
+  },
+  {
+   "id": "C07",
+   "claim": "Ash fall disrupts aviation, power, water and health far beyond the volcano, thinning with distance."
+  },
+  {
+   "id": "C08",
+   "claim": "Gas emissions including sulfur dioxide affect climate when injected into the stratosphere."
+  },
+  {
+   "id": "C09",
+   "claim": "Deformation, seismicity and gas flux monitor magma movement but forecasts remain probabilistic."
+  },
+  {
+   "id": "C10",
+   "claim": "Caldera-forming eruptions evacuate large magma volumes and cause roof collapse."
+  },
+  {
+   "id": "C11",
+   "claim": "Hazard maps combine deposit history, topography and scenario modelling, not distance alone."
+  }
+ ],
+ "sections": [
+  {
+   "id": "mechanism",
+   "title": "Mechanism: bubbles versus viscosity",
+   "bullets": [
+    {
+     "text": "Basaltic melt near 1,200 degrees Celsius has viscosity around 10 to 1,000 pascal-seconds, while rhyolitic melt near 800 degrees Celsius can exceed $10^6$ pascal-seconds before crystals are counted. Silica tetrahedra polymerize the melt network, so bubbles rise and escape slowly and pressure is retained during ascent.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "chapter on volcanoes and magma properties"
+      }
+     ]
+    },
+    {
+     "text": "Water solubility falls with pressure: rhyolite holding about 5 weight percent water at 200 megapascals, roughly 7 kilometres depth, exsolves most of it by the surface. Expanding bubbles increase volume dramatically, accelerating ascent in a feedback that can end in fragmentation near 70 to 80 percent gas by volume.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "chapter on volcanic eruptions and volatiles"
+      }
+     ]
+    },
+    {
+     "text": "Crystals and bubbles make magma a multiphase fluid, not a simple liquid. Crystal fractions above roughly 40 to 60 percent develop yield strength, so magma can stall, plug the conduit, and then fail explosively when gas pressure beneath the plug exceeds rock and plug strength.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "chapter on magma viscosity and eruption styles"
+      }
+     ]
+    },
+    {
+     "text": "Ascent rate matters as much as composition: slow ascent lets gas escape through permeable conduit margins and fractures, favouring effusion, while rapid ascent traps gas. The same volcano can therefore switch between lava dome growth and explosive clearing of its conduit within one eruptive episode.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "chapter on eruption dynamics and conduits"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evidence",
+   "title": "Deposits and edifice record",
+   "bullets": [
+    {
+     "text": "Shield volcanoes such as those built by fluid basalt have slopes of only a few degrees because lava flows travel kilometres before freezing, whereas composite stratovolcanoes steepen to 30 degrees or more from interlayered lava, ash and lahar deposits near the vent.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "chapter on volcano types and landforms"
+      }
+     ]
+    },
+    {
+     "text": "Ignimbrites, the deposits of pyroclastic density currents, can be tens of metres thick, welded where hot and thick, and extend tens of kilometres from source. Their volume, welding and lithic content record column collapse, flow temperature commonly 300 to 800 degrees Celsius, and caldera evacuation.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "chapter on explosive eruptions and pyroclastic deposits"
+      }
+     ]
+    },
+    {
+     "text": "Ash fall layers thin and fine systematically away from vent, with thickness often falling by orders of magnitude over tens to hundreds of kilometres. Isopach maps of past falls, combined with wind records, predict which communities face roof-loading ash, commonly hazardous above roughly 10 centimetres of wet ash.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "chapter on volcanic hazards and ash fall"
+      }
+     ]
+    },
+    {
+     "text": "The Volcanic Explosivity Index assigns VEI 4 to 0.1 to 1 cubic kilometre of bulk ejecta and VEI 6 to 10 to 100 cubic kilometres, a logarithmic scale. It measures volume, not deaths or climate impact, which also depend on sulfur yield, latitude, season and population exposure.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "chapter on eruption magnitude and calderas"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quantitative",
+   "title": "Hazards and monitoring, quantified",
+   "bullets": [
+    {
+     "text": "Pyroclastic density currents commonly travel 50 to 200 kilometres per hour and can surmount ridges hundreds of metres high when energetic. Survival inside their footprint is unlikely, so protection depends on evacuation before eruption using hazard maps, not on sheltering during passage.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "usgs",
+       "locator": "volcano hazards program: pyroclastic flows"
+      }
+     ]
+    },
+    {
+     "text": "Lahars are water-saturated debris flows with sediment concentrations near 60 percent by volume, densities approaching wet concrete, and speeds of tens of kilometres per hour in channels. Rain remobilizing ash years after an eruption, as at Pinatubo in the 1990s, can threaten valleys far downstream.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "usgs",
+       "locator": "volcano hazards program: lahars"
+      }
+     ]
+    },
+    {
+     "text": "Sulfur dioxide injected above the tropopause, roughly 10 to 17 kilometres depending on latitude, oxidizes to sulfate aerosol that reflects sunlight for one to three years. The 1991 Pinatubo eruption, about 17 to 20 million tonnes of sulfur dioxide, cooled global mean temperature by roughly 0.5 degrees Celsius.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "chapter on volcanoes and climate"
+      }
+     ]
+    },
+    {
+     "text": "Monitoring combines ground deformation from GPS and radar interferometry at centimetre precision, volcano-tectonic and long-period seismicity, and gas flux measurements. Together they track magma intrusion well, but converting unrest into eruption probability, timing and size still carries wide uncertainty communicated as alert levels.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "usgs",
+       "locator": "volcano monitoring and alert levels"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "limits",
+   "title": "Limits: forecasting and exposure",
+   "bullets": [
+    {
+     "text": "Caldera collapse follows withdrawal of magma faster than the roof can be supported, producing ring faults and subsidence of hundreds of metres in large events. Most calderas form incrementally or in stages, and much caldera unrest reflects hydrothermal or tectonic processes, or magma movement that stalls without erupting, rather than an imminent super-eruption; distinguishing these is the monitoring problem.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "chapter on calderas and supervolcanoes"
+      }
+     ]
+    },
+    {
+     "text": "Hazard is not a circle around a vent: lahars follow drainages, ash follows wind, lava follows topography, and tsunamis threaten coasts. Modern hazard maps therefore model scenarios over terrain and deposit history, and land-use decisions weigh probability over decades against exposure growth.",
+     "claimIds": [
+      "C11"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "usgs",
+       "locator": "volcano hazard assessment and maps"
+      }
+     ]
+    },
+    {
+     "text": "Eruption precursors can stall: intrusions commonly stop without erupting, and phreatic steam explosions can occur with little warning when groundwater flashes to steam. Alert systems must balance false-alarm costs against missed-event costs, which is a societal decision informed, not replaced, by science.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "chapter on eruption forecasting and risk"
+      }
+     ]
+    },
+    {
+     "text": "Deposit records are incomplete because erosion, burial and sea-level change remove evidence, especially for small or old eruptions. Recurrence estimates therefore carry uncertainty that grows backward in time, and absence of a deposit type at a site is weak evidence it cannot occur there.",
+     "claimIds": [
+      "C11"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "chapter on volcanic deposits and geologic record"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "diagrams": [
+  {
+   "id": "d1",
+   "title": "Viscosity-explosivity regime diagram",
+   "kind": "plot",
+   "spec": "x: melt viscosity log10 Pa s from 1 to 9 (log declared); y: dissolved water wt% 0-6; schematic regime boundary polyline through (log viscosity, water) points (3,6), (5,3), (7,1.5), (9,0.5), effusive below-left, explosive above-right, labelled schematic because ascent rate shifts it; points: basalt (2, 0.5) near 1200 C, andesite (5, 2) near 1000 C, rhyolite (7.5, 5) near 800 C",
+   "alt": "Explosivity rises with viscosity and volatile content, but ascent rate shifts boundaries."
+  },
+  {
+   "id": "d2",
+   "title": "Volcano hazard cross-section",
+   "kind": "cross-section",
+   "spec": "Horizontal distance 0-40 km, elevation exaggerated; edifice, conduit, magma chamber at 4-7 km; footprints: ballistics <2 km, PDC to 15 km, lava to 20 km in valley, lahar channel to 40 km, ash plume downwind",
+   "alt": "Each hazard has a different footprint, so safe distance depends on hazard type and terrain."
+  }
+ ],
+ "practice": {
+  "title": "Reading an eruption scenario",
+  "prompt": "A rhyolite at 5 wt% water ascends from 200 MPa. Using the code model with initial gas fraction 0.05 at 200 MPa, at what pressure does gas fraction reach 0.75? Then state two hazards beyond 20 km and why distance alone misleads.",
+  "checker": {
+   "type": "numeric",
+   "expected": 3.51,
+   "tolerance": 0.4,
+   "unit": "MPa"
+  },
+  "rubric": [
+   "Solves the gas-fraction equation to get a pressure near 3.5 MPa",
+   "Names ash fall and lahar or gas hazards",
+   "Explains wind/drainage control",
+   "Notes model simplifications"
+  ],
+  "solution": "phi=0.75 gives (1-phi)/phi=1/3=19*(P/200), so P=200/57=3.51 MPa. Ash travels downwind and lahars follow drainages tens of kilometres, so hazard footprints are wind- and terrain-controlled, not circular. The model holds gas mass fixed and ignores further exsolution and temperature change during ascent, so 3.5 MPa is a model estimate, not a measured fragmentation pressure."
+ },
+ "cards": [
+  {
+   "id": "k1",
+   "front": "Why is rhyolite explosive-prone?",
+   "back": "Polymerized, viscous melt traps exsolving bubbles; pressure builds to fragmentation.",
+   "claimIds": [
+    "C01"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "section on magma viscosity and eruption style"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "front": "Fragmentation gas fraction?",
+   "back": "Roughly 70-80% gas by volume.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "section on volatile exsolution and magma fragmentation"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "front": "VEI scale basis?",
+   "back": "Logarithmic bulk erupted volume; each step about tenfold.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "section on the Volcanic Explosivity Index"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "front": "Most lethal proximal hazard?",
+   "back": "Pyroclastic density currents: hot, fast and ground-hugging; survival inside the footprint is unlikely.",
+   "claimIds": [
+    "C05"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "usgs",
+     "locator": "volcano hazards program: pyroclastic density currents"
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "front": "What is a lahar?",
+   "back": "Water-saturated volcanic debris flow, ~60% sediment, follows drainages, can occur years later.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "usgs",
+     "locator": "volcano hazards program: lahars"
+    }
+   ]
+  },
+  {
+   "id": "k6",
+   "front": "Climate effect pathway?",
+   "back": "Stratospheric SO2 becomes sulfate aerosol, reflecting sunlight for 1-3 years.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "section on volcanic sulfur dioxide and climate"
+    }
+   ]
+  },
+  {
+   "id": "k7",
+   "front": "Three monitoring streams?",
+   "back": "Deformation (GPS/InSAR), seismicity, gas flux/composition.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "usgs",
+     "locator": "volcano monitoring: deformation, seismicity and gas"
+    }
+   ]
+  },
+  {
+   "id": "k8",
+   "front": "Caldera formation mechanism?",
+   "back": "Magma withdrawal removes roof support; ring-fault collapse follows.",
+   "claimIds": [
+    "C10"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "section on calderas and caldera-forming eruptions"
+    }
+   ]
+  },
+  {
+   "id": "k9",
+   "front": "Why hazard maps are not circles?",
+   "back": "Wind, drainages and topography direct ash, lahars and lava differently.",
+   "claimIds": [
+    "C11"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "usgs",
+     "locator": "volcano hazard assessment and hazard maps"
+    }
+   ]
+  },
+  {
+   "id": "k10",
+   "front": "Phreatic explosion?",
+   "back": "Groundwater flashing to steam, possibly with little magmatic warning.",
+   "claimIds": [
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "usgs",
+     "locator": "volcano monitoring: deformation, seismicity and gas"
+    }
+   ]
+  },
+  {
+   "id": "k11",
+   "front": "Ash fall hazard beyond the volcano?",
+   "back": "Ash thins and fines downwind but can load roofs, disrupt aviation, power, water and health tens to hundreds of kilometres away.",
+   "claimIds": [
+    "C07"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "section on ash fall hazards and isopach maps"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "question": "Explosivity increases most directly when:",
+   "options": [
+    "Bubbles escape freely",
+    "Lava flows far",
+    "Crystals are absent",
+    "Viscosity traps bubbles"
+   ],
+   "answerIndex": 3,
+   "explanation": "Trapped, expanding gas fragments viscous magma.",
+   "claimIds": [
+    "C01",
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "section on magma viscosity and eruption style"
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "question": "Basaltic shield slopes are gentle because:",
+   "options": [
+    "Ash accumulates steeply",
+    "Fluid lava travels far",
+    "Calderas collapse",
+    "Gas is absent"
+   ],
+   "answerIndex": 1,
+   "explanation": "Low-viscosity flows spread widely before freezing.",
+   "claimIds": [
+    "C03"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "section on shield and composite volcanoes"
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "question": "VEI 6 versus VEI 4 means roughly:",
+   "options": [
+    "Twice the bulk volume",
+    "Hundred times the volume",
+    "Ten times the bulk volume",
+    "The same bulk volume"
+   ],
+   "answerIndex": 1,
+   "explanation": "Two logarithmic steps, about 100x bulk volume.",
+   "claimIds": [
+    "C04"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "section on the Volcanic Explosivity Index"
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "question": "Lahars remain dangerous after eruptions because:",
+   "options": [
+    "Rain remobilizes ash",
+    "Magma keeps rising",
+    "Ash becomes lava",
+    "Gas turns to water"
+   ],
+   "answerIndex": 0,
+   "explanation": "Loose sediment plus water forms debris flows years later.",
+   "claimIds": [
+    "C06"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "usgs",
+     "locator": "volcano hazards program: lahars"
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "question": "Stratospheric sulfate aerosol causes:",
+   "options": [
+    "Surface cooling",
+    "Surface warming",
+    "More rainfall globally",
+    "Ozone creation"
+   ],
+   "answerIndex": 0,
+   "explanation": "Aerosol reflects sunlight, cooling surface for 1-3 years.",
+   "claimIds": [
+    "C08"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "section on volcanic sulfur dioxide and climate"
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "question": "Gas fraction near fragmentation is about:",
+   "options": [
+    "5 percent",
+    "25 percent",
+    "75 percent",
+    "99 percent gas"
+   ],
+   "answerIndex": 2,
+   "explanation": "Foam fragments near 70-80% gas by volume.",
+   "claimIds": [
+    "C02"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "locator": "section on volatile exsolution and magma fragmentation"
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "question": "Best protection from pyroclastic currents is:",
+   "options": [
+    "Strong roof sheltering",
+    "Evacuation beforehand",
+    "Driving away quickly",
+    "Staying indoors at home"
+   ],
+   "answerIndex": 1,
+   "explanation": "Currents are fast and hot enough that survival in the footprint is unlikely; protection is evacuation beforehand using hazard maps.",
+   "claimIds": [
+    "C05",
+    "C11"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "usgs",
+     "locator": "volcano hazards program: pyroclastic density currents"
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "question": "Unrest at a caldera, by itself, most often indicates:",
+   "options": [
+    "A certain super-eruption soon",
+    "No magma anywhere below it",
+    "An eruption within one day",
+    "Hydrothermal/tectonic unrest"
+   ],
+   "answerIndex": 3,
+   "explanation": "Most unrest episodes do not culminate in eruption; hydrothermal, tectonic and stalled magmatic causes must be distinguished by monitoring.",
+   "claimIds": [
+    "C10",
+    "C09"
+   ],
+   "sourceRefs": [
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "locator": "section on calderas and caldera-forming eruptions"
+    }
+   ]
+  }
+ ],
+ "coverage": [
+  {
+   "claimId": "C01",
+   "cardIds": [
+    "k1"
+   ],
+   "quizIds": [
+    "q1"
+   ]
+  },
+  {
+   "claimId": "C02",
+   "cardIds": [
+    "k2"
+   ],
+   "quizIds": [
+    "q1",
+    "q6"
+   ]
+  },
+  {
+   "claimId": "C03",
+   "cardIds": [],
+   "quizIds": [
+    "q2"
+   ]
+  },
+  {
+   "claimId": "C04",
+   "cardIds": [
+    "k3"
+   ],
+   "quizIds": [
+    "q3"
+   ]
+  },
+  {
+   "claimId": "C05",
+   "cardIds": [
+    "k4"
+   ],
+   "quizIds": [
+    "q7"
+   ]
+  },
+  {
+   "claimId": "C06",
+   "cardIds": [
+    "k5"
+   ],
+   "quizIds": [
+    "q4"
+   ]
+  },
+  {
+   "claimId": "C07",
+   "cardIds": [
+    "k11"
+   ],
+   "quizIds": []
+  },
+  {
+   "claimId": "C08",
+   "cardIds": [
+    "k6"
+   ],
+   "quizIds": [
+    "q5"
+   ]
+  },
+  {
+   "claimId": "C09",
+   "cardIds": [
+    "k7",
+    "k10"
+   ],
+   "quizIds": [
+    "q8"
+   ]
+  },
+  {
+   "claimId": "C10",
+   "cardIds": [
+    "k8"
+   ],
+   "quizIds": [
+    "q8"
+   ]
+  },
+  {
+   "claimId": "C11",
+   "cardIds": [
+    "k9"
+   ],
+   "quizIds": [
+    "q7"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "sourceId": "earle-physical-geology-2e",
+   "note": "Eruption styles, deposits, hazards"
+  },
+  {
+   "sourceId": "marshak-earth-7e",
+   "note": "Volatiles, calderas, climate link"
+  },
+  {
+   "sourceId": "usgs",
+   "note": "Monitoring, hazard maps, alert levels"
+  }
+ ],
+ "datedFacts": [
+  {
+   "fact": "Pinatubo 1991 SO2 about 17-20 Mt and ~0.5 C cooling",
+   "asOf": "1991 eruption, assessed in later literature",
+   "sourceId": "marshak-earth-7e"
+  }
+ ],
+ "code": {
+  "language": "python",
+  "title": "Bubble expansion and plume height estimate",
+  "code": "import numpy as np\n# gas volume fraction as pressure drops, fixed gas mass, ideal expansion proxy\nP=np.array([200,100,50,10,1,0.1]) # MPa\nphi0=0.05\nphi=1/(1+((1-phi0)/phi0)*(P/200))\nprint('P MPa',P); print('gas fraction',np.round(phi,3))\n# Mastin-style plume height H(km)=2.0*Vdot^0.241, Vdot m3/s DRE\nfor v in [1e2,1e4,1e6]: print(v, round(2.0*v**0.241,1),'km')",
+  "explanation": "Shows gas fraction rising toward the 70 to 80 percent fragmentation range as pressure falls in a fixed-gas-mass model, and plume height scaling weakly with discharge rate (Mastin-style relation H in km = 2.0 x discharge in cubic metres per second, dense-rock equivalent, to the 0.241 power)."
+ }
+}
