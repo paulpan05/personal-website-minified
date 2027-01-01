@@ -278,8 +278,8 @@ Workers via OpenNext. Canonical origin:
   registry); `/api/state` is surface-scoped. Human-first rebuild
   Dec 28, 2026 (owner: "rebuild everything" after readability
   audit): every unit has a plain-English entry layer
-  (`src/lib/apologetics/entry/`, gate in `readability.ts` +
-  `glossary.ts`: word/sentence budgets, no undefined jargon, no
+  (entry map in `public/apologetics-content/track-*.json`, gate in
+  `readability.ts` + glossary asset: word/sentence budgets, no undefined jargon, no
   process narration, no verdict stamps) over the cited study
   layer; conclusions land as plain prose, AI
   weight-stamped verdicts retired and removed from data
@@ -293,13 +293,14 @@ Workers via OpenNext. Canonical origin:
   is start-here + conversation path. Generate-all-new Dec 28, 2026: all 70 units
   regenerated blind from scratch (steering-audited), six-section
   study layer incl. traditions, study readability gate. Argument-shaped units are typed data in
-  `src/lib/apologetics/` with per-item citations (Scripture BSB by
+  `public/apologetics-content/` (static assets, metadata pin in
+  `src/lib/apologetics/meta.ts`) with per-item citations (Scripture BSB by
   book/chapter/verse, primary texts and academic books by chapter;
   trade/popular kinds labeled, popular never sole support) and
   coverage-derived assessment. BSB citations expand inline to the
   verbatim public-domain text (cited verses only, generated
-  `src/lib/apologetics/bsb-verses.ts` via `npm run bsb`,
-  lazy-loaded chunk; `npm run citations` gates locator coverage —
+  `public/apologetics-content/bsb.json` via `npm run bsb`, static
+  asset with server-passed cited subsets; `npm run citations` gates locator coverage —
   rerun the generator after adding a Scripture citation). Shared
   auth serves on apologetics hosts; Google SSO uses its own Google
   Cloud project per surface (`APOLOGETICS_GOOGLE_*` — client ID

@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import { headers } from 'next/headers'
 import { ApologeticsReview } from '@/components/Apologetics/ApologeticsApp'
+import { BsbDataProvider } from '@/components/Apologetics/ScriptureCitation'
 import { apologeticsReviewData } from '@/lib/apologetics/view'
 import { assertApologeticsHost } from '@/lib/study/host-guard'
 import { apologeticsHomeHref } from '@/lib/study/hosts'
@@ -22,10 +23,13 @@ export const metadata: Metadata = {
  */
 export default async function Page() {
   await assertApologeticsHost()
+  const data = await apologeticsReviewData()
   return (
-    <ApologeticsReview
-      homeHref={apologeticsHomeHref((await headers()).get('host') ?? '')}
-      data={apologeticsReviewData()}
-    />
+    <BsbDataProvider data={data.bsb}>
+      <ApologeticsReview
+        homeHref={apologeticsHomeHref((await headers()).get('host') ?? '')}
+        data={data}
+      />
+    </BsbDataProvider>
   )
 }

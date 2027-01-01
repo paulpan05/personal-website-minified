@@ -80,7 +80,7 @@ const SOURCES = {
   'distributed-deep': ['study/distributed-deep/rubrics.ts', 'DISTRIBUTED_RUBRICS'],
   'agentic-engineering': ['study/agentic-engineering/content.ts', 'AGENTIC_RUBRICS'],
   'agentic-platforms': ['study/agentic-platforms/content.ts', 'PLATFORM_RUBRICS'],
-  apologetics: ['apologetics/content.ts', 'APOLOGETICS_RUBRICS'],
+  apologetics: ['apologetics/content.ts', 'loadApologeticsRubrics'],
   history: ['history/rubrics.ts', 'loadHistoryRubrics'],
   literature: ['literature/content.ts', 'loadLiteratureRubrics'],
   art: ['art/rubrics.ts', 'loadArtRubrics'],

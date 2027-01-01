@@ -22,6 +22,7 @@ register(
     encodeURIComponent(`
       import { existsSync } from 'node:fs'
       import { join } from 'node:path'
+import { readFileSync } from 'node:fs'
       import { pathToFileURL } from 'node:url'
       const ROOT = ${JSON.stringify(ROOT)}
       export async function resolve(specifier, context, next) {
@@ -53,16 +54,17 @@ const { loadAllHistoryUnits } = await import(
 const report = citationReport(citationGroups(await loadAllHistoryUnits()))
 console.log(formatCitationReport(report))
 
-const { APOLOGETICS_UNITS } = await import(
+const { loadApologeticsUnits } = await import(
   pathToFileURL(join(ROOT, 'src/lib/apologetics/content.ts')).href
 )
+const APOLOGETICS_UNITS = await loadApologeticsUnits()
 
 // BSB inline-text gate: every Scripture locator cited in the
 // apologetics content must resolve in the generated verse data
 // (scripts/generate-bsb-verses.mjs), so a new citation can never
 // ship with a dead expand. Offline — no source download here.
-const { BSB_LOCATORS, BSB_META } = await import(
-  pathToFileURL(join(ROOT, 'src/lib/apologetics/bsb-verses.ts')).href
+const { locators: BSB_LOCATORS, meta: BSB_META } = JSON.parse(
+  readFileSync(join(ROOT, 'public/apologetics-content/bsb.json'), 'utf8'),
 )
 const bsbLocators = new Set()
 for (const unit of APOLOGETICS_UNITS) {

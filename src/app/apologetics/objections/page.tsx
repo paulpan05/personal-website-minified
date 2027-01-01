@@ -25,7 +25,7 @@ export default async function Page() {
   return (
     <ApologeticsObjectionFinder
       homeHref={apologeticsHomeHref((await headers()).get('host') ?? '')}
-      {...apologeticsObjectionData()}
+      {...(await apologeticsObjectionData())}
     />
   )
 }

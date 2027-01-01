@@ -29,7 +29,7 @@ export default async function Page() {
   return (
     <ApologeticsHome
       homeHref={APOLOGETICS_PREVIEW_HOME_ROUTE}
-      data={apologeticsHomeData()}
+      data={await apologeticsHomeData()}
     />
   )
 }

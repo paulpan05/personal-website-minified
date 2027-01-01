@@ -78,7 +78,24 @@ const BIG_IDEAS_LESSONS: VisualLesson[] = BIG_IDEAS_TRACKS.flatMap(
       ),
     ).lessons,
 )
-import { APOLOGETICS_UNITS } from '@/lib/apologetics/content'
+import { assembleApologeticsUnit } from '@/lib/apologetics/content'
+import type { ApologeticsUnit, UnitEntry } from '@/lib/apologetics/types'
+
+// Apologetics corpus ships as static assets; this module is
+// imported only by tests/scripts, so read track files directly.
+const APOLOGETICS_UNITS: ApologeticsUnit[] = [
+  'a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j',
+].flatMap((track) => {
+  const data = JSON.parse(
+    readFileSync(
+      join(process.cwd(), 'public/apologetics-content', `track-${track}.json`),
+      'utf8',
+    ),
+  ) as { units: ApologeticsUnit[]; entry: Record<string, UnitEntry> }
+  return data.units.map((unit) =>
+    assembleApologeticsUnit(unit, data.entry[unit.id]),
+  )
+})
 import type { HistoryUnit } from '@/lib/history/types'
 import type { CitationGroup, CitationItem } from '@/lib/study/citations'
 import type { CitationFields, StudyUnit } from '@/lib/study/types'

@@ -1,4 +1,4 @@
-import { GLOSSARY_BY_TERM } from '@/lib/apologetics/glossary'
+import { glossaryByTerm, type GlossaryTerm } from '@/lib/apologetics/glossary'
 import type { ApologeticsUnit, UnitEntry } from '@/lib/apologetics/types'
 
 /**
@@ -215,9 +215,13 @@ function termPattern(term: string): RegExp {
 }
 
 /** Glossary terms actually used in a text, for linking/rendering. */
-export function glossaryTermsUsed(text: string, unitId?: string): string[] {
+export function glossaryTermsUsed(
+  text: string,
+  unitId: string | undefined,
+  glossary: readonly GlossaryTerm[],
+): string[] {
   const used: string[] = []
-  for (const [term, entry] of GLOSSARY_BY_TERM) {
+  for (const [term, entry] of glossaryByTerm(glossary)) {
     // Polysemous terms carry a unit allowlist: their definition
     // is one technical sense and must not display where the
     // word is used in its ordinary sense.
@@ -237,6 +241,7 @@ export function glossaryTermsUsed(text: string, unitId?: string): string[] {
 export function entryReadabilityErrors(
   unitId: string,
   entry: UnitEntry,
+  glossary: readonly GlossaryTerm[],
 ): string[] {
   const errors: string[] = []
   const text = entryText(entry)
@@ -270,7 +275,7 @@ export function entryReadabilityErrors(
     }
   }
   for (const term of JARGON_TERMS) {
-    if (termPattern(term).test(text) && !GLOSSARY_BY_TERM.has(term)) {
+    if (termPattern(term).test(text) && !glossaryByTerm(glossary).has(term)) {
       errors.push(`${unitId}: undefined jargon term "${term}"`)
     }
   }
@@ -419,7 +424,12 @@ export interface StudyTextUnit {
   }>
 }
 
-function plainTextErrors(label: string, text: string): string[] {
+function plainTextErrors(
+  label: string,
+  text: string,
+  glossary: readonly GlossaryTerm[],
+): string[] {
+  const byTerm = glossaryByTerm(glossary)
   const errors: string[] = []
   const parts = sentences(text)
   if (parts.length > 0) {
@@ -438,7 +448,7 @@ function plainTextErrors(label: string, text: string): string[] {
     }
   }
   for (const term of JARGON_TERMS) {
-    if (termPattern(term).test(text) && !GLOSSARY_BY_TERM.has(term)) {
+    if (termPattern(term).test(text) && !byTerm.has(term)) {
       errors.push(`${label}: undefined jargon term "${term}"`)
     }
   }
@@ -460,7 +470,10 @@ function plainTextErrors(label: string, text: string): string[] {
   return errors
 }
 
-export function studyReadabilityErrors(unit: StudyTextUnit): string[] {
+export function studyReadabilityErrors(
+  unit: StudyTextUnit,
+  glossary: readonly GlossaryTerm[],
+): string[] {
   const errors: string[] = []
   for (const section of unit.sections) {
     section.bullets.forEach((bullet, i) => {
@@ -469,7 +482,7 @@ export function studyReadabilityErrors(unit: StudyTextUnit): string[] {
       if (words < 40 || words > 130) {
         errors.push(`${label}: bullet is ${words} words (40-130)`)
       }
-      errors.push(...plainTextErrors(label, bullet.text))
+      errors.push(...plainTextErrors(label, bullet.text, glossary))
       // Headings are where a label badge used to sit; gate them
       // for label words specifically (sentence budgets don't
       // apply to a heading).
@@ -485,17 +498,17 @@ export function studyReadabilityErrors(unit: StudyTextUnit): string[] {
   // budgets; skip them here to avoid double-counting.
   unit.cards.forEach((card, i) => {
     if (card.id?.endsWith('-entry-card')) return
-    errors.push(...plainTextErrors(`${unit.id} card[${i}]`, card.back))
+    errors.push(...plainTextErrors(`${unit.id} card[${i}]`, card.back, glossary))
   })
   unit.quiz.forEach((q, i) => {
     if (q.id?.endsWith('-entry-quiz')) return
     errors.push(
-      ...plainTextErrors(`${unit.id} quiz[${i}]`, q.explanation),
+      ...plainTextErrors(`${unit.id} quiz[${i}]`, q.explanation, glossary),
     )
   })
   ;(unit.objections ?? []).forEach((o, i) => {
     errors.push(
-      ...plainTextErrors(`${unit.id} objection[${i}]`, o.response),
+      ...plainTextErrors(`${unit.id} objection[${i}]`, o.response, glossary),
     )
   })
   ;(unit.connections ?? []).forEach((c, i) => {
@@ -511,6 +524,7 @@ export function studyReadabilityErrors(unit: StudyTextUnit): string[] {
       ...plainTextErrors(
         `${unit.id} connection[${i}]`,
         `${c.relation} ${c.alternative}`,
+        glossary,
       ),
     )
   })
