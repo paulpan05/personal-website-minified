@@ -21,6 +21,10 @@ export const APOLOGETICS_HOSTS = [
 	"apologetics.paulpan.net",
 	"apologetics.panpaul.com",
 ] as const;
+export const LITERATURE_HOSTS = [
+	"literature.paulpan.net",
+	"literature.panpaul.com",
+] as const;
 export const TRAVEL_HOSTS = [
 	"travel.paulpan.net",
 	"travel.panpaul.com",
@@ -37,6 +41,7 @@ export const CANONICAL_APOLOGETICS_ORIGIN =
 	"https://apologetics.paulpan.net";
 export const CANONICAL_TRAVEL_ORIGIN = "https://travel.paulpan.net";
 export const CANONICAL_MATH_ORIGIN = "https://math.paulpan.net";
+export const CANONICAL_LITERATURE_ORIGIN = "https://literature.paulpan.net";
 
 /** Bare hostname: lowercase, port stripped. */
 function bareHost(host: string): string {
@@ -93,6 +98,16 @@ export function mathHostForMainHost(host: string): string | null {
 	return null;
 }
 
+/** Literature subdomain paired with a main host. */
+export function literatureHostForMainHost(host: string): string | null {
+	const h = bareHost(host);
+	if (h === "paulpan.net" || h === "www.paulpan.net")
+		return "literature.paulpan.net";
+	if (h === "panpaul.com" || h === "www.panpaul.com")
+		return "literature.panpaul.com";
+	return null;
+}
+
 /** Cooking subdomain paired with a main host. */
 export function cookingHostForMainHost(host: string): string | null {
 	const h = bareHost(host);
@@ -118,6 +133,8 @@ export interface MainSite {
 	apologeticsHref: string;
 	/** Math origin paired with that domain. */
 	mathHref: string;
+	/** Literature origin paired with that domain. */
+	literatureHref: string;
 	/** Sites Hub URL paired with that domain. */
 	sitesHubHref: string;
 }
@@ -140,7 +157,8 @@ export function mainSiteForHost(host: string): MainSite {
 		h === "writing.panpaul.com" ||
 		h === "apologetics.panpaul.com" ||
 		h === "travel.panpaul.com" ||
-		h === "math.panpaul.com"
+		h === "math.panpaul.com" ||
+		h === "literature.panpaul.com"
 			? "panpaul.com"
 			: "paulpan.net";
 	return {
@@ -151,6 +169,7 @@ export function mainSiteForHost(host: string): MainSite {
 		writingHref: `https://writing.${domain}`,
 		apologeticsHref: `https://apologetics.${domain}`,
 		mathHref: `https://math.${domain}`,
+		literatureHref: `https://literature.${domain}`,
 		sitesHubHref: `https://${domain}${SITES_HUB_ROUTE}`,
 	};
 }
@@ -173,6 +192,10 @@ export function isWritingHost(host: string): boolean {
 
 export function isApologeticsHost(host: string): boolean {
 	return (APOLOGETICS_HOSTS as readonly string[]).includes(bareHost(host));
+}
+
+export function isLiteratureHost(host: string): boolean {
+	return (LITERATURE_HOSTS as readonly string[]).includes(bareHost(host));
 }
 
 export function isTravelHost(host: string): boolean {
@@ -300,6 +323,7 @@ export function isAuthServingHost(host: string): boolean {
 		isEtchHost(h) ||
 		isApologeticsHost(h) ||
 		isMathHost(h) ||
+		isLiteratureHost(h) ||
 		isDevServingHost(h)
 	);
 }
@@ -307,11 +331,12 @@ export function isAuthServingHost(host: string): boolean {
 /** Which app a host belongs to, for host-aware copy/metadata. */
 export function surfaceForHost(
 	host: string,
-): "study" | "cooking" | "etch" | "apologetics" | "math" | null {
+): "study" | "cooking" | "etch" | "apologetics" | "math" | "literature" | null {
 	if (isMathHost(host)) return "math";
 	if (isCookingHost(host)) return "cooking";
 	if (isEtchHost(host)) return "etch";
 	if (isApologeticsHost(host)) return "apologetics";
+	if (isLiteratureHost(host)) return "literature";
 	if (isStudyHost(host)) return "study";
 	return null;
 }
@@ -381,6 +406,15 @@ export function apologeticsHomeHref(host: string): string {
 }
 
 /**
+ * Hosts allowed to serve literature pages/APIs: the literature
+ * subdomains, plus local dev and Workers preview aliases.
+ */
+export function isLiteratureServingHost(host: string): boolean {
+	const h = bareHost(host);
+	return isLiteratureHost(h) || isDevServingHost(h);
+}
+
+/**
  * Hosts allowed to serve the Travel portal: the travel subdomains
  * plus localhost for local development ONLY. Unlike the public
  * surfaces, Workers preview / workers.dev hosts deliberately do
@@ -391,6 +425,18 @@ export function apologeticsHomeHref(host: string): string {
  * is NOT an auth serving host (no Better Auth surface; identity
  * comes from the provider abstraction in src/lib/travel/auth.ts).
  */
+/**
+ * Literature home route on dev/preview hosts, where `/` is the
+ * personal homepage. Literature hosts serve home at `/`; unit
+ * routes live under /literature/* on every serving host (static
+ * segment, never colliding with Etch's /<topic>/<lesson>).
+ */
+export const LITERATURE_PREVIEW_HOME_ROUTE = "/literature";
+
+export function literatureHomeHref(host: string): string {
+	return isLiteratureHost(host) ? "/" : LITERATURE_PREVIEW_HOME_ROUTE;
+}
+
 export function isTravelServingHost(host: string): boolean {
 	const h = bareHost(host);
 	return isTravelHost(h) || h === "localhost" || h === "127.0.0.1";

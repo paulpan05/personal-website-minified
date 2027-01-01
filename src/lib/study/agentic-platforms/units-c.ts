@@ -514,10 +514,10 @@ export const QUIZ_C: QuizQuestion[] = [
     'Verify which config root loaded before trusting the boundary',
   ], 1, 'The guard that matches the mechanism is: audit project memory and per-tool settings before scheduling. The other options guard different platforms\' failure modes (Muse, OpenAI Agents SDK, Cursor → Grok Build) and do not address this one.', synth('Judgement question derived from the unit mechanism and evidence rules.')),
   quiz('claude-cowork', 'q-economics', 'You need Claude Cowork\'s current quota or price for a budget. What does this section require?', [
-    'Use the limit printed in an old team runbook from onboarding',
-    'Use the quota quoted in a comparison blog from last year as the current one',
-    'Treat any remembered figure as stale until you re-verify it officially',
-    'Assume the free tier limits apply to every paid workspace tier',
+    'Use the limit printed in an old team runbook',
+    'Use the quota quoted in a comparison blog from last year',
+    'Treat any remembered figure as stale until re-verified officially',
+    'Assume the free tier limits apply to every paid workspace',
   ], 2, 'Prices and quotas fast-stale and are never stated from memory here: the official in-product or account surface, checked against the dated Reference appendix, is the source. Secondary quotes, launch posts and sibling figures are exactly how stale numbers enter budgets.', synth('Judgement question derived from the unit mechanism and evidence rules.')),
   quiz('microsoft-copilot-cowork', 'q-config', 'Which configuration/context system does Microsoft Copilot Cowork and Studio use?', [
     'Instructions and skills in Cowork; topics and workflows in Studio',
@@ -562,10 +562,10 @@ export const QUIZ_C: QuizQuestion[] = [
     'Validate agent inputs and outputs in deterministic nodes',
   ], 2, 'The guard that matches the mechanism is: check grounding scope against requester permissions first. The other options guard different platforms\' failure modes (OpenClaw, Data agents, n8n) and do not address this one.', synth('Judgement question derived from the unit mechanism and evidence rules.')),
   quiz('microsoft-copilot-cowork', 'q-economics', 'You need Microsoft Copilot Cowork and Studio\'s current quota or price for a budget. What does this section require?', [
-    'Use the quota quoted in a comparison blog from last year as the current one',
-    'Assume the free tier limits apply to every paid workspace tier',
-    'Copy the price from the vendor launch announcement',
-    'Check the in-product usage view and dated appendix',
+    'Use the quota quoted in a comparison blog from last year',
+    'Assume the free tier limits apply to every paid workspace',
+    'Copy the price from the vendor launch announcement post',
+    'Check the in-product usage view and the dated appendix entry',
   ], 3, 'Prices and quotas fast-stale and are never stated from memory here: the official in-product or account surface, checked against the dated Reference appendix, is the source. Secondary quotes, launch posts and sibling figures are exactly how stale numbers enter budgets.', synth('Judgement question derived from the unit mechanism and evidence rules.')),
   quiz('gemini-tasks', 'q-config', 'Which configuration/context system does Gemini Tasks (formerly Spark) use?', [
     'Projects with files, instructions, memory, skills and plugins',
@@ -610,10 +610,10 @@ export const QUIZ_C: QuizQuestion[] = [
     'Verify the schedule actually ran; do not assume the watch',
   ], 3, 'The guard that matches the mechanism is: verify the schedule actually ran; do not assume the watch. The other options guard different platforms\' failure modes (Comet, n8n, Fin (Intercom)) and do not address this one.', synth('Judgement question derived from the unit mechanism and evidence rules.')),
   quiz('gemini-tasks', 'q-economics', 'You need Gemini Tasks (formerly Spark)\'s current quota or price for a budget. What does this section require?', [
-    'Read current plan terms in product; no quota stated here',
-    'Assume the free tier limits apply to every paid workspace tier',
-    'Copy the price from the vendor launch announcement',
-    'Estimate it from a sibling platform with a similar name',
+    'Read current plan terms in product; this section states no quota',
+    'Assume the free tier limits apply to every paid workspace',
+    'Copy the price from the vendor launch announcement post',
+    'Estimate from a sibling platform with a similar name',
   ], 0, 'Prices and quotas fast-stale and are never stated from memory here: the official in-product or account surface, checked against the dated Reference appendix, is the source. Secondary quotes, launch posts and sibling figures are exactly how stale numbers enter budgets.', synth('Judgement question derived from the unit mechanism and evidence rules.')),
   quiz('data-agents', 'q-config', 'Which configuration/context system does Data agents use?', [
     'Settings JSON plus AGENTS.md/GEMINI.md, .agents rules and skills',
@@ -658,10 +658,10 @@ export const QUIZ_C: QuizQuestion[] = [
     'Validate task outputs against contracts between hand-offs',
   ], 0, 'The guard that matches the mechanism is: require the sql and lineage behind every reported number. The other options guard different platforms\' failure modes (Devin, Comet, CrewAI) and do not address this one.', synth('Judgement question derived from the unit mechanism and evidence rules.')),
   quiz('data-agents', 'q-economics', 'You need Data agents\'s current quota or price for a budget. What does this section require?', [
-    'Copy the price from the vendor launch announcement',
-    'Verify against the official account surface on the stated date',
-    'Estimate it from a sibling platform with a similar name',
-    'Trust the figure the agent itself reports from memory unchecked',
+    'Copy the price from the vendor launch announcement post',
+    'Verify against the official account surface as of the stated date',
+    'Estimate from a sibling platform with a similar name',
+    'Trust the figure the agent itself reports from memory',
   ], 1, 'Prices and quotas fast-stale and are never stated from memory here: the official in-product or account surface, checked against the dated Reference appendix, is the source. Secondary quotes, launch posts and sibling figures are exactly how stale numbers enter budgets.', synth('Judgement question derived from the unit mechanism and evidence rules.')),
   quiz('comet', 'q-config', 'Which configuration/context system does Comet use?', [
     'Effort modes, connectors, skills, plugins, memory and automations',
@@ -706,10 +706,10 @@ export const QUIZ_C: QuizQuestion[] = [
     'Validate agent inputs and outputs in deterministic nodes',
   ], 1, 'The guard that matches the mechanism is: audit domain rules for overrides after any global change. The other options guard different platforms\' failure modes (Fin (Intercom), Google ADK, n8n) and do not address this one.', synth('Judgement question derived from the unit mechanism and evidence rules.')),
   quiz('comet', 'q-economics', 'You need Comet\'s current quota or price for a budget. What does this section require?', [
-    'Estimate it from a sibling platform with a similar name',
-    'Trust the figure the agent itself reports from memory unchecked',
-    'Treat any remembered figure as stale until you re-verify it officially',
-    'Use the limit printed in an old team runbook from onboarding',
+    'Estimate from a sibling platform with a similar name',
+    'Trust the figure the agent itself reports from memory',
+    'Treat any remembered figure as stale until re-verified officially',
+    'Use the limit printed in an old team runbook',
   ], 2, 'Prices and quotas fast-stale and are never stated from memory here: the official in-product or account surface, checked against the dated Reference appendix, is the source. Secondary quotes, launch posts and sibling figures are exactly how stale numbers enter budgets.', synth('Judgement question derived from the unit mechanism and evidence rules.')),
   quiz('gemini-in-chrome', 'q-config', 'Which configuration/context system does Gemini in Chrome use?', [
     'Chrome profile state, sign-ins and password-manager permission',
@@ -754,10 +754,10 @@ export const QUIZ_C: QuizQuestion[] = [
     'Assign an owner and review date to every migrated skill',
   ], 2, 'The guard that matches the mechanism is: use a dedicated profile with only the needed sign-ins. The other options guard different platforms\' failure modes (OpenAI dots, Salesforce Agentforce, Devin) and do not address this one.', synth('Judgement question derived from the unit mechanism and evidence rules.')),
   quiz('gemini-in-chrome', 'q-economics', 'You need Gemini in Chrome\'s current quota or price for a budget. What does this section require?', [
-    'Trust the figure the agent itself reports from memory unchecked',
-    'Use the limit printed in an old team runbook from onboarding',
-    'Use the quota quoted in a comparison blog from last year as the current one',
-    'Check the in-product usage view and dated appendix',
+    'Trust the figure the agent itself reports from memory',
+    'Use the limit printed in an old team runbook',
+    'Use the quota quoted in a comparison blog from last year',
+    'Check the in-product usage view and the dated appendix entry',
   ], 3, 'Prices and quotas fast-stale and are never stated from memory here: the official in-product or account surface, checked against the dated Reference appendix, is the source. Secondary quotes, launch posts and sibling figures are exactly how stale numbers enter budgets.', synth('Judgement question derived from the unit mechanism and evidence rules.')),
   quiz('chatgpt-cloud-browser', 'q-config', 'Which configuration/context system does ChatGPT cloud browser use?', [
     'Topics/subagents with instructions, actions, Flows and Apex',
@@ -802,10 +802,10 @@ export const QUIZ_C: QuizQuestion[] = [
     'Review and prune cloud-browser sign-ins after tasks',
   ], 3, 'The guard that matches the mechanism is: review and prune cloud-browser sign-ins after tasks. The other options guard different platforms\' failure modes (Manus, Claude Agent SDK, Google ADK) and do not address this one.', synth('Judgement question derived from the unit mechanism and evidence rules.')),
   quiz('chatgpt-cloud-browser', 'q-economics', 'You need ChatGPT cloud browser\'s current quota or price for a budget. What does this section require?', [
-    'Read current plan terms in product; no quota stated here',
-    'Use the limit printed in an old team runbook from onboarding',
-    'Use the quota quoted in a comparison blog from last year as the current one',
-    'Assume the free tier limits apply to every paid workspace tier',
+    'Read current plan terms in product; this section states no quota',
+    'Use the limit printed in an old team runbook',
+    'Use the quota quoted in a comparison blog from last year',
+    'Assume the free tier limits apply to every paid workspace',
   ], 0, 'Prices and quotas fast-stale and are never stated from memory here: the official in-product or account surface, checked against the dated Reference appendix, is the source. Secondary quotes, launch posts and sibling figures are exactly how stale numbers enter budgets.', synth('Judgement question derived from the unit mechanism and evidence rules.')),
   quiz('claude-in-chrome', 'q-config', 'Which configuration/context system does Claude in Chrome use?', [
     'TOML config layers plus AGENTS.md discovered root-to-directory',
@@ -850,10 +850,10 @@ export const QUIZ_C: QuizQuestion[] = [
     'Audit domain rules for overrides after any global change',
   ], 0, 'The guard that matches the mechanism is: separate profiles for agent browsing and admin sessions. The other options guard different platforms\' failure modes (Devin, Manus, Comet) and do not address this one.', synth('Judgement question derived from the unit mechanism and evidence rules.')),
   quiz('claude-in-chrome', 'q-economics', 'You need Claude in Chrome\'s current quota or price for a budget. What does this section require?', [
-    'Use the quota quoted in a comparison blog from last year as the current one',
-    'Verify against the official account surface on the stated date',
-    'Assume the free tier limits apply to every paid workspace tier',
-    'Copy the price from the vendor launch announcement',
+    'Use the quota quoted in a comparison blog from last year',
+    'Verify against the official account surface as of the stated date',
+    'Assume the free tier limits apply to every paid workspace',
+    'Copy the price from the vendor launch announcement post',
   ], 1, 'Prices and quotas fast-stale and are never stated from memory here: the official in-product or account surface, checked against the dated Reference appendix, is the source. Secondary quotes, launch posts and sibling figures are exactly how stale numbers enter budgets.', synth('Judgement question derived from the unit mechanism and evidence rules.')),
 ]
 

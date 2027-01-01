@@ -142,6 +142,10 @@ export function getAuthEnv(): AuthEnv {
     ),
     MATH_GOOGLE_CLIENT_ID: clean(process.env.MATH_GOOGLE_CLIENT_ID),
     MATH_GOOGLE_CLIENT_SECRET: clean(process.env.MATH_GOOGLE_CLIENT_SECRET),
+    LITERATURE_GOOGLE_CLIENT_ID: clean(process.env.LITERATURE_GOOGLE_CLIENT_ID),
+    LITERATURE_GOOGLE_CLIENT_SECRET: clean(
+      process.env.LITERATURE_GOOGLE_CLIENT_SECRET,
+    ),
   }
   try {
     const { env } = getCloudflareContext()
@@ -178,6 +182,12 @@ export function getAuthEnv(): AuthEnv {
       MATH_GOOGLE_CLIENT_SECRET:
         clean(cf.MATH_GOOGLE_CLIENT_SECRET) ??
         fromProcess.MATH_GOOGLE_CLIENT_SECRET,
+      LITERATURE_GOOGLE_CLIENT_ID:
+        clean(cf.LITERATURE_GOOGLE_CLIENT_ID) ??
+        fromProcess.LITERATURE_GOOGLE_CLIENT_ID,
+      LITERATURE_GOOGLE_CLIENT_SECRET:
+        clean(cf.LITERATURE_GOOGLE_CLIENT_SECRET) ??
+        fromProcess.LITERATURE_GOOGLE_CLIENT_SECRET,
     }
   } catch {
     return fromProcess
@@ -194,6 +204,8 @@ function appNameForHost(host: string): string {
         ? 'Apologetics'
         : surface === 'math'
           ? 'Math'
+        : surface === 'literature'
+          ? 'Literature'
           : 'Study Hub'
 }
 
@@ -209,7 +221,9 @@ function originForHost(host: string): string {
     h === 'apologetics.paulpan.net' ||
     h === 'apologetics.panpaul.com' ||
     h === 'math.paulpan.net' ||
-    h === 'math.panpaul.com'
+    h === 'math.panpaul.com' ||
+    h === 'literature.paulpan.net' ||
+    h === 'literature.panpaul.com'
   ) {
     return `https://${h}`
   }
@@ -307,6 +321,8 @@ export function createAuth(requestHeaders: Headers) {
       'https://apologetics.panpaul.com',
       'https://math.paulpan.net',
       'https://math.panpaul.com',
+      'https://literature.paulpan.net',
+      'https://literature.panpaul.com',
       originForHost(host),
     ],
     database: { db, type: 'sqlite' },
