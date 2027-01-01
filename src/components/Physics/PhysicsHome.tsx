@@ -39,7 +39,7 @@ export function PhysicsHome({ homeHref }: { homeHref: string }) {
         <p className="physics-intro">
           From measurement and mechanics to quantum theory, relativity,
           and the frontiers: every unit opens in plain English, then
-          derives the results, states where the approximations hold,
+          explains and applies the key results, states where the approximations hold,
           and gives you flashcards, a quiz, and practice to check
           yourself against. No account needed — progress saves in
           this browser, and signing in only syncs it.

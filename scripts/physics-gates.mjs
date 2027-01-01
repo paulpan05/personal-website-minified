@@ -240,6 +240,9 @@ function validateCorpus(corpus) {
         'laser-cooling-trapping-optical-lattices-laser-safety-framing',
         'semiconductors-doping-pn-junctions-diodes-transistors-physics-of',
         'lasers-gain-cavity-modes-threshold-beam-properties-laser-safety',
+        'standing-waves-harmonics-musical-acoustics-physics',
+        'wkb-approximation-tunneling-rates-alpha-decay-form',
+        'multi-electron-atoms-screening-central-field-model-periodic-tren',
       ])
       if (unit.id && !LEGACY_SLUGS.has(unit.id) && !flatTitle.startsWith(flatSlug)) {
         failures.push(`${where}: slug does not derive from title`)

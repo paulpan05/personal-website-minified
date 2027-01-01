@@ -413,7 +413,7 @@
     },
     {
      "n": 7,
-     "title": "Standing waves, harmonics, musical acoustics physics",
+     "title": "Standing waves, harmonics and musical acoustics",
      "id": "standing-waves-harmonics-musical-acoustics-physics",
      "accelerated": false,
      "diagram": true,
@@ -1502,7 +1502,7 @@
     },
     {
      "n": 4,
-     "title": "WKB approximation, tunneling rates, alpha-decay form",
+     "title": "WKB approximation, tunneling rates and alpha decay",
      "id": "wkb-approximation-tunneling-rates-alpha-decay-form",
      "accelerated": false,
      "diagram": true,
@@ -1601,7 +1601,7 @@
     },
     {
      "n": 2,
-     "title": "Multi-electron atoms: screening, central-field model, periodic trends (physics side)",
+     "title": "Multi-electron atoms: screening, central-field model and periodic trends",
      "id": "multi-electron-atoms-screening-central-field-model-periodic-tren",
      "accelerated": false,
      "diagram": true,
