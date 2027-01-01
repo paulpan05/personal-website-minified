@@ -175,7 +175,7 @@
       "torres2012",
       "roy2014"
      ],
-     "altText": "Where common Earth-observation sensors measure. Optical, thermal, radar, and lidar sensors measure different physical interactions, so band choice must follow the question. Chart values: Blue band centre: 0.48 micrometres; Near-infrared centre: 0.86 micrometres; Thermal band centre: 11.0 micrometres; Sentinel-1 C-band wavelength: 5.6 centimetres; Airborne lidar wavelength (typical): 1.064 micrometres.",
+     "altText": "Where common Earth-observation sensors measure. Optical, thermal, radar, and lidar sensors measure different physical interactions, so band choice must follow the question. Chart values: Blue band centre: 0.48 micrometres; Near-infrared centre: 0.86 micrometres; Thermal band centre: 11.0 micrometres; Airborne lidar wavelength (typical): 1.064 micrometres; Sentinel-1 C-band wavelength: 5.6 centimetres.",
      "accessibility": "All chart values are labelled directly in the alt text; no information is carried by colour alone. Where units differ, values are shown in separate labelled panels and bar lengths are not comparable."
     }
    ],
@@ -271,15 +271,15 @@
      ]
     },
     {
-     "question": "A thermal map of Karachi shows metal roofs cooler than neighbouring roofs, while contact measurements show identical true temperatures under identical illumination. The supported explanation is:",
+     "question": "A thermal map shows metal roofs cooler than neighbouring roofs, while contact measurements show identical true temperatures under identical illumination. A possible explanation, assuming a cooler effective reflected background, is:",
      "options": [
       "Low emissivity of the metal surface",
       "Reflected sunlight in the thermal band",
       "Shading from neighbouring buildings",
-      "Radar layover on the metal surface"
+      "Higher thermal conductivity of the metal"
      ],
      "answerIndex": 0,
-     "explanation": "With true temperature and illumination held equal by the contact measurements, low emissivity makes brightness temperature understate true temperature without emissivity correction.",
+     "explanation": "Low emissivity means less emitted thermal radiation and more reflected background radiation; with a cooler effective background the roof can appear cooler at the same true temperature.",
      "claimRef": "spectrum-and-sensors:thermal-infrared-emitted-heat",
      "sourceRefs": [
       "jensen2016"
@@ -306,7 +306,7 @@
       "Sun angle, atmosphere, and calibration",
       "Map projection, legend, and file format",
       "Scene file size, download date, and archive",
-      "Legend colours, title wording, and scale bar"
+      "Legend colours, title wording, and north arrow"
      ],
      "answerIndex": 0,
      "explanation": "Illumination, atmosphere, and calibration all shift recorded brightness without any surface change.",
@@ -569,7 +569,7 @@
    "hoursNormal": 4.5,
    "hoursAccelerated": 2.9,
    "title": "Landsat and Sentinel: free archives, bands, resolution trade-offs",
-   "entry": "Two public satellite programmes supply most of the imagery geographers actually use, and both are free. Landsat, run by the United States, has imaged land since 1972; its thirty-metre multispectral record begins with Landsat 4's Thematic Mapper in 1982, and harmonised products support comparisons across the decades since. Sentinel, run by the European Copernicus programme, adds finer ten-metre optical imagery and radar that sees through cloud. Neither is simply better. The right choice depends on whether your question needs a long history, fine detail, frequent revisits, or all-weather coverage, and on how much data you can process. This unit compares the archives honestly, using cases from Amazon deforestation to Sahel cropland, so you can defend a data choice instead of defaulting to whatever downloads first. By the end you will be able to state, for any proposed study, which archive fits, which does not, and why, in terms a reviewer can check against published sensor specifications rather than preference or habit.",
+   "entry": "Two public satellite programmes supply imagery widely used in geographic work, and both are free. Landsat, run by the United States, has imaged land since 1972; its thirty-metre multispectral record begins with Landsat 4's Thematic Mapper in 1982, and harmonised products support comparisons across the decades since. Sentinel, run by the European Copernicus programme, adds finer ten-metre optical imagery and radar that sees through cloud. Neither is simply better. The right choice depends on whether your question needs a long history, fine detail, frequent revisits, or all-weather coverage, and on how much data you can process. This unit compares the archives honestly, using cases from Amazon deforestation to Sahel cropland, so you can defend a data choice instead of defaulting to whatever downloads first. By the end you will be able to state, for any proposed study, which archive fits, which does not, and why, in terms a reviewer can check against published sensor specifications rather than preference or habit.",
    "study": [
     {
      "heading": "Landsat: the long archive",
@@ -597,7 +597,7 @@
     },
     {
      "heading": "Resolution is four trade-offs, not one number",
-     "body": "Spatial resolution is pixel size; spectral resolution is band number and width; temporal resolution is revisit interval; radiometric resolution is sensitivity to small brightness differences. Improving one usually costs another, because finer pixels mean narrower swaths or larger data volumes. A study of rice phenology in Vietnam needs frequent revisits more than metre detail, while mapping individual buildings in Dhaka needs spatial detail more than daily coverage. Stating only that imagery is high resolution hides the decision. A defensible methods section names all four, explains which the question demands, and acknowledges what the chosen archive cannot see, such as Landsat missing narrow riparian strips along Sahel wadis.",
+     "body": "As introductory approximations: spatial resolution is often summarised by pixel size (ground sample distance), though effective resolving power also depends on the sensor response and processing; spectral resolution concerns band number, width, placement, and response shape; temporal resolution is revisit interval; radiometric resolution is sensitivity to small brightness differences. Improving one usually costs another, because finer pixels mean narrower swaths or larger data volumes. A study of rice phenology in Vietnam needs frequent revisits more than metre detail, while mapping individual buildings in Dhaka needs spatial detail more than daily coverage. Stating only that imagery is high resolution hides the decision. A defensible methods section names all four, explains which the question demands, and acknowledges what the chosen archive cannot see, such as Landsat missing narrow riparian strips along Sahel wadis.",
      "sourceRefs": [
       "jensen2016"
      ]
@@ -680,7 +680,7 @@
     },
     {
      "term": "Swath width",
-     "definition": "Ground width imaged in one pass; wider swaths revisit sooner but usually at coarser spatial resolution.",
+     "definition": "Ground width imaged in one pass; wider swaths can contribute to sooner revisit, depending on orbit, latitude, pointing, and constellation, usually at coarser spatial resolution.",
      "sourceRefs": [
       "jensen2016"
      ]
@@ -743,7 +743,7 @@
       "usgs-landsat",
       "esa-sentinel2"
      ],
-     "altText": "Landsat and Sentinel-2: detail, revisit, archive length. Landsat offers archive depth since 1972 (thirty-metre multispectral data since 1982) while Sentinel-2 offers finer pixels and, since the second satellite launched in 2017, a five-day equatorial revisit (two to three days at mid-latitudes). Chart values: Landsat archive begins: 1972; Landsat 30 m multispectral begins (Landsat 4 TM): 1982; Sentinel-2 record begins (2A; pair from 2017): 2015; Landsat multispectral pixel: 30 metres; Sentinel-2 finest pixel: 10 metres; Landsat 8+9 combined revisit: 8 days; Sentinel-2 pair revisit at equator: 5 days (2-3 days at mid-latitudes).",
+     "altText": "Landsat and Sentinel-2: detail, revisit, archive length. Landsat offers archive depth since 1972 (thirty-metre multispectral data since 1982) while Sentinel-2 offers finer pixels and, since the second satellite launched in 2017, a five-day equatorial revisit (two to three days at mid-latitudes). Chart values: Landsat archive begins: 1972 year; Landsat 30 m multispectral begins (Landsat 4 TM): 1982 year; Sentinel-2 record begins (2A; pair from 2017): 2015 year; Landsat multispectral pixel: 30 metres; Sentinel-2 finest pixel: 10 metres; Landsat 8+9 combined revisit: 8 days; Sentinel-2 pair revisit at equator (2-3 days mid-latitudes): 5 days.",
      "accessibility": "All chart values are labelled directly in the alt text; no information is carried by colour alone. Where units differ, values are shown in separate labelled panels and bar lengths are not comparable."
     }
    ],
@@ -961,19 +961,19 @@
      "id": "usgs-landsat",
      "citation": "U.S. Geological Survey. Landsat Collection 2 documentation and data citation guidance. USGS EROS.",
      "locator": "Landsat archive and sensor history (MSS about 80 m on Landsats 1-3; 30 m Thematic Mapper from Landsat 4, 1982), Collection 2 products, public-domain terms and citation practice",
-     "vintage": "Collection 2 documentation. Mutable web documentation: check the version current at reuse before relying on version-specific details."
+     "vintage": "Landsat Collection 2 documentation as accessed 1 January 2027"
     },
     {
      "id": "esa-sentinel2",
      "citation": "European Space Agency / Copernicus. Sentinel-2 mission and Data Space Ecosystem documentation.",
      "locator": "Sentinel-2 bands, resolutions and revisit (five days at the equator for the two-satellite constellation, two to three days at mid-latitudes; Sentinel-2A 2015, Sentinel-2B 2017, Sentinel-2C took over the 2A operational slot in January 2025) and Copernicus data notice",
-     "vintage": "ESA Copernicus mission documentation, as cited in the locator. Mutable web documentation: check the version current at reuse before relying on version-specific details."
+     "vintage": "Sentinel-2 documentation as accessed 1 January 2027"
     },
     {
      "id": "esa-sentinel1",
      "citation": "European Space Agency / Copernicus. Sentinel-1 mission documentation.",
      "locator": "Sentinel-1 C-band radar characteristics and applications",
-     "vintage": "ESA Copernicus mission documentation, as cited in the locator. Mutable web documentation: check the version current at reuse before relying on version-specific details."
+     "vintage": "Sentinel-1 documentation as accessed 1 January 2027"
     },
     {
      "id": "drusch2012",
@@ -1010,7 +1010,7 @@
       {
        "heading": "Landsat and Sentinel: free archives, bands, resolution trade-offs",
        "bullets": [
-        "Two public satellite programmes supply most of the imagery geographers actually use, and both are free.",
+        "Two public satellite programmes supply imagery widely used in geographic work, and both are free.",
         "Worked cases, error modes, and a checked exercise."
        ]
       },
@@ -1023,7 +1023,7 @@
       {
        "heading": "Sentinel-2: finer and more frequent optical data",
        "bullets": [
-        "Sentinel-2 carries a multispectral instrument with thirteen bands at ten, twenty, and sixty metre resolutions, and its two operational satellites together revisit the equator about every five days, and mid-latitudes about every two to three days as swaths overlap. The pair dates from Sentinel-2B's launch in 2017 (Sentinel-2A flew alone from 2015); Sentinel-2C took over Sentinel-2A's operational slot in January 2025, making Sentinel-2B and Sentinel-2C the nominal pair at that date; operational status after that date is not established by the sources cited here and should be checked before relying on the pairing."
+        "Sentinel-2 carries a multispectral instrument with thirteen bands at ten, twenty, and sixty metre resolutions, and its two operational satellites together revisit the equator about every five days, and mid-latitudes about every two to three days as swaths overlap. The pair dates from Sentinel-2B's launch in 2017 (Sentinel-2A flew alone from 2015); Sentinel-2C took over Sentinel-2A's operational slot in January 2025, making Sentinel-2B and Sentinel-2C the nominal pair at that date; operational status after that date is not established by the sources cited here."
        ],
        "mapRef": "landsat-sentinel-tradeoffs"
       },
@@ -1036,7 +1036,7 @@
       {
        "heading": "Resolution is four trade-offs, not one number",
        "bullets": [
-        "Spatial resolution is pixel size; spectral resolution is band number and width; temporal resolution is revisit interval; radiometric resolution is sensitivity to small brightness differences."
+        "As introductory approximations: spatial resolution is often summarised by pixel size (ground sample distance), though effective resolving power also depends on the sensor response and processing; spectral resolution concerns band number, width, placement, and response shape; temporal resolution is revisit interval; radiometric resolution is sensitivity to small brightness differences."
        ]
       },
       {
@@ -1072,7 +1072,7 @@
       {
        "heading": "Landsat and Sentinel: free archives, bands, resolution trade-offs",
        "bullets": [
-        "Two public satellite programmes supply most of the imagery geographers actually use, and both are free.",
+        "Two public satellite programmes supply imagery widely used in geographic work, and both are free.",
         "Worked cases, error modes, and a checked exercise."
        ]
       },
@@ -1087,7 +1087,7 @@
       {
        "heading": "Sentinel-2: finer and more frequent optical data",
        "bullets": [
-        "Sentinel-2 carries a multispectral instrument with thirteen bands at ten, twenty, and sixty metre resolutions, and its two operational satellites together revisit the equator about every five days, and mid-latitudes about every two to three days as swaths overlap. The pair dates from Sentinel-2B's launch in 2017 (Sentinel-2A flew alone from 2015); Sentinel-2C took over Sentinel-2A's operational slot in January 2025, making Sentinel-2B and Sentinel-2C the nominal pair at that date; operational status after that date is not established by the sources cited here and should be checked before relying on the pairing.",
+        "Sentinel-2 carries a multispectral instrument with thirteen bands at ten, twenty, and sixty metre resolutions, and its two operational satellites together revisit the equator about every five days, and mid-latitudes about every two to three days as swaths overlap. The pair dates from Sentinel-2B's launch in 2017 (Sentinel-2A flew alone from 2015); Sentinel-2C took over Sentinel-2A's operational slot in January 2025, making Sentinel-2B and Sentinel-2C the nominal pair at that date; operational status after that date is not established by the sources cited here.",
         "Ten-metre visible and near-infrared bands resolve field boundaries, narrow rivers, and settlement edges that Landsat blends, which matters for mapping irrigation in Morocco or informal settlement growth outside Nairobi.",
         "Copernicus data are free, full, and open, with a required notice crediting Copernicus Sentinel data and the year."
        ],
@@ -1104,7 +1104,7 @@
       {
        "heading": "Resolution is four trade-offs, not one number",
        "bullets": [
-        "Spatial resolution is pixel size; spectral resolution is band number and width; temporal resolution is revisit interval; radiometric resolution is sensitivity to small brightness differences.",
+        "As introductory approximations: spatial resolution is often summarised by pixel size (ground sample distance), though effective resolving power also depends on the sensor response and processing; spectral resolution concerns band number, width, placement, and response shape; temporal resolution is revisit interval; radiometric resolution is sensitivity to small brightness differences.",
         "Improving one usually costs another, because finer pixels mean narrower swaths or larger data volumes.",
         "A defensible methods section names all four, explains which the question demands, and acknowledges what the chosen archive cannot see, such as Landsat missing narrow riparian strips along Sahel wadis."
        ]
@@ -1162,7 +1162,7 @@
    "hoursNormal": 4.5,
    "hoursAccelerated": 2.9,
    "title": "Image correction and indices: reflectance, NDVI/NDWI, band math",
-   "entry": "Raw satellite numbers are not yet geography. Before comparing a Sahel pasture in June with the same pasture in October, the measurements must be corrected for the sensor, the Sun angle, and the atmosphere, then combined into indices that highlight vegetation or water. Band math sounds trivial, a subtraction here and a division there, but each index encodes assumptions about how surfaces reflect light, and each fails in known ways: dense forests saturate, soil background shifts sparse-canopy readings, and turbid water confuses water indices. This unit teaches correction levels and the two workhorse indices, NDVI for vegetation and NDWI for water, with worked numbers you can check by hand and cases from Punjab to the Mekong Delta. You will also learn why sparse canopy over bright and dark soils, closed dense forest, and turbid water are three different failure cases for the same index, and what checks expose those differences before they become published claims.",
+   "entry": "Raw satellite numbers are not yet geography. Before comparing a Sahel pasture in June with the same pasture in October, the measurements must be corrected for the sensor, the Sun angle, and the atmosphere, then combined into indices. Those indices highlight vegetation or water. Band math sounds trivial, a subtraction here and a division there, but each index encodes assumptions about how surfaces reflect light, and each fails in known ways. Dense forests saturate, soil background shifts sparse-canopy readings, and turbid water confuses water indices. This unit teaches correction levels and the two workhorse indices, NDVI for vegetation and NDWI for water, with worked numbers you can check by hand and cases from Punjab to the Mekong Delta. You will also learn why sparse canopy over bright and dark soils and closed dense forest are NDVI failure cases, while turbid water is an NDWI failure case — different indices, different checks. You will see what checks expose those differences before they become published claims.",
    "study": [
     {
      "heading": "From counts to reflectance: correction levels",
@@ -1190,7 +1190,7 @@
     },
     {
      "heading": "NDWI and water indices",
-     "body": "The normalized difference water index in McFeeters' form uses green minus near-infrared over green plus near-infrared, exploiting water's strong near-infrared absorption to highlight open water against land. It maps flood extent in the Mekong Delta and reservoir growth behind dams in Ethiopia, but turbid sediment-rich water reflects more near-infrared and can fall below thresholds, while dark shadows and wet soil can pass them. A related shortwave-infrared form, the normalised difference moisture index (NDMI) of Gao (1996), contrasts near-infrared with shortwave-infrared reflectance — (NIR − SWIR)/(NIR + SWIR) — and tracks canopy water content rather than open water. Always state which NDWI definition a study uses, because the same acronym names two different band pairs, and validate thresholds against known shorelines rather than copying a universal cut-off.",
+     "body": "The normalized difference water index in McFeeters' form uses green minus near-infrared over green plus near-infrared, exploiting water's strong near-infrared absorption to highlight open water against land. It maps flood extent in the Mekong Delta and reservoir growth behind dams in Ethiopia, but turbid sediment-rich water reflects more near-infrared and can fall below thresholds, while dark shadows and wet soil can pass them. A related shortwave-infrared form, the normalised difference moisture index (NDMI) of Gao (1996), contrasts near-infrared with shortwave-infrared reflectance — (NIR − SWIR)/(NIR + SWIR) — and tracks canopy water content rather than open water. Always state which NDWI definition a study uses — McFeeters’ green–near-infrared water index here, not Gao’s near-infrared–shortwave-infrared index, published as NDWI and now usually called NDMI — because the same acronym has named two different band pairs, and validate thresholds against known shorelines rather than copying a universal cut-off.",
      "sourceRefs": [
       "mcfeeters1996",
       "jensen2016",
@@ -1476,7 +1476,7 @@
      ]
     },
     {
-     "question": "A flood-area estimate should report threshold sensitivity because area depends on what?",
+     "question": "Holding the cloud mask, shoreline reference, and other inputs fixed, a sensitivity test for an NDWI flood-area estimate varies which parameter?",
      "options": [
       "The chosen NDWI cut-off value",
       "The cloud-mask threshold applied",
@@ -1484,7 +1484,7 @@
       "The shoreline definition adopted"
      ],
      "answerIndex": 0,
-     "explanation": "Moving the NDWI threshold moves the mapped shoreline, so threshold sensitivity is reported; masking, validation, and shoreline definition are separate uncertainty components, not what this sensitivity varies.",
+     "explanation": "With mask, shoreline, and other inputs held fixed, threshold sensitivity varies the NDWI cut-off and reports how flooded area moves.",
      "claimRef": "correction-and-indices:band-math-discipline-masks-thresholds-and-uncertainty",
      "sourceRefs": [
       "olofsson2014"
@@ -1510,7 +1510,7 @@
      "question": "Before computing any index, an analyst should first apply which step?",
      "options": [
       "A cloud and shadow mask layer",
-      "A contrast stretch for display",
+      "A contrast stretch applied for display purposes",
       "A renaming of the output file",
       "A change of map projection"
      ],
@@ -1573,7 +1573,7 @@
      "id": "usgs-landsat",
      "citation": "U.S. Geological Survey. Landsat Collection 2 surface reflectance product documentation. USGS EROS.",
      "locator": "USGS Landsat Collection 2 surface-reflectance product documentation",
-     "vintage": "Collection 2 surface-reflectance documentation. Mutable web documentation: check the version current at reuse before relying on version-specific details."
+     "vintage": "Landsat Collection 2 documentation as accessed 1 January 2027"
     },
     {
      "id": "olofsson2014",
@@ -2314,7 +2314,7 @@
     },
     {
      "heading": "Index differencing and thresholding",
-     "body": "Differencing NDVI or NDWI between dates highlights vegetation loss or new water without full classification. A sharp NDVI drop marks clearing in the Congo Basin; an NDWI rise marks inundation in the Mekong Delta. The method is fast and transparent, but thresholds decide everything: seasonal leaf fall in Zambian miombo, harvest in Punjab, or a drier year in the Sahel all lower NDVI without land-cover change. Match seasons, use several years to establish normal variability, and set thresholds from reference change samples with sensitivity reported. Differencing answers where something changed spectrally; naming the transition needs classification or field evidence.",
+     "body": "Differencing NDVI or NDWI between dates highlights vegetation loss or new water without full classification. A sharp an NDVI drop can indicate clearing in the Congo Basin; an NDWI rise can indicate inundation in the Mekong Delta. The method is fast and transparent, but thresholds decide everything: seasonal leaf fall in Zambian miombo, harvest in Punjab, or a drier year in the Sahel all lower NDVI without land-cover change. Match seasons, use several years to establish normal variability, and set thresholds from reference change samples with sensitivity reported. Differencing answers where something changed spectrally; naming the transition needs classification or field evidence.",
      "sourceRefs": [
       "jensen2016",
       "olofsson2014"
@@ -2346,7 +2346,7 @@
     },
     {
      "heading": "Worked synthesis: a change claim that survives scrutiny",
-     "body": "A report claims rapid deforestation in a Congo Basin province and rapid settlement growth outside Lagos. Scrutiny begins with basics: are the scenes season-matched, co-registered to well under a pixel, corrected to surface reflectance, and classified with identical definitions? If not, phenology, edge stripes, and definition drift can manufacture both headlines. Next, is change validated by reference samples of change and no-change, rather than by the maps' individual accuracies, and are areas adjusted with confidence intervals? A time-series check asks whether forest loss persists in later observations or was a cloudy, shadowed, or harvested scene, and whether settlement growth is built-up land under a stated definition or peri-urban plots newly included. Flood claims face the parallel test of timing against peak and permanent-water masking. Many dramatic change figures shrink under these controls, and the surviving signal is the geography worth acting on.\n\nThe methods in this unit are therefore not bureaucratic caution; they are the difference between measuring the Earth's surface and measuring the artefacts of one's own processing chain. State the controls, report the uncertainty, and let the change map earn its claim. Notice the pattern across the cases: deforestation, urban growth, and flood extent fail in different technical ways but for the same underlying reason, namely that the processing chain changed while the landscape was blamed. Season, geometry, definition, threshold, and timing are all parts of the measurement instrument. Hold the instrument constant, validate the change itself, and report uncertainty, and satellite archives become the strongest change evidence geography has. Neglect those controls, and the same archives manufacture change on demand.  Transferring a workflow between deforestation, urban-growth and flood settings means rechecking season, geometry, definition, threshold and timing for each; noticing what must change is part of the method.",
+     "body": "A report claims rapid deforestation in a Congo Basin province and rapid settlement growth outside Lagos. Scrutiny begins with basics: are the scenes season-matched, co-registered to well under a pixel, corrected to surface reflectance, and classified with identical definitions? If not, phenology, edge stripes, and definition drift can manufacture both headlines. Next, is change validated by reference samples of change and no-change, rather than by the maps' individual accuracies, and are areas adjusted with confidence intervals? A time-series check asks whether forest loss persists in later observations or was a cloudy, shadowed, or harvested scene, and whether settlement growth is built-up land under a stated definition or peri-urban plots newly included. Flood claims face the parallel test of timing against peak and permanent-water masking. Dramatic change figures can shrink under these controls, and the surviving signal is the geography worth acting on.\n\nThe methods in this unit are therefore not bureaucratic caution; they are the difference between measuring the Earth's surface and measuring the artefacts of one's own processing chain. State the controls, report the uncertainty, and let the change map earn its claim. Notice the pattern across the cases: deforestation, urban growth, and flood extent fail in different technical ways but for the same underlying reason, namely that the processing chain changed while the landscape was blamed. Season, geometry, definition, threshold, and timing are all parts of the measurement instrument. Hold the instrument constant, validate the change itself, and report uncertainty, and satellite archives become the strongest change evidence geography has. Neglect those controls, and the same archives manufacture change on demand.  Transferring a workflow between deforestation, urban-growth and flood settings means rechecking season, geometry, definition, threshold and timing for each; noticing what must change is part of the method.",
      "sourceRefs": [
       "olofsson2014",
       "hansen2013",
@@ -2633,7 +2633,7 @@
      "question": "A change-area figure is publishable when accompanied by what?",
      "options": [
       "Adjustment and confidence intervals",
-      "A brighter colour ramp for change classes",
+      "A precise hectare count reported on its own",
       "A precise hectare count alone",
       "A second unvalidated change map"
      ],
@@ -2789,7 +2789,7 @@
        "heading": "Index differencing and thresholding",
        "bullets": [
         "Differencing NDVI or NDWI between dates highlights vegetation loss or new water without full classification.",
-        "A sharp NDVI drop marks clearing in the Congo Basin; an NDWI rise marks inundation in the Mekong Delta.",
+        "A sharp an NDVI drop can indicate clearing in the Congo Basin; an NDWI rise can indicate inundation in the Mekong Delta.",
         "Differencing answers where something changed spectrally; naming the transition needs classification or field evidence."
        ],
        "mapRef": "change-error-compounding"
@@ -2864,7 +2864,7 @@
    "hoursNormal": 4.5,
    "hoursAccelerated": 0,
    "title": "Beyond optical: SAR, lidar DEMs, and data cubes (first-year-grad preview)",
-   "entry": "Optical imagery is only the visible tip of Earth observation. Radar interferometry measures ground sinking beneath Jakarta or swelling on an Icelandic volcano at centimetre precision. Lidar ground-classified returns through canopy gaps can estimate terrain beneath forest, while radar elevation models are surface models whose canopy influence depends on wavelength and processing; both help on floodplains too flat for contour maps. Data cubes reorganise petabyte archives so a researcher can ask for every clear observation of a pixel through time without downloading whole scenes. This preview unit introduces these three frontiers at concept level: what each measures, what can go wrong, and when a geographer should reach beyond optical data. No derivations are required, but the vocabulary here is the entry ticket to graduate remote sensing. Treat the unit as a map of the territory ahead: enough understanding to read advanced studies, choose collaborators and tools wisely, and recognise when a problem genuinely requires these methods rather than optical data alone.",
+   "entry": "Optical imagery is only the visible tip of Earth observation. Radar interferometry estimates line-of-sight ground displacement, such as subsidence beneath Jakarta or swelling on an Icelandic volcano, at centimetre precision under stated assumptions about coherence, reference point, and viewing geometry. Lidar ground-classified returns through canopy gaps can estimate terrain beneath forest, while radar elevation models are surface models whose canopy influence depends on wavelength and processing; both help on floodplains too flat for contour maps. Data cubes reorganise petabyte archives so a researcher can ask for every clear observation of a pixel through time without downloading whole scenes. This preview unit introduces these three frontiers at concept level: what each measures, what can go wrong, and when a geographer should reach beyond optical data. No derivations are required, but the vocabulary here is the entry ticket to graduate remote sensing. Treat the unit as a map of the territory ahead: enough understanding to read advanced studies, choose collaborators and tools wisely, and recognise when a problem genuinely requires these methods rather than optical data alone.",
    "study": [
     {
      "heading": "SAR interferometry: phase as a ruler",
@@ -3023,7 +3023,7 @@
       "torres2012",
       "farr2007"
      ],
-     "altText": "Radar and elevation-model measures beyond optical imagery. The chart lists a Sentinel-1 wavelength, an order-of-magnitude InSAR deformation sensitivity, an SRTM posting and an illustrative delta vertical error; it does not plot polarisation comparisons or lidar height measurements, which the text describes. Chart values: Sentinel-1 wavelength: 5.6 centimetres; InSAR deformation sensitivity (order): 1 centimetre (order); SRTM nominal posting: 30 metres; Delta vertical error example (illustrative): 1 metre (illustrative).",
+     "altText": "Radar and elevation-model measures beyond optical imagery. The chart lists a Sentinel-1 wavelength, an order-of-magnitude InSAR deformation sensitivity, an SRTM posting and an illustrative delta vertical error; it does not plot polarisation comparisons or lidar height measurements, which the text describes. Chart values: Sentinel-1 wavelength: 5.6 centimetres; InSAR deformation sensitivity (order): 1 centimetre; SRTM nominal posting: 30 metres; Delta vertical error example (illustrative): 1 metre.",
      "accessibility": "All chart values are labelled directly in the alt text; no information is carried by colour alone. Where units differ, values are shown in separate labelled panels and bar lengths are not comparable."
     }
    ],
@@ -3110,7 +3110,7 @@
       "Panchromatic spatial resolution"
      ],
      "answerIndex": 0,
-     "explanation": "Surface change between passes destroys phase similarity, so deformation cannot be recovered.",
+     "explanation": "Surface change between passes destroys normalised complex correlation between passes, so deformation cannot be recovered.",
      "claimRef": "sar-lidar-data-cubes:sar-interferometry-phase-as-a-ruler",
      "sourceRefs": [
       "torres2012"
@@ -3177,15 +3177,15 @@
      ]
     },
     {
-     "question": "Adding polarimetry without reference data to a flood study mainly adds what?",
+     "question": "Adding polarimetry and a data cube to a flood study without reference data fails to support which claim?",
      "options": [
       "Centimetre deformation accuracy",
       "Bare-earth terrain elevations",
-      "Decoration rather than evidence",
-      "Validated evidence of inundation"
+      "A validated inundation extent claim",
+      "A description of the radar measurements"
      ],
      "answerIndex": 2,
-     "explanation": "Extra measurements need validation; unvalidated complexity is not evidence.",
+     "explanation": "The measurements remain measurements and can be described; what is missing is reference support for a validated inundation extent claim.",
      "claimRef": "sar-lidar-data-cubes:choosing-beyond-optical-tools-honestly",
      "sourceRefs": [
       "olofsson2014"

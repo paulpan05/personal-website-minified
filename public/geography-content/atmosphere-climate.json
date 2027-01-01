@@ -145,7 +145,7 @@
      "kind": "chart",
      "claim": "The weather layer is about twice as deep over the equator as over the poles.",
      "dataSource": "ERA5 monthly averaged data, 1991-2020 climatology: zonal-mean tropopause height by latitude band, rounded to the charted values (variable: tropopause height in km)",
-     "license": "CC BY 4.0 (Copernicus Climate Change Service / ERA5) with the Copernicus attribution and disclaimer.",
+     "license": "CC BY 4.0 (Copernicus Climate Change Service / ERA5) with the Copernicus attribution and disclaimer. No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
      "attribution": "Contains modified Copernicus Climate Change Service information (ERA5, accessed 2026). Neither the European Commission nor ECMWF is responsible for any use that may be made of the Copernicus information or data it contains.",
      "projection": "Not applicable (chart/diagram; no map projection)",
      "normalization": "Zonal-mean height in kilometres by latitude band; not area-weighted country means and not per capita",
@@ -187,9 +187,9 @@
      "title": "Dry-air composition and variable gases",
      "kind": "chart",
      "claim": "Nitrogen and oxygen dominate, while water vapour varies from near zero to about 4 percent.",
-     "dataSource": "Aguado & Burt, Understanding Weather and Climate, 7th ed., Pearson, 2014 (2021 update): dry-air composition by volume; water vapour shown as its approximate maximum share",
+     "dataSource": "Aguado & Burt, Understanding Weather and Climate, 7th ed., Pearson, 2014: dry-air composition by volume; water vapour shown as its approximate maximum share",
      "license": "Original chart/diagram of factual values cited to the named textbook; the textbook's text and figures are copyrighted and are not reproduced. No redistribution licence for the original artwork is granted by this record.",
-     "attribution": "Data: Aguado & Burt, Understanding Weather and Climate, 7th ed., Pearson, 2014 (2021 update)",
+     "attribution": "Data: Aguado & Burt, Understanding Weather and Climate, 7th ed., Pearson, 2014",
      "projection": "Not applicable (chart/diagram; no map projection)",
      "normalization": "Percent by volume of dry air for nitrogen, oxygen and argon; water vapour is variable, shown at its approximate maximum and not part of the dry-air total",
      "classBreaks": "No class breaks; labelled percentages",
@@ -430,21 +430,21 @@
    "sources": [
     {
      "id": "aguado-burt",
-     "citation": "Aguado & Burt, Understanding Weather and Climate, 7th ed., Pearson, 2014 (2021 update)",
+     "citation": "Aguado & Burt, Understanding Weather and Climate, 7th ed., Pearson, 2014",
      "locator": "Chapter 1 (Composition and Structure of the Atmosphere), Understanding Weather and Climate",
-     "vintage": "2014 edition with 2021 update; station magnitudes from WMO 1991-2020 normals where quoted"
+     "vintage": "2014 edition; station magnitudes from WMO 1991-2020 normals where quoted"
     },
     {
      "id": "hersbach-era5",
      "citation": "Hersbach et al., 'The ERA5 global reanalysis', Quarterly Journal of the Royal Meteorological Society 146 (2020), 1999-2049",
      "locator": "ERA5 hourly/monthly reanalysis fields via Copernicus Climate Data Store",
-     "vintage": "Reanalysis from 1940; ERA5 reanalysis (Hersbach et al. 2020); no ERA5 climatology is plotted in this unit"
+     "vintage": "ERA5 reanalysis as described by Hersbach et al. (2020); no ERA5 climatology is plotted in this unit"
     },
     {
      "id": "natural-earth",
      "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
      "locator": "Admin 0 Countries basemap.",
-     "vintage": "Public domain terms; basemap edition not recorded in the source content, so no version number is cited."
+     "vintage": "Public domain. Dataset version not recorded in the source record (see boundary note)."
     },
     {
      "id": "noaa-gml-co2",
@@ -680,7 +680,7 @@
      "kind": "chart",
      "claim": "Interior stations swing far more between seasons than oceanic stations.",
      "dataSource": "Approximate seasonal temperature range (warmest minus coldest monthly mean) from station normals published by the originating services: Yakutsk (Roshydromet, Russia), Alice Springs (Australian Bureau of Meteorology), London (Met Office, United Kingdom) and Lima (SENAMHI, Peru), via WMO World Weather Information Service; values rounded and labelled approximate.",
-     "license": "Cited station normals: WMO World Weather Information Service climatological information (1991-2020 station normals published by national meteorological services); credit WMO and the originating service. Original chart of factual station-normal values; no WMO or national-service artwork or figure is reproduced, and each value is credited to the originating service named for that station. Factual values are credited to WMO and the originating service named for each station; no licence for the underlying station values is asserted in this course, and reuse beyond it requires checking the originating service terms. No redistribution licence for the original artwork is granted by this record.",
+     "license": "Cited station normals: WMO World Weather Information Service climatological information (1991-2020 station normals published by national meteorological services); credit WMO and the originating service. Original chart of factual station-normal values; no WMO or national-service artwork or figure is reproduced, and each value is credited to the originating service named for that station. Factual values are credited to WMO and the originating service named for each station; the underlying station values remain credited to WMO and the originating service named for each station. No redistribution licence for the original artwork is granted by this record.",
      "attribution": "Data: Roshydromet (Yakutsk), Australian Bureau of Meteorology (Alice Springs), Met Office (London) and SENAMHI Peru (Lima), via WMO; each originating service credited here.",
      "projection": "Not applicable (chart/diagram; no map projection)",
      "normalization": "Station seasonal range in degrees Celsius; individual station normals, not area-weighted means",
@@ -723,7 +723,7 @@
      "kind": "locator",
      "claim": "Countries bordering major cold eastern-boundary currents (Peru/Chile, Namibia/South Africa) and warm western-boundary currents (Japan, Brazil) are highlighted as locators; current paths and coastal temperatures are described in the text, not encoded by the highlights.",
      "dataSource": "Natural Earth 110m Admin 0 Countries (locator basemap only); boundary-current character from the unit text",
-     "license": "Public domain (Natural Earth). Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap.",
+     "license": "Public domain (Natural Earth). Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap. No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
      "attribution": "Data: Natural Earth 110m Admin 0 Countries, public domain; basemap: Natural Earth (public domain)",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
      "normalization": "Categorical country highlights only; no current speed, temperature or rate is encoded. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
@@ -950,14 +950,14 @@
    "sources": [
     {
      "id": "aguado-burt",
-     "citation": "Aguado & Burt, Understanding Weather and Climate, 7th ed., Pearson, 2014 (2021 update)",
+     "citation": "Aguado & Burt, Understanding Weather and Climate, 7th ed., Pearson, 2014",
      "locator": "Chapters 2-3 (Solar Radiation and the Seasons; Energy Balance and Temperature), Understanding Weather and Climate",
-     "vintage": "2014 edition with 2021 update; station magnitudes from WMO 1991-2020 normals where quoted"
+     "vintage": "2014 edition; station magnitudes from WMO 1991-2020 normals where quoted"
     },
     {
      "id": "wmo-normals",
      "citation": "World Meteorological Organization, World Weather Information Service climatological information: 1991-2020 station normals as published by national meteorological services.",
-     "locator": "WMO World Weather Information Service climatological information: 1991-2020 monthly/annual station normals for the stations named in the figure, credited to WMO and to the originating national meteorological service for each station; station identifiers and record URLs are not recorded in the source content",
+     "locator": "WMO World Weather Information Service climatological information: 1991-2020 monthly/annual station normals for the stations named in the figure, credited to WMO and to the originating national meteorological service for each station",
      "vintage": "1991-2020 normals"
     },
     {
@@ -970,7 +970,7 @@
      "id": "natural-earth",
      "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
      "locator": "Admin 0 Countries basemap.",
-     "vintage": "Public domain terms; basemap edition not recorded in the source content, so no version number is cited."
+     "vintage": "Public domain. Dataset version not recorded in the source record (see boundary note)."
     }
    ],
    "lecture": {
@@ -1077,7 +1077,7 @@
    "accelerated": true,
    "hoursNormal": 4,
    "hoursAccelerated": 2.6,
-   "entry": "Winds are air moving from high pressure toward low pressure, bent by Earth's rotation. On a rotating planet that simple rule builds a grand pattern: trade winds in the tropics, westerlies in midlatitudes, polar easterlies near the poles, and belts of rising wet air and sinking dry air between them. Those belts explain the equatorial rainforests, the subtropical deserts, and the stormy midlatitude coasts, and they migrate with the seasons, dragging rain belts and monsoons with them. This unit builds the three-cell model, corrects it with jets and eddies, and locates the wind belts and seasonal rain-belt regions on schematic figures for both hemispheres (no pressure or wind field map is reproduced). By the end you should be able to sketch the wind belts for January and July, mirror them correctly across the equator, and explain where rain, desert, and storm tracks follow from that sketch.",
+   "entry": "Wind is air set in motion by pressure differences and then deflected by Earth's rotation and slowed by friction, so it rarely blows straight from high to low pressure. On a rotating planet those forces build a grand pattern: trade winds in the tropics, westerlies in midlatitudes, polar easterlies near the poles. Belts of rising wet air and sinking dry air between them. Those belts explain the equatorial rainforests, the subtropical deserts, and the stormy midlatitude coasts. They migrate with the seasons, dragging rain belts and monsoons with them. This unit builds the three-cell model, corrects it with jets and eddies, and locates the wind belts and seasonal rain-belt regions on schematic figures for both hemispheres (no pressure or wind field map is reproduced). By the end you should be able to describe how the wind belts shift between January and July, mirror them correctly across the equator. You will explain where rain, desert, and storm tracks follow from that pattern.",
    "entrySourceRefs": [
     "aguado-burt"
    ],
@@ -1199,7 +1199,7 @@
      "claim": "Sinking air near 30 degrees north and south aligns with the great desert belts.",
      "dataSource": "Original schematic of the three-cell model as described in Aguado & Burt (2014): approximate latitudes of the equatorial trough, subtropical highs and westerly cores",
      "license": "Original chart/diagram of factual values cited to the named textbook; the textbook's text and figures are copyrighted and are not reproduced. No redistribution licence for the original artwork is granted by this record.",
-     "attribution": "Data: Aguado & Burt, Understanding Weather and Climate, 7th ed., Pearson, 2014 (2021 update)",
+     "attribution": "Data: Aguado & Burt, Understanding Weather and Climate, 7th ed., Pearson, 2014",
      "projection": "Not applicable (chart/diagram; no map projection)",
      "normalization": "Schematic latitude in degrees; belt positions migrate seasonally and are not fixed lines",
      "classBreaks": "No class breaks; labelled latitude bands",
@@ -1247,7 +1247,7 @@
      "kind": "locator",
      "claim": "Highlighted countries locate regions where the equatorial rain belt migrates seasonally (West Africa, South Asia, northern Australia, Amazonia and maritime Southeast Asia); January and July belt positions are described in the text, not drawn.",
      "dataSource": "Locator highlights for the regions described in the text on the Natural Earth 110m Admin 0 basemap (public domain); no reanalysis grid cells or rainfall values are drawn",
-     "license": "Public domain (Natural Earth 110m Admin 0 basemap); region selection as described in the text. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap.",
+     "license": "Public domain (Natural Earth 110m Admin 0 basemap); region selection as described in the text. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap. No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
      "attribution": "Basemap: Natural Earth 110m Admin 0 (public domain).",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
      "normalization": "Categorical highlights of monsoon/rain-belt regions only; no rainfall amount is encoded by colour, and none is stated for these regions in the text. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
@@ -1397,7 +1397,7 @@
      "options": [
       "A simple thermal conveyor belt",
       "An eddy-driven average pattern",
-      "A stratospheric ozone circulation",
+      "A thermally direct cell like Hadley",
       "A surface-only sea breeze cell"
      ],
      "answerIndex": 1,
@@ -1469,21 +1469,21 @@
    "sources": [
     {
      "id": "aguado-burt",
-     "citation": "Aguado & Burt, Understanding Weather and Climate, 7th ed., Pearson, 2014 (2021 update)",
+     "citation": "Aguado & Burt, Understanding Weather and Climate, 7th ed., Pearson, 2014",
      "locator": "Chapters 4 and 8 (Atmospheric Pressure and Wind; Atmospheric Circulation and Pressure Distributions), Understanding Weather and Climate",
-     "vintage": "2014 edition with 2021 update; station magnitudes from WMO 1991-2020 normals where quoted"
+     "vintage": "2014 edition; station magnitudes from WMO 1991-2020 normals where quoted"
     },
     {
      "id": "hersbach-era5",
      "citation": "Hersbach et al., 'The ERA5 global reanalysis', Quarterly Journal of the Royal Meteorological Society 146 (2020), 1999-2049",
      "locator": "ERA5 hourly/monthly reanalysis fields via Copernicus Climate Data Store",
-     "vintage": "Reanalysis from 1940; ERA5 reanalysis (Hersbach et al. 2020); no ERA5 climatology is plotted in this unit"
+     "vintage": "ERA5 reanalysis as described by Hersbach et al. (2020); no ERA5 climatology is plotted in this unit"
     },
     {
      "id": "natural-earth",
      "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
      "locator": "Admin 0 Countries basemap.",
-     "vintage": "Public domain terms; basemap edition not recorded in the source content, so no version number is cited."
+     "vintage": "Public domain. Dataset version not recorded in the source record (see boundary note)."
     }
    ],
    "lecture": {
@@ -1590,7 +1590,7 @@
    "accelerated": false,
    "hoursNormal": 4,
    "hoursAccelerated": 0,
-   "entry": "Rain needs three ingredients: moisture in the air, a reason for that air to rise and cool, and time for droplets or ice crystals to grow heavy enough to fall. Places differ in all three. Equatorial oceans supply endless moisture and rising air, subtropical deserts have sinking air, mountain slopes force air upward, and midlatitude fronts lift air along storm tracks. That is why Singapore and the equatorial core of the Congo Basin are wet through the year, while the basin's outer regions have pronounced seasonal dryness, Cairo and the Atacama are dry, and the wettest slopes of Hawaii, India, and New Zealand face the incoming moist wind. This unit links humidity, stability, cloud types, and the global rainfall map. By the end you should be able to take an unfamiliar rainfall map, identify moisture sources and lifting mechanisms, and predict where rain shadows, seasonal drought, and flood-prone intensity are most likely.",
+   "entry": "Rain needs three ingredients: moisture in the air, a reason for that air to rise and cool, and time for droplets or ice crystals to grow heavy enough to fall. Places differ in all three. Warm equatorial oceans supply abundant moisture where air converges and rises, subtropical deserts have sinking air, mountain slopes force air upward, and midlatitude fronts lift air along storm tracks. That is why Singapore and the equatorial core of the Congo Basin are wet through the year, while the basin's outer regions have pronounced seasonal dryness, Cairo and the Atacama are dry, and the wettest slopes of Hawaii, India, and New Zealand face the incoming moist wind. This unit links humidity, stability, cloud types, and the global rainfall map. By the end you should be able to take an unfamiliar rainfall map, identify moisture sources and lifting mechanisms, and predict where rain shadows, seasonal drought, and flood-prone intensity are most likely.",
    "entrySourceRefs": [
     "wmo-normals",
     "aguado-burt"
@@ -1598,7 +1598,7 @@
    "study": [
     {
      "heading": "Humidity, saturation, and dew point",
-     "body": "Warm air can hold far more water vapour than cold air: saturation capacity roughly doubles for each 10 degrees Celsius of warming. Relative humidity compares actual vapour with that capacity, so the same air can feel damp at dawn and dry by afternoon without losing moisture. The dew point, the temperature at which air becomes saturated on cooling, is a better measure of actual moisture content, and forecasters map it to find fuel for thunderstorms. When unsaturated air rises it cools at about 9.8 degrees per kilometre; once saturated, condensing vapour releases latent heat and cooling slows to roughly 5-6 degrees per kilometre. That difference decides stability: if the surrounding air cools faster with height than a rising parcel, the parcel stays buoyant and thunderstorms grow, as over the Amazon, Congo, and Maritime Continent on most afternoons.",
+     "body": "Warm air can hold far more water vapour than cold air: saturation capacity roughly doubles for each 10 degrees Celsius of warming. Relative humidity compares actual vapour with that capacity, so the same air can feel damp at dawn and dry by afternoon without losing moisture. The dew point, the temperature at which air becomes saturated on cooling, is a better measure of actual moisture content, and forecasters map it to find fuel for thunderstorms. When unsaturated air rises it cools at about 9.8 degrees per kilometre; once saturated, condensing vapour releases latent heat and cooling slows to roughly 5-6 degrees per kilometre. That difference decides stability: if the surrounding air cools faster with height than a rising parcel, the parcel stays buoyant and thunderstorms grow, as over parts of the Amazon, Congo Basin, and Maritime Continent on many wet-season afternoons.",
      "sourceRefs": [
       "ipcc-ar6-wgi",
       "aguado-burt"
@@ -1613,7 +1613,7 @@
     },
     {
      "heading": "The global rainfall map",
-     "body": "Annual rainfall peaks near the equator where convergence and convection are persistent, falls to minima under subtropical highs near 30 degrees, rises again in midlatitude storm tracks, and declines toward cold poles where air holds little moisture. Oceans and coasts complicate the bands: warm currents and onshore winds wet eastern coasts of continents in the subtropics, as in subtropical Brisbane and Durban and tropical Salvador on Brazil's east coast, while cold currents and offshore winds dry western coasts at the same latitude, as in Lima and Walvis Bay. Perth is the instructive exception on a west coast: the warm, poleward Leeuwin Current brings tropical water south along Western Australia, so southwestern Australia's dry summers come from subtropical high pressure and seasonal wind shifts, not a cold current. Monsoon regions concentrate rain into a season, so annual totals hide the lived pattern: Mumbai receives most of its roughly 2,502 millimetres (1991-2020 normal) in four months, while Singapore spreads its 2,113 millimetres through the year. Seasonality, intensity, and reliability matter as much as the annual mean for farming, flooding, and water storage.",
+     "body": "Annual rainfall peaks near the equator where convergence and convection are persistent, falls to minima under subtropical highs near 30 degrees, rises again in midlatitude storm tracks, and declines toward cold poles where air holds little moisture. Oceans and coasts complicate the bands: warm currents and onshore winds wet eastern coasts of continents in the subtropics, as in subtropical Brisbane and Durban and tropical Salvador on Brazil's east coast, while cold currents, subsidence and offshore flow dry particular western coasts at similar latitudes, as in Lima and Walvis Bay; other west coasts at those latitudes are wet where onshore flow and lifting dominate. Perth is the instructive exception on a west coast: the warm, poleward Leeuwin Current brings tropical water south along Western Australia, so southwestern Australia's dry summers come from subtropical high pressure and seasonal wind shifts, not a cold current. Monsoon regions concentrate rain into a season, so annual totals hide the lived pattern: Mumbai receives most of its roughly 2,502 millimetres (1991-2020 normal) in four months, while Singapore spreads its 2,113 millimetres through the year. Seasonality, intensity, and reliability matter as much as the annual mean for farming, flooding, and water storage.",
      "sourceRefs": [
       "wmo-normals",
       "aguado-burt"
@@ -1636,7 +1636,7 @@
     },
     {
      "heading": "Common errors",
-     "body": "First, equating humidity with rain: the Sahara can have moist air aloft yet sinking motion prevents saturation, while cool maritime air rains with modest moisture. Second, reading annual totals without seasonality, equating Mumbai with Singapore. Third, assuming mountains are always wet: rain shadows and high cold plateaus can be deserts. Fourth, treating gauge records as complete truth in mountains and oceans where gauges are sparse. Fifth, calling every dry place hot: Antarctic interior, Patagonia, and the Gobi are cold deserts. A sound explanation names moisture source, lifting mechanism, season, and reliability before quoting a total.",
+     "body": "First, equating humidity with rain: the Sahara can have moist air aloft yet sinking motion prevents saturation, while cool maritime air rains with modest moisture. Second, reading annual totals without seasonality, equating Mumbai with Singapore. Third, assuming mountains are always wet: rain shadows and high cold plateaus can be deserts. Fourth, treating gauge records as complete truth in mountains and oceans where gauges are sparse. Fifth, calling every dry place hot: the Antarctic interior and much of the Gobi are cold deserts, and dry leeward Patagonia is cool and windy rather than hot. A sound explanation names moisture source, lifting mechanism, season, and reliability before quoting a total.",
      "sourceRefs": [
       "aguado-burt"
      ]
@@ -1715,7 +1715,7 @@
      "kind": "chart",
      "claim": "Annual totals alone hide rhythm: Mumbai and Singapore are both wet in total, Darwin's rain is concentrated in its wet season, and Perth's smaller total falls mainly in winter.",
      "dataSource": "1991-2020 station normals published by the originating national meteorological services via WMO World Weather Information Service: Singapore Changi (Meteorological Service Singapore), Mumbai Santacruz (India Meteorological Department), Darwin Airport and Perth Airport (Australian Bureau of Meteorology, annual totals from the monthly normals charted in the climate-classification unit). Values are station normals, not area-weighted means.",
-     "license": "Original chart of factual station-normal values, credited to WMO and to the originating national meteorological service named for each station. No WMO or national-service artwork or figure is reproduced. No licence for the underlying station values is asserted in this course, and reuse beyond it requires checking the originating service terms. No redistribution licence for the original artwork is granted by this record.",
+     "license": "Original chart of factual station-normal values, credited to WMO and to the originating national meteorological service named for each station. No WMO or national-service artwork or figure is reproduced. The underlying station values remain credited to WMO and the originating service named for each station. No redistribution licence for the original artwork is granted by this record.",
      "attribution": "Data: Meteorological Service Singapore (Changi), India Meteorological Department (Mumbai Santacruz) and Australian Bureau of Meteorology (Darwin Airport, Perth Airport), via WMO.",
      "projection": "Not applicable (chart/diagram; no map projection)",
      "normalization": "Station mean annual precipitation in millimetres, 1991-2020 normals; individual station values, not area-weighted means, and annual totals do not show seasonal distribution",
@@ -1758,7 +1758,7 @@
      "kind": "locator",
      "claim": "Countries containing the named windward and leeward cases (Meghalaya and the Western Ghats in India, Hawaii in the United States, Fiordland in New Zealand, Patagonia in Argentina, the Tibetan Plateau margins in China) are highlighted as locators; rain-shadow extents are not quantified in the text and are not encoded by the highlights.",
      "dataSource": "Natural Earth 110m Admin 0 Countries (locator basemap only); windward/leeward cases from the unit text",
-     "license": "Public domain (Natural Earth). Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap.",
+     "license": "Public domain (Natural Earth). Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap. No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
      "attribution": "Data: Natural Earth 110m Admin 0 Countries, public domain; basemap: Natural Earth (public domain)",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
      "normalization": "Categorical country highlights only; no rainfall amount is encoded. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
@@ -1910,7 +1910,7 @@
      "question": "Which is a convergence rainfall setting?",
      "options": [
       "Subtropical high clear skies",
-      "Stratospheric aerosol layer",
+      "Trade-wind inversion over a subtropical ocean",
       "Rain shadow desert basin",
       "Equatorial trough thunderstorms"
      ],
@@ -1984,14 +1984,14 @@
    "sources": [
     {
      "id": "aguado-burt",
-     "citation": "Aguado & Burt, Understanding Weather and Climate, 7th ed., Pearson, 2014 (2021 update)",
+     "citation": "Aguado & Burt, Understanding Weather and Climate, 7th ed., Pearson, 2014",
      "locator": "Chapters 5-7 (Atmospheric Moisture; Cloud Development and Forms; Precipitation Processes), Understanding Weather and Climate",
-     "vintage": "2014 edition with 2021 update; station magnitudes from WMO 1991-2020 normals where quoted"
+     "vintage": "2014 edition; station magnitudes from WMO 1991-2020 normals where quoted"
     },
     {
      "id": "wmo-normals",
      "citation": "World Meteorological Organization, World Weather Information Service climatological information: 1991-2020 station normals as published by national meteorological services.",
-     "locator": "WMO World Weather Information Service climatological information: 1991-2020 monthly/annual station normals for the stations named in the figure, credited to WMO and to the originating national meteorological service for each station; station identifiers and record URLs are not recorded in the source content",
+     "locator": "WMO World Weather Information Service climatological information: 1991-2020 monthly/annual station normals for the stations named in the figure, credited to WMO and to the originating national meteorological service for each station",
      "vintage": "1991-2020 normals"
     },
     {
@@ -2004,7 +2004,7 @@
      "id": "natural-earth",
      "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
      "locator": "Admin 0 Countries basemap.",
-     "vintage": "Public domain terms; basemap edition not recorded in the source content, so no version number is cited."
+     "vintage": "Public domain. Dataset version not recorded in the source record (see boundary note)."
     }
    ],
    "lecture": {
@@ -2111,7 +2111,7 @@
    "accelerated": false,
    "hoursNormal": 4,
    "hoursAccelerated": 0,
-   "entry": "Midlatitude weather is a travelling argument between polar and tropical air. Large bodies of air take on the temperature and moisture of the surfaces they rest over, then move and collide along fronts, spawning the cyclones that bring much of the rain and wind to Europe, East Asia, North and South America, southern Africa, Australia, and New Zealand. In the Southern Hemisphere the same machinery runs over vast oceans with fewer land interruptions. This unit classifies air masses, follows a cyclone's life cycle in both hemispheres from the text (no surface chart or frontal-symbol key is reproduced), and explains storm tracks and their seasonal shifts. By the end you should be able to locate fronts and warm sectors in a described cyclone in either hemisphere, and forecast the sequence of wind, temperature, and rain as a cyclone passes a named coast.",
+   "entry": "Midlatitude weather is a travelling argument between polar and tropical air. Large bodies of air take on the temperature and moisture of the surfaces they rest over, then move and collide along fronts, spawning the cyclones that bring much of the rain and wind to Europe, East Asia, North and South America, southern Africa, Australia, and New Zealand. In the Southern Hemisphere the same machinery runs over vast oceans with fewer land interruptions. This unit classifies air masses, follows a cyclone's life cycle in both hemispheres from the text (no surface chart or frontal-symbol key is reproduced), and explains storm tracks and their seasonal shifts. By the end you should be able to locate fronts and warm sectors in a described cyclone in either hemisphere, and describe, for a stated hemisphere and storm track, how wind, temperature, and rain change as fronts pass.",
    "entrySourceRefs": [
     "aguado-burt"
    ],
@@ -2233,7 +2233,7 @@
      "kind": "locator",
      "claim": "Highlighted countries locate the North Pacific, North Atlantic and Southern Ocean storm-track regions described in the text; no track bands are drawn.",
      "dataSource": "Natural Earth 110m locator basemap; storm-track regions as described in Aguado & Burt. No track-density field or band geometry is drawn.",
-     "license": "Public domain (Natural Earth 110m Admin 0 basemap); storm-track regions are described in the cited textbook and no track bands are drawn. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap.",
+     "license": "Public domain (Natural Earth 110m Admin 0 basemap); storm-track regions are described in the cited textbook and no track bands are drawn. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap. No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
      "attribution": "Basemap: Natural Earth 110m Admin 0 (public domain). Storm-track regions as described in Aguado & Burt, Understanding Weather and Climate.",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
      "normalization": "Categorical country highlights beside the named track regions only; no cyclone count or intensity value is encoded, and none is stated for these regions in the text. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
@@ -2261,7 +2261,7 @@
      "kind": "locator",
      "claim": "Highlighted countries locate continental source-region examples and coasts beside maritime source regions described in the text; ocean source areas are not shaded.",
      "dataSource": "Natural Earth 110m Admin 0 Countries (locator basemap only); air-mass source regions from the unit text",
-     "license": "Public domain (Natural Earth). Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap.",
+     "license": "Public domain (Natural Earth). Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap. No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
      "attribution": "Data: Natural Earth 110m Admin 0 Countries, public domain; basemap: Natural Earth (public domain)",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
      "normalization": "Categorical country highlights only; maritime source regions lie over oceans and are not shaded, and air-mass temperature and humidity are described in the text. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
@@ -2348,15 +2348,15 @@
    ],
    "quiz": [
     {
-     "question": "Continental polar air from Siberia is typically what?",
+     "question": "Air that has rested over winter Siberia and then moves south is typically what?",
      "options": [
       "Hot and dusty, from a subtropical desert source",
       "Warm and humid, from a tropical ocean source",
       "Cool and moist, from a maritime polar source",
-      "Cold and dry, from a continental polar source"
+      "Cold and dry, from a continental interior source"
      ],
      "answerIndex": 3,
-     "explanation": "Cold land source gives cold, dry air.",
+     "explanation": "A cold continental interior source gives cold, dry air.",
      "claimRef": "air-masses-fronts-midlatitude-cyclones:air-masses-and-their-source-regions",
      "sourceRefs": [
       "aguado-burt"
@@ -2485,21 +2485,21 @@
    "sources": [
     {
      "id": "aguado-burt",
-     "citation": "Aguado & Burt, Understanding Weather and Climate, 7th ed., Pearson, 2014 (2021 update)",
+     "citation": "Aguado & Burt, Understanding Weather and Climate, 7th ed., Pearson, 2014",
      "locator": "Chapters 9-10 (Air Masses and Fronts; Midlatitude Cyclones), Understanding Weather and Climate",
-     "vintage": "2014 edition with 2021 update; station magnitudes from WMO 1991-2020 normals where quoted"
+     "vintage": "2014 edition; station magnitudes from WMO 1991-2020 normals where quoted"
     },
     {
      "id": "hersbach-era5",
      "citation": "Hersbach et al., 'The ERA5 global reanalysis', Quarterly Journal of the Royal Meteorological Society 146 (2020), 1999-2049",
      "locator": "ERA5 hourly/monthly reanalysis fields via Copernicus Climate Data Store",
-     "vintage": "Reanalysis from 1940; ERA5 reanalysis (Hersbach et al. 2020); no ERA5 climatology is plotted in this unit"
+     "vintage": "ERA5 reanalysis as described by Hersbach et al. (2020); no ERA5 climatology is plotted in this unit"
     },
     {
      "id": "natural-earth",
      "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
      "locator": "Admin 0 Countries basemap.",
-     "vintage": "Public domain terms; basemap edition not recorded in the source content, so no version number is cited."
+     "vintage": "Public domain. Dataset version not recorded in the source record (see boundary note)."
     }
    ],
    "lecture": {
@@ -2606,7 +2606,7 @@
    "accelerated": true,
    "hoursNormal": 4,
    "hoursAccelerated": 2.6,
-   "entry": "A monsoon is a seasonal shift — in the classic cases a reversal — of winds, driven in part by continents heating and cooling faster than oceans and by the seasonal migration of rain belts, bringing a wet season that whole farming systems depend on. South Asia's summer monsoon, West Africa's northward rain belt, and northern Australia's wet season are the classic cases, with relatives in East Asia, the Americas, and southern Africa. Monsoons are not simply heavy rain: they have onsets, breaks, bursts, and failures, and their timing can decide harvests and floods for billions of people. This unit compares the three named systems, their drivers, and their variability, treating each region on its own terms. By the end you should be able to compare the three systems by timing, wind reversal, rainfall geography, and dependence, and to explain why a forecast of onset or failure matters far beyond meteorology.",
+   "entry": "A monsoon is a seasonal shift — in the classic cases a reversal — of winds, driven in part by continents heating and cooling faster than oceans and by the seasonal migration of rain belts, bringing a wet season that whole farming systems depend on. South Asia's summer monsoon, West Africa's northward rain belt, and northern Australia's wet season are the classic cases, with relatives in East Asia, the Americas, and southern Africa. Monsoons are not simply heavy rain: they have onsets, breaks, bursts, and failures, and their timing can decide harvests and floods across densely populated farming regions. This unit compares the three named systems, their drivers, and their variability, treating each region on its own terms. By the end you should be able to compare the three systems by timing, wind reversal, rainfall geography, and dependence, and to explain why a forecast of onset or failure matters far beyond meteorology.",
    "entrySourceRefs": [
     "trenberth-monsoon",
     "aguado-burt"
@@ -2622,7 +2622,7 @@
     },
     {
      "heading": "South Asia: the largest human stake",
-     "body": "The South Asian summer monsoon, roughly June to September, draws moist air from the Arabian Sea and Bay of Bengal toward the heated subcontinent and Tibetan Plateau, reversing the dry northeasterly winter flow. Onset typically reaches Kerala in late May or early June and advances northwest; withdrawal retreats through autumn. Rainfall is sculpted by the Western Ghats, Himalaya foothills, and the monsoon trough, with Meghalaya among Earth's wettest places, where moist Bay of Bengal flow is lifted by the Khasi hills and Rajasthan and interior Deccan much drier. Active and break spells alternate as troughs and depressions move; a long break or failed onset raises drought risk, conditional on later rain, accumulated deficits and the drought measure used, while intense depressions flood the Ganges-Brahmaputra delta. The winter northeast monsoon brings rain to Tamil Nadu and Sri Lanka's east. Over a billion people depend on this timing for rain-fed agriculture, reservoirs, and groundwater recharge, so onset forecasts carry economic weight far beyond meteorology.",
+     "body": "The South Asian summer monsoon, roughly June to September, draws moist air from the Arabian Sea and Bay of Bengal toward the heated subcontinent and Tibetan Plateau, reversing the dry northeasterly winter flow. Onset typically reaches Kerala in late May or early June and advances northwest; withdrawal retreats through autumn. Rainfall is sculpted by the Western Ghats, Himalaya foothills, and the monsoon trough, with Meghalaya among Earth's wettest places, where moist Bay of Bengal flow is lifted by the Khasi hills and Rajasthan and interior Deccan much drier. Active and break spells alternate as troughs and depressions move; a long break or failed onset raises drought risk, conditional on later rain, accumulated deficits and the drought measure used, while intense depressions flood the Ganges-Brahmaputra delta. The winter northeast monsoon brings rain to Tamil Nadu and Sri Lanka's east. Rain-fed agriculture, reservoirs, and groundwater recharge across the subcontinent depend on this timing, so onset forecasts carry economic weight far beyond meteorology.",
      "sourceRefs": [
       "aguado-burt",
       "trenberth-monsoon"
@@ -2646,7 +2646,7 @@
     },
     {
      "heading": "Variability, teleconnections, and change",
-     "body": "Monsoons vary within seasons, between years, and across decades. El Niño often weakens the South Asian and Australian monsoons and shifts West African rain, while the Indian Ocean Dipole can reinforce or offset that influence with opposite signs on its two sides: a negative dipole, with warmer water near Australia, tends to favour wetter conditions in parts of Australia, whereas a positive dipole, with a relatively warm western Indian Ocean, is characteristically associated with enhanced East African short rains (October–December). ENSO and other influences modify both relationships, so neither sign guarantees a wet season. Aerosol pollution over South Asia, land-use change, irrigation, and warming oceans are all studied as modifiers of monsoon circulation and rainfall intensity; IPCC AR6 assesses, with regionally varying confidence, that long-term monsoon precipitation will increase in several assessed monsoon regions with warming, while other regions show weaker or divergent signals and extremes strengthen more consistently than seasonal totals. Calibrated likelihood language and confidence in the assessment are different statements and should not be interchanged; the regional assessment passage, not a global slogan, is the citable claim. The careful statement is regional: totals, timing, and extremes do not move together everywhere. For geography, the map of who depends on rain-fed farming, who stores water, and who floods when bursts intensify is as important as the circulation diagram.",
+     "body": "Monsoons vary within seasons, between years, and across decades. El Niño often weakens the South Asian and Australian monsoons and shifts West African rain, while the Indian Ocean Dipole can reinforce or offset that influence with opposite signs on its two sides: a negative dipole, with warmer water near Australia, tends to favour wetter conditions in parts of Australia, whereas a positive dipole has a relatively warm western Indian Ocean; its effects are assessed region by region in the cited assessment rather than read off the dipole sign alone. ENSO and other influences modify these relationships, so neither sign guarantees a wet season. Aerosol pollution over South Asia, land-use change, irrigation, and warming oceans are all studied as modifiers of monsoon circulation and rainfall intensity; IPCC AR6 assesses monsoon precipitation change region by region, with confidence varying by region; extremes strengthen more consistently than seasonal totals. Calibrated likelihood language and confidence in the assessment are different statements and should not be interchanged, and no single global direction for seasonal totals follows from the regional assessments. The careful statement is regional: totals, timing, and extremes do not move together everywhere. For geography, the map of who depends on rain-fed farming, who stores water, and who floods when bursts intensify is as important as the circulation diagram.",
      "sourceRefs": [
       "bom-iod",
       "ipcc-ar6-wgi"
@@ -2735,7 +2735,7 @@
      "kind": "locator",
      "claim": "South Asian, West African and northern Australian monsoons peak in their local summers. Whole-country highlights are locators only: in Australia only the north is monsoonal, and monsoon extent within India, Pakistan, Nigeria, Mali and Senegal is not the whole highlighted area.",
      "dataSource": "Locator highlights for the regions described in the text on the Natural Earth 110m Admin 0 basemap (public domain); no reanalysis grid cells or rainfall values are drawn",
-     "license": "Public domain (Natural Earth 110m Admin 0 basemap); region selection as described in the text. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap.",
+     "license": "Public domain (Natural Earth 110m Admin 0 basemap); region selection as described in the text. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap. No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
      "attribution": "Basemap: Natural Earth 110m Admin 0 (public domain).",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
      "normalization": "Categorical highlights of the three monsoon regions only; seasonal rainfall shares are charted separately, not encoded by colour. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
@@ -2760,7 +2760,7 @@
      "kind": "chart",
      "claim": "Monsoon stations concentrate most annual rain into a few months.",
      "dataSource": "1991-2020 station normals published by the originating national meteorological services (India Meteorological Department for Mumbai (Santacruz station), Australian Bureau of Meteorology for Darwin Airport, Niger national meteorological service for Niamey), via WMO World Weather Information Service: share of mean annual precipitation falling in the named monsoon months. Darwin December-March share computed from Darwin Airport monthly normals (about 80 percent).",
-     "license": "Original chart of factual station-normal values, credited to WMO and to the originating national meteorological service named for each station (India Meteorological Department, Australian Bureau of Meteorology and the Niger national meteorological service). No WMO or national-service artwork or figure is reproduced. Factual values are credited to WMO and the originating service named for each station; no licence for the underlying station values is asserted in this course, and reuse beyond it requires checking the originating service terms. No redistribution licence for the original artwork is granted by this record.",
+     "license": "Original chart of factual station-normal values, credited to WMO and to the originating national meteorological service named for each station (India Meteorological Department, Australian Bureau of Meteorology and the Niger national meteorological service). No WMO or national-service artwork or figure is reproduced. Factual values are credited to WMO and the originating service named for each station; the underlying station values remain credited to WMO and the originating service named for each station. No redistribution licence for the original artwork is granted by this record.",
      "attribution": "Data: India Meteorological Department (Mumbai Santacruz), Australian Bureau of Meteorology (Darwin Airport) and Niger national meteorological service (Niamey), via WMO World Weather Information Service; each originating service credited here.",
      "projection": "Not applicable (chart/diagram; no map projection)",
      "normalization": "Share of annual total, not absolute amount; totals differ by station",
@@ -2925,13 +2925,13 @@
     {
      "question": "El Niño's monsoon effect is best stated how?",
      "options": [
-      "It causes monsoon failure in most El Niño years",
+      "It makes monsoon failure the usual outcome in El Niño years",
       "It reverses the direction of monsoon flow in El Niño years",
-      "It shifts failure probabilities",
+      "It shifts the odds of weak or failed monsoon seasons",
       "It delays onset by several weeks in most monsoon regions"
      ],
      "answerIndex": 2,
-     "explanation": "Teleconnections alter odds, other factors intervene; neither failure nor a uniform delay follows deterministically.",
+     "explanation": "Teleconnections alter odds; other ocean patterns and internal variability intervene, so neither failure nor a uniform delay follows deterministically.",
      "claimRef": "monsoons-south-asia-west-africa-northern-australia:variability-teleconnections-and-change",
      "sourceRefs": [
       "bom-iod",
@@ -2955,12 +2955,12 @@
      ]
     },
     {
-     "question": "IPCC AR6 on monsoon precipitation with warming assesses that:",
+     "question": "IPCC AR6 on monsoon precipitation with warming is best summarised how?",
      "options": [
-      "Long-term precipitation increases in several assessed monsoon regions, with regionally varying confidence",
-      "Long-term precipitation decreases in several assessed monsoon regions, with regionally varying confidence",
-      "Seasonal totals change little while monsoon timing shifts uniformly across regions",
-      "Precipitation change is assessed for South Asia, with other monsoons unassessed"
+      "Regional assessments differ in direction and confidence, with extremes strengthening more consistently than seasonal totals",
+      "Seasonal totals increase across monsoon regions, with high confidence throughout",
+      "Seasonal totals decrease across monsoon regions, with high confidence throughout",
+      "Timing shifts are assessed while seasonal totals and extremes are left unassessed"
      ],
      "answerIndex": 0,
      "explanation": "AR6 reports regionally varying signals; extremes strengthen more consistently than seasonal totals, and confidence language is not a likelihood of increase everywhere.",
@@ -3001,9 +3001,9 @@
    "sources": [
     {
      "id": "aguado-burt",
-     "citation": "Aguado & Burt, Understanding Weather and Climate, 7th ed., Pearson, 2014 (2021 update)",
+     "citation": "Aguado & Burt, Understanding Weather and Climate, 7th ed., Pearson, 2014",
      "locator": "Chapters 8 and 15 (Atmospheric Circulation; Earth's Climates), Understanding Weather and Climate",
-     "vintage": "2014 edition with 2021 update; station magnitudes from WMO 1991-2020 normals where quoted"
+     "vintage": "2014 edition; station magnitudes from WMO 1991-2020 normals where quoted"
     },
     {
      "id": "trenberth-monsoon",
@@ -3014,20 +3014,20 @@
     {
      "id": "ipcc-ar6-wgi",
      "citation": "IPCC, Climate Change 2021: The Physical Science Basis (AR6 WG I), Cambridge University Press, 2021",
-     "locator": "Chapter 2 (observed large-scale change) and Chapter 8 (water cycle); Chapter 11 for weather and climate extremes, including tropical-cyclone rapid intensification",
+     "locator": "Chapter 8 (Water Cycle Changes), regional monsoon precipitation assessment; Chapter 11 (Weather and Climate Extreme Events) for extremes",
      "vintage": "2021 assessment"
     },
     {
      "id": "wmo-normals",
      "citation": "World Meteorological Organization, World Weather Information Service climatological information: 1991-2020 station normals as published by national meteorological services.",
-     "locator": "WMO World Weather Information Service climatological information: 1991-2020 monthly/annual station normals for the stations named in the figure, credited to WMO and to the originating national meteorological service for each station; station identifiers and record URLs are not recorded in the source content",
+     "locator": "WMO World Weather Information Service climatological information: 1991-2020 monthly/annual station normals for the stations named in the figure, credited to WMO and to the originating national meteorological service for each station",
      "vintage": "1991-2020 normals"
     },
     {
      "id": "hersbach-era5",
      "citation": "Hersbach et al., 'The ERA5 global reanalysis', Quarterly Journal of the Royal Meteorological Society 146 (2020), 1999-2049",
      "locator": "ERA5 hourly/monthly reanalysis fields via Copernicus Climate Data Store",
-     "vintage": "Reanalysis from 1940; ERA5 reanalysis (Hersbach et al. 2020); no ERA5 climatology is plotted in this unit"
+     "vintage": "ERA5 reanalysis as described by Hersbach et al. (2020); no ERA5 climatology is plotted in this unit"
     },
     {
      "id": "bom-iod",
@@ -3039,7 +3039,7 @@
      "id": "natural-earth",
      "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
      "locator": "Admin 0 Countries basemap.",
-     "vintage": "Public domain terms; basemap edition not recorded in the source content, so no version number is cited."
+     "vintage": "Public domain. Dataset version not recorded in the source record (see boundary note)."
     }
    ],
    "lecture": {
@@ -3161,7 +3161,7 @@
     },
     {
      "heading": "Basins and seasons",
-     "body": "The western North Pacific is the most active basin, with typhoons threatening the Philippines, Taiwan, China, Japan, Korea, and Vietnam, peaking in late summer and autumn. The eastern Pacific and Atlantic hurricane seasons run roughly June-November in the north, with Caribbean, Gulf of Mexico, and US coasts exposed. The North Indian Ocean has twin peaks before and after the summer monsoon, sending cyclones into the Bay of Bengal toward Bangladesh, Myanmar, and eastern India, and into the Arabian Sea toward Oman, Pakistan, and western India. Southern Hemisphere basins, the South Indian Ocean toward Madagascar and Mozambique, the Australian region, and the South Pacific toward Fiji, Vanuatu, and Queensland, have their broad cyclone season roughly from November to April, within which months of maximum climatological activity are narrower and basin-specific. The South Atlantic rarely produces cyclones because of cooler water and shear, a useful negative case. Basin climatology is a probability map, not a schedule.",
+     "body": "By annual named-storm count the western North Pacific is the most active basin, with typhoons threatening the Philippines, Taiwan, China, Japan, Korea, and Vietnam, peaking in late summer and autumn. The eastern Pacific and Atlantic hurricane seasons run roughly June-November in the north, with Caribbean, Gulf of Mexico, and US coasts exposed. The North Indian Ocean has twin peaks before and after the summer monsoon, sending cyclones into the Bay of Bengal toward Bangladesh, Myanmar, and eastern India, and into the Arabian Sea toward Oman, Pakistan, and western India. Southern Hemisphere basins, the South Indian Ocean toward Madagascar and Mozambique, the Australian region, and the South Pacific toward Fiji, Vanuatu, and Queensland, have their broad cyclone season roughly from November to April, within which months of maximum climatological activity are narrower and basin-specific. The South Atlantic rarely produces cyclones because of cooler water and shear, a useful negative case. Basin climatology is a probability map, not a schedule.",
      "sourceRefs": [
       "aguado-burt"
      ]
@@ -3175,7 +3175,7 @@
     },
     {
      "heading": "Landfall hazards: wind, surge, rain",
-     "body": "Wind damage rises steeply with category on the Saffir-Simpson scale, but water kills more people. Storm surge, sea pushed ashore by wind and low pressure, devastates low deltas and atolls: Bangladesh's Ganges-Brahmaputra delta, Myanmar's Irrawaddy delta in Cyclone Nargis 2008, Mozambique's low-lying coast, and the US Gulf Coast. Inland flooding from extreme rain, stalled storms, and saturated ground reaches far from the coast, as in Central America, the Philippines, and eastern Australia. Landslides compound rain in mountainous islands. Exposure is geographic: dense settlement on fertile deltas, informal housing, mangrove loss, and limited evacuation routes raise losses, while warning systems, shelters in Bangladesh, building codes, and mangrove protection reduce them. The same meteorological storm therefore has very different human geography by place.",
+     "body": "Wind damage rises steeply with category on the Saffir-Simpson scale, but the scale measures wind only; surge and inland flooding are separate hazards that category does not capture. Storm surge, sea pushed ashore by wind and low pressure, devastates low deltas and atolls: Bangladesh's Ganges-Brahmaputra delta, Myanmar's Irrawaddy delta in Cyclone Nargis 2008, Mozambique's low-lying coast, and the US Gulf Coast. Inland flooding from extreme rain, stalled storms, and saturated ground reaches far from the coast, as in Central America, the Philippines, and eastern Australia. Landslides compound rain in mountainous islands. Exposure is geographic: dense settlement on fertile deltas, informal housing, mangrove loss, and limited evacuation routes raise losses, while warning systems, shelters in Bangladesh, building codes, and mangrove protection reduce them. The same meteorological storm therefore has very different human geography by place.",
      "sourceRefs": [
       "aguado-burt"
      ]
@@ -3190,14 +3190,14 @@
     },
     {
      "heading": "Common errors",
-     "body": "First, equating category with total danger; surge and rain often dominate losses and category measures wind only. Second, reading the forecast cone as the storm footprint. Third, expecting formation at the equator or over cold currents; warm water and Coriolis spin are both required. Fourth, assuming Southern Hemisphere seasons match the north; they peak around November-April. Fifth, claiming every basin shows the same trend; intensity, rainfall, frequency, and surge exposure are different variables with different evidence. A sound account names basin, season, steering pattern, and which hazard, wind, surge, or rain, dominates a given coast.",
+     "body": "First, equating category with total danger; surge and rain often dominate losses and category measures wind only. Second, reading the forecast cone as the storm footprint. Third, expecting formation at the equator or over cold currents; warm water and Coriolis spin are both required. Fourth, assuming Southern Hemisphere seasons match the north; their broad season runs roughly November to April, with narrower basin-specific peak months. Fifth, claiming every basin shows the same trend; intensity, rainfall, frequency, and surge exposure are different variables with different evidence. A sound account names basin, season, steering pattern, and which hazard, wind, surge, or rain, dominates a given coast.",
      "sourceRefs": [
       "aguado-burt"
      ]
     },
     {
      "heading": "Reading the evidence in space",
-     "body": "Best-track archives maintained by meteorological agencies record cyclone positions and intensities, but their quality changes sharply with the satellite era, and pre-satellite storms in the Indian Ocean and Southern Hemisphere are undercounted and underestimated. Intensity estimates from satellite imagery carry uncertainty, especially for small storms and rapid intensification near coasts. Surge and rainfall observations are even patchier, depending on tide gauges, river gauges, and post-storm surveys. Researchers therefore separate questions: track climatology, intensity distribution, rainfall rates, and losses each need different data and normalisation, and loss trends must account for growing coastal exposure before any climate signal is claimed. Maps in this unit locate basin-bordering and landfall-case countries; basin extents and exposure are described in the text, not drawn, not a prediction for any season. Seasonal outlooks shift probabilities of basin activity; they do not name landfall places, and presenting them as if they do is a recurring public misunderstanding geographers should correct.",
+     "body": "Best-track archives maintained by meteorological agencies record cyclone positions and intensities, but their quality changes sharply with the satellite era, and pre-satellite storms in the Indian Ocean and Southern Hemisphere are undercounted and underestimated. Intensity estimates from satellite imagery carry uncertainty, especially for small storms and rapid intensification near coasts. Surge and rainfall observations are even patchier, depending on tide gauges, river gauges, and post-storm surveys. Researchers therefore separate questions: track climatology, intensity distribution, rainfall rates, and losses each need different data and normalisation, and loss trends must account for growing coastal exposure before any climate signal is claimed. Maps in this unit locate basin-bordering and landfall-case countries; basin extents and exposure are described in the text, not drawn. The locator is not a prediction for any season. Seasonal outlooks shift probabilities of basin activity; they do not name landfall places, and presenting them as if they do is a recurring public misunderstanding geographers should correct.",
      "sourceRefs": [
       "knutson-tc",
       "aguado-burt",
@@ -3273,7 +3273,7 @@
      "license": "Original locator; basin and season facts cited to Aguado & Burt as listed in the unit sources. Natural Earth basemap public domain. No redistribution licence for the original artwork is granted by this record. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap.",
      "attribution": "Basemap: Natural Earth (public domain). Basin and season facts: Aguado & Burt, as cited in the unit sources.",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
-     "normalization": "Categorical highlights of basin-bordering countries only; storm counts, tracks and intensities are described in the text, not encoded by colour. Point markers use compiled approximate capital or island coordinates for locator purposes only, never as boundaries, labelled with the feature name; marker position locates the feature and encodes no magnitude, and labels are offset to avoid collision with country highlights. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
+     "normalization": "Categorical highlights of basin-bordering countries only; storm counts, tracks and intensities are described in the text, not encoded by colour. Point markers use approximate point-locator coordinates compiled for this course (locator markers only, never boundaries) for locator purposes only, never as boundaries, labelled with the feature name; marker position locates the feature and encodes no magnitude, and labels are offset to avoid collision with country highlights. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
      "classBreaks": "No class breaks; each basin directly labelled; Fiji is located by a point marker because its polygon may be too small to read at 110m",
      "highlightRegions": [
       "Philippines",
@@ -3287,7 +3287,7 @@
      ],
      "chartData": [],
      "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
-     "altText": "Tropical cyclone basins: locator countries. Highlighted countries locate the main tropical-cyclone basins: the western Pacific is the most active, southern basins peak in November-April, and the South Atlantic rarely forms storms. Basin extents, tracks and season curves are not drawn. Highlighted: Philippines, Japan, Bangladesh, Mozambique, Madagascar, Australia, Fiji, Mexico. Point markers locate Fiji, too small to read as polygons at this scale.",
+     "altText": "Tropical cyclone basins: locator countries. Highlighted countries locate the main tropical-cyclone basins: the western Pacific is the most active, southern basins have a broad November-April season, and the South Atlantic rarely forms storms. Basin extents, tracks and season curves are not drawn. Highlighted: Philippines, Japan, Bangladesh, Mozambique, Madagascar, Australia, Fiji, Mexico. Point markers locate Fiji, too small to read as polygons at this scale.",
      "sourceRefs": [
       "aguado-burt",
       "natural-earth"
@@ -3303,7 +3303,7 @@
      "kind": "locator",
      "claim": "Low deltas and islands face surge: Bangladesh, Myanmar, Mozambique, Philippines, Caribbean, Queensland. Whole-country highlights locate the named subnational and regional cases only (Queensland within Australia, the Caribbean represented by Cuba) and do not encode exposure extent.",
      "dataSource": "Natural Earth 110m Admin 0 Countries (locator basemap only); surge-exposure cases from the unit text",
-     "license": "Public domain (Natural Earth). Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap.",
+     "license": "Public domain (Natural Earth). Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap. No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
      "attribution": "Data: Natural Earth 110m Admin 0 Countries, public domain; basemap: Natural Earth (public domain)",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
      "normalization": "Categorical country highlights only; no surge height, population-exposed or loss figure is encoded by colour, and none is stated for these cases in the text. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
@@ -3405,7 +3405,7 @@
      ]
     },
     {
-     "question": "The most active cyclone basin is which?",
+     "question": "By annual named-storm count, the most active cyclone basin is which?",
      "options": [
       "Mediterranean Sea basin",
       "Western North Pacific basin",
@@ -3413,7 +3413,7 @@
       "South Atlantic Ocean basin"
      ],
      "answerIndex": 1,
-     "explanation": "Typhoons there outnumber other basins.",
+     "explanation": "Named-storm counts are highest in the western North Pacific; that ranking does not by itself determine the risk of any particular coast.",
      "claimRef": "tropical-cyclones-basins-tracks-landfall:basins-and-seasons",
      "sourceRefs": [
       "aguado-burt"
@@ -3455,7 +3455,7 @@
       "Exact size of storm winds",
       "Uncertainty in track centre",
       "Rainfall totals by district",
-      "Area of storm surge only"
+      "Area exposed to storm surge"
      ],
      "answerIndex": 1,
      "explanation": "Hazards extend beyond the cone.",
@@ -3527,9 +3527,9 @@
    "sources": [
     {
      "id": "aguado-burt",
-     "citation": "Aguado & Burt, Understanding Weather and Climate, 7th ed., Pearson, 2014 (2021 update)",
+     "citation": "Aguado & Burt, Understanding Weather and Climate, 7th ed., Pearson, 2014",
      "locator": "Chapter 12 (Tropical Storms and Hurricanes), Understanding Weather and Climate",
-     "vintage": "2014 edition with 2021 update; station magnitudes from WMO 1991-2020 normals where quoted"
+     "vintage": "2014 edition; station magnitudes from WMO 1991-2020 normals where quoted"
     },
     {
      "id": "knutson-tc",
@@ -3547,13 +3547,13 @@
      "id": "hersbach-era5",
      "citation": "Hersbach et al., 'The ERA5 global reanalysis', Quarterly Journal of the Royal Meteorological Society 146 (2020), 1999-2049",
      "locator": "ERA5 hourly/monthly reanalysis fields via Copernicus Climate Data Store",
-     "vintage": "Reanalysis from 1940; ERA5 reanalysis (Hersbach et al. 2020); no ERA5 climatology is plotted in this unit"
+     "vintage": "ERA5 reanalysis as described by Hersbach et al. (2020); no ERA5 climatology is plotted in this unit"
     },
     {
      "id": "natural-earth",
      "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
      "locator": "Admin 0 Countries basemap.",
-     "vintage": "Public domain terms; basemap edition not recorded in the source content, so no version number is cited."
+     "vintage": "Public domain. Dataset version not recorded in the source record (see boundary note)."
     }
    ],
    "lecture": {
@@ -3570,7 +3570,7 @@
       {
        "heading": "Basins and seasons",
        "bullets": [
-        "The western North Pacific is the most active basin, with typhoons threatening the Philippines, Taiwan, China, Japan, Korea, and Vietnam, peaking in late summer and autumn."
+        "By annual named-storm count the western North Pacific is the most active basin, with typhoons threatening the Philippines, Taiwan, China, Japan, Korea, and Vietnam, peaking in late summer and autumn."
        ],
        "mapRef": null
       },
@@ -3584,7 +3584,7 @@
       {
        "heading": "Landfall hazards: wind, surge, rain",
        "bullets": [
-        "Wind damage rises steeply with category on the Saffir-Simpson scale, but water kills more people."
+        "Wind damage rises steeply with category on the Saffir-Simpson scale, but the scale measures wind only; surge and inland flooding are separate hazards that category does not capture."
        ],
        "mapRef": null
       }
@@ -3603,7 +3603,7 @@
       {
        "heading": "Basins and seasons",
        "bullets": [
-        "The western North Pacific is the most active basin, with typhoons threatening the Philippines, Taiwan, China, Japan, Korea, and Vietnam, peaking in late summer and autumn."
+        "By annual named-storm count the western North Pacific is the most active basin, with typhoons threatening the Philippines, Taiwan, China, Japan, Korea, and Vietnam, peaking in late summer and autumn."
        ],
        "mapRef": "landfall-exposure"
       },
@@ -3617,7 +3617,7 @@
       {
        "heading": "Landfall hazards: wind, surge, rain",
        "bullets": [
-        "Wind damage rises steeply with category on the Saffir-Simpson scale, but water kills more people."
+        "Wind damage rises steeply with category on the Saffir-Simpson scale, but the scale measures wind only; surge and inland flooding are separate hazards that category does not capture."
        ],
        "mapRef": "landfall-exposure"
       },
@@ -3677,7 +3677,7 @@
     },
     {
      "heading": "The Köppen-Geiger letters",
-     "body": "Köppen's system, refined by Geiger and updated with gridded data by Kottek and by Beck and colleagues, uses five main groups, tested in a fixed order with the dry group first in the Beck et al. version used here. B is dry: annual precipitation P below a temperature-dependent threshold Pth, where Pth = 20T if at least 70 percent of rain falls in the winter half-year, 20T + 280 if at least 70 percent falls in the summer half-year, and 20T + 140 otherwise (T is annual mean temperature in degrees Celsius, Pth in millimetres). Half-years are defined by hemisphere: in the Northern Hemisphere the summer half-year is April to September and the winter half-year October to March; in the Southern Hemisphere the summer half-year is October to March and the winter half-year April to September. For a station on the equator, where neither half-year is thermally distinct, this unit adopts April to September as the summer half-year by convention and reports whether the alternative convention would change the class. Below Pth/2 is desert (BW); between Pth/2 and Pth is steppe (BS). Stations not classed B (annual precipitation at or above the dry threshold Pth) are then classed by temperature: A is tropical, coldest month at least 18 degrees; C is temperate, coldest month between 0 and 18 degrees in the common version (some versions use minus 3); D is continental, coldest month below that boundary with warm summers; E is polar, warmest month below 10 degrees.\n\nSecond letters encode rainfall seasonality: in A climates, f requires a driest month of at least 60 mm, m a driest month of at least 100 - P/25 mm, and w is the remaining dry-winter case; in C and D climates, s is a dry summer (driest summer month below 40 mm and below one-third of the wettest winter month), w a dry winter, and f no dry season. Third letters encode summer heat in C and D climates, and temperature in B climates. Thus Csb is Mediterranean warm-summer, Aw tropical savanna, BWh hot desert, Dfc subarctic and ET tundra.\n\nThe thresholds were chosen partly to match vegetation boundaries, which is why the map resembles a biome map without being one. The second letters used in this unit are: f, no dry season; s, dry summer; w, dry winter; and m, monsoon (in A climates); in B climates the second letter is W for desert and S for steppe. The third letters used in this unit are: a, hot summer (warmest month at least 22 °C); b, warm summer (warmest month below 22 °C with at least four months at or above 10 °C); c, cool summer (warmest month below 22 °C with fewer than four months at or above 10 °C); h, hot arid (annual mean temperature at least 18 °C); and k, cold arid (annual mean temperature below 18 °C).\n\nOrdered decision rules used in this unit, so each station gets one class: (1) Test B first, as above; a station at or above Pth is not B. (2) Among non-B stations, test E next: warmest month below 10 °C is E, split ET if the warmest month is above 0 °C and EF if it is at or below 0 °C. (3) Otherwise A requires coldest month at least 18 °C; C requires coldest month above 0 °C and below 18 °C with warmest month at least 10 °C; D requires coldest month at or below 0 °C with warmest month at least 10 °C (the minus-3 °C C/D variant noted later moves this boundary and is not used for worked calls here). Endpoint conventions: thresholds stated as 'at least' include the value, 'below' excludes it. In A climates test f first (driest month at least 60 mm), then m, then the remaining dry-season case w (dry winter; the rarer dry-summer mirror is As). In C and D climates the second letter is tested in this order: s first (driest summer month below 40 mm and below one-third of the wettest winter month), then w (driest winter month below one-tenth of the wettest summer month), then f as the remainder with no dry season. With highly irregular rainfall both the s and w inequalities can hold at once; the s-first order is this unit's stated convention for that overlap, and such a station is a boundary case whose letter should be reported with its deciding months, not as a settled label. In the full system a third letter d marks D climates whose coldest month is below minus 38 degrees (Dfd, Dwd, Dsd), distinct from c; merging d into c is a teaching simplification in this unit, which uses only the summer-heat distinction stated above, so Dfc and Dfd are not separated in worked calls here.",
+     "body": "Köppen's system, refined by Geiger and updated with gridded data by Kottek and by Beck and colleagues, uses five main groups, tested in a fixed order with the dry group first in the Beck et al. version used here. B is dry: annual precipitation P below a temperature-dependent threshold Pth, where Pth = 20T if at least 70 percent of rain falls in the winter half-year, 20T + 280 if at least 70 percent falls in the summer half-year, and 20T + 140 otherwise (T is annual mean temperature in degrees Celsius, Pth in millimetres). Half-years are defined by hemisphere: in the Northern Hemisphere the summer half-year is April to September and the winter half-year October to March; in the Southern Hemisphere the summer half-year is October to March and the winter half-year April to September. For a station on the equator, where neither half-year is thermally distinct, this unit adopts April to September as the summer half-year by convention and reports whether the alternative convention would change the class. Below Pth/2 is desert (BW); at or above Pth/2 and below Pth is steppe (BS). Stations not classed B (annual precipitation at or above the dry threshold Pth) are then classed by temperature: A is tropical, coldest month at least 18 degrees; C is temperate, coldest month between 0 and 18 degrees in the common version (some versions use minus 3); D is continental, coldest month below that boundary with warm summers; E is polar, warmest month below 10 degrees.\n\nSecond letters encode rainfall seasonality: in A climates, f requires a driest month of at least 60 mm, m a driest month of at least 100 - P/25 mm, and w is the remaining dry-winter case; in C and D climates, s is a dry summer (driest summer month below 40 mm and below one-third of the wettest winter month), w a dry winter, and f no dry season. Third letters encode summer heat in C and D climates, and temperature in B climates. Thus Csb is Mediterranean warm-summer, Aw tropical savanna, BWh hot desert, Dfc subarctic and ET tundra.\n\nThe thresholds were chosen partly to match vegetation boundaries, which is why the map resembles a biome map without being one. The second letters used in this unit are: f, no dry season; s, dry summer; w, dry winter; and m, monsoon (in A climates); in B climates the second letter is W for desert and S for steppe. The third letters used in this unit are: a, hot summer (warmest month at least 22 °C); b, warm summer (warmest month below 22 °C with at least four months at or above 10 °C); c, cool summer (warmest month below 22 °C with fewer than four months at or above 10 °C); h, hot arid (annual mean temperature at least 18 °C); and k, cold arid (annual mean temperature below 18 °C).\n\nOrdered decision rules used in this unit, so a station with complete monthly normals gets one class under these conventions: (1) Test B first, as above; a station at or above Pth is not B. (2) Among non-B stations, test E next: warmest month below 10 °C is E, split ET if the warmest month is above 0 °C and EF if it is at or below 0 °C. (3) Otherwise A requires coldest month at least 18 °C; C requires coldest month above 0 °C and below 18 °C with warmest month at least 10 °C; D requires coldest month at or below 0 °C with warmest month at least 10 °C (the minus-3 °C C/D variant noted later moves this boundary and is not used for worked calls here). Endpoint conventions: thresholds stated as 'at least' include the value, 'below' excludes it. In A climates test f first (driest month at least 60 mm), then m, then the remaining dry-season cases by which half-year holds the driest month: w if the driest month falls in the winter half-year, s if it falls in the summer half-year (As, the rarer dry-summer mirror); if the driest value ties across half-years, report both Aw and As as tied under these rules rather than forcing one. In C and D climates the second letter is tested in this order: s first (driest summer month below 40 mm and below one-third of the wettest winter month), then w (driest winter month below one-tenth of the wettest summer month), then f as the remainder with no dry season. With highly irregular rainfall both the s and w inequalities can hold at once; the s-first order is this unit's stated convention for that overlap, and such a station is a boundary case whose letter should be reported with its deciding months, not as a settled label. In the full system a third letter d marks D climates whose coldest month is below minus 38 degrees (Dfd, Dwd, Dsd), distinct from c; merging d into c is a teaching simplification in this unit, which uses only the summer-heat distinction stated above, so Dfc and Dfd are not separated in worked calls here.",
      "sourceRefs": [
       "kottek-koppen",
       "beck-koppen"
@@ -3704,7 +3704,7 @@
     },
     {
      "heading": "Classification in practice: worked comparisons",
-     "body": "Classify by evidence, not memory of the map, using the 1991-2020 normals in the climograph data. Singapore Changi: coldest month 26.8 degrees, so A; driest month February has 105.1 mm, at least the 60 mm Af rule, so Af. Darwin Airport: coldest month July 24.8 degrees, so A; annual rain about 1,827 mm gives an Am threshold of 100 - 1827/25, about 27 mm, but the driest month, July, has 0.0 mm, below that threshold, so Aw, not Am. Perth Airport: annual mean about 18.6 degrees and annual rain about 690 mm, concentrated in winter, so the dry threshold is about 20 x 18.6 = 372 mm and Perth is not B; coldest month July 13.0 degrees gives C; driest summer month December 9.3 mm is below 40 mm and below one-third of the wettest winter month (July 137.1 mm), giving s; warmest month February 24.8 degrees, at least 22, giving a: Csa.\n\nCape Town falls in a Csb cell and Cairo in a BWh cell of the Beck et al. (2023) 1991-2020 classification map; those are map-cell examples cited to that dataset and period, not worked station calls, unlike Singapore, Darwin and Perth above, whose deciding months are quoted. Steppe BSh/BSk fringes deserts where rain rises toward the threshold. Cold winters, warm summers and no dry season give Dfb/Dfc across Canada, Scandinavia and Siberia. Warmest month below 10 degrees gives ET tundra around the Arctic coast and high Andes and Tibetan margins, with EF ice cap in interior Greenland and Antarctica. Each call should cite the deciding months.",
+     "body": "Classify by evidence, not memory of the map, using the 1991-2020 normals in the climograph data. Singapore Changi: coldest month 26.8 degrees, so A; driest month February has 105.1 mm, at least the 60 mm Af rule, so Af. Darwin Airport: coldest month July 24.8 degrees, so A; annual rain about 1,827 mm gives an Am threshold of 100 - 1827/25, about 27 mm, but the driest month, July, has 0.0 mm, below that threshold, so Aw, not Am. Perth Airport: annual mean about 18.6 degrees and annual rain about 690 mm, concentrated in winter, so the dry threshold is about 20 x 18.6 = 372 mm and Perth is not B; coldest month July 13.0 degrees gives C; driest summer month December 9.3 mm is below 40 mm and below one-third of the wettest winter month (July 137.1 mm), giving s; warmest month February 24.8 degrees, at least 22, giving a: Csa.\n\nPublished-map examples must name the dataset, period and place read from the map, and are not worked station calls, unlike Singapore, Darwin and Perth above, whose deciding months are quoted; a city name alone does not identify which map cell was read. Steppe BSh/BSk fringes deserts where rain rises toward the threshold. Cold winters, warm summers and no dry season give Dfb/Dfc across Canada, Scandinavia and Siberia. Warmest month below 10 degrees gives ET tundra around the Arctic coast and high Andes and Tibetan margins, with EF ice cap in interior Greenland and Antarctica. Each call should cite the deciding months.",
      "sourceRefs": [
       "kottek-koppen",
       "wmo-normals",
@@ -3713,7 +3713,7 @@
     },
     {
      "heading": "Common errors",
-     "body": "First, classifying from annual means alone, which erases dry seasons. Second, forgetting hemisphere: a January or February temperature peak in a strongly seasonal station is a southern-hemisphere clue, not an error, but peak month alone never proves hemisphere in the tropics. Third, treating boundaries as physical walls rather than threshold conventions that move with data vintage. Fourth, assuming same letters mean same risk: extremes and variability differ within a class. Fifth, using an old map for present claims without stating its period; Kottek's gridded data centred on the late twentieth century and Beck's Version 2 historical maps run to the 1991-2020 period. Sixth, confusing climate class with biome or with weather: a Csb place can still flood in a wet winter and burn in a dry summer. Quote station, period, and deciding values with every station classification; a class read from a published map instead cites the dataset, its period, and the cell location.",
+     "body": "First, classifying from annual means alone, which erases dry seasons. Second, forgetting hemisphere: a January or February temperature peak in a strongly seasonal station is a southern-hemisphere clue, not an error, but peak month alone never proves hemisphere in the tropics. Third, treating boundaries as physical walls rather than threshold conventions that move with data vintage. Fourth, assuming same letters mean same risk: extremes and variability differ within a class. Fifth, using an old map for present claims without stating its period; Kottek's gridded data centred on the late twentieth century and Beck's Version 2 historical maps run to the 1991-2020 period. Sixth, confusing climate class with biome or with weather: a Csb place can still flood in a wet winter and burn in a dry summer. Quote station, period, and deciding values with every station classification; a class read from a published map instead cites the dataset, its period, and the place whose cell was read.",
      "sourceRefs": [
       "kottek-koppen",
       "beck-koppen"
@@ -3792,13 +3792,13 @@
      "id": "koppen-map",
      "title": "Köppen-Geiger class regions: locator examples by main group",
      "kind": "locator",
-     "claim": "Highlighted countries locate example regions only, and most span several classes: Brazil and Indonesia locate tropical (A) examples, Algeria and Australia dry (B) examples, South Africa and Chile temperate (C) examples including Mediterranean-climate coasts, and Canada and Russia continental (D) and polar (E) examples. No classified grid or country shading is drawn, and a highlight does not assign the whole country to one class.",
+     "claim": "Highlighted countries locate example regions only, and most span several classes: Brazil and Indonesia locate tropical (A) examples, Algeria and Australia dry (B) examples, South Africa and Chile temperate (C) examples including Mediterranean-climate coasts, and Canada and Russia continental (D) and polar (E) examples. No classified grid is drawn; highlighted countries use one uniform locator highlight (not classification-dependent country fills), and a highlight does not assign the whole country to one class.",
      "dataSource": "Reference classification: Beck et al. (2023) Version 2 1-km Köppen-Geiger maps, 1991-2020 historical period (CC BY 4.0); the classified grid is not reproduced as shading in this locator, and classes are not averaged by country. Basemap: Natural Earth 110m.",
-     "license": "Beck et al. (2023) Köppen-Geiger data CC BY 4.0, cited as the reference classification and not reproduced as a grid here; Natural Earth basemap public domain. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap.",
+     "license": "Beck et al. (2023) Köppen-Geiger data CC BY 4.0, cited as the reference classification and not reproduced as a grid here; Natural Earth basemap public domain. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap. No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
      "attribution": "Reference classification: Beck et al. (2023), CC BY 4.0. Basemap: Natural Earth (public domain).",
      "projection": "Equal Earth (equal-area)",
      "normalization": "Locator highlights only; climate class is a property of classified grid cells in the reference dataset, not averaged by country and not encoded by highlight colour. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
-     "classBreaks": "No class breaks and no country shading. Locator examples by main group: A — Brazil, Indonesia; B — Algeria, Australia; C — South Africa, Chile; D and E — Canada, Russia. Countries span multiple classes; the highlight locates an example region, not a country class.",
+     "classBreaks": "No class breaks and no classification-dependent country fills; one uniform locator highlight. Locator examples by main group: A — Brazil, Indonesia; B — Algeria, Australia; C — South Africa, Chile; D and E — Canada, Russia. Countries span multiple classes; the highlight locates an example region, not a country class.",
      "highlightRegions": [
       "Brazil",
       "Indonesia",
@@ -3812,7 +3812,7 @@
      "chartData": [],
      "chartNote": "No country shading is drawn in this locator. The reference dataset (Beck et al. 2023, CC BY 4.0) is a 1-km classified grid; classes belong to grid cells, are not averaged by country, and highlighted countries are locators only.",
      "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
-     "altText": "Köppen-Geiger class regions: locator examples by main group. Highlighted countries locate example regions only, and most span several classes: Brazil and Indonesia locate tropical (A) examples, Algeria and Australia dry (B) examples, South Africa and Chile temperate (C) examples including Mediterranean-climate coasts, and Canada and Russia continental (D) and polar (E) examples. No classified grid or country shading is drawn, and a highlight does not assign the whole country to one class. Highlighted: Brazil, Indonesia, Algeria, Australia, Canada, Russia, South Africa, Chile.",
+     "altText": "Köppen-Geiger class regions: locator examples by main group. Highlighted countries locate example regions only, and most span several classes: Brazil and Indonesia locate tropical (A) examples, Algeria and Australia dry (B) examples, South Africa and Chile temperate (C) examples including Mediterranean-climate coasts, and Canada and Russia continental (D) and polar (E) examples. No classified grid is drawn; highlighted countries use one uniform locator highlight (not classification-dependent country fills), and a highlight does not assign the whole country to one class. Highlighted: Brazil, Indonesia, Algeria, Australia, Canada, Russia, South Africa, Chile.",
      "sourceRefs": [
       "beck-koppen",
       "natural-earth"
@@ -3825,7 +3825,7 @@
      "kind": "chart",
      "claim": "Monthly 1991-2020 normals for three stations: Singapore (Af) rains in every month, Darwin (Aw) has a sharp dry winter, and Perth (Csa) has winter rain and a dry summer. Each chart value gives monthly rainfall and the monthly mean temperature for that month.",
      "dataSource": "1991-2020 monthly station normals: Singapore Changi (Meteorological Service Singapore), Darwin Airport and Perth Airport (Australian Bureau of Meteorology), via WMO World Weather Information Service and national normals publications. Three station panels in calendar-month order (January to December): monthly rainfall as bars (millimetres, left axis) and monthly mean temperature as a line (degrees Celsius, right axis), each axis labelled with its unit; temperature values are stored numerically as temperatureC and also stated in each unit label.",
-     "license": "Cited station normals: WMO World Weather Information Service climatological information (1991-2020 station normals published by national meteorological services); credit WMO and the originating service for each station (Singapore, Australia). Original chart of factual station-normal values; no WMO or national-service artwork or figure is reproduced, and each value is credited to the originating service named for that station. Factual values are credited to WMO and the originating service named for each station; no licence for the underlying station values is asserted in this course, and reuse beyond it requires checking the originating service terms. No redistribution licence for the original artwork is granted by this record.",
+     "license": "Cited station normals: WMO World Weather Information Service climatological information (1991-2020 station normals published by national meteorological services); credit WMO and the originating service for each station (Singapore, Australia). Original chart of factual station-normal values; no WMO or national-service artwork or figure is reproduced, and each value is credited to the originating service named for that station. Factual values are credited to WMO and the originating service named for each station; the underlying station values remain credited to WMO and the originating service named for each station. No redistribution licence for the original artwork is granted by this record.",
      "attribution": "Data: Meteorological Service Singapore (Singapore Changi) and Australian Bureau of Meteorology (Darwin Airport, Perth Airport), via WMO; each originating service credited here.",
      "projection": "Not applicable (chart; no map projection)",
      "normalization": "Monthly mean rainfall in millimetres and monthly mean temperature in degrees Celsius for named stations, 1991-2020 normals; not area or per-capita values",
@@ -4182,7 +4182,7 @@
       "Rain evenly all year",
       "Wet summers, dry winters",
       "Dry summers, wet winters",
-      "No rain in any month"
+      "Rain concentrated in summer months"
      ],
      "answerIndex": 2,
      "explanation": "Mediterranean Csa/Csb seasonality.",
@@ -4228,13 +4228,13 @@
     {
      "question": "A valid criticism of Köppen-Geiger is what?",
      "options": [
-      "It ignores rainfall seasonality entirely",
+      "It uses rainfall seasonality but not temperature",
       "Hard thresholds hide gradual transitions",
       "It uses daily extremes, ignoring monthly means",
-      "It maps only coastal stations worldwide"
+      "It classifies stations but not gridded map cells"
      ],
      "answerIndex": 1,
-     "explanation": "Gradual climatic change becomes artificial lines at fixed thresholds. The system is built on monthly means, so a criticism claiming it ignores them misstates how it works.",
+     "explanation": "Gradual climatic change becomes artificial lines at fixed thresholds. The system is built on monthly means and rainfall seasonality, so criticisms claiming it ignores them misstate how it works.",
      "claimRef": "climate-classification-climographs:critics-thresholds-transitions-and-what-is-missing",
      "sourceRefs": [
       "kottek-koppen",
@@ -4319,21 +4319,21 @@
     },
     {
      "id": "aguado-burt",
-     "citation": "Aguado & Burt, Understanding Weather and Climate, 7th ed., Pearson, 2014 (2021 update)",
+     "citation": "Aguado & Burt, Understanding Weather and Climate, 7th ed., Pearson, 2014",
      "locator": "Chapter 15 (Earth's Climates), Understanding Weather and Climate",
-     "vintage": "2014 edition with 2021 update; station magnitudes from WMO 1991-2020 normals where quoted"
+     "vintage": "2014 edition; station magnitudes from WMO 1991-2020 normals where quoted"
     },
     {
      "id": "wmo-normals",
      "citation": "World Meteorological Organization, World Weather Information Service climatological information: 1991-2020 station normals as published by national meteorological services.",
-     "locator": "WMO World Weather Information Service climatological information: 1991-2020 monthly/annual station normals for the stations named in the figure, credited to WMO and to the originating national meteorological service for each station; station identifiers and record URLs are not recorded in the source content",
+     "locator": "WMO World Weather Information Service climatological information: 1991-2020 monthly/annual station normals for the stations named in the figure, credited to WMO and to the originating national meteorological service for each station",
      "vintage": "1991-2020 normals"
     },
     {
      "id": "natural-earth",
      "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
      "locator": "Admin 0 Countries basemap.",
-     "vintage": "Public domain terms; basemap edition not recorded in the source content, so no version number is cited."
+     "vintage": "Public domain. Dataset version not recorded in the source record (see boundary note)."
     },
     {
      "id": "thornthwaite-1948",
@@ -4574,7 +4574,7 @@
      "kind": "locator",
      "claim": "Mediterranean Basin, California, central Chile, Western Cape, and southwestern Australia.",
      "dataSource": "Beck et al. (2023) Köppen-Geiger classes (1991-2020 historical period, 1-km grid) used to identify Csa/Csb regions, shown as country locators; Natural Earth 110m basemap. The mapped extent of the Mediterranean climate class itself is not coloured",
-     "license": "CC BY 4.0 (Beck et al. 2023, Scientific Data); Natural Earth basemap public domain. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap.",
+     "license": "CC BY 4.0 (Beck et al. 2023, Scientific Data); Natural Earth basemap public domain. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap. No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
      "attribution": "Climate-class identification: Beck et al. (2023), CC BY 4.0. Basemap: Natural Earth (public domain).",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
      "normalization": "Categorical country highlights only; the area of Csa/Csb climate within each country is not encoded. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
@@ -4862,9 +4862,9 @@
     },
     {
      "id": "aguado-burt",
-     "citation": "Aguado & Burt, Understanding Weather and Climate, 7th ed., Pearson, 2014 (2021 update)",
+     "citation": "Aguado & Burt, Understanding Weather and Climate, 7th ed., Pearson, 2014",
      "locator": "Chapter 15 (Earth's Climates), Understanding Weather and Climate",
-     "vintage": "2014 edition with 2021 update; station magnitudes from WMO 1991-2020 normals where quoted"
+     "vintage": "2014 edition; station magnitudes from WMO 1991-2020 normals where quoted"
     },
     {
      "id": "wmo-normals",
@@ -4882,7 +4882,7 @@
      "id": "natural-earth",
      "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
      "locator": "Admin 0 Countries basemap.",
-     "vintage": "Public domain terms; basemap edition not recorded in the source content, so no version number is cited."
+     "vintage": "Public domain. Dataset version not recorded in the source record (see boundary note)."
     }
    ],
    "lecture": {

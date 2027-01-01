@@ -506,7 +506,7 @@
     {
      "id": "nijman-2020",
      "citation": "Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
-     "locator": "Europe realm chapters: subregions, urban systems, transition geographies; general regional context only, not post-2020 events or current statistics (no chapter or page locator is recorded)",
+     "locator": "Europe realm chapters: subregions, urban systems, transition geographies; general regional context only, not post-2020 events or current statistics",
      "vintage": "2020 edition"
     },
     {
@@ -1164,7 +1164,7 @@
     {
      "id": "nijman-2020",
      "citation": "Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
-     "locator": "Europe realm chapters: subregions, urban systems, transition geographies; general regional context only, not post-2020 events or current statistics (no chapter or page locator is recorded)",
+     "locator": "Europe realm chapters: subregions, urban systems, transition geographies; general regional context only, not post-2020 events or current statistics",
      "vintage": "2020 edition"
     },
     {
@@ -1499,7 +1499,7 @@
      ],
      "claim": "Highlighted places are locators only: France, United Kingdom, Ireland. Charted values are France population (approx.), United Kingdom population (approx.), Ireland population (approx.). Context from the text, not drawn: Three capital-dominated systems with different secondary-city networks.",
      "sourceRef": "eurostat-pop-2025",
-     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Plotted values: Eurostat (2025) Population on 1 January by age and sex, dataset demo_pjan.; United Nations Department of Economic and Social Affairs, Population Division (2024) World Population Prospects 2024.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Plotted values: Eurostat (2025) Population on 1 January by age and sex, dataset demo_pjan; United Nations Department of Economic and Social Affairs, Population Division (2024) World Population Prospects 2024.",
      "license": "Geometry: Natural Earth 110m Admin 0 Countries, public domain; Data (eurostat-pop-2025): reuse authorised with acknowledgement under Commission Decision 2011/833/EU; Data (un-wpp-2024): CC BY 3.0 IGO; Boundary overlay (dashed schematic lines, hatching and Crimea fill override where in frame): original schematic geometry drawn for this course, no third-party licence.",
      "attribution": "Made with Natural Earth (public domain). Data: Eurostat (2025) Population on 1 January by age and sex, dataset demo_pjan; United Nations Department of Economic and Social Affairs, Population Division (2024) World Population Prospects 2024. Boundary overlay geometry is course-drawn original work. Boundaries and names do not imply endorsement.",
      "projection": "Europe Albers Equal Area (equal-area) (standard parallels and central meridian derived from the highlighted extent, stated in the caption)",
@@ -1699,8 +1699,8 @@
     {
      "question": "After Brexit, checks on goods were placed mainly:",
      "options": [
-      "At every French Channel port and ferry terminal only",
-      "Nowhere at all, because the trading rules stayed identical",
+      "At French Channel ports and ferry terminals",
+      "At Irish ports under the withdrawal agreement",
       "Between Great Britain and Northern Ireland, at ports",
       "Along the land border between Ireland and Northern Ireland"
      ],
@@ -1733,10 +1733,10 @@
     {
      "question": "Devolution since 1999 means Scotland, Wales and Northern Ireland:",
      "options": [
-      "Left the United Kingdom entirely after referendums",
-      "Use the euro as their everyday currency in all shops",
+      "Left the United Kingdom after referendums",
+      "Use the euro as their everyday currency",
       "Have their own governments for many devolved services",
-      "No longer send any elected members to Westminster"
+      "Send elected members to Westminster in smaller numbers"
      ],
      "answerIndex": 2,
      "explanation": "Health, education and planning diverge under devolved governments within the UK.",
@@ -1821,7 +1821,7 @@
     {
      "id": "nijman-2020",
      "citation": "Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
-     "locator": "Europe realm chapters: subregions, urban systems, transition geographies; general regional context only, not post-2020 events or current statistics (no chapter or page locator is recorded)",
+     "locator": "Europe realm chapters: subregions, urban systems, transition geographies; general regional context only, not post-2020 events or current statistics",
      "vintage": "2020 edition"
     },
     {
@@ -2318,10 +2318,10 @@
     {
      "question": "Mediterranean climate in Iberia and Italy means rain falls mainly:",
      "options": [
-      "In summer thunderstorms inland only",
+      "In summer thunderstorms inland and over the mountains",
       "Evenly through the year",
       "In winter, with hot dry summers",
-      "Only on the highest mountains"
+      "On the highest mountains"
      ],
      "answerIndex": 2,
      "explanation": "Winter rain and summer drought force storage and transfers for summer demand.",
@@ -2384,8 +2384,8 @@
     {
      "question": "Tourism coasts strain local systems chiefly through:",
      "options": [
-      "Loss of all agricultural land to hotel development",
-      "Permanent population growth in every coastal municipality",
+      "Loss of agricultural land to hotel development",
+      "Permanent population growth in coastal municipalities",
       "Winter heating demand peaks in mountain resorts",
       "Seasonal water, waste, housing and transport pressure"
      ],
@@ -2485,7 +2485,7 @@
     {
      "id": "nijman-2020",
      "citation": "Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
-     "locator": "Europe realm chapters: subregions, urban systems, transition geographies; general regional context only, not post-2020 events or current statistics (no chapter or page locator is recorded)",
+     "locator": "Europe realm chapters: subregions, urban systems, transition geographies; general regional context only, not post-2020 events or current statistics",
      "vintage": "2020 edition"
     },
     {
@@ -2839,7 +2839,7 @@
      ],
      "claim": "Highlighted places are locators only: Slovenia, Croatia, Bosnia and Herzegovina, Serbia, Montenegro, Albania, North Macedonia, Bulgaria, Greece. Charted values are Greece population (approx.), Serbia population (approx.), Bulgaria population (approx.), Croatia population (approx.). Context from the text, not drawn: Mountain ranges fragment settlement; corridors and coasts concentrate it.",
      "sourceRef": "eurostat-pop-2025",
-     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Plotted values: Eurostat (2025) Population on 1 January by age and sex, dataset demo_pjan.; United Nations Department of Economic and Social Affairs, Population Division (2024) World Population Prospects 2024.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Plotted values: Eurostat (2025) Population on 1 January by age and sex, dataset demo_pjan; United Nations Department of Economic and Social Affairs, Population Division (2024) World Population Prospects 2024.",
      "license": "Geometry: Natural Earth 110m Admin 0 Countries, public domain; Data (eurostat-pop-2025): reuse authorised with acknowledgement under Commission Decision 2011/833/EU; Data (un-wpp-2024): CC BY 3.0 IGO; Boundary overlay (dashed schematic lines, hatching and Crimea fill override where in frame): original schematic geometry drawn for this course, no third-party licence.",
      "attribution": "Made with Natural Earth (public domain). Data: Eurostat (2025) Population on 1 January by age and sex, dataset demo_pjan; United Nations Department of Economic and Social Affairs, Population Division (2024) World Population Prospects 2024. Boundary overlay geometry is course-drawn original work. Boundaries and names do not imply endorsement.",
      "projection": "Europe Albers Equal Area (equal-area) (standard parallels and central meridian derived from the highlighted extent, stated in the caption)",
@@ -2867,7 +2867,7 @@
     },
     {
      "id": "greece-aegean-islands",
-     "title": "Greece and Aegean neighbours: Greece population and Ireland comparator (locator and chart)",
+     "title": "Greece and Aegean neighbours: Greece and Bulgaria populations (locator and chart)",
      "kind": "locator",
      "highlightRegions": [
       "Greece",
@@ -2884,19 +2884,19 @@
        "sourceRef": "eurostat-pop-2025"
       },
       {
-       "label": "Ireland population (approx., comparator)",
-       "value": 5.3,
+       "label": "Bulgaria population (approx.)",
+       "value": 6.8,
        "unit": "million people (2024)",
        "sourceRef": "un-wpp-2024"
       }
      ],
-     "claim": "Highlighted places are locators only: Greece, Türkiye, Bulgaria, North Macedonia, Albania. Charted values are Greece population (approx.), Ireland population (approx., comparator). Comparator values are chart-only comparisons; a comparator place is located on the locator only if it is named in the highlighted list.",
+     "claim": "Highlighted places are locators only: Greece, Türkiye, Bulgaria, North Macedonia, Albania. Charted values are Greece population (approx.), Bulgaria population (approx.).",
      "sourceRef": "eurostat-pop-2025",
-     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Plotted values: Eurostat (2025) Population on 1 January by age and sex, dataset demo_pjan.; United Nations Department of Economic and Social Affairs, Population Division (2024) World Population Prospects 2024.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Plotted values: Eurostat (2025) Population on 1 January by age and sex, dataset demo_pjan; United Nations Department of Economic and Social Affairs, Population Division (2024) World Population Prospects 2024.",
      "license": "Geometry: Natural Earth 110m Admin 0 Countries, public domain; Data (eurostat-pop-2025): reuse authorised with acknowledgement under Commission Decision 2011/833/EU; Data (un-wpp-2024): CC BY 3.0 IGO; Boundary overlay (dashed schematic lines, hatching and Crimea fill override where in frame): original schematic geometry drawn for this course, no third-party licence.",
      "attribution": "Made with Natural Earth (public domain). Data: Eurostat (2025) Population on 1 January by age and sex, dataset demo_pjan; United Nations Department of Economic and Social Affairs, Population Division (2024) World Population Prospects 2024. Boundary overlay geometry is course-drawn original work. Boundaries and names do not imply endorsement.",
      "projection": "Europe Albers Equal Area (equal-area) (standard parallels and central meridian derived from the highlighted extent, stated in the caption)",
-     "normalization": "National totals or shares as labelled; definitions and years as labelled for each place. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and the chart shows labelled values only.",
+     "normalization": "Greece is a 1 January 2025 Eurostat usual-resident count and Bulgaria a 2024 national estimate; definitions and years differ as labelled, so bar lengths support scale only, not an exact ratio. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and the chart shows labelled values only.",
      "classBreaks": "None — no classified quantitative variable",
      "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
@@ -2912,7 +2912,7 @@
       "North Macedonia": "North Macedonia",
       "Bulgaria": "Bulgaria"
      },
-     "altText": "Greece and Aegean neighbours: Greece population and Ireland comparator (locator and chart). Highlighted: Greece, Türkiye, Bulgaria, North Macedonia, Albania. Chart values — Greece population (approx.) 10.4 million usual residents (1 January 2025, Eurostat); Ireland population (approx., comparator) 5.3 million people (2024). Claim: Highlighted places are locators only: Greece, Türkiye, Bulgaria, North Macedonia, Albania. Charted values are Greece population (approx.), Ireland population (approx., comparator). Comparator values are chart-only comparisons; a comparator place is located on the locator only if it is named in the highlighted list. Direct labels, not colour alone, identify highlighted places."
+     "altText": "Greece and Aegean neighbours: Greece and Bulgaria populations (locator and chart). Highlighted: Greece, Türkiye, Bulgaria, North Macedonia, Albania. Chart values — Greece population (approx.) 10.4 million usual residents (1 January 2025, Eurostat); Bulgaria population (approx.) 6.8 million people (2024). Claim: Highlighted places are locators only: Greece, Türkiye, Bulgaria, North Macedonia, Albania. Charted values are Greece population (approx.), Bulgaria population (approx.). Direct labels, not colour alone, identify highlighted places."
     }
    ],
    "cards": [
@@ -2994,7 +2994,7 @@
      "options": [
       "Coasts, transport corridors and capital-city basins",
       "High mountain villages above the main valleys",
-      "Karst poljes without reliable water supplies or roads",
+      "Karst poljes with thin soils and seasonal water",
       "Island interiors away from ports and harbours"
      ],
      "answerIndex": 0,
@@ -3026,8 +3026,8 @@
      "question": "Bosna i Hercegovina (Bosnia and Herzegovina) is governed under:",
      "options": [
       "A single centralised presidency ruling the whole state",
-      "Direct administration by the European Union and its agencies",
-      "The Dayton settlement's two entities and shared institutions",
+      "Direct administration by the European Union",
+      "The Dayton settlement’s two entities and shared institutions",
       "The Prespa Agreement signed with North Macedonia in 2018"
      ],
      "answerIndex": 2,
@@ -3091,9 +3091,9 @@
     {
      "question": "Karst landscapes complicate water supply because:",
      "options": [
-      "Seawater floods every inland basin at high tide",
-      "Glaciers block all the main valleys and river gorges",
-      "Rainfall is evenly spread through every season of the year",
+      "Seawater floods inland basins at high tide",
+      "Glaciers block valleys and river gorges",
+      "Rainfall spreads evenly through the year and across basins",
       "Rivers sink into poljes; springs return groundwater"
      ],
      "answerIndex": 3,
@@ -3161,7 +3161,7 @@
     {
      "id": "nijman-2020",
      "citation": "Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
-     "locator": "Europe realm chapters: subregions, urban systems, transition geographies; general regional context only, not post-2020 events or current statistics (no chapter or page locator is recorded)",
+     "locator": "Europe realm chapters: subregions, urban systems, transition geographies; general regional context only, not post-2020 events or current statistics",
      "vintage": "2020 edition"
     },
     {
@@ -3377,7 +3377,7 @@
     },
     {
      "heading": "Transition: shock, restructuring and winners",
-     "body": "After 1989, price liberalisation, privatisation and trade reorientation collapsed output and employment in heavy industry and state farms, then rebuilt economies around foreign direct investment. German, Korean and other carmakers and suppliers built plants in western Poland, Czechia, Slovakia — among the world's highest car production per capita — and Hungary, drawn by skilled labour, lower wages and European Union market access after 2004 accession. Capitals Warszawa (Warsaw), Praha (Prague), Bratislava, Budapest and București (Bucharest) agglomerated finance, services and headquarters, while eastern Poland, eastern Slovakia, north-eastern Hungary and much of rural Romania lagged, a west–east gradient inside each state, with capital regions and industrial regions as exceptions; no dated regional income figure is charted in this unit, so that gradient is stated qualitatively from Eurostat NUTS-2 GDP per capita in purchasing-power standards (2025 release, reference year per indicator) rather than as a dated value.\n\nEmigration to western Europe, then partial return and immigration from Ukraine and Asia, reshaped labour markets. Transition's geography is thus a sorting: corridor and capital places integrated into European production networks, peripheral places supplied labour.",
+     "body": "After 1989, price liberalisation, privatisation and trade reorientation collapsed output and employment in heavy industry and state farms, then rebuilt economies around foreign direct investment. German, Korean and other carmakers and suppliers built plants in western Poland, Czechia, Slovakia — among the world's highest car production per capita — and Hungary, drawn by skilled labour, lower wages and European Union market access after 2004 accession. Capitals Warszawa (Warsaw), Praha (Prague), Bratislava, Budapest and București (Bucharest) agglomerated finance, services and headquarters, while eastern Poland, eastern Slovakia, north-eastern Hungary and much of rural Romania lagged, a west–east gradient inside each state, with capital regions and industrial regions as exceptions; that gradient is stated qualitatively from Eurostat NUTS-2 GDP per capita in purchasing-power standards (2025 release, reference year per indicator).\n\nEmigration to western Europe, then partial return and immigration from Ukraine and Asia, reshaped labour markets. Transition's geography is thus a sorting: corridor and capital places integrated into European production networks, peripheral places supplied labour.",
      "sourceRefs": [
       "eurostat-2025",
       "world-bank-wdi"
@@ -3385,7 +3385,7 @@
     },
     {
      "heading": "Coal, steel and the energy bargain",
-     "body": "Silesia (Śląsk), straddling Poland and Czechia, remains a coal and steel region whose mines employ tens of thousands and whose politics shape national energy policy; Poland generates a large share of electricity from coal, Czechia and Romania mix coal, nuclear and hydro, Slovakia and Hungary rely heavily on nuclear plants of Soviet design, and Romania adds Black Sea gas. European Union climate policy, carbon prices and air-pollution deaths press for closure, while post-2022 energy-security concerns complicated the timing of capacity closure; no terminal, interconnector or Russian-supply change is quantified in the sources cited here. Just-transition funds target Silesian and Romanian coal regions, but replacement jobs rarely match mining wages or locations. The corridor's energy geography therefore joins climate, security and regional inequality in one bargain, assessed in the IPCC Europe chapter as a mitigation challenge concentrated in coal regions.",
+     "body": "Silesia (Śląsk), straddling Poland and Czechia, remains a coal and steel region whose mines employ tens of thousands and whose politics shape national energy policy; Poland generates a large share of electricity from coal, Czechia and Romania mix coal, nuclear and hydro, Slovakia and Hungary rely heavily on nuclear plants of Soviet design, and Romania adds Black Sea gas. European Union climate policy, carbon prices and air-pollution deaths press for closure, while post-2022 energy-security concerns complicated the timing of capacity closure. Just-transition funds target Silesian and Romanian coal regions, but replacement jobs rarely match mining wages or locations. The corridor's energy geography therefore joins climate, security and regional inequality in one bargain, assessed in the IPCC Europe chapter as a mitigation challenge concentrated in coal regions.",
      "sourceRefs": [
       "ipcc-ar6-europe",
       "eurostat-2025",
@@ -3535,7 +3535,7 @@
      ],
      "claim": "Highlighted places are locators only: Poland, Czechia, Slovakia, Hungary, Romania, Ukraine, Belarus, Moldova. Charted values are Poland population (approx.), Romania population (approx.), Czechia population (approx.), Hungary population (approx.). Charted values are Poland population (approx.), Romania population (approx.), Czechia population (approx.), Hungary population (approx.). National populations are charted; motorway, railway and freight links are described in prose, not drawn as flow lines.",
      "sourceRef": "un-wpp-2024",
-     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Plotted values: United Nations Department of Economic and Social Affairs, Population Division (2024) World Population Prospects 2024.; Eurostat (2025) Population on 1 January by age and sex, dataset demo_pjan.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Plotted values: United Nations Department of Economic and Social Affairs, Population Division (2024) World Population Prospects 2024; Eurostat (2025) Population on 1 January by age and sex, dataset demo_pjan.",
      "license": "Geometry: Natural Earth 110m Admin 0 Countries, public domain; Data (un-wpp-2024): CC BY 3.0 IGO; Data (eurostat-pop-2025): reuse authorised with acknowledgement under Commission Decision 2011/833/EU; Boundary overlay (dashed schematic lines, hatching and Crimea fill override where in frame): original schematic geometry drawn for this course, no third-party licence.",
      "attribution": "Made with Natural Earth (public domain). Data: United Nations Department of Economic and Social Affairs, Population Division (2024) World Population Prospects 2024; Eurostat (2025) Population on 1 January by age and sex, dataset demo_pjan. Boundary overlay geometry is course-drawn original work. Boundaries and names do not imply endorsement.",
      "projection": "Europe Albers Equal Area (equal-area) (standard parallels and central meridian derived from the highlighted extent, stated in the caption)",
@@ -3562,7 +3562,7 @@
     },
     {
      "id": "silesia-coal-region",
-     "title": "Poland and neighbours: Poland hard-coal production — single labelled value, no comparison series (locator and chart)",
+     "title": "Poland and neighbours: Poland hard-coal production stated value (locator)",
      "kind": "locator",
      "highlightRegions": [
       "Poland",
@@ -3570,21 +3570,14 @@
       "Slovakia",
       "Germany"
      ],
-     "chartData": [
-      {
-       "label": "Poland hard-coal production, order of magnitude",
-       "value": 48,
-       "unit": "million tonnes (2023, approx.)",
-       "sourceRef": "eurostat-2025"
-      }
-     ],
-     "claim": "Highlighted places are locators only: Poland, Czechia, Slovakia, Germany. Charted values are Poland hard-coal production, order of magnitude. This is a single labelled value with no comparison series; do not read bar length as a comparison. Context from the text, not drawn: Coal dependence concentrates climate, security and regional-inequality bargains.",
+     "chartData": [],
+     "claim": "Highlighted places are locators only: Poland, Czechia, Slovakia, Germany. No chart series is plotted; the values named in the title are stated in the note, not drawn as bars. Context from the text, not drawn: Coal dependence concentrates climate, security and regional-inequality bargains.",
      "sourceRef": "eurostat-2025",
-     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Plotted values: Eurostat (2025) Eurostat database and regional statistics (NUTS regions). Stated values in chart note: United Nations Department of Economic and Social Affairs, Population Division (2024) World Population Prospects 2024.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Stated values: Eurostat (2025) Eurostat database and regional statistics (NUTS regions). Stated values in chart note: United Nations Department of Economic and Social Affairs, Population Division (2024) World Population Prospects 2024.",
      "license": "Geometry: Natural Earth 110m Admin 0 Countries, public domain; Data (eurostat-2025): reuse authorised with acknowledgement under Commission Decision 2011/833/EU; Data (un-wpp-2024): CC BY 3.0 IGO; Boundary overlay (dashed schematic lines, hatching and Crimea fill override where in frame): original schematic geometry drawn for this course, no third-party licence.",
      "attribution": "Made with Natural Earth (public domain). Data: Eurostat (2025) Eurostat database and regional statistics (NUTS regions); United Nations Department of Economic and Social Affairs, Population Division (2024) World Population Prospects 2024. Boundary overlay geometry is course-drawn original work. Boundaries and names do not imply endorsement.",
      "projection": "Europe Albers Equal Area (equal-area) (standard parallels and central meridian derived from the highlighted extent, stated in the caption)",
-     "normalization": "The highlights locate Poland, Czechia, Slovakia and Germany as national context only; they do not locate Silesia, for which no regional geometry is supplied. The single charted value is Poland hard-coal production as an order of magnitude, with no comparison series. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and the chart shows labelled values only.",
+     "normalization": "The highlights locate Poland, Czechia, Slovakia and Germany as national context only; they do not locate Silesia, for which no regional geometry is supplied. Poland hard-coal production is stated as an order of magnitude in the note. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and no chart series is plotted.",
      "classBreaks": "None — no classified quantitative variable",
      "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
@@ -3599,8 +3592,8 @@
       "Slovakia": "Slovakia",
       "Germany": "Germany"
      },
-     "altText": "Poland and neighbours: Poland hard-coal production — single labelled value, no comparison series (locator and chart). Highlighted: Poland, Czechia, Slovakia, Germany. Chart values — Poland hard-coal production, order of magnitude 48 million tonnes (2023, approx.). Claim: Highlighted places are locators only: Poland, Czechia, Slovakia, Germany. Charted values are Poland hard-coal production, order of magnitude. This is a single labelled value with no comparison series; do not read bar length as a comparison. Context from the text, not drawn: Coal dependence concentrates climate, security and regional-inequality bargains. Chart note: Also stated (not plotted on the chart scale): Slovakia population (approx.) 5.4 million people (2024) (source: un-wpp-2024). Direct labels, not colour alone, identify highlighted places.",
-     "chartNote": "Also stated (not plotted on the chart scale): Slovakia population (approx.) 5.4 million people (2024) (source: un-wpp-2024)."
+     "altText": "Poland and neighbours: Poland hard-coal production stated value (locator). Highlighted: Poland, Czechia, Slovakia, Germany. Stated values — Poland hard-coal production, order of magnitude 48 million tonnes (2023, approx.) (source: eurostat-2025). Claim: Highlighted places are locators only: Poland, Czechia, Slovakia, Germany. No chart series is plotted; the values named in the title are stated in the note, not drawn as bars. Context from the text, not drawn: Coal dependence concentrates climate, security and regional-inequality bargains. Stated values (not plotted): Poland hard-coal production, order of magnitude 48 million tonnes (2023, approx.) (source: eurostat-2025). Also stated: Slovakia population (approx.) 5.4 million people (2024) (source: un-wpp-2024). Direct labels, not colour alone, identify highlighted places.",
+     "chartNote": "Stated values (not plotted): Poland hard-coal production, order of magnitude 48 million tonnes (2023, approx.) (source: eurostat-2025). Also stated: Slovakia population (approx.) 5.4 million people (2024) (source: un-wpp-2024)."
     }
    ],
    "cards": [
@@ -3683,7 +3676,7 @@
       "Membership of a single currency zone across the corridor",
       "Abundant local oil fields supplying cheap energy",
       "Skilled labour, lower wages and EU market access",
-      "A shortage of skilled industrial labour in the plant towns"
+      "A shortage of skilled industrial labour in plant towns"
      ],
      "answerIndex": 2,
      "explanation": "Investment followed skills, costs and access to German and EU markets.",
@@ -3730,10 +3723,10 @@
     {
      "question": "After 2022, Poland's corridor role expanded to include:",
      "options": [
-      "Ending coal use immediately across every Polish region",
+      "Ending coal use across Polish regions",
       "Leaving the European Union and its single market",
       "Hosting large numbers of refugees from Ukraine",
-      "Closing all eastern border crossing points to refugees"
+      "Closing eastern border crossing points to refugees"
      ],
      "answerIndex": 2,
      "explanation": "Millions crossed from Ukraine and many settled in Poland and neighbouring states, as UNHCR reporting records.",
@@ -3852,7 +3845,7 @@
     {
      "id": "nijman-2020",
      "citation": "Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
-     "locator": "Europe realm chapters: subregions, urban systems, transition geographies; general regional context only, not post-2020 events or current statistics (no chapter or page locator is recorded)",
+     "locator": "Europe realm chapters: subregions, urban systems, transition geographies; general regional context only, not post-2020 events or current statistics",
      "vintage": "2020 edition"
     },
     {
@@ -3989,7 +3982,7 @@
        "heading": "Coal, steel and the energy bargain",
        "bullets": [
         "Silesia (Śląsk), straddling Poland and Czechia, remains a coal and steel region whose mines employ tens of thousands and whose politics shape national energy policy; Poland generates a large share of electricity from coal, Czechia and Romania mix coal, nuclear and hydro, Slovakia and Hungary rely heavily on nuclear plants of Soviet design, and Romania adds Black Sea gas.",
-        "European Union climate policy, carbon prices and air-pollution deaths press for closure, while post-2022 energy-security concerns complicated the timing of capacity closure; no terminal, interconnector or Russian-supply change is quantified in the sources cited here."
+        "European Union climate policy, carbon prices and air-pollution deaths press for closure, while post-2022 energy-security concerns complicated the timing of capacity closure."
        ]
       },
       {
@@ -4097,7 +4090,7 @@
     },
     {
      "heading": "Common errors: breadbasket romance, one Slavic east, frozen front lines",
-     "body": "Three errors recur. First, breadbasket romance: chernozem fertility coexists with drought, mined fields, labour shortage and export blockades, so potential is not supply. Second, treating the four states as one 'Slavic east': Moldova's Romanian language, Belarus' state economy, Ukraine's westward reorientation and Russia's imperial scale differ fundamentally. Third, mapping war as a fixed line: control, displacement, port access and power supply change, and any map must carry a date, a source and attribution for claims, which is why this course dates its boundaries and dashes its claim lines. A careful account separates recognised boundaries, claimed annexations and areas of control, attributes each, and states the vintage of every population and harvest figure.",
+     "body": "Three errors recur. First, breadbasket romance: chernozem fertility coexists with drought, mined fields, labour shortage and export blockades, so potential is not supply. Second, treating the four states as one 'Slavic east': Moldova's Romanian language, Belarus' state economy, Ukraine's westward reorientation and Russia's imperial scale differ fundamentally. Third, mapping war as a fixed line: control, displacement, port access and power supply change, and any map must carry a date, a source and attribution for claims, recognised boundaries, dashed schematic claim lines and areas of control are different objects. A careful account separates recognised boundaries, claimed annexations and areas of control, attributes each, and dates every population and harvest figure.",
      "sourceRefs": [
       "unga-ukraine-resolutions",
       "nijman-2020"
@@ -4235,7 +4228,7 @@
     },
     {
      "id": "ukraine-boundaries-claims",
-     "title": "Ukraine and neighbours: recognised boundary, dashed schematic lines for Crimea and Donbas only, and Ukraine population (locator and chart)",
+     "title": "Ukraine and neighbours: recognised boundary, dashed schematic lines for Crimea and Donbas only, Ukraine population and Poland comparator (locator and chart)",
      "kind": "locator",
      "highlightRegions": [
       "Ukraine",
@@ -4263,7 +4256,7 @@
      ],
      "claim": "Highlighted places are locators only: Ukraine, Russia, Belarus, Moldova, Poland, Romania, Hungary, Slovakia. Charted values are Ukraine population (approx.), Poland population (approx., comparator). Comparator values are chart-only comparisons; a comparator place is located on the locator only if it is named in the highlighted list. Context from the text, not drawn: Russia claimed annexation of Donetsk, Luhansk, Kherson and Zaporizhzhia oblasts in September 2022; Ukraine and most United Nations member states do not recognise those claims. Dashed schematic lines separate Crimea and the Donbas oblasts inside Ukraine's recognised boundary, with no separate lines for Kherson or Zaporizhzhia.",
      "sourceRef": "un-wpp-2024",
-     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Plotted values: United Nations Department of Economic and Social Affairs, Population Division (2024) World Population Prospects 2024. Stated values in chart note: World Bank (2025) World Development Indicators.; Food and Agriculture Organization of the United Nations (2024) FAOSTAT crops and trade statistics.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Plotted values: United Nations Department of Economic and Social Affairs, Population Division (2024) World Population Prospects 2024. Stated values in chart note: World Bank (2025) World Development Indicators; Food and Agriculture Organization of the United Nations (2024) FAOSTAT crops and trade statistics.",
      "license": "Geometry: Natural Earth 110m Admin 0 Countries, public domain; Data (un-wpp-2024): CC BY 3.0 IGO; Data (world-bank-wdi): CC BY 4.0; Data (fao-wheat-2024): values cited as facts with attribution; Boundary overlay (dashed schematic lines, hatching and Crimea fill override where in frame): original schematic geometry drawn for this course, no third-party licence.",
      "attribution": "Made with Natural Earth (public domain). Data: United Nations Department of Economic and Social Affairs, Population Division (2024) World Population Prospects 2024; World Bank (2025) World Development Indicators; Food and Agriculture Organization of the United Nations (2024) FAOSTAT crops and trade statistics. Boundary overlay geometry is course-drawn original work. Boundaries and names do not imply endorsement.",
      "projection": "Europe Albers Equal Area (equal-area) (standard parallels and central meridian derived from the highlighted extent, stated in the caption)",
@@ -4287,7 +4280,7 @@
       "Hungary": "Hungary",
       "Slovakia": "Slovakia"
      },
-     "altText": "Ukraine and neighbours: recognised boundary, dashed schematic lines for Crimea and Donbas only, and Ukraine population (locator and chart). Highlighted: Ukraine, Russia, Belarus, Moldova, Poland, Romania, Hungary, Slovakia. Chart values — Ukraine population (approx.) 37.4 million people (2024); Poland population (approx., comparator) 38.0 million people (2024). Claim: Highlighted places are locators only: Ukraine, Russia, Belarus, Moldova, Poland, Romania, Hungary, Slovakia. Charted values are Ukraine population (approx.), Poland population (approx., comparator). Comparator values are chart-only comparisons; a comparator place is located on the locator only if it is named in the highlighted list. Context from the text, not drawn: Russia claimed annexation of Donetsk, Luhansk, Kherson and Zaporizhzhia oblasts in September 2022; Ukraine and most United Nations member states do not recognise those claims. Dashed schematic lines separate Crimea and the Donbas oblasts inside Ukraine's recognised boundary, with no separate lines for Kherson or Zaporizhzhia. Chart note: Also stated (not plotted on the chart scale): Moldova urban share (approx.) 43 percent of population (2024) (source: world-bank-wdi); Ukraine wheat exports, pre-2022 order of magnitude, about 20 million tonnes per year (source: fao-wheat-2024). Direct labels, not colour alone, identify highlighted places.",
+     "altText": "Ukraine and neighbours: recognised boundary, dashed schematic lines for Crimea and Donbas only, Ukraine population and Poland comparator (locator and chart). Highlighted: Ukraine, Russia, Belarus, Moldova, Poland, Romania, Hungary, Slovakia. Chart values — Ukraine population (approx.) 37.4 million people (2024); Poland population (approx., comparator) 38 million people (2024). Claim: Highlighted places are locators only: Ukraine, Russia, Belarus, Moldova, Poland, Romania, Hungary, Slovakia. Charted values are Ukraine population (approx.), Poland population (approx., comparator). Comparator values are chart-only comparisons; a comparator place is located on the locator only if it is named in the highlighted list. Context from the text, not drawn: Russia claimed annexation of Donetsk, Luhansk, Kherson and Zaporizhzhia oblasts in September 2022; Ukraine and most United Nations member states do not recognise those claims. Dashed schematic lines separate Crimea and the Donbas oblasts inside Ukraine's recognised boundary, with no separate lines for Kherson or Zaporizhzhia. Also stated (not plotted on the chart scale): Moldova urban share (approx.) 43 percent of population (2024) (source: world-bank-wdi); Ukraine wheat exports, pre-2022 order of magnitude, about 20 million tonnes per year (source: fao-wheat-2024). Direct labels, not colour alone, identify highlighted places.",
      "chartNote": "Also stated (not plotted on the chart scale): Moldova urban share (approx.) 43 percent of population (2024) (source: world-bank-wdi); Ukraine wheat exports, pre-2022 order of magnitude, about 20 million tonnes per year (source: fao-wheat-2024)."
     }
    ],
@@ -4487,7 +4480,7 @@
       "2004, together with Poland and the Baltic states",
       "2022, opening negotiations in 2024",
       "2013, together with Croatia after its accession",
-      "They have never applied for European Union membership"
+      "2016, with negotiations opening in 2019"
      ],
      "answerIndex": 1,
      "explanation": "Candidate status in 2022 and negotiations from 2024 reorient both westward.",
@@ -4536,7 +4529,7 @@
     {
      "id": "nijman-2020",
      "citation": "Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
-     "locator": "Europe realm chapters: subregions, urban systems, transition geographies; general regional context only, not post-2020 events or current statistics (no chapter or page locator is recorded)",
+     "locator": "Europe realm chapters: subregions, urban systems, transition geographies; general regional context only, not post-2020 events or current statistics",
      "vintage": "2020 edition"
     },
     {
@@ -4585,7 +4578,7 @@
     {
      "id": "naftogaz-transit-2025",
      "citation": "Naftogaz of Ukraine and Gazprom transit arrangements (2019), expiry notices (2024-2025).",
-     "locator": "Expiry of the 2019 transit arrangements and cessation of Russian gas transit through Ukraine on 1 January 2025. (company homepage only; no dated transit notice is cited)",
+     "locator": "Expiry of the 2019 transit arrangements and cessation of Russian gas transit through Ukraine on 1 January 2025.",
      "vintage": "Contract expiry 31 December 2024; transit stopped 1 January 2025"
     },
     {

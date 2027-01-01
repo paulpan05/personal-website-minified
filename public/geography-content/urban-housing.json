@@ -304,15 +304,15 @@
      ]
     },
     {
-     "question": "On the 2018 map, which region had the lowest urban share?",
+     "question": "A 2018 regional table gives urban shares of about 43 percent for Africa, 50 percent for Asia, 75 percent for Europe and 81 percent for Latin America, each on national definitions. The defensible reading is:",
      "options": [
-      "Africa, at about 43 percent urban",
-      "Europe, at about three quarters",
-      "Asia, at about one half urban",
-      "Latin America, at about 81 percent"
+      "Africa had the lowest share on those national definitions",
+      "Africa was least urban on a harmonised definition too",
+      "Asia and Africa had equal urban populations in 2018",
+      "Latin America had the largest urban population in 2018"
      ],
      "answerIndex": 0,
-     "explanation": "UN DESA put Africa near 43 percent urban in 2018, below Asia near 50 percent.",
+     "explanation": "The table ranks shares under differing national definitions; it does not establish a harmonised-definition ranking or absolute urban populations.",
      "claimRef": "urbanization-worldwide-definitions:levels-rates-and-absolute-growth-are-different-quantities",
      "sourceRefs": [
       "wup2018"
@@ -355,12 +355,12 @@
      "question": "A choropleth of urban share most risks misleading readers how?",
      "options": [
       "National boundary lines dominate the visual field",
-      "Percentage values need a separate legend",
-      "Small island states appear too large",
-      "Large sparse countries dominate visually"
+      "Percentage values need a separate legend scale",
+      "Small island states appear larger than continents",
+      "Large sparse countries dominate visually by area"
      ],
      "answerIndex": 3,
-     "explanation": "Area is not population, so big low-density states outweigh dense smaller ones.",
+     "explanation": "Area is not population, so big low-density states outweigh dense smaller ones unless symbols, cartograms or labels correct the impression.",
      "claimRef": "urbanization-worldwide-definitions:common-errors",
      "sourceRefs": [
       "hall2018"
@@ -403,13 +403,13 @@
     {
      "id": "wcr2022",
      "citation": "UN-Habitat, World Cities Report 2022: Envisaging the Future of Cities",
-     "locator": "General treatment of urban definitions, urbanization levels and rates; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
+     "locator": "General treatment of urban definitions, urbanization levels and rates; cited for general concepts and methods.",
      "vintage": "2022"
     },
     {
      "id": "hall2018",
      "citation": "Hall, T. and Barrett, H., Urban Geography, 5th ed., Routledge, 2018",
-     "locator": "General treatment of urban definitions, urbanization levels and rates; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
+     "locator": "General treatment of urban definitions, urbanization levels and rates; cited for general concepts and methods.",
      "vintage": "2018"
     },
     {
@@ -433,7 +433,7 @@
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
-     "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
+     "locator": "Admin-0 country polygons used as basemap geometry; point markers are approximate capital or island locator coordinates compiled for this course, not Natural Earth geometry; display names and contested-status treatment follow the boundary note.",
      "vintage": "Version not recorded"
     },
     {
@@ -944,13 +944,13 @@
     {
      "question": "A high primacy ratio by itself proves which conclusion?",
      "options": [
-      "That migration to the capital city should stop altogether",
-      "That smaller cities receive no investment",
+      "That migration to the capital should be restricted",
+      "That smaller cities receive no public investment",
       "Nothing about welfare without more evidence",
-      "That the capital city is badly governed"
+      "That the capital is necessarily badly governed"
      ],
      "answerIndex": 2,
-     "explanation": "Primacy describes size structure; welfare claims need separate evidence.",
+     "explanation": "Primacy describes size structure; welfare, investment and governance claims need separate evidence.",
      "claimRef": "city-systems-hierarchy:evidence-limits-and-what-hierarchies-cannot-show",
      "mapRef": null,
      "sourceRefs": [
@@ -961,12 +961,12 @@
      "question": "Federal structure and several regional economies tend to produce what?",
      "options": [
       "A single primate city dominating the hierarchy",
-      "A hierarchy headed by one capital city",
-      "A single primate capital city",
-      "A flatter, polycentric hierarchy"
+      "A hierarchy with no city above 100,000 people",
+      "A rank-size line with no deviations at any rank",
+      "A flatter, polycentric hierarchy of regional centres"
      ],
      "answerIndex": 3,
-     "explanation": "Multiple regional centres distribute large-city population across the system.",
+     "explanation": "Multiple regional centres distribute large-city population across the system, flattening the hierarchy relative to a primate pattern.",
      "claimRef": "city-systems-hierarchy:why-systems-take-different-shapes",
      "mapRef": null,
      "sourceRefs": [
@@ -1009,19 +1009,19 @@
     {
      "id": "wcr2022",
      "citation": "UN-Habitat, World Cities Report 2022: Envisaging the Future of Cities",
-     "locator": "General treatment of city systems, rank-size, primacy and megacities; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
+     "locator": "General treatment of city systems, rank-size, primacy and megacities; cited for general concepts and methods.",
      "vintage": "2022"
     },
     {
      "id": "hall2018",
      "citation": "Hall, T. and Barrett, H., Urban Geography, 5th ed., Routledge, 2018",
-     "locator": "General treatment of city systems, rank-size, primacy and megacities; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
+     "locator": "General treatment of city systems, rank-size, primacy and megacities; cited for general concepts and methods.",
      "vintage": "2018"
     },
     {
      "id": "pacione2009",
      "citation": "Pacione, M., Urban Geography: A Global Perspective, 3rd ed., Routledge, 2009",
-     "locator": "General treatment of urban structure and housing; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
+     "locator": "General treatment of urban structure and housing; cited for general concepts and methods.",
      "vintage": "2009"
     },
     {
@@ -1033,7 +1033,7 @@
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
-     "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
+     "locator": "Admin-0 country polygons used as basemap geometry; point markers are approximate capital or island locator coordinates compiled for this course, not Natural Earth geometry; display names and contested-status treatment follow the boundary note.",
      "vintage": "Version not recorded"
     },
     {
@@ -1351,7 +1351,7 @@
       }
      ],
      "boundaryNote": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
-     "altText": "Three classic models of intra-urban structure (schematic). Each model encodes a mechanism: ring competition, sector extension, or nodal clustering. Chart values: Concentric zones (Burgess) (schematic category, not a magnitude); Sector model (Hoyt) (schematic category, not a magnitude); Multiple nuclei (Harris and Ullman) (schematic category, not a magnitude). Equal schematic boxes: box size encodes no magnitude."
+     "altText": "Three classic models of intra-urban structure (schematic). Each model encodes a mechanism: ring competition, sector extension, or nodal clustering."
     },
     {
      "id": "u3-desakota",
@@ -1563,19 +1563,19 @@
     {
      "id": "pacione2009",
      "citation": "Pacione, M., Urban Geography: A Global Perspective, 3rd ed., Routledge, 2009",
-     "locator": "General treatment of urban structure and housing; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
+     "locator": "General treatment of urban structure and housing; cited for general concepts and methods.",
      "vintage": "2009"
     },
     {
      "id": "knox2010",
      "citation": "Knox, P. and Pinch, S., Urban Social Geography: An Introduction, 6th ed., Routledge, 2010",
-     "locator": "General treatment of intra-urban structure models and their limits; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
+     "locator": "General treatment of intra-urban structure models and their limits; cited for general concepts and methods.",
      "vintage": "2010"
     },
     {
      "id": "hall2018",
      "citation": "Hall, T. and Barrett, H., Urban Geography, 5th ed., Routledge, 2018",
-     "locator": "General treatment of intra-urban structure models and their limits; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
+     "locator": "General treatment of intra-urban structure models and their limits; cited for general concepts and methods.",
      "vintage": "2018"
     },
     {
@@ -1593,7 +1593,7 @@
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
-     "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
+     "locator": "Admin-0 country polygons used as basemap geometry; point markers are approximate capital or island locator coordinates compiled for this course, not Natural Earth geometry; display names and contested-status treatment follow the boundary note.",
      "vintage": "Version not recorded"
     }
    ],
@@ -2110,12 +2110,11 @@
       "Structure owners who rent out rooms"
      ],
      "answerIndex": 2,
-     "explanation": "Many residents are tenants of structure owners, not owner-builders; note the evaluation evidence is weak (Turley et al. 2013): the strongest argument is preserving location and livelihoods, not proven superiority on every measured outcome.",
+     "explanation": "Many Kibera residents are tenants of structure owners, not owner-builders, so owner-only design misses the renting majority in many blocks.",
      "claimRef": "informal-settlements-self-built-housing:four-core-cases-compared",
      "mapRef": null,
      "sourceRefs": [
-      "hall2018",
-      "turley-2013"
+      "hall2018"
      ]
     }
    ],
@@ -2167,13 +2166,13 @@
     {
      "id": "hall2018",
      "citation": "Hall, T. and Barrett, H., Urban Geography, 5th ed., Routledge, 2018",
-     "locator": "General treatment of informal settlements, self-built housing and upgrading; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
+     "locator": "General treatment of informal settlements, self-built housing and upgrading; cited for general concepts and methods.",
      "vintage": "2018"
     },
     {
      "id": "wcr2022",
      "citation": "UN-Habitat, World Cities Report 2022: Envisaging the Future of Cities",
-     "locator": "General treatment of informal settlements, self-built housing and upgrading; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
+     "locator": "General treatment of informal settlements, self-built housing and upgrading; cited for general concepts and methods.",
      "vintage": "2022"
     },
     {
@@ -2185,7 +2184,7 @@
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
-     "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
+     "locator": "Admin-0 country polygons used as basemap geometry; point markers are approximate capital or island locator coordinates compiled for this course, not Natural Earth geometry; display names and contested-status treatment follow the boundary note.",
      "vintage": "Version not recorded"
     },
     {
@@ -2367,7 +2366,7 @@
    "accelerated": false,
    "hoursNormal": 4,
    "hoursAccelerated": 0,
-   "entry": "Every city houses its people through some mix of owning, renting, social or public provision, and informal arrangements, and the mix is a political choice with long consequences. Ownership dominates in some countries, renting in others, and in much of Africa and Asia informal tenure houses the majority of new urban residents. This unit compares housing systems across regions, explains why tenure security matters independently of legal title, and examines how finance, land policy, and subsidies shape who gets housed where. Cases range from Singapore's public housing and Vienna's social renting to ownership promotion in Latin America and customary land systems in African cities. The goal is to evaluate a housing system by outcomes, affordability, security, location, and quality, rather than by the tenure label attached to it.",
+   "entry": "Every city houses its people through some mix of owning, renting, social or public provision, and informal arrangements, and the mix is a political choice with long consequences. Ownership dominates in some countries, renting in others, and in many African and Asian cities informal tenure houses a large share of new urban residents — a share official series rarely measure directly, so no single regional majority figure is stated here. This unit compares housing systems across regions, explains why tenure security matters independently of legal title, and examines how finance, land policy, and subsidies shape who gets housed where. Cases range from Singapore's public housing and Vienna's social renting to ownership promotion in Latin America and customary land systems in African cities. The goal is to evaluate a housing system by outcomes, affordability, security, location, and quality, rather than by the tenure label attached to it.",
    "study": [
     {
      "heading": "Tenure types and what each actually provides",
@@ -2411,7 +2410,7 @@
     },
     {
      "heading": "Common errors",
-     "body": "First, equating ownership with security and renting with failure; comparative evidence refutes both. Second, counting housing units built without asking price, location, and who obtained them. Third, treating informality as absence of a system rather than the system that houses most new residents in many cities. Fourth, assuming mortgage expansion automatically reaches low-income households, when income documentation excludes them. Fifth, importing a model, Singapore or Vienna, without its land, finance, and state-capacity preconditions. A sound housing analysis names the tenure bundle, the land and finance institutions behind it, and outcomes disaggregated by group, then compares systems on those terms.",
+     "body": "First, equating ownership with security and renting with failure; comparative evidence refutes both. Second, counting housing units built without asking price, location, and who obtained them. Third, treating informality as absence of a system rather than a working system that houses a large share of new residents in many cities. Fourth, assuming mortgage expansion automatically reaches low-income households, when income documentation excludes them. Fifth, importing a model, Singapore or Vienna, without its land, finance, and state-capacity preconditions. A sound housing analysis names the tenure bundle, the land and finance institutions behind it, and outcomes disaggregated by group, then compares systems on those terms.",
      "sourceRefs": [
       "kemeny1995",
       "angel2000"
@@ -2420,7 +2419,7 @@
     },
     {
      "heading": "Evidence, limits, and comparing systems fairly",
-     "body": "Housing system comparison is plagued by non-comparable statistics: homeownership rates count mortgaged and outright owners together, social housing shares use different income and rent definitions, and informal tenure is missing from most official series, so the largest tenure in many African and Asian cities is statistically invisible.\n\nAffordability ratios compare median prices with median incomes, hiding distribution, household size, and the transport costs of peripheral location. Waiting-list lengths measure administrative rules as much as need.\n\nFair comparison therefore uses outcomes that travel: rent burden by income quintile, overcrowding, eviction rates, service access, commute time, and security as residents perceive it, each disaggregated by tenure, gender, and migration status. It also states the fiscal and land institutions behind each system, since Singapore's land ownership and compulsory savings, Vienna's municipal land banking and sustained subsidy, and Latin America's titling programmes are not interchangeable parts.\n\nHistorical path dependence is strong: tenure systems built over decades, with constituencies of owners, tenants, and landlords defending them, change slowly and usually at the margin. Reform proposals that ignore who loses, incumbent owners facing price falls, landlords facing regulation, customary authorities losing allocation power, fail politically even when technically sound. Housing analysis is therefore institutional and distributional before it is architectural.\n\nA final comparison discipline is to follow one household type, a low-income renting family with informal earnings, through each system and record what it would actually obtain, where, at what cost, and with what security. That exercise exposes gaps that system labels and national averages conceal, and it is the comparison residents themselves make when they choose between a peripheral owned plot, a central rented room, and a place on a social housing list.",
+     "body": "Housing system comparison is plagued by non-comparable statistics: homeownership rates count mortgaged and outright owners together, social housing shares use different income and rent definitions, and informal tenure is missing from most official series, so a major tenure in many African and Asian cities is statistically under-recorded.\n\nAffordability ratios compare median prices with median incomes, hiding distribution, household size, and the transport costs of peripheral location. Waiting-list lengths measure administrative rules as much as need.\n\nFair comparison therefore uses outcomes that travel: rent burden by income quintile, overcrowding, eviction rates, service access, commute time, and security as residents perceive it, each disaggregated by tenure, gender, and migration status. It also states the fiscal and land institutions behind each system, since Singapore's land ownership and compulsory savings, Vienna's municipal land banking and sustained subsidy, and Latin America's titling programmes are not interchangeable parts.\n\nHistorical path dependence is strong: tenure systems built over decades, with constituencies of owners, tenants, and landlords defending them, change slowly and usually at the margin. Reform proposals that ignore who loses, incumbent owners facing price falls, landlords facing regulation, customary authorities losing allocation power, fail politically even when technically sound. Housing analysis is therefore institutional and distributional before it is architectural.\n\nA final comparison discipline is to follow one household type, a low-income renting family with informal earnings, through each system and record what it would actually obtain, where, at what cost, and with what security. That exercise exposes gaps that system labels and national averages conceal, and it is the comparison residents themselves make when they choose between a peripheral owned plot, a central rented room, and a place on a social housing list.",
      "sourceRefs": [
       "kemeny1995",
       "angel2000",
@@ -2514,12 +2513,12 @@
      "title": "Tenure as a bundle of rights (diagram)",
      "kind": "diagram",
      "dataSource": "Original diagram from Angel 2000 and Kemeny 1995 concepts",
-     "license": "Original diagram; factual values are cited to their sources with attribution, and the illustration itself is original to this course (no source illustration is reproduced).",
+     "license": "Original conceptual diagram with schematic category placeholders (equal boxes, no magnitude encoded); categories follow the cited sources in the attribution, and no measured values are plotted or reproduced.",
      "attribution": "Angel (2000); Kemeny (1995)",
      "projection": "Schematic diagram — no geographic projection",
      "normalization": "Not applicable: rights compared qualitatively. Schematic categories only; equal values show presence, not magnitude; equal schematic boxes, box size encodes no magnitude.",
      "classBreaks": "Not applicable: categorical. Direct labels plus a colourblind-safe palette with non-colour encoding (labels/pattern) for highlighted categories; missing data labelled 'no data', never shown as zero.",
-     "claim": "Tenure labels predict less than the rights bundle: security of stay, exclusion, transfer, borrowing and compensation vary independently.",
+     "claim": "Tenure labels predict less than the rights bundle: security of stay, exclusion, transfer, borrowing and compensation can vary separately across institutional arrangements; the diagram shows categories, not statistical independence or legal separability.",
      "highlightRegions": [],
      "sourceRefs": [
       "angel2000",
@@ -2656,13 +2655,13 @@
     {
      "question": "Which system houses most residents through state-built leasehold flats?",
      "options": [
-      "Lima in Peru",
-      "Vienna, the capital of Austria",
-      "Accra in Ghana",
-      "Singapore city-state"
+      "Lima",
+      "Vienna",
+      "Accra",
+      "Singapore"
      ],
      "answerIndex": 3,
-     "explanation": "Singapore's public flats are state provision in ownership form.",
+     "explanation": "Singapore’s public flats are state-built leasehold provision in ownership form; Vienna is the social-renting case, Lima and Accra the informal/customary cases.",
      "claimRef": "housing-systems-tenure:comparative-systems-singapore-vienna-latin-america-african-cities",
      "sourceRefs": [
       "angel2000"
@@ -2670,15 +2669,15 @@
      "mapRef": null
     },
     {
-     "question": "Titling that registers only male household heads risks what outcome?",
+     "question": "A titling programme registers plots only in the name of the male household head, in a setting where women previously held recognised use rights through customary tenure. The direct risk is:",
      "options": [
-      "Expanding rental supply automatically",
-      "Raising sanitation coverage directly",
-      "Lowering peripheral land prices",
-      "Weakening women's tenure security"
+      "Rental supply expanding faster than demand",
+      "Sanitation coverage rising without investment",
+      "Peripheral land prices falling across the city",
+      "Women’s tenure security weakening on registration"
      ],
      "answerIndex": 3,
-     "explanation": "Registration can formalize unequal rights within households.",
+     "explanation": "Registration can formalize unequal rights within households, converting women’s recognised use rights into dependence on the registered holder.",
      "claimRef": "housing-systems-tenure:tenure-insecurity-as-a-measurable-harm",
      "mapRef": null,
      "sourceRefs": [
@@ -2687,15 +2686,15 @@
      ]
     },
     {
-     "question": "A city reports only the number of housing units completed this year. Which outcome cannot be evaluated from that count alone?",
+     "question": "A city reports completions by tenure — 8,000 owner-occupied, 2,000 social-rented and 5,000 private-rented units this year — and nothing else. Which outcome still cannot be evaluated from that table alone?",
      "options": [
       "Which tenure the completed units were built for",
-      "How many units were completed in total",
+      "How many units were completed in total this year",
       "Who was housed, where, and at what cost",
-      "Whether the count is a flow or a stock"
+      "Whether completions are a flow rather than a stock"
      ],
      "answerIndex": 2,
-     "explanation": "A completions count says nothing about recipients, location or affordability; those outcomes need household, place and cost data. Tenure of completions is a property of the units, recorded with the count.",
+     "explanation": "The tenure breakdown and total are in the table, and completions are a flow. Recipients, location and affordability need household, place and cost data the table does not contain.",
      "claimRef": "housing-systems-tenure:common-errors",
      "mapRef": null,
      "sourceRefs": [
@@ -2705,13 +2704,13 @@
     {
      "question": "Angel's enabling strategy assigns government which role?",
      "options": [
-      "Building most finished housing units directly",
-      "Setting a national rent schedule for dwellings",
-      "Supplying land, infrastructure, finance frameworks",
-      "Allocating housing through a national waiting list"
+      "Building finished units directly as the main supplier",
+      "Setting rents nationally as the main allocation mechanism",
+      "Supplying land, infrastructure and finance frameworks",
+      "Allocating dwellings through a national waiting list"
      ],
      "answerIndex": 2,
-     "explanation": "Households and small builders supply most housing within state-provided frameworks.",
+     "explanation": "Angel’s enabling strategy has government supply land, infrastructure and finance frameworks while households and small builders supply most housing.",
      "claimRef": "housing-systems-tenure:finance-land-and-why-formal-housing-stays-unaffordable",
      "mapRef": null,
      "sourceRefs": [
@@ -2754,19 +2753,19 @@
     {
      "id": "angel2000",
      "citation": "Angel, S., Housing Policy Matters: A Global Analysis, Oxford University Press, 2000",
-     "locator": "General treatment of housing systems, tenure types and housing finance; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
+     "locator": "General treatment of housing systems, tenure types and housing finance; cited for general concepts and methods.",
      "vintage": "2000"
     },
     {
      "id": "hall2018",
      "citation": "Hall, T. and Barrett, H., Urban Geography, 5th ed., Routledge, 2018",
-     "locator": "General treatment of housing systems, tenure types and housing finance; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
+     "locator": "General treatment of housing systems, tenure types and housing finance; cited for general concepts and methods.",
      "vintage": "2018"
     },
     {
      "id": "wcr2022",
      "citation": "UN-Habitat, World Cities Report 2022: Envisaging the Future of Cities",
-     "locator": "General treatment of housing systems, tenure types and housing finance; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
+     "locator": "General treatment of housing systems, tenure types and housing finance; cited for general concepts and methods.",
      "vintage": "2022"
     },
     {
@@ -2778,13 +2777,13 @@
     {
      "id": "knox2010",
      "citation": "Knox, P. and Pinch, S., Urban Social Geography: An Introduction, 6th ed., Routledge, 2010",
-     "locator": "General treatment of housing systems, tenure types and housing finance; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
+     "locator": "General treatment of housing systems, tenure types and housing finance; cited for general concepts and methods.",
      "vintage": "2010"
     },
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
-     "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
+     "locator": "Admin-0 country polygons used as basemap geometry; point markers are approximate capital or island locator coordinates compiled for this course, not Natural Earth geometry; display names and contested-status treatment follow the boundary note.",
      "vintage": "Version not recorded"
     },
     {
@@ -2918,7 +2917,7 @@
        "bullets": [
         "Ownership is not automatically security and renting is not failure; mortgage expansion rarely reaches households without documented income.",
         "Second, counting housing units built without asking price, location, and who obtained them.",
-        "Third, treating informality as absence of a system rather than the system that houses most new residents in many cities."
+        "Third, treating informality as absence of a system rather than a working system that houses a large share of new residents in many cities."
        ],
        "sourceRefs": [
         "kemeny1995",
@@ -2962,7 +2961,7 @@
    "study": [
     {
      "heading": "Measuring segregation: evenness, exposure, concentration",
-     "body": "Massey and Denton showed segregation has several dimensions. Evenness asks whether groups are distributed across neighbourhoods in proportion to their citywide shares; the dissimilarity index D summarizes it as the share of one group that would need to move for even distribution, from 0 to 1. Exposure asks what composition a typical member experiences, captured by isolation and interaction indices, which depend on group size: a small minority can be perfectly even yet still mostly surrounded by the majority. Worked comparison: if a minority is 10 percent of every neighbourhood, dissimilarity D is 0 (perfect evenness), its isolation index is 0.10 (a typical minority resident's neighbours are 10 percent minority), and its interaction or exposure index to the majority is 0.90. Small group size therefore produces low isolation and high majority exposure under even distribution, not high isolation; isolation rises only when the minority concentrates in particular neighbourhoods. Concentration, centralization, and clustering capture density, distance from the centre, and spatial adjacency. Indices are sensitive to areal units, the modifiable areal unit problem: ward-level D and block-level D for the same city differ, and smaller nested units can raise or preserve measured dissimilarity when they split mixed areas into more homogeneous parts, while arbitrary boundary changes can move the index either way; the direction depends on how units nest and where group boundaries fall. Comparing cities therefore requires the same scale, group definitions, and year, stated explicitly, or the comparison measures geography of boundaries rather than of people.",
+     "body": "Massey and Denton showed segregation has several dimensions. Evenness asks whether groups are distributed across neighbourhoods in proportion to their citywide shares; the dissimilarity index D summarizes it as the share of one group that would need to move for even distribution, from 0 to 1. Exposure asks what composition surrounds a typical member in their reporting area — a composition measure, not observed contact — captured by isolation and interaction indices, which depend on group size: a small minority can be perfectly even yet still mostly surrounded by the majority. Worked comparison: if a minority is 10 percent of every neighbourhood, dissimilarity D is 0 (perfect evenness), its isolation index is 0.10 (a typical minority resident's neighbours are 10 percent minority), and its interaction or exposure index to the majority is 0.90. Small group size therefore produces low isolation and high majority exposure under even distribution, not high isolation; isolation rises only when the minority concentrates in particular neighbourhoods. Concentration, centralization, and clustering capture density, distance from the centre, and spatial adjacency. Indices are sensitive to areal units, the modifiable areal unit problem: ward-level D and block-level D for the same city differ, and smaller nested units can raise or preserve measured dissimilarity when they split mixed areas into more homogeneous parts, while arbitrary boundary changes can move the index either way; the direction depends on how units nest and where group boundaries fall. Comparing cities therefore requires the same scale, group definitions, and year, stated explicitly, or the comparison measures geography of boundaries rather than of people.",
      "sourceRefs": [
       "massey1988",
       "knox2010"
@@ -2971,17 +2970,19 @@
     },
     {
      "heading": "Mechanisms: markets, discrimination, policy, preference",
-     "body": "Sorting mechanisms must be separated because remedies differ. Income sorting through housing prices produces class segregation even without ethnic discrimination, and in unequal cities such as São Paulo, Johannesburg, or Mumbai it is severe. Discrimination by landlords, lenders, and sellers restricts where minority households can live at a given income; audit studies and lending data test it directly. State policy has sorted deliberately: colonial zoning in African cities, apartheid planning in South Africa, caste-based allocation of municipal housing in India, and redlining in the United States, where federal maps graded neighbourhoods by racial composition and starved minority areas of mortgage credit, with measurable legacies in wealth, tree cover, and health decades later. Household preference for living near kin, language, or religious institutions also clusters groups, and is not inherently harmful. Attributing all clustering to one mechanism, especially preference, without testing the others is the standard analytical failure.",
+     "body": "Sorting mechanisms must be separated because remedies differ. Income sorting through housing prices produces class segregation even without ethnic discrimination, and in unequal cities such as São Paulo, Johannesburg, or Mumbai it is severe. Discrimination by landlords, lenders, and sellers restricts where minority households can live at a given income; audit studies and lending data test it directly. State policy has sorted deliberately: colonial zoning in African cities, apartheid planning in South Africa, caste-based allocation of municipal housing in India, and redlining in the United States, where federal maps graded neighbourhoods by racial composition and restricted mortgage credit in minority areas. Later studies find present-day associations tracking those grades — lower homeownership and house values across grade boundaries (Aaronson, Hartley and Mazumder 2021) and hotter, less-canopied formerly redlined neighbourhoods (Hoffman, Shandas and Pendleton 2020) — which establish durable spatial legacies without attributing every present gap to the maps alone. Household preference for living near kin, language, or religious institutions also clusters groups, and is not inherently harmful. Attributing all clustering to one mechanism, especially preference, without testing the others is the standard analytical failure.",
      "sourceRefs": [
       "knox2010",
       "hall2018",
-      "vithayathil2012"
+      "vithayathil2012",
+      "hoffman-2020",
+      "aaronson-2021"
      ],
      "takeaway": "Markets, discrimination, state policy and preference sort populations through different mechanisms, and attributing clustering to preference alone without testing the others is the standard failure."
     },
     {
      "heading": "South Asian and Middle Eastern cases",
-     "body": "Vithayathil and Singh used 2001 census ward data for India's seven largest cities to estimate residential segregation by caste and by socioeconomic status, finding high caste segregation that exceeded socioeconomic segregation in each city. Urban-geography syntheses describe durable Hindu-Muslim enclaves in Ahmedabad, Mumbai and Delhi, hardened after riots, where safety-seeking and exclusion reinforce each other; the caste study does not estimate a Hindu–Muslim segregation index. Beirut’s sectarian geography shows sorting by sect. Jerusalem’s municipal space is divided in law and services: Israel extended its law to East Jerusalem in 1967 and in 1980 enacted a Basic Law declaring united Jerusalem its capital, a status most states do not recognise, while Palestinian positions claim East Jerusalem as the capital of a Palestinian state. Gulf cities’ labour-camp segregation of migrant workers shows sorting by citizenship and legal status, where the state defines who may live where and for how long. These cases correct a textbook diet of only North American race and European income: the axes of segregation vary, and citizenship and caste can be as spatially powerful as race or class.",
+     "body": "Vithayathil and Singh used 2001 census ward data for India's seven largest cities to estimate residential segregation by caste and by socioeconomic status, finding high caste segregation that exceeded socioeconomic segregation in each city. Hall and Barrett’s synthesis describes durable Hindu-Muslim enclaves in Ahmedabad, Mumbai and Delhi, hardened after riots, where safety-seeking and exclusion reinforce each other; that is a qualitative synthesis claim, and the caste study above does not estimate a Hindu–Muslim segregation index, so no index value is stated for those enclaves here. Beirut’s sectarian geography shows sorting by sect. Jerusalem’s municipal space is divided in law and services: the Israeli government extended Israeli law to East Jerusalem in 1967 and the Knesset’s 1980 Basic Law declares united Jerusalem Israel’s capital, a status most states do not recognise; the Palestinian leadership claims East Jerusalem as the capital of a Palestinian state. The segregation point is the divided legal and service geography, not a settlement of either claim. Gulf cities’ labour-camp segregation of migrant workers shows sorting by citizenship and legal status, where the state defines who may live where and for how long. These cases correct a textbook diet of only North American race and European income: the axes of segregation vary, and citizenship and caste can be as spatially powerful as race or class.",
      "sourceRefs": [
       "vithayathil2012",
       "hall2018",
@@ -3029,7 +3030,7 @@
     },
     {
      "term": "Isolation index",
-     "definition": "Probability that a typical group member's neighbours belong to the same group; an exposure measure.",
+     "definition": "Expected same-group share in the reporting area of a typical group member; a neighbourhood-composition exposure measure, not a measure of actual interpersonal contact or of immediately adjacent households.",
      "sourceRefs": [
       "massey1988"
      ]
@@ -3206,13 +3207,13 @@
     {
      "question": "A dissimilarity index of 0.6 means roughly what share must move for evenness?",
      "options": [
-      "No movement is needed for evenness",
-      "Six percent of the whole city population",
+      "Six percent of one group across areas",
+      "Sixty percent of the whole city population",
       "Sixty percent of one group across areas",
-      "Sixty percent of all neighbourhoods merge"
+      "Sixty percent of neighbourhoods changing category"
      ],
      "answerIndex": 2,
-     "explanation": "D is read as the proportion of a group that would need to relocate.",
+     "explanation": "D is read as the proportion of one group that would need to relocate across areas for an even distribution — here 0.6, or sixty percent of that group, not of the whole city.",
      "claimRef": "segregation-spatial-inequality:measuring-segregation-evenness-exposure-concentration",
      "sourceRefs": [
       "massey1988"
@@ -3268,18 +3269,20 @@
      ]
     },
     {
-     "question": "Redlining's legacy is best evidenced by which kind of finding?",
+     "question": "Which finding most directly evidences a durable spatial legacy of historic redlining grades?",
      "options": [
-      "Present-day gaps tracking historic grade maps",
-      "Rising incomes in formerly graded areas",
-      "Absence of racial sorting in housing",
-      "Equal mortgage access in all districts"
+      "Present-day gaps tracking historic grade boundaries",
+      "Rising incomes in formerly graded areas since 1970",
+      "Racial sorting weakening in every graded district",
+      "Mortgage access equalising across all districts"
      ],
      "answerIndex": 0,
-     "explanation": "Wealth, environmental and health gaps align with historic lending grades.",
+     "explanation": "Aaronson, Hartley and Mazumder find homeownership and house-value gaps across HOLC grade boundaries, and Hoffman and colleagues find hotter, less-canopied formerly redlined areas; both are associations with historic grades, read alongside other mechanisms.",
      "claimRef": "segregation-spatial-inequality:mechanisms-markets-discrimination-policy-preference",
      "mapRef": null,
      "sourceRefs": [
+      "aaronson-2021",
+      "hoffman-2020",
       "knox2010"
      ]
     },
@@ -3335,7 +3338,7 @@
     {
      "id": "knox2010",
      "citation": "Knox, P. and Pinch, S., Urban Social Geography: An Introduction, 6th ed., Routledge, 2010",
-     "locator": "General treatment of residential segregation indices, mechanisms and consequences; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
+     "locator": "General treatment of residential segregation indices, mechanisms and consequences; cited for general concepts and methods.",
      "vintage": "2010"
     },
     {
@@ -3347,25 +3350,25 @@
     {
      "id": "hall2018",
      "citation": "Hall, T. and Barrett, H., Urban Geography, 5th ed., Routledge, 2018",
-     "locator": "General treatment of residential segregation indices, mechanisms and consequences; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
+     "locator": "General treatment of residential segregation indices, mechanisms and consequences; cited for general concepts and methods.",
      "vintage": "2018"
     },
     {
      "id": "wcr2022",
      "citation": "UN-Habitat, World Cities Report 2022: Envisaging the Future of Cities",
-     "locator": "General treatment of residential segregation indices, mechanisms and consequences; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
+     "locator": "General treatment of residential segregation indices, mechanisms and consequences; cited for general concepts and methods.",
      "vintage": "2022"
     },
     {
      "id": "lees2008",
      "citation": "Lees, L., Slater, T. and Wyly, E., Gentrification, Routledge, 2008",
-     "locator": "General treatment of residential segregation indices, mechanisms and consequences; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
+     "locator": "General treatment of residential segregation indices, mechanisms and consequences; cited for general concepts and methods.",
      "vintage": "2008"
     },
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
-     "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
+     "locator": "Admin-0 country polygons used as basemap geometry; point markers are approximate capital or island locator coordinates compiled for this course, not Natural Earth geometry; display names and contested-status treatment follow the boundary note.",
      "vintage": "Version not recorded"
     },
     {
@@ -3373,6 +3376,18 @@
      "citation": "Illustrative teaching values constructed for worked examples; the method follows the cited source named in the figure attribution.",
      "locator": "Figure values labelled illustrative or schematic; these are not measured observations and are not values reported by the method source.",
      "vintage": "Illustrative values, no observation year"
+    },
+    {
+     "id": "hoffman-2020",
+     "citation": "Hoffman, J.S., Shandas, V. and Pendleton, N. “The Effects of Historical Housing Policies on Resident Exposure to Intra-Urban Heat.” Climate 8(1) (2020), 12.",
+     "locator": "108 US urban areas: formerly redlined neighbourhoods show higher land-surface temperatures and less tree canopy than formerly greenlined areas; association with historic grades, not by itself a causal estimate for every outcome.",
+     "vintage": "2020"
+    },
+    {
+     "id": "aaronson-2021",
+     "citation": "Aaronson, D., Hartley, D. and Mazumder, B. “The Effects of the 1930s HOLC ‘Redlining’ Maps.” American Economic Journal: Economic Policy 13(4) (2021), pp. 355–382.",
+     "locator": "Boundary-discontinuity comparison across HOLC grade borders: lower homeownership and house values on the lower-graded side, persisting for decades.",
+     "vintage": "2021"
     }
    ],
    "lecture": {
@@ -3404,7 +3419,7 @@
       {
        "heading": "South Asian and Middle Eastern cases",
        "bullets": [
-        "Vithayathil and Singh used 2001 census ward data for India's seven largest cities to estimate residential segregation by caste and by socioeconomic status, finding high caste segregation that exceeded socioeconomic segregation in each city. Urban-geography syntheses describe durable Hindu-Muslim enclaves in Ahmedabad, Mumbai and Delhi, hardened after riots, where safety-seeking and exclusion reinforce each other; the caste study does not estimate a Hindu–Muslim segregation index."
+        "Vithayathil and Singh used 2001 census ward data for India's seven largest cities to estimate residential segregation by caste and by socioeconomic status, finding high caste segregation that exceeded socioeconomic segregation in each city. Hall and Barrett’s synthesis describes durable Hindu-Muslim enclaves in Ahmedabad, Mumbai and Delhi, hardened after riots, where safety-seeking and exclusion reinforce each other; that is a qualitative synthesis claim, and the caste study above does not estimate a Hindu–Muslim segregation index, so no index value is stated for those enclaves here."
        ],
        "sourceRefs": [
         "vithayathil2012",
@@ -3444,7 +3459,7 @@
        "bullets": [
         "Massey and Denton showed segregation has several dimensions.",
         "Evenness asks whether groups are distributed across neighbourhoods in proportion to their citywide shares; the dissimilarity index D summarizes it as the share of one group that would need to move for even distribution, from 0 to 1.",
-        "Exposure asks what composition a typical member experiences, captured by isolation and interaction indices, which depend on group size: a small minority can be perfectly even yet still mostly surrounded by the majority."
+        "Exposure asks what composition surrounds a typical member in their reporting area — a composition measure, not observed contact — captured by isolation and interaction indices, which depend on group size: a small minority can be perfectly even yet still mostly surrounded by the majority."
        ],
        "sourceRefs": [
         "massey1988",
@@ -3468,7 +3483,7 @@
       {
        "heading": "South Asian and Middle Eastern cases",
        "bullets": [
-        "Vithayathil and Singh used 2001 census ward data for India's seven largest cities to estimate residential segregation by caste and by socioeconomic status, finding high caste segregation that exceeded socioeconomic segregation in each city. Urban-geography syntheses describe durable Hindu-Muslim enclaves in Ahmedabad, Mumbai and Delhi, hardened after riots, where safety-seeking and exclusion reinforce each other; the caste study does not estimate a Hindu–Muslim segregation index.",
+        "Vithayathil and Singh used 2001 census ward data for India's seven largest cities to estimate residential segregation by caste and by socioeconomic status, finding high caste segregation that exceeded socioeconomic segregation in each city. Hall and Barrett’s synthesis describes durable Hindu-Muslim enclaves in Ahmedabad, Mumbai and Delhi, hardened after riots, where safety-seeking and exclusion reinforce each other; that is a qualitative synthesis claim, and the caste study above does not estimate a Hindu–Muslim segregation index, so no index value is stated for those enclaves here.",
         "Ahmedabad, Mumbai, and Delhi show durable religious enclaves hardened after riots, where safety-seeking and exclusion reinforce each other.",
         "In Middle Eastern cities, Beirut's sectarian geography, Jerusalem's divided municipal space, and Gulf cities' labour-camp segregation of migrant workers show sorting by sect, citizenship, and legal status, where the state defines who may live where and for how long."
        ],
@@ -3810,13 +3825,13 @@
     {
      "question": "Stable low-income share in a gentrifying district may still hide what?",
      "options": [
-      "Rising property values for owners",
-      "Improved services for all residents",
-      "Churn, doubling-up and exclusionary displacement",
-      "Falling rents for sitting tenants"
+      "Rising property values for incumbent owners",
+      "Improved services for residents who remain",
+      "Household churn with exclusionary displacement",
+      "Falling rents for sitting tenants over time"
      ],
      "answerIndex": 2,
-     "explanation": "Composition can stay stable while households churn and entrants are excluded.",
+     "explanation": "Composition can stay stable while households churn, double up and would-be entrants are excluded; a stable share does not show an absence of displacement.",
      "claimRef": "gentrification-displacement-redevelopment:measuring-displacement-honestly",
      "mapRef": null,
      "sourceRefs": [
@@ -3842,13 +3857,13 @@
     {
      "question": "Which group is usually most exposed to displacement?",
      "options": [
-      "Owner-occupiers with clear title",
-      "Social housing tenants with protection",
-      "Landlords holding multiple properties",
-      "Unprotected private renters locally"
+      "Owner-occupiers with clear registered title",
+      "Social housing tenants with secure tenancies",
+      "Landlords holding several rental properties",
+      "Private renters without tenancy protection"
      ],
      "answerIndex": 3,
-     "explanation": "Tenants without legal protection face rent rises and eviction first.",
+     "explanation": "Tenants without legal protection face rent rises and eviction first; protected tenants and titled owners have defences renters lack.",
      "claimRef": "gentrification-displacement-redevelopment:measuring-displacement-honestly",
      "mapRef": null,
      "sourceRefs": [
@@ -3860,11 +3875,11 @@
      "options": [
       "Transfer the whole gain to incumbent landlords",
       "Subsidize higher-income in-migration into the district",
-      "Freeze land values at their pre-redevelopment level",
+      "Cap rents at pre-redevelopment levels in the district",
       "Recover part of the gain publicly for affordable housing"
      ],
      "answerIndex": 3,
-     "explanation": "Capturing part of publicly created value can fund affordability in appreciating areas.",
+     "explanation": "Value capture recovers part of publicly created land-value gain to fund affordability; rent caps and landlord transfers are different instruments with different incidence.",
      "claimRef": "gentrification-displacement-redevelopment:policy-responses-and-common-errors",
      "mapRef": null,
      "sourceRefs": [
@@ -3923,7 +3938,7 @@
     {
      "id": "lees2008",
      "citation": "Lees, L., Slater, T. and Wyly, E., Gentrification, Routledge, 2008",
-     "locator": "General treatment of gentrification, the rent gap and displacement; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
+     "locator": "General treatment of gentrification, the rent gap and displacement; cited for general concepts and methods.",
      "vintage": "2008"
     },
     {
@@ -3935,25 +3950,25 @@
     {
      "id": "knox2010",
      "citation": "Knox, P. and Pinch, S., Urban Social Geography: An Introduction, 6th ed., Routledge, 2010",
-     "locator": "General treatment of gentrification, the rent gap and displacement; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
+     "locator": "General treatment of gentrification, the rent gap and displacement; cited for general concepts and methods.",
      "vintage": "2010"
     },
     {
      "id": "wcr2022",
      "citation": "UN-Habitat, World Cities Report 2022: Envisaging the Future of Cities",
-     "locator": "General treatment of gentrification, the rent gap and displacement; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
+     "locator": "General treatment of gentrification, the rent gap and displacement; cited for general concepts and methods.",
      "vintage": "2022"
     },
     {
      "id": "hall2018",
      "citation": "Hall, T. and Barrett, H., Urban Geography, 5th ed., Routledge, 2018",
-     "locator": "General treatment of gentrification, the rent gap and displacement; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
+     "locator": "General treatment of gentrification, the rent gap and displacement; cited for general concepts and methods.",
      "vintage": "2018"
     },
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
-     "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
+     "locator": "Admin-0 country polygons used as basemap geometry; point markers are approximate capital or island locator coordinates compiled for this course, not Natural Earth geometry; display names and contested-status treatment follow the boundary note.",
      "vintage": "Version not recorded"
     },
     {
@@ -4387,12 +4402,12 @@
      "question": "Informal peri-urban subdivision in East Africa persists mainly because it:",
      "options": [
       "Supplies affordable land formal systems do not",
-      "Provides serviced plots with full drainage",
-      "Eliminates tenure disputes for plot buyers",
-      "Follows master plans as drawn by authorities"
+      "Provides serviced plots with drainage and titles",
+      "Removes tenure disputes between plot buyers",
+      "Delivers plots inside approved master-plan areas"
      ],
      "answerIndex": 0,
-     "explanation": "It delivers accessible land to households excluded from formal finance, often without full services or secure title.",
+     "explanation": "Informal subdivision delivers accessible land to households excluded from formal finance, often without full services, secure title or plan approval.",
      "claimRef": "urban-land-sprawl-periurban:east-africa-customary-land-and-informal-subdivision",
      "mapRef": null,
      "sourceRefs": [
@@ -4424,7 +4439,7 @@
       "Reducing flood exposure at the fringe by itself"
      ],
      "answerIndex": 1,
-     "explanation": "Constrained supply raises prices; demand moves elsewhere, crowds, or pays more.",
+     "explanation": "Constrained supply without alternatives raises prices; demand moves elsewhere, crowds, or pays more, and speculation or flood risk are not removed by the constraint alone.",
      "claimRef": "urban-land-sprawl-periurban:costs-benefits-and-form-alternatives",
      "mapRef": null,
      "sourceRefs": [
@@ -4495,13 +4510,13 @@
     {
      "id": "hall2018",
      "citation": "Hall, T. and Barrett, H., Urban Geography, 5th ed., Routledge, 2018",
-     "locator": "General treatment of urban land expansion, sprawl and peri-urban change; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
+     "locator": "General treatment of urban land expansion, sprawl and peri-urban change; cited for general concepts and methods.",
      "vintage": "2018"
     },
     {
      "id": "wcr2022",
      "citation": "UN-Habitat, World Cities Report 2022: Envisaging the Future of Cities",
-     "locator": "General treatment of urban land expansion, sprawl and peri-urban change; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
+     "locator": "General treatment of urban land expansion, sprawl and peri-urban change; cited for general concepts and methods.",
      "vintage": "2022"
     },
     {
@@ -4513,7 +4528,7 @@
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
-     "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
+     "locator": "Admin-0 country polygons used as basemap geometry; point markers are approximate capital or island locator coordinates compiled for this course, not Natural Earth geometry; display names and contested-status treatment follow the boundary note.",
      "vintage": "Version not recorded"
     }
    ],
@@ -4825,7 +4840,7 @@
      "title": "Actor map of urban governance (diagram)",
      "kind": "diagram",
      "dataSource": "Original diagram after Watson 2009",
-     "license": "Original diagram; factual values are cited to their sources with attribution, and the illustration itself is original to this course (no source illustration is reproduced).",
+     "license": "Original conceptual diagram with schematic category placeholders (equal boxes, no magnitude encoded); categories follow the cited sources in the attribution, and no measured values are plotted or reproduced.",
      "attribution": "Watson (2009)",
      "projection": "Schematic diagram — no geographic projection",
      "normalization": "Not applicable: institutional relations. Schematic categories only; equal values show presence, not magnitude; equal schematic boxes, box size encodes no magnitude.",
@@ -5014,12 +5029,12 @@
      "question": "Treating informal settlements as ungoverned space errs because they have what?",
      "options": [
       "Customary, community and market governance",
-      "Governance only by formal municipal agencies",
-      "Complete municipal service coverage",
-      "Only state law and nothing else"
+      "Governance by formal municipal agencies alone",
+      "Service coverage provided by municipal utilities",
+      "State law enforced without local intermediaries"
      ],
      "answerIndex": 0,
-     "explanation": "Informal governance is real governance that analysis must map.",
+     "explanation": "Informal settlements are governed — by customary authorities, community organizations, landlords and markets — and analysis must map that governance rather than assume a vacuum.",
      "claimRef": "urban-governance-planning:common-errors",
      "mapRef": null,
      "sourceRefs": [
@@ -5068,13 +5083,13 @@
     {
      "id": "hall2018",
      "citation": "Hall, T. and Barrett, H., Urban Geography, 5th ed., Routledge, 2018",
-     "locator": "General treatment of urban governance, planning traditions and informal governance; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
+     "locator": "General treatment of urban governance, planning traditions and informal governance; cited for general concepts and methods.",
      "vintage": "2018"
     },
     {
      "id": "wcr2022",
      "citation": "UN-Habitat, World Cities Report 2022: Envisaging the Future of Cities",
-     "locator": "General treatment of urban governance, planning traditions and informal governance; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
+     "locator": "General treatment of urban governance, planning traditions and informal governance; cited for general concepts and methods.",
      "vintage": "2022"
     },
     {
@@ -5086,7 +5101,7 @@
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
-     "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
+     "locator": "Admin-0 country polygons used as basemap geometry; point markers are approximate capital or island locator coordinates compiled for this course, not Natural Earth geometry; display names and contested-status treatment follow the boundary note.",
      "vintage": "Version not recorded"
     }
    ],
