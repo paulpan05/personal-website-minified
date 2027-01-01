@@ -44,7 +44,7 @@
        "sourceRefs": [
         {
          "sourceId": "cambridge-umayyad",
-         "locator": "chapters on pre-Islamic poetry"
+         "locator": "ch. 2, 'Pre-Islamic poetry' (El Tayib)"
         }
        ]
       },
@@ -53,7 +53,7 @@
        "sourceRefs": [
         {
          "sourceId": "cambridge-umayyad",
-         "locator": "chapters on pre-Islamic poetry and tribal values"
+         "locator": "ch. 2, 'Pre-Islamic poetry' (El Tayib), incl. appendix on the poets and the pre-Islamic tribes"
         }
        ]
       },
@@ -62,7 +62,7 @@
        "sourceRefs": [
         {
          "sourceId": "cambridge-umayyad",
-         "locator": "chapters on anthologies and transmission"
+         "locator": "ch. 2, 'Pre-Islamic poetry', section 'The Mu'allaqat problem'; ch. 1, 'Background topics', on the Arabic book"
         }
        ]
       }
@@ -81,7 +81,7 @@
         },
         {
          "sourceId": "stetkevych-mute-immortals",
-         "locator": "on qasida pattern"
+         "locator": "introduction and the Imru al-Qays and Labid chapters, on the qasida's ritual pattern"
         }
        ]
       },
@@ -114,7 +114,7 @@
        "sourceRefs": [
         {
          "sourceId": "cambridge-umayyad",
-         "locator": "chapters on poetic form"
+         "locator": "ch. 2, 'Pre-Islamic poetry', sections 'Metre and rhyme' and 'The ode (qasidah)'; ch. 1, 'Arabic metrics'"
         }
        ]
       },
@@ -123,7 +123,7 @@
        "sourceRefs": [
         {
          "sourceId": "stetkevych-mute-immortals",
-         "locator": "on qasida ritual pattern"
+         "locator": "introduction and the Imru al-Qays and Labid chapters, on the qasida's ritual pattern"
         }
        ]
       },
@@ -132,7 +132,7 @@
        "sourceRefs": [
         {
          "sourceId": "cambridge-umayyad",
-         "locator": "chapters on poetic form"
+         "locator": "ch. 2, 'Pre-Islamic poetry', sections 'Metre and rhyme' and 'The ode (qasidah)'; ch. 1, 'Arabic metrics'"
         }
        ]
       }
@@ -147,7 +147,7 @@
        "sourceRefs": [
         {
          "sourceId": "stetkevych-mute-immortals",
-         "locator": "on qasida ritual pattern"
+         "locator": "introduction and the Imru al-Qays and Labid chapters, on the qasida's ritual pattern"
         }
        ]
       },
@@ -156,7 +156,7 @@
        "sourceRefs": [
         {
          "sourceId": "sells-desert-tracings",
-         "locator": "on desert tracings and loss"
+         "locator": "introduction and the Imru al-Qays and Labid odes in Sells's translation"
         }
        ]
       },
@@ -165,7 +165,7 @@
        "sourceRefs": [
         {
          "sourceId": "cambridge-umayyad",
-         "locator": "chapters on transmission and collectors"
+         "locator": "ch. 2, 'Pre-Islamic poetry', section 'The Mu'allaqat problem'; ch. 1, 'Background topics', on the Arabic book"
         }
        ]
       }
@@ -180,7 +180,7 @@
        "sourceRefs": [
         {
          "sourceId": "cambridge-umayyad",
-         "locator": "chapters on transmission and collectors"
+         "locator": "ch. 2, 'Pre-Islamic poetry', section 'The Mu'allaqat problem'; ch. 1, 'Background topics', on the Arabic book"
         }
        ]
       },
@@ -257,7 +257,7 @@
      "sourceRefs": [
       {
        "sourceId": "stetkevych-mute-immortals",
-       "locator": "on qasida ritual pattern"
+       "locator": "introduction and the Imru al-Qays and Labid chapters, on the qasida's ritual pattern"
       }
      ]
     },
@@ -268,7 +268,7 @@
      "sourceRefs": [
       {
        "sourceId": "cambridge-umayyad",
-       "locator": "chapters on poetic form"
+       "locator": "ch. 2, 'Pre-Islamic poetry', sections 'Metre and rhyme' and 'The ode (qasidah)'; ch. 1, 'Arabic metrics'"
       }
      ]
     },
@@ -290,7 +290,7 @@
      "sourceRefs": [
       {
        "sourceId": "cambridge-umayyad",
-       "locator": "chapters on anthologies and transmission"
+       "locator": "ch. 2, 'Pre-Islamic poetry', section 'The Mu'allaqat problem'; ch. 1, 'Background topics', on the Arabic book"
       }
      ]
     },
@@ -301,7 +301,7 @@
      "sourceRefs": [
       {
        "sourceId": "stetkevych-mute-immortals",
-       "locator": "on qasida ritual pattern"
+       "locator": "introduction and the Imru al-Qays and Labid chapters, on the qasida's ritual pattern"
       }
      ]
     },
@@ -312,7 +312,7 @@
      "sourceRefs": [
       {
        "sourceId": "cambridge-umayyad",
-       "locator": "chapters on transmission and collectors"
+       "locator": "ch. 2, 'Pre-Islamic poetry', section 'The Mu'allaqat problem'; ch. 1, 'Background topics', on the Arabic book"
       }
      ]
     }
@@ -350,7 +350,7 @@
      "sourceRefs": [
       {
        "sourceId": "cambridge-umayyad",
-       "locator": "chapters on poetic form"
+       "locator": "ch. 2, 'Pre-Islamic poetry', sections 'Metre and rhyme' and 'The ode (qasidah)'; ch. 1, 'Arabic metrics'"
       }
      ]
     },
@@ -358,7 +358,7 @@
      "id": "PA1-Q3",
      "question": "Tarafa's extended camel description chiefly demonstrates what?",
      "options": [
-      "Knowledge of sea routes used by merchants from Yemen",
+      "Knowledge of caravan tolls and market prices in Yemen",
       "A rejection of the inherited structure of the early ode",
       "Exact knowledge of the animal on which survival depended",
       "A wish to abandon tribal life for city comfort and court patronage"
@@ -386,7 +386,7 @@
      "sourceRefs": [
       {
        "sourceId": "cambridge-umayyad",
-       "locator": "chapters on anthologies and transmission"
+       "locator": "ch. 2, 'Pre-Islamic poetry', section 'The Mu'allaqat problem'; ch. 1, 'Background topics', on the Arabic book"
       }
      ]
     },
@@ -404,7 +404,7 @@
      "sourceRefs": [
       {
        "sourceId": "stetkevych-mute-immortals",
-       "locator": "on qasida ritual pattern"
+       "locator": "introduction and the Imru al-Qays and Labid chapters, on the qasida's ritual pattern"
       }
      ]
     },
@@ -412,7 +412,7 @@
      "id": "PA1-Q6",
      "question": "Why do scholars hesitate to build arguments on one disputed verse?",
      "options": [
-      "Early Arabic had no vocabulary for abstract argument or reflection",
+      "The odes were first written down by European travellers",
       "Later transmission leaves some lines' authorship uncertain",
       "The odes survive chiefly in nineteenth-century translation",
       "Every ode was composed by a committee of tribal poets"
@@ -422,7 +422,7 @@
      "sourceRefs": [
       {
        "sourceId": "cambridge-umayyad",
-       "locator": "chapters on transmission and collectors"
+       "locator": "ch. 2, 'Pre-Islamic poetry', section 'The Mu'allaqat problem'; ch. 1, 'Background topics', on the Arabic book"
       }
      ]
     }
@@ -480,7 +480,7 @@
      },
      {
       "sourceId": "stetkevych-mute-immortals",
-      "locator": "on qasida ritual pattern"
+      "locator": "introduction and the Imru al-Qays and Labid chapters, on the qasida's ritual pattern"
      }
     ]
    }
@@ -518,7 +518,7 @@
     "rights": "in-copyright-brief-quote",
     "excerpt": {
      "text": "Which, then, of your Lord's blessings do you both deny?",
-     "attribution": "Qur'an, sura al-Rahman (55), refrain, trans. M. A. S. Abdel Haleem"
+     "attribution": "Qur'an, sura al-Rahman (55:13 and refrain), trans. M. A. S. Abdel Haleem"
     },
     "readingNote": "Excerpt-first: read the named suras in Abdel Haleem, then compare one short passage in Pickthall (1930) and Yusuf Ali (1934) to see translation choices. Do not assume either older translation is public domain in the United States — Yusuf Ali (died 1953) in particular must be treated as in copyright there — so quote all three translations briefly and check rights for your territory before reproducing more. This is literary study of form only; no confessional response is asked for and no requirement to read the whole text."
    },
@@ -532,7 +532,7 @@
        "sourceRefs": [
         {
          "sourceId": "neuwirth-quran-late-antiquity",
-         "locator": "on late antique Arabic literary culture"
+         "locator": "introduction and the chapters on the Qur'an's late-antique milieu"
         }
        ]
       },
@@ -541,7 +541,7 @@
        "sourceRefs": [
         {
          "sourceId": "encyclopaedia-quran",
-         "locator": "entries on recitation"
+         "locator": "entry 'Recitation of the Qur'an'"
         }
        ]
       },
@@ -550,7 +550,7 @@
        "sourceRefs": [
         {
          "sourceId": "encyclopaedia-quran",
-         "locator": "entries on reception and influence on Arabic literature"
+         "locator": "entry 'Literature and the Qur'an'"
         }
        ]
       }
@@ -598,7 +598,7 @@
        "sourceRefs": [
         {
          "sourceId": "neuwirth-quran-late-antiquity",
-         "locator": "on sura form"
+         "locator": "the chapters on sura composition and the Meccan suras"
         }
        ]
       },
@@ -607,7 +607,7 @@
        "sourceRefs": [
         {
          "sourceId": "neuwirth-quran-late-antiquity",
-         "locator": "on sura form"
+         "locator": "the chapters on sura composition and the Meccan suras"
         }
        ]
       },
@@ -616,11 +616,11 @@
        "sourceRefs": [
         {
          "sourceId": "farrin-structure",
-         "locator": "on ring composition"
+         "locator": "the al-Rahman and al-Kahf analyses, on ring composition"
         },
         {
          "sourceId": "mir-coherence",
-         "locator": "on islahi's nazm"
+         "locator": "the chapters presenting Islahi's concept of nazm, with the sura analyses"
         }
        ]
       }
@@ -635,7 +635,7 @@
        "sourceRefs": [
         {
          "sourceId": "neuwirth-quran-late-antiquity",
-         "locator": "on sura composition in late antiquity"
+         "locator": "the chapters on sura composition and the Meccan suras"
         }
        ]
       },
@@ -644,15 +644,15 @@
        "sourceRefs": [
         {
          "sourceId": "mir-coherence",
-         "locator": "on islahi's nazm"
+         "locator": "the chapters presenting Islahi's concept of nazm, with the sura analyses"
         },
         {
          "sourceId": "encyclopaedia-quran",
-         "locator": "entries on compilation and Wansbrough thesis"
+         "locator": "entries 'Codices of the Qur'an' and 'Chronology and the Qur'an'"
         },
         {
          "sourceId": "neuwirth-quran-late-antiquity",
-         "locator": "on sura composition"
+         "locator": "the chapters on sura composition and the Meccan suras"
         }
        ]
       },
@@ -661,7 +661,7 @@
        "sourceRefs": [
         {
          "sourceId": "boullata-literary-structures",
-         "locator": "on i'jaz and classical criticism"
+         "locator": "the essays on i'jaz and classical Qur'anic criticism in Boullata's edited volume"
         }
        ]
       }
@@ -685,11 +685,11 @@
        "sourceRefs": [
         {
          "sourceId": "neuwirth-quran-late-antiquity",
-         "locator": "on sura composition in late antiquity"
+         "locator": "the chapters on sura composition and the Meccan suras"
         },
         {
          "sourceId": "encyclopaedia-quran",
-         "locator": "entries on dating and compilation"
+         "locator": "entries 'Chronology and the Qur'an' and 'Codices of the Qur'an'"
         }
        ]
       }
@@ -771,7 +771,7 @@
      "sourceRefs": [
       {
        "sourceId": "abdel-haleem-quran",
-       "locator": "contents and sura order"
+       "locator": "contents list: the 114 suras in their canonical order, al-Fatiha first"
       }
      ]
     },
@@ -782,7 +782,7 @@
      "sourceRefs": [
       {
        "sourceId": "neuwirth-quran-late-antiquity",
-       "locator": "on sura form"
+       "locator": "the chapters on sura composition and the Meccan suras"
       }
      ]
     },
@@ -815,7 +815,7 @@
      "sourceRefs": [
       {
        "sourceId": "boullata-literary-structures",
-       "locator": "on i'jaz and classical criticism"
+       "locator": "the essays on i'jaz and classical Qur'anic criticism in Boullata's edited volume"
       }
      ]
     },
@@ -826,7 +826,7 @@
      "sourceRefs": [
       {
        "sourceId": "neuwirth-quran-late-antiquity",
-       "locator": "on sura composition in late antiquity"
+       "locator": "the chapters on sura composition and the Meccan suras"
       }
      ]
     }
@@ -846,7 +846,7 @@
      "sourceRefs": [
       {
        "sourceId": "abdel-haleem-quran",
-       "locator": "contents and sura order"
+       "locator": "contents list: the 114 suras in their canonical order, al-Fatiha first"
       }
      ]
     },
@@ -892,7 +892,7 @@
      "options": [
       "A doctrine within tradition, studied as reception",
       "Proof that no sura can be analysed for structure",
-      "A laboratory finding about Arabic prose rhythm",
+      "A ruling that translation into other languages is forbidden",
       "A modern theory proposed by European translators"
      ],
      "correct": 0,
@@ -900,7 +900,7 @@
      "sourceRefs": [
       {
        "sourceId": "boullata-literary-structures",
-       "locator": "on i'jaz and classical criticism"
+       "locator": "the essays on i'jaz and classical Qur'anic criticism in Boullata's edited volume"
       }
      ]
     },
@@ -918,7 +918,7 @@
      "sourceRefs": [
       {
        "sourceId": "neuwirth-quran-late-antiquity",
-       "locator": "on sura form"
+       "locator": "the chapters on sura composition and the Meccan suras"
       }
      ]
     },
@@ -926,7 +926,7 @@
      "id": "PA2-Q6",
      "question": "Neuwirth's approach to suras emphasises which claim?",
      "options": [
-      "They are best approached as legal codes rather than literature",
+      "They are chiefly chronicles arranged year by year",
       "They were translated from Greek philosophical treatises",
       "They are composed units in a late antique setting",
       "They are random collections with no communicative shape"
@@ -936,7 +936,7 @@
      "sourceRefs": [
       {
        "sourceId": "neuwirth-quran-late-antiquity",
-       "locator": "on sura composition in late antiquity"
+       "locator": "the chapters on sura composition and the Meccan suras"
       }
      ]
     }
@@ -994,7 +994,7 @@
      },
      {
       "sourceId": "mir-coherence",
-      "locator": "on islahi's nazm"
+      "locator": "the chapters presenting Islahi's concept of nazm, with the sura analyses"
      }
     ]
    }
@@ -1046,7 +1046,7 @@
        "sourceRefs": [
         {
          "sourceId": "cambridge-abbasid",
-         "locator": "chapters on Abbasid prose and secretaries"
+         "locator": "ch. 1, 'Adab and the concept of belles-lettres' (Bonebakker), section 'Adab and the professions'; ch. 3, 'Ibn al-Muqaffa and early Abbasid prose'"
         }
        ]
       },
@@ -1055,7 +1055,7 @@
        "sourceRefs": [
         {
          "sourceId": "cambridge-abbasid",
-         "locator": "chapters on adab"
+         "locator": "ch. 1, 'Adab and the concept of belles-lettres' (Bonebakker)"
         }
        ]
       },
@@ -1079,7 +1079,7 @@
        "sourceRefs": [
         {
          "sourceId": "monroe-hamadhani",
-         "locator": "on maqamat as narrative"
+         "locator": "the Hamadhani episode analyses, on the maqamat as picaresque narrative"
         }
        ]
       },
@@ -1097,7 +1097,7 @@
        "sourceRefs": [
         {
          "sourceId": "monroe-hamadhani",
-         "locator": "on maqamat as narrative"
+         "locator": "the Hamadhani episode analyses, on the maqamat as picaresque narrative"
         }
        ]
       }
@@ -1112,7 +1112,7 @@
        "sourceRefs": [
         {
          "sourceId": "cambridge-abbasid",
-         "locator": "chapters on rhymed prose"
+         "locator": "ch. 7, 'Al-Hamadhani, al-Hariri and the maqamat genre' (Beeston)"
         }
        ]
       },
@@ -1130,7 +1130,7 @@
        "sourceRefs": [
         {
          "sourceId": "cambridge-abbasid",
-         "locator": "chapters on Abbasid prose"
+         "locator": "ch. 3, 'Ibn al-Muqaffa and early Abbasid prose'; ch. 4, 'Al-Jahiz' (Pellat)"
         }
        ]
       }
@@ -1145,7 +1145,7 @@
        "sourceRefs": [
         {
          "sourceId": "monroe-hamadhani",
-         "locator": "on maqamat as picaresque narrative"
+         "locator": "the Hamadhani episode analyses, on the maqamat as picaresque narrative"
         }
        ]
       },
@@ -1154,7 +1154,7 @@
        "sourceRefs": [
         {
          "sourceId": "kilito-doubles",
-         "locator": "on authorial doubles and impersonation"
+         "locator": "the essays on authorial doubles and impersonation in classical Arabic culture"
         }
        ]
       },
@@ -1163,7 +1163,7 @@
        "sourceRefs": [
         {
          "sourceId": "cambridge-abbasid",
-         "locator": "chapters on Abbasid secretarial culture"
+         "locator": "ch. 1, 'Adab and the concept of belles-lettres', section 'Adab and the professions'"
         }
        ]
       }
@@ -1191,7 +1191,7 @@
        "sourceRefs": [
         {
          "sourceId": "monroe-hamadhani",
-         "locator": "on maqamat as picaresque narrative"
+         "locator": "the Hamadhani episode analyses, on the maqamat as picaresque narrative"
         }
        ]
       },
@@ -1282,7 +1282,7 @@
      "sourceRefs": [
       {
        "sourceId": "cambridge-abbasid",
-       "locator": "chapters on adab"
+       "locator": "ch. 1, 'Adab and the concept of belles-lettres' (Bonebakker)"
       }
      ]
     },
@@ -1293,7 +1293,7 @@
      "sourceRefs": [
       {
        "sourceId": "monroe-hamadhani",
-       "locator": "on maqamat as picaresque narrative"
+       "locator": "the Hamadhani episode analyses, on the maqamat as picaresque narrative"
       }
      ]
     },
@@ -1315,7 +1315,7 @@
      "sourceRefs": [
       {
        "sourceId": "cambridge-abbasid",
-       "locator": "chapters on rhymed prose"
+       "locator": "ch. 7, 'Al-Hamadhani, al-Hariri and the maqamat genre' (Beeston)"
       }
      ]
     },
@@ -1326,7 +1326,7 @@
      "sourceRefs": [
       {
        "sourceId": "monroe-hamadhani",
-       "locator": "on maqamat as narrative"
+       "locator": "the Hamadhani episode analyses, on the maqamat as picaresque narrative"
       }
      ]
     },
@@ -1337,7 +1337,7 @@
      "sourceRefs": [
       {
        "sourceId": "monroe-hamadhani",
-       "locator": "on maqamat as picaresque narrative"
+       "locator": "the Hamadhani episode analyses, on the maqamat as picaresque narrative"
       }
      ]
     }
@@ -1357,7 +1357,7 @@
      "sourceRefs": [
       {
        "sourceId": "monroe-hamadhani",
-       "locator": "on maqamat as narrative"
+       "locator": "the Hamadhani episode analyses, on the maqamat as picaresque narrative"
       }
      ]
     },
@@ -1393,7 +1393,7 @@
      "sourceRefs": [
       {
        "sourceId": "cambridge-abbasid",
-       "locator": "chapters on adab"
+       "locator": "ch. 1, 'Adab and the concept of belles-lettres' (Bonebakker)"
       }
      ]
     },
@@ -1411,7 +1411,7 @@
      "sourceRefs": [
       {
        "sourceId": "cambridge-abbasid",
-       "locator": "chapters on rhymed prose"
+       "locator": "ch. 7, 'Al-Hamadhani, al-Hariri and the maqamat genre' (Beeston)"
       }
      ]
     },
@@ -1429,7 +1429,7 @@
      "sourceRefs": [
       {
        "sourceId": "monroe-hamadhani",
-       "locator": "on maqamat as narrative"
+       "locator": "the Hamadhani episode analyses, on the maqamat as picaresque narrative"
       }
      ]
     },
@@ -1447,7 +1447,7 @@
      "sourceRefs": [
       {
        "sourceId": "monroe-hamadhani",
-       "locator": "on maqamat as picaresque narrative"
+       "locator": "the Hamadhani episode analyses, on the maqamat as picaresque narrative"
       }
      ]
     }
@@ -1505,7 +1505,7 @@
      },
      {
       "sourceId": "monroe-hamadhani",
-      "locator": "on the maqamat as picaresque narrative"
+      "locator": "the Hamadhani episode analyses, on the maqamat as picaresque narrative"
      }
     ]
    }
@@ -1541,7 +1541,7 @@
     "translator": "Dick Davis; Arthur George Warner and Edmond Warner",
     "rights": "in-copyright-brief-quote",
     "excerpt": null,
-    "readingNote": "Read the named episodes in Davis, excerpt-first, and compare one passage in the Warners' translation to see what abridgement and modernisation change. Davis is in copyright, so quote briefly; check the Warners volume's status in your territory before reproducing more than a brief passage. The Persian critical edition by Jalal Khaleqi-Motlaq is referenced, not assigned."
+    "readingNote": "Read the named episodes in Davis, excerpt-first, and compare one passage in the Warners' translation to see what abridgement and modernisation change. Davis is in copyright, so quote briefly; the Warners' 1905-25 translation is public domain and openly available in digital libraries. The Persian critical edition by Jalal Khaleqi-Motlaq is referenced, not assigned."
    },
    "sections": [
     {
@@ -1552,8 +1552,8 @@
        "text": "Ferdowsi wrote in Tus under the Ghaznavids, drawing on earlier prose and verse Shahnamehs and on oral and written Iranian traditions.",
        "sourceRefs": [
         {
-         "sourceId": "history-persian-literature",
-         "locator": "chapters on Ferdowsi and the epic tradition"
+         "sourceId": "yamamoto-oral-epics",
+         "locator": "the chapters on the Shahnameh's sources and the storytellers (naqqals)"
         }
        ]
       },
@@ -1562,16 +1562,16 @@
        "sourceRefs": [
         {
          "sourceId": "davis-epic-sedition",
-         "locator": "on kingship and sedition"
+         "locator": "the Rostam and Siyavash chapters, on kingship and sedition"
         }
        ]
       },
       {
-       "text": "Illustrated manuscripts from later centuries made the epic a visual as well as verbal treasury across Iran and beyond.",
+       "text": "Illustrated manuscripts from later centuries made the epic a visual as well as verbal treasury across Iran and beyond, a reception Davis's introduction surveys.",
        "sourceRefs": [
         {
-         "sourceId": "history-persian-literature",
-         "locator": "chapters on Shahnameh in manuscript culture"
+         "sourceId": "davis-shahnameh",
+         "locator": "translator's introduction, on the poem and its illustrated manuscripts"
         }
        ]
       }
@@ -1618,8 +1618,8 @@
        "text": "Masnavi couplets rhyme in pairs, allowing long narrative to move quickly without a single sustained rhyme.",
        "sourceRefs": [
         {
-         "sourceId": "history-persian-literature",
-         "locator": "chapters on epic form"
+         "sourceId": "davis-shahnameh",
+         "locator": "translator's introduction, on masnavi form"
         }
        ]
       },
@@ -1652,7 +1652,7 @@
        "sourceRefs": [
         {
          "sourceId": "davis-epic-sedition",
-         "locator": "on kingship and sedition"
+         "locator": "the Rostam and Siyavash chapters, on kingship and sedition"
         }
        ]
       },
@@ -1661,16 +1661,16 @@
        "sourceRefs": [
         {
          "sourceId": "davidson-poet-hero",
-         "locator": "on oral-formulaic epic"
+         "locator": "the chapters on the oral-formulaic making of the Shahnameh"
         }
        ]
       },
       {
-       "text": "Historians of Persian literature in the Yarshater volumes place Ferdowsi at the centre of New Persian literary formation.",
+       "text": "Kumiko Yamamoto traces the oral storytelling traditions behind Persian epic, placing Ferdowsi's written poem within a living performance culture.",
        "sourceRefs": [
         {
-         "sourceId": "history-persian-literature",
-         "locator": "chapters on Ferdowsi and the epic tradition"
+         "sourceId": "yamamoto-oral-epics",
+         "locator": "the chapters on naqqali storytelling and the Persian epic tradition"
         }
        ]
       }
@@ -1684,8 +1684,8 @@
        "text": "The poem's sources and Ferdowsi's biography contain legendary accretions, so specific anecdotes about patronage need caution.",
        "sourceRefs": [
         {
-         "sourceId": "history-persian-literature",
-         "locator": "chapters on Ferdowsi and the epic tradition"
+         "sourceId": "davis-epic-sedition",
+         "locator": "the opening chapters on Ferdowsi, Mahmud's patronage and the legend"
         }
        ]
       },
@@ -1734,10 +1734,10 @@
    },
    "sources": [
     {
-     "id": "history-persian-literature",
-     "title": "A History of Persian Literature",
-     "author": "Ehsan Yarshater (general ed.)",
-     "publisher": "I.B. Tauris / Bloomsbury Academic",
+     "id": "yamamoto-oral-epics",
+     "title": "The Oral Background of Persian Epics: Storytelling and Politics",
+     "author": "Kumiko Yamamoto",
+     "publisher": "Brill",
      "kind": "academic-book"
     },
     {
@@ -1776,8 +1776,8 @@
      "back": "Masnavi: rhyming couplets, roughly fifty thousand of them, allowing long narrative movement.",
      "sourceRefs": [
       {
-       "sourceId": "history-persian-literature",
-       "locator": "chapters on epic form"
+       "sourceId": "yamamoto-oral-epics",
+       "locator": "the chapters on epic form and oral-formulaic composition"
       }
      ]
     },
@@ -1787,8 +1787,8 @@
      "back": "Around 1010, after decades of work in Tus.",
      "sourceRefs": [
       {
-       "sourceId": "history-persian-literature",
-       "locator": "chapters on Ferdowsi and the epic tradition"
+       "sourceId": "yamamoto-oral-epics",
+       "locator": "the chapters on Ferdowsi, his sources and the storytellers"
       }
      ]
     },
@@ -1821,7 +1821,7 @@
      "sourceRefs": [
       {
        "sourceId": "davis-epic-sedition",
-       "locator": "on kingship and sedition"
+       "locator": "the Rostam and Siyavash chapters, on kingship and sedition"
       }
      ]
     },
@@ -1831,8 +1831,8 @@
      "back": "Its diction, sparing with Arabic loanwords, helped fix literary Persian as a high cultural language.",
      "sourceRefs": [
       {
-       "sourceId": "history-persian-literature",
-       "locator": "chapters on Ferdowsi and the epic tradition"
+       "sourceId": "yamamoto-oral-epics",
+       "locator": "the chapters on Ferdowsi, his sources and the storytellers"
       }
      ]
     }
@@ -1851,8 +1851,8 @@
      "explanation": "Paired rhyme lets fifty thousand couplets carry long narrative.",
      "sourceRefs": [
       {
-       "sourceId": "history-persian-literature",
-       "locator": "chapters on epic form"
+       "sourceId": "davis-shahnameh",
+       "locator": "translator's introduction, on form and language"
       }
      ]
     },
@@ -1880,7 +1880,7 @@
      "options": [
       "Tyranny made bodily: the king feeds on subjects",
       "A symbol of the king's wisdom and long life",
-      "A decorative motif borrowed from Indian epic",
+      "A mark of royal wisdom inherited from Jamshid",
       "Evidence of Zahhak's devotion to his people"
      ],
      "correct": 0,
@@ -1906,7 +1906,7 @@
      "sourceRefs": [
       {
        "sourceId": "davis-epic-sedition",
-       "locator": "on kingship and sedition"
+       "locator": "the Rostam and Siyavash chapters, on kingship and sedition"
       }
      ]
     },
@@ -1917,14 +1917,14 @@
       "Predominant use of Arabic court and administrative terminology",
       "Persian diction sparing in Arabic loanwords",
       "Avoidance of Iranian vocabulary in favour of imported terms",
-      "A mixture of Turkish and Mongolian loanwords"
+      "Persian mixed with extensive Greek terminology"
      ],
      "correct": 1,
      "explanation": "That diction helped establish literary Persian.",
      "sourceRefs": [
       {
-       "sourceId": "history-persian-literature",
-       "locator": "chapters on Ferdowsi and the epic tradition"
+       "sourceId": "davis-shahnameh",
+       "locator": "translator's introduction, on form and language"
       }
      ]
     },
@@ -2000,7 +2000,7 @@
      },
      {
       "sourceId": "davis-epic-sedition",
-      "locator": "on kingship and sedition"
+      "locator": "the Rostam and Siyavash chapters, on kingship and sedition"
      }
     ]
    }
@@ -2038,7 +2038,7 @@
     "rights": "in-copyright-brief-quote",
     "excerpt": {
      "text": "Listen to the reed how it tells a tale, complaining of separations— Saying, 'Ever since I was parted from the reed-bed, my lament hath caused man and woman to moan.'",
-     "attribution": "Rumi, Masnavi, opening, trans. R. A. Nicholson (1926)"
+     "attribution": "Rumi, Masnavi, Book I, verses 1-2 (opening), trans. R. A. Nicholson (1926)"
     },
     "readingNote": "Read the Masnavi opening and two story-units in Nicholson, six Hafez ghazals in Bell checked against Avery and Heath-Stubbs, and Gulistan anecdotes in Rehatsek checked against Thackston. Bell (1897) and Rehatsek (1888) are public domain and openly available in digital libraries; Nicholson's translation appeared over 1925-40, so treat it as brief-quotation only unless you have checked the volume's status in your territory, as with the in-copyright Avery/Heath-Stubbs and Thackston comparison versions. Coleman Barks versions are discussed only as a reception case in the translation module, not assigned as translation."
    },
@@ -2052,7 +2052,7 @@
        "sourceRefs": [
         {
          "sourceId": "history-persian-literature",
-         "locator": "chapters on Persian lyric"
+         "locator": "the ghazal and court-lyric chapters of vol. II"
         }
        ]
       },
@@ -2061,7 +2061,7 @@
        "sourceRefs": [
         {
          "sourceId": "history-persian-literature",
-         "locator": "chapters on Rumi, Saadi and Hafez"
+         "locator": "the Rumi, Saadi and Hafez chapters of vol. II"
         }
        ]
       },
@@ -2070,7 +2070,7 @@
        "sourceRefs": [
         {
          "sourceId": "meisami-court-poetry",
-         "locator": "on court poetry and the divan"
+         "locator": "the chapters on the court divan and its genres"
         }
        ]
       }
@@ -2118,7 +2118,7 @@
        "sourceRefs": [
         {
          "sourceId": "meisami-court-poetry",
-         "locator": "on ghazal form"
+         "locator": "the ghazal chapters, on form and the beloved"
         }
        ]
       },
@@ -2155,7 +2155,7 @@
        "sourceRefs": [
         {
          "sourceId": "meisami-court-poetry",
-         "locator": "on court poetry and patronage"
+         "locator": "the chapters on court patronage and the divan"
         }
        ]
       },
@@ -2164,16 +2164,16 @@
        "sourceRefs": [
         {
          "sourceId": "schimmel-veil",
-         "locator": "on mystical symbolism"
+         "locator": "the Rumi and Hafez chapters, on wine, rose and beloved symbolism"
         }
        ]
       },
       {
-       "text": "Historians in the Yarshater volumes distinguish the three poets' milieux rather than merging them into one timeless Sufi voice.",
+       "text": "Contributors to Yarshater's lyric-poetry volume distinguish the three poets' milieux rather than merging them into one timeless Sufi voice.",
        "sourceRefs": [
         {
          "sourceId": "history-persian-literature",
-         "locator": "chapters on Rumi, Saadi and Hafez"
+         "locator": "the Rumi, Saadi and Hafez chapters of vol. II"
         }
        ]
       }
@@ -2188,7 +2188,7 @@
        "sourceRefs": [
         {
          "sourceId": "schimmel-veil",
-         "locator": "on mystical symbolism"
+         "locator": "the Rumi and Hafez chapters, on wine, rose and beloved symbolism"
         }
        ]
       },
@@ -2234,8 +2234,8 @@
    "sources": [
     {
      "id": "history-persian-literature",
-     "title": "A History of Persian Literature",
-     "author": "Ehsan Yarshater (general ed.)",
+     "title": "A History of Persian Literature, Vol. II: Persian Lyric Poetry in the Classical Era, 800-1500",
+     "author": "Ehsan Yarshater (ed.)",
      "publisher": "I.B. Tauris / Bloomsbury Academic",
      "kind": "academic-book"
     },
@@ -2283,7 +2283,7 @@
      "sourceRefs": [
       {
        "sourceId": "meisami-court-poetry",
-       "locator": "on ghazal form"
+       "locator": "the ghazal chapters, on form and the beloved"
       }
      ]
     },
@@ -2327,7 +2327,7 @@
      "sourceRefs": [
       {
        "sourceId": "schimmel-veil",
-       "locator": "on mystical symbolism"
+       "locator": "the Rumi and Hafez chapters, on wine, rose and beloved symbolism"
       }
      ]
     },
@@ -2338,7 +2338,7 @@
      "sourceRefs": [
       {
        "sourceId": "meisami-court-poetry",
-       "locator": "on court poetry and patronage"
+       "locator": "the chapters on court patronage and the divan"
       }
      ]
     }
@@ -2358,7 +2358,7 @@
      "sourceRefs": [
       {
        "sourceId": "meisami-court-poetry",
-       "locator": "on ghazal form"
+       "locator": "the ghazal chapters, on form and the beloved"
       }
      ]
     },
@@ -2369,7 +2369,7 @@
       "A call to abandon poetry for legal scholarship",
       "Separation from an origin and longing to return",
       "Pride in musical skill learned at a royal court",
-      "Anger at merchants who sell reed flutes dearly"
+      "Grief for a beloved who has left the court"
      ],
      "correct": 1,
      "explanation": "The reed laments parting from the reed-bed, a figure for exile and longing.",
@@ -2412,7 +2412,7 @@
      "sourceRefs": [
       {
        "sourceId": "schimmel-veil",
-       "locator": "on mystical symbolism"
+       "locator": "the Rumi and Hafez chapters, on wine, rose and beloved symbolism"
       }
      ]
     },
@@ -2448,7 +2448,7 @@
      "sourceRefs": [
       {
        "sourceId": "schimmel-veil",
-       "locator": "on mystical symbolism"
+       "locator": "the Rumi and Hafez chapters, on wine, rose and beloved symbolism"
       }
      ]
     }
@@ -2506,7 +2506,7 @@
      },
      {
       "sourceId": "schimmel-veil",
-      "locator": "on mystical symbolism"
+      "locator": "the Rumi and Hafez chapters, on wine, rose and beloved symbolism"
      }
     ]
    }
@@ -2525,25 +2525,25 @@
    "entry": {
     "invitation": "A storyteller keeps herself alive by never finishing the story before dawn.",
     "whyItMatters": "The Nights is the most influential story-collection to travel from Arabic into world literature. Its history also warns readers that a famous classic may be an editorial construction, not a single stable book.",
-    "shortAnswer": "The frame is stark. King Shahriyar, betrayed and murderous, marries a new bride each night and kills her at dawn. Shahrazad volunteers, tells a story, and breaks off at a cliffhanger; the king spares her to hear the end, and the postponement stretches across a thousand and one nights until the frame resolves. Inside it, tales nest within tales: a merchant tells of a jinni, characters trade life stories to ransom a life, cycles such as Sindbad gather voyages under one teller. The collection itself was fluid. Arabic manuscripts differ greatly; the oldest substantial witness, edited by Muhsin Mahdi, is a fourteenth-century Syrian text with far fewer nights than later Egyptian compilations. Antoine Galland's French version of 1704-17 made the book a European sensation and added tales, including Aladdin and Ali Baba, that are absent from the early Arabic manuscripts. Richard Burton's Victorian translation and Husain Haddawy's modern version, based on Mahdi, present very different books under one title. Reading the Nights means asking which Nights.",
+    "shortAnswer": "The frame is stark. King Shahriyar, betrayed and murderous, marries a new bride each night and kills her at dawn. Shahrazad volunteers, tells a story, and breaks off at a cliffhanger; the king spares her to hear the end, and the postponement stretches across a thousand and one nights until the frame resolves. Inside it, tales nest within tales: a merchant pleads with a demon (a jinni), characters trade life stories to ransom a life, cycles such as Sindbad gather voyages under one teller. The collection itself was fluid. Arabic manuscripts differ greatly; the oldest substantial witness is a Syrian manuscript edited by Muhsin Mahdi, who dated it to the fourteenth century; Heinz Grotzfeld argued from a coin named in the text that it cannot predate about 1450, so a fifteenth-century date is also defended. It contains far fewer nights than later Egyptian compilations. Antoine Galland's French version of 1704-17 made the book a European sensation. Its most famous tales, Aladdin and Ali Baba, are absent from the early Arabic manuscripts: they were told to Galland in Paris in 1709 by Hanna Diyab, a Syrian storyteller from Aleppo, whom Galland never credited in print. Richard Burton's Victorian translation and Husain Haddawy's modern version, based on Mahdi, present very different books under one title. Reading the Nights means asking which Nights.",
     "canSay": [
      "Shahrazad's cliffhangers turn storytelling into survival and generate the frame.",
      "Tales nest inside tales, with tellers ransoming lives or competing in narration.",
-     "Galland added famous tales absent from early Arabic manuscripts; editions differ radically."
+     "Aladdin and Ali Baba were told to Galland by the Syrian storyteller Hanna Diyab and are absent from early Arabic manuscripts; editions differ radically."
     ],
     "shouldNotClaim": [
-     "Do not assume Aladdin or Ali Baba come from the early Arabic manuscripts; they entered through Galland's version.",
+     "Do not credit Galland alone with Aladdin or Ali Baba, or assume they come from the early Arabic manuscripts: Hanna Diyab told them to Galland in Paris in 1709 and went uncredited.",
      "Do not treat Burton as a transparent window on the Arabic; his version is a Victorian performance with its own agenda."
     ],
     "sixtySeconds": "Shahrazad survives by breaking off each tale at dawn, so the frame generates a thousand nights of nested stories. The collection was fluid in Arabic, and Galland, Burton and Haddawy each present a different book. Always ask which Nights you are reading."
    },
    "primary": {
-    "work": "Alf Layla wa-Layla: frame tale, Merchant and the Jinni, Sindbad I, Aladdin as Galland-only case",
-    "edition": "The Arabian Nights, trans. Husain Haddawy (Norton, based on Muhsin Mahdi’s Leiden edition); Sindbad and Other Popular Stories, trans. Husain Haddawy (Norton), for Sindbad, which the early Syrian manuscript does not contain; The Book of the Thousand Nights and a Night, trans. Richard Burton (1885-88); Galland’s French version (1704-17) in excerpt",
-    "translator": "Husain Haddawy; Richard Burton; Antoine Galland",
+    "work": "Alf Layla wa-Layla: frame tale, Merchant and the Demon, Sindbad I, Aladdin as the Galland-and-Diyab case",
+    "edition": "The Arabian Nights, trans. Husain Haddawy (Norton, based on Muhsin Mahdi’s Leiden edition); Sindbad and Other Popular Stories, trans. Husain Haddawy (Norton), for Sindbad, which the early Syrian manuscript does not contain; The Book of the Thousand Nights and a Night, trans. Richard Burton (1885-88); Les mille et une nuits, trans. Antoine Galland (1704-17), in excerpt, including Aladdin as told by Hanna Diyab",
+    "translator": "Husain Haddawy; Richard Burton; Antoine Galland, whose Aladdin and Ali Baba came from tales told by Hanna Diyab",
     "rights": "in-copyright-brief-quote",
     "excerpt": null,
-    "readingNote": "Read the frame and the Merchant and the Jinni in Haddawy’s Mahdi-based Arabian Nights, Sindbad’s first voyage in Haddawy’s Sindbad volume (the tale is absent from the early Syrian manuscript), then compare a passage in Burton and read Aladdin explicitly as a Galland case. Burton and Galland are public domain and openly available; Haddawy is in copyright, a library or bookstore copy."
+    "readingNote": "Read the frame and the Merchant and the Demon in Haddawy’s Mahdi-based Arabian Nights, Sindbad’s first voyage in Haddawy’s Sindbad volume (the tale is absent from the early Syrian manuscript), then compare a passage in Burton and read Aladdin explicitly as a tale Hanna Diyab told Galland, who published it without crediting him. Note the dating debate over Mahdi's Syrian manuscript: Mahdi argued fourteenth century, Heinz Grotzfeld fifteenth. Burton and Galland are public domain and openly available; Haddawy is in copyright, a library or bookstore copy."
    },
    "sections": [
     {
@@ -2555,7 +2555,7 @@
        "sourceRefs": [
         {
          "sourceId": "irwin-companion",
-         "locator": "on origins and manuscripts"
+         "locator": "the chapters on the Nights' origins and the Arabic manuscripts"
         }
        ]
       },
@@ -2564,7 +2564,7 @@
        "sourceRefs": [
         {
          "sourceId": "mahdi-nights",
-         "locator": "introduction to the edition of the fourteenth-century Syrian manuscript"
+         "locator": "introduction to the edition of the Syrian manuscript (Mahdi: fourteenth century; Grotzfeld argued fifteenth)"
         }
        ]
       },
@@ -2573,7 +2573,20 @@
        "sourceRefs": [
         {
          "sourceId": "warner-stranger-magic",
-         "locator": "on European reception"
+         "locator": "the chapters on Galland, Burton and the European reception"
+        }
+       ]
+      },
+      {
+       "text": "In Paris in 1709 the Syrian storyteller Hanna Diyab, from Aleppo, told Galland tales including Aladdin and Ali Baba; Galland published them without naming him, and scholars such as Ruth Bottigheimer and Paulo Lemos Horta now argue Diyab should be treated as an author of those tales, not a mere source.",
+       "sourceRefs": [
+        {
+         "sourceId": "irwin-companion",
+         "locator": "the Galland chapter, on Hanna Diyab and the added tales"
+        },
+        {
+         "sourceId": "galland-nuits",
+         "locator": "Aladdin and Ali Baba in Galland's version"
         }
        ]
       }
@@ -2584,11 +2597,11 @@
      "title": "Close reading",
      "bullets": [
       {
-       "text": "The Merchant and the Jinni stages storytelling as ransom: old men trade marvellous life stories for a third of the merchant's life each.",
+       "text": "The Story of the Merchant and the Demon (Haddawy's title) stages storytelling as ransom: old men trade marvellous life stories for a third of the merchant's life each.",
        "sourceRefs": [
         {
          "sourceId": "haddawy-nights",
-         "locator": "Merchant and the Jinni"
+         "locator": "'The Story of the Merchant and the Demon'"
         }
        ]
       },
@@ -2605,7 +2618,7 @@
        "text": "Sindbad's voyages repeat departure, disaster, wealth and return, making pattern and variation the pleasure.",
        "sourceRefs": [
         {
-         "sourceId": "haddawy-sindbad",
+         "sourceId": "haddawy-nights",
          "locator": "first voyage of Sindbad"
         }
        ]
@@ -2621,7 +2634,7 @@
        "sourceRefs": [
         {
          "sourceId": "irwin-companion",
-         "locator": "on structure and cycles"
+         "locator": "the chapters on the frame, the story cycles and nesting"
         }
        ]
       },
@@ -2630,7 +2643,7 @@
        "sourceRefs": [
         {
          "sourceId": "mahdi-nights",
-         "locator": "introduction to the edition of the fourteenth-century Syrian manuscript"
+         "locator": "introduction to the edition of the Syrian manuscript (Mahdi: fourteenth century; Grotzfeld argued fifteenth)"
         }
        ]
       },
@@ -2639,7 +2652,7 @@
        "sourceRefs": [
         {
          "sourceId": "irwin-companion",
-         "locator": "on recensions"
+         "locator": "the chapters on the Syrian and Egyptian recensions"
         }
        ]
       }
@@ -2654,16 +2667,16 @@
        "sourceRefs": [
         {
          "sourceId": "irwin-companion",
-         "locator": "on Nights manuscripts and recensions"
+         "locator": "the chapters on the Arabic manuscripts and recensions"
         }
        ]
       },
       {
-       "text": "Muhsin Mahdi's edition of the fourteenth-century Syrian manuscript reset scholarly discussion of what the earliest recoverable text contains.",
+       "text": "Muhsin Mahdi's edition of the Syrian manuscript reset scholarly discussion of the earliest recoverable text; Mahdi dated the copy to the fourteenth century, while Heinz Grotzfeld argued from the ashrafi coin named in night 133 that it cannot be earlier than about 1450.",
        "sourceRefs": [
         {
          "sourceId": "mahdi-nights",
-         "locator": "introduction to the edition of the fourteenth-century Syrian manuscript"
+         "locator": "introduction to the edition of the Syrian manuscript (Mahdi: fourteenth century; Grotzfeld argued fifteenth)"
         }
        ]
       },
@@ -2672,7 +2685,16 @@
        "sourceRefs": [
         {
          "sourceId": "warner-stranger-magic",
-         "locator": "on Nights in European reception"
+         "locator": "the chapters on Galland, Burton and the European reception"
+        }
+       ]
+      },
+      {
+       "text": "Ruth Bottigheimer and Paulo Lemos Horta argue that Hanna Diyab, whose autobiography survives, should be credited as an originating author of the tales Galland took from him, which changes the module's story from European editing alone to uncredited Syrian authorship inside it.",
+       "sourceRefs": [
+        {
+         "sourceId": "irwin-companion",
+         "locator": "the Galland chapter, on Hanna Diyab"
         }
        ]
       }
@@ -2687,7 +2709,7 @@
        "sourceRefs": [
         {
          "sourceId": "irwin-companion",
-         "locator": "on origins and manuscripts"
+         "locator": "the chapters on the Nights' origins and the Arabic manuscripts"
         }
        ]
       },
@@ -2696,7 +2718,7 @@
        "sourceRefs": [
         {
          "sourceId": "warner-stranger-magic",
-         "locator": "on European reception"
+         "locator": "the chapters on Galland, Burton and the European reception"
         }
        ]
       }
@@ -2722,7 +2744,7 @@
      },
      {
       "label": "Transmission",
-      "detail": "Syrian and Egyptian recensions, then Galland, Burton, Haddawy."
+      "detail": "Syrian and Egyptian recensions; Diyab tells Galland in 1709; then Burton and Haddawy."
      }
     ]
    },
@@ -2736,7 +2758,7 @@
     },
     {
      "id": "mahdi-nights",
-     "title": "The Thousand and One Nights (Leiden critical edition)",
+     "title": "The Thousand and One Nights (Alf Layla wa-Layla), Leiden critical edition of the Syrian manuscript",
      "author": "Muhsin Mahdi (ed.)",
      "publisher": "Brill",
      "kind": "academic-book"
@@ -2750,16 +2772,23 @@
     },
     {
      "id": "haddawy-nights",
-     "title": "The Arabian Nights",
+     "title": "The Arabian Nights; Sindbad and Other Popular Stories",
      "author": "Trans. Husain Haddawy",
      "publisher": "W. W. Norton",
      "kind": "primary-text"
     },
     {
-     "id": "haddawy-sindbad",
-     "title": "Sindbad and Other Popular Stories",
-     "author": "trans. Husain Haddawy",
-     "publisher": "W. W. Norton",
+     "id": "burton-nights",
+     "title": "The Book of the Thousand Nights and a Night",
+     "author": "Trans. Richard F. Burton",
+     "publisher": "Kamashastra Society, Benares (1885-88)",
+     "kind": "primary-text"
+    },
+    {
+     "id": "galland-nuits",
+     "title": "Les mille et une nuits",
+     "author": "Trans. Antoine Galland; Aladdin and Ali Baba from tales told by Hanna Diyab",
+     "publisher": "Paris (1704-17)",
      "kind": "primary-text"
     }
    ],
@@ -2778,22 +2807,26 @@
     {
      "id": "PA6-C2",
      "front": "What did Mahdi edit?",
-     "back": "A fourteenth-century Syrian manuscript, the oldest substantial witness, with far fewer nights than later compilations.",
+     "back": "The Syrian manuscript, the oldest substantial witness, with far fewer nights than later compilations. Mahdi dated it to the fourteenth century; Heinz Grotzfeld argued it cannot predate about 1450.",
      "sourceRefs": [
       {
        "sourceId": "mahdi-nights",
-       "locator": "introduction to the edition of the fourteenth-century Syrian manuscript"
+       "locator": "introduction to the edition of the Syrian manuscript and its dating"
       }
      ]
     },
     {
      "id": "PA6-C3",
-     "front": "Which famous tales entered through Galland?",
-     "back": "Aladdin and Ali Baba, absent from the early Arabic manuscripts.",
+     "front": "Who told Galland the tales of Aladdin and Ali Baba?",
+     "back": "Hanna Diyab, a Syrian storyteller from Aleppo, in Paris in 1709. The tales are absent from the early Arabic manuscripts, and Galland published them without crediting him.",
      "sourceRefs": [
       {
        "sourceId": "irwin-companion",
-       "locator": "on recensions and Galland"
+       "locator": "the Galland chapter, on Hanna Diyab and the added tales"
+      },
+      {
+       "sourceId": "galland-nuits",
+       "locator": "Aladdin and Ali Baba in Galland's version"
       }
      ]
     },
@@ -2804,18 +2837,18 @@
      "sourceRefs": [
       {
        "sourceId": "haddawy-nights",
-       "locator": "frame tale and Merchant and the Jinni in Haddawy's translation"
+       "locator": "introduction, on Mahdi's edition of the Syrian manuscript"
       }
      ]
     },
     {
      "id": "PA6-C5",
-     "front": "How does storytelling work in the Merchant and the Jinni?",
+     "front": "How does storytelling work in the Merchant and the Demon?",
      "back": "Old men trade marvellous life stories, each ransoming a third of the merchant's life.",
      "sourceRefs": [
       {
        "sourceId": "haddawy-nights",
-       "locator": "Merchant and the Jinni"
+       "locator": "'The Story of the Merchant and the Demon'"
       }
      ]
     },
@@ -2826,7 +2859,7 @@
      "sourceRefs": [
       {
        "sourceId": "warner-stranger-magic",
-       "locator": "on Nights in European reception"
+       "locator": "the chapters on Galland, Burton and the European reception"
       }
      ]
     }
@@ -2855,16 +2888,20 @@
      "question": "Aladdin and Ali Baba are best described as what?",
      "options": [
       "Episodes written by Burton for his translation",
-      "Tales that entered the book through Galland's version",
-      "The oldest tales in the fourteenth-century manuscript",
+      "Tales Hanna Diyab told Galland, absent from early Arabic manuscripts",
+      "The oldest tales in the Syrian manuscript Mahdi edited",
       "Stories Ferdowsi borrowed for the Shahnameh epic"
      ],
      "correct": 1,
-     "explanation": "They are absent from early Arabic manuscripts and arrived via Galland.",
+     "explanation": "Diyab told them to Galland in Paris in 1709; no early Arabic manuscript contains them, and Galland left him uncredited.",
      "sourceRefs": [
       {
        "sourceId": "irwin-companion",
-       "locator": "on recensions and Galland"
+       "locator": "the Galland chapter, on Hanna Diyab and the added tales"
+      },
+      {
+       "sourceId": "galland-nuits",
+       "locator": "Aladdin and Ali Baba in Galland's version"
       }
      ]
     },
@@ -2872,23 +2909,23 @@
      "id": "PA6-Q3",
      "question": "Mahdi's edition is based on which witness?",
      "options": [
-      "A fourteenth-century Syrian manuscript of the tales",
-      "A complete autograph copy by Shahrazad herself",
+      "The Syrian manuscript: fourteenth century for Mahdi, fifteenth for Grotzfeld",
+      "The Bulaq printed edition issued at Cairo in 1835",
       "Burton's annotated copy held in a London library",
-      "Galland's French translation retranslated to Arabic"
+      "Galland's French translation retranslated into Arabic"
      ],
      "correct": 0,
-     "explanation": "The Syrian manuscript is the oldest substantial recoverable text.",
+     "explanation": "Mahdi edited the Syrian (Galland) manuscript and dated it to the fourteenth century; Heinz Grotzfeld argued from its ashrafi coin that it cannot predate about 1450.",
      "sourceRefs": [
       {
        "sourceId": "mahdi-nights",
-       "locator": "introduction to the edition of the fourteenth-century Syrian manuscript"
+       "locator": "introduction to the edition of the Syrian manuscript and its dating"
       }
      ]
     },
     {
      "id": "PA6-Q4",
-     "question": "In the Merchant and the Jinni, stories are told in order to do what?",
+     "question": "In the Merchant and the Demon, stories are told in order to do what?",
      "options": [
       "Persuade the jinni to marry a human bride",
       "Win a poetry contest judged by the jinni's court",
@@ -2900,7 +2937,7 @@
      "sourceRefs": [
       {
        "sourceId": "haddawy-nights",
-       "locator": "Merchant and the Jinni"
+       "locator": "'The Story of the Merchant and the Demon'"
       }
      ]
     },
@@ -2918,7 +2955,7 @@
      "sourceRefs": [
       {
        "sourceId": "irwin-companion",
-       "locator": "on recensions"
+       "locator": "the chapters on the Syrian and Egyptian recensions"
       }
      ]
     },
@@ -2935,8 +2972,12 @@
      "explanation": "Burton's archaism and annotation reshape the tales for his market.",
      "sourceRefs": [
       {
+       "sourceId": "burton-nights",
+       "locator": "Burton's translation, notes and archaising diction"
+      },
+      {
        "sourceId": "warner-stranger-magic",
-       "locator": "on European reception"
+       "locator": "the chapters on Galland, Burton and the European reception"
       }
      ]
     }
@@ -2944,7 +2985,7 @@
    "practice": {
     "id": "PA6-P1",
     "title": "Which Nights?",
-    "prompt": "Compare one passage or tale across Haddawy and Burton, or examine Aladdin as a Galland case. Argue what each version makes the collection into, and what a reader loses by treating any one as the original.",
+    "prompt": "Compare one passage or tale across Haddawy and Burton, or examine Aladdin as a tale Hanna Diyab told Galland. Argue what each version makes the collection into, who gets credited, and what a reader loses by treating any one as the original.",
     "answerSections": [
      {
       "id": "claim",
@@ -2983,18 +3024,26 @@
      }
     ],
     "modelAnswer": {
-     "claim": "Haddawy's Mahdi-based text presents a leaner, earlier collection, while Burton's presents a Victorian cabinet of curiosities; the title conceals two different books.",
-     "evidence": "Haddawy follows the Syrian manuscript's scope and plainer narration — the frame and the Merchant and the Jinni, without Aladdin — whereas Burton expands, archaizes and annotates, and the later compilations behind him include tales the early witness lacks.",
-     "counter": "One might argue the fuller book is the real classic because readers loved it. Reception matters, but it does not turn later additions into early Arabic text, and conflating the two misdates the tales."
+     "claim": "Haddawy's Mahdi-based text presents a leaner, earlier collection, Burton's a Victorian cabinet of curiosities, and Galland's Aladdin a tale by an uncredited Syrian teller; the title conceals different books and different authors.",
+     "evidence": "Haddawy follows the Syrian manuscript's scope and plainer narration — the frame and the Merchant and the Demon, without Aladdin, and whether that copy is fourteenth-century (Mahdi) or fifteenth (Grotzfeld) it predates Galland. Burton expands, archaizes and annotates. Aladdin entered only after Hanna Diyab told it to Galland in Paris in 1709, and Galland published it under his own name alone.",
+     "counter": "One might argue the fuller, Galland-and-Burton book is the real classic because readers loved it. Reception matters, but it does not turn Diyab's tales into early Arabic manuscript text, and conflating the two both misdates the tales and erases Diyab."
     },
     "sourceRefs": [
      {
       "sourceId": "haddawy-nights",
-      "locator": "frame tale and Merchant and the Jinni"
+      "locator": "frame tale and 'The Story of the Merchant and the Demon'"
+     },
+     {
+      "sourceId": "galland-nuits",
+      "locator": "Aladdin in Galland's version"
+     },
+     {
+      "sourceId": "burton-nights",
+      "locator": "Burton's translation and notes"
      },
      {
       "sourceId": "irwin-companion",
-      "locator": "on recensions"
+      "locator": "the recension chapters and the Galland chapter, on Hanna Diyab"
      }
     ]
    }
@@ -3043,7 +3092,7 @@
        "sourceRefs": [
         {
          "sourceId": "literature-al-andalus",
-         "locator": "chapters on courts and Hebrew poetry"
+         "locator": "the court-culture and Hebrew-poetry chapters (Scheindlin and others)"
         }
        ]
       },
@@ -3052,7 +3101,7 @@
        "sourceRefs": [
         {
          "sourceId": "literature-al-andalus",
-         "locator": "chapters on taifa kingdoms and court culture"
+         "locator": "the taifa court-culture chapters"
         }
        ]
       },
@@ -3061,7 +3110,7 @@
        "sourceRefs": [
         {
          "sourceId": "literature-al-andalus",
-         "locator": "chapters on elegy and exile"
+         "locator": "the elegy and exile chapters, on Ibn Zaydun and the fall of Seville"
         }
        ]
       }
@@ -3085,7 +3134,7 @@
        "sourceRefs": [
         {
          "sourceId": "arberry-ring-dove",
-         "locator": "chapters on the states of lovers, with anecdotes, in Arberry's translation"
+         "locator": "the signs-of-love and lovers'-states chapters, with anecdotes, in Arberry's translation"
         }
        ]
       },
@@ -3094,7 +3143,7 @@
        "sourceRefs": [
         {
          "sourceId": "literature-al-andalus",
-         "locator": "chapters on women poets"
+         "locator": "the chapters on women poets, incl. Wallada"
         }
        ]
       }
@@ -3118,7 +3167,7 @@
        "sourceRefs": [
         {
          "sourceId": "literature-al-andalus",
-         "locator": "chapters on zajal"
+         "locator": "the muwashshah and zajal chapters (Monroe and others)"
         }
        ]
       },
@@ -3127,7 +3176,7 @@
        "sourceRefs": [
         {
          "sourceId": "arberry-ring-dove",
-         "locator": "chapters on the states of lovers, with anecdotes, in Arberry's translation"
+         "locator": "the signs-of-love and lovers'-states chapters, with anecdotes, in Arberry's translation"
         }
        ]
       }
@@ -3142,7 +3191,7 @@
        "sourceRefs": [
         {
          "sourceId": "menocal-arabic-role",
-         "locator": "on Arabic role and troubadour origins"
+         "locator": "the chapters on the kharjas and the troubadour-origins debate"
         }
        ]
       },
@@ -3151,7 +3200,7 @@
        "sourceRefs": [
         {
          "sourceId": "literature-al-andalus",
-         "locator": "chapters on literature of al-Andalus"
+         "locator": "editors' introduction and the court-poetry chapters"
         }
        ]
       },
@@ -3160,7 +3209,7 @@
        "sourceRefs": [
         {
          "sourceId": "rosen-unveiling-eve",
-         "locator": "on gender in medieval Hebrew literature"
+         "locator": "the chapters on women, gender and the Hebrew muwashshah"
         }
        ]
       }
@@ -3184,7 +3233,7 @@
        "sourceRefs": [
         {
          "sourceId": "menocal-arabic-role",
-         "locator": "on troubadour origins"
+         "locator": "the chapters on the kharjas and the troubadour-origins debate"
         }
        ]
       }
@@ -3270,7 +3319,7 @@
      "sourceRefs": [
       {
        "sourceId": "literature-al-andalus",
-       "locator": "chapters on zajal"
+       "locator": "the muwashshah and zajal chapters (Monroe and others)"
       }
      ]
     },
@@ -3281,7 +3330,7 @@
      "sourceRefs": [
       {
        "sourceId": "literature-al-andalus",
-       "locator": "chapters on women poets"
+       "locator": "the chapters on women poets, incl. Wallada"
       }
      ]
     },
@@ -3292,7 +3341,7 @@
      "sourceRefs": [
       {
        "sourceId": "arberry-ring-dove",
-       "locator": "chapters on the states of lovers, with anecdotes, in Arberry's translation"
+       "locator": "the signs-of-love and lovers'-states chapters, with anecdotes, in Arberry's translation"
       }
      ]
     },
@@ -3303,7 +3352,7 @@
      "sourceRefs": [
       {
        "sourceId": "menocal-arabic-role",
-       "locator": "on troubadour origins"
+       "locator": "the chapters on the kharjas and the troubadour-origins debate"
       }
      ]
     },
@@ -3352,7 +3401,7 @@
      "sourceRefs": [
       {
        "sourceId": "literature-al-andalus",
-       "locator": "chapters on zajal"
+       "locator": "the muwashshah and zajal chapters (Monroe and others)"
       }
      ]
     },
@@ -3362,7 +3411,7 @@
      "options": [
       "Theory of love, anecdotes and inserted verse",
       "Genealogies of kings and battle narratives",
-      "Astronomical tables with commentary in verse",
+      "Chronicles of taifa kings and their wars",
       "Legal rulings on marriage contracts and dowries"
      ],
      "correct": 0,
@@ -3370,7 +3419,7 @@
      "sourceRefs": [
       {
        "sourceId": "arberry-ring-dove",
-       "locator": "chapters on the states of lovers, with anecdotes, in Arberry's translation"
+       "locator": "the signs-of-love and lovers'-states chapters, with anecdotes, in Arberry's translation"
       }
      ]
     },
@@ -3388,7 +3437,7 @@
      "sourceRefs": [
       {
        "sourceId": "literature-al-andalus",
-       "locator": "chapters on women poets"
+       "locator": "the chapters on women poets, incl. Wallada"
       }
      ]
     },
@@ -3399,14 +3448,14 @@
       "As implausible, since Iberia and Provence had little contact",
       "As debated: contact clear, direct descent unproven",
       "As proven by the existence of love poetry alone",
-      "As proven by a signed statement from a troubadour"
+      "As proven wherever love lyric appears in Provence"
      ],
      "correct": 1,
      "explanation": "Samuel Stern’s Romance kharjas and Menendez Pidal’s influence arguments met scepticism from Lida de Malkiel; Menocal argues resistance was itself shaped by assumptions. Influence needs dated contact and formal parallels.",
      "sourceRefs": [
       {
        "sourceId": "menocal-arabic-role",
-       "locator": "on troubadour origins"
+       "locator": "the chapters on the kharjas and the troubadour-origins debate"
       }
      ]
     },
@@ -3482,7 +3531,7 @@
      },
      {
       "sourceId": "menocal-arabic-role",
-      "locator": "on troubadour origins and the Arabic-influence debate"
+      "locator": "the chapters on the kharjas and the Arabic-influence debate, incl. Lida de Malkiel's scepticism"
      }
     ]
    }
@@ -3498,9 +3547,9 @@
    "hours": 7,
    "accelerated": false,
    "entry": {
-    "invitation": "At court, poets wrote gazels in a Turkish woven with Persian and Arabic; in towns and villages, minstrels sang in syllabic Turkish to a saz.",
+    "invitation": "At court, poets wrote gazels in a Turkish woven with Persian and Arabic; in towns and villages, minstrels sang in syllabic Turkish to a saz, a long-necked lute.",
     "whyItMatters": "Ottoman literature is often reduced to court poetry alone. Seeing divan and folk systems together, in dialogue and tension, explains both classical Turkish and modern Turkish literature.",
-    "shortAnswer": "Divan poetry was the courtly system of the Ottoman Empire, named for the collected volume, or divan, in which a poet's works were arranged. Its gazel adapts the Persian ghazal, the short lyric of semi-independent couplets bound by rhyme and refrain: couplets in aruz, quantitative metre borrowed through Persian, in an Ottoman Turkish rich with Persian and Arabic vocabulary and imagery. Baki, Fuzuli, Nedim and Seyh Galib each bend the system: Fuzuli writes in Azerbaijani and Ottoman Turkish as well as Persian and Arabic, Nedim brings Istanbul pleasure and the tulip age into the gazel, Galib turns it toward Sufi allegory. Alongside the court ran other systems. Asik minstrels sang syllabic verse, kosma and semai, accompanying themselves and competing in improvised duels. Yunus Emre's Sufi poems in plain Turkish were sung for centuries outside court control. Karagoz shadow theatre satirised every estate in the empire, and tales such as Dede Korkut preserved older Turkic heroic worlds. These systems borrowed from each other constantly; the boundary was social as much as literary.",
+    "shortAnswer": "Divan poetry was the courtly system of the Ottoman Empire, named for the collected volume, or divan, in which a poet's works were arranged. Its gazel adapts the Persian ghazal, the short lyric of semi-independent couplets bound by rhyme and refrain: couplets in aruz, quantitative metre borrowed through Persian, in an Ottoman Turkish rich with Persian and Arabic vocabulary and imagery. Baki, Fuzuli, Nedim and Seyh Galib each bend the system: Fuzuli writes in Azerbaijani and Ottoman Turkish as well as Persian and Arabic, Nedim brings Istanbul pleasure and the tulip age into the gazel, Galib turns it toward Sufi allegory. Alongside the court ran other systems. Asik minstrels (wandering singer-poets) sang syllabic verse in forms such as kosma and semai, accompanying themselves and competing in improvised duels. Yunus Emre's Sufi poems in plain Turkish were sung for centuries outside court control. Karagoz shadow theatre satirised every estate in the empire, and tales such as Dede Korkut preserved older Turkic heroic worlds. These systems borrowed from each other constantly; the boundary was social as much as literary.",
     "canSay": [
      "Divan gazels adapt the Persian ghazal in aruz metre and a trilingual Ottoman Turkish.",
      "Asik minstrels, Yunus Emre, Karagoz and Dede Korkut form parallel folk and Sufi systems.",
@@ -3530,7 +3579,7 @@
        "sourceRefs": [
         {
          "sourceId": "andrews-poetrys-voice",
-         "locator": "on divan poetry and social order"
+         "locator": "the Baki, Nedim and Galib chapters, on the gazel and Ottoman social order"
         }
        ]
       },
@@ -3539,7 +3588,7 @@
        "sourceRefs": [
         {
          "sourceId": "cambridge-turkey",
-         "locator": "chapters on society and culture"
+         "locator": "vol. 2, the society and culture chapters"
         }
        ]
       },
@@ -3548,7 +3597,7 @@
        "sourceRefs": [
         {
          "sourceId": "cambridge-turkey",
-         "locator": "chapters on reform and print"
+         "locator": "vol. 3, the Tanzimat reform and print chapters"
         }
        ]
       }
@@ -3572,7 +3621,7 @@
        "sourceRefs": [
         {
          "sourceId": "halman-yunus-emre",
-         "locator": "selected poems in Halman's translation"
+         "locator": "the Yunus Emre poems in Halman's translation, with his introduction"
         }
        ]
       },
@@ -3581,7 +3630,7 @@
        "sourceRefs": [
         {
          "sourceId": "cambridge-turkey",
-         "locator": "chapters on theatre and performance"
+         "locator": "the Karagoz and popular-theatre discussions in vols. 2-3"
         }
        ]
       }
@@ -3596,7 +3645,7 @@
        "sourceRefs": [
         {
          "sourceId": "andrews-poetrys-voice",
-         "locator": "on metre and form"
+         "locator": "the chapters on aruz metre, rhyme and the gazel's couplets"
         }
        ]
       },
@@ -3605,7 +3654,7 @@
        "sourceRefs": [
         {
          "sourceId": "cambridge-turkey",
-         "locator": "chapters on folk literature"
+         "locator": "the folk-literature and asik-poetry discussions in vols. 2-3"
         }
        ]
       },
@@ -3629,7 +3678,7 @@
        "sourceRefs": [
         {
          "sourceId": "andrews-poetrys-voice",
-         "locator": "on divan poetry and social order"
+         "locator": "the Baki, Nedim and Galib chapters, on the gazel and Ottoman social order"
         }
        ]
       },
@@ -3638,7 +3687,7 @@
        "sourceRefs": [
         {
          "sourceId": "holbrook-unreadable-shores",
-         "locator": "on Seyh Galib and mystic romance"
+         "locator": "the Seyh Galib chapters, on Beauty and Love as mystic romance"
         }
        ]
       },
@@ -3647,7 +3696,7 @@
        "sourceRefs": [
         {
          "sourceId": "cambridge-turkey",
-         "locator": "chapters on Ottoman literary culture"
+         "locator": "vol. 2, the literary-culture chapters"
         }
        ]
       }
@@ -3662,7 +3711,7 @@
        "sourceRefs": [
         {
          "sourceId": "cambridge-turkey",
-         "locator": "chapters on folk literature"
+         "locator": "the folk-literature and asik-poetry discussions in vols. 2-3"
         },
         {
          "sourceId": "lewis-dede-korkut",
@@ -3757,7 +3806,7 @@
      "sourceRefs": [
       {
        "sourceId": "andrews-poetrys-voice",
-       "locator": "on divan poetry and social order"
+       "locator": "the Baki, Nedim and Galib chapters, on the gazel and Ottoman social order"
       }
      ]
     },
@@ -3768,7 +3817,7 @@
      "sourceRefs": [
       {
        "sourceId": "andrews-poetrys-voice",
-       "locator": "on metre and form"
+       "locator": "the chapters on aruz metre, rhyme and the gazel's couplets"
       }
      ]
     },
@@ -3779,7 +3828,7 @@
      "sourceRefs": [
       {
        "sourceId": "cambridge-turkey",
-       "locator": "chapters on folk literature"
+       "locator": "the folk-literature and asik-poetry discussions in vols. 2-3"
       }
      ]
     },
@@ -3790,7 +3839,7 @@
      "sourceRefs": [
       {
        "sourceId": "halman-yunus-emre",
-       "locator": "selected poems in Halman's translation"
+       "locator": "the Yunus Emre poems in Halman's translation, with his introduction"
       }
      ]
     },
@@ -3801,7 +3850,7 @@
      "sourceRefs": [
       {
        "sourceId": "andrews-poetrys-voice",
-       "locator": "on divan poetry and social order"
+       "locator": "the Baki, Nedim and Galib chapters, on the gazel and Ottoman social order"
       }
      ]
     },
@@ -3812,7 +3861,7 @@
      "sourceRefs": [
       {
        "sourceId": "cambridge-turkey",
-       "locator": "chapters on theatre and performance"
+       "locator": "the Karagoz and popular-theatre discussions in vols. 2-3"
       }
      ]
     }
@@ -3824,7 +3873,7 @@
      "options": [
       "A musical instrument played at court feasts",
       "The collected volume of a poet's works",
-      "The council chamber where poets were judged",
+      "A lodge where Sufi poets gathered to recite",
       "The rhyme dictionary used by secretaries"
      ],
      "correct": 1,
@@ -3832,7 +3881,7 @@
      "sourceRefs": [
       {
        "sourceId": "andrews-poetrys-voice",
-       "locator": "on divan poetry and social order"
+       "locator": "the Baki, Nedim and Galib chapters, on the gazel and Ottoman social order"
       }
      ]
     },
@@ -3850,7 +3899,7 @@
      "sourceRefs": [
       {
        "sourceId": "andrews-poetrys-voice",
-       "locator": "on metre and form"
+       "locator": "the chapters on aruz metre, rhyme and the gazel's couplets"
       }
      ]
     },
@@ -3858,7 +3907,7 @@
      "id": "PA8-Q3",
      "question": "Nedim's gazels are notable for bringing what into the form?",
      "options": [
-      "Chiefly legal commentary on tax farming in Anatolia",
+      "Satire of tax farmers and provincial governors",
       "Battle reports from the empire's frontiers",
       "Translations of French classical tragedy",
       "Istanbul pleasure, gardens and tulip-age festivity"
@@ -3886,7 +3935,7 @@
      "sourceRefs": [
       {
        "sourceId": "halman-yunus-emre",
-       "locator": "selected poems in Halman's translation"
+       "locator": "the Yunus Emre poems in Halman's translation, with his introduction"
       }
      ]
     },
@@ -3904,7 +3953,7 @@
      "sourceRefs": [
       {
        "sourceId": "andrews-poetrys-voice",
-       "locator": "on divan poetry and social order"
+       "locator": "the Baki, Nedim and Galib chapters, on the gazel and Ottoman social order"
       }
      ]
     },
@@ -3913,7 +3962,7 @@
      "question": "Folk kosma typically uses which metrical basis?",
      "options": [
       "No metre, since minstrels improvised freely",
-      "Latin hexameters adapted to Turkish words",
+      "Refrain patterns borrowed from the Arabic qasida",
       "Quantitative patterns of long and short syllables",
       "Syllable counting, often eleven syllables a line"
      ],
@@ -3922,7 +3971,7 @@
      "sourceRefs": [
       {
        "sourceId": "cambridge-turkey",
-       "locator": "chapters on folk literature"
+       "locator": "the folk-literature and asik-poetry discussions in vols. 2-3"
       }
      ]
     }
@@ -3980,7 +4029,7 @@
      },
      {
       "sourceId": "halman-yunus-emre",
-      "locator": "selected poems in Halman's translation"
+      "locator": "the Yunus Emre poems in Halman's translation, with his introduction"
      }
     ]
    }
@@ -3989,7 +4038,7 @@
    "code": "PA9",
    "slug": "modern-arabic-novel-poetry",
    "title": "The Modern Arabic Novel and Poetry: Mahfouz and Darwish",
-   "question": "How did Arabic writers build the modern novel and free-verse poem under colonialism, nation-building, and displacement — in fuṣḥā, in dialect, and between them?",
+   "question": "How did Arabic writers build the modern novel and the taf'ila poem — verse built from a repeated metrical foot (taf'ila) in lines of varying length, often loosely called free verse — under colonialism, nation-building, and displacement, in fuṣḥā (literary Arabic), in dialect, and between them?",
    "prereqs": [
     "PA3",
     "LF3"
@@ -3998,26 +4047,26 @@
    "accelerated": true,
    "entry": {
     "invitation": "In a Cairo alley and in Palestinian exile, Arabic writers rebuilt prose and poetry for a century of occupation, revolution and displacement.",
-    "whyItMatters": "The modern Arabic novel and free-verse poem are central to world literature, and Mahfouz and Darwish are their most translated figures. Their formal choices, especially about language register, still structure Arabic writing.",
-    "shortAnswer": "Naguib Mahfouz's Cairo Trilogy, beginning with Palace Walk, follows the Abd al-Jawad family in old Cairo from 1917 through the 1919 revolution and after. The patriarch rules his household with the same mixture of piety, pleasure and fear that colonial and national politics exert outside it, so family saga and national history interpret each other. Mahfouz writes in fusha, literary Arabic, while dialogue carries the colour of Egyptian speech, a compromise that shaped the Arabic novel. Mahmoud Darwish, a Palestinian poet of exile, helped remake Arabic poetry in taf'ila verse, often rendered as free verse: lines of varying length built from a repeated metrical foot, with image and refrain doing work once done by fixed metre and monorhyme, as in the classical ode. His poems address land, mother, coffee, siege and return without reducing Palestine to a slogan. Tayeb Salih's Season of Migration to the North, from Sudan, answers European colonial fiction from inside its own forms. Across these writers, the question is formal as well as political: what can the novel or the free line hold that older forms could not?",
+    "whyItMatters": "The modern Arabic novel and taf'ila poem are central to world literature, and Mahfouz and Darwish are among their most translated figures. Their formal choices, especially about language register, still structure Arabic writing.",
+    "shortAnswer": "Naguib Mahfouz's Cairo Trilogy, beginning with Palace Walk, follows the Abd al-Jawad family in old Cairo from 1917 through the 1919 revolution and after. The patriarch rules his household with the same mixture of piety, pleasure and fear that colonial and national politics exert outside it, so family saga and national history interpret each other. Mahfouz writes narration in fuṣḥā, literary Arabic, while dialogue is coloured by Egyptian speech, a compromise that shaped the Arabic novel. Mahmoud Darwish, a Palestinian poet of exile, worked in taf'ila verse — a repeated metrical foot (the taf'ila) in lines of varying length, pioneered in the late 1940s by Nazik al-Malaika and Badr Shakir al-Sayyab and often loosely rendered 'free verse', though it is not unmetered. Image, pause and refrain do work once done by the classical ode's fixed line and monorhyme (the same rhyme at the end of every line). His poems in the assigned selection address land, exile and return without reducing Palestine to a slogan. Tayeb Salih's Season of Migration to the North, from Sudan, answers European colonial fiction from inside its own forms. Across these writers, the question is formal as well as political: what can the novel or the taf'ila line hold that older forms could not?",
     "canSay": [
      "Palace Walk joins family saga to national history in revolutionary Cairo.",
-     "Mahfouz writes narration in literary Arabic with dialogue coloured by Egyptian speech.",
-     "Darwish's taf'ila verse varies line length around a repeated foot, with image and refrain where fixed metre once governed."
+     "Mahfouz writes narration in fuṣḥā (literary Arabic) with dialogue coloured by Egyptian speech.",
+     "Darwish's taf'ila verse varies line length around a repeated metrical foot, with image and refrain where the classical ode's fixed metre and monorhyme once governed."
     ],
     "shouldNotClaim": [
      "Do not treat Mahfouz as a transparent reporter of Cairo; the Trilogy is crafted realism with symbolic patterning.",
      "Do not reduce Darwish to a political spokesman; his poems argue with slogans as much as with occupation."
     ],
-    "sixtySeconds": "Mahfouz builds the Arabic novel as family saga and national history in Palace Walk, balancing literary Arabic with Egyptian speech. Darwish remakes poetry in taf'ila verse of exile and return. Both ask what new forms can hold that older ones could not."
+    "sixtySeconds": "Mahfouz builds the Arabic novel as family saga and national history in Palace Walk, balancing fuṣḥā narration with Egyptian-coloured dialogue. Darwish remakes poetry in taf'ila verse — a repeated foot in variable lines — of exile and return. Both ask what new forms can hold that older ones could not."
    },
    "primary": {
-    "work": "Naguib Mahfouz, Palace Walk; Mahmoud Darwish, selected poems; Tayeb Salih, Season of Migration to the North (excerpt)",
-    "edition": "Palace Walk, trans. William Maynard Hutchins and Olive E. Kenny (Anchor/Doubleday); Unfortunately, It Was Paradise, trans. Munir Akash and Carolyn Forche (University of California Press); Season of Migration to the North, trans. Denys Johnson-Davies (NYRB Classics)",
-    "translator": "William Maynard Hutchins and Olive E. Kenny; Munir Akash and Carolyn Forche; Denys Johnson-Davies",
+    "work": "Naguib Mahfouz, Palace Walk; Mahmoud Darwish, Unfortunately, It Was Paradise (selected poems); Tayeb Salih, Season of Migration to the North (excerpt)",
+    "edition": "Palace Walk, trans. William Maynard Hutchins and Olive E. Kenny (Anchor/Doubleday); Unfortunately, It Was Paradise: Selected Poems, translated and edited by Munir Akash and Carolyn Forché, with Sinan Antoon and Amira El-Zein (University of California Press, 2003; 2013 reissue); Season of Migration to the North, trans. Denys Johnson-Davies (NYRB Classics)",
+    "translator": "William Maynard Hutchins and Olive E. Kenny (Mahfouz); Munir Akash and Carolyn Forché, with Sinan Antoon and Amira El-Zein (Darwish); Denys Johnson-Davies (Salih)",
     "rights": "in-copyright-brief-quote",
     "excerpt": null,
-    "readingNote": "Excerpt-first: read the opening and key chapters of Palace Walk (full novel optional), twelve to fifteen Darwish poems, and a Salih excerpt. All are library or bookstore copies in the named translations and are in copyright: quote briefly."
+    "readingNote": "Excerpt-first: read the opening and key chapters of Palace Walk (full novel optional), twelve to fifteen Darwish poems from Unfortunately, It Was Paradise — for example 'On This Earth', 'We Travel Like All People' and 'Who Am I, without Exile?' — and a Salih excerpt. All are library or bookstore copies in the named translations and are in copyright: quote briefly, naming all credited translators."
    },
    "sections": [
     {
@@ -4029,7 +4078,11 @@
        "sourceRefs": [
         {
          "sourceId": "allen-arabic-novel",
-         "locator": "on history of the Arabic novel"
+         "locator": "ch. 'Early Developments in the Arabic Novel Tradition'"
+        },
+        {
+         "sourceId": "badawi-modern-arabic",
+         "locator": "ch. 1, 'Introduction', part II, 'Translations and adaptations 1834-1914' (Cachia)"
         }
        ]
       },
@@ -4038,16 +4091,20 @@
        "sourceRefs": [
         {
          "sourceId": "badawi-modern-arabic",
-         "locator": "chapters on colonialism, displacement and modern forms"
+         "locator": "ch. 1, 'Introduction', part I, 'The background' (Badawi); ch. 4, 'Modernist poetry in Arabic' (Jayyusi)"
         }
        ]
       },
       {
-       "text": "Debate over fusha, literary Arabic, against regional dialects runs through novel dialogue, theatre and poetry.",
+       "text": "Debate over fuṣḥā, literary Arabic, against regional dialects runs through novel dialogue, theatre and poetry.",
        "sourceRefs": [
         {
          "sourceId": "allen-arabic-novel",
-         "locator": "on language and the novel"
+         "locator": "ch. 'Parameters of Definition' and 'The Period of Maturity', on the language of narration and dialogue"
+        },
+        {
+         "sourceId": "badawi-modern-arabic",
+         "locator": "ch. 14, 'Poetry in the vernacular' (Booth)"
         }
        ]
       }
@@ -4062,25 +4119,25 @@
        "sourceRefs": [
         {
          "sourceId": "hutchins-palace-walk",
-         "locator": "opening chapters"
+         "locator": "opening chapter: Amina's night waiting, in Hutchins and Kenny's translation"
         }
        ]
       },
       {
-       "text": "Darwish's refrains and direct address turn private memory, a mother's bread and coffee, into a shared geography of exile.",
+       "text": "In 'We Travel Like All People' and 'Who Am I, without Exile?', Darwish's refrains and direct address turn private memory into a shared geography of exile and return. (The early poem 'To My Mother', with its mother's bread and coffee, is not in this selection and is not assigned here.)",
        "sourceRefs": [
         {
          "sourceId": "darwish-paradise",
-         "locator": "selected poems in Akash and Forché's translation"
+         "locator": "'We Travel Like All People' (from Fewer Roses, 1986) and 'Who Am I, without Exile?' (from A Bed for the Stranger, 1999), trans. Akash and Forché with Antoon and El-Zein"
         }
        ]
       },
       {
-       "text": "Salih's narrator returns from Europe to a Nile village and finds the colonial encounter mirrored in Mustafa Saeed's story.",
+       "text": "Salih's narrator returns to his Nile village after seven years studying in Europe and finds the colonial encounter mirrored in Mustafa Saeed's story.",
        "sourceRefs": [
         {
          "sourceId": "salih-season",
-         "locator": "Mustafa Saeed narrative in Johnson-Davies's translation"
+         "locator": "opening chapters and Mustafa Saeed's narrative, in Johnson-Davies's translation"
         }
        ]
       }
@@ -4095,25 +4152,29 @@
        "sourceRefs": [
         {
          "sourceId": "allen-arabic-novel",
-         "locator": "on Mahfouz and Cairo Trilogy"
+         "locator": "ch. 'The Period of Maturity', on Mahfouz and the Cairo Trilogy"
         }
        ]
       },
       {
-       "text": "Taf'ila verse replaces the fixed line and monorhyme with a repeated metrical foot in lines of varying length, plus pause and image sequence as organising devices.",
+       "text": "Taf'ila verse replaces the classical ode's fixed line and monorhyme (one rhyme throughout) with a repeated metrical foot (taf'ila) in lines of varying length, plus pause and image sequence as organising devices; 'free verse' is a loose label for it, since the foot still measures the line.",
        "sourceRefs": [
         {
          "sourceId": "badawi-modern-arabic",
-         "locator": "chapters on modern poetry"
+         "locator": "ch. 4, 'Modernist poetry in Arabic' (Jayyusi), on al-Malaika, al-Sayyab and taf'ila form"
+        },
+        {
+         "sourceId": "darwish-paradise",
+         "locator": "'On This Earth' and 'We Travel Like All People', trans. Akash and Forché with Antoon and El-Zein"
         }
        ]
       },
       {
-       "text": "Dialogue register is a formal decision: how much dialect to admit into literary Arabic marks class, region and realism.",
+       "text": "Dialogue register is a formal decision: how much dialect to admit into fuṣḥā narration marks class, region and realism.",
        "sourceRefs": [
         {
          "sourceId": "allen-arabic-novel",
-         "locator": "on language and the novel"
+         "locator": "ch. 'Parameters of Definition' and 'The Period of Maturity', on narration, dialogue and dialect"
         }
        ]
       }
@@ -4124,29 +4185,29 @@
      "title": "How it has been read",
      "bullets": [
       {
-       "text": "Roger Allen's history of the Arabic novel traces its emergence from translation, journalism and indigenous narrative forms.",
+       "text": "Roger Allen's history of the Arabic novel (second edition, 1995) traces its emergence from translation, journalism and indigenous narrative forms.",
        "sourceRefs": [
         {
          "sourceId": "allen-arabic-novel",
-         "locator": "on history of the Arabic novel"
+         "locator": "ch. 'Early Developments in the Arabic Novel Tradition' and 'The Period of Maturity'"
         }
        ]
       },
       {
-       "text": "Contributors to Badawi's Modern Arabic Literature volume map poetry's turn from neoclassical ode to taf'ila and free verse.",
+       "text": "In Badawi's Modern Arabic Literature (1992), Salma Khadra Jayyusi's chapter maps poetry's turn from the neoclassical ode to taf'ila and later free verse; the volume's evidence runs to about 1980 for the Egyptian novel and does not cover Darwish's later collections.",
        "sourceRefs": [
         {
          "sourceId": "badawi-modern-arabic",
-         "locator": "chapters on modern Arabic literature"
+         "locator": "ch. 4, 'Modernist poetry in Arabic' (Jayyusi); ch. 7, 'The Egyptian novel from Zaynab to 1980' (Kilpatrick)"
         }
        ]
       },
       {
-       "text": "Salma Khadra Jayyusi’s anthology and criticism frame modern Arabic poetry, Darwish included, as a field remade by taf'ila verse, exile and political catastrophe rather than by one national school.",
+       "text": "Salma Khadra Jayyusi's 1987 anthology, with its introduction and a Darwish selection ('Diary of a Palestinian wound', 'Bread', 'Poems after Beirut'), frames modern Arabic poetry as a field remade by taf'ila verse, exile and political catastrophe rather than by one national school.",
        "sourceRefs": [
         {
          "sourceId": "jayyusi-modern-arabic-poetry",
-         "locator": "on modern Arabic poetry"
+         "locator": "editor's introduction; Mahmoud Darwish selection in part II, 'Poets After the Fifties'"
         }
        ]
       }
@@ -4157,20 +4218,24 @@
      "title": "Limits and open questions",
      "bullets": [
       {
-       "text": "Translation into English often standardises register, hiding the fusha-dialect balance that Arabic readers hear immediately.",
+       "text": "Translation into English often standardises register, hiding the fuṣḥā-dialect balance that Arabic readers hear immediately.",
        "sourceRefs": [
         {
          "sourceId": "allen-arabic-novel",
-         "locator": "on language and the novel"
+         "locator": "ch. 'Parameters of Definition', on the language question; ch. 'Conclusion'"
         }
        ]
       },
       {
-       "text": "Canon formation abroad favours a few translated names; the module's three writers stand for much larger fields.",
+       "text": "Canon formation abroad favours a few translated names; the module's three writers stand for much larger fields, and its critical surveys (1987-95) predate Darwish's last collections.",
        "sourceRefs": [
         {
          "sourceId": "allen-arabic-novel",
-         "locator": "on history of the Arabic novel"
+         "locator": "ch. 'Conclusion' (second edition, 1995)"
+        },
+        {
+         "sourceId": "darwish-paradise",
+         "locator": "contents: poems from Fewer Roses (1986) to Mural (2000), trans. Akash and Forché with Antoon and El-Zein"
         }
        ]
       }
@@ -4180,19 +4245,19 @@
    "diagram": {
     "kind": "compare",
     "title": "Old metre, new line",
-    "caption": "What free verse keeps and what it replaces from the qasida tradition.",
+    "caption": "What taf'ila verse keeps and what it replaces from the qasida tradition: it is measured verse, not unmetered free verse.",
     "items": [
      {
       "label": "Classical qasida",
-      "detail": "One metre, one rhyme, self-contained lines, public honour."
+      "detail": "One metre, one rhyme (monorhyme), self-contained lines, public honour."
      },
      {
-      "label": "Darwish free verse",
-      "detail": "Repeated foot in variable lines, refrain and image sequence, address to land and mother."
+      "label": "Darwish taf'ila verse",
+      "detail": "Repeated metrical foot (taf'ila) in variable lines, refrain and image sequence, address to land and exile."
      },
      {
       "label": "Mahfouz narration",
-      "detail": "Literary Arabic narration, dialogue coloured by Egyptian speech."
+      "detail": "Fuṣḥā (literary Arabic) narration, dialogue coloured by Egyptian speech."
      },
      {
       "label": "Trilogy structure",
@@ -4203,14 +4268,14 @@
    "sources": [
     {
      "id": "allen-arabic-novel",
-     "title": "The Arabic Novel: An Historical and Critical Introduction",
+     "title": "The Arabic Novel: An Historical and Critical Introduction (second edition, 1995)",
      "author": "Roger Allen",
      "publisher": "Syracuse University Press",
      "kind": "academic-book"
     },
     {
      "id": "badawi-modern-arabic",
-     "title": "Modern Arabic Literature (Cambridge History of Arabic Literature)",
+     "title": "Modern Arabic Literature (Cambridge History of Arabic Literature, 1992)",
      "author": "M. M. Badawi (ed.)",
      "publisher": "Cambridge University Press",
      "kind": "academic-book"
@@ -4225,7 +4290,7 @@
     {
      "id": "darwish-paradise",
      "title": "Unfortunately, It Was Paradise: Selected Poems",
-     "author": "Mahmoud Darwish, trans. Munir Akash and Carolyn Forche",
+     "author": "Mahmoud Darwish, trans. and ed. Munir Akash and Carolyn Forché, with Sinan Antoon and Amira El-Zein",
      "publisher": "University of California Press",
      "kind": "primary-text"
     },
@@ -4238,7 +4303,7 @@
     },
     {
      "id": "jayyusi-modern-arabic-poetry",
-     "title": "Modern Arabic Poetry: An Anthology",
+     "title": "Modern Arabic Poetry: An Anthology (1987)",
      "author": "Salma Khadra Jayyusi (ed.)",
      "publisher": "Columbia University Press",
      "kind": "academic-book"
@@ -4252,29 +4317,33 @@
      "sourceRefs": [
       {
        "sourceId": "hutchins-palace-walk",
-       "locator": "opening chapters"
+       "locator": "opening chapter and closing 1919 chapters, in Hutchins and Kenny's translation"
       }
      ]
     },
     {
      "id": "PA9-C2",
      "front": "How does Mahfouz handle language register?",
-     "back": "Narration in literary Arabic, dialogue coloured by Egyptian speech.",
+     "back": "Narration in fuṣḥā (literary Arabic), dialogue coloured by Egyptian speech.",
      "sourceRefs": [
       {
        "sourceId": "allen-arabic-novel",
-       "locator": "on language and the novel"
+       "locator": "ch. 'The Period of Maturity', on Mahfouz's narration and dialogue"
       }
      ]
     },
     {
      "id": "PA9-C3",
-     "front": "What replaces fixed metre in Darwish's taf'ila verse?",
+     "front": "What replaces fixed metre and monorhyme in Darwish's taf'ila verse?",
      "back": "A repeated metrical foot in lines of varying length, with pause, refrain and image sequence.",
      "sourceRefs": [
       {
+       "sourceId": "badawi-modern-arabic",
+       "locator": "ch. 4, 'Modernist poetry in Arabic' (Jayyusi)"
+      },
+      {
        "sourceId": "darwish-paradise",
-       "locator": "selected poems in Akash and Forché's translation"
+       "locator": "'On This Earth', trans. Akash and Forché with Antoon and El-Zein"
       }
      ]
     },
@@ -4285,7 +4354,7 @@
      "sourceRefs": [
       {
        "sourceId": "salih-season",
-       "locator": "Mustafa Saeed narrative in Johnson-Davies's translation"
+       "locator": "Mustafa Saeed's narrative, in Johnson-Davies's translation"
       }
      ]
     },
@@ -4296,7 +4365,7 @@
      "sourceRefs": [
       {
        "sourceId": "allen-arabic-novel",
-       "locator": "on history of the Arabic novel"
+       "locator": "ch. 'Early Developments in the Arabic Novel Tradition'"
       }
      ]
     },
@@ -4307,7 +4376,7 @@
      "sourceRefs": [
       {
        "sourceId": "allen-arabic-novel",
-       "locator": "on language and the novel"
+       "locator": "ch. 'Parameters of Definition', on the language question"
       }
      ]
     }
@@ -4317,7 +4386,7 @@
      "id": "PA9-Q1",
      "question": "Palace Walk joins which two scales of story?",
      "options": [
-      "A saint's life and a manual of court etiquette",
+      "A village chronicle and a history of the 1919 revolution",
       "A sea voyage and the founding of a trading empire",
       "A detective plot and a history of Arabic grammar and rhetoric",
       "One family's household and Egypt's national history"
@@ -4327,7 +4396,7 @@
      "sourceRefs": [
       {
        "sourceId": "hutchins-palace-walk",
-       "locator": "opening chapters"
+       "locator": "opening chapter and closing 1919 chapters, in Hutchins and Kenny's translation"
       }
      ]
     },
@@ -4345,7 +4414,7 @@
      "sourceRefs": [
       {
        "sourceId": "allen-arabic-novel",
-       "locator": "on language and the novel"
+       "locator": "ch. 'The Period of Maturity', on Mahfouz's narration and dialogue"
       }
      ]
     },
@@ -4362,8 +4431,12 @@
      "explanation": "The repeated foot and variable line do the organising work the fixed line once did.",
      "sourceRefs": [
       {
+       "sourceId": "badawi-modern-arabic",
+       "locator": "ch. 4, 'Modernist poetry in Arabic' (Jayyusi)"
+      },
+      {
        "sourceId": "darwish-paradise",
-       "locator": "selected poems in Akash and Forché's translation"
+       "locator": "'We Travel Like All People', trans. Akash and Forché with Antoon and El-Zein"
       }
      ]
     },
@@ -4381,7 +4454,7 @@
      "sourceRefs": [
       {
        "sourceId": "salih-season",
-       "locator": "Mustafa Saeed narrative in Johnson-Davies's translation"
+       "locator": "Mustafa Saeed's narrative, in Johnson-Davies's translation"
       }
      ]
     },
@@ -4389,7 +4462,7 @@
      "id": "PA9-Q5",
      "question": "The Cairo Trilogy's generational structure chiefly allows what?",
      "options": [
-      "Each volume to be read as a separate detective story",
+      "Each volume to follow a different family in a different city",
       "The narrator to avoid describing Cairo society",
       "Private change measured against public history",
       "Genealogies to replace narrative altogether"
@@ -4399,7 +4472,7 @@
      "sourceRefs": [
       {
        "sourceId": "allen-arabic-novel",
-       "locator": "on Mahfouz and Cairo Trilogy"
+       "locator": "ch. 'The Period of Maturity', on Mahfouz and the Cairo Trilogy"
       }
      ]
     },
@@ -4417,7 +4490,7 @@
      "sourceRefs": [
       {
        "sourceId": "darwish-paradise",
-       "locator": "selected poems in Akash and Forché's translation"
+       "locator": "'Who Am I, without Exile?' and 'On This Earth', trans. Akash and Forché with Antoon and El-Zein"
       }
      ]
     }
@@ -4465,17 +4538,17 @@
     ],
     "modelAnswer": {
      "claim": "In Palace Walk's opening chapters, household ritual is narrated with the same gravity as public politics, so patriarchy and occupation appear as one system of rule at two scales.",
-     "evidence": "Amina's nightly waiting, the patriarch's double life and the sons' political awakening are structured in parallel, and the 1919 revolution enters the house through those same doors.",
+     "evidence": "Amina's nightly waiting in the opening chapter, the patriarch's double life, and Fahmy's nationalist awakening and death in the 1919 demonstrations are structured in parallel, and the revolution enters the house through those same doors.",
      "counter": "A purely political reading treats the family as allegory of Egypt. But Mahfouz gives domestic detail independent weight, so allegory is an effect of realism, not a replacement for it."
     },
     "sourceRefs": [
      {
       "sourceId": "hutchins-palace-walk",
-      "locator": "opening chapters"
+      "locator": "opening chapter and closing 1919 chapters, in Hutchins and Kenny's translation"
      },
      {
       "sourceId": "allen-arabic-novel",
-      "locator": "on Mahfouz and Cairo Trilogy"
+      "locator": "ch. 'The Period of Maturity', on Mahfouz and the Cairo Trilogy"
      }
     ]
    }
@@ -4524,7 +4597,7 @@
        "sourceRefs": [
         {
          "sourceId": "talattof-politics-writing",
-         "locator": "on modern Persian writing and state power"
+         "locator": "the chapters on Hedayat, the Pahlavi state and modern prose"
         }
        ]
       },
@@ -4533,7 +4606,7 @@
        "sourceRefs": [
         {
          "sourceId": "talattof-politics-writing",
-         "locator": "on modern prose"
+         "locator": "the Hedayat and early-modern-prose chapters"
         }
        ]
       },
@@ -4542,7 +4615,7 @@
        "sourceRefs": [
         {
          "sourceId": "milani-veils-words",
-         "locator": "on Iranian women writers"
+         "locator": "the Forugh Farrokhzad and Simin Daneshvar chapters"
         }
        ]
       }
@@ -4566,7 +4639,7 @@
        "sourceRefs": [
         {
          "sourceId": "wolpe-forugh",
-         "locator": "on Forugh poems in translation"
+         "locator": "'Sin' and the early poems in Wolpe's translation, with her introduction"
         }
        ]
       },
@@ -4599,7 +4672,7 @@
        "sourceRefs": [
         {
          "sourceId": "wolpe-forugh",
-         "locator": "on Forugh poems in translation"
+         "locator": "'Sin' and the early poems in Wolpe's translation, with her introduction"
         }
        ]
       },
@@ -4623,7 +4696,7 @@
        "sourceRefs": [
         {
          "sourceId": "talattof-politics-writing",
-         "locator": "on modern Persian writing and state power"
+         "locator": "the chapters on Hedayat, the Pahlavi state and modern prose"
         }
        ]
       },
@@ -4632,16 +4705,16 @@
        "sourceRefs": [
         {
          "sourceId": "milani-veils-words",
-         "locator": "on Iranian women writers"
+         "locator": "the Forugh Farrokhzad and Simin Daneshvar chapters"
         }
        ]
       },
       {
-       "text": "The modern volume of A History of Persian Literature places Hedayat, Forugh and Daneshvar in a longer prose and poetry field.",
+       "text": "Volume XI of A History of Persian Literature, on literature from the Constitutional period to Reza Shah, places Hedayat's generation in the longer field from which Forugh and Daneshvar later emerged.",
        "sourceRefs": [
         {
          "sourceId": "history-persian-modern",
-         "locator": "chapters on modern Persian literature"
+         "locator": "the Hedayat and constitutional-era prose and poetry chapters of vol. XI"
         }
        ]
       }
@@ -4656,7 +4729,7 @@
        "sourceRefs": [
         {
          "sourceId": "talattof-politics-writing",
-         "locator": "on Hedayat and Blind Owl"
+         "locator": "the Hedayat chapter, on The Blind Owl"
         }
        ]
       },
@@ -4665,7 +4738,7 @@
        "sourceRefs": [
         {
          "sourceId": "milani-veils-words",
-         "locator": "on Iranian women writers"
+         "locator": "the Forugh Farrokhzad and Simin Daneshvar chapters"
         }
        ]
       }
@@ -4716,8 +4789,8 @@
     },
     {
      "id": "history-persian-modern",
-     "title": "A History of Persian Literature, modern literature volume",
-     "author": "Ehsan Yarshater (general ed.)",
+     "title": "A History of Persian Literature, Vol. XI: Literature of the Early Twentieth Century, from the Constitutional Period to Reza Shah",
+     "author": "Ali-Asghar Seyed-Gohrab (ed.)",
      "publisher": "I.B. Tauris / Bloomsbury Academic",
      "kind": "academic-book"
     },
@@ -4751,7 +4824,7 @@
      "sourceRefs": [
       {
        "sourceId": "talattof-politics-writing",
-       "locator": "on Hedayat and Blind Owl"
+       "locator": "the Hedayat chapter, on The Blind Owl"
       }
      ]
     },
@@ -4773,7 +4846,7 @@
      "sourceRefs": [
       {
        "sourceId": "wolpe-forugh",
-       "locator": "on Forugh poems in translation"
+       "locator": "'Sin' and the early poems in Wolpe's translation, with her introduction"
       }
      ]
     },
@@ -4784,7 +4857,7 @@
      "sourceRefs": [
       {
        "sourceId": "milani-veils-words",
-       "locator": "on Iranian women writers"
+       "locator": "the Forugh Farrokhzad and Simin Daneshvar chapters"
       }
      ]
     },
@@ -4806,7 +4879,7 @@
      "sourceRefs": [
       {
        "sourceId": "milani-veils-words",
-       "locator": "on Iranian women writers"
+       "locator": "the Forugh Farrokhzad and Simin Daneshvar chapters"
       }
      ]
     }
@@ -4844,7 +4917,7 @@
      "sourceRefs": [
       {
        "sourceId": "wolpe-forugh",
-       "locator": "on Forugh poems in translation"
+       "locator": "'Sin' and the early poems in Wolpe's translation, with her introduction"
       }
      ]
     },
@@ -4862,7 +4935,7 @@
      "sourceRefs": [
       {
        "sourceId": "talattof-politics-writing",
-       "locator": "on modern Persian writing and state power"
+       "locator": "the chapters on Hedayat, the Pahlavi state and modern prose"
       }
      ]
     },
@@ -4871,7 +4944,7 @@
      "question": "Savushun is significant in this module chiefly for what?",
      "options": [
       "Abandoning narrative for pure lyric fragments",
-      "Inventing the maqama form in modern Persian",
+      "Writing the first Persian novel in free verse",
       "Centring a woman in the Persian historical novel",
       "Translating Ottoman divan poetry into Persian"
      ],
@@ -4898,7 +4971,7 @@
      "sourceRefs": [
       {
        "sourceId": "talattof-politics-writing",
-       "locator": "on modern Persian writing and state power"
+       "locator": "the chapters on Hedayat, the Pahlavi state and modern prose"
       }
      ]
     },
@@ -4906,7 +4979,7 @@
      "id": "PA10-Q6",
      "question": "Reading The Blind Owl as a puzzle with one solution is misleading because what?",
      "options": [
-      "It first appeared as a children's abridgement",
+      "It was left unfinished at Hedayat's death",
       "The novel is cast in rhymed couplets throughout",
       "Its repetitions resist any single decoding",
       "No narrator can be identified in either part"
@@ -4964,7 +5037,7 @@
     ],
     "modelAnswer": {
      "claim": "In Forugh's poem 'Sin', in Wolpe's translation, she keeps the ghazal's beloved and sin vocabulary but reverses who speaks: the woman desires, confesses and judges, so inherited images indict the arrangement that produced them.",
-     "evidence": "First-person address and bodily candour inside a regular stanza form move against the male poet's signature voice of the classical ghazal; the form is kept while who may speak inside it changes.",
+     "evidence": "First-person address and bodily candour inside a regular quatrain sequence move against the male poet's signature voice of the classical ghazal; the form is kept while who may speak inside it changes.",
      "counter": "A rival reading calls this simple Westernisation. But the images, diction and guilt-structure are Persian and Islamic in formation; the break is made from inside the tradition."
     },
     "sourceRefs": [
@@ -4974,7 +5047,7 @@
      },
      {
       "sourceId": "milani-veils-words",
-      "locator": "on Iranian women writers"
+      "locator": "the Forugh Farrokhzad and Simin Daneshvar chapters"
      }
     ]
    }
@@ -5023,7 +5096,7 @@
        "sourceRefs": [
         {
          "sourceId": "erturk-grammatology",
-         "locator": "on script reform and literary modernity"
+         "locator": "the alphabet-reform chapters, on Tanpinar and the 1928 script change"
         }
        ]
       },
@@ -5032,7 +5105,7 @@
        "sourceRefs": [
         {
          "sourceId": "seyhan-crossed-destinies",
-         "locator": "on Istanbul and the republic"
+         "locator": "the Tanpinar and Pamuk chapters, on Istanbul and the republic"
         }
        ]
       },
@@ -5041,7 +5114,7 @@
        "sourceRefs": [
         {
          "sourceId": "erturk-grammatology",
-         "locator": "on language reform"
+         "locator": "the alphabet- and language-reform chapters"
         }
        ]
       }
@@ -5107,7 +5180,7 @@
        "sourceRefs": [
         {
          "sourceId": "seyhan-crossed-destinies",
-         "locator": "on Istanbul and the republic"
+         "locator": "the Tanpinar and Pamuk chapters, on Istanbul and the republic"
         }
        ]
       }
@@ -5122,7 +5195,7 @@
        "sourceRefs": [
         {
          "sourceId": "seyhan-crossed-destinies",
-         "locator": "on modern Turkish novel"
+         "locator": "the Tanpinar, Sabahattin Ali and Pamuk chapters"
         }
        ]
       },
@@ -5131,7 +5204,7 @@
        "sourceRefs": [
         {
          "sourceId": "goknar-pamuk-secularism",
-         "locator": "on Pamuk, secularism and representation"
+         "locator": "the My Name Is Red chapters, on secularism and representation"
         }
        ]
       },
@@ -5140,7 +5213,7 @@
        "sourceRefs": [
         {
          "sourceId": "erturk-grammatology",
-         "locator": "on script reform and literary modernity"
+         "locator": "the alphabet-reform chapters, on Tanpinar and the 1928 script change"
         }
        ]
       }
@@ -5155,7 +5228,7 @@
        "sourceRefs": [
         {
          "sourceId": "seyhan-crossed-destinies",
-         "locator": "on modern Turkish novel"
+         "locator": "the Tanpinar, Sabahattin Ali and Pamuk chapters"
         }
        ]
       },
@@ -5164,7 +5237,7 @@
        "sourceRefs": [
         {
          "sourceId": "goknar-pamuk-secularism",
-         "locator": "on Pamuk, secularism and representation"
+         "locator": "the My Name Is Red chapters, on secularism and representation"
         }
        ]
       }
@@ -5268,7 +5341,7 @@
      "sourceRefs": [
       {
        "sourceId": "erturk-grammatology",
-       "locator": "on script reform and literary modernity"
+       "locator": "the alphabet-reform chapters, on Tanpinar and the 1928 script change"
       }
      ]
     },
@@ -5290,7 +5363,7 @@
      "sourceRefs": [
       {
        "sourceId": "erturk-grammatology",
-       "locator": "on script reform and literary modernity"
+       "locator": "the alphabet-reform chapters, on Tanpinar and the 1928 script change"
       }
      ]
     },
@@ -5339,7 +5412,7 @@
      "sourceRefs": [
       {
        "sourceId": "erturk-grammatology",
-       "locator": "on script reform and literary modernity"
+       "locator": "the alphabet-reform chapters, on Tanpinar and the 1928 script change"
       }
      ]
     },
@@ -5393,7 +5466,7 @@
      "sourceRefs": [
       {
        "sourceId": "erturk-grammatology",
-       "locator": "on script reform and literary modernity"
+       "locator": "the alphabet-reform chapters, on Tanpinar and the 1928 script change"
       }
      ]
     },
@@ -5401,8 +5474,8 @@
      "id": "PA11-Q6",
      "question": "Reducing these novels to East-meets-West allegory misses what?",
      "options": [
-      "Pamuk's interest in painting and representation",
-      "The presence of humour in Tanpinar's satire",
+      "Pamuk's novels avoid painting and representation altogether",
+      "Tanpinar's satire contains no humour or bureaucracy",
       "Any reference to Istanbul or Ottoman history",
       "Their concrete institutions, crafts and scripts"
      ],
@@ -5411,7 +5484,7 @@
      "sourceRefs": [
       {
        "sourceId": "seyhan-crossed-destinies",
-       "locator": "on modern Turkish novel"
+       "locator": "the Tanpinar, Sabahattin Ali and Pamuk chapters"
       }
      ]
     }
@@ -5469,7 +5542,7 @@
      },
      {
       "sourceId": "seyhan-crossed-destinies",
-      "locator": "on modern Turkish novel"
+      "locator": "the Tanpinar, Sabahattin Ali and Pamuk chapters"
      }
     ]
    }
@@ -5489,7 +5562,7 @@
    "entry": {
     "invitation": "The Rumi on a bestseller list, the Nights in a children's edition and the Hafez in a scholarly crib may share titles and little else.",
     "whyItMatters": "Most global readers meet these literatures only in translation, often adapted, abridged or re-voiced. This module makes that mediation visible, using the section's own texts as evidence.",
-    "shortAnswer": "Translation is never a clear window. Edward FitzGerald's Rubaiyat of Omar Khayyam, from 1859, made quatrains attributed to Khayyam into a Victorian poem of fate and wine; it is an adaptation, loosely tied to Persian sources, and it taught English readers what Persian poetry sounded like. R. A. Nicholson and A. J. Arberry, by contrast, translated Rumi and Hafez with scholarly closeness, at the cost of archaic English. Coleman Barks's popular Rumi versions were made from other scholars' English translations rather than from Persian, removing much Islamic context. The Nights travelled through Galland's additions and Burton's Victorian performance before Haddawy returned to Mahdi's manuscript, as the Nights module showed. Edward Said argued Orientalist scholarship framed such texts for imperial consumption, a claim later scholars qualify in detail. Lawrence Venuti shows how fluent, invisible translation hides the translator's choices, and Emily Apter questions what world literature loses when everything must be translatable. The practical skill is auditing any version: who translated, from what, for whom, and what was changed?",
+    "shortAnswer": "Translation is never a clear window. Edward FitzGerald's Rubaiyat of Omar Khayyam, from 1859, made quatrains attributed to Khayyam into a Victorian poem of fate and wine; it is an adaptation, loosely tied to Persian sources, and it taught English readers what Persian poetry sounded like. R. A. Nicholson and A. J. Arberry, by contrast, translated Rumi and Hafez with scholarly closeness, at the cost of archaic English. Coleman Barks's popular Rumi versions were made from other scholars' English translations rather than from Persian, removing much Islamic context. The Nights travelled through tales Hanna Diyab told Galland, uncredited, and through Burton's Victorian performance, before Haddawy returned to Mahdi's Syrian manuscript — fourteenth-century for Mahdi, fifteenth for Heinz Grotzfeld — as the Nights module showed. Edward Said argued Orientalist scholarship framed such texts for imperial consumption, a claim later scholars qualify in detail. Lawrence Venuti shows how fluent, invisible translation hides the translator's choices, and Emily Apter questions what world literature loses when everything must be translatable. The practical skill is auditing any version: who translated, from what, for whom, and what was changed?",
     "canSay": [
      "FitzGerald's Rubaiyat is a Victorian adaptation that shaped English ideas of Persian poetry.",
      "Nicholson and Arberry translate closely and archaically; popular Rumi versions may not come from Persian at all.",
@@ -5531,12 +5604,12 @@
        "sourceRefs": [
         {
          "sourceId": "venuti-invisibility",
-         "locator": "chapters on the history of translation in Britain and the United States"
+         "locator": "the historical chapters on translation in Britain and the United States"
         }
        ]
       },
       {
-       "text": "Contemporary bestseller and wellness markets reward smooth, decontextualised versions, especially of Rumi: Coleman Barks’s Essential Rumi is the assigned case.",
+       "text": "Bestseller and wellness markets since the 1990s have rewarded smooth, decontextualised versions, especially of Rumi: Coleman Barks's Essential Rumi (1995) is the assigned case.",
        "sourceRefs": [
         {
          "sourceId": "barks-essential-rumi",
@@ -5573,11 +5646,11 @@
        ]
       },
       {
-       "text": "Galland's Aladdin, Burton's archaisms and Haddawy's manuscript-based plainness make three different Nights from one title.",
+       "text": "Aladdin as Hanna Diyab told it to Galland, Burton's archaisms and Haddawy's manuscript-based plainness make three different Nights from one title, with Diyab's authorship hidden inside Galland's.",
        "sourceRefs": [
         {
          "sourceId": "irwin-companion",
-         "locator": "on recensions and Galland"
+         "locator": "the recension chapters and the Galland chapter"
         }
        ]
       }
@@ -5610,7 +5683,7 @@
        "sourceRefs": [
         {
          "sourceId": "irwin-companion",
-         "locator": "on recensions"
+         "locator": "the chapters on the Syrian and Egyptian recensions"
         }
        ]
       }
@@ -5681,7 +5754,7 @@
     "items": [
      {
       "label": "1704-17",
-      "detail": "Galland's Nights makes an Arabic collection a European sensation, with added tales."
+      "detail": "Galland's Nights makes an Arabic collection a European sensation; from 1709 it includes tales told by Hanna Diyab, uncredited."
      },
      {
       "label": "1859",
@@ -5892,7 +5965,7 @@
      "options": [
       "As a defence of Victorian adaptation practices",
       "As a work of fiction with no scholarly reception or influence",
-      "As a laboratory proof about all translation ever",
+      "As a neutral summary of all translation practice",
       "As an influential argument later qualified in detail"
      ],
      "correct": 3,
@@ -5918,7 +5991,7 @@
      "sourceRefs": [
       {
        "sourceId": "irwin-companion",
-       "locator": "on recensions and Galland"
+       "locator": "the recension chapters and the Galland chapter"
       }
      ]
     }
@@ -5965,14 +6038,14 @@
      }
     ],
     "modelAnswer": {
-     "claim": "Galland's Aladdin makes the Nights seem a treasury of marvellous tales Europe could complete, while Haddawy's Mahdi-based text makes it a leaner early Syrian collection; Burton's archaising version makes it a Victorian cabinet of curiosities.",
-     "evidence": "Aladdin is absent from the early Arabic manuscripts and entered through Galland, Burton expands and annotates for a Victorian market, and Haddawy follows the fourteenth-century Syrian witness in plainer narration — so translator, source and market differ at every step of the audit.",
+     "claim": "Galland's Aladdin — Hanna Diyab's tale, published without his name — makes the Nights seem a treasury of marvellous tales Europe could complete, while Haddawy's Mahdi-based text makes it a leaner early Syrian collection; Burton's archaising version makes it a Victorian cabinet of curiosities.",
+     "evidence": "Aladdin is absent from the early Arabic manuscripts and entered after Diyab told it to Galland in Paris in 1709, Burton expands and annotates for a Victorian market, and Haddawy follows the Syrian witness — fourteenth-century in Mahdi's dating, fifteenth in Grotzfeld's — in plainer narration, so teller, translator, source and market differ at every step of the audit.",
      "counter": "One might defend Galland and Burton purely as makers of a beloved classic. That defence succeeds for reception and fails for labelling: calling their additions the original Arabic collection misdates the tales and hides the translators' work."
     },
     "sourceRefs": [
      {
       "sourceId": "irwin-companion",
-      "locator": "on recensions and Galland"
+      "locator": "the recension chapters and the Galland chapter"
      },
      {
       "sourceId": "venuti-invisibility",

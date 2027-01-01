@@ -45,7 +45,7 @@
        "sourceRefs": [
         {
          "sourceId": "keene-seeds",
-         "locator": "the Man'yoshu chapter"
+         "locator": "the discussion of the Man'yoshu"
         }
        ]
       },
@@ -63,7 +63,7 @@
        "sourceRefs": [
         {
          "sourceId": "duthie-manyoshu",
-         "locator": "introduction and chapters on compilation and imperial imagination"
+         "locator": "Introduction and the discussion of compilation and imperial imagination"
         }
        ]
       }
@@ -120,7 +120,7 @@
        "sourceRefs": [
         {
          "sourceId": "keene-seeds",
-         "locator": "the Man'yoshu chapter, on man'yogana and script"
+         "locator": "the discussion of the Man'yoshu, on man'yogana and script"
         }
        ]
       },
@@ -144,7 +144,7 @@
        "sourceRefs": [
         {
          "sourceId": "keene-seeds",
-         "locator": "the Man'yoshu chapter"
+         "locator": "the discussion of the Man'yoshu"
         }
        ]
       },
@@ -162,7 +162,7 @@
        "sourceRefs": [
         {
          "sourceId": "duthie-manyoshu",
-         "locator": "introduction and chapters on compilation and imperial imagination"
+         "locator": "Introduction and the discussion of compilation and imperial imagination"
         }
        ]
       }
@@ -177,7 +177,7 @@
        "sourceRefs": [
         {
          "sourceId": "duthie-manyoshu",
-         "locator": "introduction and chapters on compilation and imperial imagination"
+         "locator": "Introduction and the discussion of compilation and imperial imagination"
         }
        ]
       },
@@ -221,28 +221,28 @@
      "id": "levy-manyoshu",
      "title": "The Ten Thousand Leaves",
      "author": "Ian Hideo Levy (translator)",
-     "publisher": "Princeton University Press",
+     "publisher": "Princeton University Press, 1981",
      "kind": "primary-text"
     },
     {
      "id": "cranston-waka",
      "title": "A Waka Anthology, Volume One",
      "author": "Edwin A. Cranston",
-     "publisher": "Stanford University Press",
+     "publisher": "Stanford University Press, 1993",
      "kind": "academic-book"
     },
     {
      "id": "keene-seeds",
      "title": "Seeds in the Heart",
      "author": "Donald Keene",
-     "publisher": "Columbia University Press",
+     "publisher": "Columbia University Press, 1993",
      "kind": "academic-book"
     },
     {
      "id": "duthie-manyoshu",
      "title": "Man'yoshu and the Imperial Imagination",
      "author": "Torquil Duthie",
-     "publisher": "Brill",
+     "publisher": "Brill, 2014",
      "kind": "academic-book"
     }
    ],
@@ -265,7 +265,7 @@
      "sourceRefs": [
       {
        "sourceId": "keene-seeds",
-       "locator": "the Man'yoshu chapter"
+       "locator": "the discussion of the Man'yoshu"
       }
      ]
     },
@@ -298,7 +298,7 @@
      "sourceRefs": [
       {
        "sourceId": "keene-seeds",
-       "locator": "the Man'yoshu chapter, on sakimori and azuma-uta"
+       "locator": "the discussion of the Man'yoshu, on sakimori and azuma-uta"
       }
      ]
     },
@@ -309,7 +309,7 @@
      "sourceRefs": [
       {
        "sourceId": "duthie-manyoshu",
-       "locator": "introduction and chapters on compilation and imperial imagination"
+       "locator": "Introduction and the discussion of compilation and imperial imagination"
       }
      ]
     }
@@ -329,7 +329,7 @@
      "sourceRefs": [
       {
        "sourceId": "keene-seeds",
-       "locator": "the Man'yoshu chapter"
+       "locator": "the discussion of the Man'yoshu"
       }
      ]
     },
@@ -347,7 +347,7 @@
      "sourceRefs": [
       {
        "sourceId": "cranston-waka",
-       "locator": "the Man'yoshu chapter, on man'yogana and script"
+       "locator": "the discussion of the Man'yoshu, on man'yogana and script"
       }
      ]
     },
@@ -391,7 +391,7 @@
      "id": "JK1-Q5",
      "question": "Why read eastern songs and guard poems closely?",
      "options": [
-      "They show editors preserved dialect spelling",
+      "They are written in hangul by the frontier guards themselves",
       "They are written in classical Chinese",
       "They widen the anthology beyond the court",
       "They replace tanka with prose narrative"
@@ -419,7 +419,7 @@
      "sourceRefs": [
       {
        "sourceId": "duthie-manyoshu",
-       "locator": "introduction and chapters on compilation and imperial imagination"
+       "locator": "Introduction and the discussion of compilation and imperial imagination"
       }
      ]
     }
@@ -477,7 +477,7 @@
      },
      {
       "sourceId": "duthie-manyoshu",
-      "locator": "introduction and chapters on compilation"
+      "locator": "Introduction and the discussion of compilation"
      }
     ]
    }
@@ -510,7 +510,7 @@
    },
    "primary": {
     "work": "Murasaki Shikibu, The Tale of Genji excerpts (chapters 1-5, 9, 41-42); Sei Shonagon, The Pillow Book selections",
-    "edition": "Royall Tyler translation (Viking/Penguin, 2001) for Genji; Meredith McKinney translation (Penguin, 2006) and Ivan Morris translation (Columbia UP, 1991) for The Pillow Book; Arthur Waley translation (1925) for the brief excerpt; Japanese texts via Japanese Text Initiative and Aozora Bunko",
+    "edition": "Royall Tyler translation (Viking/Penguin, 2001) for Genji; Meredith McKinney translation (Penguin, 2006) and Ivan Morris translation (1967) for The Pillow Book; Arthur Waley translation (1925) for the brief excerpt; Japanese texts via Japanese Text Initiative and Aozora Bunko",
     "translator": "Royall Tyler; Meredith McKinney; Ivan Morris; Arthur Waley (excerpt)",
     "rights": "in-copyright-brief-quote",
     "excerpt": {
@@ -529,7 +529,7 @@
        "sourceRefs": [
         {
          "sourceId": "morris-shining",
-         "locator": "chapters on the Heian court, rank, and marriage politics"
+         "locator": "the discussion of the Heian court, rank, and marriage politics"
         }
        ]
       },
@@ -538,7 +538,7 @@
        "sourceRefs": [
         {
          "sourceId": "shirane-bridge",
-         "locator": "chapters on kana, women's writing, and vernacular prose"
+         "locator": "the discussion of kana, women's writing, and vernacular prose"
         }
        ]
       },
@@ -547,7 +547,7 @@
        "sourceRefs": [
         {
          "sourceId": "morris-shining",
-         "locator": "chapters on Murasaki, Sei Shonagon, and rival court circles"
+         "locator": "the discussion of Murasaki, Sei Shonagon, and rival court circles"
         }
        ]
       }
@@ -571,7 +571,7 @@
        "sourceRefs": [
         {
          "sourceId": "shirane-bridge",
-         "locator": "chapters on waka exchange and poetry in Genji"
+         "locator": "the discussion of waka exchange and poetry in Genji"
         }
        ]
       },
@@ -595,7 +595,7 @@
        "sourceRefs": [
         {
          "sourceId": "shirane-bridge",
-         "locator": "chapters on narration, poetry, intertextuality, and cultural memory"
+         "locator": "the discussion of narration, poetry, intertextuality, and cultural memory"
         }
        ]
       },
@@ -604,7 +604,7 @@
        "sourceRefs": [
         {
          "sourceId": "shirane-bridge",
-         "locator": "chapters on mono no aware and seasonal imagery"
+         "locator": "the discussion of mono no aware and seasonal imagery"
         }
        ]
       },
@@ -628,7 +628,7 @@
        "sourceRefs": [
         {
          "sourceId": "shirane-bridge",
-         "locator": "chapters on narration, poetry, intertextuality, and cultural memory"
+         "locator": "the discussion of narration, poetry, intertextuality, and cultural memory"
         }
        ]
       },
@@ -637,7 +637,7 @@
        "sourceRefs": [
         {
          "sourceId": "field-splendor",
-         "locator": "chapters on longing, desire, and splendour in Genji"
+         "locator": "the discussion of longing, desire, and splendour in Genji"
         }
        ]
       },
@@ -646,7 +646,7 @@
        "sourceRefs": [
         {
          "sourceId": "morris-shining",
-         "locator": "chapters on the Heian court, rank, and marriage politics"
+         "locator": "the discussion of the Heian court, rank, and marriage politics"
         }
        ]
       }
@@ -661,7 +661,7 @@
        "sourceRefs": [
         {
          "sourceId": "shirane-bridge",
-         "locator": "chapters on narration, poetry, intertextuality, and cultural memory"
+         "locator": "the discussion of narration, poetry, intertextuality, and cultural memory"
         }
        ]
       },
@@ -679,7 +679,7 @@
        "sourceRefs": [
         {
          "sourceId": "field-splendor",
-         "locator": "chapters on longing and the limits of the novel label"
+         "locator": "the discussion of longing and the limits of the novel label"
         }
        ]
       }
@@ -714,35 +714,35 @@
      "id": "tyler-genji",
      "title": "The Tale of Genji",
      "author": "Murasaki Shikibu, translated by Royall Tyler",
-     "publisher": "Viking/Penguin",
+     "publisher": "Viking/Penguin, 2001",
      "kind": "primary-text"
     },
     {
      "id": "shirane-bridge",
      "title": "The Bridge of Dreams",
      "author": "Haruo Shirane",
-     "publisher": "Stanford University Press",
+     "publisher": "Stanford University Press, 1987",
      "kind": "academic-book"
     },
     {
      "id": "field-splendor",
      "title": "The Splendor of Longing in the Tale of Genji",
      "author": "Norma Field",
-     "publisher": "Princeton University Press",
+     "publisher": "Princeton University Press, 1987",
      "kind": "academic-book"
     },
     {
      "id": "morris-shining",
      "title": "The World of the Shining Prince",
      "author": "Ivan Morris",
-     "publisher": "Oxford University Press",
+     "publisher": "Oxford University Press, 1964",
      "kind": "academic-book"
     },
     {
      "id": "mckinney-pillow",
      "title": "The Pillow Book",
      "author": "Sei Shonagon, translated by Meredith McKinney",
-     "publisher": "Penguin",
+     "publisher": "Penguin, 2006",
      "kind": "primary-text"
     }
    ],
@@ -754,7 +754,7 @@
      "sourceRefs": [
       {
        "sourceId": "shirane-bridge",
-       "locator": "chapters on narration, poetry, intertextuality, and cultural memory"
+       "locator": "the discussion of narration, poetry, intertextuality, and cultural memory"
       }
      ]
     },
@@ -765,7 +765,7 @@
      "sourceRefs": [
       {
        "sourceId": "shirane-bridge",
-       "locator": "chapters on narration, poetry, intertextuality, and cultural memory"
+       "locator": "the discussion of narration, poetry, intertextuality, and cultural memory"
       }
      ]
     },
@@ -776,7 +776,7 @@
      "sourceRefs": [
       {
        "sourceId": "shirane-bridge",
-       "locator": "chapters on narration, poetry, intertextuality, and cultural memory"
+       "locator": "the discussion of narration, poetry, intertextuality, and cultural memory"
       }
      ]
     },
@@ -787,7 +787,7 @@
      "sourceRefs": [
       {
        "sourceId": "shirane-bridge",
-       "locator": "chapters on narration, poetry, intertextuality, and cultural memory"
+       "locator": "the discussion of narration, poetry, intertextuality, and cultural memory"
       }
      ]
     },
@@ -809,11 +809,11 @@
      "sourceRefs": [
       {
        "sourceId": "shirane-bridge",
-       "locator": "chapters on narration, poetry, intertextuality, and cultural memory"
+       "locator": "the discussion of narration, poetry, intertextuality, and cultural memory"
       },
       {
        "sourceId": "field-splendor",
-       "locator": "chapters on longing, desire, and splendour in Genji"
+       "locator": "the discussion of longing, desire, and splendour in Genji"
       }
      ]
     }
@@ -833,7 +833,7 @@
      "sourceRefs": [
       {
        "sourceId": "shirane-bridge",
-       "locator": "chapters on narration, poetry, intertextuality, and cultural memory"
+       "locator": "the discussion of narration, poetry, intertextuality, and cultural memory"
       }
      ]
     },
@@ -869,7 +869,7 @@
      "sourceRefs": [
       {
        "sourceId": "shirane-bridge",
-       "locator": "chapters on waka exchange and poetry in Genji"
+       "locator": "the discussion of waka exchange and poetry in Genji"
       }
      ]
     },
@@ -923,7 +923,7 @@
      "sourceRefs": [
       {
        "sourceId": "field-splendor",
-       "locator": "chapters on longing, desire, and splendour in Genji"
+       "locator": "the discussion of longing, desire, and splendour in Genji"
       }
      ]
     }
@@ -931,7 +931,7 @@
    "practice": {
     "id": "JK2-P1",
     "title": "Inwardness without explanation",
-    "prompt": "Take Genji chapter 1 in Royall Tyler's translation and one Pillow Book list, such as 'Things that quicken the heart', in Meredith McKinney's translation. Show how each creates a mind on the page without modern psychological explanation.",
+    "prompt": "Take Genji chapter 1 in Royall Tyler's translation and one Pillow Book list, such as 'Things that make your heart beat faster' (section 26 in McKinney), in Meredith McKinney's translation. Show how each creates a mind on the page without modern psychological explanation.",
     "answerSections": [
      {
       "id": "claim",
@@ -970,7 +970,7 @@
      }
     ],
     "modelAnswer": {
-     "claim": "Genji makes inwardness by duration: a poem remembered years later changes an old scene. Sei Shonagon makes a mind by selection: what she lists, and how she ranks it, reveals taste in action.",
+     "claim": "Genji makes inwardness by indirection: in chapter 1 rank, favour, and exchanged waka carry feeling around the Kiritsubo lady without direct psychological summary. Sei Shonagon makes a mind by selection: what she lists, and how she ranks it, reveals taste in action.",
      "evidence": "Tyler's chapter 1 lets rank, favour, and exchanged waka carry feeling indirectly around the Kiritsubo lady, while McKinney's list turns noticing into judgement; both avoid direct psychological summary.",
      "counter": "Calling Genji only romance ignores rank and ageing; calling the Pillow Book only wit ignores how lists claim authority over court taste."
     },
@@ -985,7 +985,7 @@
      },
      {
       "sourceId": "shirane-bridge",
-      "locator": "chapters on narration, poetry, and cultural memory"
+      "locator": "the discussion of narration, poetry, and cultural memory"
      }
     ]
    }
@@ -1089,7 +1089,7 @@
         },
         {
          "sourceId": "keene-no",
-         "locator": "the Noh chapters"
+         "locator": "the discussion of Noh"
         }
        ]
       }
@@ -1113,7 +1113,7 @@
        "sourceRefs": [
         {
          "sourceId": "ortolani-theatre",
-         "locator": "chapters on Noh, sarugaku, and patronage"
+         "locator": "the discussion of Noh, sarugaku, and patronage"
         }
        ]
       },
@@ -1122,7 +1122,7 @@
        "sourceRefs": [
         {
          "sourceId": "keene-no",
-         "locator": "the Noh chapters"
+         "locator": "the discussion of Noh"
         }
        ]
       }
@@ -1146,7 +1146,7 @@
        "sourceRefs": [
         {
          "sourceId": "keene-no",
-         "locator": "the Noh chapters"
+         "locator": "the discussion of Noh"
         }
        ]
       },
@@ -1155,7 +1155,7 @@
        "sourceRefs": [
         {
          "sourceId": "ortolani-theatre",
-         "locator": "chapters on Noh, sarugaku, and patronage"
+         "locator": "the discussion of Noh, sarugaku, and patronage"
         }
        ]
       }
@@ -1214,35 +1214,35 @@
      "id": "mccullough-heike",
      "title": "The Tale of the Heike",
      "author": "Helen Craig McCullough (translator)",
-     "publisher": "Stanford University Press",
+     "publisher": "Stanford University Press, 1988",
      "kind": "primary-text"
     },
     {
      "id": "rimer-zeami",
      "title": "On the Art of the Noh Drama",
      "author": "Zeami, translated by J. Thomas Rimer and Masakazu Yamazaki",
-     "publisher": "Princeton University Press",
+     "publisher": "Princeton University Press, 1984",
      "kind": "primary-text"
     },
     {
      "id": "keene-no",
      "title": "No and Bunraku",
      "author": "Donald Keene",
-     "publisher": "Columbia University Press",
+     "publisher": "Columbia University Press, 1990",
      "kind": "academic-book"
     },
     {
      "id": "ortolani-theatre",
      "title": "The Japanese Theatre",
      "author": "Benito Ortolani",
-     "publisher": "Princeton University Press",
+     "publisher": "Princeton University Press, 1990",
      "kind": "academic-book"
     },
     {
      "id": "tyler-no",
      "title": "Japanese Noh Dramas",
      "author": "edited and translated by Royall Tyler",
-     "publisher": "Penguin",
+     "publisher": "Penguin, 1992",
      "kind": "primary-text"
     }
    ],
@@ -1276,7 +1276,7 @@
      "sourceRefs": [
       {
        "sourceId": "keene-no",
-       "locator": "the Noh chapters"
+       "locator": "the discussion of Noh"
       }
      ]
     },
@@ -1309,7 +1309,7 @@
      "sourceRefs": [
       {
        "sourceId": "ortolani-theatre",
-       "locator": "chapters on Noh, sarugaku, and patronage"
+       "locator": "the discussion of Noh, sarugaku, and patronage"
       }
      ]
     }
@@ -1383,7 +1383,7 @@
      "sourceRefs": [
       {
        "sourceId": "keene-no",
-       "locator": "the Noh chapters"
+       "locator": "the discussion of Noh"
       }
      ]
     },
@@ -1519,7 +1519,7 @@
     "rights": "in-copyright-brief-quote",
     "excerpt": {
      "text": "古池や蛙飛びこむ水の音",
-     "attribution": "Matsuo Basho, hokku on the old pond and frog, Japanese original (public domain); no translation is quoted here"
+     "attribution": "Matsuo Basho, hokku on the old pond and frog, Japanese original (public domain); no translation is quoted here."
     },
     "readingNote": "Read Basho's travel prose with poems in place in Keene or Hamill, then Chikamatsu in Keene and Saikaku in Morris. Compare two English versions of the frog hokku against the Japanese original. Japanese texts are openly available through Aozora Bunko; the translations are in copyright, so use library copies."
    },
@@ -1533,7 +1533,7 @@
        "sourceRefs": [
         {
          "sourceId": "keene-walls",
-         "locator": "chapters on Edo literature, Saikaku, and town culture"
+         "locator": "the discussion of Edo literature, Saikaku, and town culture"
         }
        ]
       },
@@ -1542,7 +1542,7 @@
        "sourceRefs": [
         {
          "sourceId": "keene-walls",
-         "locator": "chapters on Edo literature, Saikaku, and town culture"
+         "locator": "the discussion of Edo literature, Saikaku, and town culture"
         }
        ]
       },
@@ -1551,7 +1551,7 @@
        "sourceRefs": [
         {
          "sourceId": "shirane-traces",
-         "locator": "chapters on Basho, famous places, and cultural memory"
+         "locator": "the discussion of Basho, famous places, and cultural memory"
         }
        ]
       }
@@ -1566,7 +1566,7 @@
        "sourceRefs": [
         {
          "sourceId": "keene-basho",
-         "locator": "the Narrow Road to Oku and the frog hokku"
+         "locator": "the frog hokku, as printed in the assigned haiku selections (not in The Narrow Road to Oku)"
         }
        ]
       },
@@ -1584,7 +1584,7 @@
        "sourceRefs": [
         {
          "sourceId": "gerstle-circles",
-         "locator": "chapters on Chikamatsu, puppet theatre, and performance"
+         "locator": "the discussion of Chikamatsu, puppet theatre, and performance"
         }
        ]
       }
@@ -1599,7 +1599,7 @@
        "sourceRefs": [
         {
          "sourceId": "shirane-traces",
-         "locator": "chapters on hokku, renku, kigo, and the cut"
+         "locator": "the discussion of hokku, renku, kigo, and the cut"
         }
        ]
       },
@@ -1608,7 +1608,7 @@
        "sourceRefs": [
         {
          "sourceId": "gerstle-circles",
-         "locator": "chapters on bunraku, puppets, chanter, and shamisen"
+         "locator": "the discussion of bunraku, puppets, chanter, and shamisen"
         }
        ]
       },
@@ -1617,7 +1617,7 @@
        "sourceRefs": [
         {
          "sourceId": "keene-walls",
-         "locator": "chapters on Edo literature, Saikaku, and town culture"
+         "locator": "the discussion of Edo literature, Saikaku, and town culture"
         }
        ]
       }
@@ -1632,7 +1632,7 @@
        "sourceRefs": [
         {
          "sourceId": "shirane-traces",
-         "locator": "chapters on Basho, famous places, and cultural memory"
+         "locator": "the discussion of Basho, famous places, and cultural memory"
         }
        ]
       },
@@ -1641,7 +1641,7 @@
        "sourceRefs": [
         {
          "sourceId": "keene-walls",
-         "locator": "chapters on Edo literature, Saikaku, and town culture"
+         "locator": "the discussion of Edo literature, Saikaku, and town culture"
         }
        ]
       },
@@ -1650,7 +1650,7 @@
        "sourceRefs": [
         {
          "sourceId": "gerstle-circles",
-         "locator": "chapters on Chikamatsu, puppet theatre, and performance"
+         "locator": "the discussion of Chikamatsu, puppet theatre, and performance"
         }
        ]
       }
@@ -1664,8 +1664,8 @@
        "text": "English haiku counting syllables can distort Japanese sound units, season reference, and the cut.",
        "sourceRefs": [
         {
-         "sourceId": "keene-basho",
-         "locator": "the Narrow Road to Oku and the frog hokku"
+         "sourceId": "shirane-traces",
+         "locator": "the discussion of Basho, famous places, and cultural memory (the frog hokku itself is read in the Japanese original above, not in The Narrow Road to Oku)"
         }
        ]
       },
@@ -1674,7 +1674,7 @@
        "sourceRefs": [
         {
          "sourceId": "gerstle-circles",
-         "locator": "chapters on Chikamatsu, puppet theatre, and performance"
+         "locator": "the discussion of Chikamatsu, puppet theatre, and performance"
         }
        ]
       }
@@ -1707,44 +1707,44 @@
    "sources": [
     {
      "id": "keene-basho",
-     "title": "The Narrow Road to Oku and haiku selections",
+     "title": "The Narrow Road to Oku",
      "author": "Matsuo Basho, translated by Donald Keene",
-     "publisher": "Kodansha",
+     "publisher": "Kodansha, 1996",
      "kind": "primary-text"
     },
     {
      "id": "shirane-traces",
      "title": "Traces of Dreams",
      "author": "Haruo Shirane",
-     "publisher": "Stanford University Press",
+     "publisher": "Stanford University Press, 1998",
      "kind": "academic-book"
     },
     {
      "id": "keene-walls",
      "title": "World Within Walls",
      "author": "Donald Keene",
-     "publisher": "Columbia University Press",
+     "publisher": "Columbia University Press, 1976",
      "kind": "academic-book"
     },
     {
      "id": "gerstle-circles",
      "title": "Circles of Fantasy",
      "author": "C. Andrew Gerstle",
-     "publisher": "Harvard University Press",
+     "publisher": "Harvard University Press, 1986",
      "kind": "academic-book"
     },
     {
      "id": "keene-chikamatsu",
      "title": "Major Plays of Chikamatsu",
      "author": "Chikamatsu Monzaemon, translated by Donald Keene",
-     "publisher": "Columbia University Press",
+     "publisher": "Columbia University Press, 1961",
      "kind": "primary-text"
     },
     {
      "id": "morris-saikaku",
      "title": "The Life of an Amorous Woman and Other Writings",
      "author": "Ihara Saikaku, translated by Ivan Morris",
-     "publisher": "New Directions",
+     "publisher": "New Directions, 1963",
      "kind": "primary-text"
     }
    ],
@@ -1756,7 +1756,7 @@
      "sourceRefs": [
       {
        "sourceId": "shirane-traces",
-       "locator": "chapters on hokku, renku, kigo, and the cut"
+       "locator": "the discussion of hokku, renku, kigo, and the cut"
       }
      ]
     },
@@ -1767,7 +1767,7 @@
      "sourceRefs": [
       {
        "sourceId": "shirane-traces",
-       "locator": "chapters on hokku and the cutting word"
+       "locator": "the discussion of hokku and the cutting word"
       }
      ]
     },
@@ -1778,7 +1778,7 @@
      "sourceRefs": [
       {
        "sourceId": "gerstle-circles",
-       "locator": "chapters on Chikamatsu, puppet theatre, and performance"
+       "locator": "the discussion of Chikamatsu, puppet theatre, and performance"
       }
      ]
     },
@@ -1789,7 +1789,7 @@
      "sourceRefs": [
       {
        "sourceId": "gerstle-circles",
-       "locator": "chapters on bunraku, puppets, chanter, and shamisen"
+       "locator": "the discussion of bunraku, puppets, chanter, and shamisen"
       }
      ]
     },
@@ -1800,7 +1800,7 @@
      "sourceRefs": [
       {
        "sourceId": "keene-walls",
-       "locator": "chapters on Edo literature, Saikaku, and town culture"
+       "locator": "the discussion of Edo literature, Saikaku, and town culture"
       }
      ]
     },
@@ -1811,7 +1811,7 @@
      "sourceRefs": [
       {
        "sourceId": "shirane-traces",
-       "locator": "chapters on Basho, famous places, and cultural memory"
+       "locator": "the discussion of Basho, famous places, and cultural memory"
       }
      ]
     }
@@ -1831,7 +1831,7 @@
      "sourceRefs": [
       {
        "sourceId": "shirane-traces",
-       "locator": "chapters on Basho, famous places, and cultural memory"
+       "locator": "the discussion of Basho, famous places, and cultural memory"
       }
      ]
     },
@@ -1849,7 +1849,7 @@
      "sourceRefs": [
       {
        "sourceId": "shirane-traces",
-       "locator": "chapters on hokku, season words, and cultural memory"
+       "locator": "the discussion of hokku, season words, and cultural memory"
       }
      ]
     },
@@ -1867,7 +1867,7 @@
      "sourceRefs": [
       {
        "sourceId": "gerstle-circles",
-       "locator": "chapters on Chikamatsu, puppet theatre, and performance"
+       "locator": "the discussion of Chikamatsu, puppet theatre, and performance"
       }
      ]
     },
@@ -1885,7 +1885,7 @@
      "sourceRefs": [
       {
        "sourceId": "keene-walls",
-       "locator": "chapters on Edo literature, Saikaku, and town culture"
+       "locator": "the discussion of Edo literature, Saikaku, and town culture"
       }
      ]
     },
@@ -1903,7 +1903,7 @@
      "sourceRefs": [
       {
        "sourceId": "shirane-traces",
-       "locator": "chapters on hokku, renku, kigo, and the cut"
+       "locator": "the discussion of hokku, renku, kigo, and the cut"
       }
      ]
     },
@@ -1921,7 +1921,7 @@
      "sourceRefs": [
       {
        "sourceId": "shirane-traces",
-       "locator": "chapters on Basho, famous places, and cultural memory"
+       "locator": "the discussion of Basho, famous places, and cultural memory"
       }
      ]
     }
@@ -1975,7 +1975,7 @@
     "sourceRefs": [
      {
       "sourceId": "shirane-traces",
-      "locator": "chapters on Basho, famous places, and cultural memory"
+      "locator": "the discussion of Basho, famous places, and cultural memory"
      },
      {
       "sourceId": "morris-saikaku",
@@ -2016,8 +2016,8 @@
     "translator": "Edwin McClellan; Meredith McKinney; Marleigh Grayer Ryan; Robert Danly",
     "rights": "in-copyright-brief-quote",
     "excerpt": {
-     "text": "I always called him 'Sensei.'",
-     "attribution": "Natsume Soseki, Kokoro, opening, translated by Edwin McClellan"
+     "text": "I always called him \"Sensei.\"",
+     "attribution": "Natsume Soseki, Kokoro, Part One, chapter 1 opening, translated by Edwin McClellan (1957)"
     },
     "readingNote": "Read the Kokoro excerpts including Sensei's testament in McClellan or McKinney, with Futabatei in Ryan and Ichiyo in Danly as earlier experiments. Japanese originals are openly available through Aozora Bunko; the English translations are in copyright, so use library or purchased copies."
    },
@@ -2031,7 +2031,7 @@
        "sourceRefs": [
         {
          "sourceId": "karatani-origins",
-         "locator": "chapters on genbun-itchi, bungo, and modern prose"
+         "locator": "the discussion of genbun-itchi, bungo, and modern prose"
         }
        ]
       },
@@ -2040,7 +2040,7 @@
        "sourceRefs": [
         {
          "sourceId": "karatani-origins",
-         "locator": "chapters on landscape, interiority, and genbun-itchi"
+         "locator": "the discussion of landscape, interiority, and genbun-itchi"
         }
        ]
       },
@@ -2097,7 +2097,7 @@
        "sourceRefs": [
         {
          "sourceId": "karatani-origins",
-         "locator": "chapters on genbun-itchi, bungo, and modern prose"
+         "locator": "the discussion of genbun-itchi, bungo, and modern prose"
         }
        ]
       },
@@ -2106,7 +2106,7 @@
        "sourceRefs": [
         {
          "sourceId": "washburn-dilemma",
-         "locator": "chapters on Soseki, Meiji fiction, and the modern dilemma"
+         "locator": "the discussion of Soseki, Meiji fiction, and the modern dilemma"
         }
        ]
       },
@@ -2115,7 +2115,7 @@
        "sourceRefs": [
         {
          "sourceId": "washburn-dilemma",
-         "locator": "chapters on Soseki, Meiji fiction, and the modern dilemma"
+         "locator": "the discussion of Soseki, Meiji fiction, and the modern dilemma"
         }
        ]
       }
@@ -2130,7 +2130,7 @@
        "sourceRefs": [
         {
          "sourceId": "karatani-origins",
-         "locator": "chapters on landscape, interiority, and the modern self"
+         "locator": "the discussion of landscape, interiority, and the modern self"
         }
        ]
       },
@@ -2139,7 +2139,7 @@
        "sourceRefs": [
         {
          "sourceId": "washburn-dilemma",
-         "locator": "chapters on Meiji fiction and the dilemma of the modern"
+         "locator": "the discussion of Meiji fiction and the dilemma of the modern"
         }
        ]
       },
@@ -2148,7 +2148,7 @@
        "sourceRefs": [
         {
          "sourceId": "rubin-morals",
-         "locator": "chapters on censorship, morals, and modern Japanese fiction"
+         "locator": "the discussion of censorship, morals, and modern Japanese fiction"
         }
        ]
       }
@@ -2163,7 +2163,7 @@
        "sourceRefs": [
         {
          "sourceId": "washburn-dilemma",
-         "locator": "chapters on Soseki, Meiji fiction, and the modern dilemma"
+         "locator": "the discussion of Soseki, Meiji fiction, and the modern dilemma"
         }
        ]
       },
@@ -2207,35 +2207,35 @@
      "id": "mcclellan-kokoro",
      "title": "Kokoro",
      "author": "Natsume Soseki, translated by Edwin McClellan",
-     "publisher": "Regnery/Gateway",
+     "publisher": "Regnery/Gateway, 1957",
      "kind": "primary-text"
     },
     {
      "id": "karatani-origins",
      "title": "Origins of Modern Japanese Literature",
      "author": "Karatani Kojin, translated by Brett de Bary",
-     "publisher": "Duke University Press",
+     "publisher": "Duke University Press, 1993 (Japanese original 1980)",
      "kind": "academic-book"
     },
     {
      "id": "rubin-morals",
      "title": "Injurious to Public Morals",
      "author": "Jay Rubin",
-     "publisher": "University of Washington Press",
+     "publisher": "University of Washington Press, 1984",
      "kind": "academic-book"
     },
     {
      "id": "washburn-dilemma",
      "title": "The Dilemma of the Modern in Japanese Fiction",
      "author": "Dennis Washburn",
-     "publisher": "Yale University Press",
+     "publisher": "Yale University Press, 1995",
      "kind": "academic-book"
     },
     {
      "id": "danly-ichiyo",
      "title": "In the Shade of Spring Leaves: The Life and Writings of Higuchi Ichiyo",
      "author": "Robert Lyons Danly",
-     "publisher": "Yale University Press",
+     "publisher": "Yale University Press, 1981",
      "kind": "academic-book"
     }
    ],
@@ -2247,7 +2247,7 @@
      "sourceRefs": [
       {
        "sourceId": "karatani-origins",
-       "locator": "chapters on genbun-itchi, bungo, and modern prose"
+       "locator": "the discussion of genbun-itchi, bungo, and modern prose"
       }
      ]
     },
@@ -2258,7 +2258,7 @@
      "sourceRefs": [
       {
        "sourceId": "karatani-origins",
-       "locator": "chapters on genbun-itchi, bungo, and modern prose"
+       "locator": "the discussion of genbun-itchi, bungo, and modern prose"
       }
      ]
     },
@@ -2291,7 +2291,7 @@
      "sourceRefs": [
       {
        "sourceId": "karatani-origins",
-       "locator": "chapters on landscape, interiority, and the modern self"
+       "locator": "the discussion of landscape, interiority, and the modern self"
       }
      ]
     },
@@ -2302,7 +2302,7 @@
      "sourceRefs": [
       {
        "sourceId": "washburn-dilemma",
-       "locator": "chapters on Meiji fiction and the dilemma of the modern"
+       "locator": "the discussion of Meiji fiction and the dilemma of the modern"
       }
      ]
     }
@@ -2322,7 +2322,7 @@
      "sourceRefs": [
       {
        "sourceId": "karatani-origins",
-       "locator": "chapters on genbun-itchi, bungo, and modern prose"
+       "locator": "the discussion of genbun-itchi, bungo, and modern prose"
       }
      ]
     },
@@ -2394,7 +2394,7 @@
      "sourceRefs": [
       {
        "sourceId": "karatani-origins",
-       "locator": "chapters on landscape, interiority, and the modern self"
+       "locator": "the discussion of landscape, interiority, and the modern self"
       }
      ]
     },
@@ -2412,7 +2412,7 @@
      "sourceRefs": [
       {
        "sourceId": "washburn-dilemma",
-       "locator": "chapters on Soseki, Meiji fiction, and the modern dilemma"
+       "locator": "the discussion of Soseki, Meiji fiction, and the modern dilemma"
       }
      ]
     }
@@ -2470,7 +2470,7 @@
      },
      {
       "sourceId": "karatani-origins",
-      "locator": "chapters on landscape, interiority, and genbun-itchi"
+      "locator": "the discussion of landscape, interiority, and genbun-itchi"
      }
     ]
    }
@@ -2488,28 +2488,29 @@
    "entry": {
     "invitation": "A gate in ruined Kyoto, a dim room, snow at a tunnel mouth: three writers remake modernity as image and doubt.",
     "whyItMatters": "Japanese modernism was not simple imitation of Europe. Akutagawa, Tanizaki, and Kawabata each used older tales, aesthetics, and lyric compression to answer imported forms.",
-    "shortAnswer": "By the 1910s and 1920s, Japanese writers worked with translated European literature, mass magazines, film, and city life. Akutagawa Ryunosuke retold older tales with sharp irony: Rashomon sends a dismissed servant under a ruined gate, and In a Grove gives conflicting testimonies about a killing, so truth splits by speaker. Tanizaki Jun'ichiro, in In Praise of Shadows (1933), defended dim interiors, lacquer, and paper against bright modern lighting, turning taste into cultural argument. Kawabata Yasunari's Snow Country, written across 1935 to 1947, follows Shimamura, a wealthy dilettante, visiting the geisha Komako in a snowbound hot-spring town. Its lyric minimalism, meaning sparse scenes and images with much left unsaid, joins beauty to waste and non-commitment. Together they show modernism as negotiation, not copying.",
+    "shortAnswer": "By the 1910s and 1920s, Japanese writers worked with translated European literature, mass magazines, film, and city life. Akutagawa Ryunosuke retold tales from Konjaku monogatari, a late-Heian collection of short tales (setsuwa), with sharp irony: Rashomon sends a dismissed servant under a ruined gate, and In a Grove gives conflicting testimonies about a rape and a killing in a bamboo grove, so truth splits by speaker. Tanizaki Jun'ichiro, in In Praise of Shadows (1933), defended dim interiors, lacquer, and paper against bright modern lighting, turning taste into cultural argument. Kawabata Yasunari's Snow Country, written across 1935 to 1947, follows Shimamura, a wealthy dilettante, visiting the geisha Komako in a snowbound hot-spring town. Its lyric minimalism, meaning sparse scenes and images with much left unsaid, joins beauty to waste and non-commitment. Together they show modernism as negotiation, not copying.",
     "canSay": [
-     "Akutagawa retells old tales to split truth among speakers.",
+     "Akutagawa retells Konjaku monogatari tales to split truth among speakers.",
      "Tanizaki makes shadow and dimness an aesthetic argument.",
      "Kawabata joins lyric spareness to beauty, waste, and evasion."
     ],
     "shouldNotClaim": [
      "Do not treat Japanese modernism as a delayed copy of Europe.",
-     "Do not solve In a Grove by choosing one testimony as simply true."
+     "Do not solve In a Grove by choosing one testimony as simply true.",
+     "Do not describe In a Grove as only about a killing: the testimonies also concern a rape."
     ],
-    "sixtySeconds": "Akutagawa retells old tales until truth splits among witnesses. Tanizaki praises shadow against bright modern rooms, making taste a cultural claim. Kawabata's Snow Country uses sparse lyric scenes to join beauty with waste and a man's refusal to commit."
+    "sixtySeconds": "Akutagawa retells Konjaku monogatari tales until truth splits among witnesses to a rape and a killing. Tanizaki praises shadow against bright modern rooms, making taste a cultural claim. Kawabata's Snow Country uses sparse lyric scenes to join beauty with waste and a man's refusal to commit."
    },
    "primary": {
-    "work": "Akutagawa Ryunosuke, Rashomon and In a Grove; Tanizaki Jun'ichiro, In Praise of Shadows excerpts; Kawabata Yasunari, Snow Country excerpts",
+    "work": "Akutagawa Ryunosuke, Rashomon and In a Grove (both reworking Konjaku monogatari tales); Tanizaki Jun'ichiro, In Praise of Shadows excerpts; Kawabata Yasunari, Snow Country excerpts",
     "edition": "Jay Rubin translation (Penguin, 2006) for Akutagawa; Thomas J. Harper and Edward G. Seidensticker translation (Leete's Island) for Tanizaki; Edward G. Seidensticker translation (Knopf) for Kawabata; Akutagawa Japanese originals via Aozora Bunko",
     "translator": "Jay Rubin; Thomas J. Harper and Edward G. Seidensticker; Edward G. Seidensticker",
     "rights": "in-copyright-brief-quote",
     "excerpt": {
      "text": "The train came out of the long tunnel into the snow country.",
-     "attribution": "Kawabata Yasunari, Snow Country, opening, translated by Edward G. Seidensticker"
+     "attribution": "Kawabata Yasunari, Snow Country, opening sentence, translated by Edward G. Seidensticker (1956)"
     },
-    "readingNote": "Read both Akutagawa stories, the Tanizaki excerpts, and the Snow Country excerpts. Akutagawa's Japanese originals are openly available through Aozora Bunko; translations and later originals are library or purchased copies."
+    "readingNote": "Read both Akutagawa stories in Rubin's translation, noting their Konjaku monogatari sources (vol. 29, tale 18 for Rashomon; vol. 29, tale 23 for In a Grove), the Tanizaki excerpts in Harper and Seidensticker, and the Snow Country excerpts in Seidensticker. Akutagawa's Japanese originals are openly available through Aozora Bunko; the translations and the Tanizaki and Kawabata originals are in copyright, so use library or purchased copies."
    },
    "sections": [
     {
@@ -2521,7 +2522,7 @@
        "sourceRefs": [
         {
          "sourceId": "lippit-modernism",
-         "locator": "chapters on modernism, city space, media, and sensation"
+         "locator": "Introduction, 'Fissures of Japanese Modernity'"
         }
        ]
       },
@@ -2529,8 +2530,8 @@
        "text": "Schools such as the shinkankakuha, new sensationalists, competed with proletarian writing and the I-novel.",
        "sourceRefs": [
         {
-         "sourceId": "lippit-modernism",
-         "locator": "chapters on modernism, city space, media, and sensation"
+         "sourceId": "keene-dawn",
+         "locator": "ch. 'Modernism and foreign influences' and ch. 'The \"I novel\"'"
         }
        ]
       },
@@ -2539,7 +2540,7 @@
        "sourceRefs": [
         {
          "sourceId": "keene-dawn",
-         "locator": "chapters on Akutagawa, Tanizaki, and Kawabata"
+         "locator": "ch. 'Tanizaki Jun'ichiro' and ch. 'Kawabata Yasunari'"
         }
        ]
       }
@@ -2550,7 +2551,7 @@
      "title": "Close reading",
      "bullets": [
       {
-       "text": "Rashomon's servant debates stealing to live, then robs an old woman who robs corpses: moral reasoning mirrors survival.",
+       "text": "Rashomon, reworking Konjaku monogatari vol. 29, tale 18, gives its dismissed servant a moral debate the old tale lacks: he argues himself into robbing an old woman who robs corpses, so moral reasoning mirrors survival.",
        "sourceRefs": [
         {
          "sourceId": "rubin-akutagawa",
@@ -2559,7 +2560,7 @@
        ]
       },
       {
-       "text": "In a Grove arranges testimonies so each speaker protects a self-image; the dead man's account deepens, not settles, doubt.",
+       "text": "In a Grove, reworking Konjaku monogatari vol. 29, tale 23 — where a bound husband is forced to watch a thief rape his wife — arranges seven testimonies about that rape and the husband's death so each speaker protects a self-image; the dead man's account deepens, not settles, doubt.",
        "sourceRefs": [
         {
          "sourceId": "rubin-akutagawa",
@@ -2571,8 +2572,8 @@
        "text": "Snow Country opens at a tunnel boundary, then lets Komako's labour expose Shimamura's aesthetic tourism.",
        "sourceRefs": [
         {
-         "sourceId": "keene-dawn",
-         "locator": "chapters on Akutagawa, Tanizaki, and Kawabata"
+         "sourceId": "seidensticker-snow",
+         "locator": "opening: the tunnel crossing into the snow country"
         }
        ]
       }
@@ -2583,7 +2584,7 @@
      "title": "Form and structure",
      "bullets": [
       {
-       "text": "Akutagawa's historical tale compresses exposition and turns an old source into a modern ethical trap.",
+       "text": "Akutagawa's historical tale compresses a Konjaku monogatari source and turns it into a modern ethical trap: the servant's self-justification in Rashomon and the split testimonies in In a Grove are his additions, not the old tales'.",
        "sourceRefs": [
         {
          "sourceId": "rubin-akutagawa",
@@ -2595,8 +2596,8 @@
        "text": "Tanizaki's essay lists rooms, bowls, and toilets until taste becomes an argument about light and civilisation.",
        "sourceRefs": [
         {
-         "sourceId": "keene-dawn",
-         "locator": "chapters on Akutagawa, Tanizaki, and Kawabata"
+         "sourceId": "harper-tanizaki",
+         "locator": "In Praise of Shadows: the passages on rooms, lacquerware, and the Japanese toilet"
         }
        ]
       },
@@ -2604,8 +2605,8 @@
        "text": "Kawabata's scenes break and resume across seasons, so relation is measured by returns rather than development.",
        "sourceRefs": [
         {
-         "sourceId": "keene-dawn",
-         "locator": "chapters on Akutagawa, Tanizaki, and Kawabata"
+         "sourceId": "seidensticker-snow",
+         "locator": "the assigned excerpts: seasonal returns to the hot-spring town"
         }
        ]
       }
@@ -2620,16 +2621,16 @@
        "sourceRefs": [
         {
          "sourceId": "keene-dawn",
-         "locator": "chapters on Akutagawa, Tanizaki, and Kawabata"
+         "locator": "the sections on Akutagawa Ryunosuke, Tanizaki Jun'ichiro, and Kawabata Yasunari"
         }
        ]
       },
       {
-       "text": "Seiji Lippit maps modernism onto city space, media, and sensation rather than treating it as imported style alone.",
+       "text": "Seiji Lippit maps modernism onto city space, media, and sensation rather than treating it as imported style alone — in Akutagawa's last writings and in Kawabata's Scarlet Gang of Asakusa, a city novel distinct from Snow Country.",
        "sourceRefs": [
         {
          "sourceId": "lippit-modernism",
-         "locator": "chapters on modernism, city space, media, and sensation"
+         "locator": "ch. 1, 'Disintegrating Mechanisms of Subjectivity: Akutagawa Ryunosuke's Last Writings'; ch. 3, 'Mapping the Space of Mass Culture: Kawabata Yasunari's Scarlet Gang of Asakusa'"
         }
        ]
       },
@@ -2638,7 +2639,7 @@
        "sourceRefs": [
         {
          "sourceId": "fowler-confession",
-         "locator": "chapters on the I-novel and confession"
+         "locator": "Introduction, 'Presentation and Representation in the Shishosetsu'; ch. 3, 'Shishosetsu Criticism and the Myth of Sincerity'"
         }
        ]
       }
@@ -2652,8 +2653,12 @@
        "text": "Praise of shadow can defend tradition or aestheticise inequality and empire; readers must test Tanizaki's claims historically.",
        "sourceRefs": [
         {
+         "sourceId": "harper-tanizaki",
+         "locator": "In Praise of Shadows, complete essay"
+        },
+        {
          "sourceId": "keene-dawn",
-         "locator": "chapters on Akutagawa, Tanizaki, and Kawabata"
+         "locator": "the section on Tanizaki Jun'ichiro"
         }
        ]
       },
@@ -2661,8 +2666,8 @@
        "text": "Kawabata in Seidensticker's English may feel more minimal than the Japanese, so lyric spareness is partly a translation effect; compare the assigned Snow Country opening with the Japanese where possible.",
        "sourceRefs": [
         {
-         "sourceId": "keene-dawn",
-         "locator": "chapters on Akutagawa, Tanizaki, and Kawabata"
+         "sourceId": "seidensticker-snow",
+         "locator": "opening and assigned excerpts, in Seidensticker's translation"
         }
        ]
       }
@@ -2676,7 +2681,7 @@
     "items": [
      {
       "label": "Akutagawa",
-      "detail": "Old tales retold; truth splits by speaker"
+      "detail": "Konjaku monogatari tales retold; truth splits by speaker"
      },
      {
       "label": "Tanizaki",
@@ -2697,42 +2702,42 @@
      "id": "rubin-akutagawa",
      "title": "Rashomon and Seventeen Other Stories",
      "author": "Akutagawa Ryunosuke, translated by Jay Rubin",
-     "publisher": "Penguin",
+     "publisher": "Penguin, 2006",
      "kind": "primary-text"
     },
     {
      "id": "keene-dawn",
-     "title": "Dawn to the West",
+     "title": "Dawn to the West: Japanese Literature of the Modern Era — Fiction",
      "author": "Donald Keene",
-     "publisher": "Columbia University Press",
+     "publisher": "Holt, Rinehart and Winston, 1984",
      "kind": "academic-book"
     },
     {
      "id": "fowler-confession",
      "title": "The Rhetoric of Confession",
      "author": "Edward Fowler",
-     "publisher": "University of California Press",
+     "publisher": "University of California Press, 1988",
      "kind": "academic-book"
     },
     {
      "id": "lippit-modernism",
      "title": "Topographies of Japanese Modernism",
      "author": "Seiji M. Lippit",
-     "publisher": "Columbia University Press",
+     "publisher": "Columbia University Press, 2002",
      "kind": "academic-book"
     },
     {
      "id": "seidensticker-snow",
      "title": "Snow Country",
      "author": "Kawabata Yasunari, translated by Edward G. Seidensticker",
-     "publisher": "Knopf",
+     "publisher": "Knopf, 1956",
      "kind": "primary-text"
     },
     {
      "id": "harper-tanizaki",
      "title": "In Praise of Shadows",
      "author": "Tanizaki Junichiro, translated by Thomas J. Harper and Edward G. Seidensticker",
-     "publisher": "Leete's Island Books",
+     "publisher": "Leete's Island Books, 1977",
      "kind": "primary-text"
     }
    ],
@@ -2740,7 +2745,7 @@
     {
      "id": "JK6-C1",
      "front": "What happens in Rashomon?",
-     "back": "A dismissed servant under a ruined gate decides to steal, robbing an old woman who robs corpses.",
+     "back": "A dismissed servant under a ruined gate — from Konjaku monogatari vol. 29, tale 18 — argues himself into robbing an old woman who robs corpses.",
      "sourceRefs": [
       {
        "sourceId": "rubin-akutagawa",
@@ -2751,7 +2756,7 @@
     {
      "id": "JK6-C2",
      "front": "Why is In a Grove unsettling?",
-     "back": "Conflicting testimonies, including the dead man's, prevent one authoritative account.",
+     "back": "Seven conflicting testimonies about a rape and a killing in a bamboo grove, including the dead man's, prevent one authoritative account. The source is Konjaku monogatari vol. 29, tale 23.",
      "sourceRefs": [
       {
        "sourceId": "rubin-akutagawa",
@@ -2765,8 +2770,8 @@
      "back": "Shadow, dim interiors, lacquer, and paper against bright modern lighting.",
      "sourceRefs": [
       {
-       "sourceId": "keene-dawn",
-       "locator": "chapters on Akutagawa, Tanizaki, and Kawabata"
+       "sourceId": "harper-tanizaki",
+       "locator": "In Praise of Shadows, complete essay"
       }
      ]
     },
@@ -2776,8 +2781,8 @@
      "back": "A wealthy visitor and a hot-spring geisha in Kawabata's Snow Country.",
      "sourceRefs": [
       {
-       "sourceId": "keene-dawn",
-       "locator": "chapters on Akutagawa, Tanizaki, and Kawabata"
+       "sourceId": "seidensticker-snow",
+       "locator": "opening and assigned excerpts"
       }
      ]
     },
@@ -2788,7 +2793,7 @@
      "sourceRefs": [
       {
        "sourceId": "fowler-confession",
-       "locator": "chapters on the I-novel and confession"
+       "locator": "Introduction, 'Presentation and Representation in the Shishosetsu'"
       }
      ]
     },
@@ -2799,7 +2804,7 @@
      "sourceRefs": [
       {
        "sourceId": "lippit-modernism",
-       "locator": "chapters on modernism, city space, media, and sensation"
+       "locator": "Introduction, 'Fissures of Japanese Modernity'"
       }
      ]
     }
@@ -2811,11 +2816,11 @@
      "options": [
       "Season words in linked poetry sequences",
       "A list of pleasing courtly things",
-      "Conflicting testimonies about a killing",
+      "Conflicting testimonies about a rape and a killing",
       "A testament confessing one man's guilt to his student"
      ],
      "correct": 2,
-     "explanation": "Each testimony protects a self-image and blocks a single truth.",
+     "explanation": "Each testimony about the rape and the husband's death protects a self-image and blocks a single truth.",
      "sourceRefs": [
       {
        "sourceId": "rubin-akutagawa",
@@ -2836,8 +2841,8 @@
      "explanation": "Shadow becomes an aesthetic and cultural argument.",
      "sourceRefs": [
       {
-       "sourceId": "keene-dawn",
-       "locator": "chapters on Akutagawa, Tanizaki, and Kawabata"
+       "sourceId": "harper-tanizaki",
+       "locator": "In Praise of Shadows, complete essay"
       }
      ]
     },
@@ -2854,8 +2859,8 @@
      "explanation": "The tunnel crossing marks entry into Komako's snowbound world.",
      "sourceRefs": [
       {
-       "sourceId": "keene-dawn",
-       "locator": "chapters on Akutagawa, Tanizaki, and Kawabata"
+       "sourceId": "seidensticker-snow",
+       "locator": "opening: the long tunnel into the snow country"
       }
      ]
     },
@@ -2891,7 +2896,7 @@
      "sourceRefs": [
       {
        "sourceId": "fowler-confession",
-       "locator": "chapters on the I-novel and confession"
+       "locator": "ch. 3, 'Shishosetsu Criticism and the Myth of Sincerity'"
       }
      ]
     },
@@ -2909,7 +2914,7 @@
      "sourceRefs": [
       {
        "sourceId": "lippit-modernism",
-       "locator": "chapters on modernism, city space, media, and sensation"
+       "locator": "Introduction, 'Fissures of Japanese Modernity'; ch. 3 on Kawabata's Scarlet Gang of Asakusa"
       }
      ]
     }
@@ -2917,7 +2922,7 @@
    "practice": {
     "id": "JK6-P1",
     "title": "Modernism, not imitation",
-    "prompt": "Choose two of Akutagawa, Tanizaki, and Kawabata. Argue how each uses older Japanese materials to answer modern imported forms.",
+    "prompt": "Choose two of Akutagawa, Tanizaki, and Kawabata. Argue how each uses older Japanese materials — for Akutagawa, name the Konjaku monogatari source tales — to answer modern imported forms.",
     "answerSections": [
      {
       "id": "claim",
@@ -2956,9 +2961,9 @@
      }
     ],
     "modelAnswer": {
-     "claim": "Akutagawa uses an old tale to make testimony modern and unreliable, while Kawabata uses seasonal return and spareness to expose a modern man's tourism; both remake inheritance under new media conditions.",
-     "evidence": "Akutagawa's Rashomon and In a Grove in Jay Rubin's translation compress old sources into ethical traps, and Snow Country in Edward Seidensticker's translation measures Shimamura's non-commitment by tunnel crossings and repeated visits rather than growth.",
-     "counter": "Traditional versus Western fails because the old materials are already edited for magazine readers and translated modern expectations."
+     "claim": "Akutagawa uses Konjaku monogatari tales to make testimony modern and unreliable, while Kawabata uses seasonal return and spareness to expose a modern man's tourism; both remake inheritance under new media conditions.",
+     "evidence": "In Jay Rubin's translation, Rashomon reworks Konjaku monogatari vol. 29, tale 18, adding the servant's self-justifying debate before he robs the corpse-robbing old woman; In a Grove reworks vol. 29, tale 23, where a bound husband watches his wife raped, into seven testimonies about the rape and his death that no reader can reconcile. Snow Country in Edward Seidensticker's translation measures Shimamura's non-commitment by tunnel crossings and repeated seasonal visits to Komako rather than growth.",
+     "counter": "Traditional versus Western fails because the old materials are already edited for magazine readers and translated modern expectations: Akutagawa's Konjaku sources are Heian tales, but the split testimony and ethical trap are modern constructions."
     },
     "sourceRefs": [
      {
@@ -2967,7 +2972,7 @@
      },
      {
       "sourceId": "seidensticker-snow",
-      "locator": "the opening and assigned Snow Country excerpts"
+      "locator": "opening and assigned excerpts"
      }
     ]
    }
@@ -2984,7 +2989,7 @@
    "hours": 5,
    "accelerated": false,
    "entry": {
-    "invitation": "A captured Black American airman in a mountain village, a Beatles song heard on a plane: postwar Japan remembers defeat in grotesque and pop forms.",
+    "invitation": "A captured Black American airman in a mountain village, an orchestral cover of the Beatles' 'Norwegian Wood' heard on a plane: postwar Japan remembers defeat in grotesque and pop forms.",
     "whyItMatters": "After 1945, Japanese writers faced occupation, democracy, protest, affluence, and global translation. Oe and Murakami show opposite scales of memory: village and body against city, music, and worldwide readers.",
     "shortAnswer": "Japan's defeat in 1945, Allied occupation, and rapid economic growth reshaped what fiction could say. Oe Kenzaburo's Prize Stock (1958) traps a captured Black American airman in a mountain village, where children's fascination turns to violence. A Personal Matter (1964) follows a father confronting a newborn son's disability, joining private shame to public history. Oe's grotesque, meaning distorted bodies and scenes that expose political truth, refuses clean national recovery. Murakami Haruki's Norwegian Wood (1987) remembers student-era love and suicide through Western pop music and plain narration, reaching a mass global audience. Barn Burning turns a rich man's casual arson confession into menace. Later writers such as Ogawa Yoko and Murata Sayaka narrow focus to memory, work, and social rules. Translation now decides much of which Japan the world reads.",
     "canSay": [
@@ -3016,7 +3021,7 @@
        "sourceRefs": [
         {
          "sourceId": "napier-fantastic",
-         "locator": "chapters on postwar fiction, defeat, and the fantastic"
+         "locator": "the discussion of postwar fiction, defeat, and the fantastic"
         }
        ]
       },
@@ -3025,7 +3030,7 @@
        "sourceRefs": [
         {
          "sourceId": "napier-fantastic",
-         "locator": "chapters on the fantastic, Oe, and postwar dislocation"
+         "locator": "the discussion of the fantastic, Oe, and postwar dislocation"
         }
        ]
       },
@@ -3034,7 +3039,7 @@
        "sourceRefs": [
         {
          "sourceId": "strecher-sheep",
-         "locator": "chapters on Murakami, sheep, wells, and doubles"
+         "locator": "the discussion of Murakami, sheep, wells, and doubles"
         }
        ]
       }
@@ -3063,7 +3068,7 @@
        ]
       },
       {
-       "text": "Norwegian Wood frames memory through the Beatles song its narrator hears on a plane landing in Hamburg, so private loss arrives already mediated by pop culture.",
+       "text": "Norwegian Wood frames memory through an orchestral cover of the Beatles' 'Norwegian Wood' that its narrator hears on a plane landing in Hamburg, so private loss arrives already mediated by pop culture.",
        "sourceRefs": [
         {
          "sourceId": "murakami-wood",
@@ -3082,7 +3087,7 @@
        "sourceRefs": [
         {
          "sourceId": "napier-fantastic",
-         "locator": "chapters on the fantastic, Oe, and postwar dislocation"
+         "locator": "the discussion of the fantastic, Oe, and postwar dislocation"
         }
        ]
       },
@@ -3091,7 +3096,7 @@
        "sourceRefs": [
         {
          "sourceId": "strecher-sheep",
-         "locator": "chapters on Murakami, sheep, wells, and doubles"
+         "locator": "the discussion of Murakami, sheep, wells, and doubles"
         }
        ]
       },
@@ -3115,7 +3120,7 @@
        "sourceRefs": [
         {
          "sourceId": "napier-fantastic",
-         "locator": "chapters on the fantastic and modernity's dislocations"
+         "locator": "the discussion of the fantastic and modernity's dislocations"
         }
        ]
       },
@@ -3124,7 +3129,7 @@
        "sourceRefs": [
         {
          "sourceId": "strecher-sheep",
-         "locator": "chapters on Murakami, sheep, wells, and doubles"
+         "locator": "the discussion of Murakami, sheep, wells, and doubles"
         }
        ]
       },
@@ -3144,11 +3149,11 @@
      "title": "Limits and open questions",
      "bullets": [
       {
-       "text": "Global Murakami can crowd out less translated writers, so reception is evidence about markets as well as merit.",
+       "text": "Global Murakami can crowd out less translated writers, so reception is evidence about markets as well as merit; Strecher's 2002 study already registers that imbalance for its period.",
        "sourceRefs": [
         {
          "sourceId": "strecher-sheep",
-         "locator": "chapters on Murakami, sheep, wells, and doubles"
+         "locator": "the discussion of Murakami, sheep, wells, and doubles"
         }
        ]
       },
@@ -3190,44 +3195,44 @@
    "sources": [
     {
      "id": "nathan-oe",
-     "title": "Prize Stock and A Personal Matter excerpts",
+     "title": "Teach Us to Outgrow Our Madness (including 'Prize Stock'); A Personal Matter",
      "author": "Oe Kenzaburo, translated by John Nathan",
-     "publisher": "Grove",
+     "publisher": "Grove Press, 1968 (A Personal Matter) and 1977 (Teach Us to Outgrow Our Madness)",
      "kind": "primary-text"
     },
     {
      "id": "napier-fantastic",
      "title": "The Fantastic in Modern Japanese Literature",
      "author": "Susan J. Napier",
-     "publisher": "Routledge",
+     "publisher": "Routledge, 1996",
      "kind": "academic-book"
     },
     {
      "id": "strecher-sheep",
      "title": "Dances with Sheep",
      "author": "Matthew C. Strecher",
-     "publisher": "University of Michigan Press",
+     "publisher": "University of Michigan Press, 2002",
      "kind": "academic-book"
     },
     {
      "id": "murakami-wood",
      "title": "Norwegian Wood",
      "author": "Haruki Murakami, translated by Jay Rubin",
-     "publisher": "Vintage International",
+     "publisher": "Vintage International, 2000",
      "kind": "primary-text"
     },
     {
      "id": "ogawa-memory",
      "title": "The Memory Police",
      "author": "Yoko Ogawa, translated by Stephen Snyder",
-     "publisher": "Pantheon Books",
+     "publisher": "Pantheon Books, 2019",
      "kind": "primary-text"
     },
     {
      "id": "murakami-elephant",
      "title": "The Elephant Vanishes",
      "author": "Haruki Murakami, translated by Alfred Birnbaum and Jay Rubin",
-     "publisher": "Alfred A. Knopf",
+     "publisher": "Alfred A. Knopf, 1993",
      "kind": "primary-text"
     }
    ],
@@ -3257,7 +3262,7 @@
     {
      "id": "JK7-C3",
      "front": "How does Norwegian Wood frame memory?",
-     "back": "Through a Beatles song heard on a plane landing in Hamburg, joining pop culture to love and suicide remembered.",
+     "back": "Through an orchestral cover of the Beatles' 'Norwegian Wood' heard on a plane landing in Hamburg, joining pop culture to love and suicide remembered.",
      "sourceRefs": [
       {
        "sourceId": "murakami-wood",
@@ -3283,7 +3288,7 @@
      "sourceRefs": [
       {
        "sourceId": "napier-fantastic",
-       "locator": "chapters on the fantastic and modernity's dislocations"
+       "locator": "the discussion of the fantastic and modernity's dislocations"
       }
      ]
     },
@@ -3294,7 +3299,7 @@
      "sourceRefs": [
       {
        "sourceId": "strecher-sheep",
-       "locator": "chapters on Murakami, sheep, wells, and doubles"
+       "locator": "the discussion of Murakami, sheep, wells, and doubles"
       }
      ]
     }
@@ -3332,7 +3337,7 @@
      "sourceRefs": [
       {
        "sourceId": "napier-fantastic",
-       "locator": "chapters on the fantastic, Oe, and postwar dislocation"
+       "locator": "the discussion of the fantastic, Oe, and postwar dislocation"
       }
      ]
     },
@@ -3343,10 +3348,10 @@
       "A sijo sung by a pansori singer",
       "A biwa song about a falling clan",
       "A testament left by Sensei for his student",
-      "A Beatles song heard on a plane"
+      "An orchestral cover of a Beatles song heard on a plane"
      ],
      "correct": 3,
-     "explanation": "The narrator hears the song landing in Hamburg; pop music mediates memory.",
+     "explanation": "The narrator hears an orchestral cover of the song landing in Hamburg; pop music mediates memory.",
      "sourceRefs": [
       {
        "sourceId": "murakami-wood",
@@ -3368,7 +3373,7 @@
      "sourceRefs": [
       {
        "sourceId": "napier-fantastic",
-       "locator": "chapters on the fantastic, Oe, and postwar dislocation"
+       "locator": "the discussion of the fantastic, Oe, and postwar dislocation"
       }
      ]
     },
@@ -3386,7 +3391,7 @@
      "sourceRefs": [
       {
        "sourceId": "napier-fantastic",
-       "locator": "chapters on the fantastic and modernity's dislocations"
+       "locator": "the discussion of the fantastic and modernity's dislocations"
       }
      ]
     },
@@ -3404,7 +3409,7 @@
      "sourceRefs": [
       {
        "sourceId": "strecher-sheep",
-       "locator": "chapters on Murakami, sheep, wells, and doubles"
+       "locator": "the discussion of Murakami, sheep, wells, and doubles"
       }
      ]
     }
@@ -3452,7 +3457,7 @@
     ],
     "modelAnswer": {
      "claim": "Oe stores memory in a village that must feed and guard its prisoner, so history has weight and smell; Murakami stores it in a song that can be replayed anywhere, so loss travels with global pop.",
-     "evidence": "Prize Stock in John Nathan's translation turns children's looking at the captured airman into violence, while Norwegian Wood in Jay Rubin's turns hearing a Beatles song into return; both make mediation, gaze or song, part of remembering.",
+     "evidence": "Prize Stock in John Nathan's translation turns children's looking at the captured airman into violence, while Norwegian Wood in Jay Rubin's turns hearing an orchestral cover of 'Norwegian Wood' on landing in Hamburg into return; both make mediation, gaze or song, part of remembering.",
      "counter": "Escapist misses Murakami's suicides and menace, just as political misses Oe's children and shame; each scale exposes the other."
     },
     "sourceRefs": [
@@ -3511,7 +3516,7 @@
        "sourceRefs": [
         {
          "sourceId": "lee-history",
-         "locator": "chapters on hanmun, hyangga, sijo, and pansori"
+         "locator": "the discussion of hanmun, hyangga, sijo, and pansori"
         }
        ]
       },
@@ -3520,7 +3525,7 @@
        "sourceRefs": [
         {
          "sourceId": "lee-history",
-         "locator": "chapters on hanmun, hyangga, sijo, and pansori"
+         "locator": "the discussion of hanmun, hyangga, sijo, and pansori"
         }
        ]
       },
@@ -3529,7 +3534,7 @@
        "sourceRefs": [
         {
          "sourceId": "lee-history",
-         "locator": "chapters on hangul, hyangchal, and script history"
+         "locator": "the discussion of hangul, hyangchal, and script history"
         }
        ]
       }
@@ -3562,7 +3567,7 @@
        "sourceRefs": [
         {
          "sourceId": "pihl-singer",
-         "locator": "chapters on Chunhyangga and pansori performance"
+         "locator": "the discussion of Chunhyangga and pansori performance"
         }
        ]
       }
@@ -3577,7 +3582,7 @@
        "sourceRefs": [
         {
          "sourceId": "mccann-form",
-         "locator": "chapters on sijo form and Korean poetic patterning"
+         "locator": "the discussion of sijo form and Korean poetic patterning"
         }
        ]
       },
@@ -3586,7 +3591,7 @@
        "sourceRefs": [
         {
          "sourceId": "pihl-singer",
-         "locator": "chapters on pansori performance, sori, aniri, and ballim"
+         "locator": "the discussion of pansori performance, sori, aniri, and ballim"
         }
        ]
       },
@@ -3595,7 +3600,7 @@
        "sourceRefs": [
         {
          "sourceId": "lee-history",
-         "locator": "chapters on hangul, hyangchal, and script history"
+         "locator": "the discussion of hangul, hyangchal, and script history"
         }
        ]
       }
@@ -3610,7 +3615,7 @@
        "sourceRefs": [
         {
          "sourceId": "lee-history",
-         "locator": "chapters on hanmun and Korean-language writing"
+         "locator": "the discussion of hanmun and Korean-language writing"
         }
        ]
       },
@@ -3619,7 +3624,7 @@
        "sourceRefs": [
         {
          "sourceId": "pihl-singer",
-         "locator": "chapters on pansori performance, training, and audience"
+         "locator": "the discussion of pansori performance, training, and audience"
         }
        ]
       },
@@ -3628,7 +3633,7 @@
        "sourceRefs": [
         {
          "sourceId": "mccann-form",
-         "locator": "chapters on Korean poetic form and patterned variation"
+         "locator": "the discussion of Korean poetic form and patterned variation"
         }
        ]
       }
@@ -3643,7 +3648,7 @@
        "sourceRefs": [
         {
          "sourceId": "lee-history",
-         "locator": "chapters on hanmun, hyangga, sijo, and pansori"
+         "locator": "the discussion of hanmun, hyangga, sijo, and pansori"
         }
        ]
       },
@@ -3652,7 +3657,7 @@
        "sourceRefs": [
         {
          "sourceId": "mccann-form",
-         "locator": "chapters on sijo form and Korean poetic patterning"
+         "locator": "the discussion of sijo form and Korean poetic patterning"
         }
        ]
       }
@@ -3687,35 +3692,35 @@
      "id": "lee-anthology",
      "title": "Anthology of Korean Literature",
      "author": "Peter H. Lee (editor and translator)",
-     "publisher": "University of Hawaii Press",
+     "publisher": "University of Hawaii Press, 1981",
      "kind": "primary-text"
     },
     {
      "id": "lee-history",
      "title": "A History of Korean Literature",
      "author": "Peter H. Lee",
-     "publisher": "Cambridge University Press",
+     "publisher": "Cambridge University Press, 2003",
      "kind": "academic-book"
     },
     {
      "id": "pihl-singer",
      "title": "The Korean Singer of Tales",
      "author": "Marshall R. Pihl",
-     "publisher": "Harvard University Press",
+     "publisher": "Harvard University Asia Center, 1994",
      "kind": "academic-book"
     },
     {
      "id": "mccann-form",
      "title": "Form and Freedom in Korean Poetry",
      "author": "David R. McCann",
-     "publisher": "Brill",
+     "publisher": "Brill, 1988",
      "kind": "academic-book"
     },
     {
      "id": "rutt-sijo",
      "title": "The Bamboo Grove: An Introduction to Sijo",
      "author": "Richard Rutt",
-     "publisher": "University of California Press",
+     "publisher": "University of California Press, 1971",
      "kind": "primary-text"
     }
    ],
@@ -3727,7 +3732,7 @@
      "sourceRefs": [
       {
        "sourceId": "lee-history",
-       "locator": "chapters on hanmun and Korean-language writing"
+       "locator": "the discussion of hanmun and Korean-language writing"
       }
      ]
     },
@@ -3738,7 +3743,7 @@
      "sourceRefs": [
       {
        "sourceId": "lee-history",
-       "locator": "chapters on hanmun, hyangga, sijo, and pansori"
+       "locator": "the discussion of hanmun, hyangga, sijo, and pansori"
       }
      ]
     },
@@ -3749,7 +3754,7 @@
      "sourceRefs": [
       {
        "sourceId": "mccann-form",
-       "locator": "chapters on sijo form and Korean poetic patterning"
+       "locator": "the discussion of sijo form and Korean poetic patterning"
       }
      ]
     },
@@ -3760,7 +3765,7 @@
      "sourceRefs": [
       {
        "sourceId": "lee-history",
-       "locator": "chapters on hangul, hyangchal, and script history"
+       "locator": "the discussion of hangul, hyangchal, and script history"
       }
      ]
     },
@@ -3771,7 +3776,7 @@
      "sourceRefs": [
       {
        "sourceId": "pihl-singer",
-       "locator": "chapters on pansori performance, sori, aniri, and ballim"
+       "locator": "the discussion of pansori performance, sori, aniri, and ballim"
       }
      ]
     },
@@ -3802,7 +3807,7 @@
      "sourceRefs": [
       {
        "sourceId": "lee-history",
-       "locator": "chapters on hanmun, hyangga, sijo, and pansori"
+       "locator": "the discussion of hanmun, hyangga, sijo, and pansori"
       }
      ]
     },
@@ -3820,7 +3825,7 @@
      "sourceRefs": [
       {
        "sourceId": "mccann-form",
-       "locator": "chapters on sijo form and Korean poetic patterning"
+       "locator": "the discussion of sijo form and Korean poetic patterning"
       }
      ]
     },
@@ -3838,7 +3843,7 @@
      "sourceRefs": [
       {
        "sourceId": "lee-history",
-       "locator": "chapters on hangul, hyangchal, and script history"
+       "locator": "the discussion of hangul, hyangchal, and script history"
       }
      ]
     },
@@ -3856,7 +3861,7 @@
      "sourceRefs": [
       {
        "sourceId": "pihl-singer",
-       "locator": "chapters on pansori performance, sori, aniri, and ballim"
+       "locator": "the discussion of pansori performance, sori, aniri, and ballim"
       }
      ]
     },
@@ -3892,7 +3897,7 @@
      "sourceRefs": [
       {
        "sourceId": "pihl-singer",
-       "locator": "chapters on pansori performance, training, and audience"
+       "locator": "the discussion of pansori performance, training, and audience"
       }
      ]
     }
@@ -3950,7 +3955,7 @@
      },
      {
       "sourceId": "pihl-singer",
-      "locator": "chapters on pansori performance and the singer"
+      "locator": "the discussion of pansori performance and the singer"
      }
     ]
    }
@@ -3967,23 +3972,23 @@
    "hours": 5,
    "accelerated": false,
    "entry": {
-    "invitation": "A man who cannot leave his room, cranes over a divided border: Korean modern writing begins under empire and breaks with the nation.",
+    "invitation": "A narrator who starts shut in a sunless back room and ends on a department-store roof, and an escort who unties his prisoner among cranes: Korean modern writing begins under empire and breaks with the nation.",
     "whyItMatters": "Korean modernism developed under Japanese colonial rule, then liberation divided the peninsula. Yi Sang and postwar writers show form itself registering surveillance, poverty, and separation.",
-    "shortAnswer": "Japan annexed Korea in 1910 and ruled until 1945, censoring Korean publishing while also bringing print modernity, schools, and city culture to Seoul. Yi Sang's Wings (1936) traps a narrator in a small room, dependent on his wife's earnings, watching clocks, mirrors, and street life until a final wish for wings. Its fractured self is both modernist experiment and colonial condition. Kim Tong-in and Hyon Jin-gon wrote of poverty, rickshaw pullers, and students under empire. Liberation in 1945 brought division into North and South, then the Korean War of 1950 to 1953. Hwang Sun-won's Cranes (1953) sends two childhood friends, now on opposite sides, toward a border crossing where cranes rise. Literature after division developed in two states, plus exile and diaspora, with censorship shaping each side differently.",
+    "shortAnswer": "Japan annexed Korea in 1910 and ruled until 1945, censoring Korean publishing while also bringing print modernity, schools, and city culture to Seoul. Yi Sang's Wings (1936) begins with a narrator shut in the sunless back room of a tenement, dependent on the money his wife receives from guests in her front room, playing with coins and a mirror. Curiosity about that money takes him out repeatedly — wandering the streets, warming himself at Seoul Station, suspecting his wife has drugged him with Adalin — until, after a final quarrel, he finds himself on the Mitsukoshi department-store roof at the noon siren, wishing his wings would sprout again. Kim Tong-in's 'Potatoes' and Hyon Jin-gon's 'A Lucky Day' write poverty under empire more directly. Liberation in 1945 brought division into North and South, then the Korean War of 1950 to 1953. Hwang Sun-won's Cranes (1953) has Songsam escort his bound childhood friend Tokchae, a prisoner, toward Chongdan near the 38th parallel; childhood memories of chestnuts and a trapped crane lead him to untie Tokchae under cover of flushing cranes. There is no border crossing: the release is the point. Literature after division developed in two states, plus exile and diaspora, with censorship shaping each side differently.",
     "canSay": [
-     "Yi Sang's Wings fractures the self under colonial modernity.",
+     "Yi Sang's Wings moves from a shut room into colonial Seoul and ends on the Mitsukoshi roof.",
      "Liberation in 1945 was followed by division and the Korean War.",
-     "Hwang's Cranes joins childhood friendship to a divided border."
+     "In Hwang's Cranes an escort frees his prisoner friend; nobody crosses a border."
     ],
     "shouldNotClaim": [
      "Do not treat colonial modernism as free European-style experiment.",
      "Do not assume North and South Korean literatures developed symmetrically or openly."
     ],
-    "sixtySeconds": "Under Japanese rule, Yi Sang wrote a fractured room-bound self in Wings. Liberation brought division, then war. Hwang Sun-won's Cranes lets childhood friends meet at the border, where rising cranes hold a hope the states cannot yet grant."
+    "sixtySeconds": "Under Japanese rule, Yi Sang's narrator leaves his sunless room for the streets, the station, and finally the Mitsukoshi roof, wishing for wings. Liberation brought division, then war. In Hwang Sun-won's Cranes, Songsam escorts his bound friend Tokchae and, remembering their childhood crane, unties him under cover of a crane hunt."
    },
    "primary": {
-    "work": "Yi Sang, Wings (1936); Hwang Sun-won, Cranes; Kim Tong-in and Hyon Jin-gon stories for contrast",
-    "edition": "Yi Sang, Wings, translated by Walter K. Lew and Youngju Ryu, in Bruce Fulton and Youngmin Kwon (eds.), Modern Korean Fiction: An Anthology (Columbia University Press, 2005); Hwang Sun-won, Cranes, translated by Peter H. Lee, in Modern Korean Literature: An Anthology (University of Hawaii Press, 1990); Kim Tong-in and Hyon Jin-gon in Fulton and Kwon (eds.), with each story's translator credited in the anthology and to be named from that credit. North Korean writing is discussed from Hughes's scholarship, not assigned in translation.",
+    "work": "Yi Sang, Wings (1936); Hwang Sun-won, Cranes (1953); Hyon Jin-gon, 'A Lucky Day' (1924) and Kim Tong-in, 'Potatoes' (1925) for contrast",
+    "edition": "Yi Sang, Wings, translated by Walter K. Lew and Youngju Ryu, in Bruce Fulton and Youngmin Kwon (eds.), Modern Korean Fiction: An Anthology (Columbia University Press, 2005), where 'A Lucky Day' and 'Potatoes' also appear with each story's translator credited in the anthology; Hwang Sun-won, Cranes, translated by Peter H. Lee, in Modern Korean Literature: An Anthology (University of Hawaii Press, 1990). North Korean writing is discussed from Hughes's scholarship, not assigned in translation.",
     "translator": "Walter K. Lew and Youngju Ryu (Wings); Peter H. Lee (Cranes); Kim and Hyon translators as credited in Fulton and Kwon (eds.)",
     "rights": "in-copyright-brief-quote",
     "excerpt": null,
@@ -3999,7 +4004,7 @@
        "sourceRefs": [
         {
          "sourceId": "hanscom-modern",
-         "locator": "chapters on Yi Sang, colonial modernism, and the real"
+         "locator": "the discussion of Yi Sang, colonial modernism, and the real"
         }
        ]
       },
@@ -4008,7 +4013,7 @@
        "sourceRefs": [
         {
          "sourceId": "hanscom-modern",
-         "locator": "chapters on Taiwan under Japanese and martial-law rule"
+         "locator": "on Yi Sang and colonial modernism under Japanese rule"
         }
        ]
       },
@@ -4017,7 +4022,7 @@
        "sourceRefs": [
         {
          "sourceId": "hughes-coldwar",
-         "locator": "chapters on division, war, and Cold War culture"
+         "locator": "the discussion of division, war, and Cold War culture"
         }
        ]
       }
@@ -4028,7 +4033,7 @@
      "title": "Close reading",
      "bullets": [
       {
-       "text": "Wings keeps its narrator indoors with money, medicine, and mirrors, so modern freedom appears as a room he cannot leave.",
+       "text": "Wings starts indoors — sunless back room, wife's guests and coins, mirror — then sends its narrator out again and again: streets he cannot spend money in, Seoul Station, a hillside, and finally the Mitsukoshi roof, where the noon siren prompts the wish for wings.",
        "sourceRefs": [
         {
          "sourceId": "yi-wings",
@@ -4046,7 +4051,7 @@
        ]
       },
       {
-       "text": "Cranes delays its border scene with childhood memory, so cranes can carry friendship beyond ideology without erasing it.",
+       "text": "Cranes delays an escort, not a crossing: Songsam walks his bound friend Tokchae toward Chongdan near the 38th parallel, and childhood memory — chestnuts, a trapped and freed crane — turns the walk into a release, as he unties Tokchae under cover of flushing cranes.",
        "sourceRefs": [
         {
          "sourceId": "lee-modern",
@@ -4065,7 +4070,7 @@
        "sourceRefs": [
         {
          "sourceId": "hanscom-modern",
-         "locator": "chapters on Yi Sang, colonial modernism, and the real"
+         "locator": "the discussion of Yi Sang, colonial modernism, and the real"
         }
        ]
       },
@@ -4073,17 +4078,17 @@
        "text": "Realist stories of poverty use detail and ironic endings to expose colonial economics without speeches.",
        "sourceRefs": [
         {
-         "sourceId": "lee-modern",
-         "locator": "'Cranes' and the assigned modern fiction, with headnotes"
+         "sourceId": "fulton-kwon",
+         "locator": "Hyon Jin-gon, 'A Lucky Day', and Kim Tong-in, 'Potatoes', in the anthology translations credited there"
         }
        ]
       },
       {
-       "text": "Postwar division writing often uses return, escort, and crossing plots to test whether kinship survives states.",
+       "text": "Postwar division writing often uses escort, return, and release plots to test whether kinship and friendship survive states; Cranes tests it without any border crossing.",
        "sourceRefs": [
         {
          "sourceId": "hughes-coldwar",
-         "locator": "introduction and chapters on Cold War South Korean literature and film"
+         "locator": "Introduction and the discussion of Cold War South Korean literature and film"
         }
        ]
       }
@@ -4098,7 +4103,7 @@
        "sourceRefs": [
         {
          "sourceId": "hanscom-modern",
-         "locator": "chapters on Yi Sang, colonial modernism, and the real"
+         "locator": "the discussion of Yi Sang, colonial modernism, and the real"
         }
        ]
       },
@@ -4107,16 +4112,20 @@
        "sourceRefs": [
         {
          "sourceId": "hughes-coldwar",
-         "locator": "introduction and chapters on Cold War South Korean literature and film"
+         "locator": "Introduction and the discussion of Cold War South Korean literature and film"
         }
        ]
       },
       {
-       "text": "Peter Lee's anthologies preserve a canon of modern fiction that later readers should also question for exclusions.",
+       "text": "Youngmin Kwon, the Seoul National University scholar who co-edited the assigned anthology and has written extensively on Yi Sang, places Wings inside Korean literary history rather than treating colonial modernism as a European import; Kwon and Fulton's survey asks what Korean literature is across division and diaspora.",
        "sourceRefs": [
         {
-         "sourceId": "lee-modern",
-         "locator": "'Cranes' and the assigned modern fiction, with headnotes"
+         "sourceId": "kwon-fulton-what",
+         "locator": "the discussion of modern Korean literature, Yi Sang, and division"
+        },
+        {
+         "sourceId": "fulton-kwon",
+         "locator": "Introduction"
         }
        ]
       }
@@ -4140,7 +4149,7 @@
        "sourceRefs": [
         {
          "sourceId": "hanscom-modern",
-         "locator": "chapters on Yi Sang, colonial modernism, and the real"
+         "locator": "the discussion of Yi Sang, colonial modernism, and the real"
         }
        ]
       }
@@ -4166,7 +4175,7 @@
      },
      {
       "label": "1950-53",
-      "detail": "Korean War; Hwang writes Cranes"
+      "detail": "Korean War; Hwang publishes Cranes (1953)"
      }
     ]
    },
@@ -4175,43 +4184,50 @@
      "id": "yi-wings",
      "title": "Wings, in Modern Korean Fiction: An Anthology",
      "author": "Yi Sang, translated by Walter K. Lew and Youngju Ryu",
-     "publisher": "Columbia University Press",
+     "publisher": "Columbia University Press, 2005",
      "kind": "primary-text"
     },
     {
      "id": "hughes-coldwar",
      "title": "Literature and Film in Cold War South Korea",
      "author": "Theodore Hughes",
-     "publisher": "Columbia University Press",
+     "publisher": "Columbia University Press, 2012",
      "kind": "academic-book"
     },
     {
      "id": "hanscom-modern",
      "title": "The Real Modern",
      "author": "Christopher P. Hanscom",
-     "publisher": "Harvard University Press",
+     "publisher": "Harvard University Asia Center, 2013",
      "kind": "academic-book"
     },
     {
      "id": "lee-modern",
      "title": "Modern Korean Literature: An Anthology",
      "author": "Peter H. Lee (editor)",
-     "publisher": "University of Hawaii Press",
+     "publisher": "University of Hawaii Press, 1990",
      "kind": "academic-book"
     },
     {
      "id": "fulton-kwon",
      "title": "Modern Korean Fiction: An Anthology",
      "author": "Bruce Fulton and Youngmin Kwon (eds.)",
-     "publisher": "Columbia University Press",
+     "publisher": "Columbia University Press, 2005",
      "kind": "primary-text"
+    },
+    {
+     "id": "kwon-fulton-what",
+     "title": "What Is Korean Literature?",
+     "author": "Youngmin Kwon and Bruce Fulton",
+     "publisher": "Institute of East Asian Studies, UC Berkeley, 2020",
+     "kind": "academic-book"
     }
    ],
    "cards": [
     {
      "id": "JK9-C1",
-     "front": "What traps the narrator of Wings?",
-     "back": "A small room, dependence on his wife's earnings, illness, mirrors, and colonial city life.",
+     "front": "Where does Wings take its narrator?",
+     "back": "Out of his sunless back room into colonial Seoul — streets, Seoul Station — and finally to the Mitsukoshi department-store roof, where he wishes his wings would sprout again.",
      "sourceRefs": [
       {
        "sourceId": "yi-wings",
@@ -4226,14 +4242,14 @@
      "sourceRefs": [
       {
        "sourceId": "hanscom-modern",
-       "locator": "chapters on Yi Sang, colonial modernism, and the real"
+       "locator": "the discussion of Yi Sang, colonial modernism, and the real"
       }
      ]
     },
     {
      "id": "JK9-C3",
      "front": "What happens in Hwang's Cranes?",
-     "back": "Childhood friends on opposite sides meet near the border; cranes rise as one is released.",
+     "back": "Songsam escorts his bound childhood friend Tokchae, a prisoner, toward Chongdan near the 38th parallel, then unties him under cover of flushing cranes. Nobody crosses a border.",
      "sourceRefs": [
       {
        "sourceId": "lee-modern",
@@ -4248,7 +4264,7 @@
      "sourceRefs": [
       {
        "sourceId": "hanscom-modern",
-       "locator": "chapters on colonial modernism and claims to the real"
+       "locator": "the discussion of colonial modernism and claims to the real"
       }
      ]
     },
@@ -4259,7 +4275,7 @@
      "sourceRefs": [
       {
        "sourceId": "hughes-coldwar",
-       "locator": "introduction and chapters on Cold War South Korean culture"
+       "locator": "Introduction and the discussion of Cold War South Korean culture"
       }
      ]
     },
@@ -4270,7 +4286,7 @@
      "sourceRefs": [
       {
        "sourceId": "hughes-coldwar",
-       "locator": "introduction and chapters on Cold War South Korean literature and film"
+       "locator": "Introduction and the discussion of Cold War South Korean literature and film"
       }
      ]
     }
@@ -4280,31 +4296,31 @@
      "id": "JK9-Q1",
      "question": "Wings was published in which year?",
      "options": [
-      "1987, with Murakami's Norwegian Wood",
+      "1953, the year of Hwang's Cranes",
       "1936, under Japanese colonial rule",
-      "1914, beside Soseki's novel Kokoro",
-      "1953, at the Korean War's end"
+      "1910, the year of annexation",
+      "1945, the year of liberation"
      ],
      "correct": 1,
-     "explanation": "Yi Sang published Wings in 1936.",
+     "explanation": "Yi Sang published Wings in 1936, under colonial rule.",
      "sourceRefs": [
       {
        "sourceId": "hanscom-modern",
-       "locator": "chapters on Yi Sang, colonial modernism, and the real"
+       "locator": "the discussion of Yi Sang, colonial modernism, and the real"
       }
      ]
     },
     {
      "id": "JK9-Q2",
-     "question": "The Wings narrator is chiefly confined where?",
+     "question": "What happens to the Wings narrator's confinement?",
      "options": [
-      "A court hidden behind silk screens",
-      "A small room in colonial Seoul",
-      "A village guarding a captured airman",
-      "A snowbound hot-spring inn in the mountains"
+      "He never leaves his room in the whole story",
+      "He goes out repeatedly, ending on the Mitsukoshi roof",
+      "He crosses into North Korea to find his wife",
+      "He joins his wife's guests and takes their money"
      ],
      "correct": 1,
-     "explanation": "Room, dependence, and mirrors structure his fractured self.",
+     "explanation": "Coins and curiosity take him into the streets and station; the story ends on the department-store roof at the noon siren.",
      "sourceRefs": [
       {
        "sourceId": "yi-wings",
@@ -4326,7 +4342,7 @@
      "sourceRefs": [
       {
        "sourceId": "hughes-coldwar",
-       "locator": "chapters on division, war, and Cold War culture"
+       "locator": "the discussion of division, war, and Cold War culture"
       }
      ]
     },
@@ -4334,13 +4350,13 @@
      "id": "JK9-Q4",
      "question": "Hwang's Cranes joins which two figures?",
      "options": [
-      "Childhood friends across the division",
-      "A pansori singer and her drummer",
-      "A clerk and a courtesan in Sonezaki",
-      "Sensei and his young narrator in Tokyo"
+      "Songsam and Tokchae, childhood friends split by division",
+      "A rickshaw puller and his sick wife in 'A Lucky Day'",
+      "The Wings narrator and the wife whose guests pay him",
+      "A potato seller and the husband who beats her"
      ],
      "correct": 0,
-     "explanation": "Friendship meets ideology at the border crossing.",
+     "explanation": "Songsam escorts the bound Tokchae and frees him among the cranes; there is no border crossing.",
      "sourceRefs": [
       {
        "sourceId": "lee-modern",
@@ -4352,17 +4368,17 @@
      "id": "JK9-Q5",
      "question": "Hanscom reads colonial modernism through what?",
      "options": [
-      "Lists of courtly judgements and tastes",
+      "Proletarian realism as the only honest form",
       "Season words and cutting words in verse",
-      "Panel gutters and page turns in manga",
-      "Claims to represent the real"
+      "Nationalist recovery of a pure Korean past",
+      "Claims to represent the real under empire"
      ],
      "correct": 3,
      "explanation": "Representation itself was a political act under empire.",
      "sourceRefs": [
       {
        "sourceId": "hanscom-modern",
-       "locator": "chapters on Yi Sang, colonial modernism, and the real"
+       "locator": "the discussion of Yi Sang, colonial modernism, and the real"
       }
      ]
     },
@@ -4370,25 +4386,25 @@
      "id": "JK9-Q6",
      "question": "Hughes focuses on which culture?",
      "options": [
-      "Heian court women's kana prose",
-      "Edo puppet theatre and merchant tales",
-      "Silla songs recorded through characters",
+      "North Korean state literature from inside",
+      "Colonial Japanese literature in Korea",
+      "Korean diaspora writing in English",
       "Cold War South Korean literature and film"
      ],
      "correct": 3,
-     "explanation": "He studies freedom staged against the communist North.",
+     "explanation": "He studies freedom staged against the communist North, with censorship inside the staging.",
      "sourceRefs": [
       {
        "sourceId": "hughes-coldwar",
-       "locator": "introduction and chapters on Cold War South Korean literature and film"
+       "locator": "Introduction and the discussion of Cold War South Korean literature and film"
       }
      ]
     }
    ],
    "practice": {
     "id": "JK9-P1",
-    "title": "Room and border",
-    "prompt": "Compare Wings with Cranes. Argue how confined space and border space each register colonial rule, division, and hoped-for release.",
+    "title": "Room, city, escort",
+    "prompt": "Compare Wings with Cranes. Argue how the movement from room to city in Yi Sang, and the escort-and-release plot in Hwang, each register colonial rule, division, and hoped-for release.",
     "answerSections": [
      {
       "id": "claim",
@@ -4398,7 +4414,7 @@
      {
       "id": "evidence",
       "label": "Textual evidence",
-      "placeholder": "Room, money, mirrors, street, escort plot, childhood memory, and cranes from the named translations."
+      "placeholder": "Room, coins, mirror, street and station outings, Mitsukoshi roof; escort plot, childhood memory, untied hands and cranes, from the named translations."
      },
      {
       "id": "counter",
@@ -4427,14 +4443,14 @@
      }
     ],
     "modelAnswer": {
-     "claim": "Yi Sang's room makes empire intimate: money and marriage keep the narrator still while the city moves outside. Hwang's border makes division intimate: an escort plot turns state lines back into childhood hands.",
-     "evidence": "Wings in Lew and Ryu's translation repeats clocks, mirrors, and earnings until flight is imagined; Cranes in Peter H. Lee's delays the border crossing with childhood memory until birds, not soldiers, decide the final image.",
+     "claim": "Yi Sang's room makes empire intimate, but the story does not stay there: money and marriage drive the narrator into colonial Seoul until only an imagined pair of wings answers the noon siren. Hwang's escort makes division intimate: a state errand, delivering a prisoner, is undone by childhood hands.",
+     "evidence": "Wings in Lew and Ryu's translation repeats coins, mirrors, and outings — streets, Seoul Station, the Adalin suspicion — until the Mitsukoshi roof turns flight into a wish. Cranes in Peter H. Lee's translation delays the walk to Chongdan with chestnut and crane memories until Songsam unties Tokchae under cover of flushing cranes; no border is crossed.",
      "counter": "Wings and cranes do invite universal hope, but dates, censorship, and division give that hope specific political weight."
     },
     "sourceRefs": [
      {
       "sourceId": "hanscom-modern",
-      "locator": "chapters on Yi Sang and colonial modernism"
+      "locator": "the discussion of Yi Sang and colonial modernism"
      },
      {
       "sourceId": "lee-modern",
@@ -4470,12 +4486,12 @@
     "sixtySeconds": "Han Kang's Vegetarian travelled through Deborah Smith's translation and a major international prize. Korean translation support and reviews helped publishers take risks. Min Jin Lee's Pachinko shows another route, a Korean family saga written directly in English."
    },
    "primary": {
-    "work": "Han Kang, The Vegetarian excerpts; Kim Young-ha, Black Flower excerpt, and Pyun Hye-young, The Hole excerpt; Min Jin Lee, Pachinko excerpts; Kim Hyesoon poems",
-    "edition": "Han Kang, The Vegetarian, translated by Deborah Smith (Portobello Books, 2015; Hogarth, 2016); Pyun Hye-young, The Hole, translated by Sora Kim-Russell (Arcade Publishing, 2017); Kim Young-ha, Black Flower, translated by Charles La Shure (Houghton Mifflin Harcourt, 2012); Min Jin Lee, Pachinko, in English (Grand Central Publishing, 2017); Kim Hyesoon, Autobiography of Death, translated by Don Mee Choi (New Directions, 2018)",
-    "translator": "Deborah Smith; Sora Kim-Russell; Charles La Shure; Don Mee Choi",
+    "work": "Han Kang, The Vegetarian excerpts; Pyun Hye-young, The Hole excerpt; Min Jin Lee, Pachinko excerpts; Kim Hyesoon poems",
+    "edition": "Han Kang, The Vegetarian, translated by Deborah Smith (Portobello Books, 2015; Hogarth, 2016); Pyun Hye-young, The Hole, translated by Sora Kim-Russell (Arcade Publishing, 2017); Min Jin Lee, Pachinko, in English (Grand Central Publishing, 2017); Kim Hyesoon, Autobiography of Death, translated by Don Mee Choi (New Directions, 2018)",
+    "translator": "Deborah Smith; Sora Kim-Russell; none for Min Jin Lee, who wrote Pachinko in English; Don Mee Choi",
     "rights": "in-copyright-brief-quote",
     "excerpt": null,
-    "readingNote": "Read the assigned excerpts in library or purchased copies, recording translator and prize history for each: Smith for Han Kang, Kim-Russell for Pyun, La Shure for Kim Young-ha, Choi for Kim Hyesoon, and Lee in original English. No open full text is assumed for these in-copyright works."
+    "readingNote": "Read the assigned excerpts in library or purchased copies, recording translator and prize history for each: Smith for Han Kang, Kim-Russell for Pyun, Choi for Kim Hyesoon, and Lee in original English. No open full text is assumed for these in-copyright works."
    },
    "sections": [
     {
@@ -4487,7 +4503,7 @@
        "sourceRefs": [
         {
          "sourceId": "kwon-fulton",
-         "locator": "chapters on translation, prizes, and what Korean literature is"
+         "locator": "the discussion of translation, prizes, and what Korean literature is"
         }
        ]
       },
@@ -4496,7 +4512,7 @@
        "sourceRefs": [
         {
          "sourceId": "kwon-fulton",
-         "locator": "chapters on translation, prizes, and what Korean literature is"
+         "locator": "the discussion of translation, prizes, and what Korean literature is"
         }
        ]
       },
@@ -4505,7 +4521,7 @@
        "sourceRefs": [
         {
          "sourceId": "kwon-fulton",
-         "locator": "chapters on translation, prizes, and what Korean literature is"
+         "locator": "the discussion of translation, prizes, and what Korean literature is"
         }
        ]
       }
@@ -4571,7 +4587,7 @@
        "sourceRefs": [
         {
          "sourceId": "kwon-fulton",
-         "locator": "chapters on translation, prizes, and what Korean literature is"
+         "locator": "the discussion of translation, prizes, and what Korean literature is"
         }
        ]
       }
@@ -4586,7 +4602,7 @@
        "sourceRefs": [
         {
          "sourceId": "kwon-fulton",
-         "locator": "chapters on translation, prizes, and what Korean literature is"
+         "locator": "the discussion of translation, prizes, and what Korean literature is"
         }
        ]
       },
@@ -4595,7 +4611,7 @@
        "sourceRefs": [
         {
          "sourceId": "kwon-fulton",
-         "locator": "chapters on translation, prizes, and what Korean literature is"
+         "locator": "the discussion of translation, prizes, and what Korean literature is"
         }
        ]
       },
@@ -4604,7 +4620,7 @@
        "sourceRefs": [
         {
          "sourceId": "lee-women",
-         "locator": "chapters on women writers and prepared scripts"
+         "locator": "the discussion of women writers and prepared scripts"
         }
        ]
       }
@@ -4619,7 +4635,7 @@
        "sourceRefs": [
         {
          "sourceId": "kwon-fulton",
-         "locator": "chapters on translation, prizes, and what Korean literature is"
+         "locator": "the discussion of translation, prizes, and what Korean literature is"
         }
        ]
       },
@@ -4628,7 +4644,7 @@
        "sourceRefs": [
         {
          "sourceId": "kwon-fulton",
-         "locator": "chapters on translation, prizes, and global reception"
+         "locator": "the discussion of translation, prizes, and global reception"
         }
        ]
       }
@@ -4663,42 +4679,42 @@
      "id": "smith-vegetarian",
      "title": "The Vegetarian",
      "author": "Han Kang, translated by Deborah Smith",
-     "publisher": "Portobello/Hogarth",
+     "publisher": "Portobello Books, 2015; Hogarth, 2016",
      "kind": "primary-text"
     },
     {
      "id": "kwon-fulton",
      "title": "What Is Korean Literature?",
      "author": "Youngmin Kwon and Bruce Fulton (editors)",
-     "publisher": "Institute of East Asian Studies, UC Berkeley",
+     "publisher": "Institute of East Asian Studies, UC Berkeley, 2020",
      "kind": "academic-book"
     },
     {
      "id": "lee-women",
      "title": "Women Pre-scripted",
      "author": "Ji-Eun Lee",
-     "publisher": "University of Hawaii Press",
+     "publisher": "University of Hawaii Press, 2015",
      "kind": "academic-book"
     },
     {
      "id": "lee-pachinko",
      "title": "Pachinko",
      "author": "Min Jin Lee",
-     "publisher": "Grand Central Publishing",
+     "publisher": "Grand Central Publishing, 2017",
      "kind": "primary-text"
     },
     {
      "id": "choi-kimhyesoon",
      "title": "Autobiography of Death",
      "author": "Kim Hyesoon, translated by Don Mee Choi",
-     "publisher": "New Directions",
+     "publisher": "New Directions, 2018",
      "kind": "primary-text"
     },
     {
      "id": "pyun-hole",
      "title": "The Hole",
      "author": "Pyun Hye-young, translated by Sora Kim-Russell",
-     "publisher": "Arcade Publishing",
+     "publisher": "Arcade Publishing, 2017",
      "kind": "primary-text"
     }
    ],
@@ -4743,7 +4759,7 @@
      "sourceRefs": [
       {
        "sourceId": "kwon-fulton",
-       "locator": "chapters on translation support, prizes, and global reception"
+       "locator": "the discussion of translation support, prizes, and global reception"
       }
      ]
     },
@@ -4765,7 +4781,7 @@
      "sourceRefs": [
       {
        "sourceId": "kwon-fulton",
-       "locator": "chapters on translation, prizes, and what Korean literature is"
+       "locator": "the discussion of translation, prizes, and what Korean literature is"
       }
      ]
     }
@@ -4839,7 +4855,7 @@
      "sourceRefs": [
       {
        "sourceId": "kwon-fulton",
-       "locator": "chapters on translation, prizes, and what Korean literature is"
+       "locator": "the discussion of translation, prizes, and what Korean literature is"
       }
      ]
     },
@@ -4857,7 +4873,7 @@
      "sourceRefs": [
       {
        "sourceId": "lee-women",
-       "locator": "chapters on women writers and prepared scripts"
+       "locator": "the discussion of women writers and prepared scripts"
       }
      ]
     },
@@ -4875,7 +4891,7 @@
      "sourceRefs": [
       {
        "sourceId": "kwon-fulton",
-       "locator": "chapters on translation, prizes, and what Korean literature is"
+       "locator": "the discussion of translation, prizes, and what Korean literature is"
       }
      ]
     }
@@ -4923,13 +4939,13 @@
     ],
     "modelAnswer": {
      "claim": "The Vegetarian travelled because a withholding narration met Deborah Smith's fluent translation, the 2016 Man Booker International Prize, and prior Korean translation support; remove any one and the wave looks different.",
-     "evidence": "Yeong-hye seen through husband, brother-in-law, and sister invites discussion, Smith's English carried it to Portobello and Hogarth readers, the prize concentrated reviews, and LTI Korea support had already built translator capacity.",
+     "evidence": "Yeong-hye seen through husband, brother-in-law, and sister invites discussion, Smith's English carried it to Portobello and Hogarth readers, the prize concentrated reviews, and state-supported translation infrastructure (LTI Korea) had already built translator capacity, though no specific subsidy for Smith's translation is claimed here.",
      "counter": "Quality alone cannot explain timing: strong Korean writing existed for decades before this infrastructure and attention converged."
     },
     "sourceRefs": [
      {
       "sourceId": "kwon-fulton",
-      "locator": "chapters on translation, prizes, and global reception"
+      "locator": "the discussion of translation, prizes, and global reception"
      },
      {
       "sourceId": "smith-vegetarian",
@@ -4982,7 +4998,7 @@
        "sourceRefs": [
         {
          "sourceId": "schodt-manga",
-         "locator": "chapters on magazine serialisation, tankobon, and publishing"
+         "locator": "the discussion of magazine serialisation, tankobon, and publishing"
         }
        ]
       },
@@ -4991,7 +5007,7 @@
        "sourceRefs": [
         {
          "sourceId": "schodt-manga",
-         "locator": "chapters on postwar manga, rental libraries, and gekiga"
+         "locator": "the discussion of postwar manga, rental libraries, and gekiga"
         }
        ]
       },
@@ -5000,7 +5016,7 @@
        "sourceRefs": [
         {
          "sourceId": "berndt-crossroads",
-         "locator": "chapters on manga form, translation, and reading order"
+         "locator": "the discussion of manga form, translation, and reading order"
         }
        ]
       }
@@ -5015,7 +5031,7 @@
        "sourceRefs": [
         {
          "sourceId": "power-tezuka",
-         "locator": "chapters on Tezuka, panel flow, and self-mythology"
+         "locator": "the discussion of Tezuka, panel flow, and self-mythology"
         }
        ]
       },
@@ -5052,7 +5068,7 @@
        "sourceRefs": [
         {
          "sourceId": "berndt-crossroads",
-         "locator": "chapters on panels, gutters, and inference"
+         "locator": "the discussion of panels, gutters, and inference"
         }
        ]
       },
@@ -5061,7 +5077,7 @@
        "sourceRefs": [
         {
          "sourceId": "schodt-manga",
-         "locator": "chapters on drawn sound effects and lettering"
+         "locator": "the discussion of drawn sound effects and lettering"
         }
        ]
       },
@@ -5070,7 +5086,7 @@
        "sourceRefs": [
         {
          "sourceId": "berndt-crossroads",
-         "locator": "chapters on webtoons, digital reading, and vertical scroll"
+         "locator": "introduction: manga across media and cultures (webtoon form is described from the assigned examples, not from a Berndt chapter)"
         }
        ]
       }
@@ -5085,7 +5101,7 @@
        "sourceRefs": [
         {
          "sourceId": "schodt-manga",
-         "locator": "chapters on manga history, publishing, and industry"
+         "locator": "the discussion of manga history, publishing, and industry"
         }
        ]
       },
@@ -5094,7 +5110,7 @@
        "sourceRefs": [
         {
          "sourceId": "berndt-crossroads",
-         "locator": "chapters on panels, gutters, and manga across media"
+         "locator": "the discussion of panels, gutters, and manga across media"
         }
        ]
       },
@@ -5103,7 +5119,7 @@
        "sourceRefs": [
         {
          "sourceId": "power-tezuka",
-         "locator": "chapters on Tezuka, panel flow, and self-mythology"
+         "locator": "the discussion of Tezuka, panel flow, and self-mythology"
         }
        ]
       }
@@ -5118,7 +5134,7 @@
        "sourceRefs": [
         {
          "sourceId": "berndt-crossroads",
-         "locator": "chapters on panels, gutters, and manga across media"
+         "locator": "the discussion of panels, gutters, and manga across media"
         }
        ]
       },
@@ -5127,7 +5143,7 @@
        "sourceRefs": [
         {
          "sourceId": "schodt-manga",
-         "locator": "chapters on magazine serialisation, tankobon, and publishing"
+         "locator": "the discussion of magazine serialisation, tankobon, and publishing"
         }
        ]
       }
@@ -5162,42 +5178,42 @@
      "id": "davisson-showa",
      "title": "Showa: A History of Japan",
      "author": "Mizuki Shigeru, translated by Zack Davisson",
-     "publisher": "Drawn & Quarterly",
+     "publisher": "Drawn & Quarterly, 2013-2015",
      "kind": "primary-text"
     },
     {
      "id": "schodt-manga",
      "title": "Manga! Manga! The World of Japanese Comics",
      "author": "Frederik L. Schodt",
-     "publisher": "Kodansha International",
+     "publisher": "Kodansha International, 1983",
      "kind": "academic-book"
     },
     {
      "id": "berndt-crossroads",
      "title": "Manga's Cultural Crossroads",
      "author": "Jaqueline Berndt (editor)",
-     "publisher": "Routledge",
+     "publisher": "Routledge, 2010",
      "kind": "academic-book"
     },
     {
      "id": "power-tezuka",
      "title": "God of Comics: Osamu Tezuka",
      "author": "Natsu Onoda Power",
-     "publisher": "University Press of Mississippi",
+     "publisher": "University Press of Mississippi, 2009",
      "kind": "academic-book"
     },
     {
      "id": "tatsumi-drifting",
      "title": "A Drifting Life",
      "author": "Tatsumi Yoshihiro, translated by Taro Nettleton",
-     "publisher": "Drawn & Quarterly",
+     "publisher": "Drawn & Quarterly, 2009",
      "kind": "primary-text"
     },
     {
      "id": "kim-color-earth",
      "title": "The Color of Earth",
      "author": "Kim Dong-hwa, translated by Lauren Na",
-     "publisher": "First Second",
+     "publisher": "First Second, 2009",
      "kind": "primary-text"
     }
    ],
@@ -5209,7 +5225,7 @@
      "sourceRefs": [
       {
        "sourceId": "berndt-crossroads",
-       "locator": "chapters on panels, gutters, and inference"
+       "locator": "the discussion of panels, gutters, and inference"
       }
      ]
     },
@@ -5220,7 +5236,7 @@
      "sourceRefs": [
       {
        "sourceId": "schodt-manga",
-       "locator": "chapters on magazine serialisation, tankobon, and publishing"
+       "locator": "the discussion of magazine serialisation, tankobon, and publishing"
       }
      ]
     },
@@ -5231,7 +5247,7 @@
      "sourceRefs": [
       {
        "sourceId": "power-tezuka",
-       "locator": "chapters on Tezuka, panel flow, and self-mythology"
+       "locator": "the discussion of Tezuka, panel flow, and self-mythology"
       }
      ]
     },
@@ -5253,7 +5269,7 @@
      "sourceRefs": [
       {
        "sourceId": "berndt-crossroads",
-       "locator": "chapters on gekiga and adult manga"
+       "locator": "the discussion of gekiga and adult manga"
       }
      ]
     },
@@ -5264,7 +5280,7 @@
      "sourceRefs": [
       {
        "sourceId": "berndt-crossroads",
-       "locator": "chapters on webtoons, digital reading, and vertical scroll"
+       "locator": "introduction: manga across media and cultures (webtoon form is described from the assigned examples, not from a Berndt chapter)"
       }
      ]
     }
@@ -5284,7 +5300,7 @@
      "sourceRefs": [
       {
        "sourceId": "berndt-crossroads",
-       "locator": "chapters on panels, gutters, and manga across media"
+       "locator": "the discussion of panels, gutters, and manga across media"
       }
      ]
     },
@@ -5302,7 +5318,7 @@
      "sourceRefs": [
       {
        "sourceId": "schodt-manga",
-       "locator": "chapters on magazine serialisation, tankobon, and publishing"
+       "locator": "the discussion of magazine serialisation, tankobon, and publishing"
       }
      ]
     },
@@ -5338,7 +5354,7 @@
      "sourceRefs": [
       {
        "sourceId": "berndt-crossroads",
-       "locator": "chapters on gekiga and adult manga"
+       "locator": "the discussion of gekiga and adult manga"
       }
      ]
     },
@@ -5356,7 +5372,7 @@
      "sourceRefs": [
       {
        "sourceId": "schodt-manga",
-       "locator": "chapters on drawn sound effects and lettering"
+       "locator": "the discussion of drawn sound effects and lettering"
       }
      ]
     },
@@ -5374,7 +5390,7 @@
      "sourceRefs": [
       {
        "sourceId": "berndt-crossroads",
-       "locator": "chapters on webtoons, digital reading, and vertical scroll"
+       "locator": "introduction: manga across media and cultures (webtoon form is described from the assigned examples, not from a Berndt chapter)"
       }
      ]
     }
@@ -5382,7 +5398,7 @@
    "practice": {
     "id": "JK11-P1",
     "title": "Read the gutter",
-    "prompt": "Choose one assigned manga sequence. Analyse panel size, gutter inference, lettering, and page turn or scroll to argue what prose paraphrase would lose.",
+    "prompt": "Choose one assigned manga or manhwa sequence, naming the work, volume, and pages. Analyse panel size, gutter inference, lettering, and page turn or scroll to argue what prose paraphrase would lose.",
     "answerSections": [
      {
       "id": "claim",
@@ -5421,14 +5437,14 @@
      }
     ],
     "modelAnswer": {
-     "claim": "In Mizuki's Showa sequence assigned here, in Zack Davisson's translation, dread is made by withholding: small panels slow the eye and the page turn, not the dialogue, delivers the change of scale.",
-     "evidence": "Panel sizes control reading speed, drawn sound effects fill silence with shape, and the gutter makes the reader supply motion and elapsed time, so fear is co-produced rather than stated in words Davisson had to letter.",
-     "counter": "Paraphrase keeps the events but loses timing, scale, and inference, which are the sequence's actual argument."
+     "claim": "In Mizuki Shigeru's Showa, in Zack Davisson's translation, memoir and national history are set panel against panel: the child Shigeru's drawn, yokai-haunted world keeps colliding with documented war and postwar Japan, so private memory never stays private.",
+     "evidence": "Small, dense panels slow the eye through village and barracks scenes, drawn sound effects give noise shape, and the gutter makes the reader supply motion and elapsed time between the boy's experience and the historical record Davisson's lettering must carry.",
+     "counter": "Paraphrase keeps the events but loses timing, scale, tone shifts, and inference, which are the argument."
     },
     "sourceRefs": [
      {
       "sourceId": "berndt-crossroads",
-      "locator": "chapters on panels, gutters, and manga across media"
+      "locator": "the discussion of panels, gutters, and manga across media"
      },
      {
       "sourceId": "davisson-showa",
@@ -5485,8 +5501,8 @@
        "text": "Waley wrote for general English readers between the wars, when Japan was known through art, diplomacy, and empire.",
        "sourceRefs": [
         {
-         "sourceId": "fowler-rendering",
-         "locator": "chapters on genji"
+         "sourceId": "walkowitz-born",
+         "locator": "Introduction, 'Theory of World Literature Now'"
         }
        ]
       },
@@ -5494,8 +5510,8 @@
        "text": "Tyler's complete annotated Genji served scholars and committed readers after Japanese studies expanded in universities.",
        "sourceRefs": [
         {
-         "sourceId": "fowler-rendering",
-         "locator": "chapters on genji"
+         "sourceId": "tyler-genji",
+         "locator": "ch. 1, Kiritsubo, with notes"
         }
        ]
       },
@@ -5508,7 +5524,7 @@
         },
         {
          "sourceId": "walkowitz-born",
-         "locator": "chapters on born-translated fiction and global circulation"
+         "locator": "the discussion of born-translated fiction and global circulation"
         }
        ]
       }
@@ -5532,7 +5548,7 @@
        "sourceRefs": [
         {
          "sourceId": "fowler-rendering",
-         "locator": "chapters on waka exchange and poetry in Genji"
+         "locator": "'Rendering Words, Traversing Cultures: On the Art and Politics of Translating Modern Japanese Fiction', Journal of Japanese Studies 18.1 (1992), pp. 1-44"
         }
        ]
       },
@@ -5556,7 +5572,7 @@
        "sourceRefs": [
         {
          "sourceId": "venuti-invisibility",
-         "locator": "chapters on foreignising translation"
+         "locator": "the discussion of foreignising translation"
         }
        ]
       },
@@ -5564,8 +5580,8 @@
        "text": "Notes, glossaries, and introductions are part of the translated work readers actually meet.",
        "sourceRefs": [
         {
-         "sourceId": "fowler-rendering",
-         "locator": "chapters on genji"
+         "sourceId": "walkowitz-born",
+         "locator": "Introduction, 'Theory of World Literature Now'"
         }
        ]
       },
@@ -5574,7 +5590,7 @@
        "sourceRefs": [
         {
          "sourceId": "walkowitz-born",
-         "locator": "chapters on born-translated fiction"
+         "locator": "the discussion of born-translated fiction"
         }
        ]
       }
@@ -5589,7 +5605,7 @@
        "sourceRefs": [
         {
          "sourceId": "fowler-rendering",
-         "locator": "chapters on fowler"
+         "locator": "'Rendering Words, Traversing Cultures: On the Art and Politics of Translating Modern Japanese Fiction', Journal of Japanese Studies 18.1 (1992), pp. 1-44"
         }
        ]
       },
@@ -5598,7 +5614,7 @@
        "sourceRefs": [
         {
          "sourceId": "venuti-invisibility",
-         "locator": "chapters on venuti"
+         "locator": "ch. 1, 'Invisibility'"
         }
        ]
       },
@@ -5607,7 +5623,7 @@
        "sourceRefs": [
         {
          "sourceId": "walkowitz-born",
-         "locator": "chapters on walkowitz"
+         "locator": "Introduction, 'Theory of World Literature Now'; ch. 5, 'Born Translated and Born Digital'"
         }
        ]
       }
@@ -5631,7 +5647,7 @@
        "sourceRefs": [
         {
          "sourceId": "walkowitz-born",
-         "locator": "chapters on born-translated fiction and global circulation"
+         "locator": "the discussion of born-translated fiction and global circulation"
         }
        ]
       }
@@ -5666,35 +5682,35 @@
      "id": "waley-genji",
      "title": "The Tale of Genji, Waley translation",
      "author": "Murasaki Shikibu, translated by Arthur Waley",
-     "publisher": "Houghton Mifflin; George Allen and Unwin",
+     "publisher": "Houghton Mifflin; George Allen and Unwin, 1925-",
      "kind": "primary-text"
     },
     {
      "id": "fowler-rendering",
      "title": "Rendering Words, Traversing Cultures",
      "author": "Edward Fowler",
-     "publisher": "Journal of Japanese Studies",
+     "publisher": "Journal of Japanese Studies 18.1 (1992)",
      "kind": "paper"
     },
     {
      "id": "venuti-invisibility",
      "title": "The Translator's Invisibility",
      "author": "Lawrence Venuti",
-     "publisher": "Routledge",
+     "publisher": "Routledge, 1995 (2nd ed. 2008)",
      "kind": "academic-book"
     },
     {
      "id": "walkowitz-born",
      "title": "Born Translated",
      "author": "Rebecca L. Walkowitz",
-     "publisher": "Columbia University Press",
+     "publisher": "Columbia University Press, 2015",
      "kind": "academic-book"
     },
     {
      "id": "tyler-genji",
      "title": "The Tale of Genji",
      "author": "Murasaki Shikibu, translated by Royall Tyler",
-     "publisher": "Viking/Penguin",
+     "publisher": "Viking/Penguin, 2001",
      "kind": "primary-text"
     },
     {
@@ -5713,7 +5729,7 @@
      "sourceRefs": [
       {
        "sourceId": "venuti-invisibility",
-       "locator": "chapters on venuti"
+       "locator": "ch. 1, 'Invisibility'"
       }
      ]
     },
@@ -5750,7 +5766,7 @@
      "sourceRefs": [
       {
        "sourceId": "walkowitz-born",
-       "locator": "chapters on walkowitz"
+       "locator": "ch. 5, 'Born Translated and Born Digital'"
       }
      ]
     },
@@ -5761,7 +5777,7 @@
      "sourceRefs": [
       {
        "sourceId": "walkowitz-born",
-       "locator": "chapters on born-translated fiction and global circulation"
+       "locator": "the discussion of born-translated fiction and global circulation"
       }
      ]
     },
@@ -5828,7 +5844,7 @@
      "sourceRefs": [
       {
        "sourceId": "venuti-invisibility",
-       "locator": "chapters on venuti"
+       "locator": "ch. 1, 'Invisibility'"
       }
      ]
     },
@@ -5846,7 +5862,7 @@
      "sourceRefs": [
       {
        "sourceId": "venuti-invisibility",
-       "locator": "chapters on foreignising translation"
+       "locator": "the discussion of foreignising translation"
       }
      ]
     },
@@ -5864,7 +5880,7 @@
      "sourceRefs": [
       {
        "sourceId": "walkowitz-born",
-       "locator": "chapters on walkowitz"
+       "locator": "ch. 5, 'Born Translated and Born Digital'"
       }
      ]
     },
@@ -5882,7 +5898,7 @@
      "sourceRefs": [
       {
        "sourceId": "fowler-rendering",
-       "locator": "chapters on fowler"
+       "locator": "'Rendering Words, Traversing Cultures: On the Art and Politics of Translating Modern Japanese Fiction', Journal of Japanese Studies 18.1 (1992), pp. 1-44"
       }
      ]
     }
