@@ -502,9 +502,12 @@ Workers via OpenNext. Canonical origin:
   sign-in only for progress; Sites Hub + footer listing
   domain-paired, never main nav. Content is unit JSON outside the
   repo consumed by `scripts/generate-biology-registry.mjs` into
-  generated `src/lib/biology/data.ts` + `lecture.ts` (sample
-  fixture when zero content); counts/plans/paths derive in
-  `registry.ts`. Gates: `scripts/biology-gates.mjs` (+
+  generated `public/biology-content/<section>.json` (static
+  assets, loaded server-side via the ASSETS binding through
+  `src/lib/content-store.ts` — never imported, bundle limit;
+  pin + meta summaries only in `src/lib/biology/`) + `lecture.ts`
+  (sample fixture when zero content); counts/plans/paths derive
+  in `registry.ts`. Gates: `scripts/biology-gates.mjs` (+
   `--self-test`). Progress key `biology`, surface-scoped
   `/api/state`; lectures private R2 `biology/<section>/<unit>/`
   short+deep via `/api/biology-lecture/...` signed token. Google

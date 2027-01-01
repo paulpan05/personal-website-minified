@@ -23,21 +23,44 @@ node scripts/biology-gates.mjs --self-test
 directory. With zero content files the generator emits the sample
 fixture (`src/lib/biology/sample-fixture.json`,
 `BIOLOGY_SAMPLE_FIXTURE = true`); real content replaces it.
-Generated files: `src/lib/biology/data-<section>.ts` (slim units +
-sha256 fingerprints over the full authoring JSON; lecture
+Generated files: `public/biology-content/<section>.json` (slim
+units + sha256 fingerprints over the full authoring JSON; lecture
 narration/items are NOT shipped — outline only, transcripts live
-in R2), `src/lib/biology/meta.ts` (metadata-only unit index), and
-`src/lib/biology/lecture.ts` (lecture manifest + serving helpers).
-Counts, plans, and paths derive from metadata in
-`src/lib/biology/registry.ts` — never hardcode them. Full unit
-data loads server-side per section via `src/lib/biology/unit-data.ts`;
-client components must never import the data files (bundle limit:
-the corpus in a client chunk pushed the Worker past 64 MiB).
+in R2), `src/lib/biology/meta.ts` (metadata-only unit index +
+`BIOLOGY_CONTENT_PIN`: content version, per-section sha256/bytes,
+derived counts), and `src/lib/biology/lecture.ts` (lecture
+manifest + serving helpers). Counts, plans, and paths derive from
+metadata in `src/lib/biology/registry.ts` — never hardcode them.
+
+Externalization (proper bundle fix): the section corpus ships as
+Workers static assets and loads server-side per section via
+`src/lib/biology/unit-data.ts` → `src/lib/content-store.ts`
+(ASSETS binding, filesystem fallback under `next start`/tests),
+never imported — importing the corpus, statically or via dynamic
+per-section imports, bundles it into the Worker script and broke
+the 65,536 KiB upload limit (and inflates sourcemaps past the
+60 MiB upload limit). This follows the pattern Physics shipped
+(PR #206), generalized in `content-store.ts` for the remaining
+surfaces, rather than a divergent private-R2 content store:
+curriculum is public signed-out, so static assets give atomic
+deploy/rollback (pin + files committed together), preview parity,
+and no extra read path; server-only payloads (hidden tests,
+rubric keys, owner-only data) stay in private R2/D1 and must
+never move to static assets. Raw corpus JSON is never served
+publicly: `run_worker_first` in `wrangler.jsonc`, the scoped
+middleware, and `src/app/biology-content/[...path]/route.ts`
+404 `/biology-content/*`; the binding fetch still reaches the
+files. A pinned section that fails to load throws
+`ContentUnavailableError` — never an empty unit. Measure with
+`npm run bundle:check` after an OpenNext build; sourcemaps
+re-enable (`upload_source_maps=true`, own PR) only when measured
+maps ≤45 MiB and Worker ≤20 MiB.
 
 Gates: citation coverage, quiz cueing, absence wording
 (disclosure/labels/verdict = 0), biosafety keyword sweep, entry
 readability budgets, schema counts, fingerprint reconciliation
-(unit JSON vs data.ts vs lecture manifest).
+(unit JSON vs biology-content files + content pin vs lecture
+manifest), and no bundled `data*.ts` content modules.
 
 ## Lectures
 

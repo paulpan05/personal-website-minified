@@ -8,10 +8,12 @@
  * Gates: citation coverage, quiz cueing (longest/position), absence
  * (disclosure / claim-status label / verdict wording = 0), biosafety
  * keyword sweep, entry readability budgets, schema counts, and
- * fingerprint reconciliation (unit JSON vs generated data.ts and vs
- * the lecture manifest). --self-test proves every gate can fail on
+ * fingerprint reconciliation (unit JSON vs the externalized
+ * public/biology-content/ section files + content pin in meta.ts,
+ * and vs the lecture manifest). --self-test proves every gate can fail on
  * a known-bad fixture; it must pass before trusting a green run.
  */
+import { createHash } from 'node:crypto'
 import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import { homedir } from 'node:os'
 import { dirname, join, resolve } from 'node:path'
@@ -209,32 +211,91 @@ function readUnits() {
   return units
 }
 
-/** Fingerprint + counts reconciliation against generated artifacts. */
+/** Fingerprints in content but missing from the generated set. */
+export function fingerprintDrift(expected, generated) {
+  const have = new Set(generated)
+  return expected.filter((f) => !have.has(f))
+}
+
+/** Fingerprint + counts reconciliation against generated artifacts:
+ * externalized section files + content pin (meta.ts). Bundled
+ * data*.ts modules must not exist — their return would put the
+ * corpus back in the Worker bundle. */
 function reconciliationErrors(units, sample) {
   const errors = []
-  const dataDir = join(repoRoot, 'src/lib/biology')
-  const dataFiles = existsSync(dataDir)
-    ? readdirSync(dataDir).filter((f) => /^data(-.*)?\.ts$/.test(f))
+  const srcDir = join(repoRoot, 'src/lib/biology')
+  const bundled = existsSync(srcDir)
+    ? readdirSync(srcDir).filter((f) => /^data(-.*)?\.ts$/.test(f))
     : []
-  if (dataFiles.length) {
-    const data = dataFiles
-      .map((f) => readFileSync(join(dataDir, f), 'utf8'))
-      .join('\n')
-    const generated = [...data.matchAll(/"fingerprint":\s*"([0-9a-f]{64})"/g)].map(
-      (m) => m[1],
+  if (bundled.length) {
+    errors.push(
+      `externalize gate: bundled content module(s) ${bundled.join(', ')} in src/lib/biology — rerun generate-biology-registry.mjs`,
     )
+  }
+  const contentOutDir = join(repoRoot, 'public/biology-content')
+  const sectionFiles = existsSync(contentOutDir)
+    ? readdirSync(contentOutDir).filter((f) => f.endsWith('.json'))
+    : []
+  if (!sectionFiles.length) {
+    errors.push(
+      'counts reconciliation: no public/biology-content/*.json — rerun generate-biology-registry.mjs',
+    )
+  } else {
+    const generated = []
+    const fileHashes = {}
+    for (const file of sectionFiles) {
+      const body = readFileSync(join(contentOutDir, file))
+      fileHashes[file.slice(0, -5)] = {
+        sha256: createHash('sha256').update(body).digest('hex'),
+        bytes: body.length,
+      }
+      const parsed = JSON.parse(body.toString('utf8'))
+      for (const record of parsed.units ?? []) {
+        if (record.fingerprint) generated.push(record.fingerprint)
+      }
+    }
     const expected = units.map((u) => unitFingerprint(u))
-    // Section aliasing happens in the generator; compare as sets only
-    // when counts match, else report the count drift plainly.
     if (generated.length !== expected.length) {
       errors.push(
-        `counts reconciliation: data.ts has ${generated.length} units, content has ${expected.length} — rerun generate-biology-registry.mjs`,
+        `counts reconciliation: biology-content has ${generated.length} units, content has ${expected.length} — rerun generate-biology-registry.mjs`,
       )
     } else if (!sample) {
-      const missing = expected.filter((f) => !generated.includes(f))
+      const missing = fingerprintDrift(expected, generated)
       if (missing.length) {
         errors.push(
-          `fingerprint: ${missing.length} unit(s) in content do not match data.ts — rerun generate-biology-registry.mjs`,
+          `fingerprint: ${missing.length} unit(s) in content do not match biology-content — rerun generate-biology-registry.mjs`,
+        )
+      }
+    }
+    // Content pin in meta.ts must describe exactly these files.
+    const metaPath = join(srcDir, 'meta.ts')
+    const meta = existsSync(metaPath) ? readFileSync(metaPath, 'utf8') : ''
+    const pinMatch = meta.match(
+      /BIOLOGY_CONTENT_PIN: ContentPin = (\{[\s\S]*?\n\})\n/,
+    )
+    if (!pinMatch) {
+      errors.push('content pin: BIOLOGY_CONTENT_PIN missing from meta.ts')
+    } else {
+      const pin = JSON.parse(pinMatch[1])
+      const pinSections = Object.keys(pin.sections ?? {}).sort()
+      const fileSections = Object.keys(fileHashes).sort()
+      if (JSON.stringify(pinSections) !== JSON.stringify(fileSections)) {
+        errors.push(
+          `content pin: sections ${pinSections} != biology-content files ${fileSections}`,
+        )
+      }
+      for (const sectionId of fileSections) {
+        const pinned = pin.sections?.[sectionId]
+        const actual = fileHashes[sectionId]
+        if (!pinned || pinned.sha256 !== actual.sha256 || pinned.bytes !== actual.bytes) {
+          errors.push(
+            `content pin: ${sectionId} hash/bytes drift vs biology-content file — rerun generate-biology-registry.mjs`,
+          )
+        }
+      }
+      if (pin.counts?.units !== units.length) {
+        errors.push(
+          `content pin: counts.units ${pin.counts?.units} != content ${units.length}`,
         )
       }
     }
@@ -299,6 +360,14 @@ function selfTest() {
   const drift = unitFingerprint(fixture) !== '0'.repeat(64)
   console.log(`${drift ? 'PASS' : 'FAIL'} self-test: fingerprint mismatch detectable`)
   if (!drift) failed += 1
+  // Externalized-content drift: a fingerprint absent from the
+  // generated section files must be reported, an exact set not.
+  const fp = unitFingerprint(fixture)
+  const driftCaught =
+    fingerprintDrift([fp], ['0'.repeat(64)]).length === 1 &&
+    fingerprintDrift([fp], [fp]).length === 0
+  console.log(`${driftCaught ? 'PASS' : 'FAIL'} self-test: biology-content fingerprint drift detectable`)
+  if (!driftCaught) failed += 1
   return failed
 }
 

@@ -129,7 +129,7 @@ export interface BiologyUnit {
   }
 }
 
-/** A unit as committed in generated data-<section>.ts, with its
+/** A unit as committed in generated public/biology-content/<section>.json, with its
  * source fingerprint (over the full authoring JSON, pre-slimming).
  * Lecture slides/narration, claimIds, and summary are not shipped
  * in full records: the player uses the R2 manifest (chapters/
