@@ -129,14 +129,148 @@ export interface BiologyUnit {
   }
 }
 
-/** A unit as committed in generated data.ts, with its source fingerprint. */
-export interface BiologyUnitRecord extends BiologyUnit {
-  /** sha256 of the canonical unit JSON this record was generated from. */
+/** A unit as committed in generated data-<section>.ts, with its
+ * source fingerprint (over the full authoring JSON, pre-slimming).
+ * Lecture slides/narration, claimIds, and summary are not shipped
+ * in full records: the player uses the R2 manifest (chapters/
+ * duration), transcripts live in R2, and summary lives in meta.ts.
+ * Shipping them pushed the single Worker past 64 MiB. */
+export interface BiologyUnitRecord
+  extends Omit<BiologyUnit, 'lecture' | 'summary'> {
   fingerprint: string
+}
+
+/** Metadata-only unit record for hub/section/plan rendering.
+ * The full unit loads server-side per section (unit-data.ts) so
+ * client bundles never carry the whole corpus. */
+export interface BiologyUnitMeta {
+  id: string
+  sectionId: string
+  title: string
+  summary: string
+  hours: number
+  core: boolean
+  cards: number
+  quiz: number
+  hasCode: boolean
 }
 
 export interface BiologySectionDef {
   id: string
   title: string
   blurb: string
+}
+
+/** Summary projection passed from server pages to client components.
+ * Client components must not import the registry/data modules:
+ * that duplicated all unit content into the SSR chunk of the
+ * single Worker bundle (Dec 31, 2026 bundle-size fix). */
+export interface BiologyUnitSummary {
+  id: string
+  sectionId: string
+  title: string
+  summary: string
+  hours: number
+  core: boolean
+}
+
+export interface BiologySectionSummary {
+  id: string
+  title: string
+  blurb: string
+  unitCount: number
+  coreCount: number
+  hours: number
+  coreHours: number
+}
+
+export interface BiologyHomeData {
+  counts: { units: number; sections: number; cards: number; quiz: number }
+  sampleFixture: boolean
+  plans: Record<
+    'normal' | 'accelerated',
+    { label: string; hours: number; unitCount: number }
+  >
+  /** Normal-plan order; Accelerated is the core subsequence. */
+  planUnits: BiologyUnitSummary[]
+  sections: BiologySectionSummary[]
+  paths: Array<{
+    id: string
+    title: string
+    blurb: string
+    unitCount: number
+    hours: number
+    firstUnit: BiologyUnitSummary | null
+  }>
+}
+
+export interface BiologySectionData extends BiologySectionSummary {
+  units: BiologyUnitSummary[]
+}
+
+export interface BiologyUnitNav {
+  section: { id: string; title: string } | null
+  next: BiologyUnitSummary | null
+  prerequisites: Array<{
+    id: string
+    title: string | null
+    sectionId: string | null
+  }>
+}
+
+/** Summary projection passed from server pages to client components.
+ * Client components must not import the registry/data modules:
+ * that duplicated all unit content into the SSR chunk of the
+ * single Worker bundle (Dec 31, 2026 bundle-size fix). */
+export interface BiologyUnitSummary {
+  id: string
+  sectionId: string
+  title: string
+  summary: string
+  hours: number
+  core: boolean
+}
+
+export interface BiologySectionSummary {
+  id: string
+  title: string
+  blurb: string
+  unitCount: number
+  coreCount: number
+  hours: number
+  coreHours: number
+}
+
+export interface BiologyHomeData {
+  counts: { units: number; sections: number; cards: number; quiz: number }
+  sampleFixture: boolean
+  plans: Record<
+    'normal' | 'accelerated',
+    { label: string; hours: number; unitCount: number }
+  >
+  /** Normal-plan order; Accelerated is the core subsequence. */
+  planUnits: BiologyUnitSummary[]
+  sections: BiologySectionSummary[]
+  paths: Array<{
+    id: string
+    title: string
+    blurb: string
+    unitCount: number
+    hours: number
+    firstUnit: BiologyUnitSummary | null
+  }>
+}
+
+export interface BiologySectionData extends BiologySectionSummary {
+  units: BiologyUnitSummary[]
+}
+
+export interface BiologyUnitNav {
+  section: { id: string; title: string } | null
+  next: BiologyUnitSummary | null
+  prerequisites: Array<{
+    id: string
+    title: string | null
+    sectionId: string | null
+  }>
 }
