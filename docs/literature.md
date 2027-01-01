@@ -17,8 +17,17 @@ signed-out, noindex, sign-in only for progress.
   `/literature/*` prefix on every serving host (static segment, like
   Apologetics) so they never collide with Etch's `/<topic>/<lesson>`
   dynamic route.
-- Content is typed JSON per section in `src/lib/literature/content/`,
-  assembled in `content.ts`; registry in `sections.ts`. Every module:
+- Content is typed JSON per section in
+  `public/literature-content/<section-slug>.json`, loaded
+  server-side through the Workers static-assets binding
+  (`src/lib/content-store.ts` via `content.ts`) — never imported:
+  bundling the corpus broke the 65,536 KiB Worker upload limit
+  (Physics #206 / Biology #215 pattern). Metadata index + content
+  pin are generated into `src/lib/literature/meta.ts` by
+  `scripts/generate-literature-content.mjs` (edit corpus, rerun,
+  commit both); registry in `sections.ts`. `run_worker_first` +
+  scoped middleware + `src/app/literature-content/[...path]/`
+  404 `/literature-content/*` so raw corpus JSON is never served. Every module:
   plain entry layer, primary text in a named edition/translation with
   rights status, excerpt only within the rights budget
   (public-domain/open ≤180 words, in-copyright ≤60, attribution
@@ -32,7 +41,10 @@ signed-out, noindex, sign-in only for progress.
   verdict stamps, sacred texts as literary study only, no disclosure
   wording of the needs-review kind in any layer (data, UI, cards,
   quiz, slides, transcripts, narration) — absence-gated.
-- Gates in `src/lib/literature/gates.ts`, enforced by
+- `npm run literature:gates` verifies pin vs files, registry
+  reconciliation, no bundled content, disclosure absence
+  (`--self-test` mutation-proves it). Gates in
+  `src/lib/literature/gates.ts`, enforced by
   `tests/literature.spec.ts` with mutation fixtures: registry
   reconciliation, citations, excerpt rights, entry readability
   budget, quiz shape + cueing bound, practice rubric coverage,

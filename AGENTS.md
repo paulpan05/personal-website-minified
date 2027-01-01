@@ -536,7 +536,13 @@ Workers via OpenNext. Canonical origin:
   plan Dec 31, 2026), NOT a Study section: progress under
   assessment key `literature`, absent from Study nav/hub; joins
   Sites Hub listing domain-paired, not main nav. Content typed
-  JSON per section in `src/lib/literature/content/` with per-item
+  JSON per section in `public/literature-content/` (static
+  assets loaded server-side via ASSETS through
+  `src/lib/content-store.ts` — never imported, bundle limit;
+  metadata + pin generated into `src/lib/literature/meta.ts` by
+  `scripts/generate-literature-content.mjs`; raw
+  `/literature-content/*` 404s; gates
+  `scripts/literature-gates.mjs`) with per-item
   citations into each module's source list, excerpt rights budget
   (PD/open ≤180 words, in-copyright ≤60, translator named),
   interpretations attributed, no claim-status labels/verdict

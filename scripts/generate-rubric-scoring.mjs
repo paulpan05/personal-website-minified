@@ -82,7 +82,7 @@ const SOURCES = {
   'agentic-platforms': ['study/agentic-platforms/content.ts', 'PLATFORM_RUBRICS'],
   apologetics: ['apologetics/content.ts', 'APOLOGETICS_RUBRICS'],
   history: ['history/rubrics.ts', 'loadHistoryRubrics'],
-  literature: ['literature/content.ts', 'LITERATURE_RUBRICS'],
+  literature: ['literature/content.ts', 'loadLiteratureRubrics'],
   art: ['art/rubrics.ts', 'loadArtRubrics'],
   physics: ['physics/rubrics.ts', 'loadPhysicsRubrics'],
   'econ-micro-theory': ['economics/section-01-rubrics.ts', 'RUBRICS'],

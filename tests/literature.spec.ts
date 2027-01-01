@@ -1,5 +1,18 @@
 import { expect, test } from '@playwright/test'
-import { LITERATURE_MODULES } from '../src/lib/literature/content'
+import {
+  LITERATURE_CONTENT_PIN,
+  LITERATURE_MODULE_META,
+  loadAllLiteratureModules,
+} from '../src/lib/literature/content'
+import type { LitModule } from '../src/lib/literature/types'
+
+// Full corpus ships as static assets (public/literature-content/),
+// loaded server-side via the ASSETS binding — never imported
+// (Worker bundle limit). Load once for the content gates.
+let LITERATURE_MODULES: LitModule[] = []
+test.beforeAll(async () => {
+  LITERATURE_MODULES = await loadAllLiteratureModules()
+})
 import { LITERATURE_SECTIONS } from '../src/lib/literature/sections'
 import {
   allContentErrors,
@@ -27,6 +40,14 @@ test.describe('literature content gates', () => {
   test('registry reconciles: every planned module exactly once', () => {
     const planned = LITERATURE_SECTIONS.flatMap((s) => s.codes)
     expect(LITERATURE_MODULES.map((m) => m.code)).toEqual(planned)
+    // Externalized content pin agrees with derived counts/metadata.
+    expect(LITERATURE_CONTENT_PIN.counts).toEqual({
+      sections: LITERATURE_SECTIONS.length,
+      units: LITERATURE_MODULES.length,
+      cards: LITERATURE_MODULES.reduce((n, m) => n + m.cards.length, 0),
+      quiz: LITERATURE_MODULES.reduce((n, m) => n + m.quiz.length, 0),
+    })
+    expect(LITERATURE_MODULE_META.map((m) => m.code)).toEqual(planned)
   })
 
   test('all content gates pass (citations, rights, readability, absence)', () => {
@@ -144,6 +165,16 @@ test.describe('literature routes (preview host)', () => {
     await expect(
       page.getByText(/No lecture is published|Short ·/),
     ).toBeVisible()
+  })
+
+  test('raw externalized corpus JSON is never served', async ({ request }) => {
+    for (const path of [
+      `/literature-content/${LITERATURE_SECTIONS[0].slug}.json`,
+      '/literature-content/nope.json',
+    ]) {
+      const res = await request.get(path, { maxRedirects: 0 })
+      expect(res.status(), path).toBe(404)
+    }
   })
 
   test('unknown section/module 404; wrong section for module 404', async ({

@@ -11,7 +11,7 @@ import { AGENTIC_RUBRICS } from "../src/lib/study/agentic-engineering/content";
 import { PLATFORM_RUBRICS } from "../src/lib/study/agentic-platforms/content";
 import { APOLOGETICS_RUBRICS } from "../src/lib/apologetics/content";
 import { loadHistoryRubrics } from "../src/lib/history/rubrics";
-import { LITERATURE_RUBRICS } from "../src/lib/literature/content";
+import { loadLiteratureRubrics } from "../src/lib/literature/content";
 import { loadArtRubrics } from "../src/lib/art/rubrics";
 import { loadPhysicsRubrics } from "../src/lib/physics/rubrics";
 import { RUBRICS as ECON_MICRO_RUBRICS } from "../src/lib/economics/section-01-rubrics";
@@ -40,7 +40,7 @@ const FULL: Record<string, PromptRubric[] | (() => Promise<PromptRubric[]>)> = {
   "agentic-platforms": PLATFORM_RUBRICS,
   apologetics: APOLOGETICS_RUBRICS,
   history: loadHistoryRubrics,
-  literature: LITERATURE_RUBRICS,
+  literature: loadLiteratureRubrics,
   art: loadArtRubrics,
   physics: loadPhysicsRubrics,
   "econ-micro-theory": ECON_MICRO_RUBRICS,
