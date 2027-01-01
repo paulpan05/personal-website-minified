@@ -60,7 +60,8 @@
      "takeaway": "Transmission maps layer ecology, housing, and intervention coverage, not borders.",
      "sourceRefs": [
       "bhatt-2015",
-      "who-malaria-2024"
+      "who-malaria-2024",
+      "who-dengue-2024"
      ]
     },
     {
@@ -335,15 +336,15 @@
      "mapRef": null
     },
     {
-     "question": "Hub cities affected before small nearby towns suggests:",
+     "question": "Large hub cities report cases weeks before smaller nearby towns, and onset order follows air-passenger links more closely than road distance. This pattern suggests:",
      "options": [
-      "Contagious person-to-person diffusion",
-      "Barrier diffusion around obstacles",
-      "Relocation diffusion by migrating people between settlements",
+      "Contagious diffusion to adjacent settlements",
+      "Barrier diffusion around physical obstacles",
+      "Relocation diffusion by migrating households",
       "Hierarchical diffusion through ranked places"
      ],
      "answerIndex": 3,
-     "explanation": "Spread down a ranked, connected settlement system is hierarchical.",
+     "explanation": "Onset ordered by hub rank and air links, ahead of nearby smaller towns, is hierarchical diffusion.",
      "claimRef": "geographies-of-disease-diffusion:diffusion-contagious-hierarchical-and-network-spread",
      "sourceRefs": [
       "cliff-haggett-1993"
@@ -394,12 +395,13 @@
      "explanation": "Household storage containers provide Aedes breeding habitat.",
      "claimRef": "geographies-of-disease-diffusion:disease-ecology-agent-host-vector-environment",
      "sourceRefs": [
-      "gatrell-elliott-2015"
+      "gatrell-elliott-2015",
+      "who-dengue-2024"
      ],
      "mapRef": null
     },
     {
-     "question": "Which two quantities define an incidence rate and must match before districts are compared?",
+     "question": "Before district incidence rates are compared, which two definitions must be harmonised?",
      "options": [
       "Age structure and population size",
       "Denominators and case definitions",
@@ -469,7 +471,7 @@
     {
      "id": "gatrell-elliott-2015",
      "citation": "Gatrell, A. C. and Elliott, S. J. Geographies of Health: An Introduction, 3rd ed., Wiley-Blackwell, 2015.",
-     "locator": "General treatment of disease ecology, diffusion and reading disease maps; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
+     "locator": "General treatment of disease ecology, diffusion and reading disease maps; cited for general concepts and methods.",
      "vintage": "2015"
     },
     {
@@ -499,7 +501,7 @@
     {
      "id": "natural-earth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
-     "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
+     "locator": "Admin-0 country polygons used as basemap geometry; point markers are approximate capital or island locator coordinates compiled for this course, not Natural Earth geometry; display names and contested-status treatment follow the boundary note.",
      "vintage": "Version not recorded"
     },
     {
@@ -507,6 +509,12 @@
      "citation": "Illustrative teaching values constructed for worked examples; the method follows the cited source named in the figure attribution.",
      "locator": "Figure values labelled illustrative or schematic; these are not measured observations and are not values reported by the method source.",
      "vintage": "Illustrative values, no observation year"
+    },
+    {
+     "id": "who-dengue-2024",
+     "citation": "World Health Organization. “Dengue and severe dengue.” Fact sheet, updated 2024.",
+     "locator": "Aedes aegypti and Aedes albopictus as dengue and Zika vectors; urban water storage and container breeding sites.",
+     "vintage": "2024"
     }
    ],
    "commonErrors": [
@@ -1027,12 +1035,12 @@
      "question": "Ambient and household air pollution differ chiefly in:",
      "options": [
       "Whether rural homes are affected at all",
-      "Whether particles are present in the air",
+      "Whether particles exist in outdoor air",
       "Where exposure concentrates and its source",
-      "Whether health effects occur from exposure"
+      "Whether health effects follow from exposure"
      ],
      "answerIndex": 2,
-     "explanation": "Household air pollution comes from domestic fuel use and concentrates indoors; ambient pollution is outdoor concentration. Source and microenvironment define the distinction.",
+     "explanation": "Ambient pollution is outdoor air; household pollution concentrates indoors around cooking and heating sources, though the two mix.",
      "claimRef": "environment-and-health-exposure:air-pollution-household-and-ambient-city-and-countryside",
      "sourceRefs": [
       "who-air-2024"
@@ -1094,7 +1102,7 @@
     {
      "id": "gatrell-elliott-2015",
      "citation": "Gatrell, A. C. and Elliott, S. J. Geographies of Health: An Introduction, 3rd ed., Wiley-Blackwell, 2015.",
-     "locator": "General treatment of environmental exposure, air pollution and environmental justice; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
+     "locator": "General treatment of environmental exposure, air pollution and environmental justice; cited for general concepts and methods.",
      "vintage": "2015"
     },
     {
@@ -1124,7 +1132,7 @@
     {
      "id": "natural-earth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
-     "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
+     "locator": "Admin-0 country polygons used as basemap geometry; point markers are approximate capital or island locator coordinates compiled for this course, not Natural Earth geometry; display names and contested-status treatment follow the boundary note.",
      "vintage": "Version not recorded"
     }
    ],
@@ -1709,7 +1717,7 @@
     {
      "id": "gatrell-elliott-2015",
      "citation": "Gatrell, A. C. and Elliott, S. J. Geographies of Health: An Introduction, 3rd ed., Wiley-Blackwell, 2015.",
-     "locator": "General treatment of health inequalities, composition and place effects; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
+     "locator": "General treatment of health inequalities, composition and place effects; cited for general concepts and methods.",
      "vintage": "2015"
     },
     {
@@ -1739,7 +1747,7 @@
     {
      "id": "natural-earth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
-     "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
+     "locator": "Admin-0 country polygons used as basemap geometry; point markers are approximate capital or island locator coordinates compiled for this course, not Natural Earth geometry; display names and contested-status treatment follow the boundary note.",
      "vintage": "Version not recorded"
     }
    ],
@@ -2347,7 +2355,7 @@
     {
      "id": "gatrell-elliott-2015",
      "citation": "Gatrell, A. C. and Elliott, S. J. Geographies of Health: An Introduction, 3rd ed., Wiley-Blackwell, 2015.",
-     "locator": "General treatment of access to care, distance decay and facility location; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
+     "locator": "General treatment of access to care, distance decay and facility location; cited for general concepts and methods.",
      "vintage": "2015"
     },
     {
@@ -2377,7 +2385,7 @@
     {
      "id": "natural-earth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
-     "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
+     "locator": "Admin-0 country polygons used as basemap geometry; point markers are approximate capital or island locator coordinates compiled for this course, not Natural Earth geometry; display names and contested-status treatment follow the boundary note.",
      "vintage": "Version not recorded"
     },
     {
@@ -2604,7 +2612,8 @@
      "takeaway": "The operative programme map is subnational and current.",
      "sourceRefs": [
       "gpei-2024",
-      "who-immunization-2024"
+      "who-immunization-2024",
+      "who-measles-2024"
      ]
     },
     {
@@ -2682,7 +2691,7 @@
      "title": "Zero-dose share of surviving infants by country, 2023 (100 minus DTP1 coverage; highlighted countries shaded)",
      "kind": "choropleth",
      "dataSource": "Natural Earth 110m base joined on ISO3 to WHO/UNICEF Estimates of National Immunization Coverage (WUENIC) DTP1 coverage among surviving infants, reference year 2023, fetched from the WHO Global Health Observatory OData API (indicator VACCINECOVERAGE_DTP1) on 2026-12-31; the API records are dated 2026-07-14, so 2023 values are as revised in that later WUENIC round, not the 2023 estimates first released in 2024. Zero-dose share is calculated here as 100 minus DTP1 coverage.",
-     "license": "Natural Earth public domain (base geometry); WHO/UNICEF WUENIC country estimates via the WHO Global Health Observatory, CC BY 4.0, cited with attribution; original chart of cited values; course-drawn schematic overlay (dashed claim/control lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
+     "license": "Natural Earth public domain (base geometry); WHO/UNICEF WUENIC country estimates via the WHO Global Health Observatory, cited with attribution as factual values; no licence grant for the underlying dataset is asserted here; original chart of cited values; course-drawn schematic overlay (dashed claim/control lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
      "attribution": "Base geometry: Natural Earth (public domain). Data: World Health Organization and UNICEF, WHO/UNICEF Estimates of National Immunization Coverage (WUENIC), DTP1 coverage 2023 via WHO Global Health Observatory, CC BY 4.0; zero-dose share derived as 100 minus DTP1.",
      "projection": "Equal Earth (equal-area), centred on 10°E",
      "normalization": "Zero-dose share = 100 minus DTP1 coverage (percent of surviving infants without a first DTP-containing dose in the first year of life), 2023; a rate, never a count fill. Absolute numbers concentrate in large birth cohorts and would need proportional symbols, which are not plotted here.",
@@ -2982,7 +2991,7 @@
      "explanation": "Clustered susceptibility below threshold allows outbreaks; an outbreak alone does not establish loss of elimination status.",
      "claimRef": "global-health-programme-geography:worked-cases-polio-endgame-measles-malaria-stratification",
      "sourceRefs": [
-      "who-immunization-2024"
+      "who-measles-2024"
      ],
      "mapRef": null
     }
@@ -3024,7 +3033,7 @@
     {
      "id": "gatrell-elliott-2015",
      "citation": "Gatrell, A. C. and Elliott, S. J. Geographies of Health: An Introduction, 3rd ed., Wiley-Blackwell, 2015.",
-     "locator": "General treatment of eradication, elimination, immunisation and programme geography; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
+     "locator": "General treatment of eradication, elimination, immunisation and programme geography; cited for general concepts and methods.",
      "vintage": "2015"
     },
     {
@@ -3060,7 +3069,7 @@
     {
      "id": "natural-earth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
-     "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
+     "locator": "Admin-0 country polygons used as basemap geometry; point markers are approximate capital or island locator coordinates compiled for this course, not Natural Earth geometry; display names and contested-status treatment follow the boundary note.",
      "vintage": "Version not recorded"
     },
     {
@@ -3068,6 +3077,12 @@
      "citation": "WHO and UNICEF, WHO/UNICEF Estimates of National Immunization Coverage (WUENIC), 2026 revision.",
      "locator": "DTP1 coverage and zero-dose estimates by country for 2023 as revised in the 2026 WUENIC round; zero-dose defined by lack of DTP1.",
      "vintage": "2026 revision, 2023 estimates"
+    },
+    {
+     "id": "who-measles-2024",
+     "citation": "World Health Organization. “Measles.” Fact sheet, updated 2024; WHO/UNICEF estimates of measles-containing-vaccine coverage.",
+     "locator": "Measles outbreaks follow clustered under-vaccination; elimination status requires sustained interruption of endemic transmission verified through surveillance, and the United Kingdom lost elimination status in 2019 after re-established transmission in 2018.",
+     "vintage": "2024"
     }
    ],
    "commonErrors": [
@@ -3592,15 +3607,15 @@
    ],
    "quiz": [
     {
-     "question": "Which pairing of region and ageing pattern is correct?",
+     "question": "A country’s share aged 65 and over doubles in about 25 years while income per person is still middle-income, faster than the roughly half-century doubling Western Europe experienced. This pattern is characteristic of:",
      "options": [
-      "Western Europe: ageing slowly at low income",
-      "East and Southeast Asia: ageing rapidly at lower income",
-      "North America: ageing rapidly at low income",
-      "Sub-Saharan Africa: oldest age structures worldwide"
+      "Western Europe’s historical ageing transition",
+      "Rapid ageing at lower income in East and Southeast Asia",
+      "North America’s historical ageing transition",
+      "Sub-Saharan Africa’s current age structure"
      ],
      "answerIndex": 1,
-     "explanation": "Parts of East and Southeast Asia are ageing rapidly at lower income levels than Europe did; regional averages conceal country variation.",
+     "explanation": "East and Southeast Asian societies are ageing rapidly at lower income levels than Western Europe had when it aged.",
      "claimRef": "mobility-ageing-care-geographies:ageing-geographies-where-older-populations-grow-fastest",
      "sourceRefs": [
       "un-wpp-2024"
@@ -3759,7 +3774,7 @@
     {
      "id": "gatrell-elliott-2015",
      "citation": "Gatrell, A. C. and Elliott, S. J. Geographies of Health: An Introduction, 3rd ed., Wiley-Blackwell, 2015.",
-     "locator": "General treatment of ageing, mobility, therapeutic landscapes and care migration; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
+     "locator": "General treatment of ageing, mobility, therapeutic landscapes and care migration; cited for general concepts and methods.",
      "vintage": "2015"
     },
     {
@@ -3801,7 +3816,7 @@
     {
      "id": "natural-earth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
-     "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
+     "locator": "Admin-0 country polygons used as basemap geometry; point markers are approximate capital or island locator coordinates compiled for this course, not Natural Earth geometry; display names and contested-status treatment follow the boundary note.",
      "vintage": "Version not recorded"
     }
    ],

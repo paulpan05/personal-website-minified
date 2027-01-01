@@ -367,10 +367,10 @@
     {
      "question": "Delta land loss is best explained by:",
      "options": [
-      "Sea-level rise acting entirely on its own in every season",
+      "Sea-level rise with sediment supply unchanged",
       "Sediment starvation, subsidence and sea rise",
-      "Earthquakes lowering the whole delta",
-      "Farmers abandoning all delta agriculture"
+      "Earthquake subsidence along the delta front",
+      "Abandonment of delta farming and drainage upkeep"
      ],
      "answerIndex": 1,
      "explanation": "The three processes act together; single-cause accounts mislead policy as well as geography.",
@@ -431,9 +431,9 @@
     {
      "question": "Planning Nile irrigation on the average annual flow is risky because:",
      "options": [
-      "Upstream rainfall never varies",
-      "The river flows north only in summer",
-      "Sediment blocks canals every single calendar year",
+      "Upstream rainfall is steady between wet and dry years",
+      "The river reverses direction in summer",
+      "Sediment blocks canals in most years",
       "Discharge varies strongly between dry years"
      ],
      "answerIndex": 3,
@@ -471,7 +471,7 @@
     {
      "id": "nijman-2020",
      "citation": "Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
-     "locator": "Realm and region framework; Africa realms chapters; general regional context only, not post-2020 events or current statistics (no chapter or page locator is recorded)",
+     "locator": "Realm and region framework; Africa realms chapters; general regional context only, not post-2020 events or current statistics",
      "vintage": "2020 edition"
     },
     {
@@ -811,7 +811,7 @@
     },
     {
      "id": "trans-saharan-routes",
-     "title": "Sahara and Maghreb states: Algeria gas production — single labelled value, no comparison series (locator and chart)",
+     "title": "Sahara and Maghreb states: Algeria gas production stated value (locator)",
      "kind": "locator",
      "highlightRegions": [
       "Algeria",
@@ -821,21 +821,14 @@
       "Niger",
       "Chad"
      ],
-     "chartData": [
-      {
-       "label": "Algeria gas production (approx.)",
-       "value": 100,
-       "unit": "billion m3 per year (approx.)",
-       "sourceRef": "nijman-2020"
-      }
-     ],
-     "claim": "Highlighted places are locators only: Algeria, Libya, Morocco, Mali, Niger, Chad. Charted values are Algeria gas production (approx.). This is a single labelled value with no comparison series; do not read bar length as a comparison. Context from the text, not drawn: Corridors and pipelines, not uniform settlement, organise desert geography and link it to Europe and West Africa.",
+     "chartData": [],
+     "claim": "Highlighted places are locators only: Algeria, Libya, Morocco, Mali, Niger, Chad. No chart series is plotted; the values named in the title are stated in the note, not drawn as bars. Context from the text, not drawn: Corridors and pipelines, not uniform settlement, organise desert geography and link it to Europe and West Africa.",
      "sourceRef": "nijman-2020",
-     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Plotted values: Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Stated values: Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
      "license": "Geometry: Natural Earth 110m Admin 0 Countries, public domain; Data (nijman-2020): values cited as facts with attribution; Boundary overlay (dashed schematic lines, hatching and Crimea fill override where in frame): original schematic geometry drawn for this course, no third-party licence.",
      "attribution": "Made with Natural Earth (public domain). Data: Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley. Boundary overlay geometry is course-drawn original work. Boundaries and names do not imply endorsement.",
      "projection": "Africa Albers Equal Area (equal-area) (standard parallels and central meridian derived from the highlighted extent, stated in the caption)",
-     "normalization": "Production volumes per year as stated; no routes are drawn. Single labelled value: no comparison series is charted, so read the label and do not read bar length as a comparison. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and the chart shows labelled values only.",
+     "normalization": "Production volumes per year as stated; no routes are drawn. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and no chart series is plotted.",
      "classBreaks": "None — no classified quantitative variable",
      "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
@@ -851,7 +844,8 @@
       "Niger": "Niger",
       "Chad": "Chad"
      },
-     "altText": "Sahara and Maghreb states: Algeria gas production — single labelled value, no comparison series (locator and chart). Highlighted: Algeria, Libya, Morocco, Mali, Niger, Chad. Chart values — Algeria gas production (approx.) 100 billion m3 per year (approx.). Claim: Highlighted places are locators only: Algeria, Libya, Morocco, Mali, Niger, Chad. Charted values are Algeria gas production (approx.). This is a single labelled value with no comparison series; do not read bar length as a comparison. Context from the text, not drawn: Corridors and pipelines, not uniform settlement, organise desert geography and link it to Europe and West Africa. Direct labels, not colour alone, identify highlighted places."
+     "altText": "Sahara and Maghreb states: Algeria gas production stated value (locator). Highlighted: Algeria, Libya, Morocco, Mali, Niger, Chad. Stated values — Algeria gas production (approx.) 100 billion m3 per year (approx.) (source: nijman-2020). Claim: Highlighted places are locators only: Algeria, Libya, Morocco, Mali, Niger, Chad. No chart series is plotted; the values named in the title are stated in the note, not drawn as bars. Context from the text, not drawn: Corridors and pipelines, not uniform settlement, organise desert geography and link it to Europe and West Africa. Stated values (not plotted): Algeria gas production (approx.) 100 billion m3 per year (approx.) (source: nijman-2020). Direct labels, not colour alone, identify highlighted places.",
+     "chartNote": "Stated values (not plotted): Algeria gas production (approx.) 100 billion m3 per year (approx.) (source: nijman-2020)."
     }
    ],
    "cards": [
@@ -992,12 +986,12 @@
      ]
     },
     {
-     "question": "Western Sahara's status is presented in this course by:",
+     "question": "Morocco administers most of Western Sahara and claims it, while the Polisario Front claims independence. The United Nations lists the territory as:",
      "options": [
-      "Attributing claims to their holders, with a hatched de facto polygon on the Natural Earth basemap",
-      "Colouring the whole territory as part of Morocco without hatching",
-      "Omitting the territory from locator maps",
-      "Stating one claim as the settled legal status"
+      "Non-self-governing",
+      "Part of Morocco, with sovereignty settled",
+      "Administered by the Polisario Front, coast included",
+      "A member state administered from Rabat"
      ],
      "answerIndex": 0,
      "explanation": "Morocco administers most of Western Sahara and claims it as its southern provinces; the Polisario Front claims independence for the Sahrawi Arab Democratic Republic; the United Nations lists the territory as non-self-governing. The hatched polygon is the basemap de facto polygon for the eastern part, while the coastal strip lies in the Morocco polygon; no United Nations map geometry is used.",
@@ -1083,7 +1077,7 @@
     {
      "id": "nijman-2020",
      "citation": "Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
-     "locator": "Realm and region framework; Africa realms chapters; general regional context only, not post-2020 events or current statistics (no chapter or page locator is recorded)",
+     "locator": "Realm and region framework; Africa realms chapters; general regional context only, not post-2020 events or current statistics",
      "vintage": "2020 edition"
     },
     {
@@ -1431,8 +1425,8 @@
       "Chad": "Chad",
       "Nigeria": "Nigeria"
      },
-     "altText": "Sahel states: southern and desert-edge rainfall values (locator and chart). Highlighted: Senegal, Mali, Burkina Faso, Niger, Chad, Nigeria. Chart values — Southern Sahel rainfall (approx.) 800 mm per year; Desert-edge rainfall (approx.) 200 mm per year. Claim: Highlighted places are locators only: Senegal, Mali, Burkina Faso, Niger, Chad, Nigeria. Charted values are Southern Sahel rainfall (approx.), Desert-edge rainfall (approx.). Context from the text, not drawn: A short, highly variable rainy season defines farming and pastoral strategies across the belt. Chart note: Also stated (not plotted on the chart scale): Rainfall in the drought decades fell by roughly a quarter below earlier decades (approx.; source: giannini-2003). Direct labels, not colour alone, identify highlighted places.",
-     "chartNote": "Also stated (not plotted on the chart scale): Rainfall in the drought decades fell by roughly a quarter below earlier decades (approx.; source: giannini-2003)."
+     "altText": "Sahel states: southern and desert-edge rainfall values (locator and chart). Highlighted: Senegal, Mali, Burkina Faso, Niger, Chad, Nigeria. Chart values — Southern Sahel rainfall (approx.) 800 mm per year; Desert-edge rainfall (approx.) 200 mm per year. Claim: Highlighted places are locators only: Senegal, Mali, Burkina Faso, Niger, Chad, Nigeria. Charted values are Southern Sahel rainfall (approx.), Desert-edge rainfall (approx.). Context from the text, not drawn: A short, highly variable rainy season defines farming and pastoral strategies across the belt. Chart note: Also stated (not plotted on the chart scale): Rainfall in the drought decades fell by roughly a quarter below earlier decades (approx., source: giannini-2003). Direct labels, not colour alone, identify highlighted places.",
+     "chartNote": "Also stated (not plotted on the chart scale): Rainfall in the drought decades fell by roughly a quarter below earlier decades (approx., source: giannini-2003)."
     },
     {
      "id": "sahel-cities-corridors",
@@ -1647,11 +1641,11 @@
      ]
     },
     {
-     "question": "Attributing Sahelian armed violence directly and solely to climate change is best described as:",
+     "question": "Attributing Sahelian armed violence directly to climate change is best described as:",
      "options": [
-      "A claim that livelihood stress alone determines where violence occurs",
+      "A claim that livelihood stress determines where violence occurs and spreads",
       "Too simple, because politics and institutions mediate livelihood stress",
-      "A claim that rainfall recovery by itself restores livelihoods",
+      "A claim that rainfall recovery restores livelihoods",
       "Well supported where rainfall and violence rose together"
      ],
      "answerIndex": 1,
@@ -1724,7 +1718,7 @@
     {
      "id": "nijman-2020",
      "citation": "Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
-     "locator": "Realm and region framework; Africa realms chapters; general regional context only, not post-2020 events or current statistics (no chapter or page locator is recorded)",
+     "locator": "Realm and region framework; Africa realms chapters; general regional context only, not post-2020 events or current statistics",
      "vintage": "2020 edition"
     },
     {
@@ -2382,7 +2376,7 @@
     {
      "id": "nijman-2020",
      "citation": "Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
-     "locator": "Realm and region framework; Africa realms chapters; general regional context only, not post-2020 events or current statistics (no chapter or page locator is recorded)",
+     "locator": "Realm and region framework; Africa realms chapters; general regional context only, not post-2020 events or current statistics",
      "vintage": "2020 edition"
     },
     {
@@ -3029,7 +3023,7 @@
     {
      "id": "nijman-2020",
      "citation": "Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
-     "locator": "Realm and region framework; Africa realms chapters; general regional context only, not post-2020 events or current statistics (no chapter or page locator is recorded)",
+     "locator": "Realm and region framework; Africa realms chapters; general regional context only, not post-2020 events or current statistics",
      "vintage": "2020 edition"
     },
     {
@@ -3330,7 +3324,7 @@
    "maps": [
     {
      "id": "congo-basin-system",
-     "title": "Congo forest-region states: Kinshasa city population — single labelled value, no comparison series (locator and chart)",
+     "title": "Congo forest-region states: Kinshasa city population stated value (locator)",
      "kind": "locator",
      "highlightRegions": [
       "Dem. Rep. Congo",
@@ -3340,21 +3334,14 @@
       "Gabon",
       "Eq. Guinea"
      ],
-     "chartData": [
-      {
-       "label": "Kinshasa city, Degree of Urbanization (approx.)",
-       "value": 10.9,
-       "unit": "million people, city (Degree of Urbanization, 2025)",
-       "sourceRef": "un-wup-2025"
-      }
-     ],
-     "claim": "Highlighted places are locators only: Democratic Republic of the Congo, Republic of the Congo, Central African Republic, Cameroon, Gabon, Equatorial Guinea. Charted values are Kinshasa city, Degree of Urbanization (approx.). This is a single labelled value with no comparison series; do not read bar length as a comparison.",
+     "chartData": [],
+     "claim": "Highlighted places are locators only: Democratic Republic of the Congo, Republic of the Congo, Central African Republic, Cameroon, Gabon, Equatorial Guinea. No chart series is plotted; the values named in the title are stated in the note, not drawn as bars.",
      "sourceRef": "un-wup-2025",
-     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Plotted values: United Nations DESA, Population Division (2025) World Urbanization Prospects 2025. Stated values in chart note: Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Stated values: United Nations DESA, Population Division (2025) World Urbanization Prospects 2025., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
      "license": "Geometry: Natural Earth 110m Admin 0 Countries, public domain; Data (un-wup-2025): CC BY 3.0 IGO; Boundary overlay (dashed schematic lines, hatching and Crimea fill override where in frame): original schematic geometry drawn for this course, no third-party licence.",
      "attribution": "Made with Natural Earth (public domain). Data: United Nations DESA, Population Division (2025) World Urbanization Prospects 2025. Boundary overlay geometry is course-drawn original work. Boundaries and names do not imply endorsement.",
      "projection": "Africa Albers Equal Area (equal-area) (standard parallels and central meridian derived from the highlighted extent, stated in the caption)",
-     "normalization": "Kinshasa is a World Urbanization Prospects 2025 city estimate for 2025; discharge and basin area are approximate geographic magnitudes stated in the chart note, not plotted with population. Single labelled value: no comparison series is charted, so read the label and do not read bar length as a comparison. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and the chart shows labelled values only.",
+     "normalization": "Kinshasa is a World Urbanization Prospects 2025 city estimate for 2025; discharge and basin area are approximate geographic magnitudes stated in the chart note, not plotted with population. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and no chart series is plotted.",
      "classBreaks": "None — no classified quantitative variable",
      "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
@@ -3370,8 +3357,8 @@
       "Gabon": "Gabon",
       "Eq. Guinea": "Equatorial Guinea"
      },
-     "altText": "Congo forest-region states: Kinshasa city population — single labelled value, no comparison series (locator and chart). Highlighted: Democratic Republic of the Congo, Republic of the Congo, Central African Republic, Cameroon, Gabon, Equatorial Guinea. Chart values — Kinshasa city, Degree of Urbanization (approx.) 10.9 million people, city (Degree of Urbanization, 2025). Claim: Highlighted places are locators only: Democratic Republic of the Congo, Republic of the Congo, Central African Republic, Cameroon, Gabon, Equatorial Guinea. Charted values are Kinshasa city, Degree of Urbanization (approx.). This is a single labelled value with no comparison series; do not read bar length as a comparison. Chart note: Also stated (not plotted on the chart scale): Congo discharge and basin area are large by world standards; no dated gauge, averaging period or basin definition is stated here, so no numerical value is given. Direct labels, not colour alone, identify highlighted places.",
-     "chartNote": "Also stated (not plotted on the chart scale): Congo discharge and basin area are large by world standards; no dated gauge, averaging period or basin definition is stated here, so no numerical value is given."
+     "altText": "Congo forest-region states: Kinshasa city population stated value (locator). Highlighted: Democratic Republic of the Congo, Republic of the Congo, Central African Republic, Cameroon, Gabon, Equatorial Guinea. Stated values — Kinshasa city, Degree of Urbanization (approx.) 10.9 million people, city (Degree of Urbanization, 2025) (source: un-wup-2025). Claim: Highlighted places are locators only: Democratic Republic of the Congo, Republic of the Congo, Central African Republic, Cameroon, Gabon, Equatorial Guinea. No chart series is plotted; the values named in the title are stated in the note, not drawn as bars. Stated values (not plotted): Kinshasa city, Degree of Urbanization (approx.) 10.9 million people, city (Degree of Urbanization, 2025) (source: un-wup-2025). Also stated qualitatively: Congo discharge and basin area are large by world standards. Direct labels, not colour alone, identify highlighted places.",
+     "chartNote": "Stated values (not plotted): Kinshasa city, Degree of Urbanization (approx.) 10.9 million people, city (Degree of Urbanization, 2025) (source: un-wup-2025). Also stated qualitatively: Congo discharge and basin area are large by world standards."
     },
     {
      "id": "congo-forest-cover",
@@ -3618,10 +3605,10 @@
     {
      "question": "Carbon payments for standing forest often disappoint locally when:",
      "options": [
-      "Carbon prices guarantee long-term local income",
-      "Payments exceed the opportunity cost of standing forest everywhere",
+      "Carbon prices rise faster than farm incomes",
+      "Payments exceed the opportunity cost of standing forest for most households",
       "Money and consent do not reach the land users who bear the costs",
-      "Monitoring detects every small scattered clearing"
+      "Monitoring detects scattered clearing from satellites"
      ],
      "answerIndex": 2,
      "explanation": "The transfer problem is institutional: who is paid, who consents, and who bears opportunity cost.",
@@ -3659,7 +3646,7 @@
     {
      "id": "nijman-2020",
      "citation": "Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
-     "locator": "Realm and region framework; Africa realms chapters; general regional context only, not post-2020 events or current statistics (no chapter or page locator is recorded)",
+     "locator": "Realm and region framework; Africa realms chapters; general regional context only, not post-2020 events or current statistics",
      "vintage": "2020 edition"
     },
     {
@@ -3965,7 +3952,7 @@
    "maps": [
     {
      "id": "resource-arc",
-     "title": "Middle Africa resource states: DR Congo cobalt output — single labelled value, no comparison series (locator and chart)",
+     "title": "Middle Africa resource states: DR Congo cobalt output stated value (locator)",
      "kind": "locator",
      "highlightRegions": [
       "Dem. Rep. Congo",
@@ -3975,21 +3962,14 @@
       "Cameroon",
       "Zambia"
      ],
-     "chartData": [
-      {
-       "label": "DR Congo cobalt output (approx.)",
-       "value": 170,
-       "unit": "thousand tonnes per year (2023)",
-       "sourceRef": "usgs-mineral-2024"
-      }
-     ],
-     "claim": "Highlighted places are locators only: Democratic Republic of the Congo, Angola, Gabon, Republic of the Congo, Cameroon, Zambia. Charted values are DR Congo cobalt output (approx.). This is a single labelled value with no comparison series; do not read bar length as a comparison. Context from the text, not drawn: Geology plus corridors concentrate extraction, revenue and environmental cost in frontier nodes.",
+     "chartData": [],
+     "claim": "Highlighted places are locators only: Democratic Republic of the Congo, Angola, Gabon, Republic of the Congo, Cameroon, Zambia. No chart series is plotted; the values named in the title are stated in the note, not drawn as bars. Context from the text, not drawn: Geology plus corridors concentrate extraction, revenue and environmental cost in frontier nodes.",
      "sourceRef": "usgs-mineral-2024",
-     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Plotted values: U.S. Geological Survey (2024) Mineral Commodity Summaries 2024. Stated values in chart note: World Bank (2025) World Development Indicators.",
-     "license": "Geometry: Natural Earth 110m Admin 0 Countries, public domain; Data (usgs-mineral-2024): values cited as facts with attribution; Data (world-bank-wdi): CC BY 4.0; Boundary overlay (dashed schematic lines, hatching and Crimea fill override where in frame): original schematic geometry drawn for this course, no third-party licence.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Stated values: U.S. Geological Survey (2024) Mineral Commodity Summaries 2024. Stated values in chart note: World Bank (2025) World Development Indicators.",
+     "license": "Geometry: Natural Earth 110m Admin 0 Countries, public domain; Data (usgs-mineral-2024): public domain (United States government publication); Data (world-bank-wdi): CC BY 4.0; Boundary overlay (dashed schematic lines, hatching and Crimea fill override where in frame): original schematic geometry drawn for this course, no third-party licence.",
      "attribution": "Made with Natural Earth (public domain). Data: U.S. Geological Survey (2024) Mineral Commodity Summaries 2024; World Bank (2025) World Development Indicators. Boundary overlay geometry is course-drawn original work. Boundaries and names do not imply endorsement.",
      "projection": "Africa Albers Equal Area (equal-area) (standard parallels and central meridian derived from the highlighted extent, stated in the caption)",
-     "normalization": "Production annual averages for stated year; forest cover FAO-reported share of land area. Single labelled value: no comparison series is charted, so read the label and do not read bar length as a comparison. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and the chart shows labelled values only. The Gabon forest-cover value in the chart note is the World Bank WDI forest area share of land area for 2023, as charted in the Congo Basin unit.",
+     "normalization": "Production annual averages for stated year; forest cover FAO-reported share of land area. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and no chart series is plotted. The Gabon forest-cover value in the chart note is the World Bank WDI forest area share of land area for 2023, as charted in the Congo Basin unit.",
      "classBreaks": "None — no classified quantitative variable",
      "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
@@ -4006,8 +3986,8 @@
       "Cameroon": "Cameroon",
       "Zambia": "Zambia"
      },
-     "altText": "Middle Africa resource states: DR Congo cobalt output — single labelled value, no comparison series (locator and chart). Highlighted: Democratic Republic of the Congo, Angola, Gabon, Republic of the Congo, Cameroon, Zambia. Chart values — DR Congo cobalt output (approx.) 170 thousand tonnes per year (2023). Claim: Highlighted places are locators only: Democratic Republic of the Congo, Angola, Gabon, Republic of the Congo, Cameroon, Zambia. Charted values are DR Congo cobalt output (approx.). This is a single labelled value with no comparison series; do not read bar length as a comparison. Context from the text, not drawn: Geology plus corridors concentrate extraction, revenue and environmental cost in frontier nodes. Chart note: Also stated (not plotted on the chart scale): Gabon forest cover (approx.) 91 percent of land area (2023) (source: world-bank-wdi). Direct labels, not colour alone, identify highlighted places.",
-     "chartNote": "Also stated (not plotted on the chart scale): Gabon forest cover (approx.) 91 percent of land area (2023) (source: world-bank-wdi)."
+     "altText": "Middle Africa resource states: DR Congo cobalt output stated value (locator). Highlighted: Democratic Republic of the Congo, Angola, Gabon, Republic of the Congo, Cameroon, Zambia. Stated values — DR Congo cobalt output (approx.) 170 thousand tonnes per year (2023) (source: usgs-mineral-2024). Claim: Highlighted places are locators only: Democratic Republic of the Congo, Angola, Gabon, Republic of the Congo, Cameroon, Zambia. No chart series is plotted; the values named in the title are stated in the note, not drawn as bars. Context from the text, not drawn: Geology plus corridors concentrate extraction, revenue and environmental cost in frontier nodes. Stated values (not plotted): DR Congo cobalt output (approx.) 170 thousand tonnes per year (2023) (source: usgs-mineral-2024). Also stated: Gabon forest cover (approx.) 91 percent of land area (2023) (source: world-bank-wdi). Direct labels, not colour alone, identify highlighted places.",
+     "chartNote": "Stated values (not plotted): DR Congo cobalt output (approx.) 170 thousand tonnes per year (2023) (source: usgs-mineral-2024). Also stated: Gabon forest cover (approx.) 91 percent of land area (2023) (source: world-bank-wdi)."
     },
     {
      "id": "corridors-ports",
@@ -4141,7 +4121,7 @@
       "Mines were located beside deep harbours",
       "Bulk minerals require corridors to ports",
       "Copper ore is refined mainly in village workshops",
-      "Workers refused to live near the pits and smelters"
+      "Workers refused to live near the pits"
      ],
      "answerIndex": 1,
      "explanation": "Geology fixes the pit; transport decides profitability and which port captures traffic.",
@@ -4186,9 +4166,9 @@
     {
      "question": "Artisanal cobalt digging is best described as:",
      "options": [
-      "Purely criminal activity with no regional benefits",
-      "Safe formal employment in company mines",
-      "A relic that ended with colonial rule",
+      "Informal work with income but little protection",
+      "Formal employment with hazards in company mines",
+      "Seasonal work that faded after colonial rule",
       "Livelihood, hazard and taxed trade together"
      ],
      "answerIndex": 3,
@@ -4203,10 +4183,10 @@
     {
      "question": "Mineral taxation in eastern Congo is best understood as:",
      "options": [
-      "Irrelevant to armed group financing",
-      "The sole cause of all regional violence",
+      "A minor revenue source for armed groups",
+      "The main cause of regional violence",
       "Aggravating conflict with deeper political roots",
-      "A problem solved by banning all mining"
+      "A problem eased by formalising mineral trade and tax collection"
      ],
      "answerIndex": 2,
      "explanation": "Mineral taxation can finance armed actors within conflicts rooted in politics, land and state absence; the Security Council resolution cited here condemns the M23 offensive in the Kivus.",
@@ -4293,7 +4273,7 @@
     {
      "id": "nijman-2020",
      "citation": "Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
-     "locator": "Realm and region framework; Africa realms chapters; general regional context only, not post-2020 events or current statistics (no chapter or page locator is recorded)",
+     "locator": "Realm and region framework; Africa realms chapters; general regional context only, not post-2020 events or current statistics",
      "vintage": "2020 edition"
     },
     {
@@ -4689,7 +4669,7 @@
      "license": "Geometry: Natural Earth 110m Admin 0 Countries, public domain; Data (ico-coffee-2024): values cited as facts with attribution; Boundary overlay (dashed schematic lines, hatching and Crimea fill override where in frame): original schematic geometry drawn for this course, no third-party licence.",
      "attribution": "Made with Natural Earth (public domain). Data: International Coffee Organization (2024) Coffee Market Report and production statistics. Boundary overlay geometry is course-drawn original work. Boundaries and names do not imply endorsement.",
      "projection": "Africa Albers Equal Area (equal-area) (standard parallels and central meridian derived from the highlighted extent, stated in the caption)",
-     "normalization": "Coffee output is an approximate annual magnitude from ICO 2024 reporting; no coffee season is stated in the cited record. Rural population share is described in prose and is not shaded. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and the chart shows labelled values only. Coffee output values are approximate ICO 2024 reporting magnitudes; the coffee season is not stated in the cited record.",
+     "normalization": "Coffee output is an approximate annual magnitude from ICO 2024 reporting. Rural population share is described in prose and is not shaded. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and the chart shows labelled values only. Coffee output values are approximate ICO 2024 reporting magnitudes.",
      "classBreaks": "None — no classified quantitative variable",
      "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
@@ -4848,8 +4828,8 @@
     {
      "question": "Exclosures restore degraded hillsides by:",
      "options": [
-      "Removing all farming households nearby",
-      "Planting export coffee on every slope",
+      "Moving farming households to valley floors",
+      "Planting export coffee on the slopes",
       "Closing land to grazing and cutting",
       "Diverting rivers across the highlands"
      ],
@@ -4864,10 +4844,10 @@
     {
      "question": "Rwandan land pressure should be related to 1994 violence as:",
      "options": [
-      "Sole mechanical cause of the genocide",
-      "Proof density always produces violence",
+      "A mechanical cause, with land pressure triggering violence",
+      "Density effects that operate wherever farms subdivide",
       "Context, with political organisation decisive",
-      "Irrelevant background with no causal connection"
+      "Background pressure that politics left untouched"
      ],
      "answerIndex": 2,
      "explanation": "Scholars attribute the genocide against the Tutsi to ideology and organisation; land stress is context, not sole cause.",
@@ -4937,7 +4917,7 @@
     {
      "id": "nijman-2020",
      "citation": "Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
-     "locator": "Realm and region framework; Africa realms chapters; general regional context only, not post-2020 events or current statistics (no chapter or page locator is recorded)",
+     "locator": "Realm and region framework; Africa realms chapters; general regional context only, not post-2020 events or current statistics",
      "vintage": "2020 edition"
     },
     {
@@ -5243,7 +5223,7 @@
    "maps": [
     {
      "id": "great-lakes-rift",
-     "title": "Great Lakes states: Lake Victoria area — single labelled value, no comparison series (locator and chart)",
+     "title": "Great Lakes states: Lake Victoria area stated value (locator)",
      "kind": "locator",
      "highlightRegions": [
       "Kenya",
@@ -5253,21 +5233,14 @@
       "Burundi",
       "Dem. Rep. Congo"
      ],
-     "chartData": [
-      {
-       "label": "Lake Victoria area (approx.)",
-       "value": 68800,
-       "unit": "km2",
-       "sourceRef": "balirwa-2003"
-      }
-     ],
-     "claim": "Highlighted places are locators only: Kenya, Uganda, Tanzania, Rwanda, Burundi, Democratic Republic of the Congo. Charted values are Lake Victoria area (approx.). This is a single labelled value with no comparison series; do not read bar length as a comparison. Context from the text, not drawn: Rift geology and lake systems organise fisheries, cities and corridors across borders.",
+     "chartData": [],
+     "claim": "Highlighted places are locators only: Kenya, Uganda, Tanzania, Rwanda, Burundi, Democratic Republic of the Congo. No chart series is plotted; the values named in the title are stated in the note, not drawn as bars. Context from the text, not drawn: Rift geology and lake systems organise fisheries, cities and corridors across borders.",
      "sourceRef": "balirwa-2003",
-     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Plotted values: Balirwa, J. S. et al. (2003) Biodiversity and fishery sustainability in the Lake Victoria basin: an unexpected marriage? BioScience, 53(8), 703–716. Stated values in chart note: Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Stated values: Balirwa, J. S. et al. (2003) Biodiversity and fishery sustainability in the Lake Victoria basin: an unexpected marriage? BioScience, 53(8), 703–716. Stated values in chart note: Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
      "license": "Geometry: Natural Earth 110m Admin 0 Countries, public domain; Data (balirwa-2003): values cited as facts with attribution; Data (nijman-2020): values cited as facts with attribution; Boundary overlay (dashed schematic lines, hatching and Crimea fill override where in frame): original schematic geometry drawn for this course, no third-party licence.",
      "attribution": "Made with Natural Earth (public domain). Data: Balirwa, J. S. et al. (2003) Biodiversity and fishery sustainability in the Lake Victoria basin: an unexpected marriage? BioScience, 53(8), 703–716; Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley. Boundary overlay geometry is course-drawn original work. Boundaries and names do not imply endorsement.",
      "projection": "Africa Albers Equal Area (equal-area) (standard parallels and central meridian derived from the highlighted extent, stated in the caption)",
-     "normalization": "Lake area and depth are approximate geographic measures; population is World Urbanization Prospects 2025 city estimate. Single labelled value: no comparison series is charted, so read the label and do not read bar length as a comparison. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and the chart shows labelled values only.",
+     "normalization": "Lake area and depth are approximate geographic measures; population is World Urbanization Prospects 2025 city estimate. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and no chart series is plotted.",
      "classBreaks": "None — no classified quantitative variable",
      "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
@@ -5284,8 +5257,8 @@
       "Burundi": "Burundi",
       "Dem. Rep. Congo": "Democratic Republic of the Congo"
      },
-     "altText": "Great Lakes states: Lake Victoria area — single labelled value, no comparison series (locator and chart). Highlighted: Kenya, Uganda, Tanzania, Rwanda, Burundi, Democratic Republic of the Congo. Chart values — Lake Victoria area (approx.) 68800 km2. Claim: Highlighted places are locators only: Kenya, Uganda, Tanzania, Rwanda, Burundi, Democratic Republic of the Congo. Charted values are Lake Victoria area (approx.). This is a single labelled value with no comparison series; do not read bar length as a comparison. Context from the text, not drawn: Rift geology and lake systems organise fisheries, cities and corridors across borders. Chart note: Also stated (not plotted on the chart scale): Lake Tanganyika depth (approx.) 1470 metres maximum; Nairobi city, Degree of Urbanization (approx.) 5.3 million people (2024) (source: nijman-2020). Direct labels, not colour alone, identify highlighted places.",
-     "chartNote": "Also stated (not plotted on the chart scale): Lake Tanganyika depth (approx.) 1470 metres maximum; Nairobi city, Degree of Urbanization (approx.) 5.3 million people (2024) (source: nijman-2020)."
+     "altText": "Great Lakes states: Lake Victoria area stated value (locator). Highlighted: Kenya, Uganda, Tanzania, Rwanda, Burundi, Democratic Republic of the Congo. Stated values — Lake Victoria area (approx.) 68800 km2 (source: balirwa-2003). Claim: Highlighted places are locators only: Kenya, Uganda, Tanzania, Rwanda, Burundi, Democratic Republic of the Congo. No chart series is plotted; the values named in the title are stated in the note, not drawn as bars. Context from the text, not drawn: Rift geology and lake systems organise fisheries, cities and corridors across borders. Stated values (not plotted): Lake Victoria area (approx.) 68800 km2 (source: balirwa-2003). Also stated: Lake Tanganyika depth (approx.) 1470 metres maximum; Nairobi city, Degree of Urbanization (approx.) 5.3 million people (2024) (source: nijman-2020). Direct labels, not colour alone, identify highlighted places.",
+     "chartNote": "Stated values (not plotted): Lake Victoria area (approx.) 68800 km2 (source: balirwa-2003). Also stated: Lake Tanganyika depth (approx.) 1470 metres maximum; Nairobi city, Degree of Urbanization (approx.) 5.3 million people (2024) (source: nijman-2020)."
     },
     {
      "id": "corridors-east-africa",
@@ -5452,9 +5425,9 @@
     {
      "question": "Nile perch introduction in Lake Victoria caused:",
      "options": [
-      "Rising water levels across the lake",
-      "Recovery of all native fish stocks",
-      "Closure of the export fishery entirely and permanently",
+      "Rising water levels across the lake and its bays",
+      "Recovery of native fish stocks",
+      "Closure of the export fishery",
       "Collapse of many endemic cichlid species"
      ],
      "answerIndex": 3,
@@ -5573,7 +5546,7 @@
     {
      "id": "nijman-2020",
      "citation": "Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
-     "locator": "Realm and region framework; Africa realms chapters; general regional context only, not post-2020 events or current statistics (no chapter or page locator is recorded)",
+     "locator": "Realm and region framework; Africa realms chapters; general regional context only, not post-2020 events or current statistics",
      "vintage": "2020 edition"
     },
     {
@@ -6066,12 +6039,12 @@
      ]
     },
     {
-     "question": "Somaliland is described in this course as:",
+     "question": "Somaliland is best described as:",
      "options": [
       "A province governed directly from Mogadishu",
       "Administering territory without general recognition",
-      "Territory with no functioning institutions",
-      "An internationally recognised sovereign state"
+      "A federal member state represented in Mogadishu",
+      "An internationally recognised sovereign state and UN member"
      ],
      "answerIndex": 1,
      "explanation": "Somaliland administers territory without general international recognition; it is not an internationally recognised sovereign state, not governed directly from Mogadishu, and not territory with no functioning institutions.",
@@ -6190,7 +6163,7 @@
     {
      "id": "nijman-2020",
      "citation": "Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
-     "locator": "Realm and region framework; Africa realms chapters; general regional context only, not post-2020 events or current statistics (no chapter or page locator is recorded)",
+     "locator": "Realm and region framework; Africa realms chapters; general regional context only, not post-2020 events or current statistics",
      "vintage": "2020 edition"
     },
     {
@@ -6517,11 +6490,11 @@
      ],
      "claim": "Highlighted places are locators only: South Africa, Lesotho, Eswatini, Namibia, Botswana, Zimbabwe, Mozambique. Charted values are Gauteng population (approx.), Johannesburg city, Degree of Urbanization (approx.), Cape Town city, Degree of Urbanization (approx.). Context from the text, not drawn: Mineral geography and apartheid planning jointly shaped a polycentric, unequal urban system.",
      "sourceRef": "un-wpp-2024",
-     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Plotted values: United Nations Department of Economic and Social Affairs, Population Division (2024) World Population Prospects 2024.; United Nations DESA, Population Division (2025) World Urbanization Prospects 2025.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Plotted values: United Nations Department of Economic and Social Affairs, Population Division (2024) World Population Prospects 2024; United Nations DESA, Population Division (2025) World Urbanization Prospects 2025.",
      "license": "Geometry: Natural Earth 110m Admin 0 Countries, public domain; Data (un-wpp-2024): CC BY 3.0 IGO; Data (un-wup-2025): CC BY 3.0 IGO; Boundary overlay (dashed schematic lines, hatching and Crimea fill override where in frame): original schematic geometry drawn for this course, no third-party licence.",
      "attribution": "Made with Natural Earth (public domain). Data: United Nations Department of Economic and Social Affairs, Population Division (2024) World Population Prospects 2024; United Nations DESA, Population Division (2025) World Urbanization Prospects 2025. Boundary overlay geometry is course-drawn original work. Boundaries and names do not imply endorsement.",
      "projection": "Africa Albers Equal Area (equal-area) (standard parallels and central meridian derived from the highlighted extent, stated in the caption)",
-     "normalization": "Provincial and agglomeration populations are modelled estimates for stated year. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and the chart shows labelled values only.",
+     "normalization": "Definitions and years differ as labelled, so bar lengths support scale only, not exact shares or ratios. Provincial and agglomeration populations are modelled estimates for stated year. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and the chart shows labelled values only.",
      "classBreaks": "None — no classified quantitative variable",
      "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
@@ -6543,33 +6516,20 @@
     },
     {
      "id": "south-africa-energy-water",
-     "title": "South Africa: coal share of electricity and derived remainder (locator and chart)",
+     "title": "South Africa: coal share of electricity stated value (locator)",
      "kind": "locator",
      "highlightRegions": [
       "South Africa",
       "Lesotho"
      ],
-     "chartData": [
-      {
-       "label": "Coal share of electricity (approx.)",
-       "value": 80,
-       "unit": "percent (2023)",
-       "sourceRef": "world-bank-wdi"
-      },
-      {
-       "label": "Other electricity sources (derived remainder)",
-       "value": 20,
-       "unit": "percent (2023)",
-       "sourceRef": "world-bank-wdi"
-      }
-     ],
-     "claim": "Highlighted places are locators only: South Africa, Lesotho. Charted values are Coal share of electricity (approx.), Other electricity sources (derived remainder). Context from the text, not drawn: Coal dependence and water scarcity constrain transition and urban growth together.",
+     "chartData": [],
+     "claim": "Highlighted places are locators only: South Africa, Lesotho. No chart series is plotted; the values named in the title are stated in the note, not drawn as bars. Context from the text, not drawn: Coal dependence and water scarcity constrain transition and urban growth together.",
      "sourceRef": "world-bank-wdi",
-     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Plotted values: World Bank (2025) World Development Indicators. Stated values in chart note: Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Stated values: World Bank (2025) World Development Indicators. Stated values in chart note: Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
      "license": "Geometry: Natural Earth 110m Admin 0 Countries, public domain; Data (world-bank-wdi): CC BY 4.0; Data (nijman-2020): values cited as facts with attribution; Boundary overlay (dashed schematic lines, hatching and Crimea fill override where in frame): original schematic geometry drawn for this course, no third-party licence.",
      "attribution": "Made with Natural Earth (public domain). Data: World Bank (2025) World Development Indicators; Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley. Boundary overlay geometry is course-drawn original work. Boundaries and names do not imply endorsement.",
      "projection": "Africa Albers Equal Area (equal-area) (standard parallels and central meridian derived from the highlighted extent, stated in the caption)",
-     "normalization": "Electricity mix and rainfall are national aggregates; regional variation stated in text. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and the chart shows labelled values only.",
+     "normalization": "Electricity mix and rainfall are national aggregates; regional variation stated in text. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and no chart series is plotted.",
      "classBreaks": "None — no classified quantitative variable",
      "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
@@ -6582,8 +6542,8 @@
       "South Africa": "South Africa",
       "Lesotho": "Lesotho"
      },
-     "altText": "South Africa: coal share of electricity and derived remainder (locator and chart). Highlighted: South Africa, Lesotho. Chart values — Coal share of electricity (approx.) 80 percent (2023); Other electricity sources (derived remainder) 20 percent (2023). Claim: Highlighted places are locators only: South Africa, Lesotho. Charted values are Coal share of electricity (approx.), Other electricity sources (derived remainder). Context from the text, not drawn: Coal dependence and water scarcity constrain transition and urban growth together. Chart note: Also stated (not plotted on the chart scale): Mean rainfall (approx.) 450 mm per year national average (source: nijman-2020). Direct labels, not colour alone, identify highlighted places.",
-     "chartNote": "Also stated (not plotted on the chart scale): Mean rainfall (approx.) 450 mm per year national average (source: nijman-2020)."
+     "altText": "South Africa: coal share of electricity stated value (locator). Highlighted: South Africa, Lesotho. Stated values — Coal share of electricity (approx.) 80 percent (2023) (source: world-bank-wdi). Claim: Highlighted places are locators only: South Africa, Lesotho. No chart series is plotted; the values named in the title are stated in the note, not drawn as bars. Context from the text, not drawn: Coal dependence and water scarcity constrain transition and urban growth together. Stated values (not plotted): Coal share of electricity (approx.) 80 percent (2023) (source: world-bank-wdi). Also stated: Mean rainfall (approx.) 450 mm per year national average (source: nijman-2020). Direct labels, not colour alone, identify highlighted places.",
+     "chartNote": "Stated values (not plotted): Coal share of electricity (approx.) 80 percent (2023) (source: world-bank-wdi). Also stated: Mean rainfall (approx.) 450 mm per year national average (source: nijman-2020)."
     }
    ],
    "cards": [
@@ -6712,9 +6672,9 @@
      "question": "Load shedding created a two-tier reliability map because:",
      "options": [
       "Grid capacity grew fastest in townships",
-      "Coal plants supplied only rural regional districts",
+      "Coal plants supplied rural districts first",
       "Wealthier users bought solar and batteries",
-      "Blackouts affected only mining towns"
+      "Blackouts fell mainly on mining towns"
      ],
      "answerIndex": 2,
      "explanation": "Households and firms that could afford backup power escaped the worst of scheduled blackouts.",
@@ -6815,7 +6775,7 @@
     {
      "id": "nijman-2020",
      "citation": "Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
-     "locator": "Realm and region framework; Africa realms chapters; general regional context only, not post-2020 events or current statistics (no chapter or page locator is recorded)",
+     "locator": "Realm and region framework; Africa realms chapters; general regional context only, not post-2020 events or current statistics",
      "vintage": "2020 edition"
     },
     {
@@ -7350,9 +7310,9 @@
      "question": "Community conservancies attempt to reconcile wildlife with livelihoods by:",
      "options": [
       "Sharing tourism revenue and decision-making locally",
-      "Removing all livestock from conservation areas",
-      "Fencing national parks against every resident",
-      "Banning photographic tourism in favour of commercial mining"
+      "Moving livestock out of conservation areas",
+      "Fencing national parks against nearby residents",
+      "Replacing photographic tourism with commercial mining"
      ],
      "answerIndex": 0,
      "explanation": "Results vary with tenure and governance; crop and livestock damage remains a local cost.",
@@ -7381,9 +7341,9 @@
     {
      "question": "San land claims in Botswana and Namibia arise mainly because:",
      "options": [
-      "San communities arrived only after independence",
-      "Cattle pastoralism never used Kalahari water",
-      "Mining towns displaced every San settlement",
+      "San communities arrived after independence from Britain",
+      "Cattle pastoralism avoided Kalahari water points",
+      "Mining towns displaced San settlements",
       "Fencing and conservation reorganised ancestral access"
      ],
      "answerIndex": 3,
@@ -7437,7 +7397,7 @@
     {
      "id": "nijman-2020",
      "citation": "Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
-     "locator": "Realm and region framework; Africa realms chapters; general regional context only, not post-2020 events or current statistics (no chapter or page locator is recorded)",
+     "locator": "Realm and region framework; Africa realms chapters; general regional context only, not post-2020 events or current statistics",
      "vintage": "2020 edition"
     },
     {

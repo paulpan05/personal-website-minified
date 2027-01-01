@@ -36,7 +36,7 @@
     },
     {
      "heading": "Latitude, longitude, and the degree trap",
-     "body": "Latitude and longitude are angles, and angles are not distances. One degree of latitude is roughly 111 kilometres everywhere, but one degree of longitude shrinks with the cosine of latitude: about 111 kilometres at the equator, about 96 kilometres in Cairo near 30 degrees north, and about 57 kilometres in Stockholm near 59 degrees north. Treating degrees as if they were square units therefore stretches east-west distances at high latitudes and corrupts any area, buffer, or density computed directly from them. Analysis therefore needs either a projected coordinate system with metre units chosen for the study area or ellipsoidal/geodesic calculations that work correctly from geographic coordinates; storage and exchange commonly stay in WGS84 latitude and longitude. Treating degrees as square units is the error, not using geographic coordinates as such. The order of the pair also matters: most geographic data formats write longitude first, then latitude, matching x then y, while many human conventions say latitude first. Swapping them can move a point silently: Nairobi at 1.29 degrees south, 36.82 degrees east, read as latitude 36.82, longitude minus 1.29, plots in the western Mediterranean with no error message. Some swaps are caught because a longitude above 90 degrees cannot be a latitude — Jakarta's 106.85 degrees east, swapped, is invalid — which is why range checks catch only some axis-order errors.",
+     "body": "Latitude and longitude are angles, and angles are not distances. One degree of latitude is roughly 111 kilometres everywhere, but one degree of longitude shrinks with the cosine of latitude: about 111 kilometres at the equator, about 96 kilometres in Cairo near 30 degrees north, and about 57 kilometres in Stockholm near 59 degrees north. Treating degrees as if they were square units therefore stretches east-west distances at high latitudes and corrupts any area, buffer, or density computed directly from them. Analysis therefore needs either a projected coordinate system with metre units chosen for the study area or ellipsoidal/geodesic calculations that work correctly from geographic coordinates; storage and exchange commonly stay in WGS84 latitude and longitude. Treating degrees as square units is the error, not using geographic coordinates as such. The order of the pair also matters: many GIS storage formats write longitude first, then latitude, matching x then y, while some CRS definitions declare latitude-first axis order and many human conventions say latitude first; the format and CRS authority, not habit, decide. Swapping them can move a point silently: Nairobi at 1.29 degrees south, 36.82 degrees east, read as latitude 36.82, longitude minus 1.29, plots in the western Mediterranean with no error message. Some swaps are caught because a longitude above 90 degrees cannot be a latitude — Jakarta's 106.85 degrees east, swapped, is invalid — which is why range checks catch only some axis-order errors.",
      "sourceRefs": [
       "slocum2023",
       "longley2015"
@@ -52,7 +52,7 @@
     },
     {
      "heading": "Reading metadata before trusting coordinates",
-     "body": "A coordinate pair without metadata is only two numbers. Before using any dataset, read its coordinate reference system: datum, ellipsoid, projection and parameters if projected, units, axis order, and epoch if given. In practice this is recorded as an EPSG code, such as EPSG:4326 for WGS84 latitude-longitude, or as a well-known text string. The checks are cheap and decisive. Plot the data against a known coastline. Confirm that a known city falls where it should: Nairobi near 1.29 degrees south, 36.82 degrees east; Jakarta near 6.2 degrees south, 106.85 degrees east. Check the numeric ranges: projected metres are usually hundreds of thousands, while degrees are under 180. If a layer of Peruvian districts plots at far southern latitudes, suspect swapped latitude and longitude; if it collapses near 0 degrees, 0 degrees in the Atlantic, suspect coordinates read in the wrong units or projection. Either way, check the coordinate handling before suspecting the data: a datum shift alone moves points by metres to hundreds of metres, not across an ocean. Reprojection, done explicitly with a tool such as PROJ through QGIS or Python, is a transformation with a stated source and target; merely relabelling a layer's coordinate system changes nothing but the label.",
+     "body": "A coordinate pair without metadata is only two numbers. Before using any dataset, read its coordinate reference system: datum, ellipsoid, projection and parameters if projected, units, axis order, and epoch if given. In practice this is recorded as an EPSG code, such as EPSG:4326 for WGS84 latitude-longitude, or as a well-known text string. The checks are cheap and decisive. Plot the data against a known coastline. Confirm that a known city falls where it should: Nairobi near 1.29 degrees south, 36.82 degrees east; Jakarta near 6.2 degrees south, 106.85 degrees east. Check the numeric ranges: projected metres are usually hundreds of thousands, while longitude degrees lie within the inclusive range −180 to 180 and latitude within −90 to 90. If a layer of Peruvian districts plots at far southern latitudes, suspect swapped latitude and longitude; if it collapses near 0 degrees, 0 degrees in the Atlantic, suspect coordinates read in the wrong units or projection. Either way, check the coordinate handling before suspecting the data: a datum shift alone moves points by metres to hundreds of metres, not across an ocean. Reprojection, done explicitly with a tool such as PROJ through QGIS or Python, is a transformation with a stated source and target; merely relabelling a layer's coordinate system changes nothing but the label.",
      "sourceRefs": [
       "longley2015",
       "slocum2023"
@@ -151,7 +151,7 @@
       "Egypt"
      ],
      "chartData": [],
-     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Join: each highlightRegions value resolves by exact string through the course region-alias table, then against basemap name, long name, ISO, continent, region, or subregion fields, then the course point-locator table; no match is a specification error to fix, never a silent omission.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Highlighted countries are named in the title, claim, and alt text.",
      "sourceRef": "natural-earth",
      "license": "Public domain (Natural Earth) basemap; dashed overlay lines and Crimea fill override are course-drawn original schematic geometry carrying no third-party licence and no open licence, so reuse beyond this course requires the publisher's permission",
      "attribution": "Made with Natural Earth. Boundaries and names shown do not imply official endorsement or acceptance.",
@@ -198,7 +198,7 @@
      "license": "Original teaching values/diagram — no third-party data reproduced; method after Slocum et al. (2023); no open licence is granted for the original diagram itself, so reuse beyond this course requires the publisher's permission.",
      "attribution": "Original worked example; method after Slocum et al. (2023).",
      "projection": "Not applicable: chart",
-     "normalization": "Computed as 111.32 x cos(latitude) km",
+     "normalization": "Computed as 111.3 x cos(latitude) km",
      "classBreaks": "No class breaks: continuous computed values",
      "claim": "Degrees are angles, not equal distances: use a suitable projected system or geodesic calculation, not degree arithmetic.",
      "boundaryPolicy": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
@@ -308,7 +308,7 @@
      ]
     },
     {
-     "question": "The longitude-length chart shows one degree of longitude is shorter in Stockholm than in Cairo. Which comparison does the chart itself support?",
+     "question": "Using the chart of longitude-degree length by latitude, which comparison is correct?",
      "options": [
       "Longitude degrees shrink as latitude increases",
       "Longitude degrees grow as latitude increases",
@@ -380,7 +380,7 @@
       "Geographic coordinates measured in degrees"
      ],
      "answerIndex": 2,
-     "explanation": "Degree values stay under 180; hundreds of thousands indicate linear units.",
+     "explanation": "Longitude degrees lie within −180 to 180 inclusive and latitude within −90 to 90; hundreds of thousands indicate linear units.",
      "claimRef": "datums-coordinate-systems-and-map-projections:reading-metadata-before-trusting-coordinates",
      "sourceRefs": [
       "longley2015",
@@ -407,7 +407,7 @@
      "question": "What is the cheapest sanity check on a new spatial dataset?",
      "options": [
       "Trust the filename to state the datum and axis order",
-      "Open it only after finishing the analysis",
+      "Open it only after finishing the full analysis",
       "Assume degrees mean the WGS84 datum",
       "Plot it against a known coastline and city"
      ],
@@ -422,7 +422,7 @@
    ],
    "practice": [
     {
-     "prompt": "Compute the length in kilometres of one degree of longitude at latitude 36.8 degrees (near Nairobi's longitude spacing is not needed; use the formula 111.32 x cos(latitude)). State the unit.",
+     "prompt": "Compute the length in kilometres of one degree of longitude at latitude 36.8 degrees (near Nairobi's longitude spacing is not needed; use the formula 111.3 x cos(latitude)). State the unit.",
      "kind": "deterministic",
      "checkerSpec": {
       "language": "Python",
@@ -432,10 +432,10 @@
       ],
       "expected": 89.1,
       "tolerance": 0.5,
-      "checkerCode": "import math\ndef check(v):\n    return abs(v-111.32*math.cos(math.radians(36.8)))<0.5"
+      "checkerCode": "import math\ndef check(v):\n    return abs(v-111.3*math.cos(math.radians(36.8)))<0.5"
      },
      "rubric": "Full credit when the checker passes within tolerance and the learner states the unit, denominator, or projection assumption named in the prompt.",
-     "modelAnswer": "111.32 x cos(36.8 deg) is about 89.1 km.",
+     "modelAnswer": "111.3 x cos(36.8 deg) is about 89.1 km.",
      "sourceRefs": [
       "slocum2023"
      ]
@@ -468,7 +468,7 @@
    ],
    "code": {
     "language": "Python",
-    "snippet": "import math\n\ndef lon_degree_km(lat_deg):\n    return 111.32 * math.cos(math.radians(lat_deg))\n\nfor name, lat in [('Equator',0),('Cairo',30),('Stockholm',59)]:\n    print(name, round(lon_degree_km(lat),1), 'km per degree of longitude')",
+    "snippet": "import math\n\ndef lon_degree_km(lat_deg):\n    return 111.3 * math.cos(math.radians(lat_deg))\n\nfor name, lat in [('Equator',0),('Cairo',30),('Stockholm',59)]:\n    print(name, round(lon_degree_km(lat),1), 'km per degree of longitude')",
     "sourceRefs": [
      "slocum2023"
     ]
@@ -540,7 +540,7 @@
        "heading": "Length of one degree of longitude by latitude",
        "bullets": [
         "Degrees are angles, not equal distances: use a suitable projected system or geodesic calculation, not degree arithmetic.",
-        "Projection: Not applicable: chart. Normalization: Computed as 111.32 x cos(latitude) km."
+        "Projection: Not applicable: chart. Normalization: Computed as 111.3 x cos(latitude) km."
        ],
        "mapRef": "u1-lon-length"
       },
@@ -627,7 +627,7 @@
        "heading": "Length of one degree of longitude by latitude",
        "bullets": [
         "Degrees are angles, not equal distances: use a suitable projected system or geodesic calculation, not degree arithmetic.",
-        "Projection: Not applicable: chart. Normalization: Computed as 111.32 x cos(latitude) km."
+        "Projection: Not applicable: chart. Normalization: Computed as 111.3 x cos(latitude) km."
        ],
        "mapRef": "u1-lon-length"
       },
@@ -797,7 +797,7 @@
       "Australia"
      ],
      "chartData": [],
-     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Join: each highlightRegions value resolves by exact string through the course region-alias table, then against basemap name, long name, ISO, continent, region, or subregion fields, then the course point-locator table; no match is a specification error to fix, never a silent omission.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Highlighted countries are named in the title, claim, and alt text.",
      "sourceRef": "natural-earth",
      "license": "Public domain (Natural Earth) basemap; dashed overlay lines and Crimea fill override are course-drawn original schematic geometry carrying no third-party licence and no open licence, so reuse beyond this course requires the publisher's permission",
      "attribution": "Made with Natural Earth. Boundaries and names shown do not imply official endorsement or acceptance.",
@@ -1326,7 +1326,7 @@
    "study": [
     {
      "heading": "Visual hierarchy: figure and ground",
-     "body": "Every map has a figure, the subject, and a ground, everything else. Readers should identify the subject within seconds. Hierarchy is built from contrast: the thematic layer gets the strongest colour, weight, or value difference, while the basemap recedes into pale greys and thin lines. When everything shouts, nothing is heard; a common failure is a saturated satellite image or a full-colour road basemap under a delicate choropleth, forcing the data to compete with its own background. The test is simple: squint, or shrink the map to thumbnail size. If the pattern of the data survives and the basemap becomes texture, hierarchy works. If roads and labels survive and the data vanishes, invert the emphasis. Hierarchy also operates within the thematic layer: the highest class or the highlighted district, say one province of Mozambique in a national malaria map, should be findable before its neighbours.",
+     "body": "Every map has a figure, the subject, and a ground, everything else. Readers should identify the subject within seconds. Hierarchy is built from contrast: the thematic layer gets the strongest colour, weight, or value difference, while the basemap recedes into pale greys and thin lines. When everything shouts, nothing is heard; a common failure is a saturated satellite image or a full-colour road basemap under a delicate choropleth, forcing the data to compete with its own background. The test is simple: squint, or shrink the map to thumbnail size. If the pattern of the data survives and the basemap becomes texture, hierarchy works. If roads and labels survive and the data vanish, invert the emphasis. Hierarchy also operates within the thematic layer: the highest class or the highlighted district, say one province of Mozambique in a national malaria map, should be findable before its neighbours.",
      "sourceRefs": [
       "brewer2016",
       "maceachren1995"
@@ -1334,7 +1334,7 @@
     },
     {
      "heading": "Typography and label placement",
-     "body": "Labels are data. Type size should follow feature importance, so capitals outrank towns and oceans are letter-spaced across their extent. Labels must not collide with each other or sit ambiguously between two features; a name placed between two rivers in the Mekong delta will be attached to the wrong one by half your readers. Conventions help: river names follow the curve of the river, area names sit inside their areas where space allows, and point labels sit offset in a consistent direction with a subtle halo where they cross linework. Sans-serif faces generally survive small sizes and screens better than serif faces. Avoid rotated labels beyond gentle angles, avoid all-caps for long names, and never let software auto-labelling ship unchecked: automated placement is a first draft, and the cartographer's job is to fix the collisions it creates, especially where scripts differ, as on bilingual maps in Morocco or Malaysia.",
+     "body": "Labels are data. Type size should follow feature importance, so capitals outrank towns and oceans are letter-spaced across their extent. Labels must not collide with each other or sit ambiguously between two features; a name placed between two rivers in the Mekong delta can be attached to the wrong one by readers. Conventions help: river names follow the curve of the river, area names sit inside their areas where space allows, and point labels sit offset in a consistent direction with a subtle halo where they cross linework. Sans-serif faces generally survive small sizes and screens better than serif faces. Avoid rotated labels beyond gentle angles, avoid all-caps for long names, and never let software auto-labelling ship unchecked: automated placement is a first draft, and the cartographer's job is to fix the collisions it creates, especially where scripts differ, as on bilingual maps in Morocco or Malaysia.",
      "sourceRefs": [
       "brewer2016",
       "slocum2023"
@@ -1614,10 +1614,10 @@
     {
      "question": "What should a reader identify first on a thematic map?",
      "options": [
-      "The road network drawn in the basemap",
-      "The software logo placed in the corner",
+      "The title and subtitle of the map layout",
+      "The basemap road network drawn beneath the data",
       "The data pattern the map is arguing about",
-      "The decorative border around the map frame"
+      "The legend symbols and their class labels"
      ],
      "answerIndex": 2,
      "explanation": "Hierarchy makes the figure, the data, read before the ground.",
@@ -1647,8 +1647,8 @@
      "question": "Why is a scale bar misleading on a world thematic map?",
      "options": [
       "World maps need no spatial reference beyond the graticule",
-      "Scale bars assume one scale for the whole map sheet",
-      "Readers cannot convert kilometres to miles reliably",
+      "The graticule already gives exact ground distances",
+      "Scale bars belong only on topographic map sheets",
       "Scale varies across the map, so one bar lies"
      ],
      "answerIndex": 3,
@@ -1710,7 +1710,7 @@
     {
      "question": "Why put source and projection on the map itself?",
      "options": [
-      "Sources are easier to verify in small grey type",
+      "Sources verify more easily in small grey type",
       "Projection names satisfy cartographic convention",
       "Legends cannot hold that much information",
       "Maps get copied away from their articles"
@@ -1727,8 +1727,8 @@
      "question": "What does the thumbnail test check in map design?",
      "options": [
       "Whether labels use the correct national script",
+      "Whether labels remain legible at final size",
       "Whether colours match the institutional palette",
-      "Whether the file size is small enough to email",
       "Whether the data pattern survives at small size"
      ],
      "answerIndex": 3,
@@ -2015,14 +2015,14 @@
     },
     {
      "heading": "Colour-vision safety is a design requirement",
-     "body": "Roughly one in twelve men and one in two hundred women have some form of colour-vision deficiency, most commonly red-green confusion. A red-green diverging scheme, still the default in much software, is unreadable as intended for those readers: the two poles collapse toward similar browns. Safe practice is well established. Use colourblind-safe palettes, such as blue-orange diverging schemes or ColorBrewer schemes marked colourblind-safe. Encode order in lightness as well as hue, so the sequence reads even when hue is lost. Add redundant encoding where categories matter: direct labels, patterns, or symbols alongside colour. Then test with a colour-vision simulator before publishing, the same way you would proofread text. A map of dengue risk in Vietnam or drought in Somalia that only works for full colour vision has excluded part of its audience by design choice, not by necessity.",
+     "body": "In commonly studied populations roughly one in twelve men and one in two hundred women have some form of colour-vision deficiency, with rates varying by population and deficiency type, most commonly red-green confusion. A red-green diverging scheme, still shipped as a default in some software, is unreadable as intended for those readers: the two poles collapse toward similar browns. Safe practice is well established. Use colourblind-safe palettes, such as blue-orange diverging schemes or ColorBrewer schemes marked colourblind-safe. Encode order in lightness as well as hue, so the sequence reads even when hue is lost. Add redundant encoding where categories matter: direct labels, patterns, or symbols alongside colour. Then test with a colour-vision simulator before publishing, the same way you would proofread text. A map of dengue risk in Vietnam or drought in Somalia that only works for full colour vision has excluded part of its audience by design choice, not by necessity.",
      "sourceRefs": [
       "brewer2016"
      ]
     },
     {
      "heading": "Visual variables beyond colour",
-     "body": "Colour is one of several visual variables cartographers control: size, shape, orientation, texture or pattern, and value or lightness. Each suits different data. Size suits quantities at points, as in proportional symbols for city populations from Lagos to Dhaka. Shape and hue suit categories, such as types of health facility. Pattern can rescue categorical maps in print or for colour-vision safety, though dense patterns create moire effects on screens. Orientation suits direction, such as wind or current arrows in the Mozambique Channel. The discipline is to spend variables deliberately: one variable per data dimension, no decoration that looks like data. A drop shadow, a 3-D extrusion, or a gradient fill on a choropleth all imply quantity or relief that the data do not contain, and readers will try to read them.",
+     "body": "Colour is one of several visual variables cartographers control: size, shape, orientation, texture or pattern, and value or lightness. Each suits different data. Size suits quantities at points, as in proportional symbols for city populations from Lagos to Dhaka. Shape and hue suit categories, such as types of health facility. Pattern can rescue categorical maps in print or for colour-vision safety, though dense patterns create moiré effects on screens. Orientation suits direction, such as wind or current arrows in the Mozambique Channel. The discipline is to spend variables deliberately: one variable per data dimension, no decoration that looks like data. A drop shadow, a 3-D extrusion, or a gradient fill on a choropleth all imply quantity or relief that the data do not contain, and readers will try to read them.",
      "sourceRefs": [
       "maceachren1995",
       "brewer2016"
@@ -2038,7 +2038,7 @@
     },
     {
      "heading": "Worked example: fixing a red-green drought map",
-     "body": "A drought map of Somalia shades districts from green for normal rainfall to red for severe deficit. For readers with red-green colour-vision deficiency the two ends of the scale collapse, and the districts most in need become indistinguishable from those coping. The fix keeps the data and changes the encoding: a blue-to-orange diverging scheme centred on normal rainfall, lightness stepping away from the centre in both directions, and direct labels on the worst-affected districts. The design must then be checked, not assumed: run a colour-vision simulator for deuteranopia and inspect a greyscale print, because a symmetric diverging palette can give opposite anomalies the same lightness, so deficit and surplus may not separate by lightness alone — the direct labels carry the direction if they do not. The map now says the same thing to every reader, which is the minimum standard for public information. The same reasoning applies to print: a palette that separates classes on screen may merge under office lighting or on recycled paper, so proofing at final size and medium is part of the method, not a finishing touch. Where a category carries operational meaning, such as a district crossing a response threshold, a label or outline should mark it directly rather than leaving the distinction to colour alone.",
+     "body": "A drought map of Somalia shades districts by signed rainfall anomaly from green (surplus) through a neutral normal to red (severe deficit) — a diverging scheme that is only appropriate where both surplus and deficit sides exist; a deficit-only variable needs a sequential scheme. For readers with red-green colour-vision deficiency the two ends of the scale collapse, and the districts most in need become indistinguishable from those coping. The fix keeps the data and changes the encoding: a blue-to-orange diverging scheme centred on normal rainfall, lightness stepping away from the centre in both directions, and direct labels on the worst-affected districts. The design must then be checked, not assumed: run a colour-vision simulator for deuteranopia and inspect a greyscale print, because a symmetric diverging palette can give opposite anomalies the same lightness, so deficit and surplus may not separate by lightness alone — the direct labels carry the direction if they do not. The map now says the same thing to every reader, which is the minimum standard for public information. The same reasoning applies to print: a palette that separates classes on screen may merge under office lighting or on recycled paper, so proofing at final size and medium is part of the method, not a finishing touch. Where a category carries operational meaning, such as a district crossing a response threshold, a label or outline should mark it directly rather than leaving the distinction to colour alone.",
      "sourceRefs": [
       "brewer2016",
       "slocum2023"
@@ -2157,7 +2157,7 @@
       "brewer2016",
       "slocum2023"
      ],
-     "altText": "Sequential scheme: schematic rainfall gradient, Sahel to Guinea coast. A sequential scheme steps light to dark as schematic rainfall rises from the Sahel toward the Guinea coast; real rainfall varies within every country, so country fills would falsely imply uniformity. Chart values: Northern Sahel band: 200 mm per year (schematic); Southern Sahel band: 600 mm per year (schematic); Savanna band: 1000 mm per year (schematic); Guinea coast band: 1600 mm per year (schematic).",
+     "altText": "Sequential scheme: schematic rainfall gradient, Sahel to Guinea coast. A sequential scheme steps light to dark as schematic rainfall rises from the Sahel toward the Guinea coast; real rainfall varies within every country, so country fills would falsely imply uniformity. Chart values: Northern Sahel band: 200 mm per year; Southern Sahel band: 600 mm per year; Savanna band: 1000 mm per year; Guinea coast band: 1600 mm per year.",
      "accessibility": "All chart values are labelled directly in the alt text; no information is carried by colour alone. Where units differ, values are shown in separate labelled panels and bar lengths are not comparable.",
      "chartNote": "Schematic teaching bands only; for a real rainfall map use a named gridded dataset with variable, years, and resolution stated."
     },
@@ -2202,7 +2202,7 @@
      "classBreaks": "Class breaks in degC (lower bound included, upper excluded except top class): [-1.25,-0.75), [-0.75,-0.25), [-0.25,+0.25) neutral centre containing zero, [+0.25,+0.75), [+0.75,+1.25]",
      "claim": "A neutral centre class containing zero marks the meaningful divide between cooler and warmer anomalies relative to the stated 1991-2020 baseline.",
      "boundaryPolicy": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
-     "altText": "Diverging scheme: temperature anomaly around a zero centre. A neutral centre marks the meaningful zero between cooler and warmer. Chart values: -1.0 degC: -1.0 degC anomaly; -0.5 degC: -0.5 degC anomaly; 0 degC: 0.0 degC anomaly; +0.5 degC: 0.5 degC anomaly; +1.0 degC: 1.0 degC anomaly. Anomalies are relative to a 1991-2020 baseline; the neutral centre class is -0.25 to +0.25 degC and contains zero.",
+     "altText": "Diverging scheme: temperature anomaly around a zero centre. A neutral centre marks the meaningful zero between cooler and warmer. Chart values: -1.0 degC: -1.0 degC anomaly; -0.5 degC: -0.5 degC anomaly; 0 degC: 0.0 degC anomaly; +0.5 degC: 0.5 degC anomaly; +1.0 degC: 1.0 degC anomaly.",
      "accessibility": "All chart values are labelled directly in the alt text; no information is carried by colour alone. Where units differ, values are shown in separate labelled panels and bar lengths are not comparable.",
      "sourceRefs": [
       "brewer2016"
@@ -2374,7 +2374,7 @@
      "question": "Encoding order in lightness as well as hue achieves what?",
      "options": [
       "Categories become easier to name in the legend",
-      "Class boundaries become equal-interval by design",
+      "Hue differences become larger at small map sizes",
       "Hue differences become larger at small sizes",
       "The sequence survives hue loss and poor printing"
      ],
@@ -2407,7 +2407,7 @@
      "options": [
       "Implies quantity or relief the data lack",
       "Forces the legend to list every district",
-      "Exaggerates large districts over small ones",
+      "Exaggerates large districts over small districts",
       "Shifts class breaks toward the data mean"
      ],
      "answerIndex": 0,
@@ -2529,8 +2529,8 @@
       {
        "heading": "Colour-vision safety is a design requirement",
        "bullets": [
-        "Roughly one in twelve men and one in two hundred women have some form of colour-vision deficiency, most commonly red-green confusion.",
-        "A red-green diverging scheme, still the default in much software, is unreadable as intended for those readers: the two poles collapse toward similar browns."
+        "In commonly studied populations roughly one in twelve men and one in two hundred women have some form of colour-vision deficiency, with rates varying by population and deficiency type, most commonly red-green confusion.",
+        "A red-green diverging scheme, still shipped as a default in some software, is unreadable as intended for those readers: the two poles collapse toward similar browns."
        ]
       },
       {
@@ -2588,8 +2588,8 @@
       {
        "heading": "Colour-vision safety is a design requirement",
        "bullets": [
-        "Roughly one in twelve men and one in two hundred women have some form of colour-vision deficiency, most commonly red-green confusion.",
-        "A red-green diverging scheme, still the default in much software, is unreadable as intended for those readers: the two poles collapse toward similar browns."
+        "In commonly studied populations roughly one in twelve men and one in two hundred women have some form of colour-vision deficiency, with rates varying by population and deficiency type, most commonly red-green confusion.",
+        "A red-green diverging scheme, still shipped as a default in some software, is unreadable as intended for those readers: the two poles collapse toward similar browns."
        ]
       },
       {
@@ -2609,7 +2609,7 @@
       {
        "heading": "Worked example: fixing a red-green drought map",
        "bullets": [
-        "A drought map of Somalia shades districts from green for normal rainfall to red for severe deficit.",
+        "A drought map of Somalia shades districts by signed rainfall anomaly from green (surplus) through a neutral normal to red (severe deficit) — a diverging scheme that is only appropriate where both surplus and deficit sides exist; a deficit-only variable needs a sequential scheme.",
         "For readers with red-green colour-vision deficiency the two ends of the scale collapse, and the districts most in need become indistinguishable from those coping."
        ]
       },
@@ -2704,14 +2704,14 @@
     },
     {
      "heading": "Equal area, and the visual weight of large polygons",
-     "body": "Choropleths give visual weight in proportion to polygon area, not population. Large, sparsely populated regions, the Sahara states, Siberia, the Australian interior, dominate the page while dense cities shrink to dots. Two defences exist. First, use an equal-area projection so polygon areas are at least truthful; a Web Mercator choropleth compounds the problem by inflating high latitudes. Second, when the argument is about people rather than land, consider a cartogram or tile-grid map that sizes units by population, accepting distorted shapes in exchange for honest visual weight, a trade examined in the next unit. At minimum, the cartographer should notice the imbalance and ask whether the reader's eye is being led by land area when the claim concerns people. A population-weighted view of election results or disease burden often reverses the impression left by the land-area map.",
+     "body": "Choropleths give visual weight in proportion to polygon area, not population. Large, sparsely populated regions, the Sahara states, Siberia, the Australian interior, dominate the page while dense cities shrink to dots. Two defences exist. First, use an equal-area projection so polygon areas are at least truthful; a Web Mercator choropleth compounds the problem by inflating high latitudes. Second, when the argument is about people rather than land, consider a population cartogram, which sizes units by population, or an equal-weight tile-grid map, which gives each unit one equal tile regardless of population (a multi-tile variant can allocate tiles in proportion to population, but that is a different design and must be stated); each trades distorted or schematic shapes for a stated visual weight, a trade examined in the next unit. At minimum, the cartographer should notice the imbalance and ask whether the reader's eye is being led by land area when the claim concerns people. A population-weighted view of election results or disease burden often reverses the impression left by the land-area map.",
      "sourceRefs": [
       "slocum2023"
      ]
     },
     {
      "heading": "Worked reading: one dataset, three maps",
-     "body": "Take a teaching dataset of clinic visits by district. Map one shades raw visit counts: the capital district and the largest rural district glow darkest, and the map mostly reports where people and land are. Map two shades visits per 1,000 residents with quantile breaks: in a hypothetical three-year version of that example, a band of remote districts rises to the top class, but their rates rest on small populations and the top class spans a wide range. Map three shades the same rate with manual breaks at service-planning thresholds, pools three years to stabilise small districts, and notes the denominator in the subtitle. Map three is the better evidence of the three, but it is not sufficient on its own for deciding where to add clinics: allocation also needs unmet need, travel access, existing capacity, and staffing. Maps one and two use the same single-year data; map three pools three years, so the observation window and the estimate change as well as the normalization, breaks, and stability handling. Reading any published choropleth means asking the three questions in order: divided by what, broken where, and aggregated into which units. The five teaching districts in the accompanying chart (12, 18, 19, 41 and 44 per 1,000) show the mechanism numerically: three equal-interval classes, [12, 22.67), [22.67, 33.33) and [33.33, 44] (lower bound included, upper excluded except the top class), put three districts in the palest class, none in the middle class and two in the darkest, while a rank grouping (low A and B, middle C, high D and E) spreads the same five values across all three classes — same data, different visual story, which is why breaks are stated on the map.",
+     "body": "Take a teaching dataset of clinic visits by district. In this hypothetical teaching example, map one shades raw visit counts for a single year: the most populous districts glow darkest, and the map mostly reports where people are. Map two shades visits per 1,000 residents for the same single year with quantile breaks: small-population districts can reach the top class on unstable rates, and the top class can span a wide range while middle classes split trivial differences. Map three shades the same rate with manual breaks at service-planning thresholds, pools three years to stabilise small districts, and notes the denominator in the subtitle. Map three is the better evidence of the three, but it is not sufficient on its own for deciding where to add clinics: allocation also needs unmet need, travel access, existing capacity, and staffing. Maps one and two use the same single-year data; map three pools three years, so the observation window and the estimate change as well as the normalization, breaks, and stability handling. Reading any published choropleth means asking the three questions in order: divided by what, broken where, and aggregated into which units. The five teaching districts in the accompanying chart (12, 18, 19, 41 and 44 per 1,000) show the mechanism numerically: three equal-interval classes, [12, 22.67), [22.67, 33.33) and [33.33, 44] (lower bound included, upper excluded except the top class), put three districts in the palest class, none in the middle class and two in the darkest, while a rank grouping (low A and B, middle C, high D and E) spreads the same five values across all three classes — same data, different visual story, which is why breaks are stated on the map.",
      "sourceRefs": [
       "slocum2023",
       "brewer-pickle2002"
@@ -2802,28 +2802,46 @@
    "maps": [
     {
      "id": "u5-india-density",
-     "title": "India and neighbouring countries (locator; no density values plotted)",
-     "kind": "locator",
+     "title": "Population density, 2023: Bangladesh, India, Pakistan, Nepal (people per sq km)",
+     "kind": "choropleth",
      "highlightRegions": [
       "India",
       "Bangladesh",
       "Nepal",
       "Pakistan"
      ],
-     "chartData": [],
-     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Join: each highlightRegions value resolves by exact string through the course region-alias table, then against basemap name, long name, ISO, continent, region, or subregion fields, then the course point-locator table; no match is a specification error to fix, never a silent omission.",
+     "chartData": [
+      {
+       "label": "Bangladesh",
+       "value": 1319
+      },
+      {
+       "label": "India",
+       "value": 484
+      },
+      {
+       "label": "Pakistan",
+       "value": 321
+      },
+      {
+       "label": "Nepal",
+       "value": 207
+      }
+     ],
+     "dataSource": "World Bank World Development Indicators EN.POP.DNST, 2023, CC BY 4.0 (accessed 1 January 2027), on Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded).",
      "sourceRef": "natural-earth",
      "license": "Public domain (Natural Earth) basemap; dashed overlay lines and Crimea fill override are course-drawn original schematic geometry carrying no third-party licence and no open licence, so reuse beyond this course requires the publisher's permission",
      "attribution": "Made with Natural Earth. Boundaries and names shown do not imply official endorsement or acceptance.",
      "projection": "South Asia-centred Albers Equal Area Conic (central meridian 82.5°E, standard parallels 12°N and 32°N, latitude of origin 22°N)",
-     "normalization": "None plotted: a real density choropleth must state population per square kilometre, source, and year",
-     "classBreaks": "No class breaks: highlighted countries form a single highlight class; other countries are unhighlighted basemap.",
-     "claim": "Density comparisons need an equal-area base and a stated denominator; this locator shows the region only and plots no density values. Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted.",
+     "normalization": "People per square kilometre of land area, 2023 (World Bank WDI EN.POP.DNST)",
+     "classBreaks": "Four country values shaded by density: Nepal 207, Pakistan 321, India 484, Bangladesh 1,319 people per sq km (rounded).",
+     "claim": "Population density in 2023 (people per sq km of land area, World Bank WDI EN.POP.DNST, rounded) is highest in Bangladesh and lowest in Nepal among these four countries; shading uses a stated denominator, unlike a raw-count map.",
      "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
-      "natural-earth"
+      "natural-earth",
+      "world-bank-wdi-density"
      ],
-     "altText": "India and neighbouring countries (locator; no density values plotted). Highlighted: India, Bangladesh, Nepal, Pakistan. Density comparisons need an equal-area base and a stated denominator; this locator shows the region only and plots no density values. Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted.",
+     "altText": "Population density, 2023: Bangladesh, India, Pakistan, Nepal (people per sq km). Highlighted: India, Bangladesh, Nepal, Pakistan. Population density in 2023 (people per sq km of land area, World Bank WDI EN.POP.DNST, rounded) is highest in Bangladesh and lowest in Nepal among these four countries; shading uses a stated denominator, unlike a raw-count map. Chart values: Bangladesh: 1319; India: 484; Pakistan: 321; Nepal: 207.",
      "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
     },
     {
@@ -2867,7 +2885,7 @@
      "classBreaks": "Teaching values A=12, B=18, C=19, D=41, E=44 per 1,000. Equal-interval (width (44−12)/3 = 10.67, lower bound included, upper excluded except the top class): [12, 22.67) contains A, B, C; [22.67, 33.33) contains none; [33.33, 44] contains D, E. Rank/quantile-style grouping into three classes cannot give exact equal counts from five values; illustrative grouping by rank is low A, B; middle C; high D, E (counts 2/1/2), e.g. breaks [12, 18.5), [18.5, 30), [30, 44]. Identical values must not be split across classes without stating the tie rule.",
      "claim": "Break placement decides which districts share a colour: equal-interval classes group A, B, C together and leave the middle class empty, while rank grouping separates C from A and B.",
      "boundaryPolicy": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
-     "altText": "Same teaching values, different breaks, different story. Break placement decides which districts share a colour: equal-interval classes group A, B, C together and leave the middle class empty, while rank grouping separates C from A and B. Chart values: District A: 12 per 1,000 (teaching value); District B: 18 per 1,000 (teaching value); District C: 19 per 1,000 (teaching value); District D: 41 per 1,000 (teaching value); District E: 44 per 1,000 (teaching value).",
+     "altText": "Same teaching values, different breaks, different story. Break placement decides which districts share a colour: equal-interval classes group A, B, C together and leave the middle class empty, while rank grouping separates C from A and B. Chart values: District A: 12 per 1,000; District B: 18 per 1,000; District C: 19 per 1,000; District D: 41 per 1,000; District E: 44 per 1,000.",
      "accessibility": "All chart values are labelled directly in the alt text; no information is carried by colour alone. Where units differ, values are shown in separate labelled panels and bar lengths are not comparable.",
      "sourceRefs": [
       "brewer-pickle2002",
@@ -2976,13 +2994,13 @@
     {
      "question": "Ten districts have rates 2, 3, 4, 5, 6, 7, 8, 9, 10, 30. A quantile scheme with five classes aims to place how many districts in each class?",
      "options": [
-      "Two districts, whatever the value ranges",
-      "Equal total population in every class",
-      "Equal widths of the value range",
-      "Equal land area in every class"
+      "2 districts",
+      "3 districts",
+      "5 districts",
+      "10 districts"
      ],
      "answerIndex": 0,
-     "explanation": "Quantiles balance counts of areas — two per class here — not value widths, population totals, or land area; the outlying 30 still sits in a two-district class.",
+     "explanation": "Five quantile classes over ten districts aim for two districts per class, whatever the value ranges.",
      "claimRef": "choropleths-done-honestly:classification-where-the-breaks-fall",
      "sourceRefs": [
       "brewer-pickle2002",
@@ -3042,7 +3060,7 @@
      "question": "Why pool several years for small-district rates?",
      "options": [
       "Small denominators make single-year rates volatile",
-      "District boundaries change every single year",
+      "District boundaries are redrawn every single year",
       "Pooling removes the need for any population denominator",
       "Readers prefer maps with fewer classes"
      ],
@@ -3178,6 +3196,11 @@
      "citation": "Natural Earth. Admin 0 – Countries, 110m (ne_110m_admin_0_countries; dataset version not recorded). naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
      "locator": "110m Admin 0 Countries (the basemap polygons); dataset version not recorded.",
      "vintage": "Dataset version not recorded (110m Admin 0 basemap)"
+    },
+    {
+     "id": "world-bank-wdi-density",
+     "citation": "World Bank. World Development Indicators: Population density (people per sq. km of land area), EN.POP.DNST, 2023 values, CC BY 4.0. https://data.worldbank.org/indicator/EN.POP.DNST (accessed 1 January 2027).",
+     "locator": "2023 population density rounded to whole people per sq km: Bangladesh 1,319; India 484; Pakistan 321; Nepal 207."
     }
    ],
    "lecture": {
@@ -3282,7 +3305,7 @@
        "heading": "Worked reading: one dataset, three maps",
        "bullets": [
         "Take a teaching dataset of clinic visits by district.",
-        "Map one shades raw visit counts: the capital district and the largest rural district glow darkest, and the map mostly reports where people and land are."
+        "In this hypothetical teaching example, map one shades raw visit counts for a single year: the most populous districts glow darkest, and the map mostly reports where people are."
        ]
       },
       {
@@ -3480,7 +3503,7 @@
    "maps": [
     {
      "id": "u6-cities",
-     "title": "South and Southeast Asian locator countries (locator; no city symbols plotted)",
+     "title": "City population totals for proportional symbols, 2018 estimates (locator countries; values in chart)",
      "kind": "locator",
      "highlightRegions": [
       "Bangladesh",
@@ -3488,20 +3511,41 @@
       "Indonesia",
       "Philippines"
      ],
-     "chartData": [],
-     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Join: each highlightRegions value resolves by exact string through the course region-alias table, then against basemap name, long name, ISO, continent, region, or subregion fields, then the course point-locator table; no match is a specification error to fix, never a silent omission.",
+     "chartData": [
+      {
+       "label": "Delhi",
+       "value": 28.514
+      },
+      {
+       "label": "Dhaka",
+       "value": 19.578
+      },
+      {
+       "label": "Manila",
+       "value": 13.482
+      },
+      {
+       "label": "Kinshasa",
+       "value": 13.171
+      },
+      {
+       "label": "Jakarta",
+       "value": 10.517
+      }
+     ],
+     "dataSource": "United Nations World Urbanization Prospects 2018 revision city estimates, on Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded).",
      "sourceRef": "natural-earth",
      "license": "Public domain (Natural Earth) basemap; dashed overlay lines and Crimea fill override are course-drawn original schematic geometry carrying no third-party licence and no open licence, so reuse beyond this course requires the publisher's permission",
      "attribution": "Made with Natural Earth. Boundaries and names shown do not imply official endorsement or acceptance.",
      "projection": "Asia South Albers Equal Area Conic",
-     "normalization": "None plotted: a real proportional-symbol map must state the city total, year, source, and symbol-area scale; no rate is sized here",
-     "classBreaks": "No class breaks: highlighted countries form a single highlight class; other countries are unhighlighted basemap.",
-     "claim": "Totals at places belong in symbol area, not land shading; this locator plots no city populations or symbols — see the symbol-scaling diagram for the encoding. Dhaka and Kinshasa appear in the entry only as illustrations of city totals suited to proportional symbols; no worked totals for them are given and neither city is plotted here. Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted.",
+     "normalization": "City total population (urban agglomeration, 2018 estimate, millions); symbol area proportional to total, not a rate",
+     "classBreaks": "No class breaks: symbol area scales continuously with city total; reference values are the five listed city totals.",
+     "claim": "Urban agglomeration populations in 2018 (UN World Urbanization Prospects 2018 revision, millions): Delhi 28.514, Dhaka 19.578, Manila 13.482, Kinshasa 13.171, Jakarta 10.517. On a proportional-symbol map these totals belong in symbol area, radius growing with the square root of value, with reference circles stating values; this figure lists the sourced values and locator countries and does not itself plot city symbols.",
      "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth"
      ],
-     "altText": "South and Southeast Asian locator countries (locator; no city symbols plotted). Highlighted: Bangladesh, India, Indonesia, Philippines. Totals at places belong in symbol area, not land shading; this locator plots no city populations or symbols — see the symbol-scaling diagram for the encoding. Dhaka and Kinshasa appear in the entry only as illustrations of city totals suited to proportional symbols; no worked totals for them are given and neither city is plotted here. Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted.",
+     "altText": "City population totals for proportional symbols, 2018 estimates (locator countries; values in chart). Highlighted: Bangladesh, India, Indonesia, Philippines. Urban agglomeration populations in 2018 (UN World Urbanization Prospects 2018 revision, millions): Delhi 28.514, Dhaka 19.578, Manila 13.482, Kinshasa 13.171, Jakarta 10.517. On a proportional-symbol map these totals belong in symbol area, radius growing with the square root of value, with reference circles stating values; this figure lists the sourced values and locator countries and does not itself plot city symbols. Chart values: Delhi: 28.514; Dhaka: 19.578; Manila: 13.482; Kinshasa: 13.171; Jakarta: 10.517.",
      "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
     },
     {
@@ -3728,10 +3772,10 @@
     {
      "question": "Why do proportional symbol legends need reference circles?",
      "options": [
-      "Circles must be anchored to a stated value",
+      "Reference circles replace the need for a scale bar",
       "Legends must contain at least three symbols",
       "Readers underestimate area ratios without anchors",
-      "Reference circles show the basemap projection"
+      "Reference circles show the basemap projection used"
      ],
      "answerIndex": 2,
      "explanation": "Reference values let readers recover approximate quantities.",
@@ -3836,6 +3880,11 @@
      "citation": "Natural Earth. Admin 0 – Countries, 110m (ne_110m_admin_0_countries; dataset version not recorded). naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
      "locator": "110m Admin 0 Countries (the basemap polygons); dataset version not recorded.",
      "vintage": "Dataset version not recorded (110m Admin 0 basemap)"
+    },
+    {
+     "id": "un-wup-2018-cities",
+     "citation": "United Nations, Department of Economic and Social Affairs, Population Division (2018). The World’s Cities in 2018 / World Urbanization Prospects 2018 revision.",
+     "locator": "Urban agglomeration population estimates for 2018, millions: Delhi 28.514; Dhaka 19.578; Manila 13.482; Kinshasa 13.171; Jakarta 10.517. Estimates for 2018, not current values."
     }
    ],
    "lecture": {
@@ -4033,7 +4082,7 @@
     },
     {
      "heading": "Sources of uncertainty",
-     "body": "Uncertainty enters at every stage. Measurement error: a rain gauge in the Sahel samples one point in a convective storm. Classification error: satellite land-cover classes confuse shrubland and degraded forest in Paraguay. Positional error: a clinic coordinate recorded by phone GPS under tree canopy in rural Malawi may sit tens of metres from the building. Temporal mismatch: boundaries from one census year joined to population from another, a common fault where districts split frequently, as in parts of East Africa. Conceptual mismatch: 'forest', 'urban', and 'household' are defined differently across countries and years, so a seamless regional map may join unlike quantities. Naming the dominant uncertainty for a given map, rather than gesturing at data quality in general, tells readers which conclusions are safe and which are not.",
+     "body": "Uncertainty enters at every stage. Representativeness error: a rain gauge in the Sahel samples one point in a convective storm, so a correct point measurement can still misrepresent the surrounding area; measurement error proper is error in the gauge reading itself. Classification error: satellite land-cover classes confuse shrubland and degraded forest in Paraguay. Positional error: a clinic coordinate recorded by phone GPS under tree canopy in rural Malawi may sit tens of metres from the building. Temporal mismatch: boundaries from one census year joined to population from another, a common fault where districts split frequently, as in parts of East Africa. Conceptual mismatch: 'forest', 'urban', and 'household' are defined differently across countries and years, so a seamless regional map may join unlike quantities. Naming the dominant uncertainty for a given map, rather than gesturing at data quality in general, tells readers which conclusions are safe and which are not.",
      "sourceRefs": [
       "longley2015",
       "goodchild2007"
@@ -4146,7 +4195,7 @@
       "Indonesia"
      ],
      "chartData": [],
-     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Join: each highlightRegions value resolves by exact string through the course region-alias table, then against basemap name, long name, ISO, continent, region, or subregion fields, then the course point-locator table; no match is a specification error to fix, never a silent omission.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Highlighted countries are named in the title, claim, and alt text.",
      "sourceRef": "natural-earth",
      "license": "Public domain (Natural Earth) basemap; dashed overlay lines and Crimea fill override are course-drawn original schematic geometry carrying no third-party licence and no open licence, so reuse beyond this course requires the publisher's permission",
      "attribution": "Made with Natural Earth. Boundaries and names shown do not imply official endorsement or acceptance.",
@@ -4401,7 +4450,7 @@
     {
      "question": "Zooming 1:110 million coastline data to one bay causes what?",
      "options": [
-      "Automatic improvement in positional accuracy",
+      "Labels placing themselves without any collisions",
       "Crude lines trusted beyond their source scale",
       "Labels placing themselves without collisions",
       "Equal-area properties appearing in the data"
@@ -4532,7 +4581,7 @@
        "heading": "Sources of uncertainty",
        "bullets": [
         "Uncertainty enters at every stage.",
-        "Measurement error: a rain gauge in the Sahel samples one point in a convective storm."
+        "Representativeness error: a rain gauge in the Sahel samples one point in a convective storm, so a correct point measurement can still misrepresent the surrounding area; measurement error proper is error in the gauge reading itself."
        ]
       },
       {
@@ -4591,7 +4640,7 @@
        "heading": "Sources of uncertainty",
        "bullets": [
         "Uncertainty enters at every stage.",
-        "Measurement error: a rain gauge in the Sahel samples one point in a convective storm."
+        "Representativeness error: a rain gauge in the Sahel samples one point in a convective storm, so a correct point measurement can still misrepresent the surrounding area; measurement error proper is error in the gauge reading itself."
        ]
       },
       {
