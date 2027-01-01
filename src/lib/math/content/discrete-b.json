@@ -36,6 +36,48 @@
    "author": "MIT OpenCourseWare",
    "kind": "university-course",
    "publisher": "Massachusetts Institute of Technology"
+  },
+  {
+   "id": "graham-rothschild-spencer-ramsey-theory",
+   "title": "Ramsey Theory (2nd edition)",
+   "author": "Ronald L. Graham, Bruce L. Rothschild, and Joel H. Spencer",
+   "kind": "textbook",
+   "publisher": "Wiley"
+  },
+  {
+   "id": "macwilliams-sloane-error-correcting-codes",
+   "title": "The Theory of Error-Correcting Codes",
+   "author": "F. J. MacWilliams and N. J. A. Sloane",
+   "kind": "textbook",
+   "publisher": "North-Holland"
+  },
+  {
+   "id": "dinur-steurer-2014",
+   "title": "Analytical Approach to Parallel Repetition (STOC 2014)",
+   "author": "Irit Dinur and David Steurer",
+   "kind": "paper",
+   "publisher": "ACM"
+  },
+  {
+   "id": "karp-1972-reducibility",
+   "title": "Reducibility Among Combinatorial Problems, in Complexity of Computer Computations",
+   "author": "Richard M. Karp",
+   "kind": "paper",
+   "publisher": "Plenum Press"
+  },
+  {
+   "id": "edmonds-1965-paths-trees-flowers",
+   "title": "Paths, Trees, and Flowers, Canadian Journal of Mathematics 17 (1965)",
+   "author": "Jack Edmonds",
+   "kind": "paper",
+   "publisher": "Canadian Mathematical Society"
+  },
+  {
+   "id": "edmonds-karp-1972",
+   "title": "Theoretical Improvements in Algorithmic Efficiency for Network Flow Problems, Journal of the ACM 19 (1972)",
+   "author": "Jack Edmonds and Richard M. Karp",
+   "kind": "paper",
+   "publisher": "ACM"
   }
  ],
  "units": [
@@ -75,7 +117,7 @@
     {
      "type": "definition",
      "title": "Big-O, big-Omega, big-Theta",
-     "text": "For eventually nonnegative $f,g$: $f=O(g)$ if $f(n)\\le Cg(n)$ for some $C>0$ and all large $n$; $f=\\Omega(g)$ if $f(n)\\ge cg(n)$ for some $c>0$ and all large $n$; $f=\\Theta(g)$ if both hold. Also $f=o(g)$ means $f(n)/g(n)\\to 0$, and $f=\\omega(g)$ means $f(n)/g(n)\\to\\infty$.",
+     "text": "For eventually nonnegative $f,g$: $f=O(g)$ if $f(n)\\le Cg(n)$ for some $C>0$ and all large $n$; $f=\\Omega(g)$ if $f(n)\\ge cg(n)$ for some $c>0$ and all large $n$; $f=\\Theta(g)$ if both hold. Also, when $g(n)>0$ for all large $n$ so the ratio is eventually defined, $f=o(g)$ means $f(n)/g(n)\\to 0$, and $f=\\omega(g)$ means $f(n)/g(n)\\to\\infty$.",
      "sourceRefs": [
       {
        "source": "mit-6-042j",
@@ -169,7 +211,7 @@
     {
      "type": "example",
      "title": "Estimating a sum and a recurrence",
-     "text": "The harmonic sum $H_n=1+1/2+\\cdots+1/n$ satisfies $\\ln(n+1)\\le H_n\\le 1+\\ln n$ by comparing with integrals of $1/x$, so $H_n=\\Theta(\\log n)$. For the recurrence $T(n)=2T(n/2)+n$ with $T(1)=1$ and $n$ a power of $2$, each of the $\\log_2 n$ levels contributes $n$ work, giving $T(n)=\\Theta(n\\log n)$. This is the master-theorem pattern: for $T(n)=aT(n/b)+\\Theta(n^d)$ with constants $a\\ge1$, $b>1$, compare $a$ with $b^d$; if $a>b^d$ then $T(n)=\\Theta(n^{\\log_b a})$, if $a=b^d$ then $T(n)=\\Theta(n^d\\log n)$, and if $a<b^d$ then $T(n)=\\Theta(n^d)$. Here $a=b=2$ and $d=1$, so $a=b^d$ and the middle case applies, matching the level count.",
+     "text": "The harmonic sum $H_n=1+1/2+\\cdots+1/n$ satisfies $\\ln(n+1)\\le H_n\\le 1+\\ln n$ by comparing with integrals of $1/x$, so $H_n=\\Theta(\\log n)$. For the recurrence $T(n)=2T(n/2)+n$ with $T(1)=1$ and $n$ a power of $2$, each of the $\\log_2 n$ levels contributes $n$ work, giving $T(n)=\\Theta(n\\log n)$. This is the master-theorem pattern: for $T(n)=aT(n/b)+\\Theta(n^d)$ with constants $a\\ge1$, $b>1$, a positive constant base cost $T(1)=\\Theta(1)$, an eventually positive toll term, and $n$ ranging over powers of $b$ (or subproblem sizes rounded by floors or ceilings, which does not change the conclusions), compare $a$ with $b^d$; if $a>b^d$ then $T(n)=\\Theta(n^{\\log_b a})$, if $a=b^d$ then $T(n)=\\Theta(n^d\\log n)$, and if $a<b^d$ then $T(n)=\\Theta(n^d)$. Here $a=b=2$ and $d=1$, so $a=b^d$ and the middle case applies, matching the level count.",
      "sourceRefs": [
       {
        "source": "mit-6-042j",
@@ -214,7 +256,7 @@
     },
     {
      "front": "How do $o$ and $O$ differ?",
-     "back": "$f=o(g)$ means $f/g\\to0$, strictly stronger than $f=O(g)$, which only bounds the ratio.",
+     "back": "For $g>0$ eventually, $f=o(g)$ means $f/g\\to0$, strictly stronger than $f=O(g)$, which only bounds the ratio.",
      "sourceRefs": [
       {
        "source": "mit-6-042j",
@@ -244,10 +286,10 @@
     },
     {
      "front": "What is $H_n=1+1/2+\\cdots+1/n$ asymptotically?",
-     "back": "$\\Theta(\\log n)$; more precisely $H_n=\\ln n+\\gamma+o(1)$.",
+     "back": "$\\Theta(\\log n)$; more precisely $H_n=\\ln n+\\gamma+o(1)$. Indeed $H_n-\\ln n$ decreases, since $\\ln(1+1/n)>1/(n+1)$, and stays positive, since $H_n>\\ln(n+1)$, so it converges to a constant $\\gamma\\ge0$.",
      "sourceRefs": [
       {
-       "synthesis": "Integral comparison as in the worked harmonic-sum example in this unit; the constant gamma is stated without proof."
+       "synthesis": "Integral comparison as in the worked harmonic-sum example in this unit, plus the monotone-convergence argument sketched on the card for the constant gamma."
       }
      ]
     },
@@ -502,7 +544,7 @@
     {
      "type": "definition",
      "title": "Indicator variables and linearity",
-     "text": "For an event $A$, its indicator $1_A$ is $1$ when $A$ occurs and $0$ otherwise, so $E[1_A]=P(A)$. For any random variables, $E[X_1+\\cdots+X_m]=E[X_1]+\\cdots+E[X_m]$, with no independence assumption. Counting substructures by summing indicators is the workhorse of the method.",
+     "text": "For an event $A$, its indicator $1_A$ is $1$ when $A$ occurs and $0$ otherwise, so $E[1_A]=P(A)$. For integrable random variables (in particular bounded or indicator variables), $E[X_1+\\cdots+X_m]=E[X_1]+\\cdots+E[X_m]$, with no independence assumption. Counting substructures by summing indicators is the workhorse of the method.",
      "sourceRefs": [
       {
        "source": "alon-spencer-probabilistic-method",
@@ -589,8 +631,8 @@
     {
      "type": "theorem",
      "title": "Independent sets by alteration",
-     "text": "A graph on $n$ vertices with average degree $d$ has an independent set of size at least $n/(2(d+1))$ (a crude bound; sharper bounds exist).",
-     "proof": "Keep each vertex independently with probability $p$. The expected kept set has size $pn$ and expected kept edges at most $p^2 nd/2$. Delete one endpoint of each kept edge: the expected remaining independent set has size at least $pn-p^2nd/2$. Choosing $p=1/(d+1)$ gives at least $n/(2(d+1))$.",
+     "text": "A graph on $n$ vertices with average degree $d$ has an independent set (a set of vertices with no edge among them) of size at least $n/(2(d+1))$ (a crude bound; sharper bounds exist).",
+     "proof": "Keep each vertex independently with probability $p$. The expected kept set has size $pn$ and expected kept edges at most $p^2 nd/2$. Delete one endpoint of each kept edge: the expected remaining independent set has size at least $pn-p^2nd/2$. Choosing $p=1/(d+1)$ gives at least $n/(2(d+1))$. The companion second-moment estimate, used when a count $X$ has mean $\\mu=E[X]>0$, is Chebyshev's inequality in the form $P(X=0)\\le P(|X-\\mu|\\ge\\mu)\\le\\mathrm{Var}(X)/\\mu^2$: if the variance is small compared with $\\mu^2$, then $X>0$ with high probability, which is stronger than the bare existence the first moment gives.",
      "sourceRefs": [
       {
        "source": "alon-spencer-probabilistic-method",
@@ -601,7 +643,7 @@
     {
      "type": "warning",
      "title": "Common error",
-     "text": "Linearity of expectation needs no independence, but multiplying probabilities does. The probability that no bad event occurs is not the product of complements unless independence is proved; the union bound $P(\\bigcup A_i)\\le\\sum P(A_i)$ is the safe replacement."
+     "text": "Linearity of expectation needs no independence, but multiplying probabilities cannot generally be assumed without independence: independence guarantees the product formula, while a product equality can occasionally hold without it. The probability that no bad event occurs is not the product of complements unless independence is proved; the union bound $P(\\bigcup A_i)\\le\\sum P(A_i)$ is the safe replacement."
     },
     {
      "type": "para",
@@ -672,7 +714,7 @@
     },
     {
      "front": "What extra control does the second-moment method use?",
-     "back": "Variance: if $\\mathrm{Var}(X)$ is small compared with $E[X]^2$, then $X>0$ with high probability by Chebyshev.",
+     "back": "Variance, with a positive mean: if $E[X]>0$, Chebyshev gives $P(X\\le0)\\le P(|X-E[X]|\\ge E[X])\\le\\mathrm{Var}(X)/E[X]^2$, so when $\\mathrm{Var}(X)$ is small compared with $E[X]^2$, $X>0$ with high probability.",
      "sourceRefs": [
       {
        "source": "alon-spencer-probabilistic-method",
@@ -734,7 +776,7 @@
       "Bounded variance for every term"
      ],
      "answer": 2,
-     "explanation": "Expectation of a sum is always the sum of expectations, dependent or not.",
+     "explanation": "For integrable terms, the expectation of a sum is the sum of the expectations, dependent or not; no independence assumption is needed.",
      "sourceRefs": [
       {
        "source": "alon-spencer-probabilistic-method",
@@ -801,7 +843,7 @@
       "$P(\\text{none})\\ge 1-\\prod P(A_i)$ always"
      ],
      "answer": 2,
-     "explanation": "The union bound holds for arbitrary events; product formulas require independence.",
+     "explanation": "The union bound holds for arbitrary events; product formulas are guaranteed by (mutual) independence and cannot be assumed in general without it.",
      "sourceRefs": [
       {
        "source": "alon-spencer-probabilistic-method",
@@ -844,11 +886,11 @@
     },
     {
      "kind": "proof",
-     "prompt": "Show that a tournament on $n$ vertices (complete directed graph, one direction per pair) has an ordering of its vertices with at least half of all pairs oriented consistently with the order, and explain what that does and does not give.",
+     "prompt": "Show that a tournament on $n$ vertices (complete directed graph, one direction per pair) has an ordering of its vertices with at least half of all pairs oriented consistently with the order, and state explicitly whether this argument by itself establishes a large transitive subtournament.",
      "rubric": [
       "Random ordering defined",
       "Each pair consistent with probability $1/2$",
-      "Conclusion stated without overclaiming transitivity"
+      "States that the argument does not by itself give a large transitive subtournament"
      ],
      "solution": "Order the vertices uniformly at random. For each pair, the tournament edge agrees with the order with probability $1/2$, so the expected number of agreeing pairs is $\\binom{n}{2}/2$ and some ordering achieves at least that. This does not by itself produce a large transitive subtournament; that needs a stronger argument (greedy or probabilistic with alteration).",
      "sourceRefs": [
@@ -1048,8 +1090,8 @@
     {
      "type": "theorem",
      "title": "Sperner and Erdos-Ko-Rado",
-     "text": "Sperner: the largest family of subsets of an $n$-element set with none containing another has size $\\binom{n}{\\lfloor n/2\\rfloor}$, achieved by all middle-sized sets. Erdos-Ko-Rado: for $n\\ge2k$, the largest family of $k$-subsets pairwise intersecting has size $\\binom{n-1}{k-1}$, achieved by all $k$-sets containing a fixed element.",
-     "proof": "Sperner follows from the LYM inequality: an antichain $\\mathcal{F}$ satisfies $\\sum_{A\\in\\mathcal{F}}1/\\binom{n}{|A|}\\le1$, and each term is at least $1/\\binom{n}{\\lfloor n/2\\rfloor}$. EKR for $n>2k$ follows by Katona's circle method or shifting. The boundary case $n=2k$ is separate and elementary: pair each $k$-set with its complement, an intersecting family contains at most one from each pair, and there are $\\binom{2k}{k}/2=\\binom{2k-1}{k-1}$ pairs, giving the same bound. The bound is tight by the star construction in both cases.",
+     "text": "Sperner: the largest family of subsets of an $n$-element set with none containing another has size $\\binom{n}{\\lfloor n/2\\rfloor}$, achieved by all middle-sized sets. Erdos-Ko-Rado: for $1\\le k\\le n/2$, the largest family of $k$-subsets pairwise intersecting has size $\\binom{n-1}{k-1}$, achieved by all $k$-sets containing a fixed element.",
+     "proof": "Sperner follows from the LYM inequality, imported here without proof: an antichain (a family in which no member contains another) $\\mathcal{F}$ satisfies $\\sum_{A\\in\\mathcal{F}}1/\\binom{n}{|A|}\\le1$, and each term is at least $1/\\binom{n}{\\lfloor n/2\\rfloor}$. For EKR with $n>2k$ this unit gives only a proof sketch, naming Katona's circle method or shifting without reproducing either argument, so that case is not proved here. The boundary case $n=2k$ is separate and elementary: pair each $k$-set with its complement, an intersecting family contains at most one from each pair, and there are $\\binom{2k}{k}/2=\\binom{2k-1}{k-1}$ pairs, giving the same bound. The bound is tight by the star construction in both cases.",
      "sourceRefs": [
       {
        "source": "alon-spencer-probabilistic-method",
@@ -1125,7 +1167,7 @@
     },
     {
      "front": "State Erdos-Ko-Rado with its hypothesis.",
-     "back": "For $n\\ge2k$, largest pairwise-intersecting family of $k$-subsets of an $n$-set has size $\\binom{n-1}{k-1}$ (a star).",
+     "back": "For $1\\le k\\le n/2$, the largest pairwise-intersecting family of $k$-subsets of an $n$-set has size $\\binom{n-1}{k-1}$ (a star).",
      "sourceRefs": [
       {
        "source": "alon-spencer-probabilistic-method",
@@ -1181,12 +1223,12 @@
      "q": "Erdos-Ko-Rado requires which hypothesis for the star bound?",
      "options": [
       "$n<2k$ so sets must overlap heavily",
-      "$k$ prime so cyclic shifts work well",
-      "$n\\ge2k$ for the stated maximum",
+      "$k$ prime so cyclic shifts work very well",
+      "$1\\le k\\le n/2$ for the stated maximum",
       "$n=k^2$ for finite-geometry reasons"
      ],
      "answer": 2,
-     "explanation": "For $n\\ge2k$ the largest intersecting $k$-uniform family is a star of size $\\binom{n-1}{k-1}$; for $n<2k$ all $k$-sets intersect.",
+     "explanation": "For $1\\le k\\le n/2$ a star attains the maximum $\\binom{n-1}{k-1}$ among intersecting $k$-uniform families; the star need not be the unique maximum when $n=2k$ (for $n=4,k=2$ the three edges of a triangle also attain it). For $n<2k$ all $k$-sets intersect, so the bound fails.",
      "sourceRefs": [
       {
        "source": "alon-spencer-probabilistic-method",
@@ -1229,7 +1271,7 @@
      ]
     },
     {
-     "q": "Which graph shows Turan's bound is tight for $K_4$-free graphs?",
+     "q": "Which graph shows Turan's bound is tight for $K_4$-free graphs for every $n\\ge3$?",
      "options": [
       "$T(n,2)$ with one part split in two",
       "$T(n,3)$, balanced complete $3$-partite",
@@ -1237,7 +1279,7 @@
       "A star plus a clique on the leaves"
      ],
      "answer": 1,
-     "explanation": "$T(n,3)$ has no $K_4$ since a clique uses at most one vertex per part, and Turan's theorem says nothing $K_4$-free has more edges.",
+     "explanation": "$T(n,3)$ has no $K_4$ since a clique uses at most one vertex per part, and Turan's theorem says nothing $K_4$-free has more edges, for every $n\\ge3$.",
      "sourceRefs": [
       {
        "synthesis": "Direct from the definitions."
@@ -1454,10 +1496,10 @@
     {
      "type": "example",
      "title": "Bounding R(3,4) from the recurrence",
-     "text": "$R(3,4)\\le R(2,4)+R(3,3)=4+6=10$. The true value is $9$, so the recurrence bound is good but not always sharp; closing such gaps is famously hard, and even $R(5,5)$ is unknown.",
+     "text": "$R(3,4)\\le R(2,4)+R(3,3)=4+6=10$ from the recurrence, and a parity refinement improves this to $9$: in any colouring of $K_9$ with no red triangle and no blue $K_4$, each vertex must have red degree exactly $3$ (red degree at least $4=R(2,4)$ forces a red edge among its red neighbours, completing a red triangle, or a blue $K_4$; red degree at most $2$ leaves blue degree at least $6=R(3,3)$, forcing a blue $K_4$ or a red triangle). But $9$ vertices of red degree $3$ would make the red degree sum $27$, odd, contradicting the handshaking lemma. So $R(3,4)\\le9$, and the $K_8$ colouring in the practice solution shows $R(3,4)>8$; hence $R(3,4)=9$. Even so, closing such gaps is famously hard, and even $R(5,5)$ is unknown.",
      "sourceRefs": [
       {
-       "synthesis": "Original computation from the recurrence; the exact value R(3,4)=9 is the standard known value, with the K_8 colouring in the practice solution showing R(3,4)>8."
+       "synthesis": "Original computation: recurrence bound, parity refinement to R(3,4)<=9, and the K_8 colouring in the practice solution showing R(3,4)>8."
       }
      ]
     },
@@ -1469,7 +1511,7 @@
      "type": "theorem",
      "title": "Probabilistic lower bound",
      "text": "$R(k,k)>2^{k/2}$ for $k\\ge3$: there are colourings of $K_n$ with $n=\\lfloor2^{k/2}\\rfloor$ and no monochromatic $K_k$.",
-     "proof": "Colour each edge independently red or blue with probability $1/2$. A fixed set of $k$ vertices is monochromatic with probability $2\\cdot2^{-\\binom{k}{2}}$. The expected number of monochromatic $K_k$'s is $\\binom{n}{k}2^{1-\\binom{k}{2}}$, which is below $1$ for $n\\le2^{k/2}$ (using $\\binom{n}{k}\\le n^k/k!$ and checking the exponent). Hence some colouring has none.",
+     "proof": "Colour each edge independently red or blue with probability $1/2$. A fixed set of $k$ vertices is monochromatic with probability $2\\cdot2^{-\\binom{k}{2}}$. The expected number of monochromatic $K_k$'s is $\\binom{n}{k}2^{1-\\binom{k}{2}}$, which is below $1$ for $n\\le2^{k/2}$ and $k\\ge3$: using $\\binom{n}{k}\\le n^k/k!$, the expectation is at most $\\frac{2^{k^2/2}}{k!}2^{1-\\binom{k}{2}}=\\frac{2^{1+k/2}}{k!}$. At $k=3$ this is $2^{5/2}/6<1$, and passing from $k$ to $k+1$ multiplies it by $\\sqrt{2}/(k+1)\\le\\sqrt{2}/4<1$, so it stays below $1$ for all $k\\ge3$. Hence some colouring has none.",
      "sourceRefs": [
       {
        "source": "alon-spencer-probabilistic-method",
@@ -1487,7 +1529,8 @@
      "text": "Ramsey phenomena extend beyond graphs: van der Waerden's theorem says any finite colouring of the integers contains arbitrarily long monochromatic arithmetic progressions, provided we look far enough out. The proofs share the same flavour: size forces structure.",
      "sourceRefs": [
       {
-       "synthesis": "Statement preview only, with no proof given; no source in the vetted pool is cited for van der Waerden's theorem."
+       "source": "graham-rothschild-spencer-ramsey-theory",
+       "locator": "van der Waerden's theorem (statement and original proof)"
       }
      ]
     },
@@ -1549,7 +1592,7 @@
     },
     {
      "front": "How does randomness lower-bound $R(k,k)$?",
-     "back": "Random colouring: expected monochromatic $K_k$'s below $1$ when $n\\le2^{k/2}$, so a colouring with none exists.",
+     "back": "Random colouring: for $k\\ge3$, expected monochromatic $K_k$'s below $1$ when $n\\le2^{k/2}$, so a colouring with none exists.",
      "sourceRefs": [
       {
        "source": "alon-spencer-probabilistic-method",
@@ -1562,7 +1605,8 @@
      "back": "Any finite colouring of the integers contains monochromatic arithmetic progressions of any prescribed length, far enough out.",
      "sourceRefs": [
       {
-       "synthesis": "Statement preview only, with no proof given; no source in the vetted pool is cited for van der Waerden's theorem."
+       "source": "graham-rothschild-spencer-ramsey-theory",
+       "locator": "van der Waerden's theorem (statement and original proof)"
       }
      ]
     }
@@ -1610,7 +1654,7 @@
       "$R(4,4)\\le12$ by the binomial bound"
      ],
      "answer": 1,
-     "explanation": "$R(4,4)\\le R(3,4)+R(4,3)\\le10+10=20$. The true value is $18$.",
+     "explanation": "$R(4,4)\\le R(3,4)+R(4,3)\\le10+10=20$. This unit does not determine the exact value.",
      "sourceRefs": [
       {
        "synthesis": "Ramsey recurrence; no source in the vetted pool states it in this form, so the proof is given in full in this unit."
@@ -1634,15 +1678,15 @@
      ]
     },
     {
-     "q": "What is the strongest lower bound on $R(k,k)$ that the random-colouring argument in this unit gives?",
+     "q": "Which exponential lower bound on $R(k,k)$ does the random-colouring argument in this unit explicitly prove?",
      "options": [
       "$2^{k/2}$, exponential in $k$",
       "$k^2$, quadratic in $k$",
       "$k!$, factorial in $k$",
-      "$2^{k^2}$, doubly exponential scale"
+      "$2^{2^k}$, doubly exponential in $k$"
      ],
      "answer": 0,
-     "explanation": "The expected number of monochromatic $K_k$'s is below $1$ up to $n\\approx2^{k/2}$, so such colourings exist that far and $R(k,k)>2^{k/2}$ for $k\\ge3$. A bound like $k^2$ is also true for large $k$ but weaker, since $2^{k/2}$ eventually exceeds it; the exponential bound is the strongest this argument gives.",
+     "explanation": "The expected number of monochromatic $K_k$'s is below $1$ for $n\\le2^{k/2}$ when $k\\ge3$, so such colourings exist that far and $R(k,k)>2^{k/2}$. A bound like $k^2$ is also true for large $k$ but weaker, since $2^{k/2}$ eventually exceeds it. Sharper estimates from the same calculation can improve the constant in the exponent; $2^{k/2}$ is the clean bound this unit states and proves.",
      "sourceRefs": [
       {
        "source": "alon-spencer-probabilistic-method",
@@ -1693,7 +1737,7 @@
       "Upper bound distinguished from exact value",
       "Lower-bound construction needed for equality"
      ],
-     "solution": "$R(3,4)\\le R(2,4)+R(3,3)=4+6=10$. This only bounds the number above; equality $R(3,4)=10$ would also need a colouring of $K_9$ with no red triangle and no blue $K_4$, and no such colouring exists: in fact $R(3,4)=9$, so the recurrence is not sharp here. The matching lower bound comes from a colouring of $K_8$: colour an $8$-cycle and the four opposite-vertex diagonals red, everything else blue. There is no red triangle, since the red neighbours of a vertex are its two cycle neighbours and its opposite, no two of which are red-adjacent; and there is no blue $K_4$, since a blue $K_4$ would be a red independent set of size $4$, which in the $8$-cycle alone would have to be every other vertex, but such a set contains an opposite pair joined in red. Hence $R(3,4)>8$.",
+     "solution": "$R(3,4)\\le R(2,4)+R(3,3)=4+6=10$. This only bounds the number above; equality $R(3,4)=10$ would also need a colouring of $K_9$ with no red triangle and no blue $K_4$, and no such colouring exists, as the parity refinement in this unit shows: every vertex of a $K_9$ colouring with no red triangle and no blue $K_4$ would need red degree exactly $3$, making the red degree sum odd. Hence $R(3,4)\\le9$ and the recurrence bound $10$ is not sharp here. The matching lower bound comes from a colouring of $K_8$: colour an $8$-cycle and the four opposite-vertex diagonals red, everything else blue. There is no red triangle, since the red neighbours of a vertex are its two cycle neighbours and its opposite, no two of which are red-adjacent; and there is no blue $K_4$, since a blue $K_4$ would be a red independent set of size $4$, which in the $8$-cycle alone would have to be every other vertex, but such a set contains an opposite pair joined in red. Hence $R(3,4)>8$.",
      "sourceRefs": [
       {
        "synthesis": "Ramsey recurrence; no source in the vetted pool states it in this form, so the proof is given in full in this unit."
@@ -1768,7 +1812,7 @@
     "linear-independence-basis-dimension",
     "systems-rank-and-nullity"
    ],
-   "entry": "Every message sent through a noisy channel risks flipped bits. Coding theory adds structured redundancy so errors can be detected and corrected: a code is a chosen set of allowed strings, spaced far enough apart that a few flips cannot turn one allowed string into another. The same mathematics protects data on disks, in QR codes, and in deep-space transmissions. The central tension is rate versus reliability: more redundancy corrects more errors but carries less information per symbol, and sharp bounds mark what is achievable. You will compute distances, correction radii, and bounds, and see why perfect codes are rare treasures.",
+   "entry": "Every message sent through a noisy channel risks flipped bits. Coding theory adds structured redundancy so errors can be detected and corrected: a code is a chosen set of allowed strings, spaced far enough apart that a few flips cannot turn one allowed string into another. The same mathematics protects data on disks, in QR codes, and in deep-space transmissions. The central tension is rate versus reliability: well-designed redundancy can correct more errors but carries less information per symbol, while redundancy alone guarantees nothing: appending a fixed zero bit lowers the rate and leaves the minimum distance unchanged, and sharp bounds mark what is achievable. You will compute distances, correction radii, and bounds, and see why perfect codes are rare treasures.",
    "objectives": [
     "Compute Hamming distance and minimum distance of a code",
     "Relate minimum distance to error detection and correction capability",
@@ -1825,7 +1869,7 @@
     {
      "type": "diagram",
      "kind": "table",
-     "caption": "Three codes compared: more redundancy buys correction power at the cost of rate.",
+     "caption": "Three codes compared: in these examples, designed redundancy buys correction power at the cost of rate.",
      "data": {
       "headers": [
        "Code",
@@ -1901,14 +1945,15 @@
     },
     {
      "type": "para",
-     "text": "Codes meeting the Singleton bound are called MDS; Reed-Solomon codes over finite fields achieve this and underlie QR codes and storage systems. Shannon's channel coding theorem sets the ultimate limit: reliable communication is possible at any rate below channel capacity, and impossible above it.",
+     "text": "Codes meeting the Singleton bound are called MDS; Reed-Solomon codes over finite fields achieve this bound. Shannon's channel coding theorem sets the ultimate limit: reliable communication is possible at any rate below channel capacity, and impossible above it.",
      "sourceRefs": [
       {
        "source": "alon-spencer-probabilistic-method",
        "locator": "ch. 15, §15.1, Codes (Shannon's theorem)"
       },
       {
-       "synthesis": "Preview synthesis for the MDS and Reed-Solomon statements only: they are not proved here and no source in the vetted pool covers them. The Shannon statement is cited to Alon–Spencer §15.1."
+       "source": "macwilliams-sloane-error-correcting-codes",
+       "locator": "ch. 10, Reed-Solomon and Justesen Codes; ch. 11, MDS Codes"
       }
      ]
     }
@@ -1972,7 +2017,7 @@
     },
     {
      "front": "What does a parity-check matrix do?",
-     "back": "$x$ is a codeword iff $Hx=0$; the syndrome $Hy$ of a received word $y$ identifies the error pattern in good codes.",
+     "back": "$x$ is a codeword iff $Hx=0$. The syndrome $Hy$ of a received word $y$ determines the error pattern only up to adding a codeword, so it identifies the error within a specified uniquely correctable set: for example, single-bit errors in the Hamming $(7,4)$ code have distinct syndromes.",
      "sourceRefs": [
       {
        "synthesis": "Coding-theory material with no dedicated text in the vetted pool; definitions and proofs are given in full in this unit."
@@ -1982,7 +2027,7 @@
    ],
    "quiz": [
     {
-     "q": "A code with minimum distance $7$ corrects how many errors?",
+     "q": "A code with minimum distance $7$ has what maximum number of arbitrary errors guaranteed correctable?",
      "options": [
       "$6$ errors, since detection allows $d-1$",
       "$3$ errors, since $\\lfloor(7-1)/2\\rfloor=3$",
@@ -1990,7 +2035,7 @@
       "$2$ errors, by the sphere-packing bound"
      ],
      "answer": 1,
-     "explanation": "Correction radius is $\\lfloor(d-1)/2\\rfloor=3$; $6$ is the detection capability.",
+     "explanation": "The maximum guaranteed correction radius is $\\lfloor(d-1)/2\\rfloor=3$; $6$ is the detection capability.",
      "sourceRefs": [
       {
        "synthesis": "Direct from the distance theorem."
@@ -2283,7 +2328,7 @@
        ],
        [
         "NP",
-        "Yes-certificates checkable in polynomial time",
+        "Polynomial-length yes-certificates, checkable in polynomial time",
         "SAT, Hamiltonian cycle"
        ],
        [
@@ -2371,7 +2416,7 @@
     },
     {
      "front": "Define NP via certificates.",
-     "back": "Languages whose yes-instances have certificates checkable in polynomial time. P is contained in NP.",
+     "back": "Languages whose yes-instances have certificates of polynomial length in the input, checkable by a polynomial-time verifier that accepts exactly the yes-instances for some certificate. P is contained in NP.",
      "sourceRefs": [
       {
        "source": "rosen-discrete-mathematics",
@@ -2393,11 +2438,11 @@
      ]
     },
     {
-     "front": "If $A$ reduces to $B$ and $B\\in$ P, what follows?",
-     "back": "$A\\in$ P: transform the instance, then run $B$'s fast algorithm.",
+     "front": "If $A$ reduces to $B$ in polynomial time and $B\\in$ P, what follows?",
+     "back": "$A\\in$ P: transform the instance in polynomial time, then run $B$'s fast algorithm. An arbitrary computable reduction would not suffice, since the transformation itself could be slow.",
      "sourceRefs": [
       {
-       "synthesis": "Direct from the definition of reduction."
+       "synthesis": "Direct from the definition of polynomial-time reduction."
       }
      ]
     }
@@ -2457,9 +2502,9 @@
     {
      "q": "SAT being in NP means what precisely?",
      "options": [
-      "No polynomial algorithm for SAT exists",
-      "SAT instances are never satisfiable quickly",
-      "NP means non-polynomial, so SAT must be hard",
+      "SAT has a polynomial-time decision algorithm for all inputs",
+      "SAT certificates can be searched for in polynomial time",
+      "NP means non-polynomial, so SAT is known to be hard",
       "Satisfying assignments are checkable in polynomial time"
      ],
      "answer": 3,
@@ -2622,7 +2667,7 @@
     {
      "type": "definition",
      "title": "Integer programming and relaxation",
-     "text": "A linear program optimises a linear objective over real variables constrained by linear equations and inequalities. An integer linear program additionally requires the variables to be integers (often $0$ or $1$). Dropping integrality gives the LP relaxation, solvable efficiently; for minimisation its optimum is a lower bound on the integer optimum, and the ratio between them is the integrality gap.",
+     "text": "A linear program optimises a linear objective over real variables constrained by linear equations and inequalities. An integer linear program additionally requires the variables to be integers (often $0$ or $1$). Dropping integrality gives the LP relaxation, solvable efficiently; for minimisation its optimum is a lower bound on the integer optimum, For a single instance with positive LP optimum, the ratio of the integer optimum to the LP optimum is that instance's integrality ratio; the integrality gap of the relaxation is the supremum of this ratio over all instances of the problem class (instances with LP optimum $0$ need separate handling, since the ratio is then undefined).",
      "sourceRefs": [
       {
        "synthesis": "Discrete-optimization preview material; no source in the vetted pool covers it, so definitions and proofs are given in full in this unit."
@@ -2717,7 +2762,7 @@
     },
     {
      "type": "para",
-     "text": "Dynamic programming solves knapsack by building optimal values for smaller subproblems and reusing them. Let $F_i(w)$ be the best total value using only the first $i$ items with capacity $w$. Item $i$, with size $s_i$ and value $v_i$, is either skipped or taken, giving the recurrence $F_i(w)=\\max(F_{i-1}(w),\\,F_{i-1}(w-s_i)+v_i)$ (the second term only when $w\\ge s_i$), with $F_0(w)=0$. Filling the table row by row, each entry from the row above, ends with the optimum $F_n(W)$. Worked table: items $(s,v)=(2,3),(3,4),(4,5)$ with capacity $5$. The rows $F_i(0),\\dots,F_i(5)$ are: $F_0$: $0,0,0,0,0,0$; after $(2,3)$: $0,0,3,3,3,3$; after $(3,4)$: $0,0,3,4,4,7$ (for example $F_2(5)=\\max(3,\\,3+4)=7$, taking both items); after $(4,5)$: $0,0,3,4,5,7$. So the optimum is $7$, from the first two items. The table has $n(W+1)$ entries, so the running time is polynomial in $n$ and the capacity $W$; since $W$ can be exponential in its input length $\\log W$, this is pseudo-polynomial, not polynomial. Branch and bound uses relaxation bounds to prune search trees for integer programs in practice.",
+     "text": "Dynamic programming solves knapsack by building optimal values for smaller subproblems and reusing them. Let $F_i(w)$ be the best total value using only the first $i$ items with capacity $w$. Item $i$, with size $s_i$ and value $v_i$, is either skipped or taken, giving the recurrence $F_i(w)=\\max(F_{i-1}(w),\\,F_{i-1}(w-s_i)+v_i)$ (the second term only when $w\\ge s_i$), with $F_0(w)=0$. Filling the table row by row, each entry from the row above, ends with the optimum $F_n(W)$. Worked table: items $(s,v)=(2,3),(3,4),(4,5)$ with capacity $5$. The rows $F_i(0),\\dots,F_i(5)$ are: $F_0$: $0,0,0,0,0,0$; after $(2,3)$: $0,0,3,3,3,3$; after $(3,4)$: $0,0,3,4,4,7$ (for example $F_2(5)=\\max(3,\\,3+4)=7$, taking both items); after $(4,5)$: $0,0,3,4,5,7$. So the optimum is $7$, from the first two items. The table has $(n+1)(W+1)$ entries including the initialization row $F_0$ ($n(W+1)$ non-base entries), so the running time is polynomial in $n$ and the capacity $W$; since $W$ can be exponential in its input length $\\log W$, this is pseudo-polynomial, not polynomial. Branch and bound uses relaxation bounds to prune search trees for integer programs in practice.",
      "sourceRefs": [
       {
        "synthesis": "Synthesis preview of exact methods."
@@ -2727,29 +2772,34 @@
     {
      "type": "theorem",
      "title": "Greedy set cover guarantee",
-     "text": "Greedy set cover, repeatedly taking the set covering the most uncovered elements per unit cost, achieves cost at most $H_n$ times optimal, where $H_n=1+1/2+\\cdots+1/n=\\Theta(\\log n)$ and $n$ is the universe size. For polynomial-time algorithms this is essentially best possible in general, unless P $=$ NP: no polynomial-time algorithm guarantees a substantially smaller factor on all instances. That optimality claim is stated here without proof; only the $H_n$ guarantee is proved.",
-     "proof": "Charge each newly covered element the per-element cost of the set that covered it. When $r$ elements of some optimal set remain uncovered, greedy's per-element charge is at most (optimal set cost)/$r$; summing over $r$ gives the harmonic factor per optimal set. This proves the $H_n$ guarantee; the matching lower bound (no substantially better polynomial-time factor unless P $=$ NP) is a deep hardness result stated without proof.",
+     "text": "For a finite, coverable universe of $n\\ge1$ elements and sets of positive cost (zero-cost sets can simply be taken first), greedy set cover, repeatedly taking the set covering the most uncovered elements per unit cost, achieves cost at most $H_n$ times optimal, where $H_n=1+1/2+\\cdots+1/n=\\Theta(\\log n)$. For polynomial-time algorithms this is essentially best possible in general: for every fixed $\\varepsilon>0$, no polynomial-time algorithm guarantees a factor $(1-\\varepsilon)\\ln n$ on all instances unless P $=$ NP (Dinur–Steurer). Only the $H_n$ guarantee is proved here.",
+     "proof": "Charge each newly covered element the per-element cost of the set that covered it, so the greedy cost equals the sum of the charges. Fix a set $S$ in an optimal cover. When an element of $S$ is covered while $r$ elements of $S$ are still uncovered, greedy's per-element charge is at most $\\mathrm{cost}(S)/r$, since taking $S$ itself would cover those $r$ new elements at that per-element cost and greedy chooses the cheapest per-element option. As the elements of $S$ are covered, $r$ runs through values in $1,\\dots,|S|$, so the charges of elements of $S$ sum to at most $\\mathrm{cost}(S)\\,H_{|S|}\\le\\mathrm{cost}(S)\\,H_n$. Summing over the sets of an optimal cover counts every element's charge at least once (more often when optimal sets overlap), and charges are nonnegative, so the total greedy cost is at most the sum over optimal sets, hence at most $H_n$ times optimal. The matching hardness threshold, no $(1-\\varepsilon)\\ln n$ polynomial-time factor for any fixed $\\varepsilon>0$ unless P $=$ NP, is the Dinur–Steurer theorem cited below, not proved here.",
      "sourceRefs": [
       {
-       "synthesis": "Greedy set-cover charging proof given in full in this unit; the matching hardness lower bound is stated without proof. No source in the vetted pool covers set cover."
+       "synthesis": "Greedy set-cover charging proof given in full in this unit."
+      },
+      {
+       "source": "dinur-steurer-2014",
+       "locator": "set-cover inapproximability corollary: no (1-epsilon) ln n approximation unless P = NP"
       }
      ]
     },
     {
      "type": "warning",
      "title": "Common error",
-     "text": "An approximation ratio is a worst-case guarantee against the unknown optimum, not a claim about typical performance, and it must be proved against a lower bound (relaxation, matching, counting), since the optimum itself is what we cannot compute."
+     "text": "An approximation ratio is a worst-case guarantee against the unknown optimum, not a claim about typical performance. A common proof technique for minimisation compares the algorithm's cost with a lower bound on the optimum (from a relaxation, a matching, or counting); for maximisation an upper bound on the optimum plays the analogous role. A direct symbolic comparison with an optimal solution is also a valid proof route."
     },
     {
      "type": "para",
-     "text": "Travelling salesman, knapsack, vertex cover, and set cover are NP-hard: no polynomial exact algorithm is known, and one for any would imply P $=$ NP. Minimum spanning tree and shortest paths, by contrast, are polynomial via greedy cut and label-setting arguments. Structure, not surface similarity, decides tractability.",
+     "text": "Travelling salesman, knapsack, vertex cover, and set cover are NP-hard: no polynomial exact algorithm is known, and one for any would imply P $=$ NP. Minimum spanning tree, by contrast, is polynomial via greedy cut arguments, and shortest paths with nonnegative edge weights are polynomial via Dijkstra's label-setting argument; negative edge weights need different algorithms, and a reachable negative cycle makes shortest-path distances undefined (unbounded below). Structure, not surface similarity, decides tractability.",
      "sourceRefs": [
       {
        "source": "rosen-discrete-mathematics",
        "locator": "ch. 10, §10.6, Shortest-Path Problems"
       },
       {
-       "synthesis": "NP-hardness of knapsack, vertex cover, and set cover stated without proof; travelling salesman hardness and approximation discussed in Rosen ch. 10, §10.6."
+       "source": "karp-1972-reducibility",
+       "locator": "NP-completeness of knapsack, vertex cover, and set covering (decision forms)"
       }
      ]
     },
@@ -2790,16 +2840,20 @@
     },
     {
      "front": "Greedy set cover guarantee?",
-     "back": "Cost at most $H_n=\\Theta(\\log n)$ times optimal, essentially tight for polynomial-time algorithms in general, unless P $=$ NP.",
+     "back": "Cost at most $H_n=\\Theta(\\log n)$ times optimal; essentially tight, since no polynomial-time $(1-\\varepsilon)\\ln n$ factor exists for any fixed $\\varepsilon>0$ unless P $=$ NP.",
      "sourceRefs": [
       {
-       "synthesis": "Greedy set-cover charging proof given in full in this unit; the matching hardness lower bound is stated without proof. No source in the vetted pool covers set cover."
+       "synthesis": "Greedy set-cover charging proof given in full in this unit."
+      },
+      {
+       "source": "dinur-steurer-2014",
+       "locator": "set-cover inapproximability corollary: no (1-epsilon) ln n approximation unless P = NP"
       }
      ]
     },
     {
      "front": "Name NP-hard vs polynomial discrete problems.",
-     "back": "NP-hard: TSP, knapsack, vertex cover, set cover. Polynomial: MST, shortest paths, matching, min cut.",
+     "back": "NP-hard: TSP, knapsack, vertex cover, set cover. Polynomial: MST, nonnegative shortest paths, matching, min cut.",
      "sourceRefs": [
       {
        "source": "rosen-discrete-mathematics",
@@ -2810,13 +2864,25 @@
        "locator": "ch. 11, §11.5, Minimum Spanning Trees"
       },
       {
-       "synthesis": "Remaining classification as stated in this unit: NP-hardness of TSP, knapsack, vertex cover, and set cover is stated without proof (TSP hardness is also discussed in Rosen §10.6), and polynomiality of matching and min cut is proved in the matchings-and-flows unit; no source in the vetted pool covers the full classification."
+       "synthesis": "The matchings-and-flows unit proves augmenting-path characterizations, max-flow min-cut, and integer termination only; polynomial-time general matching is Edmonds' algorithm and polynomial-time max flow is given by Edmonds-Karp/Dinic, cited below. TSP hardness is also discussed in Rosen ch. 10, section 10.6."
+      },
+      {
+       "source": "karp-1972-reducibility",
+       "locator": "NP-completeness of knapsack, vertex cover, and set covering (decision forms)"
+      },
+      {
+       "source": "edmonds-1965-paths-trees-flowers",
+       "locator": "polynomial-time matching algorithm"
+      },
+      {
+       "source": "edmonds-karp-1972",
+       "locator": "polynomial-time maximum-flow algorithm"
       }
      ]
     },
     {
      "front": "What is the integrality gap?",
-     "back": "Ratio of integer optimum to LP-relaxation optimum (minimisation); it limits guarantees certified against the LP value, not necessarily performance on a given instance.",
+     "back": "For minimisation with positive LP optimum, an instance's ratio is integer optimum over LP-relaxation optimum; the integrality gap is the supremum of that ratio over the problem class. It limits guarantees certified against the LP value, not necessarily performance on a given instance.",
      "sourceRefs": [
       {
        "synthesis": "Discrete-optimization preview material; no source in the vetted pool covers it, so definitions and proofs are given in full in this unit."
@@ -2883,7 +2949,7 @@
      ]
     },
     {
-     "q": "Greedy set cover on a universe of size $n$: what factor does the charging argument in this unit establish?",
+     "q": "Greedy set cover on a universe of size $n$: what is the strongest factor the charging argument in this unit establishes?",
      "options": [
       "$2$, by a matching argument like vertex cover",
       "$\\sqrt{n}$, by balancing set sizes chosen",
@@ -2891,7 +2957,7 @@
       "$H_n=\\Theta(\\log n)$ by charging argument"
      ],
      "answer": 3,
-     "explanation": "The charging proof gives the harmonic factor $H_n=\\Theta(\\log n)$, which is the strongest factor it establishes; $n$ is also a valid guarantee but weaker, since $H_n\\le n$. For polynomial-time algorithms the harmonic factor is essentially optimal in general, unless P $=$ NP (stated without proof in this unit).",
+     "explanation": "The charging proof gives the harmonic factor $H_n=\\Theta(\\log n)$, which is the strongest factor it establishes; $n$ is also a valid guarantee but weaker, since $H_n\\le n$. For polynomial-time algorithms the harmonic factor is essentially optimal in general, precisely, no polynomial-time algorithm guarantees a factor $(1-\\varepsilon)\\ln n$ for any fixed $\\varepsilon>0$ unless P $=$ NP (Dinur–Steurer, cited in this unit).",
      "sourceRefs": [
       {
        "synthesis": "Original item on the guarantee/distinction proved in this unit; no optimization text is in the vetted pool."
@@ -2899,7 +2965,7 @@
      ]
     },
     {
-     "q": "Which problem is polynomial-time solvable exactly?",
+     "q": "Which problem is known to have a polynomial-time exact algorithm?",
      "options": [
       "Minimum spanning tree in a weighted graph",
       "Travelling salesman tour of minimum length",
@@ -2907,10 +2973,14 @@
       "Knapsack with arbitrary sizes and values"
      ],
      "answer": 0,
-     "explanation": "MST is solved greedily (Kruskal/Prim) via the cut property; the others listed are NP-hard.",
+     "explanation": "MST is solved greedily (Kruskal/Prim) via the cut property. The others listed are NP-hard, so no polynomial-time exact algorithm is known for them; one existing would imply P $=$ NP, which NP-hardness alone does not rule out.",
      "sourceRefs": [
       {
        "synthesis": "Original item on the hardness classification stated in this unit."
+      },
+      {
+       "source": "karp-1972-reducibility",
+       "locator": "NP-completeness of knapsack and set covering (decision forms)"
       }
      ]
     },
@@ -2939,7 +3009,7 @@
       "Value density should be computed per weight squared"
      ],
      "answer": 2,
-     "explanation": "Greedy is optimal for matroid-like structure and fails without it; knapsack still has good approximations by other methods.",
+     "explanation": "A suitable exchange argument, as for matroid-like structure, gives a sufficient guarantee for greedy; without such a guarantee greedy can fail, though it can also succeed on particular problems or instances. Knapsack still has good approximations by other methods.",
      "sourceRefs": [
       {
        "synthesis": "Synthesis of the counterexample."

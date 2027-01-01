@@ -36,6 +36,13 @@
    "author": "Gilbert Strang",
    "kind": "university-course",
    "publisher": "MIT OpenCourseWare"
+  },
+  {
+   "id": "golub-van-loan-matrix-computations",
+   "title": "Matrix Computations (4th edition)",
+   "author": "Gene H. Golub and Charles F. Van Loan",
+   "kind": "textbook",
+   "publisher": "Johns Hopkins University Press"
   }
  ],
  "units": [
@@ -47,7 +54,7 @@
    "prereqs": [
     "vectors-and-geometry-in-r-n"
    ],
-   "entry": "A vector is often drawn as an arrow, but the same algebra also works for lists of numbers, polynomials, functions, and signals. A vector space is a collection of such objects where you can add two of them and stretch one by a number, with the familiar rules holding. This abstraction matters because one proof then covers geometry, data, and differential equations at once. A subspace is a smaller collection inside it that is closed under those same operations, like a plane through the origin inside three-dimensional space. Recognizing subspaces is the first step toward describing every solution set in linear algebra.",
+   "entry": "A vector is often drawn as an arrow, but the same algebra also works for lists of numbers, polynomials, functions, and signals. A vector space is a collection of such objects where you can add two of them and stretch one by a number, with the familiar rules holding. This abstraction matters because one proof then covers geometry, data, and differential equations at once. A subspace is a collection within the space, possibly the entire space itself, that is closed under those same operations, like a plane through the origin inside three-dimensional space. Recognizing subspaces is the first step toward describing every solution set in linear algebra.",
    "objectives": [
     "Test whether a set with given operations is a vector space",
     "Apply the subspace test, including checking the zero vector",
@@ -209,8 +216,8 @@
     {
      "type": "code",
      "language": "python",
-     "code": "import numpy as np\nu = np.array([1, 1, 3]); v = np.array([2, -1, 0])\nw = 2*u - 3*v\nprint(w, w[0] + 2*w[1] - w[2])  # expect [-4  5  6] 0",
-     "caption": "Checking closure numerically for the plane x + 2y - z = 0; expected output [-4  5  6] 0."
+     "code": "import numpy as np\nu = np.array([1, 1, 3]); v = np.array([2, -1, 0])\nw = 2*u - 3*v\nprint(w, w[0] + 2*w[1] - w[2])  # expect [-4  5  6] 0\nbasis = np.column_stack([[1, 0, 1], [0, 1, 2]])  # basis of the plane x + 2y - z = 0\ntarget = np.array([3., 1., 5.])\ncoef, *_ = np.linalg.lstsq(basis, target, rcond=None)\nprint(coef, round(float(np.linalg.norm(basis @ coef - target)), 12))  # expect [3. 1.] 0.0",
+     "caption": "Illustrating closure on one example and checking span membership for the plane x + 2y - z = 0; expected output [-4  5  6] 0, then [3. 1.] 0.0 (target = 3*(1,0,1) + 1*(0,1,2)). The example illustrates closure; it does not prove it."
     },
     {
      "type": "warning",
@@ -475,7 +482,7 @@
      ]
     }
    ],
-   "codeNote": "Python checks closure and span membership numerically with NumPy; the proofs themselves are done by hand.",
+   "codeNote": "Python illustrates closure on one numerical example and checks span membership numerically with NumPy; a numerical example illustrates closure without proving it, and the proofs themselves are done by hand.",
    "lecture": {
     "shortOutline": [
      "Why abstract vectors",
@@ -672,14 +679,14 @@
       "$\\dim\\mathbb{R}^n=n$; polynomials of degree at most $n$ have dimension $n+1$ with basis $1,x,\\dots,x^n$.",
       "Any independent list in a finite-dimensional space extends to a basis.",
       "Any spanning list contains a basis, obtained by deleting redundant vectors.",
-      "A subspace $W$ of $V$ has $\\dim W\\le\\dim V$, with equality only if $W=V$."
+      "A subspace $W$ of a finite-dimensional $V$ has $\\dim W\\le\\dim V$, with equality only if $W=V$ (finite dimensionality is essential for the equality clause)."
      ]
     },
     {
      "type": "code",
      "language": "python",
-     "code": "import numpy as np\nA = np.array([[1,0,1],[0,1,1],[1,1,0]], dtype=float)  # columns are the vectors\nprint(round(np.linalg.det(A)))  # nonzero det => independent; expect -2",
-     "caption": "Determinant test for independence of three vectors in R^3; expected output -2 (nonzero, so independent)."
+     "code": "import numpy as np\nA = np.array([[1,0,1],[0,1,1],[1,1,0]], dtype=float)  # columns are the vectors\nprint(round(np.linalg.det(A)))  # preview: nonzero det iff columns independent (proved in the determinants unit); expect -2",
+     "caption": "Determinant test preview for independence of three vectors in R^3; expected output -2. The determinant unit later proves that a square matrix has nonzero determinant exactly when its columns are independent, which is why this test works."
     },
     {
      "type": "warning",
@@ -749,7 +756,7 @@
     },
     {
      "front": "How do you extend an independent list to a basis?",
-     "back": "Keep adding vectors outside the current span; the process stops at a spanning independent list.",
+     "back": "In a finite-dimensional space, keep adding vectors outside the current span; finite dimensionality guarantees the process stops, at a spanning independent list (a basis).",
      "sourceRefs": [
       {
        "source": "axler-linear-algebra-done-right",
@@ -779,9 +786,9 @@
     {
      "q": "The number of vectors in a basis of a $5$-dimensional space is:",
      "options": [
-      "any number of vectors at all",
-      "at least $5$ vectors in total",
-      "at most $5$ vectors in total",
+      "exactly $4$ vectors in total",
+      "exactly $6$ vectors in total",
+      "exactly $10$ vectors in total",
       "exactly $5$ vectors in total"
      ],
      "answer": 3,
@@ -847,7 +854,7 @@
     {
      "q": "$(1,1),(2,2)$ in $\\mathbb{R}^2$ are dependent because:",
      "options": [
-      "both vectors have equal coordinates",
+      "both vectors have positive coordinates",
       "$(2,2)=2(1,1)$ is a multiple",
       "their dot product is not zero",
       "neither vector is a unit vector"
@@ -920,7 +927,7 @@
       "Uses matrix_rank and compares with 3",
       "States rank 3 means independent (a basis of R^3)"
      ],
-     "solution": "In Python: A = np.array([[1,0,2],[2,1,0],[0,3,1]], dtype=float), then np.linalg.matrix_rank(A) returns 3. The rank is $3$, equal to the number of vectors, so they are independent and form a basis of $\\mathbb{R}^3$. (The determinant is $13\\ne0$, confirming this.)",
+     "solution": "In Python: A = np.array([[1,0,2],[2,1,0],[0,3,1]], dtype=float), then np.linalg.matrix_rank(A) returns 3. The rank is $3$, equal to the number of vectors; since rank counts the dimension of the column space (equivalently, the number of independent columns — the systems unit develops this), three columns spanning a $3$-dimensional space are independent and form a basis of $\\mathbb{R}^3$. (The determinant is $13\\ne0$, confirming this.)",
      "sourceRefs": [
       {
        "source": "mit-1806-linear-algebra",
@@ -1008,7 +1015,7 @@
     {
      "type": "theorem",
      "title": "Composition is matrix multiplication",
-     "text": "If $S:V\\to W$ and $T:W\\to U$ are linear with matrices $B$ and $A$ in chosen bases, then $T\\circ S$ has matrix $AB$. In particular matrix multiplication is associative because composition of maps is, but it is not commutative in general because composition is not.",
+     "text": "If $S:V\\to W$ and $T:W\\to U$ are linear with matrices $B$ and $A$ in chosen bases — using the same basis of the intermediate space $W$ as codomain basis for $S$ and domain basis for $T$ — then $T\\circ S$ has matrix $AB$. In particular matrix multiplication is associative because composition of maps is, but it is not commutative in general because composition is not.",
      "proof": "The $j$-th column of the matrix of $T\\circ S$ is the coordinate vector of $T(S(e_j))$. Writing $S(e_j)$ in the basis of $W$ using column $j$ of $B$ and applying $T$ expresses the result as the same combination of columns of $A$, which is exactly column $j$ of $AB$.",
      "sourceRefs": [
       {
@@ -1110,7 +1117,7 @@
       "$T$ is injective if and only if $\\ker T=\\{0\\}$.",
       "$T$ is surjective if and only if its image is the whole codomain.",
       "For $T:V\\to V$ finite-dimensional, injective, surjective, and invertible are equivalent.",
-      "Changing bases replaces $A$ by $P^{-1}AP$ (similar matrices) for maps $V\\to V$."
+      "For a map $V\\to V$, changing to a new basis in both domain and codomain replaces $A$ by $P^{-1}AP$ (similar matrices), where the columns of $P$ are the new basis vectors expressed in the old basis. With independent basis changes in domain and codomain the law is instead $Q^{-1}AP$ for the two change-of-basis matrices."
      ]
     },
     {
@@ -1217,13 +1224,13 @@
     {
      "q": "The columns of the matrix of $T$ are:",
      "options": [
-      "eigenvectors of the transformation",
-      "images of the domain basis vectors",
-      "rows of the inverse transformation",
-      "images of the codomain basis vectors"
+      "eigenvectors of the transformation itself",
+      "coordinates of $T$(domain basis vectors)",
+      "rows of the inverse transformation matrix",
+      "coordinate vectors of codomain basis images"
      ],
      "answer": 1,
-     "explanation": "Column $j$ records $T$ of the $j$-th basis vector.",
+     "explanation": "Column $j$ is the coordinate vector, in the chosen codomain basis, of $T$ applied to the $j$-th domain basis vector.",
      "sourceRefs": [
       {
        "source": "strang-introduction-to-linear-algebra",
@@ -1429,7 +1436,7 @@
     {
      "type": "definition",
      "title": "Rank and nullity",
-     "text": "Elimination means using row operations (swap rows, scale a row, add a multiple of one row to another) to reach echelon form, where each nonzero row begins with a leading entry strictly to the right of the row above. That leading entry is a pivot; its column is a pivot column, and variables in non-pivot columns are free variables, which may be assigned arbitrary values. The rank of $A$ (or of a linear map $T$) is the dimension of its image (column space). The nullity is the dimension of its kernel (null space). In elimination, rank equals the number of pivots and nullity equals the number of free variables.",
+     "text": "Elimination means using elementary row operations (swap rows, multiply a row by a nonzero scalar, add a multiple of one row to another) to reach echelon form, where each nonzero row begins with a leading entry strictly to the right of the row above and all zero rows lie below the nonzero rows. That leading entry is a pivot; its column is a pivot column, and variables in non-pivot columns of the coefficient matrix are free variables, which may be assigned arbitrary values. In an augmented matrix a pivot in the augmented (right-hand-side) column is not a variable at all: it signals an inconsistent system. The rank of $A$ (or of a linear map $T$) is the dimension of its image (column space). The nullity is the dimension of its kernel (null space). In elimination, rank equals the number of pivots and nullity equals the number of free variables.",
      "sourceRefs": [
       {
        "source": "beezer-first-course-linear-algebra",
@@ -1752,7 +1759,8 @@
      "rubric": [
       "Eliminates to a system with pivots in x and y",
       "Finds a particular solution and the null direction",
-      "Writes solutions as particular plus t times null vector"
+      "Writes solutions as particular plus t times null vector",
+      "States rank $2$ and nullity $1$ explicitly"
      ],
      "solution": "Subtracting twice the first equation from the second gives $y+z=1$. With $z=t$ free, $y=1-t$ and $x=4-2(1-t)-t=2+t$. Rank is $2$, nullity is $1$, and solutions are $(2,1,0)+t(1,-1,1)$; check the null vector: $1-2+1=0$ and $2-5+3=0$.",
      "sourceRefs": [
@@ -2169,10 +2177,10 @@
     {
      "q": "The area of the parallelogram spanned by $(1,0)$ and $(1,2)$ is:",
      "options": [
-      "$3$, from adding coordinate entries",
-      "$\\sqrt5$, from the longer side length",
-      "$1$, from the base length alone",
-      "$2$, from $|\\det\\begin{pmatrix}1&1\\\\0&2\\end{pmatrix}|=2$"
+      "$3$ exactly",
+      "$\\sqrt5$ exactly",
+      "$1$ exactly",
+      "$2$ exactly"
      ],
      "answer": 3,
      "explanation": "Area equals absolute determinant: $|1\\cdot2-1\\cdot0|=2$.",
@@ -2292,7 +2300,7 @@
     "Define eigenvalues and eigenvectors and verify candidates",
     "Compute characteristic polynomials and eigenvalues of small matrices",
     "Find eigenspaces as null spaces of A - lambda I",
-    "Relate eigenvalues to trace, determinant, and triangular form"
+    "Relate eigenvalues to trace (the sum of the diagonal entries), determinant, and triangular form"
    ],
    "blocks": [
     {
@@ -2333,7 +2341,7 @@
     {
      "type": "example",
      "title": "A symmetric example",
-     "text": "For $A=\\begin{pmatrix}2&1\\\\1&2\\end{pmatrix}$, $\\det(A-\\lambda I)=(2-\\lambda)^2-1=\\lambda^2-4\\lambda+3=(\\lambda-3)(\\lambda-1)$. For $\\lambda=3$, $A-3I=\\begin{pmatrix}-1&1\\\\1&-1\\end{pmatrix}$ has null space spanned by $(1,1)$; indeed $A(1,1)=(3,3)$. For $\\lambda=1$, the eigenspace is spanned by $(1,-1)$, and $A(1,-1)=(1,-1)$. Note trace $4=3+1$ and determinant $3=3\\cdot1$.",
+     "text": "For $A=\\begin{pmatrix}2&1\\\\1&2\\end{pmatrix}$, $\\det(A-\\lambda I)=(2-\\lambda)^2-1=\\lambda^2-4\\lambda+3=(\\lambda-3)(\\lambda-1)$. For $\\lambda=3$, $A-3I=\\begin{pmatrix}-1&1\\\\1&-1\\end{pmatrix}$ has null space spanned by $(1,1)$; indeed $A(1,1)=(3,3)$. For $\\lambda=1$, the eigenspace is spanned by $(1,-1)$, and $A(1,-1)=(1,-1)$. Note the trace $\\operatorname{tr}(A)=\\sum_i a_{ii}=2+2=4$, equal to $3+1$, and determinant $3=3\\cdot1$.",
      "sourceRefs": [
       {
        "source": "strang-introduction-to-linear-algebra",
@@ -2344,7 +2352,7 @@
     {
      "type": "example",
      "title": "Two distinct eigenvalues",
-     "text": "For $A=\\begin{pmatrix}4&1\\\\2&3\\end{pmatrix}$, the characteristic polynomial is $(4-\\lambda)(3-\\lambda)-2=\\lambda^2-7\\lambda+10=(\\lambda-5)(\\lambda-2)$. For $\\lambda=5$: $A-5I=\\begin{pmatrix}-1&1\\\\2&-2\\end{pmatrix}$, null space spanned by $(1,1)$. For $\\lambda=2$: $A-2I=\\begin{pmatrix}2&1\\\\2&1\\end{pmatrix}$, null space spanned by $(1,-2)$. Trace $7=5+2$, determinant $10=5\\cdot2$.",
+     "text": "For $A=\\begin{pmatrix}4&1\\\\2&3\\end{pmatrix}$, the characteristic polynomial is $(4-\\lambda)(3-\\lambda)-2=\\lambda^2-7\\lambda+10=(\\lambda-5)(\\lambda-2)$. For $\\lambda=5$: $A-5I=\\begin{pmatrix}-1&1\\\\2&-2\\end{pmatrix}$, null space spanned by $(1,1)$. For $\\lambda=2$: $A-2I=\\begin{pmatrix}2&1\\\\2&1\\end{pmatrix}$, null space spanned by $(1,-2)$. Trace $\\operatorname{tr}(A)=4+3=7=5+2$, determinant $10=5\\cdot2$.",
      "sourceRefs": [
       {
        "source": "mit-1806-linear-algebra",
@@ -2434,7 +2442,7 @@
       "Eigenvalues of a triangular matrix are its diagonal entries.",
       "$\\lambda=0$ is an eigenvalue iff $A$ is singular.",
       "Over $\\mathbb{C}$, the eigenvalues of $A^k$ are $\\lambda^k$ for the eigenvalues $\\lambda$ of $A$ counted with algebraic multiplicity; over $\\mathbb{R}$ this can fail, since the $90^\\circ$ rotation has no real eigenvalues while its square has eigenvalue $-1$. If $A$ is invertible, the eigenvalues of $A^{-1}$ are $1/\\lambda$.",
-      "Sum of eigenvalues (with multiplicity, over $\\mathbb{C}$) is the trace; product is the determinant."
+      "Sum of eigenvalues (with multiplicity, over $\\mathbb{C}$) is the trace $\\operatorname{tr}(A)=\\sum_i a_{ii}$, the sum of the diagonal entries; product is the determinant."
      ]
     },
     {
@@ -2632,7 +2640,7 @@
       "dependent whenever there are three"
      ],
      "answer": 0,
-     "explanation": "Distinct-eigenvalue eigenvectors are independent; orthogonality needs symmetry.",
+     "explanation": "Distinct-eigenvalue eigenvectors are independent; distinct eigenvalues alone do not guarantee orthogonality, while real symmetry does guarantee it.",
      "sourceRefs": [
       {
        "source": "axler-linear-algebra-done-right",
@@ -2875,6 +2883,12 @@
       "Over $\\mathbb{C}$, diagonalizable matrices are dense among all matrices: tiny perturbations usually split repeated eigenvalues. Over $\\mathbb{R}$ this fails, since matrices near a $90^\\circ$ rotation all have non-real eigenvalues and so cannot be diagonalized over $\\mathbb{R}$.",
       "Jordan form is theoretically complete but numerically unstable to compute; practical algorithms use Schur form instead.",
       "Real symmetric matrices are always diagonalizable with orthogonal $P$, a later unit's spectral theorem. Complex symmetric is not enough: $\\begin{pmatrix}1&i\\\\i&-1\\end{pmatrix}$ is symmetric and nonzero but squares to $0$, so it is not diagonalizable; the complex analogue needs Hermitian, $A^*=A$."
+     ],
+     "sourceRefs": [
+      {
+       "source": "golub-van-loan-matrix-computations",
+       "locator": "ch. 7, eigenvalue problems (Schur decomposition and its numerical stability)"
+      }
      ]
     },
     {
@@ -2886,7 +2900,7 @@
     {
      "type": "warning",
      "title": "Common error",
-     "text": "Repeated eigenvalues do not by themselves block diagonalization; only a shortfall of eigenvectors does. Conversely, distinct eigenvalues guarantee diagonalizability but say nothing about orthogonality of eigenvectors, which needs symmetry."
+     "text": "Repeated eigenvalues do not by themselves block diagonalization; only a shortfall of eigenvectors does. Conversely, distinct eigenvalues guarantee diagonalizability but say nothing about orthogonality of eigenvectors, which distinct eigenvalues alone do not guarantee (real symmetry does)."
     }
    ],
    "cards": [
@@ -2902,7 +2916,7 @@
     },
     {
      "front": "Algebraic versus geometric multiplicity?",
-     "back": "Algebraic: multiplicity as a characteristic root. Geometric: dimension of the eigenspace. Diagonalizable iff equal for every eigenvalue.",
+     "back": "Algebraic: multiplicity as a characteristic root. Geometric: dimension of the eigenspace. Diagonalizable (over a field where the characteristic polynomial splits) iff equal for every eigenvalue.",
      "sourceRefs": [
       {
        "source": "axler-linear-algebra-done-right",
@@ -2955,7 +2969,8 @@
      "back": "It is discontinuous under perturbation: tiny errors can change block structure, so Schur form is used instead.",
      "sourceRefs": [
       {
-       "synthesis": "Standard numerical-linear-algebra caution, stated qualitatively."
+       "source": "golub-van-loan-matrix-computations",
+       "locator": "ch. 7, eigenvalue problems (Schur decomposition and its numerical stability)"
       }
      ]
     }
@@ -3047,7 +3062,7 @@
      ]
     },
     {
-     "q": "Repeated eigenvalue with full eigenspace, like identity, is:",
+     "q": "The identity matrix, whose repeated eigenvalue $1$ has geometric multiplicity equal to its algebraic multiplicity, is:",
      "options": [
       "diagonalizable despite the repetition",
       "similar to one large Jordan block",
@@ -3181,7 +3196,7 @@
     {
      "type": "definition",
      "title": "Inner product",
-     "text": "An inner product on a real vector space $V$ assigns $\\langle u,v\\rangle$ to each pair, linear in each argument, symmetric ($\\langle u,v\\rangle=\\langle v,u\\rangle$), and positive definite: $\\langle v,v\\rangle\\ge0$ with equality only for $v=0$. The norm is $\\|v\\|=\\sqrt{\\langle v,v\\rangle}$, and $u,v$ are orthogonal if $\\langle u,v\\rangle=0$. Over $\\mathbb{C}$, symmetry becomes conjugate symmetry ($\\langle u,v\\rangle=\\overline{\\langle v,u\\rangle}$) and the convention here is linearity in the first argument with conjugate linearity in the second; the projection and coordinate formulas below then hold verbatim over $\\mathbb{C}$, while angles are a real-only notion.",
+     "text": "An inner product on a real vector space $V$ assigns $\\langle u,v\\rangle$ to each pair, linear in each argument, symmetric ($\\langle u,v\\rangle=\\langle v,u\\rangle$), and positive definite: $\\langle v,v\\rangle\\ge0$ with equality only for $v=0$. The norm is $\\|v\\|=\\sqrt{\\langle v,v\\rangle}$, and $u,v$ are orthogonal if $\\langle u,v\\rangle=0$. Over $\\mathbb{C}$, symmetry becomes conjugate symmetry ($\\langle u,v\\rangle=\\overline{\\langle v,u\\rangle}$) and the convention here is linearity in the first argument with conjugate linearity in the second; the projection and coordinate formulas below then hold over $\\mathbb{C}$ with the stated convention. This unit defines the ordinary cosine angle only in the real case; complex spaces admit other angle notions (for example via $\\operatorname{Re}\\langle u,v\\rangle$ or $|\\langle u,v\\rangle|$), which are not used here.",
      "sourceRefs": [
       {
        "source": "axler-linear-algebra-done-right",
@@ -3197,7 +3212,7 @@
      "type": "theorem",
      "title": "Cauchy-Schwarz and triangle inequalities",
      "text": "For all $u,v$, $|\\langle u,v\\rangle|\\le\\|u\\|\\|v\\|$, with equality iff $u,v$ are linearly dependent. Consequently $\\|u+v\\|\\le\\|u\\|+\\|v\\|$, and, in the real case, the angle between nonzero vectors is defined by $\\cos\\theta=\\langle u,v\\rangle/(\\|u\\|\\|v\\|)$.",
-     "proof": "Written for the real case; over $\\mathbb{C}$ the same argument with $t=\\langle u,v\\rangle/\\|v\\|^2$ and $|\\langle u,v\\rangle|^2$ in place of $\\langle u,v\\rangle^2$ works verbatim. If $v=0$ both sides are $0$. Otherwise expand $0\\le\\|u-tv\\|^2=\\|u\\|^2-2t\\langle u,v\\rangle+t^2\\|v\\|^2$ and choose $t=\\langle u,v\\rangle/\\|v\\|^2$ to get $\\langle u,v\\rangle^2\\le\\|u\\|^2\\|v\\|^2$. Equality forces $\\|u-tv\\|=0$ for this $t$, so $u=tv$ and the two vectors are dependent (and $v=0$ is dependent trivially); conversely, substituting $u=tv$ shows dependent vectors give equality. The triangle inequality follows by expanding $\\|u+v\\|^2$ and bounding the cross term with Cauchy-Schwarz.",
+     "proof": "If $v=0$ both sides are $0$. In the real case expand $0\\le\\|u-tv\\|^2=\\|u\\|^2-2t\\langle u,v\\rangle+t^2\\|v\\|^2$ and choose $t=\\langle u,v\\rangle/\\|v\\|^2$ to get $\\langle u,v\\rangle^2\\le\\|u\\|^2\\|v\\|^2$. Over $\\mathbb{C}$, with linearity in the first argument, the expansion is instead $\\|u-tv\\|^2=\\|u\\|^2-2\\operatorname{Re}(\\overline{t}\\langle u,v\\rangle)+|t|^2\\|v\\|^2$; the same choice $t=\\langle u,v\\rangle/\\|v\\|^2$ then gives $|\\langle u,v\\rangle|^2\\le\\|u\\|^2\\|v\\|^2$. Equality forces $\\|u-tv\\|=0$ for this $t$, so $u=tv$ and the two vectors are dependent (and $v=0$ is dependent trivially); conversely, substituting $u=tv$ shows dependent vectors give equality. The triangle inequality follows by expanding $\\|u+v\\|^2=\\|u\\|^2+2\\operatorname{Re}\\langle u,v\\rangle+\\|v\\|^2$ (the real part is redundant over $\\mathbb{R}$) and bounding the cross term with Cauchy-Schwarz.",
      "sourceRefs": [
       {
        "source": "axler-linear-algebra-done-right",
@@ -3209,7 +3224,7 @@
      "type": "theorem",
      "title": "Pythagoras and projection",
      "text": "If $u\\perp v$ then $\\|u+v\\|^2=\\|u\\|^2+\\|v\\|^2$. For nonzero $w$, the projection of $v$ onto the line spanned by $w$ is $\\operatorname{proj}_w v=\\frac{\\langle v,w\\rangle}{\\langle w,w\\rangle}w$, and the residual $v-\\operatorname{proj}_w v$ is orthogonal to $w$, making the projection the closest point of the line to $v$.",
-     "proof": "Expand $\\|u+v\\|^2=\\|u\\|^2+2\\langle u,v\\rangle+\\|v\\|^2$ and use orthogonality. For projection, $\\langle v-cw,w\\rangle=0$ forces $c=\\langle v,w\\rangle/\\langle w,w\\rangle$; closeness follows from Pythagoras applied to $v-cw$ split along and across the line.",
+     "proof": "Expand $\\|u+v\\|^2=\\|u\\|^2+2\\operatorname{Re}\\langle u,v\\rangle+\\|v\\|^2$ (over $\\mathbb{R}$ the real part is redundant) and use orthogonality. For projection, $\\langle v-cw,w\\rangle=0$ forces $c=\\langle v,w\\rangle/\\langle w,w\\rangle$; closeness follows from Pythagoras applied to $v-cw$ split along and across the line.",
      "sourceRefs": [
       {
        "source": "strang-introduction-to-linear-algebra",
@@ -3376,7 +3391,7 @@
     },
     {
      "front": "Projection onto span{w} formula?",
-     "back": "$\\frac{\\langle v,w\\rangle}{\\langle w,w\\rangle}w$, with residual orthogonal to $w$.",
+     "back": "For $w\\ne0$: $\\frac{\\langle v,w\\rangle}{\\langle w,w\\rangle}w$, with residual orthogonal to $w$.",
      "sourceRefs": [
       {
        "source": "strang-introduction-to-linear-algebra",

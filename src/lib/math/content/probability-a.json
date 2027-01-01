@@ -164,7 +164,7 @@
     {
      "type": "counterexample",
      "title": "Equally likely cannot be assumed on infinite sets",
-     "text": "There is no probability measure on the positive integers assigning the same probability $c$ to every singleton $\\{n\\}$. If $c>0$, countable additivity gives $P(\\mathbb{N})=\\sum_n c=\\infty$, contradicting $P(\\mathbb{N})=1$; if $c=0$, the sum is $0$, also a contradiction. Uniform choice from an infinite list needs a different structure, such as a density or a limit of finite models.",
+     "text": "There is no probability measure on the positive integers assigning the same probability $c$ to every singleton $\\{n\\}$. If $c>0$, countable additivity gives $P(\\mathbb{N})=\\sum_n c=\\infty$, contradicting $P(\\mathbb{N})=1$; if $c=0$, the sum is $0$, also a contradiction. No density on the positive integers repairs this: a density with respect to counting measure is exactly the list of singleton probabilities, which must sum to $1$ and so cannot be constant and positive. Limits of finite uniform models can also lose mass at infinity (uniform on $\\{1,\\dots,n\\}$ puts mass $1/n$ on each fixed integer, tending to $0$), so they do not converge to a uniform law on all positive integers either; a genuinely different, non-uniform model is required.",
      "sourceRefs": [
       {
        "source": "ross-first-course",
@@ -178,7 +178,7 @@
     {
      "type": "warning",
      "title": "Common error",
-     "text": "Do not assign equal probabilities to descriptions merely because they are listed side by side. Sums of two dice, numbers of heads in several tosses, and waiting times are aggregates of unequal numbers of equally likely outcomes. First refine to a sample space where symmetry justifies equal weights, or assign weights from a stated model."
+     "text": "Do not assign equal probabilities to descriptions merely because they are listed side by side. In discrete counting models, sums of two dice and numbers of heads in several tosses aggregate unequal numbers of equally likely elementary outcomes, so first refine to a sample space where symmetry justifies equal weights. Continuous quantities such as waiting times are different again: they need a density-based model (probability as area), not equal weights on listed values."
     },
     {
      "type": "diagram",
@@ -312,7 +312,7 @@
    ],
    "quiz": [
     {
-     "q": "Two fair dice are rolled. What is the probability the sum is 7?",
+     "q": "Two independent fair dice are rolled. What is the probability the sum is 7?",
      "options": [
       "$1/12$",
       "$1/7$",
@@ -382,7 +382,7 @@
     {
      "q": "Which collection must an event sigma-algebra be closed under?",
      "options": [
-      "Only finite intersections of events",
+      "Uncountable unions of arbitrary events",
       "Subsets of every single event",
       "Complements of the empty set only",
       "Complements and countable unions"
@@ -414,10 +414,10 @@
      ]
     },
     {
-     "q": "Why are dice sums 2 through 12 not equally likely?",
+     "q": "For two independent fair dice, why are sums 2 through 12 not equally likely?",
      "options": [
       "Different sums contain different pair counts",
-      "Some sums cannot occur on fair dice",
+      "Some sums cannot occur on fair dice rolls at all",
       "Ordered pairs have unequal probabilities",
       "The dice are not independent of each other"
      ],
@@ -434,7 +434,7 @@
    "practice": [
     {
      "kind": "computation",
-     "prompt": "Three fair coins are tossed. Compute $P(\\text{at least two heads})$ and $P(\\text{exactly two heads})$, listing the sample space reasoning explicitly.",
+     "prompt": "Three independent fair coins are tossed. Compute $P(\\text{at least two heads})$ and $P(\\text{exactly two heads})$, listing the sample space reasoning explicitly.",
      "rubric": [
       "Uses 8 equally likely ordered outcomes",
       "Counts 4 outcomes with at least two heads",
@@ -610,7 +610,7 @@
     {
      "type": "example",
      "title": "Dice given an even sum",
-     "text": "Roll two fair dice and learn the sum is even. There are $18$ ordered pairs with even sum: $9$ with both dice odd and $9$ with both even. Therefore $P(\\text{both odd}\\mid\\text{sum even})=9/18=1/2$. Conditioning restricted attention to the even-sum pairs and rescaled.",
+     "text": "Roll two independent fair dice and learn the sum is even. There are $18$ ordered pairs with even sum: $9$ with both dice odd and $9$ with both even. Therefore $P(\\text{both odd}\\mid\\text{sum even})=9/18=1/2$. Conditioning restricted attention to the even-sum pairs and rescaled.",
      "sourceRefs": [
       {
        "source": "grinstead-snell",
@@ -624,7 +624,7 @@
     {
      "type": "definition",
      "title": "Independence of events",
-     "text": "Events $A$ and $B$ are independent if $P(A\\cap B)=P(A)P(B)$. When $P(B)>0$ this is equivalent to $P(A\\mid B)=P(A)$: learning $B$ does not change the probability of $A$. A collection of events is mutually independent if every subcollection satisfies the product formula for its intersection.",
+     "text": "Events $A$ and $B$ are independent if $P(A\\cap B)=P(A)P(B)$. When $P(B)>0$ this is equivalent to $P(A\\mid B)=P(A)$: learning $B$ does not change the probability of $A$. A collection of events is mutually independent if every finite subcollection satisfies the product formula for its intersection.",
      "sourceRefs": [
       {
        "source": "ross-first-course",
@@ -639,7 +639,7 @@
     {
      "type": "counterexample",
      "title": "Pairwise independence is not mutual independence",
-     "text": "Toss two fair coins. Let $A$ be first coin heads, $B$ second coin heads, and $C$ the coins agree. Each pair is independent: for instance $P(A\\cap C)=P(HH)=1/4=(1/2)(1/2)$. But $P(A\\cap B\\cap C)=P(HH)=1/4\\ne(1/2)^3=1/8$, so the three are not mutually independent. Checking pairs alone is insufficient.",
+     "text": "Toss two independent fair coins. Let $A$ be first coin heads, $B$ second coin heads, and $C$ the coins agree. Each pair is independent: for instance $P(A\\cap C)=P(HH)=1/4=(1/2)(1/2)$. But $P(A\\cap B\\cap C)=P(HH)=1/4\\ne(1/2)^3=1/8$, so the three are not mutually independent. Checking pairs alone is insufficient.",
      "sourceRefs": [
       {
        "source": "ross-first-course",
@@ -654,7 +654,7 @@
     {
      "type": "warning",
      "title": "Common error",
-     "text": "Never confuse $P(+\\mid D)$ with $P(D\\mid +)$. The first is a property of the test among people with the condition; the second depends also on prevalence. This transposed-conditional error is the base-rate fallacy in medical, legal, and security settings."
+     "text": "Never confuse $P(+\\mid D)$ with $P(D\\mid +)$. The first is a property of the test among people with the condition; the second depends also on prevalence. This transposed-conditional error is closely related to, but distinct from, base-rate neglect: ignoring the prevalence (prior) when judging $P(D\\mid +)$ is the base-rate fallacy, and one can commit it without literally swapping the two conditionals. Both errors arise in medical, legal, and security settings."
     },
     {
      "type": "diagram",
@@ -696,7 +696,7 @@
     },
     {
      "type": "para",
-     "text": "Odds form is often clearer: posterior odds equal prior odds times the likelihood ratio $P(A\\mid B)/P(A\\mid B^c)$. Evidence with likelihood ratio near one barely moves belief, however dramatic it sounds; evidence many times more likely under one hypothesis than another moves it a lot.",
+     "text": "Odds form is often clearer: posterior odds equal prior odds times the likelihood ratio $P(A\\mid B)/P(A\\mid B^c)$ (an ordinary finite ratio when $P(A\\mid B^c)>0$; a zero denominator means the evidence rules out $B^c$ rather than giving a finite multiplier). Evidence with likelihood ratio near one barely moves belief, however dramatic it sounds; evidence many times more likely under one hypothesis than another moves it a lot.",
      "sourceRefs": [
       {
        "source": "mit-18600",
@@ -721,7 +721,7 @@
     },
     {
      "front": "State the law of total probability.",
-     "back": "If $B_i$ partition the sample space, $P(A)=\\sum_i P(B_i)P(A\\mid B_i)$.",
+     "back": "If $B_i$ partition the sample space and each $P(B_i)>0$, $P(A)=\\sum_i P(B_i)P(A\\mid B_i)$ (terms with $P(B_i)=0$ contribute $0$ and are omitted, since the elementary conditional probability is undefined there).",
      "sourceRefs": [
       {
        "source": "grinstead-snell",
@@ -751,7 +751,7 @@
     },
     {
      "front": "Define independence of two events.",
-     "back": "$P(A\\cap B)=P(A)P(B)$, equivalently conditioning on one does not change the other probability.",
+     "back": "$P(A\\cap B)=P(A)P(B)$; when the conditioning event has positive probability this is equivalent to conditioning on it not changing the other probability.",
      "sourceRefs": [
       {
        "source": "ross-first-course",
@@ -771,7 +771,7 @@
     },
     {
      "front": "What is a likelihood ratio?",
-     "back": "$P(\\text{evidence}\\mid H)/P(\\text{evidence}\\mid H^c)$; posterior odds equal prior odds times this ratio.",
+     "back": "$P(\\text{evidence}\\mid H)/P(\\text{evidence}\\mid H^c)$, defined as an ordinary ratio when the denominator is nonzero; posterior odds equal prior odds times this ratio.",
      "sourceRefs": [
       {
        "synthesis": "derived from Bayes rule in odds form"
@@ -866,7 +866,7 @@
      ]
     },
     {
-     "q": "Two fair dice show an even sum. What is the probability both dice are odd?",
+     "q": "Two independent fair dice show an even sum. What is the probability both dice are odd?",
      "options": [
       "1/2",
       "1/3",
@@ -1004,7 +1004,7 @@
     {
      "type": "definition",
      "title": "Random variable and pmf",
-     "text": "A random variable $X$ is a function from $\\Omega$ to the real numbers. It is discrete if it takes values in a countable set. Its probability mass function (pmf) is $p_X(x)=P(X=x)$, satisfying $p_X(x)\\ge0$ and $\\sum_x p_X(x)=1$. Probabilities of sets are sums of pmf values over the set.",
+     "text": "A random variable $X$ is a measurable function from $\\Omega$ to the real numbers: for every Borel set $B$ (in particular every interval), $\\{X\\in B\\}$ must be an event, so that probabilities such as $P(X=x)$ are defined. In the finite and countable models of this unit measurability is automatic, but an arbitrary function on a general probability space need not qualify. It is discrete if it takes values in a countable set. Its probability mass function (pmf) is $p_X(x)=P(X=x)$, satisfying $p_X(x)\\ge0$ and $\\sum_x p_X(x)=1$. Probabilities of sets are sums of pmf values over the set.",
      "sourceRefs": [
       {
        "source": "ross-first-course",
@@ -1048,7 +1048,7 @@
     {
      "type": "definition",
      "title": "Geometric and negative binomial",
-     "text": "With independent trials of success probability $p$, let $X$ be the trial number of the first success. Then $X$ is geometric with $P(X=k)=(1-p)^{k-1}p$ for $k=1,2,\\ldots$ in the trials convention used here. The trial number of the $r$-th success is negative binomial: $P(X=k)=\\binom{k-1}{r-1}p^r(1-p)^{k-r}$ for $k\\ge r$. The geometric law here has mean $1/p$ and variance $(1-p)/p^2$; the negative binomial (trial of the $r$-th success) has mean $r/p$ and variance $r(1-p)/p^2$.",
+     "text": "With independent trials of success probability $p$, where $0<p\\le1$, let $X$ be the trial number of the first success. Then $X$ is geometric with $P(X=k)=(1-p)^{k-1}p$ for $k=1,2,\\ldots$ in the trials convention used here. The trial number of the $r$-th success, for a positive integer $r$, is negative binomial: $P(X=k)=\\binom{k-1}{r-1}p^r(1-p)^{k-r}$ for $k\\ge r$. The geometric law here has mean $1/p$ and variance $(1-p)/p^2$; the negative binomial (trial of the $r$-th success) has mean $r/p$ and variance $r(1-p)/p^2$.",
      "sourceRefs": [
       {
        "source": "ross-first-course",
@@ -1093,7 +1093,7 @@
     {
      "type": "definition",
      "title": "Poisson distribution",
-     "text": "$X\\sim\\mathrm{Poisson}(\\lambda)$, $\\lambda>0$, counts events in a fixed interval or region, where $\\lambda$ is the expected count in that interval or region (an event rate per unit times the interval length or region size), with counts in disjoint regions independent. Its pmf is $P(X=k)=e^{-\\lambda}\\lambda^k/k!$ for $k=0,1,2,\\ldots$.",
+     "text": "$X\\sim\\mathrm{Poisson}(\\lambda)$, $\\lambda>0$, has pmf $P(X=k)=e^{-\\lambda}\\lambda^k/k!$ for $k=0,1,2,\\ldots$. Here $\\lambda=E[X]$. One common mechanism producing this marginal is counting events in a fixed interval or region at a steady rate ($\\lambda$ = rate per unit times interval length or region size); in a Poisson process the counts in disjoint regions are additionally independent, but that independence is a property of the process, not of the Poisson marginal alone.",
      "sourceRefs": [
       {
        "source": "ross-first-course",
@@ -1138,7 +1138,7 @@
     {
      "type": "definition",
      "title": "Hypergeometric distribution",
-     "text": "Drawing $n$ items without replacement from a population of $N$ containing $K$ successes gives a hypergeometric count: $P(X=k)=\\binom{K}{k}\\binom{N-K}{n-k}/\\binom{N}{n}$ for feasible $k$. Unlike binomial sampling, draws are dependent because the population composition changes. Its mean is $nK/N$ and its variance is $n(K/N)(1-K/N)(N-n)/(N-1)$, the binomial variance shrunk by the finite-population factor $(N-n)/(N-1)$.",
+     "text": "Drawing $n$ items uniformly without replacement (every $n$-subset equally likely) from a population of $N$ containing $K$ successes, with $0\\le K\\le N$ and $0\\le n\\le N$, gives a hypergeometric count: $P(X=k)=\\binom{K}{k}\\binom{N-K}{n-k}/\\binom{N}{n}$ for $\\max(0,n+K-N)\\le k\\le\\min(n,K)$, and $0$ outside that support. Unlike binomial sampling, draws are dependent because the population composition changes. Its mean is $nK/N$; for $N>1$ its variance is $n(K/N)(1-K/N)(N-n)/(N-1)$, the binomial variance shrunk by the finite-population factor $(N-n)/(N-1)$ (for $N=1$ the count is deterministic, so the variance is $0$).",
      "sourceRefs": [
       {
        "source": "ross-first-course",
@@ -1272,7 +1272,7 @@
     },
     {
      "front": "Binomial versus hypergeometric sampling?",
-     "back": "Binomial: independent trials or sampling with replacement. Hypergeometric: sampling without replacement from a finite population.",
+     "back": "Binomial: a fixed number of independent Bernoulli trials with a common success probability (e.g. sampling with replacement from a fixed composition); independent trials with unequal probabilities give a Poisson-binomial law instead. Hypergeometric: uniform sampling without replacement from a finite population.",
      "sourceRefs": [
       {
        "source": "ross-first-course",
@@ -1300,7 +1300,7 @@
      ]
     },
     {
-     "q": "With success probability $0.2$ per trial, $P(\\text{first success on trial }3)$ equals what?",
+     "q": "With independent trials, each having success probability $0.2$, $P(\\text{first success on trial }3)$ equals what?",
      "options": [
       "0.008",
       "0.200",
@@ -2379,11 +2379,11 @@
      "prompt": "Prove $E[X]=\\sum_{k=1}^{\\infty}P(X\\ge k)$ for a nonnegative integer-valued random variable $X$ with finite expectation.",
      "rubric": [
       "Writes X as sum of indicators of X>=k",
-      "Applies Tonelli's theorem to the nonnegative double sum",
-      "Justifies exchanging the sums by nonnegativity of every term, not by finite linearity",
+      "Justifies exchanging the sums by nonnegativity, e.g. finite truncations and a monotone limit",
+      "Does not invoke finite linearity for the infinite sum",
       "Concludes identity"
      ],
-     "solution": "Write the expectation as a double sum over pairs $1\\le k\\le m$: $E[X]=\\sum_{m\\ge1} mP(X=m)=\\sum_{m\\ge1}\\sum_{k=1}^{m}P(X=m)$. Every term is nonnegative, so Tonelli's theorem for double sums allows exchanging the order of summation: $E[X]=\\sum_{k\\ge1}\\sum_{m\\ge k}P(X=m)=\\sum_{k\\ge1}P(X\\ge k)$. Equivalently $X=\\sum_{k\\ge1}\\mathbf 1_{\\{X\\ge k\\}}$, and nonnegativity is what licenses exchanging the infinite sum with expectation.",
+     "solution": "Truncate first: for each finite $N$, $\\sum_{k=1}^{N}P(X\\ge k)=E[\\min(X,N)]$, since $\\min(X,N)=\\sum_{k=1}^{N}\\mathbf 1_{\\{X\\ge k\\}}$ and expectation of a finite sum needs no extra hypothesis. As $N\\to\\infty$, $\\min(X,N)$ increases to $X$, and for a nonnegative integer-valued variable $E[\\min(X,N)]=\\sum_{m\\ge1}\\min(m,N)P(X=m)$ increases term by term to $\\sum_{m\\ge1}mP(X=m)=E[X]$ (finite by assumption), because each term increases and the partial sums are bounded by $E[X]$. Hence $E[X]=\\lim_N\\sum_{k=1}^{N}P(X\\ge k)=\\sum_{k=1}^{\\infty}P(X\\ge k)$. The key point is nonnegativity: it is what lets the finite identity pass to the infinite sum, whereas finite linearity alone does not justify exchanging an infinite sum with expectation. (This nonnegative rearrangement principle is the elementary case of Tonelli's theorem.)",
      "sourceRefs": [
       {
        "source": "ross-first-course",
@@ -2393,14 +2393,14 @@
     },
     {
      "kind": "computation",
-     "prompt": "Use Chebyshev to bound $P(|X-\\mu|\\ge3\\sigma)$ and compare with the normal value $P(|Z|\\ge3)\\approx0.0027$. Explain the gap.",
+     "prompt": "Assume $X$ has mean $\\mu$ and variance $\\sigma^2$ with $0<\\sigma^2<\\infty$. Use Chebyshev to bound $P(|X-\\mu|\\ge3\\sigma)$ and compare with the normal value $P(|Z|\\ge3)\\approx0.0027$. Explain the gap.",
      "rubric": [
-      "Chebyshev bound 1/9 about 0.111",
+      "Chebyshev bound 1/9 about 0.111, under $0<\\sigma^2<\\infty$",
       "States bound uses only mean and variance",
       "Normal uses full distribution",
       "Bound is valid but conservative"
      ],
-     "solution": "Chebyshev with $k=3\\sigma$ gives $\\sigma^2/(9\\sigma^2)=1/9\\approx0.111$. The normal tail $0.0027$ is far smaller because Chebyshev must hold for every distribution with that mean and variance, including much heavier-tailed ones.",
+     "solution": "The hypothesis $\\sigma>0$ matters: for a constant variable $\\sigma=0$ and the event $|X-\\mu|\\ge0$ has probability $1$, so no such bound holds. With $0<\\sigma^2<\\infty$, Chebyshev with $k=3\\sigma$ gives $\\sigma^2/(9\\sigma^2)=1/9\\approx0.111$. The normal tail $0.0027$ is far smaller because Chebyshev must hold for every distribution with that mean and variance, including much heavier-tailed ones.",
      "sourceRefs": [
       {
        "source": "ross-first-course",
@@ -2520,8 +2520,8 @@
     {
      "type": "theorem",
      "title": "Expectations under independence",
-     "text": "If $X$ and $Y$ are independent and $E|g(X)|,E|h(Y)|$ are finite, then $E[g(X)h(Y)]=E[g(X)]E[h(Y)]$. In particular $E[XY]=E[X]E[Y]$ and $\\mathrm{Cov}(X,Y)=0$.",
-     "proof": "In the discrete case $\\sum_{x,y}g(x)h(y)p_X(x)p_Y(y)$ factors into the product of the two sums; the continuous case factors the double integral similarly. Taking $g(x)=x-E[X]$ and $h(y)=y-E[Y]$ gives zero covariance.",
+     "text": "If $X$ and $Y$ are independent and $E|g(X)|,E|h(Y)|$ are finite, then $E[g(X)h(Y)]=E[g(X)]E[h(Y)]$. In particular, if additionally $E|X|<\\infty$ and $E|Y|<\\infty$ (so $E|XY|=E|X|E|Y|<\\infty$ by independence), then $E[XY]=E[X]E[Y]$ and $\\mathrm{Cov}(X,Y)=0$. Without finite first moments these quantities may be undefined, as for independent Cauchy variables.",
+     "proof": "In the discrete case $\\sum_{x,y}g(x)h(y)p_X(x)p_Y(y)$ factors into the product of the two sums; the continuous case factors the double integral similarly. When $E|X|,E|Y|<\\infty$, taking $g(x)=x-E[X]$ and $h(y)=y-E[Y]$ (both integrable, as required) gives zero covariance.",
      "sourceRefs": [
       {
        "source": "ross-first-course",
@@ -2638,7 +2638,7 @@
     },
     {
      "type": "para",
-     "text": "Conditional expectation $E[Y\\mid X=x]$ averages $Y$ under its conditional distribution given $X=x$, and $E[Y\\mid X]$ is the random variable obtained by plugging in the observed $X$. The tower law $E[E[Y\\mid X]]=E[Y]$ says averaging conditional averages recovers the overall average; it is the engine behind many conditioning arguments.",
+     "text": "Conditional expectation $E[Y\\mid X=x]$ averages $Y$ under its conditional distribution given $X=x$, and $E[Y\\mid X]$ is the random variable obtained by plugging in the observed $X$. For integrable $Y$ ($E|Y|<\\infty$; the identity also holds in the extended sense for $Y\\ge0$), the tower law $E[E[Y\\mid X]]=E[Y]$ says averaging conditional averages recovers the overall average; it is the engine behind many conditioning arguments.",
      "sourceRefs": [
       {
        "source": "ross-first-course",
@@ -2714,7 +2714,7 @@
     },
     {
      "front": "State the tower law.",
-     "back": "$E[E[Y\\mid X]]=E[Y]$: averaging conditional expectations gives the unconditional expectation.",
+     "back": "For integrable $Y$ (or $Y\\ge0$ in the extended sense), $E[E[Y\\mid X]]=E[Y]$: averaging conditional expectations gives the unconditional expectation.",
      "sourceRefs": [
       {
        "source": "ross-first-course",
@@ -2759,7 +2759,7 @@
      ]
     },
     {
-     "q": "X and Y independent implies which identity?",
+     "q": "X and Y independent with $E|X|,E|Y|<\\infty$ implies which identity?",
      "options": [
       "E[XY] = E[X]E[Y]",
       "E[XY] equals zero",
@@ -2767,7 +2767,7 @@
       "Cov(X,Y) is positive"
      ],
      "answer": 0,
-     "explanation": "Independence factors expectations of products, so covariance is zero.",
+     "explanation": "With finite first moments, independence factors expectations of products, so covariance is zero.",
      "sourceRefs": [
       {
        "source": "ross-first-course",
@@ -2793,11 +2793,11 @@
      ]
     },
     {
-     "q": "Correlation equal to 1 indicates what?",
+     "q": "For variables with finite positive variances, correlation equal to 1 indicates what?",
      "options": [
-      "X and Y are independent",
-      "X and Y have equal means",
-      "Joint density is constant",
+      "Exact decreasing linear relation",
+      "Noisy increasing linear relation",
+      "Increasing nonlinear exact relation",
       "Exact increasing linear relation"
      ],
      "answer": 3,
@@ -2829,13 +2829,13 @@
     {
      "q": "Identical marginals for two pairs guarantee what about joint behavior?",
      "options": [
-      "Identical correlations",
-      "Identical sum distributions",
-      "Nothing about dependence",
-      "Identical joint distributions"
+      "Identical correlations in every such pair",
+      "Identical sum distributions in every pair",
+      "Dependence is not determined by them",
+      "Identical joint distributions in every pair"
      ],
      "answer": 2,
-     "explanation": "Marginals do not determine dependence; joint laws with the same marginals can differ greatly.",
+     "explanation": "Marginals generally do not determine the dependence structure: joint laws with the same marginals can differ greatly. They do constrain what dependence is possible (degenerate marginals, for instance, force the joint law), so 'nothing' would be too strong.",
      "sourceRefs": [
       {
        "source": "mit-18600",
@@ -2855,7 +2855,7 @@
       "Computes P(Y<0.5)=0.25",
       "Tests independence by factorization and concludes dependence"
      ],
-     "solution": "$f_X(x)=\\int_x^1 2\\,dy=2(1-x)$ for $0<x<1$. $f_Y(y)=\\int_0^y2\\,dx=2y$ for $0<y<1$. Normalization check: $\\int_0^1 f_X(x)\\,dx=\\int_0^1 2(1-x)\\,dx=1$ (equivalently $\\int_0^1\\int_x^1 2\\,dy\\,dx=1$). Then $P(Y<0.5)=\\int_0^{0.5}2y\\,dy=0.25$. Independence would require $f_{X,Y}(x,y)=f_X(x)f_Y(y)$ almost everywhere, but $f_X(x)f_Y(y)=2(1-x)\\cdot2y=4y(1-x)\\ne2$ on the triangle (for instance at $x=0$, $y=1/4$ it equals $1$); equivalently the support $0<x<y<1$ is not a product set. So $X$ and $Y$ are dependent.",
+     "solution": "$f_X(x)=\\int_x^1 2\\,dy=2(1-x)$ for $0<x<1$. $f_Y(y)=\\int_0^y2\\,dx=2y$ for $0<y<1$. Normalization check: $\\int_0^1 f_X(x)\\,dx=\\int_0^1 2(1-x)\\,dx=1$ (equivalently $\\int_0^1\\int_x^1 2\\,dy\\,dx=1$). Then $P(Y<0.5)=\\int_0^{0.5}2y\\,dy=0.25$. Independence would require $f_{X,Y}(x,y)=f_X(x)f_Y(y)$ almost everywhere. But on the region $0<y<x<1$, which has positive area, the joint density is $0$ while $f_X(x)f_Y(y)=2(1-x)\\cdot2y=4y(1-x)>0$; the two sides therefore differ on a set of positive area, not merely at isolated points. So $X$ and $Y$ are dependent (equivalently, the support $0<x<y<1$ is not, up to null sets, a product set).",
      "sourceRefs": [
       {
        "source": "ross-first-course",
@@ -2966,7 +2966,7 @@
      "type": "theorem",
      "title": "Moments from derivatives",
      "text": "If $M_X(t)$ is finite in an open interval around $0$, then all moments $E[X^k]$ are finite and $M_X^{(k)}(0)=E[X^k]$ for $k=1,2,\\ldots$. Equivalently $M_X(t)=\\sum_{k=0}^{\\infty}E[X^k]t^k/k!$ near zero.",
-     "proof": "Differentiating $E[e^{tX}]$ under the expectation is justified when the mgf is finite in a neighborhood of zero, since $e^{tX}$ then dominates polynomial factors. Each derivative brings down a factor of $X$, and setting $t=0$ leaves $E[X^k]$.",
+     "proof": "Choose $0<a<b$ so that $M_X$ is finite on $[-b,b]$. For $|t|\\le a$, the polynomial factor is absorbed by the spare exponential room: $|X|^k e^{tX}\\le C_{k,a,b}e^{b|X|}\\le C_{k,a,b}(e^{bX}+e^{-bX})$ for a constant $C_{k,a,b}$, and the right side is integrable because $M_X(b)$ and $M_X(-b)$ are finite. This integrable dominating bound justifies differentiating $E[e^{tX}]$ under the expectation for $|t|\\le a$ (dominated convergence applied to difference quotients). Each derivative brings down a factor of $X$, and setting $t=0$ leaves $E[X^k]$, which is therefore finite.",
      "sourceRefs": [
       {
        "source": "ross-first-course",
@@ -3076,7 +3076,7 @@
     {
      "type": "warning",
      "title": "Common error",
-     "text": "Finite moments do not guarantee an mgf. The lognormal distribution has finite moments of all orders, yet $E[e^{tX}]=\\infty$ for $t>0$, so the mgf method and its uniqueness conclusion are unavailable. Separately, moments alone need not determine a law: the lognormal is in fact moment-indeterminate, meaning a different distribution shares all its moments, but that is a further fact, not a consequence of the missing mgf. Check that an mgf is finite on an interval around zero before differentiating it or invoking uniqueness."
+     "text": "Finite moments do not guarantee an mgf. The lognormal distribution has finite moments of all orders, yet $E[e^{tX}]=\\infty$ for $t>0$, so the mgf method and its uniqueness conclusion are unavailable. Separately, moments alone need not determine a law: the lognormal is in fact moment-indeterminate, a further fact not implied by the missing mgf. A short demonstration for the standard lognormal density $f$: for $|a|\\le1$, the perturbed function $f_a(x)=f(x)[1+a\\sin(2\\pi\\log x)]$ ($x>0$) is still a density, and $\\int_0^\\infty x^k f(x)\\sin(2\\pi\\log x)\\,dx=0$ for every integer $k\\ge0$ (substitute $x=e^y$ and complete the square; the sine factor is odd around the shifted center), so $f_a$ has exactly the same moments of all orders as $f$ while being a different distribution when $a\\ne0$. Check that an mgf is finite on an interval around zero before differentiating it or invoking uniqueness."
     },
     {
      "type": "diagram",
@@ -3117,7 +3117,7 @@
     },
     {
      "front": "How are moments recovered from an mgf?",
-     "back": "$E[X^k]=M_X^{(k)}(0)$, the $k$-th derivative at zero.",
+     "back": "When $M_X$ is finite in an open interval around $0$, $E[X^k]=M_X^{(k)}(0)$, the $k$-th derivative at zero.",
      "sourceRefs": [
       {
        "source": "grinstead-snell",
@@ -3195,7 +3195,7 @@
      ]
     },
     {
-     "q": "$M_X'(0)$ and $M_X''(0)$ give which quantities?",
+     "q": "If $M_X$ is finite in an interval around $0$, $M_X'(0)$ and $M_X''(0)$ give which quantities?",
      "options": [
       "$P(X>0)$ and $P(X<0)$",
       "$E[X]$ and $E[X^2]$ respectively",
@@ -3231,10 +3231,10 @@
     {
      "q": "Characteristic functions exist for which distributions?",
      "options": [
-      "Only discrete distributions",
-      "Only distributions with mgfs",
-      "Every distribution, always",
-      "Only bounded distributions"
+      "Discrete laws with finite support",
+      "Laws whose mgf exists near zero",
+      "All probability distributions",
+      "Bounded laws with finite variance"
      ],
      "answer": 2,
      "explanation": "$|e^{itX}|=1$ makes $E[e^{itX}]$ finite for every law.",
@@ -3265,10 +3265,10 @@
     {
      "q": "Sum of independent N(1,4) and N(2,9) variables is what?",
      "options": [
-      "N(3,13) by adding variances",
-      "N(3,36) by multiplying",
-      "N(3,5) by adding sds",
-      "Not normal in general"
+      "N(3,13) from adding variances",
+      "N(3,36) from multiplying sds",
+      "N(3,5) from adding standard devs",
+      "Not normal when the means differ"
      ],
      "answer": 0,
      "explanation": "Normal mgfs multiply: means add and variances add, giving $N(3,13)$.",
@@ -3324,7 +3324,7 @@
       "Recognizes binomial mgf",
       "Invokes uniqueness; common p essential"
      ],
-     "solution": "Mgfs are $(1-p+pe^t)^n$ and $(1-p+pe^t)^m$; independence makes the sum mgf their product $(1-p+pe^t)^{n+m}$, the Binomial$(n+m,p)$ mgf. Uniqueness gives the law. With different success probabilities the bases differ and the product is not a binomial mgf.",
+     "solution": "Mgfs are $(1-p+pe^t)^n$ and $(1-p+pe^t)^m$; independence makes the sum mgf their product $(1-p+pe^t)^{n+m}$, the Binomial$(n+m,p)$ mgf. Uniqueness gives the law. With different success probabilities the bases differ and the product is in general not a binomial mgf (the sum is Poisson-binomial); degenerate exceptions exist, such as adding a Binomial$(n,0)$ variable, which changes nothing. For positive trial counts and nondegenerate probabilities in $(0,1)$ with $p\\ne q$, the sum is not binomial.",
      "sourceRefs": [
       {
        "source": "grinstead-snell",

@@ -408,10 +408,10 @@
     {
      "q": "Why is $2^2/2!$ not the number of unordered pairs with repetition from two types?",
      "options": [
-      "Because $2!$ exceeds $2^2$",
-      "Because order never matters here",
-      "Because repetition forbids pairs",
-      "Because some outcomes have fewer orderings"
+      "Because $AA$ and $BB$ are each counted twice in $2^2$",
+      "Because ordered pairs with repetition number only three",
+      "Because dividing by $2!$ deletes the repeated pairs $AA, BB$",
+      "Because some outcomes have fewer orderings than others"
      ],
      "answer": 3,
      "explanation": "$AA$ and $BB$ have one ordering each while $AB$ has two, so division by $2!$ is not uniform.",
@@ -509,7 +509,7 @@
    "prereqs": [
     "counting-principles"
    ],
-   "entry": "Expanding a product such as $(x+y)^{10}$ by brute force means multiplying out a thousand terms, yet the result has only eleven distinct powers. The binomial theorem explains the pattern: each coefficient counts the ways to choose which factors contribute an $x$ and which contribute a $y$, so algebra and counting become the same activity. The multinomial theorem extends this to several variables, and the same coefficients count rearrangements of words with repeated letters. These identities are working tools in probability, where they give the distribution of successes in repeated trials, and in analysis, where they justify estimates. This unit proves the main identities combinatorially, so each one is a counting argument in disguise.",
+   "entry": "Expanding a product such as $(x+y)^{10}$ by brute force means multiplying out exactly $2^{10}=1024$ uncollected terms, yet the result has only eleven distinct powers. The binomial theorem explains the pattern: each coefficient counts the ways to choose which factors contribute an $x$ and which contribute a $y$, so algebra and counting become the same activity. The multinomial theorem extends this to several variables, and the same coefficients count rearrangements of words with repeated letters. These identities are working tools in probability, where they give the distribution of successes in repeated trials, and in analysis, where they justify estimates. This unit proves the main identities combinatorially, so each one is a counting argument in disguise.",
    "objectives": [
     "State and prove the binomial theorem and extract individual coefficients",
     "Prove Pascal's identity, symmetry, and the hockey-stick identity combinatorially",
@@ -558,7 +558,7 @@
     {
      "type": "diagram",
      "kind": "table",
-     "caption": "First rows of Pascal's triangle. Each entry is the sum of the two above it; row sums double each time.",
+     "caption": "First rows of Pascal's triangle. Each interior entry is the sum of the two above it; row sums double each time.",
      "data": {
       "headers": [
        "n",
@@ -1143,7 +1143,7 @@
     {
      "type": "warning",
      "title": "Common error: stopping inclusion-exclusion early",
-     "text": "Truncating after pairwise terms gives an approximation, not the count, and the error alternates in sign. With three sets the triple term is essential whenever all three overlap; in the divisibility example omitting it gives $71$ instead of $74$. Either include every term or use a proven bound for the truncation error."
+     "text": "Truncating after pairwise terms generally gives a bound (a Bonferroni inequality), not the exact count, and the truncation error alternates in sign; truncation is exact when no element belongs to three or more sets, since then every higher intersection term vanishes. With three sets the triple term is essential whenever all three overlap; in the divisibility example omitting it gives $71$ instead of $74$. Either include every term or use a proven bound for the truncation error."
     },
     {
      "type": "theorem",
@@ -1221,8 +1221,8 @@
      ]
     },
     {
-     "front": "Why does each element contribute exactly 1 in inclusion-exclusion?",
-     "back": "An element in exactly $m$ sets contributes $\\sum_{k=1}^m (-1)^{k+1}\\binom{m}{k} = 1-(1-1)^m = 1$.",
+     "front": "Why does each element of the union contribute exactly 1 in inclusion-exclusion?",
+     "back": "An element of the union lying in exactly $m\\ge1$ sets contributes $\\sum_{k=1}^m (-1)^{k+1}\\binom{m}{k} = 1-(1-1)^m = 1$; elements outside the union contribute $0$.",
      "sourceRefs": [
       {
        "source": "mit-6-042j",
@@ -1550,7 +1550,7 @@
      "type": "theorem",
      "title": "Linear homogeneous recurrences",
      "text": "For $a_n = c_1 a_{n-1} + \\cdots + c_k a_{n-k}$ with $c_k \\ne 0$ (so the order really is $k$ and $0$ is not a characteristic root), trying $a_n = r^n$ gives the characteristic equation $r^k = c_1 r^{k-1} + \\cdots + c_k$. If the roots $r_1,\\dots,r_k$ are distinct, the general solution is $a_n = A_1 r_1^n + \\cdots + A_k r_k^n$, with constants fixed by the initial conditions. A root of multiplicity $m$ contributes terms $r^n, n r^n, \\dots, n^{m-1} r^n$.",
-     "proof": "Substituting $a_n=r^n$ with $r\\ne0$ and dividing by $r^{n-k}$ gives the characteristic equation, so each root yields a solution. Linear combinations of solutions are solutions, and $k$ distinct roots give $k$ independent solutions, matching the $k$ initial conditions needed. For a root of multiplicity $m$, differentiating the identity with respect to $r$ produces the extra solutions $nr^n, \\dots, n^{m-1}r^n$.",
+     "proof": "Substituting $a_n=r^n$ with $r\\ne0$ and dividing by $r^{n-k}$ gives the characteristic equation, so each root yields a solution. Linear combinations of solutions are solutions, and $k$ distinct roots give $k$ independent solutions, matching the $k$ initial conditions needed. For a root $r_0$ of multiplicity $m$, let $p(r)=r^k-c_1r^{k-1}-\\cdots-c_k$ and let $L$ be the recurrence operator, so $L[r^n]=r^{n-k}p(r)$ for $n\\ge k$, an identity in the variable $r$. Since $L$ has constant coefficients it commutes with $d/dr$; differentiating the identity $j<m$ times and evaluating at $r_0$ gives $L[\\frac{d^j}{dr^j}r^n|_{r=r_0}]=0$, because every term on the right contains a factor $p^{(i)}(r_0)$ with $i\\le j<m$, and those derivatives vanish at a root of multiplicity $m$. The derivatives $\\frac{d^j}{dr^j}r^n|_{r=r_0}=n^{\\underline{j}}\\,r_0^{\\,n-j}$ are falling-factorial polynomials in $n$ times $r_0^n$; since $r_0\\ne0$, for $j=0,\\dots,m-1$ they span the same space as $r_0^n, nr_0^n, \\dots, n^{m-1}r_0^n$.",
      "sourceRefs": [
       {
        "source": "levin-discrete-mathematics",
@@ -1644,7 +1644,7 @@
     {
      "type": "theorem",
      "title": "Two workhorse series",
-     "text": "As formal power series, $\\frac{1}{1-x} = \\sum_{n\\ge0} x^n$ and $\\frac{1}{(1-x)^k} = \\sum_{n\\ge0} \\binom{n+k-1}{k-1} x^n$. More generally $\\frac{1}{1-cx} = \\sum_{n\\ge0} c^n x^n$.",
+     "text": "As formal power series, $\\frac{1}{1-x} = \\sum_{n\\ge0} x^n$ and, for an integer $k\\ge1$, $\\frac{1}{(1-x)^k} = \\sum_{n\\ge0} \\binom{n+k-1}{k-1} x^n$. More generally $\\frac{1}{1-cx} = \\sum_{n\\ge0} c^n x^n$.",
      "proof": "The first identity is the geometric series. The coefficient in the second counts solutions of $x_1+\\cdots+x_k=n$ in nonnegative integers, which is $\\binom{n+k-1}{k-1}$ by stars and bars, because multiplying $k$ copies of $\\sum x^n$ convolves the constant sequence with itself. Replacing $x$ by $cx$ gives the third.",
      "sourceRefs": [
       {
@@ -1681,7 +1681,7 @@
     },
     {
      "type": "counterexample",
-     "title": "A generating function is not a function of a number",
+     "title": "Formal generating functions do not require convergence",
      "text": "Substituting $x=2$ into $\\sum F_n x^n$ diverges, yet the identity $F(x)=x/(1-x-x^2)$ is still valid as formal power series and every coefficient extraction from it is correct. Treating convergence as required would discard a valid algebraic tool. The caution runs the other way only where the series diverges: evaluating the rational form at such a point says nothing about the series there. Inside the radius of convergence the two agree, for example at $x=1/2$ both the series and $\\frac{1/2}{1-1/2-1/4}$ equal $2$.",
      "sourceRefs": [
       {
@@ -1757,7 +1757,7 @@
      ]
     },
     {
-     "front": "Coefficient of $x^n$ in $1/(1-x)^k$?",
+     "front": "Coefficient of $x^n$ in $1/(1-x)^k$, integer $k\\ge1$?",
      "back": "$\\binom{n+k-1}{k-1}$, the stars-and-bars count.",
      "sourceRefs": [
       {
@@ -2212,8 +2212,8 @@
     },
     {
      "type": "counterexample",
-     "title": "Hamiltonian cycles have no degree criterion",
-     "text": "A Hamiltonian cycle visits every vertex exactly once and returns to the start. Unlike the Eulerian question, no simple degree condition decides existence: $K_{2,3}$ has minimum degree $2$ but no Hamiltonian cycle, since a bipartite graph with unequal parts cannot alternate around a cycle covering all vertices, while $C_5$ has minimum degree $2$ and is itself a Hamiltonian cycle. Same minimum degree, opposite answers, so finer structure matters.",
+     "title": "Degree sequence alone does not decide Hamiltonicity",
+     "text": "A Hamiltonian cycle visits every vertex exactly once and returns to the start. Unlike the Eulerian question, no simple degree condition decides existence. Even the full degree sequence does not decide it: $K_{2,3}$ and a $5$-cycle with one chord both have degree sequence $3,3,2,2,2$. But $K_{2,3}$ has no Hamiltonian cycle, since a bipartite graph with unequal parts cannot alternate around a cycle covering all vertices, while the chorded $5$-cycle is Hamiltonian, the original $5$-cycle itself being a Hamiltonian cycle. Same degree sequence, opposite answers, so finer structure matters.",
      "sourceRefs": [
       {
        "source": "rosen-discrete-mathematics",
@@ -2303,7 +2303,7 @@
     },
     {
      "front": "Eulerian trail versus Hamiltonian cycle: what is being used exactly once?",
-     "back": "An Eulerian trail uses every edge exactly once and is decided by odd-degree parity. A Hamiltonian cycle visits every vertex exactly once and returns to the start; no comparably simple degree criterion decides it.",
+     "back": "An Eulerian trail uses every edge exactly once; it exists iff all non-isolated vertices lie in one connected component and the number of odd-degree vertices is $0$ (circuit) or $2$ (trail). A Hamiltonian cycle visits every vertex exactly once and returns to the start; no comparably simple degree criterion decides it.",
      "sourceRefs": [
       {
        "source": "levin-discrete-mathematics",
@@ -2717,8 +2717,8 @@
     {
      "type": "theorem",
      "title": "Greedy and degeneracy bounds",
-     "text": "Coloring vertices greedily in any order uses at most $\\Delta+1$ colors, where $\\Delta$ is the maximum degree. The degeneracy of a graph is the smallest $d$ such that every subgraph has a vertex of degree at most $d$ (degrees measured inside the subgraph); a graph with degeneracy at most $d$ is called $d$-degenerate. More strongly, if $G$ is $d$-degenerate, then $\\chi(G) \\le d+1$; in particular every planar graph has a vertex of degree at most $5$ and is $6$-colorable by this argument alone.",
-     "proof": "Greedy: when a vertex is colored, at most $\\Delta$ colors are forbidden by its neighbors, so one of $\\Delta+1$ colors is available. For the stronger bound, order vertices by repeatedly removing a vertex of degree at most $d$ and color in reverse order; each vertex then has at most $d$ already-colored neighbors. A connected planar graph with $V\\ge3$ has average degree $2E/V \\le 6 - 12/V < 6$, so some vertex has degree at most $5$; applying this componentwise, every planar graph and every subgraph of one has such a vertex.",
+     "text": "Coloring vertices greedily in any order uses at most $\\Delta+1$ colors, where $\\Delta$ is the maximum degree. The degeneracy of a graph is the smallest $d$ such that every nonempty subgraph has a vertex of degree at most $d$ (degrees measured inside the subgraph); a graph with degeneracy at most $d$ is called $d$-degenerate. More strongly, if $G$ is $d$-degenerate, then $\\chi(G) \\le d+1$; in particular every nonempty planar graph has a vertex of degree at most $5$ and is $6$-colorable by this argument alone.",
+     "proof": "Greedy: when a vertex is colored, at most $\\Delta$ colors are forbidden by its neighbors, so one of $\\Delta+1$ colors is available. For the stronger bound, order vertices by repeatedly removing a vertex of degree at most $d$ and color in reverse order; each vertex then has at most $d$ already-colored neighbors. A connected planar graph with $V\\ge3$ has average degree $2E/V \\le 6 - 12/V < 6$, so some vertex has degree at most $5$; applying this componentwise (components with fewer than $3$ vertices trivially have a vertex of degree at most $1$), every nonempty planar graph and every nonempty subgraph of one has such a vertex.",
      "sourceRefs": [
       {
        "source": "rosen-discrete-mathematics",
@@ -2741,7 +2741,7 @@
     {
      "type": "counterexample",
      "title": "Greedy coloring can waste colors",
-     "text": "The crown graph on $2n$ vertices is $K_{n,n}$ with a perfect matching removed: parts $\\{a_1,\\dots,a_n\\}$ and $\\{b_1,\\dots,b_n\\}$, with $a_i$ adjacent to every $b_j$ for $j\\ne i$. It is bipartite, so its chromatic number is $2$. But greedy coloring in the order $a_1, b_1, a_2, b_2, \\dots$ uses $n$ colors: $a_1$ and $b_1$ both get color $1$ since they are nonadjacent, then $a_2$ is adjacent to $b_1$ and gets color $2$, $b_2$ is adjacent to $a_1$ and gets color $2$, and inductively $a_k, b_k$ get color $k$. Vertex order, not the graph, causes the waste.",
+     "text": "The crown graph on $2n$ vertices, for $n\\ge3$, is $K_{n,n}$ with a perfect matching removed: parts $\\{a_1,\\dots,a_n\\}$ and $\\{b_1,\\dots,b_n\\}$, with $a_i$ adjacent to every $b_j$ for $j\\ne i$. It is bipartite, so its chromatic number is $2$. But greedy coloring in the order $a_1, b_1, a_2, b_2, \\dots$ uses $n$ colors: $a_1$ and $b_1$ both get color $1$ since they are nonadjacent, then $a_2$ is adjacent to $b_1$ and gets color $2$, $b_2$ is adjacent to $a_1$ and gets color $2$, and inductively $a_k, b_k$ get color $k$. Vertex order, not the graph, causes the waste.",
      "sourceRefs": [
       {
        "source": "rosen-discrete-mathematics",
@@ -2787,8 +2787,8 @@
      ]
     },
     {
-     "front": "Stronger edge bound for bipartite planar graphs?",
-     "back": "$E \\le 2V-4$: face boundary walks (bridges counted twice) have even length at least $4$ in a bipartite graph, so $4F\\le2E$.",
+     "front": "Stronger edge bound for connected bipartite planar simple graphs with $V\\ge3$?",
+     "back": "For connected bipartite planar simple graphs with $V\\ge3$, $E \\le 2V-4$: face boundary walks (bridges counted twice) have even length at least $4$ in a bipartite graph, so $4F\\le2E$.",
      "sourceRefs": [
       {
        "source": "rosen-discrete-mathematics",
@@ -2900,7 +2900,7 @@
      ]
     },
     {
-     "q": "A graph with maximum degree 4: what bound on the number of colors does greedy coloring guarantee, in terms of the maximum degree?",
+     "q": "A graph with maximum degree 4: what is the smallest universally guaranteed upper bound on the number of colors greedy coloring uses?",
      "options": [
       "$5$",
       "$4$",
@@ -2908,7 +2908,7 @@
       "$3$"
      ],
      "answer": 0,
-     "explanation": "Greedy guarantees at most $\\Delta+1 = 5$ colors; larger numbers are also upper bounds, but $\\Delta+1$ is the bound the argument gives.",
+     "explanation": "Greedy guarantees at most $\\Delta+1 = 5$ colors; larger numbers such as $6$ are also upper bounds, but $5=\\Delta+1$ is the smallest bound guaranteed for every such graph.",
      "sourceRefs": [
       {
        "source": "rosen-discrete-mathematics",
@@ -2917,7 +2917,7 @@
      ]
     },
     {
-     "q": "What is the smallest bound $d$ such that every planar graph has a vertex of degree at most $d$?",
+     "q": "What is the smallest bound $d$ such that every nonempty planar graph has a vertex of degree at most $d$?",
      "options": [
       "$3$",
       "$4$",
@@ -3114,7 +3114,7 @@
      "type": "theorem",
      "title": "Hall's marriage theorem",
      "text": "Let $G$ be bipartite with parts $X$ and $Y$. There is a matching saturating every vertex of $X$ if and only if for every subset $S \\subseteq X$, the neighbor set $N(S)$ in $Y$ satisfies $|N(S)| \\ge |S|$.",
-     "proof": "Necessity is immediate: matched partners of $S$ are distinct neighbors. Sufficiency is by induction on $|X|$. If some proper nonempty $S$ is tight, $|N(S)|=|S|$, match $S$ inside $N(S)$ and the rest outside it by induction, checking Hall's condition in each part. Otherwise every proper nonempty $S$ has $|N(S)| \\ge |S|+1$; match any $x \\in X$ to any neighbor, delete both, and Hall's condition persists for the remainder, so induction completes the matching.",
+     "proof": "Necessity is immediate: matched partners of $S$ are distinct neighbors. Sufficiency is by induction on $|X|$: the cases $|X|=0$ (empty matching) and $|X|=1$ (Hall's condition for the single vertex supplies a neighbor) are immediate. If some proper nonempty $S$ is tight, $|N(S)|=|S|$, match $S$ inside $N(S)$ by induction, since Hall's condition for subsets of $S$ is inherited. For the remainder $X\\setminus S$ against $Y\\setminus N(S)$, take any $T\\subseteq X\\setminus S$: since $N(S)\\subseteq N(T\\cup S)$, we have $|N(T)\\setminus N(S)|=|N(T\\cup S)|-|N(S)|\\ge |T|+|S|-|S|=|T|$, using Hall's condition for $T\\cup S$ and tightness of $S$; so Hall's condition holds for the remainder too, and induction matches it outside $N(S)$. Otherwise every proper nonempty $S$ has $|N(S)| \\ge |S|+1$; match any $x \\in X$ to any neighbor $y$ (one exists by Hall's condition for $\\{x\\}$), delete both, and Hall's condition persists for the remainder: any nonempty $T\\subseteq X\\setminus\\{x\\}$ is a proper nonempty subset of $X$, so $|N(T)|\\ge|T|+1$, and deleting $y$ lowers $|N(T)|$ by at most $1$. Induction then completes the matching.",
      "sourceRefs": [
       {
        "source": "levin-discrete-mathematics",
@@ -3141,7 +3141,7 @@
      "type": "theorem",
      "title": "Koenig's theorem",
      "text": "In a bipartite graph, the size of a maximum matching equals the size of a minimum vertex cover.",
-     "proof": "The inequality matching $\\le$ cover holds in all graphs. For the reverse, let $M$ be a maximum matching in the bipartite graph with parts $X$ and $Y$, and let $Z$ be the set of vertices reachable by alternating paths (edges alternating outside $M$, in $M$, outside $M$, and so on) starting at an unsaturated vertex of $X$. Set $C=(X\\setminus Z)\\cup(Y\\cap Z)$; we show $C$ is a vertex cover with $|C|=|M|$. First, no unsaturated vertex of $Y$ lies in $Z$: an alternating path from an unsaturated vertex of $X$ to one of $Y$ would be an augmenting path, contradicting maximality of $M$ by Berge's theorem. Next, for each matched edge $xy$ with $x\\in X$, $y\\in Y$, we have $x\\in Z$ if and only if $y\\in Z$. Indeed, a matched $x\\in Z$ is reached by an alternating path whose last edge is its matching edge, so $y$ appears just before $x$ on that path and $y\\in Z$; conversely, if $y\\in Z$, appending the matching edge $yx$ to an alternating path to $y$ (which ends with a non-matching edge) gives an alternating path to $x$, unless $x$ was already on the path, and either way $x\\in Z$. Hence exactly one endpoint of each matched edge lies in $C$: if $x,y\\in Z$ then $y\\in C$ and $x\\notin C$, and if $x,y\\notin Z$ then $x\\in C$ and $y\\notin C$. Unsaturated vertices of $X$ lie in $Z$ and unsaturated vertices of $Y$ lie outside $Z$, so none of them is in $C$. Therefore $|C|=|M|$. Finally, $C$ covers every edge $xy$: if $x\\notin C$ then $x\\in Z$, and appending $xy$ to an alternating path to $x$ (the empty path if $x$ is unsaturated, otherwise a path ending with a matching edge) shows $y\\in Z$ — directly if $xy\\notin M$, and by the claim above if $xy\\in M$ — so $y\\in C$. Thus $C$ is a vertex cover of size $|M|$, proving equality. In the failing example above, a maximum matching has size $2$ and $\\{a, b\\}$ is a vertex cover of size $2$.",
+     "proof": "The inequality matching $\\le$ cover holds in all graphs. For the reverse, let $M$ be a maximum matching in the bipartite graph with parts $X$ and $Y$, and let $Z$ be the set of vertices reachable by alternating paths (edges alternating outside $M$, in $M$, outside $M$, and so on) starting at an unsaturated vertex of $X$. Set $C=(X\\setminus Z)\\cup(Y\\cap Z)$; we show $C$ is a vertex cover with $|C|=|M|$. First, no unsaturated vertex of $Y$ lies in $Z$: an alternating path from an unsaturated vertex of $X$ to one of $Y$ would be an augmenting path, contradicting the assumption that $M$ is maximum, by Berge's theorem. Next, for each matched edge $xy$ with $x\\in X$, $y\\in Y$, we have $x\\in Z$ if and only if $y\\in Z$. Indeed, a matched $x\\in Z$ is reached by an alternating path whose last edge is its matching edge, so $y$ appears just before $x$ on that path and $y\\in Z$; conversely, if $y\\in Z$, appending the matching edge $yx$ to an alternating path to $y$ (which ends with a non-matching edge) gives an alternating path to $x$, unless $x$ was already on the path, and either way $x\\in Z$. Hence exactly one endpoint of each matched edge lies in $C$: if $x,y\\in Z$ then $y\\in C$ and $x\\notin C$, and if $x,y\\notin Z$ then $x\\in C$ and $y\\notin C$. Unsaturated vertices of $X$ lie in $Z$ and unsaturated vertices of $Y$ lie outside $Z$, so none of them is in $C$. Therefore $|C|=|M|$. Finally, $C$ covers every edge $xy$: if $x\\notin C$ then $x\\in Z$, and appending $xy$ to an alternating path to $x$ (the empty path if $x$ is unsaturated, otherwise a path ending with a matching edge) shows $y\\in Z$ — directly if $xy\\notin M$, and by the claim above if $xy\\in M$ — so $y\\in C$. Thus $C$ is a vertex cover of size $|M|$, proving equality. In the failing example above, a maximum matching has size $2$ and $\\{a, b\\}$ is a vertex cover of size $2$.",
      "sourceRefs": [
       {
        "synthesis": "Berge/Koenig matching theorem; no source in the vetted pool states it in this form, so the proof is given in full in this unit."
@@ -3358,12 +3358,12 @@
      ]
     },
     {
-     "q": "Workers $A,B,C$ can only do job $x$; worker $D$ can do $x$ or $y$. A matching saturating all four workers:",
+     "q": "Workers $A,B,C$ can only do job $x$; worker $D$ can do any of jobs $x,y,z,w$. A matching saturating all four workers:",
      "options": [
       "does not exist",
       "exists",
       "exists only fractionally",
-      "needs job c"
+      "exists if $D$ takes job $y$"
      ],
      "answer": 0,
      "explanation": "Hall fails for $S=\\{A,B,C\\}$ since $|N(S)|=|\\{x\\}|=1<3$: three workers compete for one job.",
