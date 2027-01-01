@@ -574,14 +574,19 @@ Workers via OpenNext. Canonical origin:
   in generated `image-records.ts`, uploaded+verified before
   landing), graceful fallback on missing objects; no hotlinks,
   no stand-in imagery for in-copyright works. Lectures: manifest
-  (generated `lecture-manifest.ts`; 120 units short+deep,
-  sections 1/2/3/4/5/6/7/10) + source fingerprint in
+  (generated `lecture-manifest.ts`; all 184 units short+deep,
+  sections 1-13) + source fingerprint in
   `src/lib/art/lecture.ts` (extends to image records),
   `/api/art-lecture` token-gated like Study;
   no manifest entry = explicit outline slot, never a placeholder
   player. Gates in `tests/art.spec.ts` (counts, citation XOR,
   quiz cue, disclosure absence, image rights, alt, host guards,
-  noindex; rights + disclosure mutation-proven). Full detail:
+  noindex, 184 lectures/119 images; rights + disclosure
+  mutation-proven) plus the label/body/lecture agreement gate
+  `scripts/art-label-agreement-gate.py` (`npm run art:gates`,
+  TF-IDF swap/coverage/chapter checks over committed units,
+  known-bad fixture in `tests/fixtures/art-label-agreement/`).
+  Full detail:
   `docs/art.md`.
 
 ## Earth & Astronomy
@@ -645,3 +650,29 @@ Workers via OpenNext. Canonical origin:
   never add economics URIs to another surface's project). Sites
   Hub + footer domain-paired, not main nav. Gates in
   `tests/economics.spec.ts`. Full detail: `docs/economics.md`.
+
+## Practical Life
+
+- Practical Life at life.paulpan.net + life.panpaul.com root (home
+  `/`, tracks `/life/<track>`, modules `/life/<track>/<module>`,
+  review `/life/review`, sources `/life/sources`; preview home
+  `/life` on dev hosts); other real hosts 404 those paths, life
+  hosts 404 other apps' paths. Public signed-out and indexable,
+  sign-in only for progress; Sites Hub only (not nav/footer;
+  footer five links only, Jan 1, 2027) listing domain-paired;
+  life hosts serve their own sitemap. Eight tracks,
+  Normal = every module, Accelerated = core subset with deferred
+  visible; counts derived. Content integrated by
+  `scripts/generate-life-content.mjs` from the writers' content
+  directory into per-track static assets
+  (`public/life-data/track-<x>.json`, fetched at render so the
+  corpus stays out of the Worker bundle; only summaries bundled),
+  each module fingerprinted against its full source record.
+  Gates: `scripts/life-gates.mjs` + `tests/life.spec.ts`.
+  Progress key `life`, surface-scoped `/api/state`; lectures
+  private R2 `practical-life/<module>/short|deep/` via
+  `/api/life-lecture/...` signed token, manifest empty until media
+  renders from audited source (outline state, no dead toggle).
+  Google SSO own project (`LIFE_GOOGLE_*`, inert until console
+  setup; never add life URIs to another project). Full detail:
+  `docs/life.md`.

@@ -15,6 +15,7 @@ import {
   isMathServingHost,
   isLiteratureServingHost,
   isFaithTechServingHost,
+  isLifeServingHost,
   isPhysicsServingHost,
   isStudyServingHost,
   isTravelServingHost,
@@ -150,6 +151,14 @@ export async function assertFaithTechHost(): Promise<void> {
 }
 export function faithtechApiHostBlock(request: Request): Response | null {
   return apiHostBlock(request, isFaithTechServingHost)
+}
+
+/** 404 Practical Life pages on non-life hosts. */
+export async function assertLifeHost(): Promise<void> {
+  if (!isLifeServingHost(await requestHost())) notFound()
+}
+export function lifeApiHostBlock(request: Request): Response | null {
+  return apiHostBlock(request, isLifeServingHost)
 }
 
 /** 404 earth-astronomy pages on non-earth-astronomy hosts. */

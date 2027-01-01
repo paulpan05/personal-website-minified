@@ -14,6 +14,7 @@ import {
   apologeticsHomeHref,
   earthAstronomyHomeHref,
   faithtechHomeHref,
+  lifeHomeHref,
   physicsHomeHref,
   biologyBaseHref,
   economicsHomeHref,
@@ -34,6 +35,7 @@ import {
   isMathHost,
   isLiteratureHost,
   isFaithTechHost,
+  isLifeHost,
   isPhysicsHost,
   isStudyHost,
   literatureHomeHref,
@@ -374,6 +376,19 @@ export async function generateMetadata(): Promise<Metadata> {
       twitter: { card: 'summary', title: 'Physics' },
     }
   }
+  if (isLifeHost(host)) {
+    const bare = host.split(':')[0]
+    return {
+      ...PERSONAL_METADATA,
+      metadataBase: new URL(`https://${bare}`),
+      alternates: { canonical: './' },
+      manifest: '/manifest.webmanifest',
+      title: 'Practical Life',
+      description: 'The practical competence of adult life: health, money, home, work, law and safety, relationships, digital life, and life administration, taught in depth with cited sources.',
+      openGraph: { title: 'Practical Life', type: 'website' },
+      twitter: { card: 'summary', title: 'Practical Life' },
+    }
+  }
   if (isStudyHost(host)) {
     return {
       ...PERSONAL_METADATA,
@@ -457,6 +472,8 @@ export default async function RootLayout({
           artHomeHref={artHomeHref(host)}
           faithtechHost={isFaithTechHost(host)}
           faithtechHomeHref={faithtechHomeHref(host)}
+          lifeHost={isLifeHost(host)}
+          lifeHomeHref={lifeHomeHref(host)}
           physicsHost={isPhysicsHost(host)}
           physicsHomeHref={physicsHomeHref(host)}
           economicsHost={isEconomicsHost(host)}

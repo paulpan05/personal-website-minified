@@ -11,6 +11,7 @@ import {
   isBiologyHost,
   isLiteratureHost,
   isFaithTechHost,
+  isLifeHost,
   isPhysicsHost,
   isStudyHost,
   isTravelHost,
@@ -50,7 +51,9 @@ export async function GET(): Promise<Response> {
                         ? 'Faith Tech'
                         : isPhysicsHost(host)
                           ? 'Physics'
-                          : isTravelHost(host)
+                          : isLifeHost(host)
+                            ? 'Practical Life'
+                            : isTravelHost(host)
             ? 'Travel'
             : isStudyHost(host)
               ? 'Study Hub'

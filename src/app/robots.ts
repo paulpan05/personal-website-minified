@@ -12,6 +12,7 @@ import {
   isMathHost,
   isLiteratureHost,
   isFaithTechHost,
+  isLifeHost,
   isApologeticsHost,
   isPhysicsHost,
   isTravelHost,
@@ -59,6 +60,14 @@ export default async function robots(): Promise<MetadataRoute.Robots> {
     return { rules: { userAgent: '*', allow: '/' } }
   }
   const { domain } = mainSiteForHost(host)
+  if (isLifeHost(host)) {
+    // Public and indexable: advertise the life sitemap paired
+    // with the serving domain.
+    return {
+      rules: { userAgent: '*', allow: '/' },
+      sitemap: `https://life.${domain}/sitemap.xml`,
+    }
+  }
   return {
     rules: { userAgent: '*', allow: '/' },
     sitemap: `https://${domain}/sitemap.xml`,

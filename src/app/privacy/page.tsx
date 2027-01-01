@@ -12,6 +12,7 @@ import {
   geographyHomeHref,
   historyHomeHref,
   isWritingHost,
+  lifeHomeHref,
   literatureHomeHref,
   artHomeHref,
   faithtechHomeHref,
@@ -78,15 +79,17 @@ export default async function Page() {
   // surfaces keep their existing "Study Hub" wording verbatim (the
   // account itself is shared and named Study Hub in the overview).
   const app =
-    surface === 'economics'
-      ? 'Economics & Finance'
-      : etch
-        ? 'Etch'
-        : cooking
-          ? 'Cooking'
-          : physics
-            ? 'Physics'
-            : 'Study Hub'
+    surface === 'life'
+      ? 'Practical Life'
+      : surface === 'economics'
+        ? 'Economics & Finance'
+        : etch
+          ? 'Etch'
+          : cooking
+            ? 'Cooking'
+            : physics
+              ? 'Physics'
+              : 'Study Hub'
   // Cooking hosts: recipe/local-storage sections first (the
   // cooking-relevant content), Study Hub account detour after.
   const recipeDataSection = (
@@ -182,7 +185,9 @@ export default async function Page() {
                               ? earthAstronomyHomeHref(host)
                             : surface === 'economics'
                               ? economicsHomeHref(host)
-                              : '/'
+                              : surface === 'life'
+                                ? lifeHomeHref(host)
+                                : '/'
       }
       backLabel={
         cooking
@@ -211,7 +216,9 @@ export default async function Page() {
                                 ? 'Earth & Astronomy'
                               : surface === 'economics'
                                 ? 'Economics & Finance'
-                                : 'Study'
+                                : surface === 'life'
+                                  ? 'Practical Life'
+                                  : 'Study'
       }
       mergePrompt={!cooking}
     >
@@ -318,6 +325,16 @@ export default async function Page() {
               rubric attempts, and lecture viewing progress across
               devices and hosts.
             </p>
+          ) : surface === 'life' ? (
+            <p>
+              Practical Life is a study site for practical life
+              skills. You can browse tracks and modules without an
+              account, and progress saves in this browser signed out.
+              An account (shared with Study Hub) is only needed to
+              save and sync module progress, flashcard state, quiz
+              attempts, practice answers and rubric attempts, and
+              lecture viewing position across devices.
+            </p>
           ) : surface === 'economics' ? (
             <p>
               Economics &amp; Finance is a study site for economics and
@@ -344,8 +361,9 @@ export default async function Page() {
               training), Geography, History, Math, Biology,
               Literature, Art, Faith Tech, Physics (college
               physics), Earth &amp; Astronomy (Earth-system
-              science and astronomy), and Economics &amp;
-              Finance (economics and finance study). This
+              science and astronomy), Economics &amp; Finance
+              (economics and finance study), and Practical Life
+              (practical life skills). This
               policy covers all of them; sections below say
               which site they apply to.
             </p>

@@ -61,6 +61,7 @@ export const ECONOMICS_HOSTS = [
 	"economics.paulpan.net",
 	"economics.panpaul.com",
 ] as const;
+export const LIFE_HOSTS = ["life.paulpan.net", "life.panpaul.com"] as const;
 export const MAIN_HOSTS = ["paulpan.net", "panpaul.com"] as const;
 /** Sites Hub route on both apexes: the single listing of public surfaces. */
 export const SITES_HUB_ROUTE = "/sites";
@@ -82,6 +83,7 @@ export const CANONICAL_EARTH_ASTRONOMY_ORIGIN =
 	"https://earth-astronomy.paulpan.net";
 export const CANONICAL_PHYSICS_ORIGIN = "https://physics.paulpan.net";
 export const CANONICAL_ECONOMICS_ORIGIN = "https://economics.paulpan.net";
+export const CANONICAL_LIFE_ORIGIN = "https://life.paulpan.net";
 
 /** Bare hostname: lowercase, port stripped. */
 function bareHost(host: string): string {
@@ -226,6 +228,14 @@ export function physicsHostForMainHost(host: string): string | null {
 	return null;
 }
 
+/** Practical Life subdomain paired with a main host. */
+export function lifeHostForMainHost(host: string): string | null {
+	const h = bareHost(host);
+	if (h === "paulpan.net" || h === "www.paulpan.net") return "life.paulpan.net";
+	if (h === "panpaul.com" || h === "www.panpaul.com") return "life.panpaul.com";
+	return null;
+}
+
 /** Faith Tech subdomain paired with a main host. */
 export function faithtechHostForMainHost(host: string): string | null {
 	const h = bareHost(host);
@@ -269,6 +279,8 @@ export interface MainSite {
 	physicsHref: string;
 	/** Economics & Finance origin paired with that domain. */
 	economicsHref: string;
+	/** Practical Life origin paired with that domain. */
+	lifeHref: string;
 	/** Sites Hub URL paired with that domain. */
 	sitesHubHref: string;
 }
@@ -300,7 +312,8 @@ export function mainSiteForHost(host: string): MainSite {
 		h === "art.panpaul.com" ||
 		h === "faithtech.panpaul.com" ||
 		h === "physics.panpaul.com" ||
-		h === "economics.panpaul.com"
+		h === "economics.panpaul.com" ||
+		h === "life.panpaul.com"
 			? "panpaul.com"
 			: "paulpan.net";
 	return {
@@ -320,6 +333,7 @@ export function mainSiteForHost(host: string): MainSite {
 		earthAstronomyHref: `https://earth-astronomy.${domain}`,
 		physicsHref: `https://physics.${domain}`,
 		economicsHref: `https://economics.${domain}`,
+		lifeHref: `https://life.${domain}`,
 		sitesHubHref: `https://${domain}${SITES_HUB_ROUTE}`,
 	};
 }
@@ -377,6 +391,10 @@ export function isPhysicsHost(host: string): boolean {
 
 export function isEconomicsHost(host: string): boolean {
 	return (ECONOMICS_HOSTS as readonly string[]).includes(bareHost(host));
+}
+
+export function isLifeHost(host: string): boolean {
+	return (LIFE_HOSTS as readonly string[]).includes(bareHost(host));
 }
 
 export function isTravelHost(host: string): boolean {
@@ -581,6 +599,7 @@ export function isAuthServingHost(host: string): boolean {
 		isEarthAstronomyHost(h) ||
 		isPhysicsHost(h) ||
 		isEconomicsHost(h) ||
+		isLifeHost(h) ||
 		isDevServingHost(h)
 	);
 }
@@ -597,6 +616,12 @@ export function isPhysicsServingHost(host: string): boolean {
 	return isPhysicsHost(h) || isDevServingHost(h);
 }
 
+/** Hosts allowed to serve Practical Life pages/APIs. */
+export function isLifeServingHost(host: string): boolean {
+	const h = bareHost(host);
+	return isLifeHost(h) || isDevServingHost(h);
+}
+
 /** Hosts allowed to serve faithtech pages/APIs. */
 export function isFaithTechServingHost(host: string): boolean {
 	const h = bareHost(host);
@@ -606,7 +631,7 @@ export function isFaithTechServingHost(host: string): boolean {
 /** Which app a host belongs to, for host-aware copy/metadata. */
 export function surfaceForHost(
 	host: string,
-): "study" | "cooking" | "etch" | "apologetics" | "geography" | "history" | "math" | "biology" | "literature" | "art" | "faithtech" | "earth-astronomy" | "physics" | "economics" | null {
+): "study" | "cooking" | "etch" | "apologetics" | "geography" | "history" | "math" | "biology" | "literature" | "art" | "faithtech" | "earth-astronomy" | "physics" | "economics" | "life" | null {
 	if (isMathHost(host)) return "math";
 	if (isEconomicsHost(host)) return "economics";
 	if (isCookingHost(host)) return "cooking";
@@ -620,6 +645,7 @@ export function surfaceForHost(
 	if (isFaithTechHost(host)) return "faithtech";
 	if (isEarthAstronomyHost(host)) return "earth-astronomy";
 	if (isPhysicsHost(host)) return "physics";
+	if (isLifeHost(host)) return "life";
 	if (isStudyHost(host)) return "study";
 	return null;
 }
@@ -826,6 +852,12 @@ export function mathUnitHref(
 	unitId: string,
 ): string {
 	return `${mathSectionHref(host, sectionId)}/${unitId}`;
+}
+
+/** Practical Life home on dev/preview hosts; real hosts serve it at `/`. */
+export const LIFE_PREVIEW_HOME_ROUTE = "/life";
+export function lifeHomeHref(host: string): string {
+	return isLifeHost(host) ? "/" : LIFE_PREVIEW_HOME_ROUTE;
 }
 
 /** Faith Tech home on dev/preview hosts; real hosts serve it at `/`. */

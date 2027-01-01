@@ -1,6 +1,7 @@
 import { parseApologeticsLectureKey } from '@/lib/apologetics/lecture'
 import { parseEarthAstronomyLectureKey } from '@/lib/earth-astronomy/lecture'
 import { parseFaithtechLectureKey } from '@/lib/faithtech/lecture'
+import { parseLifeLectureKey } from '@/lib/life/lecture'
 import { parseGeographyLectureKey } from '@/lib/geography/lecture'
 import { parseBiologyLectureKey } from '@/lib/biology/lecture'
 import { parseLiteratureLectureKey } from '@/lib/literature/lecture'
@@ -17,6 +18,7 @@ import {
   literatureApiHostBlock,
   artApiHostBlock,
   faithtechApiHostBlock,
+  lifeApiHostBlock,
   physicsApiHostBlock,
   mathApiHostBlock,
   economicsApiHostBlock,
@@ -114,6 +116,11 @@ function scopeDir(scope: string): string | null {
     const parsed = parseFaithtechLectureKey(parts[1], parts[2], 'lecture.mp4')
     return parsed ? parsed.key.slice(0, parsed.key.lastIndexOf('/')) : null
   }
+  if (parts[0] === 'life') {
+    if (parts.length !== 3) return null
+    const parsed = parseLifeLectureKey(parts[1], parts[2], 'lecture.mp4')
+    return parsed ? parsed.key.slice(0, parsed.key.lastIndexOf('/')) : null
+  }
   if (parts.length !== 3) return null
   const [kind, a, b] = parts
   if (kind === 'biology') {
@@ -174,6 +181,8 @@ export async function GET(request: Request): Promise<Response> {
                     ? faithtechApiHostBlock(request)
                     : scope.startsWith('physics:')
                       ? physicsApiHostBlock(request)
+                    : scope.startsWith('life:')
+                      ? lifeApiHostBlock(request)
                       : lectureSection && isEconomicsSection(lectureSection)
                         ? economicsApiHostBlock(request)
                         : studyApiHostBlock(request)

@@ -114,6 +114,13 @@ export function publicSurfacesForHost(host: string): PublicSurface[] {
 			audience: "For anyone learning how economies and finance actually work.",
 		},
 		{
+			label: "Practical Life",
+			href: site.lifeHref,
+			blurb:
+				"The practical competence of adult life — health, money, home, work, law and safety, relationships, digital life, and life administration — with cited reading, diagrams, cards, quiz, practice, and lectures.",
+			audience: "For adults who want everyday competence taught in depth.",
+		},
+		{
 			label: "Apologetics",
 			href: site.apologeticsHref,
 			blurb:

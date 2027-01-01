@@ -12,6 +12,7 @@ import {
   isMathHost,
   isLiteratureHost,
   isFaithTechHost,
+  isLifeHost,
   isPhysicsHost,
   isStudyHost,
 } from './hosts'
@@ -71,6 +72,9 @@ export interface GoogleCredentialsEnv {
    * inert until both are set by the owner). */
   ECON_GOOGLE_CLIENT_ID?: string
   ECON_GOOGLE_CLIENT_SECRET?: string
+  /** Practical Life project (own Google Cloud project, inert until set). */
+  LIFE_GOOGLE_CLIENT_ID?: string
+  LIFE_GOOGLE_CLIENT_SECRET?: string
 }
 
 export interface GoogleCredentials {
@@ -154,6 +158,9 @@ export function googleCredentialsForHost(
   }
   if (isEconomicsHost(host)) {
     return pair(env.ECON_GOOGLE_CLIENT_ID, env.ECON_GOOGLE_CLIENT_SECRET)
+  }
+  if (isLifeHost(host)) {
+    return pair(env.LIFE_GOOGLE_CLIENT_ID, env.LIFE_GOOGLE_CLIENT_SECRET)
   }
   if (isStudyHost(host) || isDevServingHost(host)) {
     return pair(env.GOOGLE_CLIENT_ID, env.GOOGLE_CLIENT_SECRET)
