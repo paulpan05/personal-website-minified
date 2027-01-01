@@ -51,6 +51,13 @@ export function publicSurfacesForHost(host: string): PublicSurface[] {
 			audience: "For self-learners and engineers building real fluency.",
 		},
 		{
+			label: "Literature",
+			href: site.literatureHref,
+			blurb:
+				"College-level literature across the world's traditions — close reading, form, theory, and criticism in named editions and translations, with plans, flashcards, quiz, practice, and lectures.",
+			audience: "For readers studying literature in depth.",
+		},
+		{
 			label: "Apologetics",
 			href: site.apologeticsHref,
 			blurb:

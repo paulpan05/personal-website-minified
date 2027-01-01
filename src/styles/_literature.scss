@@ -1,0 +1,166 @@
+@use 'tokens' as *;
+
+// Literature (literature.* hosts): Study-form reading modules —
+// entry, primary text, diagram, study sections, cards/quiz/practice/
+// lecture tabs. Flat bordered cards, palette/type only via tokens.
+// Page is the centered column; long citations wrap anywhere so no
+// surface overflows at phone widths.
+.literature-page {
+  width: min(100%, calc(64rem + 2 * #{$gutter}));
+  margin-inline: auto;
+  padding: $section-gap $gutter 3rem;
+  overflow-wrap: anywhere;
+
+  a {
+    overflow-wrap: anywhere;
+  }
+
+  button {
+    font: inherit;
+    cursor: pointer;
+  }
+
+  > * {
+    min-width: 0;
+    max-width: 100%;
+  }
+}
+
+.literature-header {
+  @include blueprint;
+  border: 1px solid $border;
+  border-radius: $radius;
+  padding: $card-pad;
+  margin-bottom: $section-gap;
+
+  h1 {
+    margin: 0.25rem 0 0.5rem;
+    font-size: clamp(1.75rem, 5vw, 2.75rem);
+  }
+}
+
+.literature-eyebrow,
+.literature-meta,
+.literature-citation {
+  color: $dim;
+  font-size: 0.9rem;
+}
+
+.literature-citation {
+  margin-top: -0.5rem;
+}
+
+.literature-card {
+  border: 1px solid $border;
+  border-radius: $radius;
+  padding: $card-pad;
+  margin-bottom: $section-gap;
+  background: $surface;
+}
+
+.literature-module-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+
+  li {
+    padding: 0.35rem 0;
+  }
+}
+
+.literature-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: $section-gap 0;
+}
+
+.literature-tab {
+  border: 1px solid $border;
+  border-radius: 999px;
+  background: transparent;
+  color: inherit;
+  padding: 0.4rem 1rem;
+
+  &.active {
+    background: $accent;
+    border-color: $accent;
+    color: $on-accent;
+  }
+}
+
+.literature-excerpt {
+  border-left: 3px solid $accent;
+  margin: 1rem 0;
+  padding: 0.25rem 0 0.25rem 1rem;
+  font-style: italic;
+
+  footer {
+    font-style: normal;
+    color: $dim;
+    font-size: 0.9rem;
+  }
+}
+
+.literature-diagram {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 0.75rem;
+
+  li {
+    border: 1px solid $border;
+    border-radius: $radius;
+    padding: 0.75rem 1rem;
+    display: grid;
+    gap: 0.25rem;
+  }
+}
+
+.literature-options {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 0.5rem;
+
+  button {
+    width: 100%;
+    text-align: left;
+    border: 1px solid $border;
+    border-radius: $radius;
+    background: transparent;
+    color: inherit;
+    padding: 0.75rem 1rem;
+  }
+
+  .literature-option-correct {
+    border-color: $accent;
+    outline: 2px solid $accent;
+  }
+
+  .literature-option-wrong {
+    opacity: 0.65;
+    text-decoration: line-through;
+  }
+}
+
+.literature-chapters {
+  list-style: none;
+  padding: 0;
+
+  button {
+    background: none;
+    border: none;
+    color: inherit;
+    padding: 0.25rem 0;
+    text-align: left;
+  }
+}
+
+.literature-prevnext {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-top: $section-gap;
+}

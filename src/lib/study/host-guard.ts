@@ -7,6 +7,7 @@ import {
   isDevServingHost,
   isEtchServingHost,
   isMathServingHost,
+  isLiteratureServingHost,
   isStudyServingHost,
   isTravelServingHost,
   isWritingHost,
@@ -75,6 +76,18 @@ export function apologeticsApiHostBlock(
   request: Request,
 ): Response | null {
   return apiHostBlock(request, isApologeticsServingHost)
+}
+
+/** 404 literature pages on non-literature hosts. */
+export async function assertLiteratureHost(): Promise<void> {
+  if (!isLiteratureServingHost(await requestHost())) notFound()
+}
+
+/** 404 response for literature APIs on other hosts, else null. */
+export function literatureApiHostBlock(
+  request: Request,
+): Response | null {
+  return apiHostBlock(request, isLiteratureServingHost)
 }
 
 /** 404 cooking pages on non-cooking hosts (main/study unaffected). */

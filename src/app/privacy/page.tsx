@@ -3,7 +3,12 @@ import type { Metadata } from 'next'
 import StudyGate from '@/components/Study/StudyGate'
 import { authAppName, authSurface } from '@/lib/study/auth-surface'
 import { assertAuthHost } from '@/lib/study/host-guard'
-import { apologeticsHomeHref, etchHomeHref, isWritingHost } from '@/lib/study/hosts'
+import {
+  apologeticsHomeHref,
+  etchHomeHref,
+  isWritingHost,
+  literatureHomeHref,
+} from '@/lib/study/hosts'
 import { WritingPrivacy } from '@/components/Writing/WritingApp'
 import { writingPrivacyMetadata } from '@/lib/writing/metadata'
 import { NAV_ENTRIES } from '@/lib/study/sections'
@@ -128,7 +133,9 @@ export default async function Page() {
           ? etchHomeHref(host)
           : surface === 'apologetics'
             ? apologeticsHomeHref(host)
-            : '/'
+            : surface === 'literature'
+              ? literatureHomeHref(host)
+              : '/'
       }
       backLabel={
         cooking
@@ -137,7 +144,9 @@ export default async function Page() {
             ? 'Etch'
             : surface === 'apologetics'
               ? 'Apologetics'
-              : 'Study'
+              : surface === 'literature'
+                ? 'Literature'
+                : 'Study'
       }
       mergePrompt={!cooking}
     >
@@ -188,6 +197,14 @@ export default async function Page() {
               account (shared with Study Hub) is only needed to save
               and sync unit progress, flashcard state, quiz attempts,
               and practice answers and rubric attempts.
+            </p>
+          ) : surface === 'literature' ? (
+            <p>
+              Literature is a college-level literature study site. You
+              can browse modules without an account. An account (shared
+              with Study Hub) is only needed to save and sync module
+              progress, flashcard state, quiz attempts, and practice
+              answers and rubric attempts.
             </p>
           ) : (
             <>
