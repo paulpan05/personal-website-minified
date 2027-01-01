@@ -4,11 +4,11 @@
  "title": "Relative dating and stratigraphic principles",
  "half": "earth",
  "sectionId": "earth-a",
- "sectionTitle": "A. Foundations, evidence, time",
+ "sectionTitle": "Foundations, evidence, time",
  "prereqs": [
   "E01"
  ],
- "accelerated": false,
+ "accelerated": true,
  "hours": 3,
  "question": "How do geologists order rocks and events in time before any numerical age is known?",
  "summary": "Superposition, cross-cutting relations, inclusions, and fossil succession order strata and structures relative to one another. Unconformities record missing time, and correlation extends local sequences across regions with stated uncertainty.",
@@ -305,14 +305,16 @@
    "title": "Stratigraphic column with unconformity",
    "kind": "cross-section",
    "spec": "Column 0-100 m: basement granite, angular unconformity at 30 m over tilted shale/sandstone (dip 60 deg), flat limestone 30-60 m, dike cutting basement to 45 m, fault offsetting limestone; labels for superposition, cross-cutting, inclusions; vertical scale bar, no horizontal exaggeration.",
-   "alt": "Order events by superposition, cross-cutting, and the unconformity gap."
+   "caption": "Order events by superposition, cross-cutting, and the unconformity gap.",
+   "alt": "Schematic cross-section figure \u2014 Stratigraphic column with unconformity: Order events by superposition, cross-cutting, and the unconformity gap."
   },
   {
    "id": "d2",
    "title": "Correlation panel across facies",
    "kind": "profile",
    "spec": "Three measured sections 10 km apart, thickness in metres; sandstone tongue younging eastward, shale westward, fossil datums as horizontal time lines crossing lithologic boundaries; ash bed marker at same datum in all sections.",
-   "alt": "Time lines cross rock-type boundaries as environments migrate."
+   "caption": "Time lines cross rock-type boundaries as environments migrate.",
+   "alt": "Schematic profile figure \u2014 Correlation panel across facies: Time lines cross rock-type boundaries as environments migrate."
   }
  ],
  "code": null,

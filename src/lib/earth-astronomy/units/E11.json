@@ -4,11 +4,11 @@
  "title": "Igneous rocks: textures, classification, emplacement",
  "half": "earth",
  "sectionId": "earth-b",
- "sectionTitle": "B. Minerals, rocks, petrology",
+ "sectionTitle": "Minerals, rocks, petrology",
  "prereqs": [
   "E09"
  ],
- "accelerated": false,
+ "accelerated": true,
  "hours": 3,
  "question": "How do texture and mineralogy classify igneous rocks and reveal where and how magma solidified?",
  "summary": "Cooling rate writes texture, composition writes mineralogy, and together they name igneous rocks and reconstruct emplacement. Intrusive bodies, lava flows, and pyroclastic deposits each leave diagnostic geometry and grain patterns.",
@@ -303,14 +303,16 @@
    "title": "Classification by texture and composition",
    "kind": "plot",
    "spec": "Grid x silica wt percent 40-75 felsic to ultramafic reversed, y grain size mm log scale; fields granite/rhyolite, diorite/andesite, gabbro/basalt, peridotite; annotate phaneritic above 1 mm, aphanitic below, glass at quench edge.",
-   "alt": "Texture and composition jointly name igneous rocks."
+   "caption": "Texture and composition jointly name igneous rocks.",
+   "alt": "Schematic plot figure — Classification by texture and composition: Texture and composition jointly name igneous rocks."
   },
   {
    "id": "d2",
    "title": "Intrusive geometry cross-section",
    "kind": "cross-section",
    "spec": "Section 10 km wide, 4 km deep: batholith, stock, dike cutting strata, sill parallel to bedding, laccolith doming strata, volcanic neck and flow above; chilled margins and baked aureole shaded; scale bar and no vertical exaggeration.",
-   "alt": "Geometry records magma pathways and emplacement level."
+   "caption": "Geometry records magma pathways and emplacement level.",
+   "alt": "Schematic cross-section figure — Intrusive geometry cross-section: Geometry records magma pathways and emplacement level."
   }
  ],
  "code": null,

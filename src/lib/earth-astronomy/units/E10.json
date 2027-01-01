@@ -4,11 +4,11 @@
  "title": "Mineral identification, rock-forming mineral families",
  "half": "earth",
  "sectionId": "earth-b",
- "sectionTitle": "B. Minerals, rocks, petrology",
+ "sectionTitle": "Minerals, rocks, petrology",
  "prereqs": [
   "E09"
  ],
- "accelerated": false,
+ "accelerated": true,
  "hours": 3,
  "question": "How are common minerals identified reliably, and what distinguishes the major rock-forming families?",
  "summary": "Identification combines hardness, cleavage, streak, lustre, density, and reaction tests, each rooted in structure and chemistry. A short list of silicate, carbonate, oxide, and sulfide families accounts for nearly all rocks encountered.",
@@ -304,14 +304,16 @@
    "title": "Property chart for common minerals",
    "kind": "plot",
    "spec": "Table-plot rows quartz, feldspar, calcite, mica, amphibole, pyroxene, olivine, magnetite, pyrite; columns Mohs hardness 1-10 bar, cleavage count symbol, streak colour chip, specific gravity value 2.6-5.2.",
-   "alt": "Combined properties separate look-alike minerals reliably."
+   "caption": "Combined properties separate look-alike minerals reliably.",
+   "alt": "Schematic plot figure — Property chart for common minerals: Combined properties separate look-alike minerals reliably."
   },
   {
    "id": "d2",
    "title": "Cleavage angle geometry",
    "kind": "cross-section",
    "spec": "Crystal cross-sections showing feldspar cleavages at 90 degrees, amphibole at 120/60 degrees, mica single sheet cleavage, quartz conchoidal fracture; angles labelled in degrees.",
-   "alt": "Cleavage angles fingerprint chain and framework silicates."
+   "caption": "Cleavage angles fingerprint chain and framework silicates.",
+   "alt": "Schematic cross-section figure — Cleavage angle geometry: Cleavage angles fingerprint chain and framework silicates."
   }
  ],
  "code": null,

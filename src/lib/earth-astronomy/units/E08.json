@@ -4,7 +4,7 @@
  "title": "Earth history in outline: eons, transitions, evidence map",
  "half": "earth",
  "sectionId": "earth-a",
- "sectionTitle": "A. Foundations, evidence, time",
+ "sectionTitle": "Foundations, evidence, time",
  "prereqs": [
   "E05"
  ],
@@ -308,14 +308,16 @@
    "title": "Eon timescale to scale",
    "kind": "timeline",
    "spec": "Linear axis 4.54 Ga to present; segments Hadean 4.54-4.03, Archean 4.03-2.5, Proterozoic 2.5-0.539, Phanerozoic 0.539-0 Ga with widths to scale; markers oldest zircons ~4.4 Ga, GOE 2.4 Ga, Snowball episodes 0.72-0.635 Ga, Paleozoic land colonization within 0.539-0.252 Ga, K-Pg 0.066 Ga, humans final sliver enlarged inset.",
-   "alt": "Precambrian dominates Earth history; familiar life is recent."
+   "caption": "Precambrian dominates Earth history; familiar life is recent.",
+   "alt": "Schematic timeline figure — Eon timescale to scale: Precambrian dominates Earth history; familiar life is recent."
   },
   {
    "id": "d2",
    "title": "Transition evidence map",
    "kind": "timeline",
    "spec": "Schematic rows for crust, atmosphere, life, climate against time 4.54-0 Ga, with approximate labelled ranges, not precise event dates: craton growth mainly 4.03-2.5 Ga (proxy: surviving cratons and isotope ages); oxygen rise steps from 2.4 Ga to near-modern by about 0.4 Ga (proxy: sulfur isotopes, red beds, paleosols); eukaryotes present by about 1.6 Ga onward (proxy: microfossils); land plants about 0.47 Ga onward (proxy: spores and plant fossils); present icehouse onset about 0.034 Ga onward (proxy: glacial deposits and ocean isotopes). Label all bar ends approximate.",
-   "alt": "Each transition rests on distinct proxy evidence; some Precambrian boundaries are agreed numerical ages."
+   "caption": "Each transition rests on distinct proxy evidence; some Precambrian boundaries are agreed numerical ages. Schematic figure with illustrative values, not a measured dataset.",
+   "alt": "Schematic timeline figure — Transition evidence map: Each transition rests on distinct proxy evidence; some Precambrian boundaries are agreed numerical ages."
   }
  ],
  "code": null,

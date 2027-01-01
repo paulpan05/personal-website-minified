@@ -4,7 +4,7 @@
  "title": "Metamorphism: pressure–temperature paths, facies",
  "half": "earth",
  "sectionId": "earth-b",
- "sectionTitle": "B. Minerals, rocks, petrology",
+ "sectionTitle": "Minerals, rocks, petrology",
  "prereqs": [
   "E09",
   "E11"
@@ -323,14 +323,16 @@
    "title": "Facies in pressure-temperature space",
    "kind": "plot",
    "spec": "x: temperature 0-1000 C; y: pressure 0-30 kbar increasing upward (depth twin axis approximately 0-110 km at 3.6 km/kbar); fields zeolite, greenschist, blueschist, amphibolite, granulite, eclogite, plus a low-pressure high-temperature contact/hornfels field; geotherms 5, 15, 30 C/km",
-   "alt": "Facies fields plus geotherm gradient distinguish subduction, collision and contact settings."
+   "caption": "Facies fields plus geotherm gradient distinguish subduction, collision and contact settings.",
+   "alt": "Schematic plot figure — Facies in pressure-temperature space: Facies fields plus geotherm gradient distinguish subduction, collision and contact settings."
   },
   {
    "id": "d2",
    "title": "Clockwise P-T-t path",
    "kind": "profile",
    "spec": "x: temperature 300-800 C; y: pressure 0-15 kbar increasing upward (state this convention on the axis; with this convention the loop runs clockwise); loop burial, heating to peak T after peak P, decompression-cooling; time ticks in Ma along path; garnet core/rim points",
-   "alt": "Path shape, not peak point alone, identifies collisional burial and exhumation."
+   "caption": "Path shape, not peak point alone, identifies collisional burial and exhumation.",
+   "alt": "Schematic profile figure — Clockwise P-T-t path: Path shape, not peak point alone, identifies collisional burial and exhumation."
   }
  ],
  "practice": {

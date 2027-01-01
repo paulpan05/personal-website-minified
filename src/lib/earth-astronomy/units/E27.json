@@ -4,7 +4,7 @@
  "title": "Rifts, sedimentary basins, passive margins",
  "half": "earth",
  "sectionId": "earth-c",
- "sectionTitle": "C. Structure, tectonics, solid-Earth geophysics",
+ "sectionTitle": "Structure, tectonics, solid-Earth geophysics",
  "prereqs": [
   "E16",
   "E22"
@@ -299,14 +299,16 @@
    "title": "Rift to passive margin evolution",
    "kind": "cross-section",
    "spec": "Three stacked cross-sections, horizontal axis distance 0 to 600 km, vertical depth 0 to 40 km, vertical exaggeration 4x stated. Panel 1 syn-rift: normal faults, half-graben, crust 35 km thinning to 20 km. Panel 2 breakup: oceanic crust centre, thinned margins. Panel 3 post-rift: sediment wedge 8 km thick over margin, cooled lithosphere. Scale bar 100 km.",
-   "alt": "Stretching faulted the crust; cooling afterward sank the margin beneath a thickening sediment wedge."
+   "caption": "Stretching faulted the crust; cooling afterward sank the margin beneath a thickening sediment wedge.",
+   "alt": "Schematic cross-section figure \u2014 Rift to passive margin evolution: Stretching faulted the crust; cooling afterward sank the margin beneath a thickening sediment wedge."
   },
   {
    "id": "d2",
    "title": "Tectonic subsidence curves for different beta",
    "kind": "plot",
    "spec": "Line plot: x axis time since rifting 0 to 200 Myr, y axis water-loaded tectonic subsidence 0 to 4 km increasing downward. Curves for beta 1.5, 2, 3 computed as S_max times (1-exp(-t/60 Myr)) with S_max 1.6, 2.6, 3.8 km, plus syn-rift step at t=0. Legend with beta values.",
-   "alt": "Larger stretching gives more subsidence, decaying exponentially as the lithosphere cools."
+   "caption": "Larger stretching gives more subsidence, decaying exponentially as the lithosphere cools.",
+   "alt": "Schematic plot figure \u2014 Tectonic subsidence curves for different beta: Larger stretching gives more subsidence, decaying exponentially as the lithosphere cools."
   }
  ],
  "code": {

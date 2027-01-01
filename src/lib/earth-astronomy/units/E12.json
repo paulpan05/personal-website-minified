@@ -4,7 +4,7 @@
  "title": "Magma generation: partial melting, mantle sources",
  "half": "earth",
  "sectionId": "earth-b",
- "sectionTitle": "B. Minerals, rocks, petrology",
+ "sectionTitle": "Minerals, rocks, petrology",
  "prereqs": [
   "E07",
   "E09"
@@ -16,7 +16,7 @@
  "entry": {
   "invitation": "Magma is rarely a whole rock melted; it is the first few percent to melt, skimmed from solid mantle.",
   "whyItMatters": "Partial melting explains why basalt differs from its peridotite source, why trace elements concentrate so dramatically in small melt fractions, and why ridges, arcs, and plumes produce recognizably different magmas.",
-  "shortAnswer": "Earth's mantle is solid peridotite, olivine-rich rock that convects slowly and melts only where conditions cross its solidus, the temperature at which melting begins at a given pressure. Three mechanisms cross that boundary. Decompression melting occurs where mantle rises beneath mid-ocean ridges and rifts: pressure falls faster than temperature, so rising rock intersects its solidus and melts a few to twenty percent, generating basalt that builds oceanic crust. Flux melting occurs above subducting slabs, where water released from the slab lowers the mantle solidus by hundreds of degrees, producing arc magmas often richer in silica and volatiles. Heating by mantle plumes or lithospheric thinning adds the third path, feeding flood basalts and intraplate volcanoes. Melting is partial: low-melting components and incompatible elements, those preferring melt over crystals, concentrate in the first liquid, so small-degree melts are strongly enriched in potassium, light rare earths, and volatiles, while larger-degree melts approach source composition. Residual minerals left behind, olivine and pyroxenes with garnet or spinel depending on depth, imprint trace-element patterns that reveal melting depth and degree. Source heterogeneity, from depleted mantle under ridges to enriched plume and recycled components, adds isotopic fingerprints distinguishing magma families.",
+  "shortAnswer": "Earth's upper mantle is solid peridotite, olivine-rich rock that convects slowly (deeper down the same chemistry takes denser mineral forms through phase changes) and melts only where conditions cross its solidus, the temperature at which melting begins at a given pressure. Three mechanisms cross that boundary. Decompression melting occurs where mantle rises beneath mid-ocean ridges and rifts: its temperature falls only slowly along the mantle adiabat while the temperature needed for melting falls faster as pressure drops, so rising rock intersects its solidus and melts a few to twenty percent, generating basalt that builds oceanic crust. Flux melting occurs above subducting slabs, where water released from the slab lowers the mantle solidus by hundreds of degrees, producing arc magmas often richer in silica and volatiles. Extra heating from mantle plumes adds the third path, feeding flood basalts and intraplate volcanoes — though plume material also melts largely by decompression as it rises, and lithospheric thinning belongs with the decompression path, since it lets hot mantle rise. Melting is partial: low-melting components and incompatible elements, those preferring melt over crystals, concentrate in the first liquid, so small-degree melts are strongly enriched in potassium, light rare earths, and volatiles, while larger-degree melts approach source composition. Residual minerals left behind, olivine and pyroxenes with garnet or spinel depending on depth, imprint trace-element patterns that reveal melting depth and degree. Source heterogeneity, from depleted mantle under ridges to enriched plume and recycled components, adds isotopic fingerprints distinguishing magma families.",
   "canSay": [
    "Decompression, volatile fluxing, and heating are the three melting triggers.",
    "Partial melts concentrate incompatible elements, especially at low melt fractions.",
@@ -45,7 +45,7 @@
   },
   {
    "id": "C04",
-   "claim": "Plume heating and lithospheric thinning generate intraplate magmas."
+   "claim": "Plume heating (with decompression as plume material rises, and as lithosphere thins) generates intraplate magmas."
   },
   {
    "id": "C05",
@@ -82,7 +82,7 @@
    "title": "Crossing the solidus three ways",
    "bullets": [
     {
-     "text": "Dry peridotite solidus rises with pressure, roughly from 1,100 degrees Celsius near the surface to over 1,500 degrees at one hundred kilometres depth, while the mantle adiabat (temperature path of rising rock that exchanges no heat) rises more slowly during upwelling. Rising mantle therefore crosses its solidus at depth beneath ridges, melting progressively until conductive cooling near the surface freezes the column.",
+     "text": "Dry peridotite solidus rises with pressure, roughly from 1,100 degrees Celsius near the surface to over 1,500 degrees at one hundred kilometres depth, while mantle rising without exchanging heat cools only slowly along its adiabat — its temperature decreases during ascent, but the solidus temperature decreases faster as pressure falls. Rising mantle therefore crosses its solidus at depth beneath ridges, melting progressively until conductive cooling near the surface freezes the column.",
      "claimIds": [
       "C10",
       "C02"
@@ -120,7 +120,7 @@
      ]
     },
     {
-     "text": "Thermal anomalies add heat directly. Mantle plumes rising from deep boundary layers may be one to three hundred degrees hotter than ambient mantle, melting extensively beneath lithosphere to feed flood basalt provinces and ocean island chains. Lithospheric thinning during rifting similarly lets hot mantle rise and decompress beneath continents.",
+     "text": "Thermal anomalies add heat, and thinning lithosphere lets mantle decompress. Mantle plumes rising from deep boundary layers may be one to three hundred degrees hotter than ambient mantle, melting extensively beneath lithosphere to feed flood basalt provinces and ocean island chains. Lithospheric thinning during rifting similarly lets hot mantle rise and decompress beneath continents.",
      "claimIds": [
       "C04"
      ],
@@ -138,7 +138,7 @@
    "title": "Source fingerprints in melt chemistry",
    "bullets": [
     {
-     "text": "Mid-ocean ridge basalt is depleted in incompatible elements and radiogenic isotopes relative to bulk Earth, recording an ancient source stripped by earlier melt extraction. Its uniformity along ridges worldwide, contrasted with enriched ocean island basalt, maps mantle reservoirs maintained by convection and recycling over billions of years.",
+     "text": "Normal mid-ocean ridge basalt derives from mantle previously depleted by melt extraction: relative to bulk-Earth or primitive-mantle reference compositions that source is poor in highly incompatible elements, and its isotope ratios record the depletion system by system — low ⁸⁷Sr/⁸⁶Sr but high ¹⁴³Nd/¹⁴⁴Nd, for example, rather than a uniform shift in all radiogenic systems. The melt itself is still enriched in incompatible elements relative to that depleted source, as partial melting concentrates them. Its uniformity along ridges worldwide, contrasted with enriched ocean island basalt, maps mantle reservoirs maintained by convection and recycling over billions of years.",
      "claimIds": [
       "C08",
       "C09"
@@ -307,14 +307,16 @@
    "title": "Solidus crossing diagram",
    "kind": "plot",
    "spec": "Pressure GPa 0-4 vertical, temperature C 1000-1700 horizontal; dry solidus rising curve, wet solidus shifted 200 C lower, mantle adiabat; arrows decompression path crossing dry solidus, flux path crossing wet solidus at constant T, plume hotter adiabat.",
-   "alt": "Decompression, water flux, and extra heat each cross the solidus."
+   "caption": "Decompression, water flux, and extra heat each cross the solidus.",
+   "alt": "Schematic plot figure — Solidus crossing diagram: Decompression, water flux, and extra heat each cross the solidus."
   },
   {
    "id": "d2",
    "title": "Batch melting enrichment curves",
    "kind": "plot",
-   "spec": "x melt fraction F 0.01-0.30, y enrichment Cl/C0 log scale 1-100; curves partition coefficient D=0.01, 0.1, 1, 5 computed Cl/C0=1/(D+F(1-D)); annotate 5 percent melt D=0.01 enrichment ~17.",
-   "alt": "Low-degree melts concentrate incompatible elements most strongly."
+   "spec": "x melt fraction F 0.01-0.30, y enrichment Cl/C0 log scale 0.1-100, with a marked unity line separating enrichment (above 1) from depletion (below 1); curves partition coefficient D=0.01, 0.1, 1, 5 computed Cl/C0=1/(D+F(1-D)); annotate 5 percent melt D=0.01 enrichment ~17.",
+   "caption": "Batch-melting enrichment Cl/C0 against melt fraction for partition coefficients D = 0.01, 0.1, 1, and 5, on a logarithmic axis from 0.1 to 100 with the unity line marked: incompatible elements (D below 1) enrich most strongly at low melt fractions, while the compatible D = 5 curve stays below unity (about 0.20–0.26), depleted in the melt.",
+   "alt": "Schematic plot figure — Batch melting enrichment curves: enrichment falls with melt fraction for incompatible elements, and the compatible-element curve lies below the unity line across the plotted range."
   }
  ],
  "code": {
@@ -328,17 +330,17 @@
   "prompt": "A source contains 10 ppm of an element with partition coefficient D = 0.02. Using batch melting Cl = C0/(D + F(1-D)), compute melt concentration at F = 0.05 and state how it changes if F doubles.",
   "checker": {
    "type": "numeric",
-   "expected": 144,
+   "expected": 145,
    "tolerance": 3,
    "unit": "ppm"
   },
   "rubric": [
    "Substitutes C0=10, D=0.02, F=0.05 correctly.",
    "Denominator 0.02 + 0.05×0.98 = 0.069.",
-   "Obtains about 144 ppm, roughly fourteenfold enrichment.",
-   "Notes doubling F lowers enrichment toward about 85 ppm."
+   "Obtains about 145 ppm, roughly fourteenfold enrichment.",
+   "Notes doubling F lowers the concentration to about 84.75 ppm."
   ],
-  "solution": "Cl = 10/(0.02 + 0.05×0.98) = 10/0.069 ≈ 144 ppm. At F = 0.10, Cl = 10/0.118 ≈ 85 ppm: larger melt fractions dilute incompatible enrichment toward source composition."
+  "solution": "Cl = 10/(0.02 + 0.05×0.98) = 10/0.069 ≈ 144.93 ppm, about 145 ppm. At F = 0.10, Cl = 10/0.118 ≈ 84.75 ppm: larger melt fractions dilute incompatible enrichment toward source composition."
  },
  "cards": [
   {
@@ -386,7 +388,7 @@
   {
    "id": "k4",
    "front": "Intraplate magma triggers?",
-   "back": "Plume heating and lithospheric thinning letting hot mantle rise.",
+   "back": "Plume heating plus decompression as material rises or lithosphere thins.",
    "claimIds": [
     "C04"
    ],
@@ -442,7 +444,7 @@
   {
    "id": "k8",
    "front": "MORB source character?",
-   "back": "Depleted mantle, stripped by earlier melt extraction, uniform along ridges.",
+   "back": "Mantle previously depleted by melt extraction (low ⁸⁷Sr/⁸⁶Sr, high ¹⁴³Nd/¹⁴⁴Nd relative to primitive references); the melt is still incompatible-enriched relative to that source.",
    "claimIds": [
     "C08"
    ],

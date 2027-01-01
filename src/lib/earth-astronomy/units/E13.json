@@ -4,7 +4,7 @@
  "title": "Magma evolution: crystallization, mixing, chambers",
  "half": "earth",
  "sectionId": "earth-b",
- "sectionTitle": "B. Minerals, rocks, petrology",
+ "sectionTitle": "Minerals, rocks, petrology",
  "prereqs": [
   "E12"
  ],
@@ -303,14 +303,16 @@
    "title": "Rayleigh fractionation curves",
    "kind": "plot",
    "spec": "x: melt fraction F from 1.0 to 0.05 (linear, reversed); y: C_l/C_0 log scale 0.01 to 10, declared log; series D=0.1, 0.5, 2, 5 from C_l/C_0=F^(D-1); annotate F=0.5 values",
-   "alt": "Incompatible elements enrich modestly while compatible elements collapse as melt fraction falls."
+   "caption": "Incompatible elements enrich modestly while compatible elements collapse as melt fraction falls.",
+   "alt": "Schematic plot figure \u2014 Rayleigh fractionation curves: Incompatible elements enrich modestly while compatible elements collapse as melt fraction falls."
   },
   {
    "id": "d2",
    "title": "Mush chamber cross-section",
    "kind": "cross-section",
    "spec": "Depth 0-8 km vertical, width 12 km; layers: eruptible melt lens, crystal mush 50-70% crystals, cumulate floor, recharge dike from below, assimilating wall rock; label heat and mass fluxes with arrows scaled qualitatively",
-   "alt": "Chambers are mostly mush, remobilized by recharge and melt extraction rather than stored as liquid tanks."
+   "caption": "Chambers are mostly mush, remobilized by recharge and melt extraction rather than stored as liquid tanks.",
+   "alt": "Schematic cross-section figure \u2014 Mush chamber cross-section: Chambers are mostly mush, remobilized by recharge and melt extraction rather than stored as liquid tanks."
   }
  ],
  "practice": {

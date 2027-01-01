@@ -4,7 +4,7 @@
  "title": "Plate tectonics: boundaries, evidence lines",
  "half": "earth",
  "sectionId": "earth-c",
- "sectionTitle": "C. Structure, tectonics, solid-Earth geophysics",
+ "sectionTitle": "Structure, tectonics, solid-Earth geophysics",
  "prereqs": [
   "E01",
   "E28"
@@ -303,14 +303,16 @@
    "title": "Global plate boundary map",
    "kind": "map",
    "spec": "World map, plate boundaries coloured divergent/convergent/transform, velocity arrows scaled cm/yr, earthquake epicentres as dots, plate names; Robinson projection stated",
-   "alt": "Boundaries traced by seismicity/volcanism organize plate motion globally."
+   "caption": "Boundaries traced by seismicity/volcanism organize plate motion globally.",
+   "alt": "Schematic map figure \u2014 Global plate boundary map: Boundaries traced by seismicity/volcanism organize plate motion globally."
   },
   {
    "id": "d2",
    "title": "Boundary cross-sections",
    "kind": "cross-section",
    "spec": "Three panels: ridge with new crust and magnetic stripes, subduction with slab to 660 km and arc, transform offset; depth scale km, lithosphere thickness labelled",
-   "alt": "Creation, destruction and lateral slip at three boundary types."
+   "caption": "Creation, destruction and lateral slip at three boundary types.",
+   "alt": "Schematic cross-section figure \u2014 Boundary cross-sections: Creation, destruction and lateral slip at three boundary types."
   }
  ],
  "practice": {

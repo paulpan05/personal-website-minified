@@ -4,7 +4,7 @@
  "title": "Mantle convection, plumes, lithosphere dynamics",
  "half": "earth",
  "sectionId": "earth-c",
- "sectionTitle": "C. Structure, tectonics, solid-Earth geophysics",
+ "sectionTitle": "Structure, tectonics, solid-Earth geophysics",
  "prereqs": [
   "E07",
   "E22",
@@ -300,14 +300,16 @@
    "title": "Whole-mantle convection schematic",
    "kind": "cross-section",
    "spec": "Cross-section width 6000 km, depth 0 to 2900 km, vertical scale compressed and stated. Show ridge upwelling passive, slab descending to lower mantle, plume conduit from core-mantle boundary to hotspot, phase boundaries at 410 and 660 km, plates labelled with velocities cm per year, dynamic topography curve above surface plus/minus 500 m.",
-   "alt": "Plates and slabs are the cold boundary layer of whole-mantle convection, with plumes as hot upwellings."
+   "caption": "Plates and slabs are the cold boundary layer of whole-mantle convection, with plumes as hot upwellings.",
+   "alt": "Schematic cross-section figure \u2014 Whole-mantle convection schematic: Plates and slabs are the cold boundary layer of whole-mantle convection, with plumes as hot upwellings."
   },
   {
    "id": "d2",
    "title": "Viscosity profile with depth",
    "kind": "profile",
    "spec": "Plot x axis viscosity log scale 10^19 to 10^24 pascal-seconds, y axis depth 0 to 2900 km downward. Curve low in asthenosphere near 10^19 to 10^20, rising to 10^21 upper mantle, jump at 660 km to 10^22 lower mantle, shaded uncertainty band factor of ten. Log scale declared in axis label.",
-   "alt": "Viscosity rises with depth by orders of magnitude, with broad uncertainty bands."
+   "caption": "Viscosity rises with depth by orders of magnitude, with broad uncertainty bands.",
+   "alt": "Schematic profile figure \u2014 Viscosity profile with depth: Viscosity rises with depth by orders of magnitude, with broad uncertainty bands."
   }
  ],
  "code": {

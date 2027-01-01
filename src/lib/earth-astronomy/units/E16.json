@@ -4,7 +4,7 @@
  "title": "Sedimentary rocks, facies, stratigraphic architecture",
  "half": "earth",
  "sectionId": "earth-b",
- "sectionTitle": "B. Minerals, rocks, petrology",
+ "sectionTitle": "Minerals, rocks, petrology",
  "prereqs": [
   "E04",
   "E15"
@@ -309,14 +309,16 @@
    "title": "Transgressive-regressive stacking panel",
    "kind": "cross-section",
    "spec": "Horizontal 0-50 km shoreline trajectory, vertical stratigraphy 0-200 m; facies belts offshore mud, shoreface sand, beach, coastal plain; show retrogradational then progradational parasequence sets with flooding surfaces",
-   "alt": "Stacking direction records accommodation versus supply, not sea level alone."
+   "caption": "Stacking direction records accommodation versus supply, not sea level alone.",
+   "alt": "Schematic cross-section figure \u2014 Transgressive-regressive stacking panel: Stacking direction records accommodation versus supply, not sea level alone."
   },
   {
    "id": "d2",
    "title": "Correlation panel: lithology versus time",
    "kind": "cross-section",
    "spec": "Three wells 10 km apart, depth 0-500 m; sandstone body diachronous, crossing horizontal time lines dated by ash beds at 10, 9 and 8 million years from west to east, so the same sandstone differs in age by about 2 million years across the panel; flooding surface as correlation datum; annotate that age offset",
-   "alt": "Correlating rock type miscorrelates time when facies migrate."
+   "caption": "Correlating rock type miscorrelates time when facies migrate.",
+   "alt": "Schematic cross-section figure \u2014 Correlation panel: lithology versus time: Correlating rock type miscorrelates time when facies migrate."
   }
  ],
  "practice": {

@@ -4,7 +4,7 @@
  "title": "Subduction zones, arcs, accretion",
  "half": "earth",
  "sectionId": "earth-c",
- "sectionTitle": "C. Structure, tectonics, solid-Earth geophysics",
+ "sectionTitle": "Structure, tectonics, solid-Earth geophysics",
  "prereqs": [
   "E12",
   "E22"
@@ -304,14 +304,16 @@
    "title": "Slab, wedge, and arc cross-section",
    "kind": "cross-section",
    "spec": "Horizontal axis distance from trench 0 to 500 km, vertical axis depth 0 to 300 km, equal aspect. Draw slab top dipping 45 degrees from trench at x=0 to depth 300 km, overriding crust 35 km thick, mantle wedge, volcanic arc at x=120 km where slab depth is about 120 km, Wadati-Benioff hypocentres along slab, fluid arrows from slab at 80 to 150 km depth into wedge, accretionary wedge at trench. North arrow not applicable; scale bar 100 km.",
-   "alt": "Arc volcanoes sit above the depth where the slab releases fluids into the hot wedge."
+   "caption": "Arc volcanoes sit above the depth where the slab releases fluids into the hot wedge.",
+   "alt": "Schematic cross-section figure \u2014 Slab, wedge, and arc cross-section: Arc volcanoes sit above the depth where the slab releases fluids into the hot wedge."
   },
   {
    "id": "d2",
    "title": "Thermal parameter comparison",
    "kind": "plot",
    "spec": "Scatter plot: x axis slab age 0 to 160 Ma, y axis vertical descent rate 0 to 12 cm per year. Contours of constant thermal parameter (age in Ma times vertical rate in cm per year) at 100, 500, and 1000 Ma cm per year. Plot illustrative points: old fast slab (130 Ma, 8 cm/yr), young slow slab (10 Ma, 2 cm/yr), intermediate (50 Ma, 5 cm/yr), each labelled. Linear axes.",
-   "alt": "Old, fast slabs stay cold and seismogenic to great depth; young, slow slabs heat and dehydrate shallowly."
+   "caption": "Old, fast slabs stay cold and seismogenic to great depth; young, slow slabs heat and dehydrate shallowly. Schematic figure with illustrative values, not a measured dataset.",
+   "alt": "Schematic plot figure \u2014 Thermal parameter comparison: Old, fast slabs stay cold and seismogenic to great depth; young, slow slabs heat and dehydrate shallowly."
   }
  ],
  "code": {

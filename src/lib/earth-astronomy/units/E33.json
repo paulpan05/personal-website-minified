@@ -4,7 +4,7 @@
  "title": "Precambrian Earth: cratons, oceans, oxygenation",
  "half": "earth",
  "sectionId": "earth-d",
- "sectionTitle": "D. Earth history",
+ "sectionTitle": "Earth history",
  "prereqs": [
   "E08",
   "E18"
@@ -304,14 +304,16 @@
    "title": "Precambrian timeline with oxygen steps",
    "kind": "timeline",
    "spec": "Horizontal axis age 4.6 to 0.5 Ga before present, reversed. Markers: accretion 4.54, oldest zircons 4.4, stromatolites 3.5, Great Oxidation 2.4, banded iron decline 1.8, Rodinia 1.0, Snowball episodes 0.72 and 0.635, Cambrian boundary 0.539 Ga. Lower panel schematic oxygen level log scale rising in steps at 2.4 and after 0.8 Ga, uncertainty bands shaded.",
-   "alt": "Oxygen rose in steps billions of years after life and photosynthesis appeared."
+   "caption": "Oxygen rose in steps billions of years after life and photosynthesis appeared. Schematic figure with illustrative values, not a measured dataset.",
+   "alt": "Schematic timeline figure \u2014 Precambrian timeline with oxygen steps: Oxygen rose in steps billions of years after life and photosynthesis appeared."
   },
   {
    "id": "d2",
    "title": "Craton cross-section",
    "kind": "cross-section",
    "spec": "Cross-section horizontal distance 0 to 1500 km, depth 0 to 350 km. Craton crust 40 km, depleted lithospheric root to 250 km, adjacent younger lithosphere 100 km thick, asthenosphere below, greenstone belt and granite at surface, kimberlite pipe at craton edge. Labels with depths.",
-   "alt": "Thick buoyant roots explain why cratons survive for billions of years."
+   "caption": "Thick buoyant roots explain why cratons survive for billions of years.",
+   "alt": "Schematic cross-section figure \u2014 Craton cross-section: Thick buoyant roots explain why cratons survive for billions of years."
   }
  ],
  "code": {

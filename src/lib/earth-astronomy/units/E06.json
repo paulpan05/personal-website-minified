@@ -4,7 +4,7 @@
  "title": "Earth origin interface: accretion, differentiation, early Earth",
  "half": "earth",
  "sectionId": "earth-a",
- "sectionTitle": "A. Foundations, evidence, time",
+ "sectionTitle": "Foundations, evidence, time",
  "prereqs": [
   "E01",
   "E05"
@@ -309,14 +309,16 @@
    "title": "Differentiation profile",
    "kind": "profile",
    "spec": "Radial cross-section radius 0-6371 km: core 0-3480 km density ~11 g/cm3, mantle 3480-6340 km ~4.5, crust thin shell; arrows metal sinking, silicate rising; annotate siderophile vs lithophile partitioning.",
-   "alt": "Density sorting in a magma ocean built core, mantle, and crust."
+   "caption": "Density sorting in a magma ocean built core, mantle, and crust.",
+   "alt": "Schematic profile figure — Differentiation profile: Density sorting in a magma ocean built core, mantle, and crust."
   },
   {
    "id": "d2",
    "title": "Hadean timeline",
    "kind": "timeline",
    "spec": "Time axis 4.6 to 3.8 Ga reversed; markers: first solids 4.567 Ga, core formation 4.54-4.50 Ga band, Moon impact ~4.50 Ga with uncertainty bar, oldest zircons 4.40 Ga, oldest rocks ~4.0 Ga; band widths show uncertainty.",
-   "alt": "Differentiation and oceans were established within the first few hundred million years."
+   "caption": "Differentiation and oceans were established within the first few hundred million years.",
+   "alt": "Schematic timeline figure — Hadean timeline: Differentiation and oceans were established within the first few hundred million years."
   }
  ],
  "code": {

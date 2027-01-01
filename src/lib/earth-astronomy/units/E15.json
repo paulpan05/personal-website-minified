@@ -4,11 +4,11 @@
  "title": "Sediment: production, transport, deposition",
  "half": "earth",
  "sectionId": "earth-b",
- "sectionTitle": "B. Minerals, rocks, petrology",
+ "sectionTitle": "Minerals, rocks, petrology",
  "prereqs": [
   "E10"
  ],
- "accelerated": false,
+ "accelerated": true,
  "hours": 3,
  "question": "How are grains made, moved, sorted, and finally deposited?",
  "summary": "Weathering produces sediment whose size, shape and mineralogy record source and transport. Fluid competence, settling velocity and bed shear stress decide whether grains roll, saltate, or travel in suspension.",
@@ -305,14 +305,16 @@
    "title": "Hjulstrom diagram",
    "kind": "plot",
    "spec": "x: grain diameter mm log scale 0.001-100 (log declared); y: mean flow velocity cm/s log scale 0.1-1000; erosion-threshold curve through approximate points (diameter mm, velocity cm/s): (0.001, 100), (0.01, 60), (0.1, 25), (1, 30), (10, 100), (100, 300), minimum near 0.1-1 mm; deposition-threshold curve below it through (0.001, 0.1), (0.01, 0.5), (0.1, 5), (1, 20), (10, 80); fields erosion/transport/deposition; curves schematic after Hjulstrom",
-   "alt": "Sand moves easiest; clay resists erosion through cohesion but settles slowest."
+   "caption": "Sand moves easiest; clay resists erosion through cohesion but settles slowest. Schematic figure with illustrative values, not a measured dataset.",
+   "alt": "Schematic plot figure \u2014 Hjulstrom diagram: Sand moves easiest; clay resists erosion through cohesion but settles slowest."
   },
   {
    "id": "d2",
    "title": "Settling velocity curve",
    "kind": "plot",
    "spec": "x: diameter mm log 0.001-10; y: settling velocity m/s log 1e-6 to 1; Stokes line v = (2/9)(2650-1000)(9.81) r^2 / 0.001 for fine grains, slope 2 on log-log axes, bending below that line in the drag regime for sand and gravel; mark silt 0.02 mm near 0.00036 m/s, sand 0.2 mm near 0.02 m/s observed",
-   "alt": "Settling speed spans orders of magnitude, driving sorting and graded bedding."
+   "caption": "Settling speed spans orders of magnitude, driving sorting and graded bedding.",
+   "alt": "Schematic plot figure \u2014 Settling velocity curve: Settling speed spans orders of magnitude, driving sorting and graded bedding."
   }
  ],
  "practice": {

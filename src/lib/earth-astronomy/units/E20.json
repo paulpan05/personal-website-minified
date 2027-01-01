@@ -4,7 +4,7 @@
  "title": "Folds, faults, joints, shear zones",
  "half": "earth",
  "sectionId": "earth-c",
- "sectionTitle": "C. Structure, tectonics, solid-Earth geophysics",
+ "sectionTitle": "Structure, tectonics, solid-Earth geophysics",
  "prereqs": [
   "E19"
  ],
@@ -304,14 +304,16 @@
    "title": "Fault types and slip vectors",
    "kind": "cross-section",
    "spec": "Three panels normal dip 60, thrust dip 30, strike-slip map view; hanging wall/footwall labels, slip arrows, rake angle inset, stratigraphic offset markers",
-   "alt": "Hanging-wall motion classifies fault regime and crustal strain."
+   "caption": "Hanging-wall motion classifies fault regime and crustal strain.",
+   "alt": "Schematic cross-section figure \u2014 Fault types and slip vectors: Hanging-wall motion classifies fault regime and crustal strain."
   },
   {
    "id": "d2",
    "title": "Fold profile and shear zone",
    "kind": "cross-section",
    "spec": "Left: anticline-syncline pair with hinge, limbs, axial plane, interlimb angle; right: shear zone strain gradient, S-C fabric, porphyroclast tails indicating dextral shear; scale bars",
-   "alt": "Fold shape and shear fabrics record shortening and transport direction."
+   "caption": "Fold shape and shear fabrics record shortening and transport direction.",
+   "alt": "Schematic cross-section figure \u2014 Fold profile and shear zone: Fold shape and shear fabrics record shortening and transport direction."
   }
  ],
  "practice": {
