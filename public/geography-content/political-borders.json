@@ -187,9 +187,9 @@
      "id": "claim-control-recognition",
      "title": "Claim, control and recognition compared: Taiwan, Somaliland, Palestine and Western Sahara",
      "kind": "diagram",
-     "dataSource": "Attributed positions from Flint and Taylor (2025) except the dated recognition cells (Somaliland, December 2025; Palestine, September 2025; Western Sahara, UN Security Council Resolution 2797 of October 2025).",
+     "dataSource": "Attributed positions from Flint and Taylor (2025) except the dated recognition cells (Somaliland, December 2025; Palestine, September 2025; Western Sahara, UN Security Council Resolution 2797 of October 2025 and United States recognition of Moroccan sovereignty in December 2020).",
      "license": "Original diagram of cited published values; factual values are cited to their sources with attribution, and the illustration itself is original to this course (no source illustration is reproduced).",
-     "attribution": "Data: Flint, C. and Taylor, P.J. Political Geography: World-Economy, Nation-State and Locality, 8th ed., Routledge, 2025 (claim, control and recognition cells except where dated otherwise); State of Israel recognition of Somaliland, 26 December 2025; government recognitions of Palestine, September 2025; UN Security Council Resolution 2797 (2025) on Western Sahara.",
+     "attribution": "Data: Flint, C. and Taylor, P.J. Political Geography: World-Economy, Nation-State and Locality, 8th ed., Routledge, 2025 (claim, control and recognition cells except where dated otherwise); State of Israel recognition of Somaliland, 26 December 2025; government recognitions of Palestine, September 2025; UN Security Council Resolution 2797 (2025) on Western Sahara; United States recognition of Moroccan sovereignty over Western Sahara, December 2020.",
      "projection": "Schematic diagram — no geographic projection",
      "normalization": "Case-by-criterion matrix. Cells state claim, effective control and recognition separately; no single status score is computed. Recognition cells are dated: textbook cells state the position as of Flint and Taylor (2025), and the Somaliland, Palestine and Western Sahara cells carry their 2025 dates.",
      "classBreaks": "No classes; four cases by three criteria.",
@@ -272,7 +272,7 @@
      "sourceRef": "flint-taylor-2025",
      "pointMarkers": [],
      "boundaryNote": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
-     "altText": "Case-by-criterion matrix. Taiwan: Taipei claims and effectively controls Taiwan, with recognition as a state by only a small number of UN members. Somaliland: Hargeisa claims independence and controls much of the territory; Israel recognized it on 26 December 2025, while Somalia and the African Union reject secession. Palestine: a state is claimed in the West Bank including East Jerusalem and Gaza, control is divided and constrained, and Palestine is a UN non-member observer state with wide bilateral recognition. Western Sahara: Polisario claims independence and Morocco claims sovereignty; Morocco controls most territory, Polisario areas east of the berm, and final status remains unresolved in the UN process. Chart values: Taiwan — claim: Authorities in Taipei claim governing authority over Taiwan and nearby islands claim; Taiwan — control: Taipei exercises effective day-to-day control; Taiwan — recognition: Recognized as a state by a small number of UN members; most states maintain unofficial relations recognition; Somaliland — claim: Authorities in Hargeisa claim independence from Somalia claim; Somaliland — control: Hargeisa exercises effective control over much of the claimed territory control; Somaliland — recognition: Israel recognized Somaliland on 26 December 2025; Somalia and the African Union reject secession recognition; Palestine — claim: Palestinian leadership claims a state in the West Bank, including East Jerusalem, and Gaza claim; Palestine — control: Control is divided and constrained by occupation, settlements and separate Palestinian administrations control; Palestine — recognition: UN non-member observer state with wide bilateral recognition; Israel disputes final-status claims recognition; Western Sahara — claim: Polisario Front claims independence as the Sahrawi Arab Democratic Republic; Morocco claims sovereignty claim; Western Sahara — control: Morocco controls most of the territory; Polisario controls areas east of the berm control; Western Sahara — recognition: Sahrawi Arab Democratic Republic is an African Union member; UN process treats final status as unresolved recognition. Recognition cells are dated: Palestine recognitions extended in September 2025; Western Sahara negotiations were called by UN Security Council Resolution 2797 of 31 October 2025 to take Morocco’s Autonomy Proposal as basis, with final status unresolved.",
+     "altText": "Case-by-criterion matrix. Taiwan: Taipei claims and effectively controls Taiwan, with recognition as a state by only a small number of UN members. Somaliland: Hargeisa claims independence and controls much of the territory; Israel recognized it on 26 December 2025, while Somalia and the African Union reject secession. Palestine: a state is claimed in the West Bank including East Jerusalem and Gaza, control is divided and constrained, and Palestine is a UN non-member observer state with wide bilateral recognition. Western Sahara: Polisario claims independence and Morocco claims sovereignty; Morocco controls most territory, Polisario areas east of the berm, and final status remains unresolved in the UN process. Chart values: Taiwan — claim: Authorities in Taipei claim governing authority over Taiwan and nearby islands claim; Taiwan — control: Taipei exercises effective day-to-day control; Taiwan — recognition: Recognized as a state by a small number of UN members; most states maintain unofficial relations recognition; Somaliland — claim: Authorities in Hargeisa claim independence from Somalia claim; Somaliland — control: Hargeisa exercises effective control over much of the claimed territory control; Somaliland — recognition: Israel recognized Somaliland on 26 December 2025; Somalia and the African Union reject secession recognition; Palestine — claim: Palestinian leadership claims a state in the West Bank, including East Jerusalem, and Gaza claim; Palestine — control: Control is divided and constrained by occupation, settlements and separate Palestinian administrations control; Palestine — recognition: UN non-member observer state with wide bilateral recognition; Israel disputes final-status claims recognition; Western Sahara — claim: Polisario Front claims independence as the Sahrawi Arab Democratic Republic; Morocco claims sovereignty claim; Western Sahara — control: Morocco controls most of the territory; Polisario controls areas east of the berm control; Western Sahara — recognition: Sahrawi Arab Democratic Republic is an African Union member; UN Security Council Resolution 2797 (31 October 2025) called for negotiations taking Morocco's Autonomy Proposal as basis while final status remains unresolved; the United States recognised Moroccan sovereignty in December 2020 recognition. Recognition cells are dated: Palestine recognitions extended in September 2025; Western Sahara negotiations were called by UN Security Council Resolution 2797 of 31 October 2025 to take Morocco’s Autonomy Proposal as basis, with final status unresolved.",
      "sourceRefs": [
       "flint-taylor-2025",
       "israel-somaliland-2025",
@@ -515,13 +515,13 @@
     {
      "id": "flint-taylor-2025",
      "citation": "Flint, C. and Taylor, P.J. Political Geography: World-Economy, Nation-State and Locality, 8th ed., Routledge, 2025.",
-     "locator": "General treatment of territory, sovereignty, statehood and the state system; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
+     "locator": "General treatment of territory, sovereignty, statehood and the state system; cited for general concepts and methods.",
      "vintage": "2025"
     },
     {
      "id": "natural-earth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
-     "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
+     "locator": "Admin-0 country polygons used as basemap geometry; point markers are approximate capital or island locator coordinates compiled for this course, not Natural Earth geometry; display names and contested-status treatment follow the boundary note.",
      "vintage": "Version not recorded"
     },
     {
@@ -1120,13 +1120,13 @@
     {
      "id": "flint-taylor-2025",
      "citation": "Flint, C. and Taylor, P.J. Political Geography: World-Economy, Nation-State and Locality, 8th ed., Routledge, 2025.",
-     "locator": "General treatment of borders, border regimes and borderlands; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
+     "locator": "General treatment of borders, border regimes and borderlands; cited for general concepts and methods.",
      "vintage": "2025"
     },
     {
      "id": "natural-earth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
-     "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
+     "locator": "Admin-0 country polygons used as basemap geometry; point markers are approximate capital or island locator coordinates compiled for this course, not Natural Earth geometry; display names and contested-status treatment follow the boundary note.",
      "vintage": "Version not recorded"
     },
     {
@@ -1714,13 +1714,13 @@
     {
      "id": "flint-taylor-2025",
      "citation": "Flint, C. and Taylor, P.J. Political Geography: World-Economy, Nation-State and Locality, 8th ed., Routledge, 2025.",
-     "locator": "General treatment of classical and critical geopolitics, heartland claims and maps as arguments; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
+     "locator": "General treatment of classical and critical geopolitics, heartland claims and maps as arguments; cited for general concepts and methods.",
      "vintage": "2025"
     },
     {
      "id": "natural-earth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
-     "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
+     "locator": "Admin-0 country polygons used as basemap geometry; point markers are approximate capital or island locator coordinates compiled for this course, not Natural Earth geometry; display names and contested-status treatment follow the boundary note.",
      "vintage": "Version not recorded"
     },
     {
@@ -2245,11 +2245,11 @@
      "options": [
       "Remove the need for boundary commissions",
       "Make seat shares track vote shares closer",
-      "Increase wasted votes in every district",
-      "Increase wasted votes in most districts"
+      "Increase wasted votes in most districts",
+      "Require single-member districts in every case"
      ],
      "answerIndex": 1,
-     "explanation": "Multi-member and proportional systems reduce vote-to-seat distortion.",
+     "explanation": "More seats per district lower the effective threshold and usually improve proportionality, other rules held constant.",
      "claimRef": "electoral-geography-and-gerrymandering:why-district-lines-matter",
      "mapRef": null,
      "sourceRefs": [
@@ -2324,13 +2324,13 @@
     {
      "id": "flint-taylor-2025",
      "citation": "Flint, C. and Taylor, P.J. Political Geography: World-Economy, Nation-State and Locality, 8th ed., Routledge, 2025.",
-     "locator": "General treatment of electoral geography, districting and gerrymandering; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
+     "locator": "General treatment of electoral geography, districting and gerrymandering; cited for general concepts and methods.",
      "vintage": "2025"
     },
     {
      "id": "natural-earth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
-     "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
+     "locator": "Admin-0 country polygons used as basemap geometry; point markers are approximate capital or island locator coordinates compiled for this course, not Natural Earth geometry; display names and contested-status treatment follow the boundary note.",
      "vintage": "Version not recorded"
     },
     {
@@ -2683,12 +2683,6 @@
      ],
      "chartData": [
       {
-       "label": "Cities named in figure title",
-       "value": 4,
-       "unit": "cities",
-       "sourceRef": "flint-taylor-2025"
-      },
-      {
        "label": "Year of the Nicosia Green Line",
        "value": 1963,
        "unit": "year",
@@ -2703,7 +2697,7 @@
      ],
      "sourceRef": "flint-taylor-2025",
      "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
-     "altText": "Partitioned and divided cities: Nicosia, Jerusalem, Belfast, Mostar. Divided cities split services and documents at street scale, which national maps cannot show. Polygon highlights: Cyprus and Israel; point markers: Cyprus and Palestine (contested-status hatching retained, no inherited highlight), United Kingdom, Bosnia and Herzegovina. Chart values: Cities named in figure title: 4 cities; Year Nicosia crossings opened: 2003 year. Chart value: Nicosia Green Line dates to 1963. Countries are highlighted to locate the four cities; city points and dividing lines are not drawn.",
+     "altText": "Partitioned and divided cities: Nicosia, Jerusalem, Belfast, Mostar. Divided cities split services and documents at street scale, which national maps cannot show. Polygon highlights: Cyprus and Israel; point markers: Cyprus and Palestine (contested-status hatching retained, no inherited highlight), United Kingdom, Bosnia and Herzegovina. Chart values: Year of the Nicosia Green Line: 1963; Year Nicosia crossings opened: 2003. Countries are highlighted to locate the four cities; city points and dividing lines are not drawn.",
      "sourceRefs": [
       "flint-taylor-2025",
       "unficyp-buffer-zone",
@@ -2947,13 +2941,13 @@
     {
      "id": "flint-taylor-2025",
      "citation": "Flint, C. and Taylor, P.J. Political Geography: World-Economy, Nation-State and Locality, 8th ed., Routledge, 2025.",
-     "locator": "General treatment of nationalism, ethnicity, secession and territorial conflict; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
+     "locator": "General treatment of nationalism, ethnicity, secession and territorial conflict; cited for general concepts and methods.",
      "vintage": "2025"
     },
     {
      "id": "natural-earth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
-     "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
+     "locator": "Admin-0 country polygons used as basemap geometry; point markers are approximate capital or island locator coordinates compiled for this course, not Natural Earth geometry; display names and contested-status treatment follow the boundary note.",
      "vintage": "Version not recorded"
     },
     {
@@ -3185,7 +3179,7 @@
     },
     {
      "heading": "Evaluating regional organisations",
-     "text": "Evaluation needs criteria stated in advance: trade created or diverted, measured from customs data; disputes resolved without force; infrastructure built and maintained; citizens' movement rights in practice, not only in treaty text; and budget execution against pledges. By trade measures the EU and ASEAN economic community show deep intra-regional flows; AfCFTA's effects depend on implementation that AU and UNECA reports track corridor by corridor; Mercosur's intra-trade has fluctuated with members' economies. By security measures, the AU has run missions the UN later supported, while ASEAN's non-interference norm limits collective action in members' internal conflicts, a limit its critics and defenders describe differently. The unit's skill is comparative without a template: state each organisation's own chartered aims, measure against them and against shared criteria, attribute differing judgements, and map membership and reach with dates, because blocs change. Headquarters, budgets, and implementation corridors belong in the same account, since a bloc's reach is built from staff and money as much as from treaty articles. Dated membership lists, stated criteria, and attributed judgements together make that comparison auditable by a reader who shares none of the author's sympathies.",
+     "text": "Evaluation needs criteria stated in advance: trade created or diverted, measured from customs data; disputes resolved without force; infrastructure built and maintained; citizens' movement rights in practice, not only in treaty text; and budget execution against pledges. By trade measures the two differ sharply: intra-EU trade is about 61 percent of EU goods trade, while intra-ASEAN goods trade was about 22.5 percent of ASEAN’s total in 2024, so ASEAN integration is not comparable to the EU’s on intra-regional flow depth; AfCFTA's effects depend on implementation that AU and UNECA reports track corridor by corridor; Mercosur's intra-trade has fluctuated with members' economies. By security measures, the AU has run missions the UN later supported, while ASEAN's non-interference norm limits collective action in members' internal conflicts, a limit its critics and defenders describe differently. The unit's skill is comparative without a template: state each organisation's own chartered aims, measure against them and against shared criteria, attribute differing judgements, and map membership and reach with dates, because blocs change. Headquarters, budgets, and implementation corridors belong in the same account, since a bloc's reach is built from staff and money as much as from treaty articles. Dated membership lists, stated criteria, and attributed judgements together make that comparison auditable by a reader who shares none of the author's sympathies.",
      "takeaway": "Judge each bloc against its chartered aims and shared, stated criteria.",
      "sourceRefs": [
       "borzel-risse-2016",
@@ -3323,8 +3317,8 @@
      "id": "governance-layers",
      "title": "Governance layers for one state: Thailand in the UN, ASEAN, WTO and Mekong River Commission",
      "kind": "diagram",
-     "dataSource": "Treaty and membership records as cited; worked example Thailand (UN member since 1946, ASEAN founding member 1967, WTO member since 1995, Mekong River Commission member with Lao PDR, Cambodia and Viet Nam; China and Myanmar are dialogue partners, not members)",
-     "license": "Original diagram; memberships as cited, no measured values plotted; factual values are cited to their sources with attribution, and the illustration itself is original to this course (no source illustration is reproduced).",
+     "dataSource": "Treaty and membership records as cited; worked example Thailand (UN member since 1946, ASEAN founding member 1967, WTO member since 1995, Mekong River Commission member since the Commission’s establishment under the 1995 Mekong Agreement, with Lao PDR, Cambodia and Viet Nam; China and Myanmar are dialogue partners, not members)",
+     "license": "Original conceptual diagram with schematic category placeholders (equal boxes, no magnitude encoded); categories follow the cited sources in the attribution, and no measured values are plotted or reproduced.",
      "attribution": "Data: United Nations member-state list; ASEAN Secretariat member states; World Trade Organization members list; Mekong River Commission member countries — Thailand’s four memberships as listed in the data source note.",
      "projection": "Schematic diagram — no geographic projection",
      "normalization": "Four named memberships for one state, each roster named in the data source note; no country shading.",
@@ -3600,13 +3594,13 @@
     {
      "id": "flint-taylor-2025",
      "citation": "Flint, C. and Taylor, P.J. Political Geography: World-Economy, Nation-State and Locality, 8th ed., Routledge, 2025.",
-     "locator": "General treatment of global and regional governance above the state; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
+     "locator": "General treatment of global and regional governance above the state; cited for general concepts and methods.",
      "vintage": "2025"
     },
     {
      "id": "natural-earth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
-     "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
+     "locator": "Admin-0 country polygons used as basemap geometry; point markers are approximate capital or island locator coordinates compiled for this course, not Natural Earth geometry; display names and contested-status treatment follow the boundary note.",
      "vintage": "Version not recorded"
     },
     {
@@ -3810,7 +3804,7 @@
     },
     {
      "heading": "EEZs and island states",
-     "text": "EEZs redistribute ocean space toward coasts and islands. Pacific states such as Kiribati, Tuvalu, and the Marshall Islands administer EEZs orders of magnitude larger than their land, licensing tuna fishing that funds public budgets; regional arrangements such as the Parties to the Nauru Agreement coordinate access terms, an example of small states pooling bargaining power. Sea-level rise raises a legal-geographic question Pacific governments have put formally: if land shrinks or disappears, do baselines and zones persist? Whether maritime zones are preserved as coastlines change with sea-level rise is an active question in international law, addressed in the ICJ advisory opinion of 23 July 2025 cited here; declarations are stated with title, date and issuing body. Meanwhile continental states with long coasts, and France through overseas territories, hold among the largest EEZs. A land-area map therefore misranks maritime importance; EEZ cartograms or zone maps with equal-area projection show the ocean estate each state administers, with differing zone claims attributed in prose rather than drawn as maritime claim lines on these maps. The International Court of Justice advisory opinion of 23 July 2025 addressed sea-level rise directly: loss of land territory does not necessarily extinguish statehood, and maritime rights do not automatically disappear as coastlines shift; it is advisory, not a binding contentious judgment.",
+     "text": "EEZs redistribute ocean space toward coasts and islands. Pacific states such as Kiribati, Tuvalu, and the Marshall Islands administer EEZs orders of magnitude larger than their land, licensing tuna fishing that funds public budgets; regional arrangements such as the Parties to the Nauru Agreement coordinate access terms, an example of small states pooling bargaining power. Sea-level rise raises a legal-geographic question Pacific governments have put formally: if land shrinks or disappears, do baselines and zones persist? Whether maritime zones are preserved as coastlines change with sea-level rise is an active question in international law, addressed in the International Court of Justice advisory opinion of 23 July 2025 on climate change and sea-level rise. Meanwhile continental states with long coasts, and France through overseas territories, hold among the largest EEZs. A land-area map therefore misranks maritime importance; EEZ cartograms or zone maps with equal-area projection show the ocean estate each state administers, with differing zone claims attributed in prose rather than drawn as maritime claim lines on these maps. The International Court of Justice advisory opinion of 23 July 2025 addressed sea-level rise directly: loss of land territory does not necessarily extinguish statehood, and maritime rights do not automatically disappear as coastlines shift; it is advisory, not a binding contentious judgment.",
      "takeaway": "Island states administer vast EEZs; sea-level rise puts baseline persistence in legal debate.",
      "sourceRefs": [
       "unclos-1982",
@@ -3839,7 +3833,7 @@
     },
     {
      "heading": "The Arctic: ocean, homelands, and shelf claims",
-     "text": "The Arctic is an ocean surrounded by states, Canada, Denmark through Greenland, Iceland, Norway, Russia, Sweden, Finland, and the United States in the Arctic Council, and by Indigenous peoples whose organisations sit as permanent participants and whose leaders state that these are homelands, not empty frontiers. Cooperation through the Council has been disrupted since 2022: the seven other Arctic states paused participation in March 2022 after Russia's full-scale invasion of Ukraine; some working-group work resumed without Russia, virtual working-group meetings with all eight states resumed from 2024, but no ministerial-level Arctic Council meeting had been held since the 2022 pause in the meeting record available for this unit, and Russia suspended its annual payments in February 2024. Date any claim about Arctic governance accordingly. Sea-ice decline, measured by satellite records, is lengthening navigation seasons on the Northern Sea Route along Russia's coast and the Northwest Passage through Canada's archipelago, where Canada’s stated position treats the waters as internal waters and the United States’ stated position treats the passage as an international strait.\n\nCoastal states have submitted continental-shelf data to the UN commission process to extend seabed rights beyond 200 miles; submissions overlap in places, notably around the Lomonosov Ridge, and are handled through the convention's procedures. Svalbard's 1920 treaty gives Norway sovereignty with other signatories' economic rights, a layered arrangement. Resource estimates for Arctic oil and gas are modelled assessments with wide uncertainty, to be cited as such, not as reserves in hand. Zone widths, claim attribution, and measured flows together keep maritime argument checkable, whether the subject is tuna, shipping, or polar research.",
+     "text": "The Arctic is an ocean surrounded by states, Canada, Denmark through Greenland, Iceland, Norway, Russia, Sweden, Finland, and the United States in the Arctic Council, and by Indigenous peoples whose organisations sit as permanent participants and whose leaders state that these are homelands, not empty frontiers. Cooperation through the Council has been disrupted since 2022: the seven other Arctic states paused participation in March 2022 after Russia's full-scale invasion of Ukraine; some working-group work resumed without Russia, virtual working-group meetings with all eight states resumed from 2024, but no ministerial-level Arctic Council meeting had been held since the 2022 pause in the meeting record available for this unit, and Russia suspended its annual payments in February 2024. Date any claim about Arctic governance accordingly. Sea-ice decline, measured by satellite records, is lengthening navigation seasons on the Northern Sea Route along Russia's coast and the Northwest Passage through Canada's archipelago, where Canada’s stated position treats the waters as internal waters and the United States’ stated position treats the passage as an international strait.\n\nCoastal states have submitted continental-shelf data to the Commission on the Limits of the Continental Shelf to establish outer limits beyond 200 nautical miles where the Article 76 criteria are met; entitlement itself does not depend on filing, and submissions overlap in places, notably around the Lomonosov Ridge, and are handled through the convention's procedures. Svalbard's 1920 treaty gives Norway sovereignty with other signatories' economic rights, a layered arrangement. Resource estimates for Arctic oil and gas are modelled assessments with wide uncertainty, to be cited as such, not as reserves in hand. Zone widths, claim attribution, and measured flows together keep maritime argument checkable, whether the subject is tuna, shipping, or polar research.",
      "takeaway": "The Arctic joins state jurisdiction, Indigenous homelands, shelf science, and measured ice change.",
      "sourceRefs": [
       "unclos-1982",
@@ -3869,7 +3863,7 @@
     },
     {
      "term": "Exclusive economic zone",
-     "definition": "Waters up to 200 nautical miles where the coastal state holds resource and environmental rights.",
+     "definition": "Waters measured from the baselines to a maximum outer limit of 200 nautical miles (UNCLOS Article 57), where the coastal state holds resource and environmental jurisdiction and other states retain navigation and overflight freedoms.",
      "sourceRefs": [
       "unclos-1982",
       "steinberg-2001"
@@ -4254,13 +4248,13 @@
     {
      "id": "flint-taylor-2025",
      "citation": "Flint, C. and Taylor, P.J. Political Geography: World-Economy, Nation-State and Locality, 8th ed., Routledge, 2025.",
-     "locator": "General treatment of maritime zones, chokepoints and polar governance; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
+     "locator": "General treatment of maritime zones, chokepoints and polar governance; cited for general concepts and methods.",
      "vintage": "2025"
     },
     {
      "id": "natural-earth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
-     "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
+     "locator": "Admin-0 country polygons used as basemap geometry; point markers are approximate capital or island locator coordinates compiled for this course, not Natural Earth geometry; display names and contested-status treatment follow the boundary note.",
      "vintage": "Version not recorded"
     },
     {

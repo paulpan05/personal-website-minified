@@ -162,11 +162,11 @@
      ],
      "claim": "Highlighted places are locators only: Australia. Charted values are Australia population (approx.), Sydney city, Degree of Urbanization (approx.), Melbourne city, Degree of Urbanization (approx.). Context from the text, not drawn: Population concentrates in coastal capitals while the arid interior holds sparse settlement, mines and Indigenous homelands.",
      "sourceRef": "un-wpp-2024",
-     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Plotted values: United Nations Department of Economic and Social Affairs, Population Division (2024) World Population Prospects 2024.; United Nations DESA, Population Division (2025) World Urbanization Prospects 2025. Stated values in chart note: Australian Bureau of Statistics, Regional Population and Greater Capital City Statistical Areas.",
-     "license": "Geometry: Natural Earth 110m Admin 0 Countries, public domain; Data (un-wpp-2024): CC BY 3.0 IGO; Data (un-wup-2025): CC BY 3.0 IGO; Data (abs-capital-cities): values cited as facts with attribution; Boundary overlay (dashed schematic lines, hatching and Crimea fill override where in frame): original schematic geometry drawn for this course, no third-party licence.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Plotted values: United Nations Department of Economic and Social Affairs, Population Division (2024) World Population Prospects 2024; United Nations DESA, Population Division (2025) World Urbanization Prospects 2025. Stated values in chart note: Australian Bureau of Statistics, Regional Population and Greater Capital City Statistical Areas.",
+     "license": "Geometry: Natural Earth 110m Admin 0 Countries, public domain; Data (un-wpp-2024): CC BY 3.0 IGO; Data (un-wup-2025): CC BY 3.0 IGO; Data (abs-capital-cities): CC BY 4.0; Boundary overlay (dashed schematic lines, hatching and Crimea fill override where in frame): original schematic geometry drawn for this course, no third-party licence.",
      "attribution": "Made with Natural Earth (public domain). Data: United Nations Department of Economic and Social Affairs, Population Division (2024) World Population Prospects 2024; United Nations DESA, Population Division (2025) World Urbanization Prospects 2025; Australian Bureau of Statistics, Regional Population and Greater Capital City Statistical Areas. Boundary overlay geometry is course-drawn original work. Boundaries and names do not imply endorsement.",
      "projection": "Australia Albers Equal Area (equal-area) (standard parallels and central meridian derived from the highlighted extent, stated in the caption)",
-     "normalization": "Sydney and Melbourne are 2025 Degree of Urbanization city estimates under one definition (WUP 2025 File 21); the 67 percent share in the chart note is for all eight greater capital cities, not the five named in the entry, and the 27 million national total is a different population from the capital-city total. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and the chart shows labelled values only.",
+     "normalization": "Definitions and years differ as labelled, so bar lengths support scale only, not exact shares or ratios. Sydney and Melbourne are 2025 Degree of Urbanization city estimates under one definition (WUP 2025 File 21); the 67 percent share in the chart note is for all eight greater capital cities, not the five named in the entry, and the 27 million national total is a different population from the capital-city total. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and the chart shows labelled values only.",
      "classBreaks": "None — no classified quantitative variable",
      "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
@@ -184,26 +184,19 @@
     },
     {
      "id": "australia-indigenous-tenure",
-     "title": "Australia: land area, single labelled value (locator and chart)",
+     "title": "Australia: land area stated value (locator)",
      "kind": "locator",
      "highlightRegions": [
       "Australia"
      ],
-     "chartData": [
-      {
-       "label": "Australia land area (approx.)",
-       "value": 7.7,
-       "unit": "million km2",
-       "sourceRef": "nijman-2020"
-      }
-     ],
-     "claim": "Highlighted places are locators only: Australia. Charted values are Australia land area (approx.). This is a single labelled value with no comparison series; do not read bar length as a comparison. Context from the text, not drawn: Native title determinations, land-rights grants and Indigenous Protected Areas overlap and are not shown as one tenure fill; no tenure geometry is reproduced in this figure.",
+     "chartData": [],
+     "claim": "Highlighted places are locators only: Australia. No chart series is plotted; the values named in the title are stated in the note, not drawn as bars. Context from the text, not drawn: Native title determinations, land-rights grants and Indigenous Protected Areas overlap and are not shown as one tenure fill; no tenure geometry is reproduced in this figure.",
      "sourceRef": "nijman-2020",
-     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Plotted values: Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley. Stated values in chart note: Australian Institute of Aboriginal and Torres Strait Islander Studies (AIATSIS) (2024) Native Title and Indigenous land information resources.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Stated values: Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley. Stated values in chart note: Australian Institute of Aboriginal and Torres Strait Islander Studies (AIATSIS) (2024) Native Title and Indigenous land information resources.",
      "license": "Geometry: Natural Earth 110m Admin 0 Countries, public domain; Data (nijman-2020): values cited as facts with attribution; Data (aiatsis-native-title): values cited as facts with attribution; Boundary overlay (dashed schematic lines, hatching and Crimea fill override where in frame): original schematic geometry drawn for this course, no third-party licence.",
      "attribution": "Made with Natural Earth (public domain). Data: Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley; Australian Institute of Aboriginal and Torres Strait Islander Studies (AIATSIS) (2024) Native Title and Indigenous land information resources. Boundary overlay geometry is course-drawn original work. Boundaries and names do not imply endorsement.",
      "projection": "Australia Albers Equal Area (equal-area) (standard parallels and central meridian derived from the highlighted extent, stated in the caption)",
-     "normalization": "Tenure categories as determined or declared; overlapping categories must not be summed naively. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and the chart shows labelled values only.",
+     "normalization": "Tenure categories as determined or declared; overlapping categories must not be summed naively. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and no chart series is plotted.",
      "classBreaks": "None — no classified quantitative variable",
      "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
@@ -215,8 +208,8 @@
      "highlightDisplayNames": {
       "Australia": "Australia"
      },
-     "altText": "Australia: land area, single labelled value (locator and chart). Highlighted: Australia. Chart values — Australia land area (approx.) 7.7 million km2. Claim: Highlighted places are locators only: Australia. Charted values are Australia land area (approx.). This is a single labelled value with no comparison series; do not read bar length as a comparison. Context from the text, not drawn: Native title determinations, land-rights grants and Indigenous Protected Areas overlap and are not shown as one tenure fill; no tenure geometry is reproduced in this figure. Chart note: Also stated (not plotted on the chart scale): Indigenous Protected Areas (approx.) 87 declared areas (2024) (source: aiatsis-native-title). Direct labels, not colour alone, identify highlighted places.",
-     "chartNote": "Also stated (not plotted on the chart scale): Indigenous Protected Areas (approx.) 87 declared areas (2024) (source: aiatsis-native-title)."
+     "altText": "Australia: land area stated value (locator). Highlighted: Australia. Stated values — Australia land area (approx.) 7.7 million km2 (source: nijman-2020). Claim: Highlighted places are locators only: Australia. No chart series is plotted; the values named in the title are stated in the note, not drawn as bars. Context from the text, not drawn: Native title determinations, land-rights grants and Indigenous Protected Areas overlap and are not shown as one tenure fill; no tenure geometry is reproduced in this figure. Stated values (not plotted): Australia land area (approx.) 7.7 million km2 (source: nijman-2020). Also stated: Indigenous Protected Areas (approx.) 87 declared areas (2024) (source: aiatsis-native-title). Direct labels, not colour alone, identify highlighted places.",
+     "chartNote": "Stated values (not plotted): Australia land area (approx.) 7.7 million km2 (source: nijman-2020). Also stated: Indigenous Protected Areas (approx.) 87 declared areas (2024) (source: aiatsis-native-title)."
     }
    ],
    "cards": [
@@ -776,7 +769,7 @@
     },
     {
      "term": "Primate city",
-     "definition": "A city far larger than others in the system; Auckland, at about 1.1 million on the Degree of Urbanization definition for 2025, is the largest city in the system; Wellington and Christchurch chart values use a different definition and year, so no exact primacy ratio is stated.",
+     "definition": "A city disproportionately larger than the next cities in its system. Auckland is New Zealand’s largest city and main international gateway; Wellington is the capital, and city figures on different definitions and years do not yield an exact primacy ratio.",
      "sourceRefs": [
       "stats-nz-2024",
       "un-wup-2025"
@@ -828,7 +821,7 @@
      ],
      "claim": "Highlighted places are locators only: New Zealand. Charted values are New Zealand population (approx.), Auckland city, Degree of Urbanization (approx.), Wellington urban area (approx.), Christchurch urban area (approx.). Context from the text, not drawn: Auckland dominates population and air gateway functions, while cargo is split among Tauranga, Auckland, Lyttelton and other ports; the larger South Island holds a minority of people.",
      "sourceRef": "stats-nz-2024",
-     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Plotted values: Stats NZ Tatauranga Aotearoa (2024) Population estimates and urban area statistics.; United Nations DESA, Population Division (2025) World Urbanization Prospects 2025.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Plotted values: Stats NZ Tatauranga Aotearoa (2024) Population estimates and urban area statistics; United Nations DESA, Population Division (2025) World Urbanization Prospects 2025.",
      "license": "Geometry: Natural Earth 110m Admin 0 Countries, public domain; Data (stats-nz-2024): values cited as facts with attribution; Data (un-wup-2025): CC BY 3.0 IGO; Boundary overlay (dashed schematic lines, hatching and Crimea fill override where in frame): original schematic geometry drawn for this course, no third-party licence.",
      "attribution": "Made with Natural Earth (public domain). Data: Stats NZ Tatauranga Aotearoa (2024) Population estimates and urban area statistics; United Nations DESA, Population Division (2025) World Urbanization Prospects 2025. Boundary overlay geometry is course-drawn original work. Boundaries and names do not imply endorsement.",
      "projection": "Transverse Mercator (spherical; central meridian derived from the highlighted extent; no equal-area inset is rendered)",
@@ -848,26 +841,19 @@
     },
     {
      "id": "nz-hazards-exports",
-     "title": "New Zealand: national population, single labelled value (locator and chart)",
+     "title": "New Zealand: national population stated value (locator)",
      "kind": "locator",
      "highlightRegions": [
       "New Zealand"
      ],
-     "chartData": [
-      {
-       "label": "New Zealand population (approx.)",
-       "value": 5.3,
-       "unit": "million people (2024)",
-       "sourceRef": "stats-nz-2024"
-      }
-     ],
-     "claim": "Highlighted places are locators only: New Zealand. Charted values are New Zealand population (approx.). This is a single labelled value with no comparison series; do not read bar length as a comparison. Charted values are Dairy share of goods exports (approx.), Other goods exports (derived remainder). Dairy export share is charted and hazard geography is described in prose; no pasture–hazard overlap layer is supplied or shown.",
+     "chartData": [],
+     "claim": "Highlighted places are locators only: New Zealand. No chart series is plotted; the values named in the title are stated in the note, not drawn as bars.",
      "sourceRef": "stats-nz-2024",
-     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Plotted values: World Bank (2025) World Development Indicators. Stated values in chart note: Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Stated values: World Bank (2025) World Development Indicators. Stated values in chart note: Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
      "license": "Geometry: Natural Earth 110m Admin 0 Countries, public domain; Data (stats-nz-2024): values cited as facts with attribution; no figure, text or geometry reproduced; Data (nijman-2020): values cited as facts with attribution; Boundary overlay (dashed schematic lines, hatching and Crimea fill override where in frame): original schematic geometry drawn for this course, no third-party licence.",
      "attribution": "Made with Natural Earth (public domain). Data: Stats NZ Tatauranga Aotearoa (2024) Population estimates and urban area statistics; Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley. Boundary overlay geometry is course-drawn original work. Boundaries and names do not imply endorsement.",
      "projection": "Transverse Mercator (spherical; central meridian derived from the highlighted extent; no equal-area inset is rendered)",
-     "normalization": "A single labelled national population value for scale; dairy export share is discussed in prose without a charted percentage, because no dated dairy-specific indicator is identified in the cited records. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and the chart shows labelled values only.",
+     "normalization": "A single labelled national population value for scale; dairy export share is discussed in prose without a charted percentage. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and no chart series is plotted.",
      "classBreaks": "None — no classified quantitative variable",
      "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
@@ -879,8 +865,8 @@
      "highlightDisplayNames": {
       "New Zealand": "New Zealand"
      },
-     "altText": "New Zealand: national population, single labelled value (locator and chart). Highlighted: New Zealand. Chart values — New Zealand population (approx.) 5.3 million people (2024). Claim: Highlighted places are locators only: New Zealand. Charted values are New Zealand population (approx.). This is a single labelled value with no comparison series; do not read bar length as a comparison. Charted values are Dairy share of goods exports (approx.), Other goods exports (derived remainder). Dairy export share is charted and hazard geography is described in prose; no pasture–hazard overlap layer is supplied or shown. Chart note: Also stated (not plotted on the chart scale): Distance to Australia (approx.) 2000 km across the Tasman Sea (source: nijman-2020). Direct labels, not colour alone, identify highlighted places.",
-     "chartNote": "Also stated (not plotted on the chart scale): Distance to Australia (approx.) 2000 km across the Tasman Sea (source: nijman-2020)."
+     "altText": "New Zealand: national population stated value (locator). Highlighted: New Zealand. Stated values — New Zealand population (approx.) 5.3 million people (2024) (source: stats-nz-2024). Claim: Highlighted places are locators only: New Zealand. No chart series is plotted; the values named in the title are stated in the note, not drawn as bars. Stated values (not plotted): New Zealand population (approx.) 5.3 million people (2024) (source: stats-nz-2024). Also stated: Distance to Australia (approx.) 2000 km across the Tasman Sea (source: nijman-2020). Direct labels, not colour alone, identify highlighted places.",
+     "chartNote": "Stated values (not plotted): New Zealand population (approx.) 5.3 million people (2024) (source: stats-nz-2024). Also stated: Distance to Australia (approx.) 2000 km across the Tasman Sea (source: nijman-2020)."
     }
    ],
    "cards": [
@@ -1525,7 +1511,7 @@
     },
     {
      "id": "melanesia-languages-resources",
-     "title": "Melanesian states: living languages in Papua New Guinea — single labelled value, no comparison series (locator and chart)",
+     "title": "Melanesian states: living languages in Papua New Guinea, stated value (locator)",
      "kind": "locator",
      "highlightRegions": [
       "Papua New Guinea",
@@ -1534,21 +1520,14 @@
       "Fiji",
       "New Caledonia"
      ],
-     "chartData": [
-      {
-       "label": "Living languages in Papua New Guinea (approx.)",
-       "value": 840,
-       "unit": "languages",
-       "sourceRef": "evans-2018"
-      }
-     ],
-     "claim": "Highlighted places are locators only: Papua New Guinea, Solomon Islands, Vanuatu, Fiji, New Caledonia (France). Charted values are Living languages in Papua New Guinea (approx.). This is a single labelled value with no comparison series; do not read bar length as a comparison. Context from the text, not drawn: Extreme language diversity and customary tenure mean projects and services must negotiate with many landowner and language groups.",
+     "chartData": [],
+     "claim": "Highlighted places are locators only: Papua New Guinea, Solomon Islands, Vanuatu, Fiji, New Caledonia (France). No chart series is plotted; the values named in the title are stated in the note, not drawn as bars. Context from the text, not drawn: Extreme language diversity and customary tenure mean projects and services must negotiate with many landowner and language groups.",
      "sourceRef": "evans-2018",
-     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Plotted values: Evans, N. (2018) The languages of Southern New Guinea. In Palmer, B. (ed.) The Languages and Linguistics of the New Guinea Area. De Gruyter Mouton. Stated values in chart note: Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Stated values: Evans, N. (2018) The languages of Southern New Guinea. In Palmer, B. (ed.) The Languages and Linguistics of the New Guinea Area. De Gruyter Mouton. Stated values in chart note: Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
      "license": "Geometry: Natural Earth 110m Admin 0 Countries, public domain; Data (evans-2018): values cited as facts with attribution; Data (nijman-2020): values cited as facts with attribution; Boundary overlay (dashed schematic lines, hatching and Crimea fill override where in frame): original schematic geometry drawn for this course, no third-party licence.",
      "attribution": "Made with Natural Earth (public domain). Data: Evans, N. (2018) The languages of Southern New Guinea. In Palmer, B. (ed.) The Languages and Linguistics of the New Guinea Area. De Gruyter Mouton; Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley. Boundary overlay geometry is course-drawn original work. Boundaries and names do not imply endorsement.",
      "projection": "Equal Earth (equal-area), Pacific-centred on 180°",
-     "normalization": "Living-language count is an approximate national total as labelled. Single labelled value: no comparison series is charted, so read the label and do not read bar length as a comparison. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and the chart shows labelled values only.",
+     "normalization": "Living-language count is an approximate national total as labelled. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and no chart series is plotted.",
      "classBreaks": "None — no classified quantitative variable",
      "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
@@ -1564,8 +1543,8 @@
       "Fiji": "Fiji",
       "New Caledonia": "New Caledonia (France)"
      },
-     "altText": "Melanesian states: living languages in Papua New Guinea — single labelled value, no comparison series (locator and chart). Highlighted: Papua New Guinea, Solomon Islands, Vanuatu, Fiji, New Caledonia (France). Chart values — Living languages in Papua New Guinea (approx.) 840 languages. Claim: Highlighted places are locators only: Papua New Guinea, Solomon Islands, Vanuatu, Fiji, New Caledonia (France). Charted values are Living languages in Papua New Guinea (approx.). This is a single labelled value with no comparison series; do not read bar length as a comparison. Context from the text, not drawn: Extreme language diversity and customary tenure mean projects and services must negotiate with many landowner and language groups. Chart note: Also stated (not plotted on the chart scale): Customary land share in PNG (approx.) 97 percent of land (source: nijman-2020). Direct labels, not colour alone, identify highlighted places.",
-     "chartNote": "Also stated (not plotted on the chart scale): Customary land share in PNG (approx.) 97 percent of land (source: nijman-2020)."
+     "altText": "Melanesian states: living languages in Papua New Guinea, stated value (locator). Highlighted: Papua New Guinea, Solomon Islands, Vanuatu, Fiji, New Caledonia (France). Stated values — Living languages in Papua New Guinea (approx.) 840 languages (source: evans-2018). Claim: Highlighted places are locators only: Papua New Guinea, Solomon Islands, Vanuatu, Fiji, New Caledonia (France). No chart series is plotted; the values named in the title are stated in the note, not drawn as bars. Context from the text, not drawn: Extreme language diversity and customary tenure mean projects and services must negotiate with many landowner and language groups. Stated values (not plotted): Living languages in Papua New Guinea (approx.) 840 languages (source: evans-2018). Also stated: Customary land share in PNG (approx.) 97 percent of land (source: nijman-2020). Direct labels, not colour alone, identify highlighted places.",
+     "chartNote": "Stated values (not plotted): Living languages in Papua New Guinea (approx.) 840 languages (source: evans-2018). Also stated: Customary land share in PNG (approx.) 97 percent of land (source: nijman-2020)."
     }
    ],
    "cards": [
@@ -1679,9 +1658,9 @@
      "question": "Tok Pisin functions in Papua New Guinea as:",
      "options": [
       "A widely spoken creole linking many language groups",
-      "The Indigenous language of one highland valley only",
-      "A written language used only in colonial archives",
-      "A trade language spoken solely in coastal ports"
+      "The Indigenous language of a highland valley and its gardens",
+      "A written language of colonial archives",
+      "A trade language of coastal ports"
      ],
      "answerIndex": 0,
      "explanation": "Tok Pisin is a national lingua franca and official language.",
@@ -1694,10 +1673,10 @@
     {
      "question": "A resource enclave is defined by:",
      "options": [
-      "Complete local ownership of mines and export ports",
-      "Royalties distributed equally to every citizen yearly in cash",
+      "Local ownership of mines and export ports",
+      "Royalties shared with citizens as cash payments each year",
       "Weak links between an export project and local economy",
-      "Farming villages supplying all mine food and labour"
+      "Farming villages supplying mine food and labour"
      ],
      "answerIndex": 2,
      "explanation": "Enclaves export value while local links stay thin.",
@@ -1806,7 +1785,7 @@
     {
      "id": "nijman-2020",
      "citation": "Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
-     "locator": "Pacific and polar realm chapters; region framework; general regional context only, not post-2020 events or current statistics (no chapter or page locator is recorded)",
+     "locator": "Pacific and polar realm chapters; region framework; general regional context only, not post-2020 events or current statistics",
      "vintage": "2020 edition"
     },
     {
@@ -2207,34 +2186,21 @@
     },
     {
      "id": "atoll-cross-section",
-     "title": "Atoll states: typical atoll elevation and Maldives mean elevation comparator (locator and chart)",
+     "title": "Atoll states: typical atoll elevation and Maldives mean elevation stated values (locator)",
      "kind": "locator",
      "highlightRegions": [
       "Kiribati",
       "Tuvalu",
       "Marshall Is."
      ],
-     "chartData": [
-      {
-       "label": "Typical atoll elevation (approx.)",
-       "value": 3,
-       "unit": "metres above sea level",
-       "sourceRef": "ipcc-ar6-small-islands-2022"
-      },
-      {
-       "label": "Maldives mean elevation (approx., comparator)",
-       "value": 1,
-       "unit": "metre above sea level",
-       "sourceRef": "nijman-2020"
-      }
-     ],
-     "claim": "Highlighted places are locators only: Kiribati, Tuvalu, Marshall Islands. Charted values are Typical atoll elevation (approx.), Maldives mean elevation (approx., comparator). Comparator values are chart-only comparisons; a comparator place is located on the locator only if it is named in the highlighted list. Context from the text, not drawn: A typical atoll islet sits only a few metres above sea level, with a freshwater lens floating on seawater beneath it; no surveyed cross-section geometry is drawn.",
+     "chartData": [],
+     "claim": "Highlighted places are locators only: Kiribati, Tuvalu, Marshall Islands. No chart series is plotted; the values named in the title are stated in the note, not drawn as bars. Context from the text, not drawn: A typical atoll islet sits only a few metres above sea level, with a freshwater lens floating on seawater beneath it; no surveyed cross-section geometry is drawn.",
      "sourceRef": "ipcc-ar6-small-islands-2022",
-     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Plotted values: IPCC (2022) Climate Change 2022: Impacts, Adaptation and Vulnerability, Working Group II, Chapter 15: Small Islands. Cambridge University Press.; Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Stated values: IPCC (2022) Climate Change 2022: Impacts, Adaptation and Vulnerability, Working Group II, Chapter 15: Small Islands. Cambridge University Press; Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
      "license": "Geometry: Natural Earth 110m Admin 0 Countries, public domain; Data (ipcc-ar6-small-islands-2022): assessment values cited as facts; Data (nijman-2020): values cited as facts with attribution; Boundary overlay (dashed schematic lines, hatching and Crimea fill override where in frame): original schematic geometry drawn for this course, no third-party licence.",
      "attribution": "Made with Natural Earth (public domain). Data: IPCC (2022) Climate Change 2022: Impacts, Adaptation and Vulnerability, Working Group II, Chapter 15: Small Islands. Cambridge University Press; Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley. Boundary overlay geometry is course-drawn original work. Boundaries and names do not imply endorsement.",
      "projection": "Equal Earth (equal-area), Pacific-centred on 180°",
-     "normalization": "Typical atoll elevation as labelled, in metres above sea level. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and the chart shows labelled values only.",
+     "normalization": "Typical atoll elevation and Maldives mean elevation are different measures (a typical islet height against a national mean), stated separately and not plotted on one axis; the Maldives is named in the note and is not a highlighted place. Typical atoll elevation as labelled, in metres above sea level. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and no chart series is plotted.",
      "classBreaks": "None — no classified quantitative variable",
      "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
@@ -2248,7 +2214,8 @@
       "Tuvalu": "Tuvalu",
       "Marshall Is.": "Marshall Islands"
      },
-     "altText": "Atoll states: typical atoll elevation and Maldives mean elevation comparator (locator and chart). Highlighted: Kiribati, Tuvalu, Marshall Islands. Chart values — Typical atoll elevation (approx.) 3 metres above sea level; Maldives mean elevation (approx., comparator) 1 metre above sea level. Claim: Highlighted places are locators only: Kiribati, Tuvalu, Marshall Islands. Charted values are Typical atoll elevation (approx.), Maldives mean elevation (approx., comparator). Comparator values are chart-only comparisons; a comparator place is located on the locator only if it is named in the highlighted list. Context from the text, not drawn: A typical atoll islet sits only a few metres above sea level, with a freshwater lens floating on seawater beneath it; no surveyed cross-section geometry is drawn. Direct labels, not colour alone, identify highlighted places."
+     "altText": "Atoll states: typical atoll elevation and Maldives mean elevation stated values (locator). Highlighted: Kiribati, Tuvalu, Marshall Islands. Stated values — Typical atoll elevation (approx.) 3 metres above sea level (source: ipcc-ar6-small-islands-2022); Maldives mean elevation (approx., comparator) 1 metre above sea level (source: nijman-2020). Claim: Highlighted places are locators only: Kiribati, Tuvalu, Marshall Islands. No chart series is plotted; the values named in the title are stated in the note, not drawn as bars. Context from the text, not drawn: A typical atoll islet sits only a few metres above sea level, with a freshwater lens floating on seawater beneath it; no surveyed cross-section geometry is drawn. Stated values (not plotted): Typical atoll elevation (approx.) 3 metres above sea level (source: ipcc-ar6-small-islands-2022); Maldives mean elevation (approx., comparator) 1 metre above sea level (source: nijman-2020). Direct labels, not colour alone, identify highlighted places.",
+     "chartNote": "Stated values (not plotted): Typical atoll elevation (approx.) 3 metres above sea level (source: ipcc-ar6-small-islands-2022); Maldives mean elevation (approx., comparator) 1 metre above sea level (source: nijman-2020)."
     }
    ],
    "cards": [
@@ -2490,7 +2457,7 @@
     {
      "id": "nijman-2020",
      "citation": "Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
-     "locator": "Pacific and polar realm chapters; region framework; general regional context only, not post-2020 events or current statistics (no chapter or page locator is recorded)",
+     "locator": "Pacific and polar realm chapters; region framework; general regional context only, not post-2020 events or current statistics",
      "vintage": "2020 edition"
     },
     {

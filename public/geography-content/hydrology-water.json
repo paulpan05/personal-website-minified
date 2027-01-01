@@ -57,7 +57,7 @@
     },
     {
      "heading": "The water balance as an accounting tool",
-     "body": "For any defined area and period, inputs equal outputs plus change in storage. The general balance is precipitation plus surface and groundwater inflow plus imports equals evapotranspiration plus runoff plus groundwater outflow plus exports plus storage change. The familiar short form, precipitation equals evapotranspiration plus runoff plus storage change, is the special case of a catchment with no net subsurface flow across its boundary and no transfers; it is not universal, and geography is mostly in how its terms vary. Apply it to the Ganges–Brahmaputra basin and the monsoon dominates: intense seasonal precipitation, high evapotranspiration, large runoff, and storage that fills in the wet season and drains through the dry. Apply it to the Murray–Darling in Australia and evapotranspiration claims most of the input, runoff is a small and highly variable residual, and a modest rainfall deficit can erase streamflow almost entirely. Apply it to a glacierised Himalayan headwater and storage change becomes a headline term, as shrinking ice temporarily adds meltwater that precipitation alone would not supply. The balance also disciplines argument. Gross withdrawal is not the same as consumptive depletion. A city may abstract more than its net renewable input if treated return flows are reused downstream or in a second supply loop, and it may also receive natural river and groundwater inflow across its boundary. What cannot continue indefinitely is net depletion: consumptive use plus committed environmental and downstream outflows exceeding precipitation, inflow and imports, with the difference taken from storage. Worked example: a city abstracts 100 units, consumes 40, returns 55 as treated flow reused by downstream irrigators, and loses 5 to evaporation; gross withdrawal is 100 but net depletion of the basin is 45, so appraisal must state which quantity is being capped. Claims that ignore return flows, boundary inflow or storage change are where water conflicts often begin.",
+     "body": "For any defined area and period, inputs equal outputs plus change in storage. The general balance is precipitation plus surface and groundwater inflow plus imports equals evapotranspiration plus runoff plus groundwater outflow plus exports plus storage change. The familiar short form, precipitation equals evapotranspiration plus runoff plus storage change, is the special case of a catchment with no net subsurface flow across its boundary and no transfers; it is not universal, and geography is mostly in how its terms vary. Apply it to the Ganges–Brahmaputra basin and the monsoon dominates: intense seasonal precipitation, high evapotranspiration, large runoff, and storage that fills in the wet season and drains through the dry. Apply it to the Murray–Darling in Australia and evapotranspiration claims most of the input, runoff is a small and highly variable residual, and a modest rainfall deficit can erase streamflow almost entirely. Apply it to a glacierised Himalayan headwater and storage change becomes a headline term, as shrinking ice temporarily adds meltwater that precipitation alone would not supply. The balance also disciplines argument. Gross withdrawal is not the same as consumptive depletion. A city may abstract more than its net renewable input if treated return flows are reused downstream or in a second supply loop, and it may also receive natural river and groundwater inflow across its boundary. What cannot continue indefinitely is net depletion: consumptive use plus committed environmental and downstream outflows exceeding precipitation, inflow and imports, with the difference taken from storage. Worked example: a city abstracts 100 units, consumes 40, returns 55 as treated flow reused by downstream irrigators, and loses 5 to evaporation; gross withdrawal is 100, while the city's own consumptive loss plus evaporation is 45 before any downstream reuse; total basin depletion also depends on how much of the returned 55 the irrigators consume, so appraisal must state which quantity is being capped. Claims that ignore return flows, boundary inflow or storage change are where water conflicts often begin.",
      "sourceRefs": [
       "davie-quinn-2019"
      ]
@@ -73,7 +73,7 @@
     },
     {
      "heading": "Common errors",
-     "body": "Four errors recur. First, treating the cycle diagram's arrows as equal: the diagram shows pathways, not magnitudes, and ocean evaporation dwarfs river flow. Second, confusing stock with supply — a large lake or aquifer is not a large renewable income, just as savings are not a salary; what matters for sustained use is the flux that refills the store. Third, assuming local rainfall equals local water availability: the Nile brings Ethiopian highland rain through the Sahara to Egypt, meltwater and groundwater cross surface divides, and food trade moves embedded water between continents. A related slip is to speak of water being 'used up' when it is usually degraded, displaced, or evaporated rather than destroyed. Keep stores, fluxes, and residence times separate, ask which term of the balance a claim is about, and most water arguments become clearer.",
+     "body": "Four errors recur. First, treating the cycle diagram's arrows as equal: the diagram shows pathways, not magnitudes, and ocean evaporation dwarfs river flow. Second, confusing stock with supply — a large lake or aquifer is not a large renewable income, just as savings are not a salary; what matters for sustained use is the flux that refills the store. Third, assuming local rainfall equals local water availability: the Nile brings Ethiopian highland rain through the Sahara to Egypt, meltwater and groundwater cross surface divides, and food trade moves embedded water between continents. Fourth, speaking of water being 'used up' when it is usually degraded, displaced, or evaporated rather than destroyed. Keep stores, fluxes, and residence times separate, ask which term of the balance a claim is about, and most water arguments become clearer.",
      "sourceRefs": [
       "usgs-water",
       "davie-quinn-2019"
@@ -118,7 +118,7 @@
     },
     {
      "term": "Water balance",
-     "definition": "Accounting identity for a stated area and period: precipitation plus surface and groundwater inflow plus imports equals evapotranspiration plus runoff plus groundwater outflow plus exports plus storage change. The short form (precipitation = evapotranspiration + runoff + storage change) applies only with no net boundary inflow, outflow or transfers.",
+     "definition": "Accounting identity for a stated area and period: precipitation plus surface and groundwater inflow plus imports equals evapotranspiration plus runoff plus groundwater outflow plus exports plus storage change. The short form (precipitation = evapotranspiration + runoff + storage change) applies only where net subsurface boundary flow and human transfers are zero; runoff remains an output term, not a boundary inflow.",
      "sourceRefs": [
       "davie-quinn-2019"
      ]
@@ -147,9 +147,9 @@
      "license": "U.S. Geological Survey water-store table (U.S. government work, public domain) with credit; original chart. No redistribution licence for the original artwork is granted by this record.",
      "attribution": "Data: U.S. Geological Survey water-store table. Original chart; no basemap.",
      "projection": "Not applicable (chart/diagram; no map projection)",
-     "normalization": "Share of total Earth water volume (percent) only; absolute volumes are not plotted, and shares are not per-capita values",
-     "classBreaks": "No class breaks; four labelled bars. Because the ocean share dwarfs the rest, values are read from labels, not bar length alone",
-     "claim": "The ocean dominates storage (96.5 percent); ice caps, glaciers and permanent snow hold 1.74 percent, groundwater 1.69 percent, and ground ice and permafrost 0.022 percent, while lakes, rivers and other liquid surface fresh water together are a far smaller share.",
+     "normalization": "Share of total Earth water volume (percent) only; absolute volumes are not plotted, and shares are not per-capita values Supplementary labelled values (not bars): lakes about 0.013 percent and rivers about 0.0002 percent of all water.",
+     "classBreaks": "No class breaks; four labelled bars. Because the ocean share dwarfs the rest, values are read from labels, not bar length alone Supplementary labelled values (not bars): lakes about 0.013 percent and rivers about 0.0002 percent of all water.",
+     "claim": "The ocean dominates storage (96.5 percent); ice caps, glaciers and permanent snow hold 1.74 percent, groundwater 1.69 percent, and ground ice and permafrost 0.022 percent, while lakes, rivers and other liquid surface fresh water together are a far smaller share. Supplementary labelled values (not bars): lakes about 0.013 percent and rivers about 0.0002 percent of all water.",
      "boundaryPolicy": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
      "sourceRefs": [
       "usgs-water"
@@ -187,8 +187,8 @@
      "id": "u1-runoff-regions",
      "title": "Runoff-rich and runoff-poor regions",
      "kind": "locator",
-     "dataSource": "Natural Earth 110m countries and rivers; regional characterisation from Oki and Kanae (2006). River, lake and physical reference linework, where drawn, is Natural Earth 110m physical vectors (public domain; edition not recorded in the source record) and encodes no measured values.",
-     "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries (locator highlights); regional characterisation from Oki and Kanae (2006). Country highlights are locators only; river, lake and physical extents are described in the text and are not drawn as separate linework.",
+     "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap. No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
      "attribution": "Basemap and hydrography: Natural Earth (public domain).",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
      "normalization": "Categorical highlight only; no rates are encoded by colour, so no normalization applies. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
@@ -295,7 +295,7 @@
      "options": [
       "Groundwater inflow from neighbouring basins replaces the missing runoff",
       "Evapotranspiration demand consumes nearly all of the input",
-      "Precipitation falls mainly as snow that sublimates before melting",
+      "Precipitation falls in brief intense bursts that infiltrate deep soils",
       "Channel storage absorbs the runoff before it reaches the outlet"
      ],
      "answerIndex": 1,
@@ -389,9 +389,9 @@
      "question": "GRACE evidence of storage decline in northwestern India most directly indicates:",
      "options": [
       "River flow has increased enough to refill aquifers",
-      "Ocean water is intruding into every inland aquifer",
+      "Ocean water is intruding into coastal aquifers inland",
       "Withdrawals and losses exceed recharge and inflow",
-      "Rainfall has fallen to zero across the subcontinent"
+      "Rainfall has fallen sharply across the subcontinent"
      ],
      "answerIndex": 2,
      "explanation": "Sustained terrestrial storage decline means outputs, dominated by pumping, exceed inputs over the period.",
@@ -503,7 +503,7 @@
      "id": "natural-earth",
      "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
      "locator": "Admin 0 Countries basemap.",
-     "vintage": "Public domain terms; basemap edition not recorded in the source content, so no version number is cited."
+     "vintage": "Public domain. Dataset version not recorded in the source record (see boundary note)."
     },
     {
      "id": "synthesis",
@@ -749,8 +749,8 @@
      "id": "u2-basin-locator",
      "title": "Basins that teach contrasting hydrographs",
      "kind": "locator",
-     "dataSource": "Natural Earth 110m countries and rivers; basin characterisation from Davie and Quinn (2019). River, lake and physical reference linework, where drawn, is Natural Earth 110m physical vectors (public domain; edition not recorded in the source record) and encodes no measured values.",
-     "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries (locator highlights); basin characterisation from Davie and Quinn (2019). Country highlights are locators only; river, lake and physical extents are described in the text and are not drawn as separate linework.",
+     "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap. No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
      "attribution": "Basemap and hydrography: Natural Earth (public domain).",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
      "normalization": "Categorical highlight of named basin countries; no flow rates encoded by colour. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
@@ -926,9 +926,9 @@
     {
      "question": "The second of two equal storms produces the larger flood chiefly because:",
      "options": [
-      "Rainfall intensity always doubles in later storms",
+      "Rainfall intensity is usually higher in later storms",
       "Gauges systematically over-read during second storms",
-      "River channels narrow permanently after first floods",
+      "River channels store the first flood and release it slowly",
       "Soils are already saturated and infiltrate far less"
      ],
      "answerIndex": 3,
@@ -942,7 +942,7 @@
     {
      "question": "A gauge record shows stage converted to discharge. The main uncertainty at extreme floods is that:",
      "options": [
-      "Stage is measured only once daily during floods",
+      "Stage gauges are read at fixed daily intervals during floods",
       "Floodplain storage makes stage fall as discharge rises",
       "Discharge is computed from rainfall rather than stage",
       "The rating curve is extrapolated and the bed may have scoured"
@@ -1086,7 +1086,7 @@
      "id": "natural-earth",
      "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
      "locator": "Admin 0 Countries basemap.",
-     "vintage": "Public domain terms; basemap edition not recorded in the source content, so no version number is cited."
+     "vintage": "Public domain. Dataset version not recorded in the source record (see boundary note)."
     },
     {
      "id": "synthesis",
@@ -1335,7 +1335,7 @@
      "title": "Three aquifer systems, three recharge regimes",
      "kind": "locator",
      "dataSource": "Natural Earth 110m countries; aquifer characterisation from Famiglietti (2014) and Rodell et al. (2018)",
-     "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap.",
+     "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap. No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
      "attribution": "Basemap and hydrography: Natural Earth (public domain).",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
      "normalization": "Categorical highlight by country group; no depletion rates encoded by colour. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
@@ -1362,7 +1362,7 @@
      "title": "GRACE storage-trend regions, 2002-2016: locator",
      "kind": "locator",
      "dataSource": "GRACE terrestrial water storage trends, 2002-2016, as assessed by Rodell et al. (2018): trend in equivalent water height (cm/yr) on the published grid/mascon solution, joined by location; country highlights are locators for the named aquifer regions",
-     "license": "NASA GRACE data are openly shared without restriction under NASA Earthdata/EOSDIS guidance, with dataset citation and acknowledgement; trend values as published by Rodell et al. (2018), original rendering. Natural Earth basemap public domain. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap.",
+     "license": "NASA GRACE data are openly shared without restriction under NASA Earthdata/EOSDIS guidance, with dataset citation and acknowledgement; trend values as published by Rodell et al. (2018), original rendering. Natural Earth basemap public domain. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap. No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
      "attribution": "Data: NASA GRACE terrestrial water storage trends via Rodell et al. (2018), acknowledged as required by NASA Earthdata. Basemap: Natural Earth (public domain).",
      "projection": "Equal Earth (EPSG:8857), equal-area",
      "normalization": "Storage trend in equivalent water height per year (cm/yr), absolute rate per unit area; not per capita. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
@@ -1574,9 +1574,9 @@
     {
      "question": "A confined artesian aquifer differs from an unconfined one in that:",
      "options": [
-      "Its water table is always at the land surface",
-      "Contains no water until a well is drilled",
-      "Rain recharges it uniformly across its whole extent",
+      "Its water table sits at the land surface in wet seasons",
+      "Contains water only in fractures near the well",
+      "Rain recharges it evenly across its whole extent",
       "Well water rises above the aquifer top under pressure"
      ],
      "answerIndex": 3,
@@ -1667,7 +1667,7 @@
      "id": "natural-earth",
      "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
      "locator": "Admin 0 Countries basemap.",
-     "vintage": "Public domain terms; basemap edition not recorded in the source content, so no version number is cited."
+     "vintage": "Public domain. Dataset version not recorded in the source record (see boundary note)."
     },
     {
      "id": "synthesis",
@@ -1909,7 +1909,7 @@
      "id": "u4-four-basins",
      "title": "Four shared rivers compared",
      "kind": "locator",
-     "dataSource": "Natural Earth 110m countries and rivers; riparian counts from UN-Water (2024) and basin commissions. River, lake and physical reference linework, where drawn, is Natural Earth 110m physical vectors (public domain; edition not recorded in the source record) and encodes no measured values.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries (locator highlights); riparian counts from UN-Water (2024) and basin commissions. Country highlights are locators only; river, lake and physical extents are described in the text and are not drawn as separate linework.",
      "license": "Original chart of published factual values from the cited paper/report; its text and figures are not reproduced. Natural Earth basemap public domain where a locator is shown. No redistribution licence for the original artwork is granted by this record. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap.",
      "attribution": "Basemap and hydrography: Natural Earth (public domain).",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
@@ -2062,8 +2062,8 @@
      "question": "The Mekong River Commission's main limitation is that it:",
      "options": [
       "Consults and informs but cannot veto member dams",
-      "Governs only navigation and never water quality",
-      "Has no data-sharing or consultation procedures",
+      "Governs navigation and fisheries but not dam operation",
+      "Shares data but has no consultation procedure for dams",
       "Includes China as a full voting member state"
      ],
      "answerIndex": 0,
@@ -2093,9 +2093,9 @@
     {
      "question": "Danube cooperation is comparatively smooth largely because:",
      "options": [
-      "Only two countries share the entire river basin",
-      "No dams or navigation exist anywhere on the river",
-      "Flood risk has been eliminated by upstream storage across the basin",
+      "Two countries share most of the river's flow",
+      "Dams and navigation are minor uses on the river",
+      "Upstream storage has largely removed flood risk in the basin",
       "Relative abundance, dense monitoring, and enforceable regional law"
      ],
      "answerIndex": 3,
@@ -2158,9 +2158,9 @@
     {
      "question": "Benefit-sharing can unlock agreement where volume-sharing stalls because it:",
      "options": [
-      "Guarantees every riparian state an identical annual volume",
-      "Transfers all upstream dams to downstream ownership",
-      "Removes the need for any measurement or monitoring",
+      "Guarantees every riparian state a fixed annual volume",
+      "Transfers upstream dam operation to downstream states",
+      "Reduces the need for joint measurement and monitoring",
       "Lets parties gain from power, flood control, and trade jointly"
      ],
      "answerIndex": 3,
@@ -2224,7 +2224,7 @@
      "id": "natural-earth",
      "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
      "locator": "Admin 0 Countries basemap.",
-     "vintage": "Public domain terms; basemap edition not recorded in the source content, so no version number is cited."
+     "vintage": "Public domain. Dataset version not recorded in the source record (see boundary note)."
     },
     {
      "id": "nile-basin-cfa-2024",
@@ -2373,7 +2373,7 @@
     },
     {
      "heading": "The Aral Sea: diversion made visible",
-     "body": "The Aral Sea, once the world's fourth-largest lake, is the clearest modern case of a terminal lake destroyed by upstream diversion. From the 1960s, Soviet irrigation expansion diverted the Amu Darya and Syr Darya to cotton in Uzbekistan, Turkmenistan, and Kazakhstan; inflow collapsed, the lake split into northern and southern remnants, salinity rose beyond the tolerance of its fishery, and the exposed bed became a source of salt and dust storms affecting regional health and agriculture. The North Aral in Kazakhstan has partly recovered since the Kokaral dam (2005) retained Syr Darya inflow, with falling salinity and returning fish — evidence that partial restoration is possible where inflow is deliberately protected. The southern remnants in Uzbekistan continue to shrink and salinise, and the eastern basin has at times dried almost completely. The Aral teaches the arithmetic of terminal lakes without euphemism: evaporation continues at the old rate while inflow is cut, so the lake must shrink until its surface is small enough for evaporation to match the reduced supply. No shoreline management can repeal that balance; only inflow decisions can.",
+     "body": "The Aral Sea, once the world's fourth-largest lake, is the clearest modern case of a terminal lake destroyed by upstream diversion. From the 1960s, Soviet irrigation expansion diverted the Amu Darya and Syr Darya to cotton in Uzbekistan, Turkmenistan, and Kazakhstan; inflow collapsed, the lake split into northern and southern remnants, salinity rose beyond the tolerance of its fishery, and the exposed bed became a source of salt and dust storms affecting regional health and agriculture. The North Aral in Kazakhstan is the partial-restoration case in this unit: the Kokaral dam (2005) was built to retain Syr Darya inflow to the northern remnant, illustrating that protecting inflow is the lever available for a terminal lake. The southern remnants in Uzbekistan continue to shrink and salinise, and the eastern basin has at times dried almost completely. The Aral teaches the arithmetic of terminal lakes without euphemism: evaporation per unit area continues while inflow is cut, so total evaporative volume falls only as the surface shrinks; the lake contracts until evaporation volume, together with seepage and any outflow, balances reduced inflow plus direct precipitation and groundwater input. No shoreline management can repeal that balance; only inflow decisions can.",
      "sourceRefs": [
       "davie-quinn-2019",
       "vorosmarty-2010"
@@ -2469,8 +2469,8 @@
      "id": "u5-four-lakes",
      "title": "Four lake regimes on one map",
      "kind": "locator",
-     "dataSource": "Natural Earth 110m countries and lakes; regime characterisation from Pekel et al. (2016). River, lake and physical reference linework, where drawn, is Natural Earth 110m physical vectors (public domain; edition not recorded in the source record) and encodes no measured values.",
-     "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries (locator highlights); regime characterisation from Pekel et al. (2016). Country highlights are locators only; river, lake and physical extents are described in the text and are not drawn as separate linework.",
+     "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap. No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
      "attribution": "Basemap and hydrography: Natural Earth (public domain).",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
      "normalization": "Categorical highlight of host countries; lake areas not encoded by colour. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
@@ -2563,7 +2563,7 @@
     },
     {
      "front": "What partly restored the North Aral Sea?",
-     "back": "The Kokaral dam retaining Syr Darya inflow from 2005, lowering salinity and reviving the fishery.",
+     "back": "The Kokaral dam (2005) retaining Syr Darya inflow to the northern remnant.",
      "sourceRefs": [
       "davie-quinn-2019"
      ]
@@ -2626,7 +2626,7 @@
       "Groundwater pumping emptied the lake basin",
       "Irrigation diversion cut inflow from its two feeder rivers",
       "Sea water intruded from the Caspian and displaced the fresh water",
-      "Rainfall over the basin ceased entirely"
+      "Evaporation over the basin fell to near zero"
      ],
      "answerIndex": 1,
      "explanation": "Amu Darya and Syr Darya diversions for cotton collapsed inflow while evaporation continued, forcing shrinkage.",
@@ -2676,7 +2676,7 @@
       "Exposed lakebeds are harmless to regional health"
      ],
      "answerIndex": 1,
-     "explanation": "Retaining Syr Darya water behind the Kokaral dam lowered salinity and revived fish — a new, partial state.",
+     "explanation": "Retaining Syr Darya inflow behind the Kokaral dam protects the northern remnant's water balance; recovery is partial and inflow-dependent.",
      "claimRef": "lakes-wetlands-inland-seas:the-aral-sea-diversion-made-visible",
      "sourceRefs": [
       "davie-quinn-2019",
@@ -2702,7 +2702,7 @@
     {
      "question": "Protecting a wetland boundary while diverting its inflow fails because:",
      "options": [
-      "Maps cannot show wetland boundaries accurately at any scale",
+      "Wetland boundaries shift too fast for maps to record",
       "Flood storage increases when wetlands dry out",
       "Wetland plants require salt water to survive",
       "The system is its flow regime, not only its outline"
@@ -2809,7 +2809,7 @@
      "id": "natural-earth",
      "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
      "locator": "Admin 0 Countries basemap.",
-     "vintage": "Public domain terms; basemap edition not recorded in the source content, so no version number is cited."
+     "vintage": "Public domain. Dataset version not recorded in the source record (see boundary note)."
     },
     {
      "id": "gsgp-2005",
@@ -3063,12 +3063,12 @@
      "title": "Physical scarcity mapped; economic access listed for comparison",
      "kind": "choropleth",
      "dataSource": "Country values shown on Natural Earth 110m Admin 0 polygons: (a) FAO AQUASTAT total renewable water resources per capita (m3/person/year), 2022 values for the eight highlighted countries (long-term average renewable resources divided by 2022 population; AQUASTAT 2024 reporting cycle as disseminated in the FAO AQUASTAT database, accessed December 2026); (b) WHO data.who.int indicator WSH_WATER_SAFELY_MANAGED (SDG 6.1.1, WHO/UNICEF Joint Monitoring Programme estimates as published by WHO): proportion of population using safely managed drinking-water services, percent, 2022 estimate year (JMP estimates via WHO Global Health Observatory, accessed December 2026); Saudi Arabia has no 2022 safely-managed estimate in that series and is shown as no data, not filled from another year. Only the renewable-water values are shaded; the safely managed drinking-water values are listed in the chart note and alt text and are never merged with them",
-     "license": "Panel (a) FAO AQUASTAT under the FAO Statistical Database Terms of Use: this dataset is CC BY 4.0 with the FAO citation format and access date; any third-party exceptions named in dataset metadata are excluded from reuse. Panel (b) WHO/UNICEF Joint Monitoring Programme via WHO data.who.int under CC BY 4.0 with WHO citation. Natural Earth basemap public domain. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap.",
+     "license": "Panel (a) FAO AQUASTAT under the FAO Statistical Database Terms of Use: this dataset is CC BY 4.0 with the FAO citation format and access date; any third-party exceptions named in dataset metadata are excluded from reuse. Panel (b) WHO/UNICEF Joint Monitoring Programme via WHO data.who.int under CC BY 4.0 with WHO citation. Natural Earth basemap public domain. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap. No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
      "attribution": "Basemap: Natural Earth (public domain). Panel (a) FAO AQUASTAT, CC BY 4.0, accessed December 2026. Panel (b) World Health Organization 2026, data.who.int, Proportion of population using safely managed drinking-water services (%) [Indicator], CC BY 4.0, accessed December 2026.",
      "projection": "Equal Earth (EPSG:8857), equal-area",
      "normalization": "Renewable water per person per year (per-capita) is shaded for eight countries; the share of population with safely managed drinking water is listed separately and never merged with it. Country values hide subnational variation, noted in the caption. Country values join to the basemap by the country names listed in the chart data (Natural Earth Admin 0 names, e.g. Dem. Rep. Congo); countries outside the listed comparison are unshaded and are not the same as no-data countries, which must be shown with a distinct no-data pattern if the full dataset is plotted. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
      "classBreaks": "Shaded values are binned at 500, 1,000, 1,700 and 5,000 m³/person/year (500, 1,000 and 1,700 are the standard Falkenmark thresholds; 5,000 is an added subdivision), read as below 500, [500,1,000), [1,000,1,700), [1,700,5,000), and 5,000 and above. The safely managed drinking-water percentages are listed in the chart note and alt text, not shaded, because the two quantities measure different things and must not be merged into one colour scale. No data are shown for other countries; absence of shading does not mean zero.",
-     "claim": "Among the eight countries compared here, renewable water per person is lowest in the dry, populous and irrigated cases, while safely managed drinking-water access is lowest in a different set where infrastructure and finance are weaker; eight countries cannot establish a global distribution or mechanism.",
+     "claim": "Among the eight countries compared here, renewable water per person is lowest in the dry, populous and irrigated cases, while safely managed drinking-water access is lowest in a partly different set of the eight (Ethiopia appears in both the low-renewable-water and low-access groups); eight countries cannot establish a global distribution or mechanism, and no infrastructure or finance variable is plotted here.",
      "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "fao-aquastat",
@@ -3139,7 +3139,7 @@
      "displayNames": {
       "Dem. Rep. Congo": "Democratic Republic of the Congo"
      },
-     "altText": "Physical scarcity is shaded; economic access is listed, not mapped. Among the eight countries compared, renewable water per person is lowest in the dry, populous and irrigated cases, while safely managed access is lowest in a different set; eight countries cannot establish a global pattern. The shaded values and the listed access values must be read separately: shading shows renewable water per person, the list gives the share of people with safely managed drinking water, and a country can rank very differently on the two. Panel (a), total renewable water resources per capita 2022 in m³/person/year (FAO AQUASTAT), is shaded for the eight highlighted countries: Saudi Arabia 75, Egypt 511, Ethiopia 973, Pakistan 1,013, Nigeria 1,283, India 1,341, Democratic Republic of the Congo 12,530, Brazil 41,116. Safely managed drinking water 2022 (WHO/UNICEF JMP) is stated in text as a list, not shaded: Democratic Republic of the Congo 11.6%, Ethiopia 12.9%, Nigeria 28.9%, Pakistan 45.0%, India 73.0%, Egypt 77.7%, Brazil 87.1%, Saudi Arabia no 2022 estimate. Other countries are unshaded because no value is shown for them, not because their value is zero. Chart values: Pakistan: 1013 m³/person/year, total renewable water resources per capita, 2022 (panel a); India: 1341 m³/person/year, total renewable water resources per capita, 2022 (panel a); Nigeria: 1283 m³/person/year, total renewable water resources per capita, 2022 (panel a); Dem. Rep. Congo: 12530 m³/person/year, total renewable water resources per capita, 2022 (panel a); Brazil: 41116 m³/person/year, total renewable water resources per capita, 2022 (panel a). Highlighted: Saudi Arabia, Egypt, Pakistan, India, Nigeria, Dem. Rep. Congo, Ethiopia, Brazil.",
+     "altText": "Physical scarcity is shaded; economic access is listed, not mapped. Among the eight countries compared, renewable water per person is lowest in the dry, populous and irrigated cases, while safely managed access is lowest in a partly different set of the eight, with Ethiopia in both groups; eight countries cannot establish a global pattern. The shaded values and the listed access values must be read separately: shading shows renewable water per person, the list gives the share of people with safely managed drinking water, and a country can rank very differently on the two. Panel (a), total renewable water resources per capita 2022 in m³/person/year (FAO AQUASTAT), is shaded for the eight highlighted countries: Saudi Arabia 75, Egypt 511, Ethiopia 973, Pakistan 1,013, Nigeria 1,283, India 1,341, Democratic Republic of the Congo 12,530, Brazil 41,116. Safely managed drinking water 2022 (WHO/UNICEF JMP) is stated in text as a list, not shaded: Democratic Republic of the Congo 11.6%, Ethiopia 12.9%, Nigeria 28.9%, Pakistan 45.0%, India 73.0%, Egypt 77.7%, Brazil 87.1%, Saudi Arabia no 2022 estimate. Other countries are unshaded because no value is shown for them, not because their value is zero. Chart values: Pakistan: 1013 m³/person/year, total renewable water resources per capita, 2022 (panel a); India: 1341 m³/person/year, total renewable water resources per capita, 2022 (panel a); Nigeria: 1283 m³/person/year, total renewable water resources per capita, 2022 (panel a); Dem. Rep. Congo: 12530 m³/person/year, total renewable water resources per capita, 2022 (panel a); Brazil: 41116 m³/person/year, total renewable water resources per capita, 2022 (panel a). Highlighted: Saudi Arabia, Egypt, Pakistan, India, Nigeria, Dem. Rep. Congo, Ethiopia, Brazil.",
      "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
     },
     {
@@ -3268,7 +3268,7 @@
      "question": "A country at 800 m³ renewable water per person per year falls in which Falkenmark class?",
      "options": [
       "Absolute scarcity, below the 500 threshold line",
-      "No stress, with abundant supply for all uses",
+      "No stress, with supply adequate for most uses",
       "Scarcity, below 1,000 but above absolute scarcity",
       "Stress only, above the scarcity threshold line"
      ],
@@ -3283,8 +3283,8 @@
     {
      "question": "Monthly scarcity assessment changed the picture mainly by showing that:",
      "options": [
-      "Scarcity exists only in the driest desert countries",
-      "No one faces scarcity for a full calendar year",
+      "Scarcity is confined to the driest desert countries",
+      "Few people face scarcity for a full calendar year",
       "Annual averages overstate scarcity in monsoon regions of Asia",
       "Seasonal scarcity affects far more people than year-round"
      ],
@@ -3316,10 +3316,10 @@
     {
      "question": "National per-capita availability maps mislead most when:",
      "options": [
-      "Renewable water data are reported every single year",
+      "Renewable water data are reported for a single recent year",
       "Internal contrasts and seasonality are large and hidden",
       "Countries are small and climatically uniform inside",
-      "Population is evenly spread across the whole territory"
+      "Population is spread fairly evenly across the territory"
      ],
      "answerIndex": 1,
      "explanation": "Averages bury dry interiors, wet coasts, and dry seasons inside one national number.",
@@ -3335,10 +3335,10 @@
       "Desalination capacity alone ended the emergency that summer",
       "Reservoir size alone determines whether scarcity can occur",
       "Drought severity alone sets the level of household consumption",
-      "Demand can fall rapidly under restrictions, unevenly across neighbourhoods"
+      "Demand can fall rapidly when restrictions and pricing bite"
      ],
      "answerIndex": 3,
-     "explanation": "Rapid demand reduction under restrictions is possible; it is not by itself a price-elasticity estimate, and burdens differ across neighbourhoods.",
+     "explanation": "Aggregate consumption can fall sharply under emergency restrictions; the city total alone does not show how the burden was distributed across neighbourhoods.",
      "claimRef": "water-scarcity-access:who-gets-water-allocation-inside-societies",
      "sourceRefs": [
       "mekonnen-hoekstra-2016",
@@ -3457,7 +3457,7 @@
      "id": "natural-earth",
      "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
      "locator": "Admin 0 Countries basemap.",
-     "vintage": "Public domain terms; basemap edition not recorded in the source content, so no version number is cited."
+     "vintage": "Public domain. Dataset version not recorded in the source record (see boundary note)."
     },
     {
      "id": "fao-sdg642",
@@ -3469,7 +3469,7 @@
      "id": "who-jmp-2024",
      "citation": "WHO/UNICEF Joint Monitoring Programme (2023) Progress on household drinking water, sanitation and hygiene 2000–2022: special focus on gender; WHO data.who.int indicator WSH_WATER_SAFELY_MANAGED (SDG 6.1.1).",
      "locator": "Proportion of population using safely managed drinking-water services, percent, 2022 estimate year",
-     "vintage": "2023 report (published 5 July 2023); estimates to 2022. Safely managed values in the figure are the 2022 estimates as published by WHO. Later JMP releases supersede these values for current levels; the figure is dated to the 2022 estimates."
+     "vintage": "2023 report (published 5 July 2023); estimates to 2022. Safely managed values in the figure are the 2022 estimates as published by WHO. The figure is dated to the 2022 estimates and does not present later levels."
     },
     {
      "id": "synthesis",
@@ -3632,7 +3632,7 @@
     },
     {
      "heading": "Deciding: appraisal beyond the dam site",
-     "body": "Modern appraisal widens the boundary in space and time. Basin-scale planning compares a dam against portfolios — efficiency, reuse, groundwater conjunctive use, smaller off-channel storage, solar and wind to complement hydropower — rather than against doing nothing. Cumulative-impact assessment asks what the tenth dam on a river does, not only the first, the question Mekong and Amazon tributary cascades pose. Climate change enters through hydrology: reservoirs designed on historical flows face shifting snowmelt, intensifying floods, and longer droughts, as Colorado and Zambezi operators already manage. Sediment, fisheries, resettlement, and decommissioning costs belong inside the economics, with affected people at the table — the World Commission on Dams' framework, still argued over, pushed exactly that widening. None of this yields a universal judgment: a well-sited dam with sediment passage, environmental flows, and fair resettlement differs categorically from a mainstream barrier on a sediment-rich, fishery-dependent river built without downstream agreement. Geography's contribution is to keep every affected place on the same map and in the same account.",
+     "body": "Modern appraisal widens the boundary in space and time. Basin-scale planning compares a dam against portfolios — efficiency, reuse, groundwater conjunctive use, smaller off-channel storage, solar and wind to complement hydropower — rather than against doing nothing. Cumulative-impact assessment asks what the tenth dam on a river does, not only the first, the question Mekong and Amazon tributary cascades pose. Climate change enters through hydrology: reservoirs designed on historical flows face shifting snowmelt timing, changing flood regimes, and longer droughts, so design hydrology must be tested against non-stationary flows rather than a fixed historical record. Sediment, fisheries, resettlement, and decommissioning costs belong inside the economics, with affected people at the table — the World Commission on Dams' framework, still argued over, pushed exactly that widening. None of this yields a universal judgment: a well-sited dam with sediment passage, environmental flows, and fair resettlement differs categorically from a mainstream barrier on a sediment-rich, fishery-dependent river built without downstream agreement. Geography's contribution is to keep every affected place on the same map and in the same account.",
      "sourceRefs": [
       "klamath-renewal-2024",
       "wcd-2000"
@@ -3755,7 +3755,7 @@
      "title": "Deltas sinking under sediment starvation",
      "kind": "locator",
      "dataSource": "Natural Earth 110m countries; delta assessment from Syvitski et al. (2009)",
-     "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap.",
+     "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap. No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
      "attribution": "Basemap and hydrography: Natural Earth (public domain). Data: Syvitski et al. (2009).",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
      "normalization": "Categorical highlight of delta-hosting countries; subsidence rates not encoded by colour. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
@@ -3870,9 +3870,9 @@
     {
      "question": "Grill and colleagues' headline finding was that free-flowing long rivers are:",
      "options": [
-      "Absent from the Amazon and Congo basins entirely",
-      "Now the majority in every inhabited continent",
-      "Increasing rapidly as dams are removed worldwide",
+      "Absent from the Amazon and Congo main stems",
+      "Now the majority on most inhabited continents",
+      "Increasing as dam removal outpaces new construction",
       "A minority, concentrated in a few large basins"
      ],
      "answerIndex": 3,
@@ -3918,13 +3918,13 @@
     {
      "question": "Reservoir sedimentation matters for appraisal because it:",
      "options": [
-      "Prevents all downstream erosion below the dam wall",
+      "Prevents downstream channel erosion below the dam wall",
       "Shortens useful life and imposes eventual removal costs",
       "Converts the reservoir into a natural free-flowing river",
-      "Increases storage capacity every year of operation"
+      "Increases storage capacity as sediment compacts"
      ],
      "answerIndex": 1,
-     "explanation": "Trapped silt consumes storage; finite life and decommissioning belong in the economics.",
+     "explanation": "Trapped silt consumes storage and shortens useful life; finite life and eventual removal or decommissioning costs belong in the economics.",
      "claimRef": "dams-diversions-downstream-costs:sediment-the-downstream-cost-that-arrives-slowly",
      "sourceRefs": [
       "wcd-2000",
@@ -3949,10 +3949,10 @@
     {
      "question": "Hydropeaking harms downstream ecology chiefly by:",
      "options": [
-      "Removing all sediment from the reservoir at once",
+      "Releasing the reservoir's trapped sediment in one pulse",
       "Imposing rapid daily water-level fluctuations on habitat",
       "Raising annual flow totals beyond natural levels",
-      "Freezing the river during electricity demand peaks in winter"
+      "Freezing the river during electricity demand peaks"
      ],
      "answerIndex": 1,
      "explanation": "Demand-following releases strand organisms and erode banks through unnatural daily cycles.",
@@ -4036,7 +4036,7 @@
      "id": "natural-earth",
      "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
      "locator": "Admin 0 Countries basemap.",
-     "vintage": "Public domain terms; basemap edition not recorded in the source content, so no version number is cited."
+     "vintage": "Public domain. Dataset version not recorded in the source record (see boundary note)."
     },
     {
      "id": "klamath-renewal-2024",
