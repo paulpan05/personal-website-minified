@@ -388,7 +388,7 @@ test("geography renderer: Albers spec renders Albers with stated parameters", ()
 	expect(html).toContain("standard parallels");
 });
 
-test("geography renderer: boundary policy A dashed/hatch overlay, honest caption", () => {
+test("geography renderer: boundary overlay dashed/hatch, honest de facto caption", () => {
 	const html = renderToStaticMarkup(
 		createElement(MapFigure, {
 			map: {
@@ -409,6 +409,11 @@ test("geography renderer: boundary policy A dashed/hatch overlay, honest caption
 	expect(html).toContain("Crimea claim line");
 	expect(html).toContain("schematic at this scale, not surveyed boundaries");
 	expect(html).toContain("implies no opinion on legal status");
+	expect(html).toContain("de facto depiction");
+	expect(html).toContain("no United Nations");
+	expect(html).toContain("Crimea fill override");
+	expect(html).not.toContain("cartographic presentation as the reference");
+	expect(html).not.toContain("boundary policy A");
 	// Somaliland inherits Somalia's highlight (recognised boundary).
 	expect(html).toMatch(/Somaliland \(contested status/);
 });
