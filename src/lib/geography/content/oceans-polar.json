@@ -16,7 +16,7 @@
    "study": [
     {
      "heading": "An ocean, eight states, many homelands",
-     "body": "Geographers define the Arctic by the Arctic Circle, by tree line, or by July temperature; the Arctic Council's eight member states are Canada, Denmark (for Greenland and the Faroe Islands), Finland, Iceland, Norway, Russia, Sweden and the United States. Indigenous peoples hold distinct homelands and rights within these states: Inuit Nunangat in Canada — the Inuit homeland comprising the Inuvialuit Settlement Region, Nunavut, Nunavik and Nunatsiavut land-claim regions, of which Nunavut is also a territory — Kalaallit Nunaat with self-government in Greenland, Sápmi for Sámi across four states, Alaska Native corporation lands (corporations created under the Alaska Native Claims Settlement Act of 1971, distinct from tribal governments) and tribal lands, and Indigenous territories across Siberia from Yamalo-Nenets to Chukotka. Settler towns, mines and military bases sit inside these homelands, so development questions are also questions of consent, language and land claims agreements. In Canada, Inuit Nunangat is the Inuit homeland as a whole, comprising the Inuvialuit Settlement Region, Nunavut, Nunavik and Nunatsiavut; it is not itself a single land-claim agreement. Arctic cooperation statements in this unit are dated to late 2025 and attributed, because council and shipping conditions change with politics and ice.",
+     "body": "Geographers define the Arctic by the Arctic Circle, by tree line, or by July temperature; the Arctic Council's eight member states are Canada, Denmark (for Greenland and the Faroe Islands), Finland, Iceland, Norway, Russia, Sweden and the United States. Indigenous peoples hold distinct homelands and rights within these states: Inuit Nunangat in Canada — the Inuit homeland comprising the Inuvialuit Settlement Region, Nunavut, Nunavik and Nunatsiavut land-claim regions, of which Nunavut is also a territory — Kalaallit Nunaat with self-government in Greenland, Sápmi for Sámi across four states, Alaska Native corporation lands (corporations created under the Alaska Native Claims Settlement Act of 1971, distinct from tribal governments) and tribal lands, and Indigenous territories across Siberia from Yamalo-Nenets to Chukotka.\n\nSettler towns, mines and military bases sit inside these homelands, so development questions are also questions of consent, language and land claims agreements. Inuit Nunangat is not itself a single land-claim agreement. Arctic cooperation statements in this unit carry the dates of their cited sources, because council and shipping conditions change with politics and ice.",
      "sourceRefs": [
       "arctic-council",
       "ipcc-ar6-polar-2022",
@@ -25,7 +25,7 @@
     },
     {
      "heading": "Sea ice loss and Arctic amplification",
-     "body": "Arctic surface warming since the late twentieth century has proceeded several times faster than the global average, a pattern called Arctic amplification, driven by ice-albedo feedback, heat transport and atmospheric changes. September sea-ice extent has declined by roughly 13 percent per decade in the satellite record, and ice is younger and thinner, so it breaks up earlier and refreezes later. For Inuit and other coastal peoples, sea ice is a platform for hunting seals, walrus and whales, a travel surface between communities, and a calendar of seasons; thinner, less predictable ice raises travel danger and changes animal access. Permafrost thaw undermines buildings, roads and pipelines and releases carbon. Coastal erosion compounds ice loss: where shore-fast ice once protected beaches from autumn storms, open water now lets waves cut into permafrost bluffs, threatening houses, fuel farms and cemeteries in villages from Alaska to Siberia. River ice breakup floods interior towns, and changing freeze-up timing disrupts ice roads that supply mines and communities in Canada and Russia. The physical system is thus a calendar as much as a map, and its shifting dates reorganise transport, hunting and construction seasons together.",
+     "body": "Arctic surface warming since the late twentieth century has proceeded several times faster than the global average, a pattern called Arctic amplification, driven by ice-albedo feedback, heat transport and atmospheric changes. September sea-ice extent has declined by roughly 13 percent per decade in the satellite record, and ice is younger and thinner, so it breaks up earlier and refreezes later. For Inuit and other coastal peoples, sea ice is a platform for hunting seals, walrus and whales, a travel surface between communities, and a calendar of seasons; thinner, less predictable ice raises travel danger and changes animal access.\n\nPermafrost thaw undermines buildings, roads and pipelines and releases carbon. Coastal erosion compounds ice loss: where shore-fast ice once protected beaches from autumn storms, open water now lets waves cut into permafrost bluffs, threatening houses, fuel farms and cemeteries in villages from Alaska to Siberia. River ice breakup floods interior towns, and changing freeze-up timing disrupts ice roads that supply mines and communities in Canada and Russia. The physical system is thus a calendar as much as a map, and its shifting dates reorganise transport, hunting and construction seasons together.",
      "sourceRefs": [
       "nsidc-sea-ice",
       "serreze-barry-2011"
@@ -33,12 +33,14 @@
     },
     {
      "heading": "Shipping routes and attributed sovereignty positions",
-     "body": "Retreating ice lengthens navigable seasons on the Northern Sea Route along Russia's coast and the Northwest Passage through Canada's Arctic Archipelago, though ice, darkness, shallow channels, few ports and rescue capacity still constrain traffic, and most voyages remain destinational — serving mines and communities — rather than trans-Arctic container shipping. Positions differ and are attributed here as held: Canada states the Northwest Passage waters are its internal waters; the United States and European Union state it is an international strait. Russia regulates the Northern Sea Route as a national transport artery with icebreaker escort and permits; other states question aspects of that regime under the law of the sea. The 2022 Canada–Denmark agreement divided Hans Island (Tartupaluk) between Nunavut and Greenland, resolving that land boundary. Cooperation currency, as of late 2025: Arctic Council official meetings paused in March 2022 after Russia’s full-scale invasion of Ukraine; working-group meetings resumed virtually in 2024 with all eight Arctic states and Permanent Participants, while political-level cooperation remained disrupted. The chair passed from Norway to the Kingdom of Denmark for 2025–2027 with Greenland in a leading role. In 2025 the President of the United States repeatedly stated that the United States should acquire or control Greenland; the governments of Greenland and Denmark rejected acquisition and stated that Greenland's future is decided by Greenlanders. Neither position is adopted here.",
+     "body": "Retreating ice lengthens navigable seasons on the Northern Sea Route along Russia's coast and the Northwest Passage through Canada's Arctic Archipelago, though ice, darkness, shallow channels, few ports and rescue capacity still constrain traffic, and most voyages remain destinational — serving mines and communities — rather than trans-Arctic container shipping. Positions differ and are attributed here as held: Canada states the Northwest Passage waters are its internal waters; the United States states it is an international strait. Russia regulates the Northern Sea Route as a national transport artery with icebreaker escort and permits; other states question aspects of that regime under the law of the sea. The 2022 Canada–Denmark agreement divided Hans Island (Tartupaluk) between Nunavut and Greenland, resolving that land boundary.\n\nCooperation changed after 2022: Arctic Council official meetings paused in March 2022 after Russia’s full-scale invasion of Ukraine; working-group meetings resumed virtually in 2024 with all eight Arctic states and Permanent Participants, while political-level cooperation remained disrupted. The chair passed from Norway to the Kingdom of Denmark for 2025–2027 with Greenland in a leading role. In 2025, the latest year covered by the sources cited here, the President of the United States repeatedly stated that the United States should acquire or control Greenland; the governments of Greenland and Denmark rejected acquisition and stated that Greenland's future is decided by Greenlanders. Neither position is adopted here.",
      "sourceRefs": [
       "arctic-council",
       "arctic-council-pause",
       "nijman-2020",
-      "greenland-statements-2025"
+      "greenland-statements-2025",
+      "canada-us-northwest-passage",
+      "canada-denmark-hans-2022"
      ]
     },
     {
@@ -51,7 +53,7 @@
     },
     {
      "heading": "Resources, communities and consent",
-     "body": "Oil and gas fields in Alaska, the Russian Yamal Peninsula and the Barents Sea, nickel at Norilsk, iron ore at Kiruna (Giron) in Sápmi, and mines across Canada's North tie Arctic places to world energy and metal markets. Projects bring jobs, royalties and infrastructure, and also pollution risk, housing pressure, and disturbance to reindeer pasture, hunting and fishing. Land-claims agreements — such as the Inuvialuit, Nunavut and Inuit Nunangat arrangements in Canada and Alaska Native corporations, created as institutions under the Alaska Native Claims Settlement Act of 1971 rather than as tribal governments — structure who must be consulted and who shares benefits. Indigenous organisations, as Permanent Participants in the Arctic Council, state that development requires free, prior and informed consent; governments and companies state their own consultation and benefit frameworks. Both positions are reported as held. Reindeer herding shows the land-use stakes concretely: pasture fragmentation by mines, roads and wind farms in Sápmi, and industrial development on Yamal, compress migration routes that herders have used for generations. Herders state that each project looks small alone while the cumulative loss of grazing and calving land is decisive; developers state that mitigation corridors and compensation address impacts. Cumulative-effects assessment exists precisely because project-by-project geography misses this pattern, in the Arctic as elsewhere.",
+     "body": "Oil and gas fields in Alaska, the Russian Yamal Peninsula and the Barents Sea, nickel at Norilsk, iron ore at Kiruna (Giron) in Sápmi, and mines across Canada's North tie Arctic places to world energy and metal markets. Projects bring jobs, royalties and infrastructure, and also pollution risk, housing pressure, and disturbance to reindeer pasture, hunting and fishing. Land-claims agreements — such as the Inuvialuit Final Agreement, the Nunavut Agreement and other Inuit land-claims agreements in Inuit Nunangat in Canada and Alaska Native corporations, created as institutions under the Alaska Native Claims Settlement Act of 1971 rather than as tribal governments — structure who must be consulted and who shares benefits.\n\nIndigenous organisations, as Permanent Participants in the Arctic Council, state that development requires free, prior and informed consent; governments and companies state their own consultation and benefit frameworks. Both positions are reported as held. Reindeer herding shows the land-use stakes concretely: pasture fragmentation by mines, roads and wind farms in Sápmi, and industrial development on Yamal, compress migration routes that herders have used for generations. Herders state that each project looks small alone while the cumulative loss of grazing and calving land is decisive; developers state that mitigation corridors and compensation address impacts. Cumulative-effects assessment exists precisely because project-by-project geography misses this pattern, in the Arctic as elsewhere.",
      "sourceRefs": [
       "arctic-council",
       "ipcc-ar6-polar-2022"
@@ -59,7 +61,7 @@
     },
     {
      "heading": "Towns, services and climate adaptation",
-     "body": "Arctic towns such as Nuuk, Tromsø (Romsa), Rovaniemi, Yakutsk, Murmansk, Yellowknife (Sǫ̀mbak'è) and Utqiaġvik (Barrow) concentrate hospitals, schools, ports and administration for vast hinterlands. Many smaller communities depend on seasonal sealift, winter ice roads or expensive air freight, so food and fuel prices are high and housing shortages acute. Thawing permafrost, coastal erosion and changing ice force adaptation: relocating buildings, protecting shorelines, redesigning foundations, and in some Alaskan villages debating whole-community relocation. Adaptation that ignores Indigenous knowledge of ice, weather and animal movement fails locally even when engineering is sound. Education and language geography shape whether young people can stay: boarding schools historically removed Indigenous children from families and languages, and current policy debates concern local schooling, Indigenous-language instruction and university access in Nuuk, Tromsø (Romsa), Yakutsk and Anchorage. A town that keeps its school, clinic and language programme retains families; one that loses them exports its youth. Service geography is therefore cultural survival geography, not only logistics.",
+     "body": "Arctic towns such as Nuuk, Tromsø (Romsa), Rovaniemi, Yakutsk, Murmansk, Yellowknife (Sǫ̀mbak'è) and Utqiaġvik (Barrow) concentrate hospitals, schools, ports and administration for vast hinterlands. Many smaller communities depend on seasonal sealift, winter ice roads or expensive air freight, so food and fuel prices are high and housing shortages acute. Thawing permafrost, coastal erosion and changing ice force adaptation: relocating buildings, protecting shorelines, redesigning foundations, and in some Alaskan villages debating whole-community relocation. Adaptation that ignores Indigenous knowledge of ice, weather and animal movement fails locally even when engineering is sound.\n\nEducation and language geography shape whether young people can stay: boarding schools historically removed Indigenous children from families and languages, and current policy debates concern local schooling, Indigenous-language instruction and university access in Nuuk, Tromsø (Romsa), Yakutsk and Anchorage. A town that keeps its school, clinic and language programme retains families; one that loses them exports its youth. Service geography is therefore cultural survival geography, not only logistics.",
      "sourceRefs": [
       "ipcc-ar6-polar-2022",
       "arctic-council"
@@ -128,14 +130,14 @@
      "term": "Destinational shipping",
      "definition": "Voyages serving Arctic ports, mines and communities, as distinct from trans-Arctic through-transit.",
      "sourceRefs": [
-      "arctic-council"
+      "nijman-2020"
      ]
     }
    ],
    "maps": [
     {
      "id": "arctic-homelands-states",
-     "title": "The Arctic: eight states and Indigenous homelands around an ocean (locator and chart)",
+     "title": "Arctic states: Arctic population (locator and chart)",
      "kind": "locator",
      "highlightRegions": [
       "Canada",
@@ -151,23 +153,25 @@
       {
        "label": "Arctic population (approx.)",
        "value": 4,
-       "unit": "million people (common definition)"
+       "unit": "million people (common definition)",
+       "sourceRef": "arctic-council"
       }
      ],
-     "claim": "An ocean ringed by Indigenous homelands and eight states; development and routes sit inside those homelands.",
+     "claim": "Highlighted states locate the places named in the title; charted values are Arctic population. Context from the text, not drawn: An ocean ringed by Indigenous homelands and eight states; development and routes sit inside those homelands.",
      "sourceRef": "arctic-council",
-     "dataSource": "Natural Earth 5.2.0 1:10m Admin-0 (ISO/ADM0_A3 join, point markers for small states); United Nations presentation governs where it differs from the Natural Earth default; contested presentation in boundary note) for boundaries and highlight. Thematic/chart data: chart values as cited; highlight is locator only and implies no uniform value across highlighted countries. Render fallback: any highlightRegions name with no match in Natural Earth 5.2.0 1:10m Admin-0 (ISO/ADM0_A3 join, point markers for small states). Highlighted places whose polygons render under about 10 px across (Iceland) are drawn as a point marker with a direct label, plus an inset where markers would collide; the label, not colour alone, carries the identification.",
-     "license": "Geometry: Natural Earth 5.2.0 1:10m Admin-0, public domain; Data (arctic-council): cited source values redrawn as facts with citation; no figure or text reproduced; no figure, text or geometry from this source is reproduced; cited values are redrawn as facts with attribution.",
-     "attribution": "Made with Natural Earth (public domain). Data: Arctic Council (2024) Arctic Council member states, Permanent Participants and Arctic definitions resources. Boundaries and names do not imply endorsement.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Plotted values: Arctic Council, member states, Permanent Participants and chairmanship pages. Stated values in chart note: National Snow and Ice Data Center (NSIDC) (2024) Arctic Sea Ice News and Analysis; sea-ice index.",
+     "license": "Geometry: Natural Earth 110m Admin 0 Countries, public domain; Data (arctic-council): values cited as facts with attribution; Data (nsidc-sea-ice): values cited as facts with attribution; no figure, text or geometry reproduced.",
+     "attribution": "Made with Natural Earth (public domain). Data: Arctic Council, member states, Permanent Participants and chairmanship pages.; National Snow and Ice Data Center (NSIDC) (2024) Arctic Sea Ice News and Analysis; sea-ice index.. Boundaries and names do not imply endorsement.",
      "projection": "North Pole azimuthal equal-area",
-     "normalization": "Population depends on Arctic definition used; ice trend is September extent. No thematic layer is drawn; the values named here are charted or stated in the chart note only.",
-     "classBreaks": "None - locator plus chart; no thematic classes, flow arrows, elevation shading or proportional symbols are drawn in this figure.",
-     "boundaryNote": "United Nations presentation with Natural Earth geometry (version 5.2.0, 1:10m Admin-0, joined by ISO/ADM0_A3 code; small states by labelled point markers). Taiwan is labelled Taiwan as a stated exception to United Nations statistical naming. Dashed-plus-hatched means contested status, dash-dot means a line of control, and dotted means an attributed claim; none is a surveyed boundary. Overrides dated 31 December 2026 cover Western Sahara, Somaliland, Palestine, Kosovo, Cyprus, Kashmir, Crimea and the four 2022-claimed Ukrainian oblasts, and Antarctic claim sectors are not drawn. Positions are attributed in prose and imply no endorsement of legal status.",
+     "normalization": "Population depends on Arctic definition used; ice trend is September extent. Single labelled value: no comparison series is charted, so read the label and do not read bar length as a comparison. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and the chart shows labelled values only.",
+     "classBreaks": "None — no classified quantitative variable",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "arctic-council",
+      "nsidc-sea-ice",
       "natural-earth"
      ],
-     "renderFallback": "Highlighted areas are matched by ISO 3166-1 alpha-3 / Natural Earth ADM0_A3 code against Natural Earth 5.2.0 1:10m Admin-0 countries and map units; display names are labels only. States too small to read as polygons, and French Guiana as a department of France, are shown by labelled point markers so no highlighted place is silently dropped.",
+     "renderFallback": "Highlighted places resolve against the Natural Earth 110m Admin 0 basemap (small highlighted states are shown by labelled point markers, not country polygons); display names are labels only. A highlighted place too small to read as a polygon is shown by a labelled point marker so it is not silently dropped. Point markers are labels on the basemap, not a separate point dataset, and no separate point layer is used or licensed.",
      "highlightDisplayNames": {
       "Canada": "Canada",
       "United States of America": "United States",
@@ -178,12 +182,12 @@
       "Finland": "Finland",
       "Iceland": "Iceland"
      },
-     "altText": "The Arctic: eight states and Indigenous homelands around an ocean. Highlighted: Canada, United States, Russia, Greenland (Kingdom of Denmark), Norway, Sweden, Finland, Iceland. Chart values — Arctic population (approx.) 4 million people (common definition). Claim: An ocean ringed by Indigenous homelands and eight states; development and routes sit inside those homelands. Direct labels, not colour alone, identify highlighted places. Values in different units are stated in the chart note, not plotted on a common scale. Chart note values: Also stated (not plotted on the chart scale, different units): September sea-ice decline (approx.) 13 percent per decade, satellite record.",
-     "chartNote": "Also stated (not plotted on the chart scale, different units): September sea-ice decline (approx.) 13 percent per decade, satellite record."
+     "altText": "Arctic states: Arctic population (locator and chart). Highlighted: Canada, United States, Russia, Greenland (Kingdom of Denmark), Norway, Sweden, Finland, Iceland. Chart values — Arctic population (approx.) 4 million people (common definition). Claim: Highlighted states locate the places named in the title; charted values are Arctic population. Context from the text, not drawn: An ocean ringed by Indigenous homelands and eight states; development and routes sit inside those homelands. Chart note: Also stated (not plotted on the chart scale, different units): September sea-ice decline (approx.) 13 percent per decade, satellite record (source: nsidc-sea-ice). Direct labels, not colour alone, identify highlighted places.",
+     "chartNote": "Also stated (not plotted on the chart scale, different units): September sea-ice decline (approx.) 13 percent per decade, satellite record (source: nsidc-sea-ice)."
     },
     {
      "id": "arctic-routes-shelf",
-     "title": "Shipping routes and continental-shelf submissions, positions attributed (locator and chart)",
+     "title": "Arctic states: Northern Sea Route length and Panama Canal comparator (locator and chart)",
      "kind": "locator",
      "highlightRegions": [
       "Canada",
@@ -196,23 +200,31 @@
       {
        "label": "Northern Sea Route length (approx.)",
        "value": 5600,
-       "unit": "km along Russian coast"
+       "unit": "km along Russian coast",
+       "sourceRef": "nijman-2020"
+      },
+      {
+       "label": "Panama Canal length (approx., comparator)",
+       "value": 80,
+       "unit": "km",
+       "sourceRef": "nijman-2020"
       }
      ],
      "claim": "Route and shelf-submission positions are described in prose; no route paths or shelf-submission geometry are drawn, and the chart states Northern Sea Route length only.",
-     "sourceRef": "unclos-clcs",
-     "dataSource": "Natural Earth 5.2.0 1:10m Admin-0 (ISO/ADM0_A3 join, point markers for small states); United Nations presentation governs where it differs from the Natural Earth default; contested presentation in boundary note) for boundaries and highlight. Thematic/chart data: chart values as cited; highlight is locator only and implies no uniform value across highlighted countries. Render fallback: any highlightRegions name with no match in Natural Earth 5.2.0 1:10m Admin-0 (ISO/ADM0_A3 join, point markers for small states). Highlighted places whose polygons render under about 10 px across are drawn as a point marker with a direct label, plus an inset where markers would collide; the label, not colour alone, carries the identification. Rendered figure: locator highlight plus chart only — no flow lines or line widths are drawn from these inputs; any thematic layer named here is a specification for a future joined dataset, not what the figure shows.",
-     "license": "Geometry: Natural Earth 5.2.0 1:10m Admin-0, public domain; Data (unclos-clcs): cited source values redrawn as facts with citation; no figure or text reproduced; no figure, text or geometry from this source is reproduced; cited values are redrawn as facts with attribution.",
-     "attribution": "Made with Natural Earth (public domain). Data: United Nations (1982) Convention on the Law of the Sea; Commission on the Limits of the Continental Shelf submission records. Boundaries and names do not imply endorsement.",
+     "sourceRef": "nijman-2020",
+     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Plotted values: Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
+     "license": "Geometry: Natural Earth 110m Admin 0 Countries, public domain; Data (nijman-2020): values cited as facts with attribution.",
+     "attribution": "Made with Natural Earth (public domain). Data: Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.. Boundaries and names do not imply endorsement.",
      "projection": "North Pole azimuthal equal-area",
-     "normalization": "Route length is an approximate along-coast distance; no shipping volumes, route widths or shelf areas are plotted.",
-     "classBreaks": "None - locator plus chart; no flow arrows, hazard classes, maritime boundaries, ferry routes, elevation shading or protected-area classes are drawn in this figure.",
-     "boundaryNote": "United Nations presentation with Natural Earth geometry (version 5.2.0, 1:10m Admin-0, joined by ISO/ADM0_A3 code; small states by labelled point markers). Taiwan is labelled Taiwan as a stated exception to United Nations statistical naming. Dashed-plus-hatched means contested status, dash-dot means a line of control, and dotted means an attributed claim; none is a surveyed boundary. Overrides dated 31 December 2026 cover Western Sahara, Somaliland, Palestine, Kosovo, Cyprus, Kashmir, Crimea and the four 2022-claimed Ukrainian oblasts, and Antarctic claim sectors are not drawn. Positions are attributed in prose and imply no endorsement of legal status.",
+     "normalization": "Route length is an approximate along-coast distance; no shipping volumes, route widths or shelf areas are plotted. Values differ by more than an order of magnitude, so read labels, not bar lengths. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and the chart shows labelled values only.",
+     "classBreaks": "None — no classified quantitative variable",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
-      "unclos-clcs",
-      "natural-earth"
+      "nijman-2020",
+      "natural-earth",
+      "unclos-clcs"
      ],
-     "renderFallback": "Highlighted areas are matched by ISO 3166-1 alpha-3 / Natural Earth ADM0_A3 code against Natural Earth 5.2.0 1:10m Admin-0 countries and map units; display names are labels only. States too small to read as polygons, and French Guiana as a department of France, are shown by labelled point markers so no highlighted place is silently dropped.",
+     "renderFallback": "Highlighted places resolve against the Natural Earth 110m Admin 0 basemap (small highlighted states are shown by labelled point markers, not country polygons); display names are labels only. A highlighted place too small to read as a polygon is shown by a labelled point marker so it is not silently dropped. Point markers are labels on the basemap, not a separate point dataset, and no separate point layer is used or licensed.",
      "highlightDisplayNames": {
       "Canada": "Canada",
       "Russia": "Russia",
@@ -220,7 +232,7 @@
       "Norway": "Norway",
       "United States of America": "United States"
      },
-     "altText": "Shipping routes and continental-shelf submissions, positions attributed. Highlighted: Canada, Russia, Greenland (Kingdom of Denmark), Norway, United States. Chart values — Northern Sea Route length (approx.) 5600 km along Russian coast. Claim: Route and shelf-submission positions are described in prose; no route paths or shelf-submission geometry are drawn, and the chart states Northern Sea Route length only. Direct labels, not colour alone, identify highlighted places."
+     "altText": "Arctic states: Northern Sea Route length and Panama Canal comparator (locator and chart). Highlighted: Canada, Russia, Greenland (Kingdom of Denmark), Norway, United States. Chart values — Northern Sea Route length (approx.) 5600 km along Russian coast; Panama Canal length (approx., comparator) 80 km. Claim: Route and shelf-submission positions are described in prose; no route paths or shelf-submission geometry are drawn, and the chart states Northern Sea Route length only. Direct labels, not colour alone, identify highlighted places."
     }
    ],
    "cards": [
@@ -277,7 +289,7 @@
      "front": "What is meant by destinational shipping?",
      "back": "Voyages serving Arctic ports, mines and communities, as distinct from trans-Arctic through-transit.",
      "sourceRefs": [
-      "arctic-council"
+      "nijman-2020"
      ]
     },
     {
@@ -301,30 +313,31 @@
     {
      "question": "Canada's stated position on the Northwest Passage is that its waters are:",
      "options": [
-      "High seas beyond any coastal state jurisdiction",
+      "Canadian internal waters under Canadian sovereignty",
+      "High seas beyond any coastal state jurisdiction or claim",
       "An international strait open to all foreign shipping",
-      "Jointly administered with Denmark and Greenland",
-      "Canadian internal waters under Canadian sovereignty"
+      "Jointly administered with Denmark and Greenland authorities"
      ],
-     "answerIndex": 3,
+     "answerIndex": 0,
      "explanation": "Canada states internal waters; the US and EU state international strait.",
-     "claimRef": "nw-passage-canada",
+     "claimRef": "shipping-routes-and-attributed-sovereignty-positions",
      "mapRef": null,
      "sourceRefs": [
-      "nijman-2020"
+      "nijman-2020",
+      "canada-us-northwest-passage"
      ]
     },
     {
      "question": "Arctic amplification means the Arctic is warming:",
      "options": [
       "At exactly the same rate as the global average",
-      "Only in winter, with summers cooling overall",
-      "More slowly than tropical oceans in recent decades",
-      "Several times faster than the global average rate"
+      "Only in winter, with summers cooling",
+      "Several times faster than the global average rate",
+      "More slowly than tropical oceans in recent decades"
      ],
-     "answerIndex": 3,
+     "answerIndex": 2,
      "explanation": "Feedbacks amplify Arctic warming above the global mean.",
-     "claimRef": "amplification",
+     "claimRef": "sea-ice-loss-and-arctic-amplification",
      "mapRef": null,
      "sourceRefs": [
       "serreze-barry-2011"
@@ -340,7 +353,7 @@
      ],
      "answerIndex": 2,
      "explanation": "Extent declines; ice is also younger and thinner.",
-     "claimRef": "sea-ice-trend",
+     "claimRef": "sea-ice-loss-and-arctic-amplification",
      "mapRef": "arctic-homelands-states",
      "sourceRefs": [
       "nsidc-sea-ice"
@@ -349,14 +362,14 @@
     {
      "question": "Extended continental shelf submissions to the CLCS:",
      "options": [
-      "Are assessed by the Commission; they do not award sovereignty",
       "Are decided by Arctic Council majority vote",
+      "Are assessed by the Commission; they do not award sovereignty",
       "Grant the submitting state ownership of the North Pole",
-      "Convert high seas water into territorial sea automatically by law"
+      "Convert high seas into territorial sea automatically"
      ],
-     "answerIndex": 0,
+     "answerIndex": 1,
      "explanation": "The Commission assesses evidence; overlaps need negotiation.",
-     "claimRef": "clcs-role",
+     "claimRef": "continental-shelves-and-the-seabed",
      "mapRef": null,
      "sourceRefs": [
       "unclos-clcs"
@@ -366,13 +379,13 @@
      "question": "Sápmi is the homeland of:",
      "options": [
       "Alaska Native peoples of the North Slope",
-      "Sámi people across four northern states",
       "Inuit communities in Canada and Greenland",
-      "Russian settlers in the Yamal Peninsula"
+      "Russian settlers in the Yamal Peninsula",
+      "Sámi people across four northern states"
      ],
-     "answerIndex": 1,
+     "answerIndex": 3,
      "explanation": "Sápmi spans Norway, Sweden, Finland and Kola, Russia.",
-     "claimRef": "sapmi",
+     "claimRef": "an-ocean-eight-states-many-homelands",
      "mapRef": null,
      "sourceRefs": [
       "arctic-council"
@@ -382,13 +395,13 @@
      "question": "Most Arctic shipping today is:",
      "options": [
       "Cruise traffic through the central Arctic Ocean",
+      "Destinational, serving mines, ports and communities",
       "Container transit replacing the Suez Canal shipping route",
-      "Fishing fleets operating beyond all EEZ limits",
-      "Destinational, serving mines, ports and communities"
+      "Fishing fleets operating beyond all EEZ limits"
      ],
-     "answerIndex": 3,
+     "answerIndex": 1,
      "explanation": "Through-transit remains small; local service dominates.",
-     "claimRef": "destinational",
+     "claimRef": "shipping-routes-and-attributed-sovereignty-positions",
      "mapRef": null,
      "sourceRefs": [
       "nijman-2020"
@@ -404,26 +417,27 @@
      ],
      "answerIndex": 0,
      "explanation": "Thaw destabilises ground under infrastructure.",
-     "claimRef": "permafrost",
+     "claimRef": "sea-ice-loss-and-arctic-amplification",
      "mapRef": null,
      "sourceRefs": [
       "ipcc-ar6-polar-2022"
      ]
     },
     {
-     "question": "The 2022 Hans Island (Tartupaluk) agreement:",
+     "question": "Hans Island (Tartupaluk) lies between:",
      "options": [
-      "Placed the island under Arctic Council administration",
-      "Divided the island between Canada and Denmark",
-      "Awarded the island wholly to Greenland authorities",
-      "Transferred the island to Inuit Nunangat governance"
+      "Alaska and the Russian Far East across the Bering Strait",
+      "Norway and Russia in the Barents Sea",
+      "Iceland and Greenland in the Denmark Strait",
+      "Canada and Greenland, in the Nares Strait"
      ],
-     "answerIndex": 1,
-     "explanation": "Canada and Denmark resolved the boundary across the island.",
-     "claimRef": "hans-island",
+     "answerIndex": 3,
+     "explanation": "Hans Island (Tartupaluk) sits in the Nares Strait between Ellesmere Island, Canada, and Greenland.",
+     "claimRef": "shipping-routes-and-attributed-sovereignty-positions",
      "mapRef": null,
      "sourceRefs": [
-      "nijman-2020"
+      "nijman-2020",
+      "canada-denmark-hans-2022"
      ]
     }
    ],
@@ -453,16 +467,10 @@
    ],
    "sources": [
     {
-     "id": "un-wpp-2024",
-     "citation": "United Nations Department of Economic and Social Affairs, Population Division (2024) World Population Prospects 2024.",
-     "locator": "National population estimates only; city figures come from World Urbanization Prospects 2025. CC BY 3.0 IGO. https://population.un.org/wpp/",
-     "vintage": "2024 edition; 2024 national estimates as labelled"
-    },
-    {
      "id": "nijman-2020",
      "citation": "Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
-     "locator": "Pacific and polar realm chapters; region framework",
-     "vintage": "2020 edition; values as published for the stated year"
+     "locator": "Pacific and polar realm chapters; region framework; general regional context only, not post-2020 events or current statistics (no chapter or page locator is recorded)",
+     "vintage": "2020 edition"
     },
     {
      "id": "ipcc-ar6-polar-2022",
@@ -498,20 +506,32 @@
      "id": "arctic-council-pause",
      "citation": "Arctic Council, statements on pausing and gradually resuming work, March 2022 – February 2024.",
      "locator": "Official meetings paused in March 2022 after Russia’s full-scale invasion of Ukraine; working-group meetings resumed virtually by consensus in 2024 with all eight Arctic states and Permanent Participants, while political-level meetings remained disrupted. Chair passed from Norway (2023–2025) to the Kingdom of Denmark (2025–2027), with Greenland in a leading role.",
-     "vintage": "As of 2025"
+     "vintage": "Statements March 2022–February 2024; chairmanship 2025–2027"
     },
     {
      "id": "natural-earth",
-     "citation": "Natural Earth (2022) Natural Earth vector data, version 5.2.0, 1:10m Admin-0 countries and map units, with 1:110m for small-scale context.",
-     "locator": "De facto country geometry joined by ISO 3166-1 alpha-3 / Natural Earth ADM0_A3 code, not display name; small states also shown by labelled point markers. Public domain. https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
-     "vintage": "Version 5.2.0 (2 June 2022); geometry is de facto and does not settle contested status",
-     "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/"
+     "citation": "Natural Earth. Natural Earth 110m Admin 0 Countries (public domain).",
+     "locator": "110m Admin 0 Countries country polygons; small states absent from the polygons are shown as labelled point markers. Boundaries and names do not imply endorsement. https://www.naturalearthdata.com/",
+     "vintage": "110m Admin 0 Countries; de facto geometry, not a settlement of contested status",
+     "url": "https://www.naturalearthdata.com/"
     },
     {
      "id": "greenland-statements-2025",
      "citation": "Government of Greenland and Government of Denmark statements on Greenland's future (2025); statements by the President of the United States on acquiring Greenland (2025).",
      "locator": "Acquisition statements and Greenlandic/Danish rejection, as stated by each holder",
-     "vintage": "2025"
+     "vintage": "Statements in 2025; no specific dated statement is cited in this record"
+    },
+    {
+     "id": "canada-denmark-hans-2022",
+     "citation": "Government of Canada and Government of the Kingdom of Denmark (2022) agreement on Hans Island (Tartupaluk) and the maritime boundary.",
+     "locator": "Division of Hans Island (Tartupaluk) between Nunavut and Greenland.",
+     "vintage": "Signed 14 June 2022"
+    },
+    {
+     "id": "canada-us-northwest-passage",
+     "citation": "Government of Canada and United States Department of State, stated positions on the Northwest Passage.",
+     "locator": "Canada states the waters of its Arctic archipelago, including the Northwest Passage, are internal waters; the United States regards the passage as an international strait.",
+     "vintage": "Positions as stated by each government; no dated document is cited in this record"
     }
    ],
    "lecture": {
@@ -586,7 +606,7 @@
        "bullets": [
         "Geographers define the Arctic by the Arctic Circle, by tree line, or by July temperature; the Arctic Council's eight member states are Canada, Denmark (for Greenland and the Faroe Islands), Finland, Iceland, Norway, Russia, Sweden and the United States.",
         "Indigenous peoples hold distinct homelands and rights within these states: Inuit Nunangat in Canada — the Inuit homeland comprising the Inuvialuit Settlement Region, Nunavut, Nunavik and Nunatsiavut land-claim regions, of which Nunavut is also a territory — Kalaallit Nunaat with self-government in Greenland, Sápmi for Sámi across four states, Alaska Native corporation lands (corporations created under the Alaska Native Claims Settlement Act of 1971, distinct from tribal governments) and tribal lands, and Indigenous territories across Siberia from Yamalo-Nenets to Chukotka.",
-        "Settler towns, mines and military bases sit inside these homelands, so development questions are also questions of consent, language and land claims agreements.."
+        "Settler towns, mines and military bases sit inside these homelands, so development questions are also questions of consent, language and land claims agreements."
        ]
       },
       {
@@ -601,7 +621,7 @@
        "heading": "Shipping routes and attributed sovereignty positions",
        "bullets": [
         "Retreating ice lengthens navigable seasons on the Northern Sea Route along Russia's coast and the Northwest Passage through Canada's Arctic Archipelago, though ice, darkness, shallow channels, few ports and rescue capacity still constrain traffic, and most voyages remain destinational — serving mines and communities — rather than trans-Arctic container shipping.",
-        "Positions differ and are attributed here as held: Canada states the Northwest Passage waters are its internal waters; the United States and European Union state it is an international strait.",
+        "Positions differ and are attributed here as held: Canada states the Northwest Passage waters are its internal waters; the United States states it is an international strait.",
         "Russia regulates the Northern Sea Route as a national transport artery with icebreaker escort and permits; other states question aspects of that regime under the law of the sea."
        ]
       },
@@ -618,7 +638,7 @@
        "bullets": [
         "Oil and gas fields in Alaska, the Russian Yamal Peninsula and the Barents Sea, nickel at Norilsk, iron ore at Kiruna (Giron) in Sápmi, and mines across Canada's North tie Arctic places to world energy and metal markets.",
         "Projects bring jobs, royalties and infrastructure, and also pollution risk, housing pressure, and disturbance to reindeer pasture, hunting and fishing.",
-        "Land-claims agreements — such as the Inuvialuit, Nunavut and Inuit Nunangat arrangements in Canada and Alaska Native corporations, created as institutions under the Alaska Native Claims Settlement Act of 1971 rather than as tribal governments — structure who must be consulted and who shares benefits."
+        "Land-claims agreements — such as the Inuvialuit Final Agreement, the Nunavut Agreement and other Inuit land-claims agreements in Inuit Nunangat in Canada and Alaska Native corporations, created as institutions under the Alaska Native Claims Settlement Act of 1971 rather than as tribal governments — structure who must be consulted and who shares benefits."
        ]
       },
       {
@@ -661,7 +681,8 @@
    "hoursNormal": 4,
    "hoursAccelerated": 2.6,
    "code": null,
-   "codeReason": "Regional synthesis unit: assessment is map reading, comparison and rubric-judged explanation; code is taught in the GIS and spatial-data sections and applied here through rendered maps and chart data."
+   "codeReason": "Regional synthesis unit: assessment is map reading, comparison and rubric-judged explanation; code is taught in the GIS and spatial-data sections and applied here through rendered maps and chart data.",
+   "_f": "/home/hatch/workspace/geography-site/content/28-oceans-polar.json"
   },
   {
    "id": "antarctica-southern-ocean-ice-sheet-stations-treaty",
@@ -672,7 +693,7 @@
    "study": [
     {
      "heading": "Ice sheet, ice shelves and sea level",
-     "body": "The Antarctic ice sheet covers about 14 million km² and averages more than two kilometres thick, holding ice equivalent to roughly 58 metres of global sea level. Snow accumulates inland and flows outward through glaciers and ice streams to floating ice shelves, which buttress the grounded ice behind them. Where warm ocean water thins shelves — notably in West Antarctica's Amundsen Sea sector, including Thwaites Glacier — grounded ice can retreat faster. Satellite gravimetry and altimetry assessed by the IMBIE consortium show Antarctica losing mass overall in recent decades, with East Antarctica nearer balance and West Antarctica and the Peninsula losing most. Small fractional changes matter globally because the reservoir is so large. The Antarctic Peninsula shows change in miniature: rapid warming in the late twentieth century, ice-shelf collapses such as Larsen B in 2002, glacier acceleration behind lost shelves, and expanding moss and penguin colonies on newly exposed ground. East Antarctica, colder and higher, changes more slowly, which is why continental averages mislead. Regional detail — which basin, which shelf, which ocean current — is the scientifically and politically relevant scale for sea-level projections used by coastal planners worldwide.",
+     "body": "The Antarctic ice sheet covers about 14 million km² and averages more than two kilometres thick, holding ice equivalent to roughly 58 metres of global sea level. Snow accumulates inland and flows outward through glaciers and ice streams to floating ice shelves, which buttress the grounded ice behind them. Where warm ocean water thins shelves — notably in West Antarctica's Amundsen Sea sector, including Thwaites Glacier — grounded ice can retreat faster. Satellite gravimetry and altimetry assessed by the IMBIE consortium show Antarctica losing mass overall in recent decades, with East Antarctica nearer balance and West Antarctica and the Peninsula losing most.\n\nSmall fractional changes matter globally because the reservoir is so large. The Antarctic Peninsula shows change in miniature: rapid warming in the late twentieth century, ice-shelf collapses such as Larsen B in 2002, glacier acceleration behind lost shelves, and expanding moss and penguin colonies on newly exposed ground. East Antarctica, colder and higher, changes more slowly, which is why continental averages mislead. Regional detail — which basin, which shelf, which ocean current — is the scientifically and politically relevant scale for sea-level projections used by coastal planners worldwide.",
      "sourceRefs": [
       "imbie-2018",
       "ipcc-ar6-polar-2022"
@@ -688,7 +709,7 @@
     },
     {
      "heading": "Stations, logistics and who is present",
-     "body": "About seventy research stations, roughly forty year-round, are operated by around thirty countries, concentrated on the Antarctic Peninsula and coastal oases where ships can reach and rock is exposed. The South Pole station sits on the high plateau; others, such as McMurdo (United States), Rothera (United Kingdom), Syowa (Japan), Bharati (India), Zhongshan (China) and Princess Elisabeth (Belgium), anchor national programmes. Presence is logistical geography: icebreakers, ski-equipped aircraft, fuel depots and summer-only traverses determine what science is possible, and winter populations shrink to caretaker crews. Station placement also signals political presence within the treaty system, which all parties understand even though claim positions are frozen. Environmental management at stations is now strict: waste is removed, fuel handling is contained, and introduced species are screened through cargo and clothing checks, because a single invasive insect or seed can establish in ice-free oases. Historic huts from the heroic age are protected as heritage sites. The station footprint is small against the continent, yet concentrated exactly where wildlife and exposed ground are, so impact assessment focuses on those coastal oases rather than continental averages.",
+     "body": "About seventy research stations, roughly forty year-round, are operated by around thirty countries, concentrated on the Antarctic Peninsula and coastal oases where ships can reach and rock is exposed. The South Pole station sits on the high plateau; others, such as McMurdo (United States), Rothera (United Kingdom), Syowa (Japan), Bharati (India), Zhongshan (China) and Princess Elisabeth (Belgium), anchor national programmes. Presence is logistical geography: icebreakers, ski-equipped aircraft, fuel depots and summer-only traverses determine what science is possible, and winter populations shrink to caretaker crews. Station placement also signals political presence within the treaty system, which all parties understand even though claim positions are frozen.\n\nEnvironmental management at stations is now strict: waste is removed, fuel handling is contained, and introduced species are screened through cargo and clothing checks, because a single invasive insect or seed can establish in ice-free oases. Historic huts from the heroic age are protected as heritage sites. The station footprint is small against the continent, yet concentrated exactly where wildlife and exposed ground are, so impact assessment focuses on those coastal oases rather than continental averages.",
      "sourceRefs": [
       "ats-secretariat",
       "nijman-2020"
@@ -704,7 +725,7 @@
     },
     {
      "heading": "Tourism, bioprospecting and new pressures",
-     "body": "Ship-based tourism, mostly to the Peninsula from Ushuaia (Argentina) and Punta Arenas (Chile), brings tens of thousands of visitors in summer seasons, regulated by treaty guidelines and industry association rules on landings, wildlife distances and biosecurity. Interest in genetic resources from Antarctic organisms, station expansion, and climate-driven ecosystem change add governance questions the treaty system handles by consensus among consultative parties, which can be slow. None of this creates permanent settlement or sovereignty; the continent's human geography remains rotating crews, visitors and the logistics chains that sustain them. Scientific cooperation itself is a geographic system: ice-core drilling, subglacial lake sampling, telescope arrays at the Pole and ocean moorings require shared logistics across national programmes, and data are exchanged under treaty norms. When political relations elsewhere deteriorate, Antarctic cooperation has historically continued, which parties cite as evidence for the treaty's value. The continent thus functions as a test of whether governance by consensus and inspection can hold where sovereignty is deliberately left unresolved.",
+     "body": "Ship-based tourism, mostly to the Peninsula from Ushuaia (Argentina) and Punta Arenas (Chile), brings tens of thousands of visitors in summer seasons, regulated by treaty guidelines and industry association rules on landings, wildlife distances and biosecurity. Interest in genetic resources from Antarctic organisms, station expansion, and climate-driven ecosystem change add governance questions the treaty system handles by consensus among consultative parties, which can be slow. None of this creates permanent settlement or sovereignty; the continent's human geography remains rotating crews, visitors and the logistics chains that sustain them.\n\nScientific cooperation itself is a geographic system: ice-core drilling, subglacial lake sampling, telescope arrays at the Pole and ocean moorings require shared logistics across national programmes, and data are exchanged under treaty norms. When political relations elsewhere deteriorate, Antarctic cooperation has historically continued, which parties cite as evidence for the treaty's value. The continent thus functions as a test of whether governance by consensus and inspection can hold where sovereignty is deliberately left unresolved.",
      "sourceRefs": [
       "ats-secretariat",
       "ipcc-ar6-polar-2022"
@@ -712,7 +733,7 @@
     },
     {
      "heading": "Comparing the poles",
-     "body": "The Arctic and Antarctic invert each other. The Arctic is an ocean surrounded by inhabited continents and Indigenous homelands under eight sovereign states; Antarctica is a continent surrounded by ocean, with no Indigenous or permanent population, governed by treaty with prior claim positions preserved. Compare like with like: Arctic Ocean sea ice with Southern Ocean sea ice, which expands and contracts seasonally around Antarctica, and the Greenland ice sheet with the Antarctic ice sheet, the two land-ice reservoirs whose loss raises sea level. Greenland’s ice sheet, about 7 metres of sea-level equivalent against Antarctica’s roughly 58 metres, was contributing more to sea-level rise than Antarctica in the IPCC ocean-and-cryosphere assessment, though Antarctica could become the larger contributor by 2100 under rapid retreat. Arctic sea-ice loss opens routes through homelands; land-ice loss at both poles raises sea level for distant coasts. Confusing the two — polar bears in Antarctica, penguins at the North Pole, treaty rules in the Arctic — is the classic error this comparison prevents.",
+     "body": "The Arctic and Antarctic invert each other. The Arctic is an ocean surrounded by inhabited continents and Indigenous homelands under eight sovereign states; Antarctica is a continent surrounded by ocean, with no Indigenous or permanent population, governed by treaty with prior claim positions preserved. Compare like with like: Arctic Ocean sea ice with Southern Ocean sea ice, which expands and contracts seasonally around Antarctica, and the Greenland ice sheet with the Antarctic ice sheet, the two land-ice reservoirs whose loss raises sea level.\n\nGreenland’s ice sheet, about 7 metres of sea-level equivalent against Antarctica’s roughly 58 metres, was contributing more to sea-level rise than Antarctica in the IPCC ocean-and-cryosphere assessment, though Antarctica could become the larger contributor by 2100 under rapid retreat. Arctic sea-ice loss opens routes through homelands; land-ice loss at both poles raises sea level for distant coasts. Confusing the two — polar bears in Antarctica, penguins at the North Pole, treaty rules in the Arctic — is the classic error this comparison prevents.",
      "sourceRefs": [
       "ipcc-srocc",
       "ipcc-ar6-polar-2022",
@@ -789,7 +810,7 @@
    "maps": [
     {
      "id": "antarctica-stations-claims",
-     "title": "Antarctica and the Southern Ocean (locator and chart)",
+     "title": "Antarctica: ice sheet area and Canada comparator (locator and chart)",
      "kind": "locator",
      "highlightRegions": [
       "Antarctica"
@@ -798,32 +819,41 @@
       {
        "label": "Ice sheet area (approx.)",
        "value": 14,
-       "unit": "million km2"
+       "unit": "million km2",
+       "sourceRef": "imbie-2018"
+      },
+      {
+       "label": "Canada land area (approx., comparator)",
+       "value": 9.98,
+       "unit": "million km2",
+       "sourceRef": "nijman-2020"
       }
      ],
      "claim": "Stations concentrate on coasts and the Peninsula as described in prose; no station coordinates or territorial-claim sectors are drawn in this figure.",
-     "sourceRef": "ats-secretariat",
-     "dataSource": "Natural Earth 5.2.0 1:10m Admin-0 (ISO/ADM0_A3 join, point markers for small states); United Nations presentation governs where it differs from the Natural Earth default; contested presentation in boundary note) for boundaries and highlight. Thematic/chart data: chart values as cited; highlight is locator only and implies no uniform value across highlighted countries. Render fallback: any highlightRegions name with no match in Natural Earth 5.2.0 1:10m Admin-0 (ISO/ADM0_A3 join, point markers for small states). Highlighted places whose polygons render under about 10 px across are drawn as a point marker with a direct label, plus an inset where markers would collide; the label, not colour alone, carries the identification.",
-     "license": "Geometry: Natural Earth 5.2.0 1:10m Admin-0, public domain; Data (ats-secretariat): cited source values redrawn as facts with citation; no figure or text reproduced; no figure, text or geometry from this source is reproduced; cited values are redrawn as facts with attribution.",
-     "attribution": "Made with Natural Earth (public domain). Data: Secretariat of the Antarctic Treaty (2024) Antarctic Treaty, Protocol on Environmental Protection and station information. Boundaries and names do not imply endorsement.",
+     "sourceRef": "imbie-2018",
+     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Plotted values: Shepherd, A. et al. (2018) Mass balance of the Antarctic Ice Sheet from 1992 to 2017. Nature 558, 219–222.; Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley. Stated values in chart note: Shepherd, A. et al. (2018) Mass balance of the Antarctic Ice Sheet from 1992 to 2017. Nature 558, 219–222.; Secretariat of the Antarctic Treaty (2024) Antarctic Treaty, Protocol on Environmental Protection and station information.",
+     "license": "Geometry: Natural Earth 110m Admin 0 Countries, public domain; Data (imbie-2018): values cited as facts with attribution; Data (nijman-2020): values cited as facts with attribution; Data (ats-secretariat): values cited as facts with attribution; no figure, text or geometry reproduced.",
+     "attribution": "Made with Natural Earth (public domain). Data: Shepherd, A. et al. (2018) Mass balance of the Antarctic Ice Sheet from 1992 to 2017. Nature 558, 219–222.; Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.; Shepherd, A. et al. (2018) Mass balance of the Antarctic Ice Sheet from 1992 to 2017. Nature 558, 219–222.; Secretariat of the Antarctic Treaty (2024) Antarctic Treaty, Protocol on Environmental Protection and station information.. Boundaries and names do not imply endorsement.",
      "projection": "South Pole azimuthal equal-area",
-     "normalization": "Charted magnitude only; station counts and ice-sheet area, where stated in the chart note, are different units and are not plotted on a common scale.",
-     "classBreaks": "None — locator plus chart; claim sectors are not drawn and prior claim positions are preserved under Article IV",
-     "boundaryNote": "United Nations presentation with Natural Earth geometry (version 5.2.0, 1:10m Admin-0, joined by ISO/ADM0_A3 code; small states by labelled point markers). Taiwan is labelled Taiwan as a stated exception to United Nations statistical naming. Dashed-plus-hatched means contested status, dash-dot means a line of control, and dotted means an attributed claim; none is a surveyed boundary. Overrides dated 31 December 2026 cover Western Sahara, Somaliland, Palestine, Kosovo, Cyprus, Kashmir, Crimea and the four 2022-claimed Ukrainian oblasts, and Antarctic claim sectors are not drawn. Positions are attributed in prose and imply no endorsement of legal status.",
+     "normalization": "Charted magnitude only; station counts and ice-sheet area, where stated in the chart note, are different units and are not plotted on a common scale. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and the chart shows labelled values only.",
+     "classBreaks": "None — no classified quantitative variable",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
+      "imbie-2018",
+      "nijman-2020",
       "ats-secretariat",
       "natural-earth"
      ],
-     "renderFallback": "Highlighted areas are matched by ISO 3166-1 alpha-3 / Natural Earth ADM0_A3 code against Natural Earth 5.2.0 1:10m Admin-0 countries and map units; display names are labels only. States too small to read as polygons, and French Guiana as a department of France, are shown by labelled point markers so no highlighted place is silently dropped.",
+     "renderFallback": "Highlighted places resolve against the Natural Earth 110m Admin 0 basemap (small highlighted states are shown by labelled point markers, not country polygons); display names are labels only. A highlighted place too small to read as a polygon is shown by a labelled point marker so it is not silently dropped. Point markers are labels on the basemap, not a separate point dataset, and no separate point layer is used or licensed.",
      "highlightDisplayNames": {
       "Antarctica": "Antarctica (no sovereign government; Treaty area)"
      },
-     "altText": "Antarctica and the Southern Ocean (locator and chart). Highlighted: Antarctica (no sovereign government; Treaty area). Chart values — Ice sheet area (approx.) 14 million km2. Claim: Stations concentrate on coasts and the Peninsula as described in prose; no station coordinates or territorial-claim sectors are drawn in this figure. Direct labels, not colour alone, identify highlighted places. Values in different units are stated in the chart note, not plotted on a common scale. Chart note values: Also stated (not plotted on the chart scale, different units): Sea-level equivalent (approx.) 58 metres if fully melted; Research stations (approx.) 70 stations, about 40 year-round.",
-     "chartNote": "Also stated (not plotted on the chart scale, different units): Sea-level equivalent (approx.) 58 metres if fully melted; Research stations (approx.) 70 stations, about 40 year-round."
+     "altText": "Antarctica: ice sheet area and Canada comparator (locator and chart). Highlighted: Antarctica (no sovereign government; Treaty area). Chart values — Ice sheet area (approx.) 14 million km2; Canada land area (approx., comparator) 9.98 million km2. Claim: Stations concentrate on coasts and the Peninsula as described in prose; no station coordinates or territorial-claim sectors are drawn in this figure. Chart note: Also stated (not plotted on the chart scale, different units): Sea-level equivalent (approx.) 58 metres if fully melted (source: imbie-2018); Research stations (approx.) 70 stations, about 40 year-round (source: ats-secretariat). Direct labels, not colour alone, identify highlighted places.",
+     "chartNote": "Also stated (not plotted on the chart scale, different units): Sea-level equivalent (approx.) 58 metres if fully melted (source: imbie-2018); Research stations (approx.) 70 stations, about 40 year-round (source: ats-secretariat)."
     },
     {
      "id": "southern-ocean-fisheries",
-     "title": "Southern Ocean: circumpolar current, sea ice and CCAMLR fisheries (locator and chart)",
+     "title": "Southern Ocean: winter sea-ice extent and Antarctic ice sheet comparator (locator and chart)",
      "kind": "locator",
      "highlightRegions": [
       "Antarctica"
@@ -832,27 +862,36 @@
       {
        "label": "Winter sea-ice extent (approx.)",
        "value": 18,
-       "unit": "million km2 seasonal maximum"
+       "unit": "million km2 seasonal maximum",
+       "sourceRef": "ipcc-ar6-polar-2022"
+      },
+      {
+       "label": "Antarctic ice sheet area (approx., comparator)",
+       "value": 14,
+       "unit": "million km2",
+       "sourceRef": "imbie-2018"
       }
      ],
      "claim": "Circumpolar current, sea-ice and CCAMLR management are described in prose; no current path, sea-ice boundary or protected-area geometry is drawn.",
-     "sourceRef": "ccamlr",
-     "dataSource": "Natural Earth 5.2.0 1:10m Admin-0 (ISO/ADM0_A3 join, point markers for small states); United Nations presentation governs where it differs from the Natural Earth default; contested presentation in boundary note) for boundaries and highlight. Thematic/chart data: chart values as cited; highlight is locator only and implies no uniform value across highlighted countries. Render fallback: any highlightRegions name with no match in Natural Earth 5.2.0 1:10m Admin-0 (ISO/ADM0_A3 join, point markers for small states). Highlighted places whose polygons render under about 10 px across are drawn as a point marker with a direct label, plus an inset where markers would collide; the label, not colour alone, carries the identification. Rendered figure: locator highlight plus chart only — no flow lines or line widths are drawn from these inputs; any thematic layer named here is a specification for a future joined dataset, not what the figure shows.",
-     "license": "Geometry: Natural Earth 5.2.0 1:10m Admin-0, public domain; Data (ccamlr): cited source values redrawn as facts with citation; no figure or text reproduced; no figure, text or geometry from this source is reproduced; cited values are redrawn as facts with attribution.",
-     "attribution": "Made with Natural Earth (public domain). Data: Commission for the Conservation of Antarctic Marine Living Resources (CCAMLR) (2024) Conservation measures and marine protected areas. Boundaries and names do not imply endorsement.",
+     "sourceRef": "ipcc-ar6-polar-2022",
+     "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) for boundaries and highlights. Plotted values: IPCC (2022) Climate Change 2022: Impacts, Adaptation and Vulnerability, Working Group II, Cross-Chapter Paper 6: Polar Regions. Cambridge University Press.; Shepherd, A. et al. (2018) Mass balance of the Antarctic Ice Sheet from 1992 to 2017. Nature 558, 219–222.",
+     "license": "Geometry: Natural Earth 110m Admin 0 Countries, public domain; Data (ipcc-ar6-polar-2022): assessment values cited as facts; Data (imbie-2018): values cited as facts with attribution.",
+     "attribution": "Made with Natural Earth (public domain). Data: IPCC (2022) Climate Change 2022: Impacts, Adaptation and Vulnerability, Working Group II, Cross-Chapter Paper 6: Polar Regions. Cambridge University Press.; Shepherd, A. et al. (2018) Mass balance of the Antarctic Ice Sheet from 1992 to 2017. Nature 558, 219–222.. Boundaries and names do not imply endorsement.",
      "projection": "South Pole azimuthal equal-area",
-     "normalization": "Sea-ice extent is a seasonal approximation, varying by year; connections are described in prose, not drawn as scaled flows. No thematic layer is drawn; the values named here are charted or stated in the chart note only.",
-     "classBreaks": "None - locator plus chart; no thematic classes, flow arrows, elevation shading or proportional symbols are drawn in this figure.",
-     "boundaryNote": "United Nations presentation with Natural Earth geometry (version 5.2.0, 1:10m Admin-0, joined by ISO/ADM0_A3 code; small states by labelled point markers). Taiwan is labelled Taiwan as a stated exception to United Nations statistical naming. Dashed-plus-hatched means contested status, dash-dot means a line of control, and dotted means an attributed claim; none is a surveyed boundary. Overrides dated 31 December 2026 cover Western Sahara, Somaliland, Palestine, Kosovo, Cyprus, Kashmir, Crimea and the four 2022-claimed Ukrainian oblasts, and Antarctic claim sectors are not drawn. Positions are attributed in prose and imply no endorsement of legal status.",
+     "normalization": "Sea-ice extent is a seasonal approximation, varying by year; connections are described in prose, not drawn as scaled flows. Highlighted places are locators only; no choropleth shading, flow arrows, elevation shading, proportional symbols or route lines are drawn, and the chart shows labelled values only.",
+     "classBreaks": "None — no classified quantitative variable",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
-      "ccamlr",
-      "natural-earth"
+      "ipcc-ar6-polar-2022",
+      "imbie-2018",
+      "natural-earth",
+      "ccamlr"
      ],
-     "renderFallback": "Highlighted areas are matched by ISO 3166-1 alpha-3 / Natural Earth ADM0_A3 code against Natural Earth 5.2.0 1:10m Admin-0 countries and map units; display names are labels only. States too small to read as polygons, and French Guiana as a department of France, are shown by labelled point markers so no highlighted place is silently dropped.",
+     "renderFallback": "Highlighted places resolve against the Natural Earth 110m Admin 0 basemap (small highlighted states are shown by labelled point markers, not country polygons); display names are labels only. A highlighted place too small to read as a polygon is shown by a labelled point marker so it is not silently dropped. Point markers are labels on the basemap, not a separate point dataset, and no separate point layer is used or licensed.",
      "highlightDisplayNames": {
       "Antarctica": "Antarctica (no sovereign government; Treaty area)"
      },
-     "altText": "Southern Ocean: circumpolar current, sea ice and CCAMLR fisheries. Highlighted: Antarctica (no sovereign government; Treaty area). Chart values — Winter sea-ice extent (approx.) 18 million km2 seasonal maximum. Claim: Circumpolar current, sea-ice and CCAMLR management are described in prose; no current path, sea-ice boundary or protected-area geometry is drawn. Direct labels, not colour alone, identify highlighted places."
+     "altText": "Southern Ocean: winter sea-ice extent and Antarctic ice sheet comparator (locator and chart). Highlighted: Antarctica (no sovereign government; Treaty area). Chart values — Winter sea-ice extent (approx.) 18 million km2 seasonal maximum; Antarctic ice sheet area (approx., comparator) 14 million km2. Claim: Circumpolar current, sea-ice and CCAMLR management are described in prose; no current path, sea-ice boundary or protected-area geometry is drawn. Direct labels, not colour alone, identify highlighted places."
     }
    ],
    "cards": [
@@ -931,17 +970,17 @@
    ],
    "quiz": [
     {
-     "question": "Article IV of the Antarctic Treaty provides that territorial claims are:",
+     "question": "Article IV of the Antarctic Treaty provides that territorial claims are treated as follows:",
      "options": [
-      "Prior claim positions preserved; new claims barred",
       "Recognised fully for the seven claimant states only",
       "Transferred to the United Nations for administration",
-      "Divided equally among all consultative parties"
+      "Prior claim positions preserved; new claims barred",
+      "Divided equally among all consultative parties to the treaty"
      ],
-     "answerIndex": 0,
+     "answerIndex": 2,
      "explanation": "Article IV preserves each party's prior position, including recognition or non-recognition, and bars new or enlarged claims while the treaty is in force.",
-     "claimRef": "article-iv",
-     "mapRef": "antarctica-stations-claims",
+     "claimRef": "treaty-geography-prior-claim-positions-preserved",
+     "mapRef": null,
      "sourceRefs": [
       "ats-secretariat"
      ]
@@ -956,7 +995,7 @@
      ],
      "answerIndex": 3,
      "explanation": "The Madrid Protocol prohibits mineral-resource activities other than scientific research.",
-     "claimRef": "madrid-protocol",
+     "claimRef": "treaty-geography-prior-claim-positions-preserved",
      "mapRef": null,
      "sourceRefs": [
       "ats-secretariat"
@@ -965,14 +1004,14 @@
     {
      "question": "Antarctica differs from the Arctic because it has:",
      "options": [
-      "No Indigenous or permanent population at all",
       "Eight sovereign states governing its coastline",
       "An ocean surrounded by inhabited continents",
-      "Sea ice loss opening shipping through homelands"
+      "Sea ice loss opening shipping through homelands",
+      "No Indigenous or permanent resident population"
      ],
-     "answerIndex": 0,
+     "answerIndex": 3,
      "explanation": "Presence is rotating research crews and visitors only.",
-     "claimRef": "poles-compared",
+     "claimRef": "comparing-the-poles",
      "mapRef": null,
      "sourceRefs": [
       "ipcc-ar6-polar-2022"
@@ -981,14 +1020,14 @@
     {
      "question": "Ice shelves matter for sea level mainly because they:",
      "options": [
-      "Buttress grounded ice, slowing its flow to the ocean",
       "Contain most of Antarctica's fresh water volume",
       "Reflect sunlight back from the ocean surface",
-      "Freeze seawater into new land along the southern coastline"
+      "Buttress grounded ice, slowing its flow to the ocean",
+      "Freeze seawater into new land along the coast"
      ],
-     "answerIndex": 0,
+     "answerIndex": 2,
      "explanation": "Shelf thinning can accelerate grounded ice discharge.",
-     "claimRef": "buttressing",
+     "claimRef": "ice-sheet-ice-shelves-and-sea-level",
      "mapRef": null,
      "sourceRefs": [
       "imbie-2018"
@@ -997,14 +1036,14 @@
     {
      "question": "CCAMLR manages Southern Ocean fisheries using:",
      "options": [
-      "Ecosystem-based catch limits and protected areas",
       "Quotas set solely by claimant states' territorial sectors",
+      "Ecosystem-based catch limits and protected areas",
       "Bans on all fishing south of 60 degrees",
       "Open access with no limits on krill harvest"
      ],
-     "answerIndex": 0,
+     "answerIndex": 1,
      "explanation": "Ecosystem management includes the Ross Sea MPA.",
-     "claimRef": "ccamlr",
+     "claimRef": "the-southern-ocean-and-its-ecosystems",
      "mapRef": null,
      "sourceRefs": [
       "ccamlr"
@@ -1014,13 +1053,13 @@
      "question": "Research stations concentrate mainly:",
      "options": [
       "Across the high interior plateau in equal density",
+      "On coasts and the Peninsula where ships can reach",
       "Inland along the Transantarctic Mountain valleys",
-      "Only at the South Pole and coastal McMurdo",
-      "On coasts and the Peninsula where ships can reach"
+      "Only at the South Pole and coastal McMurdo"
      ],
-     "answerIndex": 3,
+     "answerIndex": 1,
      "explanation": "Logistics favour reachable coasts and exposed rock.",
-     "claimRef": "stations",
+     "claimRef": "stations-logistics-and-who-is-present",
      "mapRef": null,
      "sourceRefs": [
       "ats-secretariat"
@@ -1029,14 +1068,14 @@
     {
      "question": "The Antarctic ice sheet holds sea-level equivalent of about:",
      "options": [
-      "5 metres, similar to Greenland's ice sheet",
-      "580 metres of sea-level equivalent, far above accepted estimates",
       "58 metres if the entire ice sheet melted",
+      "5 metres, similar to Greenland's ice sheet",
+      "5.8 metres, about a tenth of the total",
       "18 metres, mostly in floating ice shelves"
      ],
-     "answerIndex": 2,
+     "answerIndex": 0,
      "explanation": "Roughly 58 m sea-level equivalent in total.",
-     "claimRef": "sea-level-equivalent",
+     "claimRef": "ice-sheet-ice-shelves-and-sea-level",
      "mapRef": "antarctica-stations-claims",
      "sourceRefs": [
       "imbie-2018"
@@ -1045,14 +1084,14 @@
     {
      "question": "The Antarctic Circumpolar Current is distinctive because it:",
      "options": [
-      "Flows northward through the Drake Passage only",
       "Flows eastward around the continent unimpeded by land",
+      "Flows northward through the Drake Passage only",
       "Reverses direction with the seasonal sea ice",
       "Carries warm water directly under all floating ice shelves"
      ],
-     "answerIndex": 1,
+     "answerIndex": 0,
      "explanation": "No land blocks its circumpolar path.",
-     "claimRef": "circumpolar-current",
+     "claimRef": "the-southern-ocean-and-its-ecosystems",
      "mapRef": null,
      "sourceRefs": [
       "ipcc-ar6-polar-2022"
@@ -1087,8 +1126,8 @@
     {
      "id": "nijman-2020",
      "citation": "Nijman, J., Shin, M. and Muller, P. O. (2020) Geography: Realms, Regions, and Concepts, 18th ed. Wiley.",
-     "locator": "Pacific and polar realm chapters; region framework",
-     "vintage": "2020 edition; values as published for the stated year"
+     "locator": "Pacific and polar realm chapters; region framework; general regional context only, not post-2020 events or current statistics (no chapter or page locator is recorded)",
+     "vintage": "2020 edition"
     },
     {
      "id": "ipcc-ar6-polar-2022",
@@ -1128,10 +1167,10 @@
     },
     {
      "id": "natural-earth",
-     "citation": "Natural Earth (2022) Natural Earth vector data, version 5.2.0, 1:10m Admin-0 countries and map units, with 1:110m for small-scale context.",
-     "locator": "De facto country geometry joined by ISO 3166-1 alpha-3 / Natural Earth ADM0_A3 code, not display name; small states also shown by labelled point markers. Public domain. https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
-     "vintage": "Version 5.2.0 (2 June 2022); geometry is de facto and does not settle contested status",
-     "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/"
+     "citation": "Natural Earth. Natural Earth 110m Admin 0 Countries (public domain).",
+     "locator": "110m Admin 0 Countries country polygons; small states absent from the polygons are shown as labelled point markers. Boundaries and names do not imply endorsement. https://www.naturalearthdata.com/",
+     "vintage": "110m Admin 0 Countries; de facto geometry, not a settlement of contested status",
+     "url": "https://www.naturalearthdata.com/"
     }
    ],
    "lecture": {
@@ -1238,7 +1277,7 @@
        "bullets": [
         "Ship-based tourism, mostly to the Peninsula from Ushuaia (Argentina) and Punta Arenas (Chile), brings tens of thousands of visitors in summer seasons, regulated by treaty guidelines and industry association rules on landings, wildlife distances and biosecurity.",
         "Interest in genetic resources from Antarctic organisms, station expansion, and climate-driven ecosystem change add governance questions the treaty system handles by consensus among consultative parties, which can be slow.",
-        "None of this creates permanent settlement or sovereignty; the continent's human geography remains rotating crews, visitors and the logistics chains that sustain them.."
+        "None of this creates permanent settlement or sovereignty; the continent's human geography remains rotating crews, visitors and the logistics chains that sustain them."
        ]
       },
       {
@@ -1278,7 +1317,8 @@
    "hoursNormal": 4,
    "hoursAccelerated": 0,
    "code": null,
-   "codeReason": "Regional synthesis unit: assessment is map reading, comparison and rubric-judged explanation; code is taught in the GIS and spatial-data sections and applied here through rendered maps and chart data."
+   "codeReason": "Regional synthesis unit: assessment is map reading, comparison and rubric-judged explanation; code is taught in the GIS and spatial-data sections and applied here through rendered maps and chart data.",
+   "_f": "/home/hatch/workspace/geography-site/content/28-oceans-polar.json"
   }
  ]
 }
