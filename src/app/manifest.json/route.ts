@@ -5,6 +5,13 @@ import {
   isArtHost,
   isCookingHost,
   isEtchHost,
+  isGeographyHost,
+  isHistoryHost,
+  isMathHost,
+  isBiologyHost,
+  isLiteratureHost,
+  isFaithTechHost,
+  isPhysicsHost,
   isStudyHost,
   isTravelHost,
   isWritingHost,
@@ -29,7 +36,21 @@ export async function GET(): Promise<Response> {
           ? 'Apologetics'
           : isArtHost(host)
             ? 'Art'
-          : isTravelHost(host)
+            : isGeographyHost(host)
+              ? 'Geography'
+              : isHistoryHost(host)
+                ? 'History'
+                : isMathHost(host)
+                  ? 'Math'
+                  : isBiologyHost(host)
+                    ? 'Biology'
+                    : isLiteratureHost(host)
+                      ? 'Literature'
+                      : isFaithTechHost(host)
+                        ? 'Faith Tech'
+                        : isPhysicsHost(host)
+                          ? 'Physics'
+                          : isTravelHost(host)
             ? 'Travel'
             : isStudyHost(host)
               ? 'Study Hub'

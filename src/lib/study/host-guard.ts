@@ -13,6 +13,7 @@ import {
   isMathServingHost,
   isLiteratureServingHost,
   isFaithTechServingHost,
+  isPhysicsServingHost,
   isStudyServingHost,
   isTravelServingHost,
   isWritingHost,
@@ -147,6 +148,16 @@ export async function assertFaithTechHost(): Promise<void> {
 }
 export function faithtechApiHostBlock(request: Request): Response | null {
   return apiHostBlock(request, isFaithTechServingHost)
+}
+
+/** 404 Physics pages on non-physics hosts. */
+export async function assertPhysicsHost(): Promise<void> {
+  if (!isPhysicsServingHost(await requestHost())) notFound()
+}
+
+/** 404 response for Physics APIs on other hosts, else null. */
+export function physicsApiHostBlock(request: Request): Response | null {
+  return apiHostBlock(request, isPhysicsServingHost)
 }
 
 /** 404 cooking pages on non-cooking hosts (main/study unaffected). */

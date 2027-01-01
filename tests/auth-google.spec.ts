@@ -15,6 +15,8 @@ const ALL: GoogleCredentialsEnv = {
 	ETCH_GOOGLE_CLIENT_SECRET: "etch-secret",
 	APOLOGETICS_GOOGLE_CLIENT_ID: "apologetics-id",
 	APOLOGETICS_GOOGLE_CLIENT_SECRET: "apologetics-secret",
+	PHYSICS_GOOGLE_CLIENT_ID: "physics-id",
+	PHYSICS_GOOGLE_CLIENT_SECRET: "physics-secret",
 };
 
 test("google credential selection is per-surface", () => {
@@ -42,6 +44,12 @@ test("google credential selection is per-surface", () => {
 			clientSecret: "apologetics-secret",
 		});
 	}
+	for (const host of ["physics.paulpan.net", "physics.panpaul.com"]) {
+		expect(googleCredentialsForHost(host, ALL), host).toEqual({
+			clientId: "physics-id",
+			clientSecret: "physics-secret",
+		});
+	}
 });
 
 test("study credentials alone do not enable cooking, etch, or apologetics", () => {
@@ -62,6 +70,29 @@ test("study credentials alone do not enable cooking, etch, or apologetics", () =
 	).toBeNull();
 	expect(
 		googleCredentialsForHost("apologetics.panpaul.com", studyOnly),
+	).toBeNull();
+	expect(googleCredentialsForHost("physics.paulpan.net", studyOnly)).toBeNull();
+	expect(googleCredentialsForHost("physics.panpaul.com", studyOnly)).toBeNull();
+});
+
+test("physics credentials alone do not enable other surfaces", () => {
+	const physicsOnly: GoogleCredentialsEnv = {
+		PHYSICS_GOOGLE_CLIENT_ID: "physics-id",
+		PHYSICS_GOOGLE_CLIENT_SECRET: "physics-secret",
+	};
+	expect(googleCredentialsForHost("physics.paulpan.net", physicsOnly)).toEqual({
+		clientId: "physics-id",
+		clientSecret: "physics-secret",
+	});
+	expect(googleCredentialsForHost("study.paulpan.net", physicsOnly)).toBeNull();
+	expect(googleCredentialsForHost("etch.paulpan.net", physicsOnly)).toBeNull();
+	expect(
+		googleCredentialsForHost("apologetics.paulpan.net", physicsOnly),
+	).toBeNull();
+	expect(
+		googleCredentialsForHost("physics.paulpan.net", {
+			PHYSICS_GOOGLE_CLIENT_ID: "physics-id",
+		}),
 	).toBeNull();
 });
 

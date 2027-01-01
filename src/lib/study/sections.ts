@@ -391,6 +391,24 @@ export const ART_DEF = {
     'Visual art as a college survey: seeing, materials, global history, architecture, design and film, studio practice, theory, and museums, with cited study layers, cards, quiz, rubric practice, and lectures.',
 } as const
 
+/** Physics: college physics on physics.* hosts with Study
+ * format, NOT a Study-hub section — like Etch/Apologetics it is
+ * absent from NAV_ENTRIES and the hub. Assessment membership
+ * below reuses /api/state topics/cards/quiz/rubric attempts,
+ * settings, activity, and local merge under the stable key
+ * `physics`. */
+export const PHYSICS_DEF = {
+  id: 'physics',
+  label: 'Physics',
+  navLabel: 'Physics',
+  // Physics home is the physics.* root; section/unit routes live
+  // under /physics/* on serving hosts. No study-host route.
+  route: '/',
+  navGroup: 'Physics',
+  blurb:
+    'College physics from foundations to advanced theory: plain-English entry, derivations with regimes of validity, computed diagrams, flashcards, quiz, practice, and lectures.',
+} as const
+
 export type AssessmentSection =
   | StudySection
   | typeof LIBRARY_DEF.id
@@ -404,6 +422,7 @@ export type AssessmentSection =
   | typeof LITERATURE_DEF.id
   | typeof ART_DEF.id
   | typeof FAITHTECH_DEF.id
+  | typeof PHYSICS_DEF.id
 
 export const ASSESSMENT_SECTIONS: AssessmentSection[] = [
   ...STUDY_SECTIONS,
@@ -418,6 +437,7 @@ export const ASSESSMENT_SECTIONS: AssessmentSection[] = [
   LITERATURE_DEF.id,
   ART_DEF.id,
   FAITHTECH_DEF.id,
+  PHYSICS_DEF.id,
 ]
 
 export function isAssessmentSection(
@@ -435,7 +455,8 @@ export function isAssessmentSection(
     value === BIOLOGY_DEF.id ||
     value === LITERATURE_DEF.id ||
     value === ART_DEF.id ||
-    value === FAITHTECH_DEF.id
+    value === FAITHTECH_DEF.id ||
+    value === PHYSICS_DEF.id
   )
 }
 

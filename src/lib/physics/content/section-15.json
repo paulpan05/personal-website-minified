@@ -1,0 +1,3071 @@
+{
+ "sectionIndex": 15,
+ "units": [
+  {
+   "id": "hydrogen-fine-structure-lamb-shift-relativistic-corrections",
+   "title": "Hydrogen fine structure, Lamb shift, relativistic corrections",
+   "entry": "The simple hydrogen model predicts one energy for each shell number, yet precise spectra show closely spaced lines instead. This unit explains the small splittings that appear once relativity and the electron's own spin are included, and the still smaller shift caused by the quantum vacuum. These corrections matter because they test quantum theory at high precision and set the scale for splitting in heavier atoms. You will learn to estimate their size from the fine-structure constant and to read level diagrams without confusing distinct physical causes.",
+   "study": [
+    {
+     "heading": "Why the Bohr energies are only the start",
+     "body": "The nonrelativistic Coulomb problem gives energies depending only on the principal quantum number n, so states with different orbital angular momentum l but the same n are degenerate. That degeneracy is an accident of the pure 1/r potential, not a general rule. A real electron moves at a speed of order alpha c in the ground state, where alpha is the fine-structure constant, so relativistic corrections enter at relative order alpha squared. Spin, absent from the Schrödinger equation, also couples to the magnetic field seen in the electron rest frame. Both effects lift the degeneracy partially, producing fine structure: clusters of levels separated by roughly alpha squared times the gross binding energy, about ten thousand times smaller than the main spacing.",
+     "equations": [
+      "E_n=-\\frac{13.6\\ \\mathrm{eV}}{n^2}",
+      "\\alpha=\\frac{e^2}{4\\pi\\varepsilon_0\\hbar c}\\approx\\frac{1}{137.036}",
+      "\\frac{\\Delta E_{\\mathrm{fs}}}{|E_n|}\\sim\\alpha^2"
+     ]
+    },
+    {
+     "heading": "Three relativistic corrections",
+     "body": "Perturbation theory organises fine structure into three terms. First, the relativistic kinetic-energy correction expands the square-root energy in powers of p over mc, giving a negative term proportional to p to the fourth. Second, spin-orbit coupling arises because the moving electron experiences a magnetic field from the nucleus; Thomas precession halves the naive result, an essential relativistic kinematic effect. Third, the Darwin term, a contact interaction proportional to the Laplacian of the potential, shifts only s states, whose wavefunctions are nonzero at the nucleus. Individually the terms depend on l, but their sum for hydrogen depends only on n and total angular momentum j. That elegant cancellation is why levels with the same n and j but different l remain degenerate at this order.",
+     "equations": [
+      "H_{\\mathrm{kin}}=-\\frac{p^4}{8m^3c^2}",
+      "H_{\\mathrm{so}}=\\frac{1}{2m^2c^2}\\frac{1}{r}\\frac{dV}{dr}\\,\\mathbf{L}\\cdot\\mathbf{S}",
+      "H_{\\mathrm{D}}=\\frac{\\hbar^2}{8m^2c^2}\\nabla^2 V"
+     ]
+    },
+    {
+     "heading": "The fine-structure formula",
+     "body": "Adding the three corrections gives a compact formula in which the shift depends on n and j through the combination n over (j plus one half) minus three quarters. For n equals two, the 2P three-halves level lies above the degenerate 2S one-half and 2P one-half pair by about 4.5 times ten to the minus five electronvolts, corresponding to roughly 10.9 gigahertz. The same alpha-squared scaling explains why fine structure grows rapidly with nuclear charge: for hydrogen-like ions the gross energy scales as Z squared while the relative correction scales as (Z alpha) squared, so absolute splittings scale as Z to the fourth. In heavy atoms perturbation theory in Z alpha eventually fails and the Dirac equation must be solved without expansion, as in X-ray spectra.",
+     "equations": [
+      "E_{nj}=E_n\\left[1+\\frac{\\alpha^2}{n^2}\\left(\\frac{n}{j+1/2}-\\frac{3}{4}\\right)\\right]",
+      "\\Delta E_{\\mathrm{fs}}\\propto Z^4\\alpha^2 |E_1|"
+     ]
+    },
+    {
+     "heading": "The Lamb shift and the vacuum",
+     "body": "Dirac theory still predicts exact degeneracy of 2S one-half and 2P one-half. Experiment instead places 2S higher by about 1057 megahertz, the Lamb shift. Quantum electrodynamics explains it mainly through electron self-energy: the electron continually emits and reabsorbs virtual photons, smearing its position and weakening its binding, an effect largest for s states concentrated near the nucleus. Vacuum polarization, in which virtual electron-positron pairs screen the nuclear charge so that, relative to the charge measured at large distances, the effective nuclear attraction is stronger at short range where the screening cloud is penetrated, makes the potential more attractive at short range; its leading contribution lowers hydrogenic s-state energies, opposite in sign to the dominant positive self-energy contribution to the 2S1/2-2P1/2 Lamb shift, and smaller. The scaling estimate below is a schematic contact-density estimate for s states only: it omits the leading logarithmic dependence and does not imply non-s states have no radiative shift; a useful hydrogenic scale is (alpha/pi)(Z alpha)^4 m c^2/n^3 with state-dependent logarithms and coefficients. The shift is therefore direct evidence that the vacuum is an active quantum medium, not empty space. Its precise measurement historically drove the development of renormalized quantum electrodynamics and remains a benchmark calculation.",
+     "equations": [
+      "\\Delta E_{\\mathrm{Lamb}}(2S_{1/2}-2P_{1/2})\\approx h\\times 1057\\ \\mathrm{MHz}",
+      "\\Delta E_{\\mathrm{Lamb}}\\sim \\alpha^5 mc^2\\,|\\psi(0)|^2 a_0^3\\quad\\text{(schematic s-state estimate)}"
+     ]
+    },
+    {
+     "heading": "Reading level diagrams and selection rules",
+     "body": "A useful diagram plots gross levels by n, then expands each into fine-structure components labelled by spectroscopic notation n, letter for l, subscript j. Electric-dipole transitions require parity change and delta l equals plus or minus one, with delta j equal to zero or plus or minus one, excluding j zero to zero. These rules decide which split components can appear as electric-dipole spectral lines; they do not determine relative strengths, which depend on dipole matrix elements, angular coefficients, transition frequencies and state populations (for spontaneous emission A_if proportional to omega_if^3 |<f|r|i>|^2, with appropriate angular averages). Hyperfine structure, treated later in this section, splits levels further through nuclear spin. Its parametric suppression involves the electron-to-proton mass ratio, but particular hydrogen splittings are not a uniform thousandfold below fine structure: at n=2 the fine splitting is about 10945 MHz against 178 MHz for 2S hyperfine (a factor of about 62), and the 1057 MHz Lamb shift is only about 6 times the 2S hyperfine splitting; nuclear magnetic moments and angular factors matter. Keeping the hierarchy gross, fine, Lamb, hyperfine in mind prevents order-of-magnitude errors when estimating whether a given spectrometer can resolve a claimed splitting or whether thermal Doppler broadening will wash it out completely in a hot vapour.",
+     "equations": [
+      "\\Delta l=\\pm1,\\qquad \\Delta j=0,\\pm1\\ (0\\not\\to0)",
+      "{}^{2S+1}L_J\\ \\text{notation}"
+     ]
+    }
+   ],
+   "regime": "Perturbative fine structure requires Z alpha much less than one; a pointlike, infinitely heavy nucleus is a model assumption, with finite nuclear mass and size treated as further perturbative corrections, not an absolute prerequisite. Distinguish a relativistic level shift from a fine-structure splitting: the 1S level has a relativistic correction (about -13.6 alpha^2/4 = -1.81e-4 eV at this order) but no same-n fine-structure partner, so it does not appear in a ground-state splitting table. The largest correction is reduced mass (about 5e-4 relative), then the Lamb shift (1057 MHz for 2S) and hyperfine structure, of order alpha^2 (m_e/m_p) relative to the gross energy; finite nuclear size (about 0.1 MHz for 2S) is far smaller still. For high Z, use the Dirac equation with nuclear structure; for precision work, full bound-state quantum electrodynamics replaces every formula here.",
+   "workedExample": {
+    "prompt": "Estimate the n=2 fine-structure splitting of hydrogen and convert it to a frequency.",
+    "solution": "Use relative order alpha^2 times |E_2|=3.40 eV: alpha^2=5.33e-5, product=1.81e-4 eV as scale. The exact formula gives 4.53e-5 eV between j=3/2 and j=1/2. Frequency = deltaE/h = 4.53e-5 eV / 4.136e-15 eV s = 1.10e10 Hz.",
+    "answer": "About 4.5e-5 eV, i.e. 11 GHz."
+   },
+   "commonErrors": [
+    "Treating spin-orbit coupling without the Thomas factor of one half, doubling the shift.",
+    "Claiming fine structure depends separately on l after all three corrections are summed; for hydrogen it depends on n and j.",
+    "Attributing the Lamb shift to relativity alone; it requires quantized electromagnetic field effects."
+   ],
+   "cards": [
+    {
+     "q": "What sets the relative size of fine structure?",
+     "a": "Alpha squared, about 5.3e-5, times the gross level energy.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "ch. 6"
+      }
+     ]
+    },
+    {
+     "q": "Which states does the Darwin term shift?",
+     "a": "Only s states, because it is a contact term sampling |psi(0)|^2.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "ch. 6"
+      }
+     ]
+    },
+    {
+     "q": "Why is Thomas precession needed?",
+     "a": "The electron rest frame rotates as it accelerates; this kinematic precession halves naive spin-orbit coupling.",
+     "sourceRefs": [
+      {
+       "id": "sakurai-napolitano",
+       "locator": "ch. 3"
+      }
+     ]
+    },
+    {
+     "q": "Which hydrogen levels does Dirac theory leave degenerate that experiment splits?",
+     "a": "2S1/2 and 2P1/2, split by the Lamb shift of about 1057 MHz.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 2"
+      }
+     ]
+    },
+    {
+     "q": "What are the two main Lamb-shift contributions?",
+     "a": "Electron self-energy (dominant, raises 2S) and vacuum polarization (smaller, opposite sign).",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 2"
+      }
+     ]
+    },
+    {
+     "q": "How does fine-structure splitting scale with Z for hydrogen-like ions?",
+     "a": "Approximately Z^4 at fixed n, until Z alpha is no longer small.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "ch. 6"
+      }
+     ]
+    },
+    {
+     "q": "State electric-dipole selection rules for l and j.",
+     "a": "Delta l = +/-1; delta j = 0, +/-1, excluding 0 to 0.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 4"
+      }
+     ]
+    },
+    {
+     "q": "What is alpha numerically?",
+     "a": "About 1/137.036, dimensionless.",
+     "sourceRefs": [
+      {
+       "id": "nist-codata",
+       "locator": "fine-structure constant"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "The relative size of hydrogen fine structure is of order:",
+     "options": [
+      "alpha squared",
+      "alpha",
+      "alpha to the fourth",
+      "alpha cubed"
+     ],
+     "answerIndex": 0,
+     "explanation": "Relativistic corrections enter at (v/c)^2 ~ alpha^2.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "ch. 6"
+      }
+     ]
+    },
+    {
+     "q": "The Darwin term affects mainly:",
+     "options": [
+      "d states only",
+      "s states only",
+      "all l equally",
+      "p states only"
+     ],
+     "answerIndex": 1,
+     "explanation": "It is proportional to |psi(0)|^2, nonzero only for l=0.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "ch. 6"
+      }
+     ]
+    },
+    {
+     "q": "The 2S1/2-2P1/2 Lamb shift is about:",
+     "options": [
+      "4.53 GHz",
+      "1420 MHz",
+      "1057 MHz",
+      "10.9 GHz"
+     ],
+     "answerIndex": 2,
+     "explanation": "Measured value is about 1057 MHz; 1420 MHz is ground-state hyperfine.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 2"
+      }
+     ]
+    },
+    {
+     "q": "Thomas precession changes naive spin-orbit coupling by factor:",
+     "options": [
+      "2",
+      "1/4",
+      "1/2",
+      "4"
+     ],
+     "answerIndex": 2,
+     "explanation": "It halves the rest-frame magnetic estimate.",
+     "sourceRefs": [
+      {
+       "id": "sakurai-napolitano",
+       "locator": "ch. 3"
+      }
+     ]
+    },
+    {
+     "q": "After summing corrections, hydrogen fine structure depends on:",
+     "options": [
+      "m and j only",
+      "n and j only",
+      "n and l only",
+      "l and m only"
+     ],
+     "answerIndex": 1,
+     "explanation": "The l dependence cancels, leaving n and j.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "ch. 6"
+      }
+     ]
+    },
+    {
+     "q": "For hydrogen-like ions, fine splitting scales roughly as:",
+     "options": [
+      "Z to fourth",
+      "Z squared",
+      "Z cubed",
+      "Z to sixth"
+     ],
+     "answerIndex": 0,
+     "explanation": "Gross energy Z^2 times relative (Z alpha)^2.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "ch. 6"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "Z scaling estimate",
+     "prompt": "Estimate the n=2 fine splitting for He+ (Z=2) from hydrogen's 11 GHz.",
+     "solution": "Scale by Z^4=16, giving about 176 GHz, or 7.3e-4 eV. Reduced-mass differences are negligible at this precision.",
+     "rubric": "States Z^4 scaling, arithmetic, and units; notes perturbative validity Z alpha << 1.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "ch. 6"
+      }
+     ]
+    },
+    {
+     "kind": "derivation",
+     "title": "Cancellation check",
+     "prompt": "Show qualitatively why l dependence cancels among kinetic, spin-orbit and Darwin terms.",
+     "solution": "Treat l=0 separately: the Darwin term is a contact contribution proportional to delta_{l0} sampling |psi(0)|^2, and the ordinary spin-orbit radial expression does not apply at l=0 (spin-orbit vanishes there). For l>0, combine the kinetic and spin-orbit expectation values, whose 1/(l+1/2)-type factors reorganise, with j=l+/-1/2, into a function of n and j only; for l=0, combine kinetic and Darwin terms, giving the same final n,j dependence. A full derivation uses known <1/r^3> and <p^4> expectations for l>0 and the contact term for l=0.",
+     "rubric": "Identifies each term's l dependence and the final n,j form; no claim of separate l splitting.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "ch. 6"
+      }
+     ]
+    },
+    {
+     "kind": "data",
+     "title": "Hierarchy table",
+     "prompt": "Order gross, fine, Lamb and hyperfine scales for hydrogen n=2 and ground state in eV.",
+     "solution": "At n=2: gross |E2|=3.40 eV; fine 4.5e-5 eV; Lamb h x 1057 MHz=4.4e-6 eV; 2S hyperfine h x 178 MHz=7.4e-7 eV. In the ground state: gross 13.6 eV; Lamb h x 8.2 GHz=3.4e-5 eV; hyperfine h x 1420 MHz=5.9e-6 eV. Compared at the same n, the Lamb shift exceeds hyperfine structure in both cases, so the hierarchy holds. The 1S relativistic shift (about -1.81e-4 eV) is a level shift with no same-n partner, so it is omitted from the splitting comparison rather than being a ground-state fine-structure splitting.",
+     "rubric": "Correct conversions with h in eV s; Lamb and hyperfine compared at the same n (1057 vs 178 MHz at n=2, 8.2 GHz vs 1420 MHz at n=1).",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 2"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "geometry",
+    "title": "Hydrogen n=2 level splitting",
+    "description": "Energy ladder expanding gross n=2 level into fine components and Lamb-shifted 2S level, not to scale with breaks marked.",
+    "spec": "Vertical axis energy (eV); levels 2P3/2, 2P1/2, 2S1/2 with 11 GHz and 1057 MHz separations labelled."
+   },
+   "codeExercise": null,
+   "sources": [
+    {
+     "id": "foot-atomic-physics",
+     "locator": "ch. 2"
+    },
+    {
+     "id": "griffiths-qm",
+     "locator": "ch. 6"
+    },
+    {
+     "id": "nist-codata",
+     "locator": "fine-structure constant"
+    }
+   ]
+  },
+  {
+   "id": "multi-electron-atoms-screening-central-field-model-periodic-tren",
+   "title": "Multi-electron atoms: screening, central-field model, periodic trends (physics side)",
+   "entry": "Atoms with many electrons cannot be solved exactly because every electron repels every other. This unit builds the standard approximation: each electron moves in a spherically averaged field from the nucleus and the remaining electrons, partly screened from the full nuclear charge. That single idea explains shell filling, the periodic table's structure, and trends in atomic size and ionization energy. You will use effective nuclear charge and quantum-defect language carefully, distinguishing a useful model from exact many-body physics and from chemistry's bonding picture.",
+   "study": [
+    {
+     "heading": "Why many-electron atoms are hard",
+     "body": "The Hamiltonian contains kinetic energy and nuclear attraction for each electron plus pairwise repulsion terms depending on electron-electron separations. Those pair terms prevent separation into independent one-electron problems, and antisymmetry under electron exchange couples spin and spatial behaviour. Exact solutions exist only numerically and only for few electrons. Physics therefore proceeds by controlled approximation: choose a mean field, solve for orbitals, recompute the charge density, and iterate until self-consistent, as in Hartree and Hartree-Fock methods. Correlation, the part of repulsion beyond the mean field, is then added perturbatively or by configuration mixing. Knowing what each layer omits is essential when comparing predicted ionization energies with measurement at the percent level or better.",
+     "equations": [
+      "H=\\sum_i\\left(\\frac{p_i^2}{2m}-\\frac{Ze^2}{4\\pi\\varepsilon_0 r_i}\\right)+\\sum_{i<j}\\frac{e^2}{4\\pi\\varepsilon_0|\\mathbf{r}_i-\\mathbf{r}_j|}"
+     ]
+    },
+    {
+     "heading": "Central field and screening",
+     "body": "The central-field model replaces the instantaneous repulsion by its spherical average, so each electron sees a potential depending only on radius. Close to the nucleus an electron feels nearly the full charge Z; far outside a neutral atom it feels charge plus one, because the other Z minus one electrons screen the rest. Between these limits an effective charge Z-effective depends on the orbital: penetrating s orbitals sample the inner region and are bound more tightly than p or d orbitals of the same n, which are kept out by centrifugal barriers. This l dependence breaks hydrogenic degeneracy and drives shell ordering, including the famous filling of 4s before 3d in potassium and calcium, a mean-field energy result rather than a rigid rule.",
+     "equations": [
+      "V(r)\\to -\\frac{Ze^2}{4\\pi\\varepsilon_0 r}\\ (r\\to0),\\qquad V(r)\\to -\\frac{e^2}{4\\pi\\varepsilon_0 r}\\ (r\\to\\infty)",
+      "E_{nl}\\approx -\\frac{13.6\\ \\mathrm{eV}\\,Z_{\\mathrm{eff}}^2}{n^2}"
+     ]
+    },
+    {
+     "heading": "Shells, subshells and the periodic table",
+     "body": "Pauli exclusion allows two electrons per spatial orbital, so a subshell of angular momentum l holds 2(2l+1) electrons: s holds two, p six, d ten, f fourteen. Filling lowest mean-field energies gives noble-gas closures at helium, neon, argon and beyond, where the next electron must start a new shell and is weakly bound. Alkali metals, with one s electron outside a closed core, are chemically similar and easily ionized; halogens lack one p electron and bind an extra electron readily. Transition metals fill d subshells whose energies lie close to the outer s level, producing variable configurations and magnetism. The periodic table is thus an energy-level diagram in disguise, not merely a chemical filing system.",
+     "equations": [
+      "N_{\\mathrm{subshell}}=2(2l+1)",
+      "1s^2\\,2s^2\\,2p^6\\,3s^2\\,3p^6\\,4s^2\\,3d^{10}\\ldots"
+     ]
+    },
+    {
+     "heading": "Periodic trends from effective charge",
+     "body": "Across a period, electrons are added to the same shell while nuclear charge rises; same-shell screening is incomplete, so effective charge grows, orbitals contract, and first ionization energy generally increases. Down a group, the valence electron occupies a larger shell, is better screened, and ionization energy falls while atomic radius grows. Exceptions encode real physics: ionization dips at boron and oxygen reflect p-orbital penetration and paired-electron repulsion, not failures of the trend idea. Electron affinity and electronegativity follow related but distinct balances and should not be conflated with ionization energy. Quantitative work uses measured ionization energies and term values rather than Slater-rule estimates, which are teaching approximations with errors often near an electronvolt.",
+     "equations": [
+      "I_1=E(\\mathrm{ion})-E(\\mathrm{atom})>0",
+      "Z_{\\mathrm{eff}}=Z-\\sigma"
+     ]
+    },
+    {
+     "heading": "Exchange, correlation and term symbols",
+     "body": "Even within a configuration, electrons arrange into terms of different total spin S and orbital angular momentum L, split by electrostatic repulsion and exchange. Hund's rules summarize the ordering for a given configuration: maximize S first, then L, then choose J by shell filling. Exchange favouring parallel spins is not a magnetic force; it is Coulomb repulsion reduced by antisymmetry keeping same-spin electrons apart. Configuration interaction mixes near-degenerate configurations and is essential for accurate spectra and for atoms such as chromium and copper whose ground configurations break naive filling order. Term symbols compactly encode S, L and J, letting spectroscopists predict line patterns before assigning individual transitions.",
+     "equations": [
+      "{}^{2S+1}L_J",
+      "E_{\\mathrm{exchange}}<0\\ \\text{for parallel spins (same configuration)}"
+     ]
+    }
+   ],
+   "regime": "Central-field orbitals are a mean-field picture, valid for qualitative ordering and trends. It breaks down for near-degenerate configurations, strong correlation, and heavy atoms where relativity contracts s shells. First corrections are configuration interaction, spin-orbit coupling, and relativistic Dirac-Fock treatment; precision spectra need all three plus quantum electrodynamic shifts.",
+   "workedExample": {
+    "prompt": "Estimate sodium's 3s ionization energy using a quantum defect: measured I1=5.14 eV. Find effective n*.",
+    "solution": "I=13.6 eV/(n*)^2 gives n*=sqrt(13.6/5.14)=1.63. Quantum defect delta=n-n*=3-1.63=1.37, large because 3s penetrates the neon-like core and feels Z_eff well above 1.",
+    "answer": "n* about 1.63, defect about 1.37."
+   },
+   "commonErrors": [
+    "Treating orbitals as literal electron trajectories rather than mean-field basis functions.",
+    "Assuming screening is complete, so valence electrons always feel exactly charge +1 at all radii.",
+    "Applying Aufbau filling as an exact law; chromium and copper configurations are counterexamples."
+   ],
+   "cards": [
+    {
+     "q": "What does screening mean physically?",
+     "a": "Other electrons partly cancel nuclear attraction, so an electron feels Z_eff between 1 and Z depending on radius and orbital.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "Why are s orbitals bound more than d of same n in many-electron atoms?",
+     "a": "s orbitals penetrate the core and sample larger Z_eff; d orbitals are excluded by centrifugal barrier.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "Capacity of a d subshell?",
+     "a": "Ten electrons: 2(2l+1) with l=2.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 8"
+      }
+     ]
+    },
+    {
+     "q": "Why does ionization energy rise across a period?",
+     "a": "Z increases while same-shell screening is incomplete, so Z_eff rises and orbitals contract.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "What is exchange, physically?",
+     "a": "Coulomb repulsion reduced by antisymmetry for same-spin electrons, not a separate magnetic force.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "State Hund's first two rules.",
+     "a": "For a configuration, maximize total spin S, then maximize total orbital L consistent with that.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "What does self-consistent field iteration do?",
+     "a": "Orbitals generate a charge density and potential; recompute orbitals until input and output agree.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "Why is 4s filled before 3d in K and Ca?",
+     "a": "Mean-field 4s energy lies below 3d there because 4s penetrates the core more effectively.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 5"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "An electron far outside a neutral atom feels net charge near:",
+     "options": [
+      "+Z e",
+      "-1 e",
+      "+1 e",
+      "zero charge"
+     ],
+     "answerIndex": 2,
+     "explanation": "Core of Z-1 electrons screens nucleus to net +1.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "Subshell capacity for l=3 (f) is:",
+     "options": [
+      "10 electrons",
+      "14 electrons",
+      "6 electrons",
+      "18 electrons"
+     ],
+     "answerIndex": 1,
+     "explanation": "2(2l+1)=14.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 8"
+      }
+     ]
+    },
+    {
+     "q": "Across a period, atomic radius generally:",
+     "options": [
+      "stays constant",
+      "oscillates randomly",
+      "increases steadily",
+      "decreases steadily"
+     ],
+     "answerIndex": 3,
+     "explanation": "Rising Z_eff contracts same-shell orbitals.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "Exchange splitting originates from:",
+     "options": [
+      "Coulomb plus antisymmetry",
+      "magnetic dipole force",
+      "nuclear spin coupling",
+      "relativistic mass change"
+     ],
+     "answerIndex": 0,
+     "explanation": "Same-spin electrons avoid each other, lowering repulsion.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "Hund's first rule maximizes:",
+     "options": [
+      "total orbital L",
+      "principal n",
+      "total J always",
+      "total spin S"
+     ],
+     "answerIndex": 3,
+     "explanation": "Maximum multiplicity term lies lowest for a configuration.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "q": "Quantum defect is largest typically for:",
+     "options": [
+      "high-l Rydberg states",
+      "penetrating s states",
+      "free electrons",
+      "circular states"
+     ],
+     "answerIndex": 1,
+     "explanation": "Core penetration shifts s levels most from hydrogenic.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 5"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "Effective charge estimate",
+     "prompt": "Lithium 2s ionization energy is 5.39 eV. Estimate Z_eff with n=2 hydrogenic form and comment.",
+     "solution": "5.39=13.6 Z_eff^2/4 gives Z_eff=1.26. Above 1 because 2s penetrates 1s core; below 3 because screening is substantial.",
+     "rubric": "Correct algebra, comparison with 1 and 3, penetration explanation.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 5"
+      }
+     ]
+    },
+    {
+     "kind": "derivation",
+     "title": "Subshell counting",
+     "prompt": "Derive subshell and shell capacities from quantum numbers.",
+     "solution": "m_l has 2l+1 values, m_s two values, Pauli one electron per full set: 2(2l+1). Sum l=0..n-1 gives 2n^2 per shell.",
+     "rubric": "Explicit counting and Pauli invocation; distinguishes shell from period length.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 8"
+      }
+     ]
+    },
+    {
+     "kind": "data",
+     "title": "Trend exceptions",
+     "prompt": "Using I1 values Be 9.32, B 8.30, N 14.53, O 13.62 eV, explain both dips.",
+     "solution": "B removes penetrating 2p electron screened by 2s pair; O removes paired 2p electron with extra repulsion. Trends are general, configuration effects cause local reversals.",
+     "rubric": "Names orbital removed in each case and mechanism; no claim trend is monotonic law.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 5"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "plot",
+    "title": "Effective charge versus radius",
+    "description": "Schematic Z_eff(r) falling from Z near nucleus toward 1 outside neutral atom, with s and d radial probability sketches.",
+    "spec": "Axes radius (a0) vs Z_eff; curves for penetrating s and non-penetrating d orbital sampling."
+   },
+   "codeExercise": null,
+   "sources": [
+    {
+     "id": "foot-atomic-physics",
+     "locator": "ch. 5"
+    },
+    {
+     "id": "openstax-up3",
+     "locator": "ch. 8"
+    },
+    {
+     "id": "griffiths-qm",
+     "locator": "ch. 5"
+    }
+   ]
+  },
+  {
+   "id": "alkali-spectra-spinorbit-coupling-hyperfine-structure",
+   "title": "Alkali spectra, spin–orbit coupling, hyperfine structure",
+   "entry": "Alkali atoms have one valence electron outside a closed core, making them hydrogen-like enough to model yet rich enough to show spin-orbit doublets and hyperfine splitting clearly. Their yellow sodium lines and the caesium clock transition are everyday consequences. This unit connects quantum defects, fine-structure doublets and nuclear-spin coupling, and explains why alkali vapours are the workhorses of laser cooling and precision measurement. Safety note: alkali metal samples and vapour cells are reactive and often heated; treat sealed cells and lasers used to probe them under laboratory rules.",
+   "study": [
+    {
+     "heading": "One electron outside a closed core",
+     "body": "Sodium, potassium, rubidium and caesium each place a single ns electron outside noble-gas cores. The core is spherically symmetric and tightly bound, so low-lying spectra involve mainly the valence electron moving in a screened central potential. Energies follow a Rydberg formula with quantum defect depending on l: s levels are shifted most, p less, d and f nearly hydrogenic. Series names sharp, principal, diffuse and fundamental historically label transitions between these levels. Because the core carries total angular momentum zero in its ground state, total J is the valence electron's j, simplifying term symbols to doublets. This tractability, plus convenient laser wavelengths, is why alkalis dominate atomic-physics laboratories despite their chemical reactivity.",
+     "equations": [
+      "E_{nl}=-\\frac{R}{(n-\\delta_l)^2}",
+      "\\delta_s>\\delta_p>\\delta_d\\approx0"
+     ]
+    },
+    {
+     "heading": "Spin-orbit doublets",
+     "body": "The valence electron's spin couples to its orbital motion through the magnetic field of the core, splitting each l greater than zero level into j equals l plus or minus one half. Sodium's 3p level splits so that transitions to 3s give the D lines near 589.0 and 589.6 nanometres, separated by about 0.6 nanometres or 17 inverse centimetres. Splitting grows rapidly down the group as core charge and relativistic effects increase, reaching much larger values in caesium. Unlike hydrogen, alkali spin-orbit splitting is not a tiny perturbation on a degenerate manifold but a defining spectral feature, because the penetrating valence electron samples large unscreened charge near the core. Interval rules and Landé factors follow from angular-momentum algebra.",
+     "equations": [
+      "H_{\\mathrm{so}}=A_{nl}\\,\\mathbf{L}\\cdot\\mathbf{S}",
+      "\\Delta E_{\\mathrm{so}}=\\frac{A_{nl}}{2}(2l+1)\\ \\text{between }j=l\\pm\\tfrac12"
+     ]
+    },
+    {
+     "heading": "Hyperfine structure from nuclear spin",
+     "body": "Nuclei with spin I produce a magnetic field at the electron, coupling I and J into total F. For s states the Fermi contact interaction dominates because electron density at the nucleus is nonzero; for higher l, dipole and orbital terms contribute. Ground-state hyperfine splitting of caesium-133 is 9.192631770 gigahertz exactly by definition of the second, while hydrogen's 1420 megahertz line maps galactic neutral hydrogen. Hyperfine intervals scale with electron density at the nucleus and nuclear magnetic moment, so they probe both atomic wavefunctions and nuclear structure. In laser cooling, hyperfine levels provide the cycling transition and repumping scheme; ignoring them makes optical molasses fail as atoms shelve in dark states.",
+     "equations": [
+      "H_{\\mathrm{hfs}}=A_{\\mathrm{hfs}}\\,\\mathbf{I}\\cdot\\mathbf{J}",
+      "E_F=\\frac{A_{\\mathrm{hfs}}}{2}[F(F+1)-I(I+1)-J(J+1)]"
+     ]
+    },
+    {
+     "heading": "Isotope shifts and nuclear size",
+     "body": "Changing neutron number shifts spectral lines through two mechanisms. The mass shift arises because reduced mass and correlated electron motion depend on nuclear mass, important in light atoms. The field or volume shift arises because finite nuclear charge distribution changes electron binding, largest for s electrons penetrating the nucleus and for heavy elements. Measuring isotope shifts across a chain therefore tracks changes in nuclear charge radius, including odd-even staggering from pairing. King plots compare shifts in two transitions to separate mass and field contributions and test for possible new electron-neutron interactions. Precision spectroscopy thus becomes a nuclear-structure tool, provided atomic theory calculations are accurate enough to interpret the measured shifts.",
+     "equations": [
+      "\\delta\\nu=\\delta\\nu_{\\mathrm{mass}}+F\\,\\delta\\langle r^2\\rangle"
+     ]
+    },
+    {
+     "heading": "Why alkalis dominate laboratories",
+     "body": "Rubidium and caesium offer strong D-line transitions reachable with diode lasers, vapour pressures convenient near room temperature or with mild heating, and hyperfine structure in the microwave domain for clocks and qubit encoding. Sodium's D lines connect to astronomy and guide-star lasers, which require strict laser safety control because high-power beams are projected into the sky. The same structure that makes alkalis convenient also creates complications: multiple hyperfine levels, optical pumping into dark states, and light shifts that must be controlled in clocks. A working spectroscopist therefore reads an alkali level diagram as an engineering document, marking cycling transitions, repumpers, and magnetically sensitive states before turning on any laser or heater.",
+     "equations": [
+      "\\lambda_{\\mathrm{Na\\ D}}\\approx589\\ \\mathrm{nm},\\qquad \\nu_{\\mathrm{Cs\\ hfs}}=9.192631770\\ \\mathrm{GHz}"
+     ]
+    }
+   ],
+   "regime": "Quantum-defect and perturbative spin-orbit models suit one valence electron outside an inert core. They break down for core-excited states, strong configuration mixing, and heavy alkalis where relativity and core polarization are large. First corrections are relativistic many-body theory, core-polarization potentials, and measured term values replacing model energies.",
+   "workedExample": {
+    "prompt": "Sodium D lines are at 588.995 nm and 589.592 nm. Find frequency splitting.",
+    "solution": "Delta nu approx c delta lambda/lambda^2 = (2.998e8)(0.597e-9)/(589e-9)^2 = 5.16e11 Hz. In wavenumbers about 17.2 cm^-1; energy h delta nu = 2.13 meV.",
+    "answer": "About 0.52 THz (17 cm^-1)."
+   },
+   "commonErrors": [
+    "Calling sodium D lines a single line; the doublet is the spin-orbit signature.",
+    "Attributing hyperfine splitting to electron spin alone; nuclear spin I is essential.",
+    "Using hydrogenic energies without quantum defect for alkali s and p levels."
+   ],
+   "cards": [
+    {
+     "q": "Why are alkali spectra hydrogen-like?",
+     "a": "One valence electron moves outside a closed, spherical core in a screened central potential.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 6"
+      }
+     ]
+    },
+    {
+     "q": "Which l has largest quantum defect?",
+     "a": "s states, because they penetrate the core most.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 6"
+      }
+     ]
+    },
+    {
+     "q": "Origin of sodium D doublet?",
+     "a": "Spin-orbit splitting of 3p into j=1/2 and 3/2, both decaying to 3s1/2.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 6"
+      }
+     ]
+    },
+    {
+     "q": "Define total F in hyperfine structure.",
+     "a": "F = I + J, coupling nuclear spin with electronic angular momentum.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 6"
+      }
+     ]
+    },
+    {
+     "q": "Why is contact interaction dominant for s states?",
+     "a": "Electron probability density at the nucleus is nonzero only for l=0.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 6"
+      }
+     ]
+    },
+    {
+     "q": "Caesium ground hyperfine frequency?",
+     "a": "9.192631770 GHz exactly, defining the SI second.",
+     "sourceRefs": [
+      {
+       "id": "bipm-si",
+       "locator": "SI Brochure, second definition"
+      }
+     ]
+    },
+    {
+     "q": "Two causes of isotope shift?",
+     "a": "Mass shift and field (nuclear volume) shift.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 6"
+      }
+     ]
+    },
+    {
+     "q": "Why do laser-cooling schemes need repumpers?",
+     "a": "Atoms optically pump into hyperfine states dark to the cooling laser and must be returned.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 9"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Sodium D-line separation is about:",
+     "options": [
+      "6.0 nm",
+      "60 nm",
+      "0.06 nm",
+      "0.6 nm"
+     ],
+     "answerIndex": 3,
+     "explanation": "Lines near 589.0 and 589.6 nm.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 6"
+      }
+     ]
+    },
+    {
+     "q": "Quantum defect ordering in alkalis is typically:",
+     "options": [
+      "delta_p largest",
+      "delta_s largest",
+      "all equal",
+      "delta_d largest"
+     ],
+     "answerIndex": 1,
+     "explanation": "Penetration decreases with l.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 6"
+      }
+     ]
+    },
+    {
+     "q": "Hyperfine structure requires nonzero:",
+     "options": [
+      "orbital l only",
+      "electron charge",
+      "nuclear spin I",
+      "core excitation"
+     ],
+     "answerIndex": 2,
+     "explanation": "Coupling I with J gives F levels.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 6"
+      }
+     ]
+    },
+    {
+     "q": "Hydrogen 21 cm line frequency is near:",
+     "options": [
+      "9.19 GHz",
+      "10.9 GHz",
+      "0.52 THz",
+      "1.42 GHz"
+     ],
+     "answerIndex": 3,
+     "explanation": "Ground-state hyperfine transition at 1420 MHz.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 6"
+      }
+     ]
+    },
+    {
+     "q": "Spin-orbit splitting down alkali group generally:",
+     "options": [
+      "increases strongly",
+      "vanishes for Cs",
+      "decreases sharply",
+      "stays identical"
+     ],
+     "answerIndex": 0,
+     "explanation": "Larger core charge and relativity increase splitting.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 6"
+      }
+     ]
+    },
+    {
+     "q": "Field isotope shift is largest for:",
+     "options": [
+      "free electrons only",
+      "s electrons, heavy atoms",
+      "f electrons, light atoms",
+      "core electrons only"
+     ],
+     "answerIndex": 1,
+     "explanation": "Penetration and large nuclear size maximize volume effect.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 6"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "Hyperfine energies",
+     "prompt": "For I=3/2, J=1/2, list F values and relative energies in units of A_hfs.",
+     "solution": "F=1,2. E_F=(A/2)[F(F+1)-15/4-3/4]: F=2 gives (A/2)(6-4.5)=0.75A; F=1 gives (A/2)(2-4.5)=-1.25A. Splitting 2A.",
+     "rubric": "Correct F range, bracket arithmetic, splitting stated.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 6"
+      }
+     ]
+    },
+    {
+     "kind": "derivation",
+     "title": "Interval rule",
+     "prompt": "Derive spin-orbit doublet separation from H=A L.S for general l.",
+     "solution": "L.S eigenvalues [j(j+1)-l(l+1)-3/4]/2: j=l+1/2 gives l/2; j=l-1/2 gives -(l+1)/2. Difference times A is A(2l+1)/2.",
+     "rubric": "Eigenvalues shown, subtraction correct, sign convention stated.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "ch. 6"
+      }
+     ]
+    },
+    {
+     "kind": "data",
+     "title": "Defect estimate",
+     "prompt": "Sodium 3s binding (ionization) is 5.14 eV; find quantum defect and compare with 3d expectation.",
+     "solution": "n*=sqrt(13.6/5.14)=1.63, delta_s=1.37. 3d defect near zero because d electron barely penetrates core, so near-hydrogenic.",
+     "rubric": "Arithmetic plus penetration contrast between s and d.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 6"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "geometry",
+    "title": "Sodium D-line level diagram",
+    "description": "3s ground level and spin-orbit split 3p levels with two D transitions labelled by wavelength.",
+    "spec": "Vertical energy axis; 3P3/2 and 3P1/2 separated, arrows to 3S1/2 at 589.0 and 589.6 nm."
+   },
+   "codeExercise": null,
+   "sources": [
+    {
+     "id": "foot-atomic-physics",
+     "locator": "ch. 6"
+    },
+    {
+     "id": "bipm-si",
+     "locator": "SI Brochure"
+    },
+    {
+     "id": "griffiths-qm",
+     "locator": "ch. 6"
+    }
+   ]
+  },
+  {
+   "id": "atoms-in-external-fields-zeeman-stark-paschenback-regimes",
+   "title": "Atoms in external fields: Zeeman, Stark, Paschen–Back regimes",
+   "entry": "Placing atoms in magnetic or electric fields splits and shifts their spectral lines in patterns that reveal angular momentum, magnetic moments and polarizability. This unit maps the regimes: weak-field Zeeman effect, strong-field Paschen-Back decoupling, and Stark shifts that are linear in hydrogen but usually quadratic elsewhere. These effects underpin magnetometry, spectral-line diagnostics in stars, and control of trapped atoms. You will learn to compare field interaction energy with fine and hyperfine splittings before choosing any formula, the step most often skipped.",
+   "study": [
+    {
+     "heading": "Magnetic moments and the Zeeman Hamiltonian",
+     "body": "An atom's magnetic moment combines orbital and spin contributions, with spin carrying roughly twice the gyromagnetic ratio of orbital motion. In a weak magnetic field the interaction is a perturbation on spin-orbit coupling, so J remains good and levels split by m_J with spacing set by the Landé g-factor times the Bohr magneton times field. Different g-factors for upper and lower levels produce anomalous Zeeman patterns with more than three components, historically key evidence for electron spin. Selection rules delta m equals zero for pi polarization parallel to field and plus or minus one for sigma components viewed appropriately. Measuring splitting therefore measures g-factors and field strength simultaneously only if one is independently known.",
+     "equations": [
+      "H_Z=\\mu_B\\mathbf{B}\\cdot(\\mathbf{L}+2\\mathbf{S})/\\hbar",
+      "\\Delta E=g_J\\mu_B B m_J",
+      "g_J=1+\\frac{J(J+1)+S(S+1)-L(L+1)}{2J(J+1)}"
+     ]
+    },
+    {
+     "heading": "Normal Zeeman effect and polarization",
+     "body": "When total spin is zero, g equals one for all levels and lines split into three components: an unshifted pi component and two sigma components shifted by plus or minus mu_B B over h in frequency. Lorentz explained this normal pattern classically with oscillating charges, and its polarization and viewing-direction dependence remain the cleanest diagnostic. Along the field, pi component disappears and sigma components are circularly polarized oppositely; across the field all three appear linearly polarized. In astrophysics, Zeeman splitting and polarization of spectral lines measure stellar and interstellar magnetic fields without probes. Confusing frequency shift with wavelength shift sign is common; convert carefully because longer wavelength means lower frequency and lower photon energy.",
+     "equations": [
+      "\\Delta\\nu=\\pm\\frac{\\mu_B B}{h}\\approx\\pm(13.996\\ \\mathrm{GHz/T})B"
+     ]
+    },
+    {
+     "heading": "Paschen-Back regime: decoupling L and S",
+     "body": "When magnetic interaction becomes comparable to spin-orbit splitting, J stops being a good quantum number and L and S precess independently about the field. This Paschen-Back regime reorganizes levels by m_L and m_S, with energies approximately mu_B B times (m_L plus 2 m_S) plus residual spin-orbit term proportional to m_L m_S. Patterns simplify toward normal-triplet-like spacing but with additional structure. The crossover field can be estimated by equating mu_B B with fine-structure splitting; for sodium 3p splitting near 0.5 terahertz, that field is tens of tesla, while for hyperfine structure the analogous decoupling of I and J occurs at millitesla fields and matters daily in atomic clocks and magnetometers.",
+     "equations": [
+      "E\\approx\\mu_B B(m_L+2m_S)+A m_L m_S",
+      "\\mu_B B_{\\mathrm{cross}}\\sim\\Delta E_{\\mathrm{fs}}"
+     ]
+    },
+    {
+     "heading": "Stark effect: linear versus quadratic",
+     "body": "An electric field perturbs atoms through dipole interaction. Hydrogen's degenerate n manifold contains states of opposite parity, giving permanent-dipole-like linear Stark shifts proportional to field, with parabolic quantum numbers organising the pattern. Most other atomic states have definite parity and no permanent dipole, so first-order shift vanishes and second-order quadratic Stark shift appears, proportional to polarizability times field squared, usually lowering ground-state energy. Rydberg atoms are extraordinarily polarizable, scaling roughly as n to the seventh, making them sensitive electrometers but also vulnerable to stray fields. In condensed matter and molecules, permanent dipoles and local fields complicate the picture beyond isolated-atom formulas used here.",
+     "equations": [
+      "H_S=-\\mathbf{d}\\cdot\\mathbf{E}=e\\mathbf{E}\\cdot\\mathbf{r}",
+      "\\Delta E_{\\mathrm{quad}}=-\\frac12\\alpha_{\\mathrm{pol}}E^2"
+     ]
+    },
+    {
+     "heading": "Choosing the regime before calculating",
+     "body": "Every external-field problem begins with an energy-scale comparison: field interaction versus fine structure, hyperfine structure, and level spacing to neighbouring states. If the field term is smallest, perturbation theory in coupled basis works and good quantum numbers survive. If it dominates internal coupling, decouple angular momenta and treat internal terms as perturbation. Between regimes, diagonalize the combined Hamiltonian numerically in a basis spanning relevant m states; analytic labels become approximate. The same discipline applies to laser fields, where light shifts compete with detuning and linewidth. Reporting a Zeeman or Stark shift without stating regime and polarization geometry is incomplete, because the same atom gives different patterns as field strength and viewing direction change.",
+     "equations": [
+      "\\text{compare }\\mu_B B,\\ dE\\ \\text{with }\\Delta E_{\\mathrm{fs}},\\ \\Delta E_{\\mathrm{hfs}}"
+     ]
+    }
+   ],
+   "regime": "Weak-field formulas require field interaction well below the splitting that defines good quantum numbers. First breakdown is level mixing and avoided crossings as Paschen-Back or strong-Stark regimes approach; hydrogen linear Stark theory also fails when field ionization begins. Precision work diagonalizes full Hamiltonians including hyperfine and diamagnetic terms.",
+   "workedExample": {
+    "prompt": "Estimate normal Zeeman frequency shift at B=0.50 T and wavelength shift near 600 nm.",
+    "solution": "Delta nu = 13.996 GHz/T * 0.50 T = 7.00 GHz. Delta lambda approx lambda^2 delta nu/c = (600e-9)^2(7.00e9)/(3.00e8)=8.4e-12 m = 8.4 pm.",
+    "answer": "7.0 GHz, about 8 pm at 600 nm."
+   },
+   "commonErrors": [
+    "Applying weak-field g_J formula in Paschen-Back regime where J is not good.",
+    "Expecting linear Stark shift for nondegenerate parity eigenstates; usually quadratic.",
+    "Ignoring polarization and viewing geometry when counting Zeeman components."
+   ],
+   "cards": [
+    {
+     "q": "Bohr magneton value?",
+     "a": "9.274e-24 J/T; mu_B/h = 13.996 GHz/T.",
+     "sourceRefs": [
+      {
+       "id": "nist-codata",
+       "locator": "Bohr magneton"
+      }
+     ]
+    },
+    {
+     "q": "When is Zeeman effect 'normal'?",
+     "a": "Total spin S=0, g=1, giving three components split by mu_B B.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 7"
+      }
+     ]
+    },
+    {
+     "q": "What decouples in Paschen-Back regime?",
+     "a": "L and S precess independently about B; J is no longer good.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 7"
+      }
+     ]
+    },
+    {
+     "q": "Why is hydrogen Stark effect linear?",
+     "a": "Degenerate opposite-parity states in same n manifold mix to give dipole-like first-order shifts.",
+     "sourceRefs": [
+      {
+       "id": "griffiths-qm",
+       "locator": "ch. 6"
+      }
+     ]
+    },
+    {
+     "q": "Why quadratic Stark elsewhere?",
+     "a": "Definite-parity states have zero permanent dipole; shift is second order via polarizability.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 7"
+      }
+     ]
+    },
+    {
+     "q": "Selection rules for m in Zeeman transitions?",
+     "a": "Delta m=0 (pi), +/-1 (sigma), geometry-dependent polarization.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 7"
+      }
+     ]
+    },
+    {
+     "q": "Landé g-factor purpose?",
+     "a": "Projects L+2S onto J direction in weak field, giving level-specific splitting.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 7"
+      }
+     ]
+    },
+    {
+     "q": "First step in any field problem?",
+     "a": "Compare field energy with fine/hyperfine splittings to identify regime.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 7"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Normal Zeeman shift at 1.0 T is about:",
+     "options": [
+      "1.40 GHz",
+      "0.140 GHz",
+      "140 GHz",
+      "14.0 GHz"
+     ],
+     "answerIndex": 3,
+     "explanation": "mu_B/h = 13.996 GHz/T.",
+     "sourceRefs": [
+      {
+       "id": "nist-codata",
+       "locator": "Bohr magneton"
+      }
+     ]
+    },
+    {
+     "q": "Paschen-Back regime begins when mu_B B is comparable to:",
+     "options": [
+      "fine-structure splitting",
+      "nuclear binding",
+      "thermal energy only",
+      "gross binding energy"
+     ],
+     "answerIndex": 0,
+     "explanation": "Field must rival spin-orbit coupling to decouple L and S.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 7"
+      }
+     ]
+    },
+    {
+     "q": "Quadratic Stark shift scales as:",
+     "options": [
+      "E squared",
+      "E to first power",
+      "logarithm of E",
+      "square root of E"
+     ],
+     "answerIndex": 0,
+     "explanation": "Second-order perturbation via polarizability.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 7"
+      }
+     ]
+    },
+    {
+     "q": "Viewing along B, normal Zeeman pi component:",
+     "options": [
+      "is circular",
+      "shifts most",
+      "is absent",
+      "dominates spectrum"
+     ],
+     "answerIndex": 2,
+     "explanation": "Delta m=0 radiation has no component along field axis.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 7"
+      }
+     ]
+    },
+    {
+     "q": "Spin gyromagnetic ratio is about:",
+     "options": [
+      "zero always",
+      "twice orbital",
+      "equal to orbital",
+      "half orbital"
+     ],
+     "answerIndex": 1,
+     "explanation": "g_s approximately 2 versus g_l=1.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 7"
+      }
+     ]
+    },
+    {
+     "q": "Rydberg polarizability grows roughly as:",
+     "options": [
+      "constant in n",
+      "n to fourth",
+      "n to seventh",
+      "n squared"
+     ],
+     "answerIndex": 2,
+     "explanation": "Huge size and small spacings give ~n^7 scaling.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 7"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "Crossover field",
+     "prompt": "Estimate Paschen-Back crossover for a level with fine splitting 10 GHz.",
+     "solution": "mu_B B/h=10 GHz gives B=10/13.996=0.71 T. Order-of-magnitude only; g-factors modify by factors near unity.",
+     "rubric": "Equates scales, arithmetic with GHz/T, states estimate nature.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 7"
+      }
+     ]
+    },
+    {
+     "kind": "derivation",
+     "title": "g-factor projection",
+     "prompt": "Explain why weak-field splitting uses g_J rather than separate L and S moments.",
+     "solution": "Fast precession of L and S about J averages perpendicular components away; only projection of L+2S on J survives, giving g_J by vector-model geometry.",
+     "rubric": "Mentions averaging, projection, and J as good quantum number in weak field.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 7"
+      }
+     ]
+    },
+    {
+     "kind": "data",
+     "title": "Stark scaling",
+     "prompt": "A ground state shifts -2.0 MHz at E=1.0e5 V/m quadratically. Predict shift at 3.0e5 V/m.",
+     "solution": "Scale by (3)^2=9: -18 MHz, provided no nearby level mixing or ionization.",
+     "rubric": "Square scaling applied, validity condition stated.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 7"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "plot",
+    "title": "Zeeman to Paschen-Back crossover",
+    "description": "Level energies versus magnetic field showing linear weak-field splitting bending into decoupled regime with avoided crossings.",
+    "spec": "Axes B (T) vs energy shift (GHz); curves labelled by m_J at low field, m_L,m_S at high field."
+   },
+   "codeExercise": null,
+   "sources": [
+    {
+     "id": "foot-atomic-physics",
+     "locator": "ch. 7"
+    },
+    {
+     "id": "nist-codata",
+     "locator": "Bohr magneton"
+    },
+    {
+     "id": "griffiths-qm",
+     "locator": "ch. 6"
+    }
+   ]
+  },
+  {
+   "id": "molecular-bonding-physics-lcao-molecular-orbitals-bornoppenheime",
+   "title": "Molecular bonding physics: LCAO/molecular orbitals, Born–Oppenheimer approximation",
+   "entry": "Why do two hydrogen atoms bind while two helium atoms barely do? This unit answers with physics rather than chemical rules: electrons occupy molecular orbitals formed by combining atomic orbitals, bonding combinations lower energy, and heavy nuclei move slowly enough to treat separately. The Born-Oppenheimer separation underlies almost all molecular spectra and quantum chemistry. You will build H2+ and H2 qualitatively, read potential-energy curves, and know where the approximation fails, including conical intersections and nonadiabatic transitions.",
+   "study": [
+    {
+     "heading": "Born-Oppenheimer separation of motion",
+     "body": "Nuclei are thousands of times heavier than electrons, so electrons adjust almost instantly to nuclear positions while nuclei move in the potential created by the electronic energy at fixed separation. Formally, solve electronic Schrödinger equation with nuclear coordinates as parameters, obtaining electronic energy as function of internuclear distance R; add nuclear repulsion to get potential-energy curve governing vibration and rotation. Corrections involve nuclear kinetic energy acting on electronic wavefunction and are small when electronic states are well separated. Near degeneracies, especially conical intersections in polyatomic molecules, separation fails and nonadiabatic coupling drives photochemistry and charge transfer. Recognising that failure mode distinguishes physical understanding from routine use of potential curves.",
+     "equations": [
+      "[T_e+V(\\mathbf{r};\\mathbf{R})]\\psi_e=E_e(\\mathbf{R})\\psi_e",
+      "[T_N+E_e(\\mathbf{R})+V_{NN}(R)]\\chi=E\\chi"
+     ]
+    },
+    {
+     "heading": "LCAO for H2+: bonding and antibonding",
+     "body": "The simplest molecule, one electron and two protons, is built from hydrogen 1s orbitals on each centre. Symmetric combination piles electron density between nuclei, where it attracts both and screens their repulsion, giving bonding sigma_g orbital with energy minimum at finite R. Antisymmetric combination has a node between nuclei, depletes bonding density, and is antibonding sigma_u-star, repulsive at relevant distances. Overlap integral S measures nonorthogonality of atomic orbitals and enters normalization and energy expressions through Coulomb and exchange-type integrals. Even this crude basis predicts binding qualitatively; adding polarization functions and exact solution in prolate spheroidal coordinates gives quantitative H2+ curve with equilibrium near 1.06 angstrom and dissociation energy about 2.65 electronvolts.",
+     "equations": [
+      "\\psi_{\\pm}=\\frac{\\phi_A\\pm\\phi_B}{\\sqrt{2(1\\pm S)}}",
+      "E_{\\pm}=\\frac{H_{AA}\\pm H_{AB}}{1\\pm S}"
+     ]
+    },
+    {
+     "heading": "H2, He2 and bond order",
+     "body": "Neutral H2 places two electrons with opposite spins in bonding orbital, deepening binding to about 4.75 electronvolts at 0.74 angstrom; simple molecular-orbital theory overestimates ionic character, corrected by configuration mixing with Heitler-London valence-bond picture. He2 would place two electrons in bonding and two in antibonding orbitals, net bond order zero, so no stable chemical bond forms, only weak van der Waals attraction at large separation. Bond order, half the difference between bonding and antibonding electron counts, organises O2 paramagnetism as well: molecular orbitals leave two unpaired electrons in degenerate pi-star orbitals, explaining attraction to magnets that Lewis structures miss. Symmetry labels g/u and sigma/pi encode behaviour under inversion and rotation about internuclear axis.",
+     "equations": [
+      "\\text{bond order}=\\frac{N_{\\mathrm{bonding}}-N_{\\mathrm{antibonding}}}{2}"
+     ]
+    },
+    {
+     "heading": "Potential-energy curves and molecular constants",
+     "body": "A bound electronic state has potential minimum at equilibrium distance R_e, depth D_e from minimum to dissociation, and curvature giving vibrational frequency. Spectroscopists quote D_0 from lowest vibrational level, smaller than D_e by zero-point energy. Long-range tail approaches dissociation with van der Waals minus C6 over R to sixth for neutral fragments, while ionic states show Coulomb tail. Repulsive curves, curve crossings and avoided crossings determine photodissociation and predissociation. Reading a curve means extracting forces as negative slope, turning points at given total energy, and Franck-Condon overlaps for transitions, because electronic jumps are fast compared with nuclear motion so R hardly changes during photon absorption.",
+     "equations": [
+      "U(R)\\approx U(R_e)+\\tfrac12 k(R-R_e)^2",
+      "D_0=D_e-\\tfrac12\\hbar\\omega_e"
+     ]
+    },
+    {
+     "heading": "From diatomics to larger molecules",
+     "body": "Linear combination of atomic orbitals generalises to basis sets in quantum chemistry, where Hartree-Fock, density-functional and coupled-cluster methods trade accuracy against cost. Symmetry-adapted orbitals, hybridization language and frontier-orbital ideas are interpretive tools, not observables; total density and energy are physical. Physics boundary matters: bonding depth, reactivity and synthesis belong to chemistry, while this unit supplies electronic structure, potential curves and spectra that chemistry builds on. Modern calculations must report basis, method and convergence, because an orbital diagram without method is a cartoon. Experimental bond lengths and dissociation energies remain benchmarks that expose correlation and relativistic errors, especially for heavy-element molecules.",
+     "equations": [
+      "\\psi_i=\\sum_\\mu c_{\\mu i}\\phi_\\mu"
+     ]
+    }
+   ],
+   "regime": "Born-Oppenheimer and single-configuration molecular-orbital pictures work when electronic states are separated and correlation is modest. Breakdown occurs at conical intersections, bond dissociation with near-degenerate configurations, and strong multireference character. First corrections are configuration interaction, nonadiabatic coupling terms, and relativistic treatment for heavy nuclei.",
+   "workedExample": {
+    "prompt": "Using bond order, explain why H2 binds, He2 does not, and O2 is paramagnetic (MO filling given in study).",
+    "solution": "H2: 2 bonding, 0 antibonding, order 1. He2: 2 bonding, 2 antibonding, order 0, no net bond. O2 bond order 2 with two unpaired pi-star electrons by Hund filling of degenerate orbitals, hence paramagnetic.",
+    "answer": "Bond orders 1, 0, 2; O2 has two unpaired electrons."
+   },
+   "commonErrors": [
+    "Saying electrons are shared equally in all bonds; polar bonds have unequal orbital coefficients.",
+    "Treating bond order as exact observable rather than model bookkeeping.",
+    "Ignoring nuclear repulsion when explaining bonding energy minimum."
+   ],
+   "cards": [
+    {
+     "q": "State Born-Oppenheimer approximation.",
+     "a": "Electrons solved at fixed nuclear geometry; nuclei move on resulting potential-energy surface.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 8"
+      }
+     ]
+    },
+    {
+     "q": "Bonding orbital density feature?",
+     "a": "Enhanced electron density between nuclei, screening nuclear repulsion.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 8"
+      }
+     ]
+    },
+    {
+     "q": "Antibonding orbital feature?",
+     "a": "Node between nuclei and depleted internuclear density; energy raised.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 8"
+      }
+     ]
+    },
+    {
+     "q": "Difference between D_e and D_0?",
+     "a": "D_e from potential minimum; D_0 from lowest vibrational level, smaller by zero-point energy.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 8"
+      }
+     ]
+    },
+    {
+     "q": "Why is He2 unbound chemically?",
+     "a": "Bonding and antibonding orbitals both filled; bond order zero.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 9"
+      }
+     ]
+    },
+    {
+     "q": "What does overlap S represent?",
+     "a": "Nonorthogonality integral of atomic orbitals on different centres.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 8"
+      }
+     ]
+    },
+    {
+     "q": "Franck-Condon principle in one line?",
+     "a": "Electronic transitions are vertical in R because nuclei barely move during photon absorption.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 8"
+      }
+     ]
+    },
+    {
+     "q": "Where does Born-Oppenheimer fail?",
+     "a": "Near electronic degeneracies/conical intersections with strong nonadiabatic coupling.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 8"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "H2 equilibrium bond length is about:",
+     "options": [
+      "1.40 angstrom",
+      "0.74 angstrom",
+      "2.00 angstrom",
+      "0.37 angstrom"
+     ],
+     "answerIndex": 1,
+     "explanation": "Measured R_e about 0.74 angstrom.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 8"
+      }
+     ]
+    },
+    {
+     "q": "Bond order of He2 in simple MO model is:",
+     "options": [
+      "0",
+      "2",
+      "1",
+      "1/2"
+     ],
+     "answerIndex": 0,
+     "explanation": "Two bonding and two antibonding electrons cancel.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 9"
+      }
+     ]
+    },
+    {
+     "q": "Bonding combination of 1s orbitals has:",
+     "options": [
+      "zero overlap always",
+      "higher energy always",
+      "node between nuclei",
+      "density between nuclei"
+     ],
+     "answerIndex": 3,
+     "explanation": "Constructive interference builds internuclear density.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 8"
+      }
+     ]
+    },
+    {
+     "q": "D_0 compared with D_e is:",
+     "options": [
+      "smaller by zero-point",
+      "exactly equal always",
+      "larger by zero-point",
+      "unrelated quantity"
+     ],
+     "answerIndex": 0,
+     "explanation": "Dissociation from v=0 needs less than well depth.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 8"
+      }
+     ]
+    },
+    {
+     "q": "O2 paramagnetism implies:",
+     "options": [
+      "all electrons paired",
+      "no pi orbitals",
+      "ionic bonding only",
+      "two unpaired electrons"
+     ],
+     "answerIndex": 3,
+     "explanation": "Degenerate pi-star orbitals singly occupied.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 9"
+      }
+     ]
+    },
+    {
+     "q": "Long-range neutral-neutral attraction varies as:",
+     "options": [
+      "-C/R",
+      "exponential only",
+      "-C6/R^6",
+      "-C/R^2"
+     ],
+     "answerIndex": 2,
+     "explanation": "Van der Waals dispersion tail.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 8"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "Curve reading",
+     "prompt": "A potential has minimum -4.75 eV at 0.74 angstrom and vibrational quantum 0.54 eV. Estimate D_0.",
+     "solution": "D_0 approx D_e - half quantum = 4.75-0.27=4.48 eV, close to measured about 4.48 eV.",
+     "rubric": "Subtracts zero-point half quantum, units eV, labels harmonic estimate.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 8"
+      }
+     ]
+    },
+    {
+     "kind": "simulation",
+     "title": "Overlap integral",
+     "prompt": "Compute 1s overlap S(R)=(1+R/a0+(R/a0)^2/3)exp(-R/a0) at R=a0 and 2a0.",
+     "solution": "At R=a0: (1+1+1/3)e^-1=0.858. At 2a0: (1+2+4/3)e^-2=0.586. Overlap remains large at chemical distances.",
+     "rubric": "Formula applied correctly; interprets large overlap.",
+     "code": "import math\nfor x in (1,2):\n    print(x,(1+x+x*x/3)*math.exp(-x))",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 8"
+      }
+     ]
+    },
+    {
+     "kind": "derivation",
+     "title": "Symmetry labels",
+     "prompt": "Explain g/u and sigma/pi labels for homonuclear diatomic orbitals.",
+     "solution": "g/u: even/odd under inversion through centre. Sigma/pi/delta: |m|=0,1,2 for angular momentum projection on internuclear axis.",
+     "rubric": "Both symmetry operations named with quantum meaning.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 8"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "plot",
+    "title": "Bonding and antibonding potential curves",
+    "description": "H2+ style potential energy versus internuclear distance: bonding curve with minimum, antibonding repulsive curve, dissociation asymptote.",
+    "spec": "Axes R (angstrom) vs U(R) (eV); mark R_e, D_e, asymptote at zero."
+   },
+   "codeExercise": {
+    "title": "Overlap versus separation",
+    "prompt": "Tabulate 1s overlap S(R) for R/a0 = 0.5 to 4 and identify where S falls below 0.1.",
+    "starter": "import math\ndef S(x):\n    return (1+x+x*x/3)*math.exp(-x)\n# TODO print table",
+    "expected": "S(1)=0.858, S(2)=0.586, S(4)=0.189; below 0.1 near R/a0 about 5."
+   },
+   "sources": [
+    {
+     "id": "foot-atomic-physics",
+     "locator": "ch. 8"
+    },
+    {
+     "id": "openstax-up3",
+     "locator": "ch. 9"
+    }
+   ]
+  },
+  {
+   "id": "molecular-rotation-vibration-spectra-selection-rules",
+   "title": "Molecular rotation & vibration spectra, selection rules",
+   "entry": "Molecules rotate and vibrate with quantized energies far smaller than electronic transitions, producing microwave and infrared spectra that identify substances in laboratories, atmospheres and interstellar clouds. This unit derives rotational ladders and vibrational levels from rigid-rotor and harmonic models, then adds centrifugal distortion, anharmonicity and selection rules. You will predict line spacings, extract bond lengths from spectra, and distinguish pure rotation, vibration-rotation bands and Raman activity without treating every spectral feature as an electronic transition.",
+   "study": [
+    {
+     "heading": "Rigid rotor quantization",
+     "body": "A diatomic molecule rotating about its centre of mass has moment of inertia mu R_e squared, with mu reduced mass. Angular momentum quantization gives rotational energies B J(J+1), where rotational constant B equals hbar squared over twice moment of inertia, often quoted in wavenumbers or frequency. Levels grow quadratically, spacing between adjacent levels increases linearly. Pure rotational electric-dipole transitions require permanent dipole moment, so HCl and CO absorb microwaves while H2 and N2 do not, though they show Raman spectra. Selection rule delta J equals plus or minus one gives equally spaced lines at twice B, four B, and so on in frequency units, a comb from which B and bond length follow directly.",
+     "equations": [
+      "E_J=BJ(J+1),\\qquad B=\\frac{\\hbar^2}{2\\mu R_e^2}",
+      "\\nu_{J\\to J+1}=2B(J+1)/h"
+     ]
+    },
+    {
+     "heading": "Vibration as harmonic oscillator, then anharmonic",
+     "body": "Near potential minimum, internuclear motion is approximately harmonic with frequency set by curvature and reduced mass, giving equally spaced levels with zero-point energy. Real potentials soften toward dissociation, so levels crowd together: anharmonic correction subtracts term proportional to (v plus one half) squared, characterised by omega_e x_e. Vibration-rotation spectra combine both motions; rotational constant decreases with vibrational excitation because average bond length grows, encoded in alpha_e. Isotopic substitution lowers frequencies through reduced mass while electronic potential stays nearly unchanged under Born-Oppenheimer, a powerful assignment test. Infrared activity requires dipole moment changing during vibration, so homonuclear diatomics are infrared-inactive in fundamental band despite vibrating perfectly well.",
+     "equations": [
+      "E_v=\\hbar\\omega_e(v+\\tfrac12)-\\hbar\\omega_e x_e(v+\\tfrac12)^2",
+      "\\omega_e=\\sqrt{k/\\mu}"
+     ]
+    },
+    {
+     "heading": "Selection rules and band structure",
+     "body": "Electric-dipole vibration-rotation transitions of a diatomic have delta v equals plus or minus one for fundamental, weaker overtones delta v equals plus or minus two from anharmonicity and dipole nonlinearity, and delta J equals plus or minus one, forming P branch (delta J minus one) and R branch (plus one) with a gap at band origin where Q branch would be. Polyatomic molecules with perpendicular bands can show Q branches. Raman scattering follows polarizability change and delta J equals zero, plus or minus two. Nuclear spin statistics can remove alternate rotational levels entirely, as in H2 ortho/para forms and CO2 symmetry restrictions, so missing lines carry structural information rather than indicating instrument failure.",
+     "equations": [
+      "\\Delta v=\\pm1,\\ \\Delta J=\\pm1\\ (\\mathrm{IR\\ diatomic})",
+      "\\Delta J=0,\\pm2\\ (\\mathrm{Raman})"
+     ]
+    },
+    {
+     "heading": "Centrifugal distortion and high-J behaviour",
+     "body": "Rotation stretches the bond, increasing moment of inertia and lowering energies relative to rigid rotor; correction term minus D J squared (J plus one) squared, with D much smaller than B, grows important at high J. At still higher excitation, rotation-vibration coupling, Coriolis interactions in polyatomics, and eventual dissociation limit the polynomial energy expansion. Spectroscopists fit effective Hamiltonians with constants B_v, D_v and higher terms, reporting uncertainties and range of validity. Extrapolating fitted constants far beyond observed J or v is a classic error, especially for atmospheric retrievals and exoplanet spectra where hot bands from thermally populated excited states contribute significantly and line lists must include them explicitly.",
+     "equations": [
+      "E_{vJ}=G(v)+B_vJ(J+1)-D_vJ^2(J+1)^2"
+     ]
+    },
+    {
+     "heading": "Reading spectra quantitatively",
+     "body": "A rotational comb spacing gives B; combining B with reduced mass yields bond length. Carbon monoxide B near 1.93 inverse centimetres implies R near 1.13 angstrom, while HCl larger B near 10.6 inverse centimetres reflects light hydrogen and shorter spacing in energy despite similar bond length scale. Vibrational band origin gives omega_e and force constant, a measure of bond stiffness correlating with bond order. Intensities encode temperature through Boltzmann populations and degeneracy 2J plus one, enabling rotational thermometry in flames, plasmas and molecular clouds. Pressure broadening, Doppler width and instrumental resolution decide whether individual lines resolve; unresolved band contours still constrain temperature and column density when modelled honestly with line-shape physics.",
+     "equations": [
+      "R_e=\\sqrt{\\frac{\\hbar^2}{2\\mu B}}",
+      "N_J\\propto(2J+1)e^{-E_J/k_BT}"
+     ]
+    }
+   ],
+   "regime": "Rigid-rotor/harmonic models hold near equilibrium for low J and v. First corrections are centrifugal distortion, anharmonicity and rotation-vibration coupling; near dissociation or for floppy molecules, full potential surfaces and variational nuclear-motion calculations replace polynomial constants. Selection rules assume electric-dipole approximation.",
+   "workedExample": {
+    "prompt": "CO rotational constant B=1.93 cm^-1. Find J=0 to 1 transition frequency and wavenumber.",
+    "solution": "Wavenumber = 2B = 3.86 cm^-1. Frequency = c * wavenumber = (2.998e10 cm/s)(3.86 cm^-1)=1.16e11 Hz = 116 GHz, matching known CO line near 115 GHz (B_v refinement).",
+    "answer": "3.86 cm^-1, about 116 GHz."
+   },
+   "commonErrors": [
+    "Expecting pure rotational IR absorption from H2 or N2, which lack permanent dipole.",
+    "Using delta J=0 Q branch for diatomic vibration-rotation fundamental; it is absent.",
+    "Treating vibrational levels as equally spaced up to dissociation; anharmonicity crowds them."
+   ],
+   "cards": [
+    {
+     "q": "Rotational energy formula?",
+     "a": "E_J = B J(J+1), B = hbar^2/(2 mu R_e^2).",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 8"
+      }
+     ]
+    },
+    {
+     "q": "Requirement for pure rotational absorption?",
+     "a": "Permanent electric dipole moment.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 8"
+      }
+     ]
+    },
+    {
+     "q": "Why are H2 vibrational levels IR inactive?",
+     "a": "No dipole change during vibration in homonuclear diatomic.",
+     "sourceRefs": [
+      {
+       "id": "openstax-up3",
+       "locator": "ch. 9"
+      }
+     ]
+    },
+    {
+     "q": "P and R branches correspond to?",
+     "a": "Delta J = -1 (P) and +1 (R); gap at band origin.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 8"
+      }
+     ]
+    },
+    {
+     "q": "Effect of anharmonicity on level spacing?",
+     "a": "Spacing decreases with v as potential softens toward dissociation.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 8"
+      }
+     ]
+    },
+    {
+     "q": "Centrifugal distortion sign and form?",
+     "a": "-D J^2(J+1)^2, lowering high-J energies as bond stretches.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 8"
+      }
+     ]
+    },
+    {
+     "q": "Isotope effect on vibrational frequency?",
+     "a": "Heavier isotope lowers frequency via larger reduced mass, potential nearly unchanged.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 8"
+      }
+     ]
+    },
+    {
+     "q": "Rotational intensity temperature dependence?",
+     "a": "Population proportional to (2J+1) exp(-E_J/k_B T).",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 8"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Adjacent rotational line spacing (frequency units) is about:",
+     "options": [
+      "4B/h",
+      "B squared",
+      "B/h",
+      "2B/h"
+     ],
+     "answerIndex": 3,
+     "explanation": "Transitions at 2B(J+1)/h give comb spacing 2B/h.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 8"
+      }
+     ]
+    },
+    {
+     "q": "Which molecule shows pure rotational microwave absorption?",
+     "options": [
+      "O2 strongly",
+      "N2",
+      "CO",
+      "H2"
+     ],
+     "answerIndex": 2,
+     "explanation": "CO has permanent dipole; homonuclear species do not.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 8"
+      }
+     ]
+    },
+    {
+     "q": "Fundamental IR selection rule for v is:",
+     "options": [
+      "delta v = 0 only",
+      "any delta v equally",
+      "delta v = +/-1",
+      "delta v = +/-2 only"
+     ],
+     "answerIndex": 2,
+     "explanation": "Harmonic dipole approximation; overtones weaker.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 8"
+      }
+     ]
+    },
+    {
+     "q": "Anharmonic levels near dissociation:",
+     "options": [
+      "become rotational",
+      "crowd together",
+      "stay equal",
+      "spread apart"
+     ],
+     "answerIndex": 1,
+     "explanation": "Potential flattening reduces spacing.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 8"
+      }
+     ]
+    },
+    {
+     "q": "Raman rotational selection rule includes:",
+     "options": [
+      "delta J = 0, +/-2",
+      "delta J = +/-1 only",
+      "no transitions",
+      "delta J = +/-3"
+     ],
+     "answerIndex": 0,
+     "explanation": "Polarizability tensor gives 0, +/-2.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 8"
+      }
+     ]
+    },
+    {
+     "q": "Heavier isotope, same potential, B value:",
+     "options": [
+      "doubles always",
+      "decreases",
+      "unchanged exactly",
+      "increases"
+     ],
+     "answerIndex": 1,
+     "explanation": "B inversely proportional to reduced mass.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 8"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "Bond length from B",
+     "prompt": "HCl B=10.59 cm^-1, reduced mass approx 1.63e-27 kg. Estimate R_e.",
+     "solution": "Convert B to joules: B_J = h c (100*10.59)=2.10e-21 J. R=sqrt(hbar^2/(2 mu B_J))=sqrt(1.11e-68/(6.86e-48))=1.27e-10 m=1.27 angstrom.",
+     "rubric": "Unit conversion cm^-1 to J shown; result near known 1.27 angstrom.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 8"
+      }
+     ]
+    },
+    {
+     "kind": "derivation",
+     "title": "Comb spacing",
+     "prompt": "Derive rotational transition frequencies and spacing.",
+     "solution": "E_{J+1}-E_J=B[(J+1)(J+2)-J(J+1)]=2B(J+1). Successive lines differ by 2B.",
+     "rubric": "Algebra explicit; states B units consistent.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 8"
+      }
+     ]
+    },
+    {
+     "kind": "data",
+     "title": "Branch assignment",
+     "prompt": "Band origin 2143 cm^-1 (CO), B approx 1.93 cm^-1. Estimate first R and P line positions ignoring B change.",
+     "solution": "R(0)=origin+2B=2146.9 cm^-1. P(1)=origin-2B=2139.1 cm^-1. Gap about 7.7 cm^-1 at origin.",
+     "rubric": "Correct branch directions and missing Q branch noted.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 8"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "plot",
+    "title": "Vibration-rotation band",
+    "description": "Stick spectrum with P branch below band origin, R branch above, gap at origin, intensity envelope from thermal populations.",
+    "spec": "Axes wavenumber (cm^-1) vs intensity; sticks at origin +/- 2B(J+1) approx, envelope peaked at moderate J."
+   },
+   "codeExercise": null,
+   "sources": [
+    {
+     "id": "foot-atomic-physics",
+     "locator": "ch. 8"
+    },
+    {
+     "id": "openstax-up3",
+     "locator": "ch. 9"
+    }
+   ]
+  },
+  {
+   "id": "laser-cooling-trapping-optical-lattices-laser-safety-framing",
+   "title": "Laser cooling & trapping, optical lattices (laser safety framing)",
+   "entry": "Laser light can slow atoms from hundreds of metres per second to millimetres per second, creating the ultracold samples behind atomic clocks, quantum simulators and precision tests. This unit explains Doppler cooling, magneto-optical traps, sub-Doppler mechanisms and optical lattices. Laser safety framing is integral: cooling lasers are typically Class 3B or 4, invisible near-infrared beams can injure eyes before blink reflex, and work requires rated eyewear, beam blocks, interlocks and training. Never view beams or specular reflections directly, and treat fibre outputs as live beams.",
+   "study": [
+    {
+     "heading": "Radiation pressure and Doppler cooling",
+     "body": "An atom absorbing a photon gains momentum hbar k along beam direction, then re-emits spontaneously in random direction, so repeated cycles produce net force opposing motion when laser is tuned below resonance. A moving atom Doppler-shifts counter-propagating light toward resonance and co-propagating light away, giving velocity-dependent damping, optical molasses. Scattering rate saturates with intensity and detuning through two-level Bloch physics; maximum force is hbar k times half the decay rate. Six beams in three axes cool all directions but do not confine position. Repumper lasers return atoms from dark hyperfine states. Beam alignment, polarization and magnetic-field zeroing determine whether molasses actually reaches microkelvin temperatures or merely slows a beam.",
+     "equations": [
+      "F=\\hbar k\\,\\Gamma_{\\mathrm{sc}},\\qquad \\Gamma_{\\mathrm{sc}}=\\frac{\\Gamma}{2}\\frac{s}{1+s+(2\\delta/\\Gamma)^2}",
+      "\\delta=\\omega_L-\\omega_0<0\\ \\text{for cooling}"
+     ]
+    },
+    {
+     "heading": "Doppler and recoil limits",
+     "body": "Cooling competes with heating from random spontaneous-emission recoils and absorption shot noise. Balancing damping against momentum diffusion gives Doppler temperature hbar Gamma over twice Boltzmann constant; for rubidium D2 line this is about 146 microkelvin. Recoil temperature, from single-photon momentum, is lower, near 0.36 microkelvin for rubidium, and sub-Doppler methods approach it. Temperature here describes velocity distribution width of a dilute gas, not equilibrium with walls; quoting it requires stating measurement method such as time-of-flight expansion. Evaporative cooling then removes hottest atoms in a conservative trap to reach Bose-Einstein condensation, because standard MOT and molasses cooling does not reach condensation phase-space density, once reabsorption and light-assisted collisions limit density in the trap; all-laser condensation has been demonstrated only with specialised methods (strontium in 2013, Rb-87 in 2017).",
+     "equations": [
+      "k_BT_D=\\frac{\\hbar\\Gamma}{2}",
+      "T_r=\\frac{(\\hbar k)^2}{mk_B}=\\frac{2E_r}{k_B}"
+     ]
+    },
+    {
+     "heading": "Magneto-optical trap",
+     "body": "A magneto-optical trap adds quadrupole magnetic field to molasses beams with appropriate circular polarizations. Atoms displaced from centre experience Zeeman shifts that bring the beam pushing them back closer to resonance, producing position-dependent restoring force plus damping. MOTs capture atoms from vapour or slowed beam, typically holding millions to billions at tens to hundreds of microkelvin. Loading rate, background-gas collisions and light-assisted collisions limit lifetime and density. After MOT stage, experiments transfer atoms to optical dipole traps or magnetic traps for evaporation, because MOT light causes heating and loss. Field coils, vacuum quality and laser frequency locks are therefore part of the physics apparatus, not accessories; a drifting lock looks exactly like disappearing atoms.",
+     "equations": [
+      "F\\approx-\\alpha v-\\kappa x"
+     ]
+    },
+    {
+     "heading": "Sub-Doppler cooling and optical lattices",
+     "body": "Real multilevel atoms cool below Doppler limit through polarization-gradient (Sisyphus) cooling: spatially varying polarization creates light-shift hills correlated with internal state, so atoms repeatedly climb hills and lose kinetic energy through optical pumping. Temperatures of a few microkelvin result. Optical lattices use standing-wave light shifts to trap atoms in periodic potential wells, simulating crystals with tunable depth and geometry. In deep lattices atoms localize at sites with quantized vibrational bands; in shallow lattices they tunnel between sites, realizing Bose-Hubbard physics. Lattice depth is quoted in recoil energies, and calibration by Kapitza-Dirac diffraction or modulation spectroscopy is essential before claiming quantum phase boundaries.",
+     "equations": [
+      "U(\\mathbf{r})\\propto \\frac{I(\\mathbf{r})}{\\Delta},\\qquad E_r=\\frac{(\\hbar k)^2}{2m}"
+     ]
+    },
+    {
+     "heading": "Safety and experimental discipline",
+     "body": "Cooling setups combine high-power invisible lasers, heated alkali sources, vacuum systems and strong magnets. Controls include enclosed beam paths where possible, wavelength-rated eyewear with correct optical density, beam dumps for every stray reflection, shutters and interlocks, and labelled fibre outputs. Alignment is done at lowest power with cards or cameras, never eyes. Alkali dispensers and vapour cells add chemical and burn hazards; vacuum glassware adds implosion risk. These controls are stated here because the physics cannot be practised responsibly without them, and because published trap parameters assume trained operation. Any student replication should use institutional laser-safety approval rather than improvised high-power diode or fibre-amplifier systems.",
+     "equations": [
+      "\\text{Class 3B/4: eyewear, enclosures, beam blocks, training}"
+     ]
+    }
+   ],
+   "regime": "Doppler theory assumes two-level atoms, low saturation and semiclassical motion. It breaks down for multilevel structure (enabling sub-Doppler cooling), high density with multiple scattering, and quantum regime where recoil and band structure dominate. First corrections are optical Bloch equations with hyperfine levels, then quantum kinetic and many-body treatments in lattices.",
+   "workedExample": {
+    "prompt": "Estimate Doppler temperature for Rb D2, Gamma/(2pi)=6.07 MHz.",
+    "solution": "T_D = hbar Gamma/(2 k_B) = h*(6.07e6)/(2*1.381e-23) using hbar*2pi f = h f: numerator 4.02e-27 J, divide 2.762e-23 gives 1.46e-4 K.",
+    "answer": "About 146 microkelvin."
+   },
+   "commonErrors": [
+    "Tuning laser above resonance for Doppler cooling; that heats instead of cools.",
+    "Calling optical molasses a trap; it damps velocity without confining position.",
+    "Ignoring repumper and atoms shelving in dark hyperfine states."
+   ],
+   "cards": [
+    {
+     "q": "Why red detuning for Doppler cooling?",
+     "a": "Atoms moving toward a beam Doppler-shift it into resonance and absorb preferentially opposing motion.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 9"
+      }
+     ]
+    },
+    {
+     "q": "Doppler temperature formula?",
+     "a": "k_B T_D = hbar Gamma/2.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 9"
+      }
+     ]
+    },
+    {
+     "q": "What does MOT add to molasses?",
+     "a": "Quadrupole magnetic field plus circular polarizations giving position restoring force.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 9"
+      }
+     ]
+    },
+    {
+     "q": "Sisyphus cooling mechanism in brief?",
+     "a": "Atoms climb light-shift hills and are optically pumped to valley states, losing kinetic energy.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 9"
+      }
+     ]
+    },
+    {
+     "q": "Lattice depth unit?",
+     "a": "Recoil energy E_r = (hbar k)^2/(2m).",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 9"
+      }
+     ]
+    },
+    {
+     "q": "Why evaporative cooling after laser cooling?",
+     "a": "Standard MOT and molasses cooling does not reach condensation phase-space density; evaporation removes hottest atoms (all-laser condensation needs specialised methods).",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 9"
+      }
+     ]
+    },
+    {
+     "q": "Name three laser-safety controls.",
+     "a": "Rated eyewear, beam blocks/enclosures, interlocks/shutters, training; low-power alignment with cameras.",
+     "sourceRefs": [
+      {
+       "id": "saleh-teich-photonics",
+       "locator": "laser safety chapters"
+      }
+     ]
+    },
+    {
+     "q": "Maximum scattering force scale?",
+     "a": "hbar k Gamma/2 for saturated two-level atom.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 9"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Doppler cooling requires detuning:",
+     "options": [
+      "blue of resonance",
+      "red of resonance",
+      "exactly zero always",
+      "far off resonance"
+     ],
+     "answerIndex": 1,
+     "explanation": "Red detuning selects counter-propagating absorption.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 9"
+      }
+     ]
+    },
+    {
+     "q": "Rb Doppler temperature is about:",
+     "options": [
+      "14.6 kelvin",
+      "1.46 millikelvin",
+      "0.36 microkelvin",
+      "146 microkelvin"
+     ],
+     "answerIndex": 3,
+     "explanation": "Recoil temperature is the 0.36 microkelvin figure.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 9"
+      }
+     ]
+    },
+    {
+     "q": "Optical molasses alone provides:",
+     "options": [
+      "evaporation",
+      "velocity damping",
+      "position confinement",
+      "condensation"
+     ],
+     "answerIndex": 1,
+     "explanation": "No restoring force without field gradient or dipole trap.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 9"
+      }
+     ]
+    },
+    {
+     "q": "MOT restoring force arises from:",
+     "options": [
+      "Zeeman-shifted resonance",
+      "gravity gradient",
+      "gas pressure",
+      "electric charge"
+     ],
+     "answerIndex": 0,
+     "explanation": "Position-dependent detuning unbalances beam forces.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 9"
+      }
+     ]
+    },
+    {
+     "q": "Optical lattice potential comes from:",
+     "options": [
+      "nuclear forces",
+      "magnetic domains",
+      "light shift in standing wave",
+      "static charge only"
+     ],
+     "answerIndex": 2,
+     "explanation": "AC Stark shift proportional to intensity/detuning.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 9"
+      }
+     ]
+    },
+    {
+     "q": "Invisible near-IR cooling beams are hazardous because:",
+     "options": [
+      "they cannot focus",
+      "they are cold",
+      "they are audible",
+      "no blink reflex protection"
+     ],
+     "answerIndex": 3,
+     "explanation": "Eye focuses IR on retina without aversion response.",
+     "sourceRefs": [
+      {
+       "id": "saleh-teich-photonics",
+       "locator": "laser safety chapters"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "Recoil velocity",
+     "prompt": "Rb-87 mass 1.44e-25 kg, lambda 780 nm. Find recoil velocity hbar k/m.",
+     "solution": "hbar k = h/lambda = 6.626e-34/780e-9=8.50e-28 kg m/s. Divide mass: 5.9e-3 m/s = 5.9 mm/s.",
+     "rubric": "Momentum conversion and units; compares with thermal velocity at Doppler limit.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 9"
+      }
+     ]
+    },
+    {
+     "kind": "derivation",
+     "title": "Damping sign",
+     "prompt": "Show red detuning gives force opposing velocity for counter-propagating beams.",
+     "solution": "An atom moving toward +x sees the beam propagating toward -x blue-shifted, closer to resonance when the laser is red-detuned; absorption pushes it toward -x, opposing its motion. Opposite beam shifts further from resonance.",
+     "rubric": "Doppler signs handled explicitly; net force proportional to -v for small v.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 9"
+      }
+     ]
+    },
+    {
+     "kind": "data",
+     "title": "Time of flight",
+     "prompt": "Cloud expands from 0.10 mm to 1.0 mm rms in 10 ms. Estimate temperature for Rb-87.",
+     "solution": "v_rms approx sqrt(1.0^2-0.10^2)mm/10ms=0.0995 m/s. T=m v^2/k_B approx 1.44e-25*0.0099/1.381e-23=1.0e-4 K, order 100 microkelvin (geometry factors aside).",
+     "rubric": "Expansion model stated, estimate labelled order-of-magnitude.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 9"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "process",
+    "title": "MOT beam and field geometry",
+    "description": "Three orthogonal counter-propagating beam pairs with quadrupole coils, atom cloud at field zero, polarization labels.",
+    "spec": "Schematic axes x/y/z beams, coil pair on z, cloud centre; annotate red detuning and repumper."
+   },
+   "codeExercise": null,
+   "sources": [
+    {
+     "id": "foot-atomic-physics",
+     "locator": "ch. 9"
+    },
+    {
+     "id": "saleh-teich-photonics",
+     "locator": "laser safety chapters"
+    }
+   ]
+  },
+  {
+   "id": "precision-spectroscopy-atomic-clocks-frequency-combs",
+   "title": "Precision spectroscopy, atomic clocks, frequency combs",
+   "entry": "Atomic transitions are the most stable frequency references known, defining the second and enabling navigation, tests of fundamental constants and searches for new physics. This unit explains linewidth limits, systematic shifts, optical clocks and frequency combs that count optical oscillations. Laser safety applies throughout: clock lasers and comb systems are often Class 3B or 4 with invisible outputs. You will distinguish accuracy from stability, natural linewidth from observed width, and a clock transition from the full clock that steers an oscillator.",
+   "study": [
+    {
+     "heading": "What makes a clock transition good",
+     "body": "A clock interrogates atoms on a narrow transition and locks an oscillator to its centre. Quality depends on transition frequency, linewidth, signal-to-noise and insensitivity to environment. Caesium microwave clocks use ground-state hyperfine transition at 9.19 gigahertz; optical clocks use forbidden electronic transitions near hundreds of terahertz, gaining factor of ten thousand in fractional resolution for same absolute linewidth. Quality factor Q equals frequency over linewidth; higher Q and more atoms improve stability, while systematic shifts limit accuracy. Magic-wavelength lattice traps, where ground and excited states shift equally, and single-ion traps with tight confinement are two leading optical-clock architectures with different systematic budgets.",
+     "equations": [
+      "Q=\\frac{\\nu_0}{\\Delta\\nu}",
+      "\\sigma_y(\\tau)\\propto\\frac{\\Delta\\nu}{\\nu_0}\\frac{1}{\\sqrt{N\\tau}}"
+     ]
+    },
+    {
+     "heading": "Linewidths: natural, Doppler, transit and laser",
+     "body": "Excited-state lifetime sets natural linewidth through Fourier relation; forbidden clock transitions live seconds, giving sub-hertz natural widths. Observed width is usually larger: Doppler broadening from thermal motion, transit-time broadening as atoms cross beams, collisions, magnetic-field inhomogeneity and interrogation-laser noise. Ramsey separated-field interrogation converts phase accumulation during dark time into narrow fringes, decoupling resolution from interaction time. Doppler-free methods include saturated absorption, two-photon spectroscopy and Lamb-Dicke confinement in traps where recoil is taken by whole trap and first-order Doppler shift vanishes. Reporting linewidth without specifying broadening mechanism hides whether improvement needs colder atoms, longer interrogation or quieter laser.",
+     "equations": [
+      "\\Delta\\nu_{\\mathrm{nat}}\\sim\\frac{1}{2\\pi\\tau}",
+      "\\Delta\\nu_{\\mathrm{Ramsey}}\\sim\\frac{1}{2T}"
+     ]
+    },
+    {
+     "heading": "Systematic shifts and uncertainty budgets",
+     "body": "Accuracy requires evaluating every shift of apparent centre: Zeeman from stray magnetic fields, Stark from trap and probe light, blackbody radiation shift from thermal environment, collisional shifts, gravitational redshift between clocks at different heights, and second-order Doppler from atomic motion. Modern optical clocks reach fractional uncertainties near ten to the minus eighteen, where centimetre height differences matter through general relativity. Each shift is measured by deliberately varying parameter and extrapolating to zero, with uncertainty budget table as central result. Stability, how noise averages down with time, is separate: a clock can be stable but inaccurate if uncorrected shift biases centre, or accurate on average but noisy short-term.",
+     "equations": [
+      "\\frac{\\Delta\\nu}{\\nu}=\\frac{g\\Delta h}{c^2}\\approx1.1\\times10^{-18}\\ \\text{per cm}"
+     ]
+    },
+    {
+     "heading": "Frequency combs: counting optical cycles",
+     "body": "A mode-locked laser emits pulse train whose spectrum is comb of equally spaced lines: frequency of mode n equals n times repetition rate plus carrier-envelope offset. Stabilising repetition and offset frequencies to microwave reference lets comb act as gear between optical and microwave domains, counting optical frequency by measuring beat note with nearest comb tooth. Self-referencing uses octave-spanning spectrum and frequency doubling to measure offset. Combs transformed optical-clock comparisons, spectroscopy calibration and tests of constant variation. Comb output is broadband pulsed laser light; eye hazard assessment must consider peak power and invisible spectral wings, with enclosed paths and rated eyewear for alignment under institutional rules.",
+     "equations": [
+      "f_n=n f_{\\mathrm{rep}}+f_{\\mathrm{ceo}}",
+      "f_{\\mathrm{opt}}=n f_{\\mathrm{rep}}+f_{\\mathrm{ceo}}\\pm f_{\\mathrm{beat}}"
+     ]
+    },
+    {
+     "heading": "Applications and fundamental tests",
+     "body": "Clocks underpin satellite navigation timing, very-long-baseline interferometry, and relativistic geodesy measuring height through redshift. Comparing clocks based on different atoms tests whether fine-structure constant or mass ratios drift, because transitions depend differently on those constants; null results constrain new physics and are reported as bounds with dates, not proofs of exact constancy. Spectroscopy at this precision also measures isotope shifts, nuclear moments and parity violation. Frontier performance figures change quickly, so any claimed record must carry year and uncertainty budget rather than textbook citation. The durable physics is shift evaluation, quantum projection noise and comb metrology, which remain valid as records improve.",
+     "equations": [
+      "\\frac{\\dot\\alpha}{\\alpha}\\ \\text{bounds from clock-ratio comparisons}"
+     ]
+    }
+   ],
+   "regime": "Clock formulas assume well-isolated transition, controlled environment and calibrated systematics. Breakdown comes from unmodelled shifts, laser noise, and quantum projection noise at short averaging times. First corrections are full uncertainty budgets, Dick-effect analysis for pulsed interrogation, and relativistic corrections when comparing separated clocks.",
+   "workedExample": {
+    "prompt": "Strontium clock transition near 429 THz with 1 Hz linewidth: find Q and fractional width.",
+    "solution": "Q=429e12/1=4.29e14. Fractional width=1/Q=2.3e-15. Achieved uncertainty far below this through averaging and centre fitting with high signal-to-noise.",
+    "answer": "Q about 4.3e14; fractional width 2.3e-15."
+   },
+   "commonErrors": [
+    "Confusing stability with accuracy; they are distinct clock properties.",
+    "Quoting natural linewidth as observed width ignoring Doppler, transit and laser noise.",
+    "Treating comb tooth spacing as optical frequency; mode number n is essential."
+   ],
+   "cards": [
+    {
+     "q": "Define clock Q factor.",
+     "a": "Transition frequency divided by linewidth, nu0/delta nu.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 10"
+      }
+     ]
+    },
+    {
+     "q": "Why optical clocks outperform microwave fractionally?",
+     "a": "Higher carrier frequency gives smaller fractional linewidth for same absolute width.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 10"
+      }
+     ]
+    },
+    {
+     "q": "Ramsey fringe width scaling?",
+     "a": "About 1/(2T) for dark interrogation time T.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 10"
+      }
+     ]
+    },
+    {
+     "q": "Magic wavelength purpose?",
+     "a": "Trap light shifts ground and excited clock states equally, cancelling differential shift.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 10"
+      }
+     ]
+    },
+    {
+     "q": "Comb mode frequency formula?",
+     "a": "f_n = n f_rep + f_ceo.",
+     "sourceRefs": [
+      {
+       "id": "saleh-teich-photonics",
+       "locator": "frequency comb chapters"
+      }
+     ]
+    },
+    {
+     "q": "Name four clock systematic shifts.",
+     "a": "Zeeman, Stark/light, blackbody, collisional, gravitational redshift, second-order Doppler.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 10"
+      }
+     ]
+    },
+    {
+     "q": "Accuracy versus stability?",
+     "a": "Accuracy is closeness to true frequency after shifts; stability is noise versus averaging time.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 10"
+      }
+     ]
+    },
+    {
+     "q": "Gravitational fractional shift per cm height?",
+     "a": "About 1.1e-18 per centimetre near Earth surface.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 10"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Caesium clock frequency is about:",
+     "options": [
+      "429 THz",
+      "9.19 GHz",
+      "1.42 GHz",
+      "100 MHz"
+     ],
+     "answerIndex": 1,
+     "explanation": "Ground-state hyperfine transition defines second.",
+     "sourceRefs": [
+      {
+       "id": "bipm-si",
+       "locator": "SI Brochure, second definition"
+      }
+     ]
+    },
+    {
+     "q": "Higher Q generally gives:",
+     "options": [
+      "worse stability",
+      "broader lines",
+      "larger shifts",
+      "better stability"
+     ],
+     "answerIndex": 3,
+     "explanation": "Narrower relative linewidth improves locking precision.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 10"
+      }
+     ]
+    },
+    {
+     "q": "Lamb-Dicke confinement removes mainly:",
+     "options": [
+      "natural width",
+      "gravity",
+      "first-order Doppler",
+      "blackbody shift"
+     ],
+     "answerIndex": 2,
+     "explanation": "Recoil taken by trap; motion sidebands resolved.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 10"
+      }
+     ]
+    },
+    {
+     "q": "Comb equation is:",
+     "options": [
+      "f_n = n f_rep + f_ceo",
+      "f_n = f_rep/n",
+      "f_n = c/n only",
+      "f_n = n squared"
+     ],
+     "answerIndex": 0,
+     "explanation": "Mode number times repetition plus offset.",
+     "sourceRefs": [
+      {
+       "id": "saleh-teich-photonics",
+       "locator": "frequency comb chapters"
+      }
+     ]
+    },
+    {
+     "q": "A stable but shifted clock is:",
+     "options": [
+      "accurate and stable",
+      "neither property",
+      "stable, inaccurate",
+      "unstable, accurate"
+     ],
+     "answerIndex": 2,
+     "explanation": "Low noise does not remove systematic bias.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 10"
+      }
+     ]
+    },
+    {
+     "q": "Blackbody shift arises from:",
+     "options": [
+      "thermal radiation field",
+      "laser cooling",
+      "nuclear decay",
+      "gas collisions only"
+     ],
+     "answerIndex": 0,
+     "explanation": "Room-temperature radiation Stark-shifts levels.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 10"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "Beat-note counting",
+     "prompt": "Comb f_rep=250 MHz, f_ceo=20 MHz, beat=30 MHz, mode n=1,716,000. Find optical frequency (plus sign).",
+     "solution": "f=n f_rep+f_ceo+f_beat=1,716,000*250 MHz=429.000 THz, plus 50 MHz gives 429.00005 THz approx. Mode number must be known from wavemeter.",
+     "rubric": "Arithmetic with MHz/THz conversion; mode-number determination noted.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "saleh-teich-photonics",
+       "locator": "frequency comb chapters"
+      }
+     ]
+    },
+    {
+     "kind": "derivation",
+     "title": "Projection noise scaling",
+     "prompt": "Explain stability improvement with atom number N and averaging time.",
+     "solution": "Quantum projection noise phase uncertainty scales 1/sqrt(N) per cycle; averaging independent cycles over time tau gives 1/sqrt(tau) until systematic or laser noise floors.",
+     "rubric": "Both square-root scalings justified; floor caveat stated.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 10"
+      }
+     ]
+    },
+    {
+     "kind": "data",
+     "title": "Height shift",
+     "prompt": "Two identical clocks differ height by 10 cm. Fractional frequency difference?",
+     "solution": "1.1e-18 per cm *10 =1.1e-17, higher clock runs faster. At 429 THz absolute difference about 4.7 mHz.",
+     "rubric": "Sign stated, conversion to absolute frequency shown.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 10"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "process",
+    "title": "Optical clock and comb chain",
+    "description": "Atoms interrogated by stabilized laser, beat with frequency comb, comb locked to microwave reference, feedback to oscillator.",
+    "spec": "Block diagram: clock atoms -> probe laser -> comb (f_rep, f_ceo) -> counter/reference; feedback arrows."
+   },
+   "codeExercise": null,
+   "sources": [
+    {
+     "id": "foot-atomic-physics",
+     "locator": "ch. 10"
+    },
+    {
+     "id": "saleh-teich-photonics",
+     "locator": "frequency comb chapters"
+    },
+    {
+     "id": "bipm-si",
+     "locator": "SI Brochure"
+    }
+   ]
+  },
+  {
+   "id": "rydberg-atoms-ultracold-gases-introduction",
+   "title": "Rydberg atoms & ultracold gases introduction",
+   "entry": "Exciting an electron to a huge orbit makes an atom enormous, fragile and strongly interacting: a Rydberg atom. Cooling a gas to nanokelvin makes quantum statistics dominate: Bose-Einstein condensates and degenerate Fermi gases. This unit introduces both frontiers of atomic physics, their scaling laws and why they form platforms for quantum simulation and sensing. High-power lasers, vacuum systems and cryogenics involved require institutional safety controls; the physics here is conceptual and quantitative, not a build guide.",
+   "study": [
+    {
+     "heading": "Rydberg scaling laws",
+     "body": "For principal quantum number n much larger than one, hydrogenic radius grows as n squared times Bohr radius, binding energy falls as one over n squared, level spacing as one over n cubed, and radiative lifetime grows roughly as n cubed for low-l states. At n equals 50, radius is about 0.13 micrometres, thousands of times ground-state size, and polarizability scales near n to seventh, making stray electric fields a dominant perturbation. Quantum defect modifies energies for penetrating low-l states in alkalis, while high-l circular states are nearly hydrogenic and long-lived. These scalings let one estimate field-ionization threshold, falling as n to minus fourth, before any detailed calculation.",
+     "equations": [
+      "\\langle r\\rangle\\sim a_0 n^2,\\qquad E_n\\approx-\\frac{13.6\\ \\mathrm{eV}}{(n-\\delta_l)^2}",
+      "\\tau\\propto n^3,\\qquad \\alpha_{\\mathrm{pol}}\\propto n^7"
+     ]
+    },
+    {
+     "heading": "Rydberg interactions and blockade",
+     "body": "Two Rydberg atoms interact through dipole-dipole or van der Waals forces with coefficients growing extremely fast with n, van der Waals C6 scaling roughly as n to eleventh. Within blockade radius, exciting one atom shifts neighbour out of resonance, preventing double excitation and creating strong correlations from weak light. This Rydberg blockade underlies fast quantum gates, single-photon nonlinearities and quantum simulation of spin models. Interactions are tunable by n, state choice, electric field near Förster resonances, and dressing ground states with small Rydberg admixture. The same sensitivity brings decoherence from field noise, blackbody transitions and atomic motion, which must enter error budgets for any claimed gate fidelity or simulation result.",
+     "equations": [
+      "V(R)=-\\frac{C_6}{R^6},\\qquad C_6\\propto n^{11}",
+      "R_b\\sim\\left(\\frac{C_6}{\\hbar\\Omega}\\right)^{1/6}"
+     ]
+    },
+    {
+     "heading": "Bose-Einstein condensation",
+     "body": "Cooling bosonic atoms until thermal de Broglie wavelength becomes comparable to interparticle spacing causes macroscopic occupation of lowest trap state: Bose-Einstein condensate. Ideal-gas critical temperature scales with density to two-thirds and trap frequencies; real condensates show interactions through mean-field repulsion, collective modes and quantized vortices revealing superfluidity. Phase coherence enables atom interferometry and matter-wave optics. Evaporative cooling in magnetic or optical traps reaches nanokelvin after laser precooling, at cost of atom number. Condensate fraction, chemical potential and healing length quantify interaction regime; Gross-Pitaevskii equation models dilute condensate dynamics when scattering length and density satisfy diluteness condition.",
+     "equations": [
+      "\\lambda_{\\mathrm{dB}}=\\frac{h}{\\sqrt{2\\pi m k_BT}}",
+      "k_BT_c\\sim\\hbar\\bar\\omega N^{1/3}\\ (\\text{harmonic trap})"
+     ]
+    },
+    {
+     "heading": "Degenerate Fermi gases and pairing",
+     "body": "Fermionic atoms fill trap states up to Fermi energy even at zero temperature because of Pauli exclusion; degeneracy temperature T_F sets scale, and experiments reach small fractions of it. Interactions tuned by Feshbach resonance, where magnetic field brings molecular bound state across threshold, sweep gas from weakly attractive Bardeen-Cooper-Schrieffer pairing to tightly bound molecules in Bose-Einstein limit, the BEC-BCS crossover. Unitary Fermi gas at infinite scattering length is strongly interacting yet universal, with thermodynamics set by Fermi energy alone. These systems model neutron-star matter and high-temperature superconductivity physics in clean, tunable form, provided trap averaging and temperature measurement are handled carefully.",
+     "equations": [
+      "E_F=k_BT_F,\\qquad \\frac{1}{k_Fa}\\ \\text{tunes BEC-BCS crossover}"
+     ]
+    },
+    {
+     "heading": "Platforms, limits and honest claims",
+     "body": "Rydberg arrays, optical lattices and ultracold gases simulate Hubbard, Ising and spin models with site-resolved imaging. Strengths are isolation, tunability and microscopic readout; limits are finite size, heating, loss, imperfect state preparation and verification difficulty as systems grow beyond classical simulation. Claims of quantum advantage or simulation accuracy require benchmarking on solvable cases, error budgets and scaling analysis, not atom count alone. Electric-field sensing with Rydberg atoms exploits huge polarizability and Autler-Townes splitting for traceable field measurement. Frontier numbers change rapidly; durable content is scaling, blockade, degeneracy criteria and crossover physics, with dated performance figures treated as snapshots rather than constants of nature.",
+     "equations": [
+      "n\\lambda_{\\mathrm{dB}}^3\\sim1\\ \\text{at degeneracy}"
+     ]
+    }
+   ],
+   "regime": "Scaling laws assume isolated hydrogenic Rydberg states and dilute gases. Breakdown comes from stray fields, blackbody radiation, collisions, strong interactions beyond mean field, and trap anharmonicity. First corrections are quantum-defect energies, many-body theory beyond Gross-Pitaevskii, and measured loss/heating rates in platform error budgets.",
+   "workedExample": {
+    "prompt": "Estimate radius and binding energy for n=50 hydrogenic Rydberg state.",
+    "solution": "r approx a0 n^2 = 0.0529 nm * 2500 = 132 nm. Binding =13.6 eV/2500=5.44 meV. Level spacing approx 2*13.6/n^3 eV=0.218 meV.",
+    "answer": "About 0.13 micrometre radius, 5.4 meV binding."
+   },
+   "commonErrors": [
+    "Treating Rydberg atom as classical electron orbit rather than quantum state with l, m structure.",
+    "Claiming BEC requires absolute zero; transition occurs at finite critical temperature.",
+    "Ignoring stray-field sensitivity when proposing Rydberg precision measurements."
+   ],
+   "cards": [
+    {
+     "q": "Radius scaling with n?",
+     "a": "Approximately a0 n^2.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 11"
+      }
+     ]
+    },
+    {
+     "q": "Binding energy scaling?",
+     "a": "-13.6 eV/(n-delta)^2 for alkali Rydberg series.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 11"
+      }
+     ]
+    },
+    {
+     "q": "Rydberg blockade in one line?",
+     "a": "One excitation shifts neighbours out of resonance within blockade radius, preventing double excitation.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 11"
+      }
+     ]
+    },
+    {
+     "q": "Degeneracy criterion for ultracold gas?",
+     "a": "Phase-space density n lambda_dB^3 of order unity.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 9"
+      }
+     ]
+    },
+    {
+     "q": "What is Fermi temperature?",
+     "a": "E_F/k_B, scale below which Fermi gas is degenerate.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 9"
+      }
+     ]
+    },
+    {
+     "q": "Feshbach resonance purpose?",
+     "a": "Magnetic tuning of scattering length through molecular bound-state threshold.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 9"
+      }
+     ]
+    },
+    {
+     "q": "Why quantized vortices signal superfluidity?",
+     "a": "Circulation quantized in units h/m, irrotational flow except vortex cores.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 9"
+      }
+     ]
+    },
+    {
+     "q": "Polarizability scaling for Rydberg states?",
+     "a": "Roughly n^7, hence extreme electric-field sensitivity.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 11"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "n=100 Rydberg radius is about:",
+     "options": [
+      "0.53 micrometre",
+      "0.53 nanometre",
+      "53 nanometre",
+      "5.3 micrometre"
+     ],
+     "answerIndex": 0,
+     "explanation": "a0 n^2 = 0.0529 nm * 10000 = 529 nm.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 11"
+      }
+     ]
+    },
+    {
+     "q": "Van der Waals C6 scaling is roughly:",
+     "options": [
+      "n to eleventh",
+      "n to sixth",
+      "n squared",
+      "constant"
+     ],
+     "answerIndex": 0,
+     "explanation": "Dipole matrix elements and spacings combine to n^11.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 11"
+      }
+     ]
+    },
+    {
+     "q": "BEC occurs when thermal wavelength is:",
+     "options": [
+      "equal to trap size",
+      "zero exactly",
+      "comparable to spacing",
+      "much smaller than spacing"
+     ],
+     "answerIndex": 2,
+     "explanation": "Phase-space density reaches order unity.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 9"
+      }
+     ]
+    },
+    {
+     "q": "Unitary Fermi gas has scattering length:",
+     "options": [
+      "zero",
+      "infinite magnitude",
+      "negative only",
+      "equal a0"
+     ],
+     "answerIndex": 1,
+     "explanation": "Resonance gives |a| >> interparticle spacing.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 9"
+      }
+     ]
+    },
+    {
+     "q": "Field-ionization threshold scales as:",
+     "options": [
+      "constant",
+      "n squared",
+      "n cubed",
+      "n to minus fourth"
+     ],
+     "answerIndex": 3,
+     "explanation": "Classical saddle-point field falls as n^-4.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 11"
+      }
+     ]
+    },
+    {
+     "q": "Blockade radius grows when drive Rabi frequency:",
+     "options": [
+      "stays fixed",
+      "increases",
+      "decreases",
+      "becomes imaginary"
+     ],
+     "answerIndex": 2,
+     "explanation": "R_b ~ (C6/hbar Omega)^(1/6).",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 11"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "Critical temperature scale",
+     "prompt": "Rb atoms, trap mean frequency 100 Hz, N=1e5. Estimate T_c order using k_B T_c ~ hbar omega_bar N^(1/3) with prefactor near 0.94.",
+     "solution": "hbar*2pi*100=6.63e-32 J; N^(1/3)=46.4; product*0.94=2.89e-30 J; divide k_B gives 2.1e-7 K = 210 nK.",
+     "rubric": "Formula, prefactor labelled approximate, result nanokelvin scale.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 9"
+      }
+     ]
+    },
+    {
+     "kind": "derivation",
+     "title": "Spacing scaling",
+     "prompt": "Derive Rydberg level spacing scaling from E_n proportional -1/n^2.",
+     "solution": "dE/dn proportional 2/n^3, so adjacent spacing falls as n^-3; at n=50 spacing about 0.22 meV.",
+     "rubric": "Derivative or finite difference shown; numeric check included.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 11"
+      }
+     ]
+    },
+    {
+     "kind": "data",
+     "title": "Blockade estimate",
+     "prompt": "C6/h = 100 GHz micrometre^6, Rabi frequency Omega/(2pi)=1 MHz. Estimate blockade radius.",
+     "solution": "Set C6/R^6 = hbar Omega; in frequency units R=(100e9/1e6)^(1/6) micrometre = (1e5)^(1/6)=6.8 micrometre.",
+     "rubric": "Frequency-unit consistency and sixth-root arithmetic shown.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 11"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "plot",
+    "title": "Rydberg scaling and blockade",
+    "description": "Log-log radius, binding and lifetime versus n, inset two atoms with blockade radius circle preventing double excitation.",
+    "spec": "Axes n (10-100) vs scaled quantities; annotate n=50 radius 0.13 micrometre."
+   },
+   "codeExercise": null,
+   "sources": [
+    {
+     "id": "foot-atomic-physics",
+     "locator": "ch. 9"
+    },
+    {
+     "id": "foot-atomic-physics",
+     "locator": "ch. 11"
+    }
+   ]
+  },
+  {
+   "id": "cavity-qed-single-photon-physics-introduction",
+   "title": "Cavity QED & single-photon physics introduction",
+   "entry": "Placing an atom inside an optical cavity changes how it emits light: emission can be enhanced, suppressed, or made reversible so a single photon is exchanged back and forth. Cavity quantum electrodynamics studies this strong coupling between one emitter and one quantized field mode. This unit introduces coupling rate, cavity and atomic decay, cooperativity, Purcell effect and vacuum Rabi splitting, connecting to single-photon sources and quantum networks. Laser and cryogenic safety controls apply to real systems; here the emphasis is model, regimes and measurement signatures.",
+   "study": [
+    {
+     "heading": "One mode, one emitter: Jaynes-Cummings model",
+     "body": "A single-mode cavity field behaves as harmonic oscillator with photon number states; a two-level atom couples through dipole interaction with strength g proportional to dipole moment times vacuum field amplitude, which grows as mode volume shrinks. Jaynes-Cummings Hamiltonian conserves total excitation number, so states with one excitation, excited atom with no photon and ground atom with one photon, mix into dressed states split by twice hbar g on resonance. This vacuum Rabi splitting occurs even with no incident light, because vacuum fluctuations drive exchange. Detuning atom from cavity tunes mixing from photon-like to atom-like polaritons, mapped by avoided crossing in transmission spectra as cavity length or atomic transition is scanned.",
+     "equations": [
+      "H/\\hbar=\\omega_c a^\\dagger a+\\frac{\\omega_a}{2}\\sigma_z+g(a\\sigma_++a^\\dagger\\sigma_-)",
+      "\\Delta E_{\\mathrm{vacuum\\ Rabi}}=2\\hbar g"
+     ]
+    },
+    {
+     "heading": "Decay rates and cooperativity",
+     "body": "Real systems leak: cavity photons escape at rate kappa, atomic excitation decays into non-cavity modes at rate gamma, and dephasing adds further broadening. Strong coupling requires g larger than both decay rates, so excitation swaps many times before loss. Cooperativity C equals g squared over kappa gamma (conventions vary by factors) and measures coherent coupling against dissipation; high cooperativity enables efficient single-photon generation, photon-photon gates and quantum memories even when strict strong coupling is marginal. Figures of merit must state convention, because literature definitions differ by factors of two and four. Mode volume, quality factor and emitter placement at field antinode are design levers linking nanophotonics geometry to quantum dynamics.",
+     "equations": [
+      "C=\\frac{g^2}{\\kappa\\gamma}\\ (\\text{convention stated})",
+      "\\text{strong coupling: }g\\gg\\kappa,\\gamma"
+     ]
+    },
+    {
+     "heading": "Purcell effect and weak coupling",
+     "body": "When coupling is weaker than decay but cavity enhances density of optical states at atomic frequency, spontaneous emission into cavity mode accelerates by Purcell factor proportional to quality factor over mode volume. Emission becomes directional into cavity output, improving single-photon source efficiency and indistinguishability if dephasing controlled. Detuned or photonic-bandgap environments suppress emission instead. Purcell enhancement is not stimulated emission and does not require population inversion; it is modified vacuum mode structure. Measuring lifetime shortening alone is insufficient evidence without collection efficiency, spectrum and photon statistics, because nonradiative decay also shortens lifetime while destroying useful photons. Careful experiments report beta factor, fraction of emission into desired mode.",
+     "equations": [
+      "F_P=\\frac{3}{4\\pi^2}\\left(\\frac{\\lambda}{n}\\right)^3\\frac{Q}{V}"
+     ]
+    },
+    {
+     "heading": "Single-photon signatures",
+     "body": "A true single-photon source emits antibunched light: second-order correlation g2 at zero delay below one half, ideally near zero, because after emitting one photon emitter must be re-excited before emitting another. Hanbury Brown-Twiss beamsplitter measurement distinguishes single photons from attenuated laser light, which remains Poissonian with g2 equals one however weak. Indistinguishability is tested by Hong-Ou-Mandel interference, where identical photons arriving simultaneously at beamsplitter exit together. Cavity QED sources aim simultaneously for efficiency, purity and indistinguishability; trade-offs among them define device quality. Reporting only count rate without g2 and interference visibility does not establish single-photon physics, a recurring overclaim in device announcements.",
+     "equations": [
+      "g^{(2)}(0)<\\tfrac12\\ \\text{for single-photon dominance}",
+      "g^{(2)}_{\\mathrm{coherent}}(0)=1"
+     ]
+    },
+    {
+     "heading": "Platforms and quantum networks",
+     "body": "Cavity QED spans Fabry-Perot cavities with atoms, superconducting microwave resonators with qubits (circuit QED), quantum dots in micropillars, and defects in diamond or silicon. Circuit QED reaches very strong coupling with engineered circuits; optical systems interface naturally to flying photons for networks. Deterministic atom-photon entanglement, heralded remote entanglement and photon-mediated gates are goals, limited by loss, mode matching, spectral diffusion and detector efficiency. Network claims require end-to-end fidelity and rate accounting, not component records multiplied optimistically. The durable model remains Jaynes-Cummings plus dissipation, Lindblad master equation for open-system dynamics, and input-output theory connecting intracavity fields to measured travelling waves.",
+     "equations": [
+      "\\dot\\rho=-\\frac{i}{\\hbar}[H,\\rho]+\\kappa\\mathcal{D}[a]\\rho+\\gamma\\mathcal{D}[\\sigma_-]\\rho"
+     ]
+    }
+   ],
+   "regime": "Jaynes-Cummings model assumes single mode, two levels, rotating-wave approximation and Markovian loss. Breakdown occurs for ultrastrong coupling, multimode or continuum coupling, non-Markovian reservoirs and multilevel emitters. First corrections are full Rabi model, input-output theory with measured spectra, and Lindblad terms for dephasing and thermal photons.",
+   "workedExample": {
+    "prompt": "Given g/(2pi)=10 MHz, kappa/(2pi)=2 MHz, gamma/(2pi)=1 MHz, assess regime and cooperativity.",
+    "solution": "g exceeds kappa and gamma, so strong coupling (marginal factor 5-10). C=g^2/(kappa gamma)=100/(2*1)=50 in consistent frequency units. Vacuum Rabi splitting 2g/(2pi)=20 MHz.",
+    "answer": "Strong coupling, C=50, splitting 20 MHz."
+   },
+   "commonErrors": [
+    "Calling any lifetime shortening Purcell enhancement without checking emission into useful mode.",
+    "Claiming single photons from attenuated laser; g2(0) remains 1.",
+    "Comparing cooperativity values without stating convention factors."
+   ],
+   "cards": [
+    {
+     "q": "Vacuum Rabi splitting size on resonance?",
+     "a": "2 hbar g in energy, 2g in angular frequency.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 12"
+      }
+     ]
+    },
+    {
+     "q": "Strong coupling condition?",
+     "a": "g much greater than cavity decay kappa and atomic decay gamma.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 12"
+      }
+     ]
+    },
+    {
+     "q": "Cooperativity definition used here?",
+     "a": "C = g^2/(kappa gamma), convention stated.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 12"
+      }
+     ]
+    },
+    {
+     "q": "Purcell factor scaling?",
+     "a": "Proportional to Q/V, quality factor over mode volume.",
+     "sourceRefs": [
+      {
+       "id": "saleh-teich-photonics",
+       "locator": "cavity QED chapters"
+      }
+     ]
+    },
+    {
+     "q": "Antibunching criterion?",
+     "a": "g2(0) < 1/2 indicates single-photon dominance; ideal near 0.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 12"
+      }
+     ]
+    },
+    {
+     "q": "Hong-Ou-Mandel test measures?",
+     "a": "Photon indistinguishability via two-photon interference dip.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 12"
+      }
+     ]
+    },
+    {
+     "q": "Dressed states are mixtures of what?",
+     "a": "Excited atom/no photon and ground atom/one photon at one excitation.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 12"
+      }
+     ]
+    },
+    {
+     "q": "Beta factor meaning?",
+     "a": "Fraction of emission into desired cavity/output mode.",
+     "sourceRefs": [
+      {
+       "id": "saleh-teich-photonics",
+       "locator": "cavity QED chapters"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Vacuum Rabi splitting is:",
+     "options": [
+      "2g",
+      "kappa plus gamma",
+      "g",
+      "g squared"
+     ],
+     "answerIndex": 0,
+     "explanation": "Dressed states split by 2 hbar g on resonance.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 12"
+      }
+     ]
+    },
+    {
+     "q": "Strong coupling requires g:",
+     "options": [
+      "below gamma only",
+      "equal zero",
+      "below kappa",
+      "above kappa and gamma"
+     ],
+     "answerIndex": 3,
+     "explanation": "Coherent exchange must outpace both losses.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 12"
+      }
+     ]
+    },
+    {
+     "q": "Attenuated laser light has g2(0):",
+     "options": [
+      "2",
+      "1",
+      "0",
+      "1/2"
+     ],
+     "answerIndex": 1,
+     "explanation": "Coherent state remains Poissonian at any attenuation.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 12"
+      }
+     ]
+    },
+    {
+     "q": "Purcell factor increases with:",
+     "options": [
+      "lower Q",
+      "larger mode volume",
+      "higher Q, smaller V",
+      "more loss"
+     ],
+     "answerIndex": 2,
+     "explanation": "F_P proportional Q/V.",
+     "sourceRefs": [
+      {
+       "id": "saleh-teich-photonics",
+       "locator": "cavity QED chapters"
+      }
+     ]
+    },
+    {
+     "q": "Cooperativity with g=6, kappa=2, gamma=3 (same units) is:",
+     "options": [
+      "36",
+      "6",
+      "1",
+      "12"
+     ],
+     "answerIndex": 1,
+     "explanation": "C=36/(6)=6.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 12"
+      }
+     ]
+    },
+    {
+     "q": "Avoided crossing in spectra indicates:",
+     "options": [
+      "no coupling",
+      "pure absorption",
+      "detector saturation",
+      "strong coupling"
+     ],
+     "answerIndex": 3,
+     "explanation": "Dressed branches repel by 2g at resonance.",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 12"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "problem",
+     "title": "Mode volume effect",
+     "prompt": "Halving mode volume V at fixed Q changes Purcell factor and g how?",
+     "solution": "F_P proportional 1/V doubles. Vacuum field proportional 1/sqrt(V), so g increases by sqrt(2). Cooperativity g^2/(kappa gamma) doubles if decays unchanged.",
+     "rubric": "Both scalings distinguished; decay assumption stated.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "saleh-teich-photonics",
+       "locator": "cavity QED chapters"
+      }
+     ]
+    },
+    {
+     "kind": "simulation",
+     "title": "Dressed energies",
+     "prompt": "Compute dressed-state splitting versus detuning delta/g = -2..2 in units of g.",
+     "solution": "Splitting = sqrt(delta^2+4g^2); at delta=0, 2g; at delta=2g, sqrt(8)g=2.83g. Minimum at resonance shows avoided crossing.",
+     "rubric": "Formula and values correct; minimum identified.",
+     "code": "import math\nfor d in (-2,-1,0,1,2):\n    print(d, math.sqrt(d*d+4))",
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 12"
+      }
+     ]
+    },
+    {
+     "kind": "derivation",
+     "title": "Excitation conservation",
+     "prompt": "Show Jaynes-Cummings Hamiltonian conserves total excitation number.",
+     "solution": "Terms a sigma+ destroy photon/create atomic excitation and a-dagger sigma- do reverse; each preserves a-dagger a + sigma+ sigma-. Rotating-wave approximation drops counter-rotating terms.",
+     "rubric": "Both interaction terms checked; approximation named.",
+     "code": null,
+     "sourceRefs": [
+      {
+       "id": "foot-atomic-physics",
+       "locator": "ch. 12"
+      }
+     ]
+    }
+   ],
+   "diagram": {
+    "kind": "plot",
+    "title": "Vacuum Rabi avoided crossing",
+    "description": "Dressed-state energies versus atom-cavity detuning, branches repelling with minimum gap 2g at zero detuning.",
+    "spec": "Axes detuning/g vs energy/g; curves +/- 0.5 sqrt(delta^2+4g^2), gap labelled 2g."
+   },
+   "codeExercise": {
+    "title": "Avoided crossing table",
+    "prompt": "Print dressed splitting sqrt(delta^2+4g^2)/g for delta/g in -3..3 step 0.5 and find minimum.",
+    "starter": "import math\n# TODO loop detunings",
+    "expected": "Minimum 2.0 at delta=0; values symmetric, 3.606 at delta/g=+/-3."
+   },
+   "sources": [
+    {
+     "id": "foot-atomic-physics",
+     "locator": "ch. 12"
+    },
+    {
+     "id": "saleh-teich-photonics",
+     "locator": "cavity QED chapters"
+    }
+   ]
+  }
+ ]
+}

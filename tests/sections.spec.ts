@@ -93,6 +93,8 @@ test("registry drives section identity", () => {
 		// Art progress key: same assessment-only pattern.
 		"art",
 		"faithtech",
+		// Physics progress key: same assessment-only pattern.
+		"physics",
 	]);
 	expect(isStudySection("big-ideas")).toBe(false);
 	expect(isAssessmentSection("big-ideas")).toBe(true);
@@ -107,6 +109,14 @@ test("registry drives section identity", () => {
 	).toBe(false);
 	expect(
 		NAV_ENTRIES.some((entry) => entry.route.includes("apologetics")),
+	).toBe(false);
+	expect(isStudySection("physics")).toBe(false);
+	expect(isAssessmentSection("physics")).toBe(true);
+	expect(
+		SECTION_REGISTRY.some((def) => (def.id as string) === "physics"),
+	).toBe(false);
+	expect(
+		NAV_ENTRIES.some((entry) => entry.route.includes("physics")),
 	).toBe(false);
 	expect(NAV_ENTRIES.map((e) => e.id)).toEqual([
 		...STUDY_SECTIONS,

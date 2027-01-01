@@ -15,6 +15,8 @@ import {
   historyHomeHref,
   artHomeHref,
   faithtechHomeHref,
+  literatureHomeHref,
+  physicsHomeHref,
   mathHomeHref,
 } from '@/lib/study/hosts'
 
@@ -68,7 +70,11 @@ export default async function Page({
                       ? artHomeHref(host)
                       : surface === 'faithtech'
                         ? faithtechHomeHref(host)
-                      : '/'
+                        : surface === 'literature'
+                          ? literatureHomeHref(host)
+                          : surface === 'physics'
+                            ? physicsHomeHref(host)
+                            : '/'
       }
       backLabel={
         cooking
@@ -89,7 +95,11 @@ export default async function Page({
                         ? 'Art'
                         : surface === 'faithtech'
                           ? 'Faith Tech'
-                        : 'Study'
+                          : surface === 'literature'
+                            ? 'Literature'
+                            : surface === 'physics'
+                              ? 'Physics'
+                              : 'Study'
       }
       mergePrompt={!cooking}
     >
@@ -127,7 +137,12 @@ export default async function Page({
                           env.ART_GOOGLE_CLIENT_ID &&
                             env.ART_GOOGLE_CLIENT_SECRET,
                         )
-                      : googleCredentialsForHost(host, env) !== null
+                      : surface === 'physics'
+                        ? Boolean(
+                            env.PHYSICS_GOOGLE_CLIENT_ID &&
+                              env.PHYSICS_GOOGLE_CLIENT_SECRET,
+                          )
+                        : googleCredentialsForHost(host, env) !== null
           }
           surface={surface}
           next={next}

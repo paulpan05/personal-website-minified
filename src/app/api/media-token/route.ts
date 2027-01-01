@@ -6,6 +6,7 @@ import { parseLiteratureLectureKey } from '@/lib/literature/lecture'
 import { parseHistoryLectureKey } from '@/lib/history/lecture'
 import { parseMathLectureKey } from '@/lib/math/lecture'
 import { parseArtLectureKey } from '@/lib/art/lecture'
+import { parsePhysicsLectureKey } from '@/lib/physics/lecture-server'
 import {
   apologeticsApiHostBlock,
   geographyApiHostBlock,
@@ -14,6 +15,7 @@ import {
   literatureApiHostBlock,
   artApiHostBlock,
   faithtechApiHostBlock,
+  physicsApiHostBlock,
   mathApiHostBlock,
   studyApiHostBlock,
 } from '@/lib/study/host-guard'
@@ -37,6 +39,7 @@ export const dynamic = 'force-dynamic'
  * GET /api/media-token?scope=math:<section>:<unit>  (math hosts)
  * GET /api/media-token?scope=biology:<section>:<unit>  (biology hosts)
  * GET /api/media-token?scope=art:<section>:<unit>  (art hosts)
+ * GET /api/media-token?scope=physics:<section>:<unit>  (physics hosts)
  *
  * Not auth-gated: signed-out users consume content; the token only
  * stops permanent hotlinking of direct media URLs. Cheap per-IP
@@ -105,6 +108,12 @@ function scopeDir(scope: string): string | null {
     const parsed = parseBiologyLectureKey(a, b, 'short.mp4') ?? parseBiologyLectureKey(a, b, 'deep.mp4')
     return parsed ? parsed.key.slice(0, parsed.key.lastIndexOf('/')) : null
   }
+  if (kind === 'physics') {
+    const parsed = parsePhysicsLectureKey(a, b, 'metadata.json')
+    return parsed
+      ? parsed.key.slice(0, parsed.key.lastIndexOf('/'))
+      : null
+  }
   if (kind === 'art') {
     const parsed = parseArtLectureKey(a, b, 'short.mp4')
     return parsed ? parsed.key.slice(0, parsed.key.lastIndexOf('/')) : null
@@ -143,7 +152,9 @@ export async function GET(request: Request): Promise<Response> {
                 ? artApiHostBlock(request)
                 : scope.startsWith('faithtech:')
                   ? faithtechApiHostBlock(request)
-                : studyApiHostBlock(request)
+                  : scope.startsWith('physics:')
+                    ? physicsApiHostBlock(request)
+                    : studyApiHostBlock(request)
   if (block) return block
   if (rateLimited(request)) {
     return Response.json({ error: 'rate limited' }, { status: 429 })

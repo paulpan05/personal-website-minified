@@ -38,6 +38,11 @@ other host).
   quiz, practice, and narrated slide lectures. Public
   signed-out, noindex, sign-in only for progress. Detail:
   `docs/apologetics.md`.
+- **Physics** — `physics.paulpan.net` / `physics.panpaul.com`:
+  college physics in Study form — plain-English entry,
+  derivations, computed diagrams, cards, quiz, self-judged
+  practice/code, lectures. Public signed-out, noindex, sign-in
+  only for progress. Detail: `docs/physics.md`.
 - **Travel** — `travel.paulpan.net` / `travel.panpaul.com`:
   owner-only destination prep portal behind Cloudflare Access.
   Deliberately hidden from the main nav/footer/homepage/sitemap
