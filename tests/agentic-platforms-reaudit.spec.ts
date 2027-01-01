@@ -3,7 +3,7 @@ import {
 	CARDS as PLATFORM_CARDS,
 	QUIZ as PLATFORM_QUIZ,
 	UNITS as PLATFORM_UNITS,
-} from "../src/lib/study/agentic-platforms/content";
+} from "../content/study/agentic-platforms/content";
 import { quizCueErrors } from "../src/lib/study/quiz-cue-logic";
 
 // External re-audit 2026-12-31 (PR #174): the github-copilot unit

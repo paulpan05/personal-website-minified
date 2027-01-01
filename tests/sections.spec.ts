@@ -35,8 +35,8 @@ import {
 	type PracticePrompt,
 	type PromptRubric,
 } from "../src/lib/study/types";
-import { PRACTICE } from "../src/lib/study/system-design/content";
-import { SYSTEM_DESIGN_RUBRICS } from "../src/lib/study/system-design/rubrics";
+import { PRACTICE } from "../content/study/system-design/content";
+import { SYSTEM_DESIGN_RUBRICS } from "../content/study/system-design/rubrics";
 
 // Platform generalization (P1 registry + P2 rubric/migration 0011).
 // Node-only: registry shape, nav layout, draft kinds, per-prompt

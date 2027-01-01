@@ -5,7 +5,7 @@ import { SectionFallback } from '@/components/Study/SectionFallback'
 import SystemDesignSection from '@/components/Study/SystemDesignSection'
 import { assertStudyHost } from '@/lib/study/host-guard'
 import { sectionPageTitle, studyMetadata } from '@/lib/study/page-meta'
-import { UNITS } from '@/lib/study/system-design/content'
+import { UNITS } from '../../../content/study/system-design/content'
 
 export const dynamic = 'force-dynamic'
 

@@ -19,9 +19,9 @@ import {
   PRACTICE,
   QUIZ,
   UNITS,
-} from '@/lib/study/ai-engineering/content'
+} from '../../../content/study/ai-engineering/content'
 import { nextAiPractice } from '@/lib/study/ai-engineering/next-practice'
-import { AI_RUBRICS } from '@/lib/study/ai-engineering/rubrics'
+import { AI_RUBRICS } from '../../../content/study/ai-engineering/rubrics'
 
 const SECTION = 'ai-engineering' as const
 
@@ -73,7 +73,7 @@ export default function AiEngineeringSection() {
         </>
       }
       todayPracticeNote="Work practice in unit order: judged simulation exercises for the calculation/implementation units, rubric design/diagnosis for parallelism placement, RAG, evals, agents, and data pipelines."
-      nextPractice={(state) => nextAiPractice(state)}
+      nextPractice={(state) => nextAiPractice(state, { units: UNITS, exercises: AI_EXERCISES, practice: PRACTICE })}
       practiceTab={{
         id: 'practice',
         label: 'Practice',

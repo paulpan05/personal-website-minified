@@ -5,7 +5,7 @@ import { SectionFallback } from '@/components/Study/SectionFallback'
 import GpuSection from '@/components/Study/GpuSection'
 import { assertStudyHost } from '@/lib/study/host-guard'
 import { sectionPageTitle, studyMetadata } from '@/lib/study/page-meta'
-import { UNITS } from '@/lib/study/gpu/content'
+import { UNITS } from '../../../content/study/gpu/content'
 
 export const dynamic = 'force-dynamic'
 

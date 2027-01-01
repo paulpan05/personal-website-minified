@@ -4,7 +4,7 @@ import {
   type GpuPlatformReferenceTable,
   type GpuPlatformSupport,
   type GpuPlatformTableRow,
-} from './platforms'
+} from '@/lib/study/gpu/platforms'
 
 /**
  * CUDA track reference tables (GPU Platforms). Official-docs claims

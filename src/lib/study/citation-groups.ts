@@ -1,67 +1,67 @@
-import { CARDS, PRACTICE, QUIZ, UNITS } from '@/lib/study/system-design/content'
+import { CARDS, PRACTICE, QUIZ, UNITS } from '../../../content/study/system-design/content'
 import {
   DSA_EXERCISES,
   DSA_FLASHCARDS,
   DSA_QUIZ,
   DSA_UNITS,
-} from '@/lib/dsa/content'
-import { LIBRARY_CARDS, LIBRARY_QUIZ } from '@/lib/study/library-assessment'
+} from '../../../content/dsa/content'
+import { LIBRARY_CARDS, LIBRARY_QUIZ } from '../../../content/study/library-assessment'
 import {
   CARDS as LEADERSHIP_CARDS,
   PRACTICE as LEADERSHIP_PRACTICE,
   QUIZ as LEADERSHIP_QUIZ,
   UNITS as LEADERSHIP_UNITS,
-} from '@/lib/study/leadership/content'
+} from '../../../content/study/leadership/content'
 import {
   CARDS as GPU_CARDS,
   PRACTICE as GPU_PRACTICE,
   QUIZ as GPU_QUIZ,
   UNITS as GPU_UNITS,
   GPU_EXERCISES,
-} from '@/lib/study/gpu/content'
+} from '../../../content/study/gpu/content'
 import {
   GPU_PLATFORM_CARDS,
   GPU_PLATFORM_QUIZ,
-} from '@/lib/study/gpu/platform-assessment'
+} from '../../../content/study/gpu/platform-assessment'
 import {
   AI_EXERCISES,
   CARDS as AI_CARDS,
   PRACTICE as AI_PRACTICE,
   QUIZ as AI_QUIZ,
   UNITS as AI_UNITS,
-} from '@/lib/study/ai-engineering/content'
+} from '../../../content/study/ai-engineering/content'
 import {
   CARDS as MOBILE_CARDS,
   MOBILE_EXERCISES,
   PRACTICE as MOBILE_PRACTICE,
   QUIZ as MOBILE_QUIZ,
   UNITS as MOBILE_UNITS,
-} from '@/lib/study/mobile/content'
+} from '../../../content/study/mobile/content'
 import {
   CARDS as RELIABILITY_CARDS,
   PRACTICE as RELIABILITY_PRACTICE,
   QUIZ as RELIABILITY_QUIZ,
   UNITS as RELIABILITY_UNITS,
-} from '@/lib/study/reliability/content'
+} from '../../../content/study/reliability/content'
 import {
   CARDS as DISTRIBUTED_CARDS,
   DISTRIBUTED_EXERCISES,
   PRACTICE as DISTRIBUTED_PRACTICE,
   QUIZ as DISTRIBUTED_QUIZ,
   UNITS as DISTRIBUTED_UNITS,
-} from '@/lib/study/distributed-deep/content'
+} from '../../../content/study/distributed-deep/content'
 import {
   CARDS as AGENTIC_CARDS,
   PRACTICE as AGENTIC_PRACTICE,
   QUIZ as AGENTIC_QUIZ,
   UNITS as AGENTIC_UNITS,
-} from '@/lib/study/agentic-engineering/content'
+} from '../../../content/study/agentic-engineering/content'
 import {
   CARDS as PLATFORM_CARDS,
   PRACTICE as PLATFORM_PRACTICE,
   QUIZ as PLATFORM_QUIZ,
   UNITS as PLATFORM_UNITS,
-} from '@/lib/study/agentic-platforms/content'
+} from '../../../content/study/agentic-platforms/content'
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { BIG_IDEAS_TRACKS } from '@/lib/big-ideas/tracks'

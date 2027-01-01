@@ -5,9 +5,9 @@ import { SectionFallback } from '@/components/Study/SectionFallback'
 import LeadershipSection from '@/components/Study/LeadershipSection'
 import { assertStudyHost } from '@/lib/study/host-guard'
 import { sectionPageTitle, studyMetadata } from '@/lib/study/page-meta'
-import { CARDS, PRACTICE, QUIZ, UNITS } from '@/lib/study/leadership/content'
-import { LEADERSHIP_REFERENCE } from '@/lib/study/leadership/reference'
-import { LEADERSHIP_RUBRICS } from '@/lib/study/leadership/rubrics'
+import { CARDS, PRACTICE, QUIZ, UNITS } from '../../../content/study/leadership/content'
+import { LEADERSHIP_REFERENCE } from '../../../content/study/leadership/reference'
+import { LEADERSHIP_RUBRICS } from '../../../content/study/leadership/rubrics'
 
 export const dynamic = 'force-dynamic'
 

@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import StudyGate from '@/components/Study/StudyGate'
 import { GpuProblem } from '@/components/Study/GpuSection'
-import { GPU_EXERCISES, PRACTICE, UNITS } from '@/lib/study/gpu/content'
+import { GPU_EXERCISES, PRACTICE, UNITS } from '../../../../../content/study/gpu/content'
 import { assertStudyHost } from '@/lib/study/host-guard'
 import { studyMetadata } from '@/lib/study/page-meta'
 

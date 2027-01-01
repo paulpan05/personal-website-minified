@@ -1,5 +1,9 @@
 import { practiceRoute } from '@/lib/study/sections'
-import { DISTRIBUTED_EXERCISES, PRACTICE, UNITS } from './content'
+import type {
+  ExercisePublic,
+  PracticePrompt,
+  StudyUnit,
+} from '@/lib/study/types'
 
 /**
  * Today next-practice for the mixed Distributed Deep section (P3): code
@@ -15,6 +19,11 @@ export interface DistributedPracticeProgress {
 
 export function nextDistributedPractice(
   state: DistributedPracticeProgress,
+  content: {
+    units: StudyUnit[]
+    exercises: ExercisePublic[]
+    practice: PracticePrompt[]
+  },
 ): { label: string; href: string } | null {
   const accepted = new Set(
     state.submissions
@@ -24,8 +33,8 @@ export function nextDistributedPractice(
   const attempted = new Set(state.rubricAttempts.map((a) => a.prompt_id))
   type Item = { kind: 'exercise' | 'prompt'; id: string; title: string; done: boolean }
   const items: Item[] = []
-  for (const unit of UNITS) {
-    for (const exercise of DISTRIBUTED_EXERCISES.filter((e) => e.unitId === unit.id)) {
+  for (const unit of content.units) {
+    for (const exercise of content.exercises.filter((e) => e.unitId === unit.id)) {
       items.push({
         kind: 'exercise',
         id: exercise.id,
@@ -33,7 +42,7 @@ export function nextDistributedPractice(
         done: accepted.has(exercise.id),
       })
     }
-    for (const prompt of PRACTICE.filter((p) => p.unitId === unit.id)) {
+    for (const prompt of content.practice.filter((p) => p.unitId === unit.id)) {
       items.push({
         kind: 'prompt',
         id: prompt.id,

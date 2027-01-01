@@ -21,7 +21,7 @@ import {
   DSA_FLASHCARDS,
   DSA_QUIZ,
   DSA_UNITS,
-} from '@/lib/dsa/content'
+} from '../../../content/dsa/content'
 
 const SECTION = 'dsa' as const
 

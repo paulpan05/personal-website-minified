@@ -1,16 +1,16 @@
 import { expect, test } from "@playwright/test";
-import { DSA_EXERCISES } from "../src/lib/dsa/content";
+import { DSA_EXERCISES } from "../content/dsa/content";
 import { DSA_EXERCISES_SERVER } from "../src/lib/dsa/exercises-server";
-import { AI_EXERCISES } from "../src/lib/study/ai-engineering/exercises";
+import { AI_EXERCISES } from "../content/study/ai-engineering/exercises";
 import { AI_EXERCISES_SERVER } from "../src/lib/study/ai-engineering/exercises-server";
-import { GPU_EXERCISES } from "../src/lib/study/gpu/exercises";
+import { GPU_EXERCISES } from "../content/study/gpu/exercises";
 import { GPU_EXERCISES_SERVER } from "../src/lib/study/gpu/exercises-server";
-import { MOBILE_EXERCISES } from "../src/lib/study/mobile/exercises";
+import { MOBILE_EXERCISES } from "../content/study/mobile/exercises";
 import { MOBILE_EXERCISES_SERVER } from "../src/lib/study/mobile/exercises-server";
-import { DISTRIBUTED_EXERCISES } from "../src/lib/study/distributed-deep/exercises";
+import { DISTRIBUTED_EXERCISES } from "../content/study/distributed-deep/exercises";
 import { DISTRIBUTED_EXERCISES_SERVER } from "../src/lib/study/distributed-deep/exercises-server";
 import { snippetVerificationLabel } from "../src/lib/study/library";
-import { LIBRARY_TABLES } from "../src/lib/study/library-tables";
+import { LIBRARY_TABLES } from "../content/study/library-tables";
 
 // Dec 30, 2026 external-audit Batch C (F-49..F-56): exercise spec
 // determinacy. Reference execution itself is covered by

@@ -23,12 +23,12 @@ import {
   type GpuPlatformReferenceTable,
   type GpuPlatformTableRow,
 } from '@/lib/study/gpu/platforms'
-import { GPU_PLATFORM_TABLES } from '@/lib/study/gpu/platform-tables'
+import { GPU_PLATFORM_TABLES } from '../../../content/study/gpu/platform-tables'
 import {
   GPU_PLATFORM_CARDS,
   GPU_PLATFORM_QUIZ,
-} from '@/lib/study/gpu/platform-assessment'
-import { UNITS as GPU_UNITS } from '@/lib/study/gpu/content'
+} from '../../../content/study/gpu/platform-assessment'
+import { UNITS as GPU_UNITS } from '../../../content/study/gpu/content'
 import LibraryAssessment from '@/components/Study/LibraryAssessment'
 import ReferenceSources from '@/components/Study/ReferenceSources'
 

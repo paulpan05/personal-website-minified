@@ -5,7 +5,7 @@ import { SectionFallback } from '@/components/Study/SectionFallback'
 import AgenticPlatformsSection from '@/components/Study/AgenticPlatformsSection'
 import { assertStudyHost } from '@/lib/study/host-guard'
 import { sectionPageTitle, studyMetadata } from '@/lib/study/page-meta'
-import { CARDS, PLATFORM_RUBRICS, PLATFORM_SOURCES, PRACTICE, QUIZ, UNITS } from '@/lib/study/agentic-platforms/content'
+import { CARDS, PLATFORM_RUBRICS, PLATFORM_SOURCES, PRACTICE, QUIZ, UNITS } from '../../../content/study/agentic-platforms/content'
 
 export const dynamic = 'force-dynamic'
 

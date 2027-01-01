@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import StudyGate from '@/components/Study/StudyGate'
 import { AgenticProblem } from '@/components/Study/AgenticEngineeringSection'
-import { AGENTIC_RUBRICS, PRACTICE, UNITS } from '@/lib/study/agentic-engineering/content'
+import { AGENTIC_RUBRICS, PRACTICE, UNITS } from '../../../../../content/study/agentic-engineering/content'
 import { assertStudyHost } from '@/lib/study/host-guard'
 import { studyMetadata } from '@/lib/study/page-meta'
 

@@ -19,9 +19,9 @@ import {
   PRACTICE,
   QUIZ,
   UNITS,
-} from '@/lib/study/mobile/content'
+} from '../../../content/study/mobile/content'
 import { nextMobilePractice } from '@/lib/study/mobile/next-practice'
-import { MOBILE_RUBRICS } from '@/lib/study/mobile/rubrics'
+import { MOBILE_RUBRICS } from '../../../content/study/mobile/rubrics'
 
 const SECTION = 'mobile' as const
 
@@ -76,7 +76,7 @@ export default function MobileSection() {
         </>
       }
       todayPracticeNote="Work practice in unit order: judged simulation exercises for the M1–M9 code parts, rubric traces/designs/diagnoses for lifecycle, screens, storage, background work, performance, testing, release, and the platform decision."
-      nextPractice={(state) => nextMobilePractice(state)}
+      nextPractice={(state) => nextMobilePractice(state, { units: UNITS, exercises: MOBILE_EXERCISES, practice: PRACTICE })}
       practiceTab={{
         id: 'practice',
         label: 'Practice',

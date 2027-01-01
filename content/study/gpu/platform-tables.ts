@@ -1,7 +1,7 @@
 import type {
   GpuPlatform,
   GpuPlatformReferenceTable,
-} from './platforms'
+} from '@/lib/study/gpu/platforms'
 import { CUDA_TABLES } from './platform-cuda'
 import { HIP_TABLES } from './platform-hip'
 import { METAL_TABLES } from './platform-metal'

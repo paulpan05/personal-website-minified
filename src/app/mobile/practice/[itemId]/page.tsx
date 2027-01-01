@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import StudyGate from '@/components/Study/StudyGate'
 import { MobileProblem } from '@/components/Study/MobileSection'
-import { MOBILE_EXERCISES, PRACTICE, UNITS } from '@/lib/study/mobile/content'
+import { MOBILE_EXERCISES, PRACTICE, UNITS } from '../../../../../content/study/mobile/content'
 import { assertStudyHost } from '@/lib/study/host-guard'
 import { studyMetadata } from '@/lib/study/page-meta'
 

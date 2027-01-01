@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import StudyGate from '@/components/Study/StudyGate'
 import { DistributedDeepProblem } from '@/components/Study/DistributedDeepSection'
-import { DISTRIBUTED_EXERCISES, PRACTICE, UNITS } from '@/lib/study/distributed-deep/content'
+import { DISTRIBUTED_EXERCISES, PRACTICE, UNITS } from '../../../../../content/study/distributed-deep/content'
 import { assertStudyHost } from '@/lib/study/host-guard'
 import { studyMetadata } from '@/lib/study/page-meta'
 

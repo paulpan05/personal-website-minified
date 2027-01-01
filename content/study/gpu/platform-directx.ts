@@ -4,7 +4,7 @@ import {
   type GpuPlatformReferenceTable,
   type GpuPlatformSupport,
   type GpuPlatformTableRow,
-} from './platforms'
+} from '@/lib/study/gpu/platforms'
 
 /**
  * Direct3D track reference tables (DirectML named inside units) (GPU Platforms).

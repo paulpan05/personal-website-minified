@@ -8,7 +8,7 @@ import {
   RubricPromptList,
 } from '@/components/Study/RubricPractice'
 import { practiceRoute } from '@/lib/study/sections'
-import type { LeadershipReferenceEntry } from '@/lib/study/leadership/reference'
+import type { LeadershipReferenceEntry } from '../../../content/study/leadership/reference'
 import { dedupeSources } from '@/lib/study/source-list'
 import type { SectionContentProps } from '@/lib/study/types'
 

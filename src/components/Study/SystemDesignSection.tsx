@@ -11,9 +11,9 @@ import {
   RubricPromptList,
 } from '@/components/Study/RubricPractice'
 import { useEstimatorFields } from '@/lib/study/use-estimator-fields'
-import { CARDS, CHECKLIST, PRACTICE, QUIZ, UNITS } from '@/lib/study/system-design/content'
+import { CARDS, CHECKLIST, PRACTICE, QUIZ, UNITS } from '../../../content/study/system-design/content'
 import { practiceRoute } from '@/lib/study/sections'
-import { SYSTEM_DESIGN_RUBRICS } from '@/lib/study/system-design/rubrics'
+import { SYSTEM_DESIGN_RUBRICS } from '../../../content/study/system-design/rubrics'
 
 const SECTION = 'system-design' as const
 

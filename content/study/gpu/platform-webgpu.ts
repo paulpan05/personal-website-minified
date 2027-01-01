@@ -4,7 +4,7 @@ import {
   type GpuPlatformReferenceTable,
   type GpuPlatformSupport,
   type GpuPlatformTableRow,
-} from './platforms'
+} from '@/lib/study/gpu/platforms'
 
 /**
  * WebGPU track reference tables (WGSL named inside units) (GPU Platforms). Official

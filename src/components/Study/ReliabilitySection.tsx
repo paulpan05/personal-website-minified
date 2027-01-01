@@ -17,9 +17,9 @@ import {
   QUIZ,
   RELIABILITY_SOURCES,
   UNITS,
-} from '@/lib/study/reliability/content'
+} from '../../../content/study/reliability/content'
 import { practiceRoute } from '@/lib/study/sections'
-import { RELIABILITY_RUBRICS } from '@/lib/study/reliability/rubrics'
+import { RELIABILITY_RUBRICS } from '../../../content/study/reliability/rubrics'
 
 const SECTION = 'reliability' as const
 

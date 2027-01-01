@@ -66,20 +66,24 @@ register(
 )
 
 const lib = async (path) =>
-  import(pathToFileURL(join(ROOT, 'src/lib', path)).href)
+  import(
+    pathToFileURL(
+      path.startsWith('content/') ? join(ROOT, path) : join(ROOT, 'src/lib', path),
+    ).href,
+  )
 
 /** Section key -> [module path, export name]. Mirrors the keys of
  * RUBRICS_BY_SECTION in src/lib/study/rubric-registry.ts. */
 const SOURCES = {
-  'system-design': ['study/system-design/rubrics.ts', 'SYSTEM_DESIGN_RUBRICS'],
-  leadership: ['study/leadership/rubrics.ts', 'LEADERSHIP_RUBRICS'],
-  'ai-engineering': ['study/ai-engineering/rubrics.ts', 'AI_RUBRICS'],
-  gpu: ['study/gpu/rubrics.ts', 'GPU_RUBRICS'],
-  mobile: ['study/mobile/rubrics.ts', 'MOBILE_RUBRICS'],
-  reliability: ['study/reliability/rubrics.ts', 'RELIABILITY_RUBRICS'],
-  'distributed-deep': ['study/distributed-deep/rubrics.ts', 'DISTRIBUTED_RUBRICS'],
-  'agentic-engineering': ['study/agentic-engineering/content.ts', 'AGENTIC_RUBRICS'],
-  'agentic-platforms': ['study/agentic-platforms/content.ts', 'PLATFORM_RUBRICS'],
+  'system-design': ['content/study/system-design/rubrics.ts', 'SYSTEM_DESIGN_RUBRICS'],
+  leadership: ['content/study/leadership/rubrics.ts', 'LEADERSHIP_RUBRICS'],
+  'ai-engineering': ['content/study/ai-engineering/rubrics.ts', 'AI_RUBRICS'],
+  gpu: ['content/study/gpu/rubrics.ts', 'GPU_RUBRICS'],
+  mobile: ['content/study/mobile/rubrics.ts', 'MOBILE_RUBRICS'],
+  reliability: ['content/study/reliability/rubrics.ts', 'RELIABILITY_RUBRICS'],
+  'distributed-deep': ['content/study/distributed-deep/rubrics.ts', 'DISTRIBUTED_RUBRICS'],
+  'agentic-engineering': ['content/study/agentic-engineering/content.ts', 'AGENTIC_RUBRICS'],
+  'agentic-platforms': ['content/study/agentic-platforms/content.ts', 'PLATFORM_RUBRICS'],
   apologetics: ['apologetics/content.ts', 'loadApologeticsRubrics'],
   history: ['history/rubrics.ts', 'loadHistoryRubrics'],
   literature: ['literature/content.ts', 'loadLiteratureRubrics'],

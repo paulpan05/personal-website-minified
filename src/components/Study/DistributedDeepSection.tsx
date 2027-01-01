@@ -18,9 +18,9 @@ import {
   PRACTICE,
   QUIZ,
   UNITS,
-} from '@/lib/study/distributed-deep/content'
+} from '../../../content/study/distributed-deep/content'
 import { nextDistributedPractice } from '@/lib/study/distributed-deep/next-practice'
-import { DISTRIBUTED_RUBRICS } from '@/lib/study/distributed-deep/rubrics'
+import { DISTRIBUTED_RUBRICS } from '../../../content/study/distributed-deep/rubrics'
 
 const SECTION = 'distributed-deep' as const
 
@@ -74,7 +74,7 @@ export default function DistributedDeepSection() {
         </>
       }
       todayPracticeNote="Work practice in unit order: judged deterministic simulations/checkers for the D2–D10 code parts, rubric comparisons/designs for every unit, TLA+ as unjudged local lab in D10."
-      nextPractice={(state) => nextDistributedPractice(state)}
+      nextPractice={(state) => nextDistributedPractice(state, { units: UNITS, exercises: DISTRIBUTED_EXERCISES, practice: PRACTICE })}
       practiceTab={{
         id: 'practice',
         label: 'Practice',

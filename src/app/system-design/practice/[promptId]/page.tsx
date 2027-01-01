@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import StudyGate from '@/components/Study/StudyGate'
 import { SystemDesignProblem } from '@/components/Study/SystemDesignSection'
-import { PRACTICE } from '@/lib/study/system-design/content'
+import { PRACTICE } from '../../../../../content/study/system-design/content'
 import { assertStudyHost } from '@/lib/study/host-guard'
 import { studyMetadata } from '@/lib/study/page-meta'
 

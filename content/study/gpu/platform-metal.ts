@@ -4,7 +4,7 @@ import {
   type GpuPlatformReferenceTable,
   type GpuPlatformSupport,
   type GpuPlatformTableRow,
-} from './platforms'
+} from '@/lib/study/gpu/platforms'
 
 /**
  * Metal track reference tables (GPU Platforms). Official-docs

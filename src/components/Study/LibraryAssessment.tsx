@@ -1,7 +1,7 @@
 'use client'
 
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
-import { LIBRARY_CARDS, LIBRARY_QUIZ } from '@/lib/study/library-assessment'
+import { LIBRARY_CARDS, LIBRARY_QUIZ } from '../../../content/study/library-assessment'
 import type { AssessmentSection } from '@/lib/study/sections'
 import type { Flashcard, QuizQuestion } from '@/lib/study/types'
 import {

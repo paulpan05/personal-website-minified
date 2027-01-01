@@ -20,14 +20,14 @@ import {
   PRACTICE,
   QUIZ,
   UNITS,
-} from '@/lib/study/gpu/content'
+} from '../../../content/study/gpu/content'
 import { nextGpuPractice } from '@/lib/study/gpu/next-practice'
 import {
   GPU_PLATFORMS,
   GPU_PLATFORM_FAMILIES,
   GPU_PLATFORM_LABELS,
 } from '@/lib/study/gpu/platforms'
-import { GPU_RUBRICS } from '@/lib/study/gpu/rubrics'
+import { GPU_RUBRICS } from '../../../content/study/gpu/rubrics'
 
 const SECTION = 'gpu' as const
 
@@ -75,7 +75,7 @@ export default function GpuSection() {
         </>
       }
       todayPracticeNote="Work practice in unit order: judged simulation exercises for the calculation/implementation units, rubric design/diagnosis for matrix units, async queues/graphs, and topology/profiling."
-      nextPractice={(state) => nextGpuPractice(state)}
+      nextPractice={(state) => nextGpuPractice(state, { units: UNITS, exercises: GPU_EXERCISES, practice: PRACTICE })}
       practiceTab={{
         id: 'practice',
         label: 'Practice',

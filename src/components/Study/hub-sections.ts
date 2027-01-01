@@ -1,49 +1,49 @@
-import { CARDS, PRACTICE, UNITS as SYSTEM_DESIGN_UNITS } from '@/lib/study/system-design/content'
-import { DSA_EXERCISES, DSA_FLASHCARDS, DSA_UNITS } from '@/lib/dsa/content'
+import { CARDS, PRACTICE, UNITS as SYSTEM_DESIGN_UNITS } from '../../../content/study/system-design/content'
+import { DSA_EXERCISES, DSA_FLASHCARDS, DSA_UNITS } from '../../../content/dsa/content'
 import {
   CARDS as LEADERSHIP_CARDS,
   PRACTICE as LEADERSHIP_PRACTICE,
   UNITS as LEADERSHIP_UNITS,
-} from '@/lib/study/leadership/content'
+} from '../../../content/study/leadership/content'
 import {
   CARDS as GPU_CARDS,
   GPU_EXERCISES,
   PRACTICE as GPU_PRACTICE,
   UNITS as GPU_UNITS,
-} from '@/lib/study/gpu/content'
+} from '../../../content/study/gpu/content'
 import {
   AI_EXERCISES,
   CARDS as AI_CARDS,
   PRACTICE as AI_PRACTICE,
   UNITS as AI_UNITS,
-} from '@/lib/study/ai-engineering/content'
+} from '../../../content/study/ai-engineering/content'
 import {
   CARDS as MOBILE_CARDS,
   MOBILE_EXERCISES,
   PRACTICE as MOBILE_PRACTICE,
   UNITS as MOBILE_UNITS,
-} from '@/lib/study/mobile/content'
+} from '../../../content/study/mobile/content'
 import {
   CARDS as RELIABILITY_CARDS,
   PRACTICE as RELIABILITY_PRACTICE,
   UNITS as RELIABILITY_UNITS,
-} from '@/lib/study/reliability/content'
+} from '../../../content/study/reliability/content'
 import {
   CARDS as DISTRIBUTED_CARDS,
   DISTRIBUTED_EXERCISES,
   PRACTICE as DISTRIBUTED_PRACTICE,
   UNITS as DISTRIBUTED_UNITS,
-} from '@/lib/study/distributed-deep/content'
+} from '../../../content/study/distributed-deep/content'
 import {
   CARDS as AGENTIC_CARDS,
   PRACTICE as AGENTIC_PRACTICE,
   UNITS as AGENTIC_UNITS,
-} from '@/lib/study/agentic-engineering/content'
+} from '../../../content/study/agentic-engineering/content'
 import {
   CARDS as PLATFORM_CARDS,
   PRACTICE as PLATFORM_PRACTICE,
   UNITS as PLATFORM_UNITS,
-} from '@/lib/study/agentic-platforms/content'
+} from '../../../content/study/agentic-platforms/content'
 import type { StudySection } from '@/lib/study/sections'
 
 /**

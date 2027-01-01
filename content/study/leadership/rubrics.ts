@@ -9,7 +9,7 @@
  */
 
 import type { PromptRubric, RubricCriterion } from '@/lib/study/types'
-import { LEADERSHIP_SOURCES } from '@/lib/study/leadership/content'
+import { LEADERSHIP_SOURCES } from './content'
 import { RUBRICS_A } from './units-a'
 import { RUBRICS_B } from './units-b'
 import { RUBRICS_C } from './units-c'

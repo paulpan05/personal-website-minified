@@ -19,8 +19,8 @@ import {
   type LibraryReferenceTable,
   type LibraryTableRow,
 } from '@/lib/study/library'
-import { LIBRARY_TABLES } from '@/lib/study/library-tables'
-import { DSA_UNITS } from '@/lib/dsa/content'
+import { LIBRARY_TABLES } from '../../../content/study/library-tables'
+import { DSA_UNITS } from '../../../content/dsa/content'
 import LibraryAssessment from '@/components/Study/LibraryAssessment'
 import ReferenceSources from '@/components/Study/ReferenceSources'
 

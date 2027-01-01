@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import StudyGate from '@/components/Study/StudyGate'
 import { AiProblem } from '@/components/Study/AiEngineeringSection'
-import { AI_EXERCISES, PRACTICE, UNITS } from '@/lib/study/ai-engineering/content'
+import { AI_EXERCISES, PRACTICE, UNITS } from '../../../../../content/study/ai-engineering/content'
 import { assertStudyHost } from '@/lib/study/host-guard'
 import { studyMetadata } from '@/lib/study/page-meta'
 

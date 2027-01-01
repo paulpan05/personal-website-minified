@@ -5,7 +5,7 @@ import {
   GPU_PLATFORM_LABELS,
   gpuPlatformUnitId,
   type GpuPlatform,
-} from './platforms'
+} from '@/lib/study/gpu/platforms'
 import { GPU_PLATFORM_TABLES } from './platform-tables'
 
 /**

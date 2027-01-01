@@ -5,65 +5,65 @@ import {
 	PRACTICE as SD_PRACTICE,
 	QUIZ as SD_QUIZ,
 	UNITS as SD_UNITS,
-} from "../src/lib/study/system-design/content";
+} from "../content/study/system-design/content";
 import {
 	DSA_FLASHCARDS,
 	DSA_QUIZ,
 	DSA_UNITS,
-} from "../src/lib/dsa/content";
+} from "../content/dsa/content";
 import {
 	CARDS as LEAD_CARDS,
 	PRACTICE as LEAD_PRACTICE,
 	UNITS as LEAD_UNITS,
 	QUIZ as LEAD_QUIZ,
-} from "../src/lib/study/leadership/content";
+} from "../content/study/leadership/content";
 import {
 	CARDS as AI_CARDS,
 	PRACTICE as AI_PRACTICE,
 	QUIZ as AI_QUIZ,
 	UNITS as AI_UNITS,
-} from "../src/lib/study/ai-engineering/content";
+} from "../content/study/ai-engineering/content";
 import {
 	CARDS as GPU_CARDS,
 	PRACTICE as GPU_PRACTICE,
 	QUIZ as GPU_QUIZ,
 	UNITS as GPU_UNITS,
-} from "../src/lib/study/gpu/content";
+} from "../content/study/gpu/content";
 import {
 	CARDS as MOBILE_CARDS,
 	PRACTICE as MOBILE_PRACTICE,
 	QUIZ as MOBILE_QUIZ,
 	UNITS as MOBILE_UNITS,
-} from "../src/lib/study/mobile/content";
+} from "../content/study/mobile/content";
 import {
 	CARDS as REL_CARDS,
 	PRACTICE as REL_PRACTICE,
 	QUIZ as REL_QUIZ,
 	UNITS as REL_UNITS,
-} from "../src/lib/study/reliability/content";
+} from "../content/study/reliability/content";
 import {
 	CARDS as DIST_CARDS,
 	PRACTICE as DIST_PRACTICE,
 	QUIZ as DIST_QUIZ,
 	UNITS as DIST_UNITS,
-} from "../src/lib/study/distributed-deep/content";
+} from "../content/study/distributed-deep/content";
 import {
 	CARDS as AE_CARDS,
 	PRACTICE as AE_PRACTICE,
 	QUIZ as AE_QUIZ,
 	UNITS as AE_UNITS,
-} from "../src/lib/study/agentic-engineering/content";
+} from "../content/study/agentic-engineering/content";
 import {
 	CARDS as AP_CARDS,
 	PRACTICE as AP_PRACTICE,
 	QUIZ as AP_QUIZ,
 	UNITS as AP_UNITS,
-} from "../src/lib/study/agentic-platforms/content";
+} from "../content/study/agentic-platforms/content";
 import { LIBRARY_FAMILIES } from "../src/lib/study/library";
 import { GPU_PLATFORM_FAMILIES, GPU_PLATFORMS, GPU_PLATFORM_LABELS } from "../src/lib/study/gpu/platforms";
-import { GPU_PLATFORM_CARDS, GPU_PLATFORM_QUIZ } from "../src/lib/study/gpu/platform-assessment";
-import { LIBRARY_CARDS, LIBRARY_QUIZ } from "../src/lib/study/library-assessment";
-import { LIBRARY_TABLES } from "../src/lib/study/library-tables";
+import { GPU_PLATFORM_CARDS, GPU_PLATFORM_QUIZ } from "../content/study/gpu/platform-assessment";
+import { LIBRARY_CARDS, LIBRARY_QUIZ } from "../content/study/library-assessment";
+import { LIBRARY_TABLES } from "../content/study/library-tables";
 
 // Jan 1, 2027 owner defect: AP6 headed "Muse" while body/lecture
 // were GitHub Copilot. Gate expanded to every Study section:
