@@ -897,7 +897,7 @@
   },
   {
    "id": "wkb-approximation-tunneling-rates-alpha-decay-form",
-   "title": "WKB approximation, tunneling rates, alpha-decay form",
+   "title": "WKB approximation, tunneling rates and alpha decay",
    "entry": "When a potential varies slowly over one wavelength, a quantum particle behaves almost like a classical one, except where classically it cannot go at all. The WKB approximation captures both regimes: oscillating waves with slowly varying amplitude where motion is allowed, exponential decay where it is forbidden, and tunnelling through barriers. It explains alpha-decay lifetimes spanning many orders of magnitude from a single exponential formula.",
    "study": [
     {

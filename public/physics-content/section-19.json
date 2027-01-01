@@ -665,7 +665,7 @@
    "regime": "The field equations are classical: they treat geometry as smooth and matter by its expectation values at best. They are expected to fail where curvature approaches the Planck scale, as near classical singularities; merely crossing a black-hole horizon does not by itself imply Planck-scale curvature, and their semiclassical use with quantum matter is an approximation. In weak fields they reduce to Newton with post-Newtonian corrections; ignoring pressure as a source fails for radiation and compact stars.",
    "workedExample": {
     "prompt": "Estimate the coupling 8 pi G/c^4 in SI units and the curvature scale it implies for energy density u = 1.00e10 J/m^3, using G = 6.674e-11 SI and c = 2.998e8 m/s.",
-    "solution": "c^4 = (2.998e8)^4 = 8.08e33. 8 pi G = 25.13 x 6.674e-11 = 1.677e-9. Ratio = 2.08e-43 in SI units (s^2/(kg m)). Curvature components are of order coupling times u: 2.08e-43 x 1.00e10 = 2.08e-33 per m^2, a curvature radius near 1/sqrt(2.08e-33) = 2.2e16 m. Even this large energy density curves space only over astronomical scales.",
+    "solution": "c^4 = (2.998e8)^4 = 8.08e33. 8 pi G = 25.13 x 6.674e-11 = 1.677e-9. Ratio = 2.08e-43 in SI units (s^2/(kg m)). Curvature components are of order coupling times u: 2.08e-43 x 1.00e10 = 2.08e-33 per m^2, a curvature radius near 1/sqrt(2.08e-33) = 2.2e16 m. Even an energy density of this size curves space only over astronomical scales.",
     "answer": "Coupling approx 2.08e-43 SI; curvature radius approx 2e16 m."
    },
    "commonErrors": [
