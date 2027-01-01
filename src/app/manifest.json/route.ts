@@ -2,6 +2,7 @@ import { headers } from 'next/headers'
 import { SITE_NAME } from '@/lib/site'
 import {
   isApologeticsHost,
+  isArtHost,
   isCookingHost,
   isEtchHost,
   isStudyHost,
@@ -26,6 +27,8 @@ export async function GET(): Promise<Response> {
         ? 'Writing'
         : isApologeticsHost(host)
           ? 'Apologetics'
+          : isArtHost(host)
+            ? 'Art'
           : isTravelHost(host)
             ? 'Travel'
             : isStudyHost(host)

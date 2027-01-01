@@ -59,6 +59,8 @@ test("host mapping", () => {
 		writingHref: "https://writing.paulpan.net",
 		apologeticsHref: "https://apologetics.paulpan.net",
 		mathHref: "https://math.paulpan.net",
+		literatureHref: "https://literature.paulpan.net",
+		artHref: "https://art.paulpan.net",
 		sitesHubHref: "https://paulpan.net/sites",
 	});
 	expect(mainSiteForHost("panpaul.com")).toEqual({
@@ -69,6 +71,8 @@ test("host mapping", () => {
 		writingHref: "https://writing.panpaul.com",
 		apologeticsHref: "https://apologetics.panpaul.com",
 		mathHref: "https://math.panpaul.com",
+		literatureHref: "https://literature.panpaul.com",
+		artHref: "https://art.panpaul.com",
 		sitesHubHref: "https://panpaul.com/sites",
 	});
 	// Etch host pairing mirrors cooking.
@@ -538,8 +542,8 @@ test("writing subdomains serve the series at the root, 404 other apps and auth",
 		expect(homeHtml, host).toContain("How I Work With a Personal AI Agent");
 		expect(homeHtml, host).not.toContain("Draft — owner rewrite pending");
 		expect(homeHtml, host).not.toContain("[OWNER");
-		expect(homeHtml, host).toContain("AI drafted this series on December 30, 2026");
-		expect(homeHtml, host).toContain("free access to Muse as a dogfooder");
+		// Disclosure wording removed everywhere Dec 31, 2026 (owner).
+		expect(homeHtml, host).not.toContain("AI drafted this series");
 		expect(homeHtml, host).toContain("noindex");
 		expect(homeHtml, host).toContain(`rel="canonical" href="https://${host}`);
 		expect(homeHtml, host).toContain(`href="https://${parent}/sites"`);
@@ -558,7 +562,7 @@ test("writing subdomains serve the series at the root, 404 other apps and auth",
 		expect(articleHtml, host).toContain("Commissioning, Gates, and Postmortems");
 		expect(articleHtml, host).not.toContain("Draft — owner rewrite pending");
 		expect(articleHtml, host).not.toContain("[OWNER");
-		expect(articleHtml, host).toContain("AI drafted this series on December 30, 2026");
+		expect(articleHtml, host).not.toContain("AI drafted this series");
 		expect(articleHtml, host).toContain('href="/"');
 		expect(articleHtml, host).not.toContain('href="/writing"');
 		// Per-article share metadata: canonical self per host at the

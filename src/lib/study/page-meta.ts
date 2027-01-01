@@ -119,3 +119,26 @@ export function socialMetadata({
 export function surfaceManifest(surface: string): string {
   return '/manifest.webmanifest'
 }
+
+/**
+ * Art page metadata: public but noindex, manifest-art, canonical
+ * relative to the serving art host (layout metadataBase).
+ */
+export function artMetadata({
+  title,
+  description,
+  path,
+}: {
+  title: string
+  description: string
+  path: string
+}): Metadata {
+  return {
+    title,
+    description,
+    manifest: '/manifest-art.json',
+    robots: { index: false, follow: false },
+    alternates: { canonical: path },
+    ...socialMetadata({ title, description, path, manifest: '/manifest-art.json' }),
+  }
+}

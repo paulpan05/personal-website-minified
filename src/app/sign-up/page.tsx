@@ -10,6 +10,7 @@ import { assertAuthHost } from '@/lib/study/host-guard'
 import {
   apologeticsHomeHref,
   etchHomeHref,
+  artHomeHref,
   mathHomeHref,
 } from '@/lib/study/hosts'
 
@@ -53,6 +54,8 @@ export default async function Page({
             ? apologeticsHomeHref(host)
             : surface === 'math'
               ? mathHomeHref(host)
+            : surface === 'art'
+              ? artHomeHref(host)
               : '/'
       }
       backLabel={
@@ -64,6 +67,8 @@ export default async function Page({
               ? 'Apologetics'
               : surface === 'math'
                 ? 'Math'
+              : surface === 'art'
+                ? 'Art'
                 : 'Study'
       }
       mergePrompt={!cooking}
@@ -81,6 +86,10 @@ export default async function Page({
                 ? Boolean(
                     env.MATH_GOOGLE_CLIENT_ID &&
                       env.MATH_GOOGLE_CLIENT_SECRET,
+                  )
+              : surface === 'art'
+                ? Boolean(
+                    env.ART_GOOGLE_CLIENT_ID && env.ART_GOOGLE_CLIENT_SECRET,
                   )
                 : googleCredentialsForHost(host, env) !== null
           }

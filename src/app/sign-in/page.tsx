@@ -11,6 +11,7 @@ import { socialMetadata, surfaceManifest } from '@/lib/study/page-meta'
 import {
   apologeticsHomeHref,
   etchHomeHref,
+  artHomeHref,
   mathHomeHref,
 } from '@/lib/study/hosts'
 
@@ -60,6 +61,8 @@ export default async function Page({
                 ? 'Sign in to save and sync your apologetics progress. Units themselves need no account.'
                 : surface === 'math'
                   ? 'Math progress already saves in this browser signed out. Sign in to sync it across devices and hosts; you will be asked before this browser\'s progress is merged into your account. Units themselves need no account.'
+                : surface === 'art'
+                  ? 'Sign in to save and sync your art progress. Units themselves need no account.'
                   : 'Sign in to save and sync your progress. Studying itself needs no account.'}
         </p>
       }
@@ -68,7 +71,9 @@ export default async function Page({
           ? etchHomeHref(host)
           : surface === 'apologetics'
             ? apologeticsHomeHref(host)
-            : '/'
+            : surface === 'art'
+              ? artHomeHref(host)
+              : '/'
       }
       backLabel={
         cooking
@@ -79,6 +84,8 @@ export default async function Page({
               ? 'Apologetics'
               : surface === 'math'
                 ? 'Math'
+              : surface === 'art'
+                ? 'Art'
                 : 'Study'
       }
       mergePrompt={!cooking}
@@ -96,6 +103,10 @@ export default async function Page({
                 ? Boolean(
                     env.MATH_GOOGLE_CLIENT_ID &&
                       env.MATH_GOOGLE_CLIENT_SECRET,
+                  )
+              : surface === 'art'
+                ? Boolean(
+                    env.ART_GOOGLE_CLIENT_ID && env.ART_GOOGLE_CLIENT_SECRET,
                   )
                 : googleCredentialsForHost(host, env) !== null
           }

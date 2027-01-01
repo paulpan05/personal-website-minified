@@ -1,6 +1,7 @@
 import type { MetadataRoute } from 'next'
 import { headers } from 'next/headers'
 import {
+  isArtHost,
   isCookingHost,
   isEtchHost,
   isMathHost,
@@ -34,7 +35,8 @@ export default async function robots(): Promise<MetadataRoute.Robots> {
     isEtchHost(host) ||
     isCookingHost(host) ||
     isMathHost(host) ||
-    isLiteratureHost(host)
+    isLiteratureHost(host) ||
+    isArtHost(host)
   ) {
     // Etch/Cooking are public-but-noindex: crawling allowed so the
     // per-page noindex is seen; no sitemap advertised.
