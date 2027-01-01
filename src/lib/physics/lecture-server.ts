@@ -1,4 +1,4 @@
-import { physicsUnit } from './registry'
+import { physicsUnitSummary } from './registry'
 import {
   PHYSICS_LECTURE_FILES,
   physicsLectureDir,
@@ -39,7 +39,7 @@ export function parsePhysicsLectureKey(
   if (!(PHYSICS_LECTURE_FILES as readonly string[]).includes(file)) {
     return null
   }
-  if (!physicsUnit(sectionId, unitId)) return null
+  if (!physicsUnitSummary(sectionId, unitId)) return null
   const f = file as PhysicsLectureFile
   return {
     sectionId,

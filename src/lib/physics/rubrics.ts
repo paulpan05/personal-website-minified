@@ -1,5 +1,6 @@
 import type { PromptRubric } from '@/lib/study/types'
-import { PHYSICS_UNITS } from './registry'
+import type { PhysicsUnit } from './types'
+import { loadAllPhysicsUnits } from './unit-data'
 import { physicsCitationLabel, physicsSource } from './sources'
 import { physicsPracticeId, physicsRubricCriteria } from './types'
 
@@ -11,7 +12,8 @@ import { physicsPracticeId, physicsRubricCriteria } from './types'
  * physics source registry. Server-side scoring recomputes from
  * this data; the client receives the same criteria as props.
  */
-export const PHYSICS_RUBRICS: PromptRubric[] = PHYSICS_UNITS.flatMap((unit) =>
+export function buildPhysicsRubrics(units: PhysicsUnit[]): PromptRubric[] {
+  return units.flatMap((unit) =>
   unit.practice.map((item, i) => {
     const criteria = physicsRubricCriteria(item.rubric)
     return {
@@ -33,3 +35,8 @@ export const PHYSICS_RUBRICS: PromptRubric[] = PHYSICS_UNITS.flatMap((unit) =>
     }
   }),
 )
+}
+
+export async function loadPhysicsRubrics(): Promise<PromptRubric[]> {
+  return buildPhysicsRubrics(await loadAllPhysicsUnits())
+}

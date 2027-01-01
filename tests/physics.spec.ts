@@ -3,13 +3,12 @@ import { readFileSync, readdirSync, statSync } from "node:fs";
 import { join } from "node:path";
 import {
 	PHYSICS_SECTIONS,
-	PHYSICS_UNITS,
 	physicsPlanUnits,
 	physicsTotals,
 } from "../src/lib/physics/registry";
 import { PHYSICS_SOURCES, physicsSource } from "../src/lib/physics/sources";
 import { PHYSICS_CONSTANTS } from "../src/lib/physics/constants";
-import { PHYSICS_RUBRICS } from "../src/lib/physics/rubrics";
+import { buildPhysicsRubrics } from "../src/lib/physics/rubrics";
 import { parsePhysicsLectureKey } from "../src/lib/physics/lecture-server";
 import { equationHtml, inlineHtml } from "../src/lib/physics/math";
 import {
@@ -19,8 +18,26 @@ import {
 } from "../src/lib/physics/types";
 
 const ORIGIN = process.env.TEST_ORIGIN ?? "http://127.0.0.1:3100";
+// Full units read synchronously from content files (test-only;
+// app code loads them lazy per section via unit-data.ts).
+const PHYSICS_UNITS: import("../src/lib/physics/types").PhysicsUnit[] = PHYSICS_SECTIONS.flatMap((section) => {
+	const file = JSON.parse(
+		readFileSync(join(process.cwd(), `src/lib/physics/content/section-${section.index}.json`), "utf8"),
+	);
+	const byId = new Map<string, import("../src/lib/physics/types").PhysicsUnitContent>(file.units.map((u: import("../src/lib/physics/types").PhysicsUnitContent) => [u.id, u]));
+	return section.units.map((summary) => ({
+		...byId.get(summary.id)!,
+		sectionId: section.id,
+		sectionIndex: section.index,
+		sectionTitle: section.title,
+		n: summary.n,
+		accelerated: summary.accelerated,
+		estMinutes: summary.estMinutes,
+	}));
+});
+const PHYSICS_RUBRICS = buildPhysicsRubrics(PHYSICS_UNITS);
 const firstSection = PHYSICS_SECTIONS[0];
-const firstUnit = firstSection.units[0];
+const firstUnit = PHYSICS_UNITS[0];
 const unitPath = `/physics/${firstSection.id}/${firstUnit.id}`;
 
 /* ---------------- logic / content ---------------- */
