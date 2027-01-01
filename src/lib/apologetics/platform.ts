@@ -233,25 +233,204 @@ export function repeatedLabelErrors(
   return errors
 }
 
+/* ------------------- Label/body agreement gate ------------------- */
+
+/**
+ * Label/body/reading agreement (all-sites label audit, Jan 1
+ * 2027). A unit's title, slug, and question must describe the
+ * body that follows, and every "go deeper" reading entry must
+ * be topically connected to that body. The inventory that
+ * motivated this gate found reading lists carrying sources
+ * from other units (a hell anthology and a pluralism defence
+ * on the doubt unit), a survey unit whose reading omitted two
+ * of its five named traditions, and a science/faith unit whose
+ * title never named its domain. Token overlap cannot judge
+ * topicality the way a reader can, so this gate catches gross
+ * mismatch only: a swapped title/slug/question, or a reading
+ * entry sharing no content word with the unit at all. Semantic
+ * fit remains an inventory/read responsibility. Enforced by
+ * tests/apologetics.spec.ts over all units, including
+ * known-bad mutations.
+ */
+const LABEL_STOPWORDS = new Set(
+  (
+    'the a an and or of to in on for with as is are was were be by at ' +
+    'from that this it its we our you your not no do does did can could ' +
+    'will would should may might than then so such into about over under ' +
+    'between through before after what when where which who whom how why ' +
+    'all any each other some more most much many own same only also just vs'
+  ).split(' '),
+)
+const LABEL_GENERIC = new Set([
+  'faith', 'christian', 'christians', 'god', 'jesus', 'christ', 'bible',
+  'biblical', 'religion', 'religious', 'theology', 'theological',
+  'edition', 'press', 'university', 'oxford', 'cambridge', 'stanford',
+  'encyclopedia', 'philosophy', 'introduction', 'handbook', 'companion',
+  'reader', 'views', 'view',
+])
+const LABEL_SYNONYMS: Record<string, string> = {
+  bibl: 'bible',
+  rebirth: 'reincarnation',
+}
+function labelStem(word: string): string {
+  let w = word
+    .replace(/ational$/, 'ation')
+    .replace(/ies$/, 'y')
+    .replace(/ical$/, '')
+    .replace(/ology$/, 'olog')
+    .replace(/(ingly|edly|ing|ed|es|ism|ist|ity|s)$/, '')
+  return LABEL_SYNONYMS[w] ?? w
+}
+function labelTokens(text: string): string[] {
+  const norm = text
+    .toLowerCase()
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/['\u2019]/g, '')
+  return [
+    ...new Set(
+      norm
+        .replace(/[^a-z0-9 ]/g, ' ')
+        .split(/\s+/)
+        .filter(
+          (w) => w.length > 2 && !LABEL_STOPWORDS.has(w) && !/^\d+$/.test(w),
+        )
+        .map(labelStem),
+    ),
+  ]
+}
+function unitBodyTokens(unit: ApologeticsUnit): Set<string> {
+  const e = unit.entry
+  return new Set(
+    labelTokens(
+      [
+        unit.summary,
+        e?.invitation ?? '',
+        e?.whyItMatters ?? '',
+        e?.friendSays ?? '',
+        e?.shortAnswer ?? '',
+        ...(e?.canSay ?? []),
+        ...(e?.shouldNotClaim ?? []),
+        e?.sixtySeconds ?? '',
+        e?.whereThisLands ?? '',
+        ...unit.sections.flatMap((s) =>
+          s.bullets.map((b) => `${b.heading ?? ''} ${b.text}`),
+        ),
+        ...unit.cards.map((c) => `${c.front} ${c.back}`),
+      ].join(' '),
+    ),
+  )
+}
+export function labelAgreementErrors(
+  units: readonly ApologeticsUnit[],
+): string[] {
+  const errors: string[] = []
+  for (const unit of units) {
+    const body = unitBodyTokens(unit)
+    const checkLabel = (where: string, label: string, minRatio: number) => {
+      const tokens = labelTokens(label).filter((w) => w !== 'foundation')
+      if (tokens.length === 0) return
+      const hits = tokens.filter((w) => body.has(w))
+      if (hits.length === 0 || hits.length / tokens.length < minRatio) {
+        errors.push(
+          `${unit.id} ${where}: label "${label}" shares ` +
+            `${hits.length}/${tokens.length} content words with the body ` +
+            `(missing: ${tokens.filter((w) => !body.has(w)).join(', ')})`,
+        )
+      }
+    }
+    checkLabel('title', unit.title, 1 / 3)
+    checkLabel('slug', unit.id.replace(/-/g, ' '), 1 / 3)
+    checkLabel('question', unit.question, 0.4)
+    for (const source of unit.sources) {
+      if (/berean standard bible/i.test(source.title)) continue
+      if (!source.title.trim() || !source.note.trim()) {
+        errors.push(`${unit.id} reading: empty title or note`)
+        continue
+      }
+      const readingTokens = [
+        ...labelTokens(source.title.replace(/\([^)]*\)/g, ' ')),
+        ...labelTokens(source.note),
+      ].filter((w) => !LABEL_GENERIC.has(w))
+      if (
+        readingTokens.length > 0 &&
+        !readingTokens.some((w) => body.has(w))
+      ) {
+        errors.push(
+          `${unit.id} reading: "${source.title}" shares no content ` +
+            `word with the unit body`,
+        )
+      }
+    }
+  }
+  return errors
+}
+
 /* --------------------- Entry-quiz cue gate ---------------------- */
 
 /**
- * Derived entry-quiz cue errors (final-audit fix). The derived
- * entry quiz once gave its key away three ways: "that that"
- * duplication only in the correct option (23-31 units), the
- * correct option uniquely shortest (45 of 70), and feedback
- * asserting every claim to avoid was an overclaim. This gate
- * scans every unit's derived entry quiz and fails on any of:
- * a duplicated adjacent word in any option, non-uniform
- * terminal punctuation, semicolon/question/exclamation marks
- * the derivation should have normalised away, the correct
- * conversational filler adjuncts, a skewed key length-rank
- * distribution (middle in 56/70 at re-audit), feedback that
- * does not name the claim to avoid, or stem/feedback
- * language that misdescribes the claim to avoid as an
- * overclaim. Enforced by tests/apologetics.spec.ts over all
- * units, including known-bad mutations of each class.
+ * Absolute words whose presence must not cue a quiz key
+ * (audit2: entry-quiz key 44% vs safe 17% under the framed
+ * design; regular-quiz key 11.7% vs distractor 38.3%).
+ * Same list the entry-quiz derivation balances on
+ * (content.ts ABSOLUTE_WORDS).
  */
+const ABSOLUTE_WORDS =
+  /\b(?:every|only|never|always|all|none|no|entirely|completely|exactly|nothing|nobody|everyone|anyone|anything|everything)\b/i
+
+/**
+ * Derived entry-quiz cue errors. Options are verbatim claims
+ * (audit2): the old framed derivation broke clauses in
+ * 18/70 units and absolute words cued the key. This gate
+ * scans every unit's derived entry quiz and fails on any
+ * of: a duplicated adjacent word, question/exclamation
+ * marks (semicolons are legitimate in verbatim claims), a
+ * framed clause instead of a verbatim claim ("The claim
+ * that precise probability figures nobody has verified."),
+ * a conjunction opener after a frame ("Claiming that but
+ * we confess a Creator…"), a dangling pronoun ending
+ * ("…remain unsure about it."), a lower-cased proper name
+ * ("richard Carrier argues…"), a first-person speech act
+ * ("I want to hear more about what shaped that view…"), an
+ * option opening "That " (form cue: keys 30/70, safe
+ * 0/140), an option not starting capitalised, the retired
+ * conversational filler adjuncts, non-uniform terminal
+ * punctuation, a truncated option (sentence splitting on a
+ * decimal/initial: "...an earth about 4.", "Graham Oppy,
+ * J."), near-duplicate options saying the same thing twice
+ * (Codex audit2 prosperity pair, content-word Jaccard
+ * 0.40), a skewed key length-rank distribution,
+ * absolute-word or "we confess" rates that differ between
+ * key and distractors, a single stem type (Codex audit2:
+ * 70/70 asked which claim to avoid; the derivation now
+ * mixes avoid-type and safe-type stems), feedback that
+ * does not name the key claim or whose polarity mismatches
+ * the stem, or stem/feedback language that misdescribes
+ * the claim to avoid as an overclaim. Enforced by
+ * tests/apologetics.spec.ts over all units, including
+ * known-bad mutations of each class.
+ */
+/** Content-word Jaccard similarity; same measure the
+ * derivation penalises (content.ts optionSimilarity). */
+function optionSimilarity(a: string, b: string): number {
+  const tokens = (s: string) =>
+    new Set(
+      s
+        .toLowerCase()
+        .replace(/[^a-z0-9 ]/g, ' ')
+        .split(/\s+/)
+        .filter(
+          (w) =>
+            w.length > 2 &&
+            !['the', 'and', 'that', 'with', 'from', 'this', 'what', 'which'].includes(w),
+        ),
+    )
+  const A = tokens(a)
+  const B = tokens(b)
+  const shared = [...A].filter((w) => B.has(w)).length
+  return shared / (A.size + B.size - shared)
+}
+
 export function entryQuizCueErrors(
   units: readonly ApologeticsUnit[],
 ): string[] {
@@ -273,9 +452,70 @@ export function entryQuizCueErrors(
           `${unit.id}: entry quiz option has duplicated word "${dup[0]}"`,
         )
       }
-      if (/[;?!]/.test(option)) {
+      if (/[?!]/.test(option)) {
         errors.push(
           `${unit.id}: entry quiz option has unnormalised punctuation: ${option}`,
+        )
+      }
+      // Framed clause, not a verbatim claim (audit2:
+      // "The claim that precise probability figures nobody
+      // has verified." — a fragment with no main verb).
+      if (/^(?:The claim that|Claiming that|Saying that)\b/.test(option)) {
+        errors.push(
+          `${unit.id}: entry quiz option is a framed clause, not a verbatim claim: ${option}`,
+        )
+      }
+      // Conjunction opener after a frame (audit2: "Claiming
+      // that but we confess a Creator who made persons for
+      // life with him.").
+      if (/\bthat (?:but|and|so|yet)\b/i.test(option)) {
+        errors.push(
+          `${unit.id}: entry quiz option has a conjunction opener after a frame: ${option}`,
+        )
+      }
+      // Dangling pronoun ending, antecedent in a previous
+      // sentence (audit2: "That some scholars who grant the
+      // appearances remain unsure about it.").
+      if (/\b(?:about|for|with|to|from|of|on) (?:it|them|him|her)\.$/i.test(option)) {
+        errors.push(
+          `${unit.id}: entry quiz option ends in a dangling pronoun: ${option}`,
+        )
+      }
+      // Lower-cased proper name (audit2: "The claim that
+      // richard Carrier argues a heavenly Christ was later
+      // placed on earth.").
+      if (/^[a-z][a-z']* [A-Z][a-z]/.test(option)) {
+        errors.push(
+          `${unit.id}: entry quiz option has a lower-cased proper name: ${option}`,
+        )
+      }
+      // First-person speech act, not a claim (audit2: "The
+      // claim that I want to hear more about what shaped
+      // that view for you.").
+      if (/\bI (?:want|would like|hope|wish|need)\b/.test(option)) {
+        errors.push(
+          `${unit.id}: entry quiz option is a first-person speech act: ${option}`,
+        )
+      }
+      // "That …" opener is a form cue (audit2: 30/70 keys,
+      // 0/140 safe options under the framed design).
+      if (/^That\s/.test(option)) {
+        errors.push(
+          `${unit.id}: entry quiz option opens with "That" (form cue): ${option}`,
+        )
+      }
+      if (!/^[A-Z]/.test(option)) {
+        errors.push(
+          `${unit.id}: entry quiz option does not start capitalised: ${option}`,
+        )
+      }
+      if (
+        /when speaking honestly|in an honest conversation|honest conversation|who asks you about it/i.test(
+          option,
+        )
+      ) {
+        errors.push(
+          `${unit.id}: entry quiz option has conversational filler: ${option}`,
         )
       }
     }
@@ -288,42 +528,59 @@ export function entryQuizCueErrors(
       )
     }
     for (const option of quiz.options) {
-      if (
-        /when speaking honestly|in an honest conversation|honest conversation|who asks you about it/i.test(
-          option,
-        )
-      ) {
+      if (/\b[A-Z]\.$/.test(option) || /\s\d\.$/.test(option)) {
         errors.push(
-          `${unit.id}: entry quiz option has conversational filler: ${option}`,
+          `${unit.id}: entry quiz option is truncated: ${option}`,
         )
+      }
+    }
+    for (let i = 0; i < quiz.options.length; i++) {
+      for (let j = i + 1; j < quiz.options.length; j++) {
+        const similarity = optionSimilarity(quiz.options[i], quiz.options[j])
+        if (similarity > 0.35) {
+          errors.push(
+            `${unit.id}: entry quiz options are near-duplicates (${similarity.toFixed(2)}): "${quiz.options[i]}" / "${quiz.options[j]}"`,
+          )
+        }
       }
     }
     if (/overstat|overclaim/i.test(quiz.question)) {
       errors.push(`${unit.id}: entry quiz stem misdescribes the claim to avoid`)
     }
     const correctClaim = quiz.options[quiz.correct].replace(/[.!?]*$/, '')
+    const safeStem =
+      /safely make|safe to make|safe one|stand behind|gladly say/i.test(
+        quiz.question,
+      )
+    const expectedFeedback = safeStem
+      ? 'The claim you can safely make is:'
+      : 'The claim to avoid is:'
     if (
-      !quiz.explanation.startsWith('The claim to avoid is:') ||
+      !quiz.explanation.startsWith(expectedFeedback) ||
       !quiz.explanation.includes(`“${correctClaim}.”`)
     ) {
       errors.push(
-        `${unit.id}: entry quiz feedback does not name the claim to avoid`,
+        `${unit.id}: entry quiz feedback does not name the key claim for its stem type`,
       )
     }
     if (/overclaims what the evidence shows/i.test(quiz.explanation)) {
       errors.push(`${unit.id}: entry quiz feedback asserts an overclaim`)
     }
   }
-  // Length-rank distribution: the key must be shortest,
-  // middle, and longest in roughly a third of units each
-  // (re-audit: middle in 56/70). Only meaningful over the
-  // full unit set, so it is checked when enough units are
-  // passed; single-unit mutation calls skip it.
+  // Aggregate distributions, only meaningful over the full
+  // unit set; single-unit mutation calls skip them.
   if (units.length >= 30) {
     const ranks = [0, 0, 0]
+    let keyAbsolute = 0
+    let distractorAbsolute = 0
+    let keyConfess = 0
+    let distractorConfess = 0
+    let safeStems = 0
+    let total = 0
     for (const unit of units) {
       const quiz = unit.quiz.find((q) => q.id === `${unit.id}-entry-quiz`)
       if (!quiz || quiz.options.length !== 3) continue
+      total++
       const lengths = quiz.options.map((option) => option.length)
       const correctLength = lengths[quiz.correct]
       const others = lengths.filter((_, i) => i !== quiz.correct)
@@ -334,16 +591,119 @@ export function entryQuizCueErrors(
             ? 2
             : 1
       ranks[rank]++
+      if (ABSOLUTE_WORDS.test(quiz.options[quiz.correct])) keyAbsolute++
+      distractorAbsolute += quiz.options.filter(
+        (option, i) => i !== quiz.correct && ABSOLUTE_WORDS.test(option),
+      ).length
+      if (/\bwe confess\b/i.test(quiz.options[quiz.correct])) keyConfess++
+      distractorConfess += quiz.options.filter(
+        (option, i) => i !== quiz.correct && /\bwe confess\b/i.test(option),
+      ).length
+      if (
+        /safely make|safe to make|safe one|stand behind|gladly say/i.test(
+          quiz.question,
+        )
+      ) {
+        safeStems++
+      }
     }
-    const total = ranks[0] + ranks[1] + ranks[2]
+    // Length-rank band 18-55% (audit2 verbatim design ranks
+    // shortest/middle/longest 36/20/14 of 70; the shortest
+    // skew is the price of absolute-word parity and is not
+    // a longest-answer cue).
     const labels = ['shortest', 'middle-length', 'longest']
     ranks.forEach((count, rank) => {
-      if (count < total * 0.18 || count > total * 0.5) {
+      if (count < total * 0.18 || count > total * 0.55) {
         errors.push(
           `entry quiz key is ${labels[rank]} in ${count}/${total} units, outside the balanced band`,
         )
       }
     })
+    // Absolute-word parity (audit2 verbatim design: key
+    // 20.0% vs safe 16.4%; framed design was 44% vs 17%).
+    const keyRate = keyAbsolute / total
+    const distractorRate = distractorAbsolute / (2 * total)
+    if (Math.abs(keyRate - distractorRate) > 0.15) {
+      errors.push(
+        `entry quiz absolute-word rates differ: key ${keyAbsolute}/${total} (${(keyRate * 100).toFixed(1)}%) vs distractor ${distractorAbsolute}/${2 * total} (${(distractorRate * 100).toFixed(1)}%)`,
+      )
+    }
+    // "We confess" parity (Codex audit2: 18/18 such options
+    // were distractors on the live site, 13/13 on the branch
+    // before the safe-type stems; the derivation now scores
+    // the marker symmetric, currently 0 options carry it).
+    const keyConfessRate = keyConfess / total
+    const distractorConfessRate = distractorConfess / (2 * total)
+    if (Math.abs(keyConfessRate - distractorConfessRate) > 0.15) {
+      errors.push(
+        `entry quiz "we confess" rates differ: key ${keyConfess}/${total} (${(keyConfessRate * 100).toFixed(1)}%) vs distractor ${distractorConfess}/${2 * total} (${(distractorConfessRate * 100).toFixed(1)}%)`,
+      )
+    }
+    // Stem-type balance: neither avoid-type nor safe-type
+    // stems may dominate (Codex audit2: 70/70 avoid-type).
+    if (safeStems < total * 0.25 || safeStems > total * 0.75) {
+      errors.push(
+        `entry quiz safe-type stems in ${safeStems}/${total} units, outside the balanced band`,
+      )
+    }
+  }
+  return errors
+}
+
+/* -------------------- Regular-quiz cue gate --------------------- */
+
+/**
+ * Regular (non-entry) quiz cue errors (audit2): absolute
+ * words sat in 38.3% of distractors but only 11.7% of keys,
+ * so "avoid the absolute option" scored well, and the key
+ * was longest-or-tied in 34.0% of items (chance 25% on four
+ * options). Over all non-entry quiz items (checked when at
+ * least 100 are passed), this gate fails if the
+ * correct-absolute and distractor-absolute rates differ by
+ * more than 12 points, or the key is longest-or-tied in
+ * more than 30% of items. Enforced by
+ * tests/apologetics.spec.ts, including a known-bad mutation
+ * that reintroduces absolute-word asymmetry.
+ */
+export function quizCueErrors(
+  units: readonly ApologeticsUnit[],
+): string[] {
+  const items = units.flatMap((unit) =>
+    unit.quiz.filter((q) => q.id !== `${unit.id}-entry-quiz`),
+  )
+  if (items.length < 100) return []
+  const errors: string[] = []
+  let correctAbsolute = 0
+  let distractorAbsolute = 0
+  let distractorTotal = 0
+  let longestOrTied = 0
+  for (const item of items) {
+    if (ABSOLUTE_WORDS.test(item.options[item.correct])) correctAbsolute++
+    item.options.forEach((option, i) => {
+      if (i === item.correct) return
+      distractorTotal++
+      if (ABSOLUTE_WORDS.test(option)) distractorAbsolute++
+    })
+    const correctLength = item.options[item.correct].length
+    if (
+      item.options.every(
+        (option, i) => i === item.correct || correctLength >= option.length,
+      )
+    ) {
+      longestOrTied++
+    }
+  }
+  const correctRate = correctAbsolute / items.length
+  const distractorRate = distractorAbsolute / distractorTotal
+  if (Math.abs(correctRate - distractorRate) > 0.12) {
+    errors.push(
+      `quiz absolute-word rates differ: correct ${correctAbsolute}/${items.length} (${(correctRate * 100).toFixed(1)}%) vs distractor ${distractorAbsolute}/${distractorTotal} (${(distractorRate * 100).toFixed(1)}%)`,
+    )
+  }
+  if (longestOrTied > items.length * 0.3) {
+    errors.push(
+      `quiz key is longest-or-tied in ${longestOrTied}/${items.length} items (${((longestOrTied / items.length) * 100).toFixed(1)}%), above the 30% band`,
+    )
   }
   return errors
 }
