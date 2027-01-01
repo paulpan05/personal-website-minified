@@ -164,7 +164,7 @@ export function MathUnitStatus({ unitId }: { unitId: string }) {
 export interface RenderedCard {
   frontHtml: string
   backHtml: string
-  sourceLabel: string
+  sourceHtml: string
 }
 
 export function MathCards({
@@ -212,7 +212,10 @@ export function MathCards({
         />
         <span className="math-meta">{flipped ? 'Back — tap to flip' : 'Tap to reveal'}</span>
       </button>
-      <p className="math-meta">{card.sourceLabel}</p>
+      <p
+        className="math-meta"
+        dangerouslySetInnerHTML={{ __html: card.sourceHtml }}
+      />
       <div className="math-actions">
         <button
           type="button"
@@ -256,7 +259,7 @@ export interface RenderedQuizItem {
   optionsHtml: string[]
   answer: number
   explanationHtml: string
-  sourceLabel: string
+  sourceHtml: string
 }
 
 interface QuizDraft {
@@ -386,7 +389,10 @@ export function MathQuiz({
           {draft.submitted ? (
             <p className="math-quiz-explanation">
               <span dangerouslySetInnerHTML={{ __html: item.explanationHtml }} />{' '}
-              <span className="math-meta">{item.sourceLabel}</span>
+              <span
+                className="math-meta"
+                dangerouslySetInnerHTML={{ __html: item.sourceHtml }}
+              />
             </p>
           ) : null}
         </fieldset>
@@ -426,7 +432,7 @@ export interface RenderedPracticeItem {
   promptHtml: string
   rubricHtml: string[]
   solutionHtml: string
-  sourceLabel: string
+  sourceHtml: string
 }
 
 export function MathPractice({
@@ -488,8 +494,14 @@ export function MathPractice({
           {revealed[i] === 'solution' ? (
             <>
               <h4>Model solution</h4>
-              <p dangerouslySetInnerHTML={{ __html: item.solutionHtml }} />
-              <p className="math-meta">{item.sourceLabel}</p>
+              <div
+                className="math-solution"
+                dangerouslySetInnerHTML={{ __html: item.solutionHtml }}
+              />
+              <p
+                className="math-meta"
+                dangerouslySetInnerHTML={{ __html: item.sourceHtml }}
+              />
               <div
                 className="math-actions"
                 role="group"

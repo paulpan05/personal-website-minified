@@ -70,7 +70,7 @@
         {
           "type": "definition",
           "title": "General transformed form",
-          "text": "For a function $f$ and constants $a,b,h,k$ with $a\\ne 0$ and $b\\ne 0$, the function $g(x)=a f(b(x-h))+k$ is obtained from $f$ by a horizontal scaling by $1/|b|$, a horizontal shift by $h$, a vertical scaling by $|a|$, and a vertical shift by $k$. If $a<0$ the graph reflects across a horizontal line; if $b<0$ it reflects across a vertical line.",
+          "text": "For a function $f$ and constants $a,b,h,k$ with $a\\ne 0$ and $b\\ne 0$, the function $g(x)=a f(b(x-h))+k$ is obtained from $f$ by a horizontal scaling by $1/|b|$, a horizontal shift by $h$, a vertical scaling by $|a|$, and a vertical shift by $k$. If $a<0$ the graph also reflects across the horizontal line $y=k$; if $b<0$ it also reflects across the vertical line $x=h$. Point by point, each point $(u,v)$ of the graph of $f$ moves to $(h+u/b,\\,k+av)$ on the graph of $g$, which fixes both the reflection lines and the order in which scaling and shifting combine.",
           "sourceRefs": [
             {
               "source": "openstax-precalculus",
@@ -402,7 +402,7 @@
           "prompt": "Prove that $f(x)=x^3+x$ is one-to-one on $\\mathbb{R}$, and explain why this guarantees an inverse exists even though no simple formula for it is available.",
           "rubric": [
             "Assumes $f(u)=f(v)$ and factors $u^3-v^3$ or uses strict increase",
-            "Shows the remaining factor is positive unless $u=v$",
+            "If factoring was used, shows the remaining factor is positive, so it cannot vanish; if strict increase was used instead, justifies strict increase on all of $\\mathbb{R}$ (that route needs no factor)",
             "Connects one-to-oneness to existence of $f^{-1}$ on the range"
           ],
           "solution": "Suppose $u^3+u=v^3+v$. Then $(u-v)(u^2+uv+v^2+1)=0$. The second factor satisfies $u^2+uv+v^2=(u+v/2)^2+3v^2/4\\ge 0$, so with the $+1$ it is at least $1$ and never zero. Hence $u-v=0$ and $u=v$, so $f$ is one-to-one. An inverse therefore exists as a function on the range of $f$ by the definition in this unit; existence does not require a closed-form formula.",
@@ -415,9 +415,9 @@
         },
         {
           "kind": "code",
-          "prompt": "Write Python that, for $f(x)=x^3+x$, finds $f^{-1}(y)$ numerically by bisection for $y=10$, and confirm the answer by evaluating $f$ there.",
+          "prompt": "Bisection finds a root of a continuous function from a bracket: an interval $[lo,hi]$ where the function takes opposite signs at the two ends. Evaluate at the midpoint and keep the half-interval that still brackets a sign change; each step halves the interval, and continuity guarantees a root stays trapped inside, so stopping once the interval is narrower than the accuracy wanted gives an approximation with a known error bound. Using bisection, write Python that, for $f(x)=x^3+x$, finds $f^{-1}(y)$ numerically for $y=10$ — that is, a root of the continuous function $f(x)-10$ — and confirm the answer by evaluating $f$ there.",
           "rubric": [
-            "Uses bisection on an interval where $f$ changes sign relative to $y$",
+            "Starts from a bracket $[lo,hi]$ where $f$ is continuous and $f(lo)-y$ and $f(hi)-y$ have opposite signs, then repeatedly keeps the half-interval that still brackets the sign change",
             "Runs enough iterations for at least 6 decimal places",
             "Verifies by computing $f$ of the result"
           ],
@@ -464,7 +464,7 @@
       "prereqs": [
         "polynomials-and-rational-functions"
       ],
-      "entry": "Often one equation is not enough to pin down the unknowns: a total cost and a headcount, with the ticket prices known, together determine how many tickets of each kind were sold, and three balance equations determine three flows in a network. A system of equations is a set of conditions that must hold at the same time, and solving it means finding every assignment of values that satisfies all of them at once. This unit builds the core method, elimination, which simplifies a system step by step without changing its solutions, and it explains the three possible outcomes for linear systems: exactly one solution, none, or infinitely many. Recognising which case you are in is as important as computing the answer.",
+      "entry": "Often one equation is not enough to pin down the unknowns: a total cost and a headcount, with the ticket prices known, together determine how many tickets of each kind were sold, and three balance equations may pin down three flows in a network — or may turn out to be dependent or contradictory, which is part of what solving reveals. A system of equations is a set of conditions that must hold at the same time, and solving it means finding every assignment of values that satisfies all of them at once. This unit builds the core method, elimination, which simplifies a system step by step without changing its solutions, and it explains the three possible outcomes for linear systems: exactly one solution, none, or infinitely many. Recognising which case you are in is as important as computing the answer.",
       "objectives": [
         "Solve two- and three-variable linear systems by elimination and back-substitution",
         "Classify a linear system as having one, no, or infinitely many solutions, with a geometric reason",
@@ -493,7 +493,7 @@
         },
         {
           "type": "para",
-          "text": "Geometrically, each linear equation in two variables is a line, and a solution is a point lying on every line at once. Two lines meet in one point, are parallel and distinct, or coincide. That picture already forces the classification theorem below, and in three variables the same story plays out with planes.",
+          "text": "Geometrically, each linear equation in two variables with at least one nonzero coefficient is a line, and a solution is a point lying on every line at once. (The degenerate equations $0x+0y=0$ and $0x+0y=1$ are the exceptions: the first is satisfied by the whole plane, the second by no point at all.) Two lines meet in one point, are parallel and distinct, or coincide. That picture already forces the classification theorem below, and in three variables the same story plays out with planes.",
           "sourceRefs": [
             {
               "source": "openstax-precalculus",
@@ -673,8 +673,8 @@
           ]
         },
         {
-          "front": "What does elimination producing $0=0$ with a free variable tell you?",
-          "back": "The system is dependent: infinitely many solutions, described using a parameter.",
+          "front": "What does elimination producing $0=0$ with a free variable tell you, provided no row is contradictory?",
+          "back": "The system is consistent and dependent: infinitely many solutions, described using a parameter for the free variable. Without the consistency check this fails — a redundant $0=0$ row can coexist with a contradictory row such as $0=1$, in which case there are no solutions at all.",
           "sourceRefs": [
             {
               "source": "openstax-precalculus",
@@ -758,12 +758,12 @@
           "q": "Which operation can change a system's solution set?",
           "options": [
             "Scaling by $-3$",
-            "Adding equations",
+            "Replacing one equation by its sum with another, keeping the other",
             "Squaring both sides",
             "Swapping two equations"
           ],
           "answer": 2,
-          "explanation": "Squaring is not reversible and may add extraneous solutions; the other moves are elimination moves.",
+          "explanation": "Squaring is not reversible and may add extraneous solutions. Scaling an equation by a nonzero number, swapping two equations, and replacing one equation by its sum with another while retaining the other are reversible elimination moves that preserve the solution set. (Replacing both equations by their sum would not be reversible and could enlarge the solution set.)",
           "sourceRefs": [
             {
               "source": "openstax-precalculus",
@@ -952,7 +952,7 @@
           "type": "theorem",
           "title": "Dot product, angle, and orthogonality",
           "text": "For nonzero vectors $u,v$ in $\\mathbb{R}^n$, $u\\cdot v=\\|u\\|\\,\\|v\\|\\cos\\theta$, where $\\theta\\in[0,\\pi]$ is the angle between them. In particular $u$ and $v$ are orthogonal (perpendicular) exactly when $u\\cdot v=0$, and the projection of $u$ onto $v$ is $\\frac{u\\cdot v}{\\|v\\|^2}v$.",
-          "proof": "In the plane spanned by $u$ and $v$ we use the law of cosines: for a triangle with sides of lengths $\\|u\\|$ and $\\|v\\|$ meeting at angle $\\theta$, the opposite side $u-v$ satisfies $\\|u-v\\|^2=\\|u\\|^2+\\|v\\|^2-2\\|u\\|\\|v\\|\\cos\\theta$. To see why, place the vertex at the origin with one side along the $x$-axis ending at $(\\|u\\|,0)$ and the other ending at $(\\|v\\|\\cos\\theta,\\,\\|v\\|\\sin\\theta)$; the squared distance between the endpoints is $(\\|u\\|-\\|v\\|\\cos\\theta)^2+(\\|v\\|\\sin\\theta)^2=\\|u\\|^2+\\|v\\|^2-2\\|u\\|\\|v\\|\\cos\\theta$, using $\\cos^2\\theta+\\sin^2\\theta=1$. Expanding $\\|u-v\\|^2$ coordinatewise gives $\\|u\\|^2+\\|v\\|^2-2u\\cdot v$, and comparing yields the formula. Orthogonality is the case $\\cos\\theta=0$. The projection formula follows by requiring $u-tv$ to be orthogonal to $v$, which gives $t=(u\\cdot v)/\\|v\\|^2$.",
+          "proof": "If $u$ and $v$ are collinear, write $v=cu$ with $c\\ne0$: then $u\\cdot v=c\\|u\\|^2$ and $\\|u\\|\\,\\|v\\|=|c|\\,\\|u\\|^2$, so $\\cos\\theta$ is $1$ when $c>0$ ($\\theta=0$, same direction) and $-1$ when $c<0$ ($\\theta=\\pi$, opposite directions), as claimed; this also covers $\\mathbb{R}^1$, where every pair is collinear. Otherwise $u$ and $v$ span a plane, and in that plane we use the law of cosines: for a triangle with sides of lengths $\\|u\\|$ and $\\|v\\|$ meeting at angle $\\theta$, the opposite side $u-v$ satisfies $\\|u-v\\|^2=\\|u\\|^2+\\|v\\|^2-2\\|u\\|\\|v\\|\\cos\\theta$. To see why, place the vertex at the origin with one side along the $x$-axis ending at $(\\|u\\|,0)$ and the other ending at $(\\|v\\|\\cos\\theta,\\,\\|v\\|\\sin\\theta)$; the squared distance between the endpoints is $(\\|u\\|-\\|v\\|\\cos\\theta)^2+(\\|v\\|\\sin\\theta)^2=\\|u\\|^2+\\|v\\|^2-2\\|u\\|\\|v\\|\\cos\\theta$, using $\\cos^2\\theta+\\sin^2\\theta=1$. Expanding $\\|u-v\\|^2$ coordinatewise gives $\\|u\\|^2+\\|v\\|^2-2u\\cdot v$, and comparing yields the formula. Orthogonality is the case $\\cos\\theta=0$. The projection formula follows by requiring $u-tv$ to be orthogonal to $v$, which gives $t=(u\\cdot v)/\\|v\\|^2$.",
           "sourceRefs": [
             {
               "source": "openstax-precalculus",
@@ -970,7 +970,7 @@
         {
           "type": "example",
           "title": "Angle and projection in $\\mathbb{R}^3$",
-          "text": "Let $u=(1,2,2)$ and $v=(2,-1,2)$. Then $u\\cdot v=2-2+4=4$, and $\\|u\\|=\\sqrt{1+4+4}=3$, $\\|v\\|=\\sqrt{4+1+4}=3$. So $\\cos\\theta=4/9$ and $\\theta=\\arccos(4/9)\\approx 63.6^\\circ$. The projection of $u$ onto $v$ is $\\frac{4}{9}v=(8/9,-4/9,8/9)$, and the perpendicular remainder is $u-\\frac{4}{9}v=(1/9,22/9,10/9)$; check it is orthogonal to $v$: $2/9-22/9+20/9=0$.",
+          "text": "Let $u=(1,2,2)$ and $v=(2,-1,2)$. Then $u\\cdot v=2-2+4=4$, and $\\|u\\|=\\sqrt{1+4+4}=3$, $\\|v\\|=\\sqrt{4+1+4}=3$. So $\\cos\\theta=4/9$ and $\\theta=\\arccos(4/9)\\approx 63.6^\\circ$, where $\\arccos$ returns the unique angle in $[0,\\pi]$ with the given cosine, matching the range of $\\theta$ in the theorem. The projection of $u$ onto $v$ is $\\frac{4}{9}v=(8/9,-4/9,8/9)$, and the perpendicular remainder is $u-\\frac{4}{9}v=(1/9,22/9,10/9)$; check it is orthogonal to $v$: $2/9-22/9+20/9=0$.",
           "sourceRefs": [
             {
               "synthesis": "Original worked example with verified arithmetic."
@@ -1047,7 +1047,7 @@
         {
           "type": "warning",
           "title": "Common error",
-          "text": "The dot product of two vectors is a number, not a vector; writing $u\\cdot v=(u_1v_1,\\dots,u_nv_n)$ confuses it with coordinatewise multiplication. Also, $\\|u+v\\|$ is generally not $\\|u\\|+\\|v\\|$: lengths add only when the vectors point in the same direction."
+          "text": "The dot product of two vectors is a number, not a vector; writing $u\\cdot v=(u_1v_1,\\dots,u_nv_n)$ confuses it with coordinatewise multiplication. Also, $\\|u+v\\|$ is generally not $\\|u\\|+\\|v\\|$: equality $\\|u+v\\|=\\|u\\|+\\|v\\|$ holds only when one of the vectors is zero or the two point in the same direction (one is a nonnegative multiple of the other); the zero vector has no direction, yet equality still holds then."
         },
         {
           "type": "list",
@@ -1055,7 +1055,7 @@
             "Distance between points $p$ and $q$ is $\\|p-q\\|$.",
             "$u$ and $v$ are parallel when one is a scalar multiple of the other.",
             "Every vector splits as parallel part plus perpendicular part relative to a nonzero $v$.",
-            "A plane in $\\mathbb{R}^3$ is determined by a point and a normal vector."
+            "A plane in $\\mathbb{R}^3$ is determined by a point $p$ and a nonzero normal vector $n$: it is the set of $x$ with $n\\cdot(x-p)=0$. (With $n=0$ that equation holds for every $x$ and describes no plane.)"
           ]
         },
         {
@@ -1125,7 +1125,7 @@
         },
         {
           "front": "What data determines a plane in $\\mathbb{R}^3$?",
-          "back": "A point in the plane and a normal vector $n$: points $x$ with $n\\cdot(x-p)=0$.",
+          "back": "A point $p$ in the plane and a nonzero normal vector $n$: points $x$ with $n\\cdot(x-p)=0$.",
           "sourceRefs": [
             {
               "synthesis": "Plane description from this unit."
@@ -1259,7 +1259,7 @@
             "Computes both norms",
             "Uses the cosine formula and interprets the result"
           ],
-          "solution": "$u\\cdot v=2-2-4=-4$. $\\|u\\|=\\sqrt{4+1+4}=3$ and $\\|v\\|=\\sqrt{1+4+4}=3$. Hence $\\cos\\theta=-4/9$, so $\\theta=\\arccos(-4/9)\\approx 116.4^\\circ$, an obtuse angle. They are not orthogonal, since the dot product is not zero.",
+          "solution": "$u\\cdot v=2-2-4=-4$. $\\|u\\|=\\sqrt{4+1+4}=3$ and $\\|v\\|=\\sqrt{1+4+4}=3$. Hence $\\cos\\theta=-4/9$, so $\\theta=\\arccos(-4/9)\\approx 116.4^\\circ$ — $\\arccos$ returning the unique angle in $[0,\\pi]$ with that cosine — an obtuse angle. They are not orthogonal, since the dot product is not zero.",
           "sourceRefs": [
             {
               "synthesis": "Original computation applying the angle theorem."
@@ -1486,7 +1486,7 @@
         {
           "type": "list",
           "items": [
-            "Scaling: $\\begin{pmatrix}a&0\\\\0&d\\end{pmatrix}$ stretches the axes by $a$ and $d$.",
+            "Scaling: $\\begin{pmatrix}a&0\\\\0&d\\end{pmatrix}$ scales the $x$-coordinate by $a$ and the $y$-coordinate by $d$: a factor with absolute value above $1$ stretches, between $0$ and $1$ compresses, a negative factor also flips that coordinate's sign (a reflection), and a zero factor collapses that coordinate to $0$, so the map cannot be undone.",
             "Shear: $\\begin{pmatrix}1&k\\\\0&1\\end{pmatrix}$ slides horizontal layers.",
             "Rotation: columns are perpendicular unit vectors, second one $90^\\circ$ ahead of the first.",
             "Projection onto the $x$-axis: $\\begin{pmatrix}1&0\\\\0&0\\end{pmatrix}$, which flattens the plane and cannot be undone."
@@ -1717,13 +1717,13 @@
         },
         {
           "kind": "proof",
-          "prompt": "Prove that a matrix transformation $A$ satisfies $A(u+v)=Au+Av$ and $A(tu)=tAu$, using the column description.",
+          "prompt": "Prove that a matrix transformation $A$ satisfies $A(u+v)=Au+Av$ and $A(tu)=tAu$ for vectors $u,v$ in $\\mathbb{R}^n$ (any $n$), using the column description $Au=\\sum_j u_jAe_j$.",
           "rubric": [
             "Writes $u$ and $v$ as combinations of basis vectors",
             "Uses distributivity of scalar multiplication over vector addition",
             "Concludes both linearity identities"
           ],
-          "solution": "Write $u=x_1e_1+y_1e_2$ and $v=x_2e_1+y_2e_2$. By the column description $Au=x_1Ae_1+y_1Ae_2$ and $Av=x_2Ae_1+y_2Ae_2$. Adding gives $(x_1+x_2)Ae_1+(y_1+y_2)Ae_2$, which is $A(u+v)$ since $u+v=(x_1+x_2)e_1+(y_1+y_2)e_2$. Similarly $A(tu)=tx_1Ae_1+ty_1Ae_2=tAu$. So matrix transformations are linear.",
+          "solution": "Write $u=\\sum_j u_je_j$ and $v=\\sum_j v_je_j$ in $\\mathbb{R}^n$. By the column description $Au=\\sum_j u_jAe_j$ and $Av=\\sum_j v_jAe_j$. Adding gives $\\sum_j(u_j+v_j)Ae_j$, which is $A(u+v)$ since $u+v$ has coordinates $u_j+v_j$. Similarly $A(tu)=\\sum_j(tu_j)Ae_j=t\\sum_j u_jAe_j=tAu$. So matrix transformations are linear in every dimension; the $2\\times2$ case is $n=2$.",
           "sourceRefs": [
             {
               "synthesis": "Proof of linearity from the column definition."
@@ -1767,9 +1767,9 @@
         "polynomials-and-rational-functions",
         "trigonometric-functions"
       ],
-      "entry": "Slice a cone with a plane and, depending on the angle of the cut, you get an ellipse, a parabola, or a hyperbola. These conic sections describe planetary orbits, satellite dishes, and the paths of thrown objects, and each has a clean standard equation that reveals its centre, axes, and foci. Parametric curves take a different view: instead of one equation linking $x$ and $y$, a moving point is tracked by giving both coordinates as functions of a parameter, usually time. This unit connects the two views, so you can read a conic from its equation and also describe motion along it, including direction and speed.",
+      "entry": "Slice a cone with a plane and, depending on the angle of the cut, you get an ellipse, a parabola, or a hyperbola. These conic sections describe planetary orbits, satellite dishes, and the paths of thrown objects, and each has a clean standard equation that reveals its centre or vertex, axes, and foci. Parametric curves take a different view: instead of one equation linking $x$ and $y$, a moving point is tracked by giving both coordinates as functions of a parameter, usually time. This unit connects the two views, so you can read a conic from its equation and also describe motion along it, including direction and speed.",
       "objectives": [
-        "Identify a conic from its standard equation and read off centre, vertices, and foci",
+        "Identify a conic from its standard equation and read off centre or vertex, vertices, and foci",
         "Convert a quadratic equation with no $xy$ term to standard form by completing the square",
         "Eliminate the parameter from parametric equations and state any restrictions",
         "Compute the slope $dy/dx$ of a parametric curve at a given parameter value, using the rate formulas stated in this unit"
@@ -1800,7 +1800,7 @@
         },
         {
           "type": "para",
-          "text": "The sign pattern is the fastest identifier, for an equation with no $xy$ term (an $xy$ term means the conic is rotated, which needs a rotation of axes and is excluded here): both squared terms with the same sign give an ellipse (a circle when the coefficients are equal); opposite signs give a hyperbola; exactly one squared term, together with a nonzero linear term in the other variable, gives a parabola. The linear term matters: $x^2-4=0$ has only one squared term but no $y$ term at all, and it is the pair of parallel lines $x=\\pm2$, not a parabola. Completing the square in each variable converts a shifted conic into standard form and exposes its centre. The sign pattern alone does not settle degenerate cases: $x^2+y^2=-1$ is empty, $x^2+y^2=0$ is a single point, and $x^2-y^2=0$ is the pair of lines $y=\\pm x$, so the constant left after completing the square must also be checked.",
+          "text": "The sign pattern is the fastest identifier, for an equation with no $xy$ term (an $xy$ term means the conic is rotated, which needs a rotation of axes and is excluded here): both squared terms with the same sign give an ellipse (a circle when the coefficients are equal); opposite signs give a hyperbola; exactly one squared term, together with a nonzero linear term in the other variable, gives a parabola. The linear term matters: $x^2-4=0$ has only one squared term but no $y$ term at all, and it is the pair of parallel lines $x=\\pm2$, not a parabola. Completing the square in each variable converts a shifted conic into standard form and exposes its centre for an ellipse or hyperbola, or its vertex for a parabola (which has no centre of symmetry). The sign pattern alone does not settle degenerate cases: $x^2+y^2=-1$ is empty, $x^2+y^2=0$ is a single point, and $x^2-y^2=0$ is the pair of lines $y=\\pm x$, so the constant left after completing the square must also be checked.",
           "sourceRefs": [
             {
               "source": "openstax-algebra-trigonometry",
@@ -1826,7 +1826,7 @@
         {
           "type": "definition",
           "title": "Parametric curve",
-          "text": "A parametric curve is given by functions $x=x(t)$, $y=y(t)$ for $t$ in an interval; as $t$ increases the point $(x(t),y(t))$ traces the curve with a definite direction and speed. Eliminating $t$ yields an ordinary equation relating $x$ and $y$, but may lose information about which part is traced, in which direction, and how fast.",
+          "text": "A parametric curve is given by functions $x=x(t)$, $y=y(t)$ for $t$ in an interval. When $x$ and $y$ are continuous, the point $(x(t),y(t))$ traces a continuous path as $t$ increases; when they are differentiable, the velocity $(dx/dt,\\,dy/dt)$ gives the instantaneous speed $\\sqrt{(dx/dt)^2+(dy/dt)^2}$ and, when the velocity is nonzero, the direction of travel. Without such hypotheses there may be no definite direction or speed at a point: $(x(t),y(t))=(t,|t|)$, for instance, reverses its vertical direction at $t=0$ and has no velocity there. Eliminating $t$ yields an ordinary equation relating $x$ and $y$, but may lose information about which part is traced, in which direction, and how fast.",
           "sourceRefs": [
             {
               "source": "openstax-precalculus",
@@ -1843,10 +1843,10 @@
         },
         {
           "type": "para",
-          "text": "Slope along a parametric curve needs one idea from calculus, stated here as a working rule and proved in the calculus section: $dx/dt$ and $dy/dt$ are the instantaneous rates at which the coordinates change with $t$. For the functions used in this unit the rate formulas are $\\frac{d}{dt}t^n=nt^{n-1}$ for a positive integer $n$, $\\frac{d}{dt}\\sin t=\\cos t$, and $\\frac{d}{dt}\\cos t=-\\sin t$, together with the constant-multiple rule $\\frac{d}{dt}(c\\,f)=c\\,\\frac{df}{dt}$ for a constant $c$. Since a small change satisfies $\\Delta y/\\Delta x=(\\Delta y/\\Delta t)/(\\Delta x/\\Delta t)$, the slope of the traced curve is $dy/dx=(dy/dt)/(dx/dt)$ whenever $dx/dt\\ne 0$.",
+          "text": "Slope along a parametric curve needs one idea from calculus, stated here as a working rule and proved later in this site's Derivatives & rules unit (derivatives-and-rules), with parametric slope revisited in Parametric & polar calculus (parametric-and-polar-calculus): $dx/dt$ and $dy/dt$ are the instantaneous rates at which the coordinates change with $t$. For the functions used in this unit the rate formulas are $\\frac{d}{dt}t^n=nt^{n-1}$ for a positive integer $n$, $\\frac{d}{dt}\\sin t=\\cos t$, and $\\frac{d}{dt}\\cos t=-\\sin t$, together with the constant-multiple rule $\\frac{d}{dt}(c\\,f)=c\\,\\frac{df}{dt}$ for a constant $c$. Since a small change satisfies $\\Delta y/\\Delta x=(\\Delta y/\\Delta t)/(\\Delta x/\\Delta t)$, the slope of the traced curve is $dy/dx=(dy/dt)/(dx/dt)$ whenever $dx/dt\\ne 0$.",
           "sourceRefs": [
             {
-              "synthesis": "Rate formulas stated as a primer for this unit; proved in the calculus section."
+              "synthesis": "Rate formulas stated as a primer for this unit; proved in the later Derivatives & rules unit (derivatives-and-rules), with parametric slope treated again in Parametric & polar calculus (parametric-and-polar-calculus). Assumed, not proved, here."
             }
           ]
         },
@@ -2143,13 +2143,14 @@
         },
         {
           "kind": "computation",
-          "prompt": "A projectile follows $x=20t$, $y=30t-5t^2$ (metres, seconds). Eliminate $t$, find the maximum height and where it lands.",
+          "prompt": "A projectile follows $x=20t$, $y=30t-5t^2$ (metres, seconds). Eliminate $t$, find the maximum height and where it lands, and state the restrictions on $t$ and $x$ during the flight.",
           "rubric": [
             "Solves for $t$ in terms of $x$ and substitutes",
             "Finds the vertex of the resulting parabola",
-            "Finds the positive root for landing"
+            "Finds the positive root for landing",
+            "States the flight restrictions $0\\le t\\le6$ and $0\\le x\\le120$ (the eliminated parabola alone continues below ground)"
           ],
-          "solution": "From $x=20t$, $t=x/20$, so $y=30(x/20)-5(x/20)^2=1.5x-x^2/80$, a downward parabola. Its vertex is at $x=1.5\\cdot80/2=60$, where $y=90-45=45$ metres maximum height. Landing when $y=0$: $x(1.5-x/80)=0$ gives $x=120$ metres (besides launch at $x=0$).",
+          "solution": "From $x=20t$, $t=x/20$, so $y=30(x/20)-5(x/20)^2=1.5x-x^2/80$, a downward parabola. Its vertex is at $x=1.5\\cdot80/2=60$, where $y=90-45=45$ metres maximum height. Landing when $y=0$: $x(1.5-x/80)=0$ gives $x=120$ metres (besides launch at $x=0$). The flight itself runs from launch to landing, so $0\\le t\\le6$ (landing at $t=120/20=6$) and correspondingly $0\\le x\\le120$; outside that range the eliminated equation describes the parabola continued below ground, not the projectile.",
           "sourceRefs": [
             {
               "synthesis": "Original projectile exercise."
@@ -2241,7 +2242,7 @@
         },
         {
           "type": "para",
-          "text": "Going the other way, $r=\\sqrt{x^2+y^2}$ (taking $r\\ge0$) and $\\theta$ is an angle with $\\cos\\theta=x/r$, $\\sin\\theta=y/r$; using $\\arctan(y/x)$ alone is unsafe because it cannot distinguish opposite quadrants and fails when $x=0$. Always check the quadrant of $(x,y)$ when choosing $\\theta$.",
+          "text": "Going the other way, $r=\\sqrt{x^2+y^2}$ (taking $r\\ge0$). For a point other than the origin ($r>0$), $\\theta$ is an angle with $\\cos\\theta=x/r$, $\\sin\\theta=y/r$; at the origin $r=0$, the fractions $x/r$ and $y/r$ are undefined and the angle is arbitrary. Using $\\arctan(y/x)$ alone is unsafe because it cannot distinguish opposite quadrants and fails when $x=0$. Always check the quadrant of $(x,y)$ when choosing $\\theta$.",
           "sourceRefs": [
             {
               "source": "openstax-precalculus",
@@ -2323,7 +2324,7 @@
         {
           "type": "diagram",
           "kind": "geometry",
-          "caption": "The polar point (4, 2 pi/3) equals the rectangular point (-2, 3.46), shown with its radius segment from the origin.",
+          "caption": "The polar point (4, 2 pi/3) equals the rectangular point (-2, 2 sqrt(3)), approximately (-2, 3.46) with the second coordinate rounded, shown with its radius segment from the origin.",
           "data": {
             "points": {
               "O": [
@@ -2332,7 +2333,7 @@
               ],
               "P": [
                 -2,
-                3.46
+                3.4641
               ],
               "Q": [
                 4,
@@ -2622,9 +2623,10 @@
           "rubric": [
             "Uses a two-argument arctangent or equivalent quadrant logic",
             "Handles the origin as a special case",
-            "Tests points in several quadrants"
+            "Tests points in several quadrants",
+            "Checks the half-open range $-\\pi<\\theta\\le\\pi$ on the negative $x$-axis, including $(-1,-0.0)$ returning $\\theta=\\pi$, not $-\\pi$"
           ],
-          "solution": "```python\nimport math\n\ndef to_polar(x, y):\n    if x == 0 and y == 0:\n        return (0.0, 0.0)  # angle undefined; convention stated in the prompt\n    return (math.hypot(x, y), math.atan2(y, x))\n\nfor point in [(1, 1), (-1, -1), (0, -2), (0, 0)]:\n    print(point, to_polar(*point))\n```\nmath.hypot gives $r\\ge0$ and math.atan2(y, x) resolves quadrants, returning $\\theta\\in(-\\pi,\\pi]$; the origin is special-cased to $(0,0)$ since its angle is undefined. Tests: $(1,1)$ gives $(\\sqrt{2},\\pi/4)$, $(-1,-1)$ gives $(\\sqrt{2},-3\\pi/4)$, $(0,-2)$ gives $(2,-\\pi/2)$, and $(0,0)$ gives $(0,0)$ by the stated convention.",
+          "solution": "```python\nimport math\n\ndef to_polar(x, y):\n    if x == 0 and y == 0:\n        return (0.0, 0.0)  # angle undefined; convention stated in the prompt\n    theta = math.atan2(y, x)\n    if theta == -math.pi:\n        theta = math.pi  # keep theta in (-pi, pi], even for y = -0.0\n    return (math.hypot(x, y), theta)\n\nfor point in [(1, 1), (-1, -1), (0, -2), (-1, 0.0), (-1, -0.0), (0, 0)]:\n    print(point, to_polar(*point))\n```\nmath.hypot gives $r\\ge0$ and math.atan2(y, x) resolves quadrants, but atan2 can return $-\\pi$ — for $(-1,-0.0)$ it does, since the signed zero puts the point just below the negative $x$-axis — so that excluded endpoint is normalised to $\\pi$, giving $\\theta\\in(-\\pi,\\pi]$ as required; the origin is special-cased to $(0,0)$ since its angle is undefined. Tests: $(1,1)$ gives $(\\sqrt{2},\\pi/4)$, $(-1,-1)$ gives $(\\sqrt{2},-3\\pi/4)$, $(0,-2)$ gives $(2,-\\pi/2)$, $(-1,0.0)$ and $(-1,-0.0)$ both give $(1,\\pi)$, and $(0,0)$ gives $(0,0)$ by the stated convention.",
           "sourceRefs": [
             {
               "synthesis": "Original coding exercise on coordinate conversion."
@@ -2639,7 +2641,7 @@
             "States the spiral starts at the origin and winds outward with $r$ growing in proportion to $\\theta$",
             "Gives crossings of the positive $x$-axis at $(2\\pi,0),(4\\pi,0),\\dots$, the negative $x$-axis at $(-\\pi,0),(-3\\pi,0),\\dots$, and the positive $y$-axis at $(0,\\pi/2),(0,5\\pi/2),\\dots$"
           ],
-          "solution": "(i) Multiplying $r=2\\sin\\theta$ by $r$ gives $r^2=2r\\sin\\theta$, that is $x^2+y^2=2y$, or $x^2+(y-1)^2=1$: the circle of radius $1$ centred at $(0,1)$, tangent to the $x$-axis at the origin. As $\\theta$ runs from $0$ to $\\pi$, $r=2\\sin\\theta$ rises from $0$ to $2$ and back to $0$, tracing the circle once counterclockwise from the origin through $(0,2)$ at $\\theta=\\pi/2$. (ii) For $r=\\theta$ with $\\theta\\ge0$ the point starts at the origin and winds counterclockwise outward, its distance from the origin growing in proportion to the angle turned. It crosses the positive $x$-axis when $\\theta=0,2\\pi,4\\pi,\\dots$, at $(0,0)$, $(2\\pi,0)$, $(4\\pi,0)$, $\\dots$; the negative $x$-axis when $\\theta=\\pi,3\\pi,\\dots$, at $(-\\pi,0)$, $(-3\\pi,0)$, $\\dots$; and the positive $y$-axis when $\\theta=\\pi/2,5\\pi/2,\\dots$, at $(0,\\pi/2)$, $(0,5\\pi/2)$, $\\dots$ The crossings march outward by $2\\pi$ per full turn, which is the spiral's constant spacing between successive arms along any ray.",
+          "solution": "(i) Multiplying $r=2\\sin\\theta$ by $r$ gives $r^2=2r\\sin\\theta$, that is $x^2+y^2=2y$, or $x^2+(y-1)^2=1$: the circle of radius $1$ centred at $(0,1)$, tangent to the $x$-axis at the origin. As $\\theta$ runs from $0$ to $\\pi$, $r=2\\sin\\theta$ rises from $0$ to $2$ and back to $0$, tracing the circle once counterclockwise from the origin through $(0,2)$ at $\\theta=\\pi/2$. (ii) For $r=\\theta$ with $\\theta\\ge0$ the point starts at the origin and winds counterclockwise outward, its distance from the origin growing in proportion to the angle turned. It crosses the positive $x$-axis when $\\theta=2\\pi,4\\pi,\\dots$, at $(2\\pi,0)$, $(4\\pi,0)$, $\\dots$ (the starting point at the origin, $\\theta=0$, is not on the strictly positive axis); the negative $x$-axis when $\\theta=\\pi,3\\pi,\\dots$, at $(-\\pi,0)$, $(-3\\pi,0)$, $\\dots$; and the positive $y$-axis when $\\theta=\\pi/2,5\\pi/2,\\dots$, at $(0,\\pi/2)$, $(0,5\\pi/2)$, $\\dots$ The crossings march outward by $2\\pi$ per full turn, which is the spiral's constant spacing between successive arms along any ray.",
           "sourceRefs": [
             {
               "source": "openstax-precalculus",
@@ -2688,7 +2690,7 @@
         "number-systems-and-inequalities",
         "vectors-and-geometry-in-r-n"
       ],
-      "entry": "Many problems ask not for an exact value but for the best possible bound: the cheapest design, the largest area for a given fence, the most a signal can align with a template. Two inequalities answer a surprising share of these questions. The arithmetic-geometric mean inequality says that for nonnegative numbers, their ordinary average (the arithmetic mean) is at least their geometric mean — the $n$-th root of their product — with equality only when all the numbers agree. The Cauchy-Schwarz inequality says a dot product is at most the product of the lengths, with equality only when vectors align. This unit proves both, stresses their equality conditions, and practises the real skill: recognising which inequality a problem is secretly asking for.",
+      "entry": "Many problems ask not for an exact value but for the best possible bound: the cheapest design, the largest area for a given fence, the most a signal can align with a template. Two inequalities answer a surprising share of these questions. The arithmetic-geometric mean inequality says that for nonnegative numbers, their ordinary average (the arithmetic mean) is at least their geometric mean — the $n$-th root of their product — with equality only when all the numbers agree. The Cauchy-Schwarz inequality says a dot product is at most the product of the lengths, with equality exactly when one vector is a scalar multiple of the other — parallel, antiparallel, or zero. This unit proves both, stresses their equality conditions, and practises the real skill: recognising which inequality a problem is secretly asking for.",
       "objectives": [
         "State and prove AM-GM for two and for $n$ nonnegative numbers, with equality conditions",
         "State and prove Cauchy-Schwarz, with equality conditions",
@@ -2736,14 +2738,14 @@
           "type": "theorem",
           "title": "Cauchy-Schwarz inequality",
           "text": "For real vectors $u,v$ in $\\mathbb{R}^n$, $|u\\cdot v|\\le\\|u\\|\\,\\|v\\|$, equivalently $(a_1b_1+\\cdots+a_nb_n)^2\\le(a_1^2+\\cdots+a_n^2)(b_1^2+\\cdots+b_n^2)$. Equality holds exactly when $u$ and $v$ are linearly dependent: one is a scalar multiple of the other.",
-          "proof": "If $v=0$ both sides are $0$. Otherwise consider $\\|u-tv\\|^2\\ge0$ as a quadratic in $t$: $\\|v\\|^2t^2-2(u\\cdot v)t+\\|u\\|^2\\ge0$ for all $t$. A quadratic that never goes negative has nonpositive discriminant, so $4(u\\cdot v)^2-4\\|u\\|^2\\|v\\|^2\\le0$, which is the inequality. Equality requires the quadratic to touch zero, meaning $u=tv$ for the minimising $t$, so $u$ and $v$ are dependent. Conversely, if $u$ and $v$ are dependent and $v\\ne0$, write $u=cv$; then $|u\\cdot v|=|c|\\,\\|v\\|^2$ and $\\|u\\|\\,\\|v\\|=|c|\\,\\|v\\|^2$, so equality holds. The case $v=0$ is immediate, since both sides are $0$. Hence equality holds exactly when $u$ and $v$ are dependent.",
+          "proof": "If $v=0$ both sides are $0$. Otherwise complete the square in $\\|u-tv\\|^2\\ge0$, viewed as a quadratic in $t$: $\\|u-tv\\|^2=\\|v\\|^2\\left(t-\\dfrac{u\\cdot v}{\\|v\\|^2}\\right)^2+\\|u\\|^2-\\dfrac{(u\\cdot v)^2}{\\|v\\|^2}$ for all $t$. Choosing $t=(u\\cdot v)/\\|v\\|^2$ makes the squared term $0$, so nonnegativity forces $\\|u\\|^2-(u\\cdot v)^2/\\|v\\|^2\\ge0$, i.e. $(u\\cdot v)^2\\le\\|u\\|^2\\|v\\|^2$, which is the inequality. Equality requires that minimum value to be $0$, meaning $u=tv$ for the minimising $t$, so $u$ and $v$ are dependent. Conversely, if $u$ and $v$ are dependent and $v\\ne0$, write $u=cv$; then $|u\\cdot v|=|c|\\,\\|v\\|^2$ and $\\|u\\|\\,\\|v\\|=|c|\\,\\|v\\|^2$, so equality holds. The case $v=0$ is immediate, since both sides are $0$. Hence equality holds exactly when $u$ and $v$ are dependent.",
           "sourceRefs": [
             {
               "source": "axler-precalculus",
               "locator": "ch. 7, §7.2"
             },
             {
-              "synthesis": "Discriminant proof, standard synthesis building on the vectors unit."
+              "synthesis": "Completing-the-square proof, standard synthesis building on the vectors unit."
             }
           ]
         },
@@ -2787,15 +2789,15 @@
           "items": [
             "Fixed product, minimise sum: AM-GM, equality when terms are equal.",
             "Fixed sum, maximise product: AM-GM again, same equality condition.",
-            "Linear expression, quadratic constraint: Cauchy-Schwarz, equality when vectors align.",
+            "Linear expression, quadratic constraint: Cauchy-Schwarz; a maximum of $u\\cdot v$ needs $u$ a nonnegative multiple of $v$ (same direction, or zero), while equality in $|u\\cdot v|\\le\\|u\\|\\,\\|v\\|$ also allows opposite directions.",
             "Always report the equality case; an unattained bound is not an optimum."
           ]
         },
         {
           "type": "code",
           "language": "python",
-          "code": "import math\n\n# Check AM-GM and Cauchy-Schwarz on a deterministic grid.\nworst_amgm = min((a+b)/2 - math.sqrt(a*b)\n                 for a in [0.1*i for i in range(1, 50)]\n                 for b in [0.1*j for j in range(1, 50)])\nu, v = (3, 4), (1, 2)\ncs_gap = math.hypot(*u)*math.hypot(*v) - (u[0]*v[0] + u[1]*v[1])\nprint(round(worst_amgm, 10), round(cs_gap, 6))  # 0.0 and positive",
-          "caption": "Grid check: the AM-GM gap never goes below 0 (minimum 0 at a = b), and the Cauchy-Schwarz gap is positive for non-aligned vectors."
+          "code": "import math\n\n# Check AM-GM and Cauchy-Schwarz on a deterministic grid/pairs.\nworst_amgm = min((a+b)/2 - math.sqrt(a*b)\n                 for a in [0.1*i for i in range(1, 50)]\n                 for b in [0.1*j for j in range(1, 50)])\npairs = [((3, 4), (1, 2)), ((1, 2), (2, 4)), ((1, 2), (-2, -4)), ((0, 0), (1, 2))]\ncs_gaps = [math.hypot(*u)*math.hypot(*v) - abs(u[0]*v[0] + u[1]*v[1])\n           for u, v in pairs]\nprint(round(worst_amgm, 10), [round(g, 6) for g in cs_gaps])\n# AM-GM minimum 0; CS gaps positive, then 0 for parallel/antiparallel/zero pairs",
+          "caption": "Grid check: the AM-GM gap never goes below 0 (minimum 0 at a = b), and the Cauchy-Schwarz gap $\\|u\\|\\,\\|v\\|-|u\\cdot v|$ is positive for a generic pair and 0 for parallel, antiparallel, and zero-vector pairs."
         }
       ],
       "cards": [
@@ -2859,10 +2861,10 @@
         },
         {
           "front": "How is Cauchy-Schwarz proved in this unit?",
-          "back": "From $\\|u-tv\\|^2\\ge0$ for all $t$, whose discriminant must be nonpositive.",
+          "back": "Complete the square in $\\|u-tv\\|^2\\ge0$ as a quadratic in $t$; its minimum value (for $v\\ne0$) is $\\|u\\|^2-(u\\cdot v)^2/\\|v\\|^2$, and nonnegativity of that minimum is exactly Cauchy-Schwarz. The case $v=0$ is immediate.",
           "sourceRefs": [
             {
-              "synthesis": "Discriminant proof given in this unit."
+              "synthesis": "Completing-the-square proof given in this unit."
             }
           ]
         }
@@ -2905,7 +2907,7 @@
           "options": [
             "$\\sqrt{5}$",
             "$2$",
-            "$5$",
+            "$\\sqrt{3}$",
             "$3$"
           ],
           "answer": 0,
@@ -2941,7 +2943,7 @@
           ]
         },
         {
-          "q": "For nonnegative $a,b$ with $a+b=10$, the product $ab$ is at most what?",
+          "q": "For nonnegative $a,b$ with $a+b=10$, what is the maximum possible value of the product $ab$?",
           "options": [
             "$20$",
             "$25$",
@@ -3044,7 +3046,7 @@
           ]
         }
       ],
-      "codeNote": "Python exercise support included: numerical grid checks of both inequalities and their equality cases.",
+      "codeNote": "Python exercise support included: numerical grid check of AM-GM and Cauchy-Schwarz checks on generic, parallel, antiparallel, and zero-vector pairs, including equality cases.",
       "lecture": {
         "shortOutline": [
           "Bounds instead of exact values",

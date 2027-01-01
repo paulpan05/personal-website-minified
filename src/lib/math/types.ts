@@ -44,6 +44,13 @@ export type MathDiagramData =
       points?: Array<[number, number]>
       xMin?: number
       xMax?: number
+      /** Markers at data coordinates, e.g. an open circle for a hole. */
+      annotations?: Array<{
+        type: 'open-circle'
+        x: number
+        y: number
+        label?: string
+      }>
     }
   | {
       kind: 'geometry'

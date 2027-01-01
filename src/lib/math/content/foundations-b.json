@@ -121,7 +121,7 @@
         {
           "type": "example",
           "title": "The even natural numbers are countably infinite",
-          "text": "Let $E=\\{2,4,6,\\ldots\\}$. Define $f:\\mathbb{N}\\to E$ by $f(n)=2n$. It is injective because $2a=2b$ implies $a=b$, and surjective because every element of $E$ is $2n$ for its half $n$. So $|E|=|\\mathbb{N}|$ even though $E$ is a proper subset of $\\mathbb{N}$. For infinite sets, a part can be as large as the whole; this is impossible for finite sets and is one usable characterization of infinity.",
+          "text": "Let $E=\\{2,4,6,\\ldots\\}$. Define $f:\\mathbb{N}\\to E$ by $f(n)=2n$. It is injective because $2a=2b$ implies $a=b$, and surjective because every element of $E$ is $2n$ for its half $n$. So $|E|=|\\mathbb{N}|$ even though $E$ is a proper subset of $\\mathbb{N}$. For infinite sets, a part can be as large as the whole; this is impossible for finite sets. Matching a proper subset of itself is called Dedekind-infinitude: it is a demonstrated property of $\\mathbb{N}$ here, and that every infinite set (in the not-finite sense) has this property requires a weak form of the axiom of choice, which a later unit discusses, so it is not used as the definition of infinite.",
           "sourceRefs": [
             {
               "source": "hammack-book-of-proof",
@@ -261,7 +261,7 @@
         {
           "type": "warning",
           "title": "Common error: listing means a formula for the nth term",
-          "text": "To prove countability you do not need a closed formula for the $n$-th element. An explicit scanning procedure that provably reaches every element, with duplicates removed, already defines a bijection with $\\mathbb{N}$. Conversely, writing three terms and an ellipsis is not a proof unless the rule generating the list is stated and shown to reach everything."
+          "text": "To prove countability you do not need a closed formula for the $n$-th element. An explicit scanning procedure that provably reaches every element, with duplicates removed, gives a listing of the set: if the listing has infinitely many distinct terms it defines a bijection with $\\mathbb{N}$, so the set is countably infinite, while a listing that stops after finitely many terms shows the set is finite. Either way the set is countable in this unit's convention, but only the infinite listing is a bijection with $\\mathbb{N}$; scanning $\\{1,2\\}$, for instance, reaches every element without matching the set to all of $\\mathbb{N}$. Conversely, writing three terms and an ellipsis is not a proof unless the rule generating the list is stated and shown to reach everything."
         },
         {
           "type": "code",
@@ -313,7 +313,7 @@
         },
         {
           "front": "State Cantor's diagonal idea in one sentence.",
-          "back": "Given any proposed list of reals in (0,1), build a number whose i-th decimal digit differs from the i-th digit of the i-th listed number, so it is absent from the list.",
+          "back": "Given any proposed list of reals in $(0,1)$, write each in its canonical decimal expansion (not ending in infinitely many $9$s) and build a number whose $i$-th digit is $5$ or $6$, differing from the $i$-th digit of the $i$-th listed number; using only $5$s and $6$s avoids the $0.4999\\ldots=0.5000\\ldots$ ambiguity, so the new number is genuinely absent from the list.",
           "sourceRefs": [
             {
               "source": "velleman-how-to-prove-it",
@@ -606,7 +606,7 @@
         {
           "type": "counterexample",
           "title": "Minimal elements with no minimum",
-          "text": "Order $\\{6,10,15\\}$ by divisibility. No one of them divides another, so all three are minimal (and also maximal), yet there is no minimum, because a minimum would have to divide all three. In $(0,1)$ with the usual order there are no minimal or maximal elements at all: below any $x$ sits $x/2$. Its supremum is $1$ and infimum is $0$, neither of which belongs to the interval, showing bounds need not be attained.",
+          "text": "Order $\\{6,10,15\\}$ by divisibility. No one of them divides another, so all three are minimal (and also maximal), yet there is no minimum, because a minimum would have to divide all three. In $(0,1)$ with the usual order there are no minimal or maximal elements at all: below any $x$ in the interval sits $x/2$, and above it sits $(x+1)/2$, both still in $(0,1)$. Viewed inside the ambient order $\\mathbb{R}$, the interval's supremum is $1$ and its infimum is $0$, neither of which belongs to the interval; viewed as a poset in its own right it has no upper or lower bounds at all. Either way, bounds need not be attained inside the set.",
           "sourceRefs": [
             {
               "synthesis": "original divisibility and interval examples"
@@ -743,7 +743,7 @@
         },
         {
           "type": "para",
-          "text": "For arbitrary sets, a well-order need not be the familiar one, and asserting that every set can be well-ordered is equivalent to the axiom of choice: for every family of nonempty sets, there is a choice function selecting one element from each set in the family. A working form is Zorn's lemma: if a poset has the property that every chain (totally ordered subset) has an upper bound, then the poset has a maximal element. This is the standard engine for existence proofs of maximal objects: collect all objects with a desired property, order them by inclusion, and a maximal one often turns out to have the full property wanted. Familiar instances, met in later sections, are that every vector space has a basis (a set from which every vector is built uniquely as a finite combination) and every nonzero ring with $1$ (a number-like system with addition and multiplication, with a multiplicative identity $1\\ne0$) has a maximal ideal (a proper ideal not contained in any larger proper ideal, where an ideal is a subset closed under addition and subtraction and absorbing multiplication by ring elements). Zorn's lemma is not proved from the other axioms of set theory; it is adopted as an assumption equivalent to choice.",
+          "text": "For arbitrary sets, a well-order need not be the familiar one, and asserting that every set can be well-ordered is equivalent to the axiom of choice: for every family of nonempty sets, there is a choice function selecting one element from each set in the family. A working form is Zorn's lemma: if a poset has the property that every chain (totally ordered subset) has an upper bound, then the poset has a maximal element. This is the standard engine for existence proofs of maximal objects: collect all objects with a desired property, order them by inclusion, and a maximal one often turns out to have the full property wanted. Familiar instances, met in later sections, are that every vector space has a basis (a set from which every vector is built uniquely as a finite combination) and every nonzero ring with $1$ (a number-like system with addition and multiplication, with a multiplicative identity $1\\ne0$) has a maximal ideal (a proper ideal not contained in any larger proper ideal, where an ideal is a nonempty subset closed under addition and subtraction and absorbing multiplication by ring elements — equivalently, an additive subgroup with that absorption property; nonemptiness matters, since the empty set vacuously satisfies the closure conditions). Zorn's lemma is not proved from the other axioms of set theory; it is adopted as an assumption equivalent to choice.",
           "sourceRefs": [
             {
               "source": "halmos-naive-set-theory",
@@ -913,10 +913,10 @@
           ]
         },
         {
-          "q": "A least-counterexample proof works because:",
+          "q": "Which property directly guarantees that a least counterexample exists, whenever counterexamples exist at all?",
           "options": [
             "the set of counterexamples, if nonempty, has a least element",
-            "counterexamples can always be listed in increasing order, one after another",
+            "counterexamples are always finitely many, so they can be checked one by one",
             "the smallest counterexample is always equal to one",
             "induction hypotheses apply only to the smallest case"
           ],
@@ -993,7 +993,7 @@
             "Handles the boundedness hypothesis where it is needed",
             "Concludes with existence of a maximum, not just a supremum"
           ],
-          "solution": "Let $S\\subseteq\\mathbb{N}=\\{0,1,2,\\ldots\\}$ be nonempty and bounded above by $B$. Consider $T=\\{B-s : s\\in S\\}$, a nonempty set of natural numbers (each $B-s\\ge0$ since $s\\le B$). By well-ordering, $T$ has a least element, say $B-m$ with $m\\in S$. For any $s\\in S$, $B-m\\le B-s$, so $s\\le m$. Thus $m$ is an element of $S$ at least as large as every element of $S$: $m$ is the maximum of $S$. Boundedness was used to keep $T$ inside $\\mathbb{N}$.",
+          "solution": "Let $S\\subseteq\\mathbb{N}=\\{0,1,2,\\ldots\\}$ be nonempty and bounded above. Choose a natural number $B$ that bounds $S$ above — if the given upper bound is a real number, take its ceiling, or any natural number at least as large — so $s\\le B$ for every $s\\in S$. Consider $T=\\{B-s : s\\in S\\}$, a nonempty set of natural numbers (each $B-s\\ge0$ since $s\\le B$). By well-ordering, $T$ has a least element, say $B-m$ with $m\\in S$. For any $s\\in S$, $B-m\\le B-s$, so $s\\le m$. Thus $m$ is an element of $S$ at least as large as every element of $S$: $m$ is the maximum of $S$. Boundedness was used to keep $T$ inside $\\mathbb{N}$.",
           "sourceRefs": [
             {
               "source": "mit-6042j",
@@ -1010,7 +1010,7 @@
             "Test case output is correct: minimal elements 6, 10, 15 and no minimum",
             "Notes that 30 is the maximum of this particular set, if mentioned"
           ],
-          "solution": "```python\ndef minimals(elems, le):\n    return [x for x in elems\n            if not any(y != x and le(y, x) for y in elems)]\n\ndef minimum(elems, le):\n    for x in elems:\n        if all(le(x, y) for y in elems):\n            return x\n    return None\n\ndivides = lambda a, b: b % a == 0\nprint(minimals([6, 10, 15, 30], divides))  # [6, 10, 15]\nprint(minimum([6, 10, 15, 30], divides))   # None\n```\nEach of 6, 10, 15 has nothing in the list strictly dividing it, while 30 is above all of them and is the maximum; no element divides all the others, so there is no minimum.",
+          "solution": "```python\ndef minimals(elems, le):\n    return [x for x in elems\n            if not any(y != x and le(y, x) for y in elems)]\n\ndef minimum(elems, le):\n    # returns (True, m) if a minimum m exists, else (False, None);\n    # the flag keeps 'no minimum' distinct from a minimum that is None\n    for x in elems:\n        if all(le(x, y) for y in elems):\n            return (True, x)\n    return (False, None)\n\ndivides = lambda a, b: b % a == 0\nprint(minimals([6, 10, 15, 30], divides))  # [6, 10, 15]\nprint(minimum([6, 10, 15, 30], divides))   # (False, None)\n```\nEach of 6, 10, 15 has nothing in the list strictly dividing it, while 30 is above all of them and is the maximum; no element divides all the others, so there is no minimum. The existence flag matters in general: returning bare `None` for failure would be indistinguishable from the case where `None` itself is an element and is the minimum, as in `[None]` under equality.",
           "sourceRefs": [
             {
               "synthesis": "original coding exercise on posets"
@@ -1060,7 +1060,7 @@
         "Explain the roles of undefined terms, axioms, definitions, and theorems in a theory",
         "Verify that a concrete system satisfies a given set of axioms, or find the failing axiom",
         "Derive basic consequences, such as uniqueness of identity and inverses, from group axioms alone",
-        "Distinguish consistency, independence, and completeness of an axiom system",
+        "Distinguish consistency, independence, and completeness of an axiom system, using models that disagree on a sentence",
         "Use models and isomorphisms to show two structures are the same or genuinely different"
       ],
       "blocks": [
@@ -1171,7 +1171,7 @@
         {
           "type": "definition",
           "title": "Consistency, independence, completeness",
-          "text": "An axiom system is consistent if no contradiction can be derived from it; exhibiting a model proves consistency relative to whatever theory the model was built in. An axiom is independent of the others if it cannot be derived from them, shown by a model of the others where it fails. A theory is complete (in one common sense) if every statement in its language is either provable or refutable from the axioms. These are properties of axiom systems themselves, studied by logic; most everyday axiom systems, like those for groups, are deliberately incomplete because they aim to describe many different models.",
+          "text": "An axiom system is consistent if no contradiction can be derived from it; exhibiting a model proves consistency relative to whatever theory the model was built in. An axiom is independent of the others if it cannot be derived from them, shown by a model of the others where it fails. A theory is complete (in one common sense) if every statement in its language is either provable or refutable from the axioms. These are properties of axiom systems themselves, studied by logic. The group axioms, for example, are incomplete: the sentence 'multiplication is commutative' is neither provable nor refutable from them, since abelian groups are models where it holds and nonabelian groups are models where it fails, so neither it nor its negation follows. Note that having many non-isomorphic models does not by itself imply incompleteness — a complete theory can still have non-isomorphic models; what matters is whether some sentence is left undecided, as commutativity is here.",
           "sourceRefs": [
             {
               "source": "greenberg-geometries",
@@ -1199,7 +1199,7 @@
         {
           "type": "definition",
           "title": "Isomorphism: same structure, different clothing",
-          "text": "Two structures of the same kind are isomorphic if there is a bijection between their underlying sets that preserves all the operations and relations: applying the operation then mapping equals mapping then applying the operation. Isomorphic structures satisfy exactly the same statements expressible in the language of the axioms, so for structural purposes they are identical. Clock arithmetic modulo $12$ and the rotation symmetries of a regular $12$-gon are isomorphic groups; $\\mathbb{Z}$ under addition and the even integers under addition are also isomorphic, via $n\\mapsto2n$, despite one being a proper subset of the other. To show two structures are genuinely different, find a structural property one has and the other lacks. Compare the residues $\\mathbb{Z}_4=\\{0,1,2,3\\}$ under addition modulo $4$ with pairs of residues $\\mathbb{Z}_2\\times\\mathbb{Z}_2$ added coordinatewise modulo $2$: both are four-element abelian groups. But in $\\mathbb{Z}_4$ the element $1$ has order $4$ (its multiples are $1,2,3,0$), while in $\\mathbb{Z}_2\\times\\mathbb{Z}_2$ doubling any element gives $(0,0)$, so no element has order $4$. An isomorphism would carry an element of order $4$ to an element of order $4$, so no isomorphism exists: the two groups are not isomorphic, despite having the same number of elements.",
+          "text": "Two structures of the same kind are isomorphic if there is a bijection $f$ between their underlying sets that preserves all the operations and preserves and reflects all the relations. For operations, applying the operation then mapping equals mapping then applying the operation. For each relation $R$, relatedness must hold on one side exactly when it holds on the other: $R_A(a_1,\\dots,a_k)$ if and only if $R_B(f(a_1),\\dots,f(a_k))$. Preservation alone is not enough: the identity map from a two-element set with the empty relation to the same set with the universal relation preserves related pairs vacuously, yet the structures are not isomorphic, because relatedness is not reflected. Isomorphic structures satisfy exactly the same statements expressible in the language of the axioms, so for structural purposes they are identical. Clock arithmetic modulo $12$ and the rotation symmetries of a regular $12$-gon are isomorphic groups; $\\mathbb{Z}$ under addition and the even integers under addition are also isomorphic, via $n\\mapsto2n$, despite one being a proper subset of the other. To show two structures are genuinely different, find a structural property one has and the other lacks. Compare the residues $\\mathbb{Z}_4=\\{0,1,2,3\\}$ under addition modulo $4$ with pairs of residues $\\mathbb{Z}_2\\times\\mathbb{Z}_2$ added coordinatewise modulo $2$: both are four-element abelian groups. But in $\\mathbb{Z}_4$ the element $1$ has order $4$ (its multiples are $1,2,3,0$), while in $\\mathbb{Z}_2\\times\\mathbb{Z}_2$ doubling any element gives $(0,0)$, so no element has order $4$. An isomorphism would carry an element of order $4$ to an element of order $4$, so no isomorphism exists: the two groups are not isomorphic, despite having the same number of elements.",
           "sourceRefs": [
             {
               "source": "judson-abstract-algebra",
@@ -1299,7 +1299,7 @@
         },
         {
           "front": "What is an isomorphism of structures?",
-          "back": "A bijection preserving all operations and relations. Isomorphic structures satisfy the same statements in the language of the axioms.",
+          "back": "A bijection preserving all operations and preserving and reflecting all relations: $R_A(\\mathbf{a})$ holds exactly when $R_B(f(\\mathbf{a}))$ does. Isomorphic structures satisfy the same statements in the language of the axioms.",
           "sourceRefs": [
             {
               "source": "judson-abstract-algebra",
@@ -1326,15 +1326,15 @@
       ],
       "quiz": [
         {
-          "q": "A theorem proved from the group axioms alone must hold in:",
+          "q": "A theorem proved from the group axioms alone is guaranteed to hold in:",
           "options": [
             "only groups whose elements are numbers or matrices",
             "every group, including ones not yet discovered",
-            "abelian groups, since commutativity is usually assumed",
-            "finite groups, where the axioms can be checked by hand"
+            "only in abelian groups, since commutativity is usually assumed",
+            "only in finite groups, where the axioms can be checked by hand"
           ],
           "answer": 1,
-          "explanation": "Derivation from axioms transfers to every model of those axioms. Commutativity is not a group axiom, and finiteness is irrelevant to validity.",
+          "explanation": "Derivation from axioms transfers to every model of those axioms. Commutativity is not a group axiom, and finiteness is irrelevant to validity. The theorem therefore also holds in abelian and finite groups, but not only there.",
           "sourceRefs": [
             {
               "source": "judson-abstract-algebra",
@@ -1476,7 +1476,7 @@
             "For the product inverse, verifies it acts as an inverse and invokes uniqueness",
             "Never assumes commutativity"
           ],
-          "solution": "From $ab=ac$, multiply on the left by $a^{-1}$: $a^{-1}(ab)=a^{-1}(ac)$. By associativity, $(a^{-1}a)b=(a^{-1}a)c$, so $eb=ec$ and $b=c$. For the product, compute $(ab)(b^{-1}a^{-1})=a(bb^{-1})a^{-1}=aea^{-1}=aa^{-1}=e$ using associativity repeatedly, and similarly $(b^{-1}a^{-1})(ab)=e$. So $b^{-1}a^{-1}$ is an inverse of $ab$, and by uniqueness of inverses it equals $(ab)^{-1}$. The order reverses, which matters when the group is not abelian.",
+          "solution": "From $ab=ac$, multiply on the left by $a^{-1}$: $a^{-1}(ab)=a^{-1}(ac)$. By associativity, $(a^{-1}a)b=(a^{-1}a)c$, so $eb=ec$, and applying the identity axiom ($eb=b$ and $ec=c$) gives $b=c$. For the product, compute $(ab)(b^{-1}a^{-1})=a(bb^{-1})a^{-1}=aea^{-1}=aa^{-1}=e$, using associativity to regroup, the inverse axiom for $bb^{-1}=e$ and $aa^{-1}=e$, and the identity axiom for $ae=a$; similarly $(b^{-1}a^{-1})(ab)=e$ by the same axioms. So $b^{-1}a^{-1}$ is an inverse of $ab$, and by uniqueness of inverses it equals $(ab)^{-1}$. The order reverses, which matters when the group is not abelian.",
           "sourceRefs": [
             {
               "source": "judson-abstract-algebra",
@@ -1851,15 +1851,15 @@
           ]
         },
         {
-          "q": "Which opening best sets up a proof about all even integers?",
+          "q": "Which opening best sets up a direct proof of a claim about all even integers?",
           "options": [
             "Check n = 2, 4, 6; the pattern is clear from these cases",
-            "Suppose the claim fails for some even integer n somewhere",
+            "Suppose the claim fails for some even integer n, and derive a contradiction",
             "Even integers are exactly the ones divisible by two, obviously",
             "Let n be an arbitrary even integer, so n = 2k for some integer k"
           ],
           "answer": 3,
-          "explanation": "An arbitrary instance with the definition unpacked is the standard opening for a universal claim. Examples alone prove nothing universal.",
+          "explanation": "An arbitrary instance with the definition unpacked is the standard opening for a direct proof of a universal claim. Assuming failure for some even integer is a legitimate opening too, but for a proof by contradiction, not a direct proof; nonexhaustive examples prove nothing universal.",
           "sourceRefs": [
             {
               "source": "hammack-book-of-proof",
@@ -2009,7 +2009,7 @@
       "objectives": [
         "Refute a universal claim with one verified counterexample, and recognize claims that need more",
         "Search systematically for counterexamples using small, boundary, and degenerate cases",
-        "Prove a bound is sharp by showing no better constant works, certified by a nonzero equality case or by a ratio approaching 1",
+        "Prove a bound is sharp by showing no better constant works, certified by a nonzero equality case or by a ratio approaching the proposed best constant",
         "Show a hypothesis is necessary by dropping it and producing a failure",
         "Negate quantified statements correctly to identify what a counterexample must look like"
       ],
@@ -2104,10 +2104,10 @@
         {
           "type": "counterexample",
           "title": "Differentiable does not imply a continuous derivative",
-          "text": "Optional calculus illustration, which can be skipped until derivatives are familiar. Claim: if $f$ is differentiable everywhere, then $f'$ is continuous. The function $f(x)=x^2\\sin(1/x)$ for $x\\ne0$, with $f(0)=0$, refutes it. It is differentiable everywhere, with $f'(0)=0$, but for $x\\ne0$, $f'(x)=2x\\sin(1/x)-\\cos(1/x)$, and the cosine term oscillates between $-1$ and $1$ near $0$, so $f'$ has no limit at $0$ and is discontinuous there. The example is a standard boundary marker: differentiability controls $f$, not the regularity of $f'$.",
+          "text": "Optional calculus illustration, which can be skipped until derivatives are familiar; it assumes the standard differentiation rules (product and chain rules, derivative of sine) and boundedness of sine to evaluate $f'(0)$. Claim: if $f$ is differentiable everywhere, then $f'$ is continuous. The function $f(x)=x^2\\sin(1/x)$ for $x\\ne0$, with $f(0)=0$, refutes it. It is differentiable everywhere, with $f'(0)=0$, but for $x\\ne0$, $f'(x)=2x\\sin(1/x)-\\cos(1/x)$, and the cosine term oscillates between $-1$ and $1$ near $0$, so $f'$ has no limit at $0$ and is discontinuous there. The example is a standard boundary marker: differentiability controls $f$, not the regularity of $f'$.",
           "sourceRefs": [
             {
-              "synthesis": "standard differentiable-with-discontinuous-derivative example"
+              "synthesis": "standard differentiable-with-discontinuous-derivative example; assumes standard differentiation rules and boundedness of sine, as flagged in the text"
             }
           ]
         },
@@ -2115,10 +2115,10 @@
           "type": "theorem",
           "title": "Sharpness without attainment: the sine bound",
           "text": "For all real $x$, $|\\sin x|\\le|x|$, and the constant $1$ is best possible even though equality for nonzero $x$ never occurs.",
-          "proof": "Using calculus, which is optional here since the inequality may be taken as known until derivatives are familiar: for $x\\ge0$, the function $x-\\sin x$ has derivative $1-\\cos x\\ge0$ and value $0$ at $0$, so $\\sin x\\le x$; also $x+\\sin x$ has derivative $1+\\cos x\\ge0$ and value $0$ at $0$, so $-x\\le\\sin x$. Together these give $|\\sin x|\\le x$ for $x\\ge0$, and the case $x<0$ follows by oddness of sine. The inequality is strict for nonzero $x$: for $x>0$, $x-\\sin x$ is strictly increasing on $[0,\\min(x,2\\pi)]$ because its derivative $1-\\cos t$ is positive on $(0,2\\pi)$, and nondecreasing thereafter, so $x-\\sin x>0$; similarly $x+\\sin x$ is strictly increasing on $[0,\\min(x,\\pi)]$ because its derivative $1+\\cos t$ is positive on $(0,\\pi)$, and nondecreasing thereafter, so $-x<\\sin x$. Hence $|\\sin x|<|x|$ for $x\\ne0$, and equality holds only at $x=0$. For sharpness, $|\\sin x|/|x|\\to1$ as $x\\to0$, so for any constant $c<1$ there are small nonzero $x$ with $|\\sin x|>c|x|$. No attaining instance is needed: a sequence of near-equality cases approaching the boundary certifies that the constant cannot be reduced. Sharpness is about the best constant, not about attainment; equality at $x=0$ alone would certify nothing, as the weaker bound $|\\sin x|\\le2|x|$ shows.",
+          "proof": "Using calculus, which is optional here since the inequality may be taken as known until derivatives are familiar — the assumed external facts are the derivatives of sine and cosine and the limit $|\\sin x|/|x|\\to1$ as $x\\to0$: for $x\\ge0$, the function $x-\\sin x$ has derivative $1-\\cos x\\ge0$ and value $0$ at $0$, so $\\sin x\\le x$; also $x+\\sin x$ has derivative $1+\\cos x\\ge0$ and value $0$ at $0$, so $-x\\le\\sin x$. Together these give $|\\sin x|\\le x$ for $x\\ge0$, and the case $x<0$ follows by oddness of sine. The inequality is strict for nonzero $x$: for $x>0$, $x-\\sin x$ is strictly increasing on $[0,\\min(x,2\\pi)]$ because its derivative $1-\\cos t$ is positive on $(0,2\\pi)$, and nondecreasing thereafter, so $x-\\sin x>0$; similarly $x+\\sin x$ is strictly increasing on $[0,\\min(x,\\pi)]$ because its derivative $1+\\cos t$ is positive on $(0,\\pi)$, and nondecreasing thereafter, so $-x<\\sin x$. Hence $|\\sin x|<|x|$ for $x\\ne0$, and equality holds only at $x=0$. For sharpness, $|\\sin x|/|x|\\to1$ as $x\\to0$, so for any constant $c<1$ there are small nonzero $x$ with $|\\sin x|>c|x|$. No attaining instance is needed: a sequence of near-equality cases approaching the boundary certifies that the constant cannot be reduced. Sharpness is about the best constant, not about attainment; equality at $x=0$ alone would certify nothing, as the weaker bound $|\\sin x|\\le2|x|$ shows.",
           "sourceRefs": [
             {
-              "synthesis": "sine bound and asymptotic sharpness"
+              "synthesis": "sine bound and asymptotic sharpness; assumes derivatives of sine and cosine and the limit |sin x|/|x| -> 1 as x -> 0, as flagged in the proof"
             }
           ]
         },
@@ -2328,7 +2328,7 @@
             "Determines the exact solution set, including boundary points",
             "Distinguishes refuting the claim from repairing it"
           ],
-          "solution": "The claim is false: at $x=\\frac{1}{2}$, $x^2=\\frac{1}{4}<\\frac{1}{2}=x$. Corrected claim: if $x>1$ then $x^2>x$, since $x^2-x=x(x-1)$ is a product of positive numbers. In full, $x^2>x$ exactly when $x(x-1)>0$, which holds for $x<0$ or $x>1$; equality holds at $x=0$ and $x=1$, and the reverse inequality holds for $0<x<1$. The counterexample located the boundary, and the factorization mapped the whole truth set.",
+          "solution": "The claim is false: at $x=\\frac{1}{2}$, $x^2=\\frac{1}{4}<\\frac{1}{2}=x$. Corrected claim: if $x>1$ then $x^2>x$, since $x^2-x=x(x-1)$ is a product of positive numbers. In full, $x^2>x$ exactly when $x(x-1)>0$, which holds for $x<0$ or $x>1$; equality holds at $x=0$ and $x=1$, and the reverse inequality holds for $0<x<1$. The counterexample at $x=\\frac{1}{2}$ lies strictly inside the failure interval $(0,1)$; the boundary points $0$ and $1$, where equality holds, come from the factorization, which maps the whole truth set.",
           "sourceRefs": [
             {
               "synthesis": "original disprove-and-repair exercise"
@@ -2340,7 +2340,7 @@
           "prompt": "Prove that for nonnegative $a,b$, $(a+b)^2\\le2(a^2+b^2)$, and prove the constant $2$ is best possible. Then show the hypothesis that $a,b$ are nonnegative is in fact unnecessary.",
           "rubric": [
             "Proves the inequality by rearranging to a square or equivalent",
-            "Certifies sharpness with an equality instance",
+            "Certifies sharpness with a nonzero equality instance (such as $a=b=1$), not merely the trivial case $a=b=0$",
             "Tests dropping nonnegativity rather than assuming it is needed",
             "States clearly which hypotheses are necessary and which are not"
           ],
@@ -2465,7 +2465,7 @@
         {
           "type": "example",
           "title": "Formalizing the converse: even numbers have even squares",
-          "text": "Earlier in this section we proved in prose, via the contrapositive, that if $n^2$ is even then $n$ is even. The formal version below proves the converse direction, if $n$ is even then $n^2$ is even, directly; keeping the two directions distinct is exactly the statement-fidelity discipline of this unit. Assuming import Mathlib at the top of the file: theorem even_sq {n : Nat} (h : Even n) : Even (n ^ 2) := by obtain ⟨k, hk⟩ := h; use 2 * k ^ 2; rw [hk]; ring. The obtain tactic unpacks the definition of Even, giving $n=k+k$; use supplies the witness for the existential goal; rw rewrites with the hypothesis; ring closes the resulting algebra identity. Each prose move in this converse proof, unpack, witness, compute, has a tactic counterpart; it does not formalize the earlier contrapositive argument, and the distinction is the point.",
+          "text": "Earlier in this section we proved in prose, via the contrapositive, that for an integer $n$, if $n^2$ is even then $n$ is even. The formal version below differs from that statement in two ways, not one: it proves the converse direction, if $n$ is even then $n^2$ is even, and it restricts the domain from integers to natural numbers (`Nat`). It is proved directly; keeping both the direction and the domain distinct is exactly the statement-fidelity discipline of this unit. Assuming import Mathlib at the top of the file: theorem even_sq {n : Nat} (h : Even n) : Even (n ^ 2) := by obtain ⟨k, hk⟩ := h; use 2 * k ^ 2; rw [hk]; ring. The obtain tactic unpacks the definition of Even, giving $n=k+k$; use supplies the witness for the existential goal; rw rewrites with the hypothesis; ring closes the resulting algebra identity. Each prose move in this converse proof, unpack, witness, compute, has a tactic counterpart; it does not formalize the earlier contrapositive argument, and the distinction is the point.",
           "sourceRefs": [
             {
               "source": "theorem-proving-in-lean-4",
@@ -2538,7 +2538,7 @@
               "locator": "ch. 4"
             },
             {
-              "synthesis": "formalization gap examples, including the Lean core Nat subtraction and division-by-zero conventions, original exposition"
+              "synthesis": "formalization gap examples, original exposition; the Nat conventions stated are Lean core definitions — Nat subtraction truncates at zero and Nat division by zero is defined to be zero — not conventions of the quantifier chapter cited for the existential-versus-universal point"
             }
           ]
         },
@@ -2726,7 +2726,7 @@
           "explanation": "Nat subtraction is defined to truncate: a - b is 0 when b exceeds a. Proofs about it do not transfer automatically to integer subtraction.",
           "sourceRefs": [
             {
-              "synthesis": "Lean core Nat subtraction convention (truncation at zero), original exposition"
+              "synthesis": "Lean core definition of Nat subtraction (truncation at zero: a - b = 0 when b exceeds a), original exposition"
             }
           ]
         },
@@ -2776,7 +2776,8 @@
             "Unpacks both Odd hypotheses into witnesses",
             "Supplies an explicit witness for the Even goal",
             "Closes the algebra with ring or equivalent rewriting",
-            "Contains no sorry and does not change the statement"
+            "Contains no sorry and does not change the statement",
+            "States what Odd and Even unfold to and explains why the supplied witness works"
           ],
           "solution": "Odd m means m = 2k + 1 for some k, and Even x means x = r + r for some r (equivalently x = 2r up to the library's formulation). One completion:\n```lean\ntheorem sum_odd {m n : Nat} (hm : Odd m) (hn : Odd n) :\n    Even (m + n) := by\n  obtain ⟨a, ha⟩ := hm\n  obtain ⟨b, hb⟩ := hn\n  use a + b + 1\n  rw [ha, hb]\n  ring\n```\nWith m = 2a + 1 and n = 2b + 1, the sum is 2(a + b + 1), so a + b + 1 is the required witness and ring verifies the identity after rewriting.",
           "sourceRefs": [

@@ -28,12 +28,21 @@ the 17-section plan; later waves add content files only.
 - Text carries `$...$` / `$$...$$` TeX, rendered server-side by
   KaTeX (`htmlAndMathml`, strict — unsupported commands fail the
   gate, never raw TeX to readers). Display math scrolls in place
-  at phone widths.
+  at phone widths. Every reader-facing text field routes through
+  the renderer (titles, blurbs, entry first sentences, block
+  titles, captions, source notes, code notes); metadata flattens
+  TeX to plain text. Model solutions may carry fenced
+  ```` ```lang ```` code or an unfenced `Model code:` block —
+  both render as code blocks with indentation preserved, plus
+  inline `` `code` `` / `**bold**` / simple lists in prose.
 - Diagrams are computed from data in code
   (`src/components/Math/MathDiagram.tsx`): `plot` (fn/points),
   `geometry` (points/segments), `tree` (root/children), `table`
-  (headers/rows), `flow` (nodes/edges). Unknown shapes fail the
-  gate. The plot `fn` grammar is arithmetic over `x` with
+  (headers/rows), `flow` (nodes/edges). Plot `annotations`
+  (`{type: "open-circle", x, y, label}`) draw a hollow marker +
+  label at data coordinates (e.g. a hole). Unknown shapes fail
+  the gate. Diagrams keep a minimum rendered width and scroll
+  inside their box at phone widths so labels stay legible. The plot `fn` grammar is arithmetic over `x` with
   `exp/log/ln/sqrt/sin/cos/tan/abs`, `pi`, `e` — no eval.
 
 ## Progress and auth

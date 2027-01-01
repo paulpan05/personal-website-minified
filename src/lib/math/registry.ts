@@ -213,7 +213,7 @@ export const MATH_GLOBAL_PATHS: MathGlobalPath[] = [
     id: 'engineer-ml',
     label: 'Engineer / ML',
     blurb:
-      'For engineers: linear algebra and probability first, then statistics, optimization, numerical methods, and information theory as they land.',
+      'For engineers: linear algebra and probability first; statistics, optimization, numerical methods, and information theory join as those sections land.',
     sectionIds: [
       'linear-algebra',
       'probability',
@@ -227,7 +227,7 @@ export const MATH_GLOBAL_PATHS: MathGlobalPath[] = [
     id: 'pure',
     label: 'Pure',
     blurb:
-      'For pure mathematics: foundations, algebra, analysis, topology, and number theory.',
+      'For pure mathematics: foundations today; algebra, analysis, topology, and number theory join as those sections land.',
     sectionIds: [
       'foundations',
       'abstract-algebra',
@@ -241,7 +241,7 @@ export const MATH_GLOBAL_PATHS: MathGlobalPath[] = [
     id: 'applied',
     label: 'Applied',
     blurb:
-      'For applied work: differential equations and dynamics, numerical methods, optimization, and stochastic processes.',
+      'For applied work: multivariable calculus today; differential equations and dynamics, numerical methods, optimization, and stochastic processes join as those sections land.',
     sectionIds: [
       'calculus-2',
       'ode-dynamics',
@@ -256,4 +256,26 @@ export function mathPathSections(path: MathGlobalPath): MathSection[] {
   return path.sectionIds
     .map((id) => findMathSection(id))
     .filter((s): s is MathSection => Boolean(s))
+}
+
+/**
+ * Sections outside a path that its units depend on (prereq units
+ * living in other sections), in section order. Derived from the
+ * registry so hub path cards disclose outside prerequisites
+ * instead of implying the listed sections are self-contained.
+ */
+export function mathPathPrerequisiteSections(
+  path: MathGlobalPath,
+): MathSection[] {
+  const inPath = new Set(mathPathSections(path).map((s) => s.id))
+  const needed = new Set<string>()
+  for (const section of mathPathSections(path)) {
+    for (const unit of section.units) {
+      for (const prereq of unit.prereqs) {
+        const loc = findMathUnitAnywhere(prereq)
+        if (loc && !inPath.has(loc.section.id)) needed.add(loc.section.id)
+      }
+    }
+  }
+  return MATH_SECTIONS.filter((s) => needed.has(s.id))
 }

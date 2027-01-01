@@ -73,7 +73,7 @@ export function validateDiagramData(
   const errors: string[] = []
   switch (kind as MathDiagramKind) {
     case 'plot': {
-      const extra = extraKeys(data, ['fn', 'points', 'xMin', 'xMax'])
+      const extra = extraKeys(data, ['fn', 'points', 'xMin', 'xMax', 'annotations'])
       if (extra.length) errors.push(`plot: unknown keys ${extra.join(',')}`)
       if (data.fn === undefined && data.points === undefined) {
         errors.push('plot: needs fn and/or points')
@@ -109,6 +109,43 @@ export function validateDiagramData(
         data.xMin >= data.xMax
       ) {
         errors.push('plot: xMin must be < xMax')
+      }
+      if (data.annotations !== undefined) {
+        if (!Array.isArray(data.annotations)) {
+          errors.push('plot: annotations must be an array')
+        } else {
+          data.annotations.forEach((annotation, i) => {
+            if (!isRecord(annotation)) {
+              errors.push(`plot: annotations[${i}] must be an object`)
+              return
+            }
+            const extraAnnotation = extraKeys(annotation, [
+              'type',
+              'x',
+              'y',
+              'label',
+            ])
+            if (extraAnnotation.length) {
+              errors.push(
+                `plot: annotations[${i}] unknown keys ${extraAnnotation.join(',')}`,
+              )
+            }
+            if (annotation.type !== 'open-circle') {
+              errors.push(
+                `plot: annotations[${i}] type must be "open-circle"`,
+              )
+            }
+            if (!isFiniteNumber(annotation.x) || !isFiniteNumber(annotation.y)) {
+              errors.push(`plot: annotations[${i}] needs finite x and y`)
+            }
+            if (
+              annotation.label !== undefined &&
+              typeof annotation.label !== 'string'
+            ) {
+              errors.push(`plot: annotations[${i}] label must be a string`)
+            }
+          })
+        }
       }
       break
     }
@@ -351,4 +388,24 @@ export function compilePlotFn(source: string): (x: number) => number {
     throw new Error(`trailing input at ${pos}: "${source.slice(pos)}"`)
   }
   return fn
+}
+
+/**
+ * Axis tick label for a value on a grid with the given step.
+ * Decimals derive from the step so small-scale axes keep their
+ * digits, and a value that rounds to zero at that precision
+ * labels as "0" — never a floating-point artifact like 2.2e-15
+ * or "-0".
+ */
+export function formatTick(value: number, step: number): string {
+  if (!Number.isFinite(value)) return ''
+  const magnitude = Math.abs(step)
+  const decimals =
+    magnitude > 0
+      ? Math.max(0, Math.min(6, Math.ceil(-Math.log10(magnitude)) + 2))
+      : 2
+  const rounded = Number(value.toFixed(decimals))
+  if (rounded === 0) return '0'
+  if (Math.abs(rounded) >= 10000) return rounded.toPrecision(3)
+  return String(rounded)
 }

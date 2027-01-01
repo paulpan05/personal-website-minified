@@ -36,11 +36,12 @@ export async function generateMetadata(): Promise<Metadata> {
     title: `Privacy Policy · ${app}`,
     description,
     alternates: { canonical: '/privacy' },
-    // Cooking is public-but-noindex as a surface; its privacy page
-    // follows the same signal. Other surfaces: privacy stays
-    // indexable (public policy linked from sign-in/Google consent).
+    // Cooking and Math are public-but-noindex surfaces; their
+    // privacy pages follow the same signal as their hub/units.
+    // Other surfaces: privacy stays indexable (public policy
+    // linked from sign-in/Google consent).
     robots:
-      surface === 'cooking' || surface === 'history'
+      surface === 'cooking' || surface === 'history' || surface === 'math'
         ? { index: false, follow: false }
         : { index: true, follow: true },
     ...socialMetadata({
