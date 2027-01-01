@@ -1,11 +1,13 @@
 import type { Metadata } from 'next'
 import { Suspense } from 'react'
 import { notFound } from 'next/navigation'
+import { BiologyUnitPage } from '@/components/Biology/BiologyApp'
 import { EtchLesson } from '@/components/Etch/EtchApp'
+import { biologyUnit } from '@/lib/biology/registry'
 import { findLesson } from '@/lib/big-ideas/tracks'
 import { headers } from 'next/headers'
 import { assertEtchHost } from '@/lib/study/host-guard'
-import { etchHomeHref, isEtchServingHost, isMathHost } from '@/lib/study/hosts'
+import { etchHomeHref, isBiologyHost, isEtchServingHost, isMathHost } from '@/lib/study/hosts'
 import { surfaceNotFoundMetadata } from '@/components/NotFound/SurfaceNotFound'
 
 export const dynamic = 'force-dynamic'
@@ -30,6 +32,14 @@ export async function generateMetadata({
     return loc
       ? mathUnitMetadata(loc.section, loc.unit)
       : surfaceNotFoundMetadata(host)
+  }
+  if (isBiologyHost(host)) {
+    const unit = biologyUnit(topic, lessonId)
+    return {
+      title: unit ? `${unit.title} · Biology` : 'Biology',
+      description: unit?.summary,
+      robots: { index: false, follow: false },
+    }
   }
   if (!isEtchServingHost(host)) return surfaceNotFoundMetadata(host)
   const lesson = findLesson(topic, lessonId)
@@ -59,6 +69,12 @@ export default async function Page({
     return (
       <MathUnitPage section={loc.section} unit={loc.unit} basePath="" />
     )
+  }
+  if (isBiologyHost(host)) {
+    // Biology unit at /<section>/<unit> on biology hosts.
+    const unit = biologyUnit(topic, lessonId)
+    if (!unit) notFound()
+    return <BiologyUnitPage base="/" unit={unit} />
   }
   await assertEtchHost()
   const lesson = findLesson(topic, lessonId)

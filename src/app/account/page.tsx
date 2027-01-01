@@ -6,6 +6,7 @@ import { headers } from 'next/headers'
 import { assertAuthHost } from '@/lib/study/host-guard'
 import {
   apologeticsHomeHref,
+  biologyBaseHref,
   etchHomeHref,
   mathHomeHref,
 } from '@/lib/study/hosts'
@@ -44,7 +45,9 @@ export default async function Page() {
             ? apologeticsHomeHref(host)
             : surface === 'math'
               ? mathHomeHref(host)
-              : '/'
+              : surface === 'biology'
+                ? biologyBaseHref(host)
+                : '/'
       }
       backLabel={
         cooking
@@ -55,7 +58,9 @@ export default async function Page() {
               ? 'Apologetics'
               : surface === 'math'
                 ? 'Math'
-                : 'Study'
+                : surface === 'biology'
+                  ? 'Biology'
+                  : 'Study'
       }
       mergePrompt={!cooking}
     >

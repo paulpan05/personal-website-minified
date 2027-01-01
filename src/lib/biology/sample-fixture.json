@@ -1,0 +1,362 @@
+{
+ "id": "sample-how-cells-use-energy",
+ "sectionId": "foundations",
+ "title": "How cells use energy (sample unit)",
+ "question": "Where does the energy for cell work come from, and how is it spent?",
+ "summary": "A sample unit that keeps the Biology platform buildable before real content lands. It sketches how cells capture energy in chemical bonds and spend it through ATP.",
+ "entry": {
+  "invitation": "Every living cell is busy. It builds, moves, and repairs itself, and all of that work costs energy.",
+  "whyItMatters": "Energy flow is the thread that ties chemistry to everything else in biology. Once you see how cells pay for work, growth, movement, and signaling all become easier to follow.",
+  "shortAnswer": "Cells do not create energy. They move it from one chemical form to another. Food molecules and sunlight carry energy stored in chemical bonds. Cells break those bonds in controlled steps and use the released energy to build a small carrier molecule called ATP. ATP is like a charged battery that the cell can spend anywhere. When a cell needs to build a protein, move a substance across its membrane, or pull on its internal skeleton, it breaks ATP back down and uses the released energy to drive that step. The spent carrier is then recharged using energy from food or light. This cycle runs constantly, because ATP is spent within seconds of being made. The key idea is coupling: an energy releasing step is linked to an energy needing step, so the total process can proceed. Heat is lost at every transfer, which is why living things must keep taking in energy from outside. Nothing here is free, and that simple fact shapes every living system."
+ },
+ "hours": 1.0,
+ "core": true,
+ "prerequisites": [],
+ "sections": [
+  {
+   "id": "mechanisms",
+   "title": "How it works",
+   "bullets": [
+    {
+     "heading": "Energy coupling",
+     "text": "Cells link energy releasing reactions to energy needing ones through shared intermediates, most often ATP. Hydrolysis of ATP to ADP and phosphate releases free energy under cellular conditions, and enzymes couple that release to otherwise unfavorable steps such as synthesis, transport against a gradient, or mechanical movement. The coupled total must still be favorable overall.",
+     "sourceRefs": [
+      {
+       "id": "campbell13",
+       "locator": "Ch. 8"
+      }
+     ],
+     "claimIds": [
+      "C01"
+     ]
+    },
+    {
+     "heading": "Redox carriers",
+     "text": "Much of cellular energy flow is electron flow. Oxidation removes electrons from a donor and reduction adds them to an acceptor, and carriers such as NADH and FADH2 shuttle electrons between pathways. Gradual, stepwise transfer lets the cell capture energy in ATP instead of losing it all as heat at once.",
+     "sourceRefs": [
+      {
+       "id": "campbell13",
+       "locator": "Ch. 9"
+      }
+     ],
+     "claimIds": [
+      "C02"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quantitative",
+   "title": "Quantitative relationships",
+   "bullets": [
+    {
+     "heading": "Free energy sign",
+     "text": "A reaction proceeds spontaneously only when its free energy change is negative under actual cellular concentrations, not just standard conditions. Cells keep ATP far above its equilibrium ratio to ADP, which is what makes ATP hydrolysis such a strong driver. The ratio, maintained by metabolism, matters as much as the molecule itself.",
+     "sourceRefs": [
+      {
+       "id": "alberts7",
+       "locator": "Ch. 2"
+      }
+     ],
+     "claimIds": [
+      "C03"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evidence-limits",
+   "title": "Evidence and limits",
+   "bullets": [
+    {
+     "heading": "What the model leaves out",
+     "text": "ATP centered diagrams simplify a crowded reality. Cells also spend GTP, ion gradients, and redox potential directly, and local concentrations near enzymes can differ from whole cell averages. The coupling picture is a reliable first model, not a complete accounting of every energy transaction in the cell.",
+     "synthesis": "Sample-unit framing of standard textbook caveats about compartmentation and alternative energy currencies.",
+     "claimIds": [
+      "C04"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "common-errors",
+   "title": "Common errors",
+   "bullets": [
+    {
+     "heading": "Bonds do not contain energy",
+     "text": "Breaking a bond costs energy; forming bonds releases it. ATP hydrolysis is favorable because the products are more stable overall, not because a single phosphate bond is packed with energy. Saying energy is stored in a bond is shorthand that misleads when taken literally.",
+     "sourceRefs": [
+      {
+       "id": "alberts7",
+       "locator": "Ch. 2"
+      }
+     ],
+     "claimIds": [
+      "C05"
+     ]
+    }
+   ]
+  }
+ ],
+ "diagrams": [
+  {
+   "id": "d1",
+   "title": "The ATP cycle",
+   "type": "cycle",
+   "caption": "Energy from food or light recharges ADP to ATP; spending ATP drives cell work and returns ADP.",
+   "nodes": [
+    {
+     "label": "Food / light",
+     "detail": "energy input"
+    },
+    {
+     "label": "ATP",
+     "detail": "charged carrier"
+    },
+    {
+     "label": "Cell work",
+     "detail": "build, move, signal"
+    },
+    {
+     "label": "ADP + phosphate",
+     "detail": "spent carrier"
+    }
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     "recharge"
+    ],
+    [
+     1,
+     2,
+     "spend"
+    ],
+    [
+     2,
+     3,
+     "hydrolysis"
+    ],
+    [
+     3,
+     0,
+     "recycle"
+    ]
+   ]
+  },
+  {
+   "id": "d2",
+   "title": "ATP level over time",
+   "type": "graph",
+   "caption": "ATP is spent and remade continuously, so its level stays roughly steady while flux is high.",
+   "nodes": [],
+   "graph": {
+    "xLabel": "time (s)",
+    "yLabel": "relative ATP level",
+    "curves": [
+     {
+      "label": "ATP level",
+      "points": [
+       [
+        0,
+        1.0
+       ],
+       [
+        1,
+        0.97
+       ],
+       [
+        2,
+        1.02
+       ],
+       [
+        3,
+        0.99
+       ],
+       [
+        4,
+        1.01
+       ],
+       [
+        5,
+        1.0
+       ]
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "cards": [
+  {
+   "id": "sample-how-cells-use-energy-c1",
+   "front": "What does energy coupling mean in a cell?",
+   "back": "An energy releasing step is linked to an energy needing step, often through ATP, so the combined process is favorable overall.",
+   "sourceRefs": [
+    {
+     "id": "campbell13",
+     "locator": "Ch. 8"
+    }
+   ],
+   "claimIds": [
+    "C01"
+   ]
+  },
+  {
+   "id": "sample-how-cells-use-energy-c2",
+   "front": "Why is ATP hydrolysis favorable?",
+   "back": "The products are more stable overall and cells keep ATP far above equilibrium with ADP; no single bond contains the energy.",
+   "sourceRefs": [
+    {
+     "id": "alberts7",
+     "locator": "Ch. 2"
+    }
+   ],
+   "claimIds": [
+    "C05"
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "sample-how-cells-use-energy-q1",
+   "question": "A cell moves a substance against its concentration gradient. What makes this possible?",
+   "options": [
+    "The gradient reverses on its own over time",
+    "ATP hydrolysis is coupled to the transport step",
+    "The membrane becomes freely permeable to it",
+    "Heat from the surroundings drives the movement"
+   ],
+   "correct": 1,
+   "explanation": "Transport against a gradient needs energy input, supplied by coupling to ATP hydrolysis.",
+   "sourceRefs": [
+    {
+     "id": "campbell13",
+     "locator": "Ch. 7"
+    }
+   ],
+   "claimIds": [
+    "C01"
+   ]
+  },
+  {
+   "id": "sample-how-cells-use-energy-q2",
+   "question": "Which statement about ATP is most accurate?",
+   "options": [
+    "Its phosphate bond contains stored energy",
+    "Cells stockpile it for hours of later use",
+    "It is spent and remade within seconds",
+    "It is the only energy currency cells use"
+   ],
+   "correct": 2,
+   "explanation": "ATP turns over rapidly; cells maintain the ATP to ADP ratio rather than stockpiling ATP.",
+   "sourceRefs": [
+    {
+     "id": "alberts7",
+     "locator": "Ch. 2"
+    }
+   ],
+   "claimIds": [
+    "C03"
+   ]
+  }
+ ],
+ "practice": {
+  "title": "Read an ATP flux sketch",
+  "prompt": "A synthetic trace shows ATP level staying near constant while oxygen consumption doubles. Explain, in a few sentences, how the level can stay steady while flux rises, and name one measurement that would test your explanation.",
+  "kind": "data",
+  "code": null,
+  "checker": null,
+  "rubric": [
+   "Distinguishes level (concentration) from flux (rate of turnover)",
+   "States that production and spending both rose to match",
+   "Names a testable measurement, such as ADP level or respiration rate"
+  ],
+  "modelOutline": [
+   "Steady level means production equals spending, not that nothing is happening",
+   "Doubled oxygen use signals doubled ATP production, matched by doubled spending",
+   "Measure ADP or phosphate turnover to confirm higher flux at steady level"
+  ]
+ },
+ "sources": [
+  {
+   "id": "campbell13",
+   "title": "Campbell Biology, 13th edition",
+   "locator": "Ch. 7-9",
+   "note": "Energy, ATP, and respiration at introductory depth."
+  },
+  {
+   "id": "alberts7",
+   "title": "Molecular Biology of the Cell, 7th edition",
+   "locator": "Ch. 2",
+   "note": "Free energy and energy coupling at molecular depth."
+  }
+ ],
+ "lecture": {
+  "short": {
+   "slides": [
+    {
+     "chapter": "The question",
+     "title": "Where does cell work get its energy?",
+     "items": [
+      [
+       "Busy cells",
+       "Building, moving, and repairing all cost energy"
+      ]
+     ],
+     "diagramId": null,
+     "narration": "Every living cell is busy. It builds new molecules, moves substances across its membrane, and repairs damage. None of that work is free. In this short lecture we follow the energy that pays for it, from food and sunlight to the small carrier molecule ATP, and we see why the cycle of spending and recharging never stops while a cell is alive."
+    },
+    {
+     "chapter": "The ATP cycle",
+     "title": "Spend, recharge, repeat",
+     "items": [
+      [
+       "ATP",
+       "Charged carrier, spent within seconds"
+      ],
+      [
+       "Coupling",
+       "Releasing steps drive needing steps"
+      ]
+     ],
+     "diagramId": "d1",
+     "narration": "Think of ATP as a charged battery the cell can spend anywhere. Breaking ATP down releases free energy, and enzymes couple that release to steps that need energy, like building a protein or pumping a substance uphill. The spent carrier, ADP, is then recharged using energy from food or light. The level of ATP stays steady because production and spending match, even though the flux through the cycle is enormous."
+    }
+   ]
+  },
+  "deep": {
+   "slides": [
+    {
+     "chapter": "The question",
+     "title": "Energy flow through a cell",
+     "items": [
+      [
+       "Busy cells",
+       "Building, moving, and repairing all cost energy"
+      ]
+     ],
+     "diagramId": null,
+     "narration": "Every living cell is busy. It builds new molecules, moves substances across its membrane, and repairs damage. None of that work is free. In this deeper lecture we follow the energy that pays for it, look at the free energy arithmetic behind ATP, and examine where the simple ATP picture stops being the whole story."
+    },
+    {
+     "chapter": "Free energy",
+     "title": "Why the ratio matters",
+     "items": [
+      [
+       "ATP to ADP ratio",
+       "Kept far above equilibrium"
+      ],
+      [
+       "Products",
+       "More stable overall, not one magic bond"
+      ]
+     ],
+     "diagramId": "d2",
+     "narration": "ATP hydrolysis is favorable because the products are more stable overall, and because metabolism keeps ATP far above its equilibrium ratio to ADP. Breaking a bond costs energy; forming the new bonds and interactions of the products releases more. That is why the shorthand about energy stored in a bond misleads. The driving force lives in the whole reaction and in the concentrations the cell works to maintain."
+    }
+   ]
+  }
+ }
+}

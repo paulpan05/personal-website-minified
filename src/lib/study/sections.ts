@@ -276,6 +276,25 @@ export const APOLOGETICS_DEF = {
 } as const
 
 /**
+ * Biology (Dec 31, 2026): separate Study-form college site on
+ * biology.* hosts, NOT a Study-hub section — like Etch/Apologetics
+ * it is absent from NAV_ENTRIES and the hub. Assessment membership
+ * lets it reuse /api/state topics/cards/quiz/practice, settings,
+ * activity, and local merge under the stable key `biology`.
+ */
+export const BIOLOGY_DEF = {
+  id: 'biology',
+  label: 'Biology',
+  navLabel: 'Biology',
+  // Biology hub is the biology.* root; sections/units live at
+  // /<section>[/<unit>] there, /biology/... on previews.
+  route: '/',
+  navGroup: 'Biology',
+  blurb:
+    'College biology from molecules to ecosystems: mechanism-first units with diagrams, flashcards, quiz, practice, and lectures.',
+} as const
+
+/**
  * Literature: separate Study-form college site on literature.*
  * hosts (owner-approved plan Dec 31 2026), NOT a Study section and
  * absent from Study nav/hub. Assessment membership reuses
@@ -291,6 +310,8 @@ export const LITERATURE_DEF = {
     'College-level literature across the world\'s traditions: close reading, form, theory, and criticism, with excerpt-first reading in named editions and translations, flashcards, quiz, practice, and lectures.',
 } as const
 
+
+/** Sections with card/quiz progress in /api/state (library has no units/plans). */
 /** Math (Wave A, Dec 31 2026): own product on math.* hosts, NOT a
  * Study-hub section; assessment membership reuses /api/state
  * topics/cards/quiz/practice/settings and local merge under the
@@ -313,6 +334,7 @@ export type AssessmentSection =
   | typeof BIG_IDEAS_DEF.id
   | typeof APOLOGETICS_DEF.id
   | typeof MATH_DEF.id
+  | typeof BIOLOGY_DEF.id
   | typeof LITERATURE_DEF.id
 
 export const ASSESSMENT_SECTIONS: AssessmentSection[] = [
@@ -322,6 +344,7 @@ export const ASSESSMENT_SECTIONS: AssessmentSection[] = [
   BIG_IDEAS_DEF.id,
   APOLOGETICS_DEF.id,
   MATH_DEF.id,
+  BIOLOGY_DEF.id,
   LITERATURE_DEF.id,
 ]
 
@@ -335,6 +358,7 @@ export function isAssessmentSection(
     value === BIG_IDEAS_DEF.id ||
     value === APOLOGETICS_DEF.id ||
     value === MATH_DEF.id ||
+    value === BIOLOGY_DEF.id ||
     value === LITERATURE_DEF.id
   )
 }

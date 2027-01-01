@@ -10,6 +10,7 @@ import { assertAuthHost } from '@/lib/study/host-guard'
 import { socialMetadata, surfaceManifest } from '@/lib/study/page-meta'
 import {
   apologeticsHomeHref,
+  biologyBaseHref,
   etchHomeHref,
   mathHomeHref,
 } from '@/lib/study/hosts'
@@ -60,7 +61,9 @@ export default async function Page({
                 ? 'Sign in to save and sync your apologetics progress. Units themselves need no account.'
                 : surface === 'math'
                   ? 'Math progress already saves in this browser signed out. Sign in to sync it across devices and hosts; you will be asked before this browser\'s progress is merged into your account. Units themselves need no account.'
-                  : 'Sign in to save and sync your progress. Studying itself needs no account.'}
+                : surface === 'biology'
+                  ? 'Sign in to save and sync your biology progress. Units themselves need no account.'
+              : 'Sign in to save and sync your progress. Studying itself needs no account.'}
         </p>
       }
       backHref={
@@ -68,6 +71,8 @@ export default async function Page({
           ? etchHomeHref(host)
           : surface === 'apologetics'
             ? apologeticsHomeHref(host)
+            : surface === 'biology'
+              ? biologyBaseHref(host)
             : '/'
       }
       backLabel={
@@ -79,7 +84,9 @@ export default async function Page({
               ? 'Apologetics'
               : surface === 'math'
                 ? 'Math'
-                : 'Study'
+              : surface === 'biology'
+                ? 'Biology'
+              : 'Study'
       }
       mergePrompt={!cooking}
     >
@@ -97,7 +104,12 @@ export default async function Page({
                     env.MATH_GOOGLE_CLIENT_ID &&
                       env.MATH_GOOGLE_CLIENT_SECRET,
                   )
-                : googleCredentialsForHost(host, env) !== null
+              : surface === 'biology'
+                ? Boolean(
+                    env.BIOLOGY_GOOGLE_CLIENT_ID &&
+                      env.BIOLOGY_GOOGLE_CLIENT_SECRET,
+                  )
+              : googleCredentialsForHost(host, env) !== null
           }
           surface={surface}
           next={next}

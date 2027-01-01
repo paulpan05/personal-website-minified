@@ -1,5 +1,6 @@
 import {
   isApologeticsHost,
+  isBiologyHost,
   isCookingHost,
   isDevServingHost,
   isEtchHost,
@@ -33,6 +34,9 @@ export interface GoogleCredentialsEnv {
   /** Math project. */
   MATH_GOOGLE_CLIENT_ID?: string
   MATH_GOOGLE_CLIENT_SECRET?: string
+  /** Biology project. */
+  BIOLOGY_GOOGLE_CLIENT_ID?: string
+  BIOLOGY_GOOGLE_CLIENT_SECRET?: string
   /** Literature project (own Google Cloud project, inert until set). */
   LITERATURE_GOOGLE_CLIENT_ID?: string
   LITERATURE_GOOGLE_CLIENT_SECRET?: string
@@ -76,6 +80,9 @@ export function googleCredentialsForHost(
   }
   if (isMathHost(host)) {
     return pair(env.MATH_GOOGLE_CLIENT_ID, env.MATH_GOOGLE_CLIENT_SECRET)
+  }
+  if (isBiologyHost(host)) {
+    return pair(env.BIOLOGY_GOOGLE_CLIENT_ID, env.BIOLOGY_GOOGLE_CLIENT_SECRET)
   }
   if (isLiteratureHost(host)) {
     return pair(

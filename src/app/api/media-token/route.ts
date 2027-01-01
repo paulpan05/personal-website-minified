@@ -1,8 +1,10 @@
 import { parseApologeticsLectureKey } from '@/lib/apologetics/lecture'
+import { parseBiologyLectureKey } from '@/lib/biology/lecture'
 import { parseLiteratureLectureKey } from '@/lib/literature/lecture'
 import { parseMathLectureKey } from '@/lib/math/lecture'
 import {
   apologeticsApiHostBlock,
+  biologyApiHostBlock,
   literatureApiHostBlock,
   mathApiHostBlock,
   studyApiHostBlock,
@@ -23,6 +25,7 @@ export const dynamic = 'force-dynamic'
  * GET /api/media-token?scope=gpu-platform:<family>:<platform>
  * GET /api/media-token?scope=apologetics:<unit>  (apologetics hosts)
  * GET /api/media-token?scope=math:<section>:<unit>  (math hosts)
+ * GET /api/media-token?scope=biology:<section>:<unit>  (biology hosts)
  *
  * Not auth-gated: signed-out users consume content; the token only
  * stops permanent hotlinking of direct media URLs. Cheap per-IP
@@ -66,6 +69,10 @@ function scopeDir(scope: string): string | null {
   }
   if (parts.length !== 3) return null
   const [kind, a, b] = parts
+  if (kind === 'biology') {
+    const parsed = parseBiologyLectureKey(a, b, 'short.mp4') ?? parseBiologyLectureKey(a, b, 'deep.mp4')
+    return parsed ? parsed.key.slice(0, parsed.key.lastIndexOf('/')) : null
+  }
   const parsed =
     kind === 'math'
       ? parseMathLectureKey(a, b, 'short.mp4')
@@ -88,6 +95,8 @@ export async function GET(request: Request): Promise<Response> {
     ? apologeticsApiHostBlock(request)
     : scope.startsWith('math:')
       ? mathApiHostBlock(request)
+    : scope.startsWith('biology:')
+      ? biologyApiHostBlock(request)
     : scope.startsWith('literature:')
       ? literatureApiHostBlock(request)
       : studyApiHostBlock(request)

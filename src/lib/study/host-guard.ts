@@ -3,6 +3,7 @@ import { notFound } from 'next/navigation'
 import {
   isApologeticsServingHost,
   isAuthServingHost,
+  isBiologyServingHost,
   isCookingServingHost,
   isDevServingHost,
   isEtchServingHost,
@@ -76,6 +77,18 @@ export function apologeticsApiHostBlock(
   request: Request,
 ): Response | null {
   return apiHostBlock(request, isApologeticsServingHost)
+}
+
+/** 404 biology pages on non-biology hosts. */
+export async function assertBiologyHost(): Promise<void> {
+  if (!isBiologyServingHost(await requestHost())) notFound()
+}
+
+/** 404 response for biology APIs on other hosts, else null. */
+export function biologyApiHostBlock(
+  request: Request,
+): Response | null {
+  return apiHostBlock(request, isBiologyServingHost)
 }
 
 /** 404 literature pages on non-literature hosts. */

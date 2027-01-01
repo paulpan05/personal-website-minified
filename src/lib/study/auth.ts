@@ -50,6 +50,11 @@ import { parentSiteForHost, surfaceForHost } from './hosts'
  *     etch hosts    ETCH_GOOGLE_CLIENT_ID + ETCH_GOOGLE_CLIENT_SECRET
  *     apologetics   APOLOGETICS_GOOGLE_CLIENT_ID +
  *                   APOLOGETICS_GOOGLE_CLIENT_SECRET
+ *     biology       BIOLOGY_GOOGLE_CLIENT_ID +
+ *                   BIOLOGY_GOOGLE_CLIENT_SECRET (own project;
+ *                   redirect URIs biology.paulpan.net and
+ *                   biology.panpaul.com /api/auth/callback/google;
+ *                   inert until that console setup exists)
  *   (dev-serving hosts — localhost, Workers previews — use the
  *   study GOOGLE_* pair, as before.) Until BOTH of a surface's
  *   secrets are set, that surface's provider and button stay off
@@ -142,6 +147,10 @@ export function getAuthEnv(): AuthEnv {
     ),
     MATH_GOOGLE_CLIENT_ID: clean(process.env.MATH_GOOGLE_CLIENT_ID),
     MATH_GOOGLE_CLIENT_SECRET: clean(process.env.MATH_GOOGLE_CLIENT_SECRET),
+    BIOLOGY_GOOGLE_CLIENT_ID: clean(process.env.BIOLOGY_GOOGLE_CLIENT_ID),
+    BIOLOGY_GOOGLE_CLIENT_SECRET: clean(
+      process.env.BIOLOGY_GOOGLE_CLIENT_SECRET,
+    ),
     LITERATURE_GOOGLE_CLIENT_ID: clean(process.env.LITERATURE_GOOGLE_CLIENT_ID),
     LITERATURE_GOOGLE_CLIENT_SECRET: clean(
       process.env.LITERATURE_GOOGLE_CLIENT_SECRET,
@@ -182,6 +191,12 @@ export function getAuthEnv(): AuthEnv {
       MATH_GOOGLE_CLIENT_SECRET:
         clean(cf.MATH_GOOGLE_CLIENT_SECRET) ??
         fromProcess.MATH_GOOGLE_CLIENT_SECRET,
+      BIOLOGY_GOOGLE_CLIENT_ID:
+        clean(cf.BIOLOGY_GOOGLE_CLIENT_ID) ??
+        fromProcess.BIOLOGY_GOOGLE_CLIENT_ID,
+      BIOLOGY_GOOGLE_CLIENT_SECRET:
+        clean(cf.BIOLOGY_GOOGLE_CLIENT_SECRET) ??
+        fromProcess.BIOLOGY_GOOGLE_CLIENT_SECRET,
       LITERATURE_GOOGLE_CLIENT_ID:
         clean(cf.LITERATURE_GOOGLE_CLIENT_ID) ??
         fromProcess.LITERATURE_GOOGLE_CLIENT_ID,
@@ -204,6 +219,8 @@ function appNameForHost(host: string): string {
         ? 'Apologetics'
         : surface === 'math'
           ? 'Math'
+        : surface === 'biology'
+          ? 'Biology'
         : surface === 'literature'
           ? 'Literature'
           : 'Study Hub'
@@ -222,6 +239,8 @@ function originForHost(host: string): string {
     h === 'apologetics.panpaul.com' ||
     h === 'math.paulpan.net' ||
     h === 'math.panpaul.com' ||
+    h === 'biology.paulpan.net' ||
+    h === 'biology.panpaul.com' ||
     h === 'literature.paulpan.net' ||
     h === 'literature.panpaul.com'
   ) {
@@ -321,6 +340,8 @@ export function createAuth(requestHeaders: Headers) {
       'https://apologetics.panpaul.com',
       'https://math.paulpan.net',
       'https://math.panpaul.com',
+      'https://biology.paulpan.net',
+      'https://biology.panpaul.com',
       'https://literature.paulpan.net',
       'https://literature.panpaul.com',
       originForHost(host),

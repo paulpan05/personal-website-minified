@@ -395,6 +395,25 @@ Workers via OpenNext. Canonical origin:
   project (`MATH_GOOGLE_*`, inert until both set). Sites Hub +
   footer domain-paired, no main-nav entry. Detail:
   `docs/math.md`.
+
+## Biology
+
+- Biology at biology.paulpan.net + biology.panpaul.com root (hub
+  `/`, section `/<section>`, unit `/<section>/<unit>` dispatched
+  by host in the `[topic]/[lesson]` segment; previews
+  `/biology...` on dev hosts); other hosts 404 those paths,
+  biology hosts 404 other apps' paths. Public signed-out, noindex,
+  sign-in only for progress; Sites Hub + footer listing
+  domain-paired, never main nav. Content is unit JSON outside the
+  repo consumed by `scripts/generate-biology-registry.mjs` into
+  generated `src/lib/biology/data.ts` + `lecture.ts` (sample
+  fixture when zero content); counts/plans/paths derive in
+  `registry.ts`. Gates: `scripts/biology-gates.mjs` (+
+  `--self-test`). Progress key `biology`, surface-scoped
+  `/api/state`; lectures private R2 `biology/<section>/<unit>/`
+  short+deep via `/api/biology-lecture/...` signed token. Google
+  SSO own project `BIOLOGY_GOOGLE_*` inert until console setup.
+  Full detail: `docs/biology.md`.
 ## Literature
 
 - Literature at literature.paulpan.net + literature.panpaul.com

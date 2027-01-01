@@ -1,6 +1,7 @@
 import type { MetadataRoute } from 'next'
 import { headers } from 'next/headers'
 import {
+  isBiologyHost,
   isCookingHost,
   isEtchHost,
   isMathHost,
@@ -22,13 +23,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   // Etch/Cooking hosts: every page intentionally noindex, so the
   // honest sitemap is empty — not the apex homepage under a
   // surface URL (Dec 30 audit).
-  if (
-    isEtchHost(host) ||
-    isCookingHost(host) ||
-    isMathHost(host) ||
-    isLiteratureHost(host)
-  )
-    return []
+  if (isEtchHost(host) || isCookingHost(host) || isMathHost(host) || isBiologyHost(host) || isLiteratureHost(host)) return []
   const { domain } = mainSiteForHost(host)
   return [{ url: `https://${domain}` }, { url: `https://${domain}/sites` }]
 }

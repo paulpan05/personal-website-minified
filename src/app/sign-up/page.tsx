@@ -9,6 +9,7 @@ import { googleCredentialsForHost } from '@/lib/study/google-credentials'
 import { assertAuthHost } from '@/lib/study/host-guard'
 import {
   apologeticsHomeHref,
+  biologyBaseHref,
   etchHomeHref,
   mathHomeHref,
 } from '@/lib/study/hosts'
@@ -53,7 +54,9 @@ export default async function Page({
             ? apologeticsHomeHref(host)
             : surface === 'math'
               ? mathHomeHref(host)
-              : '/'
+            : surface === 'biology'
+              ? biologyBaseHref(host)
+            : '/'
       }
       backLabel={
         cooking
@@ -64,7 +67,9 @@ export default async function Page({
               ? 'Apologetics'
               : surface === 'math'
                 ? 'Math'
-                : 'Study'
+              : surface === 'biology'
+                ? 'Biology'
+              : 'Study'
       }
       mergePrompt={!cooking}
     >
@@ -72,7 +77,12 @@ export default async function Page({
         <SignUpForm
           turnstileSiteKey={env.TURNSTILE_SITE_KEY ?? null}
           googleEnabled={
-            surface === 'apologetics'
+            surface === 'biology'
+              ? Boolean(
+                  env.BIOLOGY_GOOGLE_CLIENT_ID &&
+                    env.BIOLOGY_GOOGLE_CLIENT_SECRET,
+                )
+              : surface === 'apologetics'
               ? Boolean(
                   env.APOLOGETICS_GOOGLE_CLIENT_ID &&
                     env.APOLOGETICS_GOOGLE_CLIENT_SECRET,

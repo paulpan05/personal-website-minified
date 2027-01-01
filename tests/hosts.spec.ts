@@ -59,6 +59,8 @@ test("host mapping", () => {
 		writingHref: "https://writing.paulpan.net",
 		apologeticsHref: "https://apologetics.paulpan.net",
 		mathHref: "https://math.paulpan.net",
+		biologyHref: "https://biology.paulpan.net",
+		literatureHref: "https://literature.paulpan.net",
 		sitesHubHref: "https://paulpan.net/sites",
 	});
 	expect(mainSiteForHost("panpaul.com")).toEqual({
@@ -69,6 +71,8 @@ test("host mapping", () => {
 		writingHref: "https://writing.panpaul.com",
 		apologeticsHref: "https://apologetics.panpaul.com",
 		mathHref: "https://math.panpaul.com",
+		biologyHref: "https://biology.panpaul.com",
+		literatureHref: "https://literature.panpaul.com",
 		sitesHubHref: "https://panpaul.com/sites",
 	});
 	// Etch host pairing mirrors cooking.
