@@ -85,7 +85,7 @@ export function trendLabel(trend: AttemptTrend): string {
 
 /** Default target minutes by prompt kind; user-adjustable in the UI. */
 export function defaultTargetMinutes(kind: string): number {
-  return kind === 'oo' ? 30 : 45
+  return kind === 'conversation' ? 2 : kind === 'oo' ? 30 : 45
 }
 
 export interface SubmissionDetail {

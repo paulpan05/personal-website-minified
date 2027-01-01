@@ -29,6 +29,7 @@ export const TRAVEL_HOSTS = [
 	"travel.paulpan.net",
 	"travel.panpaul.com",
 ] as const;
+export const MATH_HOSTS = ["math.paulpan.net", "math.panpaul.com"] as const;
 export const MAIN_HOSTS = ["paulpan.net", "panpaul.com"] as const;
 /** Sites Hub route on both apexes: the single listing of public surfaces. */
 export const SITES_HUB_ROUTE = "/sites";
@@ -39,6 +40,7 @@ export const CANONICAL_WRITING_ORIGIN = "https://writing.paulpan.net";
 export const CANONICAL_APOLOGETICS_ORIGIN =
 	"https://apologetics.paulpan.net";
 export const CANONICAL_TRAVEL_ORIGIN = "https://travel.paulpan.net";
+export const CANONICAL_MATH_ORIGIN = "https://math.paulpan.net";
 export const CANONICAL_LITERATURE_ORIGIN = "https://literature.paulpan.net";
 
 /** Bare hostname: lowercase, port stripped. */
@@ -86,6 +88,16 @@ export function apologeticsHostForMainHost(host: string): string | null {
 	return null;
 }
 
+/** Math subdomain paired with a main host. */
+export function mathHostForMainHost(host: string): string | null {
+	const h = bareHost(host);
+	if (h === "paulpan.net" || h === "www.paulpan.net")
+		return "math.paulpan.net";
+	if (h === "panpaul.com" || h === "www.panpaul.com")
+		return "math.panpaul.com";
+	return null;
+}
+
 /** Literature subdomain paired with a main host. */
 export function literatureHostForMainHost(host: string): string | null {
 	const h = bareHost(host);
@@ -119,6 +131,8 @@ export interface MainSite {
 	writingHref: string;
 	/** Apologetics origin paired with that domain. */
 	apologeticsHref: string;
+	/** Math origin paired with that domain. */
+	mathHref: string;
 	/** Literature origin paired with that domain. */
 	literatureHref: string;
 	/** Sites Hub URL paired with that domain. */
@@ -143,7 +157,8 @@ export function mainSiteForHost(host: string): MainSite {
 		h === "writing.panpaul.com" ||
 		h === "apologetics.panpaul.com" ||
 		h === "travel.panpaul.com" ||
-			h === "literature.panpaul.com"
+		h === "math.panpaul.com" ||
+		h === "literature.panpaul.com"
 			? "panpaul.com"
 			: "paulpan.net";
 	return {
@@ -153,6 +168,7 @@ export function mainSiteForHost(host: string): MainSite {
 		etchHref: `https://etch.${domain}`,
 		writingHref: `https://writing.${domain}`,
 		apologeticsHref: `https://apologetics.${domain}`,
+		mathHref: `https://math.${domain}`,
 		literatureHref: `https://literature.${domain}`,
 		sitesHubHref: `https://${domain}${SITES_HUB_ROUTE}`,
 	};
@@ -184,6 +200,10 @@ export function isLiteratureHost(host: string): boolean {
 
 export function isTravelHost(host: string): boolean {
 	return (TRAVEL_HOSTS as readonly string[]).includes(bareHost(host));
+}
+
+export function isMathHost(host: string): boolean {
+	return (MATH_HOSTS as readonly string[]).includes(bareHost(host));
 }
 
 export interface ParentSite {
@@ -279,6 +299,18 @@ export function isApologeticsServingHost(host: string): boolean {
 }
 
 /**
+ * Hosts allowed to serve Math pages/APIs: the math subdomains,
+ * plus local dev and Workers preview aliases (preview routes live
+ * under /math/* there). Main, study, cooking, etch, writing, and
+ * apologetics hosts get 404. Code is inert until the math custom
+ * domains are added to the Worker at rollout.
+ */
+export function isMathServingHost(host: string): boolean {
+	const h = bareHost(host);
+	return isMathHost(h) || isDevServingHost(h);
+}
+
+/**
  * Hosts allowed to serve the shared auth surface (auth pages,
  * /account, /privacy, /api/auth): study, cooking, etch, and
  * apologetics subdomains, plus local dev/previews. Main hosts 404.
@@ -290,6 +322,7 @@ export function isAuthServingHost(host: string): boolean {
 		isCookingHost(h) ||
 		isEtchHost(h) ||
 		isApologeticsHost(h) ||
+		isMathHost(h) ||
 		isLiteratureHost(h) ||
 		isDevServingHost(h)
 	);
@@ -298,7 +331,8 @@ export function isAuthServingHost(host: string): boolean {
 /** Which app a host belongs to, for host-aware copy/metadata. */
 export function surfaceForHost(
 	host: string,
-): "study" | "cooking" | "etch" | "apologetics" | "literature" | null {
+): "study" | "cooking" | "etch" | "apologetics" | "math" | "literature" | null {
+	if (isMathHost(host)) return "math";
 	if (isCookingHost(host)) return "cooking";
 	if (isEtchHost(host)) return "etch";
 	if (isApologeticsHost(host)) return "apologetics";
@@ -406,4 +440,35 @@ export function literatureHomeHref(host: string): string {
 export function isTravelServingHost(host: string): boolean {
 	const h = bareHost(host);
 	return isTravelHost(h) || h === "localhost" || h === "127.0.0.1";
+}
+
+/**
+ * Math hub route on dev/preview hosts, where `/` is the personal
+ * homepage. Real hosts never serve it: math hosts have the hub at
+ * `/` and sections at `/<section>`, main/study/cooking/etch/
+ * writing/apologetics 404 it like every other Math route.
+ */
+export const MATH_PREVIEW_HOME_ROUTE = "/math";
+
+/** Where Math home links point for a request host. */
+export function mathHomeHref(host: string): string {
+	return isMathHost(host) ? "/" : MATH_PREVIEW_HOME_ROUTE;
+}
+
+/** Section link for a request host: `/<section>` on math hosts,
+ * `/math/<section>` on dev/previews. */
+export function mathSectionHref(host: string, sectionId: string): string {
+	return isMathHost(host)
+		? `/${sectionId}`
+		: `${MATH_PREVIEW_HOME_ROUTE}/${sectionId}`;
+}
+
+/** Unit link for a request host: `/<section>/<unit>` on math
+ * hosts, `/math/<section>/<unit>` on dev/previews. */
+export function mathUnitHref(
+	host: string,
+	sectionId: string,
+	unitId: string,
+): string {
+	return `${mathSectionHref(host, sectionId)}/${unitId}`;
 }

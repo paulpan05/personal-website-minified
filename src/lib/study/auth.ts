@@ -140,6 +140,8 @@ export function getAuthEnv(): AuthEnv {
     APOLOGETICS_GOOGLE_CLIENT_SECRET: clean(
       process.env.APOLOGETICS_GOOGLE_CLIENT_SECRET,
     ),
+    MATH_GOOGLE_CLIENT_ID: clean(process.env.MATH_GOOGLE_CLIENT_ID),
+    MATH_GOOGLE_CLIENT_SECRET: clean(process.env.MATH_GOOGLE_CLIENT_SECRET),
     LITERATURE_GOOGLE_CLIENT_ID: clean(process.env.LITERATURE_GOOGLE_CLIENT_ID),
     LITERATURE_GOOGLE_CLIENT_SECRET: clean(
       process.env.LITERATURE_GOOGLE_CLIENT_SECRET,
@@ -175,6 +177,11 @@ export function getAuthEnv(): AuthEnv {
       APOLOGETICS_GOOGLE_CLIENT_SECRET:
         clean(cf.APOLOGETICS_GOOGLE_CLIENT_SECRET) ??
         fromProcess.APOLOGETICS_GOOGLE_CLIENT_SECRET,
+      MATH_GOOGLE_CLIENT_ID:
+        clean(cf.MATH_GOOGLE_CLIENT_ID) ?? fromProcess.MATH_GOOGLE_CLIENT_ID,
+      MATH_GOOGLE_CLIENT_SECRET:
+        clean(cf.MATH_GOOGLE_CLIENT_SECRET) ??
+        fromProcess.MATH_GOOGLE_CLIENT_SECRET,
       LITERATURE_GOOGLE_CLIENT_ID:
         clean(cf.LITERATURE_GOOGLE_CLIENT_ID) ??
         fromProcess.LITERATURE_GOOGLE_CLIENT_ID,
@@ -195,6 +202,8 @@ function appNameForHost(host: string): string {
       ? 'Etch'
       : surface === 'apologetics'
         ? 'Apologetics'
+        : surface === 'math'
+          ? 'Math'
         : surface === 'literature'
           ? 'Literature'
           : 'Study Hub'
@@ -211,6 +220,8 @@ function originForHost(host: string): string {
     h === 'etch.panpaul.com' ||
     h === 'apologetics.paulpan.net' ||
     h === 'apologetics.panpaul.com' ||
+    h === 'math.paulpan.net' ||
+    h === 'math.panpaul.com' ||
     h === 'literature.paulpan.net' ||
     h === 'literature.panpaul.com'
   ) {
@@ -308,6 +319,8 @@ export function createAuth(requestHeaders: Headers) {
       'https://etch.panpaul.com',
       'https://apologetics.paulpan.net',
       'https://apologetics.panpaul.com',
+      'https://math.paulpan.net',
+      'https://math.panpaul.com',
       'https://literature.paulpan.net',
       'https://literature.panpaul.com',
       originForHost(host),

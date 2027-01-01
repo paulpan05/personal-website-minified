@@ -4,7 +4,9 @@ import {
   isApologeticsServingHost,
   isAuthServingHost,
   isCookingServingHost,
+  isDevServingHost,
   isEtchServingHost,
+  isMathServingHost,
   isLiteratureServingHost,
   isStudyServingHost,
   isTravelServingHost,
@@ -52,6 +54,24 @@ export async function assertApologeticsHost(): Promise<void> {
 }
 
 /** 404 response for apologetics APIs on other hosts, else null. */
+export function mathApiHostBlock(request: Request): Response | null {
+  return apiHostBlock(request, isMathServingHost)
+}
+
+/** 404 Math pages on non-math hosts. */
+export async function assertMathHost(): Promise<void> {
+  if (!isMathServingHost(await requestHost())) notFound()
+}
+
+/**
+ * 404 the /math/* preview routes except on dev/preview hosts:
+ * math hosts serve the hub at `/` and sections at `/<section>`,
+ * so /math/* there would duplicate every page.
+ */
+export async function assertMathPreviewHost(): Promise<void> {
+  if (!isDevServingHost(await requestHost())) notFound()
+}
+
 export function apologeticsApiHostBlock(
   request: Request,
 ): Response | null {
