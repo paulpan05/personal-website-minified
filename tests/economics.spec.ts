@@ -18,14 +18,23 @@ import {
 	LIVE_ECONOMICS_SECTIONS,
 	economicsSectionRoute,
 } from "../src/lib/economics/sections";
-import { ECONOMICS_COUNTS } from "../src/lib/economics/manifest";
+import { ECONOMICS_CONTENT_PIN, ECONOMICS_COUNTS } from "../src/lib/economics/manifest";
 import { citationReport } from "../src/lib/study/citations";
 import { parseLectureKey } from "../src/lib/study/lecture-logic";
 import { parseMetadataKey } from "../src/lib/study/lectures";
-import * as section01 from "../src/lib/economics/section-01";
-import * as section02 from "../src/lib/economics/section-02";
-import * as section11 from "../src/lib/economics/section-11";
-import * as section16 from "../src/lib/economics/section-16";
+// Section corpora ship as static assets (public/economics-content/),
+// loaded server-side via the ASSETS binding — never imported.
+const loadSection = (nn: string) =>
+  JSON.parse(
+    readFileSync(
+      join(process.cwd(), `public/economics-content/section-${nn}.json`),
+      "utf8",
+    ),
+  );
+const section01 = loadSection("01");
+const section02 = loadSection("02");
+const section11 = loadSection("11");
+const section16 = loadSection("16");
 
 const ORIGIN = process.env.TEST_ORIGIN ?? "http://127.0.0.1:3100";
 const LIVE_CONTENT = [section01, section02, section11, section16];
@@ -320,4 +329,16 @@ test("signed-out walk: hub, section, entry, formula, quiz persistence, phone", a
 		`${ORIGIN}/economics/mathematical-methods-microeconomic-theory?tab=cards`,
 	);
 	await expect(page.locator(".study-card-front")).toBeVisible({ timeout: 60_000 });
+});
+
+test("economics externalized pin agrees and raw corpus 404s", async ({ request }) => {
+	expect(ECONOMICS_CONTENT_PIN.counts.units).toBe(
+		Object.values(ECONOMICS_COUNTS).reduce((n, c) => n + c.units, 0),
+	);
+	const raw = await request.get(`${ORIGIN}/economics-content/section-01.json`);
+	expect(raw.status()).toBe(404);
+	const rawRubrics = await request.get(
+		`${ORIGIN}/economics-content/section-01-rubrics.json`,
+	);
+	expect(rawRubrics.status()).toBe(404);
 });

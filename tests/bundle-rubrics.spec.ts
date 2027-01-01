@@ -14,10 +14,16 @@ import { loadHistoryRubrics } from "../src/lib/history/rubrics";
 import { loadLiteratureRubrics } from "../src/lib/literature/content";
 import { loadArtRubrics } from "../src/lib/art/rubrics";
 import { loadPhysicsRubrics } from "../src/lib/physics/rubrics";
-import { RUBRICS as ECON_MICRO_RUBRICS } from "../src/lib/economics/section-01-rubrics";
-import { RUBRICS as ECON_MACRO_RUBRICS } from "../src/lib/economics/section-02-rubrics";
-import { RUBRICS as ECON_MONEY_RUBRICS } from "../src/lib/economics/section-11-rubrics";
-import { RUBRICS as ECON_PERSONAL_RUBRICS } from "../src/lib/economics/section-16-rubrics";
+import { readFileSync } from "node:fs";
+import { join } from "node:path";
+// Economics rubrics ship as static assets; read them directly.
+const econRubrics = (nn: string): PromptRubric[] =>
+  JSON.parse(
+    readFileSync(
+      join(process.cwd(), `public/economics-content/section-${nn}-rubrics.json`),
+      "utf8",
+    ),
+  ).RUBRICS;
 import type { PromptRubric } from "../src/lib/study/types";
 
 /**
@@ -43,10 +49,10 @@ const FULL: Record<string, PromptRubric[] | (() => Promise<PromptRubric[]>)> = {
   literature: loadLiteratureRubrics,
   art: loadArtRubrics,
   physics: loadPhysicsRubrics,
-  "econ-micro-theory": ECON_MICRO_RUBRICS,
-  "econ-macroeconomics": ECON_MACRO_RUBRICS,
-  "econ-money-banking": ECON_MONEY_RUBRICS,
-  "econ-personal-finance": ECON_PERSONAL_RUBRICS,
+  "econ-micro-theory": econRubrics("01"),
+  "econ-macroeconomics": econRubrics("02"),
+  "econ-money-banking": econRubrics("11"),
+  "econ-personal-finance": econRubrics("16"),
 };
 
 test("rubric scoring projection matches content rubrics", async () => {

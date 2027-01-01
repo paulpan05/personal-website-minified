@@ -1,6 +1,5 @@
 'use client'
 
-import { useEffect, useState } from 'react'
 import StudySection, {
   type SectionContext,
 } from '@/components/Study/StudySection'
@@ -32,62 +31,14 @@ export interface EconomicsSectionContent {
   PRACTICE: PracticePrompt[]
 }
 
-/**
- * Per-section content modules, dynamically imported so a section
- * page bundles only its own units/cards/quiz (plus KaTeX), never
- * another section's. Adding a wave = convert its sections and add
- * the loaders here.
- */
-const CONTENT_LOADERS: Record<
-  number,
-  () => Promise<EconomicsSectionContent>
-> = {
-  1: () => import('@/lib/economics/section-01'),
-  2: () => import('@/lib/economics/section-02'),
-  11: () => import('@/lib/economics/section-11'),
-  16: () => import('@/lib/economics/section-16'),
-}
-
-const RUBRIC_LOADERS: Record<number, () => Promise<{ RUBRICS: PromptRubric[] }>> =
-  {
-    1: () => import('@/lib/economics/section-01-rubrics'),
-    2: () => import('@/lib/economics/section-02-rubrics'),
-    11: () => import('@/lib/economics/section-11-rubrics'),
-    16: () => import('@/lib/economics/section-16-rubrics'),
-  }
-
-function useSectionContent(section: EconomicsSectionDef) {
-  const [content, setContent] = useState<EconomicsSectionContent | null>(null)
-  const [error, setError] = useState('')
-  useEffect(() => {
-    let cancelled = false
-    const loader = CONTENT_LOADERS[section.number]
-    if (!loader) {
-      setError('This section is not available yet.')
-      return
-    }
-    loader()
-      .then((loaded) => {
-        if (!cancelled) setContent(loaded)
-      })
-      .catch(() => {
-        if (!cancelled) setError('Section content failed to load.')
-      })
-    return () => {
-      cancelled = true
-    }
-  }, [section.number])
-  return { content, error }
-}
-
 export default function EconomicsSection({
   section,
+  content,
 }: {
   section: EconomicsSectionDef
+  /** Server-loaded from public/economics-content/ (unit-data.ts). */
+  content: EconomicsSectionContent
 }) {
-  const { content, error } = useSectionContent(section)
-  if (error) return <p role="alert">{error}</p>
-  if (!content) return <p className="study-loading">Loading section…</p>
   const { SOURCES, UNITS, CARDS, QUIZ, PRACTICE } = content
   const citationLabels = Object.fromEntries(
     SOURCES.map((source) => [source.id, source.shortLabel]),
@@ -190,29 +141,14 @@ function Practice({
 export function EconomicsProblem({
   section,
   promptId,
+  content,
+  rubrics,
 }: {
   section: EconomicsSectionDef
   promptId: string
+  content: EconomicsSectionContent
+  rubrics: PromptRubric[]
 }) {
-  const { content, error } = useSectionContent(section)
-  const [rubrics, setRubrics] = useState<PromptRubric[] | null>(null)
-  useEffect(() => {
-    let cancelled = false
-    RUBRIC_LOADERS[section.number]?.()
-      .then((loaded) => {
-        if (!cancelled) setRubrics(loaded.RUBRICS)
-      })
-      .catch(() => {
-        if (!cancelled) setRubrics([])
-      })
-    return () => {
-      cancelled = true
-    }
-  }, [section.number])
-  if (error) return <p role="alert">{error}</p>
-  if (!content || !rubrics) {
-    return <p className="study-loading">Loading practice prompt…</p>
-  }
   return (
     <RubricProblemPage
       rubrics={rubrics}

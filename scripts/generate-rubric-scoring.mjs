@@ -85,16 +85,16 @@ const SOURCES = {
   literature: ['literature/content.ts', 'loadLiteratureRubrics'],
   art: ['art/rubrics.ts', 'loadArtRubrics'],
   physics: ['physics/rubrics.ts', 'loadPhysicsRubrics'],
-  'econ-micro-theory': ['economics/section-01-rubrics.ts', 'RUBRICS'],
-  'econ-macroeconomics': ['economics/section-02-rubrics.ts', 'RUBRICS'],
-  'econ-money-banking': ['economics/section-11-rubrics.ts', 'RUBRICS'],
-  'econ-personal-finance': ['economics/section-16-rubrics.ts', 'RUBRICS'],
+  'econ-micro-theory': ['economics/unit-data.ts', 'loadEconomicsRubrics', 1],
+  'econ-macroeconomics': ['economics/unit-data.ts', 'loadEconomicsRubrics', 2],
+  'econ-money-banking': ['economics/unit-data.ts', 'loadEconomicsRubrics', 11],
+  'econ-personal-finance': ['economics/unit-data.ts', 'loadEconomicsRubrics', 16],
 }
 
 const scoring = {}
-for (const [section, [path, name]] of Object.entries(SOURCES)) {
+for (const [section, [path, name, arg]] of Object.entries(SOURCES)) {
   const exported = (await lib(path))[name]
-  const rubrics = typeof exported === 'function' ? await exported() : exported
+  const rubrics = typeof exported === 'function' ? await exported(arg) : exported
   if (!Array.isArray(rubrics)) throw new Error(`${path}: ${name} not an array`)
   scoring[section] = rubrics.map((r) => ({
     promptId: r.promptId,
