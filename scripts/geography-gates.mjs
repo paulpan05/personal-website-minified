@@ -149,6 +149,22 @@ export function contestedErrors(opts = {}) {
       errors.push(`contested registry: claim line ${line.id} missing label/note/keywords`)
     }
   }
+  for (const entry of registry.fillOverrides ?? []) {
+    if (!Array.isArray(entry.points) || entry.points.length < 3) {
+      errors.push(`contested registry: fill override ${entry.id} needs >=3 points`)
+    }
+    for (const [lon, lat] of entry.points ?? []) {
+      if (!(lon >= -180 && lon <= 180 && lat >= -90 && lat <= 90)) {
+        errors.push(`contested registry: fill override ${entry.id} point out of range ${lon},${lat}`)
+      }
+    }
+    if (!names.has(entry.fillFrom) || !names.has(entry.neverFrom) || entry.fillFrom === entry.neverFrom) {
+      errors.push(`contested registry: fill override ${entry.id} fillFrom/neverFrom must be distinct basemap names`)
+    }
+    if (!entry.label || !entry.note || !(entry.keywords?.length > 0)) {
+      errors.push(`contested registry: fill override ${entry.id} missing label/note/keywords`)
+    }
+  }
   return errors
 }
 
@@ -452,22 +468,54 @@ export function validateSections(sections, opts = {}) {
   }
 
   // Quiz cueing: correct answer must not be guessable by length
-  // or position.
+  // or position. Definitions (build/whole-set-validation.md):
+  // length = characters of the option string as stored;
+  // uniqueLongest = items where SOME option is uniquely longest;
+  // keyUniqueLongest = subset where that option is the key.
+  // quizLongestShare uses ALL items as denominator;
+  // quizLongestConditionalShare uses uniqueLongest items only
+  // (chance = 25% for 4 options). Never report one as the other.
   if (quizItems.length >= 20) {
     let longest = 0
+    let uniqueLongest = 0
+    let tiedLongest = 0
+    let keyTiedLongest = 0
+    let uniqueShortest = 0
+    let keyUniqueShortest = 0
     const positions = new Map()
     for (const q of quizItems) {
       const answer = q.answerIndex ?? q.answer
-      const lengths = q.options.map((o) => String(o).length)
-      if (lengths[answer] === Math.max(...lengths) && lengths.filter((l) => l === lengths[answer]).length === 1) {
-        longest += 1
+      const lengths = q.options.map((o) => [...String(o)].length)
+      const max = Math.max(...lengths)
+      const min = Math.min(...lengths)
+      if (lengths.filter((l) => l === max).length === 1) {
+        uniqueLongest += 1
+        if (lengths[answer] === max) longest += 1
+      } else {
+        tiedLongest += 1
+        if (lengths[answer] === max) keyTiedLongest += 1
+      }
+      if (lengths.filter((l) => l === min).length === 1) {
+        uniqueShortest += 1
+        if (lengths[answer] === min) keyUniqueShortest += 1
       }
       positions.set(answer, (positions.get(answer) ?? 0) + 1)
     }
     const longestShare = longest / quizItems.length
+    const conditionalShare = uniqueLongest ? longest / uniqueLongest : 0
+    stats.quizUniqueLongest = uniqueLongest
+    stats.quizKeyUniqueLongest = longest
+    stats.quizTiedLongest = tiedLongest
+    stats.quizKeyTiedLongest = keyTiedLongest
+    stats.quizUniqueShortest = uniqueShortest
+    stats.quizKeyUniqueShortest = keyUniqueShortest
     stats.quizLongestShare = Number(longestShare.toFixed(3))
+    stats.quizLongestConditionalShare = Number(conditionalShare.toFixed(3))
     if (longestShare > 0.45) {
-      errors.push(`quiz cueing: correct answer is uniquely longest in ${(longestShare * 100).toFixed(0)}% (budget <=45%)`)
+      errors.push(`quiz cueing: correct answer is uniquely longest in ${(longestShare * 100).toFixed(0)}% of all items (budget <=45%)`)
+    }
+    if (conditionalShare > 0.35) {
+      errors.push(`quiz cueing: uniquely longest option is the key in ${(conditionalShare * 100).toFixed(0)}% of unique-longest items (chance 25%, budget <=35%)`)
     }
     const maxPosition = Math.max(...positions.values()) / quizItems.length
     stats.quizMaxPositionShare = Number(maxPosition.toFixed(3))
@@ -626,6 +674,11 @@ function selfTest() {
     registry2.claimLines[0].points = [[999, 0]]
     if (contestedErrors({ contested: registry2 }).length === 0) {
       failures.push('mutation not caught: claim line point out of range')
+    }
+    const registry3 = JSON.parse(JSON.stringify(loadContested()))
+    if (registry3.fillOverrides?.[0]) registry3.fillOverrides[0].fillFrom = 'Atlantis'
+    if (!registry3.fillOverrides?.[0] || contestedErrors({ contested: registry3 }).length === 0) {
+      failures.push('mutation not caught: fill override fillFrom not in basemap')
     }
   }
   expectFail('quiz answer out of range', (s) => { s[0].units[0].quiz[0].answerIndex = 99 })

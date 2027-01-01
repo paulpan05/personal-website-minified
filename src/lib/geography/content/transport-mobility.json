@@ -17,7 +17,7 @@
    "study": [
     {
      "heading": "Nodes, links, and network structure",
-     "body": "Representing transport as a graph strips away geography to expose structure. Nodes are terminals, junctions, ports, and stops; links carry flows of people, vehicles, or freight, each with distance, time, cost, capacity, and reliability. Two indices describe basic form. The beta index is links divided by nodes. In a simple connected planar graph, higher values indicate more links per node, but beta alone does not guarantee route choice or redundancy for a particular origin–destination pair: a bridge joining two dense subnetworks can leave every cross-network trip dependent on one link. The gamma index compares actual links with the maximum possible in a planar network, so it suits road and rail but not air networks, where links can cross freely. Structure also has shape: dendritic networks branch like trees (river systems, rural roads feeding one town), grid networks offer many alternative paths (planned street grids), and hub-and-spoke networks concentrate links through a few nodes. Shape predicts vulnerability: cut one link in a tree and whole branches are isolated, while a grid reroutes. Rodrigue treats these as the grammar underlying every modal network studied later in this section.",
+     "body": "Representing transport as a graph strips away geography to expose structure. Nodes are terminals, junctions, ports, and stops; links carry flows of people, vehicles, or freight, each with distance, time, cost, capacity, and reliability. Two indices describe basic form. The beta index is links divided by nodes. In a simple connected planar graph, higher values indicate more links per node, but beta alone does not guarantee route choice or redundancy for a particular origin–destination pair: a bridge joining two dense subnetworks can leave every cross-network trip dependent on one link. The gamma index compares actual links with the maximum possible, 3(n−2), in a simple planar graph of at least three nodes; grade-separated road and rail crossings need not be planar as drawn, and directionality, parallel links and unreachable nodes must be stated before gamma or closeness centrality is interpreted but not air networks, where links can cross freely. Structure also has shape: dendritic networks branch like trees (river systems, rural roads feeding one town), grid networks offer many alternative paths (planned street grids), and hub-and-spoke networks concentrate links through a few nodes. Shape predicts vulnerability: cut one link in a tree and whole branches are isolated, while a grid reroutes. Rodrigue treats these as the grammar underlying every modal network studied later in this section.",
      "sourceRefs": [
       "rodrigue2024"
      ],
@@ -43,7 +43,7 @@
     },
     {
      "heading": "Worked cases: networks in unequal cities",
-     "body": "In Nairobi, matatu routes radiate from the central business district, so peripheral estates may be geographically close to each other yet poorly connected without a long detour through the centre: high radial degree, low lateral accessibility. Bogotá's TransMilenio corridors raised cumulative job access along trunk lines, while areas beyond feeder reach gained little, a pattern accessibility mapping makes visible and route-kilometre totals hide. In Dhaka, walking and rickshaws serve short trips that formal network data often omit, so an index built only from mapped roads and bus routes understates real reach for the poor and overstates the gains from road widening. In each case the network representation, which modes and links are included, is itself a finding about whose movement the data system sees. Indian metropolitan cumulative-access measurement makes the same point: one 45-minute threshold gives very different job counts by mode, income and district.",
+     "body": "In Nairobi, matatu routes radiate from the central business district, so peripheral estates may be geographically close to each other yet poorly connected without a long detour through the centre: high radial degree, low lateral accessibility. Bogotá's TransMilenio corridors raised cumulative job access along trunk lines, while areas beyond feeder reach gained little, a pattern accessibility mapping makes visible and route-kilometre totals hide. In Dhaka, walking and rickshaws serve short trips that formal network data often omit, so an index built only from mapped roads and bus routes understates real reach for the poor and overstates the gains from road widening. In each case the network representation, which modes and links are included, is itself a finding about whose movement the data system sees. cumulative-access measurement in metropolitan studies makes the same point: one 45-minute threshold gives very different job counts by mode, income and district.",
      "sourceRefs": [
       "behrens2016",
       "cervero2007",
@@ -74,7 +74,7 @@
     },
     {
      "heading": "Common errors",
-     "body": "First, equating more infrastructure with more access: a motorway through a neighbourhood can raise regional mobility while severing local walking links. Second, reading centrality as importance in general, rather than the specific kind each index measures. Third, comparing accessibility scores computed with different thresholds, modes, or decay functions as if they were one quantity. Fourth, treating unmapped informal transport as absent transport, which systematically understates access in much of Africa and South and Southeast Asia. Fifth, reporting averages that hide distribution: mean access can rise while the worst-served quintile loses ground.",
+     "body": "First, equating more infrastructure with more access: a motorway through a neighbourhood can raise regional mobility while severing local walking links. Second, reading centrality as importance in general, rather than the specific kind each index measures. Third, comparing accessibility scores computed with different thresholds, modes, or decay functions as if they were one quantity. Fourth, treating unmapped informal transport as absent transport, which systematically understates access in much of Africa and South and Southeast Asia. Fifth, reporting averages that hide distribution: mean access can rise while the worst-served quintile loses ground. A motorway that speeds regional trips while blocking local footpaths imposes severance: a barrier effect on local movement from through-infrastructure.",
      "sourceRefs": [
       "geurs2004",
       "behrens2016"
@@ -184,8 +184,8 @@
      "id": "u1-accessibility-thresholds",
      "title": "Accessibility-threshold case locator: Kenya, Colombia, India and Indonesia (no access shading drawn)",
      "kind": "locator",
-     "dataSource": "Natural Earth 1:110m Admin-0 geometry (join on country name as labelled); case selection after Geurs and van Wee (2004). No OpenStreetMap-derived layer is drawn.",
-     "license": "Natural Earth public domain (base geometry); case selection from the cited sources; no indicator values are plotted. No OpenStreetMap-derived layer is drawn in this locator.",
+     "dataSource": "Natural Earth 110m Admin-0 geometry (join on country name as labelled); case selection after Geurs and van Wee (2004). No OpenStreetMap-derived layer is drawn.",
+     "license": "Natural Earth public domain (base geometry); case selection from the cited sources; no indicator values are plotted. No OpenStreetMap-derived layer is drawn in this locator; course-drawn schematic overlay (dashed claim/control lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
      "attribution": "Base geometry: Natural Earth (public domain). Case selection after Geurs and van Wee (2004) on accessibility evaluation.",
      "projection": "Equal Earth (equal-area), centred on 10°E",
      "normalization": "Locator only. Cumulative-access thresholds are defined in prose and are not encoded as country shading.",
@@ -201,7 +201,7 @@
       "geurs2004",
       "naturalearth"
      ],
-     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "altText": "Locator map highlighting Kenya, Colombia, India and Indonesia as accessibility-threshold case countries. No jobs-accessible shading is drawn.",
      "chartNote": "Locator only: job access within 45 minutes is a city/district cumulative-opportunity measure that changes with the time threshold; it does not join to country polygons, so no country shading is drawn. Highlights locate the case countries discussed in the text."
     }
@@ -269,13 +269,13 @@
      "question": "A rural road network loses its only bridge and three villages are cut off. Which property failed?",
      "options": [
       "Degree centrality of the largest town node in it",
-      "Redundancy of alternative paths in the network",
+      "Cumulative access within a time threshold",
       "Gravity decay between the villages and town",
-      "Cumulative access within a time threshold"
+      "Redundancy of alternative paths in the network"
      ],
-     "answerIndex": 1,
+     "answerIndex": 3,
      "explanation": "A tree-like network has no alternative path, so one link failure isolates whole branches.",
-     "claimRef": "nodes-links-and-network-structure",
+     "claimRef": "transport-networks-accessibility:nodes-links-and-network-structure",
      "sourceRefs": [
       "rodrigue2024"
      ],
@@ -285,13 +285,13 @@
      "question": "A small pass town carries most shortest paths between two regions. Its high score is on which measure?",
      "options": [
       "Degree count of its direct road links",
-      "Eigenvector weight of its linked towns",
       "Betweenness across shortest path routes",
+      "Eigenvector weight of its linked towns",
       "Closeness to all other nodes in the network"
      ],
-     "answerIndex": 2,
+     "answerIndex": 1,
      "explanation": "Betweenness counts shortest paths passing through a node, marking chokepoints.",
-     "claimRef": "centrality-which-nodes-matter-and-for-what",
+     "claimRef": "transport-networks-accessibility:centrality-which-nodes-matter-and-for-what",
      "mapRef": null,
      "sourceRefs": [
       "ducruet2012"
@@ -300,14 +300,14 @@
     {
      "question": "Jobs reachable in 45 minutes by bus is an example of which index family?",
      "options": [
-      "Betweenness-weighted node importance",
+      "Utility-based value of the choice set",
       "Gravity-weighted opportunity summation",
       "Cumulative-opportunity threshold count",
-      "Utility-based value of the choice set"
+      "Betweenness-weighted node importance"
      ],
      "answerIndex": 2,
      "explanation": "Counting opportunities inside a time cutoff is the cumulative-opportunity approach.",
-     "claimRef": "from-mobility-to-accessibility",
+     "claimRef": "transport-networks-accessibility:from-mobility-to-accessibility",
      "sourceRefs": [
       "geurs2004"
      ],
@@ -316,14 +316,14 @@
     {
      "question": "Two cities' access scores use 30- and 60-minute cutoffs. The comparison is flawed mainly because?",
      "options": [
-      "Modes differ, so fares cannot be compared at all",
+      "Nodes differ, so centrality cannot be computed",
       "Thresholds differ, so scores measure different things",
       "Decay rates differ, so gravity weights diverge",
-      "Nodes differ, so centrality cannot be computed"
+      "Modes differ, so fares cannot be compared at all"
      ],
      "answerIndex": 1,
      "explanation": "Scores are only comparable under identical threshold, mode, and method.",
-     "claimRef": "measuring-honestly-data-time-and-cost",
+     "claimRef": "transport-networks-accessibility:measuring-honestly-data-time-and-cost",
      "mapRef": null,
      "sourceRefs": [
       "geurs2004"
@@ -333,13 +333,13 @@
      "question": "A new motorway speeds regional trips but blocks local footpaths. Local access change is best named?",
      "options": [
       "Severance cutting nearby walking links",
-      "Distance decay steepening for all trips",
       "Hub concentration through fewer nodes",
+      "Distance decay steepening for all trips",
       "Beta index rising across the network"
      ],
      "answerIndex": 0,
      "explanation": "Severance is the barrier effect on local movement from through-infrastructure.",
-     "claimRef": "common-errors",
+     "claimRef": "transport-networks-accessibility:common-errors",
      "mapRef": null,
      "sourceRefs": [
       "rodrigue2024"
@@ -348,14 +348,14 @@
     {
      "question": "Informal routes missing from network data will bias accessibility scores in which direction?",
      "options": [
-      "Downward for car owners, upward for transit users",
       "Downward, because real links are omitted",
+      "Nowhere, because modes cancel each other",
       "Upward, because unmapped links shorten trips",
-      "Nowhere, because modes cancel each other"
+      "Downward for car owners, upward for transit users"
      ],
-     "answerIndex": 1,
+     "answerIndex": 0,
      "explanation": "Omitting operating links understates reach, especially for low-income travellers.",
-     "claimRef": "worked-cases-networks-in-unequal-cities",
+     "claimRef": "transport-networks-accessibility:worked-cases-networks-in-unequal-cities",
      "mapRef": null,
      "sourceRefs": [
       "behrens2016",
@@ -389,14 +389,14 @@
     {
      "id": "rodrigue2024",
      "citation": "Rodrigue, J.-P. (2024) The Geography of Transport Systems, 6th ed. Routledge.",
-     "locator": "Background treatment of transport networks, centrality and accessibility measurement; no chapter or page pinpoint is claimed for this background record, and dated figures rest on the data sources named with each figure.",
+     "locator": "Ch. 2 Transportation and the Spatial Structure (§2.1 The Geography of Transportation Networks); Appendix A §A.4 Transportation and Accessibility — network and accessibility concepts; dated figures rest on the data sources named with each figure.",
      "vintage": "2024"
     },
     {
      "id": "naturalearth",
-     "citation": "Natural Earth, 1:110m Admin-0 countries and cultural/physical vectors, version 5.1.2 (public domain).",
+     "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
      "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
-     "vintage": "Version 5.1.2"
+     "vintage": "Version not recorded"
     },
     {
      "id": "osm",
@@ -452,7 +452,8 @@
        ],
        "sourceRefs": [
         "rodrigue2024"
-       ]
+       ],
+       "mapRef": "u1-network-shapes"
       },
       {
        "heading": "Centrality: which nodes matter, and for what",
@@ -472,7 +473,8 @@
        "sourceRefs": [
         "hansen1959",
         "geurs2004"
-       ]
+       ],
+       "mapRef": "u1-accessibility-thresholds"
       },
       {
        "heading": "Worked cases: networks in unequal cities",
@@ -531,7 +533,8 @@
        ],
        "sourceRefs": [
         "rodrigue2024"
-       ]
+       ],
+       "mapRef": "u1-network-shapes"
       },
       {
        "heading": "Centrality: which nodes matter, and for what",
@@ -568,7 +571,8 @@
         "behrens2016",
         "cervero2007",
         "osm"
-       ]
+       ],
+       "mapRef": "u1-accessibility-thresholds"
       },
       {
        "heading": "Measuring honestly: data, time, and cost",
@@ -770,8 +774,8 @@
      "id": "u2-mode-share",
      "title": "Mode-share cases compared in prose: walking and informal transit in the low-income city (no mode-share bars plotted)",
      "kind": "locator",
-     "dataSource": "Natural Earth 1:110m Admin-0 geometry for country highlights and the Singapore point marker; mode-share cases discussed in prose, with no trip-share values plotted.",
-     "license": "Natural Earth public domain (base geometry); case selection from the cited sources; no mode-share values are plotted.",
+     "dataSource": "Natural Earth 110m Admin-0 geometry for country highlights and the Singapore point marker; mode-share cases discussed in prose, with no trip-share values plotted.",
+     "license": "Natural Earth public domain (base geometry); case selection from the cited sources; no mode-share values are plotted; course-drawn schematic overlay (dashed claim/control lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
      "attribution": "Case selection after UN-Habitat (2022) World Cities Report and Newman and Kenworthy (1999); no mode-share dataset values are reproduced.",
      "projection": "Schematic diagram — no geographic projection",
      "normalization": "Locator only: no trip shares, stacked bars or percentages are encoded; mode shares are discussed in prose with their survey definitions.",
@@ -791,16 +795,16 @@
      "pointMarkers": [
       "Singapore"
      ],
-     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "altText": "Locator highlighting Kenya, Nigeria, Philippines, Colombia and Japan, with Singapore shown by a point marker, locating the mode-share cases discussed in the text. No mode-share bars or percentages are plotted."
     },
     {
      "id": "u2-brt-informal-cities",
      "title": "BRT and informal-transit capitals: Bogotá, Curitiba, Nairobi, Lagos, Manila, Jakarta (case locator; no thematic shading drawn)",
      "kind": "locator",
-     "dataSource": "Natural Earth 1:110m Admin-0 geometry (join on country name/ISO3) with data from: Hidalgo, D. and Gutierrez, L. (2013) BRT and BHLS around the world: explosive growth, large positive impacts and many issues outstanding. Research in Transportation Economics 39(1), 8-13.; Behrens, R., McCormick, D. and Mfinanga, D. (eds) (2016) Paratransit in African Cities. Routledge.",
-     "license": "Natural Earth public domain (base geometry); case selection from the cited sources; no indicator values are plotted",
-     "attribution": "Base geometry: Natural Earth (public domain). Data: Hidalgo, D. and Gutierrez, L. (2013) BRT and BHLS around the world: explosive growth, large positive impacts and many issues outstanding. Research in Transportation Economics 39(1), 8-13.; Behrens, R., McCormick, D. and Mfinanga, D. (eds) (2016) Paratransit in African Cities. Routledge.; Natural Earth, 1:110m cultural and physical vectors (public domain).",
+     "dataSource": "Natural Earth 110m Admin-0 geometry (join on country name/ISO3) with data from: Hidalgo, D. and Gutierrez, L. (2013) BRT and BHLS around the world: explosive growth, large positive impacts and many issues outstanding. Research in Transportation Economics 39(1), 8-13.; Behrens, R., McCormick, D. and Mfinanga, D. (eds) (2016) Paratransit in African Cities. Routledge.",
+     "license": "Natural Earth public domain (base geometry); case selection from the cited sources; no indicator values are plotted; course-drawn schematic overlay (dashed claim/control lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
+     "attribution": "Base geometry: Natural Earth (public domain). Data: Hidalgo, D. and Gutierrez, L. (2013) BRT and BHLS around the world: explosive growth, large positive impacts and many issues outstanding. Research in Transportation Economics 39(1), 8-13.; Behrens, R., McCormick, D. and Mfinanga, D. (eds) (2016) Paratransit in African Cities. Routledge.; Natural Earth, 110m cultural and physical vectors (public domain).",
      "projection": "Equal Earth (equal-area), centred on 10°E",
      "normalization": "Country highlights locate the named cities’ countries; city points, routes and mode shares are not drawn.",
      "classBreaks": "Not applicable: country highlights only, no classes or proportional symbols.",
@@ -818,7 +822,7 @@
       "behrens2016",
       "naturalearth"
      ],
-     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "altText": "BRT and informal-transit capitals: Bogotá, Curitiba, Nairobi, Lagos, Manila, Jakarta. BRT pioneers and informal-transit strongholds are concentrated in Latin America, Africa, and Southeast Asia. Highlighted: Colombia, Brazil, Kenya, Nigeria, Philippines, Indonesia."
     }
    ],
@@ -884,14 +888,14 @@
     {
      "question": "A survey counts only motorized trips and reports walking at zero. The mode-share flaw is mainly?",
      "options": [
-      "Peak-hour sampling missed off-peak bus trips",
-      "Informal vehicles were counted as private motor cars",
+      "Boundaries included suburbs with high car use",
       "Walking trips and stages were excluded by design",
-      "Boundaries included suburbs with high car use"
+      "Informal vehicles were counted as private motor cars",
+      "Peak-hour sampling missed off-peak bus trips"
      ],
-     "answerIndex": 2,
+     "answerIndex": 1,
      "explanation": "Excluding walk trips and stages mechanically inflates motorized shares.",
-     "claimRef": "mode-share-counting-trips-without-fooling-yourself",
+     "claimRef": "urban-transport-brt-informal-transit:mode-share-counting-trips-without-fooling-yourself",
      "sourceRefs": [
       "rodrigue2024"
      ],
@@ -900,14 +904,14 @@
     {
      "question": "Which package qualifies as full BRT rather than a bus lane?",
      "options": [
-      "Median lanes, level boarding, off-board fares",
       "Painted lane, on-board fares, standard stops",
       "Segregated lane, cash fares, kerbside stops",
+      "Median lanes, level boarding, off-board fares",
       "Bus priority signals, larger buses, new branding"
      ],
-     "answerIndex": 0,
+     "answerIndex": 2,
      "explanation": "The rapid elements are dedicated lanes, stations, and prepaid level boarding together.",
-     "claimRef": "brt-what-the-r-requires",
+     "claimRef": "urban-transport-brt-informal-transit:brt-what-the-r-requires",
      "mapRef": null,
      "sourceRefs": [
       "hidalgo2013"
@@ -916,14 +920,14 @@
     {
      "question": "Matatu route associations matter to reformers chiefly because they?",
      "options": [
-      "Set national fuel prices for all operators",
       "Govern ranks, routes, and operator discipline",
-      "Own the vehicles that the city must purchase outright",
-      "Control the central bank lending for fleets"
+      "Control the central bank lending for fleets",
+      "Set national fuel prices for all operators",
+      "Own the vehicles that the city must purchase outright"
      ],
-     "answerIndex": 1,
+     "answerIndex": 0,
      "explanation": "Associations are the incumbent governance layer any reform must negotiate with.",
-     "claimRef": "informal-transit-the-system-that-is-already-there",
+     "claimRef": "urban-transport-brt-informal-transit:informal-transit-the-system-that-is-already-there",
      "mapRef": null,
      "sourceRefs": [
       "behrens2016"
@@ -932,14 +936,14 @@
     {
      "question": "TransJakarta's long network with weak feeders illustrates which distinction?",
      "options": [
-      "Fare level versus operating subsidy need",
+      "Vehicle capacity versus station dwell time",
       "Trunk speed versus feeder vehicle size",
       "Corridor length versus door-to-door accessibility",
-      "Vehicle capacity versus station dwell time"
+      "Fare level versus operating subsidy need"
      ],
      "answerIndex": 2,
      "explanation": "Network extent is not reach if access, feeders, and transfers are poor.",
-     "claimRef": "reading-city-cases-without-a-western-template",
+     "claimRef": "urban-transport-brt-informal-transit:reading-city-cases-without-a-western-template",
      "sourceRefs": [
       "unhabitat2022"
      ],
@@ -949,13 +953,13 @@
      "question": "Tokyo and Singapore weaken which simple claim about incomes and cars?",
      "options": [
       "Higher fuel prices always eliminate car ownership",
-      "Higher transit speeds always remove road congestion",
       "Higher densities always produce walking majorities",
+      "Higher transit speeds always remove road congestion",
       "Higher incomes always produce car-dominated travel"
      ],
      "answerIndex": 3,
      "explanation": "Priced ownership and fast transit keep car shares low at high incomes.",
-     "claimRef": "mode-share-counting-trips-without-fooling-yourself",
+     "claimRef": "urban-transport-brt-informal-transit:mode-share-counting-trips-without-fooling-yourself",
      "mapRef": null,
      "sourceRefs": [
       "newman1999"
@@ -964,14 +968,14 @@
     {
      "question": "Bogotá's TransMilenio displaced some small operators while incorporating others. The general lesson is?",
      "options": [
-      "Trunk capacity matters more than feeder integration",
+      "Compensation schemes reduce reform opposition",
       "Replacement without integration creates losers and gaps",
-      "Informal operators join formal operating companies",
-      "Compensation schemes reduce reform opposition"
+      "Trunk capacity matters more than feeder integration",
+      "Informal operators join formal operating companies"
      ],
      "answerIndex": 1,
      "explanation": "Distributional handling of incumbents decides coverage and political durability.",
-     "claimRef": "reform-encounters-replacement-integration-upgrading",
+     "claimRef": "urban-transport-brt-informal-transit:reform-encounters-replacement-integration-upgrading",
      "mapRef": null,
      "sourceRefs": [
       "salazar2013",
@@ -1005,14 +1009,14 @@
     {
      "id": "rodrigue2024",
      "citation": "Rodrigue, J.-P. (2024) The Geography of Transport Systems, 6th ed. Routledge.",
-     "locator": "Background treatment of urban transport, BRT and informal transit; no chapter or page pinpoint is claimed for this background record, and dated figures rest on the data sources named with each figure.",
+     "locator": "Ch. 2 Transportation and the Spatial Structure (§2.1 The Geography of Transportation Networks); Appendix A §A.4 Transportation and Accessibility — network and accessibility concepts; dated figures rest on the data sources named with each figure.",
      "vintage": "2024"
     },
     {
      "id": "naturalearth",
-     "citation": "Natural Earth, 1:110m Admin-0 countries and cultural/physical vectors, version 5.1.2 (public domain).",
+     "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
      "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
-     "vintage": "Version 5.1.2"
+     "vintage": "Version not recorded"
     },
     {
      "id": "worked-examples",
@@ -1070,7 +1074,8 @@
         "newman1999",
         "rodrigue2024",
         "unhabitat2022"
-       ]
+       ],
+       "mapRef": "u2-mode-share"
       },
       {
        "heading": "Informal transit: the system that is already there",
@@ -1112,7 +1117,8 @@
         "behrens2016",
         "salazar2013",
         "unhabitat2022"
-       ]
+       ],
+       "mapRef": "u2-brt-informal-cities"
       },
       {
        "heading": "Safety, labour, and the politics of the street",
@@ -1152,7 +1158,8 @@
         "newman1999",
         "rodrigue2024",
         "unhabitat2022"
-       ]
+       ],
+       "mapRef": "u2-mode-share"
       },
       {
        "heading": "Informal transit: the system that is already there",
@@ -1202,7 +1209,8 @@
         "behrens2016",
         "salazar2013",
         "unhabitat2022"
-       ]
+       ],
+       "mapRef": "u2-brt-informal-cities"
       },
       {
        "heading": "Safety, labour, and the politics of the street",
@@ -1278,7 +1286,9 @@
      "body": "China's network, built from the late 2000s, reached 47,803 km of high-speed lines in operation at 31 December 2024 in the UIC High-Speed Atlas 2025, far ahead of Spain (3,993 km), Japan (3,272 km), France (2,760 km) and Germany (1,941 km) in the same table; a comparison with the whole rest of the world needs the full country table, not these five, connecting Beijing, Shanghai, Guangzhou, Chengdu, Wuhan, and most provincial capitals. Construction drew on state land assembly, domestic manufacturing, and large-scale borrowing by the railway corporation, whose debt sustainability is debated by analysts. Stations were often built on urban edges, sometimes far from centres, weakening door-to-door advantage and spawning new districts of uneven success. Ridership is enormous in aggregate and strong on eastern corridors, thinner on some western lines built partly for regional integration. The case separates engineering delivery, which was rapid, from financial and land-use outcomes, which vary sharply by corridor.",
      "sourceRefs": [
       "rodrigue2024",
-      "worldbank2019"
+      "worldbank2019",
+      "uic2023",
+      "uic-high-speed-atlas-2025"
      ],
      "takeaway": "China separates rapid engineering delivery from financial and land-use outcomes that vary sharply by corridor, including edge-of-city station penalties."
     },
@@ -1385,7 +1395,7 @@
      "title": "High-speed rail networks in operation, end-2024 (UIC route-km; countries highlighted, lines not drawn)",
      "kind": "locator",
      "dataSource": "Natural Earth 110m Admin 0 Countries basemap for country highlights; route-kilometre totals from UIC High-Speed Atlas 2025 (lines in operation at 31 December 2024). Individual lines are not drawn.",
-     "license": "Natural Earth public domain (base geometry); UIC route-kilometre totals cited as published values with attribution",
+     "license": "Natural Earth public domain (base geometry); UIC route-kilometre totals cited as published values with attribution; course-drawn schematic overlay (dashed claim/control lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
      "attribution": "Base geometry: Natural Earth 110m Admin 0 Countries (public domain). Data: UIC High-Speed Atlas 2025, route-kilometres in operation at 31 December 2024.",
      "projection": "Equal Earth (equal-area), centred on 10°E",
      "normalization": "Route-kilometres in operation at 31 December 2024 from UIC High-Speed Atlas 2025; definitions follow UIC coverage.",
@@ -1434,7 +1444,7 @@
        "sourceRef": "uic-high-speed-atlas-2025"
       }
      ],
-     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "altText": "Locator highlighting China, Spain, Japan, France and Germany. High-speed line in operation at end-2024: China 47,803 km, Spain 3,993 km, Japan 3,272 km, France 2,760 km and Germany 1,941 km. Individual lines are not drawn.",
      "chartNote": "Locator plus chart: high-speed networks are domestic systems (Japan's corridor, China's grid, Europe's national systems), not international flows, so no flow arcs are drawn. Chart values are UIC route-kilometres in operation at end-2024: China 47,803; Spain 3,993; Japan 3,272; France 2,760; Germany 1,941."
     },
@@ -1540,14 +1550,14 @@
     {
      "question": "A 320 km/h train stops every 70 km and averages 190 km/h. Passengers experience which quantity?",
      "options": [
-      "Maximum speed on the fastest section",
-      "Design speed of the dedicated line",
       "Commercial speed including all stops",
-      "Cruising speed between the two termini"
+      "Design speed of the dedicated line",
+      "Cruising speed between the two termini",
+      "Maximum speed on the fastest section"
      ],
-     "answerIndex": 2,
+     "answerIndex": 0,
      "explanation": "Commercial speed includes stops and slow sections, and decides journey time.",
-     "claimRef": "what-counts-as-high-speed-and-why-definitions-matter",
+     "claimRef": "intercity-high-speed-rail:what-counts-as-high-speed-and-why-definitions-matter",
      "mapRef": null,
      "sourceRefs": [
       "uic2023"
@@ -1556,14 +1566,14 @@
     {
      "question": "Rail most reliably takes share from air on corridors of roughly what length?",
      "options": [
-      "Over about 1,500 km with few intermediate stops",
-      "Under about 600 km with high frequency",
+      "Over about 2,500 km with night trains",
       "Under about 100 km with many stops",
-      "Over about 2,500 km with night trains"
+      "Over about 1,500 km with few intermediate stops",
+      "Under about 600 km with high frequency"
      ],
-     "answerIndex": 1,
+     "answerIndex": 3,
      "explanation": "Short-haul, frequent services win door to door against airport overheads.",
-     "claimRef": "effects-substitution-generation-and-distribution",
+     "claimRef": "intercity-high-speed-rail:effects-substitution-generation-and-distribution",
      "mapRef": null,
      "sourceRefs": [
       "givoni2006"
@@ -1572,14 +1582,14 @@
     {
      "question": "Japan's Shinkansen amplified which pre-existing geography?",
      "options": [
-      "Dispersed small towns across mountain interiors",
       "A grid of provincial capitals at wide spacing",
       "A radial system centred on one primate capital",
+      "Dispersed small towns across mountain interiors",
       "A dense Pacific corridor of large cities"
      ],
      "answerIndex": 3,
      "explanation": "The Tokaido corridor's city chain and spacing suited high-frequency rail.",
-     "claimRef": "japan-density-punctuality-and-the-corridor-city",
+     "claimRef": "intercity-high-speed-rail:japan-density-punctuality-and-the-corridor-city",
      "sourceRefs": [
       "rodrigue2024"
      ],
@@ -1588,14 +1598,14 @@
     {
      "question": "Edge-of-city high-speed stations in China weakened which advantage?",
      "options": [
-      "State capacity in land assembly speed",
-      "Network length in national route totals",
+      "Manufacturing scale in rolling stock supply",
       "Door-to-door time against competing modes",
-      "Manufacturing scale in rolling stock supply"
+      "Network length in national route totals",
+      "State capacity in land assembly speed"
      ],
-     "answerIndex": 2,
+     "answerIndex": 1,
      "explanation": "Long access trips return part of the line-haul time saving.",
-     "claimRef": "china-state-capacity-at-continental-scale",
+     "claimRef": "intercity-high-speed-rail:china-state-capacity-at-continental-scale",
      "sourceRefs": [
       "worldbank2019"
      ],
@@ -1604,14 +1614,14 @@
     {
      "question": "Spain's extensive AVE network is debated mainly because of?",
      "options": [
+      "Low ridership per kilometre on some lines",
       "Private operation of intercity services",
-      "Mountain barriers on radial corridors",
       "Signalling incompatibility with French lines",
-      "Low ridership per kilometre on some lines"
+      "Mountain barriers on radial corridors"
      ],
-     "answerIndex": 3,
+     "answerIndex": 0,
      "explanation": "Lines to smaller cities carry thinner traffic relative to capital cost.",
-     "claimRef": "europe-one-continent-several-rail-geographies",
+     "claimRef": "intercity-high-speed-rail:europe-one-continent-several-rail-geographies",
      "mapRef": null,
      "sourceRefs": [
       "uic2023",
@@ -1628,7 +1638,7 @@
      ],
      "answerIndex": 1,
      "explanation": "Relative accessibility can worsen without any local service change.",
-     "claimRef": "effects-substitution-generation-and-distribution",
+     "claimRef": "intercity-high-speed-rail:effects-substitution-generation-and-distribution",
      "mapRef": null,
      "sourceRefs": [
       "givoni2006"
@@ -1662,14 +1672,14 @@
     {
      "id": "rodrigue2024",
      "citation": "Rodrigue, J.-P. (2024) The Geography of Transport Systems, 6th ed. Routledge.",
-     "locator": "Background treatment of high-speed rail corridors, station location and night trains; no chapter or page pinpoint is claimed for this background record, and dated figures rest on the data sources named with each figure.",
+     "locator": "Ch. 2 Transportation and the Spatial Structure (§2.1 The Geography of Transportation Networks); Appendix A §A.4 Transportation and Accessibility — network and accessibility concepts; dated figures rest on the data sources named with each figure.",
      "vintage": "2024"
     },
     {
      "id": "naturalearth",
-     "citation": "Natural Earth, 1:110m Admin-0 countries and cultural/physical vectors, version 5.1.2 (public domain).",
+     "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
      "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
-     "vintage": "Version 5.1.2"
+     "vintage": "Version not recorded"
     },
     {
      "id": "worked-examples",
@@ -1721,7 +1731,8 @@
         "givoni2006",
         "rodrigue2024",
         "uic2023"
-       ]
+       ],
+       "mapRef": "u3-station-location"
       },
       {
        "heading": "Japan: density, punctuality, and the corridor city",
@@ -1731,7 +1742,8 @@
        "sourceRefs": [
         "givoni2006",
         "rodrigue2024"
-       ]
+       ],
+       "mapRef": "u3-hsr-networks"
       },
       {
        "heading": "China: state capacity at continental scale",
@@ -1801,7 +1813,8 @@
         "givoni2006",
         "rodrigue2024",
         "uic2023"
-       ]
+       ],
+       "mapRef": "u3-station-location"
       },
       {
        "heading": "Japan: density, punctuality, and the corridor city",
@@ -1813,7 +1826,8 @@
        "sourceRefs": [
         "givoni2006",
         "rodrigue2024"
-       ]
+       ],
+       "mapRef": "u3-hsr-networks"
       },
       {
        "heading": "China: state capacity at continental scale",
@@ -2033,9 +2047,9 @@
      "id": "u4-air-hubs",
      "title": "Air-hub case locator: United Arab Emirates, Qatar, Turkey, Ethiopia, China, United States and Singapore point-marked",
      "kind": "locator",
-     "dataSource": "Natural Earth 1:110m Admin-0 geometry (join on country name/ISO3) with data from: International Civil Aviation Organization (ICAO), World of Air Transport statistics.; Rodrigue, J.-P. (2024) The Geography of Transport Systems, 6th ed. Routledge.",
-     "license": "Natural Earth public domain (base geometry); case selection from the cited sources; no indicator values are plotted",
-     "attribution": "Base geometry: Natural Earth (public domain). Data: International Civil Aviation Organization (ICAO), World of Air Transport statistics.; Rodrigue, J.-P. (2024) The Geography of Transport Systems, 6th ed. Routledge.; Natural Earth, 1:110m cultural and physical vectors (public domain).",
+     "dataSource": "Natural Earth 110m Admin-0 geometry (join on country name/ISO3) with data from: International Civil Aviation Organization (ICAO), World of Air Transport statistics.; Rodrigue, J.-P. (2024) The Geography of Transport Systems, 6th ed. Routledge.",
+     "license": "Natural Earth public domain (base geometry); case selection from the cited sources; no indicator values are plotted; course-drawn schematic overlay (dashed claim/control lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
+     "attribution": "Base geometry: Natural Earth (public domain). Data: International Civil Aviation Organization (ICAO), World of Air Transport statistics.; Rodrigue, J.-P. (2024) The Geography of Transport Systems, 6th ed. Routledge.; Natural Earth, 110m cultural and physical vectors (public domain).",
      "projection": "Equal Earth (equal-area), centred on 10°E",
      "normalization": "Country highlights and the Singapore point marker locate hub cases; airport nodes, routes and passenger volumes are not drawn.",
      "classBreaks": "Not applicable: country highlights and one point marker only, no flow widths or classes.",
@@ -2046,7 +2060,7 @@
       "Turkey",
       "Ethiopia",
       "China",
-      "United States"
+      "United States of America"
      ],
      "sourceRefs": [
       "icao2023",
@@ -2060,17 +2074,17 @@
       "Singapore",
       "Qatar"
      ],
-     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
-     "altText": "Locator highlighting the United Arab Emirates, Qatar, Turkey, Ethiopia, China and the United States, with Singapore point-marked. Airport nodes, flight routes and passenger volumes are not drawn.",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "altText": "Locator highlighting the United Arab Emirates, Qatar, Türkiye, Ethiopia, China and the United States, with Singapore point-marked. Airport nodes, flight routes and passenger volumes are not drawn.",
      "chartNote": "Locator only: hubs are nodes in a hub-and-spoke system; no origin–destination flow arcs are drawn. Highlights and the Singapore point marker locate the hub countries discussed in the text."
     },
     {
      "id": "u4-chokepoints",
      "title": "Maritime chokepoints: Malacca, Suez, Panama, Hormuz, Bab el-Mandeb (case locator; no thematic shading drawn)",
      "kind": "locator",
-     "dataSource": "Natural Earth 1:110m Admin-0 geometry (join on country name/ISO3) with data from: UNCTAD (2024) Review of Maritime Transport 2024.",
-     "license": "Natural Earth public domain (base geometry); case selection from the cited sources; no indicator values are plotted.",
-     "attribution": "Base geometry: Natural Earth (public domain). Data: UNCTAD (2024) Review of Maritime Transport 2024.; Natural Earth, 1:110m cultural and physical vectors (public domain).",
+     "dataSource": "Natural Earth 110m Admin-0 geometry (join on country name/ISO3) with data from: UNCTAD (2024) Review of Maritime Transport 2024.",
+     "license": "Natural Earth public domain (base geometry); case selection from the cited sources; no indicator values are plotted; course-drawn schematic overlay (dashed claim/control lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
+     "attribution": "Base geometry: Natural Earth (public domain). Data: UNCTAD (2024) Review of Maritime Transport 2024.; Natural Earth, 110m cultural and physical vectors (public domain).",
      "projection": "Equal Earth (equal-area), centred on 10°E",
      "normalization": "Country highlights and the Djibouti point marker locate the named passages; passage points, routes and trade shares are not drawn.",
      "classBreaks": "Not applicable: country highlights and one point marker only, no choropleth or point-symbol classes.",
@@ -2089,7 +2103,7 @@
       "unctad2024",
       "naturalearth"
      ],
-     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "altText": "Maritime chokepoints: Malacca, Suez, Panama, Hormuz and Bab el-Mandeb. Ocean trade funnels through few passages; disruption reprices freight worldwide. Highlighted: Malaysia, Indonesia, Egypt, Panama, Iran, Oman and Yemen, with Djibouti point-marked. No seaborne-share chart value is plotted.",
      "pointMarkers": [
       "Djibouti"
@@ -2159,13 +2173,13 @@
      "question": "An airline routes two spoke cities through its hub despite a longer path. The gain it seeks is?",
      "options": [
       "Avoiding weather along the direct route",
-      "Shortening distance through great-circle paths",
+      "Pooling passengers to fill aircraft profitably",
       "Escaping bilateral air-service agreements",
-      "Pooling passengers to fill aircraft profitably"
+      "Shortening distance through great-circle paths"
      ],
-     "answerIndex": 3,
+     "answerIndex": 1,
      "explanation": "Hubbing pools demand across city pairs at the cost of detours.",
-     "claimRef": "hub-and-spoke-logic-in-the-air",
+     "claimRef": "aviation-maritime-networks:hub-and-spoke-logic-in-the-air",
      "mapRef": null,
      "sourceRefs": [
       "rodrigue2024"
@@ -2174,14 +2188,14 @@
     {
      "question": "Colombo and Tanjung Pelepas grew mainly as which kind of port?",
      "options": [
-      "Load centres for large domestic hinterlands",
       "Ferry ports for regional passenger traffic",
-      "Transshipment hubs on trunk shipping routes",
-      "Bulk ports for ore and grain exports only"
+      "Bulk ports for ore and grain exports only",
+      "Load centres for large domestic hinterlands",
+      "Transshipment hubs on trunk shipping routes"
      ],
-     "answerIndex": 2,
+     "answerIndex": 3,
      "explanation": "Their growth rests on transferring boxes between trunk and feeder ships.",
-     "claimRef": "port-hierarchies-and-container-geography",
+     "claimRef": "aviation-maritime-networks:port-hierarchies-and-container-geography",
      "sourceRefs": [
       "rodrigue2010"
      ],
@@ -2190,14 +2204,14 @@
     {
      "question": "Drought restricts Panama Canal transits. The first-order global effect is?",
      "options": [
-      "Shipping lanes shift to great-circle ocean routes",
       "Freight rates and voyage times rise on affected trades",
+      "Ports worldwide lose their transshipment functions",
       "Air cargo replaces container shipping on bulk trade routes",
-      "Ports worldwide lose their transshipment functions"
+      "Shipping lanes shift to great-circle ocean routes"
      ],
-     "answerIndex": 1,
+     "answerIndex": 0,
      "explanation": "Chokepoint capacity loss reprices and reroutes trade far beyond the canal.",
-     "claimRef": "shipping-lanes-and-chokepoints",
+     "claimRef": "aviation-maritime-networks:shipping-lanes-and-chokepoints",
      "sourceRefs": [
       "unctad2024"
      ],
@@ -2206,14 +2220,14 @@
     {
      "question": "Pharmaceuticals fly while iron ore sails mainly because of?",
      "options": [
-      "Bilateral agreements covering each commodity",
       "Hub congestion at container load centres",
       "Value density and urgency of the cargo",
-      "Draft depth limits at destination ports"
+      "Draft depth limits at destination ports",
+      "Bilateral agreements covering each commodity"
      ],
-     "answerIndex": 2,
+     "answerIndex": 1,
      "explanation": "High value per kilogram and time sensitivity justify air freight cost.",
-     "claimRef": "air-cargo-and-the-value-density-divide",
+     "claimRef": "aviation-maritime-networks:air-cargo-and-the-value-density-divide",
      "mapRef": null,
      "sourceRefs": [
       "bowen2012"
@@ -2222,14 +2236,14 @@
     {
      "question": "A port's throughput doubles on transshipment alone. Local trade has?",
      "options": [
-      "Doubled, since throughput measures local cargo",
       "Risen, since shipping lines follow local demand",
+      "Doubled, since throughput measures local cargo",
       "Not necessarily changed at all",
       "Fallen, since feeders crowd out local boxes"
      ],
      "answerIndex": 2,
      "explanation": "Transshipment boxes pass through without entering the local economy.",
-     "claimRef": "common-errors",
+     "claimRef": "aviation-maritime-networks:common-errors",
      "mapRef": null,
      "sourceRefs": [
       "rodrigue2010"
@@ -2238,14 +2252,14 @@
     {
      "question": "Ethiopian Airlines' Addis Ababa hub illustrates which hub principle?",
      "options": [
+      "Cabotage rights inside foreign domestic markets",
       "Bridging position between Africa, Asia, and the Americas",
       "Low-cost point-to-point flying between secondary airports",
-      "Cabotage rights inside foreign domestic markets",
       "Largest local market in its continental region"
      ],
-     "answerIndex": 0,
+     "answerIndex": 1,
      "explanation": "Crossroads geography lets a hub pool intercontinental connecting traffic.",
-     "claimRef": "hub-and-spoke-logic-in-the-air",
+     "claimRef": "aviation-maritime-networks:hub-and-spoke-logic-in-the-air",
      "sourceRefs": [
       "icao2023",
       "rodrigue2024"
@@ -2280,14 +2294,14 @@
     {
      "id": "rodrigue2024",
      "citation": "Rodrigue, J.-P. (2024) The Geography of Transport Systems, 6th ed. Routledge.",
-     "locator": "Background treatment of aviation hubs, shipping lanes, ports and chokepoints; no chapter or page pinpoint is claimed for this background record, and dated figures rest on the data sources named with each figure.",
+     "locator": "Ch. 2 Transportation and the Spatial Structure (§2.1 The Geography of Transportation Networks); Appendix A §A.4 Transportation and Accessibility — network and accessibility concepts; dated figures rest on the data sources named with each figure.",
      "vintage": "2024"
     },
     {
      "id": "naturalearth",
-     "citation": "Natural Earth, 1:110m Admin-0 countries and cultural/physical vectors, version 5.1.2 (public domain).",
+     "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
      "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
-     "vintage": "Version 5.1.2"
+     "vintage": "Version not recorded"
     },
     {
      "id": "worked-examples",
@@ -2351,7 +2365,8 @@
         "rodrigue2024",
         "bowen2012",
         "icao2023"
-       ]
+       ],
+       "mapRef": "u4-air-hubs"
       },
       {
        "heading": "Port hierarchies and container geography",
@@ -2372,7 +2387,8 @@
        "sourceRefs": [
         "unctad2024",
         "rodrigue2024"
-       ]
+       ],
+       "mapRef": "u4-chokepoints"
       },
       {
        "heading": "Air cargo and the value-density divide",
@@ -2433,7 +2449,8 @@
         "rodrigue2024",
         "bowen2012",
         "icao2023"
-       ]
+       ],
+       "mapRef": "u4-air-hubs"
       },
       {
        "heading": "Port hierarchies and container geography",
@@ -2458,7 +2475,8 @@
        "sourceRefs": [
         "unctad2024",
         "rodrigue2024"
-       ]
+       ],
+       "mapRef": "u4-chokepoints"
       },
       {
        "heading": "Air cargo and the value-density divide",
@@ -2666,8 +2684,8 @@
      "id": "u5-corridors",
      "title": "Freight corridors (schematic routes): Mombasa Northern Corridor and China-Europe via Khorgos",
      "kind": "flow",
-     "dataSource": "Natural Earth 1:110m base; named corridor cases after Rodrigue (2024) and World Bank (2023), equal-width schematic routes with no volumes encoded",
-     "license": "Natural Earth public domain (base geometry); original schematic diagram of named routes, no volumes or indicator values plotted",
+     "dataSource": "Natural Earth 110m base; named corridor cases after Rodrigue (2024) and World Bank (2023), equal-width schematic routes with no volumes encoded",
+     "license": "Natural Earth public domain (base geometry); original schematic diagram of named routes, no volumes or indicator values plotted; course-drawn schematic overlay (dashed claim/control lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
      "attribution": "Base geometry: Natural Earth (public domain). Corridors named after Rodrigue (2024) and World Bank (2023) Connecting to Compete (Logistics Performance Index); widths do not encode volume.",
      "projection": "Equal Earth (equal-area), centred on 10°E",
      "normalization": "Equal schematic widths for named routes only: Mombasa (Kenya) to Kampala (Uganda) to Kigali (Rwanda), with the Ethiopia-Djibouti route for comparison; and Khorgos (China-Kazakhstan border) westward through Kazakhstan toward Europe, ending at Duisburg (Germany) as the named European endpoint. Widths do not encode freight volume, cost or performance; no edge-level performance data are plotted; equal schematic boxes, box size encodes no magnitude.",
@@ -2688,7 +2706,7 @@
       "rodrigue2024",
       "naturalearth"
      ],
-     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "altText": "Equal-width schematic corridor diagram; width does not encode freight volume. Named pairs: Kenya → Uganda; Uganda → Rwanda; Ethiopia → Djibouti; China → Kazakhstan; Kazakhstan → Germany. The Kazakhstan–Germany pair names an endpoint corridor only and does not specify a Russia or Caspian routing. Equal schematic boxes: box size encodes no magnitude.",
      "chartData": [
       {
@@ -2733,14 +2751,14 @@
      "title": "Logistics clusters at the urban edge: warehouses trace rent against accessibility (case locator; no thematic shading drawn)",
      "kind": "locator",
      "dataSource": "Natural Earth 110m Admin 0 Countries basemap; country highlights locate the logistics-cluster cases discussed in prose after Hesse and Rodrigue (2004). No metropolitan diagrams, rates, shares or indexed values are plotted.",
-     "license": "Natural Earth public domain (base geometry); case selection from the cited sources; no indicator values are plotted",
+     "license": "Natural Earth public domain (base geometry); case selection from the cited sources; no indicator values are plotted; course-drawn schematic overlay (dashed claim/control lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
      "attribution": "Base geometry: Natural Earth (public domain). Case selection after Hesse, M. and Rodrigue, J.-P. (2004) The transport geography of logistics and freight distribution. Journal of Transport Geography 12(3), 171–184.",
      "projection": "Equal Earth (equal-area), centred on 10°E",
      "normalization": "Locator only: country highlights locate cases; no warehouse locations, rates, shares or indexed values are shown.",
      "classBreaks": "No classes: country highlights locate the cases; no warehouse locations, rents or accessibility values are encoded.",
      "claim": "Distribution centres cluster at peripheral junctions near labour and consumer markets. Highlighted countries are case locators; no thematic shading is drawn.",
      "highlightRegions": [
-      "United States",
+      "United States of America",
       "United Kingdom",
       "Kenya",
       "Turkey",
@@ -2753,7 +2771,7 @@
      "displayNames": {
       "Turkey": "Türkiye"
      },
-     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "altText": "Logistics clusters at the urban edge: warehouses trace rent against accessibility. Distribution centres cluster at peripheral junctions near labour and consumer markets. Highlighted: United States, United Kingdom, Kenya, Türkiye, China."
     }
    ],
@@ -2819,14 +2837,14 @@
     {
      "question": "Uganda's trade costs via Mombasa depend most directly on which bundle?",
      "options": [
+      "Port charges at the destination terminal alone",
       "Port, border, road and rail corridor performance",
-      "Air cargo capacity at the regional hub airport",
       "Ocean freight rates on the Asia-Europe lane",
-      "Port charges at the destination terminal alone"
+      "Air cargo capacity at the regional hub airport"
      ],
-     "answerIndex": 0,
+     "answerIndex": 1,
      "explanation": "Landlocked trade costs are set along the whole corridor, not at sea alone.",
-     "claimRef": "corridors-routes-as-institutions",
+     "claimRef": "freight-logistics-supply-chains:corridors-routes-as-institutions",
      "sourceRefs": [
       "worldbank2023lpi"
      ],
@@ -2835,14 +2853,14 @@
     {
      "question": "A dry port has new cranes but attracts little cargo. Which missing element best explains that?",
      "options": [
+      "Direct flights for high-value emergency cargo",
+      "A coastal site with deep-water berths and breakwaters",
       "Delegated customs clearance and reliable rail service",
-      "Larger container yards, taller stacking cranes and more reach stackers",
-      "A coastal location with deep-water berths, cranes and breakwaters",
-      "Direct flights for high-value emergency cargo"
+      "Larger yards, taller cranes and more reach stackers"
      ],
-     "answerIndex": 0,
-     "explanation": "Institutions and service reliability make inland terminals function.",
-     "claimRef": "dry-ports-and-inland-terminals",
+     "answerIndex": 2,
+     "explanation": "Institutions and service reliability make inland terminals function; equipment alone does not attract cargo.",
+     "claimRef": "freight-logistics-supply-chains:dry-ports-and-inland-terminals",
      "mapRef": null,
      "sourceRefs": [
       "unctad2024"
@@ -2851,14 +2869,14 @@
     {
      "question": "Warehouses cluster on peripheral motorway junctions chiefly to balance:",
      "options": [
-      "Delivery speed against parcel-locker density in inner-city districts",
-      "Land rent against labour and market accessibility",
       "Customs speed against border-post opening hours and staffing levels",
-      "Port draft against vessel size and crane reach"
+      "Delivery speed against parcel-locker density in inner-city districts",
+      "Port draft against vessel size and crane reach",
+      "Land rent against labour and market accessibility"
      ],
-     "answerIndex": 1,
+     "answerIndex": 3,
      "explanation": "Site choice trades cheap land for access to workers, carriers, and customers.",
-     "claimRef": "where-warehouses-go-logistics-clusters",
+     "claimRef": "freight-logistics-supply-chains:where-warehouses-go-logistics-clusters",
      "sourceRefs": [
       "hesse2004"
      ],
@@ -2867,14 +2885,14 @@
     {
      "question": "Informal settlements face e-commerce exclusion mainly through:",
      "options": [
-      "Air-service agreements limiting cargo flights to regional airports",
+      "Addressing gaps, road quality and purchasing power",
+      "Air-service agreements limiting cargo flights",
       "Gauge breaks on the nearest railway corridor",
-      "Addressing gaps, road quality, and purchasing power",
-      "Port dwell time, shipping frequency and marine insurance costs"
+      "Port dwell time and marine insurance costs"
      ],
-     "answerIndex": 2,
-     "explanation": "Last-mile systems presume formal addresses and passable streets.",
-     "claimRef": "the-last-mile-expensive-debated-unequal",
+     "answerIndex": 0,
+     "explanation": "Last-mile systems presume formal addresses, passable streets and ability to pay.",
+     "claimRef": "freight-logistics-supply-chains:the-last-mile-expensive-debated-unequal",
      "mapRef": null,
      "sourceRefs": [
       "unhabitat2022"
@@ -2883,14 +2901,14 @@
     {
      "question": "Firms adding Vietnam and Mexico capacity alongside China illustrate?",
      "options": [
-      "Collapse of container shipping as a transport mode for manufactures",
+      "Complete renationalisation of production chains",
       "Network reconfiguration rather than simple deglobalization",
       "Return to break-bulk cargo handling at major ports worldwide",
-      "Complete renationalisation of production chains"
+      "Collapse of container shipping as a transport mode for manufactures"
      ],
      "answerIndex": 1,
      "explanation": "Production networks diversify across places; they rarely come fully home.",
-     "claimRef": "resilience-rerouting-and-supply-chain-redesign",
+     "claimRef": "freight-logistics-supply-chains:resilience-rerouting-and-supply-chain-redesign",
      "mapRef": null,
      "sourceRefs": [
       "coe2020"
@@ -2900,13 +2918,13 @@
      "question": "Containers returning empty from an import-heavy port raise which quantity?",
      "options": [
       "Warehouse rents in peripheral logistics clusters",
+      "Rail gauge compatibility across the corridor",
       "Customs revenue collected per vessel call",
-      "Cost and emissions per loaded container moved",
-      "Rail gauge compatibility across the corridor"
+      "Cost and emissions per loaded container moved"
      ],
-     "answerIndex": 2,
-     "explanation": "Empty repositioning is a real cost of trade imbalance.",
-     "claimRef": "common-errors",
+     "answerIndex": 3,
+     "explanation": "Empty repositioning is a real cost of trade imbalance, spread over loaded moves.",
+     "claimRef": "freight-logistics-supply-chains:common-errors",
      "mapRef": null,
      "sourceRefs": [
       "rodrigue2024"
@@ -2940,14 +2958,14 @@
     {
      "id": "rodrigue2024",
      "citation": "Rodrigue, J.-P. (2024) The Geography of Transport Systems, 6th ed. Routledge.",
-     "locator": "Background treatment of freight corridors, logistics clusters and supply-chain resilience; no chapter or page pinpoint is claimed for this background record, and dated figures rest on the data sources named with each figure.",
+     "locator": "Ch. 2 Transportation and the Spatial Structure (§2.1 The Geography of Transportation Networks); Appendix A §A.4 Transportation and Accessibility — network and accessibility concepts; dated figures rest on the data sources named with each figure.",
      "vintage": "2024"
     },
     {
      "id": "naturalearth",
-     "citation": "Natural Earth, 1:110m Admin-0 countries and cultural/physical vectors, version 5.1.2 (public domain).",
+     "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
      "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
-     "vintage": "Version 5.1.2"
+     "vintage": "Version not recorded"
     },
     {
      "id": "worked-examples",
@@ -2999,7 +3017,8 @@
         "hesse2004",
         "rodrigue2024",
         "worldbank2023lpi"
-       ]
+       ],
+       "mapRef": "u5-corridors"
       },
       {
        "heading": "Dry ports and inland terminals",
@@ -3020,7 +3039,8 @@
        "sourceRefs": [
         "hesse2004",
         "rodrigue2024"
-       ]
+       ],
+       "mapRef": "u5-logistics-clusters"
       },
       {
        "heading": "The last mile: expensive, debated, unequal",
@@ -3080,7 +3100,8 @@
         "hesse2004",
         "rodrigue2024",
         "worldbank2023lpi"
-       ]
+       ],
+       "mapRef": "u5-corridors"
       },
       {
        "heading": "Dry ports and inland terminals",
@@ -3105,7 +3126,8 @@
        "sourceRefs": [
         "hesse2004",
         "rodrigue2024"
-       ]
+       ],
+       "mapRef": "u5-logistics-clusters"
       },
       {
        "heading": "The last mile: expensive, debated, unequal",
@@ -3183,7 +3205,7 @@
    "study": [
     {
      "heading": "Paths, prisms, and constraints",
-     "body": "Hägerstrand's 1970 framework represents a person's day as a continuous path in a space-time cube: two spatial dimensions plus time. Between fixed anchors, home at night and work by day, the reachable region forms a space-time prism, bounded by maximum travel speed; inside it, opportunities are feasible, outside it, they are not, however close on the map. Three constraint families shape paths. Capability constraints are bodily and tool limits: walking speed, need for sleep, vehicle access. Coupling constraints require co-presence: a class, a shift, a child's pickup. Authority constraints are rules: opening hours, fare zones, curfews, border controls. The framework's power is showing that accessibility is personal and temporal, not a property of places alone.",
+     "body": "Hägerstrand's 1970 framework represents a person's day as a continuous path in a space-time cube: two spatial dimensions plus time. Between fixed anchors, home at night and work by day, the reachable region forms a space-time prism, bounded by maximum travel speed; inside it, destinations are physically reachable under the model’s speed and anchor assumptions — necessary, not sufficient, since admission rules, affordability, service duration, safety and capacity can still exclude them — and outside it they are not reachable in the time available, however close on the map. Three constraint families shape paths. Capability constraints are bodily and tool limits: walking speed, need for sleep, vehicle access. Coupling constraints require co-presence: a class, a shift, a child's pickup. Authority constraints are rules: opening hours, fare zones, curfews, border controls. The framework's power is showing that accessibility is personal and temporal, not a property of places alone.",
      "sourceRefs": [
       "hagerstrand1970",
       "kwan1999"
@@ -3352,9 +3374,9 @@
      "kind": "diagram",
      "dataSource": "Illustrative activity-space categories informed by Kwan (1999) and Behrens et al. (2016); no coordinates, routes or measured extents are drawn",
      "license": "Original schematic diagram; categories after Kwan (1999) and Behrens et al. (2016)",
-     "attribution": "Original schematic activity-space categories informed by Kwan (1999) and Behrens, McCormick and Mfinanga (eds) (2016); shapes are illustrative, with no activity-space coordinates or GPS traces plotted.",
+     "attribution": "Original schematic activity-space categories informed by Kwan (1999) and Behrens, McCormick and Mfinanga (eds) (2016); categories are listed without drawn shapes, with no activity-space coordinates or GPS traces plotted.",
      "projection": "Schematic diagram — no geographic projection",
-     "normalization": "Schematic extents only; area does not encode measured distance, trip count or time; equal schematic boxes, box size encodes no magnitude.",
+     "normalization": "Category list only; no extents or shapes are drawn; area does not encode measured distance, trip count or time; equal schematic boxes, box size encodes no magnitude.",
      "classBreaks": "No classes; three labelled activity-space types.",
      "claim": "Three illustrative activity-space patterns are labelled (dispersed, corridor and home-clustered anchors). No activity-space coordinates, routes or measured extents are drawn, so the figure does not show the shapes themselves.",
      "highlightRegions": [],
@@ -3448,14 +3470,14 @@
     {
      "question": "A clinic is 3 km away but unreachable between school pickup and a shift. Time geography calls this?",
      "options": [
-      "Across the person's authority boundary line",
       "Beyond the person's activity-space ellipse",
+      "Across the person's authority boundary line",
       "Outside the person's space-time prism",
       "Inside the person's coupling constraint set"
      ],
      "answerIndex": 2,
      "explanation": "Feasibility is set by anchors and speed, not map distance alone.",
-     "claimRef": "paths-prisms-and-constraints",
+     "claimRef": "mobility-everyday-movement-time-geography:paths-prisms-and-constraints",
      "sourceRefs": [
       "hagerstrand1970"
      ],
@@ -3464,14 +3486,14 @@
     {
      "question": "Opening hours and fare zones are which constraint family?",
      "options": [
-      "Capability constraints on the body",
-      "Prism constraints from travel speed",
       "Authority constraints from rules",
-      "Coupling constraints on co-presence"
+      "Capability constraints on the body",
+      "Coupling constraints on co-presence",
+      "Prism constraints from travel speed"
      ],
-     "answerIndex": 2,
+     "answerIndex": 0,
      "explanation": "Rules governing when and where access is allowed are authority constraints.",
-     "claimRef": "paths-prisms-and-constraints",
+     "claimRef": "mobility-everyday-movement-time-geography:paths-prisms-and-constraints",
      "mapRef": null,
      "sourceRefs": [
       "hagerstrand1970"
@@ -3480,14 +3502,14 @@
     {
      "question": "Women's chained care tours are badly served by peak radial transit because?",
      "options": [
+      "Vehicles cannot operate outside the morning peak period",
       "Services target single home-work trips at peak hours",
       "Routes avoid all residential districts by design",
-      "Vehicles cannot operate outside the morning peak period",
       "Fares are charged monthly rather than per boarding"
      ],
-     "answerIndex": 0,
+     "answerIndex": 1,
      "explanation": "Design for commute pairs misses off-peak, multi-stop care travel.",
-     "claimRef": "gender-care-and-trip-chaining",
+     "claimRef": "mobility-everyday-movement-time-geography:gender-care-and-trip-chaining",
      "mapRef": null,
      "sourceRefs": [
       "kwan1999"
@@ -3497,29 +3519,29 @@
      "question": "Per-boarding fares in paratransit systems penalize most heavily?",
      "options": [
       "Weekly season-ticket holders commuting daily",
+      "Chained tours with many short linked stops",
       "Long single rides to the city centre",
-      "Passengers travelling only at off-peak times",
-      "Chained tours with many short linked stops"
+      "Passengers travelling only at off-peak times"
      ],
-     "answerIndex": 3,
+     "answerIndex": 1,
      "explanation": "Each chain link pays again, taxing care-related trip chaining.",
-     "claimRef": "gender-care-and-trip-chaining",
+     "claimRef": "mobility-everyday-movement-time-geography:gender-care-and-trip-chaining",
      "mapRef": null,
      "sourceRefs": [
       "behrens2016"
      ]
     },
     {
-     "question": "A migrant’s activity space expands over years while transport provision and fares stay constant. The expansion is mainly through:",
+     "question": "A migrant’s activity space expands over years while transport provision and fares stay constant. Which explanation is consistent with that observation?",
      "options": [
-      "Rising authority constraints on public space",
       "Shrinking prism volume between daily anchors",
       "Cheaper fares, faster buses and new road links",
-      "Growing language, networks, and local knowledge"
+      "Growing language, networks and local knowledge",
+      "Rising authority constraints on public space"
      ],
-     "answerIndex": 3,
-     "explanation": "Knowledge and networks relax capability and coupling constraints.",
-     "claimRef": "activity-spaces-and-the-geography-of-routine",
+     "answerIndex": 2,
+     "explanation": "Language, networks and local knowledge relax capability and coupling constraints. Employment, household and health changes could also expand activity space, so the observation alone does not prove the mechanism.",
+     "claimRef": "mobility-everyday-movement-time-geography:activity-spaces-and-the-geography-of-routine",
      "sourceRefs": [
       "kwan1999"
      ],
@@ -3528,14 +3550,14 @@
     {
      "question": "Remote work removes a commute but adds deliveries. The correct generalization is?",
      "options": [
-      "Prisms cease to constrain anyone with broadband",
       "Virtual and physical access interact unevenly by resources",
       "Activity spaces shrink to the home for all workers",
-      "Digital access simply substitutes for physical travel"
+      "Digital access simply substitutes for physical travel",
+      "Prisms cease to constrain anyone with broadband"
      ],
-     "answerIndex": 1,
+     "answerIndex": 0,
      "explanation": "Substitution is partial and stratified by devices, space, and skills.",
-     "claimRef": "digital-movement-and-its-limits",
+     "claimRef": "mobility-everyday-movement-time-geography:digital-movement-and-its-limits",
      "mapRef": null,
      "sourceRefs": [
       "schwanen2008"
@@ -3569,7 +3591,7 @@
     {
      "id": "rodrigue2024",
      "citation": "Rodrigue, J.-P. (2024) The Geography of Transport Systems, 6th ed. Routledge.",
-     "locator": "Background treatment of time geography, activity spaces and everyday movement; no chapter or page pinpoint is claimed for this background record, and dated figures rest on the data sources named with each figure.",
+     "locator": "Ch. 2 Transportation and the Spatial Structure (§2.1 The Geography of Transportation Networks); Appendix A §A.4 Transportation and Accessibility — network and accessibility concepts; dated figures rest on the data sources named with each figure.",
      "vintage": "2024"
     },
     {
@@ -3633,7 +3655,8 @@
        "sourceRefs": [
         "hagerstrand1970",
         "kwan1999"
-       ]
+       ],
+       "mapRef": "u6-prism"
       },
       {
        "heading": "Activity spaces and the geography of routine",
@@ -3644,7 +3667,8 @@
         "kwan1999",
         "schwanen2008",
         "rodrigue2024"
-       ]
+       ],
+       "mapRef": "u6-activity-spaces"
       },
       {
        "heading": "Gender, care, and trip chaining",
@@ -3708,13 +3732,14 @@
        "heading": "Paths, prisms, and constraints",
        "bullets": [
         "Paths, prisms and capability, coupling and authority constraints show accessibility is personal and temporal, not a property of places alone.",
-        "Between fixed anchors, home at night and work by day, the reachable region forms a space-time prism, bounded by maximum travel speed; inside it, opportunities are feasible, outside it, they are not, however close on the map.",
+        "Between fixed anchors, home at night and work by day, the reachable region forms a space-time prism, bounded by maximum travel speed; inside it, destinations are physically reachable under the model’s speed and anchor assumptions — necessary, not sufficient, since admission rules, affordability, service duration, safety and capacity can still exclude them — and outside it they are not reachable in the time available, however close on the map.",
         "Three constraint families shape paths."
        ],
        "sourceRefs": [
         "hagerstrand1970",
         "kwan1999"
-       ]
+       ],
+       "mapRef": "u6-prism"
       },
       {
        "heading": "Activity spaces and the geography of routine",
@@ -3740,7 +3765,8 @@
         "kwan1999",
         "behrens2016",
         "lucas2012"
-       ]
+       ],
+       "mapRef": "u6-activity-spaces"
       },
       {
        "heading": "Mobility across scales: daily, weekly, lifetime",
@@ -3821,7 +3847,7 @@
    "order": 7,
    "accelerated": true,
    "title": "Transport, equity, and environment: accessibility poverty, emissions geography",
-   "entry": "Transport systems distribute two things at once: access to opportunity and exposure to harm. Accessibility poverty means being unable to reach jobs, education, healthcare, and social life at reasonable cost in time and money, a condition concentrated among low-income, peripheral, rural, elderly, and disabled travellers. Meanwhile transport is a major source of greenhouse gas emissions and local air pollution, with responsibility and exposure falling on different populations: frequent flyers and car-dependent suburbs emit most, while communities beside highways and freight corridors breathe the worst air. This unit joins the equity and environment ledgers, evaluates policies from fare reform to road pricing, and asks what a just, low-carbon mobility system would measure. Cases include fare and corridor debates in Nairobi, exposure gradients from Los Angeles to Delhi and Lagos, and compact transit-rich cities such as Tokyo, Hong Kong, and Singapore. The unit ends with a dashboard you can apply to any transport proposal put in front of you.",
+   "entry": "Transport systems distribute two things at once: access to opportunity and exposure to harm. Accessibility poverty means being unable to reach jobs, education, healthcare, and social life at reasonable cost in time and money, a condition concentrated among low-income, peripheral, rural, elderly, and disabled travellers. Meanwhile transport is a major source of greenhouse gas emissions and local air pollution, with responsibility and exposure falling on different populations: per person, frequent flyers and residents of car-dependent suburbs emit far more than infrequent travellers and transit users. Aggregate shares depend on how many people are in each group. Meanwhile, communities beside highways and freight corridors breathe the worst air. This unit joins the equity and environment ledgers, evaluates policies from fare reform to road pricing, and asks what a just, low-carbon mobility system would measure. Cases include fare and corridor debates, exposure gradients from Los Angeles to Delhi and Lagos, and compact transit-rich cities such as Tokyo, Hong Kong, and Singapore. The unit ends with a dashboard you can apply to any transport proposal put in front of you.",
    "study": [
     {
      "heading": "Accessibility poverty and social exclusion",
@@ -3842,11 +3868,11 @@
       "iea2024",
       "lucas2012"
      ],
-     "takeaway": "The IPCC attributes 23 percent of energy-related carbon dioxide emissions to transport, with road vehicles dominant and aviation the fastest-growing share before recent disruptions."
+     "takeaway": "The IPCC attributes 23 percent of 2019 energy-related carbon dioxide emissions to transport, with road vehicles dominant and aviation the fastest-growing share before recent disruptions."
     },
     {
      "heading": "Policy instruments and their distributional footprints",
-     "body": "Fare policy is equity policy: flat fares subsidize long peripheral trips but penalize short chained ones; distance fares do the reverse; free-fare schemes raise ridership but require operating subsidy that could fund frequency. Road pricing and congestion charging cut traffic and emissions and can fund transit, yet burden low-income drivers with no alternative unless revenues recycle into services and discounts. Low-emission zones clean central air while pushing older vehicles to poorer peripheries. Battery-electric vehicles eliminate combustion tailpipe emissions regardless of electricity source, while grid carbon intensity determines electricity-generation emissions and vehicle manufacture adds further life-cycle emissions; electrification preserves car-dependent land use, road danger, and tyre and brake particles, and its benefits accrue first to buyers who can afford new cars. Each instrument must be appraised on access gained, emissions cut, and incidence by group and place.",
+     "body": "Fare policy is equity policy: flat fares subsidize long peripheral trips but penalize short chained ones; distance fares do the reverse; free-fare schemes raise ridership but require operating subsidy that could fund frequency. Road pricing and congestion charging cut traffic and emissions and can fund transit, yet burden low-income drivers with no alternative unless revenues recycle into services and discounts. Low-emission zones can clean central air; whether older vehicles are displaced to poorer peripheries depends on zone boundaries, exemptions and scrappage support. Battery-electric vehicles eliminate combustion tailpipe emissions regardless of electricity source, while grid carbon intensity determines electricity-generation emissions and vehicle manufacture adds further life-cycle emissions; electrification preserves car-dependent land use, road danger, and tyre and brake particles, and its benefits accrue first to buyers who can afford new cars. Each instrument must be appraised on access gained, emissions cut, and incidence by group and place.",
      "sourceRefs": [
       "martens2017",
       "ipcc2022",
@@ -3960,9 +3986,9 @@
      "id": "u7-access-poverty",
      "title": "Accessibility-poverty case locator: Kenya, India, Brazil and South Africa (no access shading drawn)",
      "kind": "locator",
-     "dataSource": "Natural Earth 1:110m Admin-0 geometry (join on country name/ISO3) with data from: Lucas, K. (2012) Transport and social exclusion: where are we now? Transport Policy 20, 105-113.; Geurs, K.T. and van Wee, B. (2004) Accessibility evaluation of land-use and transport strategies. Journal of Transport Geography 12(2), 127-140.",
-     "license": "Natural Earth public domain (base geometry); case selection from the cited sources; no indicator values are plotted",
-     "attribution": "Base geometry: Natural Earth (public domain). Data: Lucas, K. (2012) Transport and social exclusion: where are we now? Transport Policy 20, 105-113.; Geurs, K.T. and van Wee, B. (2004) Accessibility evaluation of land-use and transport strategies. Journal of Transport Geography 12(2), 127-140.; Natural Earth, 1:110m cultural and physical vectors (public domain).",
+     "dataSource": "Natural Earth 110m Admin-0 geometry (join on country name/ISO3) with data from: Lucas, K. (2012) Transport and social exclusion: where are we now? Transport Policy 20, 105-113.; Geurs, K.T. and van Wee, B. (2004) Accessibility evaluation of land-use and transport strategies. Journal of Transport Geography 12(2), 127-140.",
+     "license": "Natural Earth public domain (base geometry); case selection from the cited sources; no indicator values are plotted; course-drawn schematic overlay (dashed claim/control lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
+     "attribution": "Base geometry: Natural Earth (public domain). Data: Lucas, K. (2012) Transport and social exclusion: where are we now? Transport Policy 20, 105-113.; Geurs, K.T. and van Wee, B. (2004) Accessibility evaluation of land-use and transport strategies. Journal of Transport Geography 12(2), 127-140.; Natural Earth, 110m cultural and physical vectors (public domain).",
      "projection": "Equal Earth (equal-area), centred on 10°E",
      "normalization": "Locator only; accessibility poverty is discussed by income, district, mode and fare burden in prose, not encoded as a country fill.",
      "classBreaks": "No classes and no shading.",
@@ -3978,7 +4004,7 @@
       "geurs2004",
       "naturalearth"
      ],
-     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "altText": "Locator map highlighting Kenya, India, Brazil and South Africa as accessibility-poverty case countries. No accessibility score or shading is drawn.",
      "chartNote": "Locator only: accessibility poverty is measured by district and income group within cities; it does not join to country polygons, so no country shading is drawn. Highlights locate the case countries discussed in the text."
     },
@@ -3986,15 +4012,15 @@
      "id": "u7-emissions-exposure",
      "title": "Transport emissions and exposure case locator (no per-country emissions or NO₂ shading drawn)",
      "kind": "locator",
-     "dataSource": "Natural Earth 1:110m Admin-0 geometry (join on country name/ISO3) with data from: IPCC (2022) Climate Change 2022: Mitigation of Climate Change, AR6 WGIII, Chapter 10 (Transport).; International Energy Agency (2024) Global EV Outlook 2024.",
-     "license": "Natural Earth public domain (base geometry); original chart/diagram of cited published values — no agency artwork or bulk dataset reproduced",
-     "attribution": "Base geometry: Natural Earth (public domain). Data: IPCC (2022) Climate Change 2022: Mitigation of Climate Change, AR6 WGIII, Chapter 10 (Transport).; International Energy Agency (2024) Global EV Outlook 2024.; Natural Earth, 1:110m cultural and physical vectors (public domain).",
+     "dataSource": "Natural Earth 110m Admin-0 geometry (join on country name/ISO3) with data from: IPCC (2022) Climate Change 2022: Mitigation of Climate Change, AR6 WGIII, Chapter 10 (Transport).; International Energy Agency (2024) Global EV Outlook 2024.",
+     "license": "Natural Earth public domain (base geometry); original chart/diagram of cited published values — no agency artwork or bulk dataset reproduced; course-drawn schematic overlay (dashed claim/control lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
+     "attribution": "Base geometry: Natural Earth (public domain). Data: IPCC (2022) Climate Change 2022: Mitigation of Climate Change, AR6 WGIII, Chapter 10 (Transport).; International Energy Agency (2024) Global EV Outlook 2024.; Natural Earth, 110m cultural and physical vectors (public domain).",
      "projection": "Equal Earth (equal-area), centred on 10°E",
      "normalization": "Locator only. Chart value: transport produced 23% of global energy-related CO₂ emissions in 2019 (IPCC AR6 WGIII Chapter 10).",
      "classBreaks": "No classes and no shading.",
      "claim": "Highlighted countries locate emissions and exposure cases; per-capita transport CO₂ and population-weighted NO₂ are separate measures and are not shaded or averaged here. Highlighted countries are case locators; no thematic shading is drawn.",
      "highlightRegions": [
-      "United States",
+      "United States of America",
       "India",
       "Nigeria"
      ],
@@ -4011,7 +4037,7 @@
        "sourceRef": "ipcc2022"
       }
      ],
-     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "altText": "Locator map highlighting the United States, India and Nigeria. No per-country transport-emissions or nitrogen-dioxide shading is drawn. Transport accounted for 23% of global energy-related CO₂ emissions in 2019.",
      "chartNote": "Per-capita transport CO₂ and population-weighted NO₂ exposure need separate panels, denominators and legends; this locator does not combine them."
     }
@@ -4076,16 +4102,16 @@
    ],
    "quiz": [
     {
-     "question": "A scheme raises average traffic speed but cuts bus frequency in poor districts. By transport-justice criteria it?",
+     "question": "A scheme raises average traffic speed but cuts bus frequency in poor districts, and measured access scores fall for those residents while rising for drivers. By transport-justice criteria it:",
      "options": [
-      "Succeeds, since average traffic speed rose",
       "Fails, since road capacity was left unused",
+      "Succeeds, since average traffic speed rose",
       "Fails, since accessibility distribution worsened",
       "Succeeds, since emissions per vehicle fell"
      ],
      "answerIndex": 2,
-     "explanation": "Justice judges distribution of access, not aggregate vehicle speed.",
-     "claimRef": "accessibility-poverty-and-social-exclusion",
+     "explanation": "Justice judges the distribution of measured access, not aggregate vehicle speed.",
+     "claimRef": "transport-equity-environment:accessibility-poverty-and-social-exclusion",
      "mapRef": null,
      "sourceRefs": [
       "martens2017"
@@ -4096,12 +4122,12 @@
      "options": [
       "Generated demand from corridor investment",
       "An environmental-justice exposure gradient",
-      "Severance of local walking links by traffic",
-      "Accessibility poverty through fare burden"
+      "Accessibility poverty through fare burden",
+      "Severance of local walking links by traffic"
      ],
      "answerIndex": 1,
      "explanation": "Exposure concentrates where housing is cheap, emissions where incomes are high.",
-     "claimRef": "emissions-geography-who-emits-who-breathes",
+     "claimRef": "transport-equity-environment:emissions-geography-who-emits-who-breathes",
      "sourceRefs": [
       "lucas2012",
       "martens2017"
@@ -4113,12 +4139,12 @@
      "options": [
       "Remove the need for operating subsidy entirely",
       "Subsidize short trips and penalize long peripheral ones",
-      "Subsidize long trips and penalize short chained ones",
-      "Equalize burdens across short and long trips"
+      "Equalize burdens across short and long trips",
+      "Subsidize long trips and penalize short chained ones"
      ],
-     "answerIndex": 2,
+     "answerIndex": 3,
      "explanation": "One price favours long rides; chained short stops pay repeatedly.",
-     "claimRef": "policy-instruments-and-their-distributional-footprints",
+     "claimRef": "transport-equity-environment:policy-instruments-and-their-distributional-footprints",
      "mapRef": null,
      "sourceRefs": [
       "lucas2012"
@@ -4127,14 +4153,14 @@
     {
      "question": "Electrifying a car-dependent suburb leaves which problem largely intact?",
      "options": [
-      "Local nitrogen dioxide from exhaust pipes",
-      "Access poverty for non-drivers living there",
+      "Tailpipe carbon emissions from private vehicles",
       "Fuel imports for its private car fleet",
-      "Tailpipe carbon emissions from private vehicles"
+      "Access poverty for non-drivers living there",
+      "Local nitrogen dioxide from exhaust pipes"
      ],
-     "answerIndex": 1,
+     "answerIndex": 2,
      "explanation": "Vehicle technology does not create access for people without cars.",
-     "claimRef": "sustainable-mobility-beyond-vehicle-technology",
+     "claimRef": "transport-equity-environment:sustainable-mobility-beyond-vehicle-technology",
      "mapRef": null,
      "sourceRefs": [
       "ipcc2022",
@@ -4144,14 +4170,14 @@
     {
      "question": "Tokyo and Hong Kong show low transport emissions at high income mainly through?",
      "options": [
-      "Compact land use with high-quality transit access",
-      "Universal ownership of large private electric vehicles",
       "Road pricing on every street in the network",
-      "Dispersed housing with long car commutes"
+      "Universal ownership of large private electric vehicles",
+      "Dispersed housing with long car commutes",
+      "Compact land use with high-quality transit access"
      ],
-     "answerIndex": 0,
+     "answerIndex": 3,
      "explanation": "Spatial structure and transit quality decouple income from driving.",
-     "claimRef": "sustainable-mobility-beyond-vehicle-technology",
+     "claimRef": "transport-equity-environment:sustainable-mobility-beyond-vehicle-technology",
      "mapRef": null,
      "sourceRefs": [
       "newman1999",
@@ -4163,12 +4189,12 @@
      "options": [
       "Hides distribution by income, district, and exposure",
       "Uses fixed thresholds instead of decay functions",
-      "Counts trips, emissions and reliability separately by district",
-      "Reports access separately for each income group"
+      "Reports access separately for each income group",
+      "Counts trips, emissions and reliability separately by district"
      ],
      "answerIndex": 0,
      "explanation": "Equity and exposure live in the distribution, not the mean.",
-     "claimRef": "measuring-a-just-transition-in-transport",
+     "claimRef": "transport-equity-environment:measuring-a-just-transition-in-transport",
      "sourceRefs": [
       "lucas2012",
       "martens2017"
@@ -4203,14 +4229,14 @@
     {
      "id": "rodrigue2024",
      "citation": "Rodrigue, J.-P. (2024) The Geography of Transport Systems, 6th ed. Routledge.",
-     "locator": "Background treatment of transport equity, accessibility poverty, emissions and just transition; no chapter or page pinpoint is claimed for this background record, and dated figures rest on the data sources named with each figure.",
+     "locator": "Ch. 2 Transportation and the Spatial Structure (§2.1 The Geography of Transportation Networks); Appendix A §A.4 Transportation and Accessibility — network and accessibility concepts; dated figures rest on the data sources named with each figure.",
      "vintage": "2024"
     },
     {
      "id": "naturalearth",
-     "citation": "Natural Earth, 1:110m Admin-0 countries and cultural/physical vectors, version 5.1.2 (public domain).",
+     "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
      "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
-     "vintage": "Version 5.1.2"
+     "vintage": "Version not recorded"
     },
     {
      "id": "worked-examples",
@@ -4292,18 +4318,20 @@
         "lucas2012",
         "martens2017",
         "geurs2004"
-       ]
+       ],
+       "mapRef": "u7-access-poverty"
       },
       {
        "heading": "Emissions geography: who emits, who breathes",
        "bullets": [
-        "The IPCC attributes 23 percent of energy-related carbon dioxide emissions to transport, with road vehicles dominant and aviation the fastest-growing share before recent disruptions."
+        "The IPCC attributes 23 percent of 2019 energy-related carbon dioxide emissions to transport, with road vehicles dominant and aviation the fastest-growing share before recent disruptions."
        ],
        "sourceRefs": [
         "ipcc2022",
         "iea2024",
         "lucas2012"
-       ]
+       ],
+       "mapRef": "u7-emissions-exposure"
       },
       {
        "heading": "Policy instruments and their distributional footprints",
@@ -4377,12 +4405,13 @@
         "lucas2012",
         "martens2017",
         "geurs2004"
-       ]
+       ],
+       "mapRef": "u7-access-poverty"
       },
       {
        "heading": "Emissions geography: who emits, who breathes",
        "bullets": [
-        "The IPCC attributes 23 percent of energy-related carbon dioxide emissions to transport, with road vehicles dominant and aviation the fastest-growing share before recent disruptions.",
+        "The IPCC attributes 23 percent of 2019 energy-related carbon dioxide emissions to transport, with road vehicles dominant and aviation the fastest-growing share before recent disruptions.",
         "Per-capita transport emissions vary enormously: car-dependent, high-income populations emit many times more than transit- and walking-based low-income populations, and a small minority of frequent flyers accounts for a large share of aviation emissions.",
         "Exposure inverts the pattern: NO2 and particulate concentrations are highest near highways, freight corridors, ports, and bus depots, where housing is cheaper and residents poorer, an environmental-justice gradient documented in cities from Los Angeles to Delhi to Lagos."
        ],
@@ -4390,14 +4419,15 @@
         "ipcc2022",
         "iea2024",
         "lucas2012"
-       ]
+       ],
+       "mapRef": "u7-emissions-exposure"
       },
       {
        "heading": "Policy instruments and their distributional footprints",
        "bullets": [
         "Fares, pricing, land use and service instruments each carry distributional footprints, so appraisal states access gained, emissions cut and incidence by group and place.",
         "Road pricing and congestion charging cut traffic and emissions and can fund transit, yet burden low-income drivers with no alternative unless revenues recycle into services and discounts.",
-        "Low-emission zones clean central air while pushing older vehicles to poorer peripheries."
+        "Low-emission zones can clean central air; whether older vehicles are displaced to poorer peripheries depends on zone boundaries, exemptions and scrappage support."
        ],
        "sourceRefs": [
         "martens2017",

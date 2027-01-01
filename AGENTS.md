@@ -426,14 +426,17 @@ Workers via OpenNext. Canonical origin:
   displayNames/altText/boundaryNote/accessibility render with
   the figure, small states as labelled point markers plus a
   true enlarged inset, an unresolvable highlight/pointMarker
-  fails gates + render. Boundary policy A overlay
-  (`src/lib/geography/contested.json`): de facto 110m geometry
-  presented following UN cartographic presentation — contested
-  polygons dashed+hatched (Somaliland/N. Cyprus highlight
-  follows Somalia/Cyprus), dashed schematic Kashmir/Crimea/
-  Donbas claim lines, Antarctic sectors not drawn, caption
-  states drawn-vs-not, gates fail on a dashed-claim override
-  with no registry entry. Thematic shading/flow arcs/
+  fails gates + render. Boundary overlay
+  (`src/lib/geography/contested.json`, spec
+  `~/workspace/geography-site/build/boundary-spec.md`): Natural
+  Earth 110m de facto geometry, no UN map geometry or
+  presentation claim — contested polygons dashed+hatched
+  (Somaliland/N. Cyprus highlight follows Somalia/Cyprus,
+  others never inherit, direct highlight allowed), dashed
+  schematic Kashmir/Crimea/Donbas claim lines + Crimea fill
+  override (Ukraine fill, never Russia's), Antarctic sectors
+  not drawn, caption states drawn-vs-not, gates fail on a
+  dashed-claim override with no registry entry. Thematic shading/flow arcs/
   proportional symbols render only from joinable spec values;
   data-absent specs stay locator-only with a caption stating
   so and gate stats counting rendered vs absent by kind.

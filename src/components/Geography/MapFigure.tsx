@@ -37,17 +37,22 @@ import type { GeographyMapSpec } from '@/lib/geography/types'
  * scripts/geography-gates.mjs enforce the same rule on the
  * content files before sync).
  *
- * Boundary policy A: the 110m basemap is a de facto depiction;
- * the overlay in contested.json presents it following United
- * Nations cartographic presentation as the reference —
- * contested-status polygons (Western Sahara, Somaliland,
- * Northern Cyprus, Palestine, Taiwan, Kosovo) carry a dashed
- * outline and hatching, Somaliland/Northern Cyprus highlights
- * follow Somalia/Cyprus, and dashed schematic claim lines mark
- * the Kashmir Line of Control and the Crimea/Donbas claims
- * inside recognised boundaries. Antarctic claim sectors are
- * not drawn. Every caption states what is drawn in frame vs
- * not; positions are attributed in unit prose.
+ * Boundaries (build/boundary-spec.md): the 110m basemap is a
+ * Natural Earth de facto depiction; no United Nations map
+ * geometry is used and no United Nations presentation is
+ * claimed. The overlay in contested.json adds dashed outline +
+ * hatching on contested-status polygons (Western Sahara,
+ * Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo;
+ * Somaliland/Northern Cyprus highlights follow Somalia/Cyprus,
+ * the others never inherit but may be directly highlighted with
+ * hatching retained), dashed schematic claim lines (Kashmir
+ * Line of Control, Crimea/Donbas inside recognised boundaries),
+ * and a schematic Crimea fill override (Crimea lies in the
+ * basemap Russia polygon; the override gives it Ukraine's fill,
+ * never Russia's). Overlay geometry is original, drawn for this
+ * course. Antarctic claim sectors are not drawn. Every caption
+ * states what is drawn in frame vs not; positions are
+ * attributed in unit prose.
  *
  * Thematic honesty: choropleth shading, flow arcs and
  * proportional symbols render only from values/endpoints that
@@ -113,9 +118,19 @@ interface ClaimLine {
   note: string
   points: [number, number][]
 }
+interface FillOverride {
+  id: string
+  label: string
+  keywords: string[]
+  note: string
+  fillFrom: string
+  neverFrom: string
+  points: [number, number][]
+}
 const CONTESTED = contested as unknown as {
   polygons: ContestedPolygon[]
   claimLines: ClaimLine[]
+  fillOverrides?: FillOverride[]
   captionOnly: { id: string; label: string; keywords: string[]; note: string }[]
 }
 const CONTESTED_BY_NAME = new Map(
@@ -673,10 +688,11 @@ export default function MapFigure({ map }: { map: GeographyMapSpec }) {
   }
 
 
-  // --- Boundary policy A overlay (contested.json) ---
+  // --- Boundary overlay (contested.json; build/boundary-spec.md) ---
   // Somaliland/Northern Cyprus sit inside the recognised
   // Somalia/Cyprus boundary, so their highlight follows it;
-  // Western Sahara/Kosovo/Taiwan/Palestine never inherit.
+  // Western Sahara/Kosovo/Taiwan/Palestine never inherit a
+  // highlight (direct highlight is allowed, hatching retained).
   for (const entry of CONTESTED.polygons) {
     if (entry.inheritHighlightFrom && matched.has(entry.inheritHighlightFrom)) {
       matched.add(entry.basemapName)
@@ -696,6 +712,11 @@ export default function MapFigure({ map }: { map: GeographyMapSpec }) {
   const visibleClaimLines = hasMapPanel
     ? CONTESTED.claimLines.filter((line) =>
         line.points.some(([lon, lat]) => inFrame(...project(lon, lat))),
+      )
+    : []
+  const visibleFillOverrides = hasMapPanel
+    ? (CONTESTED.fillOverrides ?? []).filter((entry) =>
+        entry.points.some(([lon, lat]) => inFrame(...project(lon, lat))),
       )
     : []
   const antarcticaHighlighted = matched.has('Antarctica')
@@ -901,6 +922,41 @@ export default function MapFigure({ map }: { map: GeographyMapSpec }) {
                     ? `${labelForCountry(country)}: ${choropleth.value}${choropleth.unit ? ` ${choropleth.unit}` : ''}`
                     : labelForCountry(country)}
                 </title>
+              </path>
+            )
+          })}
+          {visibleFillOverrides.map((entry) => {
+            // Crimea lies in the basemap Russia polygon; the
+            // schematic override takes fillFrom's highlight or
+            // choropleth shading, neutral land otherwise, and
+            // never neverFrom's fill (boundary-spec.md §5.3).
+            const fromChoropleth = choroplethByCountry.get(entry.fillFrom)
+            const highlighted = matched.has(entry.fillFrom)
+            return (
+              <path
+                key={entry.id}
+                d={
+                  entry.points
+                    .map(([lon, lat], i) => {
+                      const [x, y] = project(lon, lat)
+                      return `${i === 0 ? 'M' : 'L'}${x.toFixed(1)},${y.toFixed(1)}`
+                    })
+                    .join('') + 'Z'
+                }
+                className={
+                  fromChoropleth
+                    ? 'geo-map-land geo-map-choropleth'
+                    : highlighted
+                      ? 'geo-map-land geo-map-highlight'
+                      : 'geo-map-land'
+                }
+                style={
+                  fromChoropleth
+                    ? { fillOpacity: choroplethOpacity(fromChoropleth.value) }
+                    : undefined
+                }
+              >
+                <title>{`${entry.label} (schematic, drawn for this course): ${entry.note}`}</title>
               </path>
             )
           })}
@@ -1151,17 +1207,24 @@ export default function MapFigure({ map }: { map: GeographyMapSpec }) {
           <div>
             <dt>Rendered boundaries</dt>
             <dd>
-              Basemap geometry is Natural Earth 110m (de facto
-              depiction) presented following United Nations
-              cartographic presentation as the reference (boundary
-              policy A); presentation implies no opinion on legal
-              status and positions are attributed in the unit prose.{' '}
+              Basemap geometry is Natural Earth 110m Admin 0
+              Countries (public domain, dataset version not
+              recorded), a de facto depiction; no United Nations
+              map geometry is used and no United Nations
+              presentation is claimed. Dashed lines, hatching and
+              the Crimea fill override are original schematic
+              geometry drawn for this course. Presentation implies
+              no opinion on legal status and positions are
+              attributed in the unit prose.{' '}
               {visibleContested.length > 0
                 ? `Dashed outline and hatching in frame mark contested status: ${visibleContested.map((e) => `${e.label} (${e.note})`).join('; ')}. `
                 : 'No contested-status polygon is in frame. '}
               {visibleClaimLines.length > 0
                 ? `Dashed claim lines drawn in frame (schematic at this scale, not surveyed boundaries): ${visibleClaimLines.map((l) => `${l.label} (${l.note})`).join('; ')}. `
                 : 'No dashed claim line is in frame. '}
+              {visibleFillOverrides.length > 0
+                ? `Schematic fill override in frame: ${visibleFillOverrides.map((e) => `${e.label} (${e.note})`).join('; ')}. `
+                : ''}
               {antarcticaHighlighted
                 ? 'Antarctic territorial claim sectors are not drawn or coloured as ownership; claims are frozen under the Antarctic Treaty and attributed in prose.'
                 : ''}

@@ -138,8 +138,8 @@
      "id": "u1-urban-share",
      "title": "Urban share of population by country, 2018 (highlighted countries shaded)",
      "kind": "choropleth",
-     "dataSource": "Natural Earth 1:110m country polygons joined on ISO3 to World Bank World Development Indicators series SP.URB.TOTL.IN.ZS (urban population, % of total population; underlying UN Population Division World Urbanization Prospects), reference year 2018, WDI vintage last updated 2026-12-16, fetched from the World Bank API 2026-12-31. Only the four highlighted countries carry values and are shaded; all other countries are unshaded (no value shown in this figure, not zero).",
-     "license": "Natural Earth public domain (base geometry); data values: World Bank, World Development Indicators, CC BY 4.0 (The World Bank: World Development Indicators: data source as named in attribution); original rendering",
+     "dataSource": "Natural Earth 110m country polygons joined on ISO3 to World Bank World Development Indicators series SP.URB.TOTL.IN.ZS (urban population, % of total population; underlying UN Population Division World Urbanization Prospects), reference year 2018, WDI vintage last updated 2026-12-16, fetched from the World Bank API 2026-12-31. Only the four highlighted countries carry values and are shaded; all other countries are unshaded (no value shown in this figure, not zero).",
+     "license": "Natural Earth public domain (base geometry); data values: World Bank, World Development Indicators, CC BY 4.0 (The World Bank: World Development Indicators: data source as named in attribution); original rendering; course-drawn schematic overlay (dashed claim/control lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
      "attribution": "Base geometry: Natural Earth (public domain). Data: The World Bank: World Development Indicators: United Nations Population Division, World Urbanization Prospects (series SP.URB.TOTL.IN.ZS), CC BY 4.0. Regional shares in the chart note are the earlier WUP 2018 revision figures (UN DESA, CC BY 3.0 IGO) and are not the shaded values.",
      "projection": "Equal Earth (equal-area), centred on 10°E",
      "normalization": "Urban population as a percentage of total population, 2018, under each country's own urban definition; a share, never a raw count. Values rounded to one decimal place.",
@@ -182,7 +182,7 @@
        "sourceRef": "wdi"
       }
      ],
-     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "altText": "Choropleth shading four highlighted countries by urban share of population in 2018 (WDI series SP.URB.TOTL.IN.ZS, underlying UN World Urbanization Prospects): Peru 82.7 percent, Nigeria 58.2 percent, Indonesia 55.1 percent, Bangladesh 30.5 percent. Darker means a larger share. All other countries are unshaded because no value is shown for them in this figure, not because their share is zero. National urban definitions differ.",
      "chartNote": "Shaded values are the four highlighted countries only. For regional context, the WUP 2018 revision reported 2018 urban shares of Northern America 82%, Latin America and Caribbean 81%, Europe 74%, Asia 50% and Africa 43%; those regional aggregates do not join to country polygons and are not shaded. Current WDI values for 2018 reflect later UN revisions, so they need not match the 2018-revision regional figures."
     },
@@ -191,7 +191,7 @@
      "title": "Case countries for Lagos, Dhaka, Lima and Jakarta (country locator; no thematic shading drawn)",
      "kind": "locator",
      "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) country polygons; case cities are named in the text and are not point-plotted, and no imagery inset is drawn.",
-     "license": "Natural Earth public domain (base geometry).",
+     "license": "Natural Earth public domain (base geometry); course-drawn schematic overlay (dashed claim/control lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
      "attribution": "Base geometry: Natural Earth 110m Admin 0 Countries (public domain). Case cities are discussed in the text; only their countries are highlighted.",
      "projection": "Equal Earth (equal-area), centred on 10°E",
      "normalization": "Country highlights locate the named cases; city points are not drawn and no areal values are shown.",
@@ -207,7 +207,7 @@
       "naturalearth",
       "wup2018"
      ],
-     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "altText": "Locator: Lagos, Dhaka, Lima, Jakarta. The worked cases sit in West Africa, South Asia, western South America, and Southeast Asia, not in the early-urbanizing West. Highlighted: Nigeria, Bangladesh, Peru, Indonesia."
     }
    ],
@@ -274,14 +274,14 @@
     {
      "question": "A country's urban share is flat while its cities add millions. Which explanation fits best?",
      "options": [
-      "City boundaries were redrawn to exclude suburbs",
-      "Rural population is also growing quickly",
+      "Net migration into cities has slowed sharply",
       "Urban definitions were revised to a higher threshold",
-      "Net migration into cities has slowed sharply"
+      "City boundaries were redrawn to exclude suburbs",
+      "Rural population is also growing quickly"
      ],
-     "answerIndex": 1,
+     "answerIndex": 3,
      "explanation": "If rural and urban populations grow at similar rates, the share stays flat despite large absolute urban growth.",
-     "claimRef": "levels-rates-and-absolute-growth-are-different-quantities",
+     "claimRef": "urbanization-worldwide-definitions:levels-rates-and-absolute-growth-are-different-quantities",
      "mapRef": null,
      "sourceRefs": [
       "wup2018"
@@ -290,14 +290,14 @@
     {
      "question": "Why can India's and China's urban shares not be compared raw?",
      "options": [
-      "Neither country publishes urban population figures",
       "Both use density thresholds with different cutoffs",
-      "Their census reference dates differ by several years",
-      "Definitions and registration rules differ"
+      "Neither country publishes urban population figures",
+      "Definitions and registration rules differ",
+      "Their census reference dates differ by several years"
      ],
-     "answerIndex": 3,
+     "answerIndex": 2,
      "explanation": "Different criteria and registration systems mean the shares measure differently defined categories.",
-     "claimRef": "why-national-definitions-break-raw-comparison",
+     "claimRef": "urbanization-worldwide-definitions:why-national-definitions-break-raw-comparison",
      "mapRef": null,
      "sourceRefs": [
       "wup2018"
@@ -307,13 +307,13 @@
      "question": "On the 2018 map, which region had the lowest urban share?",
      "options": [
       "Africa, at about 43 percent urban",
-      "Asia, at about one half urban",
       "Europe, at about three quarters",
+      "Asia, at about one half urban",
       "Latin America, at about 81 percent"
      ],
      "answerIndex": 0,
      "explanation": "UN DESA put Africa near 43 percent urban in 2018, below Asia near 50 percent.",
-     "claimRef": "levels-rates-and-absolute-growth-are-different-quantities",
+     "claimRef": "urbanization-worldwide-definitions:levels-rates-and-absolute-growth-are-different-quantities",
      "sourceRefs": [
       "wup2018"
      ],
@@ -323,13 +323,13 @@
      "question": "Reclassification increases the urban population by what mechanism?",
      "options": [
       "Rural incomes rise above urban incomes",
+      "People physically move into large cities",
       "Births exceed deaths inside the cities",
-      "Settlements are redesignated as urban",
-      "People physically move into large cities"
+      "Settlements are redesignated as urban"
      ],
-     "answerIndex": 2,
+     "answerIndex": 3,
      "explanation": "Redesignation or boundary extension moves people between categories without migration.",
-     "claimRef": "levels-rates-and-absolute-growth-are-different-quantities",
+     "claimRef": "urbanization-worldwide-definitions:levels-rates-and-absolute-growth-are-different-quantities",
      "mapRef": null,
      "sourceRefs": [
       "wup2018"
@@ -338,14 +338,14 @@
     {
      "question": "Gollin, Jedwab and Vollrath distinguish urbanization paths mainly by what?",
      "options": [
-      "Whether cities sit on coasts or major rivers",
       "Whether primate cities dominate systems",
+      "Whether industrial employment drives growth",
       "Whether housing is mostly owner occupied",
-      "Whether industrial employment drives growth"
+      "Whether cities sit on coasts or major rivers"
      ],
-     "answerIndex": 3,
+     "answerIndex": 1,
      "explanation": "Their typology contrasts industrialization-led urbanization with growth based on services or rents.",
-     "claimRef": "regional-patterns-early-late-and-fast-urbanization",
+     "claimRef": "urbanization-worldwide-definitions:regional-patterns-early-late-and-fast-urbanization",
      "mapRef": null,
      "sourceRefs": [
       "gollin2016"
@@ -354,14 +354,14 @@
     {
      "question": "A choropleth of urban share most risks misleading readers how?",
      "options": [
-      "Large sparse countries dominate visually",
-      "Small island states appear too large",
       "National boundary lines dominate the visual field",
-      "Percentage values need a separate legend"
+      "Percentage values need a separate legend",
+      "Small island states appear too large",
+      "Large sparse countries dominate visually"
      ],
-     "answerIndex": 0,
+     "answerIndex": 3,
      "explanation": "Area is not population, so big low-density states outweigh dense smaller ones.",
-     "claimRef": "common-errors",
+     "claimRef": "urbanization-worldwide-definitions:common-errors",
      "sourceRefs": [
       "hall2018"
      ],
@@ -403,13 +403,13 @@
     {
      "id": "wcr2022",
      "citation": "UN-Habitat, World Cities Report 2022: Envisaging the Future of Cities",
-     "locator": "Background treatment of urban definitions, urbanization levels and rates; no chapter or page pinpoint is claimed for this background record, and dated figures rest on the data sources named with each figure.",
+     "locator": "General treatment of urban definitions, urbanization levels and rates; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
      "vintage": "2022"
     },
     {
      "id": "hall2018",
      "citation": "Hall, T. and Barrett, H., Urban Geography, 5th ed., Routledge, 2018",
-     "locator": "Background treatment of urban definitions, urbanization levels and rates; no chapter or page pinpoint is claimed for this background record, and dated figures rest on the data sources named with each figure.",
+     "locator": "General treatment of urban definitions, urbanization levels and rates; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
      "vintage": "2018"
     },
     {
@@ -432,9 +432,9 @@
     },
     {
      "id": "naturalearth",
-     "citation": "Natural Earth, 1:110m Admin-0 countries and cultural/physical vectors, version 5.1.2 (public domain).",
+     "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
      "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
-     "vintage": "Version 5.1.2"
+     "vintage": "Version not recorded"
     },
     {
      "id": "wup2025",
@@ -455,7 +455,8 @@
        "sourceRefs": [
         "wup2018",
         "montgomery2008"
-       ]
+       ],
+       "mapRef": "u1-urban-share"
       },
       {
        "heading": "Why national definitions break raw comparison",
@@ -488,7 +489,8 @@
         "hall2018",
         "wcr2022",
         "wup2018"
-       ]
+       ],
+       "mapRef": "u1-cases"
       },
       {
        "heading": "Common errors",
@@ -541,7 +543,8 @@
         "wup2018",
         "montgomery2008",
         "gollin2016"
-       ]
+       ],
+       "mapRef": "u1-urban-share"
       },
       {
        "heading": "Worked cases: Lagos, Dhaka, Lima, and Jakarta",
@@ -554,7 +557,8 @@
         "hall2018",
         "wcr2022",
         "wup2018"
-       ]
+       ],
+       "mapRef": "u1-cases"
       },
       {
        "heading": "Common errors",
@@ -716,7 +720,7 @@
      "title": "Countries containing megacities of ten million or more, 2018 (country locator; no thematic shading drawn)",
      "kind": "locator",
      "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) country polygons; case cities are named in the text and are not point-plotted, and no imagery inset is drawn.",
-     "license": "Natural Earth public domain (base geometry).",
+     "license": "Natural Earth public domain (base geometry); course-drawn schematic overlay (dashed claim/control lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
      "attribution": "Base geometry: Natural Earth 110m Admin 0 Countries (public domain). Case cities are discussed in the text; only their countries are highlighted.",
      "projection": "Equal Earth (equal-area), centred on 10°E",
      "normalization": "Country highlights locate countries containing named 2018 megacities; city points, circles and size classes are not drawn.",
@@ -776,7 +780,7 @@
        "sourceRef": "wup2018"
       }
      ],
-     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "altText": "Megacities of ten million or more, 2018. Most megacities are in Asia, with others in Africa and Latin America; few are in the West. Highlighted: Japan, India, China, Brazil, Mexico, Egypt, Nigeria, Pakistan, Bangladesh, Indonesia. Chart values: Tokyo: 37 million, agglomeration 2018 approx.; Delhi: 29 million, agglomeration 2018 approx.; Shanghai: 26 million, agglomeration 2018 approx.; São Paulo: 22 million, agglomeration 2018 approx.; Mexico City: 22 million, agglomeration 2018 approx.; Lagos: 13 million, agglomeration 2018 approx."
     },
     {
@@ -876,14 +880,14 @@
     {
      "question": "On a log-log rank-size plot, a straight line indicates what pattern?",
      "options": [
-      "City sizes increase as rank increases",
-      "Sizes fall in inverse proportion to rank",
       "One city is much larger than the second city",
+      "Sizes fall in inverse proportion to rank",
+      "City sizes increase as rank increases",
       "City sizes cluster within a narrow range"
      ],
      "answerIndex": 1,
      "explanation": "The rank-size rule predicts a straight line when log size is plotted against log rank.",
-     "claimRef": "rank-size-and-primacy-as-descriptions",
+     "claimRef": "city-systems-hierarchy:rank-size-and-primacy-as-descriptions",
      "sourceRefs": [
       "pacione2009"
      ],
@@ -892,14 +896,14 @@
     {
      "question": "Which pair best illustrates a primate system?",
      "options": [
-      "Lima and Arequipa in Peru today",
       "Mumbai and Delhi in India today",
+      "São Paulo and Rio in Brazil",
       "Shanghai and Beijing in China",
-      "São Paulo and Rio in Brazil"
+      "Lima and Arequipa in Peru today"
      ],
-     "answerIndex": 0,
+     "answerIndex": 3,
      "explanation": "Lima is many times larger than Peru's second city, the classic primacy pattern.",
-     "claimRef": "rank-size-and-primacy-as-descriptions",
+     "claimRef": "city-systems-hierarchy:rank-size-and-primacy-as-descriptions",
      "mapRef": null,
      "sourceRefs": [
       "hall2018"
@@ -908,14 +912,14 @@
     {
      "question": "Using city-proper data to test hierarchy mainly risks what distortion?",
      "options": [
-      "Overcounting rural residents as urban",
-      "Understating every city's true income",
       "Municipal fragmentation shrinking some cities",
-      "Double counting people in two countries"
+      "Overcounting rural residents as urban",
+      "Double counting people in two countries",
+      "Understating every city's true income"
      ],
-     "answerIndex": 2,
+     "answerIndex": 0,
      "explanation": "Fragmented municipalities exclude suburbs, making functionally large cities look small.",
-     "claimRef": "measuring-hierarchy-honestly",
+     "claimRef": "city-systems-hierarchy:measuring-hierarchy-honestly",
      "mapRef": null,
      "sourceRefs": [
       "wup2018"
@@ -924,14 +928,14 @@
     {
      "question": "The 2018 megacity list was dominated by cities in which region?",
      "options": [
-      "Northern America and western Europe",
+      "Oceania and the Pacific island states",
       "Asia, with Africa and Latin America",
-      "Central Asia and the Caucasus region",
-      "Oceania and the Pacific island states"
+      "Northern America and western Europe",
+      "Central Asia and the Caucasus region"
      ],
      "answerIndex": 1,
      "explanation": "Most of the 33 megacities in 2018 were Asian, with others in Africa and Latin America.",
-     "claimRef": "megacities-where-the-largest-places-now-are",
+     "claimRef": "city-systems-hierarchy:megacities-where-the-largest-places-now-are",
      "sourceRefs": [
       "wup2018"
      ],
@@ -940,14 +944,14 @@
     {
      "question": "A high primacy ratio by itself proves which conclusion?",
      "options": [
-      "That the capital city is badly governed",
-      "Nothing about welfare without more evidence",
+      "That migration to the capital city should stop altogether",
       "That smaller cities receive no investment",
-      "That migration to the capital city should stop altogether"
+      "Nothing about welfare without more evidence",
+      "That the capital city is badly governed"
      ],
-     "answerIndex": 1,
+     "answerIndex": 2,
      "explanation": "Primacy describes size structure; welfare claims need separate evidence.",
-     "claimRef": "evidence-limits-and-what-hierarchies-cannot-show",
+     "claimRef": "city-systems-hierarchy:evidence-limits-and-what-hierarchies-cannot-show",
      "mapRef": null,
      "sourceRefs": [
       "hall2018"
@@ -956,14 +960,14 @@
     {
      "question": "Federal structure and several regional economies tend to produce what?",
      "options": [
-      "A flatter, polycentric hierarchy",
+      "A single primate city dominating the hierarchy",
+      "A hierarchy headed by one capital city",
       "A single primate capital city",
-      "No cities above one million",
-      "Rank-size slopes near zero always"
+      "A flatter, polycentric hierarchy"
      ],
-     "answerIndex": 0,
+     "answerIndex": 3,
      "explanation": "Multiple regional centres distribute large-city population across the system.",
-     "claimRef": "why-systems-take-different-shapes",
+     "claimRef": "city-systems-hierarchy:why-systems-take-different-shapes",
      "mapRef": null,
      "sourceRefs": [
       "hall2018"
@@ -1005,19 +1009,19 @@
     {
      "id": "wcr2022",
      "citation": "UN-Habitat, World Cities Report 2022: Envisaging the Future of Cities",
-     "locator": "Background treatment of city systems, rank-size, primacy and megacities; no chapter or page pinpoint is claimed for this background record, and dated figures rest on the data sources named with each figure.",
+     "locator": "General treatment of city systems, rank-size, primacy and megacities; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
      "vintage": "2022"
     },
     {
      "id": "hall2018",
      "citation": "Hall, T. and Barrett, H., Urban Geography, 5th ed., Routledge, 2018",
-     "locator": "Background treatment of city systems, rank-size, primacy and megacities; no chapter or page pinpoint is claimed for this background record, and dated figures rest on the data sources named with each figure.",
+     "locator": "General treatment of city systems, rank-size, primacy and megacities; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
      "vintage": "2018"
     },
     {
      "id": "pacione2009",
      "citation": "Pacione, M., Urban Geography: A Global Perspective, 3rd ed., Routledge, 2009",
-     "locator": "Background treatment of urban structure and housing; no chapter or page pinpoint is claimed for this background record, and dated figures rest on the data sources named with each figure.",
+     "locator": "General treatment of urban structure and housing; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
      "vintage": "2009"
     },
     {
@@ -1028,9 +1032,9 @@
     },
     {
      "id": "naturalearth",
-     "citation": "Natural Earth, 1:110m Admin-0 countries and cultural/physical vectors, version 5.1.2 (public domain).",
+     "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
      "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
-     "vintage": "Version 5.1.2"
+     "vintage": "Version not recorded"
     },
     {
      "id": "wup2025",
@@ -1051,7 +1055,8 @@
        "sourceRefs": [
         "hall2018",
         "pacione2009"
-       ]
+       ],
+       "mapRef": "u2-ranksize"
       },
       {
        "heading": "Measuring hierarchy honestly",
@@ -1071,7 +1076,8 @@
        "sourceRefs": [
         "wup2018",
         "wcr2022"
-       ]
+       ],
+       "mapRef": "u2-megacities"
       },
       {
        "heading": "Why systems take different shapes",
@@ -1109,7 +1115,8 @@
        "sourceRefs": [
         "hall2018",
         "pacione2009"
-       ]
+       ],
+       "mapRef": "u2-ranksize"
       },
       {
        "heading": "Measuring hierarchy honestly",
@@ -1133,7 +1140,8 @@
        "sourceRefs": [
         "wup2018",
         "wcr2022"
-       ]
+       ],
+       "mapRef": "u2-megacities"
       },
       {
        "heading": "Why systems take different shapes",
@@ -1350,7 +1358,7 @@
      "title": "Case countries for desakota corridors and informal peripheries: Indonesia, Bangladesh, Nigeria and Peru (country locator)",
      "kind": "locator",
      "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) country polygons; case cities are named in the text and are not point-plotted, and no imagery inset is drawn.",
-     "license": "Natural Earth public domain (base geometry).",
+     "license": "Natural Earth public domain (base geometry); course-drawn schematic overlay (dashed claim/control lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
      "attribution": "Base geometry: Natural Earth 110m Admin 0 Countries (public domain). Case cities are discussed in the text; only their countries are highlighted.",
      "projection": "Equal Earth (equal-area), centred on 10°E",
      "normalization": "Country highlights locate the named cases; corridors, built-up extents and city points are not drawn.",
@@ -1366,7 +1374,7 @@
       "naturalearth",
       "mcgee1991"
      ],
-     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "altText": "Desakota corridors and informal peripheries: Jakarta, Dhaka, Lagos, Lima locators. Corridor and peripheral self-built growth break ring-model expectations in these cases. Highlighted: Indonesia, Bangladesh, Nigeria, Peru."
     }
    ],
@@ -1432,14 +1440,14 @@
     {
      "question": "Which assumption do all three classic models share?",
      "options": [
-      "A formal land market allocating by bid rent",
+      "State allocation of all urban housing",
       "Informal transport dominating accessibility",
-      "Customary tenure governing peripheral land",
-      "State allocation of all urban housing"
+      "A formal land market allocating by bid rent",
+      "Customary tenure governing peripheral land"
      ],
-     "answerIndex": 0,
+     "answerIndex": 2,
      "explanation": "Each assumes market sorting by willingness to pay for accessibility.",
-     "claimRef": "the-three-classic-models-and-their-mechanisms",
+     "claimRef": "intra-urban-structure-models:the-three-classic-models-and-their-mechanisms",
      "mapRef": null,
      "sourceRefs": [
       "pacione2009"
@@ -1448,14 +1456,14 @@
     {
      "question": "Desakota regions are best described as which pattern?",
      "options": [
-      "Corridors mixing farms, industry, settlement",
+      "Satellite towns built by the state",
       "Wedges of elite housing along a coast",
       "Rings of housing around a single centre",
-      "Satellite towns built by the state"
+      "Corridors mixing farms, industry, settlement"
      ],
-     "answerIndex": 0,
+     "answerIndex": 3,
      "explanation": "McGee described dense mixed-use corridors without sharp urban-rural breaks.",
-     "claimRef": "failure-modes-outside-the-west",
+     "claimRef": "intra-urban-structure-models:failure-modes-outside-the-west",
      "sourceRefs": [
       "mcgee1991"
      ],
@@ -1464,14 +1472,14 @@
     {
      "question": "A peripheral self-built district that consolidates over decades fits which model best?",
      "options": [
-      "Harris and Ullman's port nucleus",
-      "Hoyt sector along a rail line",
       "Burgess transition zone, renamed",
-      "Griffin and Ford's Latin American model"
+      "Griffin and Ford's Latin American model",
+      "Hoyt sector along a rail line",
+      "Harris and Ullman's port nucleus"
      ],
-     "answerIndex": 3,
+     "answerIndex": 1,
      "explanation": "Peripheral squatter zones that accrete and consolidate are central to Griffin and Ford.",
-     "claimRef": "alternative-readings-latin-american-and-asian-city-models",
+     "claimRef": "intra-urban-structure-models:alternative-readings-latin-american-and-asian-city-models",
      "mapRef": null,
      "sourceRefs": [
       "pacione2009"
@@ -1480,14 +1488,14 @@
     {
      "question": "Elite housing extending along a coastal ridge illustrates which model?",
      "options": [
-      "Sector extension along desirable terrain",
+      "Desakota corridor urbanization",
       "Concentric zones around the centre",
       "Multiple nuclei around a university and hospital complex",
-      "Desakota corridor urbanization"
+      "Sector extension along desirable terrain"
      ],
-     "answerIndex": 0,
+     "answerIndex": 3,
      "explanation": "Hoyt's wedges follow transport routes and amenity terrain such as coasts.",
-     "claimRef": "evidence-limits-and-testing-a-model-in-a-new-city",
+     "claimRef": "intra-urban-structure-models:evidence-limits-and-testing-a-model-in-a-new-city",
      "sourceRefs": [
       "pacione2009"
      ],
@@ -1496,14 +1504,14 @@
     {
      "question": "Treating informal settlements as Burgess's transition zone errs mainly how?",
      "options": [
-      "They contain few renters relative to owners",
-      "They consolidate slowly and unevenly over time",
       "Their location and tenure logic differ",
-      "They cluster near the centre of the city"
+      "They contain few renters relative to owners",
+      "They cluster near the centre of the city",
+      "They consolidate slowly and unevenly over time"
      ],
-     "answerIndex": 2,
+     "answerIndex": 0,
      "explanation": "Informal location reflects livelihoods, kin and tolerated occupation, not only bid rent.",
-     "claimRef": "common-errors",
+     "claimRef": "intra-urban-structure-models:common-errors",
      "mapRef": null,
      "sourceRefs": [
       "roy2005"
@@ -1512,14 +1520,14 @@
     {
      "question": "A model fails in a new city. The most productive response is what?",
      "options": [
-      "Average the three classic models together",
-      "Discard all such models as useless everywhere",
+      "Retain the model and treat the city as an exception",
+      "Redraw the city map to fit the rings",
       "Identify the missing institution it assumed",
-      "Redraw the city map to fit the rings"
+      "Average the three classic models together"
      ],
      "answerIndex": 2,
      "explanation": "Failure locates scope conditions: tenure, state planning, or transport institutions.",
-     "claimRef": "what-the-models-still-explain",
+     "claimRef": "intra-urban-structure-models:what-the-models-still-explain",
      "mapRef": null,
      "sourceRefs": [
       "hall2018"
@@ -1555,19 +1563,19 @@
     {
      "id": "pacione2009",
      "citation": "Pacione, M., Urban Geography: A Global Perspective, 3rd ed., Routledge, 2009",
-     "locator": "Background treatment of urban structure and housing; no chapter or page pinpoint is claimed for this background record, and dated figures rest on the data sources named with each figure.",
+     "locator": "General treatment of urban structure and housing; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
      "vintage": "2009"
     },
     {
      "id": "knox2010",
      "citation": "Knox, P. and Pinch, S., Urban Social Geography: An Introduction, 6th ed., Routledge, 2010",
-     "locator": "Background treatment of intra-urban structure models and their limits; no chapter or page pinpoint is claimed for this background record, and dated figures rest on the data sources named with each figure.",
+     "locator": "General treatment of intra-urban structure models and their limits; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
      "vintage": "2010"
     },
     {
      "id": "hall2018",
      "citation": "Hall, T. and Barrett, H., Urban Geography, 5th ed., Routledge, 2018",
-     "locator": "Background treatment of intra-urban structure models and their limits; no chapter or page pinpoint is claimed for this background record, and dated figures rest on the data sources named with each figure.",
+     "locator": "General treatment of intra-urban structure models and their limits; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
      "vintage": "2018"
     },
     {
@@ -1584,9 +1592,9 @@
     },
     {
      "id": "naturalearth",
-     "citation": "Natural Earth, 1:110m Admin-0 countries and cultural/physical vectors, version 5.1.2 (public domain).",
+     "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
      "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
-     "vintage": "Version 5.1.2"
+     "vintage": "Version not recorded"
     }
    ],
    "lecture": {
@@ -1602,7 +1610,8 @@
         "pacione2009",
         "knox2010",
         "hall2018"
-       ]
+       ],
+       "mapRef": "u3-models"
       },
       {
        "heading": "What the models still explain",
@@ -1623,7 +1632,8 @@
         "mcgee1991",
         "roy2005",
         "hall2018"
-       ]
+       ],
+       "mapRef": "u3-desakota"
       },
       {
        "heading": "Alternative readings: Latin American and Asian city models",
@@ -1662,7 +1672,8 @@
         "pacione2009",
         "knox2010",
         "hall2018"
-       ]
+       ],
+       "mapRef": "u3-models"
       },
       {
        "heading": "What the models still explain",
@@ -1687,7 +1698,8 @@
         "mcgee1991",
         "roy2005",
         "hall2018"
-       ]
+       ],
+       "mapRef": "u3-desakota"
       },
       {
        "heading": "Alternative readings: Latin American and Asian city models",
@@ -1781,7 +1793,7 @@
     },
     {
      "heading": "Policy options and what evidence supports",
-     "body": "Four broad responses recur. Clearance and resettlement remove settlements, usually to peripheral sites; evidence from Delhi, Nairobi, and Lagos shows livelihood losses, longer commutes, and frequent return or new informal settlement, though governments defend clearance on hazard or infrastructure grounds, claims that must be checked site by site. In situ upgrading provides water, sanitation, drainage, paths, and sometimes tenure regularization where people already live; it preserves livelihoods and is generally cheaper per household, but requires the state to accept the settlement's permanence. Land titling alone, popularized as unlocking credit, shows mixed evidence: titles can raise security and investment, but credit effects are modest where incomes are informal, and titling can raise prices and displace tenants. Rental and social housing at scale remain rare in these cities. The honest summary is comparative and evidence-graded. Turley and colleagues' systematic review (2013) of slum-upgrading evaluations found a weak evidence base: limited consistent evidence that upgrading may reduce diarrhoea and water expenses, mixed or very-low-quality evidence for poverty, employment, education and parasitic infection, and many welfare outcomes simply unmeasured. The case for in situ upgrading therefore rests substantially on a mechanism — preserving location, livelihoods and social networks that clearance destroys — rather than on proven universal superiority in trials. Clearance performs worst on resident welfare in the documented cases unless genuine hazard leaves no alternative, and that hazard claim must be checked site by site.",
+     "body": "Four broad responses recur. Clearance and resettlement remove settlements, usually to peripheral sites; evidence from Delhi, Nairobi, and Lagos shows livelihood losses, longer commutes, and frequent return or new informal settlement, where clearance is proposed on hazard or infrastructure grounds, that evidence must be checked site by site. In situ upgrading provides water, sanitation, drainage, paths, and sometimes tenure regularization where people already live; it preserves livelihoods and is generally cheaper per household, but requires the state to accept the settlement's permanence. Land titling alone, popularized as unlocking credit, shows mixed evidence: titles can raise security and investment, but credit effects are modest where incomes are informal, and titling can raise prices and displace tenants. Rental and social housing at scale remain rare in these cities. The honest summary is comparative and evidence-graded. Turley and colleagues' systematic review (2013) of slum-upgrading evaluations found a weak evidence base: limited consistent evidence that upgrading may reduce diarrhoea and water expenses, mixed or very-low-quality evidence for poverty, employment, education and parasitic infection, and many welfare outcomes simply unmeasured. The case for in situ upgrading therefore rests substantially on a mechanism — preserving location, livelihoods and social networks that clearance destroys — rather than on proven universal superiority in trials. Clearance performs worst on resident welfare in the documented cases unless genuine hazard leaves no alternative, and that hazard claim must be checked site by site.",
      "sourceRefs": [
       "wcr2022",
       "hall2018",
@@ -1868,7 +1880,7 @@
      "title": "Informal settlement case countries: Nigeria, Bangladesh, Peru and Kenya (country locator; no thematic shading drawn)",
      "kind": "locator",
      "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) country polygons; case cities are named in the text and are not point-plotted, and no imagery inset is drawn.",
-     "license": "Natural Earth public domain (base geometry).",
+     "license": "Natural Earth public domain (base geometry); course-drawn schematic overlay (dashed claim/control lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
      "attribution": "Base geometry: Natural Earth 110m Admin 0 Countries (public domain). Case cities are discussed in the text; only their countries are highlighted.",
      "projection": "Equal Earth (equal-area), centred on 10°E",
      "normalization": "Country highlights locate the named cases; settlement extents and city points are not drawn, and deprivation is not inferred from imagery.",
@@ -1884,15 +1896,15 @@
       "naturalearth",
       "hall2018"
      ],
-     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "altText": "Informal settlement cases: Lagos, Dhaka, Lima, Nairobi. Core cases span West and East Africa, South Asia, and western South America. Highlighted: Nigeria, Kenya, Bangladesh, Peru."
     },
     {
      "id": "u4-slum-share",
      "title": "Slum population as share of urban population, 2022 (SDG 11.1.1 based; highlighted countries shaded)",
      "kind": "choropleth",
-     "dataSource": "Natural Earth 1:110m country polygons joined on ISO3 to World Bank World Development Indicators series EN.POP.SLUM.UR.ZS (population living in slums, % of urban population; underlying UN-Habitat Urban Indicators Database, SDG 11.1.1 basis), reference year 2022, WDI vintage last updated 2026-12-16, fetched from the World Bank API 2026-12-31. India has no 2022 value in the series and is highlighted but unshaded (no data, not zero).",
-     "license": "Natural Earth public domain (base geometry); data values: World Bank, World Development Indicators, CC BY 4.0 (The World Bank: World Development Indicators: data source as named in attribution); original rendering",
+     "dataSource": "Natural Earth 110m country polygons joined on ISO3 to World Bank World Development Indicators series EN.POP.SLUM.UR.ZS (population living in slums, % of urban population; underlying UN-Habitat Urban Indicators Database, SDG 11.1.1 basis), reference year 2022, WDI vintage last updated 2026-12-16, fetched from the World Bank API 2026-12-31. India has no 2022 value in the series and is highlighted but unshaded (no data, not zero).",
+     "license": "Natural Earth public domain (base geometry); data values: World Bank, World Development Indicators, CC BY 4.0 (The World Bank: World Development Indicators: data source as named in attribution); original rendering; course-drawn schematic overlay (dashed claim/control lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
      "attribution": "Base geometry: Natural Earth (public domain). Data: The World Bank: World Development Indicators: UN-Habitat Urban Indicators Database (series EN.POP.SLUM.UR.ZS), CC BY 4.0.",
      "projection": "Equal Earth (equal-area), centred on 10°E",
      "normalization": "Slum population as a percentage of urban population, 2022, under the UN-Habitat deprivation definition; a share, never a raw count. Values rounded to one decimal place.",
@@ -1911,7 +1923,7 @@
       "wdi",
       "naturalearth"
      ],
-     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "altText": "Choropleth shading five highlighted countries by slum population as a share of urban population in 2022 (WDI series EN.POP.SLUM.UR.ZS, underlying UN-Habitat): Bangladesh 51.5 percent, Nigeria 48.5 percent, Peru 45.1 percent, Kenya 40.5 percent, Indonesia 19.4 percent. Darker means a larger share. India is highlighted but unshaded because the series has no 2022 value for it; all other countries are unshaded because no value is shown for them.",
      "chartData": [
       {
@@ -2010,14 +2022,14 @@
     {
      "question": "A titled house without sanitation is best described how?",
      "options": [
-      "Informal in tenure, formal in services",
       "Informal in tenure and deprived in services",
-      "Formal in tenure and adequate in services",
-      "Formal in tenure, deprived in services"
+      "Formal in tenure, deprived in services",
+      "Informal in tenure, formal in services",
+      "Formal in tenure and adequate in services"
      ],
-     "answerIndex": 3,
+     "answerIndex": 1,
      "explanation": "Tenure, structure and services are separable dimensions of informality.",
-     "claimRef": "defining-informality-without-conflating-its-parts",
+     "claimRef": "informal-settlements-self-built-housing:defining-informality-without-conflating-its-parts",
      "mapRef": null,
      "sourceRefs": [
       "roy2005",
@@ -2027,14 +2039,14 @@
     {
      "question": "Which case is known for organized peripheral invasions that consolidated?",
      "options": [
-      "Barriadas in Lima, Peru",
       "Makoko in Lagos, Nigeria",
-      "Bustees in Dhaka, Bangladesh",
-      "Kibera in Nairobi, Kenya"
+      "Kibera in Nairobi, Kenya",
+      "Barriadas in Lima, Peru",
+      "Bustees in Dhaka, Bangladesh"
      ],
-     "answerIndex": 0,
+     "answerIndex": 2,
      "explanation": "Lima's barriadas consolidated over decades into recognized districts.",
-     "claimRef": "four-core-cases-compared",
+     "claimRef": "informal-settlements-self-built-housing:four-core-cases-compared",
      "sourceRefs": [
       "hall2018"
      ],
@@ -2044,13 +2056,13 @@
      "question": "In situ upgrading is generally favoured in evaluations mainly because it does what?",
      "options": [
       "Raises land values fastest for existing owners",
-      "Requires no state acceptance at all",
       "Removes residents from hazardous land",
+      "Requires no state acceptance at all",
       "Preserves livelihoods and location access"
      ],
      "answerIndex": 3,
      "explanation": "Keeping residents near jobs and networks protects incomes while services improve; note the evaluation evidence is weak (Turley et al. 2013): the strongest argument is preserving location and livelihoods, not proven superiority on every measured outcome.",
-     "claimRef": "policy-options-and-what-evidence-supports",
+     "claimRef": "informal-settlements-self-built-housing:policy-options-and-what-evidence-supports",
      "mapRef": null,
      "sourceRefs": [
       "wcr2022",
@@ -2060,14 +2072,14 @@
     {
      "question": "Land titling programmes most often disappoint on which promised effect?",
      "options": [
+      "Unlocking large volumes of credit",
       "Encouraging housing investment somewhat",
       "Recording parcels in a cadastre",
-      "Unlocking large volumes of credit",
       "Raising perceived tenure security"
      ],
-     "answerIndex": 2,
+     "answerIndex": 0,
      "explanation": "Credit effects are modest where incomes are informal and lenders remain cautious.",
-     "claimRef": "policy-options-and-what-evidence-supports",
+     "claimRef": "informal-settlements-self-built-housing:policy-options-and-what-evidence-supports",
      "mapRef": null,
      "sourceRefs": [
       "wcr2022"
@@ -2076,14 +2088,14 @@
     {
      "question": "On the slum-share map, grey countries should be read as what?",
      "options": [
-      "Countries that abolished urban poverty",
-      "Missing or non-comparable data, not zero",
       "Countries with only informal housing",
+      "Missing or non-comparable data, not zero",
+      "Countries that abolished urban poverty",
       "Zero recorded slum population in national statistics"
      ],
      "answerIndex": 1,
      "explanation": "No-data is shown grey and never coloured as zero.",
-     "claimRef": "defining-informality-without-conflating-its-parts",
+     "claimRef": "informal-settlements-self-built-housing:defining-informality-without-conflating-its-parts",
      "sourceRefs": [
       "unhabitat_sdg"
      ],
@@ -2093,13 +2105,13 @@
      "question": "Designing upgrading only for owner-occupiers in Kibera would miss whom?",
      "options": [
       "Government land administrators nearby",
-      "Tenants renting single rooms there",
       "Residents of formal estates elsewhere",
+      "Tenants renting single rooms there",
       "Structure owners who rent out rooms"
      ],
-     "answerIndex": 1,
+     "answerIndex": 2,
      "explanation": "Many residents are tenants of structure owners, not owner-builders; note the evaluation evidence is weak (Turley et al. 2013): the strongest argument is preserving location and livelihoods, not proven superiority on every measured outcome.",
-     "claimRef": "four-core-cases-compared",
+     "claimRef": "informal-settlements-self-built-housing:four-core-cases-compared",
      "mapRef": null,
      "sourceRefs": [
       "hall2018",
@@ -2155,13 +2167,13 @@
     {
      "id": "hall2018",
      "citation": "Hall, T. and Barrett, H., Urban Geography, 5th ed., Routledge, 2018",
-     "locator": "Background treatment of informal settlements, self-built housing and upgrading; no chapter or page pinpoint is claimed for this background record, and dated figures rest on the data sources named with each figure.",
+     "locator": "General treatment of informal settlements, self-built housing and upgrading; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
      "vintage": "2018"
     },
     {
      "id": "wcr2022",
      "citation": "UN-Habitat, World Cities Report 2022: Envisaging the Future of Cities",
-     "locator": "Background treatment of informal settlements, self-built housing and upgrading; no chapter or page pinpoint is claimed for this background record, and dated figures rest on the data sources named with each figure.",
+     "locator": "General treatment of informal settlements, self-built housing and upgrading; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
      "vintage": "2022"
     },
     {
@@ -2172,9 +2184,9 @@
     },
     {
      "id": "naturalearth",
-     "citation": "Natural Earth, 1:110m Admin-0 countries and cultural/physical vectors, version 5.1.2 (public domain).",
+     "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
      "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
-     "vintage": "Version 5.1.2"
+     "vintage": "Version not recorded"
     },
     {
      "id": "wdi",
@@ -2202,7 +2214,8 @@
         "roy2005",
         "dovey2011",
         "unhabitat_sdg"
-       ]
+       ],
+       "mapRef": "u4-slum-share"
       },
       {
        "heading": "Four core cases compared",
@@ -2213,7 +2226,8 @@
         "hall2018",
         "wcr2022",
         "dovey2011"
-       ]
+       ],
+       "mapRef": "u4-cases"
       },
       {
        "heading": "How settlements form and consolidate",
@@ -2264,7 +2278,8 @@
         "roy2005",
         "dovey2011",
         "unhabitat_sdg"
-       ]
+       ],
+       "mapRef": "u4-slum-share"
       },
       {
        "heading": "Four core cases compared",
@@ -2296,7 +2311,7 @@
        "heading": "Policy options and what evidence supports",
        "bullets": [
         "Four broad responses recur.",
-        "Clearance and resettlement remove settlements, usually to peripheral sites; evidence from Delhi, Nairobi, and Lagos shows livelihood losses, longer commutes, and frequent return or new informal settlement, though governments defend clearance on hazard or infrastructure grounds, claims that must be checked site by site.",
+        "Clearance and resettlement remove settlements, usually to peripheral sites; evidence from Delhi, Nairobi, and Lagos shows livelihood losses, longer commutes, and frequent return or new informal settlement, where clearance is proposed on hazard or infrastructure grounds, that evidence must be checked site by site.",
         "In situ upgrading provides water, sanitation, drainage, paths, and sometimes tenure regularization where people already live; it preserves livelihoods and is generally cheaper per household, but requires the state to accept the settlement's permanence."
        ],
        "sourceRefs": [
@@ -2329,7 +2344,8 @@
         "unhabitat_sdg",
         "dovey2011",
         "wcr2022"
-       ]
+       ],
+       "mapRef": "u4-cases"
       }
      ]
     }
@@ -2365,7 +2381,7 @@
     },
     {
      "heading": "Comparative systems: Singapore, Vienna, Latin America, African cities",
-     "body": "Singapore houses most residents in public flats sold on long leases, built by a state agency on largely state-owned land, financed through compulsory savings; it is ownership in form, state provision in substance, and it achieved broad housed provision while raising questions about asset dependence and ethnic quotas. Vienna's social and municipal renting houses a large share of the city at regulated rents, showing renting can be a permanent, high-quality tenure where supply is sustained. Much of Latin America promoted individual ownership through titling and subsidized credit, expanding formal ownership while peripheral location and transport costs undermined affordability. In many African cities, customary land authorities allocate peri-urban plots, informal rental supplies rooms, and formal mortgage finance reaches a small minority, so the effective housing system is largely informal regardless of official policy. Each system reflects land ownership history and state capacity as much as housing preference.",
+     "body": "Singapore houses most residents in public flats sold on long leases, built by a state agency on largely state-owned land, financed through compulsory savings; it is ownership in form, state provision in substance, and it provided housing to most residents while raising questions about asset dependence and ethnic quotas. Vienna's social and municipal renting houses a large share of the city at regulated rents, showing renting can be a permanent, high-quality tenure where supply is sustained. Much of Latin America promoted individual ownership through titling and subsidized credit, expanding formal ownership while peripheral location and transport costs undermined affordability. In many African cities, customary land authorities allocate peri-urban plots, informal rental supplies rooms, and formal mortgage finance reaches a small minority, so the effective housing system is largely informal regardless of official policy. Each system reflects land ownership history and state capacity as much as housing preference.",
      "sourceRefs": [
       "angel2000",
       "kemeny1995",
@@ -2471,7 +2487,7 @@
      "title": "Housing-system case countries highlighted as locators: Singapore, Austria (Vienna), Peru (Lima) and Ghana (Accra)",
      "kind": "locator",
      "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) country polygons; Vienna, Lima and Accra are named in the text and are not point-plotted.",
-     "license": "Public domain (Natural Earth)",
+     "license": "Public domain (Natural Earth); course-drawn schematic overlay (dashed claim/control lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
      "attribution": "Base geometry: Natural Earth 110m Admin 0 Countries (public domain). Singapore is point-marked; Austria, Peru and Ghana are highlighted to locate Vienna, Lima and Accra.",
      "projection": "Equal Earth (equal-area), centred on 10°E",
      "normalization": "Country highlights locate the cases and Singapore is point-marked; tenure shares are described in the text and no housing outcome is shaded.",
@@ -2487,7 +2503,7 @@
       "naturalearth",
       "angel2000"
      ],
-     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "altText": "Country locator for housing-system cases. Singapore is point-marked; Austria, Peru and Ghana are highlighted to locate Vienna, Lima and Accra, whose city points are not plotted. No housing outcome is shaded.",
      "pointMarkers": [
       "Singapore"
@@ -2498,7 +2514,7 @@
      "title": "Tenure as a bundle of rights (diagram)",
      "kind": "diagram",
      "dataSource": "Original diagram from Angel 2000 and Kemeny 1995 concepts",
-     "license": "Original diagram",
+     "license": "Original diagram; factual values are cited to their sources with attribution, and the illustration itself is original to this course (no source illustration is reproduced).",
      "attribution": "Angel (2000); Kemeny (1995)",
      "projection": "Schematic diagram — no geographic projection",
      "normalization": "Not applicable: rights compared qualitatively. Schematic categories only; equal values show presence, not magnitude; equal schematic boxes, box size encodes no magnitude.",
@@ -2510,7 +2526,7 @@
       "kemeny1995"
      ],
      "boundaryNote": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
-     "altText": "Diagram of tenure as a bundle of five rights: stay securely, exclude others, transfer, borrow against the home, and be compensated if removed. Categories are schematic, not magnitudes. Categories shown: Stay (security); Exclude others; Transfer; Borrow against; Compensation if removed. Equal schematic values do not encode magnitude. Equal schematic boxes: box size encodes no magnitude.",
+     "altText": "Diagram of tenure as a bundle of five rights: stay securely, exclude others, transfer, borrow against the home, and be compensated if removed. Categories are schematic, not magnitudes. Categories shown: Stay (security); Exclude others; Transfer; Borrow against; Compensation if removed. Equal schematic boxes: box size encodes no magnitude.",
      "chartData": [
       {
        "label": "Stay (security)",
@@ -2607,14 +2623,14 @@
     {
      "question": "A secure Vienna tenant versus a foreclosure-facing owner shows what point?",
      "options": [
-      "Ownership usually provides stronger tenure security",
       "Labels predict less than rights bundles",
       "Social housing removes most housing risk",
+      "Ownership usually provides stronger tenure security",
       "Renting usually provides stronger security than owning"
      ],
-     "answerIndex": 1,
+     "answerIndex": 0,
      "explanation": "Security depends on the rights and risks attached, not the tenure label.",
-     "claimRef": "tenure-types-and-what-each-actually-provides",
+     "claimRef": "housing-systems-tenure:tenure-types-and-what-each-actually-provides",
      "sourceRefs": [
       "kemeny1995"
      ],
@@ -2623,14 +2639,14 @@
     {
      "question": "Formal developers building only for higher incomes mainly reflects what?",
      "options": [
-      "Building codes banning small units",
-      "Household preference for large homes",
       "Land and finance costs pricing out others",
-      "Absence of demand from poorer groups"
+      "Absence of demand from poorer groups",
+      "Household preference for large homes",
+      "Building codes banning small units"
      ],
-     "answerIndex": 2,
+     "answerIndex": 0,
      "explanation": "Serviced land prices and mortgage requirements exclude low-income buyers.",
-     "claimRef": "finance-land-and-why-formal-housing-stays-unaffordable",
+     "claimRef": "housing-systems-tenure:finance-land-and-why-formal-housing-stays-unaffordable",
      "mapRef": null,
      "sourceRefs": [
       "angel2000",
@@ -2640,14 +2656,14 @@
     {
      "question": "Which system houses most residents through state-built leasehold flats?",
      "options": [
+      "Lima in Peru",
       "Vienna, the capital of Austria",
       "Accra in Ghana",
-      "Lima in Peru",
       "Singapore city-state"
      ],
      "answerIndex": 3,
      "explanation": "Singapore's public flats are state provision in ownership form.",
-     "claimRef": "comparative-systems-singapore-vienna-latin-america-african-cities",
+     "claimRef": "housing-systems-tenure:comparative-systems-singapore-vienna-latin-america-african-cities",
      "sourceRefs": [
       "angel2000"
      ],
@@ -2657,13 +2673,13 @@
      "question": "Titling that registers only male household heads risks what outcome?",
      "options": [
       "Expanding rental supply automatically",
-      "Weakening women's tenure security",
       "Raising sanitation coverage directly",
-      "Lowering peripheral land prices"
+      "Lowering peripheral land prices",
+      "Weakening women's tenure security"
      ],
-     "answerIndex": 1,
+     "answerIndex": 3,
      "explanation": "Registration can formalize unequal rights within households.",
-     "claimRef": "tenure-insecurity-as-a-measurable-harm",
+     "claimRef": "housing-systems-tenure:tenure-insecurity-as-a-measurable-harm",
      "mapRef": null,
      "sourceRefs": [
       "angel2000",
@@ -2671,16 +2687,16 @@
      ]
     },
     {
-     "question": "A city reports only the number of housing units completed. Which household outcome cannot be evaluated from that count alone?",
+     "question": "A city reports only the number of housing units completed this year. Which outcome cannot be evaluated from that count alone?",
      "options": [
+      "Which tenure the completed units were built for",
       "How many units were completed in total",
-      "Whether completions rose or fell this year",
-      "How completions compare with last year",
-      "Who was housed, where, and at what cost"
+      "Who was housed, where, and at what cost",
+      "Whether the count is a flow or a stock"
      ],
-     "answerIndex": 3,
-     "explanation": "Outcomes require affordability, location, and recipient data.",
-     "claimRef": "common-errors",
+     "answerIndex": 2,
+     "explanation": "A completions count says nothing about recipients, location or affordability; those outcomes need household, place and cost data. Tenure of completions is a property of the units, recorded with the count.",
+     "claimRef": "housing-systems-tenure:common-errors",
      "mapRef": null,
      "sourceRefs": [
       "wcr2022"
@@ -2690,13 +2706,13 @@
      "question": "Angel's enabling strategy assigns government which role?",
      "options": [
       "Building most finished housing units directly",
-      "Supplying land, infrastructure, finance frameworks",
       "Setting a national rent schedule for dwellings",
+      "Supplying land, infrastructure, finance frameworks",
       "Allocating housing through a national waiting list"
      ],
-     "answerIndex": 1,
+     "answerIndex": 2,
      "explanation": "Households and small builders supply most housing within state-provided frameworks.",
-     "claimRef": "finance-land-and-why-formal-housing-stays-unaffordable",
+     "claimRef": "housing-systems-tenure:finance-land-and-why-formal-housing-stays-unaffordable",
      "mapRef": null,
      "sourceRefs": [
       "angel2000"
@@ -2738,19 +2754,19 @@
     {
      "id": "angel2000",
      "citation": "Angel, S., Housing Policy Matters: A Global Analysis, Oxford University Press, 2000",
-     "locator": "Background treatment of housing systems, tenure types and housing finance; no chapter or page pinpoint is claimed for this background record, and dated figures rest on the data sources named with each figure.",
+     "locator": "General treatment of housing systems, tenure types and housing finance; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
      "vintage": "2000"
     },
     {
      "id": "hall2018",
      "citation": "Hall, T. and Barrett, H., Urban Geography, 5th ed., Routledge, 2018",
-     "locator": "Background treatment of housing systems, tenure types and housing finance; no chapter or page pinpoint is claimed for this background record, and dated figures rest on the data sources named with each figure.",
+     "locator": "General treatment of housing systems, tenure types and housing finance; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
      "vintage": "2018"
     },
     {
      "id": "wcr2022",
      "citation": "UN-Habitat, World Cities Report 2022: Envisaging the Future of Cities",
-     "locator": "Background treatment of housing systems, tenure types and housing finance; no chapter or page pinpoint is claimed for this background record, and dated figures rest on the data sources named with each figure.",
+     "locator": "General treatment of housing systems, tenure types and housing finance; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
      "vintage": "2022"
     },
     {
@@ -2762,14 +2778,14 @@
     {
      "id": "knox2010",
      "citation": "Knox, P. and Pinch, S., Urban Social Geography: An Introduction, 6th ed., Routledge, 2010",
-     "locator": "Background treatment of housing systems, tenure types and housing finance; no chapter or page pinpoint is claimed for this background record, and dated figures rest on the data sources named with each figure.",
+     "locator": "General treatment of housing systems, tenure types and housing finance; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
      "vintage": "2010"
     },
     {
      "id": "naturalearth",
-     "citation": "Natural Earth, 1:110m Admin-0 countries and cultural/physical vectors, version 5.1.2 (public domain).",
+     "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
      "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
-     "vintage": "Version 5.1.2"
+     "vintage": "Version not recorded"
     },
     {
      "id": "ronald2008",
@@ -2791,18 +2807,20 @@
         "kemeny1995",
         "angel2000",
         "hall2018"
-       ]
+       ],
+       "mapRef": "u5-tenure-diagram"
       },
       {
        "heading": "Comparative systems: Singapore, Vienna, Latin America, African cities",
        "bullets": [
-        "Singapore houses most residents in public flats sold on long leases, built by a state agency on largely state-owned land, financed through compulsory savings; it is ownership in form, state provision in substance, and it achieved broad housed provision while raising questions about asset dependence and ethnic quotas."
+        "Singapore houses most residents in public flats sold on long leases, built by a state agency on largely state-owned land, financed through compulsory savings; it is ownership in form, state provision in substance, and it provided housing to most residents while raising questions about asset dependence and ethnic quotas."
        ],
        "sourceRefs": [
         "angel2000",
         "kemeny1995",
         "wcr2022"
-       ]
+       ],
+       "mapRef": "u5-systems"
       },
       {
        "heading": "Finance, land, and why formal housing stays unaffordable",
@@ -2852,12 +2870,13 @@
         "kemeny1995",
         "angel2000",
         "hall2018"
-       ]
+       ],
+       "mapRef": "u5-tenure-diagram"
       },
       {
        "heading": "Comparative systems: Singapore, Vienna, Latin America, African cities",
        "bullets": [
-        "Singapore houses most residents in public flats sold on long leases, built by a state agency on largely state-owned land, financed through compulsory savings; it is ownership in form, state provision in substance, and it achieved broad housed provision while raising questions about asset dependence and ethnic quotas.",
+        "Singapore houses most residents in public flats sold on long leases, built by a state agency on largely state-owned land, financed through compulsory savings; it is ownership in form, state provision in substance, and it provided housing to most residents while raising questions about asset dependence and ethnic quotas.",
         "Vienna's social and municipal renting houses a large share of the city at regulated rents, showing renting can be a permanent, high-quality tenure where supply is sustained.",
         "Much of Latin America promoted individual ownership through titling and subsidized credit, expanding formal ownership while peripheral location and transport costs undermined affordability."
        ],
@@ -2865,7 +2884,8 @@
         "angel2000",
         "kemeny1995",
         "wcr2022"
-       ]
+       ],
+       "mapRef": "u5-systems"
       },
       {
        "heading": "Finance, land, and why formal housing stays unaffordable",
@@ -2961,7 +2981,7 @@
     },
     {
      "heading": "South Asian and Middle Eastern cases",
-     "body": "Vithayathil and Singh used 2001 census ward data for India's seven largest cities to estimate residential segregation by caste and by socioeconomic status, finding high caste segregation that exceeded socioeconomic segregation in each city. Urban-geography syntheses describe durable Hindu-Muslim enclaves in Ahmedabad, Mumbai and Delhi, hardened after riots, where safety-seeking and exclusion reinforce each other; no Hindu-Muslim segregation index is estimated in the sources cited here. In Middle Eastern cities, Beirut's sectarian geography, Jerusalem's divided municipal space — Israel treats the whole city, including East Jerusalem, where Israel extended its law in 1967 and in 1980 enacted a Basic Law declaring united Jerusalem its capital, a status most states do not recognise, while Palestinians claim East Jerusalem as the capital of a Palestinian state — and Gulf cities' labour-camp segregation of migrant workers show sorting by sect, citizenship, and legal status, where the state defines who may live where and for how long. These cases correct a textbook diet of only North American race and European income: the axes of segregation vary, and citizenship and caste can be as spatially powerful as race or class.",
+     "body": "Vithayathil and Singh used 2001 census ward data for India's seven largest cities to estimate residential segregation by caste and by socioeconomic status, finding high caste segregation that exceeded socioeconomic segregation in each city. Urban-geography syntheses describe durable Hindu-Muslim enclaves in Ahmedabad, Mumbai and Delhi, hardened after riots, where safety-seeking and exclusion reinforce each other; the caste study does not estimate a Hindu–Muslim segregation index. Beirut’s sectarian geography shows sorting by sect. Jerusalem’s municipal space is divided in law and services: Israel extended its law to East Jerusalem in 1967 and in 1980 enacted a Basic Law declaring united Jerusalem its capital, a status most states do not recognise, while Palestinian positions claim East Jerusalem as the capital of a Palestinian state. Gulf cities’ labour-camp segregation of migrant workers shows sorting by citizenship and legal status, where the state defines who may live where and for how long. These cases correct a textbook diet of only North American race and European income: the axes of segregation vary, and citizenship and caste can be as spatially powerful as race or class.",
      "sourceRefs": [
       "vithayathil2012",
       "hall2018",
@@ -2990,7 +3010,7 @@
     },
     {
      "heading": "Evidence, limits, and choosing an index",
-     "body": "Index choice should follow the question. Evenness indices suit questions about distribution across a system; exposure indices suit questions about lived experience and contact; concentration and clustering suit questions about spatial form and service provision. Choosing one index invites manipulation, because evenness, isolation and interaction answer different questions; a city can look more integrated on evenness while displacement removes the very residents whose exposure was meant to improve.\n\nMultigroup extensions exist because most cities sort more than two groups, by caste, religion, language, citizenship, and income simultaneously, and pairwise indices can hide the structure.\n\nData limits bind tightly: censuses may not record caste, religion, or ethnicity, may record them inconsistently over time, or may suppress small-area counts for privacy, and informal settlements are undercounted exactly where segregation is most severe. Income segregation, measurable from tax or survey data in some countries, is unavailable in others, forcing proxies such as housing type. Longitudinal comparison requires consistent boundaries or statistical harmonization, without which annexation masquerades as desegregation.\n\nThe strongest studies combine indices at stated scales with mechanism evidence, audit studies, lending and allocation records, policy history, and resident accounts, and they report affluent segregation alongside minority segregation. An index opens the argument; it never closes it.\n\nMaps deserve the same discipline as indices. Dot-density maps with one dot per stated number of residents show where groups actually live without the area distortion of choropleths, while choropleths of group share show composition but exaggerate large, sparse districts. Presenting both, at the same scale and year, prevents either representation from carrying an argument it cannot support, and the legend must state dot value, areal unit, and group definition.",
+     "body": "Index choice should follow the question. Evenness indices suit questions about distribution across a system; exposure indices suit questions about lived experience and contact; concentration and clustering suit questions about spatial form and service provision. Choosing one index invites manipulation, because evenness, isolation and interaction answer different questions; a city can look more integrated on evenness while displacement removes the very residents whose exposure was meant to improve.\n\nMultigroup extensions exist because most cities sort more than two groups, by caste, religion, language, citizenship, and income simultaneously, and pairwise indices can hide the structure.\n\nData limits bind tightly: censuses may not record caste, religion, or ethnicity, may record them inconsistently over time, or may suppress small-area counts for privacy, and informal settlements are undercounted exactly where segregation is most severe. Income segregation, measurable from tax or survey data in some countries, is unavailable in others, forcing proxies such as housing type. Longitudinal comparison requires consistent boundaries or statistical harmonization, without which annexation masquerades as desegregation.\n\nThe strongest studies combine indices at stated scales with mechanism evidence, audit studies, lending and allocation records, policy history, and resident accounts, and they report affluent segregation alongside minority segregation. An index opens the argument; it never closes it.\n\nMaps deserve the same discipline as indices. Dot-density maps with one dot per stated number of residents show the distribution of groups at the resolution of the source data without the area distortion of choropleths; dots are placed within reporting polygons by a stated rule (random or dasymetric, constrained to inhabited land), so a dot’s exact position is not a household address, while choropleths of group share show composition but exaggerate large, sparse districts. Presenting both, at the same scale and year, prevents either representation from carrying an argument it cannot support, and the legend must state dot value, areal unit, and group definition.",
      "sourceRefs": [
       "massey1988",
       "vithayathil2012",
@@ -3055,8 +3075,8 @@
      "id": "u6-cases",
      "title": "Segregation cases: Indian, Middle Eastern, Latin American and African cities (case locator; no thematic shading drawn)",
      "kind": "locator",
-     "dataSource": "Natural Earth 1:110m country polygons; case countries highlighted, cities named in labels and text (no city-level index values plotted)",
-     "license": "Public domain (Natural Earth)",
+     "dataSource": "Natural Earth 110m country polygons; case countries highlighted, cities named in labels and text (no city-level index values plotted)",
+     "license": "Public domain (Natural Earth); course-drawn schematic overlay (dashed claim/control lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
      "attribution": "Base geometry: Natural Earth 110m Admin 0 Countries (public domain). Case countries are highlighted; cities are named in the text and no city-level index values are plotted.",
      "projection": "Equal Earth (equal-area), centred on 10°E",
      "normalization": "Country highlights locate cases only; segregation indices are reported in text with scale, group definition and year, not plotted",
@@ -3073,7 +3093,7 @@
       "naturalearth",
       "vithayathil2012"
      ],
-     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "altText": "Locator highlighting India, Lebanon, Brazil, South Africa and the United Arab Emirates as segregation case countries. No index values are plotted.",
      "pointMarkers": [
       "Lebanon"
@@ -3084,7 +3104,7 @@
      "title": "Worked dissimilarity calculation: two groups of 1,000 in four areas (illustrative counts)",
      "kind": "diagram",
      "dataSource": "Illustrative counts constructed for teaching (group X: 400, 300, 200, 100; group Y: 100, 200, 300, 400; each group totals 1,000); method after Massey and Denton 1988",
-     "license": "Original diagram",
+     "license": "Original diagram; factual values are cited to their sources with attribution, and the illustration itself is original to this course (no source illustration is reproduced).",
      "attribution": "Method after Massey and Denton (1988); counts are original illustrative values constructed for the worked calculation.",
      "projection": "Schematic diagram — no geographic projection",
      "normalization": "Each count divided by its group total (1,000) to give area shares; D is half the sum of absolute share differences",
@@ -3187,13 +3207,13 @@
      "question": "A dissimilarity index of 0.6 means roughly what share must move for evenness?",
      "options": [
       "No movement is needed for evenness",
-      "Sixty percent of all neighbourhoods merge",
       "Six percent of the whole city population",
-      "Sixty percent of one group across areas"
+      "Sixty percent of one group across areas",
+      "Sixty percent of all neighbourhoods merge"
      ],
-     "answerIndex": 3,
+     "answerIndex": 2,
      "explanation": "D is read as the proportion of a group that would need to relocate.",
-     "claimRef": "measuring-segregation-evenness-exposure-concentration",
+     "claimRef": "segregation-spatial-inequality:measuring-segregation-evenness-exposure-concentration",
      "sourceRefs": [
       "massey1988"
      ],
@@ -3202,14 +3222,14 @@
     {
      "question": "A minority that is 10 percent of every neighbourhood has D = 0. Its isolation and majority-exposure indices are:",
      "options": [
-      "Isolation 0.90 and exposure 0.10",
-      "Isolation 0.50 and exposure 0.50",
+      "Isolation 0.00 and exposure 0.00",
       "Isolation 0.10 and exposure 0.90",
-      "Isolation 0.00 and exposure 0.00"
+      "Isolation 0.50 and exposure 0.50",
+      "Isolation 0.90 and exposure 0.10"
      ],
-     "answerIndex": 2,
+     "answerIndex": 1,
      "explanation": "Under even distribution isolation equals the group share (0.10) and exposure to the majority is 0.90; small size lowers isolation rather than raising it.",
-     "claimRef": "measuring-segregation-evenness-exposure-concentration",
+     "claimRef": "segregation-spatial-inequality:measuring-segregation-evenness-exposure-concentration",
      "mapRef": null,
      "sourceRefs": [
       "massey1988"
@@ -3218,30 +3238,30 @@
     {
      "question": "Vithayathil and Singh found caste segregation in large Indian cities was:",
      "options": [
-      "Higher than socioeconomic segregation",
-      "Absent once income was considered",
       "Lower than income segregation in the same cities",
-      "Lower than in most other countries studied"
+      "Lower than in most other countries studied",
+      "Higher than socioeconomic segregation",
+      "Absent once income was considered"
      ],
-     "answerIndex": 0,
+     "answerIndex": 2,
      "explanation": "Using 2001 census ward data for seven large cities, they found high caste segregation exceeding socioeconomic segregation in each city.",
-     "claimRef": "south-asian-and-middle-eastern-cases",
+     "claimRef": "segregation-spatial-inequality:south-asian-and-middle-eastern-cases",
      "sourceRefs": [
       "vithayathil2012"
      ],
      "mapRef": null
     },
     {
-     "question": "Comparing D across cities is invalid without matching:",
+     "question": "Comparing dissimilarity index D between two cities requires matching which three things?",
      "options": [
-      "Language families of resident groups",
-      "The number of neighbourhoods in each city alone",
-      "Climate zone and coastal location",
-      "Areal scale, group definitions and year"
+      "Language families, climate zone and coastal location",
+      "Group definitions, reference year and mayoral term",
+      "Number of neighbourhoods, city area and population size",
+      "Areal scale, group definitions and reference year"
      ],
      "answerIndex": 3,
-     "explanation": "Index values depend on units, categories, and timing.",
-     "claimRef": "measuring-segregation-evenness-exposure-concentration",
+     "explanation": "Index values depend on the areal units, the group categories and the timing; unmatched comparisons confound segregation with measurement.",
+     "claimRef": "segregation-spatial-inequality:measuring-segregation-evenness-exposure-concentration",
      "mapRef": null,
      "sourceRefs": [
       "massey1988"
@@ -3250,14 +3270,14 @@
     {
      "question": "Redlining's legacy is best evidenced by which kind of finding?",
      "options": [
-      "Absence of racial sorting in housing",
       "Present-day gaps tracking historic grade maps",
-      "Equal mortgage access in all districts",
-      "Rising incomes in formerly graded areas"
+      "Rising incomes in formerly graded areas",
+      "Absence of racial sorting in housing",
+      "Equal mortgage access in all districts"
      ],
-     "answerIndex": 1,
+     "answerIndex": 0,
      "explanation": "Wealth, environmental and health gaps align with historic lending grades.",
-     "claimRef": "mechanisms-markets-discrimination-policy-preference",
+     "claimRef": "segregation-spatial-inequality:mechanisms-markets-discrimination-policy-preference",
      "mapRef": null,
      "sourceRefs": [
       "knox2010"
@@ -3266,14 +3286,14 @@
     {
      "question": "Gated affluent districts in São Paulo or Johannesburg illustrate what?",
      "options": [
-      "Exposure rising for low-income residents across the city",
-      "Minority isolation caused by small numbers",
+      "Affluent self-segregation from shared systems",
       "Evenness improving across the whole city",
-      "Affluent self-segregation from shared systems"
+      "Exposure rising for low-income residents across the city",
+      "Minority isolation caused by small numbers"
      ],
-     "answerIndex": 3,
+     "answerIndex": 0,
      "explanation": "High-income withdrawal is segregation by the advantaged, not only of minorities.",
-     "claimRef": "common-errors",
+     "claimRef": "segregation-spatial-inequality:common-errors",
      "mapRef": null,
      "sourceRefs": [
       "hall2018"
@@ -3315,7 +3335,7 @@
     {
      "id": "knox2010",
      "citation": "Knox, P. and Pinch, S., Urban Social Geography: An Introduction, 6th ed., Routledge, 2010",
-     "locator": "Background treatment of residential segregation indices, mechanisms and consequences; no chapter or page pinpoint is claimed for this background record, and dated figures rest on the data sources named with each figure.",
+     "locator": "General treatment of residential segregation indices, mechanisms and consequences; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
      "vintage": "2010"
     },
     {
@@ -3327,26 +3347,26 @@
     {
      "id": "hall2018",
      "citation": "Hall, T. and Barrett, H., Urban Geography, 5th ed., Routledge, 2018",
-     "locator": "Background treatment of residential segregation indices, mechanisms and consequences; no chapter or page pinpoint is claimed for this background record, and dated figures rest on the data sources named with each figure.",
+     "locator": "General treatment of residential segregation indices, mechanisms and consequences; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
      "vintage": "2018"
     },
     {
      "id": "wcr2022",
      "citation": "UN-Habitat, World Cities Report 2022: Envisaging the Future of Cities",
-     "locator": "Background treatment of residential segregation indices, mechanisms and consequences; no chapter or page pinpoint is claimed for this background record, and dated figures rest on the data sources named with each figure.",
+     "locator": "General treatment of residential segregation indices, mechanisms and consequences; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
      "vintage": "2022"
     },
     {
      "id": "lees2008",
      "citation": "Lees, L., Slater, T. and Wyly, E., Gentrification, Routledge, 2008",
-     "locator": "Background treatment of residential segregation indices, mechanisms and consequences; no chapter or page pinpoint is claimed for this background record, and dated figures rest on the data sources named with each figure.",
+     "locator": "General treatment of residential segregation indices, mechanisms and consequences; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
      "vintage": "2008"
     },
     {
      "id": "naturalearth",
-     "citation": "Natural Earth, 1:110m Admin-0 countries and cultural/physical vectors, version 5.1.2 (public domain).",
+     "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
      "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
-     "vintage": "Version 5.1.2"
+     "vintage": "Version not recorded"
     },
     {
      "id": "teaching-values",
@@ -3367,7 +3387,8 @@
        "sourceRefs": [
         "massey1988",
         "knox2010"
-       ]
+       ],
+       "mapRef": "u6-dissimilarity"
       },
       {
        "heading": "Mechanisms: markets, discrimination, policy, preference",
@@ -3383,13 +3404,14 @@
       {
        "heading": "South Asian and Middle Eastern cases",
        "bullets": [
-        "Vithayathil and Singh used 2001 census ward data for India's seven largest cities to estimate residential segregation by caste and by socioeconomic status, finding high caste segregation that exceeded socioeconomic segregation in each city. Urban-geography syntheses describe durable Hindu-Muslim enclaves in Ahmedabad, Mumbai and Delhi, hardened after riots, where safety-seeking and exclusion reinforce each other; no Hindu-Muslim segregation index is estimated in the sources cited here."
+        "Vithayathil and Singh used 2001 census ward data for India's seven largest cities to estimate residential segregation by caste and by socioeconomic status, finding high caste segregation that exceeded socioeconomic segregation in each city. Urban-geography syntheses describe durable Hindu-Muslim enclaves in Ahmedabad, Mumbai and Delhi, hardened after riots, where safety-seeking and exclusion reinforce each other; the caste study does not estimate a Hindu–Muslim segregation index."
        ],
        "sourceRefs": [
         "vithayathil2012",
         "hall2018",
         "wcr2022"
-       ]
+       ],
+       "mapRef": "u6-cases"
       },
       {
        "heading": "Consequences and the neighbourhood-effects problem",
@@ -3427,7 +3449,8 @@
        "sourceRefs": [
         "massey1988",
         "knox2010"
-       ]
+       ],
+       "mapRef": "u6-dissimilarity"
       },
       {
        "heading": "Mechanisms: markets, discrimination, policy, preference",
@@ -3445,7 +3468,7 @@
       {
        "heading": "South Asian and Middle Eastern cases",
        "bullets": [
-        "Vithayathil and Singh used 2001 census ward data for India's seven largest cities to estimate residential segregation by caste and by socioeconomic status, finding high caste segregation that exceeded socioeconomic segregation in each city. Urban-geography syntheses describe durable Hindu-Muslim enclaves in Ahmedabad, Mumbai and Delhi, hardened after riots, where safety-seeking and exclusion reinforce each other; no Hindu-Muslim segregation index is estimated in the sources cited here.",
+        "Vithayathil and Singh used 2001 census ward data for India's seven largest cities to estimate residential segregation by caste and by socioeconomic status, finding high caste segregation that exceeded socioeconomic segregation in each city. Urban-geography syntheses describe durable Hindu-Muslim enclaves in Ahmedabad, Mumbai and Delhi, hardened after riots, where safety-seeking and exclusion reinforce each other; the caste study does not estimate a Hindu–Muslim segregation index.",
         "Ahmedabad, Mumbai, and Delhi show durable religious enclaves hardened after riots, where safety-seeking and exclusion reinforce each other.",
         "In Middle Eastern cities, Beirut's sectarian geography, Jerusalem's divided municipal space, and Gulf cities' labour-camp segregation of migrant workers show sorting by sect, citizenship, and legal status, where the state defines who may live where and for how long."
        ],
@@ -3453,7 +3476,8 @@
         "vithayathil2012",
         "hall2018",
         "wcr2022"
-       ]
+       ],
+       "mapRef": "u6-cases"
       },
       {
        "heading": "Consequences and the neighbourhood-effects problem",
@@ -3513,7 +3537,7 @@
    "accelerated": false,
    "hoursNormal": 4,
    "hoursAccelerated": 0,
-   "entry": "When a poor neighbourhood becomes fashionable and expensive, who gains and who is pushed out? Gentrification names that process, but the word is used loosely for everything from a new cafe to state-led clearance of informal settlements. This unit defines gentrification precisely, explains the rent-gap mechanism and its rivals, and confronts the hardest measurement problem in the field: counting displacement, whose victims by definition leave the data. Cases extend beyond London and New York to Delhi, Istanbul, Mexico City, Johannesburg, and Southeast Asian cities, where redevelopment often arrives through state projects and formalization rather than pioneer households. The unit ends with policy tools, rent regulation, social housing retention, and anti-displacement protections, evaluated by evidence on who remains, not by neighbourhood averages that improve because poorer residents left.",
+   "entry": "When a poor neighbourhood becomes fashionable and expensive, who gains and who is pushed out? Gentrification names that process, but the word is used loosely for everything from a new cafe to state-led clearance of informal settlements. This unit defines gentrification precisely, explains the rent-gap mechanism and its rivals, and confronts the hardest measurement problem in the field: counting displacement, because neighbourhood-based datasets often lose track of people who move and cannot observe households excluded from moving in. Cases include Delhi, Istanbul, Mexico City, Johannesburg, and Southeast Asian cities, where redevelopment often arrives through state projects and formalization rather than pioneer households. The unit ends with policy tools, rent regulation, social housing retention, and anti-displacement protections, evaluated by evidence on who remains, not by neighbourhood averages that improve because poorer residents left.",
    "study": [
     {
      "heading": "Definitions: reinvestment, upgrading, displacement",
@@ -3629,7 +3653,7 @@
      "title": "Gentrification and redevelopment case countries: India, Türkiye, Mexico and South Africa (country locator; no thematic shading drawn)",
      "kind": "locator",
      "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) country polygons; case cities are named in the text and are not point-plotted, and no imagery inset is drawn.",
-     "license": "Natural Earth public domain (base geometry).",
+     "license": "Natural Earth public domain (base geometry); course-drawn schematic overlay (dashed claim/control lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
      "attribution": "Base geometry: Natural Earth 110m Admin 0 Countries (public domain). Case cities are discussed in the text; only their countries are highlighted.",
      "projection": "Equal Earth (equal-area), centred on 10°E",
      "normalization": "Locator only: highlighted countries locate the cases discussed in the text; no city points, corridors or thematic shading are drawn.",
@@ -3648,7 +3672,7 @@
      "displayNames": {
       "Turkey": "Türkiye"
      },
-     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "altText": "Gentrification and redevelopment cases: Delhi, Istanbul, Mexico City, Johannesburg. Cases centre on Asia, Latin America and Africa. Highlighted: India, Türkiye, Mexico, South Africa."
     },
     {
@@ -3656,11 +3680,11 @@
      "title": "Rent-gap schematic: actual and potential ground rent across disinvestment and reinvestment",
      "kind": "diagram",
      "dataSource": "Smith (1979) rent-gap mechanism; original schematic stage values.",
-     "license": "Original diagram",
+     "license": "Original diagram; factual values are cited to their sources with attribution, and the illustration itself is original to this course (no source illustration is reproduced).",
      "attribution": "Mechanism after Smith (1979); rent values are original illustrative teaching values, not measurements by Smith or of any named neighbourhood.",
      "projection": "Schematic diagram — no geographic projection",
      "normalization": "Two labelled schematic series on one illustrative rent scale; values are teaching values, not measurements, and displacement risk is a consequence described in prose, not a plotted series.",
-     "classBreaks": "No classes; four labelled cycle stages.",
+     "classBreaks": "No classes; three labelled stages, each with an actual-rent and a potential-rent value.",
      "claim": "The gap is the distance between potential ground rent and actual (capitalized) ground rent: disinvestment lowers actual rent while potential rent rises, widening the gap; reinvestment then raises actual rent toward potential, creating displacement risk for existing occupants. No single index mixes the two series.",
      "highlightRegions": [],
      "sourceRefs": [
@@ -3770,14 +3794,14 @@
     {
      "question": "Smith's rent-gap theory predicts reinvestment where which condition holds?",
      "options": [
-      "No state involvement is present at all",
+      "Actual rent already exceeds potential rent",
+      "Households prefer historic housing stock",
       "Potential rent far exceeds actual rent",
-      "Actual rent already equals potential rent",
-      "Households prefer historic housing stock"
+      "Actual rent already equals potential rent"
      ],
-     "answerIndex": 1,
+     "answerIndex": 2,
      "explanation": "A large gap after disinvestment makes reinvestment profitable for capital.",
-     "claimRef": "the-rent-gap-and-rival-explanations",
+     "claimRef": "gentrification-displacement-redevelopment:the-rent-gap-and-rival-explanations",
      "sourceRefs": [
       "smith1979"
      ],
@@ -3786,14 +3810,14 @@
     {
      "question": "Stable low-income share in a gentrifying district may still hide what?",
      "options": [
-      "Falling rents for sitting tenants",
+      "Rising property values for owners",
       "Improved services for all residents",
       "Churn, doubling-up and exclusionary displacement",
-      "Rising property values for owners"
+      "Falling rents for sitting tenants"
      ],
      "answerIndex": 2,
      "explanation": "Composition can stay stable while households churn and entrants are excluded.",
-     "claimRef": "measuring-displacement-honestly",
+     "claimRef": "gentrification-displacement-redevelopment:measuring-displacement-honestly",
      "mapRef": null,
      "sourceRefs": [
       "lees2008"
@@ -3804,12 +3828,12 @@
      "options": [
       "Heritage conservation requirements",
       "World-class city aesthetics",
-      "Public health emergency powers",
-      "Flood hazard relocation duties"
+      "Flood hazard relocation duties",
+      "Public health emergency powers"
      ],
      "answerIndex": 1,
      "explanation": "Aesthetic framing of informality as eyesore supported clearance.",
-     "claimRef": "the-rent-gap-and-rival-explanations",
+     "claimRef": "gentrification-displacement-redevelopment:the-rent-gap-and-rival-explanations",
      "sourceRefs": [
       "ghertner2015"
      ],
@@ -3818,30 +3842,30 @@
     {
      "question": "Which group is usually most exposed to displacement?",
      "options": [
-      "Unprotected private renters locally",
-      "Social housing tenants with protection",
       "Owner-occupiers with clear title",
-      "Landlords holding multiple properties"
+      "Social housing tenants with protection",
+      "Landlords holding multiple properties",
+      "Unprotected private renters locally"
      ],
-     "answerIndex": 0,
+     "answerIndex": 3,
      "explanation": "Tenants without legal protection face rent rises and eviction first.",
-     "claimRef": "measuring-displacement-honestly",
+     "claimRef": "gentrification-displacement-redevelopment:measuring-displacement-honestly",
      "mapRef": null,
      "sourceRefs": [
       "lees2008"
      ]
     },
     {
-     "question": "Value capture policies aim to do what with rising land values?",
+     "question": "Value-capture policies aim to do what with rising land values?",
      "options": [
-      "Subsidize higher-income in-migration",
-      "Freeze all land transactions permanently by law",
-      "Recover part publicly for affordable housing",
-      "Transfer gains to incumbent landlords"
+      "Transfer the whole gain to incumbent landlords",
+      "Subsidize higher-income in-migration into the district",
+      "Freeze land values at their pre-redevelopment level",
+      "Recover part of the gain publicly for affordable housing"
      ],
-     "answerIndex": 2,
-     "explanation": "Capturing publicly created value can fund affordability in appreciating areas.",
-     "claimRef": "policy-responses-and-common-errors",
+     "answerIndex": 3,
+     "explanation": "Capturing part of publicly created value can fund affordability in appreciating areas.",
+     "claimRef": "gentrification-displacement-redevelopment:policy-responses-and-common-errors",
      "mapRef": null,
      "sourceRefs": [
       "wcr2022"
@@ -3850,14 +3874,14 @@
     {
      "question": "Calling every neighbourhood improvement gentrification errs by doing what?",
      "options": [
-      "Assuming residents benefit from improvement",
+      "Emptying the term of mechanism",
       "Ignoring rent increases in the analysis",
       "Counting direct evictions as the main harm",
-      "Emptying the term of mechanism"
+      "Assuming residents benefit from improvement"
      ],
-     "answerIndex": 3,
+     "answerIndex": 0,
      "explanation": "Without reinvestment, value rise and resident change, the label explains nothing.",
-     "claimRef": "redevelopment-beyond-the-classic-script",
+     "claimRef": "gentrification-displacement-redevelopment:redevelopment-beyond-the-classic-script",
      "mapRef": null,
      "sourceRefs": [
       "lees2008"
@@ -3899,7 +3923,7 @@
     {
      "id": "lees2008",
      "citation": "Lees, L., Slater, T. and Wyly, E., Gentrification, Routledge, 2008",
-     "locator": "Background treatment of gentrification, the rent gap and displacement; no chapter or page pinpoint is claimed for this background record, and dated figures rest on the data sources named with each figure.",
+     "locator": "General treatment of gentrification, the rent gap and displacement; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
      "vintage": "2008"
     },
     {
@@ -3911,26 +3935,26 @@
     {
      "id": "knox2010",
      "citation": "Knox, P. and Pinch, S., Urban Social Geography: An Introduction, 6th ed., Routledge, 2010",
-     "locator": "Background treatment of gentrification, the rent gap and displacement; no chapter or page pinpoint is claimed for this background record, and dated figures rest on the data sources named with each figure.",
+     "locator": "General treatment of gentrification, the rent gap and displacement; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
      "vintage": "2010"
     },
     {
      "id": "wcr2022",
      "citation": "UN-Habitat, World Cities Report 2022: Envisaging the Future of Cities",
-     "locator": "Background treatment of gentrification, the rent gap and displacement; no chapter or page pinpoint is claimed for this background record, and dated figures rest on the data sources named with each figure.",
+     "locator": "General treatment of gentrification, the rent gap and displacement; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
      "vintage": "2022"
     },
     {
      "id": "hall2018",
      "citation": "Hall, T. and Barrett, H., Urban Geography, 5th ed., Routledge, 2018",
-     "locator": "Background treatment of gentrification, the rent gap and displacement; no chapter or page pinpoint is claimed for this background record, and dated figures rest on the data sources named with each figure.",
+     "locator": "General treatment of gentrification, the rent gap and displacement; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
      "vintage": "2018"
     },
     {
      "id": "naturalearth",
-     "citation": "Natural Earth, 1:110m Admin-0 countries and cultural/physical vectors, version 5.1.2 (public domain).",
+     "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
      "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
-     "vintage": "Version 5.1.2"
+     "vintage": "Version not recorded"
     },
     {
      "id": "teaching-values",
@@ -3962,7 +3986,8 @@
         "smith1979",
         "lees2008",
         "ghertner2015"
-       ]
+       ],
+       "mapRef": "u7-rentgap"
       },
       {
        "heading": "Measuring displacement honestly",
@@ -3983,7 +4008,8 @@
         "ghertner2015",
         "wcr2022",
         "hall2018"
-       ]
+       ],
+       "mapRef": "u7-cases"
       },
       {
        "heading": "Policy responses and common errors",
@@ -4023,7 +4049,8 @@
         "smith1979",
         "lees2008",
         "ghertner2015"
-       ]
+       ],
+       "mapRef": "u7-rentgap"
       },
       {
        "heading": "Measuring displacement honestly",
@@ -4048,7 +4075,8 @@
         "ghertner2015",
         "wcr2022",
         "hall2018"
-       ]
+       ],
+       "mapRef": "u7-cases"
       },
       {
        "heading": "Policy responses and common errors",
@@ -4212,7 +4240,7 @@
      "title": "Peri-urban case countries: Indonesia, Thailand, Kenya and Tanzania (country locator; no thematic shading drawn)",
      "kind": "locator",
      "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) country polygons; case cities are named in the text and are not point-plotted, and no imagery inset is drawn.",
-     "license": "Natural Earth public domain (base geometry).",
+     "license": "Natural Earth public domain (base geometry); course-drawn schematic overlay (dashed claim/control lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
      "attribution": "Base geometry: Natural Earth 110m Admin 0 Countries (public domain). Case cities are discussed in the text; only their countries are highlighted.",
      "projection": "Equal Earth (equal-area), centred on 10°E",
      "normalization": "Locator only: countries highlighted to locate the cases; no built-up-area or population-density shading is drawn.",
@@ -4228,7 +4256,7 @@
       "naturalearth",
       "mcgee1991"
      ],
-     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "altText": "Peri-urban cases: Jakarta, Bangkok, Nairobi, Dar es Salaam. Cases pair Southeast Asian corridors with East African customary-land fringes. Highlighted: Indonesia, Thailand, Kenya, Tanzania."
     },
     {
@@ -4236,7 +4264,7 @@
      "title": "Forecast urban land expansion to 2030 (Seto et al. global result)",
      "kind": "diagram",
      "dataSource": "Seto, Güneralp and Hutyra 2012 forecast, schematic summary",
-     "license": "Original diagram summarizing published result",
+     "license": "Original diagram summarizing published result; factual values are cited to their sources with attribution, and the illustration itself is original to this course (no source illustration is reproduced).",
      "attribution": "Seto et al. (2012)",
      "projection": "Schematic diagram — no geographic projection",
      "normalization": "Indexed urban land area, 2000 = 100",
@@ -4326,14 +4354,14 @@
     {
      "question": "Built-up area grows 4 percent yearly and population 2 percent. Density is doing what?",
      "options": [
+      "Rising as population outpaces land supply",
       "Rising because built-up area grows faster",
-      "Staying exactly constant over time",
       "Falling as land outpaces population",
-      "Rising as population outpaces land supply"
+      "Staying exactly constant over time"
      ],
      "answerIndex": 2,
      "explanation": "Land per person rises when area growth exceeds population growth.",
-     "claimRef": "measuring-expansion-land-versus-population",
+     "claimRef": "urban-land-sprawl-periurban:measuring-expansion-land-versus-population",
      "mapRef": null,
      "sourceRefs": [
       "angel2011"
@@ -4342,78 +4370,78 @@
     {
      "question": "Desakota expansion around Jakarta is best characterized as which form?",
      "options": [
-      "Corridors mixing farms, factories, settlement",
-      "Rings of formal suburbs around a historic core",
       "A single planned satellite town",
-      "High-rise densification at the centre"
+      "Rings of formal suburbs around a historic core",
+      "High-rise densification at the centre",
+      "Corridors mixing farms, factories, settlement"
      ],
-     "answerIndex": 0,
+     "answerIndex": 3,
      "explanation": "Corridor mixed land use defines the desakota pattern.",
-     "claimRef": "southeast-asia-corridor-and-desakota-expansion",
+     "claimRef": "urban-land-sprawl-periurban:southeast-asia-corridor-and-desakota-expansion",
      "sourceRefs": [
       "mcgee1991"
      ],
      "mapRef": null
     },
     {
-     "question": "Informal peri-urban subdivision in East Africa persists mainly because it does what?",
+     "question": "Informal peri-urban subdivision in East Africa persists mainly because it:",
      "options": [
-      "Eliminates tenure disputes for plot buyers",
-      "Follows master plans exactly as drawn",
+      "Supplies affordable land formal systems do not",
       "Provides serviced plots with full drainage",
-      "Supplies affordable land formal systems do not"
+      "Eliminates tenure disputes for plot buyers",
+      "Follows master plans as drawn by authorities"
      ],
-     "answerIndex": 3,
-     "explanation": "It delivers accessible land to households excluded from formal finance.",
-     "claimRef": "east-africa-customary-land-and-informal-subdivision",
+     "answerIndex": 0,
+     "explanation": "It delivers accessible land to households excluded from formal finance, often without full services or secure title.",
+     "claimRef": "urban-land-sprawl-periurban:east-africa-customary-land-and-informal-subdivision",
      "mapRef": null,
      "sourceRefs": [
       "hall2018"
      ]
     },
     {
-     "question": "Seto and co-authors forecast that global urban land area between 2000 and 2030 would roughly:",
+     "question": "Seto and co-authors forecast global urban land area would roughly triple between 2000 and 2030, led by Asia and Africa. That statement is best read as:",
      "options": [
-      "Stay roughly constant while population grew",
-      "Triple, concentrated in Asia and Africa",
-      "Grow mainly in high-income countries",
-      "Shrink as cities densify in most regions"
+      "A definition of urban land in Asia and Africa",
+      "An observed outcome measured in 2030",
+      "A guarantee that densification cannot occur",
+      "A dated forecast, not an observed outcome"
      ],
-     "answerIndex": 1,
-     "explanation": "Their forecast was an approximate tripling of urban land area from 2000 to 2030, led by Asia and Africa; it is a dated forecast, not an observed outcome.",
-     "claimRef": "measuring-expansion-land-versus-population",
+     "answerIndex": 3,
+     "explanation": "A forecast made from 2000s data about 2030; it is assessed against later observation, not quoted as a result.",
+     "claimRef": "urban-land-sprawl-periurban:measuring-expansion-land-versus-population",
      "sourceRefs": [
       "seto2012"
      ],
      "mapRef": "u8-expansion"
     },
     {
-     "question": "Compact-city policy that constrains supply without alternatives risks what?",
+     "question": "Compact-city policy that constrains land supply without adding housing alternatives risks:",
      "options": [
+      "Increasing transit use among all new residents",
+      "Raising housing costs and displacing growth outward",
       "Ending speculation in peri-urban land markets",
-      "Guaranteeing transit use by residents",
-      "Raising housing costs and displacing growth",
-      "Reducing flood exposure at the fringe automatically"
+      "Reducing flood exposure at the fringe by itself"
      ],
-     "answerIndex": 2,
-     "explanation": "Constrained supply raises prices; demand moves elsewhere or crowds.",
-     "claimRef": "costs-benefits-and-form-alternatives",
+     "answerIndex": 1,
+     "explanation": "Constrained supply raises prices; demand moves elsewhere, crowds, or pays more.",
+     "claimRef": "urban-land-sprawl-periurban:costs-benefits-and-form-alternatives",
      "mapRef": null,
      "sourceRefs": [
       "wcr2022"
      ]
     },
     {
-     "question": "Measuring density over an administrative area including farmland mainly risks what?",
+     "question": "A city annexes farmland between two censuses, then reports density over the enlarged administrative area. The comparison mainly risks:",
      "options": [
-      "Counting informal residents twice over",
+      "Counting informal residents twice in the second census",
       "Missing industrial land conversion at the urban fringe",
       "Overstating density by excluding farmland from the area",
       "Understating density and inventing de-densification"
      ],
      "answerIndex": 3,
-     "explanation": "Including rural land in the denominator depresses measured density.",
-     "claimRef": "measuring-expansion-land-versus-population",
+     "explanation": "Enlarging the denominator with farmland between dates depresses measured density even if the built-up area densified; boundaries must be held constant.",
+     "claimRef": "urban-land-sprawl-periurban:common-errors",
      "mapRef": null,
      "sourceRefs": [
       "angel2011"
@@ -4467,13 +4495,13 @@
     {
      "id": "hall2018",
      "citation": "Hall, T. and Barrett, H., Urban Geography, 5th ed., Routledge, 2018",
-     "locator": "Background treatment of urban land expansion, sprawl and peri-urban change; no chapter or page pinpoint is claimed for this background record, and dated figures rest on the data sources named with each figure.",
+     "locator": "General treatment of urban land expansion, sprawl and peri-urban change; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
      "vintage": "2018"
     },
     {
      "id": "wcr2022",
      "citation": "UN-Habitat, World Cities Report 2022: Envisaging the Future of Cities",
-     "locator": "Background treatment of urban land expansion, sprawl and peri-urban change; no chapter or page pinpoint is claimed for this background record, and dated figures rest on the data sources named with each figure.",
+     "locator": "General treatment of urban land expansion, sprawl and peri-urban change; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
      "vintage": "2022"
     },
     {
@@ -4484,9 +4512,9 @@
     },
     {
      "id": "naturalearth",
-     "citation": "Natural Earth, 1:110m Admin-0 countries and cultural/physical vectors, version 5.1.2 (public domain).",
+     "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
      "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
-     "vintage": "Version 5.1.2"
+     "vintage": "Version not recorded"
     }
    ],
    "lecture": {
@@ -4502,7 +4530,8 @@
         "seto2012",
         "angel2011",
         "wcr2022"
-       ]
+       ],
+       "mapRef": "u8-expansion"
       },
       {
        "heading": "Southeast Asia: corridor and desakota expansion",
@@ -4524,7 +4553,8 @@
         "hall2018",
         "wcr2022",
         "roy2005"
-       ]
+       ],
+       "mapRef": "u8-cases"
       },
       {
        "heading": "Costs, benefits, and form alternatives",
@@ -4563,7 +4593,8 @@
         "seto2012",
         "angel2011",
         "wcr2022"
-       ]
+       ],
+       "mapRef": "u8-expansion"
       },
       {
        "heading": "Southeast Asia: corridor and desakota expansion",
@@ -4626,7 +4657,8 @@
        "sourceRefs": [
         "seto2012",
         "angel2011"
-       ]
+       ],
+       "mapRef": "u8-cases"
       }
      ]
     }
@@ -4766,7 +4798,7 @@
      "title": "Governance case countries: Brazil, Kenya, Nigeria and Indonesia, with Singapore point-marked (country locator; no thematic shading drawn)",
      "kind": "locator",
      "dataSource": "Natural Earth 110m Admin 0 Countries (public domain) country polygons; case cities are named in the text and are not point-plotted, and no imagery inset is drawn.",
-     "license": "Natural Earth public domain (base geometry).",
+     "license": "Natural Earth public domain (base geometry); course-drawn schematic overlay (dashed claim/control lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
      "attribution": "Base geometry: Natural Earth 110m Admin 0 Countries (public domain). Case cities are discussed in the text; only their countries are highlighted.",
      "projection": "Equal Earth (equal-area), centred on 10°E",
      "normalization": "Country highlights and the Singapore point marker locate the named cases; city points and governance outcomes are not drawn.",
@@ -4785,7 +4817,7 @@
      "pointMarkers": [
       "Singapore"
      ],
-     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill does not extend across it) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea and the four claimed oblasts take Ukraine's fill and highlight, never Russia's. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "altText": "Governance cases: Porto Alegre, Nairobi, Lagos, Jakarta, Singapore. Cases span Latin America, Africa and Asia across participatory, informal and state-led models. Highlighted: Brazil, Kenya, Nigeria and Indonesia, with Singapore point-marked."
     },
     {
@@ -4793,7 +4825,7 @@
      "title": "Actor map of urban governance (diagram)",
      "kind": "diagram",
      "dataSource": "Original diagram after Watson 2009",
-     "license": "Original diagram",
+     "license": "Original diagram; factual values are cited to their sources with attribution, and the illustration itself is original to this course (no source illustration is reproduced).",
      "attribution": "Watson (2009)",
      "projection": "Schematic diagram — no geographic projection",
      "normalization": "Not applicable: institutional relations. Schematic categories only; equal values show presence, not magnitude; equal schematic boxes, box size encodes no magnitude.",
@@ -4804,7 +4836,7 @@
       "watson2009"
      ],
      "boundaryNote": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
-     "altText": "Actor map of urban governance (diagram). Municipal government is one actor among national, customary, market, community and platform actors. Categories shown: Municipal government; National government; Utilities and agencies; Residents and civil society; Private developers and finance. Equal schematic values do not encode magnitude. Equal schematic boxes: box size encodes no magnitude.",
+     "altText": "Actor map of urban governance (diagram). Municipal government is one actor among national, customary, market, community and platform actors. Categories shown: Municipal government; National government; Utilities and agencies; Residents and civil society; Private developers and finance. Equal schematic boxes: box size encodes no magnitude.",
      "chartData": [
       {
        "label": "Municipal government",
@@ -4901,14 +4933,14 @@
     {
      "question": "A governance map of Lagos should list which actors beyond the municipality?",
      "options": [
+      "Private developers, landlords and estate agents",
       "National agencies, customary authorities, informal providers",
       "Elected councillors, the mayor and ward committees",
-      "Private developers, landlords and estate agents",
       "Foreign embassies, aid donors and international agencies"
      ],
-     "answerIndex": 0,
+     "answerIndex": 1,
      "explanation": "Authority is fragmented across state, customary, market and community actors.",
-     "claimRef": "governance-is-wider-than-government",
+     "claimRef": "urban-governance-planning:governance-is-wider-than-government",
      "sourceRefs": [
       "watson2009"
      ],
@@ -4917,14 +4949,14 @@
     {
      "question": "Participatory budgeting improves allocation mainly when participants hold what?",
      "options": [
-      "Control of national tax policy",
-      "Real authority over investment funds",
       "Advisory status without any budget of its own",
-      "Access to smart-city dashboards"
+      "Real authority over investment funds",
+      "Access to smart-city dashboards",
+      "Control of national tax policy"
      ],
      "answerIndex": 1,
      "explanation": "Evidence links pro-poor allocation to genuine budget authority.",
-     "claimRef": "planning-traditions-and-their-transfers",
+     "claimRef": "urban-governance-planning:planning-traditions-and-their-transfers",
      "sourceRefs": [
       "wcr2022"
      ],
@@ -4933,14 +4965,14 @@
     {
      "question": "Kitchin's central warning about smart cities concerns what gap?",
      "options": [
-      "Cities lack electricity for data centres",
-      "Residents refuse all digital services",
       "Claims outrun evaluated resident outcomes",
-      "Sensor technology is too expensive to deploy"
+      "Sensor technology is too expensive to deploy",
+      "Cities lack electricity for data centres",
+      "Residents refuse all digital services"
      ],
-     "answerIndex": 2,
+     "answerIndex": 0,
      "explanation": "Benefits are asserted more often than measured, with data rights neglected.",
-     "claimRef": "smart-city-claims-tested",
+     "claimRef": "urban-governance-planning:smart-city-claims-tested",
      "mapRef": null,
      "sourceRefs": [
       "kitchin2014"
@@ -4949,14 +4981,14 @@
     {
      "question": "Data systems built only on formal records in majority-informal cities risk what?",
      "options": [
-      "Systematically missing most residents",
       "Eliminating the need for enumeration",
-      "Making surveillance legally impossible",
+      "Overcounting residents of informal settlements",
+      "Systematically missing most residents",
       "Overcounting informal settlement populations"
      ],
-     "answerIndex": 0,
+     "answerIndex": 2,
      "explanation": "Optimization on formal data entrenches exclusion of the informal majority.",
-     "claimRef": "smart-city-claims-tested",
+     "claimRef": "urban-governance-planning:smart-city-claims-tested",
      "mapRef": null,
      "sourceRefs": [
       "kitchin2014"
@@ -4965,14 +4997,14 @@
     {
      "question": "Co-production differs from pure self-help mainly by adding what?",
      "options": [
-      "Community savings and labour only",
+      "National master plan documents",
       "Vendor-supplied sensor platforms",
       "State land, infrastructure and recognition",
-      "National master plan documents"
+      "Community savings and labour only"
      ],
      "answerIndex": 2,
      "explanation": "Shared responsibility with state contributions distinguishes co-production.",
-     "claimRef": "informal-governance-and-co-production",
+     "claimRef": "urban-governance-planning:informal-governance-and-co-production",
      "mapRef": null,
      "sourceRefs": [
       "watson2009"
@@ -4981,14 +5013,14 @@
     {
      "question": "Treating informal settlements as ungoverned space errs because they have what?",
      "options": [
-      "Only state law and nothing else",
       "Customary, community and market governance",
+      "Governance only by formal municipal agencies",
       "Complete municipal service coverage",
-      "No rules of any kind operating"
+      "Only state law and nothing else"
      ],
-     "answerIndex": 1,
+     "answerIndex": 0,
      "explanation": "Informal governance is real governance that analysis must map.",
-     "claimRef": "common-errors",
+     "claimRef": "urban-governance-planning:common-errors",
      "mapRef": null,
      "sourceRefs": [
       "roy2005"
@@ -5036,13 +5068,13 @@
     {
      "id": "hall2018",
      "citation": "Hall, T. and Barrett, H., Urban Geography, 5th ed., Routledge, 2018",
-     "locator": "Background treatment of urban governance, planning traditions and informal governance; no chapter or page pinpoint is claimed for this background record, and dated figures rest on the data sources named with each figure.",
+     "locator": "General treatment of urban governance, planning traditions and informal governance; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
      "vintage": "2018"
     },
     {
      "id": "wcr2022",
      "citation": "UN-Habitat, World Cities Report 2022: Envisaging the Future of Cities",
-     "locator": "Background treatment of urban governance, planning traditions and informal governance; no chapter or page pinpoint is claimed for this background record, and dated figures rest on the data sources named with each figure.",
+     "locator": "General treatment of urban governance, planning traditions and informal governance; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
      "vintage": "2022"
     },
     {
@@ -5053,9 +5085,9 @@
     },
     {
      "id": "naturalearth",
-     "citation": "Natural Earth, 1:110m Admin-0 countries and cultural/physical vectors, version 5.1.2 (public domain).",
+     "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
      "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
-     "vintage": "Version 5.1.2"
+     "vintage": "Version not recorded"
     }
    ],
    "lecture": {
@@ -5071,7 +5103,8 @@
         "watson2009",
         "hall2018",
         "wcr2022"
-       ]
+       ],
+       "mapRef": "u9-actors"
       },
       {
        "heading": "Planning traditions and their transfers",
@@ -5103,7 +5136,8 @@
         "watson2009",
         "wcr2022",
         "roy2005"
-       ]
+       ],
+       "mapRef": "u9-cases"
       },
       {
        "heading": "Common errors",
@@ -5131,7 +5165,8 @@
         "watson2009",
         "hall2018",
         "wcr2022"
-       ]
+       ],
+       "mapRef": "u9-actors"
       },
       {
        "heading": "Planning traditions and their transfers",
@@ -5144,7 +5179,8 @@
         "watson2009",
         "wcr2022",
         "hall2018"
-       ]
+       ],
+       "mapRef": "u9-cases"
       },
       {
        "heading": "Smart-city claims tested",
