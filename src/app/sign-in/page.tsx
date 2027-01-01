@@ -12,6 +12,7 @@ import {
   apologeticsHomeHref,
   biologyBaseHref,
   etchHomeHref,
+  artHomeHref,
   mathHomeHref,
 } from '@/lib/study/hosts'
 
@@ -63,7 +64,9 @@ export default async function Page({
                   ? 'Math progress already saves in this browser signed out. Sign in to sync it across devices and hosts; you will be asked before this browser\'s progress is merged into your account. Units themselves need no account.'
                 : surface === 'biology'
                   ? 'Sign in to save and sync your biology progress. Units themselves need no account.'
-              : 'Sign in to save and sync your progress. Studying itself needs no account.'}
+                : surface === 'art'
+                  ? 'Sign in to save and sync your art progress. Units themselves need no account.'
+                  : 'Sign in to save and sync your progress. Studying itself needs no account.'}
         </p>
       }
       backHref={
@@ -73,7 +76,9 @@ export default async function Page({
             ? apologeticsHomeHref(host)
             : surface === 'biology'
               ? biologyBaseHref(host)
-            : '/'
+            : surface === 'art'
+              ? artHomeHref(host)
+              : '/'
       }
       backLabel={
         cooking
@@ -86,7 +91,9 @@ export default async function Page({
                 ? 'Math'
               : surface === 'biology'
                 ? 'Biology'
-              : 'Study'
+              : surface === 'art'
+                ? 'Art'
+                : 'Study'
       }
       mergePrompt={!cooking}
     >
@@ -109,7 +116,11 @@ export default async function Page({
                     env.BIOLOGY_GOOGLE_CLIENT_ID &&
                       env.BIOLOGY_GOOGLE_CLIENT_SECRET,
                   )
-              : googleCredentialsForHost(host, env) !== null
+              : surface === 'art'
+                ? Boolean(
+                    env.ART_GOOGLE_CLIENT_ID && env.ART_GOOGLE_CLIENT_SECRET,
+                  )
+                : googleCredentialsForHost(host, env) !== null
           }
           surface={surface}
           next={next}

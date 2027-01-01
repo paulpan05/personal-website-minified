@@ -437,3 +437,35 @@ Workers via OpenNext. Canonical origin:
   Google SSO own project (`LITERATURE_GOOGLE_*`, inert until
   console setup; never add literature URIs to another project).
   Full detail: `docs/literature.md`.
+## Art (visual-art college survey)
+
+- Art at art.paulpan.net + art.panpaul.com root (hub `/`,
+  sections `/art/<section>`, units `/art/<section>/<unit>`;
+  preview hub `/art` on dev/preview hosts); main, study, cooking,
+  etch, writing, and apologetics hosts 404 those paths, art hosts
+  404 other apps' paths. Public signed-out, noindex, sign-in only
+  for progress. 184 units / 13 sections, Normal + Accelerated
+  plans, four paths; entry + cited study layers, visuals,
+  cards/quiz/rubric practice, short+deep lecture beats. Content
+  packs import via `scripts/import-art-content.mjs` into generated
+  typed data (`src/lib/art/`: metadata index split from per-section
+  full units, deduped sources, rubrics); counts derived from the
+  index, never hardcoded. Progress reuses section-keyed state
+  under key `art` (assessment section only — never in Study
+  nav/hub/registry); `/api/state` is surface-scoped. Google SSO
+  per-surface (`ART_GOOGLE_*`, own Google project, inert until
+  console setup; never add art URIs to another surface's project).
+  Images are rights-record-gated (`src/lib/art/images.ts`:
+  CC0/PDM/CC BY allowlist, flag evidence, verbatim attribution,
+  alt + long description, six protocol screens; flagged screen
+  needs a recorded resolution, describe-and-link hosts nothing),
+  derivatives in private R2 `art/images/<id>/` via
+  `/api/art-image`, graceful fallback before upload; no hotlinks,
+  no stand-in imagery for in-copyright works. Lectures: manifest
+  + source fingerprint in `src/lib/art/lecture.ts` (extends to
+  image records), `/api/art-lecture` token-gated like Study;
+  no manifest entry = explicit outline slot, never a placeholder
+  player. Gates in `tests/art.spec.ts` (counts, citation XOR,
+  quiz cue, disclosure absence, image rights, alt, host guards,
+  noindex; rights + disclosure mutation-proven). Full detail:
+  `docs/art.md`.

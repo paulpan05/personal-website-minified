@@ -3,8 +3,9 @@ import Link from 'next/link'
 import { repoLink } from '@/data/paragraphs'
 import { ProfileIconLinks, NewEmail } from '@/data/infos'
 
-// Relative anchors stay on the served main domain; Study/Cooking/Etch/
-// Writing/Apologetics are host-derived.
+// Relative anchors stay on the served main domain; the surface
+// links are host-derived (domain-paired). The main nav carries
+// Sites Hub only; the footer keeps the individual surfaces.
 function sectionLinks(
   studyHref: string,
   cookingHref: string,
@@ -13,6 +14,7 @@ function sectionLinks(
   apologeticsHref: string,
   mathHref: string,
   biologyHref: string,
+  artHref: string,
 ) {
   return [
     { label: 'About', href: '/#about' },
@@ -26,6 +28,7 @@ function sectionLinks(
     { label: 'Apologetics', href: apologeticsHref },
     { label: 'Math', href: mathHref },
     { label: 'Biology', href: biologyHref },
+    { label: 'Art', href: artHref },
     { label: 'Contact', href: '/#contact' },
   ]
 }
@@ -38,6 +41,7 @@ export default function SiteFooter({
   apologeticsHref,
   mathHref,
   biologyHref,
+  artHref,
 }: {
   studyHref: string
   cookingHref: string
@@ -46,6 +50,7 @@ export default function SiteFooter({
   apologeticsHref: string
   mathHref: string
   biologyHref: string
+  artHref: string
 }) {
   return (
     <footer className="site-footer">
@@ -53,7 +58,7 @@ export default function SiteFooter({
         ~/paulpan
       </Link>
       <nav className="site-links" aria-label="Footer">
-        {sectionLinks(studyHref, cookingHref, etchHref, writingHref, apologeticsHref, mathHref, biologyHref).map((link) => (
+        {sectionLinks(studyHref, cookingHref, etchHref, writingHref, apologeticsHref, mathHref, biologyHref, artHref).map((link) => (
           <Link key={link.href} href={link.href}>
             {link.label}
           </Link>

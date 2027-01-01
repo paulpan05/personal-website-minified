@@ -2,6 +2,7 @@ import { headers } from 'next/headers'
 import { notFound } from 'next/navigation'
 import {
   isApologeticsServingHost,
+  isArtServingHost,
   isAuthServingHost,
   isBiologyServingHost,
   isCookingServingHost,
@@ -101,6 +102,16 @@ export function literatureApiHostBlock(
   request: Request,
 ): Response | null {
   return apiHostBlock(request, isLiteratureServingHost)
+}
+
+/** 404 Art pages on non-art hosts. */
+export async function assertArtHost(): Promise<void> {
+  if (!isArtServingHost(await requestHost())) notFound()
+}
+
+/** 404 response for Art APIs on other hosts, else null. */
+export function artApiHostBlock(request: Request): Response | null {
+  return apiHostBlock(request, isArtServingHost)
 }
 
 /** 404 cooking pages on non-cooking hosts (main/study unaffected). */

@@ -3,6 +3,7 @@ import Link from 'next/link'
 import {
   isApologeticsHost,
   isBiologyHost,
+  isArtHost,
   isCookingHost,
   isEtchHost,
   isStudyHost,
@@ -17,6 +18,7 @@ export function surfaceNameForHost(host: string): string | null {
   if (isWritingHost(host)) return 'Writing'
   if (isApologeticsHost(host)) return 'Apologetics'
   if (isBiologyHost(host)) return 'Biology'
+  if (isArtHost(host)) return 'Art'
   if (isTravelHost(host)) return 'Travel'
   if (isStudyHost(host)) return 'Study Hub'
   return null

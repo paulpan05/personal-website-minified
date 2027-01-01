@@ -11,6 +11,7 @@ import {
   apologeticsHomeHref,
   biologyBaseHref,
   etchHomeHref,
+  artHomeHref,
   mathHomeHref,
 } from '@/lib/study/hosts'
 
@@ -56,7 +57,9 @@ export default async function Page({
               ? mathHomeHref(host)
             : surface === 'biology'
               ? biologyBaseHref(host)
-            : '/'
+            : surface === 'art'
+              ? artHomeHref(host)
+              : '/'
       }
       backLabel={
         cooking
@@ -69,7 +72,9 @@ export default async function Page({
                 ? 'Math'
               : surface === 'biology'
                 ? 'Biology'
-              : 'Study'
+              : surface === 'art'
+                ? 'Art'
+                : 'Study'
       }
       mergePrompt={!cooking}
     >
@@ -91,6 +96,10 @@ export default async function Page({
                 ? Boolean(
                     env.MATH_GOOGLE_CLIENT_ID &&
                       env.MATH_GOOGLE_CLIENT_SECRET,
+                  )
+              : surface === 'art'
+                ? Boolean(
+                    env.ART_GOOGLE_CLIENT_ID && env.ART_GOOGLE_CLIENT_SECRET,
                   )
                 : googleCredentialsForHost(host, env) !== null
           }

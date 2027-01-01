@@ -327,6 +327,24 @@ export const MATH_DEF = {
 } as const
 
 /** Sections with card/quiz progress in /api/state (library has no units/plans). */
+/**
+ * Art (Dec 31, 2026): visual-art college survey on art.* hosts,
+ * Study format, own surface like Apologetics — absent from Study
+ * nav/hub/registry. Assessment membership reuses /api/state
+ * topics/cards/quiz/rubric attempts, settings, activity, and local
+ * merge under the stable key `art`.
+ */
+export const ART_DEF = {
+  id: 'art',
+  label: 'Art',
+  navLabel: 'Art',
+  // Art home is the art.* root; section/unit routes under /art/*.
+  route: '/',
+  navGroup: 'Art',
+  blurb:
+    'Visual art as a college survey: seeing, materials, global history, architecture, design and film, studio practice, theory, and museums, with cited study layers, cards, quiz, rubric practice, and lectures.',
+} as const
+
 export type AssessmentSection =
   | StudySection
   | typeof LIBRARY_DEF.id
@@ -336,6 +354,7 @@ export type AssessmentSection =
   | typeof MATH_DEF.id
   | typeof BIOLOGY_DEF.id
   | typeof LITERATURE_DEF.id
+  | typeof ART_DEF.id
 
 export const ASSESSMENT_SECTIONS: AssessmentSection[] = [
   ...STUDY_SECTIONS,
@@ -346,6 +365,7 @@ export const ASSESSMENT_SECTIONS: AssessmentSection[] = [
   MATH_DEF.id,
   BIOLOGY_DEF.id,
   LITERATURE_DEF.id,
+  ART_DEF.id,
 ]
 
 export function isAssessmentSection(
@@ -359,7 +379,8 @@ export function isAssessmentSection(
     value === APOLOGETICS_DEF.id ||
     value === MATH_DEF.id ||
     value === BIOLOGY_DEF.id ||
-    value === LITERATURE_DEF.id
+    value === LITERATURE_DEF.id ||
+    value === ART_DEF.id
   )
 }
 

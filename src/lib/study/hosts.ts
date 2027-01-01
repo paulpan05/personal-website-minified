@@ -30,6 +30,7 @@ export const LITERATURE_HOSTS = [
 	"literature.paulpan.net",
 	"literature.panpaul.com",
 ] as const;
+export const ART_HOSTS = ["art.paulpan.net", "art.panpaul.com"] as const;
 export const TRAVEL_HOSTS = [
 	"travel.paulpan.net",
 	"travel.panpaul.com",
@@ -48,6 +49,7 @@ export const CANONICAL_TRAVEL_ORIGIN = "https://travel.paulpan.net";
 export const CANONICAL_MATH_ORIGIN = "https://math.paulpan.net";
 export const CANONICAL_BIOLOGY_ORIGIN = "https://biology.paulpan.net";
 export const CANONICAL_LITERATURE_ORIGIN = "https://literature.paulpan.net";
+export const CANONICAL_ART_ORIGIN = "https://art.paulpan.net";
 
 /** Bare hostname: lowercase, port stripped. */
 function bareHost(host: string): string {
@@ -124,6 +126,14 @@ export function literatureHostForMainHost(host: string): string | null {
 	return null;
 }
 
+/** Art subdomain paired with a main host. */
+export function artHostForMainHost(host: string): string | null {
+	const h = bareHost(host);
+	if (h === "paulpan.net" || h === "www.paulpan.net") return "art.paulpan.net";
+	if (h === "panpaul.com" || h === "www.panpaul.com") return "art.panpaul.com";
+	return null;
+}
+
 /** Cooking subdomain paired with a main host. */
 export function cookingHostForMainHost(host: string): string | null {
 	const h = bareHost(host);
@@ -153,6 +163,8 @@ export interface MainSite {
 	biologyHref: string;
 	/** Literature origin paired with that domain. */
 	literatureHref: string;
+	/** Art origin paired with that domain. */
+	artHref: string;
 	/** Sites Hub URL paired with that domain. */
 	sitesHubHref: string;
 }
@@ -177,7 +189,8 @@ export function mainSiteForHost(host: string): MainSite {
 		h === "biology.panpaul.com" ||
 		h === "travel.panpaul.com" ||
 		h === "math.panpaul.com" ||
-		h === "literature.panpaul.com"
+		h === "literature.panpaul.com" ||
+		h === "art.panpaul.com"
 			? "panpaul.com"
 			: "paulpan.net";
 	return {
@@ -190,6 +203,7 @@ export function mainSiteForHost(host: string): MainSite {
 		mathHref: `https://math.${domain}`,
 		biologyHref: `https://biology.${domain}`,
 		literatureHref: `https://literature.${domain}`,
+		artHref: `https://art.${domain}`,
 		sitesHubHref: `https://${domain}${SITES_HUB_ROUTE}`,
 	};
 }
@@ -220,6 +234,10 @@ export function isBiologyHost(host: string): boolean {
 
 export function isLiteratureHost(host: string): boolean {
 	return (LITERATURE_HOSTS as readonly string[]).includes(bareHost(host));
+}
+
+export function isArtHost(host: string): boolean {
+	return (ART_HOSTS as readonly string[]).includes(bareHost(host));
 }
 
 export function isTravelHost(host: string): boolean {
@@ -335,9 +353,20 @@ export function isMathServingHost(host: string): boolean {
 }
 
 /**
+ * Hosts allowed to serve Art pages/APIs: the art subdomains, plus
+ * local dev and Workers preview aliases. Main, study, cooking,
+ * etch, and apologetics hosts get 404.
+ */
+export function isArtServingHost(host: string): boolean {
+	const h = bareHost(host);
+	return isArtHost(h) || isDevServingHost(h);
+}
+
+/**
  * Hosts allowed to serve the shared auth surface (auth pages,
- * /account, /privacy, /api/auth): study, cooking, etch, and
- * apologetics subdomains, plus local dev/previews. Main hosts 404.
+ * /account, /privacy, /api/auth): study, cooking, etch,
+ * apologetics, and art subdomains, plus local dev/previews.
+ * Main hosts 404.
  */
 export function isBiologyServingHost(host: string): boolean {
 	const h = bareHost(host);
@@ -354,6 +383,7 @@ export function isAuthServingHost(host: string): boolean {
 		isMathHost(h) ||
 		isBiologyHost(h) ||
 		isLiteratureHost(h) ||
+		isArtHost(h) ||
 		isDevServingHost(h)
 	);
 }
@@ -361,13 +391,14 @@ export function isAuthServingHost(host: string): boolean {
 /** Which app a host belongs to, for host-aware copy/metadata. */
 export function surfaceForHost(
 	host: string,
-): "study" | "cooking" | "etch" | "apologetics" | "math" | "biology" | "literature" | null {
+): "study" | "cooking" | "etch" | "apologetics" | "math" | "biology" | "literature" | "art" | null {
 	if (isMathHost(host)) return "math";
 	if (isCookingHost(host)) return "cooking";
 	if (isEtchHost(host)) return "etch";
 	if (isApologeticsHost(host)) return "apologetics";
 	if (isBiologyHost(host)) return "biology";
 	if (isLiteratureHost(host)) return "literature";
+	if (isArtHost(host)) return "art";
 	if (isStudyHost(host)) return "study";
 	return null;
 }
@@ -443,6 +474,24 @@ export function apologeticsHomeHref(host: string): string {
 export function isLiteratureServingHost(host: string): boolean {
 	const h = bareHost(host);
 	return isLiteratureHost(h) || isDevServingHost(h);
+}
+
+/**
+ * Art home route on dev/preview hosts, where `/` is the personal
+ * homepage. Real hosts never serve it: art hosts have home at `/`,
+ * other hosts 404 it like every other Art route. Section and unit
+ * routes live under /art/* on every serving host (static segment,
+ * so they never collide with Etch's /<topic>/<lesson> dynamic
+ * route on previews).
+ */
+export const ART_PREVIEW_HOME_ROUTE = "/art";
+
+/**
+ * Where Art home links point for a request host: `/` on art hosts,
+ * the preview home route on localhost/Workers previews.
+ */
+export function artHomeHref(host: string): string {
+	return isArtHost(host) ? "/" : ART_PREVIEW_HOME_ROUTE;
 }
 
 /**

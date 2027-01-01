@@ -17,6 +17,8 @@ import {
   mathHomeHref,
   isApologeticsHost,
   isBiologyHost,
+  artHomeHref,
+  isArtHost,
   isCookingHost,
   isEtchHost,
   isMathHost,
@@ -223,6 +225,26 @@ export async function generateMetadata(): Promise<Metadata> {
       twitter: { card: 'summary', title: 'Literature' },
     }
   }
+  if (isArtHost(host)) {
+    const bare = host.split(':')[0]
+    return {
+      ...PERSONAL_METADATA,
+      metadataBase: new URL(`https://${bare}`),
+      alternates: { canonical: './' },
+      manifest: '/manifest.webmanifest',
+      title: 'Art',
+      description:
+        'Visual art as a college survey: seeing, materials, global history, architecture, design and film, studio practice, theory, and museums.',
+      robots: { index: false, follow: false },
+      openGraph: {
+        title: 'Art',
+        description:
+          'Visual art as a college survey: seeing, materials, global history, architecture, design and film, studio practice, theory, and museums.',
+        type: 'website',
+      },
+      twitter: { card: 'summary', title: 'Art' },
+    }
+  }
   if (isStudyHost(host)) {
     return {
       ...PERSONAL_METADATA,
@@ -296,6 +318,8 @@ export default async function RootLayout({
           biologyHomeHref={biologyBaseHref(host)}
           literatureHost={isLiteratureHost(host)}
           literatureHomeHref={literatureHomeHref(host)}
+          artHost={isArtHost(host)}
+          artHomeHref={artHomeHref(host)}
           travelHost={isTravelHost(host)}
           parentSite={parentSiteForHost(host)}
           mainSite={mainSiteForHost(host)}

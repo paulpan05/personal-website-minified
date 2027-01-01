@@ -19,6 +19,7 @@ import { listRecipeSummaries } from '@/lib/cooking/recipes-server'
 import {
   isApologeticsHost,
   isBiologyHost,
+  isArtHost,
   isCookingHost,
   isEtchHost,
   isMathHost,
@@ -81,6 +82,14 @@ export async function generateMetadata(): Promise<Metadata> {
       title: 'Literature',
       description:
         "College-level literature across the world's traditions: close reading, form, theory, and criticism, with plans, flashcards, quiz, practice, and lectures.",
+      robots: { index: false, follow: false },
+    }
+  }
+  if (isArtHost(host)) {
+    return {
+      title: 'Art',
+      description:
+        'Visual art as a college survey: seeing, materials, global history, architecture, design and film, studio practice, theory, and museums.',
       robots: { index: false, follow: false },
     }
   }
@@ -150,6 +159,10 @@ export default async function Home() {
     const { LiteratureHome } =
       await import('@/components/Literature/LiteratureApp')
     return <LiteratureHome homeHref="/" />
+  }
+  if (isArtHost(host)) {
+    const { ArtHub } = await import('@/components/Art/ArtHub')
+    return <ArtHub homeHref="/" />
   }
   if (isEtchHost(host)) {
     const { EtchHome } = await import('@/components/Etch/EtchApp')
