@@ -14,7 +14,14 @@
     "preview": "opennextjs-cloudflare build && opennextjs-cloudflare preview",
     "cf-typegen": "wrangler types --env-interface CloudflareEnv ./cloudflare-env.d.ts",
     "citations": "node scripts/citation-coverage.mjs",
-    "bsb": "node scripts/generate-bsb-verses.mjs"
+    "bsb": "node scripts/generate-bsb-verses.mjs",
+    "geography:sync": "node scripts/geography-sync-content.mjs",
+    "geography:gates": "node scripts/geography-gates.mjs --self-test",
+    "geography:basemap": "node scripts/geography-build-basemap.mjs",
+    "biology:registry": "node scripts/generate-biology-registry.mjs",
+    "biology:gates": "node scripts/biology-gates.mjs",
+    "faithtech:gates": "node scripts/faithtech-gates.mjs",
+    "faithtech:content": "node scripts/generate-faithtech-content.mjs"
   },
   "dependencies": {
     "@amap/amap-jsapi-loader": "^1.0.1",
