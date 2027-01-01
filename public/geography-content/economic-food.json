@@ -223,7 +223,7 @@
       }
      ],
      "boundaryNote": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
-     "altText": "Diagram: Weberian pulls and central-place threshold/range. Transport, labour and agglomeration pulls compete; threshold and range set spacing and hierarchy. Chart values: Transport-cost pull (schematic category, not a magnitude); Labour-cost pull (schematic category, not a magnitude); Agglomeration pull (schematic category, not a magnitude); Threshold (minimum demand) (schematic category, not a magnitude); Range (maximum distance) (schematic category, not a magnitude). Equal schematic boxes: box size encodes no magnitude."
+     "altText": "Diagram: Weberian pulls and central-place threshold/range. Transport, labour and agglomeration pulls compete; threshold and range set spacing and hierarchy. Categories are schematic and encode no magnitude."
     }
    ],
    "cards": [
@@ -475,13 +475,13 @@
     {
      "id": "coe2020",
      "citation": "Coe, N.M., Kelly, P.F. and Yeung, H.W.-c. Economic Geography: A Contemporary Introduction, 3rd ed., Wiley-Blackwell, 2020.",
-     "locator": "General treatment of location theory: Weber, central places, market access and agglomeration; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
+     "locator": "General treatment of location theory: Weber, central places, market access and agglomeration; cited for general concepts and methods.",
      "vintage": "2020"
     },
     {
      "id": "dicken2015",
      "citation": "Dicken, P. Global Shift: Mapping the Changing Contours of the World Economy, 7th ed., Guilford Press, 2015.",
-     "locator": "General treatment of location theory: Weber, central places, market access and agglomeration; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
+     "locator": "General treatment of location theory: Weber, central places, market access and agglomeration; cited for general concepts and methods.",
      "vintage": "2015"
     },
     {
@@ -493,7 +493,7 @@
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
-     "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
+     "locator": "Admin-0 country polygons used as basemap geometry; point markers are approximate capital or island locator coordinates compiled for this course, not Natural Earth geometry; display names and contested-status treatment follow the boundary note.",
      "vintage": "Version not recorded"
     },
     {
@@ -912,7 +912,7 @@
       }
      ],
      "boundaryNote": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
-     "altText": "Diagram: location quotient and boundary sensitivity. Quotients depend on boundary and classification; the same district can appear or vanish. Chart values: Local industry share (schematic category, not a magnitude); Reference-area industry share (schematic category, not a magnitude); Location quotient above 1 (schematic category, not a magnitude); Location quotient below 1 (schematic category, not a magnitude). Equal schematic boxes: box size encodes no magnitude."
+     "altText": "Diagram: location quotient and boundary sensitivity. Quotients depend on boundary and classification; the same district can appear or vanish. Categories are schematic and encode no magnitude."
     }
    ],
    "cards": [
@@ -1007,13 +1007,13 @@
     {
      "question": "A town of 2,000 has one furniture plant and a location quotient of 8. The careful reading is:",
      "options": [
-      "Furniture must dominate national output",
-      "Small denominators inflate quotients",
-      "A world-class cluster has been proven",
-      "Boundaries never affect such measures"
+      "Furniture dominates national output from this town",
+      "Small denominators inflate location quotients",
+      "A competitive cluster is established by this quotient",
+      "Boundary choice leaves such quotients unchanged"
      ],
      "answerIndex": 1,
-     "explanation": "Single plants in small places produce extreme quotients.",
+     "explanation": "One plant in a small place yields an extreme quotient; cluster claims need firm counts, linkages and boundary checks.",
      "claimRef": "agglomeration-clusters:measuring-clusters-without-fooling-ourselves",
      "sourceRefs": [
       "coe2020"
@@ -1160,13 +1160,13 @@
     {
      "id": "coe2020",
      "citation": "Coe, N.M., Kelly, P.F. and Yeung, H.W.-c. Economic Geography: A Contemporary Introduction, 3rd ed., Wiley-Blackwell, 2020.",
-     "locator": "General treatment of agglomeration economies, clusters and industrial districts; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
+     "locator": "General treatment of agglomeration economies, clusters and industrial districts; cited for general concepts and methods.",
      "vintage": "2020"
     },
     {
      "id": "dicken2015",
      "citation": "Dicken, P. Global Shift: Mapping the Changing Contours of the World Economy, 7th ed., Guilford Press, 2015.",
-     "locator": "General treatment of agglomeration economies, clusters and industrial districts; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
+     "locator": "General treatment of agglomeration economies, clusters and industrial districts; cited for general concepts and methods.",
      "vintage": "2015"
     },
     {
@@ -1184,7 +1184,7 @@
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
-     "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
+     "locator": "Admin-0 country polygons used as basemap geometry; point markers are approximate capital or island locator coordinates compiled for this course, not Natural Earth geometry; display names and contested-status treatment follow the boundary note.",
      "vintage": "Version not recorded"
     }
    ],
@@ -1572,7 +1572,7 @@
       }
      ],
      "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
-     "altText": "Locator map highlighting India, Indonesia, South Africa, China and Germany as deindustrialization case countries. No manufacturing-share shading is drawn. Chart value: world manufacturing employment was about 14% of employment in 2023. Chart values: World manufacturing employment share, approx.: 14 percent of employment, 2023 approx.",
+     "altText": "Locator map highlighting India, Indonesia, South Africa, China and Germany as deindustrialization case countries. No manufacturing-share shading is drawn. Chart values: World manufacturing employment share, approx.: 14 percent of employment, 2023 approx.",
      "chartNote": "Country peak manufacturing shares require a time series for each case; this locator does not draw that series. The world value is a level for 2023, not a peak."
     }
    ],
@@ -1734,11 +1734,11 @@
      "options": [
       "Recording location quotients for small districts",
       "Sequencing replacement jobs and revenue in that place",
-      "Processing coal with lower weight loss locally",
-      "Spacing mining towns across the district evenly"
+      "Retraining miners for jobs in distant metropolitan areas",
+      "Compensating shareholders for stranded coal assets"
      ],
      "answerIndex": 1,
-     "explanation": "Timing and place of replacement livelihoods and public revenue are the issue.",
+     "explanation": "Timing and place of replacement livelihoods and public revenue are the issue; distant retraining or shareholder compensation do not sequence local alternatives.",
      "claimRef": "deindustrialization-restructuring:environmental-legacies-and-just-transition",
      "mapRef": null,
      "sourceRefs": [
@@ -1817,13 +1817,13 @@
     {
      "id": "coe2020",
      "citation": "Coe, N.M., Kelly, P.F. and Yeung, H.W.-c. Economic Geography: A Contemporary Introduction, 3rd ed., Wiley-Blackwell, 2020.",
-     "locator": "General treatment of deindustrialization, restructuring and regional replacement; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
+     "locator": "General treatment of deindustrialization, restructuring and regional replacement; cited for general concepts and methods.",
      "vintage": "2020"
     },
     {
      "id": "dicken2015",
      "citation": "Dicken, P. Global Shift: Mapping the Changing Contours of the World Economy, 7th ed., Guilford Press, 2015.",
-     "locator": "General treatment of deindustrialization, restructuring and regional replacement; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
+     "locator": "General treatment of deindustrialization, restructuring and regional replacement; cited for general concepts and methods.",
      "vintage": "2015"
     },
     {
@@ -1835,7 +1835,7 @@
     {
      "id": "ilo2024",
      "citation": "International Labour Organization. World Employment and Social Outlook: Trends 2024, and ILOSTAT database (informal employment, employment by sector).",
-     "locator": "Informality and sectoral employment by region; national labour-force survey provenance, definitions vary.",
+     "locator": "ILO modelled estimates of employment by sector (ILOSTAT, employment by economic activity); the world manufacturing share charted here is manufacturing employment as a percentage of total employment, 2023, approximately 14 percent. Country values require the same indicator and year.",
      "vintage": "2024 release"
     },
     {
@@ -1847,7 +1847,7 @@
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
-     "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
+     "locator": "Admin-0 country polygons used as basemap geometry; point markers are approximate capital or island locator coordinates compiled for this course, not Natural Earth geometry; display names and contested-status treatment follow the boundary note.",
      "vintage": "Version not recorded"
     },
     {
@@ -2207,7 +2207,7 @@
       "naturalearth"
      ],
      "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
-     "altText": "Equal-width schematic flow diagram; line width does not encode trade volume, value or ranking. Named origin–destination pairs: Bangladesh → United States; Bangladesh → Germany; Bangladesh → United Kingdom; Vietnam → United States; Vietnam → Germany; Vietnam → United Kingdom. Equal schematic boxes: box size encodes no magnitude.",
+     "altText": "Equal-width schematic flow diagram; line width does not encode trade volume, value or ranking. Named origin–destination pairs: Bangladesh → United States; Bangladesh → Germany; Bangladesh → United Kingdom; Vietnam → United States; Vietnam → Germany; Vietnam → United Kingdom. Equal-width schematic arcs encode no magnitude.",
      "chartData": [
       {
        "label": "Bangladesh → United States",
@@ -2271,7 +2271,7 @@
       "naturalearth"
      ],
      "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
-     "altText": "Equal-width schematic flow diagram; line width does not encode trade volume, value or ranking. Named origin–destination pairs: Zambia → China; Democratic Republic of the Congo → China; Chile → China; Australia → China. Equal schematic boxes: box size encodes no magnitude.",
+     "altText": "Equal-width schematic flow diagram; line width does not encode trade volume, value or ranking. Named origin–destination pairs: Zambia → China; Democratic Republic of the Congo → China; Chile → China; Australia → China. Equal-width schematic arcs encode no magnitude.",
      "chartData": [
       {
        "label": "Zambia → China",
@@ -2458,15 +2458,15 @@
      "mapRef": null
     },
     {
-     "question": "Customs data showing different export and import values for the same flow may reflect:",
+     "question": "The same shipment is recorded as a higher import value by the destination than as an export value by the origin, with identical commodity classification in both records. The most likely reporting explanation is:",
      "options": [
       "Valuation, timing and re-export effects",
-      "Equal-area projection distortion",
-      "Evidence that the two records measure different flows",
-      "Location quotient boundary effects"
+      "Projection distortion in the trade map",
+      "Different commodity coverage in each record",
+      "Boundary effects in location quotients"
      ],
      "answerIndex": 0,
-     "explanation": "Mirror discrepancies are normal in Comtrade reporting.",
+     "explanation": "With classification held identical, valuation basis (cost-insurance-freight versus free-on-board), recording timing and re-exports explain mirror gaps.",
      "claimRef": "global-production-networks:slicing-production-fragmentation-and-trade-in-tasks",
      "mapRef": null,
      "sourceRefs": [
@@ -2476,13 +2476,13 @@
     {
      "question": "Which policy most plausibly builds upgrading capability rather than a subsidy race?",
      "options": [
-      "Banning all foreign-owned factories",
-      "Counting gross exports as success",
+      "Banning foreign-owned factories from the zone",
+      "Counting gross exports as the success measure",
       "Training and local supplier upgrading programmes",
-      "Tax holidays with no supplier development"
+      "Tax holidays without supplier development conditions"
      ],
      "answerIndex": 2,
-     "explanation": "Capability building supports movement into higher-value tasks.",
+     "explanation": "Capability building supports movement into higher-value tasks; bans, gross-export counting and unconditional holidays do not build local capability.",
      "claimRef": "global-production-networks:upgrading-downgrading-and-resilience",
      "mapRef": null,
      "sourceRefs": [
@@ -2546,13 +2546,13 @@
     {
      "id": "coe2020",
      "citation": "Coe, N.M., Kelly, P.F. and Yeung, H.W.-c. Economic Geography: A Contemporary Introduction, 3rd ed., Wiley-Blackwell, 2020.",
-     "locator": "General treatment of global production networks, governance and upgrading; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
+     "locator": "General treatment of global production networks, governance and upgrading; cited for general concepts and methods.",
      "vintage": "2020"
     },
     {
      "id": "dicken2015",
      "citation": "Dicken, P. Global Shift: Mapping the Changing Contours of the World Economy, 7th ed., Guilford Press, 2015.",
-     "locator": "General treatment of global production networks, governance and upgrading; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
+     "locator": "General treatment of global production networks, governance and upgrading; cited for general concepts and methods.",
      "vintage": "2015"
     },
     {
@@ -2588,7 +2588,7 @@
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
-     "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
+     "locator": "Admin-0 country polygons used as basemap geometry; point markers are approximate capital or island locator coordinates compiled for this course, not Natural Earth geometry; display names and contested-status treatment follow the boundary note.",
      "vintage": "Version not recorded"
     }
    ],
@@ -3162,12 +3162,12 @@
      "question": "Mobile money in Kenya mainly demonstrates that:",
      "options": [
       "Finance must cluster in world cities to reach users",
-      "Cash has ceased to be used for payments in Kenya",
-      "Producer services need no regulation to reach poor users",
+      "Cash payments have been replaced across Kenya",
+      "Producer services reach poor users without regulation",
       "Payments can leapfrog bank branches through agents and phones"
      ],
      "answerIndex": 3,
-     "explanation": "Agent and phone networks extend payments beyond branches; cash use continues alongside mobile money.",
+     "explanation": "Agent and phone networks extend payments beyond branches; cash use continues alongside mobile money, and mobile-money services are regulated.",
      "claimRef": "services-finance-world-cities:finance-geographies-centres-offshore-and-inclusion",
      "mapRef": null,
      "sourceRefs": [
@@ -3191,15 +3191,15 @@
      ]
     },
     {
-     "question": "The transfer of call-centre work to AI systems raises which geographic question?",
+     "question": "A call-centre operator replaces routine calls with AI systems owned and trained abroad, while a small local team handles escalations. The central geographic change is:",
      "options": [
-      "Where training, ownership and remaining jobs sit",
-      "Whether rural households use formal banking services",
-      "Why ports need deep water for container ships",
-      "How service firms choose office locations in cities"
+      "Value and control shift to the system owners abroad",
+      "Rural households gain formal banking services locally",
+      "Remaining human work disappears from every location",
+      "Office location choice stops mattering for services"
      ],
      "answerIndex": 0,
-     "explanation": "Automation relocates value, control and remaining employment, not just tasks.",
+     "explanation": "Tasks are automated, but training, ownership and value capture move to the system owners; a smaller local escalation team remains.",
      "claimRef": "services-finance-world-cities:producer-services-back-offices-and-service-exports",
      "mapRef": null,
      "sourceRefs": [
@@ -3209,13 +3209,13 @@
     {
      "question": "Which claim about services is sound?",
      "options": [
-      "Finance centres usually broaden prosperity",
-      "Disaggregate by function, wage and market",
-      "Service share is a reliable modernization measure",
+      "Finance centres usually broaden local prosperity",
+      "Analysis must disaggregate by function and wage",
+      "Service share reliably measures modernization",
       "Services are generally low-productivity activities"
      ],
      "answerIndex": 1,
-     "explanation": "The sector spans street trade to global finance.",
+     "explanation": "The sector spans street trade to global finance, so function, wage and market disaggregation is required before any prosperity or productivity claim.",
      "claimRef": "services-finance-world-cities:services-are-not-one-sector",
      "mapRef": null,
      "sourceRefs": [
@@ -3263,7 +3263,7 @@
     {
      "id": "coe2020",
      "citation": "Coe, N.M., Kelly, P.F. and Yeung, H.W.-c. Economic Geography: A Contemporary Introduction, 3rd ed., Wiley-Blackwell, 2020.",
-     "locator": "General treatment of services, finance and world-city networks; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
+     "locator": "General treatment of services, finance and world-city networks; cited for general concepts and methods.",
      "vintage": "2020"
     },
     {
@@ -3299,7 +3299,7 @@
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
-     "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
+     "locator": "Admin-0 country polygons used as basemap geometry; point markers are approximate capital or island locator coordinates compiled for this course, not Natural Earth geometry; display names and contested-status treatment follow the boundary note.",
      "vintage": "Version not recorded"
     },
     {
@@ -3540,7 +3540,7 @@
     },
     {
      "heading": "Gendered labour: paid, unpaid and segmented",
-     "body": "Global informal-employment averages conceal regional variation: the direction and size of the sex gap differ by region and country in ILO reporting, so a global average cannot be read as the pattern in any one place. Garment factories in Bangladesh and Vietnam employ mostly women under buyer pressure transmitted as overtime and wage restraint; domestic workers, largely women and often migrants, work inside employers' homes beyond inspection reach; agricultural women in sub-Saharan Africa farm smallholdings while land titles and credit favour men. Occupational segregation, mobility constraints, safety in transport and care responsibilities jointly produce these patterns, so labour policy ignoring care infrastructure, safe transport and land rights misses binding constraints. Time-use surveys, where they exist, make unpaid work visible; their absence is itself a data geography. Qatar's reforms, as documented in the cited ILO updates, were: exit-permit requirements were removed for most workers in 2018, and that removal was extended to additional categories in 2020, job mobility without an employer no-objection certificate began in 2020, and a non-discriminatory minimum wage took effect in March 2021, with implementation gaps still reported.",
+     "body": "In the ILO’s global statistical picture the informal-employment rate is higher for men (63.0 percent) than for women (58.1 percent), yet the direction reverses in low- and lower-middle-income countries and in several regions, including sub-Saharan Africa, Latin America and southern Asia, where women’s rates exceed men’s. A global average therefore cannot be read as the pattern in any one place, and concentration in particular occupations is a separate fact from the overall rate. Garment factories in Bangladesh and Vietnam employ mostly women under buyer pressure transmitted as overtime and wage restraint; domestic workers, largely women and often migrants, work inside employers' homes beyond inspection reach; agricultural women in sub-Saharan Africa farm smallholdings while land titles and credit favour men. Occupational segregation, mobility constraints, safety in transport and care responsibilities jointly produce these patterns, so labour policy ignoring care infrastructure, safe transport and land rights misses binding constraints. Time-use surveys, where they exist, make unpaid work visible; their absence is itself a data geography. Qatar’s reforms, as documented in the cited ILO updates, came in steps. Exit-permit requirements were removed for most workers in 2018 and extended to additional categories in 2020. Job mobility without an employer no-objection certificate began in 2020, and a non-discriminatory minimum wage took effect in March 2021. Implementation gaps were still reported after those changes.",
      "sourceRefs": [
       "ilo2024",
       "chen2012",
@@ -3669,7 +3669,7 @@
       }
      ],
      "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
-     "altText": "Locator map highlighting Nigeria, India, Indonesia, Kenya and Bangladesh as informal-employment case countries. No country shading is drawn. Chart value: global informal employment was about 58% of employment in 2023. Chart values: Global informal employment share, 2023: 58 percent of employment, approx. (ILO).",
+     "altText": "Locator map highlighting Nigeria, India, Indonesia, Kenya and Bangladesh as informal-employment case countries. No country shading is drawn. Chart values: Global informal employment share, 2023: 58 percent of employment, approx. (ILO).",
      "chartNote": "Country informal-employment shares vary by definition, survey year and treatment of agriculture; this locator does not encode them. The global value is an ILO modelled estimate for 2023."
     },
     {
@@ -3695,7 +3695,7 @@
       "ilo2024"
      ],
      "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
-     "altText": "Locator: Accra, Delhi, Nairobi, Gulf states, Pune, Bogotá. Cases span West and East Africa, South Asia, the Gulf and Latin America. Highlighted: Ghana, India, Kenya, Qatar, Colombia. Countries are highlighted to locate the named cases; city points are not drawn.",
+     "altText": "Locator: Accra, Delhi, Nairobi, Gulf states, Pune, Bogotá. Ghana, India, Kenya and Colombia are highlighted to locate cases; Qatar is shown by a point marker as the Gulf case locator. City points for the other cases are not drawn, and no thematic shading is plotted.",
      "pointMarkers": [
       "Qatar"
      ]
@@ -3876,13 +3876,13 @@
     {
      "question": "Informal work subsidizes formal economies by:",
      "options": [
-      "Replacing wages with unpaid family labour entirely",
-      "Removing demand for urban housing",
+      "Replacing wages with unpaid family labour",
+      "Removing demand for urban housing and services",
       "Providing cheap goods, services and care",
-      "Paying higher taxes than formal sector firms"
+      "Paying higher taxes than formal-sector firms"
      ],
      "answerIndex": 2,
-     "explanation": "Low-cost informal provision lowers formal-sector reproduction costs.",
+     "explanation": "Low-cost informal provision lowers formal-sector reproduction costs; it does not replace wages entirely or out-tax formal firms.",
      "claimRef": "labour-geographies:defining-informal-work-without-romanticizing-or-dismissing-it",
      "mapRef": null,
      "sourceRefs": [
@@ -3945,7 +3945,7 @@
     {
      "id": "coe2020",
      "citation": "Coe, N.M., Kelly, P.F. and Yeung, H.W.-c. Economic Geography: A Contemporary Introduction, 3rd ed., Wiley-Blackwell, 2020.",
-     "locator": "General treatment of informal work, gendered labour, gig work and labour agency; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
+     "locator": "General treatment of informal work, gendered labour, gig work and labour agency; cited for general concepts and methods.",
      "vintage": "2020"
     },
     {
@@ -3969,7 +3969,7 @@
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
-     "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
+     "locator": "Admin-0 country polygons used as basemap geometry; point markers are approximate capital or island locator coordinates compiled for this course, not Natural Earth geometry; display names and contested-status treatment follow the boundary note.",
      "vintage": "Version not recorded"
     },
     {
@@ -4581,11 +4581,11 @@
      "options": [
       "Replaced by negotiated pastoral corridors in drylands",
       "Abolished by refrigeration and air transport together",
-      "Valid only inside hexagonal market areas on plains",
+      "Confined to hexagonal market areas on open plains",
       "Stretched globally, still sorting by perishability and cost"
      ],
      "answerIndex": 3,
-     "explanation": "Transport change rescales, not erases, rent and perishability logic.",
+     "explanation": "Transport change rescales, not erases, rent and perishability logic; high-value perishable produce can bear air-freight costs that bulk staples cannot.",
      "claimRef": "agricultural-systems-land-use:von-thunen-rings-and-what-transport-still-explains",
      "mapRef": null,
      "sourceRefs": [
@@ -4679,7 +4679,7 @@
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
-     "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
+     "locator": "Admin-0 country polygons used as basemap geometry; point markers are approximate capital or island locator coordinates compiled for this course, not Natural Earth geometry; display names and contested-status treatment follow the boundary note.",
      "vintage": "Version not recorded"
     },
     {
@@ -5012,8 +5012,8 @@
      "term": "Food swamp",
      "definition": "Area saturated with energy-dense food outlets, where unhealthy options dominate the retail mix; distinct from a food desert, which concerns lack of affordable fresh-food retail.",
      "sourceRefs": [
-      "clapp2020",
-      "coe2020"
+      "rose-2009",
+      "clapp2020"
      ]
     },
     {
@@ -5282,15 +5282,15 @@
      ]
     },
     {
-     "question": "Retail concentration in food chains matters for distant farmers mainly through which mechanism?",
+     "question": "A supermarket chain requires distant growers to meet size, residue and delivery-window standards, and rejects produce that fails them, while farm-gate prices are set by local auctions. Retail concentration matters here mainly through:",
      "options": [
-      "Buyers guarantee smallholder incomes rise with standards",
-      "Buyers set product standards and prices that suppliers must meet",
-      "Buyers set farm-gate prices directly in every producing country",
-      "Buyers absorb climate risk from farmers through contracts"
+      "Guaranteed income rises for compliant smallholders",
+      "Buyer standards that suppliers must meet to keep contracts",
+      "Direct buyer control of every farm-gate price",
+      "Buyer absorption of climate risk through contracts"
      ],
      "answerIndex": 1,
-     "explanation": "Buyer power transmits standards and price pressure upstream to suppliers who must meet them to keep contracts.",
+     "explanation": "The mechanism in the stem is standards transmission: compliance costs and rejection risk move upstream, while prices remain auction-set.",
      "claimRef": "food-systems-security:supply-chains-from-farm-gate-to-retail-concentration",
      "mapRef": null,
      "sourceRefs": [
@@ -5399,13 +5399,13 @@
     {
      "id": "coe2020",
      "citation": "Coe, N.M., Kelly, P.F. and Yeung, H.W.-c. Economic Geography: A Contemporary Introduction, 3rd ed., Wiley-Blackwell, 2020.",
-     "locator": "General treatment of food systems, hunger measurement and retail geography; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
+     "locator": "General treatment of food systems, hunger measurement and retail geography; cited for general concepts and methods.",
      "vintage": "2020"
     },
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
-     "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
+     "locator": "Admin-0 country polygons used as basemap geometry; point markers are approximate capital or island locator coordinates compiled for this course, not Natural Earth geometry; display names and contested-status treatment follow the boundary note.",
      "vintage": "Version not recorded"
     },
     {
@@ -5413,6 +5413,12 @@
      "citation": "World Bank. World Development Indicators database (CC BY 4.0). Series as named on each map; underlying source as named in attribution.",
      "locator": "Series SN.ITK.DEFC.ZS (underlying source FAO): 2022 prevalence values shown for Somalia, Haiti, Nigeria and Ethiopia; India and Yemen values are SOFI 2024 Annex 1A three-year averages for 2021–23.",
      "vintage": "World Development Indicators, vintage last updated 2026-12-16"
+    },
+    {
+     "id": "rose-2009",
+     "citation": "Rose, D., Bodor, J.N., Swalm, C.M., Rice, J.C., Farley, T.A. and Hutchinson, P.L. “Deserts in New Orleans? Illustrations of Urban Food Access and Implications for Policy.” Paper presented at the University of Michigan National Poverty Center / USDA ERS conference, 2009.",
+     "locator": "Introduces the food-swamp contrast: areas where energy-dense outlets dominate the retail mix, distinct from low-access food deserts.",
+     "vintage": "2009"
     }
    ],
    "commonErrors": [
@@ -5957,13 +5963,13 @@
     {
      "question": "Mapping a mine as a single point misses:",
      "options": [
-      "The chemical symbol of the mineral",
-      "The existence of world markets for the mineral",
+      "The chemical composition of the extracted mineral",
+      "The world market price formation for the mineral",
       "Corridors, ports, processing and affected towns",
-      "National boundaries on the base map"
+      "National boundaries shown on the base map"
      ],
      "answerIndex": 2,
-     "explanation": "Frontier geography extends along infrastructure and communities.",
+     "explanation": "Frontier geography extends along infrastructure and affected communities beyond the deposit point.",
      "claimRef": "resource-energy-geographies:extraction-frontiers-how-new-resource-places-are-made",
      "sourceRefs": [
       "coe2020"
@@ -6043,7 +6049,7 @@
     {
      "id": "coe2020",
      "citation": "Coe, N.M., Kelly, P.F. and Yeung, H.W.-c. Economic Geography: A Contemporary Introduction, 3rd ed., Wiley-Blackwell, 2020.",
-     "locator": "General treatment of resource dependence, extraction frontiers and energy transitions; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
+     "locator": "General treatment of resource dependence, extraction frontiers and energy transitions; cited for general concepts and methods.",
      "vintage": "2020"
     },
     {
@@ -6091,7 +6097,7 @@
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
-     "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
+     "locator": "Admin-0 country polygons used as basemap geometry; point markers are approximate capital or island locator coordinates compiled for this course, not Natural Earth geometry; display names and contested-status treatment follow the boundary note.",
      "vintage": "Version not recorded"
     }
    ],

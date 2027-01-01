@@ -69,8 +69,8 @@
     },
     {
      "heading": "Worked cases: a delta, a border market, a pilgrimage town",
-     "body": "Apply the three concepts together. In the Ganges–Brahmaputra delta, locale is embanked fields and homesteads on low land; location is downstream of Himalayan sediment and upstream of the Bay of Bengal cyclones; sense of place is carried in boat festivals, shrine visits, and memories of particular floods. At a Kenya–Uganda border market, locale is stalls straddling a line; location is a node in regional food trade; sense of place may be claimed by two national narratives at once. In a pilgrimage town such as Varanasi or Lalibela, seasonal flows of visitors remake the locale for weeks each year. In each case the place cannot be read from its boundary alone; it has to be read from its connections, its material setting, and its meanings together.",
-     "text": "Apply the three concepts together. In the Ganges–Brahmaputra delta, locale is embanked fields and homesteads on low land; location is downstream of Himalayan sediment and upstream of the Bay of Bengal cyclones; sense of place is carried in boat festivals, shrine visits, and memories of particular floods. At a Kenya–Uganda border market, locale is stalls straddling a line; location is a node in regional food trade; sense of place may be claimed by two national narratives at once. In a pilgrimage town such as Varanasi or Lalibela, seasonal flows of visitors remake the locale for weeks each year. In each case the place cannot be read from its boundary alone; it has to be read from its connections, its material setting, and its meanings together.",
+     "body": "Apply the three concepts together. In the Ganges–Brahmaputra delta, locale is embanked fields and homesteads on low land; location is downstream of Himalayan sediment and exposed to cyclones and storm surges from the Bay of Bengal; sense of place is carried in boat festivals, shrine visits, and memories of particular floods. At a Kenya–Uganda border market, locale is stalls straddling a line; location is a node in regional food trade; sense of place may be claimed by two national narratives at once. In a pilgrimage town such as Varanasi or Lalibela, seasonal flows of visitors remake the locale for weeks each year. In each case the place cannot be read from its boundary alone; it has to be read from its connections, its material setting, and its meanings together.",
+     "text": "Apply the three concepts together. In the Ganges–Brahmaputra delta, locale is embanked fields and homesteads on low land; location is downstream of Himalayan sediment and exposed to cyclones and storm surges from the Bay of Bengal; sense of place is carried in boat festivals, shrine visits, and memories of particular floods. At a Kenya–Uganda border market, locale is stalls straddling a line; location is a node in regional food trade; sense of place may be claimed by two national narratives at once. In a pilgrimage town such as Varanasi or Lalibela, seasonal flows of visitors remake the locale for weeks each year. In each case the place cannot be read from its boundary alone; it has to be read from its connections, its material setting, and its meanings together.",
      "takeaway": "Read locale, location, and meaning together; boundaries alone explain little.",
      "sourceRefs": [
       "cresswell-2015",
@@ -403,13 +403,13 @@
     {
      "question": "The authenticity error assumes a place has:",
      "options": [
-      "Several competing meanings",
-      "No material setting at all",
-      "One true character in its past",
-      "No meanings attached by the people who live there"
+      "Several competing meanings held by residents",
+      "No material setting that people inhabit daily",
+      "One true character located in its past",
+      "Meanings that newcomers may legitimately add"
      ],
      "answerIndex": 2,
-     "explanation": "It treats change and newcomers as loss against a single true character.",
+     "explanation": "The authenticity error freezes one past character as the real place and treats later arrivals and meanings as contamination.",
      "claimRef": "place-space-scale:common-errors-containers-authenticity-and-scale-jumps",
      "sourceRefs": [
       "cresswell-2015"
@@ -461,13 +461,13 @@
     {
      "id": "cresswell-2015",
      "citation": "Cresswell, T. Place: An Introduction, 2nd ed., Wiley-Blackwell, 2015.",
-     "locator": "General treatment of space, place, locale, sense of place and scale; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
+     "locator": "General treatment of space, place, locale, sense of place and scale; cited for general concepts and methods.",
      "vintage": "2015"
     },
     {
      "id": "mitchell-2000",
      "citation": "Mitchell, D. Cultural Geography: A Critical Introduction, Blackwell, 2000.",
-     "locator": "General treatment of space, place, locale, sense of place and scale; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
+     "locator": "General treatment of space, place, locale, sense of place and scale; cited for general concepts and methods.",
      "vintage": "2000"
     },
     {
@@ -491,7 +491,7 @@
     {
      "id": "natural-earth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
-     "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
+     "locator": "Admin-0 country polygons used as basemap geometry; point markers are approximate capital or island locator coordinates compiled for this course, not Natural Earth geometry; display names and contested-status treatment follow the boundary note.",
      "vintage": "Version not recorded"
     }
    ],
@@ -1174,7 +1174,7 @@
     {
      "id": "mitchell-2000",
      "citation": "Mitchell, D. Cultural Geography: A Critical Introduction, Blackwell, 2000.",
-     "locator": "General treatment of cultural landscapes, landscape reading and heritage landscapes; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
+     "locator": "General treatment of cultural landscapes, landscape reading and heritage landscapes; cited for general concepts and methods.",
      "vintage": "2000"
     },
     {
@@ -1198,7 +1198,7 @@
     {
      "id": "natural-earth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
-     "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
+     "locator": "Admin-0 country polygons used as basemap geometry; point markers are approximate capital or island locator coordinates compiled for this course, not Natural Earth geometry; display names and contested-status treatment follow the boundary note.",
      "vintage": "Version not recorded"
     },
     {
@@ -1927,7 +1927,7 @@
     {
      "id": "natural-earth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
-     "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
+     "locator": "Admin-0 country polygons used as basemap geometry; point markers are approximate capital or island locator coordinates compiled for this course, not Natural Earth geometry; display names and contested-status treatment follow the boundary note.",
      "vintage": "Version not recorded"
     }
    ],
@@ -2621,7 +2621,7 @@
     {
      "id": "mitchell-2000",
      "citation": "Mitchell, D. Cultural Geography: A Critical Introduction, Blackwell, 2000.",
-     "locator": "General treatment of religious distribution, landscapes, pilgrimage and state regulation; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
+     "locator": "General treatment of religious distribution, landscapes, pilgrimage and state regulation; cited for general concepts and methods.",
      "vintage": "2000"
     },
     {
@@ -2645,7 +2645,7 @@
     {
      "id": "natural-earth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
-     "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
+     "locator": "Admin-0 country polygons used as basemap geometry; point markers are approximate capital or island locator coordinates compiled for this course, not Natural Earth geometry; display names and contested-status treatment follow the boundary note.",
      "vintage": "Version not recorded"
     },
     {
@@ -2929,7 +2929,8 @@
      "takeaway": "Transnational ties run along corridors between specific places, not uniformly.",
      "sourceRefs": [
       "un-desa-ims-2024",
-      "world-bank-2024"
+      "world-bank-2024",
+      "orozco-2003"
      ]
     },
     {
@@ -3012,7 +3013,7 @@
      "term": "Hometown association",
      "definition": "Migrant organisation funding projects in a specific place of origin.",
      "sourceRefs": [
-      "world-bank-2024"
+      "orozco-2003"
      ]
     },
     {
@@ -3245,7 +3246,8 @@
      "claimRef": "identity-ethnicity-diaspora:transnational-communities-money-visits-and-dual-belonging",
      "sourceRefs": [
       "cresswell-2015",
-      "mitchell-2000"
+      "mitchell-2000",
+      "orozco-2003"
      ],
      "mapRef": null
     },
@@ -3255,10 +3257,10 @@
       "Institutions that sustain belonging in place",
       "Ancestry percentages from genetic tests",
       "Surnames listed in telephone directories",
-      "Language spoken at home in census returns"
+      "Festivals and associations in host cities"
      ],
      "answerIndex": 0,
-     "explanation": "Worship, shops, associations and festivals sustain identity in place; ancestry and language are separate measures.",
+     "explanation": "Belonging is practised through institutions; ancestry percentages and surnames do not map lived identification, and festivals are one institution among several rather than the whole geography.",
      "claimRef": "identity-ethnicity-diaspora:ethnicity-is-made-in-place-not-carried-as-a-trait",
      "sourceRefs": [
       "mitchell-2000"
@@ -3274,7 +3276,7 @@
       "The ancestral country has remained unchanged"
      ],
      "answerIndex": 2,
-     "explanation": "Returnees can face status and language clashes despite ancestral ties.",
+     "explanation": "Descendants may be read as foreign in the ancestral country despite family claims to belonging.",
      "claimRef": "identity-ethnicity-diaspora:return-migration-going-back-to-a-changed-place",
      "mapRef": null,
      "sourceRefs": [
@@ -3348,13 +3350,13 @@
     {
      "id": "cresswell-2015",
      "citation": "Cresswell, T. Place: An Introduction, 2nd ed., Wiley-Blackwell, 2015.",
-     "locator": "General treatment of identity, ethnicity, diaspora and transnational communities; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
+     "locator": "General treatment of identity, ethnicity, diaspora and transnational communities; cited for general concepts and methods.",
      "vintage": "2015"
     },
     {
      "id": "mitchell-2000",
      "citation": "Mitchell, D. Cultural Geography: A Critical Introduction, Blackwell, 2000.",
-     "locator": "General treatment of identity, ethnicity, diaspora and transnational communities; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
+     "locator": "General treatment of identity, ethnicity, diaspora and transnational communities; cited for general concepts and methods.",
      "vintage": "2000"
     },
     {
@@ -3378,8 +3380,14 @@
     {
      "id": "natural-earth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
-     "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
+     "locator": "Admin-0 country polygons used as basemap geometry; point markers are approximate capital or island locator coordinates compiled for this course, not Natural Earth geometry; display names and contested-status treatment follow the boundary note.",
      "vintage": "Version not recorded"
+    },
+    {
+     "id": "orozco-2003",
+     "citation": "Orozco, M. “Hometown Associations and Their Present and Future Partnerships: New Development Opportunities?” Report commissioned by the U.S. Agency for International Development, 2003.",
+     "locator": "Mexican, Ghanaian and Filipino hometown associations funding clinics, schools and infrastructure in specific communities of origin.",
+     "vintage": "2003"
     }
    ],
    "commonErrors": [
@@ -3671,7 +3679,8 @@
      "takeaway": "Study motives, interpretation, descendant involvement, and revenue — not assumed ghoulishness.",
      "sourceRefs": [
       "smith-2006",
-      "harvey-2001"
+      "harvey-2001",
+      "stone-2006"
      ]
     },
     {
@@ -3967,11 +3976,10 @@
       "Entertainment and curiosity as the only motives"
      ],
      "answerIndex": 2,
-     "explanation": "Motive categories are separated rather than assumed to be one motive; shares vary by site and visitor group.",
+     "explanation": "Dark-tourism research distinguishes education, commemoration, curiosity and entertainment motives; no motive shares are asserted for any named site in this item.",
      "claimRef": "heritage-memory-contested-landscapes:dark-tourism-treated-academically",
      "sourceRefs": [
-      "mitchell-2000",
-      "harvey-2001"
+      "stone-2006"
      ],
      "mapRef": null
     },
@@ -4074,7 +4082,7 @@
     {
      "id": "mitchell-2000",
      "citation": "Mitchell, D. Cultural Geography: A Critical Introduction, Blackwell, 2000.",
-     "locator": "General treatment of heritage, memory landscapes, monuments and dark tourism; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
+     "locator": "General treatment of heritage, memory landscapes, monuments and dark tourism; cited for general concepts and methods.",
      "vintage": "2000"
     },
     {
@@ -4098,7 +4106,7 @@
     {
      "id": "natural-earth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
-     "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
+     "locator": "Admin-0 country polygons used as basemap geometry; point markers are approximate capital or island locator coordinates compiled for this course, not Natural Earth geometry; display names and contested-status treatment follow the boundary note.",
      "vintage": "Version not recorded"
     },
     {
@@ -4106,6 +4114,12 @@
      "citation": "UNESCO World Heritage Centre, Update of the World Heritage List, WHC/26/48.COM/8C, 27 July 2026.",
      "locator": "After the 48th session in Busan, the List held 1,273 properties: 991 cultural, 240 natural and 42 mixed.",
      "vintage": "2026"
+    },
+    {
+     "id": "stone-2006",
+     "citation": "Stone, P.R. “A Dark Tourism Spectrum: Towards a Typology of Death and Macabre Related Tourist Sites, Attractions and Exhibitions.” Tourism 54(2) (2006), pp. 145–160.",
+     "locator": "Typology of dark-tourism sites and visitor motivations, distinguishing education, commemoration, curiosity and entertainment orientations.",
+     "vintage": "2006"
     }
    ],
    "commonErrors": [
@@ -4366,7 +4380,8 @@
      "takeaway": "Unpaid care work anchors daily paths; housing form reorganises the day.",
      "sourceRefs": [
       "mitchell-2000",
-      "cresswell-2015"
+      "cresswell-2015",
+      "ilo-care-2018"
      ]
     },
     {
@@ -4431,7 +4446,7 @@
      "term": "Time-use survey",
      "definition": "Diary-based measurement of how people allocate hours to paid work, care, travel, and leisure.",
      "sourceRefs": [
-      "cresswell-2015"
+      "ilo-care-2018"
      ]
     },
     {
@@ -4638,11 +4653,11 @@
      "options": [
       "Tactics within ordered space",
       "Heritage selection processes",
-      "Lingua francas of trade",
+      "Market-day trading routines",
       "Strategies of institutions in the city plan"
      ],
      "answerIndex": 0,
-     "explanation": "Tactics bend institutional ordering in everyday practice.",
+     "explanation": "De Certeau’s tactics are the weak making do within spaces organised by institutional strategies.",
      "claimRef": "everyday-geographies:the-everyday-as-a-spatial-system",
      "sourceRefs": [
       "decerteau-1984"
@@ -4662,7 +4677,8 @@
      "claimRef": "everyday-geographies:home-dwelling-care-and-the-geography-of-unpaid-work",
      "sourceRefs": [
       "cresswell-2015",
-      "mitchell-2000"
+      "mitchell-2000",
+      "ilo-care-2018"
      ],
      "mapRef": null
     },
@@ -4753,10 +4769,10 @@
       "Latitude and longitude of home alone",
       "Timetables, care duties and service headways",
       "Heritage status of buildings nearby",
-      "Language family membership of residents"
+      "Language spoken by residents nearby"
      ],
      "answerIndex": 1,
-     "explanation": "Routines, schedules and care obligations expand and shrink reachable space by hour.",
+     "explanation": "Reachable city is produced by schedules, obligations and service frequency, not coordinates alone.",
      "claimRef": "everyday-geographies:the-everyday-as-a-spatial-system",
      "sourceRefs": [
       "decerteau-1984"
@@ -4791,13 +4807,13 @@
     {
      "id": "cresswell-2015",
      "citation": "Cresswell, T. Place: An Introduction, 2nd ed., Wiley-Blackwell, 2015.",
-     "locator": "General treatment of everyday life, routines, belonging and digital place; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
+     "locator": "General treatment of everyday life, routines, belonging and digital place; cited for general concepts and methods.",
      "vintage": "2015"
     },
     {
      "id": "mitchell-2000",
      "citation": "Mitchell, D. Cultural Geography: A Critical Introduction, Blackwell, 2000.",
-     "locator": "General treatment of everyday life, routines, belonging and digital place; cited for general concepts and methods, while dated figures and named cases rest on the data sources named with each figure.",
+     "locator": "General treatment of everyday life, routines, belonging and digital place; cited for general concepts and methods.",
      "vintage": "2000"
     },
     {
@@ -4815,7 +4831,7 @@
     {
      "id": "natural-earth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain; dataset version not recorded in the source record.",
-     "locator": "Admin-0 country polygons and point-marker locations used as basemap geometry; display names and contested-status treatment follow the boundary note.",
+     "locator": "Admin-0 country polygons used as basemap geometry; point markers are approximate capital or island locator coordinates compiled for this course, not Natural Earth geometry; display names and contested-status treatment follow the boundary note.",
      "vintage": "Version not recorded"
     },
     {
@@ -4823,6 +4839,12 @@
      "citation": "International Labour Organization (2021), World Employment and Social Outlook 2021: The Role of Digital Labour Platforms in Transforming the World of Work.",
      "locator": "Platform work organization, algorithmic management and worker classification across countries.",
      "vintage": "2021"
+    },
+    {
+     "id": "ilo-care-2018",
+     "citation": "International Labour Organization. Care Work and Care Jobs for the Future of Decent Work. Geneva: ILO, 2018.",
+     "locator": "Time-use survey evidence across countries: women perform the large majority of unpaid care work globally, with regional variation in hours and shares.",
+     "vintage": "2018"
     }
    ],
    "commonErrors": [
