@@ -66,12 +66,13 @@
 	"assets": {
 		"binding": "ASSETS",
 		"directory": ".open-next/assets",
-		// Physics section corpus ships as static assets and is
-		// loaded server-side via the ASSETS binding (keeping it
-		// out of the Worker bundle); run the Worker first so the
-		// raw JSON is never served publicly (middleware + the
-		// /physics-content/[...path] route 404 it).
-		"run_worker_first": ["/physics-content/*"],
+		// Externalized section corpora (physics, biology) ship as
+		// static assets and are loaded server-side via the ASSETS
+		// binding (keeping them out of the Worker bundle); run
+		// the Worker first so the raw JSON is never served
+		// publicly (middleware + the /<surface>-content/[...path]
+		// routes 404 it).
+		"run_worker_first": ["/physics-content/*", "/biology-content/*"],
 		// Required by OpenNext when run_worker_first is set;
 		// public files serve at their exact path only.
 		"html_handling": "none",

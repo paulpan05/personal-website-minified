@@ -1,5 +1,7 @@
+import { readFileSync, readdirSync } from "node:fs";
+import { join } from "node:path";
 import { expect, test } from "@playwright/test";
-import { BIOLOGY_UNITS } from "../src/lib/biology/data";
+import { BIOLOGY_CONTENT_PIN } from "../src/lib/biology/meta";
 import {
 	BIOLOGY_COUNTS,
 	BIOLOGY_PLANS,
@@ -22,6 +24,19 @@ import {
 } from "../src/lib/study/sections";
 
 const ORIGIN = process.env.TEST_ORIGIN ?? "http://127.0.0.1:3100";
+// Full corpus ships as static assets (public/biology-content/),
+// loaded server-side via the ASSETS binding — never imported
+// (Worker bundle limit). Read the files directly here.
+const BIOLOGY_UNITS: import("../src/lib/biology/types").BiologyUnitRecord[] =
+	readdirSync(join(process.cwd(), "public/biology-content"))
+		.filter((f) => f.endsWith(".json"))
+		.sort()
+		.flatMap(
+			(f) =>
+				JSON.parse(
+					readFileSync(join(process.cwd(), "public/biology-content", f), "utf8"),
+				).units,
+		);
 const firstSection = BIOLOGY_SECTION_LIST.find((s) => s.units.length > 0)!;
 const firstUnit = firstSection.units[0];
 
@@ -49,6 +64,19 @@ test("biology host mapping and registry derivation", () => {
 	expect(isAssessmentSection("biology")).toBe(true);
 	// Counts/plans derive from content, never hardcoded.
 	expect(BIOLOGY_COUNTS.units).toBe(BIOLOGY_UNITS.length);
+	// Externalized content pin agrees with derived counts and corpus.
+	expect(BIOLOGY_CONTENT_PIN.counts).toEqual({
+		sections: BIOLOGY_COUNTS.sections,
+		units: BIOLOGY_COUNTS.units,
+		cards: BIOLOGY_COUNTS.cards,
+		quiz: BIOLOGY_COUNTS.quiz,
+	});
+	expect(BIOLOGY_UNITS.reduce((n, u) => n + u.cards.length, 0)).toBe(
+		BIOLOGY_COUNTS.cards,
+	);
+	expect(BIOLOGY_UNITS.reduce((n, u) => n + u.quiz.length, 0)).toBe(
+		BIOLOGY_COUNTS.quiz,
+	);
 	expect(BIOLOGY_PLANS.normal.units.length).toBe(BIOLOGY_UNITS.length);
 	expect(BIOLOGY_PLANS.accelerated.units.every((u) => u.core)).toBe(true);
 	// Google SSO inert until BIOLOGY_GOOGLE_* both set, never shared.
@@ -146,6 +174,14 @@ test("host guards both ways", async ({ request }) => {
 		headers: { host: "paulpan.net" },
 	});
 	expect(main.status()).toBe(404);
+	// Raw externalized corpus JSON is never served publicly.
+	for (const host of ["biology.paulpan.net", "localhost:3100"]) {
+		const raw = await request.get(
+			`${ORIGIN}/biology-content/${firstSection.id}.json`,
+			{ headers: { host } },
+		);
+		expect(raw.status(), `${host} raw corpus`).toBe(404);
+	}
 	// Lecture API: unknown media 404s even on biology hosts.
 	const lecture = await request.get(
 		`${ORIGIN}/api/biology-lecture/${firstSection.id}/${firstUnit.id}/short.mp4`,
