@@ -8,9 +8,17 @@
 	// uncompressed limit at the History launch (67.4 MB); minified
 	// it is ~61 MB. Keep until content moves out of the bundle.
 	"minify": true,
-	// Sourcemaps exceed Cloudflare's 60 MiB encoded limit
-	// (79,976 KiB received, code 10021) and block every deploy;
-	// do not upload them.
+	// TEMPORARY unblock (Jan 1, 2027), not the proper fix: deploy
+	// validation rejects encoded sourcemaps over 60 MiB (code 10021;
+	// received 79,976 KiB on main c9df8a9) even though the Worker
+	// bundle itself is under the 64 MiB limit. Disabling sourcemap
+	// upload unblocks deploys while content externalization
+	// (externalize-everything to R2/static assets) is in flight.
+	// Re-enable criterion: after externalization, encoded
+	// sourcemaps measure < 60 MiB with headroom, verified by
+	// `node scripts/sourcemap-gate.mjs` (forces a dry-run bundle
+	// with sourcemaps and fails above 55 MiB); only then remove
+	// this line. Do not treat this disable as completion.
 	"upload_source_maps": false,
 	"compatibility_flags": [
 		"nodejs_compat",
@@ -38,6 +46,10 @@
 		"COOKING_GOOGLE_CLIENT_ID": "830424649655-57o4h68g081g64bv7eq77822fh27r9ff.apps.googleusercontent.com",
 		"EARTH_ASTRONOMY_GOOGLE_CLIENT_ID": "368019525512-4n7ki3uv1hp77a6830elh886b9a93b11.apps.googleusercontent.com",
 		"ECONOMICS_GOOGLE_CLIENT_ID": "431812823578-jsic050qf6k6u6p76cvr3fut7pcpfccj.apps.googleusercontent.com",
+		// Dashboard var name is ECONOMICS_*; the code reads
+		// ECON_GOOGLE_CLIENT_ID (src/lib/study/auth.ts), so both
+		// names carry the same client ID until they are unified.
+		"ECON_GOOGLE_CLIENT_ID": "431812823578-jsic050qf6k6u6p76cvr3fut7pcpfccj.apps.googleusercontent.com",
 		"ETCH_GOOGLE_CLIENT_ID": "543804312073-js7b43ui34hpnui5fvuh911qa1vtdjag.apps.googleusercontent.com",
 		"FAITHTECH_GOOGLE_CLIENT_ID": "234916853476-usvql5dabttvd8h225hpebl4ij0isnh5.apps.googleusercontent.com",
 		"GEOGRAPHY_GOOGLE_CLIENT_ID": "72214122099-au7go6fuqal5r4k5s9qdhe508e17ij80.apps.googleusercontent.com",

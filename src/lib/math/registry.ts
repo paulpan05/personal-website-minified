@@ -1,72 +1,24 @@
-import algebraA from './content/algebra-functions-a.json'
-import algebraB from './content/algebra-functions-b.json'
-import calculus1A from './content/calculus-1-a.json'
-import calculus1B from './content/calculus-1-b.json'
-import calculus2A from './content/calculus-2-a.json'
-import calculus2B from './content/calculus-2-b.json'
-import discreteA from './content/discrete-a.json'
-import discreteB from './content/discrete-b.json'
-import foundationsA from './content/foundations-a.json'
-import foundationsB from './content/foundations-b.json'
-import linearAlgebraA from './content/linear-algebra-a.json'
-import linearAlgebraB from './content/linear-algebra-b.json'
-import probabilityA from './content/probability-a.json'
-import probabilityB from './content/probability-b.json'
 import type {
-  MathSection,
-  MathSectionFile,
+  MathSectionSummary,
   MathSource,
-  MathUnit,
+  MathUnitSummary,
 } from './types'
-
-/**
- * Math registry: the single source of truth for sections/units.
- * Content JSON files (section halves) merge by section id in file
- * order; sections sort by their plan number. Every count shown in
- * UI copy derives from here — never hardcode a unit/card/quiz
- * count. Adding a wave = new content files + imports here; routes,
- * plans, lecture whitelist, and gates derive.
- */
-
-const FILES = [
-  foundationsA,
-  foundationsB,
-  algebraA,
-  algebraB,
-  calculus1A,
-  calculus1B,
-  calculus2A,
-  calculus2B,
-  linearAlgebraA,
-  linearAlgebraB,
-  discreteA,
-  discreteB,
-  probabilityA,
-  probabilityB,
-] as unknown as MathSectionFile[]
-
-function mergeSections(files: MathSectionFile[]): MathSection[] {
-  const byId = new Map<string, MathSection>()
-  for (const file of files) {
-    const existing = byId.get(file.section.id)
-    if (!existing) {
-      byId.set(file.section.id, {
-        ...file.section,
-        sources: [...file.sources],
-        units: [...file.units],
-      })
-      continue
-    }
-    const known = new Set(existing.sources.map((s) => s.id))
-    for (const source of file.sources) {
-      if (!known.has(source.id)) existing.sources.push(source)
-    }
-    existing.units.push(...file.units)
-  }
-  return [...byId.values()].sort((a, b) => a.number - b.number)
+// Require-cast, not a JSON import: a typed JSON import makes tsc
+// infer a literal type for the whole bundle (OOM under load).
+// eslint-disable-next-line @typescript-eslint/no-require-imports
+const meta = require('./meta-data.json') as {
+  sections: MathSectionSummary[]
 }
 
-export const MATH_SECTIONS: MathSection[] = mergeSections(FILES)
+/**
+ * Math metadata registry: section/unit summaries derived by
+ * scripts/generate-math-meta.mjs. Full unit content loads
+ * server-side per section (unit-data.ts) — importing the whole
+ * corpus here duplicated it across the SSR and server chunks of
+ * the single Worker bundle (1.65 MB x2, Dec 31, 2026 dedupe).
+ * Every count shown in UI copy derives from here.
+ */
+export const MATH_SECTIONS: MathSectionSummary[] = meta.sections
 
 export const MATH_SECTION_IDS: string[] = MATH_SECTIONS.map((s) => s.id)
 
@@ -74,17 +26,19 @@ export function isMathSectionId(value: string): boolean {
   return MATH_SECTION_IDS.includes(value)
 }
 
-export function findMathSection(id: string): MathSection | undefined {
+export function findMathSection(
+  id: string,
+): MathSectionSummary | undefined {
   return MATH_SECTIONS.find((s) => s.id === id)
 }
 
 export interface MathUnitLocation {
-  section: MathSection
-  unit: MathUnit
+  section: MathSectionSummary
+  unit: MathUnitSummary
   index: number
 }
 
-export function findMathUnit(
+export function findMathUnitSummary(
   sectionId: string,
   unitId: string,
 ): MathUnitLocation | undefined {
@@ -111,7 +65,7 @@ export function nextMathUnit(
   sectionId: string,
   unitId: string,
 ): MathUnitLocation | undefined {
-  const loc = findMathUnit(sectionId, unitId)
+  const loc = findMathUnitSummary(sectionId, unitId)
   if (!loc) return undefined
   const { section, index } = loc
   if (index + 1 < section.units.length) {
@@ -137,7 +91,7 @@ export interface MathCounts {
 }
 
 export function mathCounts(
-  sections: MathSection[] = MATH_SECTIONS,
+  sections: MathSectionSummary[] = MATH_SECTIONS,
 ): MathCounts {
   const counts: MathCounts = {
     sections: sections.length,
@@ -156,9 +110,9 @@ export function mathCounts(
     counts.acceleratedWeeks += section.acceleratedWeeks
     for (const unit of section.units) {
       counts.units += 1
-      counts.cards += unit.cards.length
-      counts.quiz += unit.quiz.length
-      counts.practice += unit.practice.length
+      counts.cards += unit.cards
+      counts.quiz += unit.quiz
+      counts.practice += unit.practice
       counts.normalMinutes += unit.minutes
       if (unit.accelerated) {
         counts.acceleratedUnits += 1
@@ -252,10 +206,10 @@ export const MATH_GLOBAL_PATHS: MathGlobalPath[] = [
   },
 ]
 
-export function mathPathSections(path: MathGlobalPath): MathSection[] {
+export function mathPathSections(path: MathGlobalPath): MathSectionSummary[] {
   return path.sectionIds
     .map((id) => findMathSection(id))
-    .filter((s): s is MathSection => Boolean(s))
+    .filter((s): s is MathSectionSummary => Boolean(s))
 }
 
 /**
@@ -266,7 +220,7 @@ export function mathPathSections(path: MathGlobalPath): MathSection[] {
  */
 export function mathPathPrerequisiteSections(
   path: MathGlobalPath,
-): MathSection[] {
+): MathSectionSummary[] {
   const inPath = new Set(mathPathSections(path).map((s) => s.id))
   const needed = new Set<string>()
   for (const section of mathPathSections(path)) {

@@ -15,7 +15,7 @@ import {
   renderMathText,
   renderRichText,
 } from '@/lib/math/render-math'
-import type { MathSection, MathSourceRef, MathUnit } from '@/lib/math/types'
+import type { MathSection, MathSectionSummary, MathSourceRef, MathUnit } from '@/lib/math/types'
 import { MathDiagram } from './MathDiagram'
 import {
   MathCards,
@@ -209,7 +209,7 @@ export function MathSectionPage({
   section,
   basePath,
 }: {
-  section: MathSection
+  section: MathSectionSummary
   basePath: string
 }) {
   const counts = mathCounts([section])
@@ -243,8 +243,8 @@ export function MathSectionPage({
             </h2>
             <MathText text={firstSentence(unit.entry)} />
             <p className="math-meta">
-              {unit.cards.length} cards · {unit.quiz.length} quiz ·{' '}
-              {unit.practice.length} practice
+              {unit.cards} cards · {unit.quiz} quiz ·{' '}
+              {unit.practice} practice
               {unit.prereqs.length ? (
                 <>
                   {' '}· after{' '}
