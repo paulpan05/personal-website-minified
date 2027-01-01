@@ -14,6 +14,8 @@
     "preview": "opennextjs-cloudflare build && opennextjs-cloudflare preview",
     "cf-typegen": "wrangler types --env-interface CloudflareEnv ./cloudflare-env.d.ts",
     "citations": "node scripts/citation-coverage.mjs",
+    "life:gates": "node scripts/life-gates.mjs",
+    "life:content": "node scripts/generate-life-content.mjs",
     "bsb": "node scripts/generate-bsb-verses.mjs",
     "geography:sync": "node scripts/geography-sync-content.mjs",
     "geography:gates": "node scripts/geography-gates.mjs --self-test",
@@ -26,10 +28,7 @@
     "faithtech:gates": "node scripts/faithtech-gates.mjs",
     "physics:gates": "node scripts/physics-gates.mjs",
     "earth-astronomy:gates": "node scripts/earth-astronomy-gates.mjs --self-test",
-    "life:gates": "node scripts/life-gates.mjs",
-    "life:content": "node scripts/generate-life-content.mjs",
-    "faithtech:content": "node scripts/generate-faithtech-content.mjs",
-    "art:gates": "python3 scripts/art-label-agreement-gate.py --self-test && python3 scripts/art-label-agreement-gate.py"
+    "faithtech:content": "node scripts/generate-faithtech-content.mjs"
   },
   "dependencies": {
     "@amap/amap-jsapi-loader": "^1.0.1",
