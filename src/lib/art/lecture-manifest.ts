@@ -1,12 +1,16 @@
 // GENERATED from the Wave A lecture manifest
-// (~/workspace/art-site/lecture/lecture-manifest.json) — do not
-// edit by hand. 72 units in sections 1, 2, 3, 4, 10, short+deep
-// tiers rendered and uploaded to private R2 under
-// art/<section-slug>/<unit-id>/ (504/504 objects size-verified,
-// manifest last). sourceHash is the repo
-// artLectureSourceFingerprint recomputed over current content +
-// image records at integration; tests/art.spec.ts recomputes it
-// and fails on drift.
+// (~/workspace/art-site/lecture/lecture-manifest.json) and the
+// sections 5-7 lecture manifest
+// (~/workspace/art-site/lecture/lecture-manifest-567.json) — do
+// not edit by hand. 120 units in sections 1, 2, 3, 4, 5, 6, 7,
+// 10 (Wave A: 72 in sections 1, 2, 3, 4, 10; sections 5-7: 48),
+// short+deep tiers rendered and uploaded to private R2 under
+// art/<section-slug>/<unit-id>/ (objects size-verified before
+// this landed: 504/504 Wave A, 336/336 sections 5-7, manifest
+// last). sourceHash is the repo artLectureSourceFingerprint
+// recomputed over current content + image records at
+// integration; tests/art.spec.ts recomputes it and fails on
+// drift.
 
 import type { ArtLectureEntry } from './lecture'
 
@@ -9054,6 +9058,6486 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
      {
       "title": "Credits and practice",
       "startSec": 762
+     }
+    ]
+   }
+  }
+ },
+ {
+  "unitId": "connected-world-art-moved",
+  "sectionSlug": "early-modern-global",
+  "sourceHash": "1176545334cb774365b99f6ca6348cdb",
+  "tiers": {
+   "short": {
+    "durationSec": 373,
+    "bytes": 8278504,
+    "slides": 9,
+    "words": 836,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "A Connected World: Trade, Print, Empire, and How Art Moved",
+      "startSec": 11
+     },
+     {
+      "title": "Routes: sea, land, and print",
+      "startSec": 62
+     },
+     {
+      "title": "What moved: objects, materials, techniques, images",
+      "startSec": 112
+     },
+     {
+      "title": "Empire and coercion in the movement of art",
+      "startSec": 164
+     },
+     {
+      "title": "Reading a route from evidence",
+      "startSec": 218
+     },
+     {
+      "title": "Why this framing matters for the section",
+      "startSec": 266
+     },
+     {
+      "title": "Closing questions",
+      "startSec": 316
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 362
+     }
+    ]
+   },
+   "deep": {
+    "durationSec": 820,
+    "bytes": 17589658,
+    "slides": 19,
+    "words": 1938,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "A bowl far from home",
+      "startSec": 11
+     },
+     {
+      "title": "New ships, older networks",
+      "startSec": 57
+     },
+     {
+      "title": "The Pacific link and paper routes",
+      "startSec": 106
+     },
+     {
+      "title": "Four things that can move",
+      "startSec": 153
+     },
+     {
+      "title": "Skills in hands, images on paper",
+      "startSec": 200
+     },
+     {
+      "title": "Conquest reshaped making",
+      "startSec": 249
+     },
+     {
+      "title": "Forced migration, removal, and gifts",
+      "startSec": 293
+     },
+     {
+      "title": "Anchors: marks, records, materials",
+      "startSec": 346
+     },
+     {
+      "title": "Chains show direction",
+      "startSec": 392
+     },
+     {
+      "title": "Many courts, active choices",
+      "startSec": 437
+     },
+     {
+      "title": "Continuity beside change",
+      "startSec": 486
+     },
+     {
+      "title": "One ivory, several histories",
+      "startSec": 533
+     },
+     {
+      "title": "Compare layers, respect limits",
+      "startSec": 582
+     },
+     {
+      "title": "Reading one page as two histories",
+      "startSec": 631
+     },
+     {
+      "title": "Tracing an export bowl, leg by leg",
+      "startSec": 675
+     },
+     {
+      "title": "Matching evidence to the right layer",
+      "startSec": 717
+     },
+     {
+      "title": "Looking exercise: three places",
+      "startSec": 763
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 809
+     }
+    ]
+   }
+  }
+ },
+ {
+  "unitId": "italian-renaissance-cities",
+  "sectionSlug": "early-modern-global",
+  "sourceHash": "8b55663536c51718f723c8cecaeac8a1",
+  "tiers": {
+   "short": {
+    "durationSec": 385,
+    "bytes": 8437053,
+    "slides": 9,
+    "words": 819,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "Italian Renaissance Cities: Perspective, Humanism, Patronage",
+      "startSec": 11
+     },
+     {
+      "title": "Cities, patrons, and workshops",
+      "startSec": 64
+     },
+     {
+      "title": "Perspective and measured space",
+      "startSec": 115
+     },
+     {
+      "title": "Humanism and ancient models",
+      "startSec": 170
+     },
+     {
+      "title": "Materials and the connected workshop",
+      "startSec": 226
+     },
+     {
+      "title": "Limits of the rebirth story",
+      "startSec": 276
+     },
+     {
+      "title": "Closing questions",
+      "startSec": 326
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 372
+     }
+    ]
+   },
+   "deep": {
+    "durationSec": 836,
+    "bytes": 17909242,
+    "slides": 19,
+    "words": 1955,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "Rebirth as a system",
+      "startSec": 11
+     },
+     {
+      "title": "Different cities, different patrons",
+      "startSec": 58
+     },
+     {
+      "title": "The workshop as business",
+      "startSec": 104
+     },
+     {
+      "title": "Brunelleschi, Alberti, and method",
+      "startSec": 152
+     },
+     {
+      "title": "Constructed space, sacred presence",
+      "startSec": 202
+     },
+     {
+      "title": "Humanists and ancient forms",
+      "startSec": 250
+     },
+     {
+      "title": "Transmission and setting",
+      "startSec": 300
+     },
+     {
+      "title": "Lapis, gold, and budgets",
+      "startSec": 349
+     },
+     {
+      "title": "The connected workshop",
+      "startSec": 393
+     },
+     {
+      "title": "Testing Vasari's story",
+      "startSec": 442
+     },
+     {
+      "title": "Placement and audience",
+      "startSec": 490
+     },
+     {
+      "title": "Reading the whole system",
+      "startSec": 537
+     },
+     {
+      "title": "Comparison and limits",
+      "startSec": 582
+     },
+     {
+      "title": "Following the floor lines home",
+      "startSec": 631
+     },
+     {
+      "title": "An old pose in a new place",
+      "startSec": 680
+     },
+     {
+      "title": "Explaining a blue robe without genius",
+      "startSec": 730
+     },
+     {
+      "title": "Looking exercise: patron to perspective",
+      "startSec": 776
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 824
+     }
+    ]
+   }
+  }
+ },
+ {
+  "unitId": "northern-renaissance-print",
+  "sectionSlug": "early-modern-global",
+  "sourceHash": "ed9bb35b3c561606c4b9611f9fc1f0c7",
+  "tiers": {
+   "short": {
+    "durationSec": 370,
+    "bytes": 8230738,
+    "slides": 9,
+    "words": 827,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "Northern Renaissance and the Print Revolution",
+      "startSec": 9
+     },
+     {
+      "title": "Oil painting and close looking",
+      "startSec": 55
+     },
+     {
+      "title": "Print processes and the image business",
+      "startSec": 106
+     },
+     {
+      "title": "Authorship, copying, and privilege",
+      "startSec": 157
+     },
+     {
+      "title": "Images, religion, and argument",
+      "startSec": 207
+     },
+     {
+      "title": "North and south in exchange",
+      "startSec": 260
+     },
+     {
+      "title": "Closing questions",
+      "startSec": 310
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 357
+     }
+    ]
+   },
+   "deep": {
+    "durationSec": 835,
+    "bytes": 18007031,
+    "slides": 19,
+    "words": 1942,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "Who could own a picture?",
+      "startSec": 9
+     },
+     {
+      "title": "Oil paint in layers",
+      "startSec": 57
+     },
+     {
+      "title": "Living with painted images",
+      "startSec": 104
+     },
+     {
+      "title": "Relief versus engraved printing",
+      "startSec": 154
+     },
+     {
+      "title": "The business of printed images",
+      "startSec": 202
+     },
+     {
+      "title": "One sheet, several makers",
+      "startSec": 250
+     },
+     {
+      "title": "Dürer's monogram as brand",
+      "startSec": 296
+     },
+     {
+      "title": "Devotion at home",
+      "startSec": 344
+     },
+     {
+      "title": "Argument, censorship, and privilege",
+      "startSec": 393
+     },
+     {
+      "title": "Trade between north and south",
+      "startSec": 441
+     },
+     {
+      "title": "Traveling artists and compositions",
+      "startSec": 489
+     },
+     {
+      "title": "Price, multiplicity, and survival",
+      "startSec": 539
+     },
+     {
+      "title": "A spectrum, not two camps",
+      "startSec": 583
+     },
+     {
+      "title": "When is a mirror a symbol?",
+      "startSec": 632
+     },
+     {
+      "title": "What the marks can and cannot prove",
+      "startSec": 676
+     },
+     {
+      "title": "Comparing two saints, question by question",
+      "startSec": 721
+     },
+     {
+      "title": "Look twice: surface and numbers",
+      "startSec": 771
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 823
+     }
+    ]
+   }
+  }
+ },
+ {
+  "unitId": "ottoman-court-arts",
+  "sectionSlug": "early-modern-global",
+  "sourceHash": "1ff51296b2eb5d19dad4802115ab90b1",
+  "tiers": {
+   "short": {
+    "durationSec": 406,
+    "bytes": 9107424,
+    "slides": 9,
+    "words": 821,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "Ottoman Court Arts: Calligraphy, Tile, Miniature, Architecture",
+      "startSec": 10
+     },
+     {
+      "title": "The court atelier system",
+      "startSec": 66
+     },
+     {
+      "title": "Calligraphy across media",
+      "startSec": 122
+     },
+     {
+      "title": "Tile, textile, and surface design",
+      "startSec": 180
+     },
+     {
+      "title": "Architecture and the imperial city",
+      "startSec": 235
+     },
+     {
+      "title": "Miniature painting and history",
+      "startSec": 287
+     },
+     {
+      "title": "Closing questions",
+      "startSec": 340
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 395
+     }
+    ]
+   },
+   "deep": {
+    "durationSec": 868,
+    "bytes": 18715603,
+    "slides": 19,
+    "words": 1943,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "An empire's shared design language",
+      "startSec": 10
+     },
+     {
+      "title": "The imperial atelier",
+      "startSec": 61
+     },
+     {
+      "title": "The nakkashane and its reach",
+      "startSec": 111
+     },
+     {
+      "title": "The status of calligraphy",
+      "startSec": 166
+     },
+     {
+      "title": "Tughra and inscription",
+      "startSec": 214
+     },
+     {
+      "title": "Iznik underglaze tiles",
+      "startSec": 263
+     },
+     {
+      "title": "Silk, velvet, and saz leaves",
+      "startSec": 313
+     },
+     {
+      "title": "Sinan and the domed mosque",
+      "startSec": 367
+     },
+     {
+      "title": "Social and ceremonial space",
+      "startSec": 417
+     },
+     {
+      "title": "Painting the dynasty's history",
+      "startSec": 470
+     },
+     {
+      "title": "Albums and gathered sources",
+      "startSec": 519
+     },
+     {
+      "title": "One language, many materials",
+      "startSec": 572
+     },
+     {
+      "title": "Limits of court unity",
+      "startSec": 620
+     },
+     {
+      "title": "One flower, tile to silk",
+      "startSec": 671
+     },
+     {
+      "title": "What would the writing take with it?",
+      "startSec": 715
+     },
+     {
+      "title": "How far can a miniature testify?",
+      "startSec": 760
+     },
+     {
+      "title": "Find writing, follow motifs",
+      "startSec": 806
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 857
+     }
+    ]
+   }
+  }
+ },
+ {
+  "unitId": "safavid-mughal-miniature",
+  "sectionSlug": "early-modern-global",
+  "sourceHash": "e9d8070e500ef8149234e11d06c28887",
+  "tiers": {
+   "short": {
+    "durationSec": 408,
+    "bytes": 9103485,
+    "slides": 9,
+    "words": 876,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "Safavid Persia and Mughal India: The Court Miniature and Exchange",
+      "startSec": 11
+     },
+     {
+      "title": "Safavid ateliers and the manuscript",
+      "startSec": 64
+     },
+     {
+      "title": "The Mughal imperial atelier",
+      "startSec": 123
+     },
+     {
+      "title": "European and Chinese inputs, selected",
+      "startSec": 180
+     },
+     {
+      "title": "Albums, borders, and viewing",
+      "startSec": 236
+     },
+     {
+      "title": "Architecture and court setting",
+      "startSec": 287
+     },
+     {
+      "title": "Closing questions",
+      "startSec": 344
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 397
+     }
+    ]
+   },
+   "deep": {
+    "durationSec": 844,
+    "bytes": 18416101,
+    "slides": 19,
+    "words": 1922,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "Small Pages, Large Authority",
+      "startSec": 11
+     },
+     {
+      "title": "The Safavid Royal Manuscript",
+      "startSec": 60
+     },
+     {
+      "title": "Inside the Kitabkhana",
+      "startSec": 111
+     },
+     {
+      "title": "Single Pages Under Shah Abbas",
+      "startSec": 160
+     },
+     {
+      "title": "Painters Cross Borders",
+      "startSec": 212
+     },
+     {
+      "title": "A Shared Mughal Workshop",
+      "startSec": 264
+     },
+     {
+      "title": "Likeness and Close Observation",
+      "startSec": 315
+     },
+     {
+      "title": "European Engravings at Court",
+      "startSec": 369
+     },
+     {
+      "title": "Chinese Motifs and Two-Way Exchange",
+      "startSec": 421
+     },
+     {
+      "title": "The Muraqqa and Its Borders",
+      "startSec": 476
+     },
+     {
+      "title": "Inscriptions, Remounting, and Provenance",
+      "startSec": 526
+     },
+     {
+      "title": "Capitals in Tile and Stone",
+      "startSec": 573
+     },
+     {
+      "title": "Comparing the Two Ateliers",
+      "startSec": 628
+     },
+     {
+      "title": "Beyond Books Versus Albums",
+      "startSec": 682
+     },
+     {
+      "title": "Following One Globe",
+      "startSec": 714
+     },
+     {
+      "title": "Three Witnesses on One Page",
+      "startSec": 749
+     },
+     {
+      "title": "Look Slowly, Compare Carefully",
+      "startSec": 784
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 832
+     }
+    ]
+   }
+  }
+ },
+ {
+  "unitId": "ming-china-literati-porcelain",
+  "sectionSlug": "early-modern-global",
+  "sourceHash": "42134793a338a9f23dba64a7f97c626c",
+  "tiers": {
+   "short": {
+    "durationSec": 397,
+    "bytes": 8773212,
+    "slides": 9,
+    "words": 839,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "Ming China: Literati Painting, Porcelain, Print, Gardens",
+      "startSec": 10
+     },
+     {
+      "title": "Court production and imperial image",
+      "startSec": 62
+     },
+     {
+      "title": "Literati painting and calligraphy",
+      "startSec": 115
+     },
+     {
+      "title": "Porcelain, kilns, and export",
+      "startSec": 169
+     },
+     {
+      "title": "Print and the illustrated book",
+      "startSec": 222
+     },
+     {
+      "title": "Gardens and the scholar's world",
+      "startSec": 275
+     },
+     {
+      "title": "Closing questions",
+      "startSec": 329
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 387
+     }
+    ]
+   },
+   "deep": {
+    "durationSec": 856,
+    "bytes": 18541840,
+    "slides": 19,
+    "words": 1956,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "Several Art Worlds at Once",
+      "startSec": 10
+     },
+     {
+      "title": "Painting for the Palace",
+      "startSec": 60
+     },
+     {
+      "title": "Imperial Kilns and Imitators",
+      "startSec": 116
+     },
+     {
+      "title": "The Literati Ideal",
+      "startSec": 171
+     },
+     {
+      "title": "Shen Zhou and Wen Zhengming",
+      "startSec": 220
+     },
+     {
+      "title": "Copying, Lineage, and Dong Qichang",
+      "startSec": 269
+     },
+     {
+      "title": "Jingdezhen at Industrial Scale",
+      "startSec": 316
+     },
+     {
+      "title": "Export Wares and Reign Marks",
+      "startSec": 370
+     },
+     {
+      "title": "Books for Urban Readers",
+      "startSec": 419
+     },
+     {
+      "title": "Painting Manuals and Their Reach",
+      "startSec": 470
+     },
+     {
+      "title": "The Suzhou Garden",
+      "startSec": 524
+     },
+     {
+      "title": "Collecting Shapes What Survives",
+      "startSec": 575
+     },
+     {
+      "title": "Three Worlds, Porous Borders",
+      "startSec": 626
+     },
+     {
+      "title": "Two Meanings of Copying",
+      "startSec": 678
+     },
+     {
+      "title": "A Mountain in Two Media",
+      "startSec": 715
+     },
+     {
+      "title": "When the Label Says Jingdezhen",
+      "startSec": 756
+     },
+     {
+      "title": "Three Objects, Three Audiences",
+      "startSec": 797
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 846
+     }
+    ]
+   }
+  }
+ },
+ {
+  "unitId": "joseon-muromachi-momoyama",
+  "sectionSlug": "early-modern-global",
+  "sourceHash": "b534852978fe5e445152cb44e80e5d1b",
+  "tiers": {
+   "short": {
+    "durationSec": 411,
+    "bytes": 9248897,
+    "slides": 9,
+    "words": 870,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "Joseon Korea and Muromachi-Momoyama Japan: Ink, Ceramics, Screens",
+      "startSec": 12
+     },
+     {
+      "title": "Joseon court, Confucian taste, white porcelain",
+      "startSec": 68
+     },
+     {
+      "title": "Muromachi ink, Zen, and tea",
+      "startSec": 125
+     },
+     {
+      "title": "Momoyama screens and castle display",
+      "startSec": 180
+     },
+     {
+      "title": "Ceramic exchange and forced migration",
+      "startSec": 233
+     },
+     {
+      "title": "Comparing ink aesthetics",
+      "startSec": 290
+     },
+     {
+      "title": "Closing questions",
+      "startSec": 349
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 399
+     }
+    ]
+   },
+   "deep": {
+    "durationSec": 876,
+    "bytes": 19089573,
+    "slides": 19,
+    "words": 1956,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "Restraint or splendor: who chose?",
+      "startSec": 12
+     },
+     {
+      "title": "Joseon white porcelain and Confucian values",
+      "startSec": 59
+     },
+     {
+      "title": "Painters for court, scholar, and home",
+      "startSec": 116
+     },
+     {
+      "title": "Zen temples as patrons",
+      "startSec": 176
+     },
+     {
+      "title": "Sesshū and Chinese models",
+      "startSec": 226
+     },
+     {
+      "title": "Tea and the wabi aesthetic",
+      "startSec": 278
+     },
+     {
+      "title": "Foreign bowls, new meanings",
+      "startSec": 328
+     },
+     {
+      "title": "Gold screens in castle halls",
+      "startSec": 377
+     },
+     {
+      "title": "Kano workshops and foreign spectacle",
+      "startSec": 427
+     },
+     {
+      "title": "Potters taken in the 1590s",
+      "startSec": 483
+     },
+     {
+      "title": "Gateways, routes, and evidence",
+      "startSec": 534
+     },
+     {
+      "title": "Two ink traditions compared",
+      "startSec": 588
+     },
+     {
+      "title": "No single national essence",
+      "startSec": 641
+     },
+     {
+      "title": "Did the Bowl or the Maker Move?",
+      "startSec": 697
+     },
+     {
+      "title": "Pairing a Scroll with a Jar",
+      "startSec": 732
+     },
+     {
+      "title": "Korea Beyond the White Jar",
+      "startSec": 777
+     },
+     {
+      "title": "Looking exercise: room before nation",
+      "startSec": 818
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 865
+     }
+    ]
+   }
+  }
+ },
+ {
+  "unitId": "south-southeast-asia-temple-textile",
+  "sectionSlug": "early-modern-global",
+  "sourceHash": "fce8e355332debb352f6f96b0bb6cefe",
+  "tiers": {
+   "short": {
+    "durationSec": 393,
+    "bytes": 8818333,
+    "slides": 9,
+    "words": 839,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "South and Southeast Asia: Temple, Court, Textile",
+      "startSec": 9
+     },
+     {
+      "title": "Vijayanagara temple city",
+      "startSec": 60
+     },
+     {
+      "title": "Deccan and Mughal-border courts",
+      "startSec": 117
+     },
+     {
+      "title": "Ayutthaya and mainland Southeast Asia",
+      "startSec": 172
+     },
+     {
+      "title": "Textiles as wealth and trade",
+      "startSec": 225
+     },
+     {
+      "title": "Ports, plural faiths, and makers",
+      "startSec": 277
+     },
+     {
+      "title": "Closing questions",
+      "startSec": 330
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 381
+     }
+    ]
+   },
+   "deep": {
+    "durationSec": 886,
+    "bytes": 19193229,
+    "slides": 19,
+    "words": 1944,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "Temples, courts, cloth, and ports",
+      "startSec": 9
+     },
+     {
+      "title": "Vijayanagara's temple city",
+      "startSec": 62
+     },
+     {
+      "title": "Carving, endowments, and afterlife",
+      "startSec": 113
+     },
+     {
+      "title": "Deccan sultanate courts",
+      "startSec": 168
+     },
+     {
+      "title": "Rajput painting and moving styles",
+      "startSec": 223
+     },
+     {
+      "title": "Ayutthaya's Buddhist kingship",
+      "startSec": 278
+     },
+     {
+      "title": "Many courts, uneven survival",
+      "startSec": 334
+     },
+     {
+      "title": "Indian cottons across the seas",
+      "startSec": 388
+     },
+     {
+      "title": "Ikat and songket",
+      "startSec": 440
+     },
+     {
+      "title": "Cloth as treasure and tax",
+      "startSec": 493
+     },
+     {
+      "title": "Plural ports and skilled makers",
+      "startSec": 543
+     },
+     {
+      "title": "Europeans enter Asian networks",
+      "startSec": 595
+     },
+     {
+      "title": "Comparison and its limits",
+      "startSec": 644
+     },
+     {
+      "title": "When Did the Colour Arrive?",
+      "startSec": 701
+     },
+     {
+      "title": "Building an Answer from a Gateway",
+      "startSec": 741
+     },
+     {
+      "title": "What an Import Can Prove",
+      "startSec": 786
+     },
+     {
+      "title": "Looking exercise: follow the materials",
+      "startSec": 824
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 875
+     }
+    ]
+   }
+  }
+ },
+ {
+  "unitId": "africa-1400-1800-court-arts",
+  "sectionSlug": "early-modern-global",
+  "sourceHash": "1ffdfc9ed519234df035538ca1084a0e",
+  "tiers": {
+   "short": {
+    "durationSec": 408,
+    "bytes": 8922931,
+    "slides": 9,
+    "words": 863,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "Africa c.1400-1800: Benin, Kongo, Asante, Ethiopia, Swahili Coast",
+      "startSec": 14
+     },
+     {
+      "title": "Benin court art and the brass casters",
+      "startSec": 67
+     },
+     {
+      "title": "Kongo, Asante, Ethiopia, Swahili coast",
+      "startSec": 119
+     },
+     {
+      "title": "Trade, diplomacy, and the slave trade",
+      "startSec": 179
+     },
+     {
+      "title": "1897 and the dispersal of Benin works",
+      "startSec": 236
+     },
+     {
+      "title": "Reading court art in context",
+      "startSec": 288
+     },
+     {
+      "title": "Closing questions",
+      "startSec": 339
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 397
+     }
+    ]
+   },
+   "deep": {
+    "durationSec": 866,
+    "bytes": 18509316,
+    "slides": 19,
+    "words": 1946,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "What work did court art do?",
+      "startSec": 15
+     },
+     {
+      "title": "The oba's palace and memory",
+      "startSec": 65
+     },
+     {
+      "title": "The Igun Eronmwon casting guild",
+      "startSec": 113
+     },
+     {
+      "title": "Portuguese seen from Benin",
+      "startSec": 159
+     },
+     {
+      "title": "Kongo: a Christian court",
+      "startSec": 210
+     },
+     {
+      "title": "Asante gold, weights, and proverbs",
+      "startSec": 261
+     },
+     {
+      "title": "Ethiopia's long Christian tradition",
+      "startSec": 311
+     },
+     {
+      "title": "Swahili towns and ocean trade",
+      "startSec": 365
+     },
+     {
+      "title": "Changing terms of trade",
+      "startSec": 416
+     },
+     {
+      "title": "Agency, continuity, and internal economies",
+      "startSec": 468
+     },
+     {
+      "title": "1897: capture and looting",
+      "startSec": 521
+     },
+     {
+      "title": "Return claims as of December 2026",
+      "startSec": 567
+     },
+     {
+      "title": "Comparing courts and coasts",
+      "startSec": 616
+     },
+     {
+      "title": "Customer or subject: Benin ivories",
+      "startSec": 667
+     },
+     {
+      "title": "What can an object prove?",
+      "startSec": 714
+     },
+     {
+      "title": "Planning a plaque essay",
+      "startSec": 758
+     },
+     {
+      "title": "Look, trace, and name provenance",
+      "startSec": 803
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 854
+     }
+    ]
+   }
+  }
+ },
+ {
+  "unitId": "indigenous-americas-colonial-encounter",
+  "sectionSlug": "early-modern-global",
+  "sourceHash": "153a9c06017e2d879a5e0a30497420a5",
+  "tiers": {
+   "short": {
+    "durationSec": 410,
+    "bytes": 9048546,
+    "slides": 9,
+    "words": 839,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "Indigenous Americas and Colonial Encounter",
+      "startSec": 10
+     },
+     {
+      "title": "Conquest, destruction, and survival",
+      "startSec": 64
+     },
+     {
+      "title": "Mission and church production",
+      "startSec": 119
+     },
+     {
+      "title": "Andean and Cusco painting",
+      "startSec": 176
+     },
+     {
+      "title": "Casta painting and colonial hierarchy",
+      "startSec": 232
+     },
+     {
+      "title": "Continuity as the through-line",
+      "startSec": 287
+     },
+     {
+      "title": "Closing questions",
+      "startSec": 343
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 398
+     }
+    ]
+   },
+   "deep": {
+    "durationSec": 905,
+    "bytes": 19246428,
+    "slides": 19,
+    "words": 1927,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "Did conquest end Indigenous art?",
+      "startSec": 10
+     },
+     {
+      "title": "Destruction and survival",
+      "startSec": 61
+     },
+     {
+      "title": "The Florentine Codex",
+      "startSec": 114
+     },
+     {
+      "title": "Older skills, new subjects",
+      "startSec": 165
+     },
+     {
+      "title": "Who built the mission church?",
+      "startSec": 218
+     },
+     {
+      "title": "Tequitqui and outdoor instruction",
+      "startSec": 265
+     },
+     {
+      "title": "Workshops and unequal opportunity",
+      "startSec": 321
+     },
+     {
+      "title": "Cusco school: models transformed",
+      "startSec": 375
+     },
+     {
+      "title": "Sacred geography and lineage",
+      "startSec": 426
+     },
+     {
+      "title": "Casta painting orders families",
+      "startSec": 479
+     },
+     {
+      "title": "Labels versus lived identity",
+      "startSec": 533
+     },
+     {
+      "title": "Textiles and living communities",
+      "startSec": 582
+     },
+     {
+      "title": "Comparison and limits",
+      "startSec": 636
+     },
+     {
+      "title": "Reading a carved facade carefully",
+      "startSec": 688
+     },
+     {
+      "title": "Who is naming the ancestry?",
+      "startSec": 739
+     },
+     {
+      "title": "Building a Cusco painting answer",
+      "startSec": 790
+     },
+     {
+      "title": "Find continuity and adaptation",
+      "startSec": 841
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 893
+     }
+    ]
+   }
+  }
+ },
+ {
+  "unitId": "oceania-voyaging-featherwork-barkcloth",
+  "sectionSlug": "early-modern-global",
+  "sourceHash": "7416e02edb9d9cd14c15a31b3c36a40d",
+  "tiers": {
+   "short": {
+    "durationSec": 392,
+    "bytes": 8582433,
+    "slides": 9,
+    "words": 856,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "Oceania: Voyaging, Featherwork, Barkcloth, Carved Houses",
+      "startSec": 10
+     },
+     {
+      "title": "Voyaging and knowledge",
+      "startSec": 60
+     },
+     {
+      "title": "Featherwork and rank in Hawaii",
+      "startSec": 116
+     },
+     {
+      "title": "Barkcloth, exchange, and ceremony",
+      "startSec": 169
+     },
+     {
+      "title": "Carved houses and ancestors",
+      "startSec": 222
+     },
+     {
+      "title": "Contact, collecting, and continuity",
+      "startSec": 276
+     },
+     {
+      "title": "Closing questions",
+      "startSec": 331
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 381
+     }
+    ]
+   },
+   "deep": {
+    "durationSec": 829,
+    "bytes": 17815862,
+    "slides": 19,
+    "words": 1930,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "A connected ocean",
+      "startSec": 10
+     },
+     {
+      "title": "Reading stars, swells, and birds",
+      "startSec": 61
+     },
+     {
+      "title": "Canoes, genealogy, and rights",
+      "startSec": 107
+     },
+     {
+      "title": "Hawaiian cloaks and chiefly rank",
+      "startSec": 158
+     },
+     {
+      "title": "Net, bundles, and kahili standards",
+      "startSec": 205
+     },
+     {
+      "title": "Gifts, captains, and return",
+      "startSec": 253
+     },
+     {
+      "title": "Barkcloth: beaten, painted, exchanged",
+      "startSec": 301
+     },
+     {
+      "title": "Women makers and cloth wealth",
+      "startSec": 351
+     },
+     {
+      "title": "The wharenui as ancestral body",
+      "startSec": 401
+     },
+     {
+      "title": "Melanesian houses and removed carvings",
+      "startSec": 452
+     },
+     {
+      "title": "Contact, disruption, and collecting",
+      "startSec": 507
+     },
+     {
+      "title": "Continuity and living practice",
+      "startSec": 558
+     },
+     {
+      "title": "Comparing three forms and their limits",
+      "startSec": 601
+     },
+     {
+      "title": "What a navigation diagram omits",
+      "startSec": 647
+     },
+     {
+      "title": "When a label is too broad",
+      "startSec": 687
+     },
+     {
+      "title": "Writing about one barkcloth",
+      "startSec": 730
+     },
+     {
+      "title": "Looking exercise: material, then function",
+      "startSec": 769
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 817
+     }
+    ]
+   }
+  }
+ },
+ {
+  "unitId": "reformation-images-contested",
+  "sectionSlug": "early-modern-global",
+  "sourceHash": "f4ad2e18ca09cb3de15e6551deb934bf",
+  "tiers": {
+   "short": {
+    "durationSec": 396,
+    "bytes": 8879242,
+    "slides": 9,
+    "words": 844,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "Reformation and Counter-Reformation: Images Contested",
+      "startSec": 9
+     },
+     {
+      "title": "Reformers and the image question",
+      "startSec": 63
+     },
+     {
+      "title": "Catholic reform and Trent",
+      "startSec": 116
+     },
+     {
+      "title": "Where Protestant images went",
+      "startSec": 173
+     },
+     {
+      "title": "Print, caricature, and public argument",
+      "startSec": 228
+     },
+     {
+      "title": "Reading consequences, not caricatures",
+      "startSec": 277
+     },
+     {
+      "title": "Closing questions",
+      "startSec": 330
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 384
+     }
+    ]
+   },
+   "deep": {
+    "durationSec": 843,
+    "bytes": 18184635,
+    "slides": 19,
+    "words": 1929,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "One altarpiece, competing theologies",
+      "startSec": 9
+     },
+     {
+      "title": "Luther: teaching, not veneration",
+      "startSec": 56
+     },
+     {
+      "title": "Zurich, Geneva, and removal",
+      "startSec": 102
+     },
+     {
+      "title": "Iconoclasm took different forms",
+      "startSec": 153
+     },
+     {
+      "title": "Trent affirms and regulates images",
+      "startSec": 203
+     },
+     {
+      "title": "Clarity, emotion, and decorum",
+      "startSec": 250
+     },
+     {
+      "title": "Jesuits and broad Catholic patronage",
+      "startSec": 299
+     },
+     {
+      "title": "The plain Calvinist interior",
+      "startSec": 352
+     },
+     {
+      "title": "Homes, books, and painted interiors",
+      "startSec": 402
+     },
+     {
+      "title": "Broadsheets argue in public",
+      "startSec": 451
+     },
+     {
+      "title": "Shared insults and controlled presses",
+      "startSec": 499
+     },
+     {
+      "title": "A spectrum, locally enforced",
+      "startSec": 549
+     },
+     {
+      "title": "Three positions, with limits",
+      "startSec": 597
+     },
+     {
+      "title": "Testing a Lutheran altarpiece",
+      "startSec": 650
+     },
+     {
+      "title": "Limits of a whitewashed view",
+      "startSec": 692
+     },
+     {
+      "title": "Pairing altarpiece and household portrait",
+      "startSec": 732
+     },
+     {
+      "title": "Looking exercise: setting and function",
+      "startSec": 780
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 832
+     }
+    ]
+   }
+  }
+ },
+ {
+  "unitId": "baroque-courts-global-networks",
+  "sectionSlug": "early-modern-global",
+  "sourceHash": "b721b0357dd3dff3efc53a4178726ba6",
+  "tiers": {
+   "short": {
+    "durationSec": 371,
+    "bytes": 8246113,
+    "slides": 9,
+    "words": 813,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "Baroque Courts and Global Networks",
+      "startSec": 7
+     },
+     {
+      "title": "Rome and Catholic renewal",
+      "startSec": 53
+     },
+     {
+      "title": "Courts and absolute display",
+      "startSec": 107
+     },
+     {
+      "title": "Colonial Baroque in the Americas",
+      "startSec": 158
+     },
+     {
+      "title": "Baroque in Asia: Goa, Philippines, missions",
+      "startSec": 210
+     },
+     {
+      "title": "Materials and models in motion",
+      "startSec": 259
+     },
+     {
+      "title": "Closing questions",
+      "startSec": 312
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 359
+     }
+    ]
+   },
+   "deep": {
+    "durationSec": 854,
+    "bytes": 18568596,
+    "slides": 19,
+    "words": 1916,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "Where Is the Baroque?",
+      "startSec": 7
+     },
+     {
+      "title": "Rome After Trent",
+      "startSec": 53
+     },
+     {
+      "title": "Ensembles, Shadow, and Patrons",
+      "startSec": 102
+     },
+     {
+      "title": "Versailles as Staged Monarchy",
+      "startSec": 150
+     },
+     {
+      "title": "Courts, Workshops, and Gifts",
+      "startSec": 201
+     },
+     {
+      "title": "Colonial Baroque in the Americas",
+      "startSec": 254
+     },
+     {
+      "title": "Silver, Coercion, and Terms",
+      "startSec": 309
+     },
+     {
+      "title": "Goa, the Philippines, the Missions",
+      "startSec": 354
+     },
+     {
+      "title": "Trade Routes and Local Patrons",
+      "startSec": 402
+     },
+     {
+      "title": "Prints That Traveled",
+      "startSec": 450
+     },
+     {
+      "title": "One Model, Many Results",
+      "startSec": 497
+     },
+     {
+      "title": "Ceremony Completes the Interior",
+      "startSec": 544
+     },
+     {
+      "title": "Comparing Cusco and Rome",
+      "startSec": 588
+     },
+     {
+      "title": "Three Objects, One Order of Looking",
+      "startSec": 634
+     },
+     {
+      "title": "Neither Copy Nor Equal Blend",
+      "startSec": 690
+     },
+     {
+      "title": "Building a Fair Two-Work Comparison",
+      "startSec": 747
+     },
+     {
+      "title": "Your Looking Exercise",
+      "startSec": 796
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 843
+     }
+    ]
+   }
+  }
+ },
+ {
+  "unitId": "dutch-republic-market-genre",
+  "sectionSlug": "early-modern-global",
+  "sourceHash": "50c754ec6d77fd501fc9325616bd9601",
+  "tiers": {
+   "short": {
+    "durationSec": 378,
+    "bytes": 8649813,
+    "slides": 9,
+    "words": 807,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "The Dutch Republic: Market, Genre, Still Life, Global Commodities",
+      "startSec": 10
+     },
+     {
+      "title": "A market for pictures",
+      "startSec": 60
+     },
+     {
+      "title": "Genre, landscape, and domestic life",
+      "startSec": 110
+     },
+     {
+      "title": "Still life and global commodities",
+      "startSec": 162
+     },
+     {
+      "title": "Portraits of a republic",
+      "startSec": 215
+     },
+     {
+      "title": "Trade empire behind the interior",
+      "startSec": 267
+     },
+     {
+      "title": "Closing questions",
+      "startSec": 317
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 368
+     }
+    ]
+   },
+   "deep": {
+    "durationSec": 828,
+    "bytes": 18190647,
+    "slides": 19,
+    "words": 1919,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "A Picture for Your Wall",
+      "startSec": 10
+     },
+     {
+      "title": "Painting Before the Buyer",
+      "startSec": 52
+     },
+     {
+      "title": "Specialists, Prices, and Risk",
+      "startSec": 101
+     },
+     {
+      "title": "Daily Life and Home Ground",
+      "startSec": 152
+     },
+     {
+      "title": "Makers and Quiet Interiors",
+      "startSec": 200
+     },
+     {
+      "title": "Still Life and Trade Goods",
+      "startSec": 246
+     },
+     {
+      "title": "Vanitas and Tulips",
+      "startSec": 292
+     },
+     {
+      "title": "Labor Behind the Tabletop",
+      "startSec": 338
+     },
+     {
+      "title": "Group Portraits of a Republic",
+      "startSec": 384
+     },
+     {
+      "title": "Faces, Families, and Prints",
+      "startSec": 428
+     },
+     {
+      "title": "Companies and the Entrepôt",
+      "startSec": 472
+     },
+     {
+      "title": "Reconstructing the Room",
+      "startSec": 521
+     },
+     {
+      "title": "Market Versus Patronage",
+      "startSec": 566
+     },
+     {
+      "title": "Walking Through One Tabletop",
+      "startSec": 615
+     },
+     {
+      "title": "Where Open Sale Stops Explaining",
+      "startSec": 667
+     },
+     {
+      "title": "Drafting the Vanitas Response",
+      "startSec": 723
+     },
+     {
+      "title": "Your Looking Exercise",
+      "startSec": 770
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 817
+     }
+    ]
+   }
+  }
+ },
+ {
+  "unitId": "edo-qing-ukiyoe-export-jesuit",
+  "sectionSlug": "early-modern-global",
+  "sourceHash": "a92b78c334dc6c8423d4f02abeba255d",
+  "tiers": {
+   "short": {
+    "durationSec": 396,
+    "bytes": 8968592,
+    "slides": 9,
+    "words": 833,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "Edo Japan and Qing China: Ukiyo-e, Export Porcelain, Jesuit Exchange",
+      "startSec": 11
+     },
+     {
+      "title": "Edo city and ukiyo-e publishing",
+      "startSec": 62
+     },
+     {
+      "title": "Qing court and Jesuit painters",
+      "startSec": 118
+     },
+     {
+      "title": "Export porcelain and Canton trade",
+      "startSec": 174
+     },
+     {
+      "title": "Restricted contact, continuing exchange",
+      "startSec": 228
+     },
+     {
+      "title": "Comparing merchant and court images",
+      "startSec": 283
+     },
+     {
+      "title": "Closing questions",
+      "startSec": 336
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 384
+     }
+    ]
+   },
+   "deep": {
+    "durationSec": 856,
+    "bytes": 18581619,
+    "slides": 19,
+    "words": 1905,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "Who is the picture for?",
+      "startSec": 11
+     },
+     {
+      "title": "Prints for the Edo market",
+      "startSec": 62
+     },
+     {
+      "title": "Four roles, one print",
+      "startSec": 111
+     },
+     {
+      "title": "Famous places in series",
+      "startSec": 156
+     },
+     {
+      "title": "Negotiating state control",
+      "startSec": 209
+     },
+     {
+      "title": "Jesuit painters at court",
+      "startSec": 257
+     },
+     {
+      "title": "Workshops and imperial image",
+      "startSec": 307
+     },
+     {
+      "title": "Literati brush and lineage",
+      "startSec": 363
+     },
+     {
+      "title": "Porcelain made to order",
+      "startSec": 416
+     },
+     {
+      "title": "Influence flows both ways",
+      "startSec": 466
+     },
+     {
+      "title": "Narrow doors, real exchange",
+      "startSec": 519
+     },
+     {
+      "title": "Selective openness, different borrowing",
+      "startSec": 573
+     },
+     {
+      "title": "Comparison and its limits",
+      "startSec": 627
+     },
+     {
+      "title": "What Is Depth Doing?",
+      "startSec": 679
+     },
+     {
+      "title": "Whose Object Is the Armorial Plate?",
+      "startSec": 721
+     },
+     {
+      "title": "Writing the Paired Comparison",
+      "startSec": 760
+     },
+     {
+      "title": "Three objects, four questions",
+      "startSec": 799
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 844
+     }
+    ]
+   }
+  }
+ },
+ {
+  "unitId": "enlightenment-academies-canon",
+  "sectionSlug": "early-modern-global",
+  "sourceHash": "b524598220147a7b0db2de9b3b5331ae",
+  "tiers": {
+   "short": {
+    "durationSec": 378,
+    "bytes": 8543021,
+    "slides": 9,
+    "words": 818,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "Enlightenment, Academies, Neoclassicism, and the Invention of the Canon",
+      "startSec": 12
+     },
+     {
+      "title": "Academies and ranked subjects",
+      "startSec": 62
+     },
+     {
+      "title": "Neoclassicism and antiquity",
+      "startSec": 112
+     },
+     {
+      "title": "Public museums and the canon",
+      "startSec": 163
+     },
+     {
+      "title": "Looting, empire, and removal",
+      "startSec": 213
+     },
+     {
+      "title": "Contest and revision",
+      "startSec": 262
+     },
+     {
+      "title": "Closing questions",
+      "startSec": 318
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 367
+     }
+    ]
+   },
+   "deep": {
+    "durationSec": 867,
+    "bytes": 18830309,
+    "slides": 19,
+    "words": 1910,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "Who decided what matters?",
+      "startSec": 12
+     },
+     {
+      "title": "Academy training and power",
+      "startSec": 60
+     },
+     {
+      "title": "The hierarchy of genres",
+      "startSec": 110
+     },
+     {
+      "title": "Salon and public criticism",
+      "startSec": 159
+     },
+     {
+      "title": "Antiquity and the new clarity",
+      "startSec": 207
+     },
+     {
+      "title": "Grand Tour and Winckelmann",
+      "startSec": 261
+     },
+     {
+      "title": "The Louvre and public instruction",
+      "startSec": 311
+     },
+     {
+      "title": "Labels with material consequences",
+      "startSec": 364
+     },
+     {
+      "title": "Napoleon and seized art",
+      "startSec": 412
+     },
+     {
+      "title": "Elgin and colonial collecting",
+      "startSec": 462
+     },
+     {
+      "title": "Restitution and museum response",
+      "startSec": 513
+     },
+     {
+      "title": "Remaking the canon",
+      "startSec": 567
+     },
+     {
+      "title": "Connections and limits",
+      "startSec": 614
+     },
+     {
+      "title": "Rearranging a Room",
+      "startSec": 667
+     },
+     {
+      "title": "Exact Verbs for Object Journeys",
+      "startSec": 712
+     },
+     {
+      "title": "Two Objects, One Focused Analysis",
+      "startSec": 761
+     },
+     {
+      "title": "Read a gallery as argument",
+      "startSec": 807
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 855
+     }
+    ]
+   }
+  }
+ },
+ {
+  "unitId": "romanticism-landscape-nation-empire",
+  "sectionSlug": "modern-art",
+  "sourceHash": "f3daec14c5d762862f0b44f729958c3c",
+  "tiers": {
+   "short": {
+    "durationSec": 414,
+    "bytes": 8998272,
+    "slides": 9,
+    "words": 877,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "Romanticism, Landscape, Nation, Empire",
+      "startSec": 12
+     },
+     {
+      "title": "Sublime, picturesque, and the small figure",
+      "startSec": 65
+     },
+     {
+      "title": "History painting and the nation",
+      "startSec": 118
+     },
+     {
+      "title": "Landscape, settlement, and empire in the Americas",
+      "startSec": 178
+     },
+     {
+      "title": "Empire seen from inside and outside Europe",
+      "startSec": 238
+     },
+     {
+      "title": "Reading a Romantic picture",
+      "startSec": 290
+     },
+     {
+      "title": "Closing questions",
+      "startSec": 344
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 399
+     }
+    ]
+   },
+   "deep": {
+    "durationSec": 844,
+    "bytes": 17987885,
+    "slides": 19,
+    "words": 1941,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "Small figures, large political questions",
+      "startSec": 13
+     },
+     {
+      "title": "Sublime versus picturesque",
+      "startSec": 54
+     },
+     {
+      "title": "Friedrich and Turner compared",
+      "startSec": 108
+     },
+     {
+      "title": "Géricault turns scandal into history",
+      "startSec": 157
+     },
+     {
+      "title": "Delacroix and Goya on violence",
+      "startSec": 209
+     },
+     {
+      "title": "Grand landscape and American expansion",
+      "startSec": 265
+     },
+     {
+      "title": "Observation, absence, and national science",
+      "startSec": 317
+     },
+     {
+      "title": "Record mixed with imperial fantasy",
+      "startSec": 375
+     },
+     {
+      "title": "Conventions reused, contexts changed",
+      "startSec": 429
+     },
+     {
+      "title": "Facts before mood",
+      "startSec": 478
+     },
+     {
+      "title": "Composed views and hidden labor",
+      "startSec": 528
+     },
+     {
+      "title": "Competing readings need evidence",
+      "startSec": 577
+     },
+     {
+      "title": "Comparing regions, marking limits",
+      "startSec": 628
+     },
+     {
+      "title": "What the eye meets first",
+      "startSec": 684
+     },
+     {
+      "title": "Does politics need a giant canvas?",
+      "startSec": 716
+     },
+     {
+      "title": "Building your 350-word reading",
+      "startSec": 749
+     },
+     {
+      "title": "Looking exercise: mood meets power",
+      "startSec": 782
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 830
+     }
+    ]
+   }
+  }
+ },
+ {
+  "unitId": "photography-invention-global-portrait-studio",
+  "sectionSlug": "modern-art",
+  "sourceHash": "a60f4e6d44fe5c72b9e23048ae4387fd",
+  "tiers": {
+   "short": {
+    "durationSec": 414,
+    "bytes": 8915851,
+    "slides": 9,
+    "words": 866,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "Photography's Invention and the Global Portrait Studio",
+      "startSec": 14
+     },
+     {
+      "title": "1839 announcements and the 1841 calotype",
+      "startSec": 69
+     },
+     {
+      "title": "The studio as stage",
+      "startSec": 125
+     },
+     {
+      "title": "West and East African studios",
+      "startSec": 180
+     },
+     {
+      "title": "Asia: court, commercial, and export studios",
+      "startSec": 234
+     },
+     {
+      "title": "Indigenous and diaspora portraiture",
+      "startSec": 293
+     },
+     {
+      "title": "Closing questions",
+      "startSec": 343
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 398
+     }
+    ]
+   },
+   "deep": {
+    "durationSec": 848,
+    "bytes": 18135390,
+    "slides": 19,
+    "words": 1931,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "Who shapes a photographic likeness?",
+      "startSec": 14
+     },
+     {
+      "title": "1839 announcements, 1841 calotype",
+      "startSec": 63
+     },
+     {
+      "title": "From chemistry to studio craft",
+      "startSec": 115
+     },
+     {
+      "title": "Borrowing the painted portrait's language",
+      "startSec": 166
+     },
+     {
+      "title": "Cards, color, and circulation",
+      "startSec": 214
+     },
+     {
+      "title": "West African self-fashioning",
+      "startSec": 266
+     },
+     {
+      "title": "Commissioned portrait or colonial postcard",
+      "startSec": 317
+     },
+     {
+      "title": "India: courts, clients, and albums",
+      "startSec": 369
+     },
+     {
+      "title": "Yokohama, China, and Southeast Asia",
+      "startSec": 420
+     },
+     {
+      "title": "Reading export images of types",
+      "startSec": 477
+     },
+     {
+      "title": "Presence against erasure and exclusion",
+      "startSec": 521
+     },
+     {
+      "title": "Survival, consent, and kinds of object",
+      "startSec": 571
+     },
+     {
+      "title": "Shared tools, different meanings",
+      "startSec": 622
+     },
+     {
+      "title": "One likeness, two households",
+      "startSec": 676
+     },
+     {
+      "title": "Can you trust the colour?",
+      "startSec": 708
+     },
+     {
+      "title": "Choosing a revealing pair",
+      "startSec": 745
+     },
+     {
+      "title": "Looking exercise: read in layers",
+      "startSec": 783
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 832
+     }
+    ]
+   }
+  }
+ },
+ {
+  "unitId": "realism-labor-poverty-social-critique",
+  "sectionSlug": "modern-art",
+  "sourceHash": "014fbc564e99505eacf74b18f578c9c8",
+  "tiers": {
+   "short": {
+    "durationSec": 409,
+    "bytes": 8829802,
+    "slides": 9,
+    "words": 852,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "Realism: Labor, Poverty, Social Critique",
+      "startSec": 13
+     },
+     {
+      "title": "France: Courbet, Millet, and the Salon",
+      "startSec": 66
+     },
+     {
+      "title": "Russia: the Wanderers and social picture",
+      "startSec": 121
+     },
+     {
+      "title": "Britain, Germany, and print publics",
+      "startSec": 174
+     },
+     {
+      "title": "Realisms beyond Europe",
+      "startSec": 231
+     },
+     {
+      "title": "Sentiment, dignity, and the returned gaze",
+      "startSec": 288
+     },
+     {
+      "title": "Closing questions",
+      "startSec": 347
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 394
+     }
+    ]
+   },
+   "deep": {
+    "durationSec": 861,
+    "bytes": 18502729,
+    "slides": 19,
+    "words": 1940,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "Is plainness simply copying?",
+      "startSec": 13
+     },
+     {
+      "title": "Courbet's Burial at Ornans",
+      "startSec": 59
+     },
+     {
+      "title": "Millet's monumental gleaners",
+      "startSec": 109
+     },
+     {
+      "title": "Realism as a programme",
+      "startSec": 160
+     },
+     {
+      "title": "The Wanderers take painting outward",
+      "startSec": 211
+     },
+     {
+      "title": "Repin's Barge Haulers",
+      "startSec": 263
+     },
+     {
+      "title": "Censorship, detail, and patronage",
+      "startSec": 308
+     },
+     {
+      "title": "Britain and the illustrated press",
+      "startSec": 359
+     },
+     {
+      "title": "Menzel, industry, and photography",
+      "startSec": 409
+     },
+     {
+      "title": "India and Japan: different realisms",
+      "startSec": 461
+     },
+     {
+      "title": "Sentiment or dignity?",
+      "startSec": 518
+     },
+     {
+      "title": "Gender and the politics of subjects",
+      "startSec": 567
+     },
+     {
+      "title": "Comparing realisms, with limits",
+      "startSec": 615
+     },
+     {
+      "title": "One worker, three viewpoints",
+      "startSec": 663
+     },
+     {
+      "title": "What did the reader actually see?",
+      "startSec": 706
+     },
+     {
+      "title": "Courbet and Repin, question by question",
+      "startSec": 750
+     },
+     {
+      "title": "Looking exercise: who sees whom",
+      "startSec": 799
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 846
+     }
+    ]
+   }
+  }
+ },
+ {
+  "unitId": "impressionism-post-impressionism-japonisme",
+  "sectionSlug": "modern-art",
+  "sourceHash": "f5ed9470778444c98c54cfe6c6329fa0",
+  "tiers": {
+   "short": {
+    "durationSec": 403,
+    "bytes": 9007352,
+    "slides": 9,
+    "words": 814,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "Impressionism, Post-Impressionism, and Japonisme",
+      "startSec": 13
+     },
+     {
+      "title": "Technique: plein air, pigment, broken touch",
+      "startSec": 62
+     },
+     {
+      "title": "Modern life and its exclusions",
+      "startSec": 118
+     },
+     {
+      "title": "Japonisme: prints, cropping, flatness",
+      "startSec": 171
+     },
+     {
+      "title": "Exchange was two-way and unequal",
+      "startSec": 231
+     },
+     {
+      "title": "Post-Impressionist divergences",
+      "startSec": 282
+     },
+     {
+      "title": "Closing questions",
+      "startSec": 339
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 389
+     }
+    ]
+   },
+   "deep": {
+    "durationSec": 874,
+    "bytes": 18786792,
+    "slides": 19,
+    "words": 1934,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "Two questions: light and layout",
+      "startSec": 13
+     },
+     {
+      "title": "Plein air, pigment, broken touch",
+      "startSec": 58
+     },
+     {
+      "title": "Monet and the series",
+      "startSec": 106
+     },
+     {
+      "title": "Modern Paris and new markets",
+      "startSec": 152
+     },
+     {
+      "title": "Gender, class, and access",
+      "startSec": 204
+     },
+     {
+      "title": "How Japanese prints reached Paris",
+      "startSec": 253
+     },
+     {
+      "title": "Cropping, height, and flat color",
+      "startSec": 299
+     },
+     {
+      "title": "Van Gogh and a taste system",
+      "startSec": 348
+     },
+     {
+      "title": "Two-way and unequal",
+      "startSec": 400
+     },
+     {
+      "title": "Structure and optical order",
+      "startSec": 452
+     },
+     {
+      "title": "Expression, symbol, and power",
+      "startSec": 505
+     },
+     {
+      "title": "Testing a claim of influence",
+      "startSec": 555
+     },
+     {
+      "title": "Connections and their limits",
+      "startSec": 602
+     },
+     {
+      "title": "Reading a sunrise twice",
+      "startSec": 655
+     },
+     {
+      "title": "What is each mark doing?",
+      "startSec": 702
+     },
+     {
+      "title": "Writing up the copied print",
+      "startSec": 751
+     },
+     {
+      "title": "Looking exercise: separate the debts",
+      "startSec": 811
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 859
+     }
+    ]
+   }
+  }
+ },
+ {
+  "unitId": "arts-crafts-art-nouveau-design-reform",
+  "sectionSlug": "modern-art",
+  "sourceHash": "94ea2c2552eeb661683080239ea0dcd1",
+  "tiers": {
+   "short": {
+    "durationSec": 401,
+    "bytes": 8888273,
+    "slides": 9,
+    "words": 853,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "Arts and Crafts, Art Nouveau, Design Reform",
+      "startSec": 12
+     },
+     {
+      "title": "Morris, Ruskin, and the critique of industrial work",
+      "startSec": 67
+     },
+     {
+      "title": "Art Nouveau and the commercial city",
+      "startSec": 120
+     },
+     {
+      "title": "Glasgow, Vienna, and geometry",
+      "startSec": 178
+     },
+     {
+      "title": "Global variants and anti-colonial craft",
+      "startSec": 230
+     },
+     {
+      "title": "Judging reform objects",
+      "startSec": 287
+     },
+     {
+      "title": "Closing questions",
+      "startSec": 340
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 387
+     }
+    ]
+   },
+   "deep": {
+    "durationSec": 866,
+    "bytes": 18689246,
+    "slides": 19,
+    "words": 1945,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "Objects that argue",
+      "startSec": 11
+     },
+     {
+      "title": "Ruskin, Morris, and divided labor",
+      "startSec": 58
+     },
+     {
+      "title": "What honesty looked like",
+      "startSec": 103
+     },
+     {
+      "title": "The price paradox",
+      "startSec": 154
+     },
+     {
+      "title": "Who gets the credit",
+      "startSec": 205
+     },
+     {
+      "title": "Organic line enters the city",
+      "startSec": 256
+     },
+     {
+      "title": "Advertising, luxury, and Catalan identity",
+      "startSec": 309
+     },
+     {
+      "title": "Glasgow thins the line",
+      "startSec": 359
+     },
+     {
+      "title": "Vienna and total design",
+      "startSec": 406
+     },
+     {
+      "title": "Swadeshi and mingei",
+      "startSec": 454
+     },
+     {
+      "title": "Catalogues and colonial displays",
+      "startSec": 507
+     },
+     {
+      "title": "Testing a reform object",
+      "startSec": 555
+     },
+     {
+      "title": "Branching lineages, real limits",
+      "startSec": 603
+     },
+     {
+      "title": "Three lines, three publics",
+      "startSec": 654
+     },
+     {
+      "title": "Honest material, unfinished verdict",
+      "startSec": 700
+     },
+     {
+      "title": "Writing a verdict on one chair",
+      "startSec": 756
+     },
+     {
+      "title": "Looking exercise: trace one chair",
+      "startSec": 807
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 852
+     }
+    ]
+   }
+  }
+ },
+ {
+  "unitId": "symbolism-expressionism-primitivism-examined",
+  "sectionSlug": "modern-art",
+  "sourceHash": "99be209ce84cf05f7daf61136ffff41e",
+  "tiers": {
+   "short": {
+    "durationSec": 411,
+    "bytes": 9153194,
+    "slides": 9,
+    "words": 844,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "Symbolism, Expressionism, and 'Primitivism' Examined",
+      "startSec": 14
+     },
+     {
+      "title": "Symbolism: suggestion over description",
+      "startSec": 70
+     },
+     {
+      "title": "Expressionism: Die Brücke and Der Blaue Reiter",
+      "startSec": 129
+     },
+     {
+      "title": "How African and Oceanic objects reached Europe",
+      "startSec": 188
+     },
+     {
+      "title": "What artists took, and what they misunderstood",
+      "startSec": 241
+     },
+     {
+      "title": "Scholarship and display now",
+      "startSec": 292
+     },
+     {
+      "title": "Closing questions",
+      "startSec": 346
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 396
+     }
+    ]
+   },
+   "deep": {
+    "durationSec": 888,
+    "bytes": 19009448,
+    "slides": 19,
+    "words": 1964,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "Looking in two directions",
+      "startSec": 14
+     },
+     {
+      "title": "Symbolism: suggestion over description",
+      "startSec": 65
+     },
+     {
+      "title": "The Scream and Symbolism's reach",
+      "startSec": 111
+     },
+     {
+      "title": "Die Brücke in Dresden",
+      "startSec": 161
+     },
+     {
+      "title": "Blue Rider, Kollwitz, and backlash",
+      "startSec": 211
+     },
+     {
+      "title": "Routes, conquest, and Benin City",
+      "startSec": 262
+     },
+     {
+      "title": "Specimens, dealers, and provenance",
+      "startSec": 312
+     },
+     {
+      "title": "Picasso's Demoiselles, 1907",
+      "startSec": 367
+     },
+     {
+      "title": "Borrowed form, missing knowledge",
+      "startSec": 413
+     },
+     {
+      "title": "The problem of primitivism",
+      "startSec": 463
+     },
+     {
+      "title": "Scholarship and museum debate",
+      "startSec": 516
+     },
+     {
+      "title": "Modern artists beyond Europe",
+      "startSec": 567
+     },
+     {
+      "title": "Comparing distortion, testing influence",
+      "startSec": 616
+     },
+     {
+      "title": "When distortion is not borrowing",
+      "startSec": 665
+     },
+     {
+      "title": "Testing a route link by link",
+      "startSec": 718
+     },
+     {
+      "title": "Working through Les Demoiselles",
+      "startSec": 766
+     },
+     {
+      "title": "Looking exercise: two captions",
+      "startSec": 826
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 872
+     }
+    ]
+   }
+  }
+ },
+ {
+  "unitId": "fauvism-cubism-futurism-manifesto-avant-gardes",
+  "sectionSlug": "modern-art",
+  "sourceHash": "39b3787c36129029504e6514721e1774",
+  "tiers": {
+   "short": {
+    "durationSec": 406,
+    "bytes": 8913139,
+    "slides": 9,
+    "words": 847,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "Fauvism, Cubism, Futurism: The Manifesto Avant-Gardes",
+      "startSec": 12
+     },
+     {
+      "title": "Fauvism: colour set free, briefly",
+      "startSec": 70
+     },
+     {
+      "title": "Cubism: faceting, then collage",
+      "startSec": 123
+     },
+     {
+      "title": "Futurism: speed, machine, manifesto",
+      "startSec": 176
+     },
+     {
+      "title": "Texts against pictures",
+      "startSec": 232
+     },
+     {
+      "title": "Variants beyond Paris and Milan",
+      "startSec": 284
+     },
+     {
+      "title": "Closing questions",
+      "startSec": 340
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 392
+     }
+    ]
+   },
+   "deep": {
+    "durationSec": 864,
+    "bytes": 18757994,
+    "slides": 19,
+    "words": 1925,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "When artists announce themselves",
+      "startSec": 13
+     },
+     {
+      "title": "Salon d'Automne 1905: the wild beasts",
+      "startSec": 65
+     },
+     {
+      "title": "Color as structure in Matisse",
+      "startSec": 116
+     },
+     {
+      "title": "Sonia Delaunay and simultaneous contrast",
+      "startSec": 166
+     },
+     {
+      "title": "Picasso and Braque: analytic faceting",
+      "startSec": 216
+     },
+     {
+      "title": "Beyond single-point perspective",
+      "startSec": 269
+     },
+     {
+      "title": "From 1912: pasted reality",
+      "startSec": 314
+     },
+     {
+      "title": "Marinetti's manifesto, 1909",
+      "startSec": 362
+     },
+     {
+      "title": "Painting motion, staging publicity",
+      "startSec": 415
+     },
+     {
+      "title": "Reading manifestos as evidence",
+      "startSec": 475
+     },
+     {
+      "title": "Dealers, salons, and circulation",
+      "startSec": 523
+     },
+     {
+      "title": "Variants beyond Paris and Milan",
+      "startSec": 576
+     },
+     {
+      "title": "Shared tactics, different programmes",
+      "startSec": 629
+     },
+     {
+      "title": "Sorting three pictures by device",
+      "startSec": 677
+     },
+     {
+      "title": "What paint cannot prove alone",
+      "startSec": 717
+     },
+     {
+      "title": "Planning a Cubism and Futurism essay",
+      "startSec": 756
+     },
+     {
+      "title": "Looking exercise: claim versus canvas",
+      "startSec": 801
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 850
+     }
+    ]
+   }
+  }
+ },
+ {
+  "unitId": "abstraction-many-origins",
+  "sectionSlug": "modern-art",
+  "sourceHash": "19425201207219b98db40dc903162dba",
+  "tiers": {
+   "short": {
+    "durationSec": 404,
+    "bytes": 8872494,
+    "slides": 9,
+    "words": 826,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "Abstraction's Many Origins",
+      "startSec": 12
+     },
+     {
+      "title": "Kandinsky: inner necessity and music",
+      "startSec": 63
+     },
+     {
+      "title": "Mondrian and De Stijl: reduction to relations",
+      "startSec": 118
+     },
+     {
+      "title": "Malevich: Suprematism and the zero of form",
+      "startSec": 171
+     },
+     {
+      "title": "Delaunay, af Klint, and other roads",
+      "startSec": 224
+     },
+     {
+      "title": "Why single-origin stories fail",
+      "startSec": 279
+     },
+     {
+      "title": "Closing questions",
+      "startSec": 335
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 388
+     }
+    ]
+   },
+   "deep": {
+    "durationSec": 890,
+    "bytes": 19128483,
+    "slides": 19,
+    "words": 1946,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "Who was first? A risky question",
+      "startSec": 14
+     },
+     {
+      "title": "Kandinsky: color acting like music",
+      "startSec": 67
+     },
+     {
+      "title": "From landscape motifs to teaching",
+      "startSec": 116
+     },
+     {
+      "title": "Mondrian: reduction to relations",
+      "startSec": 176
+     },
+     {
+      "title": "De Stijl and the handmade grid",
+      "startSec": 224
+     },
+     {
+      "title": "Malevich: Black Square as icon",
+      "startSec": 274
+     },
+     {
+      "title": "Sources and schools behind zero",
+      "startSec": 324
+     },
+     {
+      "title": "The Delaunays: light and contrast",
+      "startSec": 375
+     },
+     {
+      "title": "Hilma af Klint in Stockholm",
+      "startSec": 425
+     },
+     {
+      "title": "Making, showing, and canonising",
+      "startSec": 471
+     },
+     {
+      "title": "Shared sources, uneven circulation",
+      "startSec": 520
+     },
+     {
+      "title": "Who got written into history",
+      "startSec": 574
+     },
+     {
+      "title": "Five systems, four questions",
+      "startSec": 620
+     },
+     {
+      "title": "Three dates, three different events",
+      "startSec": 674
+     },
+     {
+      "title": "Alike in shape, unlike in rule",
+      "startSec": 722
+     },
+     {
+      "title": "Pairing Kandinsky with af Klint",
+      "startSec": 774
+     },
+     {
+      "title": "Looking exercise: describe without objects",
+      "startSec": 827
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 873
+     }
+    ]
+   }
+  }
+ },
+ {
+  "unitId": "dada-surrealism-anti-art-dream-exile",
+  "sectionSlug": "modern-art",
+  "sourceHash": "47b6e20e79e9b68e520fd064c6a176dd",
+  "tiers": {
+   "short": {
+    "durationSec": 402,
+    "bytes": 8782870,
+    "slides": 9,
+    "words": 819,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "Dada and Surrealism: Anti-Art, Dream, Exile",
+      "startSec": 13
+     },
+     {
+      "title": "Dada: war, chance, anti-art",
+      "startSec": 66
+     },
+     {
+      "title": "Readymade and the question of authorship",
+      "startSec": 122
+     },
+     {
+      "title": "Photomontage: cutting the mass image",
+      "startSec": 180
+     },
+     {
+      "title": "Surrealism: dream, automatism, desire",
+      "startSec": 239
+     },
+     {
+      "title": "Exile and global Surrealisms",
+      "startSec": 292
+     },
+     {
+      "title": "Closing questions",
+      "startSec": 346
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 390
+     }
+    ]
+   },
+   "deep": {
+    "durationSec": 891,
+    "bytes": 18826415,
+    "slides": 19,
+    "words": 1943,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "Three objects, three broken rules",
+      "startSec": 12
+     },
+     {
+      "title": "Zurich 1916: Cabaret Voltaire",
+      "startSec": 59
+     },
+     {
+      "title": "Chance, print, and anti-art's paradox",
+      "startSec": 111
+     },
+     {
+      "title": "Fountain and the open exhibition",
+      "startSec": 163
+     },
+     {
+      "title": "Who counts as an author?",
+      "startSec": 212
+     },
+     {
+      "title": "Berlin Dada turns to scissors",
+      "startSec": 266
+     },
+     {
+      "title": "Höch's knife and Heartfield's readers",
+      "startSec": 319
+     },
+     {
+      "title": "1924: Breton's manifesto",
+      "startSec": 370
+     },
+     {
+      "title": "Many methods, not one style",
+      "startSec": 418
+     },
+     {
+      "title": "Women rework Surrealist desire",
+      "startSec": 471
+     },
+     {
+      "title": "Exile and Cairo's Art and Liberty",
+      "startSec": 521
+     },
+     {
+      "title": "Anti-colonial thought and primitivist taking",
+      "startSec": 570
+     },
+     {
+      "title": "Comparing methods and their limits",
+      "startSec": 623
+     },
+     {
+      "title": "Rubbing first, deciding second",
+      "startSec": 673
+     },
+     {
+      "title": "Same scissors, different jobs",
+      "startSec": 722
+     },
+     {
+      "title": "Drafting a Fountain analysis",
+      "startSec": 776
+     },
+     {
+      "title": "Look: method, rule, address",
+      "startSec": 831
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 877
+     }
+    ]
+   }
+  }
+ },
+ {
+  "unitId": "bauhaus-de-stijl-constructivism-art-design-state",
+  "sectionSlug": "modern-art",
+  "sourceHash": "1b1943b792cf5ecf2d3c6bc81e0df799",
+  "tiers": {
+   "short": {
+    "durationSec": 406,
+    "bytes": 8954739,
+    "slides": 9,
+    "words": 808,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "Bauhaus, De Stijl, Constructivism: Art, Design, State",
+      "startSec": 14
+     },
+     {
+      "title": "Bauhaus: school, workshop, industry",
+      "startSec": 67
+     },
+     {
+      "title": "De Stijl: universal harmony to building",
+      "startSec": 120
+     },
+     {
+      "title": "Constructivism: art into production",
+      "startSec": 173
+     },
+     {
+      "title": "Stage, typography, photography",
+      "startSec": 233
+     },
+     {
+      "title": "Comparing the three programmes",
+      "startSec": 287
+     },
+     {
+      "title": "Closing questions",
+      "startSec": 341
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 392
+     }
+    ]
+   },
+   "deep": {
+    "durationSec": 900,
+    "bytes": 19221165,
+    "slides": 19,
+    "words": 1948,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "Can form remake society?",
+      "startSec": 13
+     },
+     {
+      "title": "A school under public pressure",
+      "startSec": 61
+     },
+     {
+      "title": "Course, workshop, prototype",
+      "startSec": 110
+     },
+     {
+      "title": "Weaving: restriction and invention",
+      "startSec": 166
+     },
+     {
+      "title": "De Stijl: harmony through reduction",
+      "startSec": 216
+     },
+     {
+      "title": "Rietveld, the diagonal, and luxury",
+      "startSec": 266
+     },
+     {
+      "title": "From composition to construction",
+      "startSec": 318
+     },
+     {
+      "title": "Red Wedge and Workers' Club",
+      "startSec": 374
+     },
+     {
+      "title": "Stage and New Typography",
+      "startSec": 425
+     },
+     {
+      "title": "Moholy-Nagy and light as material",
+      "startSec": 475
+     },
+     {
+      "title": "Three patrons, three vulnerabilities",
+      "startSec": 523
+     },
+     {
+      "title": "Closure, doctrine, market, exile",
+      "startSec": 575
+     },
+     {
+      "title": "Compare claims with outcomes",
+      "startSec": 632
+     },
+     {
+      "title": "Two diagonals, two arguments",
+      "startSec": 683
+     },
+     {
+      "title": "Grading the social promise",
+      "startSec": 731
+     },
+     {
+      "title": "Two chairs, four questions",
+      "startSec": 785
+     },
+     {
+      "title": "Look past the clean lines",
+      "startSec": 840
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 886
+     }
+    ]
+   }
+  }
+ },
+ {
+  "unitId": "modernisms-in-asia",
+  "sectionSlug": "modern-art",
+  "sourceHash": "fefcf0a1cbe6e54e505061702e3251f7",
+  "tiers": {
+   "short": {
+    "durationSec": 431,
+    "bytes": 9334743,
+    "slides": 9,
+    "words": 868,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "Modernisms in Asia",
+      "startSec": 12
+     },
+     {
+      "title": "India: Bengal School, academic oil, Sher-Gil",
+      "startSec": 65
+     },
+     {
+      "title": "Japan: yōga, nihonga, and the state exhibition",
+      "startSec": 123
+     },
+     {
+      "title": "China: realism, ink modernism, art schools",
+      "startSec": 185
+     },
+     {
+      "title": "Korea under colonial rule",
+      "startSec": 243
+     },
+     {
+      "title": "Negotiation, not copy",
+      "startSec": 300
+     },
+     {
+      "title": "Closing questions",
+      "startSec": 359
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 415
+     }
+    ]
+   },
+   "deep": {
+    "durationSec": 915,
+    "bytes": 19504085,
+    "slides": 19,
+    "words": 1961,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "Was Asian modernism Europe arriving late?",
+      "startSec": 12
+     },
+     {
+      "title": "Colonial art schools and the reply",
+      "startSec": 62
+     },
+     {
+      "title": "Bharat Mata: a nation in wash",
+      "startSec": 115
+     },
+     {
+      "title": "Amrita Sher-Gil after Paris",
+      "startSec": 164
+     },
+     {
+      "title": "Japan: yōga and nihonga",
+      "startSec": 217
+     },
+     {
+      "title": "Kuroda, Okakura, and the Bunten",
+      "startSec": 272
+     },
+     {
+      "title": "Mavo and the Japanese avant-garde",
+      "startSec": 322
+     },
+     {
+      "title": "Xu Beihong and national renewal",
+      "startSec": 379
+     },
+     {
+      "title": "Lin Fengmian, Shanghai, and guohua",
+      "startSec": 429
+     },
+     {
+      "title": "Korea: training under colonial rule",
+      "startSec": 481
+     },
+     {
+      "title": "The Joseon Art Exhibition",
+      "startSec": 536
+     },
+     {
+      "title": "Media, nation, and gender",
+      "startSec": 591
+     },
+     {
+      "title": "Comparing four scenes, with limits",
+      "startSec": 646
+     },
+     {
+      "title": "Reading the horse twice",
+      "startSec": 703
+     },
+     {
+      "title": "Medium is not a verdict",
+      "startSec": 752
+     },
+     {
+      "title": "Wash figure against ink horse",
+      "startSec": 799
+     },
+     {
+      "title": "Looking exercise: map, then judge",
+      "startSec": 849
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 899
+     }
+    ]
+   }
+  }
+ },
+ {
+  "unitId": "modernisms-africa-diasporas",
+  "sectionSlug": "modern-art",
+  "sourceHash": "59eb92530f3655d5ea387a85d1eb58d2",
+  "tiers": {
+   "short": {
+    "durationSec": 432,
+    "bytes": 9404254,
+    "slides": 9,
+    "words": 858,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "Modernisms in Africa and Its Diasporas",
+      "startSec": 13
+     },
+     {
+      "title": "Harlem Renaissance: image and publishing",
+      "startSec": 66
+     },
+     {
+      "title": "Négritude and Paris",
+      "startSec": 121
+     },
+     {
+      "title": "Egypt: Mokhtar and national sculpture",
+      "startSec": 182
+     },
+     {
+      "title": "South Africa: Sekoto, segregation, and later art centres",
+      "startSec": 241
+     },
+     {
+      "title": "One frame, different institutions",
+      "startSec": 298
+     },
+     {
+      "title": "Closing questions",
+      "startSec": 357
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 418
+     }
+    ]
+   },
+   "deep": {
+    "durationSec": 915,
+    "bytes": 19369955,
+    "slides": 19,
+    "words": 1947,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "Four places, shared questions",
+      "startSec": 13
+     },
+     {
+      "title": "Harlem: art meets publishing",
+      "startSec": 64
+     },
+     {
+      "title": "Locke's program and Aaron Douglas",
+      "startSec": 112
+     },
+     {
+      "title": "Mural, sculpture, and public address",
+      "startSec": 161
+     },
+     {
+      "title": "Négritude in 1930s Paris",
+      "startSec": 209
+     },
+     {
+      "title": "Wifredo Lam and debates",
+      "startSec": 263
+     },
+     {
+      "title": "Mokhtar's Egypt's Awakening",
+      "startSec": 315
+     },
+     {
+      "title": "Egypt's layered inheritances",
+      "startSec": 365
+     },
+     {
+      "title": "Sekoto and township life",
+      "startSec": 419
+     },
+     {
+      "title": "Later art centers and printmaking",
+      "startSec": 469
+     },
+     {
+      "title": "Heritage versus primitivist borrowing",
+      "startSec": 527
+     },
+     {
+      "title": "Women and the work of institutions",
+      "startSec": 583
+     },
+     {
+      "title": "One frame, four kinds of address",
+      "startSec": 637
+     },
+     {
+      "title": "Could that centre have taught him?",
+      "startSec": 689
+     },
+     {
+      "title": "An idea is not a key",
+      "startSec": 739
+     },
+     {
+      "title": "Library mural meets granite monument",
+      "startSec": 791
+     },
+     {
+      "title": "Looking exercise: compare address",
+      "startSec": 845
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 898
+     }
+    ]
+   }
+  }
+ },
+ {
+  "unitId": "latin-american-modernisms-muralism-modernismo-indigenismo",
+  "sectionSlug": "modern-art",
+  "sourceHash": "788ed72984f72efda27fbb2fe6a9d920",
+  "tiers": {
+   "short": {
+    "durationSec": 404,
+    "bytes": 8834389,
+    "slides": 9,
+    "words": 840,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "Latin American Modernisms: Muralism, Modernismo, Indigenismo",
+      "startSec": 15
+     },
+     {
+      "title": "Mexican muralism: state walls after revolution",
+      "startSec": 64
+     },
+     {
+      "title": "Indigenous past, living Indigenous people",
+      "startSec": 121
+     },
+     {
+      "title": "Brazil: Modern Art Week and Tarsila",
+      "startSec": 178
+     },
+     {
+      "title": "Andean, Caribbean, and Southern Cone variants",
+      "startSec": 231
+     },
+     {
+      "title": "Women, labour, and the mural's public",
+      "startSec": 287
+     },
+     {
+      "title": "Closing questions",
+      "startSec": 337
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 390
+     }
+    ]
+   },
+   "deep": {
+    "durationSec": 874,
+    "bytes": 18740678,
+    "slides": 19,
+    "words": 1945,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "Who put history on the wall?",
+      "startSec": 15
+     },
+     {
+      "title": "The state commissions, from 1921",
+      "startSec": 58
+     },
+     {
+      "title": "Rivera: history in crowded bands",
+      "startSec": 109
+     },
+     {
+      "title": "Orozco: doubt on a public wall",
+      "startSec": 158
+     },
+     {
+      "title": "Siqueiros: politics and new means",
+      "startSec": 211
+     },
+     {
+      "title": "Ancestors praised, communities assimilated",
+      "startSec": 261
+     },
+     {
+      "title": "Indigenismo and Lima's exhibition public",
+      "startSec": 313
+     },
+     {
+      "title": "São Paulo, Modern Art Week, 1922",
+      "startSec": 364
+     },
+     {
+      "title": "Tarsila, Abaporu, and anthropophagy",
+      "startSec": 415
+     },
+     {
+      "title": "Andes, Caribbean, and Southern Cone",
+      "startSec": 469
+     },
+     {
+      "title": "Women, teams, and mural labor",
+      "startSec": 525
+     },
+     {
+      "title": "Contested walls, traveling prints",
+      "startSec": 573
+     },
+     {
+      "title": "Compare conditions before comparing symbols",
+      "startSec": 621
+     },
+     {
+      "title": "Climbing versus looking up",
+      "startSec": 674
+     },
+     {
+      "title": "Devouring is not refusing",
+      "startSec": 713
+     },
+     {
+      "title": "Pairing Rivera with Tarsila",
+      "startSec": 758
+     },
+     {
+      "title": "Stand where the first public stood",
+      "startSec": 808
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 859
+     }
+    ]
+   }
+  }
+ },
+ {
+  "unitId": "indigenous-modernities-settler-colonialism",
+  "sectionSlug": "modern-art",
+  "sourceHash": "1ac0756eb35fbdb4de01de70f5ca953a",
+  "tiers": {
+   "short": {
+    "durationSec": 417,
+    "bytes": 9181366,
+    "slides": 9,
+    "words": 827,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "Indigenous Modernities under Settler Colonialism",
+      "startSec": 16
+     },
+     {
+      "title": "Native North America: studio, market, assertion",
+      "startSec": 73
+     },
+     {
+      "title": "Aboriginal Australia: Namatjira and beyond",
+      "startSec": 130
+     },
+     {
+      "title": "Māori art: wharenui, carving, art school",
+      "startSec": 181
+     },
+     {
+      "title": "Pacific: mission, plantation, tourist market",
+      "startSec": 234
+     },
+     {
+      "title": "Protocol, authenticity, and evidence",
+      "startSec": 289
+     },
+     {
+      "title": "Closing questions",
+      "startSec": 346
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 401
+     }
+    ]
+   },
+   "deep": {
+    "durationSec": 908,
+    "bytes": 19418013,
+    "slides": 19,
+    "words": 1979,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "Begin with permission",
+      "startSec": 16
+     },
+     {
+      "title": "Flat style on paper",
+      "startSec": 66
+     },
+     {
+      "title": "Policy, schooling, and the market",
+      "startSec": 117
+     },
+     {
+      "title": "Peña, Herrera, and Howe negotiate",
+      "startSec": 168
+     },
+     {
+      "title": "Albert Namatjira's watercolor country",
+      "startSec": 222
+     },
+     {
+      "title": "Acclaim without citizenship",
+      "startSec": 273
+     },
+     {
+      "title": "Bark, carving, ceremony, and consent",
+      "startSec": 322
+     },
+     {
+      "title": "The wharenui as genealogy and claim",
+      "startSec": 372
+     },
+     {
+      "title": "Rotorua, Pine Taiapa, and training",
+      "startSec": 422
+     },
+     {
+      "title": "Pacific arts under changing conditions",
+      "startSec": 471
+     },
+     {
+      "title": "Collecting, provenance, and claims",
+      "startSec": 524
+     },
+     {
+      "title": "Authenticity tests versus protocol",
+      "startSec": 571
+     },
+     {
+      "title": "Shared pressures, distinct obligations",
+      "startSec": 621
+     },
+     {
+      "title": "Describing dancers without overreaching",
+      "startSec": 677
+     },
+     {
+      "title": "School frame, iwi purpose",
+      "startSec": 730
+     },
+     {
+      "title": "Writing the Namatjira answer",
+      "startSec": 782
+     },
+     {
+      "title": "Three columns, one protocol",
+      "startSec": 841
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 891
+     }
+    ]
+   }
+  }
+ },
+ {
+  "unitId": "photography-film-photomontage-mass-media-1918-45",
+  "sectionSlug": "modern-art",
+  "sourceHash": "0c161826af0208171660986c268a2d3d",
+  "tiers": {
+   "short": {
+    "durationSec": 414,
+    "bytes": 9041853,
+    "slides": 9,
+    "words": 867,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "Photography, Film, Photomontage, Mass Media 1918-45",
+      "startSec": 15
+     },
+     {
+      "title": "Heartfield: montage against fascism",
+      "startSec": 72
+     },
+     {
+      "title": "Rodchenko: new vision and Soviet design",
+      "startSec": 129
+     },
+     {
+      "title": "FSA documentary: state file and public persuasion",
+      "startSec": 186
+     },
+     {
+      "title": "Film: montage, set, newsreel",
+      "startSec": 242
+     },
+     {
+      "title": "Reading mass images",
+      "startSec": 298
+     },
+     {
+      "title": "Closing questions",
+      "startSec": 348
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 399
+     }
+    ]
+   },
+   "deep": {
+    "durationSec": 884,
+    "bytes": 19095292,
+    "slides": 19,
+    "words": 1960,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "When a page argues",
+      "startSec": 15
+     },
+     {
+      "title": "Heartfield and the workers' magazine",
+      "startSec": 64
+     },
+     {
+      "title": "Coins in the throat",
+      "startSec": 120
+     },
+     {
+      "title": "Rodchenko's new vision",
+      "startSec": 171
+     },
+     {
+      "title": "Posters, literacy, and factography",
+      "startSec": 222
+     },
+     {
+      "title": "Experiment under pressure",
+      "startSec": 275
+     },
+     {
+      "title": "The government's photographic file",
+      "startSec": 329
+     },
+     {
+      "title": "Migrant Mother becomes an icon",
+      "startSec": 382
+     },
+     {
+      "title": "Collision, set, and shadow",
+      "startSec": 434
+     },
+     {
+      "title": "Newsreel publics",
+      "startSec": 488
+     },
+     {
+      "title": "Separate the editorial stages",
+      "startSec": 535
+     },
+     {
+      "title": "Who enters the file",
+      "startSec": 581
+     },
+     {
+      "title": "Three image politics compared",
+      "startSec": 631
+     },
+     {
+      "title": "One surface or two shots",
+      "startSec": 685
+     },
+     {
+      "title": "Free to use, still edited",
+      "startSec": 730
+     },
+     {
+      "title": "Drafting the Migrant Mother case",
+      "startSec": 770
+     },
+     {
+      "title": "Your rival-caption exercise",
+      "startSec": 822
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 868
+     }
+    ]
+   }
+  }
+ },
+ {
+  "unitId": "art-fascism-stalinism-war-resistance",
+  "sectionSlug": "modern-art",
+  "sourceHash": "ec12c32ce8dd3e2f9193b62bf7db3707",
+  "tiers": {
+   "short": {
+    "durationSec": 422,
+    "bytes": 9192399,
+    "slides": 9,
+    "words": 850,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "Art under Fascism, Stalinism, War, and Resistance",
+      "startSec": 15
+     },
+     {
+      "title": "Nazi Germany: degenerate art and the purge",
+      "startSec": 69
+     },
+     {
+      "title": "Stalinism: socialist realism as doctrine",
+      "startSec": 126
+     },
+     {
+      "title": "Italy, Spain, and other fascisms compared",
+      "startSec": 184
+     },
+     {
+      "title": "Guernica and art as witness",
+      "startSec": 239
+     },
+     {
+      "title": "Resistance, exile, survival",
+      "startSec": 292
+     },
+     {
+      "title": "Closing questions",
+      "startSec": 351
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 405
+     }
+    ]
+   },
+   "deep": {
+    "durationSec": 916,
+    "bytes": 19771083,
+    "slides": 19,
+    "words": 1944,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "Why regimes fear pictures",
+      "startSec": 15
+     },
+     {
+      "title": "Munich 1937: two exhibitions",
+      "startSec": 64
+     },
+     {
+      "title": "Purge, sale, and exclusion",
+      "startSec": 113
+     },
+     {
+      "title": "Socialist realism from 1934",
+      "startSec": 168
+     },
+     {
+      "title": "Juries, unions, and punishment",
+      "startSec": 224
+     },
+     {
+      "title": "Italy: Rome and modern design",
+      "startSec": 278
+     },
+     {
+      "title": "Spain: images in civil war",
+      "startSec": 332
+     },
+     {
+      "title": "Guernica: looking at witness",
+      "startSec": 387
+     },
+     {
+      "title": "Tour, exile, and return",
+      "startSec": 437
+     },
+     {
+      "title": "Exile and rebuilt careers",
+      "startSec": 489
+     },
+     {
+      "title": "Making under mortal risk",
+      "startSec": 541
+     },
+     {
+      "title": "Complicity, restitution, and labels",
+      "startSec": 590
+     },
+     {
+      "title": "Systems, answers, and limits",
+      "startSec": 643
+     },
+     {
+      "title": "When styles look alike",
+      "startSec": 696
+     },
+     {
+      "title": "Two labels for Guernica",
+      "startSec": 747
+     },
+     {
+      "title": "Purge and departure in one essay",
+      "startSec": 793
+     },
+     {
+      "title": "Write a responsible label",
+      "startSec": 847
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 900
+     }
+    ]
+   }
+  }
+ },
+ {
+  "unitId": "postwar-abstraction-global",
+  "sectionSlug": "contemporary-global-present",
+  "sourceHash": "473611c32f7ff933250acd8acbb6870c",
+  "tiers": {
+   "short": {
+    "durationSec": 384,
+    "bytes": 8381364,
+    "slides": 9,
+    "words": 838,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "Postwar Abstraction: New York, Paris, Gutai",
+      "startSec": 14
+     },
+     {
+      "title": "Three places, three arguments",
+      "startSec": 65
+     },
+     {
+      "title": "What the surface records",
+      "startSec": 113
+     },
+     {
+      "title": "Institutions and the Cold War",
+      "startSec": 166
+     },
+     {
+      "title": "Rights and looking in this section",
+      "startSec": 214
+     },
+     {
+      "title": "Looking exercise: surface before story",
+      "startSec": 268
+     },
+     {
+      "title": "Closing questions",
+      "startSec": 319
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 368
+     }
+    ]
+   },
+   "deep": {
+    "durationSec": 850,
+    "bytes": 18322582,
+    "slides": 19,
+    "words": 1930,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "Abstraction without a single center",
+      "startSec": 13
+     },
+     {
+      "title": "Action or flatness in New York",
+      "startSec": 64
+     },
+     {
+      "title": "Paris: matter and the unformed",
+      "startSec": 117
+     },
+     {
+      "title": "Gutai on its own terms",
+      "startSec": 170
+     },
+     {
+      "title": "Surfaces as evidence",
+      "startSec": 215
+     },
+     {
+      "title": "Yoshihara: let matter live",
+      "startSec": 265
+     },
+     {
+      "title": "Scale and Autumn Rhythm",
+      "startSec": 315
+     },
+     {
+      "title": "Shiraga: body against mud",
+      "startSec": 361
+     },
+     {
+      "title": "How abstraction traveled",
+      "startSec": 409
+     },
+     {
+      "title": "Questioning the New York center",
+      "startSec": 462
+     },
+     {
+      "title": "Rights shape what we show",
+      "startSec": 513
+     },
+     {
+      "title": "Describe before you name",
+      "startSec": 563
+     },
+     {
+      "title": "Same questions, different answers",
+      "startSec": 612
+     },
+     {
+      "title": "Reading one mark backward",
+      "startSec": 664
+     },
+     {
+      "title": "When resemblance proves too little",
+      "startSec": 701
+     },
+     {
+      "title": "Planning the Pollock and Shiraga comparison",
+      "startSec": 739
+     },
+     {
+      "title": "Looking exercise and takeaway",
+      "startSec": 784
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 835
+     }
+    ]
+   }
+  }
+ },
+ {
+  "unitId": "pop-consumer-image-worldwide",
+  "sectionSlug": "contemporary-global-present",
+  "sourceHash": "115acf029ce349f1514f1f4828442779",
+  "tiers": {
+   "short": {
+    "durationSec": 384,
+    "bytes": 8510241,
+    "slides": 9,
+    "words": 816,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "Pop and Nouveau Réalisme: The Consumer Image Worldwide",
+      "startSec": 12
+     },
+     {
+      "title": "Where Pop started, and where it did not",
+      "startSec": 63
+     },
+     {
+      "title": "Repetition, print, and the absent hand",
+      "startSec": 112
+     },
+     {
+      "title": "Pop beyond the United States and Britain",
+      "startSec": 163
+     },
+     {
+      "title": "Rights inside the work",
+      "startSec": 213
+     },
+     {
+      "title": "Looking exercise: trace the source",
+      "startSec": 271
+     },
+     {
+      "title": "Closing questions",
+      "startSec": 320
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 370
+     }
+    ]
+   },
+   "deep": {
+    "durationSec": 860,
+    "bytes": 18510056,
+    "slides": 19,
+    "words": 1945,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "When shop goods entered galleries",
+      "startSec": 12
+     },
+     {
+      "title": "Britain and the Independent Group",
+      "startSec": 60
+     },
+     {
+      "title": "Celebration or critique?",
+      "startSec": 109
+     },
+     {
+      "title": "Nouveau Réalisme in Paris",
+      "startSec": 159
+     },
+     {
+      "title": "César's compressed metal",
+      "startSec": 212
+     },
+     {
+      "title": "Repetition and small differences",
+      "startSec": 259
+     },
+     {
+      "title": "Appropriation and the grid",
+      "startSec": 306
+     },
+     {
+      "title": "Japan: goods, manga, imports",
+      "startSec": 355
+     },
+     {
+      "title": "Brazil: media and dictatorship",
+      "startSec": 406
+     },
+     {
+      "title": "Argentina and international visibility",
+      "startSec": 453
+     },
+     {
+      "title": "Rights within rights",
+      "startSec": 503
+     },
+     {
+      "title": "Trace the source",
+      "startSec": 547
+     },
+     {
+      "title": "Comparing across markets",
+      "startSec": 594
+     },
+     {
+      "title": "Hand-painted, though it looks printed",
+      "startSec": 645
+     },
+     {
+      "title": "What happened to the object?",
+      "startSec": 694
+     },
+     {
+      "title": "From soup label to scrap metal",
+      "startSec": 746
+     },
+     {
+      "title": "Looking exercise and takeaway",
+      "startSec": 800
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 847
+     }
+    ]
+   }
+  }
+ },
+ {
+  "unitId": "minimalism-conceptual-institutional-critique",
+  "sectionSlug": "contemporary-global-present",
+  "sourceHash": "7e9112c72b5fc2c784037d9a779e967a",
+  "tiers": {
+   "short": {
+    "durationSec": 407,
+    "bytes": 9007904,
+    "slides": 9,
+    "words": 869,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "Minimalism, Conceptual Art, Institutional Critique",
+      "startSec": 11
+     },
+     {
+      "title": "Minimalism: the object in the room",
+      "startSec": 59
+     },
+     {
+      "title": "Conceptual art: idea, language, documentation",
+      "startSec": 115
+     },
+     {
+      "title": "Institutional critique",
+      "startSec": 176
+     },
+     {
+      "title": "What counts as the work, and who may show it",
+      "startSec": 229
+     },
+     {
+      "title": "Looking exercise: find the system",
+      "startSec": 279
+     },
+     {
+      "title": "Closing questions",
+      "startSec": 341
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 394
+     }
+    ]
+   },
+   "deep": {
+    "durationSec": 846,
+    "bytes": 18250588,
+    "slides": 19,
+    "words": 1934,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "When the Gallery Looks Empty",
+      "startSec": 11
+     },
+     {
+      "title": "Judd and Specific Objects",
+      "startSec": 57
+     },
+     {
+      "title": "Judd's 1967 Stack",
+      "startSec": 105
+     },
+     {
+      "title": "The Charge of Theatricality",
+      "startSec": 151
+     },
+     {
+      "title": "Who Made the Boxes?",
+      "startSec": 197
+     },
+     {
+      "title": "The Idea as Machine",
+      "startSec": 246
+     },
+     {
+      "title": "Wall Drawing 46",
+      "startSec": 294
+     },
+     {
+      "title": "Language and Dematerialization",
+      "startSec": 335
+     },
+     {
+      "title": "No Object, Still a Market",
+      "startSec": 388
+     },
+     {
+      "title": "The Museum Is Not Neutral",
+      "startSec": 438
+     },
+     {
+      "title": "Kwon's Three Sites",
+      "startSec": 493
+     },
+     {
+      "title": "Can Museums Absorb Critique?",
+      "startSec": 538
+     },
+     {
+      "title": "Comparing Where Decisions Happen",
+      "startSec": 587
+     },
+     {
+      "title": "Take one part away",
+      "startSec": 635
+     },
+     {
+      "title": "The owner's mistake",
+      "startSec": 686
+     },
+     {
+      "title": "Judging Judd against LeWitt",
+      "startSec": 735
+     },
+     {
+      "title": "Looking Exercise: Find the System",
+      "startSec": 790
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 834
+     }
+    ]
+   }
+  }
+ },
+ {
+  "unitId": "performance-body-feminist-art",
+  "sectionSlug": "contemporary-global-present",
+  "sourceHash": "40ba7106f88da361a6b55ec4396abd13",
+  "tiers": {
+   "short": {
+    "durationSec": 404,
+    "bytes": 9014911,
+    "slides": 9,
+    "words": 850,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "Performance, Body, Feminist Art 1960s-70s",
+      "startSec": 11
+     },
+     {
+      "title": "The feminist critique of institutions",
+      "startSec": 67
+     },
+     {
+      "title": "Body as material, audience as condition",
+      "startSec": 122
+     },
+     {
+      "title": "Labor, maintenance, and the everyday",
+      "startSec": 173
+     },
+     {
+      "title": "Documentation and rights",
+      "startSec": 231
+     },
+     {
+      "title": "Looking exercise: event and remainder",
+      "startSec": 286
+     },
+     {
+      "title": "Closing questions",
+      "startSec": 337
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 391
+     }
+    ]
+   },
+   "deep": {
+    "durationSec": 854,
+    "bytes": 18476535,
+    "slides": 19,
+    "words": 1931,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "Bodies, Institutions, and Evidence",
+      "startSec": 11
+     },
+     {
+      "title": "Nochlin's Institutional Question",
+      "startSec": 59
+     },
+     {
+      "title": "Pollock: Change the Canon",
+      "startSec": 108
+     },
+     {
+      "title": "Organizing Around the Museum",
+      "startSec": 157
+     },
+     {
+      "title": "When Artist and Artwork Coincide",
+      "startSec": 207
+     },
+     {
+      "title": "Abramović, Rhythm 0",
+      "startSec": 254
+     },
+     {
+      "title": "What Remains After the Event",
+      "startSec": 300
+     },
+     {
+      "title": "The Photograph Is Made",
+      "startSec": 348
+     },
+     {
+      "title": "Ukeles and Maintenance Art",
+      "startSec": 392
+     },
+     {
+      "title": "Private Experience, Public Form",
+      "startSec": 441
+     },
+     {
+      "title": "Chicago, The Dinner Party",
+      "startSec": 490
+     },
+     {
+      "title": "Six Hours and Five Years",
+      "startSec": 542
+     },
+     {
+      "title": "Limits of the Record",
+      "startSec": 591
+     },
+     {
+      "title": "More names, or new categories?",
+      "startSec": 637
+     },
+     {
+      "title": "Which evidence can say that?",
+      "startSec": 688
+     },
+     {
+      "title": "Writing your 350-word critique",
+      "startSec": 733
+     },
+     {
+      "title": "Looking Exercise: Event and Remainder",
+      "startSec": 791
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 841
+     }
+    ]
+   }
+  }
+ },
+ {
+  "unitId": "earth-arte-povera-monoha",
+  "sectionSlug": "contemporary-global-present",
+  "sourceHash": "e85c3bda1b886b175a0fef4449631f87",
+  "tiers": {
+   "short": {
+    "durationSec": 382,
+    "bytes": 8501201,
+    "slides": 9,
+    "words": 841,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "Earth Art, Arte Povera, Mono-ha: Process and Ecology",
+      "startSec": 14
+     },
+     {
+      "title": "Leaving the gallery, keeping the gallery",
+      "startSec": 65
+     },
+     {
+      "title": "Arte Povera: poor materials, rich associations",
+      "startSec": 115
+     },
+     {
+      "title": "Mono-ha: things in relation",
+      "startSec": 167
+     },
+     {
+      "title": "Ecology, decay, and care",
+      "startSec": 221
+     },
+     {
+      "title": "Looking exercise: behavior over time",
+      "startSec": 272
+     },
+     {
+      "title": "Closing questions",
+      "startSec": 317
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 368
+     }
+    ]
+   },
+   "deep": {
+    "durationSec": 840,
+    "bytes": 18055306,
+    "slides": 19,
+    "words": 1950,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "When sculpture will not stay still",
+      "startSec": 14
+     },
+     {
+      "title": "Smithson: site and nonsite",
+      "startSec": 62
+     },
+     {
+      "title": "Remote works, dependent systems",
+      "startSec": 114
+     },
+     {
+      "title": "Spiral Jetty at body scale",
+      "startSec": 159
+     },
+     {
+      "title": "Arte Povera: what poor means",
+      "startSec": 207
+     },
+     {
+      "title": "Pistoletto: Venus and discard",
+      "startSec": 258
+     },
+     {
+      "title": "Energy, matter, and transformation",
+      "startSec": 310
+     },
+     {
+      "title": "Mono-ha: things in relation",
+      "startSec": 361
+     },
+     {
+      "title": "Contact, interval, and the room",
+      "startSec": 409
+     },
+     {
+      "title": "Restore, document, decay, or remake",
+      "startSec": 455
+     },
+     {
+      "title": "Testing ecological claims",
+      "startSec": 503
+     },
+     {
+      "title": "Photographs are authored too",
+      "startSec": 551
+     },
+     {
+      "title": "Comparing three settings, with limits",
+      "startSec": 592
+     },
+     {
+      "title": "Reading the water lines",
+      "startSec": 644
+     },
+     {
+      "title": "Testing a plate on cotton",
+      "startSec": 690
+     },
+     {
+      "title": "Same questions, uneven answers",
+      "startSec": 736
+     },
+     {
+      "title": "Looking exercise: behavior over time",
+      "startSec": 781
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 826
+     }
+    ]
+   }
+  }
+ },
+ {
+  "unitId": "civil-rights-era-movements",
+  "sectionSlug": "contemporary-global-present",
+  "sourceHash": "0db47a8eec36a773a962c562c414499d",
+  "tiers": {
+   "short": {
+    "durationSec": 388,
+    "bytes": 8523915,
+    "slides": 9,
+    "words": 823,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "Civil-Rights-Era Movements: Black, Chicano, Indigenous, Asian American",
+      "startSec": 12
+     },
+     {
+      "title": "Organizing as an art practice",
+      "startSec": 66
+     },
+     {
+      "title": "Chicano, Indigenous, Asian American scenes",
+      "startSec": 120
+     },
+     {
+      "title": "Murals, posters, print",
+      "startSec": 177
+     },
+     {
+      "title": "Institutions built and contested",
+      "startSec": 225
+     },
+     {
+      "title": "Looking exercise: address and audience",
+      "startSec": 276
+     },
+     {
+      "title": "Closing questions",
+      "startSec": 326
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 376
+     }
+    ]
+   },
+   "deep": {
+    "durationSec": 844,
+    "bytes": 18190872,
+    "slides": 19,
+    "words": 1928,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "Art within organizing",
+      "startSec": 12
+     },
+     {
+      "title": "Building institutions as practice",
+      "startSec": 59
+     },
+     {
+      "title": "Against one reading of form",
+      "startSec": 111
+     },
+     {
+      "title": "Ringgold's Die: history painting",
+      "startSec": 159
+     },
+     {
+      "title": "Rasquachismo and hemispheric links",
+      "startSec": 208
+     },
+     {
+      "title": "Distinct histories, distinct addresses",
+      "startSec": 258
+     },
+     {
+      "title": "The wall as public address",
+      "startSec": 310
+     },
+     {
+      "title": "Great Wall: collective public history",
+      "startSec": 356
+     },
+     {
+      "title": "Posters and prints in motion",
+      "startSec": 401
+     },
+     {
+      "title": "Institutions built and contested",
+      "startSec": 448
+     },
+     {
+      "title": "Who holds the rights",
+      "startSec": 497
+     },
+     {
+      "title": "Reading across three distances",
+      "startSec": 547
+     },
+     {
+      "title": "Comparison and its limits",
+      "startSec": 594
+     },
+     {
+      "title": "Die: following the frieze",
+      "startSec": 644
+     },
+     {
+      "title": "The Great Wall, point by point",
+      "startSec": 693
+     },
+     {
+      "title": "What the archived poster knows",
+      "startSec": 740
+     },
+     {
+      "title": "Looking exercise: address and audience",
+      "startSec": 786
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 831
+     }
+    ]
+   }
+  }
+ },
+ {
+  "unitId": "postcolonial-modernisms",
+  "sectionSlug": "contemporary-global-present",
+  "sourceHash": "69bc0b0bbd80f06aa91e84eda0651930",
+  "tiers": {
+   "short": {
+    "durationSec": 409,
+    "bytes": 9095174,
+    "slides": 9,
+    "words": 859,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "Postcolonial Modernisms: South Asia, Africa, Iran, the Arab World",
+      "startSec": 14
+     },
+     {
+      "title": "Bombay: the Progressive Artists' Group",
+      "startSec": 66
+     },
+     {
+      "title": "Nigeria: Zaria, Nsukka, natural synthesis",
+      "startSec": 126
+     },
+     {
+      "title": "Iran: Saqqakhaneh and after",
+      "startSec": 185
+     },
+     {
+      "title": "Arab modernism: heritage argued in public",
+      "startSec": 238
+     },
+     {
+      "title": "Looking exercise: quotation transformed",
+      "startSec": 289
+     },
+     {
+      "title": "Closing questions",
+      "startSec": 339
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 394
+     }
+    ]
+   },
+   "deep": {
+    "durationSec": 884,
+    "bytes": 19012692,
+    "slides": 19,
+    "words": 1949,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "Modern and ours: a double demand",
+      "startSec": 14
+     },
+     {
+      "title": "Bombay, 1947",
+      "startSec": 62
+     },
+     {
+      "title": "Souza's Crucifixion, 1959",
+      "startSec": 117
+     },
+     {
+      "title": "Zaria and natural synthesis",
+      "startSec": 170
+     },
+     {
+      "title": "Okeke's Ana Mmuo, 1961",
+      "startSec": 221
+     },
+     {
+      "title": "Nsukka: a second moment",
+      "startSec": 275
+     },
+     {
+      "title": "Saqqakhaneh in 1960s Tehran",
+      "startSec": 323
+     },
+     {
+      "title": "Script, patronage, and survival",
+      "startSec": 374
+     },
+     {
+      "title": "Arab modernism, not timeless art",
+      "startSec": 423
+     },
+     {
+      "title": "Voices from Baghdad and Cairo",
+      "startSec": 478
+     },
+     {
+      "title": "Two columns: source and transformation",
+      "startSec": 525
+     },
+     {
+      "title": "Where modern was judged",
+      "startSec": 575
+     },
+     {
+      "title": "Comparison and its limits",
+      "startSec": 624
+     },
+     {
+      "title": "Souza and Okeke, reworked inheritances",
+      "startSec": 680
+     },
+     {
+      "title": "Same script, different arguments",
+      "startSec": 727
+     },
+     {
+      "title": "Present holder, first audience",
+      "startSec": 774
+     },
+     {
+      "title": "Looking exercise: four facts first",
+      "startSec": 817
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 870
+     }
+    ]
+   }
+  }
+ },
+ {
+  "unitId": "latin-america-after-1945",
+  "sectionSlug": "contemporary-global-present",
+  "sourceHash": "5e8da9339bb990e7953603ada28a2c1d",
+  "tiers": {
+   "short": {
+    "durationSec": 426,
+    "bytes": 9390511,
+    "slides": 9,
+    "words": 835,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "Latin America after 1945: Concretism, Kinetic Art, Conceptualism under D",
+      "startSec": 13
+     },
+     {
+      "title": "Concretism and neoconcretism in Brazil",
+      "startSec": 69
+     },
+     {
+      "title": "Kinetic art and movement",
+      "startSec": 128
+     },
+     {
+      "title": "Conceptualism under dictatorship",
+      "startSec": 189
+     },
+     {
+      "title": "Circulation and rights",
+      "startSec": 248
+     },
+     {
+      "title": "Looking exercise: contract with the viewer",
+      "startSec": 303
+     },
+     {
+      "title": "Closing questions",
+      "startSec": 355
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 414
+     }
+    ]
+   },
+   "deep": {
+    "durationSec": 875,
+    "bytes": 18726317,
+    "slides": 19,
+    "words": 1911,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "From grid to act",
+      "startSec": 13
+     },
+     {
+      "title": "Brazilian concretism",
+      "startSec": 66
+     },
+     {
+      "title": "Neoconcretism and Clark's Bichos",
+      "startSec": 119
+     },
+     {
+      "title": "Specify the viewer's contract",
+      "startSec": 165
+     },
+     {
+      "title": "Kinetic art and Soto",
+      "startSec": 216
+     },
+     {
+      "title": "Duration, institutions, materials",
+      "startSec": 266
+     },
+     {
+      "title": "Conceptualism's other genealogy",
+      "startSec": 319
+     },
+     {
+      "title": "Art under dictatorship",
+      "startSec": 370
+     },
+     {
+      "title": "Code as strategy",
+      "startSec": 420
+     },
+     {
+      "title": "Documents are not the action",
+      "startSec": 471
+     },
+     {
+      "title": "Circulation, archives, and rights",
+      "startSec": 522
+     },
+     {
+      "title": "A three-step looking method",
+      "startSec": 569
+     },
+     {
+      "title": "Comparison without a straight line",
+      "startSec": 620
+     },
+     {
+      "title": "Writing about a hinged creature",
+      "startSec": 678
+     },
+     {
+      "title": "Hands versus whole body",
+      "startSec": 727
+     },
+     {
+      "title": "What one photocopy proves",
+      "startSec": 773
+     },
+     {
+      "title": "Draw the route",
+      "startSec": 818
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 863
+     }
+    ]
+   }
+  }
+ },
+ {
+  "unitId": "east-southeast-asian-contemporary",
+  "sectionSlug": "contemporary-global-present",
+  "sourceHash": "0cbbcdc1367bd57f5a4e23e681639885",
+  "tiers": {
+   "short": {
+    "durationSec": 420,
+    "bytes": 9277433,
+    "slides": 9,
+    "words": 842,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "East and Southeast Asian Contemporary Art",
+      "startSec": 12
+     },
+     {
+      "title": "China after 1979: avant-garde and market",
+      "startSec": 67
+     },
+     {
+      "title": "Korea: Dansaekhwa and minjung",
+      "startSec": 128
+     },
+     {
+      "title": "Indonesia, Thailand, Vietnam",
+      "startSec": 186
+     },
+     {
+      "title": "Visibility, risk, and rights",
+      "startSec": 243
+     },
+     {
+      "title": "Looking exercise: scene before region",
+      "startSec": 297
+     },
+     {
+      "title": "Closing questions",
+      "startSec": 353
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 404
+     }
+    ]
+   },
+   "deep": {
+    "durationSec": 876,
+    "bytes": 18883036,
+    "slides": 19,
+    "words": 1916,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "One region, several conditions",
+      "startSec": 12
+     },
+     {
+      "title": "China: a longer avant-garde",
+      "startSec": 64
+     },
+     {
+      "title": "Unofficial shows, then global circuits",
+      "startSec": 117
+     },
+     {
+      "title": "Great Criticism: Coca-Cola",
+      "startSec": 171
+     },
+     {
+      "title": "Critique, mourning, or commodity?",
+      "startSec": 217
+     },
+     {
+      "title": "Dansaekhwa: painting as process",
+      "startSec": 268
+     },
+     {
+      "title": "Networks made an international face",
+      "startSec": 324
+     },
+     {
+      "title": "Minjung: art for democratization",
+      "startSec": 374
+     },
+     {
+      "title": "Indonesia: soul, spirit, mountain",
+      "startSec": 425
+     },
+     {
+      "title": "Thailand and Vietnam: institutions matter",
+      "startSec": 475
+     },
+     {
+      "title": "Who becomes visible abroad",
+      "startSec": 527
+     },
+     {
+      "title": "Rights and scene maps",
+      "startSec": 575
+     },
+     {
+      "title": "Compare without merging",
+      "startSec": 623
+     },
+     {
+      "title": "Following a banner through the filters",
+      "startSec": 674
+     },
+     {
+      "title": "Three places, three sets of questions",
+      "startSec": 722
+     },
+     {
+      "title": "Budgeting the 400-word comparison",
+      "startSec": 770
+     },
+     {
+      "title": "Looking exercise: scene before region",
+      "startSec": 811
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 860
+     }
+    ]
+   }
+  }
+ },
+ {
+  "unitId": "contemporary-africa-diasporas",
+  "sectionSlug": "contemporary-global-present",
+  "sourceHash": "810853da8d56c98e92b631397647dda9",
+  "tiers": {
+   "short": {
+    "durationSec": 410,
+    "bytes": 8947917,
+    "slides": 9,
+    "words": 824,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "Contemporary Africa and Its Diasporas",
+      "startSec": 11
+     },
+     {
+      "title": "Against a single label",
+      "startSec": 66
+     },
+     {
+      "title": "Studio photography and portraiture",
+      "startSec": 125
+     },
+     {
+      "title": "Sculpture, installation, local markets",
+      "startSec": 177
+     },
+     {
+      "title": "Biennales, museums, and return",
+      "startSec": 233
+     },
+     {
+      "title": "Looking exercise: circuit and address",
+      "startSec": 293
+     },
+     {
+      "title": "Closing questions",
+      "startSec": 343
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 396
+     }
+    ]
+   },
+   "deep": {
+    "durationSec": 860,
+    "bytes": 18556532,
+    "slides": 19,
+    "words": 1918,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "No single African contemporary art",
+      "startSec": 11
+     },
+     {
+      "title": "Plural practices, specific labels",
+      "startSec": 58
+     },
+     {
+      "title": "Liberation histories and diaspora",
+      "startSec": 109
+     },
+     {
+      "title": "The studio stages identity",
+      "startSec": 166
+     },
+     {
+      "title": "Keïta, Woman Seated on Chair",
+      "startSec": 219
+     },
+     {
+      "title": "Consent, ownership, and rights",
+      "startSec": 267
+     },
+     {
+      "title": "Senegal: negotiating state patronage",
+      "startSec": 313
+     },
+     {
+      "title": "Local patrons beyond export circuits",
+      "startSec": 366
+     },
+     {
+      "title": "El Anatsui, Dusasa II",
+      "startSec": 416
+     },
+     {
+      "title": "Scale and biennale visibility",
+      "startSec": 465
+     },
+     {
+      "title": "Dakar: platform and mediation",
+      "startSec": 516
+     },
+     {
+      "title": "Museums, provenance, representation",
+      "startSec": 562
+     },
+     {
+      "title": "Same museum, different lives",
+      "startSec": 610
+     },
+     {
+      "title": "Three objects, three publics",
+      "startSec": 658
+     },
+     {
+      "title": "What a studio plan can't prove",
+      "startSec": 705
+     },
+     {
+      "title": "Planning the Keïta and Anatsui comparison",
+      "startSec": 753
+     },
+     {
+      "title": "Looking exercise: circuit and address",
+      "startSec": 798
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 847
+     }
+    ]
+   }
+  }
+ },
+ {
+  "unitId": "west-asia-north-africa-contemporary",
+  "sectionSlug": "contemporary-global-present",
+  "sourceHash": "84256e88d9d84338f8cdbb690f460364",
+  "tiers": {
+   "short": {
+    "durationSec": 394,
+    "bytes": 8815254,
+    "slides": 9,
+    "words": 865,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "West Asia and North Africa Contemporary: Archive, War, Diaspora",
+      "startSec": 12
+     },
+     {
+      "title": "Calligraphic modernism and its heirs",
+      "startSec": 65
+     },
+     {
+      "title": "Archive as material",
+      "startSec": 120
+     },
+     {
+      "title": "War, occupation, displacement",
+      "startSec": 168
+     },
+     {
+      "title": "Institutions and visibility",
+      "startSec": 221
+     },
+     {
+      "title": "Looking exercise: language and evidence",
+      "startSec": 277
+     },
+     {
+      "title": "Closing questions",
+      "startSec": 330
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 381
+     }
+    ]
+   },
+   "deep": {
+    "durationSec": 830,
+    "bytes": 18101570,
+    "slides": 19,
+    "words": 1925,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "What can art do with history?",
+      "startSec": 13
+     },
+     {
+      "title": "Calligraphy inside modernity",
+      "startSec": 62
+     },
+     {
+      "title": "Artists state their own positions",
+      "startSec": 109
+     },
+     {
+      "title": "Adnan's 1970 folding book",
+      "startSec": 157
+     },
+     {
+      "title": "The archive as material",
+      "startSec": 204
+     },
+     {
+      "title": "Raad's Engines and invented archives",
+      "startSec": 255
+     },
+     {
+      "title": "Consent, custody, and gaps",
+      "startSec": 302
+     },
+     {
+      "title": "Revolution, war, and diaspora",
+      "startSec": 351
+     },
+     {
+      "title": "Precision about ruin, room for life",
+      "startSec": 401
+     },
+     {
+      "title": "Institutions and the pressure to represent",
+      "startSec": 450
+     },
+     {
+      "title": "Provenance and restitution",
+      "startSec": 501
+     },
+     {
+      "title": "Who can read the work?",
+      "startSec": 548
+     },
+     {
+      "title": "Two methods, not a region",
+      "startSec": 595
+     },
+     {
+      "title": "One photograph, many hands",
+      "startSec": 640
+     },
+     {
+      "title": "Two ways war misleads viewers",
+      "startSec": 682
+     },
+     {
+      "title": "Writing Adnan against Raad",
+      "startSec": 726
+     },
+     {
+      "title": "Looking exercise: language and evidence",
+      "startSec": 769
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 818
+     }
+    ]
+   }
+  }
+ },
+ {
+  "unitId": "indigenous-contemporary-sovereignty",
+  "sectionSlug": "contemporary-global-present",
+  "sourceHash": "5ced915f0454943ba0b379c41abf56a0",
+  "tiers": {
+   "short": {
+    "durationSec": 392,
+    "bytes": 8726225,
+    "slides": 9,
+    "words": 852,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "Indigenous Contemporary Art and Sovereignty",
+      "startSec": 11
+     },
+     {
+      "title": "Sovereignty and protocol",
+      "startSec": 62
+     },
+     {
+      "title": "Market, income, and distortion",
+      "startSec": 117
+     },
+     {
+      "title": "Contemporary media, continuing law",
+      "startSec": 169
+     },
+     {
+      "title": "Images, consent, and withholding",
+      "startSec": 216
+     },
+     {
+      "title": "Looking exercise: permission before looking",
+      "startSec": 272
+     },
+     {
+      "title": "Closing questions",
+      "startSec": 326
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 378
+     }
+    ]
+   },
+   "deep": {
+    "durationSec": 838,
+    "bytes": 18101005,
+    "slides": 19,
+    "words": 1937,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "Who has the right to show?",
+      "startSec": 11
+     },
+     {
+      "title": "Continuing tribal nations",
+      "startSec": 57
+     },
+     {
+      "title": "Law, kinship, and country",
+      "startSec": 106
+     },
+     {
+      "title": "Exchange, genealogy, and restriction",
+      "startSec": 157
+     },
+     {
+      "title": "Income and distortion together",
+      "startSec": 210
+     },
+     {
+      "title": "Attribution and contested categories",
+      "startSec": 255
+     },
+     {
+      "title": "Kngwarray, Untitled (awely), 1994",
+      "startSec": 305
+     },
+     {
+      "title": "New media, continuing law",
+      "startSec": 349
+     },
+     {
+      "title": "Reihana's panorama of encounter",
+      "startSec": 398
+     },
+     {
+      "title": "Custom, city, and return",
+      "startSec": 449
+     },
+     {
+      "title": "Open access and consent",
+      "startSec": 501
+     },
+     {
+      "title": "Teaching structure without taking",
+      "startSec": 551
+     },
+     {
+      "title": "Shared claim, local protocols",
+      "startSec": 600
+     },
+     {
+      "title": "Sorting a wall text into zones",
+      "startSec": 646
+     },
+     {
+      "title": "Where context falls off",
+      "startSec": 692
+     },
+     {
+      "title": "Drafting your single-work response",
+      "startSec": 735
+     },
+     {
+      "title": "Looking exercise: permission first",
+      "startSec": 779
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 825
+     }
+    ]
+   }
+  }
+ },
+ {
+  "unitId": "photography-video-installation-social-practice",
+  "sectionSlug": "contemporary-global-present",
+  "sourceHash": "06aab2f902f800477a49a1be9bc54d27",
+  "tiers": {
+   "short": {
+    "durationSec": 387,
+    "bytes": 8522771,
+    "slides": 9,
+    "words": 830,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "Photography, Video, Installation, Social Practice 1980-2000",
+      "startSec": 13
+     },
+     {
+      "title": "Staged photography",
+      "startSec": 67
+     },
+     {
+      "title": "Video and installation",
+      "startSec": 119
+     },
+     {
+      "title": "Relational and social practice",
+      "startSec": 169
+     },
+     {
+      "title": "Remainders and rights",
+      "startSec": 225
+     },
+     {
+      "title": "Looking exercise: format and duration",
+      "startSec": 277
+     },
+     {
+      "title": "Closing questions",
+      "startSec": 327
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 374
+     }
+    ]
+   },
+   "deep": {
+    "durationSec": 828,
+    "bytes": 17877934,
+    "slides": 19,
+    "words": 1930,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "New formats, new viewing jobs",
+      "startSec": 13
+     },
+     {
+      "title": "Staged versus documentary",
+      "startSec": 57
+     },
+     {
+      "title": "Sherman, Untitled Film Still #21",
+      "startSec": 103
+     },
+     {
+      "title": "Photography claims the wall",
+      "startSec": 149
+     },
+     {
+      "title": "Pop questions, new stakes",
+      "startSec": 197
+     },
+     {
+      "title": "Time enters the object museum",
+      "startSec": 245
+     },
+     {
+      "title": "Viola's Five Angels",
+      "startSec": 293
+     },
+     {
+      "title": "The room is the work",
+      "startSec": 340
+     },
+     {
+      "title": "Relational aesthetics",
+      "startSec": 388
+     },
+     {
+      "title": "Bishop and Kester",
+      "startSec": 436
+     },
+     {
+      "title": "What survives the exhibition",
+      "startSec": 489
+     },
+     {
+      "title": "Copyright and participant claims",
+      "startSec": 533
+     },
+     {
+      "title": "Three formats compared",
+      "startSec": 580
+     },
+     {
+      "title": "Mapping a dark room",
+      "startSec": 628
+     },
+     {
+      "title": "A meal as a hard case",
+      "startSec": 673
+     },
+     {
+      "title": "Writing the Sherman–Viola comparison",
+      "startSec": 725
+     },
+     {
+      "title": "Looking exercise: format and duration",
+      "startSec": 767
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 815
+     }
+    ]
+   }
+  }
+ },
+ {
+  "unitId": "memory-trauma-history-after-1989",
+  "sectionSlug": "contemporary-global-present",
+  "sourceHash": "70d27683eb2d58d409c6765b15b6cc92",
+  "tiers": {
+   "short": {
+    "durationSec": 406,
+    "bytes": 9034458,
+    "slides": 9,
+    "words": 801,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "Memory, Trauma, History after 1989",
+      "startSec": 11
+     },
+     {
+      "title": "Eastern Europe after 1989",
+      "startSec": 67
+     },
+     {
+      "title": "South Africa after apartheid",
+      "startSec": 123
+     },
+     {
+      "title": "Holocaust memory and counter-monuments",
+      "startSec": 179
+     },
+     {
+      "title": "State, tourism, and care",
+      "startSec": 236
+     },
+     {
+      "title": "Looking exercise: form, names, use",
+      "startSec": 290
+     },
+     {
+      "title": "Closing questions",
+      "startSec": 344
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 393
+     }
+    ]
+   },
+   "deep": {
+    "durationSec": 885,
+    "bytes": 19029568,
+    "slides": 19,
+    "words": 1925,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "Who decides what is remembered",
+      "startSec": 11
+     },
+     {
+      "title": "Before the Wall fell",
+      "startSec": 61
+     },
+     {
+      "title": "Remove, alter, or retain",
+      "startSec": 110
+     },
+     {
+      "title": "Memory in democratic South Africa",
+      "startSec": 161
+     },
+     {
+      "title": "Testimony becomes public",
+      "startSec": 211
+     },
+     {
+      "title": "Constitution Hill, Johannesburg",
+      "startSec": 262
+     },
+     {
+      "title": "The counter-monument",
+      "startSec": 309
+     },
+     {
+      "title": "Gerz and Shalev-Gerz's vanishing column",
+      "startSec": 359
+     },
+     {
+      "title": "Inherited memory and materials",
+      "startSec": 408
+     },
+     {
+      "title": "Institutions, tourism, and care",
+      "startSec": 463
+     },
+     {
+      "title": "Photographs are authored too",
+      "startSec": 516
+     },
+     {
+      "title": "Sites keep happening",
+      "startSec": 566
+     },
+     {
+      "title": "Comparing without merging histories",
+      "startSec": 614
+     },
+     {
+      "title": "The column, stage by stage",
+      "startSec": 665
+     },
+     {
+      "title": "When kept is not honored",
+      "startSec": 716
+     },
+     {
+      "title": "Writing about Constitution Hill",
+      "startSec": 766
+     },
+     {
+      "title": "Looking exercise: form, names, use",
+      "startSec": 824
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 873
+     }
+    ]
+   }
+  }
+ },
+ {
+  "unitId": "biennales-markets-museums-restitution",
+  "sectionSlug": "contemporary-global-present",
+  "sourceHash": "2b4895376f0572c3f5b8c2f942f25d0c",
+  "tiers": {
+   "short": {
+    "durationSec": 395,
+    "bytes": 8673640,
+    "slides": 9,
+    "words": 872,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "Biennales, Markets, Museums, Restitution: The Present System",
+      "startSec": 13
+     },
+     {
+      "title": "Biennales and the global circuit",
+      "startSec": 67
+     },
+     {
+      "title": "Markets and price",
+      "startSec": 119
+     },
+     {
+      "title": "Museums, provenance, restitution",
+      "startSec": 174
+     },
+     {
+      "title": "Rights as part of the system",
+      "startSec": 232
+     },
+     {
+      "title": "Looking exercise: audit the system",
+      "startSec": 281
+     },
+     {
+      "title": "Closing questions",
+      "startSec": 330
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 381
+     }
+    ]
+   },
+   "deep": {
+    "durationSec": 832,
+    "bytes": 18187751,
+    "slides": 19,
+    "words": 1919,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "Why these works and not others?",
+      "startSec": 12
+     },
+     {
+      "title": "Circuits rather than national schools",
+      "startSec": 59
+     },
+     {
+      "title": "The practical gates",
+      "startSec": 112
+     },
+     {
+      "title": "Sponsorship sets conditions",
+      "startSec": 154
+     },
+     {
+      "title": "What a price can tell you",
+      "startSec": 202
+     },
+     {
+      "title": "The career ladder",
+      "startSec": 254
+     },
+     {
+      "title": "Museums and the Benin Bronzes",
+      "startSec": 306
+     },
+     {
+      "title": "Restitution frameworks and positions",
+      "startSec": 358
+     },
+     {
+      "title": "Reading provenance labels",
+      "startSec": 412
+     },
+     {
+      "title": "Rights shape what courses show",
+      "startSec": 460
+     },
+     {
+      "title": "Beyond copyright: protocol and consent",
+      "startSec": 506
+     },
+     {
+      "title": "Audit one exhibition page",
+      "startSec": 558
+     },
+     {
+      "title": "Filters, differences, and limits",
+      "startSec": 603
+     },
+     {
+      "title": "Where the plaque's story starts",
+      "startSec": 654
+     },
+     {
+      "title": "Object, image, and claim",
+      "startSec": 691
+     },
+     {
+      "title": "Who holds which position",
+      "startSec": 728
+     },
+     {
+      "title": "Looking exercise and takeaway",
+      "startSec": 770
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 818
+     }
+    ]
+   }
+  }
+ },
+ {
+  "unitId": "digital-network-ai-ecological-art",
+  "sectionSlug": "contemporary-global-present",
+  "sourceHash": "5565b3b48f9e96cb5d3582a2981ebb48",
+  "tiers": {
+   "short": {
+    "durationSec": 402,
+    "bytes": 8898493,
+    "slides": 9,
+    "words": 865,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "Digital, Network, AI, and Ecological Art Now",
+      "startSec": 13
+     },
+     {
+      "title": "Digital and network art",
+      "startSec": 63
+     },
+     {
+      "title": "Generative systems and machine learning",
+      "startSec": 121
+     },
+     {
+      "title": "NFTs and market episodes as history",
+      "startSec": 176
+     },
+     {
+      "title": "Ecological practice and its checks",
+      "startSec": 228
+     },
+     {
+      "title": "Looking exercise: diagram the system",
+      "startSec": 281
+     },
+     {
+      "title": "Closing questions",
+      "startSec": 334
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 388
+     }
+    ]
+   },
+   "deep": {
+    "durationSec": 842,
+    "bytes": 18307019,
+    "slides": 19,
+    "words": 1939,
+    "chapters": [
+     {
+      "title": "Title and outcome",
+      "startSec": 0
+     },
+     {
+      "title": "What system, at what cost?",
+      "startSec": 13
+     },
+     {
+      "title": "Database, interface, software",
+      "startSec": 64
+     },
+     {
+      "title": "Systems history and preservation",
+      "startSec": 113
+     },
+     {
+      "title": "Questions for Pulse Room",
+      "startSec": 167
+     },
+     {
+      "title": "Working with learning systems",
+      "startSec": 214
+     },
+     {
+      "title": "Questions for Unsupervised",
+      "startSec": 266
+     },
+     {
+      "title": "Costs and distributed authorship",
+      "startSec": 314
+     },
+     {
+      "title": "What an NFT transfers",
+      "startSec": 368
+     },
+     {
+      "title": "The boom and crash as history",
+      "startSec": 414
+     },
+     {
+      "title": "Ecology and colonial history",
+      "startSec": 464
+     },
+     {
+      "title": "Plastic as material and history",
+      "startSec": 513
+     },
+     {
+      "title": "Draw the system diagram",
+      "startSec": 565
+     },
+     {
+      "title": "Comparison and its limits",
+      "startSec": 612
+     },
+     {
+      "title": "Pulse Room, link by link",
+      "startSec": 666
+     },
+     {
+      "title": "Testing a wetland claim",
+      "startSec": 702
+     },
+     {
+      "title": "Matching nodes for two systems",
+      "startSec": 739
+     },
+     {
+      "title": "Looking exercise and takeaway",
+      "startSec": 778
+     },
+     {
+      "title": "Credits and practice",
+      "startSec": 827
      }
     ]
    }

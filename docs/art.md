@@ -62,10 +62,12 @@ and stand-in imagery for in-copyright works are not used;
 contemporary works that cannot be shown are described and
 linked, with the constraint taught in-unit.
 
-Wave A records (56, sections 1, 2, 3, 4, 10) live in generated
-`src/lib/art/image-records.ts`; derivatives were uploaded and
-size-verified (224/224) before the records landed, manifest
-last. Review-required and unfilled visuals host nothing.
+119 records live in generated `src/lib/art/image-records.ts`
+(Wave A: 56, sections 1, 2, 3, 4, 10; Wave B+C: 63, sections
+5, 6, 8, 9, 11, 12, 13); derivatives were uploaded and
+size-verified (224/224 Wave A, 252/252 Wave B+C) before the
+records landed, manifest last. Review-required, unfilled, and
+describe-and-link visuals host nothing.
 
 ## Lectures
 
@@ -75,10 +77,10 @@ with the signed expiring media token (scope
 `art:<section>:<unit>`). The manifest
 (`src/lib/art/lecture.ts`, data in generated
 `src/lib/art/lecture-manifest.ts`) whitelists route and player;
-units without an entry render an explicit outline slot. Wave A
-covers 72 units (sections 1, 2, 3, 4, 10), short+deep, objects
-uploaded and size-verified (504/504) before the manifest
-landed. Entries carry
+units without an entry render an explicit outline slot. The
+manifest covers 120 units (sections 1, 2, 3, 4, 5, 6, 7, 10),
+short+deep, objects uploaded and size-verified (504/504 Wave A,
+336/336 sections 5-7) before the manifest landed. Entries carry
 measured duration/bytes/chapters and a source fingerprint
 (unit text + image records + generator-order token) that the
 spec recomputes, so derivatives cannot lag source edits.

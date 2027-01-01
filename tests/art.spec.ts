@@ -216,10 +216,11 @@ test("no disclosure wording in Art data, UI, or docs (mutation-proven)", async (
 });
 
 test("image rights absence gate (mutation-proven)", () => {
-	// Wave A records: 56 rights-cleared, all validate.
-	expect(ART_IMAGE_RECORDS.length).toBe(56);
+	// Wave A + B+C records: 119 rights-cleared, all validate.
+	expect(ART_IMAGE_RECORDS.length).toBe(119);
+	expect(new Set(ART_IMAGE_RECORDS.map((r) => r.id)).size).toBe(119);
 	expect(new Set(ART_IMAGE_RECORDS.flatMap((r) => r.unitIds)).size)
-		.toBeGreaterThanOrEqual(49);
+		.toBe(105);
 	for (const record of ART_IMAGE_RECORDS) {
 		expect(validateArtImageRecord(record), record.id).toEqual([]);
 		expect(ART_IMAGE_LICENSE_ALLOWLIST).toContain(record.rights.license);
@@ -261,6 +262,13 @@ test("image rights absence gate (mutation-proven)", () => {
 		["negative flag", mutate((r) => {
 			r.rights.rightsFlagEvidence = { field: "is_public_domain", value: false };
 		})],
+		["access restricted", mutate((r) => {
+			r.rights.rightsFlagEvidence = {
+				field: "rights_advisory",
+				value: "No known restrictions on publication.",
+				access_restricted: true,
+			};
+		})],
 		["no attribution", mutate((r) => { r.rights.attributionLine = " "; })],
 		["no alt", mutate((r) => { r.text.altText = ""; })],
 		["alt repeats caption", mutate((r) => { r.text.altText = r.text.caption; })],
@@ -299,8 +307,10 @@ test("image rights absence gate (mutation-proven)", () => {
 });
 
 test("lecture manifest whitelist and fingerprint", async () => {
-	// Wave A: 72 units, both tiers rendered for every entry.
-	expect(ART_LECTURE_MANIFEST.length).toBe(72);
+	// Wave A + sections 5-7: 120 units, both tiers for every entry.
+	expect(ART_LECTURE_MANIFEST.length).toBe(120);
+	expect(new Set(ART_LECTURE_MANIFEST.map((e) => e.unitId)).size)
+		.toBe(120);
 	for (const entry of ART_LECTURE_MANIFEST) {
 		expect(entry.tiers.short, entry.unitId).toBeTruthy();
 		expect(entry.tiers.deep, entry.unitId).toBeTruthy();
