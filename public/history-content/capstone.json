@@ -1,0 +1,978 @@
+{
+ "sectionId": "capstone",
+ "units": [
+  {
+   "id": "x1",
+   "sectionId": "capstone",
+   "title": "Independent comparative historical investigation",
+   "question": "How do you design, evidence and argue an original comparison of two regions to scholarly standard?",
+   "summary": "Capstone research design: 2,500–3,500-word comparative argument, at least six scholarly sources, three primary or material sources and two interpretations. Example map declared: sections teach research design, historiography and writing rather than a regional narrative, and the map is an evidence-site schematic for choosing cases.",
+   "entry": {
+    "invitation": "You have studied regions and comparisons; now you must ask a question nobody has answered for you, and defend an answer with evidence. Any two regional or comparative units are preparation enough; the design, not prior coverage, is what this unit teaches.",
+    "whyItMatters": "The capstone matters because historical thinking is finally tested by producing an argument under uncertainty, not by recognising conclusions others reached.",
+    "shortAnswer": "Choose two regions and a question that comparison can actually answer: how labour was coerced, how cities governed without kings, how treaties encoded sovereignty, how water projects distributed harm. Build a dossier of at least three primary or material sources, read at least six scholarly works, and engage at least two identifiable interpretations that disagree. Design the comparison explicitly, criteria, period, scale, and what would count as evidence against your thesis. Write 2,500 to 3,500 words in which every major claim is cited, provenance and limits are stated, and the conclusion follows from comparison rather than parallel description. Assessment weights question and argument, accuracy, primary-source criticism and historiography at twenty percent each, comparative reasoning and organisation and citation at ten percent each. Practice prompts in this course weight steelmanning, concession, answer, sources, limits, restraint, tone and next step separately; the capstone assessment recombines those habits into question, accuracy, source criticism and historiography at twenty percent each, comparison and organisation at ten percent each, so nothing practised is wasted and no new virtue is suddenly demanded. Good design prevents parallel summary, forces real comparison, and makes revision against counter-evidence possible.",
+    "canSay": [
+     "A comparative question needs explicit criteria, period and scale.",
+     "Six scholarly, three primary or material sources and two interpretations are minimums.",
+     "Provenance, limits and counter-evidence belong inside the argument."
+    ],
+    "shouldNotClaim": [
+     "That two regional summaries side by side make a comparison.",
+     "That more sources automatically make a stronger argument.",
+     "That primary sources speak for themselves without criticism."
+    ],
+    "sixtySeconds": "Pick two regions, state comparison criteria, assemble primary and scholarly sources, engage rival interpretations, and write a cited argument that tests itself against counter-evidence. That is the capstone in one sentence.",
+    "whereThisLands": "Original comparative argument, evidenced and self-critical, is what the capstone assesses; it certifies no degree and substitutes for no institution's requirements."
+   },
+   "hours": 15,
+   "accelerated": true,
+   "period": {
+    "primary": "P7",
+    "dateRange": "Student-chosen regions and periods; research design unit, assessed in the present"
+   },
+   "prerequisites": [],
+   "sections": [
+    {
+     "id": "narrative",
+     "title": "Narrative",
+     "bullets": [
+      {
+       "text": "Begin with a puzzle, not a topic. 'Slavery in Brazil and the Andes' is a topic; 'why did resistance take quilombo form in Brazil and litigation form in the Andes?' is a comparative question with mechanism, cases and possible answers. Sarah Maza stresses that historical questions are made, through reading, anomaly and debate, not found in archives. Draft the question, then test whether two regions, your period and available sources can answer it in 3,000 words.",
+       "claimIds": [
+        "C01",
+        "C02"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "maza-thinking-about-history",
+         "locator": "Historical method survey: forming historical questions"
+        }
+       ]
+      },
+      {
+       "text": "Design before drafting. State cases and why they are comparable, period boundaries and local chronologies, scale, village, city, empire, ocean, and criteria: law, labour, authority, ecology, belief. Sebastian Conrad warns global comparison can flatten context or chase connection without mechanism. A one-page design, question, cases, criteria, sources, rival interpretations, counter-evidence sought, prevents parallel summary and scope creep.",
+       "claimIds": [
+        "C01",
+        "C05"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "conrad-what-is-global-history",
+         "locator": "Global history survey: comparative and global design"
+        }
+       ]
+      },
+      {
+       "text": "Plan time as research infrastructure. Fifteen hours is the nominal allocation and honest planning should expect more, eighteen or beyond for most writers: question and bibliography, primary dossier, historiography reading, outline, draft, revision and citation check across six weeks. If hours are truly capped, narrow the cases and period rather than thinning source criticism. Keep a research log recording searches, dead ends, translations and decisions; visible method is assessed, and future you will need it in revision.",
+       "claimIds": [
+        "C02",
+        "C08"
+       ],
+       "synthesis": {
+        "justification": "Synthesis: the time allocation, six-week timetable and research-log requirement are this course's own assessment design, not findings of the methods texts cited for framing elsewhere."
+       }
+      }
+     ]
+    },
+    {
+     "id": "society",
+     "title": "Society, economy and culture",
+     "bullets": [
+      {
+       "text": "Contextualise each case in its own society before comparing. Institutions, kinship, labour, religion, ecology and state form differ; comparison that extracts variables without context produces false equivalence. Read within-region and Indigenous or in-language scholarship where possible, and name gaps where language or access prevents it. Accuracy, twenty percent of assessment, is earned in this contextual groundwork.",
+       "claimIds": [
+        "C05",
+        "C06"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "maza-thinking-about-history",
+         "locator": "Historical method survey: context, accuracy and within-region scholarship"
+        }
+       ]
+      },
+      {
+       "text": "Comparison explains through similarity and difference. Shared mechanisms, merchant networks, coerced labour, treaty law, operate differently under local institutions; different outcomes under similar pressures reveal causal weight. State what comparison cannot do: two cases cannot prove universal laws, and connection, silver flows, missionaries, print, must be distinguished from independent parallel development.",
+       "claimIds": [
+        "C05",
+        "C01"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "conrad-what-is-global-history",
+         "locator": "Global history survey: similarity, difference and connection"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "evidence",
+     "title": "Evidence dossier",
+     "bullets": [
+      {
+       "text": "Build a primary or material dossier of at least three sources of different kinds where possible: text, image, object, building, landscape, oral tradition, dataset. For each, record provenance, creator, audience, language, translation, preservation and power relations, following Howell and Prevenier on reliable sources. A treaty, tomb, manuscript and satellite image each require distinct criticism; none speaks for itself.",
+       "claimIds": [
+        "C04",
+        "C02"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "howell-prevenier-from-reliable-sources",
+         "locator": "Historical methods text: primary source criticism and provenance"
+        }
+       ]
+      },
+      {
+       "text": "Seek counter-evidence deliberately. If your thesis is heterarchical urbanism, look for elite burials; if resistance caused abolition, read planter correspondence; if silver globalised money, test smuggling and regional retention. Report searches that failed and evidence that complicates the argument. Source criticism, twenty percent, rewards handling inconvenient evidence, not cherry-picking illustrations.",
+       "claimIds": [
+        "C04",
+        "C08"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "howell-prevenier-from-reliable-sources",
+         "locator": "Historical methods text: counter-evidence and source handling"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "interpretations",
+     "title": "Competing interpretations",
+     "bullets": [
+      {
+       "text": "Engage at least two identifiable interpretations that genuinely disagree, named scholars, schools or community traditions, not straw opponents. Reconstruct each fairly, evidence, assumptions, definitions, then adjudicate with your dossier. Historiography, twenty percent, is argument about how knowledge was made, including colonial, nationalist and decolonial framings, not a literature list before your own view.",
+       "claimIds": [
+        "C03",
+        "C06"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "maza-thinking-about-history",
+         "locator": "Historical method survey: historiography and rival interpretations"
+        }
+       ]
+      },
+      {
+       "text": "Position your contribution modestly and precisely: new case, new source, new comparison, revised mechanism, or synthesis that resolves a contradiction. Originality at capstone level is disciplined judgement, not discovery of an unknown continent. State what would change your mind, which archives or languages would test the thesis further, and where descendant or local scholarship disagrees with your reading.",
+       "claimIds": [
+        "C03",
+        "C07"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "conrad-what-is-global-history",
+         "locator": "Global history survey: contribution, limits and disagreement"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "limits",
+     "title": "Honest limits",
+     "bullets": [
+      {
+       "text": "Ethics and allocation are declared up front. This unit teaches research design, not a region; its map schematises example evidence sites, not a territory, and two student-chosen cases cannot represent the regions, periods or peoples the wider course compressed into equal regional allocations and a largely post-1500 comparative set. Research on Indigenous, enslaved, colonised or living communities requires consent, protocol, restricted-knowledge respect and citation of community scholarship. No capstone question entitles extraction of sacred, private or dangerous material.",
+       "claimIds": [
+        "C07",
+        "C02"
+       ],
+       "synthesis": {
+        "justification": "Synthesis: ethics, allocation disclosure and map-schematic statements describe this course's design choices and constraints, not claims sourced to the methods literature."
+       }
+      },
+      {
+       "text": "Write for a reader who does not share your cases. Define terms, date every claim, cite every major assertion, and separate evidence, interpretation and speculation in prose. Assessment recombines the practice habits: steelmanning and concession feed historiography, answer and restraint feed question and argument, sources and limits feed source criticism, tone feeds accuracy and ethics, next step feeds comparative reasoning. Final weights are question, accuracy, source criticism and historiography at twenty percent each, comparative reasoning and organisation and citation at ten percent each. Revise structure before sentences, and check every citation against the source itself.",
+       "claimIds": [
+        "C06",
+        "C08"
+       ],
+       "synthesis": {
+        "justification": "Synthesis: assessment weights and their mapping from practice-prompt habits are this course's own rubric design, not a scheme taken from Maza or any cited methods text."
+       }
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "id": "x1-card-1",
+     "unitId": "x1",
+     "front": "What makes a topic into a comparative question?",
+     "back": "Mechanism, cases, period and possible answers: why resistance took different forms, not just slavery in two places.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "maza-thinking-about-history",
+       "locator": "Historical method survey chapters on makes topic comparative question mechanism cases"
+      }
+     ]
+    },
+    {
+     "id": "x1-card-2",
+     "unitId": "x1",
+     "front": "What are capstone source minimums?",
+     "back": "At least six scholarly sources, three primary or material sources, two identifiable interpretations.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "conrad-what-is-global-history",
+       "locator": "Global history survey chapters on capstone source minimums least six scholarly"
+      }
+     ]
+    },
+    {
+     "id": "x1-card-3",
+     "unitId": "x1",
+     "front": "What word count and assessment weights apply?",
+     "back": "2,500–3,500 words; question, accuracy, source criticism, historiography 20% each, comparison and organisation/citation 10% each.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "howell-prevenier-from-reliable-sources",
+       "locator": "Historical methods text chapters on word count assessment weights apply words"
+      }
+     ]
+    },
+    {
+     "id": "x1-card-4",
+     "unitId": "x1",
+     "front": "What belongs in a one-page design?",
+     "back": "Question, cases, criteria, period, scale, sources, rival interpretations and counter-evidence sought.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "bentley-oxford-handbook-of-world-history",
+       "locator": "World history handbook chapters on belongs one-page design question cases criteria"
+      }
+     ]
+    },
+    {
+     "id": "x1-card-5",
+     "unitId": "x1",
+     "front": "How are primary sources criticised?",
+     "back": "Provenance, creator, audience, language, translation, preservation and power relations.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "maza-thinking-about-history",
+       "locator": "Historical method survey chapters on primary sources criticised provenance creator audience"
+      }
+     ]
+    },
+    {
+     "id": "x1-card-6",
+     "unitId": "x1",
+     "front": "Why seek counter-evidence?",
+     "back": "Testing thesis against inconvenient evidence earns source-criticism credit and strengthens argument.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "conrad-what-is-global-history",
+       "locator": "Global history survey chapters on seek counter-evidence Testing thesis inconvenient evidence"
+      }
+     ]
+    },
+    {
+     "id": "x1-card-7",
+     "unitId": "x1",
+     "front": "What distinguishes comparison from juxtaposition?",
+     "back": "Explaining similarity and difference through mechanism, not parallel regional summaries.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "howell-prevenier-from-reliable-sources",
+       "locator": "Historical methods text chapters on distinguishes comparison juxtaposition explaining similarity difference"
+      }
+     ]
+    },
+    {
+     "id": "x1-card-8",
+     "unitId": "x1",
+     "front": "What ethics constrain capstone research?",
+     "back": "Consent, protocol, restricted knowledge, descendant scholarship and no extraction entitlement.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "bentley-oxford-handbook-of-world-history",
+       "locator": "World history handbook chapters on ethics constrain capstone research consent protocol"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "x1-quiz-1",
+     "unitId": "x1",
+     "question": "A strong comparative question specifies:",
+     "options": [
+      "Conclusion fixed before research begins",
+      "Every region across several centuries",
+      "Topic only, without mechanism, criteria or period",
+      "Regions, period, scale, criteria and possible answers"
+     ],
+     "correct": 3,
+     "explanation": "Design makes comparison answerable in 3,000 words.",
+     "claimIds": [
+      "C01",
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "maza-thinking-about-history",
+       "locator": "Historical method survey chapters on strong comparative question specifies design makes"
+      }
+     ]
+    },
+    {
+     "id": "x1-quiz-2",
+     "unitId": "x1",
+     "question": "Capstone minimum sources are:",
+     "options": [
+      "Textbooks, websites and reference works",
+      "Six scholarly, three primary or material, two interpretations",
+      "Primary sources without scholarship or historiography",
+      "Two scholarly and one primary source"
+     ],
+     "correct": 1,
+     "explanation": "Minimums structure dossier and historiography.",
+     "claimIds": [
+      "C02",
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "conrad-what-is-global-history",
+       "locator": "Global history survey chapters on Capstone minimum sources minimums structure dossier"
+      }
+     ]
+    },
+    {
+     "id": "x1-quiz-3",
+     "unitId": "x1",
+     "question": "Primary-source criticism requires:",
+     "options": [
+      "Treating objects and images as self-explanatory evidence",
+      "Quoting passages without provenance",
+      "Using written texts and documents only",
+      "Creator, audience, language, translation and power analysis"
+     ],
+     "correct": 3,
+     "explanation": "Howell and Prevenier: reliability is argued, not assumed.",
+     "claimIds": [
+      "C03",
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "howell-prevenier-from-reliable-sources",
+       "locator": "Historical methods text chapters on Primary-source criticism requires howell prevenier reliability"
+      }
+     ]
+    },
+    {
+     "id": "x1-quiz-4",
+     "unitId": "x1",
+     "question": "Historiography engagement means:",
+     "options": [
+      "Reconstructing rival interpretations fairly and adjudicating",
+      "Listing books before stating your view",
+      "Citing only scholars who already agree with you",
+      "Avoiding named scholars and schools"
+     ],
+     "correct": 0,
+     "explanation": "Disagreement must be identifiable and fairly stated.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "bentley-oxford-handbook-of-world-history",
+       "locator": "World history handbook chapters on Historiography engagement means disagreement must identifiable"
+      }
+     ]
+    },
+    {
+     "id": "x1-quiz-5",
+     "unitId": "x1",
+     "question": "Comparison differs from juxtaposition by:",
+     "options": [
+      "Using more comparative adjectives throughout the draft",
+      "Describing regions in parallel summaries",
+      "Choosing larger regions and periods",
+      "Explaining similarity and difference through mechanism"
+     ],
+     "correct": 3,
+     "explanation": "Criteria and mechanism produce comparative reasoning.",
+     "claimIds": [
+      "C05",
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "maza-thinking-about-history",
+       "locator": "Historical method survey chapters on Comparison differs juxtaposition criteria mechanism produce"
+      }
+     ]
+    },
+    {
+     "id": "x1-quiz-6",
+     "unitId": "x1",
+     "question": "A draft summarises two regions in parallel chapters and compares them only in the conclusion. The design fault is:",
+     "options": [
+      "Historiography was engaged fully before drafting began",
+      "Too many primary sources in the dossier",
+      "The regions chosen are too large to compare",
+      "Criteria and mechanism were never stated, so juxtaposition replaced comparison"
+     ],
+     "correct": 3,
+     "explanation": "Comparison must explain similarity and difference through stated criteria and mechanism throughout, not append resemblance at the end.",
+     "claimIds": [
+      "C06",
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "conrad-what-is-global-history",
+       "locator": "Global history survey chapters on draft summarises regions parallel chapters compares"
+      }
+     ]
+    }
+   ],
+   "prompts": [
+    {
+     "id": "x1-prompt-1",
+     "title": "Research design practice: proposal and design defence",
+     "kind": "evidence-argument",
+     "promptKind": "evidence-argument",
+     "difficulty": "Core",
+     "clarifying": [
+      "Why are these cases comparable, and where do they differ?",
+      "What evidence would change your expected conclusion?"
+     ],
+     "outline": [
+      "State puzzle and comparative question",
+      "Justify cases, period, scale and criteria",
+      "List dossier and scholarship with provenance",
+      "Reconstruct two rival interpretations fairly",
+      "Plan counter-evidence, ethics, timetable and revision"
+     ],
+     "scenario": "Draft a one-page capstone proposal: comparative question, two regions, period, criteria, six scholarly and three primary or material sources, two rival interpretations, counter-evidence plan and ethics. Defend feasibility in 3,000 words.",
+     "claimIds": [
+      "C01",
+      "C03",
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "conrad-what-is-global-history",
+       "locator": "Global history survey chapters on Research design practice proposal defence draft"
+      }
+     ],
+     "sources": [
+      {
+       "title": "Sarah Maza, Thinking About History (University of Chicago Press, 2017)",
+       "url": "https://press.uchicago.edu/ucp/books/book/chicago/T/bo17212779.html",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Sebastian Conrad, What Is Global History? (Princeton University Press, 2016)",
+       "url": "https://press.princeton.edu/books/paperback/9780691178196/what-is-global-history",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Martha Howell and Walter Prevenier, From Reliable Sources: An Introduction to Historical Methods (Cornell University Press, 2001)",
+       "url": "https://cornellpress.cornell.edu/book/9780801485602/from-reliable-sources/",
+       "kind": "textbook"
+      }
+     ],
+     "unitId": "x1",
+     "answerSections": [
+      {
+       "id": "steelman",
+       "label": "Strongest alternative reading",
+       "placeholder": "State the strongest alternative interpretation of the evidence fairly, and concede what it gets right…"
+      },
+      {
+       "id": "answer",
+       "label": "Evidence-based answer",
+       "placeholder": "Give your answer from the evidence, naming provenance and dating…"
+      },
+      {
+       "id": "limits",
+       "label": "Honest limits",
+       "placeholder": "Name what the evidence does not establish, where scholars disagree, and what would change your mind…"
+      },
+      {
+       "id": "tone",
+       "label": "Precision and next step",
+       "placeholder": "Distinguish observation from inference, avoid overclaiming, and name a concrete next source or test…"
+      }
+     ]
+    },
+    {
+     "id": "x1-prompt-2",
+     "title": "Research design practice: historiography and source dossier",
+     "kind": "evidence-argument",
+     "promptKind": "evidence-argument",
+     "difficulty": "Core",
+     "clarifying": [
+      "Who created the source, for whom, in what language?",
+      "What does the rival interpretation explain better than yours?"
+     ],
+     "outline": [
+      "Describe source provenance and preservation",
+      "Analyse creator, audience, translation and power",
+      "Reconstruct rival interpretation fairly",
+      "Test interpretation against dossier evidence",
+      "Revise thesis or design in response"
+     ],
+     "scenario": "Take your proposal's strongest primary source and strongest rival interpretation. Write a dossier entry criticising the source and a paragraph adjudicating the interpretation against it.",
+     "claimIds": [
+      "C03",
+      "C05",
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "howell-prevenier-from-reliable-sources",
+       "locator": "Historical methods text chapters on Research design practice historiography source dossier"
+      }
+     ],
+     "sources": [
+      {
+       "title": "Sarah Maza, Thinking About History (University of Chicago Press, 2017)",
+       "url": "https://press.uchicago.edu/ucp/books/book/chicago/T/bo17212779.html",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Sebastian Conrad, What Is Global History? (Princeton University Press, 2016)",
+       "url": "https://press.princeton.edu/books/paperback/9780691178196/what-is-global-history",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Martha Howell and Walter Prevenier, From Reliable Sources: An Introduction to Historical Methods (Cornell University Press, 2001)",
+       "url": "https://cornellpress.cornell.edu/book/9780801485602/from-reliable-sources/",
+       "kind": "textbook"
+      }
+     ],
+     "unitId": "x1",
+     "answerSections": [
+      {
+       "id": "steelman",
+       "label": "Strongest alternative reading",
+       "placeholder": "State the strongest alternative interpretation of the evidence fairly, and concede what it gets right…"
+      },
+      {
+       "id": "answer",
+       "label": "Evidence-based answer",
+       "placeholder": "Give your answer from the evidence, naming provenance and dating…"
+      },
+      {
+       "id": "limits",
+       "label": "Honest limits",
+       "placeholder": "Name what the evidence does not establish, where scholars disagree, and what would change your mind…"
+      },
+      {
+       "id": "tone",
+       "label": "Precision and next step",
+       "placeholder": "Distinguish observation from inference, avoid overclaiming, and name a concrete next source or test…"
+      }
+     ]
+    }
+   ],
+   "rubrics": [
+    {
+     "promptId": "x1-prompt-1",
+     "totalPoints": 100,
+     "modelAnswer": {
+      "answer": "Worked proposal: why did enslaved and Indigenous resistance take quilombo, maroon-community, form in seventeenth-century Bahia and litigation form in the colonial Andes? Cases are comparable as coerced-labour regimes under Iberian rule, different in labour form, plantation slavery against mita and tribute, and in legal access. Criteria: labour regime, terrain and flight options, courts and corporate status, repression. Dossier: Palmares campaign records, a kuraka petition to the Audiencia, and a quilombo treaty or census as material-textual sources, each with provenance and translation limits. Scholarship: Schwartz on colonial Bahia, Stern on Andean resistance, plus four further works on marronage and Andean law. Rival interpretations: terrain-and-demography explanations against legal-institutional explanations. Counter-evidence plan: seek Andean flight communities and Brazilian court petitions that would break the contrast. Ethics: cite Afro-Brazilian and Andean Indigenous scholarship; no restricted material. Feasible in 3,000 words because one mechanism, two bounded cases, nine sources.",
+      "limits": "Language and archive access limit cases that can be done well: Portuguese and Spanish sources in translation must be named as such, and Palmares records survive through the expeditions that destroyed it, so resistance is read through repressors' categories.",
+      "steelman": "Sceptics ask whether two regions can be compared without flattening context, and whether 3,000 words can carry Brazil and the Andes. A topic such as slavery in Brazil and the Andes would indeed become parallel summary; the proposal must show mechanism, bounded period and sources before drafting begins.",
+      "tone": "Name gaps, seek translations and community scholarship, narrow scope if needed, and state in the proposal what evidence would change the expected conclusion."
+     },
+     "sources": [
+      {
+       "title": "Sarah Maza, Thinking About History (University of Chicago Press, 2017)",
+       "url": "https://press.uchicago.edu/ucp/books/book/chicago/T/bo17212779.html",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Sebastian Conrad, What Is Global History? (Princeton University Press, 2016)",
+       "url": "https://press.princeton.edu/books/paperback/9780691178196/what-is-global-history",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Martha Howell and Walter Prevenier, From Reliable Sources: An Introduction to Historical Methods (Cornell University Press, 2001)",
+       "url": "https://cornellpress.cornell.edu/book/9780801485602/from-reliable-sources/",
+       "kind": "textbook"
+      }
+     ],
+     "criteria": [
+      {
+       "id": "x1-prompt-1-steelman",
+       "section": "steelman",
+       "criterion": "States sceptics' case fairly: two-region comparison risks flattening context and exceeding 3,000 words",
+       "points": 15,
+       "guidance": "Full marks: the alternative is stated as its own proponents would state it, with its best evidence named. Half: an alternative is mentioned but weakened or unattributed. None: only your own reading appears, or the alternative is a caricature."
+      },
+      {
+       "id": "x1-prompt-1-concession",
+       "section": "steelman",
+       "criterion": "Concedes language, archive access and translation limit feasible cases",
+       "points": 10,
+       "guidance": "Full marks: you name specifically what the other reading gets right and let it narrow your answer. Half: a general concession (\"both sides have a point\") with no specific. None: no concession, or concession immediately withdrawn."
+      },
+      {
+       "id": "x1-prompt-1-answer",
+       "section": "answer",
+       "criterion": "Proposal names question, two regions, period, criteria, six scholarly and three primary or material sources",
+       "points": 20,
+       "guidance": "Full marks: a direct answer to the set question, carried by named people, places, dates and mechanisms from this unit. Half: an answer is present but generic, or evidence is listed without being connected to the claim. None: process description (\"one must weigh evidence\") instead of an answer."
+      },
+      {
+       "id": "x1-prompt-1-sources",
+       "section": "answer",
+       "criterion": "Lists dossier with provenance, creator, audience, language and preservation for each source",
+       "points": 10,
+       "guidance": "Full marks: each load-bearing claim is tied to a named source whose provenance (who made it, when, for whom) you state. Half: sources are named but provenance or the claim-to-source link is missing. None: unattributed assertion, or a source cited for something it cannot show."
+      },
+      {
+       "id": "x1-prompt-1-limits",
+       "section": "limits",
+       "criterion": "Names counter-evidence sought and what would change the expected conclusion",
+       "points": 15,
+       "guidance": "Full marks: you name what the surviving evidence cannot establish here and where scholars actually disagree. Half: generic caution (\"evidence is incomplete\") with no specific gap. None: certainty throughout, or limits that contradict your own answer."
+      },
+      {
+       "id": "x1-prompt-1-no-overclaim",
+       "section": "limits",
+       "criterion": "Keeps originality modest: new comparison or revised mechanism, not unknown-continent discovery",
+       "points": 10,
+       "guidance": "Full marks: numbers carry ranges or methods, probability is not stated as fact, and silence is not treated as proof. Half: one overclaim that does not carry the argument. None: the conclusion depends on an exact figure, motive or intention the evidence cannot support."
+      },
+      {
+       "id": "x1-prompt-1-tone",
+       "section": "tone",
+       "criterion": "Addresses consent, restricted knowledge and descendant scholarship in research design",
+       "points": 10,
+       "guidance": "Full marks: past people, including opponents and descendant communities, are described precisely and without caricature or euphemism. Half: loaded shorthand appears but is corrected elsewhere. None: moral verdicts substitute for evidence, or violence is euphemised."
+      },
+      {
+       "id": "x1-prompt-1-next-step",
+       "section": "tone",
+       "criterion": "Gives six-week timetable from question to citation check within stated hours",
+       "points": 10,
+       "guidance": "Full marks: a concrete next source, comparison or test is named, with what result would change your answer. Half: a direction is named (\"more research\") without a test. None: no next step, or a step that could not change anything."
+      }
+     ]
+    },
+    {
+     "promptId": "x1-prompt-2",
+     "totalPoints": 100,
+     "modelAnswer": {
+      "answer": "Dossier entry: the Māori text of the Treaty of Waitangi, translated by missionaries Henry and Edward Williams under time pressure, signed at Waitangi and circulated for further signatures. Creator and audience: Crown officials needing cession, chiefs debating mana and authority in council recorded by settler clerks. The text grants kāwanatanga, governorship, and guarantees tino rangatiratanga, full authority, over lands, villages and treasures. Against the cession interpretation, that guarantee is not decorative: later confiscation and Native Land Court individualisation breached it, and the Waitangi Tribunal since 1975 investigates those breaches. The dossier therefore supports layered authority over simple cession, while conceding some chiefs understood real governing transfer. Thesis revised accordingly before drafting.",
+      "limits": "One source cannot settle a comparative argument alone: council minutes filter oratory, translation concepts lack exact equivalents, and iwi protocols and restricted knowledge govern citation.",
+      "steelman": "The strongest rival interpretation, that Waitangi's English text records a genuine cession of sovereignty chiefs understood and accepted, explains chiefs seeking Crown protection and trade, and the signatures of over five hundred rangatira in February 1840.",
+      "tone": "Expand the dossier across kinds and regions, cite iwi scholarship as legal authority, and reconstruct the rival interpretation fairly before adjudicating it."
+     },
+     "sources": [
+      {
+       "title": "Sarah Maza, Thinking About History (University of Chicago Press, 2017)",
+       "url": "https://press.uchicago.edu/ucp/books/book/chicago/T/bo17212779.html",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Sebastian Conrad, What Is Global History? (Princeton University Press, 2016)",
+       "url": "https://press.princeton.edu/books/paperback/9780691178196/what-is-global-history",
+       "kind": "academic-book"
+      },
+      {
+       "title": "Martha Howell and Walter Prevenier, From Reliable Sources: An Introduction to Historical Methods (Cornell University Press, 2001)",
+       "url": "https://cornellpress.cornell.edu/book/9780801485602/from-reliable-sources/",
+       "kind": "textbook"
+      }
+     ],
+     "criteria": [
+      {
+       "id": "x1-prompt-2-steelman",
+       "section": "steelman",
+       "criterion": "Reconstructs strongest rival interpretation fairly, in terms its defenders would accept",
+       "points": 15,
+       "guidance": "Full marks: the alternative is stated as its own proponents would state it, with its best evidence named. Half: an alternative is mentioned but weakened or unattributed. None: only your own reading appears, or the alternative is a caricature."
+      },
+      {
+       "id": "x1-prompt-2-concession",
+       "section": "steelman",
+       "criterion": "Concedes one source cannot settle a comparative argument alone",
+       "points": 10,
+       "guidance": "Full marks: you name specifically what the other reading gets right and let it narrow your answer. Half: a general concession (\"both sides have a point\") with no specific. None: no concession, or concession immediately withdrawn."
+      },
+      {
+       "id": "x1-prompt-2-answer",
+       "section": "answer",
+       "criterion": "Dossier entry criticises provenance, creator, audience, translation and power, then adjudicates the interpretation",
+       "points": 20,
+       "guidance": "Full marks: a direct answer to the set question, carried by named people, places, dates and mechanisms from this unit. Half: an answer is present but generic, or evidence is listed without being connected to the claim. None: process description (\"one must weigh evidence\") instead of an answer."
+      },
+      {
+       "id": "x1-prompt-2-sources",
+       "section": "answer",
+       "criterion": "States preservation, mediation and protocol limits on the chosen primary source",
+       "points": 10,
+       "guidance": "Full marks: each load-bearing claim is tied to a named source whose provenance (who made it, when, for whom) you state. Half: sources are named but provenance or the claim-to-source link is missing. None: unattributed assertion, or a source cited for something it cannot show."
+      },
+      {
+       "id": "x1-prompt-2-limits",
+       "section": "limits",
+       "criterion": "Names what the rival interpretation explains better than the current thesis",
+       "points": 15,
+       "guidance": "Full marks: you name what the surviving evidence cannot establish here and where scholars actually disagree. Half: generic caution (\"evidence is incomplete\") with no specific gap. None: certainty throughout, or limits that contradict your own answer."
+      },
+      {
+       "id": "x1-prompt-2-no-overclaim",
+       "section": "limits",
+       "criterion": "Revises thesis or design where dossier evidence contradicts expectation",
+       "points": 10,
+       "guidance": "Full marks: numbers carry ranges or methods, probability is not stated as fact, and silence is not treated as proof. Half: one overclaim that does not carry the argument. None: the conclusion depends on an exact figure, motive or intention the evidence cannot support."
+      },
+      {
+       "id": "x1-prompt-2-tone",
+       "section": "tone",
+       "criterion": "Cites descendant and community scholarship as authority, not decoration",
+       "points": 10,
+       "guidance": "Full marks: past people, including opponents and descendant communities, are described precisely and without caricature or euphemism. Half: loaded shorthand appears but is corrected elsewhere. None: moral verdicts substitute for evidence, or violence is euphemised."
+      },
+      {
+       "id": "x1-prompt-2-next-step",
+       "section": "tone",
+       "criterion": "Names the next source, comparison or test that could change the conclusion",
+       "points": 10,
+       "guidance": "Full marks: a concrete next source, comparison or test is named, with what result would change your answer. Half: a direction is named (\"more research\") without a test. None: no next step, or a step that could not change anything."
+      }
+     ]
+    }
+   ],
+   "coverage": [
+    {
+     "claimId": "C01",
+     "claim": "A comparative question specifies regions, period, scale and explicit criteria.",
+     "cardIds": [
+      "x1-card-1"
+     ],
+     "quizIds": [
+      "x1-quiz-1",
+      "x1-quiz-6"
+     ],
+     "promptIds": [
+      "x1-prompt-1"
+     ]
+    },
+    {
+     "claimId": "C02",
+     "claim": "Capstone requires 2,500–3,500 words, six scholarly and three primary or material sources.",
+     "cardIds": [
+      "x1-card-2"
+     ],
+     "quizIds": [
+      "x1-quiz-2"
+     ],
+     "promptIds": []
+    },
+    {
+     "claimId": "C03",
+     "claim": "At least two identifiable interpretations must be engaged, not merely cited.",
+     "cardIds": [],
+     "quizIds": [
+      "x1-quiz-3",
+      "x1-quiz-4"
+     ],
+     "promptIds": [
+      "x1-prompt-1",
+      "x1-prompt-2"
+     ]
+    },
+    {
+     "claimId": "C04",
+     "claim": "Primary or material sources require provenance, power and limits criticism.",
+     "cardIds": [
+      "x1-card-4",
+      "x1-card-5"
+     ],
+     "quizIds": [
+      "x1-quiz-1"
+     ],
+     "promptIds": []
+    },
+    {
+     "claimId": "C05",
+     "claim": "Comparison must explain similarity and difference, not juxtapose summaries.",
+     "cardIds": [
+      "x1-card-7"
+     ],
+     "quizIds": [
+      "x1-quiz-2",
+      "x1-quiz-5"
+     ],
+     "promptIds": [
+      "x1-prompt-2"
+     ]
+    },
+    {
+     "claimId": "C06",
+     "claim": "Assessment weights question, accuracy, source criticism and historiography at 20% each.",
+     "cardIds": [
+      "x1-card-3",
+      "x1-card-6"
+     ],
+     "quizIds": [
+      "x1-quiz-3",
+      "x1-quiz-6"
+     ],
+     "promptIds": []
+    },
+    {
+     "claimId": "C07",
+     "claim": "Ethics, descendant communities and restricted knowledge constrain research design.",
+     "cardIds": [
+      "x1-card-8"
+     ],
+     "quizIds": [],
+     "promptIds": []
+    },
+    {
+     "claimId": "C08",
+     "claim": "Revision against counter-evidence and feedback is part of historical argument.",
+     "cardIds": [],
+     "quizIds": [
+      "x1-quiz-5"
+     ],
+     "promptIds": [
+      "x1-prompt-1",
+      "x1-prompt-2"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "Sarah Maza, Thinking About History (University of Chicago Press, 2017)",
+     "url": "https://press.uchicago.edu/ucp/books/book/chicago/T/bo17212779.html",
+     "kind": "academic-book",
+     "note": "Historical questions, historiography and argument.",
+     "sourceId": "maza-thinking-about-history"
+    },
+    {
+     "title": "Sebastian Conrad, What Is Global History? (Princeton University Press, 2016)",
+     "url": "https://press.princeton.edu/books/paperback/9780691178196/what-is-global-history",
+     "kind": "academic-book",
+     "note": "Global comparison, connection and context.",
+     "sourceId": "conrad-what-is-global-history"
+    },
+    {
+     "title": "Martha Howell and Walter Prevenier, From Reliable Sources: An Introduction to Historical Methods (Cornell University Press, 2001)",
+     "url": "https://cornellpress.cornell.edu/book/9780801485602/from-reliable-sources/",
+     "kind": "textbook",
+     "note": "Primary-source criticism and reliability.",
+     "sourceId": "howell-prevenier-from-reliable-sources"
+    },
+    {
+     "title": "Jerry H. Bentley, ed., The Oxford Handbook of World History (Oxford University Press, 2011)",
+     "url": "https://academic.oup.com/edited-volume/34513",
+     "kind": "academic-book",
+     "note": "World-historical framing across regions.",
+     "sourceId": "bentley-oxford-handbook-of-world-history"
+    }
+   ],
+   "map": {
+    "title": "Example evidence sites for case choice",
+    "dateLabel": "Student-chosen period",
+    "caveat": "Schematic examples only; capstone map in the submitted work must show the student's own cases, routes and uncertainty, not copy these points.",
+    "places": [
+     {
+      "name": "Cuzco, Peru",
+      "note": "Andean archives, archaeology, quipu evidence",
+      "certainty": "attested"
+     },
+     {
+      "name": "Timbuktu, Mali",
+      "note": "Manuscripts, trade and scholarship",
+      "certainty": "attested"
+     },
+     {
+      "name": "Malacca",
+      "note": "Port, treaty and merchant records",
+      "certainty": "attested"
+     },
+     {
+      "name": "Cahokia, Illinois",
+      "note": "Mounds, burials, settlement archaeology",
+      "certainty": "attested"
+     },
+     {
+      "name": "Waitangi, Aotearoa",
+      "note": "Bilingual treaty texts and tribunal records",
+      "certainty": "attested"
+     }
+    ],
+    "routes": [],
+    "sourceRefs": [
+     {
+      "sourceId": "maza-thinking-about-history",
+      "locator": "Historical method survey chapters on Example evidence sites case choice"
+     }
+    ]
+   },
+   "timeline": [
+    {
+     "dateLabel": "Week 1",
+     "label": "Question and bibliography",
+     "note": "Puzzle, cases, criteria drafted"
+    },
+    {
+     "dateLabel": "Week 2",
+     "label": "Primary dossier",
+     "note": "Provenance and criticism recorded"
+    },
+    {
+     "dateLabel": "Week 3",
+     "label": "Historiography",
+     "note": "Two rival interpretations reconstructed"
+    },
+    {
+     "dateLabel": "Week 4",
+     "label": "Outline and draft",
+     "note": "Comparative argument structured"
+    },
+    {
+     "dateLabel": "Week 5",
+     "label": "Revision",
+     "note": "Counter-evidence and feedback addressed"
+    },
+    {
+     "dateLabel": "Week 6",
+     "label": "Citation check and submission",
+     "note": "2,500–3,500 words, sources verified"
+    }
+   ]
+  }
+ ]
+}
