@@ -530,6 +530,11 @@ export const SECTION_04_UNITS: ArtUnit[] = [
     "Slide: detail view for Sasanian Iran and the east — Silver plates with hunting kings circulated as court gifts; findspots far from Iran show movement, not necessarily direct political control.",
     "Slide: section title Reading evidence honestly — frame the question this section answers.",
     "Slide: Marble sarcophagus front carved with small biblical scenes in two registers — Dating often rests on inscriptions, coins in sealed layers, or building phases; style-only dates are weaker and should be labelled as such.",
+    "Slide: Marble sarcophagus front with small biblical scenes in two registers — reading material, function, viewing, then carving in order shows what points to the patron",
+    "Slide: Diagram linking one motif to three settings — a shepherd's meaning cannot be carried from one place to another without checking context",
+    "Slide: Synagogue zodiac floor beside the silver hunting plate — two literal readings fail for the same reason",
+    "Slide: Silver plate with a mounted hunting king — building the written analysis from identification through comparison to uncertainty",
+    "Slide: Diagram of claims matched to evidence — broad interpretations and single dates need different kinds of checking",
     "Slide: comparison table — mechanism, material, patron, and uncertainty side by side."
    ],
    "deepScript": [
@@ -771,6 +776,102 @@ export const SECTION_04_UNITS: ArtUnit[] = [
       "Date: range and basis"
      ],
      "sourceRefs": [
+      {
+       "source": "hoffman-2007",
+       "locator": "reading evidence honestly"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Marble sarcophagus front with small biblical scenes in two registers — reading material, function, viewing, then carving in order shows what points to the patron",
+     "narration": "Stand in front of the marble sarcophagus, with its small biblical scenes running in two registers, and work through it in order. Marble signals cost, so this family had access that many did not. Next comes the object's job. It is a stone coffin, made to hold the dead and to be seen where relatives gathered to remember them. Now your eyes can move along the rows. Each scene is small, so a viewer had to come close, perhaps in dim light, and return more than once. Only then ask about the carving itself. If the figures look like those on a Roman work with quite different subjects, that tells you about a shared workshop. The new stories are what point toward the patron.",
+     "slideTitle": "Reading a sarcophagus in order",
+     "slideBullets": [
+      "Marble points to cost and family access",
+      "Small scenes reward close, repeated viewing",
+      "Subjects, more than carving style, suggest the patron"
+     ],
+     "sourceRefs": [
+      {
+       "source": "elsner-2018",
+       "locator": "burial and memory"
+      },
+      {
+       "source": "hoffman-2007",
+       "locator": "a shared visual language, different claims"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Diagram linking one motif to three settings — a shepherd's meaning cannot be carried from one place to another without checking context",
+     "narration": "The diagram linking one motif to three settings describes a habit you can practise with the shepherd. Picture a shepherd in a tomb. There, among grieving families, it belongs to the work of remembering the dead. Put a very similar shepherd somewhere else, and you cannot simply carry that reading across. The outline has stayed the same while the audience, the occasion, and the neighbouring scenes may have changed. A common mistake is to spot the figure, announce a religion, and stop. Try the reverse order. List what surrounds it, look for an inscription, note where it was found, and only then propose a meaning. If those clues are missing, say that the motif could hold more than one layer and leave the question open.",
+     "slideTitle": "One shepherd, several possible meanings",
+     "slideBullets": [
+      "Same outline, different audience and occasion",
+      "Check neighbours, inscription, and findspot first",
+      "Leave layered motifs open when clues fail"
+     ],
+     "sourceRefs": [
+      {
+       "source": "elsner-2018",
+       "locator": "burial and memory"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Synagogue zodiac floor beside the silver hunting plate — two literal readings fail for the same reason",
+     "narration": "Two tempting shortcuts are worth refusing. The first sees a zodiac wheel on a synagogue floor and decides the community must have borrowed its beliefs along with the design. The second sees a mounted king chasing animals and takes it as a report of one afternoon's sport. Both treat a picture as if it explained itself. At Beth Alpha the wheel sits with the binding of Isaac and a Torah-shrine panel, so any reading has to account for all three, and scholars still disagree about how worshippers took them together. The plate was court silver. Its hunter is an argument about who stands at the centre of power.",
+     "slideTitle": "Two shortcuts: zodiac and hunt",
+     "slideBullets": [
+      "A borrowed design does not prove borrowed belief",
+      "Beth Alpha's panels must be read together",
+      "The royal hunt asserts power, not an event"
+     ],
+     "sourceRefs": [
+      {
+       "source": "elsner-2018",
+       "locator": "synagogue, church, and public image"
+      },
+      {
+       "source": "hoffman-2007",
+       "locator": "sasanian iran and the east"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Silver plate with a mounted hunting king — building the written analysis from identification through comparison to uncertainty",
+     "narration": "Suppose you pick the Sasanian plate for the writing task. Open by saying what it is and how you know its date; if you only have style, call the date approximate. Give the material, silver, and the setting, a court where such pieces could be given as gifts. Your audience is then the recipient and those around the court, stated as likely rather than certain. For the claim, write about royal power. For comparison, set it beside a donor portrait in a church mosaic: both display status, but to different viewers and with different hopes. Note the provenance, or say plainly that none is recorded. End on what remains unsettled. A findspot far from Iran cannot by itself show that the king ruled there.",
+     "slideTitle": "Writing up the hunting plate",
+     "slideBullets": [
+      "State the date basis, including any weakness",
+      "Compare status display with a donor portrait",
+      "A distant findspot does not prove rule"
+     ],
+     "sourceRefs": [
+      {
+       "source": "met-heilbrunn",
+       "locator": "sasanian iran and the east"
+      },
+      {
+       "source": "hoffman-2007",
+       "locator": "reading evidence honestly"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Diagram of claims matched to evidence — broad interpretations and single dates need different kinds of checking",
+     "narration": "Claims in this unit come with different kinds of support, so test them differently. Elsner's argument that change was adaptation rather than decline is an interpretation. To check it, you would look for Roman habits such as portrait, triumph, or banquet being kept and edited in later work. A mismatch would be a case where the older habit simply vanished. Hoffman's anthology supports a wider framing of competing traditions, but a broad framing cannot date one particular mosaic. For that you need an inscription, a coin in a sealed layer, or a building phase. Even then, repainting can mislead you about original colour.",
+     "slideTitle": "Matching claims to their proof",
+     "slideBullets": [
+      "Test adaptation by tracing kept Roman habits",
+      "Broad framing cannot date a single mosaic",
+      "Repainting can mislead about original colour"
+     ],
+     "sourceRefs": [
+      {
+       "source": "elsner-2018",
+       "locator": "a shared visual language, different claims"
+      },
       {
        "source": "hoffman-2007",
        "locator": "reading evidence honestly"
@@ -1497,6 +1598,11 @@ export const SECTION_04_UNITS: ArtUnit[] = [
     "Slide: detail view for Manuscripts, enamel, and metalwork — Cloisonné enamel, coloured glass paste in metal cells, made small images of jewel-like intensity for reliquaries and icons.",
     "Slide: section title Rus', Balkan, and wider Orthodox worlds — frame the question this section answers.",
     "Slide: Painted icon with gold background and frontal holy figures meeting the viewer's gaze — Kyivan Rus' and Balkan churches adapted Byzantine programmes to local materials, saints, languages, and patrons.",
+    "Slide: Painted icon with gold background and frontal figures — gaze, gold, and wear read in turn, with caution about damage",
+    "Slide: Church cross-section with dome, apse, and wall zones — the eye travels downward through a hierarchy that surrounds the viewer",
+    "Slide: Timeline from eighth-century disputes to 843 — the quarrel concerned permitted devotion, and its record is lopsided",
+    "Slide: Two columns pairing icon and church interior — presence as the single thread compared point by point",
+    "Slide: Mosaic interior beside a fresco interior — testing a claim of decline against local evidence",
     "Slide: comparison table — mechanism, material, patron, and uncertainty side by side."
    ],
    "deepScript": [
@@ -1554,21 +1660,17 @@ export const SECTION_04_UNITS: ArtUnit[] = [
     },
     {
      "beat": "Slide: section title Iconoclasm and restoration — frame the question this section answers.",
-     "narration": "The restoration of icons in 843 was commemorated liturgically as the Triumph of Orthodoxy. Cormack stresses that Byzantine art must be read through use and belief, not only through style sequences. In a domed church, Christ the ruler of all might fill the dome, Mary and the child curve into the apse, and feast scenes run around the walls. When a term comes from a later period, flag it. Later vocabulary can organise comparison, but it must not be mistaken for the makers' own categories. Ask of every image here: where was it touched, kissed, carried, or hidden, and who had the power to permit or forbid it?",
+     "narration": "The restoration of icons in 843 was commemorated liturgically as the Triumph of Orthodoxy. Donor and imperial portraits inside programmes tied earthly rule to heavenly order. After icons were restored in 843, their defence shaped Orthodox practice in the Balkans, Rus' lands, and beyond. Translation is visible in substitutions: a motif kept but rendered in local stone, fibre, or pigment has already been reinterpreted. Cost, materials, and local skill differ; adaptation can be deliberate and accomplished. Many icons meet your gaze directly, because the image was meant to mediate a relationship, not to tell a story at a distance.",
      "slideTitle": "Iconoclasm and restoration",
      "slideBullets": [
-      "The restoration of icons in 843 was commemorated liturgically as the Triumph of Orthodoxy",
-      "Mosaic programmes organise heaven by building zone",
+      "Hagia Sophia and later churches were repeatedly redecorated; a single photograph can merge phases…",
+      "Manuscript images join reading and devotion",
       "Interpretation: attributed, contested"
      ],
      "sourceRefs": [
       {
-       "source": "cormack-2018",
-       "locator": "iconoclasm and restoration"
-      },
-      {
        "source": "hoffman-2007",
-       "locator": "iconoclasm and restoration"
+       "locator": "mosaic programmes and architecture"
       }
      ]
     },
@@ -1606,17 +1708,21 @@ export const SECTION_04_UNITS: ArtUnit[] = [
     },
     {
      "beat": "Slide: section title Mosaic programmes and architecture — frame the question this section answers.",
-     "narration": "Hagia Sophia and later churches were repeatedly redecorated; a single photograph can merge phases centuries apart. Donor and imperial portraits inside programmes tied earthly rule to heavenly order. After icons were restored in 843, their defence shaped Orthodox practice in the Balkans, Rus' lands, and beyond. Translation is visible in substitutions: a motif kept but rendered in local stone, fibre, or pigment has already been reinterpreted. Cost, materials, and local skill differ; adaptation can be deliberate and accomplished. Many icons meet your gaze directly, because the image was meant to mediate a relationship, not to tell a story at a distance.",
+     "narration": "Hagia Sophia and later churches were repeatedly redecorated; a single photograph can merge phases centuries apart. Cormack stresses that Byzantine art must be read through use and belief, not only through style sequences. In a domed church, Christ the ruler of all might fill the dome, Mary and the child curve into the apse, and feast scenes run around the walls. When a term comes from a later period, flag it. Later vocabulary can organise comparison, but it must not be mistaken for the makers' own categories. Ask of every image here: where was it touched, kissed, carried, or hidden, and who had the power to permit or forbid it?",
      "slideTitle": "Mosaic programmes and architecture",
      "slideBullets": [
-      "Hagia Sophia and later churches were repeatedly redecorated; a single photograph can merge phases…",
-      "Manuscript images join reading and devotion",
+      "The restoration of icons in 843 was commemorated liturgically as the Triumph of Orthodoxy",
+      "Mosaic programmes organise heaven by building zone",
       "Exchange: route and mechanism"
      ],
      "sourceRefs": [
       {
+       "source": "cormack-2018",
+       "locator": "iconoclasm and restoration"
+      },
+      {
        "source": "hoffman-2007",
-       "locator": "mosaic programmes and architecture"
+       "locator": "iconoclasm and restoration"
       }
      ]
     },
@@ -1738,6 +1844,102 @@ export const SECTION_04_UNITS: ArtUnit[] = [
       "Date: range and basis"
      ],
      "sourceRefs": [
+      {
+       "source": "hoffman-2007",
+       "locator": "rus', balkan, and wider orthodox worlds"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Painted icon with gold background and frontal figures — gaze, gold, and wear read in turn, with caution about damage",
+     "narration": "Give the painted icon a slow second pass, as a worshipper's object rather than a picture on a wall. Start where the gaze meets yours. Because the figures face forward, you are addressed directly instead of watching an event unfold. Then let the gold register. It offers no room, no horizon, no weather, so nothing pulls you away into a distant place. Now turn to the surface itself. An icon could be kissed, censed, set on a stand, or carried in procession, and wear may record some of that handling. Be careful here. A worn patch is a clue about use, but you would want to rule out other damage, or later repainting, before building a story on it.",
+     "slideTitle": "From gaze to worn surface",
+     "slideBullets": [
+      "Forward-facing figures address the viewer directly",
+      "Gold removes any sense of distant place",
+      "Wear suggests use, once other causes are excluded"
+     ],
+     "sourceRefs": [
+      {
+       "source": "cormack-2018",
+       "locator": "icon, presence, and prayer"
+      },
+      {
+       "source": "met-heilbrunn",
+       "locator": "icon, presence, and prayer"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Church cross-section with dome, apse, and wall zones — the eye travels downward through a hierarchy that surrounds the viewer",
+     "narration": "Inside the domed church, your neck does some of the work. Look up first to Christ Pantokrator in the dome, ruler of all. Lower your eyes to the curve of the apse, where Mary and the child may appear. Then follow the walls, where feast scenes and saints come down toward your own level. An icon can be lifted and brought to you; this arrangement surrounds you, and you move within it. The mosaic cubes add another effect. Set at different angles, they catch light unevenly, so the gold seems to change as you walk. Remember that the cross-section diagram is a typical scheme. A particular church may depart from it, and may hold work from several periods.",
+     "slideTitle": "Walking the programme from dome down",
+     "slideBullets": [
+      "Eye travels from dome to apse to walls",
+      "Angled tesserae shift as the viewer moves",
+      "Typical schemes differ from particular churches"
+     ],
+     "sourceRefs": [
+      {
+       "source": "cormack-2018",
+       "locator": "mosaic programmes and architecture"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Timeline from eighth-century disputes to 843 — the quarrel concerned permitted devotion, and its record is lopsided",
+     "narration": "It is easy to retell the quarrel over icons as art lovers against art haters. That misses what was at stake. Defenders argued from the Incarnation: since Christ had become visible flesh, Christ could be shown. They also separated veneration from worship, holding that honour given to an image passed to the person depicted. So the dispute concerned what a person was doing when they kissed a painted face, and whether that was permitted. Be wary, too, of a neat account of the destruction. The record is uneven, and much of it was written by the winning side. The liturgical commemoration, the Triumph of Orthodoxy, tells you how 843 was remembered, which is not the same as a balanced report.",
+     "slideTitle": "What the icon quarrel was about",
+     "slideBullets": [
+      "The issue was devotion, not taste in art",
+      "Incarnation and veneration grounded the defence",
+      "Victors shaped much of the surviving record"
+     ],
+     "sourceRefs": [
+      {
+       "source": "cormack-2018",
+       "locator": "iconoclasm and restoration"
+      },
+      {
+       "source": "hoffman-2007",
+       "locator": "iconoclasm and restoration"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Two columns pairing icon and church interior — presence as the single thread compared point by point",
+     "narration": "For the comparison task, choose one icon and one church, then let presence be the thread through both. With the icon, presence comes face to face: gaze, gold, a size that allows handling, and acts such as kissing or carrying. With the church, it comes from position and scale, holy figures set above and around a gathered congregation. Avoid writing two separate descriptions side by side. Pair them point by point, so each sentence about one answers the other. Bring in the restoration of 843 only if it helps explain why such images could be venerated. Finish by saying how a sacred image should be treated, and what you still do not know.",
+     "slideTitle": "Pairing icon and church on paper",
+     "slideBullets": [
+      "Make presence the thread linking both works",
+      "Compare point by point, not in blocks",
+      "Close with protocol and an open question"
+     ],
+     "sourceRefs": [
+      {
+       "source": "cormack-2018",
+       "locator": "byzantium and orthodox worlds: icon, mosaic, manuscript"
+      },
+      {
+       "source": "met-heilbrunn",
+       "locator": "mosaic programmes and architecture"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Mosaic interior beside a fresco interior — testing a claim of decline against local evidence",
+     "narration": "Suppose someone says a Balkan fresco is a weaker version of a Byzantine mosaic. How would you test that? Set the two programmes side by side and ask which saints, languages, materials and patrons changed. Cormack's insistence on use and belief suggests asking what each interior did for the people praying in it, not which sits closer to a style sequence. A general account of adaptation can support the approach, but it cannot tell you why one painter chose fresco. Only evidence about that building, its materials, its patrons or its date, could do that.",
+     "slideTitle": "Is fresco a lesser mosaic?",
+     "slideBullets": [
+      "Ask what changed: saints, language, materials, patrons",
+      "Judge interiors by use and belief",
+      "General accounts cannot explain one painter's choice"
+     ],
+     "sourceRefs": [
+      {
+       "source": "cormack-2018",
+       "locator": "rus', balkan, and wider orthodox worlds"
+      },
       {
        "source": "hoffman-2007",
        "locator": "rus', balkan, and wider orthodox worlds"
@@ -2071,7 +2273,7 @@ export const SECTION_04_UNITS: ArtUnit[] = [
       ]
      },
      {
-      "text": "Ettinghausen and Grabar's survey periodisation by dynasty and region resists treating seven centuries as one style.",
+      "text": "Ettinghausen and Grabar's survey periodisation by dynasty and region resists treating these centuries as one style.",
       "sourceRefs": [
        {
         "source": "ettinghausen-grabar-2001",
@@ -2465,6 +2667,11 @@ export const SECTION_04_UNITS: ArtUnit[] = [
     "Slide: detail view for Ceramics, glass, textiles, and trade — Glass, carved rock crystal, ivory, and silk textiles signalled court wealth and long-distance exchange.",
     "Slide: section title Terms and evidence — frame the question this section answers.",
     "Slide: Manuscript folio with large formal Arabic calligraphy and verse markers — Islamic art is a scholarly umbrella for arts of Muslim-majority or Muslim-ruled societies, including works by and for non-Muslims.",
+    "Slide: Qur'an folio with large formal script and verse markers — read the page in layers, from letters to support.",
+    "Slide: Mosque surface beside a figured object — restraint from figures depends on setting, and pattern alone does not identify one.",
+    "Slide: Lusterware bowl with metallic sheen and painted inscription — the glaze names a technique, while other clues separate making from use.",
+    "Slide: Worksheet ordered as facts, surface, effect, parallel, limits — build the written answer in that sequence.",
+    "Slide: Claim of one style set against divisions by dynasty and region — a survey's periodisation can question the claim but cannot place a single object.",
     "Slide: comparison table — mechanism, material, patron, and uncertainty side by side."
    ],
    "deepScript": [
@@ -2574,7 +2781,7 @@ export const SECTION_04_UNITS: ArtUnit[] = [
     },
     {
      "beat": "Slide: section title Pattern, geometry, and figural art — frame the question this section answers.",
-     "narration": "Ettinghausen and Grabar's survey periodisation by dynasty and region resists treating seven centuries as one style. Motifs travelled with makers and goods, then changed under local taste and technique. Geometry, plant scrolls, and repeating stars can cover architecture and objects without depicting living beings. Movement is not the same as influence. An imported object can be copied, misunderstood, treasured as exotic, or put to a use its makers never intended. Arts of Muslim-ruled or Muslim-majority societies, including works by and for non-Muslims. For each work, name the city, court or community, date, and use before you name a style. Regions, dynasties, materials, and settings differed from Iberia to Central Asia.",
+     "narration": "Ettinghausen and Grabar's survey periodisation by dynasty and region resists treating these centuries as one style. Motifs travelled with makers and goods, then changed under local taste and technique. Geometry, plant scrolls, and repeating stars can cover architecture and objects without depicting living beings. Movement is not the same as influence. An imported object can be copied, misunderstood, treasured as exotic, or put to a use its makers never intended. Arts of Muslim-ruled or Muslim-majority societies, including works by and for non-Muslims. For each work, name the city, court or community, date, and use before you name a style. Regions, dynasties, materials, and settings differed from Iberia to Central Asia.",
      "slideTitle": "Pattern, geometry, and figural art",
      "slideBullets": [
       "Ettinghausen and Grabar's survey periodisation by dynasty and region resists treating seven centuries as…",
@@ -2606,7 +2813,7 @@ export const SECTION_04_UNITS: ArtUnit[] = [
     },
     {
      "beat": "Slide: detail view for Pattern, geometry, and figural art — Figural imagery flourished in palace painting, metalwork, ivory, and ceramics; aniconic practice was context-specific.",
-     "narration": "The difference is about setting and use, not a universal ban. Figural imagery flourished in palace painting, metalwork, ivory, and ceramics; aniconic practice was context-specific. Ettinghausen and Grabar's survey periodisation by dynasty and region resists treating seven centuries as one style. Treat damage as evidence with its own date. Breakage, reuse, and later repair belong to the object's biography, not simply to its loss. Regions, dynasties, materials, and settings differed from Iberia to Central Asia. From the seventh century, Muslim-ruled cities stretched from Iberia to Central Asia. In mosques and Qur'an manuscripts; palaces and objects often show people and animals.",
+     "narration": "The difference is about setting and use, not a universal ban. Figural imagery flourished in palace painting, metalwork, ivory, and ceramics; aniconic practice was context-specific. Ettinghausen and Grabar's survey periodisation by dynasty and region resists treating these centuries as one style. Treat damage as evidence with its own date. Breakage, reuse, and later repair belong to the object's biography, not simply to its loss. Regions, dynasties, materials, and settings differed from Iberia to Central Asia. From the seventh century, Muslim-ruled cities stretched from Iberia to Central Asia. In mosques and Qur'an manuscripts; palaces and objects often show people and animals.",
      "slideTitle": "Pattern, geometry, and figural art",
      "slideBullets": [
       "Figural imagery flourished in palace painting, metalwork, ivory, and ceramics; aniconic practice was…",
@@ -2713,6 +2920,106 @@ export const SECTION_04_UNITS: ArtUnit[] = [
      ]
     },
     {
+     "beat": "Slide: Qur'an folio with large formal script and verse markers — read the page in layers, from letters to support.",
+     "narration": "Stay with a Qur'an folio and read it in layers. Begin with the letters themselves, large and formal, and notice how much room they are given. Next, find the verse markers. They organise reading, and they also punctuate the design, so a practical device and a visual one sit in the same spot. Then ask about the support. Early folios are on parchment and later ones on paper, so the material is a clue about date, though only a broad one. Finally, resist the urge to trim the page into a handsome fragment. Once the text is cut, you are judging a different object.",
+     "slideTitle": "Reading one folio in layers",
+     "slideBullets": [
+      "Large letters, given generous room",
+      "Verse markers guide reading and design",
+      "Parchment or paper: a broad date clue"
+     ],
+     "sourceRefs": [
+      {
+       "source": "ettinghausen-grabar-2001",
+       "locator": "calligraphy as image and authority"
+      },
+      {
+       "source": "met-heilbrunn",
+       "locator": "calligraphy as image and authority"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Mosque surface beside a figured object — restraint from figures depends on setting, and pattern alone does not identify one.",
+     "narration": "Here is a mistake that is easy to make. A student learns that mosques and Qur'an manuscripts hold back from depicting living beings, then assumes every object from a Muslim-ruled city must do the same. Palace painting, metalwork, ivory, and ceramics all carried figures. So a box with a person or an animal on it is no exception to explain away. It belongs to a different setting. The better question is who used the thing, and where. The reverse error matters too. An absence of figures does not by itself prove a religious purpose, because geometry and plant scrolls reach ceramic rims as well as mosque domes.",
+     "slideTitle": "Two opposite errors about figures",
+     "slideBullets": [
+      "Mosque restraint is not a universal rule",
+      "Palace arts and objects often carry figures",
+      "Pattern alone does not prove religious use"
+     ],
+     "sourceRefs": [
+      {
+       "source": "grove-islamic-2009",
+       "locator": "pattern, geometry, and figural art"
+      },
+      {
+       "source": "ettinghausen-grabar-2001",
+       "locator": "pattern, geometry, and figural art"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Lusterware bowl with metallic sheen and painted inscription — the glaze names a technique, while other clues separate making from use.",
+     "narration": "Consider a glazed bowl with a metallic sheen and a painted inscription. It is tempting to say Iraq at once, since that is where the technique developed. Yet lusterware was imitated and transformed in Egypt and Iberia, among other places, so the sheen identifies a method, not a birthplace. Look for the clues that separate making from use: a workshop mark, an inscription, a findspot. A findspot tells you where the bowl ended up. A mark or inscription may point back toward who made it or who it was for. A bowl can be made in one city and used in another.",
+     "slideTitle": "What a metallic sheen cannot tell you",
+     "slideBullets": [
+      "Lusterware technique spread well beyond Iraq",
+      "Findspot shows where an object ended up",
+      "Marks and inscriptions may point to origins"
+     ],
+     "sourceRefs": [
+      {
+       "source": "met-heilbrunn",
+       "locator": "ceramics, glass, textiles, and trade"
+      },
+      {
+       "source": "grove-islamic-2009",
+       "locator": "ceramics, glass, textiles, and trade"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Worksheet ordered as facts, surface, effect, parallel, limits — build the written answer in that sequence.",
+     "narration": "For the written task, choose one object and keep it in front of you for the whole three hundred words. Spend your first sentences on city, date, setting, and audience. State any gap openly. Then describe the surface before interpreting it. Does the script run around a rim, fill a page, or mark a wall? Does the pattern still hold together from a distance, and what appears only up close? Only then explain what those choices do for that audience. Add one regional parallel, and say what differs as well as what matches. End with the limits. If your object carries sacred text, treat it whole and with respect.",
+     "slideTitle": "Building your 300-word object study",
+     "slideBullets": [
+      "Open with city, date, setting, and audience",
+      "Describe the surface before interpreting it",
+      "Close with a parallel and clear limits"
+     ],
+     "sourceRefs": [
+      {
+       "source": "met-heilbrunn",
+       "locator": "islamic worlds i: calligraphy, geometry, and the early city (to c. 1000)"
+      },
+      {
+       "source": "grove-islamic-2009",
+       "locator": "calligraphy as image and authority"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Claim of one style set against divisions by dynasty and region — a survey's periodisation can question the claim but cannot place a single object.",
+     "narration": "Suppose you read that early Islamic art is one style spreading outward from a single centre. How would you check it? Ettinghausen and Grabar organise their survey by dynasty and region, so go to their treatment of terms and evidence and see how the divisions are drawn. A periodisation like that can show you that scholars separate these settings. It cannot prove that any particular bowl or mosque belongs where a label puts it. For that, you need the object's own city, patron, and date. Remember also what survives: excavated fragments, standing buildings, and manuscripts, all unevenly. A mismatch would be a sweeping claim resting on one well-preserved example.",
+     "slideTitle": "Putting a one-style claim on trial",
+     "slideBullets": [
+      "Survey divisions follow dynasty and region",
+      "A label cannot place a particular object",
+      "Uneven survival weakens sweeping claims"
+     ],
+     "sourceRefs": [
+      {
+       "source": "ettinghausen-grabar-2001",
+       "locator": "terms and evidence"
+      },
+      {
+       "source": "grove-islamic-2009",
+       "locator": "terms and evidence"
+      }
+     ]
+    },
+    {
      "beat": "Slide: comparison table — mechanism, material, patron, and uncertainty side by side.",
      "narration": "Analyse mosque, palace, ceramics, and manuscript arts without assuming one monolithic Islamic style. Inscriptions on buildings name patrons, dates, and Qur'anic verses, joining visual design to public claim. Their makers inherited Roman, Sasanian, and local habits and built new settings for prayer, rule, trade, and reading. Portable things cross borders that buildings cannot, so small objects often carry the earliest evidence of contact between distant courts or communities. To test yourself, apply the unit standard: names place, date, setting, and audience; Explains script or pattern from visual evidence. Arts of Muslim-ruled or Muslim-majority societies, including works by and for non-Muslims.",
      "slideTitle": "Synthesis: what the evidence can show",
@@ -2804,7 +3111,7 @@ export const SECTION_04_UNITS: ArtUnit[] = [
     },
     {
      "beat": "Slide: Glazed ceramic bowl with metallic sheen and painted inscription — compare technique and patronage.",
-     "narration": "Audience changes meaning in Pattern, geometry, and figural art: court, congregation, family, and market do not read alike. Figural imagery flourished in palace painting, metalwork, ivory, and ceramics; aniconic practice was context-specific. Ettinghausen and Grabar's survey periodisation by dynasty and region resists treating seven centuries as one style. Glazed ceramics, carved stucco, a fine plaster, wood, glass, and textiles moved through trade and gift exchange. Exchange runs through power as well as taste. Who controlled the road, the port, the workshop, or the permission to copy is part of the story. A bowl made in Iraq and a tile made in Iberia may share a technique and still answer to different patrons.",
+     "narration": "Audience changes meaning in Pattern, geometry, and figural art: court, congregation, family, and market do not read alike. Figural imagery flourished in palace painting, metalwork, ivory, and ceramics; aniconic practice was context-specific. Ettinghausen and Grabar's survey periodisation by dynasty and region resists treating these centuries as one style. Glazed ceramics, carved stucco, a fine plaster, wood, glass, and textiles moved through trade and gift exchange. Exchange runs through power as well as taste. Who controlled the road, the port, the workshop, or the permission to copy is part of the story. A bowl made in Iraq and a tile made in Iberia may share a technique and still answer to different patrons.",
      "slideTitle": "Pattern, geometry, and figural art",
      "slideBullets": [
       "Figural imagery flourished in palace painting, metalwork, ivory, and ceramics; aniconic practice was…",
@@ -3429,6 +3736,11 @@ export const SECTION_04_UNITS: ArtUnit[] = [
     "Slide: detail view for Mamluk Cairo and Damascus — Inlaid metalwork, brass with silver and gold, carried inscriptions, heraldry, and figural bands for elite households.",
     "Slide: section title Sultanate India and comparison — frame the question this section answers.",
     "Slide: Carved ivory casket with figural scenes and inscription band — Delhi and regional Sultanates adapted dome, arch, and calligraphy with local stone carving and corbelled construction habits.",
+    "Slide: Carved ivory casket with figural scenes and inscription band — one object addresses two audiences over its life.",
+    "Slide: Labelled exchange arrow from China to Ilkhanid Iran — a shared motif still needs a named mechanism, including coercion where shown.",
+    "Slide: Two-court comparison chart for one object type — move from dates and materials to mechanism, change, and difference.",
+    "Slide: Layered monument timeline with Umayyad, taifa, and Nasrid phases — check which phase a feature belongs to before generalising.",
+    "Slide: Two-column record of patron and labourer beside surviving stone — weigh hidden workers and lost materials before comparing courts.",
     "Slide: comparison table — mechanism, material, patron, and uncertainty side by side."
    ],
    "deepScript": [
@@ -3673,6 +3985,106 @@ export const SECTION_04_UNITS: ArtUnit[] = [
      ]
     },
     {
+     "beat": "Slide: Carved ivory casket with figural scenes and inscription band — one object addresses two audiences over its life.",
+     "narration": "Take the carved ivory casket and work from the object outward. First, the material. Ivory points to a patron with resources, and a casket can be carried and given. Second, the decoration: figural scenes share the surface with a band of inscription, so the casket asks to be both looked at and read. Made for Andalusi court gift exchange, a piece like this could later pass into a Christian treasury. There it stayed precious, but its words might be reread or ignored. That gives you two audiences to describe, not one. What the first owners understood and what later keepers saw are different claims needing different evidence.",
+     "slideTitle": "One casket, two audiences",
+     "slideBullets": [
+      "Ivory signals a well-resourced patron",
+      "Figures and inscription invite looking and reading",
+      "First owners and later keepers differ"
+     ],
+     "sourceRefs": [
+      {
+       "source": "blair-bloom-1994",
+       "locator": "al-andalus and the western mediterranean"
+      },
+      {
+       "source": "grove-islamic-2009",
+       "locator": "al-andalus and the western mediterranean"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Labelled exchange arrow from China to Ilkhanid Iran — a shared motif still needs a named mechanism, including coercion where shown.",
+     "narration": "Two objects can share a motif and still have very different stories behind them. A lotus or a cloud collar in Ilkhanid tilework does connect Iran with China under Mongol rule. But the connection is not yet an explanation. Did a textile carry the design? Was a painter trained locally to imitate a prized import? Or were makers moved by force? These are separate mechanisms, and each needs its own support. Where the evidence shows captivity or forced relocation, call it coercion. Where it does not, do not assume it either, and do not assume free travel. Writing Chinese influence and stopping there hides exactly the thing you were asked to find.",
+     "slideTitle": "Behind a shared lotus",
+     "slideBullets": [
+      "A shared motif is not yet explanation",
+      "Textile, training, or force: separate mechanisms",
+      "Name coercion where the evidence shows it"
+     ],
+     "sourceRefs": [
+      {
+       "source": "blair-bloom-1994",
+       "locator": "ilkhanid iran and the mongol exchange"
+      },
+      {
+       "source": "ettinghausen-grabar-2001",
+       "locator": "ilkhanid iran and the mongol exchange"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Two-court comparison chart for one object type — move from dates and materials to mechanism, change, and difference.",
+     "narration": "For the comparison task, pick one kind of object first, then two courts. That keeps you comparing like with like. Give each example a date and a material before you say anything about style. Next, write one sentence that names the mechanism, whether trade, gift, conquest, migration, or imitation. If you cannot support any of these, you may still compare, but do not claim that one court borrowed from the other. Then show the change: a different material, a new scale, a shifted meaning. A strong final line tells your reader what each court did with a shared idea, not that both were broadly alike.",
+     "slideTitle": "Comparing two courts through one object",
+     "slideBullets": [
+      "Fix the object type before choosing courts",
+      "Claim borrowing only with a supported mechanism",
+      "End on what each court did differently"
+     ],
+     "sourceRefs": [
+      {
+       "source": "grove-islamic-2009",
+       "locator": "islamic worlds ii: regional courts and exchange (c. 1000-1500)"
+      },
+      {
+       "source": "ettinghausen-grabar-2001",
+       "locator": "sultanate india and comparison"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Layered monument timeline with Umayyad, taifa, and Nasrid phases — check which phase a feature belongs to before generalising.",
+     "narration": "How would you check a claim that one Córdoba building speaks for a single dynasty? Buildings there can show layered phases, and one monument may record Umayyad, taifa, and Nasrid patronage. So go to the treatment of al-Andalus in Blair and Bloom, whose regional chapters keep the western lands distinct from Iran and Egypt, and set it beside Ettinghausen and Grabar on the same region. You are looking for which phase a feature is assigned to. A regional chapter can help you separate periods and patrons. It cannot, by its title alone, date the particular arch you care about. A mismatch would be a feature from one phase cited as proof about another.",
+     "slideTitle": "Which phase does a feature belong to?",
+     "slideBullets": [
+      "One monument can record several patronage phases",
+      "Compare two surveys on the same region",
+      "Do not transfer evidence between building phases"
+     ],
+     "sourceRefs": [
+      {
+       "source": "blair-bloom-1994",
+       "locator": "al-andalus and the western mediterranean"
+      },
+      {
+       "source": "ettinghausen-grabar-2001",
+       "locator": "al-andalus and the western mediterranean"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Two-column record of patron and labourer beside surviving stone — weigh hidden workers and lost materials before comparing courts.",
+     "narration": "Weigh who and what is missing. In Sultanate building, Hindu, Jain, and Muslim craftspeople could work within shared building economies. A patron's name on a monument therefore does not tell you who carved the stone. Record patron and labourer separately, and leave a gap when you do not know. Survival skews the picture as well. Stone monuments and court objects last, while wood, textiles, and everyday ceramics are thinly represented. So when Mamluk brass looks more vivid to you than Andalusi silk, ask whether that reflects what was made or only what has come down to us.",
+     "slideTitle": "Hidden hands and lost materials",
+     "slideBullets": [
+      "Patron's name does not identify the carver",
+      "Wood, textiles, everyday ceramics are underrepresented",
+      "Vividness today may reflect uneven survival"
+     ],
+     "sourceRefs": [
+      {
+       "source": "ettinghausen-grabar-2001",
+       "locator": "sultanate india and comparison"
+      },
+      {
+       "source": "grove-islamic-2009",
+       "locator": "sultanate india and comparison"
+      }
+     ]
+    },
+    {
      "beat": "Slide: comparison table — mechanism, material, patron, and uncertainty side by side.",
      "narration": "Compare al-Andalus, Seljuk, Ilkhanid, Mamluk, and Sultanate production and their exchanges. Córdoba and later Granada show layered building phases; a single monument can record Umayyad, taifa, and Nasrid patronage. Seljuk rulers in Iran and Anatolia built brick mausoleums, tomb towers, and madrasas, schools for religious law, covered in patterned brick and tile. Ask what moved: the finished object, the raw material, the technique, the image, or only the idea reported by travellers? Each leaves different evidence. To test yourself, apply the unit standard: compares two named courts with dates; States exchange mechanism with evidence. Makers moved under conquest as well as trade; evidence should not be softened.",
      "slideTitle": "Synthesis: what the evidence can show",
@@ -3876,7 +4288,7 @@ export const SECTION_04_UNITS: ArtUnit[] = [
    "south-asia-indus-stupa-temple",
    "section-2"
   ],
-  "outcome": "Read Nagara and Dravida temple form and Chola bronze casting as theology in material.",
+  "outcome": "Read Nagara and Dravida temple form and Chola bronze casting as theology in material, and manuscript painting.",
   "entry": "A South Asian temple is a built cosmos, a model of the universe, and also a house for a deity. Between about 600 and 1300, Hindu, Buddhist, and Jain patrons raised stone temples across the subcontinent. In the north, Nagara temples rise in a curving tower, the shikhara, over a small dark chamber. In the south, Dravida temples step upward in a pyramidal tower, the vimana, and later grow great gateway towers, gopurams, and walled courtyards. Do not memorise silhouettes only. Walk the plan in your mind: entrance, halls for gathering, then the garbhagriha, the womb chamber, where the main image receives offerings. Sculpture covers walls with deities, guardians, lovers, dancers, and stories. The programme teaches while it protects. Bronze images, above all Chola images from Tamil country, solve a different problem. Cast solid by lost-wax, in which a wax model melts out of a clay mould, they were dressed, garlanded, and carried in festival processions so the deity could be seen by the town. Jain and Buddhist manuscripts on palm leaf and paper joined painting to sacred text. Ask how stone stays, bronze moves, and the page is handled. Each material creates a different kind of presence. Notice scale as well: a tower seen from a road, a bronze seen in a crowd, and a page seen in two hands each organise the body of the viewer in a different way.",
   "study": [
    {
@@ -4385,22 +4797,27 @@ export const SECTION_04_UNITS: ArtUnit[] = [
     "Slide: detail view for Manuscripts: Jain, Buddhist, Hindu — Jain manuscripts developed vivid flat colour and protruding-eye conventions in western India.",
     "Slide: section title Patronage and region — frame the question this section answers.",
     "Slide: Stone temple with curving tower and densely carved walls — Kings, queens, merchants, monastic orders, and village assemblies all patronised temples and images; royal patronage is only part of the record.",
+    "Slide: Temple plan diagram with a sightline running inward — darshan unfolds as you move from the entrance to the dark sanctum.",
+    "Slide: Dancing bronze in a ring of flames, lugs on its pedestal — the bare museum figure records only part of how it was used.",
+    "Slide: Three columns for tower, bronze, and page — one shared question turns three descriptions into a comparison of presence.",
+    "Slide: Evidence ladder from object to inscription to survey — a general practice is not the documented life of one bronze.",
+    "Slide: Palm-leaf folio with wooden covers held close — the page draws the body near and asks which convention you are seeing.",
     "Slide: comparison table — mechanism, material, patron, and uncertainty side by side."
    ],
    "deepScript": [
     {
      "beat": "Slide: section title Temple form: Nagara and Dravida — frame the question this section answers.",
-     "narration": "Temple walls carry ranked programmes of deities and narratives; placement signals theology and protection. Inscriptions record donors, land, lamps, dancers, and repairs, making temples economic and social institutions. A South Asian temple is a built cosmos, a model of the universe, and also a house for a deity. Slow down at the surface. Tool marks, joins, inlay, and changes of finish often tell you how a thing was made before any text tells you what it meant. Nagara shikhara curves inward; Dravida vimana steps upward in diminishing storeys. Sculpture covers walls with deities, guardians, lovers, dancers, and stories. Seeing and being seen by the deity, staged by architecture, darkness, and lamp light.",
+     "narration": "Temple walls carry ranked programmes of deities and narratives; placement signals theology and protection. Temple, bronze, and manuscript are three technologies of presence, fixed, moving, and handled. A South Asian temple is a built cosmos, a model of the universe, and also a house for a deity. Follow the eye path the maker built: where does contrast pull you first, what is withheld until later, and what remains deliberately hard to read? For poles or palanquins so the deity could be carried in procession. Sculpture covers walls with deities, guardians, lovers, dancers, and stories. Many were removed or stolen from temples; return cases are part of their history.",
      "slideTitle": "Temple form: Nagara and Dravida",
      "slideBullets": [
-      "Temple walls carry ranked programmes of deities and narratives; placement signals theology and…",
-      "Nagara form in stone, curving over the sanctum",
+      "Huntington's survey remains useful for breadth but is dated; Dehejia and museum research update Chola…",
+      "Modern diagram of a typical plan; individual temples vary",
       "Look: material, scale, setting"
      ],
      "sourceRefs": [
       {
-       "source": "met-heilbrunn",
-       "locator": "temple form: nagara and dravida"
+       "source": "dehejia-2021",
+       "locator": "patronage and region"
       }
      ]
     },
@@ -4594,17 +5011,17 @@ export const SECTION_04_UNITS: ArtUnit[] = [
     },
     {
      "beat": "Slide: section title Patronage and region — frame the question this section answers.",
-     "narration": "Huntington's survey remains useful for breadth but is dated; Dehejia and museum research update Chola material life. Temple, bronze, and manuscript are three technologies of presence, fixed, moving, and handled. A South Asian temple is a built cosmos, a model of the universe, and also a house for a deity. Follow the eye path the maker built: where does contrast pull you first, what is withheld until later, and what remains deliberately hard to read? For poles or palanquins so the deity could be carried in procession. Sculpture covers walls with deities, guardians, lovers, dancers, and stories. Many were removed or stolen from temples; return cases are part of their history.",
+     "narration": "Huntington's survey remains useful for breadth but is dated; Dehejia and museum research update Chola material life. Inscriptions record donors, land, lamps, dancers, and repairs, making temples economic and social institutions. A South Asian temple is a built cosmos, a model of the universe, and also a house for a deity. Slow down at the surface. Tool marks, joins, inlay, and changes of finish often tell you how a thing was made before any text tells you what it meant. Nagara shikhara curves inward; Dravida vimana steps upward in diminishing storeys. Sculpture covers walls with deities, guardians, lovers, dancers, and stories. Seeing and being seen by the deity, staged by architecture, darkness, and lamp light.",
      "slideTitle": "Patronage and region",
      "slideBullets": [
-      "Huntington's survey remains useful for breadth but is dated; Dehejia and museum research update Chola…",
-      "Modern diagram of a typical plan; individual temples vary",
+      "Temple walls carry ranked programmes of deities and narratives; placement signals theology and…",
+      "Nagara form in stone, curving over the sanctum",
       "Look: material, scale, setting"
      ],
      "sourceRefs": [
       {
-       "source": "dehejia-2021",
-       "locator": "patronage and region"
+       "source": "met-heilbrunn",
+       "locator": "temple form: nagara and dravida"
       }
      ]
     },
@@ -4621,6 +5038,106 @@ export const SECTION_04_UNITS: ArtUnit[] = [
       {
        "source": "huntington-1985",
        "locator": "patronage and region"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Temple plan diagram with a sightline running inward — darshan unfolds as you move from the entrance to the dark sanctum.",
+     "narration": "Start at the doorway of the plan and move slowly inward. You pass the entrance, then halls where people can gather, and your sightline keeps pulling you toward one small chamber. The spaces narrow your attention, light gives way to darkness, and lamp light picks out the main image only when you arrive. That is darshan staged in stone: you see the deity, and the deity sees you. Now step back outside and look up. A curving shikhara or a stepped vimana marks from a distance where that dark room sits. The diagram is only typical, so check how a particular building actually orders its approach.",
+     "slideTitle": "Walking the sightline to the sanctum",
+     "slideBullets": [
+      "Entrance and halls lead the eye inward",
+      "Darkness and lamp light stage the reveal",
+      "Typical plan: verify each building's own approach"
+     ],
+     "sourceRefs": [
+      {
+       "source": "dehejia-2021",
+       "locator": "darshan, procession, and use"
+      },
+      {
+       "source": "huntington-1985",
+       "locator": "temple form: nagara and dravida"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Dancing bronze in a ring of flames, lugs on its pedestal — the bare museum figure records only part of how it was used.",
+     "narration": "Here is an easy mistake. You see a bronze deity in a gallery, bare metal on a pedestal, and you conclude that this is how worshippers met it. The caption itself warns you otherwise: the figure is shown undressed, as museums display it. In use, such an image could be clothed, garlanded, and carried past the houses of a town. The dancing pose and the ring of flames are there to see. The lugs on the pedestal point to poles, and poles point to movement. The garlands, the crowd, and the festival day have to be restored from other evidence, and you should say which is which.",
+     "slideTitle": "What the bare bronze leaves out",
+     "slideBullets": [
+      "Museum display is not the worshippers' encounter",
+      "Lugs point to poles and procession",
+      "Separate what you see from what you restore"
+     ],
+     "sourceRefs": [
+      {
+       "source": "dehejia-2021",
+       "locator": "darshan, procession, and use"
+      },
+      {
+       "source": "met-heilbrunn",
+       "locator": "lost-wax bronze casting"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Three columns for tower, bronze, and page — one shared question turns three descriptions into a comparison of presence.",
+     "narration": "For the comparison task, resist writing three little descriptions side by side. Give each work the same question: what must a person or the object do for presence to happen? For the tower, the object stays and you travel, seeing it from the road and then approaching through the halls. For the bronze, the deity travels to the town. For the manuscript, hands open the covers and turn the leaf, and a voice may recite. Name your three works early, and say whether your tower is Nagara or Dravida. If you mention casting, get the order right: wax model, clay coat, heating, then molten copper alloy. End with what the object alone cannot tell you.",
+     "slideTitle": "One question for all three works",
+     "slideBullets": [
+      "Ask what must move for presence to happen",
+      "Name the tower's regional form",
+      "Keep the lost-wax steps in order"
+     ],
+     "sourceRefs": [
+      {
+       "source": "dehejia-2021",
+       "locator": "south asia ii: temple, bronze, and manuscript"
+      },
+      {
+       "source": "dehejia-2021",
+       "locator": "lost-wax bronze casting"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Evidence ladder from object to inscription to survey — a general practice is not the documented life of one bronze.",
+     "narration": "Suppose you want to claim that a particular bronze was an active participant in worship. Dehejia's work on darshan and procession points you to inscriptions, gifts, adornment, and festival use. An inscription that records a gift of lamps or land shows that an institution was being supported. It does not automatically show that your bronze is the one honoured. Ask whether the record names this image, this temple, or only the practice in general. Huntington's survey helps you place form and region across a wide field, but it is dated, so test its account of Chola material life against newer research. A mismatch would be a general pattern quietly presented as one object's documented biography.",
+     "slideTitle": "From general practice to one image",
+     "slideBullets": [
+      "Inscriptions record gifts and institutional support",
+      "Check whether a record names this image",
+      "Test the dated survey against newer research"
+     ],
+     "sourceRefs": [
+      {
+       "source": "dehejia-2021",
+       "locator": "darshan, procession, and use"
+      },
+      {
+       "source": "huntington-1985",
+       "locator": "patronage and region"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Palm-leaf folio with wooden covers held close — the page draws the body near and asks which convention you are seeing.",
+     "narration": "Bring the viewer's body down to the scale of the page. A tower asks you to look up, but a palm-leaf manuscript asks you to come close, with script, painting, and wooden covers all within reach. When you look at a painted folio, ask first which tradition you have. Vivid flat colour and protruding eyes suggest the western Indian Jain conventions, while eastern Indian Buddhist manuscripts connect you to Pala court culture and onward links to Tibet and Southeast Asia. Do not judge the projecting eye as a failed attempt at lifelikeness; treat it as a convention and ask what it does on the page. And because this is sacred text, terms may differ from folio to folio.",
+     "slideTitle": "Reading a folio at arm's length",
+     "slideBullets": [
+      "The page asks for closeness, not upward looking",
+      "Protruding eyes are a convention, not error",
+      "Sacred-text terms vary from folio to folio"
+     ],
+     "sourceRefs": [
+      {
+       "source": "dehejia-2021",
+       "locator": "manuscripts: jain, buddhist, hindu"
+      },
+      {
+       "source": "met-heilbrunn",
+       "locator": "manuscripts: jain, buddhist, hindu"
       }
      ]
     },
@@ -5303,6 +5820,11 @@ export const SECTION_04_UNITS: ArtUnit[] = [
     "Slide: detail view for Bagan and merit-making — Interior murals and Buddha images served devotion in dim, enclosed spaces; exterior form addressed the plain and river.",
     "Slide: section title Majapahit and synthesis — frame the question this section answers.",
     "Slide: Stone temple with five towers reflected across a moat and causeway — Majapahit Java joined Hindu, Buddhist, and ancestral practice in stone, terracotta, and court ritual.",
+    "Slide: Angkor Wat from moat to causeway to towers — moving inward lets you sort travelling ideas from Khmer making.",
+    "Slide: Schematic route map with a bronze marked at a port — a findspot shows movement without proving rule.",
+    "Slide: Bagan's crowded plain with a four-step answer outline — a strong response moves from facts to transformation to caution.",
+    "Slide: Bayon face tower beside a scale of certainty — stated link, interpretation, and open question need separate wording.",
+    "Slide: Surviving brick and terracotta beside faded outlines of wood and textile — what endured shapes what you can compare.",
     "Slide: comparison table — mechanism, material, patron, and uncertainty side by side."
    ],
    "deepScript": [
@@ -5530,6 +6052,106 @@ export const SECTION_04_UNITS: ArtUnit[] = [
      "sourceRefs": [
       {
        "source": "met-heilbrunn",
+       "locator": "majapahit and synthesis"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Angkor Wat from moat to causeway to towers — moving inward lets you sort travelling ideas from Khmer making.",
+     "narration": "Take Angkor Wat from the outside in. First there is water: the moat sets the building apart and reflects its towers. The causeway then gives you one deliberate line of approach across it. After that come the galleries, where carved narrative asks you to slow down and walk alongside the stories. Only then do the five towers gather the composition upward into a cosmic model. At each stage, sort what you notice. The idea of a cosmic mountain and the devotion to Vishnu connect to Indic traditions. The sandstone, the laterite core, the organised labour, and the managed water belong to a Khmer landscape and a Khmer ruler's claim. Localisation is where those lists meet.",
+     "slideTitle": "Angkor Wat from the outside in",
+     "slideBullets": [
+      "Moat and causeway shape the approach",
+      "Galleries slow the visitor with carved stories",
+      "Sort Indic ideas from Khmer materials and claims"
+     ],
+     "sourceRefs": [
+      {
+       "source": "smarthistory",
+       "locator": "khmer angkor and temple-mountain"
+      },
+      {
+       "source": "met-heilbrunn",
+       "locator": "khmer angkor and temple-mountain"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Schematic route map with a bronze marked at a port — a findspot shows movement without proving rule.",
+     "narration": "A Srivijaya-linked bronze turns up in a port. What may you conclude? It is tempting to colour that whole stretch of coast as ruled from Sumatra. Bronze, gold, and ceramics travelled with merchants and monks, so a findspot tells you that an object, or the people carrying it, arrived there. It need not tell you who governed. An inscription can say more about patrons and Buddhist connections, though you still have to read what it actually records. The same care applies to the map diagram: its borders are schematic. Read its routes as a way of thinking about exchange, and keep modern national claims from slipping backwards onto scattered Cham and Srivijaya material.",
+     "slideTitle": "A findspot is not a border",
+     "slideBullets": [
+      "Objects in ports show exchange, not necessarily rule",
+      "Read what an inscription actually records",
+      "Schematic borders are not historical frontiers"
+     ],
+     "sourceRefs": [
+      {
+       "source": "guy-2014",
+       "locator": "champa, srivijaya, and maritime worlds"
+      },
+      {
+       "source": "met-heilbrunn",
+       "locator": "champa, srivijaya, and maritime worlds"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Bagan's crowded plain with a four-step answer outline — a strong response moves from facts to transformation to caution.",
+     "narration": "A strong answer on Bagan opens with the polity, the span of roughly 1044 to 1287, and brick. Then separate travel from transformation. The stupa and the stories of the Buddha's past lives arrived with Buddhism. What you must show is how they were put to work here: thousands of monuments across a dry plain by the Irrawaddy, raised by kings, officials, and families seeking merit. Use the setting as evidence, since exteriors addressed plain and river while murals and images waited in dim interiors. State the claim in one plain sentence about merit and community. Then add the caution about earthquake repair, so your reader knows that what stands today is not all untouched fabric.",
+     "slideTitle": "Building a Bagan answer",
+     "slideBullets": [
+      "Lead with polity, date range, and brick",
+      "Show how arriving forms worked locally",
+      "Flag earthquake repair and restoration"
+     ],
+     "sourceRefs": [
+      {
+       "source": "met-heilbrunn",
+       "locator": "bagan and merit-making"
+      },
+      {
+       "source": "smarthistory",
+       "locator": "bagan and merit-making"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Bayon face tower beside a scale of certainty — stated link, interpretation, and open question need separate wording.",
+     "narration": "The Bayon faces make a good test of how far a claim can go. The unit links those towers to Jayavarman VII and to a joining of Buddhist compassion with royal presence, while noting that readings of the faces are still debated. To check it, you would turn to reference accounts of Angkor's temple-mountains and ask separate questions. Is the connection to the king's reign stated? Is compassion offered as an interpretation? Does anything identify a face as a portrait? A visual resemblance you think you see cannot settle identity. A mismatch would be a caption that says flatly whom the faces portray, when the account you consulted leaves the matter open.",
+     "slideTitle": "How sure can a face be?",
+     "slideBullets": [
+      "Bayon towers are linked to Jayavarman VII",
+      "Readings of the faces remain debated",
+      "Resemblance alone cannot settle identity"
+     ],
+     "sourceRefs": [
+      {
+       "source": "smarthistory",
+       "locator": "khmer angkor and temple-mountain"
+      },
+      {
+       "source": "met-heilbrunn",
+       "locator": "khmer angkor and temple-mountain"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Surviving brick and terracotta beside faded outlines of wood and textile — what endured shapes what you can compare.",
+     "narration": "Think about who and what has gone missing from the picture. Brick and stone stay standing; wood, textiles, and perishable court arts mostly do not. So a Champa brick tower or a Majapahit terracotta is a survivor from a much wider visual world. That matters when you compare. If one court seems to have produced more architecture, you may partly be counting what could endure. Narrative reliefs in Java invite you to imagine stories told and acted, and shadow puppetry has antecedents worth asking about. Yet a resemblance between a carved scene and a performance does not prove that one descended from the other. Say that the link is possible, name the evidence you have, and say what is still missing.",
+     "slideTitle": "What did not survive",
+     "slideBullets": [
+      "Durable monuments outlast wood and textile",
+      "Comparisons may partly measure what endured",
+      "Performance links need evidence of descent"
+     ],
+     "sourceRefs": [
+      {
+       "source": "met-heilbrunn",
+       "locator": "majapahit and synthesis"
+      },
+      {
+       "source": "smarthistory",
        "locator": "majapahit and synthesis"
       }
      ]
@@ -6238,6 +6860,11 @@ export const SECTION_04_UNITS: ArtUnit[] = [
     "Slide: detail view for Ceramics, kilns, and export — Kiln organisation, fuel, clay, and transport shaped form as much as aesthetic preference.",
     "Slide: section title Print and Yuan withdrawal — frame the question this section answers.",
     "Slide: Hanging scroll with layered mountains, water, and small traveller amid empty silk — Woodblock printing multiplied texts and images, widening audiences beyond court and monastery.",
+    "Slide: Layered mountains and a small traveller amid empty silk — reading the scroll in order shows how scale and distance are built",
+    "Slide: Glazed tomb figure in green, amber and cream beside a green-glazed vessel — intended use, not colour, separates burial goods from court and market wares",
+    "Slide: Abbreviated ink beside a sparse landscape — similar spareness can serve Chan insight or Yuan withdrawal, so context must decide",
+    "Slide: Blue-and-white vessel with ports and shipwreck findspots — testing the export claim means asking what cargoes can and cannot show",
+    "Slide: Three-column plan of scroll, vessel and print — a strong comparison gives each object dynasty, audience, format and one visible clue",
     "Slide: comparison table — mechanism, material, patron, and uncertainty side by side."
    ],
    "deepScript": [
@@ -6479,6 +7106,106 @@ export const SECTION_04_UNITS: ArtUnit[] = [
       "Date: range and basis"
      ],
      "sourceRefs": [
+      {
+       "source": "met-heilbrunn",
+       "locator": "print and yuan withdrawal"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Layered mountains and a small traveller amid empty silk — reading the scroll in order shows how scale and distance are built",
+     "narration": "Start with the hanging scroll. Find the small traveller first. That figure gives you a measure, because once you see how tiny a person is, the peaks behind become enormous. Next, climb the layers. Each ridge sits beyond the last, and the texture strokes, the repeated marks of the brush that build up rock, tell your eye where a surface is solid. Then notice where the marks stop. The bare silk between one mountain and the next pushes them apart, so distance comes from what was left alone. Finally, ask what the whole arrangement offers: a sense of order, a route to travel, and somewhere to pause and think.",
+     "slideTitle": "Walking the eye up a mountain scroll",
+     "slideBullets": [
+      "The tiny traveller sets the scale",
+      "Texture strokes build solid rock",
+      "Untouched silk creates depth between peaks"
+     ],
+     "sourceRefs": [
+      {
+       "source": "clunas-2009",
+       "locator": "song landscape and literati values"
+      },
+      {
+       "source": "smarthistory",
+       "locator": "song landscape and literati values"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Glazed tomb figure in green, amber and cream beside a green-glazed vessel — intended use, not colour, separates burial goods from court and market wares",
+     "narration": "One mistake is easy to make. You meet a glazed figure in green, amber, and cream, and you read it as a decoration someone enjoyed at home. But sancai figures like this served burial provision. Instead of asking how it brightened a room, ask what it was meant to provide for the person buried. Compare a green-glazed celadon made to court or market taste. Both involve glaze and a kiln, so colour alone will not separate them. Intended use does the separating, and findspot can help you establish it. If you do not know where an object was meant to go, say so before you name its audience.",
+     "slideTitle": "A bright figure made for the dead",
+     "slideBullets": [
+      "Sancai figures were burial provision, not home ornament",
+      "Glaze colour alone cannot identify an audience",
+      "Use and findspot help separate objects"
+     ],
+     "sourceRefs": [
+      {
+       "source": "met-heilbrunn",
+       "locator": "tang court and cosmopolitan capital"
+      },
+      {
+       "source": "clunas-2009",
+       "locator": "ceramics, kilns, and export"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Abbreviated ink beside a sparse landscape — similar spareness can serve Chan insight or Yuan withdrawal, so context must decide",
+     "narration": "Spare painting needs a second look too, because sparseness can mean different things. A few abbreviated strokes, set off to one side, may belong to Chan practice, where the aim is sudden insight. A thin, quiet landscape by a Yuan scholar-painter such as Ni Zan may instead signal withdrawal under Mongol rule. The two can look related. To keep them apart, check what surrounds the brushwork: who painted, for whom, and whether an inscription says anything about the occasion. Then allow that readings of Ni Zan vary by work. One bare painting does not prove a political protest, and emptiness by itself does not make a picture Buddhist.",
+     "slideTitle": "Two kinds of spareness",
+     "slideBullets": [
+      "Chan abbreviation aims at sudden insight",
+      "Ni Zan's sparseness may signal withdrawal",
+      "Emptiness alone proves neither protest nor Buddhism"
+     ],
+     "sourceRefs": [
+      {
+       "source": "clunas-2009",
+       "locator": "chan, court academy, and other audiences"
+      },
+      {
+       "source": "smarthistory",
+       "locator": "print and yuan withdrawal"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Blue-and-white vessel with ports and shipwreck findspots — testing the export claim means asking what cargoes can and cannot show",
+     "narration": "Take the claim that Yuan blue-and-white travelled widely. What would actually support it? Clunas and the other surveys cited for ceramics give you the account: imported cobalt, West Asian taste, and export. To test distribution, you want findspots, meaning pieces recovered from shipwrecks and ports. A wreck cargo can show that goods were being moved in quantity along a route, even where texts are silent. It cannot tell you on its own who finally bought each piece or what they thought of it. If a vessel you are calling Yuan export ware has plain green glaze and no cobalt decoration, you are describing celadon, and the claim about blue-and-white needs other evidence.",
+     "slideTitle": "What a shipwreck cargo can settle",
+     "slideBullets": [
+      "Findspots test how far wares travelled",
+      "Cargoes show movement, not buyers' attitudes",
+      "Green glaze without cobalt is different evidence"
+     ],
+     "sourceRefs": [
+      {
+       "source": "clunas-2009",
+       "locator": "ceramics, kilns, and export"
+      },
+      {
+       "source": "met-heilbrunn",
+       "locator": "ceramics, kilns, and export"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Three-column plan of scroll, vessel and print — a strong comparison gives each object dynasty, audience, format and one visible clue",
+     "narration": "For the written comparison, choose your three objects so that each is handled differently: a hanging scroll, a ceramic vessel, and a printed Buddhist image or calendar. With three hundred words, give each about eighty and save the rest for the comparison. In each block, name the dynasty, the likely audience, and the format, then point to one thing you can see. For the scroll, that might be the emptiness around a traveller. For the vessel, its glaze. For the print, the fact that a woodblock could repeat the design many times. Close by saying what the three show together: several visual cultures living side by side. Add seals or provenance only where relevant.",
+     "slideTitle": "Planning the three-object comparison",
+     "slideBullets": [
+      "Pick objects that are handled differently",
+      "Give dynasty, audience, format and visible evidence",
+      "Conclude on several coexisting visual cultures"
+     ],
+     "sourceRefs": [
+      {
+       "source": "smarthistory",
+       "locator": "china ii: tang-song-yuan — court, landscape, ceramics, print"
+      },
       {
        "source": "met-heilbrunn",
        "locator": "print and yuan withdrawal"
@@ -7202,22 +7929,31 @@ export const SECTION_04_UNITS: ArtUnit[] = [
     "Slide: detail view for Kamakura sculpture and Muromachi ink — Temple rebuilding after fire and war created demand for large icons and guardian figures.",
     "Slide: section title Lacquer, exchange, and comparison — frame the question this section answers.",
     "Slide: Grey-green celadon vase with inlaid cranes and clouds under glossy glaze — Maki-e lacquer sprinkled gold or silver powder into wet lacquer for boxes, trays, and furnishings.",
+    "Slide: Inlay steps beside a crane-and-cloud celadon vase — the order of cutting, filling, glazing and firing explains what the eye sees",
+    "Slide: Emaki section with flat colour and an opened-roof interior — the high viewpoint and unrolling sequence are narrative tools, not mistakes",
+    "Slide: Carved wooden figure set against monochrome ink — assembled wood and adapted ink models answer different patrons and settings",
+    "Slide: Gold-on-silk Amitabha with a route marked by question marks — a general pattern of survival in Japan cannot prove how one work travelled",
+    "Slide: Three-part plan of celadon, emaki and one later work — process verbs organise a comparison without bridge or copy framing",
     "Slide: comparison table — mechanism, material, patron, and uncertainty side by side."
    ],
    "deepScript": [
     {
      "beat": "Slide: section title Goryeo celadon and sanggam inlay — frame the question this section answers.",
-     "narration": "McKillop and Portal place celadon within long Korean ceramic history and current archaeology, updating older surveys. Court, aristocratic, temple, and export uses differed; shipwreck cargoes evidence distribution. Korea and Japan shared Buddhist texts, Chinese models, and sea routes, and still made distinct arts. Follow the eye path the maker built: where does contrast pull you first, what is withheld until later, and what remains deliberately hard to read? Designs cut into clay, filled with white or black slip, then glazed and fired. In Heian Japan, about 794 to 1185, court women and men wrote poetry, kept diaries, and commissioned emaki, picture scrolls that unroll a tale scene by scene.",
+     "narration": "McKillop and Portal place celadon within long Korean ceramic history and current archaeology, updating older surveys. Portal's survey frames Korea on its own chronology rather than as a bridge between China and Japan. A maebyong vase might carry cranes, clouds, or chrysanthemums under a jade-like glaze. A confident label can hide a thin file. Ask how many objects, inscriptions, or excavated contexts actually support the reading being offered. Muromachi ink painting, in monochrome ink, joined Zen monasteries, shogunal taste, and Chinese models reworked in Japan. Monochrome ink painting, developed in Muromachi Zen and shogunal settings. Hold that distinction through Goryeo Buddhist art and court; it decides what the next comparison can and cannot prove.",
      "slideTitle": "Goryeo celadon and sanggam inlay",
      "slideBullets": [
-      "McKillop and Portal place celadon within long Korean ceramic history and current archaeology, updating…",
-      "Goryeo celadon: sanggam inlay under a jade-like glaze",
+      "Metalwork, lacquer, and inlaid celadon served an aristocratic culture that also funded temples and…",
+      "Emaki unroll tale and text together in sequence",
       "Look: material, scale, setting"
      ],
      "sourceRefs": [
       {
+       "source": "portal-2000",
+       "locator": "goryeo buddhist art and court"
+      },
+      {
        "source": "mckillop-portal-2024",
-       "locator": "goryeo celadon and sanggam inlay"
+       "locator": "goryeo buddhist art and court"
       }
      ]
     },
@@ -7259,21 +7995,17 @@ export const SECTION_04_UNITS: ArtUnit[] = [
     },
     {
      "beat": "Slide: section title Goryeo Buddhist art and court — frame the question this section answers.",
-     "narration": "Metalwork, lacquer, and inlaid celadon served an aristocratic culture that also funded temples and manuscripts. Portal's survey frames Korea on its own chronology rather than as a bridge between China and Japan. A maebyong vase might carry cranes, clouds, or chrysanthemums under a jade-like glaze. A confident label can hide a thin file. Ask how many objects, inscriptions, or excavated contexts actually support the reading being offered. Muromachi ink painting, in monochrome ink, joined Zen monasteries, shogunal taste, and Chinese models reworked in Japan. Monochrome ink painting, developed in Muromachi Zen and shogunal settings. Hold that distinction through Goryeo Buddhist art and court; it decides what the next comparison can and cannot prove.",
+     "narration": "Metalwork, lacquer, and inlaid celadon served an aristocratic culture that also funded temples and manuscripts. Court, aristocratic, temple, and export uses differed; shipwreck cargoes evidence distribution. Korea and Japan shared Buddhist texts, Chinese models, and sea routes, and still made distinct arts. Follow the eye path the maker built: where does contrast pull you first, what is withheld until later, and what remains deliberately hard to read? Designs cut into clay, filled with white or black slip, then glazed and fired. In Heian Japan, about 794 to 1185, court women and men wrote poetry, kept diaries, and commissioned emaki, picture scrolls that unroll a tale scene by scene.",
      "slideTitle": "Goryeo Buddhist art and court",
      "slideBullets": [
-      "Metalwork, lacquer, and inlaid celadon served an aristocratic culture that also funded temples and…",
-      "Emaki unroll tale and text together in sequence",
+      "McKillop and Portal place celadon within long Korean ceramic history and current archaeology, updating…",
+      "Goryeo celadon: sanggam inlay under a jade-like glaze",
       "Interpretation: attributed, contested"
      ],
      "sourceRefs": [
       {
-       "source": "portal-2000",
-       "locator": "goryeo buddhist art and court"
-      },
-      {
        "source": "mckillop-portal-2024",
-       "locator": "goryeo buddhist art and court"
+       "locator": "goryeo celadon and sanggam inlay"
       }
      ]
     },
@@ -7442,6 +8174,106 @@ export const SECTION_04_UNITS: ArtUnit[] = [
       {
        "source": "mckillop-portal-2024",
        "locator": "lacquer, exchange, and comparison"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Inlay steps beside a crane-and-cloud celadon vase — the order of cutting, filling, glazing and firing explains what the eye sees",
+     "narration": "Take the grey-green vase and read it from the inside out. At the bottom of the stack is the clay body. Into it the potter cut the outline of a crane or a cloud. Those hollows were then filled with white or black slip. Over everything went the glaze, and only then the firing. That order matters when you describe what you see. The bird is not painted on top of the shine. It is set into the body and seen through the glaze, which is why the drawing and the colour seem to share one skin. So in your own description, say cut, filled, glazed, fired, in that sequence.",
+     "slideTitle": "Reading a crane from clay to glaze",
+     "slideBullets": [
+      "Design is cut into the clay body",
+      "White or black slip fills the hollows",
+      "The image is seen through the glaze"
+     ],
+     "sourceRefs": [
+      {
+       "source": "mckillop-portal-2024",
+       "locator": "goryeo celadon and sanggam inlay"
+      },
+      {
+       "source": "portal-2000",
+       "locator": "goryeo celadon and sanggam inlay"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Emaki section with flat colour and an opened-roof interior — the high viewpoint and unrolling sequence are narrative tools, not mistakes",
+     "narration": "A common misreading treats the missing roofs in yamato-e as an error, as if the painter could not manage a building. Look at what the choice does. From a high viewpoint, with the roof taken away, you can see who is inside, who is apart from whom, and what the patterned clothes and setting suggest about the season. It is a way of organising a story. An emaki is unrolled in sections, so you do not take in the whole tale at once. Text and image take turns. If you describe one opened section as though it were a framed picture on a wall, you lose the sequence that makes it narrative.",
+     "slideTitle": "Why the roofs are gone",
+     "slideBullets": [
+      "Removed roofs open interiors to the viewer",
+      "Patterns and setting can suggest season",
+      "Unrolling in sections creates the narrative sequence"
+     ],
+     "sourceRefs": [
+      {
+       "source": "mason-2005",
+       "locator": "heian court and emaki"
+      },
+      {
+       "source": "portal-2000",
+       "locator": "heian court and emaki"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Carved wooden figure set against monochrome ink — assembled wood and adapted ink models answer different patrons and settings",
+     "narration": "Set a Kamakura figure beside a Muromachi ink painting and the skills pull in very different directions. The sculptor joins blocks of wood, carves them, and works toward a body with presence: a forceful face, drapery, something that can hold its place in a rebuilt temple. Assembled construction suits large icons, and workshops such as the Kei school made it part of their practice. The ink painter works in monochrome and adapts Song and Yuan models for a Zen or shogunal setting. Adapting is the key verb. A Chinese model tells you where an idea came from; it does not make the Japanese painting a copy. Judge each by what its patrons and setting asked of it.",
+     "slideTitle": "Carving presence, adapting ink",
+     "slideBullets": [
+      "Joined wood blocks support large, forceful icons",
+      "Muromachi painters adapted Song and Yuan models",
+      "A borrowed model does not mean copying"
+     ],
+     "sourceRefs": [
+      {
+       "source": "mason-2005",
+       "locator": "kamakura sculpture and muromachi ink"
+      },
+      {
+       "source": "mckillop-portal-2024",
+       "locator": "kamakura sculpture and muromachi ink"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Gold-on-silk Amitabha with a route marked by question marks — a general pattern of survival in Japan cannot prove how one work travelled",
+     "narration": "Suppose a label says a Goryeo painting of Amitabha is now in a Japanese collection. Your surveys, Portal and McKillop, are where you would check the Korean context: gold line and colour on silk, court and temple devotion, and the fact that many such paintings were preserved and venerated in Japan. That general pattern does not tell you how this particular work crossed the sea. Gift, trade, piracy, war, and colonial-era acquisition are different mechanisms, and each needs its own record. A mismatch would be a sentence that says the icon arrived as a gift when the ownership history shows nothing of the kind. Where the trail runs out, write that the route is unknown.",
+     "slideTitle": "How did this icon cross the sea?",
+     "slideBullets": [
+      "Surveys give context, not every object's route",
+      "Each transfer mechanism needs its own record",
+      "State plainly when the route is unknown"
+     ],
+     "sourceRefs": [
+      {
+       "source": "portal-2000",
+       "locator": "goryeo buddhist art and court"
+      },
+      {
+       "source": "mckillop-portal-2024",
+       "locator": "lacquer, exchange, and comparison"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Three-part plan of celadon, emaki and one later work — process verbs organise a comparison without bridge or copy framing",
+     "narration": "When you plan the three-hundred-word comparison, let the verbs do your sorting. A celadon is cut, inlaid, glazed, and fired; say which kiln technique you see and who might have used the vessel. An emaki is unrolled and read; say what one section shows and what comes through sequence. For the third work, pick either sculpture or ink, not both, so you have room to explain its process. Give every object a period, a setting, and a technique. Avoid calling Korea a bridge or Japan a copier. Instead, say what a kiln, a court, and a temple or monastery each required, and note any crossing of the sea you can document.",
+     "slideTitle": "Let the verbs sort your essay",
+     "slideBullets": [
+      "Name each work's period, setting and technique",
+      "Choose sculpture or ink to save room",
+      "Skip bridge and copier framing"
+     ],
+     "sourceRefs": [
+      {
+       "source": "mckillop-portal-2024",
+       "locator": "korea and japan ii: celadon, buddhist art, emaki, and ink"
+      },
+      {
+       "source": "portal-2000",
+       "locator": "korea and japan ii: celadon, buddhist art, emaki, and ink"
       }
      ]
     },
@@ -8140,6 +8972,11 @@ export const SECTION_04_UNITS: ArtUnit[] = [
     "Slide: detail view for Mongol khanates and makers — Nasij gold-brocaded silk and kesi tapestry joined steppe, Chinese, and Iranian taste and technique.",
     "Slide: section title Mechanisms and evidence — frame the question this section answers.",
     "Slide: Painted banquet scene or silver vessel with figural decoration — Trade, gift, tribute, pilgrimage, migration, and captivity are different mechanisms with different evidence.",
+    "Slide: Painted scroll with central deity, attendants, and textile mounting — reading a thangka from its centre outward shows how image, setting, and use fit together",
+    "Slide: Silk textile woven with gold thread in a repeating pattern beside a schematic route map — a shared pattern raises a question about direction that resemblance cannot answer",
+    "Slide: Gold-thread silk with a labelled movement diagram — building a short trace of nasij means pairing each claim about movement with a mechanism and a change",
+    "Slide: Diagram of cities with labelled mechanisms — checking a claim about named Tibetan painting traditions against its cited locator shows what a source can and cannot settle",
+    "Slide: Painted banquet scene beside a map of oasis cities — what survives and where it now sits limits how confidently you can describe the original world",
     "Slide: comparison table — mechanism, material, patron, and uncertainty side by side."
    ],
    "deepScript": [
@@ -8376,6 +9213,102 @@ export const SECTION_04_UNITS: ArtUnit[] = [
       {
        "source": "clunas-2009",
        "locator": "mechanisms and evidence"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Painted scroll with central deity, attendants, and textile mounting — reading a thangka from its centre outward shows how image, setting, and use fit together",
+     "narration": "Take the thangka and read it in order. Start at the centre, with the main deity, and ask what makes that figure the focus. Then move to the attendants, and notice how they arrange attention around the middle. Next, go to the textile mounting. It is easy to crop out in your mind, but it is what lets a painting work as a scroll that can be carried and shown. After that, ask about the back, where a consecration inscription may belong to the work itself. Only then ask about use: teaching, meditation, ritual. If the scroll is still in religious use, that changes what you may show and say, not just what you conclude.",
+     "slideTitle": "Reading a scroll from centre to back",
+     "slideBullets": [
+      "Centre first, then attendants, then textile mounting",
+      "The verso inscription belongs to the work",
+      "Continuing religious use shapes what you may show"
+     ],
+     "sourceRefs": [
+      {
+       "source": "jackson-1996",
+       "locator": "tibetan thangka and lineage"
+      },
+      {
+       "source": "met-heilbrunn",
+       "locator": "tibetan thangka and lineage"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Silk textile woven with gold thread in a repeating pattern beside a schematic route map — a shared pattern raises a question about direction that resemblance cannot answer",
+     "narration": "Here is a tempting mistake. You see a repeating animal pattern on a gold-woven silk, you recall something similar from another region, and you draw an arrow. But which way does it point? Resemblance is silent on that. The pattern might have moved on a traded cloth, as a gift or tribute, or in the hands of a weaver who was relocated against their will. Each possibility asks for different evidence. A findspot tells you where something ended up, which may be far from where it was made. A dated inscription can fix a moment. Materials analysis can speak to what the object is made from. Without support of that kind, say the two are related in appearance and leave the direction open.",
+     "slideTitle": "When two patterns look alike",
+     "slideBullets": [
+      "Resemblance alone gives an arrow no direction",
+      "Findspot and place of making may differ",
+      "Gifts, trade, and captivity need different proof"
+     ],
+     "sourceRefs": [
+      {
+       "source": "clunas-2009",
+       "locator": "mechanisms and evidence"
+      },
+      {
+       "source": "met-heilbrunn",
+       "locator": "mechanisms and evidence"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Gold-thread silk with a labelled movement diagram — building a short trace of nasij means pairing each claim about movement with a mechanism and a change",
+     "narration": "Suppose you choose gold brocade for the written task. Open with the object and its material: silk woven with gold, the cloth called nasij, associated with Mongol-era courts. Next, give two regions, say China and Iran, and place the movement in the era that began with the thirteenth-century conquests. Then name the mechanism. Do not stop at the word exchange. Say that artisans were relocated, that coercion and court employment both operated, and show which one your evidence supports. After that, describe what changed, in technique or in taste, and what a new patron may have made of the cloth. Close with what you cannot establish. A good answer might admit that the maker is unnamed, or that the route is only schematic.",
+     "slideTitle": "Writing the gold brocade trace",
+     "slideBullets": [
+      "Lead with object, material, two regions, and period",
+      "Name the mechanism, including coercion where relevant",
+      "End by stating what remains uncertain"
+     ],
+     "sourceRefs": [
+      {
+       "source": "clunas-2009",
+       "locator": "mongol khanates and makers"
+      },
+      {
+       "source": "met-heilbrunn",
+       "locator": "mongol khanates and makers"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Diagram of cities with labelled mechanisms — checking a claim about named Tibetan painting traditions against its cited locator shows what a source can and cannot settle",
+     "narration": "Consider how you would check the claim that Tibetan painting was not anonymous folk production. The cited support is Jackson, under Tibetan thangka and lineage. What the unit draws from it is specific: named painter traditions, manuals of proportion, and regional styles. So look for those three things. A named tradition answers the charge of anonymity. A manual shows that proportion was taught and written down. Neither one, by itself, tells you who painted a particular unsigned scroll. That would be a mismatch: moving from a documented tradition to a confident attribution for one object. The same care applies to Sogdian, Uyghur, and Mongol claims. Match each to the locator on its own topic, and do not let one region's evidence stand in for another's.",
+     "slideTitle": "What Jackson can settle",
+     "slideBullets": [
+      "Look for named traditions, manuals, and regional styles",
+      "A tradition does not attribute one unsigned scroll",
+      "Keep each region's evidence with its own claim"
+     ],
+     "sourceRefs": [
+      {
+       "source": "jackson-1996",
+       "locator": "tibetan thangka and lineage"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Painted banquet scene beside a map of oasis cities — what survives and where it now sits limits how confidently you can describe the original world",
+     "narration": "Finally, think about the gaps. Wall painting and textiles survive unevenly, so a place with little painted evidence was not necessarily a place with little painting. What you can study has also passed through later hands. Russian and Soviet excavation histories affect what survives of Sogdian sites and where it is kept. Some cave murals were cut out and taken into foreign collections. When you meet a single panel, picture the missing wall around it. Neighbouring figures, inscriptions in one language or several, and a donor's place in the scheme may all bear on meaning. So a careful description says what is present, notes that it was removed if it was, and avoids treating the fragment as the whole community.",
+     "slideTitle": "The wall around the fragment",
+     "slideBullets": [
+      "Uneven survival does not show an original absence",
+      "Excavation history affects what survives and where",
+      "A removed panel is not a whole community"
+     ],
+     "sourceRefs": [
+      {
+       "source": "clunas-2009",
+       "locator": "uyghur oasis cultures"
+      },
+      {
+       "source": "jackson-1996",
+       "locator": "sogdian cities and merchants"
       }
      ]
     },
@@ -9073,6 +10006,11 @@ export const SECTION_04_UNITS: ArtUnit[] = [
     "Slide: detail view for Swahili coast towns — Imported Chinese porcelain, Islamic glass, and local ceramics in excavated layers map Indian Ocean exchange.",
     "Slide: section title Ethiopia: Lalibela and manuscripts — frame the question this section answers.",
     "Slide: Cast head with smooth naturalistic face, scarification lines, and beaded regalia — Lalibela's rock-hewn churches were cut downward into living rock under Zagwe patronage, still used for worship.",
+    "Slide: Cast head with smooth face, scarification lines, and beaded regalia — looking in stages separates what the metal shows from what only Yoruba knowledge can explain",
+    "Slide: Map diagram linking Ife and Benin, each with its own timeline — a tradition of origin and the dates of surviving heads are two different kinds of evidence",
+    "Slide: Curved granite wall enclosing a conical tower — a practice answer on Great Zimbabwe moves from fitted stone to social claim to the record of colonial denial",
+    "Slide: Diagram of a coastal town's excavated layers with porcelain, glass, and local pottery — checking the Swahili claim means asking what each find can support",
+    "Slide: Cross-shaped church cut into living rock beside a cast head — removal to museums and continuing worship call for different kinds of care",
     "Slide: comparison table — mechanism, material, patron, and uncertainty side by side."
    ],
    "deepScript": [
@@ -9301,6 +10239,106 @@ export const SECTION_04_UNITS: ArtUnit[] = [
      ]
     },
     {
+     "beat": "Slide: Cast head with smooth face, scarification lines, and beaded regalia — looking in stages separates what the metal shows from what only Yoruba knowledge can explain",
+     "narration": "Spend some time on an Ife head, and take it in stages. First, the material and process: brass, cast by lost-wax, with walls that are thin. That tells you about control, since thin casting with fine surface detail is a demanding thing to achieve. Second, the face. Its surface is smooth and strikingly naturalistic. Third, the lines of scarification and the beaded regalia, which mark identity. Here your eyes reach a limit. You can describe where the lines run and how the beads sit, but what they say depends on Yoruba knowledge. Resist the urge to supply a meaning of your own. Finally, bring in kingship and ancestry: the naturalism serves a royal and ancestral presence, so a lifelike face need not be read as a casual likeness of an individual.",
+     "slideTitle": "An Ife head in four passes",
+     "slideBullets": [
+      "Process first: thin-walled lost-wax brass casting",
+      "Describe markings before claiming what they mean",
+      "Naturalism serves royal and ancestral presence"
+     ],
+     "sourceRefs": [
+      {
+       "source": "visona-2008",
+       "locator": "ife casting and naturalism"
+      },
+      {
+       "source": "met-heilbrunn",
+       "locator": "ife casting and naturalism"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Map diagram linking Ife and Benin, each with its own timeline — a tradition of origin and the dates of surviving heads are two different kinds of evidence",
+     "narration": "The link between Ife and Benin is a good test of your reasoning. Edo tradition says court casting came from a caster sent from Ife, often placed in the thirteenth or fourteenth century. The surviving royal heads are usually dated later than that. A common misreading is to merge the two and announce that a particular head you can see today was made at the start. Another is to throw out the tradition because the objects do not match it in date. Neither follows. The tradition records how the Edo account their court art. The dating of a head concerns that head. Say both, and say there is a gap between them. And keep the later plaques where they belong, in a later stage of the story.",
+     "slideTitle": "A tradition and a date disagree",
+     "slideBullets": [
+      "Edo tradition points to a caster from Ife",
+      "Surviving royal heads are usually dated later",
+      "Report the gap; do not merge or dismiss"
+     ],
+     "sourceRefs": [
+      {
+       "source": "visona-2008",
+       "locator": "benin beginnings"
+      },
+      {
+       "source": "met-heilbrunn",
+       "locator": "benin beginnings"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Curved granite wall enclosing a conical tower — a practice answer on Great Zimbabwe moves from fitted stone to social claim to the record of colonial denial",
+     "narration": "Say you pick Great Zimbabwe for the written task. Begin by naming the tradition as Shona, the span as about 1100 to 1450, and the material as granite. Then let technique carry the argument. The stones were laid in courses and fitted without mortar, curving into enclosures. From there you can make a social claim: these walls enclosed elite and ritual spaces. For trade, use gold, ivory, and imported beads and ceramics to show that an inland capital reached the Indian Ocean. Keep the soapstone birds honest by saying their meaning is debated. End with the later history. Colonial writers denied that Africans built the site, and archaeology established Shona building and occupation. Notice that you never needed a European comparison.",
+     "slideTitle": "Drafting the Great Zimbabwe answer",
+     "slideBullets": [
+      "State Shona builders, about 1100 to 1450, granite",
+      "Argue from coursed stone fitted without mortar",
+      "Close with colonial denial and archaeology's correction"
+     ],
+     "sourceRefs": [
+      {
+       "source": "visona-2008",
+       "locator": "great zimbabwe and stone building"
+      },
+      {
+       "source": "met-heilbrunn",
+       "locator": "great zimbabwe and stone building"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Diagram of a coastal town's excavated layers with porcelain, glass, and local pottery — checking the Swahili claim means asking what each find can support",
+     "narration": "How would you check the claim that imported goods were used and revalued in Swahili towns? The relevant locator is Swahili coast towns, cited to Visonà and co-authors and to the Met's Heilbrunn resource. In the unit, the physical evidence is Chinese porcelain, Islamic glass, and local ceramics together in excavated layers. That association supports contact and exchange across the Indian Ocean. It does not, by itself, tell you who owned a bowl or what it meant to them. For that, you would want its setting, such as a house, a tomb, or a mosque. A mismatch would be using imports to argue that the town was foreign. Local pottery, coral-rag building, and household life all point to an African, Muslim, maritime culture.",
+     "slideTitle": "What a porcelain sherd can prove",
+     "slideBullets": [
+      "Shared layers support contact across the Indian Ocean",
+      "Ownership and meaning need evidence of setting",
+      "Imports do not make a town foreign"
+     ],
+     "sourceRefs": [
+      {
+       "source": "visona-2008",
+       "locator": "swahili coast towns"
+      },
+      {
+       "source": "met-heilbrunn",
+       "locator": "swahili coast towns"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Cross-shaped church cut into living rock beside a cast head — removal to museums and continuing worship call for different kinds of care",
+     "narration": "Compare what happens to works after they are made. A Benin work taken in 1897 may now sit in a foreign museum, far from the court that commissioned and used it. An account of it should say how it left and that restitution claims are live. A Lalibela church is a different case. It was cut downward from the rock, so the building and its site cannot be separated, and people still worship there. The question is less about where it went and more about how you approach it: what protocol worship requires, and whether you have rights to use a particular image. Ethiopian manuscripts call for similar care. In both cases, present-day people have a stake, so your description should not treat the work as a silent specimen.",
+     "slideTitle": "Looted works and living churches",
+     "slideBullets": [
+      "Benin displays should state the 1897 looting",
+      "Lalibela churches remain places of worship",
+      "Check protocol and rights for each image"
+     ],
+     "sourceRefs": [
+      {
+       "source": "heldman-1993",
+       "locator": "ethiopia: lalibela and manuscripts"
+      },
+      {
+       "source": "visona-2008",
+       "locator": "benin beginnings"
+      }
+     ]
+    },
+    {
      "beat": "Slide: comparison table — mechanism, material, patron, and uncertainty side by side.",
      "narration": "Argue from casting, stone architecture, coral-rag towns, and rock-hewn churches in regional terms. Terracotta figures and pavement shards evidence ritual practice beyond court portraiture. Early Benin, the Edo kingdom, began the court casting tradition that later produced famous plaques and heads; its beginnings belong here, its later centuries in later units. If a material or form travelled, name the mechanism you are proposing: trade, gift, tribute, migration, conquest, pilgrimage, or a travelling maker. To test yourself, apply the unit standard: names tradition, chronology, and material; Argues from technique, not resemblance to Europe. Keep this distinction in view: cut downward into living rock under Zagwe patronage.",
      "slideTitle": "Synthesis: what the evidence can show",
@@ -9488,7 +10526,7 @@ export const SECTION_04_UNITS: ArtUnit[] = [
    "americas-classic-maya-teotihuacan-moche-nazca"
   ],
   "outcome": "Compare Mexica, Mixtec, Chimú, and early Inca state arts and tribute goods.",
-  "entry": "Postclassic is a shelf label for Mesoamerica after about 900, not a decline after Classic Maya and Teotihuacan. Mexica, often called Aztec, builders raised Tenochtitlan on a lake island and carved stone monuments that joined cosmology, sacrifice, calendar, and empire. Featherwork, turquoise mosaic, gold, and cotton arrived as tribute, payments demanded from subject peoples, and were remade by court specialists. Mixtec artists in Oaxaca painted codices, folded screen books, with genealogies and histories in vivid pictorial writing, and worked gold and turquoise with great precision. In the Andes, Chimú rulers built Chan Chan, a vast adobe city of walled compounds near the Peruvian coast, and produced blackware ceramics and fine textiles. Inca expansion from Cusco after about 1438 joined finely fitted stone masonry, terraces, roads, and woven tunics whose patterns signalled rank and region. Cloth in the Andes could outrank metal in value. Across both regions, state art organised labour and tribute. Ask who made the object, who was forced or honoured to supply its materials, where it was displayed or buried, and how Spanish conquest later melted, burned, collected, or renamed it. Splendour and coercion belong in the same analysis. Feathers, turquoise, cotton, adobe, stone, and woven wool all carry labour histories; the rarer the material at the capital, the longer the chain of hands behind it.",
+  "entry": "Across the Americas after about 900, Postclassic Mesoamerica and the Andes to the Inca built states, cities, and image systems on different foundations. Postclassic is a shelf label for Mesoamerica after about 900, not a decline after Classic Maya and Teotihuacan. Mexica, often called Aztec, builders raised Tenochtitlan on a lake island and carved stone monuments that joined cosmology, sacrifice, calendar, and empire. Featherwork, turquoise mosaic, gold, and cotton arrived as tribute, payments demanded from subject peoples, and were remade by court specialists. Mixtec artists in Oaxaca painted codices, folded screen books, with genealogies and histories in vivid pictorial writing, and worked gold and turquoise with great precision. In the Andes, Chimú rulers built Chan Chan, a vast adobe city of walled compounds near the Peruvian coast, and produced blackware ceramics and fine textiles. Inca expansion from Cusco after about 1438 joined finely fitted stone masonry, terraces, roads, and woven tunics whose patterns signalled rank and region. Cloth in the Andes could outrank metal in value. Across both regions, state art organised labour and tribute. Ask who made the object, who was forced or honoured to supply its materials, where it was displayed or buried, and how Spanish conquest later melted, burned, collected, or renamed it. Splendour and coercion belong in the same analysis. Feathers, turquoise, cotton, adobe, stone, and woven wool all carry labour histories; the rarer the material at the capital, the longer the chain of hands behind it.",
   "study": [
    {
     "heading": "Mexica Tenochtitlan and state stone",
@@ -9956,6 +10994,11 @@ export const SECTION_04_UNITS: ArtUnit[] = [
     "Slide: detail view for Inca stone, cloth, and roads — Woven tunics with tocapu pattern blocks signalled rank, region, and state distribution of cloth.",
     "Slide: section title Conquest and survival — frame the question this section answers.",
     "Slide: Turquoise mosaic object or carved stone with calendar and deity imagery — Spanish conquest melted gold, burned codices, and collected featherwork and turquoise into European treasuries.",
+    "Slide: Flow diagram from tribute materials through workshops to display — tracing a Mexica mosaic backward exposes the chain of hands behind it",
+    "Slide: Codex page with figures, place signs, and genealogy — pictorial writing depends on convention, so resemblance alone can mislead",
+    "Slide: Black ceramic vessel beside a woven tunic with pattern blocks — adobe, blackware, and cloth each need a different kind of evidence check",
+    "Slide: Turquoise mosaic and woven tunic placed side by side — a strong comparison runs both objects through the same questions",
+    "Slide: State art diagram with a break after display marking conquest — what is missing shapes the argument as much as what survives",
     "Slide: comparison table — mechanism, material, patron, and uncertainty side by side."
    ],
    "deepScript": [
@@ -10179,6 +11222,106 @@ export const SECTION_04_UNITS: ArtUnit[] = [
      "sourceRefs": [
       {
        "source": "miller-2019",
+       "locator": "conquest and survival"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Flow diagram from tribute materials through workshops to display — tracing a Mexica mosaic backward exposes the chain of hands behind it",
+     "narration": "Start with a turquoise mosaic and read it backward, from display to source. At the end of the chain, you see a finished court object at the capital. One step earlier, you have a specialist workshop, where someone with rare skill set the pieces into place. Before that comes tribute, a demand placed on a subject people. Earlier still are the distant regions where the material originated, and the people who gathered and carried it. Notice how little of that the surface announces. The shine tells you about skill and prestige. It does not tell you whether a supplier felt honoured or forced. For that, you need evidence about extraction, such as tribute lists, set beside the surviving goods themselves.",
+     "slideTitle": "Reading a mosaic backward",
+     "slideBullets": [
+      "Finished object, workshop, tribute demand, distant source",
+      "Surface shows skill, not the supplier's experience",
+      "Tribute lists and surviving goods work together"
+     ],
+     "sourceRefs": [
+      {
+       "source": "miller-2019",
+       "locator": "mexica tenochtitlan and state stone"
+      },
+      {
+       "source": "met-heilbrunn",
+       "locator": "mexica tenochtitlan and state stone"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Codex page with figures, place signs, and genealogy — pictorial writing depends on convention, so resemblance alone can mislead",
+     "narration": "Here is a mistake that is easy to make with a Mixtec codex. You see figures and signs, and you start telling a story from whatever they seem to resemble. But this is writing, and writing runs on convention. A place sign names a particular place. A figure belongs to a genealogy, a marriage, or a war. The screenfold was also read alongside oral performance, so the page was never the whole event. A careful description therefore separates two things: what you can see, such as linked figures beside a sign, and what a trained reading says those links mean. Then add survival. The codices came through conquest unevenly, so the ones available today cannot be assumed to represent everything Mixtec painters recorded.",
+     "slideTitle": "When a picture is a sentence",
+     "slideBullets": [
+      "Signs work by convention, not resemblance alone",
+      "Oral performance completed what the page held",
+      "Uneven survival limits what codices can represent"
+     ],
+     "sourceRefs": [
+      {
+       "source": "miller-2019",
+       "locator": "mixtec codices and goldwork"
+      },
+      {
+       "source": "stone-2012",
+       "locator": "mixtec codices and goldwork"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Black ceramic vessel beside a woven tunic with pattern blocks — adobe, blackware, and cloth each need a different kind of evidence check",
+     "narration": "Andean material asks you to change your checks with each medium. Take an adobe wall at Chan Chan. Because adobe erodes and gets restored, your first question is whether you are looking at original fabric or reconstruction. Take a blackware vessel. Some were made with moulds and produced at scale, for burial and for use, so one pot should not automatically be treated as a unique royal commission. Now take an Inca tunic. Its tocapu blocks signalled rank and region, and the state distributed cloth, so the pattern is social information. What you should resist is ranking all three by glitter. In the Andes, a fine textile could be worth more than metal, because of its labour, its pattern, and the system that handed it out.",
+     "slideTitle": "Three media, three different questions",
+     "slideBullets": [
+      "Adobe: separate original fabric from reconstruction",
+      "Blackware: mould production means scale, not uniqueness",
+      "Tunics: pattern and distribution carried social value"
+     ],
+     "sourceRefs": [
+      {
+       "source": "stone-2012",
+       "locator": "chimú chan chan and coastal production"
+      },
+      {
+       "source": "stone-2012",
+       "locator": "inca stone, cloth, and roads"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Turquoise mosaic and woven tunic placed side by side — a strong comparison runs both objects through the same questions",
+     "narration": "Suppose you pair a Mexica turquoise mosaic with an Inca tunic for the comparison task. Give each one its culture, date range, and material before you interpret anything. Then run both through the same sequence, so the contrast is fair. Who supplied the material? Who worked it, and under what demand? Where was it shown, and was it ever buried? How did it survive the conquest era? Keep display, burial, and later collecting as separate stages, because a museum case is not the original setting. If you don't know whether your particular piece came from a grave, say so. And where funerary or sacred material is involved, record that descendant communities may have protocols that apply, whatever a museum licence permits.",
+     "slideTitle": "Building a fair two-object comparison",
+     "slideBullets": [
+      "Fix culture, date range, and material first",
+      "Ask both objects identical questions in order",
+      "State unknown burial history instead of guessing"
+     ],
+     "sourceRefs": [
+      {
+       "source": "stone-2012",
+       "locator": "americas iii: postclassic mesoamerica, the andes to the inca, chimú"
+      },
+      {
+       "source": "miller-2019",
+       "locator": "conquest and survival"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: State art diagram with a break after display marking conquest — what is missing shapes the argument as much as what survives",
+     "narration": "Finally, think about what the conquest did to your sample. Gold could be melted, so a work might vanish as an object while its metal carried on. Codices could be burned. Featherwork and turquoise could be collected into European treasuries, which saved some pieces while moving them far from their makers. These are different fates, and they skew the record in different ways. So if you find few gold works, that scarcity does not show that gold was unimportant or rarely worked. It may reflect destruction. Equally, a piece preserved in a treasury arrives with a colonial history attached, including new names and new uses. Put that history in the caption, along with any claims made by maker communities and descendants.",
+     "slideTitle": "How destruction skews the sample",
+     "slideBullets": [
+      "Melting, burning, and collecting are different fates",
+      "Scarcity today does not prove past unimportance",
+      "Captions should carry colonial history and claims"
+     ],
+     "sourceRefs": [
+      {
+       "source": "met-heilbrunn",
+       "locator": "conquest and survival"
+      },
+      {
+       "source": "stone-2012",
        "locator": "conquest and survival"
       }
      ]
@@ -10885,6 +12028,11 @@ export const SECTION_04_UNITS: ArtUnit[] = [
     "Slide: detail view for Melanesian exchange — Kula exchange in the Massim and other systems value circulation and relationship, not accumulation alone.",
     "Slide: section title Aboriginal continuity and protocol — frame the question this section answers.",
     "Slide: Carved wooden ancestral figure with spiral surface patterning — Aboriginal Australian art traditions continued under community law through the centuries covered here and beyond.",
+    "Slide: Carved wooden ancestral figure with spiral surface patterning — looking moves from visible form to the limits of what form reveals",
+    "Slide: Stone figures on a coastal platform facing inland — a standing moai today may represent several separate moments",
+    "Slide: Valuables moving in a ring between communities — a shelved exchange object loses the movement that gave it meaning",
+    "Slide: Bark cloth with geometric pattern bands — a good practice answer joins visible pattern, knowledge holders, and an explicit image decision",
+    "Slide: Layered check of licence, community protocol, and permission — an open licence cannot answer a question of cultural authority",
     "Slide: comparison table — mechanism, material, patron, and uncertainty side by side."
    ],
    "deepScript": [
@@ -11126,6 +12274,106 @@ export const SECTION_04_UNITS: ArtUnit[] = [
       "Date: range and basis"
      ],
      "sourceRefs": [
+      {
+       "source": "brown-ellis-2024",
+       "locator": "aboriginal continuity and protocol"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Carved wooden ancestral figure with spiral surface patterning — looking moves from visible form to the limits of what form reveals",
+     "narration": "Take a carved wooden ancestral figure with spirals across its surface. Begin with what your eyes can support. It is wood, it is carved, it presents a figure, and the patterning flows over the body. The next step is context. Did it belong to a meeting house, a storehouse, a canoe, or a treasure box? That setting changes what the figure was doing and who encountered it. Then comes whakapapa. Curves can carry genealogy, but you cannot recover a named ancestor just by staring at a spiral. The name and the line of descent come from the iwi or hapū connected to the work. Regional styles differ too, so don't let one familiar figure stand for all Māori carving.",
+     "slideTitle": "What the spiral can't tell you",
+     "slideBullets": [
+      "Describe material and form before interpreting",
+      "Original setting changes what the figure does",
+      "Ancestor names come from connected communities"
+     ],
+     "sourceRefs": [
+      {
+       "source": "brown-ellis-2024",
+       "locator": "whakairo, whakapapa, and meeting houses"
+      },
+      {
+       "source": "brunt-thomas-2012",
+       "locator": "whakairo, whakapapa, and meeting houses"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Stone figures on a coastal platform facing inland — a standing moai today may represent several separate moments",
+     "narration": "A row of standing moai can look as if nothing has happened to it. Read it instead as layers of events. Stone was quarried at Rano Raraku. Each figure was moved and then raised on an ahu, turned toward the people living inland. Additions such as a red scoria topknot or inlaid eyes mark further phases. Later, moai were toppled, which records a change in social and political authority. And where you see one upright again, someone in modern times decided to put it back. So when you date what is in front of you, ask which moment you mean: carving, first erection, or restoration. A caption that gives one date and stops there folds very different histories into one.",
+     "slideTitle": "One figure, many moments",
+     "slideBullets": [
+      "Quarrying, moving, and raising are distinct stages",
+      "Toppling signals shifting social and political authority",
+      "Say which moment a date refers to"
+     ],
+     "sourceRefs": [
+      {
+       "source": "brunt-thomas-2012",
+       "locator": "rapa nui moai and ahu"
+      },
+      {
+       "source": "brown-ellis-2024",
+       "locator": "rapa nui moai and ahu"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Valuables moving in a ring between communities — a shelved exchange object loses the movement that gave it meaning",
+     "narration": "Imagine a shell valuable resting alone in a museum case. A visitor might reasonably conclude that it was treasure, something to gather and keep. That reading misses the point. In exchange systems such as kula in the Massim, value depended on circulation. Passing an object on created obligation, relationship, and rank. The case stops the very action that made it matter. The ring diagram helps, but treat it as a principle only. It does not show the route, the rules, or the partners of any particular system, and pigs, feather money, and carved objects should not be assumed to move in the same way. Ask who gave, who received, what was owed afterwards, and how the object left that movement.",
+     "slideTitle": "Valuables that were meant to move",
+     "slideBullets": [
+      "Circulation, not hoarding, generated value",
+      "A ring diagram shows principle, not specific routes",
+      "Ask who gave, received, and owed"
+     ],
+     "sourceRefs": [
+      {
+       "source": "brunt-thomas-2012",
+       "locator": "melanesian exchange"
+      },
+      {
+       "source": "local-contexts",
+       "locator": "melanesian exchange"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Bark cloth with geometric pattern bands — a good practice answer joins visible pattern, knowledge holders, and an explicit image decision",
+     "narration": "Say you choose bark cloth for the written task. Name the practice, and name the people and place only as precisely as your record allows. A label that just says Pacific textile is too thin. Describe the geometric bands and whether they look painted or rubbed. Then connect form to social knowledge: these patterns can carry design knowledge, often held by women. Be careful with the next move. A repeated band is not automatically a map or a family line, so claim genealogy or navigation only where evidence supports it. Finish with a decision. State who has authority over sharing the image, and whether you will show it, seek permission, or describe it in words alone. Any of those needs a reason.",
+     "slideTitle": "Writing about a piece of tapa",
+     "slideBullets": [
+      "Name people and place only as records allow",
+      "Don't read pattern as map without evidence",
+      "End with a reasoned, explicit image decision"
+     ],
+     "sourceRefs": [
+      {
+       "source": "brown-ellis-2024",
+       "locator": "moko, tapa, and fibre arts"
+      },
+      {
+       "source": "local-contexts",
+       "locator": "moko, tapa, and fibre arts"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Layered check of licence, community protocol, and permission — an open licence cannot answer a question of cultural authority",
+     "narration": "Picture an image of restricted Aboriginal material that comes with a licence allowing reuse. It might seem the matter is settled. It isn't. The licence speaks to legal permission, while community law may limit who can see the work, in what season, or at all. Traditional Knowledge Labels give communities a way to state those conditions, along with provenance. Read a label as information from the community about protocol. And don't treat a missing label as consent. Silence in a record leaves the question open, so you still have to find out who holds authority. If you cannot, teach without the image. You can explain that traditions continued under community law without reproducing anything that law protects.",
+     "slideTitle": "A licence is not consent",
+     "slideBullets": [
+      "Legal reuse terms do not override community law",
+      "Labels communicate protocol and provenance from communities",
+      "A missing label leaves authority unresolved"
+     ],
+     "sourceRefs": [
+      {
+       "source": "local-contexts",
+       "locator": "aboriginal continuity and protocol"
+      },
       {
        "source": "brown-ellis-2024",
        "locator": "aboriginal continuity and protocol"
@@ -11850,6 +13098,11 @@ export const SECTION_04_UNITS: ArtUnit[] = [
     "Slide: detail view for Romanesque churches and pilgrimage — Pilgrimage churches organised ambulatory routes around relics for visiting crowds.",
     "Slide: section title Reliquaries and portable holiness — frame the question this section answers.",
     "Slide: Manuscript page filled with interlace pattern and animal ornament — Reliquaries in gold, enamel, ivory, and crystal made saints' presence visible, portable, and processional.",
+    "Slide: Manuscript page dense with interlace and animals — an ordered way of looking shows how pattern prepares a reader for sacred text",
+    "Slide: Interlaced animals beside a list of object types — shared ornament alone cannot decide between Insular and Viking attribution",
+    "Slide: Diagram linking objects to court or monastery — the argument about early medieval media is tested one work at a time",
+    "Slide: Page, casket and doorway in three columns — the comparison task is organised by how each work makes people move",
+    "Slide: Church plan with portal, aisles, ambulatory and chapels — walking the route explains how crowds approached relics",
     "Slide: comparison table — mechanism, material, patron, and uncertainty side by side."
    ],
    "deepScript": [
@@ -12090,6 +13343,102 @@ export const SECTION_04_UNITS: ArtUnit[] = [
       {
        "source": "stokstad-medieval-2004",
        "locator": "reliquaries and portable holiness"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Manuscript page dense with interlace and animals — an ordered way of looking shows how pattern prepares a reader for sacred text",
+     "narration": "Take the manuscript page filled with interlace and animal ornament, and give it the slow look it asks for. Start with the whole surface. It is pattern from edge to edge, so your eye finds no sentence to hurry through. Next, choose one strand of interlace and follow it. Notice where it crosses, where it turns, and whether it ends in an animal's head or body. Then pull back again and ask what comes after this page: sacred text. That sequence matters for your interpretation. The ornament works as a threshold inside a book, and a reader meets it by turning to it, at close range, perhaps by candlelight. Describe those steps first, and only then say what the page does.",
+     "slideTitle": "Following one strand across a carpet page",
+     "slideBullets": [
+      "Survey the whole surface before any detail",
+      "Trace a single strand through crossings and turns",
+      "Read the page as a threshold to scripture"
+     ],
+     "sourceRefs": [
+      {
+       "source": "nees-2002",
+       "locator": "insular manuscripts and metalwork"
+      },
+      {
+       "source": "met-heilbrunn",
+       "locator": "insular manuscripts and metalwork"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Interlaced animals beside a list of object types — shared ornament alone cannot decide between Insular and Viking attribution",
+     "narration": "Here is a boundary case worth slowing down for. Suppose you meet an object covered in knotted animals and interlace. Is it Insular or Viking? Pattern alone will not settle that. Both traditions used interlace and animals, and styles moved with settlement, trade, raiding, and gift exchange, including through Britain and Ireland. So gather other evidence. What is the object: a Gospel book, a shrine, a brooch, a picture stone, a church portal? Where was it made or found, and what date range fits? Even the umbrella word Insular covers several distinct traditions. A careful answer might say that the ornament suggests contact, while the attribution rests on setting, material, and date. That wording is honest about what your eye can and cannot decide.",
+     "slideTitle": "Insular or Viking? When ornament overlaps",
+     "slideBullets": [
+      "Interlace and animals appear in both traditions",
+      "Check object type, findspot, material and date range",
+      "Separate signs of contact from firm attribution"
+     ],
+     "sourceRefs": [
+      {
+       "source": "stokstad-medieval-2004",
+       "locator": "viking art and diaspora"
+      },
+      {
+       "source": "nees-2002",
+       "locator": "insular manuscripts and metalwork"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Diagram linking objects to court or monastery — the argument about early medieval media is tested one work at a time",
+     "narration": "Consider how you would test the claim that early medieval art served courts and monasteries, rather than filling a dark gap between Rome and Gothic. The unit credits that emphasis to Nees. A useful check goes object by object. For a Carolingian work, look for evidence of a court or church patron and of Roman forms being revived on purpose. For an Insular Gospel book, look for monastic production. What would count as a mismatch? Something like a brooch or a hoard find may point to wealth and exchange more than to either setting. That would not sink the argument, but it would mark where it stops. A broad account can frame the pattern. It cannot, by itself, tell you who paid for one particular object.",
+     "slideTitle": "Putting the court-and-monastery argument on trial",
+     "slideBullets": [
+      "Nees frames early medieval art as institutional media",
+      "Seek patron or production evidence for each work",
+      "Broad patterns cannot identify a particular object's funder"
+     ],
+     "sourceRefs": [
+      {
+       "source": "nees-2002",
+       "locator": "europe i: insular, carolingian-ottonian, viking, romanesque"
+      },
+      {
+       "source": "nees-2002",
+       "locator": "carolingian and ottonian courts"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Page, casket and doorway in three columns — the comparison task is organised by how each work makes people move",
+     "narration": "For the comparison task, build your three hundred words around verbs. A page is opened, turned, and read. A reliquary is carried and approached. A portal is walked through. Give each work a short, equal share: tradition, date range, setting, one visible detail, then the movement it expects. Save some words for audience. A monastic reader, a court, and a pilgrim crowd do not meet art in the same way. Where your evidence stops, say so. Finally, add one sentence on limits: folio-specific image rights for the manuscript, or restraint about human remains for the reliquary. Discuss the container and its context, and leave the remains out of the spotlight.",
+     "slideTitle": "Writing the comparison around three verbs",
+     "slideBullets": [
+      "Reading, carrying and entering structure the answer",
+      "Give tradition, date, setting and one visible detail",
+      "End with rights or restraint limits"
+     ],
+     "sourceRefs": [
+      {
+       "source": "stokstad-medieval-2004",
+       "locator": "reliquaries and portable holiness"
+      },
+      {
+       "source": "met-heilbrunn",
+       "locator": "romanesque churches and pilgrimage"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Church plan with portal, aisles, ambulatory and chapels — walking the route explains how crowds approached relics",
+     "narration": "Trace a visit through the church plan, remembering that it is a modern diagram of a type. You come in under the carved doorway. The aisles lead you along the sides, past the central space, to the ambulatory, a walkway behind the altar, with chapels opening off it. The route lets a crowd come near relics and keep moving. Before applying this to a real building, check its own plan, because regional churches differ. The drawing explains a principle; it does not document any particular church.",
+     "slideTitle": "Walking from portal to ambulatory",
+     "slideBullets": [
+      "Enter, follow the aisles, circle behind the altar",
+      "The route brings moving crowds near relics",
+      "Check each real church against its own plan"
+     ],
+     "sourceRefs": [
+      {
+       "source": "stokstad-medieval-2004",
+       "locator": "romanesque churches and pilgrimage"
       }
      ]
     },
@@ -12813,6 +14162,11 @@ export const SECTION_04_UNITS: ArtUnit[] = [
     "Slide: detail view for Panel, altarpiece, and Books of Hours — Books of Hours privatised prayer for lay owners, with miniatures keyed to calendar and hours.",
     "Slide: section title Regional Gothic and limits — frame the question this section answers.",
     "Slide: Tall church interior with pointed arches, rib vaults, and coloured windows — English Decorated and Perpendicular, German hall churches, Spanish and Italian variants resist a French-only model.",
+    "Slide: Cross-section with thrust arrows — following the forces downward and outward explains why walls could open to glass",
+    "Slide: Painted wall contrasted with a glazed wall — one architectural feature cannot define Gothic across regions",
+    "Slide: Two timelines with different end points — mismatched date ranges show how to weigh a label against building evidence",
+    "Slide: Donor window beside a manuscript miniature — a strong written answer matches each audience claim to visible evidence",
+    "Slide: Nave interior set against a page held at home — pace and setting separate shared from private devotion",
     "Slide: comparison table — mechanism, material, patron, and uncertainty side by side."
    ],
    "deepScript": [
@@ -13057,6 +14411,106 @@ export const SECTION_04_UNITS: ArtUnit[] = [
       {
        "source": "wilson-2000",
        "locator": "regional gothic and limits"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Cross-section with thrust arrows — following the forces downward and outward explains why walls could open to glass",
+     "narration": "Trace the weight through the cross-section, arrow by arrow. Begin high up, at the vault, the stone ceiling overhead. Its ribs and pointed arches gather the push and steer it toward particular points. Some of that force travels down the pier. The sideways part is the troublesome one, because it would shove the upper wall outward. Here the flying buttress reaches across, catches that push, and delivers it to the outer support. Once those jobs are done by piers and buttresses, the wall between them no longer has to be a solid mass, and glass can fill it. Try explaining the chain aloud without the word light until the very end. If each link holds, your account of structure is sound.",
+     "slideTitle": "Following the thrust, arrow by arrow",
+     "slideBullets": [
+      "Ribs and arches direct force to chosen points",
+      "Flying buttresses catch the outward push",
+      "Relieved walls can hold large areas of glass"
+     ],
+     "sourceRefs": [
+      {
+       "source": "wilson-2000",
+       "locator": "structure: arch, vault, buttress"
+      },
+      {
+       "source": "frankl-crossley-2000",
+       "locator": "structure: arch, vault, buttress"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Painted wall contrasted with a glazed wall — one architectural feature cannot define Gothic across regions",
+     "narration": "A common shortcut says that if you spot a pointed arch, you have found Gothic, and if you miss tall glass walls, you have not. Both halves can mislead. Italy often kept broad wall painting where northern builders used glass, so a building with generous painted walls is not a failed cathedral. German hall churches and English Perpendicular work also follow their own logic of vault, window, and surface. Rather than ticking off one feature, ask four things together. How does the structure stand? How does light enter? Who paid? Who was meant to see it? A French example answers those one way; another region may answer differently, and that difference is evidence, not a delay in some march toward a single style.",
+     "slideTitle": "Why the pointed-arch shortcut fails",
+     "slideBullets": [
+      "Painted Italian walls are not a Gothic shortfall",
+      "Weigh structure, light, patronage and audience together",
+      "Regional difference is evidence, not lateness"
+     ],
+     "sourceRefs": [
+      {
+       "source": "frankl-crossley-2000",
+       "locator": "regional gothic and limits"
+      },
+      {
+       "source": "wilson-2000",
+       "locator": "regional gothic and limits"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Two timelines with different end points — mismatched date ranges show how to weigh a label against building evidence",
+     "narration": "Here is a small puzzle in the dates. The unit places Gothic at about 1140 to 1500, yet Frankl and Crossley trace its development from 1093 to 1530. Is one wrong? Not necessarily. An approximate label for a period and the span of a historical study can start and end at different points, because the edges of a style are a matter of judgment. Wilson offers a different kind of evidence: design as choices made by patrons and master masons under structural and liturgical limits. To test a claim about one cathedral, you would want support tied to that building and its phases. A mismatch would be a single neat date for fabric that was raised across generations.",
+     "slideTitle": "Two date ranges, one cathedral question",
+     "slideBullets": [
+      "About 1140–1500 versus a 1093–1530 study span",
+      "Wilson highlights choices by patrons and master masons",
+      "One neat date can hide generations of building"
+     ],
+     "sourceRefs": [
+      {
+       "source": "frankl-crossley-2000",
+       "locator": "structure: arch, vault, buttress"
+      },
+      {
+       "source": "wilson-2000",
+       "locator": "structure: arch, vault, buttress"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Donor window beside a manuscript miniature — a strong written answer matches each audience claim to visible evidence",
+     "narration": "When you tackle the written task, choose a pair that lets you contrast two ways of looking. A window works well beside a Book of Hours. For the window, describe figures, borders, and any donor scene, then connect them to the guild or family whose funding became visible. For the book, describe the page and tie its miniature to daily prayer at home, keyed to calendar and hours. Keep your claims about audience matched to evidence: a donor image supports patronage, but it does not prove what every passer-by understood. Close with limits. Say what restoration or releading may have changed, and note that each image has its own rights to check.",
+     "slideTitle": "Pairing a window with a prayer book",
+     "slideBullets": [
+      "Link donor scenes to visible guild or family funding",
+      "Tie miniatures to calendar, hours and home prayer",
+      "Close with restoration and image-rights limits"
+     ],
+     "sourceRefs": [
+      {
+       "source": "wilson-2000",
+       "locator": "stained glass and light"
+      },
+      {
+       "source": "stokstad-medieval-2004",
+       "locator": "panel, altarpiece, and books of hours"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Nave interior set against a page held at home — pace and setting separate shared from private devotion",
+     "narration": "Picture two encounters and compare their pace. In the nave, you stand among others. Bells, chant, or a guild procession may fill the space, and coloured light shifts with the hour and the weather. High windows reward those who know the stories and emblems, even without Latin. At home, a lay owner holds a prayer book and chooses the page as the day's hours come round. One setting is shared and architectural; the other is held in the hand. Yet both involve devotion, and both depended on someone paying for skilled work. State the likeness as well as the difference.",
+     "slideTitle": "The crowded nave and the reader at home",
+     "slideBullets": [
+      "Sound and changing light shape the shared nave",
+      "Book owners follow the day's hours by page",
+      "Compare likeness as well as difference"
+     ],
+     "sourceRefs": [
+      {
+       "source": "stokstad-medieval-2004",
+       "locator": "europe ii: gothic cathedral, stained glass, panel, and city"
+      },
+      {
+       "source": "wilson-2000",
+       "locator": "panel, altarpiece, and books of hours"
       }
      ]
     },
@@ -13778,6 +15232,11 @@ export const SECTION_04_UNITS: ArtUnit[] = [
     "Slide: detail view for Crusader states and Levantine workshops — Churches in the Levant reused ancient, Byzantine, and Islamic fabric under occupation.",
     "Slide: section title Portability and method — frame the question this section answers.",
     "Slide: Chapel interior with gold mosaics and painted wooden ceiling — Hoffman shifts focus from production to circulation: portable objects are recontextualised as they move.",
+    "Slide: Chapel interior with gold mosaics and painted ceiling — sort the room by kinds of making before judging the relationships among makers",
+    "Slide: Paired columns for a commissioned building and a converted one — similar mixed surfaces can arise from very different events",
+    "Slide: Church facade with sculptural spoils and five evidence questions — work the bronze horses through the practice task and admit the blanks",
+    "Slide: Claim written as form, source, and route — a trade connection shows opportunity but does not by itself show borrowing",
+    "Slide: Crusader icon evidence beside a portolan chart — contact can be real without having been friendly",
     "Slide: comparison table — mechanism, material, patron, and uncertainty side by side."
    ],
    "deepScript": [
@@ -14017,6 +15476,106 @@ export const SECTION_04_UNITS: ArtUnit[] = [
      "sourceRefs": [
       {
        "source": "hoffman-2007",
+       "locator": "portability and method"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Chapel interior with gold mosaics and painted ceiling — sort the room by kinds of making before judging the relationships among makers",
+     "narration": "Stand, in your mind, inside the chapel at Palermo and sort what you see by how it was made. Gold mosaic carries the image of Christ, a medium you can tie to the Byzantine mosaicists in Norman employ. Overhead, the ceiling is painted wood, not mosaic, and its courtly scenes belong to a different craft. Then there is Arabic writing. That gives you three kinds of making in one room, each needing its own line in your notes. What the room cannot tell you by looking is how those workers stood toward one another. For that, bring in the power relation: a Latin Christian ruler at the top, with Greek and Muslim craftspeople working under that rule.",
+     "slideTitle": "Three crafts under one roof",
+     "slideBullets": [
+      "Separate mosaic, painted wood, and Arabic writing",
+      "Give each kind of making its own note",
+      "Looking alone cannot reveal relations between workers"
+     ],
+     "sourceRefs": [
+      {
+       "source": "cormack-2018",
+       "locator": "norman sicily and court mixture"
+      },
+      {
+       "source": "ettinghausen-grabar-2001",
+       "locator": "norman sicily and court mixture"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Paired columns for a commissioned building and a converted one — similar mixed surfaces can arise from very different events",
+     "narration": "Two cases can look alike on the surface and still need opposite explanations. Suppose an Iberian building under a Christian patron carries ornament you would call Islamic. If Muslim craftspeople made it, that is Mudéjar work, and the style does not tell you the patron's faith. Now set beside it a converted building, a mosque turned into a church. The older forms are there because the fabric survived a transfer of power, not because the new owners commissioned them. Expulsion and forced conversion add a third situation, where buildings and books outlast the community that made or used them. Before you say the cultures shared a style, ask which of these happened.",
+     "slideTitle": "Hired, converted, or left behind",
+     "slideBullets": [
+      "Mudéjar: Muslim craftspeople working for Christian patrons",
+      "Converted fabric records a transfer of power",
+      "Survival after expulsion is not shared style"
+     ],
+     "sourceRefs": [
+      {
+       "source": "ettinghausen-grabar-2001",
+       "locator": "iberia: conversion and coexistence"
+      },
+      {
+       "source": "cormack-2018",
+       "locator": "iberia: conversion and coexistence"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Church facade with sculptural spoils and five evidence questions — work the bronze horses through the practice task and admit the blanks",
+     "narration": "For the written task, try the bronze horses at St Mark's, and notice where the five questions resist you. Place and provenance come first: they are spoils from Constantinople, displayed at Venice, and the looting of 1204 belongs in your account. The patron and power relation point toward a city that traded and competed with Byzantium and also took from it. The material is bronze. Inscription and original workshop are harder; if your evidence gives you neither, write that down instead of guessing. This is appropriation, and calling it influence would hide how the objects arrived. Close by saying what your case can mean: it shows what Venice chose to display, not that Venetians learned to make such things.",
+     "slideTitle": "Working the horses of St Mark's",
+     "slideBullets": [
+      "Start with Constantinople, Venice, and the 1204 looting",
+      "Record missing inscription or workshop evidence openly",
+      "Appropriation explains arrival better than influence does"
+     ],
+     "sourceRefs": [
+      {
+       "source": "cormack-2018",
+       "locator": "venice, spoils, and trade"
+      },
+      {
+       "source": "hoffman-2007",
+       "locator": "venice, spoils, and trade"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Claim written as form, source, and route — a trade connection shows opportunity but does not by itself show borrowing",
+     "narration": "How would you check an architectural claim of the kind Howard questions, about Venice and Islam? Start by writing it narrowly: a particular Venetian form came from a particular Islamic one by a particular route. The Venice readings listed for this unit, by Cormack, by Hoffman, and by Ettinghausen and Grabar, are places to test it. Look for a mechanism, such as trade or the movement of a portable object, attached to the form in question. A general statement that Venice traded with Islamic ports establishes opportunity, but not borrowing. A mismatch would be a source that discusses only resemblance, or trade in other goods, while your sentence claims a building was modelled on another.",
+     "slideTitle": "Opportunity is not borrowing",
+     "slideBullets": [
+      "Narrow the claim to form, source, and route",
+      "Demand a mechanism tied to that form",
+      "General trade cannot prove a specific architectural model"
+     ],
+     "sourceRefs": [
+      {
+       "source": "ettinghausen-grabar-2001",
+       "locator": "venice, spoils, and trade"
+      },
+      {
+       "source": "hoffman-2007",
+       "locator": "venice, spoils, and trade"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Crusader icon evidence beside a portolan chart — contact can be real without having been friendly",
+     "narration": "Crusader icons show how a mixed look can mislead in another way, by tempting you to picture harmony. An icon may involve Latin, Byzantine, Syriac, or Armenian hands and iconographies, and a church may reuse ancient, Byzantine, or Islamic fabric. Collaboration may be real at the workbench while conquest still sets the terms outside it. Write both. Compare that with a portolan chart, where the crossing takes the form of practical knowledge: rhumb lines and place names, gathered for navigation and also shown off at court. A chart records contact without telling you it was friendly. Even food, dress, and coinage crossing borders point to daily dealings, which sit alongside ceremony and war rather than cancelling them.",
+     "slideTitle": "Contact without harmony",
+     "slideBullets": [
+      "Shared workshops can exist under occupation",
+      "Portolan charts join practical navigation and court display",
+      "Daily exchange does not cancel war"
+     ],
+     "sourceRefs": [
+      {
+       "source": "cormack-2018",
+       "locator": "crusader states and levantine workshops"
+      },
+      {
+       "source": "cormack-2018",
        "locator": "portability and method"
       }
      ]
@@ -14743,6 +16302,11 @@ export const SECTION_04_UNITS: ArtUnit[] = [
     "Slide: detail view for Comparison and transformation — Imitation can be homage, competition, import substitution, or misunderstanding; evidence decides.",
     "Slide: section title Present holding and responsibility — frame the question this section answers.",
     "Slide: Blue-and-white porcelain dish with painted floral or landscape decoration — Museum labels should state maker or maker unknown, culture, date, medium, provenance, and protocol status.",
+    "Slide: Blue-and-white dish with solid points and dashed links — read one object as separate moments that do not prove one another",
+    "Slide: Imported vessel, local look-alike, and a mounted basin — resemblance suggests a question while a mount records a physical intervention",
+    "Slide: Ivory casket timeline with a labelled gap before the treasury — draft the practice itinerary by stating what fills each step",
+    "Slide: A draft sentence split into manufacture and destination — check each half against evidence of the matching kind",
+    "Slide: Three outcomes branching from present holding — choose display, return research, or no-image teaching according to history and protocol",
     "Slide: comparison table — mechanism, material, patron, and uncertainty side by side."
    ],
    "deepScript": [
@@ -14992,6 +16556,106 @@ export const SECTION_04_UNITS: ArtUnit[] = [
       "Date: range and basis"
      ],
      "sourceRefs": [
+      {
+       "source": "met-heilbrunn",
+       "locator": "present holding and responsibility"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Blue-and-white dish with solid points and dashed links — read one object as separate moments that do not prove one another",
+     "narration": "Take the blue-and-white dish and read it as a stack of separate moments. The painted decoration and the porcelain body belong to making, perhaps at Jingdezhen. A breakage, and the excavated layer that held the pieces, belong to use and loss, say on the Swahili coast. Knowing where the clay and cobalt came from does not say which ship carried the dish, and an excavation layer dates when it went into the ground, not when it left the kiln. Draw each moment as a solid point only if something documents it, and leave the line between them dashed.",
+     "slideTitle": "One dish, several moments",
+     "slideBullets": [
+      "Body and decoration speak to making",
+      "Excavation layers date deposit, not production",
+      "Only documented moments earn solid points"
+     ],
+     "sourceRefs": [
+      {
+       "source": "met-heilbrunn",
+       "locator": "evidence at each step"
+      },
+      {
+       "source": "hoffman-2007",
+       "locator": "evidence at each step"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Imported vessel, local look-alike, and a mounted basin — resemblance suggests a question while a mount records a physical intervention",
+     "narration": "You find a local vessel that looks much like an imported one. Does that show the import travelled there and inspired a copy? Not yet. A resemblance could reflect homage, competition, an attempt to replace costly imports, or a misreading of the original, and it might not reflect direct contact at all. Compare material, scale, inscription, and use side by side, then ask what evidence connects the two. Later mounts are different. A European mount on a carved ivory or an inlaid basin is physical proof that someone reworked that very object, so it speaks to a second life. Even so, it cannot tell you how the object reached the person who mounted it.",
+     "slideTitle": "Look-alikes versus later mounts",
+     "slideBullets": [
+      "Similarity alone does not establish contact",
+      "Compare material, scale, inscription, and use",
+      "A mount shows reworking, not the journey there"
+     ],
+     "sourceRefs": [
+      {
+       "source": "hoffman-2007",
+       "locator": "comparison and transformation"
+      },
+      {
+       "source": "met-heilbrunn",
+       "locator": "comparison and transformation"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Ivory casket timeline with a labelled gap before the treasury — draft the practice itinerary by stating what fills each step",
+     "narration": "For your four hundred words, an Andalusi ivory makes a manageable case. Open with making, and say only what the object or analysis supports: ivory species narrows a material origin, and an inscription, if there is one, may name a maker or patron. Move next to the church treasury, where an inventory can document that it was held and perhaps reread as a relic container. Between those two points sits the gap. Was it traded, given, or looted? Each of those needs its own evidence, so if you have none, write that the mechanism is unknown. Add a local counterpart to show what changed in use. Finish with who holds it now, under what claim, and what you recommend.",
+     "slideTitle": "Drafting the ivory's four hundred words",
+     "slideBullets": [
+      "State only what analysis or inscription supports",
+      "Treasury inventories document holding, not the journey",
+      "Name the gap before offering any mechanism"
+     ],
+     "sourceRefs": [
+      {
+       "source": "hoffman-2007",
+       "locator": "choosing an object and a question"
+      },
+      {
+       "source": "met-heilbrunn",
+       "locator": "mechanisms and power"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: A draft sentence split into manufacture and destination — check each half against evidence of the matching kind",
+     "narration": "Suppose your draft says a dish was made for one market and later carried elsewhere. The readings listed for evidence at each step, by Hoffman and from the Heilbrunn material, are where you would test what a given kind of proof can support. Separating production from circulation, as Hoffman's framework does, helps you ask whether a passage concerns where something was made or what happened to it afterward. A mismatch looks like this: the reading documents manufacture, but your sentence claims a destination; or it documents a findspot, and you have turned that into a route. Where the support covers only one half, keep that half and label the other as inference.",
+     "slideTitle": "Splitting a claim to test it",
+     "slideBullets": [
+      "Separate production claims from circulation claims",
+      "A findspot is not a documented route",
+      "Label the unsupported half as inference"
+     ],
+     "sourceRefs": [
+      {
+       "source": "hoffman-2007",
+       "locator": "evidence at each step"
+      },
+      {
+       "source": "met-heilbrunn",
+       "locator": "evidence at each step"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Three outcomes branching from present holding — choose display, return research, or no-image teaching according to history and protocol",
+     "narration": "The last step of an itinerary changes what kind of question you are asking. You now weigh what should happen, and legal title does not close the matter. Picture a piece that reached a museum through colonial collecting or wartime looting: that step has present restitution consequences. Picture another that is sacred to a descendant community: its protocols govern display even if ownership is undisputed. A freely available photograph settles neither. So match your recommendation to your evidence. Display may be reasonable where the history and protocol are clear. Return research suits a troubling or broken chain. Teaching without an image may be right where showing it would breach a protocol.",
+     "slideTitle": "From what happened to what now",
+     "slideBullets": [
+      "Legal title leaves protocol questions open",
+      "Open images settle neither restitution nor sacred use",
+      "Fit the recommendation to history and protocol"
+     ],
+     "sourceRefs": [
+      {
+       "source": "local-contexts",
+       "locator": "present holding and responsibility"
+      },
       {
        "source": "met-heilbrunn",
        "locator": "present holding and responsibility"
