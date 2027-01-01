@@ -10,11 +10,14 @@
  * entry readability budgets, quiz cueing (longest-answer and
  * answer-position), example-geography balance, map manifest /
  * license allowlist / highlight resolution, lecture fingerprint
- * freshness, and absence gates (review-status disclosure, GADM,
- * main-nav entry). Content is read from
- * src/lib/geography/content/*.json (the synced registry files);
- * the platform fixture is gated only when no real section files
- * are present.
+ * freshness, content-pin verification, and absence gates
+ * (review-status disclosure, GADM, main-nav entry, no corpus
+ * JSON bundled under src/lib/geography). Content is read from
+ * public/geography-content/*.json (the externalized
+ * static-asset corpus, loaded server-side via the ASSETS
+ * binding — never imported); the platform fixture
+ * (src/lib/geography/fixture.json) is gated only when no real
+ * section files are present.
  */
 import { createHash } from 'node:crypto'
 import { existsSync, readdirSync, readFileSync } from 'node:fs'
@@ -22,7 +25,8 @@ import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..')
-const CONTENT_DIR = join(ROOT, 'src/lib/geography/content')
+const CONTENT_DIR = join(ROOT, 'public/geography-content')
+const MAP_DATA_PATH = join(CONTENT_DIR, 'map-data.json')
 
 const words = (s) => (typeof s === 'string' ? s.split(/\s+/).filter(Boolean).length : 0)
 const bodyText = (v) =>
@@ -46,9 +50,20 @@ export function canonicalHash(value) {
 
 export function loadSectionsFromDir(dir) {
   const files = readdirSync(dir)
-    .filter((f) => f.endsWith('.json'))
+    .filter((f) => f.endsWith('.json') && f !== 'map-data.json')
     .sort()
   const real = files.filter((f) => f !== 'fixture.json')
+  if (real.length === 0 && dir === CONTENT_DIR) {
+    // No synced corpus yet: gate the platform fixture.
+    const fixture = JSON.parse(
+      readFileSync(join(ROOT, 'src/lib/geography/fixture.json'), 'utf8'),
+    )
+    const meta =
+      fixture.section && typeof fixture.section === 'object'
+        ? fixture.section
+        : fixture
+    return [{ ...meta, slug: meta.slug || 'fixture', units: fixture.units ?? [], file: 'fixture.json' }]
+  }
   const chosen = real.length > 0 ? real : files
   const bySlug = new Map()
   for (const file of chosen) {
@@ -73,15 +88,8 @@ const LICENSE_BAD = /cc by-nc|cc by-nd|non-?commercial|no ?derivatives|all right
 let basemapNames = null
 function highlightResolves(region) {
   if (!basemapNames) {
-    const basemap = JSON.parse(
-      readFileSync(join(ROOT, 'src/lib/geography/basemap.json'), 'utf8'),
-    )
-    const aliases = JSON.parse(
-      readFileSync(join(ROOT, 'src/lib/geography/region-aliases.json'), 'utf8'),
-    )
-    const points = JSON.parse(
-      readFileSync(join(ROOT, 'src/lib/geography/region-points.json'), 'utf8'),
-    )
+    const mapData = JSON.parse(readFileSync(MAP_DATA_PATH, 'utf8'))
+    const { basemap, aliases, points } = mapData
     basemapNames = { basemap, aliases, points }
   }
   const { basemap, aliases, points } = basemapNames
@@ -112,9 +120,7 @@ let contestedRegistry = null
 function loadContested(opts = {}) {
   if (opts.contested) return opts.contested
   if (!contestedRegistry) {
-    contestedRegistry = JSON.parse(
-      readFileSync(join(ROOT, 'src/lib/geography/contested.json'), 'utf8'),
-    )
+    contestedRegistry = JSON.parse(readFileSync(MAP_DATA_PATH, 'utf8')).contested
   }
   return contestedRegistry
 }
@@ -558,7 +564,7 @@ export function absenceErrors() {
       for (const entry of readdirSync(d, { withFileTypes: true })) {
         const path = join(d, entry.name)
         if (entry.isDirectory()) walk(path)
-        else if (/\.(ts|tsx|json|md)$/.test(entry.name) && entry.name !== 'basemap.json') {
+        else if (/\.(ts|tsx|json|md)$/.test(entry.name)) {
           const text = readFileSync(path, 'utf8')
           if (disclosure.test(text)) errors.push(`absence: review-status disclosure in ${path.slice(ROOT.length + 1)}`)
           if (gadm.test(text)) errors.push(`absence: banned boundary dataset reference in ${path.slice(ROOT.length + 1)}`)
@@ -566,6 +572,22 @@ export function absenceErrors() {
       }
     }
     walk(abs)
+  }
+  // Externalization absence gate: no content corpus may creep
+  // back into the Worker bundle. Only the small platform
+  // fixture and lecture manifest may live as JSON here.
+  const libDir = join(ROOT, 'src/lib/geography')
+  for (const entry of readdirSync(libDir, { withFileTypes: true })) {
+    if (
+      entry.isFile() &&
+      entry.name.endsWith('.json') &&
+      !['fixture.json', 'lecture-manifest.json'].includes(entry.name)
+    ) {
+      errors.push(`absence: corpus JSON bundled in src/lib/geography/${entry.name} (externalize to public/geography-content)`)
+    }
+    if (entry.isDirectory()) {
+      errors.push(`absence: unexpected directory src/lib/geography/${entry.name} (corpus belongs in public/geography-content)`)
+    }
   }
   const nav = readFileSync(join(ROOT, 'src/components/SiteNav/SiteNav.tsx'), 'utf8')
   if (/geography/i.test(nav)) errors.push('absence: Geography appears in main nav (Sites Hub only)')
@@ -704,11 +726,42 @@ function selfTest() {
   return failures
 }
 
+/** Content pin (src/lib/geography/meta.ts) must match the
+ * corpus files byte for byte; drift means the registry was not
+ * regenerated after a corpus edit. */
+export function pinErrors() {
+  const errors = []
+  const meta = readFileSync(join(ROOT, 'src/lib/geography/meta.ts'), 'utf8')
+  const pinMatch = meta.match(/GEOGRAPHY_CONTENT_PIN: ContentPin = (\{[\s\S]*?\n\})/)
+  if (!pinMatch) return ['pin: GEOGRAPHY_CONTENT_PIN not found in meta.ts']
+  const pin = JSON.parse(pinMatch[1])
+  const files = readdirSync(CONTENT_DIR).filter((f) => f.endsWith('.json'))
+  for (const file of files) {
+    const slug = file.replace(/\.json$/, '')
+    const entry = pin.sections[slug]
+    if (!entry) {
+      errors.push(`pin: ${file} not in GEOGRAPHY_CONTENT_PIN (regenerate registry)`)
+      continue
+    }
+    const bytes = readFileSync(join(CONTENT_DIR, file))
+    const hash = createHash('sha256').update(bytes).digest('hex')
+    if (hash !== entry.sha256 || bytes.length !== entry.bytes) {
+      errors.push(`pin: ${file} hash/bytes drift (regenerate registry)`)
+    }
+  }
+  for (const slug of Object.keys(pin.sections)) {
+    if (!files.includes(`${slug}.json`)) {
+      errors.push(`pin: ${slug}.json pinned but missing from public/geography-content`)
+    }
+  }
+  return errors
+}
+
 const isMain = process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]
 if (isMain) {
   const sections = loadSectionsFromDir(CONTENT_DIR)
   const { errors, stats } = validateSections(sections)
-  const all = [...errors, ...absenceErrors(), ...fingerprintErrors(sections)]
+  const all = [...errors, ...absenceErrors(), ...fingerprintErrors(sections), ...pinErrors()]
   console.log('geography gates:', JSON.stringify(stats))
   if (process.argv.includes('--self-test')) {
     const failures = selfTest()

@@ -2,7 +2,8 @@ import type { Metadata } from 'next'
 import { headers } from 'next/headers'
 import { notFound } from 'next/navigation'
 import { HistoryPractice } from '@/components/History/HistoryApp'
-import { historyModule } from '@/lib/history/content'
+import { historyUnitSummary } from '@/lib/history/content'
+import { loadHistoryUnit } from '@/lib/history/unit-data'
 import { assertHistoryHost } from '@/lib/study/host-guard'
 import { historyHomeHref } from '@/lib/study/hosts'
 
@@ -13,7 +14,7 @@ export async function generateMetadata({
 }: {
   params: Promise<{ unit: string }>
 }): Promise<Metadata> {
-  const mod = historyModule((await params).unit)
+  const mod = historyUnitSummary((await params).unit)
   return {
     title: mod ? `${mod.title} · Practice · History` : 'History',
     description: mod?.summary,
@@ -27,7 +28,10 @@ export default async function Page({
   params: Promise<{ unit: string }>
 }) {
   await assertHistoryHost()
-  const mod = historyModule((await params).unit)
+  const unitId = (await params).unit
+  if (!historyUnitSummary(unitId)) notFound()
+  // Pinned corpus load; a failure throws (500), never an empty unit.
+  const mod = await loadHistoryUnit(unitId)
   if (!mod) notFound()
   return (
     <HistoryPractice

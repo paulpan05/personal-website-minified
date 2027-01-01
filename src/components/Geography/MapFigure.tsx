@@ -1,14 +1,16 @@
-import basemap from '@/lib/geography/basemap.json'
-import aliases from '@/lib/geography/region-aliases.json'
-import regionPoints from '@/lib/geography/region-points.json'
-import contested from '@/lib/geography/contested.json'
-import type { GeographyMapSpec } from '@/lib/geography/types'
+import type {
+  GeographyMapData,
+  GeographyMapSpec,
+} from '@/lib/geography/types'
 
 /**
  * Static SVG map rendered at build/request time from the
- * committed Natural Earth 110m basemap (public domain; see
- * scripts/geography-build-basemap.mjs). No tiles, no keys, no
- * runtime provider.
+ * Natural Earth 110m basemap (public domain; see
+ * scripts/geography-build-basemap.mjs), passed in as props
+ * from the externalized map pool object
+ * (public/geography-content/map-data.json, loaded server-side
+ * via src/lib/geography/unit-data.ts — never imported, Worker
+ * bundle limit). No tiles, no keys, no runtime provider.
  *
  * Projection honesty: the renderer implements the projection
  * named in the map spec where it can — Equal Earth (equal-area,
@@ -40,7 +42,7 @@ import type { GeographyMapSpec } from '@/lib/geography/types'
  * Boundaries (build/boundary-spec.md): the 110m basemap is a
  * Natural Earth de facto depiction; no United Nations map
  * geometry is used and no United Nations presentation is
- * claimed. The overlay in contested.json adds dashed outline +
+ * claimed. The contested overlay in map-data.json adds dashed outline +
  * hatching on contested-status polygons (Western Sahara,
  * Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo;
  * Somaliland/Northern Cyprus highlights follow Somalia/Cyprus,
@@ -64,23 +66,64 @@ import type { GeographyMapSpec } from '@/lib/geography/types'
  * inset (same projection, refitted, labelled not-to-scale).
  */
 
-interface BasemapCountry {
-  name: string
-  long: string
-  iso: string
-  continent: string
-  region: string
-  subregion: string
-  polygons: number[][][][]
+type BasemapCountry = GeographyMapData['basemap']['countries'][number]
+type ContestedData = GeographyMapData['contested']
+
+/**
+ * Derived lookup structures for one map pool object, cached by
+ * object identity (the loader returns one cached object per
+ * isolate/process, so derivation happens once).
+ */
+interface MapDataContext {
+  countries: BasemapCountry[]
+  aliases: Record<string, string>
+  points: Record<string, [number, number] | string>
+  contested: ContestedData
+  contestedByName: Map<string, ContestedData['polygons'][number]>
+  countryBbox: Map<string, [number, number, number, number]>
 }
 
-const COUNTRIES = (basemap as { countries: BasemapCountry[] }).countries
-const ALIASES = aliases as Record<string, string>
-/** Point locators for small states absent from 110m polygons. */
-const POINTS = regionPoints as unknown as Record<
-  string,
-  [number, number] | string
->
+const contextCache = new WeakMap<GeographyMapData, MapDataContext>()
+
+function mapDataContext(data: GeographyMapData): MapDataContext {
+  let ctx = contextCache.get(data)
+  if (ctx) return ctx
+  const countries = data.basemap.countries
+  ctx = {
+    countries,
+    aliases: data.aliases,
+    points: data.points,
+    contested: data.contested,
+    contestedByName: new Map(
+      data.contested.polygons.map((entry) => [entry.basemapName, entry]),
+    ),
+    // Lon/lat bbox per country, for inset culling.
+    countryBbox: new Map(
+      countries.map((country) => {
+        let minLon = 180
+        let maxLon = -180
+        let minLat = 90
+        let maxLat = -90
+        for (const poly of country.polygons) {
+          for (const ring of poly) {
+            for (const [lon, lat] of ring) {
+              if (lon < minLon) minLon = lon
+              if (lon > maxLon) maxLon = lon
+              if (lat < minLat) minLat = lat
+              if (lat > maxLat) maxLat = lat
+            }
+          }
+        }
+        return [country.name, [minLon, minLat, maxLon, maxLat]] as [
+          string,
+          [number, number, number, number],
+        ]
+      }),
+    ),
+  }
+  contextCache.set(data, ctx)
+  return ctx
+}
 
 /**
  * Current reader-facing names for basemap join keys whose
@@ -103,59 +146,6 @@ const CURRENT_NAMES: Record<string, string> = {
   'W. Sahara': 'Western Sahara',
   'N. Cyprus': 'Northern Cyprus',
 }
-
-interface ContestedPolygon {
-  basemapName: string
-  label: string
-  keywords: string[]
-  note: string
-  inheritHighlightFrom: string | null
-}
-interface ClaimLine {
-  id: string
-  label: string
-  keywords: string[]
-  note: string
-  points: [number, number][]
-}
-interface FillOverride {
-  id: string
-  label: string
-  keywords: string[]
-  note: string
-  fillFrom: string
-  neverFrom: string
-  points: [number, number][]
-}
-const CONTESTED = contested as unknown as {
-  polygons: ContestedPolygon[]
-  claimLines: ClaimLine[]
-  fillOverrides?: FillOverride[]
-  captionOnly: { id: string; label: string; keywords: string[]; note: string }[]
-}
-const CONTESTED_BY_NAME = new Map(
-  CONTESTED.polygons.map((entry) => [entry.basemapName, entry]),
-)
-/** Lon/lat bbox per country, for inset culling. */
-const COUNTRY_BBOX = new Map<string, [number, number, number, number]>(
-  COUNTRIES.map((country) => {
-    let minLon = 180
-    let maxLon = -180
-    let minLat = 90
-    let maxLat = -90
-    for (const poly of country.polygons) {
-      for (const ring of poly) {
-        for (const [lon, lat] of ring) {
-          if (lon < minLon) minLon = lon
-          if (lon > maxLon) maxLon = lon
-          if (lat < minLat) minLat = lat
-          if (lat > maxLat) maxLat = lat
-        }
-      }
-    }
-    return [country.name, [minLon, minLat, maxLon, maxLat]]
-  }),
-)
 
 const W = 960
 const H = 500
@@ -270,9 +260,9 @@ interface Resolution {
   point?: [number, number]
 }
 
-function resolveRegion(region: string): Resolution {
-  const wanted = ALIASES[region] ?? region
-  const countries = COUNTRIES.filter(
+function resolveRegion(ctx: MapDataContext, region: string): Resolution {
+  const wanted = ctx.aliases[region] ?? region
+  const countries = ctx.countries.filter(
     (country) =>
       country.name === wanted ||
       country.long === wanted ||
@@ -281,7 +271,7 @@ function resolveRegion(region: string): Resolution {
       country.region === wanted ||
       country.subregion === wanted,
   )
-  const point = POINTS[wanted] ?? POINTS[region]
+  const point = ctx.points[wanted] ?? ctx.points[region]
   return {
     region,
     countries,
@@ -289,7 +279,10 @@ function resolveRegion(region: string): Resolution {
   }
 }
 
-export function resolveHighlightRegions(regions: string[]): {
+export function resolveHighlightRegions(
+  data: GeographyMapData,
+  regions: string[],
+): {
   matched: Set<string>
   points: { name: string; lon: number; lat: number }[]
   unmatched: string[]
@@ -298,7 +291,7 @@ export function resolveHighlightRegions(regions: string[]): {
   const points: { name: string; lon: number; lat: number }[] = []
   const unmatched: string[] = []
   for (const region of regions) {
-    const { countries, point } = resolveRegion(region)
+    const { countries, point } = resolveRegion(mapDataContext(data), region)
     if (countries.length > 0) {
       for (const country of countries) matched.add(country.name)
     } else if (point) {
@@ -508,15 +501,27 @@ interface Marker {
   lat: number
 }
 
-export default function MapFigure({ map }: { map: GeographyMapSpec }) {
+export default function MapFigure({
+  map,
+  mapData,
+}: {
+  map: GeographyMapSpec
+  mapData: GeographyMapData
+}) {
+  const ctx = mapDataContext(mapData)
+  const COUNTRIES = ctx.countries
+  const ALIASES = ctx.aliases
+  const CONTESTED = ctx.contested
+  const CONTESTED_BY_NAME = ctx.contestedByName
+  const COUNTRY_BBOX = ctx.countryBbox
   const highlightRegions = map.highlightRegions ?? []
   const pointMarkerNames = map.pointMarkers ?? []
   const displayNames = map.displayNames ?? {}
   const displayName = (region: string): string =>
     displayNames[region] ?? CURRENT_NAMES[region] ?? region
 
-  const resolutions = highlightRegions.map(resolveRegion)
-  const markerResolutions = pointMarkerNames.map(resolveRegion)
+  const resolutions = highlightRegions.map((r) => resolveRegion(ctx, r))
+  const markerResolutions = pointMarkerNames.map((r) => resolveRegion(ctx, r))
 
   // Unmatched highlights fail the build: a place the content
   // names must never vanish from the figure silently.
@@ -551,7 +556,7 @@ export default function MapFigure({ map }: { map: GeographyMapSpec }) {
   // displayNames may name a place that is labelled but not
   // highlighted; its tooltip still uses the display name.
   for (const region of Object.keys(displayNames)) {
-    for (const country of resolveRegion(region).countries) {
+    for (const country of resolveRegion(ctx, region).countries) {
       if (!countryLabel.has(country.name)) {
         countryLabel.set(country.name, displayName(region))
       }
@@ -688,7 +693,7 @@ export default function MapFigure({ map }: { map: GeographyMapSpec }) {
   }
 
 
-  // --- Boundary overlay (contested.json; build/boundary-spec.md) ---
+  // --- Boundary overlay (map-data.json; build/boundary-spec.md) ---
   // Somaliland/Northern Cyprus sit inside the recognised
   // Somalia/Cyprus boundary, so their highlight follows it;
   // Western Sahara/Kosovo/Taiwan/Palestine never inherit a
@@ -727,7 +732,7 @@ export default function MapFigure({ map }: { map: GeographyMapSpec }) {
   interface JoinedValue { label: string; value: number; unit?: string; country?: BasemapCountry; lon: number; lat: number }
   const joinedValues: JoinedValue[] = []
   for (const datum of chart) {
-    const resolution = resolveRegion(joinLabel(datum.label))
+    const resolution = resolveRegion(ctx, joinLabel(datum.label))
     if (resolution.countries.length === 1) {
       const [lon, lat] = resolution.point ?? largestRingCentre(resolution.countries[0])
       joinedValues.push({ label: datum.label, value: datum.value, unit: datum.unit, country: resolution.countries[0], lon, lat })
@@ -763,7 +768,7 @@ export default function MapFigure({ map }: { map: GeographyMapSpec }) {
     const parts = datum.label.split(/\s*(?:→|->)\s*/)
     if (parts.length !== 2) continue
     const ends = parts.map((part) => {
-      const resolution = resolveRegion(joinLabel(part))
+      const resolution = resolveRegion(ctx, joinLabel(part))
       if (resolution.point) return resolution.point
       if (resolution.countries.length === 1) return largestRingCentre(resolution.countries[0])
       return null

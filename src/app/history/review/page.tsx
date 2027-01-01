@@ -17,7 +17,7 @@ export default async function Page() {
   return (
     <HistoryReview
       homeHref={historyHomeHref((await headers()).get('host') ?? '')}
-      data={historyReviewData()}
+      data={await historyReviewData()}
     />
   )
 }

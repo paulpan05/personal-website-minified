@@ -2,10 +2,13 @@
  * Geography content schema (build/content-schema.md in the
  * commission workspace). Writers produce one JSON file per
  * section; scripts/geography-sync-content.mjs copies + validates
- * them into src/lib/geography/content/ and regenerates the
- * registry index. Types here are the normalized shape the UI
- * consumes; content.ts tolerates the small field-name variants
- * writers use (heading/title, body/text, answerIndex/answer).
+ * them into public/geography-content/ (static assets, loaded
+ * server-side via src/lib/content-store.ts — never imported,
+ * Worker bundle limit) and regenerates the metadata registry +
+ * content pin (src/lib/geography/meta.ts). Types here are the
+ * normalized shape the UI consumes; normalize.ts tolerates the
+ * small field-name variants writers use (heading/title,
+ * body/text, answerIndex/answer).
  */
 
 export interface GeographySource {
@@ -140,4 +143,88 @@ export interface GeographySection {
   block?: string
   summary: string
   units: GeographyUnit[]
+}
+
+/**
+ * Metadata projection of a unit: everything hub/section/plan
+ * rendering needs, generated into meta.ts from the section
+ * corpus. Full unit payloads load server-side per section
+ * (unit-data.ts); summaries are the only unit data bundled.
+ */
+export interface GeographyUnitSummary {
+  id: string
+  title: string
+  section: string
+  order: number
+  accelerated: boolean
+  hoursNormal: number
+  hoursAccelerated: number
+  /** First sentence of the entry, for section cards/metadata. */
+  entryLead: string
+  cards: number
+  quiz: number
+  practice: number
+  maps: number
+}
+
+export interface GeographySectionMeta {
+  slug: string
+  title: string
+  order: number
+  block?: string
+  summary: string
+  units: GeographyUnitSummary[]
+}
+
+/**
+ * Map pool object (public/geography-content/map-data.json):
+ * Natural Earth 110m basemap + contested-boundary overlay +
+ * region aliases/point locators, loaded server-side and passed
+ * to MapFigure as props — never imported by a component.
+ */
+export interface GeographyMapData {
+  basemap: {
+    countries: {
+      name: string
+      long: string
+      iso: string
+      continent: string
+      region: string
+      subregion: string
+      polygons: number[][][][]
+    }[]
+  }
+  contested: {
+    polygons: {
+      basemapName: string
+      label: string
+      keywords: string[]
+      note: string
+      inheritHighlightFrom: string | null
+    }[]
+    claimLines: {
+      id: string
+      label: string
+      keywords: string[]
+      note: string
+      points: [number, number][]
+    }[]
+    fillOverrides?: {
+      id: string
+      label: string
+      keywords: string[]
+      note: string
+      fillFrom: string
+      neverFrom: string
+      points: [number, number][]
+    }[]
+    captionOnly: {
+      id: string
+      label: string
+      keywords: string[]
+      note: string
+    }[]
+  }
+  aliases: Record<string, string>
+  points: Record<string, [number, number] | string>
 }

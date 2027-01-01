@@ -1,16 +1,19 @@
 import {
   HISTORY_PATHS,
   HISTORY_SECTIONS,
-  HISTORY_UNITS,
+  HISTORY_UNIT_SUMMARIES,
   historyCounts,
   historyPathUnits,
   historySection,
+  historyUnitSummary,
 } from '@/lib/history/content'
-import { historyCardPool, nextUnits } from '@/lib/history/platform'
+import { nextUnits } from '@/lib/history/platform'
+import { loadAllHistoryUnits } from '@/lib/history/unit-data'
 import type {
   HistoryHomeData,
   HistoryReviewData,
   HistoryUnit,
+  HistoryUnitMeta,
   HistoryUnitNav,
   HistoryUnitSummary,
 } from '@/lib/history/types'
@@ -19,10 +22,14 @@ import type {
  * Server-side view models for History client components. Pages
  * build these and pass them as props so HistoryApp never imports
  * the full content modules (Worker bundle duplication — see
- * HistoryUnitSummary in types.ts).
+ * HistoryUnitSummary in types.ts). Home/nav derive from the
+ * metadata registry; review loads the card pool from the
+ * externalized corpus.
  */
 
-export function historyUnitSummary(unit: HistoryUnit): HistoryUnitSummary {
+export function historyUnitSummaryView(
+  unit: HistoryUnitMeta,
+): HistoryUnitSummary {
   return {
     id: unit.id,
     title: unit.title,
@@ -30,7 +37,7 @@ export function historyUnitSummary(unit: HistoryUnit): HistoryUnitSummary {
     question: unit.question,
     sectionId: unit.sectionId,
     sectionTitle: historySection(unit.sectionId).title,
-    dateRange: unit.period.dateRange,
+    dateRange: unit.dateRange,
     hours: unit.hours,
     accelerated: unit.accelerated,
   }
@@ -41,13 +48,13 @@ export function historyHomeData(): HistoryHomeData {
     counts: historyCounts(),
     paths: HISTORY_PATHS.map((p) => ({
       ...p,
-      normal: historyPathUnits(p.id, 'normal').map(historyUnitSummary),
+      normal: historyPathUnits(p.id, 'normal').map(historyUnitSummaryView),
     })),
     sections: HISTORY_SECTIONS.map((section) => ({
       ...section,
-      units: HISTORY_UNITS.filter((u) => u.sectionId === section.id).map(
-        historyUnitSummary,
-      ),
+      units: HISTORY_UNIT_SUMMARIES.filter(
+        (u) => u.sectionId === section.id,
+      ).map(historyUnitSummaryView),
     })),
   }
 }
@@ -56,17 +63,21 @@ export function historyUnitNav(unit: HistoryUnit): HistoryUnitNav {
   return {
     sectionTitle: historySection(unit.sectionId).title,
     prerequisites: unit.prerequisites
-      .map((id) => HISTORY_UNITS.find((u) => u.id === id))
+      .map((id) => historyUnitSummary(id))
       .filter(Boolean)
       .map((u) => ({ id: u!.id, title: u!.title })),
     next: nextUnits(unit).map((u) => ({ id: u.id, title: u.title })),
   }
 }
 
-export function historyReviewData(): HistoryReviewData {
+export async function historyReviewData(): Promise<HistoryReviewData> {
+  const units = await loadAllHistoryUnits()
   return {
-    cards: historyCardPool(),
-    unitTitles: HISTORY_UNITS.map((u) => ({ id: u.id, title: u.title })),
-    unitCount: HISTORY_UNITS.length,
+    cards: units.flatMap((u) => u.cards),
+    unitTitles: HISTORY_UNIT_SUMMARIES.map((u) => ({
+      id: u.id,
+      title: u.title,
+    })),
+    unitCount: HISTORY_UNIT_SUMMARIES.length,
   }
 }

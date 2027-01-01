@@ -2,7 +2,8 @@ import type { Metadata } from 'next'
 import { headers } from 'next/headers'
 import { notFound } from 'next/navigation'
 import { HistoryPromptPage } from '@/components/History/HistoryApp'
-import { historyModule } from '@/lib/history/content'
+import { historyUnitSummary } from '@/lib/history/content'
+import { loadHistoryUnit } from '@/lib/history/unit-data'
 import { assertHistoryHost } from '@/lib/study/host-guard'
 import { historyHomeHref } from '@/lib/study/hosts'
 
@@ -20,7 +21,9 @@ export default async function Page({
 }) {
   await assertHistoryHost()
   const { unit, promptId } = await params
-  const mod = historyModule(unit)
+  if (!historyUnitSummary(unit)) notFound()
+  // Pinned corpus load; a failure throws (500), never an empty unit.
+  const mod = await loadHistoryUnit(unit)
   if (!mod || !mod.prompts.some((p) => p.id === promptId)) notFound()
   return (
     <HistoryPromptPage

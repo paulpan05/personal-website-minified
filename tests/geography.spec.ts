@@ -2,7 +2,7 @@ import { execFileSync } from "node:child_process";
 import { expect, test } from "@playwright/test";
 import {
 	GEOGRAPHY_SECTIONS,
-	GEOGRAPHY_UNITS,
+	GEOGRAPHY_UNIT_SUMMARIES,
 	geographyCounts,
 	geographySectionHref,
 	geographyUnitHref,
@@ -21,11 +21,20 @@ import { publicSurfacesForHost } from "../src/lib/surfaces";
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import MapFigure from "../src/components/Geography/MapFigure";
-import type { GeographyMapSpec } from "../src/lib/geography/types";
+import type {
+	GeographyMapData,
+	GeographyMapSpec,
+} from "../src/lib/geography/types";
+import { readFileSync } from "node:fs";
 
 const ORIGIN = process.env.TEST_ORIGIN ?? "http://127.0.0.1:3100";
 const firstSection = GEOGRAPHY_SECTIONS[0];
-const firstUnit = GEOGRAPHY_UNITS[0];
+const firstUnit = GEOGRAPHY_UNIT_SUMMARIES[0];
+// Externalized map pool object, loaded from the static-asset
+// corpus exactly as the server loader reads it.
+const mapData = JSON.parse(
+	readFileSync("public/geography-content/map-data.json", "utf8"),
+) as GeographyMapData;
 
 test("geography host mapping and pairing", () => {
 	expect(geographyHostForMainHost("paulpan.net")).toBe("geography.paulpan.net");
@@ -79,10 +88,10 @@ test("geography Google SSO is inert and per-surface", () => {
 
 test("geography counts derive from the registry", () => {
 	const counts = geographyCounts();
-	expect(counts.units).toBe(GEOGRAPHY_UNITS.length);
+	expect(counts.units).toBe(GEOGRAPHY_UNIT_SUMMARIES.length);
 	expect(counts.sections).toBe(GEOGRAPHY_SECTIONS.length);
 	expect(counts.cards).toBe(
-		GEOGRAPHY_UNITS.reduce((n, u) => n + u.cards.length, 0),
+		GEOGRAPHY_UNIT_SUMMARIES.reduce((n, u) => n + u.cards, 0),
 	);
 	expect(counts.acceleratedUnits).toBeLessThanOrEqual(counts.units);
 });
@@ -126,6 +135,12 @@ test("geography hosts serve hub at root, 404 other apps", async ({ request }) =>
 			const res = await request.get(`${ORIGIN}${route}`, { headers: { host } });
 			expect(res.status(), `${host}${route}`).toBe(200);
 		}
+		// Raw externalized corpus is never served publicly.
+		const raw = await request.get(
+			`${ORIGIN}/geography-content/${firstSection.slug}.json`,
+			{ headers: { host } },
+		);
+		expect(raw.status(), `${host} raw corpus`).toBe(404);
 		// Section/unit routes serve under /geography/*.
 		const section = await request.get(
 			`${ORIGIN}${geographySectionHref(firstSection)}`,
@@ -185,7 +200,7 @@ test("geography unit page renders entry, maps, cards, quiz, practice, sources", 
 	expect(html).toContain("Practice");
 	expect(html).toContain("Sources");
 	expect(html).toContain("Geography hub");
-	if (firstUnit.maps.length > 0) {
+	if (firstUnit.maps > 0) {
 		expect(html).toContain("geo-map-svg");
 		expect(html).toContain("Attribution");
 		expect(html).toContain("Projection");
@@ -312,7 +327,7 @@ const baseMap: GeographyMapSpec = {
 
 test("geography renderer consumes pointMarkers/displayNames/altText/boundary/accessibility", () => {
 	const html = renderToStaticMarkup(
-		createElement(MapFigure, { map: baseMap }),
+		createElement(MapFigure, { map: baseMap, mapData }),
 	);
 	// Equal Earth spec renders Equal Earth, stated honestly.
 	expect(html).toContain("Spec: Equal Earth (equal-area), centred on 10°E");
@@ -336,6 +351,7 @@ test("geography renderer consumes pointMarkers/displayNames/altText/boundary/acc
 test("geography renderer: schematic value-1 categories are not bars", () => {
 	const html = renderToStaticMarkup(
 		createElement(MapFigure, {
+			mapData,
 			map: {
 				...baseMap,
 				kind: "diagram",
@@ -359,6 +375,7 @@ test("geography renderer: unmatched highlight fails instead of dropping", () => 
 	expect(() =>
 		renderToStaticMarkup(
 			createElement(MapFigure, {
+				mapData,
 				map: { ...baseMap, highlightRegions: ["Atlantis"] },
 			}),
 		),
@@ -366,6 +383,7 @@ test("geography renderer: unmatched highlight fails instead of dropping", () => 
 	expect(() =>
 		renderToStaticMarkup(
 			createElement(MapFigure, {
+				mapData,
 				map: { ...baseMap, pointMarkers: ["Atlantis"] },
 			}),
 		),
@@ -375,6 +393,7 @@ test("geography renderer: unmatched highlight fails instead of dropping", () => 
 test("geography renderer: Albers spec renders Albers with stated parameters", () => {
 	const html = renderToStaticMarkup(
 		createElement(MapFigure, {
+			mapData,
 			map: {
 				...baseMap,
 				projection: "Africa Albers Equal Area (equal-area)",
@@ -391,6 +410,7 @@ test("geography renderer: Albers spec renders Albers with stated parameters", ()
 test("geography renderer: boundary overlay dashed/hatch, honest de facto caption", () => {
 	const html = renderToStaticMarkup(
 		createElement(MapFigure, {
+			mapData,
 			map: {
 				...baseMap,
 				highlightRegions: ["Somalia", "Ukraine", "India"],
@@ -421,6 +441,7 @@ test("geography renderer: boundary overlay dashed/hatch, honest de facto caption
 test("geography renderer: choropleth shades joined values, absent data stays locator", () => {
 	const shaded = renderToStaticMarkup(
 		createElement(MapFigure, {
+			mapData,
 			map: {
 				...baseMap,
 				kind: "choropleth",
@@ -441,6 +462,7 @@ test("geography renderer: choropleth shades joined values, absent data stays loc
 
 	const absent = renderToStaticMarkup(
 		createElement(MapFigure, {
+			mapData,
 			map: {
 				...baseMap,
 				kind: "choropleth",
@@ -458,6 +480,7 @@ test("geography renderer: choropleth shades joined values, absent data stays loc
 test("geography renderer: flow arcs only from structured endpoints", () => {
 	const arcs = renderToStaticMarkup(
 		createElement(MapFigure, {
+			mapData,
 			map: {
 				...baseMap,
 				kind: "flow",
@@ -473,6 +496,7 @@ test("geography renderer: flow arcs only from structured endpoints", () => {
 
 	const absent = renderToStaticMarkup(
 		createElement(MapFigure, {
+			mapData,
 			map: {
 				...baseMap,
 				kind: "flow",
@@ -490,6 +514,7 @@ test("geography renderer: flow arcs only from structured endpoints", () => {
 test("geography renderer: proportional symbols for cartogram spec, true inset zoom", () => {
 	const html = renderToStaticMarkup(
 		createElement(MapFigure, {
+			mapData,
 			map: {
 				...baseMap,
 				kind: "diagram",

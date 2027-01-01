@@ -1,4 +1,4 @@
-import { HISTORY_SECTIONS, HISTORY_UNITS } from '@/lib/history/content'
+import { HISTORY_SECTIONS } from '@/lib/history/content'
 import { lectureSourceFingerprint, sidecarErrors, type HistoryLectureSidecar } from '@/lib/history/lecture'
 import { acceleratedClosureErrors, coverageMatrix, derivedCountsCheck } from '@/lib/history/platform'
 import { readabilityErrors, wordCount } from '@/lib/history/readability'
@@ -17,10 +17,10 @@ export function citationItems(units: HistoryUnit[]): CitationItem[] {
     ...(u.map ? [{ label:`history map ${u.id}`, sourceRefs:u.map.sourceRefs, synthesis:u.map.synthesis }] : []),
   ])
 }
-export function citationGateErrors(units: HistoryUnit[] = HISTORY_UNITS): string[] {
+export function citationGateErrors(units: HistoryUnit[]): string[] {
   return citationItems(units).flatMap(item=>validateCitationItem(item).map(e=>`${item.label}: ${e}`))
 }
-export function coverageGateErrors(units: HistoryUnit[] = HISTORY_UNITS): string[] {
+export function coverageGateErrors(units: HistoryUnit[]): string[] {
   const errors: string[] = []
   for (const u of units) {
     if (u.coverage.length < 8 || u.coverage.length > 10) errors.push(`${u.id}: ${u.coverage.length} claims, want 8-10`)
@@ -41,12 +41,12 @@ export function coverageGateErrors(units: HistoryUnit[] = HISTORY_UNITS): string
   return errors
 }
 export interface QuizCueingStats { total:number; correctLongest:number; correctLongestShare:number; positionCounts:number[] }
-export function quizCueingStats(units: HistoryUnit[] = HISTORY_UNITS): QuizCueingStats {
+export function quizCueingStats(units: HistoryUnit[]): QuizCueingStats {
   const quiz = units.flatMap(u=>u.quiz); const positionCounts=[0,0,0,0]; let correctLongest=0
   for (const q of quiz) { positionCounts[q.correct]++; const lens=q.options.map(o=>o.length); if (lens[q.correct]===Math.max(...lens) && lens.filter(l=>l===lens[q.correct]).length===1) correctLongest++ }
   return { total:quiz.length, correctLongest, correctLongestShare: quiz.length?correctLongest/quiz.length:0, positionCounts }
 }
-export function quizCueingErrors(units: HistoryUnit[] = HISTORY_UNITS): string[] {
+export function quizCueingErrors(units: HistoryUnit[]): string[] {
   const errors: string[] = []; const stats = quizCueingStats(units)
   for (const u of units) for (const q of u.quiz) { if (q.options.length!==4) errors.push(`${q.id}: ${q.options.length} options, want 4`); if (q.correct<0||q.correct>3) errors.push(`${q.id}: correct index out of range`) }
   // Chance for uniquely-longest correct is ~25%; flag systematic cueing.
@@ -62,10 +62,10 @@ const ABSENCE_PATTERNS = [/needs[- ]review/i, /not[- ]human[- ]reviewed/i, /AI[-
 export function absenceErrorsInText(text: string, label = 'text'): string[] {
   return ABSENCE_PATTERNS.filter(p=>p.test(text)).map(p=>`${label}: forbidden disclosure/label wording ${p}`)
 }
-export function absenceGateErrors(units: HistoryUnit[] = HISTORY_UNITS): string[] {
+export function absenceGateErrors(units: HistoryUnit[]): string[] {
   return units.flatMap(u=>absenceErrorsInText(JSON.stringify(u), u.id))
 }
-export function mapGateErrors(units: HistoryUnit[] = HISTORY_UNITS): string[] {
+export function mapGateErrors(units: HistoryUnit[]): string[] {
   const errors: string[] = []
   for (const u of units) {
     if (!u.map) { if (!u.mapException) errors.push(`${u.id}: no map and no declared mapException`); continue }
@@ -81,7 +81,7 @@ export function mapGateErrors(units: HistoryUnit[] = HISTORY_UNITS): string[] {
 }
 const RIGOR_KINDS = ['archaeological-evidence','conflicting-interpretations','unequal-power','cross-region'] as const
 const RIGOR_KEYWORDS: Record<string, RegExp> = { 'archaeological-evidence':/archaeolog|material evidence|excavat|artifact/i, 'conflicting-interpretations':/conflicting|competing interpretation|two scholars|interpretations differ/i, 'unequal-power':/unequal power|whose voice|silence|power relation|colonial archive/i, 'cross-region':/cross-region|compare.*region|another region/i }
-export function rigorGateErrors(units: HistoryUnit[] = HISTORY_UNITS, completeSections?: Set<string>): string[] {
+export function rigorGateErrors(units: HistoryUnit[], completeSections?: Set<string>): string[] {
   const errors: string[] = []
   for (const section of HISTORY_SECTIONS.filter(s=>s.region)) {
     const present = units.filter(u=>u.sectionId===section.id)
@@ -92,13 +92,13 @@ export function rigorGateErrors(units: HistoryUnit[] = HISTORY_UNITS, completeSe
   }
   return errors
 }
-export function coverageMatrixErrors(units: HistoryUnit[] = HISTORY_UNITS): string[] {
+export function coverageMatrixErrors(units: HistoryUnit[]): string[] {
   const matrix = coverageMatrix(units); const errors: string[] = []
   const total = Object.values(matrix).flatMap(r=>Object.values(r)).reduce((a,b)=>a+b,0)
   if (total!==units.length) errors.push(`coverage matrix total ${total} != units ${units.length}`)
   return errors
 }
-export function fingerprintGateErrors(sidecars: HistoryLectureSidecar[], units: HistoryUnit[] = HISTORY_UNITS): string[] {
+export function fingerprintGateErrors(sidecars: HistoryLectureSidecar[], units: HistoryUnit[]): string[] {
   const byId = new Map(units.map(u=>[u.id,u])); const errors: string[] = []
   for (const s of sidecars) { const u=byId.get(s.unitId); if(!u){ errors.push(`sidecar for unknown unit ${s.unitId}`); continue } errors.push(...sidecarErrors(s,u)) }
   return errors
@@ -113,7 +113,7 @@ export function fingerprintMutationHolds(unit: HistoryUnit): boolean {
  * structurally could not see — period-id taxonomy split, predictable
  * quiz answer cycles, padded distractors, placeholder/truncated
  * locators, and stock sentences repeated across units. */
-export function periodGateErrors(units: HistoryUnit[] = HISTORY_UNITS): string[] {
+export function periodGateErrors(units: HistoryUnit[]): string[] {
   const errors: string[] = []
   for (const u of units) {
     if (!/^P[1-7]$/.test(u.period.primary) && u.period.primary !== 'all periods') errors.push(`${u.id}: period.primary "${u.period.primary}" not P1-P7/all periods`)
@@ -122,7 +122,7 @@ export function periodGateErrors(units: HistoryUnit[] = HISTORY_UNITS): string[]
   return errors
 }
 const PADDING_TAIL = /(,| )(during the years in question here|as the surviving sources describe it|at the time and place described|in the form it took at the time|according to the evidence presented|in the account given in this unit|in the region under discussion|if the usual summary is taken at face value|as the record for this period shows|under all conditions|at all times and places)$/i
-export function quizPatternGateErrors(units: HistoryUnit[] = HISTORY_UNITS): string[] {
+export function quizPatternGateErrors(units: HistoryUnit[]): string[] {
   const errors: string[] = []
   const cycles = new Set(['012301', '123012', '230123', '301230'])
   for (const u of units) {
@@ -132,7 +132,7 @@ export function quizPatternGateErrors(units: HistoryUnit[] = HISTORY_UNITS): str
   }
   return errors
 }
-export function locatorGateErrors(units: HistoryUnit[] = HISTORY_UNITS): string[] {
+export function locatorGateErrors(units: HistoryUnit[]): string[] {
   const errors: string[] = []
   for (const u of units) {
     const items = [...u.sections.flatMap((s) => s.bullets), ...u.cards, ...u.quiz, ...u.prompts, ...(u.map ? [u.map] : [])]
@@ -143,7 +143,7 @@ export function locatorGateErrors(units: HistoryUnit[] = HISTORY_UNITS): string[
   }
   return errors
 }
-export function stockSentenceGateErrors(units: HistoryUnit[] = HISTORY_UNITS, maxUnits = 8): string[] {
+export function stockSentenceGateErrors(units: HistoryUnit[], maxUnits = 8): string[] {
   const seen = new Map<string, Set<string>>()
   for (const u of units) for (const s of u.sections) for (const b of s.bullets)
     for (const raw of b.text.split(/(?<=[.!?])\s+/)) {
@@ -154,6 +154,6 @@ export function stockSentenceGateErrors(units: HistoryUnit[] = HISTORY_UNITS, ma
     .map(([t, us]) => `stock sentence in ${us.size} units: "${t.slice(0, 80)}…"`)
 }
 
-export function allGateErrors(units: HistoryUnit[] = HISTORY_UNITS): string[] {
-  return [ ...coverageGateErrors(units), ...quizCueingErrors(units), ...absenceGateErrors(units), ...mapGateErrors(units), ...rigorGateErrors(units), ...coverageMatrixErrors(units), ...acceleratedClosureErrors(units), ...derivedCountsCheck(), ...periodGateErrors(units), ...quizPatternGateErrors(units), ...locatorGateErrors(units), ...stockSentenceGateErrors(units), ...units.flatMap(readabilityErrors) ]
+export function allGateErrors(units: HistoryUnit[]): string[] {
+  return [ ...coverageGateErrors(units), ...quizCueingErrors(units), ...absenceGateErrors(units), ...mapGateErrors(units), ...rigorGateErrors(units), ...coverageMatrixErrors(units), ...acceleratedClosureErrors(units), ...derivedCountsCheck(units), ...periodGateErrors(units), ...quizPatternGateErrors(units), ...locatorGateErrors(units), ...stockSentenceGateErrors(units), ...units.flatMap(readabilityErrors) ]
 }

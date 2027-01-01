@@ -3,12 +3,16 @@ import { B, R, makeUnit } from "../src/lib/history/build";
 import {
 	HISTORY_PATHS,
 	HISTORY_SECTIONS,
-	HISTORY_UNITS,
+	HISTORY_UNIT_SUMMARIES,
 	historyCounts,
 	historyPathUnits,
 	projectedFinishWeeks,
 	schedulePath,
 } from "../src/lib/history/content";
+import { HISTORY_CONTENT_PIN } from "../src/lib/history/meta";
+import { loadAllHistoryUnits } from "../src/lib/history/unit-data";
+import { createHash } from "node:crypto";
+import { existsSync, readdirSync, readFileSync } from "node:fs";
 import {
 	absenceErrorsInText,
 	absenceGateErrors,
@@ -48,6 +52,14 @@ import { isAssessmentSection, isStudySection, NAV_ENTRIES } from "../src/lib/stu
  * it can fail; real-content assertions tolerate partial sections
  * (writers land section by section) but bind derived counts, hosts,
  * absence, and scheduling exactly. */
+
+// Full corpus ships as static assets (public/history-content/),
+// loaded server-side via the ASSETS binding — never imported
+// (Worker bundle limit). Load it the same way here.
+let HISTORY_UNITS: HistoryUnit[] = [];
+test.beforeAll(async () => {
+	HISTORY_UNITS = await loadAllHistoryUnits();
+});
 
 const longBullet = (topic: string) =>
 	`${topic} evidence is specific and dated, naming places, people, and institutions rather than gesturing at a period. ` +
@@ -171,8 +183,8 @@ test("derived counts and coverage matrix reconcile", () => {
 	expect(counts.plannedUnits).toBe(HISTORY_SECTIONS.reduce((n, s) => n + s.plannedUnits, 0));
 	expect(counts.units).toBe(HISTORY_UNITS.length);
 	expect(counts.cards).toBe(HISTORY_UNITS.reduce((n, u) => n + u.cards.length, 0));
-	expect(coverageMatrixErrors()).toEqual([]);
-	const matrix = coverageMatrix();
+	expect(coverageMatrixErrors(HISTORY_UNITS)).toEqual([]);
+	const matrix = coverageMatrix(HISTORY_UNITS);
 	expect(Object.keys(matrix)).toHaveLength(19);
 });
 
@@ -193,7 +205,7 @@ test("paths and path-relative scheduling", () => {
 });
 
 test("citation wiring: history groups present, fixture fails", () => {
-	const names = citationGroups().map((g) => g.name);
+	const names = citationGroups(HISTORY_UNITS).map((g) => g.name);
 	for (const name of ["history bullets", "history cards", "history quiz", "history prompts"]) {
 		expect(names).toContain(name);
 	}
@@ -225,7 +237,7 @@ test("coverage, readability, map gates pass fixture and fail mutations", () => {
 });
 
 test("quiz cueing gate: stats derived, cued fixture fails", () => {
-	const stats = quizCueingStats();
+	const stats = quizCueingStats(HISTORY_UNITS);
 	expect(stats.total).toBe(HISTORY_UNITS.reduce((n, u) => n + u.quiz.length, 0));
 	const cued = Array.from({ length: 5 }, (_, k) => {
 		const unit = fixtureUnit({ id: `cued${k}` });
@@ -240,7 +252,7 @@ test("quiz cueing gate: stats derived, cued fixture fails", () => {
 });
 
 test("absence gate: disclosure and label wording is zero", () => {
-	expect(absenceGateErrors()).toEqual([]);
+	expect(absenceGateErrors(HISTORY_UNITS)).toEqual([]);
 	expect(absenceErrorsInText("This needs-review draft is AI-generated.").length).toBeGreaterThan(0);
 	expect(absenceErrorsInText("Plain historical prose.")).toEqual([]);
 });
@@ -251,7 +263,7 @@ test("accelerated prerequisite closure gate", () => {
 	expect(acceleratedClosureErrors([base, dependent]).length).toBeGreaterThan(0);
 	const waived = fixtureUnit({ id: "dep01", accelerated: true, prerequisites: ["base01"], prerequisiteWaivers: ["base01"] });
 	expect(acceleratedClosureErrors([base, waived])).toEqual([]);
-	if (acceleratedClosureErrors().length) console.log(`accelerated closure findings: ${acceleratedClosureErrors().join("; ")}`);
+	if (acceleratedClosureErrors(HISTORY_UNITS).length) console.log(`accelerated closure findings: ${acceleratedClosureErrors(HISTORY_UNITS).join("; ")}`);
 });
 
 test("lecture sidecar fingerprint: complete pair, mutation, key whitelist", () => {
@@ -279,9 +291,31 @@ test("rigor gate binds complete regional sections only", () => {
 });
 
 test("all gates run over published units (partial tolerated)", () => {
-	const errors = allGateErrors();
+	const errors = allGateErrors(HISTORY_UNITS);
 	// Surface writer-content findings without masking platform wiring:
 	// absence, matrix, closure and derived counts must be clean now.
 	expect(errors.filter((e) => /forbidden|coverage matrix|derived/.test(e))).toEqual([]);
 	if (errors.length) console.log(`history gate findings (${errors.length}):\n${errors.slice(0, 40).join("\n")}`);
+});
+
+test("content pin matches corpus files; no bundled corpus", () => {
+	const files = readdirSync("public/history-content").filter((f) =>
+		f.endsWith(".json"),
+	);
+	expect(files.sort()).toEqual(
+		Object.keys(HISTORY_CONTENT_PIN.sections)
+			.map((id) => `${id}.json`)
+			.sort(),
+	);
+	for (const file of files) {
+		const bytes = readFileSync(`public/history-content/${file}`);
+		const entry = HISTORY_CONTENT_PIN.sections[file.replace(/\.json$/, "")];
+		expect(createHash("sha256").update(bytes).digest("hex"), file).toBe(
+			entry.sha256,
+		);
+		expect(bytes.length, file).toBe(entry.bytes);
+	}
+	expect(HISTORY_CONTENT_PIN.counts.units).toBe(HISTORY_UNIT_SUMMARIES.length);
+	// Externalization absence: typed unit corpus must not return.
+	expect(existsSync("src/lib/history/units")).toBe(false);
 });

@@ -1,7 +1,9 @@
 import { SOURCE_BY_ID } from '@/lib/study/sources'
 import type { CitationFields, PromptRubric, SourceLink, SourceRef } from '@/lib/study/types'
 import type { HistoryBullet, HistoryCard, HistoryCoverageRow, HistoryEntry, HistoryMap, HistoryPeriod, HistoryPrompt, HistoryPromptKind, HistoryQuizQuestion, HistorySectionId, HistoryStudySection, HistoryStudySectionId, HistoryTimelineEvent, HistoryUnit } from '@/lib/history/types'
-/** Builders for History units (writer plug-in contract, docs/history.md).
+/** Builders for History units. The corpus itself is externalized
+ * JSON (public/history-content/, docs/history.md); these builders
+ * remain for gate-test fixtures.
  * Coverage is derived from items' own claimIds so it cannot drift.
  * sourceLinks tolerates a source id the registry track has not landed
  * yet (title=id, empty url): the citation gate still fails on the

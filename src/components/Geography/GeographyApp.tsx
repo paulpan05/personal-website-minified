@@ -4,14 +4,19 @@ import GeographyLecturePlayer from './LecturePlayer'
 import { PlanList, UnitAssessment } from './GeographyProgress'
 import {
   GEOGRAPHY_SECTIONS,
-  GEOGRAPHY_UNITS,
+  GEOGRAPHY_UNIT_SUMMARIES,
   geographyCounts,
   geographySectionHref,
-  geographyUnitById,
+  geographyUnitSummaryById,
   geographyUnitHref,
 } from '@/lib/geography/content'
 import { geographyLectureFor } from '@/lib/geography/lecture'
-import type { GeographySection, GeographyUnit } from '@/lib/geography/types'
+import type {
+  GeographyMapData,
+  GeographySectionMeta,
+  GeographyUnit,
+  GeographyUnitSummary,
+} from '@/lib/geography/types'
 
 /**
  * Geography surface: college geography in Study form. Hub at the
@@ -19,7 +24,9 @@ import type { GeographySection, GeographyUnit } from '@/lib/geography/types'
  * and units under /geography/<section>/<unit> on every serving
  * host, mirroring apologetics unit routing so the static segment
  * never collides with Etch's /<topic>/<lesson> dynamic route.
- * Counts and plans derive from the content registry.
+ * Counts and plans derive from the metadata registry
+ * (content.ts); full units + map data load server-side per
+ * section (unit-data.ts) and arrive as props.
  */
 
 export function GeographyHub({ homeHref }: { homeHref: string }) {
@@ -47,7 +54,7 @@ export function GeographyHub({ homeHref }: { homeHref: string }) {
       </header>
 
       <PlanList
-        units={GEOGRAPHY_UNITS.map((unit) => ({
+        units={GEOGRAPHY_UNIT_SUMMARIES.map((unit) => ({
           id: unit.id,
           title: unit.title,
           sectionTitle:
@@ -135,7 +142,7 @@ export function GeographySectionPage({
   section,
   homeHref,
 }: {
-  section: GeographySection
+  section: GeographySectionMeta
   homeHref: string
 }) {
   const counts = geographyCounts(section.units)
@@ -161,11 +168,11 @@ export function GeographySectionPage({
             <h2>
               <Link href={geographyUnitHref(unit)}>{unit.title}</Link>
             </h2>
-            <p>{unit.entry.split('. ')[0]}.</p>
+            <p>{unit.entryLead}.</p>
             <p className="geo-meta">
               {unit.accelerated ? 'Accelerated · ' : ''}
-              {unit.hoursNormal} h Normal · {unit.cards.length} cards ·{' '}
-              {unit.quiz.length} quiz · {unit.maps.length} maps
+              {unit.hoursNormal} h Normal · {unit.cards} cards ·{' '}
+              {unit.quiz} quiz · {unit.maps} maps
             </p>
           </li>
         ))}
@@ -190,19 +197,21 @@ function SourceRefs({ refs, unit }: { refs?: string[]; unit: GeographyUnit }) {
 export function GeographyUnitPage({
   unit,
   section,
+  mapData,
   homeHref,
 }: {
   unit: GeographyUnit
-  section: GeographySection
+  section: GeographySectionMeta
+  mapData: GeographyMapData
   homeHref: string
 }) {
   const lecture = geographyLectureFor(unit.id)
   const prereqs = unit.prerequisites
-    .map((id) => geographyUnitById(id))
-    .filter((u): u is GeographyUnit => Boolean(u))
+    .map((id) => geographyUnitSummaryById(id))
+    .filter((u): u is GeographyUnitSummary => Boolean(u))
   const next = unit.next
-    .map((id) => geographyUnitById(id))
-    .filter((u): u is GeographyUnit => Boolean(u))
+    .map((id) => geographyUnitSummaryById(id))
+    .filter((u): u is GeographyUnitSummary => Boolean(u))
   const sectionIndex = section.units.findIndex((u) => u.id === unit.id)
   const prevInSection = section.units[sectionIndex - 1]
   const nextInSection = section.units[sectionIndex + 1]
@@ -234,7 +243,7 @@ export function GeographyUnitPage({
       {lecture && <GeographyLecturePlayer lecture={lecture} />}
 
       {unit.maps.map((map) => (
-        <MapFigure key={map.id} map={map} />
+        <MapFigure key={map.id} map={map} mapData={mapData} />
       ))}
 
       <section aria-label="Study" className="geo-card">

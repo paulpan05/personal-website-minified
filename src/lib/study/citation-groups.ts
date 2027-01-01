@@ -64,7 +64,7 @@ import {
 } from '@/lib/study/agentic-platforms/content'
 import { BIG_IDEAS_LESSONS } from '@/lib/big-ideas/tracks'
 import { APOLOGETICS_UNITS } from '@/lib/apologetics/content'
-import { HISTORY_UNITS } from '@/lib/history/content'
+import type { HistoryUnit } from '@/lib/history/types'
 import type { CitationGroup, CitationItem } from '@/lib/study/citations'
 import type { CitationFields, StudyUnit } from '@/lib/study/types'
 
@@ -100,7 +100,10 @@ function items(
   }))
 }
 
-export function citationGroups(): CitationGroup[] {
+/** History units are externalized (public/history-content/);
+ * callers that must cover them pass the loaded corpus
+ * (loadAllHistoryUnits) so this module never imports it. */
+export function citationGroups(historyUnits: HistoryUnit[] = []): CitationGroup[] {
   return [
     { name: 'system-design bullets', items: bullets('sd', UNITS) },
     { name: 'system-design cards', items: items('sd', 'card', CARDS) },
@@ -198,7 +201,7 @@ export function citationGroups(): CitationGroup[] {
     },
     {
       name: 'history bullets',
-      items: HISTORY_UNITS.flatMap((unit) =>
+      items: historyUnits.flatMap((unit) =>
         unit.sections.flatMap((section) =>
           section.bullets.map((bullet, i) => ({
             label: `history bullet ${unit.id}.${section.id}[${i}]`,
@@ -210,19 +213,19 @@ export function citationGroups(): CitationGroup[] {
     },
     {
       name: 'history cards',
-      items: HISTORY_UNITS.flatMap((unit) =>
+      items: historyUnits.flatMap((unit) =>
         items(`history ${unit.id}`, 'card', unit.cards),
       ),
     },
     {
       name: 'history quiz',
-      items: HISTORY_UNITS.flatMap((unit) =>
+      items: historyUnits.flatMap((unit) =>
         items(`history ${unit.id}`, 'quiz', unit.quiz),
       ),
     },
     {
       name: 'history prompts',
-      items: HISTORY_UNITS.flatMap((unit) =>
+      items: historyUnits.flatMap((unit) =>
         items(`history ${unit.id}`, 'prompt', unit.prompts),
       ),
     },
