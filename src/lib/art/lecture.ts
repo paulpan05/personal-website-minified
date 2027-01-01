@@ -1,5 +1,6 @@
 import type { ArtUnit } from './types'
 import { artImagesForUnit } from './images'
+import { ART_LECTURE_MANIFEST_DATA } from './lecture-manifest'
 
 /**
  * Art slide lectures: short + deep tiers per unit (Study parity),
@@ -58,12 +59,16 @@ export interface ArtLectureEntry {
 }
 
 /**
- * Rendered lectures. Empty until the render pipeline uploads
- * objects and records measured metadata here — an entry without
- * its R2 objects would 404 in the player, so entries land with
- * the upload, manifest last.
+ * Rendered lectures (Wave A: 72 units, sections 1, 2, 3, 4, 10,
+ * short+deep). Generated data lives in ./lecture-manifest so
+ * this module's client-imported helpers stay small. Entries land
+ * only with their R2 objects uploaded and size-verified,
+ * manifest last — an entry without its objects would 404 in
+ * the player. Units without an entry keep the explicit empty
+ * lecture slot.
  */
-export const ART_LECTURE_MANIFEST: ArtLectureEntry[] = []
+export const ART_LECTURE_MANIFEST: ArtLectureEntry[] =
+  ART_LECTURE_MANIFEST_DATA
 
 export function artLectureFor(unitId: string): ArtLectureEntry | undefined {
   return ART_LECTURE_MANIFEST.find((e) => e.unitId === unitId)

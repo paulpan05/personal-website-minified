@@ -54,16 +54,18 @@ six protocol screens (sacred, Indigenous, remains, person,
 trademark, provenance). A flagged screen needs a recorded
 resolution; describe-and-link records host no derivatives.
 Derivatives are pre-generated into private R2 under
-`art/images/<id>/<kind>.jpg` and served by `/api/art-image`
+`art/images/<id>/<kind>.webp` (plus a JPEG at display size)
+and served by `/api/art-image` with the matching content type
 (art hosts only, cache-public, ETag/304); a missing derivative
 renders caption/credit/object-link fallback. Runtime hotlinking
 and stand-in imagery for in-copyright works are not used;
 contemporary works that cannot be shown are described and
 linked, with the constraint taught in-unit.
 
-Pilot records cover three units (slow looking, color systems,
-Greece) from the Wave A candidate scout; derivative upload is a
-pipeline phase, manifest last.
+Wave A records (56, sections 1, 2, 3, 4, 10) live in generated
+`src/lib/art/image-records.ts`; derivatives were uploaded and
+size-verified (224/224) before the records landed, manifest
+last. Review-required and unfilled visuals host nothing.
 
 ## Lectures
 
@@ -71,8 +73,12 @@ Short + deep slide lectures per unit, objects in private R2
 under `art/<section>/<unit>/`, served by `/api/art-lecture`
 with the signed expiring media token (scope
 `art:<section>:<unit>`). The manifest
-(`src/lib/art/lecture.ts`) whitelists route and player; units
-without an entry render an explicit outline slot. Entries carry
+(`src/lib/art/lecture.ts`, data in generated
+`src/lib/art/lecture-manifest.ts`) whitelists route and player;
+units without an entry render an explicit outline slot. Wave A
+covers 72 units (sections 1, 2, 3, 4, 10), short+deep, objects
+uploaded and size-verified (504/504) before the manifest
+landed. Entries carry
 measured duration/bytes/chapters and a source fingerprint
 (unit text + image records + generator-order token) that the
 spec recomputes, so derivatives cannot lag source edits.

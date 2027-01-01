@@ -5,8 +5,8 @@ import { parseArtImageKey } from './images'
  * Artwork image serving: GET|HEAD /api/art-image/[id]/[kind]
  *
  * Derivatives live in the private R2 bucket `study-lectures`
- * under `art/images/<id>/<kind>.jpg`; this route is their only
- * ingress. Only registry records with a complete rights record
+ * under `art/images/<id>/` (WebP thumb/zoom, JPEG display);
+ * this route is their only ingress. Only registry records with a complete rights record
  * are addressable (parseArtImageKey whitelists id + kind), and
  * the host guard in the route limits serving to art hosts.
  * Images are public signed-out like unit content (CC0/PD/CC BY

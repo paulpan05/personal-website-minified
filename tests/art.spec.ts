@@ -216,10 +216,10 @@ test("no disclosure wording in Art data, UI, or docs (mutation-proven)", async (
 });
 
 test("image rights absence gate (mutation-proven)", () => {
-	// Pilot records cover three units and all validate.
-	expect(ART_IMAGE_RECORDS.length).toBeGreaterThanOrEqual(3);
+	// Wave A records: 56 rights-cleared, all validate.
+	expect(ART_IMAGE_RECORDS.length).toBe(56);
 	expect(new Set(ART_IMAGE_RECORDS.flatMap((r) => r.unitIds)).size)
-		.toBeGreaterThanOrEqual(3);
+		.toBeGreaterThanOrEqual(49);
 	for (const record of ART_IMAGE_RECORDS) {
 		expect(validateArtImageRecord(record), record.id).toEqual([]);
 		expect(ART_IMAGE_LICENSE_ALLOWLIST).toContain(record.rights.license);
@@ -227,6 +227,18 @@ test("image rights absence gate (mutation-proven)", () => {
 		expect(parseArtImageKey(record.id, "display")?.key).toBe(
 			`art/images/${record.id}/display.jpg`,
 		);
+		expect(parseArtImageKey(record.id, "display")?.contentType).toBe(
+			"image/jpeg",
+		);
+		// Thumb/zoom derivatives are WebP and must serve as such.
+		for (const kind of ["thumb", "zoom"] as const) {
+			expect(parseArtImageKey(record.id, kind)?.key, record.id).toBe(
+				`art/images/${record.id}/${kind}.webp`,
+			);
+			expect(parseArtImageKey(record.id, kind)?.contentType).toBe(
+				"image/webp",
+			);
+		}
 		expect(parseArtImageKey(record.id, "original")).toBeNull();
 	}
 	expect(parseArtImageKey("no-such-image", "display")).toBeNull();
@@ -287,6 +299,12 @@ test("image rights absence gate (mutation-proven)", () => {
 });
 
 test("lecture manifest whitelist and fingerprint", async () => {
+	// Wave A: 72 units, both tiers rendered for every entry.
+	expect(ART_LECTURE_MANIFEST.length).toBe(72);
+	for (const entry of ART_LECTURE_MANIFEST) {
+		expect(entry.tiers.short, entry.unitId).toBeTruthy();
+		expect(entry.tiers.deep, entry.unitId).toBeTruthy();
+	}
 	const units = await loadAllArtUnits();
 	const byId = new Map(units.map((u) => [u.id, u]));
 	for (const entry of ART_LECTURE_MANIFEST) {
@@ -455,7 +473,7 @@ test("host guards both ways, noindex, sitemap/robots, manifest", async ({
 		for (const path of [
 			"/art",
 			unitPath,
-			"/api/art-image/hokusai-great-wave-aic-24645/display",
+			"/api/art-image/art-1-1-aic-24645/display",
 			"/api/art-lecture/seeing-visual-language/slow-looking/short.mp4",
 		]) {
 			const res = await request.get(`${ORIGIN}${path}`, {
@@ -525,7 +543,7 @@ test("hub, section, and pilot unit render clean at 390px", async ({ page }) => {
 	).toBeVisible();
 	expect(await clippingFailures(page)).toEqual([]);
 
-	// Pilot unit: image figure with credit, alt, long description,
+	// Wave A unit: image figure with credit, alt, long description,
 	// graceful fallback when the derivative is not uploaded yet.
 	await page.goto(`${ORIGIN}/art/seeing-visual-language/slow-looking`);
 	await expect(
