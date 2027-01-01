@@ -47,7 +47,7 @@ export function LecturePlayer({
   progressItemId,
   mediaScope,
 }: {
-  /** Section id; math units pass their section id with fileUrl/mediaScope overrides. */
+  /** Section id; math/physics units pass their section id with fileUrl/mediaScope overrides. */
   section: string
   unitId: string
   /** Proper unit/track name, for the video's accessible label. */

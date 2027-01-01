@@ -7,6 +7,11 @@ import {
   isCookingHost,
   isEtchHost,
   isGeographyHost,
+  isHistoryHost,
+  isMathHost,
+  isLiteratureHost,
+  isFaithTechHost,
+  isPhysicsHost,
   isStudyHost,
   isTravelHost,
   isWritingHost,
@@ -21,6 +26,11 @@ export function surfaceNameForHost(host: string): string | null {
   if (isGeographyHost(host)) return 'Geography'
   if (isBiologyHost(host)) return 'Biology'
   if (isArtHost(host)) return 'Art'
+  if (isHistoryHost(host)) return 'History'
+  if (isMathHost(host)) return 'Math'
+  if (isLiteratureHost(host)) return 'Literature'
+  if (isFaithTechHost(host)) return 'Faith Tech'
+  if (isPhysicsHost(host)) return 'Physics'
   if (isTravelHost(host)) return 'Travel'
   if (isStudyHost(host)) return 'Study Hub'
   return null
