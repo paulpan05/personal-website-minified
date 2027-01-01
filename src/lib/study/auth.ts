@@ -63,6 +63,12 @@ import { parentSiteForHost, surfaceForHost } from './hosts'
  *                   FAITHTECH_GOOGLE_CLIENT_SECRET (own project;
  *                   redirect URIs on both faithtech hosts under /api/auth/callback/google;
  *                   inert until console setup)
+ *     physics       PHYSICS_GOOGLE_CLIENT_ID +
+ *                   PHYSICS_GOOGLE_CLIENT_SECRET (own project;
+ *                   redirect URIs https://physics.paulpan.net/api/auth/callback/google
+ *                   and https://physics.panpaul.com/api/auth/callback/google,
+ *                   never another surface's client; inert until
+ *                   that console setup exists)
  *   (dev-serving hosts — localhost, Workers previews — use the
  *   study GOOGLE_* pair, as before.) Until BOTH of a surface's
  *   secrets are set, that surface's provider and button stay off
@@ -177,6 +183,10 @@ export function getAuthEnv(): AuthEnv {
     FAITHTECH_GOOGLE_CLIENT_SECRET: clean(
       process.env.FAITHTECH_GOOGLE_CLIENT_SECRET,
     ),
+    PHYSICS_GOOGLE_CLIENT_ID: clean(process.env.PHYSICS_GOOGLE_CLIENT_ID),
+    PHYSICS_GOOGLE_CLIENT_SECRET: clean(
+      process.env.PHYSICS_GOOGLE_CLIENT_SECRET,
+    ),
   }
   try {
     const { env } = getCloudflareContext()
@@ -248,6 +258,12 @@ export function getAuthEnv(): AuthEnv {
       FAITHTECH_GOOGLE_CLIENT_SECRET:
         clean(cf.FAITHTECH_GOOGLE_CLIENT_SECRET) ??
         fromProcess.FAITHTECH_GOOGLE_CLIENT_SECRET,
+      PHYSICS_GOOGLE_CLIENT_ID:
+        clean(cf.PHYSICS_GOOGLE_CLIENT_ID) ??
+        fromProcess.PHYSICS_GOOGLE_CLIENT_ID,
+      PHYSICS_GOOGLE_CLIENT_SECRET:
+        clean(cf.PHYSICS_GOOGLE_CLIENT_SECRET) ??
+        fromProcess.PHYSICS_GOOGLE_CLIENT_SECRET,
     }
   } catch {
     return fromProcess
@@ -276,7 +292,9 @@ function appNameForHost(host: string): string {
           ? 'Art'
           : surface === 'faithtech'
             ? 'Faith Tech'
-          : 'Study Hub'
+            : surface === 'physics'
+              ? 'Physics'
+              : 'Study Hub'
 }
 
 function originForHost(host: string): string {
@@ -303,7 +321,9 @@ function originForHost(host: string): string {
     h === 'art.paulpan.net' ||
     h === 'art.panpaul.com' ||
     h === 'faithtech.paulpan.net' ||
-    h === 'faithtech.panpaul.com'
+    h === 'faithtech.panpaul.com' ||
+    h === 'physics.paulpan.net' ||
+    h === 'physics.panpaul.com'
   ) {
     return `https://${h}`
   }
@@ -413,6 +433,8 @@ export function createAuth(requestHeaders: Headers) {
       'https://art.panpaul.com',
       'https://faithtech.paulpan.net',
       'https://faithtech.panpaul.com',
+      'https://physics.paulpan.net',
+      'https://physics.panpaul.com',
       originForHost(host),
     ],
     database: { db, type: 'sqlite' },
