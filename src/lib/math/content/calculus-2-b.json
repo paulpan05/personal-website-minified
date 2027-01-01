@@ -1,0 +1,3272 @@
+{
+ "section": {
+  "id": "calculus-2",
+  "number": 4,
+  "title": "Calculus II — Multivariable & Vector",
+  "tagline": "Derivatives, integrals, and fields in several variables",
+  "overview": "This section extends calculus from one variable to several: partial derivatives and the gradient describe how functions change across space, multiple integrals accumulate over regions and solids, and line and surface integrals accumulate along curves and across surfaces. Vector fields tie the story together through work, circulation, and flux, and the Green, Stokes, and divergence theorems connect boundary integrals to interior ones. It closes with Taylor approximation, implicit and inverse function theorems, a first look at manifolds, and the language physics and engineering use daily.",
+  "normalWeeks": 7,
+  "acceleratedWeeks": 4
+ },
+ "sources": [
+  {
+   "id": "openstax-calculus-vol-3",
+   "title": "Calculus Volume 3",
+   "author": "Edwin Herman and Gilbert Strang",
+   "kind": "open-textbook",
+   "publisher": "OpenStax, Rice University"
+  },
+  {
+   "id": "apostol-calculus",
+   "title": "Calculus, Vol. II: Multi-Variable Calculus and Linear Algebra with Applications",
+   "author": "Tom M. Apostol",
+   "kind": "textbook",
+   "publisher": "John Wiley & Sons"
+  },
+  {
+   "id": "mit-18-02sc",
+   "title": "Multivariable Calculus (18.02SC)",
+   "author": "MIT OpenCourseWare",
+   "kind": "university-course",
+   "publisher": "Massachusetts Institute of Technology"
+  },
+  {
+   "id": "rudin-principles",
+   "title": "Principles of Mathematical Analysis",
+   "author": "Walter Rudin",
+   "kind": "textbook",
+   "publisher": "McGraw-Hill"
+  },
+  {
+   "id": "apostol-mathematical-analysis",
+   "title": "Mathematical Analysis",
+   "author": "Tom M. Apostol",
+   "kind": "textbook",
+   "publisher": "Addison-Wesley"
+  }
+ ],
+ "units": [
+  {
+   "id": "divergence-and-curl",
+   "title": "Divergence & curl",
+   "minutes": 150,
+   "accelerated": true,
+   "prereqs": [
+    "partial-derivatives-and-gradient",
+    "line-integrals",
+    "surface-integrals"
+   ],
+   "entry": "A vector field assigns an arrow to every point, like wind velocity across a map or water flowing through a tank. Two local questions matter everywhere: is the flow locally expanding or compressing at this point, and is it swirling around this point? Divergence answers the first question with a single number, positive for local expansion (source-like) and negative for local compression (sink-like); for a velocity field this measures expansion of the flow, not creation of fluid. Curl answers the second with a vector whose direction is the swirl axis and whose size measures rotation strength. Together they turn pictures of flow into computable quantities, and they are the local ingredients behind conservation laws, electromagnetism, and the great integral theorems that follow.",
+   "objectives": [
+    "Compute divergence and curl of polynomial and trigonometric fields",
+    "Interpret sign and direction of divergence and curl for a flow",
+    "Verify the identities curl of gradient and divergence of curl",
+    "Distinguish expansion, rotation, and shear in simple linear fields"
+   ],
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Two local measurements of a field"
+    },
+    {
+     "type": "para",
+     "text": "Write a field as $\\mathbf{F}=(P,Q,R)$ with components depending on $(x,y,z)$. Divergence adds the rate at which each component grows along its own coordinate. Curl compares cross-rates, such as how the $y$-component changes with $x$ versus how the $x$-component changes with $y$."
+    },
+    {
+     "type": "definition",
+     "title": "Divergence",
+     "text": "For a differentiable field $\\mathbf{F}=(P,Q,R)$, the divergence is the scalar $$\\nabla\\cdot\\mathbf{F}=\\frac{\\partial P}{\\partial x}+\\frac{\\partial Q}{\\partial y}+\\frac{\\partial R}{\\partial z}.$$ In two dimensions omit the $R$ term. Positive divergence means net outflow from a tiny box; negative means net inflow.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 6, §6.5"
+      }
+     ]
+    },
+    {
+     "type": "definition",
+     "title": "Curl",
+     "text": "The curl is the vector $$\\nabla\\times\\mathbf{F}=\\left(\\frac{\\partial R}{\\partial y}-\\frac{\\partial Q}{\\partial z},\\ \\frac{\\partial P}{\\partial z}-\\frac{\\partial R}{\\partial x},\\ \\frac{\\partial Q}{\\partial x}-\\frac{\\partial P}{\\partial y}\\right).$$ Its component along a unit vector $\\mathbf{n}$ is the limiting circulation per unit area around a tiny loop perpendicular to $\\mathbf{n}$, with orientation by the right-hand rule.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 6, §6.5"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "A polynomial field",
+     "text": "Let $\\mathbf{F}=(x^2y,\\ yz,\\ z^2)$. Then $\\nabla\\cdot\\mathbf{F}=2xy+z+2z=2xy+3z$. The curl components are $0-y=-y$, $0-0=0$, and $0-x^2=-x^2$, so $\\nabla\\times\\mathbf{F}=(-y,0,-x^2)$. At $(1,2,3)$ divergence is $4+9=13$ and curl is $(-2,0,-1)$.",
+     "sourceRefs": [
+      {
+       "synthesis": "original computation from the definitions"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Rigid rotation",
+     "text": "For $\\mathbf{F}=(-y,x,0)$, divergence is $0+0+0=0$: rotation neither creates nor compresses fluid. Curl is $(0,0,1-(-1))=(0,0,2)$. The factor $2$ is real: angular velocity is $(0,0,1)$, and curl equals twice angular velocity for rigid rotation.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 6, §6.5"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Two vanishing identities",
+     "text": "If $f$ is twice continuously differentiable, then $\\nabla\\times(\\nabla f)=\\mathbf{0}$. If $\\mathbf{F}$ is twice continuously differentiable, then $\\nabla\\cdot(\\nabla\\times\\mathbf{F})=0$.",
+     "proof": "Each component is a difference of mixed partial derivatives, for example $f_{yx}-f_{xy}$ in the third component of curl of gradient. Equality of mixed partials under the $C^2$ hypothesis makes every component zero. The second identity expands to six second-derivative terms cancelling in pairs.",
+     "sourceRefs": [
+      {
+       "source": "apostol-calculus",
+       "locator": "vol. II, ch. 12 (curl and divergence)"
+      }
+     ]
+    },
+    {
+     "type": "counterexample",
+     "title": "Expansion without rotation",
+     "text": "The field $\\mathbf{F}=(x,y,0)$ points away from the origin, so it looks dramatic, yet its curl is $(0,0,0)$ while divergence is $2$. Outward motion is expansion, not swirl. Conversely $(-y,x,0)$ swirls with zero divergence. The two measurements are independent.",
+     "sourceRefs": [
+      {
+       "synthesis": "original example separating the concepts"
+      }
+     ]
+    },
+    {
+     "type": "warning",
+     "title": "Common error",
+     "text": "Divergence is not the size of the field, and curl is not curved streamlines. A huge constant field $(1000,0,0)$ has zero divergence and zero curl because nothing changes from point to point. Always differentiate; never judge from arrow length alone."
+    },
+    {
+     "type": "diagram",
+     "kind": "table",
+     "caption": "Reading simple linear fields by divergence and curl",
+     "data": {
+      "headers": [
+       "Field",
+       "Divergence",
+       "Curl z-component",
+       "Meaning"
+      ],
+      "rows": [
+       [
+        "(x, y, 0)",
+        "2",
+        "0",
+        "expansion"
+       ],
+       [
+        "(-y, x, 0)",
+        "0",
+        "2",
+        "rotation"
+       ],
+       [
+        "(y, 0, 0)",
+        "0",
+        "-1",
+        "shear"
+       ],
+       [
+        "(-x, -y, 0)",
+        "-2",
+        "0",
+        "compression"
+       ]
+      ]
+     }
+    },
+    {
+     "type": "code",
+     "language": "python",
+     "code": "import sympy as sp\nx,y,z=sp.symbols('x y z')\nF=sp.Matrix([x**2*y, y*z, z**2])\ndiv=sum(sp.diff(F[i],v) for i,v in enumerate((x,y,z)))\ncurl=sp.Matrix([sp.diff(F[2],y)-sp.diff(F[1],z), sp.diff(F[0],z)-sp.diff(F[2],x), sp.diff(F[1],x)-sp.diff(F[0],y)])\nprint(div, curl.T)  # 2*x*y + 3*z Matrix([[-y, 0, -x**2]])",
+     "caption": "Symbolic check of the worked example; expected output: 2*x*y + 3*z Matrix([[-y, 0, -x**2]])"
+    },
+    {
+     "type": "para",
+     "text": "Shear deserves attention: $\\mathbf{F}=(y,0,0)$ has straight horizontal streamlines, yet curl is $(0,0,-1)$ because the horizontal velocity component increases with height $y$ (the speed itself is $|y|$), so a tiny paddle wheel would spin clockwise. Curl detects local rotation of the fluid element, not bending of paths.",
+     "sourceRefs": [
+      {
+       "source": "mit-18-02sc",
+       "locator": "Unit 4, divergence and curl"
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "front": "State divergence of $\\mathbf{F}=(P,Q,R)$.",
+     "back": "$\\nabla\\cdot\\mathbf{F}=P_x+Q_y+R_z$, a scalar measuring net outflow per unit volume.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 6, §6.5"
+      }
+     ]
+    },
+    {
+     "front": "State the third component of curl.",
+     "back": "$(\\nabla\\times\\mathbf{F})_z=Q_x-P_y$, the counterclockwise circulation density in the $xy$-plane.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 6, §6.5"
+      }
+     ]
+    },
+    {
+     "front": "What does positive divergence mean physically?",
+     "back": "A tiny box around the point has net outflow; the point acts locally like a source. For a velocity field this is local expansion of the flow, not creation of fluid or mass.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 6, §6.5"
+      }
+     ]
+    },
+    {
+     "front": "Curl of $\\mathbf{F}=(-y,x,0)$?",
+     "back": "$(0,0,2)$; rigid rotation with angular velocity $(0,0,1)$ gives twice that vector.",
+     "sourceRefs": [
+      {
+       "synthesis": "direct computation"
+      }
+     ]
+    },
+    {
+     "front": "Why is $\\nabla\\times\\nabla f=\\mathbf{0}$?",
+     "back": "Each component is a difference of equal mixed partial derivatives, assuming $f$ is $C^2$.",
+     "sourceRefs": [
+      {
+       "source": "apostol-calculus",
+       "locator": "vol. II, ch. 12 (curl and divergence)"
+      }
+     ]
+    },
+    {
+     "front": "Can streamlines be straight while curl is nonzero?",
+     "back": "Yes. Shear $(y,0,0)$ has straight streamlines and curl $(0,0,-1)$.",
+     "sourceRefs": [
+      {
+       "synthesis": "original separating example"
+      }
+     ]
+    },
+    {
+     "front": "Divergence of a constant field?",
+     "back": "Zero, because every partial derivative of a constant component is zero.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 6, §6.5"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What is $\\nabla\\cdot\\mathbf{F}$ for $\\mathbf{F}=(x^2,\\ y^2,\\ z^2)$?",
+     "options": [
+      "$2(x+y+z)$",
+      "$x+y+z$",
+      "$2xyz$",
+      "$x^2+y^2+z^2$"
+     ],
+     "answer": 0,
+     "explanation": "Differentiate each component along its own variable: $2x+2y+2z$.",
+     "sourceRefs": [
+      {
+       "synthesis": "original computation"
+      }
+     ]
+    },
+    {
+     "q": "What is the $z$-component of curl for $\\mathbf{F}=(0,x^2,0)$?",
+     "options": [
+      "$0$",
+      "$2x$",
+      "$x^2$",
+      "$-2x$"
+     ],
+     "answer": 1,
+     "explanation": "$(\\nabla\\times\\mathbf{F})_z=Q_x-P_y=2x-0=2x$.",
+     "sourceRefs": [
+      {
+       "synthesis": "original computation"
+      }
+     ]
+    },
+    {
+     "q": "A field has negative divergence at a point. Locally it behaves like:",
+     "options": [
+      "a rigid rotation only",
+      "a source with net outflow",
+      "a sink with net inflow",
+      "a constant translation only"
+     ],
+     "answer": 2,
+     "explanation": "Negative divergence means more flows into a tiny box than out of it.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 6, §6.5"
+      }
+     ]
+    },
+    {
+     "q": "Which field has zero divergence but nonzero curl?",
+     "options": [
+      "$(x,y,0)$",
+      "$(x,0,0)$",
+      "$(0,y,0)$",
+      "$(-y,x,0)$"
+     ],
+     "answer": 3,
+     "explanation": "Rigid rotation is incompressible, and its curl is $(0,0,2)$.",
+     "sourceRefs": [
+      {
+       "synthesis": "original computation"
+      }
+     ]
+    },
+    {
+     "q": "For $C^2$ scalar $f$, $\\nabla\\times(\\nabla f)$ equals:",
+     "options": [
+      "$\\nabla f$",
+      "the zero vector",
+      "the Laplacian of $f$",
+      "twice the gradient"
+     ],
+     "answer": 1,
+     "explanation": "Mixed partial derivatives cancel in every component.",
+     "sourceRefs": [
+      {
+       "source": "apostol-calculus",
+       "locator": "vol. II, ch. 12 (curl and divergence)"
+      }
+     ]
+    },
+    {
+     "q": "The curl direction is determined by:",
+     "options": [
+      "the longest arrow nearby",
+      "the gradient direction always",
+      "the right-hand rule axis",
+      "the divergence sign only"
+     ],
+     "answer": 2,
+     "explanation": "Curl points along the rotation axis given by the right-hand rule.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 6, §6.5"
+      }
+     ]
+    },
+    {
+     "q": "Divergence of $\\mathbf{F}=(\\sin x,\\ \\cos y,\\ e^z)$ is:",
+     "options": [
+      "$\\cos x-\\sin y+e^z$",
+      "$\\cos x+\\sin y+e^z$",
+      "$-\\cos x-\\sin y+e^z$",
+      "$\\sin x+\\cos y+e^z$"
+     ],
+     "answer": 0,
+     "explanation": "The partials are $\\cos x$, $-\\sin y$, and $e^z$.",
+     "sourceRefs": [
+      {
+       "synthesis": "original computation"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "computation",
+     "prompt": "Compute divergence and curl of $\\mathbf{F}=(xy,\\ yz,\\ zx)$ and evaluate both at $(1,-1,2)$.",
+     "rubric": [
+      "Divergence simplifies to $x+y+z$",
+      "All three curl components computed with correct signs",
+      "Values at the point stated"
+     ],
+     "solution": "$\\nabla\\cdot\\mathbf{F}=y+z+x$, so at the point it is $2$. Curl is $(0-y,\\ 0-z,\\ 0-x)=(-y,-z,-x)$, which at $(1,-1,2)$ is $(1,-2,-1)$.",
+     "sourceRefs": [
+      {
+       "synthesis": "original exercise"
+      }
+     ]
+    },
+    {
+     "kind": "proof",
+     "prompt": "Prove $\\nabla\\cdot(\\nabla\\times\\mathbf{F})=0$ for a $C^2$ field, naming where smoothness is used.",
+     "rubric": [
+      "Expansion written out",
+      "Terms paired by equality of mixed partials",
+      "$C^2$ hypothesis invoked explicitly"
+     ],
+     "solution": "Expanding gives $(R_{yx}-Q_{zx})+(P_{zy}-R_{xy})+(Q_{xz}-P_{yz})$. The $C^2$ hypothesis gives $R_{yx}=R_{xy}$, $Q_{zx}=Q_{xz}$, and $P_{zy}=P_{yz}$, so all terms cancel and the sum is $0$.",
+     "sourceRefs": [
+      {
+       "source": "apostol-calculus",
+       "locator": "vol. II, ch. 12 (curl and divergence)"
+      }
+     ]
+    },
+    {
+     "kind": "code",
+     "prompt": "Write Python with SymPy to compute divergence and curl of $\\mathbf{F}=(x\\sin y,\\ y\\sin z,\\ z\\sin x)$ and print both simplified.",
+     "rubric": [
+      "Symbols and field defined",
+      "Divergence uses matching partials",
+      "Curl components in correct order"
+     ],
+     "solution": "Use sp.diff on each component: divergence is $\\sin y+\\sin z+\\sin x$. Curl is $(-y\\cos z,\\ -z\\cos x,\\ -x\\cos y)$ because, for instance, the first component is $0-y\\cos z$. SymPy prints these expressions.\nModel code:\nimport sympy as sp\nx, y, z = sp.symbols('x y z')\nF = sp.Matrix([x*sp.sin(y), y*sp.sin(z), z*sp.sin(x)])\ndiv = sum(sp.diff(F[i], v) for i, v in enumerate((x, y, z)))\ncurl = sp.Matrix([sp.diff(F[2], y) - sp.diff(F[1], z),\n                  sp.diff(F[0], z) - sp.diff(F[2], x),\n                  sp.diff(F[1], x) - sp.diff(F[0], y)])\nprint(div)\nprint(curl.T)\nExpected output: sin(x) + sin(y) + sin(z) then Matrix([[-y*cos(z), -z*cos(x), -x*cos(y)]]).",
+     "sourceRefs": [
+      {
+       "synthesis": "original coding exercise"
+      }
+     ]
+    }
+   ],
+   "codeNote": "Python with SymPy verifies symbolic divergence and curl in the study layer and in the code practice item.",
+   "lecture": {
+    "shortOutline": [
+     "Arrows that change",
+     "Divergence as net outflow",
+     "Curl as local swirl",
+     "Rigid rotation and shear",
+     "Two vanishing identities",
+     "Reading a field at a glance"
+    ],
+    "deepOutline": [
+     "Vector fields revisited",
+     "Tiny boxes and outflow",
+     "Defining divergence",
+     "Paddle wheels and circulation",
+     "Defining curl",
+     "Right-hand rule orientation",
+     "Worked polynomial field",
+     "Expansion versus rotation",
+     "Shear with straight streamlines",
+     "Curl of a gradient",
+     "Divergence of a curl",
+     "Symbolic computation check",
+     "Common sign errors"
+    ]
+   }
+  },
+  {
+   "id": "green-stokes-divergence-theorems",
+   "title": "Green/Stokes/divergence theorems",
+   "minutes": 180,
+   "accelerated": true,
+   "prereqs": [
+    "line-integrals",
+    "surface-integrals",
+    "divergence-and-curl"
+   ],
+   "entry": "Integrating around a boundary and integrating through the interior sound like different jobs, yet three famous theorems say they are two views of one fact. Green's theorem relates circulation around a flat region to swirl inside it. Stokes' theorem does the same for a curved surface in space. The divergence theorem relates flow escaping through a closed surface to sources inside the volume. Each is a higher-dimensional cousin of the fundamental theorem of calculus, where endpoint values capture accumulated change. Learning when each applies, and how orientation fixes the sign, turns hard boundary integrals into easy interior ones and back again.",
+   "objectives": [
+    "State Green, Stokes, and divergence theorems with orientation hypotheses",
+    "Choose the theorem matching a boundary integral",
+    "Convert between boundary and interior integrals correctly",
+    "Detect when singularities or orientation invalidate a naive application"
+   ],
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "One principle, three dimensions"
+    },
+    {
+     "type": "para",
+     "text": "The fundamental theorem says $\\int_a^b f'(x)\\,dx=f(b)-f(a)$: accumulated derivative inside equals boundary data. Vector calculus repeats this pattern with curl for circulation and divergence for flux."
+    },
+    {
+     "type": "theorem",
+     "title": "Green's theorem",
+     "text": "Let $D$ be a bounded plane region whose boundary $C$ consists of finitely many piecewise smooth simple closed curves, oriented so that $D$ always stays on the left as $C$ is traversed: the outer boundary counterclockwise and any inner boundary (around a hole) clockwise. Let $\\mathbf{F}=(P,Q)$ be $C^1$ on an open set containing the closure of $D$, boundary included. Then $$\\oint_C P\\,dx+Q\\,dy=\\iint_D\\left(\\frac{\\partial Q}{\\partial x}-\\frac{\\partial P}{\\partial y}\\right)dA,$$ where the left side is the sum over all boundary components with that orientation. For a region with no holes this is the usual counterclockwise boundary.",
+     "proof": "Subdivide $D$ into small rectangles (approximating curved boundary pieces). On each rectangle the line integral equals the double integral of $Q_x-P_y$ by the fundamental theorem in each variable. Interior edges are traversed twice in opposite directions and cancel, leaving only the boundary of $D$, with the orientation that keeps $D$ on the left; around a hole that surviving traversal is clockwise, which is why inner boundaries are not taken counterclockwise.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 6, §6.4"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Stokes' theorem",
+     "text": "Let $S$ be a compact oriented piecewise smooth surface with suitably regular boundary curve $C$ oriented by the right-hand rule relative to the chosen unit normal $\\mathbf{n}$, and let $\\mathbf{F}$ be $C^1$ on an open set containing $S$, boundary included. (Compactness matters: the statement as written can fail for noncompact surfaces.) Then $$\\oint_C\\mathbf{F}\\cdot d\\mathbf{r}=\\iint_S(\\nabla\\times\\mathbf{F})\\cdot\\mathbf{n}\\,dS.$$",
+     "proof": "For a graph surface the identity reduces to Green's theorem after parametrizing; general surfaces are assembled from graph patches whose shared edges cancel. The curl flux through each patch matches circulation around its boundary.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 6, §6.7"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Divergence theorem",
+     "text": "Let $E$ be a bounded solid region with piecewise smooth closed boundary surface $S$ oriented by outward normals, and let $\\mathbf{F}$ be $C^1$ on an open set containing the closure of $E$, boundary included. This result is also called Gauss's theorem. Then $$\\iint_S\\mathbf{F}\\cdot\\mathbf{n}\\,dS=\\iiint_E\\nabla\\cdot\\mathbf{F}\\,dV.$$",
+     "proof": "Divide $E$ into small boxes. Flux out of each box approximates divergence times volume; faces shared by two boxes carry opposite normals and cancel, leaving flux through the outer surface.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 6, §6.8"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Green on the unit disk",
+     "text": "For $\\mathbf{F}=(-y,x)$ on the unit disk, $Q_x-P_y=1-(-1)=2$, so the double integral is $2$ times area $\\pi$, giving $2\\pi$. Directly, on $\\mathbf{r}(t)=(\\cos t,\\sin t)$ the integrand $\\mathbf{F}\\cdot\\mathbf{r}'(t)=\\sin^2t+\\cos^2t=1$, and integrating over $0$ to $2\\pi$ also gives $2\\pi$.",
+     "sourceRefs": [
+      {
+       "synthesis": "original verification"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Flux through the unit sphere",
+     "text": "For $\\mathbf{F}=(x,y,z)$, divergence is $3$. The unit ball has volume $4\\pi/3$, so outward flux is $3\\cdot4\\pi/3=4\\pi$. On the sphere itself $\\mathbf{F}\\cdot\\mathbf{n}=1$, and surface area is $4\\pi$, confirming the same value.",
+     "sourceRefs": [
+      {
+       "synthesis": "original verification"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Stokes with a flat disk",
+     "text": "Take $\\mathbf{F}=(-y,x,0)$ and the unit disk in the plane $z=0$ with normal $(0,0,1)$. Curl is $(0,0,2)$, so curl flux is $2\\pi$. The boundary circle integral computed in the Green example is also $2\\pi$, as Stokes requires. The same boundary circle also bounds a curved surface, the upper unit hemisphere $x^2+y^2+z^2=1$, $z\\ge0$, with outward (upward-pointing) normal $\\mathbf{n}=(x,y,z)$. There $(\\nabla\\times\\mathbf{F})\\cdot\\mathbf{n}=2z$, and parametrizing by spherical angles, $z=\\cos\\varphi$ and $dS=\\sin\\varphi\\,d\\varphi\\,d\\theta$ for $0\\le\\varphi\\le\\pi/2$, so the curl flux is $\\int_0^{2\\pi}\\int_0^{\\pi/2}2\\cos\\varphi\\sin\\varphi\\,d\\varphi\\,d\\theta=2\\pi\\cdot1=2\\pi$, exactly as for the flat disk. Stokes' theorem is what licenses swapping the curved hemisphere for the flat disk; only the oriented boundary matters.",
+     "sourceRefs": [
+      {
+       "synthesis": "original verification"
+      }
+     ]
+    },
+    {
+     "type": "counterexample",
+     "title": "A singularity breaks naive Green",
+     "text": "For $\\mathbf{F}=\\left(\\frac{-y}{x^2+y^2},\\frac{x}{x^2+y^2}\\right)$, one computes $Q_x-P_y=0$ wherever the field is defined, yet circulation around the unit circle is $2\\pi$, not $0$. Green's theorem is not contradicted: the field is undefined at the origin inside the disk, so the $C^1$ hypothesis fails.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 6, §6.4"
+      }
+     ]
+    },
+    {
+     "type": "warning",
+     "title": "Common error",
+     "text": "Orientation is part of the theorem, not decoration. Clockwise outer boundary (or counterclockwise inner boundary around a hole) in Green, inward normals in the divergence theorem, or a boundary direction opposing the right-hand rule in Stokes each flip the sign. State the orientation before computing."
+    },
+    {
+     "type": "diagram",
+     "kind": "table",
+     "caption": "Matching boundary integrals to interior integrals",
+     "data": {
+      "headers": [
+       "Theorem",
+       "Boundary integral",
+       "Interior integrand"
+      ],
+      "rows": [
+       [
+        "Green",
+        "circulation around plane region",
+        "$Q_x-P_y$ over area"
+       ],
+       [
+        "Stokes",
+        "circulation around surface edge",
+        "curl flux through surface"
+       ],
+       [
+        "Divergence",
+        "flux through closed surface",
+        "divergence over volume"
+       ]
+      ]
+     }
+    },
+    {
+     "type": "code",
+     "language": "python",
+     "code": "import sympy as sp\nt=sp.symbols('t', real=True)\n# circulation of (-y,x) on unit circle\nintegrand=sp.sin(t)**2+sp.cos(t)**2\nprint(sp.integrate(integrand,(t,0,2*sp.pi)))  # 2*pi",
+     "caption": "Numeric-symbolic check of the Green example; expected output 2*pi."
+    }
+   ],
+   "cards": [
+    {
+     "front": "State Green's theorem integrand.",
+     "back": "$\\oint_C P\\,dx+Q\\,dy=\\iint_D(Q_x-P_y)\\,dA$ for counterclockwise $C$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 6, §6.4"
+      }
+     ]
+    },
+    {
+     "front": "State Stokes' theorem.",
+     "back": "Circulation around $C$ equals flux of $\\nabla\\times\\mathbf{F}$ through any suitable surface $S$ bounded by $C$, with right-hand orientation.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 6, §6.7"
+      }
+     ]
+    },
+    {
+     "front": "State the divergence theorem.",
+     "back": "Outward flux through a closed surface equals the volume integral of divergence inside.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 6, §6.8"
+      }
+     ]
+    },
+    {
+     "front": "Which theorem handles flux through a sphere?",
+     "back": "The divergence theorem, provided the field is $C^1$ throughout the enclosed ball.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 6, §6.8"
+      }
+     ]
+    },
+    {
+     "front": "What flips the sign in all three theorems?",
+     "back": "Reversing boundary orientation: clockwise curve, opposite normal, or inward normals.",
+     "sourceRefs": [
+      {
+       "synthesis": "orientation synthesis"
+      }
+     ]
+    },
+    {
+     "front": "Why can Stokes use many different surfaces?",
+     "back": "By Stokes' theorem each surface's curl flux equals the same boundary line integral $\\oint_C\\mathbf{F}\\cdot d\\mathbf{r}$, provided $\\mathbf{F}$ is $C^1$ near each spanning surface; equal boundary orientation makes the fluxes equal.",
+     "sourceRefs": [
+      {
+       "source": "apostol-calculus",
+       "locator": "vol. II, ch. 12"
+      }
+     ]
+    },
+    {
+     "front": "Key hypothesis that singularities violate?",
+     "back": "The field must be $C^1$ on an open set containing the whole region, not just its boundary.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 6, §6.4"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "With $C$ positively oriented (region $D$ kept on the left), Green's theorem converts circulation around $C$ into an integral of:",
+     "options": [
+      "$P_x+Q_y$ over $D$",
+      "$PQ$ over the boundary",
+      "$P_y-Q_x$ over $D$",
+      "$Q_x-P_y$ over $D$"
+     ],
+     "answer": 3,
+     "explanation": "The integrand is the scalar curl $Q_x-P_y$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 6, §6.4"
+      }
+     ]
+    },
+    {
+     "q": "Outward flux of $\\mathbf{F}=(x,y,z)$ through the unit sphere is:",
+     "options": [
+      "$0$",
+      "$\\pi$",
+      "$4\\pi$",
+      "$12\\pi$"
+     ],
+     "answer": 2,
+     "explanation": "Divergence $3$ times ball volume $4\\pi/3$ equals $4\\pi$.",
+     "sourceRefs": [
+      {
+       "synthesis": "original computation"
+      }
+     ]
+    },
+    {
+     "q": "Stokes' theorem requires the boundary direction to match:",
+     "options": [
+      "the right-hand rule normal",
+      "the gradient of the field",
+      "the divergence sign rule",
+      "the outward normal always"
+     ],
+     "answer": 0,
+     "explanation": "Curl fingers along $C$; thumb gives the surface normal.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 6, §6.7"
+      }
+     ]
+    },
+    {
+     "q": "Circulation of $(-y,x)$ around the unit circle counterclockwise is:",
+     "options": [
+      "$\\pi$",
+      "$2\\pi$",
+      "$0$",
+      "$-2\\pi$"
+     ],
+     "answer": 1,
+     "explanation": "Green gives $2$ times disk area $\\pi$.",
+     "sourceRefs": [
+      {
+       "synthesis": "original computation"
+      }
+     ]
+    },
+    {
+     "q": "If boundary orientation is reversed, the boundary integral:",
+     "options": [
+      "stays the same",
+      "becomes an area",
+      "doubles in value",
+      "changes sign"
+     ],
+     "answer": 3,
+     "explanation": "Reversing a curve negates its line integral.",
+     "sourceRefs": [
+      {
+       "source": "mit-18-02sc",
+       "locator": "Unit 3, Green theorem; Unit 4, Stokes theorem"
+      }
+     ]
+    },
+    {
+     "q": "The angle field $\\mathbf{F}=\\left(\\frac{-y}{x^2+y^2},\\frac{x}{x^2+y^2}\\right)$ on the unit disk escapes Green's theorem because it is:",
+     "options": [
+      "undefined at the origin",
+      "not polynomial enough",
+      "too large on boundary",
+      "not oriented correctly"
+     ],
+     "answer": 0,
+     "explanation": "The field is undefined at the origin inside the disk, so the $C^1$ hypothesis on an open set containing the disk fails.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 6, §6.4"
+      }
+     ]
+    },
+    {
+     "q": "Which pairing of boundary integral, interior integrand, and theorem is correct?",
+     "options": [
+      "circulation, divergence, Green",
+      "flux, divergence, divergence theorem",
+      "circulation, gradient, Stokes",
+      "area, curl, divergence theorem"
+     ],
+     "answer": 1,
+     "explanation": "The divergence theorem (Gauss's theorem) pairs outward flux through a closed surface with the volume integral of divergence. Stokes pairs circulation with flux of curl, and Green pairs circulation with scalar curl.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 6, §6.8"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "computation",
+     "prompt": "Use Green to compute the circulation of $\\mathbf{F}=(y^2,\\ x^2+x)$ counterclockwise around the unit square $[0,1]\\times[0,1]$, and state the value for the clockwise traversal.",
+     "rubric": [
+      "Scalar curl computed as $2x+1-2y$",
+      "Double integral over the square evaluated to $1$",
+      "Sign tied to counterclockwise orientation, with clockwise value $-1$ stated"
+     ],
+     "solution": "$Q_x-P_y=(2x+1)-2y$. Integrating over the square: $\\int_0^1\\int_0^1(2x+1-2y)\\,dx\\,dy=\\int_0^1(2-2y)\\,dy=1$. The counterclockwise circulation is $1$; traversing the square clockwise reverses the sign, giving $-1$.",
+     "sourceRefs": [
+      {
+       "synthesis": "original exercise"
+      }
+     ]
+    },
+    {
+     "kind": "computation",
+     "prompt": "Use the divergence theorem for flux of $\\mathbf{F}=(x^3,y^3,z^3)$ outward through the unit sphere.",
+     "rubric": [
+      "Divergence $3(x^2+y^2+z^2)$",
+      "Spherical symmetry or shell integration",
+      "Final value $12\\pi/5$"
+     ],
+     "solution": "Divergence is $3r^2$. In shells, $\\int_0^1 3r^2\\cdot4\\pi r^2\\,dr=12\\pi\\int_0^1r^4dr=12\\pi/5$.",
+     "sourceRefs": [
+      {
+       "synthesis": "original exercise"
+      }
+     ]
+    },
+    {
+     "kind": "proof",
+     "prompt": "Explain why Stokes' theorem gives the same curl flux for two surfaces sharing an oriented boundary, assuming smoothness between them.",
+     "rubric": [
+      "Stokes' theorem applied to each surface",
+      "Both curl fluxes equal the same boundary line integral, with the same boundary orientation",
+      "Hence the two curl fluxes are equal"
+     ],
+     "solution": "By Stokes' theorem, the curl flux through each surface equals the line integral $\\oint_C\\mathbf{F}\\cdot d\\mathbf{r}$ around their shared boundary $C$, with the orientation induced by each surface; since the boundary orientation is the same for both, the two fluxes equal the same number and hence equal each other. (A divergence-theorem argument through $\\nabla\\cdot(\\nabla\\times\\mathbf{F})=0$ also works when the two surfaces do not cross and together bound a volume, but Stokes' theorem needs no such assumption.)",
+     "sourceRefs": [
+      {
+       "source": "apostol-calculus",
+       "locator": "vol. II, §12.11 (theorem of Stokes)"
+      }
+     ]
+    },
+    {
+     "kind": "computation",
+     "prompt": "Use Stokes' theorem with the upper hemisphere $x^2+y^2+z^2=4$, $z\\ge0$ (outward normal) to compute the circulation of $\\mathbf{F}=(-y,x,0)$ around its boundary circle, stating the boundary orientation.",
+     "rubric": [
+      "Curl computed as $(0,0,2)$",
+      "Curl flux through the curved hemisphere evaluated, e.g. via $(\\nabla\\times\\mathbf{F})\\cdot\\mathbf{n}=z$ with spherical angles or projection onto the disk",
+      "Value $8\\pi$ with counterclockwise boundary seen from above"
+     ],
+     "solution": "$\\nabla\\times\\mathbf{F}=(0,0,2)$ and on the hemisphere of radius $2$ the outward normal is $\\mathbf{n}=(x,y,z)/2$, so $(\\nabla\\times\\mathbf{F})\\cdot\\mathbf{n}=z$. With $z=2\\cos\\varphi$ and $dS=4\\sin\\varphi\\,d\\varphi\\,d\\theta$, the flux is $\\int_0^{2\\pi}\\int_0^{\\pi/2}8\\cos\\varphi\\sin\\varphi\\,d\\varphi\\,d\\theta=8\\pi$. By Stokes this is the circulation around the boundary circle $x^2+y^2=4$, $z=0$, traversed counterclockwise as seen from above (right-hand rule with the outward normal). Equivalently, the flat disk gives $2$ times its area $4\\pi$.",
+     "sourceRefs": [
+      {
+       "synthesis": "original exercise; recomputed"
+      }
+     ]
+    }
+   ],
+   "codeNote": "Python with SymPy checks the circulation in the Green worked example symbolically.",
+   "lecture": {
+    "shortOutline": [
+     "Boundary versus interior",
+     "Green's theorem",
+     "Stokes' theorem",
+     "Divergence theorem",
+     "Orientation and signs",
+     "When hypotheses fail"
+    ],
+    "deepOutline": [
+     "Fundamental theorem pattern",
+     "Green statement and subdivision idea",
+     "Green on the unit disk",
+     "Stokes statement",
+     "Choosing a spanning surface",
+     "Stokes: flat disk versus hemisphere",
+     "Divergence statement",
+     "Flux through a sphere",
+     "Orientation discipline",
+     "Singular angle field",
+     "Which theorem when",
+     "Numerical verification",
+     "Summary table"
+    ]
+   }
+  },
+  {
+   "id": "conservative-fields-and-potentials",
+   "title": "Conservative fields & potentials",
+   "minutes": 150,
+   "accelerated": true,
+   "prereqs": [
+    "line-integrals",
+    "divergence-and-curl",
+    "green-stokes-divergence-theorems"
+   ],
+   "entry": "Some force fields remember only where you start and finish, not the route you took. Gravity is the classic case: lifting a weight and setting it back down costs no net work, however winding the path. Such fields are called conservative, and each one comes from a potential function, a landscape whose slope gives the field at every point. This unit shows how to test for a potential, how to construct one by integrating component by component, and why the shape of the domain matters: a field can look locally perfect yet fail globally when the domain has a hole that a loop can link, such as a missing point in the plane or a missing line in space, a subtlety with real consequences in physics and engineering.",
+   "objectives": [
+    "Test whether a field is conservative using curl and domain shape",
+    "Construct a potential function by successive integration",
+    "Compute work from endpoint values of a potential",
+    "Explain the punctured-plane counterexample"
+   ],
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Path independence and potentials"
+    },
+    {
+     "type": "definition",
+     "title": "Conservative field and potential",
+     "text": "A field $\\mathbf{F}$ on a domain is conservative if $\\int_C\\mathbf{F}\\cdot d\\mathbf{r}$ depends only on the endpoints of $C$, equivalently if every closed-loop integral is zero. A potential is a scalar function $\\phi$ with $\\mathbf{F}=\\nabla\\phi$ on the domain.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 6, §6.3"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Gradient theorem",
+     "text": "If $\\mathbf{F}=\\nabla\\phi$ with $\\phi$ continuously differentiable, then for any piecewise smooth path from $A$ to $B$, $$\\int_C\\mathbf{F}\\cdot d\\mathbf{r}=\\phi(B)-\\phi(A).$$ In particular closed-loop integrals vanish.",
+     "proof": "Parametrize the path as $\\mathbf{r}(t)$. By the chain rule, $\\frac{d}{dt}\\phi(\\mathbf{r}(t))=\\nabla\\phi\\cdot\\mathbf{r}'(t)$, and the fundamental theorem of calculus finishes the proof.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 6, §6.3"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Path independence gives a potential",
+     "text": "Let $\\mathbf{F}$ be continuous and path independent on an open connected domain (equivalently, every closed-loop integral of $\\mathbf{F}$ is zero). Then $\\mathbf{F}$ has a potential: there is a scalar function $\\phi$, unique up to an additive constant, with $\\mathbf{F}=\\nabla\\phi$ on the domain.",
+     "proof": "An open connected domain in $\\mathbb{R}^n$ can be joined by polygonal paths. Fix a base point $A$ and define $\\phi(P)=\\int_A^P\\mathbf{F}\\cdot d\\mathbf{r}$ along any path from $A$ to $P$; path independence makes the value independent of the path chosen. For small $h$, openness lets the last step run along a straight segment in the $x$-direction, so $\\phi(x+h,y,z)-\\phi(x,y,z)=\\int_0^h F_1(x+t,y,z)\\,dt$; dividing by $h$ and letting $h\\to0$, continuity of $F_1$ gives $\\phi_x=F_1$. The same argument in each coordinate gives $\\nabla\\phi=\\mathbf{F}$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 6, §6.3"
+      },
+      {
+       "source": "apostol-calculus",
+       "locator": "vol. II, §§10.10-10.11, 10.15 (independence of the path; necessary and sufficient conditions for a vector field to be a gradient)"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Curl test on simply connected domains",
+     "text": "Let $\\mathbf{F}$ be $C^1$ on an open simply connected domain in $\\mathbb{R}^3$ (every closed loop can be shrunk to a point inside the domain). Then $\\mathbf{F}$ is conservative if and only if $\\nabla\\times\\mathbf{F}=\\mathbf{0}$ throughout the domain.",
+     "proof": "Necessity follows from curl of gradient vanishing. For sufficiency, fix a base point and define $\\phi$ by integrating along any path; a deformation argument (subdividing the deformation of one path into the other into small pieces, each spanning a small surface where Stokes' theorem applies; simple connectivity supplies the deformation, not automatically one ordinary spanning surface) shows the value is path independent, and differentiating gives $\\nabla\\phi=\\mathbf{F}$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 6, §6.5 (curl test for conservative fields)"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Building a potential",
+     "text": "Let $\\mathbf{F}=(2xy+3,\\ x^2+4y)$. Integrate the first component in $x$: $\\phi=x^2y+3x+g(y)$. Differentiate in $y$: $\\phi_y=x^2+g'(y)$ must equal $x^2+4y$, so $g'(y)=4y$ and $g(y)=2y^2$. Hence $\\phi=x^2y+3x+2y^2$, up to a constant. Work from $(0,0)$ to $(1,1)$ is $\\phi(1,1)-\\phi(0,0)=1+3+2=6$ along every path.",
+     "sourceRefs": [
+      {
+       "synthesis": "original construction"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "A radial potential",
+     "text": "On the punctured plane, $\\mathbf{F}=\\left(\\frac{x}{x^2+y^2},\\frac{y}{x^2+y^2}\\right)$ is the gradient of $\\phi=\\frac12\\ln(x^2+y^2)$, since $\\phi_x=x/(x^2+y^2)$ and $\\phi_y=y/(x^2+y^2)$. Holes do not automatically destroy potentials; they only remove the guarantee.",
+     "sourceRefs": [
+      {
+       "synthesis": "original verification"
+      }
+     ]
+    },
+    {
+     "type": "counterexample",
+     "title": "Curl zero but not conservative",
+     "text": "The angle field $\\mathbf{F}=\\left(\\frac{-y}{x^2+y^2},\\frac{x}{x^2+y^2}\\right)$ has zero curl at every point of the punctured plane, yet its integral around the unit circle is $2\\pi\\ne0$, so no global potential exists there. Locally it is the gradient of the polar angle, but angle cannot be defined continuously all the way around.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 6, §6.3"
+      }
+     ]
+    },
+    {
+     "type": "warning",
+     "title": "Common error",
+     "text": "Sign conventions differ by field. Mathematics usually writes $\\mathbf{F}=\\nabla\\phi$. Physics writes force as $\\mathbf{F}=-\\nabla U$ with potential energy $U$, so work equals $U(A)-U(B)$. Check which convention a source uses before copying signs."
+    },
+    {
+     "type": "diagram",
+     "kind": "geometry",
+     "caption": "Endpoints matter, route does not, for a conservative field",
+     "data": {
+      "points": {
+       "A": [
+        0,
+        0
+       ],
+       "B": [
+        3,
+        1
+       ],
+       "C": [
+        1,
+        2
+       ],
+       "D": [
+        2,
+        -1
+       ]
+      },
+      "segments": [
+       [
+        "A",
+        "C"
+       ],
+       [
+        "C",
+        "B"
+       ],
+       [
+        "A",
+        "D"
+       ],
+       [
+        "D",
+        "B"
+       ]
+      ]
+     }
+    },
+    {
+     "type": "code",
+     "language": "python",
+     "code": "import sympy as sp\nx,y=sp.symbols('x y')\nphi=x**2*y+3*x+2*y**2\nprint([sp.diff(phi,v) for v in (x,y)])  # [2*x*y + 3, x**2 + 4*y]",
+     "caption": "Verifies the constructed potential by differentiating it."
+    },
+    {
+     "type": "para",
+     "text": "Practical test order: first check the domain, then compute curl. On all of $\\mathbb{R}^2$ or $\\mathbb{R}^3$, or any simply connected region, zero curl settles the question. For a planar domain with holes, zero curl is necessary but not sufficient, and a loop integral around each hole must also vanish. The obstruction is about loops that cannot shrink, not about dimension alone. In $\\mathbb{R}^3$, removing a single point leaves a simply connected domain (loops slip around a point), so zero curl there still guarantees a potential. But removing a whole line does obstruct: on $\\mathbb{R}^3$ minus the $z$-axis, the field $\\left(\\frac{-y}{x^2+y^2},\\frac{x}{x^2+y^2},0\\right)$ has zero curl yet circulation $2\\pi$ around the axis, the shape of the magnetic field around a straight wire. Removing a closed loop can obstruct in the same way, since a small loop linking it cannot shrink without crossing it.",
+     "sourceRefs": [
+      {
+       "source": "mit-18-02sc",
+       "locator": "Unit 3, conservative fields"
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "front": "Define a conservative field.",
+     "back": "Line integrals depend only on endpoints; equivalently every closed-loop integral is zero.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 6, §6.3"
+      }
+     ]
+    },
+    {
+     "front": "Gradient theorem formula?",
+     "back": "$\\int_A^B\\nabla\\phi\\cdot d\\mathbf{r}=\\phi(B)-\\phi(A)$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 6, §6.3"
+      }
+     ]
+    },
+    {
+     "front": "When does zero curl imply conservative?",
+     "back": "For a $C^1$ field on an open simply connected domain.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 6, §6.5 (curl test for conservative fields)"
+      }
+     ]
+    },
+    {
+     "front": "First step constructing a potential in 2D?",
+     "back": "Integrate $P$ with respect to $x$, keeping an unknown function $g(y)$, then match $\\phi_y$ to $Q$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 6, §6.3"
+      }
+     ]
+    },
+    {
+     "front": "Angle field integral around the unit circle once counterclockwise?",
+     "back": "$2\\pi$ for one counterclockwise traversal, despite zero curl on the punctured plane; reversing direction or looping twice changes the value.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 6, §6.3"
+      }
+     ]
+    },
+    {
+     "front": "Physics sign convention for potential energy?",
+     "back": "$\\mathbf{F}=-\\nabla U$, so work from $A$ to $B$ is $U(A)-U(B)$.",
+     "sourceRefs": [
+      {
+       "synthesis": "convention synthesis"
+      }
+     ]
+    },
+    {
+     "front": "Is a potential unique?",
+     "back": "Only up to an additive constant on a connected domain.",
+     "sourceRefs": [
+      {
+       "source": "apostol-calculus",
+       "locator": "vol. II, ch. 10"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "A potential for $\\mathbf{F}=(2x,2y)$ is:",
+     "options": [
+      "$x+y$",
+      "$2x^2+2y^2$",
+      "$xy$",
+      "$x^2+y^2$"
+     ],
+     "answer": 3,
+     "explanation": "Gradient of $x^2+y^2$ is $(2x,2y)$.",
+     "sourceRefs": [
+      {
+       "synthesis": "original computation"
+      }
+     ]
+    },
+    {
+     "q": "Work of a conservative field around a closed loop is:",
+     "options": [
+      "always positive",
+      "always zero",
+      "equal to loop length",
+      "equal to enclosed area"
+     ],
+     "answer": 1,
+     "explanation": "Endpoints coincide, so $\\phi(B)-\\phi(A)=0$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 6, §6.3"
+      }
+     ]
+    },
+    {
+     "q": "For a $C^1$ planar field, zero scalar curl ($Q_x-P_y=0$) guarantees a potential when the planar domain is:",
+     "options": [
+      "any open set at all",
+      "the plane punctured at one point",
+      "open and simply connected",
+      "bounded and closed only"
+     ],
+     "answer": 2,
+     "explanation": "Simple connectivity is the needed topological hypothesis. The punctured plane is not simply connected, and the angle field there has zero curl but no global potential. (In space, $\\mathbb{R}^3$ minus one point is still simply connected, but $\\mathbb{R}^3$ minus a line is not: a loop around the line cannot shrink.)",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 6, §6.5 (curl test for conservative fields)"
+      }
+     ]
+    },
+    {
+     "q": "For $\\phi=x^2y+3x+2y^2$, work from $(0,0)$ to $(1,1)$ along $\\nabla\\phi$ is:",
+     "options": [
+      "$3$",
+      "$4$",
+      "$5$",
+      "$6$"
+     ],
+     "answer": 3,
+     "explanation": "$\\phi(1,1)=1+3+2=6$ and $\\phi(0,0)=0$.",
+     "sourceRefs": [
+      {
+       "synthesis": "original computation"
+      }
+     ]
+    },
+    {
+     "q": "The angle field fails to be conservative on the punctured plane because:",
+     "options": [
+      "its CCW unit-circle integral is $2\\pi$",
+      "its curl is nonzero there",
+      "it is not differentiable",
+      "its magnitude is constant"
+     ],
+     "answer": 0,
+     "explanation": "The integral around the unit circle once counterclockwise is $2\\pi\\ne0$, and a nonzero closed-loop integral rules out a potential.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 6, §6.3"
+      }
+     ]
+    },
+    {
+     "q": "Which field on $\\mathbb{R}^2$ is not conservative?",
+     "options": [
+      "$(2x,2y)$",
+      "$(-y,x)$",
+      "$(y,x)$",
+      "$(3,4)$"
+     ],
+     "answer": 1,
+     "explanation": "Its scalar curl is $2$, not zero, on a simply connected domain.",
+     "sourceRefs": [
+      {
+       "synthesis": "original computation"
+      }
+     ]
+    },
+    {
+     "q": "Potentials on a connected domain differ by:",
+     "options": [
+      "a linear function",
+      "nothing; fully unique",
+      "an arbitrary nonconstant harmonic function",
+      "a constant only"
+     ],
+     "answer": 3,
+     "explanation": "Equal gradients force the difference to have zero gradient, hence be constant.",
+     "sourceRefs": [
+      {
+       "source": "apostol-calculus",
+       "locator": "vol. II, ch. 10"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "computation",
+     "prompt": "Find a potential for $\\mathbf{F}=(3x^2y,\\ x^3+2y)$ on $\\mathbb{R}^2$ and compute work from $(0,0)$ to $(2,1)$.",
+     "rubric": [
+      "Curl check or direct construction",
+      "Unknown function of $y$ resolved",
+      "Work value $9$"
+     ],
+     "solution": "Integrating $3x^2y$ in $x$ gives $\\phi=x^3y+g(y)$; matching $\\phi_y=x^3+g'(y)$ to $x^3+2y$ gives $g(y)=y^2$. So $\\phi=x^3y+y^2$ and work is $\\phi(2,1)-\\phi(0,0)=8+1=9$.",
+     "sourceRefs": [
+      {
+       "synthesis": "original exercise"
+      }
+     ]
+    },
+    {
+     "kind": "proof",
+     "prompt": "Prove that a $C^1$ conservative field on an open domain has zero curl, stating the regularity needed.",
+     "rubric": [
+      "Potential exists or path independence used",
+      "Curl of gradient computed",
+      "Mixed partials equality invoked"
+     ],
+     "solution": "By the path-independence theorem (applied on each connected component of the open domain), path independence implies a potential $\\phi$ with $\\mathbf{F}=\\nabla\\phi$; since $\\mathbf{F}$ is $C^1$, $\\phi$ is $C^2$. Each curl component is a difference of mixed partials of $\\phi$, which are equal, so curl vanishes.",
+     "sourceRefs": [
+      {
+       "source": "apostol-calculus",
+       "locator": "vol. II, ch. 10"
+      }
+     ]
+    },
+    {
+     "kind": "computation",
+     "prompt": "Decide whether $\\mathbf{F}=(2xy,\\ x^2+1)$ is conservative on $\\mathbb{R}^2$; if so give a potential.",
+     "rubric": [
+      "Scalar curl computed",
+      "Domain simply connected noted",
+      "Potential $x^2y+y$ verified"
+     ],
+     "solution": "Scalar curl is $2x-2x=0$ and $\\mathbb{R}^2$ is simply connected, so it is conservative. Indeed $\\nabla(x^2y+y)=(2xy,x^2+1)$.",
+     "sourceRefs": [
+      {
+       "synthesis": "original exercise"
+      }
+     ]
+    }
+   ],
+   "codeNote": "Python with SymPy verifies the constructed potential by differentiating it.",
+   "lecture": {
+    "shortOutline": [
+     "Work and routes",
+     "Potentials and gradients",
+     "Gradient theorem",
+     "Curl test and domains",
+     "Constructing potentials",
+     "The hole counterexample"
+    ],
+    "deepOutline": [
+     "Gravity as motivation",
+     "Path independence defined",
+     "Potential functions",
+     "Gradient theorem proof",
+     "Necessity of zero curl",
+     "Simple connectivity",
+     "Sufficiency idea via Stokes",
+     "Constructing a potential step by step",
+     "Radial potential on punctured plane",
+     "Angle field counterexample",
+     "Physics sign convention",
+     "Test procedure summary",
+     "Worked work computation"
+    ]
+   }
+  },
+  {
+   "id": "taylor-in-several-variables",
+   "title": "Taylor in several variables",
+   "minutes": 165,
+   "accelerated": false,
+   "prereqs": [
+    "partial-derivatives-and-gradient",
+    "optimization-and-lagrange-multipliers"
+   ],
+   "entry": "Near a point, a smooth landscape of several variables is approximated first by a tilted plane, then by a curved quadratic bowl or saddle. Taylor's theorem makes that intuition precise: value, gradient, and Hessian matrix together predict nearby values with an error that shrinks faster than the distance squared. This is the engine behind classifying maxima, minima, and saddles, and behind Newton's method in optimization, which repeatedly jumps to the stationary point of the local quadratic model — its bottom when the Hessian is positive definite. The new ingredient beyond one variable is the Hessian, a symmetric matrix whose definiteness, meaning whether its quadratic form is always positive, always negative, or takes both signs, tells whether the landscape curves up, down, or both ways at once.",
+   "objectives": [
+    "Write first and second order Taylor expansions in several variables",
+    "Compute gradient and Hessian and assemble the quadratic term",
+    "Classify critical points by Hessian definiteness",
+    "Recognize degenerate cases where the test is silent"
+   ],
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Planes, then quadratic bowls"
+    },
+    {
+     "type": "definition",
+     "title": "Gradient and Hessian",
+     "text": "For $f(x,y)$ the gradient is $\\nabla f=(f_x,f_y)$. The Hessian is the matrix of second partials $$H=\\begin{pmatrix}f_{xx}&f_{xy}\\\\f_{yx}&f_{yy}\\end{pmatrix},$$ symmetric when $f$ is $C^2$ by equality of mixed partials.",
+     "sourceRefs": [
+      {
+       "source": "apostol-calculus",
+       "locator": "vol. II, §§9.10-9.11 (second-order Taylor formula; Hessian matrix)"
+      }
+     ]
+    },
+    {
+     "type": "definition",
+     "title": "Definiteness of the Hessian",
+     "text": "A symmetric matrix $H$ is positive definite if $\\mathbf{h}^TH\\mathbf{h}>0$ for every nonzero $\\mathbf{h}$, negative definite if $\\mathbf{h}^TH\\mathbf{h}<0$ for every nonzero $\\mathbf{h}$, and indefinite if $\\mathbf{h}^TH\\mathbf{h}$ takes both signs. It is singular semidefinite if the quadratic form keeps one sign but vanishes for some nonzero $\\mathbf{h}$ (in standard terminology semidefiniteness is non-strict and includes the definite cases; the singular case is the inconclusive one here). Definiteness of the Hessian at a critical point is what the second derivative test reads: positive definite gives a local minimum, negative definite a local maximum, indefinite a saddle, and singular semidefinite is inconclusive.",
+     "sourceRefs": [
+      {
+       "source": "apostol-calculus",
+       "locator": "vol. II, §9.11 (nature of a stationary point; Hessian) and §5.12 (quadratic forms)"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Taylor theorem, second order",
+     "text": "If $f$ is $C^2$ near $\\mathbf{a}$ in $\\mathbb{R}^n$, then $$f(\\mathbf{a}+\\mathbf{h})=f(\\mathbf{a})+\\nabla f(\\mathbf{a})\\cdot\\mathbf{h}+\\tfrac12\\mathbf{h}^{T}H(\\mathbf{a})\\mathbf{h}+o(\\|\\mathbf{h}\\|^2)$$ as $\\mathbf{h}\\to\\mathbf{0}$. With $C^3$ hypotheses the remainder is $O(\\|\\mathbf{h}\\|^3)$ with third-derivative terms. Dropping the quadratic term gives the first-order expansion $f(\\mathbf{a}+\\mathbf{h})=f(\\mathbf{a})+\\nabla f(\\mathbf{a})\\cdot\\mathbf{h}+o(\\|\\mathbf{h}\\|)$, valid whenever $f$ is merely differentiable at $\\mathbf{a}$: the tangent-plane approximation, with error small compared with the distance $|\\mathbf{h}|$. For example $f(x,y)=x^2+y^2$ at $(1,2)$ gives $f\\approx5+2h+4k$ to first order, and adding the quadratic term $h^2+k^2$ makes it exact.",
+     "proof": "Fix $\\mathbf{h}$ and apply one-variable Taylor with Lagrange remainder to $g(t)=f(\\mathbf{a}+t\\mathbf{h})$: $g(1)=g(0)+g'(0)+\\tfrac12g''(c)$ for some $c$ between $0$ and $1$. The chain rule gives $g'(0)=\\nabla f(\\mathbf{a})\\cdot\\mathbf{h}$ and $g''(t)=\\mathbf{h}^TH(\\mathbf{a}+t\\mathbf{h})\\mathbf{h}$, so the remainder beyond the quadratic term at $\\mathbf{a}$ is $\\tfrac12\\mathbf{h}^T[H(\\mathbf{a}+c\\mathbf{h})-H(\\mathbf{a})]\\mathbf{h}$. Since $f$ is $C^2$, $H$ is continuous, so $H(\\mathbf{a}+c\\mathbf{h})-H(\\mathbf{a})$ is small uniformly over all directions of $\\mathbf{h}$ as $\\mathbf{h}\\to\\mathbf{0}$; hence that remainder is $o(\\|\\mathbf{h}\\|^2)$, uniformly in direction, which is exactly the claim.",
+     "sourceRefs": [
+      {
+       "source": "apostol-calculus",
+       "locator": "vol. II, §9.10 (second-order Taylor formula)"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Second derivative test",
+     "text": "At a critical point $\\nabla f(\\mathbf{a})=\\mathbf{0}$ of a $C^2$ function of two variables, let $D=f_{xx}f_{yy}-f_{xy}^2$ at $\\mathbf{a}$. If $D>0$ and $f_{xx}>0$, local minimum; if $D>0$ and $f_{xx}<0$, local maximum; if $D<0$, saddle point; if $D=0$, the test is inconclusive.",
+     "proof": "Taylor expansion at a critical point leaves the quadratic term dominant. The sign of $\\mathbf{h}^TH\\mathbf{h}$ for small nonzero $\\mathbf{h}$ is governed by definiteness of $H$, which for $2\\times2$ matrices is read from $D$ and $f_{xx}$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 4, §4.7"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Exact quadratic expansion",
+     "text": "Let $f(x,y)=x^2+xy+2y^2$ at $(1,0)$. Then $f=1$, $\\nabla f=(2x+y,\\ x+4y)$ gives $(2,1)$, and $H=\\begin{pmatrix}2&1\\\\1&4\\end{pmatrix}$. Taylor: $f(1+h,k)\\approx1+2h+k+\\tfrac12(2h^2+2hk+4k^2)=1+2h+k+h^2+hk+2k^2$, which is exact because $f$ is quadratic.",
+     "sourceRefs": [
+      {
+       "synthesis": "original computation"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Expansion at the origin",
+     "text": "For $f(x,y)=e^x\\cos y$ at $(0,0)$: $f=1$, $\\nabla f=(1,0)$, and $H=\\begin{pmatrix}1&0\\\\0&-1\\end{pmatrix}$. So $f\\approx1+x+\\tfrac12(x^2-y^2)$ near the origin, matching the product of one-variable series $e^x\\approx1+x+x^2/2$ and $\\cos y\\approx1-y^2/2$.",
+     "sourceRefs": [
+      {
+       "synthesis": "original computation"
+      }
+     ]
+    },
+    {
+     "type": "counterexample",
+     "title": "Degenerate Hessian, opposite outcomes",
+     "text": "Both $f=x^4+y^4$ and $g=x^4-y^4$ have zero gradient and zero Hessian at the origin, so $D=0$. Yet $f$ has a strict minimum there while $g$ takes both signs in every neighborhood. When $D=0$, higher-order terms decide and must be examined directly.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 4, §4.7"
+      }
+     ]
+    },
+    {
+     "type": "warning",
+     "title": "Common error",
+     "text": "The cross term in the quadratic form is $f_{xy}hk$, not half of it: the factor $\\tfrac12$ multiplies $2f_{xy}hk$ from $\\mathbf{h}^TH\\mathbf{h}$. Dropping the $2$ is the most common Taylor arithmetic error in two variables."
+    },
+    {
+     "type": "diagram",
+     "kind": "table",
+     "caption": "Hessian definiteness and local shape at a critical point",
+     "data": {
+      "headers": [
+       "Hessian type",
+       "Quadratic form sign",
+       "Conclusion"
+      ],
+      "rows": [
+       [
+        "positive definite",
+        "always positive",
+        "local minimum"
+       ],
+       [
+        "negative definite",
+        "always negative",
+        "local maximum"
+       ],
+       [
+        "indefinite",
+        "both signs",
+        "saddle point"
+       ],
+       [
+        "singular semidefinite or zero",
+        "one sign or zero",
+        "inconclusive"
+       ]
+      ]
+     }
+    },
+    {
+     "type": "code",
+     "language": "python",
+     "code": "import sympy as sp\nx,y=sp.symbols('x y')\nf=sp.exp(x)*sp.cos(y)\nprint(sp.series(f.subs(y,0),x,0,3))  # 1 + x + x**2/2 + O(x**3)\nH=sp.hessian(f,(x,y)).subs({x:0,y:0})\nprint(H)  # Matrix([[1, 0], [0, -1]])",
+     "caption": "Symbolic Hessian check for the origin expansion."
+    },
+    {
+     "type": "para",
+     "text": "In optimization, solving $H\\mathbf{h}=-\\nabla f$ finds the stationary point of the quadratic model $f(\\mathbf{a})+\\nabla f\\cdot\\mathbf{h}+\\tfrac12\\mathbf{h}^TH\\mathbf{h}$; this is Newton's step. When $H$ is positive definite the model is a bowl and that stationary point is its unique minimum. With $H$ negative definite it is a maximum (the model is unbounded below), and with $H$ indefinite a saddle, so positive definiteness is the condition that licenses reading the Newton step as jumping to the bottom.",
+     "sourceRefs": [
+      {
+       "synthesis": "optimization synthesis from Taylor model"
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "front": "Write second-order Taylor in vector form.",
+     "back": "$f(\\mathbf{a}+\\mathbf{h})\\approx f(\\mathbf{a})+\\nabla f\\cdot\\mathbf{h}+\\tfrac12\\mathbf{h}^TH\\mathbf{h}$.",
+     "sourceRefs": [
+      {
+       "source": "apostol-calculus",
+       "locator": "vol. II, §9.10 (second-order Taylor formula)"
+      }
+     ]
+    },
+    {
+     "front": "What is the Hessian?",
+     "back": "The matrix of second partial derivatives, symmetric for $C^2$ functions.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 4, §4.7"
+      }
+     ]
+    },
+    {
+     "front": "Discriminant in the two-variable test?",
+     "back": "$D=f_{xx}f_{yy}-f_{xy}^2$ evaluated at the critical point.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 4, §4.7"
+      }
+     ]
+    },
+    {
+     "front": "$D<0$ at a critical point means?",
+     "back": "A saddle point: function rises in some directions and falls in others.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 4, §4.7"
+      }
+     ]
+    },
+    {
+     "front": "$D=0$ means?",
+     "back": "Inconclusive; higher-order behavior must be checked directly.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 4, §4.7"
+      }
+     ]
+    },
+    {
+     "front": "Cross term coefficient for $hk$ in Taylor?",
+     "back": "$f_{xy}$, because $\\tfrac12$ times $2f_{xy}hk$ equals $f_{xy}hk$.",
+     "sourceRefs": [
+      {
+       "synthesis": "direct expansion"
+      }
+     ]
+    },
+    {
+     "front": "Newton step from the quadratic model?",
+     "back": "Solve $H\\mathbf{h}=-\\nabla f$ for the step $\\mathbf{h}$.",
+     "sourceRefs": [
+      {
+       "synthesis": "optimization synthesis"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "The Hessian of $f=x^2+xy+2y^2$ is:",
+     "options": [
+      "$\\begin{pmatrix}2&1\\\\1&4\\end{pmatrix}$",
+      "$\\begin{pmatrix}1&1\\\\1&2\\end{pmatrix}$",
+      "$\\begin{pmatrix}2&0\\\\0&4\\end{pmatrix}$",
+      "$\\begin{pmatrix}2&2\\\\2&4\\end{pmatrix}$"
+     ],
+     "answer": 0,
+     "explanation": "Second partials: $f_{xx}=2$, $f_{xy}=1$, $f_{yy}=4$.",
+     "sourceRefs": [
+      {
+       "synthesis": "original computation"
+      }
+     ]
+    },
+    {
+     "q": "At a critical point with $D>0$ and $f_{xx}<0$, the point is a:",
+     "options": [
+      "local minimum",
+      "saddle point",
+      "local maximum",
+      "degenerate point"
+     ],
+     "answer": 2,
+     "explanation": "Negative definite Hessian curves downward in all directions.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 4, §4.7"
+      }
+     ]
+    },
+    {
+     "q": "Second-order Taylor of $e^x\\cos y$ at origin begins:",
+     "options": [
+      "$1+x+\\tfrac12(x^2+y^2)$",
+      "$1+x+\\tfrac12(x^2-y^2)$",
+      "$1+y+\\tfrac12(x^2-y^2)$",
+      "$1+x-\\tfrac12(x^2-y^2)$"
+     ],
+     "answer": 1,
+     "explanation": "Hessian is diagonal with entries $1$ and $-1$.",
+     "sourceRefs": [
+      {
+       "synthesis": "original computation"
+      }
+     ]
+    },
+    {
+     "q": "If $D<0$ at a critical point, the Hessian is:",
+     "options": [
+      "indefinite in sign",
+      "negative definite",
+      "zero matrix only",
+      "positive definite"
+     ],
+     "answer": 0,
+     "explanation": "Negative determinant for a symmetric $2\\times2$ matrix means eigenvalues of opposite signs.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 4, §4.7"
+      }
+     ]
+    },
+    {
+     "q": "The remainder after second order for $C^2$ $f$ is:",
+     "options": [
+      "a constant term",
+      "exactly zero always",
+      "$O(\\|\\mathbf{h}\\|)$ only",
+      "$o(\\|\\mathbf{h}\\|^2)$"
+     ],
+     "answer": 3,
+     "explanation": "Taylor's theorem gives little-o of squared distance.",
+     "sourceRefs": [
+      {
+       "source": "apostol-calculus",
+       "locator": "vol. II, §9.10 (second-order Taylor formula)"
+      }
+     ]
+    },
+    {
+     "q": "Which pair shows $D=0$ is inconclusive?",
+     "options": [
+      "$x^2+y^2$ and $x^2-y^2$",
+      "$x^4+y^4$ and $x^4-y^4$",
+      "$x^2$ and $y^2$ alone",
+      "$e^x$ and $e^y$ alone"
+     ],
+     "answer": 1,
+     "explanation": "Both have zero Hessian at origin but different local behavior.",
+     "sourceRefs": [
+      {
+       "synthesis": "original counterexample"
+      }
+     ]
+    },
+    {
+     "q": "Symmetry of the Hessian is guaranteed for every such $f$ when which condition holds?",
+     "options": [
+      "$f$ merely continuous",
+      "$f$ once differentiable",
+      "$f$ twice continuously differentiable",
+      "$f$ twice differentiable"
+     ],
+     "answer": 2,
+     "explanation": "Equality of mixed partials is guaranteed under $C^2$ hypotheses.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 4, §4.3"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "computation",
+     "prompt": "Give the second-order Taylor expansion of $f(x,y)=x^2y+y^3$ at $(1,1)$.",
+     "rubric": [
+      "Value, gradient, Hessian at point",
+      "Quadratic form assembled with cross term",
+      "Expansion in $h,k$ stated"
+     ],
+     "solution": "$f(1,1)=2$, $\\nabla f=(2xy,\\ x^2+3y^2)=(2,4)$, $H=\\begin{pmatrix}2&2\\\\2&6\\end{pmatrix}$. Expansion: $2+2h+4k+\\tfrac12(2h^2+4hk+6k^2)=2+2h+4k+h^2+2hk+3k^2$.",
+     "sourceRefs": [
+      {
+       "synthesis": "original exercise"
+      }
+     ]
+    },
+    {
+     "kind": "computation",
+     "prompt": "Classify the critical point of $f(x,y)=x^2-4xy+5y^2$ at the origin.",
+     "rubric": [
+      "Gradient zero verified",
+      "Discriminant computed",
+      "Conclusion stated with reason"
+     ],
+     "solution": "$\\nabla f=(2x-4y,-4x+10y)$ vanishes at origin. $D=f_{xx}f_{yy}-f_{xy}^2=2\\cdot10-16=4>0$ and $f_{xx}=2>0$, so the origin is a local, in fact global, minimum.",
+     "sourceRefs": [
+      {
+       "synthesis": "original exercise"
+      }
+     ]
+    },
+    {
+     "kind": "proof",
+     "prompt": "Derive the second-order Taylor formula from one-variable Taylor applied to $g(t)=f(\\mathbf{a}+t\\mathbf{h})$.",
+     "rubric": [
+      "Chain rule for $g'$ and $g''$",
+      "Values at $t=0$ identified",
+      "Lagrange remainder used, with $g''(c)$ for some $c$ in $(0,1)$, not an $o(1)$ term at $t=1$",
+      "Remainder shown to be $o(\\|\\mathbf{h}\\|^2)$ using continuity of the Hessian"
+     ],
+     "solution": "$g'(t)=\\nabla f(\\mathbf{a}+t\\mathbf{h})\\cdot\\mathbf{h}$ and $g''(t)=\\mathbf{h}^TH(\\mathbf{a}+t\\mathbf{h})\\mathbf{h}$. One-variable Taylor with Lagrange remainder at $t=1$ gives $g(1)=g(0)+g'(0)+\\tfrac12g''(c)$ for some $c$ between $0$ and $1$. Substituting $g(0)=f(\\mathbf{a})$, $g'(0)=\\nabla f(\\mathbf{a})\\cdot\\mathbf{h}$, and $g''(c)=\\mathbf{h}^TH(\\mathbf{a}+c\\mathbf{h})\\mathbf{h}$ gives the expansion with quadratic term $\\tfrac12\\mathbf{h}^TH(\\mathbf{a})\\mathbf{h}$ plus the error $\\tfrac12\\mathbf{h}^T[H(\\mathbf{a}+c\\mathbf{h})-H(\\mathbf{a})]\\mathbf{h}$. Continuity of $H$ (from the $C^2$ hypothesis) makes $H(\\mathbf{a}+c\\mathbf{h})-H(\\mathbf{a})\\to0$ as $\\mathbf{h}\\to\\mathbf{0}$, uniformly in the direction of $\\mathbf{h}$, so the error is $o(\\|\\mathbf{h}\\|^2)$. An $o(1)$ remainder from expanding at $t=1$ alone would not suffice, because it says nothing about how the error scales with $\\|\\mathbf{h}\\|$.",
+     "sourceRefs": [
+      {
+       "source": "apostol-calculus",
+       "locator": "vol. II, §9.10 (second-order Taylor formula)"
+      }
+     ]
+    }
+   ],
+   "codeNote": "Python with SymPy computes Hessians and series expansions for the worked examples.",
+   "lecture": {
+    "shortOutline": [
+     "From tangent plane to bowl",
+     "Gradient and Hessian",
+     "Taylor theorem statement",
+     "Second derivative test",
+     "Degenerate cases",
+     "Newton model preview"
+    ],
+    "deepOutline": [
+     "One-variable reminder",
+     "Linear approximation",
+     "Quadratic correction",
+     "Hessian matrix defined",
+     "Taylor via one-variable reduction",
+     "Worked quadratic example",
+     "Exponential-cosine expansion",
+     "Definiteness and shape",
+     "Second derivative test",
+     "Saddle geometry",
+     "When D equals zero",
+     "Cross-term pitfall",
+     "Optimization connection"
+    ]
+   }
+  },
+  {
+   "id": "implicit-and-inverse-function-theorems",
+   "title": "Implicit & inverse function theorems",
+   "minutes": 180,
+   "accelerated": false,
+   "prereqs": [
+    "chain-rule-and-jacobians",
+    "taylor-in-several-variables"
+   ],
+   "entry": "Equations often define functions without solving for them: a circle equation ties $y$ to $x$, and a system of constraints ties outputs to inputs in economics and engineering. The implicit function theorem says when such a tie can be untied locally, expressing some variables as smooth functions of the others, and it gives their derivatives without explicit formulas. Its sibling, the inverse function theorem, says a smooth map with invertible derivative can be undone locally, with derivative given by the inverse matrix. Both are local promises only, and seeing exactly where they fail, at vertical tangents and folds, is as instructive as the theorems themselves.",
+   "objectives": [
+    "State implicit and inverse function theorems with hypotheses",
+    "Compute implicit derivatives from constraint equations",
+    "Test local invertibility via the Jacobian determinant",
+    "Distinguish local invertibility from global injectivity"
+   ],
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Untying equations locally"
+    },
+    {
+     "type": "definition",
+     "title": "Jacobian matrix",
+     "text": "For $\\mathbf{F}:\\mathbb{R}^n\\to\\mathbb{R}^n$, the Jacobian matrix $D\\mathbf{F}(\\mathbf{a})$ has entries $\\partial F_i/\\partial x_j$ at $\\mathbf{a}$. It is the best linear approximation to $\\mathbf{F}$ near $\\mathbf{a}$; its determinant measures local volume scaling and orientation.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 5, §5.7"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Inverse function theorem",
+     "text": "Let $\\mathbf{F}$ be $C^1$ near $\\mathbf{a}$ in $\\mathbb{R}^n$ with $D\\mathbf{F}(\\mathbf{a})$ invertible. Then there are neighborhoods $U$ of $\\mathbf{a}$ and $V$ of $\\mathbf{F}(\\mathbf{a})$ such that $\\mathbf{F}:U\\to V$ is bijective with $C^1$ inverse, and $D(\\mathbf{F}^{-1})(\\mathbf{F}(\\mathbf{a}))=[D\\mathbf{F}(\\mathbf{a})]^{-1}$.",
+     "proof": "Idea: invertibility of the linear approximation plus a contraction-mapping argument shows $\\mathbf{F}$ behaves like its derivative at small scales, so nearby outputs have exactly one nearby input. Differentiating $\\mathbf{F}^{-1}(\\mathbf{F}(\\mathbf{x}))=\\mathbf{x}$ gives the derivative formula.",
+     "sourceRefs": [
+      {
+       "source": "rudin-principles",
+       "locator": "ch. 9, inverse function theorem (Thm. 9.24)"
+      },
+      {
+       "source": "apostol-mathematical-analysis",
+       "locator": "ch. 13, implicit functions and extremum problems"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Implicit function theorem",
+     "text": "Let $F(x,y)$ be $C^1$ near $(a,b)$ with $F(a,b)=0$ and $F_y(a,b)\\ne0$. Then near $(a,b)$ the equation $F(x,y)=0$ defines $y$ as a unique $C^1$ function $y=g(x)$ with $g(a)=b$ and $$g'(x)=-\\frac{F_x(x,g(x))}{F_y(x,g(x))}.$$ The same holds for systems when the relevant partial Jacobian is invertible.",
+     "proof": "Apply the inverse function theorem to the map $(x,y)\\mapsto(x,F(x,y))$, whose Jacobian determinant is $F_y$. Inverting it expresses $y$ in terms of $x$ and the constraint value; setting that value to $0$ gives $g$. Differentiating $F(x,g(x))=0$ gives the derivative formula.",
+     "sourceRefs": [
+      {
+       "source": "rudin-principles",
+       "locator": "ch. 9, implicit function theorem (Thm. 9.28)"
+      },
+      {
+       "source": "apostol-mathematical-analysis",
+       "locator": "ch. 13, implicit functions and extremum problems"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Circle near a good point",
+     "text": "For $F(x,y)=x^2+y^2-25$ at $(3,4)$: $F_y=2y=8\\ne0$, so $y$ is locally a function of $x$ and $g'(3)=-F_x/F_y=-6/8=-3/4$, matching the tangent slope of the circle. At $(5,0)$, $F_y=0$ and indeed no function $y=g(x)$ describes the circle near that point, though $x$ is a function of $y$ there since $F_x=10\\ne0$.",
+     "sourceRefs": [
+      {
+       "synthesis": "original computation"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "A linear map inverted",
+     "text": "$\\mathbf{F}(x,y)=(x+y,\\ x-y)$ has Jacobian $\\begin{pmatrix}1&1\\\\1&-1\\end{pmatrix}$ with determinant $-2\\ne0$ everywhere. The inverse is global here: $x=(u+v)/2$, $y=(u-v)/2$, and its derivative matrix is the inverse Jacobian $\\tfrac12\\begin{pmatrix}1&1\\\\1&-1\\end{pmatrix}$.",
+     "sourceRefs": [
+      {
+       "synthesis": "original computation"
+      }
+     ]
+    },
+    {
+     "type": "counterexample",
+     "title": "Locally invertible everywhere, not globally injective",
+     "text": "$\\mathbf{F}(x,y)=(e^x\\cos y,\\ e^x\\sin y)$ has Jacobian determinant $e^{2x}>0$ at every point, so it is locally invertible everywhere. But $\\mathbf{F}(x,y+2\\pi)=\\mathbf{F}(x,y)$, so it is not injective on $\\mathbb{R}^2$ and has no global inverse. The theorem promises neighborhoods, not the whole plane.",
+     "sourceRefs": [
+      {
+       "synthesis": "original counterexample; Jacobian determinant recomputed"
+      }
+     ]
+    },
+    {
+     "type": "counterexample",
+     "title": "Inverse exists but is not differentiable",
+     "text": "$f(x)=x^3$ is globally invertible on $\\mathbb{R}$, yet $f'(0)=0$ and the inverse $x^{1/3}$ is not differentiable at $0$. Nonzero derivative is the hypothesis that buys a differentiable inverse, not mere existence of an inverse.",
+     "sourceRefs": [
+      {
+       "synthesis": "original counterexample"
+      }
+     ]
+    },
+    {
+     "type": "warning",
+     "title": "Common error",
+     "text": "Nonzero Jacobian at a point does not license solving globally, and zero Jacobian does not prove no inverse exists. Both errors come from reading a local, sufficient condition as a global, necessary one."
+    },
+    {
+     "type": "diagram",
+     "kind": "geometry",
+     "caption": "The circle $x^2+y^2=25$ with radii to $A=(3,4)$ and $B=(5,0)$ and the tangent lines there: at $A$ the tangent is slanted and $y$ is locally a function of $x$; at $B$ the tangent is vertical and it is not.",
+     "data": {
+      "points": {
+       "O": [
+        0,
+        0
+       ],
+       "A": [
+        3,
+        4
+       ],
+       "B": [
+        5,
+        0
+       ],
+       "T1": [
+        -1,
+        7
+       ],
+       "T2": [
+        7,
+        1
+       ],
+       "V1": [
+        5,
+        -3
+       ],
+       "V2": [
+        5,
+        3
+       ],
+       "C0": [
+        5.0,
+        0.0
+       ],
+       "C1": [
+        4.83,
+        1.294
+       ],
+       "C2": [
+        4.33,
+        2.5
+       ],
+       "C3": [
+        3.536,
+        3.536
+       ],
+       "C4": [
+        2.5,
+        4.33
+       ],
+       "C5": [
+        1.294,
+        4.83
+       ],
+       "C6": [
+        0.0,
+        5.0
+       ],
+       "C7": [
+        -1.294,
+        4.83
+       ],
+       "C8": [
+        -2.5,
+        4.33
+       ],
+       "C9": [
+        -3.536,
+        3.536
+       ],
+       "C10": [
+        -4.33,
+        2.5
+       ],
+       "C11": [
+        -4.83,
+        1.294
+       ],
+       "C12": [
+        -5.0,
+        0.0
+       ],
+       "C13": [
+        -4.83,
+        -1.294
+       ],
+       "C14": [
+        -4.33,
+        -2.5
+       ],
+       "C15": [
+        -3.536,
+        -3.536
+       ],
+       "C16": [
+        -2.5,
+        -4.33
+       ],
+       "C17": [
+        -1.294,
+        -4.83
+       ],
+       "C18": [
+        -0.0,
+        -5.0
+       ],
+       "C19": [
+        1.294,
+        -4.83
+       ],
+       "C20": [
+        2.5,
+        -4.33
+       ],
+       "C21": [
+        3.536,
+        -3.536
+       ],
+       "C22": [
+        4.33,
+        -2.5
+       ],
+       "C23": [
+        4.83,
+        -1.294
+       ]
+      },
+      "segments": [
+       [
+        "O",
+        "A"
+       ],
+       [
+        "O",
+        "B"
+       ],
+       [
+        "T1",
+        "T2"
+       ],
+       [
+        "V1",
+        "V2"
+       ],
+       [
+        "C0",
+        "C1"
+       ],
+       [
+        "C1",
+        "C2"
+       ],
+       [
+        "C2",
+        "C3"
+       ],
+       [
+        "C3",
+        "C4"
+       ],
+       [
+        "C4",
+        "C5"
+       ],
+       [
+        "C5",
+        "C6"
+       ],
+       [
+        "C6",
+        "C7"
+       ],
+       [
+        "C7",
+        "C8"
+       ],
+       [
+        "C8",
+        "C9"
+       ],
+       [
+        "C9",
+        "C10"
+       ],
+       [
+        "C10",
+        "C11"
+       ],
+       [
+        "C11",
+        "C12"
+       ],
+       [
+        "C12",
+        "C13"
+       ],
+       [
+        "C13",
+        "C14"
+       ],
+       [
+        "C14",
+        "C15"
+       ],
+       [
+        "C15",
+        "C16"
+       ],
+       [
+        "C16",
+        "C17"
+       ],
+       [
+        "C17",
+        "C18"
+       ],
+       [
+        "C18",
+        "C19"
+       ],
+       [
+        "C19",
+        "C20"
+       ],
+       [
+        "C20",
+        "C21"
+       ],
+       [
+        "C21",
+        "C22"
+       ],
+       [
+        "C22",
+        "C23"
+       ],
+       [
+        "C23",
+        "C0"
+       ]
+      ]
+     }
+    },
+    {
+     "type": "code",
+     "language": "python",
+     "code": "import sympy as sp\nx,y=sp.symbols('x y')\nF=sp.Matrix([sp.exp(x)*sp.cos(y), sp.exp(x)*sp.sin(y)])\nprint(sp.simplify(F.jacobian([x,y]).det()))  # exp(2*x)",
+     "caption": "Jacobian determinant check for the exponential map example."
+    }
+   ],
+   "cards": [
+    {
+     "front": "Inverse function theorem hypothesis?",
+     "back": "$\\mathbf{F}$ is $C^1$ near $\\mathbf{a}$ and $D\\mathbf{F}(\\mathbf{a})$ is invertible.",
+     "sourceRefs": [
+      {
+       "source": "rudin-principles",
+       "locator": "ch. 9, inverse function theorem (Thm. 9.24)"
+      }
+     ]
+    },
+    {
+     "front": "Derivative of the local inverse?",
+     "back": "$D(\\mathbf{F}^{-1})(\\mathbf{F}(\\mathbf{a}))=[D\\mathbf{F}(\\mathbf{a})]^{-1}$.",
+     "sourceRefs": [
+      {
+       "source": "rudin-principles",
+       "locator": "ch. 9, inverse function theorem (Thm. 9.24)"
+      }
+     ]
+    },
+    {
+     "front": "Implicit derivative formula for $F(x,y)=0$?",
+     "back": "$g'(x)=-F_x/F_y$ evaluated along the curve, when $F_y\\ne0$.",
+     "sourceRefs": [
+      {
+       "source": "apostol-calculus",
+       "locator": "vol. II, §9.6-9.7 (implicit differentiation)"
+      }
+     ]
+    },
+    {
+     "front": "Why does $y=g(x)$ fail at $(5,0)$ on $x^2+y^2=25$?",
+     "back": "$F_y=0$ there; the tangent is vertical and two $y$ values share nearby $x$ values.",
+     "sourceRefs": [
+      {
+       "synthesis": "original example"
+      }
+     ]
+    },
+    {
+     "front": "Jacobian determinant of $(e^x\\cos y,e^x\\sin y)$?",
+     "back": "$e^{2x}$, never zero, yet the map is periodic in $y$ and not globally injective.",
+     "sourceRefs": [
+      {
+       "synthesis": "direct computation"
+      }
+     ]
+    },
+    {
+     "front": "Does zero derivative rule out an inverse?",
+     "back": "No. $x^3$ has an inverse, but it is not differentiable at the origin.",
+     "sourceRefs": [
+      {
+       "synthesis": "original counterexample"
+      }
+     ]
+    },
+    {
+     "front": "Local versus global in one sentence?",
+     "back": "For a $C^1$ map whose derivative at a point is invertible, the map is invertible on some neighborhood of that point, with no promise about distant points; invertibility of the derivative at the point alone, without $C^1$ nearby, does not suffice.",
+     "sourceRefs": [
+      {
+       "source": "rudin-principles",
+       "locator": "ch. 9, inverse function theorem (Thm. 9.24)"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "For $x^2+y^2=25$ near $(3,4)$, $dy/dx$ equals:",
+     "options": [
+      "$3/4$",
+      "$-4/3$",
+      "$4/3$",
+      "$-3/4$"
+     ],
+     "answer": 3,
+     "explanation": "$-F_x/F_y=-6/8=-3/4$.",
+     "sourceRefs": [
+      {
+       "synthesis": "original computation"
+      }
+     ]
+    },
+    {
+     "q": "The inverse function theorem requires the Jacobian at the point to be:",
+     "options": [
+      "zero",
+      "invertible",
+      "symmetric",
+      "diagonal"
+     ],
+     "answer": 1,
+     "explanation": "Invertibility of the derivative is the key hypothesis.",
+     "sourceRefs": [
+      {
+       "source": "rudin-principles",
+       "locator": "ch. 9, inverse and implicit function theorems"
+      }
+     ]
+    },
+    {
+     "q": "Jacobian determinant of $\\mathbf{F}(x,y)=(x+y,x-y)$ is:",
+     "options": [
+      "$-2$",
+      "$2$",
+      "$0$",
+      "$1$"
+     ],
+     "answer": 0,
+     "explanation": "Determinant of $\\begin{pmatrix}1&1\\\\1&-1\\end{pmatrix}$ is $-1-1=-2$.",
+     "sourceRefs": [
+      {
+       "synthesis": "original computation"
+      }
+     ]
+    },
+    {
+     "q": "The map $(x,y)\\mapsto(e^x\\cos y,\\ e^x\\sin y)$ shows local invertibility does not imply:",
+     "options": [
+      "differentiability",
+      "nonzero Jacobian",
+      "global injectivity",
+      "continuity"
+     ],
+     "answer": 2,
+     "explanation": "It is locally invertible everywhere but periodic, hence not injective.",
+     "sourceRefs": [
+      {
+       "synthesis": "original counterexample; Jacobian determinant recomputed"
+      }
+     ]
+    },
+    {
+     "q": "If $F$ is $C^1$ near $(a,b)$, $F(a,b)=0$, and $F_y(a,b)\\ne0$, locally one can solve for:",
+     "options": [
+      "$x$ as function of $y$ only",
+      "$y$ as function of $x$",
+      "neither variable at all",
+      "both variables as constants"
+     ],
+     "answer": 1,
+     "explanation": "That is exactly the implicit function theorem conclusion, whose $C^1$ hypothesis is essential: $F_y(a,b)\\ne0$ alone does not guarantee a unique local graph.",
+     "sourceRefs": [
+      {
+       "source": "rudin-principles",
+       "locator": "ch. 9, inverse and implicit function theorems"
+      }
+     ]
+    },
+    {
+     "q": "$f(x)=x^3$ at $0$ shows a global inverse can exist while:",
+     "options": [
+      "the function is discontinuous",
+      "the function is not injective",
+      "$f'(0)$ is infinite",
+      "the inverse is not differentiable"
+     ],
+     "answer": 3,
+     "explanation": "$f'(0)=0$, not infinite; the inverse $x^{1/3}$ has a vertical tangent at the origin and is not differentiable there.",
+     "sourceRefs": [
+      {
+       "synthesis": "original counterexample"
+      }
+     ]
+    },
+    {
+     "q": "Derivative of local inverse at $\\mathbf{F}(\\mathbf{a})$ equals:",
+     "options": [
+      "$D\\mathbf{F}(\\mathbf{a})$",
+      "transpose of Jacobian",
+      "inverse Jacobian matrix",
+      "determinant of Jacobian"
+     ],
+     "answer": 2,
+     "explanation": "Differentiate the identity $\\mathbf{F}^{-1}\\circ\\mathbf{F}=\\mathrm{id}$.",
+     "sourceRefs": [
+      {
+       "source": "rudin-principles",
+       "locator": "ch. 9, inverse and implicit function theorems"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "computation",
+     "prompt": "For $x^3+y^3=9$ near $(1,2)$, verify $y$ is locally a function of $x$ and find $dy/dx$ there.",
+     "rubric": [
+      "$F_y=3y^2$ evaluated nonzero",
+      "Formula $-F_x/F_y$ applied",
+      "Value $-1/4$"
+     ],
+     "solution": "$F_y=3y^2=12\\ne0$ at $(1,2)$, so the theorem applies. $dy/dx=-3x^2/(3y^2)=-1/4$ at that point.",
+     "sourceRefs": [
+      {
+       "synthesis": "original exercise"
+      }
+     ]
+    },
+    {
+     "kind": "computation",
+     "prompt": "Show $\\mathbf{F}(x,y)=(x^2-y,\\ y^2+x)$ is locally invertible near $(1,1)$ and give the derivative of the inverse at $\\mathbf{F}(1,1)$.",
+     "rubric": [
+      "Jacobian matrix computed",
+      "Determinant nonzero at point",
+      "Inverse matrix stated"
+     ],
+     "solution": "Jacobian is $\\begin{pmatrix}2x&-1\\\\1&2y\\end{pmatrix}$, at $(1,1)$ equal to $\\begin{pmatrix}2&-1\\\\1&2\\end{pmatrix}$ with determinant $5$. The inverse derivative at $\\mathbf{F}(1,1)=(0,2)$ is $\\tfrac15\\begin{pmatrix}2&1\\\\-1&2\\end{pmatrix}$.",
+     "sourceRefs": [
+      {
+       "synthesis": "original exercise"
+      }
+     ]
+    },
+    {
+     "kind": "proof",
+     "prompt": "Derive $g'(x)=-F_x/F_y$ by differentiating $F(x,g(x))=0$, and state where $F_y\\ne0$ is used.",
+     "rubric": [
+      "Chain rule applied",
+      "Equation solved for $g'$",
+      "Division step justified"
+     ],
+     "solution": "Chain rule gives $F_x+F_y g'(x)=0$. Since $F_y\\ne0$ along the curve near the point, divide to get $g'(x)=-F_x/F_y$. Without that hypothesis the division, and possibly the function $g$ itself, fails.",
+     "sourceRefs": [
+      {
+       "source": "apostol-calculus",
+       "locator": "vol. II, §9.6-9.7 (implicit differentiation)"
+      }
+     ]
+    }
+   ],
+   "codeNote": "Python with SymPy computes the Jacobian determinant for the exponential map example.",
+   "lecture": {
+    "shortOutline": [
+     "Equations that define functions",
+     "Jacobian as linear model",
+     "Inverse function theorem",
+     "Implicit function theorem",
+     "Circle example",
+     "Local is not global"
+    ],
+    "deepOutline": [
+     "Motivating constraints",
+     "Jacobian matrix and determinant",
+     "Linear invertibility intuition",
+     "Inverse theorem statement",
+     "Derivative of the inverse",
+     "Implicit theorem statement",
+     "Proof via inverse theorem",
+     "Implicit differentiation formula",
+     "Circle good and bad points",
+     "Exponential map counterexample",
+     "Cube root caution",
+     "Systems version preview",
+     "Summary of hypotheses"
+    ]
+   }
+  },
+  {
+   "id": "manifolds-preview-level-sets",
+   "title": "Manifolds preview (level sets)",
+   "minutes": 150,
+   "accelerated": false,
+   "prereqs": [
+    "partial-derivatives-and-gradient",
+    "implicit-and-inverse-function-theorems"
+   ],
+   "entry": "A sphere is two-dimensional even though it lives in three-dimensional space: near any point, two coordinates suffice to describe it, like latitude and longitude on Earth. Surfaces and curves with this property, locally flat-looking after a smooth change of coordinates, are called manifolds. The most concrete examples are level sets, points where a function takes a fixed value, such as a sphere as points at fixed distance from a center. This preview shows how the gradient supplies normal directions and tangent planes, how dimension counts constraints, and where level sets stop being manifolds, at cone tips and crossings where the gradient vanishes.",
+   "objectives": [
+    "Recognize regular level sets as manifolds and count their dimension",
+    "Compute tangent planes using gradients",
+    "Parametrize simple level sets and identify coordinate charts informally",
+    "Detect singular points where the manifold picture breaks"
+   ],
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Level sets and dimension"
+    },
+    {
+     "type": "definition",
+     "title": "Manifold (preview)",
+     "text": "A smooth $m$-dimensional manifold in $\\mathbb{R}^n$ is a set that near each of its points looks like a piece of $\\mathbb{R}^m$ after a smooth change of coordinates: locally it can be parametrized smoothly by $m$ coordinates, equivalently (for the level sets in this unit) it is locally the graph of a smooth function of $m$ of the variables. A regular embedded curve (locally equivalent to an open interval, with no self-intersection) is a $1$-manifold and a smooth surface a $2$-manifold; a merely parametrized curve can self-intersect, and its image then need not be a manifold at the crossing. the sphere is a $2$-manifold in $\\mathbb{R}^3$ even though no single coordinate system covers all of it. Terminology: 'smooth' is used loosely in this preview; the $C^1$ hypotheses below yield $C^1$ manifolds with $C^1$ local parametrizations, while 'smooth' in the strict sense means $C^\\infty$.",
+     "sourceRefs": [
+      {
+       "synthesis": "preview definition synthesised for this unit"
+      }
+     ]
+    },
+    {
+     "type": "definition",
+     "title": "Level set and regular point",
+     "text": "The level set of $f:\\mathbb{R}^n\\to\\mathbb{R}$ at value $c$ is $\\{\\mathbf{x}:f(\\mathbf{x})=c\\}$. A point $\\mathbf{a}$ on it is regular if $\\nabla f(\\mathbf{a})\\ne\\mathbf{0}$. If in addition $f$ is continuously differentiable ($C^1$) near $\\mathbf{a}$, then near $\\mathbf{a}$ the level set is a $C^1$ manifold of dimension $n-1$.",
+     "sourceRefs": [
+      {
+       "source": "apostol-calculus",
+       "locator": "vol. II, §8.16 (level sets and tangent planes)"
+      }
+     ]
+    },
+    {
+     "type": "definition",
+     "title": "Tangent space at a regular point",
+     "text": "For $C^1$ $f$, the tangent space to $\\{f=c\\}$ at a regular point $\\mathbf{a}$ is $\\{\\mathbf{v}:\\nabla f(\\mathbf{a})\\cdot\\mathbf{v}=0\\}$, the hyperplane perpendicular to the gradient. The affine tangent plane is $\\mathbf{a}$ plus this space.",
+     "sourceRefs": [
+      {
+       "source": "apostol-calculus",
+       "locator": "vol. II, §8.16 (level sets and tangent planes)"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Regular level set theorem (preview form)",
+     "text": "If $f:\\mathbb{R}^n\\to\\mathbb{R}^k$ is $C^1$ and the Jacobian $Df(\\mathbf{a})$ has rank $k$ at a point $\\mathbf{a}$ with $f(\\mathbf{a})=\\mathbf{c}$, then near $\\mathbf{a}$ the level set $\\{f=\\mathbf{c}\\}$ is a $C^1$ manifold of dimension $n-k$, with tangent space $\\ker Df(\\mathbf{a})$.",
+     "proof": "Rank $k$ means $k$ independent constraints. By the implicit function theorem, $k$ variables can be solved as $C^1$ functions of the remaining $n-k$, giving a local parametrization; differentiating the constraint gives tangent vectors in the kernel.",
+     "sourceRefs": [
+      {
+       "synthesis": "derived here from the implicit function theorem"
+      },
+      {
+       "source": "apostol-calculus",
+       "locator": "vol. II, §8.16 (level sets and tangent planes)"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Tangent plane to a sphere",
+     "text": "For $f=x^2+y^2+z^2$ and level $9$, at $\\mathbf{a}=(1,2,2)$ the gradient is $(2,4,4)$, parallel to $(1,2,2)$. The tangent plane is $(x-1)+2(y-2)+2(z-2)=0$, that is $x+2y+2z=9$. Dimension count: one constraint in $\\mathbb{R}^3$ gives a $2$-dimensional surface.",
+     "sourceRefs": [
+      {
+       "synthesis": "original computation"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Graph as a level set",
+     "text": "The paraboloid $z=x^2+y^2$ is the level set $f(x,y,z)=x^2+y^2-z=0$ with gradient $(2x,2y,-1)$, never zero, so every point is regular. At $(1,-1,2)$ the tangent plane is $2(x-1)-2(y+1)-(z-2)=0$, or $z=2x-2y-2$. Graphs are the friendliest manifolds: coordinates $(x,y)$ parametrize everything.",
+     "sourceRefs": [
+      {
+       "synthesis": "original computation"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Parametrizing a circle and a sphere",
+     "text": "The circle $x^2+y^2=9$ is the level set of $f(x,y)=x^2+y^2$ at $9$, and $\\mathbf{r}(t)=(3\\cos t,3\\sin t)$ parametrizes it once counterclockwise as $t$ runs over $[0,2\\pi)$. Its tangent vector $\\mathbf{r}'(t)=(-3\\sin t,3\\cos t)$ is perpendicular to the gradient $(6\\cos t,6\\sin t)$ at $\\mathbf{r}(t)$, as the tangent-space description requires. One dimension up, the sphere $x^2+y^2+z^2=9$ is parametrized by spherical angles, $\\mathbf{r}(\\varphi,\\theta)=3(\\sin\\varphi\\cos\\theta,\\sin\\varphi\\sin\\theta,\\cos\\varphi)$ for $0<\\varphi<\\pi$ and $0\\le\\theta<2\\pi$. This covers the sphere except for the two poles, where the $\\theta$ coordinate collapses. With $0\\le\\theta<2\\pi$ it is a parametrization, not a chart, since a chart needs an open domain; restricting to $0<\\theta<2\\pi$ gives a chart that also misses the meridian $\\theta=0$. One chart need not cover the whole manifold: further charts, for instance a graph near each pole (such as $z=\\pm\\sqrt{9-x^2-y^2}$ over a disk in the $xy$-plane) together with a rotated spherical chart covering the missing meridian, cover what the first chart misses.",
+     "sourceRefs": [
+      {
+       "synthesis": "original worked example; tangent perpendicularity recomputed"
+      }
+     ]
+    },
+    {
+     "type": "counterexample",
+     "title": "Cone tip is singular",
+     "text": "The cone $x^2+y^2-z^2=0$ has gradient $(2x,2y,-2z)$, which vanishes at the origin. Near the tip the cone is not locally a smooth surface: removing the tip disconnects it into two pieces, unlike removing a point from a plane patch. The regular-point hypothesis is essential.",
+     "sourceRefs": [
+      {
+       "synthesis": "original counterexample"
+      }
+     ]
+    },
+    {
+     "type": "counterexample",
+     "title": "Crossing level set",
+     "text": "The level set $xy=0$ in the plane is the union of the two axes, crossing at the origin where the gradient $(y,x)$ vanishes. Away from the origin it is a $1$-dimensional manifold; at the crossing no single tangent line exists.",
+     "sourceRefs": [
+      {
+       "synthesis": "original counterexample"
+      }
+     ]
+    },
+    {
+     "type": "warning",
+     "title": "Common error",
+     "text": "Full rank is a guarantee, not a definition of dimension. If $Df(\\mathbf{a})$ has rank $k$ (for $C^1$ $f$), the level set near $\\mathbf{a}$ is guaranteed to be a manifold of dimension $n-k$; repeating the same equation twice does not increase the rank, so it does not reduce the guaranteed dimension further. But when the rank drops, the theorem gives no conclusion at all: the level set may still be a manifold of the expected dimension, as $(x^2+y^2-1)^2=0$ defines the unit circle although its gradient vanishes at every point of the circle, or it may collapse further, as $x^2+y^2=0$ cuts the plane down to a single point, or it may be singular, as at a cone tip or crossing. Check rank for the guarantee, and examine rank-deficient points directly."
+    },
+    {
+     "type": "diagram",
+     "kind": "table",
+     "caption": "Dimension count for regular level sets",
+     "data": {
+      "headers": [
+       "Ambient space",
+       "Independent constraints",
+       "Manifold dimension",
+       "Example"
+      ],
+      "rows": [
+       [
+        "$\\mathbb{R}^2$",
+        "1",
+        "1",
+        "circle"
+       ],
+       [
+        "$\\mathbb{R}^3$",
+        "1",
+        "2",
+        "sphere"
+       ],
+       [
+        "$\\mathbb{R}^3$",
+        "2",
+        "1",
+        "curve as two surfaces meeting"
+       ],
+       [
+        "$\\mathbb{R}^4$",
+        "1",
+        "3",
+        "3-sphere"
+       ]
+      ]
+     }
+    },
+    {
+     "type": "code",
+     "language": "python",
+     "code": "import sympy as sp\nx,y,z=sp.symbols('x y z')\nf=x**2+y**2+z**2\ngrad=[sp.diff(f,v) for v in (x,y,z)]\nprint([g.subs({x:1,y:2,z:2}) for g in grad])  # [2, 4, 4]",
+     "caption": "Gradient check for the sphere tangent plane example."
+    },
+    {
+     "type": "para",
+     "text": "Latitude and longitude illustrate charts: each coordinate system covers part of the sphere and fails at the poles, yet the sphere itself is perfectly smooth there. Manifold theory systematizes this with overlapping charts, which is why no single parametrization needs to cover everything.",
+     "sourceRefs": [
+      {
+       "synthesis": "chart intuition synthesis"
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "front": "Regular point of a level set $\\{f=c\\}$?",
+     "back": "For $C^1$ $f$, a point where $\\nabla f\\ne\\mathbf{0}$; nearby the level set is a manifold of dimension $n-1$.",
+     "sourceRefs": [
+      {
+       "source": "apostol-calculus",
+       "locator": "vol. II, §8.16 (level sets and tangent planes)"
+      }
+     ]
+    },
+    {
+     "front": "Tangent space to $\\{f=c\\}$ at regular $\\mathbf{a}$?",
+     "back": "$\\{\\mathbf{v}:\\nabla f(\\mathbf{a})\\cdot\\mathbf{v}=0\\}$, perpendicular to the gradient.",
+     "sourceRefs": [
+      {
+       "source": "apostol-calculus",
+       "locator": "vol. II, §8.16 (level sets and tangent planes)"
+      }
+     ]
+    },
+    {
+     "front": "Dimension of regular level set in $\\mathbb{R}^n$ with $k$ independent constraints?",
+     "back": "$n-k$, with tangent space $\\ker Df(\\mathbf{a})$.",
+     "sourceRefs": [
+      {
+       "synthesis": "dimension count from the regular level set theorem"
+      }
+     ]
+    },
+    {
+     "front": "Tangent plane to $x^2+y^2+z^2=9$ at $(1,2,2)$?",
+     "back": "$x+2y+2z=9$.",
+     "sourceRefs": [
+      {
+       "synthesis": "direct computation"
+      }
+     ]
+    },
+    {
+     "front": "Why is the cone tip not a manifold point?",
+     "back": "Gradient vanishes there and the cone locally splits into two pieces when the tip is removed.",
+     "sourceRefs": [
+      {
+       "synthesis": "original counterexample"
+      }
+     ]
+    },
+    {
+     "front": "What is a chart, informally?",
+     "back": "A smooth coordinate system covering part of a manifold, like latitude-longitude away from poles.",
+     "sourceRefs": [
+      {
+       "synthesis": "preview synthesis"
+      }
+     ]
+    },
+    {
+     "front": "Gradient direction relative to level set?",
+     "back": "Normal to the level set at regular points, pointing toward increasing $f$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 4, §4.6"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "A regular level set of one function in $\\mathbb{R}^3$ has dimension:",
+     "options": [
+      "$2$",
+      "$1$",
+      "$3$",
+      "$0$"
+     ],
+     "answer": 0,
+     "explanation": "One independent constraint: $3-1=2$.",
+     "sourceRefs": [
+      {
+       "synthesis": "dimension count from the regular level set theorem"
+      }
+     ]
+    },
+    {
+     "q": "Tangent plane to $x^2+y^2+z^2=9$ at $(1,2,2)$ is:",
+     "options": [
+      "$x+y+z=5$",
+      "$x+2y+2z=3$",
+      "$2x+4y+4z=9$",
+      "$x+2y+2z=9$"
+     ],
+     "answer": 3,
+     "explanation": "Normal $(1,2,2)$ through $(1,2,2)$ gives $x+2y+2z=1+4+4=9$.",
+     "sourceRefs": [
+      {
+       "synthesis": "original computation"
+      }
+     ]
+    },
+    {
+     "q": "A point of $\\{f=c\\}$ is regular when:",
+     "options": [
+      "$f$ equals zero there",
+      "Hessian is zero there",
+      "gradient is nonzero there",
+      "the point is a maximum"
+     ],
+     "answer": 2,
+     "explanation": "Nonzero gradient is the regularity condition.",
+     "sourceRefs": [
+      {
+       "source": "apostol-calculus",
+       "locator": "vol. II, §8.16 (level sets and tangent planes)"
+      }
+     ]
+    },
+    {
+     "q": "Which level set is singular at the origin?",
+     "options": [
+      "$x^2+y^2=1$ in plane",
+      "$x^2+y^2-z^2=0$ cone",
+      "$z=x^2+y^2$ graph",
+      "$x+y+z=1$ plane"
+     ],
+     "answer": 1,
+     "explanation": "The cone gradient $(2x,2y,-2z)$ vanishes at the tip, and geometrically a small punctured neighborhood of the tip in the cone has two components (upper and lower nappes), unlike a punctured disk, so the tip has no neighborhood equivalent to a piece of a plane. (Vanishing gradient alone would not prove singularity in general.)",
+     "sourceRefs": [
+      {
+       "synthesis": "original counterexample"
+      }
+     ]
+    },
+    {
+     "q": "Two independent constraints in $\\mathbb{R}^3$ regularly define a:",
+     "options": [
+      "curve",
+      "surface",
+      "solid region",
+      "single point"
+     ],
+     "answer": 0,
+     "explanation": "Dimension $3-2=1$: a curve.",
+     "sourceRefs": [
+      {
+       "synthesis": "dimension count from the regular level set theorem"
+      }
+     ]
+    },
+    {
+     "q": "The gradient at a regular point is:",
+     "options": [
+      "tangent to level set",
+      "zero by definition",
+      "normal to level set",
+      "parallel to position always"
+     ],
+     "answer": 2,
+     "explanation": "Gradient is perpendicular to every tangent vector.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 4, §4.6"
+      }
+     ]
+    },
+    {
+     "q": "Latitude-longitude failing at poles shows that:",
+     "options": [
+      "the sphere is singular there",
+      "one chart need not cover all",
+      "dimension drops at poles",
+      "gradients vanish at poles"
+     ],
+     "answer": 1,
+     "explanation": "Charts cover parts; overlapping charts describe the whole manifold.",
+     "sourceRefs": [
+      {
+       "synthesis": "preview synthesis"
+      }
+     ]
+    },
+    {
+     "q": "Which parametrization traces the circle $x^2+y^2=9$ once counterclockwise as $t$ runs over $[0,2\\pi)$?",
+     "options": [
+      "$(\\cos 3t,\\ \\sin 3t)$",
+      "$(3\\cos t,\\ -3\\sin t)$",
+      "$(9\\cos t,\\ 9\\sin t)$",
+      "$(3\\cos t,\\ 3\\sin t)$"
+     ],
+     "answer": 3,
+     "explanation": "Radius $3$ with angle $t$ increasing gives $(3\\cos t,3\\sin t)$, counterclockwise. The second option runs clockwise, the third has radius $9$, and the first has radius $1$ and traces its circle three times.",
+     "sourceRefs": [
+      {
+       "synthesis": "original exercise; recomputed"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "computation",
+     "prompt": "Find the tangent plane to $x^2+2y^2+3z^2=6$ at $(1,1,1)$ and confirm regularity.",
+     "rubric": [
+      "Gradient computed and nonzero",
+      "Plane equation through the point",
+      "Simplified final form"
+     ],
+     "solution": "Gradient is $(2x,4y,6z)=(2,4,6)\\ne\\mathbf{0}$, so the point is regular. Tangent plane: $2(x-1)+4(y-1)+6(z-1)=0$, i.e. $x+2y+3z=6$.",
+     "sourceRefs": [
+      {
+       "synthesis": "original exercise"
+      }
+     ]
+    },
+    {
+     "kind": "computation",
+     "prompt": "The curve in $\\mathbb{R}^3$ given by $x^2+y^2+z^2=9$ and $z=2$ near $(1,2,2)$: give a tangent vector.",
+     "rubric": [
+      "Both constraint gradients found",
+      "Tangent perpendicular to both",
+      "A correct vector stated"
+     ],
+     "solution": "Gradients are $(2,4,4)$ and $(0,0,1)$. A tangent vector is perpendicular to both, e.g. their cross product $(4,-2,0)$, or scaled $(2,-1,0)$.",
+     "sourceRefs": [
+      {
+       "synthesis": "original exercise"
+      }
+     ]
+    },
+    {
+     "kind": "proof",
+     "prompt": "Show the level set $xy=0$ is not a $1$-manifold near the origin by a removal argument.",
+     "rubric": [
+      "Neighborhood intersected with axes described",
+      "Removal of origin disconnects into four pieces",
+      "Contrast with removing point from an interval"
+     ],
+     "solution": "Any small disk around the origin meets $xy=0$ in four half-axis segments. Removing the origin leaves four connected pieces, whereas removing a point from an open interval leaves two. So no neighborhood of the origin in the level set looks like an interval.",
+     "sourceRefs": [
+      {
+       "synthesis": "original proof exercise"
+      }
+     ]
+    }
+   ],
+   "codeNote": "Python with SymPy computes the gradient for the sphere tangent plane example.",
+   "lecture": {
+    "shortOutline": [
+     "Surfaces inside space",
+     "Level sets defined",
+     "Regular points",
+     "Tangent planes from gradients",
+     "Dimension counting",
+     "Singular examples"
+    ],
+    "deepOutline": [
+     "Latitude and longitude",
+     "Level sets as constraints",
+     "Regular versus singular",
+     "Implicit function theorem link",
+     "Tangent space as kernel",
+     "Sphere tangent plane",
+     "Parametrizing a circle and a sphere",
+     "Graphs as manifolds",
+     "Two constraints make curves",
+     "Cone tip singularity",
+     "Crossing axes",
+     "Charts preview",
+     "Dimension table",
+     "Where manifolds lead"
+    ]
+   }
+  },
+  {
+   "id": "vector-calculus-in-physics-engineering",
+   "title": "Vector calculus in physics/engineering",
+   "minutes": 165,
+   "accelerated": true,
+   "prereqs": [
+    "divergence-and-curl",
+    "green-stokes-divergence-theorems",
+    "conservative-fields-and-potentials"
+   ],
+   "entry": "The machinery of divergence, curl, flux, and potentials is the native language of physics and engineering. Fluid flow is described by velocity fields whose divergence tracks compression and whose curl tracks vorticity, the local swirling of the fluid. Electric and magnetic fields obey Maxwell's equations, which are statements about divergence and curl. Heat spreads according to the Laplacian $\\nabla^2u$, the sum of the second partial derivatives of temperature $u$, and steady temperatures with no heat sources are harmonic functions, meaning $\\nabla^2u=0$. This capstone unit translates between integral laws, which speak about totals through surfaces and around loops, and differential laws, which speak point by point, showing that the great theorems are exactly the dictionary between the two dialects used across science.",
+   "objectives": [
+    "Translate conservation laws between integral and differential form",
+    "Apply divergence and curl to fluid velocity fields",
+    "State Maxwell equations in differential form and interpret each",
+    "Use the Laplacian in heat and potential problems"
+   ],
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Conservation laws in two dialects"
+    },
+    {
+     "type": "definition",
+     "title": "Laplacian and harmonic functions",
+     "text": "For a twice differentiable scalar function $u(x,y,z)$, the Laplacian is $\\nabla^2u=u_{xx}+u_{yy}+u_{zz}$, the sum of the pure second partial derivatives (in two variables, $\\nabla^2u=u_{xx}+u_{yy}$). It equals the divergence of the gradient, $\\nabla^2u=\\nabla\\cdot(\\nabla u)$. A function with $\\nabla^2u=0$ throughout a domain is called harmonic there; Laplace's equation $\\nabla^2u=0$ models steady temperature with no heat sources and electrostatic potential in charge-free regions. Temperature $u(\\mathbf{x},t)$ spreading through a homogeneous material obeys the heat equation $u_t=k\\nabla^2u$, where $k>0$ is the thermal diffusivity: temperature rises where the Laplacian is positive and falls where it is negative. The sign is best read through local averages: positive Laplacian means $u$ sits below the average of its nearby values (to second order), so conduction carries net heat in; it does not by itself imply a local minimum or cold spot — a saddle can have positive Laplacian. A steady temperature has $u_t=0$, so with no heat sources the heat equation reduces to Laplace's equation $\\nabla^2u=0$.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 6, §6.5"
+      },
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 4, §4.3 (partial differential equations: heat and Laplace equations)"
+      }
+     ]
+    },
+    {
+     "type": "theorem",
+     "title": "Continuity equation",
+     "text": "If $\\rho$ and $\\mathbf{v}$ are sufficiently smooth (say $C^1$) density and velocity fields of a conserved quantity with no sources and purely advective mass flux $\\rho\\mathbf{v}$, then at each point $$\\frac{\\partial\\rho}{\\partial t}+\\nabla\\cdot(\\rho\\mathbf{v})=0.$$ For incompressible flow with constant density this reduces to $\\nabla\\cdot\\mathbf{v}=0$.",
+     "proof": "Integral form: for any fixed control volume with suitably regular boundary, the rate of decrease of total mass inside equals outward flux $\\iint\\rho\\mathbf{v}\\cdot\\mathbf{n}\\,dS$. The divergence theorem converts flux to $\\iiint\\nabla\\cdot(\\rho\\mathbf{v})\\,dV$; equality for every such fixed region, with continuous integrands, forces the pointwise equation. (Moving control volumes need an extra boundary-motion term, and across discontinuities the classical derivatives may not exist even though integral conservation holds.)",
+     "sourceRefs": [
+      {
+       "source": "mit-18-02sc",
+       "locator": "Unit 4, applications to physics"
+      }
+     ]
+    },
+    {
+     "type": "definition",
+     "title": "Vorticity",
+     "text": "The vorticity of a velocity field $\\mathbf{v}$ is $\\boldsymbol{\\omega}=\\nabla\\times\\mathbf{v}$. It measures local rotation of fluid elements; flow with $\\boldsymbol{\\omega}=\\mathbf{0}$ is called irrotational and, on simply connected domains, has a velocity potential.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 6, §6.5"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Incompressible strain flow",
+     "text": "$\\mathbf{v}=(2x,-2y,0)$ has divergence $2-2=0$, so it is incompressible, and curl $(0,0,0)$, so it is irrotational, yet the flow stretches fluid in $x$ and compresses it in $y$. Zero divergence and zero curl together do not mean nothing happens.",
+     "sourceRefs": [
+      {
+       "synthesis": "original computation"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Steady heat and harmonic functions",
+     "text": "By the heat equation $u_t=k\\nabla^2u$, a steady temperature ($u_t=0$) with no heat sources satisfies Laplace's equation $\\nabla^2u=0$. The function $u=x^2-y^2$ qualifies since $u_{xx}+u_{yy}=2-2=0$. It is also the real part of $z^2$, a first glimpse of complex analysis feeding physics.",
+     "sourceRefs": [
+      {
+       "synthesis": "original verification"
+      }
+     ]
+    },
+    {
+     "type": "definition",
+     "title": "Maxwell equations, differential form (physical laws)",
+     "text": "With electric field $\\mathbf{E}$, magnetic field $\\mathbf{B}$, charge density $\\rho$, current density $\\mathbf{J}$, and constants $\\varepsilon_0,\\mu_0$: $$\\nabla\\cdot\\mathbf{E}=\\rho/\\varepsilon_0,\\quad \\nabla\\cdot\\mathbf{B}=0,\\quad \\nabla\\times\\mathbf{E}=-\\frac{\\partial\\mathbf{B}}{\\partial t},\\quad \\nabla\\times\\mathbf{B}=\\mu_0\\mathbf{J}+\\mu_0\\varepsilon_0\\frac{\\partial\\mathbf{E}}{\\partial t}.$$ These four equations are physical laws, established by experiment, not theorems derived from vector calculus. What vector calculus provides is the dictionary: for smooth fields, the divergence and Stokes theorems convert each equation between this differential form and its integral form over surfaces or loops (Gauss, no-monopole, Faraday, and Ampère-Maxwell laws respectively). Individually: Faraday's law says a changing magnetic flux through a loop induces circulation of $\\mathbf{E}$ around it (the generator principle), while the Ampère–Maxwell law says circulation of $\\mathbf{B}$ around a loop is produced both by current through the loop and by a changing electric flux (the displacement-current term, essential e.g. in a charging capacitor gap).",
+     "sourceRefs": [
+      {
+       "source": "mit-18-02sc",
+       "locator": "Unit 4, applications to physics"
+      },
+      {
+       "synthesis": "statement of the physical laws, synthesised for this unit"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Flux of a point charge field",
+     "text": "For $\\mathbf{E}=\\frac{q}{4\\pi\\varepsilon_0}\\frac{\\mathbf{r}}{r^3}$ away from the origin, divergence is $0$, yet flux through a sphere of radius $R$ around the charge is $\\frac{q}{4\\pi\\varepsilon_0R^2}\\cdot4\\pi R^2=q/\\varepsilon_0$. There is no contradiction: the field is singular at the origin, where all the charge sits, so the divergence theorem cannot be applied across it naively.",
+     "sourceRefs": [
+      {
+       "synthesis": "original computation"
+      }
+     ]
+    },
+    {
+     "type": "counterexample",
+     "title": "Zero divergence does not mean no flow",
+     "text": "Rigid rotation $\\mathbf{v}=(-y,x,0)$ has zero divergence and vigorous motion, with vorticity $(0,0,2)$. Conversely the strain flow above has zero vorticity and vigorous motion. Each operator sees one aspect of motion and is blind to the other.",
+     "sourceRefs": [
+      {
+       "synthesis": "original separating examples"
+      }
+     ]
+    },
+    {
+     "type": "warning",
+     "title": "Common error",
+     "text": "Integral laws survive where differential laws break: at point charges, current sheets, and material interfaces, fields may be singular or discontinuous. Apply divergence and Stokes theorems on regions excluding the singularity, then account for the enclosed source, rather than differentiating through it."
+    },
+    {
+     "type": "diagram",
+     "kind": "table",
+     "caption": "Physical laws in integral and differential form",
+     "data": {
+      "headers": [
+       "Law",
+       "Integral form",
+       "Differential form"
+      ],
+      "rows": [
+       [
+        "Mass conservation",
+        "net outward mass flux = rate of decrease of enclosed mass",
+        "$\\rho_t+\\nabla\\cdot(\\rho\\mathbf{v})=0$"
+       ],
+       [
+        "Gauss electric",
+        "flux of E = charge/$\\varepsilon_0$",
+        "$\\nabla\\cdot\\mathbf{E}=\\rho/\\varepsilon_0$"
+       ],
+       [
+        "Faraday",
+        "circulation of E = -flux rate of B",
+        "$\\nabla\\times\\mathbf{E}=-\\mathbf{B}_t$"
+       ],
+       [
+        "Steady heat",
+        "net heat flux out = 0",
+        "$\\nabla^2u=0$"
+       ],
+       [
+        "Heat flow (transient)",
+        "heat flux balances temperature change",
+        "$u_t=k\\nabla^2u$"
+       ]
+      ]
+     }
+    },
+    {
+     "type": "code",
+     "language": "python",
+     "code": "import sympy as sp\nx,y=sp.symbols('x y')\nv=sp.Matrix([2*x,-2*y,0])\nprint('div', sp.diff(v[0],x)+sp.diff(v[1],y))  # div 0\nu=x**2-y**2\nprint('lap', sp.diff(u,x,2)+sp.diff(u,y,2))  # lap 0",
+     "caption": "Checks incompressibility and harmonicity in the worked examples."
+    },
+    {
+     "type": "para",
+     "text": "Engineering practice follows the same dictionary: finite-volume methods discretize integral conservation laws cell by cell, enforcing discrete conservation exactly by using one shared numerical flux at each face between neighboring cells, while finite-difference methods discretize differential forms point by point. The exactness kept is discrete conservation; the numerical fluxes still approximate the physical fluxes, and solution errors remain. Choosing a formulation is choosing which exactness to keep.",
+     "sourceRefs": [
+      {
+       "synthesis": "numerical methods synthesis"
+      }
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "front": "Continuity equation for conserved density $\\rho$?",
+     "back": "$\\rho_t+\\nabla\\cdot(\\rho\\mathbf{v})=0$ when there are no sources.",
+     "sourceRefs": [
+      {
+       "source": "mit-18-02sc",
+       "locator": "Unit 4, applications to physics"
+      }
+     ]
+    },
+    {
+     "front": "Incompressible flow condition?",
+     "back": "$\\nabla\\cdot\\mathbf{v}=0$ at every point.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 6, §6.5"
+      }
+     ]
+    },
+    {
+     "front": "Vorticity definition?",
+     "back": "$\\boldsymbol{\\omega}=\\nabla\\times\\mathbf{v}$, local rotation of fluid elements.",
+     "sourceRefs": [
+      {
+       "source": "openstax-calculus-vol-3",
+       "locator": "ch. 6, §6.5"
+      }
+     ]
+    },
+    {
+     "front": "Gauss law, differential form?",
+     "back": "$\\nabla\\cdot\\mathbf{E}=\\rho/\\varepsilon_0$.",
+     "sourceRefs": [
+      {
+       "synthesis": "statement of the physical law, synthesised for this unit"
+      }
+     ]
+    },
+    {
+     "front": "Faraday law, differential form?",
+     "back": "$\\nabla\\times\\mathbf{E}=-\\partial\\mathbf{B}/\\partial t$.",
+     "sourceRefs": [
+      {
+       "synthesis": "statement of the physical law, synthesised for this unit"
+      }
+     ]
+    },
+    {
+     "front": "Steady heat equation without sources?",
+     "back": "Laplace equation $\\nabla^2u=0$; solutions are harmonic functions.",
+     "sourceRefs": [
+      {
+       "synthesis": "statement of the physical law, synthesised for this unit"
+      }
+     ]
+    },
+    {
+     "front": "Flux of point-charge field through enclosing sphere?",
+     "back": "$q/\\varepsilon_0$, independent of radius, despite zero divergence away from the charge.",
+     "sourceRefs": [
+      {
+       "synthesis": "direct computation"
+      }
+     ]
+    },
+    {
+     "front": "Heat equation, and its steady case?",
+     "back": "$u_t=k\\nabla^2u$ with diffusivity $k>0$; steady ($u_t=0$) with no sources gives Laplace's equation $\\nabla^2u=0$, whose solutions are harmonic.",
+     "sourceRefs": [
+      {
+       "synthesis": "statement of the physical law, synthesised for this unit"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Incompressible flow $\\mathbf{v}$ satisfies:",
+     "options": [
+      "$\\nabla\\times\\mathbf{v}=\\mathbf{0}$",
+      "$\\mathbf{v}=\\mathbf{0}$ always",
+      "$\\nabla\\mathbf{v}=0$ scalar",
+      "$\\nabla\\cdot\\mathbf{v}=0$"
+     ],
+     "answer": 3,
+     "explanation": "Constant density in the continuity equation gives zero divergence.",
+     "sourceRefs": [
+      {
+       "source": "mit-18-02sc",
+       "locator": "Unit 4, applications to physics"
+      }
+     ]
+    },
+    {
+     "q": "Vorticity of $\\mathbf{v}=(-y,x,0)$ is:",
+     "options": [
+      "$(0,0,2)$",
+      "$(0,0,1)$",
+      "$(0,0,0)$",
+      "$(1,1,0)$"
+     ],
+     "answer": 0,
+     "explanation": "Curl of rigid rotation is twice angular velocity.",
+     "sourceRefs": [
+      {
+       "synthesis": "original computation"
+      }
+     ]
+    },
+    {
+     "q": "Which function is harmonic on the plane?",
+     "options": [
+      "$x^2+y^2$",
+      "$x^2-y^2$",
+      "$x^3+y^3$",
+      "$e^{x+y}$"
+     ],
+     "answer": 1,
+     "explanation": "Laplacian is $2-2=0$; the others give nonzero Laplacians.",
+     "sourceRefs": [
+      {
+       "synthesis": "original computation"
+      }
+     ]
+    },
+    {
+     "q": "$\\nabla\\cdot\\mathbf{B}=0$ expresses:",
+     "options": [
+      "Faraday induction",
+      "charge conservation",
+      "no magnetic monopoles",
+      "Ampère circuital law"
+     ],
+     "answer": 2,
+     "explanation": "Magnetic flux through any closed surface is zero.",
+     "sourceRefs": [
+      {
+       "synthesis": "standard statement synthesis"
+      }
+     ]
+    },
+    {
+     "q": "Divergence of $\\mathbf{v}=(2x,-2y,0)$ is:",
+     "options": [
+      "$4$",
+      "$2$",
+      "$-4$",
+      "$0$"
+     ],
+     "answer": 3,
+     "explanation": "$2+(-2)=0$: incompressible strain flow.",
+     "sourceRefs": [
+      {
+       "synthesis": "original computation"
+      }
+     ]
+    },
+    {
+     "q": "Point-charge flux is radius-independent because field strength decays like:",
+     "options": [
+      "$1/R^2$ while area grows like $R^2$",
+      "$1/R$ while area grows like $R$",
+      "$1/R^3$ while area grows like $R^3$",
+      "a constant while area is constant"
+     ],
+     "answer": 0,
+     "explanation": "Inverse-square decay exactly cancels area growth.",
+     "sourceRefs": [
+      {
+       "synthesis": "direct computation"
+      }
+     ]
+    },
+    {
+     "q": "Finite-volume methods are built on which form of conservation laws?",
+     "options": [
+      "differential pointwise form",
+      "integral flux-balance form",
+      "potential function form",
+      "spectral transform form"
+     ],
+     "answer": 1,
+     "explanation": "Cells balance shared numerical face fluxes, enforcing discrete conservation exactly; the numerical fluxes still approximate the physical ones.",
+     "sourceRefs": [
+      {
+       "synthesis": "numerical methods synthesis"
+      }
+     ]
+    },
+    {
+     "q": "A charging capacitor has no conduction current in the gap, yet $\\mathbf{B}$ circulates around the gap. Which term accounts for this?",
+     "options": [
+      "$\\nabla\\cdot\\mathbf{B}=0$",
+      "$-\\partial\\mathbf{B}/\\partial t$ in Faraday's law",
+      "$\\rho/\\varepsilon_0$ in Gauss's law",
+      "$\\mu_0\\varepsilon_0\\,\\partial\\mathbf{E}/\\partial t$ in the Ampère–Maxwell law"
+     ],
+     "answer": 3,
+     "explanation": "The displacement-current term $\\mu_0\\varepsilon_0\\,\\partial\\mathbf{E}/\\partial t$: the changing electric field in the gap produces circulation of $\\mathbf{B}$ just as a conduction current would.",
+     "sourceRefs": [
+      {
+       "synthesis": "standard statement synthesis"
+      }
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kind": "computation",
+     "prompt": "For $\\mathbf{v}=(x^2-y^2,\\ -2xy,\\ 0)$, compute divergence and vorticity and classify the flow.",
+     "rubric": [
+      "Divergence computed",
+      "Vorticity computed",
+      "Incompressible and irrotational conclusion"
+     ],
+     "solution": "Divergence is $2x-2x=0$. Vorticity $z$-component is $-2y-(-2y)=0$, and other components vanish. The flow is incompressible and irrotational, with velocity potential $\\tfrac13x^3-xy^2$.",
+     "sourceRefs": [
+      {
+       "synthesis": "original exercise"
+      }
+     ]
+    },
+    {
+     "kind": "proof",
+     "prompt": "Derive the continuity equation from integral mass conservation for smooth density and velocity fields, naming the theorem used.",
+     "rubric": [
+      "Integral balance stated for arbitrary region",
+      "Divergence theorem applied",
+      "Pointwise conclusion justified"
+     ],
+     "solution": "For any fixed region with suitably regular boundary, $\\frac{d}{dt}\\iiint\\rho\\,dV=-\\iint\\rho\\mathbf{v}\\cdot\\mathbf{n}\\,dS$. By the divergence theorem the right side is $-\\iiint\\nabla\\cdot(\\rho\\mathbf{v})\\,dV$. Since the fixed region is arbitrary and the integrands are continuous (smooth fields, purely advective flux), $\\rho_t+\\nabla\\cdot(\\rho\\mathbf{v})=0$ pointwise.",
+     "sourceRefs": [
+      {
+       "source": "mit-18-02sc",
+       "locator": "Unit 4, applications to physics"
+      }
+     ]
+    },
+    {
+     "kind": "computation",
+     "prompt": "Verify $u=e^x\\sin y$ is harmonic and state what steady-temperature conclusion follows.",
+     "rubric": [
+      "Second partials computed",
+      "Laplacian shown zero",
+      "Harmonic interpretation stated"
+     ],
+     "solution": "$u_{xx}=e^x\\sin y$ and $u_{yy}=-e^x\\sin y$, so $\\nabla^2u=0$. Thus $u$ is a possible steady temperature distribution with no internal heat sources, given matching boundary values.",
+     "sourceRefs": [
+      {
+       "synthesis": "original exercise"
+      }
+     ]
+    }
+   ],
+   "codeNote": "Python with SymPy verifies the divergence and Laplacian computations in the worked examples.",
+   "lecture": {
+    "shortOutline": [
+     "Two dialects of physical law",
+     "Continuity and incompressibility",
+     "Vorticity",
+     "Heat and Laplace equation",
+     "Maxwell equations",
+     "Singularities and interfaces"
+    ],
+    "deepOutline": [
+     "Integral versus differential laws",
+     "Mass conservation derivation",
+     "Incompressible condition",
+     "Vorticity and irrotational flow",
+     "Strain flow example",
+     "Heat equation and its steady state",
+     "Harmonic functions",
+     "Gauss laws",
+     "Faraday and Ampère-Maxwell",
+     "Point charge flux",
+     "Interfaces and singularities",
+     "Numerical formulations",
+     "Capstone summary"
+    ]
+   }
+  }
+ ]
+}
