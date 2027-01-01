@@ -390,6 +390,14 @@ export type ExerciseServer = DsaExerciseServer
  * the SSR chunk of the single Worker bundle on top of the server
  * copy (Dec 31, 2026 bundle-size fix).
  */
+/** Leadership Reference tab entry: one framework checklist per unit. */
+export interface LeadershipReferenceEntry {
+  /** The unit's core framework in one line. */
+  framework: string
+  /** Checklist a practitioner can run against real work. */
+  checks: string[]
+}
+
 export interface SectionContentProps {
   units: StudyUnit[]
   cards: Flashcard[]

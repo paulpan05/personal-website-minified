@@ -39,7 +39,8 @@
     "writing:gates": "node scripts/writing-gates.mjs",
     "writing:meta": "node scripts/generate-writing-meta.mjs",
     "apologetics:gates": "node scripts/apologetics-gates.mjs",
-    "apologetics:meta": "node scripts/generate-apologetics-meta.mjs"
+    "apologetics:meta": "node scripts/generate-apologetics-meta.mjs",
+    "study:content": "node scripts/generate-study-content.mjs"
   },
   "dependencies": {
     "@amap/amap-jsapi-loader": "^1.0.1",

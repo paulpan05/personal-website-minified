@@ -1,7 +1,7 @@
 import { NextResponse } from 'next/server'
 
 /**
- * Externalized section corpora (physics, biology, geography, history, art, literature, earth-astronomy, faithtech, math, economics, etch, writing, apologetics) ship as static assets
+ * Externalized section corpora (physics, biology, geography, history, art, literature, earth-astronomy, faithtech, math, economics, etch, writing, apologetics, study) ship as static assets
  * and are loaded server-side through the ASSETS binding (see
  * src/lib/content-store.ts). This matcher is scoped to those
  * content prefixes so the raw corpus JSON is never served
@@ -27,5 +27,6 @@ export const config = {
     '/etch-content/:path*',
     '/writing-content/:path*',
     '/apologetics-content/:path*',
+    '/study-content/:path*',
   ],
 }

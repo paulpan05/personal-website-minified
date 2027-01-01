@@ -10,12 +10,9 @@
  * evidence); the unit Learn view remains the sourced version.
  */
 
-export interface LeadershipReferenceEntry {
-  /** The unit's core framework in one line. */
-  framework: string
-  /** Checklist a practitioner can run against real work. */
-  checks: string[]
-}
+import type { LeadershipReferenceEntry } from '@/lib/study/types'
+
+export type { LeadershipReferenceEntry }
 
 export const LEADERSHIP_REFERENCE: Record<string, LeadershipReferenceEntry> =
   {

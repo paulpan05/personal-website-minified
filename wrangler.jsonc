@@ -66,7 +66,7 @@
 	"assets": {
 		"binding": "ASSETS",
 		"directory": ".open-next/assets",
-		// Externalized section corpora (physics, biology, geography, history, art, literature, earth-astronomy, faithtech, math, economics, etch, writing, apologetics) ship as
+		// Externalized section corpora (physics, biology, geography, history, art, literature, earth-astronomy, faithtech, math, economics, etch, writing, apologetics, study) ship as
 		// static assets and are loaded server-side via the ASSETS
 		// binding (keeping them out of the Worker bundle); run
 		// the Worker first so the raw JSON is never served
@@ -85,7 +85,8 @@
 			"/economics-content/*",
 			"/etch-content/*",
 			"/writing-content/*",
-			"/apologetics-content/*"
+			"/apologetics-content/*",
+			"/study-content/*"
 		],
 		// Required by OpenNext when run_worker_first is set;
 		// public files serve at their exact path only.
