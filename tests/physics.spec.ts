@@ -198,7 +198,14 @@ test("hub renders derived counts, sections, plan toggle", async ({ page }) => {
 	await expect(
 		page.getByRole("link", { name: new RegExp(firstSection.title) }).first(),
 	).toBeVisible();
+	// Plan toggle is the shared sf-pill control set.
+	await expect(
+		page.getByRole("button", { name: "Normal plan" }),
+	).toHaveClass(/sf-pill-active/);
 	await page.getByRole("button", { name: "Accelerated plan" }).click();
+	await expect(
+		page.getByRole("button", { name: "Accelerated plan" }),
+	).toHaveClass(/sf-pill-active/);
 	await expect(
 		page.getByText(`of ${totals.acceleratedUnits} units done`),
 	).toBeVisible();
@@ -243,14 +250,26 @@ test("cards reveal and grade persists locally", async ({ page }) => {
 
 test("quiz feedback and recorded score", async ({ page }) => {
 	await page.goto(`${ORIGIN}${unitPath}/quiz`);
-	const items = page.locator(".physics-quiz-item");
-	await expect(items).toHaveCount(firstUnit.quiz.length);
+	// Shared QuizPanel: one shuffled question at a time.
+	await expect(page.getByText(/Question 1 of/)).toBeVisible();
 	for (let i = 0; i < firstUnit.quiz.length; i++) {
-		await items.nth(i).locator(".physics-quiz-options button").first().click();
+		await page.locator(".sf-quiz-option:not([disabled])").first().click();
+		await expect(page.locator(".sf-feedback")).toBeVisible();
+		await page
+			.getByRole("button", { name: /Next question|Finish quiz/ })
+			.click();
 	}
-	await expect(page.getByText("Correct.").or(page.getByText(/Not quite/)).first()).toBeVisible();
-	await page.getByRole("button", { name: "Finish and record score" }).click();
-	await expect(page.getByText(/Score \d+\//)).toBeVisible();
+	await expect(
+		page.getByText(new RegExp(`Score: \\d+ of ${firstUnit.quiz.length}`)),
+	).toBeVisible();
+	// Finished actions keep the unit routes.
+	await expect(page.getByRole("button", { name: "Retake quiz" })).toBeVisible();
+	await expect(page.getByRole("link", { name: "Practice" })).toBeVisible();
+	await expect(page.getByRole("link", { name: "Back to unit" })).toBeVisible();
+	const stored = await page.evaluate(() =>
+		window.localStorage.getItem("study:local-progress:physics"),
+	);
+	expect(stored).toContain("quizAttempts");
 });
 
 test("practice detail reveals solution, rubric save persists", async ({
@@ -262,15 +281,28 @@ test("practice detail reveals solution, rubric save persists", async ({
 		page.getByRole("link", { name: firstUnit.practice[0].title }),
 	).toBeVisible();
 	await page.goto(`${ORIGIN}${unitPath}/practice/${itemId}`);
-	await page.getByLabel("Your answer").fill("My worked answer.");
+	// Shared rubric engine: write, self-judge, then compare.
+	await page.getByLabel(/Your answer/).fill("My worked answer.");
 	await page
-		.getByRole("button", { name: "Reveal solution and rubric" })
+		.getByRole("button", { name: "Reveal rubric to self-judge" })
 		.click();
-	await expect(page.getByRole("heading", { name: "Model solution" })).toBeVisible();
-	const boxes = page.locator(".physics-rubric input[type=checkbox]");
+	const boxes = page.locator(".study-rubric-criterion input[type=checkbox]");
+	await expect(boxes).toHaveCount(
+		physicsRubricCriteria(firstUnit.practice[0].rubric).length,
+	);
 	await boxes.first().check();
-	await page.getByRole("button", { name: "Save attempt" }).click();
-	await expect(page.getByText("Attempt saved.")).toBeVisible();
+	await page
+		.getByRole("button", { name: "Reveal model answers to compare" })
+		.click();
+	await expect(page.getByText(/Model answer — Your answer/)).toBeVisible();
+	await page
+		.getByRole("button", { name: /Save judged attempt|Save as new attempt/ })
+		.click();
+	await expect(page.getByText(/Attempt saved/)).toBeVisible();
+	const stored = await page.evaluate(() =>
+		window.localStorage.getItem("study:local-progress:physics"),
+	);
+	expect(stored).toContain(itemId);
 });
 
 test("code exercise self-check when present", async ({ page }) => {

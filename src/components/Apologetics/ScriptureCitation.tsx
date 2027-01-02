@@ -104,7 +104,7 @@ function BsbRef({ locator }: { locator: string }) {
               {refs.length > INITIAL_VERSES && (
                 <button
                   type="button"
-                  className="apologetics-bsb-more"
+                  className="sf-pill"
                   aria-expanded={showAll}
                   onClick={() => setShowAll((value) => !value)}
                 >
