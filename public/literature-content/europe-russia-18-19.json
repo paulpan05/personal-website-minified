@@ -2015,7 +2015,7 @@
     "sixtySeconds": "Radcliffe's heroine must decide which terrors are real; Austen's must decide which judgments are. Both are trained, by plot, in reading signs under pressure. Property decides the stakes in each world."
    },
    "primary": {
-    "work": "Ann Radcliffe, The Mysteries of Udolpho (Emily at Udolpho and the explained terrors of the final volume); Jane Austen, Pride and Prejudice (complete) and Northanger Abbey, chapters 5 and 20-24",
+    "work": "Ann Radcliffe, The Mysteries of Udolpho, vol. II, chapters V-VI (arrival at Udolpho and the veiled picture) and vol. IV, chapters XIV and XVII (the explained terrors: Ludovico's disappearance and the history of Laurentini, including the black veil); Jane Austen, Pride and Prejudice (complete) and Northanger Abbey, chapters 5 and 20-24",
     "edition": "Public-domain texts via Project Gutenberg (Radcliffe, Northanger Abbey) and Standard Ebooks (Pride and Prejudice)",
     "translator": null,
     "rights": "public-domain",
@@ -2023,7 +2023,7 @@
      "text": "It is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife.",
      "attribution": "Jane Austen, Pride and Prejudice (1813), opening"
     },
-    "readingNote": "Read the excerpt and ask whose truth it is, then Pride and Prejudice complete, with the Udolpho chapters named in the work list and Northanger Abbey chapters 5 and 20-24. All are public domain and openly available at Standard Ebooks and Project Gutenberg."
+    "readingNote": "Read the excerpt and ask whose truth it is, then Pride and Prejudice complete, with Udolpho vol. II, chapters V-VI and vol. IV, chapters XIV and XVII (chapter numbering restarts in each volume) and Northanger Abbey chapters 5 and 20-24. All are public domain and openly available at Standard Ebooks and Project Gutenberg."
    },
    "sections": [
     {
@@ -2082,11 +2082,11 @@
        ]
       },
       {
-       "text": "Radcliffe delays explanation of terrors so Emily's perception, not only the villain, becomes the subject.",
+       "text": "Radcliffe delays explanation of terrors — the veiled picture Emily sees in vol. II, chapter VI is not explained until vol. IV, chapter XVII — so Emily's perception, not only the villain, becomes the subject.",
        "sourceRefs": [
         {
          "sourceId": "radcliffe-austen-texts",
-         "locator": "The Mysteries of Udolpho, Emily at Udolpho and the explained terrors of the final volume"
+         "locator": "The Mysteries of Udolpho, vol. II, chs. V-VI, and vol. IV, chs. XIV and XVII"
         }
        ]
       }
@@ -2106,11 +2106,11 @@
        ]
       },
       {
-       "text": "Gothic explained supernatural (Radcliffe) restores rational causes while preserving the experience of terror.",
+       "text": "Gothic explained supernatural (Radcliffe) restores rational causes — in vol. IV, chapters XIV and XVII for the terrors set up earlier — while preserving the experience of terror.",
        "sourceRefs": [
         {
          "sourceId": "radcliffe-austen-texts",
-         "locator": "The Mysteries of Udolpho, Emily at Udolpho and the explained terrors of the final volume"
+         "locator": "The Mysteries of Udolpho, vol. II, chs. V-VI, and vol. IV, chs. XIV and XVII"
         }
        ]
       },
@@ -2176,7 +2176,7 @@
        ]
       },
       {
-       "text": "Reading only the Udolpho chapters named here loses Radcliffe's slow landscape sublime, central to her heroine's formation.",
+       "text": "Reading only Udolpho vol. II, chapters V-VI and vol. IV, chapters XIV and XVII loses Radcliffe's slow landscape sublime, central to her heroine's formation.",
        "sourceRefs": [
         {
          "sourceId": "cambridge-gothic-fiction",
@@ -2475,13 +2475,13 @@
     ],
     "modelAnswer": {
      "claim": "Castle and drawing room police through different instruments — locked doors versus visits and entailment — but both make a woman's reading of signs a survival skill. Resistance in each case is accurate perception joined to refusal.",
-     "evidence": "Emily in Udolpho must distinguish real threat from staged terror while dependent on Montoni's household; Elizabeth must distinguish Darcy's pride from Wickham's charm while her family's security depends on marriage. Austen's free indirect voice lets readers share and correct her errors.",
+     "evidence": "Emily in Udolpho (vol. II, chapters V-VI) must distinguish real threat from staged terror while dependent on Montoni's household, with the veiled picture unexplained until vol. IV, chapter XVII; Elizabeth must distinguish Darcy's pride from Wickham's charm while her family's security depends on marriage. Austen's free indirect voice lets readers share and correct her errors.",
      "counter": "A counter-reading notes Austen finally rewards Elizabeth with Pemberley, reconciling critique to property. That limits the rebellion; it does not erase the novel's exposure of what refusal costs women without such luck."
     },
     "sourceRefs": [
      {
       "sourceId": "radcliffe-austen-texts",
-      "locator": "The Mysteries of Udolpho, Emily at Udolpho and the explained terrors of the final volume"
+      "locator": "The Mysteries of Udolpho, vol. II, chs. V-VI, and vol. IV, chs. XIV and XVII"
      },
      {
       "sourceId": "cambridge-jane-austen",

@@ -510,9 +510,9 @@
    "entry": {
     "invitation": "A jealous husband writes his memoirs to prove his wife betrayed him, and convicts himself instead.",
     "whyItMatters": "Nineteenth-century Latin American nations proclaimed liberty and progress while slavery and patronage ran daily life. Machado de Assis, writing in Brazil, made that contradiction into a narrative method: a polished narrator whose own story keeps undermining him.",
-    "shortAnswer": "Domingo Faustino Sarmiento's Facundo (1845) tried to explain Argentina through a struggle between civilisation, associated with cities and Europe, and barbarism, associated with the pampas and the dictator Rosas. It is a nation-building argument, brilliant and prejudiced at once. Half a century later in Brazil, Machado de Assis wrote Dom Casmurro (1899), narrated by Bento Santiago, who suspects his wife Capitu of adultery with his friend Escobar. Brazil had abolished slavery only in 1888 and become a republic in 1889, while elites still traded favours and quoted liberal ideas. Machado's irony lives in that gap. Bento tells his story in short, digressive chapters, addresses the reader directly, and selects evidence like a lawyer. Whether Capitu betrayed him is never proved. What the novel proves is how a privileged man can turn suspicion into a life sentence for everyone around him.",
+    "shortAnswer": "Domingo Faustino Sarmiento's Facundo (1845), a biography of the caudillo Juan Facundo Quiroga written against the dictator Juan Manuel de Rosas, tried to explain Argentina through a struggle between civilisation, associated with cities and Europe, and barbarism, associated with the pampas, Quiroga, and Rosas. It is a nation-building argument, brilliant and prejudiced at once. Half a century later in Brazil, Machado de Assis wrote Dom Casmurro (1899), narrated by Bento Santiago, who suspects his wife Capitu of adultery with his friend Escobar. Brazil had abolished slavery only in 1888 and become a republic in 1889, while elites still traded favours and quoted liberal ideas. Machado's irony lives in that gap. Bento tells his story in short, digressive chapters, addresses the reader directly, and selects evidence like a lawyer. Whether Capitu betrayed him is never proved. What the novel proves is how a privileged man can turn suspicion into a life sentence for everyone around him.",
     "canSay": [
-     "Sarmiento's civilisation-versus-barbarism scheme shaped nation-building thought and carried racial and geographic prejudices.",
+     "Sarmiento's civilisation-versus-barbarism scheme, argued through Quiroga's life against Rosas, shaped nation-building thought and carried racial and geographic prejudices.",
      "Dom Casmurro never settles Capitu's guilt; it settles our view of Bento's narration.",
      "Machado's irony targets a society quoting liberal ideals while practising slavery's aftermath and clientelism."
     ],
@@ -539,26 +539,26 @@
        "text": "Brazil kept slavery until 1888, later than its Spanish American neighbours, and Machado, a writer of African descent who rose through journalism and the civil service, wrote from inside the elite society he anatomised.",
        "sourceRefs": [
         {
-         "sourceId": "s3",
-         "locator": "nineteenth-century discussion of Brazil, slavery, and Machado's milieu"
+         "sourceId": "s5",
+         "locator": "vol. 3, ch. 7, 'The Brazilian novel from 1850 to 1900' (David T. Haberly), on Machado's Brazil"
         }
        ]
       },
       {
-       "text": "Roberto Schwarz argues Brazilian elites imported European liberal ideas that clashed with slavery and favour-trading, producing a distinctive irony Machado turned into form.",
+       "text": "Roberto Schwarz argues Brazilian elites imported European liberal ideas that clashed with slavery and favour-trading — his 'misplaced ideas' — producing a distinctive irony Machado turned into form.",
        "sourceRefs": [
         {
-         "sourceId": "s2",
-         "locator": "introduction, on liberal ideas out of place, slavery, and favour"
+         "sourceId": "s6",
+         "locator": "ch. 2, 'Misplaced Ideas: Literature and Society in Late-Nineteenth-Century Brazil'"
         }
        ]
       },
       {
-       "text": "Sarmiento wrote Facundo from exile against Rosas, mixing biography, geography, and polemic to argue Argentina's future lay with European immigration and cities.",
+       "text": "Sarmiento wrote Facundo from exile in Chile: a biography of Juan Facundo Quiroga used as a polemic against Rosas, mixing geography and history to argue Argentina's future lay with European immigration and cities.",
        "sourceRefs": [
         {
          "sourceId": "s3",
-         "locator": "nineteenth-century discussion of Sarmiento, Facundo, and Argentine nation formation"
+         "locator": "vol. 1, ch. 16, 'The essay in Spanish South America: 1800 to Modernismo', on Sarmiento and Facundo"
         }
        ]
       }
@@ -573,16 +573,16 @@
        "sourceRefs": [
         {
          "sourceId": "prim",
-         "locator": "Dom Casmurro, Bento's narration (undertow-eyes, Escobar's funeral, and Ezequiel passages)"
+         "locator": "Dom Casmurro, undertow-eyes passage; ch. 123, Escobar's funeral; chs. 131-132, Ezequiel's resemblance"
         }
        ]
       },
       {
-       "text": "Scenes Bento offers as proof — a glance at Escobar's corpse, the son Ezequiel's resemblance — are narrated years later by a man who has already decided the verdict.",
+       "text": "Scenes Bento offers as proof are filtered through his later narration: Capitu's fixed gaze at Escobar's corpse (ch. 123), and Ezequiel's resemblance to Escobar — a likeness Capitu herself first remarks on, in Bento's report, in ch. 131, before Bento expands it into an accusation in ch. 132.",
        "sourceRefs": [
         {
          "sourceId": "prim",
-         "locator": "Dom Casmurro, Bento's narration (undertow-eyes, Escobar's funeral, and Ezequiel passages)"
+         "locator": "Dom Casmurro, undertow-eyes passage; ch. 123, Escobar's funeral; chs. 131-132, Ezequiel's resemblance"
         }
        ]
       },
@@ -591,7 +591,7 @@
        "sourceRefs": [
         {
          "sourceId": "prim",
-         "locator": "Dom Casmurro, Bento's narration (undertow-eyes, Escobar's funeral, and Ezequiel passages)"
+         "locator": "Dom Casmurro, undertow-eyes passage; ch. 123, Escobar's funeral; chs. 131-132, Ezequiel's resemblance"
         }
        ]
       }
@@ -606,7 +606,7 @@
        "sourceRefs": [
         {
          "sourceId": "prim",
-         "locator": "Dom Casmurro, Bento's narration (undertow-eyes, Escobar's funeral, and Ezequiel passages)"
+         "locator": "Dom Casmurro, undertow-eyes passage; ch. 123, Escobar's funeral; chs. 131-132, Ezequiel's resemblance"
         }
        ]
       },
@@ -615,16 +615,20 @@
        "sourceRefs": [
         {
          "sourceId": "prim",
-         "locator": "Dom Casmurro, Bento's narration (undertow-eyes, Escobar's funeral, and Ezequiel passages)"
+         "locator": "Dom Casmurro, undertow-eyes passage; ch. 123, Escobar's funeral; chs. 131-132, Ezequiel's resemblance"
         }
        ]
       },
       {
-       "text": "Facundo's opening chapters mix essay and physical geography to argue a national diagnosis; the biography of Rosas and the polemic develop that hybrid form later in the book, beyond the assigned chapters.",
+       "text": "Facundo's opening chapters mix essay and physical geography to argue a national diagnosis; the biography of Juan Facundo Quiroga (chs. 5-14) and the polemic against Rosas, its political target, develop that hybrid form later in the book, beyond the assigned chapters.",
        "sourceRefs": [
         {
          "sourceId": "prim",
-         "locator": "Facundo, chapters 1–2"
+         "locator": "Facundo, chapters 1-2 (assigned)"
+        },
+        {
+         "sourceId": "s3",
+         "locator": "vol. 1, ch. 16, 'The essay in Spanish South America: 1800 to Modernismo', on Facundo's structure and target"
         }
        ]
       }
@@ -644,20 +648,28 @@
        ]
       },
       {
-       "text": "Schwarz reads the same irony socially, as the form taken by liberal ideas in a slaveholding, clientelist order — ideas, in his phrase, out of place.",
+       "text": "Schwarz reads the same irony socially, as the form taken by liberal ideas in a slaveholding, clientelist order — 'misplaced ideas', the phrase of his earlier essay collected in Misplaced Ideas; his later A Master on the Periphery of Capitalism develops the argument chiefly through The Posthumous Memoirs of Brás Cubas, not Dom Casmurro.",
        "sourceRefs": [
         {
+         "sourceId": "s6",
+         "locator": "ch. 2, 'Misplaced Ideas: Literature and Society in Late-Nineteenth-Century Brazil'"
+        },
+        {
          "sourceId": "s2",
-         "locator": "introduction, on liberal ideas out of place, slavery, and favour"
+         "locator": "introduction and ch. 1, 'Initial Observations', on Brás Cubas (1880) as the book's central text"
         }
        ]
       },
       {
-       "text": "The Cambridge History of Latin American Literature, volume 1, sets both writers among nineteenth-century projects of nation formation across the region.",
+       "text": "The Cambridge History of Latin American Literature treats the two writers in different volumes: Spanish America, including Sarmiento, in volume 1 (Discovery to Modernism), and Brazilian literature, including Machado, in volume 3 (Brazilian Literature) — a division that itself maps how nation formation was organised by language and state.",
        "sourceRefs": [
         {
          "sourceId": "s3",
-         "locator": "nineteenth-century discussion of nation formation in Brazil and Argentina"
+         "locator": "vol. 1, ch. 16, 'The essay in Spanish South America: 1800 to Modernismo'"
+        },
+        {
+         "sourceId": "s5",
+         "locator": "vol. 3, ch. 7, 'The Brazilian novel from 1850 to 1900', and ch. 16, 'The essay: architects of Brazilian national identity' (Thomas E. Skidmore)"
         }
        ]
       }
@@ -680,8 +692,12 @@
        "text": "Schwarz's social reading and Gledson's narratological one can be combined, but neither alone exhausts the novel's comedy and cruelty.",
        "sourceRefs": [
         {
-         "sourceId": "s2",
-         "locator": "introduction, on liberal ideas out of place, slavery, and favour"
+         "sourceId": "s6",
+         "locator": "ch. 2, 'Misplaced Ideas: Literature and Society in Late-Nineteenth-Century Brazil'"
+        },
+        {
+         "sourceId": "s1",
+         "locator": "introduction, on Machado's deceptive realism"
         }
        ]
       },
@@ -690,7 +706,7 @@
        "sourceRefs": [
         {
          "sourceId": "s3",
-         "locator": "nineteenth-century discussion of Sarmiento, Facundo, and Argentine nation formation"
+         "locator": "vol. 1, ch. 16, 'The essay in Spanish South America: 1800 to Modernismo', on Sarmiento and Facundo"
         }
        ]
       }
@@ -700,11 +716,11 @@
    "diagram": {
     "kind": "compare",
     "title": "Narrator's claims against the scenes",
-    "caption": "Bento prosecutes; the scenes he selects keep testifying for the defence.",
+    "caption": "Bento prosecutes; whether the scenes he selects support or undermine him is exactly what Caldwell and later readers dispute.",
     "items": [
      {
       "label": "Claim: Capitu was always deceitful",
-      "detail": "Scenes show a clever girl negotiating a household that holds all the power."
+      "detail": "The same scenes can be read, as Caldwell read them, as a clever girl negotiating a household that holds all the power — or, as Bento reads them, as early deceit."
      },
      {
       "label": "Claim: Escobar betrayed a lifelong friend",
@@ -712,7 +728,7 @@
      },
      {
       "label": "Claim: Ezequiel resembles Escobar",
-      "detail": "Resemblance is asserted by the jealous father, years after the fact."
+      "detail": "In ch. 131 Capitu herself, as Bento reports her, first remarks on the likeness in Ezequiel's eyes to Escobar; Bento later expands it into proof. The scene still reaches us only through him."
      },
      {
       "label": "Claim: Bento only seeks the truth",
@@ -732,7 +748,7 @@
      "id": "s1",
      "title": "The Deceptive Realism of Machado de Assis",
      "author": "John Gledson",
-     "publisher": "Liverpool University Press (1984)",
+     "publisher": "Francis Cairns, Liverpool (1984)",
      "kind": "academic-book"
     },
     {
@@ -744,7 +760,7 @@
     },
     {
      "id": "s3",
-     "title": "The Cambridge History of Latin American Literature, vol. 1",
+     "title": "The Cambridge History of Latin American Literature, vol. 1: Discovery to Modernism",
      "author": "Roberto González Echevarría and Enrique Pupo-Walker, eds.",
      "publisher": "Cambridge University Press (1996)",
      "kind": "academic-book"
@@ -754,6 +770,20 @@
      "title": "The Brazilian Othello of Machado de Assis",
      "author": "Helen Caldwell",
      "publisher": "University of California Press (1960)",
+     "kind": "academic-book"
+    },
+    {
+     "id": "s5",
+     "title": "The Cambridge History of Latin American Literature, vol. 3: Brazilian Literature; Bibliographies",
+     "author": "Roberto González Echevarría and Enrique Pupo-Walker, eds.",
+     "publisher": "Cambridge University Press (1996)",
+     "kind": "academic-book"
+    },
+    {
+     "id": "s6",
+     "title": "Misplaced Ideas: Essays on Brazilian Culture",
+     "author": "Roberto Schwarz, ed. John Gledson",
+     "publisher": "Verso (1992)",
      "kind": "academic-book"
     }
    ],
@@ -765,29 +795,29 @@
      "sourceRefs": [
       {
        "sourceId": "prim",
-       "locator": "Dom Casmurro, Bento's narration (undertow-eyes, Escobar's funeral, and Ezequiel passages)"
+       "locator": "Dom Casmurro, undertow-eyes passage; ch. 123, Escobar's funeral; chs. 131-132, Ezequiel's resemblance"
       }
      ]
     },
     {
      "id": "LA2-C2",
-     "front": "What is Schwarz's 'ideas out of place'?",
+     "front": "What are Schwarz's 'misplaced ideas'?",
      "back": "European liberal ideas imported into slaveholding, clientelist Brazil, where they clash with practice and generate Machado's irony.",
      "sourceRefs": [
       {
-       "sourceId": "s2",
-       "locator": "introduction, on liberal ideas out of place, slavery, and favour"
+       "sourceId": "s6",
+       "locator": "ch. 2, 'Misplaced Ideas: Literature and Society in Late-Nineteenth-Century Brazil'"
       }
      ]
     },
     {
      "id": "LA2-C3",
      "front": "What opposition structures Facundo?",
-     "back": "Civilisation (cities, Europe, education) against barbarism (pampas, Rosas, gaucho violence), as Sarmiento argues it.",
+     "back": "Civilisation (cities, Europe, education) against barbarism (pampas, gaucho violence), as Sarmiento argues it through the life of Juan Facundo Quiroga, aimed politically at Rosas.",
      "sourceRefs": [
       {
        "sourceId": "s3",
-       "locator": "nineteenth-century discussion of Sarmiento, Facundo, and Argentine nation formation"
+       "locator": "vol. 1, ch. 16, 'The essay in Spanish South America: 1800 to Modernismo', on Sarmiento and Facundo"
       }
      ]
     },
@@ -797,8 +827,8 @@
      "back": "Abolition in 1888; the republic followed in 1889, a decade before Dom Casmurro.",
      "sourceRefs": [
       {
-       "sourceId": "s3",
-       "locator": "nineteenth-century discussion of nation formation in Brazil and Argentina"
+       "sourceId": "s5",
+       "locator": "vol. 3, ch. 7, 'The Brazilian novel from 1850 to 1900' (David T. Haberly)"
       }
      ]
     },
@@ -809,7 +839,7 @@
      "sourceRefs": [
       {
        "sourceId": "prim",
-       "locator": "Dom Casmurro, Bento's narration (undertow-eyes, Escobar's funeral, and Ezequiel passages)"
+       "locator": "Dom Casmurro, undertow-eyes passage; ch. 123, Escobar's funeral; chs. 131-132, Ezequiel's resemblance"
       }
      ]
     },
@@ -820,7 +850,7 @@
      "sourceRefs": [
       {
        "sourceId": "prim",
-       "locator": "Dom Casmurro, Bento's narration (undertow-eyes, Escobar's funeral, and Ezequiel passages)"
+       "locator": "Dom Casmurro, undertow-eyes passage; ch. 123, Escobar's funeral; chs. 131-132, Ezequiel's resemblance"
       }
      ]
     }
@@ -840,7 +870,7 @@
      "sourceRefs": [
       {
        "sourceId": "prim",
-       "locator": "Dom Casmurro, Bento's narration (undertow-eyes, Escobar's funeral, and Ezequiel passages)"
+       "locator": "Dom Casmurro, undertow-eyes passage; ch. 123, Escobar's funeral; chs. 131-132, Ezequiel's resemblance"
       }
      ]
     },
@@ -858,7 +888,7 @@
      "sourceRefs": [
       {
        "sourceId": "prim",
-       "locator": "Dom Casmurro, Bento's narration (undertow-eyes, Escobar's funeral, and Ezequiel passages)"
+       "locator": "Dom Casmurro, undertow-eyes passage; ch. 123, Escobar's funeral; chs. 131-132, Ezequiel's resemblance"
       }
      ]
     },
@@ -875,8 +905,8 @@
      "explanation": "For Schwarz the irony is the form of that social contradiction.",
      "sourceRefs": [
       {
-       "sourceId": "s2",
-       "locator": "introduction, on liberal ideas out of place, slavery, and favour"
+       "sourceId": "s6",
+       "locator": "ch. 2, 'Misplaced Ideas: Literature and Society in Late-Nineteenth-Century Brazil'"
       }
      ]
     },
@@ -890,11 +920,11 @@
       "Restoring the Spanish colonial viceroyalty"
      ],
      "correct": 2,
-     "explanation": "His civilisation programme favours cities, immigration, and schooling over Rosas's order.",
+     "explanation": "His civilisation programme favours cities, immigration, and schooling over the order of Rosas, the book's political target; its biographical subject is Quiroga.",
      "sourceRefs": [
       {
        "sourceId": "s3",
-       "locator": "nineteenth-century discussion of Sarmiento, Facundo, and Argentine nation formation"
+       "locator": "vol. 1, ch. 16, 'The essay in Spanish South America: 1800 to Modernismo', on Sarmiento and Facundo"
       }
      ]
     },
@@ -929,8 +959,8 @@
      "explanation": "Abolition came in 1888 and the republic in 1889.",
      "sourceRefs": [
       {
-       "sourceId": "s3",
-       "locator": "nineteenth-century discussion of nation formation in Brazil and Argentina"
+       "sourceId": "s5",
+       "locator": "vol. 3, ch. 7, 'The Brazilian novel from 1850 to 1900' (David T. Haberly)"
       }
      ]
     }
@@ -978,17 +1008,21 @@
     ],
     "modelAnswer": {
      "claim": "Bento is reliable about his feelings and unreliable about Capitu: his evidence is retrospective, selected, and interpreted by a verdict reached before the trial begins.",
-     "evidence": "Two scenes Bento offers as evidence: first, his ‘undertow eyes’ account of Capitu, which converts a girl's intelligence into sexual danger; second, his assertion that Ezequiel resembles Escobar, made by the one man who needs it true. One scene he seems not to understand: Capitu negotiating Dona Glória's household and the seminary vow, where a dependent makes room to live and Bento narrates her competence as further grounds for suspicion.",
-     "counter": "A counter-reading notes Machado never proves innocence either, and some scenes are genuinely ambiguous. That ambiguity is the design: the reader who convicts Capitu repeats Bento's act, which is Schwarz's point about a society practising domination while speaking of fairness."
+     "evidence": "Two scenes Bento offers as evidence: first, his ‘undertow eyes’ account of Capitu, which converts a girl's intelligence into sexual danger; second, Ezequiel's resemblance to Escobar — a likeness Capitu herself first remarks on in ch. 131, as Bento reports it, and which Bento then expands in ch. 132 into the proof he needs. That sequence matters: the observation is not simply invented by the jealous father, but its conversion into a verdict is his work, and the whole scene still reaches us through his narration. One scene he seems not to understand: Capitu negotiating Dona Glória's household and the seminary vow, where a dependent makes room to live and Bento narrates her competence as further grounds for suspicion.",
+     "counter": "A counter-reading, following Helen Caldwell's 1960 case for Capitu's innocence, notes Machado never proves guilt; the opposite caution is that he never proves innocence either, and some scenes are genuinely ambiguous. That ambiguity is the design: the reader who convicts Capitu repeats Bento's act, which is Schwarz's point about a society practising domination while speaking of fairness."
     },
     "sourceRefs": [
      {
       "sourceId": "prim",
-      "locator": "Dom Casmurro, Bento's narration (undertow-eyes, Escobar's funeral, and Ezequiel passages)"
+      "locator": "Dom Casmurro, undertow-eyes passage; ch. 123, Escobar's funeral; chs. 131-132, Ezequiel's resemblance"
      },
      {
-      "sourceId": "s2",
-      "locator": "introduction, on liberal ideas out of place, slavery, and favour"
+      "sourceId": "s6",
+      "locator": "ch. 2, 'Misplaced Ideas: Literature and Society in Late-Nineteenth-Century Brazil'"
+     },
+     {
+      "sourceId": "s4",
+      "locator": "on the case for Capitu's innocence (1960)"
      }
     ]
    }

@@ -8,7 +8,7 @@ import type { LitModuleMeta } from './types'
 
 export const LITERATURE_CONTENT_PIN: ContentPin = {
  "surface": "literature",
- "version": "2c940f0513584e3e",
+ "version": "0492a7fc33927c87",
  "counts": {
   "sections": 18,
   "units": 224,
@@ -17,93 +17,93 @@ export const LITERATURE_CONTENT_PIN: ContentPin = {
  },
  "sections": {
   "foundations-of-reading": {
-   "sha256": "e410e613570e21a36d29a8267b8472b439b5dc034872666df2edc79338f0f11f",
-   "bytes": 290675,
+   "sha256": "e31c5247c849736825e0003dbeac6904ebb81a7665659d4ac5dcb0501cf45196",
+   "bytes": 292428,
    "units": 12
   },
   "literary-theory-criticism": {
-   "sha256": "e4da0e3b375456e6377042fb8aacba513648c6f1d1c9ee261f34ca663826b1be",
-   "bytes": 305500,
+   "sha256": "1f86aca7a88697a6e076f0dace731947650ea3f4f6298ea0718f6af1b87987d6",
+   "bytes": 308749,
    "units": 14
   },
   "ancient-worlds": {
-   "sha256": "42a988577c7d55cc13bbb7b7569557dc2233339bf7ea590b02a02a76e892021c",
-   "bytes": 254988,
+   "sha256": "75fabb6ae646f62d7e196520da2d9387271ad910739ca53c9d67ad2d797d9adc",
+   "bytes": 257532,
    "units": 14
   },
   "south-asian": {
-   "sha256": "3e792541a9c653f9a4496484d47ebc8213d05a04b2ff3ff61fa37abecd459932",
-   "bytes": 238527,
+   "sha256": "ca0c23197ebae14a56c37dc415720943eedce9b108fafa5bd44e7ea84defa180",
+   "bytes": 238667,
    "units": 12
   },
   "chinese": {
-   "sha256": "5ef32dc31f849b6615925b8687dd5fa7bf9fc7d4b2ba393a1eca1b781c45899b",
-   "bytes": 261739,
+   "sha256": "14761c426f829228c8862b263fffba9a6a911ae006c2cdec25f0253fa590aa53",
+   "bytes": 262078,
    "units": 14
   },
   "japanese-korean": {
-   "sha256": "70bbd5633b27647bbc951efa8fe5e0c592797e275d5401e71459c41fdf439a7a",
-   "bytes": 231871,
+   "sha256": "af902543ee8bf16b5ec139d255ab17a30c7a7dc8f0facbc36afbecddd78464c3",
+   "bytes": 232479,
    "units": 12
   },
   "persian-arabic-turkish": {
-   "sha256": "2cd462dec8a036ef4c96d8fcc25041057ee85a14ca9a0539febc6242eeb1f849",
-   "bytes": 257847,
+   "sha256": "0ff1fd0b03d2c4a52d5b02ab300993df68a0803add5f6316bc063ef9682ba2d6",
+   "bytes": 258428,
    "units": 12
   },
   "african": {
-   "sha256": "d60d4cfcf5dcde3a9b346438e0af46299d70bfa2cc6b7d73114636790186193c",
-   "bytes": 247852,
+   "sha256": "8d2be873a6e8c1d5c0b3bff51795c3c1bce51b45d82de7317e75572b47eabc76",
+   "bytes": 248449,
    "units": 12
   },
   "indigenous-pacific-oral": {
-   "sha256": "fc85277d69928277fb250b053a97dd943b31e083fb4970abd84f049fea028142",
-   "bytes": 223172,
+   "sha256": "d12444cb89548eba2ef4de554bfcc8cd70ddd3fda18ecb05cfcb54d82de88fd3",
+   "bytes": 225249,
    "units": 10
   },
   "medieval-renaissance-europe": {
-   "sha256": "3979d0c66b9990533664e6a8f096abd8ba61056ee5dde50d84da26468d4f08cc",
-   "bytes": 273257,
+   "sha256": "7f02ee0e0c256bdd30220da95ccd10ad5e8340bd85bb96b9843e93a4dd25e0bd",
+   "bytes": 275059,
    "units": 14
   },
   "europe-russia-18-19": {
-   "sha256": "08b9facffc512d1cfed1c81496b26b61a88cbfd04af123dc6ec60390cd1bf7e2",
-   "bytes": 274725,
+   "sha256": "6f633e54d8babd12bbe9cb3e3b19e6a3c0bcf1567177f6e2b2d21b2c43322af5",
+   "bytes": 275202,
    "units": 14
   },
   "united-states": {
-   "sha256": "03f75dbac3bb1f9dcc53204f36033751e5282066d76917ee698e7df0fdb79ff5",
-   "bytes": 242988,
+   "sha256": "11b54c4959e2cf438dd68551c1e38f4da6481ddab43bdb3ecea7f9990b0949f1",
+   "bytes": 243993,
    "units": 12
   },
   "latin-american-caribbean": {
-   "sha256": "bbd100a0562a4c5702323a6287f8d0bb15bccb5a60ea286145ca11f374879a7c",
-   "bytes": 250066,
+   "sha256": "c8799076370c07bf9cba8008e591e5d1d61aa4805ac43e2001a1bf9887df61e6",
+   "bytes": 253292,
    "units": 12
   },
   "global-modernism": {
-   "sha256": "fd0eab55a5b75732ccef010e1f149e2af5b8e560b5fab46a5f7c787810994f61",
-   "bytes": 237512,
+   "sha256": "65e77d3eef439db14b8118cbcca5319b8b63e449238dded1b7c005320f3ab664",
+   "bytes": 242653,
    "units": 12
   },
   "postcolonial-contemporary": {
-   "sha256": "d92ecf9c2650fab6fe8e339198b23266adf1130edb8578d102eb821aa5b47e4c",
-   "bytes": 299681,
+   "sha256": "55eb86cb047ebc440d477ea5f6d3791bd6ec802212bca4fac9f0e67e133f6a27",
+   "bytes": 304398,
    "units": 14
   },
   "drama-performance": {
-   "sha256": "02fd5bab43e9f5365dee45e4271c5aa985fa6c910bf11971068bb6e7ad285d36",
-   "bytes": 247555,
+   "sha256": "10828c8c9e3780a4b1de3810cc4ec0013b495f60289d0e73f30da1a26988aba0",
+   "bytes": 250442,
    "units": 12
   },
   "poetry-poetics": {
-   "sha256": "18cdd8fb0c0f72261a36f13aae639dd705b5de79f609b83cd42d6c1ded8fc592",
-   "bytes": 245755,
+   "sha256": "c130f2475b0bc861e96d26f75560403af3de324906a1f2e4c9062a99c427c00f",
+   "bytes": 246393,
    "units": 12
   },
   "genre-childrens-graphic": {
-   "sha256": "2066bc4891c49400c1e187af06ff80b348e17aa44e96b22e0e9b3256093fafb2",
-   "bytes": 190520,
+   "sha256": "a81fe976d48e76d99b42a6046cde1de52d33a556eb374063ee4f4e7e17ebb005",
+   "bytes": 191043,
    "units": 10
   }
  }
@@ -1394,7 +1394,7 @@ export const LITERATURE_MODULE_META: LitModuleMeta[] = [
   "code": "PA10",
   "slug": "modern-persian-hedayat-forugh",
   "title": "Modern Persian Literature: Hedayat and Forugh Farrokhzad",
-  "question": "How did modern Persian prose and poetry break with classical forms to register alienation, gender, and a changing Iran — before and after 1953 and 1979?",
+  "question": "How did modern Persian prose and poetry break with classical forms to register alienation, gender, and a changing Iran around the 1953 coup, and how was that pre-1979 writing reread after the 1979 revolution?",
   "hours": 8,
   "accelerated": false,
   "sectionSlug": "persian-arabic-turkish",
@@ -2926,7 +2926,7 @@ export const LITERATURE_MODULE_META: LitModuleMeta[] = [
   "code": "DR1",
   "slug": "greek-tragedy-performance",
   "title": "Greek Tragedy as Performance",
-  "question": "How did festival, chorus, mask, and theatre architecture make tragedy a civic ritual, not just a text? (Cross-ref: ancient-literature section for the plays as literature; here the angle is staging.)",
+  "question": "How did festival, chorus, mask, and theatre architecture shape tragedy in performance — and how far does that make it a civic ritual rather than only a text? (Cross-ref: ancient-literature section for the plays as literature; here the angle is staging.)",
   "hours": 4,
   "accelerated": true,
   "sectionSlug": "drama-performance",

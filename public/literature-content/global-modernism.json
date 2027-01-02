@@ -5612,7 +5612,7 @@
    "entry": {
     "invitation": "Two men wait by a tree for someone who does not come, and theatre is never the same.",
     "whyItMatters": "Beckett tests modernism at its limit: plot, character, and language reduced until voice and waiting remain. Whether that is an ending or a distillation shapes how later writing is read.",
-    "shortAnswer": "Samuel Beckett, an Irish writer who worked in French and English and translated himself, strips drama and fiction to minimal means. In Waiting for Godot, Vladimir and Estragon wait by a tree for Godot, who does not arrive, filling time with routines, arguments, and a boy's message that he will come tomorrow. Endgame confines Hamm, Clov, and Hamm's parents in dustbins to a bare room after some catastrophe. In the novel Molloy, a narrator writing in a room recounts a journey that decays into crawling, while certainty about names, places, and purpose erodes. Comedy and dread share the same lines, so audiences laugh at failure they also recognise. Beckett can be read as modernism ending in exhaustion, or as its purest form: form reduced until only the act of continuing remains.",
+    "shortAnswer": "Samuel Beckett, an Irish writer who worked in French and English and translated himself, strips drama and fiction to minimal means. In Waiting for Godot, Vladimir and Estragon wait by a tree for Godot, who does not arrive, filling time with routines and arguments; later in Act 1, beyond the assigned excerpt, a boy brings the message that Godot will come tomorrow. Endgame confines Hamm, Clov, and Hamm's parents in dustbins to a bare room after some catastrophe. In the novel Molloy, a narrator writing in a room recounts a journey that decays into crawling, while certainty about names, places, and purpose erodes. Comedy and dread share the same lines, so audiences laugh at failure they also recognise. Critics divide over the result: Peter Boxall notes Beckett is widely regarded as 'the last modernist', in whose work modernism's principles were finally exhausted, yet traces his continuing legacy for later writers; Anthony Cronin's biography likewise calls him The Last Modernist. This module's question is whether that exhaustion is modernism's end, or a distillation of it — form reduced until only the act of continuing remains.",
     "canSay": [
      "Godot does not arrive; waiting itself is the action.",
      "Beckett wrote in French and English and translated himself.",
@@ -5622,7 +5622,7 @@
      "Do not claim Godot simply means God and the play is solved.",
      "Do not treat reduction as emptiness; Beckett's routines, timing, and comedy carry the dread."
     ],
-    "sixtySeconds": "Vladimir and Estragon wait for Godot, who does not come. Endgame and Molloy strip room, body, and voice to minimum. Beckett is modernism exhausted, or distilled to continuing."
+    "sixtySeconds": "Vladimir and Estragon wait for Godot, who does not come. Endgame and Molloy strip room, body, and voice to minimum. Boxall and Cronin frame Beckett as the last modernist; whether that is exhaustion or distillation is the question."
    },
    "primary": {
     "work": "Samuel Beckett, Waiting for Godot (1953), Act 1 opening through the Pozzo and Lucky scene; Endgame (1957), opening scene; Molloy (1951), opening pages",
@@ -5645,7 +5645,7 @@
        "sourceRefs": [
         {
          "sourceId": "cohn-beckett",
-         "locator": "survey of Beckett's oeuvre across drama, fiction, and shorter texts"
+         "locator": "chs. '1941-45 Semantic Succour' and '1947-49 Mais la Réalité, Trop Fatigué Pour Chercher le Mot Juste', on the war years and the post-war French writing"
         }
        ]
       },
@@ -5654,16 +5654,16 @@
        "sourceRefs": [
         {
          "sourceId": "cohn-beckett",
-         "locator": "survey of Beckett's oeuvre across drama, fiction, and shorter texts"
+         "locator": "chs. '1950-52 Rien à faire' and '1953-58 Then These Flashes, or Gushes', on Godot's composition and first productions"
         }
        ]
       },
       {
-       "text": "Post-war Europe of ruins, displaced persons, and Cold War stalemate forms the plays' historical air without being their allegorical key.",
+       "text": "Post-war Europe of ruins, displaced persons, and Cold War stalemate is the historical air of the late-1940s writing; treating it as an allegorical key that decodes the plays is a further step the texts resist.",
        "sourceRefs": [
         {
          "sourceId": "cohn-beckett",
-         "locator": "survey of Beckett's oeuvre across drama, fiction, and shorter texts"
+         "locator": "ch. '1947-49 Mais la Réalité, Trop Fatigué Pour Chercher le Mot Juste', on the trilogy and Godot written in French after the war"
         }
        ]
       }
@@ -5740,17 +5740,21 @@
      "title": "How it has been read",
      "bullets": [
       {
-       "text": "Ruby Cohn's Beckett Canon maps the whole oeuvre, showing continuities across drama, fiction, and shorter texts.",
+       "text": "Ruby Cohn's A Beckett Canon maps the whole oeuvre chronologically, from the 1929-31 chapter to '1977-89 Comment Dire', showing continuities across drama, fiction, and shorter texts, with appendices on performance and on Beckett's self-translations.",
        "sourceRefs": [
         {
          "sourceId": "cohn-beckett",
-         "locator": "survey of Beckett's oeuvre across drama, fiction, and shorter texts"
+         "locator": "contents: chronological chapters 1929-31 to 1977-89, Appendix 1 'Beckett and Performance', Appendix 2 'Beckett's Self-Translations'"
         }
        ]
       },
       {
-       "text": "Anthony Uhlmann reads Beckett through philosophy and the image, resisting reduction to absurdism as a slogan.",
+       "text": "Martin Esslin coined 'theatre of the absurd' for Beckett and his contemporaries in The Theatre of the Absurd (1961); Anthony Uhlmann reads Beckett through philosophy and the image instead, resisting reduction to absurdism as a slogan.",
        "sourceRefs": [
+        {
+         "sourceId": "esslin-absurd",
+         "locator": "introduction and ch. on Samuel Beckett, defining the theatre of the absurd"
+        },
         {
          "sourceId": "uhlmann-beckett",
          "locator": "introduction, on Beckett, philosophy, and the image"
@@ -5758,11 +5762,23 @@
        ]
       },
       {
-       "text": "S. E. Gontarski's Edinburgh Companion gathers Beckett and the arts, including performance, radio, and visual work.",
+       "text": "On modernism's fate the critics named here divide: Tyrus Miller treats Beckett as a late modernist writing after high modernism's collapse, and Anthony Cronin calls him The Last Modernist, while Peter Boxall argues that the supposedly exhausted modernism in Beckett became a wellspring for contemporary writing — the exhaustion-versus-distillation question in critical form. S. E. Gontarski's Edinburgh Companion gathers Beckett and the arts, including performance, radio, and visual work.",
        "sourceRefs": [
         {
+         "sourceId": "boxall-beckett",
+         "locator": "Introduction, 'Since Beckett', on Beckett as 'the last modernist' whose modernism was exhausted yet remains a legacy"
+        },
+        {
+         "sourceId": "cronin-beckett",
+         "locator": "title and framing of Beckett as 'the last modernist'"
+        },
+        {
+         "sourceId": "miller-late-modernism",
+         "locator": "ch. 1, 'Introduction: The Problem of Late Modernism', and ch. 5, on Samuel Beckett"
+        },
+        {
          "sourceId": "gontarski-beckett",
-         "locator": "companion essays on Beckett and the arts, including performance"
+         "locator": "Part 8, 'Theatre and Performance' (chs. 27-32), and Part 5, 'Film, Radio and Television' (chs. 18-19)"
         }
        ]
       }
@@ -5773,20 +5789,24 @@
      "title": "Limits and open questions",
      "bullets": [
       {
-       "text": "Allegorical keys, God, war, or existentialism, explain the plays by replacing their timing and comedy.",
+       "text": "Allegorical keys — God, war, or existentialism, including a flattened version of Esslin's 'absurd' — explain the plays by replacing their timing and comedy.",
        "sourceRefs": [
         {
-         "sourceId": "cohn-beckett",
-         "locator": "survey of Beckett's oeuvre across drama, fiction, and shorter texts"
+         "sourceId": "esslin-absurd",
+         "locator": "introduction and ch. on Samuel Beckett, defining the theatre of the absurd"
+        },
+        {
+         "sourceId": "uhlmann-beckett",
+         "locator": "introduction, on Beckett, philosophy, and the image"
         }
        ]
       },
       {
-       "text": "Estate control of staging preserves texts and also freezes productions that Beckett himself varied.",
+       "text": "Estate control of staging preserves texts and also freezes productions that Beckett himself varied; the performance essays in Gontarski's companion show how much staging choices — design, music, acting — carry in these plays.",
        "sourceRefs": [
         {
          "sourceId": "gontarski-beckett",
-         "locator": "companion essays on Beckett and the arts, including performance"
+         "locator": "Part 8, 'Theatre and Performance': ch. 28, 'Victimised Actors and Despotic Directors'; ch. 30, 'Designing Beckett'; ch. 32, 'Performing the Formless'"
         }
        ]
       },
@@ -5795,7 +5815,7 @@
        "sourceRefs": [
         {
          "sourceId": "cohn-beckett",
-         "locator": "survey of Beckett's oeuvre across drama, fiction, and shorter texts"
+         "locator": "chs. '1947-49 Mais la Réalité, Trop Fatigué Pour Chercher le Mot Juste', '1950-52 Rien à faire', and '1953-58 Then These Flashes, or Gushes', covering Molloy, Godot, and Endgame in sequence"
         }
        ]
       }
@@ -5809,7 +5829,7 @@
     "items": [
      {
       "label": "Godot",
-      "detail": "Tree, road, routines, and a boy's ‘tomorrow’ (Act 1 assigned)"
+      "detail": "Tree, road, routines, Pozzo's rope (Act 1 assigned through Pozzo and Lucky)"
      },
      {
       "label": "Endgame",
@@ -5848,7 +5868,7 @@
      "id": "uhlmann-beckett",
      "title": "Samuel Beckett and the Philosophical Image",
      "author": "Anthony Uhlmann",
-     "publisher": "Cambridge University Press (1999)",
+     "publisher": "Cambridge University Press (2006)",
      "kind": "academic-book"
     },
     {
@@ -5857,13 +5877,41 @@
      "author": "S. E. Gontarski, ed.",
      "publisher": "Edinburgh University Press (2014)",
      "kind": "academic-book"
+    },
+    {
+     "id": "esslin-absurd",
+     "title": "The Theatre of the Absurd",
+     "author": "Martin Esslin",
+     "publisher": "Doubleday (1961)",
+     "kind": "academic-book"
+    },
+    {
+     "id": "boxall-beckett",
+     "title": "Since Beckett: Contemporary Writing in the Wake of Modernism",
+     "author": "Peter Boxall",
+     "publisher": "Continuum (2009)",
+     "kind": "academic-book"
+    },
+    {
+     "id": "cronin-beckett",
+     "title": "Samuel Beckett: The Last Modernist",
+     "author": "Anthony Cronin",
+     "publisher": "HarperCollins (1996)",
+     "kind": "academic-book"
+    },
+    {
+     "id": "miller-late-modernism",
+     "title": "Late Modernism: Politics, Fiction, and the Arts Between the World Wars",
+     "author": "Tyrus Miller",
+     "publisher": "University of California Press (1999)",
+     "kind": "academic-book"
     }
    ],
    "cards": [
     {
      "id": "GM12-C1",
-     "front": "Who does not arrive in Waiting for Godot?",
-     "back": "Godot; in Act 1 a boy says he will come tomorrow (the message repeats in Act 2, beyond the assigned excerpt).",
+     "front": "In the assigned Godot excerpt, who does not arrive, and what fills the waiting?",
+     "back": "Godot does not arrive; routines, arguments, and the Pozzo and Lucky encounter fill the waiting. The boy's 'tomorrow' message comes later in Act 1, beyond the assigned excerpt.",
      "sourceRefs": [
       {
        "sourceId": "beckett-primaries",
@@ -5906,9 +5954,13 @@
     },
     {
      "id": "GM12-C5",
-     "front": "What does Uhlmann resist?",
-     "back": "Reducing Beckett to absurdism as a slogan.",
+     "front": "Whose label does Uhlmann resist turning into a slogan?",
+     "back": "Martin Esslin's 'theatre of the absurd' (1961): Uhlmann resists reducing Beckett to absurdism as a complete explanation.",
      "sourceRefs": [
+      {
+       "sourceId": "esslin-absurd",
+       "locator": "introduction and ch. on Samuel Beckett, defining the theatre of the absurd"
+      },
       {
        "sourceId": "uhlmann-beckett",
        "locator": "introduction, on Beckett, philosophy, and the image"
@@ -5922,7 +5974,7 @@
      "sourceRefs": [
       {
        "sourceId": "gontarski-beckett",
-       "locator": "Waiting for Godot, Act 1 opening through Pozzo and Lucky; Endgame, opening scene; Molloy, opening pages"
+       "locator": "Part 8, 'Theatre and Performance' (chs. 27-32), on staging, design, and performance"
       }
      ]
     }
@@ -5948,19 +6000,19 @@
     },
     {
      "id": "GM12-Q2",
-     "question": "In the assigned Act 1 opening, the boy's message does what to the waiting?",
+     "question": "In the assigned Act 1 opening, Pozzo leading Lucky by a rope does what?",
      "options": [
-      "Ends it: Godot arrives before nightfall",
-      "Renews it: Godot will come tomorrow and routines resume",
+      "Ends the waiting: Godot arrives before nightfall",
+      "Makes mastery and servitude visible as a stage property while the waiting continues",
       "Explains who Godot is and why he sent for them",
       "Sends Vladimir and Estragon home to separate houses"
      ],
      "correct": 1,
-     "explanation": "The boy reports that Godot will not come this evening but surely tomorrow; waiting is renewed rather than resolved. Act 2, where the pattern repeats with differences, is beyond the assigned excerpt.",
+     "explanation": "Within the assigned excerpt, which stops with Pozzo and Lucky, the rope turns domination into something seen, not stated. The boy's message that Godot will come tomorrow comes later in Act 1, beyond the assigned reading.",
      "sourceRefs": [
       {
        "sourceId": "beckett-primaries",
-       "locator": "Waiting for Godot, Act 1 opening through Pozzo and Lucky, and the boy's message"
+       "locator": "Waiting for Godot, Act 1 opening through Pozzo and Lucky"
       }
      ]
     },
@@ -6010,8 +6062,12 @@
       "Irish writing in exile from Dublin"
      ],
      "correct": 0,
-     "explanation": "Philosophy and image replace the slogan.",
+     "explanation": "Esslin coined 'theatre of the absurd' in 1961; Uhlmann's philosophy-and-image reading replaces that label used as a slogan.",
      "sourceRefs": [
+      {
+       "sourceId": "esslin-absurd",
+       "locator": "introduction and ch. on Samuel Beckett, defining the theatre of the absurd"
+      },
       {
        "sourceId": "uhlmann-beckett",
        "locator": "introduction, on Beckett, philosophy, and the image"
@@ -6020,7 +6076,7 @@
     },
     {
      "id": "GM12-Q6",
-     "question": "Reading Beckett as modernism's purest form rests on which claim?",
+     "question": "Reading Beckett as modernism distilled — this module's 'purest form' option, against Boxall's and Cronin's 'last modernist' framing — rests on which claim?",
      "options": [
       "He restored nineteenth-century realism and the well-made plot",
       "His plots resolve the questions they raise",
@@ -6028,11 +6084,19 @@
       "Reduction leaves continuing itself as the remaining act"
      ],
      "correct": 3,
-     "explanation": "Form distilled to persistence is the claim.",
+     "explanation": "Form distilled to persistence is the claim; Boxall's exhaustion framing and Cronin's 'last modernist' are the rival it must answer.",
      "sourceRefs": [
       {
        "sourceId": "beckett-primaries",
        "locator": "Waiting for Godot, Act 1 opening through Pozzo and Lucky; Endgame, opening scene; Molloy, opening pages"
+      },
+      {
+       "sourceId": "boxall-beckett",
+       "locator": "Introduction, 'Since Beckett', on the exhausted 'last modernist' and his legacy"
+      },
+      {
+       "sourceId": "cronin-beckett",
+       "locator": "title and framing of Beckett as 'the last modernist'"
       }
      ]
     }
@@ -6081,7 +6145,7 @@
     "modelAnswer": {
      "claim": "Beckett distils modernism rather than simply ending it: experiment continues by reduction until continuing itself is the form.",
      "evidence": "One Godot scene: Act 1's boot struggle and ‘Nothing to be done’, followed by Pozzo leading Lucky by a rope, strip mastery, servitude, and waiting to stage properties and routines. One Molloy passage: the opening pages, where the narrator in a room corrects himself about names, places, and purpose as he begins. Earlier devices — mythic scaffolding, distributed consciousness, montage — are reduced to a minimum, and comedy and dread share the same lines.",
-     "counter": "Exhaustion is equally visible, and Uhlmann's warning against the absurdism slogan applies to distillation too: later writers often had to rebuild plot and voice. End or purest form depends on whether reduction counts as continuation."
+     "counter": "Exhaustion is equally visible: Boxall records the view of Beckett as the last modernist in whom modernism's principles were finally exhausted, Cronin's biography is titled The Last Modernist, and Miller places Beckett after high modernism's collapse; Uhlmann's warning against the absurdism slogan — Esslin's label flattened — applies to distillation too, and later writers often had to rebuild plot and voice. End or purest form depends on whether reduction counts as continuation, which is why Boxall can hold exhaustion and legacy together."
     },
     "sourceRefs": [
      {
@@ -6089,8 +6153,16 @@
       "locator": "Waiting for Godot, Act 1 opening through Pozzo and Lucky, and Molloy, opening pages"
      },
      {
-      "sourceId": "cohn-beckett",
-      "locator": "survey of Beckett's oeuvre across drama, fiction, and shorter texts"
+      "sourceId": "boxall-beckett",
+      "locator": "Introduction, 'Since Beckett', on the exhausted 'last modernist' and his legacy"
+     },
+     {
+      "sourceId": "cronin-beckett",
+      "locator": "title and framing of Beckett as 'the last modernist'"
+     },
+     {
+      "sourceId": "uhlmann-beckett",
+      "locator": "introduction, on Beckett, philosophy, and the image"
      }
     ]
    }

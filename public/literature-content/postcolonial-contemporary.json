@@ -16,7 +16,7 @@
    "entry": {
     "invitation": "Postcolonial criticism asks how empire shaped what could be written, published, and praised. This module turns that question into a usable method.",
     "whyItMatters": "Canon debates decide syllabuses, translations, and prizes, so they decide which writers most readers ever meet. Learning the method lets you test a canon claim instead of merely inheriting it.",
-    "shortAnswer": "Postcolonial criticism studies how colonial power lives inside language, images, and institutions, not only inside armies and laws. Edward Said argued that European writing about the Middle East and Asia, which he called Orientalism, built a usable picture of an inferior, exotic East and helped justify rule over it. Frantz Fanon showed how colonised people could internalise the coloniser's gaze, so domination worked through psychology as well as force. Gayatri Chakravorty Spivak asked whether the subaltern, meaning people pushed to the bottom of social and political hierarchies, can be heard at all when intellectuals claim to speak for them. Together these writers give a method: find the governing picture, ask who it serves, look for voices it excludes, and check how publishing and teaching keep some books central while others stay invisible.",
+    "shortAnswer": "Postcolonial criticism studies how colonial power lives inside language, images, and institutions, not only inside armies and laws. Edward Said argued that European writing about the Middle East and Asia, which he called Orientalism, built a usable picture of an inferior, exotic East and helped justify rule over it. Frantz Fanon showed how colonised people could internalise the coloniser's gaze, so domination worked through psychology as well as force. Gayatri Chakravorty Spivak asked whether the subaltern, meaning people pushed to the bottom of social and political hierarchies, can be heard at all when intellectuals claim to speak for them. Together these writers give a method: find the governing picture, ask who it serves, look for voices it excludes, and check how publishing and teaching keep some books central while others stay invisible. The canon wars gave that method a public arena: Allan Bloom's The Closing of the American Mind (1987) and Harold Bloom's The Western Canon (1994) defended a largely European great-books core, while John Guillory's Cultural Capital (1993) argued the fight was really over who controls the cultural capital schools distribute.",
     "canSay": [
      "Said treats Orientalism as a system of representation tied to power, not a set of personal prejudices.",
      "Fanon links colonial domination to psychology and language, not only to politics and economics.",
@@ -60,11 +60,19 @@
        ]
       },
       {
-       "text": "The canon wars of the 1980s, especially in United States universities, disputed whether required reading lists should keep a largely European core or widen to other traditions.",
+       "text": "The canon wars of the 1980s and early 1990s, especially in United States universities, disputed whether required reading lists should keep a largely European core or widen to other traditions: Allan Bloom's The Closing of the American Mind (1987) attacked the abandonment of great-books education, Stanford's Western Culture requirement became a national battleground in 1988, Harold Bloom defended the Western canon on aesthetic grounds in The Western Canon (1994), and John Guillory argued in Cultural Capital (1993) that both sides were fighting over the distribution of cultural capital through schooling.",
        "sourceRefs": [
         {
-         "sourceId": "young-postcolonialism",
-         "locator": "introduction and chapters on anticolonial movements and postcolonial studies' institutional history; the canon-war framing is this module's application"
+         "sourceId": "allan-bloom-closing",
+         "locator": "preface and introduction, on great books, relativism, and the university"
+        },
+        {
+         "sourceId": "harold-bloom-canon",
+         "locator": "preface and introduction, defending the Western canon on aesthetic grounds"
+        },
+        {
+         "sourceId": "guillory-cultural-capital",
+         "locator": "introduction, 'The Problem of Literary Canon Formation', on canon, schooling, and cultural capital"
         }
        ]
       }
@@ -125,11 +133,15 @@
        ]
       },
       {
-       "text": "Boehmer organises colonial and postcolonial writing through recurring metaphors of migration and displacement, giving students a portable vocabulary for comparison.",
+       "text": "Boehmer organises colonial and postcolonial writing through recurring metaphors of migration and displacement, giving students a portable vocabulary for comparison; the 'writing back' vocabulary she uses comes from Ashcroft, Griffiths and Tiffin's The Empire Writes Back (1989), whose title took up Salman Rushdie's 1982 phrase.",
        "sourceRefs": [
         {
          "sourceId": "boehmer-colonial-postcolonial",
          "locator": "introduction, on migrant metaphors as an organising vocabulary"
+        },
+        {
+         "sourceId": "ashcroft-empire-writes-back",
+         "locator": "introduction, on post-colonial literatures writing back to the imperial centre"
         }
        ]
       },
@@ -149,11 +161,15 @@
      "title": "How it has been read",
      "bullets": [
       {
-       "text": "Elleke Boehmer reads postcolonial writing as literature that writes back against colonial representation while remaining shaped by the forms it inherits.",
+       "text": "Elleke Boehmer reads postcolonial writing as literature that answers and revises colonial representation while remaining shaped by the forms it inherits — applying, not coining, the 'writing back' account of Ashcroft, Griffiths and Tiffin's The Empire Writes Back (1989).",
        "sourceRefs": [
         {
          "sourceId": "boehmer-colonial-postcolonial",
-         "locator": "introduction and opening chapters, on colonial discourse and writing back"
+         "locator": "introduction and opening chapters, on colonial discourse and postcolonial responses"
+        },
+        {
+         "sourceId": "ashcroft-empire-writes-back",
+         "locator": "introduction and ch. 1, on writing back, abrogation, and appropriation"
         }
        ]
       },
@@ -200,11 +216,15 @@
        ]
       },
       {
-       "text": "Young's institutional history leaves an open empirical question: whether widened canons change power, or only decorate it.",
+       "text": "Young's institutional history and Guillory's account of canon formation leave an open empirical question: whether widened canons change power, or only decorate it, if the distribution of cultural capital through schooling stays the same.",
        "sourceRefs": [
         {
          "sourceId": "young-postcolonialism",
          "locator": "conclusion, on postcolonialism's institutional effects and open questions"
+        },
+        {
+         "sourceId": "guillory-cultural-capital",
+         "locator": "introduction, 'The Problem of Literary Canon Formation', on schooling and cultural capital"
         }
        ]
       }
@@ -280,6 +300,41 @@
      "title": "The Postcolonial Unconscious",
      "publisher": "Cambridge University Press, 2011",
      "kind": "academic-book"
+    },
+    {
+     "id": "ashcroft-empire-writes-back",
+     "author": "Bill Ashcroft, Gareth Griffiths and Helen Tiffin",
+     "title": "The Empire Writes Back: Theory and Practice in Post-Colonial Literatures",
+     "publisher": "Routledge, 1989",
+     "kind": "academic-book"
+    },
+    {
+     "id": "allan-bloom-closing",
+     "author": "Allan Bloom",
+     "title": "The Closing of the American Mind",
+     "publisher": "Simon and Schuster, 1987",
+     "kind": "academic-book"
+    },
+    {
+     "id": "harold-bloom-canon",
+     "author": "Harold Bloom",
+     "title": "The Western Canon: The Books and School of the Ages",
+     "publisher": "Harcourt Brace, 1994",
+     "kind": "academic-book"
+    },
+    {
+     "id": "guillory-cultural-capital",
+     "author": "John Guillory",
+     "title": "Cultural Capital: The Problem of Literary Canon Formation",
+     "publisher": "University of Chicago Press, 1993",
+     "kind": "academic-book"
+    },
+    {
+     "id": "bokklubben-world-library",
+     "author": "Norwegian Book Clubs (Bokklubben)",
+     "title": "Bokklubben World Library: the hundred best books list",
+     "publisher": "Norwegian Book Clubs, 2002",
+     "kind": "reference"
     }
    ],
    "cards": [
@@ -318,12 +373,16 @@
     },
     {
      "id": "CW1-C4",
-     "front": "What does Boehmer mean by writing back?",
-     "back": "Postcolonial texts answering and revising colonial representations while using inherited literary forms.",
+     "front": "What does 'writing back' mean, and whose term is it?",
+     "back": "Postcolonial texts answering and revising colonial representations while using inherited literary forms. The term was popularised by Ashcroft, Griffiths and Tiffin's The Empire Writes Back (1989), from Salman Rushdie's 1982 phrase; Boehmer applies it, she did not coin it.",
      "sourceRefs": [
       {
+       "sourceId": "ashcroft-empire-writes-back",
+       "locator": "introduction and ch. 1, on writing back, abrogation, and appropriation"
+      },
+      {
        "sourceId": "boehmer-colonial-postcolonial",
-       "locator": "introduction and opening chapters, on colonial discourse and writing back"
+       "locator": "introduction and opening chapters, on colonial discourse and postcolonial responses"
       }
      ]
     },
@@ -420,6 +479,10 @@
       {
        "sourceId": "young-postcolonialism",
        "locator": "chapters on postcolonial theory's institutional history; the gate sequence is this module's model built from that history"
+      },
+      {
+       "sourceId": "guillory-cultural-capital",
+       "locator": "introduction, 'The Problem of Literary Canon Formation', on schooling and cultural capital"
       }
      ]
     },
@@ -502,14 +565,22 @@
      }
     ],
     "modelAnswer": {
-     "claim": "On a hypothetical list of the kind this exercise imagines — European classics plus recent Anglophone prize winners — the picture of the world would be narrower than the title promises.",
-     "evidence": "In that hypothetical example, most pre-1900 entries would be European, non-European traditions would enter mainly in English translation, and recent entries would cluster around international prizes, showing translation and prize gates at work. The one change I would argue for is replacing one recent Anglophone prize winner with a pre-1900 non-European work in a named translation, so the list's world claim is tested by its own contents.",
-     "counter": "A defender could reply that a short list must use available translations; the reply holds only if the list states that limit instead of claiming world coverage."
+     "claim": "The Bokklubben World Library list, published by the Norwegian Book Clubs in 2002 from the nominations of one hundred writers from fifty-four countries, claims world coverage, and its contents are genuinely wider than a European syllabus — yet its picture of the world is still filtered by who was invited to vote and what they could read in translation.",
+     "evidence": "Two gates are visible in the published list itself. First, the voter gate: the hundred invited writers were 69 men and 31 women, and the resulting hundred books are 85 by men, 11 by women, and four of unknown authorship. Second, the availability-and-prestige gate: Dostoevsky appears four times and Shakespeare, Kafka, and Tolstoy three times each, so repeat places for already-canonical European authors take slots a wider world picture would need. The one change I would argue for is replacing one of the four Dostoevsky entries with a work by a woman writer in a named translation, chosen by the same writer-vote method: it tests the list's world claim against its own contents without abandoning its stated method.",
+     "counter": "A defender could reply, with Harold Bloom, that a canon should follow aesthetic strength rather than representation, and that the list honestly reports its voters' judgement. Guillory's reply is the sharper one: the question is not only which books are great, but who gets to distribute that judgement as cultural capital — and on the list's own numbers, that gate was narrow before a single book was chosen."
     },
     "sourceRefs": [
      {
-      "sourceId": "young-postcolonialism",
-      "locator": "chapters on postcolonial theory's institutional history; the gate sequence is this module's model built from that history"
+      "sourceId": "bokklubben-world-library",
+      "locator": "the published hundred-best-books list (2002): one hundred writers from fifty-four countries; breakdown of voters and of the list by authorship"
+     },
+     {
+      "sourceId": "guillory-cultural-capital",
+      "locator": "introduction, 'The Problem of Literary Canon Formation', on schooling and cultural capital"
+     },
+     {
+      "sourceId": "harold-bloom-canon",
+      "locator": "preface and introduction, defending the Western canon on aesthetic grounds"
      }
     ]
    }

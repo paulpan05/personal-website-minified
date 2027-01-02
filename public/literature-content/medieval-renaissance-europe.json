@@ -2061,7 +2061,7 @@
    "entry": {
     "invitation": "A knight rides out alone, meets marvels, and returns changed, or fails to return at all. Romance asks what the adventure proves about who he is.",
     "whyItMatters": "Romance is the ancestor of the novel, fantasy quest, and much popular storytelling. It also lets us watch medieval writers argue about love, marriage, and chivalry inside fiction.",
-    "shortAnswer": "Medieval romance sends a knight from court into a forest of tests: combats, enchantments, promises, and ladies who demand service. Chretien de Troyes, writing in twelfth-century France, made adventure a mirror of identity. Yvain neglects his wife for tournaments and must rebuild himself through service; Lancelot obeys Guinevere even to public shame, testing love against honour. Adventure is rarely random. Each episode, or aventure, reveals a fault and offers repair. Two centuries later, Thomas Malory gathered Arthurian stories into Le Morte d'Arthur, where fellowship, loyalty, and the Grail quest strain against adultery and feud until the Round Table breaks. Romance thus tests persons and the social order together: the court sends knights out, and what returns judges the court itself.",
+    "shortAnswer": "Medieval romance sends a knight from court into a forest of tests: combats, enchantments, promises, and ladies who demand service. Chretien de Troyes, writing in twelfth-century France, made adventure a mirror of identity. Yvain neglects his wife for tournaments and must rebuild himself through service; Lancelot, promised news of the abducted Guinevere by a dwarf, mounts a cart of public shame after a brief hesitation she later rebukes, testing love against honour. Adventure is rarely random. Each episode, or aventure, reveals a fault and offers repair. Nearly three centuries later, Thomas Malory, finishing his compilation around 1469-70, gathered Arthurian stories into Le Morte d'Arthur, where fellowship, loyalty, and the Grail quest strain against adultery and feud until the Round Table breaks. Romance thus tests persons and the social order together: the court sends knights out, and what returns judges the court itself.",
     "canSay": [
      "Adventure in romance tests identity, not only strength.",
      "Chretien links love, honour, and self-knowledge.",
@@ -2075,11 +2075,11 @@
    },
    "primary": {
     "work": "Chretien de Troyes, Yvain and Lancelot excerpts; Thomas Malory, Le Morte d'Arthur excerpts",
-    "edition": "Project Gutenberg texts: Comfort translation of Chretien; Caxton text of Malory",
-    "translator": "William Wistar Comfort (Chretien); Malory in original English",
+    "edition": "Project Gutenberg texts: Comfort's prose translation of Chretien (the Old French original is in octosyllabic couplets); Caxton text of Malory",
+    "translator": "William Wistar Comfort, prose translation (Chretien); Malory in original English",
     "rights": "public-domain",
     "excerpt": null,
-    "readingNote": "Read a Chretien excerpt in Comfort's public-domain translation and Malory selections in the Caxton text, both on Project Gutenberg. A modern translation may be compared in a library copy and quoted only briefly."
+    "readingNote": "Read a Chretien excerpt in Comfort's public-domain prose translation — prose, so the octosyllabic couplets of the Old French original are not visible in it — and Malory selections in the Caxton text, both on Project Gutenberg. A modern translation may be compared in a library copy and quoted only briefly."
    },
    "sections": [
     {
@@ -2091,7 +2091,7 @@
        "sourceRefs": [
         {
          "sourceId": "cambridge-romance",
-         "locator": "Introduction, on medieval romance as a genre"
+         "locator": "ch. 5, 'Courts, clerks, and courtly love' (Sarah Kay)"
         }
        ]
       },
@@ -2100,7 +2100,7 @@
        "sourceRefs": [
         {
          "sourceId": "cambridge-romance",
-         "locator": "Introduction, on medieval romance as a genre"
+         "locator": "ch. 1, 'The shape of romance in medieval France' (Matilda Tomaryn Bruckner)"
         }
        ]
       },
@@ -2129,7 +2129,7 @@
        ]
       },
       {
-       "text": "Lancelot's hesitation before mounting a cart of shame, then obedience to Guinevere, measures love against reputation in a single step.",
+       "text": "Lancelot mounts a cart of shame because its dwarf driver promises news of the abducted Guinevere; his brief hesitation, which she later rebukes, measures love against reputation in a single step.",
        "sourceRefs": [
         {
          "sourceId": "comfort-chretien",
@@ -2157,16 +2157,16 @@
        "sourceRefs": [
         {
          "sourceId": "cambridge-romance",
-         "locator": "Introduction, on medieval romance as a genre"
+         "locator": "ch. 10, 'The evolution and legacy of French prose romance' (Norris J. Lacy), on interlace"
         }
        ]
       },
       {
-       "text": "Chretien uses octosyllabic couplets, swift rhymed lines suited to dialogue, combat, and ironic narration.",
+       "text": "Chretien's Old French uses octosyllabic couplets, swift rhymed lines suited to dialogue, combat, and ironic narration; Comfort's assigned translation is prose, so that verse form must be taken on trust or checked in a verse translation.",
        "sourceRefs": [
         {
          "sourceId": "comfort-chretien",
-         "locator": "Comfort’s introduction"
+         "locator": "Comfort’s introduction, on his prose version of the eight-syllable rhyming couplets"
         }
        ]
       },
@@ -2175,7 +2175,7 @@
        "sourceRefs": [
         {
          "sourceId": "vinaver-malory",
-         "locator": "Vinaver’s introduction"
+         "locator": "Vinaver’s introduction, on Malory’s prose and his French sources"
         }
        ]
       }
@@ -2195,20 +2195,24 @@
        ]
       },
       {
-       "text": "Contributors to the Cambridge Companion to Medieval Romance, edited by Roberta L. Krueger, stress romance as a flexible mode arguing about gender, class, and empire, not a single escapist formula; Krueger’s introduction frames their chapters.",
+       "text": "Contributors to the Cambridge Companion to Medieval Romance, edited by Roberta L. Krueger, stress romance as a flexible mode arguing about gender, chivalry, and social order, not a single escapist formula; Krueger’s introduction frames their chapters.",
        "sourceRefs": [
         {
          "sourceId": "cambridge-romance",
-         "locator": "Introduction, on medieval romance as a genre"
+         "locator": "Introduction (Roberta L. Krueger); ch. 6, 'The societal role of chivalry in romance'; ch. 8, 'Questions of gender in Old French courtly romance'"
         }
        ]
       },
       {
-       "text": "Eugène Vinaver’s edition of Malory treated the Morte as a collection of separate tales, against C. S. Lewis’s claim of a unified whole; where a reader stands changes how the Round Table’s collapse is read.",
+       "text": "Eugène Vinaver’s 1947 edition of Malory treated the Morte as eight separate tales; R. M. Lumiansky and his contributors answered in Malory's Originality (1964) that it is one unified work of rise and fall. Where a reader stands changes how the Round Table’s collapse is read.",
        "sourceRefs": [
         {
          "sourceId": "vinaver-malory",
-         "locator": "Vinaver’s introduction"
+         "locator": "Vinaver’s introduction, on the eight separate tales"
+        },
+        {
+         "sourceId": "lumiansky-malory",
+         "locator": "Lumiansky’s introduction, on the unity of Le Morte Darthur"
         }
        ]
       }
@@ -2219,11 +2223,11 @@
      "title": "Limits and open questions",
      "bullets": [
       {
-       "text": "Chretien's sources and intentions are partly reconstructed; his Lancelot was finished by another hand.",
+       "text": "Chretien's sources and intentions are partly reconstructed; the closing lines of his Lancelot were written by Godefroi de Leigni, who says he did so with Chretien's approval.",
        "sourceRefs": [
         {
          "sourceId": "cambridge-romance",
-         "locator": "Introduction, on medieval romance as a genre"
+         "locator": "ch. 1, 'The shape of romance in medieval France', on Chretien and his sources"
         }
        ]
       },
@@ -2232,16 +2236,16 @@
        "sourceRefs": [
         {
          "sourceId": "vinaver-malory",
-         "locator": "Vinaver’s introduction"
+         "locator": "Vinaver’s introduction, on the Winchester manuscript and Caxton’s print"
         }
        ]
       },
       {
-       "text": "Comfort's translation is clear but dated; nuance of Chretien's irony can flatten.",
+       "text": "Comfort's translation is prose and dated; the octosyllabic couplets disappear, and nuance of Chretien's irony can flatten.",
        "sourceRefs": [
         {
          "sourceId": "comfort-chretien",
-         "locator": "Comfort’s introduction"
+         "locator": "Comfort’s introduction, on his prose version"
         }
        ]
       }
@@ -2285,7 +2289,7 @@
     },
     {
      "id": "comfort-chretien",
-     "title": "Arthurian Romances, translated by William Wistar Comfort",
+     "title": "Four Arthurian Romances, translated by William Wistar Comfort",
      "author": "Chretien de Troyes; trans. William Wistar Comfort",
      "publisher": "Project Gutenberg",
      "kind": "primary-text"
@@ -2310,6 +2314,13 @@
      "author": "Thomas Malory, ed. Eugène Vinaver",
      "publisher": "Oxford University Press",
      "kind": "primary-text"
+    },
+    {
+     "id": "lumiansky-malory",
+     "title": "Malory's Originality: A Critical Study of Le Morte Darthur",
+     "author": "R. M. Lumiansky, ed.",
+     "publisher": "Johns Hopkins Press",
+     "kind": "academic-book"
     }
    ],
    "cards": [
@@ -2320,7 +2331,7 @@
      "sourceRefs": [
       {
        "sourceId": "cambridge-romance",
-       "locator": "Introduction, on medieval romance as a genre"
+       "locator": "ch. 1, 'The shape of romance in medieval France', on aventure"
       }
      ]
     },
@@ -2338,7 +2349,7 @@
     {
      "id": "MR5-C3",
      "front": "What does Lancelot's cart episode test?",
-     "back": "Love against honour: he accepts public shame at Guinevere's implied command.",
+     "back": "Love against honour: promised news of Guinevere by the cart's dwarf driver, he mounts despite the shame, after a brief hesitation she later rebukes.",
      "sourceRefs": [
       {
        "sourceId": "comfort-chretien",
@@ -2353,7 +2364,7 @@
      "sourceRefs": [
       {
        "sourceId": "cambridge-romance",
-       "locator": "Introduction, on medieval romance as a genre"
+       "locator": "ch. 10, 'The evolution and legacy of French prose romance' (Norris J. Lacy), on interlace"
       }
      ]
     },
@@ -2409,7 +2420,7 @@
       "A legal punishment accepted for a crime he committed"
      ],
      "correct": 2,
-     "explanation": "His brief hesitation and obedience measure love against honour.",
+     "explanation": "He mounts on the dwarf's promise of news of Guinevere; his brief hesitation, later rebuked by her, measures love against honour.",
      "sourceRefs": [
       {
        "sourceId": "comfort-chretien",
@@ -2431,7 +2442,7 @@
      "sourceRefs": [
       {
        "sourceId": "cambridge-romance",
-       "locator": "Introduction, on medieval romance as a genre"
+       "locator": "ch. 10, 'The evolution and legacy of French prose romance' (Norris J. Lacy), on interlace"
       }
      ]
     },
@@ -2467,7 +2478,7 @@
      "sourceRefs": [
       {
        "sourceId": "cambridge-romance",
-       "locator": "Introduction, on medieval romance as a genre"
+       "locator": "ch. 5, 'Courts, clerks, and courtly love' (Sarah Kay)"
       }
      ]
     },
@@ -2539,7 +2550,7 @@
     "sourceRefs": [
      {
       "sourceId": "cambridge-romance",
-      "locator": "Introduction, on medieval romance as a genre"
+      "locator": "Introduction (Roberta L. Krueger) and ch. 1, 'The shape of romance in medieval France'"
      },
      {
       "sourceId": "comfort-chretien",

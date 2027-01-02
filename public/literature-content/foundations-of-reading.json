@@ -4798,17 +4798,18 @@
    "entry": {
     "invitation": "A film of a novel, a stage Ramayana, a manga Shakespeare: something is kept, something is always invented.",
     "whyItMatters": "Adaptation is where most people meet most stories. Judging it only by fidelity to a source misses what the new medium and culture are doing.",
-    "shortAnswer": "Adaptation is the transformation of a work into a new medium, genre, or cultural context; remediation, Jay David Bolter and Richard Grusin's term, names the refashioning of one medium inside another, as when a novel imitates film or a stage production quotes cinema. Linda Hutcheon argues that adaptation is repetition without replication: audiences who know the source experience the new work double, as itself and as a version. Julie Sanders distinguishes adaptation, which signals its relation to a source, from appropriation, which may take a work over for new purposes with the source receding. The Ramayana has been retold for millennia across languages, performance traditions, television, and comics, so there is no single original against which fidelity can be measured. The analytical task is a matrix: what is kept, transformed, or invented in plot, character, theme, and form — and what the changes do for the new audience.",
+    "shortAnswer": "Adaptation is the transformation of a work into a new medium, genre, or cultural context; remediation, Jay David Bolter and Richard Grusin's term, names the refashioning of one medium inside another, as when a novel imitates film or a stage production quotes cinema. Linda Hutcheon argues that adaptation is repetition without replication: audiences who know the source experience the new work double, as itself and as a version. Julie Sanders distinguishes adaptation, which signals its relation to a source, from appropriation, which may take a work over for new purposes with the source receding. The Ramayana has been retold for millennia across languages, performance traditions, television, and comics. A. K. Ramanujan argues that these are tellings rather than versions of one original, so fidelity has no single measure; a counter-position treats Valmiki's Sanskrit poem as the prior, authoritative telling against which later tellings can be compared. Either way, an adaptation claim must name the telling it compares. The analytical task is a matrix: what is kept, transformed, or invented in plot, character, theme, and form — and what the changes do for the new audience.",
     "canSay": [
      "Adaptation is repetition without replication; knowing audiences experience it double (Hutcheon).",
-     "Fidelity is one question among others, and sometimes has no single source to measure against.",
+     "Fidelity is one question among others, and for the Ramayana the comparator telling must be named: Ramanujan denies one governing original, a Valmiki-priority view supplies one.",
      "A kept/transformed/invented matrix makes adaptation claims checkable."
     ],
     "shouldNotClaim": [
      "That a good adaptation is simply the most faithful one.",
-     "That adaptation is a secondary, lesser form of creation by definition."
+     "That adaptation is a secondary, lesser form of creation by definition.",
+     "That 'no single original' is a settled fact about the Ramayana rather than Ramanujan's argued position, contested by Valmiki-priority readings."
     ],
-    "sixtySeconds": "Ask what is kept, transformed, and invented across plot, character, theme, and form. Hutcheon calls adaptation repetition without replication; fidelity alone cannot judge what a new medium or culture has made."
+    "sixtySeconds": "Ask what is kept, transformed, and invented across plot, character, theme, and form. Hutcheon calls adaptation repetition without replication; fidelity alone cannot judge what a new medium or culture has made, and for the Ramayana the comparator telling must be named."
    },
    "primary": {
     "work": "Ramayana, Book 2 (Ayodhya Kanda), Rama's exile (trans. Ralph T. H. Griffith, 1870-74, public domain) beside Ramanand Sagar's television Ramayan (1987-88, in copyright, studied by description and brief quotation, stills not reproduced); Shakespeare case: Vishal Bhardwaj’s film Maqbool (2003; released 2004), after Macbeth, read against the Folger open text of Macbeth",
@@ -4941,7 +4942,7 @@
        ]
       },
       {
-       "text": "Hutcheon’s account of adapters adds the industrial and institutional contexts — rights, markets, censorship, star systems — as shaping forces that purely textual fidelity talk ignores; Ramanujan’s Ramayana essay makes the complementary point for traditions where no single rights-holder or original exists.",
+       "text": "Hutcheon’s account of adapters adds the industrial and institutional contexts — rights, markets, censorship, star systems — as shaping forces that purely textual fidelity talk ignores; Ramanujan argues that Ramayana traditions have no single rights-holder or governing original, while a Valmiki-priority reading would instead privilege the Sanskrit poem as the comparator.",
        "sourceRefs": [
         {
          "sourceId": "hutcheon-adaptation",
@@ -4969,7 +4970,7 @@
        ]
       },
       {
-       "text": "Where no single source exists, as with Ramayana traditions, 'the original' is a scholarly reconstruction or a privileged version, and adaptation claims must name the version actually compared.",
+       "text": "Ramanujan's 'no single original' is an argument, not a settled premise: a Valmiki-priority position treats the Sanskrit poem as the authoritative comparator. Whichever position a critic takes, adaptation claims must name the telling actually compared and defend that choice.",
        "sourceRefs": [
         {
          "sourceId": "ramanujan-many-ramayanas",
@@ -5041,7 +5042,7 @@
     {
      "id": "ramanujan-many-ramayanas",
      "title": "Many Ramayanas: The Diversity of a Narrative Tradition in South Asia",
-     "author": "Paula Richman, ed. (including “Three Hundred Ramayanas”)",
+     "author": "Paula Richman, ed. (including A. K. Ramanujan, “Three Hundred Ramayanas”)",
      "publisher": "University of California Press",
      "kind": "academic-book"
     },
@@ -5058,6 +5059,20 @@
      "author": "Jay David Bolter and Richard Grusin",
      "publisher": "MIT Press",
      "kind": "academic-book"
+    },
+    {
+     "id": "sagar-ramayan",
+     "title": "Ramayan (television serial, 1987-88)",
+     "author": "Ramanand Sagar (creator, writer, director)",
+     "publisher": "Sagar Arts / DD National",
+     "kind": "primary-text"
+    },
+    {
+     "id": "bhardwaj-maqbool",
+     "title": "Maqbool (film, 2003; released 2004)",
+     "author": "Vishal Bhardwaj (director)",
+     "publisher": "Kaleidoscope Productions",
+     "kind": "primary-text"
     }
    ],
    "cards": [
@@ -5093,8 +5108,8 @@
     },
     {
      "id": "LF10-C3",
-     "front": "Why is fidelity hard to measure for the Ramayana?",
-     "back": "It exists in many versions across languages and media; there is no single original to measure against.",
+     "front": "Why is fidelity hard to measure for the Ramayana, on Ramanujan's account?",
+     "back": "He treats its many tellings across languages and media as no one's copies of a single original; a Valmiki-priority view instead privileges the Sanskrit poem as comparator.",
      "sourceRefs": [
       {
        "sourceId": "ramanujan-many-ramayanas",
@@ -5175,15 +5190,15 @@
     },
     {
      "id": "LF10-Q3",
-     "question": "Fidelity to 'the Ramayana' is problematic because…",
+     "question": "On Ramanujan's account, fidelity to 'the Ramayana' is problematic because…",
      "options": [
-      "Translations are forbidden by tradition",
-      "Many versions exist with no single original",
-      "Adaptations of the epic began with printed retellings",
+      "Translations are forbidden by religious tradition",
+      "Many tellings exist, none governing all others",
+      "Adaptations began only with printed retellings",
       "The epic survives only in modern printed editions"
      ],
      "correct": 1,
-     "explanation": "A millennia-long, multilingual tradition has versions, not one measurable original.",
+     "explanation": "Ramanujan calls them tellings, not versions of one original; a Valmiki-priority critic would name the Sanskrit poem as comparator instead.",
      "sourceRefs": [
       {
        "sourceId": "ramanujan-many-ramayanas",
@@ -5251,7 +5266,7 @@
     "prompt": "Complete a kept/transformed/invented matrix (plot, character, theme, form) for the modern adaptation studied against the Griffith Ramayana episode or the Shakespeare case. Argue which single transformation does the most interpretive work, and for which audience.",
     "modelAnswer": {
      "claim": "In Vishal Bhardwaj’s Maqbool (2003; released 2004), the decisive transformation is characterological, not narrative: making Nimmi, the Lady Macbeth figure, the don Abbaji’s mistress rather than Maqbool’s wife turns ambition into a lover’s bargain, so the murder is at once a coup and an elopement.",
-     "evidence": "Matrix against Macbeth in the Folger open text. Plot largely kept: prophecy (Act 1, scene 3) becomes the corrupt inspectors Pandit and Purohit, astrologers on Abbaji’s payroll; the murder of the king (Act 2, scene 2) becomes Maqbool’s killing of Abbaji in bed beside Nimmi; guilt, ghost, and the final killing by Guddu — the Fleance figure, here also Abbaji’s son-in-law — close the arc Macbeth closes at Act 5, scene 8. Character transformed: Nimmi is mistress, not wife, and her pregnancy, of uncertain paternity, replaces the Macbeths' lack of a living heir and the succession anxiety it feeds; Abbaji is a father-figure don, so loyalty is personal debt, not feudal oath. Theme transformed: succession in a criminal firm, where no legitimate heir exists, replaces succession in a kingdom, so ambition needs no crown to be intelligible. Form transformed: Hindi film song, location shooting in Mumbai, and star performance externalise soliloquy into look and silence. Invented: the inspectors’ continuing manipulation of both sides, with no counterpart in Shakespeare. For an audience that knows Macbeth, the character change does the most work, because every kept plot beat is re-motivated by it; for an audience that does not, the film plays as a self-standing crime tragedy, which is Hutcheon’s double experience in reverse.",
+     "evidence": "Matrix against Macbeth in the Folger open text. Plot largely kept: prophecy (Act 1, scene 3) becomes the corrupt inspectors Pandit and Purohit, astrologers on Abbaji’s payroll; the murder of the king (Act 2, scene 2) becomes Maqbool’s killing of Abbaji in bed beside Nimmi; guilt and ghost follow, and Riyaz Boti — the Macduff figure — finally shoots Maqbool outside the hospital, closing the arc Macbeth closes at Act 5, scene 8; Guddu, the Fleance figure and Abbaji's son-in-law, survives with Sameera and takes in Nimmi's baby. Character transformed: Nimmi is mistress, not wife, and her pregnancy, of uncertain paternity, replaces the Macbeths' lack of a living heir and the succession anxiety it feeds; Abbaji is a father-figure don, so loyalty is personal debt, not feudal oath. Theme transformed: succession in a criminal firm, where no legitimate heir exists, replaces succession in a kingdom, so ambition needs no crown to be intelligible. Form transformed: Hindi film song, location shooting in Mumbai, and star performance externalise soliloquy into look and silence. Invented: the inspectors’ continuing manipulation of both sides, with no counterpart in Shakespeare. For an audience that knows Macbeth, the character change does the most work, because every kept plot beat is re-motivated by it; for an audience that does not, the film plays as a self-standing crime tragedy, which is Hutcheon’s double experience in reverse.",
      "counter": "A fidelity-first critic would rank the lost soliloquies as the largest loss. That is measurable, but it does not explain the film’s actual effect: the matrix shows character, not plot, driving the new meaning, and the soliloquy’s work is partly done by performance and song."
     },
     "id": "LF10-P1",
@@ -5298,8 +5313,16 @@
       "locator": "Act 1, scene 3; Act 2, scene 2; Act 5, scene 8"
      },
      {
+      "sourceId": "bhardwaj-maqbool",
+      "locator": "closing hospital sequence (Boti shoots Maqbool); Nimmi as Abbaji's mistress"
+     },
+     {
+      "sourceId": "sagar-ramayan",
+      "locator": "serial as a whole (studied by description, for the Ramayana option)"
+     },
+     {
       "sourceId": "hutcheon-adaptation",
-      "locator": "ch. 5, “Where? When? (Contexts)”"
+      "locator": "ch. 4, “How? (Audiences)”; ch. 5, “Where? When? (Contexts)”"
      }
     ]
    }

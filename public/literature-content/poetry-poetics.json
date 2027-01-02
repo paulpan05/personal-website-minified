@@ -5087,8 +5087,8 @@
        "text": "Form imitation (English ghazal with radif, English sonnet rhyme) recreates a system; form abandonment (free-verse crib) reports sense and drops system.",
        "sourceRefs": [
         {
-         "sourceId": "venuti-invisibility",
-         "locator": "ch. 1, 'Invisibility'"
+         "sourceId": "princeton-translation",
+         "locator": "s.v. 'ghazal', on the radif and monorhyme as a formal system"
         }
        ]
       },
@@ -5354,11 +5354,11 @@
       "removes any need to consult the source poem"
      ],
      "correct": 0,
-     "explanation": "Keeping the system spends literal fidelity elsewhere.",
+     "explanation": "Keeping the radif-and-monorhyme system in English spends literal fidelity elsewhere in the line.",
      "sourceRefs": [
       {
-       "sourceId": "venuti-invisibility",
-       "locator": "ch. 1, 'Invisibility'"
+       "sourceId": "princeton-translation",
+       "locator": "s.v. 'ghazal', on the radif and monorhyme as a formal system; s.v. 'translation'"
       }
      ]
     },
@@ -5441,14 +5441,14 @@
      }
     ],
     "modelAnswer": {
-     "claim": "For studying Du Fu's spring-view poem (Watson's 'Spring Prospect'; Bynner/Kiang's and Owen's 'Spring View') as a regulated poem, Burton Watson's version (The Selected Poems of Du Fu, 2002) serves best, spending rhyme to keep image order; for an anthology of English poems, Witter Bynner and Kiang Kang-hu's rhymed 'A Spring View' (The Jade Mountain, 1929) wins by remaking closure; Stephen Owen's version (The Poetry of Du Fu, 2016) sits between, fuller in annotation and more explanatory.",
-     "evidence": "The crib shows the eight-line regulated frame and the narrowing from sundered country to white hair; Bynner/Kiang add rhyme and padding the crib does not contain, Watson keeps the couplet-by-couplet narrowing with plainer diction, and Owen's annotated rendering expands connectives the Chinese leaves implicit. Each named translator spends something different.",
-     "counter": "A rival declares one version simply correct; but correctness depends on purpose, and the crib shows every version spending something the source had."
+     "claim": "None of the three versions recreates the regulated poem's rhyme, so the choice is among other savings. For studying Du Fu's 757 poem as a regulated poem, Stephen Owen's 'View in Spring' (The Poetry of Du Fu, 2016) serves best, because its facing Chinese text and notes let the reader audit the couplets; for a compact English poem, Burton Watson's 'Spring Prospect' (The Selected Poems of Du Fu, 2002) keeps the couplet order and terse, participle-led lines; Witter Bynner and Kiang Kang-hu's unrhymed 'A Spring View' (The Jade Mountain, 1929) is the most fluent anthology piece, gaining complete sentences and a first-person close.",
+     "evidence": "The crib shows the eight-line regulated frame narrowing from broken state and enduring hills and rivers to white hair too thin for a hairpin. Watson keeps that narrowing with plainer diction and the letter 'worth ten thousand in gold'; Bynner and Kiang, also unrhymed, add connectives and colour the crib does not contain — 'Though', spring 'green again', 'lonely birds' who 'have sung their grief', a letter worth 'a ton of gold', and 'I stroke my white hair'. Owen's annotated, facing-page rendering spends that fluency on checkability against the Chinese.",
+     "counter": "A rival declares one version simply correct, or assumes the fluent version must have added rhyme for closure; it has not — its closure comes from syntax and the supplied 'I'. Correctness depends on purpose, and the crib shows every version spending something the source had, rhyme included."
     },
     "sourceRefs": [
      {
       "sourceId": "dufu-translations",
-      "locator": "Watson, 'Spring Prospect'; Bynner and Kiang Kang-hu, 'A Spring View'; Owen, 'Spring View' (757) — note the differing English titles for the same Du Fu poem"
+      "locator": "Watson, 'Spring Prospect'; Bynner and Kiang Kang-hu, 'A Spring View' (unrhymed); Owen, 'View in Spring' — differing English titles for the same Du Fu poem of 757"
      },
      {
       "sourceId": "venuti-invisibility",

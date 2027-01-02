@@ -5203,8 +5203,8 @@
    "accelerated": true,
    "entry": {
     "invitation": "A widow writes a long letter about polygamy; a schoolgirl narrator opens by saying she was not sorry when her brother died.",
-    "whyItMatters": "African women's writing revises the male-centred canon of earlier modules. Marriage, motherhood, education, and the nation look different when women narrate them.",
-    "shortAnswer": "Mariama Bâ of Senegal wrote So Long a Letter in French in 1979 as a widow Ramatoulaye's letter to her friend Aissatou, recounting her husband Modou's taking a second, younger wife and her decision to endure, then to refuse a replacement marriage. Buchi Emecheta's The Joys of Motherhood in 1979 follows Nnu Ego, whose life of childbearing in colonial Lagos ends in irony: the joys promised by motherhood do not arrive. Tsitsi Dangarembga's Nervous Conditions in 1988, set in Rhodesia, is narrated by Tambudzai, who fights for schooling while her cousin Nyasha, educated in England, breaks down under colonial and patriarchal pressure. Ama Ata Aidoo's Changes in 1991 follows Esi, a Ghanaian professional woman negotiating marriage and a second-wife arrangement she chooses and then questions. Critics such as Florence Stratton argue these writers dismantle the Mother Africa image, in which male writers made woman a symbol of the nation.",
+    "whyItMatters": "African women's writing revises the male-centred canon of earlier modules. Marriage, motherhood, education, and the nation look different when women narrate them. The four assigned novelists write in French or English from Senegal, Nigeria, Zimbabwe and Ghana; North African women's writing and writing in African languages lie outside this selection.",
+    "shortAnswer": "Mariama Bâ of Senegal wrote So Long a Letter in French in 1979 as a widow Ramatoulaye's letter to her friend Aissatou, recounting her husband Modou's taking a second, younger wife and her decision to endure, then to refuse a replacement marriage. Buchi Emecheta's The Joys of Motherhood in 1979 follows Nnu Ego, whose life of childbearing in colonial Lagos ends in irony: the joys promised by motherhood do not arrive. Tsitsi Dangarembga's Nervous Conditions, published in 1988 after Zimbabwean independence in 1980 but set in Rhodesia in the 1960s, is narrated by Tambudzai, who fights for schooling while her cousin Nyasha, educated in England, breaks down under colonial and patriarchal pressure. Ama Ata Aidoo's Changes in 1991 follows Esi, a Ghanaian professional woman negotiating marriage and a second-wife arrangement she chooses and then questions. Critics such as Florence Stratton argue these writers dismantle the Mother Africa image, in which male writers made woman a symbol of the nation.",
     "canSay": [
      "Bâ's letter form turns private endurance into public argument.",
      "Emecheta and Dangarembga ironise promised joys of motherhood and education.",
@@ -5233,7 +5233,7 @@
      "title": "Context and stakes",
      "bullets": [
       {
-       "text": "Bâ wrote in French in Senegal; Emecheta in English from Nigeria and London; Dangarembga in English from Rhodesia, now Zimbabwe.",
+       "text": "Bâ wrote in French in Senegal; Emecheta in English from Nigeria and London; Dangarembga in English from Zimbabwe, writing after independence in 1980 about Rhodesia in the 1960s; Aidoo in English from Ghana.",
        "sourceRefs": [
         {
          "sourceId": "andrade-nation-writ-small",
@@ -5387,7 +5387,7 @@
        ]
       },
       {
-       "text": "Excerpting Emecheta and Aidoo weakens arcs built across whole marriages and lifetimes.",
+       "text": "Excerpting Emecheta and Aidoo weakens arcs built across whole marriages and lifetimes. The selection omits North African women's writing and writing in African languages — Bâ is read in translation from French, the others in English — so it does not represent the continent's full range.",
        "sourceRefs": [
         {
          "sourceId": "andrade-nation-writ-small",
@@ -5413,7 +5413,7 @@
      },
      {
       "label": "Dangarembga 1988",
-      "detail": "Education splits: Tambudzai rises, Nyasha breaks"
+      "detail": "Set in 1960s Rhodesia, published in independent Zimbabwe: education splits, Tambudzai rises, Nyasha breaks"
      },
      {
       "label": "Aidoo 1991",
