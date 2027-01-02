@@ -74,7 +74,7 @@ function NodeText({
   )
 }
 
-function Arrow({ x1, y1, x2, y2, label, labelOnly = false }: { x1: number; y1: number; x2: number; y2: number; label?: string; labelOnly?: boolean }) {
+function Arrow({ x1, y1, x2, y2, label, labelOnly = false, lx, ly }: { x1: number; y1: number; x2: number; y2: number; label?: string; labelOnly?: boolean; lx?: number; ly?: number }) {
   const angle = Math.atan2(y2 - y1, x2 - x1)
   const head = 7
   const p = (a: number) =>
@@ -84,9 +84,9 @@ function Arrow({ x1, y1, x2, y2, label, labelOnly = false }: { x1: number; y1: n
       {labelOnly ? null : <><line x1={x1} y1={y1} x2={x2} y2={y2} />
       <polyline points={`${p(0.45)} ${x2},${y2} ${p(-0.45)}`} fill="none" /></>}
       {label ? (
-        <text x={(x1 + x2) / 2} y={(y1 + y2) / 2 - 5 - (wrap(label, 18).length - 1) * 7} textAnchor="middle" className="biology-diagram-edge-label">
+        <text x={lx ?? (x1 + x2) / 2} y={ly ?? (y1 + y2) / 2 - 5 - (wrap(label, 18).length - 1) * 7} textAnchor="middle" className="biology-diagram-edge-label">
           {wrap(label, 18).map((line, i) => (
-            <tspan key={i} x={(x1 + x2) / 2} dy={i === 0 ? 0 : 14}>{line}</tspan>
+            <tspan key={i} x={lx ?? (x1 + x2) / 2} dy={i === 0 ? 0 : 14}>{line}</tspan>
           ))}
         </text>
       ) : null}
@@ -101,13 +101,13 @@ function FlowDiagram({ diagram }: { diagram: BiologyDiagram }) {
   const boxW = (W - 40) / perRow - 24
   const flowPerLine = Math.max(10, Math.floor((boxW - 14) / 8.4))
   const boxH = nodeBoxH(nodes, flowPerLine, 86)
-  const H = rows * (boxH + 44) + 16
+  const H = rows * (boxH + 56) + 44
   const pos = nodes.map((_, i) => {
     const row = Math.floor(i / perRow)
     const colInRow = i % perRow
     // Snake layout so flow order stays readable across rows.
     const col = row % 2 === 0 ? colInRow : perRow - 1 - colInRow
-    return { x: 20 + col * (boxW + 24), y: 16 + row * (boxH + 44) }
+    return { x: 20 + col * (boxW + 24), y: 44 + row * (boxH + 56) }
   })
   const edges =
     diagram.edges && diagram.edges.length
@@ -148,6 +148,8 @@ function FlowDiagram({ diagram }: { diagram: BiologyDiagram }) {
             y1={horizontal ? a.y + boxH / 2 : a.y + boxH}
             x2={horizontal ? b.x + (b.x > a.x ? 0 : boxW) : b.x + boxW / 2}
             y2={horizontal ? b.y + boxH / 2 : b.y}
+            lx={horizontal ? (a.x + b.x + boxW) / 2 : a.x + boxW / 2 + 70}
+            ly={horizontal ? a.y - 10 - (wrap(label, 18).length - 1) * 14 : (a.y + b.y + boxH) / 2}
             label={label} />
         )
       })}
@@ -212,6 +214,7 @@ function CycleDiagram({ diagram }: { diagram: BiologyDiagram }) {
           <Arrow key={`l${i}`} labelOnly
             x1={a.x + (dx / len) * 40} y1={a.y + (dy / len) * 10}
             x2={b.x - (dx / len) * 40} y2={b.y - (dy / len) * 10}
+            lx={cx + (mid.x - cx) * 1.32} ly={cy + (mid.y - cy) * 1.32}
             label={label} />
         )
       })}
