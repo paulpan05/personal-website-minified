@@ -570,7 +570,7 @@ Workers via OpenNext. Canonical origin:
   alt + long description, six protocol screens; flagged screen
   needs a recorded resolution, describe-and-link hosts nothing),
   derivatives in private R2 `art/images/<id>/` via
-  `/api/art-image` (WebP thumb/zoom, JPEG display; 119 records
+  `/api/art-image` (WebP thumb/zoom, JPEG display; 118 records
   in generated `image-records.ts`, uploaded+verified before
   landing), graceful fallback on missing objects; no hotlinks,
   no stand-in imagery for in-copyright works. Lectures: manifest
@@ -581,7 +581,7 @@ Workers via OpenNext. Canonical origin:
   no manifest entry = explicit outline slot, never a placeholder
   player. Gates in `tests/art.spec.ts` (counts, citation XOR,
   quiz cue, disclosure absence, image rights, alt, host guards,
-  noindex, 184 lectures/119 images; rights + disclosure
+  noindex, 184 lectures/118 images; rights + disclosure
   mutation-proven) plus the label/body/lecture agreement gate
   `scripts/art-label-agreement-gate.py` (`npm run art:gates`,
   TF-IDF swap/coverage/chapter checks over committed units,

@@ -198,80 +198,61 @@
 }
 
 .art-diagram {
-  display: block;
-  width: 100%;
-  max-width: 36rem;
-  height: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr));
+  gap: 0.75rem;
   margin-bottom: 0.75rem;
 }
 
-.art-diagram-line {
+.art-diagram-sequence {
+  grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr));
+}
+
+.art-diagram-description {
+  grid-template-columns: 1fr;
+}
+
+.art-diagram-panel {
+  border: 1px solid $border;
+  border-radius: $radius-sm;
+  background-color: $surface2;
+  padding: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  min-width: 0;
+}
+
+.art-diagram-glyph {
+  width: 3rem;
+  height: 2.25rem;
+}
+
+.art-diagram-shape {
+  fill: $surface;
   stroke: $accent;
   stroke-width: 2;
 }
 
-.art-diagram-grid {
-  stroke: $border;
-  stroke-width: 1;
-}
-
-.art-diagram-box {
-  fill: $surface2;
+.art-diagram-stroke {
   stroke: $accent;
   stroke-width: 2;
 }
 
-.art-diagram-point {
+.art-diagram-dot {
   fill: $amber;
   stroke: $accent;
   stroke-width: 1.5;
 }
 
-.art-diagram-neutral {
-  fill: $surface2;
-  stroke: $border;
-}
-
-.art-diagram-swatch-0 {
-  fill: $accent;
-}
-
-.art-diagram-swatch-1 {
-  fill: $amber;
-}
-
-.art-diagram-swatch-2 {
-  fill: $teal;
-}
-
-.art-diagram-swatch-3 {
-  fill: $red;
-}
-
-.art-diagram-layer {
-  stroke: $accent;
-}
-
-.art-diagram-layer-0 {
-  fill: $amber-bg;
-}
-
-.art-diagram-layer-1 {
-  fill: $teal-bg;
-}
-
-.art-diagram-layer-2 {
-  fill: $surface2;
-}
-
-.art-diagram-layer-3 {
-  fill: $surface;
-}
-
-.art-diagram-label {
+.art-diagram-panel-label {
   font-family: $font-meta;
-  font-size: 12px;
-  fill: $text;
+  font-size: 0.875rem;
+  overflow-wrap: anywhere;
+}
+
+.art-diagram-step {
+  font-weight: 700;
 }
 
 .art-card-front {

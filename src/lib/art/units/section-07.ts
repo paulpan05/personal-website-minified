@@ -184,7 +184,7 @@ export const SECTION_07_UNITS: ArtUnit[] = [
   "visuals": [
    {
     "kind": "image",
-    "spec": "Describe-and-link (no image reproduced): Jackson Pollock, Autumn Rhythm: Number 30, 1950, oil-modified alkyd resin on canvas, 269.9 x 528.3 cm, Metropolitan Museum of Art; describe the all-over dripped field, the absence of a central motif, and how the lines meet the edges",
+    "spec": "Autumn Rhythm: Number 30, 1950, oil-modified alkyd resin on canvas, 269.9 x 528.3 cm, Metropolitan Museum of Art; describe the all-over dripped field, the absence of a central motif, and how the lines meet the edges",
     "role": "scale and all-over composition",
     "altDraft": "Link card describing a very large canvas covered edge to edge with dripped black, white, and brown lines",
     "captionDraft": "Jackson Pollock, Autumn Rhythm: Number 30, 1950, Metropolitan Museum of Art. The field has no center and no horizon; scale against your own body is part of the work.",
@@ -194,7 +194,7 @@ export const SECTION_07_UNITS: ArtUnit[] = [
    },
    {
     "kind": "image",
-    "spec": "Describe-and-link (no image reproduced): Shiraga Kazuo, Challenging Mud (Doro ni idomu), 1955, performance at the first Gutai Art Exhibition, Ohara Kaikan, Tokyo, known through documentary photographs; describe body, heap of cement and wall mud, and resulting surface separately",
+    "spec": "Challenging Mud (Doro ni idomu), 1955, performance at the first Gutai Art Exhibition, Ohara Kaikan, Tokyo, known through documentary photographs; describe body, heap of cement and wall mud, and resulting surface separately",
     "role": "process as work",
     "altDraft": "Link card describing an artist moving through a pile of mud outdoors",
     "captionDraft": "Shiraga Kazuo, Challenging Mud, 1955. The performance was done three times during the exhibition; the photographs that survive are documents of an event, not the event itself.",
@@ -308,7 +308,7 @@ export const SECTION_07_UNITS: ArtUnit[] = [
     "question": "Greenberg's account of modernist painting stresses what?",
     "options": [
      "Flatness and testing the medium itself",
-     "Hidden symbols that only trained initiates can decode",
+     "Hidden religious symbols in abstract forms",
      "Gesture as a record of the painter's existential act",
      "The social realism of recognizable working-class subjects"
     ],
@@ -341,7 +341,7 @@ export const SECTION_07_UNITS: ArtUnit[] = [
    {
     "question": "Tiampo's history of Gutai argues against which story?",
     "options": [
-     "That Japanese abstraction began only after American exhibitions arrived",
+     "That Japanese abstraction had roots in prewar art",
      "That innovation flowed only from one center",
      "That Gutai artists worked in complete isolation from abroad",
      "That Gutai's innovations were recognized first in New York"
@@ -358,10 +358,10 @@ export const SECTION_07_UNITS: ArtUnit[] = [
    {
     "question": "A free photograph of an in-copyright painting clears what?",
     "options": [
-     "Both the artwork and the photograph, in every later use",
+     "Both the painting and photo for online publication",
      "The artwork, provided the photograph is used for teaching",
      "Only the photograph layer, not the artwork",
-     "Nothing at all, since photographs of paintings have no rights"
+     "The painting's rights but not the photographer's"
     ],
     "answerIndex": 2,
     "explanation": "Two rights layers must be cleared separately.",
@@ -1143,7 +1143,7 @@ export const SECTION_07_UNITS: ArtUnit[] = [
   "visuals": [
    {
     "kind": "image",
-    "spec": "Describe-and-link (no image reproduced): Andy Warhol, Campbell's Soup Cans, 1962, acrylic with metallic enamel paint on canvas, thirty-two panels, Museum of Modern Art; describe the grid, the repeated label text, and the small variations between hand-painted panels",
+    "spec": "Campbell's Soup Cans, 1962, acrylic with metallic enamel paint on canvas, thirty-two panels, Museum of Modern Art; describe the grid, the repeated label text, and the small variations between hand-painted panels",
     "role": "repetition and shelf format",
     "altDraft": "Link card describing thirty-two soup-can canvases arranged in a grid",
     "captionDraft": "Andy Warhol, Campbell's Soup Cans, 1962, Museum of Modern Art. Thirty-two hand-painted panels repeat one label the way a shop shelf repeats one product.",
@@ -1153,7 +1153,7 @@ export const SECTION_07_UNITS: ArtUnit[] = [
    },
    {
     "kind": "image",
-    "spec": "Describe-and-link (no image reproduced): César, Three Compressions, 1968, compressed painted metal, Tate; describe the crushed, folded metal masses and what traces of the original objects survive",
+    "spec": "Three Compressions, 1968, compressed painted metal, Tate; describe the crushed, folded metal masses and what traces of the original objects survive",
     "role": "appropriated objects",
     "altDraft": "Link card describing three crushed masses of painted metal",
     "captionDraft": "César, Three Compressions, 1968, Tate. César compressed cars and scrap metal in a hydraulic press; Arman, his Nouveau Réalisme colleague, instead accumulated intact objects. The two procedures are often confused.",
@@ -1291,7 +1291,7 @@ export const SECTION_07_UNITS: ArtUnit[] = [
      "Sameness of image and small variations",
      "Canvas weave and stretcher bars as the real subject",
      "The uniqueness of each impression as a signed original",
-     "The artist's handwriting across every printed surface"
+     "The artist's handwriting and brush pressure"
     ],
     "answerIndex": 0,
     "explanation": "Registration and ink vary across repeated impressions.",
@@ -1322,9 +1322,9 @@ export const SECTION_07_UNITS: ArtUnit[] = [
    {
     "question": "A quoted comic panel inside a Pop work adds what?",
     "options": [
-     "Automatic permission for any nonprofit teaching use",
+     "An automatic licence for classroom use",
      "A separate rights layer to consider",
-     "No rights questions, since quotation is always permitted",
+     "A copyright exemption for visual quotation",
      "Proof that the whole work sits in the public domain"
     ],
     "answerIndex": 1,
@@ -1339,9 +1339,9 @@ export const SECTION_07_UNITS: ArtUnit[] = [
    {
     "question": "The same repeated product image can do what across settings?",
     "options": [
-     "Mean the same thing in every market and decade",
-     "Lose all meaning once it enters a gallery space",
-     "Only celebrate shopping, wherever the image appears",
+     "Retain a fixed commercial message",
+     "Become neutral by entering a gallery",
+     "Retain a fixed message of consumer praise",
      "Celebrate, mock, mourn, or accuse"
     ],
     "answerIndex": 3,
@@ -2103,7 +2103,7 @@ export const SECTION_07_UNITS: ArtUnit[] = [
   "visuals": [
    {
     "kind": "image",
-    "spec": "Describe-and-link (no image reproduced): Donald Judd, Untitled, 1967, twelve galvanized-iron boxes with green lacquer sides, Museum of Modern Art; describe identical units, intervals, wall relation, and the viewer's path",
+    "spec": "Untitled, 1967, twelve galvanized-iron boxes with green lacquer sides, Museum of Modern Art; describe identical units, intervals, wall relation, and the viewer's path",
     "role": "literal object and interval",
     "altDraft": "Link card describing identical metal boxes repeated in a column on a wall",
     "captionDraft": "Donald Judd, Untitled, 1967, Museum of Modern Art. Twelve identical boxes in a vertical stack: the intervals and your movement do the composing.",
@@ -2113,7 +2113,7 @@ export const SECTION_07_UNITS: ArtUnit[] = [
    },
    {
     "kind": "image",
-    "spec": "Describe-and-link (no image reproduced): Sol LeWitt, Wall Drawing 46, 1970, instruction-based wall drawing, MASS MoCA; describe the written instruction, the people who execute it, and the finished wall",
+    "spec": "Wall Drawing 46, 1970, instruction-based wall drawing, MASS MoCA; describe the written instruction, the people who execute it, and the finished wall",
     "role": "idea and execution",
     "altDraft": "Link card describing a wall covered with a drawn geometric system",
     "captionDraft": "Sol LeWitt, Wall Drawing 46, 1970, MASS MoCA. LeWitt wrote the instruction; other hands draw the wall, and the certificate governs later realizations.",
@@ -2236,7 +2236,7 @@ export const SECTION_07_UNITS: ArtUnit[] = [
    {
     "question": "LeWitt's 1967 paragraphs treat execution as what?",
     "options": [
-     "Forbidden, since only the artist may execute the work",
+     "A task reserved for the artist's own hand",
      "A perfunctory affair after the idea",
      "The sole source of the work's artistic value",
      "More important than the instruction that generates it"
@@ -2271,8 +2271,8 @@ export const SECTION_07_UNITS: ArtUnit[] = [
     "question": "Alberro argues Conceptual art depended on what?",
     "options": [
      "Publicity and distribution systems",
-     "A refusal of all printed matter and documentation",
-     "Handcrafted unique objects sold through dealers only",
+     "A rejection of print as a means of circulation",
+     "Dealer sales of unique handcrafted objects",
      "Complete isolation from galleries, journals, and markets"
     ],
     "answerIndex": 0,
@@ -3096,7 +3096,7 @@ export const SECTION_07_UNITS: ArtUnit[] = [
   "visuals": [
    {
     "kind": "image",
-    "spec": "Describe-and-link (no image reproduced): Marina Abramović, Rhythm 0, 1974, performance at Studio Morra, Naples, documented in photographs held by Tate; describe the table of seventy-two objects, the six-hour duration, the audience rules, and what remains",
+    "spec": "Rhythm 0, 1974, performance at Studio Morra, Naples, documented in photographs held by Tate; describe the table of seventy-two objects, the six-hour duration, the audience rules, and what remains",
     "role": "audience as condition",
     "altDraft": "Link card describing a performer standing still beside a table of objects",
     "captionDraft": "Marina Abramović, Rhythm 0, 1974, Tate. For six hours the audience could use seventy-two objects on the artist's body. Content note: accounts of the work describe escalating aggression, including a loaded gun; the alternative practice prompt avoids it.",
@@ -3106,7 +3106,7 @@ export const SECTION_07_UNITS: ArtUnit[] = [
    },
    {
     "kind": "image",
-    "spec": "Describe-and-link (no image reproduced): Judy Chicago, The Dinner Party, 1974-79, Brooklyn Museum; describe the triangular table, thirty-nine place settings, the 999 names on the Heritage Floor, and the collective labor",
+    "spec": "The Dinner Party, 1974-79, Brooklyn Museum; describe the triangular table, thirty-nine place settings, the 999 names on the Heritage Floor, and the collective labor",
     "role": "collective labor and canon",
     "altDraft": "Link card describing a large triangular banquet table with decorated place settings",
     "captionDraft": "Judy Chicago, The Dinner Party, 1974-79, Brooklyn Museum. Thirty-nine place settings and 999 inscribed names answer a canon that had recorded almost no women.",
@@ -3227,7 +3227,7 @@ export const SECTION_07_UNITS: ArtUnit[] = [
      "The number of women added to an unchanged canon",
      "The opening hours and admission prices of museums",
      "The categories and canon of the field",
-     "Only the labels and wall texts under existing pictures"
+     "The wording of labels in existing gallery displays"
     ],
     "answerIndex": 2,
     "explanation": "Pollock targeted the discipline's structures.",
@@ -3277,7 +3277,7 @@ export const SECTION_07_UNITS: ArtUnit[] = [
     "options": [
      "Part of the work's structure to describe",
      "Proof that the audience, not the artist, made the work",
-     "House rules set by the venue, never by the artist",
+     "Standard venue policies for managing crowds",
      "Irrelevant details that sit outside the work itself"
     ],
     "answerIndex": 0,
@@ -4071,7 +4071,7 @@ export const SECTION_07_UNITS: ArtUnit[] = [
   "visuals": [
    {
     "kind": "image",
-    "spec": "Describe-and-link (no image reproduced): Robert Smithson, Spiral Jetty, 1970, basalt rock and earth at Rozel Point, Great Salt Lake, Utah, stewarded by Dia Art Foundation; describe the coil, changing water level, body scale, and how aerial photographs distort size",
+    "spec": "Spiral Jetty, 1970, basalt rock and earth at Rozel Point, Great Salt Lake, Utah, stewarded by Dia Art Foundation; describe the coil, changing water level, body scale, and how aerial photographs distort size",
     "role": "site and scale",
     "altDraft": "Link card describing a spiral of dark rocks extending into lake water",
     "captionDraft": "Robert Smithson, Spiral Jetty, 1970, Dia Art Foundation. About 6,000 tons of basalt form a coil roughly 1,500 feet long; the famous aerial view makes it look like a neat drawing.",
@@ -4081,7 +4081,7 @@ export const SECTION_07_UNITS: ArtUnit[] = [
    },
    {
     "kind": "image",
-    "spec": "Describe-and-link (no image reproduced): Michelangelo Pistoletto, Venus of the Rags, 1967, 1974, Tate; describe the classical cast set against a pile of discarded clothing",
+    "spec": "Venus of the Rags, 1967, 1974, Tate; describe the classical cast set against a pile of discarded clothing",
     "role": "poor materials and contrast",
     "altDraft": "Link card describing a classical statue facing a large pile of rags",
     "captionDraft": "Michelangelo Pistoletto, Venus of the Rags, 1967, 1974, Tate. A classical Venus turns her back to a heap of used clothes: permanence against discard.",
@@ -5043,7 +5043,7 @@ export const SECTION_07_UNITS: ArtUnit[] = [
   "visuals": [
    {
     "kind": "image",
-    "spec": "Describe-and-link (no image reproduced): Faith Ringgold, American People Series #20: Die, 1967, oil on canvas, two panels, Museum of Modern Art; describe the frieze format, the figures, the violence, and the references to earlier history painting",
+    "spec": "American People Series #20: Die, 1967, oil on canvas, two panels, Museum of Modern Art; describe the frieze format, the figures, the violence, and the references to earlier history painting",
     "role": "figuration and history",
     "altDraft": "Link card describing a wide frieze-like painting of struggling figures",
     "captionDraft": "Faith Ringgold, American People Series #20: Die, 1967, Museum of Modern Art. A history-painting frieze of American racial violence, painted in the civil-rights years. Content note: the painting depicts bloodshed.",
@@ -5053,7 +5053,7 @@ export const SECTION_07_UNITS: ArtUnit[] = [
    },
    {
     "kind": "image",
-    "spec": "Describe-and-link (no image reproduced): Judy Baca, The Great Wall of Los Angeles, begun 1974, Social and Public Art Resource Center (SPARC); describe the concrete channel wall, the historical episodes, collective labor, and maintenance",
+    "spec": "The Great Wall of Los Angeles, begun 1974, Social and Public Art Resource Center (SPARC); describe the concrete channel wall, the historical episodes, collective labor, and maintenance",
     "role": "mural and public address",
     "altDraft": "Link card describing a very long mural along a concrete channel wall",
     "captionDraft": "Judy Baca, The Great Wall of Los Angeles, begun 1974, SPARC. A 2,754-foot mural along the Tujunga Wash channel, painted with community youth teams and maintained as public history.",
@@ -5159,10 +5159,10 @@ export const SECTION_07_UNITS: ArtUnit[] = [
    {
     "question": "English argues Black abstraction should not be read only as what?",
     "options": [
-     "Pure formalism with no relation to its historical moment",
-     "Work that only counts when shown inside museum galleries",
+     "A revival of European academic formalism",
+     "A category defined by museum acquisition",
      "Coded protest with no formal claims",
-     "Coded protest whose formal choices carry no claims"
+     "A rejection of abstract painting traditions"
     ],
     "answerIndex": 2,
     "explanation": "Formal choices carry claims beyond protest coding.",
@@ -5176,7 +5176,7 @@ export const SECTION_07_UNITS: ArtUnit[] = [
    {
     "question": "Rasquachismo names which sensibility?",
     "options": [
-     "Refusal of any address to a local community",
+     "Detachment from neighbourhood culture",
      "Strict copying of European academy techniques",
      "Luxury display of imported, expensive materials",
      "Resourceful making-do under constraint"
@@ -5195,8 +5195,8 @@ export const SECTION_07_UNITS: ArtUnit[] = [
     "options": [
      "They cannot carry text, symbols, or written demands",
      "Public scale, weather, and passersby",
-     "They are always painted by a single named artist",
-     "They address only viewers who buy a museum ticket"
+     "They require a single lead painter by law",
+     "They target ticketed museum audiences"
     ],
     "answerIndex": 1,
     "explanation": "Address and exposure define mural conditions.",
@@ -5213,7 +5213,7 @@ export const SECTION_07_UNITS: ArtUnit[] = [
      "Tribal nations and sovereignty struggles",
      "Disappearance and assimilation after the nineteenth century",
      "Tourist markets and souvenir production as the main frame",
-     "Isolation from all twentieth-century political movements"
+     "Withdrawal from twentieth-century political activism"
     ],
     "answerIndex": 0,
     "explanation": "Continuity and sovereignty frame the account.",
@@ -5227,7 +5227,7 @@ export const SECTION_07_UNITS: ArtUnit[] = [
    {
     "question": "Community museums changed which decisions?",
     "options": [
-     "Only the color and lighting of the gallery walls",
+     "Which wall colors museums used for displays",
      "Which corporate sponsors funded the exhibitions",
      "How many visitors the mainstream museums attracted",
      "Who curated, attended, and collected"
@@ -6046,7 +6046,7 @@ export const SECTION_07_UNITS: ArtUnit[] = [
   "visuals": [
    {
     "kind": "image",
-    "spec": "Describe-and-link (no image reproduced): Francis Newton Souza, Crucifixion, 1959, oil paint on board, 183.1 x 122 cm, Tate (T06776); describe the dark skeletal figure, the limbs pinned to the frame edges, and the challenge to idealized religious imagery",
+    "spec": "Crucifixion, 1959, oil paint on board, 183.1 x 122 cm, Tate (T06776); describe the dark skeletal figure, the limbs pinned to the frame edges, and the challenge to idealized religious imagery",
     "role": "modern figure painting",
     "altDraft": "Link card describing a dark, skeletal crucified figure filling a tall board",
     "captionDraft": "Francis Newton Souza, Crucifixion, 1959, Tate. A Goan-born Progressive Artists' Group painter answers the idealized Christs of his Catholic childhood with a grimacing, skeletal figure.",
@@ -6056,7 +6056,7 @@ export const SECTION_07_UNITS: ArtUnit[] = [
    },
    {
     "kind": "image",
-    "spec": "Describe-and-link (no image reproduced): Uche Okeke, Ana Mmuo (Land of the Dead), 1961, oil on board, National Museum of African Art, Smithsonian Institution; describe the orange and yellow fields, the black linear figures, and the uli-derived line",
+    "spec": "Ana Mmuo (Land of the Dead), 1961, oil on board, National Museum of African Art, Smithsonian Institution; describe the orange and yellow fields, the black linear figures, and the uli-derived line",
     "role": "uli line and space",
     "altDraft": "Link card describing flowing linear figures across an orange ground",
     "captionDraft": "Uche Okeke, Ana Mmuo (Land of the Dead), 1961, National Museum of African Art. Masked spirit dancers are drawn with the fluid line Okeke took from Igbo uli practice.",
@@ -6213,8 +6213,8 @@ export const SECTION_07_UNITS: ArtUnit[] = [
    {
     "question": "Shabout distinguishes modern Arab art from what category?",
     "options": [
-     "Any painting that uses calligraphy as a motif",
-     "All art made by Muslims in the twentieth century",
+     "Modern calligraphic painting",
+     "A regional branch of European modernism",
      "Art shown inside national museums and biennales",
      "A timeless Islamic art category"
     ],
@@ -6230,10 +6230,10 @@ export const SECTION_07_UNITS: ArtUnit[] = [
    {
     "question": "Kapur's question when was modernism argues what?",
     "options": [
-     "Only Europe can define what counts as modern art",
+     "European chronology defines Indian modernism",
      "Timing and terms were locally negotiated",
      "Independence in 1947 ended modern painting in India",
-     "Modernism never reached India in any recognizable form"
+     "Indian modernism began with the 1991 market reforms"
     ],
     "answerIndex": 1,
     "explanation": "Local negotiation of timing and terms is Kapur's point.",
@@ -7021,7 +7021,7 @@ export const SECTION_07_UNITS: ArtUnit[] = [
   "visuals": [
    {
     "kind": "image",
-    "spec": "Describe-and-link (no image reproduced): Lygia Clark, Creature-Maquette (320), 1964, aluminum, Tate; describe the hinged planes, the handling the Bicho series invites, and the relation to the viewer's hands",
+    "spec": "Creature-Maquette (320), 1964, aluminum, Tate; describe the hinged planes, the handling the Bicho series invites, and the relation to the viewer's hands",
     "role": "participation and body",
     "altDraft": "Link card describing hinged metal planes meant to be manipulated by hand",
     "captionDraft": "Lygia Clark, Creature-Maquette (320), 1964, Tate. Her Bichos are hinged aluminum creatures with no single correct shape; the work happens in the handling.",
@@ -7031,7 +7031,7 @@ export const SECTION_07_UNITS: ArtUnit[] = [
    },
    {
     "kind": "image",
-    "spec": "Describe-and-link (no image reproduced): Jesús Rafael Soto, Pénétrable BBL Jaune, 1999 (2023 edition), Serpentine Galleries; describe the field of hanging yellow tubes, the viewer's path through it, and the optical change while walking",
+    "spec": "Pénétrable BBL Jaune, 1999 (2023 edition), Serpentine Galleries; describe the field of hanging yellow tubes, the viewer's path through it, and the optical change while walking",
     "role": "kinetic participation",
     "altDraft": "Link card describing a field of hanging yellow tubes a viewer walks through",
     "captionDraft": "Jesús Rafael Soto, Pénétrable BBL Jaune, 1999, Serpentine Galleries. You complete the work by walking through it; a still photograph cannot show the vibration of the field.",
@@ -7132,7 +7132,7 @@ export const SECTION_07_UNITS: ArtUnit[] = [
    {
     "question": "Neoconcretism broke from concretism by adding what?",
     "options": [
-     "Only larger and more precise industrial machines",
+     "Greater precision through industrial machinery",
      "Gold frames and museum pedestals for geometric works",
      "Classical portraiture and landscape as subject matter",
      "Body, time, feeling, and participation"
@@ -7152,7 +7152,7 @@ export const SECTION_07_UNITS: ArtUnit[] = [
      "Woven tapestry made for church and palace walls",
      "Static carved surfaces in marble and bronze",
      "Movement and optical instability",
-     "Printed text with no image or object attached"
+     "Printed statements of artistic intent"
     ],
     "answerIndex": 2,
     "explanation": "Movement, often viewer-driven, is the medium.",
@@ -7168,7 +7168,7 @@ export const SECTION_07_UNITS: ArtUnit[] = [
     "options": [
      "Didactics and liberation politics",
      "Tourist souvenir production for export markets",
-     "Only New York gallery fashion imported unchanged",
+     "Imitation of New York gallery trends",
      "Medieval manuscript illumination and workshop practice"
     ],
     "answerIndex": 0,
@@ -7183,9 +7183,9 @@ export const SECTION_07_UNITS: ArtUnit[] = [
    {
     "question": "Under dictatorship, mail art and actions offered what?",
     "options": [
-     "Freedom from any documentation or archival trace",
+     "Exemption from postal recordkeeping",
      "Circulation beyond watched galleries",
-     "Complete safety from surveillance in all circumstances",
+     "Legal immunity from postal surveillance",
      "Guaranteed museum acquisition and preservation later"
     ],
     "answerIndex": 1,
@@ -7203,7 +7203,7 @@ export const SECTION_07_UNITS: ArtUnit[] = [
      "The artist's name, dates, and national origin",
      "Whether a museum currently owns the work",
      "Duration, speed, and viewer path",
-     "That the work is made of physical materials at all"
+     "The visible contours of the moving parts"
     ],
     "answerIndex": 2,
     "explanation": "Behavior over time escapes a single frame.",
@@ -7212,9 +7212,9 @@ export const SECTION_07_UNITS: ArtUnit[] = [
    {
     "question": "Coded language in repressive settings should be read as what?",
     "options": [
-     "Always a failure to communicate with any audience",
-     "Proof that no public audience was ever intended",
-     "Decoration carrying no political meaning at all",
+     "Evidence of failed communication with viewers",
+     "A sign that the work was meant for private study",
+     "Ornament intended to soften visual contrasts",
      "Possibly protective strategy for makers"
     ],
     "answerIndex": 3,
@@ -7987,7 +7987,7 @@ export const SECTION_07_UNITS: ArtUnit[] = [
   "visuals": [
    {
     "kind": "image",
-    "spec": "Describe-and-link (no image reproduced): Wang Guangyi, Great Criticism: Coca-Cola, early 1990s, discussed in the Museum of Modern Art's post essay on exhibiting contemporary Chinese art in 1993; describe the propaganda-style figures, the brand script, flat color, and scale",
+    "spec": "Great Criticism: Coca-Cola, early 1990s, discussed in the Museum of Modern Art's post essay on exhibiting contemporary Chinese art in 1993; describe the propaganda-style figures, the brand script, flat color, and scale",
     "role": "quoted propaganda and brand",
     "altDraft": "Link card describing propaganda-style figures beneath a consumer brand script",
     "captionDraft": "Wang Guangyi, Great Criticism: Coca-Cola, early 1990s. Cultural Revolution figure types stand under a soft-drink logo; critique, mourning, and commodity have to be argued from context and date.",
@@ -7997,7 +7997,7 @@ export const SECTION_07_UNITS: ArtUnit[] = [
    },
    {
     "kind": "image",
-    "spec": "Describe-and-link (no image reproduced): Park Seo-bo, Writing 59-74-77, 1974/1977, pencil and oil on canvas, Museum of Modern Art; describe the repeated pushed marks, the soaked surface, and its relief",
+    "spec": "Writing 59-74-77, 1974/1977, pencil and oil on canvas, Museum of Modern Art; describe the repeated pushed marks, the soaked surface, and its relief",
     "role": "monochrome process",
     "altDraft": "Link card describing a near-monochrome canvas of repeated pushed marks",
     "captionDraft": "Park Seo-bo, Writing 59-74-77, 1974/1977, Museum of Modern Art. Repeated pencil lines pushed through wet paint: Dansaekhwa process and its promotion both belong in the account.",
@@ -8109,9 +8109,9 @@ export const SECTION_07_UNITS: ArtUnit[] = [
     "question": "Gao Minglu's history of Chinese avant-garde stresses what span?",
     "options": [
      "European academies and their Chinese students abroad",
-     "Only the years after 2000 and the art-market boom",
+     "The auction boom of the early 2000s",
      "Revolution, reform, and market opening",
-     "Ancient dynasties with no modern art movements"
+     "Imperial patronage from the Tang to the Qing"
     ],
     "answerIndex": 2,
     "explanation": "A century-long negotiation frames the avant-garde.",
@@ -8125,7 +8125,7 @@ export const SECTION_07_UNITS: ArtUnit[] = [
    {
     "question": "Kee argues Dansaekhwa's global face was what?",
     "options": [
-     "Hidden from all exhibitions and publications abroad",
+     "Suppressed by a Korean ban on overseas exhibitions",
      "Constructed through promotion networks",
      "Unrelated to the material process of the paintings",
      "Simply discovered by foreign critics without promotion"
@@ -8176,9 +8176,9 @@ export const SECTION_07_UNITS: ArtUnit[] = [
    {
     "question": "Quoting propaganda imagery in post-reform painting can do what?",
     "options": [
-     "Remove all political meaning from the quoted image",
+     "Automatically erase its political associations",
      "Critique, mourn, or commodify it",
-     "Only critique it, in every case and period",
+     "Guarantee a critical reading of the image",
      "Prove the artist supported the state that made it"
     ],
     "answerIndex": 1,
@@ -8188,8 +8188,8 @@ export const SECTION_07_UNITS: ArtUnit[] = [
    {
     "question": "Biennale and fair circuits tend to amplify which formats?",
     "options": [
-     "Local prints with no export or touring path",
-     "Private sketchbooks that are never exhibited",
+     "Prints for neighbourhood circulation",
+     "Private sketchbooks kept in artists' studios",
      "Large installation and painting",
      "Anonymous street banners and protest graphics"
     ],
@@ -8964,7 +8964,7 @@ export const SECTION_07_UNITS: ArtUnit[] = [
   "visuals": [
    {
     "kind": "image",
-    "spec": "Describe-and-link (no image reproduced): Seydou Keïta, Untitled, #313 [Woman Seated on Chair], 1956-57, printed 2001, gelatin silver print, Metropolitan Museum of Art; describe pose, cloth, chair, backdrop, and the sitter's address to the camera",
+    "spec": "Untitled, #313 [Woman Seated on Chair], 1956-57, printed 2001, gelatin silver print, Metropolitan Museum of Art; describe pose, cloth, chair, backdrop, and the sitter's address to the camera",
     "role": "studio portraiture",
     "altDraft": "Link card describing a posed studio portrait of a seated woman in patterned cloth",
     "captionDraft": "Seydou Keïta, Untitled, #313 [Woman Seated on Chair], 1956-57, Metropolitan Museum of Art. A Bamako studio portrait made for the sitter and her family, decades before museums collected it.",
@@ -8974,7 +8974,7 @@ export const SECTION_07_UNITS: ArtUnit[] = [
    },
    {
     "kind": "image",
-    "spec": "Describe-and-link (no image reproduced): El Anatsui, Dusasa II, 2007, aluminum bottle caps and copper wire, Metropolitan Museum of Art; describe the joined metal units, stitching, drape, scale, and installation variation",
+    "spec": "Dusasa II, 2007, aluminum bottle caps and copper wire, Metropolitan Museum of Art; describe the joined metal units, stitching, drape, scale, and installation variation",
     "role": "sculpture and material",
     "altDraft": "Link card describing a large shimmering hanging made of joined metal pieces",
     "captionDraft": "El Anatsui, Dusasa II, 2007, Metropolitan Museum of Art. Thousands of bottle-cap units are stitched into a cloth-like sheet whose drape changes at every installation.",
@@ -9077,8 +9077,8 @@ export const SECTION_07_UNITS: ArtUnit[] = [
     "options": [
      "Plural practices across regions and media",
      "One style shared across a whole continent",
-     "Only traditional carving, weaving, and beadwork",
-     "Only work made for foreign biennales and fairs"
+     "A continuation of inherited craft traditions",
+     "An export genre defined by foreign art fairs"
     ],
     "answerIndex": 0,
     "explanation": "Plurality is Kasfir's starting point.",
@@ -9109,7 +9109,7 @@ export const SECTION_07_UNITS: ArtUnit[] = [
    {
     "question": "Enwezor's Snap Judgments pushed photography beyond what?",
     "options": [
-     "Any use of cameras, film, or studio lighting",
+     "The technical limits of studio lighting",
      "Portraits of named, identifiable individuals",
      "Documentary stereotypes of Africa",
      "Exhibition of photographs inside museum galleries"
@@ -9144,7 +9144,7 @@ export const SECTION_07_UNITS: ArtUnit[] = [
     "question": "Biennale-friendly formats can skew visibility toward what?",
     "options": [
      "Works that cannot be transported or photographed",
-     "Only small private drawings and sketchbooks",
+     "Intimate studies in artists' private sketchbooks",
      "Anonymous shop signage made for local streets",
      "Large installation and photographable work"
     ],
@@ -9935,7 +9935,7 @@ export const SECTION_07_UNITS: ArtUnit[] = [
   "visuals": [
    {
     "kind": "image",
-    "spec": "Describe-and-link (no image reproduced): Etel Adnan, untitled leporello, 1970, Tate; describe the folded book format, handwritten script, color passages, and landscape memory",
+    "spec": "Untitled leporello, 1970, Tate; describe the folded book format, handwritten script, color passages, and landscape memory",
     "role": "script and landscape",
     "altDraft": "Link card describing a folded book with script and color passages",
     "captionDraft": "Etel Adnan, untitled leporello, 1970, Tate. Handwritten lines of poetry and washes of color unfold together; language, landscape, and exile meet in one object.",
@@ -9945,7 +9945,7 @@ export const SECTION_07_UNITS: ArtUnit[] = [
    },
    {
     "kind": "image",
-    "spec": "Describe-and-link (no image reproduced): Walid Raad and The Atlas Group, My neck is thinner than a hair: Engines, 1996-2001, Museum of Modern Art; describe the arranged photographs of car engines and the relation between real documents and the invented archive",
+    "spec": "My neck is thinner than a hair: Engines, 1996-2001, Museum of Modern Art; describe the arranged photographs of car engines and the relation between real documents and the invented archive",
     "role": "archive and evidence",
     "altDraft": "Link card describing arranged photographs of car engines presented as an archive",
     "captionDraft": "Walid Raad and The Atlas Group, My neck is thinner than a hair: Engines, 1996-2001, Museum of Modern Art. Photographs of engines from Beirut car bombs are filed inside an archive the artist partly invented; the framing is part of the evidence.",
@@ -10047,7 +10047,7 @@ export const SECTION_07_UNITS: ArtUnit[] = [
     "question": "Shabout locates calligraphy debates where?",
     "options": [
      "In tourist markets selling souvenirs to visitors",
-     "Only in medieval manuscript workshops and libraries",
+     "In disputes among medieval manuscript copyists",
      "Outside modernity, in timeless religious tradition",
      "Inside new national cultures and modernity"
     ],
@@ -10064,8 +10064,8 @@ export const SECTION_07_UNITS: ArtUnit[] = [
     "question": "Daftari's Without Boundary refused which framing?",
     "options": [
      "A single boundary or identity label",
-     "Exhibition inside a museum building of any kind",
-     "Any mention of language, script, or calligraphy",
+     "Presentation in modern art museums",
+     "Discussion of script as a visual form",
      "Artists working in diaspora cities outside the region"
     ],
     "answerIndex": 0,
@@ -10080,9 +10080,9 @@ export const SECTION_07_UNITS: ArtUnit[] = [
    {
     "question": "Archive-based practice typically uses documents to do what?",
     "options": [
-     "Prove that official history was always complete",
+     "Confirm the accuracy of official war records",
      "Question official history and recover memory",
-     "Replace all other materials an artist might use",
+     "Establish paper as the preferred artistic medium",
      "Hide the gaps left by war and censorship"
     ],
     "answerIndex": 1,
@@ -10097,10 +10097,10 @@ export const SECTION_07_UNITS: ArtUnit[] = [
    {
     "question": "Macdonald argues heritage is best understood as what?",
     "options": [
-     "A legal term with no social or political meaning",
+     "A legal status determined by property deeds",
      "Simply preserved unchanged from the past itself",
      "Made in present institutions and practices",
-     "Only ancient objects kept in glass cases"
+     "A class of antiquities defined by their age"
     ],
     "answerIndex": 2,
     "explanation": "Memory is produced in the present.",
@@ -10913,7 +10913,7 @@ export const SECTION_07_UNITS: ArtUnit[] = [
   "visuals": [
    {
     "kind": "image",
-    "spec": "Describe-and-link (no image reproduced): Emily Kam Kngwarray, Untitled (awely), 1994, National Gallery of Australia; describe scale, mark-making, and the public level of the story only, as the holder presents it",
+    "spec": "Untitled (awely), 1994, National Gallery of Australia; describe scale, mark-making, and the public level of the story only, as the holder presents it",
     "role": "country and public story",
     "altDraft": "Link card describing a large painting of rhythmic marks and pathways",
     "captionDraft": "Emily Kam Kngwarray, Untitled (awely), 1994, National Gallery of Australia. An Anmatyerr artist's painting of country and ceremony at the level the holder makes public; restricted knowledge is not summarized here.",
@@ -10923,7 +10923,7 @@ export const SECTION_07_UNITS: ArtUnit[] = [
    },
    {
     "kind": "image",
-    "spec": "Describe-and-link (no image reproduced): Lisa Reihana, in Pursuit of Venus [infected], 2015-17, panoramic video, Museum of New Zealand Te Papa Tongarewa; describe the scrolling panorama, the encounter scenes, and the public framing the holder gives",
+    "spec": "In Pursuit of Venus [infected], 2015-17, panoramic video, Museum of New Zealand Te Papa Tongarewa; describe the scrolling panorama, the encounter scenes, and the public framing the holder gives",
     "role": "customary form, contemporary life",
     "altDraft": "Link card describing a wide panoramic video of encounter scenes",
     "captionDraft": "Lisa Reihana, in Pursuit of Venus [infected], 2015-17, Te Papa. A Ngāpuhi, Ngāti Hine, and Ngāi Tū artist restages Pacific encounter as a moving panorama that answers colonial wallpaper.",
@@ -11032,7 +11032,7 @@ export const SECTION_07_UNITS: ArtUnit[] = [
     "question": "Morphy embeds Aboriginal art in which relations?",
     "options": [
      "Tourist demand and souvenir production formats",
-     "Only formal color and composition relationships",
+     "Color harmony and visual balance",
      "Law, kinship, and country",
      "European academy training and exhibition history"
     ],
@@ -11061,9 +11061,9 @@ export const SECTION_07_UNITS: ArtUnit[] = [
     "question": "Art markets for Indigenous work have done what pair of things?",
     "options": [
      "Funded communities and distorted formats",
-     "Only harmed communities and never funded anyone",
-     "Removed all questions of attribution and benefit",
-     "Ended customary practice in every community"
+     "Diverted sales income and bankrupted art centers",
+     "Settled authorship and standardized profit sharing",
+     "Displaced customary arts and ended apprenticeships"
     ],
     "answerIndex": 0,
     "explanation": "Income and distortion arrive together.",
@@ -11861,7 +11861,7 @@ export const SECTION_07_UNITS: ArtUnit[] = [
   "visuals": [
    {
     "kind": "image",
-    "spec": "Describe-and-link (no image reproduced): Cindy Sherman, Untitled Film Still #21, 1978, gelatin silver print, Museum of Modern Art; describe costume, pose, set, implied narrative, and the artist as her own model",
+    "spec": "Untitled Film Still #21, 1978, gelatin silver print, Museum of Modern Art; describe costume, pose, set, implied narrative, and the artist as her own model",
     "role": "staged identity",
     "altDraft": "Link card describing a staged scene with a costumed figure in a city setting",
     "captionDraft": "Cindy Sherman, Untitled Film Still #21, 1978, Museum of Modern Art. A fiction built for the camera at the start of this unit's period: the artist plays a film character who never existed.",
@@ -11871,7 +11871,7 @@ export const SECTION_07_UNITS: ArtUnit[] = [
    },
    {
     "kind": "image",
-    "spec": "Describe-and-link (no image reproduced): Bill Viola, Five Angels for the Millennium, 2001, video installation co-acquired by Tate, the Whitney Museum, and the Centre Pompidou; describe the screens, darkness, sound, loop, seating, and viewer path",
+    "spec": "Five Angels for the Millennium, 2001, video installation co-acquired by Tate, the Whitney Museum, and the Centre Pompidou; describe the screens, darkness, sound, loop, seating, and viewer path",
     "role": "time-based installation",
     "altDraft": "Link card describing a dark room with large projected moving images",
     "captionDraft": "Bill Viola, Five Angels for the Millennium, 2001, Tate, Whitney Museum, and Centre Pompidou. Made just after this unit's 1980-2000 frame, it shows where video installation went next: duration and room conditions belong in any description.",
@@ -11995,9 +11995,9 @@ export const SECTION_07_UNITS: ArtUnit[] = [
     "question": "Kwon analyzes site-specific work through which combination?",
     "options": [
      "Place, institution, and discourse",
-     "Only the artist's biography and intentions",
-     "Only the physical floor plan of the gallery",
-     "Only ticket sales, attendance, and press coverage"
+     "Artist biography and personal intentions",
+     "Gallery dimensions and floor plans",
+     "Ticket sales, attendance, and reviews"
     ],
     "answerIndex": 0,
     "explanation": "Site is physical, institutional, and discursive.",
@@ -12030,7 +12030,7 @@ export const SECTION_07_UNITS: ArtUnit[] = [
     "options": [
      "Artists working outside Europe and North America",
      "Works that last longer than one hour in a gallery",
-     "Any use of conversation or shared meals in art",
+     "The use of meals as an artistic medium",
      "Harmony staged without antagonism"
     ],
     "answerIndex": 3,
@@ -12067,7 +12067,7 @@ export const SECTION_07_UNITS: ArtUnit[] = [
     "question": "Participants in social practice hold which separate claims?",
     "options": [
      "Ownership of the museum building and its collection",
-     "Copyright in every artwork shown in the project",
+     "Automatic joint copyright in the artist’s work",
      "Privacy and image claims of their own",
      "Authority over city planning and public space law"
     ],
@@ -12845,7 +12845,7 @@ export const SECTION_07_UNITS: ArtUnit[] = [
   "visuals": [
    {
     "kind": "image",
-    "spec": "Describe-and-link (no image reproduced): Jochen Gerz and Esther Shalev-Gerz, Monument Against Fascism, 1986-93, Hamburg-Harburg, documented on the artist's site; describe the lead-clad column, public inscriptions, staged lowering, and disappearance",
+    "spec": "Monument Against Fascism, 1986-93, Hamburg-Harburg, documented on the artist's site; describe the lead-clad column, public inscriptions, staged lowering, and disappearance",
     "role": "counter-monument",
     "altDraft": "Link card describing a tall column that sank into the ground over years",
     "captionDraft": "Jochen Gerz and Esther Shalev-Gerz, Monument Against Fascism, 1986-93, Hamburg-Harburg. Citizens inscribed the 12-meter column, which was lowered in stages until it vanished in 1993. Content note: the work addresses fascism and public complicity.",
@@ -12855,7 +12855,7 @@ export const SECTION_07_UNITS: ArtUnit[] = [
    },
    {
     "kind": "image",
-    "spec": "Describe-and-link (no image reproduced): Constitution Hill, Johannesburg, former prison and fort, now the Constitutional Court and museums; describe the site, the preserved prison buildings, names and languages in the displays, and ceremony space",
+    "spec": "Johannesburg, former prison and fort, now the Constitutional Court and museums; describe the site, the preserved prison buildings, names and languages in the displays, and ceremony space",
     "role": "public memory and naming",
     "altDraft": "Link card describing a former prison site now housing a court and museums",
     "captionDraft": "Constitution Hill, Johannesburg. A former prison where anti-apartheid detainees were held now houses South Africa's Constitutional Court and museums; present use is part of the memorial.",
@@ -12961,10 +12961,10 @@ export const SECTION_07_UNITS: ArtUnit[] = [
    {
     "question": "Piotrowski argues Eastern European art needs what historiography?",
     "options": [
-     "A single Western timeline applied to every country in the region",
+     "A chronology based on Western European stylistic movements",
      "Its own account of art under state socialism, 1945-89",
-     "No art history at all before the year 1989",
-     "Only biographies of state officials and ministers"
+     "A chronology beginning with the fall of communism in 1989",
+     "A biographical history of party leaders and culture ministers"
     ],
     "answerIndex": 1,
     "explanation": "Regional timelines differ from Western defaults.",
@@ -12979,7 +12979,7 @@ export const SECTION_07_UNITS: ArtUnit[] = [
     "question": "Coombes studies post-apartheid memory through which materials?",
     "options": [
      "Export statistics for minerals and manufactured goods",
-     "Only private diaries that were never shown in public",
+     "Unpublished diaries and private family letters",
      "Medieval manuscripts, relics, and church treasures",
      "Museums, monuments, and visual culture"
     ],
@@ -13030,7 +13030,7 @@ export const SECTION_07_UNITS: ArtUnit[] = [
     "question": "Macdonald treats heritage memory as produced by what?",
     "options": [
      "Weather, erosion, and decay acting exclusively",
-     "Only ancient objects kept in museum storage",
+     "The intrinsic historical value of stored antiquities",
      "The past acting entirely on its own over time",
      "Institutions, tourism, and identity politics"
     ],
@@ -13046,10 +13046,10 @@ export const SECTION_07_UNITS: ArtUnit[] = [
    {
     "question": "Nostalgia and condemnation in post-socialist memory can do what?",
     "options": [
-     "Prove that repression never actually happened",
+     "Disprove accounts of state repression",
      "Coexist in one work and one public",
-     "Never appear within the same public or artwork",
-     "Cancel all need for evidence about repression"
+     "Divide audiences into mutually exclusive camps",
+     "Substitute for evidence of political repression"
     ],
     "answerIndex": 1,
     "explanation": "Ambivalence is a documented response.",
@@ -13795,7 +13795,7 @@ export const SECTION_07_UNITS: ArtUnit[] = [
   "visuals": [
    {
     "kind": "image",
-    "spec": "Describe-and-link (no image reproduced): Venice Biennale national pavilions, Giardini, Venice, documented by La Biennale di Venezia; describe the pavilion structure, national representation, visitor flow, and funding signage",
+    "spec": "Giardini, Venice, documented by La Biennale di Venezia; describe the pavilion structure, national representation, visitor flow, and funding signage",
     "role": "biennale system",
     "altDraft": "Link card describing national pavilion buildings in exhibition gardens",
     "captionDraft": "Venice Biennale national pavilions, La Biennale di Venezia. Belgium built the first foreign pavilion in the Giardini in 1907; nation, funder, and curator still frame the art inside each one.",
@@ -13805,7 +13805,7 @@ export const SECTION_07_UNITS: ArtUnit[] = [
    },
    {
     "kind": "image",
-    "spec": "Describe-and-link (no image reproduced): Benin plaque, 16th-17th century, brass relief plaque from Benin City, British Museum (Af1898,0115.26); describe the plaque, the label language, and the ownership history as the holder states it",
+    "spec": "16th-17th century, brass relief plaque from Benin City, British Museum (Af1898,0115.26); describe the plaque, the label language, and the ownership history as the holder states it",
     "role": "provenance and restitution",
     "altDraft": "Link card describing a brass relief plaque displayed in a museum case",
     "captionDraft": "Benin plaque, 16th-17th century, British Museum. Looted from Benin City in 1897 and donated by the Secretary of State for Foreign Affairs; return claims are part of its present history, and the holder's own page states the contested provenance.",
@@ -13919,7 +13919,7 @@ export const SECTION_07_UNITS: ArtUnit[] = [
      "Global biennale, museum, and market circuits",
      "Ancient trade routes and medieval guild systems",
      "National schools developing in complete isolation",
-     "Only individual artist biography and intention"
+     "Individual artists’ biographies and intentions"
     ],
     "answerIndex": 0,
     "explanation": "Circuits, not nations alone, structure visibility.",
@@ -13936,7 +13936,7 @@ export const SECTION_07_UNITS: ArtUnit[] = [
      "Proof of future historical importance and canonization",
      "Exact measures of artistic quality and importance",
      "Symbolic meanings made by market actors",
-     "No meaning beyond the raw numbers themselves"
+     "A neutral record of production expenses"
     ],
     "answerIndex": 2,
     "explanation": "Price meaning is socially constructed.",
@@ -13950,8 +13950,8 @@ export const SECTION_07_UNITS: ArtUnit[] = [
    {
     "question": "Hicks connects Benin Bronzes in Western museums to what?",
     "options": [
-     "Voluntary gifts in every documented case of transfer",
-     "Modern art fair promotion and gallery marketing only",
+     "Diplomatic gifts from the Benin royal court",
+     "Art fair promotion and gallery marketing",
      "Ancient Roman trade networks across the Mediterranean",
      "Colonial violence and restitution claims"
     ],
@@ -13970,7 +13970,7 @@ export const SECTION_07_UNITS: ArtUnit[] = [
      "Undersea wrecks and salvage in the Atlantic",
      "French museums, from African contexts",
      "Private homes and collections in North America",
-     "Temples and shrines in Southeast Asia only"
+     "Buddhist temples and shrines in Southeast Asia"
     ],
     "answerIndex": 1,
     "explanation": "The report addressed French museum holdings.",
@@ -13984,10 +13984,10 @@ export const SECTION_07_UNITS: ArtUnit[] = [
    {
     "question": "Museum open access mainly releases which works?",
     "options": [
-     "All contemporary art, without any exception",
+     "Copyrighted works from recent exhibitions",
      "Works still owned and controlled by living artists",
      "Public-domain works the museum holds",
-     "Any image that can be found on the internet"
+     "Copyrighted images posted on museum websites"
     ],
     "answerIndex": 2,
     "explanation": "Open access does not clear in-copyright art.",
@@ -14762,7 +14762,7 @@ export const SECTION_07_UNITS: ArtUnit[] = [
   "visuals": [
    {
     "kind": "image",
-    "spec": "Describe-and-link (no image reproduced): Rafael Lozano-Hemmer, Pulse Room, 2006, interactive installation documented on the artist's site; describe the sensors, participant input, hanging light bulbs, and the system as documented",
+    "spec": "Pulse Room, 2006, interactive installation documented on the artist's site; describe the sensors, participant input, hanging light bulbs, and the system as documented",
     "role": "interactive system",
     "altDraft": "Link card describing participants activating a room of hanging light bulbs through sensors",
     "captionDraft": "Rafael Lozano-Hemmer, Pulse Room, 2006. Sensors read each visitor's heartbeat and set a bulb pulsing; input, system, and output must be distinguished. Editions are held by museums including the Museum of Modern Art.",
@@ -14772,7 +14772,7 @@ export const SECTION_07_UNITS: ArtUnit[] = [
    },
    {
     "kind": "image",
-    "spec": "Describe-and-link (no image reproduced): Refik Anadol, Unsupervised, 2022-23, Museum of Modern Art; describe the dataset, the model trained on the museum's collection data, projection scale, and credits as stated",
+    "spec": "Unsupervised, 2022-23, Museum of Modern Art; describe the dataset, the model trained on the museum's collection data, projection scale, and credits as stated",
     "role": "model-based installation",
     "altDraft": "Link card describing immersive projected flows derived from a dataset",
     "captionDraft": "Refik Anadol, Unsupervised, 2022-23, Museum of Modern Art. A model trained on the museum's own collection data generates the flows; dataset, model, and credits are part of the work's account.",
@@ -14879,7 +14879,7 @@ export const SECTION_07_UNITS: ArtUnit[] = [
     "question": "Manovich analyzes new media through which operations?",
     "options": [
      "Print runs, bookbinding, and edition sizes",
-     "Only oil painting, fresco, and panel techniques",
+     "Oil glazing, fresco, and panel painting",
      "Guild training, patronage, and workshop hierarchy",
      "Database, interface, and software"
     ],
@@ -14913,9 +14913,9 @@ export const SECTION_07_UNITS: ArtUnit[] = [
     "question": "Crawford insists AI systems depend on what costs?",
     "options": [
      "Materials, labor, data, and energy",
-     "Only the artist's imagination and intentions",
+     "Artists’ creative fees and royalties",
      "Museum ticket sales and exhibition attendance",
-     "Free computation with no physical infrastructure"
+     "Cloud fees in place of hardware costs"
     ],
     "answerIndex": 0,
     "explanation": "Planetary costs ground AI claims.",
@@ -14946,9 +14946,9 @@ export const SECTION_07_UNITS: ArtUnit[] = [
    {
     "question": "Demos links ecological art to decolonizing what?",
     "options": [
-     "Classical landscape conventions and composition alone",
+     "The perspective rules of landscape painting",
      "Nature and colonial history together",
-     "Only digital platforms, servers, and networks",
+     "Digital platforms and software interfaces",
      "Museum gift shops, cafes, and retail spaces"
     ],
     "answerIndex": 1,
@@ -14963,9 +14963,9 @@ export const SECTION_07_UNITS: ArtUnit[] = [
    {
     "question": "Authorship in model-based work should be credited as what?",
     "options": [
-     "Only the buyer of the final generated output",
-     "Anonymous in every documented case of use",
-     "Solely the model, with no human roles at all",
+     "Assigned to the buyer of the generated work",
+     "Anonymous because the model generates the image",
+     "Attributed to the model as autonomous creator",
      "Shared by artist, coders, and data makers"
     ],
     "answerIndex": 3,

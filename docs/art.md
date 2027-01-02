@@ -62,8 +62,8 @@ and stand-in imagery for in-copyright works are not used;
 contemporary works that cannot be shown are described and
 linked, with the constraint taught in-unit.
 
-119 records live in generated `src/lib/art/image-records.ts`
-(Wave A: 56, sections 1, 2, 3, 4, 10; Wave B+C: 63, sections
+118 records live in generated `src/lib/art/image-records.ts`
+(Wave A: 56, sections 1, 2, 3, 4, 10; Wave B+C: 62, sections
 5, 6, 8, 9, 11, 12, 13); derivatives were uploaded and
 size-verified (224/224 Wave A, 252/252 Wave B+C) before the
 records landed, manifest last. Review-required, unfilled, and
@@ -94,7 +94,7 @@ citation XOR + source resolution, quiz cueing at chance,
 disclosure absence (mutation-proven, credit-line fixtures),
 image-rights absence (mutation-proven), alt/long-description,
 host guards both ways, noindex, 390px clipping on hub/section/
-unit, lecture fingerprint/whitelist (184 lectures, 119 image
+unit, lecture fingerprint/whitelist (184 lectures, 118 image
 records), auth inertness, and the label/body/lecture agreement
 gate (`scripts/art-label-agreement-gate.py`, also
 `npm run art:gates`): title/slug coverage per layer, TF-IDF

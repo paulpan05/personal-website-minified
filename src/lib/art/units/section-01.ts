@@ -20,12 +20,7 @@ export const SECTION_01_UNITS: ArtUnit[] = [
     "bullets": [
      {
       "text": "Viewers form a gist of a scene very fast, then sample details selectively; a timed protocol counteracts that sampling bias by forcing coverage of edges, ground, and minor passages.",
-      "sourceRefs": [
-       {
-        "source": "arnheim-1974",
-        "locator": "introduction and chapter on balance"
-       }
-      ]
+      "synthesis": "Protocol rationale for the timed passes; the element vocabulary used in the inventory follows Arnheim on balance and visual structure, but the gist claim itself is not Arnheim's."
      },
      {
       "text": "Gombrich argues that seeing is never innocent: prior images and expectations shape what a viewer notices, so description must be checked against the object, not memory of similar works.",
@@ -59,7 +54,7 @@ export const SECTION_01_UNITS: ArtUnit[] = [
       "synthesis": "Relational pass operationalizes Arnheim on balance/dynamics and Kress and van Leeuwen on salience and framing."
      },
      {
-      "text": "Minutes 7-10, questions: list what description cannot settle (date, maker, use, meaning) and what evidence outside the image would be needed.",
+      "text": "Minutes 7-10, questions and judgment: list what description cannot settle (date, maker, use, meaning) and what evidence outside the image would be needed, then state one judgment with its criteria named, tied to observations recorded in the earlier passes.",
       "sourceRefs": [
        {
         "source": "rose-2016",
@@ -172,13 +167,15 @@ export const SECTION_01_UNITS: ArtUnit[] = [
    },
    {
     "kind": "image",
-    "spec": "A visually dense pre-1900 work with clear figure-ground relations, full view plus one detail crop; no sacred/restricted subject.",
+    "spec": "Katsushika Hokusai, Under the Wave off Kanagawa (The Great Wave), 1830/33, colour woodblock print, Art Institute of Chicago: the practice object for the ten-minute protocol. Inventory edges and ground before the centre.",
     "role": "Practice object for the protocol",
-    "altDraft": "A detailed historical artwork shown whole, with a magnified detail beside it.",
-    "captionDraft": "Practice object: inventory edges and ground before the center.",
+    "altDraft": "A huge curling wave with claw-like foam looms over three long boats, with snow-capped Mount Fuji small beneath its hollow.",
+    "captionDraft": "Katsushika Hokusai, Under the Wave off Kanagawa (1830/33), colour woodblock print, Art Institute of Chicago: practice object — inventory edges and ground before the centre.",
     "imageQuery": "Met Open Access public domain painting detail",
     "rightsNote": "Show only a public-domain or CC0 image of this subject (A visually dense pre-1900 work with clear figure-ground relations, full view plus one detail crop; no sacred/restricted subject) whose holder record confirms that status; a cleared license does not by itself settle sacred, restricted, or contested-provenance questions.",
-    "auditNotes": "Selection: holder-verified CC0/public-domain image only; verify license per image before publication. Protocol/provenance screen required; if no image clears both license and protocol, omit it or use a diagram or describe-and-link treatment with a new caption. This subject can involve sacred, royal, funerary, or contested-provenance material: specific community guidance and provenance govern, and provenance belongs in the caption where relevant."
+    "auditNotes": "Selection: holder-verified CC0/public-domain image only; verify license per image before publication. Protocol/provenance screen required; if no image clears both license and protocol, omit it or use a diagram or describe-and-link treatment with a new caption. This subject can involve sacred, royal, funerary, or contested-provenance material: specific community guidance and provenance govern, and provenance belongs in the caption where relevant.",
+    "holderName": "The Art Institute of Chicago",
+    "holderUrl": "https://www.artic.edu/artworks/24645"
    },
    {
     "kind": "diagram",
@@ -212,7 +209,7 @@ export const SECTION_01_UNITS: ArtUnit[] = [
     "synthesis": "Teaching protocol."
    },
    {
-    "front": "Give an example of smuggled inference.",
+    "front": "Give an example of smuggled judgment.",
     "back": "Calling a gold-ground icon 'flat and primitive' as if that were observation; flatness is observed, 'primitive' already judges.",
     "synthesis": "Worked example from the Byzantine case in study."
    },
@@ -268,30 +265,25 @@ export const SECTION_01_UNITS: ArtUnit[] = [
    {
     "question": "Why does the protocol delay judgment?",
     "options": [
-     "Description matters and interpretation never does",
-     "Judgment has no place in serious art study",
+     "Description is the final goal of analysis",
+     "Judgment belongs to criticism, outside art study",
      "First impressions sample details selectively",
      "Slow viewers eventually reach the same verdict"
     ],
     "answerIndex": 2,
     "explanation": "Fast gist formation biases which details get noticed; timed coverage counteracts it.",
-    "sourceRefs": [
-     {
-      "source": "arnheim-1974",
-      "locator": "introduction and balance"
-     }
-    ]
+    "synthesis": "Protocol rationale: gist formation and selective sampling are what the timed passes counteract."
    },
    {
     "question": "A gold ground described as 'failed perspective' is an example of what?",
     "options": [
      "Figure-ground reversal between saint and ground",
-     "Smuggled inference",
+     "Smuggled judgment",
      "Material analysis of the gold leaf and bole",
      "Iconographic identification from attributes"
     ],
     "answerIndex": 1,
-    "explanation": "It presents an interpretation, measured against a foreign standard, as if it were a seen fact.",
+    "explanation": "It presents a verdict, measured against a foreign standard, as if it were a seen fact: judgment smuggled into observation, not an inference drawn from it.",
     "synthesis": "Byzantine example in study."
    },
    {
@@ -300,7 +292,7 @@ export const SECTION_01_UNITS: ArtUnit[] = [
      "The sequence of sections as it unrolls",
      "A single fixed viewpoint for the whole scroll",
      "The dimensions of its mounting silk and storage box",
-     "Only its final scene, shown fully opened"
+     "The closing scene as a summary of the scroll"
     ],
     "answerIndex": 0,
     "explanation": "Handscrolls are viewed by unrolling in sequence, so order is part of the evidence.",
@@ -332,7 +324,7 @@ export const SECTION_01_UNITS: ArtUnit[] = [
     "question": "Noting 'seen as a small screen image' in your record matters because reproductions change what?",
     "options": [
      "The work's date and place of making",
-     "Only the frame, never the image itself",
+     "The frame's original finish",
      "The artist's original intentions for display",
      "Scale, color, and surface"
     ],
@@ -347,8 +339,8 @@ export const SECTION_01_UNITS: ArtUnit[] = [
    }
   ],
   "practice": {
-   "prompt": "Use Work A in the materials below. Run the full ten-minute protocol in writing: three columns (observation, inference, judgment), timed passes, and a final list of questions description cannot settle. If you also have access to a reproduction of a dense historical work, you may repeat the protocol on it, but Work A alone is enough.",
-   "materials": "Work A (described image): a crowded interior scene. At the left edge a hand holding a letter is cut off by the frame. A woman in a blue dress stands right of center, lit from a window at upper left; a dark curtain fills the top right corner. On a table in the lower center sit a globe, an open book, and a small dog looking out at the viewer. The floor tiles recede diagonally; the back wall holds a framed picture-within-the-picture showing a landscape. Colors: deep blue, warm brown, one red cushion. The darkest passage is the curtain; the lightest is the woman's forehead and the letter.",
+   "prompt": "Run the full ten-minute protocol on the work reproduced in this unit's visuals: Katsushika Hokusai, Under the Wave off Kanagawa (The Great Wave), 1830/33, colour woodblock print, Art Institute of Chicago, linked in the materials below. Minutes 0–3 inventory only, 3–7 relations, 7–10 questions and inferences labelled as inferences. Keep observation, inference, and judgment in three separate columns, map your eye path on a blank rectangle, and finish by listing what ten minutes changed. If the reproduction does not load, use the Art Institute of Chicago record in the materials — do not substitute an imagined picture.",
+   "materials": "Supplied work: Katsushika Hokusai, Under the Wave off Kanagawa (Kanagawa oki nami ura), also known as The Great Wave, from Thirty-Six Views of Mount Fuji, 1830/33, colour woodblock print (oban), 25.4 × 37.6 cm, Art Institute of Chicago: https://www.artic.edu/artworks/24645 Look at the actual reproduction on this page or at that record: a huge curling wave with claw-like foam looms over three long boats, with snow-capped Mount Fuji small beneath its hollow. Inventory edges and ground before the centre; note signature and cartouches only if you can actually see them at the size shown.",
    "rubric": [
     "Observation column contains only pointable statements, checked line by line",
     "Edges, ground, and minor passages are covered, not only the center",
@@ -365,7 +357,7 @@ export const SECTION_01_UNITS: ArtUnit[] = [
     "Slide: practice image whole; model a three-minute inventory aloud.",
     "Slide: detail crop; show an inference tied to a named observation.",
     "Slide: handscroll sequence diagram; say format changes description.",
-    "Slide: gold-ground icon; name smuggled inference.",
+    "Slide: gold-ground icon; name smuggled judgment.",
     "Slide: protocol timeline; assign the ten-minute practice."
    ],
    "deepBeats": [
@@ -377,16 +369,19 @@ export const SECTION_01_UNITS: ArtUnit[] = [
     "Slide: question pass; list what looking cannot settle.",
     "Slide: handscroll sequence; describe in viewing order.",
     "Slide: Yoruba carving; describe hierarchy before meaning.",
-    "Slide: Byzantine icon; catch smuggled inference.",
+    "Slide: Byzantine icon; catch smuggled judgment.",
     "Slide: Andean textile; describe repeat units first.",
     "Slide: reproduction comparison; note scale, color, surface changes.",
     "Slide: protocol screen panel; state limits on looking itself.",
     "Slide: worked three-column example; audit each line's column.",
-    "Slide: Crowded interior inventoried from the borders inward — covering the margins first keeps the center from taking over.",
+    "Slide: Hokusai print inventoried from the borders inward — covering the margins first keeps the center from taking over.",
     "Slide: Forehead, letter and dog sorted between two columns — borderline sentences show where pointing stops and arguing begins.",
     "Slide: Third worksheet column with a criterion written above the verdict — judgment needs a declared yardstick and open questions need named evidence.",
     "Slide: Three cited readings beside the claim each can support — a source backs a general point but cannot inspect your worksheet for you.",
-    "Slide: Blank rectangle with numbered dots and arrows over the interior's layout — your viewing path reveals salience and skipped regions.",
+    "Slide: Blank rectangle with numbered dots and arrows over the print's layout — your viewing path reveals salience and skipped regions.",
+    "Slide: Three-column worksheet tracing the wave above the boats; say a prediction about the boats goes beyond their visible position",
+    "Slide: Handscroll sequence table with two arrangements of three figures; say changing the order changes the experience of scale",
+    "Slide: Viewing path map with separate counts for first visits and returns; say repeated visits and long pauses require different records",
     "Slide: practice brief and rubric; close with evidence discipline."
    ],
    "deepScript": [
@@ -468,7 +463,7 @@ export const SECTION_01_UNITS: ArtUnit[] = [
     },
     {
      "beat": "Slide: relational pass; trace repeats, contrasts, eye path.",
-     "narration": "Here the focus narrows to relational pass. Minutes 3 to 7, relations: compare parts (repetition, contrast, alignment, figure against ground) and note where the eye travels and where it stops. In the next minutes, compare parts of the work with each other. Test yourself: What belongs in minutes 0 to 3 of the protocol? Inventory only: visible elements and locations, with no meaning words. Look for repeats, contrasts, and surprises. Look at the image: record where your eye went; the path is evidence about salience. Note sizes compared with each other, and note what is sharp, blurred, bright, or dark. Use Work A in the practice materials.",
+     "narration": "Here the focus narrows to relational pass. Minutes 3 to 7, relations: compare parts (repetition, contrast, alignment, figure against ground) and note where the eye travels and where it stops. In the next minutes, compare parts of the work with each other. Test yourself: What belongs in minutes 0 to 3 of the protocol? Inventory only: visible elements and locations, with no meaning words. Look for repeats, contrasts, and surprises. Look at the image: record where your eye went; the path is evidence about salience. Note sizes compared with each other, and note what is sharp, blurred, bright, or dark. Use Hokusai's Under the Wave off Kanagawa (1830/33), reproduced in this unit's visuals and linked in the practice materials.",
      "slideTitle": "Relational Pass",
      "slideBullets": [
       "Minutes 3 to 7, relations: compare parts (repetition, contrast, alignment, figure against ground)…",
@@ -543,7 +538,7 @@ export const SECTION_01_UNITS: ArtUnit[] = [
      ]
     },
     {
-     "beat": "Slide: Byzantine icon; catch smuggled inference.",
+     "beat": "Slide: Byzantine icon; catch smuggled judgment.",
      "narration": "Read byzantine icon as evidence, not decoration. A Byzantine icon uses gold ground and frontal pose; describing its flatness as failed perspective is judgment smuggled into observation. Describe first what the gold ground and frontal figure do, then ask what kind of presence the image was made to create, before judging it by a later system.",
      "slideTitle": "Byzantine Icon",
      "slideBullets": [
@@ -560,7 +555,7 @@ export const SECTION_01_UNITS: ArtUnit[] = [
     },
     {
      "beat": "Slide: Andean textile; describe repeat units first.",
-     "narration": "Stay with Andean textile until its parts are clear. An Andean woven tunic (South America) carries pattern that can encode identity; slow description of repeat units precedes any claim about what the pattern says. A Yoruba carved door or palace post (West Africa) rewards describing repeated figures, scale hierarchy, and surface pattern before asking about proverb or court meaning. Test yourself: Give an example of smuggled inference. Calling a gold-ground icon 'flat and dismissive' as if that were observation; flatness is observed, 'dismissive' already judges. Hold your answer to this standard: judgment states its criteria explicitly. Most people glance at a picture for a few seconds, decide whether they like it, and move on.",
+     "narration": "Stay with Andean textile until its parts are clear. An Andean woven tunic (South America) carries pattern that can encode identity; slow description of repeat units precedes any claim about what the pattern says. A Yoruba carved door or palace post (West Africa) rewards describing repeated figures, scale hierarchy, and surface pattern before asking about proverb or court meaning. Test yourself: Give an example of smuggled judgment. Calling a gold-ground icon 'flat and primitive' as if that were observation; flatness is observed, 'primitive' already judges. Hold your answer to this standard: judgment states its criteria explicitly. Most people glance at a picture for a few seconds, decide whether they like it, and move on.",
      "slideTitle": "Andean Textile",
      "slideBullets": [
       "An Andean woven tunic (South America) carries pattern that can encode identity; slow…",
@@ -612,7 +607,7 @@ export const SECTION_01_UNITS: ArtUnit[] = [
     },
     {
      "beat": "Slide: worked three-column example; audit each line's column.",
-     "narration": "Use worked three-column example to test the claim that follows. A strong answer: inventory by region (edges, center, ground); relational notes (repeats, contrasts, eye path); two inferences each tied to named observations; one judgment with criteria stated; three open questions with evidence types (document, material test, context). At the left edge a hand holding a letter is cut off by the frame. Hold your answer to this standard: edges, ground, and minor passages are covered, not only the center. Minutes 0 to 3, inventory: list visible elements (line, shape, color, value, texture, scale relations) with locations, using no meaning words such as sad, holy, or dismissive. Ask what your eye keeps returning to, and what you had not noticed at first.",
+     "narration": "Use worked three-column example to test the claim that follows. A strong answer: inventory by region (edges, center, ground); relational notes (repeats, contrasts, eye path); two inferences each tied to named observations; one judgment with criteria stated; three open questions with evidence types (document, material test, context). At the left edge a hand holding a letter is cut off by the frame. Hold your answer to this standard: edges, ground, and minor passages are covered, not only the center. Minutes 0 to 3, inventory: list visible elements (line, shape, color, value, texture, scale relations) with locations, using no meaning words such as sad, holy, or primitive. Ask what your eye keeps returning to, and what you had not noticed at first.",
      "slideTitle": "Worked Three-column Example",
      "slideBullets": [
       "A strong answer: inventory by region (edges, center, ground); relational notes (repeats, contrasts,…",
@@ -627,13 +622,13 @@ export const SECTION_01_UNITS: ArtUnit[] = [
      ]
     },
     {
-     "beat": "Slide: Crowded interior inventoried from the borders inward — covering the margins first keeps the center from taking over.",
-     "narration": "Take the crowded interior from the practice task and start where most eyes would not: the borders. On the left, a hand holds a letter, and the frame slices it off. Write exactly that. In the top right corner, a dark curtain fills the space, and it is the darkest passage in the scene. Up and to the left, a window lights a woman in a blue dress who stands right of center. Now drop to the floor, where the tiles recede diagonally, and then to the back wall, where a framed landscape hangs as a picture within the picture. Only after all that should you settle on the table, with its globe, open book and small dog.",
+     "beat": "Slide: Hokusai print inventoried from the borders inward — covering the margins first keeps the center from taking over.",
+     "narration": "Take the Hokusai print from the practice task and start where most eyes would not: the borders. At the edges, the wave is cut by the frame and the boats run out of the picture. Write exactly that. In the top corners, sky and foam pattern fill the space. Only after the margins should you settle on the small snow-capped Fuji beneath the wave's hollow, and on the boats beneath the claw-like foam.",
      "slideTitle": "Starting at the Borders",
      "slideBullets": [
-      "Cut-off hand and letter at left edge",
-      "Dark curtain, floor tiles, back wall",
-      "Table and dog come after the margins"
+      "Wave and boats cut by the frame at the edges",
+      "Sky, foam pattern, distant Fuji",
+      "Boats and Fuji come after the margins"
      ],
      "sourceRefs": [
       {
@@ -703,8 +698,8 @@ export const SECTION_01_UNITS: ArtUnit[] = [
      ]
     },
     {
-     "beat": "Slide: Blank rectangle with numbered dots and arrows over the interior's layout — your viewing path reveals salience and skipped regions.",
-     "narration": "Try adding one more record beside your three columns: a blank rectangle with numbered dots. Put dot one where your eye landed first, then number each stop and join them with arrows. In the crowded interior, your path might begin at the woman's bright forehead, slide to the letter, and only much later reach the landscape on the back wall. Yours may run differently, and that is useful. The path is evidence about what stood out to you, not about what the maker intended. Compare it with your inventory afterward. Any item you listed but never joined to the path, and any region your eye skipped entirely, tells you where to spend your next minute.",
+     "beat": "Slide: Blank rectangle with numbered dots and arrows over the print's layout — your viewing path reveals salience and skipped regions.",
+     "narration": "Try adding one more record beside your three columns: a blank rectangle with numbered dots. Put dot one where your eye landed first, then number each stop and join them with arrows. On the Hokusai print, your path might begin at the wave's foam claws, slide down to the boats, and only much later reach small Mount Fuji. Yours may run differently, and that is useful. The path is evidence about what stood out to you, not about what the maker intended. Compare it with your inventory afterward. Any item you listed but never joined to the path, and any region your eye skipped entirely, tells you where to spend your next minute.",
      "slideTitle": "Mapping Where Your Eye Went",
      "slideBullets": [
       "Number each stop and connect with arrows",
@@ -723,8 +718,64 @@ export const SECTION_01_UNITS: ArtUnit[] = [
      ]
     },
     {
+     "beat": "Slide: Three-column worksheet tracing the wave above the boats; say a prediction about the boats goes beyond their visible position",
+     "narration": "How much time can you find in Hokusai's wave? Suppose your first note says the wave is about to swallow all three boats. Put a finger on the part that tells you when. You can point to the curl above the boats and trace the distance between the foam and each boat. Where would you point for the words about to? Those words carry you from an arrangement you can inspect into a prediction. Even the comparison of the foam to claws deserves a second pass. Trace the ends of the foam and describe what makes you think of claws. Then try giving an account of the danger without using that comparison. Does the size of the wave relative to the boats still suggest a threat? If it does, you have a reason for your reading that someone who sees no resemblance to claws can weigh.",
+     "slideTitle": "What Happens to the Boats?",
+     "slideBullets": [
+      "The position of the boats is available for direct inspection.",
+      "Predicting what the wave will do introduces an inference about time.",
+      "Relative size can support a reading of danger independently of the claw comparison."
+     ],
+     "sourceRefs": [
+      {
+       "source": "rose-2016",
+       "locator": "introduction and chapter on compositional interpretation"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Handscroll sequence table with two arrangements of three figures; say changing the order changes the experience of scale",
+     "narration": "Imagine unrolling a Chinese handscroll from right to left and finding a small figure in the first section, a much larger figure in the next, and a small one again in the third. A list of sizes would give you two small figures and one large one. Could you reconstruct the experience of unrolling the scroll from that list? Try moving the large figure to the last section in your account. The count stays the same, but the increase in scale now comes at the end. In the first arrangement the increase gives way to a return. To preserve that difference, give each section a place in your notes and put a short comparison at each transition. You can then ask whether the return in scale also brings back the first figure. Matching sizes alone would leave you looking for other visible features that the two figures share.",
+     "slideTitle": "When the Small Figure Returns",
+     "slideBullets": [
+      "A tally of figure sizes loses the order of discovery.",
+      "Comparisons between successive sections preserve changes in scale along the scroll.",
+      "Two equally small figures need further comparison before you identify them as one."
+     ],
+     "sourceRefs": [
+      {
+       "source": "sullivan-2008",
+       "locator": "Song painting and handscroll formats"
+      },
+      {
+       "source": "rose-2016",
+       "locator": "introduction and chapter on compositional interpretation"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Viewing path map with separate counts for first visits and returns; say repeated visits and long pauses require different records",
+     "narration": "Which part of Hokusai's print held your attention? Suppose you wrote down the wave after your first glance, then found Mount Fuji at several stops on your map. Before you cross out the wave, ask what you meant by held. The wave might have caught your eye first, while the mountain drew you back most often. Count separate returns to each, leaving out the first visit. There's a third possibility too. Perhaps you spent longer on the boats than on either the mountain or the wave. A numbered dot gives you a place in the sequence, but a long pause and a brief stop can each leave just one dot. Unless you recorded how long you paused, leave that comparison open. Your account of what changed over ten minutes can be quite exact. The wave caught your attention immediately, and only later did you discover how often you returned to Fuji.",
+     "slideTitle": "First Glance or Longest Pause?",
+     "slideBullets": [
+      "The wave and Mount Fuji might attract attention in different ways.",
+      "Count visits after the first encounter to measure how often you return.",
+      "Numbered stops alone cannot establish how long you studied the boats."
+     ],
+     "sourceRefs": [
+      {
+       "source": "rose-2016",
+       "locator": "introduction and chapter on compositional interpretation"
+      },
+      {
+       "source": "gombrich-1960",
+       "locator": "introduction, on the innocent eye"
+      }
+     ]
+    },
+    {
      "beat": "Slide: practice brief and rubric; close with evidence discipline.",
-     "narration": "Turn now to practice brief and rubric for slow looking. Hold your answer to this standard: unsettled questions name the outside evidence that would be needed. A strong answer: inventory by region (edges, center, ground); relational notes (repeats, contrasts, eye path); two inferences each tied to named observations; one judgment with criteria stated; three open questions with evidence types (document, material test, context). Minutes 7 to 10, questions: list what description cannot settle (date, maker, use, meaning) and what evidence outside the image would be needed. Look at the image: record where your eye went; the path is evidence about salience. Slow looking is a simple discipline: stay with one work for ten full minutes before you allow yourself a verdict.",
+     "narration": "Turn now to practice brief and rubric for slow looking. Hold your answer to this standard: unsettled questions name the outside evidence that would be needed. A strong answer: inventory by region (edges, center, ground); relational notes (repeats, contrasts, eye path); two inferences each tied to named observations; one judgment with criteria stated; three open questions with evidence types (document, material test, context). Minutes 7 to 10, questions and judgment: list what description cannot settle (date, maker, use, meaning) and what evidence outside the image would be needed, then state one judgment with its criteria named, tied to observations recorded in the earlier passes. Look at the image: record where your eye went; the path is evidence about salience. Slow looking is a simple discipline: stay with one work for ten full minutes before you allow yourself a verdict.",
      "slideTitle": "Practice Brief and Rubric for Slow Looking",
      "slideBullets": [
       "Hold your answer to this standard: unsettled questions name the outside evidence that…",
@@ -762,7 +813,7 @@ export const SECTION_01_UNITS: ArtUnit[] = [
     },
     {
      "beat": "Slide: eye-path trace; say first impressions sample selectively.",
-     "narration": "Use eye-path trace to test the claim that follows. Minutes 3 to 7, relations: compare parts (repetition, contrast, alignment, figure against ground) and note where the eye travels and where it stops. If you also have access to a reproduction of a dense historical work, you may repeat the protocol on it, but Work A alone is enough. A woman in a blue dress stands right of center, lit from a window at upper left; a dark curtain fills the top right corner. Note sizes compared with each other, and note what is sharp, blurred, bright, or dark. Cultural protocol can limit looking itself: some sacred or restricted material should not be displayed or described in detail, and a cleared image license does not settle that question.",
+     "narration": "Use eye-path trace to test the claim that follows. Minutes 3 to 7, relations: compare parts (repetition, contrast, alignment, figure against ground) and note where the eye travels and where it stops. If you also have access to a reproduction of a dense historical work, you may repeat the protocol on it, but the supplied Hokusai print alone is enough. A huge wave curls over three long boats, and snow-capped Mount Fuji sits small beneath its hollow. Note sizes compared with each other, and note what is sharp, blurred, bright, or dark. Cultural protocol can limit looking itself: some sacred or restricted material should not be displayed or described in detail, and a cleared image license does not settle that question.",
      "slideTitle": "Eye-path Trace",
      "slideBullets": [
       "Minutes 3 to 7, relations: compare parts (repetition, contrast, alignment, figure against ground)…",
@@ -778,7 +829,7 @@ export const SECTION_01_UNITS: ArtUnit[] = [
     },
     {
      "beat": "Slide: practice image whole; model a three-minute inventory aloud.",
-     "narration": "Turn now to practice image whole. Rose treats looking as a method with explicit steps and records, not a talent; the written record is what makes an interpretation auditable. In the first minutes, only describe. Work A (described image): a crowded interior scene. Ask what your eye keeps returning to, and what you had not noticed at first. When the three are mixed together, a first impression can disguise itself as a fact. Test yourself: What are the three kinds of statement in slow looking? Observation (pointable fact), inference (claim drawn from observations), and judgment (verdict against stated criteria). Look at the image: practice object: inventory edges and ground before the center.",
+     "narration": "Turn now to practice image whole. Rose treats looking as a method with explicit steps and records, not a talent; the written record is what makes an interpretation auditable. In the first minutes, only describe. The supplied work: Hokusai's Under the Wave off Kanagawa (1830/33), reproduced in the visuals. Ask what your eye keeps returning to, and what you had not noticed at first. When the three are mixed together, a first impression can disguise itself as a fact. Test yourself: What are the three kinds of statement in slow looking? Observation (pointable fact), inference (claim drawn from observations), and judgment (verdict against stated criteria). Look at the image: practice object: inventory edges and ground before the center.",
      "slideTitle": "Practice Image Whole",
      "slideBullets": [
       "Rose treats looking as a method with explicit steps and records, not a…",
@@ -794,7 +845,7 @@ export const SECTION_01_UNITS: ArtUnit[] = [
     },
     {
      "beat": "Slide: detail crop; show an inference tied to a named observation.",
-     "narration": "Set detail crop beside what came before it. Judgment evaluates success against criteria; stating the criteria is required, because criteria differ across traditions and periods. A common failure is smuggled inference: words like chaotic or harmonious presented as observations when they already interpret relations. Test yourself: Give an example of smuggled inference. Calling a gold-ground icon 'flat and dismissive' as if that were observation; flatness is observed, 'dismissive' already judges. Run the full ten-minute protocol in writing: three columns (observation, inference, judgment), timed passes, and a final list of questions description cannot settle. Hold your answer to this standard: every inference cites the observation(s) it rests on. Observation: a statement another viewer can verify by pointing (the figure's hand overlaps the frame edge). Inference: a claim drawn from observations (the overlap suggests the figure presses toward the viewer).",
+     "narration": "Set detail crop beside what came before it. Judgment evaluates success against criteria; stating the criteria is required, because criteria differ across traditions and periods. A common failure is smuggled inference: words like chaotic or harmonious presented as observations when they already interpret relations. Test yourself: Give an example of smuggled judgment. Calling a gold-ground icon 'flat and primitive' as if that were observation; flatness is observed, 'primitive' already judges. Run the full ten-minute protocol in writing: three columns (observation, inference, judgment), timed passes, and a final list of questions description cannot settle. Hold your answer to this standard: every inference cites the observation(s) it rests on. Observation: a statement another viewer can verify by pointing (the figure's hand overlaps the frame edge). Inference: a claim drawn from observations (the overlap suggests the figure presses toward the viewer).",
      "slideTitle": "Detail Crop",
      "slideBullets": [
       "Judgment evaluates success against criteria; stating the criteria is required, because criteria differ…",
@@ -829,7 +880,7 @@ export const SECTION_01_UNITS: ArtUnit[] = [
      ]
     },
     {
-     "beat": "Slide: gold-ground icon; name smuggled inference.",
+     "beat": "Slide: gold-ground icon; name smuggled judgment.",
      "narration": "Begin with gold-ground icon. A Byzantine icon (eastern Mediterranean) uses gold ground and frontal pose; describing flatness as failed perspective is judgment smuggled into observation. A Yoruba carved door or palace post (West Africa) rewards describing repeated figures, scale hierarchy, and surface pattern before asking about proverb or court meaning. Hold your answer to this standard: unsettled questions name the outside evidence that would be needed. Name the shapes, colors, lines, and materials you can actually see. Description alone cannot date a work, name its maker, or recover its original use; those need documents, material analysis, and context. Note where things sit: near the edge or the center, high or low, crowded or alone.",
      "slideTitle": "Gold-ground Icon",
      "slideBullets": [
@@ -850,10 +901,10 @@ export const SECTION_01_UNITS: ArtUnit[] = [
     },
     {
      "beat": "Slide: protocol timeline; assign the ten-minute practice.",
-     "narration": "Work through protocol timeline slowly. Minutes 7 to 10, questions: list what description cannot settle (date, maker, use, meaning) and what evidence outside the image would be needed. A strong answer: inventory by region (edges, center, ground); relational notes (repeats, contrasts, eye path); two inferences each tied to named observations; one judgment with criteria stated; three open questions with evidence types (document, material test, context). At the left edge a hand holding a letter is cut off by the frame. That habit feels natural, but it skips almost everything the work contains. Test yourself: What belongs in minutes 0 to 3 of the protocol? Inventory only: visible elements and locations, with no meaning words.",
+     "narration": "Work through protocol timeline slowly. Minutes 7 to 10, questions and judgment: list what description cannot settle (date, maker, use, meaning) and what evidence outside the image would be needed, then state one judgment with its criteria named, tied to observations recorded in the earlier passes. A strong answer: inventory by region (edges, center, ground); relational notes (repeats, contrasts, eye path); two inferences each tied to named observations; one judgment with criteria stated; three open questions with evidence types (document, material test, context). At the left edge a hand holding a letter is cut off by the frame. That habit feels natural, but it skips almost everything the work contains. Test yourself: What belongs in minutes 0 to 3 of the protocol? Inventory only: visible elements and locations, with no meaning words.",
      "slideTitle": "Protocol Timeline",
      "slideBullets": [
-      "Minutes 7 to 10, questions: list what description cannot settle (date, maker, use,…",
+      "Minutes 7 to 10, questions and judgment: list what description cannot settle, then judge with criteria named…",
       "A strong answer: inventory by region (edges, center, ground); relational notes (repeats, contrasts,…",
       "Assign the ten-minute practice"
      ],
@@ -1201,7 +1252,7 @@ export const SECTION_01_UNITS: ArtUnit[] = [
     "question": "Cross-hatching builds which effect?",
     "options": [
      "Woven structure, as in warp and weft",
-     "Cast shadow only, never local tone",
+     "A shift in hue",
      "Written meaning, as in a text panel",
      "Volume and tone"
     ],
@@ -1324,6 +1375,9 @@ export const SECTION_01_UNITS: ArtUnit[] = [
     "Slide: Carved post with bands of zigzags and concentric circles under raking light — a short analysis needs a planned order and a limit on identity claims.",
     "Slide: Brush criterion, vector diagram and Egyptian figure matched to their readings — each claim about line needs its own kind of support.",
     "Slide: Calligraphic panel with heavy verticals and a script border — an unread text still offers visible structure while leaving a real gap.",
+    "Slide: Bamboo leaf panel tracing both edges and the brush path; say a single stroke can supply both contour and gesture",
+    "Slide: Engraving comparison table varying groove spacing, width, and depth; say equal printed tones can result from different arrangements of cuts",
+    "Slide: Three-figure panel mapping an extended arm and a diverging gaze; say separate vectors can connect one figure to two different participants",
     "Slide: practice brief; compare systems without ranking."
    ],
    "deepScript": [
@@ -1660,6 +1714,66 @@ export const SECTION_01_UNITS: ArtUnit[] = [
       {
        "source": "gonzalez-2001",
        "locator": "chapters on calligraphy and beauty"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Bamboo leaf panel tracing both edges and the brush path; say a single stroke can supply both contour and gesture",
+     "narration": "A bamboo leaf takes a single stroke. Where, then, is its outline? Imagine following one side of the ink all the way to the point and coming back along the other side. You've traced two edges even though the brush made only one pass. If you count those edges as two separate strokes, you've quietly invented a second movement of the hand. If you decide there's no contour because nobody drew around the leaf, you've lost the boundary you just traced. Try describing the leaf twice, once from the paper inward and once along the path of the brush. From the paper inward, the edge of the ink gives you the shape of the leaf. Along the stroke, the narrowing mark carries the movement of the brush into the tip. At that tip the two accounts meet. The same taper that brings the leaf to a point also lets you see the gesture that made it.",
+     "slideTitle": "One Stroke, Two Edges",
+     "slideBullets": [
+      "Both sides of a single brush mark can define a leaf.",
+      "Counting visible edges can overstate the number of brush movements.",
+      "The tapered tip provides evidence for both shape and gesture."
+     ],
+     "sourceRefs": [
+      {
+       "source": "sullivan-2008",
+       "locator": "chapters on calligraphy and literati painting"
+      },
+      {
+       "source": "arnheim-1974",
+       "locator": "chapter on shape"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Engraving comparison table varying groove spacing, width, and depth; say equal printed tones can result from different arrangements of cuts",
+     "narration": "Two passages in an engraving print equally dark. Could you tell how closely the lines were spaced from that fact alone? Suppose the engraver cut many narrow grooves in one passage and fewer, wider ones in the other. Both the number of grooves and the amount of ink each can hold enter into the result. To isolate spacing, imagine keeping the width and depth of every cut the same. Pack more parallel cuts into the same area and you can explain a darker tone by density. Keep the spacing fixed instead and deepen the cuts. This time a change in tone can occur without adding a single line. In an actual print, compare equal areas and count how many lines cross each. Then compare their widths and check for a second direction of hatching. Even if those observations account for a difference in tone, they won't give you a measurement of how deep the engraver cut into the metal.",
+     "slideTitle": "Two Routes to a Dark Tone",
+     "slideBullets": [
+      "Equal darkness can conceal differences in groove width and spacing.",
+      "Holding groove dimensions steady isolates the tonal effect of line density.",
+      "Printed lines alone cannot give an exact measurement of groove depth."
+     ],
+     "sourceRefs": [
+      {
+       "source": "stokstad-cothren-2025",
+       "locator": "chapters on printmaking and Renaissance drawing"
+      },
+      {
+       "source": "stokstad-cothren-2025",
+       "locator": "printmaking processes overview"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Three-figure panel mapping an extended arm and a diverging gaze; say separate vectors can connect one figure to two different participants",
+     "narration": "An arm points one way and a gaze leads another. Imagine an Egyptian composite figure with an outstretched arm directed toward a second figure and eyes directed toward a third. Which figure does the first one connect with? Trace the contour along the arm until the drawn edge ends. Continue in the direction of the arm across the gap and note whom you reach. Then follow the gaze across its own gap. If you write that the first figure looks at the person indicated by the arm, you've made the two paths agree by dropping one of them. The term vector, as Kress and van Leeuwen use it, helps here because you can give each direction a starting point and a destination. The convention that lets you identify an arm in composite drawing answers a different question from the one about where it points. You can recognize the part, trace both connections, and still leave open which participant ought to command attention first.",
+     "slideTitle": "When Arm and Gaze Diverge",
+     "slideBullets": [
+      "An extended arm and a gaze can lead toward different figures.",
+      "Each vector needs its own point of origin and destination.",
+      "Recognizing a conventional contour leaves its directional role open to investigation."
+     ],
+     "sourceRefs": [
+      {
+       "source": "kress-vanleeuwen-2020",
+       "locator": "chapter on narrative representation and vectors"
+      },
+      {
+       "source": "gombrich-1960",
+       "locator": "chapter on formula and experience, Egyptian drawing"
       }
      ]
     },
@@ -2045,10 +2159,10 @@ export const SECTION_01_UNITS: ArtUnit[] = [
    },
    {
     "kind": "image",
-    "spec": "Japanese screen with large empty areas, Islamic tile panel, Benin bronze head.",
+    "spec": "Text-only image study — no image is reproduced on this page. Japanese screen with large empty areas, Islamic tile panel, Benin bronze head. Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
     "role": "Regional comparison set",
-    "altDraft": "A screen painting, a geometric tile panel, and a bronze head shown together.",
-    "captionDraft": "Empty space, all-over pattern, and cast mass in three traditions.",
+    "altDraft": "No image is shown for this study. A screen painting, a geometric tile panel, and a bronze head shown together.",
+    "captionDraft": "Text-only study: Empty space, all-over pattern, and cast mass in three traditions.",
     "imageQuery": "Met Open Access Japanese screen Islamic tile Benin bronze",
     "rightsNote": "Show only a public-domain or CC0 image of this subject (Japanese screen with large empty areas, Islamic tile panel, Benin bronze head) whose holder record confirms that status; a cleared license does not by itself settle sacred, restricted, or contested-provenance questions.",
     "auditNotes": "Selection: holder-verified CC0/public-domain image only; verify license per image before publication. Protocol/provenance screen required; if no image clears both license and protocol, omit it or use a diagram or describe-and-link treatment with a new caption. This subject can involve sacred, royal, funerary, or contested-provenance material: specific community guidance and provenance govern, and provenance belongs in the caption where relevant."
@@ -2153,8 +2267,8 @@ export const SECTION_01_UNITS: ArtUnit[] = [
     "question": "Hollow-cast bronze shows that mass is what?",
     "options": [
      "A perceived quality, not just weight",
-     "Determined by the object's size alone",
-     "Always equal to the object's actual weight",
+     "Proportional to exterior dimensions",
+     "A direct measure of bronze weight",
      "Impossible to suggest in hollow metal"
     ],
     "answerIndex": 0,
@@ -2189,7 +2303,7 @@ export const SECTION_01_UNITS: ArtUnit[] = [
      "Later damage to the painted surface",
      "Designed negative space",
      "Unfinished passages awaiting detail",
-     "Background filler with no compositional role"
+     "Incidental gaps between motifs"
     ],
     "answerIndex": 1,
     "explanation": "Emptiness carries compositional and expressive weight in that tradition.",
@@ -2205,7 +2319,7 @@ export const SECTION_01_UNITS: ArtUnit[] = [
     "options": [
      "Impossible to represent in photographs",
      "Free of negative space in its interior",
-     "Always built from stone or brick",
+     "Defined by load-bearing masonry",
      "Experienced from inside, as volume"
     ],
     "answerIndex": 3,
@@ -2221,9 +2335,9 @@ export const SECTION_01_UNITS: ArtUnit[] = [
     "question": "An analysis that never mentions empty areas is what?",
     "options": [
      "Brief, but sufficient for formal analysis",
-     "Properly focused on iconography alone",
+     "Correctly limited to iconography",
      "Missing the negative space",
-     "Complete, if every figure is described"
+     "Complete if the figures are described"
     ],
     "answerIndex": 2,
     "explanation": "Negative shapes are designed elements; omitting them leaves the analysis incomplete.",
@@ -2271,6 +2385,10 @@ export const SECTION_01_UNITS: ArtUnit[] = [
     "Slide: Negative-shape sketch of the gold screen with branch and river band — map the empty ground first and claim only the cues the description gives.",
     "Slide: Tile panel cut by four edges next to a frontal bronze head — the same word, form, needs different evidence for pattern and for cast object.",
     "Slide: Three claims, each linked to one cited locator — a source settles only the kind of question its evidence addresses.",
+    "Slide: Paired vessel profiles and sections with different wall thicknesses; say matching profiles can conceal differences in enclosed volume",
+    "Slide: Frontal bronze head and successive outlines of a masked dancer; say the significance of a frontal view depends on how the form was used",
+    "Slide: Maya relief worksheet with separate outlines for a principal figure and glyph; say a glyph can stand out within an area that remains ground",
+    "Slide: Matching star outlines with a tile pattern key and a pierced stone section; say white can record either surface color or an opening through stone",
     "Slide: practice brief and rubric."
    ],
    "deepScript": [
@@ -2623,6 +2741,86 @@ export const SECTION_01_UNITS: ArtUnit[] = [
       {
        "source": "stokstad-cothren-2025",
        "locator": "jali screens"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Paired vessel profiles and sections with different wall thicknesses; say matching profiles can conceal differences in enclosed volume",
+     "narration": "How much space does a vessel enclose? Suppose you have two vessels whose profiles match all the way from the foot to the mouth. From the side, you could trace one outline and lay it over the other. Even the openings might be the same size. Imagine cutting a section through each vessel and finding that one has much thicker walls below the mouth. Follow the inner edge down from the opening and back up the other side. The area inside that line would be smaller in the thicker vessel. You can see why a drawing meant to explain enclosed volume needs a second contour. The outer edge gives you a fine account of the profile while leaving the difference between those interiors invisible.",
+     "slideTitle": "Inside the Vessel Profile",
+     "slideBullets": [
+      "Two vessels can share a profile from foot to mouth.",
+      "Thicker walls can reduce the space enclosed within a vessel.",
+      "A section reveals the inner contour missing from a silhouette."
+     ],
+     "sourceRefs": [
+      {
+       "source": "arnheim-1974",
+       "locator": "chapter on form"
+      },
+      {
+       "source": "ching-2015",
+       "locator": "chapter on space"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Frontal bronze head and successive outlines of a masked dancer; say the significance of a frontal view depends on how the form was used",
+     "narration": "A frontal view has a different claim on your attention in the bronze head and the dancing mask. For the head, you can ask how the patterned cap and heavy neck ring frame the smooth cheeks when your eyes are level with the face. Suppose you also have a frontal view of a West African mask at one instant in a dance. Which edges would you follow a moment later? Trace where the mask meets the costume, then where the two together meet the space around the dancer. As the dancer turns, those outlines may change even if the mask itself holds its shape. A sequence could help you track that change. You would still need the music to relate the turns to what you hear.",
+     "slideTitle": "A Face in Motion",
+     "slideBullets": [
+      "Frontal viewing reveals how the cap and neck ring frame the cheeks.",
+      "The dancer's changing outline includes both mask and costume.",
+      "Successive views can record movement while leaving its musical relationships unresolved."
+     ],
+     "sourceRefs": [
+      {
+       "source": "kleiner-2020",
+       "locator": "African art, masquerade"
+      },
+      {
+       "source": "rose-2016",
+       "locator": "sites of audiencing and display"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Maya relief worksheet with separate outlines for a principal figure and glyph; say a glyph can stand out within an area that remains ground",
+     "narration": "Can a patch of ground have a figure of its own? Imagine tracing the main figure in a Maya relief and finding a glyph in the space beside it. Draw the boundary you followed around the main figure, then mark just the lines you need to distinguish the glyph from its immediate surroundings. At the scale of the whole relief, you might still describe that entire patch as ground. Within the patch, the glyph stands out. Try returning your attention to the main figure. Did its outline ever become the background for the glyph? If both remain distinct, you have a way to describe two levels of organization without claiming that either figure took the other's place. The same question applies to a secondary figure tucked into that space.",
+     "slideTitle": "A Figure Within the Ground",
+     "slideBullets": [
+      "A glyph can occupy ground beside the principal figure in relief.",
+      "Trace the glyph's immediate surroundings separately from the larger composition.",
+      "Shifting attention between distinct figures need not produce a perceptual reversal."
+     ],
+     "sourceRefs": [
+      {
+       "source": "kleiner-2020",
+       "locator": "Mesoamerican art, relief carving"
+      },
+      {
+       "source": "arnheim-1974",
+       "locator": "chapter on shape, figure and ground"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Matching star outlines with a tile pattern key and a pierced stone section; say white can record either surface color or an opening through stone",
+     "narration": "Suppose you trace a single eight-pointed star from the tile panel and imagine giving an opening in a stone screen exactly that outline. Fill the star with white on both sketches. What does the white mean? On the tile sketch it could record one of the colors in the pattern. On the sketch of the imagined jali it marks a gap through the stone. Add a small section across one point of each star. For the screen, show where the stone stops and resumes. For the tile panel, mark the change of motif and leave the depth unspecified. Nothing in the account of the tiles tells you that light can pass through the star. Identical marks would hide that difference without a key.",
+     "slideTitle": "White Tile or Open Space?",
+     "slideBullets": [
+      "A white star can indicate color within a geometric pattern.",
+      "The imagined jali opening allows light through the stone.",
+      "A sketch key distinguishes surface color from a physical gap."
+     ],
+     "sourceRefs": [
+      {
+       "source": "necipoglu-1995",
+       "locator": "geometry and ornament, pattern systems"
+      },
+      {
+       "source": "stokstad-cothren-2025",
+       "locator": "South Asian architecture, jali screens"
       }
      ]
     },
@@ -3219,6 +3417,10 @@ export const SECTION_01_UNITS: ArtUnit[] = [
     "Slide: Three-tone map of the religious painting with proportion bar — unequal areas and the off-center white cloth shape the argument.",
     "Slide: Woodblock and miniature tone maps side by side — two shadowless works still differ in proportion and in what steers the eye.",
     "Slide: Four kinds of claim paired with cited readings — reproduction, perception, attention and meaning each need their own evidence.",
+    "Slide: Woodblock print proportion bar separating water from white wave crests; say counting the crests twice inflates the estimated tonal areas",
+    "Slide: Three-tone face study and wave boundary with alternative contour positions; say a value map can introduce sharp edges into gradual modeling",
+    "Slide: Comparison table for viewer position, bronze display lighting, and painted light direction; say changing one viewing condition helps explain shifting value accents",
+    "Slide: Two miniature value maps assigning dark accents to different colored figures; say distributed attention remains plausible even when the darkest accent is uncertain",
     "Slide: practice brief and rubric."
    ],
    "deepScript": [
@@ -3563,6 +3765,94 @@ export const SECTION_01_UNITS: ArtUnit[] = [
       {
        "source": "panofsky-1939",
        "locator": "introductory chapter on levels of meaning"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Woodblock print proportion bar separating water from white wave crests; say counting the crests twice inflates the estimated tonal areas",
+     "narration": "How much of the print is water? Your answer depends on whether you are counting subjects or tones. Suppose the water, including its crests, occupies half the frame, and the white crests alone cover a tenth of the whole frame. If you give half your proportion bar to the middle tone and then add a tenth for the crests, you count the crests twice. Take that tenth out of the half first. Four tenths of the frame belong to the middle tone. The remaining tenth of water joins the pale sky in the light group. You can still mark the white tips as the brightest parts of the waves. Sharing a box in the legend with the sky leaves room for differences within that range.",
+     "slideTitle": "Counting the Wave Crests",
+     "slideBullets": [
+      "Water can occupy several value groups within a single print.",
+      "Subtract white crests before estimating the area of middle tones.",
+      "The light group can include both pale sky and brighter crests."
+     ],
+     "sourceRefs": [
+      {
+       "source": "kleiner-2020",
+       "locator": "Japanese art, ukiyo-e prints"
+      },
+      {
+       "source": "arnheim-1974",
+       "locator": "chapter on light"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Three-tone face study and wave boundary with alternative contour positions; say a value map can introduce sharp edges into gradual modeling",
+     "narration": "A three-tone sketch can make even the gentlest modeling look abrupt. Imagine following the light across a face in the modeled version of the composition. Each time you move from one gray in your key to the next, you have to draw a boundary somewhere. Go back to the face and try to locate the exact line you drew. Could you move it a little either way and still make a reasonable map? That freedom is a clue to a gradual transition. Try moving the line where a white wave crest meets the water in the print. You would be cutting into one of two evenly toned areas. The difference lies in how closely the work itself fixes the position of your line.",
+     "slideTitle": "Who Put That Edge There?",
+     "slideBullets": [
+      "Reducing gradual modeling to three tones creates boundaries in the sketch.",
+      "Several contour positions may reasonably represent the same gradual transition.",
+      "A crisp wave boundary gives the mapper less freedom."
+     ],
+     "sourceRefs": [
+      {
+       "source": "gombrich-1960",
+       "locator": "chapters on light, shadow, and the schema"
+      },
+      {
+       "source": "kleiner-2020",
+       "locator": "ukiyo-e"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Comparison table for viewer position, bronze display lighting, and painted light direction; say changing one viewing condition helps explain shifting value accents",
+     "narration": "Where would you stand to map a Byzantine gold ground? Choose one position and mark the brightest area, then move and make a second record under the same lighting. If the accent shifts across the gold, both maps can be accurate. For a West African bronze, try a different comparison. Imagine staying in one place while the display light changes. Mark which dark passages persist and which brighten. Where a passage changes, you have evidence that the lighting contributes to its value. Where it stays dark, you still have to consider the surface and patina. Compare those records with a map of the Baroque scene. The painted shaft keeps its diagonal course toward the face and hands regardless of where you stand.",
+     "slideTitle": "When the Brightest Area Moves",
+     "slideBullets": [
+      "Different viewing positions can yield different maps of the same gold ground.",
+      "Changing display light helps reveal its contribution to bronze values.",
+      "The painted diagonal retains its direction as the viewer moves."
+     ],
+     "sourceRefs": [
+      {
+       "source": "stokstad-cothren-2025",
+       "locator": "Byzantine art"
+      },
+      {
+       "source": "kleiner-2020",
+       "locator": "African art, sculpture and surface"
+      },
+      {
+       "source": "kleiner-2020",
+       "locator": "Baroque art"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Two miniature value maps assigning dark accents to different colored figures; say distributed attention remains plausible even when the darkest accent is uncertain",
+     "narration": "Two students agree that the Persian miniature has tiny dark accents. One puts them on the blue figures, the other on the red. How far can you get with the description alone? It tells you that both colors are saturated, which gives you no basis for ranking their lightness. Try making the strongest argument that survives either placement. On both maps the deepest dark occupies very little space, and even illumination leaves figures legible across the page. Neither map gives you a broad shadow that isolates one group in a pool of light. You can argue for attention distributed across the page while leaving open which figure catches your eye first. To settle the disagreement over red and blue, compare the figures against the same gray scale.",
+     "slideTitle": "Which Figure Is Darkest?",
+     "slideBullets": [
+      "Saturation alone cannot establish whether red or blue figures appear darker.",
+      "Both proposed maps preserve the small area occupied by dark accents.",
+      "Even illumination supports distributed attention despite uncertainty about the darkest figure."
+     ],
+     "sourceRefs": [
+      {
+       "source": "stokstad-cothren-2025",
+       "locator": "miniature painting"
+      },
+      {
+       "source": "arnheim-1974",
+       "locator": "chapter on light"
+      },
+      {
+       "source": "livingstone-2008",
+       "locator": "chapters on luminance and color processing"
       }
      ]
     },
@@ -4031,7 +4321,7 @@ export const SECTION_01_UNITS: ArtUnit[] = [
     "options": [
      "Hue family",
      "Value, or lightness",
-     "Chroma or saturation only",
+     "Chroma, or saturation",
      "Warm-cool temperature balance"
     ],
     "answerIndex": 1,
@@ -4116,7 +4406,7 @@ export const SECTION_01_UNITS: ArtUnit[] = [
     "options": [
      "Historical accuracy for old pigments",
      "Matching traditional paint names exactly",
-     "Maximum chroma in every hue region",
+     "Peak chroma across the hue circle",
      "Perceptual uniformity of steps"
     ],
     "answerIndex": 3,
@@ -4170,6 +4460,10 @@ export const SECTION_01_UNITS: ArtUnit[] = [
     "Slide: Two table rows, manuscript blue and woven red-orange — similar confidence in appearance can hide very different confidence about material",
     "Slide: Three artworks with distinct blue and red palettes, one patch annotated three ways — appearance, material and meaning each need their own evidence",
     "Slide: Two blue samples under two lights beside an evidence checklist — each cited source settles only its own kind of claim",
+    "Slide: Pink band across two red fields in color and grayscale; say a surviving edge can reveal a mismatch in value",
+    "Slide: Turquoise chip comparison with a warm gray wall swatch; say brightness leaves two different estimates open",
+    "Slide: Three blue chips with two measured intervals; say ordering colors leaves the size of perceived differences open",
+    "Slide: Worksheet linking a historical Chinese color term to three possible claims; say translating a hue leaves pigment and symbolism unresolved",
     "Slide: practice brief and rubric."
    ],
    "deepScript": [
@@ -4510,6 +4804,86 @@ export const SECTION_01_UNITS: ArtUnit[] = [
       {
        "source": "fairchild-2013",
        "locator": "chapters on CIE colorimetry and color spaces"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Pink band across two red fields in color and grayscale; say a surviving edge can reveal a mismatch in value",
+     "narration": "Imagine cutting a strip of pale pink from the watercolor sky and placing it across two fields of red. Give the first field the value of the pink and the chroma of a vivid scarlet. Give the second the low value of the maroon robe. In color, you might be able to follow the strip across both fields. What happens to its edges in grayscale? Over the first red, the edge should disappear because you deliberately matched the lightness on either side. Over the maroon, the strip should remain legible as a pale band. Suppose instead that a faint edge survives over the first field. That would give you a reason to revisit your value match between pink and scarlet. It would tell you nothing about how much more vivid the scarlet was than the pink, since the grayscale version has lost precisely that information.",
+     "slideTitle": "Where the Pink Band Disappears",
+     "slideBullets": [
+      "A pale pink band crosses two reds of different values.",
+      "Matching lightness makes the boundary disappear when color is removed.",
+      "An unexpected grayscale edge calls the original value estimate into question."
+     ],
+     "sourceRefs": [
+      {
+       "source": "arnheim-1974",
+       "locator": "chapters on light and color"
+      },
+      {
+       "source": "fairchild-2013",
+       "locator": "color appearance attributes"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Turquoise chip comparison with a warm gray wall swatch; say brightness leaves two different estimates open",
+     "narration": "Two people hear the phrase bright turquoise and choose different chips for the tile glaze. One picks a very light turquoise of moderate chroma. The other picks a more vivid turquoise of middle value. Which person has misheard the description? Neither has to be wrong, because bright could be doing either job. To narrow the choice, ask first which gray would match the glaze in lightness. Then ask how far the turquoise seems to depart from that particular gray. The stone wall might sound like a handy gray for this comparison. But the wall has a slight warmth of its own, and the description puts it in shadow. Nothing tells you that its value matches the tile. Until you have that comparison, mark your estimate for the glaze with the sense of bright you chose and keep the other reading open.",
+     "slideTitle": "Two Readings of Bright Turquoise",
+     "slideBullets": [
+      "Bright turquoise could suggest high value or especially strong chroma.",
+      "A useful gray comparison must match the glaze in lightness.",
+      "The shadowed wall offers no assurance of a matching value."
+     ],
+     "sourceRefs": [
+      {
+       "source": "fairchild-2013",
+       "locator": "introductory chapters on color appearance attributes"
+      },
+      {
+       "source": "hunt-pointer-2011",
+       "locator": "Munsell system"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Three blue chips with two measured intervals; say ordering colors leaves the size of perceived differences open",
+     "narration": "Suppose you have three blue chips arranged from muted to vivid, all at the same value. You want the middle blue to look just as different from the first as it does from the last. Choosing any chip that falls between the other two in chroma gets the order right. It leaves the size of the two jumps open. Imagine that you also have measurements for these chips in a color space designed for perceptual uniformity. Compare the distance from the first blue to the middle blue with the distance from the middle blue to the last. If the distances are equal, you have a reason to predict that the jumps will look about equal. The word approximately matters here because perceptual uniformity is a goal of the system. You could still find one jump more conspicuous when you compare the chips by eye.",
+     "slideTitle": "Finding the Middle Blue",
+     "slideBullets": [
+      "An intermediate chroma establishes a position within the blue sequence.",
+      "Equal measured intervals support a prediction about perceived color differences.",
+      "Visual comparison may reveal unequal steps despite equal numerical distances."
+     ],
+     "sourceRefs": [
+      {
+       "source": "fairchild-2013",
+       "locator": "uniform color spaces"
+      },
+      {
+       "source": "fairchild-2013",
+       "locator": "chapters on CIE colorimetry and color spaces"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Worksheet linking a historical Chinese color term to three possible claims; say translating a hue leaves pigment and symbolism unresolved",
+     "narration": "Imagine translating a historical Chinese description of a work into modern English and choosing blue as the nearest hue name for one term. A second reader takes your translation and proposes azurite. A third wants to assign the passage a place in the Chinese system of five color correspondences. How much did you settle by choosing blue? Even if blue fits this passage, the historical term may cover a different range of colors elsewhere. For the translation, you would want to compare other uses of that term in the same period. For azurite, the chapters on Chinese materials can establish that the pigment belongs among the possibilities. You still need evidence connecting it to the particular work. Sullivan's discussion of color symbolism bears on the third proposal. There the question is whether the passage actually invokes a correspondence that would give the color that meaning.",
+     "slideTitle": "What a Translation Leaves Open",
+     "slideBullets": [
+      "Historical usage can help establish the range of a color term.",
+      "Az urite requires evidence connecting the pigment to the particular work.",
+      "A symbolic reading depends on the relevant convention being invoked."
+     ],
+     "sourceRefs": [
+      {
+       "source": "stokstad-cothren-2025",
+       "locator": "Egyptian, Chinese, Mesoamerican, and Renaissance chapters on materials"
+      },
+      {
+       "source": "sullivan-2008",
+       "locator": "chapters on color symbolism in Chinese art"
       }
      ]
     },
@@ -4983,7 +5357,7 @@ export const SECTION_01_UNITS: ArtUnit[] = [
     "question": "A gray patch on saturated red tends to look what?",
     "options": [
      "Greenish, away from the red",
-     "Darker, but with no hue shift",
+     "Darker and still neutral gray",
      "More saturated red than the ground",
      "Unchanged, because the sample is identical"
     ],
@@ -5001,7 +5375,7 @@ export const SECTION_01_UNITS: ArtUnit[] = [
     "options": [
      "Vibrating, unstable edges",
      "Optical mixture into a neutral gray",
-     "Flat value with no boundary effect",
+     "A sharp, stable dividing line",
      "Quiet unity across the boundary"
     ],
     "answerIndex": 0,
@@ -5017,7 +5391,7 @@ export const SECTION_01_UNITS: ArtUnit[] = [
     "question": "Kente and five-color symbolism show harmony is also what?",
     "options": [
      "A consequence of Munsell notation",
-     "Pure physics of wavelengths alone",
+     "A wavelength ratio",
      "An artifact of screen reproduction",
      "Cultural convention"
     ],
@@ -5030,7 +5404,7 @@ export const SECTION_01_UNITS: ArtUnit[] = [
     "options": [
      "Gray scales from white to black",
      "Pigments outside its gamut",
-     "Any hue at all, however muted",
+     "Muted reds within its gamut",
      "Black text on a white ground"
     ],
     "answerIndex": 1,
@@ -5096,6 +5470,9 @@ export const SECTION_01_UNITS: ArtUnit[] = [
     "Slide: Test sheet with the observed column covered — a useful prediction is specific enough to fail and is reported either way",
     "Slide: Three claims matched to exercise, hypothesis and history — each kind of claim calls for its own kind of check",
     "Slide: Tile and painting reproductions side by side with a viewing-conditions note — a comparison on one display is a claim about renderings",
+    "Slide: Two unequal gray squares exchanging black and white grounds; say opposing shifts may narrow or reverse a visible difference",
+    "Slide: Paired red and green band studies with different widths; say changing area can reveal what wheel positions leave unexplained",
+    "Slide: Stripe worksheet comparing printed and displayed values under stated conditions; say a steady printed edge warrants checking the reproduced colors",
     "Slide: reproduction limits and practice brief."
    ],
    "deepScript": [
@@ -5436,6 +5813,70 @@ export const SECTION_01_UNITS: ArtUnit[] = [
       {
        "source": "hunt-pointer-2011",
        "locator": "reproduction and color management"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Two unequal gray squares exchanging black and white grounds; say opposing shifts may narrow or reverse a visible difference",
+     "narration": "How could you make two grays meet halfway in appearance? Imagine two squares of paper, one slightly darker than the other when you place them together on a common ground. You have a black field and a white field to work with. If you put the darker square on white, the white should make it look darker still. The lighter square on black should look lighter, widening the gap you wanted to close. Exchange the grounds beneath the two grays. Black should lift the apparent value of the darker gray, while white should bring the lighter gray down. You can predict those directions without knowing whether the two shifts will be large enough to produce a match. They might even carry the grays past each other. If the square on black ends up looking lighter, put the papers back together on the common ground. You can then see whether the original order returns when both grays share a surround.",
+     "slideTitle": "Making Two Grays Converge",
+     "slideBullets": [
+      "White behind the darker gray should widen the apparent difference.",
+      "Exchanging grounds may bring the two apparent values closer together.",
+      "A common surround lets you recover the original comparison."
+     ],
+     "sourceRefs": [
+      {
+       "source": "albers-2013",
+       "locator": "relativity exercises"
+      },
+      {
+       "source": "albers-2013",
+       "locator": "simultaneous contrast exercises"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Paired red and green band studies with different widths; say changing area can reveal what wheel positions leave unexplained",
+     "narration": "Suppose a narrow band of saturated red seems to balance a broad band of muted green in a woven cloth. Someone credits the balance entirely to the fact that red and green sit opposite each other on the wheel. What would that explanation predict if each color occupied half the cloth? Make two studies with paper strips, keeping the overall width of the pair constant. In the first, copy the proportions of the bands. In the second, move the boundary until the widths are equal. Cut both reds from one sheet and both greens from another so that the colors themselves stay fixed. Both studies still have exactly one boundary between red and green. If red seems to dominate the second study, the wheel positions alone cannot account for the difference. That is where Itten's contrast of extension helps. You have identified a contribution from relative area, while leaving open which arrangement a weaver or a viewer might prefer.",
+     "slideTitle": "Moving the Red and Green Boundary",
+     "slideBullets": [
+      "Two paper studies preserve the colors while changing their proportions.",
+      "Equal widths may alter the balance between saturated and muted bands.",
+      "A change in balance leaves the question of preference open."
+     ],
+     "sourceRefs": [
+      {
+       "source": "itten-1970",
+       "locator": "contrast of extension"
+      },
+      {
+       "source": "itten-1970",
+       "locator": "complementary and analogous harmony"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Stripe worksheet comparing printed and displayed values under stated conditions; say a steady printed edge warrants checking the reproduced colors",
+     "narration": "A printed version of the stripe exercise gives you a sharp, steady edge up close. Does that count against the prediction of vibration? Before deciding, separate the conditions specified for the stripes from the ones you can confirm on paper. The exercise calls for red and green of equal value, and the account of vibrating boundaries emphasizes saturated complements. Can the inks deliver both colors at that saturation? Do the stripes still match in lightness under the light where you read the print? If one stripe is distinctly darker, you have found a difference that matters to the prediction. If you cannot verify the match, record that uncertainty alongside the steady edge. A second version on an uncalibrated display might shimmer, but that agreement with the exercise would leave the printed values just as uncertain. Report the two results separately, including the viewing distance for each, so the change of medium stays visible in your account.",
+     "slideTitle": "When Printed Stripes Stay Still",
+     "slideBullets": [
+      "A steady printed boundary invites comparison of the two stripe values.",
+      "The available ink gamut may limit the saturation of both colors.",
+      "Report viewing distance and observed edge behavior separately for each medium."
+     ],
+     "sourceRefs": [
+      {
+       "source": "albers-2013",
+       "locator": "exercises on vibrating boundaries"
+      },
+      {
+       "source": "hunt-pointer-2011",
+       "locator": "reproduction and color management"
+      },
+      {
+       "source": "fairchild-2013",
+       "locator": "display colorimetry and gamut"
       }
      ]
     },
@@ -5925,7 +6366,7 @@ export const SECTION_01_UNITS: ArtUnit[] = [
     "options": [
      "Machine production with worn tooling",
      "Process and making by hand",
-     "Later damage in every such case",
+     "Wear from later handling",
      "Failure to reach machine regularity"
     ],
     "answerIndex": 1,
@@ -6025,6 +6466,10 @@ export const SECTION_01_UNITS: ArtUnit[] = [
     "Slide: Star-pattern panel beside a compass-and-straightedge construction — a pattern scroll can test how a design was built but not what it meant",
     "Slide: Three-column worksheet for tile, bronze and textile — parallel headings expose what each description does and does not tell you",
     "Slide: Ladder of function claims from unify to protect — each stronger claim about repetition demands more evidence than form alone",
+    "Slide: Painted marble veins with overlapping tracings of two forks; say regular spacing and matching brushwork offer different clues about process",
+    "Slide: Half-mask outlines reflected and shifted along an upright axis; say a glide introduces a displacement along the mirror line",
+    "Slide: Stepped diamond band with separate brackets for shape and color repeats; say color can extend the distance required for a complete repeat",
+    "Slide: One enlarged star compared with a field of interlocking stars; say connected motifs can acquire architectural scale without growing individually",
     "Slide: practice brief and rubric."
    ],
    "deepScript": [
@@ -6357,6 +6802,90 @@ export const SECTION_01_UNITS: ArtUnit[] = [
       {
        "source": "kress-vanleeuwen-2020",
        "locator": "composition, cohesion and framing"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Painted marble veins with overlapping tracings of two forks; say regular spacing and matching brushwork offer different clues about process",
+     "narration": "Suppose you find the same fork in a marble vein at regular intervals across a piece of wood. You know the veins were painted. What could the spacing tell you about how the painter worked? Trace one fork and move the tracing along until the next fork begins. Compare the lengths of the branches and the places where they turn. If every turn coincides, a template becomes a possibility. If the forks recur at equal intervals but vary in shape, the spacing follows a stricter rule than the brushwork does. Neither result tells you how smooth the wood feels. Even a perfect match between the painted veins leaves open whether the brush deposited a ridge of paint along each one. A view in raking light could help you settle that last question.",
+     "slideTitle": "Matching the Marble Veins",
+     "slideBullets": [
+      "Repeated forks offer points of comparison across the painted wood.",
+      "Regular spacing can coexist with considerable variation in individual brush marks.",
+      "Raking light helps establish whether the painted veins stand above the wood."
+     ],
+     "sourceRefs": [
+      {
+       "source": "stokstad-cothren-2025",
+       "locator": "Baroque to modern painting, paint handling"
+      },
+      {
+       "source": "arnheim-1974",
+       "locator": "chapters on movement and dynamics, rhythm"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Half-mask outlines reflected and shifted along an upright axis; say a glide introduces a displacement along the mirror line",
+     "narration": "How far can you get with just half a taotie mask? Draw the half on the left of the vessel face and trace it. Flip the tracing across the upright line down the middle. The two halves should meet at corresponding heights. To see how a glide reflection would differ, imagine sliding the flipped half down along that same line before you put it in place. The shapes still face each other, but the points that met along the line now miss each other. That offset is the clue to the extra move. Returning to the bronze, would carrying the complete mask around to the next face count as a glide? You have evidence for another mask there, but none for a shift along the mirror line.",
+     "slideTitle": "When a Reflection Glides",
+     "slideBullets": [
+      "Corresponding points meet across the center of the reflected mask.",
+      "Sliding the reflected half downward changes the alignment of those points.",
+      "Another complete mask on an adjacent face establishes repetition alone."
+     ],
+     "sourceRefs": [
+      {
+       "source": "sullivan-2008",
+       "locator": "Shang and Zhou bronzes"
+      },
+      {
+       "source": "necipoglu-1995",
+       "locator": "geometric construction"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Stepped diamond band with separate brackets for shape and color repeats; say color can extend the distance required for a complete repeat",
+     "narration": "How many stepped diamonds belong in your sketch of a single repeat? It depends on whether the sketch has to predict the colors too. Suppose an Andean band runs red, brown, cream, then red, brown, cream again, with every diamond the same shape. Slide a tracing one diamond to the right. Every step fits, yet red lands on brown. Slide it two more places and both outline and color agree. For a sketch in color, you need all three diamonds to describe that hypothetical rhythm. The actual description gives you the palette and the direction of the bands. It leaves the color sequence open. You would need to follow the colors across several complete diamonds before deciding how far to move your tracing to get a match.",
+     "slideTitle": "One Diamond or Three?",
+     "slideBullets": [
+      "A single step sideways can align outlines while changing colors.",
+      "The hypothetical color sequence requires three diamonds for a complete repeat.",
+      "The listed colors alone leave their order across the band uncertain."
+     ],
+     "sourceRefs": [
+      {
+       "source": "kleiner-2020",
+       "locator": "Andean textiles"
+      },
+      {
+       "source": "arnheim-1974",
+       "locator": "chapters on movement and dynamics, rhythm"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: One enlarged star compared with a field of interlocking stars; say connected motifs can acquire architectural scale without growing individually",
+     "narration": "Imagine extending the Islamic tile panel across an architectural surface while keeping each star exactly the size it was. Would a drawing of one enormous star give you the same effect? Try following a point in each version. On the enlarged star, you can follow the outline back to the point where you began. Across the tiled surface, each encounter with an interlocking shape offers a chance to switch to a neighboring star. Follow those connections far enough and you can travel across the architecture without tracing any single star all the way around. That gives you a concrete way to argue for monumental scale through repetition. The distance your eye can travel along connected forms grows while the span of any one motif stays fixed.",
+     "slideTitle": "How Small Stars Become Monumental",
+     "slideBullets": [
+      "Enlarging one star preserves a single continuous route around its outline.",
+      "Interlocking shapes invite the eye to cross between neighboring stars.",
+      "Repeated connections extend the pattern across architecture while individual stars retain their size."
+     ],
+     "sourceRefs": [
+      {
+       "source": "necipoglu-1995",
+       "locator": "ornament at architectural scale"
+      },
+      {
+       "source": "kress-vanleeuwen-2020",
+       "locator": "composition, cohesion and framing"
+      },
+      {
+       "source": "gonzalez-2001",
+       "locator": "ornament, geometry, and beauty"
       }
      ]
     },
@@ -6814,7 +7343,7 @@ export const SECTION_01_UNITS: ArtUnit[] = [
      "Metamerism between stone and shadow",
      "Rhythm",
      "Symmetrical balance across the facade",
-     "Negative space between the columns only"
+     "Recession"
     ],
     "answerIndex": 1,
     "explanation": "Patterned repetition sets tempo for the eye.",
@@ -6845,7 +7374,7 @@ export const SECTION_01_UNITS: ArtUnit[] = [
    {
     "question": "An armature diagram should trace what?",
     "options": [
-     "Only the facial features and hands",
+     "Facial features and finger joints",
      "Pigment layers under the surface",
      "Main axes and divisions",
      "Frame ornament and gallery hanging"
@@ -6913,6 +7442,9 @@ export const SECTION_01_UNITS: ArtUnit[] = [
     "Slide: Regulating lines laid over a facade with a question mark — a proportion system must be proven on the particular work by measurement",
     "Slide: Sparse armature over the enthroned relief with axis, rows and base band — a few lines and a stated reference carry the hierarchy argument",
     "Slide: Screen armature with corner cluster, diagonal river and lone bird — test the eye path, then compare it with the mirrored relief",
+    "Slide: Two symmetrical five-arch facades with contrasting intervals; say changing the gaps can alter rhythm while preserving balance",
+    "Slide: Head-length worksheet for an attendant and two enlarged figures; say doubling overall height can preserve or alter bodily proportions",
+    "Slide: River diagonal with alternative arrows between bird and pine cluster; say the same diagonal can support more than one reading path",
     "Slide: practice brief and rubric."
    ],
    "deepScript": [
@@ -7225,6 +7757,70 @@ export const SECTION_01_UNITS: ArtUnit[] = [
       {
        "source": "kress-vanleeuwen-2020",
        "locator": "composition, information value and salience"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Two symmetrical five-arch facades with contrasting intervals; say changing the gaps can alter rhythm while preserving balance",
+     "narration": "Two facades could have the same number of arches, span the same distance, and give your eye quite different rhythms. Imagine five arches of equal width on each facade. Mark the center of every arch with a short vertical stroke. On the first facade, space the five marks evenly. On the second, leave the outer marks and the middle one where they are, then move the other two closer to the middle. Read the gaps from left to right. A long interval gives way to two short ones, then another long interval. Your eye might take those three central arches as a group, with a pause on either side. Both arrangements still balance around a central axis. If you drew only that axis and the limits of the facade, the tracings would be identical. Recording the intervals gives you a way to explain how the second arrangement can change tempo without losing its symmetry.",
+     "slideTitle": "Five Arches, Two Rhythms",
+     "slideBullets": [
+      "Two symmetrical facades can distribute the same five arches differently.",
+      "Shorter central intervals encourage viewers to group three arches together.",
+      "A tracing of the centerline alone would miss the change in tempo."
+     ],
+     "sourceRefs": [
+      {
+       "source": "ching-2015",
+       "locator": "principles of ordering, rhythm and repetition"
+      },
+      {
+       "source": "arnheim-1974",
+       "locator": "balance"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Head-length worksheet for an attendant and two enlarged figures; say doubling overall height can preserve or alter bodily proportions",
+     "narration": "Could the enthroned figure and an attendant follow exactly the same canon of proportion? Imagine making the taller figure by doubling every measurement of an attendant, including the height of the head. With the attendant's head as your measuring unit, the figure on the throne will count out twice as many units as the attendant does. Switch to measuring each body with its own head and the two counts agree. That switch explains how a strong distinction of rank could coexist with complete agreement in bodily proportions. For a second version, double the attendant's height but keep the head its original size. The two figures still have the same difference in overall height as before. This time their proportions differ too. Which version comes closer to the carved relief? We have the comparison of whole figures, but we would need both head measurements to choose between the versions. Even then, matching head counts would settle only one ratio within the bodies.",
+     "slideTitle": "Whose Head Sets the Measure?",
+     "slideBullets": [
+      "Doubling every bodily measurement preserves the original internal ratios.",
+      "Keeping the head unchanged produces a different proportion at the same height.",
+      "The relief description establishes relative height without specifying either figure's head size."
+     ],
+     "sourceRefs": [
+      {
+       "source": "ching-2015",
+       "locator": "scale and proportion"
+      },
+      {
+       "source": "ching-2015",
+       "locator": "proportion systems"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: River diagonal with alternative arrows between bird and pine cluster; say the same diagonal can support more than one reading path",
+     "narration": "Suppose the bird catches your eye first. Does that mean you missed the direction of the river? A diagonal can connect two places quite clearly while leaving room for disagreement about which end attracts attention first. Try following the river back from the bird. The pine branches and rocks offer several places to pause, so the lower left corner could hold your attention even if you arrived there last. To decide how strongly to argue for that route, compare the bird's contrast against gold with the contrasts among the branches and rocks. We know how much space the cluster occupies. We have no such comparison of light and dark. There is a further question about where your eye leaves the composition. Does the river carry you all the way to an edge, or do you find yourself following it back again? Mark a possible exit near the lower left if you took that route, and distinguish it from the point where you paused among the rocks. Draw a return arrow if your gaze went back to the bird.",
+     "slideTitle": "What If the Bird Comes First?",
+     "slideBullets": [
+      "The river connects both corners without fixing the viewer's starting point.",
+      "Comparing value contrasts would help assess the bird's pull against the cluster.",
+      "A pause among the rocks may precede another journey toward the bird."
+     ],
+     "sourceRefs": [
+      {
+       "source": "kress-vanleeuwen-2020",
+       "locator": "salience and reading paths"
+      },
+      {
+       "source": "arnheim-1974",
+       "locator": "chapter on balance"
+      },
+      {
+       "source": "kleiner-2020",
+       "locator": "Japanese art, screen painting"
       }
      ]
     },
@@ -7713,7 +8309,7 @@ export const SECTION_01_UNITS: ArtUnit[] = [
    {
     "question": "In register painting, higher placement usually signals what?",
     "options": [
-     "Smaller importance in every such case",
+     "Lesser prestige",
      "Order or rank",
      "A later date than the bands below",
      "Greater optical distance from the viewer"
@@ -7742,7 +8338,7 @@ export const SECTION_01_UNITS: ArtUnit[] = [
    {
     "question": "Ranking all space systems toward linear perspective is what?",
     "options": [
-     "Neutral description of all systems",
+     "A culturally neutral classification",
      "One tradition's goal, universalized",
      "Munsell ordering applied to space",
      "A requirement of human optics itself"
@@ -7798,6 +8394,10 @@ export const SECTION_01_UNITS: ArtUnit[] = [
     "Slide: abstract plan of a scroll section with three stacked planes and a winding path — a diagram should show how the eye travels",
     "Slide: a claim ladder from visible construction to worldview reading — different sources settle different kinds of claim",
     "Slide: a ranking sentence crossed out and rewritten as a gain and a sacrifice — comparison should weigh viewer roles, not progress",
+    "Slide: Interior worksheet with separate marks for convergence and viewing position; say the vanishing point and the viewer belong in different places",
+    "Slide: Town panel with equal building heights and graded roof contrast; say atmospheric fading can preserve a comparison of heights up to a limit",
+    "Slide: Paired worksheets reversing episode bands and mountain planes; say exchanging upper and lower positions affects story order and atmospheric depth differently",
+    "Slide: Sequence table for scroll episodes, a mountain path, and Cubist viewpoints; say seeing one view first does not establish a prescribed sequence",
     "Slide: practice brief and rubric."
    ],
    "deepScript": [
@@ -8146,6 +8746,90 @@ export const SECTION_01_UNITS: ArtUnit[] = [
       {
        "source": "sturken-cartwright-2018",
        "locator": "chapters on realism and perspective"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Interior worksheet with separate marks for convergence and viewing position; say the vanishing point and the viewer belong in different places",
+     "narration": "Where would you put the viewer in a sketch of the Renaissance interior? If you put a little eye behind the central figure, you’ve put the viewer at the vanishing point. That dot belongs to the room’s construction. Try drawing the floor first, extending just the tile edges that run away from you. Mark their meeting place and cover the floor portion of your sketch. Can you recover the same spot from the receding ceiling beams alone? If so, two parts of the room agree about the direction you’re looking. Label the dot accordingly. Then give the viewer a separate mark outside the picture, facing into the room. You can say that this viewer holds still without claiming to know exactly how far back from the picture the viewer stands.",
+     "slideTitle": "Where Does the Viewer Stand?",
+     "slideBullets": [
+      "Receding floor edges locate a point behind the central figure.",
+      "The ceiling beams provide an independent way to locate that point.",
+      "A separate mark distinguishes the stationary viewer from the vanishing point."
+     ],
+     "sourceRefs": [
+      {
+       "source": "stokstad-cothren-2025",
+       "locator": "Early Renaissance perspective"
+      },
+      {
+       "source": "gombrich-1960",
+       "locator": "chapters on perspective and illusion"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Town panel with equal building heights and graded roof contrast; say atmospheric fading can preserve a comparison of heights up to a limit",
+     "narration": "Suppose you need to draw the town so that someone can compare the sizes of two buildings and still tell which one lies farther away. Give the buildings equal heights in the town itself. In an axonometric drawing, you can carry the height of the nearer building straight over to the farther one. Both should take up the same length on the page. How much of that measurement would you lose if you made the distant roof paler and softened its edges? You could keep the whole measurement, provided you could still pick out the top and base. Carry the fading too far, though, and the very points you need for comparison disappear. The challenge in this mixed system is deciding how much contrast the distant building can afford to lose.",
+     "slideTitle": "How Pale Can the Roof Get?",
+     "slideBullets": [
+      "Equal building heights remain directly comparable under axonometric projection.",
+      "A paler roof can suggest distance while preserving its height.",
+      "Excessive fading obscures the endpoints needed to measure the building."
+     ],
+     "sourceRefs": [
+      {
+       "source": "ching-2015",
+       "locator": "drawing types, axonometric projection"
+      },
+      {
+       "source": "sullivan-2008",
+       "locator": "landscape space"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Paired worksheets reversing episode bands and mountain planes; say exchanging upper and lower positions affects story order and atmospheric depth differently",
+     "narration": "A strip of empty space between two mountains can look remarkably like the gap between two episodes. Imagine making a paper copy of each arrangement and switching the upper and lower sections. In the Egyptian example, the episode that used to come last would now occupy the place reserved for the earliest one. You could leave every figure on its original baseline and still reverse the story. Try the same exchange with a Chinese landscape in which the distant mountains are faint. Suppose the faintest mountain now occupies the lowest position and the strongest ink sits above it. Which mountain would you call distant? You still have a reason to choose the faint one. To argue that the upper mountain lies farther away, you would need to explain why the tonal evidence points the other way.",
+     "slideTitle": "What Changes When Bands Trade Places?",
+     "slideBullets": [
+      "Exchanging entire registers can reverse the order of Egyptian episodes.",
+      "Figures can retain their baselines throughout that change in sequence.",
+      "Faint ink can suggest distance even low in the landscape."
+     ],
+     "sourceRefs": [
+      {
+       "source": "sullivan-2008",
+       "locator": "landscape painting, space and mist"
+      },
+      {
+       "source": "sturken-cartwright-2018",
+       "locator": "chapters on realism and perspective"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Sequence table for scroll episodes, a mountain path, and Cubist viewpoints; say seeing one view first does not establish a prescribed sequence",
+     "narration": "What entitles you to say that one view comes next? In a Japanese narrative scroll, you could answer by naming the episode that comes into view as you unroll another section. In the Chinese landscape, distinguish the route your attention takes along the winding path from the order in which unrolling reveals the terrain. You can follow the travelers back down a stretch of path while holding the scroll perfectly still. That little reversal matters when you compare a scroll with Cubism. Suppose two views in a Cubist work resist being brought together under one fixed eye. You might notice one before the other, but another viewer could notice them in reverse order. The break with a single viewpoint supports a reading of Cubism as a critique of perspective. It gives you no sequence of episodes by itself.",
+     "slideTitle": "Which View Comes Next?",
+     "slideBullets": [
+      "Unrolling a narrative scroll establishes an order for encountering episodes.",
+      "Your attention can travel backward along an already visible mountain path.",
+      "Multiple Cubist viewpoints alone establish no particular order of viewing."
+     ],
+     "sourceRefs": [
+      {
+       "source": "kleiner-2020",
+       "locator": "Japanese narrative scrolls"
+      },
+      {
+       "source": "sullivan-2008",
+       "locator": "handscroll formats and viewing"
+      },
+      {
+       "source": "stokstad-cothren-2025",
+       "locator": "Cubism chapters"
       }
      ]
     },
@@ -8645,7 +9329,7 @@ export const SECTION_01_UNITS: ArtUnit[] = [
     "question": "Berger on oil portraiture is best treated as what?",
     "options": [
      "Pigment analysis of the paint layers",
-     "Settled fact about all oil portraits",
+     "An established law of oil portraiture",
      "Formal description without interpretation",
      "Attributed criticism, to be tested"
     ],
@@ -8729,6 +9413,10 @@ export const SECTION_01_UNITS: ArtUnit[] = [
     "Slide: arrow diagram with a viewer marker, then a named mistaken assumption — strong practice answers draw gaze and explain the misreading",
     "Slide: three frameworks mapped to the questions each can address — a framework suggests a question that the individual work must answer",
     "Slide: a still silhouette beside a sequence of moving poses — some bodies are incomplete or restricted in a single still view",
+    "Slide: Pose worksheet separating body orientation from the supporting leg; say a profile view can coexist with contrapposto",
+    "Slide: Three gaze markers linking a man, a woman, and a viewer; say a figure can receive one look while initiating another",
+    "Slide: Evidence table for the official’s robes, chair, and lineage rites; say visible rank and personal ownership require different evidence",
+    "Slide: Context table with public, courtly, and private settings across periods; say an apparent exception may reveal the limits of a claim about figuration",
     "Slide: practice brief and rubric."
    ],
    "deepScript": [
@@ -9050,6 +9738,78 @@ export const SECTION_01_UNITS: ArtUnit[] = [
        "source": "kleiner-2020",
        "locator": "masquerade and performance"
       },
+      {
+       "source": "gonzalez-2001",
+       "locator": "image debates and contexts"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Pose worksheet separating body orientation from the supporting leg; say a profile view can coexist with contrapposto",
+     "narration": "Could a figure in profile also be in contrapposto? Imagine turning a standing Greek sculpture until you see the body from the side. The view has changed, but the same leg still carries the weight. On a sheet of pose studies, you might be tempted to sort that figure into just one of the four silhouettes. Instead, answer two questions about it. Which way does the body face relative to you? How does it stand? If the profile view makes the distribution of weight hard to judge, leave the second answer open. And before you describe the figure as taking part in a story, ask what action you can identify beyond the turn you just gave the sculpture.",
+     "slideTitle": "Profile and Contrapposto Together",
+     "slideBullets": [
+      "A profile describes the figure’s orientation relative to the viewer.",
+      "Turning the sculpture leaves its distribution of weight unchanged.",
+      "A side view alone offers limited evidence of narrative action."
+     ],
+     "sourceRefs": [
+      {
+       "source": "stokstad-cothren-2025",
+       "locator": "Greek sculpture, contrapposto"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Three gaze markers linking a man, a woman, and a viewer; say a figure can receive one look while initiating another",
+     "narration": "Imagine a European painting in which a man looks at a woman and she looks straight at you. Draw both lines of sight. The first gives a feminist critic grounds to ask how the woman is presented for a man’s inspection. The second gives you grounds to call her outward look a demand in the terms of Kress and van Leeuwen. Does one reading cancel the other? Trace the lines backward. You arrive at two different pairs of people. The woman receives a look within the scene and initiates an exchange across its boundary. A claim that she does nothing but receive attention would have to account for those eyes meeting yours. Equally, her direct address leaves the man’s scrutiny within the scene very much in place.",
+     "slideTitle": "Two Looks Cross at One Figure",
+     "slideBullets": [
+      "The man’s gaze makes the woman its focus within the scene.",
+      "Her outward gaze brings the viewer into a second relationship.",
+      "Both relationships matter when assessing who exercises power through looking."
+     ],
+     "sourceRefs": [
+      {
+       "source": "kress-vanleeuwen-2020",
+       "locator": "gaze, demand and offer images"
+      },
+      {
+       "source": "sturken-cartwright-2018",
+       "locator": "gender, gaze, and spectatorship"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Evidence table for the official’s robes, chair, and lineage rites; say visible rank and personal ownership require different evidence",
+     "narration": "Does the official in the Chinese ancestor portrait own the chair? It sounds like an odd question until you try applying Berger’s argument about possession to the patterned fabric beneath the sitter. The chair appears in the portrait. The official occupies it. Neither observation tells you who owns it. The robes give you firmer ground for a claim about status because formal costume carries rank in this portrait tradition. And the account of lineage rites tells you why the family relationship matters here. Try writing a sentence that gives each piece of evidence its proper weight. The official appears in clothing appropriate to rank, seated on a patterned chair for a portrait serving lineage ritual. Personal ownership of the furnishings remains an open question.",
+     "slideTitle": "Who Owns the Official’s Chair?",
+     "slideBullets": [
+      "The patterned chair establishes where the official sits.",
+      "Formal robes support a claim about the sitter’s rank.",
+      "Berger’s question about possession requires evidence beyond the depicted furnishings."
+     ],
+     "sourceRefs": [
+      {
+       "source": "berger-1972",
+       "locator": "chapters on oil painting and possession"
+      },
+      {
+       "source": "sullivan-2008",
+       "locator": "portraiture and ancestor images"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Context table with public, courtly, and private settings across periods; say an apparent exception may reveal the limits of a claim about figuration",
+     "narration": "Suppose you encounter two accounts of figuration in an Islamic context. One describes a restriction on depicting bodies in a public setting. The other describes figures in a courtly setting. Have you found a contradiction? Put the period and region of each account alongside its setting. Even if the dates and regions match, you still have two different settings. The courtly example would challenge a claim that nobody in that region depicted figures anywhere during that period. It would leave the narrower claim about public practice intact. To challenge that claim, you would need evidence about figuration under the same public conditions. And if neither account mentions private settings, leave that part of your comparison blank. Silence about private practice settles nothing about what people permitted there.",
+     "slideTitle": "When Does a Figure Count as an Exception?",
+     "slideBullets": [
+      "Compare periods and regions before deciding whether two accounts conflict.",
+      "Courtly figuration can challenge a sweeping claim about an entire region.",
+      "A public restriction leaves questions about private practice open."
+     ],
+     "sourceRefs": [
       {
        "source": "gonzalez-2001",
        "locator": "image debates and contexts"
@@ -9516,7 +10276,7 @@ export const SECTION_01_UNITS: ArtUnit[] = [
     "options": [
      "Threatening evil, to be defeated",
      "Auspicious and imperial",
-     "Pure decoration with no symbolic role",
+     "A decorative space filler",
      "A writing error by the workshop"
     ],
     "answerIndex": 1,
@@ -9616,6 +10376,10 @@ export const SECTION_01_UNITS: ArtUnit[] = [
     "Slide: Staircase from description to interpretation beside the crowned woman — the practice answer climbs one step at a time and lists what stays unknown.",
     "Slide: Claims matched to cited locators — each source answers one kind of question and leaves others open.",
     "Slide: Three timeline frames and a repeated-figure strip beside a single standing woman — a narrative moment cannot be claimed without a story to measure it against.",
+    "Slide: Narrative strip with three gestures around a tree; say the number of figures depends on how you read time",
+    "Slide: Comparison table for Asante goldweights and Dutch genre scenes; say a familiar proverb still needs a documented visual connection",
+    "Slide: Attribute worksheet separating the vase from the unmentioned willow; say silence in a description leaves several possibilities open",
+    "Slide: Evidence table for Catherine's book and a hypothesis about learning; say recurring attributes and cultural values require different support",
     "Slide: practice brief and rubric."
    ],
    "deepScript": [
@@ -9936,6 +10700,86 @@ export const SECTION_01_UNITS: ArtUnit[] = [
       {
        "source": "gombrich-1960",
        "locator": "chapters on narrative and the pregnant moment"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Narrative strip with three gestures around a tree; say the number of figures depends on how you read time",
+     "narration": "Imagine a strip with a tree and three similar men. One man's arm hangs down, the next man's arm is rising, and the third holds his arm high. How many people are there? If you answer three, you've read the gestures as simultaneous. If you answer one, you've read them as successive phases of a single action. Either reading could account for the three arms in different positions. Suppose a story associated with this strip describes one man raising his arm by a tree. That would favor continuous narrative. A story about three men gathered around the tree would favor the other reading. Even if you settle on one man, the highest arm marks only the end of the sequence you can see. The story might place its climax much later.",
+     "slideTitle": "One Man or Three?",
+     "slideBullets": [
+      "Three gestures could represent successive stages of one action.",
+      "An associated story could distinguish repeated figures from separate people.",
+      "The final visible gesture may precede the narrative climax."
+     ],
+     "sourceRefs": [
+      {
+       "source": "gombrich-1960",
+       "locator": "chapters on narrative and the pregnant moment"
+      },
+      {
+       "source": "panofsky-1939",
+       "locator": "introductory chapter, iconography"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Comparison table for Asante goldweights and Dutch genre scenes; say a familiar proverb still needs a documented visual connection",
+     "narration": "What would it take to put words to an Asante goldweight? Suppose someone proposes a proverb because its wording seems to fit the figures perfectly. You have two questions to put to a specialist in Asante verbal and visual traditions. Is the saying known in that tradition? And is this arrangement of figures conventionally associated with that saying? A yes to the first leaves the second open. Try the same reasoning with a Dutch genre scene. Even if you establish a proverb for each work, you've established a link between pictures and sayings in two places. You still have to ask whether anyone in either scene stands for an abstraction. Calling a figure Justice would require evidence of a convention for representing Justice in human form.",
+     "slideTitle": "From Proverb to Personification",
+     "slideBullets": [
+      "A familiar saying may fit several possible arrangements of figures.",
+      "Specialist evidence can connect particular visual arrangements with specific proverbs.",
+      "Identifying Justice requires an additional convention of human personification."
+     ],
+     "sourceRefs": [
+      {
+       "source": "panofsky-1939",
+       "locator": "allegory and personification chapters"
+      },
+      {
+       "source": "panofsky-1939",
+       "locator": "introductory chapter, iconography"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Attribute worksheet separating the vase from the unmentioned willow; say silence in a description leaves several possibilities open",
+     "narration": "A vase appears in the account of the third figure. What happened to the willow? The account calls the figure a bodhisattva and mentions only the vase, while the East Asian convention for Guanyin gives you both vase and willow. Suppose you write that Guanyin appears here without her willow. That little word without turns silence in a description into a claim about the work. Separate three possibilities. The willow might be present and unmentioned, it might be absent, or you might be unable to recognize it. Direct examination could help distinguish those possibilities. Meanwhile, if you count the word bodhisattva as support for your reading, credit that identification to the person who supplied the description. You didn't arrive at it by recognizing a second attribute.",
+     "slideTitle": "Where Is Guanyin's Willow?",
+     "slideBullets": [
+      "The description explicitly records a vase but leaves the willow unmentioned.",
+      "An omitted attribute might still be present in the work.",
+      "The term bodhisattva carries an identification supplied by the description."
+     ],
+     "sourceRefs": [
+      {
+       "source": "panofsky-1939",
+       "locator": "introductory chapter, levels of meaning"
+      },
+      {
+       "source": "panofsky-1955",
+       "locator": "iconography and iconology"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Evidence table for Catherine's book and a hypothesis about learning; say recurring attributes and cultural values require different support",
+     "narration": "Suppose the identification as Catherine holds up. Could the book at her feet suggest that viewers valued learning in a saint? That's a hypothesis at Panofsky's third level, and you can build a case against it as well as for it. Ask a specialist in Christian European art for other securely identified representations of Catherine. How often does a book appear, and where does she stand in relation to it? Then seek texts from the relevant setting that discuss Catherine and the qualities viewers admired in her. If the book recurs but the texts give you no link to learning, you may have found another way to recognize Catherine while your claim about values remains open. Even agreement between pictures and texts would leave a question of scope. Whose values do those particular sources represent?",
+     "slideTitle": "What Could Catherine's Book Establish?",
+     "slideBullets": [
+      "Other representations could establish whether the book regularly accompanies Catherine.",
+      "Contemporary textual evidence could support a proposed connection with learning.",
+      "A cultural interpretation must specify whose values the evidence represents."
+     ],
+     "sourceRefs": [
+      {
+       "source": "panofsky-1955",
+       "locator": "iconography and iconology essay"
+      },
+      {
+       "source": "panofsky-1939",
+       "locator": "introductory essay on iconography and levels of meaning"
       }
      ]
     },
@@ -10357,7 +11201,7 @@ export const SECTION_01_UNITS: ArtUnit[] = [
      "A comparison set with shared features",
      "Screen calibration of the reproduction",
      "Auction prices for similar works",
-     "A single masterpiece, studied alone"
+     "A close reading of one celebrated work"
     ],
     "answerIndex": 0,
     "explanation": "Recurring choices must be shown across named works.",
@@ -10368,7 +11212,7 @@ export const SECTION_01_UNITS: ArtUnit[] = [
     "options": [
      "Description of what can be pointed to",
      "Citation of sources for one's claims",
-     "All judgment, of any kind at all",
+     "Verdicts on the work's success",
      "Imported universal standards"
     ],
     "answerIndex": 3,
@@ -10378,7 +11222,7 @@ export const SECTION_01_UNITS: ArtUnit[] = [
    {
     "question": "A displaced object's museum presence should be treated how?",
     "options": [
-     "Treated as a color problem only",
+     "Reduced to a question of gallery lighting",
      "Ignored, as outside formal analysis",
      "Proof of universal museum ownership",
      "Named in context and provenance"
@@ -10447,6 +11291,10 @@ export const SECTION_01_UNITS: ArtUnit[] = [
     "Slide: Essay plan as a flowchart with five element rows — budget the words, compare by element and park unread inscriptions as open questions.",
     "Slide: Source list beside the comparison grid — each citation supports a method or a viewing concern, while facts about the works come from their descriptions.",
     "Slide: Revision pass over the two-column grid — trim style claims to what two works can support and replace words of deficiency.",
+    "Slide: Balance worksheet pairing the red seals and boat with the collar and hand; say imagined changes help isolate the effects of color and value",
+    "Slide: Viewing timeline contrasting an unrolling handscroll with a framed portrait; say available composition and viewer attention can change independently",
+    "Slide: Explanation table separating flesh modeling, gaze, washes, and boat placement; say the medium explains some choices more readily than others",
+    "Slide: Judgment worksheet pairing proposed aims with evidence and open questions; say each provisional verdict depends on a different missing piece",
     "Slide: capstone brief, rubric, citation discipline."
    ],
    "deepScript": [
@@ -10755,6 +11603,90 @@ export const SECTION_01_UNITS: ArtUnit[] = [
       {
        "source": "rose-2016",
        "locator": "compositional interpretation"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Balance worksheet pairing the red seals and boat with the collar and hand; say imagined changes help isolate the effects of color and value",
+     "narration": "Suppose you want to argue that the red seals balance the boat across the river landscape. What would make balance a stronger word than separation? The seals and calligraphy sit high on the left, the little boat low on the right. That gives you a diagonal between them. Red also distinguishes the seals from the black ink and pale washes. Try imagining the seals in black ink instead. Their position stays fixed. If the upper left still draws your eye as strongly, the grouping of marks there may contribute more to the balance than you first thought. In the portrait, try imagining the white collar as dark as the background. Does the illuminated hand take on more visual weight? These imagined changes let you ask how much color and value contribute to the arrangement you actually have.",
+     "slideTitle": "Changing the Seals and Collar",
+     "slideBullets": [
+      "The seals and boat occupy opposite ends of a diagonal.",
+      "Imagining black seals isolates the contribution of their red color.",
+      "Darkening the collar might increase the hand's relative visual weight."
+     ],
+     "sourceRefs": [
+      {
+       "source": "arnheim-1974",
+       "locator": "chapters on balance, shape, form, space, light, color, and movement"
+      },
+      {
+       "source": "rose-2016",
+       "locator": "compositional interpretation"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Viewing timeline contrasting an unrolling handscroll with a framed portrait; say available composition and viewer attention can change independently",
+     "narration": "Where does the handscroll end? The upper left corner of the section gives you a place to locate the seals. It tells you very little about how far you are from the end of the scroll. Imagine unrolling just enough silk to see the fisherman while the calligraphy remains out of sight. For that interval, any account of how the lettering guides your eye toward the boat has a problem. You need to know when the two are visible together. The framed portrait offers a different distinction. Hanging on the wall, the whole canvas can be available to you even if you attend first to the collar and only later to the face. In one case the viewer can change how much of the composition is exposed. In the other, attention can shift within a fixed frame.",
+     "slideTitle": "How Much Can You See at Once?",
+     "slideBullets": [
+      "A section boundary tells little about the handscroll's full extent.",
+      "The boat and lettering must be visible together to interact directly.",
+      "Attention can move across a portrait while its frame stays fixed."
+     ],
+     "sourceRefs": [
+      {
+       "source": "sturken-cartwright-2018",
+       "locator": "introduction and practices of looking"
+      },
+      {
+       "source": "rose-2016",
+       "locator": "compositional interpretation"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Explanation table separating flesh modeling, gaze, washes, and boat placement; say the medium explains some choices more readily than others",
+     "narration": "Did oil make the sitter look out at you? The question sounds odd, yet it's easy to give medium exactly that much power when you explain a comparison. Take two choices in the portrait apart. The gradual shading of flesh gives you a reason to discuss how the painter handled oil on canvas. You could imagine the same shading on a sitter looking away. To explain the direction of the gaze, you'd want evidence about the portrait's intended viewers and conventions of address. Apply that distinction to the river scene. Pale washes belong in an account of handling ink on silk. Placing the fisherman down on the right calls for a compositional argument. A claim that convention dictated that placement would need other handscrolls made within the same tradition for comparison.",
+     "slideTitle": "Can Oil Explain a Gaze?",
+     "slideBullets": [
+      "Similar flesh modeling could accompany several different directions of gaze.",
+      "The fisherman's position raises a separate question about compositional choices.",
+      "Other handscrolls could help establish a convention for placing figures."
+     ],
+     "sourceRefs": [
+      {
+       "source": "rose-2016",
+       "locator": "compositional interpretation"
+      },
+      {
+       "source": "gombrich-1960",
+       "locator": "schema and correction chapters"
+      },
+      {
+       "source": "sturken-cartwright-2018",
+       "locator": "introduction and practices of looking"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Judgment worksheet pairing proposed aims with evidence and open questions; say each provisional verdict depends on a different missing piece",
+     "narration": "Imagine writing two provisional verdicts while you wait for evidence about each work's intended purpose. For the handscroll, suppose an aim was to keep successive mountain planes distinct as the landscape unfolds. The bands of mist give each plane a visible separation from the next, so the section supports a favorable judgment on that count. You'd need adjoining sections to judge how well the effect lasts. For the portrait, suppose an aim was to put the sitter in direct visual contact with a viewer. The outward gaze supports that reading, though you'd still want to know where the canvas hung and at what distance people saw it. Notice how differently the two judgments could change. More silk might change your account of the mountains. Evidence about the original room might change your account of the encounter with the sitter.",
+     "slideTitle": "Two Verdicts That Could Change",
+     "slideBullets": [
+      "Mist separates mountain planes within the available section of silk.",
+      "Adjoining sections could reveal whether that separation continues throughout the landscape.",
+      "Original viewing distance could qualify a judgment about visual contact."
+     ],
+     "sourceRefs": [
+      {
+       "source": "rose-2016",
+       "locator": "compositional interpretation"
+      },
+      {
+       "source": "sturken-cartwright-2018",
+       "locator": "introduction and practices of looking"
       }
      ]
     },

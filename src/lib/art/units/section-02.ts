@@ -229,13 +229,14 @@ export const SECTION_02_UNITS: ArtUnit[] = [
    },
    {
     "kind": "image",
-    "spec": "Museum detail of a panel painting edge or crack network.",
+    "spec": "Text-only image study — no image is reproduced on this page. Inspect the work at the holder record linked below. Museum detail of a panel painting edge or crack network. This is a sacred or ceremonial work: read the holder record for its context and any display or handling sensitivities before describing it in detail.",
     "role": "surface evidence",
-    "altDraft": "Close detail of cracked paint surface on an old panel painting.",
-    "captionDraft": "Crack pattern as surface evidence.",
+    "altDraft": "Two haloed saints in blue and red robes stand against a gold ground beneath two small angels.",
+    "captionDraft": "Italian, Neapolitan Follower of Giotto, Saints John the Evangelist and Mary Magdalene (ca. 1335–45), Tempera on wood, gold ground. Crack pattern as surface evidence.",
     "imageQuery": "Met Open Access CC0 panel painting detail craquelure",
     "rightsNote": "Show only a public-domain or CC0 image of this subject (Museum detail of a panel painting edge or crack network) whose holder record confirms that status; a cleared license does not by itself settle sacred, restricted, or contested-provenance questions.",
-    "auditNotes": "Selection: holder-verified CC0/public-domain image only; verify license per image before publication. Protocol/provenance screen required; if no image clears both license and protocol, omit it or use a diagram or describe-and-link treatment with a new caption."
+    "auditNotes": "Selection: holder-verified CC0/public-domain image only; verify license per image before publication. Protocol/provenance screen required; if no image clears both license and protocol, omit it or use a diagram or describe-and-link treatment with a new caption.",
+    "holderUrl": "https://www.metmuseum.org/art/collection/search/459044"
    }
   ],
   "cards": [
@@ -375,10 +376,10 @@ export const SECTION_02_UNITS: ArtUnit[] = [
    {
     "question": "Why must glaze and varnish be distinguished before cleaning?",
     "options": [
-     "Varnish never sits above a glaze in old paintings",
-     "Glaze is always darker than varnish",
+     "Varnish forms the ground beneath the glaze",
+     "Glaze is the darker protective coating",
      "Glaze is original paint, varnish is coating",
-     "Glaze dissolves only in plain water"
+     "Glaze is a water-soluble protective film"
     ],
     "answerIndex": 2,
     "explanation": "Removing a glaze removes original paint; varnish removal is a different decision.",
@@ -466,6 +467,10 @@ export const SECTION_02_UNITS: ArtUnit[] = [
     "Slide: Yellowed tempera stack with red glaze and a covered edge — the frame-hidden strip gives a comparison for testing causes",
     "Slide: Cross-section band diagram beside a humidity note — match each kind of evidence to what it can settle",
     "Slide: Surface detail under a moved light — some odd appearances are process or lighting rather than failure",
+    "Slide: Panel worksheet pairing the saints against gold with a layer list beneath the blue robe; say the visible gold leaves the preparation beneath the robe uncertain",
+    "Slide: Comparison panel of loose pigment particles and an intact flake above exposed ground; say the shape of the loss helps locate the weakness",
+    "Slide: Oak grain worksheet with vertical lines and a horizontal movement arrow; say a crack can open across the grain while running along it",
+    "Slide: Frame edge comparison table for red drapery and neighboring tempera; say a shared color shift and a local change can occur together",
     "Slide: visual for 'Varnish and surface'. Say: Glazes are thin, translucent paint layers; removing surface material without distinguishing glaze from varnish risks removing original paint."
    ],
    "deepScript": [
@@ -842,6 +847,86 @@ export const SECTION_02_UNITS: ArtUnit[] = [
       {
        "source": "icom-cc-2008",
        "locator": "terminology: condition and deterioration"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Panel worksheet pairing the saints against gold with a layer list beneath the blue robe; say the visible gold leaves the preparation beneath the robe uncertain",
+     "narration": "Gold ground sounds like a ready answer to the question of what lies between the wood and the tempera. In Saints John the Evangelist and Mary Magdalene, though, you can point to the gold around the two halos without knowing what lies under either robe. Try making two records of the panel. On a map of the surface, put the blue and red robes against the gold and the two small angels above the saints. On a separate list of layers beneath the blue robe, enter wood and tempera, leaving room between them for an unknown preparation. Would Cennini justify filling that space with gesso? His instructions give you a historical reason to ask about gesso. To enter it as a finding for this robe, you would need evidence from the panel itself, such as a cross section from that passage.",
+     "slideTitle": "What Lies Beneath the Blue Robe?",
+     "slideBullets": [
+      "The gold surrounding the saints belongs on a map of visible colors.",
+      "The preparation beneath the blue tempera remains an open question.",
+      "Cennini documents a workshop practice that technical examination could investigate here."
+     ],
+     "sourceRefs": [
+      {
+       "source": "cennini-thompson",
+       "locator": "panel preparation chapters"
+      },
+      {
+       "source": "studies-in-conservation",
+       "locator": "cross-section analysis"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Comparison panel of loose pigment particles and an intact flake above exposed ground; say the shape of the loss helps locate the weakness",
+     "narration": "Imagine two passages made with the same pigment and the same kind of binder. In one, the color is coming away as powder. In the other, a flake of color has lifted intact. Which passage makes the stronger case for too little binder? Ask what the binder is still managing to hold together. Within the flake, the pigment particles have kept enough of their grip on one another to rise as a sheet. If magnification reveals exposed ground underneath, you can locate a loss of adhesion at the bottom of the paint film. The powder gives you a more direct reason to suspect weak binding among the particles themselves. Underbound paint can flake too, so keep that possibility open. Neither observation tells you how much binder went into the original mixture.",
+     "slideTitle": "Powder or an Intact Flake?",
+     "slideBullets": [
+      "Loose powder suggests weak binding among individual pigment particles.",
+      "An intact flake retains some strength within the paint film.",
+      "Exposed ground helps locate the boundary where adhesion failed."
+     ],
+     "sourceRefs": [
+      {
+       "source": "gettens-stout-1966",
+       "locator": "paint structure"
+      },
+      {
+       "source": "studies-in-conservation",
+       "locator": "paint film deterioration"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Oak grain worksheet with vertical lines and a horizontal movement arrow; say a crack can open across the grain while running along it",
+     "narration": "How can a panel move across the grain and still develop cracks that run along it? Suppose the grain of the oak runs from top to bottom. Draw two vertical grain lines and put a dot on each at the same height. Join the dots with a horizontal arrow. That arrow marks the direction in which the distance between the dots can change as humidity varies. Imagine the dots moving apart while the chalk ground struggles to follow. A vertical split between them can open from left to right. The long line you trace and the gap you measure across it run in different directions. That distinction explains why a vertical crack fits the proposed movement. The absence of lifting fits this account too. The ground can split through its thickness while the portions on either side remain attached to the oak.",
+     "slideTitle": "Which Way Does the Crack Open?",
+     "slideBullets": [
+      "Vertical oak grain places the expected dimensional change along a horizontal axis.",
+      "A vertical fracture can widen as its two sides move apart.",
+      "Ground on either side of a split may remain attached."
+     ],
+     "sourceRefs": [
+      {
+       "source": "cci-agents",
+       "locator": "incorrect relative humidity"
+      },
+      {
+       "source": "heritage-science",
+       "locator": "paint layer mechanics"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Frame edge comparison table for red drapery and neighboring tempera; say a shared color shift and a local change can occur together",
+     "narration": "The red drapery gives you a way to ask two questions of the same frame edge. Imagine making a table with a row for the drapery and another for an area of tempera beyond the red glaze. Give each row a place for the covered color and another for the exposed color. Suppose both rows show a similar shift toward yellow in the exposed area. A change confined to the red glaze could never account for the second row. But what if the red also loses more of its brightness than the neighboring colors do? That leaves room for two changes together, one in the shared coating and another in the drapery. Ask a conservator to distinguish the varnish from the translucent red before considering any cleaning. Otherwise the very color you're trying to explain could be lost.",
+     "slideTitle": "Two Changes at the Frame Edge",
+     "slideBullets": [
+      "Compare covered and exposed colors both within and beyond the drapery.",
+      "Yellowing beyond the red passage calls for a wider explanation.",
+      "A conservator must distinguish original glaze from varnish before cleaning."
+     ],
+     "sourceRefs": [
+      {
+       "source": "studies-in-conservation",
+       "locator": "cleaning and glaze studies"
+      },
+      {
+       "source": "appelbaum-2007",
+       "locator": "cleaning decisions"
       }
      ]
     },
@@ -1391,7 +1476,7 @@ export const SECTION_02_UNITS: ArtUnit[] = [
      "Wash it in water to remove the poison",
      "Grind a little, wet, to test its color strength safely",
      "Treat as arsenic hazard; no handling exercise",
-     "Use it only in thin oil glazes"
+     "Classify it as safe for use in oil glazes"
     ],
     "answerIndex": 2,
     "explanation": "Arsenic greens are taught for identification; handling is not required or advised.",
@@ -1497,6 +1582,9 @@ export const SECTION_02_UNITS: ArtUnit[] = [
     "Slide: Eight-row pigment table read column by column — sort dates, then hazards, then one alteration",
     "Slide: Contract clause beside a pigment sample — written records and material analysis answer different questions",
     "Slide: Before-and-after color swatches with question marks — each pigment's known alteration path qualifies what you see now",
+    "Slide: Availability timeline with separate branches for natural and synthetic ultramarine; say identifying the blue can move the earliest possible date forward",
+    "Slide: Alteration table comparing pale madder with increasingly transparent lead white; say the oil binder enters one explanation while light enters the other",
+    "Slide: Hazard worksheet pairing the two yellows with the bound titanium white entry; say a safer substitution requires evidence about both the material and its form",
     "Slide: visual for 'Toxicity and handling'. Say: Cadmium and some chrome pigments carry toxicity warnings; labels and safety data sheets govern handling, storage, and disposal."
    ],
    "deepScript": [
@@ -1891,6 +1979,74 @@ export const SECTION_02_UNITS: ArtUnit[] = [
       {
        "source": "studies-in-conservation",
        "locator": "lead soap formation"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Availability timeline with separate branches for natural and synthetic ultramarine; say identifying the blue can move the earliest possible date forward",
+     "narration": "Suppose a report identifies chrome yellow, emerald green, and ultramarine in original paint. How far forward would you have to move a proposed date of seventeen hundred? Chrome yellow takes you to about eighteen oh nine, and emerald green takes you to eighteen fourteen. At that point the green sets the earliest possible date, because both colors have to be available together. Does the blue move that limit again? Try finishing the report twice. In the first version, analysis identifies lapis lazuli. The green still has the last word. In the second, the blue proves to be synthetic ultramarine. The earliest possible date moves to eighteen twenty-eight. Leaving the word ultramarine unqualified would cost you fourteen years of precision in that second version. Even the more precise result leaves open how much later the painter worked. And the whole calculation depends on having ruled out both contamination and later repairs for all three colors.",
+     "slideTitle": "Fourteen Years Hinge on the Blue",
+     "slideBullets": [
+      "Emerald green arrived after chrome yellow and sets the later limit.",
+      "Natural ultramarine leaves eighteen fourteen as the earliest possible date.",
+      "Synthetic ultramarine pushes that limit forward by another fourteen years."
+     ],
+     "sourceRefs": [
+      {
+       "source": "heritage-science",
+       "locator": "pigment analysis and dating"
+      },
+      {
+       "source": "eastaugh-2008",
+       "locator": "synthetic ultramarine"
+      },
+      {
+       "source": "eastaugh-2008",
+       "locator": "chrome yellow; cobalt blue; cadmium yellow"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Alteration table comparing pale madder with increasingly transparent lead white; say the oil binder enters one explanation while light enters the other",
+     "narration": "A pale red and a white that has grown more transparent might both tempt you to write faded in a condition report. Suppose analysis identifies madder lake in the red and lead white in oil in the white. For the red, ask whether the evidence supports a loss of color through exposure to light. The madder can lose strength even though the dye was converted into a solid pigment. For the white, ask whether anything else has happened to the surface. Are there protrusions in the same passage that has become more transparent? That combination would give you a reason to investigate lead soaps, which can form when lead white reacts with the oil. Here the binder belongs in the explanation. Leaving it out would miss the interaction that makes the white case different. Calling both changes fading would suggest that light had weakened both colorants, a claim the white passage cannot support on this evidence.",
+     "slideTitle": "When Fading Is the Wrong Word",
+     "slideBullets": [
+      "Light can weaken the color of a madder lake.",
+      "Protrusions alongside increased transparency suggest investigating possible lead soap formation.",
+      "The oil binder participates in the reaction involving lead white."
+     ],
+     "sourceRefs": [
+      {
+       "source": "artists-pigments",
+       "locator": "madder lake; cochineal"
+      },
+      {
+       "source": "studies-in-conservation",
+       "locator": "lead soap formation"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Hazard worksheet pairing the two yellows with the bound titanium white entry; say a safer substitution requires evidence about both the material and its form",
+     "narration": "Which of the two yellows in the table would you choose as a safer substitute for the other? If you switch from chrome yellow to cadmium yellow, you lose the lead chromate but take on a cadmium hazard. Reverse the switch and the lead hazard returns. Neither entry gives you grounds to recommend that exchange as a safety measure. Seek a safer color instead. There's a different trap in the white entries. Titanium white carries a low hazard rating here specifically as bound paint. Copy just the words low hazard onto a record for a raw specimen and you've dropped the condition that made the statement useful. For any modern substitute, check the product label and safety data sheet for handling, storage, and disposal. Ventilation and hygiene still matter even when personal protection is available. For this comparison, stick to pictures and written records alone. Historical pigments must never be ground, sanded, heated, or tasted.",
+     "slideTitle": "Would Switching Yellows Reduce the Hazard?",
+     "slideBullets": [
+      "Exchanging chrome yellow for cadmium yellow introduces a different toxic material.",
+      "The titanium white hazard assessment applies specifically to bound paint.",
+      "Check modern substitutes against their labels and safety data sheets."
+     ],
+     "sourceRefs": [
+      {
+       "source": "rossol-2001",
+       "locator": "control of hazards"
+      },
+      {
+       "source": "osha-sds",
+       "locator": "safety data sheets; hazard labels"
+      },
+      {
+       "source": "mccann-2005",
+       "locator": "lead pigments"
       }
      ]
     },
@@ -2443,10 +2599,10 @@ export const SECTION_02_UNITS: ArtUnit[] = [
    {
     "question": "Pastel color is lost where a sheet was rubbed. Why?",
     "options": [
-     "Fixative spray always removes the loose color",
+     "Fixative loosens pigment from the sheet",
      "Pigment sits in tooth, little binder",
      "Pastel dissolves slowly in dry air",
-     "Paper fibers absorb all the pigment"
+     "Rubbing drives pigment into the paper pulp"
     ],
     "answerIndex": 1,
     "explanation": "Pastel has minimal binder and rests in paper tooth, so abrasion removes it.",
@@ -2517,6 +2673,11 @@ export const SECTION_02_UNITS: ArtUnit[] = [
     "Slide: Detail of fine line work on toned paper — separate metalpoint from graphite by ground, shine, and correction",
     "Slide: Four practice details laid out beside the media diagram — build each answer from a name, evidence, and a rejected rival",
     "Slide: Paper cross-section paired with a cited-evidence checklist — match each source to the kind of claim it can settle",
+    "Slide: Paired panels of stumped charcoal tones and a fingerprint smear; say moving charcoal can build a tone or damage one.",
+    "Slide: Two rows comparing paper sizing and brush pauses; say changing one condition at a time clarifies why ink spreads.",
+    "Slide: Timeline following rosin and alum sizing from drawing through aging; say a coating that sharpens ink edges can also introduce acidity.",
+    "Slide: Worksheet mapping brown spots across fine lines and blank paper; say the distribution of spots helps assess whether ink explains the damage.",
+    "Slide: Care table separating pastel abrasion from possible ink fading; say visible pigment loss and sensitivity to light call for different precautions.",
     "Slide: visual for 'Aging and care'. Say: Foxing, the small brown spots on old paper, is associated with fungal activity and metal impurities, with causes studied case by case."
    ],
    "deepScript": [
@@ -2905,6 +3066,118 @@ export const SECTION_02_UNITS: ArtUnit[] = [
       {
        "source": "cci-agents",
        "locator": "paper deterioration"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Paired panels of stumped charcoal tones and a fingerprint smear; say moving charcoal can build a tone or damage one.",
+     "narration": "A fingerprint and a stump can both move charcoal across a sheet. In the passage with broad black tones, try accounting for all the softness as damage from handling. That explains the smear in the shape of a finger, but what about the broad areas where the artist rubbed the charcoal with a stump? There the movement of dust helped make the tone. Reverse the argument and call every soft edge deliberate. You still have that fingerprint to explain. The distinction matters when you describe the condition of the drawing, since you could easily list part of the artist's work as damage. How specifically can you name the stick? Vine and compressed charcoal differ in hardness and darkness, yet both leave loose material. The fingerprint gives you no way to choose between them.",
+     "slideTitle": "Charcoal Moved by Hand and Stump",
+     "slideBullets": [
+      "Rubbing with a stump can deliberately produce broad charcoal tones.",
+      "A fingerprint records a different kind of movement across the sheet.",
+      "Loose dust alone cannot distinguish vine charcoal from compressed charcoal."
+     ],
+     "sourceRefs": [
+      {
+       "source": "mayer-1991",
+       "locator": "charcoal"
+      },
+      {
+       "source": "cci-agents",
+       "locator": "physical forces; handling"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Two rows comparing paper sizing and brush pauses; say changing one condition at a time clarifies why ink spreads.",
+     "narration": "Imagine two brushstrokes made with the same carbon ink at the same speed. One travels over heavily sized paper, the other over paper without sizing. If the second stroke spreads farther into the fibers, you can explain the difference without giving either brush a longer pause. Next, imagine two strokes on the very same stretch of lightly sized paper. This time the brush pauses at the end of just one stroke. A pool at that spot gives you a reason to bring brush movement back into the account. What if all you have is a single stroke with a dark pool and a fringe of fine threads? You can describe where liquid gathered and where it followed the fibers. You cannot read an exact brush speed from the width of that fringe.",
+     "slideTitle": "Separating Brush Speed from Absorbency",
+     "slideBullets": [
+      "Identical brush speeds can produce different edges on differently sized papers.",
+      "A local pool can help locate a pause in brush movement.",
+      "The width of feathering cannot establish an exact brush speed."
+     ],
+     "sourceRefs": [
+      {
+       "source": "mayer-1991",
+       "locator": "sizing"
+      },
+      {
+       "source": "gettens-stout-1966",
+       "locator": "carbon ink"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Timeline following rosin and alum sizing from drawing through aging; say a coating that sharpens ink edges can also introduce acidity.",
+     "narration": "Would you expect a crisp ink line to survive on brittle paper? Suppose you knew that the sheet had received a heavy coating of rosin and alum. Trace what that coating could do at two different times. While the artist drew, the sizing limited how much liquid the fibers absorbed, helping the line keep a sharp boundary. Over time, acidity introduced by that very sizing could help break the cellulose chains that give the sheet its strength. The line could still have a sharp edge on paper too brittle to handle safely without support. That possibility complicates a familiar comparison with newsprint. You may know that lignin in groundwood pulp contributes to rapid deterioration, but finding brittle paper does not establish that the fibers came from groundwood. The sizing gives you another route to the same condition.",
+     "slideTitle": "Sharp Lines on Brittle Paper",
+     "slideBullets": [
+      "Heavy sizing can preserve a sharp boundary around liquid ink.",
+      "Acidity from rosin and alum can contribute to cellulose breakdown.",
+      "Brittleness alone leaves the original fiber source open to question."
+     ],
+     "sourceRefs": [
+      {
+       "source": "mayer-1991",
+       "locator": "paper and sizing"
+      },
+      {
+       "source": "cci-agents",
+       "locator": "acidic paper"
+      },
+      {
+       "source": "cci-agents",
+       "locator": "paper deterioration"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Worksheet mapping brown spots across fine lines and blank paper; say the distribution of spots helps assess whether ink explains the damage.",
+     "narration": "Suppose a drawing on toned paper has small brown spots. A few fall directly on the fine lines. Would you count those spots as evidence that the drawing ink has attacked the sheet? Trace the distribution in the available view, including the spaces the artist left blank. If spots continue across those spaces just as they do across the lines, an explanation tied to the ink leaves much of the pattern unexplained. You could describe scattered spotting consistent with foxing, then separate that description from a claim about cause. Studies of foxing give you reason to consider both fungal activity and metal impurities. The position of a brown spot cannot choose between those possibilities. And even if you could explain every spot, you would still have to account separately for the underlying tone of the paper.",
+     "slideTitle": "Where the Brown Spots Fall",
+     "slideBullets": [
+      "Spots across blank paper complicate an explanation based on ink corrosion.",
+      "Several possible causes remain open when spotting resembles foxing.",
+      "The overall paper tone deserves a separate account from scattered spotting."
+     ],
+     "sourceRefs": [
+      {
+       "source": "studies-in-conservation",
+       "locator": "foxing studies"
+      },
+      {
+       "source": "heritage-science",
+       "locator": "iron gall ink corrosion"
+      },
+      {
+       "source": "mayer-1991",
+       "locator": "paper and sizing"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Care table separating pastel abrasion from possible ink fading; say visible pigment loss and sensitivity to light call for different precautions.",
+     "narration": "Which sheet would you give the shortest display period if you had to choose from the four descriptions? The blue and pink pastel has already lost color where it touched the mount. That sounds like fading until you ask where the missing pigment went. Rubbing can dislodge particles from the tooth, so that loss makes a strong case for preventing further contact and vibration. For a precaution about light, I would choose the ink drawing. Many inks fade, and the description leaves open whether this particular ink is stable carbon ink. That uncertainty justifies caution without establishing a ranking of all four sheets. I would limit its time in low light, store it in cool, dry conditions with steady humidity, and support the thin paper during handling. Never try rubbing, erasing, or applying fixative to an original drawing.",
+     "slideTitle": "Abrasion or Fading?",
+     "slideBullets": [
+      "Contact with the mount can explain missing blue and pink pastel.",
+      "Uncertain ink composition supports a cautious decision about display duration.",
+      "Stable humidity and supported handling protect the thin ink drawing."
+     ],
+     "sourceRefs": [
+      {
+       "source": "mayer-1991",
+       "locator": "pastel"
+      },
+      {
+       "source": "cci-agents",
+       "locator": "light, ultraviolet and infrared"
+      },
+      {
+       "source": "cci-agents",
+       "locator": "temperature; relative humidity"
       }
      ]
     },
@@ -3467,7 +3740,7 @@ export const SECTION_02_UNITS: ArtUnit[] = [
     "question": "Watercolor luminosity mainly comes from what?",
     "options": [
      "White paper under clear color",
-     "Opaque white pigment in every wash",
+     "Opaque white mixed into the washes",
      "Wax binder reflecting the light",
      "Thick glossy varnish over washes"
     ],
@@ -3485,8 +3758,8 @@ export const SECTION_02_UNITS: ArtUnit[] = [
     "options": [
      "Are solvent-sensitive, hold dirt",
      "Dissolve instantly in plain water",
-     "Never pick up any surface dirt",
-     "Are always covered in thick varnish"
+     "Repel dust as the polymer dries",
+     "Form a thick varnish as they dry"
     ],
     "answerIndex": 0,
     "explanation": "Acrylic surfaces retain dirt and respond differently to solvents.",
@@ -3541,6 +3814,10 @@ export const SECTION_02_UNITS: ArtUnit[] = [
     "Slide: Side-by-side layer sketch of a watercolor wash and an oil glaze — two kinds of glow come from different structures",
     "Slide: Six practice passages sorted against the comparison matrix — pair at least two properties and justify analysis by consequence",
     "Slide: Cited texts and studies arranged by the claim each can test — workshop testimony and conservation research answer different questions",
+    "Slide: Parallel timelines for setting plaster and cooling wax; say the possibility of returning to a passage depends on how its material hardens.",
+    "Slide: Oil layer worksheet contrasting wet blending and glazing over dry underpaint; say transparency establishes less about oil proportions than about visible layers.",
+    "Slide: Comparison table pairing tempera and acrylic films with rigid and flexible supports; say rapid drying tells you little about later flexibility.",
+    "Slide: Three watercolor plans comparing reserved paper, lifted wash, and opaque white; say a bright white passage can record different decisions about when to add color.",
     "Slide: visual for 'Watercolor and gouache'. Say: Watercolor washes stain paper and are difficult to lift completely, so planning from light to dark is characteristic."
    ],
    "deepScript": [
@@ -3924,6 +4201,90 @@ export const SECTION_02_UNITS: ArtUnit[] = [
       {
        "source": "studies-in-conservation",
        "locator": "oil film aging"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Parallel timelines for setting plaster and cooling wax; say the possibility of returning to a passage depends on how its material hardens.",
+     "narration": "Suppose a painter wants to return tomorrow to change a passage already finished today. What would tomorrow mean for the plaster wall and for the low relief in wax? On the wall, the first question is whether the lime plaster is still wet. Once that section has set, fresh pigment brushed on with water cannot become part of it in the same way. A painter planning the next day's work has to reckon with where fresh plaster will meet the finished section. In wax, a hard surface leaves a different possibility open. Because the binder can soften again with heat, tool marks in the relief could belong to a return to the passage. They could equally well date from the first time the wax was warm. Counting tool marks would tell you little about how many days the painter worked.",
+     "slideTitle": "Returning to Plaster and Wax",
+     "slideBullets": [
+      "Fresh plaster must meet previously finished sections as fresco work proceeds.",
+      "Wax can become workable again after the surface has hardened.",
+      "Tool marks in wax cannot establish the number of working days."
+     ],
+     "sourceRefs": [
+      {
+       "source": "gettens-stout-1966",
+       "locator": "fresco; giornate"
+      },
+      {
+       "source": "gettens-stout-1966",
+       "locator": "encaustic"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Oil layer worksheet contrasting wet blending and glazing over dry underpaint; say transparency establishes less about oil proportions than about visible layers.",
+     "narration": "How could one painter need oil to stay wet and also need it to dry? Reconstruct the passage with the blended sky and the transparent glazes. For the sky, imagine two colors meeting while both are wet enough to blend. For a glaze, picture the lighter paint already dry when the painter adds translucent color over it. Those relationships establish a local sequence. They leave open when the painter worked on the sky relative to the rest of the picture. There is a further limit if you want to predict cracking. A translucent upper layer tells you how much of the lighter paint you can see through it. To establish that the painter followed the rule of fat over lean, you would need to know whether that upper layer contains proportionally more oil than the one beneath it.",
+     "slideTitle": "What an Oil Glaze Reveals",
+     "slideBullets": [
+      "Wet blending and glazing require different stages of oil drying.",
+      "A glaze establishes the order of adjacent layers within one passage.",
+      "Visible transparency alone cannot establish the oil proportions needed to assess cracking."
+     ],
+     "sourceRefs": [
+      {
+       "source": "mayer-1991",
+       "locator": "oil technique"
+      },
+      {
+       "source": "gettens-stout-1966",
+       "locator": "drying oils"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Comparison table pairing tempera and acrylic films with rigid and flexible supports; say rapid drying tells you little about later flexibility.",
+     "narration": "Imagine trading the rigid panel under the hatched tempera for the flexible canvas in the acrylic example. Both paints dry quickly, so you might expect the change to matter very little. Follow the two films past the moment when the painter puts down the brush. The egg tempera has formed a hard, lean layer. If the canvas flexes, that layer is vulnerable because it is brittle. In acrylic, the polymer particles have come together as water left the paint, forming a film that retains considerable flexibility. The two paints have similar working times but quite different responses to movement underneath them. Could you reverse that reasoning and identify any paint that dries quickly on a rigid panel as egg tempera? A panel helps explain why tempera would be a sensible choice. It cannot tell you that the painter actually chose egg yolk.",
+     "slideTitle": "When the Support Flexes",
+     "slideBullets": [
+      "A flexible canvas presents a particular risk for brittle tempera.",
+      "Acrylic retains flexibility after its polymer particles form a film.",
+      "A suitable support provides limited evidence for identifying a particular binder."
+     ],
+     "sourceRefs": [
+      {
+       "source": "mayer-1991",
+       "locator": "tempera"
+      },
+      {
+       "source": "mayer-1991",
+       "locator": "acrylic paint"
+      },
+      {
+       "source": "heritage-science",
+       "locator": "paint aging reviews"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Three watercolor plans comparing reserved paper, lifted wash, and opaque white; say a bright white passage can record different decisions about when to add color.",
+     "narration": "Think of a watercolor wash that has pooled along its edge. Suppose the painter wanted a narrow strip of brilliant white exactly where that pool sits. There are two ways you might plan the passage. You could carry the wash right across the strip and try to lift the color later. Even if much of the color came away, a stain could keep the strip from matching the surrounding bare paper. Or you could decide where the strip belongs while the sheet is still white and stop the wash short of it. What if the painter covered the stain with opaque white gouache? The strip might look bright again, but the white you saw would belong to a layer of paint. You would need to distinguish that layer from exposed paper before describing how the painter planned the lights.",
+     "slideTitle": "Planning a Strip of White",
+     "slideBullets": [
+      "Lifting a watercolor wash can leave a stain behind.",
+      "Reserving a strip preserves the original white of the sheet.",
+      "Opaque gouache can supply brightness through an added layer of paint."
+     ],
+     "sourceRefs": [
+      {
+       "source": "mayer-1991",
+       "locator": "watercolor technique"
+      },
+      {
+       "source": "gettens-stout-1966",
+       "locator": "gouache"
       }
      ]
     },
@@ -4543,6 +4904,10 @@ export const SECTION_02_UNITS: ArtUnit[] = [
     "Slide: five impression cards labelled A to E, each with a rival reading — strong practice answers name the trap and resolve it with evidence.",
     "Slide: engraved and etched line details next to two reference locators — references describe what a process leaves, while the sheet shows what is there.",
     "Slide: two impressions of one image, one velvety and one thinner — wear and a changed matrix are different explanations for a difference.",
+    "Slide: Panel tracing pale lines from a black shape into the paper margin; say a line that continues beyond the ink may belong to the sheet",
+    "Slide: Timeline comparing a woodblock date with two sheets of different structure; say a watermark can challenge the date assigned to one impression",
+    "Slide: Paired cross sections of a tapering white cut and an engraved stroke; say the location of the raised feature changes the process identification",
+    "Slide: Evidence table separating tonal structure, binder, and picture material; say magnification can identify inkjet output while leaving ink composition open",
     "Slide: visual for 'Photographic and digital prints'. Say: Inkjet prints deposit droplets of dye or pigment ink on coated paper; dot structure under magnification distinguishes them from continuous-tone photographs."
    ],
    "deepScript": [
@@ -4903,6 +5268,94 @@ export const SECTION_02_UNITS: ArtUnit[] = [
       {
        "source": "grabowski-fick-2015",
        "locator": "editions and states"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Panel tracing pale lines from a black shape into the paper margin; say a line that continues beyond the ink may belong to the sheet",
+     "narration": "A pale line crosses a black shape and seems to run out into the unprinted margin. Where would a cut in a woodblock stop being visible? Once the surrounding ink ends, the white of a cut has no black against which to stand out. If you can still follow a line across the blank paper, ask whether you're seeing the structure of the sheet. Suppose you find a whole pattern of such lines, with chain lines as well. That gives you grounds for identifying laid paper. You can then go back to the black shape and ask which white strokes actually taper like knife cuts and which belong to the pattern that continues beyond it. Try the same reasoning in reverse. If the margin is too small to establish a pattern, record the paper structure as uncertain. Calling the sheet wove requires some basis for saying that laid lines are absent.",
+     "slideTitle": "Where the White Line Ends",
+     "slideBullets": [
+      "A white cut depends on surrounding ink for its visibility.",
+      "Lines continuing into blank margins may record the papermaking mould.",
+      "A limited view can leave the distinction between laid and wove unresolved."
+     ],
+     "sourceRefs": [
+      {
+       "source": "grabowski-fick-2015",
+       "locator": "paper and print identification"
+      },
+      {
+       "source": "grabowski-fick-2015",
+       "locator": "woodcut"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Timeline comparing a woodblock date with two sheets of different structure; say a watermark can challenge the date assigned to one impression",
+     "narration": "Suppose two impressions carry the same woodcut, one on laid paper with a watermark and one on wove paper. A proposed date for the woodcut appears beside both sheets. How far can you carry that date? Imagine that the watermark places the making of the laid sheet later than the proposed date. The block could already have existed when that paper was made. The impression on that sheet, though, could hardly have been printed before the paper existed. Revise the date of that impression and leave the age of the block open. What happens to the second sheet? The watermark belongs to the first sheet alone, so its date cannot travel across with the design. Nor does the difference between laid and wove establish which impression came first. You would need dating evidence for the wove paper itself before you could compare what the two sheets tell you about the timing of printing.",
+     "slideTitle": "Two Sheets, One Woodblock",
+     "slideBullets": [
+      "A woodblock may predate the paper used for an impression.",
+      "A later watermark can challenge an impression's proposed printing date.",
+      "Different paper structures alone cannot establish the order of printing."
+     ],
+     "sourceRefs": [
+      {
+       "source": "grabowski-fick-2015",
+       "locator": "paper and print identification"
+      },
+      {
+       "source": "grabowski-fick-2015",
+       "locator": "editions and states"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Paired cross sections of a tapering white cut and an engraved stroke; say the location of the raised feature changes the process identification",
+     "narration": "If someone describes a line as raised and tapering, you might reasonably hesitate between relief and engraving. Two questions can resolve the confusion. What stood above its surroundings, and where did the taper occur? In the first practice impression, the printer could have rolled ink across the tops of the black shapes on the block. The taper belongs to a gap in that ink. In the second, follow a stroke from its broad middle to its narrow tip. The taper belongs to the ink itself, and the ink stands up on the finished sheet. Imagine tracing that stroke back to the metal. Its broad middle corresponds to a swelling cut below the surface where ink could collect. So the very line that feels raised on paper takes you down into the plate. Calling it relief would put the raised feature on the wrong side of the transfer.",
+     "slideTitle": "Raised on Which Surface?",
+     "slideBullets": [
+      "A taper can describe either a white gap or an inked stroke.",
+      "The raised areas of a woodblock receive the printer's ink.",
+      "Raised ink on paper can correspond to a groove in metal."
+     ],
+     "sourceRefs": [
+      {
+       "source": "grabowski-fick-2015",
+       "locator": "relief printing"
+      },
+      {
+       "source": "grabowski-fick-2015",
+       "locator": "engraving; etching"
+      },
+      {
+       "source": "mayer-1991",
+       "locator": "intaglio prints"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Evidence table separating tonal structure, binder, and picture material; say magnification can identify inkjet output while leaving ink composition open",
+     "narration": "Take away the magnified view of the fifth impression for a moment. Could you identify a continuous tone photograph simply because nobody has reported seeing dots? The missing observation matters here. Even if magnification does establish continuous tone, there's still a considerable distance between that finding and a label as specific as silver gelatin. To see how far, divide the label into two parts. Silver tells you what forms the picture. Gelatin tells you what holds that material. A description of smooth tones identifies neither. Lavédrine's discussion of the silver gelatin process gives you a way to frame those two questions, while the broader discussion of photographic processes matters when you consider fading. Bring back the regular colored dots on coated paper and the questions change again. The evidence favors inkjet, but the pattern alone gives you no reason to select dye over pigment as the ink. Either kind of ink could have been deposited in those tiny droplets.",
+     "slideTitle": "What the Dots Leave Open",
+     "slideBullets": [
+      "An unreported dot pattern leaves the tonal structure uncertain.",
+      "Identifying silver gelatin requires evidence about both silver and its binder.",
+      "Inkjet droplets can contain either dye or pigment."
+     ],
+     "sourceRefs": [
+      {
+       "source": "lavedrine-2009",
+       "locator": "silver gelatin process"
+      },
+      {
+       "source": "lavedrine-2009",
+       "locator": "photographic processes"
+      },
+      {
+       "source": "heritage-science",
+       "locator": "inkjet print identification"
       }
      ]
     },
@@ -5409,7 +5862,7 @@ export const SECTION_02_UNITS: ArtUnit[] = [
     "options": [
      "Carving solid metal",
      "Casting around a core",
-     "Carving a wax model only",
+     "Plating a carved wax model",
      "Relief printing"
     ],
     "answerIndex": 1,
@@ -5498,6 +5951,11 @@ export const SECTION_02_UNITS: ArtUnit[] = [
     "Slide: three timelines for marble, bronze and joined wood — each making step is proved by a mark and ends in a risk.",
     "Slide: pale-green spots on a bronze foot beside two reference locators — color needs texture, distribution and history before a verdict.",
     "Slide: clay figure before drying, after drying and after firing — size and durability both change after the modeling hands stop.",
+    "Slide: Marble figure map locating claw marks, rasp marks, and polish; say evidence for a tool belongs first to the area where its marks survive",
+    "Slide: Comparison table for drapery folds and a thin wrist in two stones; say resistance to a tool cannot predict whether a projection will survive",
+    "Slide: Sequence panel following a lock of hair from warm wax to bronze; say a cast form can preserve both additions and cuts made in wax",
+    "Slide: Casting comparison worksheet with separate rows for construction and surface texture; say the modeled hair strengthens the case for lost wax",
+    "Slide: Three-block wood figure map distinguishing grain direction, open joins, and surviving paint; say wood can split even where the sculptor followed the grain",
     "Slide: visual for 'Metal surface and patina'. Say: Outdoor bronze suffers from acid deposition, runoff streaking, and loss of protective patina, requiring maintenance regimes."
    ],
    "deepScript": [
@@ -5881,6 +6339,114 @@ export const SECTION_02_UNITS: ArtUnit[] = [
       {
        "source": "peterson-2012",
        "locator": "firing"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Marble figure map locating claw marks, rasp marks, and polish; say evidence for a tool belongs first to the area where its marks survive",
+     "narration": "Could you reconstruct every tool that touched the polished front of the marble figure? The temptation is to borrow the claw chisel from under the folds and the rasp from the back, then put them both to work on the front. That's a plausible account of how the marble might have been shaped. It's also a claim about a surface where neither mark has been reported. Imagine that raking light reveals faint rasp marks there. You can now connect rasping and polishing in the same area. The claw chisel still belongs under the folds in your record. Even if the front stays smooth under raking light, you've learned something about how thoroughly it was finished. Whether a particular tool touched that area earlier remains open.",
+     "slideTitle": "Which Tools Reached the Front?",
+     "slideBullets": [
+      "Surviving claw marks establish tool use beneath the drapery folds.",
+      "Rasp marks on the back leave the front's earlier treatment uncertain.",
+      "Raking light could reveal evidence linking rasping and polishing locally."
+     ],
+     "sourceRefs": [
+      {
+       "source": "gettens-stout-1966",
+       "locator": "stone carving tools"
+      },
+      {
+       "source": "mayer-1991",
+       "locator": "stone sculpture"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Comparison table for drapery folds and a thin wrist in two stones; say resistance to a tool cannot predict whether a projection will survive",
+     "narration": "Imagine the marble figure again, this time with the folds and the thin wrist planned in granite. Which part of your argument about the figure would have to change? For the folds, consider how much fine work the grain of each stone allows. A sculptor could take advantage of marble's fine grain to carve small distinctions in the drapery. Harder, coarser granite would limit that work. For the wrist, the question shifts to what happens after the sculptor has managed to cut such a thin projection. The crack in the marble gives you direct evidence of vulnerability there. Can you promise the same wrist would survive in granite simply because granite is harder to carve? The comparison tells you about resistance to the tool. It gives you no such guarantee about fracture.",
+     "slideTitle": "Granite Folds and a Marble Wrist",
+     "slideBullets": [
+      "Fine marble grain permits small distinctions within carved drapery folds.",
+      "Granite's coarse grain limits the fine work possible in folds.",
+      "Hardness alone cannot establish the fracture risk of a thin wrist."
+     ],
+     "sourceRefs": [
+      {
+       "source": "mayer-1991",
+       "locator": "stone sculpture"
+      },
+      {
+       "source": "mayer-1991",
+       "locator": "stone and wood carving"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Sequence panel following a lock of hair from warm wax to bronze; say a cast form can preserve both additions and cuts made in wax",
+     "narration": "How many processes would you count in a single lock of bronze hair? Suppose the sculptor builds up the lock in warm wax, joins it to the head, then cuts a line into the wax once it's cold. If you call the whole operation additive, where does the cut fit? Material came away to make that line, even though the lock grew by addition. Casting could carry both gestures into bronze. A fingerprint beside the cut could survive the same transfer. You could therefore describe the lock as modeled, the line as carved, and the metal as cast without any conflict. The difficulty comes if you try to reverse that account from the finished bronze alone. A sharp line in metal leaves open whether the sculptor cut the wax or worked the metal during finishing.",
+     "slideTitle": "One Lock of Bronze Hair",
+     "slideBullets": [
+      "A sculptor can build up warm wax and cut cold wax.",
+      "Casting may preserve both a modeled fingerprint and a cut line.",
+      "A sharp line could also belong to the metal finishing stage."
+     ],
+     "sourceRefs": [
+      {
+       "source": "theophilus-hawthorne",
+       "locator": "wax and metalwork chapters"
+      },
+      {
+       "source": "gettens-stout-1966",
+       "locator": "lost-wax casting"
+      },
+      {
+       "source": "studies-in-conservation",
+       "locator": "bronze casting evidence"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Casting comparison worksheet with separate rows for construction and surface texture; say the modeled hair strengthens the case for lost wax",
+     "narration": "A seam and two filled holes make a persuasive case for casting. How much of that case singles out lost wax? Imagine covering the hair of the bronze figure so that you have only the hollow wall, the seam, and the evidence of core pins. Those features tell you quite a bit about the construction of the cast. Even the reported wall thickness of about five millimeters tells you little about the original pattern. None of these observations directly records wax melting out of a mold. To compare the alternatives, ask what served as the pattern and how much of its surface came through. Sand casting uses a pattern that can be used again and suits simpler forms. The fine fingerprints in the hair favor a process that can carry very fine modeling into metal. Lost wax makes good sense here, even though the seam by itself couldn't decide it.",
+     "slideTitle": "How Strong Is the Lost Wax Case?",
+     "slideBullets": [
+      "Core pin holes and seams support the identification of casting.",
+      "Wall thickness reveals little about the kind of pattern used.",
+      "Preserved fingerprints strengthen the case for transfer from finely modeled wax."
+     ],
+     "sourceRefs": [
+      {
+       "source": "mayer-1991",
+       "locator": "sand casting"
+      },
+      {
+       "source": "gettens-stout-1966",
+       "locator": "lost-wax casting"
+      },
+      {
+       "source": "heritage-science",
+       "locator": "bronze casting studies"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Three-block wood figure map distinguishing grain direction, open joins, and surviving paint; say wood can split even where the sculptor followed the grain",
+     "narration": "The wooden figure poses a puzzle about direction. If the sculptor followed the grain, why did the wood split anyway? Trace the tool marks first and ask whether they support a claim that the sculptor cut across the grain. The reported marks run with it, so there's little support for blaming those cuts. Next, map the openings against the boundaries of the three blocks. Where a gap coincides with a join, movement as humidity changes offers an explanation even if every nearby cut followed the grain. Where a split follows the grain within a block, keep it distinct from an opening between blocks. Finally, mark the recesses where paint survives. Those traces establish that the figure received paint, but the present limits of the color don't tell you how much of the wood was originally covered.",
+     "slideTitle": "Why the Joined Wood Split",
+     "slideBullets": [
+      "Surviving tool marks weaken the explanation that cutting across grain caused splitting.",
+      "Humidity changes can open joins despite careful attention to grain direction.",
+      "Paint surviving in recesses leaves the original extent of coverage uncertain."
+     ],
+     "sourceRefs": [
+      {
+       "source": "mayer-1991",
+       "locator": "stone and wood carving"
+      },
+      {
+       "source": "cci-agents",
+       "locator": "wood; incorrect relative humidity"
       }
      ]
     },
@@ -6480,6 +7046,11 @@ export const SECTION_02_UNITS: ArtUnit[] = [
     "Slide: Layer comparison of glaze, enamel and gold glass tessera — one glassy family doing different structural jobs",
     "Slide: Three practice objects in columns for structure, risk and looking test — build each answer from observation",
     "Slide: Faded red threads beside a dye pairing of madder and indigo — what a reference can confirm and what only the object can show",
+    "Slide: Hunt tapestry worksheet tracing a color boundary across faded wool and a gap; say surviving threads constrain how much of the hunt you can reconstruct",
+    "Slide: Clay body comparison table with glaze, density, firing temperature, and translucency; say each observation narrows the possible identifications differently",
+    "Slide: Paired enamel plans and cross sections with matching compartment outlines; say the junction between wall and floor distinguishes two enamel techniques",
+    "Slide: Stained glass panel with separate tracings for color boundaries and lead joins; say leading can draw a line where the glass color continues",
+    "Slide: Gold mosaic comparison panel varying tessera size, viewing distance, and tilt; say a finer outline and a livelier shimmer depend on different choices",
     "Slide: visual for 'Mosaic'. Say: Mosaic failure often begins in the setting bed: mortar loss, moisture, and salt crystallization loosen tesserae."
    ],
    "deepScript": [
@@ -6855,6 +7426,102 @@ export const SECTION_02_UNITS: ArtUnit[] = [
       {
        "source": "cci-agents",
        "locator": "textile deterioration"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Hunt tapestry worksheet tracing a color boundary across faded wool and a gap; say surviving threads constrain how much of the hunt you can reconstruct",
+     "narration": "How much of the hunt could you recover by tracing the surviving wool? Imagine a boundary between two colors that runs through a faded passage and then meets a small hole. At the pink threads, magnification might still let you follow the boundary, provided you can distinguish the two colors. Even where the colors have become hard to tell apart, you could count the surviving threads. At the hole, your count ends at one edge and resumes at the other. Suppose the colored boundary meets both edges at exactly the same height. A straight line across the gap would make a plausible reconstruction. The weaver could also have changed direction twice within that missing stretch. If you trace the hunt, mark where the wool stops and your proposed outline takes over.",
+     "slideTitle": "Tracing the Hunt Across a Gap",
+     "slideBullets": [
+      "Faded wool may preserve a boundary between two weft colors.",
+      "A grazing hole interrupts the evidence available for counting threads.",
+      "Several possible outlines could connect the surviving edges of the hunt."
+     ],
+     "sourceRefs": [
+      {
+       "source": "gettens-stout-1966",
+       "locator": "tapestry"
+      },
+      {
+       "source": "cci-agents",
+       "locator": "textile structure and deterioration"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Clay body comparison table with glaze, density, firing temperature, and translucency; say each observation narrows the possible identifications differently",
+     "narration": "Could a glossy green vessel be made of earthenware? Imagine that the only evidence you have for calling it stoneware is that it holds water. The glaze itself could account for that, even over porous clay. So take the green finish out of the argument and ask what you know about the fired clay. Suppose you learn that the body is dense and was fired at a high temperature. That narrows the choice, but porcelain still fits both observations. Here the thickness of the clay matters. If you judge translucency only where the wall is thick, you miss the very condition under which porcelain shows this quality. A thin section that lets light through would favor porcelain. For the carved vessel in our comparison, stoneware is information we were given. We couldn't have deduced it from the gloss.",
+     "slideTitle": "Can Gloss Identify Stoneware?",
+     "slideBullets": [
+      "Glaze can make a vessel watertight even when its clay remains porous.",
+      "Both stoneware and porcelain develop dense bodies at high firing temperatures.",
+      "A thin section offers better evidence for judging porcelain's translucency."
+     ],
+     "sourceRefs": [
+      {
+       "source": "peterson-2012",
+       "locator": "clay bodies"
+      },
+      {
+       "source": "peterson-2012",
+       "locator": "glazes; crazing"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Paired enamel plans and cross sections with matching compartment outlines; say the junction between wall and floor distinguishes two enamel techniques",
+     "narration": "Try drawing the same enamel compartment twice from above. Give both versions the same outline and fill each with the same color. Can you tell which one is cloisonné? To see why the choice is still open, imagine a line running across the middle of each compartment and through both its borders. Sketch the metal in section along that line, leaving the enamel out for a moment. For cloisonné, draw a metal surface with a wire rising at each border. For champlevé, take the line of the metal surface down into a hollow and back up again. Fill both spaces with enamel. The crucial part of each sketch is where the wall meets the floor. Is the wall a wire, or does it belong to the metal left standing around the cut?",
+     "slideTitle": "Where Enamel Walls Meet the Floor",
+     "slideBullets": [
+      "Matching compartment outlines can conceal different ways of shaping the metal.",
+      "A section through cloisonné shows wires rising above the metal surface.",
+      "The sides of a champlevé recess belong to the underlying metal."
+     ],
+     "sourceRefs": [
+      {
+       "source": "theophilus-hawthorne",
+       "locator": "enamel chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Stained glass panel with separate tracings for color boundaries and lead joins; say leading can draw a line where the glass color continues",
+     "narration": "Suppose a line across a stained glass panel separates two pieces of the same color. Would you leave it out of a drawing of the design? Try making two tracings of the panel. In the first, draw a boundary wherever the glass changes color. In the second, follow every length of lead came, even where the color continues across a join. Lay the two tracings together. Wherever a line appears only on the second tracing, you have found a stroke that the lead contributes independently of any change in the glass color. Take that stroke away from your drawing and see how the design changes. That stroke also tells you where to ask a question about condition. If the lead there corrodes, the connection between those two pieces is at risk even if the glass on either side remains sound.",
+     "slideTitle": "Two Tracings of Stained Glass",
+     "slideBullets": [
+      "Tracing color changes alone can omit lines drawn by the leading.",
+      "The lead tracing records joins between pieces of the same color.",
+      "Corrosion can threaten a connection between otherwise sound pieces of glass."
+     ],
+     "sourceRefs": [
+      {
+       "source": "heritage-science",
+       "locator": "stained glass conservation"
+      },
+      {
+       "source": "gettens-stout-1966",
+       "locator": "glass"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Gold mosaic comparison panel varying tessera size, viewing distance, and tilt; say a finer outline and a livelier shimmer depend on different choices",
+     "narration": "Imagine two versions of the gold ground, each covering the same area. One uses small tesserae and the other uses larger ones. How finely could you turn the edge of a shape in each version? Count how many separate pieces you could fit along the same short stretch of that edge. Each piece gives you another chance to change direction, so the smaller pieces allow a finer turn. Step back in imagination until the individual steps along the edge become hard to pick out. The outline may read quite clearly from there. Would the finer version also shimmer more? Try keeping every small piece at the same angle while varying the tilt of the larger ones. The larger pieces could give you the livelier play of light even though they make a coarser outline.",
+     "slideTitle": "A Fine Outline or a Lively Shimmer?",
+     "slideBullets": [
+      "Smaller tesserae allow more changes of direction along a given edge.",
+      "Viewing distance affects how clearly individual steps in an outline appear.",
+      "Larger tesserae can produce lively reflections when their angles vary."
+     ],
+     "sourceRefs": [
+      {
+       "source": "gettens-stout-1966",
+       "locator": "mosaic"
+      },
+      {
+       "source": "studies-in-conservation",
+       "locator": "gold tesserae"
       }
      ]
     },
@@ -7457,6 +8124,11 @@ export const SECTION_02_UNITS: ArtUnit[] = [
     "Slide: Four inventory items arranged on axes of uniqueness and decay rate — defend the order of action, not just name it",
     "Slide: Blank intent record for the video work with equipment, display and variation fields — turn an artist conversation into usable instructions",
     "Slide: Claim cards matched to kinds of evidence for film bases and storage — general stability findings do not identify a specific reel",
+    "Slide: comparison panel pairing a silvered plate with a silver gelatin print; say a mirror surface can describe either a process or a condition",
+    "Slide: comparison table for color shifts across an edition of five; say agreement among surviving prints cannot establish their original colors",
+    "Slide: branching map from one acetate master to two polyester copies; say copying history distinguishes films with equally stable bases",
+    "Slide: worksheet linking the original video, an unchanged copy, and a format conversion; say checksum comparisons depend on which version was copied",
+    "Slide: table crossing original and replacement players with original and replacement monitors; say separate approvals may leave one equipment combination unresolved",
     "Slide: visual for 'Deciding what to preserve'. Say: Obsolescence is predictable in outline even when exact dates are not, so inventory and prioritization precede crisis copying."
    ],
    "deepScript": [
@@ -7840,6 +8512,114 @@ export const SECTION_02_UNITS: ArtUnit[] = [
       {
        "source": "reilly-1993",
        "locator": "storage conditions"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: comparison panel pairing a silvered plate with a silver gelatin print; say a mirror surface can describe either a process or a condition",
+     "narration": "Suppose a catalog entry for an early photograph says just two words, mirror surface. Would you feel confident calling it a daguerreotype? You have two reasons to hesitate over that word mirror. It could describe the way a silvered copper plate looks, or it could describe a change that a silver gelatin print has undergone. In the first reading, the writer is trying to identify a process. In the second, the writer is reporting a condition. Ask what evidence survives about the support. A silvered copper plate would favor the first reading. Paper would rule out that particular plate process, but you still have to account for the binder. Suppose the only other note says the print is mounted. That fits an albumen print, yet mounting alone hardly identifies egg white. Give the surface description and the evidence for the photographic process separate lines in your record.",
+     "slideTitle": "Two Meanings of Mirror",
+     "slideBullets": [
+      "A reflective surface can suggest two different readings of a photograph.",
+      "Mirroring can develop as a silver gelatin print deteriorates.",
+      "A mount alone cannot establish that a print contains albumen."
+     ],
+     "sourceRefs": [
+      {
+       "source": "lavedrine-2009",
+       "locator": "daguerreotype"
+      },
+      {
+       "source": "lavedrine-2009",
+       "locator": "silver gelatin"
+      },
+      {
+       "source": "lavedrine-2009",
+       "locator": "albumen process"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: comparison table for color shifts across an edition of five; say agreement among surviving prints cannot establish their original colors",
+     "narration": "If a print is shifting toward magenta, which dye would you say is fading fastest? Before you answer, imagine describing the change to someone who has never seen the print. You can tell them that magenta has become more prominent in the balance of colors. You would be going further if you said the magenta dye itself was disappearing fastest. The color you notice is the result of what remains visible as the dyes fade at different rates. Could another print from the edition settle the question? Suppose you found a second impression and the two looked different. You could report how much more magenta one looked than the other. To call the second one a record of the original color, though, you would need evidence about its own fading. Even five matching prints could have shifted together. Agreement across the edition alone cannot recover the starting colors.",
+     "slideTitle": "Reading a Magenta Shift",
+     "slideBullets": [
+      "The most prominent color need not identify the fastest fading dye.",
+      "Another impression offers a comparison with its own history of fading.",
+      "All five prints could share a similar color shift."
+     ],
+     "sourceRefs": [
+      {
+       "source": "lavedrine-2009",
+       "locator": "chromogenic color"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: branching map from one acetate master to two polyester copies; say copying history distinguishes films with equally stable bases",
+     "narration": "Imagine a specialist has already made a polyester film copy from the acetate master of the performance. A second polyester copy turns up, and you want to know which one is closer to the master. The film bases give you a tie. The copying history might break it. Trace a path back from each copy to the performance master, counting every time somebody made an analog copy. If both came directly from the master, each path takes one step. If the second came from the first, its path takes two. That extra generation brings another loss, even though both copies have equally stable bases. So the question for the specialist is which film served as the source for each copy. Keep this an exercise in reading records. With acid already coming from the shrinking acetate, leave identification, storage, and any copying to film specialists.",
+     "slideTitle": "How Many Film Generations?",
+     "slideBullets": [
+      "Two polyester copies can differ in their distance from the master.",
+      "Each additional analog generation introduces another loss during copying.",
+      "Consult copying records and refer the decaying acetate to specialists."
+     ],
+     "sourceRefs": [
+      {
+       "source": "reilly-1993",
+       "locator": "film base stability"
+      },
+      {
+       "source": "reilly-1993",
+       "locator": "acetate deterioration"
+      },
+      {
+       "source": "heritage-science",
+       "locator": "digital surrogates; checksums"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: worksheet linking the original video, an unchanged copy, and a format conversion; say checksum comparisons depend on which version was copied",
+     "narration": "Suppose the video file can still be copied, and a specialist finds a way to convert it into a format that current software can open. There are three files to account for here. Call them the original, the unchanged copy on new storage, and the converted video. Which two should have matching checksums? Compare the original with the unchanged copy, because moving the file to another carrier should leave every bit intact. Conversion gives you a different question. A change of format can change the bits that describe the video, so a different checksum there need not signal a copying error. Once you have checked the converted video against the intended display and behavior, record its own checksum. When that version moves to new storage, compare it with the value you recorded for the conversion. Otherwise you could mistake a planned format change for damage during the move.",
+     "slideTitle": "Which Checksums Should Match?",
+     "slideBullets": [
+      "An unchanged file should retain its checksum across storage carriers.",
+      "Converting the video format can legitimately change its checksum.",
+      "Verify later copies against the checksum for their particular version."
+     ],
+     "sourceRefs": [
+      {
+       "source": "heritage-science",
+       "locator": "digital surrogates; checksums"
+      },
+      {
+       "source": "heritage-science",
+       "locator": "digital preservation"
+      },
+      {
+       "source": "getty-gci",
+       "locator": "time-based media conservation"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: table crossing original and replacement players with original and replacement monitors; say separate approvals may leave one equipment combination unresolved",
+     "narration": "Suppose the artist approves a replacement player after seeing the video run on the original monitor. A later installation uses the original player with a replacement monitor, also with the artist's approval. Can you put the two replacements together and call that arrangement approved? Draw a table with a row for each player and a column for each monitor. Enter each approval where the particular player and monitor meet. The square for the two replacements is still empty. Perhaps the artist accepts either change only when the other piece of equipment stays the same. Perhaps the artist cares only that the video behaves as it did in the two approved installations. An account of each installation can tell you which combinations worked on those occasions. To fill the empty square, ask the artist whether those permissions extend to using both replacements together, and record any conditions on that answer.",
+     "slideTitle": "Can Both Replacements Be Used?",
+     "slideBullets": [
+      "Each installation record connects an approval to a particular equipment combination.",
+      "Separate permissions leave the pairing of both replacements uncertain.",
+      "The artist can specify conditions for changing both pieces together."
+     ],
+     "sourceRefs": [
+      {
+       "source": "jaic",
+       "locator": "artist intent; iteration reports"
+      },
+      {
+       "source": "getty-gci",
+       "locator": "time-based media conservation"
       }
      ]
     },
@@ -8242,10 +9022,10 @@ export const SECTION_02_UNITS: ArtUnit[] = [
    },
    {
     "kind": "image",
-    "spec": "Museum storage or gallery view.",
+    "spec": "Text-only image study — no image is reproduced on this page. Museum storage or gallery view. Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
     "role": "scenario",
-    "altDraft": "Museum storage with boxed and shelved objects.",
-    "captionDraft": "Preventive conservation setting.",
+    "altDraft": "No image is shown for this study. Museum storage with boxed and shelved objects.",
+    "captionDraft": "Text-only study: Preventive conservation setting.",
     "imageQuery": "Smithsonian Open Access CC0 museum storage",
     "rightsNote": "Show only a public-domain or CC0 image of this subject (Museum storage or gallery view) whose holder record confirms that status; a cleared license does not by itself settle sacred, restricted, or contested-provenance questions.",
     "auditNotes": "Selection: holder-verified CC0/public-domain image only; verify license per image before publication. Protocol/provenance screen required; if no image clears both license and protocol, omit it or use a diagram or describe-and-link treatment with a new caption."
@@ -8356,7 +9136,7 @@ export const SECTION_02_UNITS: ArtUnit[] = [
     "options": [
      "Thieves and vandals in the gallery",
      "Fire",
-     "Physical forces only",
+     "Vibration from gallery traffic",
      "Incorrect relative humidity"
     ],
     "answerIndex": 3,
@@ -8480,6 +9260,10 @@ export const SECTION_02_UNITS: ArtUnit[] = [
     "Slide: Cumulative versus catastrophic damage diagram — ranking the top three risks requires weighing speed, reach and evidence together",
     "Slide: Checklist of controls sorted by term — each proposal gets a preventive, remedial or restoration label according to what it touches and why",
     "Slide: Framework diagram with cited topics beside each claim — knowing what a reference can settle and what only the room can",
+    "Slide: Light exposure worksheet comparing study hours and afternoon sun; say exposure during storage can consume the allowance for study",
+    "Slide: Paired winter humidity records for two basement locations; say equal averages can conceal different stresses on canvas",
+    "Slide: Worksheet linking salvage priorities, inventory entries, box marks and shelves; say a salvage priority depends on finding the right tapestry",
+    "Slide: Budget table comparing separate film storage with basement cooling; say the benefits of cooling must justify its scope",
     "Slide: visual for 'Pests, forces, water, fire, security'. Say: Water and fire planning covers detection, suppression choices, salvage priorities, and recovery, not only prevention."
    ],
    "deepScript": [
@@ -8864,6 +9648,94 @@ export const SECTION_02_UNITS: ArtUnit[] = [
      ]
     },
     {
+     "beat": "Slide: Light exposure worksheet comparing study hours and afternoon sun; say exposure during storage can consume the allowance for study",
+     "narration": "How much more access could you give someone studying a wool tapestry if you cut the light level in half? Suppose the tapestry comes out of its box for two hours at a steady light level. At half that level, four hours would give the dyes the same total exposure. That calculation gets more interesting when you put the box back in the basement. Does the afternoon sun actually reach the wool through the open top? If it does, the exposure keeps adding up even when nobody is studying the tapestry. Suppose an hour of sunlight reaches it at twice the original study level. That single hour would equal the entire first viewing session. Keeping direct sun off the stored wool could therefore save as much exposure as canceling that session, while preserving all two hours of access.",
+     "slideTitle": "Where the Light Budget Goes",
+     "slideBullets": [
+      "Halving the light level allows twice the viewing time at equal exposure.",
+      "Sunlight reaching stored wool counts toward its cumulative exposure.",
+      "Reducing exposure during storage can preserve time for study."
+     ],
+     "sourceRefs": [
+      {
+       "source": "cci-agents",
+       "locator": "light, ultraviolet and infrared"
+      },
+      {
+       "source": "cci-agents",
+       "locator": "preventive conservation guidelines"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Paired winter humidity records for two basement locations; say equal averages can conceal different stresses on canvas",
+     "narration": "Two records of relative humidity can have exactly the same average and tell very different stories about the canvases. Imagine one record taken near the exterior wall and another farther into the room over the same winter. The first swings repeatedly above and below a moderate level, while the second stays near it. Every time the direction changes at the wall, the canvas may go from swelling to shrinking or back again. That repeated movement puts stress on the paint. An average for each location would hide the very difference that could guide your choice of storage space. Suppose instead that both records stay high and steady. Moving the paintings across the room would then offer little advantage on humidity grounds, and the possibility of mold would still call for attention. Refer any suspected mold to specialists without handling it yourself.",
+     "slideTitle": "Two Winters With the Same Average",
+     "slideBullets": [
+      "Humidity averages can conceal repeated changes near an exterior wall.",
+      "Repeated changes in canvas dimensions put stress on the paint.",
+      "Steady high humidity still raises concerns about possible mold growth."
+     ],
+     "sourceRefs": [
+      {
+       "source": "cci-agents",
+       "locator": "incorrect relative humidity"
+      },
+      {
+       "source": "cci-agents",
+       "locator": "relative humidity effects"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Worksheet linking salvage priorities, inventory entries, box marks and shelves; say a salvage priority depends on finding the right tapestry",
+     "narration": "Could someone find a particular tapestry if it came first on the salvage list after a fire? On paper, trace the route from the salvage list to the inventory entry, then to a marked box and its recorded shelf. Reverse the search by picking a shelf location and asking which tapestry the records say occupies the box there. Imagine that two boxes carry different marks but the rebuilt inventory describes both contents simply as wool. You can locate either box and still have no way to tell which holds the priority tapestry. Adding a description that distinguishes the two tapestries would repair that link if their identities can be established. Where identification remains uncertain, record the gap so a guess never becomes the basis for a salvage decision. The exercise tests recovery planning without entering a damaged store or handling wet material.",
+     "slideTitle": "Finding the Priority Tapestry",
+     "slideBullets": [
+      "A salvage list depends on reliable links between identities and locations.",
+      "Distinct box markings alone may leave the contents uncertain.",
+      "Record unresolved identifications before relying on an inventory for recovery."
+     ],
+     "sourceRefs": [
+      {
+       "source": "cci-agents",
+       "locator": "dissociation"
+      },
+      {
+       "source": "cci-agents",
+       "locator": "water; fire"
+      },
+      {
+       "source": "cci-agents",
+       "locator": "thieves and vandals; dissociation"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Budget table comparing separate film storage with basement cooling; say the benefits of cooling must justify its scope",
+     "narration": "A proposal to cool the entire basement for the sake of the acetate reels deserves a budget question. Which other materials in the room would benefit from that particular change? James Reilly’s guide to acetate film gives you a reason to consider cold storage for those reels. Extending the proposal to every shelf would commit energy to cooling the wool, silver, and canvases as well. Compare that plan with providing cold storage for the film separately and managing the room for the remaining collection. Credit the separate plan with slowing chemical decay in the reels. Give it no credit for reducing humidity swings at the wall unless monitoring supports that claim. Both proposals count as preventive conservation, so the label alone gives neither an advantage. To choose between them, you still need to know what the building can sustain, how much energy each plan requires, and which collection needs each would meet.",
+     "slideTitle": "How Much Space Needs Cooling?",
+     "slideBullets": [
+      "Cold storage addresses the chemical deterioration of acetate film.",
+      "Cooling the entire basement extends energy demands beyond the film collection.",
+      "Compare preventive proposals against building capacity and specific collection needs."
+     ],
+     "sourceRefs": [
+      {
+       "source": "reilly-1993",
+       "locator": "cold storage"
+      },
+      {
+       "source": "cci-agents",
+       "locator": "preventive conservation guidelines"
+      },
+      {
+       "source": "icom-cc-2008",
+       "locator": "preventive conservation"
+      }
+     ]
+    },
+    {
      "beat": "Slide: visual for 'Pests, forces, water, fire, security'. Say: Water and fire planning covers detection, suppression choices, salvage priorities, and recovery, not only prevention.",
      "narration": "Name what pests, forces, water, fire, security shows before you judge it. Water and fire planning covers detection, suppression choices, salvage priorities, and recovery, not only prevention. Pests eat wool, feathers, and glue. Looking at a storage room or gallery with the ten agents in mind turns vague worry into a checklist with priorities. Test yourself: What is dissociation? Loss of objects or parts or records through poor documentation and organization. Audit the described store in the practice materials against the ten agents: rank the top three risks with material evidence, propose preventive controls, and classify each proposal with ICOM-CC terminology.",
      "slideTitle": "Pests, Forces, Water, Fire, Security",
@@ -9244,10 +10116,10 @@ export const SECTION_02_UNITS: ArtUnit[] = [
    },
    {
     "kind": "image",
-    "spec": "Conservation examination image set (UV/IR/X-ray) with object and method identification.",
+    "spec": "Text-only image study — no image is reproduced on this page. Conservation examination image set (UV/IR/X-ray) with object and method identification. Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
     "role": "real examination evidence",
-    "altDraft": "Conservation examination image published by the holding museum.",
-    "captionDraft": "Conservation examination images, each labeled by method and object.",
+    "altDraft": "No image is shown for this study. Conservation examination image published by the holding museum.",
+    "captionDraft": "Text-only study: Conservation examination images, each labeled by method and object.",
     "imageQuery": "Getty Open Content CC0 X-radiograph painting conservation",
     "rightsNote": "Show only a public-domain or CC0 image of this subject (Conservation examination image set (UV/IR/X-ray) with object and method identification) whose holder record confirms that status; a cleared license does not by itself settle sacred, restricted, or contested-provenance questions.",
     "auditNotes": "Selection: holder-verified CC0/public-domain image only; verify license per image before publication. Protocol/provenance screen required; if no image clears both license and protocol, omit it or use a diagram or describe-and-link treatment with a new caption."
@@ -9374,7 +10246,7 @@ export const SECTION_02_UNITS: ArtUnit[] = [
     "question": "Carbon underdrawing beneath paint is best sought with what?",
     "options": [
      "Infrared reflectography",
-     "Raking light only",
+     "Raking-light photography",
      "Pest monitoring in the storage room",
      "Ultraviolet display"
     ],
@@ -9410,7 +10282,7 @@ export const SECTION_02_UNITS: ArtUnit[] = [
      "The work must be a modern copy overall",
      "Pigment is certainly lead-tin yellow",
      "Consistent with lead-tin yellow",
-     "No known pigment contains both elements"
+     "Lead and tin indicate separate pigments"
     ],
     "answerIndex": 2,
     "explanation": "XRF gives elements, not unique pigment identity alone.",
@@ -9424,8 +10296,8 @@ export const SECTION_02_UNITS: ArtUnit[] = [
    {
     "question": "When is a cross-section sample justified?",
     "options": [
-     "Whenever any varnish layer is present",
-     "Before any looking at the object",
+     "When a varnish layer is first detected",
+     "Before the initial visual examination",
      "When imaging leaves layers unclear",
      "Whenever a report needs a sample photograph"
     ],
@@ -9481,6 +10353,11 @@ export const SECTION_02_UNITS: ArtUnit[] = [
     "Slide: Method comparison applied to three cases — writing each negative result as a precise limit before examining",
     "Slide: Question-to-method flow ending in a sample — escalation is earned by naming what imaging left open",
     "Slide: Labeled conservation examination image beside its report line — checking method, conditions and object before trusting any claim",
+    "Slide: Hypothetical sky condition map comparing patch counts and areas; say the extent of dark fluorescence contrasts differs from the extent of confirmed retouching",
+    "Slide: Paired condition maps tracing a raised stroke and a fluorescence boundary; say overlapping surface features can have different explanations",
+    "Slide: Hypothetical infrared contour map with agreement, divergence and a gap; say a visible departure supports a narrower claim than a reconstructed drawing",
+    "Slide: Evidence table pairing radiographic density with surface lead findings; say agreement between two methods still leaves the depth of the lead unresolved",
+    "Slide: Loss edge worksheet comparing surviving layers with the proposed sample; say a useful sample must preserve the relationship under investigation",
     "Slide: visual for 'Choosing and reporting'. Say: Conservation imagery must be labeled by method, conditions, and object; unlabeled images cannot serve as evidence."
    ],
    "deepScript": [
@@ -9869,6 +10746,114 @@ export const SECTION_02_UNITS: ArtUnit[] = [
      ]
     },
     {
+     "beat": "Slide: Hypothetical sky condition map comparing patch counts and areas; say the extent of dark fluorescence contrasts differs from the extent of confirmed retouching",
+     "narration": "Suppose a labeled ultraviolet examination of the varnished sky shows six small dark patches on one side and a single broad dark area on the other. Which side would you describe first to the owner? If the broad area covers more of the sky than the six patches combined, counting patches gives a misleading impression of extent. Trace their boundaries on a condition map and compare the area they occupy with the whole painted sky. Even if that gives you a precise fraction, listen to what the fraction measures. It tells you how much of the sky appears dark against the surrounding fluorescence under those conditions. Calling that fraction the share repainted would assume every dark area represents retouching and every retouching appears dark. Neither assumption follows from the behavior of varnish and retouching under ultraviolet light.",
+     "slideTitle": "How Much of the Sky?",
+     "slideBullets": [
+      "One broad dark area can outweigh several smaller patches in coverage.",
+      "Map the boundaries of fluorescence differences across the entire sky.",
+      "The measured dark area cannot establish the exact extent of retouching."
+     ],
+     "sourceRefs": [
+      {
+       "source": "studies-in-conservation",
+       "locator": "ultraviolet fluorescence"
+      },
+      {
+       "source": "munoz-vinas-2005",
+       "locator": "evidence and interpretation"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Paired condition maps tracing a raised stroke and a fluorescence boundary; say overlapping surface features can have different explanations",
+     "narration": "A crack and a brushstroke can both become conspicuous under raking light. What happens if a raised brushstroke crosses a dark patch mapped under ultraviolet light? Imagine the same raised stroke continuing across the boundary without any visible change in height. You could follow the stroke by its relief even where the fluorescence changes. That gives you a reason to draw two separate lines on the condition map, one tracking the stroke and one enclosing the dark patch. Where the lines cross, you have evidence of both features at one location. Their crossing alone cannot tell you which came first. For this comparison, learners interpret only labeled examination records. Trained operators carry out ultraviolet examination in darkened conditions with protection for both eyes and skin.",
+     "slideTitle": "Where Two Surface Features Cross",
+     "slideBullets": [
+      "A raised brushstroke may continue across a change in fluorescence.",
+      "Separate map markings preserve the distinction between relief and fluorescence.",
+      "The intersection of two features alone cannot establish their sequence."
+     ],
+     "sourceRefs": [
+      {
+       "source": "getty-gci",
+       "locator": "technical examination"
+      },
+      {
+       "source": "studies-in-conservation",
+       "locator": "ultraviolet fluorescence"
+      },
+      {
+       "source": "cci-agents",
+       "locator": "light, ultraviolet and infrared"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Hypothetical infrared contour map with agreement, divergence and a gap; say a visible departure supports a narrower claim than a reconstructed drawing",
+     "narration": "The curator’s suspicion about the panel contains two questions. Can you detect an underdrawing, and did the painted composition depart from it? Imagine an infrared line that follows a painted contour for most of its length, then bends away and disappears. Divide your account of the line into three parts. Along the first stretch, the visible correspondence supports continuity between drawing and paint if the line belongs to the underdrawing. At the bend, you have a specific departure to describe. You can even say where the two paths start to separate. Beyond the break, a change in pigment or paint thickness could account for the lost infrared signal. Connecting the broken line back to the painted contour would invent an agreement just as surely as extending it farther away would invent another difference.",
+     "slideTitle": "Following a Line Until It Disappears",
+     "slideBullets": [
+      "Compare the detectable infrared line with the corresponding painted contour.",
+      "A visible bend can locate a departure from the painted composition.",
+      "Opaque paint may conceal how the drawing continues beyond a break."
+     ],
+     "sourceRefs": [
+      {
+       "source": "heritage-science",
+       "locator": "infrared reflectography"
+      },
+      {
+       "source": "studies-in-conservation",
+       "locator": "infrared limitations"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Evidence table pairing radiographic density with surface lead findings; say agreement between two methods still leaves the depth of the lead unresolved",
+     "narration": "Would two examinations involving X-rays give you two independent reasons to put lead white in an earlier composition? Suppose a specialist’s radiograph records a dense form that has no obvious counterpart in ordinary light, and X-ray fluorescence detects lead at the surface in the same area. Lead white could help explain the strong blocking of X-rays. But try accounting for both findings with lead white in the visible paint instead. That paint could contribute to the density recorded through the panel and supply the surface lead signal. Neither result places the lead in an earlier layer. Even the pigment name remains an interpretation of the elemental finding. To argue for an earlier composition, you would need to explain how the dense forms relate to one another and differ from the visible design.",
+     "slideTitle": "Does the Lead Belong Below?",
+     "slideBullets": [
+      "Surface lead and radiographic density can occur in the same area.",
+      "Visible paint could contribute to both findings in this hypothetical panel.",
+      "An earlier composition requires evidence about the arrangement of dense forms."
+     ],
+     "sourceRefs": [
+      {
+       "source": "getty-gci",
+       "locator": "X-radiography"
+      },
+      {
+       "source": "heritage-science",
+       "locator": "XRF analysis"
+      },
+      {
+       "source": "jaic",
+       "locator": "radiography in conservation"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Loss edge worksheet comparing surviving layers with the proposed sample; say a useful sample must preserve the relationship under investigation",
+     "narration": "At the edge of the loss, imagine that imaging leaves just one question open. Does the glaze lie above or below the varnish? Before considering a sample, spell out what a useful cross section would have to contain. Both layers would need to survive together at the proposed spot, with their order still readable under magnification. Suppose the edge exposes ground and paint beautifully but both upper layers are missing there. A sample from that spot could establish the thickness of the paint and show how pigment is distributed through it. It could never tell you which of the missing layers came first. An existing loss may offer a place to consider sampling, yet the strongest reason to decline that particular sample is already visible at the edge.",
+     "slideTitle": "When the Loss Edge Falls Short",
+     "slideBullets": [
+      "The proposed sample must preserve both layers whose sequence matters.",
+      "Surviving paint can reveal thickness even when upper layers are missing.",
+      "An existing loss alone cannot justify taking a particular sample."
+     ],
+     "sourceRefs": [
+      {
+       "source": "studies-in-conservation",
+       "locator": "cross-section analysis"
+      },
+      {
+       "source": "appelbaum-2007",
+       "locator": "examination methodology"
+      }
+     ]
+    },
+    {
      "beat": "Slide: visual for 'Choosing and reporting'. Say: Conservation imagery must be labeled by method, conditions, and object; unlabeled images cannot serve as evidence.",
      "narration": "Name what choosing and reporting shows before you judge it. Conservation imagery must be labeled by method, conditions, and object; unlabeled images cannot serve as evidence. State the question, the method's contrast mechanism, and what a negative result would and would not rule out, before examining. Some of the most important evidence in a work is invisible in ordinary light. Hold your answer to this standard: simulations labeled as simulations, never as evidence. Learners interpret labeled images only. Test yourself: Raking light reveals what? Surface topography: cracks, lifting, brushwork, weave. Case 1: a varnished oil painting; the owner asks how much of the sky is later retouching.",
      "slideTitle": "Choosing and Reporting",
@@ -10227,10 +11212,10 @@ export const SECTION_02_UNITS: ArtUnit[] = [
    },
    {
     "kind": "image",
-    "spec": "Museum conservation-in-progress image with treatment context.",
+    "spec": "Text-only image study — no image is reproduced on this page. Museum conservation-in-progress image with treatment context. Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
     "role": "practice context",
-    "altDraft": "Conservator examining a work under magnification.",
-    "captionDraft": "Examination before treatment.",
+    "altDraft": "No image is shown for this study. Conservator examining a work under magnification.",
+    "captionDraft": "Text-only study: Examination before treatment.",
     "imageQuery": "Getty Open Content CC0 conservation treatment",
     "rightsNote": "Show only a public-domain or CC0 image of this subject (Museum conservation-in-progress image with treatment context) whose holder record confirms that status; a cleared license does not by itself settle sacred, restricted, or contested-provenance questions.",
     "auditNotes": "Selection: holder-verified CC0/public-domain image only; verify license per image before publication. Protocol/provenance screen required; if no image clears both license and protocol, omit it or use a diagram or describe-and-link treatment with a new caption."
@@ -10323,9 +11308,9 @@ export const SECTION_02_UNITS: ArtUnit[] = [
     "question": "A proposal removes all varnish for maximum brightness, no tests. Main flaw?",
     "options": [
      "Irreversible risk, no testing",
-     "Varnish never yellows with age at all",
-     "Brightness is never a valid goal here",
-     "Varnish removal is always fully reversible"
+     "Aged varnish tends to bleach itself",
+     "Conservation rules forbid brightening",
+     "Revarnishing restores the original coating"
     ],
     "answerIndex": 0,
     "explanation": "Cleaning requires examination and tests; removal is irreversible.",
@@ -10358,8 +11343,8 @@ export const SECTION_02_UNITS: ArtUnit[] = [
     "options": [
      "Retreatability for future treatment",
      "Returning the work to a brand-new appearance",
-     "Invisible repair at all distances",
-     "Removing all later history"
+     "Repairs undetectable under magnification",
+     "Stripping away later alterations"
     ],
     "answerIndex": 0,
     "explanation": "Current theory favors retreatability over absolute reversibility claims.",
@@ -10390,7 +11375,7 @@ export const SECTION_02_UNITS: ArtUnit[] = [
    {
     "question": "Stabilize, document, control environment, no aesthetic treatment. This is?",
     "options": [
-     "Failure to conserve the object at all",
+     "A failure to meet conservation standards",
      "Authentication of the work in question",
      "Restoration by professional definition",
      "A legitimate minimal decision"
@@ -10465,6 +11450,11 @@ export const SECTION_02_UNITS: ArtUnit[] = [
     "Slide: Retouched loss shown at two viewing distances — compare an honest fill with two ways it can go wrong.",
     "Slide: Treatment as an argued decision, goals first — build the practice answer around competing requests from parish and museum.",
     "Slide: Examination before treatment — match each claim about the painting to the kind of evidence that could test it.",
+    "Slide: Three-column table comparing the parish entry, drapery photograph, and surviving overpaint; say each preserves a different kind of evidence about the memorial gift.",
+    "Slide: Cleaning decision table comparing limited varnish reduction with further removal; say the benefit of additional cleaning must justify its additional risk.",
+    "Slide: Paired lower-corner panels with a viewing-distance assessment for each loss; say the same standard can support different decisions at the two corners.",
+    "Slide: Treatment timeline with a proposed cleaning, missing records, and a brighter final appearance; say two different cleaning histories could explain the apparent change.",
+    "Slide: Corner worksheet separating visible strokes, recorded materials, and future treatment options; say recognizing a repair leaves its retreatability open to examination.",
     "Slide: visual for 'Whose values, which history'. Say: This unit teaches conservation literacy, not professional treatment; hands-on treatment requires trained conservators."
    ],
    "deepScript": [
@@ -10840,6 +11830,126 @@ export const SECTION_02_UNITS: ArtUnit[] = [
       {
        "source": "icom-cc-2008",
        "locator": "documentation"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Three-column table comparing the parish entry, drapery photograph, and surviving overpaint; say each preserves a different kind of evidence about the memorial gift.",
+     "narration": "Suppose someone proposes photographing the drapery, keeping the parish record, and removing the memorial overpaint. The argument is that the gift would still be remembered and the earlier color could be seen again. Grant the strongest version of that argument for a moment. Imagine that examination establishes that the earlier color survives and a trained conservator judges recovery possible. What would the parish still stand to lose? The written entry could tell you why the drapery changed color. A photograph could tell you how the altered drapery looked in the church. Only the paint itself would let a future examiner study the material that made up the gift. I would favor keeping the overpaint here, because the parish has evidence linking that very material to the memorial. Someone arguing for removal would need to explain why seeing the earlier color warrants giving up that evidence.",
+     "slideTitle": "What Would Remain of the Gift?",
+     "slideBullets": [
+      "The parish record establishes the memorial purpose of the altered drapery.",
+      "A photograph preserves the appearance of the later color.",
+      "Removing the overpaint would prevent future examination of the gift itself."
+     ],
+     "sourceRefs": [
+      {
+       "source": "munoz-vinas-2005",
+       "locator": "object biography"
+      },
+      {
+       "source": "appelbaum-2007",
+       "locator": "values in treatment planning"
+      },
+      {
+       "source": "icom-cc-2008",
+       "locator": "documentation"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Cleaning decision table comparing limited varnish reduction with further removal; say the benefit of additional cleaning must justify its additional risk.",
+     "narration": "How much varnish should stay if examination goes well? Imagine that a conservator has completed the ultraviolet examination, assessed solubility, and carried out cleaning tests. Suppose the findings support two possibilities. A limited reduction would make the figure easier to read. Further removal would yield brighter colors, with some additional risk to lean original paint. Before choosing between them, ask the parish to say where the figure would still be hard to read after the smaller change. If nobody can identify a remaining difficulty, the case for going further rests on the extra brightness alone. That is where a disagreement about cleaning can survive agreement about every test result. Someone might value brightness for the anniversary enough to accept that risk. If the agreed aim is legibility in the church, I would argue against exposing the surviving paint to further risk once the figure reads clearly.",
+     "slideTitle": "How Much Cleaning Is Enough?",
+     "slideBullets": [
+      "Limited varnish reduction might already make the figure sufficiently clear.",
+      "Further removal could expose lean paint to additional risk.",
+      "Agreement about cleaning tests can leave differences over brightness unresolved."
+     ],
+     "sourceRefs": [
+      {
+       "source": "appelbaum-2007",
+       "locator": "minimal intervention"
+      },
+      {
+       "source": "price-talley-vaccaro-1996",
+       "locator": "cleaning debates"
+      },
+      {
+       "source": "studies-in-conservation",
+       "locator": "cleaning methodology"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Paired lower-corner panels with a viewing-distance assessment for each loss; say the same standard can support different decisions at the two corners.",
+     "narration": "Both lower corners expose ground. Does a proposal to retouch just one of them sound inconsistent? Imagine standing where the parish normally views the work. You find that the gap on the left keeps drawing your attention away from the figure. You have to make a point of finding the gap on the right. Before recommending any compensation, ask whether those observations would still hold if the proposed change to the varnish went ahead. Your judgment about how strongly the ground stands out depends on how it looks against the surrounding colors. Suppose the left gap alone remains distracting. A conservator could then propose fine strokes within that loss and leave the right corner visible. You have applied exactly the same standard to both corners. Requiring the repairs to match would quietly introduce a second goal, symmetry of treatment, that nobody had agreed to.",
+     "slideTitle": "Why Retouch Just One Corner?",
+     "slideBullets": [
+      "The two exposed corners might interrupt viewing to different degrees.",
+      "Changes to surrounding colors could affect how conspicuous each loss remains.",
+      "Consistent judgment can justify retouching only the more distracting corner."
+     ],
+     "sourceRefs": [
+      {
+       "source": "appelbaum-2007",
+       "locator": "inpainting"
+      },
+      {
+       "source": "price-talley-vaccaro-1996",
+       "locator": "reintegration theory"
+      },
+      {
+       "source": "appelbaum-2007",
+       "locator": "minimal intervention"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Treatment timeline with a proposed cleaning, missing records, and a brighter final appearance; say two different cleaning histories could explain the apparent change.",
+     "narration": "Imagine a future conservator opening the file on the church painting. There is a photograph of the yellowed surface, a proposal for partial varnish removal, and a later photograph in which the colors appear brighter. Can you tell whether the conservator who wrote the proposal actually carried it out? Consider two possible histories. In one, the conservator reduced the varnish as proposed. In the other, the conservator removed surface dirt and left the yellowed resin alone. Either history could account for a brighter appearance. To distinguish them, find the examination notes identifying each layer, then read the record made during cleaning for what actually came away and where. Check the final account for any departure from the proposal. If those records are missing, describe the change in appearance and leave the extent of varnish removal open. Otherwise a guess about the resin becomes the next conservator's starting assumption.",
+     "slideTitle": "Did the Varnish Come Off?",
+     "slideBullets": [
+      "A written proposal establishes what the conservator intended to remove.",
+      "Removing surface dirt alone could explain the brighter appearance.",
+      "Records made during cleaning can identify which layers actually changed."
+     ],
+     "sourceRefs": [
+      {
+       "source": "icom-cc-2008",
+       "locator": "documentation"
+      },
+      {
+       "source": "appelbaum-2007",
+       "locator": "cleaning"
+      },
+      {
+       "source": "heritage-science",
+       "locator": "surface cleaning studies"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Corner worksheet separating visible strokes, recorded materials, and future treatment options; say recognizing a repair leaves its retreatability open to examination.",
+     "narration": "Imagine that years after the anniversary, a conservator can still pick out every stroke of tratteggio in the lower left corner. Would that settle whether the repair was retreatable? Try putting the conservator's next question into words. Can I treat this corner again while protecting the surviving paint along its edge? The visible strokes help locate the previous intervention. For evidence about how the material behaves, the conservator would also want the record of what was added and an examination of its present condition. Suppose complete removal would put the edge at risk, but further care of the loss remains possible with some earlier strokes in place. That would give you grounds to defend a narrower claim about future treatment even though full reversal is out of reach. In your written argument, specify which future action you mean. Actual solvent cleaning and retouching belong to trained conservators because of the health hazards.",
+     "slideTitle": "Could the Corner Be Treated Again?",
+     "slideBullets": [
+      "Visible strokes help a future examiner locate the earlier repair.",
+      "Material records and fresh examination inform judgments about retreatability.",
+      "Further treatment might remain possible while some earlier strokes stay in place."
+     ],
+     "sourceRefs": [
+      {
+       "source": "munoz-vinas-2005",
+       "locator": "reversibility critique"
+      },
+      {
+       "source": "appelbaum-2007",
+       "locator": "inpainting"
+      },
+      {
+       "source": "icom-cc-2008",
+       "locator": "professional terminology and scope"
       }
      ]
     },
@@ -11299,7 +12409,7 @@ export const SECTION_02_UNITS: ArtUnit[] = [
     "options": [
      "Normal use in eighteenth-century workshops",
      "Proof of workshop practice",
-     "Only that varnish has yellowed",
+     "Evidence of a discoloured varnish layer",
      "Strong evidence against the date"
     ],
     "answerIndex": 3,
@@ -11314,7 +12424,7 @@ export const SECTION_02_UNITS: ArtUnit[] = [
    {
     "question": "A perfect provenance file with no gaps should prompt what?",
     "options": [
-     "Removal of all later retouching at once",
+     "Removal of retouching to expose the signature",
      "Automatic acceptance as genuine",
      "Independent verification of documents",
      "Immediate cleaning of the work"
@@ -11334,7 +12444,7 @@ export const SECTION_02_UNITS: ArtUnit[] = [
      "Evidence conflicts; state confidence",
      "Panel date settles the authorship claim",
      "Certainly authentic, because old panels cannot be reused",
-     "Certainly forged from handling alone"
+     "The brushwork confirms a forgery"
     ],
     "answerIndex": 0,
     "explanation": "Independent evidence kinds can conflict; authentication is argued, not stamped.",
@@ -11366,7 +12476,7 @@ export const SECTION_02_UNITS: ArtUnit[] = [
     "question": "A crack network runs unbroken across original paint and a later retouching. What does that suggest?",
     "options": [
      "The retouching must be as old as the original paint",
-     "The paint film has never seen humidity change in its history",
+     "The paint film aged at constant humidity",
      "The cracking postdates the retouching",
      "The crack pattern proves it is a fresco"
     ],
@@ -11423,6 +12533,11 @@ export const SECTION_02_UNITS: ArtUnit[] = [
     "Slide: Historical copy of an earlier composition in a museum collection — weak resemblance to secure works does not establish intent to deceive.",
     "Slide: Provenance chain with a marked break — test the 1912 entry, the long silence, and the undated letter separately.",
     "Slide: Authentication as triangulation — state a bounded confidence level and name the next test that could change it.",
+    "Slide: Comparison panel for a museum copy and a hypothetical workshop replica; say the relationship between two versions affects how much of a lost composition you can recover",
+    "Slide: Condition map pairing the sky repair with passages selected for comparison; say the repair may account for an apparent difference in handling",
+    "Slide: Loan worksheet comparing dated condition entries for the sky; say an earlier report’s silence leaves the timing of a loss uncertain",
+    "Slide: Ownership timeline with two possible positions for a verified owner; say confirming ownership can extend the record while leaving the original gap intact",
+    "Slide: Table comparing a hypothetical pigment finding against 1650 and 1912; say the layer containing a later pigment could change how you read the sale record",
     "Slide: visual for 'Condition reporting'. Say: Write condition so a stranger could find every noted feature on the object without asking the author."
    ],
    "deepScript": [
@@ -11793,6 +12908,110 @@ export const SECTION_02_UNITS: ArtUnit[] = [
       {
        "source": "heritage-science",
        "locator": "material, provenance, and connoisseurship evidence"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Comparison panel for a museum copy and a hypothetical workshop replica; say the relationship between two versions affects how much of a lost composition you can recover",
+     "narration": "Suppose the original of an earlier composition has been lost, and the museum copy is all you have to go on. You can describe how the copyist arranged the composition. How much of that arrangement can you confidently assign to the lost work? Imagine that a workshop replica of the same composition comes to light. The two versions agree in the drawing of the interior but differ in the sky. If both makers worked independently from the original, their agreement would give you some grounds for reconstructing the interior. For the sky, you would have two possibilities and no clear reason to prefer either. If one maker simply copied the other, even the agreement indoors would carry less weight. The same drawing could have passed from copy to copy.",
+     "slideTitle": "Recovering a Lost Composition",
+     "slideBullets": [
+      "A museum copy preserves one version of an earlier composition.",
+      "Independent versions could support a reconstruction of the interior.",
+      "Differences in the sky leave that passage open to question."
+     ],
+     "sourceRefs": [
+      {
+       "source": "price-talley-vaccaro-1996",
+       "locator": "copies and authenticity debates"
+      },
+      {
+       "source": "munoz-vinas-2005",
+       "locator": "authenticity concepts"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Condition map pairing the sky repair with passages selected for comparison; say the repair may account for an apparent difference in handling",
+     "narration": "Where exactly did the examiner see flatter handling on the Dutch panel? The answer could change the weight you give that judgment. Imagine that the most striking difference from the claimed artist’s secure works occurs in the sky. Trace the limits of the known retouching under ultraviolet light, then mark the passage that prompted the comparison. If the two areas coincide, whose handling have you just assessed? A judgment about the person who repaired the sky could easily slip into an argument about the original painter. Try the comparison again in passages identified as original, keeping the smaller dark patches separate until you know what they are. If the difference persists across those passages, the objection to the attribution carries more weight. If it disappears, withdraw that particular objection.",
+     "slideTitle": "Whose Hand Is in the Sky?",
+     "slideBullets": [
+      "Locate the flatter handling in relation to the known sky repair.",
+      "Retouching may account for a difference attributed to the original painter.",
+      "Repeat the comparison in passages established as original paint."
+     ],
+     "sourceRefs": [
+      {
+       "source": "getty-gci",
+       "locator": "technical examination"
+      },
+      {
+       "source": "price-talley-vaccaro-1996",
+       "locator": "connoisseurship debates"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Loan worksheet comparing dated condition entries for the sky; say an earlier report’s silence leaves the timing of a loss uncertain",
+     "narration": "Imagine the oak panel returning from a loan with a small paint loss in the sky. The earlier report mentions retouching there but says nothing about losses. Can you date the loss to the loan? Find the same spot in the dated photograph taken before the loan, using the crossing cracks to locate it. If the photograph clearly records paint where the loss is visible today, you can place the change between the two examinations. If the loss already appears in the photograph, the earlier written account was incomplete. And if you cannot see that spot clearly enough, the timing stays open. That last possibility matters when you write up the Dutch interior. The dossier gives no description of any losses, so leave room for examination before recording the paint as intact.",
+     "slideTitle": "Dating a Loss After a Loan",
+     "slideBullets": [
+      "Crossing cracks can help locate the same passage in dated records.",
+      "An earlier photograph may reveal a loss omitted from written notes.",
+      "An unclear record leaves the timing of paint loss unresolved."
+     ],
+     "sourceRefs": [
+      {
+       "source": "cci-agents",
+       "locator": "condition reporting; loans"
+      },
+      {
+       "source": "appelbaum-2007",
+       "locator": "documentation practice"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Ownership timeline with two possible positions for a verified owner; say confirming ownership can extend the record while leaving the original gap intact",
+     "narration": "Suppose an archive record independently confirms the earlier ownership asserted in the seller’s letter. Would that close the gap between the sale catalogue and the private purchase? It depends on when that owner held the panel. Try placing the confirmed ownership before 1912. You have extended the history backwards while leaving all seventy-five missing years untouched. Move the confirmed ownership instead to a point halfway between 1912 and 1987. The single gap has become two shorter ones. You still need records connecting that owner to the sale and to the later purchase. Where does the undated letter itself belong on that timeline? Even if the ownership claim proves accurate, you have established neither when the letter was typed nor who typed it. Enter the archive record under its date and list the letter separately.",
+     "slideTitle": "Where a Verified Owner Fits",
+     "slideBullets": [
+      "Ownership before 1912 would leave the later gap intact.",
+      "One verified owner within the gap creates two shorter gaps.",
+      "Confirming earlier ownership leaves the seller’s letter undated."
+     ],
+     "sourceRefs": [
+      {
+       "source": "cci-agents",
+       "locator": "documentation (provenance context)"
+      },
+      {
+       "source": "heritage-science",
+       "locator": "provenance and forgery"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Table comparing a hypothetical pigment finding against 1650 and 1912; say the layer containing a later pigment could change how you read the sale record",
+     "narration": "Could a pigment result make you reopen the question of which panel the sale catalogue describes? Suppose a specialist finds a pigment first available after 1912. In the later sky repair, that finding could fit a panel already listed in the catalogue. In original paint, once contamination and restoration have been ruled out, the same finding would challenge two claims at once. It would weigh strongly against 1650 and against identifying this painted interior with the work listed in 1912. Even a match in size, subject and support would then need another explanation. Perhaps the catalogue describes a different version of the composition. That conflict is hypothetical, since the panel still awaits pigment analysis. Your role here ends with examination and reporting. Any sampling or cleaning requires specialist work, a clear justification and the owner’s consent.",
+     "slideTitle": "When Pigment Evidence Challenges Provenance",
+     "slideBullets": [
+      "A pigment introduced after 1912 could occur in a later repair.",
+      "Its presence in original paint would challenge the catalogue identification.",
+      "Specialists need justification and owner consent for sampling or cleaning."
+     ],
+     "sourceRefs": [
+      {
+       "source": "heritage-science",
+       "locator": "pigment analysis and dating"
+      },
+      {
+       "source": "heritage-science",
+       "locator": "material, provenance, and connoisseurship evidence"
+      },
+      {
+       "source": "getty-gci",
+       "locator": "technical examination"
       }
      ]
     },

@@ -16,6 +16,11 @@
  *   "S2"/"section-2" -> whole-section prerequisite `section-<n>`.
  * - sources: deduped by id across packs (prefer the record with a
  *   URL, then the longest edition note); citing sections unioned.
+ * - reader text: production build notes are stripped from visual
+ *   spec/captionDraft/altDraft at import (same rules as
+ *   src/components/Art/readerText.ts, which also cleans records
+ *   arriving through other pipelines at render), so regenerated
+ *   unit data never carries candidate/verify/hosting wording.
  */
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs'
 import { join, dirname } from 'node:path'
@@ -62,8 +67,86 @@ function normalizePrerequisites(unit) {
   return [...new Set(out)]
 }
 
+// Mirror of readerText() in src/components/Art/readerText.ts:
+// excise inline production phrases, drop pure-instruction clauses,
+// leave clean text untouched. Keep the two in sync; the gate in
+// scripts/art-production-wording-gate.mjs bans the phrases from
+// reader-facing source copy.
+const PRODUCTION_HINT =
+  /synthesis:|candidate|verify|at build|production defect|spec partial|not in pool|IIIF|host only|describe[ -]and[ -]link|protocol screen|restrictive terms|stated in caption|caption required|no sacred|no restricted|sacred-flagged|not given in API|cleared substitute|held for .* review/i
+const EXCISE = [
+  /^\s*Synthesis:\s*/i,
+  /\s+Host only if\b.*$/i,
+  /,?\s*so describe and link\b.*$/i,
+  /,?\s*describe-and-link\b[^,;.]*/i,
+  /\([^)]*\b(?:spec partial|IIIF|not in pool)\b[^)]*\)/i,
+  /\(not given in API record\)/i,
+  /,?\s*\b(?:CC0\/PD\/CC BY|CC0\/PD|CC0|CC|PD|museum|library\/museum|library|public domain|rights-checked)\s+candidate(?:\s+only)?(?:\s+with\s+(?:licence|license|panorama|restrictive terms)[^,;.]*)?/i,
+  /,?\s*\bcandidate only\b(?:\s+with\s+(?:licence|license)[^,;.]*)?/i,
+  /\bCC0\/PD candidate:\s*/i,
+  /,?\s*(?:and\s+)?(?:[\w-]+-use\s+)?protocol screen\b[^,;.]*/i,
+  /,\s*no (?:sacred|restricted|human remains|identifiable children)\b[^;.]*/i,
+  /,?\s*verify (?:per[- ]\w+|license|licence)\b[^,;.]*/i,
+  /\s+and is not a cleared substitute\b/i,
+  /,?\s*\bat build\b/i,
+]
+const CLAUSE_DROP = [
+  /^host only if\b.*$/i,
+  /^otherwise describe and link\b.*$/i,
+  /^verify\b.*$/i,
+  /^.*\bproduction defect\b.*$/i,
+  /^.*\bspec partial\b.*$/i,
+  /^.*\bnot in pool\b.*$/i,
+  /^.*\bheld for\b.*\breview\b.*$/i,
+  /^.*\bdescribe and link\b.*$/i,
+  /^.*\brestrictive terms\b.*$/i,
+  /^.*\bCC0 alone insufficient\b.*$/i,
+  /^.*\bstated in caption\b.*$/i,
+  /^.*\bcaption required\b.*$/i,
+  /^no (?:sacred|restricted|human remains|identifiable children)\b.*$/i,
+  /^avoid works\b.*$/i,
+  /^.*\bsacred-flagged\b.*$/i,
+  /^.*\bcandidate verified\b.*$/i,
+  /^.*\bprotocol screen\b.*$/i,
+]
+function readerText(text) {
+  if (!text || !PRODUCTION_HINT.test(text)) return text
+  const sentences = []
+  for (const sentence of text
+    .replace(/\s+/g, ' ')
+    .trim()
+    .split(/(?<=[.!?])\s+/)) {
+    const kept = []
+    for (const clause of sentence.split(';')) {
+      let core = clause.trim().replace(/\.$/, '')
+      for (const pattern of EXCISE) core = core.replace(pattern, '')
+      core = core
+        .replace(/\s+/g, ' ')
+        .replace(/\s+([,.;])/g, '$1')
+        .replace(/,\s*,/g, ',')
+        .replace(/^[\s,]+|[\s,]+$/g, '')
+      if (!core) continue
+      if (CLAUSE_DROP.some((pattern) => pattern.test(core))) continue
+      kept.push(core)
+    }
+    if (kept.length > 0) {
+      let joined = kept.join('; ')
+      if (/[.!?]$/.test(sentence.trim())) joined += '.'
+      sentences.push(joined)
+    }
+  }
+  const result = sentences.join(' ')
+  return result ? result[0].toUpperCase() + result.slice(1) : result
+}
+
 for (const unit of allUnits) {
   unit.prerequisites = normalizePrerequisites(unit)
+  for (const visual of unit.visuals) {
+    visual.spec = readerText(visual.spec)
+    visual.captionDraft = readerText(visual.captionDraft)
+    visual.altDraft = readerText(visual.altDraft)
+    visual.role = readerText(visual.role)
+  }
   // Some packs author modelAnswer as paragraph list; normalize to prose.
   if (Array.isArray(unit.practice.modelAnswer)) {
     unit.practice.modelAnswer = unit.practice.modelAnswer.join('\n\n')

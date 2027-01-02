@@ -225,28 +225,28 @@ export const SECTION_05_UNITS: ArtUnit[] = [
   "visuals": [
    {
     "kind": "image",
-    "spec": "Chinese blue-and-white porcelain bowl of export type, CC0 candidate",
+    "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
     "role": "trace one object type across markets",
-    "altDraft": "Blue-and-white porcelain bowl with painted floral scroll",
-    "captionDraft": "Export porcelain: made in China, sold across Asia, the Americas, and Europe.",
+    "altDraft": "No image is shown for this study. Blue-and-white porcelain bowl with painted floral scroll",
+    "captionDraft": "Text-only study: Export porcelain: made in China, sold across Asia, the Americas, and Europe.",
     "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
     "imageQuery": "Met Open Access blue and white porcelain export bowl Ming"
    },
    {
     "kind": "image",
-    "spec": "European engraving copied in an Asian album context, CC0 candidate",
+    "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
     "role": "show images travelling without objects",
-    "altDraft": "Album page pairing a copied European figure with a border design",
-    "captionDraft": "Prints carried compositions farther than paintings could travel.",
+    "altDraft": "No image is shown for this study. Album page pairing a copied European figure with a border design",
+    "captionDraft": "Text-only study: Prints carried compositions farther than paintings could travel.",
     "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
     "imageQuery": "Met Open Access engraving album leaf Mughal copy European print"
    },
    {
     "kind": "image",
-    "spec": "Carved ivory object made for a distant market, CC0 candidate; colonial provenance screen",
+    "spec": "Text-only image study — no image is reproduced on this page. colonial provenance screen Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
     "role": "material and coercion in one object",
-    "altDraft": "Carved ivory figure with detailed dress and base",
-    "captionDraft": "Ivory work joined African or Asian carving skill to foreign demand; how each piece reached its present holder is part of its history.",
+    "altDraft": "No image is shown for this study. Carved ivory figure with detailed dress and base",
+    "captionDraft": "Text-only study: Ivory work joined African or Asian carving skill to foreign demand; how each piece reached its present holder is part of its history.",
     "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
     "imageQuery": "Cleveland Museum of Art open access ivory carving export"
    },
@@ -345,9 +345,9 @@ export const SECTION_05_UNITS: ArtUnit[] = [
    {
     "question": "A Chinese bowl is excavated in Mexico. What best supports its route?",
     "options": [
-     "Its blue colour resembling local pottery, with no dated context",
+     "A match between its blue decoration and Mexican pottery motifs",
      "Resemblance to bowls in a painting",
-     "A later owner's family story alone",
+     "A later owner's family story about a voyage from Manila",
      "Dated excavation context plus porcelain body and glaze analysis"
     ],
     "answerIndex": 3,
@@ -365,7 +365,7 @@ export const SECTION_05_UNITS: ArtUnit[] = [
      "The composition, in many cheap copies",
      "The church wall and altar setting it was made for",
      "The original panel itself, shipped intact to each buyer",
-     "The patron’s approval, recorded on every impression"
+     "The patron’s signed approval of the design"
     ],
     "answerIndex": 0,
     "explanation": "Prints multiplied compositions independently of the original object.",
@@ -379,9 +379,9 @@ export const SECTION_05_UNITS: ArtUnit[] = [
    {
     "question": "Which claim about exchange is best supported?",
     "options": [
-     "Style alone proves direction of travel",
+     "Shared motifs establish the direction of trade",
      "Imports were often transformed locally",
-     "Imports always replaced local traditions",
+     "Imports displaced local traditions on contact",
      "Trade routes were free of coercion"
     ],
     "answerIndex": 1,
@@ -415,7 +415,7 @@ export const SECTION_05_UNITS: ArtUnit[] = [
     "options": [
      "It ended African craft production",
      "It kept traditions fully separate",
-     "It moved only raw materials, never makers or skills",
+     "It brought African materials but left skills behind",
      "Enslaved makers carried skills and forms"
     ],
     "answerIndex": 3,
@@ -433,7 +433,7 @@ export const SECTION_05_UNITS: ArtUnit[] = [
      "Call it a gift without checking records",
      "Omit history and praise the carving",
      "State the removal and its evidence",
-     "Name only the current holding museum"
+     "Treat museum accession as proof of title"
     ],
     "answerIndex": 2,
     "explanation": "Provenance, including coercion, is part of the object's record.",
@@ -446,7 +446,7 @@ export const SECTION_05_UNITS: ArtUnit[] = [
    }
   ],
   "practice": {
-   "prompt": "Choose one object type from this unit, such as export porcelain or a copied engraving. In about 300 words, trace its route, name what moved, identify the carriers and power relations, and state what evidence supports each step and what remains unknown.",
+   "prompt": "Choose one object type from this unit, such as export porcelain or a copied engraving. In about 300 words, trace its route, name what moved, identify the carriers and power relations, and state what evidence supports each step and what remains unknown. Inspect the specific work you write about through a linked holder record in this unit's image studies or a museum collection page, and name its maker, title, date, medium, and holder in your answer; if no linked record fits your choice, say so and state how you found the work you used.",
    "rubric": [
     "Separates object, material, technique, and image movement",
     "Names carriers and power relations, including coercion where relevant",
@@ -1266,30 +1266,32 @@ export const SECTION_05_UNITS: ArtUnit[] = [
   "visuals": [
    {
     "kind": "image",
-    "spec": "Early Renaissance fresco or panel using one-point perspective, CC0 candidate",
+    "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
     "role": "read constructed space",
-    "altDraft": "Painting with tiled floor receding to a single vanishing point",
-    "captionDraft": "Perspective organizes sacred space for one standing viewer.",
+    "altDraft": "No image is shown for this study. Painting with tiled floor receding to a single vanishing point",
+    "captionDraft": "Text-only study: Perspective organizes sacred space for one standing viewer.",
     "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
     "imageQuery": "Met Open Access Masaccio OR early Renaissance perspective panel"
    },
    {
     "kind": "image",
-    "spec": "Donatello-type bronze or marble figure after ancient models, CC0 candidate",
+    "spec": "Text-only image study — no image is reproduced on this page. Inspect the work at the holder record linked below.  This is a sacred or ceremonial work: read the holder record for its context and any display or handling sensitivities before describing it in detail.",
     "role": "ancient models adapted",
-    "altDraft": "Standing bronze figure with weight shifted to one leg",
-    "captionDraft": "Ancient pose, new civic and religious setting.",
+    "altDraft": "A dark bronze relief plaque with an arched top shows a veiled mother pressing her cheek to a small child she cradles.",
+    "captionDraft": "Donatello (Italian, c. 1386–1466), Virgin and Child (c. 1440), bronze with traces of gilding. Ancient pose, new civic and religious setting.",
     "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
-    "imageQuery": "National Gallery of Art open access Donatello bronze"
+    "imageQuery": "National Gallery of Art open access Donatello bronze",
+    "holderUrl": "https://clevelandart.org/art/1984.53"
    },
    {
     "kind": "image",
-    "spec": "Altarpiece with gold ground and ultramarine, CC0 candidate",
+    "spec": "Text-only image study — no image is reproduced on this page. Inspect the work at the holder record linked below.  This is a sacred or ceremonial work: read the holder record for its context and any display or handling sensitivities before describing it in detail.",
     "role": "materials as budget",
-    "altDraft": "Altarpiece with gold background and deep blue robe",
-    "captionDraft": "Gold and lapis blue were contract items, not just colours.",
+    "altDraft": "Within a gilt frame, robed Magi in patterned gold garments approach a kneeling blue-robed Virgin and child before rocky hills.",
+    "captionDraft": "Italian, Neapolitan Follower of Giotto, The Adoration of the Magi (ca. 1340–43), Tempera on wood, gold ground. Gold and lapis blue were contract items, not just colours.",
     "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
-    "imageQuery": "Art Institute of Chicago public domain altarpiece gold ground"
+    "imageQuery": "Art Institute of Chicago public domain altarpiece gold ground",
+    "holderUrl": "https://www.metmuseum.org/art/collection/search/459133"
    },
    {
     "kind": "diagram",
@@ -1421,9 +1423,9 @@ export const SECTION_05_UNITS: ArtUnit[] = [
     "question": "Why does setting matter for a mythological painting?",
     "options": [
      "Private rooms signalled learned status",
-     "Patrons never funded altarpieces",
-     "Churches were the only settings where images were displayed",
-     "Myths were banned from all rooms"
+     "Private patrons left altarpieces to clergy",
+     "Parish churches favoured pagan altar scenes",
+     "Palace rules barred classical mythologies"
     ],
     "answerIndex": 0,
     "explanation": "Pagan and Christian imagery coexisted, separated by setting and audience.",
@@ -1440,7 +1442,7 @@ export const SECTION_05_UNITS: ArtUnit[] = [
      "Its price at a modern auction",
      "The work's current museum label",
      "Contracts and account books",
-     "Later artist biographies alone"
+     "A later biographer’s anecdotes"
     ],
     "answerIndex": 2,
     "explanation": "Documents record payment, materials, and division of labour.",
@@ -1455,9 +1457,9 @@ export const SECTION_05_UNITS: ArtUnit[] = [
     "question": "Which statement about Renaissance cities is soundest?",
     "options": [
      "Each city had distinct patrons, institutions, and traditions",
-     "Courts played no role in art",
-     "Florence set one timeline for all",
-     "Venice copied Florence in all things"
+     "Princely courts left artistic patronage to merchant guilds",
+     "Siena and Milan adopted perspective on Florence's timetable",
+     "Venice modelled its system of patronage on Florentine guilds"
     ],
     "answerIndex": 0,
     "explanation": "Siena, Venice, Naples, and Milan followed distinct traditions.",
@@ -1474,7 +1476,7 @@ export const SECTION_05_UNITS: ArtUnit[] = [
      "Perspective used for textiles",
      "Trade goods visible inside the image",
      "A ban on foreign luxury goods",
-     "Silk production in every Italian city"
+     "Local manufacture of the depicted silk"
     ],
     "answerIndex": 1,
     "explanation": "Luxury imports in images document connected markets.",
@@ -2292,25 +2294,26 @@ export const SECTION_05_UNITS: ArtUnit[] = [
   "visuals": [
    {
     "kind": "image",
-    "spec": "Flemish oil panel with detailed interior, CC0 candidate",
+    "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
     "role": "close looking at oil surface",
-    "altDraft": "Oil painting of a detailed room with mirror and window light",
-    "captionDraft": "Oil layers reward close, repeated viewing.",
+    "altDraft": "No image is shown for this study. Oil painting of a detailed room with mirror and window light",
+    "captionDraft": "Text-only study: Oil layers reward close, repeated viewing.",
     "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
     "imageQuery": "Met Open Access Jan van Eyck OR Flemish panel interior"
    },
    {
     "kind": "image",
-    "spec": "Woodcut devotional print, CC0 candidate",
+    "spec": "Text-only image study — no image is reproduced on this page. Inspect the work at the holder record linked below.  This is a sacred or ceremonial work: read the holder record for its context and any display or handling sensitivities before describing it in detail.",
     "role": "cheap multiplied image",
-    "altDraft": "Black-line woodcut of a saint with hand colouring",
-    "captionDraft": "A printed saint for a home wall, not a church altar.",
+    "altDraft": "A dense black-and-white woodcut shows four horsemen galloping over fallen figures while an angel flies above the chaos.",
+    "captionDraft": "Albrecht Dürer, Four Horsemen of the Apocalypse, from \"The Apocalypse\" (ca. 1497/1498), Woodcut. A printed saint for a home wall, not a church altar.",
     "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
-    "imageQuery": "Met Open Access woodcut devotional print fifteenth century"
+    "imageQuery": "Met Open Access woodcut devotional print fifteenth century",
+    "holderUrl": "https://www.metmuseum.org/art/collection/search/397057"
    },
    {
     "kind": "image",
-    "spec": "Engraving with artist monogram, CC0 candidate",
+    "spec": "Engraving with artist monogram",
     "role": "authorship as brand",
     "altDraft": "Engraving with dense cross-hatching and a monogram",
     "captionDraft": "Monogram, cutter, and publisher split authorship.",
@@ -2446,10 +2449,10 @@ export const SECTION_05_UNITS: ArtUnit[] = [
    {
     "question": "Why seek legal protection for a print design?",
     "options": [
-     "Prints could not be copied at all",
+     "Protection prevented wear on the plate",
      "Monograms were legally required",
      "Copies undercut the designer's market",
-     "Publishers would not finance any new print designs"
+     "Publishers required a privilege to finance plates"
     ],
     "answerIndex": 2,
     "explanation": "Dürer's case shows early image-rights disputes.",
@@ -2463,10 +2466,10 @@ export const SECTION_05_UNITS: ArtUnit[] = [
    {
     "question": "Every object in a Flemish interior is a fixed symbol. This claim is:",
     "options": [
-     "Accepted by all current scholars",
+     "The consensus of current scholarship",
      "Unsafe without contextual support",
      "Proven by the oil technique used",
-     "True only for portraits of merchants"
+     "A reliable rule for merchant portraits"
     ],
     "answerIndex": 1,
     "explanation": "Symbolic readings need textual or contextual evidence.",
@@ -2482,8 +2485,8 @@ export const SECTION_05_UNITS: ArtUnit[] = [
     "options": [
      "Cost more than panel paintings",
      "Could be pasted, carried, reprinted",
-     "Were visible only inside cathedrals",
-     "Avoided taking any clear position"
+     "Required a cathedral for public display",
+     "Presented rival doctrines impartially"
     ],
     "answerIndex": 1,
     "explanation": "Speed and multiplicity made sheets effective arguments.",
@@ -2499,7 +2502,7 @@ export const SECTION_05_UNITS: ArtUnit[] = [
     "options": [
      "Northern exports entering southern courts",
      "Tapestry was unknown in Flanders",
-     "Luxury trade flowed only from south to north",
+     "Italian workshops supplying Flemish courts",
      "Italian patrons rejected imports"
     ],
     "answerIndex": 0,
@@ -3323,16 +3326,16 @@ export const SECTION_05_UNITS: ArtUnit[] = [
   "visuals": [
    {
     "kind": "image",
-    "spec": "Tughra calligraphic monogram on an imperial document, CC0 candidate",
+    "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
     "role": "writing as sovereignty",
-    "altDraft": "Sweeping calligraphic monogram above lines of script",
-    "captionDraft": "The tughra turned a sultan's name into an emblem of rule.",
+    "altDraft": "No image is shown for this study. Sweeping calligraphic monogram above lines of script",
+    "captionDraft": "Text-only study: The tughra turned a sultan's name into an emblem of rule.",
     "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
     "imageQuery": "Met Open Access tughra Ottoman calligraphy"
    },
    {
     "kind": "image",
-    "spec": "Iznik tile panel with floral underglaze design, CC0 candidate",
+    "spec": "Iznik tile panel with floral underglaze design",
     "role": "motif across media",
     "altDraft": "Tile panel with blue and red flowers on white ground",
     "captionDraft": "Court designs moved between tile, textile, and manuscript.",
@@ -3341,10 +3344,10 @@ export const SECTION_05_UNITS: ArtUnit[] = [
    },
    {
     "kind": "image",
-    "spec": "Ottoman miniature of a court ceremony or campaign, CC0 candidate",
+    "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
     "role": "painting as dynastic record",
-    "altDraft": "Miniature painting of robed officials in a courtyard",
-    "captionDraft": "Court histories pictured the dynasty for itself.",
+    "altDraft": "No image is shown for this study. Miniature painting of robed officials in a courtyard",
+    "captionDraft": "Text-only study: Court histories pictured the dynasty for itself.",
     "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
     "imageQuery": "Met Open Access Ottoman miniature court ceremony"
    },
@@ -3444,7 +3447,7 @@ export const SECTION_05_UNITS: ArtUnit[] = [
     "question": "The same floral motif appears on tile and silk. Best explanation?",
     "options": [
      "Shared court design drawings circulated across media",
-     "Motifs were imported from Europe only",
+     "Venetian pattern books dictated Ottoman court motifs",
      "Silk weavers worked inside mosques",
      "Tile makers copied finished garments"
     ],
@@ -3478,9 +3481,9 @@ export const SECTION_05_UNITS: ArtUnit[] = [
     "question": "Court production is best described as which of these?",
     "options": [
      "Collective, hierarchical, specialized",
-     "Solitary work by artisans outside any court register",
+     "Independent work by unregistered artisans",
      "Imported finished from Persia",
-     "Free of any imperial direction"
+     "Directed by autonomous merchant guilds"
     ],
     "answerIndex": 0,
     "explanation": "Registers name specialists working under court supervision.",
@@ -3513,8 +3516,8 @@ export const SECTION_05_UNITS: ArtUnit[] = [
     "options": [
      "Trade in, and European imitation of, Ottoman luxury wares",
      "Paintings cannot evidence trade",
-     "Europe had no ceramic production",
-     "Ottoman art was made for export only"
+     "The collapse of European pottery workshops after Ottoman imports",
+     "European buyers controlled production in Ottoman workshops"
     ],
     "answerIndex": 0,
     "explanation": "Ceramics and textiles travelled and were imitated.",
@@ -3529,7 +3532,7 @@ export const SECTION_05_UNITS: ArtUnit[] = [
     "question": "Albums mixing European prints with court painting show:",
     "options": [
      "Selective absorption of foreign images",
-     "Albums made only for European buyers",
+     "Album production aimed at European export",
      "A court sealed against foreign images and techniques",
      "Print replacing miniature painting"
     ],
@@ -4365,16 +4368,16 @@ export const SECTION_05_UNITS: ArtUnit[] = [
   "visuals": [
    {
     "kind": "image",
-    "spec": "Safavid miniature page with text and painted scene, CC0 candidate",
+    "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
     "role": "manuscript teamwork",
-    "altDraft": "Manuscript page with script columns and a painted battle scene",
-    "captionDraft": "Calligrapher, designer, and painters shared one page.",
+    "altDraft": "No image is shown for this study. Manuscript page with script columns and a painted battle scene",
+    "captionDraft": "Text-only study: Calligrapher, designer, and painters shared one page.",
     "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
     "imageQuery": "Met Open Access Safavid miniature Shahnameh page"
    },
    {
     "kind": "image",
-    "spec": "Mughal portrait miniature with decorated border, CC0 candidate",
+    "spec": "Mughal portrait miniature with decorated border",
     "role": "portraiture and rank",
     "altDraft": "Album page portrait within a gold floral border",
     "captionDraft": "Borders and inscriptions are part of the work.",
@@ -4383,10 +4386,10 @@ export const SECTION_05_UNITS: ArtUnit[] = [
    },
    {
     "kind": "image",
-    "spec": "Mughal natural-history study of a bird or animal, CC0 candidate",
+    "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
     "role": "close observation",
-    "altDraft": "Painted bird study on an album page",
-    "captionDraft": "Observation served connoisseurship at court.",
+    "altDraft": "No image is shown for this study. Painted bird study on an album page",
+    "captionDraft": "Text-only study: Observation served connoisseurship at court.",
     "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
     "imageQuery": "Met Open Access Mughal natural history bird miniature"
    },
@@ -4488,7 +4491,7 @@ export const SECTION_05_UNITS: ArtUnit[] = [
      "Ottoman tile workshop patterns",
      "Direct copying of a Roman fresco",
      "European engravings at court",
-     "Chinese porcelain painting alone"
+     "Chinese blue-and-white porcelain"
     ],
     "answerIndex": 2,
     "explanation": "Prints brought such motifs through missions and trade.",
@@ -4519,9 +4522,9 @@ export const SECTION_05_UNITS: ArtUnit[] = [
    {
     "question": "Mughal atelier composition is best described as:",
     "options": [
-     "Persian painters working alone",
+     "Persian painters barring Indian recruits",
      "Persian and Indian painters together",
-     "Indian painters excluding all others",
+     "Indian guilds barring Persian painters",
      "European artists directing production"
     ],
     "answerIndex": 1,
@@ -4553,10 +4556,10 @@ export const SECTION_05_UNITS: ArtUnit[] = [
    {
     "question": "A remounted album page warns the viewer that:",
     "options": [
-     "Borders were never original",
+     "Its borders predate the painting",
      "Its present form may be later",
-     "Inscriptions are always false",
-     "Albums had no owners after making"
+     "Its inscriptions are forgeries",
+     "The first patron retained ownership"
     ],
     "answerIndex": 1,
     "explanation": "Later owners remounted pages and added attributions.",
@@ -5404,16 +5407,16 @@ export const SECTION_05_UNITS: ArtUnit[] = [
   "visuals": [
    {
     "kind": "image",
-    "spec": "Ming literati ink landscape scroll with inscriptions, CC0 candidate",
+    "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
     "role": "brushwork and inscription",
-    "altDraft": "Ink landscape scroll with calligraphy in the upper area",
-    "captionDraft": "Poetry, calligraphy, and painting share one surface.",
+    "altDraft": "No image is shown for this study. Ink landscape scroll with calligraphy in the upper area",
+    "captionDraft": "Text-only study: Poetry, calligraphy, and painting share one surface.",
     "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
     "imageQuery": "Met Open Access Ming literati landscape hanging scroll"
    },
    {
     "kind": "image",
-    "spec": "Jingdezhen blue-and-white porcelain vessel, CC0 candidate",
+    "spec": "Jingdezhen blue-and-white porcelain vessel",
     "role": "kiln production and export",
     "altDraft": "Blue-and-white porcelain vase with floral scroll",
     "captionDraft": "Imperial, domestic, and export wares came from one kiln city.",
@@ -5422,10 +5425,10 @@ export const SECTION_05_UNITS: ArtUnit[] = [
    },
    {
     "kind": "image",
-    "spec": "Woodblock illustrated book page, CC0 candidate",
+    "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
     "role": "print for urban readers",
-    "altDraft": "Book page pairing printed text with a scene illustration",
-    "captionDraft": "Print carried images beyond the scholar elite.",
+    "altDraft": "No image is shown for this study. Book page pairing printed text with a scene illustration",
+    "captionDraft": "Text-only study: Print carried images beyond the scholar elite.",
     "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
     "imageQuery": "Met Open Access Ming woodblock illustrated book page"
    },
@@ -5525,7 +5528,7 @@ export const SECTION_05_UNITS: ArtUnit[] = [
     "question": "A scroll joins poem, calligraphy, and ink landscape. Likely world?",
     "options": [
      "Imperial kiln production control",
-     "Commercial woodblock publishing only",
+     "Commercial woodblock publishing",
      "Literati scholar-amateur culture",
      "Export porcelain workshop design"
     ],
@@ -5543,7 +5546,7 @@ export const SECTION_05_UNITS: ArtUnit[] = [
     "options": [
      "Trade confined to neighbouring Asian ports and markets",
      "Porcelain invented in Europe first",
-     "Court bans on all foreign goods",
+     "Chinese court bans on export porcelain",
      "Chinese wares collected and imitated"
     ],
     "answerIndex": 3,
@@ -5560,7 +5563,7 @@ export const SECTION_05_UNITS: ArtUnit[] = [
     "options": [
      "An imperial kiln regulation text",
      "A European theory translated for Ming painters",
-     "A census of all Ming painters",
+     "A census of painters by province",
      "A critical argument, not neutral map"
     ],
     "answerIndex": 3,
@@ -5575,8 +5578,8 @@ export const SECTION_05_UNITS: ArtUnit[] = [
    {
     "question": "Jingdezhen production is best described as:",
     "options": [
-     "Production only for export markets",
-     "Court painters firing all porcelain",
+     "Kiln production geared chiefly to European orders",
+     "Court painters supervising the firing of vessels",
      "One potter making each vessel",
      "Divided, specialised labour producing at large scale"
     ],
@@ -5595,7 +5598,7 @@ export const SECTION_05_UNITS: ArtUnit[] = [
      "Spread images to urban readers",
      "Avoided pairing image with text",
      "Were restricted to the emperor",
-     "Replaced all scroll painting"
+     "Displaced scrolls at court"
     ],
     "answerIndex": 0,
     "explanation": "Print widened the image audience.",
@@ -5612,7 +5615,7 @@ export const SECTION_05_UNITS: ArtUnit[] = [
      "Court and commercial kilns kept wholly separate models",
      "Models moving between production worlds",
      "Counterfeiting unknown in Ming China",
-     "Literati control of all kilns"
+     "Literati management of imperial kilns"
     ],
     "answerIndex": 1,
     "explanation": "Court, scholar, and market worlds overlapped.",
@@ -6446,7 +6449,7 @@ export const SECTION_05_UNITS: ArtUnit[] = [
   "visuals": [
    {
     "kind": "image",
-    "spec": "Joseon white porcelain vessel, CC0 candidate",
+    "spec": "Joseon white porcelain vessel",
     "role": "restraint as taste",
     "altDraft": "White porcelain jar with minimal decoration",
     "captionDraft": "Quiet form expressed scholar values.",
@@ -6455,16 +6458,16 @@ export const SECTION_05_UNITS: ArtUnit[] = [
    },
    {
     "kind": "image",
-    "spec": "Japanese ink landscape hanging scroll, CC0 candidate",
+    "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
     "role": "ink and empty space",
-    "altDraft": "Ink landscape with abbreviated mountains and empty sky",
-    "captionDraft": "Brush and emptiness carry the image.",
+    "altDraft": "No image is shown for this study. Ink landscape with abbreviated mountains and empty sky",
+    "captionDraft": "Text-only study: Brush and emptiness carry the image.",
     "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
     "imageQuery": "Met Open Access Sesshū ink landscape scroll"
    },
    {
     "kind": "image",
-    "spec": "Gold-ground folding screen with pines or waves, CC0 candidate",
+    "spec": "Gold-ground folding screen with pines or waves",
     "role": "display and power",
     "altDraft": "Folding screen with pine trees on gold ground",
     "captionDraft": "Gold screens turned rooms into displays of authority.",
@@ -6473,10 +6476,10 @@ export const SECTION_05_UNITS: ArtUnit[] = [
    },
    {
     "kind": "image",
-    "spec": "Tea bowl of Korean-derived type used in Japan, CC0 candidate; provenance screen",
+    "spec": "Text-only image study — no image is reproduced on this page. provenance screen Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
     "role": "objects remade by taste",
-    "altDraft": "Rough glazed tea bowl with irregular rim",
-    "captionDraft": "A rice bowl revalued as a tea bowl.",
+    "altDraft": "No image is shown for this study. Rough glazed tea bowl with irregular rim",
+    "captionDraft": "Text-only study: A rice bowl revalued as a tea bowl.",
     "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
     "imageQuery": "Cleveland Museum of Art open access tea bowl Korean Japanese"
    }
@@ -6568,7 +6571,7 @@ export const SECTION_05_UNITS: ArtUnit[] = [
     "question": "A plain white jar signals scholar taste in which court?",
     "options": [
      "Momoyama castle display culture",
-     "Muromachi Zen temple ritual only",
+     "Muromachi Japan under Zen patronage",
      "Joseon Korea under Confucian values",
      "Portuguese trading-post households buying for export"
     ],
@@ -6603,7 +6606,7 @@ export const SECTION_05_UNITS: ArtUnit[] = [
     "options": [
      "Chinese court kilns moving to Japan",
      "Korean potters forcibly relocated to kilns in Kyushu",
-     "Tea masters inventing porcelain alone",
+     "Tea masters developing porcelain in Kyoto workshops",
      "Dutch painters settling in Arita"
     ],
     "answerIndex": 1,
@@ -7475,25 +7478,26 @@ export const SECTION_05_UNITS: ArtUnit[] = [
   "visuals": [
    {
     "kind": "image",
-    "spec": "South Indian temple gateway with carved figures, CC0 or CC BY candidate; site protocol screen",
+    "spec": "Text-only image study — no image is reproduced on this page. site. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
     "role": "temple addressing a city",
-    "altDraft": "Tall temple gateway covered with carved figures",
-    "captionDraft": "Gateways made ritual visible across the city.",
+    "altDraft": "No image is shown for this study. Tall temple gateway covered with carved figures",
+    "captionDraft": "Text-only study: Gateways made ritual visible across the city.",
     "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
     "imageQuery": "Wikimedia Commons Vijayanagara temple gopuram CC BY"
    },
    {
     "kind": "image",
-    "spec": "Ayutthaya brick prang or Buddha image, CC0 or CC BY candidate; sacred-site screen",
+    "spec": "Text-only image study — no image is reproduced on this page. Inspect the work at the holder record linked below. sacred-site screen This is a sacred or ceremonial work: read the holder record for its context and any display or handling sensitivities before describing it in detail.",
     "role": "Buddhist kingship and trade",
-    "altDraft": "Brick temple tower beside a seated Buddha image",
-    "captionDraft": "A trading capital staged Buddhist kingship.",
+    "altDraft": "A weathered sandstone Buddha head with curled hair, long earlobes, and downcast eyes rests on a broken neck.",
+    "captionDraft": "Thailand, Ayutthaya, 14th-15th century, Head of Buddha (1350–1425), sandstone and lacquer. A trading capital staged Buddhist kingship.",
     "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
-    "imageQuery": "Wikimedia Commons Ayutthaya prang CC BY"
+    "imageQuery": "Wikimedia Commons Ayutthaya prang CC BY",
+    "holderUrl": "https://clevelandart.org/art/1946.241"
    },
    {
     "kind": "image",
-    "spec": "Indian chintz cotton textile fragment, CC0 candidate",
+    "spec": "Indian chintz cotton textile fragment",
     "role": "cloth as trade wealth",
     "altDraft": "Cotton cloth with painted floral pattern",
     "captionDraft": "Indian cottons changed dress on three continents.",
@@ -7502,10 +7506,10 @@ export const SECTION_05_UNITS: ArtUnit[] = [
    },
    {
     "kind": "image",
-    "spec": "Songket or ikat textile with metallic thread, CC0 candidate",
+    "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
     "role": "rank made wearable",
-    "altDraft": "Woven cloth with gold patterning on dark ground",
-    "captionDraft": "Gold-thread cloth signalled court status.",
+    "altDraft": "No image is shown for this study. Woven cloth with gold patterning on dark ground",
+    "captionDraft": "Text-only study: Gold-thread cloth signalled court status.",
     "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
     "imageQuery": "Met Open Access songket textile gold thread"
    }
@@ -7597,8 +7601,8 @@ export const SECTION_05_UNITS: ArtUnit[] = [
     "question": "A temple gateway covered in carving mainly addresses:",
     "options": [
      "A city of pilgrims, citizens, and temple processions",
-     "Readers of printed books alone",
-     "Only the king in private audience",
+     "Scholars consulting illustrated texts in a court library",
+     "The king and advisers in private audience",
      "Foreign merchants at the port"
     ],
     "answerIndex": 0,
@@ -7613,10 +7617,10 @@ export const SECTION_05_UNITS: ArtUnit[] = [
    {
     "question": "Indian chintz in Europe and Africa shows:",
     "options": [
-     "Long-distance trade limited to luxury metalwork alone",
+     "Metalwork displacing cotton exports",
      "Asian cloth changing distant dress",
      "Europe inventing cotton printing",
-     "Textiles moving only as tribute"
+     "Cottons circulating chiefly as tribute"
     ],
     "answerIndex": 1,
     "explanation": "Export cottons reshaped design on several continents.",
@@ -7631,7 +7635,7 @@ export const SECTION_05_UNITS: ArtUnit[] = [
     "question": "Survival bias in Ayutthaya studies means:",
     "options": [
      "Little art was made before the city’s destruction",
-     "Only porcelain was ever produced",
+     "Porcelain dominated local production",
      "Destroyed records skew what remains",
      "Temples were built without images"
     ],
@@ -7647,9 +7651,9 @@ export const SECTION_05_UNITS: ArtUnit[] = [
    {
     "question": "Deccan painting is best described as:",
     "options": [
-     "Folk art outside any court setting",
+     "A village tradition of folk painting",
      "A distinct court style of its region",
-     "A copy of Mughal work in all respects",
+     "A provincial branch of Mughal painting",
      "European painting imported unchanged"
     ],
     "answerIndex": 1,
@@ -7664,9 +7668,9 @@ export const SECTION_05_UNITS: ArtUnit[] = [
    {
     "question": "Textiles as treasury means cloth could be:",
     "options": [
-     "Only worn and never exchanged",
+     "Reserved for personal dress",
      "Stored, gifted, taxed, and worn",
-     "Valuable only when made of silk",
+     "Valued by its silk content",
      "Excluded from court ceremony"
     ],
     "answerIndex": 1,
@@ -7682,7 +7686,7 @@ export const SECTION_05_UNITS: ArtUnit[] = [
     "question": "Port cities with several faiths' buildings show:",
     "options": [
      "Trade requiring religious uniformity",
-     "One religion controlling every port",
+     "A single religious authority governing the port network",
      "Plural religious communities sharing urban and port space",
      "Temples separated from markets"
     ],
@@ -8520,39 +8524,43 @@ export const SECTION_05_UNITS: ArtUnit[] = [
   "visuals": [
    {
     "kind": "image",
-    "spec": "Benin brass palace plaque with court figures; contested-provenance and protocol screen before any showing",
+    "spec": "Text-only image study — no image is reproduced on this page. Inspect the work at the holder record linked below. Benin brass palace plaque with court figures; contested-provenance, and do not treat the object as a generic type. Its history of ownership and removal is part of the evidence: check the holder record for provenance before drawing conclusions.",
     "role": "court history in brass",
-    "altDraft": "Brass relief plaque with standing court figures",
-    "captionDraft": "A palace plaque pictured Benin court history; plaques like this were looted from Benin City by British forces in 1897 and dispersed to foreign museums.",
+    "altDraft": "A rectangular copper-alloy palace plaque shows a standing court figure in relief holding a long staff-like object.",
+    "captionDraft": "Nigeria, Benin Kingdom, Ẹdo peoples, members of the Igun Eronmwon (royal brasscasters) guild, Plaque (1500s–1600s), Copper alloy. A palace plaque pictured Benin court history; plaques like this were looted from Benin City by British forces in 1897 and dispersed to foreign museums.",
     "rightsNote": "The plaque is centuries old, so there is no copyright in the work itself; the barriers are contested provenance and protocol, plus any photograph licence. Show only with a verified photograph licence and a caption stating palace origin and the 1897 looting, or describe and link instead.",
-    "imageQuery": "Benin brass palace plaque court figures museum collection"
+    "imageQuery": "Benin brass palace plaque court figures museum collection",
+    "holderUrl": "https://clevelandart.org/art/1953.425"
    },
    {
     "kind": "image",
-    "spec": "Kongo cast copper-alloy crucifix or carved figure in local style, CC0 candidate; sacred-object screen",
+    "spec": "Text-only image study — no image is reproduced on this page. Inspect the work at the holder record linked below. sacred-object screen This is a sacred or ceremonial work: read the holder record for its context and any display or handling sensitivities before describing it in detail. This work comes from an Indigenous community: use the community and maker names in the holder record, and do not treat the object as a generic type.",
     "role": "Christianity in local form",
-    "altDraft": "Cast copper-alloy crucifix with elongated figure",
-    "captionDraft": "Kongo Christianity took local visual form in cast copper-alloy crucifixes and carved figures.",
+    "altDraft": "A tall dark metal crucifix with a small cast Christ figure and a Mary figure on its shaft stands upright.",
+    "captionDraft": "Kongo artist, Crucifix (16th–17th century with later additions), Solid cast brass (Christ), solid cast copper alloy (halo); hollow cast bronze (three end pieces), brass sheet (one end piece), solid cast copper alloy (Mary); forged copper and brass (nails), wood. Kongo Christianity took local visual form in cast copper-alloy crucifixes and carved figures.",
     "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
-    "imageQuery": "Met Open Access Kongo crucifix"
+    "imageQuery": "Met Open Access Kongo crucifix",
+    "holderUrl": "https://www.metmuseum.org/art/collection/search/318324"
    },
    {
     "kind": "image",
-    "spec": "Asante goldweight, CC0 candidate",
+    "spec": "Text-only image study — no image is reproduced on this page. Inspect the work at the holder record linked below.  This work comes from an Indigenous community: use the community and maker names in the holder record, and do not treat the object as a generic type.",
     "role": "gold, proverb, and trade",
-    "altDraft": "Small cast brass weight in figurative form",
-    "captionDraft": "Goldweights joined economy and proverb.",
+    "altDraft": "A small cast copper-alloy goldweight shaped like a plump fish with a triangular tail lies in profile.",
+    "captionDraft": "Africa, West Africa, Ghana, Asante goldsmith, Gold Weight (abrammuo): Fish (1800s), Copper alloy. Goldweights joined economy and proverb.",
     "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
-    "imageQuery": "Met Open Access Asante goldweight"
+    "imageQuery": "Met Open Access Asante goldweight",
+    "holderUrl": "https://clevelandart.org/art/1961.399"
    },
    {
     "kind": "image",
-    "spec": "Ethiopian processional cross or manuscript page, CC0 candidate; sacred-object screen",
+    "spec": "Text-only image study — no image is reproduced on this page. Inspect the work at the holder record linked below. sacred-object screen This is a sacred or ceremonial work: read the holder record for its context and any display or handling sensitivities before describing it in detail.",
     "role": "long Christian tradition",
-    "altDraft": "Openwork metal cross with interlace design",
-    "captionDraft": "Ethiopian church art had its own canon and workshops.",
+    "altDraft": "An openwork copper-alloy processional cross with interlaced circular patterns rises from a short cylindrical shaft.",
+    "captionDraft": "Ethiopian, Processional Cross (13th–early 14th century), Copper alloy. Ethiopian church art had its own canon and workshops.",
     "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
-    "imageQuery": "Met Open Access Ethiopian processional cross"
+    "imageQuery": "Met Open Access Ethiopian processional cross",
+    "holderUrl": "https://www.metmuseum.org/art/collection/search/479577"
    }
   ],
   "cards": [
@@ -8642,7 +8650,7 @@ export const SECTION_05_UNITS: ArtUnit[] = [
     "question": "A Benin plaque in a foreign museum caption should state:",
     "options": [
      "Nothing about how it arrived",
-     "Only the caster’s technique and the plaque’s date",
+     "Its origin in a European foundry",
      "Its palace origin and 1897 removal",
      "That it was a diplomatic gift"
     ],
@@ -8658,8 +8666,8 @@ export const SECTION_05_UNITS: ArtUnit[] = [
    {
     "question": "Portuguese figures on Benin plaques show the court:",
     "options": [
-     "Making art only for export buyers",
-     "Picturing contact on its own terms",
+     "Producing plaques for export to Portugal",
+     "Choosing how to portray foreign visitors",
      "Recording its own defeat in 1897",
      "Copying European painting as a model to imitate"
     ],
@@ -8677,7 +8685,7 @@ export const SECTION_05_UNITS: ArtUnit[] = [
     "options": [
      "European carvers working in Kongo",
      "Christianity adapted by Kongo makers",
-     "Trade without any diplomacy",
+     "Commercial contact preceding diplomacy",
      "Rejection of Christian imagery by Kongo rulers"
     ],
     "answerIndex": 1,
@@ -8709,10 +8717,10 @@ export const SECTION_05_UNITS: ArtUnit[] = [
    {
     "question": "Benin-object transfers since 2022, read as of December 2026, show:",
     "options": [
-     "The same legal limits bind every holding institution",
+     "Identical legal limits at the two London museums",
      "Restitution positions differ by holder",
      "Return requests ended in 2021",
-     "All museums agree on one policy"
+     "Museums favour loans over ownership transfers"
     ],
     "answerIndex": 1,
     "explanation": "The Smithsonian and Horniman transferred ownership in 2022 and the Netherlands returned 119 objects in 2025, while the British Museum still holds over 900 and cites legal limits; positions differ by holder.",
@@ -8726,7 +8734,7 @@ export const SECTION_05_UNITS: ArtUnit[] = [
    {
     "question": "Swahili coral-stone towns with Chinese porcelain show:",
     "options": [
-     "European construction of all mosques",
+     "Portuguese origins of coral mosques",
      "Porcelain made on the coast itself",
      "Isolation from Asian commerce",
      "Indian Ocean trade in local building"
@@ -9521,37 +9529,38 @@ export const SECTION_05_UNITS: ArtUnit[] = [
   "visuals": [
    {
     "kind": "image",
-    "spec": "Feather mosaic with Christian subject, CC0 candidate; sacred and provenance screen",
+    "spec": "Text-only image study — no image is reproduced on this page. Inspect the work at the holder record linked below. sacred and provenance screen This is a sacred or ceremonial work: read the holder record for its context and any display or handling sensitivities before describing it in detail.",
     "role": "technique continuity, new subject",
-    "altDraft": "Feather image of a saint with iridescent surface",
-    "captionDraft": "Pre-conquest technique carried a Christian subject.",
+    "altDraft": "A three-panel featherwork triptych shows standing saints on the wings and dense lines of text in the arched center.",
+    "captionDraft": "Mexican, The Institution of the Eucharist at the Last Supper with St. Peter and St. Paul (mid-16th century), Feathers and colored paper on wood, gilt wood frame. Pre-conquest technique carried a Christian subject.",
     "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
-    "imageQuery": "Met Open Access feather mosaic colonial Mexico"
+    "imageQuery": "Met Open Access feather mosaic colonial Mexico",
+    "holderUrl": "https://www.metmuseum.org/art/collection/search/209279"
    },
    {
     "kind": "image",
-    "spec": "Cusco school painting with gold patterning, CC0 candidate",
+    "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
     "role": "Andean painting",
-    "altDraft": "Religious painting with gold-patterned garments",
-    "captionDraft": "European models, Andean faces, plants, and gold.",
+    "altDraft": "No image is shown for this study. Religious painting with gold-patterned garments",
+    "captionDraft": "Text-only study: European models, Andean faces, plants, and gold.",
     "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
     "imageQuery": "Met Open Access Cusco school painting gold"
    },
    {
     "kind": "image",
-    "spec": "Casta painting panel with family group, CC0 candidate",
+    "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
     "role": "hierarchy pictured",
-    "altDraft": "Painting of parents and child with an inscription label",
-    "captionDraft": "Casta series pictured hierarchy as order.",
+    "altDraft": "No image is shown for this study. Painting of parents and child with an inscription label",
+    "captionDraft": "Text-only study: Casta series pictured hierarchy as order.",
     "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
     "imageQuery": "Met Open Access casta painting family"
    },
    {
     "kind": "image",
-    "spec": "Colonial church facade carving detail, CC0 or CC BY candidate; sacred-site screen",
+    "spec": "Text-only image study — no image is reproduced on this page. sacred-site screen Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
     "role": "Indigenous hands in church stone",
-    "altDraft": "Stone facade carving with dense floral ornament",
-    "captionDraft": "Local carvers built the colonial church.",
+    "altDraft": "No image is shown for this study. Stone facade carving with dense floral ornament",
+    "captionDraft": "Text-only study: Local carvers built the colonial church.",
     "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
     "imageQuery": "Wikimedia Commons colonial church facade carving Mexico CC BY"
    }
@@ -9659,7 +9668,7 @@ export const SECTION_05_UNITS: ArtUnit[] = [
    {
     "question": "Cusco gold patterning and local plants show painters:",
     "options": [
-     "Copying prints without any change",
+     "Reproducing the engravings’ botanical details",
      "Transforming European engraving models",
      "Rejecting foreign compositions in favour of older forms",
      "Working without church patrons"
@@ -9676,9 +9685,9 @@ export const SECTION_05_UNITS: ArtUnit[] = [
    {
     "question": "Casta paintings are evidence beyond their labels because they record:",
     "options": [
-     "Only European families in Spain",
+     "Family life in metropolitan Spain",
      "Laws abolishing racial hierarchy",
-     "Exact ancestry of every sitter",
+     "Verified genealogies of the sitters",
      "Dress, food, work, and city life"
     ],
     "answerIndex": 3,
@@ -9695,7 +9704,7 @@ export const SECTION_05_UNITS: ArtUnit[] = [
     "options": [
      "Church production depending on Indigenous labour and carving skill",
      "Churches built by imported crews",
-     "Friars carving every facade alone",
+     "Friars carving the facades while Indigenous crews quarried stone",
      "Carving traditions ending at conquest"
     ],
     "answerIndex": 0,
@@ -9711,9 +9720,9 @@ export const SECTION_05_UNITS: ArtUnit[] = [
     "question": "Survival of textile traditions is best described as:",
     "options": [
      "Continuity achieved under violence",
-     "Revival only in modern times",
+     "Modern revival after a colonial break",
      "Smooth blending without coercion",
-     "Preservation by colonial policy alone"
+     "Protection through colonial craft laws"
     ],
     "answerIndex": 0,
     "explanation": "Disease, labour, and tribute pressured making.",
@@ -10533,30 +10542,32 @@ export const SECTION_05_UNITS: ArtUnit[] = [
   "visuals": [
    {
     "kind": "image",
-    "spec": "Hawaiian feather cloak or cape, CC0 candidate; chiefly and provenance screen",
+    "spec": "Text-only image study — no image is reproduced on this page. chiefly and provenance screen Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
     "role": "rank in feathers",
-    "altDraft": "Cloak of red and yellow feathers in geometric pattern",
-    "captionDraft": "Thousands of feathers made rank visible.",
+    "altDraft": "No image is shown for this study. Cloak of red and yellow feathers in geometric pattern",
+    "captionDraft": "Text-only study: Thousands of feathers made rank visible.",
     "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
     "imageQuery": "Met Open Access Hawaiian feather cloak"
    },
    {
     "kind": "image",
-    "spec": "Painted barkcloth length, CC0 candidate",
+    "spec": "Text-only image study — no image is reproduced on this page. Inspect the work at the holder record linked below.  This work comes from an Indigenous community: use the community and maker names in the holder record, and do not treat the object as a generic type.",
     "role": "cloth as ceremony",
-    "altDraft": "Large barkcloth with brown geometric patterning",
-    "captionDraft": "Barkcloth wrapped people, gifts, and respect.",
+    "altDraft": "A rectangular barkcloth sheet is patterned with repeating brown geometric star and diamond motifs on a pale ground.",
+    "captionDraft": "Unknown maker, Tapa Cloth (n.d. ), medium not given in API record. Barkcloth wrapped people, gifts, and respect.",
     "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
-    "imageQuery": "Met Open Access barkcloth tapa Samoa"
+    "imageQuery": "Met Open Access barkcloth tapa Samoa",
+    "holderUrl": "https://www.artic.edu/artworks/16249"
    },
    {
     "kind": "image",
-    "spec": "Māori carved house post or panel, CC0 candidate; Indigenous protocol screen, community guidance required",
+    "spec": "Text-only image study — no image is reproduced on this page. Inspect the work at the holder record linked below. Indigenous, community guidance required This work comes from an Indigenous community: use the community and maker names in the holder record, and do not treat the object as a generic type.",
     "role": "ancestors in wood",
-    "altDraft": "Carved wooden post with ancestor figure and spirals",
-    "captionDraft": "A house gathers named ancestors.",
+    "altDraft": "A tall dark wooden house post is carved with stacked stylized faces and figures in deep relief.",
+    "captionDraft": "Māori artist, Amo (house post figure) (ca. 1800), Wood. A house gathers named ancestors.",
     "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
-    "imageQuery": "Met Open Access Māori carved post wharenui"
+    "imageQuery": "Met Open Access Māori carved post wharenui",
+    "holderUrl": "https://www.metmuseum.org/art/collection/search/313697"
    },
    {
     "kind": "diagram",
@@ -10722,7 +10733,7 @@ export const SECTION_05_UNITS: ArtUnit[] = [
     "question": "Objects in foreign museums with thin records require:",
     "options": [
      "Removal of Pacific names and terms",
-     "Display without any context",
+     "Display labels restricted to form and material",
      "Assumed gift status where collection records are thin",
      "Provenance research and community guidance"
     ],
@@ -10739,8 +10750,8 @@ export const SECTION_05_UNITS: ArtUnit[] = [
     "question": "Continuity of carving and weaving through colonization shows:",
     "options": [
      "Pacific practice persisting under pressure",
-     "Makers working only for tourists",
-     "Revival invented by museums alone",
+     "Tourist demand replacing community use",
+     "Museum curators recreating lost techniques",
      "Traditions ending at first European contact"
     ],
     "answerIndex": 0,
@@ -11565,16 +11576,16 @@ export const SECTION_05_UNITS: ArtUnit[] = [
   "visuals": [
    {
     "kind": "image",
-    "spec": "Lutheran altarpiece retained in church use, CC0 candidate",
+    "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
     "role": "middle position on images",
-    "altDraft": "Altarpiece with biblical scene and donor portraits",
-    "captionDraft": "Lutheran churches often kept altarpieces.",
+    "altDraft": "No image is shown for this study. Altarpiece with biblical scene and donor portraits",
+    "captionDraft": "Text-only study: Lutheran churches often kept altarpieces.",
     "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
     "imageQuery": "Met Open Access Cranach altarpiece Lutheran"
    },
    {
     "kind": "image",
-    "spec": "Plain Calvinist church interior painting, CC0 candidate",
+    "spec": "Plain Calvinist church interior painting",
     "role": "reformed interior as subject",
     "altDraft": "Painting of a white church interior with tall windows",
     "captionDraft": "Plain interiors became a painting subject.",
@@ -11583,19 +11594,20 @@ export const SECTION_05_UNITS: ArtUnit[] = [
    },
    {
     "kind": "image",
-    "spec": "Catholic post-Trent altarpiece with emotional devotion, CC0 candidate",
+    "spec": "Text-only image study — no image is reproduced on this page. Inspect the work at the holder record linked below.  This is a sacred or ceremonial work: read the holder record for its context and any display or handling sensitivities before describing it in detail.",
     "role": "clarity and emotional appeal",
-    "altDraft": "Altarpiece with saint gesturing toward heaven",
-    "captionDraft": "Trent demanded clarity that moves devotion.",
+    "altDraft": "A woman in a sweeping red dress holds a nude child on her lap, surrounded by an older man, a woman, and another child.",
+    "captionDraft": "Peter Paul Rubens, The Holy Family with Saints Elizabeth and John the Baptist (c. 1615), Oil on panel. Trent demanded clarity that moves devotion.",
     "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
-    "imageQuery": "Met Open Access Baroque altarpiece saint devotion"
+    "imageQuery": "Met Open Access Baroque altarpiece saint devotion",
+    "holderUrl": "https://www.artic.edu/artworks/27310"
    },
    {
     "kind": "image",
-    "spec": "Polemical woodcut broadsheet, CC0 candidate",
+    "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
     "role": "print as public argument",
-    "altDraft": "Woodcut sheet with caricature figures and text",
-    "captionDraft": "Broadsheets argued in markets and streets.",
+    "altDraft": "No image is shown for this study. Woodcut sheet with caricature figures and text",
+    "captionDraft": "Text-only study: Broadsheets argued in markets and streets.",
     "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
     "imageQuery": "Met Open Access Reformation woodcut broadsheet caricature"
    }
@@ -11686,7 +11698,7 @@ export const SECTION_05_UNITS: ArtUnit[] = [
    {
     "question": "A Lutheran church keeps its altarpiece. This fits which position?",
     "options": [
-     "Every church image counts as idolatry in worship",
+     "Keeping an altarpiece constitutes idolatry",
      "Print replaced church art entirely",
      "Images as teaching aids are allowed",
      "Trent ordered altarpieces kept"
@@ -11703,7 +11715,7 @@ export const SECTION_05_UNITS: ArtUnit[] = [
    {
     "question": "Trent's image decree combined affirmation with:",
     "options": [
-     "Permission for any local custom",
+     "Exemption of local image cults from review",
      "A ban on saint imagery in churches",
      "Destruction of older altarpieces",
      "Removal of abuse and indecency"
@@ -11721,7 +11733,7 @@ export const SECTION_05_UNITS: ArtUnit[] = [
     "question": "Plain white church interiors in Dutch painting show:",
     "options": [
      "Calvinist worship space as subject",
-     "Interiors before any Reformation",
+     "Dutch churches before Luther’s reforms",
      "Churches abandoned after the split",
      "Catholic reform of altarpieces"
     ],
@@ -11738,7 +11750,7 @@ export const SECTION_05_UNITS: ArtUnit[] = [
     "question": "Broadsheet caricatures mattered because they:",
     "options": [
      "Avoided religious controversy entirely",
-     "Were read only by bishops in council",
+     "Circulated chiefly among bishops at church councils",
      "Cost more than altarpiece panels",
      "Argued in public, beyond pulpit and council chamber"
     ],
@@ -11755,9 +11767,9 @@ export const SECTION_05_UNITS: ArtUnit[] = [
     "question": "Neighbouring towns treating altarpieces differently shows:",
     "options": [
      "Local politics decided enforcement",
-     "Theology had no visual consequences",
-     "Councils never ruled on churches",
-     "All reformers agreed on images"
+     "Theology affected sermons but spared images",
+     "Town councils lacked church jurisdiction",
+     "Reformers shared a policy of removal"
     ],
     "answerIndex": 0,
     "explanation": "Rulers and councils shaped outcomes.",
@@ -11771,7 +11783,7 @@ export const SECTION_05_UNITS: ArtUnit[] = [
    {
     "question": "Emblem books joined image and text for:",
     "options": [
-     "Court portrait commissions only",
+     "Ordering portraits for the court",
      "Navigation across the Atlantic",
      "Household reading and instruction",
      "Guild regulation in pottery and print towns"
@@ -12585,7 +12597,7 @@ export const SECTION_05_UNITS: ArtUnit[] = [
   "visuals": [
    {
     "kind": "image",
-    "spec": "Roman Baroque sculpture or chapel with dramatic light, CC0 candidate",
+    "spec": "Roman Baroque sculpture or chapel with dramatic light",
     "role": "movement and light",
     "altDraft": "Marble figure twisting with flowing drapery",
     "captionDraft": "Drama served Catholic renewal in Rome.",
@@ -12594,19 +12606,19 @@ export const SECTION_05_UNITS: ArtUnit[] = [
    },
    {
     "kind": "image",
-    "spec": "Gilded colonial altarpiece from Mexico or Peru, CC0 candidate; sacred screen",
+    "spec": "Text-only image study — no image is reproduced on this page. sacred screen Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
     "role": "colonial Baroque making",
-    "altDraft": "Gilded altarpiece with dense carved ornament",
-    "captionDraft": "Local makers transformed European models.",
+    "altDraft": "No image is shown for this study. Gilded altarpiece with dense carved ornament",
+    "captionDraft": "Text-only study: Local makers transformed European models.",
     "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
     "imageQuery": "Met Open Access gilded altarpiece colonial Latin America"
    },
    {
     "kind": "image",
-    "spec": "Asian carved ivory Christian figure from Goa or Philippines, CC0 candidate; provenance screen",
+    "spec": "Text-only image study — no image is reproduced on this page. provenance screen Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
     "role": "Baroque in Asia",
-    "altDraft": "Small ivory figure of the Virgin with carved drapery",
-    "captionDraft": "Asian carvers made Christian art in ivory.",
+    "altDraft": "No image is shown for this study. Small ivory figure of the Virgin with carved drapery",
+    "captionDraft": "Text-only study: Asian carvers made Christian art in ivory.",
     "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
     "imageQuery": "Met Open Access ivory Virgin Goa Philippines"
    },
@@ -12706,7 +12718,7 @@ export const SECTION_05_UNITS: ArtUnit[] = [
     "question": "A gilded altarpiece in Cusco is best read as:",
     "options": [
      "Art without colonial power relations",
-     "A copy with no local transformation",
+     "An exact replica of a Spanish altarpiece",
      "A finished European export installed",
      "Local making within a global network"
     ],
@@ -12740,8 +12752,8 @@ export const SECTION_05_UNITS: ArtUnit[] = [
     "question": "Engravings after Rubens in distant workshops show:",
     "options": [
      "Prints replacing local makers and workshops entirely",
-     "Compositions unchanged in every place",
-     "Rubens painting in every colony",
+     "Strict fidelity to Rubens’s original compositions",
+     "Rubens directing workshops in Spanish America",
      "Models travelling separately from paintings"
     ],
     "answerIndex": 3,
@@ -12757,7 +12769,7 @@ export const SECTION_05_UNITS: ArtUnit[] = [
     "question": "Versailles palace, garden, and ceremony together staged:",
     "options": [
      "Absolute monarchy as total image",
-     "Trade policy toward Asia alone",
+     "French commercial ambitions in Asia",
      "Republican civic equality in France",
      "Private devotion away from court"
     ],
@@ -12775,7 +12787,7 @@ export const SECTION_05_UNITS: ArtUnit[] = [
     "options": [
      "Ivory carving unknown in Asia",
      "Missions without local converts",
-     "Christian art imported only from Rome",
+     "Roman workshops supplying Goa with finished carvings",
      "Asian carvers making Christian art in mission contexts"
     ],
     "answerIndex": 3,
@@ -13607,7 +13619,7 @@ export const SECTION_05_UNITS: ArtUnit[] = [
   "visuals": [
    {
     "kind": "image",
-    "spec": "Dutch still life with porcelain, carpet, and fruit, CC0 candidate",
+    "spec": "Dutch still life with porcelain, carpet, and fruit",
     "role": "global goods on a table",
     "altDraft": "Still life with blue-and-white bowl, carpet, and fruit",
     "captionDraft": "Trade wealth arranged for a domestic wall.",
@@ -13616,7 +13628,7 @@ export const SECTION_05_UNITS: ArtUnit[] = [
    },
    {
     "kind": "image",
-    "spec": "Dutch landscape with wide sky and water, CC0 candidate",
+    "spec": "Dutch landscape with wide sky and water",
     "role": "local environment as subject",
     "altDraft": "Landscape with large sky over flat water and fields",
     "captionDraft": "Dutch land and sky became saleable subjects.",
@@ -13625,19 +13637,19 @@ export const SECTION_05_UNITS: ArtUnit[] = [
    },
    {
     "kind": "image",
-    "spec": "Civic guard or regent group portrait, CC0 candidate",
+    "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
     "role": "republic pictured",
-    "altDraft": "Group portrait of militia members with banner",
-    "captionDraft": "Civic institutions pictured themselves.",
+    "altDraft": "No image is shown for this study. Group portrait of militia members with banner",
+    "captionDraft": "Text-only study: Civic institutions pictured themselves.",
     "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
     "imageQuery": "Met Open Access Dutch civic guard group portrait"
    },
    {
     "kind": "image",
-    "spec": "Vanitas still life with skull and watch, CC0 candidate",
+    "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
     "role": "luxury and warning",
-    "altDraft": "Still life with skull, watch, and wilting flowers",
-    "captionDraft": "Pleasure displayed and warned against at once.",
+    "altDraft": "No image is shown for this study. Still life with skull, watch, and wilting flowers",
+    "captionDraft": "Text-only study: Pleasure displayed and warned against at once.",
     "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
     "imageQuery": "Met Open Access vanitas still life skull"
    }
@@ -13730,7 +13742,7 @@ export const SECTION_05_UNITS: ArtUnit[] = [
     "options": [
      "Market production for domestic buyers",
      "Court commissions for one palace",
-     "Church altarpiece programmes only",
+     "Parish commissions for altar panels",
      "Painters working mainly on commission for one patron"
     ],
     "answerIndex": 0,
@@ -13781,7 +13793,7 @@ export const SECTION_05_UNITS: ArtUnit[] = [
     "options": [
      "Absence of dealers and auctions",
      "War, plague, economic downturn, and shifts in fashion",
-     "Guaranteed court salaries for all",
+     "Dependence on annual salaries from the royal court",
      "Guild bans on specialization"
     ],
     "answerIndex": 1,
@@ -13798,7 +13810,7 @@ export const SECTION_05_UNITS: ArtUnit[] = [
     "options": [
      "Military conquest of Asia",
      "Absolute monarchy over the republic",
-     "Religious uniformity in all towns",
+     "Unity under a single church",
      "Order and virtue in governance"
     ],
     "answerIndex": 3,
@@ -13813,8 +13825,8 @@ export const SECTION_05_UNITS: ArtUnit[] = [
    {
     "question": "Dutch painting's silence on colonial violence means:",
     "options": [
-     "Trade involved no coercion at all",
-     "Companies traded only within Europe",
+     "Colonial trade rested on voluntary labour agreements",
+     "Dutch trading companies drew their goods from European producers",
      "Still lifes document plantations directly",
      "Imported objects are quieter evidence that still needs reading"
     ],
@@ -14636,7 +14648,7 @@ export const SECTION_05_UNITS: ArtUnit[] = [
   "visuals": [
    {
     "kind": "image",
-    "spec": "Ukiyo-e landscape or actor print, CC0 candidate",
+    "spec": "Ukiyo-e landscape or actor print",
     "role": "city buyers in multiples",
     "altDraft": "Woodblock print of a famous landscape with travellers",
     "captionDraft": "Prints sold to urban collectors sheet by sheet.",
@@ -14645,16 +14657,16 @@ export const SECTION_05_UNITS: ArtUnit[] = [
    },
    {
     "kind": "image",
-    "spec": "Qing court painting with European perspective elements, CC0 candidate",
+    "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
     "role": "Jesuit exchange at court",
-    "altDraft": "Court scene with shaded figures in measured space",
-    "captionDraft": "European technique served Qing imperial subjects.",
+    "altDraft": "No image is shown for this study. Court scene with shaded figures in measured space",
+    "captionDraft": "Text-only study: European technique served Qing imperial subjects.",
     "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
     "imageQuery": "Met Open Access Qing court painting Castiglione"
    },
    {
     "kind": "image",
-    "spec": "Export porcelain with foreign coat of arms or scene, CC0 candidate",
+    "spec": "Export porcelain with foreign coat of arms or scene",
     "role": "made for foreign buyers",
     "altDraft": "Porcelain plate painted with a European coat of arms",
     "captionDraft": "Designs were ordered across oceans.",
@@ -14758,7 +14770,7 @@ export const SECTION_05_UNITS: ArtUnit[] = [
     "options": [
      "Commercial publishing for city buyers",
      "Temple ritual distribution free",
-     "Imperial court commission only",
+     "Commissions for the imperial household",
      "Production aimed chiefly at European export buyers"
     ],
     "answerIndex": 0,
@@ -14774,7 +14786,7 @@ export const SECTION_05_UNITS: ArtUnit[] = [
     "question": "Perspective in a Qing court scene most likely arrived through:",
     "options": [
      "Jesuit painters employed at court",
-     "Canton porcelain decorators alone",
+     "Canton decorators of export porcelain",
      "Japanese woodblock publishers in Edo",
      "Dutch merchants painting at court"
     ],
@@ -14791,7 +14803,7 @@ export const SECTION_05_UNITS: ArtUnit[] = [
     "question": "A coat of arms on Chinese porcelain shows:",
     "options": [
      "Trade without design communication",
-     "Porcelain painted in Europe only",
+     "European workshops adding the arms after import",
      "Qing emperors adopting heraldry",
      "Designs, including heraldry, ordered by foreign buyers"
     ],
@@ -14807,10 +14819,10 @@ export const SECTION_05_UNITS: ArtUnit[] = [
    {
     "question": "Nagasaki restriction still allowed exchange through:",
     "options": [
-     "Direct trade with every European state",
+     "Licensed Portuguese merchants at Dejima",
      "Missionary schools in Edo city",
      "Dutch and Chinese merchants and books",
-     "Open ports across all Japan"
+     "Free entry for Dutch ships at Osaka"
     ],
     "answerIndex": 2,
     "explanation": "Limited contact still carried knowledge.",
@@ -14826,7 +14838,7 @@ export const SECTION_05_UNITS: ArtUnit[] = [
     "options": [
      "Landscape subjects being banned fully",
      "Woodblock carving technique itself",
-     "Paper manufacture in all provinces",
+     "Fibre selection and pulp preparation in provincial paper mills",
      "Permitted subjects, signatures, and publisher practices on prints"
     ],
     "answerIndex": 3,
@@ -15627,16 +15639,16 @@ export const SECTION_05_UNITS: ArtUnit[] = [
   "visuals": [
    {
     "kind": "image",
-    "spec": "Neoclassical history painting with Roman subject, CC0 candidate",
+    "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
     "role": "ranked subject, moral clarity",
-    "altDraft": "Painting of Roman figures in frieze-like arrangement",
-    "captionDraft": "History painting topped the academic hierarchy.",
+    "altDraft": "No image is shown for this study. Painting of Roman figures in frieze-like arrangement",
+    "captionDraft": "Text-only study: History painting topped the academic hierarchy.",
     "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
     "imageQuery": "Met Open Access neoclassical history painting David"
    },
    {
     "kind": "image",
-    "spec": "Academic life drawing or cast study, CC0 candidate",
+    "spec": "Academic life drawing or cast study",
     "role": "training system",
     "altDraft": "Drawing of a plaster cast figure with measured shading",
     "captionDraft": "Academies trained through casts and life models.",
@@ -15653,12 +15665,13 @@ export const SECTION_05_UNITS: ArtUnit[] = [
    },
    {
     "kind": "image",
-    "spec": "Ancient object with contested removal history, CC0 candidate; contested-provenance screen, caption must state removal claims",
+    "spec": "Text-only image study — no image is reproduced on this page. Inspect the work at the holder record linked below. contested-provenance screen, caption must state removal claims Its history of ownership and removal is part of the evidence: check the holder record for provenance before drawing conclusions.",
     "role": "empire supplied objects",
-    "altDraft": "Ancient stone sculpture fragment on a museum mount",
-    "captionDraft": "How an object arrived is part of its history.",
+    "altDraft": "A weathered granite statue of a standing pharaoh in a nemes headdress and long skirt faces forward on a base.",
+    "captionDraft": "Unknown maker, The Female Pharaoh Hatshepsut (ca. 1473–1458 BCE), Granite. How an object arrived is part of its history.",
     "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
-    "imageQuery": "Met Open Access Egyptian antiquity provenance"
+    "imageQuery": "Met Open Access Egyptian antiquity provenance",
+    "holderUrl": "https://www.metmuseum.org/art/collection/search/544849"
    }
   ],
   "cards": [
@@ -15766,7 +15779,7 @@ export const SECTION_05_UNITS: ArtUnit[] = [
     "options": [
      "Neutral storage without interpretation",
      "An argument about art history made through arrangement",
-     "Proof the canon was always fixed",
+     "Evidence that the canon predates curatorial selection",
      "A copy of the artists' own studios"
     ],
     "answerIndex": 1,
@@ -15781,7 +15794,7 @@ export const SECTION_05_UNITS: ArtUnit[] = [
    {
     "question": "Napoleonic art seizures for Paris show museums built partly through:",
     "options": [
-     "Purchase at open auction only",
+     "Competitive bidding at public auctions",
      "Military looting across Europe and Egypt",
      "Excavation and scholarly purchase with owners’ consent",
      "Gifts from conquered governments"
@@ -15817,7 +15830,7 @@ export const SECTION_05_UNITS: ArtUnit[] = [
     "options": [
      "Control of Salon exhibitions",
      "Equal academy membership across European capitals",
-     "No professional careers anywhere",
+     "A ban on accepting paid portrait commissions",
      "Limited access and life-drawing exclusion"
     ],
     "answerIndex": 3,
@@ -15832,7 +15845,7 @@ export const SECTION_05_UNITS: ArtUnit[] = [
    {
     "question": "Provenance publication and co-curation today show:",
     "options": [
-     "All restitution claims settled",
+     "Restitution disputes resolved by publishing inventories",
      "Museums abandoning labels entirely",
      "Canon, ownership, and display being actively contested",
      "Colonial collecting proven consensual"

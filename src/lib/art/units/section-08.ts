@@ -184,19 +184,21 @@ export const SECTION_08_UNITS: ArtUnit[] = [
    },
    {
     "kind": "image",
-    "spec": "HABS measured drawing set for a dwelling, plan and section on one sheet",
+    "spec": "Text-only image study — no image is reproduced on this page. HABS measured drawing set for a dwelling, plan and section on one sheet Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
     "role": "evidence",
-    "altDraft": "HABS measured drawing set for a dwelling, plan and section on one sheet.",
-    "captionDraft": "HABS measured drawing set for a dwelling, plan and section on one sheet Host only if CC0/PD/CC BY candidate verified per item, with licence, attribution, provenance, freedom-of-panorama jurisdiction check, and cultural-protocol screen recorded; otherwise describe and link out.",
+    "altDraft": "No image is shown for this study. HABS measured drawing set for a dwelling, plan and section on one sheet.",
+    "captionDraft": "",
     "imageQuery": "Library of Congress HABS dwelling measured drawing plan section"
    },
    {
     "kind": "image",
-    "spec": "Met Open Access architectural drawing or model photograph showing plan and elevation together",
+    "spec": "Elevation for a Palace Façade, 1770, drawing, Metropolitan Museum of Art: one outside face flattened without perspective. It shows openings, rhythm, and proportion — it does not show the plan, and it cannot show how people move from room to room.",
     "role": "evidence",
     "altDraft": "Met Open Access architectural drawing or model photograph showing plan and elevation together.",
-    "captionDraft": "Met Open Access architectural drawing or model photograph showing plan and elevation together Host only if CC0/PD/CC BY candidate verified per item, with licence, attribution, provenance, freedom-of-panorama jurisdiction check, and cultural-protocol screen recorded; otherwise describe and link out.",
-    "imageQuery": "Met Museum open access architectural drawing elevation"
+    "captionDraft": "Elevation for a Palace Façade (1770), drawing, Metropolitan Museum of Art: openings, rhythm, proportion — not circulation.",
+    "imageQuery": "Met Museum open access architectural drawing elevation",
+    "holderName": "The Metropolitan Museum of Art",
+    "holderUrl": "https://www.metmuseum.org/art/collection/search/341346"
    }
   ],
   "cards": [
@@ -283,7 +285,7 @@ export const SECTION_08_UNITS: ArtUnit[] = [
      "A vertical section through the building",
      "A plan with north arrow and scale bar",
      "An axonometric of the whole exterior",
-     "A flat elevation of the street facade in the period"
+     "A street elevation showing window heights"
     ],
     "answerIndex": 0,
     "explanation": "Only the section cuts vertically, so heights and level changes appear directly.",
@@ -297,9 +299,9 @@ export const SECTION_08_UNITS: ArtUnit[] = [
    {
     "question": "A large central room in a plan most safely suggests what?",
     "options": [
-     "Evidence the building had no roof at all",
-     "Proof that no one slept in the building as a complete account",
-     "Certain proof it was a throne room always",
+     "Evidence that the central space was unroofed",
+     "Proof that the building lacked sleeping quarters",
+     "Definitive identification as a royal throne room",
      "Possible importance, to check against known use"
     ],
     "answerIndex": 3,
@@ -326,10 +328,10 @@ export const SECTION_08_UNITS: ArtUnit[] = [
    {
     "question": "Why label a reconstruction drawing as reconstruction?",
     "options": [
-     "Reconstructions are always drawn in colour",
+     "The label identifies a colour rendering technique",
      "Missing parts are scholarly argument, not fact",
-     "Museums forbid showing incomplete buildings in the examples",
-     "Old buildings were never drawn by anyone"
+     "Museum rules require buildings to appear intact",
+     "Historic floor plans were drawn without scales"
     ],
     "answerIndex": 1,
     "explanation": "The label separates surviving evidence from inferred completion.",
@@ -345,7 +347,7 @@ export const SECTION_08_UNITS: ArtUnit[] = [
     "options": [
      "The rhythm of windows on the facade",
      "The outline of the roof against the sky",
-     "The relative height of the main doorway in the places",
+     "The height of the doorway relative to the windows",
      "Depth, room adjacency, and internal paths"
     ],
     "answerIndex": 3,
@@ -376,14 +378,15 @@ export const SECTION_08_UNITS: ArtUnit[] = [
    }
   ],
   "practice": {
-   "prompt": "Take a schematic plan of a small house or market provided in the lecture. Label entrance, public, private, and service zones; draw two circulation paths; list three things the plan cannot prove.",
+   "prompt": "Use the schematic market-hall plan described in the materials below — no other plan is supplied, and the elevation drawing in the visuals is a different kind of drawing. Sketch the plan to scale from the description, label entrance, public, private, and service zones, draw two circulation paths (a shopper's and a delivery route), and list three things the plan cannot prove. State north and the scale you used on your sketch.",
    "rubric": [
     "Zones labelled with a reason tied to size, position, or openings",
     "Two distinct paths traced without crossing walls",
     "Three limits named, such as height, sound, or time of use",
     "Scale and north arrow checked before any size claim"
    ],
-   "modelAnswer": "Model outline: entrance at street edge, public room first, private rooms behind a threshold, service yard at rear; limits include ceiling height, materials above the cut, and seasonal use."
+   "modelAnswer": "Model outline: entrance at street edge, public room first, private rooms behind a threshold, service yard at rear; limits include ceiling height, materials above the cut, and seasonal use.",
+   "materials": "Schematic plan to sketch (invented for this exercise; dimensions in metres). The hall is a rectangle 24 m east–west by 14 m north–south; north is at the top of your page. Street runs along the south side. A 4 m-wide entrance opening is centred in the south wall. Inside, two rows of market stalls (each stall 3 m × 2 m) run east–west, leaving a central aisle 4 m wide from the entrance to the north wall, and side aisles 2 m wide. A locked storage room 6 m × 4 m occupies the north-west corner, with one door opening into the west side aisle. An office 4 m × 3 m occupies the north-east corner, with a door into the east side aisle and a window in the north wall. Toilets 4 m × 3 m sit against the north wall between storage and office, entered from the central aisle. A service door 2 m wide in the north wall, beside the storage room, opens to a walled service yard behind the hall; the yard has a vehicle gate in its north wall. Windows: high windows in the east and west walls; no windows in the south wall except the entrance. The roof is not shown. Nothing in this description tells you materials, heights, or who owns the stalls — that is part of the exercise."
   },
   "lecture": {
    "shortBeats": [
@@ -415,6 +418,9 @@ export const SECTION_08_UNITS: ArtUnit[] = [
     "Slide: four-panel courtyard house with the section marker highlighted — orient the cut and read line weights before claiming anything about height.",
     "Slide: comparison of basilica, courtyard house, and market hall types — a familiar type offers a hypothesis about use that history must test.",
     "Slide: measured drawing sheet with plan and section together — measured records and reconstructions answer to different standards of proof.",
+    "Slide: Market hall worksheet with a measured rectangle and entrance centreline; say how a single scale governs the entrance, aisle, and stalls",
+    "Slide: Northwest corner plan with storage door, west aisle, and yard gate; say why the route from the yard into storage crosses two doors",
+    "Slide: Palace elevation panel above two hypothetical entrance plans; say why identical façade rhythms can conceal different routes inside",
     "Slide: Original circulation diagram over a schematic market hall plan: entrance, stalls, service yard, restricted sto. Say: A reconstruction drawing is a scholarly argument about missing parts, not surviving fact, and should be labelled with its source and degree of certainty."
    ],
    "deepScript": [
@@ -468,7 +474,7 @@ export const SECTION_08_UNITS: ArtUnit[] = [
     },
     {
      "beat": "Slide: Met Open Access architectural drawing or model photograph showing plan and elevation together. Say: Axonometric projection keeps parallel edges parallel, so a reader can compare lengths in three directions, unlike a perspective view where distant parts shrink.",
-     "narration": "The next step is The four basic views. Axonometric projection keeps parallel edges parallel, so a reader can compare lengths in three directions, unlike a perspective view where distant parts shrink. Keep one term precise: Axonometric — Three-sided drawing with parallel lines kept parallel, so lengths compare. It shows shape, size, doors, and how people move from room to room. Look at the image on screen: HABS measured drawing set for a dwelling, plan and section on one sheet; describe what you actually see before you interpret it. Look at the edges and the back, not only the celebrated front; makers often reveal their priorities where they expect no audience. Notice what this leaves out, and whether the omission is a gap in the evidence or a choice made by the maker. Ask what a sceptic would demand next, and whether the material in this unit can supply it or honestly cannot.",
+     "narration": "The next step is The four basic views. Axonometric projection keeps parallel edges parallel, so a reader can compare lengths in three directions, unlike a perspective view where distant parts shrink. Keep one term precise: Axonometric — Three-sided drawing with parallel lines kept parallel, so lengths compare. It shows three sides at once while keeping parallel lines parallel. Look at the image on screen: HABS measured drawing set for a dwelling, plan and section on one sheet; describe what you actually see before you interpret it. Look at the edges and the back, not only the celebrated front; makers often reveal their priorities where they expect no audience. Notice what this leaves out, and whether the omission is a gap in the evidence or a choice made by the maker. Ask what a sceptic would demand next, and whether the material in this unit can supply it or honestly cannot.",
      "slideTitle": "The four basic views",
      "slideBullets": [
       "Axonometric projection keeps parallel edges parallel, so a reader can compare",
@@ -735,8 +741,60 @@ export const SECTION_08_UNITS: ArtUnit[] = [
      ]
     },
     {
+     "beat": "Slide: Market hall worksheet with a measured rectangle and entrance centreline; say how a single scale governs the entrance, aisle, and stalls",
+     "narration": "Choose a scale of one to two hundred for the invented market hall. At that scale, one centimetre on paper stands for two metres in the hall. With north at the top, draw a rectangle twelve centimetres across and seven centimetres deep. The street runs along the bottom edge. To place the entrance, find the midpoint of that edge, six centimetres from either corner. Measure one centimetre each way from the midpoint and leave that stretch open. You should have five centimetres of wall on either side. Carry the two ends of the opening north as light guides for the central aisle. Then try fitting a stall against one guide. Its three metres by two metres become one and a half centimetres by one centimetre. If your stall spans the full width of the central aisle in either direction, you've caught a scale error before repeating it along both rows.",
+     "slideTitle": "Fitting the Market to Paper",
+     "slideBullets": [
+      "Each centimetre represents two metres at the chosen scale.",
+      "The centred entrance leaves equal lengths of wall facing the street.",
+      "Both dimensions of a stall should fall short of the aisle width."
+     ],
+     "sourceRefs": [
+      {
+       "source": "ching-2015",
+       "locator": "Scale, orientation, and conventions"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Northwest corner plan with storage door, west aisle, and yard gate; say why the route from the yard into storage crosses two doors",
+     "narration": "How many doors separate a delivery in the service yard from the goods in locked storage? The word beside makes it tempting to answer one. The service door sits beside the storage room, so you might draw an arrow straight through it into storage. Try tracing the last part of that journey backwards. The only door out of storage takes you into the west side aisle. From there, your line has to reach the service door in the north wall before it can enter the yard. That makes two doors, even if the distance between them is short. The vehicle gate adds a third threshold if you extend the route beyond the yard. The distinction matters for shoppers too. A shopper who reaches the west aisle could get as far as the storage door. The lock controls entry to the room, while the aisle itself may carry both shoppers and deliveries.",
+     "slideTitle": "Two Doors to Storage",
+     "slideBullets": [
+      "The storage room opens directly onto the western side aisle.",
+      "Deliveries must pass through the hall before entering locked storage.",
+      "Shoppers and deliveries could share an aisle outside the restricted room."
+     ],
+     "sourceRefs": [
+      {
+       "source": "ching-2015",
+       "locator": "Inferring use and movement"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Palace elevation panel above two hypothetical entrance plans; say why identical façade rhythms can conceal different routes inside",
+     "narration": "What would it take to prove that a palace has a straight route from its entrance to a central room? The Metropolitan Museum of Art's Elevation for a Palace Façade, from seventeen seventy, gives you a way to explore why that claim is so tempting. Imagine two possible plans behind the same palace front. For this experiment, suppose the middle opening is a doorway. In the first plan, a second doorway directly behind it leads into the central room. In the second, a continuous wall runs across that spot, and you have to turn and pass through a side room. You could measure every interval between openings on the façade and still get identical results for both arrangements. Even perfect symmetry outside would leave the choice open. To decide between them, you need a plan of that palace showing whether the interior wall breaks on the line of the entrance. A measured dwelling plan could illustrate the difference, but it belongs to another building.",
+     "slideTitle": "Behind the Palace Façade",
+     "slideBullets": [
+      "Two possible interior arrangements can share exactly the same exterior openings.",
+      "An uninterrupted inner wall would force visitors to change direction.",
+      "A plan of the palace could establish whether its doorways align."
+     ],
+     "sourceRefs": [
+      {
+       "source": "ching-2015",
+       "locator": "The four basic views"
+      },
+      {
+       "source": "ching-2015",
+       "locator": "Inferring use and movement"
+      }
+     ]
+    },
+    {
      "beat": "Slide: Original circulation diagram over a schematic market hall plan: entrance, stalls, service yard, restricted sto. Say: A reconstruction drawing is a scholarly argument about missing parts, not surviving fact, and should be labelled with its source and degree of certainty.",
-     "narration": "Bring the threads together before you practise. An axonometric drawing shows three sides at once while keeping parallel lines parallel, so sizes stay comparable. Start any drawing by finding north, scale, and the cut line. Then trace one person's path: where do they enter, what do they pass, where can they not go? Next, rank spaces by size, height, and position. Large, central, or raised rooms usually matter more, but check that guess against use. Your practice task is this: take a schematic plan of a small house or market provided in the lecture. Label entrance, public, private, and service zones; draw two circulation paths; list three things the plan cannot prove. Judge the attempt against these tests: zones labelled with a reason tied to size, position, or openings; two distinct paths traced without crossing walls; three limits named, such as height, sound, or time of use. Finish by stating, in one sentence, what evidence would change your judgement; that sentence is the difference between an opinion and an argument.",
+     "narration": "Bring the threads together before you practise. An axonometric drawing shows three sides at once while keeping parallel lines parallel, so sizes stay comparable. Start any drawing by finding north, scale, and the cut line. Then trace one person's path: where do they enter, what do they pass, where can they not go? Next, rank spaces by size, height, and position. Large, central, or raised rooms usually matter more, but check that guess against use. Your practice task is this: use the schematic market-hall plan described in the practice materials. Label entrance, public, private, and service zones; draw two circulation paths; list three things the plan cannot prove. Judge the attempt against these tests: zones labelled with a reason tied to size, position, or openings; two distinct paths traced without crossing walls; three limits named, such as height, sound, or time of use. Finish by stating, in one sentence, what evidence would change your judgement; that sentence is the difference between an opinion and an argument.",
      "slideTitle": "Practice and judgement",
      "slideBullets": [
       "Take a schematic plan of a small house or market provided",
@@ -802,7 +860,7 @@ export const SECTION_08_UNITS: ArtUnit[] = [
     },
     {
      "beat": "Slide: Scale, orientation, and conventions diagram. Say: A scale bar or stated ratio converts page distance to building distance; without it, a drawing supports claims about proportion and adjacency, not absolute size.",
-     "narration": "Next, Scale, orientation, and conventions. A scale bar or stated ratio converts page distance to building distance; without it, a drawing supports claims about proportion and adjacency, not absolute size. North arrows, cut lines, and section markers locate each view in the whole building; ignoring them is the commonest cause of reading a section backwards. Keep one term precise: Elevation — Flat view of one outside face without perspective shrinking. It shows shape, size, doors, and how people move from room to room. Look for the boundary case, the example that nearly breaks the rule, because that is where the rule shows what it really covers. One more check to keep in mind: Relative sizes remain readable; absolute size does not.",
+     "narration": "Next, Scale, orientation, and conventions. A scale bar or stated ratio converts page distance to building distance; without it, a drawing supports claims about proportion and adjacency, not absolute size. North arrows, cut lines, and section markers locate each view in the whole building; ignoring them is the commonest cause of reading a section backwards. Keep one term precise: Elevation — Flat view of one outside face without perspective shrinking. It shows openings, rhythm, and proportion, but not internal room-to-room movement. Look for the boundary case, the example that nearly breaks the rule, because that is where the rule shows what it really covers. One more check to keep in mind: Relative sizes remain readable; absolute size does not.",
      "slideTitle": "Scale, orientation, and conventions",
      "slideBullets": [
       "A scale bar or stated ratio converts page distance to building",
@@ -850,7 +908,7 @@ export const SECTION_08_UNITS: ArtUnit[] = [
     },
     {
      "beat": "Slide: practice prompt. Say: apply the unit method to one example and state what evidence would change your judgement.",
-     "narration": "Close with practice, not with summary alone. Your task: take a schematic plan of a small house or market provided in the lecture. Label entrance, public, private, and service zones; draw two circulation paths; list three things the plan cannot prove. Check yourself against this standard: zones labelled with a reason tied to size, position, or openings; two distinct paths traced without crossing walls. One last check to keep in mind: Cut elements are drawn heaviest; visible edges are lighter and hidden parts dashed. If you can explain the unit to a friend in plain words, and say what evidence would change your mind, the short version has done its job.",
+     "narration": "Close with practice, not with summary alone. Your task: use the schematic market-hall plan described in the practice materials. Label entrance, public, private, and service zones; draw two circulation paths; list three things the plan cannot prove. Check yourself against this standard: zones labelled with a reason tied to size, position, or openings; two distinct paths traced without crossing walls. One last check to keep in mind: Cut elements are drawn heaviest; visible edges are lighter and hidden parts dashed. If you can explain the unit to a friend in plain words, and say what evidence would change your mind, the short version has done its job.",
      "slideTitle": "Practice and judgement",
      "slideBullets": [
       "Take a schematic plan of a small house or market provided",
@@ -1136,18 +1194,18 @@ export const SECTION_08_UNITS: ArtUnit[] = [
    },
    {
     "kind": "image",
-    "spec": "Historic photograph of adobe or earth dwellings with replastered walls",
+    "spec": "Text-only image study — no image is reproduced on this page. Historic photograph of adobe or earth dwellings with replastered walls Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
     "role": "evidence",
-    "altDraft": "Historic photograph of adobe or earth dwellings with replastered walls.",
-    "captionDraft": "Historic photograph of adobe or earth dwellings with replastered walls Host only if CC0/PD/CC BY candidate verified per item, with licence, attribution, provenance, freedom-of-panorama jurisdiction check, and cultural-protocol screen recorded; otherwise describe and link out.",
+    "altDraft": "No image is shown for this study. Historic photograph of adobe or earth dwellings with replastered walls.",
+    "captionDraft": "",
     "imageQuery": "Library of Congress adobe dwelling photograph public domain"
    },
    {
     "kind": "image",
-    "spec": "Met Open Access photograph or screen element from a Pacific house",
+    "spec": "Text-only image study — no image is reproduced on this page. Met Open Access photograph or screen element from a Pacific house Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
     "role": "evidence",
-    "altDraft": "Met Open Access photograph or screen element from a Pacific house.",
-    "captionDraft": "Met Open Access photograph or screen element from a Pacific house Host only if CC0/PD/CC BY candidate verified per item, with licence, attribution, provenance, freedom-of-panorama jurisdiction check, and cultural-protocol screen recorded; otherwise describe and link out.",
+    "altDraft": "No image is shown for this study. Met Open Access photograph or screen element from a Pacific house.",
+    "captionDraft": "",
     "imageQuery": "Met Museum open access Samoa fale screen"
    }
   ],
@@ -1234,8 +1292,8 @@ export const SECTION_08_UNITS: ArtUnit[] = [
     "options": [
      "More durable, but hotter and noisier inside",
      "Identical in heat, sound, and lifespan",
-     "Less durable, but cooler in every season",
-     "Useful only where no rain ever falls"
+     "Shorter-lived, but cooler in direct sunlight",
+     "Quieter indoors during heavy rainfall"
     ],
     "answerIndex": 0,
     "explanation": "Imported material trades one performance profile for another.",
@@ -1250,9 +1308,9 @@ export const SECTION_08_UNITS: ArtUnit[] = [
     "question": "Vernacular building is best defined by which feature?",
     "options": [
      "Local builders refining forms over generations",
-     "Use of one material in every climate zone",
-     "Absence of any skill or deliberate design",
-     "Refusal to borrow ideas from neighbours in the cases considered"
+     "Preference for timber across contrasting climates",
+     "Unskilled construction guided by chance",
+     "Rejection of building methods from nearby regions"
     ],
     "answerIndex": 0,
     "explanation": "It is skilled, adaptive, and often hybrid.",
@@ -1268,7 +1326,7 @@ export const SECTION_08_UNITS: ArtUnit[] = [
     "options": [
      "Keeping rainwater stored inside walls",
      "Making the roof able to carry snow",
-     "Reflecting all sunlight back to the sky",
+     "Increasing solar reflection through wall thickness",
      "Delaying heat flow into the interior"
     ],
     "answerIndex": 3,
@@ -1300,10 +1358,10 @@ export const SECTION_08_UNITS: ArtUnit[] = [
    {
     "question": "Reading a dwelling plan as a social diagram means checking what?",
     "options": [
-     "Only the age of the oldest roof timber",
+     "When the oldest roof timber was felled",
      "Who may enter which rooms, in what order",
-     "Only the colour chosen for exterior walls",
-     "Only the distance to the nearest city"
+     "Which pigments coloured the exterior plaster",
+     "How far the dwelling lies from the nearest city"
     ],
     "answerIndex": 1,
     "explanation": "Thresholds and room order encode social relations.",
@@ -1372,6 +1430,9 @@ export const SECTION_08_UNITS: ArtUnit[] = [
     "Slide: courtyard compound, longhouse and fale post grid plans at one scale — asking where shared space sits shows three different household arrangements",
     "Slide: courtyard plan annotated with shade arrows and shared-work areas — one feature can carry both a climate cause and a social one",
     "Slide: raised-house section beside a checklist of evidence — regional references can support a pattern but not one household's choice",
+    "Slide: Repair timeline comparing earth plaster, timber framing, and infill; say how different parts of a dwelling can have different ages",
+    "Slide: Paired sections of a tropical raised floor and Arctic sleeping platform; say where moving air and trapped air serve different purposes",
+    "Slide: Two hypothetical longhouse plans comparing grouped and dispersed grain stores; say why storage location alone cannot establish who shares food",
     "Slide: Original schematic plans, not traced: courtyard compound, longhouse, and fale post grid compared at same graph. Say: Vernacular traditions borrow across regions through trade and migration; a form that looks local may combine imported joinery, plan, or ornament with local material."
    ],
    "deepScript": [
@@ -1692,6 +1753,66 @@ export const SECTION_08_UNITS: ArtUnit[] = [
       {
        "source": "oliver-1997",
        "locator": "discussion of vernacular building, climate and materials"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Repair timeline comparing earth plaster, timber framing, and infill; say how different parts of a dwelling can have different ages",
+     "narration": "A freshly plastered wall can make a house look new. How much of the house would you actually be dating? Consider the historic photograph of earth dwellings with renewed plaster. You have evidence of work on the surface, and there's a practical reason to renew it. Driving rain threatens the earth underneath. The same surface could cover bricks that have lasted through several rounds of plastering. A timber frame raises a related puzzle. Suppose a family replaces all the infill between the timbers. You could walk around the dwelling and encounter newly made walls on every side while the original frame still carries the roof. Ask the builders three separate questions. When did they put up the frame? When did they replace the infill? Which parts do they expect to renew together next time? Each answer gives a different piece of the dwelling's history.",
+     "slideTitle": "How Old Is the Wall?",
+     "slideBullets": [
+      "Renewed plaster can conceal several earlier cycles of earth wall maintenance.",
+      "Replacement infill can surround a much older timber frame.",
+      "Builders can distinguish the original construction from successive rounds of repair."
+     ],
+     "sourceRefs": [
+      {
+       "source": "oliver-1997",
+       "locator": "Materials set the possible"
+      },
+      {
+       "source": "ingersoll-2018",
+       "locator": "discussion of change, not timelessness"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Paired sections of a tropical raised floor and Arctic sleeping platform; say where moving air and trapped air serve different purposes",
+     "narration": "Two households raise the place where they sleep. Would you draw the same air arrows for both? In a humid tropical house, trace a breeze under the floor from one open side to the other. In an Arctic dwelling, trace the cold air entering through the tunnel and mark where it can collect below the sleeping platform. Then move your pencil into the snow or sod around the living space. Here the air that matters for insulation is held still. Suppose someone explains the warmth of the raised platform by saying that snow traps air. That explains why the surrounding material helps insulate the dwelling, but it leaves out the difference in level. Imagine lowering the sleeping place to the level of the tunnel while leaving the snow in place. The insulation would remain, yet sleepers would lose the advantage of being above the cold air collected there.",
+     "slideTitle": "Where the Air Comes to Rest",
+     "slideBullets": [
+      "A raised tropical floor allows breezes to pass beneath living spaces.",
+      "Still air within snow or sod helps insulate Arctic dwellings.",
+      "Platform height keeps sleepers above cold air collecting in the entrance tunnel."
+     ],
+     "sourceRefs": [
+      {
+       "source": "rapoport-1969",
+       "locator": "Climate as a design force"
+      },
+      {
+       "source": "nabokov-easton-1989",
+       "locator": "discussion of climate as a design force"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Two hypothetical longhouse plans comparing grouped and dispersed grain stores; say why storage location alone cannot establish who shares food",
+     "narration": "Who shares the grain in a longhouse? Answering that question takes more than counting how many families live under one roof. Imagine two longhouses in Southeast Asia with the same arrangement of family spaces. In one, each family keeps grain beside its own sleeping area. In the other, all the grain sits together in a space everyone can reach. The second arrangement makes a shared supply seem likely. Yet families could keep separate stores in a common place, just as they could share grain kept in several places. Ask household members who can take grain from each store and whose cooking it supplies. Their answers might also change how you read a position at one end of the building. If that end holds grain for everyone, you have a reason to investigate access for collective work before assigning high status to whoever sleeps nearby.",
+     "slideTitle": "Who Shares the Grain?",
+     "slideBullets": [
+      "Separate family supplies could occupy a single shared storage space.",
+      "Household accounts can establish who draws grain from each store.",
+      "Collective work offers another explanation for the importance of a longhouse end."
+     ],
+     "sourceRefs": [
+      {
+       "source": "waterson-1990",
+       "locator": "discussion of household and social structure"
+      },
+      {
+       "source": "oliver-2003",
+       "locator": "Household and social structure"
       }
      ]
     },
@@ -2096,18 +2217,18 @@ export const SECTION_08_UNITS: ArtUnit[] = [
    },
    {
     "kind": "image",
-    "spec": "Excavated street and drains at an Indus site, archival photograph",
+    "spec": "Text-only image study — no image is reproduced on this page. Excavated street and drains at an Indus site, archival photograph Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
     "role": "evidence",
-    "altDraft": "Excavated street and drains at an Indus site, archival photograph.",
-    "captionDraft": "Excavated street and drains at an Indus site, archival photograph Host only if CC0/PD/CC BY candidate verified per item, with licence, attribution, provenance, freedom-of-panorama jurisdiction check, and cultural-protocol screen recorded; otherwise describe and link out.",
+    "altDraft": "No image is shown for this study. Excavated street and drains at an Indus site, archival photograph.",
+    "captionDraft": "",
     "imageQuery": "Met Museum open access Indus Mohenjo-daro photograph"
    },
    {
     "kind": "image",
-    "spec": "Egyptian workers' village houses or temple court, archival photograph",
+    "spec": "Text-only image study — no image is reproduced on this page. Egyptian workers' village houses or temple court, archival photograph Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
     "role": "evidence",
-    "altDraft": "Egyptian workers' village houses or temple court, archival photograph.",
-    "captionDraft": "Egyptian workers' village houses or temple court, archival photograph Host only if CC0/PD/CC BY candidate verified per item, with licence, attribution, provenance, freedom-of-panorama jurisdiction check, and cultural-protocol screen recorded; otherwise describe and link out.",
+    "altDraft": "No image is shown for this study. Egyptian workers' village houses or temple court, archival photograph.",
+    "captionDraft": "",
     "imageQuery": "Library of Congress Egypt temple workers village photograph"
    }
   ],
@@ -2209,9 +2330,9 @@ export const SECTION_08_UNITS: ArtUnit[] = [
    {
     "question": "Why do monuments dominate accounts of early cities?",
     "options": [
-     "Early cities contained no ordinary houses in the places",
+     "Monuments outnumbered ordinary dwellings",
      "Excavators refuse to record small finds",
-     "Houses were built only after temples fell",
+     "Domestic building began after temples declined",
      "Stone survives better than mud and timber"
     ],
     "answerIndex": 3,
@@ -2221,7 +2342,7 @@ export const SECTION_08_UNITS: ArtUnit[] = [
    {
     "question": "Mohenjo-daro's wells and covered drains best demonstrate what?",
     "options": [
-     "A city with no organised government",
+     "Households planning drainage independently",
      "A ban on bathing inside private houses",
      "Buildings made entirely of carved stone",
      "Coordinated municipal water provision"
@@ -2241,7 +2362,7 @@ export const SECTION_08_UNITS: ArtUnit[] = [
      "A defensive retreat toward the river",
      "A market route between storage rooms",
      "Increasing restriction toward the sanctuary",
-     "Equal public access to every chamber in the examples"
+     "Wider public access toward the inner shrine"
     ],
     "answerIndex": 2,
     "explanation": "Courts give way to darker, restricted inner rooms.",
@@ -2256,7 +2377,7 @@ export const SECTION_08_UNITS: ArtUnit[] = [
     "question": "The Great Bath's exact function is best described how?",
     "options": [
      "Proposed as ritual, still debated by scholars",
-     "Documented in inscriptions we can read fully in the period",
+     "Established by deciphered Indus inscriptions",
      "Known to be a grain storage silo structure",
      "Proven to be a royal swimming pool complex"
     ],
@@ -2274,7 +2395,7 @@ export const SECTION_08_UNITS: ArtUnit[] = [
     "options": [
      "Organised labour mobilised at large scale",
      "Imported stone cut by foreign masons",
-     "Nomadic camps with no fixed settlement",
+     "Rapid relocation of seasonal encampments",
      "Concrete poured with steel reinforcement"
     ],
     "answerIndex": 0,
@@ -2288,7 +2409,7 @@ export const SECTION_08_UNITS: ArtUnit[] = [
    }
   ],
   "practice": {
-   "prompt": "Compare two early settlements from different regions using schematic plans. For each, identify water system, food storage, sacred space, ordinary housing, and one missing-evidence problem.",
+   "prompt": "Compare two early settlements from different regions using schematic plans. For each, identify water system, food storage, sacred space, ordinary housing, and one missing-evidence problem. Inspect the specific work you write about through a linked holder record in this unit's image studies or a museum collection page, and name its maker, title, date, medium, and holder in your answer; if no linked record fits your choice, say so and state how you found the work you used.",
    "rubric": [
     "Both regions covered, not two sites from one region",
     "Water and storage identified, not only sacred form",
@@ -2327,6 +2448,10 @@ export const SECTION_08_UNITS: ArtUnit[] = [
     "Slide: inward courtyard house, Indus well-and-drain section and rows of workers' houses — ordinary housing raises questions monuments cannot answer",
     "Slide: Indus bath precinct plan with the stepped tank marked — the construction is observed while its use remains an interpretation",
     "Slide: excavated Indus street and drains beside a list of sources — testing city-wide water management requires evidence repeated across houses and streets",
+    "Slide: Paired plans and sections of a rammed-earth enclosure and raised platform; say the extent of compacted earth helps distinguish a wall from a platform.",
+    "Slide: Table comparing Egyptian temple stores with Mesopotamian temple and palace storage; say grain accounts alone cannot identify the institution managing redistribution.",
+    "Slide: Monte Alban plaza plan with alternating shading for buildings and open ground; say the plaza edges establish gathering space while market use requires further evidence.",
+    "Slide: Mesopotamian house and Egyptian temple plans with privacy boundaries marked; say a court can fall on either side of a restriction on access.",
     "Slide: Original schematic section of Indus house well, bathing area, and covered street drain with water flow arrows. Say: Reconstruction of early cities combines excavation, texts where they exist, and analogy; each source type has different reliability for form and use."
    ],
    "deepScript": [
@@ -2647,6 +2772,86 @@ export const SECTION_08_UNITS: ArtUnit[] = [
       {
        "source": "kenoyer-1998",
        "locator": "discussion of early cities and sacred architecture"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Paired plans and sections of a rammed-earth enclosure and raised platform; say the extent of compacted earth helps distinguish a wall from a platform.",
+     "narration": "Suppose an excavation in early China uncovers a stretch of compacted earth. You have to decide whether to reconstruct a settlement wall or a platform like those at Anyang. Either reading accounts for the labour of ramming earth in layers. What would you want to uncover next? Follow the construction outwards in plan to see whether it continues around the settlement. Then take a section across it to see whether the compacted earth extends across a broad raised surface. An enclosing line would favour the wall, while a broad raised mass would favour the platform. The argument for organised labour survives either reconstruction. The argument for defence depends on finding the enclosure. Even then, its shape tells you little about who directed the work.",
+     "slideTitle": "Wall or Platform at Anyang?",
+     "slideBullets": [
+      "Compacted earth occurs in both settlement walls and raised platforms.",
+      "An enclosing line supports a defensive reading of the construction.",
+      "Either reconstruction requires an explanation of how labour was organised."
+     ],
+     "sourceRefs": [
+      {
+       "source": "steinhardt-2019",
+       "locator": "Water, food, and administration"
+      },
+      {
+       "source": "steinhardt-2019",
+       "locator": "discussion of early cities and sacred architecture"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Table comparing Egyptian temple stores with Mesopotamian temple and palace storage; say grain accounts alone cannot identify the institution managing redistribution.",
+     "narration": "Imagine finding a grain store in a large Mesopotamian complex and labelling the whole place a temple. Why might that label survive a comparison with Egypt? Egyptian temple estates did manage grain, and the comparison gives you a plausible reason for storage near sacred buildings. But a Mesopotamian palace could also receive and redistribute supplies. Even evidence of accounting would fit both readings. To choose between them, you would want evidence tying the accounts to one institution, perhaps a text identifying who managed the stores. Without that link, you can still make a strong comparison. In Egypt you can connect grain to an estate that also managed land and labour. In Mesopotamia you can explain how storage and accounting supported redistribution while leaving the institution open.",
+     "slideTitle": "Who Managed the Grain?",
+     "slideBullets": [
+      "Egyptian temple estates combined grain storage with land management.",
+      "Mesopotamian temples and palaces both participated in the redistribution of supplies.",
+      "A text identifying the store managers could distinguish competing interpretations."
+     ],
+     "sourceRefs": [
+      {
+       "source": "kemp-2006",
+       "locator": "Water, food, and administration"
+      },
+      {
+       "source": "ingersoll-2018",
+       "locator": "discussion of water, food, and administration"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Monte Alban plaza plan with alternating shading for buildings and open ground; say the plaza edges establish gathering space while market use requires further evidence.",
+     "narration": "A curious thing happens if you shade the residences and pyramids on a plan of Monte Alban and leave the plaza white. The place where people gathered looks like the part of the hilltop nobody used. Reverse the shading and follow the edges of the plaza. Which buildings help give the gathering space its shape? Where does it meet residential space? Those edges make a case for including the plaza in the architecture of the centre. They also invite a tempting leap. If people could gather there for public ceremony, couldn't they gather there for a market? They could, but room for trading is weak evidence that trading took place. You would need evidence of market activity tied to this particular plaza.",
+     "slideTitle": "The White Space at Monte Alban",
+     "slideBullets": [
+      "Shading buildings alone can obscure the importance of open ground.",
+      "Plaza edges connect ceremonial gathering space with the surrounding buildings.",
+      "A market interpretation requires evidence of trade at that plaza."
+     ],
+     "sourceRefs": [
+      {
+       "source": "coe-houston-2015",
+       "locator": "Sacred form in each region"
+      },
+      {
+       "source": "coe-houston-2015",
+       "locator": "Evidence and its limits"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Mesopotamian house and Egyptian temple plans with privacy boundaries marked; say a court can fall on either side of a restriction on access.",
+     "narration": "You might expect a court to tell you how public a building was. Try that reading twice, once in a Mesopotamian house and once in an Egyptian temple. In the house, imagine standing in the narrow street. A blank wall limits what you can see of the rooms facing the court. Once inside that court, you are already within the private world of the household. In the temple, someone standing in a public court could still be outside the restricted part of the building. Mark the boundary of privacy or restricted access in each case. It falls on the street side of the domestic court and farther inward along the temple axis. The same open form can sit on either side of a boundary.",
+     "slideTitle": "Which Side of the Court?",
+     "slideBullets": [
+      "Mesopotamian street walls shielded inward-facing household rooms from public view.",
+      "Egyptian temple courts could remain accessible outside the restricted sanctuary.",
+      "The position of each boundary changes how we understand the court."
+     ],
+     "sourceRefs": [
+      {
+       "source": "oliver-1997",
+       "locator": "discussion of the non-monumental city"
+      },
+      {
+       "source": "kemp-2006",
+       "locator": "Sacred form in each region"
       }
      ]
     },
@@ -3054,18 +3259,18 @@ export const SECTION_08_UNITS: ArtUnit[] = [
    },
    {
     "kind": "image",
-    "spec": "Roman bath or aqueduct archival photograph, public domain candidate",
+    "spec": "Men on Horse by Roman Aqueduct, albumen silver print: a nineteenth-century photograph of riders before a Roman aqueduct — the afterlife here is photographic, a ruin re-framed for modern viewers, not an ancient object.",
     "role": "evidence",
-    "altDraft": "Roman bath or aqueduct archival photograph, public domain candidate.",
-    "captionDraft": "Roman bath or aqueduct archival photograph, public domain candidate Host only if CC0/PD/CC BY candidate verified per item, with licence, attribution, provenance, freedom-of-panorama jurisdiction check, and cultural-protocol screen recorded; otherwise describe and link out.",
+    "altDraft": "Roman bath or aqueduct archival photograph.",
+    "captionDraft": "Men on Horse by Roman Aqueduct, albumen silver print: ruin, riders, and photographic afterlife.",
     "imageQuery": "Library of Congress Roman aqueduct bath photograph"
    },
    {
     "kind": "image",
-    "spec": "Met Open Access classical architectural fragment or model",
+    "spec": "Marble column with base and capital: a carved architectural member out of its building. Read tooling, weathering, and what a single surviving member can and cannot prove about the whole structure.",
     "role": "evidence",
     "altDraft": "Met Open Access classical architectural fragment or model.",
-    "captionDraft": "Met Open Access classical architectural fragment or model Host only if CC0/PD/CC BY candidate verified per item, with licence, attribution, provenance, freedom-of-panorama jurisdiction check, and cultural-protocol screen recorded; otherwise describe and link out.",
+    "captionDraft": "Marble column with base and capital: one member, missing building.",
     "imageQuery": "Met Museum open access Roman capital architecture"
    }
   ],
@@ -3151,9 +3356,9 @@ export const SECTION_08_UNITS: ArtUnit[] = [
     "question": "Greek temple refinements such as entasis show builders doing what?",
     "options": [
      "Adjusting geometry for visual perception",
-     "Avoiding carved detail on every column",
+     "Eliminating fluting from column shafts",
      "Following one rigid formula without change",
-     "Copying Egyptian proportions exactly always"
+     "Adopting Egyptian column proportions verbatim"
     ],
     "answerIndex": 0,
     "explanation": "Refinements correct optical effects.",
@@ -3167,10 +3372,10 @@ export const SECTION_08_UNITS: ArtUnit[] = [
    {
     "question": "Roman concrete most importantly enabled which spatial change?",
     "options": [
-     "Streets paved with marble in every town in the examples",
+     "Broad streets paved with imported marble",
      "Large vaulted and domed interior spaces",
-     "Temples experienced only from outside",
-     "Houses built without any roof covering"
+     "Temple layouts centred on exterior viewing",
+     "Open courtyards in Greek-style houses"
     ],
     "answerIndex": 1,
     "explanation": "Vaults and domes shifted drama to the interior.",
@@ -3203,7 +3408,7 @@ export const SECTION_08_UNITS: ArtUnit[] = [
     "options": [
      "That local climate required stone columns",
      "Authority, permanence, and legal legitimacy",
-     "Freedom from any government control",
+     "Judicial independence from colonial rule",
      "That the building was an ancient temple"
     ],
     "answerIndex": 1,
@@ -3218,9 +3423,9 @@ export const SECTION_08_UNITS: ArtUnit[] = [
    {
     "question": "Insulae are significant because they show which housing pattern?",
     "options": [
-     "Tents moved seasonally by herders without further qualification",
+     "Seasonal tent settlements for pastoral families",
      "Multi-storey rental housing with street shops",
-     "Palaces reserved only for emperors",
+     "Imperial palaces with ceremonial courtyards",
      "Single-family villas with private gardens"
     ],
     "answerIndex": 1,
@@ -3236,7 +3441,7 @@ export const SECTION_08_UNITS: ArtUnit[] = [
     "question": "The basilica plan later mattered chiefly because it was what?",
     "options": [
      "Adapted as a church building type",
-     "Used only for storing military grain",
+     "Adopted as a military granary plan",
      "Forbidden after the Roman period ended",
      "Built exclusively in timber and thatch"
     ],
@@ -3290,6 +3495,9 @@ export const SECTION_08_UNITS: ArtUnit[] = [
     "Slide: Doric, Ionic and Corinthian capitals with column proportions — the named orders aid comparison without being a rigid Greek rulebook",
     "Slide: colonnaded court house beside an insula block — domestic types reveal who lived there, who could enter and on what terms",
     "Slide: colonial courthouse portico with evidence notes — a political reading must be checked against function, setting and material changes",
+    "Slide: Aqueduct worksheet linking riders and ruin to water source and possible destinations; say the later view records an encounter with only part of a water system.",
+    "Slide: Theatre seating worksheet comparing sightlines with routes to assigned places; say identical seating arrangements can support different rules of social access.",
+    "Slide: Comparison panel of basilica aisles, a hypothetical church plan and a bank portico; say classical borrowing can shape an entire plan or concentrate at the entrance.",
     "Slide: Original diagram of Doric, Ionic, Corinthian capitals and column proportions drawn from factual descriptions, . Say: Colonial and national governments used pediments and orders on courthouses and capitols to claim legitimacy, including in the Americas, Africa, and Asia."
    ],
    "deepScript": [
@@ -3618,6 +3826,66 @@ export const SECTION_08_UNITS: ArtUnit[] = [
       {
        "source": "hosagrahar-2005",
        "locator": "discussion of classical mediterranean and its afterlives"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Aqueduct worksheet linking riders and ruin to water source and possible destinations; say the later view records an encounter with only part of a water system.",
+     "narration": "In Men on Horse by Roman Aqueduct, the riders give you a way to judge the size of the ruin. How far can you take that comparison? If horse and aqueduct stand at different distances from the viewer, their apparent heights can give a misleading impression of scale. You can make a more interesting comparison by asking how much of the water system fits into an albumen silver print. The riders belong to the later life of the ruin. To explain the aqueduct in use, you would have to extend your account in both directions, towards a water source and towards the city. Baths and fountains give you possible destinations. Connecting this particular stretch to a particular bath would require evidence of the route between them. The print preserves an encounter with Roman architecture long after its construction.",
+     "slideTitle": "Beyond the Aqueduct Ruin",
+     "slideBullets": [
+      "Distance affects how reliably the riders establish the aqueduct's scale.",
+      "The albumen silver print records a later encounter with Roman construction.",
+      "Identifying a particular bath requires tracing the aqueduct's route."
+     ],
+     "sourceRefs": [
+      {
+       "source": "kostof-1995",
+       "locator": "Roman concrete and interior space"
+      },
+      {
+       "source": "ingersoll-2018",
+       "locator": "discussion of classical mediterranean and its afterlives"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Theatre seating worksheet comparing sightlines with routes to assigned places; say identical seating arrangements can support different rules of social access.",
+     "narration": "Suppose you have two ways of seating a crowd in a theatre cut into a hill. The seats stay in exactly the same places. In the first version, people can choose any seat. In the second, social rank determines where each person sits. Draw a line from any given seat towards the performance and you get the same result in both versions. Even a careful study of sightlines would miss the difference. Follow a group of spectators instead. Where could they move together, and where would they have to separate to reach their assigned places? You can trace possible routes from the arrangement of seats. To say which group actually occupied each part of the theatre, you need evidence about seating rules. A theatre could solve a shared problem of visibility while making distinctions of rank visible too.",
+     "slideTitle": "Sightlines and Social Rank",
+     "slideBullets": [
+      "Changing seating rules need not alter a single sightline.",
+      "Spectators moving together might separate to reach places assigned by rank.",
+      "The seating layout alone cannot identify which groups occupied particular seats."
+     ],
+     "sourceRefs": [
+      {
+       "source": "ingersoll-2018",
+       "locator": "Civic and domestic types"
+      },
+      {
+       "source": "kostof-1995",
+       "locator": "discussion of civic and domestic types"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Comparison panel of basilica aisles, a hypothetical church plan and a bank portico; say classical borrowing can shape an entire plan or concentrate at the entrance.",
+     "narration": "A church could borrow more from a Roman basilica than a building covered in classical columns does. How would you make that argument? Suppose the church has a broad roofed hall flanked by aisles, and a bank has a classical portico opening into rooms with no such arrangement. Trace the outlines of the hall and aisles in the church. Those lines describe a way of organising an assembly that carries over from the civic basilica even as the purpose of the gathering changes. Trace the bank's columns and pediment and the resemblance ends at the entrance. So what counts as more? If you mean the extent of the plan shaped by a classical model, the church has the stronger case. If you mean the number of recognisable classical features facing the street, the bank might win.",
+     "slideTitle": "Borrowing a Hall or an Entrance",
+     "slideBullets": [
+      "A church can preserve the spatial arrangement of a civic basilica.",
+      "A bank might concentrate its classical borrowing entirely at the entrance.",
+      "Comparing floor plans and street fronts can produce different judgements."
+     ],
+     "sourceRefs": [
+      {
+       "source": "krautheimer-1986",
+       "locator": "Roman concrete and interior space"
+      },
+      {
+       "source": "kostof-1995",
+       "locator": "Revivals and adaptations"
       }
      ]
     },
@@ -4039,18 +4307,18 @@ export const SECTION_08_UNITS: ArtUnit[] = [
    },
    {
     "kind": "image",
-    "spec": "Borobudur or Angkor archival photograph, rights-checked candidate only",
+    "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
     "role": "evidence",
-    "altDraft": "Borobudur or Angkor archival photograph, rights-checked candidate only.",
-    "captionDraft": "Borobudur or Angkor archival photograph, rights-checked candidate only Host only if CC0/PD/CC BY candidate verified per item, with licence, attribution, provenance, freedom-of-panorama jurisdiction check, and cultural-protocol screen recorded; otherwise describe and link out.",
+    "altDraft": "No image is shown for this study.",
+    "captionDraft": "",
     "imageQuery": "Met Museum open access Angkor Borobudur photograph"
    },
    {
     "kind": "image",
-    "spec": "Stepwell or haveli courtyard photograph, CC candidate with licence record",
+    "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
     "role": "evidence",
-    "altDraft": "Stepwell or haveli courtyard photograph, CC candidate with licence record.",
-    "captionDraft": "Stepwell or haveli courtyard photograph, CC candidate with licence record Host only if CC0/PD/CC BY candidate verified per item, with licence, attribution, provenance, freedom-of-panorama jurisdiction check, and cultural-protocol screen recorded; otherwise describe and link out.",
+    "altDraft": "No image is shown for this study.",
+    "captionDraft": "",
     "imageQuery": "stepwell Gujarat photograph creative commons"
    }
   ],
@@ -4135,10 +4403,10 @@ export const SECTION_08_UNITS: ArtUnit[] = [
    {
     "question": "The garbhagriha is characterised by which qualities?",
     "options": [
-     "Large, bright, open to every visitor",
+     "Spacious, sunlit, designed for public assembly",
      "Small, dark, restricted, housing the deity",
      "Used for storing temple grain harvests",
-     "Raised on stilts above floodwater level in the period"
+     "Elevated on timber stilts above floodwaters"
     ],
     "answerIndex": 1,
     "explanation": "Sacredness increases as space contracts.",
@@ -4203,10 +4471,10 @@ export const SECTION_08_UNITS: ArtUnit[] = [
    {
     "question": "Indian temple forms in Southeast Asia were typically what?",
     "options": [
-     "Built only by colonial engineers later",
-     "Copied without any change whatsoever",
+     "Introduced by European colonial engineers",
+     "Replicated from standardised Indian blueprints",
      "Transformed by local material and kingship",
-     "Rejected by every local court and village in the examples"
+     "Excluded from royal temple complexes"
     ],
     "answerIndex": 2,
     "explanation": "Exchange produced adaptation, not facsimile.",
@@ -4223,7 +4491,7 @@ export const SECTION_08_UNITS: ArtUnit[] = [
      "Cosmic ocean around a sacred mountain",
      "A harbour for warships and trade boats",
      "Five separate village shrines in a row",
-     "A defensive ditch with lookout posts only"
+     "A fortified frontier with five watchtowers"
     ],
     "answerIndex": 0,
     "explanation": "Plan and section embody Hindu cosmology.",
@@ -4236,7 +4504,7 @@ export const SECTION_08_UNITS: ArtUnit[] = [
    }
   ],
   "practice": {
-   "prompt": "Trace a pilgrim or visitor path on a schematic temple plan. Mark thresholds, turning points, restricted zones, and where water appears; write what the movement teaches.",
+   "prompt": "Trace a pilgrim or visitor path on a schematic temple plan. Mark thresholds, turning points, restricted zones, and where water appears; write what the movement teaches. Inspect the specific work you write about through a linked holder record in this unit's image studies or a museum collection page, and name its maker, title, date, medium, and holder in your answer; if no linked record fits your choice, say so and state how you found the work you used.",
    "rubric": [
     "Path traced in correct ritual direction with thresholds marked",
     "Restricted and public zones distinguished",
@@ -4275,6 +4543,9 @@ export const SECTION_08_UNITS: ArtUnit[] = [
     "Slide: Hindu temple axis schematic from gateway to inner cell — sacredness rises as access narrows toward a small dark centre",
     "Slide: haveli court, shophouse plot and stilt house shown together — everyday dwellings answer to family, trade, water and air",
     "Slide: Indian and Southeast Asian temple plans compared with notes on differences — travelling forms were transformed locally, not simply copied",
+    "Slide: Bazaar street timeline separating trade, arcade construction, and colonial regulation; say the dates of market activity and street construction can differ",
+    "Slide: Hillside map marking rice terraces, a village granary, and a shrine; say collective maintenance makes the hillside part of the built environment",
+    "Slide: Jain hill pilgrimage map paired with a hypothetical hall and two cells; say doorways establish possible paths while ritual requirements determine permitted movement",
     "Slide: Original schematic section of a stepwell descending to water table with monsoon levels marked. Say: Indian forms travelled to Southeast Asia through trade, texts, and court adoption, then were transformed by local materials, kingship, and earlier beliefs."
    ],
    "deepScript": [
@@ -4603,6 +4874,62 @@ export const SECTION_08_UNITS: ArtUnit[] = [
       {
        "source": "smarthistory",
        "locator": "discussion of south and southeast asian architecture"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Bazaar street timeline separating trade, arcade construction, and colonial regulation; say the dates of market activity and street construction can differ",
+     "narration": "Suppose the earliest plan you can find of a Southeast Asian bazaar street dates from a period of colonial regulation. It marks a shaded arcade and a row of shops. How much of that street can you credit to the planners? Give the plan a date, then leave room for two more dates alongside it. When did trade begin on this street, and when did the arcade take its present form? Those events could be generations apart. An earlier account of trading here would settle whether commerce preceded the regulation. It might tell you nothing about the shade overhead. For that, you would want an earlier view or description of the arcade itself. Bazaar streets already had a long history when colonial planners came to regulate or displace them. Even a newly built arcade could shelter an older market.",
+     "slideTitle": "Dating the Bazaar Street",
+     "slideBullets": [
+      "A colonial street plan records the market at a particular moment.",
+      "Trading and arcade construction may belong to different periods.",
+      "Earlier descriptions could establish when the shaded arcade appeared."
+     ],
+     "sourceRefs": [
+      {
+       "source": "hosagrahar-2005",
+       "locator": "Dwelling and market types"
+      },
+      {
+       "source": "king-1976",
+       "locator": "discussion of dwelling and market types"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Hillside map marking rice terraces, a village granary, and a shrine; say collective maintenance makes the hillside part of the built environment",
+     "narration": "How far does a village granary extend? If you draw its walls, you have the limits of a building. If you want to explain why storage matters on a hillside of rice terraces, you need a much larger map. Mark the terraces as the ground people maintain together, and the granary as the place where they store the harvest. Add the village shrine. Would you draw a line from every terrace to that particular granary, or from every household to that shrine? Each line would make a claim about who used what. The fact that people maintained the terraces together over generations leaves those questions open. You can still make a strong argument about the shape of the hillside. Each generation took part in building the landscape simply by keeping the terraces in place.",
+     "slideTitle": "Beyond the Granary Walls",
+     "slideBullets": [
+      "A hillside map connects rice cultivation with village storage.",
+      "Shared labour alone cannot establish which households used a particular granary.",
+      "Generations of maintenance helped give the hillside its enduring form."
+     ],
+     "sourceRefs": [
+      {
+       "source": "waterson-1990",
+       "locator": "City, water, and landscape"
+      },
+      {
+       "source": "ingersoll-2018",
+       "locator": "discussion of south and southeast asian architecture"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Jain hill pilgrimage map paired with a hypothetical hall and two cells; say doorways establish possible paths while ritual requirements determine permitted movement",
+     "narration": "Imagine tracing a Jain pilgrimage across a hill site and stopping your pencil at the entrance to a domed hall. At the scale of the hill, the hall may look like a destination. Enlarge the plan to include the image cells and the hall becomes a place from which several possible routes might lead. Suppose two cells open off that hall, each through a doorway of the same width. Would a pilgrim be free to visit either one first? Draw both possible paths lightly, and ask what the ritual requirements for that particular temple allow. Hegewald's study of Jain temple architecture is a place to pursue that question. The reference identifies pilgrimage sites as a topic but gives no rule for these hypothetical doors. Until you know the prescribed order, leave the arrows off those paths.",
+     "slideTitle": "Which Cell Comes First?",
+     "slideBullets": [
+      "A destination on the hill may contain further choices of route.",
+      "Matching doorways leave the order of ritual visits uncertain.",
+      "Directional arrows require evidence about the temple's particular ritual requirements."
+     ],
+     "sourceRefs": [
+      {
+       "source": "hegewald-2009",
+       "locator": "Jaina temple architecture and pilgrimage sites"
       }
      ]
     },
@@ -5008,18 +5335,18 @@ export const SECTION_08_UNITS: ArtUnit[] = [
    },
    {
     "kind": "image",
-    "spec": "Suzhou garden pavilion and rockery photograph, rights-checked candidate",
+    "spec": "The Xuehong Pavilion in a Scholar’s Garden, handscroll in ink and colours on paper: a painting of a garden pavilion, not a photograph of a Suzhou garden. The scroll format unrolls the garden in time; do not read it as a site survey.",
     "role": "evidence",
-    "altDraft": "Suzhou garden pavilion and rockery photograph, rights-checked candidate.",
-    "captionDraft": "Suzhou garden pavilion and rockery photograph, rights-checked candidate Host only if CC0/PD/CC BY candidate verified per item, with licence, attribution, provenance, freedom-of-panorama jurisdiction check, and cultural-protocol screen recorded; otherwise describe and link out.",
+    "altDraft": "Suzhou garden pavilion and rockery photograph.",
+    "captionDraft": "The Xuehong Pavilion in a Scholar’s Garden, handscroll, ink and colours: painted garden, unrolled in time.",
     "imageQuery": "Met Museum open access Chinese garden photograph"
    },
    {
     "kind": "image",
-    "spec": "Timber temple hall bracket detail photograph, CC candidate with licence record",
+    "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
     "role": "evidence",
-    "altDraft": "Timber temple hall bracket detail photograph, CC candidate with licence record.",
-    "captionDraft": "Timber temple hall bracket detail photograph, CC candidate with licence record Host only if CC0/PD/CC BY candidate verified per item, with licence, attribution, provenance, freedom-of-panorama jurisdiction check, and cultural-protocol screen recorded; otherwise describe and link out.",
+    "altDraft": "No image is shown for this study.",
+    "captionDraft": "",
     "imageQuery": "dougong bracket temple photograph creative commons"
    }
   ],
@@ -5104,10 +5431,10 @@ export const SECTION_08_UNITS: ArtUnit[] = [
    {
     "question": "Surviving timber halls are a biased sample because of what?",
     "options": [
-     "All halls were rebuilt in stone later",
+     "Stone replicas replaced most medieval halls",
      "Fire, war, and redevelopment destroyed many",
-     "Timber was never used for large buildings",
-     "Records of carpentry were never kept"
+     "Large halls were traditionally built of brick",
+     "Court archives omitted timber construction"
     ],
     "answerIndex": 1,
     "explanation": "Loss shapes what can now be studied.",
@@ -5122,7 +5449,7 @@ export const SECTION_08_UNITS: ArtUnit[] = [
     "question": "A hanok answers Korea's seasons by combining what?",
     "options": [
      "Ondol heated floors and raised summer floors",
-     "Thick adobe walls and flat mud roofs on its own terms",
+     "Thick adobe walls and flat earthen roofs",
      "Stilt floors and permeable woven walls",
      "Snow tunnels and sod insulated roofs"
     ],
@@ -5156,7 +5483,7 @@ export const SECTION_08_UNITS: ArtUnit[] = [
     "question": "Suzhou scholar gardens are best experienced how?",
     "options": [
      "Without entering, through the street gate",
-     "From one fixed aerial viewpoint only",
+     "From a fixed viewpoint above the garden",
      "By walking sequential, framed views",
      "As symmetrical lawns with straight paths"
     ],
@@ -5172,7 +5499,7 @@ export const SECTION_08_UNITS: ArtUnit[] = [
    {
     "question": "In a timber-frame hall, walls are typically what?",
     "options": [
-     "Solid stone carrying every beam load in the places",
+     "Stone masonry supporting the floor beams",
      "The main support for the heavy roof",
      "Non-structural screens or infill panels",
      "Absent, leaving the frame fully open"
@@ -5189,7 +5516,7 @@ export const SECTION_08_UNITS: ArtUnit[] = [
    {
     "question": "Dougong bracket sets served which combined purposes?",
     "options": [
-     "Water storage and fire prevention only",
+     "Collecting rainwater and suppressing fires",
      "Supporting garden walls and moon gates",
      "Hiding columns from public view entirely",
      "Load transfer and signalling building rank"
@@ -5244,6 +5571,9 @@ export const SECTION_08_UNITS: ArtUnit[] = [
     "Slide: Siheyuan and hanok plans side by side with courts and senior rooms marked — a shared court can serve different household reasons",
     "Slide: Three garden types compared, walled compression, borrowed view and raked gravel — terrain and movement tell gardens apart",
     "Slide: Bracket set on a column beside a note on building rules — a rank claim needs written and built evidence together",
+    "Slide: Paired sequences for unrolling the Xuehong handscroll and walking a Suzhou garden; say two different movements can produce a similar order of views",
+    "Slide: Three-bay timber hall worksheet with two movable partitions; say counting post intervals and counting rooms can give different answers",
+    "Slide: Beijing courtyard comparison marking a household approach and the Forbidden City axis; say household seniority and imperial ceremony give different meanings to position",
     "Slide: Original schematic plans, not traced: siheyuan, hanok, and machiya compared with court, gate, and senior rooms. Say: Palace complexes such as Beijing's Forbidden City scale courtyard and axis planning to imperial ceremony, with strict hierarchy along a central spine."
    ],
    "deepScript": [
@@ -5572,6 +5902,66 @@ export const SECTION_08_UNITS: ArtUnit[] = [
       {
        "source": "fu-steinhardt-2002",
        "locator": "discussion of east asian architecture and gardens"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Paired sequences for unrolling the Xuehong handscroll and walking a Suzhou garden; say two different movements can produce a similar order of views",
+     "narration": "The Xuehong Pavilion in a Scholar's Garden takes time to see for a very practical reason. It's a handscroll, and you unroll it. That makes it a useful companion to a walk through a Suzhou garden. Imagine a stretch of path where you glimpse a pavilion through a moon gate before you can see the water. You could arrange the same sequence in ink and colours, letting the pavilion appear first and the water emerge as you unroll the next stretch. That imagined sequence makes a prediction you could check against the scroll. Which comes into view first, if both appear at all? Even a perfect match would leave one question open. Where would you have to stand in an actual garden to get that view? Answering it requires knowing how the path and gate line up with the pavilion.",
+     "slideTitle": "Unrolling a Garden Walk",
+     "slideBullets": [
+      "The Xuehong handscroll unfolds over time as the viewer unrolls it.",
+      "A moon gate could reveal a pavilion before the water.",
+      "Matching sequences alone cannot establish a garden visitor's exact viewpoint."
+     ],
+     "sourceRefs": [
+      {
+       "source": "fu-steinhardt-2002",
+       "locator": "Gardens as built environment"
+      },
+      {
+       "source": "knapp-2005",
+       "locator": "discussion of gardens as built environment"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Three-bay timber hall worksheet with two movable partitions; say counting post intervals and counting rooms can give different answers",
+     "narration": "How many rooms can you count in three timber bays? Imagine four posts in a row across the front of a hall, with a matching row behind them. Count the intervals between posts along the front and you get three. Join each inner post to its partner across the hall with a partition. You have three rooms. Slide one partition open and two rooms can function as one, while the count of bays holds steady. That distinction helps explain how Chinese building manuals could coordinate the work of different workshops. Carpenters could agree on the spacing of posts and the sizes of timbers without settling every question about how people would divide the space. On a hall plan, count bays along a row of supports and trace the boundaries of the occupied rooms separately.",
+     "slideTitle": "Three Bays, How Many Rooms?",
+     "slideBullets": [
+      "Four posts along a hall front define three intervals.",
+      "Opening a partition changes room use while preserving bay spacing.",
+      "Standard timber dimensions still allow different arrangements of interior space."
+     ],
+     "sourceRefs": [
+      {
+       "source": "fu-steinhardt-2002",
+       "locator": "Timber frame and roof"
+      },
+      {
+       "source": "steinhardt-2019",
+       "locator": "discussion of timber frame and roof"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Beijing courtyard comparison marking a household approach and the Forbidden City axis; say household seniority and imperial ceremony give different meanings to position",
+     "narration": "Beijing offers two very different answers to the question of who takes precedence in a courtyard. In a siheyuan, you can mark the positions of the senior generation and then ask how the side rooms relate to the main hall. Try carrying those labels into the Forbidden City. Where would you put the senior family members? The question goes astray because the palace axis orders imperial ceremony. To compare the two plans, draw a line through the succession of palace courts and another from the house gate across the court toward the main hall. The house line records a guest's approach, even if the guest has to turn. The palace line follows a central axis. Both arrangements give rank a spatial form, but a route through a house needn't be a straight ceremonial axis.",
+     "slideTitle": "From Household to Palace Court",
+     "slideBullets": [
+      "Room positions express generational seniority within the Beijing courtyard house.",
+      "The Forbidden City's central axis organises courts for imperial ceremony.",
+      "A guest's route and a ceremonial axis answer different questions about rank."
+     ],
+     "sourceRefs": [
+      {
+       "source": "knapp-2005",
+       "locator": "Courtyard planning and household"
+      },
+      {
+       "source": "fu-steinhardt-2002",
+       "locator": "Temples, palaces, and exchange"
       }
      ]
     },
@@ -5972,18 +6362,18 @@ export const SECTION_08_UNITS: ArtUnit[] = [
    },
    {
     "kind": "image",
-    "spec": "Mosque courtyard or madrasa tilework photograph, rights-checked candidate with panorama jurisdiction noted",
+    "spec": "Courtyard of a Palace, opaque watercolour and ink: a painting of a palace courtyard, not a photograph of a mosque or madrasa. Read painted tilework and figures as representation, and check the holder record for place and date before naming a building.",
     "role": "evidence",
-    "altDraft": "Mosque courtyard or madrasa tilework photograph, rights-checked candidate with panorama jurisdiction noted.",
-    "captionDraft": "Mosque courtyard or madrasa tilework photograph, rights-checked candidate with panorama jurisdiction noted Host only if CC0/PD/CC BY candidate verified per item, with licence, attribution, provenance, freedom-of-panorama jurisdiction check, and cultural-protocol screen recorded; otherwise describe and link out.",
+    "altDraft": "Mosque courtyard or madrasa tilework photograph.",
+    "captionDraft": "Courtyard of a Palace, opaque watercolour and ink: painted courtyard, not a photographed mosque.",
     "imageQuery": "Met Museum open access Islamic architecture tilework"
    },
    {
     "kind": "image",
-    "spec": "Suq vaulted market street photograph, CC candidate with licence record",
+    "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
     "role": "evidence",
-    "altDraft": "Suq vaulted market street photograph, CC candidate with licence record.",
-    "captionDraft": "Suq vaulted market street photograph, CC candidate with licence record Host only if CC0/PD/CC BY candidate verified per item, with licence, attribution, provenance, freedom-of-panorama jurisdiction check, and cultural-protocol screen recorded; otherwise describe and link out.",
+    "altDraft": "No image is shown for this study.",
+    "captionDraft": "",
     "imageQuery": "suq market street photograph creative commons"
    }
   ],
@@ -6092,7 +6482,7 @@ export const SECTION_08_UNITS: ArtUnit[] = [
     "options": [
      "Royal tombs and parade grounds",
      "Bath furnaces and changing rooms",
-     "Shops, stables, and grain silos only",
+     "Merchants’ shops and caravan stables",
      "Student cells and teaching halls"
     ],
     "answerIndex": 3,
@@ -6109,8 +6499,8 @@ export const SECTION_08_UNITS: ArtUnit[] = [
     "options": [
      "Local materials, climate, and craft traditions",
      "A single doctrine requiring one style",
-     "Refusal to build mosques outside Arabia in the places",
-     "Use of identical plans in every century"
+     "Restrictions on mosque building beyond Arabia",
+     "The century assigned to a prescribed building plan"
     ],
     "answerIndex": 0,
     "explanation": "Shared needs receive local answers.",
@@ -6119,9 +6509,9 @@ export const SECTION_08_UNITS: ArtUnit[] = [
    {
     "question": "A hypostyle mosque expands most easily by doing what?",
     "options": [
-     "Removing the courtyard and minaret as the main point",
+     "Demolishing the minaret and courtyard walls",
      "Digging deeper ablution pools below",
-     "Adding further bays of columns for the works discussed",
+     "Extending the column grid with additional bays",
      "Raising a taller central dome each time"
     ],
     "answerIndex": 2,
@@ -6156,7 +6546,7 @@ export const SECTION_08_UNITS: ArtUnit[] = [
      "Orientation of prayer toward Mecca",
      "Minarets built to one standard height",
      "Courtyards paved entirely in marble",
-     "A single central dome over every hall"
+     "A central dome above the prayer hall"
     ],
     "answerIndex": 0,
     "explanation": "Qibla orientation unites varied regional forms.",
@@ -6208,6 +6598,9 @@ export const SECTION_08_UNITS: ArtUnit[] = [
     "Slide: Madrasa court and caravanserai plans paired — similar outlines house very different daily lives",
     "Slide: Patterned mosque surface contrasted with palace and manuscript settings — the setting limits what an absence of figures can show",
     "Slide: Hypostyle plan with repeated column bays at Cordoba — a grid shows extendability but not the order of building",
+    "Slide: Two maps of a shaded market street with workshops and a mosque; say the grouping of trades can extend across a mosque entrance",
+    "Slide: Madrasa entrance worksheet with columns for inscription placement, wording and funding; say identifying a patron leaves the terms of an endowment open",
+    "Slide: Palace courtyard panel paired with a four-part garden plan and hypothetical channel extensions; say a partial channel leaves the garden layout uncertain",
     "Slide: Original schematic section of courtyard house with wind catcher, screen, and water channel airflow arrows. Say: Calligraphic inscriptions quote scripture, patronage, and poetry, making text an architectural material read at thresholds and domes."
    ],
    "deepScript": [
@@ -6536,6 +6929,66 @@ export const SECTION_08_UNITS: ArtUnit[] = [
       {
        "source": "ingersoll-2018",
        "locator": "discussion of islamic architecture and cities"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Two maps of a shaded market street with workshops and a mosque; say the grouping of trades can extend across a mosque entrance",
+     "narration": "Imagine walking along a shaded market street where workshops and storage rooms open off the lane. Halfway along, you reach a mosque. Would you draw the boundary of the suq at its door? Try making two maps of this hypothetical quarter. On the first, mark each threshold according to what happens inside. A person entering the mosque has left the workshop behind. On the second, follow a single trade along the street. If workshops belonging to that trade continue beyond the mosque, the commercial pattern carries across the gap. Your maps can agree on every doorway and still give the market a different outline. Shade alone would make a poor guide to that outline, since narrow lanes elsewhere in the quarter can shade pedestrians too. The grouping of trades gives you stronger grounds for tracing the suq.",
+     "slideTitle": "Where does the suq end?",
+     "slideBullets": [
+      "Individual doorways separate activities within a busy market street.",
+      "Workshops belonging to one trade may continue beyond a mosque.",
+      "Shaded lanes also occur outside the commercial quarter."
+     ],
+     "sourceRefs": [
+      {
+       "source": "bloom-blair-1997",
+       "locator": "Institutions of the city"
+      },
+      {
+       "source": "ingersoll-2018",
+       "locator": "discussion of institutions of the city"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Madrasa entrance worksheet with columns for inscription placement, wording and funding; say identifying a patron leaves the terms of an endowment open",
+     "narration": "Suppose a line of calligraphy runs across the entrance to a madrasa. Someone suggests that it records the endowment supporting the students. How far can you take that suggestion before you can read the words? From its position you can already say that anyone passing from the street into the school goes under the inscription. You can discuss how writing marks the threshold even if the text remains unread. Translation could change the argument considerably. If it quotes scripture, you could ask how sacred words frame the passage into a place of learning. Even if the text names a patron, there is still a step between identifying that person and explaining how the school paid for residential teaching. For the latter claim, you would need evidence connecting the patron to a specific endowment, or waqf.",
+     "slideTitle": "Reading a madrasa entrance",
+     "slideBullets": [
+      "The inscription's position connects writing with entry into the school.",
+      "Translation could reveal scripture, poetry or a reference to patronage.",
+      "A patron's name alone leaves the school's funding arrangements uncertain."
+     ],
+     "sourceRefs": [
+      {
+       "source": "bloom-blair-1997",
+       "locator": "Pattern, calligraphy, and meaning"
+      },
+      {
+       "source": "bloom-blair-1997",
+       "locator": "Institutions of the city"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Palace courtyard panel paired with a four-part garden plan and hypothetical channel extensions; say a partial channel leaves the garden layout uncertain",
+     "narration": "What could you learn about a palace garden from a view of its courtyard? Courtyard of a Palace is a work in opaque watercolour and ink. Its title identifies the setting, but it leaves the garden layout open. Suppose you could follow a water channel to the edge of the painted view. You might be tempted to extend that line and draw a second channel crossing it. Mark those extensions as guesses. To argue for a chahar bagh, you would want a view or plan wide enough to establish that the channels divide the garden into four parts. Even then, the lines would answer some questions better than others. You could trace where irrigation water might go. Reconstructing a court ceremony would require evidence of how people actually used those quadrants, and a claim about paradise imagery would need support from that particular setting.",
+     "slideTitle": "Beyond the palace courtyard",
+     "slideBullets": [
+      "A palace courtyard view may leave the wider garden undocumented.",
+      "Identifying a chahar bagh requires evidence of four garden divisions.",
+      "Channel layouts support irrigation analysis more directly than ceremonial interpretation."
+     ],
+     "sourceRefs": [
+      {
+       "source": "ruggles-2011",
+       "locator": "House, court, and climate"
+      },
+      {
+       "source": "ruggles-2011",
+       "locator": "discussion of house, court, and climate"
       }
      ]
     },
@@ -6938,18 +7391,18 @@ export const SECTION_08_UNITS: ArtUnit[] = [
    },
    {
     "kind": "image",
-    "spec": "Romanesque cloister or Gothic stained glass photograph, rights-checked candidate",
+    "spec": "Roger Fenton, Salisbury Cathedral — The Nave, from the South Transept, 1858, albumen print: a Gothic cathedral nave photographed in the nineteenth century, not a Romanesque cloister. Photography, viewpoint, and empty nave are part of the evidence.",
     "role": "evidence",
-    "altDraft": "Romanesque cloister or Gothic stained glass photograph, rights-checked candidate.",
-    "captionDraft": "Romanesque cloister or Gothic stained glass photograph, rights-checked candidate Host only if CC0/PD/CC BY candidate verified per item, with licence, attribution, provenance, freedom-of-panorama jurisdiction check, and cultural-protocol screen recorded; otherwise describe and link out.",
+    "altDraft": "Romanesque cloister or Gothic stained glass photograph.",
+    "captionDraft": "Roger Fenton, Salisbury Cathedral nave (1858), albumen print: Gothic interior, photographic viewpoint.",
     "imageQuery": "Met Museum open access medieval cloister stained glass"
    },
    {
     "kind": "image",
-    "spec": "Timber-framed medieval street photograph, CC candidate with licence and panorama note",
+    "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
     "role": "evidence",
-    "altDraft": "Timber-framed medieval street photograph, CC candidate with licence and panorama note.",
-    "captionDraft": "Timber-framed medieval street photograph, CC candidate with licence and panorama note Host only if CC0/PD/CC BY candidate verified per item, with licence, attribution, provenance, freedom-of-panorama jurisdiction check, and cultural-protocol screen recorded; otherwise describe and link out.",
+    "altDraft": "No image is shown for this study.",
+    "captionDraft": "",
     "imageQuery": "medieval timber framed houses photograph creative commons"
    }
   ],
@@ -7041,7 +7494,7 @@ export const SECTION_08_UNITS: ArtUnit[] = [
     "options": [
      "Sleep overnight inside the sanctuary",
      "Circulate past relics without disturbing choir",
-     "Trade goods during the main service in this account",
+     "Trade pilgrimage souvenirs during Mass",
      "Reach the roof to repair the vaults"
     ],
     "answerIndex": 1,
@@ -7057,7 +7510,7 @@ export const SECTION_08_UNITS: ArtUnit[] = [
     "question": "Flying buttresses change cathedral walls by doing what?",
     "options": [
      "Adding weight directly onto window openings",
-     "Hiding the choir from the congregation under those conditions",
+     "Forming a solid screen between choir and nave",
      "Carrying thrust outside, freeing walls for glass",
      "Replacing stone vaults with timber roofs"
     ],
@@ -7074,7 +7527,7 @@ export const SECTION_08_UNITS: ArtUnit[] = [
     "question": "Timber-framed houses jettied upper floors primarily to do what?",
     "options": [
      "Keep ground floors dry during floods",
-     "Display carved beams to rival guilds only",
+     "Showcase carved beams to rival guilds",
      "Gain space over narrow urban plots",
      "Shed snow from steep thatched roofs"
     ],
@@ -7091,7 +7544,7 @@ export const SECTION_08_UNITS: ArtUnit[] = [
     "question": "Pendentives in Hagia Sophia solve which geometric problem?",
     "options": [
      "Lighting a crypt beneath the altar",
-     "Spanning a river with a stone bridge in the period",
+     "Spanning a river with a masonry arch",
      "Placing a round dome over a square bay",
      "Raising a minaret beside the church"
     ],
@@ -7109,8 +7562,8 @@ export const SECTION_08_UNITS: ArtUnit[] = [
     "options": [
      "Thick walls resisting barrel-vault thrust",
      "Preference for painting over sculpture",
-     "Shortage of glassmakers in every region",
-     "A doctrine forbidding daylight in church, as a general regional pattern"
+     "A shortage of artisans trained in glazing",
+     "A liturgical rule limiting daylight in the nave"
     ],
     "answerIndex": 0,
     "explanation": "Continuous barrel-vault thrust often constrained openings in load-bearing walls; it was not a universal rule for every Romanesque church.",
@@ -7124,9 +7577,9 @@ export const SECTION_08_UNITS: ArtUnit[] = [
    {
     "question": "Monastery plans are best read as organising what?",
     "options": [
-     "Defence against naval attack from rivers in the places",
+     "Defensive positions against riverborne raids",
      "A daily round of prayer, work, and governance",
-     "Only the burial of kings and queens",
+     "Royal burials and dynastic memorial ceremonies",
      "A market for selling monastic land"
     ],
     "answerIndex": 1,
@@ -7179,6 +7632,9 @@ export const SECTION_08_UNITS: ArtUnit[] = [
     "Slide: Pilgrimage church plan with a route looping around the choir — circulation explains the extra passage and chapels",
     "Slide: Gothic bay beside a note on Suger at Saint-Denis — structural possibility and stated meaning are separate claims",
     "Slide: Hagia Sophia schematic section with load arrows to piers — a diagram states a structural account that reading must test",
+    "Slide: Byzantine cross-in-square plan with two processional paths and sight lines; say shared views can coexist with different limits on sanctuary access",
+    "Slide: Salisbury Cathedral nave viewpoint panel with questions about narrative visibility and coloured light; say a viewer can experience colour without deciphering a story",
+    "Slide: Paired Romanesque nave sections with matching windows and different roofs; say equal openings can result from different structural and liturgical conditions",
     "Slide: Original schematic Gothic bay section with rib vault, flying buttress, and glazed wall, own linework. Say: Timber-framed town houses jettied upper floors over narrow plots, maximising space while workshops and shops opened to the street."
    ],
    "deepScript": [
@@ -7507,6 +7963,66 @@ export const SECTION_08_UNITS: ArtUnit[] = [
       {
        "source": "mango-1976",
        "locator": "discussion of byzantine and medieval european architecture"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Byzantine cross-in-square plan with two processional paths and sight lines; say shared views can coexist with different limits on sanctuary access",
+     "narration": "Imagine a procession moving from the narthex into the nave of a Byzantine church. One participant stops in the nave while another continues toward the sanctuary. On a plan of a church with a cross in a square, mark both positions in relation to the central domed bay. Then suppose a sacred mosaic is visible from both positions. Would that give both participants equal access to the sanctuary? The person who stops could share the view while remaining outside the space the other enters. Draw a sight line from each position to the mosaic and a separate line for each person's path. Where those lines differ, you have a way to describe how a congregation could share sacred imagery while observing different limits on movement.",
+     "slideTitle": "Seeing and entering the sanctuary",
+     "slideBullets": [
+      "The central domed bay provides a reference for processional positions.",
+      "Two participants might see a mosaic from different locations.",
+      "Separate sight lines and walking routes reveal distinctions in access."
+     ],
+     "sourceRefs": [
+      {
+       "source": "krautheimer-1986",
+       "locator": "Byzantine dome and liturgy"
+      },
+      {
+       "source": "mango-1976",
+       "locator": "discussion of byzantine dome and liturgy"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Salisbury Cathedral nave viewpoint panel with questions about narrative visibility and coloured light; say a viewer can experience colour without deciphering a story",
+     "narration": "In 1858, Roger Fenton made an albumen print of the nave of Salisbury Cathedral. Imagine trying to recover a medieval viewer's experience of stained glass from his chosen position. Could a viewer standing there make out the story of a saint? Could coloured light reach that viewer even if the story was hard to follow? To answer the first question, you would need to establish which parts of a particular window were visible and whether the figures could be distinguished. The second question takes you away from the figures to the light falling inside the nave. Fenton's viewpoint gives you a place to ask both questions. Establishing which glass a medieval visitor encountered there would require evidence from the cathedral's earlier history.",
+     "slideTitle": "Colour from a distance",
+     "slideBullets": [
+      "Fenton's print records a particular viewpoint within Salisbury Cathedral.",
+      "Following a saint's story depends on distinguishing figures in glass.",
+      "Coloured light might reach viewers who cannot decipher the narrative."
+     ],
+     "sourceRefs": [
+      {
+       "source": "ingersoll-2018",
+       "locator": "Gothic structure and light"
+      },
+      {
+       "source": "smarthistory",
+       "locator": "discussion of gothic structure and light"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Paired Romanesque nave sections with matching windows and different roofs; say equal openings can result from different structural and liturgical conditions",
+     "narration": "Suppose two Romanesque naves have equally small windows. One carries a stone barrel vault and the other has a timber roof. If you cover the roofs in your sketches, the matching openings might tempt you to draw identical thrust arrows. Uncover the roofs and try to justify each arrow. In the first nave you can point to the continuous curve pushing out along the walls. In the second, the very feature that supplied your explanation has disappeared. Leave the arrows for the timber roof undecided until you know how it rests on the walls. Then ask whether local conditions or the demands of worship help explain the second set of windows. Even in the vaulted nave, you have reason to ask whether worship also helped determine the size of the openings.",
+     "slideTitle": "Matching windows, different roofs",
+     "slideBullets": [
+      "Small windows alone cannot establish which roof covers a nave.",
+      "A timber roof requires its own account of structural support.",
+      "Liturgical preferences could influence openings even in a vaulted church."
+     ],
+     "sourceRefs": [
+      {
+       "source": "ingersoll-2018",
+       "locator": "Romanesque structure and pilgrimage"
+      },
+      {
+       "source": "kostof-1995",
+       "locator": "discussion of romanesque structure and pilgrimage"
       }
      ]
     },
@@ -7914,18 +8430,18 @@ export const SECTION_08_UNITS: ArtUnit[] = [
    },
    {
     "kind": "image",
-    "spec": "Pueblo architecture archival photograph, protocol-screened candidate",
+    "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
     "role": "evidence",
-    "altDraft": "Pueblo architecture archival photograph, protocol-screened candidate.",
-    "captionDraft": "Pueblo architecture archival photograph, protocol-screened candidate Host only if CC0/PD/CC BY candidate verified per item, with licence, attribution, provenance, freedom-of-panorama jurisdiction check, and cultural-protocol screen recorded; otherwise describe and link out.",
+    "altDraft": "No image is shown for this study.",
+    "captionDraft": "",
     "imageQuery": "Library of Congress Pueblo architecture photograph"
    },
    {
     "kind": "image",
-    "spec": "Great Zimbabwe stone enclosure photograph, CC candidate with licence record",
+    "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
     "role": "evidence",
-    "altDraft": "Great Zimbabwe stone enclosure photograph, CC candidate with licence record.",
-    "captionDraft": "Great Zimbabwe stone enclosure photograph, CC candidate with licence record Host only if CC0/PD/CC BY candidate verified per item, with licence, attribution, provenance, freedom-of-panorama jurisdiction check, and cultural-protocol screen recorded; otherwise describe and link out.",
+    "altDraft": "No image is shown for this study.",
+    "captionDraft": "",
     "imageQuery": "Great Zimbabwe stone enclosure photograph creative commons"
    }
   ],
@@ -8016,7 +8532,7 @@ export const SECTION_08_UNITS: ArtUnit[] = [
     "question": "Inca terraces and hillside storehouses together manage which risk?",
     "options": [
      "Frost, slope, and food shortage at altitude",
-     "Sandstorms burying desert caravan routes in the examples",
+     "Windblown sand blocking desert trade routes",
      "Earthquakes destroying timber longhouses",
      "Flooding from ocean tides on the coast"
     ],
@@ -8032,10 +8548,10 @@ export const SECTION_08_UNITS: ArtUnit[] = [
    {
     "question": "A Maori meeting house's carved posts primarily carry what?",
     "options": [
-     "Structural loads with no cultural meaning",
+     "Carved instructions for distributing roof loads",
      "Genealogy and ancestral presence for the community",
-     "Advertisements for trade with Europeans in practice",
-     "Maps of ocean currents for navigation only"
+     "Commercial notices aimed at European traders",
+     "Charts of ocean currents and canoe routes"
     ],
     "answerIndex": 1,
     "explanation": "Carving embodies whakapapa, genealogy.",
@@ -8050,7 +8566,7 @@ export const SECTION_08_UNITS: ArtUnit[] = [
     "question": "Pueblo room blocks around plazas primarily organise what?",
     "options": [
      "A single royal palace with private gardens",
-     "Only storage for traded European goods as a general claim",
+     "Warehouses for goods imported by Spanish traders",
      "Households, ceremony, defence, and climate together",
      "Temporary camps for seasonal hunting parties"
     ],
@@ -8069,7 +8585,7 @@ export const SECTION_08_UNITS: ArtUnit[] = [
      "A natural rock formation mistaken for building",
      "Stone enclosures within a trading city of houses",
      "A colonial fort built by Portuguese masons",
-     "An isolated tower with no settlement around"
+     "A solitary watchtower overlooking a caravan route"
     ],
     "answerIndex": 1,
     "explanation": "Archaeology refuted denial of African authorship.",
@@ -8083,10 +8599,10 @@ export const SECTION_08_UNITS: ArtUnit[] = [
    {
     "question": "Cultural protocols for ceremonial places may require scholars to do what?",
     "options": [
-     "Remove descendant communities from decisions in the period",
+     "Exclude descendant communities from access decisions",
      "Withhold some imagery or knowledge from publication",
      "Treat sacred places as abandoned ruins",
-     "Publish every detail for open access always"
+     "Publish restricted ritual images in open archives"
     ],
     "answerIndex": 1,
     "explanation": "Community authority limits outside use.",
@@ -8100,8 +8616,8 @@ export const SECTION_08_UNITS: ArtUnit[] = [
    {
     "question": "Annual replastering of Djenne's mosque demonstrates what principle?",
     "options": [
-     "A tourist performance invented recently only",
-     "Failure to discover permanent building materials in the places",
+     "A festival devised to attract international tourists",
+     "A shortage of skilled masons familiar with fired brick",
      "Replacement of mud brick with concrete blocks",
      "Collective maintenance as design and community practice"
     ],
@@ -8116,7 +8632,7 @@ export const SECTION_08_UNITS: ArtUnit[] = [
    }
   ],
   "practice": {
-   "prompt": "Compare two traditions from different continents using schematic plans. For each, state the local organising concept, food or storage system, ceremonial space, and one protocol or authority question.",
+   "prompt": "Compare two traditions from different continents using schematic plans. For each, state the local organising concept, food or storage system, ceremonial space, and one protocol or authority question. Inspect the specific work you write about through a linked holder record in this unit's image studies or a museum collection page, and name its maker, title, date, medium, and holder in your answer; if no linked record fits your choice, say so and state how you found the work you used.",
    "rubric": [
     "Local concepts used before outside categories",
     "Storage or landscape system identified for each",
@@ -8155,6 +8671,9 @@ export const SECTION_08_UNITS: ArtUnit[] = [
     "Slide: Inca slope section with terraces, storehouse, road and arrows — each element manages a different risk or need",
     "Slide: Timeline-style arrow from earlier adobe forms to present-day Indigenous practice — change under colonisation is not simply disappearance",
     "Slide: Marae and meeting house plan with a marker for community authority — genealogy claims have limits a drawing cannot cross",
+    "Slide: Comparison table of Inca road upkeep and annual replastering at Djenne; say the evidence for collective work differs from the evidence for obligation",
+    "Slide: Paired panel of fale screens and wharenui panels with their supporting frames; say weaving takes different meanings from its architectural setting",
+    "Slide: Seasonal mapping worksheet with a shelter, windbreak and questions about Country; say the limits of a shelter plan differ from the limits of community knowledge",
     "Slide: Original schematic section of Inca terrace, storehouse, and road on a slope with frost and drainage arrows. Say: Comparing these traditions by European period labels distorts them; comparison works better through kinship, storage, ceremony, and landscape care."
    ],
    "deepScript": [
@@ -8479,6 +8998,66 @@ export const SECTION_08_UNITS: ArtUnit[] = [
       {
        "source": "brown-2009",
        "locator": "discussion of indigenous americas, africa and oceania"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Comparison table of Inca road upkeep and annual replastering at Djenne; say the evidence for collective work differs from the evidence for obligation",
+     "narration": "Who kept an Inca road open, and who renewed the walls of the Great Mosque of Djenne? You might answer both questions with the word community. Try replacing that word with a verb that tells us how people came to do the work. In the Andes, the empire required labour to maintain the routes linking the coast, highlands and forest edge. At Djenne, people gather each year for a festival to replaster the mosque. Listen to the difference between required and gather. For the roads, we know something about the claim an empire could make on people's labour. For the mosque, we know when people come together and what they do. Could someone decline to take part in replastering? Calling the occasion a festival leaves that question open. You would need an account from the people involved about how they share responsibility for the walls.",
+     "slideTitle": "Who owes the work?",
+     "slideBullets": [
+      "Imperial obligations supplied labour for maintaining the Inca road network.",
+      "The annual festival at Djenne establishes a rhythm of collective repair.",
+      "Community accounts could clarify how participants divide responsibility for replastering."
+     ],
+     "sourceRefs": [
+      {
+       "source": "ingersoll-2018",
+       "locator": "Americas: Pueblo and Inca systems"
+      },
+      {
+       "source": "elleh-1997",
+       "locator": "Africa: Zimbabwe and West African towns"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Paired panel of fale screens and wharenui panels with their supporting frames; say weaving takes different meanings from its architectural setting",
+     "narration": "A woven screen in a Samoan fale and a woven panel in a Maori wharenui give you a tempting shortcut. Once you've identified weaving in both places, can you carry the interpretation across too? Imagine swapping the labels on the two buildings. The label about genealogy would ask you to find evidence of ancestry in the screens of the fale. What we know about those screens concerns how an open frame of posts and beams accommodates gathering in a particular climate. Put the climate label on the wharenui and you lose the relationship between the woven panels and the ancestors carved into the posts. The mistake lies in asking the technique to supply its own meaning. Ask instead how the weaving works with the open frame of the fale or the ancestral figures in the meeting house.",
+     "slideTitle": "What surrounds the weaving?",
+     "slideBullets": [
+      "Woven screens work with the open structure of a Samoan fale.",
+      "Wharenui panels participate in a wider architectural expression of genealogy.",
+      "Shared techniques alone cannot establish shared meanings across these buildings."
+     ],
+     "sourceRefs": [
+      {
+       "source": "brown-2009",
+       "locator": "Oceania: meeting house, marae, landscape"
+      },
+      {
+       "source": "grant-2018",
+       "locator": "Oceania: meeting house, marae, landscape"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Seasonal mapping worksheet with a shelter, windbreak and questions about Country; say the limits of a shelter plan differ from the limits of community knowledge",
+     "narration": "Imagine drawing a boundary around an Aboriginal Australian shelter and its windbreak. How much of the building knowledge falls outside your line? Try making a second drawing of the same place with room to mark what changes with the season. Leave space for three questions. When do people move through this part of Country? How does knowledge of water guide that movement? Where does the use of fire shape the landscape? Each answer could change how you explain the choice of a place for shelter. None follows from the position of the windbreak alone. There's a further decision before you put any answers on a map. Where that knowledge involves ceremony, the community determines what can be shared. If a place must remain unmarked, leave it so. A blank on your map tells you nothing about how much people know about that place.",
+     "slideTitle": "Beyond the windbreak",
+     "slideBullets": [
+      "Seasonal movement expands the questions a shelter plan can raise.",
+      "Water knowledge and fire management belong in an account of Country.",
+      "Community protocols determine which ceremonial places may appear on maps."
+     ],
+     "sourceRefs": [
+      {
+       "source": "memmott-2007",
+       "locator": "Oceania: meeting house, marae, landscape"
+      },
+      {
+       "source": "grant-2018",
+       "locator": "Method: own terms, living authority"
       }
      ]
     },
@@ -8877,18 +9456,18 @@ export const SECTION_08_UNITS: ArtUnit[] = [
    },
    {
     "kind": "image",
-    "spec": "Isfahan square or Ottoman complex photograph, rights-checked candidate",
+    "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
     "role": "evidence",
-    "altDraft": "Isfahan square or Ottoman complex photograph, rights-checked candidate.",
-    "captionDraft": "Isfahan square or Ottoman complex photograph, rights-checked candidate Host only if CC0/PD/CC BY candidate verified per item, with licence, attribution, provenance, freedom-of-panorama jurisdiction check, and cultural-protocol screen recorded; otherwise describe and link out.",
+    "altDraft": "No image is shown for this study.",
+    "captionDraft": "",
     "imageQuery": "Met Museum open access Isfahan Ottoman architecture"
    },
    {
     "kind": "image",
-    "spec": "Renaissance palazzo courtyard photograph, CC candidate with panorama note for Italy",
+    "spec": "Court of Palazzo Pitti, engraving and etching: a printed view of a Renaissance palace courtyard, not a photograph. Print line, viewpoint, and circulation to distant readers are the medium evidence.",
     "role": "evidence",
-    "altDraft": "Renaissance palazzo courtyard photograph, CC candidate with panorama note for Italy.",
-    "captionDraft": "Renaissance palazzo courtyard photograph, CC candidate with panorama note for Italy Host only if CC0/PD/CC BY candidate verified per item, with licence, attribution, provenance, freedom-of-panorama jurisdiction check, and cultural-protocol screen recorded; otherwise describe and link out.",
+    "altDraft": "Renaissance palazzo courtyard photograph.",
+    "captionDraft": "Court of Palazzo Pitti, engraving and etching: printed courtyard, distant readers.",
     "imageQuery": "Renaissance palazzo courtyard photograph creative commons"
    }
   ],
@@ -8978,10 +9557,10 @@ export const SECTION_08_UNITS: ArtUnit[] = [
    {
     "question": "An Ottoman kulliye is best understood as what kind of institution?",
     "options": [
-     "A single mosque with no other buildings",
+     "A freestanding mosque for Friday prayers",
      "Endowed complex of worship, welfare, and commerce",
      "A fortress closed to the city population",
-     "A private palace garden for the sultan only in the examples"
+     "A private pleasure garden within the royal palace"
     ],
     "answerIndex": 1,
     "explanation": "Mosque, school, kitchen, baths, and shops bundle together.",
@@ -8995,9 +9574,9 @@ export const SECTION_08_UNITS: ArtUnit[] = [
    {
     "question": "Mughal court style is most accurately described as what?",
     "options": [
-     "A pure import with no local artisan input",
-     "Copied directly from Renaissance Italy alone",
-     "Built without gardens, bazaars, or forts in that setting",
+     "An imported Persian style executed by foreign artisans",
+     "Modeled directly on Italian Renaissance palaces",
+     "Organised around open courts in place of formal gardens",
      "Negotiated production of Persian planning and local craft"
     ],
     "answerIndex": 3,
@@ -9008,7 +9587,7 @@ export const SECTION_08_UNITS: ArtUnit[] = [
     "question": "Baroque urban axes primarily aim to do what to crowds?",
     "options": [
      "Replace streets with underground tunnels",
-     "Separate markets from all ceremonial routes, as a general regional pattern",
+     "Divert market crowds away from ceremonial streets",
      "Choreograph procession, vista, and perception",
      "Hide churches from public view entirely"
     ],
@@ -9024,10 +9603,10 @@ export const SECTION_08_UNITS: ArtUnit[] = [
    {
     "question": "Renaissance ideal-city plans were typically what in practice?",
     "options": [
-     "Built exactly as drawn in every Italian town",
+     "Routinely built as drawn across Italy",
      "Rarely built whole, but influential on grids",
-     "Used only for designing private gardens",
-     "Forbidden by every ruler in Europe"
+     "Used chiefly as layouts for private gardens",
+     "Banned by rulers as threats to royal power"
     ],
     "answerIndex": 1,
     "explanation": "Treatise geometry influenced later planning.",
@@ -9044,7 +9623,7 @@ export const SECTION_08_UNITS: ArtUnit[] = [
      "Complete absence of local population",
      "Refusal to build churches or plazas",
      "Indigenous labour, materials, and prior settlement",
-     "Importing finished stone buildings by ship in the period"
+     "Shipping prefabricated stone houses from Spain"
     ],
     "answerIndex": 2,
     "explanation": "Imposed plans met local realities.",
@@ -9060,8 +9639,8 @@ export const SECTION_08_UNITS: ArtUnit[] = [
     "options": [
      "University dormitories and lecture halls",
      "Ceremony, palace, mosques, and bazaar commerce",
-     "Only military parades and executions",
-     "Harbour docks and ship repair yards by itself"
+     "Military drills, barracks, and weapons storage",
+     "River docks, warehouses, and ship repair yards"
     ],
     "answerIndex": 1,
     "explanation": "Civic, sacred, and commercial uses share the square.",
@@ -9113,6 +9692,9 @@ export const SECTION_08_UNITS: ArtUnit[] = [
     "Slide: schematic plan of the Isfahan square and its edges — reading mosque, palace and bazaar against one shared open space",
     "Slide: a geometric ideal-city outline beside a processional axis — separating a proposed order on paper from a route people could walk",
     "Slide: Mughal bazaar beside a garden tomb with a topic-specific reference tag — testing who built the bazaars against what a citation can actually confirm",
+    "Slide: Palazzo Pitti courtyard print panel with a route from distant reader to possible builder; say a circulating view offers a possible route for influence",
+    "Slide: Room inventory table comparing a Mughal fort, garden tomb and Ottoman kulliye; say the company a bath keeps changes what we can infer about its use",
+    "Slide: Paired worksheets for a Roman processional axis and the labour supporting church construction; say the route of a procession leaves much of the building economy unmapped",
     "Slide: Original schematic section of domed mosque with buttressing and light, own linework. Say: Portuguese, Dutch, and other colonial ports mixed European fortification with local house, market, and temple or mosque forms under unequal power."
    ],
    "deepScript": [
@@ -9441,6 +10023,66 @@ export const SECTION_08_UNITS: ArtUnit[] = [
       {
        "source": "ingersoll-2018",
        "locator": "discussion of early modern empires: renaissance to mughal and ottoman"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Palazzo Pitti courtyard print panel with a route from distant reader to possible builder; say a circulating view offers a possible route for influence",
+     "narration": "The caption for Court of Palazzo Pitti identifies two ways of making a print, engraving and etching. Think about what the courtyard can do once it travels on paper. A distant reader can study the setting for a family's display without ever entering the palace. That gives you a possible route for an architectural idea to travel between courts. How far can you follow this particular print? Suppose another court built a palace around a courtyard. The resemblance alone would leave out two links in the argument. Did anyone involved in planning that palace encounter the print? Did they draw on it in designing their own courtyard? The caption identifies a view that readers could encounter. It gives us no particular reader who became a builder.",
+     "slideTitle": "How far did the courtyard travel?",
+     "slideBullets": [
+      "Engraving and etching made the Palazzo Pitti courtyard available to distant readers.",
+      "A similar courtyard elsewhere raises a question about architectural exchange.",
+      "Demonstrating influence requires evidence connecting the print to design decisions."
+     ],
+     "sourceRefs": [
+      {
+       "source": "kostof-1995",
+       "locator": "Renaissance and Baroque Europe"
+      },
+      {
+       "source": "ingersoll-2018",
+       "locator": "Colonial cities and exchange"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Room inventory table comparing a Mughal fort, garden tomb and Ottoman kulliye; say the company a bath keeps changes what we can infer about its use",
+     "narration": "Could you recognise a Mughal fort from a list of rooms that leaves out the fortifications? A garden alone might send you towards a tomb. Add a mosque and baths, and there's a case for an Ottoman complex. Ask which interpretation gains ground when you learn that the plan also includes housing and halls where the court received people. Those halls give ceremony a place alongside worship, bathing and residence. Together with the garden, that combination fits the account of a Mughal palace city inside defences. Notice how the baths changed meaning as the list grew. In a kulliye, the endowment helps explain why we count bathing among public services. Inside a fort, a bath establishes that people could bathe there. Who could enter it remains a separate question.",
+     "slideTitle": "A bath inside a fort",
+     "slideBullets": [
+      "Gardens alone offer little help distinguishing Mughal forts from tomb complexes.",
+      "Audience halls and housing strengthen the interpretation of a fortified palace city.",
+      "Ottoman endowments supply evidence for the public role of baths."
+     ],
+     "sourceRefs": [
+      {
+       "source": "hosagrahar-2005",
+       "locator": "Mughal court and city"
+      },
+      {
+       "source": "bloom-blair-1997",
+       "locator": "Ottoman and Safavid capitals"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Paired worksheets for a Roman processional axis and the labour supporting church construction; say the route of a procession leaves much of the building economy unmapped",
+     "narration": "Suppose you have to explain how a Baroque procession in Rome depended on people you might never see along its route. Draw the street twice. On the first plan, mark the axis and the obelisk that might draw a crowd's gaze. On the second, imagine the church under construction and ask where the people building it lived, where they worked and where they bought what they needed. Add workers' housing, workshops and markets in the margin until you have evidence to place them along particular streets. Then draw two arrows towards the church, one for taxation and one for paid work. A wage tells you how somebody was paid. It leaves open whose taxes helped pay for the church. Even a very precise map of the procession could miss both relationships.",
+     "slideTitle": "Two maps of Baroque Rome",
+     "slideBullets": [
+      "An obelisk can direct attention along a processional street.",
+      "Workshops, markets and housing supported the people who built churches.",
+      "Evidence about wages answers different questions from evidence about taxation."
+     ],
+     "sourceRefs": [
+      {
+       "source": "ingersoll-2018",
+       "locator": "Renaissance and Baroque Europe"
+      },
+      {
+       "source": "kostof-1995",
+       "locator": "discussion of renaissance and baroque europe"
       }
      ]
     },
@@ -9839,18 +10481,18 @@ export const SECTION_08_UNITS: ArtUnit[] = [
    },
    {
     "kind": "image",
-    "spec": "HABS railway station or workers' housing photograph, public domain candidate",
+    "spec": "Railway-Station, Voves, etching and drypoint: a printed image of a small French railway station, not a HABS photograph of workers’ housing. Read etched line and chosen viewpoint; housing conditions need other evidence.",
     "role": "evidence",
-    "altDraft": "HABS railway station or workers' housing photograph, public domain candidate.",
-    "captionDraft": "HABS railway station or workers' housing photograph, public domain candidate Host only if CC0/PD/CC BY candidate verified per item, with licence, attribution, provenance, freedom-of-panorama jurisdiction check, and cultural-protocol screen recorded; otherwise describe and link out.",
+    "altDraft": "HABS railway station or workers' housing photograph.",
+    "captionDraft": "Railway-Station, Voves, etching and drypoint: printed station, not a housing survey photograph.",
     "imageQuery": "Library of Congress HABS railway station workers housing"
    },
    {
     "kind": "image",
-    "spec": "Public baths or market hall archival photograph, rights-checked candidate",
+    "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
     "role": "evidence",
-    "altDraft": "Public baths or market hall archival photograph, rights-checked candidate.",
-    "captionDraft": "Public baths or market hall archival photograph, rights-checked candidate Host only if CC0/PD/CC BY candidate verified per item, with licence, attribution, provenance, freedom-of-panorama jurisdiction check, and cultural-protocol screen recorded; otherwise describe and link out.",
+    "altDraft": "No image is shown for this study.",
+    "captionDraft": "",
     "imageQuery": "public baths market hall nineteenth century photograph archive"
    }
   ],
@@ -9940,7 +10582,7 @@ export const SECTION_08_UNITS: ArtUnit[] = [
    {
     "question": "Model dwellings often failed the poorest households because of what?",
     "options": [
-     "Refusal to provide any water supply",
+     "Deliberate exclusion of water taps",
      "Location inside railway train sheds",
      "Absence of roofs in the original design",
      "Rents and rules that excluded them"
@@ -9959,7 +10601,7 @@ export const SECTION_08_UNITS: ArtUnit[] = [
     "options": [
      "Abolition of private property in towns",
      "Protection of Indigenous tenure in perpetuity",
-     "Return of land to communal ownership in the cases considered",
+     "Restoration of communal title to surveyed farmland",
      "Dispossession and sale of Indigenous land as lots"
     ],
     "answerIndex": 3,
@@ -9975,8 +10617,8 @@ export const SECTION_08_UNITS: ArtUnit[] = [
     "question": "Iron and glass construction most changed which building types first?",
     "options": [
      "Underground tombs and royal mausoleums",
-     "Timber longhouses and portable tents as a complete account",
-     "Rural barns and village churches only",
+     "Timber longhouses and portable military shelters",
+     "Rural barns, parish churches, and village inns",
      "Train sheds, market halls, arcades, exhibitions"
     ],
     "answerIndex": 3,
@@ -9993,7 +10635,7 @@ export const SECTION_08_UNITS: ArtUnit[] = [
     "options": [
      "House Indian workers near their factories",
      "Preserve ancient temples from development",
-     "Provide free housing for all residents",
+     "Provide rent-free housing for Indian artisans",
      "Separate colonial rulers from Indian cities"
     ],
     "answerIndex": 3,
@@ -10008,10 +10650,10 @@ export const SECTION_08_UNITS: ArtUnit[] = [
    {
     "question": "Sanitary reform after cholera primarily built which systems?",
     "options": [
-     "Only taller church spires and monuments",
+     "Church towers fitted with ventilation shafts",
      "Wider parade grounds for colonial troops",
      "Sewers, piped water, baths, and regulation",
-     "Private gardens for factory owners alone in the places"
+     "Private garden estates for industrialists"
     ],
     "answerIndex": 2,
     "explanation": "Infrastructure, not style, drove health gains.",
@@ -10027,8 +10669,8 @@ export const SECTION_08_UNITS: ArtUnit[] = [
     "options": [
      "Official housing did not reach many urban workers",
      "Colonial governments housed everyone equally",
-     "Workers preferred housing without water always in the examples",
-     "Cities had no building regulation at all"
+     "Workers preferred unserviced plots to piped water",
+     "Cities had repealed their housing regulations"
     ],
     "answerIndex": 0,
     "explanation": "Self-building filled provision gaps.",
@@ -10080,6 +10722,9 @@ export const SECTION_08_UNITS: ArtUnit[] = [
     "Slide: railway station with masonry front and iron truss shed behind — moving from street face to platform roof to surrounding city",
     "Slide: surveyed grid of equal lots beside a separated cantonment — contrasting the conversion of land into property with the separation of people",
     "Slide: sewer and water lines reaching some districts and not others — testing a claim of uneven provision against the kind of evidence needed",
+    "Slide: Two market hall plans beneath a common iron span; say the arrangement of displays changes how shoppers encounter goods",
+    "Slide: Hypothetical map of a preserved medina and new boulevard; say colonial planners could redirect movement while retaining older buildings",
+    "Slide: District worksheet pairing public baths with a mutual aid hall; say workers could sustain community ties even when displacement continued",
     "Slide: Original schematic colonial city diagram: cantonment, civil lines, bazaar, railway, segregated quarters marked. Say: Religious, mutual-aid, and union buildings anchored working-class and colonised communities against displacement and exclusion."
    ],
    "deepScript": [
@@ -10408,6 +11053,66 @@ export const SECTION_08_UNITS: ArtUnit[] = [
       {
        "source": "kostof-1995",
        "locator": "discussion of industrialization, colonial cities and the 19th century"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Two market hall plans beneath a common iron span; say the arrangement of displays changes how shoppers encounter goods",
+     "narration": "How much of a covered market could you reconstruct from its roof? You could place the iron supports, trace the span between them, and mark where daylight enters through glass. Try drawing two possible arrangements for selling goods under that same roof. In the first, leave a direct passage through the hall with displays along either side. In the second, arrange the displays so that shoppers have to turn several times to get across. Someone crossing the second hall would encounter goods in a different sequence, even though the light and span remain unchanged. That difference gives you a way to compare a market hall with a department store. Trace the route a shopper can take and mark what comes into view at each turn. Then leave a separate question open about fireproof construction. Neither the path between displays nor the daylight overhead establishes how the building dealt with fire.",
+     "slideTitle": "Two routes under one market roof",
+     "slideBullets": [
+      "A single iron span accommodates several possible arrangements of goods.",
+      "Turning through a market changes the sequence of displays shoppers encounter.",
+      "Claims about fireproof construction require evidence beyond the retail layout."
+     ],
+     "sourceRefs": [
+      {
+       "source": "frampton-2020",
+       "locator": "Iron, glass, and new types"
+      },
+      {
+       "source": "kostof-1995",
+       "locator": "discussion of iron, glass, and new types"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Hypothetical map of a preserved medina and new boulevard; say colonial planners could redirect movement while retaining older buildings",
+     "narration": "Could a colonial planner exercise control by leaving a medina in place? It sounds puzzling if you assume that the extent of intervention can be measured by counting buildings removed. Consider a hypothetical plan drawn from French colonial planning in North Africa. Keep the medina intact, add a new town, and run a boulevard through the new development. Where does that boulevard lead? If it directs movement towards the administrative quarter and away from the medina, the old buildings can survive while the main routes through the city change. A rival reading might stress easier traffic, as on the boulevards of Paris. The two readings can coexist. To judge the claim about colonial power, compare which destinations gained direct connections and which became harder to reach. To judge what preservation meant for residents, ask whether they could keep their homes. Surviving walls alone cannot answer that.",
+     "slideTitle": "Preserving a medina, redirecting movement",
+     "slideBullets": [
+      "A new boulevard could redirect traffic away from a preserved medina.",
+      "Easier circulation could also serve the interests of colonial administration.",
+      "Preserving buildings offers limited evidence about residents' security of tenure."
+     ],
+     "sourceRefs": [
+      {
+       "source": "celik-2008",
+       "locator": "Colonial planning and segregation"
+      },
+      {
+       "source": "wright-1991",
+       "locator": "discussion of colonial planning and segregation"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: District worksheet pairing public baths with a mutual aid hall; say workers could sustain community ties even when displacement continued",
+     "narration": "Imagine a district where workers have access to public baths and have also built a mutual aid hall. A list of local services might put both under welfare and leave it there. But try writing a history of the district using only the baths. You could describe the municipality providing places to wash and swim, and ask whose idea of respectable leisure shaped that provision. Where in that account could workers appear as organisers? The hall changes the question. You can ask how workers used a building of their own to hold a community together under pressure of displacement. Suppose the workers continued meeting there after some lost their homes. That would be evidence that the hall helped sustain ties across a scattered community. It would also be a mistake to count those meetings as proof that organised resistance had secured anyone's housing.",
+     "slideTitle": "Who organised neighbourhood welfare?",
+     "slideBullets": [
+      "Municipal baths expressed public ambitions for health and respectable leisure.",
+      "A mutual aid hall gives workers a different role as organisers.",
+      "Community ties could survive displacement even where housing remained insecure."
+     ],
+     "sourceRefs": [
+      {
+       "source": "kostof-1995",
+       "locator": "Sanitation and housing reform"
+      },
+      {
+       "source": "hosagrahar-2005",
+       "locator": "Resistance, adaptation, everyday city"
       }
      ]
     },
@@ -10812,18 +11517,18 @@ export const SECTION_08_UNITS: ArtUnit[] = [
    },
    {
     "kind": "image",
-    "spec": "Social housing estate archival photograph, rights-checked candidate",
+    "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
     "role": "evidence",
-    "altDraft": "Social housing estate archival photograph, rights-checked candidate.",
-    "captionDraft": "Social housing estate archival photograph, rights-checked candidate Host only if CC0/PD/CC BY candidate verified per item, with licence, attribution, provenance, freedom-of-panorama jurisdiction check, and cultural-protocol screen recorded; otherwise describe and link out.",
+    "altDraft": "No image is shown for this study.",
+    "captionDraft": "",
     "imageQuery": "Library of Congress public housing estate photograph"
    },
    {
     "kind": "image",
-    "spec": "Tropical modernist school photograph, CC candidate with licence and panorama note",
+    "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
     "role": "evidence",
-    "altDraft": "Tropical modernist school photograph, CC candidate with licence and panorama note.",
-    "captionDraft": "Tropical modernist school photograph, CC candidate with licence and panorama note Host only if CC0/PD/CC BY candidate verified per item, with licence, attribution, provenance, freedom-of-panorama jurisdiction check, and cultural-protocol screen recorded; otherwise describe and link out.",
+    "altDraft": "No image is shown for this study.",
+    "captionDraft": "",
     "imageQuery": "tropical modernism school West Africa photograph creative commons"
    }
   ],
@@ -10914,7 +11619,7 @@ export const SECTION_08_UNITS: ArtUnit[] = [
     "question": "Chandigarh's housing hierarchy shows modern planning joined to what?",
     "options": [
      "Refusal to shade openings against sun",
-     "Complete equality of every dwelling type",
+     "Uniform plot sizes across salary grades",
      "Abandonment of sector neighbourhood planning",
      "State ambition and unequal plot allocation"
     ],
@@ -10932,8 +11637,8 @@ export const SECTION_08_UNITS: ArtUnit[] = [
     "options": [
      "Design, maintenance funding, policy, and stigma",
      "Residents' alterations as the sole cause",
-     "Modern architecture alone, in every case",
-     "Climate making concrete impossible everywhere, as a general regional pattern"
+     "Modernist geometry and the rejection of ornament",
+     "Humid climates and the rapid melting of concrete"
     ],
     "answerIndex": 0,
     "explanation": "Multiple causes must be weighed with evidence.",
@@ -10964,10 +11669,10 @@ export const SECTION_08_UNITS: ArtUnit[] = [
    {
     "question": "Tropical modernism in West Africa is defined chiefly by what adaptation?",
     "options": [
-     "Refusing schools, clinics, and housing types in the places",
-     "Copying European slabs without any change",
+     "Replacing public schools and clinics with office towers",
+     "Replicating European slabs with sealed glass façades",
      "Screens, verandas, and cross-ventilation for climate",
-     "Building only in mud brick and thatch"
+     "Replacing concrete frames with mud brick and thatch"
     ],
     "answerIndex": 2,
     "explanation": "Climate devices localise modern construction.",
@@ -10998,9 +11703,9 @@ export const SECTION_08_UNITS: ArtUnit[] = [
    {
     "question": "Enclosed balconies and added shops in estates evidence what?",
     "options": [
-     "Proof the original plans were never built",
+     "Abandonment of the estate plans before construction",
      "Residents adapting plans to family and livelihood",
-     "Failure of residents to understand architecture in the examples",
+     "Residents misreading the architects' floor plans",
      "A return to nineteenth-century tenements"
     ],
     "answerIndex": 1,
@@ -11053,6 +11758,9 @@ export const SECTION_08_UNITS: ArtUnit[] = [
     "Slide: superblock slab raised on pilotis over green space — following a resident's daily route across the open ground",
     "Slide: screened school section shown under two governments — separating climate performance from political purpose",
     "Slide: enclosed balcony with a question mark over the reason — testing a claim about residents' motives against different kinds of evidence",
+    "Slide: Fitted kitchen worksheet comparing one cook with two; say fewer steps per meal can coexist with a heavier share of domestic labour",
+    "Slide: State housing allocation table tracking eligibility, rent and occupancy; say tenant surveys can miss families excluded by racial restrictions",
+    "Slide: Housing slab plan marking a resident shop across zoning boundaries; say restoring the original layout could erase an important chapter of estate life",
     "Slide: Original sun and airflow section through brise-soleil, veranda, and cross-ventilated classroom. Say: Street markets and informal services often supply the mixed use that functional zoning omitted from housing districts."
    ],
    "deepScript": [
@@ -11373,6 +12081,66 @@ export const SECTION_08_UNITS: ArtUnit[] = [
       {
        "source": "prakash-2002",
        "locator": "discussion of modernism and mass housing, globally"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Fitted kitchen worksheet comparing one cook with two; say fewer steps per meal can coexist with a heavier share of domestic labour",
+     "narration": "What would you count to decide whether a Frankfurt Kitchen saved women work? One possible answer is footsteps. Imagine a small fitted kitchen where one person can prepare a meal in fewer steps than before. That gives the designer a good argument for putting fittings close together. Then imagine two people trying to prepare the same meal together. If one has to step out to let the other work, the very compactness that helped a single cook may make sharing the job difficult. You could count steps again and still miss the most important change. Find out who prepared meals before the move, who did so afterwards, and how much time each person spent. A woman might take fewer steps per meal and still do more of the household's cooking. That possibility helps explain why domestic efficiency could be so contested.",
+     "slideTitle": "Whose work did the kitchen save?",
+     "slideBullets": [
+      "Compact fittings might reduce the distance travelled by one cook.",
+      "The same arrangement could make sharing kitchen work more difficult.",
+      "Compare each household member's cooking time before and after the move."
+     ],
+     "sourceRefs": [
+      {
+       "source": "frampton-2020",
+       "locator": "Modernist housing ideas"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: State housing allocation table tracking eligibility, rent and occupancy; say tenant surveys can miss families excluded by racial restrictions",
+     "narration": "Two families can afford the same rent. Does that give them the same chance of getting a state house? In Oceania and the Americas, public housing rules could distribute access unequally along racial as well as economic lines. For a hypothetical allocation, give both families the means to pay and suppose a racial restriction bars one from applying. A survey of rents paid by tenants would miss the excluded family entirely. Even if every tenant described the rent as affordable, the survey would tell you very little about that restriction. Reconstruct the decision in order. Who qualified under the rules, who among them could pay, and who actually obtained a dwelling? Compare the answers with the number of homes built. An estate could meet its construction target while leaving one family's chances exactly where they were before the first house went up.",
+     "slideTitle": "Families missing from the rent survey",
+     "slideBullets": [
+      "Equal ability to pay could coexist with unequal housing eligibility.",
+      "Tenant surveys omit families barred from applying for public housing.",
+      "Construction totals reveal little about which households secured a dwelling."
+     ],
+     "sourceRefs": [
+      {
+       "source": "grant-2018",
+       "locator": "discussion of state, colony, independence"
+      },
+      {
+       "source": "un-habitat",
+       "locator": "State, colony, independence"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Housing slab plan marking a resident shop across zoning boundaries; say restoring the original layout could erase an important chapter of estate life",
+     "narration": "A shop added to a housing slab gives a conservation decision an awkward twist. Suppose residents opened it because the district plan had separated work from housing and left everyday shopping elsewhere. Restoring the original plan would make the separation of functions easier to read. It would also remove the place where residents had brought those functions back together. Which part of the estate's history deserves to survive a retrofit? Draw the original division between home and work, then mark the point where the shop crosses it. Ask the people who earn a living there and those who shop there what they would lose if it closed. Their answers could support retaining the shop even if the original design remains important. A proposal to save the slab can still erase the very change that explains how the district came to work for its residents.",
+     "slideTitle": "Does the shop belong in the retrofit?",
+     "slideBullets": [
+      "A resident shop could reconnect activities separated by functional zoning.",
+      "Restoring the original layout could remove evidence of everyday adaptation.",
+      "Residents' livelihoods and shopping needs matter when deciding what to conserve."
+     ],
+     "sourceRefs": [
+      {
+       "source": "hosagrahar-2005",
+       "locator": "Residents adapt the plan"
+      },
+      {
+       "source": "icomos-charters",
+       "locator": "discussion of residents adapt the plan"
+      },
+      {
+       "source": "frampton-2020",
+       "locator": "discussion of modernist housing ideas"
       }
      ]
     },
@@ -11762,18 +12530,18 @@ export const SECTION_08_UNITS: ArtUnit[] = [
    },
    {
     "kind": "image",
-    "spec": "Contemporary school or library photograph, CC candidate only with licence, attribution, and freedom-of-panorama jurisdiction record",
+    "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
     "role": "evidence",
-    "altDraft": "Contemporary school or library photograph, CC candidate only with licence, attribution, and freedom-of-panorama jurisdiction record.",
-    "captionDraft": "Contemporary school or library photograph, CC candidate only with licence, attribution, and freedom-of-panorama jurisdiction record Host only if CC0/PD/CC BY candidate verified per item, with licence, attribution, provenance, freedom-of-panorama jurisdiction check, and cultural-protocol screen recorded; otherwise describe and link out.",
+    "altDraft": "No image is shown for this study.",
+    "captionDraft": "",
     "imageQuery": "contemporary earth school architecture photograph creative commons"
    },
    {
     "kind": "image",
-    "spec": "HABS or archival photograph of postwar housing or university building",
+    "spec": "Text-only image study — no image is reproduced on this page. HABS or archival photograph of postwar housing or university building Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
     "role": "evidence",
-    "altDraft": "HABS or archival photograph of postwar housing or university building.",
-    "captionDraft": "HABS or archival photograph of postwar housing or university building Host only if CC0/PD/CC BY candidate verified per item, with licence, attribution, provenance, freedom-of-panorama jurisdiction check, and cultural-protocol screen recorded; otherwise describe and link out.",
+    "altDraft": "No image is shown for this study. HABS or archival photograph of postwar housing or university building.",
+    "captionDraft": "",
     "imageQuery": "Library of Congress postwar housing university photograph"
    }
   ],
@@ -11859,7 +12627,7 @@ export const SECTION_08_UNITS: ArtUnit[] = [
     "question": "High-tech buildings characteristically expose which elements?",
     "options": [
      "Timber brackets under tiled roofs",
-     "Relief carving around sacred terraces, as a general regional pattern",
+     "Carved reliefs along temple terraces",
      "Structure, ducts, and circulation systems",
      "Mud-brick walls under lime plaster"
     ],
@@ -11876,7 +12644,7 @@ export const SECTION_08_UNITS: ArtUnit[] = [
     "question": "Earth and timber schools in West Africa primarily answer which constraints?",
     "options": [
      "Need for underground parking structures",
-     "Ceremonial axes for imperial processions in the places",
+     "Alignment with imperial processional avenues",
      "Demand for imported glass curtain walls",
      "Climate, budget, and local material availability"
     ],
@@ -11910,9 +12678,9 @@ export const SECTION_08_UNITS: ArtUnit[] = [
     "question": "Incremental housing supports self-building by providing what first?",
     "options": [
      "Temporary tents without water or tenure",
-     "Only a surveyed lot with no services",
+     "A surveyed plot awaiting utility connections",
      "A serviced core and frame families can extend",
-     "A finished villa with no alteration allowed in the examples"
+     "A finished villa with a fixed floor plan"
     ],
     "answerIndex": 2,
     "explanation": "Core plus growth formalises adaptation.",
@@ -11926,9 +12694,9 @@ export const SECTION_08_UNITS: ArtUnit[] = [
    {
     "question": "Contemporary evaluation must add which criteria to form and light?",
     "options": [
-     "Only resemblance to classical orders",
-     "Only height compared with neighbours",
-     "Only the architect's fame and awards without further qualification",
+     "Fidelity to classical column proportions",
+     "Height rankings among nearby buildings",
+     "The architect's reputation and design awards",
      "Carbon, heat, flood, cost, and adaptability"
     ],
     "answerIndex": 3,
@@ -11946,7 +12714,7 @@ export const SECTION_08_UNITS: ArtUnit[] = [
      "Ornament, symbolism, and historical quotation",
      "Courtyard houses and wind catchers",
      "Iron train sheds and market halls",
-     "Functional zoning and standardised kitchens in the period"
+     "Functional zoning and modular kitchen layouts"
     ],
     "answerIndex": 0,
     "explanation": "Quotation and colour answer abstraction.",
@@ -11959,7 +12727,7 @@ export const SECTION_08_UNITS: ArtUnit[] = [
    }
   ],
   "practice": {
-   "prompt": "Compare one landmark and one everyday contemporary building, school, clinic, market, or housing. Judge users, climate, carbon, adaptability, and maintenance; state which serves its place better and why.",
+   "prompt": "Compare one landmark and one everyday contemporary building, school, clinic, market, or housing. Judge users, climate, carbon, adaptability, and maintenance; state which serves its place better and why. Inspect the specific work you write about through a linked holder record in this unit's image studies or a museum collection page, and name its maker, title, date, medium, and holder in your answer; if no linked record fits your choice, say so and state how you found the work you used.",
    "rubric": [
     "Everyday building given equal analytical weight",
     "Performance criteria evidenced, not asserted from images",
@@ -11998,6 +12766,9 @@ export const SECTION_08_UNITS: ArtUnit[] = [
     "Slide: performance diagram with museum and school in parallel columns — reading users, carbon, heat and adaptability row by row",
     "Slide: converted industrial shell beside a new earth school — testing whether either category guarantees good performance",
     "Slide: two rooms on a hot day with missing readings marked — checking a heat claim against what chapter references can and cannot show",
+    "Slide: Timeline linking the Philadelphia house, Kofu broadcasting centre and Paris cultural centre; say the dates alone cannot establish that one movement replaced another.",
+    "Slide: Two school systems compared across construction, repairs and room changes; say standard components can deliver quite different results over time.",
+    "Slide: Hobart museum worksheet separating location, material choices and leadership; say identifying Indigenous leadership requires evidence about architectural decisions.",
     "Slide: Original performance diagram comparing landmark museum and school on users, carbon, heat, and adaptability wit. Say: Housing, schools, clinics, markets, and transit serve daily needs at scale, so their design quality matters beyond landmark cultural buildings."
    ],
    "deepScript": [
@@ -12326,6 +13097,62 @@ export const SECTION_08_UNITS: ArtUnit[] = [
       {
        "source": "le-roux-2003",
        "locator": "discussion of postwar to contemporary architecture"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Timeline linking the Philadelphia house, Kofu broadcasting centre and Paris cultural centre; say the dates alone cannot establish that one movement replaced another.",
+     "narration": "Which came first, the postmodern house or the megastructure in Kofu? Robert Venturi's Vanna Venturi House in Philadelphia dates to 1964. Kenzo Tange's Yamanashi Press and Broadcasting Center follows in 1966, just two years later. Put Renzo Piano and Richard Rogers' Centre Pompidou in Paris at 1977, and you have a tempting story about one movement replacing another. Try telling that story backwards from Paris. Would the appearance of a high-tech cultural centre mean architects had given up quoting historical forms in houses? To make that argument, you would need evidence about houses built after 1977. There's a second problem with the sequence. Each time you change the date, you also change the programme, from housing to offices and broadcasting to a museum and library. Comparing houses across those years would help you distinguish a change in architectural language from a difference in what the buildings had to do.",
+     "slideTitle": "Three dates, three different programmes",
+     "slideBullets": [
+      "Venturi's Philadelphia house predates Tange's broadcasting centre by two years.",
+      "The Paris cultural centre introduces another building programme into the sequence.",
+      "Comparing houses across time would help isolate changes in architectural language."
+     ],
+     "sourceRefs": [
+      {
+       "source": "frampton-2020",
+       "locator": "Megastructure and systems"
+      },
+      {
+       "source": "frampton-2020",
+       "locator": "Postmodern and high-tech turns"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Two school systems compared across construction, repairs and room changes; say standard components can deliver quite different results over time.",
+     "narration": "Imagine two schools built from the same set of standard components. Both go up quickly, and both meet the same construction budget. Ten years later, each school needs to change the way it uses its rooms. At the first school, the rooms adapt with little new material, but repairing the original components proves expensive. At the second, upkeep costs little, yet changing the rooms would mean replacing much of what was built. Which school makes the stronger case for systems building? If you care about speed, the two schools are tied. If you care about maintenance, the second wins. Ask which school accommodates a new programme with less material, and the first looks better. Notice how little you learn from the construction budget about either later expense. For a fair comparison, give both schools the same change of use and count the cost of that change separately from routine repairs.",
+     "slideTitle": "Two schools ten years later",
+     "slideBullets": [
+      "Both hypothetical schools meet identical budgets using standard components.",
+      "The school with cheaper repairs requires more material for alterations.",
+      "Routine maintenance and changing room uses deserve separate cost estimates."
+     ],
+     "sourceRefs": [
+      {
+       "source": "ingersoll-2018",
+       "locator": "Megastructure and systems"
+      },
+      {
+       "source": "frampton-2020",
+       "locator": "discussion of megastructure and systems"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Hobart museum worksheet separating location, material choices and leadership; say identifying Indigenous leadership requires evidence about architectural decisions.",
+     "narration": "What would justify saying that Indigenous communities led the design of a public building in Oceania? Consider the Museum of Old and New Art in Hobart, Australia, which opened in 2011. Its location puts it in a region where Indigenous leadership has reclaimed protocol, language and material in public building programmes. How far does that get you with this particular museum? The Handbook of Contemporary Indigenous Architecture gives you a place to pursue the wider question. The reference here identifies a broad topic and supplies no account of who led decisions in Hobart. Suppose you also learned that a public building used local timber. That would help you describe a material choice. You would still need to know who chose the timber and whose protocols guided its use. Silence about Indigenous leadership in a brief museum description leaves open the possibility that it was present or absent.",
+     "slideTitle": "Who directed the design in Hobart?",
+     "slideBullets": [
+      "The Hobart museum opened in Australia in 2011.",
+      "Regional architectural practices cannot establish who directed a particular project.",
+      "Evidence about material decisions could help establish whose protocols guided construction."
+     ],
+     "sourceRefs": [
+      {
+       "source": "grant-2018",
+       "locator": "Contemporary plural practices"
       }
      ]
     },
@@ -12730,18 +13557,18 @@ export const SECTION_08_UNITS: ArtUnit[] = [
    },
    {
     "kind": "image",
-    "spec": "Adaptive reuse or market retrofit photograph, CC candidate with licence and panorama jurisdiction record",
+    "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
     "role": "evidence",
-    "altDraft": "Adaptive reuse or market retrofit photograph, CC candidate with licence and panorama jurisdiction record.",
-    "captionDraft": "Adaptive reuse or market retrofit photograph, CC candidate with licence and panorama jurisdiction record Host only if CC0/PD/CC BY candidate verified per item, with licence, attribution, provenance, freedom-of-panorama jurisdiction check, and cultural-protocol screen recorded; otherwise describe and link out.",
+    "altDraft": "No image is shown for this study.",
+    "captionDraft": "",
     "imageQuery": "adaptive reuse warehouse housing photograph creative commons"
    },
    {
     "kind": "image",
-    "spec": "Earth building replastering or heritage repair photograph, rights-checked candidate",
+    "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
     "role": "evidence",
-    "altDraft": "Earth building replastering or heritage repair photograph, rights-checked candidate.",
-    "captionDraft": "Earth building replastering or heritage repair photograph, rights-checked candidate Host only if CC0/PD/CC BY candidate verified per item, with licence, attribution, provenance, freedom-of-panorama jurisdiction check, and cultural-protocol screen recorded; otherwise describe and link out.",
+    "altDraft": "No image is shown for this study.",
+    "captionDraft": "",
     "imageQuery": "earth building replastering heritage photograph archive"
    }
   ],
@@ -12827,7 +13654,7 @@ export const SECTION_08_UNITS: ArtUnit[] = [
     "question": "Legible new work in conservation means additions should be what?",
     "options": [
      "Distinguishable from historic fabric on inspection",
-     "Hidden inside walls where no one sees them",
+     "Concealed behind the historic wall surfaces",
      "Painted to look older than the building",
      "Imitation stone indistinguishable from original"
     ],
@@ -12843,10 +13670,10 @@ export const SECTION_08_UNITS: ArtUnit[] = [
    {
     "question": "Informal settlements face concentrated climate risk mainly because what?",
     "options": [
-     "Cities never experience flood or heat there",
+     "Urban centres deflect storms toward their edges",
      "Safer land is priced beyond residents' reach",
      "Self-built housing cannot be adapted ever",
-     "Residents refuse all drainage improvements"
+     "Residents oppose municipal drainage projects"
     ],
     "answerIndex": 1,
     "explanation": "Land markets push risk onto the poor.",
@@ -12877,10 +13704,10 @@ export const SECTION_08_UNITS: ArtUnit[] = [
    {
     "question": "The Burra Charter widened conservation significance to include what?",
     "options": [
-     "Only monuments with famous architects",
+     "The market value of famous architects' work",
      "Social, spiritual, and Indigenous values",
-     "Only the age of stone fabric alone",
-     "Only buildings listed by national governments"
+     "Minimum age thresholds for stone masonry",
+     "Eligibility for national tax exemptions"
     ],
     "answerIndex": 1,
     "explanation": "Community values join material authenticity.",
@@ -12894,10 +13721,10 @@ export const SECTION_08_UNITS: ArtUnit[] = [
    {
     "question": "A sustainable-city claim should be tested with which evidence?",
     "options": [
-     "Green imagery in promotional renderings only in the places",
+     "Tree cover depicted in promotional renderings",
      "Number of international awards won recently",
      "Tenure, displacement, carbon, and performance data",
-     "Height of the tallest new tower alone"
+     "Height and floor count of the tallest new tower"
     ],
     "answerIndex": 2,
     "explanation": "Outcomes, not imagery, prove sustainability.",
@@ -12906,10 +13733,10 @@ export const SECTION_08_UNITS: ArtUnit[] = [
    {
     "question": "In-situ upgrading is generally preferred over relocation because it does what?",
     "options": [
-     "Moves residents closer to flood-prone land on its own terms",
+     "Resettles households on cheaper floodplain plots",
      "Preserves livelihoods, networks, and resident investment",
      "Avoids providing water and sanitation services",
-     "Raises land values for outside developers only"
+     "Maximises land resale profits for outside developers"
     ],
     "answerIndex": 1,
     "explanation": "Place-based assets survive upgrading.",
@@ -12961,6 +13788,9 @@ export const SECTION_08_UNITS: ArtUnit[] = [
     "Slide: Earth building replastering repair scene — maintenance skill keeps fabric, stored carbon and local practice alive",
     "Slide: Schematic flood landscape with raised homes and mangroves — performance and residency decide whether adaptation succeeds",
     "Slide: Four source types matched to four project claims — each kind of evidence settles only part of a proposal",
+    "Slide: Warehouse section with two possible outcomes of workshop removal; say an addition can be legible yet damage historic fabric when removed.",
+    "Slide: Warehouse carbon table comparing ten and thirty years of operation; say the assessment period and grid emissions can change the result for reuse.",
+    "Slide: Market and transit map tracing a trader's walk from two homes; say a shorter neighbourhood route can coexist with longer journeys for displaced traders.",
     "Slide: Original schematic upgrading diagram: informal settlement paths, drainage, water points, tenure plots, flood l. Say: Mangroves, wetlands, floodable parks, and raised or amphibious housing manage water as landscape systems rather than only walls and pumps."
    ],
    "deepScript": [
@@ -13293,6 +14123,62 @@ export const SECTION_08_UNITS: ArtUnit[] = [
       {
        "source": "ipcc-ar6-wg2",
        "locator": "discussion of conservation, adaptive reuse and sustainable cities"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Warehouse section with two possible outcomes of workshop removal; say an addition can be legible yet damage historic fabric when removed.",
+     "narration": "Imagine taking the workshops back out of the converted warehouse. You can tell exactly where the new work meets the historic frame. Does that mean the conversion is reversible? Follow the removal all the way to the frame. Suppose the workshops come away only if you take part of the old structure with them. The addition was easy to recognise, yet removing it costs you historic fabric. Reverse the conditions. This time the workshops lift out cleanly, but a visitor can barely tell which parts of the warehouse are new. Here you have a strong case for reversibility and a weak one for legibility. To assess the actual proposal, mark the boundary between old and new on the warehouse section. Then describe what would remain along that boundary after removal. If the section only marks additions, the case for reversibility stays open.",
+     "slideTitle": "Taking the workshops back out",
+     "slideBullets": [
+      "Clearly distinguishable workshops might still damage the frame during removal.",
+      "Removable additions can leave visitors uncertain about the building's history.",
+      "Assess reversibility by identifying which historic fabric would survive removal."
+     ],
+     "sourceRefs": [
+      {
+       "source": "icomos-charters",
+       "locator": "Adaptive reuse and displacement"
+      },
+      {
+       "source": "icomos-charters",
+       "locator": "Significance and charters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Warehouse carbon table comparing ten and thirty years of operation; say the assessment period and grid emissions can change the result for reuse.",
+     "narration": "A warehouse conversion could come out ahead on carbon over ten years and fall behind over thirty. How could that happen if the frame stays put? Suppose refurbishing the warehouse for housing and workshops produces fewer emissions than demolishing it and building equivalent spaces. Suppose also that the converted building takes more electricity to run each year. Write down the initial saving from reuse. Then work out how much of that saving the extra electricity consumes each year, using the assumed emissions for each unit of electricity from the grid. If the annual difference stays constant, thirty years of it will eat up three times as much of the saving as ten. A cleaner grid would reduce that penalty for the same extra electricity. Report which period and which grid assumption put the conversion ahead.",
+     "slideTitle": "How long does the carbon saving last?",
+     "slideBullets": [
+      "Refurbishment may produce fewer initial emissions than demolition and replacement.",
+      "Higher annual electricity consumption could gradually erode the initial saving.",
+      "Grid emissions and assessment periods influence the comparison between building options."
+     ],
+     "sourceRefs": [
+      {
+       "source": "ipcc-ar6-wg3",
+       "locator": "buildings chapter: retrofit, embodied and operational emissions"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Market and transit map tracing a trader's walk from two homes; say a shorter neighbourhood route can coexist with longer journeys for displaced traders.",
+     "narration": "A market and transit interchange gets a retrofit, and the walk from nearby housing to transit gets shorter. Suppose traders tell you the project has actually cost them time. How could both accounts be right? Trace the walk twice for the same trader. Before the retrofit, home is nearby and the market is within walking distance. Afterwards, higher rents have forced the trader to move to housing farther away. The shorter path still benefits whoever lives at the old address. Using that address for both walks quietly drops the displaced trader from the assessment. Record travel time from each home to the market, then ask which traders could keep their housing and workspace. That gives you two findings worth reporting together. The interchange can improve access for nearby residents while taking time away from people whose livelihoods still depend on the market.",
+     "slideTitle": "Whose walk to market got shorter?",
+     "slideBullets": [
+      "The hypothetical retrofit shortens the route from nearby housing to transit.",
+      "Rising rents force a trader to move farther from work.",
+      "Following the same trader reveals travel costs that neighbourhood comparisons miss."
+     ],
+     "sourceRefs": [
+      {
+       "source": "un-habitat",
+       "locator": "Climate adaptation and sustainable cities"
+      },
+      {
+       "source": "elleh-1997",
+       "locator": "Adaptive reuse and displacement"
       }
      ]
     },

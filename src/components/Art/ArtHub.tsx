@@ -7,6 +7,7 @@ import {
   artUnitHref,
   artUnitsInSection,
 } from '@/lib/art/content'
+import { ART_IMAGE_RECORDS } from '@/lib/art/images'
 import {
   ART_MATERIALS_COSTS,
   ART_PATHS,
@@ -25,6 +26,67 @@ function hoursLabel(hours: number): string {
   return `${Number.isInteger(hours) ? hours : hours.toFixed(1)} hours`
 }
 
+/**
+ * Figure counts as actually rendered, derived from the unit index
+ * plus the hosted-image records: original diagrams, hosted images
+ * (one figure per rights-recorded image), and text-only image
+ * studies (image visuals with no hosted image — the work is
+ * described, no image shown). A unit's first image visual is
+ * replaced by its hosted figure when it has one, so text-only is
+ * image visuals minus units with both a record and an image
+ * visual; extra records render as additional figures.
+ */
+function figureCounts(units: typeof ART_UNIT_INDEX) {
+  const unitIds = new Set(units.map((u) => u.id))
+  const hosted = ART_IMAGE_RECORDS.filter((r) =>
+    r.unitIds.some((id) => unitIds.has(id)),
+  ).length
+  const hostedUnitIds = new Set(
+    ART_IMAGE_RECORDS.flatMap((r) => r.unitIds),
+  )
+  const replaced = units.filter(
+    (u) => u.imageCount > 0 && hostedUnitIds.has(u.id),
+  ).length
+  const counts = artCounts(units)
+  return {
+    diagrams: counts.diagrams,
+    hosted,
+    textOnly: counts.images - replaced,
+  }
+}
+
+function figureLabel(units: typeof ART_UNIT_INDEX): string {
+  const figures = figureCounts(units)
+  return (
+    `${figures.diagrams} original diagrams · ` +
+    `${figures.hosted} hosted images · ` +
+    `${figures.textOnly} text-only image studies (no image shown)`
+  )
+}
+
+/**
+ * Rights basis of the hosted images, grouped from the records
+ * themselves so the wording can never claim a licence the records
+ * do not carry. Library of Congress "no known restrictions" is a
+ * rights advisory, not a licence, and is worded as one.
+ */
+function rightsBasisLabel(): string {
+  const groups = new Map<string, number>()
+  for (const record of ART_IMAGE_RECORDS) {
+    const key = record.rights.program.startsWith('Library of Congress')
+      ? 'loc-advisory'
+      : record.rights.license
+    groups.set(key, (groups.get(key) ?? 0) + 1)
+  }
+  const parts = [...groups.entries()].map(([key, n]) =>
+    key === 'loc-advisory'
+      ? `${n} Library of Congress images whose rights advisory ` +
+        `says no known restrictions (an advisory, not a licence)`
+      : `${n} under ${key}`,
+  )
+  return parts.join(' and ')
+}
+
 export function ArtHub({ homeHref }: { homeHref: string }) {
   const counts = artCounts()
   const firstUnit = ART_UNIT_INDEX[0]
@@ -37,15 +99,15 @@ export function ArtHub({ homeHref }: { homeHref: string }) {
           Learn to see, learn what has been made across the world and
           why, learn to make, and learn to judge and steward. Every
           unit opens in plain English, then goes deeper with cited
-          sources, diagrams, rights-cleared images, flashcards, quiz,
-          and practice. Reading needs no account; signing in only
-          saves and syncs progress.
+          sources, diagrams, hosted images with credit lines where
+          rights allow and text-only studies where they do not,
+          flashcards, quiz, and practice. Reading needs no account;
+          signing in only saves and syncs progress.
         </p>
         <p className="art-meta">
           {counts.sections} sections · {counts.units} units ·{' '}
           {counts.cards} flashcards · {counts.quiz} quiz questions ·{' '}
-          {counts.visuals} visuals ({counts.diagrams} original
-          diagrams, {counts.images} image studies)
+          {figureLabel(ART_UNIT_INDEX)}
         </p>
         {firstUnit && (
           <p className="art-actions">
@@ -148,10 +210,10 @@ export function ArtHub({ homeHref }: { homeHref: string }) {
       </section>
 
       <p className="art-meta">
-        <Link href={homeHref}>Art home</Link> · Images are shown only
-        with a recorded rights basis (CC0, public domain, or CC BY)
-        and a credit line; works still in copyright are described and
-        linked, never imitated.
+        <Link href={homeHref}>Art home</Link> · Hosted images are
+        shown only with a credit line and a recorded rights basis:{' '}
+        {rightsBasisLabel()}. Works still in copyright are described
+        and linked, never imitated.
       </p>
     </main>
   )
@@ -181,7 +243,8 @@ export function ArtSectionPage({
           {counts.units} units · Normal {hoursLabel(counts.normalHours)}{' '}
           · Accelerated {counts.acceleratedUnits} units,{' '}
           {hoursLabel(counts.acceleratedHours)} · {counts.cards}{' '}
-          flashcards · {counts.quiz} quiz questions
+          flashcards · {counts.quiz} quiz questions ·{' '}
+          {figureLabel(units)}
         </p>
       </header>
       <ol className="art-unit-list">
@@ -198,7 +261,7 @@ export function ArtSectionPage({
             <p>{unit.outcome}</p>
             <p className="art-meta">
               {unit.cardCount} flashcards · {unit.quizCount} quiz ·{' '}
-              {unit.visualCount} visuals
+              {figureLabel([unit])}
             </p>
           </li>
         ))}

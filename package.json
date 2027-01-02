@@ -29,7 +29,7 @@
     "physics:gates": "node scripts/physics-gates.mjs",
     "earth-astronomy:gates": "node scripts/earth-astronomy-gates.mjs --self-test",
     "faithtech:content": "node scripts/generate-faithtech-content.mjs",
-    "art:gates": "python3 scripts/art-label-agreement-gate.py --self-test && python3 scripts/art-label-agreement-gate.py"
+    "art:gates": "python3 scripts/art-label-agreement-gate.py --self-test && python3 scripts/art-label-agreement-gate.py && node scripts/art-production-wording-gate.mjs --self-test && node scripts/art-production-wording-gate.mjs && node scripts/art-diagram-gate.mjs --self-test"
   },
   "dependencies": {
     "@amap/amap-jsapi-loader": "^1.0.1",

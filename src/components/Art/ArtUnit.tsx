@@ -10,6 +10,8 @@ import { applyLocalAction, loadLocalState } from '@/lib/study/local-state'
 import { gradeCardSm2 } from '@/lib/study/polish-logic'
 import type { SectionState } from '@/components/Study/StudySection'
 import { ArtLecturePlayer } from './ArtLecturePlayer'
+import { readerText } from './readerText'
+import { diagramAlt, diagramStructure } from '@/lib/art/diagram-spec'
 
 /**
  * Art unit page: plain-English entry, cited study layer, visuals
@@ -120,14 +122,14 @@ export interface ArtUnitPageProps {
 
 function CitationLine({
   refs,
-  synthesis,
   sourceLabels,
 }: {
   refs?: { source: string; locator: string }[]
-  synthesis?: string
   sourceLabels: Record<string, string>
 }) {
-  if (synthesis) return <p className="art-citation">{synthesis}</p>
+  // Items without sourceRefs carry an internal synthesis
+  // justification in the data; that provenance note is not reader
+  // copy and is never rendered.
   if (!refs?.length) return null
   return (
     <p className="art-citation">
@@ -139,138 +141,95 @@ function CitationLine({
 }
 
 /**
- * Original code-drawn diagram. The schematic form is chosen from
- * the visual's spec (color system, perspective, layers, timeline,
- * plan, or composition grid); values are computed in code, never
- * hand-typed figure data. The spec text stays visible as the
- * diagram brief so the drawing never pretends to be the artwork.
+ * Original diagram, drawn from the visual's own authored spec:
+ * labelled panels, an ordered step sequence, or a single labelled
+ * description panel (see diagram-spec.ts). No generic stock
+ * drawing is substituted, and the accessible name lists the same
+ * labels the panels show. The caption states the teaching point.
  */
+function DiagramGlyph({ label }: { label: string }) {
+  const t = label.toLowerCase()
+  const kind = /circle|sphere|wheel|round|ellipse|oval|disc|disk/.test(t)
+    ? 'circle'
+    : /layer|stack|strata|band|level|tier|ground|support|varnish|glaze/.test(t)
+      ? 'layers'
+      : /grid|weave|warp|weft|tile|mosaic|checker|draft/.test(t)
+        ? 'grid'
+        : /line|hatch|stroke|contour|edge|axis|path|route|flow|arrow/.test(t)
+          ? 'path'
+          : /plan|room|gallery|building|temple|church|city|house|tomb|frame|window|door|panel|screen/.test(t)
+            ? 'frame'
+            : /scale|bar|chart|graph|curve|value|tone|proportion|ratio/.test(t)
+              ? 'bars'
+              : 'mark'
+  return (
+    <svg className="art-diagram-glyph" viewBox="0 0 48 36" aria-hidden="true">
+      {kind === 'circle' && <circle cx={24} cy={18} r={13} className="art-diagram-shape" />}
+      {kind === 'layers' &&
+        [0, 1, 2].map((i) => (
+          <rect key={i} x={6} y={5 + i * 10} width={36} height={7} className="art-diagram-shape" />
+        ))}
+      {kind === 'grid' &&
+        [0, 1, 2].map((r) =>
+          [0, 1, 2].map((c) => (
+            <rect key={`${r}-${c}`} x={9 + c * 11} y={4 + r * 10} width={9} height={8} className="art-diagram-shape" />
+          )),
+        )}
+      {kind === 'path' && (
+        <>
+          <path d="M4 30 C16 8, 30 28, 42 8" className="art-diagram-stroke" fill="none" />
+          <circle cx={4} cy={30} r={3} className="art-diagram-dot" />
+          <circle cx={42} cy={8} r={3} className="art-diagram-dot" />
+        </>
+      )}
+      {kind === 'frame' && (
+        <>
+          <rect x={6} y={4} width={36} height={28} className="art-diagram-shape" />
+          <rect x={18} y={14} width={12} height={18} className="art-diagram-shape" />
+        </>
+      )}
+      {kind === 'bars' &&
+        [8, 16, 24].map((h, i) => (
+          <rect key={i} x={8 + i * 12} y={32 - h} width={8} height={h} className="art-diagram-shape" />
+        ))}
+      {kind === 'mark' && (
+        <>
+          <circle cx={16} cy={14} r={8} className="art-diagram-shape" />
+          <rect x={26} y={18} width={16} height={12} className="art-diagram-shape" />
+        </>
+      )}
+    </svg>
+  )
+}
+
 function ArtDiagram({ visual }: { visual: ArtVisual }) {
-  const spec = visual.spec.toLowerCase()
-  const kind = /color|hue|chroma|wheel/.test(spec)
-    ? 'color'
-    : /perspective|vanishing|horizon/.test(spec)
-      ? 'perspective'
-      : /layer|stratigraph|stack|support|ground/.test(spec)
-        ? 'layers'
-        : /timeline|minute|sequence|stage/.test(spec)
-          ? 'timeline'
-          : /plan|section|elevation|building|city/.test(spec)
-            ? 'plan'
-            : 'composition'
+  const structure = diagramStructure(visual.spec)
+  const items = structure.items.map((item) => readerText(item)).filter(Boolean)
+  const alt = diagramAlt({ layout: structure.layout, items })
   return (
     <figure className="art-figure">
-      <svg
-        className="art-diagram"
-        viewBox="0 0 320 200"
+      <div
+        className={`art-diagram art-diagram-${structure.layout}`}
         role="img"
-        aria-label={visual.altDraft}
+        aria-label={alt}
       >
-        <title>{visual.altDraft}</title>
-        {kind === 'color' &&
-          Array.from({ length: 12 }, (_, i) => {
-            const a = (i / 12) * Math.PI * 2
-            return (
-              <circle
-                key={i}
-                cx={160 + Math.cos(a) * 62}
-                cy={100 + Math.sin(a) * 62}
-                r={20}
-                className={`art-diagram-swatch art-diagram-swatch-${i % 4}`}
-              />
-            )
-          })}
-        {kind === 'color' && (
-          <circle cx={160} cy={100} r={26} className="art-diagram-neutral" />
-        )}
-        {kind === 'perspective' && (
-          <>
-            <line x1={10} y1={70} x2={310} y2={70} className="art-diagram-line" />
-            {[0, 1, 2, 3, 4, 5].map((i) => (
-              <line
-                key={i}
-                x1={20 + i * 56}
-                y1={195}
-                x2={160}
-                y2={70}
-                className="art-diagram-line"
-              />
-            ))}
-            <rect x={120} y={45} width={80} height={90} className="art-diagram-box" />
-            <circle cx={160} cy={70} r={4} className="art-diagram-point" />
-          </>
-        )}
-        {kind === 'layers' &&
-          ['Varnish', 'Paint', 'Ground', 'Support'].map((label, i) => (
-            <g key={label}>
-              <rect
-                x={60}
-                y={30 + i * 40}
-                width={200}
-                height={32}
-                className={`art-diagram-layer art-diagram-layer-${i}`}
-              />
-              <text x={160} y={51 + i * 40} textAnchor="middle" className="art-diagram-label">
-                {label}
-              </text>
-            </g>
-          ))}
-        {kind === 'timeline' && (
-          <>
-            <line x1={20} y1={100} x2={300} y2={100} className="art-diagram-line" />
-            {[0, 1, 2, 3].map((i) => (
-              <g key={i}>
-                <circle cx={40 + i * 80} cy={100} r={14} className="art-diagram-point" />
-                <text x={40 + i * 80} y={140} textAnchor="middle" className="art-diagram-label">
-                  {`Step ${i + 1}`}
-                </text>
-              </g>
-            ))}
-          </>
-        )}
-        {kind === 'plan' && (
-          <>
-            <rect x={50} y={35} width={220} height={130} className="art-diagram-box" />
-            <rect x={50} y={35} width={90} height={70} className="art-diagram-box" />
-            <rect x={180} y={105} width={90} height={60} className="art-diagram-box" />
-            <circle cx={160} cy={100} r={24} className="art-diagram-box" />
-          </>
-        )}
-        {kind === 'composition' && (
-          <>
-            {[1, 2].map((i) => (
-              <line
-                key={`v${i}`}
-                x1={(320 / 3) * i}
-                y1={10}
-                x2={(320 / 3) * i}
-                y2={190}
-                className="art-diagram-grid"
-              />
-            ))}
-            {[1, 2].map((i) => (
-              <line
-                key={`h${i}`}
-                x1={10}
-                y1={(200 / 3) * i}
-                x2={310}
-                y2={(200 / 3) * i}
-                className="art-diagram-grid"
-              />
-            ))}
-            <circle cx={107} cy={67} r={34} className="art-diagram-box" />
-            <rect x={180} y={110} width={90} height={55} className="art-diagram-box" />
-            <line x1={20} y1={185} x2={300} y2={30} className="art-diagram-line" />
-          </>
-        )}
-      </svg>
+        {items.map((item, i) => (
+          <div className="art-diagram-panel" key={`${i}-${item}`}>
+            <DiagramGlyph label={item} />
+            <span className="art-diagram-panel-label">
+              {structure.layout === 'sequence' && (
+                <span className="art-diagram-step">{i + 1}. </span>
+              )}
+              {item}
+            </span>
+          </div>
+        ))}
+      </div>
       <figcaption>
-        <span className="art-figure-role">{visual.role}.</span>{' '}
-        {visual.captionDraft}
-        <details>
-          <summary>Diagram brief</summary>
-          <p>{visual.spec}</p>
-        </details>
+        <span className="art-figure-role">
+          {readerText(visual.role)}.
+        </span>{' '}
+        {readerText(visual.captionDraft)}
       </figcaption>
     </figure>
   )
@@ -291,10 +250,14 @@ function ArtImageFigure({ record }: { record: ArtImageRecord }) {
   return (
     <figure className="art-figure">
       {failed ? (
-        <div className="art-image-fallback" role="img" aria-label={record.text.altText}>
+        <div
+          className="art-image-fallback"
+          role="img"
+          aria-label={readerText(record.text.altText)}
+        >
           <p>
-            Image not yet uploaded. The work itself is at the holding
-            institution:
+            This image could not be loaded here. The work itself is
+            at the holding institution:
           </p>
           <p>
             <a href={work.objectUrl} target="_blank" rel="noreferrer">
@@ -309,13 +272,13 @@ function ArtImageFigure({ record }: { record: ArtImageRecord }) {
         <img
           className="art-image"
           src={artImageUrl(record.id, zoom ? 'zoom' : 'display')}
-          alt={record.text.altText}
+          alt={readerText(record.text.altText)}
           loading="lazy"
           onError={() => (zoom ? setZoomFailed(true) : setFailed(true))}
         />
       )}
       {zoomFailed && (
-        <p className="art-meta">Zoom derivative not yet uploaded.</p>
+        <p className="art-meta">The larger view could not be loaded.</p>
       )}
       <figcaption>
         <p>
@@ -323,11 +286,11 @@ function ArtImageFigure({ record }: { record: ArtImageRecord }) {
           {work.dimensions}. {work.institution}
           {work.accession ? `, ${work.accession}` : ''}.
         </p>
-        <p>{record.text.caption}</p>
+        <p>{readerText(record.text.caption)}</p>
         <p className="art-credit">{record.rights.attributionLine}</p>
         <details>
           <summary>Describe this image</summary>
-          <p>{record.text.longDescription}</p>
+          <p>{readerText(record.text.longDescription)}</p>
         </details>
         {!failed && (
           <p className="art-actions">
@@ -366,12 +329,14 @@ function ArtVisualPanel({
   return (
     <figure className="art-figure art-figure-describe">
       <figcaption>
-        <p className="art-eyebrow">Image study</p>
-        <p>
-          <span className="art-figure-role">{visual.role}.</span>{' '}
-          {visual.captionDraft}
+        <p className="art-eyebrow">
+          Text-only image study — no image is shown here
         </p>
-        <p>{visual.spec}</p>
+        <p>
+          <span className="art-figure-role">{readerText(visual.role)}.</span>{' '}
+          {readerText(visual.captionDraft)}
+        </p>
+        {readerText(visual.spec) && <p>{readerText(visual.spec)}</p>}
         {visual.holderName && visual.holderUrl && (
           <p className="art-meta">
             See the work at{' '}
@@ -382,8 +347,8 @@ function ArtVisualPanel({
           </p>
         )}
         <details>
-          <summary>Describe this image</summary>
-          <p>{visual.altDraft}</p>
+          <summary>What to look for</summary>
+          <p>{readerText(visual.altDraft)}</p>
         </details>
       </figcaption>
     </figure>
@@ -439,7 +404,6 @@ function Flashcards({
           <p>{card.back}</p>
           <CitationLine
             refs={card.sourceRefs}
-            synthesis={card.synthesis}
             sourceLabels={sourceLabels}
           />
           <p className="art-actions">
@@ -558,7 +522,6 @@ function Quiz({
               <p>{q.explanation}</p>
               <CitationLine
                 refs={q.sourceRefs}
-                synthesis={q.synthesis}
                 sourceLabels={sourceLabels}
               />
             </>
@@ -723,10 +686,31 @@ export function ArtUnitPage(props: ArtUnitPageProps) {
         ? 'in progress'
         : 'not started'
   }, [ctx, unit.id])
-  // Pilot image records attach to the unit's first image visual;
-  // other image visuals render their describe-and-link panel.
-  const firstImageVisual = unit.visuals.findIndex((v) => v.kind === 'image')
-  const imageAssigned = firstImageVisual >= 0 && images.length > 0
+  // A hosted record attaches to the image visual whose authored
+  // caption it carries (record captions are the teaching clause of
+  // the pack captionDraft, whose tombstone half renders from the
+  // record's work fields). Positional attachment would put a
+  // surviving record in a removed record's slot. Records matching
+  // no visual render after the visuals; unmatched image visuals
+  // render their text-only panel.
+  const normalizeCaption = (text: string) =>
+    text.toLowerCase().replace(/\s+/g, ' ').trim().replace(/\.$/, '')
+  const imageByVisual = new Map<number, ArtImageRecord>()
+  const unassignedImages: ArtImageRecord[] = []
+  for (const record of images) {
+    const caption = normalizeCaption(record.text.caption)
+    const visualIndex = unit.visuals.findIndex(
+      (visual, i) =>
+        visual.kind === 'image' &&
+        !imageByVisual.has(i) &&
+        caption.length > 0 &&
+        normalizeCaption(visual.captionDraft).length > 0 &&
+        (normalizeCaption(visual.captionDraft).includes(caption) ||
+          caption.includes(normalizeCaption(visual.captionDraft))),
+    )
+    if (visualIndex >= 0) imageByVisual.set(visualIndex, record)
+    else unassignedImages.push(record)
+  }
 
   return (
     <main className="art-page">
@@ -812,7 +796,7 @@ export function ArtUnitPage(props: ArtUnitPageProps) {
                 <h3>Short lecture outline</h3>
                 <ol>
                   {unit.lecture.shortBeats.map((beat) => (
-                    <li key={beat}>{beat}</li>
+                    <li key={beat}>{readerText(beat)}</li>
                   ))}
                 </ol>
               </div>
@@ -820,7 +804,7 @@ export function ArtUnitPage(props: ArtUnitPageProps) {
                 <h3>Deep lecture outline</h3>
                 <ol>
                   {unit.lecture.deepBeats.map((beat) => (
-                    <li key={beat}>{beat}</li>
+                    <li key={beat}>{readerText(beat)}</li>
                   ))}
                 </ol>
               </div>
@@ -840,7 +824,6 @@ export function ArtUnitPage(props: ArtUnitPageProps) {
                   {bullet.text}
                   <CitationLine
                     refs={bullet.sourceRefs}
-                    synthesis={bullet.synthesis}
                     sourceLabels={sourceLabels}
                   />
                 </li>
@@ -856,10 +839,10 @@ export function ArtUnitPage(props: ArtUnitPageProps) {
           <ArtVisualPanel
             key={i}
             visual={visual}
-            image={i === firstImageVisual ? images[0] : undefined}
+            image={imageByVisual.get(i)}
           />
         ))}
-        {images.slice(imageAssigned ? 1 : 0).map((record) => (
+        {unassignedImages.map((record) => (
           <ArtImageFigure key={record.id} record={record} />
         ))}
       </section>

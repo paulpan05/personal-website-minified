@@ -100,8 +100,8 @@ export interface ArtImageRecord {
 }
 
 /**
- * Rights-cleared records (119: Wave A 56 in sections 1, 2, 3, 4,
- * 10; Wave B+C 63 in sections 5, 6, 8, 9, 11, 12, 13). Generated
+ * Rights-cleared records (118: Wave A 56 in sections 1, 2, 3, 4,
+ * 10; Wave B+C 62 in sections 5, 6, 8, 9, 11, 12, 13). Generated
  * data lives in ./image-records so this module's
  * client-imported helpers stay small; the records themselves are
  * only reached through the functions below on the server and in

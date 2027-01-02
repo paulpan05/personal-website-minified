@@ -184,11 +184,13 @@ export const SECTION_13_UNITS: ArtUnit[] = [
    },
    {
     "kind": "image",
-    "spec": "CC0/PD candidate: exterior or great-hall view of a large encyclopedic museum from its own open-access program; verify per-image license at build.",
+    "spec": ": exterior or great-hall view of a large encyclopedic museum from its own open-access program.",
     "role": "Shows scale as an argument",
     "altDraft": "A vast museum hall with visitors dwarfed by the architecture.",
-    "captionDraft": "Breadth made architectural: the encyclopedic promise.",
-    "imageQuery": "Met Open Access museum building public domain"
+    "captionDraft": "stereo-travel co, Metropolitan Art Museum (1909), 1 photograph : print on card mount ; mount 9 x 18 cm (stereograph format). Library of Congress, STEREO U.S. GEOG FILE - New York -- New York  City -- Buildings -- Metropolitan Museum of Art [item] [P&P]. Breadth made architectural: the encyclopedic promise. The holder dates this work to 1909; no exact day is recorded, so do not cite a precise date.",
+    "imageQuery": "Met Open Access museum building public domain",
+    "holderName": "Library of Congress",
+    "holderUrl": "https://www.loc.gov/item/2017656122/"
    },
    {
     "kind": "diagram",
@@ -313,7 +315,7 @@ export const SECTION_13_UNITS: ArtUnit[] = [
    {
     "question": "A house museum restores rooms to 1910 and removes later changes. This choice is best described as what?",
     "options": [
-     "A neutral act with no interpretation",
+     "Neutral preservation of the house's history",
      "A loan decision about other museums",
      "A pricing decision about admission fees",
      "Selecting one date as the story told"
@@ -332,7 +334,7 @@ export const SECTION_13_UNITS: ArtUnit[] = [
     "options": [
      "A public trust serving society's benefit",
      "A private owner free to sell at will",
-     "A vault closed to all public access",
+     "A private vault reserved for depositors",
      "A shop that prices objects for buyers"
     ],
     "answerIndex": 0,
@@ -348,9 +350,9 @@ export const SECTION_13_UNITS: ArtUnit[] = [
     "question": "A community museum differs most from an encyclopedic one in what?",
     "options": [
      "Its building must be a former house",
-     "Its labels are always shorter in length",
+     "Its labels follow a shorter word limit",
      "Authority rests with the heritage group",
-     "It never lends objects to anyone else"
+     "Its loans must stay within the district"
     ],
     "answerIndex": 2,
     "explanation": "Governance and interpretive authority, not size, define the type.",
@@ -418,6 +420,9 @@ export const SECTION_13_UNITS: ArtUnit[] = [
     "Slide: Vast encyclopedic hall beside a declaration page and an object record — a defense of breadth does not document how any object arrived",
     "Slide: House room shown against a sliding date marker — fixing one year turns the rooms into an interpretation",
     "Slide: Column comparison with governing body, funding and mission linked by arrows — ownership changes pressures even within one type",
+    "Slide: Metropolitan Art Museum hall with visitors as a measure of scale; say the same architectural scale could serve different founding purposes",
+    "Slide: Cabinet of curiosities timeline from private possession to a proposed public loan; say opening a collection can leave the founder’s authority intact",
+    "Slide: Community label worksheet comparing past and present tense; say changing one verb can change whose agreement a label claims",
     "Slide: practice prompt; say how the rubric will judge the attempt."
    ],
    "deepScript": [
@@ -714,6 +719,70 @@ export const SECTION_13_UNITS: ArtUnit[] = [
       {
        "source": "alexander-2017",
        "locator": "chapters on museum organization and governance"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Metropolitan Art Museum hall with visitors as a measure of scale; say the same architectural scale could serve different founding purposes",
+     "narration": "The visitors in the 1909 stereograph of the Metropolitan Art Museum give you a way to measure the hall without knowing its dimensions. Imagine the same view with every visitor removed. You could still describe a vast interior, but you would lose the comparison that makes a person seem so small. That relationship gives some force to the idea that the building prepares visitors for a collection of extraordinary breadth. How far can you take that reading? Suppose a national museum built an equally imposing hall to express the importance of a single political community. The figures would look just as small. To distinguish those purposes, you would need to know which collections the hall leads to and why the museum brought them together. Even the date needs a little care. The Library of Congress dates the stereograph to 1909, without specifying a day. That year belongs to the view and tells you neither when the museum was founded nor when the hall was built.",
+     "slideTitle": "What the vast hall can tell us",
+     "slideBullets": [
+      "Visitors provide a human measure of the Metropolitan Art Museum hall.",
+      "An imposing entrance could express national importance or encyclopedic breadth.",
+      "The stereograph’s recorded year supplies no founding date for the museum."
+     ],
+     "sourceRefs": [
+      {
+       "source": "duncan-1995",
+       "locator": "introduction and case chapters"
+      },
+      {
+       "source": "alexander-2017",
+       "locator": "discussion of four founding logics"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Cabinet of curiosities timeline from private possession to a proposed public loan; say opening a collection can leave the founder’s authority intact",
+     "narration": "Suppose a prince opens a cabinet of curiosities to the public and leaves every rare piece exactly where it was. Has anything changed about what the collection teaches? One answer is that the same display can still impress visitors with the power of the person who gathered it. Another is that visitors can learn from the very arrangement that once signaled the collector’s learning. Bennett gives us a reason to take both answers seriously. The power to arrange what other people learn can survive the decision to let them in. Imagine that the founding document promises public education and that a later dispute concerns a loan. One side argues that lending a rarity would extend access to it. The other argues that removing it would break a comparison visitors make in the cabinet. To weigh those arguments, find out which public the founding document names and whether it says anything about keeping the collection together for study.",
+     "slideTitle": "A prince opens the cabinet",
+     "slideBullets": [
+      "Public access can preserve a collector’s original arrangement of rarities.",
+      "A loan might extend access while weakening comparisons within the cabinet.",
+      "The founding document may clarify which public the collection should serve."
+     ],
+     "sourceRefs": [
+      {
+       "source": "alexander-2017",
+       "locator": "collecting before public museums: princely collections, treasuries, cabinets of curiosities"
+      },
+      {
+       "source": "bennett-1995",
+       "locator": "exhibitionary complex"
+      },
+      {
+       "source": "macdonald-2011",
+       "locator": "chapters on museum history and purposes"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Community label worksheet comparing past and present tense; say changing one verb can change whose agreement a label claims",
+     "narration": "Who gets to say we on a museum label? Imagine a community museum where a label reads, “We kept these things together because they tell our history.” Try reading that sentence as a member of the community who disagrees with the selection. Does the word we leave any room for your account? Karp and Lavine’s question about voice becomes especially useful if you change just one verb. Replace kept with keep. The first version claims to speak for people who made a decision in the past. The second makes everyone included in that we sound committed to the arrangement today. Ask who chose the wording, who can challenge it, and whose judgment counts when two accounts conflict. A governing body accountable to the community could still let its loudest members write every label. Evidence that members with a different account could get the wording changed would tell you more about their authority than any number of labels written in the first person.",
+     "slideTitle": "Who speaks through the word we?",
+     "slideBullets": [
+      "A shared voice can conceal disagreement about which things belong together.",
+      "Present tense can imply continuing agreement with an earlier collecting decision.",
+      "The power to revise labels reveals whose interpretation carries authority."
+     ],
+     "sourceRefs": [
+      {
+       "source": "karp-lavine-1991",
+       "locator": "introduction: poetics and politics of display"
+      },
+      {
+       "source": "macdonald-2011",
+       "locator": "chapters on community and identity museums"
       }
      ]
     },
@@ -1078,11 +1147,12 @@ export const SECTION_13_UNITS: ArtUnit[] = [
    },
    {
     "kind": "image",
-    "spec": "CC0/PD candidate: museum storage or registrar workspace published open access by a museum; verify license; no restricted objects shown.",
+    "spec": "Text-only image study — no image is reproduced on this page. Inspect the work at the holder record linked below. This work comes from an Indigenous community: use the community and maker names in the holder record, and do not treat the object as a generic type.",
     "role": "Grounds care capacity",
-    "altDraft": "Rows of shelved collection objects in museum storage.",
-    "captionDraft": "Capacity to care is part of every acquisition.",
-    "imageQuery": "Smithsonian Open Access museum storage"
+    "altDraft": "A measured drawing sheet shows the plan and profile of a Columbia River gillnet fishing boat in fine line work.",
+    "captionDraft": "Oregon cultural trust, nice, brian, trenner, gary, iii, brown, randy, dreke, adam, buckmaster, bruce, dahlen, leslye, tolonen, mats, marsh, peter, swerdloff, lucien, espelund, dale, council of american maritime museums, james f. and marion l. miller foundation, chrysler, reynolds, earl, demase, steve, historic american engineering record, croteau, todd a., traditional small craft association, zimmerman, larissa, thayer, james b., sr, norgaard, ralph, green, david, san juan engineering, johnson, sam, hydraulic marine engineering company, wessinger, joseph, soderberg, mike, clatsop community college, christianson, justine, buckmaster, lynn, hlb otak, barbey, anne, lankton, helena barbey, mr. and mrs. w. c. lawrence iii, demase, clarence, mike wollaston/ewing street moorings, smith, emmett, columbia river maritime museum, clatsop community college historic preservation program, columbia boat building company, weilepp, bruce, jackson foundation, Gillnet Fishing Vessel BUE GIRL, Columbia River Maritime Museum Storage, Astoria, Clatsop County, OR (Documentation compiled after 1968), Photo(s): 2, Measured Drawing(s): 3, Data Page(s): 9, Photo Caption Page(s): 1. Capacity to care is part of every acquisition.",
+    "imageQuery": "Smithsonian Open Access museum storage",
+    "holderUrl": "https://www.loc.gov/item/or0590/"
    }
   ],
   "cards": [
@@ -1185,7 +1255,7 @@ export const SECTION_13_UNITS: ArtUnit[] = [
     "options": [
      "Accept it and sell it for operating cash",
      "Refuse or redirect it on mission grounds",
-     "Accept it, since free art is always gain",
+     "Accept it because the gift saves purchase funds",
      "Accept it but hide it in deep storage"
     ],
     "answerIndex": 1,
@@ -1201,9 +1271,9 @@ export const SECTION_13_UNITS: ArtUnit[] = [
     "question": "A donor barred sale of a gift forever. Fifty years on, staff want to sell. They should do what?",
     "options": [
      "Examine the instrument and seek valid modification under applicable law",
-     "Re-label the object as a loan instead on its own terms as the main point",
-     "Ignore the term as merely a courtesy without further qualification",
-     "Sell quietly and hope nobody notices it for the works discussed"
+     "Reclassify the gift as an expired loan to clear it for sale",
+     "Treat the restriction as a courtesy that lapses after fifty years",
+     "Arrange a private sale to avoid triggering the donor's restriction"
     ],
     "answerIndex": 0,
     "explanation": "Restrictions bind unless validly modified or released under applicable law, after examining the gift instrument and the relevant legal procedure.",
@@ -1235,9 +1305,9 @@ export const SECTION_13_UNITS: ArtUnit[] = [
     "question": "Deaccession to return an object to its source community is best classed as what?",
     "options": [
      "An ethical or legal duty disposal",
-     "A routine duplicate disposal only",
+     "A routine removal of duplicates",
      "A fundraising sale for operations",
-     "A breach of trust in every case"
+     "A breach of the duty to retain"
     ],
     "answerIndex": 0,
     "explanation": "Return can be a duty-based reason, distinct from deficit selling.",
@@ -1249,7 +1319,7 @@ export const SECTION_13_UNITS: ArtUnit[] = [
      "Storage space for the trustee's objects",
      "The trustee's taste being old-fashioned",
      "Conflict between fiduciary and private roles",
-     "Admission pricing for trustee guests in this account"
+     "Discounted auction admission for trustees"
     ],
     "answerIndex": 2,
     "explanation": "ICOM section 8 requires managing conflicts of interest.",
@@ -1300,6 +1370,9 @@ export const SECTION_13_UNITS: ArtUnit[] = [
     "Slide: rows of shelved objects in museum storage — capacity to care is a gate that even a fine, well-documented work can fail",
     "Slide: two donor conditions side by side, one inconvenient and one impossible — neither lets the museum release itself",
     "Slide: fork diagram of sale proceeds with one barred branch — each document checks a different part of the print decision",
+    "Slide: Bue Girl plan and profile paired with storage and display measurements; say a display condition can reopen the question of care capacity",
+    "Slide: Two print copies matched to purchase and gift records in a table; say identical prints can carry different restrictions on disposal",
+    "Slide: Deaccession timeline marking removal, public announcement, sale and subsequent acquisition; say the timing of disclosure determines which decisions the public could question beforehand",
     "Slide: practice prompt; say how the rubric will judge the attempt."
    ],
    "deepScript": [
@@ -1600,6 +1673,74 @@ export const SECTION_13_UNITS: ArtUnit[] = [
       {
        "source": "macdonald-2011",
        "locator": "chapters on accountability and transparency"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Bue Girl plan and profile paired with storage and display measurements; say a display condition can reopen the question of care capacity",
+     "narration": "From above, how much room would a fishing vessel occupy? From the side, how high would the storage space have to be? The measured drawings of the Columbia River gillnet boat Bue Girl let you pose those questions together. Suppose a museum considering a similar gift finds that the plan fits its available floor space. Until someone compares the profile with the height available, the claim that the boat fits is premature. Even if both measurements work, imagine that the donor requires continuous display. The museum has just measured the wrong room. It needs to repeat the comparison in the space where visitors would see the vessel. Then it needs to explain how it could conserve the boat while honoring that condition. Here a restriction discovered at the last acquisition gate sends you back to the care decision you thought you had already made. No such gift condition is established by the drawings of Bue Girl.",
+     "slideTitle": "Does the vessel fit the right room?",
+     "slideBullets": [
+      "The boat’s plan and profile answer different questions about available space.",
+      "Continuous display would require measurements of the proposed public gallery.",
+      "Gift conditions can force a museum to reconsider its conservation capacity."
+     ],
+     "sourceRefs": [
+      {
+       "source": "icom-2017",
+       "locator": "section 2: collections held in trust; care duties"
+      },
+      {
+       "source": "gerstenblith-2019",
+       "locator": "chapters on gifts, restrictions, and cy pres"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Two print copies matched to purchase and gift records in a table; say identical prints can carry different restrictions on disposal",
+     "narration": "Two copies of a print can be interchangeable for display and quite different when the museum considers letting one go. Suppose the museum purchased one copy and received the other as a gift on condition that it never be sold. A proposal to sell the duplicate leaves out the very fact that could decide the case. Which copy does the museum mean? Match each print to its acquisition paperwork before recommending a disposal method. If the proposed sale concerns the gift, the restriction blocks it unless validly changed or released under the applicable law. Could the museum transfer that copy to another public collection instead? A ban on sale alone tells you too little to approve a transfer. Read the full deed for grouping and display obligations that a transfer might break. Choosing the purchased copy would still require its own policy review and a permitted destination for any proceeds.",
+     "slideTitle": "Which duplicate can leave?",
+     "slideBullets": [
+      "Each print needs to be matched with its own acquisition records.",
+      "A transfer could conflict with obligations concerning display or grouping.",
+      "Selling the purchased copy still requires compliance with collections policy."
+     ],
+     "sourceRefs": [
+      {
+       "source": "gerstenblith-2019",
+       "locator": "restricted gifts: gift instrument, jurisdiction, and statutory modification procedures"
+      },
+      {
+       "source": "icom-2017",
+       "locator": "2.14-2.16: methods of disposal"
+      },
+      {
+       "source": "alexander-2017",
+       "locator": "chapters on collections policy"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Deaccession timeline marking removal, public announcement, sale and subsequent acquisition; say the timing of disclosure determines which decisions the public could question beforehand",
+     "narration": "Imagine reading a published report that says the museum informed the public about a sale and used the money for acquisitions. Both statements might be accurate even if the public first heard about the sale after the money was spent. Reconstruct the sequence by dating the decision to remove the print, the public announcement, the sale and the purchase that followed. Notice where an announcement between removal and sale would fall. People could have known about the proposed sale while having had no chance to question the decision to remove the print beforehand. Compare that sequence with the museum’s published policy for the year of the decision. If the policy says nothing about timing, report when people learned of each step and leave the question of a notice violation open. The provision on sale proceeds can help you assess the purchase, but it cannot supply a missing deadline for public notice.",
+     "slideTitle": "When did the public find out?",
+     "slideBullets": [
+      "A public announcement can follow formal removal while preceding the sale.",
+      "Compare the announcement date with the policy applicable at the time.",
+      "Rules governing sale proceeds cannot establish a deadline for public disclosure."
+     ],
+     "sourceRefs": [
+      {
+       "source": "macdonald-2011",
+       "locator": "chapters on accountability and transparency"
+      },
+      {
+       "source": "macdonald-2011",
+       "locator": "chapters on ethics as historically situated"
+      },
+      {
+       "source": "icom-2017",
+       "locator": "2.16 proceeds"
       }
      ]
     },
@@ -1973,10 +2114,10 @@ export const SECTION_13_UNITS: ArtUnit[] = [
    },
    {
     "kind": "image",
-    "spec": "CC0/PD candidate: verso of a painting showing labels and inventory marks, from museum open access; verify license.",
+    "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
     "role": "Shows object-borne evidence",
-    "altDraft": "The back of a painting covered with old labels and numbers.",
-    "captionDraft": "The object carries part of its own archive.",
+    "altDraft": "No image is shown for this study. The back of a painting covered with old labels and numbers.",
+    "captionDraft": "Text-only study: The object carries part of its own archive.",
     "imageQuery": "Met Open Access painting verso labels"
    }
   ],
@@ -2054,7 +2195,7 @@ export const SECTION_13_UNITS: ArtUnit[] = [
      "That export was lawful and dated clearly",
      "That the head is carved from real stone",
      "That a dealer once photographed the head",
-     "That the stone head exists at all today"
+     "That the head remains intact today"
     ],
     "answerIndex": 0,
     "explanation": "A stamp without date or licence shows neither lawful nor timed export.",
@@ -2127,7 +2268,7 @@ export const SECTION_13_UNITS: ArtUnit[] = [
     "question": "Publishing a known provenance gap is required chiefly because what?",
     "options": [
      "Gaps raise the object's market price",
-     "Insurers demand gaps in every record",
+     "Insurers use published gaps to set premiums",
      "Claimants cannot challenge hidden history",
      "Labels look better with bracketed dates"
     ],
@@ -2142,7 +2283,7 @@ export const SECTION_13_UNITS: ArtUnit[] = [
    }
   ],
   "practice": {
-   "prompt": "Using synthetic dossiers A and B, build both chains as dated link tables, grade each link strong or weak, bracket the gaps, and write the acquisition recommendation for each under ICOM 2.3 and AAMD 2013.",
+   "prompt": "Using synthetic dossiers A and B, build both chains as dated link tables, grade each link strong or weak, bracket the gaps, and write the acquisition recommendation for each under ICOM 2.3 and AAMD 2013. The two dossiers are supplied in this unit's study text above, under 'Synthetic dossier A: the gapped painting' and 'Synthetic dossier B: the surfaced antiquity' — work from those texts; no separate dossier file is provided. Inspect the specific work you write about through a linked holder record in this unit's image studies or a museum collection page, and name its maker, title, date, medium, and holder in your answer; if no linked record fits your choice, say so and state how you found the work you used.",
    "rubric": [
     "Every link carries owner/place, date, and document type",
     "Gaps bracketed with dates; no invented owners",
@@ -2180,6 +2321,9 @@ export const SECTION_13_UNITS: ArtUnit[] = [
     "Slide: ladder running from strong documents down to weak assurances — grade both how firm a record is and what it actually supports",
     "Slide: two bracketed timeline gaps of equal length — the danger period raises the diligence owed without proving a crime",
     "Slide: database search result beside a registry entry — neither a clean search nor a published listing certifies a history",
+    "Slide: Evidence ladder with separate rungs for listing, sale, and presence; say the catalogue alone cannot place the work in the auction room",
+    "Slide: Parallel timelines for location and ownership with a hypothetical 1945 exhibition mark; say a documented location can leave the ownership gap intact",
+    "Slide: Dealer archive worksheet comparing three research outcomes for the stone head; say an access refusal leaves different questions open from an unsuccessful search",
     "Slide: practice prompt; say how the rubric will judge the attempt."
    ],
    "deepScript": [
@@ -2472,6 +2616,70 @@ export const SECTION_13_UNITS: ArtUnit[] = [
       {
        "source": "aamd-registry",
        "locator": "registry purpose statement"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Evidence ladder with separate rungs for listing, sale, and presence; say the catalogue alone cannot place the work in the auction room",
+     "narration": "The claim that a catalogue puts a painting in the auction room goes too far. Try reconstructing the 1952 entry in two stages. First, suppose all you have is a catalogue listing the work as property of a lady. At that stage, even a withdrawn lot would fit every word of your evidence. Then bring in the separate fact that the synthetic dossier describes a completed sale. You can record the sale because the dossier supplies that outcome. Leave the document supporting completion unspecified, since the dossier never identifies it. For physical presence, seek a dated photograph that places this particular painting in the room.",
+     "slideTitle": "What happened at the 1952 sale?",
+     "slideBullets": [
+      "A withdrawn lot could still appear in the sale catalogue.",
+      "The dossier reports a sale without identifying the document confirming completion.",
+      "A dated photograph could establish physical presence in the auction room."
+     ],
+     "sourceRefs": [
+      {
+       "source": "gerstenblith-2019",
+       "locator": "chapters on provenance evidence and title disputes"
+      },
+      {
+       "source": "icom-2017",
+       "locator": "section 2 documentation"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Parallel timelines for location and ownership with a hypothetical 1945 exhibition mark; say a documented location can leave the ownership gap intact",
+     "narration": "Suppose you find a dated exhibition photograph that places the painting in Europe during 1945. How much of the long bracket can you erase? Only the date you can document. Draw a short mark there, leaving the intervals on either side open. Then draw a second line for ownership. Unless the exhibition records identify an owner, that line stays open all the way from 1933 through 1951. Even a named owner in 1945 would leave a further question about the circumstances of any transfer. Correspondence about a forced sale or assets carried into flight could change which remedy a claimant pursues. Publish both lines so a claimant can see exactly what remains unknown.",
+     "slideTitle": "Two histories across the same gap",
+     "slideBullets": [
+      "An exhibition record might establish a single date within the gap.",
+      "The ownership history could remain blank throughout the entire interval.",
+      "Evidence about coercion or flight matters when claimants consider remedies."
+     ],
+     "sourceRefs": [
+      {
+       "source": "gerstenblith-2019",
+       "locator": "Nazi-era art and restitution chapters"
+      },
+      {
+       "source": "icom-2017",
+       "locator": "2.3 and section 4: knowledge sharing"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Dealer archive worksheet comparing three research outcomes for the stone head; say an access refusal leaves different questions open from an unsuccessful search",
+     "narration": "Suppose a dealer archive refuses you access to records concerning the stone head. Imagine how easily that refusal could disappear into the phrase no earlier records found. Separate three possible entries in your research log. You searched an archive and found nothing earlier than the 1998 photograph. You asked to search and were turned away. Or you found a later summary that mentions an earlier collection, but the archive withheld the correspondence behind it. Only the first describes a completed archive search. The second leaves the contents unknown, while the third gives you a specific lead to pursue. If the museum already holds the head, make that distinction public and keep seeking the correspondence.",
+     "slideTitle": "Three outcomes in the dealer archive",
+     "slideBullets": [
+      "An unsuccessful search establishes which records the researcher actually examined.",
+      "Refused access leaves the archive’s earlier holdings unexplored.",
+      "An unverified collection history gives researchers specific correspondence to seek."
+     ],
+     "sourceRefs": [
+      {
+       "source": "macdonald-2011",
+       "locator": "chapters on collections research and transparency"
+      },
+      {
+       "source": "aamd-2013",
+       "locator": "due-diligence and research requirements"
+      },
+      {
+       "source": "aamd-registry",
+       "locator": "post-acquisition publication purpose"
       }
      ]
     },
@@ -2844,11 +3052,13 @@ export const SECTION_13_UNITS: ArtUnit[] = [
    },
    {
     "kind": "image",
-    "spec": "CC0/PD candidate: legally excavated assemblage photographed in context, from open-access excavation or museum publication; verify license and site sensitivity.",
+    "spec": ": legally excavated assemblage photographed in context, from open-access excavation or museum publication.",
     "role": "Contrasts recorded excavation",
     "altDraft": "Objects photographed in place in an excavation grid with scale bars.",
-    "captionDraft": "Recorded context is what looting erases.",
-    "imageQuery": "Smithsonian Open Access archaeology excavation"
+    "captionDraft": "mearns, edgar alexander, View of a third room, in which a great deal of pottery and many stone implements were unearthed in ruin shown in view 42 & 44 (1884), 1 photographic print.. Library of Congress, LOT 11210-4 [item] [P&P]. Recorded context is what looting erases. The holder dates this work to 1884; no exact day is recorded, so do not cite a precise date.",
+    "imageQuery": "Smithsonian Open Access archaeology excavation",
+    "holderName": "Library of Congress",
+    "holderUrl": "https://www.loc.gov/item/2011648666/"
    }
   ],
   "cards": [
@@ -2935,7 +3145,7 @@ export const SECTION_13_UNITS: ArtUnit[] = [
      "Fair compensation for the return",
      "Criminal punishment for the purchase",
      "Ownership of a substitute object",
-     "Nothing under any circumstances"
+     "A tax credit for the purchase"
     ],
     "answerIndex": 0,
     "explanation": "Articles 4 and 6 allow compensation tied to due diligence.",
@@ -2984,9 +3194,9 @@ export const SECTION_13_UNITS: ArtUnit[] = [
     "question": "UNESCO 1970 protects objects mainly through what route?",
     "options": [
      "A world police force seizing objects",
-     "Private lawsuits by any interested person",
+     "Private lawsuits filed directly with UNESCO",
      "National laws each party enacts itself",
-     "Automatic return of all old exports"
+     "Automatic return of pre-1970 exports"
     ],
     "answerIndex": 2,
     "explanation": "The convention works through domestic implementation.",
@@ -3000,9 +3210,9 @@ export const SECTION_13_UNITS: ArtUnit[] = [
    {
     "question": "Which fact most weakens a UNIDROIT claim in practice?",
     "options": [
-     "The object was photographed in 1980 as a general claim in that setting",
-     "The claimant state joined UNESCO 1970 in practice by itself",
-     "The object is made of carved stone under those conditions as a complete account",
+     "The object appears in a 1980 photograph in the source museum's archive",
+     "The claimant state ratified UNESCO 1970 before joining UNIDROIT",
+     "The object is carved from limestone rather than cast in a precious metal",
      "The holding state never joined UNIDROIT and no other competent forum is available"
     ],
     "answerIndex": 3,
@@ -3071,6 +3281,9 @@ export const SECTION_13_UNITS: ArtUnit[] = [
     "Slide: excavation grid with scale bars beside a soil diagram with an empty pit — return can restore possession but not context",
     "Slide: inventoried stolen item contrasted with an unrecorded dug object — Article 7 recovery fits one far better than the other",
     "Slide: stacked instrument layers with the claim layer highlighted — treaty text and ratification must both be checked",
+    "Slide: Excavation grid worksheet comparing room, position, and soil layer; say a shared room establishes only one degree of archaeological association",
+    "Slide: Article seven comparison table for museum acquisition and institutional theft; say the proposed purchase and a recovery request require different evidence",
+    "Slide: Jurisdiction worksheet linking the requesting state to possible courts under Articles five and eight; say holding-state membership alone cannot settle every question of jurisdiction",
     "Slide: practice prompt; say how the rubric will judge the attempt."
    ],
    "deepScript": [
@@ -3375,6 +3588,70 @@ export const SECTION_13_UNITS: ArtUnit[] = [
      ]
     },
     {
+     "beat": "Slide: Excavation grid worksheet comparing room, position, and soil layer; say a shared room establishes only one degree of archaeological association",
+     "narration": "How much can you learn from the word room in the title of Edgar Alexander Mearns’s 1884 photograph? The Library of Congress record names pottery and stone implements unearthed in a third room. Imagine a researcher arguing that the implements and the pottery belong together because they came from that room. Which sense of together does the record support? A shared room is one association. A position side by side in the same layer would be a much more specific one. You could compare positions within the excavation grid and use the scale bars to judge distance. To claim a shared layer, you would also need evidence identifying the layer for each find. Even the date needs care here. The holder gives 1884 for the photograph, without an exact day. That year tells you when someone recorded the room, leaving the dating of the finds a separate archaeological question.",
+     "slideTitle": "What the third room establishes",
+     "slideBullets": [
+      "Pottery and stone implements came from the same recorded room.",
+      "Grid positions and scale bars help researchers assess distances between finds.",
+      "The photograph’s date leaves the age of the finds unresolved."
+     ],
+     "sourceRefs": [
+      {
+       "source": "gerstenblith-2019",
+       "locator": "chapters on looting and archaeological context"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Article seven comparison table for museum acquisition and institutional theft; say the proposed purchase and a recovery request require different evidence",
+     "narration": "Suppose the dealer offers the relief to a museum in the market state. Which part of Article seven would you investigate first? For the proposed purchase, paragraph a directs attention to museum acquisitions of illegally exported cultural property. Ask whether this museum and this relief fall within its scope, whether you can establish illegal export, and how the market state has implemented the duty. A different question arises if the origin state seeks recovery under paragraph b. Does the 1965 record identify the relief as part of the inventory of a museum or similar institution? All we know is that it places the relief in the country. Even if it turns out to be an inventory entry, you still need evidence of theft and the relevant import dates. Then check the request and compensation conditions. A failed recovery argument under paragraph b leaves the acquisition question under paragraph a open.",
+     "slideTitle": "Two duties under Article seven",
+     "slideBullets": [
+      "Paragraph a concerns specified museum acquisitions involving illegally exported cultural property.",
+      "The 1965 record establishes location without establishing an institutional inventory entry.",
+      "Paragraph b requires further checks on theft, timing, requests, and compensation."
+     ],
+     "sourceRefs": [
+      {
+       "source": "unesco-1970",
+       "locator": "articles 3, 6, 7, 9"
+      },
+      {
+       "source": "unesco-1970",
+       "locator": "article 7(b)"
+      },
+      {
+       "source": "gerstenblith-2019",
+       "locator": "UNESCO convention implementation chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Jurisdiction worksheet linking the requesting state to possible courts under Articles five and eight; say holding-state membership alone cannot settle every question of jurisdiction",
+     "narration": "A lawyer asks where a request for the relief’s return could be heard under the 1995 convention. A useful answer starts by identifying who would make that request. Suppose the evidence eventually establishes illegal export. Under Article five, the request would come from a contracting state. The origin state joined the 1970 convention in 1972, but that tells you nothing about its participation in the 1995 convention. Check its status under the latter, then check the holding state separately. If the holding state has not joined, can you rule out every possible court on that ground alone? Article eight allows for other competent forums in appropriate circumstances. Ask which other court, if any, has authority to hear this particular request. The relief’s file identifies no such court. You can flag that possibility while leaving jurisdiction unresolved and the museum’s recommendation to decline the purchase intact.",
+     "slideTitle": "Where could the state seek return?",
+     "slideBullets": [
+      "Article five gives contracting states a route to request return.",
+      "Each state’s participation in the 1995 convention needs separate verification.",
+      "Article eight leaves room for other courts with appropriate jurisdiction."
+     ],
+     "sourceRefs": [
+      {
+       "source": "gerstenblith-2019",
+       "locator": "UNIDROIT Articles 5 and 8: contracting-state requests and competent forums"
+      },
+      {
+       "source": "unidroit-1995",
+       "locator": "articles 3 and 5"
+      },
+      {
+       "source": "aamd-2013",
+       "locator": "threshold and exceptions"
+      }
+     ]
+    },
+    {
      "beat": "Slide: practice prompt; say how the rubric will judge the attempt.",
      "narration": "Bring the threads together before you practise. They bind only the countries that joined them, they apply only from certain dates, and enforcement depends on customs officers, police units, prosecutors, and museums willing to ask hard questions before money changes hands. This unit teaches the machinery, its limits, and how to apply it to a concrete case without overstating what any single rule can do. Your practice task is this: case: a carved relief is documented in its origin country in 1965, surfaces with a dealer in a UNESCO-party market state in 2015, no export licence, and the origin state joined UNESCO in 1972. Apply UNESCO, UNIDROIT, and AAMD in a 500-word memo. Judge the attempt against these tests: dates checked against adoption, ratification, and surfacing; UNESCO route and its limits stated accurately; UNIDROIT availability depends on holding-state ratification. Finish by stating, in one sentence, what evidence would change your judgement; that sentence is the difference between an opinion and an argument.",
      "slideTitle": "Practice and judgement",
@@ -3555,7 +3832,7 @@ export const SECTION_13_UNITS: ArtUnit[] = [
    "looting-and-illicit-trade"
   ],
   "outcome": "Argue NAGPRA, Benin Bronzes, Parthenon, and Sarr-Savoy cases from primary documents both ways.",
-  "entry": "Few museum questions carry more moral weight than this one: should this object go back? Behind that short question sit very different histories. Human remains and sacred items taken from Indigenous communities in the United States are governed by a federal law, NAGPRA, that requires inventories, consultation, and return to affiliated tribes. The Benin Bronzes were seized by a British military expedition in 1897 and scattered through sales to museums worldwide. The Parthenon sculptures were removed from Athens in the early nineteenth century under a disputed permission and have been the subject of Greek claims whose chronology runs from objections after the removal, through Greek independence, to later formal diplomatic requests. In 2018, a report commissioned by the French president, by Felwine Sarr and Benedicte Savoy, argued that African heritage taken under colonial rule should be returned as a matter of relational ethics, not charity. Against return, museum directors have argued in writing that encyclopedic collections serve a universal public, preserve objects that might otherwise be lost, and let cultures be compared side by side. Both sides appeal to real values: repair of wrongful taking, and access, preservation, and shared knowledge. This unit does not ask you to pick a team. It asks you to argue each case from the primary documents, state the strongest form of the side you reject, and notice where law, ethics, and practical custody point in different directions.",
+  "entry": "Few museum questions carry more moral weight than this one: should this object go back? Behind that short question sit very different histories. Human remains and sacred items taken from Indigenous communities in the United States are governed by a federal law, NAGPRA, that requires inventories and summaries, consultation, and return to affiliated tribes. The Benin Bronzes were seized by a British military expedition in 1897 and scattered through sales to museums worldwide. The Parthenon sculptures were removed from Athens in the early nineteenth century under a disputed permission and have been the subject of Greek claims whose chronology runs from objections after the removal, through Greek independence, to later formal diplomatic requests. In 2018, a report commissioned by the French president, by Felwine Sarr and Benedicte Savoy, argued that African heritage taken under colonial rule should be returned as a matter of relational ethics, not charity. Against return, museum directors have argued in writing that encyclopedic collections serve a universal public, preserve objects that might otherwise be lost, and let cultures be compared side by side. Both sides appeal to real values: repair of wrongful taking, and access, preservation, and shared knowledge. This unit does not ask you to pick a team. It asks you to argue each case from the primary documents, state the strongest form of the side you reject, and notice where law, ethics, and practical custody point in different directions.",
   "study": [
    {
     "heading": "Terms and kinds of claim",
@@ -3592,7 +3869,7 @@ export const SECTION_13_UNITS: ArtUnit[] = [
     "heading": "NAGPRA: a statutory route",
     "bullets": [
      {
-      "text": "NAGPRA requires federal agencies and federally funded museums to complete inventories for human remains and associated funerary objects and summaries for unassociated funerary objects, sacred objects, and objects of cultural patrimony, consulting lineal descendants, Indian Tribes, and Native Hawaiian organizations as appropriate and consult with affiliated tribes.",
+      "text": "NAGPRA requires federal agencies and federally funded museums to complete inventories for human remains and associated funerary objects and summaries for unassociated funerary objects, sacred objects, and objects of cultural patrimony, consulting lineal descendants, Indian Tribes, and Native Hawaiian organizations as appropriate.",
       "sourceRefs": [
        {
         "source": "nagpra-1990",
@@ -3677,7 +3954,7 @@ export const SECTION_13_UNITS: ArtUnit[] = [
       ]
      },
      {
-      "text": "Documented returns include the Smithsonian's 2022 transfer of ownership of 29 Benin objects to Nigeria's National Commission for Museums and Monuments, with later loans or deposits distinct from that title transfer show the argument moving into practice, case by case rather than by one universal law.",
+      "text": "Documented returns include the Smithsonian's 2022 transfer of ownership of 29 Benin objects to Nigeria's National Commission for Museums and Monuments, later loans or deposits are distinct from that title transfer. Such documented returns show the argument moving into practice, case by case rather than by one universal law.",
       "sourceRefs": [
        {
         "source": "smithsonian-benin-2022",
@@ -3781,17 +4058,18 @@ export const SECTION_13_UNITS: ArtUnit[] = [
    },
    {
     "kind": "image",
-    "spec": "CC0/PD candidate: Parthenon exterior from open-access photography; no human remains or sacred items shown; verify license.",
+    "spec": "Text-only image study — no image is reproduced on this page. Inspect the work at the holder record linked below. no human remains or sacred items shown; Its history of ownership and removal is part of the evidence: check the holder record for provenance before drawing conclusions.",
     "role": "Grounds the Parthenon case in place",
-    "altDraft": "The Parthenon temple on the Acropolis under a clear sky.",
-    "captionDraft": "A surviving monument, partly elsewhere.",
-    "imageQuery": "Met Open Access Parthenon photograph"
+    "altDraft": "An albumen photograph shows massive fluted Parthenon columns rising above scattered marble blocks, with a tiny figure for scale.",
+    "captionDraft": "Félix Bonfils, [Details of the Colonnade of the Parthenon, Athens] (ca. 1870s), Albumen silver print. A surviving monument, partly elsewhere.",
+    "imageQuery": "Met Open Access Parthenon photograph",
+    "holderUrl": "https://www.metmuseum.org/art/collection/search/262990"
    }
   ],
   "cards": [
    {
     "front": "What does NAGPRA require museums to do?",
-    "back": "Inventory Native American remains and cultural items, consult affiliated tribes, and repatriate as the statute directs.",
+    "back": "Inventory human remains and associated funerary objects; summarize unassociated funerary objects, sacred objects, and objects of cultural patrimony; consult lineal descendants, Indian Tribes, and Native Hawaiian organizations as appropriate; and repatriate as the statute directs.",
     "sourceRefs": [
      {
       "source": "nagpra-1990",
@@ -3904,7 +4182,7 @@ export const SECTION_13_UNITS: ArtUnit[] = [
     "question": "Greece's Parthenon claim rests most distinctively on what?",
     "options": [
      "The sculptures are integral to a surviving monument",
-     "The sculptures were made of Greek marble without further qualification",
+     "The marble came from quarries on Greek territory",
      "London weather damages outdoor sculpture",
      "Greek museums charge lower admission fees"
     ],
@@ -3922,7 +4200,7 @@ export const SECTION_13_UNITS: ArtUnit[] = [
     "options": [
      "Legal title to the object permanently",
      "Custody and access, not title itself",
-     "All future claims by any other party",
+     "Competing claims by third parties",
      "The object's market value for insurance"
     ],
     "answerIndex": 1,
@@ -3933,9 +4211,9 @@ export const SECTION_13_UNITS: ArtUnit[] = [
     "question": "The strongest universal-museum argument for retention stresses what?",
     "options": [
      "Comparison and preservation for a world public",
-     "The objects were cheap when acquired in the cases considered",
+     "The low purchase price of early acquisitions",
      "Labels are already written and printed",
-     "Source nations have no museums at all"
+     "A lack of national museums in source countries"
     ],
     "answerIndex": 0,
     "explanation": "Access, preservation, and comparison are the declaration's core claims.",
@@ -3949,7 +4227,7 @@ export const SECTION_13_UNITS: ArtUnit[] = [
    {
     "question": "Why can a Benin verdict not simply decide a NAGPRA item?",
     "options": [
-     "NAGPRA items are always much older on its own terms",
+     "NAGPRA covers objects made before 1492",
      "Bronze and bone obey different physics",
      "Museums prefer deciding case by case",
      "Different takings, claimants, and legal routes"
@@ -4003,12 +4281,15 @@ export const SECTION_13_UNITS: ArtUnit[] = [
     "Slide: NAGPRA case card showing a filed inventory and an open status — paperwork is a step toward return, not its completion",
     "Slide: the Parthenon standing on the Acropolis, part of its sculpture elsewhere — build the essay around integrity and the disputed permission",
     "Slide: two columns of attributed arguments — position documents prove what a side argues, not what happened to an object",
+    "Slide: Two columns for research consent and repatriation findings; say permission to study a sacred item leaves the return claim open",
+    "Slide: Parthenon colonnade panel with two proposed comparisons; say the architectural argument survives a challenge to national identity",
+    "Slide: Benin ownership table with two identical display arrangements; say the benefits of display may survive a transfer of title",
     "Slide: practice prompt; say how the rubric will judge the attempt."
    ],
    "deepScript": [
     {
      "beat": "Slide: unit title and outcome; say the question this unit answers: Argue NAGPRA, Benin Bronzes, Parthenon, and Sarr-Savoy cases from primary documents both ways.",
-     "narration": "This lecture is about Restitution and Repatriation: Arguments and Cases. By the end, you should be able to do this: argue NAGPRA, Benin Bronzes, Parthenon, and Sarr-Savoy cases from primary documents both ways. Few museum questions carry more moral weight than this one: should this object go back? Behind that short question sit very different histories. Human remains and sacred items taken from Indigenous communities in the United States are governed by a federal law, NAGPRA, that requires inventories, consultation, and return to affiliated tribes. Look at the image on screen: four case cards (NAGPRA, Benin, Parthenon, Sarr-Savoy framework) with taking history, claimant, route, and current status fields; describe what you actually see before you interpret it. Where a work is still in copyright, we describe it and point you to its holder rather than reproducing it, and no substitute image should be mistaken for the work itself. Separate what is observed from what is inferred; the observation can be checked by anyone, while the inference has to earn its keep.",
+     "narration": "This lecture is about Restitution and Repatriation: Arguments and Cases. By the end, you should be able to do this: argue NAGPRA, Benin Bronzes, Parthenon, and Sarr-Savoy cases from primary documents both ways. Few museum questions carry more moral weight than this one: should this object go back? Behind that short question sit very different histories. Human remains and sacred items taken from Indigenous communities in the United States are governed by a federal law, NAGPRA, that requires inventories and summaries, consultation, and return to affiliated tribes. Look at the image on screen: four case cards (NAGPRA, Benin, Parthenon, Sarr-Savoy framework) with taking history, claimant, route, and current status fields; describe what you actually see before you interpret it. Where a work is still in copyright, we describe it and point you to its holder rather than reproducing it, and no substitute image should be mistaken for the work itself. Separate what is observed from what is inferred; the observation can be checked by anyone, while the inference has to earn its keep.",
      "slideTitle": "Restitution and Repatriation",
      "slideBullets": [
       "Restitution returns property to a prior owner",
@@ -4104,7 +4385,7 @@ export const SECTION_13_UNITS: ArtUnit[] = [
     },
     {
      "beat": "Slide: Benin Bronzes and Sarr-Savoy panel; say sarr and Savoy argue that colonial-era takings without consent create a duty of restitution, and propose inventories, return procedures, and a new.",
-     "narration": "Stay with Benin Bronzes and Sarr-Savoy for a moment. Documented returns include the Smithsonian's 2022 transfer of ownership of 29 Benin objects to Nigeria's National Commission for Museums and Monuments, with later loans or deposits distinct from that title transfer show the argument moving into practice, case by case rather than by one universal law. One check to keep in mind: What is Cuno's warning about national claims? Tying antiquities to modern national identity restricts knowledge and rewards nationalist history. Name the material and the process before you name the style; style labels explain less than they appear to. Follow the money, the labour, and the maintenance, because all three leave traces that formal analysis alone will miss.",
+     "narration": "Stay with Benin Bronzes and Sarr-Savoy for a moment. Documented returns include the Smithsonian's 2022 transfer of ownership of 29 Benin objects to Nigeria's National Commission for Museums and Monuments, later loans or deposits are distinct from that title transfer. Such documented returns show the argument moving into practice, case by case rather than by one universal law. One check to keep in mind: What is Cuno's warning about national claims? Tying antiquities to modern national identity restricts knowledge and rewards nationalist history. Name the material and the process before you name the style; style labels explain less than they appear to. Follow the money, the labour, and the maintenance, because all three leave traces that formal analysis alone will miss.",
      "slideTitle": "Benin Bronzes and Sarr-Savoy",
      "slideBullets": [
       "Documented returns include the Smithsonian's 2022 transfer of ownership of 29 Benin objects to Nigeria's National Commission for Museums and Monuments, with later loans or deposits distinct from that title transfer show the",
@@ -4311,6 +4592,74 @@ export const SECTION_13_UNITS: ArtUnit[] = [
      ]
     },
     {
+     "beat": "Slide: Two columns for research consent and repatriation findings; say permission to study a sacred item leaves the return claim open",
+     "narration": "Suppose a federally funded museum has consulted a Tribe about a sacred object and included it in a summary. A researcher asks to study it while the repatriation question is still open. Which part of the record would you need to see before that research could proceed? The summary tells you how the museum classified the item. The consultation record might tell you a great deal about cultural affiliation. Unless it also establishes free, prior and informed consent for the proposed research, the duty of care still bars that work. Reverse the example. Suppose the museum can establish consent for that study. Could it cite that consent as evidence that the Tribe agreed to let the museum keep the item? The agreement concerns a particular use. The claim for repatriation still has to be decided on its own grounds.",
+     "slideTitle": "Consent to study a sacred item",
+     "slideBullets": [
+      "A summary records the category assigned to a sacred item.",
+      "Covered research requires free, prior and informed consent before proceeding.",
+      "Consent to research leaves the question of repatriation open."
+     ],
+     "sourceRefs": [
+      {
+       "source": "nagpra-cfr-10",
+       "locator": "43 CFR 10.1 duty of care and consent; 10.9 summaries vs inventories"
+      },
+      {
+       "source": "nagpra-1990",
+       "locator": "section 3001 definitions; 3005 repatriation"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Parthenon colonnade panel with two proposed comparisons; say the architectural argument survives a challenge to national identity",
+     "narration": "How much of the Greek argument survives if you leave modern national identity out of it? In Félix Bonfils’s view of the Parthenon, a tiny figure gives you a measure of the fluted columns. Scattered blocks lie below them. Try describing the relationship between the sculptures and those standing columns without using the word Greek. You can still ask what someone studying the building could learn by considering its sculpture together with its architecture. That question matters even to someone who shares James Cuno’s fear that national claims can restrict knowledge. The Trustees can answer with a different opportunity for study in London, where the sculptures can be compared across cultures. To weigh those opportunities, specify the comparison each setting makes possible. Bonfils gives you evidence of the surviving structure, but his view alone cannot tell you which blocks belonged where.",
+     "slideTitle": "What the standing columns contribute",
+     "slideBullets": [
+      "The small figure helps establish the scale of the surviving columns.",
+      "Architectural relationships offer grounds for return independent of modern national identity.",
+      "The Trustees value opportunities to compare sculpture across cultures in London."
+     ],
+     "sourceRefs": [
+      {
+       "source": "gerstenblith-2019",
+       "locator": "Parthenon case materials"
+      },
+      {
+       "source": "cuno-2008",
+       "locator": "argument chapters"
+      },
+      {
+       "source": "british-museum-parthenon",
+       "locator": "trustees statement"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Benin ownership table with two identical display arrangements; say the benefits of display may survive a transfer of title",
+     "narration": "Imagine two proposals that would leave a Benin Bronze in exactly the same place for visitors to see. Under the first, the museum keeps title and continues displaying the bronze. Under the second, ownership passes to Nigeria’s National Commission for Museums and Monuments, which agrees to lend the bronze back for display. Give the universal museum argument every advantage. Suppose the same visitors can make the same comparisons under identical conditions of care. Which of those benefits would the museum lose by transferring title? Under these assumptions, none. Yet for Sarr and Savoy’s argument about repairing a taking without consent, it matters enormously who gets to agree to the loan. The Smithsonian’s 2022 announcement documents the change of ownership for twenty-nine works. The matching display arrangements are hypothetical. They let you ask whether a defense of continued display actually requires continued ownership.",
+     "slideTitle": "Who gets to authorize the loan?",
+     "slideBullets": [
+      "Both hypothetical arrangements preserve the same opportunities for public comparison.",
+      "Transferring title changes who can agree to lend the bronze.",
+      "The Smithsonian documented an ownership transfer involving twenty-nine Benin works."
+     ],
+     "sourceRefs": [
+      {
+       "source": "smithsonian-benin-2022",
+       "locator": "transfer of ownership of 29 Benin objects, 2022"
+      },
+      {
+       "source": "sarr-savoy-2018",
+       "locator": "recommendations and relational-ethics chapters"
+      },
+      {
+       "source": "universal-museums-2002",
+       "locator": "Declaration on the Importance and Value of Universal Museums (2002), full text"
+      }
+     ]
+    },
+    {
      "beat": "Slide: practice prompt; say how the rubric will judge the attempt.",
      "narration": "Bring the threads together before you practise. This unit does not ask you to pick a team. It asks you to argue each case from the primary documents, state the strongest form of the side you reject, and notice where law, ethics, and practical custody point in different directions. Your practice task is this: argue one case (Benin or Parthenon) both ways in 700 words: taking history with documents, strongest return argument, strongest retention argument, then your landing with the evidence that decided it. Judge the attempt against these tests: taking history documented, not sanitized; each side stated in its strongest attributed form; primary documents cited for both sides. Finish by stating, in one sentence, what evidence would change your judgement; that sentence is the difference between an opinion and an argument.",
      "slideTitle": "Practice and judgement",
@@ -4330,7 +4679,7 @@ export const SECTION_13_UNITS: ArtUnit[] = [
    "shortScript": [
     {
      "beat": "Slide: unit title and outcome; say argue NAGPRA, Benin Bronzes, Parthenon, and Sarr-Savoy cases from documents.",
-     "narration": "In short, this unit asks you to do one thing well: argue NAGPRA, Benin Bronzes, Parthenon, and Sarr-Savoy cases from primary documents both ways. Few museum questions carry more moral weight than this one: should this object go back? Behind that short question sit very different histories. Human remains and sacred items taken from Indigenous communities in the United States are governed by a federal law, NAGPRA, that requires inventories, consultation, and return to affiliated tribes. Where a work is still in copyright, we describe it and point you to its holder rather than reproducing it, and no substitute image should be mistaken for the work itself.",
+     "narration": "In short, this unit asks you to do one thing well: argue NAGPRA, Benin Bronzes, Parthenon, and Sarr-Savoy cases from primary documents both ways. Few museum questions carry more moral weight than this one: should this object go back? Behind that short question sit very different histories. Human remains and sacred items taken from Indigenous communities in the United States are governed by a federal law, NAGPRA, that requires inventories and summaries, consultation, and return to affiliated tribes. Where a work is still in copyright, we describe it and point you to its holder rather than reproducing it, and no substitute image should be mistaken for the work itself.",
      "slideTitle": "Restitution and Repatriation",
      "slideBullets": [
       "Restitution returns property to a prior owner",
@@ -4362,7 +4711,7 @@ export const SECTION_13_UNITS: ArtUnit[] = [
     },
     {
      "beat": "Slide: NAGPRA statute panel; say the statutory route requires inventory, consultation, and return.",
-     "narration": "Next, NAGPRA: a statutory route. NAGPRA requires federal agencies and federally funded museums to complete inventories for human remains and associated funerary objects and summaries for unassociated funerary objects, sacred objects, and objects of cultural patrimony, consulting lineal descendants, Indian Tribes, and Native Hawaiian organizations as appropriate and consult with affiliated tribes. Cultural affiliation, lineal descent, and categories such as sacred objects and objects of cultural patrimony determine who may claim and what must be returned. One check to keep in mind: What did the 2023 NAGPRA rule change? The 2023 final rule, effective 12 January 2024, strengthens consultation and deference to Indigenous knowledge, sets phased timelines, and imposes a duty of care requiring free, prior and informed consent before covered exhibition, access, or research involving human remains or cultural items, distinct from repatriation determinations. If two explanations fit the same evidence, prefer the one that also explains the awkward detail, not only the obvious one.",
+     "narration": "Next, NAGPRA: a statutory route. NAGPRA requires federal agencies and federally funded museums to complete inventories for human remains and associated funerary objects and summaries for unassociated funerary objects, sacred objects, and objects of cultural patrimony, consulting lineal descendants, Indian Tribes, and Native Hawaiian organizations as appropriate. Cultural affiliation, lineal descent, and categories such as sacred objects and objects of cultural patrimony determine who may claim and what must be returned. One check to keep in mind: What did the 2023 NAGPRA rule change? The 2023 final rule, effective 12 January 2024, strengthens consultation and deference to Indigenous knowledge, sets phased timelines, and imposes a duty of care requiring free, prior and informed consent before covered exhibition, access, or research involving human remains or cultural items, distinct from repatriation determinations. If two explanations fit the same evidence, prefer the one that also explains the awkward detail, not only the obvious one.",
      "slideTitle": "NAGPRA: a statutory route",
      "slideBullets": [
       "NAGPRA requires federal agencies and federally funded museums to inventory Native",
@@ -4649,11 +4998,13 @@ export const SECTION_13_UNITS: ArtUnit[] = [
    },
    {
     "kind": "image",
-    "spec": "CC0/PD candidate: gallery interior from museum open access showing hang and visitors; verify license; no identifiable children.",
+    "spec": ": gallery interior from museum open access showing hang and visitors.",
     "role": "Grounds sequence critique",
     "altDraft": "Visitors moving through a gallery with spaced works on walls.",
-    "captionDraft": "Sequence is the argument you walk through.",
-    "imageQuery": "Met Open Access gallery interior"
+    "captionDraft": "balthazar korab studios, ltd, mies van der rohe, ludwig, [Houston Museum of Fine Arts, Houston, Texas. Interior. View of upper galleries] (1965), 1 photograph : digital, tiff file, b&w.. Library of Congress, LC-DIG-ppem- 00697 (ONLINE) [P&P]. Sequence is the argument you walk through. The holder dates this work to 1965; no exact day is recorded, so do not cite a precise date.",
+    "imageQuery": "Met Open Access gallery interior",
+    "holderName": "Library of Congress",
+    "holderUrl": "https://www.loc.gov/item/2020714532/"
    }
   ],
   "cards": [
@@ -4773,7 +5124,7 @@ export const SECTION_13_UNITS: ArtUnit[] = [
    {
     "question": "A label says a culture 'makes' masks, though the objects are 200 years old and no current practice is documented. The flaw is what?",
     "options": [
-     "The label is too short for the wall for the works discussed",
+     "The label falls below the minimum wall-text length",
      "The credit line names the wrong donor",
      "The medium line is missing entirely",
      "Undated present tense implies unsupported continuity"
@@ -4810,7 +5161,7 @@ export const SECTION_13_UNITS: ArtUnit[] = [
      "Grounds for closing the exhibition early",
      "A matter of taste, not a critique failure",
      "A defect the museum must repair at once",
-     "Proof the curator lacked all training"
+     "Evidence of inadequate curatorial training"
     ],
     "answerIndex": 1,
     "explanation": "Taste disagreements differ from evidence or access failures.",
@@ -4856,6 +5207,9 @@ export const SECTION_13_UNITS: ArtUnit[] = [
     "Slide: wall elevation with objects, labels, barrier and two sightlines — trace what each viewer can actually see and read",
     "Slide: dim gallery case beside a readable label — separate a justified conservation limit from a failure of access",
     "Slide: annotated label and gallery sequence matched to cited readings — know which claim each kind of source can test",
+    "Slide: Houston upper gallery panel with wall limits and reading positions; say generous spacing between works can coexist with crowded reading positions",
+    "Slide: Three dated label entries arranged in forward and reverse order; say reversing the sequence reveals which claims depend on chronology",
+    "Slide: Access worksheet comparing audio, large print and translation across two questions; say each version should carry the reasoning behind the pairing",
     "Slide: practice prompt; say how the rubric will judge the attempt."
    ],
    "deepScript": [
@@ -5148,6 +5502,66 @@ export const SECTION_13_UNITS: ArtUnit[] = [
       {
        "source": "karp-lavine-1991",
        "locator": "chapters on label voice and tense"
+      },
+      {
+       "source": "icom-2017",
+       "locator": "section 4: interpretation and knowledge sharing"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Houston upper gallery panel with wall limits and reading positions; say generous spacing between works can coexist with crowded reading positions",
+     "narration": "Houston’s upper galleries in 1965 offer a tempting shortcut for a critic. Visitors move among works spaced along the walls, and you might be tempted to describe the whole exhibition as uncrowded. Try turning that impression into a count. How many works can you assign to a single wall whose two ends you can identify? If one end falls outside the view, record a count for the visible stretch alone. Even a complete count for that wall leaves two meanings of crowding in play. Generous gaps between works tell you about the hang. To judge whether visitors crowd one another as they read, you would need to know where the labels draw people together and how much viewing space they share. In a gallery, you could mark where you stop for each label. Do several reading positions converge even where the works themselves are well spaced? That would explain how a spacious wall could still be difficult to use.",
+     "slideTitle": "Two ways a gallery gets crowded",
+     "slideBullets": [
+      "A partial wall view supports a count only within its visible limits.",
+      "Spacing between works tells you little about congestion around labels.",
+      "Mapping reading positions reveals where visitors might compete for space."
+     ],
+     "sourceRefs": [
+      {
+       "source": "karp-lavine-1991",
+       "locator": "chapters on display order and categories"
+      },
+      {
+       "source": "macdonald-2011",
+       "locator": "chapters on audiences and interpretation"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Three dated label entries arranged in forward and reverse order; say reversing the sequence reveals which claims depend on chronology",
+     "narration": "Three labels might give you two perfectly plausible accounts of why a group hangs together. Suppose the works share a material, and the dates run from earliest to latest. Is the exhibition tracing a development in how makers used that material, or inviting you to compare its different uses? Try reversing the order in your notes. Read the last label first and see whether its claim depends on something you learned from the earliest work. If each label points independently to a different surface texture, the comparison could survive the reversal. If the last label describes a change from the earlier surfaces, you have evidence that sequence matters to the interpretation. Even then, check what kind of change the works support. Three dated examples might let you see a difference between the earliest and latest textures. To describe a steady development across all three, you also owe the reader an account of the work in the middle.",
+     "slideTitle": "Read the last label first",
+     "slideBullets": [
+      "Shared material and chronological order can suggest different reasons for grouping.",
+      "Independent descriptions of texture can support comparison in either direction.",
+      "The middle work matters when testing a claim of steady development."
+     ],
+     "sourceRefs": [
+      {
+       "source": "karp-lavine-1991",
+       "locator": "chapters on display order and categories"
+      },
+      {
+       "source": "karp-lavine-1991",
+       "locator": "display-claim analysis"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Access worksheet comparing audio, large print and translation across two questions; say each version should carry the reasoning behind the pairing",
+     "narration": "A virtual exhibition offers audio description, large print and a translated summary. Suppose its central claim is that two works share a use despite a striking difference in texture. Can a visitor following any one of those routes understand why the works belong together? Break the claim into two questions. What were both works used for? How do their surfaces differ? Listen for a description of each texture in the audio. Then read the large print version for the sentence that links the works by use. Try answering both questions from each version in turn. Imagine the translation names the shared use but drops the contrast in texture. Someone reading it can explain the grouping and still miss what makes the pairing surprising. A repair could be as short as a phrase describing each surface. Read the revised summary back and check that it lets someone make the comparison without consulting the original language.",
+     "slideTitle": "What survives the translation?",
+     "slideBullets": [
+      "The proposed pairing depends on shared use and contrasting textures.",
+      "Each accessible version should let visitors recover both parts of the argument.",
+      "Brief surface descriptions could restore the comparison in the translated summary."
+     ],
+     "sourceRefs": [
+      {
+       "source": "macdonald-2011",
+       "locator": "chapters on audiences and interpretation"
       },
       {
        "source": "icom-2017",
@@ -5520,11 +5934,13 @@ export const SECTION_13_UNITS: ArtUnit[] = [
    },
    {
     "kind": "image",
-    "spec": "CC0/PD candidate: museum storage shelving with boxed objects, open access; verify license.",
+    "spec": ": museum storage shelving with boxed objects, open access.",
     "role": "Grounds storage audit",
     "altDraft": "Tall shelving with labeled boxes in a museum store.",
-    "captionDraft": "Most of the collection lives here.",
-    "imageQuery": "Smithsonian Open Access museum storage shelving"
+    "captionDraft": "gottscho-schleisner, inc, eggers & higgins, Frick Gallery, 1 E. 70th St., New York City. Storage room III (1942), 1 negative : safety ; 5x7 in.. Library of Congress, LC-G612- 42152 [P&P]. Most of the collection lives here. The holder dates this work to 1942; no exact day is recorded, so do not cite a precise date.",
+    "imageQuery": "Smithsonian Open Access museum storage shelving",
+    "holderName": "Library of Congress",
+    "holderUrl": "https://www.loc.gov/item/2018741150/"
    }
   ],
   "cards": [
@@ -5609,7 +6025,7 @@ export const SECTION_13_UNITS: ArtUnit[] = [
     "question": "An emergency priority list should be written when?",
     "options": [
      "During the fire, by whoever is present",
-     "Only for objects currently on display in this account",
+     "Once staff identify which displays are damaged",
      "In advance, balancing significance and speed",
      "After insurers assess the total damage"
     ],
@@ -5655,9 +6071,9 @@ export const SECTION_13_UNITS: ArtUnit[] = [
     "question": "A fragile textile is requested for a three-city tour. Stewardship may rightly do what?",
     "options": [
      "Insure it heavily and stop worrying",
-     "Send it without a condition report as the main point",
+     "Ship it before documenting its condition",
      "Refuse, if transit risk outweighs benefit",
-     "Send it, since loans are always good"
+     "Approve it on the strength of audience demand"
     ],
     "answerIndex": 2,
     "explanation": "Preventive conservation can justify refusal.",
@@ -5688,10 +6104,10 @@ export const SECTION_13_UNITS: ArtUnit[] = [
    {
     "question": "Pest management in stores relies mainly on what?",
     "options": [
-     "Freezing every object once a year",
-     "Keeping stores dark at all hours",
+     "Annual preventive freezing of the collection",
+     "Maintaining darkness in storage rooms",
      "Monitoring, housekeeping, and quarantine",
-     "Routine chemical fogging of all shelving"
+     "Monthly insecticide fogging of shelves"
     ],
     "answerIndex": 2,
     "explanation": "Integrated pest management starts with monitoring and exclusion.",
@@ -5742,6 +6158,9 @@ export const SECTION_13_UNITS: ArtUnit[] = [
     "Slide: chain of loan stages with warning marks at handoffs — read condition reports as a sequence that locates change",
     "Slide: labeled boxes on tall shelving — contrast an object that is damaged with one that has lost its identity",
     "Slide: risk grid of likelihood against severity — use each cited source for the question it can answer",
+    "Slide: Storage audit worksheet tracing incoming boxes through quarantine and shelving; say missing pest observations can make a low likelihood score misleading",
+    "Slide: Loan route comparison with one venue and two venues; say an additional stop must justify the extra handling it requires",
+    "Slide: Emergency worksheet for a dry panel and waterlogged borrowed papers; say rescue priorities depend on conditions found after authorized reentry",
     "Slide: practice prompt; say how the rubric will judge the attempt."
    ],
    "deepScript": [
@@ -6046,6 +6465,66 @@ export const SECTION_13_UNITS: ArtUnit[] = [
       {
        "source": "icom-cc-2008",
        "locator": "terminology: preventive conservation"
+      },
+      {
+       "source": "icom-2017",
+       "locator": "section 2: documentation and inventory duties"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Storage audit worksheet tracing incoming boxes through quarantine and shelving; say missing pest observations can make a low likelihood score misleading",
+     "narration": "How much would you spend on pest control in a store where nobody has seen a pest? Suppose the staff keep the shelves clean but have never monitored the room. If you give pests the lowest likelihood score, what observation supports it? The staff can tell you about housekeeping, but they have no monitoring results to report. Enter a provisional score and write down what would make you revise it. Then trace the route of an incoming box. Does it go straight onto the shelves among the rest of the collection? If so, quarantine would address a risk that cleaning those shelves leaves open. Suppose the store already has space for quarantine and can start monitoring at little cost. That gives you a case for funding those two changes ahead of routine chemical treatment. The next audit can draw on observations gathered since the first one.",
+     "slideTitle": "A clean store without pest records",
+     "slideBullets": [
+      "Good housekeeping alone offers limited evidence about the likelihood of pests.",
+      "Quarantine addresses the risk of bringing pests into shared storage.",
+      "Monitoring results give staff grounds to revise their initial risk score."
+     ],
+     "sourceRefs": [
+      {
+       "source": "cci-agents",
+       "locator": "pests agent"
+      },
+      {
+       "source": "icom-cc-2008",
+       "locator": "terminology: preventive conservation"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Loan route comparison with one venue and two venues; say an additional stop must justify the extra handling it requires",
+     "narration": "A borrower asks to add a second venue to a loan you were prepared to approve. Suppose the fragile panel would reach just as many people across the two venues as it would at the first venue alone. Both facilities meet your conditions, and the same courier can cover the whole trip. What exactly has changed for the panel? Draw the journey home from the first venue, then replace that stretch with a trip to the second venue and another journey home. Count the extra occasions for packing, unpacking and installation. Even if each crew handles the panel equally well, the panel faces more occasions for damage. Perhaps the second venue offers a scholarly benefit the first cannot provide. Ask the borrower to explain that contribution before reopening the decision. If the only argument is greater public reach, the proposed attendance figures already answer it.",
+     "slideTitle": "The cost of a second venue",
+     "slideBullets": [
+      "An additional venue introduces more handling even with the same courier.",
+      "Compare projected attendance across both versions of the proposed loan.",
+      "A distinct scholarly benefit could justify reconsidering the additional transit risk."
+     ],
+     "sourceRefs": [
+      {
+       "source": "cci-agents",
+       "locator": "physical forces agent"
+      },
+      {
+       "source": "icom-2017",
+       "locator": "section 3: loans and exchanges context"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Emergency worksheet for a dry panel and waterlogged borrowed papers; say rescue priorities depend on conditions found after authorized reentry",
+     "narration": "Imagine a burst pipe above a store holding borrowed papers and a particularly significant panel. The first decision on the emergency sheet concerns everyone in the building. Put life safety and evacuation first, call emergency services, and leave collection rescue on hold until hazards have been assessed and reentry authorized. Suppose the panel is dry and takes considerable time to move, while the papers are soaked and easy to carry. Give the papers priority for transfer to the triage space. Write down why, so the next person on duty knows that the order depends on the panel staying dry. At triage, qualified responders or conservators decide whether freezing suits those papers in their present condition. For the lender, record which papers were wet, what the team did to stabilize them and what still awaits conservation advice. That record also gives the museum an account of its response for any insurance claim.",
+     "slideTitle": "When wet papers take priority",
+     "slideBullets": [
+      "Collection rescue must wait for hazard assessment and authorized reentry.",
+      "Wet papers may take priority while a significant panel remains dry.",
+      "Record stabilization decisions and outstanding conservation needs for the lender."
+     ],
+     "sourceRefs": [
+      {
+       "source": "cci-agents",
+       "locator": "fire and water agents; emergency guidance"
       },
       {
        "source": "icom-2017",
@@ -6411,7 +6890,7 @@ export const SECTION_13_UNITS: ArtUnit[] = [
    },
    {
     "kind": "image",
-    "spec": "CC0/PD candidate: historic auction room or gallery interior from open access; verify license; no current sale material.",
+    "spec": ": historic auction room or gallery interior from open access; no current sale material.",
     "role": "Grounds market history",
     "altDraft": "A crowded historical auction room with a raised rostrum.",
     "captionDraft": "Selling art has long been theater.",
@@ -6628,6 +7107,10 @@ export const SECTION_13_UNITS: ArtUnit[] = [
     "Slide: flow diagram from artist through gallery to collector to auction — follow one work and ask who gains at each step",
     "Slide: price bar beside an unchanged gallery figure — a steady asking price is not proof of steady demand",
     "Slide: headline price split into parts with its sources alongside — match each claim to the kind of source that can test it",
+    "Slide: Gallery allocation table comparing two buyers accepting identical resale terms; say a preference for established collectors needs its own justification",
+    "Slide: Fair week timeline linking booth selection and auction scheduling; say a busy market calendar complicates claims about higher prices",
+    "Slide: Synthetic auction table with a premium and two commission arrangements; say a reported total can exceed the estimate while bidding stays within it",
+    "Slide: Paired bidding timelines ending at the same hammer price; say an advance commitment changes what the result reveals about competition",
     "Slide: practice prompt; say how the rubric will judge the attempt."
    ],
    "deepScript": [
@@ -6928,6 +7411,86 @@ export const SECTION_13_UNITS: ArtUnit[] = [
       {
        "source": "velthuis-2005",
        "locator": "price-setting"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Gallery allocation table comparing two buyers accepting identical resale terms; say a preference for established collectors needs its own justification",
+     "narration": "Two collectors approach a gallery about the same new work. Both will pay the asking price, and both agree to the same restrictions on resale. Imagine that one has bought from the gallery for years and the other has never bought there before. The dealer offers the work to the established collector and explains that the gallery wants to discourage speculation. How well does that explanation fit the choice? The resale terms give you evidence of an effort to discourage a quick sale. They give you no way to distinguish these two buyers. For that, ask what the dealer knows about how long the established collector has kept earlier purchases. Without such evidence, preference for familiar buyers could simply keep newcomers out.",
+     "slideTitle": "Who gets the first offer?",
+     "slideBullets": [
+      "Two willing buyers may accept exactly the same restrictions on resale.",
+      "Earlier purchases could reveal whether an established collector usually keeps work.",
+      "Favoring familiar collectors can unfairly exclude buyers entering the market."
+     ],
+     "sourceRefs": [
+      {
+       "source": "velthuis-2005",
+       "locator": "chapters on gallery pricing and dealer roles"
+      },
+      {
+       "source": "robertson-2016",
+       "locator": "chapters on primary-market structure"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Fair week timeline linking booth selection and auction scheduling; say a busy market calendar complicates claims about higher prices",
+     "narration": "An auction held during fair week makes a strong showing. Did the fair drive up prices? Imagine a gallery deciding which works to take to its booth and a seller deciding when to send a work to auction. The gallery bears the cost of exhibiting and has days to attract attention. It may favor work a passing collector can grasp at once. The seller may choose that very week because collectors and the press will be there. So the calendar can shape both what gets seen and when results become public. To argue that timing raised the hammer price, you would need comparable sales outside fair week and some account of differences in the works offered. Even a crowded auction room leaves you guessing how many people actually bid.",
+     "slideTitle": "Did fair week raise the price?",
+     "slideBullets": [
+      "Exhibiting costs and limited time influence which works galleries bring.",
+      "Sellers can schedule auctions to coincide with concentrated press attention.",
+      "Sales outside fair week provide a comparison for claims about timing."
+     ],
+     "sourceRefs": [
+      {
+       "source": "robertson-2016",
+       "locator": "fairs chapters"
+      },
+      {
+       "source": "robertson-2016",
+       "locator": "auction economics"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Synthetic auction table with a premium and two commission arrangements; say a reported total can exceed the estimate while bidding stays within it",
+     "narration": "Here is a synthetic auction result, with all amounts in imaginary units. The estimate runs from eighty to one hundred. The hammer falls at ninety, and a buyer's premium of eighteen brings the reported total to one hundred and eight. A headline says bidding exceeded the high estimate by eight. Where did those extra eight units come from? Bidding stopped ten below the high estimate. Adding the premium carried the total past it. Suppose the seller negotiated a waiver of commission. With only these fees in play, the seller receives ninety and the house keeps eighteen. If the house instead charges ten in commission, the seller receives eighty and the house keeps twenty-eight. The headline figure stays at one hundred and eight under either arrangement.",
+     "slideTitle": "Eight above or ten below?",
+     "slideBullets": [
+      "The hammer falls within the estimate range in this synthetic sale.",
+      "The buyer's premium pushes the reported total above the high estimate.",
+      "Waiving commission changes seller proceeds while leaving the reported total unchanged."
+     ],
+     "sourceRefs": [
+      {
+       "source": "robertson-2016",
+       "locator": "auction economics"
+      },
+      {
+       "source": "robertson-2016",
+       "locator": "auction chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Paired bidding timelines ending at the same hammer price; say an advance commitment changes what the result reveals about competition",
+     "narration": "How much competition does it take to produce a hammer price of ninety in our synthetic sale? Imagine first that a guarantor has already committed to pay ninety through an irrevocable bid. The reserve is below ninety, and nobody else bids. In a second version, several bidders compete up to ninety without any advance commitment. The seller gets a sale in both versions, but only the second gives you evidence that several people wanted the work at auction. For the first version, ask what the guarantor stood to earn if someone bid higher. A share of the upside would give that bidder a financial interest even in losing the lot. You would need the terms of the agreement to say whether that incentive existed here.",
+     "slideTitle": "The bidder who could earn by losing",
+     "slideBullets": [
+      "An irrevocable bid can secure a sale without competition from other bidders.",
+      "Identical hammer prices can emerge from very different levels of competition.",
+      "The agreement determines whether a guarantor shares in a higher result."
+     ],
+     "sourceRefs": [
+      {
+       "source": "robertson-2016",
+       "locator": "guarantees and financial instruments"
+      },
+      {
+       "source": "robertson-2016",
+       "locator": "intermediaries and conflicts"
       }
      ]
     },
@@ -7285,10 +7848,10 @@ export const SECTION_13_UNITS: ArtUnit[] = [
    },
    {
     "kind": "image",
-    "spec": "CC0/PD candidate: public sculpture in a civic setting from open access; verify license; avoid works whose removal is under active dispute.",
+    "spec": "Text-only image study — no image is reproduced on this page. avoid works whose removal is under active dispute. Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
     "role": "Grounds site discussion",
-    "altDraft": "A large outdoor sculpture with pedestrians passing around it.",
-    "captionDraft": "Art that answers to everyone passing.",
+    "altDraft": "No image is shown for this study. A large outdoor sculpture with pedestrians passing around it.",
+    "captionDraft": "Text-only study: Art that answers to everyone passing.",
     "imageQuery": "Smithsonian Open Access public sculpture"
    }
   ],
@@ -7368,8 +7931,8 @@ export const SECTION_13_UNITS: ArtUnit[] = [
    {
     "question": "No maintenance fund is budgeted for an outdoor bronze. The predictable outcome is what?",
     "options": [
-     "Legal immunity from all damage claims",
-     "The bronze becomes maintenance-free under those conditions",
+     "Transfer of damage liability to the artist",
+     "A self-renewing protective wax coating",
      "Deferred decay forcing later removal talk",
      "Automatic adoption by a local museum"
     ],
@@ -7383,7 +7946,7 @@ export const SECTION_13_UNITS: ArtUnit[] = [
      "Change or destroy the work itself",
      "Improve its lighting and visibility",
      "Raise its insurance value at once",
-     "Settle all disputes about its meaning"
+     "Resolve disputes over its symbolism"
     ],
     "answerIndex": 0,
     "explanation": "Site-specific meaning does not survive relocation intact.",
@@ -7397,9 +7960,9 @@ export const SECTION_13_UNITS: ArtUnit[] = [
    {
     "question": "Under VARA, a qualifying artist may object chiefly to what?",
     "options": [
-     "Any criticism of the work in print as a general claim",
-     "The work being discussed in classrooms by itself",
-     "Photography of the work by tourists in practice in that setting",
+     "A published review that damages the artist's reputation",
+     "Classroom discussion of the work without the artist’s consent",
+     "Tourists photographing the sculpture for personal albums",
      "Prejudicial distortion, or destruction of recognized-stature work"
     ],
     "answerIndex": 3,
@@ -7415,8 +7978,8 @@ export const SECTION_13_UNITS: ArtUnit[] = [
     "question": "Serra v. GSA is authority for which proposition?",
     "options": [
      "Government removal prevailed on those facts",
-     "Courts must keep all site-specific work",
-     "Artists can veto any removal forever as a complete account",
+     "Site specificity requires a preservation order",
+     "Artists retain veto power over federal removal",
      "Public art is exempt from property law"
     ],
     "answerIndex": 0,
@@ -7497,6 +8060,9 @@ export const SECTION_13_UNITS: ArtUnit[] = [
     "Slide: outdoor sculpture with pedestrians passing around it — two timelines show whether consultation could still change anything",
     "Slide: weathered metal surface beside the commission record — intended patina and neglect can only be told apart with documentation",
     "Slide: removal matrix with statute, court ruling and programme record — each source answers a different question",
+    "Slide: School mural selection table comparing two routes to a panel; say the shortlist can conceal an earlier selection decision",
+    "Slide: Memorial square map marking names, sightlines, and gathering ground; say changes around a stationary memorial can disrupt its ritual use",
+    "Slide: Two-column worksheet for proposed modification and destruction of a sculpture; say each proposal raises a separate question about artistic integrity",
     "Slide: practice prompt; say how the rubric will judge the attempt."
    ],
    "deepScript": [
@@ -7797,6 +8363,62 @@ export const SECTION_13_UNITS: ArtUnit[] = [
       {
        "source": "gsa-art",
        "locator": "program structure"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: School mural selection table comparing two routes to a panel; say the shortlist can conceal an earlier selection decision",
+     "narration": "Suppose a city reserves a share of a school building budget for a mural. A panel will choose the artist. Can you tell an artist whether she can enter the competition? The budget tells her where the money comes from. The panel tells her who will choose. She still needs to know who can put a proposal before that panel. The federal Art in Architecture program gives you a real example of panel selection. Imagine two versions of the school commission. In one, the panel considers entries from an open competition. In the other, it considers only artists on an invited shortlist. Both versions fit the announcement exactly. In the second, whoever draws up the shortlist has already made a consequential choice before the panel compares a single proposal. Can the public find out how artists got onto the list as well as how the winner was chosen? A published account of the final vote could leave the first decision entirely unexplained.",
+     "slideTitle": "Who gets before the panel?",
+     "slideBullets": [
+      "A construction budget identifies the funding route for the school mural.",
+      "A selection panel could consider open entries or invited proposals.",
+      "Shortlist decisions deserve scrutiny alongside the panel's final choice."
+     ],
+     "sourceRefs": [
+      {
+       "source": "gsa-art",
+       "locator": "program history and selection"
+      },
+      {
+       "source": "deutsche-1996",
+       "locator": "chapters on public space and participation"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Memorial square map marking names, sightlines, and gathering ground; say changes around a stationary memorial can disrupt its ritual use",
+     "narration": "Can a memorial lose part of its meaning without moving an inch? Imagine a square where people gather on particular ground to read the names on a memorial. Suppose a change to the square leaves every name legible from nearby but makes it impossible for the group to gather where it used to. Someone defending the change might point out that the memorial still occupies its original ground and that anyone walking past can read the entire list. Both observations matter. They establish what an individual visitor can still do. To assess the loss, find out how the gathering worked. Did people read the names together from that particular spot because of its history? Or did they regularly gather at different points around the square? The first answer strengthens the case for restoring access to that ground. The second suggests that another gathering place within the square might sustain the ritual. Either way, counting the surviving names would miss the issue.",
+     "slideTitle": "When the square changes",
+     "slideBullets": [
+      "A memorial can remain in place while its surroundings change.",
+      "Individual visitors might retain access while collective rituals become impossible.",
+      "Past gathering practices help establish whether particular ground matters."
+     ],
+     "sourceRefs": [
+      {
+       "source": "miles-1997",
+       "locator": "site and place chapters"
+      },
+      {
+       "source": "deutsche-1996",
+       "locator": "public space chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Two-column worksheet for proposed modification and destruction of a sculpture; say each proposal raises a separate question about artistic integrity",
+     "narration": "Suppose a city proposes cutting away part of a sculpture to open a path. A second proposal calls for destroying the sculpture altogether. An artist evaluating those proposals under the Visual Artists Rights Act would need different evidence for each. Assume for the moment that the work qualifies and that the proposed cut would modify it. For that proposal, ask whether the modification would be intentional and how it would prejudice the artist's honor or reputation. The city's explanation about the path tells you why it wants the cut. It leaves the question of harm to the artist unanswered. For the destruction proposal, the question to pursue is whether the work has recognized stature. Evidence about the effect of a particular cut on the artist's reputation cannot by itself settle the stature of the whole sculpture. Before drawing a conclusion about either proposal, revisit the assumption about eligibility and check for applicable exceptions and any waiver by the artist.",
+     "slideTitle": "Cutting versus destroying a sculpture",
+     "slideBullets": [
+      "Intentional modification raises questions about prejudice to the artist's honor or reputation.",
+      "The destruction proposal calls for evidence of the sculpture's recognized stature.",
+      "Both assessments require attention to eligibility, exceptions, and possible waivers."
+     ],
+     "sourceRefs": [
+      {
+       "source": "vara-1990",
+       "locator": "17 U.S.C. §106A: attribution, prejudicial distortion, destruction of recognized-stature works"
       }
      ]
     },
@@ -8158,7 +8780,7 @@ export const SECTION_13_UNITS: ArtUnit[] = [
    },
    {
     "kind": "image",
-    "spec": "CC0 candidate: a public-domain artwork image released under a museum CC0 program, shown with its credit line; verify per-image status.",
+    "spec": ": a public-domain artwork image released under a museum CC0 program, shown with its credit line.",
     "role": "Demonstrates CC0 in use",
     "altDraft": "A historical artwork reproduced with a CC0 credit line beneath it.",
     "captionDraft": "CC0 in practice: reuse without permission.",
@@ -8241,10 +8863,10 @@ export const SECTION_13_UNITS: ArtUnit[] = [
    {
     "question": "A public-trust museum restricts public-domain images without explanation. The audit finding is what?",
     "options": [
-     "No issue, since restriction is always safer",
+     "Its custodial role sufficiently justifies the restriction",
      "It bears a burden of justification it has not met",
      "Its images must therefore be copyrighted",
-     "Visitors should pay whatever is asked on its own terms"
+     "Visitors owe the museum its stated reproduction fee"
     ],
     "answerIndex": 1,
     "explanation": "Mission and public trust shift the burden of explanation.",
@@ -8258,10 +8880,10 @@ export const SECTION_13_UNITS: ArtUnit[] = [
    {
     "question": "A museum waives rights in a public-domain painting's image under CC0. A teacher may do what?",
     "options": [
-     "Use it only after paying a licence fee",
+     "Pay a mandatory classroom licence fee",
      "Use it if the painter's estate agrees",
      "Reuse it freely, including commercially",
-     "Use it only inside the museum building"
+     "Use it onsite but seek approval for web use"
     ],
     "answerIndex": 2,
     "explanation": "CC0 waives the affirmer's rights so reuse needs no copyright permission under those rights; separate privacy, third-party, contractual, and protocol layers can still apply.",
@@ -8290,7 +8912,7 @@ export const SECTION_13_UNITS: ArtUnit[] = [
      "Charge retroactive training licence fees",
      "It cannot revoke the CC0 dedication for copies obtained",
      "Require attribution as a legal condition",
-     "Revoke the waiver and demand deletion without further qualification"
+     "Withdraw the waiver and compel deletion of training files"
     ],
     "answerIndex": 1,
     "explanation": "The CC0 dedication cannot be revoked, nor retroactive copyright licence fees demanded, for copies already obtained under the waived rights; separate restrictions are a different question.",
@@ -8306,8 +8928,8 @@ export const SECTION_13_UNITS: ArtUnit[] = [
     "options": [
      "A museum ethics code with legal force",
      "A U.S. district-court decision on originality",
-     "A universal rule binding every country",
-     "A treaty signed by most market states in the cases considered"
+     "An international ruling binding UNESCO member states",
+     "A treaty governing cross-border image rights"
     ],
     "answerIndex": 1,
     "explanation": "Its reach is U.S. law and persuasive reasoning, not global law.",
@@ -8375,6 +8997,9 @@ export const SECTION_13_UNITS: ArtUnit[] = [
     "Slide: Five stacked layers with waiver marks on only some — a waiver clears one claim and leaves the others to be checked",
     "Slide: Open-to-closed spectrum bar with use examples — two similar fees can rest on very different grounds",
     "Slide: CC0 credit line beneath a historical artwork — checking the training claim takes both the museum's policy and the legal code",
+    "Slide: Access table crossing file size with teaching and commercial publishing; say changing the requested size can reverse which policy offers free access",
+    "Slide: Smithsonian credit line worksheet separating collection credit from permission claims; say a scholarly credit should accurately describe how the file was obtained",
+    "Slide: Training dataset table comparing included files with two museum catalogues; say rights restrictions can shape patterns in model outputs",
     "Slide: practice prompt; say how the rubric will judge the attempt."
    ],
    "deepScript": [
@@ -8679,6 +9304,70 @@ export const SECTION_13_UNITS: ArtUnit[] = [
       {
        "source": "cc0-legalcode",
        "locator": "irrevocability of CC0 waiver"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Access table crossing file size with teaching and commercial publishing; say changing the requested size can reverse which policy offers free access",
+     "narration": "A museum offers small files free for any purpose and charges for large ones. Another offers files of either size free for teaching but requires a licence for commercial publishing. Which museum is more open? Suppose a teacher needs a large file for class and a publisher wants a small one for a commercial book cover. The teacher gets the large file free from the second museum. The publisher gets the small file free from the first. Switch the sizes and the teacher can go to either museum for a free copy. The publisher now faces a fee at the first and a licensing requirement at the second. A useful policy comparison tells each reader exactly where changing the file size changes the answer and where the purpose alone decides it.",
+     "slideTitle": "When file size changes the answer",
+     "slideBullets": [
+      "The first museum bases its charges entirely on file size.",
+      "The second museum distinguishes teaching from commercial publishing.",
+      "Teachers and publishers may find different museums more accessible."
+     ],
+     "sourceRefs": [
+      {
+       "source": "gerstenblith-2019",
+       "locator": "reproduction rights discussion"
+      },
+      {
+       "source": "robertson-2016",
+       "locator": "rights and licensing in market chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Smithsonian credit line worksheet separating collection credit from permission claims; say a scholarly credit should accurately describe how the file was obtained",
+     "narration": "Imagine a publisher wants to credit the Smithsonian for a photograph and writes that the museum granted special permission to publish it. How would you edit that line? First establish that the file comes from a participating unit and falls within the release after you check the stated exceptions. Suppose it does, and the publisher simply downloaded the file under Creative Commons Zero. Keep the museum credit and identify the dedication. Drop the claim about special permission. That phrase suggests the publisher obtained individual approval, something the download gives you no reason to believe. The revised credit does useful scholarly work. A reader can trace the photograph to the collection and check the terms independently, even though the dedication itself requires no credit.",
+     "slideTitle": "Editing a Smithsonian credit",
+     "slideBullets": [
+      "Smithsonian participation and stated exceptions determine whether the release covers a file.",
+      "An ordinary open download supplies no evidence of individual approval.",
+      "Voluntary attribution helps readers trace a photograph to its collection."
+     ],
+     "sourceRefs": [
+      {
+       "source": "smithsonian-open-access",
+       "locator": "policy pages"
+      },
+      {
+       "source": "cc0-legalcode",
+       "locator": "no legal attribution condition in CC0"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Training dataset table comparing included files with two museum catalogues; say rights restrictions can shape patterns in model outputs",
+     "narration": "Suppose a researcher builds a training set entirely from museum files available for unrestricted reuse. One collection contributes many files. Another, with tighter restrictions, contributes none. What could you learn from a pattern that keeps appearing in the model's output? Before making a claim about museum holdings, compare the training set with the catalogue records from both collections. Does the pattern occur as often among works left out of training as it does among those included? If it appears mainly in the included group, the pattern may reflect how the researcher selected files by rights status. Even if both groups share it, the evidence for that finding comes from the collection records. A machine-made picture can illustrate what the model produced. It cannot stand as evidence of a real artwork.",
+     "slideTitle": "What the training set leaves out",
+     "slideBullets": [
+      "Reuse restrictions can leave entire collections outside a training dataset.",
+      "Catalogue comparisons help reveal patterns associated with file selection.",
+      "Machine-made pictures cannot establish facts about real artworks."
+     ],
+     "sourceRefs": [
+      {
+       "source": "met-open-access",
+       "locator": "policy"
+      },
+      {
+       "source": "smithsonian-open-access",
+       "locator": "policy pages"
+      },
+      {
+       "source": "cc0-legalcode",
+       "locator": "CC0 1.0 legal code: waiver of affirmer's rights and its limits"
       }
      ]
     },

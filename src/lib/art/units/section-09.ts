@@ -175,7 +175,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
   "visuals": [
    {
     "kind": "image",
-    "spec": "CC0/PD candidate: Met Open Access guild or court workshop object (ceramic, metalwork, textile) with maker/place label; protocol screen for sacred or restricted motifs before use.",
+    "spec": ": Met Open Access guild or court workshop object (ceramic, metalwork, textile) with maker/place label.",
     "role": "Shows planned form in a pre-industrial object",
     "altDraft": "A historical crafted object photographed against a plain background.",
     "captionDraft": "Planned form before factories: material, pattern, and use decided in advance.",
@@ -190,7 +190,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
    },
    {
     "kind": "image",
-    "spec": "CC0/PD candidate: loom, mold, or pattern-book page from Met/LOC with verified license; describe-and-link if the specific item is not cleared.",
+    "spec": ": loom, mold, or pattern-book page from Met/LOC with verified license.",
     "role": "Evidence of planning tools",
     "altDraft": "A loom or pattern page showing a repeat planned before making.",
     "captionDraft": "Templates and loom setups are design tools, not only hand skill.",
@@ -283,9 +283,9 @@ export const SECTION_09_UNITS: ArtUnit[] = [
    {
     "question": "Household production matters because it shows what?",
     "options": [
-     "Guilds controlled every object people used",
+     "Guilds directed domestic weaving and repair",
      "Factories were already common in early periods",
-     "Luxury goods were the only designed objects",
+     "Design was largely confined to luxury goods",
      "Much design labor happened outside workshops"
     ],
     "answerIndex": 3,
@@ -302,7 +302,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "options": [
      "The use of materials such as clay and wood",
      "Scale, repetition, and division of labor",
-     "The need for objects to have any planned form",
+     "The need to plan an object's form",
      "The existence of trade between distant regions"
     ],
     "answerIndex": 1,
@@ -318,9 +318,9 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "question": "Imported goods in pre-industrial trade were often what?",
     "options": [
      "Copied, adapted, or resisted locally",
-     "Ignored because regions never traded goods",
-     "Made only by guilds under court control",
-     "Accepted unchanged in every local market"
+     "Ignored by artisans in trading ports",
+     "Produced under royal guild monopolies",
+     "Preserved intact by local copying rules"
     ],
     "answerIndex": 0,
     "explanation": "Local makers reworked foreign forms and motifs.",
@@ -351,8 +351,8 @@ export const SECTION_09_UNITS: ArtUnit[] = [
    {
     "question": "Guilds mainly did what in many cities?",
     "options": [
-     "Designed goods for distant export markets only",
-     "Replaced household production in every region",
+     "Developed product designs for overseas buyers",
+     "Transferred domestic crafts to civic factories",
      "Regulated training, quality, and selling rights",
      "Set national standards for machine-made goods"
     ],
@@ -370,7 +370,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "options": [
      "Skilled labor gathered to make luxury goods",
      "Open markets where anyone could sell freely",
-     "Households making only goods for own use",
+     "Households producing goods for domestic use",
      "Factories using steam power and standard parts"
     ],
     "answerIndex": 0,
@@ -424,6 +424,9 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "Slide: Loom and pattern page showing a planned repeat — material limits settle decisions before making starts",
     "Slide: Flow chart of guild selling with a barred entry point — protection and exclusion, borrowing and coercion need separate tests",
     "Slide: Household, workshop and court evidence sorted into columns — a claim about home labor needs home evidence",
+    "Slide: Comparison panel of two cast metal forms with different pattern spacing; say a familiar form gives buyers a way to question quality.",
+    "Slide: Worksheet tracing a woven repeat across a patched join; say a skilled repair raises a question about when the planning happened.",
+    "Slide: Trade map linking raw material supply, factory production, and imported cloth; say industrialization could reshape work far from the machines.",
     "Slide: visual or diagram for what industrialization changed; say: Arts and Crafts and later reform movements reacted against industrial goods, but their handmade ideal was itself a modern, often costly, design positi."
    ],
    "deepScript": [
@@ -792,6 +795,70 @@ export const SECTION_09_UNITS: ArtUnit[] = [
      ]
     },
     {
+     "beat": "Slide: Comparison panel of two cast metal forms with different pattern spacing; say a familiar form gives buyers a way to question quality.",
+     "narration": "Imagine buying a piece of cast metalwork from someone whose work you have never seen. You recognize the form because other makers have used it too. What advantage does that give you as a buyer? Suppose you know where the edge usually falls in relation to the pattern. On this piece the two come much closer together. You can point out the difference and ask whether the maker meant to change the pattern. Calling the piece faulty takes another step. You would need grounds for expecting that particular spacing, perhaps a guild rule about quality that covered it. Even a perfect match would leave open whether the seller had permission to trade. A familiar type gives a buyer a basis for comparison long before the buyer knows anything about the rules of a workshop.",
+     "slideTitle": "A buyer judges a familiar form",
+     "slideBullets": [
+      "Buyers can compare unfamiliar metalwork against a recognizable type.",
+      "An unusual gap between pattern and edge deserves investigation.",
+      "A maker could meet quality standards yet lack permission to sell."
+     ],
+     "sourceRefs": [
+      {
+       "source": "margolin-2015",
+       "locator": "vol.1, early production chapters"
+      },
+      {
+       "source": "margolin-2015",
+       "locator": "vol.1, guild chapters"
+      },
+      {
+       "source": "sparke-2013",
+       "locator": "chapters on craft, taste, and consumption"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Worksheet tracing a woven repeat across a patched join; say a skilled repair raises a question about when the planning happened.",
+     "narration": "Who designed the patch on a worn piece of household cloth? Suppose the pattern continues across the patch and the join falls exactly along the edge of a repeat. Try drawing the repeat without the patch. Then trace the line where the mended cloth meets the old cloth. If the two patterns line up, someone may have chosen the size and position of the patch with considerable care. Give that decision to the person doing the mending for the moment. What would it take to credit the original weaver with planning ahead for repair? You would want evidence that the weaver chose the repeat specifically to make later mending easier. An ingenious repair could make up for a complete lack of foresight. Even if one person did both jobs, those choices could have come years apart.",
+     "slideTitle": "Who planned the patch?",
+     "slideBullets": [
+      "Trace the woven pattern across the join in a repair.",
+      "Matching repeats may reveal careful decisions by the person mending.",
+      "Crediting the original weaver with foresight requires further evidence."
+     ],
+     "sourceRefs": [
+      {
+       "source": "gordon-2011",
+       "locator": "chapters on domestic textile production"
+      },
+      {
+       "source": "harris-2010",
+       "locator": "technique chapters on weaving and pattern"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Trade map linking raw material supply, factory production, and imported cloth; say industrialization could reshape work far from the machines.",
+     "narration": "Where would you put industrialization on a map if you followed the material for a piece of cloth? Imagine a colonized region pushed into supplying raw material to a factory elsewhere. Mark the place where machines turn that material into cloth. Then mark the place where local makers face competition from the imported cloth. Suppose hand weaving continues there. A map that colors only the factory region would make the second region look untouched by industrialization, even though the factory depends on its supply and its goods compete with local work. Both regions belong in an account of how industrial production changed work. Draw arrows for what travels in each direction. The arrows still leave out who could refuse the arrangement. Where evidence establishes forced labor, mark where it occurred and whose labor was coerced. The route of a shipment alone cannot tell you whether anyone along it had a choice.",
+     "slideTitle": "Beyond the factory on the map",
+     "slideBullets": [
+      "Raw materials and finished cloth can travel in opposite directions.",
+      "Hand weavers could face industrial competition without a local factory.",
+      "Trade routes alone cannot establish where workers faced coercion."
+     ],
+     "sourceRefs": [
+      {
+       "source": "margolin-2015",
+       "locator": "vol.1, trade and colonial chapters"
+      },
+      {
+       "source": "margolin-2015",
+       "locator": "vol.2, industrialization outside Europe"
+      }
+     ]
+    },
+    {
      "beat": "Slide: visual or diagram for what industrialization changed; say: Arts and Crafts and later reform movements reacted against industrial goods, but their handmade ideal was itself a modern, often costly, design positi.",
      "narration": "Bring the threads together before you practise. Ordinary households made and repaired many things themselves. So pre-industrial design was not one system. It was a mix of home production, local craft, guild control, court workshops, and long-distance trade in materials and finished goods. Industrialization changed the scale and the division of labor. Your practice task is this: pick one everyday object at home. Sketch it, label material, joins, and signs of repair or wear. Write 300 words: which parts look planned for manufacture, use, meaning, or repair, and how would a household, guild, court, and factory system each have made it differently? No purchase needed; paper and pencil or a phone photo of your own object only. Judge the attempt against these tests: sketch labels material, joins, wear, and repair with observable detail; four production systems are compared on planning, labor, and sale; claims about the object cite visible evidence, not guesses about makers. Finish by stating, in one sentence, what evidence would change your judgement; that sentence is the difference between an opinion and an argument.",
      "slideTitle": "Practice and judgement",
@@ -1123,7 +1190,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
    },
    {
     "kind": "image",
-    "spec": "PD candidate: LOC WPA or early printed page with verified public-domain status; check per item, credit line recorded.",
+    "spec": ": LOC WPA or early printed page with verified public-domain status; check per item, credit line recorded.",
     "role": "Historical layout example",
     "altDraft": "A historical printed poster with large headline type.",
     "captionDraft": "Hierarchy at distance: headline first, details second.",
@@ -1267,9 +1334,9 @@ export const SECTION_09_UNITS: ArtUnit[] = [
    {
     "question": "A grid mainly helps a reader by doing what?",
     "options": [
-     "Making every page look identical in content",
+     "Repeating the same content across pages",
      "Making placement consistent and predictable",
-     "Guaranteeing a design is free of all bias",
+     "Neutralising editorial bias through alignment",
      "Removing the need for hierarchy in layout"
     ],
     "answerIndex": 1,
@@ -1285,7 +1352,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "question": "Which change most improves a crowded page?",
     "options": [
      "Increase leading and shorten the line length",
-     "Set every heading in capital letters throughout",
+     "Set headings in tightly spaced capitals",
      "Add more typefaces to separate each section",
      "Reduce margins so more words fit each page"
     ],
@@ -1357,6 +1424,9 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "Slide: Four labeled letterforms from different scripts — anatomy terms guide looking, but each script has its own priorities",
     "Slide: Low-contrast text block beside a strict grid — a computed check differs from a claim of objectivity",
     "Slide: Layout choices linked to their supporting references — each source carries only a certain kind of claim",
+    "Slide: Poster grid panel with separate layers for lettering and pictures; say shared columns offer limited evidence of a poster's origin.",
+    "Slide: Lettering worksheet with equal capital heights and two lowercase heights; say changing the lowercase proportions alters the prominence of the initial capital.",
+    "Slide: Two-column event table with alternative gaps between times and places; say readers must connect each time with the right place.",
     "Slide: visual or diagram for reading and making a page; say: Contrast ratios between text and background can be computed."
    ],
    "deepScript": [
@@ -1725,6 +1795,70 @@ export const SECTION_09_UNITS: ArtUnit[] = [
      ]
     },
     {
+     "beat": "Slide: Poster grid panel with separate layers for lettering and pictures; say shared columns offer limited evidence of a poster's origin.",
+     "narration": "Could you identify a Swiss poster just by tracing its columns? Suppose you cover the lettering and pictures on a printed poster, leaving only the margins and the edges of each block. A regular grid emerges. That finding fits a Swiss reading, but Japanese, Iranian, and Latin American designers also combined modern grids with local scripts and pictures. Uncover the lettering first. Describe how its forms fit the spaces the grid allows. Then uncover the pictures and see which edges they share with the type. If you find photography and sans serif lettering as well as the grid, you have a closer comparison with Swiss typographic style. You still need evidence of where the poster was made to give it a place of origin. A style comparison can stay useful even when the place remains unknown.",
+     "slideTitle": "Can a grid identify Swiss design?",
+     "slideBullets": [
+      "Several graphic traditions combined modern grids with local lettering.",
+      "Shared edges reveal how pictures and type occupy the grid.",
+      "Stylistic similarities alone cannot establish where a poster was made."
+     ],
+     "sourceRefs": [
+      {
+       "source": "meggs-purvis-2016",
+       "locator": "chapter on Swiss design"
+      },
+      {
+       "source": "margolin-2015",
+       "locator": "vol.2, graphic design chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Lettering worksheet with equal capital heights and two lowercase heights; say changing the lowercase proportions alters the prominence of the initial capital.",
+     "narration": "Two versions of an event name can have capitals of exactly the same height and still look quite different in size. Try lettering the name twice, using a capital followed by lowercase letters. Draw a common baseline and mark the tops of the capitals. For the first version, draw a lowercase x halfway up to that mark. For the second, bring the x much closer to the top. Let the bodies of the other lowercase letters follow the height of the x in each version. Cover the capitals and compare how much of the distance above the baseline the smaller letters occupy. Uncover them and notice how strongly the initial capital stands out in each name. That's one reason to include lowercase words when you compare possible lettering styles for a notice. A sample made entirely of capitals hides the very difference you just drew.",
+     "slideTitle": "Equal capitals, different lowercase proportions",
+     "slideBullets": [
+      "Keep capital height fixed while varying the height of lowercase letters.",
+      "Compare how prominently each initial capital stands above its neighbors.",
+      "Capital letters alone conceal differences in the height of lowercase forms."
+     ],
+     "sourceRefs": [
+      {
+       "source": "lupton-2010",
+       "locator": "chapter on letter anatomy"
+      },
+      {
+       "source": "bringhurst-2004",
+       "locator": "chapter on capitals and emphasis"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Two-column event table with alternative gaps between times and places; say readers must connect each time with the right place.",
+     "narration": "Suppose your poster lists two times and two places for the same event. A reader finds all four within ten seconds and still goes to the wrong place. How could the layout have passed? You asked the reader to find each fact separately. Try asking where to go at the earlier time. On your grid, put the times in one column and the places in another, with each pair sharing a row. If the columns sit far apart and the rows crowd together, the two times may look more closely related to each other than either does to its place. Move the columns closer together while keeping the rows where they are. Ask another reader to match each time to a place. Record the pairs they give you. A list of correctly read words would have hidden the very mistake that matters to someone attending.",
+     "slideTitle": "The right time at the wrong place",
+     "slideBullets": [
+      "Readers can find every fact and still pair them incorrectly.",
+      "Narrow the gap between columns while preserving the row spacing.",
+      "Record which place the reader associates with each event time."
+     ],
+     "sourceRefs": [
+      {
+       "source": "lupton-2010",
+       "locator": "chapter on alignment and layout"
+      },
+      {
+       "source": "muller-brockmann-1981",
+       "locator": "grid construction chapters"
+      },
+      {
+       "source": "lupton-2010",
+       "locator": "chapter on hierarchy"
+      }
+     ]
+    },
+    {
      "beat": "Slide: visual or diagram for reading and making a page; say: Contrast ratios between text and background can be computed.",
      "narration": "Bring the threads together before you practise. Hierarchy means the most important item is easiest to find, not simply the largest. Contrast, alignment, repetition, and space do that work. In this unit you will learn to name letter parts, judge spacing, and read a grid. Then you will set a short page or poster yourself, on paper or with free tools, and test whether a real reader can find the message fast. Your practice task is this: set a one-page poster or notice for a real event or rule, on paper or in a free editor. Limit yourself to two type sizes, one typeface or hand-lettering style, and a clear grid. Ask someone to find who, what, when, and where within ten seconds; record what they missed, revise once, and submit both versions with notes. No purchase needed. Judge the attempt against these tests: who, what, when, and where are findable within ten seconds by a tester; grid, alignment, and margins are consistent and visible in the layout; type sizes and spacing choices are named with anatomy/spacing terms. Finish by stating, in one sentence, what evidence would change your judgement; that sentence is the difference between an opinion and an argument.",
      "slideTitle": "Practice and judgement",
@@ -2037,11 +2171,12 @@ export const SECTION_09_UNITS: ArtUnit[] = [
   "visuals": [
    {
     "kind": "image",
-    "spec": "Candidate image: LOC WPA poster, retained as a candidate until a specific item record and rights advisory are verified, credit recorded; choose library/health/travel example.",
+    "spec": "Text-only image study — no image is reproduced on this page. Inspect the work at the holder record linked below. choose library/health/travel example. It carries commercial branding: describe the branding as evidence, not as endorsement.",
     "role": "State poster that can be hosted legally",
-    "altDraft": "A 1930s government poster with bold type and simple image.",
-    "captionDraft": "WPA posters: public information in a public style.",
-    "imageQuery": "Library of Congress WPA poster public domain"
+    "altDraft": "A WPA poster reads Health for Efficiency and Free Courses in Health Education above a dark blue text block.",
+    "captionDraft": "kaplan, ben, Health for efficiency Free courses in health education sponsored by Adult Education Project of the Board of Education and the WPA. (1936), 1 print on board (poster) : silkscreen, color.. WPA posters: public information in a public style.",
+    "imageQuery": "Library of Congress WPA poster public domain",
+    "holderUrl": "https://www.loc.gov/item/98516603/"
    },
    {
     "kind": "diagram",
@@ -2146,10 +2281,10 @@ export const SECTION_09_UNITS: ArtUnit[] = [
    {
     "question": "Propaganda differs from simple lying because it does what?",
     "options": [
-     "Speaks only to officials rather than publics",
-     "Always invents facts with no basis at all",
+     "Directs its appeals chiefly to officials",
+     "Depends on fabricating evidence for claims",
      "Selects and repeats claims to move action",
-     "Avoids emotion and relies only on statistics"
+     "Replaces emotional appeals with statistics"
     ],
     "answerIndex": 2,
     "explanation": "Selection and hiding do much of the work.",
@@ -2180,7 +2315,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
    {
     "question": "Checking a poster claim requires what step?",
     "options": [
-     "Asking only the maker whether it was true",
+     "Seeking confirmation from its sponsor",
      "Comparing it with independent sources",
      "Counting how many copies were printed then",
      "Admiring its color and type more closely"
@@ -2199,7 +2334,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "options": [
      "Local imagery with modernist layout methods",
      "Medieval script with heraldic shield designs",
-     "Photographs only, with no type or symbols",
+     "Studio photographs with commercial price lists",
      "Court portraiture with gold leaf decoration"
     ],
     "answerIndex": 0,
@@ -2230,7 +2365,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
    }
   ],
   "practice": {
-   "prompt": "Choose one public poster or notice you can legally photograph from a public place, or use a WPA poster from the unit. Do not photograph people. Apply the five questions in 400 words, then redesign the same message for a different audience on paper, keeping facts accurate and naming what you changed and why.",
+   "prompt": "Choose one public poster or notice you can legally photograph from a public place, or use the WPA poster named and linked in this unit's image studies — Health for efficiency… (1936), Library of Congress — inspected at its holder record, or a public poster you can photograph legally where it hangs. Do not photograph people. Apply the five questions in 400 words, then redesign the same message for a different audience on paper, keeping facts accurate and naming what you changed and why.",
    "rubric": [
     "Five questions answered with evidence from the poster itself",
     "Shown and missing people are both named specifically",
@@ -2270,6 +2405,9 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "Slide: Repeated poster shapes along a street — repetition and placement change what a single sheet does",
     "Slide: Five critical questions around a movement poster frame — centering ordinary people does not end the inquiry",
     "Slide: Rights note, war poster study and Cuban account side by side — each supports a different kind of claim",
+    "Slide: Kaplan headline and course announcement above a dark blue block; say the headline gives health a purpose while the course announcement makes a claim about cost",
+    "Slide: Paired wartime and liberation poster panels with worker figures and contrasting speakers; say a worker can receive a public demand or speak on behalf of a people",
+    "Slide: Two lettering studies for Kaplan’s free health education courses; say readers need to recognize both the offer and its cost at a glance",
     "Slide: visual or diagram for reading critically; say: Check poster claims against independent sources."
    ],
    "deepScript": [
@@ -2638,6 +2776,66 @@ export const SECTION_09_UNITS: ArtUnit[] = [
      ]
     },
     {
+     "beat": "Slide: Kaplan headline and course announcement above a dark blue block; say the headline gives health a purpose while the course announcement makes a claim about cost",
+     "narration": "The word for does a surprising amount of work in Ben Kaplan’s Health for Efficiency. Try saying the two nouns without it. Health. Efficiency. Put the word back and health becomes a way to achieve something else. Whose efficiency matters here, and why should that be a reason to take a course? The heading leaves both questions open. Above the dark blue block of text, Free Courses in Health Education makes a much narrower claim. You could check whether the courses carried a fee by finding an independent account of what participants paid. Even if every participant paid nothing, you would still have no evidence that anyone became more efficient. And notice how easily a reader can turn a purpose into a promise. The heading gives a reason to value health. It never says how much more efficient a course will make you.",
+     "slideTitle": "What does efficiency promise?",
+     "slideBullets": [
+      "Kaplan’s headline presents health as a means of achieving efficiency.",
+      "An independent account of fees could verify the advertised offer.",
+      "Evidence about course costs leaves the question of improved efficiency open."
+     ],
+     "sourceRefs": [
+      {
+       "source": "meggs-purvis-2016",
+       "locator": "chapters on public information design"
+      },
+      {
+       "source": "aulich-2007",
+       "locator": "chapters on claims and context"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Paired wartime and liberation poster panels with worker figures and contrasting speakers; say a worker can receive a public demand or speak on behalf of a people",
+     "narration": "Imagine a wartime poster and an anti-colonial poster that both give a worker the most space on the sheet. Could you tell which was which by asking who occupies the center? A worker can stand for the strength of a nation and still have very little say in what the nation does. Try covering the words in this imaginary pair. You can describe the scale of the figure and the direction of the worker’s gaze. Uncover the words and listen for who gets to say we. In one version a state calls on workers to ration. In the other, workers name their land and speak for themselves. The worker has gone from being addressed to doing the addressing. Even then, the voice written for that figure leaves open who actually wrote and paid for the appeal.",
+     "slideTitle": "Who gets to say we?",
+     "slideBullets": [
+      "A prominent worker can represent the strength of a nation.",
+      "The wording reveals whether workers receive instructions or issue an appeal.",
+      "A worker’s public voice can leave the actual sponsor unidentified."
+     ],
+     "sourceRefs": [
+      {
+       "source": "aulich-2007",
+       "locator": "chapters on recruitment and home front"
+      },
+      {
+       "source": "cushing-2006",
+       "locator": "chapters on revolutionary graphics"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Two lettering studies for Kaplan’s free health education courses; say readers need to recognize both the offer and its cost at a glance",
+     "narration": "Suppose you want Kaplan’s notice to reach adults who would pass it by because they assume a course costs money. On paper, give the word free the largest type and leave the rest of the course announcement above the dark blue block. Imagine catching just that one word as you walk past. Free what? In a second sketch, enlarge free courses together, with in health education close enough to read in the same glance. Keep Health for Efficiency in smaller type and retain the sponsor names. Try both versions with readers from the audience you imagined. After a glance, ask them what they could attend and what it would cost. If they remember the price but think the offer is health care, the new lettering has separated the offer from the very words that define it. Ask which words gave them that impression.",
+     "slideTitle": "How large should free be?",
+     "slideBullets": [
+      "Enlarging one word can leave the advertised service unclear.",
+      "Grouping the course description helps readers identify what comes free.",
+      "Ask readers to recall both the activity and its cost."
+     ],
+     "sourceRefs": [
+      {
+       "source": "meggs-purvis-2016",
+       "locator": "chapters on poster design"
+      },
+      {
+       "source": "meggs-purvis-2016",
+       "locator": "chapters on public information design"
+      }
+     ]
+    },
+    {
      "beat": "Slide: visual or diagram for reading critically; say: Check poster claims against independent sources.",
      "narration": "Bring the threads together before you practise. What action is demanded, and what feeling is used to demand it? What is claimed, and what evidence is offered? This unit compares posters across countries and causes: United States WPA posters from the 1930s, wartime posters from several states, anti-colonial and liberation posters, and public-health graphics. Your practice task is this: choose one public poster or notice you can legally photograph from a public place, or use a WPA poster from the unit. Do not photograph people. Apply the five questions in 400 words, then redesign the same message for a different audience on paper, keeping facts accurate and naming what you changed and why. Judge the attempt against these tests: five questions answered with evidence from the poster itself; shown and missing people are both named specifically; claims are checked against one independent source. Finish by stating, in one sentence, what evidence would change your judgement; that sentence is the difference between an opinion and an argument.",
      "slideTitle": "Practice and judgement",
@@ -2962,7 +3160,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
    },
    {
     "kind": "image",
-    "spec": "CC0/PD candidate: Met Open Access historical chair, lamp, or tool with verified license; trademark/trade-dress screen for branded goods.",
+    "spec": ": Met Open Access historical chair, lamp, or tool with verified license; trademark/trade-dress screen for branded goods.",
     "role": "Historical product example",
     "altDraft": "A historical chair or tool on a plain background.",
     "captionDraft": "Form, material, and body fit in one object.",
@@ -3074,10 +3272,10 @@ export const SECTION_09_UNITS: ArtUnit[] = [
    {
     "question": "Repairability is highest when an object has what?",
     "options": [
-     "Parts made only for one short model run",
+     "Proprietary parts from a discontinued model",
      "Standard fasteners and available spare parts",
-     "Hidden screws with no manual provided",
-     "Glued seams that break when opened up for the works discussed"
+     "Concealed screws requiring proprietary tools",
+     "Glued seams that fracture during disassembly"
     ],
     "answerIndex": 1,
     "explanation": "Opening without destruction enables repair.",
@@ -3092,7 +3290,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "question": "Ergonomic testing of a tool should record what?",
     "options": [
      "The price charged in the nearest shop",
-     "Only whether the tool looks modern enough",
+     "How modern the tool looks to shoppers",
      "Grip, force, posture, and pain over time",
      "The designer's stated intention for the tool"
     ],
@@ -3126,7 +3324,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "question": "A door that people always push the wrong way shows what?",
     "options": [
      "A printing error in the building manual",
-     "Proof that doors should never have handles",
+     "A need to remove handles from pull doors",
      "A need for stronger users in the building",
      "A design signal failure, not user stupidity"
     ],
@@ -3144,7 +3342,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "options": [
      "A business choice to force replacement",
      "A safety rule for electrical appliances",
-     "A law that all materials must follow",
+     "A natural process of material fatigue",
      "A craft tradition from guild workshops"
     ],
     "answerIndex": 0,
@@ -3198,6 +3396,10 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "Slide: Exploded drawing of a simple object with labeled parts — trace the path to a worn part to see whether repair is possible.",
     "Slide: An object annotated part by part with form clues — infer manufacture from visible evidence and state how confident you are.",
     "Slide: A chair paired with two questions, meaning and fit — match each claim to the kind of evidence that can settle it.",
+    "Slide: Lamp control positions before and after an imagined press; say a control can confirm movement even when the lamp stays dark",
+    "Slide: School chair worksheet plotting seat height and a child’s reach; say access to the adjustment control determines who can change the seat height",
+    "Slide: Three views of a lamp support with a corner and fasteners; say tracing the edge helps distinguish a bent sheet from joined pieces",
+    "Slide: Eight year material comparison table for two stools and a replacement seat; say the spare seat changes which stool uses less material over equal service",
     "Slide: visual or diagram for lifecycle, repair, and waste; say: Planned obsolescence, making goods fail or feel dated to force replacement, is a business choice, not a law of materials.."
    ],
    "deepScript": [
@@ -3558,6 +3760,86 @@ export const SECTION_09_UNITS: ArtUnit[] = [
      ]
     },
     {
+     "beat": "Slide: Lamp control positions before and after an imagined press; say a control can confirm movement even when the lamp stays dark",
+     "narration": "Imagine a lamp with a control that practically begs you to press it. You press once in this thought experiment and the lamp stays dark. Do you press again? That hesitation gives you a way to separate two moments in Norman’s account of design. Before the press, the shape told you what to do. Afterward, darkness alone leaves you wondering whether the control moved or the lamp failed. Sketch a second version where the control stays in a visibly different position after a press. You can now tell that the control moved even if the lamp stays dark. The position still cannot tell you why the light failed. Keep both versions on paper, with the lamp itself cool and disconnected from power.",
+     "slideTitle": "Did the lamp control move?",
+     "slideBullets": [
+      "A control’s shape can invite a press before anything happens.",
+      "A visible position change confirms that the control moved.",
+      "The cause of the darkness remains an open question."
+     ],
+     "sourceRefs": [
+      {
+       "source": "norman-2013",
+       "locator": "chapters on affordances and feedback"
+      },
+      {
+       "source": "norman-2013",
+       "locator": "chapter on error"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: School chair worksheet plotting seat height and a child’s reach; say access to the adjustment control determines who can change the seat height",
+     "narration": "How much adjustment does a chair really offer if you have to reach under the seat to change it? Suppose a school chair has a range of heights that includes a comfortable setting for a particular child. Draw the child seated at the highest setting, then mark the control and trace how far the child would have to reach. If the control falls beyond reach, the child may need help getting to the very setting designed to fit. Move the control forward in the sketch. Would it now sit where a hand might press it by mistake? The redesign has to answer two questions at once. Can the sitter deliberately reach the control, and can the sitter change posture without accidentally changing the seat height?",
+     "slideTitle": "Reaching the chair adjustment",
+     "slideBullets": [
+      "A suitable seat height may still be difficult to select.",
+      "Trace the child’s reach from the highest seat position.",
+      "Moving the control forward could invite an accidental press."
+     ],
+     "sourceRefs": [
+      {
+       "source": "norman-2013",
+       "locator": "human variation"
+      },
+      {
+       "source": "norman-2013",
+       "locator": "chapter on error"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Three views of a lamp support with a corner and fasteners; say tracing the edge helps distinguish a bent sheet from joined pieces",
+     "narration": "A bend in a lamp support can disappear when you draw it from the front. Suppose the support looks like a single flat strip from that angle. From the side, you see a sharp turn. In a third view, you find a row of fasteners right along that turn. You now have two possible ways to draw the support for manufacture. One uses a continuous sheet bent at the corner. The other joins two flat pieces there. Follow the visible edge around the corner across all three sketches. Does it continue through the turn, or can you trace the end of one piece against another? If the joint stays hidden, leave both versions on paper. Keep the lamp intact, cool, and unpowered throughout the inspection.",
+     "slideTitle": "A bend or a joint?",
+     "slideBullets": [
+      "A front view can conceal the turn in a lamp support.",
+      "Fasteners near the corner raise questions about how pieces meet.",
+      "An uninterrupted edge supports the interpretation of a bent sheet."
+     ],
+     "sourceRefs": [
+      {
+       "source": "raizman-2010",
+       "locator": "chapters on industrial materials and processes"
+      },
+      {
+       "source": "norman-2013",
+       "locator": "maintenance chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Eight year material comparison table for two stools and a replacement seat; say the spare seat changes which stool uses less material over equal service",
+     "narration": "How long would a heavier stool have to last to earn back its extra material? Suppose one stool uses twice as much of the same material as another. The lighter stool lasts four years. Over eight years you would need two light stools, so the heavier one has to last eight years just to draw level on material use. Suppose it needs a replacement seat in year six to get there. Add that seat to the heavier stool’s side of the account, and the tie disappears. Repair still saves material compared with replacing the whole heavy stool. It just answers a different question. To judge energy use as well, you would need separate estimates for making each stool and the spare seat.",
+     "slideTitle": "Eight years of seating",
+     "slideBullets": [
+      "Two lighter stools provide eight years of service in this example.",
+      "The heavier stool initially matches their combined material use.",
+      "Counting the spare seat changes the comparison over eight years."
+     ],
+     "sourceRefs": [
+      {
+       "source": "papanek-1984",
+       "locator": "Lifecycle, repair, and waste"
+      },
+      {
+       "source": "raizman-2010",
+       "locator": "materials chapters"
+      }
+     ]
+    },
+    {
      "beat": "Slide: visual or diagram for lifecycle, repair, and waste; say: Planned obsolescence, making goods fail or feel dated to force replacement, is a business choice, not a law of materials..",
      "narration": "Bring the threads together before you practise. A beautiful object that hurts the wrist, hides its controls, or cannot be repaired has failed at part of its job. A plain object that fits the body, lasts for years, and can be fixed may be excellent design. This unit gives you ways to judge. Your practice task is this: choose a chair, kitchen tool, bag, or lamp you own. Photograph or sketch it from three sides (your own object only). Test grip, posture, and force on cool, unpowered, non-sharp examples, stopping at discomfort, and walk through one likely repair on paper only (inspection, not dismantling). Write a 500-word evaluation covering form, manufacture, ergonomics, and lifecycle, ending with one redesign change and its tradeoff. No purchase needed. Judge the attempt against these tests: three views or sketches label parts, materials, and fasteners; ergonomic test records grip, force, posture, or pain with specifics; manufacture process is identified from visible evidence. Finish by stating, in one sentence, what evidence would change your judgement; that sentence is the difference between an opinion and an argument.",
      "slideTitle": "Practice and judgement",
@@ -3880,7 +4162,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
   "visuals": [
    {
     "kind": "image",
-    "spec": "CC0/PD candidate: Met Open Access textile with structure visible, front and back if available; protocol screen for sacred/funerary/restricted cloth, describe instead if screened out.",
+    "spec": ": Met Open Access textile with structure visible, front and back if available; describe instead if screened out.",
     "role": "Read structure before pattern",
     "altDraft": "A woven textile showing pattern and thread structure.",
     "captionDraft": "Turn it over: the back reveals the technique.",
@@ -3990,7 +4272,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
      "Higher prices and shorter working hours",
      "Cheaper cloth and heavy labor costs",
      "An end to dyeing and pattern in cloth",
-     "No change in wardrobes or trade patterns"
+     "Smaller wardrobes and declining trade"
     ],
     "answerIndex": 1,
     "explanation": "Cost fell while human costs rose.",
@@ -4005,7 +4287,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "question": "Strip cloth bands mainly result from which constraint?",
     "options": [
      "Tailoring cloth to a measured body shape",
-     "A rule that cloth must never be dyed",
+     "The limited capacity of traditional dye vats",
      "The use of bark instead of woven thread",
      "Narrow loom width joined into larger cloth"
     ],
@@ -4024,7 +4306,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
      "Invented by guilds to protect cloth quality",
      "Required by the properties of cotton fiber",
      "Historically specific, not a universal rule",
-     "Present in every dress tradition worldwide"
+     "A shared ancestral pattern of dress worldwide"
     ],
     "answerIndex": 2,
     "explanation": "Continuity and heirloom cloth were often valued.",
@@ -4039,8 +4321,8 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "question": "The back of a textile is most useful for checking what?",
     "options": [
      "What season the garment was designed for",
-     "How the pattern was actually made as the main point",
-     "Which shop sold the cloth most recently in this account",
+     "How the pattern was woven, printed, or stitched",
+     "Which retailer most recently sold the cloth",
      "How much the finished garment now costs"
     ],
     "answerIndex": 1,
@@ -4073,9 +4355,9 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "question": "Judging a garment well includes which set of checks?",
     "options": [
      "Fiber, seams, repair, and labor conditions",
-     "Silhouette alone, ignoring cloth structure",
-     "Price alone, as proof of lasting quality",
-     "Brand, season, and celebrity wearer only"
+     "Silhouette, runway styling, and visual impact",
+     "Retail price, resale value, and exclusivity",
+     "Brand prestige, season, and celebrity endorsements"
     ],
     "answerIndex": 0,
     "explanation": "Design includes making and use, not only look.",
@@ -4123,6 +4405,9 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "Slide: Three body outlines with different cloth arrangements — locate where each garment's fit comes from, layer by layer.",
     "Slide: Thread-grid diagram beside a banded cloth — distinguish joined strips from color bands before suggesting any origin.",
     "Slide: A shirt with seams and label marked beside the words fast fashion — test a general argument against one garment's evidence.",
+    "Slide: Comparison table for wool felt, woven wool, and Pacific barkcloth; say a blank thread grid leaves several explanations open",
+    "Slide: Paired body outlines with a beaded edge at two positions; say adjusting a wrap changes how adornment frames the woven pattern",
+    "Slide: Repair worksheet comparing broken stitches with torn shirt cloth; say the surviving cloth determines where a repair can hold",
     "Slide: visual or diagram for industry, labor, and sustainability; say: Repair, alteration, and secondhand circulation extend cloth life and were normal practice long before sustainability language.."
    ],
    "deepScript": [
@@ -4479,6 +4764,70 @@ export const SECTION_09_UNITS: ArtUnit[] = [
      ]
     },
     {
+     "beat": "Slide: Comparison table for wool felt, woven wool, and Pacific barkcloth; say a blank thread grid leaves several explanations open",
+     "narration": "Suppose you try to draw the crossings in a piece of cloth and end up with a blank grid. What would it take to call that cloth felt? First ask why you left the grid blank. Perhaps you could see the surface pattern clearly but could never quite pick out a thread. In that case, the blank says something about how much you could see. Suppose instead that you could distinguish loose fibers matted together throughout the cloth. You have positive evidence for felting, and a label identifying wool would fit that reading. Would a wool label alone have got you there? You could also weave wool yarn and fill in the crossings. Pacific barkcloth gives you a second reason to be wary of that empty grid. Beating bark fiber can also produce cloth without any woven crossings. To distinguish the two processes, describe what holds the surface together and find out which fiber went into it.",
+     "slideTitle": "Why the thread grid is blank",
+     "slideBullets": [
+      "An empty grid may reflect difficulty seeing individual threads.",
+      "Wool can enter cloth as woven yarn or matted fiber.",
+      "Pacific barkcloth offers another explanation for a surface without woven crossings."
+     ],
+     "sourceRefs": [
+      {
+       "source": "harris-2010",
+       "locator": "chapters on non-woven cloth"
+      },
+      {
+       "source": "harris-2010",
+       "locator": "fiber and technique chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Paired body outlines with a beaded edge at two positions; say adjusting a wrap changes how adornment frames the woven pattern",
+     "narration": "Imagine a wrapped garment with a row of beads running along one edge. A woven pattern repeats at regular intervals across the cloth. What happens to the design when the wearer adjusts the wrap? Try sketching two arrangements on the same body outline. In the first, let the beaded edge fall alongside one repeat of the pattern. In the second, carry that edge farther across the body until it covers part of the next repeat. Count the complete repeats you can see in each arrangement. Then trace the line your eye follows along the beads. The distance between repeats in the weave has stayed exactly the same, yet the wearer has changed where the visible pattern ends. That gives you a concrete way to explain what adornment contributes here. The beads draw attention to a boundary the wearer can move. A sketch of the cloth laid flat would miss that part of the design.",
+     "slideTitle": "A moving border of beads",
+     "slideBullets": [
+      "Two arrangements of one wrap can reveal different amounts of pattern.",
+      "The spacing woven into the cloth remains constant throughout the adjustment.",
+      "Beads emphasize the edge where the wearer interrupts the pattern."
+     ],
+     "sourceRefs": [
+      {
+       "source": "gordon-2011",
+       "locator": "adornment chapters"
+      },
+      {
+       "source": "sparke-2013",
+       "locator": "chapters on dress and the body"
+      },
+      {
+       "source": "harris-2010",
+       "locator": "pattern chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Repair worksheet comparing broken stitches with torn shirt cloth; say the surviving cloth determines where a repair can hold",
+     "narration": "Two shirts might both have an opening along a seam and still call for different repairs. Suppose you can see broken stitches on the first shirt, with the woven cloth intact along both sides of the opening. Trace where the stitches used to go. If the cloth can still hold them, you have a reason to try restitching along that line. On the other shirt, imagine the stitches still joined to a narrow strip of cloth that has torn away from the rest. Where would a new stitch go? Following the old line could leave you sewing into the loose strip again. Sketch a patch that reaches sound cloth on both sides of the tear. Mark where you would attach it, then ask whether the repaired shirt would still fit. If drawing the torn edges together would make the shirt too tight, the patch has a second job. It has to preserve the width you need to wear it.",
+     "slideTitle": "When restitching falls short",
+     "slideBullets": [
+      "Broken stitches may leave enough sound cloth to restore the seam.",
+      "A torn strip can carry the original stitches away with it.",
+      "A patch can bridge a tear while preserving the garment's fit."
+     ],
+     "sourceRefs": [
+      {
+       "source": "fletcher-2008",
+       "locator": "chapters on use and care"
+      },
+      {
+       "source": "sparke-2013",
+       "locator": "chapters on dress and the body"
+      }
+     ]
+    },
+    {
      "beat": "Slide: visual or diagram for industry, labor, and sustainability; say: Repair, alteration, and secondhand circulation extend cloth life and were normal practice long before sustainability language..",
      "narration": "Bring the threads together before you practise. This unit follows cloth across regions: Andean woven structures, West African strip cloth and indigo dyeing, South Asian cotton and silk traditions, East Asian silk and resist dyeing, Pacific barkcloth, and European tailoring and industrial fashion. You will learn to read a textile by its structure first, then its pattern, then its use. Your practice task is this: take two cloth items you own, such as a shirt, towel, scarf, or blanket. Photograph or sketch front, back, seam, and label if present (your own items only). Identify fiber if known, structure, pattern type, seams, and repair options in 400 words. State what you cannot determine without more evidence. No purchase needed. Judge the attempt against these tests: front and back are both examined and differences named; structure and pattern type are identified from visible evidence; seams, durability, and repair options are assessed. Finish by stating, in one sentence, what evidence would change your judgement; that sentence is the difference between an opinion and an argument.",
      "slideTitle": "Practice and judgement",
@@ -4801,19 +5150,23 @@ export const SECTION_09_UNITS: ArtUnit[] = [
   "visuals": [
    {
     "kind": "image",
-    "spec": "PD/CC0 candidate: Met/LOC daguerreotype or albumen portrait with sitter context; protocol screen for human remains, restricted ritual, or demeaning typological images, which are described not shown.",
+    "spec": "PD/: Met/LOC daguerreotype or albumen portrait with sitter context; restricted ritual, or demeaning typological images, which are described not shown.",
     "role": "Process and portrait conventions",
     "altDraft": "An early photographic portrait in a case or mount.",
-    "captionDraft": "Process first: metal plate, paper print, or glass negative?",
-    "imageQuery": "Met Open Access daguerreotype portrait"
+    "captionDraft": "simons, m. p. (montgomery p.), [Unidentified man, half-length portrait, seated, facing front] (between 1848 and 1860), 1 photograph : sixth-plate daguerreotype.. Library of Congress, DAG no. 1388. Process first: metal plate, paper print, or glass negative? The holder dates this work to between 1848 and 1860; no exact day is recorded, so do not cite a precise date.",
+    "imageQuery": "Met Open Access daguerreotype portrait",
+    "holderName": "Library of Congress",
+    "holderUrl": "https://www.loc.gov/item/2004664514/"
    },
    {
     "kind": "image",
-    "spec": "PD candidate: LOC survey photograph with item rights advisory verified; caption and commissioning body recorded.",
+    "spec": ": LOC survey photograph with item rights advisory verified; caption and commissioning body recorded.",
     "role": "Survey framing and absence",
     "altDraft": "A nineteenth-century landscape survey photograph.",
-    "captionDraft": "What the frame excludes is part of the evidence.",
-    "imageQuery": "Library of Congress survey photograph public domain"
+    "captionDraft": "Unknown maker (LOC record), Members of the United States Geological Survey measuring a baseline near Fort Wingate, N.M., 1883 (1883), 1 photographic print : albumen silver ; 15 x 31 cm (sheet). Library of Congress, PH - Unattributed, no. 34 (A size) [P&P]. What the frame excludes is part of the evidence. The holder dates this work to 1883; no exact day is recorded, so do not cite a precise date.",
+    "imageQuery": "Library of Congress survey photograph public domain",
+    "holderName": "Library of Congress",
+    "holderUrl": "https://www.loc.gov/item/2009633602/"
    },
    {
     "kind": "diagram",
@@ -4909,9 +5262,9 @@ export const SECTION_09_UNITS: ArtUnit[] = [
    {
     "question": "Local portrait studios outside Europe show which pattern?",
     "options": [
-     "Portraits made only for colonial officials",
-     "Exact copying of European studios in all details",
-     "Refusal of photography by all local sitters",
+     "Portrait production centered on colonial officials",
+     "Strict replication of European studio arrangements",
+     "Widespread rejection of portraiture by local sitters",
      "Adaptation of poses and props to local taste"
     ],
     "answerIndex": 3,
@@ -4928,8 +5281,8 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "options": [
      "Neutral scientific facts about pictured people",
      "Categories the documenting power imposed",
-     "Names sitters always chose for themselves",
-     "The exact language spoken by every sitter"
+     "Identities selected by the sitters themselves",
+     "Verbatim accounts in the sitters' languages"
     ],
     "answerIndex": 1,
     "explanation": "Captions served imperial classification.",
@@ -4963,7 +5316,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
      "Crop out captions to save page space",
      "Add color to make it clearer for readers",
      "Verify rights and protocol for that item",
-     "Assume every old image is free to use"
+     "Treat its date as proof of permission"
     ],
     "answerIndex": 2,
     "explanation": "Age alone does not settle rights or appropriateness.",
@@ -4977,7 +5330,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
    {
     "question": "A stiff early portrait expression most likely reflects what?",
     "options": [
-     "A rule forbidding smiles in all countries",
+     "A licensing rule against smiling in portraits",
      "Long exposure and studio pose conventions",
      "The sitter's naturally stiff character traits",
      "Damage to the plate during later storage"
@@ -5010,14 +5363,15 @@ export const SECTION_09_UNITS: ArtUnit[] = [
    }
   ],
   "practice": {
-   "prompt": "Use one public-domain early photograph from the unit visuals. Write 400 words identifying process clues, maker/payer if known, sitter presentation, caption, and circulation, then list three things the image cannot prove. Then take a phone portrait of a consenting adult or a still life, holding the pose for ten seconds, and note how stillness changed the result. No purchase; consent required for any person.",
+   "prompt": "Use one of the two early photographs supplied in the materials below (the Simons daguerreotype portrait, between 1848 and 1860, or the 1883 Geological Survey albumen print). Write 400 words identifying process clues, maker/payer if known, sitter presentation, caption, and circulation, then list three things the image cannot prove. Then take a phone portrait of a consenting adult or a still life, holding the pose for ten seconds, and note how stillness changed the result. No purchase; consent required for any person.",
    "rubric": [
     "Process identification cites visible surface/format clues",
     "Maker, payer, caption, and circulation are addressed, with unknowns stated",
     "Three limits of the image as evidence are named specifically",
     "Phone exercise respects consent and notes stillness effects"
    ],
-   "modelAnswer": "Outline: image description; process evidence; production context; presentation choices; caption/circulation; limits; phone stillness comparison and consent note."
+   "modelAnswer": "Outline: image description; process evidence; production context; presentation choices; caption/circulation; limits; phone stillness comparison and consent note.",
+   "materials": "Supplied photographs, both reproduced in this unit's visuals and held by the Library of Congress: (1) M. P. Simons, [Unidentified man, half-length portrait, seated, facing front], sixth-plate daguerreotype, dated between 1848 and 1860 (no exact year, let alone day, is recorded): https://www.loc.gov/item/2004664514/ (2) Members of the United States Geological Survey measuring a baseline near Fort Wingate, N.M., 1883, albumen silver print (year only recorded): https://www.loc.gov/item/2009633602/ Cite the date ranges exactly as the holder gives them; a machine-generated 1 January date is not evidence."
   },
   "lecture": {
    "shortBeats": [
@@ -5050,6 +5404,9 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "Slide: Process flow showing paper and glass negatives both leading to paper prints — a print on paper does not name its negative.",
     "Slide: Mounted portrait with separate tags for maker, payer and circulation — answer each separately and make every limit specific.",
     "Slide: Archive record with caption and rights note side by side — permission to reuse and truth of a label are separate checks.",
+    "Slide: Timeline placing the Simons sitting range against three process introductions; say invention dates reveal overlapping choices without dating the sitting precisely",
+    "Slide: Three caption versions for the 1883 Fort Wingate survey print; say identifying the survey task leaves its intended purpose open",
+    "Slide: Portrait card table counting households, sitters, and presentation choices; say wider ownership can coexist with narrow access to the studio",
     "Slide: visual or diagram for reading early photographs; say: Public-domain status is common for nineteenth-century work but must be verified per item, including later print and scan rights claims.."
    ],
    "deepScript": [
@@ -5418,6 +5775,74 @@ export const SECTION_09_UNITS: ArtUnit[] = [
      ]
     },
     {
+     "beat": "Slide: Timeline placing the Simons sitting range against three process introductions; say invention dates reveal overlapping choices without dating the sitting precisely",
+     "narration": "Could the Simons portrait have been made after photographers began using wet collodion? The Library of Congress dates the portrait to between 1848 and 1860. That span reaches into the eighteen fifties, when photographers began making wet collodion negatives on glass. Imagine drawing a line for the possible dates of the sitting. Put a mark at 1839 for the announcement of the daguerreotype and another at 1841 for the calotype. Both marks fall before the earliest date the Library gives for the portrait. By then, a photographer already had a way to make multiple prints from a paper negative. Yet the record identifies the Simons portrait as a sixth plate daguerreotype. So the order of invention tells you something quite specific about this sitting. A process that yielded a single portrait remained in use after a repeatable process became available. Whether Simons also had the option of using wet collodion that day remains open. Choosing a year halfway through the range would settle that question by guesswork.",
+     "slideTitle": "Dating the Simons sitting",
+     "slideBullets": [
+      "The recorded range for the portrait extends from 1848 to 1860.",
+      "The calotype predates every possible sitting date within that range.",
+      "The introduction of wet collodion falls within the portrait's possible dates."
+     ],
+     "sourceRefs": [
+      {
+       "source": "marien-2021",
+       "locator": "chapters on invention"
+      },
+      {
+       "source": "marien-2021",
+       "locator": "chapters on collodion era"
+      },
+      {
+       "source": "marien-2021",
+       "locator": "chapters on early portrait practice"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Three caption versions for the 1883 Fort Wingate survey print; say identifying the survey task leaves its intended purpose open",
+     "narration": "The word measuring changes how you might read the view near Fort Wingate. Here is a survey photograph in which the caption actually calls attention to labor. Members of the United States Geological Survey are measuring a baseline. Try shortening the caption to just the place and the year, near Fort Wingate, 1883. Without the rest of the wording, how precisely could you identify the task from the figures alone? Restore the verb and you have a much more specific account of what those people are doing. Then consider a longer caption that adds a purpose. Suppose someone writes that the team was measuring the baseline to plan settlement. Government surveys could serve that end. They could also support extraction or administration. To choose among those purposes you would need evidence of the instructions given to this team. The difference matters because a photograph can make the work of measuring land visible while leaving the intended use of those measurements entirely open.",
+     "slideTitle": "What measuring a baseline tells us",
+     "slideBullets": [
+      "The Fort Wingate caption identifies survey labor as its subject.",
+      "Removing the verb makes the precise activity harder to establish.",
+      "A claim about settlement requires evidence of this team's instructions."
+     ],
+     "sourceRefs": [
+      {
+       "source": "marien-2021",
+       "locator": "chapters on survey photography"
+      },
+      {
+       "source": "batchen-1997",
+       "locator": "chapters on photography and knowledge claims"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Portrait card table counting households, sitters, and presentation choices; say wider ownership can coexist with narrow access to the studio",
+     "narration": "A family could own a portrait without anyone in the family ever having sat for it. Imagine a family collecting a small portrait card of a performer. Who gained access to photography in that exchange? On the ownership side, count the family as one household able to acquire a print. On the other side, count the performer as one person pictured. Suppose ten more families each acquire a copy of the same portrait. Your first count rises to eleven households. Your second stays at one. For a third count, ask how many of the people pictured had a say in their presentation. Did the performer choose the pose and props? Did the photographer decide? Could they have worked out the presentation together? That distinction changes how you argue for wider access. Sales could help establish who could afford the cards. To ask how race, gender, or colonial restrictions shaped participation in the studio, you would need evidence about who could arrange a sitting and on what terms.",
+     "slideTitle": "Eleven owners, one sitter",
+     "slideBullets": [
+      "Multiple households could collect portraits of the same performer.",
+      "Counting portrait owners and counting sitters measures different kinds of access.",
+      "The performer's influence over the sitting requires separate evidence."
+     ],
+     "sourceRefs": [
+      {
+       "source": "marien-2021",
+       "locator": "chapters on portrait commerce"
+      },
+      {
+       "source": "marien-2021",
+       "locator": "chapters on access and representation"
+      },
+      {
+       "source": "edwards-2001",
+       "locator": "chapters on photographic encounters"
+      }
+     ]
+    },
+    {
      "beat": "Slide: visual or diagram for reading early photographs; say: Public-domain status is common for nineteenth-century work but must be verified per item, including later print and scan rights claims..",
      "narration": "Bring the threads together before you practise. You will compare a studio portrait, a landscape survey, and a colonial documentation image. In each case, ask who made it, who paid, who is shown, and where the image traveled. The camera records light. People decide the rest. Your practice task is this: use one public-domain early photograph from the unit visuals. Write 400 words identifying process clues, maker/payer if known, sitter presentation, caption, and circulation, then list three things the image cannot prove. Then take a phone portrait of a consenting adult or a still life, holding the pose for ten seconds, and note how stillness changed the result. No purchase; consent required for any person. Judge the attempt against these tests: process identification cites visible surface/format clues; maker, payer, caption, and circulation are addressed, with unknowns stated; three limits of the image as evidence are named specifically. Finish by stating, in one sentence, what evidence would change your judgement; that sentence is the difference between an opinion and an argument.",
      "slideTitle": "Practice and judgement",
@@ -5743,8 +6168,10 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "spec": "PD image: LOC FSA/OWI photograph with item rights verified; caption, photographer, and commissioning context recorded.",
     "role": "Documentary persuasion and caption",
     "altDraft": "A 1930s documentary photograph of work or home life.",
-    "captionDraft": "Documentary shows and persuades at once.",
-    "imageQuery": "Library of Congress FSA photograph public domain"
+    "captionDraft": "lange, dorothea, Tom Collins, manager of Kern migrant camp, with drought refugee family. California (1936), 1 negative : nitrate ; 4 x 5 inches or smaller.. Library of Congress, LC-USF34- 009875-C [P&P] LOT 354  (corresponding photographic print). Documentary shows and persuades at once. The holder dates this work to 1936; no exact day is recorded, so do not cite a precise date.",
+    "imageQuery": "Library of Congress FSA photograph public domain",
+    "holderName": "Library of Congress",
+    "holderUrl": "https://www.loc.gov/item/2017763224/"
    },
    {
     "kind": "diagram",
@@ -5861,7 +6288,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "options": [
      "Avoided captions and sequencing entirely",
      "Sold luxury goods to magazine readers",
-     "Recorded only landscapes without people",
+     "Mapped scenic landscapes for tourism boards",
      "Persuaded viewers for government policy"
     ],
     "answerIndex": 3,
@@ -5889,7 +6316,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "question": "Pictorialist prints are most recognizable by what?",
     "options": [
      "Picture sequences with deadline captions",
-     "Sharp detail and extreme close cropping under those conditions",
+     "Crisp surface detail and tightly cropped forms",
      "Soft focus and painterly handworked surfaces",
      "Photomontage of cut newspaper fragments"
     ],
@@ -5908,7 +6335,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
      "Consent, caption accuracy, and return",
      "Speed, exclusivity, and dramatic cropping",
      "Fame, sales, and exhibition invitations",
-     "Sharpness, contrast, and print size only"
+     "Image sharpness, tonal contrast, and print size"
     ],
     "answerIndex": 0,
     "explanation": "Obligations run to pictured people.",
@@ -5925,7 +6352,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
      "Interest in social conditions and reform",
      "A deadline picture-story sequence in this comparison",
      "Need for captions explaining the images",
-     "Use of cameras instead of drawing tools as a general claim"
+     "Use of cameras in place of editorial illustrations"
     ],
     "answerIndex": 1,
     "explanation": "Deadline picture-story sequences are a common editorial convention, not a definition: photojournalism can be a single image and documentary work can be commissioned under deadline.",
@@ -5978,6 +6405,9 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "Slide: One home scene shown tightly cropped and wide with two captions — crop and wording steer what a viewer concludes.",
     "Slide: A cut-and-recombined composition beside a cropped frame — visible and hidden construction both need checking against what they claim.",
     "Slide: Caption strip asking whether a picture helped its subjects — rights notes and ethical arguments cannot show what happened to them.",
+    "Slide: Caption worksheet for Lange's Kern migrant camp scene; say a single verb can credit the manager with an undocumented action",
+    "Slide: Comparison table for club and salon prints in Japan and India; say shared techniques leave room for different judgments about art",
+    "Slide: Five-frame strip with an unusual middle moment marked; say participants can challenge how an edit represents their routine",
     "Slide: visual or diagram for ethics of showing others; say: Cropping, sequencing, and caption changes can reverse a photograph's apparent meaning without altering its pixels.."
    ],
    "deepScript": [
@@ -6346,6 +6776,66 @@ export const SECTION_09_UNITS: ArtUnit[] = [
       {
        "source": "azoulay-2008",
        "locator": "introduction and civil contract chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Caption worksheet for Lange's Kern migrant camp scene; say a single verb can credit the manager with an undocumented action",
+     "narration": "How much work can the word with do in a documentary caption? In Dorothea Lange's California photograph from nineteen thirty six, the Library of Congress identifies Tom Collins, manager of Kern migrant camp, with a family displaced by drought. Try replacing that little word with a verb. If you say Collins welcomes the family, you've supplied a purpose for the encounter. If you say he helps them, you've also given him credit for an action. Either version could make the camp manager sound like the answer to the family's hardship. That would fit a persuasive story about government policy, which is precisely why the verb deserves scrutiny. Even the modest wording gives you more information about one side of the encounter. You can identify the manager by name and occupation, while the family enters the record here through a shared circumstance. Preserve that distinction when you write about the photograph, and keep the date at the year the record supplies. The exact day remains unknown.",
+     "slideTitle": "What the Word With Establishes",
+     "slideBullets": [
+      "The caption identifies Collins individually and describes the family through displacement.",
+      "A verb like welcomes assigns a purpose to the encounter.",
+      "The record supplies a year without specifying an exact day."
+     ],
+     "sourceRefs": [
+      {
+       "source": "wells-2021",
+       "locator": "documentary chapters"
+      },
+      {
+       "source": "loc-fsa",
+       "locator": "FSA/OWI collection rights note"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Comparison table for club and salon prints in Japan and India; say shared techniques leave room for different judgments about art",
+     "narration": "Imagine finding two soft prints on textured paper, one from a camera club in Japan and one from a salon in India. Would you infer that both groups had agreed on what made photography art? The prints give you a good reason to compare technique. They give you a much weaker reason to claim agreement about artistic value. For that question, you'd want to know what each group actually debated. Did members praise the handwork, for instance, or did they object to the very painterly quality you noticed? A salon could be a place where an argument happened even if you have only one side of it in front of you. There's a further leap in saying either group copied Paris or New York. That would require evidence of how the practice traveled and what local photographers did with it. What you can defend is a comparison of pictorialist techniques, with room for different local judgments about their value.",
+     "slideTitle": "Shared Paper, Different Debates",
+     "slideBullets": [
+      "Soft focus and textured papers support a comparison of pictorialist techniques.",
+      "Local debates could reveal disagreements about the artistic value of handwork.",
+      "Claims about influence require evidence of how practices traveled."
+     ],
+     "sourceRefs": [
+      {
+       "source": "marien-2021",
+       "locator": "chapters on global art photography"
+      },
+      {
+       "source": "marien-2021",
+       "locator": "chapters on pictorialism"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Five-frame strip with an unusual middle moment marked; say participants can challenge how an edit represents their routine",
+     "narration": "Suppose you've made five photographs of a routine at home with everyone's clear consent. Before you settle on an order, imagine returning the sequence to the people who took part. What could they tell you that the photographs couldn't? Perhaps they recognize every action but point out that the moment you chose for the middle occurs only rarely. By placing it between two ordinary tasks, you've made it seem like a regular part of the day. All five captions could be accurate about when you took each picture. The trouble lies in calling the whole sequence a typical day. You could keep the unusual frame and explain the exception, or leave it out if your subject is the usual routine. Then explain how that decision changed the account. This gives Azoulay's idea of a civil relation a practical consequence. The people who appear in your story can question the pattern you've made out of their lives.",
+     "slideTitle": "Who Recognizes a Typical Day?",
+     "slideBullets": [
+      "An unusual moment can look routine between two ordinary tasks.",
+      "Accurate individual captions can accompany a misleading account of frequency.",
+      "Returning a sequence lets participants question the photographer's interpretation."
+     ],
+     "sourceRefs": [
+      {
+       "source": "azoulay-2008",
+       "locator": "introduction and civil contract chapters"
+      },
+      {
+       "source": "wells-2021",
+       "locator": "discussion of consent, manipulation, and circulation in photographic ethics"
       }
      ]
     },
@@ -6750,7 +7240,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "options": [
      "Sharing, captioning, and later reuse plans",
      "The photographer's choice of phone model",
-     "Only the moment the shutter was pressed",
+     "The precise instant of shutter release",
      "Whether the image is stored as a file"
     ],
     "answerIndex": 0,
@@ -6799,7 +7289,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
    {
     "question": "A phone night-mode image is best described how?",
     "options": [
-     "An image with no maker choices involved",
+     "A raw sensor record bypassing image processing",
      "A painting copied by the phone camera",
      "Several frames merged by software processing",
      "A single unaltered exposure of one moment"
@@ -6884,6 +7374,9 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "Slide: Six-box consent checklist panel — consent has to follow a photograph through every later use.",
     "Slide: Five-stage alteration bar beside a caption line — the same staged frame carries different promises as art and as news.",
     "Slide: Alteration spectrum with a tonal-correction marker — checking a news-ethics claim means knowing what general reading cannot settle.",
+    "Slide: Phone processing panel with separate paths for merging and depth estimation; say visible blur alone cannot establish how a phone produced it",
+    "Slide: Verification timeline tracing three disaster accounts to one caption; say an earlier appearance can disprove a date while leaving the method uncertain",
+    "Slide: Consent worksheet pairing face blur and metadata removal with caption wording; say a caption can restore identifying information or misstate someone's role",
     "Slide: visual or diagram for checking images now; say: Copyright in a contemporary photograph commonly starts with the photographer, subject to employment, work-made-for-hire, assignment, and other jurisdiction-specific rules, so identify the actual rights holder before reuse."
    ],
    "deepScript": [
@@ -7248,6 +7741,66 @@ export const SECTION_09_UNITS: ArtUnit[] = [
      ]
     },
     {
+     "beat": "Slide: Phone processing panel with separate paths for merging and depth estimation; say visible blur alone cannot establish how a phone produced it",
+     "narration": "A blurred background in a phone portrait can tempt you into a very specific account of how the phone made it. You might reason that since a night mode can merge several frames, portrait mode must have merged frames too. That conclusion goes further than the blur allows. A phone may estimate depth and use that estimate to render parts of the scene blurry. How would you describe the result if you knew which mode you selected but had no information about how your device implements it? For a portrait of a consenting adult, you might write that the face stays sharp while the space behind it loses definition in portrait mode. That gives another viewer something to compare against the straight version. Reserve the claim about merging exposures for a case where you have evidence about that particular phone and mode. Even the straight version has already passed through automatic processing.",
+     "slideTitle": "How Did the Background Blur?",
+     "slideBullets": [
+      "Portrait software may render blur using an estimate of depth.",
+      "A sharp face and blurred surroundings describe a visible result.",
+      "Claims about merged exposures require evidence specific to the device and mode."
+     ],
+     "sourceRefs": [
+      {
+       "source": "wells-2021",
+       "locator": "chapters on digital photography"
+      },
+      {
+       "source": "ritchin-2013",
+       "locator": "discussion of digital transformation of photographic practice"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Verification timeline tracing three disaster accounts to one caption; say an earlier appearance can disprove a date while leaving the method uncertain",
+     "narration": "Three accounts of a disaster carry the same photograph and agree about when it was taken. How many independent confirmations of the date do you have? Suppose a reverse search leads from all three accounts back to one caption. You have found three uses of a date and only one source for it. An independent record might confirm that the disaster happened that day. Does that also date the photograph? An earlier picture could have acquired the new caption, or a machine-made scene could have been attached to a real event. If you find the same picture circulating before the disaster, you can reject the claim that someone took it during that event. You still haven't established how it was made. This is a useful distinction when reporting your findings. You can be quite certain that a caption is wrong while remaining unsure whether a camera was involved.",
+     "slideTitle": "Three Accounts, One Date",
+     "slideBullets": [
+      "Several accounts may inherit their date from a single caption.",
+      "Independent records can confirm a disaster without dating a particular photograph.",
+      "Earlier circulation can contradict a caption while leaving the picture's origins uncertain."
+     ],
+     "sourceRefs": [
+      {
+       "source": "ritchin-2013",
+       "locator": "verification chapters"
+      },
+      {
+       "source": "wells-2021",
+       "locator": "chapters on manipulation and truth"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Consent worksheet pairing face blur and metadata removal with caption wording; say a caption can restore identifying information or misstate someone's role",
+     "narration": "Can a perfectly accurate caption undo the protection of a blurred face? Imagine an adult who consents to being photographed at a protest and agrees to a particular use only if they cannot be identified. You blur the face and remove the time and location from the file. Then your caption names the person and says where the protest took place. Read the caption on its own. Anyone who sees those words can place that person at the protest without seeing a single pixel. Leaving out the name addresses one problem. Calling the person a protester raises another if all you know is that they were there. They could have been a bystander. Check the proposed wording against both the evidence and the agreement, and withhold the picture if identification remains a risk under those terms. For your own exercise, even a carefully protected version still requires fresh consent before you share it beyond the exercise.",
+     "slideTitle": "What the Caption Gives Away",
+     "slideBullets": [
+      "Caption wording can identify someone whose face has been blurred.",
+      "Presence at a protest alone cannot establish a person's role.",
+      "Withhold the photograph when identification would violate the agreed conditions."
+     ],
+     "sourceRefs": [
+      {
+       "source": "ritchin-2013",
+       "locator": "chapters on responsible circulation"
+      },
+      {
+       "source": "wells-2021",
+       "locator": "discussion of consent, manipulation, and circulation in photographic ethics"
+      }
+     ]
+    },
+    {
      "beat": "Slide: visual or diagram for checking images now; say: Copyright in a contemporary photograph commonly starts with the photographer, subject to employment, work-made-for-hire, assignment, and other jurisdiction-specific rules, so identify the actual rights holder before reuse.",
      "narration": "Bring the threads together before you practise. A bystander, a child, a patient, or a protester can be identified, located, and harmed from a shared image and its metadata. Photographers now decide not only whether to take a picture, but whether to share, caption, blur, delay, or delete it. Artists use these same tools critically: staging, appropriating, and remixing images to question truth, identity, and power. Your practice task is this: with a consenting adult, or using only objects and spaces, make three phone images: straight, filtered/beauty mode if available, and cropped to change meaning. Write 400 words on what software changed, what your crop hid, your consent agreement for sharing, metadata you would remove, and whether each version could honestly be shared as documentary. No purchase; do not share images of people beyond this exercise without renewed consent. Judge the attempt against these tests: three versions are compared with specific software/crop changes named; consent agreement covers taking, sharing, captioning, and reuse; metadata and identification risks are addressed concretely. Finish by stating, in one sentence, what evidence would change your judgement; that sentence is the difference between an opinion and an argument.",
      "slideTitle": "Practice and judgement",
@@ -7569,11 +8122,13 @@ export const SECTION_09_UNITS: ArtUnit[] = [
    },
    {
     "kind": "image",
-    "spec": "PD frame only: verified public-domain short (US published 1930 or earlier, Prelinger/LOC/government/CC, per-title check recorded) or diagram substitute if verification fails.",
+    "spec": "Text-only film study — no frame is reproduced on this page. Edwin S. Porter, The Great Train Robbery (1903), Edison Manufacturing Company, silent short, Library of Congress copy linked below. Watch the whole short before logging shots; a single frame cannot show editing, duration, or camera movement.",
     "role": "Legal hosted frame for shot logging",
-    "altDraft": "A frame from an early public-domain film.",
-    "captionDraft": "Hosted frames: public domain, verified per title.",
-    "imageQuery": "Prelinger Library of Congress public domain film frame"
+    "altDraft": "Link card for The Great Train Robbery (1903) at the Library of Congress; no frame is shown here.",
+    "captionDraft": "Edwin S. Porter, The Great Train Robbery (1903), Library of Congress: the supplied short for the shot-log exercise — watch it whole, not as stills.",
+    "imageQuery": "Prelinger Library of Congress public domain film frame",
+    "holderName": "Library of Congress",
+    "holderUrl": "https://www.loc.gov/item/00694220/"
    }
   ],
   "cards": [
@@ -7660,7 +8215,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
      "Credits, posters, and theater seating",
      "Setting, costume, lighting, and staging",
      "Camera lens, film stock, and projector",
-     "Editing rhythm, music, and dialogue only"
+     "Editing rhythm, musical score, and sound mixing"
     ],
     "answerIndex": 1,
     "explanation": "It is what is put into the scene.",
@@ -7691,10 +8246,10 @@ export const SECTION_09_UNITS: ArtUnit[] = [
    {
     "question": "A close-up held for a long duration most likely creates what?",
     "options": [
-     "Distance from every character in scene",
+     "Emotional distance through reduced facial detail",
      "Confusion about who is speaking lines",
      "Intimacy or pressure through facial detail",
-     "Clear geography of a whole landscape in practice"
+     "A clear sense of the surrounding terrain"
     ],
     "answerIndex": 2,
     "explanation": "Scale and duration work together.",
@@ -7709,7 +8264,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "question": "Continuity editing is designed to make cuts feel how?",
     "options": [
      "Obvious through constant jump cut effects",
-     "Invisible by removing all camera movement",
+     "Seamless by keeping the camera stationary",
      "Unobtrusive while space and time stay clear",
      "Jarring, to collide unrelated images"
     ],
@@ -7726,9 +8281,9 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "question": "Hosted film frames in this unit must come from where?",
     "options": [
      "Public-domain titles verified one by one",
-     "Any famous film, if the frame is small",
+     "Copyrighted films shown at thumbnail size",
      "Studio publicity stills found on the web",
-     "Recent releases, for educational use only"
+     "Recent releases screened for classroom study"
     ],
     "answerIndex": 0,
     "explanation": "Rights rule: PD only, per title.",
@@ -7753,14 +8308,15 @@ export const SECTION_09_UNITS: ArtUnit[] = [
    }
   ],
   "practice": {
-   "prompt": "Watch the unit's public-domain short, or a legally linked short you can access free. Log every shot: scale, angle/movement, duration estimate, staging, and sound. Write 500 words analyzing one sequence, tying each claim to log entries. If you film anything yourself, use a phone, consenting people only, and no purchase. Do not copy stills from copyrighted films.",
+   "prompt": "Watch Edwin S. Porter's The Great Train Robbery (1903), linked in the materials below from the Library of Congress — that is the short supplied for this unit; no other film is provided on this page. Log every shot: scale, angle/movement, duration estimate, staging, and sound. Write 500 words analyzing one sequence, tying each claim to log entries. If you film anything yourself, use a phone, consenting people only, and no purchase. Do not copy stills from copyrighted films.",
    "rubric": [
     "Shot log records scale, movement, duration, staging, and sound per shot",
     "Analysis claims cite specific log entries, not general impressions",
     "Editing pattern and sound-image relation are both addressed",
     "Rights rule observed: no copied stills from copyrighted films"
    ],
-   "modelAnswer": "Outline: film identification and rights status; shot log table; sequence analysis (framing, mise-en-scene, editing, sound); alternative reading; what a second viewing changed."
+   "modelAnswer": "Outline: film identification and rights status; shot log table; sequence analysis (framing, mise-en-scene, editing, sound); alternative reading; what a second viewing changed.",
+   "materials": "Supplied film: Edwin S. Porter, The Great Train Robbery, Edison Manufacturing Company, 1903, silent short. Library of Congress copy: https://www.loc.gov/item/00694220/ — open the item page and play or download the film from there. A United States film published in 1903 is in the public domain; use the Library of Congress copy as supplied, and note that any modern musical score added by other uploaders is a separate work with its own rights, so log sound from the copy you actually watch and say which copy it was."
   },
   "lecture": {
    "shortBeats": [
@@ -7793,6 +8349,9 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "Slide: Set plan with camera arrows and two figures at different depths — changing distance and lens changes what the viewer may choose and what the actor can do.",
     "Slide: One framed face above three alternative sound tracks — swapping only the sound shows what the picture and track do together.",
     "Slide: Shot log rows linked to technique labels — a label needs both the right reading and evidence from the film.",
+    "Slide: Three rows of shot durations with matching averages; say the order of durations reveals changes in cutting rhythm",
+    "Slide: Set plan with two performers, directional gestures and contrasting light; say lighting and gesture can compete for attention within one take",
+    "Slide: Shot log worksheet with separate fields for film, copy and audible changes; say continuous silence and a sudden hush support different claims",
     "Slide: visual or diagram for sound and analysis method; say: Hosted frames come only from public-domain film verified per title (US works published 1930 or earlier, Prelinger, Library of Congress, government, or."
    ],
    "deepScript": [
@@ -8157,11 +8716,67 @@ export const SECTION_09_UNITS: ArtUnit[] = [
      ]
     },
     {
+     "beat": "Slide: Three rows of shot durations with matching averages; say the order of durations reveals changes in cutting rhythm",
+     "narration": "Can four shots lasting an average of five seconds feel as though the cutting speeds up? Imagine a sequence whose shots last eight seconds, then six, then four, then two. Together they take twenty seconds. Divide by four and you get five seconds per shot, even though no shot lasts five seconds. Reverse the order of those durations and the cuts come farther and farther apart. The average stays exactly the same. A third version gives each shot five seconds. Which version would you call the steadiest? Your average alone gives you no way to pick it out. For a sequence in The Great Train Robbery, read the duration column down the page and mark where the gaps between cuts narrow or widen. A single unusually short shot might interrupt an otherwise steady rhythm. If your estimates are too close to tell which shot lasts longer, time that pair again before making a claim about acceleration.",
+     "slideTitle": "Three Rhythms, One Average",
+     "slideBullets": [
+      "Four unequal shots can average exactly five seconds each.",
+      "Reversing the duration sequence changes acceleration into a slowing rhythm.",
+      "Check neighboring durations before calling a short shot part of a trend."
+     ],
+     "sourceRefs": [
+      {
+       "source": "bordwell-thompson-smith-2024",
+       "locator": "chapter on editing"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Set plan with two performers, directional gestures and contrasting light; say lighting and gesture can compete for attention within one take",
+     "narration": "Suppose two performers stand at different distances from a fixed camera. The nearer performer makes a broad gesture toward the other, whose face catches a much brighter light. Which performer draws your eye first? If you pick the face, you might credit the lighting. A second viewer might say the nearer performer actually drew attention to that face by pointing toward it. To separate those explanations, imagine the same take with the gesture directed away from the face. Leave the light exactly where it was. If your eye follows the gesture away, its direction seems to matter. If you still go straight to the distant face, try reducing the contrast between that face and its surroundings. Perhaps you notice the bright face first and only later follow the gesture. In that case your notes need two moments within a single shot to describe how the staging and lighting divide your attention.",
+     "slideTitle": "A Gesture Against the Light",
+     "slideBullets": [
+      "A distant face can attract attention through strong lighting contrast.",
+      "Changing the gesture alone helps isolate its effect on attention.",
+      "A held shot can direct the eye differently over time."
+     ],
+     "sourceRefs": [
+      {
+       "source": "bordwell-thompson-smith-2024",
+       "locator": "lighting section"
+      },
+      {
+       "source": "bordwell-thompson-smith-2024",
+       "locator": "staging section"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Shot log worksheet with separate fields for film, copy and audible changes; say continuous silence and a sudden hush support different claims",
+     "narration": "What would you enter under sound for a film described as silent? For the Library of Congress copy of The Great Train Robbery, put the word silent next to the film title first. Leave the sound column open until you listen. Suppose you hear nothing across a run of cuts. You can still write about the relation between sound and editing. Pick the cut that makes the strongest visual break and describe what changes on either side of it. If the silence continues, that break has no audible accent in the copy you watched. Calling it a sudden hush would imply that something audible had just stopped. Attributing the hush to Porter would go further still. And if another upload carries a modern score that marks every cut, those accents belong to that particular accompaniment. The score has its own rights, separate from those of the film. Keep that upload out of your account of what you heard in the Library of Congress copy.",
+     "slideTitle": "Did the Sound Actually Stop?",
+     "slideBullets": [
+      "Identify the particular copy before recording what you hear.",
+      "Continuous silence can extend across a striking visual break.",
+      "A modern score can give cuts audible accents of its own."
+     ],
+     "sourceRefs": [
+      {
+       "source": "bordwell-thompson-smith-2024",
+       "locator": "chapter on sound"
+      },
+      {
+       "source": "bordwell-thompson-smith-2024",
+       "locator": "sound and music section"
+      }
+     ]
+    },
+    {
      "beat": "Slide: visual or diagram for sound and analysis method; say: Hosted frames come only from public-domain film verified per title (US works published 1930 or earlier, Prelinger, Library of Congress, government, or.",
-     "narration": "Bring the threads together before you practise. Rapid cutting can excite or confuse. This unit teaches a vocabulary for analyzing any scene: shot scale, camera angle and movement, staging, lighting, editing patterns, and sound. Practice uses a public-domain short film that can be hosted or linked legally, verified per title, so you can log shots yourself. Your practice task is this: watch the unit's public-domain short, or a legally linked short you can access free. Log every shot: scale, angle/movement, duration estimate, staging, and sound. Write 500 words analyzing one sequence, tying each claim to log entries. If you film anything yourself, use a phone, consenting people only, and no purchase. Do not copy stills from copyrighted films. Judge the attempt against these tests: shot log records scale, movement, duration, staging, and sound per shot; analysis claims cite specific log entries, not general impressions; editing pattern and sound-image relation are both addressed. Finish by stating, in one sentence, what evidence would change your judgement; that sentence is the difference between an opinion and an argument.",
+     "narration": "Bring the threads together before you practise. Rapid cutting can excite or confuse. This unit teaches a vocabulary for analyzing any scene: shot scale, camera angle and movement, staging, lighting, editing patterns, and sound. Practice uses Edwin S. Porter's The Great Train Robbery (1903), linked from the Library of Congress in the practice materials, so you can log shots yourself. Your practice task is this: watch Edwin S. Porter's The Great Train Robbery (1903), linked in the practice materials from the Library of Congress. Log every shot: scale, angle/movement, duration estimate, staging, and sound. Write 500 words analyzing one sequence, tying each claim to log entries. If you film anything yourself, use a phone, consenting people only, and no purchase. Do not copy stills from copyrighted films. Judge the attempt against these tests: shot log records scale, movement, duration, staging, and sound per shot; analysis claims cite specific log entries, not general impressions; editing pattern and sound-image relation are both addressed. Finish by stating, in one sentence, what evidence would change your judgement; that sentence is the difference between an opinion and an argument.",
      "slideTitle": "Practice and judgement",
      "slideBullets": [
-      "Watch the unit's public-domain short, or a legally linked short you",
+      "Watch The Great Train Robbery (1903), linked from the Library of Congress",
       "Which film frames may be hosted here?",
       "Practice and judgement"
      ],
@@ -8256,10 +8871,10 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     },
     {
      "beat": "Slide: practice brief; say the no-added-cost task, consent or rights rule, and rubric.",
-     "narration": "Close with practice, not with summary alone. Your task: watch the unit's public-domain short, or a legally linked short you can access free. Log every shot: scale, angle/movement, duration estimate, staging, and sound. Write 500 words analyzing one sequence, tying each claim to log entries. If you film anything yourself, use a phone, consenting people only, and no purchase. Do not copy stills from copyrighted films. Check yourself against this standard: shot log records scale, movement, duration, staging, and sound per shot; analysis claims cite specific log entries, not general impressions. One last check to keep in mind: Scale and duration work together. If you can explain the unit to a friend in plain words, and say what evidence would change your mind, the short version has done its job.",
+     "narration": "Close with practice, not with summary alone. Your task: watch Edwin S. Porter's The Great Train Robbery (1903), linked in the practice materials from the Library of Congress. Log every shot: scale, angle/movement, duration estimate, staging, and sound. Write 500 words analyzing one sequence, tying each claim to log entries. If you film anything yourself, use a phone, consenting people only, and no purchase. Do not copy stills from copyrighted films. Check yourself against this standard: shot log records scale, movement, duration, staging, and sound per shot; analysis claims cite specific log entries, not general impressions. One last check to keep in mind: Scale and duration work together. If you can explain the unit to a friend in plain words, and say what evidence would change your mind, the short version has done its job.",
      "slideTitle": "Practice and judgement",
      "slideBullets": [
-      "Watch the unit's public-domain short, or a legally linked short you",
+      "Watch The Great Train Robbery (1903), linked from the Library of Congress",
       "Which film frames may be hosted here?",
       "Practice and judgement"
      ],
@@ -8491,8 +9106,10 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "spec": "Frame hosted only if a documented public-domain determination covers the specific title, version, frame, and jurisdiction; Prelinger/LOC inclusion or a CC licence alone does not establish that status; otherwise diagram substitute and legal-viewing link.",
     "role": "Legal frame or substitute",
     "altDraft": "An early public-domain film frame or diagram substitute.",
-    "captionDraft": "Later cinema: diagrams and links, not stills.",
-    "imageQuery": "Library of Congress Prelinger public domain film"
+    "captionDraft": "Unknown maker (LOC record), [Scene from the 1913 Italian silent film Quo Vadis?] (1913), 1 photographic print.. Library of Congress, LOT 4498 [item] [P&P]. Later cinema: diagrams and links, not stills. The holder dates this work to 1913; no exact day is recorded, so do not cite a precise date.",
+    "imageQuery": "Library of Congress Prelinger public domain film",
+    "holderName": "Library of Congress",
+    "holderUrl": "https://www.loc.gov/item/2006691526/"
    }
   ],
   "cards": [
@@ -8576,7 +9193,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
    {
     "question": "Song-dance sequences in Indian popular cinema should be read as what?",
     "options": [
-     "Fillers added only for foreign audiences",
+     "Filler sequences made for export markets",
      "Central narrative and emotional forms",
      "Evidence the film is not serious cinema",
      "Interruptions copied from Hollywood musicals"
@@ -8593,9 +9210,9 @@ export const SECTION_09_UNITS: ArtUnit[] = [
    {
     "question": "Absence from streaming platforms proves what about a cinema?",
     "options": [
-     "That the cinema lacks any real history in that setting",
+     "That the cinema has a brief production history",
      "Little; circulation is uneven, production may thrive",
-     "That no films are being made there now by itself",
+     "That local film production has come to a halt",
      "That audiences there reject local stories"
     ],
     "answerIndex": 1,
@@ -8712,6 +9329,10 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "Slide: Timeline entry for silent cinema with a screen, narrator and musicians — exhibition conditions changed what audiences received from the same pictures.",
     "Slide: Five-box context diagram with a narrowed label and a search note — broad national names and platform gaps both overstate what you know.",
     "Slide: Three regional claim cards paired with their scholarship — background accounts support conditions but cannot prove a reading of one scene.",
+    "Slide: Quo Vadis timeline entry with separate fields for film and print; say the archival record supports a year but leaves the exhibition route open",
+    "Slide: Two scene columns comparing spoken turns, sung replies and framing; say a song can continue an exchange while changing whose performance remains visible",
+    "Slide: Movement comparison table separating production methods from political aims; say a filmmaking technique alone cannot establish a commitment to liberation",
+    "Slide: Audience access worksheet tracing censorship, distribution, funding and language; say restricted choices complicate claims about audience preference",
     "Slide: visual or diagram for circulation, festivals, rights; say: Later/global cinema here is taught by diagrams, timelines, description, and legal-viewing links."
    ],
    "deepScript": [
@@ -9076,6 +9697,82 @@ export const SECTION_09_UNITS: ArtUnit[] = [
       {
        "source": "virdi-2003",
        "locator": "chapters on Hindi popular cinema"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Quo Vadis timeline entry with separate fields for film and print; say the archival record supports a year but leaves the exhibition route open",
+     "narration": "How much of a cinema timeline can you fill in from the Library of Congress record for Quo Vadis? The record identifies a photographic print of a scene from an Italian silent film. It gives the year 1913 and leaves the maker of the print unknown. Put Italy and the film title under that year. Leave the day blank. Be careful where you put the word unknown, too. If you enter it under director, you have transferred a gap in the description of the print to the history of the film. And if you draw an arrow from Italy to the Library of Congress, what traveled? The record locates a print in a collection. It gives you no itinerary for the film's theatrical exhibition.",
+     "slideTitle": "Dating the Quo Vadis Print",
+     "slideBullets": [
+      "The collection record dates the print to 1913 without specifying a day.",
+      "The unknown maker designation belongs to the photographic print.",
+      "The collection location alone cannot establish where audiences saw the film."
+     ],
+     "sourceRefs": [
+      {
+       "source": "thompson-bordwell-2018",
+       "locator": "silent era chapters"
+      },
+      {
+       "source": "nagib-2011",
+       "locator": "chapters on circulation and ethics"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Two scene columns comparing spoken turns, sung replies and framing; say a song can continue an exchange while changing whose performance remains visible",
+     "narration": "Imagine two scenes in a Hindi popular film. In the first, two people speak in turn, and each cut takes you to whoever speaks next. In the second, they sing and dance. The camera stays far enough back to hold both performers together, even as their voices alternate. You could say that the song interrupts the conversation. Try following the exchange by ear, though. Who answers whom, and when? If the voices still take turns, the song carries on one part of the conversation while the framing changes another. During the dialogue, the cuts choose which face you see. During the song, you can watch the listening partner through an entire reply. How does that partner move while the other sings? That question gives you a specific reason to discuss dance and framing together.",
+     "slideTitle": "When a Conversation Becomes Song",
+     "slideBullets": [
+      "Alternating voices can sustain an exchange across different musical forms.",
+      "Cuts between speakers limit how much of the listener remains visible.",
+      "Shared framing lets viewers follow a dancer through another performer's reply."
+     ],
+     "sourceRefs": [
+      {
+       "source": "virdi-2003",
+       "locator": "chapters on Hindi popular cinema"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Movement comparison table separating production methods from political aims; say a filmmaking technique alone cannot establish a commitment to liberation",
+     "narration": "A lightweight camera and a call for liberation belong in different columns of a history of film movements. The French New Wave gives you a way to ask how filmmakers challenged studio practice. Latin American Third Cinema gives you a way to ask what political work filmmakers believed cinema should do. Imagine a filmmaker who uses a lightweight camera, records sound on location and claims personal authorship. Does that combination tell you where the filmmaker stands on liberation? You would need evidence of the purpose the filmmaker claimed for those choices. Conversely, a commitment to liberation leaves open the question of how a particular scene was recorded. Later filmmakers debated the demand that film serve liberation. Allow room on your timeline for someone to enter that debate by disagreeing.",
+     "slideTitle": "Camera Choices and Political Aims",
+     "slideBullets": [
+      "French New Wave methods challenged established ways of working in studios.",
+      "Third Cinema made a political argument about the purpose of filmmaking.",
+      "Later filmmakers could engage with that argument through disagreement."
+     ],
+     "sourceRefs": [
+      {
+       "source": "thompson-bordwell-2018",
+       "locator": "new wave chapters"
+      },
+      {
+       "source": "nagib-2011",
+       "locator": "chapters on world cinema and politics"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Audience access worksheet tracing censorship, distribution, funding and language; say restricted choices complicate claims about audience preference",
+     "narration": "Suppose you want to explain why an audience saw more imperial films than local ones in a market under colonial rule. An easy answer would be that audiences preferred the imports. Before you accept it, trace two decisions that could narrow the choice. Which local films did the censors permit? Of those, which ones did distributors actually bring to that audience? A film could pass the first hurdle and still never reach viewers. To argue for preference, you would want to know what audiences chose when both kinds of film were available. Carry the question forward to African cinemas after independence. If funding was scarce, which films could get made in the first place? Once a film was made, whose language did it speak? Each question locates a different limit on what audiences could choose.",
+     "slideTitle": "What Could Audiences Choose?",
+     "slideBullets": [
+      "Colonial censorship could narrow the selection available to local viewers.",
+      "Permission to exhibit a film did not guarantee its distribution.",
+      "Funding and language choices shaped audience access after independence."
+     ],
+     "sourceRefs": [
+      {
+       "source": "diawara-1992",
+       "locator": "chapters on colonial film structures"
+      },
+      {
+       "source": "diawara-1992",
+       "locator": "post-independence chapters"
       }
      ]
     },
@@ -9511,10 +10208,10 @@ export const SECTION_09_UNITS: ArtUnit[] = [
    {
     "question": "Hosting an uncleared, still-copyrighted studio character frame here would violate what?",
     "options": [
-     "The requirement to log every shot taken",
+     "The requirement to record shot numbers and timings",
      "The ban on describing later cinema works",
-     "The rule that animation must be silent in the cases considered",
-     "The public-domain-only rights rule as a complete account"
+     "The restriction to frames from silent animation",
+     "The rule limiting hosted frames to public-domain works"
     ],
     "answerIndex": 3,
     "explanation": "Describe and link instead; fame alone does not determine rights, but an uncleared copyrighted frame breaches the public-domain-only hosting rule.",
@@ -9542,8 +10239,8 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "options": [
      "An expressive economy with its own effects",
      "A failure to reach full animation quality",
-     "A technique used only in advertising spots",
-     "Proof a studio had no skilled animators"
+     "A production method specific to TV commercials",
+     "Evidence of inadequate animator training"
     ],
     "answerIndex": 0,
     "explanation": "Economy can become style.",
@@ -9558,9 +10255,9 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "question": "Computer animation smoothness is best treated as what?",
     "options": [
      "Proof the work is more realistic overall",
-     "A requirement of all digital production",
+     "A technical requirement for digital rendering",
      "A style choice, not automatic improvement",
-     "Evidence no human decisions were involved"
+     "Proof that software determined the timing"
     ],
     "answerIndex": 2,
     "explanation": "Software choices shape look.",
@@ -9577,7 +10274,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
      "Perfectly smooth synthetic camera moves",
      "Real object texture and slight irregularity",
      "Dialogue recorded before images are made",
-     "Flat shapes with no shadows at all"
+     "Flat vector shapes with uniform color fills"
     ],
     "answerIndex": 1,
     "explanation": "Material evidence remains visible.",
@@ -9630,6 +10327,10 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "Slide: Repeating frame strip of light crossing a wall — describe repetition, duration, material and change before offering a meaning.",
     "Slide: Two frame strips, one with a fixed body and moving mouth, one squashing and stretching — a hold can be both economy and expression.",
     "Slide: Four technique-trace panels matched to readings — a visible trace suggests a method but does not confirm how a clip was made.",
+    "Slide: Paired frame strips tracing a circle through two endings; say the same stretch can prepare you for a rebound or a transformation",
+    "Slide: Three technique labels around a dark paper cup with an open handle; say material, movement, and silhouette describe different aspects of one sequence",
+    "Slide: Comparison table with rows for region, format, funding, and held drawings; say a difference between productions can have several competing explanations",
+    "Slide: Parallel timelines marking two hand gestures across six seconds; say watching two loops together reveals a longer rhythm",
     "Slide: visual or diagram for experimental film and video; say: Gallery video installation adds space, multiple screens, and viewer movement to moving-image meaning.."
    ],
    "deepScript": [
@@ -9990,6 +10691,90 @@ export const SECTION_09_UNITS: ArtUnit[] = [
       {
        "source": "bendazzi-2016",
        "locator": "television chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Paired frame strips tracing a circle through two endings; say the same stretch can prepare you for a rebound or a transformation",
+     "narration": "How far can you stretch a circle before you think it has turned into something else? Imagine a flipbook in which the circle flattens, widens, then springs back to its original outline. On the next pass, keep those first few drawings exactly as they were. This time the flattened circle opens at the top, the sides extend downward, and a handle grows out of one side. By the last page you have a cup. Flip backward from the cup until you reach the first drawing that could belong to either version. Does the opening alone suggest a cup, or do you need the handle? That moment of uncertainty is part of what you can play with in metamorphosis. A longer hold there gives you time to imagine the circle springing back before the handle appears.",
+     "slideTitle": "When a Circle Becomes a Cup",
+     "slideBullets": [
+      "Identical opening drawings can lead to two different endings.",
+      "The emerging handle helps establish the identity of the new shape.",
+      "Holding an ambiguous outline can prolong the expectation of a rebound."
+     ],
+     "sourceRefs": [
+      {
+       "source": "bendazzi-2016",
+       "locator": "early animation chapters"
+      },
+      {
+       "source": "wells-p-1998",
+       "locator": "chapters on animation timing"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Three technique labels around a dark paper cup with an open handle; say material, movement, and silhouette describe different aspects of one sequence",
+     "narration": "Suppose three people describe the same short animation as cut paper, silhouette, and stop motion. Could all three be right? Imagine cutting a cup from paper and moving it a little between photographs so that all you see in playback is a dark shape against light. Cut paper tells you what the maker shaped. Stop motion tells you how the cup got across the frame. Silhouette tells you how much of the cup you can see. The space inside the handle might be the only thing that lets you recognize it. Suppose you fill that space with another piece of dark paper. The materials and the way you animate them stay the same, yet the cup may become harder to recognize because the handle now reads as a solid bulge.",
+     "slideTitle": "Three Ways to Describe One Cup",
+     "slideBullets": [
+      "A paper cutout can also serve as a stop motion silhouette.",
+      "Moving the paper between photographs produces the cup's travel.",
+      "Filling the handle opening changes how clearly the silhouette reads."
+     ],
+     "sourceRefs": [
+      {
+       "source": "furniss-2017",
+       "locator": "technique survey chapters"
+      },
+      {
+       "source": "furniss-2017",
+       "locator": "stop-motion chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Comparison table with rows for region, format, funding, and held drawings; say a difference between productions can have several competing explanations",
+     "narration": "How would you compare a Japanese television series with an independently made West African short? If you put Japan at the head of one column and West Africa at the head of the other, every difference can start to sound regional. Give the format a row of its own, and another to the way each production was funded. Even if you know the series ran on television, you might have to leave its funding entry blank. For a closer comparison of formats, bring a Japanese animated feature into the discussion. You can now ask how animation made for different audiences varies within Japan. If the feature and the series differ in their use of held drawings, a simple appeal to national style would leave that difference unexplained.",
+     "slideTitle": "How Much Does Region Explain?",
+     "slideBullets": [
+      "Comparing a series with a short introduces differences beyond geography.",
+      "A television broadcast alone leaves questions about production funding open.",
+      "Japanese features and series allow comparisons across formats within Japan."
+     ],
+     "sourceRefs": [
+      {
+       "source": "furniss-2017",
+       "locator": "regional chapters"
+      },
+      {
+       "source": "furniss-2017",
+       "locator": "industry chapters"
+      },
+      {
+       "source": "bendazzi-2016",
+       "locator": "chapters on television and Japanese animation"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Parallel timelines marking two hand gestures across six seconds; say watching two loops together reveals a longer rhythm",
+     "narration": "Imagine an experimental film split down the middle, with the same gesture repeated on both sides. On the left, a hand opens and closes in two seconds. On the right, the movement takes three. Both hands begin closed. Follow just the left hand and count three complete gestures. In those same six seconds the right hand completes two, and the hands arrive together at their starting position. Where does the rhythm of six seconds come from? Neither hand takes that long to open and close. You get that longer rhythm by watching the two halves together. Suppose a gallery installation places the two halves so far apart that you have to turn around to see the other hand. You would have to carry one rhythm in memory while watching the other.",
+     "slideTitle": "Two Gestures Meet Every Six Seconds",
+     "slideBullets": [
+      "The left hand completes three gestures while the right completes two.",
+      "The combined rhythm lasts longer than either individual gesture.",
+      "Separating the loops in space makes comparison depend on memory."
+     ],
+     "sourceRefs": [
+      {
+       "source": "bordwell-thompson-smith-2024",
+       "locator": "chapter on experimental film"
+      },
+      {
+       "source": "paul-2015",
+       "locator": "chapters on video installation"
       }
      ]
     },
@@ -10409,7 +11194,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "options": [
      "Contrast ratios between text and background",
      "Missing alt text on coded image elements",
-     "Whether every image element carries an alt attribute in code",
+     "Whether decorative images have empty alt values",
      "Barriers only disabled users encounter in tasks"
     ],
     "answerIndex": 3,
@@ -10436,10 +11221,10 @@ export const SECTION_09_UNITS: ArtUnit[] = [
    {
     "question": "A control that shows its state after tapping provides what?",
     "options": [
-     "A constraint preventing all possible errors",
+     "A constraint that blocks invalid selections",
      "Feedback confirming the action took effect",
-     "Mapping between movement and result only",
-     "Visibility of every hidden system function"
+     "A mapping of swipe direction to screen movement",
+     "Visibility of the system's internal operations"
     ],
     "answerIndex": 1,
     "explanation": "Feedback closes the loop.",
@@ -10454,7 +11239,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "question": "A transit diagram is honest when it does what?",
     "options": [
      "Declares schematic distortion for route clarity",
-     "Uses color as the only route identifier without further qualification",
+     "Uses identical colors for routes with different stops",
      "Pretends distances are geographically exact",
      "Hides transfer stations to reduce clutter"
     ],
@@ -10487,10 +11272,10 @@ export const SECTION_09_UNITS: ArtUnit[] = [
    {
     "question": "Color alone should not carry chart meaning because what?",
     "options": [
-     "Color printing is always too expensive",
+     "Color charts require costly specialty inks",
      "Color vision and printing vary among readers",
      "Labels are forbidden in information design",
-     "Readers prefer charts without any color"
+     "Readers generally favor monochrome charts"
     ],
     "answerIndex": 1,
     "explanation": "Add labels, pattern, or position.",
@@ -10543,6 +11328,10 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "Slide: Phone outline with form fields and labels — walk the form as a user and check requirements, mapping, targets, and undo",
     "Slide: Two paths side by side, joining and canceling — compare the effort of each before calling a design a dark pattern",
     "Slide: Chart checked once in grayscale and once against its axis — match each claim about a chart to the source that can test it",
+    "Slide: Bar comparison panel with equal and unequal widths; say doubling both dimensions makes the larger bar occupy four times the area",
+    "Slide: Route map and worksheet for transfers in both directions; say a spoken route description must preserve connections between lines",
+    "Slide: Phone form measurement table for text contrast and button dimensions; say the verdict depends on text size and measurements from the working interface",
+    "Slide: Decision timeline marking default selection, acceptance, and cost disclosure; say a legible price can arrive too late to inform a choice",
     "Slide: visual or diagram for persuasion and dark patterns; say: Public information design, from ballots to health labels, carries democratic stakes."
    ],
    "deepScript": [
@@ -10899,6 +11688,78 @@ export const SECTION_09_UNITS: ArtUnit[] = [
       {
        "source": "tufte-2001",
        "locator": "chapters on graphical integrity"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Bar comparison panel with equal and unequal widths; say doubling both dimensions makes the larger bar occupy four times the area",
+     "narration": "Suppose a chart designer wants the larger of two bars to stand out. The larger value is twice the smaller one. Both bars rise from zero, and the taller bar reaches exactly twice as high. So far, the heights tell the story accurately. But suppose the designer also makes that bar twice as wide. How much space does it take up? You could fit two of the smaller bars across its base and another two above them. A reader comparing areas gets an impression of four times as much. Try redrawing the bars with equal widths while leaving their heights and labels alone. The ratio between the areas drops to two to one. You can explain exactly why the first chart invites two different answers, even though every number printed on it is correct.",
+     "slideTitle": "When bar width changes the answer",
+     "slideBullets": [
+      "The bar heights accurately represent a twofold difference in value.",
+      "Doubling the width as well makes the area four times larger.",
+      "Equal widths bring the area comparison back into proportion."
+     ],
+     "sourceRefs": [
+      {
+       "source": "tufte-2001",
+       "locator": "chapters on graphical integrity"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Route map and worksheet for transfers in both directions; say a spoken route description must preserve connections between lines",
+     "narration": "What would a rider need to hear to make a transfer? Imagine writing a text alternative for the schematic transit map. Your first attempt names every line, then lists all the stops together. Every name survives, yet a listener has to guess which line goes where. In a second version, give the stops in order along each route. When you reach the transfer, name the other route there, then continue along the first one. Try following the directions in reverse, starting on the other line. Does the listener get the same transfer information coming from that direction? That small reversal can expose a missing connection in the wording even when the lines meet perfectly on paper. Have a rider who uses a screen reader try both trips and identify where to change.",
+     "slideTitle": "Hearing the transfer point",
+     "slideBullets": [
+      "A complete list of stops can still lose route connections.",
+      "Naming the connecting line at each transfer preserves essential map information.",
+      "Riders approaching from either direction need to hear where to change."
+     ],
+     "sourceRefs": [
+      {
+       "source": "wcag-2023",
+       "locator": "text alternatives and info/structure criteria"
+      },
+      {
+       "source": "meggs-purvis-2016",
+       "locator": "information design"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Phone form measurement table for text contrast and button dimensions; say the verdict depends on text size and measurements from the working interface",
+     "narration": "Suppose a form label measures four to one against its background in a working phone app. Is that enough? Under the Web Content Accessibility Guidelines, version two point two, at level double A, normal text needs four and a half to one. Large text needs three to one. The same reading falls short for normal text and clears the threshold for large text. Record which kind you measured. For the button below it, the minimum is twenty-four by twenty-four pixels as defined by cascading style sheets, subject to exceptions. Check both dimensions of the active target in the app and whether an exception applies. If all you have is a sketch, mark the pale label and narrow button for investigation. Leave the digital measurements blank until you can take them.",
+     "slideTitle": "Does four to one pass?",
+     "slideBullets": [
+      "A contrast ratio of four to one falls short for normal text.",
+      "The same ratio exceeds the contrast threshold for large text.",
+      "Check both target dimensions and applicable exceptions in the working app."
+     ],
+     "sourceRefs": [
+      {
+       "source": "wcag-2023",
+       "locator": "perceivable and operable principles"
+      },
+      {
+       "source": "wcag-2023",
+       "locator": "target size criterion"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Decision timeline marking default selection, acceptance, and cost disclosure; say a legible price can arrive too late to inform a choice",
+     "narration": "A cost can be easy to read and still be hidden at the moment of choice. Imagine a form where continuing the service is selected for you. The cost appears in clear type only after you accept that choice. Someone defending the form might point out how quickly readers find the cost when asked to locate it. Give them a different task on paper. Ask them to tell you what continuing will cost while they can still change the selection. Trace back from the first appearance of the amount to the last point where they could choose freely. Then move the amount next to the default and repeat the task. If readers can answer in time, you have evidence that placement mattered even though you changed neither the type nor the price.",
+     "slideTitle": "When does the price appear?",
+     "slideBullets": [
+      "Clear lettering can conceal a problem with the timing of disclosure.",
+      "Readers need the cost while they can still change their selection.",
+      "Moving the price beside the default isolates the effect of placement."
+     ],
+     "sourceRefs": [
+      {
+       "source": "preece-2015",
+       "locator": "chapters on persuasive and ethical design"
       }
      ]
     },
@@ -11301,7 +12162,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
    {
     "question": "Emulation as preservation does what to a work?",
     "options": [
-     "Stores only video documentation of play",
+     "Preserves a video recording of a play session",
      "Rebuilds the work from written instructions",
      "Runs old software in a simulated environment",
      "Moves files to a newer format unchanged"
@@ -11342,10 +12203,10 @@ export const SECTION_09_UNITS: ArtUnit[] = [
    {
     "question": "Procedural rhetoric in games means meaning carried by what?",
     "options": [
-     "Cut-scene dialogue and voice acting only",
-     "Box art and advertising campaign images as the main point",
-     "Graphics resolution and frame rate alone",
-     "Rules and play systems themselves for the works discussed"
+     "Scripted dialogue and vocal performances in cut-scenes",
+     "Packaging illustrations and promotional artwork",
+     "Graphics resolution and the smoothness of frame delivery",
+     "Game rules and the systems governing play"
     ],
     "answerIndex": 3,
     "explanation": "Systems argue.",
@@ -11361,7 +12222,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "options": [
      "Artists writing too much documentation",
      "Museums collecting code and hardware",
-     "Viewers looking at works too slowly on its own terms",
+     "Viewers spending too long on individual pages",
      "Company changes to rules, formats, servers"
     ],
     "answerIndex": 3,
@@ -11392,7 +12253,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
    }
   ],
   "practice": {
-   "prompt": "Make a tiny generative or interactive work with paper, dice, cards, or free software you already have: state rules, run it at least five times, record the outcome range, and photograph or sketch results (your own work only). Then write preservation instructions so another person could re-stage it in ten years, noting what would change. No purchase or account needed.",
+   "prompt": "Make a tiny generative or interactive work with paper, dice, cards, or free software you already have: state rules, run it at least five times, record the outcome range, and photograph or sketch results (your own work only). Then write preservation instructions so another person could re-stage it in ten years, noting what would change. No purchase or account needed. Inspect the specific work you write about through a linked holder record in this unit's image studies or a museum collection page, and name its maker, title, date, medium, and holder in your answer; if no linked record fits your choice, say so and state how you found the work you used.",
    "rubric": [
     "Rules, parameters, and chance operations are stated before running",
     "At least five outcomes show the range, not one selected result",
@@ -11432,6 +12293,9 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "Slide: Chart of five preservation options with tradeoff notes — apply each option to one web-based work and name what it loses",
     "Slide: Loop diagram of rule-based making beside a trained system — show where the dice comparison stops working for synthetic images",
     "Slide: Room plan and rule loop with evidence notes — test a claim about a game or a restaging against the right kind of record",
+    "Slide: Virtual world timeline from player choices to software rules and avatar identity; say cultural transcoding involves influence running in both directions",
+    "Slide: Room plan tracing entry, crossing, and exit with one visitor and two; say a second visitor can help distinguish a response to presence from a response to movement",
+    "Slide: Dice worksheet pairing line counts with permitted turns across five runs; say one roll links two features that might appear to vary independently",
     "Slide: visual or diagram for preservation and documentation; say: Rights and access complicate preservation."
    ],
    "deepScript": [
@@ -11788,6 +12652,66 @@ export const SECTION_09_UNITS: ArtUnit[] = [
       {
        "source": "graham-cook-2010",
        "locator": "documentation chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Virtual world timeline from player choices to software rules and avatar identity; say cultural transcoding involves influence running in both directions",
+     "narration": "Imagine a virtual world in which players decide what an avatar can do by playing together. Suppose repeated choices by those players become rules that the software applies to everyone who arrives later. You can trace an influence in one direction already. A social practice among players has shaped the way the system works. Follow a newcomer into that world. What began as a choice for earlier players now comes built into the actions available to a new avatar. Suppose newcomers in turn come to understand avatar identity through those limits. That gives you the other direction of influence in Manovich's account of cultural transcoding. Who had the power to make the rule stick, the players or the company running the world? To defend that reading, you would want a record of how the players acted before the rule took effect and how they understood their choices afterward. A change of file format alone would tell you nothing about either part of that history.",
+     "slideTitle": "How player customs become rules",
+     "slideBullets": [
+      "A shared player practice could shape the software governing a virtual world.",
+      "Later players might understand avatar identity through those inherited limits.",
+      "Evidence from before and after the change helps establish both influences."
+     ],
+     "sourceRefs": [
+      {
+       "source": "manovich-2001",
+       "locator": "the five principles of new media (numerical representation, modularity, automation, variability, transcoding)"
+      },
+      {
+       "source": "murray-2016",
+       "locator": "chapters on digital environments"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Room plan tracing entry, crossing, and exit with one visitor and two; say a second visitor can help distinguish a response to presence from a response to movement",
+     "narration": "A quiet stretch of a visitor's path through an installation poses a puzzle. Suppose the projection stays exactly the same while the visitor crosses the room. Has the sensor failed? Perhaps the work responds to presence, and the visitor has been present all along. Mark the moment of entry on a room plan, trace the crossing, and mark the exit. Record what happens to sound as well as projection at each point. If the sound changes on entry and returns to its earlier state on exit, you have a reason to investigate presence. Try the crossing again while a second visitor remains inside. Under a simple rule that distinguishes an empty room from an occupied one, the first visitor's departure should make no difference this time. If the sound changes anyway, that rule needs another look. The record of who stayed in the room could matter as much to a future installation as the path of the person who moved.",
+     "slideTitle": "What happens when someone stays?",
+     "slideBullets": [
+      "An unchanged projection leaves open the possibility of a sound response.",
+      "Entry and exit may matter more than movement across the room.",
+      "A second visitor keeps the room occupied when the first leaves."
+     ],
+     "sourceRefs": [
+      {
+       "source": "paul-2015",
+       "locator": "installation chapters"
+      },
+      {
+       "source": "graham-cook-2010",
+       "locator": "documentation chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Dice worksheet pairing line counts with permitted turns across five runs; say one roll links two features that might appear to vary independently",
+     "narration": "Five runs of the dice drawing could easily leave you with a misleading impression about what chance controls. Suppose every drawing turns left at least once. Are left turns required? Go back to the rule sheet and imagine ten even rolls in succession. That sequence would give you ten right turns, so a drawing with no left turns belongs among the possible outcomes even if your five sheets never show one. Try the opposite problem. Could a turn to the left ever accompany a group of four lines? Four is even, so the very roll that gives you four lines also sends you right. The number of lines and the direction may both vary, but you cannot choose them independently. Put that link into your instructions for the next maker. Someone who rolls once for line count and again for direction could produce a drawing that looks quite familiar while letting in combinations your original rules excluded.",
+     "slideTitle": "Two decisions from one roll",
+     "slideBullets": [
+      "Five drawings can leave some permitted sequences entirely unrepresented.",
+      "A group of four lines always accompanies a right turn.",
+      "Separate rolls for direction and line count would change the work."
+     ],
+     "sourceRefs": [
+      {
+       "source": "boden-2010",
+       "locator": "chapters on computer creativity"
+      },
+      {
+       "source": "graham-cook-2010",
+       "locator": "preservation chapters"
       }
      ]
     },
@@ -12172,8 +13096,8 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "question": "Borrowing a sacred motif for decoration requires what step?",
     "options": [
      "Source-community guidance and permission context",
-     "Changing its colors so no one recognizes it",
-     "Checking only whether the image is old in this account",
+     "Changing the palette to disguise the motif's origin",
+     "Treating the motif's age as permission to reuse it",
      "Crediting the shop where it was purchased"
     ],
     "answerIndex": 0,
@@ -12185,7 +13109,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "options": [
      "Designers simulating disability for an hour",
      "Users who already find the design easy",
-     "Only automated checks run by developers",
+     "Developers relying on automated audits",
      "Disabled users navigating real tasks"
     ],
     "answerIndex": 3,
@@ -12212,9 +13136,9 @@ export const SECTION_09_UNITS: ArtUnit[] = [
    {
     "question": "Labor conditions belong in design critique because they are what?",
     "options": [
-     "Separate from design in every case considered",
+     "Factory concerns independent of design decisions",
      "Settled by the price charged to buyers",
-     "Relevant only for luxury fashion garments",
+     "Ethical concerns specific to luxury fashion",
      "Consequences of material and production choices"
     ],
     "answerIndex": 3,
@@ -12242,7 +13166,7 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "question": "To judge the costs of a proposed redesign improvement, a proposal is incomplete if it omits what?",
     "options": [
      "Tradeoffs: cost, skill, and what worsens",
-     "A list of every tool used to draw it",
+     "An inventory of the drafting tools used",
      "A claim that everything improves at once",
      "Praise for the original designer's intent"
     ],
@@ -12294,6 +13218,10 @@ export const SECTION_09_UNITS: ArtUnit[] = [
     "Slide: Chart comparing two options across four measures — label where each figure came from and test one assumption",
     "Slide: Critique flow with a gap at the evidence box — a borrowed sacred form raises a question measurements cannot answer",
     "Slide: Panel of access checks linked to claims — pair each accusation with evidence that can actually support it",
+    "Slide: Six-year garment comparison table with cloth allowances for two repairs; say the amount of cloth used in each repair determines when the material saving disappears",
+    "Slide: Paired repair cost worksheet with wearer labor and paid labor columns; say a repair estimate depends on who can perform the work",
+    "Slide: Consent worksheet tracing a repair study from participants to public critique; say permission to share research within a design team leaves public reuse undecided",
+    "Slide: Access panel pairing keyboard operation with print and audio repair instructions; say reaching an audio control and understanding the repair require distinct checks",
     "Slide: visual or diagram for sustainability and redesign defense; say: A redesign proposal states cost, material, skill, and what gets worse, not only what improves.."
    ],
    "deepScript": [
@@ -12654,6 +13582,82 @@ export const SECTION_09_UNITS: ArtUnit[] = [
       {
        "source": "preece-2015",
        "locator": "discussion of consent, manipulation, and circulation in photographic ethics"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Six-year garment comparison table with cloth allowances for two repairs; say the amount of cloth used in each repair determines when the material saving disappears",
+     "narration": "How much material can a repair take before the saving disappears? Imagine a garment that lasts two years and takes four units of cloth to make. You want six years of wear. Replacing the garment twice brings the total to twelve units, counting the first garment. Suppose a version designed for repair takes six units up front and needs attention twice over those same six years. Allow one unit of cloth for each repair and you get eight units altogether. That leaves a saving of four. At three units per repair, the two designs draw even. You can put that limit right on your sketch. It tells you how much cloth to allow for repairs if you want to defend a claim about material savings. Energy and disposal still need separate accounts.",
+     "slideTitle": "When repairs use up the saving",
+     "slideBullets": [
+      "Three successive garments consume twelve units of cloth over six years.",
+      "Two small repairs bring the alternative garment to eight units.",
+      "Three units per repair would erase the entire cloth saving."
+     ],
+     "sourceRefs": [
+      {
+       "source": "fletcher-2008",
+       "locator": "use and care chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Paired repair cost worksheet with wearer labor and paid labor columns; say a repair estimate depends on who can perform the work",
+     "narration": "Who does those two repairs? Suppose your defense promises that the garment costs no more to use because the wearer can mend it. Try making that argument to someone who has the skill but lacks the grip strength the repair demands. If they have to pay someone else, the cost you put down as zero belongs back in the comparison. Draw up two estimates for the same garment. In one, the wearer supplies the time and skill. In the other, include the price of both repairs. Then trace the labor back to manufacture. Even if you can establish what the wearer pays, that figure tells you little about conditions for the people who made the garment. Leave that question open unless you have evidence from production.",
+     "slideTitle": "Who can afford the repair?",
+     "slideBullets": [
+      "A skilled wearer may lack the grip strength needed for mending.",
+      "Include both repairs when estimating the cost of paid labor.",
+      "Repair prices alone reveal little about working conditions in garment production."
+     ],
+     "sourceRefs": [
+      {
+       "source": "fletcher-2008",
+       "locator": "labor and sustainability chapters"
+      },
+      {
+       "source": "norman-2013",
+       "locator": "human-centered chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Consent worksheet tracing a repair study from participants to public critique; say permission to share research within a design team leaves public reuse undecided",
+     "narration": "Imagine that a photograph series documents the effort involved in mending the garment. A participant agreed to be photographed and to have the pictures shared with the design team. You want to include one in a public critique. Where did the participant authorize that change of audience? The agreement described here stops at the design team. For this assignment, keep people out of your illustrations. You could sketch your own garment at the point where the wearer has to grip the cloth. Write a caption that identifies the grip the repair calls for. Resist the temptation to say the sketch proves how much force someone exerted. That would take a measurement, and permission to share the result would have to cover that data too.",
+     "slideTitle": "From private study to public critique",
+     "slideBullets": [
+      "Permission for team viewing leaves public circulation outside the agreement.",
+      "A sketch of your garment can locate the required grip.",
+      "Sharing measured force data also requires permission covering that use."
+     ],
+     "sourceRefs": [
+      {
+       "source": "wells-2021",
+       "locator": "discussion of consent, manipulation, and circulation in photographic ethics"
+      },
+      {
+       "source": "papanek-1984",
+       "locator": "responsibility chapters"
+      }
+     ]
+    },
+    {
+     "beat": "Slide: Access panel pairing keyboard operation with print and audio repair instructions; say reaching an audio control and understanding the repair require distinct checks",
+     "narration": "Suppose you offer repair instructions in print and add a digital version with audio. You measure the contrast of the audio control and the size of its target. Both meet the relevant criteria. Can a wearer who relies on a keyboard hear the instructions? Try reaching the control by keyboard and then starting the audio. Record those outcomes separately. A control you can reach but cannot operate gives you a very specific redesign task. Once it works, invite disabled users who rely on the keyboard to try following the repair instructions. Ask where they would grip the cloth. If the spoken directions leave that unclear, compare them with the grip information in your caption. You may have lost an essential instruction in the move between formats.",
+     "slideTitle": "Can wearers follow the audio instructions?",
+     "slideBullets": [
+      "Contrast and target size cannot establish whether keyboard operation works.",
+      "Record whether keyboard users can reach and activate the audio control.",
+      "Compare spoken grip instructions with the information in the printed caption."
+     ],
+     "sourceRefs": [
+      {
+       "source": "wcag-2023",
+       "locator": "principles and criteria"
+      },
+      {
+       "source": "norman-2013",
+       "locator": "human-centered chapters"
       }
      ]
     },
