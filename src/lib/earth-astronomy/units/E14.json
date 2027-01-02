@@ -299,7 +299,12 @@
    "kind": "plot",
    "spec": "x: melt viscosity log10 Pa s from 1 to 9 (log declared); y: dissolved water wt% 0-6; schematic regime boundary polyline through (log viscosity, water) points (3,6), (5,3), (7,1.5), (9,0.5), effusive below-left, explosive above-right, labelled schematic because ascent rate shifts it; points: basalt (2, 0.5) near 1200 C, andesite (5, 2) near 1000 C, rhyolite (7.5, 5) near 800 C",
    "caption": "Explosivity rises with viscosity and volatile content, but ascent rate shifts boundaries. Schematic figure with illustrative values, not a measured dataset.",
-   "alt": "Schematic plot figure \u2014 Viscosity-explosivity regime diagram: Explosivity rises with viscosity and volatile content, but ascent rate shifts boundaries."
+   "alt": "Schematic plot figure — Viscosity-explosivity regime diagram: Explosivity rises with viscosity and volatile content, but ascent rate shifts boundaries.",
+   "labels": {
+    "x": "Melt viscosity (log₁₀ Pa·s)",
+    "y": "Dissolved water (weight %)",
+    "series": "Effusive and explosive regimes; basalt, andesite and rhyolite points"
+   }
   },
   {
    "id": "d2",
@@ -307,7 +312,16 @@
    "kind": "cross-section",
    "spec": "Horizontal distance 0-40 km, elevation exaggerated; edifice, conduit, magma chamber at 4-7 km; footprints: ballistics <2 km, PDC to 15 km, lava to 20 km in valley, lahar channel to 40 km, ash plume downwind",
    "caption": "Each hazard has a different footprint, so safe distance depends on hazard type and terrain.",
-   "alt": "Schematic cross-section figure \u2014 Volcano hazard cross-section: Each hazard has a different footprint, so safe distance depends on hazard type and terrain."
+   "alt": "Schematic cross-section figure — Volcano hazard cross-section: Each hazard has a different footprint, so safe distance depends on hazard type and terrain.",
+   "labels": {
+    "parts": [
+     "Ballistics within 2 km",
+     "Pyroclastic density currents to 15 km",
+     "Lava flows to 20 km",
+     "Lahars to 40 km",
+     "Ash plume downwind"
+    ]
+   }
   }
  ],
  "practice": {

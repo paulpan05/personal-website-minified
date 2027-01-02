@@ -300,7 +300,15 @@
    "kind": "profile",
    "spec": "Earth circle with tilted dipole axis about 10 degrees from rotation axis, field lines looping pole to pole, surface points at latitudes 0, 30, 60 degrees with inclination arrows 0, 49, 74 degrees computed from tan I = 2 tan latitude. Labels for declination and inclination at one site.",
    "caption": "Inclination steepens with latitude in a dipole field, letting rocks record paleolatitude.",
-   "alt": "Schematic profile figure \u2014 Dipole field geometry and inclination: Inclination steepens with latitude in a dipole field, letting rocks record paleolatitude."
+   "alt": "Schematic profile figure — Dipole field geometry and inclination: Inclination steepens with latitude in a dipole field, letting rocks record paleolatitude.",
+   "labels": {
+    "parts": [
+     "Dipole axis tilted from rotation axis",
+     "Field lines pole to pole",
+     "Inclination steepens with latitude",
+     "Declination at the site"
+    ]
+   }
   },
   {
    "id": "d2",
@@ -308,7 +316,12 @@
    "kind": "timeline",
    "spec": "Horizontal time axis 0 to 10 Ma before present, black bars normal polarity, white bars reversed, bar widths proportional to chron durations, Brunhes normal chron 0 to 0.773 Ma labelled, Matuyama reversed with subchrons. Note irregular interval lengths.",
    "caption": "Reversal intervals are irregular, from tens of thousands to millions of years.",
-   "alt": "Schematic timeline figure \u2014 Geomagnetic polarity timescale excerpt: Reversal intervals are irregular, from tens of thousands to millions of years."
+   "alt": "Schematic timeline figure — Geomagnetic polarity timescale excerpt: Reversal intervals are irregular, from tens of thousands to millions of years.",
+   "labels": {
+    "x": "Time before present (Ma)",
+    "y": "Polarity chron",
+    "series": "Brunhes normal chron, Matuyama reversed chron with subchrons; irregular durations"
+   }
   }
  ],
  "code": {

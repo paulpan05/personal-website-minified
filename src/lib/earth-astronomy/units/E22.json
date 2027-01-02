@@ -304,7 +304,15 @@
    "kind": "map",
    "spec": "World map, plate boundaries coloured divergent/convergent/transform, velocity arrows scaled cm/yr, earthquake epicentres as dots, plate names; Robinson projection stated",
    "caption": "Boundaries traced by seismicity/volcanism organize plate motion globally.",
-   "alt": "Schematic map figure \u2014 Global plate boundary map: Boundaries traced by seismicity/volcanism organize plate motion globally."
+   "alt": "Schematic map figure — Global plate boundary map: Boundaries traced by seismicity/volcanism organize plate motion globally.",
+   "labels": {
+    "parts": [
+     "Divergent boundaries",
+     "Convergent boundaries",
+     "Transform boundaries",
+     "Plate velocity arrows and earthquake epicentres"
+    ]
+   }
   },
   {
    "id": "d2",
@@ -312,7 +320,14 @@
    "kind": "cross-section",
    "spec": "Three panels: ridge with new crust and magnetic stripes, subduction with slab to 660 km and arc, transform offset; depth scale km, lithosphere thickness labelled",
    "caption": "Creation, destruction and lateral slip at three boundary types.",
-   "alt": "Schematic cross-section figure \u2014 Boundary cross-sections: Creation, destruction and lateral slip at three boundary types."
+   "alt": "Schematic cross-section figure — Boundary cross-sections: Creation, destruction and lateral slip at three boundary types.",
+   "labels": {
+    "parts": [
+     "Ridge: new crust and magnetic stripes",
+     "Subduction: slab and volcanic arc",
+     "Transform: lateral offset"
+    ]
+   }
   }
  ],
  "practice": {

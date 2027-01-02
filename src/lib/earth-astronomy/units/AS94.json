@@ -295,7 +295,17 @@
    "kind": "timeline",
    "spec": "Horizontal flow boxes: sharp question -> pinned release + recorded query -> cuts with surviving counts -> completeness/selection model -> inference with uncertainty budget -> scoped conclusion + reproducible package; under each box the artefact recorded (dated notebook, release id, code commit, injection results, posterior, archive DOI); annotate failure mode each stage prevents.",
    "caption": "Each stage records an artefact; skipping one breaks reproducibility or scope.",
-   "alt": "Schematic timeline figure — Investigation pipeline with provenance: Each stage records an artefact; skipping one breaks reproducibility or scope."
+   "alt": "Schematic timeline figure — Investigation pipeline with provenance: Each stage records an artefact; skipping one breaks reproducibility or scope.",
+   "labels": {
+    "parts": [
+     "Sharp question",
+     "Pinned release and recorded query",
+     "Cuts with surviving counts",
+     "Completeness and selection model",
+     "Inference with uncertainty budget",
+     "Scoped conclusion and reproducible package"
+    ]
+   }
   },
   {
    "id": "d2",
@@ -303,7 +313,12 @@
    "kind": "plot",
    "spec": "x: planet radius (Earth radii) 1 to 10, log scale declared; y: completeness 0 to 1; curve rising from 0.1 at 1 R_earth to 0.85 at 4 R_earth to 0.95 at 10, computed from a logistic function; shade region below completeness 0.2 labelled corrections unreliable; mark worked example 850/1000 = 0.85.",
    "caption": "Population statements need measured completeness; where it is low, corrections explode.",
-   "alt": "Schematic plot figure — Completeness correction miniature: Population statements need measured completeness; where it is low, corrections explode."
+   "alt": "Schematic plot figure — Completeness correction miniature: Population statements need measured completeness; where it is low, corrections explode.",
+   "labels": {
+    "x": "Planet radius (Earth radii, log scale)",
+    "y": "Detection completeness",
+    "series": "Completeness rising with radius; corrections unreliable below 0.2"
+   }
   }
  ],
  "code": {

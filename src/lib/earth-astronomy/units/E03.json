@@ -328,7 +328,12 @@
    "kind": "plot",
    "spec": "Log scale of rates in m/yr from 1e-6 to 1e1; markers: erosion 1e-4, sea-level rise 3.5e-3, plate motion 5e-2, glacier flow 1e2 off-scale arrow, river incision 1e-3; twin axis km per million years computed as rate x 1e3.",
    "caption": "Centimetres per year become tens of kilometres per million years.",
-   "alt": "Schematic plot figure — Rate conversion ladder: Centimetres per year become tens of kilometres per million years."
+   "alt": "Schematic plot figure — Rate conversion ladder: Centimetres per year become tens of kilometres per million years.",
+   "labels": {
+    "x": "Rate (metres per year, log scale)",
+    "y": "Process",
+    "series": "Erosion, river incision, sea-level rise, plate motion and glacier flow"
+   }
   },
   {
    "id": "d2",
@@ -336,7 +341,12 @@
    "kind": "plot",
    "spec": "Forest plot of sea-level rise estimates in mm/yr with 95 percent intervals: tide gauges 3.2±0.4, altimetry 3.6±0.3, mass+expansion sum 3.4±0.5 (illustrative values labelled as such); vertical band showing overlap region.",
    "caption": "Independent methods agreeing within intervals is stronger evidence than one precise value; interval overlap alone is not a significance test. Schematic figure with illustrative values, not a measured dataset.",
-   "alt": "Schematic plot figure — Error bars and agreement: Independent methods agreeing within intervals is stronger evidence than one precise value; interval overlap alone is not a significance test."
+   "alt": "Schematic plot figure — Error bars and agreement: Independent methods agreeing within intervals is stronger evidence than one precise value; interval overlap alone is not a significance test.",
+   "labels": {
+    "x": "Sea-level rise estimate (mm/yr) with 95% intervals",
+    "y": "Method",
+    "series": "Tide gauges, satellite altimetry and mass-plus-expansion sum"
+   }
   }
  ],
  "code": {

@@ -310,7 +310,12 @@
    "kind": "cross-section",
    "spec": "Horizontal 0-50 km shoreline trajectory, vertical stratigraphy 0-200 m; facies belts offshore mud, shoreface sand, beach, coastal plain; show retrogradational then progradational parasequence sets with flooding surfaces",
    "caption": "Stacking direction records accommodation versus supply, not sea level alone.",
-   "alt": "Schematic cross-section figure \u2014 Transgressive-regressive stacking panel: Stacking direction records accommodation versus supply, not sea level alone."
+   "alt": "Schematic cross-section figure — Transgressive-regressive stacking panel: Stacking direction records accommodation versus supply, not sea level alone.",
+   "labels": {
+    "x": "Shoreline position (km)",
+    "y": "Stratigraphic height (m)",
+    "series": "Offshore mud, shoreface sand, beach and coastal plain; flooding surfaces"
+   }
   },
   {
    "id": "d2",
@@ -318,7 +323,12 @@
    "kind": "cross-section",
    "spec": "Three wells 10 km apart, depth 0-500 m; sandstone body diachronous, crossing horizontal time lines dated by ash beds at 10, 9 and 8 million years from west to east, so the same sandstone differs in age by about 2 million years across the panel; flooding surface as correlation datum; annotate that age offset",
    "caption": "Correlating rock type miscorrelates time when facies migrate.",
-   "alt": "Schematic cross-section figure \u2014 Correlation panel: lithology versus time: Correlating rock type miscorrelates time when facies migrate."
+   "alt": "Schematic cross-section figure — Correlation panel: lithology versus time: Correlating rock type miscorrelates time when facies migrate.",
+   "labels": {
+    "x": "Well position (km)",
+    "y": "Depth (m)",
+    "series": "Diachronous sandstone crossing ash-bed time lines from west to east"
+   }
   }
  ],
  "practice": {

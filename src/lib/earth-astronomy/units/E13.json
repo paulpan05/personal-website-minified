@@ -304,7 +304,12 @@
    "kind": "plot",
    "spec": "x: melt fraction F from 1.0 to 0.05 (linear, reversed); y: C_l/C_0 log scale 0.01 to 10, declared log; series D=0.1, 0.5, 2, 5 from C_l/C_0=F^(D-1); annotate F=0.5 values",
    "caption": "Incompatible elements enrich modestly while compatible elements collapse as melt fraction falls.",
-   "alt": "Schematic plot figure \u2014 Rayleigh fractionation curves: Incompatible elements enrich modestly while compatible elements collapse as melt fraction falls."
+   "alt": "Schematic plot figure — Rayleigh fractionation curves: Incompatible elements enrich modestly while compatible elements collapse as melt fraction falls.",
+   "labels": {
+    "x": "Melt fraction F (decreasing rightward)",
+    "y": "Concentration ratio Cl/C0 (log scale)",
+    "series": "Rayleigh fractionation for D = 0.1, 0.5, 2 and 5"
+   }
   },
   {
    "id": "d2",
@@ -312,7 +317,15 @@
    "kind": "cross-section",
    "spec": "Depth 0-8 km vertical, width 12 km; layers: eruptible melt lens, crystal mush 50-70% crystals, cumulate floor, recharge dike from below, assimilating wall rock; label heat and mass fluxes with arrows scaled qualitatively",
    "caption": "Chambers are mostly mush, remobilized by recharge and melt extraction rather than stored as liquid tanks.",
-   "alt": "Schematic cross-section figure \u2014 Mush chamber cross-section: Chambers are mostly mush, remobilized by recharge and melt extraction rather than stored as liquid tanks."
+   "alt": "Schematic cross-section figure — Mush chamber cross-section: Chambers are mostly mush, remobilized by recharge and melt extraction rather than stored as liquid tanks.",
+   "labels": {
+    "parts": [
+     "Eruptible melt lens",
+     "Crystal mush, 50–70% crystals",
+     "Cumulate floor",
+     "Recharge dike and assimilating wall rock"
+    ]
+   }
   }
  ],
  "practice": {

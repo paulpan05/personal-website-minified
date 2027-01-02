@@ -307,7 +307,15 @@
    "kind": "map",
    "spec": "Three world outlines (Mercator, Mollweide equal-area, Robinson) at same width with Tissot ellipses every 30 degrees lat/lon; annotate Greenland vs Africa true area ratio 1:14 and Mercator area scale sec^2(lat) at 0, 60, 80 degrees = 1, 4, 33.",
    "caption": "Mercator preserves shape and inflates polar area; equal-area preserves size and distorts shape.",
-   "alt": "Schematic map figure — Projection distortion compared: Mercator preserves shape and inflates polar area; equal-area preserves size and distorts shape."
+   "alt": "Schematic map figure — Projection distortion compared: Mercator preserves shape and inflates polar area; equal-area preserves size and distorts shape.",
+   "labels": {
+    "parts": [
+     "Mercator: shape kept, polar area inflated",
+     "Mollweide: equal area, shape distorted",
+     "Robinson compromise",
+     "Tissot distortion ellipses"
+    ]
+   }
   },
   {
    "id": "d2",
@@ -315,7 +323,12 @@
    "kind": "plot",
    "spec": "Log-log scatter, x pixel size in metres (1 to 1000), y revisit interval in days (0.5 to 30); points MODIS 500 m/1 d, Sentinel-2 10 m/5 d, Landsat 30 m/8 d combined, commercial 0.5 m tasked; shade region inaccessible to single wide-swath sensor.",
    "caption": "Finer pixels generally mean narrower coverage or slower revisit.",
-   "alt": "Schematic plot figure — Sensor resolution and revisit: Finer pixels generally mean narrower coverage or slower revisit."
+   "alt": "Schematic plot figure — Sensor resolution and revisit: Finer pixels generally mean narrower coverage or slower revisit.",
+   "labels": {
+    "x": "Pixel size (metres, log scale)",
+    "y": "Revisit interval (days, log scale)",
+    "series": "MODIS, Sentinel-2, Landsat and tasked commercial imagery"
+   }
   }
  ],
  "code": {

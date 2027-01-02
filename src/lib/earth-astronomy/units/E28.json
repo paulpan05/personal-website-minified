@@ -299,7 +299,15 @@
    "kind": "profile",
    "spec": "Circular Earth cross-section radius scaled to 6371 km, earthquake at top, concentric boundaries at 410, 660, 2890 km depth and inner core radius 1220 km. Draw P rays turning in mantle to 103 degrees, shadow band 103 to 142 degrees shaded, PKP rays through core beyond 142 degrees, S rays terminating at core-mantle boundary. Angular distance labels around circumference.",
    "caption": "S waves stop at the liquid outer core and P waves refract through it, creating shadow zones that locate the core.",
-   "alt": "Schematic profile figure \u2014 Ray paths and shadow zones: S waves stop at the liquid outer core and P waves refract through it, creating shadow zones that locate the core."
+   "alt": "Schematic profile figure — Ray paths and shadow zones: S waves stop at the liquid outer core and P waves refract through it, creating shadow zones that locate the core.",
+   "labels": {
+    "parts": [
+     "P rays turn in the mantle",
+     "Shadow zone 103°–142°",
+     "PKP rays through the core",
+     "S rays stop at the core–mantle boundary"
+    ]
+   }
   },
   {
    "id": "d2",
@@ -307,7 +315,12 @@
    "kind": "profile",
    "spec": "Two-panel plot sharing y axis depth 0 to 6371 km increasing downward. Left panel x axis wave speed 0 to 14 km per second, P and S curves with jumps at 410, 660, drop of P and loss of S at 2890 km, rise in inner core. Right panel density 0 to 14 g per cubic centimetre rising stepwise to about 13 at centre. Boundary labels on right.",
    "caption": "Velocity jumps and the loss of S waves at 2890 km define Earth's major layers.",
-   "alt": "Schematic profile figure \u2014 Velocity and density profile with depth: Velocity jumps and the loss of S waves at 2890 km define Earth's major layers."
+   "alt": "Schematic profile figure — Velocity and density profile with depth: Velocity jumps and the loss of S waves at 2890 km define Earth's major layers.",
+   "labels": {
+    "x": "Wave speed (km/s) and density (g/cm³)",
+    "y": "Depth (km, increasing downward)",
+    "series": "P and S velocities with jumps at 410, 660 and 2,890 km; density stepwise"
+   }
   }
  ],
  "code": {

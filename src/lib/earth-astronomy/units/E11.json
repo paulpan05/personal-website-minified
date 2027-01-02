@@ -304,7 +304,12 @@
    "kind": "plot",
    "spec": "Grid x silica wt percent 40-75 felsic to ultramafic reversed, y grain size mm log scale; fields granite/rhyolite, diorite/andesite, gabbro/basalt, peridotite; annotate phaneritic above 1 mm, aphanitic below, glass at quench edge.",
    "caption": "Texture and composition jointly name igneous rocks.",
-   "alt": "Schematic plot figure — Classification by texture and composition: Texture and composition jointly name igneous rocks."
+   "alt": "Schematic plot figure — Classification by texture and composition: Texture and composition jointly name igneous rocks.",
+   "labels": {
+    "x": "Silica content (weight %, felsic to ultramafic)",
+    "y": "Grain size (mm, log scale)",
+    "series": "Granite/rhyolite, diorite/andesite, gabbro/basalt and peridotite fields"
+   }
   },
   {
    "id": "d2",
@@ -312,7 +317,16 @@
    "kind": "cross-section",
    "spec": "Section 10 km wide, 4 km deep: batholith, stock, dike cutting strata, sill parallel to bedding, laccolith doming strata, volcanic neck and flow above; chilled margins and baked aureole shaded; scale bar and no vertical exaggeration.",
    "caption": "Geometry records magma pathways and emplacement level.",
-   "alt": "Schematic cross-section figure — Intrusive geometry cross-section: Geometry records magma pathways and emplacement level."
+   "alt": "Schematic cross-section figure — Intrusive geometry cross-section: Geometry records magma pathways and emplacement level.",
+   "labels": {
+    "parts": [
+     "Batholith and stock",
+     "Dike cutting strata",
+     "Sill parallel to bedding",
+     "Laccolith doming strata",
+     "Volcanic neck and flow"
+    ]
+   }
   }
  ],
  "code": null,

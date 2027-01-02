@@ -314,7 +314,12 @@
    "kind": "budget",
    "spec": "Bars in W/m2 log scale: incoming solar 340, reflected 100, absorbed 240, outgoing infrared 240, internal heat 0.09, tidal 0.007; annotate imbalance <1 W/m2; log axis declared.",
    "caption": "Sunlight throughput dwarfs internal heat flow at the surface.",
-   "alt": "Schematic budget figure — Planetary energy budget: Sunlight throughput dwarfs internal heat flow at the surface."
+   "alt": "Schematic budget figure — Planetary energy budget: Sunlight throughput dwarfs internal heat flow at the surface.",
+   "labels": {
+    "x": "Energy flux (W/m², log scale)",
+    "y": "Budget term",
+    "series": "Incoming solar, reflected, absorbed, outgoing infrared, internal and tidal heat"
+   }
   },
   {
    "id": "d2",
@@ -322,7 +327,15 @@
    "kind": "map",
    "spec": "World schematic with heat flow in mW/m2: ridges 100-300, arcs 80-150, shields 35-45, ocean basins 50-70; colour scale labelled, projection equal-area stated, north arrow and scale bar.",
    "caption": "Heat flow maps tectonic setting: high at ridges and arcs, low on shields. Schematic figure with illustrative values, not a measured dataset.",
-   "alt": "Schematic map figure — Heat-flow map pattern: Heat flow maps tectonic setting: high at ridges and arcs, low on shields."
+   "alt": "Schematic map figure — Heat-flow map pattern: Heat flow maps tectonic setting: high at ridges and arcs, low on shields.",
+   "labels": {
+    "parts": [
+     "Mid-ocean ridges: highest heat flow",
+     "Volcanic arcs",
+     "Ocean basins",
+     "Continental shields: lowest heat flow"
+    ]
+   }
   }
  ],
  "code": {
