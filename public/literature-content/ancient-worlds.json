@@ -5003,9 +5003,9 @@
    "hours": 5,
    "accelerated": true,
    "entry": {
-    "invitation": "Aeneas escapes burning Troy to found Rome, leaving love, home, and finally mercy behind.",
+    "invitation": "Aeneas escapes burning Troy for Italy, where his descendants will found Rome, leaving love, home, and finally mercy behind.",
     "whyItMatters": "Virgil wrote under Augustus, turning Homeric epic into Rome's origin story. The poem celebrates destiny and keeps showing its human price.",
-    "shortAnswer": "The Aeneid follows Aeneas from Troy's fall to Italy, where his descendants will found Rome. Books 1-6 recall the Odyssey: storm, Carthage, Queen Dido's love and suicide when Aeneas leaves, and a descent to the underworld where Anchises shows Rome's future. Books 7-12 recall the Iliad: war in Italy against Turnus, ending when Aeneas kills the suppliant Turnus in anger over Pallas' belt. Aeneas' virtue is pietas, duty to gods, family, and mission, often against desire. Virgil rewrites Homer scene by scene, so Roman identity is made from Greek forms. Richard Thomas and Adam Parry debate whether the poem endorses Augustan empire, mourns its costs, or does both in a way readers cannot finally separate. That doubleness is the poem's power and its problem.",
+    "shortAnswer": "The Aeneid follows Aeneas from Troy's fall to Italy, where his descendants will found Rome. Books 1-6 recall the Odyssey: storm, Carthage, Queen Dido's love and suicide when Aeneas leaves, and a descent to the underworld where Anchises shows Rome's future. Books 7-12 recall the Iliad: war in Italy against Turnus, ending when Aeneas kills the suppliant Turnus in anger over Pallas' belt. Aeneas' virtue is pietas, duty to gods, family, and mission, often against desire. Virgil rewrites Homer scene by scene, so Roman identity is made from Greek forms. Adam Parry's 1963 'two voices' reading hears public celebration and private sorrow together. Richard Thomas, writing decades later (2001), argues that an 'Augustan' reception suppressed that ambivalence and made Virgil endorse Augustus more simply than the poem does; Karl Galinsky, by contrast, warns that finding subversion in every passage overreads a poem that also genuinely praises Augustus and Rome. Whether endorsement, mourning, or an inseparable doubleness dominates remains the interpretive problem, and that doubleness is the poem's power.",
     "canSay": [
      "Pietas is duty to gods, family, and mission, not private piety alone.",
      "The first half reworks Odyssey patterns, the second Iliad patterns.",
@@ -5013,9 +5013,10 @@
     ],
     "shouldNotClaim": [
      "That Virgil is simply Augustus' propagandist with no counter-voice.",
-     "That the ending proves Aeneas has become a flawless hero."
+     "That the ending proves Aeneas has become a flawless hero.",
+     "That Parry and Thomas debated each other, or that either speaks for a simply pro-Augustan reading."
     ],
-    "sixtySeconds": "Aeneas carries Troy's gods toward Rome's future. Dido dies, Turnus dies, and destiny advances through loss. Virgil's epic founds an empire and mourns what founding requires, in the same lines."
+    "sixtySeconds": "Aeneas carries Troy's gods toward Italy and Rome's future. Dido dies, Turnus dies, and destiny advances through loss. Virgil's epic celebrates the empire to come and mourns what founding it will require, in the same lines."
    },
    "primary": {
     "work": "Aeneid, Books 1, 2, 4, 6, 8, 9-10, 12 (core excerpts)",
@@ -5133,16 +5134,16 @@
      "title": "How it has been read",
      "bullets": [
       {
-       "text": "Richard Thomas reads Augustan reception as debated from the start, with Virgilian ambiguity available to early readers, not invented by modern critics.",
+       "text": "Richard Thomas (2001) argues that later 'Augustan' reception suppressed Virgil's ambivalence: oppositional or ambiguous readings were available from antiquity, not invented by modern critics, and were repeatedly pushed aside to make Virgil endorse Augustus.",
        "sourceRefs": [
         {
          "sourceId": "thomas",
-         "locator": "introduction, on Virgil and Augustan reception"
+         "locator": "Prologue; Introduction: the critical landscape"
         }
        ]
       },
       {
-       "text": "Adam Parry's two-voices reading hears public celebration and private sorrow together; Richard Thomas warns against making every triumph secretly subversive.",
+       "text": "Adam Parry's earlier two-voices reading (1963) hears public celebration and private sorrow together — a position Thomas later takes up historically, not an opponent he debates. Karl Galinsky supplies the counterweight: overt praise of Augustus and Rome is real, and treating every non-panegyrical passage as secretly subversive overreads the poem.",
        "sourceRefs": [
         {
          "sourceId": "parry-two-voices",
@@ -5150,7 +5151,11 @@
         },
         {
          "sourceId": "thomas",
-         "locator": "introduction, on Virgil and Augustan reception"
+         "locator": "Prologue; Introduction: the critical landscape"
+        },
+        {
+         "sourceId": "galinsky-augustan-culture",
+         "locator": "ch. V, “Augustan Literature” (Vergil's Aeneid)"
         }
        ]
       },
@@ -5184,6 +5189,23 @@
         {
          "sourceId": "bartsch-aeneid",
          "locator": "Translator's Introduction"
+        }
+       ]
+      },
+      {
+       "text": "Parry (1963) and Thomas (2001) are successive positions, not debating opponents, and neither is the pro-Augustan side; Galinsky's insistence on real Augustan praise must be weighed before ambivalence is claimed passage by passage.",
+       "sourceRefs": [
+        {
+         "sourceId": "parry-two-voices",
+         "locator": "the article's argument for public celebration and private sorrow"
+        },
+        {
+         "sourceId": "thomas",
+         "locator": "Prologue; Introduction: the critical landscape"
+        },
+        {
+         "sourceId": "galinsky-augustan-culture",
+         "locator": "ch. V, “Augustan Literature” (Vergil's Aeneid)"
         }
        ]
       }
@@ -5255,6 +5277,13 @@
      "author": "Adam Parry",
      "publisher": "Arion (1963)",
      "kind": "paper"
+    },
+    {
+     "id": "galinsky-augustan-culture",
+     "title": "Augustan Culture: An Interpretive Introduction",
+     "author": "Karl Galinsky",
+     "publisher": "Princeton University Press",
+     "kind": "academic-book"
     }
    ],
    "cards": [
@@ -5316,11 +5345,11 @@
     {
      "id": "AW11-C6",
      "front": "What does Thomas argue?",
-     "back": "Augustan reception was debated, ambiguity early.",
+     "back": "Later 'Augustan' reception suppressed Virgil's ambivalence, which early readers already saw.",
      "sourceRefs": [
       {
        "sourceId": "thomas",
-       "locator": "introduction, on Virgil and Augustan reception"
+       "locator": "Prologue; Introduction: the critical landscape"
       }
      ]
     }
@@ -5400,19 +5429,19 @@
     },
     {
      "id": "AW11-Q5",
-     "question": "Thomas argues Virgilian ambiguity:",
+     "question": "Thomas argues that Virgilian ambiguity:",
      "options": [
-      "Makes interpretation impossible",
-      "Was available to Augustan readers themselves",
-      "Proves Virgil opposed Augustan empire",
-      "Was invented by Dryden alone"
+      "Makes all interpretation of the poem impossible",
+      "Was seen early and later suppressed in reception",
+      "Proves Virgil simply opposed the Augustan empire",
+      "Was invented by Dryden and other later translators"
      ],
      "correct": 1,
-     "explanation": "Reception was debated early.",
+     "explanation": "Thomas traces ambiguous, oppositional readings from antiquity and their suppression by an 'Augustan' Virgil tradition.",
      "sourceRefs": [
       {
        "sourceId": "thomas",
-       "locator": "introduction, on Virgil and Augustan reception"
+       "locator": "Prologue; Introduction: the critical landscape"
       }
      ]
     },
@@ -5479,12 +5508,24 @@
     "modelAnswer": {
      "claim": "The poem refuses separation: destiny advances through a loss, Turnus’ death in Book 12, that the narration makes readers grieve.",
      "evidence": "Turnus' supplication receives full pathos and mercy is possible until Aeneas sees Pallas' belt, while Aeneas' mission remains narratively necessary.",
-     "counter": "Parry's two voices and Thomas's Augustan ambiguity both block a single-note reading: Augustan celebration is real in prophecy and shield, so mourning alone does not explain the poem."
+     "counter": "Parry's two voices (1963) and Thomas's history of suppressed ambivalence (2001) block a single-note mourning reading, while Galinsky's counterweight insists the Augustan celebration in prophecy and shield is real and not every passage is secretly subversive."
     },
     "sourceRefs": [
      {
       "sourceId": "primary-aeneid",
       "locator": "Book 12 (death of Turnus)"
+     },
+     {
+      "sourceId": "parry-two-voices",
+      "locator": "the article's argument for public celebration and private sorrow"
+     },
+     {
+      "sourceId": "thomas",
+      "locator": "Prologue; Introduction: the critical landscape"
+     },
+     {
+      "sourceId": "galinsky-augustan-culture",
+      "locator": "ch. V, “Augustan Literature” (Vergil's Aeneid)"
      }
     ]
    }

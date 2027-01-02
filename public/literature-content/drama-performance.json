@@ -6,7 +6,7 @@
    "code": "DR1",
    "slug": "greek-tragedy-performance",
    "title": "Greek Tragedy as Performance",
-   "question": "How did festival, chorus, mask, and theatre architecture make tragedy a civic ritual, not just a text? (Cross-ref: ancient-literature section for the plays as literature; here the angle is staging.)",
+   "question": "How did festival, chorus, mask, and theatre architecture shape tragedy in performance — and how far does that make it a civic ritual rather than only a text? (Cross-ref: ancient-literature section for the plays as literature; here the angle is staging.)",
    "prereqs": [
     "LF5",
     "LT1"
@@ -16,28 +16,29 @@
    "entry": {
     "invitation": "Imagine thousands of neighbours watching a masked king discover that he himself is the criminal he is hunting.",
     "whyItMatters": "Greek tragedy was made for a public festival, not for silent reading. Knowing the space, chorus, and masks changes what the words can mean. It also stops us picturing a modern indoor stage with realistic scenery.",
-    "shortAnswer": "In fifth-century BCE Athens, tragedies were performed outdoors at the City Dionysia, a spring festival for the god Dionysus. A wealthy citizen, the choregos, paid for the chorus, and judges awarded prizes, so the plays were civic events as well as art. The audience sat on a hillside around a dancing floor, the orchestra (circular in its later stone form), where a chorus of about fifteen sang and danced. Two or three masked actors played all the speaking roles, changing masks to change character. Because everyone was far from the actors, voice, gesture, costume, and choral song carried meaning that facial expression could not. When Oedipus learns the truth, the chorus does not merely comment: it stands for a city watching its ruler fall, in public, together.",
+    "shortAnswer": "In fifth-century BCE Athens, tragedies were performed outdoors at the City Dionysia, a spring festival for the god Dionysus. A wealthy citizen, the choregos, paid for the chorus, and judges awarded prizes, so the plays were civic events as well as art. The audience sat on a hillside around a dancing floor, the orchestra (circular in its later stone form; its fifth-century shape is disputed, with rectangular or trapezoidal reconstructions also proposed), where a chorus of about fifteen sang and danced. Two or three masked actors played all the speaking roles, changing masks to change character. Because everyone was far from the actors, voice, gesture, costume, and choral song carried meaning that facial expression could not. When Oedipus learns the truth, the chorus does not merely comment: it can be read as a city watching its ruler fall, in public, together — though scholars dispute how distinctively civic or democratic that festival framing was.",
     "canSay": [
-     "Tragedy at Athens belonged to a competitive civic festival for Dionysus.",
+     "Tragedy at Athens belonged to a competitive public festival for Dionysus; how distinctively civic or democratic it was is debated.",
      "Mask, chorus, and open-air space shaped how meaning reached the audience.",
      "A small number of actors played many roles by changing masks and costume."
     ],
     "shouldNotClaim": [
      "Do not claim women certainly attended or certainly did not; the evidence is debated.",
-     "Do not describe the Theatre of Dionysus as if its later stone form existed unchanged from the start."
+     "Do not describe the Theatre of Dionysus as if its later stone form existed unchanged from the start.",
+     "Do not present the civic or democratic reading of tragedy, or a circular fifth-century orchestra, as settled fact."
     ],
-    "sixtySeconds": "Athenian tragedy was a public festival event, not private reading. Masked actors and a singing, dancing chorus performed outdoors before the city. The space itself made the fall of a king a shared civic act."
+    "sixtySeconds": "Athenian tragedy was a public festival event, not private reading. Masked actors and a singing, dancing chorus performed outdoors before the city. Whether that made it distinctively democratic, or a wider Greek city festival, is debated."
    },
    "primary": {
     "work": "Sophocles, Oedipus Rex; Aeschylus, Agamemnon (excerpts)",
-    "edition": "R. C. Jebb translation (Cambridge, 1887) and Herbert Weir Smyth translation (Loeb, 1926), via Perseus Digital Library, Tufts University",
-    "translator": "R. C. Jebb (Oedipus Rex); Herbert Weir Smyth (Agamemnon), from Greek",
+    "edition": "R. C. Jebb translation (Cambridge, 1887), in the modernised wording carried by Perseus Digital Library, Tufts University; and Herbert Weir Smyth translation (Loeb, 1926), via Perseus",
+    "translator": "R. C. Jebb (Oedipus Rex, modernised on Perseus); Herbert Weir Smyth (Agamemnon), from Greek",
     "rights": "public-domain",
     "excerpt": {
-     "text": "My children, latest-born to Cadmus who was of old, why are ye set before me thus with wreathed branches of suppliants, while the city reeks with incense, rings with prayers for health and cries of woe?",
-     "attribution": "Sophocles, Oedipus Rex, opening speech, trans. R. C. Jebb (public domain in the United States)"
+     "text": "My children, latest-born wards of old Cadmus, why do you sit before me like this with wreathed branches of suppliants, while the city reeks with incense, rings with prayers for health and cries of woe?",
+     "attribution": "Sophocles, Oedipus Rex, opening speech, trans. R. C. Jebb, modernised text as on Perseus Digital Library (Jebb's original translation is public domain in the United States)"
     },
-    "readingNote": "Read Oedipus Rex in full in Jebb's translation on Perseus, marking every chorus entrance; then read the opening and the Cassandra scene of Agamemnon in Smyth's translation, also on Perseus. Both translations are public domain in the United States and openly readable there; name the translator when you quote."
+    "readingNote": "Read Oedipus Rex in full in the modernised Jebb text on Perseus, marking every chorus entrance; then read the opening and the Cassandra scene of Agamemnon in Smyth's translation, also on Perseus. Quote the Perseus wording as the Perseus version, not as Jebb's original wording, and name the translator when you quote."
    },
    "sections": [
     {
@@ -63,7 +64,7 @@
        ]
       },
       {
-       "text": "David Wiles stresses that the hillside theatron, circular orchestra, and skene building behind the actors organised sightlines very differently from a modern proscenium theatre.",
+       "text": "David Wiles stresses that the hillside theatron, orchestra (the chorus's dancing floor, circular in the later stone theatre but of disputed fifth-century shape), and skene building behind the actors organised sightlines very differently from a modern proscenium theatre.",
        "sourceRefs": [
         {
          "sourceId": "wiles-greek-theatre-performance",
@@ -82,7 +83,7 @@
        "sourceRefs": [
         {
          "sourceId": "sophocles-jebb",
-         "locator": "opening supplication scene and the parodos and odes of the Theban elders, in Jebb's translation"
+         "locator": "opening supplication scene and the parodos and odes of the Theban elders, in the modernised Jebb text on Perseus"
         }
        ]
       },
@@ -169,6 +170,19 @@
          "locator": "chapters on festival ritual, democracy and tragedy's questioning of authority"
         }
        ]
+      },
+      {
+       "text": "Against a strongly democratic reading, Jasper Griffin warns against collectivist accounts that make the festival explain the plays, and P. J. Rhodes argues the Dionysia and its plays reflect the Greek polis in general rather than the democratic polis in particular, since comparable institutions existed in non-democratic cities.",
+       "sourceRefs": [
+        {
+         "sourceId": "griffin-social-function",
+         "locator": "'The social function of Attic tragedy', Classical Quarterly 48 (1998), pp. 39-61, against collectivist readings"
+        },
+        {
+         "sourceId": "rhodes-nothing-democracy",
+         "locator": "'Nothing to do with democracy: Athenian drama and the polis', Journal of Hellenic Studies 123 (2003), pp. 104-119"
+        }
+       ]
       }
      ]
     },
@@ -186,7 +200,7 @@
        ]
       },
       {
-       "text": "Surviving theatre remains largely reflect later rebuilding, so reconstructing a performance of 430 BCE requires combining archaeology, texts, and vase painting with care.",
+       "text": "Surviving theatre remains largely reflect later rebuilding, so reconstructing a performance of 430 BCE requires combining archaeology, texts, and vase painting with care; in particular, whether the fifth-century orchestra was circular or rectangular/trapezoidal is disputed, and the familiar circular floor belongs securely to the later stone theatre.",
        "sourceRefs": [
         {
          "sourceId": "wiles-greek-theatre-performance",
@@ -208,7 +222,7 @@
      },
      {
       "label": "Orchestra",
-      "detail": "Dancing floor where the chorus sang and danced; circular in the later stone theatre."
+      "detail": "Dancing floor where the chorus sang and danced; circular in the later stone theatre, fifth-century shape disputed."
      },
      {
       "label": "Skene",
@@ -228,7 +242,7 @@
     {
      "id": "sophocles-jebb",
      "author": "Sophocles, trans. R. C. Jebb",
-     "title": "Oedipus Rex, via Perseus Digital Library",
+     "title": "Oedipus Rex, trans. R. C. Jebb, modernised text via Perseus Digital Library",
      "publisher": "Cambridge University Press, 1887; Perseus, Tufts University",
      "kind": "primary-text"
     },
@@ -266,6 +280,20 @@
      "title": "Reading Greek Tragedy",
      "publisher": "Cambridge University Press, 1986",
      "kind": "academic-book"
+    },
+    {
+     "id": "griffin-social-function",
+     "author": "Jasper Griffin",
+     "title": "The social function of Attic tragedy",
+     "publisher": "Classical Quarterly 48 (1998), pp. 39-61",
+     "kind": "academic-article"
+    },
+    {
+     "id": "rhodes-nothing-democracy",
+     "author": "P. J. Rhodes",
+     "title": "Nothing to do with democracy: Athenian drama and the polis",
+     "publisher": "Journal of Hellenic Studies 123 (2003), pp. 104-119",
+     "kind": "academic-article"
     }
    ],
    "cards": [
@@ -294,7 +322,7 @@
     {
      "id": "DR1-C3",
      "front": "What is the orchestra in a Greek theatre?",
-     "back": "The circular dancing floor where the chorus sang and danced, not a musicians' pit.",
+     "back": "The chorus's dancing floor, where it sang and danced — not a musicians' pit. It is circular in the later stone theatre; the fifth-century shape is disputed.",
      "sourceRefs": [
       {
        "sourceId": "wiles-greek-theatre-performance",
@@ -369,7 +397,7 @@
      "sourceRefs": [
       {
        "sourceId": "sophocles-jebb",
-       "locator": "opening supplication scene and the parodos and odes of the Theban elders, in Jebb's translation"
+       "locator": "opening supplication scene and the parodos and odes of the Theban elders, in the modernised Jebb text on Perseus"
       }
      ]
     },
@@ -413,13 +441,13 @@
      "id": "DR1-Q5",
      "question": "Which space held the chorus's singing and dancing?",
      "options": [
-      "The circular orchestra floor",
+      "The orchestra, the chorus's dancing floor",
       "A sunken pit before the front seats",
       "The roof platform above the skene doors",
       "The passage behind the palace facade"
      ],
      "correct": 0,
-     "explanation": "Orchestra means dancing place; it was the chorus's floor before the skene.",
+     "explanation": "Orchestra means dancing place; it was the chorus's floor before the skene. Its circular form is secure for the later stone theatre, while the fifth-century shape is disputed.",
      "sourceRefs": [
       {
        "sourceId": "wiles-greek-theatre-performance",
@@ -454,7 +482,7 @@
      {
       "id": "claim",
       "label": "Claim",
-      "placeholder": "State your staging idea and the civic effect it should create in two sentences."
+      "placeholder": "State your staging idea and the public effect it should create in two sentences."
      },
      {
       "id": "evidence",
@@ -490,16 +518,20 @@
     "modelAnswer": {
      "claim": "I would fill the orchestra with suppliants and place Oedipus on the skene steps, so the city visibly presses upward toward its king. The effect is civic: private guilt begins as public crisis.",
      "evidence": "The opening presents plague-stricken Thebans at altars before Oedipus investigates, and the chorus later mediates between king and city. Hillside seating lets the real festival audience, gathered for a civic religious occasion, mirror the onstage crowd, and masks keep faces legible at that distance.",
-     "counter": "A close-up, realistic interior would gain intimacy but lose scale: masks, chorus, and daylight make judgement communal, which a small room cannot reproduce."
+     "counter": "A Griffin- or Rhodes-style caution says a festival setting alone does not prove a distinctively democratic meaning, so the staging must earn any civic claim from the scene itself; and a close-up, realistic interior would gain intimacy but lose scale, since masks, chorus, and daylight make judgement communal in a way a small room cannot reproduce."
     },
     "sourceRefs": [
      {
       "sourceId": "sophocles-jebb",
-      "locator": "opening supplication scene and the parodos and odes of the Theban elders, in Jebb's translation"
+      "locator": "opening supplication scene and the parodos and odes of the Theban elders, in the modernised Jebb text on Perseus"
      },
      {
       "sourceId": "wiles-greek-theatre-performance",
       "locator": "chapters on theatron, orchestra, skene and sightlines"
+     },
+     {
+      "sourceId": "rhodes-nothing-democracy",
+      "locator": "'Nothing to do with democracy: Athenian drama and the polis', Journal of Hellenic Studies 123 (2003), pp. 104-119"
      }
     ]
    }

@@ -1566,7 +1566,7 @@
    "entry": {
     "invitation": "Poststructuralism keeps structuralism's systems but shows their oppositions reversing and meaning slipping inside the text itself.",
     "whyItMatters": "Deconstruction changed how critics read philosophy, law, and literature, by showing texts depend on hierarchies they also undermine. Its claims remain disputed, which is part of what students must learn to assess.",
-    "shortAnswer": "Structuralism described systems of opposed terms: speech over writing, nature over culture, inside over outside. Jacques Derrida argued that such binaries are hierarchies, and that texts themselves supply material to reverse them. In his reading of Rousseau, writing, supposedly a mere supplement to speech, turns out to be necessary to speech from the start. Meaning is therefore deferred along a chain of signs, a movement Derrida called différance, combining differing and deferring. Deconstruction is not demolition or free play without rules: it is a close reading that follows a text's own logic until its governing opposition becomes unstable. Critics reply from two directions: John Searle objected that Derrida brackets intention and reference, and Terry Eagleton that deconstruction neglects material history. Both the method and the objection need testing on a passage.",
+    "shortAnswer": "Structuralism described systems of opposed terms: speech over writing, nature over culture, inside over outside. Jacques Derrida argued that such binaries are hierarchies, and that texts themselves supply material to reverse them. In his reading of Rousseau, writing, supposedly a mere supplement to speech, turns out to be necessary to speech from the start; in “Plato's Pharmacy” he reads Plato's Phaedrus the same way, through writing as pharmakon, remedy and poison at once. Meaning is therefore deferred along a chain of signs, a movement Derrida called différance, combining differing and deferring. Deconstruction is not demolition or free play without rules: it is a close reading that follows a text's own logic until its governing opposition becomes unstable. Critics reply from two directions: John Searle objected that Derrida brackets intention and reference, and Terry Eagleton that deconstruction neglects material history. Both the method and the objection need testing on a passage.",
     "canSay": [
      "Deconstruction shows a text's binary hierarchy reversing on its own evidence.",
      "Différance joins differing from other signs with deferring of meaning.",
@@ -1579,12 +1579,12 @@
     "sixtySeconds": "Derrida shows texts relying on opposed terms, speech over writing, that their own arguments reverse. Meaning is deferred along chains of signs rather than present in one term. Searle asks whether this leaves any reading more defensible than another."
    },
    "primary": {
-    "work": "Jacques Derrida, “Structure, Sign and Play in the Discourse of the Human Sciences” (1966, trans. Alan Bass, in copyright, assigned not reproduced); Plato, Phaedrus closing pages on writing (trans. Benjamin Jowett, public domain) as test text",
-    "edition": "Derrida trans. Alan Bass, in Writing and Difference (University of Chicago Press), assigned; Plato trans. Benjamin Jowett, openly available",
-    "translator": "Alan Bass (Derrida); Benjamin Jowett (Plato)",
+    "work": "Jacques Derrida, “Structure, Sign and Play in the Discourse of the Human Sciences” (1966, trans. Alan Bass, in copyright, assigned not reproduced); Plato, Phaedrus closing pages on writing (trans. Benjamin Jowett, public domain) as test text; Jacques Derrida, “Plato's Pharmacy”, in Dissemination (trans. Barbara Johnson, in copyright, assigned not reproduced)",
+    "edition": "Derrida trans. Alan Bass, in Writing and Difference (University of Chicago Press), assigned; Plato trans. Benjamin Jowett, openly available; Derrida's Dissemination trans. Barbara Johnson (University of Chicago Press), assigned",
+    "translator": "Alan Bass (Derrida); Benjamin Jowett (Plato); Barbara Johnson (Dissemination)",
     "rights": "in-copyright-brief-quote",
     "excerpt": null,
-    "readingNote": "No excerpt is reproduced: Bass's Derrida translation is in copyright. Read Derrida’s “Structure, Sign and Play” in Alan Bass’s translation through a library, and the Phaedrus closing pages on writing openly through Project Gutenberg, then perform the steps in the close reading."
+    "readingNote": "No excerpt is reproduced: Bass's Derrida translation is in copyright. Read Derrida’s “Structure, Sign and Play” in Alan Bass’s translation through a library, and the Phaedrus closing pages on writing openly through Project Gutenberg, and Derrida's “Plato's Pharmacy” in Barbara Johnson's translation through a library, then perform the steps in the close reading."
    },
    "sections": [
     {
@@ -1610,11 +1610,15 @@
        ]
       },
       {
-       "text": "In the United States, critics such as Paul de Man, Barbara Johnson, and J. Hillis Miller adapted deconstruction to literary texts, while philosophers disputed its rigour and consequences.",
+       "text": "In the United States, critics such as Paul de Man, Barbara Johnson, and J. Hillis Miller adapted deconstruction to literary texts, while philosophers disputed its rigour and consequences. Tom Cohen's edited Jacques Derrida and the Humanities: A Critical Reader (2001) later gathered assessments of deconstruction across law, literature, gender, and politics.",
        "sourceRefs": [
         {
          "sourceId": "culler-on-deconstruction",
          "locator": "ch. 3, “Deconstructive Criticism”"
+        },
+        {
+         "sourceId": "cohen-derrida-humanities",
+         "locator": "Introduction"
         }
        ]
       }
@@ -1625,15 +1629,15 @@
      "title": "Close reading",
      "bullets": [
       {
-       "text": "Step one: find the governing opposition, for example Plato's living speech against dead writing in the Phaedrus, and note which term is privileged and why.",
+       "text": "Step one: find the governing opposition, for example Plato's living speech against dead writing in the Phaedrus — the opposition Derrida reads in “Plato's Pharmacy” — and note which term is privileged and why.",
        "sourceRefs": [
         {
          "sourceId": "plato-phaedrus",
          "locator": "274b–278e"
         },
         {
-         "sourceId": "derrida-structure-sign-play",
-         "locator": "“Structure, Sign and Play in the Discourse of the Human Sciences”"
+         "sourceId": "derrida-platos-pharmacy",
+         "locator": "“Plato's Pharmacy”, in Dissemination"
         }
        ]
       },
@@ -1643,6 +1647,10 @@
         {
          "sourceId": "plato-phaedrus",
          "locator": "274b–278e"
+        },
+        {
+         "sourceId": "derrida-platos-pharmacy",
+         "locator": "“Plato's Pharmacy”, in Dissemination"
         }
        ]
       },
@@ -1656,6 +1664,10 @@
         {
          "sourceId": "culler-on-deconstruction",
          "locator": "ch. 2, “Deconstruction” §1, “Writing and Logocentrism”"
+        },
+        {
+         "sourceId": "derrida-platos-pharmacy",
+         "locator": "“Plato's Pharmacy”, in Dissemination"
         }
        ]
       }
@@ -1671,6 +1683,10 @@
         {
          "sourceId": "culler-on-deconstruction",
          "locator": "ch. 2, “Deconstruction” §1, “Writing and Logocentrism”"
+        },
+        {
+         "sourceId": "derrida-platos-pharmacy",
+         "locator": "“Plato's Pharmacy” (pharmakon), in Dissemination"
         }
        ]
       },
@@ -1708,17 +1724,25 @@
        ]
       },
       {
-       "text": "Johnson's The Critical Difference applies deconstructive reading to literary and critical texts, showing critics reproducing the blindnesses they diagnose.",
+       "text": "Johnson's The Critical Difference applies deconstructive reading to literary and critical texts, showing critics reproducing the blindnesses they diagnose; in “Gender Theory and the Yale School”, collected in her later A World of Difference (1987), she turns the same suspicion on deconstruction's own male-dominated Yale School.",
        "sourceRefs": [
         {
          "sourceId": "johnson-critical-difference",
-         "locator": "“The Frame of Reference: Poe, Lacan, Derrida”; “Gender Theory and the Yale School”"
+         "locator": "“The Frame of Reference: Poe, Lacan, Derrida”"
+        },
+        {
+         "sourceId": "johnson-world-difference",
+         "locator": "“Gender Theory and the Yale School”, pp. 32–41"
         }
        ]
       },
       {
        "text": "Critics object from several directions: John Searle, in his exchange with Derrida over Austin, that deconstruction brackets reference and intention too completely; Terry Eagleton, from a Marxist direction, that it neglects material history.",
        "sourceRefs": [
+        {
+         "sourceId": "culler-on-deconstruction",
+         "locator": "ch. 2, “Deconstruction” §2, “Meaning and Iterability” (Searle exchange)"
+        },
         {
          "sourceId": "culler-on-deconstruction",
          "locator": "ch. 2, “Deconstruction” §4, “Institutions and Inversions”"
@@ -1732,11 +1756,15 @@
      "title": "Limits and open questions",
      "bullets": [
       {
-       "text": "The method notices internal instability superbly; it is comparatively blind to institutions, economics, and the stakes of a reading outside the text — the module's limit statement, not Johnson's claim.",
+       "text": "The method notices internal instability superbly; it can be comparatively blind to institutions, economics, and unequal stakes of a reading outside the text — a limit Johnson herself pressed from another direction in “Gender Theory and the Yale School” (in A World of Difference, 1987), where she called the Yale School a male school.",
        "sourceRefs": [
         {
-         "sourceId": "johnson-critical-difference",
-         "locator": "“Gender Theory and the Yale School”"
+         "sourceId": "johnson-world-difference",
+         "locator": "“Gender Theory and the Yale School”, pp. 32–41"
+        },
+        {
+         "sourceId": "culler-on-deconstruction",
+         "locator": "ch. 2, “Deconstruction” §4, “Institutions and Inversions”"
         }
        ]
       },
@@ -1804,8 +1832,8 @@
      "kind": "academic-book"
     },
     {
-     "id": "cambridge-companion-derrida",
-     "title": "The Cambridge Companion to Derrida",
+     "id": "cohen-derrida-humanities",
+     "title": "Jacques Derrida and the Humanities: A Critical Reader",
      "author": "Tom Cohen, ed.",
      "publisher": "Cambridge University Press",
      "kind": "academic-book"
@@ -1822,6 +1850,27 @@
      "title": "Phaedrus",
      "author": "Plato, trans. Benjamin Jowett",
      "publisher": "Project Gutenberg (open)",
+     "kind": "primary-text"
+    },
+    {
+     "id": "johnson-world-difference",
+     "title": "A World of Difference",
+     "author": "Barbara Johnson",
+     "publisher": "Johns Hopkins University Press",
+     "kind": "academic-book"
+    },
+    {
+     "id": "derrida-platos-pharmacy",
+     "title": "“Plato's Pharmacy”, in Dissemination, trans. Barbara Johnson",
+     "author": "Jacques Derrida, trans. Barbara Johnson",
+     "publisher": "University of Chicago Press",
+     "kind": "primary-text"
+    },
+    {
+     "id": "derrida-margins-differance",
+     "title": "“Différance”, in Margins of Philosophy, trans. Alan Bass",
+     "author": "Jacques Derrida, trans. Alan Bass",
+     "publisher": "University of Chicago Press",
      "kind": "primary-text"
     }
    ],
@@ -1843,8 +1892,8 @@
      "back": "Derrida's term joining differing between signs and deferring of final meaning.",
      "sourceRefs": [
       {
-       "sourceId": "cambridge-companion-derrida",
-       "locator": "Introduction (différance: differing and deferring)"
+       "sourceId": "derrida-margins-differance",
+       "locator": "“Différance” (differing and deferring)"
       }
      ]
     },
@@ -1884,11 +1933,15 @@
     {
      "id": "LT4-C6",
      "front": "Name a deconstructive blind spot.",
-     "back": "Institutions, economics, and unequal stakes of readings for different readers.",
+     "back": "Institutions, economics, gender, and unequal stakes of readings for different readers.",
      "sourceRefs": [
       {
-       "sourceId": "johnson-critical-difference",
-       "locator": "Introduction; “The Frame of Reference: Poe, Lacan, Derrida”"
+       "sourceId": "culler-on-deconstruction",
+       "locator": "ch. 2, “Deconstruction” §4, “Institutions and Inversions”"
+      },
+      {
+       "sourceId": "johnson-world-difference",
+       "locator": "“Gender Theory and the Yale School”, pp. 32–41"
       }
      ]
     }
@@ -1914,19 +1967,19 @@
     },
     {
      "id": "LT4-Q2",
-     "question": "Différance combines which two ideas?",
+     "question": "Différance combines which two movements?",
      "options": [
-      "Differing from other signs",
-      "Deferring meaning to authors",
-      "Differing and deferring",
-      "Defining each term once for all"
+      "Differing from other signs and deferring to the author",
+      "Differing in spelling and deferring to etymology alone",
+      "Differing between signs and deferring final meaning",
+      "Differing by genre and deferring to period conventions"
      ],
      "correct": 2,
      "explanation": "Meaning differs between signs and is deferred along the chain.",
      "sourceRefs": [
       {
-       "sourceId": "cambridge-companion-derrida",
-       "locator": "Introduction (différance: differing and deferring)"
+       "sourceId": "derrida-margins-differance",
+       "locator": "“Différance” (differing and deferring)"
       }
      ]
     },
@@ -1980,6 +2033,10 @@
      "sourceRefs": [
       {
        "sourceId": "culler-on-deconstruction",
+       "locator": "ch. 2, “Deconstruction” §2, “Meaning and Iterability” (Searle exchange)"
+      },
+      {
+       "sourceId": "culler-on-deconstruction",
        "locator": "ch. 2, “Deconstruction” §4, “Institutions and Inversions”"
       }
      ]
@@ -2006,7 +2063,7 @@
    "practice": {
     "id": "LT4-P1",
     "title": "Deconstruct a short passage",
-    "prompt": "Take Plato’s Phaedrus closing pages on writing, in Jowett’s translation. Identify its governing opposition, gather the text's own counter-evidence, and show the hierarchy reversing. Conclude by stating what your reading does not decide.",
+    "prompt": "Take Plato’s Phaedrus closing pages on writing, in Jowett’s translation — the opposition Derrida examines in “Plato's Pharmacy”. Identify its governing opposition, gather the text's own counter-evidence, and show the hierarchy reversing. Conclude by stating what your reading does not decide.",
     "answerSections": [
      {
       "id": "claim",
@@ -2045,8 +2102,8 @@
      }
     ],
     "modelAnswer": {
-     "claim": "Plato's Phaedrus privileges living speech over dead writing, yet the text itself undermines the hierarchy: the critique of writing survives only because it is written, and Socrates' spoken argument is staged inside a written dialogue.",
-     "evidence": "Governing opposition: speech as living and self-defending — a logos that can answer questions — against writing as orphaned marks that repeat the same thing to every reader (275d–276a). Counter-evidence: Socrates recounts the Theuth myth as a tale heard from others (274c–275b), and Phaedrus teases him for inventing Egyptian stories, and the dialogue's own written form preserves and transmits the attack on writing. The subordinate term proves to be a condition of the privileged one.",
+     "claim": "Following Derrida's “Plato's Pharmacy” reading, Plato's Phaedrus privileges living speech over dead writing, yet the text itself undermines the hierarchy: the critique of writing survives only because it is written, and Socrates' spoken argument is staged inside a written dialogue.",
+     "evidence": "Governing opposition: speech as living and self-defending — a logos that can answer questions — against writing as orphaned marks that repeat the same thing to every reader (275d–276a). Counter-evidence: Socrates recounts the Theuth myth as a tale heard from others (274c–275b), and Phaedrus teases him for inventing Egyptian stories, and the dialogue's own written form preserves and transmits the attack on writing. The subordinate term proves to be a condition of the privileged one: Derrida's pharmakon, writing as remedy and poison at once, names that double status.",
      "counter": "A defender of Plato replies that the dialogue form, question and answer, imitates living speech and so escapes the critique. That narrows the reversal but does not remove it: imitation of speech still depends on writing to reach any reader. The reading does not decide whether writing is therefore good, only that the hierarchy is unstable."
     },
     "sourceRefs": [
@@ -2055,8 +2112,8 @@
       "locator": "274b–278e"
      },
      {
-      "sourceId": "derrida-structure-sign-play",
-      "locator": "“Structure, Sign and Play in the Discourse of the Human Sciences”"
+      "sourceId": "derrida-platos-pharmacy",
+      "locator": "“Plato's Pharmacy”, in Dissemination"
      }
     ]
    }

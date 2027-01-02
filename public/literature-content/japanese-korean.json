@@ -4997,11 +4997,11 @@
    "entry": {
     "invitation": "Read the white space between panels: time, fear, and memory happen there as much as in any drawing.",
     "whyItMatters": "Manga is a major modern narrative art with its own grammar. Tezuka, Mizuki, and Tatsumi show how panels, serials, and page design carry history and selfhood.",
-    "shortAnswer": "Manga are Japanese comics, usually serialised in magazines and collected in volumes called tankobon. Their grammar includes panels, the framed units of image; gutters, the spaces between panels where readers infer time and action; speech balloons; sound-effect lettering; and page turns planned for surprise. Tezuka Osamu, often called the god of manga, built cinematic panel flow in works such as Buddha, Phoenix, and Message to Adolf, joining history, science fiction, and moral questioning. Mizuki Shigeru's Showa mixes memoir, history, and yokai, spirit beings, to narrate war and postwar Japan. Tatsumi Yoshihiro's gekiga, dramatic pictures for adult readers, and his memoir A Drifting Life claim seriousness against children's comics. Korean manhwa and webtoons adapt the grammar to vertical scrolling on phones. Literature here is a question of form and reading, not prestige alone.",
+    "shortAnswer": "Manga are Japanese comics, usually serialised in magazines and collected in volumes called tankobon. Their grammar includes panels, the framed units of image; gutters, the spaces between panels where readers infer time and action; speech balloons; sound-effect lettering; and page turns planned for surprise. Tezuka Osamu, often called the god of manga, built cinematic panel flow in works such as Buddha, Phoenix, and Message to Adolf, joining history, science fiction, and moral questioning. Mizuki Shigeru's Showa mixes memoir, history, and yokai, spirit beings, to narrate war and postwar Japan. Tatsumi Yoshihiro's gekiga, dramatic pictures for adult readers, and his memoir A Drifting Life claim seriousness against children's comics. Korean manhwa include print comics such as Kim Dong-hwa's The Color of Earth; Korean webtoons, a distinct born-digital form, adapt the grammar to vertical scrolling on phones. Literature here is a question of form and reading, not prestige alone.",
     "canSay": [
      "Panels and gutters make readers infer time and action.",
      "Tezuka, Mizuki, and Tatsumi use manga for history, war, and memoir.",
-     "Webtoons adapt panel grammar to vertical phone scrolling."
+     "Print manhwa and born-digital webtoons are distinct forms; webtoons scroll vertically."
     ],
     "shouldNotClaim": [
      "Do not treat manga as prose with illustrations added afterward.",
@@ -5114,8 +5114,8 @@
        "text": "Webtoon vertical scroll replaces the page turn with controlled descent and reveal on a phone screen.",
        "sourceRefs": [
         {
-         "sourceId": "berndt-crossroads",
-         "locator": "introduction: manga across media and cultures (webtoon form is described from the assigned examples, not from a Berndt chapter)"
+         "sourceId": "jin-webtoon",
+         "locator": "ch. 3, 'Webtoon's Digital Sphere: Snack Culture and Binge-Reading', on vertically oriented layouts and smartphone reading"
         }
        ]
       }
@@ -5135,7 +5135,7 @@
        ]
       },
       {
-       "text": "Jaqueline Berndt and contributors study manga across media and borders, resisting single national explanations.",
+       "text": "Jaqueline Berndt, Bettina Kümmerling-Meibauer, and contributors study manga across media and borders, resisting single national explanations.",
        "sourceRefs": [
         {
          "sourceId": "berndt-crossroads",
@@ -5220,8 +5220,15 @@
     {
      "id": "berndt-crossroads",
      "title": "Manga's Cultural Crossroads",
-     "author": "Jaqueline Berndt (editor)",
-     "publisher": "Routledge, 2010",
+     "author": "Jaqueline Berndt and Bettina Kümmerling-Meibauer (editors)",
+     "publisher": "Routledge, 2013",
+     "kind": "academic-book"
+    },
+    {
+     "id": "jin-webtoon",
+     "title": "Understanding Korean Webtoon Culture: Transmedia Storytelling, Digital Platforms, and Genres",
+     "author": "Dal Yong Jin",
+     "publisher": "Harvard University Press, 2023",
      "kind": "academic-book"
     },
     {
@@ -5308,8 +5315,8 @@
      "back": "Vertical scrolling replaces page turns with controlled descent and reveal.",
      "sourceRefs": [
       {
-       "sourceId": "berndt-crossroads",
-       "locator": "introduction: manga across media and cultures (webtoon form is described from the assigned examples, not from a Berndt chapter)"
+       "sourceId": "jin-webtoon",
+       "locator": "ch. 3, 'Webtoon's Digital Sphere: Snack Culture and Binge-Reading', on vertically oriented layouts and smartphone reading"
       }
      ]
     }
@@ -5319,10 +5326,10 @@
      "id": "JK11-Q1",
      "question": "The gutter in manga does what?",
      "options": [
-      "Counts syllables in a short poem",
+      "Separates dialogue from narration in every panel",
       "Lets readers infer time and motion between panels",
-      "Lists court ranks and offices",
-      "Translates classical Chinese prose"
+      "Marks chapter endings in magazine serialisation",
+      "Shows the order in which speech balloons are read"
      ],
      "correct": 1,
      "explanation": "Meaning is built between panels as well as inside them.",
@@ -5337,10 +5344,10 @@
      "id": "JK11-Q2",
      "question": "Tankobon are what?",
      "options": [
-      "Season words in Basho's hokku",
+      "Magazine issues containing many different series",
       "Collected volumes of chapters",
-      "Bunraku puppets operated by three people",
-      "Testaments left by older men"
+      "Rental-library editions lent by the day",
+      "Author's afterwords printed at a volume's end"
      ],
      "correct": 1,
      "explanation": "Serial magazine chapters are collected as tankobon.",
@@ -5355,10 +5362,10 @@
      "id": "JK11-Q3",
      "question": "Mizuki's Showa mixes memoir with what?",
      "options": [
-      "Heian lists and judgements of taste",
-      "Sijo, pansori, and hangul reform",
+      "Superhero adventure and school comedy",
+      "Detective cases and courtroom trials",
       "War history and yokai beings",
-      "Merchant catalogues and price lists"
+      "Folk-tale retellings without historical narration"
      ],
      "correct": 2,
      "explanation": "Cute self-drawing beside horror creates its ethical tension.",
@@ -5373,10 +5380,10 @@
      "id": "JK11-Q4",
      "question": "Gekiga is associated with whom?",
      "options": [
-      "Basho travelling the narrow road",
-      "Murasaki Shikibu at the Heian court",
+      "Tezuka Osamu, for children's adventure manga",
+      "Mizuki Shigeru, for yokai memoir",
       "Tatsumi Yoshihiro, for adults",
-      "Yi Sang writing in colonial Seoul"
+      "Kim Dong-hwa, for Korean print manhwa"
      ],
      "correct": 2,
      "explanation": "Tatsumi claimed dramatic seriousness for adult manga.",
@@ -5391,9 +5398,9 @@
      "id": "JK11-Q5",
      "question": "Drawn sound effects matter because what?",
      "options": [
-      "They stand in for speech in silent panels",
-      "They translate hanmun into hangul",
-      "They remove the need for gutters",
+      "They replace speech balloons in dialogue scenes",
+      "They are added only by translators, never drawn by artists",
+      "They make panel order unnecessary for readers",
       "Noise gains shape and size"
      ],
      "correct": 3,
@@ -5409,17 +5416,17 @@
      "id": "JK11-Q6",
      "question": "Webtoons chiefly adapt reading to what?",
      "options": [
-      "Biwa recitation for seated listeners",
-      "Exchanged poems behind court screens",
+      "Two-page spreads read right to left",
+      "Magazine instalments collected as tankobon",
       "Vertical scrolling on phone screens",
-      "Masked dance on a pine stage"
+      "Rental-library lending by the day"
      ],
      "correct": 2,
      "explanation": "Scroll timing replaces the printed page turn.",
      "sourceRefs": [
       {
-       "sourceId": "berndt-crossroads",
-       "locator": "introduction: manga across media and cultures (webtoon form is described from the assigned examples, not from a Berndt chapter)"
+       "sourceId": "jin-webtoon",
+       "locator": "ch. 3, 'Webtoon's Digital Sphere: Snack Culture and Binge-Reading', on vertically oriented layouts and smartphone reading"
       }
      ]
     }
@@ -5427,7 +5434,7 @@
    "practice": {
     "id": "JK11-P1",
     "title": "Read the gutter",
-    "prompt": "Choose one assigned manga or manhwa sequence, naming the work, volume, and pages. Analyse panel size, gutter inference, lettering, and page turn or scroll to argue what prose paraphrase would lose.",
+    "prompt": "Choose one assigned manga or manhwa sequence, naming the work, edition, and translator. Analyse panel size, gutter inference, lettering, and page turn or scroll to argue what prose paraphrase would lose.",
     "answerSections": [
      {
       "id": "claim",
@@ -5467,7 +5474,7 @@
     ],
     "modelAnswer": {
      "claim": "In Mizuki Shigeru's Showa, in Zack Davisson's translation, memoir and national history are set panel against panel: the child Shigeru's drawn, yokai-haunted world keeps colliding with documented war and postwar Japan, so private memory never stays private.",
-     "evidence": "Small, dense panels slow the eye through village and barracks scenes, drawn sound effects give noise shape, and the gutter makes the reader supply motion and elapsed time between the boy's experience and the historical record Davisson's lettering must carry.",
+     "evidence": "Small, dense panels slow the eye through village and barracks scenes, drawn sound effects give noise shape in the English edition's lettering, and the gutter makes the reader supply motion and elapsed time between the boy's experience and the documented historical record.",
      "counter": "Paraphrase keeps the events but loses timing, scale, tone shifts, and inference, which are the argument."
     },
     "sourceRefs": [

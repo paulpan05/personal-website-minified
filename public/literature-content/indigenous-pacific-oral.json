@@ -16,9 +16,9 @@
    "entry": {
     "invitation": "Before analysing a story, ask whose it is, who shared it, and whether it was meant for you.",
     "whyItMatters": "Colonial collecting often took texts without consent and described living peoples as vanishing. Reading well therefore starts with sovereignty, not only with style. These obligations change what counts as evidence and what a reader may repeat.",
-    "shortAnswer": "Indigenous literatures belong first to specific peoples, languages, and places, not to a single general tradition. Some material is public and published for wide reading; other knowledge is restricted by family, clan, ceremony, season, or community protocol, and a reader has no right to demand or reproduce it. Colonial collectors, missionaries, officials, and anthropologists often transcribed oral works without meaningful consent, renamed peoples, and presented living cultures as disappearing relics to be rescued. Linda Tuhiwai Smith, a Māori scholar, argues that research must answer to Indigenous priorities and self-determination. Gerald Vizenor, an Anishinaabe writer, uses survivance to name active Native presence and resistance, not mere survival. Close reading still matters, but it must name the nation, teller, collector, translator, and edition, and it must stop where custodians have not made material public.",
+    "shortAnswer": "Indigenous literatures belong first to specific peoples, languages, and places, not to a single general tradition. Some material is public and published for wide reading; other knowledge is restricted by family, clan, ceremony, season, or community protocol, and a reader has no right to demand or reproduce it. Colonial collectors, missionaries, officials, and anthropologists often transcribed oral works without meaningful consent, renamed peoples, and presented living cultures as disappearing relics to be rescued. Linda Tuhiwai Smith, a Māori scholar, argues that research must answer to Indigenous priorities and self-determination. Gerald Vizenor, an Anishinaabe writer, uses survivance to name active Native presence and resistance, not mere survival. Close reading still matters, but it must name the nation, narrator or source, transcriber, collector, translators, and edition, and it must stop where custodians have not made material public. Critics disagree over mediation itself: Robert Allen Warrior stresses Indigenous intellectual sovereignty, while Arnold Krupat's account of collaboratively produced Native autobiography as bicultural composite composition has been challenged for understating Indigenous intellectual continuity.",
     "canSay": [
-     "Name the specific nation, language, teller, and edition before generalising.",
+     "Name the specific nation, language, narrator or source, transcriber, translators, and edition before generalising.",
      "Survivance means active presence and resistance, not passive endurance.",
      "Restricted knowledge is described at most in general terms, never reproduced for curiosity."
     ],
@@ -26,7 +26,7 @@
      "That a published transcription proves consent or gives unlimited rights to reuse it.",
      "That all Indigenous peoples share one worldview, spirituality, or literary form."
     ],
-    "sixtySeconds": "Start with sovereignty: whose text is this, and on what terms was it shared? Name the nation, language, teller, collector, and translator, and respect restrictions. Then read form closely, looking for living presence and resistance rather than a vanishing past."
+    "sixtySeconds": "Start with sovereignty: whose text is this, and on what terms was it shared? Name the nation, language, narrator or source, transcriber, collector, and translators, and respect restrictions. Then read form closely, looking for living presence and resistance rather than a vanishing past."
    },
    "primary": {
     "work": "Gerald Vizenor, Manifest Manners; Linda Tuhiwai Smith, Decolonizing Methodologies; United Nations Declaration on the Rights of Indigenous Peoples, articles 11, 13, and 31",
@@ -159,11 +159,15 @@
        ]
       },
       {
-       "text": "Robert Allen Warrior recovers Native intellectual traditions and argues for reading Native writers in conversation with their own peoples' debates, not only with a Euro-American canon.",
+       "text": "Robert Allen Warrior recovers Native intellectual traditions and argues for reading Native writers in conversation with their own peoples' debates, not only with a Euro-American canon. Arnold Krupat offers a rival emphasis: he treats collaboratively produced Native autobiography as bicultural composite composition with no prior model in tribal collective practice, a claim later Indigenous critics dispute for understating Indigenous continuity; the disagreement is over how mediation shapes authorship, not whether provenance matters.",
        "sourceRefs": [
         {
          "sourceId": "warrior-tribal-secrets",
          "locator": "Introduction, on American Indian intellectual traditions"
+        },
+        {
+         "sourceId": "krupat-for-those-who-come-after",
+         "locator": "chs. 1-2, on composite composition and bicultural production"
         }
        ]
       }
@@ -269,9 +273,16 @@
     {
      "id": "radin-trickster",
      "title": "The Trickster: A Study in American Indian Mythology",
-     "author": "Paul Radin, ed. and trans.",
+     "author": "Paul Radin, ed.; interlinear translation by John Baptiste and Oliver LaMere",
      "publisher": "Philosophical Library",
      "kind": "primary-text"
+    },
+    {
+     "id": "krupat-for-those-who-come-after",
+     "title": "For Those Who Come After: A Study of Native American Autobiography",
+     "author": "Arnold Krupat",
+     "publisher": "University of California Press",
+     "kind": "academic-book"
     }
    ],
    "cards": [
@@ -310,12 +321,16 @@
     },
     {
      "id": "IN1-C4",
-     "front": "Why name collector and translator?",
-     "back": "Because transcription and translation shape wording, genre, and audience; mediation is evidence, not a transparent window.",
+     "front": "Why name narrator, transcriber, collector and translators?",
+     "back": "Because each step — an older narrator, a transcriber such as Sam Blowsnake, interlinear translators such as John Baptiste and Oliver LaMere, and an editor such as Paul Radin — shapes wording, genre, and audience; mediation is evidence, not a transparent window.",
      "sourceRefs": [
       {
-       "sourceId": "warrior-tribal-secrets",
-       "locator": "Introduction, on American Indian intellectual traditions"
+       "sourceId": "smith-decolonizing",
+       "locator": "ch. 3, “Colonizing Knowledges”"
+      },
+      {
+       "sourceId": "radin-trickster",
+       "locator": "Introduction, on the older Ho-Chunk narrator, Blowsnake’s transcription, and the Baptiste and LaMere interlinear translation"
       }
      ]
     },
@@ -447,7 +462,7 @@
      "sourceRefs": [
       {
        "sourceId": "smith-decolonizing",
-       "locator": "ch. 4, “Research Adventures on Indigenous Lands”"
+       "locator": "ch. 7, “Articulating an Indigenous Research Agenda”"
       }
      ]
     }
@@ -455,7 +470,7 @@
    "practice": {
     "id": "IN1-P1",
     "title": "Audit a collected text",
-    "prompt": "Choose one collected oral narrative named in this section — for example the Ho-Chunk trickster cycle told and written down by Sam Blowsnake and published by Paul Radin. Audit its provenance and propose how it should be taught, naming what must not be reproduced.",
+    "prompt": "Choose one collected oral narrative named in this section — for example the Ho-Chunk trickster cycle Radin reports Sam Blowsnake obtained from an older Ho-Chunk man and wrote down in the Ho-Chunk syllabary, with interlinear translation by John Baptiste and Oliver LaMere, published by Paul Radin. Audit its provenance and propose how it should be taught, naming what must not be reproduced.",
     "answerSections": [
      {
       "id": "claim",
@@ -478,7 +493,7 @@
       "section": "claim",
       "criterion": "Claim is specific, scoped to named peoples and texts, and answers the prompt",
       "points": 4,
-      "guidance": "Reward precision about nation, language, collector, and edition; penalise umbrella generalisation."
+      "guidance": "Reward precision about nation, language, narrator or source, transcriber, translators, collector, and edition; penalise umbrella generalisation."
      },
      {
       "section": "evidence",
@@ -495,7 +510,7 @@
     ],
     "modelAnswer": {
      "claim": "The narrative should be taught as a mediated public text of a named nation, not as an anonymous tale, and any restricted context should remain undescribed beyond public custodial statements.",
-     "evidence": "In the Ho-Chunk trickster cycle as Paul Radin published it, the teller Sam Blowsnake, who wrote the cycle down in the Ho-Chunk syllabary, and Radin as collector, translator, and editor are named, and the cycle’s episodic recurrence is a formal feature that survives that mediation; consent for classroom reuse beyond the published edition is not documented in the edition and must be stated as unknown.",
+     "evidence": "In the Ho-Chunk trickster cycle as Paul Radin published it, Radin reports that Sam Blowsnake obtained the cycle from an older Ho-Chunk man and wrote it down in the Ho-Chunk syllabary; John Baptiste and Oliver LaMere made the underlying interlinear translation, and Radin collected and edited the published text, so every named mediator — older narrator, Blowsnake as transcriber, Baptiste and LaMere as translators, Radin as editor — must be credited, and the cycle’s episodic recurrence is a formal feature that survives that mediation; consent for classroom reuse beyond the published edition is not documented in the edition and must be stated as unknown.",
      "counter": "A rival view says print publication resolved the ethics; that view fails where consent records are absent and custodians still govern use, though it rightly notes that public editions can support language revitalisation when communities control them."
     },
     "sourceRefs": [
@@ -505,7 +520,7 @@
      },
      {
       "sourceId": "radin-trickster",
-      "locator": "Introduction, on Sam Blowsnake’s manuscript; Part I, the Ho-Chunk trickster cycle"
+      "locator": "Introduction, on the older Ho-Chunk narrator, Sam Blowsnake’s syllabic transcription, and the Baptiste and LaMere interlinear translation; Part I, the Ho-Chunk trickster cycle"
      }
     ]
    }
