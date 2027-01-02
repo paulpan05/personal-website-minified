@@ -3109,7 +3109,7 @@ export const ART_UNIT_INDEX: ArtUnitMeta[] = [
 /** Content pin for public/art-content/*.json (see content-store.ts). */
 export const ART_CONTENT_PIN: ContentPin = {
  "surface": "art",
- "version": "7ef8381663be17fd",
+ "version": "4eaad8eb22095b94",
  "counts": {
   "sections": 13,
   "units": 184,
@@ -3118,68 +3118,68 @@ export const ART_CONTENT_PIN: ContentPin = {
  },
  "sections": {
   "section-01": {
-   "sha256": "dac4716212f1d329eded3900988fb3e7eb672d78854db151d3c75f470b3c63b6",
-   "bytes": 740351,
+   "sha256": "21ee296ac13a0ba868e95a2730b54efa6c7e0323c652d30e55690d09180e8570",
+   "bytes": 740538,
    "units": 12
   },
   "section-02": {
-   "sha256": "a846daa844a68b914e4f693701348827c8533d2b5e9f25148154ad7c3fb22f18",
-   "bytes": 839670,
+   "sha256": "694b396fb8a8c59728ca8ebb83ac5f7d7093738b3a1da1eaf7dd2bfe708f4bc8",
+   "bytes": 839812,
    "units": 12
   },
   "section-03": {
-   "sha256": "e4ef87ea764614344f1f155379628687ca3b2b9b8bda14af937ceeab3871f7f3",
-   "bytes": 1054299,
+   "sha256": "009a257cb49bd986ec4e98ec35a33d9fcf5b7321eaba4d5b0a9989e41da79bca",
+   "bytes": 1050360,
    "units": 16
   },
   "section-04": {
-   "sha256": "f2d59913bbf8617f9614aada61ae5b589b10d8b1fda03f2696851e74b2530eb8",
-   "bytes": 1113289,
+   "sha256": "5873bfd41e2fb9bca55169d8fe4b2b557d4f27cbd5104298cc1bd68d187e7fb8",
+   "bytes": 1109464,
    "units": 16
   },
   "section-05": {
-   "sha256": "b83276b54baaedbef90290012f4a8a65bfdcca74d7aa227c9c9d4af1b6316a2b",
-   "bytes": 856176,
+   "sha256": "76966ffc2fe31c7ad6eb94db48c2367c7a997736fb4790a801959c1760f8d930",
+   "bytes": 856707,
    "units": 16
   },
   "section-06": {
-   "sha256": "a6285327f8f95c13284c2e94f716893bcb1fb222e561ab618c828c01783d137d",
-   "bytes": 880896,
+   "sha256": "d14f722d3fcb497535a4ec9fcb87928c7bc9394c28f387eccb92d10f432182e7",
+   "bytes": 881536,
    "units": 16
   },
   "section-07": {
-   "sha256": "f2be6f72ad68531c228978c7badcdafcb89323eff9dbe5a2715344bbab5b843e",
-   "bytes": 883912,
+   "sha256": "49a4ac350a6e2b36dc8d5b65f0fa3e7865d890a3f7ec89ddb97114448bbe3db1",
+   "bytes": 884932,
    "units": 16
   },
   "section-08": {
-   "sha256": "0ab17da33471b7d21b7283abcad261f4e7af290f18410af81b123f7e9742d62e",
-   "bytes": 945154,
+   "sha256": "5ee6a68d02079cbd4a0c2060b6e30dd1898351157a437a2b64d9c2860207ae0d",
+   "bytes": 945259,
    "units": 14
   },
   "section-09": {
-   "sha256": "02fb475dae3314d633412473acfef115e1be4404576e998de892d039a80554cc",
-   "bytes": 868968,
+   "sha256": "d168c0a76fb45fc214b7bc2ff8042ac913325574787147924391b851a28c31fb",
+   "bytes": 867706,
    "units": 14
   },
   "section-10": {
-   "sha256": "3fe7a289ab1ccb760a54e157ff075bacffb92d5d00867214509d33cbe1495c54",
-   "bytes": 1033720,
+   "sha256": "06ad6f2cf8f70452057d44d2600102ad9cdc1f7b236bebf2931700779c6267fe",
+   "bytes": 1034110,
    "units": 16
   },
   "section-11": {
-   "sha256": "51c15cb5a2a04172e28fa2dabea5e8074be577043ddef789fe1d46e15c72c2bd",
-   "bytes": 958618,
+   "sha256": "e14c4a5ce6275269d926b0aefea25c47fa9ba59a9cfcd1371ed9ebd0a660617c",
+   "bytes": 959044,
    "units": 14
   },
   "section-12": {
-   "sha256": "7ccc1abc1abdb18c8ed17d6e568d759a4d81aa1cbc53d94f0c47256623ae7afb",
-   "bytes": 751649,
+   "sha256": "e82a0d83a3b3ae7d391868cd8d2474404e8f5b716787f48fab234eb10cf8bf04",
+   "bytes": 750645,
    "units": 12
   },
   "section-13": {
-   "sha256": "63b06f97a928dd25a53c7e3d6ee8cf6a127a3d429d5ddeb31655efaa4af56be9",
-   "bytes": 623963,
+   "sha256": "ebd59b464b83e8af167fecf1e78d4f5c4d7eae2f9690a0a2264af5efaca3b1d9",
+   "bytes": 624163,
    "units": 10
   },
   "sources": {

@@ -1,7 +1,7 @@
 'use client'
 
 import Link from 'next/link'
-import { useCallback, useEffect, useMemo, useState } from 'react'
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import type { ArtUnit, ArtUnitMeta, ArtVisual } from '@/lib/art/types'
 import type { ArtImageRecord } from '@/lib/art/images'
 import { artImageUrl } from '@/lib/art/images'

@@ -4003,7 +4003,6 @@
       "slideTitle": "Oil",
       "slideBullets": [
        "Oil builds luminosity differently from transparent media: light passes through…",
-       "Watercolor washes stain paper and are difficult to lift completely, so planning from…",
        "Oil films can yellow in darkness and become more transparent with age, revealing…"
       ],
       "sourceRefs": [
@@ -6072,6 +6071,7 @@
       "narration": "Treat additive: clay and wax as the test case here. Clay shrinks on drying and firing, so modeled dimensions must allow for shrinkage to reach intended size. Wax models for casting can be worked warm, carved cold, and joined, reproducing detail in the eventual metal. A strong answer: marble carving sequence and fracture risk; clay or wax model to lost-wax bronze with seam or core evidence and chloride corrosion risk; wood grain or join movement under humidity cycling. Clay must be fired in a kiln to become ceramic, shrinking as it dries and fires.",
       "slideTitle": "Additive: Clay and Wax",
       "slideBullets": [
+       "Additive sculpture builds form up in clay and wax, allowing for shrinkage as clay dries and fires.",
        "Clay shrinks on drying and firing, so modeled dimensions must allow for shrinkage…",
        "Wax models for casting can be worked warm, carved cold, and joined, reproducing…"
       ],
@@ -9789,6 +9789,7 @@
       "narration": "Turn now to climate: temperature and humidity. Relative humidity drives dimensional change in hygroscopic materials (wood, canvas, paper, ivory); cycling is more damaging than stable moderate levels for many objects. Incorrect humidity swells and shrinks wood, canvas, and ivory, cracking paint and splitting joins. Each agent harms different materials differently. Test yourself: Why is humidity cycling harmful? Repeated swelling or shrinking stresses wood, canvas, paint, and joins. Temperature accelerates chemical decay rates; cold storage is used for film and some photographic materials to slow deterioration. High humidity supports mold and corrosion; low humidity embrittles and shrinks organic materials. Contents: oil paintings on canvas leaning against the wall, wool tapestries folded in open cardboard boxes, silver objects in a new oak cabinet, acetate film reels on a high shelf near a warm pipe.",
       "slideTitle": "Climate: Temperature and Humidity",
       "slideBullets": [
+       "Climate control means managing temperature and relative humidity together, since cycling stresses hygroscopic materials.",
        "Relative humidity drives dimensional change in hygroscopic materials (wood, canvas, paper, ivory); cycling…",
        "Incorrect humidity swells and shrinks wood, canvas, and ivory, cracking paint and splitting…"
       ],

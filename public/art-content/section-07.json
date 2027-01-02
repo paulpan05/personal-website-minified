@@ -430,7 +430,10 @@
         "locator": "on scale in New York painting"
        }
       ],
-      "slideTitle": "Three places, three arguments: New York"
+      "slideTitle": "Three places, three arguments: New York",
+      "slideBullets": [
+       "Three places, three arguments: in New York the canvas became an arena in which the painter acts."
+      ]
      },
      {
       "beat": "3",
@@ -449,7 +452,10 @@
         "locator": "on Gutai international dialogue"
        }
       ],
-      "slideTitle": "Three places, three arguments: Paris"
+      "slideTitle": "Three places, three arguments: Paris",
+      "slideBullets": [
+       "Three places, three arguments: in Paris, Art Informel worked matter, gesture, and the unformed."
+      ]
      },
      {
       "beat": "4",
@@ -464,7 +470,10 @@
         "locator": "on distinguishing later performance"
        }
       ],
-      "slideTitle": "Three places, three arguments: Gutai"
+      "slideTitle": "Three places, three arguments: Gutai",
+      "slideBullets": [
+       "Three places, three arguments: Gutai in Tokyo made the body’s struggle with material the work."
+      ]
      },
      {
       "beat": "5",
@@ -4306,6 +4315,9 @@
         "source": "foster-2016",
         "locator": "on process practices"
        }
+      ],
+      "slideBullets": [
+       "Earth Art, Arte Povera, and Mono-ha all made work from matter that changes: soil, stone, water, felt, and lead."
       ]
      },
      {
@@ -6328,6 +6340,9 @@
         "source": "keshmirshekan-2013",
         "locator": "on Saqqakhaneh and state patronage"
        }
+      ],
+      "slideBullets": [
+       "Iran’s Saqqakhaneh artists brought devotional objects, calligraphy, and folk imagery into modern painting."
       ]
      },
      {
@@ -8491,9 +8506,9 @@
       "narration": "Turn to Southeast Asia, beginning with Indonesia. Astri Wright examines painters who negotiated imagery of soul, spirit, and mountain within modern practice and religious life. The word negotiated is useful. It suggests that modern painting did not simply replace older beliefs, and that tradition did not simply persist untouched. Painters worked between Islam, inherited forms, and the demands of modern life. A mountain in such a painting may be a landscape, and it may also carry spiritual weight; you need the local setting to judge. So resist reading every religious motif as nostalgia, and every modern technique as a sign of Western influence. Ask what the image meant to its nearest public.",
       "slideTitle": "Indonesia: soul, spirit, mountain",
       "slideBullets": [
+       "Indonesia's modern painters negotiated soul, spirit, and mountain imagery within religious life and modern practice.",
        "Wright: painters negotiate belief and modernity",
-       "Mountain imagery may carry spiritual weight",
-       "Read motifs through their local public"
+       "Mountain imagery may carry spiritual weight"
       ],
       "sourceRefs": [
        {
@@ -10205,7 +10220,10 @@
         "locator": "on script and audiences"
        }
       ],
-      "slideTitle": "Calligraphic modernism and its heirs: Etel Adnan"
+      "slideTitle": "Calligraphic modernism and its heirs: Etel Adnan",
+      "slideBullets": [
+       "Calligraphic modernism and its heirs join language and landscape, as Etel Adnan’s leporello unfolds words with color."
+      ]
      },
      {
       "beat": "4",
@@ -12569,9 +12587,9 @@
       "narration": "An installation taken down and built again raises a boundary question: is it the same work? Do not answer from a photograph alone. Compare the conditions. Has the seating moved? Is sound now bleeding in from next door? Does the new room belong to an institution with different rules? Kwon's point about place, institution, and discourse means those changes can matter even when every object returns. Record them, and say which version you actually saw.",
       "slideTitle": "Rebuilt: still the same work?",
       "slideBullets": [
+       "Rebuilt installations raise the boundary question directly: is the rebuilt work still the same work?",
        "A photograph cannot settle the question",
-       "Compare seating, sound, and institutional rules",
-       "State which installation you actually saw"
+       "Compare seating, sound, and institutional rules"
       ],
       "sourceRefs": [
        {
