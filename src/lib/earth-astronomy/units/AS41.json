@@ -297,7 +297,12 @@
    "kind": "profile",
    "spec": "Computed plot: x-axis radius 0–1 R; y-axis logarithmic gradient ∇ 0.05–1. Series: Sun-like star ∇_rad rising from ~0.15 in core to >0.4 beyond r=0.71 R, ∇_ad≈0.4 with dips to ~0.1 in ionisation zones near surface; massive star ∇_rad>0.4 inside r<0.25 R (convective core), below outside. Shade convective regions where ∇_rad>∇_ad. Schematic profiles declared, anchored at solar convection-zone base 0.713 R☉.",
    "caption": "Where the radiative gradient exceeds the adiabatic, convection takes over: envelope for Sun-like, core for massive stars. Schematic figure with illustrative values, not a measured dataset.",
-   "alt": "Schematic profile figure — Radiative versus adiabatic gradient in two stars: Where the radiative gradient exceeds the adiabatic, convection takes over: envelope for Sun-like, core for massive stars."
+   "alt": "Schematic profile figure — Radiative versus adiabatic gradient in two stars: Where the radiative gradient exceeds the adiabatic, convection takes over: envelope for Sun-like, core for massive stars.",
+   "labels": {
+    "x": "Radius (stellar radii)",
+    "y": "Temperature gradient ∇ (log scale)",
+    "series": "Radiative and adiabatic gradients for Sun-like and massive stars; convective regions shaded"
+   }
   },
   {
    "id": "d2",
@@ -305,7 +310,12 @@
    "kind": "plot",
    "spec": "Computed plot: x-axis temperature 10⁴–10⁸ K logarithmic; y-axis opacity κ in cm²/g logarithmic, at stated fixed density ρ=1 g/cm³ declared; schematic shapes only, not opacity-table values. Series: Kramers bound-free/free-free κ∝T⁻³·⁵ normalised to 1 cm²/g at 10⁶ K for shape comparison, drawn only at and above about 10⁴ K where the gas is sufficiently ionised at the stated density; below that the Kramers extrapolation fails and H⁻ and molecular opacity take over in cool layers, not plotted at this density; electron scattering flat at κ≈0.34 cm²/g for solar composition; schematic iron opacity bump near 2×10⁵ K. Total as upper envelope.",
    "caption": "Scattering floors the opacity in hot interiors; Kramers processes and metal bumps dominate cooler interior layers, until H⁻ takes over near cool surfaces. Schematic figure with illustrative values, not a measured dataset.",
-   "alt": "Schematic plot figure — Opacity regimes versus temperature: Scattering floors the opacity in hot interiors; Kramers processes and metal bumps dominate cooler interior layers, until H⁻ takes over near cool surfaces."
+   "alt": "Schematic plot figure — Opacity regimes versus temperature: Scattering floors the opacity in hot interiors; Kramers processes and metal bumps dominate cooler interior layers, until H⁻ takes over near cool surfaces.",
+   "labels": {
+    "x": "Temperature (K, log scale)",
+    "y": "Opacity κ (cm²/g, log scale)",
+    "series": "Kramers opacity, electron scattering floor and iron opacity bump"
+   }
   }
  ],
  "practice": {

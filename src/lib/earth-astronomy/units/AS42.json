@@ -297,7 +297,12 @@
    "kind": "plot",
    "spec": "Computed plot: x-axis mass 0.1–60 M☉ logarithmic; y-axis lifetime 10⁶–10¹² yr logarithmic. Series: t=10 Gyr (M/M☉)⁻²·⁵ reference line; flattening variant above 20 M☉ through anchor points (20 M☉, 5 Myr) and (60 M☉, 3 Myr), approaching a few-Myr floor; mark Sun (1 M☉,10 Gyr), 2 M☉ (1.8 Gyr), 0.5 M☉ (~57 Gyr on reference scaling, declared as scaling estimate), 20 M☉ (~5 Myr region). Horizontal line at 13.8 Gyr labelled current age of universe, dated as standard cosmological value.",
    "caption": "Lifetime collapses with mass; below ~0.8 M☉ it exceeds the age of the universe.",
-   "alt": "Schematic plot figure — Main-sequence lifetime versus mass: Lifetime collapses with mass; below ~0.8 M☉ it exceeds the age of the universe."
+   "alt": "Schematic plot figure — Main-sequence lifetime versus mass: Lifetime collapses with mass; below ~0.8 M☉ it exceeds the age of the universe.",
+   "labels": {
+    "x": "Stellar mass (solar masses, log scale)",
+    "y": "Main-sequence lifetime (years, log scale)",
+    "series": "Lifetime scaling flattening for massive stars; age of the universe marked"
+   }
   },
   {
    "id": "d2",
@@ -305,7 +310,12 @@
    "kind": "hr",
    "spec": "Computed schematic HR diagram: x-axis effective temperature 3,000–10,000 K decreasing rightward, logarithmic; y-axis luminosity 10⁻²–10³ L☉ logarithmic. Series: main sequences at solar metallicity and at one-tenth solar metallicity, the latter shifted hotter/bluer by roughly 300–500 K at fixed luminosity in the 1–10 L☉ range, declared schematic from model-track behaviour; mark 1 M☉ points on each.",
    "caption": "Lower metallicity shifts the main sequence blueward at fixed mass and age. Schematic figure with illustrative values, not a measured dataset.",
-   "alt": "Schematic hr figure — Metallicity shift of the main sequence: Lower metallicity shifts the main sequence blueward at fixed mass and age."
+   "alt": "Schematic hr figure — Metallicity shift of the main sequence: Lower metallicity shifts the main sequence blueward at fixed mass and age.",
+   "labels": {
+    "x": "Effective temperature (K, decreasing rightward, log scale)",
+    "y": "Luminosity (solar luminosities, log scale)",
+    "series": "Main sequence at solar metallicity and at one-tenth solar metallicity"
+   }
   }
  ],
  "practice": {

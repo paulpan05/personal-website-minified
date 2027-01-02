@@ -298,7 +298,12 @@
    "kind": "spectrum",
    "spec": "Log-log plot: x = energy 10^9 to 10^21 eV, y = flux times E^2.7 (arbitrary units) to flatten the power law. Schematic continuous broken power law in flux: index -2.7 below the knee at 3 x 10^15 eV, -3.1 from knee to ankle at 10^18.5 eV, -2.7 above the ankle; annotate solar modulation below 10^9 eV.",
    "caption": "A power law with knee and ankle separates Galactic from extragalactic populations. Schematic figure with illustrative values, not a measured dataset.",
-   "alt": "Schematic spectrum figure \u2014 Cosmic ray spectrum: A power law with knee and ankle separates Galactic from extragalactic populations."
+   "alt": "Schematic spectrum figure — Cosmic ray spectrum: A power law with knee and ankle separates Galactic from extragalactic populations.",
+   "labels": {
+    "x": "Cosmic-ray energy (eV, log scale)",
+    "y": "Flux × E²·⁷ (arbitrary units, log scale)",
+    "series": "Knee and ankle in the cosmic-ray spectrum"
+   }
   },
   {
    "id": "d2",
@@ -306,7 +311,12 @@
    "kind": "plot",
    "spec": "Plot: x = energy per nucleon 1 to 1000 GeV (log), y = boron-to-carbon ratio 0.01 to 0.5 (log). Falling curve proportional to E^-0.4 normalised to 0.3 at 1 GeV; annotate grammage 10 g/cm^2 at GeV and confinement 15 Myr from beryllium-10.",
    "caption": "Secondary ratios show higher-energy cosmic rays escape the Galaxy faster.",
-   "alt": "Schematic plot figure \u2014 Confinement diagnostics: Secondary ratios show higher-energy cosmic rays escape the Galaxy faster."
+   "alt": "Schematic plot figure — Confinement diagnostics: Secondary ratios show higher-energy cosmic rays escape the Galaxy faster.",
+   "labels": {
+    "x": "Energy per nucleon (GeV, log scale)",
+    "y": "Boron-to-carbon ratio (log scale)",
+    "series": "Secondary ratio falling as higher-energy cosmic rays escape faster"
+   }
   }
  ],
  "practice": {

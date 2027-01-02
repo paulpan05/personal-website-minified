@@ -297,7 +297,12 @@
    "kind": "plot",
    "spec": "Computed plot: x-axis number density 10²–10⁸ molecules/cm³ logarithmic; y-axis Jeans mass 10⁻²–10³ M☉ logarithmic. Series M_J ∝ T³ᐟ² n⁻¹ᐟ² for T=10, 20, 50 K with μ=2.3, normalised M_J≈2.9 M☉ at 10 K, 10⁴/cm³. Mark typical core (10 K, 10⁴/cm³) and diffuse cloud (15 K, 10²/cm³) points; horizontal line at 1 M☉.",
    "caption": "Cold dense gas has Jeans masses of a few solar masses; warm diffuse gas cannot collapse.",
-   "alt": "Schematic plot figure — Jeans mass across cloud conditions: Cold dense gas has Jeans masses of a few solar masses; warm diffuse gas cannot collapse."
+   "alt": "Schematic plot figure — Jeans mass across cloud conditions: Cold dense gas has Jeans masses of a few solar masses; warm diffuse gas cannot collapse.",
+   "labels": {
+    "x": "Number density (molecules/cm³, log scale)",
+    "y": "Jeans mass (solar masses, log scale)",
+    "series": "Gas at 10 K, 20 K and 50 K; typical core and diffuse cloud marked"
+   }
   },
   {
    "id": "d2",
@@ -305,7 +310,12 @@
    "kind": "budget",
    "spec": "Computed budget diagram: x-axis scale 0.05–50 pc logarithmic; y-axis energy density or equivalent velocity dispersion km/s logarithmic. Series: thermal sound speed 0.19 km/s flat at 10 K; turbulent dispersion σ≈0.5 km/s (L/1 pc)⁰·⁵ Larson-like scaling; Alfvén speed (magnetic wave speed) schematic 0.5–1 km/s band; gravitational virial velocity σ_vir=√(GM/R) for stated mass-size relation M=1,000 M☉ (R/10 pc)². Annotate where gravity exceeds support.",
    "caption": "Turbulence dominates support on cloud scales; thermal pressure matters inside cores. Schematic figure with illustrative values, not a measured dataset.",
-   "alt": "Schematic budget figure — Energy support versus scale in a cloud: Turbulence dominates support on cloud scales; thermal pressure matters inside cores."
+   "alt": "Schematic budget figure — Energy support versus scale in a cloud: Turbulence dominates support on cloud scales; thermal pressure matters inside cores.",
+   "labels": {
+    "x": "Cloud scale (pc, log scale)",
+    "y": "Velocity dispersion (km/s, log scale)",
+    "series": "Thermal, turbulent, magnetic and gravitational support against scale"
+   }
   }
  ],
  "practice": {

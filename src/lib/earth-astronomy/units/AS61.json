@@ -15,8 +15,8 @@
  "summary": "Hot stars carve ionized bubbles whose size balances photon supply against recombination, while cold atomic and molecular gas is traced by the 21-centimetre spin-flip line and rotational lines such as carbon monoxide. Each tracer samples a different temperature, density and geometry, so converting brightness to mass always carries stated assumptions.",
  "entry": {
   "invitation": "Between the stars sits gas that glows, absorbs, or hides depending on how hot and dense it is, and each state speaks in a different spectral line.",
-  "whyItMatters": "These lines are how astronomers map the raw material of star formation and trace the Milky Way's rotation from inside it. Misreading what a line measures \u2014 brightness versus mass, velocity versus distance \u2014 is the commonest error in galactic astronomy.",
-  "shortAnswer": "A massive star emitting ultraviolet photons above 13.6 electron volts ionizes surrounding hydrogen out to a Str\u00f6mgren radius where ionizations balance recombinations; for a photon rate of 10\u2074\u2079 per second in gas of 100 particles per cubic centimetre that radius is about 3 parsecs. The ionized gas, near 10,000 kelvin, shines in recombination lines like H-alpha and in radio free-free continuum, and its boundary gives way to a photodissociation region where far-ultraviolet light heats neutral gas and dissociates molecules. Colder atomic hydrogen emits the 21-centimetre line when an electron spin flips, a transition so rare per atom that the line is usually optically thin and its brightness measures column density directly. Molecular hydrogen, the dominant mass in cold clouds, has no dipole lines at low temperature, so carbon monoxide rotational lines act as a proxy with an empirically calibrated conversion factor. Doppler shifts of all these lines give line-of-sight velocities, which, with a rotation model, become the map of galactic structure.",
+  "whyItMatters": "These lines are how astronomers map the raw material of star formation and trace the Milky Way's rotation from inside it. Misreading what a line measures — brightness versus mass, velocity versus distance — is the commonest error in galactic astronomy.",
+  "shortAnswer": "A massive star emitting ultraviolet photons above 13.6 electron volts ionizes surrounding hydrogen out to a Strömgren radius where ionizations balance recombinations; for a photon rate of 10⁴⁹ per second in gas of 100 particles per cubic centimetre that radius is about 3 parsecs. The ionized gas, near 10,000 kelvin, shines in recombination lines like H-alpha and in radio free-free continuum, and its boundary gives way to a photodissociation region where far-ultraviolet light heats neutral gas and dissociates molecules. Colder atomic hydrogen emits the 21-centimetre line when an electron spin flips, a transition so rare per atom that the line is usually optically thin and its brightness measures column density directly. Molecular hydrogen, the dominant mass in cold clouds, has no dipole lines at low temperature, so carbon monoxide rotational lines act as a proxy with an empirically calibrated conversion factor. Doppler shifts of all these lines give line-of-sight velocities, which, with a rotation model, become the map of galactic structure.",
   "canSay": [
    "An HII region's size is set by photon supply versus recombination rate, not by the star's size.",
    "The 21-centimetre line traces cold atomic hydrogen and its Doppler shift gives radial velocity.",
@@ -33,11 +33,11 @@
  "claims": [
   {
    "id": "C01",
-   "claim": "Str\u00f6mgren radius scales as (Q/n\u00b2\u03b1_B)^(1/3), balancing ionizations against recombinations."
+   "claim": "Strömgren radius scales as (Q/n²α_B)^(1/3), balancing ionizations against recombinations."
   },
   {
    "id": "C02",
-   "claim": "HII gas near 10\u2074 K emits recombination lines and free-free continuum; line ratios diagnose temperature and density."
+   "claim": "HII gas near 10⁴ K emits recombination lines and free-free continuum; line ratios diagnose temperature and density."
   },
   {
    "id": "C03",
@@ -53,7 +53,7 @@
   },
   {
    "id": "C06",
-   "claim": "H\u2082 lacks low-temperature dipole lines, so CO rotational lines proxy molecular mass via X_CO with factor-of-few systematics."
+   "claim": "H₂ lacks low-temperature dipole lines, so CO rotational lines proxy molecular mass via X_CO with factor-of-few systematics."
   },
   {
    "id": "C07",
@@ -78,7 +78,7 @@
    "title": "Ionization balance and the layered cloud",
    "bullets": [
     {
-     "text": "A star hotter than about 30,000 kelvin emits a substantial fraction of its photons above hydrogen's 13.6 electron volt threshold, so nearby gas is kept ionized until the photon flux is consumed. In equilibrium the total recombination rate inside a sphere, proportional to density squared times volume, equals the ionizing photon rate Q, giving the Str\u00f6mgren radius scaling as Q to the one-third divided by density to the two-thirds.",
+     "text": "A star hotter than about 30,000 kelvin emits a substantial fraction of its photons above hydrogen's 13.6 electron volt threshold, so nearby gas is kept ionized until the photon flux is consumed. In equilibrium the total recombination rate inside a sphere, proportional to density squared times volume, equals the ionizing photon rate Q, giving the Strömgren radius scaling as Q to the one-third divided by density to the two-thirds.",
      "claimIds": [
       "C01"
      ],
@@ -114,7 +114,7 @@
      ]
     },
     {
-     "text": "Cold atomic hydrogen emits at 21 centimetres when the electron and proton spins flip from parallel to antiparallel, an energy split of only 5.9 micro-electron volts. The spontaneous rate is tiny, about 2.9\u00d710\u207b\u00b9\u2075 per second, but the Galaxy holds so many atoms that the line is bright, narrow, and usually optically thin, making integrated brightness a direct column-density meter.",
+     "text": "Cold atomic hydrogen emits at 21 centimetres when the electron and proton spins flip from parallel to antiparallel, an energy split of only 5.9 micro-electron volts. The spontaneous rate is tiny, about 2.9×10⁻¹⁵ per second, but the Galaxy holds so many atoms that the line is bright, narrow, and usually optically thin, making integrated brightness a direct column-density meter.",
      "claimIds": [
       "C04"
      ],
@@ -144,7 +144,7 @@
      ]
     },
     {
-     "text": "Molecular hydrogen is symmetric and has no permanent dipole moment, so its lowest rotational transitions are forbidden and cold clouds near 10 to 20 kelvin are dark in H\u2082 itself. Carbon monoxide, though only about 10\u207b\u2074 as abundant, has strong rotational lines, the ground transition at 115 gigahertz, and its integrated intensity is converted to H\u2082 column through the empirical X_CO factor.",
+     "text": "Molecular hydrogen is symmetric and has no permanent dipole moment, so its lowest rotational transitions are forbidden and cold clouds near 10 to 20 kelvin are dark in H₂ itself. Carbon monoxide, though only about 10⁻⁴ as abundant, has strong rotational lines, the ground transition at 115 gigahertz, and its integrated intensity is converted to H₂ column through the empirical X_CO factor.",
      "claimIds": [
       "C06"
      ],
@@ -156,7 +156,7 @@
      ]
     },
     {
-     "text": "That conversion hides real physics: X_CO is roughly 2\u00d710\u00b2\u2070 square centimetres per kelvin kilometre per second in the Milky Way disk, but it rises in low-metallicity gas where CO is photodissociated while H\u2082 self-shields, and falls in warm starburst nuclei. Quoting a molecular mass without stating the adopted factor and metallicity regime understates the uncertainty by factors of a few.",
+     "text": "That conversion hides real physics: X_CO is roughly 2×10²⁰ square centimetres per kelvin kilometre per second in the Milky Way disk, but it rises in low-metallicity gas where CO is photodissociated while H₂ self-shields, and falls in warm starburst nuclei. Quoting a molecular mass without stating the adopted factor and metallicity regime understates the uncertainty by factors of a few.",
      "claimIds": [
       "C06"
      ],
@@ -168,7 +168,7 @@
      ]
     },
     {
-     "text": "Higher rotational lines and dense-gas tracers such as HCN, whose nominal critical density is near 10\u2075 per cubic centimetre versus about 10\u00b3 for CO (effective excitation densities are lower where lines are optically thick), select denser, warmer layers. Line ratios therefore diagnose excitation conditions through collisional rates, and a bright HCN-to-CO ratio signals a larger dense-gas fraction, the material most directly available for star formation, rather than simply more total gas.",
+     "text": "Higher rotational lines and dense-gas tracers such as HCN, whose nominal critical density is near 10⁵ per cubic centimetre versus about 10³ for CO (effective excitation densities are lower where lines are optically thick), select denser, warmer layers. Line ratios therefore diagnose excitation conditions through collisional rates, and a bright HCN-to-CO ratio signals a larger dense-gas fraction, the material most directly available for star formation, rather than simply more total gas.",
      "claimIds": [
       "C07"
      ],
@@ -210,7 +210,7 @@
      ]
     },
     {
-     "text": "Cloud masses from CO line widths use the virial theorem: mass is a geometry-dependent coefficient times radius times dispersion squared over the gravitational constant: coefficient near one gives roughly 4\u00d710\u2074 solar masses for a 20 parsec cloud with 3 kilometres per second dispersion, while a uniform-sphere coefficient of five gives 2\u00d710\u2075. The coefficient convention, and bound, spherical, uniform assumptions, must be stated; they fail for pressure-confined or transient structures.",
+     "text": "Cloud masses from CO line widths use the virial theorem: mass is a geometry-dependent coefficient times radius times dispersion squared over the gravitational constant: coefficient near one gives roughly 4×10⁴ solar masses for a 20 parsec cloud with 3 kilometres per second dispersion, while a uniform-sphere coefficient of five gives 2×10⁵. The coefficient convention, and bound, spherical, uniform assumptions, must be stated; they fail for pressure-confined or transient structures.",
      "claimIds": [
       "C10"
      ],
@@ -222,7 +222,7 @@
      ]
     },
     {
-     "text": "Densities inside HII regions come from pairs of forbidden lines whose ratio depends on collisional de-excitation, such as the sulphur lines near 671 and 673 nanometres, sensitive between about 10\u00b2 and 10\u2074 electrons per cubic centimetre. Temperatures come from auroral-to-nebular line ratios of oxygen, so a single optical spectrum yields density, temperature, extinction and abundances together, each with its own systematic floor.",
+     "text": "Densities inside HII regions come from pairs of forbidden lines whose ratio depends on collisional de-excitation, such as the sulphur lines near 671 and 673 nanometres, sensitive between about 10² and 10⁴ electrons per cubic centimetre. Temperatures come from auroral-to-nebular line ratios of oxygen, so a single optical spectrum yields density, temperature, extinction and abundances together, each with its own systematic floor.",
      "claimIds": [
       "C02"
      ],
@@ -276,7 +276,7 @@
      ]
     },
     {
-     "text": "Finally, CO-dark molecular gas \u2014 H\u2082 where carbon is ionized or atomic rather than in CO \u2014 can hold a substantial fraction of molecular mass, especially at cloud edges and low metallicity. Tracers such as [CII] 158 micrometre emission and dust continuum reveal it, which is why contemporary gas budgets combine several lines and dust rather than trusting any single conversion factor.",
+     "text": "Finally, CO-dark molecular gas — H₂ where carbon is ionized or atomic rather than in CO — can hold a substantial fraction of molecular mass, especially at cloud edges and low metallicity. Tracers such as [CII] 158 micrometre emission and dust continuum reveal it, which is why contemporary gas budgets combine several lines and dust rather than trusting any single conversion factor.",
      "claimIds": [
       "C06"
      ],
@@ -295,9 +295,17 @@
    "id": "d1",
    "title": "Layered cloud cross-section",
    "kind": "cross-section",
-   "spec": "Horizontal distance from ionizing star 0-10 pc (log scale declared); layers: HII region to Str\u00f6mgren radius 3.1 pc for Q=1e49/s, n=100/cm3, PDR shell 3.1-4 pc, molecular cloud beyond; annotate T=1e4, 300, 15 K and dominant tracers H-alpha, [CII], CO.",
+   "spec": "Horizontal distance from ionizing star 0-10 pc (log scale declared); layers: HII region to Strömgren radius 3.1 pc for Q=1e49/s, n=100/cm3, PDR shell 3.1-4 pc, molecular cloud beyond; annotate T=1e4, 300, 15 K and dominant tracers H-alpha, [CII], CO.",
    "caption": "One cloud, three regimes: ionized, photodissociation and molecular layers each emit different lines.",
-   "alt": "Schematic cross-section figure \u2014 Layered cloud cross-section: One cloud, three regimes: ionized, photodissociation and molecular layers each emit different lines."
+   "alt": "Schematic cross-section figure — Layered cloud cross-section: One cloud, three regimes: ionized, photodissociation and molecular layers each emit different lines.",
+   "labels": {
+    "parts": [
+     "H II region around the ionising star",
+     "Photodissociation region shell",
+     "Molecular cloud beyond",
+     "Hα, [C II] and CO tracers"
+    ]
+   }
   },
   {
    "id": "d2",
@@ -305,18 +313,23 @@
    "kind": "spectrum",
    "spec": "x-axis LSR velocity -150 to +150 km/s, y-axis brightness temperature K; synthetic HI profile with peaks at -40, +20 km/s and sharp terminal edge at +110 km/s for longitude 30 degrees; mark tangent-point velocity.",
    "caption": "The sharp edge of an HI profile at the terminal velocity traces inner-Galaxy rotation. Schematic figure with illustrative values, not a measured dataset.",
-   "alt": "Schematic spectrum figure \u2014 21-cm spectrum and terminal velocity: The sharp edge of an HI profile at the terminal velocity traces inner-Galaxy rotation."
+   "alt": "Schematic spectrum figure — 21-cm spectrum and terminal velocity: The sharp edge of an HI profile at the terminal velocity traces inner-Galaxy rotation.",
+   "labels": {
+    "x": "Velocity relative to local standard of rest (km/s)",
+    "y": "Brightness temperature (K)",
+    "series": "21-cm profile with sharp terminal-velocity edge at the tangent point"
+   }
   }
  ],
  "code": {
   "language": "python",
-  "title": "Str\u00f6mgren radius and HI column",
+  "title": "Strömgren radius and HI column",
   "code": "import math\nQ=1e49; n=100.0; alpha=2.6e-13  # /s, /cm3, cm3/s\nRs=(3*Q/(4*math.pi*n**2*alpha))**(1/3)/3.086e18\nprint(f'Stromgren radius = {Rs:.2f} pc')\n# HI column from integrated brightness (optically thin)\nW=500.0  # K km/s\nNHI=1.823e18*W\nprint(f'N(HI) = {NHI:.2e} cm^-2 for W={W} K km/s')",
   "explanation": "The first line applies ionization-recombination balance; the second uses the standard optically thin 21-cm column-density relation."
  },
  "practice": {
   "title": "Size of an HII region",
-  "prompt": "A star emits Q = 1.0\u00d710\u2074\u2079 ionizing photons per second into uniform gas of density n = 100 cm\u207b\u00b3. Using alpha_B = 2.6\u00d710\u207b\u00b9\u00b3 cm\u00b3 s\u207b\u00b9 and R_S = (3Q/(4\u03c0 n\u00b2 alpha_B))^(1/3), compute R_S in parsecs (1 pc = 3.086\u00d710\u00b9\u2078 cm).",
+  "prompt": "A star emits Q = 1.0×10⁴⁹ ionizing photons per second into uniform gas of density n = 100 cm⁻³. Using alpha_B = 2.6×10⁻¹³ cm³ s⁻¹ and R_S = (3Q/(4π n² alpha_B))^(1/3), compute R_S in parsecs (1 pc = 3.086×10¹⁸ cm).",
   "checker": {
    "type": "numeric",
    "expected": 3.15,
@@ -329,13 +342,13 @@
    "Unit conversion cm to pc",
    "Result near 3.1 pc with units"
   ],
-  "solution": "3Q/(4\u03c0n\u00b2\u03b1) = 3\u00d710\u2074\u2079/(4\u03c0\u00d710\u2074\u00d72.6\u00d710\u207b\u00b9\u00b3) \u2248 9.2\u00d710\u2075\u2076 cm\u00b3; cube root \u2248 9.7\u00d710\u00b9\u2078 cm \u2248 3.15 pc."
+  "solution": "3Q/(4πn²α) = 3×10⁴⁹/(4π×10⁴×2.6×10⁻¹³) ≈ 9.2×10⁵⁶ cm³; cube root ≈ 9.7×10¹⁸ cm ≈ 3.15 pc."
  },
  "cards": [
   {
    "id": "k1",
-   "front": "What sets a Str\u00f6mgren radius?",
-   "back": "Balance of ionizing photon supply Q against recombinations \u221d n\u00b2\u03b1_B in the volume; R_S \u221d (Q/n\u00b2\u03b1_B)^(1/3), about 3 pc for Q=10\u2074\u2079/s, n=100/cm\u00b3.",
+   "front": "What sets a Strömgren radius?",
+   "back": "Balance of ionizing photon supply Q against recombinations ∝ n²α_B in the volume; R_S ∝ (Q/n²α_B)^(1/3), about 3 pc for Q=10⁴⁹/s, n=100/cm³.",
    "claimIds": [
     "C01"
    ],
@@ -349,7 +362,7 @@
   {
    "id": "k2",
    "front": "Typical HII region temperature and why?",
-   "back": "Near 10\u2074 K: photoionization heating balanced by metal line cooling.",
+   "back": "Near 10⁴ K: photoionization heating balanced by metal line cooling.",
    "claimIds": [
     "C02"
    ],
@@ -363,7 +376,7 @@
   {
    "id": "k3",
    "front": "What is a photodissociation region?",
-   "back": "FUV-heated neutral layer between ionized and molecular gas where H\u2082 dissociates until shielding lets it survive.",
+   "back": "FUV-heated neutral layer between ionized and molecular gas where H₂ dissociates until shielding lets it survive.",
    "claimIds": [
     "C03"
    ],
@@ -377,7 +390,7 @@
   {
    "id": "k4",
    "front": "Why is 21-cm emission a column meter?",
-   "back": "The spin-flip line is usually optically thin, so integrated brightness \u221d N(HI): N=1.823\u00d710\u00b9\u2078\u222bT_b dv cm\u207b\u00b2.",
+   "back": "The spin-flip line is usually optically thin, so integrated brightness ∝ N(HI): N=1.823×10¹⁸∫T_b dv cm⁻².",
    "claimIds": [
     "C04"
    ],
@@ -391,7 +404,7 @@
   {
    "id": "k5",
    "front": "How do HI emission plus absorption help?",
-   "back": "Absorption gives optical depth, emission gives T_spin\u00d7\u03c4; together they separate spin temperature from column.",
+   "back": "Absorption gives optical depth, emission gives T_spin×τ; together they separate spin temperature from column.",
    "claimIds": [
     "C05"
    ],
@@ -404,8 +417,8 @@
   },
   {
    "id": "k6",
-   "front": "Why trace H\u2082 with CO?",
-   "back": "Cold H\u2082 has no dipole rotational lines; CO 115 GHz is bright and converted via empirical X_CO, with factor-of-few systematics.",
+   "front": "Why trace H₂ with CO?",
+   "back": "Cold H₂ has no dipole rotational lines; CO 115 GHz is bright and converted via empirical X_CO, with factor-of-few systematics.",
    "claimIds": [
     "C06"
    ],
@@ -419,7 +432,7 @@
   {
    "id": "k7",
    "front": "What does HCN/CO ratio indicate?",
-   "back": "Dense-gas fraction: HCN needs ~10\u2075/cm\u00b3 to excite versus ~10\u00b3/cm\u00b3 for CO, so ratio traces excitation/density.",
+   "back": "Dense-gas fraction: HCN needs ~10⁵/cm³ to excite versus ~10³/cm³ for CO, so ratio traces excitation/density.",
    "claimIds": [
     "C07"
    ],
@@ -461,7 +474,7 @@
   {
    "id": "k10",
    "front": "Virial cloud mass assumption?",
-   "back": "Bound, roughly spherical uniform cloud: M \u221d R\u03c3\u00b2/G; fails for pressure-confined or transient clouds.",
+   "back": "Bound, roughly spherical uniform cloud: M ∝ Rσ²/G; fails for pressure-confined or transient clouds.",
    "claimIds": [
     "C10"
    ],
@@ -484,7 +497,7 @@
     "About 0.63, shrinking as n^-2/3"
    ],
    "answerIndex": 3,
-   "explanation": "R_S \u221d n^(-2/3); 2^(-2/3)=0.63.",
+   "explanation": "R_S ∝ n^(-2/3); 2^(-2/3)=0.63.",
    "claimIds": [
     "C01"
    ],
@@ -500,7 +513,7 @@
    "question": "H-alpha emission primarily measures which quantity?",
    "options": [
     "Dust temperature",
-    "Emission measure, \u222bn_e\u00b2 dl",
+    "Emission measure, ∫n_e² dl",
     "Total neutral gas mass",
     "Magnetic field strength"
    ],
@@ -543,7 +556,7 @@
    "options": [
     "Hyperfine spin flip in HI",
     "Vibrational mode of CO gas",
-    "Molecular rotation of H\u2082 gas",
+    "Molecular rotation of H₂ gas",
     "Ionization of hydrogen atoms"
    ],
    "answerIndex": 0,
@@ -589,7 +602,7 @@
     "Dense shielded molecular cloud cores"
    ],
    "answerIndex": 1,
-   "explanation": "CO is photodissociated while H\u2082 self-shields at low metallicity.",
+   "explanation": "CO is photodissociated while H₂ self-shields at low metallicity.",
    "claimIds": [
     "C06"
    ],

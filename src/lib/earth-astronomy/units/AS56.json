@@ -298,7 +298,12 @@
    "kind": "plot",
    "spec": "Plot: x = hardness ratio 0.2 to 2 (log scale), y = X-ray intensity 0.01 to 1 Eddington (log scale). Loop path with arrows: rise along hard branch, transition to soft at high intensity, decay soft, return to hard at lower intensity; mark compact jet on hard branch, ejection at transition, jet off in soft state.",
    "caption": "Outbursts loop through states; the same luminosity can be hard or soft depending on history.",
-   "alt": "Schematic plot figure \u2014 Hardness-intensity diagram: Outbursts loop through states; the same luminosity can be hard or soft depending on history."
+   "alt": "Schematic plot figure — Hardness-intensity diagram: Outbursts loop through states; the same luminosity can be hard or soft depending on history.",
+   "labels": {
+    "x": "X-ray hardness ratio (log scale)",
+    "y": "X-ray intensity (Eddington units, log scale)",
+    "series": "Outburst loop: hard branch, soft state, decay; jet on, ejection, jet off"
+   }
   },
   {
    "id": "d2",
@@ -306,7 +311,12 @@
    "kind": "spectrum",
    "spec": "Plot: x = frequency 0.01 to 500 Hz (log), y = power density arbitrary units (log). Schematic broadband noise continuum proportional to f^-1, narrow Lorentzian Type-C QPO peak near 5 Hz (width 0.5 Hz) with harmonic at 10 Hz, weaker high-frequency pair near 200 and 300 Hz; annotate quality factor Q = f/width.",
    "caption": "Timing peaks clock inner-flow motion against a broadband noise continuum. Schematic figure with illustrative values, not a measured dataset.",
-   "alt": "Schematic spectrum figure \u2014 Power spectrum with QPOs: Timing peaks clock inner-flow motion against a broadband noise continuum."
+   "alt": "Schematic spectrum figure — Power spectrum with QPOs: Timing peaks clock inner-flow motion against a broadband noise continuum.",
+   "labels": {
+    "x": "Frequency (Hz, log scale)",
+    "y": "Power density (arbitrary units, log scale)",
+    "series": "Broadband noise with Type-C quasi-periodic oscillation and harmonic"
+   }
   }
  ],
  "practice": {

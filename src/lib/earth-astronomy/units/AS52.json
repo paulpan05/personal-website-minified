@@ -312,7 +312,12 @@
    "kind": "plot",
    "spec": "Plot: x = decline rate delta-m15 from 0.8 to 1.9 mag, y = peak absolute magnitude -20 to -17.5 (inverted). Points along a relation brightening toward low decline rate with 0.4 mag raw scatter band; inset annotation showing residual scatter 0.1 mag after correction; mark normal, 1991T-like, 1991bg-like regions.",
    "caption": "Brighter Type Ia events decline more slowly; correcting for width turns them into distance indicators.",
-   "alt": "Schematic plot figure \u2014 Width-luminosity standardisation: Brighter Type Ia events decline more slowly; correcting for width turns them into distance indicators."
+   "alt": "Schematic plot figure — Width-luminosity standardisation: Brighter Type Ia events decline more slowly; correcting for width turns them into distance indicators.",
+   "labels": {
+    "x": "Decline rate Δm₁₅ (magnitudes)",
+    "y": "Peak absolute magnitude (inverted)",
+    "series": "Width–luminosity relation; normal, 1991T-like and 1991bg-like events"
+   }
   },
   {
    "id": "d2",
@@ -320,7 +325,12 @@
    "kind": "plot",
    "spec": "Plot: x = redshift 0.01 to 1.5 (log scale), y = distance modulus 33 to 45 mag. Curves for a flat matter-only decelerating model (matter density parameter 1), an open matter-only model (0.3), and a flat accelerating model with dark energy (matter 0.3, dark energy 0.7); the accelerating curve lies about 0.40 mag above the flat matter-only curve and about 0.22 mag above the open curve at z = 0.5; synthetic standardised points with 0.15 mag error bars following the accelerating curve.",
    "caption": "Distant Type Ia supernovae are fainter than a named matter-only decelerating model predicts, the acceleration signature. Schematic figure with illustrative values, not a measured dataset.",
-   "alt": "Schematic plot figure \u2014 Hubble diagram schematic: Distant Type Ia supernovae are fainter than a named matter-only decelerating model predicts, the acceleration signature."
+   "alt": "Schematic plot figure — Hubble diagram schematic: Distant Type Ia supernovae are fainter than a named matter-only decelerating model predicts, the acceleration signature.",
+   "labels": {
+    "x": "Redshift (log scale)",
+    "y": "Distance modulus (magnitudes)",
+    "series": "Matter-only decelerating models against the accelerating model; supernova points"
+   }
   }
  ],
  "practice": {
