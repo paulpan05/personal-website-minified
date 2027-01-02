@@ -1,7 +1,24 @@
 'use client'
 
 import Link from 'next/link'
-import { useCallback, useEffect, useRef, useState } from 'react'
+import {
+  useCallback,
+  useEffect,
+  useRef,
+  useState,
+  type ReactNode,
+} from 'react'
+import {
+  FlashcardDeck,
+  ModulePanel,
+  ModuleTabs,
+  PracticePanel,
+  QuizPanel,
+  parseQuizSession,
+  serializeQuizSession,
+  type PracticeCheckerSpec,
+  type QuizStorageAdapter,
+} from '@/components/StudyForm/StudyForm'
 import type { SectionState } from '@/components/Study/StudySection'
 import { applyLocalAction, loadLocalState } from '@/lib/study/local-state'
 import type {
@@ -15,8 +32,11 @@ import type {
  * `geography` (surface-scoped server-side: geography hosts serve
  * only this key). Signed out, the same actions apply to
  * localStorage via applyLocalAction and merge into the account
- * at sign-in. Quiz answers persist per unit as a compact setting
- * so refresh/Back restore the session in both modes.
+ * at sign-in. The unit page is the Study-form tab shell (Learn /
+ * Cards / Quiz / Practice, lecture + maps inside Learn) over the
+ * shared StudyForm panels; synced settings keep their legacy
+ * shapes (quiz {a, done} per unit, geography.plan) and practice
+ * drafts keep their localStorage keys.
  */
 
 export const GEOGRAPHY_SECTION_KEY = 'geography'
@@ -134,16 +154,14 @@ export interface PlanUnit {
 
 export function PlanList({ units }: { units: PlanUnit[] }) {
   const { state, signedOut, error, post } = useGeographyState()
-  const [plan, setPlan] = useState<'normal' | 'accelerated'>('normal')
-  const restored = useRef(false)
-  useEffect(() => {
-    if (state && !restored.current) {
-      restored.current = true
-      if (state.settings['geography.plan'] === 'accelerated') {
-        setPlan('accelerated')
-      }
-    }
-  }, [state])
+  const [chosenPlan, setPlan] = useState<'normal' | 'accelerated' | null>(
+    null,
+  )
+  const plan =
+    chosenPlan ??
+    (state?.settings['geography.plan'] === 'accelerated'
+      ? 'accelerated'
+      : 'normal')
   const shown = plan === 'normal' ? units : units.filter((u) => u.accelerated)
   const hours = shown.reduce(
     (n, u) => n + (plan === 'normal' ? u.hoursNormal : u.hoursAccelerated),
@@ -160,7 +178,7 @@ export function PlanList({ units }: { units: PlanUnit[] }) {
             key={p}
             type="button"
             aria-pressed={plan === p}
-            className={`geo-button${plan === p ? '' : ' geo-button-ghost'}`}
+            className={plan === p ? 'sf-pill sf-pill-primary' : 'sf-pill'}
             onClick={() => {
               setPlan(p)
               void post({ type: 'setSetting', key: 'geography.plan', value: p })
@@ -194,343 +212,377 @@ export function PlanList({ units }: { units: PlanUnit[] }) {
   )
 }
 
-function Cards({ unitId, cards, geo }: { unitId: string; cards: GeographyCard[]; geo: GeographyState }) {
-  const [index, setIndex] = useState(0)
-  const [flipped, setFlipped] = useState(false)
-  const card = cards[index]
-  if (!card) return null
-  const row = geo.state?.cards.find((c) => c.card_id === `${unitId}:${index}`)
-  const grade = (known: boolean) => {
-    const repetitions = (row?.repetitions ?? 0) + (known ? 1 : 0)
-    void geo.post({
-      type: 'gradeCard',
-      cardId: `${unitId}:${index}`,
-      ease: known ? 2.6 : 2.0,
-      intervalDays: known ? 7 : 1,
-      repetitions,
-      dueAt: new Date(Date.now() + (known ? 7 : 1) * 86400000).toISOString(),
-    })
-    setFlipped(false)
-    setIndex((i) => Math.min(cards.length - 1, i + 1))
+/**
+ * Quiz storage adapter conversions (UI convergence): the synced
+ * setting keeps its exact legacy shape — `geography.quiz.<unit>`
+ * is {a: (optionIndex|null)[], done} — while QuizPanel persists
+ * {answers, position, recorded}. A legacy session resumes at the
+ * first unanswered question; a complete one lands on the score,
+ * recorded only when legacy `done` was set. Saving writes
+ * done = recorded, so answering the last question without
+ * finishing never marks an unrecorded attempt as recorded.
+ */
+export function geoQuizSessionRaw(
+  settings: Record<string, string>,
+  unitId: string,
+  total: number,
+): string | null {
+  const raw = settings[`geography.quiz.${unitId}`]
+  if (!raw) return null
+  let parsed: { a?: unknown; done?: unknown }
+  try {
+    parsed = JSON.parse(raw) as { a?: unknown; done?: unknown }
+  } catch {
+    return null
   }
-  return (
-    <section aria-label="Flashcards" className="geo-card">
-      <h2>Flashcards</h2>
-      <p className="geo-meta" aria-live="polite">
-        Card {index + 1} of {cards.length}
-        {row ? ` · seen ${row.repetitions + 1} time(s)` : ''}
-      </p>
-      <button
-        type="button"
-        className="geo-flashcard"
-        aria-pressed={flipped}
-        aria-label={flipped ? `Answer: ${card.back}. Activate to show the question.` : `Question: ${card.front}. Activate to reveal the answer.`}
-        onClick={() => setFlipped((f) => !f)}
-        onKeyDown={(e) => {
-          if (e.key === 'ArrowRight') setIndex((i) => Math.min(cards.length - 1, i + 1))
-          if (e.key === 'ArrowLeft') setIndex((i) => Math.max(0, i - 1))
-        }}
-      >
-        <span className="geo-flashcard-side">{flipped ? 'Answer' : 'Question'}</span>
-        <span>{flipped ? card.back : card.front}</span>
-      </button>
-      <div className="geo-actions">
-        <button type="button" className="geo-button geo-button-ghost" disabled={index === 0} onClick={() => { setIndex(index - 1); setFlipped(false) }}>
-          Previous
-        </button>
-        <button type="button" className="geo-button geo-button-ghost" disabled={index >= cards.length - 1} onClick={() => { setIndex(index + 1); setFlipped(false) }}>
-          Next
-        </button>
-        {flipped && (
-          <>
-            <button type="button" className="geo-button" onClick={() => grade(true)}>I knew this</button>
-            <button type="button" className="geo-button geo-button-ghost" onClick={() => grade(false)}>Still learning</button>
-          </>
-        )}
-      </div>
-    </section>
-  )
+  if (!parsed || !Array.isArray(parsed.a)) return null
+  const saved: unknown[] = parsed.a
+  const answers = Array.from({ length: total }, (_, i) => {
+    const value = saved[i]
+    return typeof value === 'number' &&
+      Number.isInteger(value) &&
+      value >= 0
+      ? value
+      : null
+  })
+  if (answers.every((a) => a === null)) return null
+  const firstOpen = answers.findIndex((a) => a === null)
+  const complete = firstOpen === -1
+  return serializeQuizSession({
+    answers,
+    position: complete ? total : firstOpen,
+    recorded: complete && Boolean(parsed.done),
+  })
 }
 
-function Quiz({ unitId, quiz, geo }: { unitId: string; quiz: GeographyQuizItem[]; geo: GeographyState }) {
-  const [answers, setAnswers] = useState<(number | null)[]>(() => quiz.map(() => null))
-  const [recorded, setRecorded] = useState(false)
-  const restored = useRef(false)
-  useEffect(() => {
-    if (geo.state && !restored.current) {
-      restored.current = true
-      const raw = geo.state.settings[`geography.quiz.${unitId}`]
-      if (raw) {
-        try {
-          const parsed = JSON.parse(raw) as { a?: (number | null)[]; done?: boolean }
-          if (Array.isArray(parsed.a)) {
-            setAnswers(quiz.map((_, i) => parsed.a?.[i] ?? null))
-            setRecorded(Boolean(parsed.done))
-          }
-        } catch {
-          // Corrupt saved session: start fresh rather than crash.
-        }
-      }
-    }
-  }, [geo.state, quiz, unitId])
-  const answered = answers.filter((a) => a !== null).length
-  const score = quiz.filter((q, i) => answers[i] === q.answerIndex).length
-  const choose = (qi: number, oi: number) => {
-    // A click before the restore effect runs must not be
-    // overwritten by the saved (empty) session.
-    restored.current = true
-    const next = answers.map((a, i) => (i === qi ? oi : a))
-    setAnswers(next)
-    const done = next.every((a) => a !== null)
-    void geo.post({
-      type: 'setSetting',
-      key: `geography.quiz.${unitId}`,
-      value: JSON.stringify({ a: next, done }),
-    })
-    if (done && !recorded) {
-      setRecorded(true)
-      void geo.post({
-        type: 'recordQuiz',
-        scope: unitId,
-        score: quiz.filter((q, i) => next[i] === q.answerIndex).length,
-        total: quiz.length,
-      })
-    }
-  }
-  return (
-    <section aria-label="Quiz" className="geo-card">
-      <h2>Quiz</h2>
-      <p className="geo-meta" aria-live="polite">
-        {geo.state === null ? 'Loading saved progress… ' : ''}
-        {answered} of {quiz.length} answered
-        {answered === quiz.length ? ` · score ${score}/${quiz.length}` : ''}
-      </p>
-      {quiz.map((item, qi) => (
-        <fieldset key={qi} className="geo-quiz-item" disabled={geo.state === null}>
-          <legend>
-            {qi + 1}. {item.question}
-            {item.mapRef ? (
-              <>
-                {' '}
-                <a href={`#map-${item.mapRef}`}>See the map</a>
-              </>
-            ) : null}
-          </legend>
-          {item.options.map((option, oi) => {
-            const chosen = answers[qi] === oi
-            const revealed = answers[qi] !== null
-            const correct = oi === item.answerIndex
-            return (
-              <label key={oi} className={`geo-quiz-option${revealed && correct ? ' geo-correct' : ''}${revealed && chosen && !correct ? ' geo-wrong' : ''}`}>
-                <input
-                  type="radio"
-                  name={`geo-quiz-${unitId}-${qi}`}
-                  checked={chosen}
-                  onChange={() => choose(qi, oi)}
-                />{' '}
-                {option}
-                {revealed && correct ? ' ✓' : ''}
-                {revealed && chosen && !correct ? ' ✗' : ''}
-              </label>
-            )
-          })}
-          {answers[qi] !== null && (
-            <p className="geo-quiz-explanation" aria-live="polite">
-              {answers[qi] === item.answerIndex ? 'Correct. ' : 'Not quite. '}
-              {item.explanation}
-            </p>
-          )}
-        </fieldset>
-      ))}
-      <div className="geo-actions">
-        <button
-          type="button"
-          className="geo-button geo-button-ghost"
-          onClick={() => {
-            const cleared = quiz.map(() => null)
-            setAnswers(cleared)
-            setRecorded(false)
-            void geo.post({
-              type: 'setSetting',
-              key: `geography.quiz.${unitId}`,
-              value: JSON.stringify({ a: cleared, done: false }),
-            })
-          }}
-        >
-          Reset quiz
-        </button>
-      </div>
-    </section>
-  )
+export function geoQuizSettingFromSession(
+  raw: string,
+  total: number,
+): string | null {
+  const session = parseQuizSession(raw, total)
+  if (!session) return null
+  return JSON.stringify({ a: session.answers, done: session.recorded })
 }
 
-function PracticeItem({ unitId, item, geo }: { unitId: string; item: GeographyPractice; geo: GeographyState }) {
-  const draftKey = `geography:draft:${unitId}:${item.id}`
-  const [draft, setDraft] = useState('')
-  const [feedback, setFeedback] = useState('')
-  const [revealed, setRevealed] = useState(false)
-  useEffect(() => {
-    try {
-      setDraft(window.localStorage.getItem(draftKey) ?? '')
-    } catch {
-      // Storage blocked: draft simply does not persist.
-    }
-  }, [draftKey])
-  const saveDraft = (value: string) => {
-    setDraft(value)
-    try {
-      window.localStorage.setItem(draftKey, value)
-    } catch {
-      // See above.
-    }
-  }
-  const check = () => {
-    const spec = item.checkerSpec
-    if (!spec) return
-    let ok = false
-    if (typeof spec.expected === 'number') {
-      const value = Number(draft.replace(/[^0-9.\-]/g, ''))
-      ok = Number.isFinite(value) && Math.abs(value - spec.expected) <= (spec.tolerance ?? 0)
-    } else {
-      const norm = (s: string) => s.trim().toLowerCase().replace(/\s+/g, ' ')
-      ok = norm(draft) === norm(String(spec.expected))
-    }
-    setFeedback(
-      ok
-        ? `Correct${spec.unit ? ` (${spec.expected} ${spec.unit})` : ''}.`
-        : `Not yet.${spec.hint ? ` Hint: ${spec.hint}` : ''}`,
-    )
-    void geo.post({
-      type: 'savePractice',
-      questionId: `${unitId}:${item.id}`,
-      rating: ok ? 5 : 2,
-      durationSec: 0,
-    })
-  }
-  return (
-    <article className="geo-practice-item">
-      <p>{item.prompt}</p>
-      <label className="geo-practice-label">
-        Your answer
-        {item.kind === 'deterministic' && item.checkerSpec ? (
-          <input
-            className="geo-input"
-            value={draft}
-            onChange={(e) => saveDraft(e.target.value)}
-            inputMode="decimal"
-            aria-label="Your answer"
-          />
-        ) : (
-          <textarea
-            className="geo-input"
-            rows={5}
-            value={draft}
-            onChange={(e) => saveDraft(e.target.value)}
-            aria-label="Your answer (draft kept in this browser)"
-          />
-        )}
-      </label>
-      <p className="geo-meta">Draft kept in this browser.</p>
-      <div className="geo-actions">
-        {item.kind === 'deterministic' && item.checkerSpec ? (
-          <button type="button" className="geo-button" onClick={check}>Check answer</button>
-        ) : (
-          <button type="button" className="geo-button" aria-expanded={revealed} onClick={() => setRevealed((r) => !r)}>
-            {revealed ? 'Hide rubric and model answer' : 'Reveal rubric and model answer'}
-          </button>
-        )}
-      </div>
-      {feedback && (
-        <p aria-live="polite" className="geo-quiz-explanation">{feedback}</p>
-      )}
-      {revealed && (
-        <div className="geo-rubric">
-          {item.rubric && (
-            <>
-              <h3>Rubric</h3>
-              <p>{item.rubric}</p>
-            </>
-          )}
-          {item.modelAnswer && (
-            <>
-              <h3>Model answer</h3>
-              <p>{item.modelAnswer}</p>
-            </>
-          )}
-          <div className="geo-actions" role="group" aria-label="Self-rating">
-            {[1, 2, 3, 4, 5].map((rating) => (
-              <button
-                key={rating}
-                type="button"
-                className="geo-button geo-button-ghost"
-                onClick={() => {
-                  setFeedback(`Self-rated ${rating}/5.`)
-                  void geo.post({
-                    type: 'savePractice',
-                    questionId: `${unitId}:${item.id}`,
-                    rating,
-                    durationSec: 0,
-                  })
-                }}
-              >
-                {rating}
-              </button>
-            ))}
-          </div>
-        </div>
-      )}
-      {item.kind === 'deterministic' && item.modelAnswer && feedback.startsWith('Correct') && (
-        <p className="geo-quiz-explanation">{item.modelAnswer}</p>
-      )}
-    </article>
-  )
-}
+/* ------------------------------ Unit shell ------------------------------ */
 
-export function UnitAssessment({
+type UnitTab = 'learn' | 'cards' | 'quiz' | 'practice'
+
+export function UnitShell({
   unitId,
   cards,
   quiz,
   practice,
+  children,
 }: {
   unitId: string
   cards: GeographyCard[]
   quiz: GeographyQuizItem[]
   practice: GeographyPractice[]
+  /** Learn layer: entry, lecture, maps, study, sources (server-rendered). */
+  children: ReactNode
 }) {
   const geo = useGeographyState()
+  const [tab, setTab] = useState<UnitTab>('learn')
+  // Latest quiz session above the tab panels: switching tabs
+  // unmounts QuizPanel, and signed-in setting posts do not
+  // refresh geo.state until the reload lands, so remounts restore
+  // from this state first and the synced setting second.
+  const [quizSession, setQuizSession] = useState<string | null>(null)
   const status = geo.state?.topics.find((t) => t.topic_id === unitId)?.status
+  const showMap = (mapRef: string) => {
+    setTab('learn')
+    requestAnimationFrame(() => {
+      document
+        .getElementById(`map-${mapRef}`)
+        ?.scrollIntoView({ block: 'start' })
+    })
+  }
   return (
     <>
       <SyncNotice error={geo.error} signedOut={geo.signedOut && geo.state !== null} />
-      <div className="geo-actions">
-        <button
-          type="button"
-          className="geo-button"
-          aria-pressed={status === 'done'}
-          onClick={() =>
-            void geo.post({
-              type: 'setTopic',
-              topicId: unitId,
-              status: status === 'done' ? 'in-progress' : 'done',
-              confidence: 0,
-              bookmark: false,
-              note: '',
-            })
-          }
-        >
-          {status === 'done' ? 'Completed ✓ (undo)' : 'Mark unit complete'}
-        </button>
-      </div>
-      {cards.length > 0 && <Cards unitId={unitId} cards={cards} geo={geo} />}
-      {quiz.length > 0 && <Quiz unitId={unitId} quiz={quiz} geo={geo} />}
-      {practice.length > 0 && (
-        <section aria-label="Practice" className="geo-card">
-          <h2>Practice</h2>
-          {practice.map((item) => (
-            <PracticeItem key={item.id} unitId={unitId} item={item} geo={geo} />
-          ))}
-        </section>
-      )}
+      <ModuleTabs
+        ariaLabel="Unit"
+        tabs={[
+          { id: 'learn', label: 'Learn' },
+          { id: 'cards', label: `Cards (${cards.length})` },
+          { id: 'quiz', label: `Quiz (${quiz.length})` },
+          { id: 'practice', label: 'Practice' },
+        ]}
+        value={tab}
+        onChange={setTab}
+      />
+      {tab === 'learn' ? (
+        <ModulePanel tab="learn">
+          <div className="geo-actions">
+            <button
+              type="button"
+              className={status === 'done' ? 'sf-pill' : 'sf-pill sf-pill-primary'}
+              aria-pressed={status === 'done'}
+              onClick={() =>
+                void geo.post({
+                  type: 'setTopic',
+                  topicId: unitId,
+                  status: status === 'done' ? 'in-progress' : 'done',
+                  confidence: 0,
+                  bookmark: false,
+                  note: '',
+                })
+              }
+            >
+              {status === 'done' ? 'Completed ✓ (undo)' : 'Mark unit complete'}
+            </button>
+          </div>
+          {children}
+        </ModulePanel>
+      ) : null}
+      {tab === 'cards' ? (
+        <ModulePanel tab="cards">
+          <Cards unitId={unitId} cards={cards} geo={geo} />
+        </ModulePanel>
+      ) : null}
+      {tab === 'quiz' ? (
+        <ModulePanel tab="quiz">
+          <Quiz
+            unitId={unitId}
+            quiz={quiz}
+            geo={geo}
+            savedSession={quizSession}
+            onSessionChange={setQuizSession}
+            onShowMap={showMap}
+          />
+        </ModulePanel>
+      ) : null}
+      {tab === 'practice' ? (
+        <ModulePanel tab="practice">
+          <section aria-label="Practice" className="geo-card">
+            <h2>Practice</h2>
+            {practice.map((item, i) => (
+              <PracticeItem
+                key={item.id ?? i}
+                unitId={unitId}
+                item={item}
+                geo={geo}
+              />
+            ))}
+          </section>
+        </ModulePanel>
+      ) : null}
     </>
+  )
+}
+
+function LoadingProgress() {
+  return (
+    <section className="geo-card">
+      <p className="geo-meta" role="status">
+        Loading saved progress…
+      </p>
+    </section>
+  )
+}
+
+function Cards({
+  unitId,
+  cards,
+  geo,
+}: {
+  unitId: string
+  cards: GeographyCard[]
+  geo: GeographyState
+}) {
+  const [index, setIndex] = useState(0)
+  if (geo.state === null) return <LoadingProgress />
+  const row = geo.state.cards.find((c) => c.card_id === `${unitId}:${index}`)
+  return (
+    <section aria-label="Flashcards" className="geo-card">
+      {row ? (
+        <p className="geo-meta" role="status">
+          Seen {row.repetitions + 1} time(s)
+        </p>
+      ) : null}
+      <FlashcardDeck
+        cards={cards.map((card) => ({ front: card.front, back: card.back }))}
+        onIndexChange={setIndex}
+        onGrade={(cardIndex, known) => {
+          const cardRow = geo.state?.cards.find(
+            (c) => c.card_id === `${unitId}:${cardIndex}`,
+          )
+          void geo.post({
+            type: 'gradeCard',
+            cardId: `${unitId}:${cardIndex}`,
+            ease: known ? 2.6 : 2.0,
+            intervalDays: known ? 7 : 1,
+            repetitions: (cardRow?.repetitions ?? 0) + (known ? 1 : 0),
+            dueAt: new Date(
+              Date.now() + (known ? 7 : 1) * 86400000,
+            ).toISOString(),
+          })
+        }}
+      />
+    </section>
+  )
+}
+
+function Quiz({
+  unitId,
+  quiz,
+  geo,
+  savedSession,
+  onSessionChange,
+  onShowMap,
+}: {
+  unitId: string
+  quiz: GeographyQuizItem[]
+  geo: GeographyState
+  savedSession: string | null
+  onSessionChange: (session: string) => void
+  onShowMap: (mapRef: string) => void
+}) {
+  if (geo.state === null) return <LoadingProgress />
+  const settings = geo.state.settings
+  const storage: QuizStorageAdapter = {
+    load: () =>
+      savedSession ?? geoQuizSessionRaw(settings, unitId, quiz.length),
+    save: (value) => {
+      onSessionChange(value)
+      const setting = geoQuizSettingFromSession(value, quiz.length)
+      if (setting === null) return
+      void geo.post({
+        type: 'setSetting',
+        key: `geography.quiz.${unitId}`,
+        value: setting,
+      })
+    },
+  }
+  return (
+    <section aria-label="Quiz" className="geo-card">
+      <QuizPanel
+        questions={quiz.map((item, i) => ({
+          id: String(i),
+          question: (
+            <>
+              {item.question}
+              {item.mapRef ? (
+                <>
+                  {' '}
+                  <a
+                    href={`#map-${item.mapRef}`}
+                    onClick={(e) => {
+                      e.preventDefault()
+                      onShowMap(item.mapRef as string)
+                    }}
+                  >
+                    See the map
+                  </a>
+                </>
+              ) : null}
+            </>
+          ),
+          options: item.options,
+          answer: item.answerIndex,
+          why: item.explanation,
+        }))}
+        storage={storage}
+        allowChange
+        onComplete={(score, total) =>
+          void geo.post({ type: 'recordQuiz', scope: unitId, score, total })
+        }
+      />
+    </section>
+  )
+}
+
+function PracticeItem({
+  unitId,
+  item,
+  geo,
+}: {
+  unitId: string
+  item: GeographyPractice
+  geo: GeographyState
+}) {
+  const [checkOk, setCheckOk] = useState(false)
+  const deterministic = item.kind === 'deterministic' && item.checkerSpec
+  const checker: PracticeCheckerSpec | undefined = deterministic
+    ? typeof item.checkerSpec?.expected === 'number'
+      ? {
+          type: 'numeric',
+          expected: item.checkerSpec.expected,
+          tolerance: item.checkerSpec.tolerance ?? 0,
+          unit: item.checkerSpec.unit,
+          hint: item.checkerSpec.hint
+            ? `Hint: ${item.checkerSpec.hint}`
+            : undefined,
+        }
+      : {
+          type: 'text',
+          expected: String(item.checkerSpec?.expected ?? ''),
+          hint: item.checkerSpec?.hint
+            ? `Hint: ${item.checkerSpec.hint}`
+            : undefined,
+        }
+    : undefined
+  // Deterministic items keep the legacy staging: the model answer
+  // is offered only after a correct check, never as a pre-check
+  // reveal. Rubric items reveal rubric + model together, then
+  // take the 1–5 self-rating that posts savePractice.
+  const model = deterministic ? (
+    checkOk && item.modelAnswer ? (
+      <p>{item.modelAnswer}</p>
+    ) : undefined
+  ) : item.rubric || item.modelAnswer ? (
+    <>
+      {item.rubric ? (
+        <>
+          <h3>Rubric</h3>
+          <p>{item.rubric}</p>
+        </>
+      ) : null}
+      {item.modelAnswer ? (
+        <>
+          <h3>Model answer</h3>
+          <p>{item.modelAnswer}</p>
+        </>
+      ) : null}
+    </>
+  ) : undefined
+  return (
+    <article className="geo-practice-item">
+      <PracticePanel
+        heading={null}
+        prompt={<p>{item.prompt}</p>}
+        extras={
+          <p className="geo-meta">Draft kept in this browser.</p>
+        }
+        storageKey={`geography:draft:${unitId}:${item.id}`}
+        checker={checker}
+        onCheck={(result) => {
+          setCheckOk(result.ok)
+          void geo.post({
+            type: 'savePractice',
+            questionId: `${unitId}:${item.id}`,
+            rating: result.rating,
+            durationSec: 0,
+          })
+        }}
+        model={model}
+        modelLabel={
+          deterministic
+            ? 'Reveal model answer'
+            : 'Reveal rubric and model answer'
+        }
+        modelHeading={deterministic ? 'Model answer' : 'Rubric and model answer'}
+        rating={!deterministic}
+        onRating={(rating) =>
+          void geo.post({
+            type: 'savePractice',
+            questionId: `${unitId}:${item.id}`,
+            rating,
+            durationSec: 0,
+          })
+        }
+      />
+    </article>
   )
 }

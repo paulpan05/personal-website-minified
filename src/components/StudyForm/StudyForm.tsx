@@ -24,13 +24,15 @@
  *
  * Extensions (UI convergence): SrsDeck is the SM-2 session deck
  * (Again/Hard/Good/Easy through gradeCardSm2) for surfaces with
- * saved card rows; FlashcardDeck stays the simple Again/Known deck.
+ * saved card rows; FlashcardDeck stays the simple Again/Known deck
+ * (initialIndex/onIndexChange resume a synced deck position).
  * QuizPanel adds a deterministic shuffleSeed, allowChange, a
  * storage adapter (storageKey remains the localStorage sugar), and
- * finishedActions. PracticePanel takes ReactNode rubric criteria,
- * an extras slot, a structured/descriptive checker, onSave, and an
- * opt-in 1–5 self-rating. All pre-existing props keep their exact
- * meaning and defaults.
+ * finishedActions. PracticePanel takes ReactNode rubric criteria
+ * (optionally staged behind a reveal), an extras slot, a
+ * structured/descriptive checker, onSave, and an opt-in 1–5
+ * self-rating. All pre-existing props keep their exact meaning
+ * and defaults.
  */
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import { onTabListKeyDown } from '@/components/Study/tablist'
@@ -114,18 +116,28 @@ export function FlashcardDeck({
   cards,
   onGrade,
   heading = 'Flashcards',
+  initialIndex = 0,
+  onIndexChange,
 }: {
   cards: SharedCard[]
   onGrade?: (index: number, known: boolean) => void
   heading?: string
+  /** Resume position (e.g. a synced cards.index setting); clamped. */
+  initialIndex?: number
+  /** Fires on every position change, grading advance included. */
+  onIndexChange?: (index: number) => void
 }) {
-  const [index, setIndex] = useState(0)
+  const [index, setIndex] = useState(() =>
+    Math.max(0, Math.min(cards.length - 1, Math.trunc(initialIndex) || 0)),
+  )
   const [revealed, setRevealed] = useState(false)
   const card = cards[index]
   if (!card) return null
   const go = (next: number) => {
+    const clamped = Math.max(0, Math.min(cards.length - 1, next))
     setRevealed(false)
-    setIndex(Math.max(0, Math.min(cards.length - 1, next)))
+    setIndex(clamped)
+    if (clamped !== index) onIndexChange?.(clamped)
   }
   const grade = (known: boolean) => {
     onGrade?.(index, known)
@@ -927,6 +939,7 @@ function isCheckerSpec(
  */
 export function PracticePanel({
   title,
+  heading,
   prompt,
   rubric = [],
   model,
@@ -945,8 +958,11 @@ export function PracticePanel({
   onRating,
   initialChecked,
   onCheckedChange,
+  rubricInitiallyHidden = false,
 }: {
   title?: ReactNode
+  /** Null hides the heading (multi-item practice lists carry their own). */
+  heading?: ReactNode | null
   prompt: ReactNode
   rubric?: ReactNode[]
   model?: ReactNode
@@ -965,8 +981,16 @@ export function PracticePanel({
   onRating?: (rating: number) => void
   initialChecked?: boolean[]
   onCheckedChange?: (checked: boolean[]) => void
+  /**
+   * Stage the rubric behind an explicit reveal (Earth practice:
+   * criteria name expected values, so they must not show before
+   * the attempt). Checked state still restores from
+   * `initialChecked` and reports through `onCheckedChange`.
+   */
+  rubricInitiallyHidden?: boolean
 }) {
   const [attempt, setAttempt] = useState('')
+  const [rubricShown, setRubricShown] = useState(!rubricInitiallyHidden)
   const [checked, setChecked] = useState<boolean[]>(() =>
     rubric.map((_, i) => Boolean(initialChecked?.[i])),
   )
@@ -1023,7 +1047,12 @@ export function PracticePanel({
 
   return (
     <section aria-label="Practice">
-      <h2>{title !== undefined ? <>Practice: {title}</> : 'Practice'}</h2>
+      {heading !== null ? (
+        <h2>
+          {heading ??
+            (title !== undefined ? <>Practice: {title}</> : 'Practice')}
+        </h2>
+      ) : null}
       <div>{prompt}</div>
       {extras}
       {checker !== undefined && !spec ? <div>{checker as ReactNode}</div> : null}
@@ -1051,7 +1080,19 @@ export function PracticePanel({
           }}
         />
       </label>
-      {rubric.length > 0 ? (
+      {rubric.length > 0 && !rubricShown ? (
+        <div className="sf-controls">
+          <button
+            type="button"
+            className="sf-pill"
+            aria-expanded={false}
+            onClick={() => setRubricShown(true)}
+          >
+            Reveal rubric to self-check
+          </button>
+        </div>
+      ) : null}
+      {rubric.length > 0 && rubricShown ? (
         <>
           <h3>Self-check rubric</h3>
           {rubric.map((criterion, i) => (

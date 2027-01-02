@@ -53,6 +53,17 @@ so existing sessions restore.
   inputs/selects (was raw unstyled), unit Cards/Quiz/Practice
   route links + status buttons as pills, SRS grade pills
   (Again/Hard/Good/Easy), quiz option pills with semantic states.
+- **Earth & Astronomy, Geography** — unit Learn/Cards/Quiz/
+  Practice tabs (lecture, diagrams/maps inside Learn), shared
+  cards/quiz/practice panels. Synced settings keep their legacy
+  shapes through QuizPanel storage adapters (Earth
+  `quiz.answers` record + `quiz.recorded` fingerprint,
+  `cards.index`, `practice.checked`; Geography
+  `geography.quiz.<unit>` `{a, done}`, practice draft keys);
+  checkers preserved (Earth numeric + staged rubric, Geography
+  deterministic numeric/text with model answer only after a
+  correct check, rubric + self-rating). Orphan per-surface
+  panel/button CSS deleted.
 - **Study + Economics** — already the standard (`StudySection`).
 
 ## Residual (named, not migrated here)
@@ -60,13 +71,11 @@ so existing sessions restore.
 - **Biology Practice panel** — bespoke (code starter/checker,
   save separate from reveal); controls are pill classes, panel is
   not `PracticePanel`.
-- **Art, Math, Geography, Earth & Astronomy** — bespoke inline
-  cards/quiz/practice with surface semantics (Art SM2 quality +
-  visuals and radio-fieldset quiz, Math KaTeX + graded-set cards,
-  Geography setting-persisted quiz answers, Earth numeric-check
-  practice placed before cards). Their primary buttons are already
-  pill-styled per-surface (`*-button`); panel migration needs
-  per-surface behavior decisions, not a mechanical swap.
+- **Art, Math** — bespoke inline cards/quiz/practice with
+  surface semantics (Art SM2 quality + visuals and radio-fieldset
+  quiz, Math KaTeX + graded-set cards). Their primary buttons are
+  already pill-styled per-surface (`*-button`); panel migration
+  needs per-surface behavior decisions, not a mechanical swap.
 - **Physics, Apologetics** — route-based cards/quiz/practice
   (separate pages, SRS queues, rubric prompt lists); History got
   pill controls for its routes, these two still use their own
