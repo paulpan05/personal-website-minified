@@ -5857,7 +5857,7 @@
        ]
       },
       {
-       "text": "Forward rates equal expected future spot rates only if term premiums are zero, which evidence rejects as a general claim.",
+       "text": "A given forward rate equals the expected future spot rate only if that forward’s own forward premium is zero; yield term premiums at other maturities can be nonzero while one forward premium is zero, and evidence rejects zero premiums as a general claim.",
        "sourceRefs": [
         {
          "sourceId": "bkm",
@@ -6017,7 +6017,7 @@
      ]
     },
     {
-     "text": "Forward rates equal expected future spot rates only if term premiums are zero, which evidence rejects as a general claim.",
+     "text": "A given forward rate equals the expected future spot rate only if that forward’s own forward premium is zero; yield term premiums at other maturities can be nonzero while one forward premium is zero, and evidence rejects zero premiums as a general claim.",
      "sourceRefs": [
       {
        "sourceId": "bkm",
@@ -9941,7 +9941,7 @@
     "Inflation expectations are perfectly anchored",
     "Bonds are issued by a sovereign government",
     "The yield curve slopes upward at all maturities",
-    "Term premiums are zero across the curve"
+    "The forward premium for that specific forward is zero"
    ],
    "correct": 3,
    "explanation": "Forwards embed term premium; equality needs that premium to vanish.",

@@ -4595,7 +4595,7 @@
        ]
       },
       {
-       "text": "Self-custody removes counterparty risk and adds operational risk: backup, inheritance, and error handling become the holder's problem.",
+       "text": "Self-custody removes reliance on a custodian (issuer or redemption counterparty exposure can remain) and adds operational risk: backup, inheritance, and error handling become the holder's problem.",
        "sourceRefs": [
         {
          "sourceId": "cftc-digital-asset-terms",
@@ -4604,7 +4604,7 @@
        ]
       },
       {
-       "text": "Exchange custody means the customer typically holds a claim on the exchange under its account terms, exposed to its solvency, security, and honesty; whether customer assets are segregated customer property or part of the exchange's estate depends on those terms, segregation practice, and jurisdiction — precisely the contested question in exchange failures.",
+       "text": "Exchange custody means the customer typically holds a claim on the exchange under its account terms, exposed to its solvency, security, and honesty; whether customer assets are segregated customer property or part of the exchange's estate depends on those terms, segregation practice, and jurisdiction — precisely the legal question that decides outcomes in exchange failures.",
        "sourceRefs": [
         {
          "sourceId": "cftc-digital-asset-terms",
@@ -4729,7 +4729,7 @@
      ]
     },
     {
-     "text": "Self-custody removes counterparty risk and adds operational risk: backup, inheritance, and error handling become the holder's problem.",
+     "text": "Self-custody removes reliance on a custodian (issuer or redemption counterparty exposure can remain) and adds operational risk: backup, inheritance, and error handling become the holder's problem.",
      "sourceRefs": [
       {
        "sourceId": "cftc-digital-asset-terms",
@@ -4738,7 +4738,7 @@
      ]
     },
     {
-     "text": "Exchange custody means the customer typically holds a claim on the exchange under its account terms, exposed to its solvency, security, and honesty; whether customer assets are segregated customer property or part of the exchange's estate depends on those terms, segregation practice, and jurisdiction — precisely the contested question in exchange failures.",
+     "text": "Exchange custody means the customer typically holds a claim on the exchange under its account terms, exposed to its solvency, security, and honesty; whether customer assets are segregated customer property or part of the exchange's estate depends on those terms, segregation practice, and jurisdiction — precisely the legal question that decides outcomes in exchange failures.",
      "sourceRefs": [
       {
        "sourceId": "cftc-digital-asset-terms",
@@ -4866,10 +4866,10 @@
     {
      "tex": "\\text{Realised return}=\\dfrac{P_1-P_0+\\text{distributions}}{P_0}",
      "spoken": "realised return equals end price minus start price plus distributions, divided by start price",
-     "meaning": "Return arithmetic; past values do not predict future ones."
+     "meaning": "Return arithmetic; a realised return describes a past period and carries no guarantee about future returns."
     },
     {
-     "tex": "\\text{Loss on leveraged position}\\approx \\text{leverage}\\times \\text{price fall \\%}",
+     "tex": "\\text{Loss as fraction of initial equity (simple long, before costs)}\\approx \\text{leverage}\\times \\text{fractional price decline}",
      "spoken": "loss on a leveraged position approximately equals leverage times the percentage price fall",
      "meaning": "Why small price falls can wipe out margin."
     }
@@ -4895,7 +4895,7 @@
       "Exchange custody",
       "Exchange",
       "Firm solvency and security",
-      "Claim on the firm"
+      "Claim on the firm, depending on account terms, segregation and applicable law"
      ],
      [
       "Insured deposit",
@@ -7319,7 +7319,7 @@
     "Custody involves counterparty risk here"
    ],
    "correct": 0,
-   "explanation": "Guaranteed high, steady returns contradict documented volatility and headline fraud typologies. The other statements are accurate warnings.",
+   "explanation": "Guaranteed high, steady returns match documented fraud typologies and contradict the asset’s documented volatility; treat the promise as a warning sign. The other statements are accurate warnings.",
    "sourceRefs": [
     {
      "sourceId": "cftc-virtual-currency-risks",

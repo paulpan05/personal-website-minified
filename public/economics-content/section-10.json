@@ -4503,7 +4503,7 @@
    "accelerated": true,
    "entry": {
     "why": "Housing is the largest expense for many households, and in high-demand cities limited building can restrict growth; in low-demand or shrinking cities it does not bind in the same way. Land economics, zoning incidence and rent-control evidence by design are where spatial equilibrium meets policy most consequentially.",
-    "plainAnswer": "Land near productive centers is valuable because access is valuable, so rents fall with distance to compensate households for rising transport costs, until bid rent reaches the agricultural rent at the city fringe. Restricting building where demand is high raises prices and transfers wealth to incumbent owners. Rent control protects sitting tenants and, depending on design, discourages maintenance and new supply; the design details decide the size of each effect.",
+    "plainAnswer": "Land near productive centers is valuable because access is valuable, so in the simplified single-centre city model, rents fall with distance to compensate households for rising transport costs (multiple centres and amenities can change the gradient), until bid rent reaches the agricultural rent at the city fringe. Restricting building where demand is high raises prices and transfers wealth to incumbent owners. Rent control protects sitting tenants and, depending on design, discourages maintenance and new supply; the design details decide the size of each effect.",
     "canSay": [
      "Derive the bid-rent gradient from commuting costs and land substitution.",
      "Trace zoning incidence: who gains and who loses when supply is restricted in high-demand places.",
@@ -4580,7 +4580,7 @@
        ]
       },
       {
-       "text": "Incidence falls predictably: incumbent owners gain scarcity value, renters and would-be entrants lose, and employers face higher wage demands to compensate for housing costs.",
+       "text": "Incidence is predictable in direction only with care: owners of existing housing can gain scarcity value, while owners of developable land can lose redevelopment rights, renters and would-be entrants lose, and employers face higher wage demands to compensate for housing costs.",
        "sourceRefs": [
         {
          "sourceId": "osullivan-urban-economics-9e",
@@ -4612,7 +4612,7 @@
        ]
       },
       {
-       "text": "Design changes predictions: vacancy decontrol lets rents reset between tenancies in existing units, which protects maintenance and turnover incentives there; a separate new-construction exemption is what preserves incentives to supply new units, and tying allowed increases to costs protects maintenance. Evaluating 'rent control' without design is meaningless.",
+       "text": "Design changes predictions: vacancy decontrol lets rents reset between tenancies, which strengthens landlords’ incentive to obtain vacant possession while incumbent tenants still have strong incentives to stay, so mobility effects are ambiguous; maintenance effects depend on enforcement and vacancy incentives. A separate new-construction exemption preserves incentives to supply new units, and tying allowed increases to qualifying costs can mitigate maintenance disincentives depending on compliance. Evaluating 'rent control' without design is meaningless.",
        "sourceRefs": [
         {
          "sourceId": "osullivan-urban-economics-9e",
@@ -4662,7 +4662,7 @@
        ]
       },
       {
-       "text": "Affordability is a ratio, not a price: incomes, transport costs and unit size belong in the measure, since cheap housing far from jobs can be expensive access.",
+       "text": "Affordability is usually measured as a housing-cost-to-income ratio or by income left after housing costs, not by price alone: incomes, transport costs and unit size belong in the measure, since cheap housing far from jobs can be expensive access.",
        "sourceRefs": [
         {
          "sourceId": "osullivan-urban-economics-9e",
@@ -4738,7 +4738,7 @@
      ]
     },
     {
-     "text": "Incidence falls predictably: incumbent owners gain scarcity value, renters and would-be entrants lose, and employers face higher wage demands to compensate for housing costs.",
+     "text": "Incidence is predictable in direction only with care: owners of existing housing can gain scarcity value, while owners of developable land can lose redevelopment rights, renters and would-be entrants lose, and employers face higher wage demands to compensate for housing costs.",
      "sourceRefs": [
       {
        "sourceId": "osullivan-urban-economics-9e",
@@ -4765,7 +4765,7 @@
      ]
     },
     {
-     "text": "Design changes predictions: vacancy decontrol lets rents reset between tenancies in existing units, which protects maintenance and turnover incentives there; a separate new-construction exemption is what preserves incentives to supply new units, and tying allowed increases to costs protects maintenance. Evaluating 'rent control' without design is meaningless.",
+     "text": "Design changes predictions: vacancy decontrol lets rents reset between tenancies, which strengthens landlords’ incentive to obtain vacant possession while incumbent tenants still have strong incentives to stay, so mobility effects are ambiguous; maintenance effects depend on enforcement and vacancy incentives. A separate new-construction exemption preserves incentives to supply new units, and tying allowed increases to qualifying costs can mitigate maintenance disincentives depending on compliance. Evaluating 'rent control' without design is meaningless.",
      "sourceRefs": [
       {
        "sourceId": "osullivan-urban-economics-9e",
@@ -4810,7 +4810,7 @@
      ]
     },
     {
-     "text": "Affordability is a ratio, not a price: incomes, transport costs and unit size belong in the measure, since cheap housing far from jobs can be expensive access.",
+     "text": "Affordability is usually measured as a housing-cost-to-income ratio or by income left after housing costs, not by price alone: incomes, transport costs and unit size belong in the measure, since cheap housing far from jobs can be expensive access.",
      "sourceRefs": [
       {
        "sourceId": "osullivan-urban-economics-9e",
@@ -6876,7 +6876,7 @@
    "id": "housing-land-zoning-rent-control-10.9-card-3",
    "unitId": "housing-land-zoning-rent-control",
    "front": "How does supply elasticity change demand-shock outcomes?",
-   "back": "Elastic supply yields building at stable prices; inelastic supply yields price growth with little building.",
+   "back": "Elastic supply produces relatively more construction and smaller price increases; inelastic supply yields price growth with little building.",
    "sourceRefs": [
     {
      "sourceId": "osullivan-urban-economics-9e",
@@ -8072,10 +8072,10 @@
     "Residents there have higher incomes by definition",
     "Transport costs are always higher there",
     "Demand elasticity is zero in constrained cities",
-    "Supply elasticity is low, so quantity cannot respond"
+    "Supply elasticity is low, so quantity responds relatively little"
    ],
    "correct": 3,
-   "explanation": "Price change scales inversely with supply elasticity.",
+   "explanation": "Price change scales inversely with the sum of supply elasticity and absolute demand elasticity.",
    "sourceRefs": [
     {
      "sourceId": "osullivan-urban-economics-9e",
@@ -8128,7 +8128,7 @@
    "options": [
     "Supply is highly elastic",
     "Recipients can move freely between cities",
-    "Supply is inelastic and cannot expand",
+    "Supply is relatively inelastic and expands only a little",
     "Land values are taxed at high rates"
    ],
    "correct": 2,

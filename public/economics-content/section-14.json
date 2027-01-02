@@ -144,7 +144,7 @@
    "accelerated": true,
    "entry": {
     "why": "Every bond, loan and derivative price in this section is a claim about discount rates at different maturities; the yield curve is where those rates live.",
-    "plainAnswer": "A yield curve plots the interest rate for each maturity. Spot rates discount a single future payment; forward rates are the future short rates implied by today's spot rates; bootstrapping extracts spot rates one maturity at a time from traded bond prices. An upward slope mixes expected future short rates with a term premium for holding long bonds; evidence that forwards over-predict future spot rates counts against the pure-expectations reading, while the size of the term premium remains model-dependent and must be argued, not read off the chart.",
+    "plainAnswer": "A yield curve plots the interest rate for each maturity. Spot rates discount a single future payment; forward rates are break-even future borrowing rates implied by today's spot rates, not forecasts of realised rates; bootstrapping extracts spot rates one maturity at a time from traded bond prices. An upward slope mixes expected future short rates with a term premium for holding long bonds; evidence that forwards over-predict future spot rates counts against the pure-expectations reading, while the size of the term premium remains model-dependent and must be argued, not read off the chart.",
     "canSay": [
      "I can bootstrap spot rates from par-bond prices and derive implied forwards.",
      "I can separate the expectations and term-premium readings of a curve slope."
@@ -554,7 +554,7 @@
    ],
    "tradeoffs": [
     {
-     "text": "Bootstrapping exact instruments versus smoothing: exactness preserves arbitrage consistency but passes quote noise into forwards.",
+     "text": "Bootstrapping exact instruments versus smoothing: exact repricing establishes calibration to the input prices; arbitrage consistency also needs coherent inputs and valid discount factors and interpolation but passes quote noise into forwards.",
      "synthesis": {
       "justification": "Original synthesis of the trade-offs in unit 14.1 (Yield curves — spot/forward rates, bootstrapping, expectations vs term premium), drawn from its cited reading."
      }

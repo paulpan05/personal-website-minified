@@ -5840,7 +5840,7 @@
    "normalWeek": 5,
    "accelerated": false,
    "entry": {
-    "why": "Prudential rules keep firms alive; conduct rules decide whether surviving firms treated customers fairly. Mis-selling scandals show solvency and fairness are separate failures.",
+    "why": "Prudential rules reduce firm failure risk and protect financial resilience; conduct rules decide whether surviving firms treated customers fairly. Mis-selling scandals show solvency and fairness are separate failures.",
     "plainAnswer": "Conduct regulation targets how products are designed, sold and serviced: clear disclosure, suitability or best-interest duties, fair treatment in arrears and collections, and redress when firms break rules. Complaints data are an early-warning system, not just a mailbox. Consumer remedies typically escalate from the firm's own complaints process to an ombudsman or regulator complaint, and product standards — disclosure, suitability, cooling-off, redress — differ by jurisdiction and product, so the applicable route must be checked where the consumer lives.",
     "canSay": [
      "Distinguish disclosure, suitability and product-intervention tools.",
@@ -6045,6 +6045,12 @@
        "synthesis": {
         "justification": "Synthesis: outcome testing over document review."
        }
+      },
+      {
+       "text": "Dark patterns are interface designs that steer users toward choices against their interests — for example a pre-ticked add-on, a cancel button hidden behind several screens, or a countdown timer that resets.",
+       "synthesis": {
+        "justification": "Definition with interface examples."
+       }
       }
      ]
     }
@@ -6217,6 +6223,12 @@
      "synthesis": {
       "justification": "Synthesis: outcome testing over document review."
      }
+    },
+    {
+     "text": "Dark patterns are interface designs that steer users toward choices against their interests — for example a pre-ticked add-on, a cancel button hidden behind several screens, or a countdown timer that resets.",
+     "synthesis": {
+      "justification": "Definition with interface examples."
+     }
     }
    ],
    "tradeoffs": [
@@ -6269,12 +6281,12 @@
     {
      "tex": "\\text{Complaint rate}=\\frac{\\text{complaints}}{\\text{accounts}}\\times 10{,}000",
      "spoken": "complaint rate equals complaints per ten thousand accounts",
-     "meaning": "Denominators turn anecdotes into comparable rates."
+     "meaning": "Denominators turn anecdotes into comparable rates when period, complaint definitions, exposure base and reporting access are comparable."
     },
     {
      "tex": "\\text{Expected redress}=\\text{affected customers}\\times \\text{average harm}",
      "spoken": "expected redress equals affected customers times average harm",
-     "meaning": "Provisioning arithmetic for conduct failures."
+     "meaning": "Simplified full-redress arithmetic for conduct failures (affected customers times average harm; not accounting recognition or expected take-up)."
     }
    ],
    "figure": {
@@ -6309,7 +6321,7 @@
     "steps": [
      "Firm A: 2,000 complaints, 2m accounts: 10 per 10,000 accounts.",
      "Firm B: 600 complaints, 200,000 accounts: 30 per 10,000 accounts.",
-     "Raw counts rank A worse; rates rank B three times worse."
+     "Raw counts rank A worse; B’s recorded complaint rate per account is three times A’s, which alone does not prove three times the underlying harm."
     ],
     "result": "Always divide by exposure before ranking firms."
    },

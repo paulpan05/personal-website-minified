@@ -4603,7 +4603,7 @@
    "normalWeek": 4,
    "accelerated": false,
    "entry": {
-    "why": "In a panic, the central bank is the only institution that can create the settlement asset everyone is demanding. How it lends then decides whether a liquidity scramble becomes a depression — and what risks institutions take beforehand.",
+    "why": "In a panic, the domestic central bank is the only institution that can create domestic settlement balances (foreign-currency runs are a different problem). How it lends then decides whether a liquidity scramble becomes a depression — and what risks institutions take beforehand.",
     "plainAnswer": "The classic doctrine, associated with Bagehot, is to lend freely in a panic, at a penalty rate, against good collateral, to solvent institutions. Modern practice adds broad facilities for markets as well as banks, because runs now occur in repo and money markets; every extension trades crisis containment against moral hazard and fiscal entanglement.",
     "canSay": [
      "State the classic lender-of-last-resort doctrine and its rationale.",
@@ -4709,7 +4709,7 @@
        ]
       },
       {
-       "text": "In 2020 a dash for cash strained even government-bond market liquidity, and large-scale purchases plus facilities restored functioning.",
+       "text": "In the United States in 2020 a dash for cash strained even Treasury market liquidity; large-scale purchases plus facilities are credited with restoring functioning, though concurrent interventions make separate effects hard to identify.",
        "sourceRefs": [
         {
          "sourceId": "mishkin",
@@ -4759,7 +4759,7 @@
        ]
       },
       {
-       "text": "Valuing collateral at par rather than market in such a facility is a deliberate, debatable choice: it stops fire sales but subsidizes interest-rate risk taken earlier.",
+       "text": "Valuing below-par collateral at par rather than market in such a facility is a deliberate, debatable choice: it raises borrowing capacity (holding haircuts fixed), which can reduce forced selling, and it can subsidize interest-rate risk taken earlier — though the subsidy size depends on pricing, credit risk and recourse, not on the capacity increase alone.",
        "sourceRefs": [
         {
          "sourceId": "fed-btfp-2023",
@@ -4859,7 +4859,7 @@
      ]
     },
     {
-     "text": "In 2020 a dash for cash strained even government-bond market liquidity, and large-scale purchases plus facilities restored functioning.",
+     "text": "In the United States in 2020 a dash for cash strained even Treasury market liquidity; large-scale purchases plus facilities are credited with restoring functioning, though concurrent interventions make separate effects hard to identify.",
      "sourceRefs": [
       {
        "sourceId": "mishkin",
@@ -4904,7 +4904,7 @@
      ]
     },
     {
-     "text": "Valuing collateral at par rather than market in such a facility is a deliberate, debatable choice: it stops fire sales but subsidizes interest-rate risk taken earlier.",
+     "text": "Valuing below-par collateral at par rather than market in such a facility is a deliberate, debatable choice: it raises borrowing capacity (holding haircuts fixed), which can reduce forced selling, and it can subsidize interest-rate risk taken earlier — though the subsidy size depends on pricing, credit risk and recourse, not on the capacity increase alone.",
      "sourceRefs": [
       {
        "sourceId": "fed-btfp-2023",
@@ -5000,7 +5000,7 @@
     "steps": [
      "A bank pledges securities with market value 100; haircut 10% gives maximum borrowing of 90.",
      "If those securities are valued at par 110 instead, borrowing capacity rises to 99 at the same haircut.",
-     "The extra 9 is precisely the policy choice: more containment now, more subsidy to prior rate risk."
+     "The extra 9 of borrowing capacity is precisely the policy choice: more containment now, with any subsidy to prior rate risk depending on pricing, credit risk and recourse."
     ],
     "result": "Collateral valuation is where doctrine meets distributional choice."
    },
@@ -7011,7 +7011,7 @@
    "id": "lender-of-last-resort-crisis-lending-11.10-card-7",
    "unitId": "lender-of-last-resort-crisis-lending",
    "front": "Valuing collateral at par rather than market does what?",
-   "back": "Raises borrowing capacity and stops fire sales, but subsidizes interest-rate risk taken earlier.",
+   "back": "For below-par securities, raises borrowing capacity and can reduce fire sales; any subsidy to prior rate risk depends on pricing and recourse",
    "sourceRefs": [
     {
      "sourceId": "mishkin",
@@ -8262,7 +8262,7 @@
     "Raise inflation"
    ],
    "correct": 1,
-   "explanation": "Pricing above normal market rates ensures return to private funding when calm returns.",
+   "explanation": "Pricing at a penalty relative to normal times encourages return to private funding when calm returns; the policy-rate-plus-spread formula here is a stylized rule, not a guarantee of being above comparable private rates.",
    "sourceRefs": [
     {
      "sourceId": "mishkin",
@@ -8315,7 +8315,7 @@
    "options": [
     "Is standard market practice",
     "Eliminates moral hazard",
-    "Increases capacity and subsidizes prior rate risk",
+    "Increases capacity for below-par collateral; subsidy depends on pricing and recourse",
     "Reduces borrowing capacity"
    ],
    "correct": 2,
@@ -9234,7 +9234,7 @@
    "outline": [
     "Loan 460 at market; 496.8 at par",
     "Backstop rate 4.5% (hypothetical, dated as such)",
-    "Subsidy difference identified"
+    "Additional borrowing capacity identified, with subsidy implications discussed qualitatively"
    ],
    "sources": [
     {

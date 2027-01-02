@@ -4221,8 +4221,8 @@
    "normalWeek": 4,
    "accelerated": true,
    "entry": {
-    "why": "Returning cash to shareholders is a major corporate decision; theory says the form matters only through taxes, information, and agency — which is why practice is so varied.",
-    "plainAnswer": "Under perfect markets payout form is irrelevant (a dividend is offset by price drop; a buyback concentrates ownership); taxes, investor clienteles (who prefers which payout form), and signalling (what the choice communicates), and flexibility make dividends sticky and buybacks the flexible margin.",
+    "why": "Returning cash to shareholders is a major corporate decision; theory says the form matters only through frictions such as taxes, information, agency, transaction costs and financing constraints — which is why practice is so varied.",
+    "plainAnswer": "Under perfect markets payout form is irrelevant (a dividend is offset by price drop; a buyback concentrates ownership among holders who sell proportionately fewer shares than the company repurchases); taxes, investor clienteles (who prefers which payout form), and signalling (what the choice communicates), and flexibility make dividends sticky and buybacks the flexible margin.",
     "canSay": [
      "State payout irrelevance and its assumptions",
      "Compare dividends and buybacks on tax, flexibility, and signalling",
@@ -4624,7 +4624,7 @@
    "workedExample": {
     "title": "Same cash, two forms",
     "steps": [
-     "Firm value 50,000 (1,000 shares x 50), net income 200, EPS 0.200; distribute 100.",
+     "Equity market value 50,000 (1,000 shares x 50; all-equity benchmark), net income 200, EPS 0.200; distribute 100.",
      "Dividend: 0.10 per share; benchmark ex-dividend price 49.90; holder wealth 49.90+0.10 = 50.00 before tax.",
      "Buyback at 50 retires 2 shares; firm value 49,900 over 998 shares = 50.00 per share; EPS 200/998 = 0.2004 before funding cost.",
      "Neither form created wealth at fair prices; taxes, price paid versus intrinsic value, and signalling decide real outcomes."
