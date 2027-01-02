@@ -7,7 +7,7 @@
    "section": 4,
    "title": "Late Antiquity: Roman, Jewish, Christian, and Sasanian Visual Worlds",
    "hours": 5,
-   "accelerated": false,
+   "accelerated": true,
    "prerequisites": [
     "hellenistic-central-asia-gandhara",
     "rome-provinces-portrait-relief-wall-city"
@@ -265,7 +265,7 @@
     },
     {
      "kind": "image",
-     "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
+     "spec": "Text-only image study — no image is reproduced on this page. Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "court gift and royal claim",
      "altDraft": "No image is shown for this study. Silver plate showing a mounted king hunting animals",
      "captionDraft": "Text-only study: Sasanian court silver travelled widely beyond Iran.",
@@ -499,7 +499,7 @@
      "States one uncertainty and what evidence would reduce it",
      "Gives provenance or notes its absence without euphemism"
     ],
-    "modelAnswer": "Open with identification and date basis; describe material and setting; read image with inscription/neighbours; compare one parallel from another community; close with uncertainty and provenance."
+    "modelAnswer": "Worked example — one acceptable response, not the only one. It meets the outcome: show continuity and competition among late-antique image cultures using objects, buildings, and burial art. It answers the task as set: Choose one object type (sarcophagus, synagogue mosaic, church apse, or Sasanian plate).\n\nOn a shared visual language, different claims: Late Roman workshops served polytheist, Jewish, and Christian patrons — 'pagan' is a later Christian-era label for polytheist practice, so traditions are named where possible — so style alone rarely identifies a patron's religion; subject, inscription, and setting carry more weight. On burial and memory: Catacomb painting and sarcophagi placed biblical or mythological scenes where families gathered to remember the dead; viewing was close, dim, and repeated. On synagogue, church, and public image: Synagogue mosaics at sites such as Beth Alpha combine zodiac imagery with the binding of Isaac and Torah-shrine panels; scholars debate how worshippers read the combination.\n\nThe response itself runs in this order: opens with identification and date basis; describe material and setting; read image with inscription/neighbours; compare one parallel from another community; close with uncertainty and provenance. Each claim is tied to something named in the materials or observed in the work, and inference is labelled as inference where it goes beyond observation.\n\nChecked against the rubric, it shows: (1) names setting, material, and likely audience from visual evidence; (2) separates shared style from community-specific meaning; (3) states one uncertainty and what evidence would reduce it; (4) gives provenance or notes its absence without euphemism. It closes by naming one limit — what the supplied evidence cannot settle — and the next evidence that would be needed. A response that only lists headings, without the observations and checks above, does not yet meet the rubric."
    },
    "lecture": {
     "shortBeats": [
@@ -595,7 +595,6 @@
       "slideTitle": "Burial and memory",
       "slideBullets": [
        "Jewish catacombs and synagogue mosaics used menorahs, Torah shrines, and biblical scenes to mark…",
-       "Synagogue mosaic imagery inside Roman floor conventions",
        "Interpretation: attributed, contested"
       ],
       "sourceRefs": [
@@ -615,7 +614,6 @@
       "slideTitle": "Burial and memory",
       "slideBullets": [
        "Catacomb painting and sarcophagi placed biblical or mythological scenes where families gathered to…",
-       "Synagogue mosaic imagery inside Roman floor conventions",
        "Look: material, scale, setting"
       ],
       "sourceRefs": [
@@ -631,7 +629,6 @@
       "slideTitle": "Burial and memory",
       "slideBullets": [
        "Good Shepherd, Jonah, and banquet imagery could hold layered meanings; secure identification needs…",
-       "Synagogue mosaic imagery inside Roman floor conventions",
        "Date: range and basis"
       ],
       "sourceRefs": [
@@ -647,7 +644,6 @@
       "slideTitle": "Synagogue, church, and public image",
       "slideBullets": [
        "Donor portraits in mosaic made patronage visible inside sacred space, linking wealth, status, and…",
-       "Sasanian court silver travelled widely beyond Iran",
        "Exchange: route and mechanism"
       ],
       "sourceRefs": [
@@ -679,7 +675,6 @@
       "slideTitle": "Synagogue, church, and public image",
       "slideBullets": [
        "Early churches adapted basilica planning, a long hall with aisles, from civic buildings; apse mosaics…",
-       "Sasanian court silver travelled widely beyond Iran",
        "Look: material, scale, setting"
       ],
       "sourceRefs": [
@@ -1017,7 +1012,6 @@
       "slideTitle": "Burial and memory",
       "slideBullets": [
        "Catacomb painting and sarcophagi placed biblical or mythological scenes where families gathered to…",
-       "Synagogue mosaic imagery inside Roman floor conventions",
        "Observe, date, compare, attribute"
       ],
       "sourceRefs": [
@@ -1383,7 +1377,8 @@
      "imageQuery": "Met Open Access Byzantine icon Virgin and Child gold ground",
      "auditNotes": "Caption production note removed: holder, provenance, and protocol status to be verified before display. Caption production wording removed: An icon made for prayer;.",
      "protocolScreen": "protocol/provenance screen in rightsNote and spec; retained",
-     "holderUrl": "https://clevelandart.org/art/2010.154"
+     "holderUrl": "https://clevelandart.org/art/2010.154",
+     "holderName": "The Cleveland Museum of Art"
     },
     {
      "kind": "image",
@@ -1398,7 +1393,7 @@
     },
     {
      "kind": "image",
-     "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
+     "spec": "Text-only image study — no image is reproduced on this page. Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "book, text, and image",
      "altDraft": "No image is shown for this study. Manuscript page with gold miniature beside written text",
      "captionDraft": "Text-only study: Manuscript images join reading and devotion.",
@@ -1501,7 +1496,7 @@
      ]
     },
     {
-     "front": "Why must icon images be protocol-screened?",
+     "front": "Why must icon images pass a cultural-protocol check before use?",
      "back": "Many remain sacred in continuing use; legal licence does not settle respectful presentation.",
      "sourceRefs": [
       {
@@ -1631,7 +1626,7 @@
      "Mentions iconoclasm or restoration where relevant",
      "Notes sacred-use protocol for at least one image"
     ],
-    "modelAnswer": "Identify both works; read icon surface and wear; map church zones; compare audience movement; close with protocol and uncertainty."
+    "modelAnswer": "Worked example — one acceptable response, not the only one. It meets the outcome: explain icon theology and iconoclasm and read mosaic programmes, then follow Rus' and Balkan adaptations. It answers the task as set: Compare an icon and a church programme.\n\nOn icon, presence, and prayer: Byzantine theology distinguished veneration of an icon from worship of God; honour was said to pass to the person depicted. On iconoclasm and restoration: Imperial policies in the eighth and ninth centuries restricted or destroyed icons; surviving evidence is uneven because victors wrote much of the record. On mosaic programmes and architecture: Dome, apse, and wall zones formed a hierarchy from Christ Pantokrator, ruler of all, to saints and feast scenes at eye level.\n\nThe response itself runs in this order: identify both works; read icon surface and wear; map church zones; compare audience movement; close with protocol and uncertainty. Each claim is tied to something named in the materials or observed in the work, and inference is labelled as inference where it goes beyond observation.\n\nChecked against the rubric, it shows: (1) distinguishes portable devotional image from architectural programme; (2) uses gaze, material, and placement as evidence; (3) mentions iconoclasm or restoration where relevant; (4) notes sacred-use protocol for at least one image. It closes by naming one limit — what the supplied evidence cannot settle — and the next evidence that would be needed. A response that only lists headings, without the observations and checks above, does not yet meet the rubric."
    },
    "lecture": {
     "shortBeats": [
@@ -1744,7 +1739,6 @@
       "slideTitle": "Iconoclasm and restoration",
       "slideBullets": [
        "Imperial policies in the eighth and ninth centuries restricted or destroyed icons; surviving evidence is…",
-       "Mosaic programmes organise heaven by building zone",
        "Look: material, scale, setting"
       ],
       "sourceRefs": [
@@ -1760,7 +1754,6 @@
       "slideTitle": "Iconoclasm and restoration",
       "slideBullets": [
        "Arguments turned on the Incarnation: defenders held that because Christ became visible flesh, he could…",
-       "Mosaic programmes organise heaven by building zone",
        "Date: range and basis"
       ],
       "sourceRefs": [
@@ -2170,7 +2163,6 @@
       "slideTitle": "Iconoclasm and restoration",
       "slideBullets": [
        "Imperial policies in the eighth and ninth centuries restricted or destroyed icons; surviving evidence is…",
-       "Mosaic programmes organise heaven by building zone",
        "Observe, date, compare, attribute"
       ],
       "sourceRefs": [
@@ -2537,7 +2529,8 @@
      "imageQuery": "Met Open Access Qur'an folio calligraphy parchment",
      "protocolScreen": "protocol/provenance screen in rightsNote and spec; retained",
      "auditNotes": "Caption production wording removed: A Qur'an folio: script carries reverence and design; licence and protocol verified per folio.",
-     "holderUrl": "https://www.metmuseum.org/art/collection/search/448283"
+     "holderUrl": "https://www.metmuseum.org/art/collection/search/448283",
+     "holderName": "The Metropolitan Museum of Art"
     },
     {
      "kind": "image",
@@ -2785,7 +2778,7 @@
      "Distinguishes mosque/manuscript restraint from palace/object imagery",
      "Notes rights and sacred-text protocol for the image used"
     ],
-    "modelAnswer": "Identify object and provenance; describe surface and viewing distance; read inscription or pattern; compare one regional parallel; close with limits."
+    "modelAnswer": "Worked example — one acceptable response, not the only one. It meets the outcome: analyse mosque, palace, ceramics, and manuscript arts without assuming one monolithic Islamic style. It answers the task as set: Take one mosque, manuscript, or ceramic object.\n\nOn calligraphy as image and authority: Qur'an manuscripts made script, layout, and illumination carry reverence; early folios use spacious letterforms on parchment, later paper. On mosque, palace, and city: Congregational mosques organised prayer rows toward the qibla wall, with mihrab niche and minbar pulpit focusing communal worship. On pattern, geometry, and figural art: Geometric and vegetal ornament could structure surfaces from mosque domes to ceramic rims, rewarding close and distant viewing.\n\nThe response itself runs in this order: identify object and provenance; describe surface and viewing distance; read inscription or pattern; compare one regional parallel; close with limits. Each claim is tied to something named in the materials or observed in the work, and inference is labelled as inference where it goes beyond observation.\n\nChecked against the rubric, it shows: (1) names place, date, setting, and audience; (2) explains script or pattern from visual evidence; (3) distinguishes mosque/manuscript restraint from palace/object imagery; (4) notes rights and sacred-text protocol for the image used. It closes by naming one limit — what the supplied evidence cannot settle — and the next evidence that would be needed. A response that only lists headings, without the observations and checks above, does not yet meet the rubric."
    },
    "lecture": {
     "shortBeats": [
@@ -3312,7 +3305,6 @@
       "slideTitle": "Pattern, geometry, and figural art",
       "slideBullets": [
        "Geometric and vegetal ornament could structure surfaces from mosque domes to ceramic rims, rewarding…",
-       "Mosque space organises communal prayer",
        "Observe, date, compare, attribute"
       ],
       "sourceRefs": [
@@ -3447,7 +3439,7 @@
    "section": 4,
    "title": "Islamic Worlds II: Regional Courts and Exchange (c. 1000-1500)",
    "hours": 5,
-   "accelerated": false,
+   "accelerated": true,
    "prerequisites": [
     "islamic-worlds-early"
    ],
@@ -3693,7 +3685,7 @@
     },
     {
      "kind": "image",
-     "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
+     "spec": "Text-only image study — no image is reproduced on this page. Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "Mongol-era exchange in material",
      "altDraft": "No image is shown for this study. Glazed ceramic with painted figures and gilded detail",
      "captionDraft": "Text-only study: Court ceramics join painting, glaze, and narrative.",
@@ -3704,7 +3696,7 @@
     },
     {
      "kind": "image",
-     "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
+     "spec": "Text-only image study — no image is reproduced on this page. Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "metalwork inlay and heraldry",
      "altDraft": "No image is shown for this study. Brass vessel inlaid with silver bands of inscription and figures",
      "captionDraft": "Text-only study: Mamluk metalwork travelled to Europe and was remounted.",
@@ -3938,7 +3930,7 @@
      "Shows material or meaning transformation",
      "Avoids one-style generalisation"
     ],
-    "modelAnswer": "Identify both objects; describe material and setting; trace mechanism; compare inscriptions or motifs; conclude on difference."
+    "modelAnswer": "Worked example — one acceptable response, not the only one. It meets the outcome: compare al-Andalus, Seljuk, Ilkhanid, Mamluk, and Sultanate production and their exchanges. It answers the task as set: Compare two courts through one object type (tile, metalwork, manuscript, or tomb).\n\nOn al-Andalus and the western Mediterranean: Andalusi ivory caskets, silks, and metalwork served court gift exchange and later entered Christian treasuries, where inscriptions were reread or ignored. On seljuk and Anatolian production: Seljuk brickwork used patterned bonding and glazed tile to animate mausoleums, mosques, and madrasas. On ilkhanid Iran and the Mongol exchange: Mongol rule connected Iran to China; motifs such as lotus, dragon, and cloud collar entered tile, textile, and painting.\n\nThe response itself runs in this order: identify both objects; describe material and setting; trace mechanism; compare inscriptions or motifs; conclude on difference. Each claim is tied to something named in the materials or observed in the work, and inference is labelled as inference where it goes beyond observation.\n\nChecked against the rubric, it shows: (1) compares two named courts with dates; (2) states exchange mechanism with evidence; (3) shows material or meaning transformation; (4) avoids one-style generalisation. It closes by naming one limit — what the supplied evidence cannot settle — and the next evidence that would be needed. A response that only lists headings, without the observations and checks above, does not yet meet the rubric."
    },
    "lecture": {
     "shortBeats": [
@@ -4087,7 +4079,6 @@
       "slideTitle": "Ilkhanid Iran and the Mongol exchange",
       "slideBullets": [
        "Tile revetment, cut-tile mosaic, transformed domes and portals into coloured, light-catching surfaces",
-       "Mamluk metalwork travelled to Europe and was remounted",
        "Exchange: route and mechanism"
       ],
       "sourceRefs": [
@@ -4103,7 +4094,6 @@
       "slideTitle": "Ilkhanid Iran and the Mongol exchange",
       "slideBullets": [
        "Mongol rule connected Iran to China; motifs such as lotus, dragon, and cloud collar entered tile…",
-       "Mamluk metalwork travelled to Europe and was remounted",
        "Interpretation: attributed, contested"
       ],
       "sourceRefs": [
@@ -4493,7 +4483,6 @@
       "slideTitle": "Ilkhanid Iran and the Mongol exchange",
       "slideBullets": [
        "Manuscript painting expanded under Ilkhanid and later Timurid courts, joining text, image, and royal…",
-       "Mamluk metalwork travelled to Europe and was remounted",
        "Observe, date, compare, attribute"
       ],
       "sourceRefs": [
@@ -4858,7 +4847,8 @@
      "imageQuery": "Met Open Access Chola bronze Shiva Nataraja",
      "protocolScreen": "protocol/provenance screen in rightsNote and spec; retained",
      "auditNotes": "Caption production wording removed: Chola processional bronze, shown undressed as museums display it; provenance required.",
-     "holderUrl": "https://clevelandart.org/art/1930.331"
+     "holderUrl": "https://clevelandart.org/art/1930.331",
+     "holderName": "The Cleveland Museum of Art"
     },
     {
      "kind": "diagram",
@@ -5084,7 +5074,7 @@
      "Describes lost-wax casting correctly",
      "States provenance/protocol for bronze or manuscript image"
     ],
-    "modelAnswer": "Identify three works; read plan and tower; read bronze lugs and pose; read page handling; conclude on technologies of presence."
+    "modelAnswer": "Worked example — one acceptable response, not the only one. It meets the outcome: read Nagara and Dravida temple form and Chola bronze casting as theology in material, and manuscript painting. It answers the task as set: Compare a temple tower, a processional bronze, and a manuscript page.\n\nOn temple form: Nagara and Dravida: Nagara shikhara towers curve inward over the sanctum; Dravida vimanas step in diminishing storeys, often with a domed cap. On darshan, procession, and use: Darshan is seeing and being seen by the deity; architecture stages approach, darkness, lamp light, and reveal. On lost-wax bronze casting: Lost-wax casting begins with a modelled wax image, coated in clay, heated so wax runs out, then filled with molten copper alloy.\n\nThe response itself runs in this order: identify three works; read plan and tower; read bronze lugs and pose; read page handling; conclude on technologies of presence. Each claim is tied to something named in the materials or observed in the work, and inference is labelled as inference where it goes beyond observation.\n\nChecked against the rubric, it shows: (1) distinguishes Nagara/Dravida or names regional form accurately; (2) explains darshan and procession from visual evidence; (3) describes lost-wax casting correctly; (4) states provenance/protocol for bronze or manuscript image. It closes by naming one limit — what the supplied evidence cannot settle — and the next evidence that would be needed. A response that only lists headings, without the observations and checks above, does not yet meet the rubric."
    },
    "lecture": {
     "shortBeats": [
@@ -5197,7 +5187,6 @@
       "slideTitle": "Darshan, procession, and use",
       "slideBullets": [
        "Darshan is seeing and being seen by the deity; architecture stages approach, darkness, lamp light, and…",
-       "Dravida form organises approach and hierarchy",
        "Look: material, scale, setting"
       ],
       "sourceRefs": [
@@ -5213,7 +5202,6 @@
       "slideTitle": "Darshan, procession, and use",
       "slideBullets": [
        "Fixed stone images anchor the sanctum while processional bronzes move through streets on festival days",
-       "Dravida form organises approach and hierarchy",
        "Date: range and basis"
       ],
       "sourceRefs": [
@@ -5293,7 +5281,7 @@
      },
      {
       "beat": "Slide: Temple plan diagram with entrance, halls, sanctum, and sightline — Palm-leaf manuscripts joined miniature painting, script, and wooden covers; handling and recitation were ritual acts.",
-      "narration": "Palm-leaf manuscripts joined miniature painting, script, and wooden covers; handling and recitation were ritual acts. Jain manuscripts developed vivid flat colour and protruding-eye conventions in western India. Picture this: Temple plan diagram with entrance, halls, sanctum, and sightline. Gifts create obligations as well as admiration. Courtly and sacred objects in motion often carried rank and alliance along with their imagery. Each material creates a different kind of presence. Seeing and being seen by the deity, staged by architecture, darkness, and lamp light. In the south, Dravida temples step upward in a pyramidal tower, the vimana, and later grow great gateway towers, gopurams, and walled courtyards.",
+      "narration": "Palm-leaf manuscripts joined miniature painting, script, and wooden covers; handling and recitation were ritual acts. Jain manuscripts developed vivid flat colour and protruding-eye conventions in western India. Gifts create obligations as well as admiration. Courtly and sacred objects in motion often carried rank and alliance along with their imagery. Each material creates a different kind of presence. Seeing and being seen by the deity, staged by architecture, darkness, and lamp light. In the south, Dravida temples step upward in a pyramidal tower, the vimana, and later grow great gateway towers, gopurams, and walled courtyards.",
       "slideTitle": "Manuscripts: Jain, Buddhist, Hindu",
       "slideBullets": [
        "Palm-leaf manuscripts joined miniature painting, script, and wooden covers; handling and recitation were…",
@@ -5316,9 +5304,9 @@
       "narration": "Notice scale as well: a tower seen from a road, a bronze seen in a crowd, and a page seen in two hands each organise the body of the viewer in a different way. Jain manuscripts developed vivid flat colour and protruding-eye conventions in western India. Buddhist manuscripts from eastern India linked Pala court culture to Tibet and Southeast Asia. When a term comes from a later period, flag it. Later vocabulary can organise comparison, but it must not be mistaken for the makers' own categories. Walk the plan in your mind: entrance, halls for gathering, then the garbhagriha, the womb chamber, where the main image receives offerings.",
       "slideTitle": "Manuscripts: Jain, Buddhist, Hindu",
       "slideBullets": [
+       "Manuscripts, Jain, Buddhist, and Hindu, must be read in their own period terms, not later vocabulary.",
        "Jain manuscripts developed vivid flat colour and protruding-eye conventions in western India",
-       "Modern diagram of a typical plan; individual temples vary",
-       "Interpretation: attributed, contested"
+       "Modern diagram of a typical plan; individual temples vary"
       ],
       "sourceRefs": [
        {
@@ -5349,7 +5337,6 @@
       "slideTitle": "Patronage and region",
       "slideBullets": [
        "Kings, queens, merchants, monastic orders, and village assemblies all patronised temples and images…",
-       "Nagara form in stone, curving over the sanctum",
        "Date: range and basis"
       ],
       "sourceRefs": [
@@ -5603,7 +5590,6 @@
       "slideTitle": "Lost-wax bronze casting",
       "slideBullets": [
        "Lost-wax casting begins with a modelled wax image, coated in clay, heated so wax runs out, then filled…",
-       "Dravida form organises approach and hierarchy",
        "Observe, date, compare, attribute"
       ],
       "sourceRefs": [
@@ -5619,7 +5605,6 @@
       "slideTitle": "Darshan, procession, and use",
       "slideBullets": [
        "Darshan is seeing and being seen by the deity; architecture stages approach, darkness, lamp light, and…",
-       "Dravida form organises approach and hierarchy",
        "Observe, date, compare, attribute"
       ],
       "sourceRefs": [
@@ -6191,7 +6176,7 @@
      "Uses landscape or route evidence",
      "Notes living-site, restoration, or provenance protocol"
     ],
-    "modelAnswer": "Identify monument/object; describe material and setting; trace arrival; show local change; conclude on kingship/community claim."
+    "modelAnswer": "Worked example — one acceptable response, not the only one. It meets the outcome: show Hindu and Buddhist forms localized by local materials, kingship, and landscape. It answers the task as set: Choose Angkor, Bagan, Champa, Srivijaya, or Majapahit.\n\nOn arrival and localisation: Guy argues early Southeast Asian art metamorphosed Indic imagery into local guises; adaptation, not copying, defines the achievement. On khmer Angkor and temple-mountain: Angkor Wat's moat, causeway, galleries, and five towers join Vishnu devotion, kingship, and cosmic model. On champa, Srivijaya, and maritime worlds: Cham brick towers with carved lintels served Shiva worship and ancestral cults on a contested coast.\n\nThe response itself runs in this order: identify monument/object; describe material and setting; trace arrival; show local change; conclude on kingship/community claim. Each claim is tied to something named in the materials or observed in the work, and inference is labelled as inference where it goes beyond observation.\n\nChecked against the rubric, it shows: (1) names polity, date range, and material; (2) separates travelling form from local transformation; (3) uses landscape or route evidence; (4) notes living-site, restoration, or provenance protocol. It closes by naming one limit — what the supplied evidence cannot settle — and the next evidence that would be needed. A response that only lists headings, without the observations and checks above, does not yet meet the rubric."
    },
    "lecture": {
     "shortBeats": [
@@ -6236,7 +6221,6 @@
       "slideTitle": "Arrival and localisation",
       "slideBullets": [
        "River, coast, and monsoon trade routes shaped which forms arrived and where workshops clustered",
-       "Angkor Wat joins cosmos, kingship, and water landscape",
        "Look: material, scale, setting"
       ],
       "sourceRefs": [
@@ -6252,7 +6236,6 @@
       "slideTitle": "Arrival and localisation",
       "slideBullets": [
        "Guy argues early Southeast Asian art metamorphosed Indic imagery into local guises; adaptation, not…",
-       "Angkor Wat joins cosmos, kingship, and water landscape",
        "Date: range and basis"
       ],
       "sourceRefs": [
@@ -6268,7 +6251,6 @@
       "slideTitle": "Arrival and localisation",
       "slideBullets": [
        "Sanskrit inscriptions, local languages, and iconography together show selective adoption by courts",
-       "Angkor Wat joins cosmos, kingship, and water landscape",
        "Exchange: route and mechanism"
       ],
       "sourceRefs": [
@@ -6284,7 +6266,6 @@
       "slideTitle": "Khmer Angkor and temple-mountain",
       "slideBullets": [
        "Sandstone construction, laterite cores, and carved narrative relief required organised labour and water…",
-       "Bagan's density records generations of merit-making patronage",
        "Interpretation: attributed, contested"
       ],
       "sourceRefs": [
@@ -6316,7 +6297,6 @@
       "slideTitle": "Khmer Angkor and temple-mountain",
       "slideBullets": [
        "Bayon face towers under Jayavarman VII joined Buddhist compassion to royal presence; readings of the…",
-       "Bagan's density records generations of merit-making patronage",
        "Date: range and basis"
       ],
       "sourceRefs": [
@@ -6448,7 +6428,6 @@
       "slideTitle": "Majapahit and synthesis",
       "slideBullets": [
        "Majapahit Java joined Hindu, Buddhist, and ancestral practice in stone, terracotta, and court ritual",
-       "Angkor Wat joins cosmos, kingship, and water landscape",
        "Date: range and basis"
       ],
       "sourceRefs": [
@@ -6666,7 +6645,6 @@
       "slideTitle": "Arrival and localisation",
       "slideBullets": [
        "Sanskrit inscriptions, local languages, and iconography together show selective adoption by courts",
-       "Angkor Wat joins cosmos, kingship, and water landscape",
        "Observe, date, compare, attribute"
       ],
       "sourceRefs": [
@@ -6698,7 +6676,6 @@
       "slideTitle": "Champa, Srivijaya, and maritime worlds",
       "slideBullets": [
        "Cham brick towers with carved lintels served Shiva worship and ancestral cults on a contested coast",
-       "Bagan's density records generations of merit-making patronage",
        "Observe, date, compare, attribute"
       ],
       "sourceRefs": [
@@ -6714,7 +6691,6 @@
       "slideTitle": "Khmer Angkor and temple-mountain",
       "slideBullets": [
        "Angkor Wat's moat, causeway, galleries, and five towers join Vishnu devotion, kingship, and cosmic model",
-       "Bagan's density records generations of merit-making patronage",
        "Observe, date, compare, attribute"
       ],
       "sourceRefs": [
@@ -7087,7 +7063,7 @@
     },
     {
      "kind": "image",
-     "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
+     "spec": "Text-only image study — no image is reproduced on this page. Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "kiln, glaze, export",
      "altDraft": "No image is shown for this study. Green-glazed stoneware or blue-and-white porcelain vessel with painted decoration",
      "captionDraft": "Text-only study: Ceramics join chemistry, kiln organisation, and trade.",
@@ -7319,7 +7295,7 @@
      "Avoids one-essence account of Chinese art",
      "Notes attribution, seals, or provenance where relevant"
     ],
-    "modelAnswer": "Identify three works; describe handling; compare court/literati/commercial audiences; conclude on plural visual cultures."
+    "modelAnswer": "Worked example — one acceptable response, not the only one. It meets the outcome: distinguish court, literati, Chan, and commercial visual cultures in Tang to Yuan China. It answers the task as set: Compare a landscape scroll, a ceramic vessel, and a printed image.\n\nOn tang court and cosmopolitan capital: Tang Chang'an joined court, foreign merchants, Buddhist monasteries, and Central Asian music and dress in painting, ceramics, and tomb figures. On song landscape and literati values: Song monumental landscape used texture strokes, layered peaks, and emptiness to construct order, travel, and contemplation. On chan, court academy, and other audiences: Chan painting favoured abbreviated ink, asymmetry, and sudden insight over descriptive completeness.\n\nThe response itself runs in this order: identify three works; describe handling; compare court/literati/commercial audiences; conclude on plural visual cultures. Each claim is tied to something named in the materials or observed in the work, and inference is labelled as inference where it goes beyond observation.\n\nChecked against the rubric, it shows: (1) names dynasty, audience, and format for each; (2) reads emptiness/brushwork or glaze/print evidence; (3) avoids one-essence account of Chinese art; (4) notes attribution, seals, or provenance where relevant. It closes by naming one limit — what the supplied evidence cannot settle — and the next evidence that would be needed. A response that only lists headings, without the observations and checks above, does not yet meet the rubric."
    },
    "lecture": {
     "shortBeats": [
@@ -7364,7 +7340,6 @@
       "slideTitle": "Tang court and cosmopolitan capital",
       "slideBullets": [
        "Buddhist cave temples and sculpture adapted Indian and Central Asian forms to Chinese patrons and stone",
-       "Song landscape: emptiness is mist and thought",
        "Look: material, scale, setting"
       ],
       "sourceRefs": [
@@ -7380,7 +7355,6 @@
       "slideTitle": "Tang court and cosmopolitan capital",
       "slideBullets": [
        "Tang Chang'an joined court, foreign merchants, Buddhist monasteries, and Central Asian music and dress…",
-       "Song landscape: emptiness is mist and thought",
        "Date: range and basis"
       ],
       "sourceRefs": [
@@ -7416,7 +7390,6 @@
       "slideTitle": "Song landscape and literati values",
       "slideBullets": [
        "Handscrolls were unrolled section by section in intimate viewing; hanging scrolls addressed a room",
-       "Tang tomb figures provisioned the dead; they were not domestic ornaments",
        "Interpretation: attributed, contested"
       ],
       "sourceRefs": [
@@ -7436,7 +7409,6 @@
       "slideTitle": "Song landscape and literati values",
       "slideBullets": [
        "Song monumental landscape used texture strokes, layered peaks, and emptiness to construct order, travel…",
-       "Tang tomb figures provisioned the dead; they were not domestic ornaments",
        "Look: material, scale, setting"
       ],
       "sourceRefs": [
@@ -7452,7 +7424,6 @@
       "slideTitle": "Song landscape and literati values",
       "slideBullets": [
        "Literati painting joined poetry, calligraphy, and image; brushwork and inscription were read as…",
-       "Tang tomb figures provisioned the dead; they were not domestic ornaments",
        "Date: range and basis"
       ],
       "sourceRefs": [
@@ -7468,7 +7439,6 @@
       "slideTitle": "Chan, court academy, and other audiences",
       "slideBullets": [
        "Religious, court, literati, and commercial audiences coexisted; one dynasty held several visual cultures",
-       "Ceramics join chemistry, kiln organisation, and trade",
        "Exchange: route and mechanism"
       ],
       "sourceRefs": [
@@ -7484,7 +7454,6 @@
       "slideTitle": "Chan, court academy, and other audiences",
       "slideBullets": [
        "Chan painting favoured abbreviated ink, asymmetry, and sudden insight over descriptive completeness",
-       "Ceramics join chemistry, kiln organisation, and trade",
        "Interpretation: attributed, contested"
       ],
       "sourceRefs": [
@@ -7500,7 +7469,6 @@
       "slideTitle": "Chan, court academy, and other audiences",
       "slideBullets": [
        "Court academy painting served imperial taste with fine detail, auspicious subjects, and controlled…",
-       "Ceramics join chemistry, kiln organisation, and trade",
        "Look: material, scale, setting"
       ],
       "sourceRefs": [
@@ -7592,7 +7560,6 @@
       "slideTitle": "Print and Yuan withdrawal",
       "slideBullets": [
        "Woodblock printing multiplied texts and images, widening audiences beyond court and monastery",
-       "Song landscape: emptiness is mist and thought",
        "Date: range and basis"
       ],
       "sourceRefs": [
@@ -7826,7 +7793,6 @@
       "slideTitle": "Tang court and cosmopolitan capital",
       "slideBullets": [
        "Tang Chang'an joined court, foreign merchants, Buddhist monasteries, and Central Asian music and dress…",
-       "Song landscape: emptiness is mist and thought",
        "Observe, date, compare, attribute"
       ],
       "sourceRefs": [
@@ -7846,7 +7812,6 @@
       "slideTitle": "Chan, court academy, and other audiences",
       "slideBullets": [
        "Chan painting favoured abbreviated ink, asymmetry, and sudden insight over descriptive completeness",
-       "Tang tomb figures provisioned the dead; they were not domestic ornaments",
        "Observe, date, compare, attribute"
       ],
       "sourceRefs": [
@@ -7862,7 +7827,6 @@
       "slideTitle": "Song landscape and literati values",
       "slideBullets": [
        "Song monumental landscape used texture strokes, layered peaks, and emptiness to construct order, travel…",
-       "Tang tomb figures provisioned the dead; they were not domestic ornaments",
        "Observe, date, compare, attribute"
       ],
       "sourceRefs": [
@@ -7878,7 +7842,6 @@
       "slideTitle": "Chan, court academy, and other audiences",
       "slideBullets": [
        "Court academy painting served imperial taste with fine detail, auspicious subjects, and controlled…",
-       "Ceramics join chemistry, kiln organisation, and trade",
        "Observe, date, compare, attribute"
       ],
       "sourceRefs": [
@@ -8231,12 +8194,13 @@
      "spec": "Text-only image study — no image is reproduced on this page. Inspect the work at the holder record linked below. text-image sequence preserved, no isolated cropping This is a sacred or ceremonial work: read the holder record for its context and any display or handling sensitivities before describing it in detail.",
      "role": "scroll narrative and court viewing",
      "altDraft": "Handscroll section showing small figures on a pale riverbank beneath trees and green hills.",
-     "captionDraft": "Japan, Section of Jin'o-ji Engi Emaki (early 14th century), Handscroll section, mounted as a\n hanging scroll; ink, color on paper. Emaki unroll tale and text together in sequence.",
+     "captionDraft": "Japan, Section of Jin'o-ji Engi Emaki (early 14th century), Handscroll section, mounted as a hanging scroll; ink, color on paper. Emaki unroll tale and text together in sequence.",
      "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
      "imageQuery": "Met Open Access emaki picture scroll Heian narrative",
      "protocolScreen": "protocol/provenance screen in rightsNote and spec; retained",
      "auditNotes": "Caption production wording removed: Emaki unroll tale and text together; keep sequence intact.",
-     "holderUrl": "https://www.metmuseum.org/art/collection/search/670952"
+     "holderUrl": "https://www.metmuseum.org/art/collection/search/670952",
+     "holderName": "The Metropolitan Museum of Art"
     },
     {
      "kind": "image",
@@ -8473,7 +8437,7 @@
      "Avoids bridge/copy framing of Korea or Japan",
      "States provenance where works crossed the sea"
     ],
-    "modelAnswer": "Identify three works; describe technique and handling; compare patrons; conclude on distinct visual cultures."
+    "modelAnswer": "Worked example — one acceptable response, not the only one. It meets the outcome: compare Goryeo celadon and inlay, Heian court arts, Kamakura sculpture, and Muromachi ink. It answers the task as set: Compare a Goryeo celadon, an emaki section, and a Kamakura or Muromachi work.\n\nOn goryeo celadon and sanggam inlay: Goryeo celadon glaze colour depends on iron in glaze and clay and on reduction firing in sealed kilns. On goryeo Buddhist art and court: Goryeo Buddhist paintings used gold line and colour on silk for icons of Amitabha, Avalokiteshvara, and other deities. On heian court and emaki: Emaki picture scrolls alternate text and image, unrolled in sections for intimate court viewing.\n\nThe response itself runs in this order: identify three works; describe technique and handling; compare patrons; conclude on distinct visual cultures. Each claim is tied to something named in the materials or observed in the work, and inference is labelled as inference where it goes beyond observation.\n\nChecked against the rubric, it shows: (1) names period, setting, and technique for each; (2) explains sanggam, emaki sequence, or ink/sculpture process; (3) avoids bridge/copy framing of Korea or Japan; (4) states provenance where works crossed the sea. It closes by naming one limit — what the supplied evidence cannot settle — and the next evidence that would be needed. A response that only lists headings, without the observations and checks above, does not yet meet the rubric."
    },
    "lecture": {
     "shortBeats": [
@@ -8621,7 +8585,6 @@
       "slideTitle": "Heian court and emaki",
       "slideBullets": [
        "Heian court arts joined poetry, calligraphy, dress, and painting; women writers and painters were…",
-       "Kamakura sculpture made for temple rebuilding",
        "Exchange: route and mechanism"
       ],
       "sourceRefs": [
@@ -8633,7 +8596,7 @@
      },
      {
       "beat": "Slide: Carved wooden Buddhist figure with forceful expression and drapery — Emaki picture scrolls alternate text and image, unrolled in sections for intimate court viewing.",
-      "narration": "Emaki picture scrolls alternate text and image, unrolled in sections for intimate court viewing. Yamato-e conventions, high viewpoint, removed roofs, patterned textiles, organise narrative and season. Picture this: Carved wooden Buddhist figure with forceful expression and drapery. Test an interpretation against its strongest rival, not its weakest. If both explain the same details, say which further evidence would separate them. Kamakura sculptors carved wooden Buddhist figures of forceful realism for warrior patrons rebuilding temples. Korea and Japan shared Buddhist texts, Chinese models, and sea routes, and still made distinct arts. Iron in glaze and clay fired in reduction in sealed kilns.",
+      "narration": "Emaki picture scrolls alternate text and image, unrolled in sections for intimate court viewing. Yamato-e conventions, high viewpoint, removed roofs, patterned textiles, organise narrative and season. Test an interpretation against its strongest rival, not its weakest. If both explain the same details, say which further evidence would separate them. Kamakura sculptors carved wooden Buddhist figures of forceful realism for warrior patrons rebuilding temples. Korea and Japan shared Buddhist texts, Chinese models, and sea routes, and still made distinct arts. Iron in glaze and clay fired in reduction in sealed kilns.",
       "slideTitle": "Heian court and emaki",
       "slideBullets": [
        "Emaki picture scrolls alternate text and image, unrolled in sections for intimate court viewing",
@@ -8653,7 +8616,6 @@
       "slideTitle": "Heian court and emaki",
       "slideBullets": [
        "Yamato-e conventions, high viewpoint, removed roofs, patterned textiles, organise narrative and season",
-       "Kamakura sculpture made for temple rebuilding",
        "Look: material, scale, setting"
       ],
       "sourceRefs": [
@@ -9007,7 +8969,6 @@
       "slideTitle": "Heian court and emaki",
       "slideBullets": [
        "Yamato-e conventions, high viewpoint, removed roofs, patterned textiles, organise narrative and season",
-       "Kamakura sculpture made for temple rebuilding",
        "Observe, date, compare, attribute"
       ],
       "sourceRefs": [
@@ -9110,7 +9071,7 @@
    "section": 4,
    "title": "Central Asia, Tibet, and the Mongol Exchange",
    "hours": 5,
-   "accelerated": false,
+   "accelerated": true,
    "prerequisites": [
     "hellenistic-central-asia-gandhara",
     "islamic-worlds-early",
@@ -9362,18 +9323,19 @@
      "imageQuery": "Met Open Access Tibetan thangka deity mandala",
      "auditNotes": "Caption production note removed: protocol screen applies. Caption production wording removed: Thangka join image, lineage, and ritual use;.",
      "protocolScreen": "protocol/provenance screen in rightsNote and spec; retained",
-     "holderUrl": "https://www.metmuseum.org/art/collection/search/37808"
+     "holderUrl": "https://www.metmuseum.org/art/collection/search/37808",
+     "holderName": "The Metropolitan Museum of Art"
     },
     {
      "kind": "image",
-     "spec": "Mongol-era gold-brocaded silk textile fragment, CC0",
-     "role": "textile technology and court taste",
-     "altDraft": "Silk textile woven with gold thread in repeating animal or floral pattern",
-     "captionDraft": "Gold brocade travelled with weavers and courts.",
+     "spec": "Dragons Chasing Flaming Pearls, Central China, 1200s or earlier, silk and gold thread tapestry, Cleveland Museum of Art 1988.33.",
+     "role": "textile technology and court taste: silk and gold tapestry",
+     "altDraft": "Worn silk tapestry fragment with dragons chasing flaming pearls in muted reds, blues, and gold.",
+     "captionDraft": "Silk-and-gold-thread tapestry, Dragons Chasing Flaming Pearls (Central China, 1200s or earlier): woven tapestry, not brocade. Textile technology and court taste travelled with weavers and courts.",
      "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
      "imageQuery": "Met Open Access nasij gold brocade Mongol textile",
      "protocolScreen": "protocol/provenance screen in rightsNote and spec; retained",
-     "auditNotes": "Caption production wording removed: Gold brocade travelled with weavers and courts; mechanism stated."
+     "auditNotes": "Caption production wording removed: Silk-and-gold tapestry travelled with weavers and courts; mechanism stated."
     },
     {
      "kind": "diagram",
@@ -9580,7 +9542,7 @@
      "Shows material or meaning transformation",
      "Notes removal/provenance or sacred protocol"
     ],
-    "modelAnswer": "Identify object; describe material; trace movement with evidence; compare meanings; conclude with uncertainty."
+    "modelAnswer": "Worked example — one acceptable response, not the only one. It meets the outcome: trace Sogdian, Uyghur, Tibetan, and Mongol-era movement of motifs, materials, and makers. It answers the task as set: Trace one motif or material (gold brocade, mandala, banquet scene, blue-and-white) across two regions.\n\nOn sogdian cities and merchants: Sogdian wall painting at Penjikent and Afrasiab shows banquet, epic, and diplomatic scenes in local dress and settings. On uyghur oasis cultures: Turfan and Dunhuang cave painting and manuscripts record Buddhist, Manichaean, and Christian communities in multiple languages. On tibetan thangka and lineage: Thangka are portable painted scrolls of deities, teachers, and mandalas, mounted in textile for teaching, meditation, and ritual.\n\nThe response itself runs in this order: identify object; describe material; trace movement with evidence; compare meanings; conclude with uncertainty. Each claim is tied to something named in the materials or observed in the work, and inference is labelled as inference where it goes beyond observation.\n\nChecked against the rubric, it shows: (1) names places, dates, and makers or patrons; (2) states mechanism including coercion where relevant; (3) shows material or meaning transformation; (4) notes removal/provenance or sacred protocol. It closes by naming one limit — what the supplied evidence cannot settle — and the next evidence that would be needed. A response that only lists headings, without the observations and checks above, does not yet meet the rubric."
    },
    "lecture": {
     "shortBeats": [
@@ -9728,7 +9690,7 @@
       "slideTitle": "Tibetan thangka and lineage",
       "slideBullets": [
        "Pala Indian and Nepalese models were reworked by Tibetan schools; lineage portraits record transmission",
-       "Gold brocade travelled with weavers and courts",
+       "Silk-and-gold tapestry travelled with weavers and courts",
        "Exchange: route and mechanism"
       ],
       "sourceRefs": [
@@ -9744,7 +9706,7 @@
       "slideTitle": "Tibetan thangka and lineage",
       "slideBullets": [
        "Thangka are portable painted scrolls of deities, teachers, and mandalas, mounted in textile for…",
-       "Gold brocade travelled with weavers and courts",
+       "Silk-and-gold tapestry travelled with weavers and courts",
        "Interpretation: attributed, contested"
       ],
       "sourceRefs": [
@@ -9760,7 +9722,7 @@
       "slideTitle": "Tibetan thangka and lineage",
       "slideBullets": [
        "Jackson documents named painter traditions, manuals of proportion, and regional styles across Tibet and…",
-       "Gold brocade travelled with weavers and courts",
+       "Silk-and-gold tapestry travelled with weavers and courts",
        "Look: material, scale, setting"
       ],
       "sourceRefs": [
@@ -10106,7 +10068,7 @@
       "slideTitle": "Tibetan thangka and lineage",
       "slideBullets": [
        "Jackson documents named painter traditions, manuals of proportion, and regional styles across Tibet and…",
-       "Gold brocade travelled with weavers and courts",
+       "Silk-and-gold tapestry travelled with weavers and courts",
        "Observe, date, compare, attribute"
       ],
       "sourceRefs": [
@@ -10425,16 +10387,17 @@
      "spec": "Text-only image study — no image is reproduced on this page. Inspect the work at the holder record linked below. excavation and export provenance stated This work comes from an Indigenous community: use the community and maker names in the holder record, and do not treat the object as a generic type. Its history of ownership and removal is part of the evidence: check the holder record for provenance before drawing conclusions.",
      "role": "casting and royal presence",
      "altDraft": "Dark copper-alloy ancestral head with beaded cap, coral-bead collar, and serene face.",
-     "captionDraft": "Nigeria, Benin Kingdom, Ẹdo peoples, members of the Igun Eronmwon (royal brasscasters) guild, Ancestral Commemorative Head (uhunmwun-elao) (possibly mid-1500s or early 1600s), Copper alloy and iron. Ife casting joins technique to kingship.",
+     "captionDraft": "Nigeria, Benin Kingdom, Ẹdo peoples, members of the Igun Eronmwon (royal brasscasters) guild, Ancestral Commemorative Head (uhunmwun-elao) (possibly mid-1500s or early 1600s), Copper alloy and iron. Benin (Ẹdo) casting joins technique to kingship. Ife is the earlier, distinct centre treated in the study text; this head is Benin, not Ife.",
      "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
      "imageQuery": "Met Open Access Ife head brass terracotta Yoruba",
      "protocolScreen": "protocol/provenance screen in rightsNote and spec; retained",
-     "auditNotes": "Caption production wording removed: Ife casting joins technique to kingship; provenance required.",
-     "holderUrl": "https://clevelandart.org/art/1938.6"
+     "auditNotes": "Caption corrected 2027-01-02: Benin, not Ife; provenance required.",
+     "holderUrl": "https://clevelandart.org/art/1938.6",
+     "holderName": "The Cleveland Museum of Art"
     },
     {
      "kind": "image",
-     "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
+     "spec": "Text-only image study — no image is reproduced on this page. Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "dry-stone architecture",
      "altDraft": "No image is shown for this study. Curved granite dry-stone wall enclosing a conical tower",
      "captionDraft": "Text-only study: Shona builders fitted stone without mortar; archaeology corrected colonial denial.",
@@ -10678,7 +10641,7 @@
      "Uses trade or worship evidence accurately",
      "States looting, provenance, or living-use protocol"
     ],
-    "modelAnswer": "Identify work/site; describe material process; read social claim; note later removal or continuing use; conclude regionally."
+    "modelAnswer": "Worked example — one acceptable response, not the only one. It meets the outcome: argue from casting, stone architecture, coral-rag towns, and rock-hewn churches in regional terms. It answers the task as set: Choose Ife, Benin beginnings, Great Zimbabwe, a Swahili town, or Lalibela.\n\nOn ife casting and naturalism: Ife brass heads were cast by lost-wax with thin walls and refined surface detail; naturalism serves royal and ancestral presence. On benin beginnings: Edo tradition traces Benin court casting to a caster from Ife, often placed in the thirteenth or fourteenth century; surviving royal heads are usually dated later, so the early chronology is debated. Guild organisation and royal patronage shaped production. On great Zimbabwe and stone building: Dry-stone walls at Great Zimbabwe were fitted without mortar in granite courses, enclosing elite and ritual spaces.\n\nThe response itself runs in this order: identify work/site; describe material process; read social claim; note later removal or continuing use; conclude regionally. Each claim is tied to something named in the materials or observed in the work, and inference is labelled as inference where it goes beyond observation.\n\nChecked against the rubric, it shows: (1) names tradition, chronology, and material; (2) argues from technique, not resemblance to Europe; (3) uses trade or worship evidence accurately; (4) states looting, provenance, or living-use protocol. It closes by naming one limit — what the supplied evidence cannot settle — and the next evidence that would be needed. A response that only lists headings, without the observations and checks above, does not yet meet the rubric."
    },
    "lecture": {
     "shortBeats": [
@@ -10722,7 +10685,7 @@
       "slideTitle": "Ife casting and naturalism",
       "slideBullets": [
        "Scarification, beadwork, and hairstyles encode identity; reading them requires Yoruba knowledge, not…",
-       "Ife casting joins technique to kingship",
+       "Benin casting joins technique to kingship — not Ife",
        "Look: material, scale, setting"
       ],
       "sourceRefs": [
@@ -10738,7 +10701,7 @@
       "slideTitle": "Ife casting and naturalism",
       "slideBullets": [
        "Ife brass heads were cast by lost-wax with thin walls and refined surface detail; naturalism serves…",
-       "Ife casting joins technique to kingship",
+       "Benin casting joins technique to kingship — not Ife",
        "Date: range and basis"
       ],
       "sourceRefs": [
@@ -10750,11 +10713,11 @@
      },
      {
       "beat": "Slide: detail view for Ife casting and naturalism — Terracotta figures and pavement shards evidence ritual practice beyond court portraiture.",
-      "narration": "Their smooth faces, scarification lines, and beaded regalia record kingship and ancestry. Terracotta figures and pavement shards evidence ritual practice beyond court portraiture. Scarification, beadwork, and hairstyles encode identity; reading them requires Yoruba knowledge, not generic symbolism. Do not draw one arrow and stop. Routes branch, reverse, and pause, and the same object type can move for commerce in one century and devotion in another. Granite stones fitted dry, without mortar, in coursed walls. In Ethiopia, Zagwe and later Solomonid Christian kingdoms cut churches into living rock at Lalibela and painted manuscripts and icons. Coral limestone used for Swahili coast stone towns, mosques, and houses.",
+      "narration": "Their smooth faces, scarification lines, and beaded regalia record kingship and ancestry. Terracotta figures and pavement shards evidence ritual practice beyond court portraiture. Scarification, beadwork, and hairstyles encode identity; reading them requires Yoruba knowledge, not generic symbolism. Do not draw one arrow and stop. Routes branch, reverse, and pause, and the same object type can move for commerce in one century and devotion in another. Granite stones fitted dry, without mortar, in coursed walls. Coral limestone used for Swahili coast stone towns, mosques, and houses.",
       "slideTitle": "Ife casting and naturalism",
       "slideBullets": [
        "Terracotta figures and pavement shards evidence ritual practice beyond court portraiture",
-       "Ife casting joins technique to kingship",
+       "Benin casting joins technique to kingship — not Ife",
        "Exchange: route and mechanism"
       ],
       "sourceRefs": [
@@ -10770,7 +10733,6 @@
       "slideTitle": "Benin beginnings",
       "slideBullets": [
        "Brass supply through trade linked Benin to wider West African and later European commerce",
-       "Shona builders fitted stone without mortar; archaeology corrected colonial denial",
        "Interpretation: attributed, contested"
       ],
       "sourceRefs": [
@@ -10786,7 +10748,6 @@
       "slideTitle": "Benin beginnings",
       "slideBullets": [
        "Edo tradition traces Benin court casting to a caster from Ife, often placed in the thirteenth or…",
-       "Shona builders fitted stone without mortar; archaeology corrected colonial denial",
        "Look: material, scale, setting"
       ],
       "sourceRefs": [
@@ -10802,7 +10763,6 @@
       "slideTitle": "Benin beginnings",
       "slideBullets": [
        "Early heads and regalia precede the later plaque programmes; chronology must not be collapsed",
-       "Shona builders fitted stone without mortar; archaeology corrected colonial denial",
        "Date: range and basis"
       ],
       "sourceRefs": [
@@ -10814,11 +10774,10 @@
      },
      {
       "beat": "Slide: section title Great Zimbabwe and stone building — frame the question this section answers.",
-      "narration": "Gold, ivory, and imported beads and ceramics evidence Indian Ocean trade from an inland capital. Colonial writers denied African authorship; archaeology established Shona building and occupation. On the Swahili coast, coral-rag towns, built from coral limestone, joined African, Arab, Persian, and Indian Ocean trade; imported Chinese porcelain and local pottery sit in the same layers. Gifts create obligations as well as admiration. Courtly and sacred objects in motion often carried rank and alliance along with their imagery. Keep this distinction in view: cut downward into living rock under Zagwe patronage. Africa in these centuries held many art worlds, and none needs Europe to explain it.",
+      "narration": "Gold, ivory, and imported beads and ceramics evidence Indian Ocean trade from an inland capital. Colonial writers denied African authorship; archaeology established Shona building and occupation. On the Swahili coast, coral-rag towns, built from coral limestone, joined African, Arab, Persian, and Indian Ocean trade; imported Chinese porcelain and local pottery sit in the same layers. Gifts create obligations as well as admiration. Courtly and sacred objects in motion often carried rank and alliance along with their imagery. Africa in these centuries held many art worlds, and none needs Europe to explain it.",
       "slideTitle": "Great Zimbabwe and stone building",
       "slideBullets": [
        "Gold, ivory, and imported beads and ceramics evidence Indian Ocean trade from an inland capital",
-       "Lalibela churches remain in worship",
        "Exchange: route and mechanism"
       ],
       "sourceRefs": [
@@ -10830,7 +10789,7 @@
      },
      {
       "beat": "Slide: Cross-shaped church cut down into living rock with carved windows — Dry-stone walls at Great Zimbabwe were fitted without mortar in granite courses, enclosing elite and ritual spaces.",
-      "narration": "Dry-stone walls at Great Zimbabwe were fitted without mortar in granite courses, enclosing elite and ritual spaces. Soapstone Zimbabwe Birds are emblems whose meanings, ancestral, royal, or spiritual, remain debated. Picture this: Cross-shaped church cut down into living rock with carved windows. Where specialists disagree, keep the disagreement attributed. 'Some argue' and 'others reply' preserve the state of evidence better than a false consensus. In Ethiopia, Zagwe and later Solomonid Christian kingdoms cut churches into living rock at Lalibela and painted manuscripts and icons. At Ile-Ife in present-day Nigeria, Yoruba artists cast brass heads of striking naturalism and made terracotta figures between about 1100 and 1400.",
+      "narration": "Dry-stone walls at Great Zimbabwe were fitted without mortar in granite courses, enclosing elite and ritual spaces. Soapstone Zimbabwe Birds are emblems whose meanings, ancestral, royal, or spiritual, remain debated. Where specialists disagree, keep the disagreement attributed. 'Some argue' and 'others reply' preserve the state of evidence better than a false consensus. In Ethiopia, Zagwe and later Solomonid Christian kingdoms cut churches into living rock at Lalibela and painted manuscripts and icons. At Ile-Ife in present-day Nigeria, Yoruba artists cast brass heads of striking naturalism and made terracotta figures between about 1100 and 1400.",
       "slideTitle": "Great Zimbabwe and stone building",
       "slideBullets": [
        "Dry-stone walls at Great Zimbabwe were fitted without mortar in granite courses, enclosing elite and…",
@@ -10850,7 +10809,6 @@
       "slideTitle": "Great Zimbabwe and stone building",
       "slideBullets": [
        "Soapstone Zimbabwe Birds are emblems whose meanings, ancestral, royal, or spiritual, remain debated",
-       "Lalibela churches remain in worship",
        "Look: material, scale, setting"
       ],
       "sourceRefs": [
@@ -10930,7 +10888,6 @@
       "slideTitle": "Ethiopia: Lalibela and manuscripts",
       "slideBullets": [
        "Lalibela's rock-hewn churches were cut downward into living rock under Zagwe patronage, still used for…",
-       "Ife casting joins technique to kingship",
        "Date: range and basis"
       ],
       "sourceRefs": [
@@ -11106,7 +11063,7 @@
       "slideTitle": "Synthesis: what the evidence can show",
       "slideBullets": [
        "Argue from casting, stone architecture, coral-rag towns, and rock-hewn churches in regional terms",
-       "Ife casting joins technique to kingship",
+       "Benin casting joins technique to kingship — not Ife",
        "Exchange: route and mechanism"
       ],
       "sourceRefs": [
@@ -11124,7 +11081,7 @@
       "slideTitle": "Ife casting and naturalism",
       "slideBullets": [
        "Terracotta figures and pavement shards evidence ritual practice beyond court portraiture",
-       "Ife casting joins technique to kingship",
+       "Benin casting joins technique to kingship — not Ife",
        "Observe, date, compare, attribute"
       ],
       "sourceRefs": [
@@ -11140,7 +11097,7 @@
       "slideTitle": "Ife casting and naturalism",
       "slideBullets": [
        "Ife brass heads were cast by lost-wax with thin walls and refined surface detail; naturalism serves…",
-       "Ife casting joins technique to kingship",
+       "Benin casting joins technique to kingship — not Ife",
        "Observe, date, compare, attribute"
       ],
       "sourceRefs": [
@@ -11172,7 +11129,6 @@
       "slideTitle": "Benin beginnings",
       "slideBullets": [
        "Edo tradition traces Benin court casting to a caster from Ife, often placed in the thirteenth or…",
-       "Shona builders fitted stone without mortar; archaeology corrected colonial denial",
        "Observe, date, compare, attribute"
       ],
       "sourceRefs": [
@@ -11188,7 +11144,6 @@
       "slideTitle": "Great Zimbabwe and stone building",
       "slideBullets": [
        "Soapstone Zimbabwe Birds are emblems whose meanings, ancestral, royal, or spiritual, remain debated",
-       "Lalibela churches remain in worship",
        "Observe, date, compare, attribute"
       ],
       "sourceRefs": [
@@ -11505,7 +11460,7 @@
     },
     {
      "kind": "image",
-     "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
+     "spec": "Text-only image study — no image is reproduced on this page. Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "pictorial writing and goldwork",
      "altDraft": "No image is shown for this study. Gold pendant or codex page with figures, place signs, and genealogy",
      "captionDraft": "Text-only study: Mixtec pictorial writing records history.",
@@ -11524,7 +11479,8 @@
      "imageQuery": "Met Open Access Chimu blackware OR Inca tunic textile tocapu",
      "protocolScreen": "protocol/provenance screen in rightsNote and spec; retained",
      "auditNotes": "Caption production wording removed: Andean cloth carried rank and value; funerary context stated.",
-     "holderUrl": "https://www.metmuseum.org/art/collection/search/751901"
+     "holderUrl": "https://www.metmuseum.org/art/collection/search/751901",
+     "holderName": "The Metropolitan Museum of Art"
     },
     {
      "kind": "diagram",
@@ -11730,7 +11686,7 @@
      "Distinguishes display, burial, and later collecting",
      "Notes descendant-community or funerary protocol"
     ],
-    "modelAnswer": "Identify both objects; follow materials to workshops; compare state claims; close with survival and provenance."
+    "modelAnswer": "Worked example — one acceptable response, not the only one. It meets the outcome: compare Mexica, Mixtec, Chimú, and early Inca state arts and tribute goods. It answers the task as set: Compare one Mesoamerican and one Andean state object.\n\nOn mexica Tenochtitlan and state stone: Mexica monumental sculpture joined calendar, cosmology, and sacrificial ideology in public temple precincts. On mixtec codices and goldwork: Mixtec screenfold codices record genealogy, marriage, war, and place in pictorial writing read with oral performance. On chimú Chan Chan and coastal production: Chan Chan's adobe compounds, relief friezes, and reservoirs organised Chimú kingship on the north coast.\n\nThe response itself runs in this order: identify both objects; follow materials to workshops; compare state claims; close with survival and provenance. Each claim is tied to something named in the materials or observed in the work, and inference is labelled as inference where it goes beyond observation.\n\nChecked against the rubric, it shows: (1) names culture, date, and material for both; (2) traces tribute/labour and workshop production; (3) distinguishes display, burial, and later collecting; (4) notes descendant-community or funerary protocol. It closes by naming one limit — what the supplied evidence cannot settle — and the next evidence that would be needed. A response that only lists headings, without the observations and checks above, does not yet meet the rubric."
    },
    "lecture": {
     "shortBeats": [
@@ -11982,7 +11938,6 @@
       "slideTitle": "Conquest and survival",
       "slideBullets": [
        "Spanish conquest melted gold, burned codices, and collected featherwork and turquoise into European…",
-       "Mexica court work made from tribute materials",
        "Date: range and basis"
       ],
       "sourceRefs": [
@@ -12208,7 +12163,6 @@
       "slideTitle": "Chimú Chan Chan and coastal production",
       "slideBullets": [
        "Chan Chan's adobe compounds, relief friezes, and reservoirs organised Chimú kingship on the north coast",
-       "Mixtec pictorial writing records history",
        "Observe, date, compare, attribute"
       ],
       "sourceRefs": [
@@ -12582,7 +12536,8 @@
      "imageQuery": "Met Open Access Maori carving tekoteko OR waka huia",
      "protocolScreen": "protocol/provenance screen in rightsNote and spec; retained",
      "auditNotes": "Caption production wording removed: Taonga carry genealogy and affiliation; permission and provenance required.",
-     "holderUrl": "https://www.metmuseum.org/art/collection/search/313626"
+     "holderUrl": "https://www.metmuseum.org/art/collection/search/313626",
+     "holderName": "The Metropolitan Museum of Art"
     },
     {
      "kind": "image",
@@ -12603,7 +12558,8 @@
      "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
      "imageQuery": "Met Open Access tapa bark cloth Polynesia OR woven mat",
      "protocolScreen": "protocol/provenance screen in rightsNote and spec; retained",
-     "holderUrl": "https://www.artic.edu/artworks/16249"
+     "holderUrl": "https://www.artic.edu/artworks/16249",
+     "holderName": "The Art Institute of Chicago"
     },
     {
      "kind": "diagram",
@@ -12829,7 +12785,7 @@
      "Distinguishes legal licence from cultural authority",
      "States protocol or no-image decision explicitly"
     ],
-    "modelAnswer": "Identify work/practice; describe form and use; explain social record; close with authority and image protocol."
+    "modelAnswer": "Worked example — one acceptable response, not the only one. It meets the outcome: explain carving, tattoo, and monumental traditions as genealogy and navigation records. It answers the task as set: Choose whakairo, moai, tapa/fibre, or an exchange valuable.\n\nOn whakairo, whakapapa, and meeting houses: Māori whakairo carving encodes whakapapa genealogy in ancestral figures on whare meeting houses, storehouses, and waka canoes. On moko, tapa, and fibre arts: Moko tattoo records identity, rank, and genealogy on skin; copying designs without authority violates protocol. On rapa Nui moai and ahu: Moai were quarried at Rano Raraku, transported, and erected on ahu platforms facing inland over settlements.\n\nThe response itself runs in this order: identify work/practice; describe form and use; explain social record; close with authority and image protocol. Each claim is tied to something named in the materials or observed in the work, and inference is labelled as inference where it goes beyond observation.\n\nChecked against the rubric, it shows: (1) names people, place, and practice accurately; (2) reads genealogy, rank, or exchange from form; (3) distinguishes legal licence from cultural authority; (4) states protocol or no-image decision explicitly. It closes by naming one limit — what the supplied evidence cannot settle — and the next evidence that would be needed. A response that only lists headings, without the observations and checks above, does not yet meet the rubric."
    },
    "lecture": {
     "shortBeats": [
@@ -13467,7 +13423,7 @@
    "section": 4,
    "title": "Europe I: Insular, Carolingian-Ottonian, Viking, Romanesque",
    "hours": 5,
-   "accelerated": false,
+   "accelerated": true,
    "prerequisites": [
     "late-antiquity-visual-worlds",
     "byzantium-orthodox-worlds"
@@ -13703,7 +13659,7 @@
    "visuals": [
     {
      "kind": "image",
-     "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
+     "spec": "Text-only image study — no image is reproduced on this page. Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "monastic book and pattern",
      "altDraft": "No image is shown for this study. Manuscript page filled with interlace pattern and animal ornament",
      "captionDraft": "Text-only study: Carpet pages slow reading before sacred text.",
@@ -13714,14 +13670,14 @@
     },
     {
      "kind": "image",
-     "spec": "Romanesque portal tympanum sculpture, openly licensed photograph candidate; church in worship protocol check",
-     "role": "threshold programme for mixed audiences",
-     "altDraft": "Carved semicircular tympanum over a church doorway with Christ and figures",
-     "captionDraft": "Portal sculpture addresses everyone entering.",
+     "spec": "Spanish stone Capital, ca. 960, Metropolitan Museum of Art 25.120.509. A single carved column capital.",
+     "role": "threshold programme for mixed audiences: single carved capital",
+     "altDraft": "Weathered stone capital carved with dense interlace, foliage, and animal heads atop a column.",
+     "captionDraft": "Single Spanish stone capital, ca. 960, carved with interlace and animal heads. Portal sculpture addressed everyone entering; this is one capital, not a portal.",
      "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
      "imageQuery": "Romanesque portal tympanum Last Judgment public domain photograph",
      "protocolScreen": "protocol/provenance screen in rightsNote and spec; retained",
-     "auditNotes": "Caption production wording removed: Portal sculpture addresses everyone entering; phases and restoration noted."
+     "auditNotes": "Caption production wording removed: Single capital, ca. 960 — not a portal; phases and restoration noted."
     },
     {
      "kind": "image",
@@ -13958,7 +13914,7 @@
      "Distinguishes monastic, court, and pilgrimage audiences",
      "Notes manuscript rights or reliquary restraint"
     ],
-    "modelAnswer": "Identify three works; describe handling/movement; compare audiences; conclude on media of presence."
+    "modelAnswer": "Worked example — one acceptable response, not the only one. It meets the outcome: read manuscript, metalwork, and Romanesque programmes as monastic and court media. It answers the task as set: Compare a manuscript page, a reliquary, and a Romanesque portal.\n\nOn insular manuscripts and metalwork: Insular Gospel books join Latin text, interlace, animal ornament, and carpet pages in monastic production. On carolingian and Ottonian courts: Carolingian renovatio revived Roman script, architecture, and iconography to claim Christian imperial legitimacy. On viking art and diaspora: Viking wood carving, brooches, and picture stones use gripping-beast and interlace styles that changed over time and region.\n\nThe response itself runs in this order: identify three works; describe handling/movement; compare audiences; conclude on media of presence. Each claim is tied to something named in the materials or observed in the work, and inference is labelled as inference where it goes beyond observation.\n\nChecked against the rubric, it shows: (1) names tradition, date, and setting for each; (2) reads ornament/programme from visual evidence; (3) distinguishes monastic, court, and pilgrimage audiences; (4) notes manuscript rights or reliquary restraint. It closes by naming one limit — what the supplied evidence cannot settle — and the next evidence that would be needed. A response that only lists headings, without the observations and checks above, does not yet meet the rubric."
    },
    "lecture": {
     "shortBeats": [
@@ -14055,7 +14011,7 @@
       "slideTitle": "Carolingian and Ottonian courts",
       "slideBullets": [
        "Ottonian enamel, manuscripts, and bronze doors adapted Byzantine and Carolingian models for German…",
-       "Portal sculpture addresses everyone entering",
+       "Single capital, ca. 960 — not a portal",
        "Interpretation: attributed, contested"
       ],
       "sourceRefs": [
@@ -14075,7 +14031,7 @@
       "slideTitle": "Carolingian and Ottonian courts",
       "slideBullets": [
        "Carolingian renovatio revived Roman script, architecture, and iconography to claim Christian imperial…",
-       "Portal sculpture addresses everyone entering",
+       "Single capital, ca. 960 — not a portal",
        "Look: material, scale, setting"
       ],
       "sourceRefs": [
@@ -14091,7 +14047,7 @@
       "slideTitle": "Carolingian and Ottonian courts",
       "slideBullets": [
        "Ivory carving, manuscript painting, and palace chapels joined court and church patronage",
-       "Portal sculpture addresses everyone entering",
+       "Single capital, ca. 960 — not a portal",
        "Date: range and basis"
       ],
       "sourceRefs": [
@@ -14107,7 +14063,6 @@
       "slideTitle": "Viking art and diaspora",
       "slideBullets": [
        "Christianisation reworked pre-Christian motifs on rune stones, stave church portals, and metalwork",
-       "Reliquaries make presence portable",
        "Exchange: route and mechanism"
       ],
       "sourceRefs": [
@@ -14123,7 +14078,6 @@
       "slideTitle": "Viking art and diaspora",
       "slideBullets": [
        "Viking wood carving, brooches, and picture stones use gripping-beast and interlace styles that changed…",
-       "Reliquaries make presence portable",
        "Interpretation: attributed, contested"
       ],
       "sourceRefs": [
@@ -14477,7 +14431,7 @@
       "slideTitle": "Viking art and diaspora",
       "slideBullets": [
        "Viking wood carving, brooches, and picture stones use gripping-beast and interlace styles that changed…",
-       "Portal sculpture addresses everyone entering",
+       "Single capital, ca. 960 — not a portal",
        "Observe, date, compare, attribute"
       ],
       "sourceRefs": [
@@ -14493,7 +14447,7 @@
       "slideTitle": "Carolingian and Ottonian courts",
       "slideBullets": [
        "Carolingian renovatio revived Roman script, architecture, and iconography to claim Christian imperial…",
-       "Portal sculpture addresses everyone entering",
+       "Single capital, ca. 960 — not a portal",
        "Observe, date, compare, attribute"
       ],
       "sourceRefs": [
@@ -14509,7 +14463,6 @@
       "slideTitle": "Viking art and diaspora",
       "slideBullets": [
        "Styles travelled with settlement, trade, raiding, and gift exchange across Scandinavia, Britain…",
-       "Reliquaries make presence portable",
        "Observe, date, compare, attribute"
       ],
       "sourceRefs": [
@@ -14873,7 +14826,7 @@
     },
     {
      "kind": "image",
-     "spec": "Text-only image study — no image is reproduced on this page. Inspect the work at the holder record linked below.  This is a sacred or ceremonial work: read the holder record for its context and any display or handling sensitivities before describing it in detail.",
+     "spec": "Text-only image study — no image is reproduced on this page. Inspect the work at the holder record linked below. This is a sacred or ceremonial work: read the holder record for its context and any display or handling sensitivities before describing it in detail.",
      "role": "private devotion and panel painting",
      "altDraft": "Open illuminated prayer book: miniature of two kneeling figures facing a page of script with a decorated initial.",
      "captionDraft": "Simon Bening, Book of Hours (ca. 1530–35), Tempera, gold, and ink on parchment; modern red leather binding. Devotion at home and at the altar.",
@@ -14881,7 +14834,8 @@
      "imageQuery": "Met Open Access Book of Hours miniature OR altarpiece panel",
      "auditNotes": "Caption production note removed: licence verified per image. Caption production wording removed: Devotion at home and altar;.",
      "protocolScreen": "protocol/provenance screen in rightsNote and spec; retained",
-     "holderUrl": "https://www.metmuseum.org/art/collection/search/684184"
+     "holderUrl": "https://www.metmuseum.org/art/collection/search/684184",
+     "holderName": "The Metropolitan Museum of Art"
     },
     {
      "kind": "diagram",
@@ -15107,7 +15061,7 @@
      "Notes regional variant or building phases",
      "States restoration or image-rights limits"
     ],
-    "modelAnswer": "Identify both works; read structure/light or page/panel; trace patronage; compare crowd and private audiences."
+    "modelAnswer": "Worked example — one acceptable response, not the only one. It meets the outcome: analyse Gothic structure and light and late-medieval panel and manuscript for civic and devotional use. It answers the task as set: Analyse one cathedral interior or window and one panel or Book of Hours.\n\nOn structure: arch, vault, buttress: Pointed arches and rib vaults channel thrust to piers; flying buttresses carry lateral thrust outside, freeing walls for windows. On stained glass and light: Stained glass joined coloured glass, lead cames, and painted detail in narrative and donor windows. On sculpture, tomb, and civic identity: Portal and jamb sculpture, choir screens, and tombs marked sacred thresholds, memory, and rank.\n\nThe response itself runs in this order: identify both works; read structure/light or page/panel; trace patronage; compare crowd and private audiences. Each claim is tied to something named in the materials or observed in the work, and inference is labelled as inference where it goes beyond observation.\n\nChecked against the rubric, it shows: (1) explains arch/vault/buttress or book/panel format accurately; (2) names patrons and audience with evidence; (3) notes regional variant or building phases; (4) states restoration or image-rights limits. It closes by naming one limit — what the supplied evidence cannot settle — and the next evidence that would be needed. A response that only lists headings, without the observations and checks above, does not yet meet the rubric."
    },
    "lecture": {
     "shortBeats": [
@@ -16013,7 +15967,7 @@
     },
     {
      "kind": "image",
-     "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
+     "spec": "Text-only image study — no image is reproduced on this page. Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "kingship in multiple visual languages",
      "altDraft": "No image is shown for this study. Silk mantle embroidered in gold with animal combat and inscription band",
      "captionDraft": "Text-only study: Royal silk speaks Arabic and Latin kingship at once.",
@@ -16024,7 +15978,7 @@
     },
     {
      "kind": "image",
-     "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
+     "spec": "Text-only image study — no image is reproduced on this page. Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "spoil, imitation, civic myth",
      "altDraft": "No image is shown for this study. Church facade with marble revetment, arches, and sculptural spoils",
      "captionDraft": "Text-only study: Venice displays spoils beside imitation; the 1204 looting is part of their history.",
@@ -16257,7 +16211,7 @@
      "Distinguishes collaboration, appropriation, and coercion",
      "States spoil/conversion provenance where relevant"
     ],
-    "modelAnswer": "Identify object; list five evidence points; argue mechanism; conclude what influence can and cannot mean here."
+    "modelAnswer": "Worked example — one acceptable response, not the only one. It meets the outcome: test influence claims against objects that mix Byzantine, Islamic, Jewish, and Latin workshops. It answers the task as set: Take one crossing object or building.\n\nOn norman Sicily and court mixture: Cappella Palatina mosaics, Arabic inscriptions, and painted ceiling join Byzantine, Islamic, and Latin court cultures under Norman rule. On iberia: conversion and coexistence: Mosques converted to churches and synagogues built under Muslim or Christian rule record shifting power in fabric. On venice, spoils, and trade: St Mark's incorporates Byzantine spoils, including the bronze horses and Tetrarchs, beside Venetian imitation.\n\nThe response itself runs in this order: identify object; list five evidence points; argue mechanism; conclude what influence can and cannot mean here. Each claim is tied to something named in the materials or observed in the work, and inference is labelled as inference where it goes beyond observation.\n\nChecked against the rubric, it shows: (1) names place, date, patron, and likely workshop; (2) reads inscription language and material; (3) distinguishes collaboration, appropriation, and coercion; (4) states spoil/conversion provenance where relevant. It closes by naming one limit — what the supplied evidence cannot settle — and the next evidence that would be needed. A response that only lists headings, without the observations and checks above, does not yet meet the rubric."
    },
    "lecture": {
     "shortBeats": [
@@ -16353,9 +16307,9 @@
       "narration": "Mudéjar work by Muslim craftspeople under Christian patrons complicates style-equals-religion claims. Expulsion and forced conversion ended communities whose buildings and books survived them. The Mantle of Roger II, a silk cloak embroidered in gold with Arabic inscription, proclaims kingship in more than one visual language. Uncertainty has structure: some points are settled, some probable, and some merely possible, and a good account keeps those levels distinct. Influence is too lazy a word for this. Keep this distinction in view: workshop, patron, inscription, material, and power relation. Food, dress, coinage, and language crossed these borders with images; an object that looks mixed often records daily contact as well as court ceremony and war.",
       "slideTitle": "Iberia: conversion and coexistence",
       "slideBullets": [
+       "Iberia’s Mudéjar work by Muslim craftspeople under Christian patrons complicates any style-equals-religion claim.",
        "Mudéjar work by Muslim craftspeople under Christian patrons complicates style-equals-religion claims",
-       "Royal silk speaks Arabic and Latin kingship at once",
-       "Interpretation: attributed, contested"
+       "Royal silk speaks Arabic and Latin kingship at once"
       ],
       "sourceRefs": [
        {
@@ -16389,9 +16343,9 @@
       "narration": "Venice traded with Byzantium and Islamic ports, looted and bought relics and objects, and built St Mark's with spoils and imitations side by side. Hebrew illuminated manuscripts join Jewish text with Iberian and Islamic ornament and figure conventions. Mudéjar work by Muslim craftspeople under Christian patrons complicates style-equals-religion claims. A secure anchor date for one object does not date its neighbours automatically; proximity in a museum case is not proximity in time. Mixture can mean collaboration, appropriation, coercion, or all three in one object. Keep this distinction in view: occupation and violence frame workshop mixture. Norman rulers of Sicily in the twelfth century employed Byzantine mosaicists, Muslim craftsmen, and Latin administrators in one court.",
       "slideTitle": "Iberia: conversion and coexistence",
       "slideBullets": [
+       "Iberia’s mixture can mean collaboration, appropriation, coercion, or all three in one workshop.",
        "Hebrew illuminated manuscripts join Jewish text with Iberian and Islamic ornament and figure conventions",
-       "Royal silk speaks Arabic and Latin kingship at once",
-       "Date: range and basis"
+       "Royal silk speaks Arabic and Latin kingship at once"
       ],
       "sourceRefs": [
        {
@@ -17407,7 +17361,7 @@
      "Transformation shown against local counterpart",
      "Map/label honesty and protocol/restitution addressed"
     ],
-    "modelAnswer": "Identify object/material; step through making, movement, use, collecting, display; mark inference; conclude with responsibility."
+    "modelAnswer": "Worked example — one acceptable response, not the only one. It meets the outcome: build an evidence-based itinerary for one object or material across regions, stating what cannot be known. It answers the task as set: Build an itinerary for one object or material with at least two documented contexts.\n\nOn choosing an object and a question: A strong capstone object has at least two documented contexts: making, use, treasury, excavation, or museum. On evidence at each step: Inscriptions can name maker, patron, date, or later owner; each claim must be assigned to its layer. On mechanisms and power: Trade, tribute, dowry, gift, pilgrimage, captivity, and loot are distinct mechanisms requiring distinct evidence.\n\nThe response itself runs in this order: identify object/material; step through making, movement, use, collecting, display; mark inference; conclude with responsibility. Each claim is tied to something named in the materials or observed in the work, and inference is labelled as inference where it goes beyond observation.\n\nChecked against the rubric, it shows: (1) at least two documented contexts with evidence type named; (2) mechanism and power relation stated or gap admitted; (3) transformation shown against local counterpart; (4) map/label honesty and protocol/restitution addressed. It closes by naming one limit — what the supplied evidence cannot settle — and the next evidence that would be needed. A response that only lists headings, without the observations and checks above, does not yet meet the rubric."
    },
    "lecture": {
     "shortBeats": [

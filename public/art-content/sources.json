@@ -3305,9 +3305,20 @@
    "edition": "primary essay, January 1971",
    "kind": "primary",
    "sections": [
-    6,
     7,
     12
+   ]
+  },
+  {
+   "id": "nochlin-realism-1971",
+   "author": "Linda Nochlin",
+   "title": "Realism",
+   "publisher": "Penguin Books",
+   "year": 1971,
+   "edition": "Style and Civilization (Penguin); distinct from the 1971 ARTnews essay of the same year",
+   "kind": "textbook",
+   "sections": [
+    6
    ]
   },
   {
@@ -3357,6 +3368,30 @@
    "sections": [
     7,
     12
+   ]
+  },
+  {
+   "id": "oktaviana-2024",
+   "author": "Adhi Agus Oktaviana et al.",
+   "title": "Narrative cave art in Indonesia by 51,200 years ago",
+   "publisher": "Nature",
+   "year": 2024,
+   "edition": "Nature 631, 814-818",
+   "kind": "peer-reviewed",
+   "sections": [
+    3
+   ]
+  },
+  {
+   "id": "oktaviana-2026",
+   "author": "Adhi Agus Oktaviana et al.",
+   "title": "Rock art from at least 67,800 years ago in Sulawesi",
+   "publisher": "Nature",
+   "year": 2026,
+   "edition": "Nature 650, 652-656",
+   "kind": "peer-reviewed",
+   "sections": [
+    3
    ]
   },
   {

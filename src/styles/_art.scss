@@ -161,12 +161,34 @@
   font-weight: 700;
 }
 
+.art-image-frame {
+  margin-bottom: 0.75rem;
+}
+
+.art-image-frame-zoomed {
+  overflow: auto;
+  max-height: 80vh;
+  cursor: grab;
+  border: 1px solid $border;
+  border-radius: $radius-sm;
+
+  &:active {
+    cursor: grabbing;
+  }
+}
+
 .art-image {
   display: block;
   max-width: 100%;
   height: auto;
   border-radius: $radius-sm;
-  margin-bottom: 0.75rem;
+}
+
+// Zoom must visibly enlarge: the larger derivative renders at
+// 200% of the frame width and pans by scroll/drag.
+.art-image-zoomed {
+  width: 200%;
+  max-width: none;
 }
 
 .art-image-fallback {
@@ -183,62 +205,87 @@
   color: $dim;
 }
 
-.art-diagram {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr));
-  gap: 0.75rem;
+// Code-drawn schematic diagrams (diagram-draw.ts primitives).
+// Stroke classes carry no fill: inline fills are real colour /
+// grey values and must not be overridden by the class.
+.art-diagram-svg {
+  display: block;
+  width: 100%;
+  height: auto;
   margin-bottom: 0.75rem;
-}
-
-.art-diagram-sequence {
-  grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr));
-}
-
-.art-diagram-description {
-  grid-template-columns: 1fr;
-}
-
-.art-diagram-panel {
+  background-color: $surface;
   border: 1px solid $border;
   border-radius: $radius-sm;
-  background-color: $surface2;
-  padding: 0.75rem;
-  display: flex;
-  flex-direction: column;
-  gap: 0.5rem;
-  min-width: 0;
 }
 
-.art-diagram-glyph {
-  width: 3rem;
-  height: 2.25rem;
+.art-svg-ink {
+  stroke: $text;
+  stroke-width: 1.8;
 }
 
-.art-diagram-shape {
+.art-svg-accent {
+  stroke: $accent;
+  stroke-width: 1.8;
+}
+
+.art-svg-dim {
+  stroke: $dim;
+  stroke-width: 1.4;
+}
+
+.art-svg-amber {
+  stroke: $amber;
+  stroke-width: 1.8;
+}
+
+.art-svg-teal {
+  stroke: $teal;
+  stroke-width: 1.8;
+}
+
+.art-svg-red {
+  stroke: $red;
+  stroke-width: 1.8;
+}
+
+.art-svg-fill {
   fill: $surface;
-  stroke: $accent;
-  stroke-width: 2;
+  stroke: none;
 }
 
-.art-diagram-stroke {
-  stroke: $accent;
-  stroke-width: 2;
+.art-svg-soft {
+  fill: $surface2;
+  stroke: none;
 }
 
-.art-diagram-dot {
-  fill: $amber;
-  stroke: $accent;
-  stroke-width: 1.5;
+.art-svg-text {
+  fill: $text;
+  font-family: $font-ui;
 }
 
-.art-diagram-panel-label {
-  font-family: $font-meta;
-  font-size: 0.875rem;
-  overflow-wrap: anywhere;
+.art-svg-text-dim {
+  fill: $dim;
+  font-family: $font-ui;
 }
 
-.art-diagram-step {
-  font-weight: 700;
+.art-svg-on-accent {
+  fill: $on-accent;
+  font-family: $font-ui;
+}
+
+.art-svg-on-dark {
+  fill: #ffffff;
+  font-family: $font-ui;
+}
+
+// Checklist visuals render as study outlines, never as diagrams.
+.art-outline-list {
+  margin: 0.5rem 0 0.75rem;
+  padding-left: 1.25rem;
+
+  li {
+    margin-bottom: 0.3rem;
+  }
 }
 
 .art-prev-next {
