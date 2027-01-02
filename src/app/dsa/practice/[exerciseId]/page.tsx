@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import StudyGate from '@/components/Study/StudyGate'
 import { DsaProblem } from '@/components/Study/DsaSection'
-import { DSA_EXERCISES, DSA_UNITS } from '@/lib/dsa/content'
+import { loadStudySection } from '@/lib/study/content-data'
 import { assertStudyHost } from '@/lib/study/host-guard'
 import { studyMetadata } from '@/lib/study/page-meta'
 
@@ -14,7 +14,8 @@ export async function generateMetadata({
   params: Promise<{ exerciseId: string }>
 }): Promise<Metadata> {
   const { exerciseId } = await params
-  const exercise = DSA_EXERCISES.find((e) => e.id === exerciseId)
+  const content = await loadStudySection('dsa')
+  const exercise = content.exercises.find((e) => e.id === exerciseId)
   return studyMetadata({
     title: exercise
       ? `${exercise.title} — DSA Practice — Study Hub`
@@ -31,9 +32,10 @@ export default async function DsaProblemPage({
 }) {
   await assertStudyHost()
   const { exerciseId } = await params
-  const exercise = DSA_EXERCISES.find((e) => e.id === exerciseId)
+  const content = await loadStudySection('dsa')
+  const exercise = content.exercises.find((e) => e.id === exerciseId)
   if (!exercise) notFound()
-  const unit = DSA_UNITS.find((u) => u.id === exercise.unitId)
+  const unit = content.units.find((u) => u.id === exercise.unitId)
   return (
     <StudyGate
       backHref="/dsa"
@@ -46,7 +48,7 @@ export default async function DsaProblemPage({
         </p>
       }
     >
-      <DsaProblem exerciseId={exerciseId} />
+      <DsaProblem exerciseId={exerciseId} content={content} />
     </StudyGate>
   )
 }

@@ -16,18 +16,23 @@ const Visualizer = dynamic(() => import('@/components/Study/Visualizer'), {
   loading: () => <p className="study-loading">Loading visualizer…</p>,
 })
 import { VISUALIZERS } from '@/lib/dsa/visualizer/traces'
-import {
-  DSA_EXERCISES,
-  DSA_FLASHCARDS,
-  DSA_QUIZ,
-  DSA_UNITS,
-} from '@/lib/dsa/content'
+import type { StudySectionContent } from '@/lib/study/types'
 
 const SECTION = 'dsa' as const
 
 export { JUDGE_MEMORY_LIMIT_MB, JUDGE_TIME_LIMIT_MS }
 
-export default function DsaSection() {
+export default function DsaSection({
+  content,
+}: {
+  content: StudySectionContent
+}) {
+  const {
+    units: DSA_UNITS,
+    cards: DSA_FLASHCARDS,
+    quiz: DSA_QUIZ,
+    exercises: DSA_EXERCISES,
+  } = content
   return (
     <StudySection
       section={SECTION}
@@ -82,7 +87,7 @@ export default function DsaSection() {
             </>
           ),
         },
-        { id: 'reference', label: 'Reference', render: () => <Reference /> },
+        { id: 'reference', label: 'Reference', render: () => <Reference content={content} /> },
       ]}
       unitLinks={Object.fromEntries(
         DSA_UNITS.map((u) => [
@@ -99,18 +104,25 @@ export default function DsaSection() {
 }
 
 /** Standalone per-problem page body (/dsa/practice/[exerciseId]). */
-export function DsaProblem({ exerciseId }: { exerciseId: string }) {
+export function DsaProblem({
+  exerciseId,
+  content,
+}: {
+  exerciseId: string
+  content: StudySectionContent
+}) {
   return (
     <CodeProblemPage
       section={SECTION}
-      exercises={DSA_EXERCISES}
+      exercises={content.exercises}
       exerciseId={exerciseId}
       backHref="/dsa?tab=practice"
     />
   )
 }
 
-function Reference() {
+function Reference({ content }: { content: StudySectionContent }) {
+  const { units: DSA_UNITS } = content
   return (
     <section className="study-section study-reference">
       <h2>Reference</h2>

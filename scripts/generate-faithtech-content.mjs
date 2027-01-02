@@ -3,7 +3,8 @@
 // audit fixes land: node scripts/generate-faithtech-content.mjs [contentDir]
 // Default contentDir: ../content relative to the repo root.
 import { createHash } from 'node:crypto'
-import { readdirSync, readFileSync, writeFileSync, mkdirSync } from 'node:fs'
+import { readdirSync, readFileSync, writeFileSync, mkdirSync, rmSync } from 'node:fs'
+import { pinFor } from './content-store-lib.mjs'
 import { dirname, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
@@ -69,12 +70,30 @@ const meta = {
   summaries,
   glossary: [...glossaryMap.values()].sort((a, b) => a.term.localeCompare(b.term)),
 }
+// Section corpora ship as static assets (public/faithtech-content/),
+// loaded server-side via the ASSETS binding (src/lib/content-store.ts),
+// never imported: bundling the corpus into the Worker script broke
+// the 65,536 KiB upload limit (Physics #206 / Biology #215 pattern).
+// The pin in meta-data.json is generated with the files and committed
+// with them; scripts/faithtech-gates.mjs verifies pin vs files.
+const contentDirOut = join(repo, 'public/faithtech-content')
+mkdirSync(contentDirOut, { recursive: true })
 mkdirSync(join(repo, 'src/lib/faithtech'), { recursive: true })
-writeFileSync(join(repo, 'src/lib/faithtech/meta-data.json'), JSON.stringify(meta))
-for (const section of meta.sections) {
-  writeFileSync(
-    join(repo, `src/lib/faithtech/units-${section.slug}.json`),
-    JSON.stringify(units.filter((u) => u.sectionSlug === section.slug)),
-  )
+const sectionFiles = meta.sections.map((section) => {
+  const sectionUnits = units.filter((u) => u.sectionSlug === section.slug)
+  const body = JSON.stringify(sectionUnits)
+  writeFileSync(join(contentDirOut, `${section.slug}.json`), body)
+  return { key: section.slug, body, units: sectionUnits.length }
+})
+for (const file of readdirSync(contentDirOut)) {
+  if (file.endsWith('.json') && !sectionFiles.some((f) => `${f.key}.json` === file)) {
+    rmSync(join(contentDirOut, file))
+  }
 }
+meta.pin = pinFor('faithtech', sectionFiles, {
+  units: units.length,
+  cards: units.reduce((n, u) => n + u.cards.length, 0),
+  quiz: units.reduce((n, u) => n + u.quiz.length, 0),
+})
+writeFileSync(join(repo, 'src/lib/faithtech/meta-data.json'), JSON.stringify(meta))
 console.log(`faithtech content: ${units.length} units, ${meta.sections.length} sections, ${meta.sources.length} sources from ${files.length} files`)

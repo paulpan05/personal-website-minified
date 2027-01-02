@@ -10,6 +10,7 @@
  * Usage: npm run citations   (Node >= 22.6 for type-stripping imports)
  */
 import { register } from 'node:module'
+import { readFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath, pathToFileURL } from 'node:url'
 
@@ -53,16 +54,17 @@ const { loadAllHistoryUnits } = await import(
 const report = citationReport(citationGroups(await loadAllHistoryUnits()))
 console.log(formatCitationReport(report))
 
-const { APOLOGETICS_UNITS } = await import(
+const { loadApologeticsUnits } = await import(
   pathToFileURL(join(ROOT, 'src/lib/apologetics/content.ts')).href
 )
+const APOLOGETICS_UNITS = await loadApologeticsUnits()
 
 // BSB inline-text gate: every Scripture locator cited in the
 // apologetics content must resolve in the generated verse data
 // (scripts/generate-bsb-verses.mjs), so a new citation can never
 // ship with a dead expand. Offline — no source download here.
-const { BSB_LOCATORS, BSB_META } = await import(
-  pathToFileURL(join(ROOT, 'src/lib/apologetics/bsb-verses.ts')).href
+const { locators: BSB_LOCATORS, meta: BSB_META } = JSON.parse(
+  readFileSync(join(ROOT, 'public/apologetics-content/bsb.json'), 'utf8'),
 )
 const bsbLocators = new Set()
 for (const unit of APOLOGETICS_UNITS) {

@@ -15,9 +15,9 @@ import {
 	libraryFamily,
 	libraryFileUrl,
 } from "../src/lib/study/library";
-import { LIBRARY_TABLES } from "../src/lib/study/library-tables";
+import { LIBRARY_TABLES } from "../content/study/library-tables";
 import { isDraftKind } from "../src/lib/study/draft-logic";
-import { DSA_UNITS } from "../src/lib/dsa/content";
+import { DSA_UNITS } from "../content/dsa/content";
 
 // Language library: API whitelist, family structure, reference
 // tables. Node-only (handler auth/Range shared with lecture route;

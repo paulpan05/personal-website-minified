@@ -7,6 +7,7 @@ import { biologyUnitMeta, biologyUnitNav } from '@/lib/biology/registry'
 import { loadBiologyUnit } from '@/lib/biology/unit-data'
 import { biologyLecturesFor } from '@/lib/biology/lecture'
 import { findLesson } from '@/lib/big-ideas/tracks'
+import { loadEtchLesson } from '@/lib/big-ideas/unit-data'
 import { headers } from 'next/headers'
 import { assertEtchHost } from '@/lib/study/host-guard'
 import {
@@ -54,8 +55,8 @@ export async function generateMetadata({
     }
   }
   if (isEarthAstronomyHost(host)) {
-    const { unitBySlug } = await import('@/lib/earth-astronomy/content')
-    const unit = unitBySlug(topic, lessonId)
+    const { unitMetaBySlug } = await import('@/lib/earth-astronomy/content')
+    const unit = unitMetaBySlug(topic, lessonId)
     return {
       title: unit ? `${unit.title} · Earth & Astronomy` : 'Earth & Astronomy',
       description: unit?.summary,
@@ -106,8 +107,8 @@ export default async function Page({
     )
   }
   if (isEarthAstronomyHost(host)) {
-    const { unitBySlug } = await import('@/lib/earth-astronomy/content')
-    const unit = unitBySlug(topic, lessonId)
+    const { loadUnitBySlug } = await import('@/lib/earth-astronomy/content')
+    const unit = await loadUnitBySlug(topic, lessonId)
     if (!unit) notFound()
     const { EarthAstronomyUnitPage } =
       await import('@/components/EarthAstronomy/EarthAstronomyApp')
@@ -120,7 +121,8 @@ export default async function Page({
     )
   }
   await assertEtchHost()
-  const lesson = findLesson(topic, lessonId)
+  if (!findLesson(topic, lessonId)) notFound()
+  const lesson = await loadEtchLesson(topic, lessonId)
   if (!lesson) notFound()
   return (
     <Suspense fallback={<p>Loading…</p>}>

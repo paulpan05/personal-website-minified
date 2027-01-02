@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import StudyGate from '@/components/Study/StudyGate'
 import { SystemDesignProblem } from '@/components/Study/SystemDesignSection'
-import { PRACTICE } from '@/lib/study/system-design/content'
+import { loadStudySection } from '@/lib/study/content-data'
 import { assertStudyHost } from '@/lib/study/host-guard'
 import { studyMetadata } from '@/lib/study/page-meta'
 
@@ -14,7 +14,8 @@ export async function generateMetadata({
   params: Promise<{ promptId: string }>
 }): Promise<Metadata> {
   const { promptId } = await params
-  const prompt = PRACTICE.find((p) => p.id === promptId)
+  const content = await loadStudySection('system-design')
+  const prompt = content.practice.find((p) => p.id === promptId)
   return studyMetadata({
     title: prompt
       ? `${prompt.title} — System Design Practice — Study Hub`
@@ -31,7 +32,8 @@ export default async function SystemDesignProblemPage({
 }) {
   await assertStudyHost()
   const { promptId } = await params
-  const prompt = PRACTICE.find((p) => p.id === promptId)
+  const content = await loadStudySection('system-design')
+  const prompt = content.practice.find((p) => p.id === promptId)
   if (!prompt) notFound()
   return (
     <StudyGate
@@ -45,7 +47,7 @@ export default async function SystemDesignProblemPage({
         </p>
       }
     >
-      <SystemDesignProblem promptId={promptId} />
+      <SystemDesignProblem promptId={promptId} content={content} />
     </StudyGate>
   )
 }

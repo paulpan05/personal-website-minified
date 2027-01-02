@@ -208,22 +208,22 @@ def load(content_dir):
     return units, sections
 
 def load_repo(repo_root):
-    """Committed repo data: generated per-section TS unit files.
+    """Committed repo data: externalized per-section corpus.
 
-    Each src/lib/art/units/section-<nn>.ts is a header comment plus
-    `export const SECTION_<nn>_UNITS: ArtUnit[] = <JSON array>`, so the
-    array parses as JSON directly. Section titles come from the
-    registry in src/lib/art/sections.ts.
+    Each public/art-content/section-<nn>.json is {section, units}
+    (static assets loaded server-side, never imported — Worker
+    bundle limit). Section titles come from the registry in
+    src/lib/art/sections.ts.
     """
     registry = open(os.path.join(repo_root, "src/lib/art/sections.ts")).read()
     titles = {int(n): t for n, t in re.findall(
         r"number: (\d+),\s*\n\s*slug: '[^']+',\s*\n\s*title: '([^']+)'", registry)}
     units, sections = [], {}
-    units_dir = os.path.join(repo_root, "src/lib/art/units")
+    units_dir = os.path.join(repo_root, "public/art-content")
     for fn in sorted(os.listdir(units_dir)):
-        if re.fullmatch(r"section-\d+\.ts", fn):
-            text = open(os.path.join(units_dir, fn)).read()
-            for u in json.loads(text[text.index("= [") + 2:]):
+        if re.fullmatch(r"section-\d+\.json", fn):
+            d = json.load(open(os.path.join(units_dir, fn)))
+            for u in d["units"]:
                 sections[u["section"]] = titles.get(u["section"],
                                                      f"Section {u['section']}")
                 u["_sectionTitle"] = sections[u["section"]]

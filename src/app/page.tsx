@@ -228,7 +228,7 @@ export default async function Home() {
     const { ApologeticsHome } =
       await import('@/components/Apologetics/ApologeticsApp')
     const { apologeticsHomeData } = await import('@/lib/apologetics/view')
-    return <ApologeticsHome homeHref="/" data={apologeticsHomeData()} />
+    return <ApologeticsHome homeHref="/" data={await apologeticsHomeData()} />
   }
   if (isEarthAstronomyHost(host)) {
     const { EarthAstronomyHub } =

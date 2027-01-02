@@ -1,0 +1,3504 @@
+{
+ "id": "history",
+ "title": "History",
+ "summary": "Turning points with causal structure, 1440s–1991 — settled facts, majority views, and contested causation labeled as such.",
+ "lessons": [
+  {
+   "id": "printing-press",
+   "title": "The printing press: information gets cheap",
+   "trackId": "history",
+   "topic": "History",
+   "summary": "Movable type cut the cost of copying text, and cities that adopted it grew faster. A two-minute map of one turning point and its debates, not a substitute for the histories.",
+   "sources": [
+    {
+     "title": "Information Technology and Economic Change: The Impact of the Printing Press (Dittmar, Quarterly Journal of Economics 2011)",
+     "url": "https://doi.org/10.1093/qje/qjr035",
+     "kind": "paper"
+    },
+    {
+     "title": "The Printing Press as an Agent of Change (Eisenstein, Cambridge University Press 1979)",
+     "url": "https://books.google.com/books?id=WR1eajpBG9cC",
+     "kind": "academic book"
+    }
+   ],
+   "cards": [
+    {
+     "id": "mainz",
+     "title": "Mainz, about 1450 (settled)",
+     "text": "The first movable-type press was established in Mainz, Germany, between 1446 and 1450. Within fifty years the technology had diffused across Europe.",
+     "visual": {
+      "kind": "timeline",
+      "ariaLabel": "Timeline 1440 to 1600: first press in Mainz about 1450, diffusion across Europe by 1500, and early print cities growing +60% faster, measured 1500 to 1600.",
+      "xMax": 160,
+      "xLabel": "Years after 1440",
+      "rows": [
+       {
+        "label": "Press established",
+        "spans": [
+         {
+          "from": 0,
+          "to": 25,
+          "tone": "accent",
+          "label": "Mainz"
+         }
+        ],
+        "outcome": "c.1450"
+       },
+       {
+        "label": "Diffusion in Europe",
+        "spans": [
+         {
+          "from": 25,
+          "to": 60,
+          "tone": "teal",
+          "label": "spreads"
+         }
+        ],
+        "outcome": "by 1500"
+       },
+       {
+        "label": "Growth measured",
+        "spans": [
+         {
+          "from": 60,
+          "to": 160,
+          "tone": "amber",
+          "label": "1500–1600 comparison"
+         }
+        ],
+        "outcome": "+60%"
+       }
+      ],
+      "note": "Dates and growth figure: Dittmar 2011."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "dittmar-printing-press-2011",
+       "locator": "introduction, Mainz 1446–1450 and diffusion"
+      }
+     ]
+    },
+    {
+     "id": "book-prices",
+     "title": "Book prices fell two-thirds",
+     "text": "Between 1450 and 1500, the price of books fell by two-thirds. Copying stopped being the bottleneck; finding readers became one instead.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "Indexed book price: 100 in 1450 falling to about 33 in 1500, a two-thirds decline.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "tone": "dim",
+        "label": "1450 price",
+        "value": 100
+       },
+       {
+        "tone": "teal",
+        "label": "1500 price",
+        "value": 33.333333333333336
+       }
+      ],
+      "note": "Index, 1450 = 100. Fall of two-thirds: Dittmar 2011."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "dittmar-printing-press-2011",
+       "locator": "introduction, book prices fell by two-thirds"
+      }
+     ]
+    },
+    {
+     "id": "identical-copies",
+     "title": "Identical copies change checking",
+     "text": "Print produced many identical copies of the same text and diagram. Readers in different cities could compare, correct, and build on the same page.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Print mechanism: identical copies let distant readers compare and correct the same text, so errors become visible and cumulative correction becomes possible.",
+      "premises": [
+       {
+        "label": "Many identical copies circulate"
+       },
+       {
+        "label": "Distant readers check the same page"
+       }
+      ],
+      "conclusion": {
+       "label": "Correction can accumulate across cities"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "eisenstein-printing-press-1979",
+       "locator": "Part One, dissemination and standardization"
+      }
+     ]
+    },
+    {
+     "id": "city-growth",
+     "title": "Print cities grew 60% faster",
+     "text": "European cities with presses established in the 1400s grew 60% faster between 1500 and 1600 than otherwise similar cities without them.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "Relative city growth 1500 to 1600 indexed: similar cities without early presses at 100, early print cities at 160.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "tone": "dim",
+        "label": "No press yet",
+        "value": 100
+       },
+       {
+        "tone": "accent",
+        "label": "Early press",
+        "value": 160
+       }
+      ],
+      "note": "Index of growth, not population. Dittmar 2011."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "dittmar-printing-press-2011",
+       "locator": "abstract, 60% faster city growth 1500–1600"
+      }
+     ]
+    },
+    {
+     "id": "selection-check",
+     "title": "Was it just lucky cities?",
+     "text": "Adopting cities had no prior growth advantage, and distance from Mainz — an instrument for adoption — supports a causal reading, not mere selection.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Identification: early adopters showed no prior advantage, and distance from Mainz predicts adoption, supporting impact over printers choosing already-growing cities.",
+      "premises": [
+       {
+        "label": "No prior growth advantage"
+       },
+       {
+        "label": "Distance from Mainz predicts adoption"
+       }
+      ],
+      "conclusion": {
+       "label": "Selection alone does not explain it"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "dittmar-printing-press-2011",
+       "locator": "abstract, prior advantage and instrument"
+      }
+     ]
+    },
+    {
+     "id": "skills-channel",
+     "title": "The channel: commercial skills",
+     "text": "Dittmar stresses localized spillovers: print fostered knowledge and skills valuable in commerce — arithmetic, bookkeeping, business manuals — near the presses.",
+     "visual": {
+      "kind": "stack",
+      "ariaLabel": "Schematic partition of the print effect into cheaper texts, commercial skills, and wider circulation; shares are illustrative, not measured.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "label": "Print effect",
+        "segments": [
+         {
+          "label": "Cheaper texts",
+          "value": 1,
+          "tone": "accent"
+         },
+         {
+          "label": "Commercial skills",
+          "value": 1,
+          "tone": "teal"
+         },
+         {
+          "label": "Wider circulation",
+          "value": 1,
+          "tone": "amber"
+         }
+        ]
+       }
+      ],
+      "note": "Schematic only — channels, not measured shares."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "dittmar-printing-press-2011",
+       "locator": "human capital and commerce channel"
+      }
+     ]
+    },
+    {
+     "id": "eisenstein-scope",
+     "title": "Eisenstein: a communications shift",
+     "text": "Eisenstein argued print reorganized Renaissance, Reformation, and early science by changing how texts were disseminated, standardized, and preserved.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Eisenstein thesis: dissemination, standardization, and preservation changed what scholars could do, reshaping Renaissance, Reformation, and early science.",
+      "premises": [
+       {
+        "label": "Dissemination widens"
+       },
+       {
+        "label": "Standardization and preservation improve"
+       }
+      ],
+      "conclusion": {
+       "label": "Institutions reorganize around print"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "eisenstein-printing-press-1979",
+       "locator": "contents, dissemination to preservation"
+      }
+     ]
+    },
+    {
+     "id": "honest-limits",
+     "title": "Limits: Europe, elites, slow",
+     "text": "Honest limits: the evidence is European and city-level; early print reached literate minorities first, and aggregate income effects took centuries to appear.",
+     "visual": {
+      "kind": "stack",
+      "ariaLabel": "Schematic scope limits: European cities studied, literate readers first, slow aggregate effects; equal segments are illustrative, not measured shares.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "label": "Scope limits",
+        "segments": [
+         {
+          "label": "European cities",
+          "value": 1,
+          "tone": "dim"
+         },
+         {
+          "label": "Literate first",
+          "value": 1,
+          "tone": "amber"
+         },
+         {
+          "label": "Slow aggregate",
+          "value": 1,
+          "tone": "red"
+         }
+        ]
+       }
+      ],
+      "note": "Schematic only — limits, not measured shares."
+     },
+     "synthesis": {
+      "justification": "Status judgment synthesizing Dittmar 2011 (city-level European evidence, no early macroeconomic signal) and Eisenstein 1979 (literate elites)."
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q-print-price",
+     "question": "Between 1450 and 1500, European book prices roughly…",
+     "options": [
+      "Rose as demand grew",
+      "Stayed flat until steam printing",
+      "Fell by about two-thirds"
+     ],
+     "correct": 2,
+     "explanation": "Dittmar reports prices fell by two-thirds in the press’s first fifty years.",
+     "sourceRefs": [
+      {
+       "sourceId": "dittmar-printing-press-2011",
+       "locator": "introduction, book prices"
+      }
+     ]
+    },
+    {
+     "id": "q-print-growth",
+     "question": "Cities with presses by 1500 grew how much faster, 1500–1600, than similar cities?",
+     "options": [
+      "About 6%",
+      "About 60%",
+      "About 600%"
+     ],
+     "correct": 1,
+     "explanation": "The headline estimate is 60% faster growth over that century.",
+     "sourceRefs": [
+      {
+       "sourceId": "dittmar-printing-press-2011",
+       "locator": "abstract, 60% faster"
+      }
+     ]
+    },
+    {
+     "id": "q-print-selection",
+     "question": "Why is “printers chose already-booming cities” a weak explanation?",
+     "options": [
+      "Printers were banned from settling in large, booming cities of the region",
+      "Adopters had no prior growth advantage; Mainz distance instruments it",
+      "Cities in the sample grew at identical rates regardless of presses"
+     ],
+     "correct": 1,
+     "explanation": "No prior advantage plus the distance instrument support impact over selection.",
+     "sourceRefs": [
+      {
+       "sourceId": "dittmar-printing-press-2011",
+       "locator": "abstract, identification"
+      }
+     ]
+    },
+    {
+     "id": "q-print-identical",
+     "question": "What did identical copies newly enable?",
+     "options": [
+      "Distant readers checking and correcting the same page",
+      "Books circulating without named authors attached to them",
+      "Printing in colour at scale for illustrated editions"
+     ],
+     "correct": 0,
+     "explanation": "Standardization made comparison and cumulative correction possible across cities.",
+     "sourceRefs": [
+      {
+       "sourceId": "eisenstein-printing-press-1979",
+       "locator": "Part One, standardization"
+      }
+     ]
+    },
+    {
+     "id": "q-print-limits",
+     "question": "The honest scope limit of the city-growth evidence is…",
+     "options": [
+      "It proves print raised incomes everywhere immediately after adoption",
+      "It rests on evidence from a single exceptional city case",
+      "It covers European cities; print reached literate minorities first"
+     ],
+     "correct": 2,
+     "explanation": "City-level European evidence, literate-first reach, slow aggregate effects.",
+     "synthesis": {
+      "justification": "Synthesis of Dittmar 2011 scope and Eisenstein 1979 audience, as labeled on the limits card."
+     }
+    }
+   ],
+   "coverage": [
+    {
+     "claim": "First press Mainz c.1450, diffused across Europe by 1500",
+     "cardId": "mainz",
+     "quizItemIds": [],
+     "notAssessedReason": "Date orientation; assessed indirectly by q-print-price timeframe."
+    },
+    {
+     "claim": "Book prices fell two-thirds, 1450–1500",
+     "cardId": "book-prices",
+     "quizItemIds": [
+      "q-print-price"
+     ]
+    },
+    {
+     "claim": "Identical copies enabled cross-city checking and correction",
+     "cardId": "identical-copies",
+     "quizItemIds": [
+      "q-print-identical"
+     ]
+    },
+    {
+     "claim": "Early print cities grew 60% faster, 1500–1600",
+     "cardId": "city-growth",
+     "quizItemIds": [
+      "q-print-growth"
+     ]
+    },
+    {
+     "claim": "Selection ruled against by prior-advantage and distance instrument",
+     "cardId": "selection-check",
+     "quizItemIds": [
+      "q-print-selection"
+     ]
+    },
+    {
+     "claim": "Channel: localized commercial skills and knowledge",
+     "cardId": "skills-channel",
+     "quizItemIds": [],
+     "notAssessedReason": "Mechanism orientation; the discriminating claim is identification, assessed by q-print-selection."
+    },
+    {
+     "claim": "Eisenstein: print reorganized Renaissance, Reformation, early science",
+     "cardId": "eisenstein-scope",
+     "quizItemIds": [],
+     "notAssessedReason": "Interpretive thesis; assessed indirectly via q-print-identical mechanism."
+    },
+    {
+     "claim": "Limits: European, literate-first, slow aggregate effects",
+     "cardId": "honest-limits",
+     "quizItemIds": [
+      "q-print-limits"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "scientific-revolution",
+   "title": "The Scientific Revolution: institutions for checking",
+   "trackId": "history",
+   "topic": "History",
+   "summary": "New claims about nature mattered less than new ways to test and publish them. A two-minute map of one turning point and its debates, not a substitute for the histories.",
+   "sources": [
+    {
+     "title": "The Scientific Revolution (Shapin, University of Chicago Press 1996)",
+     "url": "https://www.publishersweekly.com/9780226750200",
+     "kind": "academic book"
+    },
+    {
+     "title": "History of the Royal Society (Royal Society, official history)",
+     "url": "https://royalsociety.org/-/media/journals/publishing/des8158_publishing_history-of-science_flyer_digital-%283%29.pdf",
+     "kind": "official documentation"
+    }
+   ],
+   "cards": [
+    {
+     "id": "no-such-thing",
+     "title": "“No such thing” (contested label)",
+     "text": "Shapin opens provocatively: there was no single Scientific Revolution — no coherent, cataclysmic, once-and-for-all event. The label itself is historiography.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Shapin caution: changes in knowledge, method, and purpose were gradual and uneven, so a single revolutionary event is the wrong picture.",
+      "premises": [
+       {
+        "label": "Changes were gradual"
+       },
+       {
+        "label": "Changes were uneven across fields"
+       }
+      ],
+      "conclusion": {
+       "label": "One event is the wrong picture"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "shapin-scientific-revolution-1996",
+       "locator": "introduction, against a single event"
+      }
+     ]
+    },
+    {
+     "id": "three-questions",
+     "title": "Three questions, not one breakthrough",
+     "text": "Shapin organizes the change as: what was known, how it was secured, and what the knowledge was for. Institutions answer the second.",
+     "visual": {
+      "kind": "stack",
+      "ariaLabel": "Schematic three-part structure of Shapin account: what was known, how it was secured, what it was for; equal segments are illustrative.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "label": "Shapin frame",
+        "segments": [
+         {
+          "label": "What was known",
+          "value": 1,
+          "tone": "accent"
+         },
+         {
+          "label": "How secured",
+          "value": 1,
+          "tone": "teal"
+         },
+         {
+          "label": "What it was for",
+          "value": 1,
+          "tone": "amber"
+         }
+        ]
+       }
+      ],
+      "note": "Schematic only — structure, not measured shares."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "shapin-scientific-revolution-1996",
+       "locator": "three chapters, what/how/what for"
+      }
+     ]
+    },
+    {
+     "id": "mechanization",
+     "title": "Nature as mechanism",
+     "text": "A central shift was mechanization: nature pictured as matter in motion, mathematized and predictable, against the older Aristotelian cosmos of purposes.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Mechanization: mathematized motion and physical causes replace purposive Aristotelian explanation, making prediction the test of understanding.",
+      "premises": [
+       {
+        "label": "Motion is mathematized"
+       },
+       {
+        "label": "Causes are physical, not purposive"
+       }
+      ],
+      "conclusion": {
+       "label": "Prediction becomes the test"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "shapin-scientific-revolution-1996",
+       "locator": "mechanization and Aristotelian cosmos"
+      }
+     ]
+    },
+    {
+     "id": "royal-society",
+     "title": "1660: a society for experiment",
+     "text": "The Royal Society’s first learned-society meeting was 28 November 1660, after a Gresham College lecture; royal approval followed, name settled from 1663.",
+     "visual": {
+      "kind": "timeline",
+      "ariaLabel": "Timeline 1640 to 1700: informal meetings from mid-1640s, Royal Society founded 1660, Philosophical Transactions from 1665.",
+      "xMax": 60,
+      "xLabel": "Years after 1640",
+      "rows": [
+       {
+        "label": "Informal meetings",
+        "spans": [
+         {
+          "from": 0,
+          "to": 20,
+          "tone": "dim",
+          "label": "1640s"
+         }
+        ],
+        "outcome": "1640s"
+       },
+       {
+        "label": "Royal Society",
+        "spans": [
+         {
+          "from": 20,
+          "to": 30,
+          "tone": "accent",
+          "label": "1660"
+         }
+        ],
+        "outcome": "1660"
+       },
+       {
+        "label": "Journal begins",
+        "spans": [
+         {
+          "from": 30,
+          "to": 60,
+          "tone": "teal",
+          "label": "1665 journal"
+         }
+        ],
+        "outcome": "1665"
+       }
+      ],
+      "note": "Dates: Royal Society official history."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "royal-society-history",
+       "locator": "founded 1660, first meeting 28 November"
+      }
+     ]
+    },
+    {
+     "id": "transactions",
+     "title": "1665: priority and peer review",
+     "text": "Philosophical Transactions began in 1665, establishing concepts of scientific priority and peer review; it is the oldest continuously published science journal.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Journal mechanism: dated publication fixes priority, and editorial scrutiny begins peer review, so claims enter a public, checkable record.",
+      "premises": [
+       {
+        "label": "Publication is dated"
+       },
+       {
+        "label": "Editors scrutinize claims"
+       }
+      ],
+      "conclusion": {
+       "label": "Priority and review become norms"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "royal-society-history",
+       "locator": "Transactions 1665, priority and peer review"
+      }
+     ]
+    },
+    {
+     "id": "observation",
+     "title": "Observation over authority",
+     "text": "The Society’s groups promoted knowledge of the natural world through observation and experiment — the practice we now simply call science.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Method shift: observation and experiment, witnessed and reported, displace appeal to textual authority as the way claims are secured.",
+      "premises": [
+       {
+        "label": "Observe and experiment"
+       },
+       {
+        "label": "Witness and report results"
+       }
+      ],
+      "conclusion": {
+       "label": "Authority alone no longer settles it"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "royal-society-history",
+       "locator": "observation and experiment origins"
+      }
+     ]
+    },
+    {
+     "id": "social-practices",
+     "title": "Knowledge is social practice",
+     "text": "Shapin emphasizes the social practices by which knowledge was produced and the purposes it served — credibility had to be manufactured, not assumed.",
+     "visual": {
+      "kind": "stack",
+      "ariaLabel": "Schematic credibility ingredients: witnessed experiment, trusted reporters, printed record; equal segments are illustrative, not measured.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "label": "Credibility",
+        "segments": [
+         {
+          "label": "Witnessed trials",
+          "value": 1,
+          "tone": "accent"
+         },
+         {
+          "label": "Trusted reporters",
+          "value": 1,
+          "tone": "teal"
+         },
+         {
+          "label": "Printed record",
+          "value": 1,
+          "tone": "amber"
+         }
+        ]
+       }
+      ],
+      "note": "Schematic only — ingredients, not measured shares."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "shapin-scientific-revolution-1996",
+       "locator": "social practices and purposes"
+      }
+     ]
+    },
+    {
+     "id": "honest-limits",
+     "title": "Limits: selective, elite, gradual",
+     "text": "Honest limits: Shapin’s account is selective and partial; most contemporaries noticed no revolution, and older practices persisted alongside new ones.",
+     "visual": {
+      "kind": "stack",
+      "ariaLabel": "Schematic limits: selective account, elite circles, gradual change; equal segments are illustrative, not measured shares.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "label": "Scope limits",
+        "segments": [
+         {
+          "label": "Selective account",
+          "value": 1,
+          "tone": "dim"
+         },
+         {
+          "label": "Elite circles",
+          "value": 1,
+          "tone": "amber"
+         },
+         {
+          "label": "Gradual change",
+          "value": 1,
+          "tone": "red"
+         }
+        ]
+       }
+      ],
+      "note": "Schematic only — limits, not measured shares."
+     },
+     "synthesis": {
+      "justification": "Status judgment from Shapin 1996 (selective, partial; contemporaries unaware) as reviewed in the scholarly literature."
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q-sci-label",
+     "question": "Shapin’s opening caution is that the Scientific Revolution was…",
+     "options": [
+      "Not one coherent, cataclysmic event at all",
+      "A single datable event in the year 1687 itself",
+      "Invented entirely by journalists in the twentieth century"
+     ],
+     "correct": 0,
+     "explanation": "Gradual, uneven change across knowledge, method, and purpose — not one event.",
+     "sourceRefs": [
+      {
+       "sourceId": "shapin-scientific-revolution-1996",
+       "locator": "introduction"
+      }
+     ]
+    },
+    {
+     "id": "q-sci-royal",
+     "question": "The Royal Society’s founding meeting was in…",
+     "options": [
+      "1660",
+      "1560",
+      "1760"
+     ],
+     "correct": 0,
+     "explanation": "28 November 1660, after Wren’s Gresham College lecture.",
+     "sourceRefs": [
+      {
+       "sourceId": "royal-society-history",
+       "locator": "founded 1660"
+      }
+     ]
+    },
+    {
+     "id": "q-sci-transactions",
+     "question": "Philosophical Transactions (1665) helped establish…",
+     "options": [
+      "Patent law for new inventions",
+      "University degrees in natural philosophy",
+      "Scientific priority and peer review"
+     ],
+     "correct": 2,
+     "explanation": "Dated publication plus editorial scrutiny: priority and peer review.",
+     "sourceRefs": [
+      {
+       "sourceId": "royal-society-history",
+       "locator": "Transactions 1665"
+      }
+     ]
+    },
+    {
+     "id": "q-sci-mechanism",
+     "question": "Mechanization pictured nature as…",
+     "options": [
+      "Matter in motion, mathematized and predictable",
+      "Purposeful and qualitative in its workings throughout",
+      "Unknowable in principle to human investigators"
+     ],
+     "correct": 0,
+     "explanation": "Physical causes and mathematized motion displaced purposive explanation.",
+     "sourceRefs": [
+      {
+       "sourceId": "shapin-scientific-revolution-1996",
+       "locator": "mechanization"
+      }
+     ]
+    },
+    {
+     "id": "q-sci-limits",
+     "question": "A fair limit on “revolution” talk is…",
+     "options": [
+      "Most contemporaries noticed no revolution; change was gradual",
+      "Nothing of importance changed in science before the year 1800",
+      "Science was practiced by a single isolated individual in Europe"
+     ],
+     "correct": 0,
+     "explanation": "Selective account, elite circles, gradual and uneven change.",
+     "synthesis": {
+      "justification": "Synthesis labeled on the limits card, from Shapin 1996."
+     }
+    }
+   ],
+   "coverage": [
+    {
+     "claim": "No single coherent Scientific Revolution event (Shapin)",
+     "cardId": "no-such-thing",
+     "quizItemIds": [
+      "q-sci-label"
+     ]
+    },
+    {
+     "claim": "Frame: what known, how secured, what for",
+     "cardId": "three-questions",
+     "quizItemIds": [],
+     "notAssessedReason": "Organizing frame; assessed through mechanism and institution items."
+    },
+    {
+     "claim": "Mechanization: mathematized, predictable nature",
+     "cardId": "mechanization",
+     "quizItemIds": [
+      "q-sci-mechanism"
+     ]
+    },
+    {
+     "claim": "Royal Society founded 1660",
+     "cardId": "royal-society",
+     "quizItemIds": [
+      "q-sci-royal"
+     ]
+    },
+    {
+     "claim": "Transactions 1665: priority and peer review",
+     "cardId": "transactions",
+     "quizItemIds": [
+      "q-sci-transactions"
+     ]
+    },
+    {
+     "claim": "Observation/experiment over textual authority",
+     "cardId": "observation",
+     "quizItemIds": [],
+     "notAssessedReason": "Assessed indirectly by q-sci-transactions (public checking record)."
+    },
+    {
+     "claim": "Credibility as social practice",
+     "cardId": "social-practices",
+     "quizItemIds": [],
+     "notAssessedReason": "Interpretive claim; orientation for q-sci-limits."
+    },
+    {
+     "claim": "Limits: selective, elite, gradual",
+     "cardId": "honest-limits",
+     "quizItemIds": [
+      "q-sci-limits"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "atlantic-revolutions",
+   "title": "Atlantic revolutions: sovereignty changes hands",
+   "trackId": "history",
+   "topic": "History",
+   "summary": "1776, 1789, and 1804 each claimed sovereignty came from the people — and each drew the people’s boundary differently. A two-minute map of one turning point and its debates, not a substitute for the histories.",
+   "sources": [
+    {
+     "title": "The Declaration of Independence: A Global History (Armitage, Harvard University Press 2007)",
+     "url": "https://www.wcfia.harvard.edu/publications/declaration-independence-global-history",
+     "kind": "academic book"
+    },
+    {
+     "title": "Declaration of the Rights of Man and of the Citizen (1789, primary text)",
+     "url": "https://knarf.english.upenn.edu/Docs/decright.html",
+     "kind": "primary text"
+    },
+    {
+     "title": "The Old Regime and the Haitian Revolution (Ghachem, Cambridge University Press 2012)",
+     "url": "https://assets.cambridge.org/97805218/36807/excerpt/9780521836807_excerpt.pdf",
+     "kind": "academic book"
+    }
+   ],
+   "cards": [
+    {
+     "id": "three-dates",
+     "title": "Three declarations (settled dates)",
+     "text": "American independence was declared in 1776, French rights in 1789, Haitian independence in 1804 — one Atlantic crisis, three different revolutions.",
+     "visual": {
+      "kind": "timeline",
+      "ariaLabel": "Timeline 1770 to 1810: American declaration 1776, French rights declaration 1789, Haitian independence 1804.",
+      "xMax": 40,
+      "xLabel": "Years after 1770",
+      "rows": [
+       {
+        "label": "United States",
+        "spans": [
+         {
+          "from": 6,
+          "to": 13,
+          "tone": "accent",
+          "label": "1776"
+         }
+        ],
+        "outcome": "1776"
+       },
+       {
+        "label": "France",
+        "spans": [
+         {
+          "from": 19,
+          "to": 26,
+          "tone": "teal",
+          "label": "1789"
+         }
+        ],
+        "outcome": "1789"
+       },
+       {
+        "label": "Haiti",
+        "spans": [
+         {
+          "from": 34,
+          "to": 40,
+          "tone": "amber",
+          "label": "1804"
+         }
+        ],
+        "outcome": "1804"
+       }
+      ],
+      "note": "Declaration years; wars ran longer."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "armitage-declaration-global-2007",
+       "locator": "declarations of independence since 1776"
+      }
+     ]
+    },
+    {
+     "id": "sovereignty-nation",
+     "title": "Sovereignty resides in the nation",
+     "text": "France’s 1789 Declaration, Article 3: the principle of all sovereignty resides essentially in the nation; no authority except what proceeds from it.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "1789 sovereignty claim: authority derives from the nation, so king and estates hold power only as the nation grants it.",
+      "premises": [
+       {
+        "label": "Sovereignty resides in the nation"
+       },
+       {
+        "label": "Authority must proceed from it"
+       }
+      ],
+      "conclusion": {
+       "label": "Inherited rule needs new justification"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "declaration-rights-man-1789",
+       "locator": "Article 3, sovereignty"
+      }
+     ]
+    },
+    {
+     "id": "rights-list",
+     "title": "Rights named, then bounded",
+     "text": "Article 2 names liberty, property, security, and resistance to oppression. Who counted as a rights-holder was the fight that followed.",
+     "visual": {
+      "kind": "stack",
+      "ariaLabel": "Schematic of Article 2 rights: liberty, property, security, resistance to oppression; equal segments list the text, not measured importance.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "label": "Art. 2 rights",
+        "segments": [
+         {
+          "label": "Liberty",
+          "value": 1,
+          "tone": "accent"
+         },
+         {
+          "label": "Property",
+          "value": 1,
+          "tone": "teal"
+         },
+         {
+          "label": "Security",
+          "value": 1,
+          "tone": "amber"
+         },
+         {
+          "label": "Resistance",
+          "value": 1,
+          "tone": "red"
+         }
+        ]
+       }
+      ],
+      "note": "Schematic list of the text — not shares."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "declaration-rights-man-1789",
+       "locator": "Article 2, rights named"
+      }
+     ]
+    },
+    {
+     "id": "declaration-model",
+     "title": "1776 became a model genre",
+     "text": "Armitage shows the U.S. Declaration became the model for over one hundred later declarations — creating a world of states from a world of empires.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "Declarations of independence Armitage catalogues since 1776: over one hundred, shown as a floor of 100.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "tone": "accent",
+        "label": "Declarations",
+        "value": 100
+       }
+      ],
+      "note": "Floor: “over one hundred” (Armitage 2007)."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "armitage-declaration-global-2007",
+       "locator": "over one hundred declarations since 1776"
+      }
+     ]
+    },
+    {
+     "id": "haiti-1804",
+     "title": "Haiti: the enslaved claim it",
+     "text": "In 1804 the formerly enslaved leaders of Saint-Domingue announced Haitian independence — the first independent Black state, ending French colonial rule there.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Haitian claim: people held as property seized sovereignty themselves, exposing the boundary other revolutions drew around rights-holders.",
+      "premises": [
+       {
+        "label": "Enslaved people were property in law"
+       },
+       {
+        "label": "They defeated France and declared independence"
+       }
+      ],
+      "conclusion": {
+       "label": "Rights boundary is exposed"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "ghachem-old-regime-haitian-2012",
+       "locator": "introduction, independence 1804"
+      }
+     ]
+    },
+    {
+     "id": "slavery-contradiction",
+     "title": "The slavery contradiction",
+     "text": "American and French revolutionaries proclaimed universal rights while slavery persisted in their worlds; Haiti forced that contradiction into the open.",
+     "visual": {
+      "kind": "stack",
+      "ariaLabel": "Schematic contradiction: universal rights proclaimed, slavery persisted, Haiti exposed the gap; equal segments are illustrative, not measured.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "label": "Contradiction",
+        "segments": [
+         {
+          "label": "Rights proclaimed",
+          "value": 1,
+          "tone": "accent"
+         },
+         {
+          "label": "Slavery persisted",
+          "value": 1,
+          "tone": "red"
+         },
+         {
+          "label": "Haiti exposed it",
+          "value": 1,
+          "tone": "amber"
+         }
+        ]
+       }
+      ],
+      "note": "Schematic only — structure, not shares."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "ghachem-old-regime-haitian-2012",
+       "locator": "introduction, slavery and Atlantic world"
+      }
+     ]
+    },
+    {
+     "id": "war-and-state",
+     "title": "Revolution needed war and state",
+     "text": "Declarations announced sovereignty; armies, taxes, and constitutions had to defend it. Several revolutionary states became more coercive, not less, at first.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "State-building mechanism: declared sovereignty survives only if the new state can tax, conscript, and administer — capacities that can grow coercive.",
+      "premises": [
+       {
+        "label": "Sovereignty is declared"
+       },
+       {
+        "label": "It must be taxed for and defended"
+       }
+      ],
+      "conclusion": {
+       "label": "New states build coercive capacity"
+      }
+     },
+     "synthesis": {
+      "justification": "Synthesis across Armitage 2007 (state-making genre) and Ghachem 2012 (revolutionary state formation); no single source states it this way."
+     }
+    },
+    {
+     "id": "honest-limits",
+     "title": "Limits: not one revolution",
+     "text": "Honest limits: these were distinct revolutions with distinct causes; “Atlantic” is a frame, and influence claims between them remain debated case by case.",
+     "visual": {
+      "kind": "stack",
+      "ariaLabel": "Schematic limits: distinct causes, frame not single event, influence debated; equal segments are illustrative, not measured shares.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "label": "Scope limits",
+        "segments": [
+         {
+          "label": "Distinct causes",
+          "value": 1,
+          "tone": "dim"
+         },
+         {
+          "label": "Frame, not event",
+          "value": 1,
+          "tone": "amber"
+         },
+         {
+          "label": "Influence debated",
+          "value": 1,
+          "tone": "red"
+         }
+        ]
+       }
+      ],
+      "note": "Schematic only — limits, not measured shares."
+     },
+     "synthesis": {
+      "justification": "Status judgment: Armitage 2007 and Ghachem 2012 both treat the revolutions as connected but distinct; influence is argued case by case."
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q-atlantic-order",
+     "question": "The declaration years in order are…",
+     "options": [
+      "1789, 1776, 1804",
+      "1804, 1789, 1776",
+      "1776, 1789, 1804"
+     ],
+     "correct": 2,
+     "explanation": "United States 1776, France 1789, Haiti 1804.",
+     "sourceRefs": [
+      {
+       "sourceId": "armitage-declaration-global-2007",
+       "locator": "declarations since 1776"
+      }
+     ]
+    },
+    {
+     "id": "q-atlantic-sovereignty",
+     "question": "Article 3 of the 1789 Declaration locates sovereignty in…",
+     "options": [
+      "The king",
+      "The church",
+      "The nation"
+     ],
+     "correct": 2,
+     "explanation": "“The principle of all sovereignty resides essentially in the nation.”",
+     "sourceRefs": [
+      {
+       "sourceId": "declaration-rights-man-1789",
+       "locator": "Article 3"
+      }
+     ]
+    },
+    {
+     "id": "q-atlantic-model",
+     "question": "Armitage’s catalogue shows the 1776 Declaration became…",
+     "options": [
+      "Unknown outside America until around the year 1900",
+      "A purely legal document about taxation grievances",
+      "A model for over one hundred later declarations"
+     ],
+     "correct": 2,
+     "explanation": "Over one hundred declarations since 1776 followed its genre.",
+     "sourceRefs": [
+      {
+       "sourceId": "armitage-declaration-global-2007",
+       "locator": "over one hundred declarations"
+      }
+     ]
+    },
+    {
+     "id": "q-atlantic-haiti",
+     "question": "Haiti in 1804 was distinctive because…",
+     "options": [
+      "It was granted independence by France through peaceful negotiation and treaty",
+      "It joined the United States as a new southern state",
+      "Formerly enslaved leaders founded the first independent Black state"
+     ],
+     "correct": 2,
+     "explanation": "Saint-Domingue’s formerly enslaved leaders defeated France and declared independence.",
+     "sourceRefs": [
+      {
+       "sourceId": "ghachem-old-regime-haitian-2012",
+       "locator": "introduction, 1804"
+      }
+     ]
+    },
+    {
+     "id": "q-atlantic-limits",
+     "question": "Calling these “Atlantic revolutions” honestly means…",
+     "options": [
+      "One single revolution administered from three capitals",
+      "A frame over distinct revolutions; influence debated case by case",
+      "Proof that each revolution caused the next one directly"
+     ],
+     "correct": 1,
+     "explanation": "Connected but distinct; the frame does not settle influence claims.",
+     "synthesis": {
+      "justification": "Synthesis labeled on the limits card."
+     }
+    }
+   ],
+   "coverage": [
+    {
+     "claim": "Declaration years 1776, 1789, 1804",
+     "cardId": "three-dates",
+     "quizItemIds": [
+      "q-atlantic-order"
+     ]
+    },
+    {
+     "claim": "1789 Article 3: sovereignty in the nation",
+     "cardId": "sovereignty-nation",
+     "quizItemIds": [
+      "q-atlantic-sovereignty"
+     ]
+    },
+    {
+     "claim": "Article 2 rights named; boundary contested",
+     "cardId": "rights-list",
+     "quizItemIds": [],
+     "notAssessedReason": "Text orientation; boundary claim assessed by q-atlantic-haiti."
+    },
+    {
+     "claim": "1776 as model for 100+ declarations",
+     "cardId": "declaration-model",
+     "quizItemIds": [
+      "q-atlantic-model"
+     ]
+    },
+    {
+     "claim": "Haiti 1804 first independent Black state",
+     "cardId": "haiti-1804",
+     "quizItemIds": [
+      "q-atlantic-haiti"
+     ]
+    },
+    {
+     "claim": "Slavery contradiction in universal-rights revolutions",
+     "cardId": "slavery-contradiction",
+     "quizItemIds": [],
+     "notAssessedReason": "Assessed indirectly by q-atlantic-haiti."
+    },
+    {
+     "claim": "Declared sovereignty required tax/army capacity",
+     "cardId": "war-and-state",
+     "quizItemIds": [],
+     "notAssessedReason": "Synthesis orientation; no discriminating misconception item."
+    },
+    {
+     "claim": "Limits: distinct revolutions, influence debated",
+     "cardId": "honest-limits",
+     "quizItemIds": [
+      "q-atlantic-limits"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "industrial-revolution",
+   "title": "The Industrial Revolution: why Britain, why then",
+   "trackId": "history",
+   "topic": "History",
+   "summary": "Steam, cotton, and coal broke the land constraint — where and why first is still argued. A two-minute map of one turning point and its debates, not a substitute for the histories.",
+   "sources": [
+    {
+     "title": "The British Industrial Revolution in Global Perspective (Allen, Cambridge University Press 2009)",
+     "url": "https://www.cambridge.org/us/universitypress/subjects/history/british-history-after-1450/british-industrial-revolution-global-perspective?format=PB",
+     "kind": "academic book"
+    },
+    {
+     "title": "The Great Divergence: China, Europe, and the Making of the Modern World Economy (Pomeranz, Princeton University Press 2000)",
+     "url": "https://press.princeton.edu/books/paperback/9780691217185/the-great-divergence",
+     "kind": "academic book"
+    }
+   ],
+   "cards": [
+    {
+     "id": "land-constraint",
+     "title": "The land constraint",
+     "text": "Before fossil fuels, food, fibre, timber, and energy all competed for land. Growth ran into acreage; that ceiling is what industrialization broke.",
+     "visual": {
+      "kind": "stack",
+      "ariaLabel": "Schematic pre-industrial land competition: food, fibre, timber fuel, and draft animals all claim the same acres; equal segments are illustrative.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "label": "Land claims",
+        "segments": [
+         {
+          "label": "Food",
+          "value": 1,
+          "tone": "accent"
+         },
+         {
+          "label": "Fibre",
+          "value": 1,
+          "tone": "teal"
+         },
+         {
+          "label": "Timber fuel",
+          "value": 1,
+          "tone": "amber"
+         },
+         {
+          "label": "Draft animals",
+          "value": 1,
+          "tone": "dim"
+         }
+        ]
+       }
+      ],
+      "note": "Schematic only — competing claims, not shares."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "pomeranz-great-divergence-2000",
+       "locator": "land-intensive shortages, introduction"
+      }
+     ]
+    },
+    {
+     "id": "comparable-1750",
+     "title": "Comparable in 1750 (Pomeranz)",
+     "text": "Pomeranz argues that as recently as 1750, life expectancy, consumption, and markets were comparable in advanced Europe and East Asia.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Pomeranz baseline: advanced cores in Europe and East Asia were comparable around 1750 and faced similar land constraints, so divergence needs a late explanation.",
+      "premises": [
+       {
+        "label": "Cores comparable c.1750"
+       },
+       {
+        "label": "Similar land constraints"
+       }
+      ],
+      "conclusion": {
+       "label": "Divergence is late, not ancient"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "pomeranz-great-divergence-2000",
+       "locator": "comparable as recently as 1750"
+      }
+     ]
+    },
+    {
+     "id": "allen-prices",
+     "title": "Allen: high wages, cheap energy",
+     "text": "Allen argues Britain had high wages and cheap capital and energy versus Europe and Asia, making labour-saving, energy-using inventions uniquely profitable there.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Allen mechanism: where labour is dear and energy cheap, machines that substitute energy for labour pay; where labour is cheap, they do not.",
+      "premises": [
+       {
+        "label": "British wages high"
+       },
+       {
+        "label": "British energy cheap"
+       }
+      ],
+      "conclusion": {
+       "label": "Labour-saving machines pay in Britain"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "allen-british-industrial-2009",
+       "locator": "publisher summary, wages and energy"
+      }
+     ]
+    },
+    {
+     "id": "breakthrough-tech",
+     "title": "Steam, cotton mill, coal iron",
+     "text": "Allen’s breakthrough technologies: the steam engine, the cotton mill, and substituting coal for wood in metal production — profitable first in Britain.",
+     "visual": {
+      "kind": "stack",
+      "ariaLabel": "Schematic breakthrough trio from Allen: steam engine, cotton mill, coal for wood in metals; equal segments list the technologies, not shares.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "label": "Breakthroughs",
+        "segments": [
+         {
+          "label": "Steam engine",
+          "value": 1,
+          "tone": "accent"
+         },
+         {
+          "label": "Cotton mill",
+          "value": 1,
+          "tone": "teal"
+         },
+         {
+          "label": "Coal for wood",
+          "value": 1,
+          "tone": "amber"
+         }
+        ]
+       }
+      ],
+      "note": "Schematic list from Allen 2009 — not shares."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "allen-british-industrial-2009",
+       "locator": "breakthrough technologies named"
+      }
+     ]
+    },
+    {
+     "id": "coal-location",
+     "title": "Coal in the right place",
+     "text": "Both accounts give coal a starring role: Pomeranz stresses fortunate coal location; Allen stresses cheap coal beside high wages and navigable water.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Shared coal claim: accessible coal substituted for timber and powered steam where it was cheap to dig and move.",
+      "premises": [
+       {
+        "label": "Coal substitutes for timber"
+       },
+       {
+        "label": "Coal powers steam cheaply nearby"
+       }
+      ],
+      "conclusion": {
+       "label": "Energy ceiling lifts locally first"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "pomeranz-great-divergence-2000",
+       "locator": "fortunate location of coal"
+      },
+      {
+       "sourceId": "allen-british-industrial-2009",
+       "locator": "cheap energy in Britain"
+      }
+     ]
+    },
+    {
+     "id": "new-world",
+     "title": "New World resources (Pomeranz)",
+     "text": "Pomeranz adds overseas access: New World land supplied primary products Europe lacked, a relief East Asia’s peripheries could not match at scale.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Pomeranz second factor: colonial New World resources relaxed Europe land constraint from outside, while East Asia relied on its own hinterlands.",
+      "premises": [
+       {
+        "label": "New World land supplies Europe"
+       },
+       {
+        "label": "East Asia lacks equivalent relief"
+       }
+      ],
+      "conclusion": {
+       "label": "External acres break the ceiling"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "pomeranz-great-divergence-2000",
+       "locator": "access to trade with the New World"
+      }
+     ]
+    },
+    {
+     "id": "contested-why",
+     "title": "Why Britain: still contested",
+     "text": "Contested: factor prices, coal and colonies, institutions, culture, and empire all have scholarly champions. Timing and regional comparisons remain argued.",
+     "visual": {
+      "kind": "stack",
+      "ariaLabel": "Schematic rival explanations: factor prices, coal and colonies, institutions, culture and empire; equal segments list contenders, not verdicts.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "label": "Rival views",
+        "segments": [
+         {
+          "label": "Factor prices",
+          "value": 1,
+          "tone": "accent"
+         },
+         {
+          "label": "Coal + colonies",
+          "value": 1,
+          "tone": "teal"
+         },
+         {
+          "label": "Institutions",
+          "value": 1,
+          "tone": "amber"
+         },
+         {
+          "label": "Culture/empire",
+          "value": 1,
+          "tone": "dim"
+         }
+        ]
+       }
+      ],
+      "note": "Schematic only — contenders, not measured shares."
+     },
+     "synthesis": {
+      "justification": "Status judgment: Allen 2009 and Pomeranz 2000 disagree on weights; the wider literature keeps institutions, culture, and empire in play."
+     }
+    },
+    {
+     "id": "honest-limits",
+     "title": "Limits: slow, regional, uneven",
+     "text": "Honest limits: industrialization was regional and gradual, living standards lagged output for many workers, and “revolution” compresses a century of change.",
+     "visual": {
+      "kind": "timeline",
+      "ariaLabel": "Timeline 1760 to 1860 schematic: breakthrough inventions cluster late 1700s, diffusion and factory system spread across the following century.",
+      "xMax": 100,
+      "xLabel": "Years after 1760",
+      "rows": [
+       {
+        "label": "Breakthroughs",
+        "spans": [
+         {
+          "from": 10,
+          "to": 40,
+          "tone": "accent",
+          "label": "steam"
+         }
+        ],
+        "outcome": "c.1800"
+       },
+       {
+        "label": "Diffusion",
+        "spans": [
+         {
+          "from": 40,
+          "to": 100,
+          "tone": "teal",
+          "label": "factories spread"
+         }
+        ],
+        "outcome": "by 1860"
+       }
+      ],
+      "note": "Schematic spans — gradual, not a single year."
+     },
+     "synthesis": {
+      "justification": "Allen 2009 periodization with the standard gradualist caution; spans are schematic and labeled so."
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q-industrial-constraint",
+     "question": "The pre-industrial ceiling industrialization broke was…",
+     "options": [
+      "A legal ban on machines in most European states",
+      "Land: food, fibre, fuel, and energy competed for acres",
+      "Lack of iron ore in every region that industrialized"
+     ],
+     "correct": 1,
+     "explanation": "All energy and materials were land-intensive before fossil fuels.",
+     "sourceRefs": [
+      {
+       "sourceId": "pomeranz-great-divergence-2000",
+       "locator": "land-intensive shortages"
+      }
+     ]
+    },
+    {
+     "id": "q-industrial-pomeranz",
+     "question": "Pomeranz’s baseline claim is that around 1750…",
+     "options": [
+      "Europe was already centuries ahead of Asia everywhere",
+      "Advanced Europe and East Asia were broadly comparable",
+      "China had already industrialized before Europe did"
+     ],
+     "correct": 1,
+     "explanation": "Comparable life expectancy, consumption, and markets in the advanced cores.",
+     "sourceRefs": [
+      {
+       "sourceId": "pomeranz-great-divergence-2000",
+       "locator": "comparable 1750"
+      }
+     ]
+    },
+    {
+     "id": "q-industrial-allen",
+     "question": "Allen’s Britain mechanism is…",
+     "options": [
+      "High wages and cheap energy made labour-saving machines pay",
+      "Low wages made factory labour cheap to hire in British towns",
+      "Britain had no coal and imported steam engines instead from abroad"
+     ],
+     "correct": 0,
+     "explanation": "Dear labour, cheap energy and capital: substitution paid in Britain first.",
+     "sourceRefs": [
+      {
+       "sourceId": "allen-british-industrial-2009",
+       "locator": "wages high, energy cheap"
+      }
+     ]
+    },
+    {
+     "id": "q-industrial-coal",
+     "question": "Allen and Pomeranz agree that…",
+     "options": [
+      "Coal location and price mattered centrally",
+      "Colonies were irrelevant to industrialization",
+      "Wage levels played no role in the story"
+     ],
+     "correct": 0,
+     "explanation": "Both give accessible, cheap coal a starring role, with different partners.",
+     "sourceRefs": [
+      {
+       "sourceId": "pomeranz-great-divergence-2000",
+       "locator": "coal location"
+      },
+      {
+       "sourceId": "allen-british-industrial-2009",
+       "locator": "cheap energy"
+      }
+     ]
+    },
+    {
+     "id": "q-industrial-contested",
+     "question": "The honest status of “why Britain, why then” is…",
+     "options": [
+      "Contested, with rival scholarly accounts",
+      "Settled among historians since about 1850",
+      "Unknowable, and therefore largely unstudied"
+     ],
+     "correct": 0,
+     "explanation": "Factor prices, coal/colonies, institutions, culture, empire remain argued.",
+     "synthesis": {
+      "justification": "Synthesis labeled on the contested card."
+     }
+    }
+   ],
+   "coverage": [
+    {
+     "claim": "Land constraint before fossil fuels",
+     "cardId": "land-constraint",
+     "quizItemIds": [
+      "q-industrial-constraint"
+     ]
+    },
+    {
+     "claim": "Pomeranz: cores comparable c.1750",
+     "cardId": "comparable-1750",
+     "quizItemIds": [
+      "q-industrial-pomeranz"
+     ]
+    },
+    {
+     "claim": "Allen: high wages, cheap energy mechanism",
+     "cardId": "allen-prices",
+     "quizItemIds": [
+      "q-industrial-allen"
+     ]
+    },
+    {
+     "claim": "Breakthrough trio: steam, cotton mill, coal iron",
+     "cardId": "breakthrough-tech",
+     "quizItemIds": [],
+     "notAssessedReason": "List orientation; mechanism assessed by q-industrial-allen."
+    },
+    {
+     "claim": "Coal centrality in both accounts",
+     "cardId": "coal-location",
+     "quizItemIds": [
+      "q-industrial-coal"
+     ]
+    },
+    {
+     "claim": "Pomeranz New World resource relief",
+     "cardId": "new-world",
+     "quizItemIds": [],
+     "notAssessedReason": "Assessed indirectly by q-industrial-pomeranz baseline."
+    },
+    {
+     "claim": "Why Britain remains contested",
+     "cardId": "contested-why",
+     "quizItemIds": [
+      "q-industrial-contested"
+     ]
+    },
+    {
+     "claim": "Limits: gradual, regional, uneven",
+     "cardId": "honest-limits",
+     "quizItemIds": [],
+     "notAssessedReason": "Orientation caution; contested status assessed by q-industrial-contested."
+    }
+   ]
+  },
+  {
+   "id": "germ-theory",
+   "title": "Germ theory and the mortality transition",
+   "trackId": "history",
+   "topic": "History",
+   "summary": "Specific microbes, specific diseases — then the argument over who deserves credit for falling death rates. A two-minute map of one turning point and its debates, not a substitute for the histories.",
+   "sources": [
+    {
+     "title": "On the Mode of Communication of Cholera, 2nd edition (Snow, 1855, primary text)",
+     "url": "https://epi-snow.ph.ucla.edu/Stream2_BSPoutbreak_d.html",
+     "kind": "primary text"
+    },
+    {
+     "title": "Die Ätiologie der Tuberkulose (Koch, Berliner Klinische Wochenschrift 1882)",
+     "url": "https://library.uab.edu/locations/reynolds/collections/medical-greats/robert-koch",
+     "kind": "paper"
+    },
+    {
+     "title": "The McKeown Thesis: A Historical Controversy and Its Enduring Influence (Szreter, American Journal of Public Health 2002)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1447153/",
+     "kind": "paper"
+    }
+   ],
+   "cards": [
+    {
+     "id": "miasma-vs-water",
+     "title": "Bad air versus swallowed material",
+     "text": "Snow argued in 1849, enlarged 1855, that cholera spread by specific material from the sick, swallowed — often through contaminated water.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Snow mechanism: morbid material from patients is swallowed, multiplies in the gut, and reaches many people through shared contaminated water.",
+      "premises": [
+       {
+        "label": "Material leaves the sick"
+       },
+       {
+        "label": "It is swallowed, often in water"
+       }
+      ],
+      "conclusion": {
+       "label": "Outbreaks follow water, not air"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "snow-cholera-1855",
+       "locator": "1855 second edition, transmission argument"
+      }
+     ]
+    },
+    {
+     "id": "broad-street",
+     "title": "Broad Street, 1854",
+     "text": "Snow suspected the much-frequented Broad Street pump; after his inquiry the handle was removed on 8 September 1854. The outbreak was already declining.",
+     "visual": {
+      "kind": "timeline",
+      "ariaLabel": "Timeline August to September 1854 schematic: outbreak surge late August, Snow inquiry early September, pump handle removed 8 September, decline already under way.",
+      "xMax": 40,
+      "xLabel": "Days from 1 Aug 1854",
+      "rows": [
+       {
+        "label": "Outbreak surge",
+        "spans": [
+         {
+          "from": 30,
+          "to": 38,
+          "tone": "red",
+          "label": "surge"
+         }
+        ],
+        "outcome": "Aug 31"
+       },
+       {
+        "label": "Handle removed",
+        "spans": [
+         {
+          "from": 34,
+          "to": 40,
+          "tone": "accent",
+          "label": "8th"
+         }
+        ],
+        "outcome": "Sep 8"
+       }
+      ],
+      "note": "Schematic days; decline preceded removal."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "snow-cholera-1855",
+       "locator": "Broad Street account, handle removed"
+      }
+     ]
+    },
+    {
+     "id": "koch-1882",
+     "title": "1882: one bacillus, one disease",
+     "text": "On 24 March 1882 Koch announced the tuberculosis bacillus, isolated and cultured, reproducing disease in animals — specific germ, specific disease, rigorously shown.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Koch proof structure: isolate the bacillus, grow it in pure culture, produce tuberculosis in animals, recover the same microbe.",
+      "premises": [
+       {
+        "label": "Isolate and culture the bacillus"
+       },
+       {
+        "label": "Reproduce disease in animals"
+       }
+      ],
+      "conclusion": {
+       "label": "Specific germ causes specific disease"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "koch-tuberculosis-1882",
+       "locator": "1882 tuberculosis bacillus"
+      }
+     ]
+    },
+    {
+     "id": "sanitation-state",
+     "title": "Knowing germs builds infrastructure",
+     "text": "Germ theory gave cities targets: protected water, sewers, milk and food inspection, isolation, and later vaccines and antibiotics built on specific causes.",
+     "visual": {
+      "kind": "stack",
+      "ariaLabel": "Schematic intervention layers germ theory enabled: protected water, sewers, food inspection, vaccines and drugs; equal segments are illustrative.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "label": "Interventions",
+        "segments": [
+         {
+          "label": "Protected water",
+          "value": 1,
+          "tone": "accent"
+         },
+         {
+          "label": "Sewers",
+          "value": 1,
+          "tone": "teal"
+         },
+         {
+          "label": "Food inspection",
+          "value": 1,
+          "tone": "amber"
+         },
+         {
+          "label": "Vaccines/drugs",
+          "value": 1,
+          "tone": "dim"
+         }
+        ]
+       }
+      ],
+      "note": "Schematic only — layers, not measured shares."
+     },
+     "synthesis": {
+      "justification": "Standard public-health sequence from Snow 1855 and Koch 1882 onward; layers labeled schematic."
+     }
+    },
+    {
+     "id": "mckeown-thesis",
+     "title": "McKeown: credit nutrition instead",
+     "text": "Thomas McKeown argued modern population growth owed more to broad economic and social change — especially diet — than to medicine or public health.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "McKeown thesis: mortality fell mainly with rising living standards and nutrition, largely before effective targeted medical interventions arrived.",
+      "premises": [
+       {
+        "label": "Death rates fell early"
+       },
+       {
+        "label": "Effective treatments came later"
+       }
+      ],
+      "conclusion": {
+       "label": "Living standards did most work"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "szreter-mckeown-thesis-2002",
+       "locator": "McKeown thesis summary"
+      }
+     ]
+    },
+    {
+     "id": "mckeown-verdict",
+     "title": "Verdict: largely discredited, still useful",
+     "text": "Szreter: McKeown’s conclusions were largely discredited by later research, yet his question — targeted intervention or broad redistribution — endures.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Szreter assessment: empirical foundation flawed and conclusions largely overturned, but the underlying allocation question remains relevant.",
+      "premises": [
+       {
+        "label": "Later research overturned conclusions"
+       },
+       {
+        "label": "Allocation question remains live"
+       }
+      ],
+      "conclusion": {
+       "label": "Wrong answer, enduring question"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "szreter-mckeown-thesis-2002",
+       "locator": "abstract, largely discredited"
+      }
+     ]
+    },
+    {
+     "id": "multiple-clocks",
+     "title": "Mortality fell on several clocks",
+     "text": "Majority view now: nutrition, sanitation, housing, vaccination, and treatment mattered at different ages, places, and times — no single rescuer.",
+     "visual": {
+      "kind": "stack",
+      "ariaLabel": "Schematic multiple causes of mortality decline: nutrition, sanitation, housing, vaccination, treatment; equal segments are illustrative, not shares.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "label": "Causes",
+        "segments": [
+         {
+          "label": "Nutrition",
+          "value": 1,
+          "tone": "accent"
+         },
+         {
+          "label": "Sanitation",
+          "value": 1,
+          "tone": "teal"
+         },
+         {
+          "label": "Housing",
+          "value": 1,
+          "tone": "amber"
+         },
+         {
+          "label": "Vaccines",
+          "value": 1,
+          "tone": "dim"
+         },
+         {
+          "label": "Treatment",
+          "value": 1,
+          "tone": "red"
+         }
+        ]
+       }
+      ],
+      "note": "Schematic only — causes, not measured shares."
+     },
+     "synthesis": {
+      "justification": "Majority synthesis following Szreter 2002: neither medicine-only nor nutrition-only accounts survive the evidence."
+     }
+    },
+    {
+     "id": "honest-limits",
+     "title": "Limits: heroes mislead",
+     "text": "Honest limits: Snow did not end the outbreak alone, Koch’s postulates have exceptions, and credit for longer lives cannot be assigned to one discovery.",
+     "visual": {
+      "kind": "stack",
+      "ariaLabel": "Schematic limits: Snow not sole cause, postulates have exceptions, credit is plural; equal segments are illustrative, not measured shares.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "label": "Scope limits",
+        "segments": [
+         {
+          "label": "Snow not alone",
+          "value": 1,
+          "tone": "dim"
+         },
+         {
+          "label": "Postulate exceptions",
+          "value": 1,
+          "tone": "amber"
+         },
+         {
+          "label": "Credit is plural",
+          "value": 1,
+          "tone": "red"
+         }
+        ]
+       }
+      ],
+      "note": "Schematic only — limits, not measured shares."
+     },
+     "synthesis": {
+      "justification": "Status judgment from Snow 1855 timeline, Koch 1882 method limits, and Szreter 2002 verdict."
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q-germ-snow",
+     "question": "Snow’s cholera mechanism was…",
+     "options": [
+      "Specific material from the sick, swallowed, often in water",
+      "Poisoned air hanging over low-lying ground near the river",
+      "Imbalanced humours within the individual body of the patient"
+     ],
+     "correct": 0,
+     "explanation": "Swallowed morbid material, frequently via contaminated shared water.",
+     "sourceRefs": [
+      {
+       "sourceId": "snow-cholera-1855",
+       "locator": "transmission argument"
+      }
+     ]
+    },
+    {
+     "id": "q-germ-pump",
+     "question": "The Broad Street pump handle removal…",
+     "options": [
+      "Instantly ended a rising outbreak, proving the whole theory",
+      "Happened in 1849, years before Snow's cholera investigation",
+      "Came 8 September 1854, as the outbreak was already declining"
+     ],
+     "correct": 2,
+     "explanation": "Intervention followed Snow’s inquiry; decline was already under way.",
+     "sourceRefs": [
+      {
+       "sourceId": "snow-cholera-1855",
+       "locator": "Broad Street account"
+      }
+     ]
+    },
+    {
+     "id": "q-germ-koch",
+     "question": "Koch’s 1882 demonstration showed…",
+     "options": [
+      "Disease in general is hereditary rather than infectious",
+      "A specific bacillus causes tuberculosis, isolated and cultured",
+      "Cholera is spread by contaminated street pumps alone"
+     ],
+     "correct": 1,
+     "explanation": "Isolate, culture, reproduce in animals, recover: specific germ, specific disease.",
+     "sourceRefs": [
+      {
+       "sourceId": "koch-tuberculosis-1882",
+       "locator": "1882 bacillus"
+      }
+     ]
+    },
+    {
+     "id": "q-germ-mckeown",
+     "question": "McKeown attributed mortality decline mainly to…",
+     "options": [
+      "Antibiotics and modern clinical medicine",
+      "Broad living standards, especially nutrition",
+      "Hospital building and surgical advances"
+     ],
+     "correct": 1,
+     "explanation": "Economic and social change over targeted medicine or public health.",
+     "sourceRefs": [
+      {
+       "sourceId": "szreter-mckeown-thesis-2002",
+       "locator": "thesis summary"
+      }
+     ]
+    },
+    {
+     "id": "q-germ-verdict",
+     "question": "Szreter’s verdict on McKeown is…",
+     "options": [
+      "Fully vindicated by later historical research on mortality decline",
+      "Largely discredited, but his allocation question endures",
+      "Dropped from scholarly discussion after Szreter's critique appeared"
+     ],
+     "correct": 1,
+     "explanation": "Flawed foundation, overturned conclusions, enduring question.",
+     "sourceRefs": [
+      {
+       "sourceId": "szreter-mckeown-thesis-2002",
+       "locator": "abstract"
+      }
+     ]
+    }
+   ],
+   "coverage": [
+    {
+     "claim": "Snow swallowed-material mechanism",
+     "cardId": "miasma-vs-water",
+     "quizItemIds": [
+      "q-germ-snow"
+     ]
+    },
+    {
+     "claim": "Broad Street handle 8 Sep 1854, decline under way",
+     "cardId": "broad-street",
+     "quizItemIds": [
+      "q-germ-pump"
+     ]
+    },
+    {
+     "claim": "Koch 1882 specific bacillus proof",
+     "cardId": "koch-1882",
+     "quizItemIds": [
+      "q-germ-koch"
+     ]
+    },
+    {
+     "claim": "Germ theory enabled sanitation/vaccine layers",
+     "cardId": "sanitation-state",
+     "quizItemIds": [],
+     "notAssessedReason": "Synthesis orientation; credit debate assessed by q-germ-verdict."
+    },
+    {
+     "claim": "McKeown nutrition/living-standards thesis",
+     "cardId": "mckeown-thesis",
+     "quizItemIds": [
+      "q-germ-mckeown"
+     ]
+    },
+    {
+     "claim": "Szreter verdict largely discredited",
+     "cardId": "mckeown-verdict",
+     "quizItemIds": [
+      "q-germ-verdict"
+     ]
+    },
+    {
+     "claim": "Majority: multiple causes, several clocks",
+     "cardId": "multiple-clocks",
+     "quizItemIds": [],
+     "notAssessedReason": "Assessed indirectly by q-germ-verdict."
+    },
+    {
+     "claim": "Limits: hero stories mislead",
+     "cardId": "honest-limits",
+     "quizItemIds": [],
+     "notAssessedReason": "Caution orientation; pump timing assessed by q-germ-pump."
+    }
+   ]
+  },
+  {
+   "id": "world-wars-state-capacity",
+   "title": "World wars and state capacity",
+   "trackId": "history",
+   "topic": "History",
+   "summary": "Total war forced states to tax, conscript, and administer at new scale — and remade the global order twice. A two-minute map of one turning point and its debates, not a substitute for the histories.",
+   "sources": [
+    {
+     "title": "The Sleepwalkers: How Europe Went to War in 1914 (Clark, Allen Lane 2012)",
+     "url": "https://www.timeshighereducation.com/books/the-sleepwalkers-how-europe-went-to-war-in-1914-by-christopher-clark/421230.article",
+     "kind": "academic book"
+    },
+    {
+     "title": "The Deluge: The Great War and the Remaking of the Global Order, 1916–1931 (Tooze, Allen Lane 2014)",
+     "url": "https://globalthought.columbia.edu/directory/adam-tooze",
+     "kind": "academic book"
+    },
+    {
+     "title": "Coercion, Capital, and European States, AD 990–1992 (Tilly, Blackwell 1990/1992)",
+     "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/FE766D6C81CAC57EB278C164AE67DF70/S0020859000113410a.pdf/a-millennium-of-european-state-formation.pdf",
+     "kind": "academic book"
+    }
+   ],
+   "cards": [
+    {
+     "id": "tilly-loop",
+     "title": "War made the state (Tilly)",
+     "text": "Tilly’s loop: rulers fighting rivals needed money and men; extracting both built tax offices, courts, censuses, and bureaucracies that outlived each war.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Tilly mechanism: war finance forces extraction machinery — taxation, conscription, administration — which becomes the permanent state.",
+      "premises": [
+       {
+        "label": "War needs money and men"
+       },
+       {
+        "label": "Extraction needs bureaucracy"
+       }
+      ],
+      "conclusion": {
+       "label": "War apparatus becomes the state"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "tilly-coercion-capital-1990",
+       "locator": "war making and state making"
+      }
+     ]
+    },
+    {
+     "id": "july-1914",
+     "title": "July 1914: chain, not plot (contested)",
+     "text": "Clark argues 1914 came from a chain of decisions by many actors, none inevitable — against both sole-German-guilt and pure-accident accounts.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Clark thesis: Balkan crisis plus alliance context plus contingent choices produced continental war; responsibility is distributed, outcome not predetermined.",
+      "premises": [
+       {
+        "label": "Balkan crisis ignites"
+       },
+       {
+        "label": "Alliances widen the war"
+       },
+       {
+        "label": "Choices remain contingent"
+       }
+      ],
+      "conclusion": {
+       "label": "Distributed responsibility, no inevitability"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "clark-sleepwalkers-2012",
+       "locator": "chain of decisions, not inevitable"
+      }
+     ]
+    },
+    {
+     "id": "total-mobilization",
+     "title": "Total mobilization",
+     "text": "Industrial war consumed whole economies: mass conscription, rationing, war taxation and debt, and state direction of production became normal tools.",
+     "visual": {
+      "kind": "stack",
+      "ariaLabel": "Schematic total-war state tools: conscription, rationing, war taxes and debt, directed production; equal segments are illustrative, not shares.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "label": "War tools",
+        "segments": [
+         {
+          "label": "Conscription",
+          "value": 1,
+          "tone": "accent"
+         },
+         {
+          "label": "Rationing",
+          "value": 1,
+          "tone": "teal"
+         },
+         {
+          "label": "Taxes and debt",
+          "value": 1,
+          "tone": "amber"
+         },
+         {
+          "label": "Directed output",
+          "value": 1,
+          "tone": "dim"
+         }
+        ]
+       }
+      ],
+      "note": "Schematic only — tools, not measured shares."
+     },
+     "synthesis": {
+      "justification": "Synthesis of Tilly 1990 extraction logic at industrial scale, as narrated in Tooze 2014."
+     }
+    },
+    {
+     "id": "empires-fall",
+     "title": "Empires fell, orders remade",
+     "text": "Tooze traces 1916–1931 as a remaking of global order: old empires collapsed, American power rose, and the settlement’s failures seeded the next crisis.",
+     "visual": {
+      "kind": "timeline",
+      "ariaLabel": "Timeline 1914 to 1945: First World War 1914 to 1918, interwar remaking to 1931 in Tooze frame, Second World War 1939 to 1945.",
+      "xMax": 31,
+      "xLabel": "Years after 1914",
+      "rows": [
+       {
+        "label": "First World War",
+        "spans": [
+         {
+          "from": 0,
+          "to": 4,
+          "tone": "red",
+          "label": "WWI"
+         }
+        ],
+        "outcome": "1918"
+       },
+       {
+        "label": "Order remade",
+        "spans": [
+         {
+          "from": 2,
+          "to": 17,
+          "tone": "amber",
+          "label": "1916–31"
+         }
+        ],
+        "outcome": "1931"
+       },
+       {
+        "label": "Second World War",
+        "spans": [
+         {
+          "from": 25,
+          "to": 31,
+          "tone": "red",
+          "label": "WWII"
+         }
+        ],
+        "outcome": "1945"
+       }
+      ],
+      "note": "Tooze frame 1916–1931 inside 1914–1945."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "tooze-deluge-2014",
+       "locator": "1916–1931 remaking of global order"
+      }
+     ]
+    },
+    {
+     "id": "bargaining",
+     "title": "Extraction forced bargaining",
+     "text": "States that taxed and conscripted everyone had to bargain: representation, welfare, and services expanded partly as the price of mass mobilization.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Bargaining mechanism: mass extraction requires legitimacy and cooperation, so citizens extract rights, representation, and services in return.",
+      "premises": [
+       {
+        "label": "Everyone is taxed and conscripted"
+       },
+       {
+        "label": "Cooperation must be secured"
+       }
+      ],
+      "conclusion": {
+       "label": "Rights and welfare expand"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "tilly-coercion-capital-1990",
+       "locator": "bargaining and civilianization"
+      }
+     ]
+    },
+    {
+     "id": "capacity-persists",
+     "title": "Capacity persists after peace",
+     "text": "War-built machinery rarely fully demobilizes: income taxes, central banks’ new roles, statistics, and planning offices carried into peacetime government.",
+     "visual": {
+      "kind": "stack",
+      "ariaLabel": "Schematic persistent capacities: income tax, statistics, planning offices, welfare administration; equal segments are illustrative, not shares.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "label": "Persisted",
+        "segments": [
+         {
+          "label": "Income tax",
+          "value": 1,
+          "tone": "accent"
+         },
+         {
+          "label": "Statistics",
+          "value": 1,
+          "tone": "teal"
+         },
+         {
+          "label": "Planning offices",
+          "value": 1,
+          "tone": "amber"
+         },
+         {
+          "label": "Welfare admin",
+          "value": 1,
+          "tone": "dim"
+         }
+        ]
+       }
+      ],
+      "note": "Schematic only — capacities, not shares."
+     },
+     "synthesis": {
+      "justification": "Synthesis from Tilly 1990 (apparatus outlives wars) applied to the world-war decades in Tooze 2014."
+     }
+    },
+    {
+     "id": "coercion-capital",
+     "title": "Coercion, capital, or both",
+     "text": "Tilly distinguished coercion-intensive, capital-intensive, and capitalized-coercion paths; the mix shaped what kind of state emerged from war pressure.",
+     "visual": {
+      "kind": "stack",
+      "ariaLabel": "Schematic Tilly paths: coercion-intensive, capital-intensive, capitalized coercion; equal segments list ideal types, not measured shares.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "label": "Tilly paths",
+        "segments": [
+         {
+          "label": "Coercion-led",
+          "value": 1,
+          "tone": "red"
+         },
+         {
+          "label": "Capital-led",
+          "value": 1,
+          "tone": "teal"
+         },
+         {
+          "label": "Capitalized coercion",
+          "value": 1,
+          "tone": "accent"
+         }
+        ]
+       }
+      ],
+      "note": "Schematic ideal types from Tilly 1990."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "tilly-coercion-capital-1990",
+       "locator": "coercion and capital paths"
+      }
+     ]
+    },
+    {
+     "id": "honest-limits",
+     "title": "Limits: Europe frame, human cost",
+     "text": "Honest limits: Tilly’s model is European; war also destroyed capacity and people on vast scale, and state growth had non-war causes too.",
+     "visual": {
+      "kind": "stack",
+      "ariaLabel": "Schematic limits: European model, destruction alongside building, non-war causes exist; equal segments are illustrative, not measured shares.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "label": "Scope limits",
+        "segments": [
+         {
+          "label": "European frame",
+          "value": 1,
+          "tone": "dim"
+         },
+         {
+          "label": "Destruction too",
+          "value": 1,
+          "tone": "red"
+         },
+         {
+          "label": "Non-war causes",
+          "value": 1,
+          "tone": "amber"
+         }
+        ]
+       }
+      ],
+      "note": "Schematic only — limits, not measured shares."
+     },
+     "synthesis": {
+      "justification": "Status judgment: Tilly 1990 is a European model; Tooze 2014 shows destruction and non-war drivers alongside capacity."
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q-wars-tilly",
+     "question": "Tilly’s loop says war built states because…",
+     "options": [
+      "War finance forced taxation, conscription, and administration",
+      "Kings designed modern bureaucracy before making war",
+      "Armies voluntarily ran schools and welfare services"
+     ],
+     "correct": 0,
+     "explanation": "Extraction machinery for war became the permanent state.",
+     "sourceRefs": [
+      {
+       "sourceId": "tilly-coercion-capital-1990",
+       "locator": "war making, state making"
+      }
+     ]
+    },
+    {
+     "id": "q-wars-clark",
+     "question": "Clark’s account of 1914 stresses…",
+     "options": [
+      "A single secret plot by one government in the summer of 1914",
+      "A contingent chain of decisions, distributed responsibility",
+      "Pure accident, with no meaningful choices by any of the actors"
+     ],
+     "correct": 1,
+     "explanation": "Neither sole guilt nor inevitability: choices inside a crisis system.",
+     "sourceRefs": [
+      {
+       "sourceId": "clark-sleepwalkers-2012",
+       "locator": "chain of decisions"
+      }
+     ]
+    },
+    {
+     "id": "q-wars-tooze",
+     "question": "Tooze frames 1916–1931 as…",
+     "options": [
+      "A stable peace settlement after the war",
+      "A remaking of the global order",
+      "A purely European quarrel among empires"
+     ],
+     "correct": 1,
+     "explanation": "Empires fell, American power rose, settlement failures compounded.",
+     "sourceRefs": [
+      {
+       "sourceId": "tooze-deluge-2014",
+       "locator": "remaking global order"
+      }
+     ]
+    },
+    {
+     "id": "q-wars-bargain",
+     "question": "Mass taxation and conscription tended to produce…",
+     "options": [
+      "Bargains: representation, welfare, services",
+      "Less bargaining between states and citizens",
+      "Immediate abolition of the states involved"
+     ],
+     "correct": 0,
+     "explanation": "Cooperation had a price, paid partly in rights and services.",
+     "sourceRefs": [
+      {
+       "sourceId": "tilly-coercion-capital-1990",
+       "locator": "bargaining"
+      }
+     ]
+    },
+    {
+     "id": "q-wars-limits",
+     "question": "A fair limit on “war made the state” is…",
+     "options": [
+      "It is a European model; war also destroyed capacity and people",
+      "States emerged from wars essentially unchanged in structure",
+      "Taxation as a practice was invented in the year 1945"
+     ],
+     "correct": 0,
+     "explanation": "Building and destruction together; non-war causes also operated.",
+     "synthesis": {
+      "justification": "Synthesis labeled on the limits card."
+     }
+    }
+   ],
+   "coverage": [
+    {
+     "claim": "Tilly war-finance extraction loop",
+     "cardId": "tilly-loop",
+     "quizItemIds": [
+      "q-wars-tilly"
+     ]
+    },
+    {
+     "claim": "Clark contingent chain, distributed responsibility",
+     "cardId": "july-1914",
+     "quizItemIds": [
+      "q-wars-clark"
+     ]
+    },
+    {
+     "claim": "Total mobilization tools",
+     "cardId": "total-mobilization",
+     "quizItemIds": [],
+     "notAssessedReason": "Orientation list; mechanism assessed by q-wars-tilly."
+    },
+    {
+     "claim": "Tooze remaking of global order 1916–1931",
+     "cardId": "empires-fall",
+     "quizItemIds": [
+      "q-wars-tooze"
+     ]
+    },
+    {
+     "claim": "Extraction forced citizen bargaining",
+     "cardId": "bargaining",
+     "quizItemIds": [
+      "q-wars-bargain"
+     ]
+    },
+    {
+     "claim": "War capacity persists into peace",
+     "cardId": "capacity-persists",
+     "quizItemIds": [],
+     "notAssessedReason": "Assessed indirectly by q-wars-tilly loop."
+    },
+    {
+     "claim": "Tilly coercion/capital paths",
+     "cardId": "coercion-capital",
+     "quizItemIds": [],
+     "notAssessedReason": "Typology orientation; no discriminating item."
+    },
+    {
+     "claim": "Limits: European frame, destruction, other causes",
+     "cardId": "honest-limits",
+     "quizItemIds": [
+      "q-wars-limits"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "decolonization",
+   "title": "Decolonization: empires end, states multiply",
+   "trackId": "history",
+   "topic": "History",
+   "summary": "Between 1945 and the 1970s the world of empires became a world of nation-states — with inherited borders and gatekeeper economies. A two-minute map of one turning point and its debates, not a substitute for the histories.",
+   "sources": [
+    {
+     "title": "Africa since 1940: The Past of the Present (Cooper, Cambridge University Press 2002)",
+     "url": "https://revistas.comillas.edu/internationalrelations/es/article/download/15161/13571/34049",
+     "kind": "academic book"
+    },
+    {
+     "title": "Founding Member States of the United Nations (UN official research guide)",
+     "url": "https://ask.un.org/faq/243656",
+     "kind": "official documentation"
+    }
+   ],
+   "cards": [
+    {
+     "id": "un-51-to-144",
+     "title": "51 members to 144 (settled counts)",
+     "text": "The UN began with 51 founding members in 1945; by 1975 it had 144. Decolonization nearly tripled the number of recognized nations.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "United Nations membership: 51 founding members in 1945, 144 member states by 1975.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "tone": "dim",
+        "label": "1945 members",
+        "value": 51
+       },
+       {
+        "tone": "accent",
+        "label": "1975 members",
+        "value": 144
+       }
+      ],
+      "note": "UN official history counts."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "un-founding-members",
+       "locator": "51 founding members 1945"
+      }
+     ]
+    },
+    {
+     "id": "why-then",
+     "title": "Why then: war, rights, resistance",
+     "text": "World war weakened empires, wartime rights language armed anticolonial claims, and colonized peoples organized, struck, and fought for self-rule.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Timing mechanism: imperial exhaustion plus universal-rights language plus organized anticolonial pressure made continued rule untenable after 1945.",
+      "premises": [
+       {
+        "label": "Empires weakened by war"
+       },
+       {
+        "label": "Rights language arms claims"
+       },
+       {
+        "label": "Resistance organizes"
+       }
+      ],
+      "conclusion": {
+       "label": "Colonial rule becomes untenable"
+      }
+     },
+     "synthesis": {
+      "justification": "Cooper 2002 postwar conjuncture with UN founding context; no single source lists the trio this way."
+     }
+    },
+    {
+     "id": "gatekeeper",
+     "title": "The gatekeeper state (Cooper)",
+     "text": "Cooper: colonial states were gatekeepers — weak inside society, astride the border, collecting revenue at ports and controlling external access.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Gatekeeper structure: revenue and power concentrate at the external gate — customs, licences, aid — while internal administration stays thin.",
+      "premises": [
+       {
+        "label": "Revenue collected at ports"
+       },
+       {
+        "label": "Internal reach stays thin"
+       }
+      ],
+      "conclusion": {
+       "label": "Power guards the gate"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "cooper-africa-since-1940-2002",
+       "locator": "gatekeeper state concept"
+      }
+     ]
+    },
+    {
+     "id": "inherited",
+     "title": "Independence inherited the gate",
+     "text": "Successor states inherited gatekeeper structures and export-oriented economies; independence changed rulers faster than it changed the state’s shape.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Inheritance mechanism: new governments take over customs-based revenue and licensing, so incentives point outward to the gate, not inward to citizens.",
+      "premises": [
+       {
+        "label": "Customs revenue inherited"
+       },
+       {
+        "label": "Licensing power inherited"
+       }
+      ],
+      "conclusion": {
+       "label": "Incentives stay gate-facing"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "cooper-africa-since-1940-2002",
+       "locator": "successor states as gatekeepers"
+      }
+     ]
+    },
+    {
+     "id": "borders",
+     "title": "Borders mostly stayed",
+     "text": "New states generally kept colonial borders to avoid endless revision — sovereignty multiplied inside lines drawn by empire, with disputes stored inside them.",
+     "visual": {
+      "kind": "stack",
+      "ariaLabel": "Schematic border settlement: colonial lines kept, sovereignty inside them, disputes stored within; equal segments are illustrative, not shares.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "label": "Borders",
+        "segments": [
+         {
+          "label": "Lines kept",
+          "value": 1,
+          "tone": "accent"
+         },
+         {
+          "label": "Sovereignty inside",
+          "value": 1,
+          "tone": "teal"
+         },
+         {
+          "label": "Disputes stored",
+          "value": 1,
+          "tone": "red"
+         }
+        ]
+       }
+      ],
+      "note": "Schematic only — structure, not shares."
+     },
+     "synthesis": {
+      "justification": "Standard decolonization settlement as treated in Cooper 2002; labeled schematic."
+     }
+    },
+    {
+     "id": "alternatives-foreclosed",
+     "title": "Alternatives were foreclosed",
+     "text": "Cooper stresses contingency: federations and pan-African arrangements were live options; the nation-state outcome was chosen and contested, not inevitable.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Contingency claim: federation and wider unions competed with single-state independence, so the map that emerged was a political outcome, not destiny.",
+      "premises": [
+       {
+        "label": "Federations were proposed"
+       },
+       {
+        "label": "Single states won out"
+       }
+      ],
+      "conclusion": {
+       "label": "Outcome was contingent"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "cooper-africa-since-1940-2002",
+       "locator": "foreclosed alternatives, federations"
+      }
+     ]
+    },
+    {
+     "id": "development-promise",
+     "title": "Development became the promise",
+     "text": "Postwar colonial and successor governments alike promised development; failure to deliver it undermined late colonial rule and then independent governments.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Legitimacy mechanism: once rulers promise development, visible failure to deliver becomes evidence against whoever holds the gate.",
+      "premises": [
+       {
+        "label": "Development is promised"
+       },
+       {
+        "label": "Delivery visibly lags"
+       }
+      ],
+      "conclusion": {
+       "label": "Legitimacy drains from rulers"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "cooper-africa-since-1940-2002",
+       "locator": "developmentalism and legitimacy"
+      }
+     ]
+    },
+    {
+     "id": "honest-limits",
+     "title": "Limits: Africa is not everywhere",
+     "text": "Honest limits: Cooper’s gatekeeper is an African argument; Asia, the Caribbean, and settler colonies decolonized differently, and violence varied enormously.",
+     "visual": {
+      "kind": "stack",
+      "ariaLabel": "Schematic limits: African argument, regional variety, uneven violence; equal segments are illustrative, not measured shares.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "label": "Scope limits",
+        "segments": [
+         {
+          "label": "African argument",
+          "value": 1,
+          "tone": "dim"
+         },
+         {
+          "label": "Regional variety",
+          "value": 1,
+          "tone": "amber"
+         },
+         {
+          "label": "Uneven violence",
+          "value": 1,
+          "tone": "red"
+         }
+        ]
+       }
+      ],
+      "note": "Schematic only — limits, not measured shares."
+     },
+     "synthesis": {
+      "justification": "Status judgment: Cooper 2002 scope is Africa since 1940; generalization beyond it needs separate evidence."
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q-decol-un",
+     "question": "UN membership grew from 51 in 1945 to about… by 1975",
+     "options": [
+      "74",
+      "144",
+      "193"
+     ],
+     "correct": 1,
+     "explanation": "144 by 1975 — decolonization roughly tripled recognized nations.",
+     "sourceRefs": [
+      {
+       "sourceId": "un-founding-members",
+       "locator": "51 founding members; growth to 144"
+      }
+     ]
+    },
+    {
+     "id": "q-decol-gatekeeper",
+     "question": "A gatekeeper state, for Cooper, is one that…",
+     "options": [
+      "Collects revenue and power at the external border, thin inside",
+      "Taxes incomes deeply and evenly across its whole territory and population",
+      "Has no ports or customs posts anywhere along its external borders"
+     ],
+     "correct": 0,
+     "explanation": "Customs, licences, and aid at the gate; weak internal instruments.",
+     "sourceRefs": [
+      {
+       "sourceId": "cooper-africa-since-1940-2002",
+       "locator": "gatekeeper concept"
+      }
+     ]
+    },
+    {
+     "id": "q-decol-inherited",
+     "question": "Independence often changed rulers faster than…",
+     "options": [
+      "The state's gatekeeper shape and export economy",
+      "The flag and other symbols of sovereignty",
+      "The capital's name and official language"
+     ],
+     "correct": 0,
+     "explanation": "Successor states inherited customs revenue and licensing incentives.",
+     "sourceRefs": [
+      {
+       "sourceId": "cooper-africa-since-1940-2002",
+       "locator": "successor gatekeepers"
+      }
+     ]
+    },
+    {
+     "id": "q-decol-contingent",
+     "question": "Cooper’s contingency point is that…",
+     "options": [
+      "Federations and wider unions were live alternatives",
+      "Borders were drawn by referendum in most colonies",
+      "Independence was granted to most colonies at once"
+     ],
+     "correct": 0,
+     "explanation": "The single nation-state map was contested and chosen, not inevitable.",
+     "sourceRefs": [
+      {
+       "sourceId": "cooper-africa-since-1940-2002",
+       "locator": "foreclosed alternatives"
+      }
+     ]
+    },
+    {
+     "id": "q-decol-limits",
+     "question": "The gatekeeper argument’s honest scope is…",
+     "options": [
+      "An African argument; other regions differed",
+      "Colonies in every region, proven by the evidence",
+      "Island colonies with customs-based revenues"
+     ],
+     "correct": 0,
+     "explanation": "Africa since 1940 is the evidence base; generalization needs care.",
+     "synthesis": {
+      "justification": "Synthesis labeled on the limits card."
+     }
+    }
+   ],
+   "coverage": [
+    {
+     "claim": "UN 51 founding members 1945 to 144 by 1975",
+     "cardId": "un-51-to-144",
+     "quizItemIds": [
+      "q-decol-un"
+     ]
+    },
+    {
+     "claim": "Timing: war weakness, rights language, resistance",
+     "cardId": "why-then",
+     "quizItemIds": [],
+     "notAssessedReason": "Synthesis orientation; counts assessed by q-decol-un."
+    },
+    {
+     "claim": "Gatekeeper state structure",
+     "cardId": "gatekeeper",
+     "quizItemIds": [
+      "q-decol-gatekeeper"
+     ]
+    },
+    {
+     "claim": "Successor states inherited gatekeeper shape",
+     "cardId": "inherited",
+     "quizItemIds": [
+      "q-decol-inherited"
+     ]
+    },
+    {
+     "claim": "Colonial borders generally kept",
+     "cardId": "borders",
+     "quizItemIds": [],
+     "notAssessedReason": "Orientation; contingency assessed by q-decol-contingent."
+    },
+    {
+     "claim": "Federation alternatives foreclosed",
+     "cardId": "alternatives-foreclosed",
+     "quizItemIds": [
+      "q-decol-contingent"
+     ]
+    },
+    {
+     "claim": "Development promise and legitimacy",
+     "cardId": "development-promise",
+     "quizItemIds": [],
+     "notAssessedReason": "Assessed indirectly by q-decol-inherited incentives."
+    },
+    {
+     "claim": "Limits: African argument, regional variety",
+     "cardId": "honest-limits",
+     "quizItemIds": [
+      "q-decol-limits"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cold-war",
+   "title": "The Cold War: bipolar order and its end",
+   "trackId": "history",
+   "topic": "History",
+   "summary": "Two superpowers, incompatible visions, nuclear stalemate at the centre — and hot wars at the periphery. A two-minute map of one turning point and its debates, not a substitute for the histories.",
+   "sources": [
+    {
+     "title": "The Long Telegram (Kennan to Secretary of State, 22 February 1946, primary text)",
+     "url": "https://digitalarchive.wilsoncenter.org/document/116178",
+     "kind": "primary text"
+    },
+    {
+     "title": "The Cold War: A New History (Gaddis, Penguin Press 2005)",
+     "url": "https://www.publishersweekly.com/978-1-59420-062-5",
+     "kind": "academic book"
+    },
+    {
+     "title": "The Global Cold War: Third World Interventions and the Making of Our Times (Westad, Cambridge University Press 2005)",
+     "url": "https://assets.cambridge.org/97805218/53644/frontmatter/9780521853644_frontmatter.htm",
+     "kind": "academic book"
+    }
+   ],
+   "cards": [
+    {
+     "id": "long-telegram",
+     "title": "1946: no permanent modus vivendi",
+     "text": "Kennan’s Long Telegram argued Soviet power believed there could be no permanent modus vivendi with the United States — containment’s founding diagnosis.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Kennan diagnosis: Soviet outlook treats coexistence as temporary, so the West must resist expansion firmly without general war.",
+      "premises": [
+       {
+        "label": "Coexistence seen as temporary"
+       },
+       {
+        "label": "Expansion must be resisted"
+       }
+      ],
+      "conclusion": {
+       "label": "Containment without general war"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "kennan-long-telegram-1946",
+       "locator": "Part Five, practical deductions"
+      }
+     ]
+    },
+    {
+     "id": "incompatible-visions",
+     "title": "Incompatible visions of freedom",
+     "text": "Gaddis frames the clash as rival definitions of freedom and order — democratic capitalism versus communism — not merely a border dispute.",
+     "visual": {
+      "kind": "stack",
+      "ariaLabel": "Schematic rival visions: democratic capitalism, communism, and the decolonizing states courted by both; equal segments are illustrative.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "label": "Rival visions",
+        "segments": [
+         {
+          "label": "Market democracy",
+          "value": 1,
+          "tone": "accent"
+         },
+         {
+          "label": "Communism",
+          "value": 1,
+          "tone": "red"
+         },
+         {
+          "label": "New states courted",
+          "value": 1,
+          "tone": "amber"
+         }
+        ]
+       }
+      ],
+      "note": "Schematic only — visions, not measured shares."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "gaddis-cold-war-2005",
+       "locator": "incompatible visions framing"
+      }
+     ]
+    },
+    {
+     "id": "nuclear-stalemate",
+     "title": "The bomb froze the centre",
+     "text": "Nuclear weapons made direct superpower war potentially suicidal for victor and vanquished alike, stabilizing the centre while competition moved elsewhere.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Deterrence mechanism: if total war destroys the winner too, direct attack becomes irrational and rivalry displaces to safer arenas.",
+      "premises": [
+       {
+        "label": "Victory could mean destruction"
+       },
+       {
+        "label": "Direct war becomes irrational"
+       }
+      ],
+      "conclusion": {
+       "label": "Rivalry displaces to periphery"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "gaddis-cold-war-2005",
+       "locator": "nuclear weapons, new political situation"
+      }
+     ]
+    },
+    {
+     "id": "hot-periphery",
+     "title": "Cold centre, hot periphery",
+     "text": "Westad shows the conflict globalized through interventions in decolonizing Africa, Asia, and Latin America — where the Cold War was often very hot.",
+     "visual": {
+      "kind": "timeline",
+      "ariaLabel": "Timeline 1945 to 1991 schematic: bipolar order forms late 1940s, interventions across decolonizing world through 1970s, Soviet withdrawal and end by 1991.",
+      "xMax": 46,
+      "xLabel": "Years after 1945",
+      "rows": [
+       {
+        "label": "Bipolar order",
+        "spans": [
+         {
+          "from": 0,
+          "to": 10,
+          "tone": "accent",
+          "label": "blocs"
+         }
+        ],
+        "outcome": "c.1955"
+       },
+       {
+        "label": "Global interventions",
+        "spans": [
+         {
+          "from": 10,
+          "to": 40,
+          "tone": "red",
+          "label": "hot periphery"
+         }
+        ],
+        "outcome": "to 1985"
+       },
+       {
+        "label": "Withdrawal and end",
+        "spans": [
+         {
+          "from": 40,
+          "to": 46,
+          "tone": "teal",
+          "label": "end"
+         }
+        ],
+        "outcome": "1991"
+       }
+      ],
+      "note": "Schematic spans after Westad 2005."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "westad-global-cold-war-2005",
+       "locator": "Third World interventions thesis"
+      }
+     ]
+    },
+    {
+     "id": "agency",
+     "title": "Periphery had agency",
+     "text": "Westad’s revolutionaries were not pawns: anticolonial movements used superpower rivalry for their own projects, and resentment outlasted the patrons.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Agency claim: local movements solicited, redirected, and resisted superpower support, so outcomes cannot be read off Washington or Moscow alone.",
+      "premises": [
+       {
+        "label": "Movements seek patrons"
+       },
+       {
+        "label": "Movements pursue own projects"
+       }
+      ],
+      "conclusion": {
+       "label": "Patrons do not control outcomes"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "westad-global-cold-war-2005",
+       "locator": "revolutionaries and resistance"
+      }
+     ]
+    },
+    {
+     "id": "end-1989-91",
+     "title": "1989–1991: it ended without the war",
+     "text": "Eastern Europe’s communist regimes fell in 1989 and the USSR dissolved in 1991 — Gaddis credits ideas, leadership choices, and refusal of force.",
+     "visual": {
+      "kind": "timeline",
+      "ariaLabel": "Timeline 1985 to 1991: Gorbachev era reforms, Eastern Europe falls 1989, Soviet Union dissolves 1991.",
+      "xMax": 6,
+      "xLabel": "Years after 1985",
+      "rows": [
+       {
+        "label": "Reform era",
+        "spans": [
+         {
+          "from": 0,
+          "to": 4,
+          "tone": "amber",
+          "label": "reform"
+         }
+        ],
+        "outcome": "1989"
+       },
+       {
+        "label": "Regimes fall",
+        "spans": [
+         {
+          "from": 4,
+          "to": 5,
+          "tone": "accent",
+          "label": "1989"
+         }
+        ],
+        "outcome": "1989"
+       },
+       {
+        "label": "USSR dissolves",
+        "spans": [
+         {
+          "from": 5,
+          "to": 6,
+          "tone": "teal",
+          "label": "1991"
+         }
+        ],
+        "outcome": "1991"
+       }
+      ],
+      "note": "Settled end dates; causes debated."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "gaddis-cold-war-2005",
+       "locator": "collapse and Gorbachev refusal of force"
+      }
+     ]
+    },
+    {
+     "id": "why-ended-contested",
+     "title": "Why it ended: contested",
+     "text": "Contested: economic stagnation, ideology losing belief, Western pressure, and Gorbachev’s choices all claim weight; archives support several, settle none alone.",
+     "visual": {
+      "kind": "stack",
+      "ariaLabel": "Schematic rival explanations for the end: stagnation, belief erosion, Western pressure, leadership choice; equal segments list contenders, not verdicts.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "label": "Rival views",
+        "segments": [
+         {
+          "label": "Stagnation",
+          "value": 1,
+          "tone": "accent"
+         },
+         {
+          "label": "Belief erosion",
+          "value": 1,
+          "tone": "teal"
+         },
+         {
+          "label": "Western pressure",
+          "value": 1,
+          "tone": "amber"
+         },
+         {
+          "label": "Leader choice",
+          "value": 1,
+          "tone": "dim"
+         }
+        ]
+       }
+      ],
+      "note": "Schematic only — contenders, not shares."
+     },
+     "synthesis": {
+      "justification": "Status judgment: Gaddis 2005 and Westad 2005 weight causes differently; no single-cause consensus."
+     }
+    },
+    {
+     "id": "honest-limits",
+     "title": "Limits: bipolar is a simplification",
+     "text": "Honest limits: China, nonalignment, and local conflicts never fit two blocs neatly; “cold” describes superpower relations, not most people’s experience.",
+     "visual": {
+      "kind": "stack",
+      "ariaLabel": "Schematic limits: China and nonalignment, local conflicts, cold only at centre; equal segments are illustrative, not measured shares.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "label": "Scope limits",
+        "segments": [
+         {
+          "label": "Beyond two blocs",
+          "value": 1,
+          "tone": "dim"
+         },
+         {
+          "label": "Local conflicts",
+          "value": 1,
+          "tone": "amber"
+         },
+         {
+          "label": "Cold at centre only",
+          "value": 1,
+          "tone": "red"
+         }
+        ]
+       }
+      ],
+      "note": "Schematic only — limits, not measured shares."
+     },
+     "synthesis": {
+      "justification": "Synthesis from Westad 2005 global frame against a purely bipolar reading of Gaddis 2005."
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q-cold-kennan",
+     "question": "Kennan’s Long Telegram argued…",
+     "options": [
+      "Permanent coexistence with Moscow was assured",
+      "War with the USSR was inevitable within a year",
+      "Moscow saw no permanent modus vivendi with the US"
+     ],
+     "correct": 2,
+     "explanation": "Containment’s diagnosis: resist expansion without general war.",
+     "sourceRefs": [
+      {
+       "sourceId": "kennan-long-telegram-1946",
+       "locator": "practical deductions"
+      }
+     ]
+    },
+    {
+     "id": "q-cold-nuclear",
+     "question": "Nuclear weapons stabilized the centre because…",
+     "options": [
+      "They made conventional armies obsolete in every theatre",
+      "Both sides proceeded to disarm after acquiring them",
+      "Total war could destroy victor as well as vanquished"
+     ],
+     "correct": 2,
+     "explanation": "Suicidal victory made direct superpower war irrational; rivalry displaced.",
+     "sourceRefs": [
+      {
+       "sourceId": "gaddis-cold-war-2005",
+       "locator": "nuclear situation"
+      }
+     ]
+    },
+    {
+     "id": "q-cold-westad",
+     "question": "Westad’s global Cold War stresses…",
+     "options": [
+      "Berlin and Cuba were the arenas that mattered in the confrontation",
+      "Interventions across decolonizing Africa, Asia, Latin America",
+      "Trade fairs and cultural exchanges between the two rival blocs"
+     ],
+     "correct": 1,
+     "explanation": "The periphery is where the conflict was fought and felt.",
+     "sourceRefs": [
+      {
+       "sourceId": "westad-global-cold-war-2005",
+       "locator": "interventions thesis"
+      }
+     ]
+    },
+    {
+     "id": "q-cold-agency",
+     "question": "Anticolonial movements in Westad’s account were…",
+     "options": [
+      "Agents using rivalry for their own projects",
+      "Pure pawns manipulated by their patrons",
+      "Largely unaware of the superpower rivalry"
+     ],
+     "correct": 0,
+     "explanation": "They solicited, redirected, and resisted support; resentment outlasted patrons.",
+     "sourceRefs": [
+      {
+       "sourceId": "westad-global-cold-war-2005",
+       "locator": "revolutionaries"
+      }
+     ]
+    },
+    {
+     "id": "q-cold-end",
+     "question": "The honest status of “why the Cold War ended” is…",
+     "options": [
+      "Settled, with a single agreed cause accepted by historians",
+      "Contested weights: stagnation, belief, pressure, leadership",
+      "Still unresolved, since the conflict continues in another form"
+     ],
+     "correct": 1,
+     "explanation": "Regimes fell 1989, USSR dissolved 1991; causal weights remain argued.",
+     "synthesis": {
+      "justification": "Synthesis labeled on the contested card."
+     }
+    }
+   ],
+   "coverage": [
+    {
+     "claim": "Kennan no permanent modus vivendi, containment",
+     "cardId": "long-telegram",
+     "quizItemIds": [
+      "q-cold-kennan"
+     ]
+    },
+    {
+     "claim": "Incompatible visions of freedom/order",
+     "cardId": "incompatible-visions",
+     "quizItemIds": [],
+     "notAssessedReason": "Frame orientation; mechanism assessed by q-cold-nuclear."
+    },
+    {
+     "claim": "Nuclear deterrence froze direct war",
+     "cardId": "nuclear-stalemate",
+     "quizItemIds": [
+      "q-cold-nuclear"
+     ]
+    },
+    {
+     "claim": "Westad hot periphery interventions",
+     "cardId": "hot-periphery",
+     "quizItemIds": [
+      "q-cold-westad"
+     ]
+    },
+    {
+     "claim": "Peripheral agency, not pawns",
+     "cardId": "agency",
+     "quizItemIds": [
+      "q-cold-agency"
+     ]
+    },
+    {
+     "claim": "End dates 1989 regimes, 1991 USSR",
+     "cardId": "end-1989-91",
+     "quizItemIds": [],
+     "notAssessedReason": "Dates assessed indirectly by q-cold-end."
+    },
+    {
+     "claim": "Why ended remains contested",
+     "cardId": "why-ended-contested",
+     "quizItemIds": [
+      "q-cold-end"
+     ]
+    },
+    {
+     "claim": "Limits: bipolar simplification",
+     "cardId": "honest-limits",
+     "quizItemIds": [],
+     "notAssessedReason": "Caution orientation; global frame assessed by q-cold-westad."
+    }
+   ]
+  }
+ ]
+}

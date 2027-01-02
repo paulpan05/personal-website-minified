@@ -27,8 +27,11 @@ import {
   BIG_IDEAS_LESSONS,
   BIG_IDEAS_TRACKS,
   lessonPath,
+  type EtchLessonMeta,
+  type EtchTrackMeta,
 } from '@/lib/big-ideas/tracks'
-import type { VisualLesson, VisualTrack } from '@/lib/big-ideas/types'
+import type { EtchQuizLesson } from '@/lib/big-ideas/unit-data'
+import type { VisualLesson } from '@/lib/big-ideas/types'
 import { computeStreak } from '@/lib/study/polish-logic'
 
 /**
@@ -42,7 +45,7 @@ import { computeStreak } from '@/lib/study/polish-logic'
 
 const SECTION = 'big-ideas' as const
 
-export function lessonHref(lesson: VisualLesson): string {
+export function lessonHref(lesson: { trackId: string; id: string }): string {
   return lessonPath(lesson)
 }
 
@@ -242,11 +245,11 @@ export function EtchHome() {
   // desktop (re-audit: explicit Start buttons were at y987/y944
   // behind a locked daily quiz). Next = in-progress lesson first,
   // else first unfinished, else review from the top.
-  const resumeOf = (lesson: VisualLesson) =>
+  const resumeOf = (lesson: EtchLessonMeta) =>
     Number(ctx?.state.settings[`big-ideas.resume.${lesson.id}`] ?? 0)
   const nextLesson =
     lessons.find(
-      (l) => !done.has(l.id) && resumeOf(l) > 0 && resumeOf(l) < l.cards.length,
+      (l) => !done.has(l.id) && resumeOf(l) > 0 && resumeOf(l) < l.cards,
     ) ??
     lessons.find((l) => !done.has(l.id)) ??
     lessons[0]
@@ -356,17 +359,17 @@ function LessonCard({
   done,
   resume,
 }: {
-  lesson: VisualLesson
+  lesson: EtchLessonMeta
   done: boolean
   resume: number
 }) {
-  const inProgress = !done && resume > 0 && resume < lesson.cards.length
+  const inProgress = !done && resume > 0 && resume < lesson.cards
   // Review starts at card 1, never the capped resume position (F4).
   const href = done ? `${lessonHref(lesson)}?card=1` : lessonHref(lesson)
   return (
     <article className="etch-card">
       <p className="etch-meta">
-        {lesson.cards.length} cards · {lesson.quiz.length} quiz questions
+        {lesson.cards} cards · {lesson.quiz} quiz questions
         {done
           ? ' · completed'
           : inProgress
@@ -398,7 +401,7 @@ export function EtchTrack({
   track,
   homeHref,
 }: {
-  track: VisualTrack
+  track: EtchTrackMeta
   homeHref: string
 }) {
   const { ctx, error } = useEtchState()
@@ -417,7 +420,7 @@ export function EtchTrack({
         <p>{track.summary}</p>
         <p className="etch-meta">
           {track.lessons.length} lessons · {trackDone} completed ·{' '}
-          {track.lessons.reduce((n, l) => n + l.cards.length, 0)} cards
+          {track.lessons.reduce((n, l) => n + l.cards, 0)} cards
         </p>
         {error && (
           <p className="etch-alert" role="alert">
@@ -739,12 +742,19 @@ function saveQuizRun(scope: string, run: SavedQuizRun): void {
   }
 }
 
-export function EtchQuiz({ homeHref }: { homeHref: string }) {
+export function EtchQuiz({
+  homeHref,
+  pool,
+}: {
+  homeHref: string
+  /** Server-loaded quiz pool (public/etch-content/quiz-pool.json). */
+  pool: EtchQuizLesson[]
+}) {
   const { ctx, error } = useEtchState()
   const searchParams = useSearchParams()
   const lessonId = searchParams.get('lesson')
   const lesson = lessonId
-    ? BIG_IDEAS_LESSONS.find((l) => l.id === lessonId)
+    ? pool.find((l) => l.id === lessonId)
     : undefined
   const scope = lesson ? `lesson:${lesson.id}` : 'daily'
   const done = useMemo(() => completedIds(ctx?.state.topics), [ctx])
@@ -752,8 +762,8 @@ export function EtchQuiz({ homeHref }: { homeHref: string }) {
     () =>
       lesson
         ? lesson.quiz.map((item) => ({ lesson, item }))
-        : dailyQuizItems(BIG_IDEAS_LESSONS, done, todayKey()),
-    [done, lesson],
+        : dailyQuizItems(pool, done, todayKey()),
+    [done, lesson, pool],
   )
   // Snapshot adopted at restore (or the draw, snapshotted then):
   // once a run starts, its questions are fixed for the scope, so
@@ -792,7 +802,7 @@ export function EtchQuiz({ homeHref }: { homeHref: string }) {
       draw,
       saved: loadQuizRun(scope),
       today: todayKey(),
-      registry: BIG_IDEAS_LESSONS,
+      registry: pool,
     })
     const frame = requestAnimationFrame(() => {
       setSnapshot({ scope, items: resolved.items })

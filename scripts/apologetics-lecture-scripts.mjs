@@ -89,9 +89,10 @@ register(
     `),
 )
 
-const { APOLOGETICS_UNITS } = await import(
+const { loadApologeticsUnits } = await import(
   pathToFileURL(join(ROOT, 'src/lib/apologetics/content.ts')).href
 )
+const APOLOGETICS_UNITS = await loadApologeticsUnits()
 const { speakable, renderClaimReferences, danglingLectureTextErrors, entryLandsNarration, lectureSourceFingerprint } =
   await import(pathToFileURL(join(ROOT, 'src/lib/apologetics/lecture.ts')).href)
 const { SOURCE_BY_ID } = await import(

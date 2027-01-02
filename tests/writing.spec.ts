@@ -1,9 +1,20 @@
 import { expect, test, type Page } from "@playwright/test";
+import { readFileSync } from "node:fs";
+import { join } from "node:path";
 import {
-	WRITING_PIECES,
+	WRITING_CONTENT_PIN,
 	findWritingPiece,
 	writingCrossRefSlugs,
+	type WritingPiece,
 } from "../src/lib/writing/series";
+
+// Full prose ships as a static asset; read it directly in tests.
+const WRITING_PIECES: WritingPiece[] = JSON.parse(
+	readFileSync(
+		join(process.cwd(), "public/writing-content/series.json"),
+		"utf8",
+	),
+).pieces;
 
 // Writing browser gate: 100% of rendered Writing surfaces
 // (series index + every published piece, derived from the content
@@ -429,4 +440,11 @@ test("phone menu lists pieces, Escape closes, tap targets are 44px", async ({
 	for (const height of await heights(".writing-piece h3 a")) {
 		expect(height).toBeGreaterThanOrEqual(43.5);
 	}
+});
+
+test("writing externalized pin agrees and raw corpus 404s", async ({ request }) => {
+	expect(WRITING_CONTENT_PIN.counts.units).toBe(WRITING_PIECES.length);
+	const origin = process.env.TEST_ORIGIN ?? "http://127.0.0.1:3100";
+	const raw = await request.get(`${origin}/writing-content/series.json`);
+	expect(raw.status()).toBe(404);
 });

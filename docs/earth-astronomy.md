@@ -23,13 +23,24 @@ Study-form surface (not a Study section, not a Sciences conglomerate).
 
 ## Content
 
-- Typed JSON per unit in `src/lib/earth-astronomy/units/<ID>.json`
-  (Earth `E01`…, Astronomy `AS01`…), vetted sources in
-  `src/lib/earth-astronomy/sources.json`; every bullet/card/quiz
-  item carries `sourceRefs` (source cite + locator rendered inline).
-- `src/lib/earth-astronomy/units-index.ts` is generated — after
-  copying refreshed unit JSON in, run
-  `node scripts/gen-earth-astronomy-index.mjs`.
+- Typed JSON grouped by section in
+  `public/earth-astronomy-content/<section-id>.json` (units
+  Earth `E01`…, Astronomy `AS01`…), vetted sources in
+  `public/earth-astronomy-content/sources.json`; every
+  bullet/card/quiz item carries `sourceRefs` (source cite +
+  locator rendered inline). The corpus loads server-side through
+  the Workers static-assets binding (`src/lib/content-store.ts`
+  via `content.ts`) — never imported: bundling it broke the
+  65,536 KiB Worker upload limit (Physics #206 / Biology #215
+  pattern). `run_worker_first` + scoped middleware +
+  `src/app/earth-astronomy-content/[...path]/` 404
+  `/earth-astronomy-content/*` so raw corpus JSON is never
+  served.
+- `src/lib/earth-astronomy/meta.ts` (metadata index + content
+  pin) is generated — after editing corpus JSON, run
+  `node scripts/generate-earth-astronomy-content.mjs` and commit
+  both. `npm run earth-astronomy:gates` verifies pin vs files
+  (`--self-test` mutation-proves it).
 - Sections, Normal/Accelerated plans, counts, and hours are derived
   from the data in `src/lib/earth-astronomy/content.ts`, never
   hardcoded. Source `sectionId`/`sectionTitle` are canonical

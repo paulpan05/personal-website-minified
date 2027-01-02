@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import StudyGate from '@/components/Study/StudyGate'
 import { ReliabilityProblem } from '@/components/Study/ReliabilitySection'
-import { PRACTICE, UNITS } from '@/lib/study/reliability/content'
+import { loadStudySection } from '@/lib/study/content-data'
 import { assertStudyHost } from '@/lib/study/host-guard'
 import { studyMetadata } from '@/lib/study/page-meta'
 
@@ -14,7 +14,8 @@ export async function generateMetadata({
   params: Promise<{ itemId: string }>
 }): Promise<Metadata> {
   const { itemId } = await params
-  const prompt = PRACTICE.find((p) => p.id === itemId)
+  const content = await loadStudySection('reliability')
+  const prompt = content.practice.find((p) => p.id === itemId)
   return studyMetadata({
     title: prompt
       ? `${prompt.title} — Reliability Practice — Study Hub`
@@ -31,9 +32,10 @@ export default async function ReliabilityProblemPage({
 }) {
   await assertStudyHost()
   const { itemId } = await params
-  const prompt = PRACTICE.find((p) => p.id === itemId)
+  const content = await loadStudySection('reliability')
+  const prompt = content.practice.find((p) => p.id === itemId)
   if (!prompt) notFound()
-  const unit = UNITS.find((u) => u.id === prompt.unitId)
+  const unit = content.units.find((u) => u.id === prompt.unitId)
   return (
     <StudyGate
       backHref="/reliability"
@@ -47,7 +49,7 @@ export default async function ReliabilityProblemPage({
         </p>
       }
     >
-      <ReliabilityProblem promptId={itemId} />
+      <ReliabilityProblem promptId={itemId} content={content} />
     </StudyGate>
   )
 }

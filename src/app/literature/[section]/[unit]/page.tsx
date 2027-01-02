@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import { headers } from 'next/headers'
 import { notFound } from 'next/navigation'
 import { LiteratureModulePage } from '@/components/Literature/LiteratureApp'
-import { literatureModule, sectionOfModule } from '@/lib/literature/content'
+import { loadLiteratureModule, sectionOfModule } from '@/lib/literature/content'
 import {
   literatureModuleNav,
   literatureModulePractice,
@@ -18,7 +18,7 @@ export async function generateMetadata({
   params: Promise<{ section: string; unit: string }>
 }): Promise<Metadata> {
   const { unit } = await params
-  const m = literatureModule(unit)
+  const m = await loadLiteratureModule(unit)
   return {
     title: m ? `${m.code} · ${m.title} · Literature` : 'Literature',
     description: m?.entry.invitation,
@@ -35,7 +35,7 @@ export default async function Page({
 }) {
   await assertLiteratureHost()
   const { section, unit } = await params
-  const m = literatureModule(unit)
+  const m = await loadLiteratureModule(unit)
   if (!m || sectionOfModule(m)?.slug !== section) notFound()
   const tab = (await searchParams).tab
   return (

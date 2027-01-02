@@ -17,21 +17,21 @@ import { fileURLToPath } from 'node:url'
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..')
 const SECTIONS = [
-  ['dsa', 'src/lib/dsa/content.ts', 'src/lib/dsa/exercises-server.ts'],
+  ['dsa', 'content/dsa/content.ts', 'src/lib/dsa/exercises-server.ts'],
   [
     'ai-engineering',
-    'src/lib/study/ai-engineering/exercises.ts',
+    'content/study/ai-engineering/exercises.ts',
     'src/lib/study/ai-engineering/exercises-server.ts',
   ],
   ['gpu', 'src/lib/study/gpu/exercises.ts', 'src/lib/study/gpu/exercises-server.ts'],
   [
     'mobile',
-    'src/lib/study/mobile/exercises.ts',
+    'content/study/mobile/exercises.ts',
     'src/lib/study/mobile/exercises-server.ts',
   ],
   [
     'distributed-deep',
-    'src/lib/study/distributed-deep/exercises.ts',
+    'content/study/distributed-deep/exercises.ts',
     'src/lib/study/distributed-deep/exercises-server.ts',
   ],
 ]

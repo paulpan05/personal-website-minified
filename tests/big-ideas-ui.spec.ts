@@ -1,10 +1,10 @@
 import { expect, test, type Page } from "@playwright/test";
-import { COMPOUNDING_LESSON } from "../src/lib/big-ideas/content";
+import { COMPOUNDING_LESSON } from "./etch-content";
+import { lessonPath } from "../src/lib/big-ideas/tracks";
 import {
-	BIG_IDEAS_LESSONS,
-	BIG_IDEAS_TRACKS,
-	lessonPath,
-} from "../src/lib/big-ideas/tracks";
+	BIG_IDEAS_FULL_LESSONS as BIG_IDEAS_LESSONS,
+	BIG_IDEAS_FULL_TRACKS as BIG_IDEAS_TRACKS,
+} from "./etch-content";
 
 // Etch Phase 0 browser gate: 100% of lesson cards (never a sample)
 // checked for clipping/overflow at phone widths, plus a known-bad

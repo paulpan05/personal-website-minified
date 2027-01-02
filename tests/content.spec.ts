@@ -1,19 +1,19 @@
 import { expect, test } from "@playwright/test";
 import { readFileSync } from "node:fs";
-import { LEADERSHIP_REFERENCE } from "../src/lib/study/leadership/reference";
+import { LEADERSHIP_REFERENCE } from "../content/study/leadership/reference";
 import { dedupeSources } from "../src/lib/study/source-list";
-import { CARDS, PRACTICE, QUIZ, UNITS } from "../src/lib/study/system-design/content";
-import { SYSTEM_DESIGN_RUBRICS } from "../src/lib/study/system-design/rubrics";
+import { CARDS, PRACTICE, QUIZ, UNITS } from "../content/study/system-design/content";
+import { SYSTEM_DESIGN_RUBRICS } from "../content/study/system-design/rubrics";
 import {
 	DSA_EXERCISES,
 	DSA_FLASHCARDS,
 	DSA_QUIZ,
 	DSA_UNITS,
-} from "../src/lib/dsa/content";
+} from "../content/dsa/content";
 import { DSA_EXERCISES_SERVER } from "../src/lib/dsa/exercises-server";
 import { RUBRIC_SECTIONS, promptJudgedSections } from "../src/lib/study/types";
 import { validateRubric } from "../src/lib/study/rubric-logic";
-import { LIBRARY_CARDS, LIBRARY_QUIZ } from "../src/lib/study/library-assessment";
+import { LIBRARY_CARDS, LIBRARY_QUIZ } from "../content/study/library-assessment";
 import { LIBRARY_FAMILIES } from "../src/lib/study/library";
 import {
 	citationReport,
@@ -28,17 +28,17 @@ import {
 	PRACTICE as LEADERSHIP_PRACTICE,
 	QUIZ as LEADERSHIP_QUIZ,
 	UNITS as LEADERSHIP_UNITS,
-} from "../src/lib/study/leadership/content";
-import { LEADERSHIP_RUBRICS } from "../src/lib/study/leadership/rubrics";
+} from "../content/study/leadership/content";
+import { LEADERSHIP_RUBRICS } from "../content/study/leadership/rubrics";
 import {
 	CARDS as GPU_CARDS,
 	GPU_EXERCISES,
 	PRACTICE as GPU_PRACTICE,
 	QUIZ as GPU_QUIZ,
 	UNITS as GPU_UNITS,
-} from "../src/lib/study/gpu/content";
+} from "../content/study/gpu/content";
 import { GPU_EXERCISES_SERVER } from "../src/lib/study/gpu/exercises-server";
-import { GPU_RUBRICS } from "../src/lib/study/gpu/rubrics";
+import { GPU_RUBRICS } from "../content/study/gpu/rubrics";
 import { nextGpuPractice } from "../src/lib/study/gpu/next-practice";
 import {
 	AI_EXERCISES,
@@ -46,9 +46,9 @@ import {
 	PRACTICE as AI_PRACTICE,
 	QUIZ as AI_QUIZ,
 	UNITS as AI_UNITS,
-} from "../src/lib/study/ai-engineering/content";
+} from "../content/study/ai-engineering/content";
 import { AI_EXERCISES_SERVER } from "../src/lib/study/ai-engineering/exercises-server";
-import { AI_RUBRICS } from "../src/lib/study/ai-engineering/rubrics";
+import { AI_RUBRICS } from "../content/study/ai-engineering/rubrics";
 import { nextAiPractice } from "../src/lib/study/ai-engineering/next-practice";
 import {
 	CARDS as MOBILE_CARDS,
@@ -56,40 +56,40 @@ import {
 	PRACTICE as MOBILE_PRACTICE,
 	QUIZ as MOBILE_QUIZ,
 	UNITS as MOBILE_UNITS,
-} from "../src/lib/study/mobile/content";
+} from "../content/study/mobile/content";
 import { MOBILE_EXERCISES_SERVER } from "../src/lib/study/mobile/exercises-server";
-import { MOBILE_RUBRICS } from "../src/lib/study/mobile/rubrics";
+import { MOBILE_RUBRICS } from "../content/study/mobile/rubrics";
 import { nextMobilePractice } from "../src/lib/study/mobile/next-practice";
 import {
 	CARDS as RELIABILITY_CARDS,
 	PRACTICE as RELIABILITY_PRACTICE,
 	QUIZ as RELIABILITY_QUIZ,
 	UNITS as RELIABILITY_UNITS,
-} from "../src/lib/study/reliability/content";
-import { RELIABILITY_RUBRICS } from "../src/lib/study/reliability/rubrics";
+} from "../content/study/reliability/content";
+import { RELIABILITY_RUBRICS } from "../content/study/reliability/rubrics";
 import {
 	AGENTIC_RUBRICS,
 	CARDS as AGENTIC_CARDS,
 	PRACTICE as AGENTIC_PRACTICE,
 	QUIZ as AGENTIC_QUIZ,
 	UNITS as AGENTIC_UNITS,
-} from "../src/lib/study/agentic-engineering/content";
+} from "../content/study/agentic-engineering/content";
 import {
 	PLATFORM_RUBRICS,
 	CARDS as PLATFORM_CARDS,
 	PRACTICE as PLATFORM_PRACTICE,
 	QUIZ as PLATFORM_QUIZ,
 	UNITS as PLATFORM_UNITS,
-} from "../src/lib/study/agentic-platforms/content";
+} from "../content/study/agentic-platforms/content";
 import {
 	CARDS as DISTRIBUTED_CARDS,
 	DISTRIBUTED_EXERCISES,
 	PRACTICE as DISTRIBUTED_PRACTICE,
 	QUIZ as DISTRIBUTED_QUIZ,
 	UNITS as DISTRIBUTED_UNITS,
-} from "../src/lib/study/distributed-deep/content";
+} from "../content/study/distributed-deep/content";
 import { DISTRIBUTED_EXERCISES_SERVER } from "../src/lib/study/distributed-deep/exercises-server";
-import { DISTRIBUTED_RUBRICS } from "../src/lib/study/distributed-deep/rubrics";
+import { DISTRIBUTED_RUBRICS } from "../content/study/distributed-deep/rubrics";
 import { nextDistributedPractice } from "../src/lib/study/distributed-deep/next-practice";
 import {
 	GPU_PLATFORMS,
@@ -98,11 +98,11 @@ import {
 	gpuPlatformUnitId,
 	isGpuPlatform,
 } from "../src/lib/study/gpu/platforms";
-import { GPU_PLATFORM_TABLES } from "../src/lib/study/gpu/platform-tables";
+import { GPU_PLATFORM_TABLES } from "../content/study/gpu/platform-tables";
 import {
 	GPU_PLATFORM_CARDS,
 	GPU_PLATFORM_QUIZ,
-} from "../src/lib/study/gpu/platform-assessment";
+} from "../content/study/gpu/platform-assessment";
 import {
 	quizCueErrors,
 	quizLetterReferenceErrors,
@@ -284,7 +284,7 @@ test("lecture copy carries no stale batch or hardcoded tier claims", () => {
 		"docs/study.md",
 		"src/components/Study/ReliabilitySection.tsx",
 		"src/components/Study/LeadershipSection.tsx",
-		"src/lib/study/reliability/content.ts",
+		"content/study/reliability/content.ts",
 		"src/lib/study/sections.ts",
 	];
 	for (const file of files) {
@@ -497,7 +497,7 @@ test("gpu content integrity: units, plans, assessment, mixed practice", () => {
 
 test("gpu today next-practice interleaves kinds by unit order", () => {
 	const none = { submissions: [], rubricAttempts: [] };
-	expect(nextGpuPractice(none)?.href).toBe(
+	expect(nextGpuPractice(none, { units: GPU_UNITS, exercises: GPU_EXERCISES, practice: GPU_PRACTICE })?.href).toBe(
 		"/gpu/practice/gpu-ex-roofline-verdict",
 	);
 	// Accept exercises through GPU-6: next is the GPU-7 rubric prompt,
@@ -508,7 +508,7 @@ test("gpu today next-practice interleaves kinds by unit order", () => {
 			GPU_UNITS.findIndex((u) => u.id === "parallel-patterns"),
 	).map((e) => ({ verdict: "accepted", exercise_id: e.id }));
 	expect(
-		nextGpuPractice({ submissions: throughPatterns, rubricAttempts: [] })?.href,
+		nextGpuPractice({ submissions: throughPatterns, rubricAttempts: [] }, { units: GPU_UNITS, exercises: GPU_EXERCISES, practice: GPU_PRACTICE })?.href,
 	).toBe("/gpu/practice/gpu-matrix-unit-design");
 	// Everything done: revisit the first item.
 	const all = {
@@ -518,7 +518,7 @@ test("gpu today next-practice interleaves kinds by unit order", () => {
 		})),
 		rubricAttempts: GPU_PRACTICE.map((p) => ({ prompt_id: p.id })),
 	};
-	expect(nextGpuPractice(all)?.label).toMatch(/^Revisit exercise:/);
+	expect(nextGpuPractice(all, { units: GPU_UNITS, exercises: GPU_EXERCISES, practice: GPU_PRACTICE })?.label).toMatch(/^Revisit exercise:/);
 });
 
 test("gpu platforms integrity: families x separate tracks, coverage-derived assessment", () => {
@@ -685,14 +685,14 @@ test("ai engineering content integrity: units, plans, assessment, mixed practice
 
 test("ai engineering today next-practice interleaves kinds by unit order", () => {
 	const none = { submissions: [], rubricAttempts: [] };
-	expect(nextAiPractice(none)?.href).toBe(
+	expect(nextAiPractice(none, { units: AI_UNITS, exercises: AI_EXERCISES, practice: AI_PRACTICE })?.href).toBe(
 		"/ai-engineering/practice/ai-ex-transformer-arithmetic",
 	);
 	// Accept AI-1 exercise: next is the AI-2 rubric prompt, proving
 	// rubric items surface in unit order, not after all code.
 	const first = [{ verdict: "accepted", exercise_id: "ai-ex-transformer-arithmetic" }];
 	expect(
-		nextAiPractice({ submissions: first, rubricAttempts: [] })?.href,
+		nextAiPractice({ submissions: first, rubricAttempts: [] }, { units: AI_UNITS, exercises: AI_EXERCISES, practice: AI_PRACTICE })?.href,
 	).toBe("/ai-engineering/practice/ai-parallelism-placement");
 	const all = {
 		submissions: AI_EXERCISES.map((e) => ({
@@ -701,7 +701,7 @@ test("ai engineering today next-practice interleaves kinds by unit order", () =>
 		})),
 		rubricAttempts: AI_PRACTICE.map((p) => ({ prompt_id: p.id })),
 	};
-	expect(nextAiPractice(all)?.label).toMatch(/^Revisit exercise:/);
+	expect(nextAiPractice(all, { units: AI_UNITS, exercises: AI_EXERCISES, practice: AI_PRACTICE })?.label).toMatch(/^Revisit exercise:/);
 });
 
 test("mobile content integrity: units, plans, assessment, mixed practice", () => {
@@ -811,14 +811,14 @@ test("mobile content integrity: units, plans, assessment, mixed practice", () =>
 
 test("mobile today next-practice interleaves kinds by unit order", () => {
 	const none = { submissions: [], rubricAttempts: [] };
-	expect(nextMobilePractice(none)?.href).toBe(
+	expect(nextMobilePractice(none, { units: MOBILE_UNITS, exercises: MOBILE_EXERCISES, practice: MOBILE_PRACTICE })?.href).toBe(
 		"/mobile/practice/mobile-ex-state-restoration",
 	);
 	// Accept the M1 exercise: next is the M1 rubric prompt, proving
 	// rubric items interleave by unit, not after all code.
 	const first = [{ verdict: "accepted", exercise_id: "mobile-ex-state-restoration" }];
 	expect(
-		nextMobilePractice({ submissions: first, rubricAttempts: [] })?.href,
+		nextMobilePractice({ submissions: first, rubricAttempts: [] }, { units: MOBILE_UNITS, exercises: MOBILE_EXERCISES, practice: MOBILE_PRACTICE })?.href,
 	).toBe("/mobile/practice/mobile-lifecycle-trace");
 	const all = {
 		submissions: MOBILE_EXERCISES.map((e) => ({
@@ -827,7 +827,7 @@ test("mobile today next-practice interleaves kinds by unit order", () => {
 		})),
 		rubricAttempts: MOBILE_PRACTICE.map((p) => ({ prompt_id: p.id })),
 	};
-	expect(nextMobilePractice(all)?.label).toMatch(/^Revisit exercise:/);
+	expect(nextMobilePractice(all, { units: MOBILE_UNITS, exercises: MOBILE_EXERCISES, practice: MOBILE_PRACTICE })?.label).toMatch(/^Revisit exercise:/);
 });
 
 test("reliability content integrity: units, plans, rubric-only practice", () => {
@@ -996,13 +996,16 @@ test("distributed-deep content integrity: units, plans, mixed practice, caveats"
 	// Today queue interleaves by unit: D1 rubric first, then the D2
 	// exercise once D1's prompt is attempted.
 	expect(
-		nextDistributedPractice({ submissions: [], rubricAttempts: [] })?.href,
+		nextDistributedPractice({ submissions: [], rubricAttempts: [] }, { units: DISTRIBUTED_UNITS, exercises: DISTRIBUTED_EXERCISES, practice: DISTRIBUTED_PRACTICE })?.href,
 	).toBe("/distributed-deep/practice/distributed-classify-claims");
 	expect(
-		nextDistributedPractice({
-			submissions: [],
-			rubricAttempts: [{ prompt_id: "distributed-classify-claims" }],
-		})?.href,
+		nextDistributedPractice(
+			{
+				submissions: [],
+				rubricAttempts: [{ prompt_id: "distributed-classify-claims" }],
+			},
+			{ units: DISTRIBUTED_UNITS, exercises: DISTRIBUTED_EXERCISES, practice: DISTRIBUTED_PRACTICE },
+		)?.href,
 	).toBe("/distributed-deep/practice/distributed-ex-paxos-simulation");
 });
 

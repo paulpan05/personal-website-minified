@@ -5,10 +5,16 @@
  * live outside the repo during the build phase; point
  * ART_CONTENT_DIR at them. Generated files are committed, so the
  * site builds without the packs:
- *   src/lib/art/index-data.ts   metadata index (hub/section pages)
- *   src/lib/art/sources.ts      deduped source registry
- *   src/lib/art/units/section-<nn>.ts  full units, one file/section
- *   src/lib/art/rubrics.ts      PromptRubric[] for /api/state scoring
+ *   src/lib/art/index-data.ts   metadata index + content pin
+ *   public/art-content/section-<nn>.json  full units, one file/section
+ *   public/art-content/sources.json       deduped source registry
+ *   public/art-content/rubrics.json       PromptRubric[] for /api/state
+ * Full payloads ship as static assets loaded server-side via the
+ * ASSETS binding (src/lib/content-store.ts), never imported —
+ * bundling the corpus broke the 65,536 KiB Worker upload limit.
+ * public/art-content/image-records.json is written by the image
+ * registry pipeline; this import pins it (rerun after registry
+ * updates so the pin in index-data.ts stays exact).
  *
  * Normalizations at import (packs were authored in parallel):
  * - prerequisites: unit slugs kept; "5.4" -> that unit; "A09"/"B03"
@@ -17,7 +23,14 @@
  * - sources: deduped by id across packs (prefer the record with a
  *   URL, then the longest edition note); citing sections unioned.
  */
-import { readFileSync, writeFileSync, mkdirSync } from 'node:fs'
+import { createHash } from 'node:crypto'
+import {
+  existsSync,
+  mkdirSync,
+  readFileSync,
+  rmSync,
+  writeFileSync,
+} from 'node:fs'
 import { join, dirname } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
@@ -156,40 +169,16 @@ const meta = allUnits.map((u) => ({
   diagramCount: u.visuals.filter((v) => v.kind === 'diagram').length,
   imageCount: u.visuals.filter((v) => v.kind === 'image').length,
 }))
-emit(
-  join(repoRoot, 'src/lib/art/index-data.ts'),
-  `${header('Metadata index: hub/section pages import this, never full unit bodies.')}
-import type { ArtUnitMeta } from './types'
 
-export const ART_UNIT_INDEX: ArtUnitMeta[] = ${JSON.stringify(meta, null, 1)}
-`,
-)
-
-emit(
-  join(repoRoot, 'src/lib/art/sources.ts'),
-  `${header('Deduped source registry; citation ids resolve here.')}
-import type { ArtSource } from './types'
-
-export const ART_SOURCES: ArtSource[] = ${JSON.stringify(sources, null, 1)}
-
-export const ART_SOURCE_BY_ID: ReadonlyMap<string, ArtSource> = new Map(
-  ART_SOURCES.map((s) => [s.id, s]),
-)
-`,
-)
-
-for (const { n, units } of sections) {
-  const nn = String(n).padStart(2, '0')
-  emit(
-    join(repoRoot, `src/lib/art/units/section-${nn}.ts`),
-    `${header(`Full units for section ${n}; loaded per-section, server-side.`)}
-import type { ArtUnit } from '../types'
-
-export const SECTION_${nn}_UNITS: ArtUnit[] = ${JSON.stringify(units, null, 1)}
-`,
-  )
-}
-
+// Section payloads + sources + rubrics ship as static assets
+// (runtime-loaded via the ASSETS binding through
+// src/lib/content-store.ts), NOT imported TS: bundling the
+// corpus into the Worker script broke the upload/sourcemap
+// limits. The pin (version + per-file sha256/bytes + counts) is
+// generated with the files and committed with them, so
+// deploy/rollback is atomic; scripts/art-gates.mjs verifies
+// pin vs files. image-records.json comes from the image
+// registry pipeline and is pinned here as-is.
 const rubrics = allUnits.map((u) => ({
   promptId: u.id,
   totalPoints: u.practice.rubric.length,
@@ -203,15 +192,73 @@ const rubrics = allUnits.map((u) => ({
   modelAnswer: { response: u.practice.modelAnswer },
   sources: [],
 }))
-emit(
-  join(repoRoot, 'src/lib/art/rubrics.ts'),
-  `${header('Rubric practice scoring data for /api/state (section key "art").')}
-import type { PromptRubric } from '@/lib/study/types'
 
-export const ART_RUBRICS: PromptRubric[] = ${JSON.stringify(rubrics, null, 1)}
-`,
+const contentOutDir = join(repoRoot, 'public/art-content')
+mkdirSync(contentOutDir, { recursive: true })
+const pinSections = {}
+function emitContent(key, value, count) {
+  const body = JSON.stringify(value, null, 1) + '\n'
+  writeFileSync(join(contentOutDir, `${key}.json`), body)
+  pinSections[key] = {
+    sha256: createHash('sha256').update(body).digest('hex'),
+    bytes: Buffer.byteLength(body),
+    units: count,
+  }
+  console.log(join(contentOutDir, `${key}.json`), body.length)
+}
+for (const { n, units } of sections) {
+  emitContent(`section-${String(n).padStart(2, '0')}`, { section: n, units }, units.length)
+}
+emitContent('sources', { sources }, sources.length)
+emitContent('rubrics', { rubrics }, rubrics.length)
+const imageRecordsPath = join(contentOutDir, 'image-records.json')
+if (!existsSync(imageRecordsPath)) {
+  throw new Error(
+    'public/art-content/image-records.json missing — run the image registry pipeline first, then rerun this import to pin it',
+  )
+}
+const imageRecordsBody = readFileSync(imageRecordsPath)
+pinSections['image-records'] = {
+  sha256: createHash('sha256').update(imageRecordsBody).digest('hex'),
+  bytes: imageRecordsBody.length,
+  units: JSON.parse(imageRecordsBody.toString('utf8')).records.length,
+}
+// Remove the pre-externalize bundled data modules so nothing can
+// silently re-enter the Worker bundle.
+rmSync(join(repoRoot, 'src/lib/art/units'), { recursive: true, force: true })
+rmSync(join(repoRoot, 'src/lib/art/image-records.ts'), { force: true })
+
+/** Stable stringify: object keys sorted, so the pin version
+ * ignores key order (matches scripts/art-gates.mjs). */
+function canonicalJson(value) {
+  if (Array.isArray(value)) return `[${value.map(canonicalJson).join(',')}]`
+  if (value && typeof value === 'object') {
+    return `{${Object.keys(value)
+      .sort()
+      .map((k) => `${JSON.stringify(k)}:${canonicalJson(value[k])}`)
+      .join(',')}}`
+  }
+  return JSON.stringify(value)
+}
+const pin = {
+  surface: 'art',
+  version: createHash('sha256')
+    .update(canonicalJson(pinSections))
+    .digest('hex')
+    .slice(0, 16),
+  counts: {
+    sections: sections.length,
+    units: allUnits.length,
+    cards: allUnits.reduce((n, u) => n + u.cards.length, 0),
+    quiz: allUnits.reduce((n, u) => n + u.quiz.length, 0),
+  },
+  sections: pinSections,
+}
+emit(
+  join(repoRoot, 'src/lib/art/index-data.ts'),
+  `${header('Metadata index + content pin: hub/section pages import this, never full unit bodies.')}\nimport type { ContentPin } from '../content-store'\nimport type { ArtUnitMeta } from './types'\n\nexport const ART_UNIT_INDEX: ArtUnitMeta[] = ${JSON.stringify(meta, null, 1)}\n\n/** Content pin for public/art-content/*.json (see content-store.ts). */\nexport const ART_CONTENT_PIN: ContentPin = ${JSON.stringify(pin, null, 1)}\n`,
 )
 
 console.log(
-  `units=${allUnits.length} sources=${sources.length} accelerated=${allUnits.filter((u) => u.accelerated).length} hours=${allUnits.reduce((a, u) => a + u.hours, 0)}`,
+  `units=${allUnits.length} sources=${sources.length} accelerated=${allUnits.filter((u) => u.accelerated).length} hours=${allUnits.reduce((a, u) => a + u.hours, 0)} pin=${pin.version}`,
 )

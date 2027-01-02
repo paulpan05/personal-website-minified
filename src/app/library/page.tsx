@@ -5,6 +5,8 @@ import { SectionFallback } from '@/components/Study/SectionFallback'
 import LibrarySection from '@/components/Study/LibrarySection'
 import { assertStudyHost } from '@/lib/study/host-guard'
 import { sectionPageTitle, studyMetadata } from '@/lib/study/page-meta'
+import { loadLibraryContent } from '@/lib/study/content-data'
+import { STUDY_HUB_META } from '@/lib/study/content-meta'
 
 export const dynamic = 'force-dynamic'
 
@@ -22,6 +24,7 @@ export async function generateMetadata({
 
 export default async function LibraryStudyPage() {
   await assertStudyHost()
+  const content = await loadLibraryContent()
   return (
     <StudyGate
       backHref="/"
@@ -43,7 +46,7 @@ export default async function LibraryStudyPage() {
       }
     >
       <Suspense fallback={<SectionFallback route="/library" />}>
-        <LibrarySection />
+        <LibrarySection content={content} unitTitles={STUDY_HUB_META.dsa.unitTitles} />
       </Suspense>
     </StudyGate>
   )

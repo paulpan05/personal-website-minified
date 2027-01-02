@@ -1,14 +1,17 @@
 import { expect, test, type Page } from "@playwright/test";
 import {
+	APOLOGETICS_CONTENT_PIN,
 	APOLOGETICS_TRACKS,
-	APOLOGETICS_UNITS,
 } from "../src/lib/apologetics/content";
-import { SOURCE_BY_ID } from "../src/lib/study/sources";
 import {
+	APOLOGETICS_GLOSSARY,
+	APOLOGETICS_LECTURE_MANIFEST,
+	APOLOGETICS_UNITS,
 	BSB_LOCATORS,
 	BSB_META,
 	BSB_VERSES,
-} from "../src/lib/apologetics/bsb-verses";
+} from "./apologetics-content";
+import { SOURCE_BY_ID } from "../src/lib/study/sources";
 import {
 	apologeticsCardPool,
 	argumentMapEdges,
@@ -40,10 +43,7 @@ import {
 	quizDoubleNegativeErrors,
 	readyToSayRepetitionErrors,
 } from "../src/lib/apologetics/audit-gates";
-import {
-	APOLOGETICS_LECTURE_MANIFEST,
-	formatLectureTimestamp,
-} from "../src/lib/apologetics/lecture";
+import { formatLectureTimestamp } from "../src/lib/apologetics/lecture";
 import {
 	buildCardQueue,
 	dueCardCounts,
@@ -811,7 +811,7 @@ test("external audit gates: fixed classes stay fixed, known-bad fails", async ()
 	expect(chapterTimestampErrors(APOLOGETICS_LECTURE_MANIFEST)).toEqual([]);
 	expect(readyToSayRepetitionErrors(APOLOGETICS_UNITS)).toEqual([]);
 	expect(entryOverclaimErrors(APOLOGETICS_UNITS)).toEqual([]);
-	expect(glossarySenseErrors(APOLOGETICS_UNITS)).toEqual([]);
+	expect(glossarySenseErrors(APOLOGETICS_UNITS, APOLOGETICS_GLOSSARY)).toEqual([]);
 	expect(objectionAcceptNoErrors(APOLOGETICS_UNITS)).toEqual([]);
 	// No stance/challenged label anywhere.
 	for (const u of APOLOGETICS_UNITS)
@@ -892,10 +892,10 @@ test("external audit gates: fixed classes stay fixed, known-bad fails", async ()
 			"The word comes from a Greek word for a defense speech, and misstating it harms witness.",
 	};
 	expect(
-		glossaryTermsUsed(entryText(ordinary), "foundations-what-apologetics-is"),
+		glossaryTermsUsed(entryText(ordinary), "foundations-what-apologetics-is", APOLOGETICS_GLOSSARY),
 	).not.toContain("defense");
 	expect(
-		glossaryTermsUsed(entryText(ordinary), "foundations-what-apologetics-is"),
+		glossaryTermsUsed(entryText(ordinary), "foundations-what-apologetics-is", APOLOGETICS_GLOSSARY),
 	).not.toContain("witness");
 	const badObjection = {
 		...UNIT,
@@ -1848,7 +1848,7 @@ test("readability gate: entries pass, known-bad mutations fail, start-here resol
 	const withEntry = APOLOGETICS_UNITS.filter((u) => u.entry);
 	expect(withEntry.length).toBe(APOLOGETICS_UNITS.length);
 	for (const unit of withEntry) {
-		expect(entryReadabilityErrors(unit.id, unit.entry!), unit.id).toEqual(
+		expect(entryReadabilityErrors(unit.id, unit.entry!, APOLOGETICS_GLOSSARY), unit.id).toEqual(
 			[],
 		);
 		// Rendered entry copy: no duplicated labels/boilerplate.
@@ -1871,7 +1871,7 @@ test("readability gate: entries pass, known-bad mutations fail, start-here resol
 	// Study layer: every new-shape unit passes the plain-prose
 	// gate over bullets and derived assessment text.
 	for (const unit of APOLOGETICS_UNITS) {
-		expect(studyReadabilityErrors(unit), unit.id).toEqual([]);
+		expect(studyReadabilityErrors(unit, APOLOGETICS_GLOSSARY), unit.id).toEqual([]);
 	}
 	// Known-bad study fixture proves the study gate can fail:
 	// dense sentence, undefined jargon, verdict stamp, process
@@ -1894,7 +1894,7 @@ test("readability gate: entries pass, known-bad mutations fail, start-here resol
 		cards: [{ back: "Short." }],
 		quiz: [{ explanation: "Short." }],
 	};
-	expect(studyReadabilityErrors(badStudy).length).toBeGreaterThanOrEqual(4);
+	expect(studyReadabilityErrors(badStudy, APOLOGETICS_GLOSSARY).length).toBeGreaterThanOrEqual(4);
 	// Known-bad fixtures prove the gate can fail on each class.
 	const base = {
 		invitation: "A plain invitation.",
@@ -1906,9 +1906,9 @@ test("readability gate: entries pass, known-bad mutations fail, start-here resol
 		sixtySeconds: "One. Two. Three.",
 		whereThisLands: "Some is agreed. Some is disputed.",
 	};
-	expect(entryReadabilityErrors("fixture", base)).toEqual([]);
+	expect(entryReadabilityErrors("fixture", base, APOLOGETICS_GLOSSARY)).toEqual([]);
 	const bad = (patch: Partial<typeof base>) =>
-		entryReadabilityErrors("fixture", { ...base, ...patch }).length;
+		entryReadabilityErrors("fixture", { ...base, ...patch }, APOLOGETICS_GLOSSARY).length;
 	expect(bad({ whereThisLands: "The verdict moderately favours us." })).toBeGreaterThan(0);
 	expect(bad({ whyItMatters: "Rebuilt with voices; checklist assessed." })).toBeGreaterThan(0);
 	expect(bad({ whyItMatters: "Pluriformity and antilegomena abound here." })).toBeGreaterThan(0);
@@ -1993,4 +1993,25 @@ test("home: start here first, no aggregate verdict in hero", async ({ page }) =>
 	await page.goto(UNIT_PATH);
 	await expect(page.getByText(/AI-drafted|AI-generated/i)).toHaveCount(0);
 	expect(await clippingFailures(page)).toEqual([]);
+});
+
+test("apologetics content pin parity and raw corpus 404", async ({
+	request,
+}) => {
+	expect(APOLOGETICS_CONTENT_PIN.counts.units).toBe(APOLOGETICS_UNITS.length);
+	expect(APOLOGETICS_CONTENT_PIN.counts.cards).toBe(
+		APOLOGETICS_UNITS.reduce((n, u) => n + u.cards.length, 0),
+	);
+	expect(APOLOGETICS_CONTENT_PIN.counts.quiz).toBe(
+		APOLOGETICS_UNITS.reduce((n, u) => n + u.quiz.length, 0),
+	);
+	for (const file of [
+		"track-a.json",
+		"glossary.json",
+		"bsb.json",
+		"lecture-manifest.json",
+	]) {
+		const res = await request.get(`http://127.0.0.1:3100/apologetics-content/${file}`);
+		expect(res.status(), file).toBe(404);
+	}
 });

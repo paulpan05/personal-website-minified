@@ -1,10 +1,8 @@
 import { expect, test } from "@playwright/test";
 import { readFileSync } from "node:fs";
 import {
-	APOLOGETICS_LECTURE_MANIFEST,
 	DANGLING_ALLOWLIST,
 	apologeticsLectureFileUrl,
-	apologeticsLectureFor,
 	danglingLectureTextErrors,
 	entryLandsNarration,
 	lectureSourceFingerprint,
@@ -13,7 +11,11 @@ import {
 	renderClaimReferences,
 	speakable,
 } from "../src/lib/apologetics/lecture";
-import { APOLOGETICS_UNITS } from "../src/lib/apologetics/content";
+import {
+	APOLOGETICS_LECTURE_MANIFEST,
+	APOLOGETICS_UNITS,
+	apologeticsLectureFor,
+} from "./apologetics-content";
 import { isApologeticsServingHost } from "../src/lib/study/hosts";
 
 // Apologetics slide lectures (all 70 units): manifest validity,

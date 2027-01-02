@@ -1,18 +1,26 @@
 #!/usr/bin/env node
 /** Generate src/lib/math/meta-data.json: section metadata, sources,
- * and unit summaries derived from content/*.json halves. Registry
- * imports only this; full units load lazy per section
- * (unit-data.ts) so the corpus is not duplicated across SSR/server
- * chunks of the single Worker (bundle dedupe Dec 31, 2026).
+ * unit summaries, and the content pin derived from the section
+ * halves in public/math-content/ (static assets, loaded
+ * server-side via src/lib/content-store.ts, never imported —
+ * Worker bundle limit). Registry imports only this metadata.
  * Re-run after any math content change. */
 import { readFileSync, writeFileSync } from 'node:fs'
+import { pinFor } from './content-store-lib.mjs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 const root = join(dirname(fileURLToPath(import.meta.url)), '..')
 const FILES = ['foundations-a','foundations-b','algebra-functions-a','algebra-functions-b','calculus-1-a','calculus-1-b','calculus-2-a','calculus-2-b','linear-algebra-a','linear-algebra-b','discrete-a','discrete-b','probability-a','probability-b']
 const byId = new Map()
+const files = []
+let cards = 0
+let quiz = 0
 for (const name of FILES) {
-  const file = JSON.parse(readFileSync(join(root, `src/lib/math/content/${name}.json`), 'utf8'))
+  const body = readFileSync(join(root, `public/math-content/${name}.json`), 'utf8')
+  const file = JSON.parse(body)
+  files.push({ key: name, body, units: file.units.length })
+  cards += file.units.reduce((n, u) => n + u.cards.length, 0)
+  quiz += file.units.reduce((n, u) => n + u.quiz.length, 0)
   const existing = byId.get(file.section.id)
   const summaries = file.units.map((u) => ({
     id: u.id, title: u.title, minutes: u.minutes, accelerated: u.accelerated,
@@ -28,5 +36,10 @@ for (const name of FILES) {
   }
 }
 const sections = [...byId.values()].sort((a, b) => a.number - b.number)
-writeFileSync(join(root, 'src/lib/math/meta-data.json'), JSON.stringify({ sections }))
+const pin = pinFor('math', files, {
+  units: sections.reduce((n, s) => n + s.units.length, 0),
+  cards,
+  quiz,
+})
+writeFileSync(join(root, 'src/lib/math/meta-data.json'), JSON.stringify({ sections, pin }))
 console.log(`math meta: ${sections.length} sections, ${sections.reduce((n, s) => n + s.units.length, 0)} units`)

@@ -166,8 +166,8 @@ export interface ApologeticsUnit {
   question: string
   summary: string
   /**
-   * Entry layer, attached at assembly from
-   * src/lib/apologetics/entry/. Optional in the type only so
+   * Entry layer, attached at assembly from the track file's
+   * entry map. Optional in the type only so
    * track data files stay unchanged; the readability gate
    * requires every assembled unit to carry one.
    */
@@ -212,10 +212,25 @@ export interface ApologeticsHomeData {
   }>
   /** Card pool ids, for the home due-review count only. */
   cardIds: string[]
+  /** Plain-English glossary, server-loaded from static assets. */
+  glossary: Array<{
+    term: string
+    aliases?: string[]
+    units?: string[]
+    definition: string
+  }>
+}
+
+/** Cited BSB verses subset passed to citation components. */
+export interface ApologeticsBsbSubset {
+  meta: { attribution: string; termsUrl: string; sourceSha256: string }
+  verses: Record<string, string | null>
+  locators: Record<string, string[]>
 }
 
 export interface ApologeticsReviewData {
   cards: ApologeticsCard[]
   unitTitles: Array<{ id: string; title: string }>
   unitCount: number
+  bsb: ApologeticsBsbSubset
 }

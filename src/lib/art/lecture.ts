@@ -1,5 +1,5 @@
 import type { ArtUnit } from './types'
-import { artImagesForUnit } from './images'
+import type { ArtImageRecord } from './images'
 import { ART_LECTURE_MANIFEST_DATA } from './lecture-manifest'
 
 /**
@@ -89,8 +89,11 @@ export const ART_LECTURE_GENERATOR_ORDER_TOKEN = 'art-entry-study-visuals-v1'
  * Pure JS hash (cyrb53 pair, same as Apologetics) so browser,
  * generator, and tests share it.
  */
-export function artLectureSourceFingerprint(unit: ArtUnit): string {
-  const images = artImagesForUnit(unit.id).map((r) => [
+export function artLectureSourceFingerprint(
+  unit: ArtUnit,
+  unitImages: ArtImageRecord[],
+): string {
+  const images = unitImages.map((r) => [
     r.id,
     r.rights.attributionLine,
     r.text.caption,

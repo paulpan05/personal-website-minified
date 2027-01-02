@@ -1,0 +1,4674 @@
+{
+ "sectionId": "earth-d",
+ "units": [
+  {
+   "id": "E33",
+   "slug": "precambrian-earth-cratons-oceans-oxygenation",
+   "title": "Precambrian Earth: cratons, oceans, oxygenation",
+   "half": "earth",
+   "sectionId": "earth-d",
+   "sectionTitle": "Earth history",
+   "prereqs": [
+    "E08",
+    "E18"
+   ],
+   "accelerated": false,
+   "hours": 3,
+   "question": "How did stable continents, oceans, and an oxygenated atmosphere emerge in Earth's first four billion years?",
+   "summary": "Precambrian time spans accretion to the Cambrian boundary at about 539 million years ago. Cratons stabilized, oceans condensed, life originated, and photosynthetic oxygen transformed atmosphere and ocean chemistry in steps recorded by isotopes, banded iron formations, and red beds.",
+   "entry": {
+    "invitation": "For most of Earth's history there were no animals, no forests, and at first no free oxygen to breathe. The planet that made complex life possible was built slowly, in stages.",
+    "whyItMatters": "Precambrian evolution set the stage for everything after: continental crust, plate tectonics, ocean chemistry, and atmospheric oxygen. Its record is fragmentary, so reasoning from isotopes and rare preserved rocks, with uncertainty stated, is the core skill.",
+    "shortAnswer": "Earth accreted about 4.54 billion years ago, differentiated, and was struck by the Moon-forming impact. By 4.4 billion years ago, zircon crystals record crust and liquid water at the surface, though how much crust existed is debated. Archean cratons, thick buoyant lithosphere that survives today in Canada, Australia, and southern Africa, stabilized between about 3.5 and 2.5 billion years ago, with greenstone belts and tonalite-trondhjemite-granodiorite suites recording early crust formation, possibly under a hotter mantle and different tectonic style. Life existed by at least 3.5 billion years ago from stromatolites and carbon isotopes. Oxygenic photosynthesis evolved in cyanobacteria, but oxygen first reacted with dissolved iron and reduced gases; only around 2.4 billion years ago did atmospheric oxygen rise in the Great Oxidation Event, recorded by loss of mass-independent sulfur isotope fractionation, appearance of red beds, and oxidative weathering. Banded iron formation deposition largely declined after about 1.8 billion years ago as oceans oxidized. A second rise near the end of the Proterozoic, after Snowball Earth glaciations, preceded animal diversification. Each step is dated by radiometric ages on sparse rocks, so timelines carry uncertainties of tens of millions of years.",
+    "canSay": [
+     "Cratons are ancient, thick, buoyant lithosphere that has resisted later deformation.",
+     "Atmospheric oxygen rose around 2.4 billion years ago, after a long delay from photosynthesis origin.",
+     "Banded iron formations record iron-rich oceans interacting with emerging oxygen."
+    ],
+    "shouldNotClaim": [
+     "That oxygen appeared as soon as photosynthesis evolved; sinks delayed accumulation.",
+     "That Archean tectonics was identical to modern plate tectonics in style and rate.",
+     "That absence of fossils means absence of life in Precambrian oceans."
+    ],
+    "whereThisLands": "The Precambrian built the platform: stable continents, oceans, and an atmosphere whose oxygen made later complexity energetically possible."
+   },
+   "claims": [
+    {
+     "id": "C01",
+     "claim": "Zircons near 4.4 billion years old record early crust and surface liquid water."
+    },
+    {
+     "id": "C02",
+     "claim": "Archean cratons stabilized with thick depleted lithospheric roots that persist today."
+    },
+    {
+     "id": "C03",
+     "claim": "Early crust formation involved TTG suites and greenstone belts under hotter mantle conditions."
+    },
+    {
+     "id": "C04",
+     "claim": "Life existed by at least 3.5 billion years ago, recorded by stromatolites and carbon isotopes."
+    },
+    {
+     "id": "C05",
+     "claim": "Oxygenic photosynthesis preceded atmospheric oxygen accumulation by a long interval of sink consumption."
+    },
+    {
+     "id": "C06",
+     "claim": "The Great Oxidation Event near 2.4 billion years ago raised atmospheric oxygen irreversibly."
+    },
+    {
+     "id": "C07",
+     "claim": "Mass-independent sulfur isotope fractionation disappears as atmospheric oxygen rises."
+    },
+    {
+     "id": "C08",
+     "claim": "Banded iron formations record precipitation of iron from anoxic, iron-rich oceans."
+    },
+    {
+     "id": "C09",
+     "claim": "Proterozoic supercontinents assembled and broke up, including Rodinia near 1 billion years ago."
+    },
+    {
+     "id": "C10",
+     "claim": "Snowball Earth glaciations in the late Proterozoic preceded a second oxygen rise."
+    },
+    {
+     "id": "C11",
+     "claim": "Eukaryotes and multicellular life diversified in Proterozoic oceans before the Cambrian."
+    }
+   ],
+   "sections": [
+    {
+     "id": "mechanism",
+     "title": "Mechanism: crust, life, and oxygen sinks",
+     "bullets": [
+      {
+       "text": "Accretion and differentiation left a hot Earth with magma ocean, then a basaltic protocrust repeatedly resurfaced by impacts. As mantle cooled, partial melting produced buoyant felsic crust; extraction of that crust left depleted, buoyant mantle roots beneath cratons, explaining why they resist subduction and survive billions of years.",
+       "claimIds": [
+        "C02"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "marshak-earth-7e",
+         "locator": "topic: cratons and Precambrian continents"
+        }
+       ]
+      },
+      {
+       "text": "Archean mantle was hotter, perhaps 100 to 200 degrees Celsius above present potential temperature, producing thicker oceanic crust and komatiite lavas with magnesium contents rarely seen later. Whether subduction operated in modern style, or crust formed by plume and sagduction processes, is argued from greenstone belt geometry and geochemistry.",
+       "claimIds": [
+        "C03"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "marshak-earth-7e",
+         "locator": "topic: Archean crust, greenstone belts and TTG"
+        }
+       ]
+      },
+      {
+       "text": "Cyanobacteria split water for photosynthesis, releasing oxygen as waste. In an anoxic world that oxygen was consumed by dissolved ferrous iron, sulfide, methane, and reduced volcanic gases, so production could continue for hundreds of millions of years before atmospheric accumulation began, a source-sink threshold effect.",
+       "claimIds": [
+        "C05"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "langmuir-broecker-habitable",
+         "locator": "topic: photosynthesis, oxygen sinks and delay"
+        }
+       ]
+      },
+      {
+       "text": "Oxygenation was likely stepwise and possibly oscillatory: whiffs in late Archean shales, the main rise near 2.4 billion years, a long Proterozoic interval of low but nonzero oxygen, then a second rise after about 800 million years. During that Proterozoic interval eukaryotes diversified in the oceans and multicellular algae and later larger organisms appeared, well before Cambrian animals.",
+       "claimIds": [
+        "C06",
+        "C11"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "langmuir-broecker-habitable",
+         "locator": "topic: Great Oxidation Event"
+        },
+        {
+         "sourceId": "marshak-earth-7e",
+         "locator": "topic: Proterozoic eukaryotes and multicellular life"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "evidence",
+     "title": "Evidence: zircons, isotopes, iron formations",
+     "bullets": [
+      {
+       "text": "Jack Hills zircons dated to about 4.4 billion years have oxygen isotope ratios suggesting interaction with liquid water at low temperature. They are detrital grains whose host rocks are gone, so they prove some crust and water existed, not that global oceans or continents resembled modern ones.",
+       "claimIds": [
+        "C01"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "langmuir-broecker-habitable",
+         "locator": "topic: early crust, zircons and first oceans"
+        }
+       ]
+      },
+      {
+       "text": "Mass-independent fractionation of sulfur isotopes in Archean sediments requires an anoxic atmosphere with ultraviolet photochemistry; its disappearance near 2.4 billion years is among the sharpest markers of oxygen rise. Red beds, oxidized paleosols, and detrital uraninite loss corroborate surface oxidation from independent sedimentary evidence.",
+       "claimIds": [
+        "C07"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "langmuir-broecker-habitable",
+         "locator": "topic: sulfur isotope proxy for oxygenation"
+        }
+       ]
+      },
+      {
+       "text": "Banded iron formations, alternating iron oxide and chert layers kilometres in extent, precipitated when dissolved ferrous iron in anoxic oceans met oxidant, likely photosynthetic oxygen in surface waters. Their great abundance before about 1.8 billion years and later scarcity track ocean iron and oxygen budgets together.",
+       "claimIds": [
+        "C08"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "langmuir-broecker-habitable",
+         "locator": "topic: banded iron formations"
+        }
+       ]
+      },
+      {
+       "text": "Stromatolites, layered structures built by microbial mats, occur by about 3.5 billion years ago in Australia and southern Africa, and carbon isotope ratios in associated organic matter are consistent with biological fractionation. Individual claims for older life remain debated because abiotic processes can mimic some signatures, requiring multiple criteria.",
+       "claimIds": [
+        "C04"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "langmuir-broecker-habitable",
+         "locator": "topic: early life evidence"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "quantitative",
+     "title": "Quantitative: ages, fluxes, and thresholds",
+     "bullets": [
+      {
+       "text": "Supercontinent cycles are recorded by matching orogenic belts and paleomagnetic poles: Columbia or Nuna near 1.8 billion years, Rodinia assembled near 1.1 to 0.9 billion years and broke up before Snowball glaciations. Reconstructions before about 1.5 billion years are increasingly uncertain as paleomagnetic data thin and longitude is unconstrained by inclination alone.",
+       "claimIds": [
+        "C09"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "marshak-earth-7e",
+         "locator": "topic: Proterozoic supercontinents and Rodinia"
+        }
+       ]
+      },
+      {
+       "text": "Low-latitude glacial deposits with cap carbonates record Snowball Earth episodes near 720 and 635 million years ago, when ice may have reached the tropics. Deglaciation delivered nutrients and alkalinity to oceans, and subsequent oxygen and animal evolution links are plausible but still quantified with large uncertainty.",
+       "claimIds": [
+        "C10"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "langmuir-broecker-habitable",
+         "locator": "topic: Snowball Earth and second oxygen rise"
+        }
+       ]
+      },
+      {
+       "text": "Radiometric ages anchor the timeline: Earth 4.54 billion years, oldest zircons 4.4, craton stabilization largely 3.5 to 2.5, Great Oxidation about 2.43 to 2.32, Cambrian boundary about 539 million years. Uncertainties range from millions of years for young boundaries to tens of millions for Archean events dated by few minerals.",
+       "claimIds": [
+        "C06"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "langmuir-broecker-habitable",
+         "locator": "topic: Great Oxidation Event"
+        }
+       ]
+      },
+      {
+       "text": "Oxygen thresholds matter quantitatively: mass-independent sulfur fractionation vanishes above roughly ten to the minus fifth of present atmospheric oxygen level, while red beds and oxidative weathering require higher levels. Proxy thresholds therefore bracket oxygen between bounds rather than measuring a single value, and reports should state the bracket.",
+       "claimIds": [
+        "C07"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "langmuir-broecker-habitable",
+         "locator": "topic: sulfur isotope proxy for oxygenation"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "limits",
+     "title": "Limits and open questions",
+     "bullets": [
+      {
+       "text": "Iron flux estimates illustrate sink size: banded iron formation deposition removed iron at rates requiring hydrothermal input comparable to or greater than modern, sustained over hundreds of millions of years. Oxidizing that iron consumed oxygen equivalent to a substantial fraction of photosynthetic production, delaying atmospheric rise.",
+       "claimIds": [
+        "C08"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "langmuir-broecker-habitable",
+         "locator": "topic: banded iron formations"
+        }
+       ]
+      },
+      {
+       "text": "Craton root thickness from seismic and xenolith data reaches 200 to 300 kilometres, with depleted composition making roots buoyant despite being cold. That buoyancy-stability calculation explains craton survival quantitatively and predicts where later rifting and kimberlite magmatism, carrying diamonds, preferentially occur at craton edges.",
+       "claimIds": [
+        "C02"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "marshak-earth-7e",
+         "locator": "topic: cratons and Precambrian continents"
+        }
+       ]
+      },
+      {
+       "text": "When plate tectonics began is unresolved, with proposals from before 4 billion years to Proterozoic, depending on criteria: subduction geochemistry, paired metamorphic belts, or rigid plate motion from paleomagnetism. The debate is partly definitional, and claims should state which criterion and evidence they rest on.",
+       "claimIds": [
+        "C03"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "marshak-earth-7e",
+         "locator": "topic: Archean crust, greenstone belts and TTG"
+        }
+       ]
+      },
+      {
+       "text": "Ocean composition through the Precambrian, including pH, sulfate, and nutrient levels, is inferred from proxies with calibration uncertainty. Models of oxygen and life co-evolution that treat ocean chemistry as known overstate confidence; sensitivity to assumed iron, phosphorus, and sulfur fluxes should be shown explicitly.",
+       "claimIds": [
+        "C05"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "langmuir-broecker-habitable",
+         "locator": "topic: photosynthesis, oxygen sinks and delay"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "diagrams": [
+    {
+     "id": "d1",
+     "title": "Precambrian timeline with oxygen steps",
+     "kind": "timeline",
+     "spec": "Horizontal axis age 4.6 to 0.5 Ga before present, reversed. Markers: accretion 4.54, oldest zircons 4.4, stromatolites 3.5, Great Oxidation 2.4, banded iron decline 1.8, Rodinia 1.0, Snowball episodes 0.72 and 0.635, Cambrian boundary 0.539 Ga. Lower panel schematic oxygen level log scale rising in steps at 2.4 and after 0.8 Ga, uncertainty bands shaded.",
+     "caption": "Oxygen rose in steps billions of years after life and photosynthesis appeared. Schematic figure with illustrative values, not a measured dataset.",
+     "alt": "Schematic timeline figure — Precambrian timeline with oxygen steps: Oxygen rose in steps billions of years after life and photosynthesis appeared.",
+     "labels": {
+      "x": "Age (Ga before present, reversed)",
+      "y": "Oxygen level (log scale)",
+      "series": "Stromatolites, Great Oxidation, banded iron decline, Snowball episodes, Cambrian boundary"
+     }
+    },
+    {
+     "id": "d2",
+     "title": "Craton cross-section",
+     "kind": "cross-section",
+     "spec": "Cross-section horizontal distance 0 to 1500 km, depth 0 to 350 km. Craton crust 40 km, depleted lithospheric root to 250 km, adjacent younger lithosphere 100 km thick, asthenosphere below, greenstone belt and granite at surface, kimberlite pipe at craton edge. Labels with depths.",
+     "caption": "Thick buoyant roots explain why cratons survive for billions of years.",
+     "alt": "Schematic cross-section figure — Craton cross-section: Thick buoyant roots explain why cratons survive for billions of years.",
+     "labels": {
+      "parts": [
+       "Craton crust and greenstone belt",
+       "Depleted root to 250 km",
+       "Younger thinner lithosphere beside it",
+       "Kimberlite pipe at craton edge"
+      ]
+     }
+    }
+   ],
+   "code": {
+    "language": "python",
+    "title": "Oxygen sink box model sketch",
+    "code": "# illustrative flux units per Myr\nO2=0.0; production=1.0; sink_capacity=800.0  # total reduced-sink capacity\nfor t in range(0,1201,200):\n    print(t, f'O2 index {O2:.0f}', f'sink remaining {max(sink_capacity,0):.0f}')\n    for _ in range(200):\n        consumed=min(production, max(sink_capacity,0.0))\n        sink_capacity-=consumed; O2+=production-consumed\nprint('oxygen accumulates only after reduced sinks are overwhelmed')",
+    "explanation": "Illustrates delayed accumulation: production first fills reduced sinks, and atmospheric oxygen rises only after they are overwhelmed."
+   },
+   "practice": {
+    "title": "Ordering Precambrian events",
+    "prompt": "Place these in order oldest to youngest and give approximate ages: Great Oxidation Event, oldest zircons, Cambrian boundary, stromatolites at 3.5 Ga. Then state which proxy marks atmospheric oxygen rise most sharply.",
+    "checker": {
+     "type": "rubric"
+    },
+    "rubric": [
+     "Orders zircons, stromatolites, Great Oxidation, Cambrian correctly.",
+     "Gives ages near 4.4, 3.5, 2.4, and 0.539 billion years.",
+     "Names loss of mass-independent sulfur isotope fractionation.",
+     "Notes ages carry uncertainty, larger for Archean events."
+    ],
+    "solution": "Oldest zircons about 4.4 Ga, stromatolites about 3.5 Ga, Great Oxidation Event about 2.4 Ga, Cambrian boundary 0.539 Ga. Disappearance of mass-independent sulfur isotope fractionation sharply marks atmospheric oxygen rise, corroborated by red beds and paleosols."
+   },
+   "cards": [
+    {
+     "id": "k1",
+     "front": "Why do cratons survive billions of years?",
+     "back": "Thick, depleted, buoyant lithospheric roots resist subduction and later deformation.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "topic: cratons and Precambrian continents"
+      }
+     ]
+    },
+    {
+     "id": "k2",
+     "front": "What do 4.4 Ga zircons show?",
+     "back": "Early crust existed and interacted with liquid water, though host rocks are lost.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "topic: early crust, zircons and first oceans"
+      }
+     ]
+    },
+    {
+     "id": "k3",
+     "front": "Why was oxygen accumulation delayed?",
+     "back": "Reduced sinks such as dissolved iron and gases consumed photosynthetic oxygen first.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "topic: photosynthesis, oxygen sinks and delay"
+      }
+     ]
+    },
+    {
+     "id": "k4",
+     "front": "Sharpest proxy for oxygen rise?",
+     "back": "Loss of mass-independent sulfur isotope fractionation near 2.4 billion years ago.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "topic: Great Oxidation Event"
+      }
+     ]
+    },
+    {
+     "id": "k5",
+     "front": "What are banded iron formations?",
+     "back": "Layered iron oxide and chert precipitated from iron-rich anoxic oceans meeting oxidant.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "topic: banded iron formations"
+      }
+     ]
+    },
+    {
+     "id": "k6",
+     "front": "Archean mantle difference?",
+     "back": "Hotter by perhaps 100 to 200 degrees, producing komatiites and thicker oceanic crust.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "topic: Archean crust, greenstone belts and TTG"
+      }
+     ]
+    },
+    {
+     "id": "k7",
+     "front": "What is Rodinia?",
+     "back": "A Proterozoic supercontinent assembled near 1 billion years ago, later breaking up.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "topic: Proterozoic supercontinents and Rodinia"
+      }
+     ]
+    },
+    {
+     "id": "k8",
+     "front": "Snowball Earth evidence?",
+     "back": "Low-latitude glacial deposits with cap carbonates near 720 and 635 million years ago.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "topic: Snowball Earth and second oxygen rise"
+      }
+     ]
+    },
+    {
+     "id": "k9",
+     "front": "Second oxygen rise timing?",
+     "back": "After about 800 million years ago, preceding animal diversification.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "topic: Snowball Earth and second oxygen rise"
+      }
+     ]
+    },
+    {
+     "id": "k10",
+     "front": "What is the evidence for life by 3.5 billion years ago?",
+     "back": "Stromatolites built by microbial mats and carbon isotope ratios consistent with biological fractionation.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "topic: early life evidence"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q1",
+     "question": "Mass-independent sulfur fractionation disappears when atmosphere becomes what?",
+     "options": [
+      "Cold enough for global glaciation to begin",
+      "Dominated by carbon dioxide from mantle degassing in the Archean",
+      "Completely free of sulfur-bearing volcanic gases",
+      "Oxygenated enough to block the ultraviolet pathway"
+     ],
+     "answerIndex": 3,
+     "explanation": "Oxygen and ozone shut down the anoxic photochemistry.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "topic: sulfur isotope proxy for oxygenation"
+      }
+     ]
+    },
+    {
+     "id": "q2",
+     "question": "Cratons resist destruction mainly because their roots are what?",
+     "options": [
+      "Made entirely of young sedimentary rock layers on early Earth",
+      "Heated continuously by underlying mantle plumes in the Archean",
+      "Thick, depleted, and buoyant relative to mantle",
+      "Thin, dense, and easily subducted into mantle"
+     ],
+     "answerIndex": 2,
+     "explanation": "Buoyant roots stabilize cratons for billions of years.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "topic: cratons and Precambrian continents"
+      }
+     ]
+    },
+    {
+     "id": "q3",
+     "question": "Banded iron formations largely decline after oceans become what?",
+     "options": [
+      "Frozen over during Snowball Earth glaciations on early Earth",
+      "Oxidized, removing dissolved ferrous iron supply",
+      "Depleted of silica from chert deposition rates in the Archean",
+      "Saturated with calcium carbonate precipitates at the surface"
+     ],
+     "answerIndex": 1,
+     "explanation": "Oxidation precipitated iron and ended the iron-rich ocean.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "topic: banded iron formations"
+      }
+     ]
+    },
+    {
+     "id": "q4",
+     "question": "Oxygenic photosynthesis likely evolved long before oxygen accumulated because what consumed it?",
+     "options": [
+      "Animals breathing oxygen in surface ocean waters in the Archean",
+      "Ozone layer formation in the upper atmosphere",
+      "Forests absorbing oxygen for wood production",
+      "Reduced iron, sulfide, methane, and volcanic gases"
+     ],
+     "answerIndex": 3,
+     "explanation": "Sinks delayed accumulation until overwhelmed.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "topic: photosynthesis, oxygen sinks and delay"
+      }
+     ]
+    },
+    {
+     "id": "q5",
+     "question": "Jack Hills zircons prove which limited but important conclusion?",
+     "options": [
+      "Animals evolved in oceans by 4.4 Ga ago at the surface",
+      "Modern continents existed fully by 4.4 Ga in the Archean",
+      "Some crust and liquid water existed by 4.4 Ga",
+      "Plate tectonics operated exactly as then on early Earth"
+     ],
+     "answerIndex": 2,
+     "explanation": "Detrital zircons record crust and water, not modern geography.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "topic: early crust, zircons and first oceans"
+      }
+     ]
+    },
+    {
+     "id": "q6",
+     "question": "Snowball Earth cap carbonates are interpreted as recording what transition?",
+     "options": [
+      "Opening of a new ocean basin by rifting",
+      "Rapid deglaciation with alkalinity delivery to oceans",
+      "Impact of a large asteroid into shallow seas in the Archean",
+      "Gradual cooling into a mild ice age state on early Earth"
+     ],
+     "answerIndex": 1,
+     "explanation": "Cap carbonates overlie glacial deposits after meltdown.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "topic: Snowball Earth and second oxygen rise"
+      }
+     ]
+    },
+    {
+     "id": "q7",
+     "question": "Komatiite lavas in Archean greenstone belts indicate mantle that was what?",
+     "options": [
+      "Hotter than present, producing magnesium-rich melts",
+      "Colder than present, producing silica-rich melts",
+      "Composed mainly of iron metal rather than rock",
+      "Identical in temperature to modern mantle"
+     ],
+     "answerIndex": 0,
+     "explanation": "High magnesium contents require high melting temperatures.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "topic: Archean crust, greenstone belts and TTG"
+      }
+     ]
+    },
+    {
+     "id": "q8",
+     "question": "Proterozoic oceans before the Cambrian already contained which life?",
+     "options": [
+      "Eukaryotes and multicellular organisms diversifying",
+      "Land plants with roots, leaves, and seeds",
+      "Only bacteria, with no eukaryotic cells",
+      "Animals with shells, eyes, and jointed limbs"
+     ],
+     "answerIndex": 0,
+     "explanation": "Eukaryotes and multicellular life diversified in Proterozoic oceans well before Cambrian animals.",
+     "claimIds": [
+      "C11"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "topic: Proterozoic eukaryotes and multicellular life"
+      }
+     ]
+    }
+   ],
+   "coverage": [
+    {
+     "claimId": "C01",
+     "cardIds": [
+      "k2"
+     ],
+     "quizIds": [
+      "q5"
+     ]
+    },
+    {
+     "claimId": "C02",
+     "cardIds": [
+      "k1"
+     ],
+     "quizIds": [
+      "q2"
+     ]
+    },
+    {
+     "claimId": "C03",
+     "cardIds": [
+      "k6"
+     ],
+     "quizIds": [
+      "q7"
+     ]
+    },
+    {
+     "claimId": "C04",
+     "cardIds": [
+      "k10"
+     ],
+     "quizIds": []
+    },
+    {
+     "claimId": "C05",
+     "cardIds": [
+      "k3"
+     ],
+     "quizIds": [
+      "q4"
+     ]
+    },
+    {
+     "claimId": "C06",
+     "cardIds": [
+      "k4"
+     ],
+     "quizIds": []
+    },
+    {
+     "claimId": "C07",
+     "cardIds": [],
+     "quizIds": [
+      "q1"
+     ]
+    },
+    {
+     "claimId": "C08",
+     "cardIds": [
+      "k5"
+     ],
+     "quizIds": [
+      "q3"
+     ]
+    },
+    {
+     "claimId": "C09",
+     "cardIds": [
+      "k7"
+     ],
+     "quizIds": []
+    },
+    {
+     "claimId": "C10",
+     "cardIds": [
+      "k8",
+      "k9"
+     ],
+     "quizIds": [
+      "q6"
+     ]
+    },
+    {
+     "claimId": "C11",
+     "cardIds": [],
+     "quizIds": [
+      "q8"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "note": "Precambrian history and cratons"
+    },
+    {
+     "sourceId": "langmuir-broecker-habitable",
+     "note": "Early Earth, oceans, and oxygenation synthesis"
+    },
+    {
+     "sourceId": "iugs-timescale",
+     "note": "Eon and era boundary ages"
+    }
+   ],
+   "datedFacts": [
+    {
+     "fact": "As of the 2024 International Chronostratigraphic Chart, the Cambrian base is dated at 538.8 million years ago.",
+     "asOf": "2024",
+     "sourceId": "iugs-timescale"
+    }
+   ]
+  },
+  {
+   "id": "E34",
+   "slug": "paleozoic-earth-continents-oceans-life",
+   "title": "Paleozoic Earth: continents, oceans, life interface",
+   "half": "earth",
+   "sectionId": "earth-d",
+   "sectionTitle": "Earth history",
+   "prereqs": [
+    "E08",
+    "E16"
+   ],
+   "accelerated": false,
+   "hours": 3,
+   "question": "How did continents assemble into Pangea while life moved from oceans onto land during the Paleozoic?",
+   "summary": "From about 539 to 252 million years ago, continents dispersed from Rodinia breakup, then assembled into Pangea. Marine life diversified in the Cambrian, plants and animals colonized land, forests drew down carbon dioxide, and the era ended with the largest known mass extinction.",
+   "entry": {
+    "invitation": "Trilobites first, then fish, then forests, then reptiles: the Paleozoic is when Earth acquired most of the cast of characters, and assembled its continents into one supercontinent.",
+    "whyItMatters": "Paleozoic rocks record the first complex ecosystems, coal formation, and supercontinent assembly, and their fossil succession built the geological timescale. Reading paleogeography from facies and fossils is a core geological skill.",
+    "shortAnswer": "The Paleozoic Era runs from the Cambrian boundary about 539 million years ago to the end-Permian extinction 252 million years ago. Continents inherited from Rodinia breakup, including Laurentia, Baltica, Siberia, and Gondwana, drifted through mostly southern-hemisphere positions. The Cambrian diversification produced animals with shells, eyes, and jointed limbs, recorded in exceptional deposits such as the Burgess Shale. Ordovician seas hosted rich shelly faunas, then glaciation and extinction near 445 million years ago. Silurian and Devonian time saw vascular plants, forests, tetrapods, and the first soils transforming land surfaces and weathering. Carboniferous coal forests buried vast carbon, drawing down atmospheric carbon dioxide and contributing to late Paleozoic glaciation over Gondwana. Collisions assembled Pangea by the Permian, creating the Appalachian, Variscan, and Ural orogens and a vast continental interior with arid climates. The era closed with Siberian Traps volcanism and the end-Permian mass extinction, losing most marine species. Paleogeographic maps combine paleomagnetism, facies, fossils, and orogenic belts, with longitude uncertainty decreasing toward the present.",
+    "canSay": [
+     "Pangea assembled by Paleozoic collisions recorded in Appalachian and Variscan orogens.",
+     "Land plants and forests changed weathering, soils, and atmospheric carbon dioxide.",
+     "Coal measures record Carboniferous tropical wetlands on equatorial continents."
+    ],
+    "shouldNotClaim": [
+     "That Cambrian diversification means complex animals appeared without Precambrian precursors.",
+     "That coal formed from compressed oil rather than buried plant matter in wetlands.",
+     "That Pangea existed throughout the Paleozoic; it assembled near its end."
+    ],
+    "whereThisLands": "The Paleozoic assembled a supercontinent and a terrestrial biosphere, then reset both with the largest extinction in the fossil record."
+   },
+   "claims": [
+    {
+     "id": "C01",
+     "claim": "The Paleozoic spans about 539 to 252 million years ago, Cambrian through Permian periods."
+    },
+    {
+     "id": "C02",
+     "claim": "Cambrian diversification produced shelly, eyed, jointed animals in marine ecosystems."
+    },
+    {
+     "id": "C03",
+     "claim": "Ordovician glaciation and extinction near 445 million years ago restructured marine faunas."
+    },
+    {
+     "id": "C04",
+     "claim": "Vascular plants, forests, and tetrapods colonized land during Silurian and Devonian time."
+    },
+    {
+     "id": "C05",
+     "claim": "Land plants enhanced weathering and soil formation, affecting carbon dioxide and climate."
+    },
+    {
+     "id": "C06",
+     "claim": "Carboniferous coal forests buried carbon and contributed to late Paleozoic glaciation."
+    },
+    {
+     "id": "C07",
+     "claim": "Collisions among Laurentia, Baltica, and Gondwana assembled Pangea by the Permian."
+    },
+    {
+     "id": "C08",
+     "claim": "Orogenic belts including Appalachians and Variscans record those collisions in deformed rocks."
+    },
+    {
+     "id": "C09",
+     "claim": "Permian continental interiors were arid, with evaporites and red beds widespread."
+    },
+    {
+     "id": "C10",
+     "claim": "Siberian Traps volcanism coincided with end-Permian mass extinction at 252 million years ago."
+    },
+    {
+     "id": "C11",
+     "claim": "Paleogeography combines paleomagnetism, facies, fossils, and orogens with stated uncertainty."
+    }
+   ],
+   "sections": [
+    {
+     "id": "mechanism",
+     "title": "Mechanism: drift, colonization, carbon burial",
+     "bullets": [
+      {
+       "text": "Rodinia breakup left continents dispersed, mostly at low to middle southern latitudes, surrounded by oceans such as Iapetus between Laurentia and Baltica. Subduction closed those oceans through the Paleozoic, accreting terranes and eventually colliding continents, a Wilson cycle from rifting to ocean closure to supercontinent assembly.",
+       "claimIds": [
+        "C07"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "marshak-earth-7e",
+         "locator": "topic: Pangea assembly and continental collision"
+        }
+       ]
+      },
+      {
+       "text": "Cambrian diversification combined ecological innovation, predation, biomineralization, and possibly rising oxygen to produce animals with hard parts that fossilize readily. The apparent suddenness partly reflects preservation: soft-bodied precursors and small shelly fossils precede the main radiation, and molecular clocks suggest deeper divergences.",
+       "claimIds": [
+        "C02"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "marshak-earth-7e",
+         "locator": "topic: Cambrian diversification"
+        }
+       ]
+      },
+      {
+       "text": "Land colonization required solving desiccation, support, and reproduction away from water. Vascular tissue, roots, leaves, seeds, and eventually tetrapod limbs and amniotic eggs evolved in sequence, each expanding habitable land area and altering sediment production, river behaviour, and weathering fluxes at continental scale.",
+       "claimIds": [
+        "C04"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "marshak-earth-7e",
+         "locator": "topic: colonization of land, plants and tetrapods"
+        }
+       ]
+      },
+      {
+       "text": "Forest expansion in the Devonian deepened soils and accelerated silicate weathering, drawing down carbon dioxide. Carbon burial in Carboniferous coal swamps removed further carbon, while the assembled Gondwana over the south pole allowed ice sheets to grow, coupling biology, tectonics, and climate in one feedback system.",
+       "claimIds": [
+        "C05"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "langmuir-broecker-habitable",
+         "locator": "topic: land plants, weathering and carbon dioxide"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "evidence",
+     "title": "Evidence: fossils, facies, orogens",
+     "bullets": [
+      {
+       "text": "Burgess Shale and Chengjiang deposits preserve soft-bodied Cambrian animals, showing arthropod, chordate, and other body plans early in the radiation. Their exceptional preservation requires rapid burial in low-oxygen settings, so absence elsewhere is not evidence those animals were absent from other seas.",
+       "claimIds": [
+        "C02"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "marshak-earth-7e",
+         "locator": "topic: Cambrian diversification"
+        }
+       ]
+      },
+      {
+       "text": "Ordovician limestone platforms with trilobites, brachiopods, and corals record warm shallow seas, abruptly interrupted by glacial deposits in North Africa and a two-pulse extinction near 445 million years ago. Sea-level fall from Gondwanan ice growth drained epicontinental seas and removed habitat, a mechanism linking climate to extinction.",
+       "claimIds": [
+        "C03"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "marshak-earth-7e",
+         "locator": "topic: Ordovician glaciation and extinction"
+        }
+       ]
+      },
+      {
+       "text": "Coal seams interbedded with sandstone and shale in Carboniferous cyclothems record tropical wetlands repeatedly flooded by sea-level oscillations from Gondwanan ice volume changes. Fossil lycopsid trees, root horizons, and spores identify the vegetation, and seam thickness measures peat accumulation against subsidence over thousands of years.",
+       "claimIds": [
+        "C06"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "langmuir-broecker-habitable",
+         "locator": "topic: Carboniferous coal burial and glaciation"
+        }
+       ]
+      },
+      {
+       "text": "Appalachian deformation, metamorphism, and foreland basin sedimentation record successive Taconic, Acadian, and Alleghanian collisions as terranes, Baltica, and Gondwana joined Laurentia; matching Variscan structures in Europe confirm the Pangea fit. By the Permian that vast assembled continent had arid interiors far from ocean moisture, where evaporites and red beds accumulated widely across low-latitude basins.",
+       "claimIds": [
+        "C08",
+        "C09"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "marshak-earth-7e",
+         "locator": "topic: Appalachian and Variscan orogens"
+        },
+        {
+         "sourceId": "marshak-earth-7e",
+         "locator": "topic: Permian arid interiors, evaporites and red beds"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "quantitative",
+     "title": "Quantitative: ages, rates, climate proxies",
+     "bullets": [
+      {
+       "text": "Period boundary ages are radiometrically calibrated: Cambrian base about 539, Ordovician 487, Devonian 420, Carboniferous 359, Permian 299, and end-Permian 252 million years (2024 chart values, rounded), with uncertainties generally below one million years for younger boundaries. Biostratigraphic zones subdivide intervals to fractions of a million years in favourable marine sections.",
+       "claimIds": [
+        "C01"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "iugs-timescale",
+         "locator": "topic: International Chronostratigraphic Chart, Paleozoic boundaries"
+        }
+       ]
+      },
+      {
+       "text": "Carbon dioxide proxies, including stomatal index and paleosol carbonates, suggest Devonian levels falling from several times present toward near-modern values by the Carboniferous, with wide error bars. The direction and rough magnitude are robust across proxies; exact values at a given million-year slice are not.",
+       "claimIds": [
+        "C05"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "langmuir-broecker-habitable",
+         "locator": "topic: land plants, weathering and carbon dioxide"
+        }
+       ]
+      },
+      {
+       "text": "Coal burial flux estimates from seam volumes imply carbon removal sufficient, over millions of years, to lower atmospheric carbon dioxide substantially if volcanic input stayed constant. Balancing burial against weathering and degassing in models reproduces late Paleozoic cooling, though parameter uncertainty allows a range of histories.",
+       "claimIds": [
+        "C06"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "langmuir-broecker-habitable",
+         "locator": "topic: Carboniferous coal burial and glaciation"
+        }
+       ]
+      },
+      {
+       "text": "Plate speeds in Paleozoic reconstructions, from paleomagnetic latitude changes, reach several centimetres per year, comparable to modern plates. Longitude remains the weak coordinate, so alternative reconstructions rotate continents around latitude constraints while honouring orogenic and facies evidence, and maps should show that uncertainty.",
+       "claimIds": [
+        "C11"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "marshak-earth-7e",
+         "locator": "topic: paleogeographic reconstruction and uncertainty"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "limits",
+     "title": "Limits and open questions",
+     "bullets": [
+      {
+       "text": "Causes of Cambrian diversification remain debated among oxygen, ecology, developmental genetics, and preservation. These are complementary rather than exclusive, and progress comes from quantifying each: oxygen proxies, fossil occurrence databases, and phylogenetic clocks with fossil calibrations stated.",
+       "claimIds": [
+        "C02"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "marshak-earth-7e",
+         "locator": "topic: Cambrian diversification"
+        }
+       ]
+      },
+      {
+       "text": "Devonian extinctions, including Kellwasser events near 372 million years ago, hit reef ecosystems repeatedly, possibly from anoxia linked to land-plant nutrient runoff. The plant-weathering hypothesis predicts timing and geochemical signals that are partly observed, but volcanic and impact contributions are still tested.",
+       "claimIds": [
+        "C05"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "langmuir-broecker-habitable",
+         "locator": "topic: land plants, weathering and carbon dioxide"
+        }
+       ]
+      },
+      {
+       "text": "End-Permian extinction magnitude, often quoted near 90 percent of marine species, is estimated from fossil occurrence data with sampling correction; the exact percentage depends on taxonomic level and dataset. The qualitative conclusion, largest Phanerozoic crisis with Siberian Traps forcing, is robust across methods.",
+       "claimIds": [
+        "C10"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "marshak-earth-7e",
+         "locator": "topic: Siberian Traps and end-Permian extinction"
+        }
+       ]
+      },
+      {
+       "text": "Paleogeographic maps for early Paleozoic time carry larger uncertainty than Mesozoic ones because ocean floor of that age is gone and paleomagnetic poles are fewer. Presenting one map without alternatives overstates knowledge; reputable reconstructions show confidence limits or competing fits for disputed terranes.",
+       "claimIds": [
+        "C11"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "marshak-earth-7e",
+         "locator": "topic: paleogeographic reconstruction and uncertainty"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "diagrams": [
+    {
+     "id": "d1",
+     "title": "Paleozoic paleogeography sequence",
+     "kind": "map",
+     "spec": "Three world maps in Mollweide projection with scale bar and north arrow: Cambrian 500 Ma continents dispersed southern hemisphere, Devonian 390 Ma Laurussia and Gondwana approaching, Permian 270 Ma Pangea assembled with Panthalassa ocean. Equator and latitude lines every 30 degrees, orogenic belts hatched.",
+     "caption": "Continents dispersed after Rodinia, then assembled into Pangea by the Permian.",
+     "alt": "Schematic map figure — Paleozoic paleogeography sequence: Continents dispersed after Rodinia, then assembled into Pangea by the Permian.",
+     "labels": {
+      "parts": [
+       "Cambrian: continents dispersed",
+       "Devonian: Laurussia and Gondwana approach",
+       "Permian: Pangea assembled, Panthalassa ocean"
+      ]
+     }
+    },
+    {
+     "id": "d2",
+     "title": "Carbon dioxide and glaciation through the Paleozoic",
+     "kind": "plot",
+     "spec": "Plot x axis age 539 to 250 Ma reversed, y axis carbon dioxide relative to present 0 to 20 times, schematic proxy band with error bars falling, not a data compilation, Devonian to Carboniferous, shaded glacial intervals Ordovician and late Paleozoic at bottom. Log or linear scale declared; use linear with broken axis note if needed.",
+     "caption": "Forest expansion and coal burial coincided with carbon dioxide drawdown and glaciation. Schematic figure with illustrative values, not a measured dataset.",
+     "alt": "Schematic plot figure — Carbon dioxide and glaciation through the Paleozoic: Forest expansion and coal burial coincided with carbon dioxide drawdown and glaciation.",
+     "labels": {
+      "x": "Age (Ma before present, reversed)",
+      "y": "Carbon dioxide relative to present",
+      "series": "Proxy band falling through Devonian–Carboniferous; glacial intervals shaded"
+     }
+    }
+   ],
+   "code": null,
+   "practice": {
+    "title": "Reading a Paleozoic section",
+    "prompt": "A section shows, bottom to top: Ordovician marine limestone with trilobites, Devonian red sandstone with fossil fish and plant roots, Carboniferous coal seams with lycopsid fossils, Permian evaporites. Interpret environment change through time and name the broad climate trend, citing two fossil or lithology clues.",
+    "checker": {
+     "type": "rubric"
+    },
+    "rubric": [
+     "Identifies marine to terrestrial transition upward.",
+     "Uses trilobite limestone and coal lycopsids as evidence.",
+     "Links coal burial and evaporites to carbon drawdown and aridity.",
+     "Notes superposition gives relative order, ages need correlation."
+    ],
+    "solution": "The succession records shallow marine seas, then land surfaces with plants and freshwater fish, then tropical coal wetlands, then arid evaporite basins. Trilobite limestone indicates marine deposition; lycopsid coal indicates Carboniferous wetlands burying carbon. Overall trend is emergence, forest expansion, carbon drawdown, and Permian continental aridity as Pangea assembled."
+   },
+   "cards": [
+    {
+     "id": "k1",
+     "front": "Paleozoic time span?",
+     "back": "About 539 to 252 million years ago, Cambrian through Permian periods.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "iugs-timescale",
+       "locator": "topic: International Chronostratigraphic Chart, Paleozoic boundaries"
+      }
+     ]
+    },
+    {
+     "id": "k2",
+     "front": "What closed to form the Appalachians?",
+     "back": "Iapetus and related oceans, in Taconic, Acadian, and Alleghanian collisions assembling Pangea.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "topic: Appalachian and Variscan orogens"
+      }
+     ]
+    },
+    {
+     "id": "k3",
+     "front": "Why did forests affect climate?",
+     "back": "Deep roots and soils accelerated weathering and carbon burial, drawing down carbon dioxide.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "topic: land plants, weathering and carbon dioxide"
+      }
+     ]
+    },
+    {
+     "id": "k4",
+     "front": "Carboniferous coal origin?",
+     "back": "Buried peat from tropical lycopsid wetlands, preserved by subsidence and flooding cycles.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "topic: Carboniferous coal burial and glaciation"
+      }
+     ]
+    },
+    {
+     "id": "k5",
+     "front": "Ordovician extinction mechanism?",
+     "back": "Gondwanan glaciation lowered sea level and drained shallow marine habitats near 445 Ma.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "topic: Ordovician glaciation and extinction"
+      }
+     ]
+    },
+    {
+     "id": "k6",
+     "front": "Burgess Shale significance?",
+     "back": "Exceptional soft-bodied preservation showing early animal body plans in the Cambrian.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "topic: Cambrian diversification"
+      }
+     ]
+    },
+    {
+     "id": "k7",
+     "front": "Pangea assembly completed by when?",
+     "back": "By the Permian, after Laurentia, Baltica, and Gondwana collisions.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "topic: Pangea assembly and continental collision"
+      }
+     ]
+    },
+    {
+     "id": "k8",
+     "front": "End-Permian extinction association?",
+     "back": "Siberian Traps large igneous province volcanism at 252 million years ago.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "topic: Siberian Traps and end-Permian extinction"
+      }
+     ]
+    },
+    {
+     "id": "k9",
+     "front": "Weak coordinate in paleogeography?",
+     "back": "Longitude, because paleomagnetic inclination constrains latitude directly.",
+     "claimIds": [
+      "C11"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "topic: paleogeographic reconstruction and uncertainty"
+      }
+     ]
+    },
+    {
+     "id": "k10",
+     "front": "How did life colonize land in the Paleozoic?",
+     "back": "Vascular plants, forests, and tetrapods spread through Silurian and Devonian time, building soils and weathering rock.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "topic: colonization of land, plants and tetrapods"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q1",
+     "question": "Pangea was assembled by which broad process during the Paleozoic?",
+     "options": [
+      "Continental collisions closing oceans between cratons",
+      "Impact ejecta cementing separate continental blocks",
+      "Glacial deposition welding continents together firmly at the equator",
+      "Seafloor spreading pushing continents into one mass in shallow seas"
+     ],
+     "answerIndex": 0,
+     "explanation": "Collisions recorded in orogens assembled Pangea.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "topic: Pangea assembly and continental collision"
+      }
+     ]
+    },
+    {
+     "id": "q2",
+     "question": "Carboniferous coal seams primarily record which depositional environment?",
+     "options": [
+      "Tropical wetlands accumulating peat from lycopsid forests",
+      "Glacial valleys accumulating unsorted till deposits at the equator",
+      "Deep ocean floors accumulating plankton remains in the interior",
+      "Desert dunes accumulating wind-blown sand grains in shallow seas"
+     ],
+     "answerIndex": 0,
+     "explanation": "Coal measures are wetland peat deposits.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "topic: Carboniferous coal burial and glaciation"
+      }
+     ]
+    },
+    {
+     "id": "q3",
+     "question": "Devonian forest expansion is linked to climate cooling mainly through what?",
+     "options": [
+      "Enhanced weathering and carbon burial drawing down CO2",
+      "Trees reflecting sunlight back to space",
+      "Roots stopping volcanic carbon dioxide emissions at the equator",
+      "Forests producing ice sheets directly on land"
+     ],
+     "answerIndex": 0,
+     "explanation": "Weathering and burial remove atmospheric carbon.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "topic: land plants, weathering and carbon dioxide"
+      }
+     ]
+    },
+    {
+     "id": "q4",
+     "question": "Permian evaporites and red beds across Pangea interiors indicate what climate?",
+     "options": [
+      "Humid tropical wetlands across the whole continent at the equator",
+      "Deep marine conditions across continental interiors",
+      "Polar ice sheets covering equatorial lowlands in shallow seas",
+      "Arid continental interiors far from ocean moisture"
+     ],
+     "answerIndex": 3,
+     "explanation": "A vast supercontinent interior, far from moisture sources, deposited evaporites and red beds.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "topic: Permian arid interiors, evaporites and red beds"
+      }
+     ]
+    },
+    {
+     "id": "q5",
+     "question": "The end-Permian extinction coincided with eruption of which province?",
+     "options": [
+      "Columbia River flood basalt province volcanism at the equator",
+      "Iceland hotspot ridge-centred volcanism",
+      "Siberian Traps large igneous province volcanism",
+      "Deccan Traps large igneous province volcanism in shallow seas"
+     ],
+     "answerIndex": 2,
+     "explanation": "Siberian Traps date to the boundary at 252 Ma.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "topic: Siberian Traps and end-Permian extinction"
+      }
+     ]
+    },
+    {
+     "id": "q6",
+     "question": "Cambrian diversification apparent suddenness partly reflects which bias?",
+     "options": [
+      "Rapid creation of continents during the Cambrian",
+      "Evolution of hard parts improving fossil preservation",
+      "Complete absence of Precambrian animal precursors",
+      "Oceans appearing for the first time then"
+     ],
+     "answerIndex": 1,
+     "explanation": "Biomineralization made animals far more fossilizable.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "topic: Cambrian diversification"
+      }
+     ]
+    },
+    {
+     "id": "q7",
+     "question": "Matching Appalachian and Variscan belts across the Atlantic support what conclusion?",
+     "options": [
+      "Mountain belts form independently with identical trends",
+      "Continents have never moved relative to each other",
+      "The Atlantic Ocean existed throughout Paleozoic time",
+      "North America and Europe were once joined in Pangea in the Paleozoic"
+     ],
+     "answerIndex": 3,
+     "explanation": "Truncated belts align in Pangea reconstructions.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "topic: Appalachian and Variscan orogens"
+      }
+     ]
+    },
+    {
+     "id": "q8",
+     "question": "Ordovician glacial deposits in North Africa indicate Gondwana then lay where?",
+     "options": [
+      "Entirely submerged beneath deep ocean water",
+      "Over or near the south pole at that time",
+      "At the north pole beneath Arctic ocean water",
+      "On the equator with tropical reef seas"
+     ],
+     "answerIndex": 1,
+     "explanation": "Polar position allowed ice-sheet growth.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "topic: Ordovician glaciation and extinction"
+      }
+     ]
+    }
+   ],
+   "coverage": [
+    {
+     "claimId": "C01",
+     "cardIds": [
+      "k1"
+     ],
+     "quizIds": []
+    },
+    {
+     "claimId": "C02",
+     "cardIds": [
+      "k6"
+     ],
+     "quizIds": [
+      "q6"
+     ]
+    },
+    {
+     "claimId": "C03",
+     "cardIds": [
+      "k5"
+     ],
+     "quizIds": [
+      "q8"
+     ]
+    },
+    {
+     "claimId": "C04",
+     "cardIds": [
+      "k10"
+     ],
+     "quizIds": []
+    },
+    {
+     "claimId": "C05",
+     "cardIds": [
+      "k3"
+     ],
+     "quizIds": [
+      "q3"
+     ]
+    },
+    {
+     "claimId": "C06",
+     "cardIds": [
+      "k4"
+     ],
+     "quizIds": [
+      "q2"
+     ]
+    },
+    {
+     "claimId": "C07",
+     "cardIds": [
+      "k7"
+     ],
+     "quizIds": [
+      "q1"
+     ]
+    },
+    {
+     "claimId": "C08",
+     "cardIds": [
+      "k2"
+     ],
+     "quizIds": [
+      "q7"
+     ]
+    },
+    {
+     "claimId": "C09",
+     "cardIds": [],
+     "quizIds": [
+      "q4"
+     ]
+    },
+    {
+     "claimId": "C10",
+     "cardIds": [
+      "k8"
+     ],
+     "quizIds": [
+      "q5"
+     ]
+    },
+    {
+     "claimId": "C11",
+     "cardIds": [
+      "k9"
+     ],
+     "quizIds": []
+    }
+   ],
+   "sources": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "note": "Paleozoic history, Pangea assembly, life colonization"
+    },
+    {
+     "sourceId": "langmuir-broecker-habitable",
+     "note": "Life, carbon cycle, and Earth history synthesis"
+    },
+    {
+     "sourceId": "iugs-timescale",
+     "note": "Period boundary ages for the Paleozoic"
+    }
+   ],
+   "datedFacts": [
+    {
+     "fact": "As of the 2024 International Chronostratigraphic Chart, the Paleozoic spans 538.8 to 251.9 million years ago.",
+     "asOf": "2024",
+     "sourceId": "iugs-timescale"
+    }
+   ],
+   "codeNaReason": "Identification and map-interpretation unit: practice is paleogeographic and facies interpretation from given descriptions, where computation is not the method."
+  },
+  {
+   "id": "E35",
+   "slug": "mesozoic-earth-breakup-warm-oceans-life",
+   "title": "Mesozoic Earth: breakup, warm oceans, life interface",
+   "half": "earth",
+   "sectionId": "earth-d",
+   "sectionTitle": "Earth history",
+   "prereqs": [
+    "E08",
+    "E27"
+   ],
+   "accelerated": false,
+   "hours": 3,
+   "question": "How did Pangea break apart into modern continents in a warm world without polar ice caps?",
+   "summary": "From 252 to 66 million years ago, Pangea rifted into Laurasia and Gondwana and then toward modern continents. Warm greenhouse climate, high sea level, chalk seas, and dinosaur-dominated terrestrial ecosystems ended with the Chicxulub impact extinction.",
+   "entry": {
+    "invitation": "One supercontinent, no ice caps, seas flooding continental interiors, and dinosaurs on land: the Mesozoic world was recognizably Earth, arranged very differently.",
+    "whyItMatters": "Mesozoic breakup created the Atlantic and Indian oceans, passive margins, and much of the hydrocarbon record. Its greenhouse climate is a natural experiment in high carbon dioxide, and its ending impact is the best-documented mass extinction mechanism.",
+    "shortAnswer": "The Mesozoic Era spans Triassic, Jurassic, and Cretaceous periods, 252 to 66 million years ago. Pangea began rifting in the Triassic, opening the Central Atlantic in the Jurassic and progressively fragmenting Gondwana into South America, Africa, Antarctica, Australia, and India, which raced northward. Fast seafloor spreading and abundant volcanism maintained high atmospheric carbon dioxide, warm poles, and little or no permanent polar ice. Sea level stood perhaps 100 to 200 metres above present in the Cretaceous, flooding continental interiors with shallow seas that deposited chalk and limestone. Marine reptiles, ammonites, and later flowering plants diversified; dinosaurs dominated terrestrial ecosystems while mammals remained mostly small. Oceanic anoxic events buried organic carbon in black shales during warm, stratified oceans. The Cretaceous-Paleogene boundary at 66 million years ago is marked globally by an iridium-rich clay, shocked quartz, and the Chicxulub crater in Yucatan, recording an asteroid impact that caused mass extinction including non-avian dinosaurs. Magnetic stripes and fracture zones let Mesozoic plate motions be reconstructed quantitatively, unlike earlier eras.",
+    "canSay": [
+     "Atlantic opening is recorded by magnetic stripes and matching passive margins.",
+     "Cretaceous sea level was high, flooding continents with chalk-depositing seas.",
+     "The end-Cretaceous extinction is tied to the Chicxulub impact by global boundary evidence."
+    ],
+    "shouldNotClaim": [
+     "That dinosaurs were killed by gradual climate change alone, ignoring impact evidence.",
+     "That Mesozoic warmth means uniform climate; seasonality and arid belts existed.",
+     "That India was always attached to Asia; it rafted north from Gondwana."
+    ],
+    "whereThisLands": "Breakup of Pangea in a greenhouse world set modern geography in motion, and an impact ended the era in a geological instant."
+   },
+   "claims": [
+    {
+     "id": "C01",
+     "claim": "The Mesozoic spans 252 to 66 million years ago: Triassic, Jurassic, Cretaceous."
+    },
+    {
+     "id": "C02",
+     "claim": "Pangea rifted progressively, opening Atlantic and Indian oceans and fragmenting Gondwana."
+    },
+    {
+     "id": "C03",
+     "claim": "India separated from Gondwana and moved rapidly north toward Asia."
+    },
+    {
+     "id": "C04",
+     "claim": "Greenhouse climate with high carbon dioxide kept poles warm and largely ice-free."
+    },
+    {
+     "id": "C05",
+     "claim": "Cretaceous sea level stood 100 to 200 metres above present, flooding continental interiors."
+    },
+    {
+     "id": "C06",
+     "claim": "Chalk and limestone deposition characterized warm shallow epicontinental seas."
+    },
+    {
+     "id": "C07",
+     "claim": "Oceanic anoxic events buried organic carbon as black shales in stratified oceans."
+    },
+    {
+     "id": "C08",
+     "claim": "Dinosaurs dominated terrestrial ecosystems; mammals and birds diversified within them."
+    },
+    {
+     "id": "C09",
+     "claim": "Flowering plants diversified in the Cretaceous, transforming terrestrial ecosystems."
+    },
+    {
+     "id": "C10",
+     "claim": "Chicxulub impact at 66 million years ago caused Cretaceous-Paleogene mass extinction."
+    },
+    {
+     "id": "C11",
+     "claim": "Magnetic stripes enable quantitative Mesozoic plate reconstructions."
+    }
+   ],
+   "sections": [
+    {
+     "id": "mechanism",
+     "title": "Mechanism: breakup and greenhouse climate",
+     "bullets": [
+      {
+       "text": "The Mesozoic Era spans about 252 to 66 million years ago and comprises the Triassic, Jurassic, and Cretaceous periods. During it, Pangea rifted along older sutures and new weaknesses: Triassic rift basins formed along the future Atlantic, Jurassic spreading opened the Central Atlantic, and Cretaceous South Atlantic opening separated South America from Africa, unzipping south to north.",
+       "claimIds": [
+        "C02",
+        "C01"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "kearey-global-tectonics-3e",
+         "locator": "topic: Pangea breakup and ocean opening"
+        },
+        {
+         "sourceId": "iugs-timescale",
+         "locator": "topic: International Chronostratigraphic Chart, Mesozoic boundaries"
+        }
+       ]
+      },
+      {
+       "text": "Gondwana fragmentation sent India northward at rates up to about 15 to 20 centimetres per year in the Late Cretaceous, among the fastest plate motions known, before collision with Asia slowed it. Paleomagnetic latitudes and Indian Ocean magnetic stripes track this flight quantitatively.",
+       "claimIds": [
+        "C03"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "kearey-global-tectonics-3e",
+         "locator": "topic: India northward flight and plate reconstructions"
+        }
+       ]
+      },
+      {
+       "text": "High carbon dioxide from volcanism, including large igneous provinces and fast spreading ridges, plus reduced weathering feedback in a warm world, maintained greenhouse conditions. Polar forests in Antarctica and Alaska, and absence of glacial deposits, indicate winters well above freezing at high latitudes for much of the era.",
+       "claimIds": [
+        "C04"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "langmuir-broecker-habitable",
+         "locator": "topic: Mesozoic greenhouse climate and carbon dioxide"
+        }
+       ]
+      },
+      {
+       "text": "Warm oceans stratified more readily, and nutrient input plus sluggish circulation produced oceanic anoxic events, notably near 120 and 94 million years ago, when organic-rich black shales accumulated across ocean basins. These events buried carbon, drawing down carbon dioxide in a negative feedback on warming.",
+       "claimIds": [
+        "C07"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "langmuir-broecker-habitable",
+         "locator": "topic: oceanic anoxic events and black shales"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "evidence",
+     "title": "Evidence: stripes, chalk, boundary clay",
+     "bullets": [
+      {
+       "text": "Magnetic anomaly stripes in the Atlantic match symmetrically and date ocean floor back to Jurassic time, while fracture zones record spreading direction changes. Rotating continents back along these constraints closes the Atlantic with remarkable fit of margins, geology, and fossil provinces such as Glossopteris flora.",
+       "claimIds": [
+        "C11"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "kearey-global-tectonics-3e",
+         "locator": "topic: magnetic stripes and plate reconstructions"
+        }
+       ]
+      },
+      {
+       "text": "Cretaceous chalk cliffs of England and France, composed of coccolithophore plates, record warm, clear, shallow seas over flooded continents. The Western Interior Seaway split North America, depositing marine shale and limestone from Gulf of Mexico to Arctic, with mosasaurs and ammonites as characteristic fauna.",
+       "claimIds": [
+        "C06"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "marshak-earth-7e",
+         "locator": "topic: chalk seas and epicontinental deposits"
+        }
+       ]
+      },
+      {
+       "text": "Black shale carbon isotope excursions fingerprint oceanic anoxic events globally, correlating sections between oceans. Their coincidence with large igneous province volcanism, such as Ontong Java, supports volcanic forcing of warming, nutrient supply, and deoxygenation, though exact causal chains per event are still refined.",
+       "claimIds": [
+        "C07"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "langmuir-broecker-habitable",
+         "locator": "topic: oceanic anoxic events and black shales"
+        }
+       ]
+      },
+      {
+       "text": "The boundary clay worldwide contains iridium enrichment orders of magnitude above crustal background, shocked quartz, and spherules, with a crater about 180 kilometres wide buried under Yucatan dated to 66 million years ago. Tsunami deposits and abrupt fossil turnover complete a consilience no gradual mechanism matches.",
+       "claimIds": [
+        "C10"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "marshak-earth-7e",
+         "locator": "topic: Chicxulub impact and end-Cretaceous extinction"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "quantitative",
+     "title": "Quantitative: spreading rates and sea level",
+     "bullets": [
+      {
+       "text": "Atlantic half-spreading rates averaged roughly 1 to 2 centimetres per year over 180 million years to open an ocean thousands of kilometres wide, while Indian plate motion peaked far faster. Rate changes recorded in stripe spacing date plate reorganizations and collisions with million-year precision in good records.",
+       "claimIds": [
+        "C11"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "kearey-global-tectonics-3e",
+         "locator": "topic: magnetic stripes and plate reconstructions"
+        }
+       ]
+      },
+      {
+       "text": "Sea-level estimates from flooded continental area and margin stratigraphy put Cretaceous highstand 100 to 200 metres above present, with uncertainty from dynamic topography and isostatic corrections. Thermal expansion and ice absence explain only part; younger, shallower ocean basins from fast spreading displaced water onto continents.",
+       "claimIds": [
+        "C05"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "marshak-earth-7e",
+         "locator": "topic: Cretaceous sea level and flooded continents"
+        }
+       ]
+      },
+      {
+       "text": "Carbon dioxide proxies, including stomatal index, paleosols, and boron isotopes, suggest Mesozoic levels commonly 1000 to 2000 parts per million, several times present, with wide scatter. Temperature proxies from oxygen isotopes and TEX86 indicate tropical seas perhaps 30 degrees Celsius or more, warmer than modern tropics.",
+       "claimIds": [
+        "C04"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "langmuir-broecker-habitable",
+         "locator": "topic: Mesozoic greenhouse climate and carbon dioxide"
+        }
+       ]
+      },
+      {
+       "text": "Large igneous province volumes, such as Ontong Java at tens of millions of cubic kilometres, imply volatile release rates that models translate into warming of several degrees. Eruption tempo from dating determines climate impact more than total volume, and dating precision limits forcing estimates for older provinces.",
+       "claimIds": [
+        "C04"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "langmuir-broecker-habitable",
+         "locator": "topic: Mesozoic greenhouse climate and carbon dioxide"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "limits",
+     "title": "Limits and open questions",
+     "bullets": [
+      {
+       "text": "Whether Deccan Traps volcanism, erupting across the boundary interval, preconditioned ecosystems or compounded impact effects is actively researched. The impact's role as primary extinction trigger is supported by global synchroneity; Deccan contribution magnitude and timing relative to boundary remain quantified with uncertainty.",
+       "claimIds": [
+        "C10"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "marshak-earth-7e",
+         "locator": "topic: Chicxulub impact and end-Cretaceous extinction"
+        }
+       ]
+      },
+      {
+       "text": "Oceanic anoxic event mechanisms combine warming, stratification, nutrient runoff, and circulation change in proportions varying by event. Treating all black shales as one mechanism repeated ignores regional differences in basin restriction and productivity that sediment geochemistry can distinguish.",
+       "claimIds": [
+        "C07"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "langmuir-broecker-habitable",
+         "locator": "topic: oceanic anoxic events and black shales"
+        }
+       ]
+      },
+      {
+       "text": "Flowering plants diversified through the Cretaceous, transforming terrestrial ecosystems, food webs, and interactions with pollinating insects long before the era ended. Dinosaur extinction selectivity at that boundary, why birds survived while other dinosaurs did not, involved size, diet, habitat, and reproduction; freshwater and detritus-based food webs buffered some groups, but no single trait fits all clades.",
+       "claimIds": [
+        "C08",
+        "C09"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "marshak-earth-7e",
+         "locator": "topic: dinosaurs, mammals and Mesozoic ecosystems"
+        },
+        {
+         "sourceId": "marshak-earth-7e",
+         "locator": "topic: Cretaceous flowering plant diversification"
+        }
+       ]
+      },
+      {
+       "text": "Mesozoic climate models struggle to match proxy warmth at poles without high carbon dioxide or changed cloud and vegetation feedbacks, the equable climate problem. Model-proxy disagreement identifies missing processes rather than invalidating either alone, and both carry stated uncertainty.",
+       "claimIds": [
+        "C04"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "langmuir-broecker-habitable",
+         "locator": "topic: Mesozoic greenhouse climate and carbon dioxide"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "diagrams": [
+    {
+     "id": "d1",
+     "title": "Pangea breakup sequence",
+     "kind": "map",
+     "spec": "Three world maps Mollweide projection, scale bar, north arrow: Triassic 220 Ma Pangea intact, Jurassic 170 Ma Central Atlantic opening, Cretaceous 90 Ma South Atlantic open and India rafting north, continents labelled, spreading ridges marked. Latitude lines every 30 degrees.",
+     "caption": "Pangea fragmented progressively into the modern continental arrangement.",
+     "alt": "Schematic map figure — Pangea breakup sequence: Pangea fragmented progressively into the modern continental arrangement.",
+     "labels": {
+      "parts": [
+       "Triassic: Pangea intact",
+       "Jurassic: Central Atlantic opening",
+       "Cretaceous: South Atlantic open, India rafting north"
+      ]
+     }
+    },
+    {
+     "id": "d2",
+     "title": "Sea level and carbon dioxide through the Mesozoic",
+     "kind": "plot",
+     "spec": "Plot x axis age 250 to 66 Ma reversed, left y axis sea level relative present 0 to 250 m schematic curve rising to Cretaceous highstand, not a data compilation,, right y axis carbon dioxide 0 to 2500 ppm proxy band shaded with uncertainty, oceanic anoxic events marked at 120 and 94 Ma.",
+     "caption": "Warm greenhouse conditions and high sea level characterized much of the Mesozoic. Schematic figure with illustrative values, not a measured dataset.",
+     "alt": "Schematic plot figure — Sea level and carbon dioxide through the Mesozoic: Warm greenhouse conditions and high sea level characterized much of the Mesozoic.",
+     "labels": {
+      "x": "Age (Ma before present, reversed)",
+      "y": "Sea level relative to present (m) and CO₂ (ppm)",
+      "series": "Cretaceous sea-level highstand; oceanic anoxic events marked"
+     }
+    }
+   ],
+   "code": null,
+   "practice": {
+    "title": "Reconstructing breakup from evidence",
+    "prompt": "Evidence set: matching Glossopteris fossils in South America and Africa, magnetic stripes symmetric about the Mid-Atlantic Ridge, Cretaceous chalk in England, iridium clay at 66 Ma. For each, state what it shows about Mesozoic Earth and one limitation.",
+    "checker": {
+     "type": "rubric"
+    },
+    "rubric": [
+     "Links Glossopteris to former Gondwana connection.",
+     "Links stripes to seafloor spreading and Atlantic opening rates.",
+     "Links chalk to warm flooded continental seas and high sea level.",
+     "Links iridium clay to impact extinction, noting crater evidence completes case."
+    ],
+    "solution": "Glossopteris provinces show South America and Africa were joined in Gondwana, though fossils alone do not give exact fit. Symmetric magnetic stripes date Atlantic spreading quantitatively, limited to preserved ocean floor. English chalk records warm shallow seas flooding continents at high sea level, with exact elevation uncertain. Iridium clay marks the Chicxulub impact horizon; crater, shocked quartz, and fossil turnover together establish extinction mechanism."
+   },
+   "cards": [
+    {
+     "id": "k1",
+     "front": "Mesozoic time span and periods?",
+     "back": "252 to 66 million years ago: Triassic, Jurassic, and Cretaceous periods.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "iugs-timescale",
+       "locator": "topic: International Chronostratigraphic Chart, Mesozoic boundaries"
+      }
+     ]
+    },
+    {
+     "id": "k2",
+     "front": "How did the Atlantic open?",
+     "back": "Pangea rifting then seafloor spreading, Central Atlantic Jurassic, South Atlantic Cretaceous.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "kearey-global-tectonics-3e",
+       "locator": "topic: Pangea breakup and ocean opening"
+      }
+     ]
+    },
+    {
+     "id": "k3",
+     "front": "India's Mesozoic journey?",
+     "back": "Separated from Gondwana and rafted rapidly north toward Asia, up to about 20 cm per year.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "kearey-global-tectonics-3e",
+       "locator": "topic: India northward flight and plate reconstructions"
+      }
+     ]
+    },
+    {
+     "id": "k4",
+     "front": "Cretaceous sea level?",
+     "back": "About 100 to 200 metres above present, flooding continental interiors.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "topic: Cretaceous sea level and flooded continents"
+      }
+     ]
+    },
+    {
+     "id": "k5",
+     "front": "What are oceanic anoxic events?",
+     "back": "Intervals of widespread ocean deoxygenation burying organic carbon as black shale.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "topic: oceanic anoxic events and black shales"
+      }
+     ]
+    },
+    {
+     "id": "k6",
+     "front": "Chalk composition and meaning?",
+     "back": "Coccolithophore plates from warm shallow seas over flooded continents.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "topic: chalk seas and epicontinental deposits"
+      }
+     ]
+    },
+    {
+     "id": "k7",
+     "front": "Chicxulub evidence?",
+     "back": "180 km Yucatan crater, global iridium clay, shocked quartz, spherules, abrupt extinction at 66 Ma.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "topic: Chicxulub impact and end-Cretaceous extinction"
+      }
+     ]
+    },
+    {
+     "id": "k8",
+     "front": "Which animals dominated Mesozoic land ecosystems?",
+     "back": "Dinosaurs dominated terrestrial ecosystems, while mammals remained mostly small and birds diversified within dinosaur lineages.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "topic: dinosaurs, mammals and Mesozoic ecosystems"
+      }
+     ]
+    },
+    {
+     "id": "k9",
+     "front": "Mesozoic carbon dioxide levels?",
+     "back": "Commonly estimated 1000 to 2000 ppm, several times present, with wide proxy scatter.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "topic: Mesozoic greenhouse climate and carbon dioxide"
+      }
+     ]
+    },
+    {
+     "id": "k10",
+     "front": "When did flowering plants diversify?",
+     "back": "In the Cretaceous, transforming terrestrial ecosystems and food webs alongside pollinating insects.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "topic: Cretaceous flowering plant diversification"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q1",
+     "question": "Magnetic stripes symmetric about the Mid-Atlantic Ridge directly record what process?",
+     "options": [
+      "Glacial erosion carving the Atlantic Ocean floor in shallow seas",
+      "Seafloor spreading opening the Atlantic Ocean basin",
+      "Impact cratering across the Atlantic Ocean floor across the ocean",
+      "Subduction closing the Atlantic Ocean basin slowly in the Mesozoic"
+     ],
+     "answerIndex": 1,
+     "explanation": "Stripes date spreading and ocean opening.",
+     "claimIds": [
+      "C11"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "kearey-global-tectonics-3e",
+       "locator": "topic: magnetic stripes and plate reconstructions"
+      }
+     ]
+    },
+    {
+     "id": "q2",
+     "question": "Cretaceous chalk in England indicates deposition in which environment?",
+     "options": [
+      "Glacial lake dammed by continental ice sheets",
+      "Warm shallow sea flooding the continental interior",
+      "Deep ocean trench beside a subduction zone",
+      "Arid desert basin with evaporite mineral beds in the Mesozoic"
+     ],
+     "answerIndex": 1,
+     "explanation": "Coccolith chalk accumulates in warm epicontinental seas.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "topic: chalk seas and epicontinental deposits"
+      }
+     ]
+    },
+    {
+     "id": "q3",
+     "question": "India's rapid northward motion is tracked most quantitatively by which data?",
+     "options": [
+      "Written records from Mesozoic coastal settlements across the ocean",
+      "Tree rings preserved in Cretaceous forest deposits in shallow seas",
+      "Indian Ocean magnetic stripes and paleomagnetic latitudes",
+      "Modern GPS measurements extrapolated without correction in the Mesozoic"
+     ],
+     "answerIndex": 2,
+     "explanation": "Stripes and paleolatitudes reconstruct the flight.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "kearey-global-tectonics-3e",
+       "locator": "topic: India northward flight and plate reconstructions"
+      }
+     ]
+    },
+    {
+     "id": "q4",
+     "question": "Oceanic anoxic events are recognized in sections by which characteristic deposit?",
+     "options": [
+      "Evaporite beds of gypsum and rock salt",
+      "Tillite with striated clasts from ice sheets in shallow seas",
+      "Red sandstone with desert dune cross-bedding in the Mesozoic",
+      "Organic-rich black shale with carbon isotope excursion"
+     ],
+     "answerIndex": 3,
+     "explanation": "Black shales record deoxygenated carbon burial.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "topic: oceanic anoxic events and black shales"
+      }
+     ]
+    },
+    {
+     "id": "q5",
+     "question": "Global iridium enrichment at 66 Ma is attributed to what source?",
+     "options": [
+      "Glacial grinding of iridium-rich bedrock areas",
+      "Volcanic ash from a single continental eruption",
+      "Asteroid impact delivering extraterrestrial material worldwide",
+      "Ocean currents concentrating iridium from seawater"
+     ],
+     "answerIndex": 2,
+     "explanation": "Iridium anomaly plus crater identify impact.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "topic: Chicxulub impact and end-Cretaceous extinction"
+      }
+     ]
+    },
+    {
+     "id": "q6",
+     "question": "High Cretaceous sea level was caused partly by ocean basins being what?",
+     "options": [
+      "Filled entirely with sediment from continents",
+      "Frozen at poles storing water as ice sheets",
+      "Deeper and larger from slow seafloor spreading",
+      "Younger and shallower from fast seafloor spreading"
+     ],
+     "answerIndex": 3,
+     "explanation": "Young shallow basins displace water onto continents.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "topic: Cretaceous sea level and flooded continents"
+      }
+     ]
+    },
+    {
+     "id": "q7",
+     "question": "Polar forests in Mesozoic Antarctica indicate high-latitude climate that was what?",
+     "options": [
+      "Warm enough for trees, largely ice-free poles",
+      "Identical to modern Antarctic desert conditions",
+      "Tropical with coral reefs at the south pole",
+      "Colder than present with permanent ice caps"
+     ],
+     "answerIndex": 0,
+     "explanation": "Fossil forests require above-freezing growing seasons.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "topic: Mesozoic greenhouse climate and carbon dioxide"
+      }
+     ]
+    },
+    {
+     "id": "q8",
+     "question": "Deccan Traps research at the boundary mainly debates which question?",
+     "options": [
+      "How much volcanism compounded impact extinction effects",
+      "Whether India was part of Gondwana originally in shallow seas",
+      "Whether basalt can erupt on continental crust",
+      "Whether dinosaurs existed before the boundary time in the Mesozoic"
+     ],
+     "answerIndex": 0,
+     "explanation": "Impact primacy is supported; volcanic contribution is quantified.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "topic: Chicxulub impact and end-Cretaceous extinction"
+      }
+     ]
+    }
+   ],
+   "coverage": [
+    {
+     "claimId": "C01",
+     "cardIds": [
+      "k1"
+     ],
+     "quizIds": []
+    },
+    {
+     "claimId": "C02",
+     "cardIds": [
+      "k2"
+     ],
+     "quizIds": []
+    },
+    {
+     "claimId": "C03",
+     "cardIds": [
+      "k3"
+     ],
+     "quizIds": [
+      "q3"
+     ]
+    },
+    {
+     "claimId": "C04",
+     "cardIds": [
+      "k9"
+     ],
+     "quizIds": [
+      "q7"
+     ]
+    },
+    {
+     "claimId": "C05",
+     "cardIds": [
+      "k4"
+     ],
+     "quizIds": [
+      "q6"
+     ]
+    },
+    {
+     "claimId": "C06",
+     "cardIds": [
+      "k6"
+     ],
+     "quizIds": [
+      "q2"
+     ]
+    },
+    {
+     "claimId": "C07",
+     "cardIds": [
+      "k5"
+     ],
+     "quizIds": [
+      "q4"
+     ]
+    },
+    {
+     "claimId": "C08",
+     "cardIds": [
+      "k8"
+     ],
+     "quizIds": []
+    },
+    {
+     "claimId": "C09",
+     "cardIds": [
+      "k10"
+     ],
+     "quizIds": []
+    },
+    {
+     "claimId": "C10",
+     "cardIds": [
+      "k7"
+     ],
+     "quizIds": [
+      "q5",
+      "q8"
+     ]
+    },
+    {
+     "claimId": "C11",
+     "cardIds": [],
+     "quizIds": [
+      "q1"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "sourceId": "kearey-global-tectonics-3e",
+     "note": "Atlantic opening and plate reconstructions"
+    },
+    {
+     "sourceId": "langmuir-broecker-habitable",
+     "note": "Early Earth, oxygenation and carbon-cycle synthesis"
+    },
+    {
+     "sourceId": "marshak-earth-7e",
+     "note": "Mesozoic breakup, greenhouse climate, extinction"
+    },
+    {
+     "sourceId": "iugs-timescale",
+     "note": "Mesozoic period boundary ages"
+    }
+   ],
+   "datedFacts": [
+    {
+     "fact": "As of the 2024 International Chronostratigraphic Chart, the Cretaceous-Paleogene boundary is dated at 66.0 million years ago.",
+     "asOf": "2024",
+     "sourceId": "iugs-timescale"
+    }
+   ],
+   "codeNaReason": "Identification and map-interpretation unit: practice is reconstruction and facies interpretation from given descriptions, where computation is not the method."
+  },
+  {
+   "id": "E36",
+   "slug": "cenozoic-earth-cooling-gateways-icehouse-onset",
+   "title": "Cenozoic Earth: cooling, gateways, icehouse onset",
+   "half": "earth",
+   "sectionId": "earth-d",
+   "sectionTitle": "Earth history",
+   "prereqs": [
+    "E08",
+    "E26"
+   ],
+   "accelerated": false,
+   "hours": 3,
+   "question": "How did Earth cool from a warm greenhouse world into the present icehouse with polar ice caps?",
+   "summary": "From 66 million years ago to present, collisions raised Tibet and the Andes, ocean gateways opened and closed, carbon dioxide fell, Antarctica glaciated near 34 million years ago, and Northern Hemisphere ice sheets grew in the last few million years.",
+   "entry": {
+    "invitation": "Sixty-six million years ago there were palm trees near the poles. Today there are ice caps. The Cenozoic is the long cooling between those worlds.",
+    "whyItMatters": "Cenozoic cooling created modern ocean circulation, monsoons, grasslands, and ice ages, and its carbon dioxide-temperature relationship calibrates climate sensitivity. Gateway and uplift mechanisms are testable with isotope and sediment records.",
+    "shortAnswer": "The Cenozoic Era, 66 million years ago to present, began warm: Paleocene-Eocene Thermal Maximum near 56 million years ago saw rapid carbon release and warming of 5 to 8 degrees. Long-term cooling followed as carbon dioxide declined, driven in part by silicate weathering enhanced by Himalayan and Andean uplift after India-Asia and Andean collisions, and by changing ocean gateways. Opening of Drake Passage and Tasman gateway isolated Antarctica with a circumpolar current, and near 34 million years ago, at the Eocene-Oligocene transition, Antarctic ice sheets grew rapidly as carbon dioxide crossed a threshold near 750 parts per million in model estimates. Miocene warmth interrupted cooling, then late Miocene expansion of grasslands and C4 plants recorded drying and low carbon dioxide. Closure of the Panama gateway near 3 million years ago reorganized Atlantic circulation and moisture transport, and Northern Hemisphere ice sheets grew from about 2.7 million years ago, intensifying into Pleistocene glacial cycles. Benthic foraminiferal oxygen isotopes provide the continuous record of deep-ocean temperature and ice volume against which mechanisms are tested.",
+    "canSay": [
+     "Antarctic glaciation began near 34 million years ago at the Eocene-Oligocene transition.",
+     "Carbon dioxide decline, uplift weathering, and gateway changes together drove cooling.",
+     "Northern Hemisphere ice sheets are young, growing mainly in the last 2.7 million years."
+    ],
+    "shouldNotClaim": [
+     "That cooling was smooth and monotonic; warm intervals punctuated it.",
+     "That one gateway opening alone caused Antarctic glaciation, ignoring carbon dioxide threshold.",
+     "That the Paleocene-Eocene Thermal Maximum is an exact analogue for present change in rate and cause."
+    ],
+    "whereThisLands": "The Cenozoic turned a greenhouse planet into an icehouse through carbon, tectonics, and ocean circulation acting together over tens of millions of years."
+   },
+   "claims": [
+    {
+     "id": "C01",
+     "claim": "The Cenozoic spans 66 million years ago to present, Paleogene, Neogene, Quaternary."
+    },
+    {
+     "id": "C02",
+     "claim": "Paleocene-Eocene Thermal Maximum near 56 Ma warmed Earth 5 to 8 degrees rapidly."
+    },
+    {
+     "id": "C03",
+     "claim": "Long-term carbon dioxide decline drove Cenozoic cooling from greenhouse to icehouse."
+    },
+    {
+     "id": "C04",
+     "claim": "India-Asia collision and Himalayan uplift enhanced weathering and monsoon systems."
+    },
+    {
+     "id": "C05",
+     "claim": "Drake Passage and Tasman gateway opening isolated Antarctica oceanographically."
+    },
+    {
+     "id": "C06",
+     "claim": "Antarctic ice sheets grew rapidly near 34 Ma at the Eocene-Oligocene transition."
+    },
+    {
+     "id": "C07",
+     "claim": "Miocene warmth and later grassland expansion record climate and vegetation shifts."
+    },
+    {
+     "id": "C08",
+     "claim": "Panama gateway closure near 3 Ma reorganized Atlantic circulation and moisture transport."
+    },
+    {
+     "id": "C09",
+     "claim": "Northern Hemisphere glaciation intensified from about 2.7 Ma into Pleistocene cycles."
+    },
+    {
+     "id": "C10",
+     "claim": "Benthic oxygen isotopes record combined deep temperature and global ice volume."
+    },
+    {
+     "id": "C11",
+     "claim": "Carbon dioxide thresholds for glaciation are model estimates tested against proxies."
+    }
+   ],
+   "sections": [
+    {
+     "id": "mechanism",
+     "title": "Mechanism: carbon, uplift, gateways",
+     "bullets": [
+      {
+       "text": "Silicate weathering consumes carbon dioxide and delivers alkalinity to oceans, where carbonate burial completes removal. Uplift of fresh, fractured rock in the Himalayas and Andes, with strong monsoon rainfall, accelerates weathering, providing a tectonic thermostat that can lower carbon dioxide over millions of years if degassing does not keep pace.",
+       "claimIds": [
+        "C04"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "ruddiman-climate-3e",
+         "locator": "topic: Himalayan uplift, weathering and monsoons"
+        }
+       ]
+      },
+      {
+       "text": "Ocean gateways reroute heat and moisture: Drake Passage opening let the Antarctic Circumpolar Current flow, thermally isolating Antarctica, while Tethys closure and Panama closure redirected warm currents. Gateway effects amplify or trigger transitions but generally act with carbon dioxide change, not instead of it, in model experiments.",
+       "claimIds": [
+        "C05"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "ruddiman-climate-3e",
+         "locator": "topic: Drake Passage, Tasman gateway and circumpolar current"
+        }
+       ]
+      },
+      {
+       "text": "Carbon release at the Paleocene-Eocene Thermal Maximum, from methane hydrates, volcanism, or organic carbon, warmed climate and acidified oceans, recorded by a negative carbon isotope excursion. Recovery over about 100,000 years through weathering and burial measures Earth system carbon removal rates under warm conditions.",
+       "claimIds": [
+        "C02"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "bradley-paleoclimatology-3e",
+         "locator": "topic: Paleocene-Eocene Thermal Maximum proxy records"
+        }
+       ]
+      },
+      {
+       "text": "Ice-sheet growth is threshold behaviour: once summer temperatures and carbon dioxide fall enough for snow to survive, albedo feedback expands ice rapidly. Antarctic glaciation near 34 million years was geologically abrupt, within hundreds of thousands of years, after long Eocene preconditioning by cooling and gateway opening.",
+       "claimIds": [
+        "C06"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "ruddiman-climate-3e",
+         "locator": "topic: Eocene-Oligocene Antarctic glaciation"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "evidence",
+     "title": "Evidence: isotopes, sediments, fossils",
+     "bullets": [
+      {
+       "text": "The Cenozoic Era spans 66 million years ago to the present and comprises the Paleogene, Neogene, and Quaternary periods. Benthic foraminiferal oxygen isotope records from ocean drilling show its stepwise change: Eocene warmth, Oligocene ice growth, Miocene fluctuations, and Pliocene-Pleistocene glacial cycles of increasing amplitude, with temperature and ice-volume effects separated using magnesium-calcium ratios and sea-level records.",
+       "claimIds": [
+        "C10",
+        "C01"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "bradley-paleoclimatology-3e",
+         "locator": "topic: benthic oxygen isotope records"
+        },
+        {
+         "sourceId": "iugs-timescale",
+         "locator": "topic: International Chronostratigraphic Chart, Cenozoic divisions"
+        }
+       ]
+      },
+      {
+       "text": "Antarctic margin sediments record ice-rafted debris and glacial erosion surfaces from the Eocene-Oligocene transition, while fossil leaves show Antarctic vegetation shifting from forest to tundra. Independent terrestrial and marine evidence agree on timing within dating uncertainty, strengthening the glaciation onset age near 34 million years.",
+       "claimIds": [
+        "C06"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "ruddiman-climate-3e",
+         "locator": "topic: Eocene-Oligocene Antarctic glaciation"
+        }
+       ]
+      },
+      {
+       "text": "Grassland expansion and C4 plant spread in late Miocene, recorded by carbon isotopes in paleosols and tooth enamel, indicate drying, seasonality, and low carbon dioxide favouring C4 photosynthesis. Mammal faunas adapted with high-crowned grazing teeth, linking climate, vegetation, and evolution in the fossil record.",
+       "claimIds": [
+        "C07"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "bradley-paleoclimatology-3e",
+         "locator": "topic: Miocene warmth, grasslands and C4 expansion"
+        }
+       ]
+      },
+      {
+       "text": "Panama closure is dated by marine fossil divergence between Caribbean and Pacific, sediment provenance, and circulation proxies near 3 million years ago, though shoaling began earlier. Resulting Gulf Stream strengthening carried moisture northward, possibly feeding Northern Hemisphere ice growth while salinifying the Atlantic.",
+       "claimIds": [
+        "C08"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "ruddiman-climate-3e",
+         "locator": "topic: Panama gateway closure and Atlantic circulation"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "quantitative",
+     "title": "Quantitative: temperatures, thresholds, rates",
+     "bullets": [
+      {
+       "text": "Benthic isotope values rose about 1.5 per mil at the Eocene-Oligocene transition, partitioned between deep-ocean cooling of several degrees and ice volume equivalent to tens of metres of sea level. Partition uncertainty remains because temperature proxies and sea-level estimates each carry errors of comparable size to the smaller term.",
+       "claimIds": [
+        "C10"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "bradley-paleoclimatology-3e",
+         "locator": "topic: benthic oxygen isotope records"
+        }
+       ]
+      },
+      {
+       "text": "Carbon dioxide proxy estimates fall from over 1000 parts per million in early Eocene to near 400 by Oligocene and 180 to 280 in Pleistocene glacial cycles, with proxy uncertainty often plus or minus 100 to 200 parts per million. Trends across methods agree better than absolute values at any single horizon. Present-day air, by contrast, exceeded 420 parts per million as of 2025.",
+       "claimIds": [
+        "C03"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "ruddiman-climate-3e",
+         "locator": "topic: Cenozoic carbon dioxide decline and cooling"
+        }
+       ]
+      },
+      {
+       "text": "Paleocene-Eocene Thermal Maximum carbon release estimates range roughly 3000 to 7000 gigatonnes over thousands of years, warming 5 to 8 degrees, implying climate sensitivity consistent with other estimates. Release rate was likely slower than present fossil fuel emissions, a key difference when using it as an analogue.",
+       "claimIds": [
+        "C02"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "bradley-paleoclimatology-3e",
+         "locator": "topic: Paleocene-Eocene Thermal Maximum proxy records"
+        }
+       ]
+      },
+      {
+       "text": "Northern Hemisphere ice volume in Pleistocene maxima lowered sea level about 120 metres, with glacial cycles shifting from 41,000 year to roughly 100,000 year periodicity near 1 million years ago. Orbital forcing paces cycles, but ice-sheet and carbon feedbacks set amplitude, as later units develop.",
+       "claimIds": [
+        "C09"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "ruddiman-climate-3e",
+         "locator": "topic: Northern Hemisphere glaciation and Pleistocene cycles"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "limits",
+     "title": "Limits and open questions",
+     "bullets": [
+      {
+       "text": "Relative importance of uplift weathering versus gateway opening versus declining degassing in Cenozoic cooling is still partitioned differently among models. Each mechanism has supporting proxies, and experiments disabling one at a time show none alone reproduces full cooling magnitude and timing.",
+       "claimIds": [
+        "C03"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "ruddiman-climate-3e",
+         "locator": "topic: Cenozoic carbon dioxide decline and cooling"
+        }
+       ]
+      },
+      {
+       "text": "Carbon dioxide threshold for Antarctic glaciation near 750 parts per million comes from ice-sheet models with assumed geography and ocean heat transport. Different boundary conditions shift threshold by hundreds of parts per million, so threshold values must be quoted with model assumptions, not as universal constants.",
+       "claimIds": [
+        "C11"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "ruddiman-climate-3e",
+         "locator": "topic: carbon dioxide thresholds for glaciation in models"
+        }
+       ]
+      },
+      {
+       "text": "Miocene Antarctic ice dynamics, including possible retreat during warmth near 15 million years ago and sea-level contributions, inform ice-sheet sensitivity but with dating and volume uncertainty. Claims about past collapse rates should state which sector and proxy, since East and West Antarctic behaviour differ.",
+       "claimIds": [
+        "C07"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "bradley-paleoclimatology-3e",
+         "locator": "topic: Miocene warmth, grasslands and C4 expansion"
+        }
+       ]
+      },
+      {
+       "text": "Cenozoic records calibrate climate sensitivity and carbon-cycle feedbacks, but boundary conditions, geography, vegetation, and rate of forcing differ from present. Analogue reasoning must specify which process transfers and which does not, rather than importing whole past climates as predictions.",
+       "claimIds": [
+        "C03"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "ruddiman-climate-3e",
+         "locator": "topic: Cenozoic carbon dioxide decline and cooling"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "diagrams": [
+    {
+     "id": "d1",
+     "title": "Cenozoic temperature and ice volume curve",
+     "kind": "plot",
+     "spec": "Plot x axis age 66 to 0 Ma reversed, y axis benthic oxygen isotope per mil 0 to 5 increasing upward labelled colder and more ice, schematic curve, not plotted data: low in Eocene, step up at 34 Ma, Miocene variation, rise after 2.7 Ma with glacial oscillations. Events PETM 56, Eocene-Oligocene 34, Panama 3 Ma annotated.",
+     "caption": "Stepwise cooling and ice growth replaced Eocene warmth over the Cenozoic. Schematic figure with illustrative values, not a measured dataset.",
+     "alt": "Schematic plot figure — Cenozoic temperature and ice volume curve: Stepwise cooling and ice growth replaced Eocene warmth over the Cenozoic.",
+     "labels": {
+      "x": "Age (Ma before present, reversed)",
+      "y": "Benthic oxygen isotope (per mil; colder, more ice upward)",
+      "series": "Eocene warmth, step at 34 Ma, rise after 2.7 Ma; PETM and Panama marked"
+     }
+    },
+    {
+     "id": "d2",
+     "title": "Gateway changes map",
+     "kind": "map",
+     "spec": "World map Mollweide projection, scale bar, north arrow, modern continents faint, arrows showing Drake Passage circumpolar flow, Panama closure blocking Pacific-Caribbean flow, Tethys closure, Himalaya and Andes uplift hatched, Antarctic ice cap white. Labels with approximate ages.",
+     "caption": "Gateways and uplift reorganized circulation and weathering as climate cooled.",
+     "alt": "Schematic map figure — Gateway changes map: Gateways and uplift reorganized circulation and weathering as climate cooled.",
+     "labels": {
+      "parts": [
+       "Drake Passage circumpolar flow",
+       "Panama closure blocks Pacific–Caribbean flow",
+       "Tethys closure",
+       "Himalaya and Andes uplift",
+       "Antarctic ice cap"
+      ]
+     }
+    }
+   ],
+   "code": {
+    "language": "python",
+    "title": "Proxy trend analysis of cooling steps",
+    "code": "ages=[60,50,40,34,20,10,3,0]  # Ma\niso=[0.5,0.8,1.2,2.7,2.2,2.8,3.4,3.8]  # per mil illustrative benthic values\nfor i in range(1,len(ages)):\n    rate=(iso[i]-iso[i-1])/(ages[i-1]-ages[i])\n    print(f'{ages[i-1]}-{ages[i]} Ma change {iso[i]-iso[i-1]:+.1f} per mil, {rate:.2f} per Myr')",
+    "explanation": "Computes interval rates from illustrative isotope values to locate abrupt steps."
+   },
+   "practice": {
+    "title": "Identifying the glaciation step",
+    "prompt": "Benthic isotope values: 40 Ma = 1.2 per mil, 34 Ma = 2.7 per mil, 20 Ma = 2.2 per mil, 0 Ma = 3.8 per mil. Which interval shows the largest increase, and what event does it record?",
+    "checker": {
+     "type": "rubric"
+    },
+    "rubric": [
+     "Computes increases: 1.5, -0.5, and 1.6 per mil or rates per Myr.",
+     "Identifies 40 to 34 Ma step as abrupt glaciation onset when rate considered.",
+     "Names Eocene-Oligocene Antarctic glaciation near 34 Ma.",
+     "Notes isotope signal mixes temperature and ice volume."
+    ],
+    "solution": "Increases are 1.5 per mil over 6 Myr (40-34 Ma), -0.5 over 14 Myr, and 1.6 over 20 Myr. Per million years the 40-34 Ma step is by far fastest, recording Eocene-Oligocene Antarctic ice-sheet growth plus deep-ocean cooling; the isotope signal combines both."
+   },
+   "cards": [
+    {
+     "id": "k1",
+     "front": "When did Antarctica glaciate?",
+     "back": "Near 34 million years ago at the Eocene-Oligocene transition, rapidly after long cooling.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ruddiman-climate-3e",
+       "locator": "topic: Eocene-Oligocene Antarctic glaciation"
+      }
+     ]
+    },
+    {
+     "id": "k2",
+     "front": "What was the PETM?",
+     "back": "Paleocene-Eocene Thermal Maximum near 56 Ma, rapid carbon release warming Earth 5 to 8 degrees.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "bradley-paleoclimatology-3e",
+       "locator": "topic: Paleocene-Eocene Thermal Maximum proxy records"
+      }
+     ]
+    },
+    {
+     "id": "k3",
+     "front": "How does uplift cool climate?",
+     "back": "Fresh rock and monsoon rain accelerate silicate weathering, consuming carbon dioxide.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ruddiman-climate-3e",
+       "locator": "topic: Himalayan uplift, weathering and monsoons"
+      }
+     ]
+    },
+    {
+     "id": "k4",
+     "front": "Drake Passage effect?",
+     "back": "Opened circumpolar flow thermally isolating Antarctica, aiding glaciation with falling CO2.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ruddiman-climate-3e",
+       "locator": "topic: Drake Passage, Tasman gateway and circumpolar current"
+      }
+     ]
+    },
+    {
+     "id": "k5",
+     "front": "Panama closure timing and effect?",
+     "back": "Near 3 Ma, strengthening Atlantic circulation and northward moisture transport.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ruddiman-climate-3e",
+       "locator": "topic: Panama gateway closure and Atlantic circulation"
+      }
+     ]
+    },
+    {
+     "id": "k6",
+     "front": "Northern Hemisphere ice sheets age?",
+     "back": "Grew mainly from about 2.7 million years ago into Pleistocene glacial cycles.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ruddiman-climate-3e",
+       "locator": "topic: Northern Hemisphere glaciation and Pleistocene cycles"
+      }
+     ]
+    },
+    {
+     "id": "k7",
+     "front": "Benthic isotope signal mixes what?",
+     "back": "Deep-ocean temperature and global ice volume, separated with additional proxies.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "bradley-paleoclimatology-3e",
+       "locator": "topic: benthic oxygen isotope records"
+      }
+     ]
+    },
+    {
+     "id": "k8",
+     "front": "C4 grassland expansion indicates what?",
+     "back": "Late Miocene drying, seasonality, and low carbon dioxide favouring C4 photosynthesis.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "bradley-paleoclimatology-3e",
+       "locator": "topic: Miocene warmth, grasslands and C4 expansion"
+      }
+     ]
+    },
+    {
+     "id": "k9",
+     "front": "What drove long-term Cenozoic cooling?",
+     "back": "Declining atmospheric carbon dioxide, aided by uplift-enhanced weathering and changing ocean gateways, crossed glaciation thresholds.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ruddiman-climate-3e",
+       "locator": "topic: Cenozoic carbon dioxide decline and cooling"
+      }
+     ]
+    },
+    {
+     "id": "k10",
+     "front": "Why quote CO2 thresholds with models?",
+     "back": "Threshold depends on geography and ocean heat transport assumptions, shifting by hundreds of ppm.",
+     "claimIds": [
+      "C11"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ruddiman-climate-3e",
+       "locator": "topic: carbon dioxide thresholds for glaciation in models"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q1",
+     "question": "Antarctic ice-sheet growth near 34 Ma is recorded by which isotope shift?",
+     "options": [
+      "Lead isotopes matching Siberian Traps volcanism",
+      "Sulfur isotopes showing mass-independent fractionation",
+      "Carbon isotopes falling to zero in all oceans",
+      "Benthic oxygen isotopes rising about 1.5 per mil over millions of years"
+     ],
+     "answerIndex": 3,
+     "explanation": "The Eocene-Oligocene step marks cooling and ice growth.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ruddiman-climate-3e",
+       "locator": "topic: Eocene-Oligocene Antarctic glaciation"
+      }
+     ]
+    },
+    {
+     "id": "q2",
+     "question": "Himalayan uplift contributes to cooling mainly by accelerating which process?",
+     "options": [
+      "Photosynthesis in high-altitude desert ecosystems in the Cenozoic",
+      "Reflection of sunlight from exposed bedrock",
+      "Subduction of carbon dioxide into the core",
+      "Silicate weathering consuming atmospheric carbon dioxide"
+     ],
+     "answerIndex": 3,
+     "explanation": "Weathering is the long-term carbon sink.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ruddiman-climate-3e",
+       "locator": "topic: Himalayan uplift, weathering and monsoons"
+      }
+     ]
+    },
+    {
+     "id": "q3",
+     "question": "Drake Passage opening affected Antarctica primarily by doing what?",
+     "options": [
+      "Allowing circumpolar current to thermally isolate it",
+      "Blocking all ocean circulation in Southern Ocean in the Cenozoic",
+      "Connecting Antarctica directly to South America by a land bridge",
+      "Raising Antarctic elevation above the snowline"
+     ],
+     "answerIndex": 0,
+     "explanation": "Circumpolar flow reduced poleward heat transport.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ruddiman-climate-3e",
+       "locator": "topic: Drake Passage, Tasman gateway and circumpolar current"
+      }
+     ]
+    },
+    {
+     "id": "q4",
+     "question": "The PETM carbon isotope excursion indicates release of what kind of carbon?",
+     "options": [
+      "Isotopically light carbon from methane or organic sources",
+      "Carbon created by nuclear reactions in sediments in that interval",
+      "Heavy carbon from deep mantle degassing only in the Cenozoic",
+      "Carbon with no isotopic signature over millions of years in the Atlantic"
+     ],
+     "answerIndex": 0,
+     "explanation": "Negative excursion fingerprints light carbon input.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "bradley-paleoclimatology-3e",
+       "locator": "topic: Paleocene-Eocene Thermal Maximum proxy records"
+      }
+     ]
+    },
+    {
+     "id": "q5",
+     "question": "Panama gateway closure near 3 Ma reorganized which ocean circulation?",
+     "options": [
+      "Indian Ocean circulation, reversing monsoon winds",
+      "Atlantic circulation, strengthening Gulf Stream flow",
+      "Arctic circulation, opening Northwest Passage route",
+      "Pacific circulation, stopping Kuroshio Current flow in the Pacific"
+     ],
+     "answerIndex": 1,
+     "explanation": "Closure redirected warm saline water northward.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ruddiman-climate-3e",
+       "locator": "topic: Panama gateway closure and Atlantic circulation"
+      }
+     ]
+    },
+    {
+     "id": "q6",
+     "question": "Benthic oxygen isotopes alone cannot separate which two contributions?",
+     "options": [
+      "Volcanic eruptions and asteroid impact events in that interval",
+      "Deep-ocean cooling and global ice-volume growth",
+      "Plate motion and magnetic field reversals in the Atlantic",
+      "River runoff and groundwater discharge fluxes in the Cenozoic"
+     ],
+     "answerIndex": 1,
+     "explanation": "Both cooling and ice growth raise isotope values.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "bradley-paleoclimatology-3e",
+       "locator": "topic: benthic oxygen isotope records"
+      }
+     ]
+    },
+    {
+     "id": "q7",
+     "question": "Late Miocene C4 expansion is evidence for which environmental shift?",
+     "options": [
+      "Rising carbon dioxide and ever-wetter climates in the Cenozoic",
+      "Ocean anoxia spreading across continental shelves in warm oceans",
+      "Global glaciation reaching tropical lowlands",
+      "Drying, seasonality, and low carbon dioxide levels"
+     ],
+     "answerIndex": 3,
+     "explanation": "C4 photosynthesis is favoured by low CO2 and seasonality.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "bradley-paleoclimatology-3e",
+       "locator": "topic: Miocene warmth, grasslands and C4 expansion"
+      }
+     ]
+    },
+    {
+     "id": "q8",
+     "question": "The Cenozoic Era spans which interval and periods?",
+     "options": [
+      "34 million years ago to present: Oligocene through Quaternary",
+      "252 to 66 million years ago: Triassic, Jurassic, Cretaceous",
+      "66 million years ago to present: Paleogene, Neogene, Quaternary",
+      "539 to 252 million years ago: Cambrian through Permian"
+     ],
+     "answerIndex": 2,
+     "explanation": "The Cenozoic runs from the end-Cretaceous extinction to the present.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "iugs-timescale",
+       "locator": "topic: International Chronostratigraphic Chart, Cenozoic divisions"
+      }
+     ]
+    }
+   ],
+   "coverage": [
+    {
+     "claimId": "C01",
+     "cardIds": [],
+     "quizIds": [
+      "q8"
+     ]
+    },
+    {
+     "claimId": "C02",
+     "cardIds": [
+      "k2"
+     ],
+     "quizIds": [
+      "q4"
+     ]
+    },
+    {
+     "claimId": "C03",
+     "cardIds": [
+      "k9"
+     ],
+     "quizIds": []
+    },
+    {
+     "claimId": "C04",
+     "cardIds": [
+      "k3"
+     ],
+     "quizIds": [
+      "q2"
+     ]
+    },
+    {
+     "claimId": "C05",
+     "cardIds": [
+      "k4"
+     ],
+     "quizIds": [
+      "q3"
+     ]
+    },
+    {
+     "claimId": "C06",
+     "cardIds": [
+      "k1"
+     ],
+     "quizIds": [
+      "q1"
+     ]
+    },
+    {
+     "claimId": "C07",
+     "cardIds": [
+      "k8"
+     ],
+     "quizIds": [
+      "q7"
+     ]
+    },
+    {
+     "claimId": "C08",
+     "cardIds": [
+      "k5"
+     ],
+     "quizIds": [
+      "q5"
+     ]
+    },
+    {
+     "claimId": "C09",
+     "cardIds": [
+      "k6"
+     ],
+     "quizIds": []
+    },
+    {
+     "claimId": "C10",
+     "cardIds": [
+      "k7"
+     ],
+     "quizIds": [
+      "q6"
+     ]
+    },
+    {
+     "claimId": "C11",
+     "cardIds": [
+      "k10"
+     ],
+     "quizIds": []
+    }
+   ],
+   "sources": [
+    {
+     "sourceId": "ruddiman-climate-3e",
+     "note": "Cenozoic cooling, gateways, and glaciation"
+    },
+    {
+     "sourceId": "bradley-paleoclimatology-3e",
+     "note": "Proxy records of Cenozoic climate"
+    },
+    {
+     "sourceId": "iugs-timescale",
+     "note": "Cenozoic period and epoch boundary ages"
+    },
+    {
+     "sourceId": "noaa-ncei",
+     "note": "Geomagnetic models and climate records"
+    }
+   ],
+   "datedFacts": [
+    {
+     "fact": "As of 2025, atmospheric carbon dioxide exceeds 420 parts per million, above Pleistocene interglacial values near 280.",
+     "asOf": "2025",
+     "sourceId": "noaa-ncei"
+    }
+   ]
+  },
+  {
+   "id": "E37",
+   "slug": "mass-extinctions-impacts-large-igneous-provinces",
+   "title": "Mass extinctions, impacts, large igneous provinces",
+   "half": "earth",
+   "sectionId": "earth-d",
+   "sectionTitle": "Earth history",
+   "prereqs": [
+    "E14",
+    "E16"
+   ],
+   "accelerated": true,
+   "hours": 3,
+   "question": "How can a brief impact or a long volcanic episode each reorganize life on Earth, and how do rocks tell them apart?",
+   "summary": "Mass extinctions are intervals when extinction rates rise far above background across many groups. Impacts deliver energy in minutes and leave diagnostic minerals and craters; large igneous provinces release lava and gases over 10^5 to 10^6 years, stressing climate and oceans. Event stratigraphy, dating, and geochemistry separate the two mechanisms and their overlap.",
+   "entry": {
+    "invitation": "A thin clay layer can mark the day an asteroid struck, while stacked lava flows can record a volcanic crisis lasting longer than human history.",
+    "whyItMatters": "These events reset ecosystems, carbon cycling, and ocean chemistry, and they test how sensitive the Earth system is to fast and slow forcing. They also teach how to argue causation from timing, mechanism, and fingerprints rather than coincidence alone.",
+    "shortAnswer": "A mass extinction is not simply many species dying; it is a geologically brief interval in which losses across unrelated groups and habitats greatly exceed normal background rates. Two physical drivers recur in the record. An impact converts kinetic energy into shock, heat, ejecta, wildfires, and stratospheric aerosols within hours to years, abruptly cutting sunlight and photosynthesis. A large igneous province, or LIP, erupts millions of cubic kilometres of basalt over hundreds of thousands to a few million years, emitting carbon dioxide, sulfur gases, halogens, and mercury in pulses that warm climate, acidify oceans, and expand oxygen-poor waters. The end-Cretaceous extinction at 66 million years ago coincides with the Chicxulub crater, a global iridium-rich layer, shocked quartz, and spherules, so an impact is the primary trigger identified by converging evidence. The end-Permian crisis at about 252 million years ago coincides with the Siberian Traps LIP and shows warming, carbon-cycle disruption, and ocean anoxia without a confirmed crater of matching age. Timing alone never suffices: ages must overlap within uncertainty, the proposed forcing must be large enough, and its predicted fingerprints must appear in the right order.",
+    "canSay": [
+     "State the impact and LIP mechanisms with their characteristic timescales.",
+     "Use iridium, shocked quartz, spherules, mercury, and carbon isotopes as fingerprints.",
+     "Compare end-Cretaceous and end-Permian evidence without forcing one cause on both."
+    ],
+    "shouldNotClaim": [
+     "Claim every mass extinction has one proven single cause.",
+     "Treat a crater or lava province of roughly similar age as proof by itself.",
+     "Quote extinction percentages as exact censuses of all species."
+    ],
+    "whereThisLands": "Extinctions are Earth-system failures with identifiable forcing, duration, and fingerprints; the strongest cases match all three in the same stratigraphic order."
+   },
+   "claims": [
+    {
+     "id": "C01",
+     "claim": "Mass extinction means losses across many groups greatly exceed background rates in a geologically brief interval."
+    },
+    {
+     "id": "C02",
+     "claim": "Impact energy scales with mass and velocity squared, so kilometre-scale bodies at tens of kilometres per second release enormous energy."
+    },
+    {
+     "id": "C03",
+     "claim": "Chicxulub evidence includes a roughly 180 to 200 kilometre crater, global iridium anomaly, shocked quartz, and impact spherules at 66 Ma."
+    },
+    {
+     "id": "C04",
+     "claim": "Impact aerosols and soot can reduce sunlight and photosynthesis for months to years, collapsing food webs from primary producers upward."
+    },
+    {
+     "id": "C05",
+     "claim": "Large igneous provinces erupt of order 10^6 cubic kilometres of basalt over about 10^5 to 10^6 years in pulses."
+    },
+    {
+     "id": "C06",
+     "claim": "LIP gases can warm climate through carbon dioxide while sulfur aerosols cause shorter cooling episodes, so forcing changes sign with timescale."
+    },
+    {
+     "id": "C07",
+     "claim": "End-Permian extinction near 252 Ma is linked to Siberian Traps volcanism, warming, carbon-cycle disturbance, and ocean anoxia."
+    },
+    {
+     "id": "C08",
+     "claim": "Mercury anomalies and carbon-isotope excursions can fingerprint large-scale volcanism, but each needs independent age and depositional control."
+    },
+    {
+     "id": "C09",
+     "claim": "Causation requires age overlap within uncertainty, sufficient forcing magnitude, predicted fingerprints, and correct stratigraphic order."
+    },
+    {
+     "id": "C10",
+     "claim": "Recovery takes millions of years and is selective, favouring survivors with broad tolerance, small size, dormancy, or freshwater refuges."
+    }
+   ],
+   "sections": [
+    {
+     "id": "mechanism",
+     "title": "Mechanisms: fast impact, slow volcanism",
+     "bullets": [
+      {
+       "text": "A mass extinction is defined by rate and breadth, not by a single charismatic victim. Background extinction removes species continuously, whereas a crisis interval loses a large fraction of genera across marine and terrestrial groups within, at most, a few million years, often much less.",
+       "claimIds": [
+        "C01"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "marshak-earth-7e",
+         "locator": "mass extinctions and Earth history"
+        }
+       ]
+      },
+      {
+       "text": "An impactor arrives with kinetic energy equal to one half mass times velocity squared. Because mass grows with diameter cubed, doubling diameter at fixed density and speed multiplies energy eightfold, which is why kilometre-scale bodies are planetary events rather than local explosions.",
+       "claimIds": [
+        "C02"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "earle-physical-geology-2e",
+         "locator": "impacts and mass extinctions"
+        }
+       ]
+      },
+      {
+       "text": "The first minutes produce a transient crater, melt, vaporized rock, and ballistic ejecta. Fires, thermal radiation, tsunamis near coasts, and seismic shaking follow regionally to globally, but the longest ecological lever is usually material injected into the stratosphere, above weather that would wash it out.",
+       "claimIds": [
+        "C04"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "langmuir-broecker-habitable",
+         "locator": "impact forcing and Earth-system response"
+        }
+       ]
+      },
+      {
+       "text": "Sulfate aerosols, dust, and soot reduce incoming sunlight, cool the surface, and suppress photosynthesis for months to years. Food webs then fail from the base upward, so organisms dependent on living primary production suffer more than detritus feeders buffered by stored organic matter.",
+       "claimIds": [
+        "C04"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "langmuir-broecker-habitable",
+         "locator": "impact forcing and Earth-system response"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "evidence",
+     "title": "Evidence: fingerprints in event stratigraphy",
+     "bullets": [
+      {
+       "text": "At the Cretaceous-Paleogene boundary, about 66 million years ago, a centimetre-scale clay in many sections carries iridium far above crustal background. Iridium is rare in crust but richer in some asteroids, so a global spike at one horizon is a strong extraterrestrial fingerprint.",
+       "claimIds": [
+        "C03"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "marshak-earth-7e",
+         "locator": "Cretaceous-Paleogene boundary and Chicxulub"
+        },
+        {
+         "sourceId": "iugs-timescale",
+         "locator": "International Chronostratigraphic Chart: Cretaceous-Paleogene boundary, 66 Ma"
+        }
+       ]
+      },
+      {
+       "text": "Shocked quartz with planar deformation features, impact spherules, and nickel-rich spinels occur with that layer, and the buried Chicxulub structure in Mexico is about 180 to 200 kilometres across. Independent mineral, chemical, and geophysical lines converge on the same impact interpretation.",
+       "claimIds": [
+        "C03"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "marshak-earth-7e",
+         "locator": "Cretaceous-Paleogene boundary and Chicxulub"
+        }
+       ]
+      },
+      {
+       "text": "A large igneous province is a vast basaltic outpouring, commonly of order one million cubic kilometres or more, erupted in pulses over roughly one hundred thousand to a few million years. Flood basalts, sills, and dikes together, not surface lava alone, set the volatile budget.",
+       "claimIds": [
+        "C05"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "marshak-earth-7e",
+         "locator": "large igneous provinces and flood basalts"
+        }
+       ]
+      },
+      {
+       "text": "Magma and heated sediments release carbon dioxide, sulfur gases, halogens, and mercury. Carbon dioxide accumulates and warms for thousands of years or more, while sulfur aerosols cool for years, so a LIP can impose warming punctuated by brief cold, acid-rain episodes.",
+       "claimIds": [
+        "C06"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "langmuir-broecker-habitable",
+         "locator": "volcanic gases, climate, and ocean chemistry"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "quantitative",
+     "title": "Quantitative reasoning: energy, volume, rates",
+     "bullets": [
+      {
+       "text": "The end-Permian crisis near 252 million years ago, the largest known Phanerozoic extinction, overlaps Siberian Traps magmatism, with a negative carbon-isotope excursion, strong warming, expanded ocean anoxia, and acidification matching sustained volcanic forcing. Causation generally requires such age overlap within uncertainty, forcing of sufficient magnitude, predicted fingerprints in the record, and correct stratigraphic order, with cause preceding effect.",
+       "claimIds": [
+        "C07",
+        "C09"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "marshak-earth-7e",
+         "locator": "end-Permian extinction and Siberian Traps"
+        },
+        {
+         "sourceId": "iugs-timescale",
+         "locator": "International Chronostratigraphic Chart: Permian-Triassic boundary, about 252 Ma"
+        },
+        {
+         "sourceId": "marshak-earth-7e",
+         "locator": "mass-extinction causation and evidence"
+        }
+       ]
+      },
+      {
+       "text": "Mercury enrichment in sediments is used as a volcanic fingerprint because large eruptions emit mercury that spreads through the atmosphere. It is not unique proof: organic matter, sulfide, and local redox also concentrate mercury, so normalization and replication across sections are essential.",
+       "claimIds": [
+        "C08"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "langmuir-broecker-habitable",
+         "locator": "geochemical fingerprints of volcanism"
+        }
+       ]
+      },
+      {
+       "text": "Energy arithmetic disciplines impact claims. A spherical body 10 kilometres across, density 3,000 kilograms per cubic metre, at 20 kilometres per second has mass near 1.6 times ten to the fifteen kilograms and energy near 3 times ten to the twenty-three joules.",
+       "claimIds": [
+        "C02"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "earle-physical-geology-2e",
+         "locator": "impacts and mass extinctions"
+        }
+       ]
+      },
+      {
+       "text": "That energy equals roughly 75 million megatons of TNT, using one megaton as 4.184 times ten to the fifteen joules. The comparison is only a scale aid, because impact energy partitions into excavation, heat, ejecta, and atmospheric loading very differently from an explosion.",
+       "claimIds": [
+        "C02"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "earle-physical-geology-2e",
+         "locator": "impacts and mass extinctions"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "limits",
+     "title": "Limits: coincidence, selectivity, recovery",
+     "bullets": [
+      {
+       "text": "Volcanic forcing is a rate problem as much as a total-volume problem. One million cubic kilometres erupted over one million years averages one cubic kilometre per year, but if most arrives in pulses of ten thousand years, gas fluxes and climate stress are far higher.",
+       "claimIds": [
+        "C05"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "marshak-earth-7e",
+         "locator": "large igneous provinces and flood basalts"
+        }
+       ]
+      },
+      {
+       "text": "Extinction percentages usually count fossil genera or families, not all species, because species-level sampling is incomplete. Saying about 75 percent of species vanished at the end-Cretaceous is an estimate extrapolated from better-sampled groups, with uncertainty that should accompany the number.",
+       "claimIds": [
+        "C01"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "marshak-earth-7e",
+         "locator": "mass extinctions and Earth history"
+        }
+       ]
+      },
+      {
+       "text": "Selectivity tests mechanism. Loss of photosynthetic plankton and large terrestrial herbivores with survival of detritus feeders and some freshwater taxa fits darkness and productivity collapse; preferential loss of heavily calcified, poorly buffered marine organisms fits warming plus acidification and anoxia. Rates and totals both matter when judging whether forcing was sufficient.",
+       "claimIds": [
+        "C10"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "earle-physical-geology-2e",
+         "locator": "extinction selectivity and recovery"
+        }
+       ]
+      },
+      {
+       "text": "Recovery is not a reset to the previous world. Ecosystems rebuild over millions of years through survival, migration, and evolution into emptied roles, so post-extinction faunas record both the killing mechanism and the ecological opportunities the crisis created.",
+       "claimIds": [
+        "C10"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "earle-physical-geology-2e",
+         "locator": "extinction selectivity and recovery"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "diagrams": [
+    {
+     "id": "d1",
+     "title": "Event stratigraphy for two crises",
+     "kind": "timeline",
+     "spec": "Two horizontal timelines, age Ma decreasing rightward. End-Permian panel 254-248 Ma: Siberian Traps pulse band 252.3-251.5 Ma (schematic pulse positions), boundary line 251.9 Ma, carbon-isotope excursion and anoxia band 252-250 Ma. End-Cretaceous panel 68-64 Ma: single impact horizon at 66.0 Ma, iridium spike marker, crater marker. Annotate duration contrast 10^5-10^6 yr pulsed forcing versus days-to-years impact forcing; age uncertainty bars +/-0.1 Ma (end-Cretaceous) and +/-0.3 Ma (end-Permian), labelled schematic.",
+     "caption": "Schematic timelines: a LIP crisis is prolonged pulsed forcing; the end-Cretaceous impact is a near-instant horizon with a long ecological aftermath. Values are illustrative, not a measured dataset.",
+     "alt": "Schematic timeline figure — Event stratigraphy for two crises: Schematic timelines: a LIP crisis is prolonged pulsed forcing; the end-Cretaceous impact is a near-instant horizon with a long ecological aftermath.",
+     "labels": {
+      "parts": [
+       "End-Permian: Siberian Traps pulses over 10⁵–10⁶ years",
+       "Boundary at 251.9 Ma with anoxia",
+       "End-Cretaceous: single impact horizon at 66.0 Ma"
+      ]
+     }
+    },
+    {
+     "id": "d2",
+     "title": "Crater geometry and energy scaling",
+     "kind": "plot",
+     "spec": "Log-log plot: impactor diameter 0.1-20 km (x, log) versus kinetic energy joules (y, log), E=0.5*(4/3*pi*r^3*rho)*v^2, rho=3000 kg/m3, v=20 km/s. Computed points to plot: 0.1 km = 3.14e17 J; 1 km = 3.14e20 J; 10 km = 3.14e23 J; 20 km = 2.51e24 J. Mark 1 km and 10 km; annotate transient crater roughly 10-20x impactor diameter as a stated range, not a data series.",
+     "caption": "Energy rises with diameter cubed, so modest size increases cross planetary thresholds.",
+     "alt": "Schematic plot figure — Crater geometry and energy scaling: Energy rises with diameter cubed, so modest size increases cross planetary thresholds.",
+     "labels": {
+      "x": "Impactor diameter (km, log scale)",
+      "y": "Kinetic energy (joules, log scale)",
+      "series": "Energy rising with diameter cubed; transient crater 10–20× impactor diameter"
+     }
+    }
+   ],
+   "practice": {
+    "title": "Estimate a Chicxulub-scale impact",
+    "prompt": "A spherical impactor has diameter 10 km, density 3000 kg/m^3, and speed 20 km/s. Compute its kinetic energy in joules. State one reason the real ecological effect depends on target rock and impact angle as well as energy.",
+    "checker": {
+     "type": "numeric",
+     "expected": 3.14e+23,
+     "tolerance": 3e+22,
+     "unit": "J"
+    },
+    "rubric": [
+     "Uses radius, not diameter, in sphere volume",
+     "Converts km and km/s to metres and m/s",
+     "Applies one half m v squared with units",
+     "Names target composition or angle as a modifier"
+    ],
+    "solution": "Radius 5000 m; volume 5.24e11 m^3; mass 1.57e15 kg; energy 0.5 x 1.57e15 x (2.0e4)^2 = 3.14e23 J. A sulfur-rich carbonate target yields more sulfate aerosol, and oblique impacts partition energy differently."
+   },
+   "cards": [
+    {
+     "id": "k1",
+     "front": "What makes an extinction a mass extinction?",
+     "back": "Losses across many groups and habitats greatly exceed background rates within a geologically brief interval.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "mass extinctions and Earth history"
+      }
+     ]
+    },
+    {
+     "id": "k2",
+     "front": "How does impact energy scale with diameter?",
+     "back": "At fixed density and speed, mass and energy scale with diameter cubed; doubling diameter gives eight times the energy.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "impacts and mass extinctions"
+      }
+     ]
+    },
+    {
+     "id": "k3",
+     "front": "Name three Chicxulub fingerprints.",
+     "back": "Global iridium anomaly, shocked quartz or spherules, and the roughly 180-200 km Chicxulub crater at about 66 Ma.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "Cretaceous-Paleogene boundary and Chicxulub"
+      }
+     ]
+    },
+    {
+     "id": "k4",
+     "front": "Why can impact darkness outlast the impact day?",
+     "back": "Stratospheric dust, sulfate, and soot persist above rain washout for months to years, suppressing photosynthesis.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "impact forcing and Earth-system response"
+      }
+     ]
+    },
+    {
+     "id": "k5",
+     "front": "What is a large igneous province?",
+     "back": "A vast basaltic magmatic episode, of order 10^6 km^3, erupted in pulses over about 10^5-10^6 years.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "large igneous provinces and flood basalts"
+      }
+     ]
+    },
+    {
+     "id": "k6",
+     "front": "How can LIP forcing both warm and cool?",
+     "back": "Carbon dioxide accumulates and warms long-term; sulfur aerosols cool for years after individual eruptive pulses.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "volcanic gases, climate, and ocean chemistry"
+      }
+     ]
+    },
+    {
+     "id": "k7",
+     "front": "Which crisis is tied to the Siberian Traps?",
+     "back": "The end-Permian extinction near 252 Ma, with warming, carbon-cycle disturbance, and ocean anoxia.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "end-Permian extinction and Siberian Traps"
+      }
+     ]
+    },
+    {
+     "id": "k8",
+     "front": "Why is mercury not unique proof of volcanism?",
+     "back": "Organic matter, sulfide, and redox conditions also concentrate mercury, so normalization and replication are required.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "geochemical fingerprints of volcanism"
+      }
+     ]
+    },
+    {
+     "id": "k9",
+     "front": "What four tests support causation?",
+     "back": "Age overlap within uncertainty, sufficient forcing, predicted fingerprints, and correct stratigraphic order.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "mass-extinction causation and evidence"
+      }
+     ]
+    },
+    {
+     "id": "k10",
+     "front": "What does recovery after a mass extinction look like?",
+     "back": "Rebuilding over millions of years, selective for broad tolerance, small size, dormancy, or freshwater refuges; not a reset to the previous world.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "extinction selectivity and recovery"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q1",
+     "question": "Which pattern best defines a mass extinction?",
+     "options": [
+      "Loss of one large predator from a single continent",
+      "Broad losses far above background rate, briefly",
+      "Gradual replacement of species over fifty million years",
+      "A local die-off after one river changes its course"
+     ],
+     "answerIndex": 1,
+     "explanation": "Rate plus breadth across groups defines the crisis.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "mass extinctions and Earth history"
+      }
+     ]
+    },
+    {
+     "id": "q2",
+     "question": "Doubling an impactor diameter at fixed speed multiplies energy by about:",
+     "options": [
+      "Two times, because energy scales with diameter alone",
+      "Four times, because area scales with diameter squared",
+      "Sixteen times, because velocity also doubles itself",
+      "Eight times, because mass scales with diameter cubed"
+     ],
+     "answerIndex": 3,
+     "explanation": "Mass follows volume, hence diameter cubed.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "impacts and mass extinctions"
+      }
+     ]
+    },
+    {
+     "id": "q3",
+     "question": "Which assemblage most specifically fingerprints the Chicxulub impact?",
+     "options": [
+      "Red beds, cross-bedding, mud cracks, matching delta",
+      "Iridium, shocked quartz, spherules, matching crater",
+      "Glacial till, striations, dropstones, matching moraine",
+      "Coal seams, root traces, pollen, matching swamp"
+     ],
+     "answerIndex": 1,
+     "explanation": "Those mineral and chemical markers plus crater converge.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "Cretaceous-Paleogene boundary and Chicxulub"
+      }
+     ]
+    },
+    {
+     "id": "q4",
+     "question": "The longest-lasting global kill mechanism after a large impact is usually:",
+     "options": [
+      "Seismic shaking continuing at full strength for years",
+      "Crater excavation removing most ocean water permanently",
+      "Stratospheric aerosols dimming sunlight for years",
+      "Magnetic reversal caused directly by the impact shock"
+     ],
+     "answerIndex": 2,
+     "explanation": "Aerosols above weather persist months to years.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "impact forcing and Earth-system response"
+      }
+     ]
+    },
+    {
+     "id": "q5",
+     "question": "A large igneous province differs from a single eruption mainly in:",
+     "options": [
+      "Using only rhyolite instead of basaltic magma types",
+      "Erupting entirely beneath deep ocean water always",
+      "Total volume and pulsed duration over geologic time",
+      "Producing no gases because lava cools too quickly"
+     ],
+     "answerIndex": 2,
+     "explanation": "LIPs are million-cubic-kilometre pulsed episodes.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "large igneous provinces and flood basalts"
+      }
+     ]
+    },
+    {
+     "id": "q6",
+     "question": "Sustained LIP carbon dioxide release tends to cause:",
+     "options": [
+      "Long-term warming with ocean acidification stress",
+      "Permanent global cooling from carbon dioxide itself",
+      "Instant darkness lasting exactly one day only",
+      "Higher ocean oxygen in all basins everywhere"
+     ],
+     "answerIndex": 0,
+     "explanation": "CO2 accumulates; sulfur gives short cooling instead.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "volcanic gases, climate, and ocean chemistry"
+      }
+     ]
+    },
+    {
+     "id": "q7",
+     "question": "The end-Permian crisis is most closely associated with:",
+     "options": [
+      "Chicxulub impact, iridium layer, and shocked quartz",
+      "Deccan Traps alone with no climate disturbance",
+      "A confirmed crater exactly at the boundary horizon",
+      "Siberian Traps volcanism, warming, and ocean anoxia"
+     ],
+     "answerIndex": 3,
+     "explanation": "Age, isotopes, warming, and anoxia fit the LIP.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "end-Permian extinction and Siberian Traps"
+      }
+     ]
+    },
+    {
+     "id": "q8",
+     "question": "A mercury spike in one section, by itself, shows:",
+     "options": [
+      "Proof that no other process concentrated mercury",
+      "Possible volcanism, pending independent controls",
+      "Exact eruption volume in cubic kilometres directly",
+      "That extinction must have been caused by impact"
+     ],
+     "answerIndex": 1,
+     "explanation": "Redox and organic matter can also enrich mercury.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "geochemical fingerprints of volcanism"
+      }
+     ]
+    }
+   ],
+   "coverage": [
+    {
+     "claimId": "C01",
+     "cardIds": [
+      "k1"
+     ],
+     "quizIds": [
+      "q1"
+     ]
+    },
+    {
+     "claimId": "C02",
+     "cardIds": [
+      "k2"
+     ],
+     "quizIds": [
+      "q2"
+     ]
+    },
+    {
+     "claimId": "C03",
+     "cardIds": [
+      "k3"
+     ],
+     "quizIds": [
+      "q3"
+     ]
+    },
+    {
+     "claimId": "C04",
+     "cardIds": [
+      "k4"
+     ],
+     "quizIds": [
+      "q4"
+     ]
+    },
+    {
+     "claimId": "C05",
+     "cardIds": [
+      "k5"
+     ],
+     "quizIds": [
+      "q5"
+     ]
+    },
+    {
+     "claimId": "C06",
+     "cardIds": [
+      "k6"
+     ],
+     "quizIds": [
+      "q6"
+     ]
+    },
+    {
+     "claimId": "C07",
+     "cardIds": [
+      "k7"
+     ],
+     "quizIds": [
+      "q7"
+     ]
+    },
+    {
+     "claimId": "C08",
+     "cardIds": [
+      "k8"
+     ],
+     "quizIds": [
+      "q8"
+     ]
+    },
+    {
+     "claimId": "C09",
+     "cardIds": [
+      "k9"
+     ],
+     "quizIds": []
+    },
+    {
+     "claimId": "C10",
+     "cardIds": [
+      "k10"
+     ],
+     "quizIds": []
+    }
+   ],
+   "sources": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "note": "Mechanism and case narrative"
+    },
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "note": "Open entry treatment"
+    },
+    {
+     "sourceId": "iugs-timescale",
+     "note": "Boundary ages"
+    },
+    {
+     "sourceId": "langmuir-broecker-habitable",
+     "note": "Earth-system context"
+    }
+   ],
+   "datedFacts": [
+    {
+     "fact": "Cretaceous-Paleogene boundary age 66 Ma and Permian-Triassic boundary age about 252 Ma as used for the Chicxulub and end-Permian comparisons",
+     "asOf": "2026-12-31",
+     "sourceId": "iugs-timescale"
+    }
+   ],
+   "code": {
+    "language": "python",
+    "title": "Impact energy estimate",
+    "code": "import math\nfor d_km in [0.1, 1.0, 10.0]:\n    r = d_km*1000/2\n    mass = 4/3*math.pi*r**3*3000\n    energy = 0.5*mass*(20000**2)\n    print(d_km, f'{mass:.3e} kg', f'{energy:.3e} J', f'{energy/4.184e15:.3e} Mt')",
+    "explanation": "Computes mass and kinetic energy for spherical impactors and converts joules to megatons of TNT for scale."
+   }
+  },
+  {
+   "id": "E38",
+   "slug": "fossil-record-evolution-evidence",
+   "title": "Fossil record, evolution evidence (Earth-history interface)",
+   "half": "earth",
+   "sectionId": "earth-d",
+   "sectionTitle": "Earth history",
+   "prereqs": [
+    "E04",
+    "E08"
+   ],
+   "accelerated": false,
+   "hours": 3,
+   "question": "What does the fossil record actually show about the history of life, given that fossilization is rare and sampling is uneven?",
+   "summary": "Fossils are a biased sample filtered by anatomy, environment, burial, rock survival, exposure, and collecting. Read with stratigraphy and sampling correction, they show ordered first and last appearances, transitional combinations of traits, and changing diversity through time. The record is incomplete in detail and still decisive about sequence and relatedness.",
+   "entry": {
+    "invitation": "Most organisms leave no fossil at all, yet the fossils that survive appear in a consistent order in rocks worldwide.",
+    "whyItMatters": "This unit separates what the rock record can prove from what it cannot: exact ancestry of every species is usually beyond reach, while succession, transitions, and diversity change are testable with counts, ranges, and independent dating.",
+    "shortAnswer": "Fossilization favours organisms with hard parts, living where sediment accumulates, buried quickly, and later exposed in accessible rock. Soft-bodied, upland, rare, or small organisms are systematically under-recorded, so absence from a bed is weak evidence of absence from Earth. Even so, superposition and radiometric dating show a repeatable global order: trilobites before dinosaurs, dinosaurs before hominins, flowering plants expanding only in the Cretaceous. Transitional fossils combine traits in mosaic fashion, such as feathered dinosaurs with teeth and clawed hands, or early whales with land-mammal ankles and reduced hind limbs; they need not be direct ancestors to document trait acquisition. Diversity curves must correct for rock area, sampling intensity, and taxonomic practice, using methods such as rarefaction and occurrence-based standardization. First appearances underestimate true origins and last appearances predate true extinctions, an effect called range truncation. With those corrections stated, the fossil record, comparative anatomy, biogeography, and molecular phylogenies converge on common descent with modification over deep time.",
+    "canSay": [
+     "Explain the main biases between a living community and a fossil assemblage.",
+     "Use range charts, first and last appearances, and sampling correction correctly.",
+     "Describe transitional fossils as trait mosaics, not half-formed organisms."
+    ],
+    "shouldNotClaim": [
+     "Claim a gap in sampling disproves an otherwise ordered succession.",
+     "Name a particular fossil as the direct ancestor without exceptional evidence.",
+     "Compare raw fossil counts between intervals with very different rock records."
+    ],
+    "whereThisLands": "The fossil record is a filtered archive: incomplete for individuals, powerful for sequence, transitions, and diversity when sampling is treated quantitatively."
+   },
+   "claims": [
+    {
+     "id": "C01",
+     "claim": "Fossilization favours hard parts, rapid burial, sedimentary settings, rock survival, exposure, and collecting effort."
+    },
+    {
+     "id": "C02",
+     "claim": "Superposition and radiometric dating give a globally repeatable order of first and last appearances."
+    },
+    {
+     "id": "C03",
+     "claim": "Transitional fossils show mosaic combinations of ancestral and derived traits, not half-formed organisms."
+    },
+    {
+     "id": "C04",
+     "claim": "A transitional fossil documents trait acquisition and need not be a direct ancestor of a later group."
+    },
+    {
+     "id": "C05",
+     "claim": "First appearances postdate true origins and last appearances predate true extinctions because sampling is finite."
+    },
+    {
+     "id": "C06",
+     "claim": "Raw diversity counts track rock area and sampling intensity as well as biological diversity."
+    },
+    {
+     "id": "C07",
+     "claim": "Rarefaction and occurrence standardization compare diversity at equal sampling effort."
+    },
+    {
+     "id": "C08",
+     "claim": "Exceptional deposits preserve soft tissues and narrow, but do not remove, preservation bias."
+    },
+    {
+     "id": "C09",
+     "claim": "Fossil succession, anatomy, biogeography, and molecular phylogeny independently converge on common descent."
+    },
+    {
+     "id": "C10",
+     "claim": "Extinction and origination rates from ranges require correction for truncation and uneven intervals."
+    }
+   ],
+   "sections": [
+    {
+     "id": "mechanism",
+     "title": "Mechanisms: from living community to fossil assemblage",
+     "bullets": [
+      {
+       "text": "Decay, scavenging, dissolution, and transport destroy most remains before burial. Shells, bones, teeth, wood, and pollen survive disproportionately, so a fossil assemblage over-represents hard-bodied, abundant organisms from depositional environments such as floodplains, deltas, lakes, and shallow seas.",
+       "claimIds": [
+        "C01"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "earle-physical-geology-2e",
+         "locator": "fossils and preservation"
+        }
+       ]
+      },
+      {
+       "text": "Burial is only the first filter. Sediment must lithify, escape erosion and metamorphism, be uplifted or drilled, and then be found and identified. Each step varies by basin and interval, which is why fossil abundance maps geology and research effort as well as biology.",
+       "claimIds": [
+        "C01"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "earle-physical-geology-2e",
+         "locator": "fossils and preservation"
+        }
+       ]
+      },
+      {
+       "text": "Relative dating orders assemblages within a section, and radiometric ages tie sections to numerical time. The same succession recurs on different continents: Cambrian trilobite faunas precede Devonian fishes with limbs, which precede Mesozoic dinosaurs, which precede Cenozoic mammal radiations.",
+       "claimIds": [
+        "C02"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "marshak-earth-7e",
+         "locator": "geologic time and fossil succession"
+        },
+        {
+         "sourceId": "iugs-timescale",
+         "locator": "International Chronostratigraphic Chart: Phanerozoic boundaries"
+        }
+       ]
+      },
+      {
+       "text": "That order is a prediction test, not a filing convention. A verified rabbit in undisturbed Cambrian strata would overturn the succession; instead, new discoveries repeatedly fall inside or modestly extend known ranges, as feathered dinosaurs did within theropod history.",
+       "claimIds": [
+        "C02"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "marshak-earth-7e",
+         "locator": "geologic time and fossil succession"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "evidence",
+     "title": "Evidence: succession and transitional traits",
+     "bullets": [
+      {
+       "text": "Transitional forms combine traits mosaically. Archaeopteryx had feathers and wings with teeth, clawed fingers, and a long bony tail; early whales retained land-mammal ankle structure while limbs reduced and nostrils migrated. Evolution modifies systems piecemeal, so mosaics are expected.",
+       "claimIds": [
+        "C03"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "marshak-earth-7e",
+         "locator": "fossil record and evolution"
+        }
+       ]
+      },
+      {
+       "text": "A fossil on a side branch still documents the order in which traits evolved. Direct ancestry is rarely demonstrable because unsampled populations intervene; the assessable claim is that forms with intermediate trait combinations existed at intermediate times in plausible environments.",
+       "claimIds": [
+        "C04"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "marshak-earth-7e",
+         "locator": "fossil record and evolution"
+        }
+       ]
+      },
+      {
+       "text": "Exceptional deposits such as Burgess Shale-type faunas, Solnhofen limestone, and amber preserve soft anatomy, behaviour traces, or colour-pattern evidence. They reveal diversity invisible elsewhere and warn that ordinary assemblages are minimum estimates, especially for soft-bodied groups.",
+       "claimIds": [
+        "C08"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "marshak-earth-7e",
+         "locator": "exceptional fossil preservation"
+        }
+       ]
+      },
+      {
+       "text": "Trace fossils record activity rather than bodies: tracks, burrows, borings, coprolites, and root traces. They extend evidence to organisms and behaviours rarely preserved directly, but assigning a trace to a precise maker usually carries larger uncertainty than identifying body fossils.",
+       "claimIds": [
+        "C08"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "marshak-earth-7e",
+         "locator": "exceptional fossil preservation"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "quantitative",
+     "title": "Quantitative reasoning: sampling and ranges",
+     "bullets": [
+      {
+       "text": "Finite sampling truncates ranges. If a taxon is found at five horizons, its true origin is probably before the first find and its extinction after the last, with the likely extension shrinking as occurrences become denser and more evenly spaced.",
+       "claimIds": [
+        "C05"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "earle-physical-geology-2e",
+         "locator": "fossil ranges and geologic time"
+        }
+       ]
+      },
+      {
+       "text": "Raw genus counts per interval rise with the area of sedimentary rock available and the number of collections made. Comparing a well-exposed, intensely studied interval with a poorly exposed one without correction confuses archive size with biological diversity.",
+       "claimIds": [
+        "C06"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "earle-physical-geology-2e",
+         "locator": "fossil record and diversity"
+        }
+       ]
+      },
+      {
+       "text": "Rarefaction asks how many taxa would be expected in a subsample of fixed size drawn from each assemblage. Standardizing to equal occurrences removes part of the effort effect, though it cannot recover taxa from environments never preserved or sampled.",
+       "claimIds": [
+        "C07"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "earle-physical-geology-2e",
+         "locator": "fossil diversity and sampling"
+        }
+       ]
+      },
+      {
+       "text": "Rates need time denominators. Ten originations in a two-million-year stage and ten in a ten-million-year stage imply fivefold different per-million-year rates, and stage durations themselves carry dating uncertainty that propagates into the rate estimate.",
+       "claimIds": [
+        "C10"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "earle-physical-geology-2e",
+         "locator": "fossil ranges and geologic time"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "limits",
+     "title": "Limits: gaps, ancestors, and convergence",
+     "bullets": [
+      {
+       "text": "Absence claims need a sampling model. Missing soft-bodied upland organisms from marine shale says little, whereas repeated absence of abundant hard-shelled taxa from many suitable, well-collected beds is stronger evidence they had not yet evolved or had disappeared.",
+       "claimIds": [
+        "C05"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "earle-physical-geology-2e",
+         "locator": "fossil ranges and geologic time"
+        }
+       ]
+      },
+      {
+       "text": "Phylogeny from anatomy and molecules predicts fossil order independently of stratigraphy. When molecular divergence estimates, morphological trees, and first appearances broadly agree, and disagreements localize to poorly sampled groups, the convergence strengthens common-descent inference.",
+       "claimIds": [
+        "C09"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "langmuir-broecker-habitable",
+         "locator": "history of life and evolution"
+        }
+       ]
+      },
+      {
+       "text": "Biogeography adds a geographic test: marsupial dominance in Australia, endemic island radiations, and fossil relatives on formerly connected continents match plate reconstructions. Distribution is historical evidence, not merely present climate preference, because related forms track past connections.",
+       "claimIds": [
+        "C09"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "langmuir-broecker-habitable",
+         "locator": "history of life and evolution"
+        }
+       ]
+      },
+      {
+       "text": "The record cannot usually resolve generation-by-generation change or prove that one named fossil population parented another. It resolves sequence, trait order, rates at geologic resolution, and ecological turnover, which are the claims this unit assesses.",
+       "claimIds": [
+        "C04"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "marshak-earth-7e",
+         "locator": "fossil record and evolution"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "diagrams": [
+    {
+     "id": "d1",
+     "title": "Range chart with truncation",
+     "kind": "timeline",
+     "spec": "Range chart, x-axis age Ma 500 to 0 (reversed). Illustrative schematic taxa (labelled schematic, not measured ranges), observed first-last Ma and occurrence count n: A 480-420, n=12; B 450-380, n=6; C 400-300, n=20; D 360-250, n=8; E 300-200, n=15; F 250-66, n=25; G 200-100, n=7; H 150-0, n=30; I 100-0, n=18; J 66-0, n=22. Pale extension each end = observed range/(n-1) Ma (heuristic, stated on figure). Mark two exceptional-deposit horizons at 508 Ma and 150 Ma.",
+     "caption": "Schematic range chart: observed ranges are minimum ranges; denser sampling narrows the likely extension. Values are illustrative, not a measured dataset.",
+     "alt": "Schematic timeline figure — Range chart with truncation: Schematic range chart: observed ranges are minimum ranges; denser sampling narrows the likely extension.",
+     "labels": {
+      "x": "Age (Ma before present, reversed)",
+      "y": "Taxon observed range",
+      "series": "Observed ranges with sampling extensions; exceptional-deposit horizons marked"
+     }
+    },
+    {
+     "id": "d2",
+     "title": "Rarefaction curves",
+     "kind": "plot",
+     "spec": "Rarefaction plot, x subsample occurrences 0-118, y expected taxa. Assemblage A counts [40,30,20,10,5,5,3,2,2,1] (N=118, 10 taxa); assemblage B counts [80,15,8,5,4,3,2,1] (N=118, 8 taxa). Compute E[S_n]=sum_i (1 - C(N-Ni,n)/C(N,n)). Checkpoints: n=10, A=4.77, B=3.42; n=30, A=7.24, B=5.66; n=50, A=8.45, B=6.73; n=80, A=9.44, B=7.53. Mark comparison at n=50.",
+     "caption": "Equal-effort comparison can reverse a raw-count diversity ranking.",
+     "alt": "Schematic plot figure — Rarefaction curves: Equal-effort comparison can reverse a raw-count diversity ranking.",
+     "labels": {
+      "x": "Subsampled occurrences",
+      "y": "Expected taxa",
+      "series": "Rarefaction curves for assemblages A and B compared at equal effort"
+     }
+    }
+   ],
+   "practice": {
+    "title": "Rarefy two assemblages",
+    "prompt": "Assemblage A has taxon counts [50,50]; assemblage B has counts [34,33,33]. Both total 100 occurrences. Which has higher expected richness in a subsample of 2 occurrences drawn without replacement? Compute both expectations.",
+    "checker": {
+     "type": "numeric",
+     "expected": 1.67,
+     "tolerance": 0.05,
+     "unit": "taxa (assemblage B)"
+    },
+    "rubric": [
+     "Computes probability both draws are same taxon",
+     "Uses without-replacement combinations",
+     "Reports expected richness for both assemblages",
+     "Identifies B as richer at equal effort"
+    ],
+    "solution": "A: P(same)=2*C(50,2)/C(100,2)=0.495, expected richness 1.505. B: P(same)=[C(34,2)+2*C(33,2)]/C(100,2)=0.327, expected 1.673. B is richer at equal effort despite equal totals."
+   },
+   "cards": [
+    {
+     "id": "k1",
+     "front": "Which organisms fossilize most readily?",
+     "back": "Abundant hard-bodied organisms buried quickly in accumulating sediment, in rock later exposed and collected.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "fossils and preservation"
+      }
+     ]
+    },
+    {
+     "id": "k2",
+     "front": "What does global fossil succession show?",
+     "back": "A repeatable order of first and last appearances, tied by superposition and radiometric dating across continents.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "geologic time and fossil succession"
+      }
+     ]
+    },
+    {
+     "id": "k3",
+     "front": "What is a transitional fossil?",
+     "back": "A form with a mosaic of ancestral and derived traits, documenting piecemeal trait acquisition.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "fossil record and evolution"
+      }
+     ]
+    },
+    {
+     "id": "k4",
+     "front": "Must a transitional fossil be a direct ancestor?",
+     "back": "No. Side-branch forms still show intermediate trait combinations existed at intermediate times.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "fossil record and evolution"
+      }
+     ]
+    },
+    {
+     "id": "k5",
+     "front": "What is range truncation?",
+     "back": "Finite sampling makes first appearances postdate origins and last appearances predate true extinctions.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "fossil ranges and geologic time"
+      }
+     ]
+    },
+    {
+     "id": "k6",
+     "front": "Why can raw diversity counts mislead?",
+     "back": "They track rock area, exposure, and collecting effort as well as biological diversity.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "fossil record and diversity"
+      }
+     ]
+    },
+    {
+     "id": "k7",
+     "front": "What does rarefaction do?",
+     "back": "It estimates expected taxa at a fixed subsample size so assemblages compare at equal effort.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "fossil diversity and sampling"
+      }
+     ]
+    },
+    {
+     "id": "k8",
+     "front": "What do exceptional deposits add?",
+     "back": "Soft tissues and behaviours invisible in ordinary assemblages, narrowing but not removing bias.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "exceptional fossil preservation"
+      }
+     ]
+    },
+    {
+     "id": "k9",
+     "front": "Name independent lines converging on common descent.",
+     "back": "Fossil succession, comparative anatomy, biogeography, and molecular phylogeny.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "history of life and evolution"
+      }
+     ]
+    },
+    {
+     "id": "k10",
+     "front": "Why do rates need stage durations?",
+     "back": "Counts per interval must divide by millions of years, with dating uncertainty propagated.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "fossil ranges and geologic time"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q1",
+     "question": "A fossil assemblage most strongly over-represents organisms that were:",
+     "options": [
+      "Soft-bodied, rare, and living on high uplands",
+      "Tiny, solitary, and dissolved before burial",
+      "Nocturnal, migratory, and avoiding all sediment",
+      "Hard-bodied, abundant, and buried in sediment"
+     ],
+     "answerIndex": 3,
+     "explanation": "Preservation filters favour hard parts and burial.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "fossils and preservation"
+      }
+     ]
+    },
+    {
+     "id": "q2",
+     "question": "Global fossil succession is best described as:",
+     "options": [
+      "A repeatable order confirmed by dating",
+      "A random order differing on every continent",
+      "An ordering imposed by museum display choices",
+      "A sequence known only from one local quarry"
+     ],
+     "answerIndex": 0,
+     "explanation": "Superposition plus radiometric ages repeat worldwide.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "geologic time and fossil succession"
+      }
+     ]
+    },
+    {
+     "id": "q3",
+     "question": "Archaeopteryx is transitional because it combines:",
+     "options": [
+      "A beak and hollow bones with mammal fur",
+      "Scales and gills with fully modern bird anatomy",
+      "Four walking legs with a whale-like fluke tail",
+      "Feathers and wings with teeth and clawed fingers"
+     ],
+     "answerIndex": 3,
+     "explanation": "Mosaic traits are the expected pattern.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "fossil record and evolution"
+      }
+     ]
+    },
+    {
+     "id": "q4",
+     "question": "A side-branch transitional fossil still demonstrates:",
+     "options": [
+      "Direct parentage of every later descendant",
+      "That evolution proceeded in a single straight line",
+      "Intermediate trait combinations existed in time",
+      "Exact generation counts between two species"
+     ],
+     "answerIndex": 2,
+     "explanation": "Trait order does not require direct ancestry.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "fossil record and evolution"
+      }
+     ]
+    },
+    {
+     "id": "q5",
+     "question": "If sampling is sparse, a taxon's observed range will usually:",
+     "options": [
+      "Underestimate its true temporal range",
+      "Exactly equal its true temporal range",
+      "Extend beyond its origin and extinction",
+      "Reveal soft tissues in every interval"
+     ],
+     "answerIndex": 0,
+     "explanation": "First and last finds truncate true ranges.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "fossil ranges and geologic time"
+      }
+     ]
+    },
+    {
+     "id": "q6",
+     "question": "Raw fossil counts can rise in an interval because:",
+     "options": [
+      "Every species necessarily became more diverse",
+      "Fossilization stopped filtering by anatomy",
+      "Dating uncertainty vanished entirely",
+      "More rock exposed and more collecting done"
+     ],
+     "answerIndex": 3,
+     "explanation": "Archive size affects counts; correction is needed.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "fossil record and diversity"
+      }
+     ]
+    },
+    {
+     "id": "q7",
+     "question": "Rarefaction compares assemblages by:",
+     "options": [
+      "Total rock volume in each basin sampled",
+      "Expected taxa at equal subsample size",
+      "Age of the oldest fossil in each place",
+      "Number of museums holding the specimens"
+     ],
+     "answerIndex": 1,
+     "explanation": "Equal effort removes part of sampling bias.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "fossil diversity and sampling"
+      }
+     ]
+    },
+    {
+     "id": "q8",
+     "question": "Which combination independently supports common descent?",
+     "options": [
+      "Succession alone with no other evidence lines",
+      "Succession, anatomy, biogeography, molecular trees",
+      "Present climate preference and body size only",
+      "Museum labels and textbook chapter order"
+     ],
+     "answerIndex": 1,
+     "explanation": "Independent methods converge on the same history.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "history of life and evolution"
+      }
+     ]
+    }
+   ],
+   "coverage": [
+    {
+     "claimId": "C01",
+     "cardIds": [
+      "k1"
+     ],
+     "quizIds": [
+      "q1"
+     ]
+    },
+    {
+     "claimId": "C02",
+     "cardIds": [
+      "k2"
+     ],
+     "quizIds": [
+      "q2"
+     ]
+    },
+    {
+     "claimId": "C03",
+     "cardIds": [
+      "k3"
+     ],
+     "quizIds": [
+      "q3"
+     ]
+    },
+    {
+     "claimId": "C04",
+     "cardIds": [
+      "k4"
+     ],
+     "quizIds": [
+      "q4"
+     ]
+    },
+    {
+     "claimId": "C05",
+     "cardIds": [
+      "k5"
+     ],
+     "quizIds": [
+      "q5"
+     ]
+    },
+    {
+     "claimId": "C06",
+     "cardIds": [
+      "k6"
+     ],
+     "quizIds": [
+      "q6"
+     ]
+    },
+    {
+     "claimId": "C07",
+     "cardIds": [
+      "k7"
+     ],
+     "quizIds": [
+      "q7"
+     ]
+    },
+    {
+     "claimId": "C08",
+     "cardIds": [
+      "k8"
+     ],
+     "quizIds": []
+    },
+    {
+     "claimId": "C09",
+     "cardIds": [
+      "k9"
+     ],
+     "quizIds": [
+      "q8"
+     ]
+    },
+    {
+     "claimId": "C10",
+     "cardIds": [
+      "k10"
+     ],
+     "quizIds": []
+    }
+   ],
+   "sources": [
+    {
+     "sourceId": "marshak-earth-7e",
+     "note": "Succession and cases"
+    },
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "note": "Open entry treatment"
+    },
+    {
+     "sourceId": "iugs-timescale",
+     "note": "Numerical timescale"
+    },
+    {
+     "sourceId": "langmuir-broecker-habitable",
+     "note": "Earth-life context"
+    }
+   ],
+   "datedFacts": [
+    {
+     "fact": "Phanerozoic succession order (trilobite faunas before dinosaurs before hominins) tied to numerical boundary ages",
+     "asOf": "2026-12-31",
+     "sourceId": "iugs-timescale"
+    }
+   ],
+   "code": {
+    "language": "python",
+    "title": "Rarefaction by simulation",
+    "code": "import random\nrandom.seed(7)\ncounts=[40,30,20,10,5,5,3,2,2,1]\npool=[]\nfor taxon,c in enumerate(counts): pool += [taxon]*c\nfor n in [10,30,50,80]:\n    trials=[len(set(random.sample(pool,n))) for _ in range(2000)]\n    print(n, round(sum(trials)/len(trials),2))",
+    "explanation": "Estimates expected taxa in subsamples of fixed size, showing diversity saturating as effort grows."
+   }
+  }
+ ]
+}

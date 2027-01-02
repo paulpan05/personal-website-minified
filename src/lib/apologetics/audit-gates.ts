@@ -1,5 +1,5 @@
 import type { ApologeticsUnit } from '@/lib/apologetics/types'
-import { APOLOGETICS_GLOSSARY } from '@/lib/apologetics/glossary'
+import type { GlossaryTerm } from '@/lib/apologetics/glossary'
 import { entryText, glossaryTermsUsed } from '@/lib/apologetics/readability'
 import {
   formatLectureTimestamp,
@@ -214,10 +214,11 @@ const POLYSEMOUS_TERMS = [
 
 export function glossarySenseErrors(
   units: readonly ApologeticsUnit[],
+  glossary: readonly GlossaryTerm[],
 ): string[] {
   const errors: string[] = []
   for (const term of POLYSEMOUS_TERMS) {
-    const entry = APOLOGETICS_GLOSSARY.find(
+    const entry = glossary.find(
       (g) => g.term.toLowerCase() === term,
     )
     if (!entry?.units?.length) {
@@ -226,9 +227,9 @@ export function glossarySenseErrors(
   }
   for (const unit of units) {
     if (!unit.entry) continue
-    const shown = glossaryTermsUsed(entryText(unit.entry), unit.id)
+    const shown = glossaryTermsUsed(entryText(unit.entry), unit.id, glossary)
     for (const term of shown) {
-      const entry = APOLOGETICS_GLOSSARY.find((g) => g.term === term)
+      const entry = glossary.find((g) => g.term === term)
       if (entry?.units && !entry.units.includes(unit.id)) {
         errors.push(
           `${unit.id}: glossary "${term}" shown outside its sense allowlist`,

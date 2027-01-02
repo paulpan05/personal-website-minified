@@ -37,8 +37,8 @@ import {
   entryReadingMinutes,
   type ObjectionIndexEntry,
 } from '@/lib/apologetics/platform'
-import { APOLOGETICS_GLOSSARY, GLOSSARY_BY_TERM } from '@/lib/apologetics/glossary'
-import { entryText, glossaryTermsUsed, wordCount } from '@/lib/apologetics/readability'
+import type { GlossaryTerm } from '@/lib/apologetics/glossary'
+import { entryText, wordCount } from '@/lib/apologetics/readability'
 import {
   buildCardQueue,
   DEFAULT_NEW_CARDS_PER_DAY,
@@ -360,7 +360,7 @@ export function ApologeticsHome({
           here in plain English.
         </p>
         <dl className="apologetics-glossary">
-          {APOLOGETICS_GLOSSARY.map((entry) => (
+          {data.glossary.map((entry) => (
             <div key={entry.term} id={`glossary-${entry.term.toLowerCase().replace(/\s+/g, '-')}`}>
               <dt>{entry.term}</dt>
               <dd>{entry.definition}</dd>
@@ -469,10 +469,16 @@ function ArgumentMap({ unit }: { unit: ApologeticsUnit }) {
  * Glossary terms used here are defined at the foot of the entry
  * so no reader needs the audit vocabulary to start.
  */
-function UnitEntryLayer({ unit }: { unit: ApologeticsUnit }) {
+function UnitEntryLayer({
+  unit,
+  glossaryTerms,
+}: {
+  unit: ApologeticsUnit
+  glossaryTerms: GlossaryTerm[]
+}) {
   const entry = unit.entry
   if (!entry) return null
-  const terms = glossaryTermsUsed(entryText(entry), unit.id)
+  const terms = glossaryTerms
   return (
     <section aria-label="The short version" className="apologetics-entry">
       <p className="apologetics-meta">
@@ -506,15 +512,12 @@ function UnitEntryLayer({ unit }: { unit: ApologeticsUnit }) {
         <details className="apologetics-entry-glossary">
           <summary>Words used above, in plain English</summary>
           <dl className="apologetics-glossary">
-            {terms.map((term) => {
-              const def = GLOSSARY_BY_TERM.get(term.toLowerCase())
-              return def ? (
-                <div key={term}>
-                  <dt>{def.term}</dt>
-                  <dd>{def.definition}</dd>
-                </div>
-              ) : null
-            })}
+            {terms.map((def) => (
+              <div key={def.term}>
+                <dt>{def.term}</dt>
+                <dd>{def.definition}</dd>
+              </div>
+            ))}
           </dl>
         </details>
       )}
@@ -529,11 +532,13 @@ export function ApologeticsUnitPage({
   homeHref,
   trackTitle,
   lecture,
+  glossaryTerms,
 }: {
   unit: ApologeticsUnit
   homeHref: string
   trackTitle: string
   lecture: ApologeticsLectureEntry | null
+  glossaryTerms: GlossaryTerm[]
 }) {
   const { ctx, error } = useApologeticsState()
   const status = unitStatus(ctx, unit)
@@ -576,7 +581,7 @@ export function ApologeticsUnitPage({
         </p>
       </header>
 
-      <UnitEntryLayer unit={unit} />
+      <UnitEntryLayer unit={unit} glossaryTerms={glossaryTerms} />
 
       {lecture && <ApologeticsLecturePlayer lecture={lecture} />}
 

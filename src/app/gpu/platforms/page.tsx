@@ -5,6 +5,8 @@ import { SectionFallback } from '@/components/Study/SectionFallback'
 import GpuPlatformsSection from '@/components/Study/GpuPlatformsSection'
 import { assertStudyHost } from '@/lib/study/host-guard'
 import { sectionPageTitle, studyMetadata } from '@/lib/study/page-meta'
+import { loadGpuPlatformsContent } from '@/lib/study/content-data'
+import { STUDY_HUB_META } from '@/lib/study/content-meta'
 
 export const dynamic = 'force-dynamic'
 
@@ -22,6 +24,7 @@ export async function generateMetadata({
 
 export default async function GpuPlatformsStudyPage() {
   await assertStudyHost()
+  const content = await loadGpuPlatformsContent()
   return (
     <StudyGate
       backHref="/"
@@ -46,7 +49,7 @@ export default async function GpuPlatformsStudyPage() {
       }
     >
       <Suspense fallback={<SectionFallback route="/gpu/platforms" />}>
-        <GpuPlatformsSection />
+        <GpuPlatformsSection content={content} unitTitles={STUDY_HUB_META.gpu.unitTitles} />
       </Suspense>
     </StudyGate>
   )

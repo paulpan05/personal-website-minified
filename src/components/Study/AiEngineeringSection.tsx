@@ -12,20 +12,18 @@ import {
   RubricPromptList,
 } from '@/components/Study/RubricPractice'
 import { useEstimatorFields as useFields } from '@/lib/study/use-estimator-fields'
-import {
-  AI_EXERCISES,
-  AI_SOURCES,
-  CARDS,
-  PRACTICE,
-  QUIZ,
-  UNITS,
-} from '@/lib/study/ai-engineering/content'
 import { nextAiPractice } from '@/lib/study/ai-engineering/next-practice'
-import { AI_RUBRICS } from '@/lib/study/ai-engineering/rubrics'
+
+import type { StudySectionContent } from '@/lib/study/types'
 
 const SECTION = 'ai-engineering' as const
 
-export default function AiEngineeringSection() {
+export default function AiEngineeringSection({
+  content,
+}: {
+  content: StudySectionContent
+}) {
+  const { units: UNITS, cards: CARDS, quiz: QUIZ, practice: PRACTICE, sourcesByKey: AI_SOURCES, exercises: AI_EXERCISES } = content
   return (
     <StudySection
       section={SECTION}
@@ -73,21 +71,28 @@ export default function AiEngineeringSection() {
         </>
       }
       todayPracticeNote="Work practice in unit order: judged simulation exercises for the calculation/implementation units, rubric design/diagnosis for parallelism placement, RAG, evals, agents, and data pipelines."
-      nextPractice={(state) => nextAiPractice(state)}
+      nextPractice={(state) => nextAiPractice(state, { units: UNITS, exercises: AI_EXERCISES, practice: PRACTICE })}
       practiceTab={{
         id: 'practice',
         label: 'Practice',
-        render: (ctx) => <Practice ctx={ctx} />,
+        render: (ctx) => <Practice ctx={ctx} content={content} />,
       }}
       extraTabs={[
-        { id: 'reference', label: 'Reference', render: () => <Reference /> },
+        { id: 'reference', label: 'Reference', render: () => <Reference content={content} /> },
       ]}
       footerNote="Exercises and rubrics are original problems traceable to the cited sources; scenario figures are hypothetical exercise assumptions. The Reference register (dated Dec 25, 2026) names the fast-staling areas — serving engines, quantization recipes, benchmarks, FSDP/XLA/JAX APIs, TPU generations — without reproducing versioned specifics; verify those against current official documentation."
     />
   )
 }
 
-function Practice({ ctx }: { ctx: SectionContext }) {
+function Practice({
+  ctx,
+  content,
+}: {
+  ctx: SectionContext
+  content: StudySectionContent
+}) {
+  const { units: UNITS, practice: PRACTICE, exercises: AI_EXERCISES } = content
   return (
     <section className="study-section">
       <h2>
@@ -147,7 +152,14 @@ function Practice({ ctx }: { ctx: SectionContext }) {
 }
 
 /** Standalone practice page body (/ai-engineering/practice/[itemId]): dispatches by kind. */
-export function AiProblem({ itemId }: { itemId: string }) {
+export function AiProblem({
+  itemId,
+  content,
+}: {
+  itemId: string
+  content: StudySectionContent
+}) {
+  const { exercises: AI_EXERCISES, practice: PRACTICE } = content
   if (AI_EXERCISES.some((e) => e.id === itemId)) {
     return (
       <CodeProblemPage
@@ -161,7 +173,7 @@ export function AiProblem({ itemId }: { itemId: string }) {
   }
   return (
     <RubricProblemPage
-      rubrics={AI_RUBRICS}
+      rubrics={content.rubrics}
       section={SECTION}
       prompts={PRACTICE}
       promptId={itemId}
@@ -204,7 +216,8 @@ function FieldInputs({
   )
 }
 
-function Reference() {
+function Reference({ content }: { content: StudySectionContent }) {
+  const { units: UNITS, sourcesByKey: AI_SOURCES } = content
   const model = useFields('ai-model', [
     ['Layers', '32', { min: 0, exclusiveMin: true, integer: true }],
     ['Model width d', '4096', { min: 0, exclusiveMin: true, integer: true }],

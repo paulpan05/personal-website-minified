@@ -19,14 +19,10 @@ import {
   type LibraryReferenceTable,
   type LibraryTableRow,
 } from '@/lib/study/library'
-import { LIBRARY_TABLES } from '@/lib/study/library-tables'
-import { DSA_UNITS } from '@/lib/dsa/content'
+import type { LibraryContent } from '@/lib/study/types'
 import LibraryAssessment from '@/components/Study/LibraryAssessment'
 import ReferenceSources from '@/components/Study/ReferenceSources'
 
-function unitTitle(unitId: string): string {
-  return DSA_UNITS.find((u) => u.id === unitId)?.title ?? unitId
-}
 
 function GuaranteeBadge({ guarantee }: { guarantee: string }) {
   return (
@@ -132,7 +128,16 @@ function ReferenceTable({ table }: { table: LibraryReferenceTable }) {
  * LecturePlayer (progress keyed library/<family>/<language>) and
  * renders the bundled reference table.
  */
-export default function LibrarySection() {
+export default function LibrarySection({
+  content,
+  unitTitles,
+}: {
+  content: LibraryContent
+  /** DSA unit titles for related-unit links (hub metadata). */
+  unitTitles: Record<string, string>
+}) {
+  const { tables: LIBRARY_TABLES, cards, quiz } = content
+  const unitTitle = (unitId: string): string => unitTitles[unitId] ?? unitId
   const router = useRouter()
   const searchParams = useSearchParams()
   const languages = LIBRARY_LANGUAGES
@@ -256,6 +261,8 @@ export default function LibrarySection() {
             key={`${family.id}:${detailLanguage}`}
             familyId={family.id}
             practiceScope={detailLanguage}
+            allCards={cards}
+            allQuiz={quiz}
           />
           <h3>Related DSA units</h3>
           <ul>

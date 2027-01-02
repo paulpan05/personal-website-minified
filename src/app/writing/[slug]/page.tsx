@@ -3,6 +3,7 @@ import { headers } from 'next/headers'
 import { notFound } from 'next/navigation'
 import { WritingArticle } from '@/components/Writing/WritingApp'
 import { findRenderablePiece } from '@/lib/writing/series'
+import { loadWritingPiece } from '@/lib/writing/unit-data'
 import { writingArticleMetadata } from '@/lib/writing/metadata'
 import { isDevServingHost } from '@/lib/study/hosts'
 
@@ -32,7 +33,8 @@ export default async function Page({
   const host = (await headers()).get('host') ?? ''
   if (!isDevServingHost(host)) notFound()
   const { slug } = await params
-  const piece = findRenderablePiece(slug)
+  if (!findRenderablePiece(slug)) notFound()
+  const piece = await loadWritingPiece(slug)
   if (!piece) notFound()
   return <WritingArticle host={host} piece={piece} />
 }

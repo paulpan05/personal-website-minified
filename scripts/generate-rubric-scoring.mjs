@@ -66,35 +66,39 @@ register(
 )
 
 const lib = async (path) =>
-  import(pathToFileURL(join(ROOT, 'src/lib', path)).href)
+  import(
+    pathToFileURL(
+      path.startsWith('content/') ? join(ROOT, path) : join(ROOT, 'src/lib', path),
+    ).href,
+  )
 
 /** Section key -> [module path, export name]. Mirrors the keys of
  * RUBRICS_BY_SECTION in src/lib/study/rubric-registry.ts. */
 const SOURCES = {
-  'system-design': ['study/system-design/rubrics.ts', 'SYSTEM_DESIGN_RUBRICS'],
-  leadership: ['study/leadership/rubrics.ts', 'LEADERSHIP_RUBRICS'],
-  'ai-engineering': ['study/ai-engineering/rubrics.ts', 'AI_RUBRICS'],
-  gpu: ['study/gpu/rubrics.ts', 'GPU_RUBRICS'],
-  mobile: ['study/mobile/rubrics.ts', 'MOBILE_RUBRICS'],
-  reliability: ['study/reliability/rubrics.ts', 'RELIABILITY_RUBRICS'],
-  'distributed-deep': ['study/distributed-deep/rubrics.ts', 'DISTRIBUTED_RUBRICS'],
-  'agentic-engineering': ['study/agentic-engineering/content.ts', 'AGENTIC_RUBRICS'],
-  'agentic-platforms': ['study/agentic-platforms/content.ts', 'PLATFORM_RUBRICS'],
-  apologetics: ['apologetics/content.ts', 'APOLOGETICS_RUBRICS'],
+  'system-design': ['content/study/system-design/rubrics.ts', 'SYSTEM_DESIGN_RUBRICS'],
+  leadership: ['content/study/leadership/rubrics.ts', 'LEADERSHIP_RUBRICS'],
+  'ai-engineering': ['content/study/ai-engineering/rubrics.ts', 'AI_RUBRICS'],
+  gpu: ['content/study/gpu/rubrics.ts', 'GPU_RUBRICS'],
+  mobile: ['content/study/mobile/rubrics.ts', 'MOBILE_RUBRICS'],
+  reliability: ['content/study/reliability/rubrics.ts', 'RELIABILITY_RUBRICS'],
+  'distributed-deep': ['content/study/distributed-deep/rubrics.ts', 'DISTRIBUTED_RUBRICS'],
+  'agentic-engineering': ['content/study/agentic-engineering/content.ts', 'AGENTIC_RUBRICS'],
+  'agentic-platforms': ['content/study/agentic-platforms/content.ts', 'PLATFORM_RUBRICS'],
+  apologetics: ['apologetics/content.ts', 'loadApologeticsRubrics'],
   history: ['history/rubrics.ts', 'loadHistoryRubrics'],
-  literature: ['literature/content.ts', 'LITERATURE_RUBRICS'],
-  art: ['art/rubrics.ts', 'ART_RUBRICS'],
+  literature: ['literature/content.ts', 'loadLiteratureRubrics'],
+  art: ['art/rubrics.ts', 'loadArtRubrics'],
   physics: ['physics/rubrics.ts', 'loadPhysicsRubrics'],
-  'econ-micro-theory': ['economics/section-01-rubrics.ts', 'RUBRICS'],
-  'econ-macroeconomics': ['economics/section-02-rubrics.ts', 'RUBRICS'],
-  'econ-money-banking': ['economics/section-11-rubrics.ts', 'RUBRICS'],
-  'econ-personal-finance': ['economics/section-16-rubrics.ts', 'RUBRICS'],
+  'econ-micro-theory': ['economics/unit-data.ts', 'loadEconomicsRubrics', 1],
+  'econ-macroeconomics': ['economics/unit-data.ts', 'loadEconomicsRubrics', 2],
+  'econ-money-banking': ['economics/unit-data.ts', 'loadEconomicsRubrics', 11],
+  'econ-personal-finance': ['economics/unit-data.ts', 'loadEconomicsRubrics', 16],
 }
 
 const scoring = {}
-for (const [section, [path, name]] of Object.entries(SOURCES)) {
+for (const [section, [path, name, arg]] of Object.entries(SOURCES)) {
   const exported = (await lib(path))[name]
-  const rubrics = typeof exported === 'function' ? await exported() : exported
+  const rubrics = typeof exported === 'function' ? await exported(arg) : exported
   if (!Array.isArray(rubrics)) throw new Error(`${path}: ${name} not an array`)
   scoring[section] = rubrics.map((r) => ({
     promptId: r.promptId,

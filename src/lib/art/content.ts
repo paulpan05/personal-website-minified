@@ -1,15 +1,26 @@
-import { ART_UNIT_INDEX } from './index-data'
+import { loadContentObject } from '../content-store'
+import { ART_CONTENT_PIN, ART_UNIT_INDEX } from './index-data'
 import { ART_SECTIONS, artSectionByNumber } from './sections'
 import type { ArtUnit, ArtUnitMeta } from './types'
 
 /**
- * Art content access. The metadata index is imported statically
- * (hub, section pages, counts); full unit bodies live in one
- * generated file per section and are loaded on demand server-side,
- * so a unit page never bundles the whole curriculum.
+ * Art content access. The metadata index + content pin are imported
+ * statically (hub, section pages, counts); full unit bodies live in
+ * `public/art-content/section-<nn>.json` and are loaded server-side
+ * through the Workers static-assets binding (see
+ * src/lib/content-store.ts), NOT imported: importing the ~7 MB
+ * corpus — statically or via dynamic per-section imports — bundles
+ * it into the single Worker script and broke the 65,536 KiB upload
+ * limit. `run_worker_first` in wrangler.jsonc plus the scoped
+ * middleware in src/middleware.ts (and the
+ * /art-content/[...path] route) keep the raw corpus from being
+ * served publicly; the ASSETS binding fetch still reaches the
+ * files. A pinned section that fails to load throws
+ * ContentUnavailableError — never render an empty unit. Never
+ * import the loaders from a client component.
  */
 
-export { ART_UNIT_INDEX }
+export { ART_CONTENT_PIN, ART_UNIT_INDEX }
 
 const metaById = new Map(ART_UNIT_INDEX.map((u) => [u.id, u]))
 
@@ -21,31 +32,21 @@ export function artUnitsInSection(sectionNumber: number): ArtUnitMeta[] {
   return ART_UNIT_INDEX.filter((u) => u.section === sectionNumber)
 }
 
-type SectionModule = { [key: string]: ArtUnit[] }
-
-const SECTION_LOADERS: Record<number, () => Promise<SectionModule>> = {
-  1: () => import('./units/section-01'),
-  2: () => import('./units/section-02'),
-  3: () => import('./units/section-03'),
-  4: () => import('./units/section-04'),
-  5: () => import('./units/section-05'),
-  6: () => import('./units/section-06'),
-  7: () => import('./units/section-07'),
-  8: () => import('./units/section-08'),
-  9: () => import('./units/section-09'),
-  10: () => import('./units/section-10'),
-  11: () => import('./units/section-11'),
-  12: () => import('./units/section-12'),
-  13: () => import('./units/section-13'),
+interface ArtSectionFile {
+  section: number
+  units: ArtUnit[]
 }
 
 export async function loadArtSectionUnits(
   sectionNumber: number,
 ): Promise<ArtUnit[]> {
-  const loader = SECTION_LOADERS[sectionNumber]
-  if (!loader) return []
-  const mod = await loader()
-  return Object.values(mod)[0] ?? []
+  const key = `section-${String(sectionNumber).padStart(2, '0')}`
+  if (!ART_CONTENT_PIN.sections[key]) return []
+  const { units } = await loadContentObject<ArtSectionFile>(
+    ART_CONTENT_PIN,
+    `${key}.json`,
+  )
+  return units
 }
 
 export async function loadArtUnit(

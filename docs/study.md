@@ -30,7 +30,7 @@ only needed to save/sync progress:
   per-prompt answer sections. Lecture tiers are metadata-derived
   (see "Lecture hosting"); copy never states tier availability.
   Full module L1–L10; content in
-  `src/lib/study/leadership/`.
+  `content/study/leadership/`.
 - **AI Engineering** (`/ai-engineering`): ML systems from vetted
   papers (Vaswani, Hoffmann, Megatron/GPipe/Narayanan, ZeRO/FSDP,
   Micikevicius, Orca/PagedAttention/GQA, GPTQ/AWQ, speculative
@@ -44,7 +44,7 @@ only needed to save/sync progress:
   Honesty labels: checkpointing practice, production RAG, and
   agent failure taxonomy are labeled synthesis. Reference tab:
   sizing calculators and a dated fast-staling register.
-  Content in `src/lib/study/ai-engineering/`. Lecture tiers are
+  Content in `content/study/ai-engineering/`. Lecture tiers are
   metadata-derived (see "Lecture hosting"); units without an
   uploaded lecture render the explicit empty state.
 - **GPU Systems** (`/gpu`): vendor-neutral GPU concepts — PMPP 4th
@@ -77,7 +77,7 @@ only needed to save/sync progress:
   synthesis; vendor docs labeled). Reference tab:
   platform-decision matrix, image-sizing calculator, and a
   dated store-policy/privacy appendix (as of Dec 25, 2026).
-  Content in `src/lib/study/mobile/`. Lecture tiers are
+  Content in `content/study/mobile/`. Lecture tiers are
   metadata-derived (see "Lecture hosting"); units without an
   uploaded lecture render the explicit empty state.
 - **Reliability & Cost** (`/reliability`): production reliability /
@@ -93,7 +93,7 @@ only needed to save/sync progress:
   SLO/error-budget/burn-rate calculator. Vendor-adjacent sources
   (Observability Engineering, FinOps Framework, AWS
   Well-Architected pillars) are labeled and paired with
-  vendor-neutral sources. Content in `src/lib/study/reliability/`.
+  vendor-neutral sources. Content in `content/study/reliability/`.
   Lecture tiers are metadata-derived (see "Lecture hosting");
   units without an uploaded lecture render the explicit empty
   state.
@@ -112,7 +112,7 @@ only needed to save/sync progress:
   not included in v1. Rubric-only practice; Reference tab:
   evidence-label key, cost-per-solved-task calculator, dated
   fast-staling register (quarterly review; first review due March 2027). Content in
-  `src/lib/study/agentic-engineering/`. Lecture tiers are
+  `content/study/agentic-engineering/`. Lecture tiers are
   metadata-derived (see "Lecture hosting"); units without an
   uploaded lecture render the explicit empty state.
 - **Agentic Platforms** (`/agentic-platforms`): per-platform fluency
@@ -133,7 +133,7 @@ only needed to save/sync progress:
   required); Reference tab: vendor-doc reading rules, dated
   rename/status appendix (as of 2026-12-31), unverified-items
   register, quarterly refresh rule. Content in
-  `src/lib/study/agentic-platforms/`. Lecture tiers are
+  `content/study/agentic-platforms/`. Lecture tiers are
   metadata-derived via the generic registry wiring
   (`lectures/agentic-platforms/<unit-id>/metadata.json`); units
   without an uploaded lecture render the explicit empty state —
@@ -154,7 +154,7 @@ only needed to save/sync progress:
   methodology vs Jepsen reports as case material, Kreps et al.
   2011 predates modern Kafka (labeled). Reference tab: model/
   assumption table + caveats register. Content in
-  `src/lib/study/distributed-deep/`. Lecture tiers are
+  `content/study/distributed-deep/`. Lecture tiers are
   metadata-derived (see "Lecture hosting"); units without an
   uploaded lecture render the explicit empty state.
 - **GPU Platforms** (`/gpu/platforms`): the Language Library shape
@@ -203,9 +203,23 @@ explicit empty state. See "Lecture hosting" below.
   Language Library and GPU Platforms are a different shape and are
   not registry sections (nav/hub presence via `LIBRARY_DEF` /
   `GPU_PLATFORMS_DEF`; both are assessment sections).
-- System Design content: `src/lib/study/system-design/content.ts`, rubrics:
-  `src/lib/study/system-design/rubrics.ts`.
-- DSA content (public): `src/lib/dsa/content.ts`. Hidden tests +
+- Curriculum authoring is typed TypeScript under `content/study/`
+  (per-section `content.ts`/`units-*.ts`/`rubrics.ts`/`exercises.ts`)
+  and `content/dsa/content.ts`, plus Language Library tables/
+  assessment and GPU Platforms tables/assessment under
+  `content/study/`. Runtime code never imports authoring:
+  `scripts/generate-study-content.mjs` (`npm run study:content`)
+  emits the serving corpus `public/study-content/<section>.json`
+  (+ `library.json`, `gpu-platforms.json`) and the pin/hub
+  metadata `src/lib/study/content-meta.ts` together; pages load
+  one section server-side via `src/lib/study/content-data.ts`
+  (Workers static-assets binding, Physics #206 / Biology #215
+  pattern) and pass it as props. Raw corpus JSON is never served
+  publicly (`run_worker_first` + scoped middleware + the
+  `/study-content/[...path]` 404 route). Regenerate after any
+  authoring edit; `tests/study-externalize.spec.ts` gates pin/
+  hash/count/id parity and the no-runtime-import absence rule.
+- DSA content (public): `content/dsa/content.ts`. Hidden tests +
   reference solutions (server-only): `src/lib/dsa/exercises-server.ts`,
   reached only through `src/lib/study/exercise-registry.ts` (judge
   route); rubrics resolve through `src/lib/study/rubric-registry.ts`.
@@ -497,7 +511,7 @@ per-language video metadata registers server-side via the
 `metadata.json` sidecars above (aggregated by
 `GET /api/video-metadata`, see "Lecture hosting"). Reference tables
 are study content and stay bundled in
-`src/lib/study/library-tables.ts`, generated from the content tree
+`content/study/library-tables.ts`, generated from the content tree
 (`~/workspace/lectures/library/<family>/<language>/reference-table.json`)
 by:
 

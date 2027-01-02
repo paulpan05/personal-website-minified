@@ -1,5 +1,5 @@
 import { expect, test } from "@playwright/test";
-import { BIG_IDEAS_LESSONS } from "../src/lib/big-ideas/tracks";
+import { BIG_IDEAS_FULL_LESSONS as BIG_IDEAS_LESSONS } from "./etch-content";
 import { synthesisJustificationText } from "../src/lib/study/citations";
 import { SOURCE_BY_ID } from "../src/lib/study/sources";
 
@@ -228,6 +228,7 @@ test("no review-pending disclosure in Etch content, UI, or docs", async () => {
 	}
 	const roots = [
 		"src/lib/big-ideas",
+		"public/etch-content",
 		"src/components/Etch",
 		"src/app/etch",
 		"docs/etch.md",
@@ -238,7 +239,7 @@ test("no review-pending disclosure in Etch content, UI, or docs", async () => {
 	const walk = (p: string) => {
 		if (statSync(p).isDirectory()) {
 			for (const e of readdirSync(p)) walk(join(p, e));
-		} else if (/\.(ts|tsx|md)$/.test(p)) files.push(p);
+		} else if (/\.(ts|tsx|md|json)$/.test(p)) files.push(p);
 	};
 	for (const r of roots) walk(r);
 	expect(files.length).toBeGreaterThan(0);
