@@ -3296,11 +3296,15 @@
        ]
       },
       {
-       "text": "Showalter's phases, feminine, feminist, female, propose women writers first imitate, then protest, then develop independent forms, a model Toril Moi and others qualify as too linear.",
+       "text": "Showalter's phases, feminine, feminist, female, propose women writers first imitate, then protest, then develop independent forms; Toril Moi criticises the model's essentialist idea of a singular female identity and the separate-canon logic it can license.",
        "sourceRefs": [
         {
          "sourceId": "showalter-literature-own",
          "locator": "ch. I, “The Female Tradition”"
+        },
+        {
+         "sourceId": "moi-sexual-textual-politics",
+         "locator": "ch. 3, “Women writing and writing about women” (‘A Literature of Their Own’); ch. 4, “Theoretical reflections” (Elaine Showalter)"
         }
        ]
       },
@@ -3616,13 +3620,13 @@
      "id": "LT7-Q6",
      "question": "A defensible caution in feminist criticism is against what?",
      "options": [
-      "Reading women writers as a separate tradition",
+      "Recovering women writers excluded from literary history",
       "Treating women as uniform",
       "Analysing voice",
       "Studying publishing history"
      ],
      "correct": 1,
-     "explanation": "Race, class, and colony differentiate women's positions and writing.",
+     "explanation": "Intersectionality, in Kimberlé Crenshaw's account, warns that race, class, and colony differentiate women's positions and writing; recovery of excluded writers is a feminist aim, not the caution.",
      "sourceRefs": [
       {
        "sourceId": "crenshaw-intersection",

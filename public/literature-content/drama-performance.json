@@ -4620,19 +4620,19 @@
    "hours": 4,
    "accelerated": false,
    "entry": {
-    "invitation": "A horseman must follow his dead king into the afterlife, while a colonial officer tries to stop the rite; in a township photography studio, a man must become a dead man on paper to work.",
+    "invitation": "A horseman must follow his dead king into the afterlife, but his own will falters and a colonial officer arrests him, so his son Olunde pays the price; in a township photography studio, a man must become a dead man on paper to work.",
     "whyItMatters": "Wole Soyinka and Athol Fugard with John Kani and Winston Ntshona show European stage forms being reshaped by Yoruba cosmology and apartheid South Africa. Their work refuses the idea that modern drama travels one way from Europe outward.",
-    "shortAnswer": "Wole Soyinka, the Nigerian playwright who won the Nobel Prize in Literature in 1986, published Death and the King's Horseman in 1975. Elesin, horseman to a Yoruba king, must die to accompany him into the afterlife; a British district officer arrests him to prevent the rite, with catastrophic results. Soyinka warned readers not to reduce the play to a clash of cultures: its tragedy lies inside Yoruba ideas of transition between worlds. In apartheid South Africa, Athol Fugard workshopped Sizwe Bansi Is Dead with John Kani and Winston Ntshona in 1972. A man must take a dead man's passbook identity to work legally, and photography, mime, and direct address carry the story. Ritual, workshop devising, and documentary detail remake inherited forms.",
+    "shortAnswer": "Wole Soyinka, the Nigerian playwright who won the Nobel Prize in Literature in 1986, published Death and the King's Horseman in 1975. Elesin, horseman to a Yoruba king, must die to accompany him into the afterlife, but he lingers over a new bride and his will falters: he later admits a 'weight of longing on my earth-held limbs'. The British district officer Pilkings then arrests him, and Elesin's son Olunde dies in his father's place before Elesin kills himself, too late. Soyinka warned readers not to reduce the play to a clash of cultures, calling the colonial factor 'a catalytic incident merely': its tragedy lies inside Yoruba ideas of transition between worlds and in Elesin's failing will. In apartheid South Africa, Athol Fugard workshopped Sizwe Bansi Is Dead with John Kani and Winston Ntshona in 1972. A man must take a dead man's passbook identity to work legally, and photography, mime, and direct address carry the story. Ritual, workshop devising, and documentary detail remake inherited forms.",
     "canSay": [
-     "Soyinka's tragedy turns on Yoruba transition between worlds of living, dead, and unborn.",
+     "Soyinka's tragedy turns on Yoruba transition between worlds of living, dead, and unborn, and on Elesin's faltering will: Olunde dies in his place.",
      "Sizwe Bansi Is Dead was devised in workshop by Fugard, Kani, and Ntshona.",
      "Pass laws under apartheid made identity documents a matter of survival."
     ],
     "shouldNotClaim": [
-     "Do not reduce Death and the King's Horseman to a simple clash of cultures; Soyinka warned against that reading.",
+     "Do not reduce Death and the King's Horseman to a simple clash of cultures or to the arrest alone; Soyinka called the colonial factor catalytic and Elesin confesses his own weakness.",
      "Do not credit Fugard alone for plays devised with Kani and Ntshona."
     ],
-    "sixtySeconds": "Soyinka stages a Yoruba rite of transition interrupted by colonial power. Fugard, Kani, and Ntshona devised a township story about passbook identity under apartheid. Both remake European forms from African performance resources."
+    "sixtySeconds": "Soyinka stages a Yoruba rite of transition in which Elesin's will falters, Pilkings's arrest catalyses the catastrophe, and Olunde dies in his father's place. Fugard, Kani, and Ntshona devised a township story about passbook identity under apartheid. Both remake European forms from African performance resources."
    },
    "primary": {
     "work": "Wole Soyinka, Death and the King's Horseman; Athol Fugard, John Kani, and Winston Ntshona, Sizwe Bansi Is Dead",
@@ -4666,15 +4666,15 @@
        ]
       },
       {
-       "text": "Ghanaian concert-party theatre and South African township variety and musical traditions fed the popular performance resources Fugard's collaborators brought to the stage.",
+       "text": "South African township variety and musical traditions, and the workers' experience Kani and Ntshona brought as actors, fed the popular performance resources the Sizwe Bansi workshop drew on.",
        "sourceRefs": [
         {
          "sourceId": "kruger-drama-south-africa",
-         "locator": "chapters on South African performance publics, township forms, pass laws and workshop theatre"
+         "locator": "ch. 4, 'Country counter city: urbanization, tribalization, and performance under apartheid'"
         },
         {
          "sourceId": "banham-african-theatre",
-         "locator": "entries on Ghanaian concert party and South African township performance"
+         "locator": "entry on South African township performance in the Cambridge Guide"
         }
        ]
       }
@@ -4694,11 +4694,11 @@
        ]
       },
       {
-       "text": "The colonial officer Pilkings and his wife wear egungun costume as fancy dress, showing incomprehension before the arrest makes it violent.",
+       "text": "Pilkings and his wife wear egungun costume as fancy dress, showing colonial incomprehension; but in scene 5 Elesin admits his weakness 'came not merely from' the white man, naming a 'weight of longing on my earth-held limbs', before Olunde's body is carried in.",
        "sourceRefs": [
         {
          "sourceId": "soyinka-horseman",
-         "locator": "scene 2, Pilkings and Jane in egungun costume as fancy dress"
+         "locator": "scene 2, Pilkings and Jane in egungun costume; scene 5, Elesin's confession and Olunde's body"
         }
        ]
       },
@@ -4718,11 +4718,11 @@
      "title": "Form and structure",
      "bullets": [
       {
-       "text": "Soyinka's scenes move between market, colonial residence, and prison, letting ritual time collide with administrative time.",
+       "text": "Soyinka's scenes move between market, colonial residence, and prison, letting ritual time collide with administrative time; Olunde returns in scene 4 to find his father arrested, and his body closes scene 5.",
        "sourceRefs": [
         {
-         "sourceId": "gibbs-soyinka-perspectives",
-         "locator": "essays on Death and the King's Horseman, Yoruba metaphysics and the disputed 1940s Oyo incident"
+         "sourceId": "soyinka-horseman",
+         "locator": "scenes 1-5, market rite, residence, Olunde's return, prison cell"
         }
        ]
       },
@@ -4818,8 +4818,8 @@
       "detail": "Elesin's death is owed to king, community, and cosmos."
      },
      {
-      "label": "Colonial interruption",
-      "detail": "Arrest breaks the rite and multiplies the deaths."
+      "label": "Catalytic interruption",
+      "detail": "Arrest exposes Elesin's faltering will; Olunde dies in his place."
      },
      {
       "label": "Workshop improvisation",
@@ -4883,7 +4883,7 @@
     {
      "id": "DR10-C1",
      "front": "What must Elesin do in Soyinka's play?",
-     "back": "Die to accompany his dead king into the afterlife, as ritual requires.",
+     "back": "Die to accompany his dead king into the afterlife, as ritual requires; when his will falters and he is arrested, his son Olunde dies in his place.",
      "sourceRefs": [
       {
        "sourceId": "soyinka-horseman",
@@ -4894,7 +4894,7 @@
     {
      "id": "DR10-C2",
      "front": "What did Soyinka warn readers against?",
-     "back": "Reducing the play to a simple clash of cultures.",
+     "back": "Reducing the play to a simple clash of cultures; the colonial factor is catalytic, and Elesin's own failing will is central.",
      "sourceRefs": [
       {
        "sourceId": "soyinka-horseman",
@@ -4958,11 +4958,11 @@
       "Negotiate marriage with the officer's family"
      ],
      "correct": 1,
-     "explanation": "As king's horseman, Elesin must make the transition with his king.",
+     "explanation": "As king's horseman, Elesin must make the transition with his king; his faltering will and Olunde's death in his place are the catastrophe.",
      "sourceRefs": [
       {
        "sourceId": "soyinka-horseman",
-       "locator": "author's note and scenes 1-3, praise-singer, market women, egungun costume and the arrest"
+       "locator": "author's note and scene 1, Elesin's ritual obligation"
       }
      ]
     },
@@ -5040,19 +5040,19 @@
     },
     {
      "id": "DR10-Q6",
-     "question": "Loren Kruger's book studies which field?",
+     "question": "Loren Kruger's The Drama of South Africa (1999) studies which field?",
      "options": [
       "South African plays, pageants, and publics",
       "Classical tragedy and its court publics",
       "Puppet theatre and its modern publics",
-      "National drama and its theatre publics"
+      "Yoruba ritual and its festival publics"
      ],
      "correct": 0,
      "explanation": "The Drama of South Africa ranges across performance forms since 1910.",
      "sourceRefs": [
       {
        "sourceId": "kruger-drama-south-africa",
-       "locator": "introduction, The Drama of South Africa: plays, pageants and publics since 1910"
+       "locator": "introduction, 'The drama of South Africa', and contents: plays, pageants and publics since 1910"
       }
      ]
     }
@@ -5060,12 +5060,12 @@
    "practice": {
     "id": "DR10-P1",
     "title": "Compare two interruptions",
-    "prompt": "Compare Pilkings's arrest of Elesin with the passbook system in Sizwe Bansi Is Dead. Argue how each state power interrupts a life, and how staging makes that visible.",
+    "prompt": "Compare Pilkings's arrest of Elesin with the passbook system in Sizwe Bansi Is Dead. Argue how each state power interrupts a life, how staging makes that visible, and why Soyinka's tragedy cannot rest on the arrest alone: Elesin's faltering will and Olunde's death in his place must enter your account.",
     "answerSections": [
      {
       "id": "claim",
       "label": "Claim",
-      "placeholder": "State the difference between ritual interruption and bureaucratic interruption."
+      "placeholder": "State the difference between ritual interruption, Elesin's own failing will, and bureaucratic interruption."
      },
      {
       "id": "evidence",
@@ -5099,14 +5099,14 @@
      }
     ],
     "modelAnswer": {
-     "claim": "Pilkings interrupts a cosmic transition, while the passbook interrupts ordinary survival; both turn persons into objects of administration.",
-     "evidence": "Elesin's rite is communal and timed to the king's death: praise-singer, market women and bride stage a transition the arrest in the prison scenes breaks. Sizwe's photograph in Styles's studio, posed as he wishes to be seen, is set against the passbook that fixes identity for police inspection, and direct address makes the audience witness that legal fiction.",
-     "counter": "Protest matters in both, but Soyinka's metaphysics and the workshop comedy exceed a single protest message."
+     "claim": "Pilkings's arrest is catalytic rather than the whole cause: it exposes Elesin's faltering will, and Olunde's death in his father's place completes the broken transition, while the passbook interrupts ordinary survival; both turn persons into objects of administration.",
+     "evidence": "Elesin's rite is communal and timed to the king's death, yet he lingers over his bride and confesses in scene 5 that his weakness came not merely from the white man but from a 'weight of longing on my earth-held limbs'; Olunde, returned in scene 4, disowns him and his body is carried into the cell. Sizwe's photograph in Styles's studio, posed as he wishes to be seen, is set against the passbook that fixes identity for police inspection, and direct address makes the audience witness that legal fiction.",
+     "counter": "Protest matters in both, but a colonial-conflict-only reading of Soyinka misses his author's note and Elesin's confession; the workshop comedy likewise exceeds a single protest message."
     },
     "sourceRefs": [
      {
       "sourceId": "soyinka-horseman",
-      "locator": "scenes 3 and 5, the arrest and prison, against the market rite"
+      "locator": "author's note on the catalytic colonial factor; scenes 4-5, Olunde's return, Elesin's confession and Olunde's body"
      },
      {
       "sourceId": "fugard-sizwe",

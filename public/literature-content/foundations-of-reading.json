@@ -2148,7 +2148,7 @@
    "entry": {
     "invitation": "A play on the page is a score, not a recording. Reading it well means seeing the decisions it leaves open.",
     "whyItMatters": "Drama is written to be embodied, so its text underdetermines any single performance. Learning to read that gap — between dialogue, stage direction, and implied action — is basic to every later drama module.",
-    "shortAnswer": "A playtext gives three kinds of evidence. Dialogue is what characters say, which may conceal as much as it reveals; the unspoken pressure beneath a line is called subtext. Stage directions (didascalia) tell performers and readers about setting, movement, and manner, though their amount varies hugely by period: Greek tragedy has almost none in the surviving texts, while modern plays may specify a room in detail. Implied blocking is what the dialogue itself requires — entrances, exits, who is present, who overhears. Aristotle treated plot, the arrangement of incidents, as tragedy's soul, ahead of character. Zeami's treatise on noh, the classical Japanese masked dance-drama, Fushikaden, treats the actor's cultivated flower (hana) as the art's centre. Reading drama means holding text and possible performance together without confusing them.",
+    "shortAnswer": "A playtext gives three kinds of evidence. Dialogue is what characters say, which may conceal as much as it reveals; the unspoken pressure beneath a line is called subtext. Stage directions (didascalia) tell performers and readers about setting, movement, and manner, though their amount varies hugely by period: Greek tragedy has almost none in the surviving texts, while some modern plays specify a room in detail and others, like Beckett's Waiting for Godot, specify almost no setting at all. Implied blocking is what the dialogue itself requires — entrances, exits, who is present, who overhears. Aristotle treated plot, the arrangement of incidents, as tragedy's soul, ahead of character. Zeami's treatise on noh, the classical Japanese masked dance-drama, Fushikaden, treats the actor's cultivated flower (hana) as the art's centre. Reading drama means holding text and possible performance together without confusing them.",
     "canSay": [
      "Dialogue, stage direction, and implied blocking are three distinct evidence layers.",
      "Subtext is the unspoken pressure a line carries, inferred from context and contradiction.",
@@ -2166,7 +2166,7 @@
     "translator": "R. C. Jebb (Sophocles); William Scott Wilson (Zeami); Samuel Beckett (his own English version)",
     "rights": "in-copyright-brief-quote",
     "excerpt": null,
-    "readingNote": "Read the Antigone prologue aloud with parts assigned if possible; mark every entrance, exit, and piece of knowledge a character could not have. Jebb's translation is openly available via Perseus and Project Gutenberg. Zeami in Wilson's translation and Beckett's play are in copyright: read them in the named editions through a library and quote only briefly."
+    "readingNote": "Read the Antigone prologue aloud with parts assigned if possible; mark every entrance, exit, and piece of knowledge a character could not have. Jebb's translation is openly available via Perseus; Project Gutenberg's English Antigone is Francis Storr's translation, not Jebb's. Zeami in Wilson's translation and Beckett's play are in copyright: read them in the named editions through a library and quote only briefly."
    },
    "sections": [
     {
@@ -2192,7 +2192,7 @@
        ]
       },
       {
-       "text": "Modern playtexts, with dense stage directions and specified interiors, reflect a print culture in which plays are also read; the balance between score and literature shifts by period and must be established for each text.",
+       "text": "Modern playtexts vary as widely as earlier ones: Beckett's Waiting for Godot, Act I specifies only a country road, a tree, and evening, then directs pauses, movement, and stillness precisely. The balance between score and literature shifts by period and by playwright and must be established for each text.",
        "sourceRefs": [
         {
          "sourceId": "beckett-godot",
@@ -2262,7 +2262,7 @@
        ]
       },
       {
-       "text": "Modern scene structure — act breaks, blackouts, simultaneous spaces — similarly encodes assumptions about time and attention that a reader can recover from the page and test against performance choices.",
+       "text": "Modern scene structure likewise encodes assumptions about time and attention: Godot, Act I keeps Vladimir and Estragon in one outdoor place for an unbroken stretch of waiting, so repetition and non-arrival, not scene change, carry the form a reader must recover from the page.",
        "sourceRefs": [
         {
          "sourceId": "beckett-godot",
@@ -2350,7 +2350,7 @@
      },
      {
       "label": "Didascalia",
-      "detail": "Stage directions: sparse in Greek texts, dense in many modern plays."
+      "detail": "Stage directions: sparse in Greek texts and in Godot's setting, dense in many other modern plays."
      },
      {
       "label": "Implied blocking",
@@ -2511,7 +2511,7 @@
      "sourceRefs": [
       {
        "sourceId": "cambridge-greek-roman-theatre",
-       "locator": "ch. 11, “Playing places: the temporary and the permanent”"
+       "locator": "ch. 2, “Ancient theatre and performance culture”"
       }
      ]
     },
@@ -2582,8 +2582,8 @@
      "explanation": "Entrances, exits, and overhearing can be deduced from what dialogue presupposes about bodies in space.",
      "sourceRefs": [
       {
-       "sourceId": "cambridge-greek-roman-theatre",
-       "locator": "ch. 11, “Playing places: the temporary and the permanent”"
+       "sourceId": "jebb-antigone",
+       "locator": "Prologue (Antigone and Ismene), lines 1–99"
       }
      ]
     }

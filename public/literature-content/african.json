@@ -575,8 +575,12 @@
        "text": "Rattray's 1930 Akan-Ashanti Folk-Tales came from a colonial officer-anthropologist's collecting, with translation and selection choices that shape the record.",
        "sourceRefs": [
         {
-         "sourceId": "barber-anthropology-texts",
-         "locator": "introduction and the Yoruba oriki chapters, on texts, persons and publics"
+         "sourceId": "finnegan-oral-literature",
+         "locator": "ch. 2, 'The perception of African oral literature', on early collections"
+        },
+        {
+         "sourceId": "rattray-folk-tales",
+         "locator": "Rattray's introduction, collection and translation (1930)"
         }
        ]
       }
@@ -609,7 +613,7 @@
        "sourceRefs": [
         {
          "sourceId": "barber-anthropology-texts",
-         "locator": "the proverb and oriki chapters, on performance and publics"
+         "locator": "ch. 3, 'The constitution of oral texts' (Akan proverbs); ch. 5, 'Audiences and publics'"
         }
        ]
       }
@@ -675,7 +679,7 @@
        "sourceRefs": [
         {
          "sourceId": "barber-anthropology-texts",
-         "locator": "the Yoruba oriki chapters, on praise names and publics"
+         "locator": "ch. 4, 'Text and personhood'; ch. 5, 'Audiences and publics'"
         }
        ]
       }
@@ -698,8 +702,8 @@
        "text": "Colonial-era collections may censor, bowdlerise, or misclassify material, and performer names are often missing.",
        "sourceRefs": [
         {
-         "sourceId": "barber-anthropology-texts",
-         "locator": "the chapters on archives, print and mediation"
+         "sourceId": "finnegan-oral-literature",
+         "locator": "ch. 2, 'The perception of African oral literature', on early collections"
         }
        ]
       },
@@ -759,7 +763,7 @@
     },
     {
      "id": "barber-anthropology-texts",
-     "title": "The Anthropology of Texts, Persons and Publics",
+     "title": "The Anthropology of Texts, Persons and Publics: Oral and Written Culture in Africa and Beyond",
      "author": "Karin Barber",
      "publisher": "Cambridge University Press",
      "kind": "academic-book"
@@ -802,7 +806,7 @@
      "sourceRefs": [
       {
        "sourceId": "barber-anthropology-texts",
-       "locator": "the proverb and oriki chapters, on performance and publics"
+       "locator": "ch. 3, 'The constitution of oral texts' (Akan proverbs); ch. 5, 'Audiences and publics'"
       }
      ]
     },
@@ -891,7 +895,7 @@
      "sourceRefs": [
       {
        "sourceId": "barber-anthropology-texts",
-       "locator": "the proverb and oriki chapters, on performance and publics"
+       "locator": "ch. 3, 'The constitution of oral texts' (Akan proverbs); ch. 5, 'Audiences and publics'"
       }
      ]
     },
@@ -945,7 +949,7 @@
      "sourceRefs": [
       {
        "sourceId": "barber-anthropology-texts",
-       "locator": "the Yoruba oriki chapters, on praise names and publics"
+       "locator": "ch. 4, 'Text and personhood'; ch. 5, 'Audiences and publics'"
       }
      ]
     }
@@ -1003,7 +1007,7 @@
      },
      {
       "sourceId": "barber-anthropology-texts",
-      "locator": "the Yoruba oriki chapters, on praise names and publics"
+      "locator": "ch. 4, 'Text and personhood'; ch. 5, 'Audiences and publics'"
      }
     ]
    }

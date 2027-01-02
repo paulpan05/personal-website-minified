@@ -2047,7 +2047,7 @@
    "code": "PO5",
    "slug": "haiku-tanka-short-forms",
    "title": "Haiku, Tanka & Short Forms",
-   "question": "What can 17 (or 31) syllables do — season word (*kigo*), cutting word (*kireji*), and the aesthetics of suggestion?",
+   "question": "What can 17 (or 31) sound-units (morae) do — season word (*kigo*), cutting word (*kireji*), and the aesthetics of suggestion?",
    "prereqs": [
     "PO1"
    ],
@@ -2056,7 +2056,7 @@
    "entry": {
     "invitation": "A haiku says almost nothing — a frog, a pond, a sound — and trusts the gap between images to do the work.",
     "whyItMatters": "Short forms are the clearest test of how little a poem needs. Japanese haiku and tanka also correct a common error: the count is of sound-units, not English syllables, and the season word and cutting word matter more than the number.",
-    "shortAnswer": "A haiku is a very short Japanese poem in three phrases of five, seven, and five sound-units, called morae, which are shorter than English syllables. Two devices matter more than the count. A kigo is a season word, an image that places the poem in a season, such as cherry blossom for spring or first snow for winter. A kireji is a cutting word, a particle that cuts the poem into two parts so the reader feels the spark between them. Basho, the seventeenth-century master, made the cut and the season word carry suggestion rather than statement. The older tanka runs five, seven, five, seven, seven, and its two extra lines often turn from scene to feeling. English haiku that only count syllables keep the shell; keeping a season image, a cut, and concrete nouns keeps the method.",
+    "shortAnswer": "A haiku is a very short Japanese poem in three phrases of five, seven, and five sound-units, called morae, which are shorter than English syllables. Two devices matter more than the count. A kigo is a season word, an image that places the poem in a season, such as cherry blossom for spring or first snow for winter. A kireji is a cutting word, a particle that cuts the poem into two parts so the reader feels the spark between them. Basho, the seventeenth-century master, made the cut and the season word carry suggestion rather than statement. The older tanka runs five, seven, five, seven, seven, and its two extra lines often turn from scene to feeling. The Haiku Society of America notes that most English haiku run to seventeen or fewer syllables, about twelve approximating the duration of seventeen Japanese on, so English haiku that only count 5-7-5 syllables keep the shell; keeping a season image, a cut, and concrete nouns keeps the method.",
     "canSay": [
      "Haiku counts morae (5-7-5), not English syllables.",
      "Kigo places the season; kireji cuts the poem into two sparking parts.",
@@ -2103,7 +2103,7 @@
        ]
       },
       {
-       "text": "Shiki, in the nineteenth century, coined 'haiku' for the standalone poem and campaigned for sketching from life (shasei) over wordplay.",
+       "text": "Shiki, in the nineteenth century, popularised 'haiku' — a term older than him — for the standalone poem and campaigned for sketching from life (shasei) over wordplay.",
        "sourceRefs": [
         {
          "sourceId": "ueda-modern",
@@ -2221,11 +2221,11 @@
      "title": "Limits and open questions",
      "bullets": [
       {
-       "text": "English 5-7-5 syllable counting usually produces a longer poem than Japanese 5-7-5 morae; many English haiku now write shorter.",
+       "text": "English 5-7-5 syllable counting usually produces a longer poem than Japanese 5-7-5 morae: the Haiku Society of America notes most English haiku have seventeen or fewer syllables and that about twelve English syllables approximate the duration of seventeen Japanese on, so many English haiku now write shorter.",
        "sourceRefs": [
         {
-         "sourceId": "ueda-modern",
-         "locator": "discussion of modern Japanese haiku poets (the 1983 book does not cover English-language haiku)"
+         "sourceId": "hsa-definitions-2004",
+         "locator": "HAIKU definition, discussion notes on English syllables and Japanese on"
         }
        ]
       },
@@ -2299,6 +2299,13 @@
      "author": "ed. Robert Hass",
      "publisher": "Ecco Press",
      "kind": "academic-book"
+    },
+    {
+     "id": "hsa-definitions-2004",
+     "title": "Haiku Society of America Definitions: Report of the Definitions Committee (18 September 2004)",
+     "author": "Haiku Society of America",
+     "publisher": "Haiku Society of America",
+     "kind": "reference"
     }
    ],
    "cards": [
@@ -2522,7 +2529,7 @@
     ],
     "modelAnswer": {
      "claim": "Both poems withhold explanation: the cut sets stillness against a small event, and the season word supplies the world the poem refuses to describe.",
-     "evidence": "In Basho, 'ya' cuts after the old pond; the frog (spring kigo) jumps and only sound remains. Issa's snail haiku ('katatsumuri sorosoro nobore Fuji no yama' — snail, slowly climb Mount Fuji; snail as summer kigo) has no explicit kireji: the juxtaposition of tiny creature, imperative address, and mountain does the cutting work, withholding any stated feeling.",
+     "evidence": "In Basho, 'ya' cuts after the old pond; the frog (spring kigo) jumps and only sound remains. Issa's snail haiku ('katatsumuri sorosoro nobore Fuji no yama' — snail, slowly climb Mount Fuji; snail as summer kigo) needs care over the cut: some traditional kireji lists include imperative endings such as the -re of 'nobore', so the imperative address may itself mark the cut; either way, the juxtaposition of tiny creature, command, and mountain does the cutting work, withholding any stated feeling.",
      "counter": "A rival paraphrases the poem as a lesson about impermanence; but the text states no lesson, and the effect depends on that restraint, which paraphrase destroys."
     },
     "sourceRefs": [

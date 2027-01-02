@@ -8,7 +8,7 @@ import type { LitModuleMeta } from './types'
 
 export const LITERATURE_CONTENT_PIN: ContentPin = {
  "surface": "literature",
- "version": "75634c7d49ac2ee9",
+ "version": "be06773464ca2578",
  "counts": {
   "sections": 18,
   "units": 224,
@@ -17,93 +17,93 @@ export const LITERATURE_CONTENT_PIN: ContentPin = {
  },
  "sections": {
   "foundations-of-reading": {
-   "sha256": "4a3633e6399967892dee9bf94d7e49419d320fdc649d06c448aac49afe64d5e1",
-   "bytes": 299946,
+   "sha256": "79d0a7f2b83e786aa48447ee2f8b00f3ea831ff3f113917a91506114aff75ad2",
+   "bytes": 300227,
    "units": 12
   },
   "literary-theory-criticism": {
-   "sha256": "91ff52e73bb04d8bb6304f89ec06842407aa25dce899565d6d14eb5b876a30dd",
-   "bytes": 315187,
+   "sha256": "753cac0de6850897527beb84913321d6bbff5d7f207d04343da2c7bee135aece",
+   "bytes": 315636,
    "units": 14
   },
   "ancient-worlds": {
-   "sha256": "9daf44d79af0a5bf41abad78848a1d64a670db53a9052998b7fa7a3a6880b3ce",
-   "bytes": 260503,
+   "sha256": "cbbff84666239d1a9264151be309e4a2e767763e4a2ac0b1c52f3a5afbcda33f",
+   "bytes": 261319,
    "units": 14
   },
   "south-asian": {
-   "sha256": "9ea677cb7f94ec4c5b5d49409b9073c2ceb1b8061ce01c076a4bea95528eed23",
-   "bytes": 243653,
+   "sha256": "55b780bceb816e516644a2bd303e3ee3e22d4d9b394800cbaf324ece4e09b6dc",
+   "bytes": 244205,
    "units": 12
   },
   "chinese": {
-   "sha256": "539dc91ec82bc38eb66068cd6bc0e7e98cbe191e8999ce8767ced8ca70079271",
-   "bytes": 268343,
+   "sha256": "48e946aebd5cf007725261ebe903f7e13c084c97a2f9051e7ce7e3e631b703a5",
+   "bytes": 269274,
    "units": 14
   },
   "japanese-korean": {
-   "sha256": "45fb562685dd8e07d8044199bd73395722f1ebe70ce91bcb3e9d5cceeca5540e",
-   "bytes": 239374,
+   "sha256": "9ad7c6004f116365c92ce922c1bfaf7b97c24e937999d704bc28ca76de306935",
+   "bytes": 241258,
    "units": 12
   },
   "persian-arabic-turkish": {
-   "sha256": "c19ac9f83df0c50b0a4765ad2914d4362f4730549dc252364dc70c05b2dc992a",
-   "bytes": 262240,
+   "sha256": "6cd039981e44b5d490693b647a9d6a871a93c7a6e1f3342037dc808a663fa6d8",
+   "bytes": 264794,
    "units": 12
   },
   "african": {
-   "sha256": "201afeb4fa12d903f508a6ecef9fca6fae35ccabd2107e64ac25dd48abf1ca4c",
-   "bytes": 254495,
+   "sha256": "d98ba717400bc9b40e4b7d1a7a2de9a44a35ff7b80203b043efc2934fb6866fc",
+   "bytes": 254815,
    "units": 12
   },
   "indigenous-pacific-oral": {
-   "sha256": "99c29e4b4c0cec30475abdfd46e9658d6b97511b1513aed57125c69e94ff336c",
-   "bytes": 231251,
+   "sha256": "bc1b00ccf37446110ab7e43900eb1aa4156d7b902a87088ad0d27891badc13f0",
+   "bytes": 233635,
    "units": 10
   },
   "medieval-renaissance-europe": {
-   "sha256": "33f7ca7785a8f2f98381c66cee23512c7cbb72c82fbff2836c83cdb4bcb70461",
-   "bytes": 280968,
+   "sha256": "290d61c326c864846f33bc8e4ac59d4f5819b59803d409481ea1fb0c82fb02a2",
+   "bytes": 281509,
    "units": 14
   },
   "europe-russia-18-19": {
-   "sha256": "1eb40964e8622abc9fa74b73777a30a544090b63835d0fd13c771aefb3ea07e9",
-   "bytes": 278689,
+   "sha256": "4241aa3ed39668fe1a8108a0282535522936cdf69a06ede317e5e5fd4e298b70",
+   "bytes": 280489,
    "units": 14
   },
   "united-states": {
-   "sha256": "06c9dd71e89fa1c485a563d995c4417385c62b375aa41001c7319146844dfe3e",
-   "bytes": 249036,
+   "sha256": "4fd63e705798e23b39537969f5b0edd22c2c86fd6014d82d04e6a1d2f166d8bc",
+   "bytes": 250772,
    "units": 12
   },
   "latin-american-caribbean": {
-   "sha256": "6dcc51bd3e622dc3b8b86fe8f8ce1ddbb3b279f409ed54e37c41c5321cdd8da8",
-   "bytes": 258173,
+   "sha256": "71dd4e47377f93ae22aaa4aa9d4af25e6bd8d9312d939e61a6bc8d604a315680",
+   "bytes": 260001,
    "units": 12
   },
   "global-modernism": {
-   "sha256": "c4cf29eae62c26f9f437955a8ca753bcf8b25b74c744079013269198e615d6d2",
-   "bytes": 250471,
+   "sha256": "62c3721b531f086e84fb52ecee05aaa506fea462a53f1d0096bd8fca56e5dcee",
+   "bytes": 254440,
    "units": 12
   },
   "postcolonial-contemporary": {
-   "sha256": "3658a8ce8e83f311baa40662c4f1375691f2d23e65f5fca0f408ad3c64a9288e",
-   "bytes": 310012,
+   "sha256": "1584689808687e7760699db0861b8b5acd8af240e5fbfb8ce3cf2ac3dedc8bfc",
+   "bytes": 310778,
    "units": 14
   },
   "drama-performance": {
-   "sha256": "03a4cac103fa2994de99db847de073dbdf6682689eb3ba1c69f02270f8010683",
-   "bytes": 256562,
+   "sha256": "849419865839b7ac4d63f25e81765c930b7086ba64dad52681488b8eb8577cbb",
+   "bytes": 258111,
    "units": 12
   },
   "poetry-poetics": {
-   "sha256": "881602cbdea85e4d8b420e6eed0c81cfd91d81d9742df65ff59da6285b2b9633",
-   "bytes": 255142,
+   "sha256": "2d0901dd5317d0af61fe3662d4c038a2716278bad4811e418af84800daba35b2",
+   "bytes": 255937,
    "units": 12
   },
   "genre-childrens-graphic": {
-   "sha256": "5198ab31ba2c75684bcc6c9a015c5b48f5377fdd22c5c3c6eba4328f0537fa19",
-   "bytes": 200001,
+   "sha256": "35a448b3bdeefc96c56f01eed9dbdc0b690fe795771129372c6904b2fca0213f",
+   "bytes": 202832,
    "units": 10
   }
  }
@@ -1127,7 +1127,7 @@ export const LITERATURE_MODULE_META: LitModuleMeta[] = [
   "code": "JK4",
   "slug": "haiku-edo-prose-drama",
   "title": "Haiku, Edo Prose and Drama: Basho, Chikamatsu, Ihara Saikaku",
-  "question": "How do a 17-syllable poem, puppet theatre, and merchant tales flourish in a commercial city culture under Tokugawa peace?",
+  "question": "How do a 5-7-5 hokku (counted in Japanese sound units, not English syllables), puppet theatre, and merchant tales flourish in the townspeople culture of Tokugawa Japan — much of it in Kamigata (Osaka and Kyoto), not only in the city of Edo?",
   "hours": 4.5,
   "accelerated": true,
   "sectionSlug": "japanese-korean",
@@ -2305,7 +2305,7 @@ export const LITERATURE_MODULE_META: LitModuleMeta[] = [
  {
   "code": "US10",
   "slug": "jewish-immigrant-ethnic-american",
-  "title": "Jewish, Immigrant & Ethnic American Writing",
+  "title": "Jewish American Writing: Immigrant Generations & Accent",
   "question": "How does American literature sound in translation, in accent, and between generations?",
   "hours": 7.5,
   "accelerated": false,
@@ -2761,8 +2761,8 @@ export const LITERATURE_MODULE_META: LitModuleMeta[] = [
  {
   "code": "CW4",
   "slug": "adichie-new-african-writing",
-  "title": "Adichie & New African Writing",
-  "question": "What changes when African writing addresses a global English-language market directly — and what does Ngũgĩ warn is lost, a warning Dangarembga's own English narration also raises from inside?",
+  "title": "African Writing and the Language Question: Adichie, Dangarembga, Ngũgĩ",
+  "question": "What changes when African writing addresses a global English-language market directly — and what does Ngũgĩ's earlier warning (1986), applied here to Dangarembga's and Adichie's later English narration, say is lost?",
   "hours": 8,
   "accelerated": true,
   "sectionSlug": "postcolonial-contemporary",
@@ -3163,7 +3163,7 @@ export const LITERATURE_MODULE_META: LitModuleMeta[] = [
   "code": "PO5",
   "slug": "haiku-tanka-short-forms",
   "title": "Haiku, Tanka & Short Forms",
-  "question": "What can 17 (or 31) syllables do — season word (*kigo*), cutting word (*kireji*), and the aesthetics of suggestion?",
+  "question": "What can 17 (or 31) sound-units (morae) do — season word (*kigo*), cutting word (*kireji*), and the aesthetics of suggestion?",
   "hours": 2.5,
   "accelerated": true,
   "sectionSlug": "poetry-poetics",

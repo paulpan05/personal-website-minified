@@ -5026,7 +5026,7 @@
    "entry": {
     "invitation": "A dying official discovers his life was ordinary and therefore terrible; armies move for reasons no general controls.",
     "whyItMatters": "Tolstoy asks whether history is made by great men or by countless small acts, and whether a soul can wake before death. His answers shaped the novel's ambition to contain a whole world.",
-    "shortAnswer": "Leo Tolstoy's War and Peace (1869) interleaves families, balls, and battlefields with essays arguing that history is not made by great men's orders but by innumerable small actions no one controls. Anna Karenina (1878) parallels Anna's adulterous passion and destruction with Levin's search for faith and meaningful work. The Death of Ivan Ilyich (1886), read complete here, compresses the question: a successful official, dying after a trivial fall, realises his respectable life was false, and finds release only when pity replaces fear. Tolstoy's realism renders consciousness in fine grain — embarrassment, appetite, fear — while refusing to let private life float free of history, class, and death. In the Maudes' public-domain translation that grain remains; modern versions are compared only briefly.",
+    "shortAnswer": "Leo Tolstoy's War and Peace (1869) interleaves families, balls, and battlefields with essays arguing that history is not made by great men's orders but by innumerable small actions no one controls. Anna Karenina (1878) parallels Anna's adulterous passion and destruction with Levin's search for faith and meaningful work. The Death of Ivan Ilyich (1886), read complete here, compresses the question: a successful official, dying after a trivial fall, realises his respectable life was false, and finds release only when pity replaces fear. Tolstoy's realism renders consciousness in fine grain — embarrassment, appetite, fear — while refusing to let private life float free of history, class, and death. The assigned selections are read in Louise and Aylmer Maude's public-domain translation — the reading note says where each text is actually hosted — and Richard Pevear and Larissa Volokhonsky's modern versions are compared only briefly.",
     "canSay": [
      "Tolstoy argues history emerges from innumerable small actions, not great men's orders.",
      "Anna and Levin form parallel plots: passion's destruction, faith's slow search.",
@@ -5040,14 +5040,14 @@
    },
    "primary": {
     "work": "Leo Tolstoy, The Death of Ivan Ilyich (complete) with Anna Karenina, Part 1, Part 7 chapter 31 and Part 8, and War and Peace, Book 10 (Borodino) and Epilogue Part 2",
-    "edition": "Trans. Louise and Aylmer Maude (public domain in the US) via Project Gutenberg / Standard Ebooks; modern translation by Richard Pevear and Larissa Volokhonsky (Viking/Penguin) is in copyright, brief quotation only",
+    "edition": "Trans. Louise and Aylmer Maude (public domain in the US): The Death of Ivan Ilych at Wikisource; Anna Karenina (Oxford University Press, 1918) as full-view page images at HathiTrust (US access) or in a library copy; War and Peace at Project Gutenberg / Standard Ebooks. The Project Gutenberg and Standard Ebooks texts of Anna Karenina and Ivan Ilyich are Constance Garnett's translation, not the Maudes'. Modern translations by Richard Pevear and Larissa Volokhonsky — Anna Karenina (Viking/Penguin), War and Peace (Knopf/Vintage) and The Death of Ivan Ilyich (Vintage) — are in copyright, brief quotation only",
     "translator": "Louise and Aylmer Maude (public domain in the US); Richard Pevear and Larissa Volokhonsky named for modern comparison only",
     "rights": "public-domain",
     "excerpt": {
-     "text": "Ivan Ilyich's life had been most simple and most ordinary and therefore most terrible.",
-     "attribution": "Leo Tolstoy, The Death of Ivan Ilyich (1886), trans. Louise and Aylmer Maude"
+     "text": "Ivan Ilych's life had been most simple and most ordinary and therefore most terrible.",
+     "attribution": "Leo Tolstoy, The Death of Ivan Ilych (1886), trans. Louise and Aylmer Maude"
     },
-    "readingNote": "Read the excerpt, then Ivan Ilyich complete in the Maude translation at Project Gutenberg or Standard Ebooks, with Anna Karenina Part 1, Part 7 chapter 31 and Part 8 and War and Peace Book 10 and Epilogue Part 2; Pevear and Volokhonsky only in brief quotation."
+    "readingNote": "Read the excerpt, then Ivan Ilyich complete in the Maudes' translation at Wikisource (where the name is spelled Ivan Ilych), Anna Karenina Part 1, Part 7 chapter 31 and Part 8 in the Maudes' 1918 Oxford translation via HathiTrust full-view page images (US access) or a library copy, and War and Peace Book 10 and Epilogue Part 2 in the Maudes' translation at Project Gutenberg or Standard Ebooks. Do not substitute the Project Gutenberg or Standard Ebooks Anna Karenina or Ivan Ilyich: those are Constance Garnett's translation. Pevear and Volokhonsky only in brief quotation."
    },
    "sections": [
     {
@@ -5088,7 +5088,7 @@
      "title": "Close reading",
      "bullets": [
       {
-       "text": "Ivan Ilyich's colleagues hear of his death and calculate promotions: society's reflex is the novella's first judgment.",
+       "text": "Ivan Ilyich's colleagues, in a private room at the Law Courts, hear of his death and calculate promotions: society's reflex is the novella's first judgment.",
        "sourceRefs": [
         {
          "sourceId": "tolstoy-texts",
@@ -5139,7 +5139,7 @@
        ]
       },
       {
-       "text": "Ivan Ilyich's compressed chronology and repeated 'most ordinary' phrasing enact a life reviewed too late.",
+       "text": "Ivan Ilyich's compressed chronology and the single verdict that his life was 'most simple and most ordinary and therefore most terrible' enact a life reviewed too late.",
        "sourceRefs": [
         {
          "sourceId": "tolstoy-texts",
@@ -5163,11 +5163,15 @@
        ]
       },
       {
-       "text": "Gary Saul Morson reads Anna's story against Levin's without reducing either to a moral example; whether the novel judges Anna or vindicates her against society remains a live rival reading.",
+       "text": "Gary Saul Morson, in Anna Karenina in Our Time, reads Anna critically — her extremism and self-deception set against Dolly's prosaic goodness and Levin's slow search. Amy Mandelker, in Framing Anna Karenina, argues the rival case: Anna is an authentic tragic heroine, and her fate indicts the social structures and the woman question of her age rather than simply punishing her.",
        "sourceRefs": [
         {
-         "sourceId": "morson-narrative-freedom",
-         "locator": "chapters on Anna Karenina, Levin, and narrative openness"
+         "sourceId": "morson-anna-karenina-in-our-time",
+         "locator": "Chapter Three, 'Anna' (including 'Introduction to a Contrary Reading'), and Chapter Four, 'Levin'"
+        },
+        {
+         "sourceId": "mandelker-framing-anna",
+         "locator": "introduction, on Anna as tragic heroine and the woman question"
         }
        ]
       },
@@ -5235,7 +5239,7 @@
      "id": "tolstoy-texts",
      "title": "The Death of Ivan Ilyich; Anna Karenina; War and Peace",
      "author": "Leo Tolstoy (trans. Louise and Aylmer Maude)",
-     "publisher": "Project Gutenberg / Standard Ebooks",
+     "publisher": "Wikisource (The Death of Ivan Ilych) / HathiTrust full view, US access (Anna Karenina, Oxford University Press, 1918) / Project Gutenberg and Standard Ebooks (War and Peace)",
      "kind": "primary-text"
     },
     {
@@ -5253,8 +5257,8 @@
      "kind": "academic-book"
     },
     {
-     "id": "morson-narrative-freedom",
-     "title": "Narrative and Freedom: The Shadows of Time",
+     "id": "morson-anna-karenina-in-our-time",
+     "title": "Anna Karenina in Our Time: Seeing More Wisely",
      "author": "Gary Saul Morson",
      "publisher": "Yale University Press",
      "kind": "academic-book"
@@ -5264,6 +5268,13 @@
      "title": "Tolstoy's Art and Thought, 1847-1880",
      "author": "Donna Tussing Orwin",
      "publisher": "Princeton University Press",
+     "kind": "academic-book"
+    },
+    {
+     "id": "mandelker-framing-anna",
+     "title": "Framing Anna Karenina: Tolstoy, the Woman Question, and the Victorian Novel",
+     "author": "Amy Mandelker",
+     "publisher": "Ohio State University Press",
      "kind": "academic-book"
     }
    ],
@@ -5488,7 +5499,7 @@
     ],
     "modelAnswer": {
      "claim": "Tolstoy joins scales by one principle: official stories — promotions, orders, respectable biography — falsify lived accumulation. Ivan's dying and a battle's confusion both reveal truth in small acts and sensations no summary controls.",
-     "evidence": "Colleagues calculating promotion at Ivan's funeral and, in the Borodino chapters of War and Peace Book 10, generals issuing orders already overtaken by events are the same gesture at different scales. Gerasim's pity and soldiers' unrecorded choices carry the real causality.",
+     "evidence": "Colleagues calculating promotion in a private room at the Law Courts when news of Ivan's death arrives and, in the Borodino chapters of War and Peace Book 10, generals issuing orders already overtaken by events are the same gesture at different scales. Gerasim's pity and soldiers' unrecorded choices carry the real causality.",
      "counter": "A counter-reading says the history essays fail as philosophy and Ivan Ilyich preaches. As system, perhaps; as novelistic pressure on official narrative, the essays and novella reinforce each other even where readers resist Tolstoy's conclusions."
     },
     "sourceRefs": [
