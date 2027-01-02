@@ -312,7 +312,12 @@
    "kind": "plot",
    "spec": "Log-log style scatter x lifetime seconds to centuries (log scale declared), y typical mixing scale km (log): hydroxyl 1 s / 1 km local, aerosols 1 week / 1,000 km regional, methane 10 yr / 10,000 km hemispheric-global, nitrous oxide 110 yr / 20,000 km global, carbon dioxide perturbation centuries / 20,000 km global. Annotate each species.",
    "caption": "Longer atmospheric lifetime means wider spatial influence, from local radicals to global long-lived gases.",
-   "alt": "Schematic plot figure — Lifetime versus spatial scale: Longer atmospheric lifetime means wider spatial influence, from local radicals to global long-lived gases."
+   "alt": "Schematic plot figure — Lifetime versus spatial scale: Longer atmospheric lifetime means wider spatial influence, from local radicals to global long-lived gases.",
+   "labels": {
+    "x": "Atmospheric lifetime (log scale)",
+    "y": "Typical mixing scale (km, log scale)",
+    "series": "Hydroxyl local, aerosols regional, methane and nitrous oxide global"
+   }
   },
   {
    "id": "d2",
@@ -320,7 +325,12 @@
    "kind": "profile",
    "spec": "Left: ozone concentration vs altitude 0-50 km peaking near 25 km, tropospheric values low. Right: catalytic cycle diagram chlorine + ozone -> chlorine monoxide + oxygen; chlorine monoxide + oxygen atom -> chlorine + oxygen, net ozone destruction, polar stratospheric cloud activation noted.",
    "caption": "Ozone peaks in the stratosphere where chlorine catalysis can destroy many molecules per atom.",
-   "alt": "Schematic profile figure — Ozone profile and catalytic cycle: Ozone peaks in the stratosphere where chlorine catalysis can destroy many molecules per atom."
+   "alt": "Schematic profile figure — Ozone profile and catalytic cycle: Ozone peaks in the stratosphere where chlorine catalysis can destroy many molecules per atom.",
+   "labels": {
+    "x": "Ozone concentration; chlorine catalytic cycle",
+    "y": "Altitude (km)",
+    "series": "Ozone peaking near 25 km; chlorine destroying ozone catalytically"
+   }
   }
  ],
  "code": {

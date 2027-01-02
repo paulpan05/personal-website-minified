@@ -308,7 +308,12 @@
    "kind": "plot",
    "spec": "Computed plot: x-axis period 2-20 s, y-axis phase speed and group velocity 0-35 m/s; deep-water c=gT/(2pi), cg=c/2; shallow-water curves for h=10 m and h=50 m from omega^2=gk tanh(kh) solved numerically; annotate 10 s deep-water wavelength 156 m. Linear axes.",
    "caption": "Longer-period waves travel faster in deep water, while shallow-water speed is capped by depth.",
-   "alt": "Schematic plot figure \u2014 Dispersion curves: Longer-period waves travel faster in deep water, while shallow-water speed is capped by depth."
+   "alt": "Schematic plot figure — Dispersion curves: Longer-period waves travel faster in deep water, while shallow-water speed is capped by depth.",
+   "labels": {
+    "x": "Wave period (seconds)",
+    "y": "Phase speed and group velocity (m/s)",
+    "series": "Deep-water dispersion against shallow-water curves at 10 m and 50 m depth"
+   }
   },
   {
    "id": "d2",
@@ -316,7 +321,12 @@
    "kind": "cross-section",
    "spec": "Computed section: x-axis distance offshore 0-500 m, depth profile from 20 m to 0 m linear beach slope 0.04; wave height from shoaling coefficient Ks=(cg0/cg)^0.5 with initial H=1 m, T=10 s, capped by breaking H=0.78h; plot height in metres on secondary axis and wavelength shortening; mark breaking point. Linear axes.",
    "caption": "As depth falls, wavelength shortens and height grows until depth-limited breaking dissipates energy.",
-   "alt": "Schematic cross-section figure \u2014 Shoaling cross-section: As depth falls, wavelength shortens and height grows until depth-limited breaking dissipates energy."
+   "alt": "Schematic cross-section figure — Shoaling cross-section: As depth falls, wavelength shortens and height grows until depth-limited breaking dissipates energy.",
+   "labels": {
+    "x": "Distance offshore (m)",
+    "y": "Water depth (m) and wave height (m)",
+    "series": "Shoaling height growth and wavelength shortening to depth-limited breaking"
+   }
   }
  ],
  "code": {

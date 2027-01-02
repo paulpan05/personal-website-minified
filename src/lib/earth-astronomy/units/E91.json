@@ -210,7 +210,7 @@
      ]
     },
     {
-     "text": "Monte Carlo propagation draws plausible values of uncertain inputs from stated distributions, runs the analysis many times, and reports the output distribution. Bootstrap resampling does the same for sampling uncertainty by resampling the data itself; block resampling preserves short-range dependence only if blocks are long enough to span the correlation range, and it assumes the resampled stretches are exchangeable — roughly, stationarity — so block length and stationarity assumptions belong in the report, with sensitivity shown across reasonable block lengths. Both make assumptions explicit and testable, unlike a single error bar of unknown origin.",
+     "text": "Monte Carlo propagation draws plausible values of uncertain inputs from stated distributions, runs the analysis many times, and reports the output distribution. Bootstrap resampling does the same for sampling uncertainty by resampling the data itself; block resampling preserves short-range dependence only if blocks are long enough to span the correlation range, and it assumes the resampled stretches are well approximated by resampling blocks under suitable stationarity and dependence conditions (stationarity does not imply exchangeability) — so block length and stationarity assumptions belong in the report, with sensitivity shown across reasonable block lengths. Both make assumptions explicit and testable, unlike a single error bar of unknown origin.",
      "claimIds": [
       "C07"
      ],
@@ -305,7 +305,17 @@
    "kind": "timeline",
    "spec": "Flow diagram left to right: question and decision rule, data selection with provenance, documented cleaning, analysis matched to data structure, uncertainty propagation, validation and sensitivity, reporting with limits. Beneath each stage, annotate the uncertainty entering there (measurement, sampling, structural) and the artefact produced (protocol, data log, script, figure). Feedback arrow from sensitivity back to question refinement.",
    "caption": "Each investigation stage adds a named uncertainty and produces a checkable artefact, ending in a reported result with stated limits.",
-   "alt": "Schematic timeline figure — Investigation workflow with uncertainty entry points: Each investigation stage adds a named uncertainty and produces a checkable artefact, ending in a reported result with stated limits."
+   "alt": "Schematic timeline figure — Investigation workflow with uncertainty entry points: Each investigation stage adds a named uncertainty and produces a checkable artefact, ending in a reported result with stated limits.",
+   "labels": {
+    "parts": [
+     "Question and decision rule",
+     "Data selection with provenance",
+     "Documented cleaning",
+     "Analysis matched to data structure",
+     "Uncertainty propagation",
+     "Validation, sensitivity and reporting with limits"
+    ]
+   }
   },
   {
    "id": "d2",
@@ -313,7 +323,12 @@
    "kind": "plot",
    "spec": "Line plot of a synthetic series (invented for illustration, not observations), x-axis year 1970-2020, y-axis sea-level anomaly in mm relative to 1993-2012 mean, range -140 to +100. Annual-mean synthetic series computed as 3.0 mm/yr trend plus AR(1) noise phi=0.6, sd 12 mm, seed fixed. Overlay fitted trend with 95% confidence band computed with autocorrelation correction (about ±11 mm at the ends of the record), and dashed naive band ignoring autocorrelation (about ±6 mm at the ends), visibly narrower. The series is synthetic; both slopes and intervals are shown.",
    "caption": "Synthetic annual series (invented for illustration, not observations): with the positively autocorrelated noise used here, an autocorrelation-aware trend interval is wider than the naive independence-based band, which overstates significance for this covariance structure.",
-   "alt": "Schematic plot figure — Synthetic trend estimate with honest uncertainty: Synthetic annual series: accounting for autocorrelation widens the trend confidence band substantially; the naive band overstates significance."
+   "alt": "Schematic plot figure — Synthetic trend estimate with honest uncertainty: Synthetic annual series: accounting for autocorrelation widens the trend confidence band substantially; the naive band overstates significance.",
+   "labels": {
+    "x": "Year",
+    "y": "Sea-level anomaly relative to 1993–2012 mean (mm)",
+    "series": "Synthetic series with fitted trend; autocorrelation-aware band wider than naive band"
+   }
   }
  ],
  "code": {
@@ -324,7 +339,7 @@
  },
  "practice": {
   "title": "Capstone investigation proposal and mini-analysis",
-  "prompt": "Design and execute a mini-investigation using these invented illustrative data (not a real station record): annual mean temperature anomalies (°C) for 2001–2020 at a hypothetical station: 0.42, 0.48, 0.51, 0.47, 0.55, 0.60, 0.58, 0.63, 0.61, 0.66, 0.70, 0.68, 0.72, 0.75, 0.79, 0.85, 0.82, 0.88, 0.90, 0.94. (a) State a testable question and decision rule. (b) Compute the linear trend in °C per decade by least squares. (c) Estimate the slope uncertainty with an autocorrelation-aware interval (for example a block bootstrap or an effective-sample-size correction) and state what the interval represents; separately, as a sensitivity check only, split the record into two halves and compare their means — that comparison estimates change, not slope uncertainty. (d) List provenance items you would record for the real dataset and one validation you would perform. (e) State one conclusion these data cannot support.",
+  "prompt": "Design and execute a mini-investigation using these invented illustrative data (not a real station record): annual mean temperature anomalies (°C, relative to the invented series' stated 1971–2000 reference period) for 2001–2020 at a hypothetical station: 0.42, 0.48, 0.51, 0.47, 0.55, 0.60, 0.58, 0.63, 0.61, 0.66, 0.70, 0.68, 0.72, 0.75, 0.79, 0.85, 0.82, 0.88, 0.90, 0.94. (a) State a testable question and decision rule. (b) Compute the linear trend in °C per decade by least squares. (c) Estimate the slope uncertainty with an autocorrelation-aware interval (for example a block bootstrap or an effective-sample-size correction) and state what the interval represents; separately, as a sensitivity check only, split the record into two halves and compare their means — that comparison estimates change, not slope uncertainty. (d) List provenance items you would record for the real dataset and one validation you would perform. (e) State one conclusion these data cannot support.",
   "checker": {
    "type": "numeric",
    "expected": 0.256,

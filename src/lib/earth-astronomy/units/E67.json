@@ -315,7 +315,12 @@
    "kind": "profile",
    "spec": "Computed profile: x-axis distance to shore 0-1000 km, depth h(x)=10+3990*(x/1000)^2 metres (10 m at shore, 4000 m offshore); speed curve sqrt(g h) in m/s from 198 offshore to 10 at shore, wavelength for 20-minute period from 238 km to 12 km, height amplification (4000/h)^0.25 normalised to 0.5 m deep-ocean height, capped annotation at shore. Twin axes labelled, linear distance.",
    "caption": "Tsunamis slow and compress as depth shoals, and height amplifies toward shore.",
-   "alt": "Schematic profile figure \u2014 Tsunami speed and shoaling: Tsunamis slow and compress as depth shoals, and height amplifies toward shore."
+   "alt": "Schematic profile figure — Tsunami speed and shoaling: Tsunamis slow and compress as depth shoals, and height amplifies toward shore.",
+   "labels": {
+    "x": "Distance to shore (km)",
+    "y": "Wave speed (m/s), wavelength and height",
+    "series": "Tsunami slowing, compressing and amplifying as depth shoals"
+   }
   },
   {
    "id": "d2",
@@ -323,7 +328,15 @@
    "kind": "cross-section",
    "spec": "Schematic coastal section: x-axis offshore distance 0-100 km, depth 50 m shelf to shoreline, illustrative sea-surface setup curve rising 0 m offshore to 4 m at coast (schematic values, not a named storm), wind arrows onshore, low-pressure centre marked, tide level dashed at 1 m, inundation extent over land elevation profile to 5 m; annotate inverted barometer contribution 0.5 m for 50 hPa deficit.",
    "caption": "Schematic section: wind stress over a shallow shelf piles water against the coast, adding to tide and pressure effects. Values are illustrative, not a measured dataset.",
-   "alt": "Schematic cross-section figure \u2014 Storm surge setup schematic: Schematic section: wind stress over a shallow shelf piles water against the coast, adding to tide and pressure effects."
+   "alt": "Schematic cross-section figure — Storm surge setup schematic: Schematic section: wind stress over a shallow shelf piles water against the coast, adding to tide and pressure effects.",
+   "labels": {
+    "parts": [
+     "Wind stress over shallow shelf",
+     "Sea-surface setup rising to the coast",
+     "Low-pressure centre",
+     "Tide level and inundation extent"
+    ]
+   }
   }
  ],
  "code": {

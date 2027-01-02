@@ -310,7 +310,12 @@
    "kind": "plot",
    "spec": "Stacked time series past 500 ka: eccentricity 0-0.06, obliquity 22-24.5 deg, precession index, and 65N summer insolation 430-550 W/m2; annotate periods 100/41/23 ka. Linear axes, time reversed toward present.",
    "caption": "Three orbital rhythms combine to vary northern summer insolation by tens of watts per square metre.",
-   "alt": "Schematic plot figure — Orbital parameters and insolation: Three orbital rhythms combine to vary northern summer insolation by tens of watts per square metre."
+   "alt": "Schematic plot figure — Orbital parameters and insolation: Three orbital rhythms combine to vary northern summer insolation by tens of watts per square metre.",
+   "labels": {
+    "x": "Age (thousands of years before present)",
+    "y": "Eccentricity, obliquity, precession, 65°N summer insolation",
+    "series": "Orbital rhythms at 100, 41 and 23 thousand-year periods"
+   }
   },
   {
    "id": "d2",
@@ -318,7 +323,12 @@
    "kind": "plot",
    "spec": "Benthic isotope / sea-level curve past 800 ka: sea level 0 to -130 m, slow falls over ~90 ka and rapid rises at terminations, glacial maxima labelled; carbon dioxide 190-280 ppm secondary axis.",
    "caption": "Ice volume grows slowly and collapses rapidly, with carbon dioxide tracking glacial state.",
-   "alt": "Schematic plot figure — Ice volume sawtooth: Ice volume grows slowly and collapses rapidly, with carbon dioxide tracking glacial state."
+   "alt": "Schematic plot figure — Ice volume sawtooth: Ice volume grows slowly and collapses rapidly, with carbon dioxide tracking glacial state.",
+   "labels": {
+    "x": "Age (thousands of years before present)",
+    "y": "Sea level (m) and CO₂ (ppm)",
+    "series": "Slow ice growth and rapid terminations; carbon dioxide tracking glacial state"
+   }
   }
  ],
  "code": {

@@ -310,7 +310,16 @@
    "kind": "cross-section",
    "spec": "Vertical section x -20 to 20 km, z 0-14 km: rotating updraft tilted with shear, mesocyclone marked 5 km wide, anvil spreading downwind, hail core in updraft, rain shaft and downdraft behind, tornado vortex at ground beneath wall cloud; inflow arrows at surface, storm motion vector.",
    "caption": "Shear tilts and rotates the supercell updraft, separating it from the downdraft and sustaining hail and possible tornadoes.",
-   "alt": "Schematic cross-section figure — Supercell structure: Shear tilts and rotates the supercell updraft, separating it from the downdraft and sustaining hail and possible tornadoes."
+   "alt": "Schematic cross-section figure — Supercell structure: Shear tilts and rotates the supercell updraft, separating it from the downdraft and sustaining hail and possible tornadoes.",
+   "labels": {
+    "parts": [
+     "Rotating updraft and mesocyclone",
+     "Anvil spreading downwind",
+     "Hail core",
+     "Rain shaft and downdraft",
+     "Wall cloud and tornado vortex"
+    ]
+   }
   },
   {
    "id": "d2",
@@ -318,7 +327,12 @@
    "kind": "plot",
    "spec": "Left: hodograph u-v wind components m/s at 0 km (2,-6), 1 km (8,-4), 3 km (14,2), 6 km (20,10) showing turning shear, storm motion marked, helicity shading. Right: skew-T style profile temperature/dewpoint vs pressure 1000-200 hPa log, parcel path, CAPE area shaded 2500 J/kg, cap layer labelled.",
    "caption": "Turning shear on the hodograph plus large CAPE area on the sounding mark a supercell-favourable environment.",
-   "alt": "Schematic plot figure — Hodograph and CAPE sounding: Turning shear on the hodograph plus large CAPE area on the sounding mark a supercell-favourable environment."
+   "alt": "Schematic plot figure — Hodograph and CAPE sounding: Turning shear on the hodograph plus large CAPE area on the sounding mark a supercell-favourable environment.",
+   "labels": {
+    "x": "Wind components u and v (m/s); temperature (°C)",
+    "y": "Height level; pressure (hPa, log scale)",
+    "series": "Hodograph turning shear beside sounding with CAPE shaded"
+   }
   }
  ],
  "code": {

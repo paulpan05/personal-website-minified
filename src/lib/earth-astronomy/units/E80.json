@@ -309,7 +309,14 @@
    "kind": "cross-section",
    "spec": "Two longitude-depth sections 120E-80W, depth 0-300 m: normal/La Nina steep thermocline, cold east, strong trades, convection west; El Nino flat thermocline, warm east, weak trades, convection central-east. SST anomaly shading, Walker circulation arrows.",
    "caption": "El Niño flattens the thermocline and shifts warm water and convection east; La Niña steepens it with stronger trades.",
-   "alt": "Schematic cross-section figure — ENSO phases in the equatorial Pacific: El Niño flattens the thermocline and shifts warm water and convection east; La Niña steepens it with stronger trades."
+   "alt": "Schematic cross-section figure — ENSO phases in the equatorial Pacific: El Niño flattens the thermocline and shifts warm water and convection east; La Niña steepens it with stronger trades.",
+   "labels": {
+    "parts": [
+     "Normal and La Niña: steep thermocline, cold east, strong trades",
+     "El Niño: flat thermocline, warm east, weak trades",
+     "Walker circulation shifts"
+    ]
+   }
   },
   {
    "id": "d2",
@@ -317,7 +324,12 @@
    "kind": "plot",
    "spec": "Line plot years 1950-2024, Niño3.4 anomaly degC, thresholds +/-0.5 shaded bands, major El Nino peaks 1982-83, 1997-98, 2015-16 labelled near +2 to +2.5, La Nina troughs below -1. Data source NOAA index definition stated.",
    "caption": "ENSO oscillates irregularly every few years, with major warm events exceeding plus two degrees in Niño3.4.",
-   "alt": "Schematic plot figure — Niño3.4 index time series: ENSO oscillates irregularly every few years, with major warm events exceeding plus two degrees in Niño3.4."
+   "alt": "Schematic plot figure — Niño3.4 index time series: ENSO oscillates irregularly every few years, with major warm events exceeding plus two degrees in Niño3.4.",
+   "labels": {
+    "x": "Year",
+    "y": "Niño3.4 sea-surface temperature anomaly (°C)",
+    "series": "Major El Niño peaks and La Niña troughs against ±0.5 °C thresholds"
+   }
   }
  ],
  "code": {

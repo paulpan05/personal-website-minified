@@ -309,7 +309,12 @@
    "kind": "plot",
    "spec": "Line plot, x-axis year 1950–2100, y-axis global warming °C relative to 1850–1900 from 0 to 6. Historical observed line to ~2020 at 1.1 °C. Five scenario bands from AR6 assessed best estimates: SSP1-1.9 peaking at about 1.6 °C in 2041–2060 then declining to 1.4, SSP1-2.6 to 1.8, SSP2-4.5 to 2.7, SSP3-7.0 to 3.6, SSP5-8.5 to 4.4 °C by 2081–2100, each with very likely range shading (SSP5-8.5 very likely range 3.3–5.7 °C, fully inside the axis). Annotate divergence after ~2040.",
    "caption": "Scenarios barely separate before 2040, then fan out from about 1.4 to over 4 degrees by 2100 depending on emissions.",
-   "alt": "Schematic plot figure — Scenario spread in projected warming: Scenarios barely separate before 2040, then fan out from about 1.4 to over 4 degrees by 2100 depending on emissions."
+   "alt": "Schematic plot figure — Scenario spread in projected warming: Scenarios barely separate before 2040, then fan out from about 1.4 to over 4 degrees by 2100 depending on emissions.",
+   "labels": {
+    "x": "Year",
+    "y": "Global warming relative to 1850–1900 (°C)",
+    "series": "Scenario bands SSP1-1.9 to SSP5-8.5 fanning out after 2040"
+   }
   },
   {
    "id": "d2",
@@ -317,7 +322,12 @@
    "kind": "budget",
    "spec": "Stacked-area chart, x-axis years ahead 0–80, y-axis fraction of total projection variance 0–1. Computed schematic fractions: internal variability 0.6 at year 5 falling to 0.05 by year 80; model response ~0.35 throughout; scenario 0.05 at year 5 rising to 0.6 by year 80. Label as schematic decomposition after Hawkins and Sutton style analysis.",
    "caption": "Internal variability dominates early projection spread, scenario choice dominates late, and model response matters throughout. Schematic figure with illustrative values, not a measured dataset.",
-   "alt": "Schematic budget figure — Uncertainty sources by time horizon: Internal variability dominates early projection spread, scenario choice dominates late, and model response matters throughout."
+   "alt": "Schematic budget figure — Uncertainty sources by time horizon: Internal variability dominates early projection spread, scenario choice dominates late, and model response matters throughout.",
+   "labels": {
+    "x": "Years ahead",
+    "y": "Fraction of projection variance",
+    "series": "Internal variability early, model response throughout, scenario choice late"
+   }
   }
  ],
  "code": {

@@ -309,7 +309,12 @@
    "kind": "cross-section",
    "spec": "Radial section radius 0-400 km, height 0-16 km: eye subsidence at centre, eyewall updraft at 30 km, spiral rainbands, inflow layer at surface, outflow aloft; pressure profile inset 920 hPa centre to 1010 hPa at 400 km; wind profile peaking 65 m/s at eyewall.",
    "caption": "The eyewall rings a calm eye, with inflow below, outflow aloft, and maximum winds at small radius.",
-   "alt": "Schematic cross-section figure — Tropical cyclone cross-section: The eyewall rings a calm eye, with inflow below, outflow aloft, and maximum winds at small radius."
+   "alt": "Schematic cross-section figure — Tropical cyclone cross-section: The eyewall rings a calm eye, with inflow below, outflow aloft, and maximum winds at small radius.",
+   "labels": {
+    "x": "Radius from storm centre (km)",
+    "y": "Height (km)",
+    "series": "Calm eye, eyewall updraft, spiral rainbands, inflow below and outflow aloft"
+   }
   },
   {
    "id": "d2",
@@ -317,7 +322,14 @@
    "kind": "map",
    "spec": "World map, genesis density computed as counts per 5x5 degree box from HURDAT2/IBTrACS best tracks 1980-2023, shaded in tropical ocean basins between 5 and 30 deg latitude both hemispheres; schematic typical recurving tracks poleward and eastward drawn as arrows (not data); equator band marked low genesis; scale and north arrow included.",
    "caption": "Cyclones form over warm tropical oceans away from the equator and typically recurve poleward. Schematic figure with illustrative values, not a measured dataset.",
-   "alt": "Schematic map figure — Track density and genesis regions: Cyclones form over warm tropical oceans away from the equator and typically recurve poleward."
+   "alt": "Schematic map figure — Track density and genesis regions: Cyclones form over warm tropical oceans away from the equator and typically recurve poleward.",
+   "labels": {
+    "parts": [
+     "Tropical genesis basins 5°–30° latitude",
+     "Recurving tracks poleward and eastward",
+     "Equator band: low genesis"
+    ]
+   }
   }
  ],
  "code": {

@@ -311,7 +311,15 @@
    "kind": "feedback",
    "spec": "Feedback diagram with four boxes: atmospheric CO2 (ppm), global temperature (°C), weathering rate (Gt C/yr), alkalinity delivery and carbonate burial (Gt C/yr). Arrows signed: CO2 increase raises temperature; temperature and runoff raise weathering; weathering lowers CO2. Annotate loop timescale 10^5-10^6 yr and volcanic outgassing input ~0.1 Gt C/yr balancing sink. Negative loop sign marked.",
    "caption": "Warming accelerates silicate weathering, which draws down carbon dioxide and cools climate — a slow negative feedback balancing volcanic outgassing.",
-   "alt": "Schematic feedback figure — Weathering thermostat feedback loop: Warming accelerates silicate weathering, which draws down carbon dioxide and cools climate — a slow negative feedback balancing volcanic outgassing."
+   "alt": "Schematic feedback figure — Weathering thermostat feedback loop: Warming accelerates silicate weathering, which draws down carbon dioxide and cools climate — a slow negative feedback balancing volcanic outgassing.",
+   "labels": {
+    "parts": [
+     "Atmospheric CO₂ raises temperature",
+     "Temperature and runoff raise weathering",
+     "Alkalinity delivery and carbonate burial",
+     "Weathering lowers CO₂: negative loop"
+    ]
+   }
   },
   {
    "id": "d2",
@@ -319,7 +327,12 @@
    "kind": "plot",
    "spec": "Horizontal bar chart, log x-axis time in years from 1 to 10^8 (log scale declared), showing illustrative order-of-magnitude residence times, except phosphorus, which is computed from the stated budget (reservoir 3.0x10^15 mol divided by river input 1.0x10^11 mol/yr gives 3x10^4 yr): reactive nitrogen in the ocean about 3x10^3 yr, ocean phosphorus 3x10^4 yr, ocean sulfate about 1x10^7 yr, ocean sodium about 6x10^7 yr. A separate bar marks geologic CO2 adjustment at about 1x10^5 yr; that is an adjustment time for the weathering feedback, not a reservoir-divided-by-flux residence time. Annotate: response time scales with residence time, so response speed scales inversely — nitrogen responds fastest and sodium slowest. The figure is labelled 'illustrative timescales'.",
    "caption": "Illustrative timescales: response time grows with residence time, so nitrogen responds in millennia, phosphorus over tens of millennia, geologic carbon adjustment over about a hundred millennia, and major ocean ions such as sodium slowest, over tens of millions of years. Values are illustrative, not a measured dataset.",
-   "alt": "Schematic plot figure — Residence times across element cycles: Illustrative timescales: response time grows with residence time, so nitrogen responds in millennia, phosphorus over tens of millennia, geologic carbon adjustment over about a hundred millennia, and major ocean ions such as sodium slowest, over tens of millions of years."
+   "alt": "Schematic plot figure — Residence times across element cycles: Illustrative timescales: response time grows with residence time, so nitrogen responds in millennia, phosphorus over tens of millennia, geologic carbon adjustment over about a hundred millennia, and major ocean ions such as sodium slowest, over tens of millions of years.",
+   "labels": {
+    "x": "Residence or adjustment time (years, log scale)",
+    "y": "Element cycle",
+    "series": "Ocean nitrogen, phosphorus, sulfate and sodium; geologic CO₂ adjustment"
+   }
   }
  ],
  "code": {

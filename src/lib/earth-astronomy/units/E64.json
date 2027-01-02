@@ -313,7 +313,12 @@
    "kind": "cross-section",
    "spec": "Schematic latitude-depth section, x-axis latitude 70S-70N, y-axis depth 0-5000 m downward: sinking arrows in North Atlantic near 60N to 3000 m and around Antarctica 65S to bottom; southward deep flow at 2000-4000 m labelled 15-20 Sv; northward bottom water below 4000 m; upwelling arrows in Southern Ocean 50S and diffuse interior mixing symbols; warm surface return flow northward in upper 1000 m. Not to geographic scale, label as schematic.",
    "caption": "Schematic section: dense water sinks at high latitudes, spreads at depth, and returns through Southern Ocean upwelling and mixing. Values are illustrative, not a measured dataset.",
-   "alt": "Schematic cross-section figure \u2014 Overturning schematic section: Schematic section: dense water sinks at high latitudes, spreads at depth, and returns through Southern Ocean upwelling and mixing."
+   "alt": "Schematic cross-section figure — Overturning schematic section: Schematic section: dense water sinks at high latitudes, spreads at depth, and returns through Southern Ocean upwelling and mixing.",
+   "labels": {
+    "x": "Latitude",
+    "y": "Depth (m, increasing downward)",
+    "series": "Sinking in North Atlantic and around Antarctica, deep flow, Southern Ocean upwelling"
+   }
   },
   {
    "id": "d2",
@@ -321,7 +326,12 @@
    "kind": "plot",
    "spec": "SCHEMATIC illustrative series, explicitly not RAPID or any measured data: x-axis year 2004-2024, y-axis transport 10-25 Sv; line = 17 + 2*sin(2*pi*(year-2004)/7) + 1.5*sin(2*pi*(year-2004)) sampled monthly, invented solely to show the scale of seasonal and interannual swings of several sverdrups around a mean near 17 Sv reported for the RAPID array; annotate \"schematic, not data\" on the plot and that record length limits trend detection.",
    "caption": "Schematic, not measured data: an invented series centred near 17 sverdrups illustrates swings of several sverdrups, so trends need long records. Values are illustrative, not a measured dataset.",
-   "alt": "Schematic plot figure \u2014 Overturning transport variability (schematic): Schematic, not measured data: an invented series centred near 17 sverdrups illustrates swings of several sverdrups, so trends need long records."
+   "alt": "Schematic plot figure — Overturning transport variability (schematic): Schematic, not measured data: an invented series centred near 17 sverdrups illustrates swings of several sverdrups, so trends need long records.",
+   "labels": {
+    "x": "Year",
+    "y": "Overturning transport (sverdrups)",
+    "series": "Seasonal and interannual swings of several sverdrups around the mean"
+   }
   }
  ],
  "code": {

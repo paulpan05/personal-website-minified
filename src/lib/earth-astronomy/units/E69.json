@@ -308,7 +308,12 @@
    "kind": "profile",
    "spec": "Computed standard-atmosphere-style profiles: y-axis altitude 0-60 km; x-axes temperature -90 to 30 C and pressure log scale 1000 to 0.1 hPa declared logarithmic; temperature piecewise: 15 C at surface, -6.5 K/km to 11 km, isothermal -56.5 C to 20 km, +1 K/km to 32 km, +2.8 K/km to 47 km, isothermal to 51 km, -2.8 K/km above; pressure by integrating hydrostatic balance dp/dz=-p g/(R T(z)) from 1013 hPa with that temperature profile. Annotate troposphere, tropopause, stratosphere, ozone layer.",
    "caption": "Standard-atmosphere profile: temperature falls through the troposphere then rises in the ozone-heated stratosphere, while pressure falls exponentially.",
-   "alt": "Schematic profile figure \u2014 Temperature and pressure profiles: Standard-atmosphere profile: temperature falls through the troposphere then rises in the ozone-heated stratosphere, while pressure falls exponentially."
+   "alt": "Schematic profile figure — Temperature and pressure profiles: Standard-atmosphere profile: temperature falls through the troposphere then rises in the ozone-heated stratosphere, while pressure falls exponentially.",
+   "labels": {
+    "x": "Temperature (°C) and pressure (hPa, log scale)",
+    "y": "Altitude (km)",
+    "series": "Troposphere, tropopause, ozone-heated stratosphere; pressure falling exponentially"
+   }
   },
   {
    "id": "d2",
@@ -316,7 +321,12 @@
    "kind": "plot",
    "spec": "Bar/line combination: dry-air composition percent by volume nitrogen 78.08, oxygen 20.95, argon 0.93, carbon dioxide 0.042 on log-scale bar axis declared; second panel water vapour mixing ratio profile q(z)=15*exp(-z/2) g/kg for z 0-10 km; annotate trace gases with large radiative effect.",
    "caption": "Major gases dominate volume, water vapour hugs the surface, and trace gases still control radiation.",
-   "alt": "Schematic plot figure \u2014 Composition and water vapour: Major gases dominate volume, water vapour hugs the surface, and trace gases still control radiation."
+   "alt": "Schematic plot figure — Composition and water vapour: Major gases dominate volume, water vapour hugs the surface, and trace gases still control radiation.",
+   "labels": {
+    "x": "Dry-air composition (% by volume, log scale) and water vapour (g/kg)",
+    "y": "Gas and altitude (km)",
+    "series": "Nitrogen, oxygen, argon, carbon dioxide; water vapour hugging the surface"
+   }
   }
  ],
  "code": {
