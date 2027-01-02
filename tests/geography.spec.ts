@@ -419,9 +419,15 @@ test("geography renderer: boundary overlay dashed/hatch, honest de facto caption
 			},
 		}),
 	);
-	// Contested polygons hatch + dashed outline; claim lines dashed.
+	// Contested polygons hatch + dashed outline; claim lines dashed;
+	// the Kashmir line of control is dash-dot, never claim-line style
+	// or caption (round-8 boundary geometry/style must-fix).
 	expect(html).toContain("geo-map-contested");
 	expect(html).toContain("geo-map-claim-line");
+	expect(html).toContain("geo-map-control-line");
+	expect(html).toContain("Dash-dot line in frame");
+	expect(html).toContain("a line of control, not a claim line");
+	expect(html).toContain("ca96624a");
 	expect(html).toContain("Rendered boundaries");
 	expect(html).toContain("Western Sahara");
 	expect(html).toContain("Somaliland");
