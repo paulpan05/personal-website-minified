@@ -1,67 +1,128 @@
 import type { PracticePrompt, PromptRubric } from '@/lib/study/types'
-import type { LitModule, LitSectionContent } from './types'
+import { loadContentSection } from '../content-store'
+import { LITERATURE_CONTENT_PIN, LITERATURE_MODULE_META } from './meta'
 import { LITERATURE_SECTIONS } from './sections'
+import type { LitModule, LitModuleMeta, LitSectionContent } from './types'
 
-import s01 from './content/01-foundations-of-reading.json'
-import s02 from './content/02-literary-theory-criticism.json'
-import s03 from './content/03-ancient-worlds.json'
-import s04 from './content/04-south-asian.json'
-import s05 from './content/05-chinese.json'
-import s06 from './content/06-japanese-korean.json'
-import s07 from './content/07-persian-arabic-turkish.json'
-import s08 from './content/08-african.json'
-import s09 from './content/09-indigenous-pacific-oral.json'
-import s10 from './content/10-medieval-renaissance.json'
-import s11 from './content/11-europe-russia.json'
-import s12 from './content/12-united-states.json'
-import s13 from './content/13-latin-american-caribbean.json'
-import s14 from './content/14-global-modernism.json'
-import s15 from './content/15-postcolonial-contemporary.json'
-import s16 from './content/16-drama-performance.json'
-import s17 from './content/17-poetry-poetics.json'
-import s18 from './content/18-genre-childrens-graphic.json'
+/**
+ * Literature content access. Metadata (meta.ts) is imported
+ * statically for hub/section/nav; full modules live in
+ * `public/literature-content/<section-slug>.json` and are loaded
+ * server-side one section at a time through the Workers
+ * static-assets binding (see src/lib/content-store.ts), NOT
+ * imported: importing the ~4.5 MB corpus bundles it into the
+ * single Worker script and broke the 65,536 KiB upload limit.
+ * `run_worker_first` in wrangler.jsonc plus the scoped
+ * middleware in src/middleware.ts (and the
+ * /literature-content/[...path] route) keep the raw corpus from
+ * being served publicly; the ASSETS binding fetch still reaches
+ * the files. A pinned section that fails to load throws
+ * ContentUnavailableError — never render an empty module. Never
+ * import the loaders from a client component.
+ */
 
-const RAW = [s01, s02, s03, s04, s05, s06, s07, s08, s09, s10, s11, s12, s13, s14, s15, s16, s17, s18] as unknown as LitSectionContent[]
+export { LITERATURE_CONTENT_PIN, LITERATURE_MODULE_META }
 
-/** All modules in registry order (section, then plan order). */
-export const LITERATURE_MODULES: LitModule[] = RAW.flatMap((s) => s.modules)
-
-export function literatureModule(slug: string): LitModule | undefined {
-  return LITERATURE_MODULES.find((m) => m.slug === slug)
+export function literatureModuleMeta(
+  slug: string,
+): LitModuleMeta | undefined {
+  return LITERATURE_MODULE_META.find((m) => m.slug === slug)
 }
-export function literatureModuleByCode(code: string): LitModule | undefined {
-  return LITERATURE_MODULES.find((m) => m.code === code)
+
+export function literatureModuleMetaByCode(
+  code: string,
+): LitModuleMeta | undefined {
+  return LITERATURE_MODULE_META.find((m) => m.code === code)
 }
-export function modulesForSection(sectionSlug: string): LitModule[] {
-  const def = LITERATURE_SECTIONS.find((s) => s.slug === sectionSlug)
-  if (!def) return []
-  return def.codes
-    .map((code) => literatureModuleByCode(code))
-    .filter((m): m is LitModule => Boolean(m))
-}
-export function sectionOfModule(m: LitModule) {
+
+export function sectionOfModule(m: Pick<LitModule, 'code'>) {
   return LITERATURE_SECTIONS.find((s) => s.codes.includes(m.code))
 }
-/** Practice rubrics in the shared rubric-engine shape. */
-export const LITERATURE_RUBRICS: PromptRubric[] = LITERATURE_MODULES.map((m) => ({
-  promptId: m.practice.id,
-  totalPoints: m.practice.rubric.reduce((a, r) => a + r.points, 0),
-  criteria: m.practice.rubric.map((r, i) => ({ id: `${m.practice.id}-c${i + 1}`, ...r })),
-  modelAnswer: m.practice.modelAnswer,
-  sources: m.sources.map((s) => ({
-    title: s.title, url: s.url ?? '', kind: s.kind,
-  })),
-}))
-/** Practice prompts in the shared rubric-engine shape. */
-export const LITERATURE_PROMPTS: PracticePrompt[] = LITERATURE_MODULES.map((m) => ({
-  id: m.practice.id,
-  title: m.practice.title,
-  kind: 'close-reading',
-  difficulty: 'College',
-  clarifying: [m.question],
-  outline: m.practice.answerSections.map((s) => s.label),
-  sources: m.sources.map((s) => ({ title: s.title, url: s.url ?? '', kind: s.kind })),
-  unitId: m.slug,
-  answerSections: m.practice.answerSections,
-  sourceRefs: m.practice.sourceRefs,
-}))
+
+export async function loadLiteratureSectionModules(
+  sectionSlug: string,
+): Promise<LitModule[]> {
+  if (!LITERATURE_CONTENT_PIN.sections[sectionSlug]) return []
+  const { modules } = await loadContentSection<LitSectionContent>(
+    LITERATURE_CONTENT_PIN,
+    sectionSlug,
+  )
+  return modules
+}
+
+export async function loadLiteratureModule(
+  slug: string,
+): Promise<LitModule | undefined> {
+  const meta = literatureModuleMeta(slug)
+  if (!meta) return undefined
+  const modules = await loadLiteratureSectionModules(meta.sectionSlug)
+  return modules.find((m) => m.slug === slug)
+}
+
+export async function loadLiteratureModuleByCode(
+  code: string,
+): Promise<LitModule | undefined> {
+  const meta = literatureModuleMetaByCode(code)
+  if (!meta) return undefined
+  const modules = await loadLiteratureSectionModules(meta.sectionSlug)
+  return modules.find((m) => m.code === code)
+}
+
+/** Every full module in registry order; tests/gates/rubrics only. */
+export async function loadAllLiteratureModules(): Promise<LitModule[]> {
+  const perSection = await Promise.all(
+    LITERATURE_SECTIONS.map((s) => loadLiteratureSectionModules(s.slug)),
+  )
+  const byCode = new Map(perSection.flat().map((m) => [m.code, m]))
+  return LITERATURE_MODULE_META.map((meta) => byCode.get(meta.code)!).filter(
+    Boolean,
+  )
+}
+
+/** Practice rubric for one module, shared rubric-engine shape. */
+export function literatureRubricFor(m: LitModule): PromptRubric {
+  return {
+    promptId: m.practice.id,
+    totalPoints: m.practice.rubric.reduce((a, r) => a + r.points, 0),
+    criteria: m.practice.rubric.map((r, i) => ({
+      id: `${m.practice.id}-c${i + 1}`,
+      ...r,
+    })),
+    modelAnswer: m.practice.modelAnswer,
+    sources: m.sources.map((s) => ({
+      title: s.title,
+      url: s.url ?? '',
+      kind: s.kind,
+    })),
+  }
+}
+
+/** Practice prompt for one module, shared rubric-engine shape. */
+export function literaturePromptFor(m: LitModule): PracticePrompt {
+  return {
+    id: m.practice.id,
+    title: m.practice.title,
+    kind: 'close-reading',
+    difficulty: 'College',
+    clarifying: [m.question],
+    outline: m.practice.answerSections.map((s) => s.label),
+    sources: m.sources.map((s) => ({
+      title: s.title,
+      url: s.url ?? '',
+      kind: s.kind,
+    })),
+    unitId: m.slug,
+    answerSections: m.practice.answerSections,
+    sourceRefs: m.practice.sourceRefs,
+  }
+}
+
+export function buildLiteratureRubrics(
+  modules: LitModule[],
+): PromptRubric[] {
+  return modules.map(literatureRubricFor)
+}
+
+export async function loadLiteratureRubrics(): Promise<PromptRubric[]> {
+  return buildLiteratureRubrics(await loadAllLiteratureModules())
+}

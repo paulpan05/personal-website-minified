@@ -1,6 +1,6 @@
 import { expect, test } from "@playwright/test";
 import { DAILY_QUIZ_SIZE, dailyQuizItems } from "../src/lib/big-ideas/content";
-import { BIG_IDEAS_LESSONS } from "../src/lib/big-ideas/tracks";
+import { BIG_IDEAS_FULL_LESSONS as BIG_IDEAS_LESSONS } from "./etch-content";
 
 // Audit F7: the daily draw used to be a consecutive block whose
 // start crept by one per day (318/364 consecutive day pairs shared

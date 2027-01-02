@@ -1,0 +1,4596 @@
+{
+ "lessons": [
+  {
+   "id": "compounding",
+   "title": "Compounding: growth on growth",
+   "trackId": "finance",
+   "topic": "Finance",
+   "summary": "A two-minute orientation to compound growth — what it is, why time dominates it, and where it runs against you. Hypothetical constant-rate illustrations, not financial advice and not a return promise.",
+   "quiz": [
+    {
+     "id": "q-second-year-base",
+     "question": "$1,000 earns a hypothetical 5% in year one, reaching $1,050. In year two, the 5% is calculated on…",
+     "options": [
+      "$1,000 — the original deposit alone",
+      "$50 — just last year's interest amount",
+      "$1,050 — deposit plus first-year interest"
+     ],
+     "correct": 2,
+     "explanation": "Compounding applies the rate to the whole balance, including interest already earned: 5% of $1,050 is $52.50.",
+     "sourceRefs": [
+      {
+       "sourceId": "cfpb-compound-interest",
+       "locator": "worked $1,000 at 5% example"
+      }
+     ]
+    },
+    {
+     "id": "q-gap-grows",
+     "question": "Why does the gap between compound and simple interest keep widening?",
+     "options": [
+      "The compound rate itself rises each year",
+      "Simple interest payments stop after ten years",
+      "Each year's interest is figured on a larger balance"
+     ],
+     "correct": 2,
+     "explanation": "The rate is constant; the base grows. Simple interest always applies 5% to the original $1,000.",
+     "sourceRefs": [
+      {
+       "sourceId": "investor-gov-compound-interest",
+       "locator": "interest you earn on interest"
+      }
+     ]
+    },
+    {
+     "id": "q-rule-of-72",
+     "question": "Using the Rule of 72, money growing at a constant 6%/yr doubles in about…",
+     "options": [
+      "12 years",
+      "6 years",
+      "18 years"
+     ],
+     "correct": 0,
+     "explanation": "72 ÷ 6 = 12 years (exact: about 11.9 years).",
+     "sourceRefs": [
+      {
+       "sourceId": "investor-gov-compound-interest",
+       "locator": "Rule of 72"
+      }
+     ]
+    },
+    {
+     "id": "q-early-vs-late",
+     "question": "Saver A deposits $2,400/yr for 10 years then stops; saver B deposits $2,400/yr for the following 20 years. At a hypothetical 5%, who ends ahead after 30 years?",
+     "options": [
+      "A, slightly — early deposits get more years of growth",
+      "B, clearly — twice the total deposits must win",
+      "Exactly tied, since the rate is the same for both"
+     ],
+     "correct": 0,
+     "explanation": "A ends near $80,095 on $24,000 paid in; B near $79,358 on $48,000. Time in the exponent beat deposit count.",
+     "synthesis": {
+      "justification": "Worked arithmetic from the future-value formula (Brealey et al., Ch. 2) with stated hypothetical inputs; no source states this exact comparison."
+     }
+    },
+    {
+     "id": "q-frequency-size",
+     "question": "Switching $1,000 at a nominal 5% from annual to monthly compounding for 10 years adds roughly…",
+     "options": [
+      "About $18",
+      "About $180",
+      "About $1,800"
+     ],
+     "correct": 0,
+     "explanation": "Monthly compounding ends near $1,647 vs $1,629 annually. Frequency is real but small next to rate and time.",
+     "sourceRefs": [
+      {
+       "sourceId": "cfpb-compound-interest",
+       "locator": "compounding frequency"
+      }
+     ]
+    },
+    {
+     "id": "q-purchasing-power",
+     "question": "A balance grows 5%/yr while prices rise 2%/yr. After 30 years, its purchasing power has grown by roughly…",
+     "options": [
+      "About 2.4× — inflation compounds against it",
+      "The same 4.3× as the nominal dollar balance",
+      "Nothing at all — inflation cancels growth exactly"
+     ],
+     "correct": 0,
+     "explanation": "Real growth is (1.05/1.02)^30 ≈ 2.39×, even though the nominal balance grew about 4.32×.",
+     "sourceRefs": [
+      {
+       "sourceId": "federal-reserve-faqs",
+       "locator": "inflation and purchasing power"
+      }
+     ]
+    },
+    {
+     "id": "q-debt-daily",
+     "question": "A $1,000 card balance at a hypothetical 24% APR is left untouched (no payments, no fees) for three years. It grows to roughly…",
+     "options": [
+      "$1,720 — 24% times 3 years simply added on",
+      "$1,240 — one year of interest, then it stops",
+      "About $2,054 — interest compounds on interest"
+     ],
+     "correct": 2,
+     "explanation": "Daily compounding charges interest on a balance that already includes yesterday’s interest: $1,000 × (1 + 0.24/365)^1095 ≈ $2,054.",
+     "sourceRefs": [
+      {
+       "sourceId": "cfpb-credit-card-key-terms",
+       "locator": "daily periodic rate"
+      }
+     ]
+    },
+    {
+     "id": "q-constant-rate",
+     "question": "A projection shows $1,000 becoming $4,322 in 30 years at 5%. That number is…",
+     "options": [
+      "A guaranteed outcome if you wait the 30 years",
+      "The result of assuming a constant 5% every year",
+      "The average outcome across every possible path"
+     ],
+     "correct": 1,
+     "explanation": "The formula needs one rate; reality delivers a varying sequence, minus fees and taxes. The projection is an illustration of the assumption.",
+     "sourceRefs": [
+      {
+       "sourceId": "investor-gov-compound-calculator",
+       "locator": "estimated rate and variance range inputs"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "asset-classes",
+   "title": "Asset classes: stocks, bonds, cash",
+   "trackId": "finance",
+   "topic": "Finance",
+   "summary": "A two-minute orientation to the three basic things a portfolio can own, and what each one actually is. Hypothetical illustrations, not financial advice and not a return promise.",
+   "quiz": [
+    {
+     "id": "q-residual-claim",
+     "question": "A share of stock is best described as…",
+     "options": [
+      "A residual ownership claim, paid after lenders and costs",
+      "A loan the company must repay with interest on schedule",
+      "A deposit insured against loss by a government agency"
+     ],
+     "correct": 0,
+     "explanation": "Shareholders own what is left. That residual position is why stock returns are not promised.",
+     "sourceRefs": [
+      {
+       "sourceId": "brealey-principles-corporate-finance",
+       "locator": "Ch. 1, corporations and financial markets"
+      }
+     ]
+    },
+    {
+     "id": "q-bond-contract",
+     "question": "A bond held to maturity pays its stated coupons and face value unless…",
+     "options": [
+      "Stock prices fall sharply",
+      "The borrower defaults on it",
+      "Inflation rises faster"
+     ],
+     "correct": 1,
+     "explanation": "The payments are contractual; default is the failure mode. Inflation changes what they buy, not what is paid.",
+     "sourceRefs": [
+      {
+       "sourceId": "investor-gov-fixed-income-bonds",
+       "locator": "hold to maturity: stated interest and face value"
+      }
+     ]
+    },
+    {
+     "id": "q-cash-risk",
+     "question": "$1,000 cash sits untouched for 10 years at 3% inflation. Its purchasing power is roughly…",
+     "options": [
+      "$1,000 — cash does not move",
+      "About $1,344",
+      "About $744"
+     ],
+     "correct": 2,
+     "explanation": "$1,000 / 1.03^10 ≈ $744 in today’s dollars. Nominal calm, real erosion.",
+     "sourceRefs": [
+      {
+       "sourceId": "federal-reserve-faqs",
+       "locator": "inflation and purchasing power"
+      }
+     ]
+    },
+    {
+     "id": "q-historical-order",
+     "question": "In SEC guidance, which class has historically had the greatest risk and highest returns?",
+     "options": [
+      "Cash equivalents",
+      "Stocks",
+      "Bonds"
+     ],
+     "correct": 1,
+     "explanation": "Stocks top both orderings historically — a statement about the past, not a promise about any future decade.",
+     "sourceRefs": [
+      {
+       "sourceId": "investor-gov-beginners-guide-allocation",
+       "locator": "Stocks: greatest risk and highest returns"
+      }
+     ]
+    },
+    {
+     "id": "q-horizon",
+     "question": "Why does a two-year goal argue against holding mostly stocks?",
+     "options": [
+      "Stocks rarely recover from sharp drops at all",
+      "Stocks are restricted for goals under five years",
+      "A drop may not recover before the money is needed"
+     ],
+     "correct": 2,
+     "explanation": "The risk is timing: being forced to sell during a drop. A long horizon can wait; a short one cannot.",
+     "sourceRefs": [
+      {
+       "sourceId": "investor-gov-introduction-investing",
+       "locator": "Managing Risk: time horizon"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "risk-diversification",
+   "title": "Risk and diversification",
+   "trackId": "finance",
+   "topic": "Finance",
+   "summary": "A two-minute orientation to risk as spread, correlation as the lever, and what diversification can and cannot remove. Hypothetical illustrations, not financial advice and not a return promise.",
+   "quiz": [
+    {
+     "id": "q-correlation-effect",
+     "question": "Two holdings are each 20% volatile, held half and half. If they are uncorrelated, portfolio volatility is about…",
+     "options": [
+      "20% — averaging changes nothing",
+      "About 2%",
+      "About 14%"
+     ],
+     "correct": 2,
+     "explanation": "0.20 × √((1+0)/2) ≈ 14.1%. Imperfect correlation is exactly where the reduction comes from.",
+     "synthesis": {
+      "justification": "Worked arithmetic from the two-asset portfolio variance formula (Brealey et al., Ch. 7), hypothetical inputs."
+     }
+    },
+    {
+     "id": "q-one-of-many",
+     "question": "One of 30 equal holdings halves in value; the rest are flat. The portfolio loses about…",
+     "options": [
+      "About 1.7% of the portfolio",
+      "About 50% of the portfolio",
+      "About 17% of the portfolio"
+     ],
+     "correct": 0,
+     "explanation": "The holding is 1/30 of the portfolio, so a 50% loss there costs 50/30 ≈ 1.7% overall.",
+     "synthesis": {
+      "justification": "Worked arithmetic on equal weights; no source states this exact example."
+     }
+    },
+    {
+     "id": "q-what-remains",
+     "question": "Diversification mainly removes which risk?",
+     "options": [
+      "Market-wide risk hitting every holding",
+      "Inflation risk eroding purchasing power",
+      "Company-specific (idiosyncratic) risk"
+     ],
+     "correct": 2,
+     "explanation": "Company shocks average out across holdings. Market-wide moves hit the whole portfolio at once.",
+     "sourceRefs": [
+      {
+       "sourceId": "brealey-principles-corporate-finance",
+       "locator": "Ch. 7, diversification and market risk"
+      }
+     ]
+    },
+    {
+     "id": "q-two-levels",
+     "question": "Holding 30 stocks, all in one industry sector, is…",
+     "options": [
+      "Fully diversified — 30 holdings is plenty of spread",
+      "Not diversified in any meaningful sense at all here",
+      "Diversified within a class but concentrated by sector"
+     ],
+     "correct": 2,
+     "explanation": "SEC guidance separates within-class spread from between-class and sector spread. One sector is still one shared shock.",
+     "sourceRefs": [
+      {
+       "sourceId": "investor-gov-beginners-guide-allocation",
+       "locator": "Diversification 101: two levels"
+      }
+     ]
+    },
+    {
+     "id": "q-no-guarantee",
+     "question": "A well-diversified stock portfolio in a market crash will…",
+     "options": [
+      "Still fall, roughly with the market",
+      "Be protected from loss",
+      "Rise, because diversification inverts losses"
+     ],
+     "correct": 0,
+     "explanation": "Diversification removes company risk, not market risk. It softens; it does not shield.",
+     "sourceRefs": [
+      {
+       "sourceId": "investor-gov-asset-allocation",
+       "locator": "What is diversification?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inflation-real-returns",
+   "title": "Inflation and real returns",
+   "trackId": "finance",
+   "topic": "Finance",
+   "summary": "A two-minute orientation to measuring returns in purchasing power, not just dollars. Hypothetical illustrations, not financial advice and not a return promise.",
+   "quiz": [
+    {
+     "id": "q-real-exact",
+     "question": "Nominal return 5%, inflation 2%. The exact real return is about…",
+     "options": [
+      "3.0% exactly",
+      "About 2.9%",
+      "About 7%"
+     ],
+     "correct": 1,
+     "explanation": "(1.05 / 1.02) − 1 ≈ 2.94%. Subtraction (3%) is the small-rate approximation.",
+     "sourceRefs": [
+      {
+       "sourceId": "brealey-principles-corporate-finance",
+       "locator": "Ch. 2, nominal and real rates"
+      }
+     ]
+    },
+    {
+     "id": "q-negative-real",
+     "question": "An account earns 3% in a year when inflation is 5%. Purchasing power…",
+     "options": [
+      "Fell about 1.9% in real terms",
+      "Rose about 3% in real terms",
+      "Stayed exactly unchanged overall"
+     ],
+     "correct": 0,
+     "explanation": "(1.03 / 1.05) − 1 ≈ −1.9%. A nominal gain can be a real loss.",
+     "synthesis": {
+      "justification": "Worked arithmetic from the Fisher relation with stated hypothetical inputs."
+     }
+    },
+    {
+     "id": "q-price-doubling",
+     "question": "At a steady 3% inflation, the price level doubles in roughly…",
+     "options": [
+      "About 12 years",
+      "About 33 years",
+      "About 23 years"
+     ],
+     "correct": 2,
+     "explanation": "Rule of 72: 72 ÷ 3 = 24, exact ln2/ln1.03 ≈ 23.4 years.",
+     "sourceRefs": [
+      {
+       "sourceId": "federal-reserve-faqs",
+       "locator": "what is inflation"
+      }
+     ]
+    },
+    {
+     "id": "q-surprise-inflation",
+     "question": "Inflation comes in far above what was expected. For an existing fixed-rate loan, that…",
+     "options": [
+      "Helps the lender, whose claim grows in real value",
+      "Changes nothing real for lender or borrower either",
+      "Helps the borrower, who repays in cheaper dollars"
+     ],
+     "correct": 2,
+     "explanation": "Payments are fixed in nominal terms; surprise inflation shrinks their purchasing power.",
+     "sourceRefs": [
+      {
+       "sourceId": "brealey-principles-corporate-finance",
+       "locator": "Ch. 2, nominal and real rates"
+      }
+     ]
+    },
+    {
+     "id": "q-cash-decade",
+     "question": "$1,000 cash, 0% interest, 3% inflation for 10 years. Purchasing power left is about…",
+     "options": [
+      "$1,000",
+      "About $744",
+      "About $970"
+     ],
+     "correct": 1,
+     "explanation": "$1,000 / 1.03^10 ≈ $744. Every dollar remains; a quarter of the buying power does not.",
+     "sourceRefs": [
+      {
+       "sourceId": "federal-reserve-faqs",
+       "locator": "inflation and purchasing power"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "index-funds-fee-drag",
+   "title": "Index funds and fee drag",
+   "trackId": "finance",
+   "topic": "Finance",
+   "summary": "A two-minute orientation to what an index fund is, why small fees compound into large gaps, and the arithmetic behind active vs passive. Hypothetical illustrations, not financial advice and not a return promise.",
+   "quiz": [
+    {
+     "id": "q-expense-ratio",
+     "question": "A fund’s expense ratio is…",
+     "options": [
+      "A performance fee charged in profitable years for the fund",
+      "Annual operating expenses as a percent of fund assets",
+      "The manager's bonus rate, paid out of fund profits"
+     ],
+     "correct": 1,
+     "explanation": "It is deducted from fund assets continuously, so it applies in down years too.",
+     "sourceRefs": [
+      {
+       "sourceId": "investor-gov-fund-fees",
+       "locator": "expense ratio; paid out of fund assets"
+      }
+     ]
+    },
+    {
+     "id": "q-fee-gap",
+     "question": "$10,000, hypothetical 6% gross, 30 years. A 1% fee vs a 0.05% fee ends roughly how far behind?",
+     "options": [
+      "About $13,400",
+      "About $950 — 0.95% of the deposit",
+      "About $134,000"
+     ],
+     "correct": 0,
+     "explanation": "About $43,219 vs $56,628. The fee compounds: each year it also removes money that would have grown.",
+     "synthesis": {
+      "justification": "Worked arithmetic compounding stated hypothetical return minus fee."
+     }
+    },
+    {
+     "id": "q-sharpe-average",
+     "question": "Sharpe's arithmetic says the average actively managed dollar, after higher costs, must…",
+     "options": [
+      "Trail the average passive dollar",
+      "Beat the average passive dollar",
+      "Exactly match it after all costs"
+     ],
+     "correct": 0,
+     "explanation": "Before costs the averages are equal by identity; higher active costs then force the after-cost average below.",
+     "sourceRefs": [
+      {
+       "sourceId": "sharpe-arithmetic-active-management",
+       "locator": "assertions (1) and (2)"
+      }
+     ]
+    },
+    {
+     "id": "q-some-managers",
+     "question": "Does Sharpe’s arithmetic prove no active manager can beat an index fund?",
+     "options": [
+      "Yes — Sharpe's identity makes it impossible in principle",
+      "Yes, unless the active managers charge zero fees at all",
+      "No — it constrains the average dollar, not every manager"
+     ],
+     "correct": 2,
+     "explanation": "Sharpe is explicit: some managers can win; they must manage a minority of active dollars.",
+     "sourceRefs": [
+      {
+       "sourceId": "sharpe-arithmetic-active-management",
+       "locator": "some active managers can beat passive"
+      }
+     ]
+    },
+    {
+     "id": "q-index-diversification",
+     "question": "Buying one single-country stock index fund gives you…",
+     "options": [
+      "Complete diversification across asset classes and countries",
+      "No real diversification, since it is a single fund",
+      "Broad diversification inside that one basket of stocks"
+     ],
+     "correct": 2,
+     "explanation": "The fund diversifies within its basket. Asset class, country, and cap-weight concentration remain your choices.",
+     "synthesis": {
+      "justification": "Synthesis of SEC index-fund definition with diversification two-levels guidance."
+     }
+    }
+   ]
+  },
+  {
+   "id": "efficient-markets",
+   "title": "Efficient markets, honestly",
+   "trackId": "finance",
+   "topic": "Finance",
+   "summary": "A two-minute orientation to what market efficiency claims, what it does not, and why it is hard to test. Hypothetical illustrations, not financial advice and not a return promise.",
+   "quiz": [
+    {
+     "id": "q-three-forms",
+     "question": "Semi-strong form efficiency says prices reflect…",
+     "options": [
+      "All public information",
+      "Only past prices",
+      "Even private insider information"
+     ],
+     "correct": 0,
+     "explanation": "Weak = past prices, semi-strong = public information, strong = everything including private.",
+     "sourceRefs": [
+      {
+       "sourceId": "fama-efficient-capital-markets-1970",
+       "locator": "weak, semi-strong, strong form tests"
+      }
+     ]
+    },
+    {
+     "id": "q-joint-hypothesis",
+     "question": "A study finds returns a pricing model cannot explain. The joint-hypothesis problem says…",
+     "options": [
+      "Market efficiency stands disproven by the anomaly alone",
+      "The return data behind the study must be faulty somehow",
+      "Either markets are inefficient or the pricing model is wrong"
+     ],
+     "correct": 2,
+     "explanation": "Efficiency is only testable jointly with a model of correct prices, so anomalies indict the pair.",
+     "sourceRefs": [
+      {
+       "sourceId": "fama-efficient-capital-markets-1991",
+       "locator": "§I, joint-hypothesis problem"
+      }
+     ]
+    },
+    {
+     "id": "q-costs-limit",
+     "question": "Why can prices never reflect information perfectly?",
+     "options": [
+      "Traders are too irrational to price information correctly in markets",
+      "Costly information stops reflection where acting stops paying",
+      "Exchanges close overnight, so prices lag the news by a full day"
+     ],
+     "correct": 1,
+     "explanation": "Fama’s weaker, economically sensible version: reflection up to marginal benefit equals marginal cost.",
+     "sourceRefs": [
+      {
+       "sourceId": "fama-efficient-capital-markets-1991",
+       "locator": "§I, weaker version (Jensen 1978)"
+      }
+     ]
+    },
+    {
+     "id": "q-strong-form",
+     "question": "Evidence on strong-form efficiency (private information in prices) shows…",
+     "options": [
+      "It holds fully — private information is already in prices",
+      "Insiders clearly hold unreflected information; managers, murkier",
+      "Nobody actually holds private information worth trading on"
+     ],
+     "correct": 1,
+     "explanation": "That is Fama’s 1991 summary of the private-information tests.",
+     "sourceRefs": [
+      {
+       "sourceId": "fama-efficient-capital-markets-1991",
+       "locator": "tests for private information"
+      }
+     ]
+    },
+    {
+     "id": "q-efficient-not-right",
+     "question": "A market crash, by itself, shows that…",
+     "options": [
+      "Markets must be inefficient for prices to fall that far that fast",
+      "Neither — efficiency is about information, not price correctness",
+      "Prices were simply wrong before the crash revealed the error to all"
+     ],
+     "correct": 1,
+     "explanation": "Bad news efficiently reflected also produces crashes. The claim and the crash are compatible.",
+     "synthesis": {
+      "justification": "Synthesis distinguishing Fama 1991 information-reflection claim from fundamental-value correctness."
+     }
+    }
+   ]
+  },
+  {
+   "id": "bonds-interest-rates",
+   "title": "Bonds and interest rates",
+   "trackId": "finance",
+   "topic": "Finance",
+   "summary": "A two-minute orientation to the price–yield seesaw, maturity sensitivity, and the yield curve. Hypothetical illustrations, not financial advice and not a return promise.",
+   "quiz": [
+    {
+     "id": "q-seesaw",
+     "question": "Market yields rise from 4% to 5%. A 10-year bond with a 4% coupon now prices at about…",
+     "options": [
+      "$1,085 — above face",
+      "$1,000 — unchanged",
+      "$923 — below face"
+     ],
+     "correct": 2,
+     "explanation": "New bonds pay 5%, so the old 4% bond must discount to compete: about $923 per $1,000 face.",
+     "synthesis": {
+      "justification": "Worked present-value arithmetic (Brealey et al., Ch. 3), hypothetical inputs."
+     }
+    },
+    {
+     "id": "q-coupon-vs-yield",
+     "question": "You buy that bond at $923 and hold to maturity. Your yield to maturity is…",
+     "options": [
+      "4% — exactly the stated coupon rate",
+      "5% — above the stated coupon rate",
+      "Below 4% — under the coupon rate"
+     ],
+     "correct": 1,
+     "explanation": "Yield reflects purchase price: discount to face plus coupons earns 5%, even though the coupon stays 4%.",
+     "sourceRefs": [
+      {
+       "sourceId": "investor-gov-fixed-income-bonds",
+       "locator": "yield to maturity if held to maturity"
+      }
+     ]
+    },
+    {
+     "id": "q-maturity-swing",
+     "question": "Yields rise one point. Which bond’s price falls most?",
+     "options": [
+      "2-year, high coupon",
+      "10-year, mid coupon",
+      "30-year, low coupon"
+     ],
+     "correct": 2,
+     "explanation": "Longer maturity and lower coupons push cash flows further out, so discounting hits harder.",
+     "sourceRefs": [
+      {
+       "sourceId": "investor-gov-fixed-income-bonds",
+       "locator": "maturity and coupon effects on interest rate risk"
+      }
+     ]
+    },
+    {
+     "id": "q-hold-maturity",
+     "question": "A government bond’s market price falls below face. The government guarantee covers…",
+     "options": [
+      "The market price whenever you choose to sell it",
+      "Coupons and face value at maturity, not interim price",
+      "Protection of purchasing power against rising inflation"
+     ],
+     "correct": 1,
+     "explanation": "SEC guidance is explicit: the guarantee is payment at maturity, not resale value before it.",
+     "sourceRefs": [
+      {
+       "sourceId": "investor-gov-fixed-income-bonds",
+       "locator": "government guarantee does not cover market price"
+      }
+     ]
+    },
+    {
+     "id": "q-yield-curve",
+     "question": "A yield curve plots…",
+     "options": [
+      "Bond prices plotted across calendar time",
+      "Yield against maturity at a point in time",
+      "Inflation plotted against economic growth"
+     ],
+     "correct": 1,
+     "explanation": "One curve, one date: par yields read across maturities, as Treasury publishes daily.",
+     "sourceRefs": [
+      {
+       "sourceId": "treasury-daily-par-yield-curve",
+       "locator": "daily par yield curve rates by maturity"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "asset-allocation-rebalancing",
+   "title": "Asset allocation and rebalancing",
+   "trackId": "finance",
+   "topic": "Finance",
+   "summary": "A two-minute orientation to choosing a mix, watching it drift, and restoring it on purpose. Hypothetical illustrations, not financial advice and not a return promise.",
+   "quiz": [
+    {
+     "id": "q-drift-math",
+     "question": "A 60/40 stock/bond portfolio: stocks rise 50%, bonds flat. Stock weight is now about…",
+     "options": [
+      "60% — no trades happened",
+      "About 90%",
+      "About 69%"
+     ],
+     "correct": 2,
+     "explanation": "$60k becomes $90k of a $130k portfolio: 90/130 ≈ 69%. Drift needs no trades.",
+     "synthesis": {
+      "justification": "Worked arithmetic on stated hypothetical returns and weights."
+     }
+    },
+    {
+     "id": "q-rebalance-purpose",
+     "question": "The primary purpose of rebalancing is to…",
+     "options": [
+      "Guarantee higher returns than buy-and-hold",
+      "Restore the portfolio's chosen risk level",
+      "Avoid taxes on gains inside the portfolio"
+     ],
+     "correct": 1,
+     "explanation": "It restores target weights and risk. Any return effect is incidental, not promised.",
+     "sourceRefs": [
+      {
+       "sourceId": "investor-gov-asset-allocation",
+       "locator": "Rebalancing: risk level of portfolio"
+      }
+     ]
+    },
+    {
+     "id": "q-rebalance-direction",
+     "question": "Rebalancing a drifted portfolio mechanically means…",
+     "options": [
+      "Buying more of whatever has risen the most lately",
+      "Selling the whole portfolio and rebuilding it yearly",
+      "Trimming relative winners, adding to relative losers"
+     ],
+     "correct": 2,
+     "explanation": "That is the SEC’s buy-low/sell-high description of restoring target weights.",
+     "sourceRefs": [
+      {
+       "sourceId": "investor-gov-asset-allocation",
+       "locator": "Rebalancing: buy low and sell high"
+      }
+     ]
+    },
+    {
+     "id": "q-rebalance-cadence",
+     "question": "SEC guidance cites which rebalancing conventions?",
+     "options": [
+      "Daily, to keep weights exact at every close",
+      "Every 6–12 months, or past a preset drift band",
+      "At retirement, when the horizon finally shortens"
+     ],
+     "correct": 1,
+     "explanation": "Relatively infrequent rebalancing tends to work best, per the guidance.",
+     "sourceRefs": [
+      {
+       "sourceId": "investor-gov-asset-allocation",
+       "locator": "Rebalancing: intervals and preset percentage"
+      }
+     ]
+    },
+    {
+     "id": "q-allocation-vs-div",
+     "question": "Choosing 60% stocks / 40% bonds is allocation. Holding hundreds of stocks inside the 60% is…",
+     "options": [
+      "Also allocation",
+      "Diversification",
+      "Rebalancing"
+     ],
+     "correct": 1,
+     "explanation": "Between classes is allocation; within classes is diversification.",
+     "sourceRefs": [
+      {
+       "sourceId": "investor-gov-beginners-guide-allocation",
+       "locator": "allocation and diversification at two levels"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "plato-cave-forms",
+   "title": "Plato's cave and the Forms",
+   "trackId": "philosophy",
+   "topic": "Philosophy",
+   "summary": "Why Plato thought the visible world is a shadow of a more real one. A two-minute map of one argument, not a substitute for reading the text.",
+   "quiz": [
+    {
+     "id": "plato-q1",
+     "question": "For Plato, what is a Form?",
+     "options": [
+      "A mental concept each person invents for themselves",
+      "A perfect physical specimen of the kind in question",
+      "An unchanging reality that many things share in",
+      "A word in the Greek language with a fixed meaning"
+     ],
+     "correct": 2,
+     "explanation": "Forms are separated universals: Justice itself, which just acts participate in.",
+     "sourceRefs": [
+      {
+       "sourceId": "sep-plato-metaphysics",
+       "locator": "§1 background"
+      }
+     ]
+    },
+    {
+     "id": "plato-q2",
+     "question": "In the cave, what do the shadows represent?",
+     "options": [
+      "Dreams experienced during sleep by the prisoners",
+      "Written laws posted inside the cave entrance",
+      "The Forms themselves, seen directly and clearly",
+      "The visible world taken for the whole of reality"
+     ],
+     "correct": 3,
+     "explanation": "Prisoners mistake shadows — appearances — for reality itself.",
+     "sourceRefs": [
+      {
+       "sourceId": "plato-republic-gutenberg",
+       "locator": "Book VII (514a–515c)"
+      }
+     ]
+    },
+    {
+     "id": "plato-q3",
+     "question": "What does the sun in the allegory stand for?",
+     "options": [
+      "The Form of the Good",
+      "Political power",
+      "The physical heavens",
+      "Reason as a faculty"
+     ],
+     "correct": 0,
+     "explanation": "As the sun makes things visible, the Good makes Forms knowable.",
+     "sourceRefs": [
+      {
+       "sourceId": "plato-republic-gutenberg",
+       "locator": "Book VI (508b–509b)"
+      }
+     ]
+    },
+    {
+     "id": "plato-q4",
+     "question": "How are Forms known, on Plato's account?",
+     "options": [
+      "By the senses, carefully",
+      "By reason, not the senses",
+      "By majority vote",
+      "They cannot be known at all"
+     ],
+     "correct": 1,
+     "explanation": "Senses meet the changing visible world; reason grasps unchanging Forms.",
+     "sourceRefs": [
+      {
+       "sourceId": "sep-plato-metaphysics",
+       "locator": "§§3–5; §12 two worlds"
+      }
+     ]
+    },
+    {
+     "id": "plato-q5",
+     "question": "What is the third-man style worry?",
+     "options": [
+      "Three people cannot share a single Form between them",
+      "Forms are too abstract to matter for ordinary things",
+      "Explaining shared character by a Form may demand further Forms",
+      "The cave holds too few prisoners to test the theory"
+     ],
+     "correct": 2,
+     "explanation": "If Form and things share a character, a further Form seems required — regress.",
+     "sourceRefs": [
+      {
+       "sourceId": "sep-plato-metaphysics",
+       "locator": "interpretative problems"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "aristotle-four-causes",
+   "title": "Aristotle's four causes",
+   "trackId": "philosophy",
+   "topic": "Philosophy",
+   "summary": "One word, aitia, four kinds of answer to \"why?\" A two-minute map of one argument, not a substitute for reading the text.",
+   "quiz": [
+    {
+     "id": "aristotle-q1",
+     "question": "What does aitia mean in Aristotle's usage?",
+     "options": [
+      "An explanation — an answer to why",
+      "A physical push or impact between bodies",
+      "A legal accusation brought in court",
+      "Chance, as opposed to deliberate design"
+     ],
+     "correct": 0,
+     "explanation": "Aitia is broader than modern \"cause\": four kinds of explanatory answer.",
+     "sourceRefs": [
+      {
+       "sourceId": "sep-aristotle-causality",
+       "locator": "§2 the four causes"
+      }
+     ]
+    },
+    {
+     "id": "aristotle-q2",
+     "question": "The bronze of a statue is which cause?",
+     "options": [
+      "Formal",
+      "Efficient",
+      "Material",
+      "Final"
+     ],
+     "correct": 2,
+     "explanation": "Material cause: that out of which the thing is made.",
+     "sourceRefs": [
+      {
+       "sourceId": "sep-aristotle-causality",
+       "locator": "§2 material cause"
+      }
+     ]
+    },
+    {
+     "id": "aristotle-q3",
+     "question": "Health, as why one takes medicine, is which cause?",
+     "options": [
+      "Material",
+      "Formal",
+      "Efficient",
+      "Final"
+     ],
+     "correct": 3,
+     "explanation": "Final cause: the end, that for the sake of which.",
+     "sourceRefs": [
+      {
+       "sourceId": "sep-aristotle-causality",
+       "locator": "§2 final cause"
+      }
+     ]
+    },
+    {
+     "id": "aristotle-q4",
+     "question": "The sculptor (or the art of casting) is which cause?",
+     "options": [
+      "Material",
+      "Final",
+      "Efficient",
+      "Formal"
+     ],
+     "correct": 2,
+     "explanation": "Efficient cause: the primary source of the change.",
+     "sourceRefs": [
+      {
+       "sourceId": "sep-aristotle-causality",
+       "locator": "§2 efficient cause"
+      }
+     ]
+    },
+    {
+     "id": "aristotle-q5",
+     "question": "Where does Aristotle give the general account?",
+     "options": [
+      "Poetics, chapter 6, on tragedy",
+      "Nicomachean Ethics I.7, on function",
+      "Politics I.2, on the household",
+      "Physics II.3 and Metaphysics V.2"
+     ],
+     "correct": 3,
+     "explanation": "The four-cause account appears in Physics II.3 and Metaphysics V.2.",
+     "sourceRefs": [
+      {
+       "sourceId": "sep-aristotle-causality",
+       "locator": "§2; Physics II.3, Metaphysics V.2"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "descartes-doubt-cogito",
+   "title": "Descartes' doubt and cogito",
+   "trackId": "philosophy",
+   "topic": "Philosophy",
+   "summary": "Doubt everything doubtable; find what cannot be doubted. A two-minute map of one argument, not a substitute for reading the text.",
+   "quiz": [
+    {
+     "id": "descartes-q1",
+     "question": "What standard must knowledge meet for Descartes?",
+     "options": [
+      "Probable enough to guide practice in daily life",
+      "Agreed upon by recognized authorities in the field",
+      "Confirmed by the senses on repeated occasions",
+      "Indubitable — conviction that cannot be shaken"
+     ],
+     "correct": 3,
+     "explanation": "Knowledge is conviction based on a reason no stronger reason can shake.",
+     "sourceRefs": [
+      {
+       "sourceId": "sep-descartes-epistemology",
+       "locator": "§1 conception of knowledge"
+      }
+     ]
+    },
+    {
+     "id": "descartes-q2",
+     "question": "What does the dreaming argument show?",
+     "options": [
+      "Dreams reliably predict the future for the sleeper",
+      "No certain mark distinguishes dreaming from waking",
+      "Sleep is unhealthy and clouds the waking mind",
+      "The senses are trustworthy when used with care"
+     ],
+     "correct": 1,
+     "explanation": "Without a certain distinguishing mark, present experience is doubtable.",
+     "sourceRefs": [
+      {
+       "sourceId": "sep-descartes-epistemology",
+       "locator": "§3.1 dreaming doubt"
+      }
+     ]
+    },
+    {
+     "id": "descartes-q3",
+     "question": "Why does the cogito resist even the evil genius?",
+     "options": [
+      "Doubting is thinking, which requires an existing thinker",
+      "The genius cannot reach into the mind at all",
+      "Arithmetic truths are certain and beyond deception",
+      "God prevents deception about one's own existence"
+     ],
+     "correct": 0,
+     "explanation": "The attempt to doubt one's existence is itself thought, guaranteeing a thinker.",
+     "sourceRefs": [
+      {
+       "sourceId": "sep-descartes-epistemology",
+       "locator": "§4 cogito ergo sum"
+      }
+     ]
+    },
+    {
+     "id": "descartes-q4",
+     "question": "At the cogito stage, what is certain?",
+     "options": [
+      "The external world of extended bodies",
+      "One's own body and its sensations",
+      "That one exists as a thinking thing",
+      "Other minds besides one's own mind"
+     ],
+     "correct": 2,
+     "explanation": "Body and world remain doubted; the thinking self is the first certainty.",
+     "sourceRefs": [
+      {
+       "sourceId": "sep-descartes-epistemology",
+       "locator": "§4.1 first item of knowledge"
+      }
+     ]
+    },
+    {
+     "id": "descartes-q5",
+     "question": "What is the Cartesian circle worry?",
+     "options": [
+      "Circles cannot be squared with ruler and compass",
+      "Clear ideas prove God, but God is needed to trust them",
+      "Doubt returns each night with sleep and dreaming",
+      "The mind is round and thinks in circular paths"
+     ],
+     "correct": 1,
+     "explanation": "The rebuilding may presuppose the very rule it sets out to validate.",
+     "sourceRefs": [
+      {
+       "sourceId": "sep-descartes-epistemology",
+       "locator": "§6 Cartesian circle"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hume-induction",
+   "title": "Hume's problem of induction",
+   "trackId": "philosophy",
+   "topic": "Philosophy",
+   "summary": "The sun has always risen. What justifies expecting it tomorrow? A two-minute map of one argument, not a substitute for reading the text.",
+   "quiz": [
+    {
+     "id": "induction-q1",
+     "question": "What is the uniformity principle?",
+     "options": [
+      "Objects of a kind share the same size and shape",
+      "Causes resemble their effects in some visible way",
+      "Unobserved instances resemble observed ones in nature",
+      "Reason operates uniformly across different people"
+     ],
+     "correct": 2,
+     "explanation": "Induction assumes the course of nature continues uniformly the same.",
+     "sourceRefs": [
+      {
+       "sourceId": "sep-induction-problem",
+       "locator": "§1 uniformity principle"
+      }
+     ]
+    },
+    {
+     "id": "induction-q2",
+     "question": "On Hume's fork, geometry belongs to…",
+     "options": [
+      "Matters of fact about the world",
+      "Neither category on Hume's fork",
+      "Both categories at the same time",
+      "Relations of ideas, known a priori"
+     ],
+     "correct": 3,
+     "explanation": "Relations of ideas are intuitively or demonstratively certain.",
+     "sourceRefs": [
+      {
+       "sourceId": "sep-induction-problem",
+       "locator": "§1 Hume's fork"
+      }
+     ]
+    },
+    {
+     "id": "induction-q3",
+     "question": "Why cannot demonstration prove uniformity?",
+     "options": [
+      "Nature changing tomorrow involves no contradiction",
+      "Geometry is incomplete and cannot ground physics",
+      "Demonstrative proofs are too long to complete",
+      "Hume disliked mathematics and distrusted its methods"
+     ],
+     "correct": 0,
+     "explanation": "Its denial is conceivable, so it is no necessary truth.",
+     "sourceRefs": [
+      {
+       "sourceId": "sep-induction-problem",
+       "locator": "§1 dilemma, first horn"
+      }
+     ]
+    },
+    {
+     "id": "induction-q4",
+     "question": "Why is \"induction worked before\" circular?",
+     "options": [
+      "It is simply false that induction worked before",
+      "It relies on far too few observed cases to generalize",
+      "It assumes the future resembles the past — the point at issue",
+      "It is a relation of ideas, not a matter of fact"
+     ],
+     "correct": 2,
+     "explanation": "Past success justifies future reliance only if uniformity already holds.",
+     "sourceRefs": [
+      {
+       "sourceId": "sep-induction-problem",
+       "locator": "§1 dilemma, second horn"
+      }
+     ]
+    },
+    {
+     "id": "induction-q5",
+     "question": "Hume's own explanation of inductive expectation is…",
+     "options": [
+      "Custom or habit from constant conjunction",
+      "Rational insight into a necessary connection",
+      "A divine guarantee that nature stays uniform",
+      "Logical proof from the uniformity principle"
+     ],
+     "correct": 0,
+     "explanation": "Habit, not reason, carries us from observed to unobserved.",
+     "sourceRefs": [
+      {
+       "sourceId": "sep-induction-problem",
+       "locator": "§1 sceptical solution"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hume-is-ought",
+   "title": "Hume's is–ought gap",
+   "trackId": "philosophy",
+   "topic": "Philosophy",
+   "summary": "Can facts alone tell you what you ought to do? A two-minute map of one argument, not a substitute for reading the text.",
+   "quiz": [
+    {
+     "id": "is-ought-q1",
+     "question": "Where does Hume make the is–ought observation?",
+     "options": [
+      "Treatise 3.1.1.27",
+      "Enquiry, Section 10",
+      "Dialogues, Part 2",
+      "Essays, \"Of Miracles\""
+     ],
+     "correct": 0,
+     "explanation": "The paragraph closes Treatise Book III, Part I, Section I.",
+     "sourceRefs": [
+      {
+       "sourceId": "sep-hume-moral",
+       "locator": "§5; Treatise 3.1.1.27"
+      }
+     ]
+    },
+    {
+     "id": "is-ought-q2",
+     "question": "On the standard reading, Hume's law says…",
+     "options": [
+      "Facts are irrelevant to moral reasoning altogether",
+      "Ought-statements are false whenever uttered sincerely",
+      "Reason should rule the passions in moral life",
+      "No ought follows validly from is-only premises"
+     ],
+     "correct": 3,
+     "explanation": "An evaluative conclusion needs evaluative content in the premises.",
+     "sourceRefs": [
+      {
+       "sourceId": "sep-hume-moral",
+       "locator": "§5 dominant interpretation"
+      }
+     ]
+    },
+    {
+     "id": "is-ought-q3",
+     "question": "\"Stealing causes suffering, so don't steal\" is missing…",
+     "options": [
+      "A statistic about how often stealing occurs",
+      "A value premise: suffering ought to be avoided",
+      "A precise definition of what stealing means",
+      "Nothing at all; the argument is already complete"
+     ],
+     "correct": 1,
+     "explanation": "The hidden premise carries the ought; it then needs its own defense.",
+     "synthesis": {
+      "justification": "Assesses the worked example card, itself labeled synthesis."
+     }
+    },
+    {
+     "id": "is-ought-q4",
+     "question": "For Hume, moral distinctions derive from…",
+     "options": [
+      "Reason alone, discerning vice and virtue",
+      "Divine command delivered through revelation",
+      "A social contract among rational agents",
+      "Moral sentiments of approval and disapproval"
+     ],
+     "correct": 3,
+     "explanation": "Reason is the slave of the passions; sentiment discerns vice and virtue.",
+     "sourceRefs": [
+      {
+       "sourceId": "sep-hume-moral",
+       "locator": "introduction theses (1)–(3)"
+      }
+     ]
+    },
+    {
+     "id": "is-ought-q5",
+     "question": "How settled is the interpretation of the paragraph?",
+     "options": [
+      "Completely settled among Hume scholars today",
+      "Heavily contested among scholars of Hume",
+      "Largely ignored by philosophers since Hume",
+      "Settled by Hume himself in later writings"
+     ],
+     "correct": 1,
+     "explanation": "Few passages in Hume have generated more interpretive controversy.",
+     "sourceRefs": [
+      {
+       "sourceId": "sep-hume-moral",
+       "locator": "§5 interpretive controversy"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kant-categorical-imperative",
+   "title": "Kant's categorical imperative",
+   "trackId": "philosophy",
+   "topic": "Philosophy",
+   "summary": "One test for every maxim: could everyone act on it? A two-minute map of one argument, not a substitute for reading the text.",
+   "quiz": [
+    {
+     "id": "kant-q1",
+     "question": "A categorical imperative binds…",
+     "options": [
+      "Unconditionally, as a rational agent",
+      "If you happen to want the end it serves",
+      "Within a religious community's shared life",
+      "When an authority stands ready to enforce it"
+     ],
+     "correct": 0,
+     "explanation": "It commands directly, without reference to any end you may have.",
+     "sourceRefs": [
+      {
+       "sourceId": "sep-kant-moral",
+       "locator": "§4 categorical imperatives"
+      }
+     ]
+    },
+    {
+     "id": "kant-q2",
+     "question": "The universal-law test asks whether you can…",
+     "options": [
+      "Get away with it without being detected",
+      "Persuade others to agree with your maxim",
+      "Will your maxim to become a universal law",
+      "Predict the consequences for everyone affected"
+     ],
+     "correct": 2,
+     "explanation": "Groundwork 4:421: act only on maxims you can will as universal law.",
+     "sourceRefs": [
+      {
+       "sourceId": "sep-kant-moral",
+       "locator": "§5; Groundwork 4:421"
+      }
+     ]
+    },
+    {
+     "id": "kant-q3",
+     "question": "Why does false promising fail the test?",
+     "options": [
+      "Universalized, trust in promises collapses into contradiction",
+      "It is usually caught and punished by others",
+      "It makes the promiser unhappy in the long run",
+      "Promises are sacred objects that must not be broken"
+     ],
+     "correct": 0,
+     "explanation": "The maxim presupposes a practice its universalization destroys.",
+     "sourceRefs": [
+      {
+       "sourceId": "sep-kant-moral",
+       "locator": "§5 universal law examples"
+      }
+     ]
+    },
+    {
+     "id": "kant-q4",
+     "question": "The humanity formula forbids treating persons…",
+     "options": [
+      "As means in any way, even with their consent",
+      "As ends in themselves rather than as means",
+      "Merely as means, never also as ends",
+      "Without payment or compensation for their labor"
+     ],
+     "correct": 2,
+     "explanation": "Groundwork 4:429: always also as an end, never merely as a means.",
+     "sourceRefs": [
+      {
+       "sourceId": "sep-kant-moral",
+       "locator": "§6; Groundwork 4:429"
+      }
+     ]
+    },
+    {
+     "id": "kant-q5",
+     "question": "What alone is good without qualification?",
+     "options": [
+      "Intelligence",
+      "Happiness",
+      "Wealth used well",
+      "A good will"
+     ],
+     "correct": 3,
+     "explanation": "Talents and fortune can serve evil; the good will cannot.",
+     "sourceRefs": [
+      {
+       "sourceId": "sep-kant-moral",
+       "locator": "§2 good will"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mill-harm-principle",
+   "title": "Mill's harm principle",
+   "trackId": "philosophy",
+   "topic": "Philosophy",
+   "summary": "When may society compel you? Only to prevent harm to others. A two-minute map of one argument, not a substitute for reading the text.",
+   "quiz": [
+    {
+     "id": "mill-q1",
+     "question": "Mill's principle permits compulsion of a competent adult…",
+     "options": [
+      "For their own moral good and improvement",
+      "When the majority strongly disapproves of it",
+      "Only to prevent harm to others",
+      "Whenever qualified experts advise intervention"
+     ],
+     "correct": 2,
+     "explanation": "One's own good, physical or moral, is not sufficient warrant.",
+     "sourceRefs": [
+      {
+       "sourceId": "sep-mill-moral-political",
+       "locator": "§3.1; On Liberty I.9"
+      }
+     ]
+    },
+    {
+     "id": "mill-q2",
+     "question": "Which ground does NOT justify compulsion for Mill?",
+     "options": [
+      "Preventing harm to others",
+      "Protecting rights-interests",
+      "Mere offense to onlookers",
+      "Self-protection of society"
+     ],
+     "correct": 2,
+     "explanation": "Offense, paternalism, and moralism are excluded categories.",
+     "sourceRefs": [
+      {
+       "sourceId": "sep-mill-moral-political",
+       "locator": "§3.1 categories"
+      }
+     ]
+    },
+    {
+     "id": "mill-q3",
+     "question": "\"Over his own body and mind, the individual is…\"",
+     "options": [
+      "Accountable",
+      "A trustee",
+      "On probation",
+      "Sovereign"
+     ],
+     "correct": 3,
+     "explanation": "In self-regarding conduct, independence is of right absolute.",
+     "sourceRefs": [
+      {
+       "sourceId": "mill-on-liberty-gutenberg",
+       "locator": "Chapter I"
+      }
+     ]
+    },
+    {
+     "id": "mill-q4",
+     "question": "The principle governs which forms of compulsion?",
+     "options": [
+      "Legal penalties imposed by the state on offenders",
+      "Parental discipline exercised within the household",
+      "Taxation levied to fund public services generally",
+      "Legal penalties and moral coercion of public opinion"
+     ],
+     "correct": 3,
+     "explanation": "Mill explicitly includes the moral coercion of public opinion.",
+     "sourceRefs": [
+      {
+       "sourceId": "mill-on-liberty-gutenberg",
+       "locator": "Chapter I"
+      }
+     ]
+    },
+    {
+     "id": "mill-q5",
+     "question": "Showing harm to others, for Mill,…",
+     "options": [
+      "Automatically requires a ban by law in response",
+      "Opens the case; utility still judges intervention",
+      "Ends discussion, since harm settles the question",
+      "Matters for speech but not for other conduct"
+     ],
+     "correct": 1,
+     "explanation": "Harm prevention is necessary for compulsion, not always sufficient.",
+     "sourceRefs": [
+      {
+       "sourceId": "sep-mill-moral-political",
+       "locator": "§3 harm and utility"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rawls-veil-ignorance",
+   "title": "Rawls' veil of ignorance",
+   "trackId": "philosophy",
+   "topic": "Philosophy",
+   "summary": "Choose society's rules without knowing your place in it. A two-minute map of one argument, not a substitute for reading the text.",
+   "quiz": [
+    {
+     "id": "rawls-q1",
+     "question": "The veil of ignorance hides…",
+     "options": [
+      "Knowledge of every kind, general and particular",
+      "Your name and identifying details, nothing further",
+      "The existence of society and its basic institutions",
+      "Particular facts about yourself; general facts remain"
+     ],
+     "correct": 3,
+     "explanation": "Parties know general psychology, economics, and social science — not who they are.",
+     "sourceRefs": [
+      {
+       "sourceId": "sep-original-position",
+       "locator": "§3 veil of ignorance"
+      }
+     ]
+    },
+    {
+     "id": "rawls-q2",
+     "question": "The veil's purpose is to ensure…",
+     "options": [
+      "Impartiality: no one can rig principles for themselves",
+      "Secrecy in government decision-making processes",
+      "Equality of income among all members of society",
+      "That parties forget their language and culture"
+     ],
+     "correct": 0,
+     "explanation": "Fair procedure at the highest level: pure procedural justice.",
+     "sourceRefs": [
+      {
+       "sourceId": "sep-original-position",
+       "locator": "§3 pure procedural justice"
+      }
+     ]
+    },
+    {
+     "id": "rawls-q3",
+     "question": "Rawls' first principle guarantees…",
+     "options": [
+      "Equal income",
+      "Equal basic liberties",
+      "Equal talents",
+      "Maximum total welfare"
+     ],
+     "correct": 1,
+     "explanation": "Conscience, speech, association, political liberty, rule of law — first.",
+     "sourceRefs": [
+      {
+       "sourceId": "sep-original-position",
+       "locator": "introduction, two principles"
+      }
+     ]
+    },
+    {
+     "id": "rawls-q4",
+     "question": "The difference principle permits inequality only if…",
+     "options": [
+      "It increases total wealth in the society overall",
+      "The majority of citizens approve of the arrangement",
+      "It maximally benefits the least advantaged members",
+      "It rewards individual effort and desert proportionately"
+     ],
+     "correct": 2,
+     "explanation": "Inequalities must work to the greatest benefit of the worst-off.",
+     "sourceRefs": [
+      {
+       "sourceId": "sep-original-position",
+       "locator": "introduction, difference principle"
+      }
+     ]
+    },
+    {
+     "id": "rawls-q5",
+     "question": "Maximin means choosing to…",
+     "options": [
+      "Maximize expected average gain",
+      "Minimize all differences",
+      "Maximize liberty only",
+      "Maximize the minimum outcome"
+     ],
+     "correct": 3,
+     "explanation": "Protect the worst position when odds are unknown and stakes high.",
+     "sourceRefs": [
+      {
+       "sourceId": "sep-original-position",
+       "locator": "§6.1 maximin"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "anchoring",
+   "title": "Anchoring: the first number pulls",
+   "trackId": "psychology",
+   "topic": "Psychology",
+   "summary": "A random wheel moved estimates by twenty points. A two-minute map of one experiment and its limits, not a substitute for the paper.",
+   "quiz": [
+    {
+     "id": "anchoring-q1",
+     "question": "In the wheel experiment, what were the median estimates?",
+     "options": [
+      "25% and 45%",
+      "10% and 65%",
+      "Both about 35%",
+      "45% and 25%, reversed"
+     ],
+     "correct": 0,
+     "explanation": "Seeing 10 gave a median of 25%; seeing 65 gave 45%.",
+     "sourceRefs": [
+      {
+       "sourceId": "tversky-kahneman-1974",
+       "locator": "anchoring section, median estimates"
+      }
+     ]
+    },
+    {
+     "id": "anchoring-q2",
+     "question": "Why is the wheel result striking?",
+     "options": [
+      "Participants were paid to agree with the wheel's number",
+      "The anchor was visibly random, yet still moved estimates",
+      "The wheel secretly encoded the correct answer somehow",
+      "The participants tested were experts in the domain"
+     ],
+     "correct": 1,
+     "explanation": "Everyone could see the number came from a wheel; it moved answers anyway.",
+     "sourceRefs": [
+      {
+       "sourceId": "tversky-kahneman-1974",
+       "locator": "anchoring section, wheel-of-fortune experiment"
+      }
+     ]
+    },
+    {
+     "id": "anchoring-q3",
+     "question": "What did accuracy payoffs do to the effect?",
+     "options": [
+      "Removed it entirely",
+      "Reversed its direction",
+      "Did not reduce it",
+      "Doubled its strength"
+     ],
+     "correct": 2,
+     "explanation": "The paper reports payoffs for accuracy did not reduce anchoring.",
+     "sourceRefs": [
+      {
+       "sourceId": "tversky-kahneman-1974",
+       "locator": "anchoring section, payoffs for accuracy"
+      }
+     ]
+    },
+    {
+     "id": "anchoring-q4",
+     "question": "How did anchoring fare in Many Labs 1?",
+     "options": [
+      "Among the largest, most consistent effects found",
+      "Failed to replicate across the samples tested",
+      "Was not included among the effects tested",
+      "Replicated in online samples but not in labs"
+     ],
+     "correct": 0,
+     "explanation": "Across 36 samples, anchoring was among the largest effects.",
+     "sourceRefs": [
+      {
+       "sourceId": "klein-many-labs-2014",
+       "locator": "results: anchoring replicated consistently"
+      }
+     ]
+    },
+    {
+     "id": "anchoring-q5",
+     "question": "Which claim goes beyond the robust evidence?",
+     "options": [
+      "Comparing against a number pulls estimates toward it",
+      "Any number seen anywhere strongly controls later choices",
+      "Adjustment from a starting value is often insufficient",
+      "Random anchors can shift median estimates substantially"
+     ],
+     "correct": 1,
+     "explanation": "The strong evidence is comparative anchoring, not incidental exposure.",
+     "synthesis": {
+      "justification": "scope judgment taught on the limits card."
+     }
+    }
+   ]
+  },
+  {
+   "id": "availability",
+   "title": "Availability: easy to recall, judged common",
+   "trackId": "psychology",
+   "topic": "Psychology",
+   "summary": "Frequency judged by how easily examples come to mind. A two-minute map of one experiment and its limits, not a substitute for the paper.",
+   "quiz": [
+    {
+     "id": "availability-q1",
+     "question": "What does the availability heuristic substitute?",
+     "options": [
+      "Ease of recall for frequency",
+      "Base rates for group stereotypes",
+      "Losses for equivalent gains",
+      "Anchors for numerical estimates"
+     ],
+     "correct": 0,
+     "explanation": "Frequency is judged by how easily instances come to mind.",
+     "sourceRefs": [
+      {
+       "sourceId": "tversky-kahneman-1974",
+       "locator": "availability section, definition"
+      }
+     ]
+    },
+    {
+     "id": "availability-q2",
+     "question": "In the letter experiment, most participants said…",
+     "options": [
+      "K is more common third — correctly, as it happens",
+      "Both positions are about equally common for K",
+      "K is more common first — incorrectly, as it happens",
+      "They refused to guess between the two positions"
+     ],
+     "correct": 2,
+     "explanation": "105 of 152 judged the first position more probable; reality is reversed.",
+     "sourceRefs": [
+      {
+       "sourceId": "tversky-kahneman-1974",
+       "locator": "availability section, 105 of 152"
+      }
+     ]
+    },
+    {
+     "id": "availability-q3",
+     "question": "Why did first-letter words win?",
+     "options": [
+      "They really are more frequent in English text",
+      "Participants were paid for each word recalled",
+      "K is a rare letter overall in English words",
+      "Memory search is organized by word beginnings"
+     ],
+     "correct": 3,
+     "explanation": "Retrieval by beginnings makes first-letter examples easy to generate.",
+     "sourceRefs": [
+      {
+       "sourceId": "tversky-kahneman-availability-1973",
+       "locator": "letter-position studies, retrieval explanation"
+      }
+     ]
+    },
+    {
+     "id": "availability-q4",
+     "question": "When is availability a good cue?",
+     "options": [
+      "When ease of recall tracks real frequency, as often",
+      "Never — ease of recall is a misleading cue",
+      "For vivid, dramatic events that dominate the news",
+      "Under time pressure, when deliberation is impossible"
+     ],
+     "correct": 0,
+     "explanation": "Frequent things usually are easier to recall; failures come when ease and frequency separate.",
+     "sourceRefs": [
+      {
+       "sourceId": "tversky-kahneman-availability-1973",
+       "locator": "availability correlated with ecological frequency"
+      }
+     ]
+    },
+    {
+     "id": "availability-q5",
+     "question": "What is still debated about availability?",
+     "options": [
+      "Whether the letter-position result actually happened",
+      "Whether felt ease or the recalled sample drives judgment",
+      "Whether frequency can be judged by people at all",
+      "Whether the letter K occurs in English words"
+     ],
+     "correct": 1,
+     "explanation": "The pattern is robust; the exact process remains open.",
+     "synthesis": {
+      "justification": "status judgment taught on the replication-status card."
+     }
+    }
+   ]
+  },
+  {
+   "id": "representativeness-base-rates",
+   "title": "Representativeness and base rates",
+   "trackId": "psychology",
+   "topic": "Psychology",
+   "summary": "Judged by resemblance, with prior probability left out. A two-minute map of one experiment and its limits, not a substitute for the paper.",
+   "quiz": [
+    {
+     "id": "representativeness-q1",
+     "question": "Representativeness judges probability by…",
+     "options": [
+      "Prior frequency in the population",
+      "Resemblance to a stereotype",
+      "Ease of recalling instances",
+      "The first number encountered"
+     ],
+     "correct": 1,
+     "explanation": "Similarity to the class stereotype stands in for likelihood.",
+     "sourceRefs": [
+      {
+       "sourceId": "tversky-kahneman-1974",
+       "locator": "representativeness section, definition"
+      }
+     ]
+    },
+    {
+     "id": "representativeness-q2",
+     "question": "When the pool flipped from 70% to 30% engineers, judgments…",
+     "options": [
+      "Flipped with it",
+      "Became exactly Bayesian",
+      "Were refused",
+      "Barely moved"
+     ],
+     "correct": 3,
+     "explanation": "Essentially the same judgments in both pools.",
+     "sourceRefs": [
+      {
+       "sourceId": "tversky-kahneman-1974",
+       "locator": "insensitivity to prior probability"
+      }
+     ]
+    },
+    {
+     "id": "representativeness-q3",
+     "question": "The uninformative sketch was judged…",
+     "options": [
+      "50% in both pools",
+      "70% in both pools",
+      "30% in both pools",
+      "At the pool base rate"
+     ],
+     "correct": 0,
+     "explanation": "50% either way, ignoring the 70/30 and 30/70 pools.",
+     "sourceRefs": [
+      {
+       "sourceId": "tversky-kahneman-1974",
+       "locator": "uninformative description judged .5"
+      }
+     ]
+    },
+    {
+     "id": "representativeness-q4",
+     "question": "With no sketch at all, participants…",
+     "options": [
+      "Guessed 50% for every sketch presented",
+      "Refused to answer without a sketch",
+      "Used the pool proportions correctly",
+      "Chose lawyers for nearly every sketch"
+     ],
+     "correct": 2,
+     "explanation": "Priors were used properly until worthless evidence arrived.",
+     "sourceRefs": [
+      {
+       "sourceId": "tversky-kahneman-1974",
+       "locator": "prior used when no evidence given"
+      }
+     ]
+    },
+    {
+     "id": "representativeness-q5",
+     "question": "The careful conclusion is…",
+     "options": [
+      "People disregard base rates in every judgment task",
+      "Stereotypes used in such judgments are typically false",
+      "Bayes' rule itself is the wrong standard for judgment",
+      "Base-rate neglect is robust here but conditional on task"
+     ],
+     "correct": 3,
+     "explanation": "Neglect here is durable; base-rate use elsewhere varies with format.",
+     "synthesis": {
+      "justification": "status judgment taught on the replication-status card."
+     }
+    }
+   ]
+  },
+  {
+   "id": "confirmation-bias",
+   "title": "Confirmation bias: testing to agree",
+   "trackId": "psychology",
+   "topic": "Psychology",
+   "summary": "Evidence sought and read partial to what we already think. A two-minute map of one experiment and its limits, not a substitute for the paper.",
+   "quiz": [
+    {
+     "id": "confirmation-q1",
+     "question": "Nickerson defines confirmation bias as evidence handled…",
+     "options": [
+      "Partial to existing beliefs or a hypothesis in hand",
+      "Randomly, with no systematic direction",
+      "Carefully, by trained experts in the relevant field",
+      "Without any hypothesis guiding the search at all"
+     ],
+     "correct": 0,
+     "explanation": "Seeking or interpreting evidence partial to what is already believed.",
+     "sourceRefs": [
+      {
+       "sourceId": "nickerson-1998",
+       "locator": "definition"
+      }
+     ]
+    },
+    {
+     "id": "confirmation-q2",
+     "question": "In Wason’s task, the hidden rule was…",
+     "options": [
+      "Even numbers increasing by two",
+      "Multiples of two",
+      "Any three ascending numbers",
+      "Prime numbers"
+     ],
+     "correct": 2,
+     "explanation": "Any ascending triple fit — far broader than most guesses.",
+     "sourceRefs": [
+      {
+       "sourceId": "wason-1960",
+       "locator": "task rule"
+      }
+     ]
+    },
+    {
+     "id": "confirmation-q3",
+     "question": "How many of Wason’s 29 students solved it cleanly?",
+     "options": [
+      "13",
+      "22",
+      "29",
+      "6"
+     ],
+     "correct": 3,
+     "explanation": "Six announced the correct rule without a prior wrong one.",
+     "sourceRefs": [
+      {
+       "sourceId": "wason-1960",
+       "locator": "results: 6 of 29"
+      }
+     ]
+    },
+    {
+     "id": "confirmation-q4",
+     "question": "Why can’t testing 8–10–12 expose the guess “even, +2”?",
+     "options": [
+      "It breaks the true rule Wason had in mind",
+      "Wason refused to answer such triples in the task",
+      "It fits both guess and true rule, so it returns yes",
+      "It is not an ascending triple of numbers"
+     ],
+     "correct": 2,
+     "explanation": "Confirming instances of a narrow guess are also instances of the broader rule.",
+     "sourceRefs": [
+      {
+       "sourceId": "wason-1960",
+       "locator": "failure to eliminate hypotheses"
+      }
+     ]
+    },
+    {
+     "id": "confirmation-q5",
+     "question": "Hart’s meta-analysis found the congeniality preference to be…",
+     "options": [
+      "Zero, d = 0.00",
+      "Moderate, d = 0.36",
+      "Enormous, d = 2.0",
+      "Reversed, d = -0.36"
+     ],
+     "correct": 1,
+     "explanation": "A moderate preference for congenial information, d = 0.36.",
+     "sourceRefs": [
+      {
+       "sourceId": "hart-selective-exposure-2009",
+       "locator": "abstract: d = 0.36"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "framing-prospect-theory",
+   "title": "Framing and prospect theory",
+   "trackId": "psychology",
+   "topic": "Psychology",
+   "summary": "Same outcomes, opposite choices, depending on the frame. A two-minute map of one experiment and its limits, not a substitute for the paper.",
+   "quiz": [
+    {
+     "id": "framing-q1",
+     "question": "In the “200 saved” frame, most participants chose…",
+     "options": [
+      "The gamble on saving everyone",
+      "Neither program presented to them",
+      "To delay choosing between programs",
+      "The certain program saving 200"
+     ],
+     "correct": 3,
+     "explanation": "72% chose saving 200 for sure.",
+     "sourceRefs": [
+      {
+       "sourceId": "tversky-kahneman-framing-1981",
+       "locator": "gain frame 72% certain"
+      }
+     ]
+    },
+    {
+     "id": "framing-q2",
+     "question": "In the “400 die” frame, most chose…",
+     "options": [
+      "The certain program",
+      "Neither",
+      "To delay",
+      "The gamble"
+     ],
+     "correct": 3,
+     "explanation": "78% gambled to avoid a certain loss of 400.",
+     "sourceRefs": [
+      {
+       "sourceId": "tversky-kahneman-framing-1981",
+       "locator": "loss frame 78% gamble"
+      }
+     ]
+    },
+    {
+     "id": "framing-q3",
+     "question": "How do the two frames’ outcomes compare?",
+     "options": [
+      "The loss frame is objectively worse for those affected",
+      "They are identical; only the description differs",
+      "The gain frame saves more people than the loss frame",
+      "The gambles carry different odds in the two frames"
+     ],
+     "correct": 1,
+     "explanation": "200 saved of 600 is 400 lost of 600; the gamble is unchanged.",
+     "sourceRefs": [
+      {
+       "sourceId": "tversky-kahneman-framing-1981",
+       "locator": "equivalence of frames"
+      }
+     ]
+    },
+    {
+     "id": "framing-q4",
+     "question": "Loss aversion means…",
+     "options": [
+      "A loss hurts more than an equal gain pleases",
+      "Losses are largely ignored in risky choice",
+      "People love risk when outcomes are framed as gains",
+      "Gains are discounted to zero next to losses"
+     ],
+     "correct": 0,
+     "explanation": "The value function is steeper on the loss side.",
+     "sourceRefs": [
+      {
+       "sourceId": "kahneman-tversky-prospect-1979",
+       "locator": "steeper loss branch"
+      }
+     ]
+    },
+    {
+     "id": "framing-q5",
+     "question": "How did framing fare in Many Labs 1?",
+     "options": [
+      "Failed to replicate",
+      "Was not tested there",
+      "Replicated consistently",
+      "Reversed in direction"
+     ],
+     "correct": 2,
+     "explanation": "Gain–loss framing was among the consistently replicated effects.",
+     "sourceRefs": [
+      {
+       "sourceId": "klein-many-labs-2014",
+       "locator": "framing replicated"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "overconfidence-calibration",
+   "title": "Overconfidence and calibration",
+   "trackId": "psychology",
+   "topic": "Psychology",
+   "summary": "Confidence outrunning accuracy — in three distinct ways. A two-minute map of one experiment and its limits, not a substitute for the paper.",
+   "quiz": [
+    {
+     "id": "overconfidence-q1",
+     "question": "Overprecision is…",
+     "options": [
+      "Ranking yourself above others in ability",
+      "Being surer than warranted — ranges too narrow",
+      "Scoring above your own earlier estimate",
+      "Refusing to give an estimate when asked"
+     ],
+     "correct": 1,
+     "explanation": "Excessive precision in one’s beliefs: certainty outruns accuracy.",
+     "sourceRefs": [
+      {
+       "sourceId": "moore-healy-2008",
+       "locator": "abstract: excessive precision"
+      }
+     ]
+    },
+    {
+     "id": "overconfidence-q2",
+     "question": "A calibrated 90% range should contain the truth…",
+     "options": [
+      "About 90% of the time overall",
+      "Every single time, without exception",
+      "About half of the time overall",
+      "Twice in a row, at the very most"
+     ],
+     "correct": 0,
+     "explanation": "Stated confidence matching hit rate is calibration.",
+     "synthesis": {
+      "justification": "definition taught on the calibration card."
+     }
+    },
+    {
+     "id": "overconfidence-q3",
+     "question": "True values fell outside 1st–99th percentile ranges about…",
+     "options": [
+      "2% of the time",
+      "98% of the time",
+      "Never",
+      "30% of the time"
+     ],
+     "correct": 3,
+     "explanation": "About 30% misses where calibration predicts 2%.",
+     "sourceRefs": [
+      {
+       "sourceId": "tversky-kahneman-1974",
+       "locator": "confidence ranges miss rate"
+      }
+     ]
+    },
+    {
+     "id": "overconfidence-q4",
+     "question": "On difficult tasks, Moore and Healy find people…",
+     "options": [
+      "Overestimate both score and rank placement",
+      "Underestimate both score and rank placement",
+      "Judge both score and rank accurately overall",
+      "Overestimate score but underplace their rank"
+     ],
+     "correct": 3,
+     "explanation": "Hard tasks: own score overestimated, rank underestimated.",
+     "sourceRefs": [
+      {
+       "sourceId": "moore-healy-2008",
+       "locator": "abstract: hard-task pattern"
+      }
+     ]
+    },
+    {
+     "id": "overconfidence-q5",
+     "question": "Which form is most persistent?",
+     "options": [
+      "Overplacement",
+      "Overestimation",
+      "Overprecision",
+      "All equally"
+     ],
+     "correct": 2,
+     "explanation": "Overprecision persists while the others reverse with difficulty.",
+     "sourceRefs": [
+      {
+       "sourceId": "moore-healy-2008",
+       "locator": "abstract: overprecision more persistent"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "regression-to-the-mean",
+   "title": "Regression to the mean",
+   "trackId": "psychology",
+   "topic": "Psychology",
+   "summary": "Extreme results are followed by ordinary ones — arithmetic, not magic. A two-minute map of one experiment and its limits, not a substitute for the paper.",
+   "quiz": [
+    {
+     "id": "regression-q1",
+     "question": "Regression to the mean happens when…",
+     "options": [
+      "Cases selected for extremity are measured again",
+      "A force pulls people toward being average",
+      "Skill decays gradually over time with disuse",
+      "Averages are computed wrongly by researchers"
+     ],
+     "correct": 0,
+     "explanation": "Selection on extremity plus imperfect correlation produces it.",
+     "synthesis": {
+      "justification": "definition taught on the first card."
+     }
+    },
+    {
+     "id": "regression-q2",
+     "question": "Galton found children’s height deviation was about…",
+     "options": [
+      "Equal to their parents' deviation",
+      "Two-thirds of mid-parent deviation",
+      "Double their parents' deviation",
+      "Zero, regardless of the parents"
+     ],
+     "correct": 1,
+     "explanation": "Offspring deviation averaged two-thirds of mid-parent deviation.",
+     "sourceRefs": [
+      {
+       "sourceId": "galton-1886",
+       "locator": "two-thirds ratio"
+      }
+     ]
+    },
+    {
+     "id": "regression-q3",
+     "question": "If correlation between measurements is 0.5, a first deviation of 2 predicts…",
+     "options": [
+      "2",
+      "0",
+      "1",
+      "4"
+     ],
+     "correct": 2,
+     "explanation": "Predicted second deviation is r times the first: 0.5 × 2 = 1.",
+     "synthesis": {
+      "justification": "derived from E[z2] = r·z1 as taught on the formula card."
+     }
+    },
+    {
+     "id": "regression-q4",
+     "question": "The flight instructors’ pattern is explained by…",
+     "options": [
+      "Praise harming cadets' subsequent skill",
+      "Regression after extreme flights, whatever was said",
+      "Cadets fearing their instructors' reactions",
+      "Weather patterns varying between flight days"
+     ],
+     "correct": 1,
+     "explanation": "Extremes regress; praise and scolding were riding the selection.",
+     "sourceRefs": [
+      {
+       "sourceId": "tversky-kahneman-1974",
+       "locator": "regression and flight training"
+      }
+     ]
+    },
+    {
+     "id": "regression-q5",
+     "question": "Why is regression not itself an empirical bias finding?",
+     "options": [
+      "It was not observed in Galton's height data",
+      "Galton fabricated the pattern in his reports",
+      "It applies to height but not to other measures",
+      "It follows arithmetically from imperfect correlation"
+     ],
+     "correct": 3,
+     "explanation": "The math is an identity; overlooking it is the psychology.",
+     "synthesis": {
+      "justification": "status judgment taught on the final card."
+     }
+    }
+   ]
+  },
+  {
+   "id": "priming-replication-crisis",
+   "title": "Priming and the replication crisis",
+   "trackId": "psychology",
+   "topic": "Psychology",
+   "summary": "What survived large-scale replication, and what did not. A two-minute map of one experiment and its limits, not a substitute for the paper.",
+   "quiz": [
+    {
+     "id": "priming-q1",
+     "question": "Which priming literature is sturdy?",
+     "options": [
+      "Semantic word-recognition priming",
+      "Social-behavioral priming of conduct",
+      "Flag priming of political attitudes",
+      "Currency priming of self-reliance"
+     ],
+     "correct": 0,
+     "explanation": "Semantic priming holds up; social priming claims collapsed.",
+     "synthesis": {
+      "justification": "distinction taught on the first card."
+     }
+    },
+    {
+     "id": "priming-q2",
+     "question": "Doyen’s automated-timing replication found…",
+     "options": [
+      "Stronger slowing",
+      "Faster walking when primed",
+      "No participants",
+      "Essentially no slowing"
+     ],
+     "correct": 3,
+     "explanation": "Primed and unprimed walked at about the same speed.",
+     "sourceRefs": [
+      {
+       "sourceId": "doyen-2012",
+       "locator": "Experiment 1 null result"
+      }
+     ]
+    },
+    {
+     "id": "priming-q3",
+     "question": "The ego-depletion multilab replication found d of about…",
+     "options": [
+      "0.62, clearly nonzero effect",
+      "1.04, a very large effect",
+      "0.04, interval including zero",
+      "Exactly 2.0, an enormous effect"
+     ],
+     "correct": 2,
+     "explanation": "23 labs, N = 2,141: d = 0.04, confidence interval including zero.",
+     "sourceRefs": [
+      {
+       "sourceId": "hagger-ego-depletion-2016",
+       "locator": "abstract: d = 0.04"
+      }
+     ]
+    },
+    {
+     "id": "priming-q4",
+     "question": "In the 100-study replication project, significant results went from…",
+     "options": [
+      "36% of originals to 97% of replications",
+      "97% of originals to 36% of replications",
+      "50% of originals to 50% of replications",
+      "100% of originals to 0% of replications"
+     ],
+     "correct": 1,
+     "explanation": "97% significant originally, 36% on replication; effects halved.",
+     "sourceRefs": [
+      {
+       "sourceId": "open-science-collaboration-2015",
+       "locator": "abstract: 97% vs 36%"
+      }
+     ]
+    },
+    {
+     "id": "priming-q5",
+     "question": "Many Labs 1’s two failed effects were…",
+     "options": [
+      "Flag and currency priming",
+      "Anchoring and framing",
+      "Sunk cost and reciprocity",
+      "Math attitudes"
+     ],
+     "correct": 0,
+     "explanation": "Both failures were social-priming effects; anchoring and framing replicated.",
+     "sourceRefs": [
+      {
+       "sourceId": "klein-many-labs-2014",
+       "locator": "abstract: flag and currency priming did not replicate"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "printing-press",
+   "title": "The printing press: information gets cheap",
+   "trackId": "history",
+   "topic": "History",
+   "summary": "Movable type cut the cost of copying text, and cities that adopted it grew faster. A two-minute map of one turning point and its debates, not a substitute for the histories.",
+   "quiz": [
+    {
+     "id": "q-print-price",
+     "question": "Between 1450 and 1500, European book prices roughly…",
+     "options": [
+      "Rose as demand grew",
+      "Stayed flat until steam printing",
+      "Fell by about two-thirds"
+     ],
+     "correct": 2,
+     "explanation": "Dittmar reports prices fell by two-thirds in the press’s first fifty years.",
+     "sourceRefs": [
+      {
+       "sourceId": "dittmar-printing-press-2011",
+       "locator": "introduction, book prices"
+      }
+     ]
+    },
+    {
+     "id": "q-print-growth",
+     "question": "Cities with presses by 1500 grew how much faster, 1500–1600, than similar cities?",
+     "options": [
+      "About 6%",
+      "About 60%",
+      "About 600%"
+     ],
+     "correct": 1,
+     "explanation": "The headline estimate is 60% faster growth over that century.",
+     "sourceRefs": [
+      {
+       "sourceId": "dittmar-printing-press-2011",
+       "locator": "abstract, 60% faster"
+      }
+     ]
+    },
+    {
+     "id": "q-print-selection",
+     "question": "Why is “printers chose already-booming cities” a weak explanation?",
+     "options": [
+      "Printers were banned from settling in large, booming cities of the region",
+      "Adopters had no prior growth advantage; Mainz distance instruments it",
+      "Cities in the sample grew at identical rates regardless of presses"
+     ],
+     "correct": 1,
+     "explanation": "No prior advantage plus the distance instrument support impact over selection.",
+     "sourceRefs": [
+      {
+       "sourceId": "dittmar-printing-press-2011",
+       "locator": "abstract, identification"
+      }
+     ]
+    },
+    {
+     "id": "q-print-identical",
+     "question": "What did identical copies newly enable?",
+     "options": [
+      "Distant readers checking and correcting the same page",
+      "Books circulating without named authors attached to them",
+      "Printing in colour at scale for illustrated editions"
+     ],
+     "correct": 0,
+     "explanation": "Standardization made comparison and cumulative correction possible across cities.",
+     "sourceRefs": [
+      {
+       "sourceId": "eisenstein-printing-press-1979",
+       "locator": "Part One, standardization"
+      }
+     ]
+    },
+    {
+     "id": "q-print-limits",
+     "question": "The honest scope limit of the city-growth evidence is…",
+     "options": [
+      "It proves print raised incomes everywhere immediately after adoption",
+      "It rests on evidence from a single exceptional city case",
+      "It covers European cities; print reached literate minorities first"
+     ],
+     "correct": 2,
+     "explanation": "City-level European evidence, literate-first reach, slow aggregate effects.",
+     "synthesis": {
+      "justification": "Synthesis of Dittmar 2011 scope and Eisenstein 1979 audience, as labeled on the limits card."
+     }
+    }
+   ]
+  },
+  {
+   "id": "scientific-revolution",
+   "title": "The Scientific Revolution: institutions for checking",
+   "trackId": "history",
+   "topic": "History",
+   "summary": "New claims about nature mattered less than new ways to test and publish them. A two-minute map of one turning point and its debates, not a substitute for the histories.",
+   "quiz": [
+    {
+     "id": "q-sci-label",
+     "question": "Shapin’s opening caution is that the Scientific Revolution was…",
+     "options": [
+      "Not one coherent, cataclysmic event at all",
+      "A single datable event in the year 1687 itself",
+      "Invented entirely by journalists in the twentieth century"
+     ],
+     "correct": 0,
+     "explanation": "Gradual, uneven change across knowledge, method, and purpose — not one event.",
+     "sourceRefs": [
+      {
+       "sourceId": "shapin-scientific-revolution-1996",
+       "locator": "introduction"
+      }
+     ]
+    },
+    {
+     "id": "q-sci-royal",
+     "question": "The Royal Society’s founding meeting was in…",
+     "options": [
+      "1660",
+      "1560",
+      "1760"
+     ],
+     "correct": 0,
+     "explanation": "28 November 1660, after Wren’s Gresham College lecture.",
+     "sourceRefs": [
+      {
+       "sourceId": "royal-society-history",
+       "locator": "founded 1660"
+      }
+     ]
+    },
+    {
+     "id": "q-sci-transactions",
+     "question": "Philosophical Transactions (1665) helped establish…",
+     "options": [
+      "Patent law for new inventions",
+      "University degrees in natural philosophy",
+      "Scientific priority and peer review"
+     ],
+     "correct": 2,
+     "explanation": "Dated publication plus editorial scrutiny: priority and peer review.",
+     "sourceRefs": [
+      {
+       "sourceId": "royal-society-history",
+       "locator": "Transactions 1665"
+      }
+     ]
+    },
+    {
+     "id": "q-sci-mechanism",
+     "question": "Mechanization pictured nature as…",
+     "options": [
+      "Matter in motion, mathematized and predictable",
+      "Purposeful and qualitative in its workings throughout",
+      "Unknowable in principle to human investigators"
+     ],
+     "correct": 0,
+     "explanation": "Physical causes and mathematized motion displaced purposive explanation.",
+     "sourceRefs": [
+      {
+       "sourceId": "shapin-scientific-revolution-1996",
+       "locator": "mechanization"
+      }
+     ]
+    },
+    {
+     "id": "q-sci-limits",
+     "question": "A fair limit on “revolution” talk is…",
+     "options": [
+      "Most contemporaries noticed no revolution; change was gradual",
+      "Nothing of importance changed in science before the year 1800",
+      "Science was practiced by a single isolated individual in Europe"
+     ],
+     "correct": 0,
+     "explanation": "Selective account, elite circles, gradual and uneven change.",
+     "synthesis": {
+      "justification": "Synthesis labeled on the limits card, from Shapin 1996."
+     }
+    }
+   ]
+  },
+  {
+   "id": "atlantic-revolutions",
+   "title": "Atlantic revolutions: sovereignty changes hands",
+   "trackId": "history",
+   "topic": "History",
+   "summary": "1776, 1789, and 1804 each claimed sovereignty came from the people — and each drew the people’s boundary differently. A two-minute map of one turning point and its debates, not a substitute for the histories.",
+   "quiz": [
+    {
+     "id": "q-atlantic-order",
+     "question": "The declaration years in order are…",
+     "options": [
+      "1789, 1776, 1804",
+      "1804, 1789, 1776",
+      "1776, 1789, 1804"
+     ],
+     "correct": 2,
+     "explanation": "United States 1776, France 1789, Haiti 1804.",
+     "sourceRefs": [
+      {
+       "sourceId": "armitage-declaration-global-2007",
+       "locator": "declarations since 1776"
+      }
+     ]
+    },
+    {
+     "id": "q-atlantic-sovereignty",
+     "question": "Article 3 of the 1789 Declaration locates sovereignty in…",
+     "options": [
+      "The king",
+      "The church",
+      "The nation"
+     ],
+     "correct": 2,
+     "explanation": "“The principle of all sovereignty resides essentially in the nation.”",
+     "sourceRefs": [
+      {
+       "sourceId": "declaration-rights-man-1789",
+       "locator": "Article 3"
+      }
+     ]
+    },
+    {
+     "id": "q-atlantic-model",
+     "question": "Armitage’s catalogue shows the 1776 Declaration became…",
+     "options": [
+      "Unknown outside America until around the year 1900",
+      "A purely legal document about taxation grievances",
+      "A model for over one hundred later declarations"
+     ],
+     "correct": 2,
+     "explanation": "Over one hundred declarations since 1776 followed its genre.",
+     "sourceRefs": [
+      {
+       "sourceId": "armitage-declaration-global-2007",
+       "locator": "over one hundred declarations"
+      }
+     ]
+    },
+    {
+     "id": "q-atlantic-haiti",
+     "question": "Haiti in 1804 was distinctive because…",
+     "options": [
+      "It was granted independence by France through peaceful negotiation and treaty",
+      "It joined the United States as a new southern state",
+      "Formerly enslaved leaders founded the first independent Black state"
+     ],
+     "correct": 2,
+     "explanation": "Saint-Domingue’s formerly enslaved leaders defeated France and declared independence.",
+     "sourceRefs": [
+      {
+       "sourceId": "ghachem-old-regime-haitian-2012",
+       "locator": "introduction, 1804"
+      }
+     ]
+    },
+    {
+     "id": "q-atlantic-limits",
+     "question": "Calling these “Atlantic revolutions” honestly means…",
+     "options": [
+      "One single revolution administered from three capitals",
+      "A frame over distinct revolutions; influence debated case by case",
+      "Proof that each revolution caused the next one directly"
+     ],
+     "correct": 1,
+     "explanation": "Connected but distinct; the frame does not settle influence claims.",
+     "synthesis": {
+      "justification": "Synthesis labeled on the limits card."
+     }
+    }
+   ]
+  },
+  {
+   "id": "industrial-revolution",
+   "title": "The Industrial Revolution: why Britain, why then",
+   "trackId": "history",
+   "topic": "History",
+   "summary": "Steam, cotton, and coal broke the land constraint — where and why first is still argued. A two-minute map of one turning point and its debates, not a substitute for the histories.",
+   "quiz": [
+    {
+     "id": "q-industrial-constraint",
+     "question": "The pre-industrial ceiling industrialization broke was…",
+     "options": [
+      "A legal ban on machines in most European states",
+      "Land: food, fibre, fuel, and energy competed for acres",
+      "Lack of iron ore in every region that industrialized"
+     ],
+     "correct": 1,
+     "explanation": "All energy and materials were land-intensive before fossil fuels.",
+     "sourceRefs": [
+      {
+       "sourceId": "pomeranz-great-divergence-2000",
+       "locator": "land-intensive shortages"
+      }
+     ]
+    },
+    {
+     "id": "q-industrial-pomeranz",
+     "question": "Pomeranz’s baseline claim is that around 1750…",
+     "options": [
+      "Europe was already centuries ahead of Asia everywhere",
+      "Advanced Europe and East Asia were broadly comparable",
+      "China had already industrialized before Europe did"
+     ],
+     "correct": 1,
+     "explanation": "Comparable life expectancy, consumption, and markets in the advanced cores.",
+     "sourceRefs": [
+      {
+       "sourceId": "pomeranz-great-divergence-2000",
+       "locator": "comparable 1750"
+      }
+     ]
+    },
+    {
+     "id": "q-industrial-allen",
+     "question": "Allen’s Britain mechanism is…",
+     "options": [
+      "High wages and cheap energy made labour-saving machines pay",
+      "Low wages made factory labour cheap to hire in British towns",
+      "Britain had no coal and imported steam engines instead from abroad"
+     ],
+     "correct": 0,
+     "explanation": "Dear labour, cheap energy and capital: substitution paid in Britain first.",
+     "sourceRefs": [
+      {
+       "sourceId": "allen-british-industrial-2009",
+       "locator": "wages high, energy cheap"
+      }
+     ]
+    },
+    {
+     "id": "q-industrial-coal",
+     "question": "Allen and Pomeranz agree that…",
+     "options": [
+      "Coal location and price mattered centrally",
+      "Colonies were irrelevant to industrialization",
+      "Wage levels played no role in the story"
+     ],
+     "correct": 0,
+     "explanation": "Both give accessible, cheap coal a starring role, with different partners.",
+     "sourceRefs": [
+      {
+       "sourceId": "pomeranz-great-divergence-2000",
+       "locator": "coal location"
+      },
+      {
+       "sourceId": "allen-british-industrial-2009",
+       "locator": "cheap energy"
+      }
+     ]
+    },
+    {
+     "id": "q-industrial-contested",
+     "question": "The honest status of “why Britain, why then” is…",
+     "options": [
+      "Contested, with rival scholarly accounts",
+      "Settled among historians since about 1850",
+      "Unknowable, and therefore largely unstudied"
+     ],
+     "correct": 0,
+     "explanation": "Factor prices, coal/colonies, institutions, culture, empire remain argued.",
+     "synthesis": {
+      "justification": "Synthesis labeled on the contested card."
+     }
+    }
+   ]
+  },
+  {
+   "id": "germ-theory",
+   "title": "Germ theory and the mortality transition",
+   "trackId": "history",
+   "topic": "History",
+   "summary": "Specific microbes, specific diseases — then the argument over who deserves credit for falling death rates. A two-minute map of one turning point and its debates, not a substitute for the histories.",
+   "quiz": [
+    {
+     "id": "q-germ-snow",
+     "question": "Snow’s cholera mechanism was…",
+     "options": [
+      "Specific material from the sick, swallowed, often in water",
+      "Poisoned air hanging over low-lying ground near the river",
+      "Imbalanced humours within the individual body of the patient"
+     ],
+     "correct": 0,
+     "explanation": "Swallowed morbid material, frequently via contaminated shared water.",
+     "sourceRefs": [
+      {
+       "sourceId": "snow-cholera-1855",
+       "locator": "transmission argument"
+      }
+     ]
+    },
+    {
+     "id": "q-germ-pump",
+     "question": "The Broad Street pump handle removal…",
+     "options": [
+      "Instantly ended a rising outbreak, proving the whole theory",
+      "Happened in 1849, years before Snow's cholera investigation",
+      "Came 8 September 1854, as the outbreak was already declining"
+     ],
+     "correct": 2,
+     "explanation": "Intervention followed Snow’s inquiry; decline was already under way.",
+     "sourceRefs": [
+      {
+       "sourceId": "snow-cholera-1855",
+       "locator": "Broad Street account"
+      }
+     ]
+    },
+    {
+     "id": "q-germ-koch",
+     "question": "Koch’s 1882 demonstration showed…",
+     "options": [
+      "Disease in general is hereditary rather than infectious",
+      "A specific bacillus causes tuberculosis, isolated and cultured",
+      "Cholera is spread by contaminated street pumps alone"
+     ],
+     "correct": 1,
+     "explanation": "Isolate, culture, reproduce in animals, recover: specific germ, specific disease.",
+     "sourceRefs": [
+      {
+       "sourceId": "koch-tuberculosis-1882",
+       "locator": "1882 bacillus"
+      }
+     ]
+    },
+    {
+     "id": "q-germ-mckeown",
+     "question": "McKeown attributed mortality decline mainly to…",
+     "options": [
+      "Antibiotics and modern clinical medicine",
+      "Broad living standards, especially nutrition",
+      "Hospital building and surgical advances"
+     ],
+     "correct": 1,
+     "explanation": "Economic and social change over targeted medicine or public health.",
+     "sourceRefs": [
+      {
+       "sourceId": "szreter-mckeown-thesis-2002",
+       "locator": "thesis summary"
+      }
+     ]
+    },
+    {
+     "id": "q-germ-verdict",
+     "question": "Szreter’s verdict on McKeown is…",
+     "options": [
+      "Fully vindicated by later historical research on mortality decline",
+      "Largely discredited, but his allocation question endures",
+      "Dropped from scholarly discussion after Szreter's critique appeared"
+     ],
+     "correct": 1,
+     "explanation": "Flawed foundation, overturned conclusions, enduring question.",
+     "sourceRefs": [
+      {
+       "sourceId": "szreter-mckeown-thesis-2002",
+       "locator": "abstract"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "world-wars-state-capacity",
+   "title": "World wars and state capacity",
+   "trackId": "history",
+   "topic": "History",
+   "summary": "Total war forced states to tax, conscript, and administer at new scale — and remade the global order twice. A two-minute map of one turning point and its debates, not a substitute for the histories.",
+   "quiz": [
+    {
+     "id": "q-wars-tilly",
+     "question": "Tilly’s loop says war built states because…",
+     "options": [
+      "War finance forced taxation, conscription, and administration",
+      "Kings designed modern bureaucracy before making war",
+      "Armies voluntarily ran schools and welfare services"
+     ],
+     "correct": 0,
+     "explanation": "Extraction machinery for war became the permanent state.",
+     "sourceRefs": [
+      {
+       "sourceId": "tilly-coercion-capital-1990",
+       "locator": "war making, state making"
+      }
+     ]
+    },
+    {
+     "id": "q-wars-clark",
+     "question": "Clark’s account of 1914 stresses…",
+     "options": [
+      "A single secret plot by one government in the summer of 1914",
+      "A contingent chain of decisions, distributed responsibility",
+      "Pure accident, with no meaningful choices by any of the actors"
+     ],
+     "correct": 1,
+     "explanation": "Neither sole guilt nor inevitability: choices inside a crisis system.",
+     "sourceRefs": [
+      {
+       "sourceId": "clark-sleepwalkers-2012",
+       "locator": "chain of decisions"
+      }
+     ]
+    },
+    {
+     "id": "q-wars-tooze",
+     "question": "Tooze frames 1916–1931 as…",
+     "options": [
+      "A stable peace settlement after the war",
+      "A remaking of the global order",
+      "A purely European quarrel among empires"
+     ],
+     "correct": 1,
+     "explanation": "Empires fell, American power rose, settlement failures compounded.",
+     "sourceRefs": [
+      {
+       "sourceId": "tooze-deluge-2014",
+       "locator": "remaking global order"
+      }
+     ]
+    },
+    {
+     "id": "q-wars-bargain",
+     "question": "Mass taxation and conscription tended to produce…",
+     "options": [
+      "Bargains: representation, welfare, services",
+      "Less bargaining between states and citizens",
+      "Immediate abolition of the states involved"
+     ],
+     "correct": 0,
+     "explanation": "Cooperation had a price, paid partly in rights and services.",
+     "sourceRefs": [
+      {
+       "sourceId": "tilly-coercion-capital-1990",
+       "locator": "bargaining"
+      }
+     ]
+    },
+    {
+     "id": "q-wars-limits",
+     "question": "A fair limit on “war made the state” is…",
+     "options": [
+      "It is a European model; war also destroyed capacity and people",
+      "States emerged from wars essentially unchanged in structure",
+      "Taxation as a practice was invented in the year 1945"
+     ],
+     "correct": 0,
+     "explanation": "Building and destruction together; non-war causes also operated.",
+     "synthesis": {
+      "justification": "Synthesis labeled on the limits card."
+     }
+    }
+   ]
+  },
+  {
+   "id": "decolonization",
+   "title": "Decolonization: empires end, states multiply",
+   "trackId": "history",
+   "topic": "History",
+   "summary": "Between 1945 and the 1970s the world of empires became a world of nation-states — with inherited borders and gatekeeper economies. A two-minute map of one turning point and its debates, not a substitute for the histories.",
+   "quiz": [
+    {
+     "id": "q-decol-un",
+     "question": "UN membership grew from 51 in 1945 to about… by 1975",
+     "options": [
+      "74",
+      "144",
+      "193"
+     ],
+     "correct": 1,
+     "explanation": "144 by 1975 — decolonization roughly tripled recognized nations.",
+     "sourceRefs": [
+      {
+       "sourceId": "un-founding-members",
+       "locator": "51 founding members; growth to 144"
+      }
+     ]
+    },
+    {
+     "id": "q-decol-gatekeeper",
+     "question": "A gatekeeper state, for Cooper, is one that…",
+     "options": [
+      "Collects revenue and power at the external border, thin inside",
+      "Taxes incomes deeply and evenly across its whole territory and population",
+      "Has no ports or customs posts anywhere along its external borders"
+     ],
+     "correct": 0,
+     "explanation": "Customs, licences, and aid at the gate; weak internal instruments.",
+     "sourceRefs": [
+      {
+       "sourceId": "cooper-africa-since-1940-2002",
+       "locator": "gatekeeper concept"
+      }
+     ]
+    },
+    {
+     "id": "q-decol-inherited",
+     "question": "Independence often changed rulers faster than…",
+     "options": [
+      "The state's gatekeeper shape and export economy",
+      "The flag and other symbols of sovereignty",
+      "The capital's name and official language"
+     ],
+     "correct": 0,
+     "explanation": "Successor states inherited customs revenue and licensing incentives.",
+     "sourceRefs": [
+      {
+       "sourceId": "cooper-africa-since-1940-2002",
+       "locator": "successor gatekeepers"
+      }
+     ]
+    },
+    {
+     "id": "q-decol-contingent",
+     "question": "Cooper’s contingency point is that…",
+     "options": [
+      "Federations and wider unions were live alternatives",
+      "Borders were drawn by referendum in most colonies",
+      "Independence was granted to most colonies at once"
+     ],
+     "correct": 0,
+     "explanation": "The single nation-state map was contested and chosen, not inevitable.",
+     "sourceRefs": [
+      {
+       "sourceId": "cooper-africa-since-1940-2002",
+       "locator": "foreclosed alternatives"
+      }
+     ]
+    },
+    {
+     "id": "q-decol-limits",
+     "question": "The gatekeeper argument’s honest scope is…",
+     "options": [
+      "An African argument; other regions differed",
+      "Colonies in every region, proven by the evidence",
+      "Island colonies with customs-based revenues"
+     ],
+     "correct": 0,
+     "explanation": "Africa since 1940 is the evidence base; generalization needs care.",
+     "synthesis": {
+      "justification": "Synthesis labeled on the limits card."
+     }
+    }
+   ]
+  },
+  {
+   "id": "cold-war",
+   "title": "The Cold War: bipolar order and its end",
+   "trackId": "history",
+   "topic": "History",
+   "summary": "Two superpowers, incompatible visions, nuclear stalemate at the centre — and hot wars at the periphery. A two-minute map of one turning point and its debates, not a substitute for the histories.",
+   "quiz": [
+    {
+     "id": "q-cold-kennan",
+     "question": "Kennan’s Long Telegram argued…",
+     "options": [
+      "Permanent coexistence with Moscow was assured",
+      "War with the USSR was inevitable within a year",
+      "Moscow saw no permanent modus vivendi with the US"
+     ],
+     "correct": 2,
+     "explanation": "Containment’s diagnosis: resist expansion without general war.",
+     "sourceRefs": [
+      {
+       "sourceId": "kennan-long-telegram-1946",
+       "locator": "practical deductions"
+      }
+     ]
+    },
+    {
+     "id": "q-cold-nuclear",
+     "question": "Nuclear weapons stabilized the centre because…",
+     "options": [
+      "They made conventional armies obsolete in every theatre",
+      "Both sides proceeded to disarm after acquiring them",
+      "Total war could destroy victor as well as vanquished"
+     ],
+     "correct": 2,
+     "explanation": "Suicidal victory made direct superpower war irrational; rivalry displaced.",
+     "sourceRefs": [
+      {
+       "sourceId": "gaddis-cold-war-2005",
+       "locator": "nuclear situation"
+      }
+     ]
+    },
+    {
+     "id": "q-cold-westad",
+     "question": "Westad’s global Cold War stresses…",
+     "options": [
+      "Berlin and Cuba were the arenas that mattered in the confrontation",
+      "Interventions across decolonizing Africa, Asia, Latin America",
+      "Trade fairs and cultural exchanges between the two rival blocs"
+     ],
+     "correct": 1,
+     "explanation": "The periphery is where the conflict was fought and felt.",
+     "sourceRefs": [
+      {
+       "sourceId": "westad-global-cold-war-2005",
+       "locator": "interventions thesis"
+      }
+     ]
+    },
+    {
+     "id": "q-cold-agency",
+     "question": "Anticolonial movements in Westad’s account were…",
+     "options": [
+      "Agents using rivalry for their own projects",
+      "Pure pawns manipulated by their patrons",
+      "Largely unaware of the superpower rivalry"
+     ],
+     "correct": 0,
+     "explanation": "They solicited, redirected, and resisted support; resentment outlasted patrons.",
+     "sourceRefs": [
+      {
+       "sourceId": "westad-global-cold-war-2005",
+       "locator": "revolutionaries"
+      }
+     ]
+    },
+    {
+     "id": "q-cold-end",
+     "question": "The honest status of “why the Cold War ended” is…",
+     "options": [
+      "Settled, with a single agreed cause accepted by historians",
+      "Contested weights: stagnation, belief, pressure, leadership",
+      "Still unresolved, since the conflict continues in another form"
+     ],
+     "correct": 1,
+     "explanation": "Regimes fell 1989, USSR dissolved 1991; causal weights remain argued.",
+     "synthesis": {
+      "justification": "Synthesis labeled on the contested card."
+     }
+    }
+   ]
+  },
+  {
+   "id": "measurement-error",
+   "title": "Measurement and error: numbers with honest ranges",
+   "trackId": "science",
+   "topic": "Science",
+   "summary": "Every measurement is a value plus an uncertainty; the range is part of the result, not an admission of failure. A two-minute map of what is settled and what is frontier, not a substitute for the science.",
+   "quiz": [
+    {
+     "id": "q1",
+     "question": "What does measurement uncertainty characterize?",
+     "options": [
+      "Dispersion of reasonably attributable values",
+      "The known error in the instrument reading",
+      "The price of the measuring instrument used",
+      "The number of digits in the reported value"
+     ],
+     "correct": 0,
+     "explanation": "GUM: dispersion of values reasonably attributed to the measurand.",
+     "sourceRefs": [
+      {
+       "sourceId": "nist-measurement-uncertainty",
+       "locator": "GUM definition"
+      }
+     ]
+    },
+    {
+     "id": "q2",
+     "question": "Components 3 and 4, independent, combine to…",
+     "options": [
+      "7",
+      "5",
+      "12",
+      "1"
+     ],
+     "correct": 1,
+     "explanation": "Quadrature: √(9+16)=5.",
+     "synthesis": {
+      "justification": "Quadrature arithmetic on the stated components; derived here rather than quoted from a source."
+     }
+    },
+    {
+     "id": "q3",
+     "question": "To halve random uncertainty of a mean, multiply readings by…",
+     "options": [
+      "2",
+      "10",
+      "100",
+      "4"
+     ],
+     "correct": 3,
+     "explanation": "Standard error scales as 1/√n; √4=2.",
+     "synthesis": {
+      "justification": "Arithmetic from the standard-error formula s/√n; no source states this exact quiz form."
+     }
+    },
+    {
+     "id": "q4",
+     "question": "Repeating with a miscalibrated instrument…",
+     "options": [
+      "Removes the calibration bias entirely",
+      "Doubles the accuracy of the result",
+      "Shrinks scatter, keeps the bias",
+      "Proves the measured value is correct"
+     ],
+     "correct": 2,
+     "explanation": "Systematic bias repeats; averaging cannot remove it.",
+     "sourceRefs": [
+      {
+       "sourceId": "jcgm-gum-2008",
+       "locator": "§3.2 systematic effects"
+      }
+     ]
+    },
+    {
+     "id": "q5",
+     "question": "k = 2 expanded uncertainty covers about…",
+     "options": [
+      "About 50% of the distribution",
+      "About 95% if roughly normal",
+      "About 68% of the distribution",
+      "About 100% of the distribution"
+     ],
+     "correct": 1,
+     "explanation": "About 95% for an approximately normal distribution.",
+     "sourceRefs": [
+      {
+       "sourceId": "jcgm-gum-2008",
+       "locator": "Annex G coverage factor"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "controlled-experiments",
+   "title": "Controlled experiments: designing away confounding",
+   "trackId": "science",
+   "topic": "Science",
+   "summary": "Randomization, concealment, and blinding are not rituals; each blocks a named way comparisons lie. A two-minute map of what is settled and what is frontier, not a substitute for the science.",
+   "quiz": [
+    {
+     "id": "q1",
+     "question": "Randomization's unique power is balancing…",
+     "options": [
+      "Age and other measured traits of participants",
+      "Outcomes exactly, group by group, in advance",
+      "Sample sizes across the treatment arms used",
+      "Known and unknown confounders in expectation"
+     ],
+     "correct": 3,
+     "explanation": "Chance assignment balances unmeasured differences too, in expectation.",
+     "sourceRefs": [
+      {
+       "sourceId": "fisher-design-experiments-1935",
+       "locator": "Ch. II, randomization"
+      }
+     ]
+    },
+    {
+     "id": "q2",
+     "question": "Inadequate allocation concealment exaggerated effects by…",
+     "options": [
+      "4%",
+      "41%",
+      "17%",
+      "140%"
+     ],
+     "correct": 1,
+     "explanation": "Schulz 1995: 41% for inadequate, 30% unclear concealment.",
+     "sourceRefs": [
+      {
+       "sourceId": "schulz-bias-1995",
+       "locator": "results"
+      }
+     ]
+    },
+    {
+     "id": "q3",
+     "question": "Not double-blind trials exaggerated by…",
+     "options": [
+      "41%",
+      "0%",
+      "17%",
+      "90%"
+     ],
+     "correct": 2,
+     "explanation": "17% in Schulz et al. 1995.",
+     "sourceRefs": [
+      {
+       "sourceId": "schulz-bias-1995",
+       "locator": "results"
+      }
+     ]
+    },
+    {
+     "id": "q4",
+     "question": "A confounder is a pre-treatment difference that…",
+     "options": [
+      "Cannot affect the outcome being measured",
+      "Is measured and adjusted for in analysis",
+      "Randomization creates between the two groups",
+      "Also affects the outcome being measured"
+     ],
+     "correct": 3,
+     "explanation": "It correlates with assignment and outcome, faking or masking effects.",
+     "synthesis": {
+      "justification": "Definition of confounding as used in the lesson; no single source states this exact framing."
+     }
+    },
+    {
+     "id": "q5",
+     "question": "Randomization does not by itself fix…",
+     "options": [
+      "Selective reporting of the trial results",
+      "Confounding between the treatment groups",
+      "Group imbalance in measured baseline traits",
+      "Assignment bias in who gets the treatment"
+     ],
+     "correct": 0,
+     "explanation": "Reporting, noise, and generalizability need separate safeguards.",
+     "synthesis": {
+      "justification": "Scope of what randomization guarantees, synthesized from the design discussion in this lesson."
+     }
+    }
+   ]
+  },
+  {
+   "id": "evolution",
+   "title": "Evolution: descent with modification, observed",
+   "trackId": "science",
+   "topic": "Science",
+   "summary": "Common descent and natural selection are settled science; the open questions concern tempo, pathways, and relative weights. A two-minute map of what is settled and what is frontier, not a substitute for the science.",
+   "quiz": [
+    {
+     "id": "q1",
+     "question": "Natural selection requires…",
+     "options": [
+      "Foresight about future environments",
+      "New species appearing in a single step",
+      "Heritable variation and differential success",
+      "Deliberate breeding by human selection"
+     ],
+     "correct": 2,
+     "explanation": "Overproduction, heritable variation, differential survival.",
+     "sourceRefs": [
+      {
+       "sourceId": "nas-teaching-evolution-1998",
+       "locator": "Ch. 1"
+      }
+     ]
+    },
+    {
+     "id": "q2",
+     "question": "The LTEE ran twelve populations to…",
+     "options": [
+      "750 generations in total",
+      "7,500 generations in total",
+      "750,000 generations in total",
+      "75,000 generations in total"
+     ],
+     "correct": 3,
+     "explanation": "75,000 generations by 2022 transfer.",
+     "sourceRefs": [
+      {
+       "sourceId": "lenski-ltee-2023",
+       "locator": "abstract"
+      }
+     ]
+    },
+    {
+     "id": "q3",
+     "question": "Citrate use evolved in how many populations?",
+     "options": [
+      "All twelve",
+      "Six",
+      "None",
+      "One"
+     ],
+     "correct": 3,
+     "explanation": "One of twelve, around generation 31,000.",
+     "sourceRefs": [
+      {
+       "sourceId": "lenski-ltee-2023",
+       "locator": "citrate innovation"
+      }
+     ]
+    },
+    {
+     "id": "q4",
+     "question": "Common descent rests on…",
+     "options": [
+      "A single well-preserved fossil find",
+      "Darwin's authority as a naturalist",
+      "Independent converging lines of evidence",
+      "A vote among biologists in the field"
+     ],
+     "correct": 2,
+     "explanation": "Fossils, anatomy, biogeography, molecular and more converge.",
+     "sourceRefs": [
+      {
+       "sourceId": "nas-teaching-evolution-1998",
+       "locator": "Ch. 2"
+      }
+     ]
+    },
+    {
+     "id": "q5",
+     "question": "A scientific theory is…",
+     "options": [
+      "A tested explanatory framework",
+      "A guess awaiting any real testing",
+      "A law that has not matured yet",
+      "An opinion held by most scientists"
+     ],
+     "correct": 0,
+     "explanation": "Well-tested framework, not a hunch.",
+     "sourceRefs": [
+      {
+       "sourceId": "nas-teaching-evolution-1998",
+       "locator": "Ch. 5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "central-dogma",
+   "title": "DNA to protein: the central dogma, precisely",
+   "trackId": "science",
+   "topic": "Science",
+   "summary": "Sequence information flows from nucleic acid to protein and never back out of protein — the slogan is narrower than Crick's claim. A two-minute map of what is settled and what is frontier, not a substitute for the science.",
+   "quiz": [
+    {
+     "id": "q1",
+     "question": "The central dogma forbids sequence flow…",
+     "options": [
+      "Out of protein, to nucleic acid",
+      "DNA to RNA, in transcription",
+      "RNA to DNA, in reverse transcription",
+      "DNA to DNA, in replication"
+     ],
+     "correct": 0,
+     "explanation": "Protein to protein/nucleic acid is the prohibited class.",
+     "sourceRefs": [
+      {
+       "sourceId": "crick-central-dogma-1970",
+       "locator": "abstract"
+      }
+     ]
+    },
+    {
+     "id": "q2",
+     "question": "Reverse transcription…",
+     "options": [
+      "Is an allowed special transfer",
+      "Breaks Crick's dogma outright",
+      "Does not occur in living cells",
+      "Copies protein sequence into DNA"
+     ],
+     "correct": 0,
+     "explanation": "RNA→DNA starts from nucleic acid; Crick allowed special transfers.",
+     "sourceRefs": [
+      {
+       "sourceId": "crick-central-dogma-1970",
+       "locator": "special transfers"
+      }
+     ]
+    },
+    {
+     "id": "q3",
+     "question": "Triplet codons number…",
+     "options": [
+      "16",
+      "64",
+      "20",
+      "61"
+     ],
+     "correct": 1,
+     "explanation": "4³=64; 61 sense plus 3 stop.",
+     "sourceRefs": [
+      {
+       "sourceId": "nhgri-genetic-glossary",
+       "locator": "codon entry"
+      }
+     ]
+    },
+    {
+     "id": "q4",
+     "question": "General transfers occur…",
+     "options": [
+      "Only in viruses",
+      "In all cells",
+      "Never",
+      "Only in vitro"
+     ],
+     "correct": 1,
+     "explanation": "Replication, transcription, translation in all cells.",
+     "sourceRefs": [
+      {
+       "sourceId": "crick-central-dogma-1970",
+       "locator": "classification"
+      }
+     ]
+    },
+    {
+     "id": "q5",
+     "question": "Proteins regulating transcription…",
+     "options": [
+      "Violates the dogma as Crick stated it",
+      "Rewrites the DNA sequence it regulates",
+      "Is impossible without sequence transfer",
+      "Is control, not sequence transfer"
+     ],
+     "correct": 3,
+     "explanation": "Regulation does not move sequence information out of protein.",
+     "synthesis": {
+      "justification": "Scope distinction drawn from Crick formulation; original quiz wording."
+     }
+    }
+   ]
+  },
+  {
+   "id": "plate-tectonics",
+   "title": "Plate tectonics: consilience moves continents",
+   "trackId": "science",
+   "topic": "Science",
+   "summary": "Continents drift centimeters per year; magnetic stripes, earthquakes, and GPS independently measure the same motion. A two-minute map of what is settled and what is frontier, not a substitute for the science.",
+   "quiz": [
+    {
+     "id": "q1",
+     "question": "Mid-Atlantic spreading is about…",
+     "options": [
+      "2.5 cm/yr",
+      "2.5 mm/yr",
+      "2.5 m/yr",
+      "25 cm/yr"
+     ],
+     "correct": 0,
+     "explanation": "2.5 cm/yr, or 25 km per million years.",
+     "sourceRefs": [
+      {
+       "sourceId": "usgs-dynamic-earth",
+       "locator": "Mid-Atlantic rate"
+      }
+     ]
+    },
+    {
+     "id": "q2",
+     "question": "Magnetic stripes confirmed…",
+     "options": [
+      "Continents fixed in their positions",
+      "Seafloor spreading at ocean ridges",
+      "A young Earth with recent oceans",
+      "An absence of magnetic field reversals"
+     ],
+     "correct": 1,
+     "explanation": "Symmetric polarity stripes record spreading crust.",
+     "sourceRefs": [
+      {
+       "sourceId": "vine-matthews-1963",
+       "locator": "1963 paper"
+      }
+     ]
+    },
+    {
+     "id": "q3",
+     "question": "San Andreas motion is mainly…",
+     "options": [
+      "Spreading apart at a ridge",
+      "Colliding head-on at a boundary",
+      "Sinking down into the mantle",
+      "Sliding past (transform motion)"
+     ],
+     "correct": 3,
+     "explanation": "Plates slide horizontally past each other.",
+     "sourceRefs": [
+      {
+       "sourceId": "usgs-dynamic-earth",
+       "locator": "boundary types"
+      }
+     ]
+    },
+    {
+     "id": "q4",
+     "question": "Wegener's drift initially failed because…",
+     "options": [
+      "The coastlines did not fit together",
+      "No plausible mechanism was available",
+      "GPS measurements disproved the drift",
+      "Fossil evidence opposed continental drift"
+     ],
+     "correct": 1,
+     "explanation": "Fit was suggestive; forces were impossible.",
+     "sourceRefs": [
+      {
+       "sourceId": "usgs-dynamic-earth",
+       "locator": "history"
+      }
+     ]
+    },
+    {
+     "id": "q5",
+     "question": "GPS plate measurements…",
+     "options": [
+      "Contradict the magnetic stripe record",
+      "Show plates are not actually moving",
+      "Match the geologic spreading rates",
+      "Work on land but not on the seafloor"
+     ],
+     "correct": 2,
+     "explanation": "Present-day geodesy agrees with stripe-derived rates.",
+     "sourceRefs": [
+      {
+       "sourceId": "usgs-dynamic-earth",
+       "locator": "measuring motion"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "relativity",
+   "title": "Relativity: time is local, predictions are exact",
+   "trackId": "science",
+   "topic": "Science",
+   "summary": "Simultaneity is frame-dependent and gravity curves spacetime — claims tested from eclipse plates to GPS clocks to gravitational waves. A two-minute map of what is settled and what is frontier, not a substitute for the science.",
+   "quiz": [
+    {
+     "id": "q1",
+     "question": "GPS satellite clocks net gain about…",
+     "options": [
+      "38 μs/day net",
+      "7 μs/day net",
+      "45 μs/day net",
+      "0 μs/day net"
+     ],
+     "correct": 0,
+     "explanation": "+45 gravity minus 7 motion ≈ +38 μs/day.",
+     "sourceRefs": [
+      {
+       "sourceId": "ashby-gps-relativity-2003",
+       "locator": "frequency shifts"
+      }
+     ]
+    },
+    {
+     "id": "q2",
+     "question": "At 0.8c a moving clock ticks at…",
+     "options": [
+      "0.8 rate",
+      "1.25 rate",
+      "0.6 rate",
+      "Same rate"
+     ],
+     "correct": 2,
+     "explanation": "√(1−0.64)=0.6.",
+     "synthesis": {
+      "justification": "Lorentz arithmetic at 0.8c; computed here from the standard time-dilation formula."
+     }
+    },
+    {
+     "id": "q3",
+     "question": "Simultaneity of distant events is…",
+     "options": [
+      "Absolute",
+      "Illusory entirely",
+      "Set by gravity",
+      "Frame-dependent"
+     ],
+     "correct": 3,
+     "explanation": "Frames disagree on distant 'now'.",
+     "sourceRefs": [
+      {
+       "sourceId": "einstein-relativity-1905",
+       "locator": "simultaneity"
+      }
+     ]
+    },
+    {
+     "id": "q4",
+     "question": "GW150914 was detected in…",
+     "options": [
+      "1919",
+      "2015",
+      "1974",
+      "2022"
+     ],
+     "correct": 1,
+     "explanation": "14 September 2015, announced 2016.",
+     "sourceRefs": [
+      {
+       "sourceId": "ligo-gw150914-2016",
+       "locator": "detection date"
+      }
+     ]
+    },
+    {
+     "id": "q5",
+     "question": "General relativity describes gravity as…",
+     "options": [
+      "A pull acting at a distance",
+      "A form of magnetism in matter",
+      "Curved spacetime geometry",
+      "Flow through a luminiferous ether"
+     ],
+     "correct": 2,
+     "explanation": "Mass-energy curves spacetime; matter follows curvature.",
+     "synthesis": {
+      "justification": "Standard summary of general relativity; original quiz wording."
+     }
+    }
+   ]
+  },
+  {
+   "id": "quantum",
+   "title": "Quantum mechanics: exact predictions, contested meaning",
+   "trackId": "science",
+   "topic": "Science",
+   "summary": "Superposition and entanglement are experimentally settled; what the wavefunction is remains genuinely contested among interpretations. A two-minute map of what is settled and what is frontier, not a substitute for the science.",
+   "quiz": [
+    {
+     "id": "q1",
+     "question": "Bell inequalities test…",
+     "options": [
+      "Local hidden variable theories",
+      "Gravity at microscopic scales",
+      "Relativity of distant simultaneity",
+      "Thermodynamics of small systems"
+     ],
+     "correct": 0,
+     "explanation": "Local realist theories must obey the bound.",
+     "sourceRefs": [
+      {
+       "sourceId": "bell-epr-1964",
+       "locator": "1964"
+      }
+     ]
+    },
+    {
+     "id": "q2",
+     "question": "Measured S = 2.508 versus bound 2.0 means…",
+     "options": [
+      "Local realism holds within the bound",
+      "Experimental error in the measurement",
+      "Violation; local realism fails here",
+      "Faster-than-light signaling is possible"
+     ],
+     "correct": 2,
+     "explanation": "Exceeding 2 violates the CHSH bound.",
+     "sourceRefs": [
+      {
+       "sourceId": "nobel-physics-2022",
+       "locator": "scientific background"
+      }
+     ]
+    },
+    {
+     "id": "q3",
+     "question": "Entanglement allows…",
+     "options": [
+      "Correlations without any signaling",
+      "Faster-than-light messaging between parties",
+      "Cloning of unknown quantum states",
+      "Definite local states for each particle"
+     ],
+     "correct": 0,
+     "explanation": "Local outcomes random; no controllable signal.",
+     "synthesis": {
+      "justification": "No-signaling property of quantum mechanics; original quiz wording."
+     }
+    },
+    {
+     "id": "q4",
+     "question": "Amplitudes 0.6 and 0.8 give probabilities…",
+     "options": [
+      "60/80",
+      "36/64",
+      "50/50",
+      "6/8"
+     ],
+     "correct": 1,
+     "explanation": "Born rule squares amplitudes.",
+     "synthesis": {
+      "justification": "Arithmetic applying the Born rule to stated amplitudes."
+     }
+    },
+    {
+     "id": "q5",
+     "question": "Interpretations of quantum mechanics are…",
+     "options": [
+      "Settled by Bell test experiments",
+      "Disproven, apart from one survivor",
+      "Experimentally indistinguishable so far",
+      "Identical claims in different words"
+     ],
+     "correct": 2,
+     "explanation": "Same predictions, different ontology.",
+     "sourceRefs": [
+      {
+       "sourceId": "sep-qm-copenhagen",
+       "locator": "alternatives"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "climate-attribution",
+   "title": "Climate: attribution with graded confidence",
+   "trackId": "science",
+   "topic": "Science",
+   "summary": "Human-caused warming is unequivocal in IPCC's graded language; regional and future details carry wider, stated uncertainty. A two-minute map of what is settled and what is frontier, not a substitute for the science.",
+   "quiz": [
+    {
+     "id": "q1",
+     "question": "2011–2020 warming above 1850–1900 was…",
+     "options": [
+      "0.20°C",
+      "2.50°C",
+      "1.09°C",
+      "4.00°C"
+     ],
+     "correct": 2,
+     "explanation": "1.09°C [0.95 to 1.20], IPCC AR6.",
+     "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6-syr-2023",
+       "locator": "A.1.1"
+      }
+     ]
+    },
+    {
+     "id": "q2",
+     "question": "CO₂ in 2019 reached…",
+     "options": [
+      "410 ppm",
+      "280 ppm",
+      "350 ppm",
+      "560 ppm"
+     ],
+     "correct": 0,
+     "explanation": "410 ppm, up from about 280 preindustrial.",
+     "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6-syr-2023",
+       "locator": "concentrations"
+      }
+     ]
+    },
+    {
+     "id": "q3",
+     "question": "Ocean share of climate-system heating…",
+     "options": [
+      "About 9%",
+      "About 50%",
+      "About 100%",
+      "About 91%"
+     ],
+     "correct": 3,
+     "explanation": "91%, with land/ice/air sharing the rest.",
+     "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6-syr-2023",
+       "locator": "heating shares"
+      }
+     ]
+    },
+    {
+     "id": "q4",
+     "question": "Stratospheric cooling with tropospheric warming fingerprints…",
+     "options": [
+      "Increased solar output",
+      "Volcanic eruptions alone",
+      "Ocean circulation cycles",
+      "Greenhouse gas forcing"
+     ],
+     "correct": 3,
+     "explanation": "GHG forcing produces that vertical pattern.",
+     "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6-syr-2023",
+       "locator": "drivers"
+      }
+     ]
+    },
+    {
+     "id": "q5",
+     "question": "IPCC calls human influence…",
+     "options": [
+      "Unequivocal, in IPCC wording",
+      "Possible, on current evidence",
+      "Likely, on current evidence",
+      "Unknown, on current evidence"
+     ],
+     "correct": 0,
+     "explanation": "'Unequivocal' is its strongest calibrated term.",
+     "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6-syr-2023",
+       "locator": "A.2.1"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bits-and-encoding",
+   "title": "Everything is numbers: bits and encoding",
+   "trackId": "internet-computing",
+   "topic": "Internet & Computing",
+   "summary": "Bits mean nothing without an agreed encoding; Unicode and UTF-8 are that agreement for text. A two-minute map of the mechanism, not a substitute for the RFCs and papers.",
+   "quiz": [
+    {
+     "id": "q1",
+     "question": "How many states do 5 bits distinguish?",
+     "options": [
+      "10",
+      "32",
+      "25",
+      "64"
+     ],
+     "correct": 1,
+     "explanation": "2^5 = 32.",
+     "synthesis": {
+      "justification": "Counting arithmetic, 2^n states for n bits; derived here rather than quoted from a source."
+     }
+    },
+    {
+     "id": "q2",
+     "question": "UTF-8 encodes a code point in…",
+     "options": [
+      "1–4 bytes",
+      "Exactly 1 byte",
+      "Exactly 4 bytes",
+      "Exactly 8 bytes"
+     ],
+     "correct": 0,
+     "explanation": "One to four bytes by range, RFC 3629.",
+     "sourceRefs": [
+      {
+       "sourceId": "rfc3629-utf8",
+       "locator": "§3 definition"
+      }
+     ]
+    },
+    {
+     "id": "q3",
+     "question": "Plain ASCII text in UTF-8 is…",
+     "options": [
+      "Invalid under UTF-8 rules",
+      "Doubled in size by the encoding",
+      "Valid, unchanged byte for byte",
+      "Reversed in byte order overall"
+     ],
+     "correct": 2,
+     "explanation": "ASCII is preserved exactly.",
+     "sourceRefs": [
+      {
+       "sourceId": "rfc3629-utf8",
+       "locator": "§1 ASCII compatibility"
+      }
+     ]
+    },
+    {
+     "id": "q4",
+     "question": "A code point is…",
+     "options": [
+      "A character identity number",
+      "A single byte of encoded text",
+      "A glyph drawn by a font file",
+      "A pixel in a rendered image"
+     ],
+     "correct": 0,
+     "explanation": "Identity first; bytes come from encoding.",
+     "sourceRefs": [
+      {
+       "sourceId": "unicode-utf-faq",
+       "locator": "code points"
+      }
+     ]
+    },
+    {
+     "id": "q5",
+     "question": "Meaning of bits comes from…",
+     "options": [
+      "The bits themselves, read directly",
+      "The cable carrying the signal",
+      "The agreed encoding scheme",
+      "The voltage levels on the wire"
+     ],
+     "correct": 2,
+     "explanation": "Same bits, different agreements, different meanings.",
+     "synthesis": {
+      "justification": "Encoding as shared convention, defined here for the lesson rather than quoted verbatim."
+     }
+    }
+   ]
+  },
+  {
+   "id": "universal-machine",
+   "title": "One machine, any program",
+   "trackId": "internet-computing",
+   "topic": "Internet & Computing",
+   "summary": "Programs as data, one universal machine, and hard limits on what any program can decide. A two-minute map of the mechanism, not a substitute for the RFCs and papers.",
+   "quiz": [
+    {
+     "id": "q1",
+     "question": "A universal machine simulates another given…",
+     "options": [
+      "Its physical hardware, rebuilt",
+      "Its description supplied as data",
+      "Its inventor's original design notes",
+      "More memory than the original had"
+     ],
+     "correct": 1,
+     "explanation": "Description plus input drives simulation.",
+     "sourceRefs": [
+      {
+       "sourceId": "sep-turing-machine",
+       "locator": "universal machine"
+      }
+     ]
+    },
+    {
+     "id": "q2",
+     "question": "Church–Turing is best described as…",
+     "options": [
+      "A proven mathematical theorem",
+      "A thesis about informal computability",
+      "A hardware specification document",
+      "A programming language standard"
+     ],
+     "correct": 1,
+     "explanation": "It links informal and formal notions.",
+     "sourceRefs": [
+      {
+       "sourceId": "sep-turing-machine",
+       "locator": "thesis"
+      }
+     ]
+    },
+    {
+     "id": "q3",
+     "question": "The halting problem shows…",
+     "options": [
+      "Computers are simply too slow today",
+      "Programs eventually halt if waited on",
+      "Memory is effectively infinite in practice",
+      "No universal halting decider exists"
+     ],
+     "correct": 3,
+     "explanation": "A logical limit, not engineering.",
+     "sourceRefs": [
+      {
+       "sourceId": "sep-turing-machine",
+       "locator": "halting"
+      }
+     ]
+    },
+    {
+     "id": "q4",
+     "question": "Stored-program means instructions and data…",
+     "options": [
+      "Live in separate worlds",
+      "Share memory",
+      "Cannot change",
+      "Are analog"
+     ],
+     "correct": 1,
+     "explanation": "One memory holds both.",
+     "synthesis": {
+      "justification": "Stored-program definition as used in this lesson; no single locator states this exact form."
+     }
+    },
+    {
+     "id": "q5",
+     "question": "Decidable but infeasible means…",
+     "options": [
+      "Impossible for any machine to solve",
+      "Already solved for practical inputs",
+      "Undecidable by any algorithm at all",
+      "Algorithm exists, runtime impractical"
+     ],
+     "correct": 3,
+     "explanation": "Possible in principle, not practice.",
+     "synthesis": {
+      "justification": "Computability versus complexity distinction, framed here for the lesson's contrast."
+     }
+    }
+   ]
+  },
+  {
+   "id": "entropy-and-compression",
+   "title": "Entropy: the floor under compression",
+   "trackId": "internet-computing",
+   "topic": "Internet & Computing",
+   "summary": "Shannon entropy measures predictability, and no lossless code beats it on average. A two-minute map of the mechanism, not a substitute for the RFCs and papers.",
+   "quiz": [
+    {
+     "id": "q1",
+     "question": "Binary entropy peaks when outcomes are…",
+     "options": [
+      "Equally likely",
+      "Certain to occur",
+      "Impossible to occur",
+      "Rare but possible"
+     ],
+     "correct": 0,
+     "explanation": "Maximum uncertainty at p = 0.5.",
+     "sourceRefs": [
+      {
+       "sourceId": "shannon-1948",
+       "locator": "entropy"
+      }
+     ]
+    },
+    {
+     "id": "q2",
+     "question": "Surprise of p = 1/8 is…",
+     "options": [
+      "3 bits",
+      "1 bit",
+      "2 bits",
+      "8 bits"
+     ],
+     "correct": 0,
+     "explanation": "-log2(1/8) = 3.",
+     "synthesis": {
+      "justification": "Arithmetic from -log2 p; no source states this exact quiz form."
+     }
+    },
+    {
+     "id": "q3",
+     "question": "Lossless average length cannot go below…",
+     "options": [
+      "Zero",
+      "File size",
+      "Entropy",
+      "One byte"
+     ],
+     "correct": 2,
+     "explanation": "Shannon floor.",
+     "sourceRefs": [
+      {
+       "sourceId": "shannon-1948",
+       "locator": "source coding"
+      }
+     ]
+    },
+    {
+     "id": "q4",
+     "question": "Huffman coding is optimal among…",
+     "options": [
+      "Prefix codes for known probabilities",
+      "Lossy codes of every description",
+      "Encryption schemes with secret keys",
+      "Checksum codes for error detection"
+     ],
+     "correct": 0,
+     "explanation": "Minimum average prefix length.",
+     "sourceRefs": [
+      {
+       "sourceId": "huffman-code-eom",
+       "locator": "optimality"
+      }
+     ]
+    },
+    {
+     "id": "q5",
+     "question": "Truly random data compresses…",
+     "options": [
+      "To nothing at all, reliably",
+      "By half, whatever the input data",
+      "Not reliably; some expands",
+      "Losslessly down to a single bit"
+     ],
+     "correct": 2,
+     "explanation": "Counting forbids universal shrinkage.",
+     "synthesis": {
+      "justification": "Counting argument; derived, no source states this exact form."
+     }
+    }
+   ]
+  },
+  {
+   "id": "error-correction",
+   "title": "Redundancy that repairs: error correction",
+   "trackId": "internet-computing",
+   "topic": "Internet & Computing",
+   "summary": "Check bits locate and fix errors; Shannon showed exact bits over noisy media is a theorem. A two-minute map of the mechanism, not a substitute for the RFCs and papers.",
+   "quiz": [
+    {
+     "id": "q1",
+     "question": "One parity bit can…",
+     "options": [
+      "Correct any single-bit error",
+      "Detect a single-bit error",
+      "Locate the erroneous bit exactly",
+      "Encrypt the data against reading"
+     ],
+     "correct": 1,
+     "explanation": "Detection without location.",
+     "sourceRefs": [
+      {
+       "sourceId": "hamming-1950",
+       "locator": "detecting codes"
+      }
+     ]
+    },
+    {
+     "id": "q2",
+     "question": "Hamming (7,4) carries data bits…",
+     "options": [
+      "7",
+      "3",
+      "11",
+      "4"
+     ],
+     "correct": 3,
+     "explanation": "Four data, three check.",
+     "sourceRefs": [
+      {
+       "sourceId": "hamming-1950",
+       "locator": "correcting codes"
+      }
+     ]
+    },
+    {
+     "id": "q3",
+     "question": "The syndrome identifies…",
+     "options": [
+      "The sender of the message",
+      "The error position in the word",
+      "The file size in bytes sent",
+      "The checksum key for the block"
+     ],
+     "correct": 1,
+     "explanation": "Failing checks encode position.",
+     "sourceRefs": [
+      {
+       "sourceId": "hamming-1950",
+       "locator": "construction"
+      }
+     ]
+    },
+    {
+     "id": "q4",
+     "question": "Rate of (7,4) code is about…",
+     "options": [
+      "100%",
+      "25%",
+      "57%",
+      "7%"
+     ],
+     "correct": 2,
+     "explanation": "4/7 ≈ 57%.",
+     "synthesis": {
+      "justification": "Arithmetic from -log2 p; no source states this exact quiz form."
+     }
+    },
+    {
+     "id": "q5",
+     "question": "Below channel capacity, Shannon says reliability…",
+     "options": [
+      "Is impossible over noisy channels",
+      "Needs no redundancy in transmission",
+      "Requires silence on the channel",
+      "Can approach certainty with coding"
+     ],
+     "correct": 3,
+     "explanation": "Noisy-channel theorem.",
+     "sourceRefs": [
+      {
+       "sourceId": "shannon-1948",
+       "locator": "channel theorem"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "packet-switching-end-to-end",
+   "title": "Packets and the end-to-end bet",
+   "trackId": "internet-computing",
+   "topic": "Internet & Computing",
+   "summary": "Split messages into packets, keep the core simple, put correctness at the ends. A two-minute map of the mechanism, not a substitute for the RFCs and papers.",
+   "quiz": [
+    {
+     "id": "q1",
+     "question": "Packet switching reserves…",
+     "options": [
+      "A dedicated circuit end to end",
+      "No circuit; packets forward independently",
+      "One reserved frequency channel",
+      "The whole network for the call"
+     ],
+     "correct": 1,
+     "explanation": "Store-and-forward packets.",
+     "sourceRefs": [
+      {
+       "sourceId": "cerf-kahn-1974",
+       "locator": "packet networks"
+      }
+     ]
+    },
+    {
+     "id": "q2",
+     "question": "Gateways exist to…",
+     "options": [
+      "Encrypt everything passing through",
+      "Join unlike networks together",
+      "Replace the endpoints' functions",
+      "Assign names to hosts and services"
+     ],
+     "correct": 1,
+     "explanation": "Internetworking dissimilar networks.",
+     "sourceRefs": [
+      {
+       "sourceId": "cerf-kahn-1974",
+       "locator": "gateway"
+      }
+     ]
+    },
+    {
+     "id": "q3",
+     "question": "Best-effort means packets may be…",
+     "options": [
+      "Guaranteed ordered and delivered",
+      "Delivered instantly on arrival",
+      "Lost, duplicated, or reordered",
+      "Encrypted against eavesdroppers"
+     ],
+     "correct": 2,
+     "explanation": "Endpoints cope with all three.",
+     "synthesis": {
+      "justification": "Best-effort definition as used in this lesson, covering loss, duplication, and reordering."
+     }
+    },
+    {
+     "id": "q4",
+     "question": "End-to-end argument places complete correctness…",
+     "options": [
+      "In the routers along the path",
+      "At the communicating endpoints",
+      "In the cables between networks",
+      "Nowhere in the system at all"
+     ],
+     "correct": 1,
+     "explanation": "Only ends know the goal.",
+     "sourceRefs": [
+      {
+       "sourceId": "saltzer-reed-clark-1984",
+       "locator": "argument"
+      }
+     ]
+    },
+    {
+     "id": "q5",
+     "question": "In-network reliability is justified as…",
+     "options": [
+      "A substitute for end correctness",
+      "A security mechanism for traffic",
+      "A naming service for endpoints",
+      "A performance enhancement only"
+     ],
+     "correct": 3,
+     "explanation": "Helpful, never sufficient.",
+     "sourceRefs": [
+      {
+       "sourceId": "saltzer-reed-clark-1984",
+       "locator": "performance"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ip-addressing-and-routing",
+   "title": "Addresses, prefixes, and routing between networks",
+   "trackId": "internet-computing",
+   "topic": "Internet & Computing",
+   "summary": "IP addresses name interfaces, prefixes aggregate destinations, BGP routes by policy between networks. A two-minute map of the mechanism, not a substitute for the RFCs and papers.",
+   "quiz": [
+    {
+     "id": "q1",
+     "question": "An IP address identifies…",
+     "options": [
+      "A person using the network",
+      "An interface on a host",
+      "A website being visited",
+      "A cable between two devices"
+     ],
+     "correct": 1,
+     "explanation": "Interfaces, not people.",
+     "sourceRefs": [
+      {
+       "sourceId": "rfc8200-ipv6",
+       "locator": "terminology"
+      }
+     ]
+    },
+    {
+     "id": "q2",
+     "question": "IPv6 address length is…",
+     "options": [
+      "32 bits",
+      "64 bits",
+      "256 bits",
+      "128 bits"
+     ],
+     "correct": 3,
+     "explanation": "Expanded from 32 to 128.",
+     "sourceRefs": [
+      {
+       "sourceId": "rfc8200-ipv6",
+       "locator": "§1 address expansion"
+      }
+     ]
+    },
+    {
+     "id": "q3",
+     "question": "Prefix aggregation helps by…",
+     "options": [
+      "Encrypting routes between networks",
+      "Covering many destinations in one route",
+      "Removing routers from the topology",
+      "Naming hosts in a readable form"
+     ],
+     "correct": 1,
+     "explanation": "One announcement, many addresses.",
+     "synthesis": {
+      "justification": "Prefix aggregation definition; framing original, mechanism standard CIDR practice."
+     }
+    },
+    {
+     "id": "q4",
+     "question": "Overlapping prefixes resolve by…",
+     "options": [
+      "Longest match",
+      "Shortest match",
+      "Alphabetical",
+      "Random"
+     ],
+     "correct": 0,
+     "explanation": "Most specific wins.",
+     "synthesis": {
+      "justification": "Longest-prefix match rule applied to the overlapping prefixes in this question."
+     }
+    },
+    {
+     "id": "q5",
+     "question": "BGP path advertisements help prune…",
+     "options": [
+      "Encryption",
+      "Loops",
+      "Names",
+      "Packets"
+     ],
+     "correct": 1,
+     "explanation": "Visible AS path exposes loops.",
+     "sourceRefs": [
+      {
+       "sourceId": "rfc4271-bgp4",
+       "locator": "AS path"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tcp-reliability-and-congestion",
+   "title": "TCP: reliability and congestion as feedback",
+   "trackId": "internet-computing",
+   "topic": "Internet & Computing",
+   "summary": "Sequence numbers and acknowledgements repair loss; congestion windows probe capacity and back off. A two-minute map of the mechanism, not a substitute for the RFCs and papers.",
+   "quiz": [
+    {
+     "id": "q1",
+     "question": "TCP sequence numbers number…",
+     "options": [
+      "Packets only",
+      "Routers",
+      "Every byte",
+      "Files"
+     ],
+     "correct": 2,
+     "explanation": "Byte-stream numbering.",
+     "sourceRefs": [
+      {
+       "sourceId": "rfc9293-tcp",
+       "locator": "sequence"
+      }
+     ]
+    },
+    {
+     "id": "q2",
+     "question": "Missing ACKs eventually trigger…",
+     "options": [
+      "Encryption",
+      "Retransmission",
+      "Renaming",
+      "Shutdown always"
+     ],
+     "correct": 1,
+     "explanation": "Timeout and resend.",
+     "sourceRefs": [
+      {
+       "sourceId": "rfc9293-tcp",
+       "locator": "timeout"
+      }
+     ]
+    },
+    {
+     "id": "q3",
+     "question": "A window limits…",
+     "options": [
+      "Unacknowledged data in flight",
+      "Address size in the header",
+      "Key length for encryption",
+      "Hop count across routers"
+     ],
+     "correct": 0,
+     "explanation": "Outstanding bytes bounded.",
+     "sourceRefs": [
+      {
+       "sourceId": "rfc9293-tcp",
+       "locator": "window"
+      }
+     ]
+    },
+    {
+     "id": "q4",
+     "question": "Slow start exists to…",
+     "options": [
+      "Probe unknown path capacity",
+      "Waste spare network capacity",
+      "Avoid acknowledgments entirely",
+      "Encrypt the stream faster"
+     ],
+     "correct": 0,
+     "explanation": "Grow until signals limit.",
+     "sourceRefs": [
+      {
+       "sourceId": "rfc5681-congestion",
+       "locator": "slow start"
+      }
+     ]
+    },
+    {
+     "id": "q5",
+     "question": "On loss, congestion control…",
+     "options": [
+      "Doubles the window at once",
+      "Ignores the loss signal entirely",
+      "Closes the connection outright",
+      "Backs off the window size"
+     ],
+     "correct": 3,
+     "explanation": "Cut and grow cautiously.",
+     "sourceRefs": [
+      {
+       "sourceId": "rfc5681-congestion",
+       "locator": "fast recovery"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "public-key-cryptography",
+   "title": "Public keys: secrecy without a prior secret",
+   "trackId": "internet-computing",
+   "topic": "Internet & Computing",
+   "summary": "Split keys let strangers agree secrets and verify signatures; authenticity of keys remains separate. A two-minute map of the mechanism, not a substitute for the RFCs and papers.",
+   "quiz": [
+    {
+     "id": "q1",
+     "question": "Conventional cryptography first needs…",
+     "options": [
+      "A public directory of users",
+      "No keys of any kind at all",
+      "A securely shared secret key",
+      "A signature on the message"
+     ],
+     "correct": 2,
+     "explanation": "Key distribution problem.",
+     "sourceRefs": [
+      {
+       "sourceId": "diffie-hellman-1976",
+       "locator": "abstract"
+      }
+     ]
+    },
+    {
+     "id": "q2",
+     "question": "Public-key systems split…",
+     "options": [
+      "Enciphering and deciphering keys",
+      "Messages into separate parts",
+      "Networks into trusted segments",
+      "Passwords from user accounts"
+     ],
+     "correct": 0,
+     "explanation": "Distinct public/private roles.",
+     "sourceRefs": [
+      {
+       "sourceId": "diffie-hellman-1976",
+       "locator": "public key"
+      }
+     ]
+    },
+    {
+     "id": "q3",
+     "question": "Diffie–Hellman derives a shared secret from…",
+     "options": [
+      "A courier carrying the secret",
+      "A password shared in advance",
+      "Mutual trust between the parties",
+      "Public exchange plus private values"
+     ],
+     "correct": 3,
+     "explanation": "Secrets never travel.",
+     "sourceRefs": [
+      {
+       "sourceId": "diffie-hellman-1976",
+       "locator": "distribution"
+      }
+     ]
+    },
+    {
+     "id": "q4",
+     "question": "Security rests on…",
+     "options": [
+      "Proven impossibility of attack",
+      "Secrecy of the algorithm itself",
+      "Computational hardness assumptions",
+      "Speed of the underlying network"
+     ],
+     "correct": 2,
+     "explanation": "Assumption, not proof.",
+     "sourceRefs": [
+      {
+       "sourceId": "diffie-hellman-1976",
+       "locator": "infeasibility"
+      }
+     ]
+    },
+    {
+     "id": "q5",
+     "question": "A public key alone does not prove…",
+     "options": [
+      "Encryption works",
+      "Whose key it is",
+      "Math is hard",
+      "Signatures verify"
+     ],
+     "correct": 1,
+     "explanation": "Authenticity is separate.",
+     "synthesis": {
+      "justification": "Key-authenticity distinction; no single locator in Diffie-Hellman states it this way."
+     }
+    }
+   ]
+  }
+ ]
+}

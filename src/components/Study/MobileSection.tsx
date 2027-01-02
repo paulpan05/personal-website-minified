@@ -12,20 +12,18 @@ import {
   RubricPromptList,
 } from '@/components/Study/RubricPractice'
 import { useEstimatorFields as useFields } from '@/lib/study/use-estimator-fields'
-import {
-  CARDS,
-  MOBILE_EXERCISES,
-  MOBILE_SOURCES,
-  PRACTICE,
-  QUIZ,
-  UNITS,
-} from '@/lib/study/mobile/content'
 import { nextMobilePractice } from '@/lib/study/mobile/next-practice'
-import { MOBILE_RUBRICS } from '@/lib/study/mobile/rubrics'
+
+import type { StudySectionContent } from '@/lib/study/types'
 
 const SECTION = 'mobile' as const
 
-export default function MobileSection() {
+export default function MobileSection({
+  content,
+}: {
+  content: StudySectionContent
+}) {
+  const { units: UNITS, cards: CARDS, quiz: QUIZ, practice: PRACTICE, sourcesByKey: MOBILE_SOURCES, exercises: MOBILE_EXERCISES } = content
   return (
     <StudySection
       section={SECTION}
@@ -76,21 +74,28 @@ export default function MobileSection() {
         </>
       }
       todayPracticeNote="Work practice in unit order: judged simulation exercises for the M1–M9 code parts, rubric traces/designs/diagnoses for lifecycle, screens, storage, background work, performance, testing, release, and the platform decision."
-      nextPractice={(state) => nextMobilePractice(state)}
+      nextPractice={(state) => nextMobilePractice(state, { units: UNITS, exercises: MOBILE_EXERCISES, practice: PRACTICE })}
       practiceTab={{
         id: 'practice',
         label: 'Practice',
-        render: (ctx) => <Practice ctx={ctx} />,
+        render: (ctx) => <Practice ctx={ctx} content={content} />,
       }}
       extraTabs={[
-        { id: 'reference', label: 'Reference', render: () => <Reference /> },
+        { id: 'reference', label: 'Reference', render: () => <Reference content={content} /> },
       ]}
       footerNote="Exercises and rubrics are original problems traceable to the cited sources; scenario figures are hypothetical exercise assumptions. Store policies, privacy requirements, SDK minimum versions, and SwiftUI/Compose API specifics in the Reference appendix are dated Dec 25, 2026 and will stale."
     />
   )
 }
 
-function Practice({ ctx }: { ctx: SectionContext }) {
+function Practice({
+  ctx,
+  content,
+}: {
+  ctx: SectionContext
+  content: StudySectionContent
+}) {
+  const { units: UNITS, practice: PRACTICE, exercises: MOBILE_EXERCISES } = content
   return (
     <section className="study-section">
       <h2>
@@ -158,7 +163,14 @@ function Practice({ ctx }: { ctx: SectionContext }) {
 }
 
 /** Standalone practice page body (/mobile/practice/[itemId]): dispatches by kind. */
-export function MobileProblem({ itemId }: { itemId: string }) {
+export function MobileProblem({
+  itemId,
+  content,
+}: {
+  itemId: string
+  content: StudySectionContent
+}) {
+  const { exercises: MOBILE_EXERCISES, practice: PRACTICE } = content
   if (MOBILE_EXERCISES.some((e) => e.id === itemId)) {
     return (
       <CodeProblemPage
@@ -172,7 +184,7 @@ export function MobileProblem({ itemId }: { itemId: string }) {
   }
   return (
     <RubricProblemPage
-      rubrics={MOBILE_RUBRICS}
+      rubrics={content.rubrics}
       section={SECTION}
       prompts={PRACTICE}
       promptId={itemId}
@@ -215,7 +227,8 @@ function FieldInputs({
   )
 }
 
-function Reference() {
+function Reference({ content }: { content: StudySectionContent }) {
+  const { units: UNITS, sourcesByKey: MOBILE_SOURCES } = content
   const image = useFields('mobile-image', [
     ['Image width (px)', '4000', { min: 0, exclusiveMin: true, integer: true }],
     ['Image height (px)', '3000', { min: 0, exclusiveMin: true, integer: true }],

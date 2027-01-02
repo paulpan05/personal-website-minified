@@ -9,6 +9,17 @@
  * re-exported here so existing imports keep working.
  */
 
+import type {
+  LibraryLanguage,
+  LibraryReferenceTable,
+} from '@/lib/study/library'
+import type {
+  GpuPlatform,
+  GpuPlatformReferenceTable,
+} from '@/lib/study/gpu/platforms'
+
+import type { StudySection } from '@/lib/study/sections'
+
 export {
   ASSESSMENT_SECTIONS,
   isAssessmentSection,
@@ -390,6 +401,14 @@ export type ExerciseServer = DsaExerciseServer
  * the SSR chunk of the single Worker bundle on top of the server
  * copy (Dec 31, 2026 bundle-size fix).
  */
+/** Leadership Reference tab entry: one framework checklist per unit. */
+export interface LeadershipReferenceEntry {
+  /** The unit's core framework in one line. */
+  framework: string
+  /** Checklist a practitioner can run against real work. */
+  checks: string[]
+}
+
 export interface SectionContentProps {
   units: StudyUnit[]
   cards: Flashcard[]
@@ -397,4 +416,42 @@ export interface SectionContentProps {
   practice: PracticePrompt[]
   rubrics: PromptRubric[]
   sources: SourceLink[]
+}
+
+/**
+ * Externalized section payload (public/study-content/<section>.json,
+ * generated from content/ authoring; loaded server-side by
+ * src/lib/study/content-data.ts and passed as props — client
+ * components must never import the corpus). Hidden judge
+ * exercises and rubric scoring are not part of this payload:
+ * they stay server-only in the Worker.
+ */
+export interface StudySectionContent extends SectionContentProps {
+  sectionId: StudySection
+  exercises: ExercisePublic[]
+  sourcesByKey: Record<string, SourceLink>
+  checklist: ChecklistItem[]
+  reference: Record<string, LeadershipReferenceEntry>
+}
+
+/** Language Library externalized payload (library.json). */
+export interface LibraryContent {
+  sectionId: 'library'
+  tables: Record<
+    string,
+    Partial<Record<LibraryLanguage, LibraryReferenceTable>>
+  >
+  cards: Flashcard[]
+  quiz: QuizQuestion[]
+}
+
+/** GPU Platforms externalized payload (gpu-platforms.json). */
+export interface GpuPlatformsContent {
+  sectionId: 'gpu-platforms'
+  tables: Record<
+    string,
+    Partial<Record<GpuPlatform, GpuPlatformReferenceTable>>
+  >
+  cards: Flashcard[]
+  quiz: QuizQuestion[]
 }

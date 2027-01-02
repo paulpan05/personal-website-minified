@@ -9,7 +9,7 @@ the 17-section plan; later waves add content files only.
 
 ## Content
 
-- Typed JSON in `src/lib/math/content/` (one file per
+- Typed JSON in `public/math-content/` (one file per
   section-half), merged by `src/lib/math/registry.ts`. Counts,
   plans (Normal/Accelerated), and global paths (Spine,
   Engineer/ML, Pure, Applied) derive from the registry — never

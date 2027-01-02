@@ -119,7 +119,13 @@ Workers via OpenNext. Canonical origin:
   (`<section>-rubric`/`-code`), and attempt scoping derive from it;
   adding a section = registry entry + content + wiring records
   (`hub-sections`, `rubric-registry`, `exercise-registry`) + route
-  page, no platform-logic edits. Rubric prompts define their own
+  page, no platform-logic edits. Curriculum authoring lives under
+  `content/study/` + `content/dsa/` (never imported by runtime);
+  `npm run study:content` emits `public/study-content/*.json` +
+  pin/hub metadata (`src/lib/study/content-meta.ts`), pages load
+  per-section server-side via `src/lib/study/content-data.ts`
+  (static-assets binding, raw corpus 404ed). Hidden judge
+  exercises + rubric scoring stay server-only in the Worker. Rubric prompts define their own
   answer sections (SD keeps its default seven). Mixed code+rubric
   sections (GPU Systems concepts, `/gpu`) compose shared
   `CodePractice.tsx` / `RubricPractice.tsx` lists parameterized by
@@ -134,7 +140,7 @@ Workers via OpenNext. Canonical origin:
   platform API only, no slashes (owner standard Dec 24, 2026);
   language/IR/runtime/ML library named inside units only; not a registry section
   (`GPU_PLATFORMS_DEF`), assessment progress section `gpu-platforms`,
-  reference tables in `src/lib/study/gpu/platform-*.ts`, lectures
+  reference tables in `content/study/gpu/platform-*.ts`, lectures
   under R2 `gpu-platforms/<family>/<platform>/` via
   `/api/gpu-platform/[family]/[platform]/[file]`.
 - DSA Visualize tab (`extraTabs` seam in `DsaSection`, deep link
@@ -219,12 +225,12 @@ Workers via OpenNext. Canonical origin:
   Progress reuses section-keyed state under internal key
   `big-ideas` (assessment section only — never in Study nav/hub/
   registry); `/api/state` is surface-scoped (etch hosts serve only
-  `big-ideas`, study hosts 404 it). Lessons are typed data in
-  `src/lib/big-ideas/` with per-card citations and coverage-derived
+  `big-ideas`, study hosts 404 it). Lessons ship as static assets in
+  `public/etch-content/` (metadata in `src/lib/big-ideas/`) with per-card citations and coverage-derived
   quiz items; diagram figures computed in code, never hand-typed.
-  Tracks are registry-driven (`src/lib/big-ideas/tracks.ts`):
-  adding a track (Philosophy added Dec 25, 2026; then Psychology/History/
-  Science) is pure content — registry entry + lessons + sources;
+  Tracks are registry-driven (`src/lib/big-ideas/tracks.ts`
+  metadata + pin): adding a track is pure content — track JSON
+  in `public/etch-content/` + `scripts/generate-etch-meta.mjs` + sources;
   home, track index, routes, citation groups, clipping gate, and
   quiz pool derive. Lesson ids unique across tracks (progress
   keys). The `[topic]` segment dispatches by host: Etch track
@@ -246,8 +252,10 @@ Workers via OpenNext. Canonical origin:
   an auth serving host (`/sign-in`/`/account`/`/api/auth` 404
   there, no account chrome link), so no Google Cloud project.
   `/privacy` serves a Writing-specific page there (previews:
-  `/writing/privacy`); shared auth is untouched. Content is typed data in
-  `src/lib/writing/series.ts`, counts derived. Writing boundary:
+  `/writing/privacy`); shared auth is untouched. Prose ships as a static asset in
+  `public/writing-content/series.json` (metadata + pin in
+  `src/lib/writing/`, loaded server-side, never imported),
+  counts derived. Writing boundary:
   Dec 19, 2026 rule was owner-written only (agent =
   editor/researcher; Phase 0 draft-marked outline packets); on
   Dec 30, 2026 the owner superseded it for this series ("write
@@ -276,8 +284,8 @@ Workers via OpenNext. Canonical origin:
   registry); `/api/state` is surface-scoped. Human-first rebuild
   Dec 28, 2026 (owner: "rebuild everything" after readability
   audit): every unit has a plain-English entry layer
-  (`src/lib/apologetics/entry/`, gate in `readability.ts` +
-  `glossary.ts`: word/sentence budgets, no undefined jargon, no
+  (entry map in `public/apologetics-content/track-*.json`, gate in
+  `readability.ts` + glossary asset: word/sentence budgets, no undefined jargon, no
   process narration, no verdict stamps) over the cited study
   layer; conclusions land as plain prose, AI
   weight-stamped verdicts retired and removed from data
@@ -291,13 +299,14 @@ Workers via OpenNext. Canonical origin:
   is start-here + conversation path. Generate-all-new Dec 28, 2026: all 70 units
   regenerated blind from scratch (steering-audited), six-section
   study layer incl. traditions, study readability gate. Argument-shaped units are typed data in
-  `src/lib/apologetics/` with per-item citations (Scripture BSB by
+  `public/apologetics-content/` (static assets, metadata pin in
+  `src/lib/apologetics/meta.ts`) with per-item citations (Scripture BSB by
   book/chapter/verse, primary texts and academic books by chapter;
   trade/popular kinds labeled, popular never sole support) and
   coverage-derived assessment. BSB citations expand inline to the
   verbatim public-domain text (cited verses only, generated
-  `src/lib/apologetics/bsb-verses.ts` via `npm run bsb`,
-  lazy-loaded chunk; `npm run citations` gates locator coverage —
+  `public/apologetics-content/bsb.json` via `npm run bsb`, static
+  asset with server-passed cited subsets; `npm run citations` gates locator coverage —
   rerun the generator after adding a Scripture citation). Shared
   auth serves on apologetics hosts; Google SSO uses its own Google
   Cloud project per surface (`APOLOGETICS_GOOGLE_*` — client ID
@@ -488,7 +497,7 @@ Workers via OpenNext. Canonical origin:
   hosts 404 those paths, math hosts 404 other apps' paths.
   Public signed-out, noindex, sign-in only for progress
   (assessment key `math`, surface-scoped `/api/state`). Content
-  is JSON in `src/lib/math/content/` merged by
+  is JSON in `public/math-content/` merged by
   `src/lib/math/registry.ts` (counts/plans/paths derived);
   `$...$`/`$$...$$` TeX renders server-side via KaTeX strict
   htmlAndMathml (unsupported command = gate failure, never raw
@@ -536,7 +545,13 @@ Workers via OpenNext. Canonical origin:
   plan Dec 31, 2026), NOT a Study section: progress under
   assessment key `literature`, absent from Study nav/hub; joins
   Sites Hub listing domain-paired, not main nav. Content typed
-  JSON per section in `src/lib/literature/content/` with per-item
+  JSON per section in `public/literature-content/` (static
+  assets loaded server-side via ASSETS through
+  `src/lib/content-store.ts` — never imported, bundle limit;
+  metadata + pin generated into `src/lib/literature/meta.ts` by
+  `scripts/generate-literature-content.mjs`; raw
+  `/literature-content/*` 404s; gates
+  `scripts/literature-gates.mjs`) with per-item
   citations into each module's source list, excerpt rights budget
   (PD/open ≤180 words, in-copyright ≤60, translator named),
   interpretations attributed, no claim-status labels/verdict
@@ -557,10 +572,15 @@ Workers via OpenNext. Canonical origin:
   for progress. 184 units / 13 sections, Normal + Accelerated
   plans, four paths; entry + cited study layers, visuals,
   cards/quiz/rubric practice, short+deep lecture beats. Content
-  packs import via `scripts/import-art-content.mjs` into generated
-  typed data (`src/lib/art/`: metadata index split from per-section
-  full units, deduped sources, rubrics); counts derived from the
-  index, never hardcoded. Progress reuses section-keyed state
+  packs import via `scripts/import-art-content.mjs` into a
+  metadata index + content pin (`src/lib/art/index-data.ts`) and
+  externalized payloads in `public/art-content/` (per-section
+  units, sources, rubrics, image records) loaded server-side via
+  the ASSETS binding through `src/lib/content-store.ts` — never
+  imported, bundle limit; raw `/art-content/*` 404s
+  (run_worker_first + middleware + route). Gates:
+  `scripts/art-gates.mjs`. Counts derived from the index, never
+  hardcoded. Progress reuses section-keyed state
   under key `art` (assessment section only — never in Study
   nav/hub/registry); `/api/state` is surface-scoped. Google SSO
   per-surface (`ART_GOOGLE_*`, own Google project, inert until
@@ -571,7 +591,7 @@ Workers via OpenNext. Canonical origin:
   needs a recorded resolution, describe-and-link hosts nothing),
   derivatives in private R2 `art/images/<id>/` via
   `/api/art-image` (WebP thumb/zoom, JPEG display; 118 records
-  in generated `image-records.ts`, uploaded+verified before
+  in `public/art-content/image-records.json`, uploaded+verified before
   landing), graceful fallback on missing objects; no hotlinks,
   no stand-in imagery for in-copyright works. Lectures: manifest
   (generated `lecture-manifest.ts`; all 184 units short+deep,
@@ -601,9 +621,13 @@ Workers via OpenNext. Canonical origin:
   signed-out, noindex, sign-in only for progress. Progress reuses
   section-keyed state under key `earth-astronomy` (assessment section
   only — never in Study nav/hub/registry); `/api/state` is
-  surface-scoped. Content is typed JSON in
-  `src/lib/earth-astronomy/units/` + `sources.json` (generated index
-  via `scripts/gen-earth-astronomy-index.mjs`; sections/plans/counts/
+  surface-scoped. Content is typed JSON grouped by section in
+  `public/earth-astronomy-content/` + `sources.json` (static
+  assets loaded server-side via ASSETS through
+  `src/lib/content-store.ts` — never imported, bundle limit;
+  metadata + pin generated into `src/lib/earth-astronomy/meta.ts`
+  via `scripts/generate-earth-astronomy-content.mjs`; raw
+  `/earth-astronomy-content/*` 404s; sections/plans/counts/
   hours derived, canonical `sectionId`/`sectionTitle` and
   prerequisite-closed accelerated plan gate-enforced by
   `scripts/earth-astronomy-gates.mjs`; diagram `spec` is internal
@@ -634,10 +658,11 @@ Workers via OpenNext. Canonical origin:
   `econ-money-banking`, `econ-personal-finance`), absent from
   Study nav/hub; `/api/state` surface-scoped. Registry
   `src/lib/economics/sections.ts` is metadata-only; content is
-  per-section modules generated by
+  per-section static assets in
+  `public/economics-content/` generated by
   `scripts/convert-economics-content.mjs` from staging JSON
-  (re-run + commit after content edits), dynamic-imported per
-  section route only; hub counts from the generated manifest.
+  (re-run + commit after content edits), loaded server-side
+  per section route only, never imported; hub counts from the generated manifest.
   Server rubric scoring reads the scoring-only projection
   (`src/lib/study/rubric-scoring.ts`, regenerate via
   `scripts/generate-rubric-scoring.mjs` after rubric changes) —

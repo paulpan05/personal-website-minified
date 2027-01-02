@@ -29,7 +29,20 @@
     "physics:gates": "node scripts/physics-gates.mjs",
     "earth-astronomy:gates": "node scripts/earth-astronomy-gates.mjs --self-test",
     "faithtech:content": "node scripts/generate-faithtech-content.mjs",
-    "art:gates": "python3 scripts/art-label-agreement-gate.py --self-test && python3 scripts/art-label-agreement-gate.py && node scripts/art-production-wording-gate.mjs --self-test && node scripts/art-production-wording-gate.mjs && node scripts/art-diagram-gate.mjs --self-test"
+    "art:gates": "node scripts/art-gates.mjs && python3 scripts/art-label-agreement-gate.py --self-test && python3 scripts/art-label-agreement-gate.py && node scripts/art-production-wording-gate.mjs --self-test && node scripts/art-production-wording-gate.mjs && node scripts/art-diagram-gate.mjs --self-test",
+    "literature:gates": "node scripts/literature-gates.mjs",
+    "literature:content": "node scripts/generate-literature-content.mjs",
+    "earth-astronomy:content": "node scripts/generate-earth-astronomy-content.mjs",
+    "math:gates": "node scripts/math-gates.mjs",
+    "math:meta": "node scripts/generate-math-meta.mjs",
+    "economics:gates": "node scripts/economics-gates.mjs",
+    "etch:gates": "node scripts/etch-gates.mjs",
+    "etch:meta": "node scripts/generate-etch-meta.mjs",
+    "writing:gates": "node scripts/writing-gates.mjs",
+    "writing:meta": "node scripts/generate-writing-meta.mjs",
+    "apologetics:gates": "node scripts/apologetics-gates.mjs",
+    "apologetics:meta": "node scripts/generate-apologetics-meta.mjs",
+    "study:content": "node scripts/generate-study-content.mjs"
   },
   "dependencies": {
     "@amap/amap-jsapi-loader": "^1.0.1",

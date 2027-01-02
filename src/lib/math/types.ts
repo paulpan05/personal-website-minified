@@ -1,6 +1,6 @@
 /**
  * Math surface content schema. Content lives as JSON in
- * src/lib/math/content/ (one file per section-half, merged by
+ * public/math-content/ (one file per section-half, merged by
  * registry.ts); these types are the contract the renderer and the
  * gates in gates.ts enforce. Text fields may contain $...$ inline
  * and $$...$$ display TeX, rendered server-side with KaTeX

@@ -1,17 +1,31 @@
 import type { PromptRubric } from '@/lib/study/types'
-import { TRACK_UNITS } from '@/lib/apologetics/units/index'
-import { APOLOGETICS_ENTRY } from '@/lib/apologetics/entry/index'
+import { loadContentObject, loadContentSection } from '../content-store'
+import {
+  APOLOGETICS_CONTENT_PIN,
+  APOLOGETICS_UNIT_META,
+  type ApologeticsUnitMeta,
+} from './meta'
 import type {
   ApologeticsTrack,
   ApologeticsUnit,
+  UnitEntry,
 } from '@/lib/apologetics/types'
+
+export { APOLOGETICS_CONTENT_PIN, APOLOGETICS_UNIT_META }
+export type { ApologeticsUnitMeta }
 
 /**
  * Apologetics curriculum data. Tracks A-J, all units generated
  * new from scratch (Dec 28, 2026): plain entry layer plus
  * six-section study layer, tradition-neutral, objections at
  * full strength, no verdict stamps. Counts in the UI are
- * derived from this registry. Scripture is cited BSB by
+ * derived from the metadata registry (meta.ts). Full units
+ * ship as static assets in public/apologetics-content/
+ * (track-<x>.json + glossary/bsb/lecture-manifest objects),
+ * loaded server-side through the ASSETS binding (see
+ * src/lib/content-store.ts), never imported — importing the
+ * corpus bundles it into the Worker script and broke the
+ * 65,536 KiB upload limit. Scripture is cited BSB by
  * book/chapter/verse and paraphrased.
  */
 
@@ -371,8 +385,11 @@ function entryQuizFor(unit: ApologeticsUnit, entry: NonNullable<ApologeticsUnit[
   }
 }
 
-function withEntry(unit: ApologeticsUnit): ApologeticsUnit {
-  const entry = APOLOGETICS_ENTRY[unit.id]
+/** Attach the entry layer (derived entry card/quiz/coverage). */
+export function assembleApologeticsUnit(
+  unit: ApologeticsUnit,
+  entry: UnitEntry | undefined,
+): ApologeticsUnit {
   if (!entry) return unit
   const sayClaimIds = [
     ...new Set(
@@ -423,21 +440,72 @@ function withEntry(unit: ApologeticsUnit): ApologeticsUnit {
   }
 }
 
-export const APOLOGETICS_UNITS: ApologeticsUnit[] = TRACK_UNITS.map(withEntry)
-export const APOLOGETICS_CARDS = APOLOGETICS_UNITS.flatMap((unit) => unit.cards)
-export const APOLOGETICS_QUIZ = APOLOGETICS_UNITS.flatMap((unit) => unit.quiz)
-export const APOLOGETICS_PROMPTS = APOLOGETICS_UNITS.flatMap((unit) => unit.prompts)
-export const APOLOGETICS_RUBRICS: PromptRubric[] = APOLOGETICS_UNITS.flatMap((unit) => unit.rubrics)
-export const APOLOGETICS_COVERAGE = APOLOGETICS_UNITS.flatMap((unit) => unit.coverage)
-
-export function apologeticsUnit(unitId: string): ApologeticsUnit | undefined {
-  return APOLOGETICS_UNITS.find((unit) => unit.id === unitId)
+interface ApologeticsTrackFile {
+  track: string
+  units: ApologeticsUnit[]
+  entry: Record<string, UnitEntry>
 }
 
-export function apologeticsPrompt(promptId: string) {
-  for (const unit of APOLOGETICS_UNITS) {
+/** One track's assembled units (entry layer attached). */
+export async function loadApologeticsTrack(
+  trackId: string,
+): Promise<ApologeticsUnit[]> {
+  const key = `track-${trackId.toLowerCase()}`
+  if (!APOLOGETICS_CONTENT_PIN.sections[key]) return []
+  const data = await loadContentSection<ApologeticsTrackFile>(
+    APOLOGETICS_CONTENT_PIN,
+    key,
+  )
+  return data.units.map((unit) => assembleApologeticsUnit(unit, data.entry[unit.id]))
+}
+
+/** Every assembled unit in curriculum order. Server-only. */
+export async function loadApologeticsUnits(): Promise<ApologeticsUnit[]> {
+  const perTrack = await Promise.all(
+    APOLOGETICS_TRACKS.map((track) => loadApologeticsTrack(track.id)),
+  )
+  return perTrack.flat()
+}
+
+export function apologeticsUnitMeta(
+  unitId: string,
+): ApologeticsUnitMeta | undefined {
+  return APOLOGETICS_UNIT_META.find((u) => u.id === unitId)
+}
+
+/** One assembled unit by id (loads only its track). */
+export async function loadApologeticsUnit(
+  unitId: string,
+): Promise<ApologeticsUnit | undefined> {
+  const meta = apologeticsUnitMeta(unitId)
+  if (!meta) return undefined
+  const units = await loadApologeticsTrack(meta.trackId)
+  return units.find((u) => u.id === unitId)
+}
+
+export async function loadApologeticsPrompt(promptId: string) {
+  for (const unit of await loadApologeticsUnits()) {
     const prompt = unit.prompts.find((candidate) => candidate.id === promptId)
     if (prompt) return { unit, prompt }
   }
   return undefined
+}
+
+/** Rubrics for the scoring-projection generator (server-only). */
+export async function loadApologeticsRubrics(): Promise<PromptRubric[]> {
+  return (await loadApologeticsUnits()).flatMap((unit) => unit.rubrics)
+}
+
+export interface ApologeticsBsbData {
+  meta: { attribution: string; termsUrl: string; sourceSha256: string }
+  verses: Record<string, string | null>
+  locators: Record<string, string[]>
+}
+
+/** Cited BSB verses object (server-only; pages pass subsets). */
+export async function loadApologeticsBsb(): Promise<ApologeticsBsbData> {
+  return loadContentObject<ApologeticsBsbData>(
+    APOLOGETICS_CONTENT_PIN,
+    'bsb.json',
+  )
 }

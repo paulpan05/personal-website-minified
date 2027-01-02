@@ -84,13 +84,30 @@ export interface LitModule {
 }
 export interface LitSectionContent {
   section: number
+  slug: string
   modules: LitModule[]
 }
 
+/** Metadata-index row (generated meta.ts): hub/section/nav data,
+ * no body text. Full modules load server-side per section from
+ * public/literature-content/ (static assets, never imported). */
+export interface LitModuleMeta {
+  code: string
+  slug: string
+  title: string
+  question: string
+  hours: number
+  accelerated: boolean
+  sectionSlug: string
+  prereqs: string[]
+  cardCount: number
+  quizCount: number
+}
+
 /** Summary projection passed from server pages to client components.
- * Client components must not import literature/content: that
- * duplicated all module content into the SSR chunk of the single
- * Worker bundle (Dec 31, 2026 bundle-size fix). */
+ * Client components must not import literature/content: full
+ * modules are externalized static assets loaded server-side
+ * (Worker bundle limit). */
 export interface LitModuleSummary {
   code: string
   slug: string

@@ -1,55 +1,39 @@
-import { findMathSection } from './registry'
+import { loadContentObject } from '../content-store'
+import { MATH_CONTENT_PIN, findMathSection } from './registry'
 import type { MathSection, MathSectionFile, MathUnit } from './types'
 
 /**
  * Full Math unit content, loaded server-side one section at a
- * time (two content halves per section). Dynamic imports keep
- * each section's data in its own chunk and out of hub/section/
- * client bundles (bundle dedupe). Never import from a client
- * component.
+ * time (two content halves per section) from
+ * `public/math-content/` through the Workers static-assets
+ * binding (see src/lib/content-store.ts), NOT imported:
+ * importing the corpus — statically or via dynamic per-section
+ * imports — bundles it into the Worker script and broke the
+ * 65,536 KiB upload limit. Metadata stays synchronous in
+ * registry.ts; the content pin there is generated with the
+ * section files. `run_worker_first` in wrangler.jsonc plus the
+ * scoped middleware in src/middleware.ts (and the
+ * /math-content/[...path] route) keep the raw corpus from being
+ * served publicly; the ASSETS binding fetch still reaches the
+ * files. A pinned half that fails to load throws
+ * ContentUnavailableError — never render an empty unit. Never
+ * import this from a client component.
  */
-const SECTION_FILES: Record<
-  string,
-  [() => Promise<MathSectionFile>, () => Promise<MathSectionFile>]
-> = {
-  foundations: [
-    async () => (await import('./content/foundations-a.json')).default as unknown as MathSectionFile,
-    async () => (await import('./content/foundations-b.json')).default as unknown as MathSectionFile,
-  ],
-  'algebra-functions': [
-    async () => (await import('./content/algebra-functions-a.json')).default as unknown as MathSectionFile,
-    async () => (await import('./content/algebra-functions-b.json')).default as unknown as MathSectionFile,
-  ],
-  'calculus-1': [
-    async () => (await import('./content/calculus-1-a.json')).default as unknown as MathSectionFile,
-    async () => (await import('./content/calculus-1-b.json')).default as unknown as MathSectionFile,
-  ],
-  'calculus-2': [
-    async () => (await import('./content/calculus-2-a.json')).default as unknown as MathSectionFile,
-    async () => (await import('./content/calculus-2-b.json')).default as unknown as MathSectionFile,
-  ],
-  'linear-algebra': [
-    async () => (await import('./content/linear-algebra-a.json')).default as unknown as MathSectionFile,
-    async () => (await import('./content/linear-algebra-b.json')).default as unknown as MathSectionFile,
-  ],
-  discrete: [
-    async () => (await import('./content/discrete-a.json')).default as unknown as MathSectionFile,
-    async () => (await import('./content/discrete-b.json')).default as unknown as MathSectionFile,
-  ],
-  probability: [
-    async () => (await import('./content/probability-a.json')).default as unknown as MathSectionFile,
-    async () => (await import('./content/probability-b.json')).default as unknown as MathSectionFile,
-  ],
-}
-
 export async function loadMathUnit(
   sectionId: string,
   unitId: string,
 ): Promise<{ section: MathSection; unit: MathUnit; index: number } | undefined> {
-  const loaders = SECTION_FILES[sectionId]
   const summary = findMathSection(sectionId)
-  if (!loaders || !summary) return undefined
-  const files = await Promise.all(loaders.map((load) => load()))
+  if (!summary) return undefined
+  const halves = [`${sectionId}-a`, `${sectionId}-b`].filter(
+    (key) => MATH_CONTENT_PIN.sections[key],
+  )
+  if (halves.length === 0) return undefined
+  const files = await Promise.all(
+    halves.map((key) =>
+      loadContentObject<MathSectionFile>(MATH_CONTENT_PIN, `${key}.json`),
+    ),
+  )
   const units = files.flatMap((f) => f.units)
   const index = units.findIndex((u) => u.id === unitId)
   if (index < 0) return undefined

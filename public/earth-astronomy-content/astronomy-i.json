@@ -1,0 +1,4796 @@
+{
+ "sectionId": "astronomy-i",
+ "units": [
+  {
+   "id": "AS89",
+   "slug": "gravitational-waves-chirp-detectors",
+   "title": "Gravitational waves I: chirp, waveforms, detectors",
+   "half": "astronomy",
+   "sectionId": "astronomy-i",
+   "sectionTitle": "Multi-messenger & data",
+   "prereqs": [
+    "AS53",
+    "AS55"
+   ],
+   "accelerated": true,
+   "hours": 4.0,
+   "question": "How does a merging binary's gravitational-wave chirp encode its masses and distance, and how do interferometers detect strains near 10⁻²¹?",
+   "summary": "Inspiralling binaries radiate gravitational waves whose frequency and amplitude rise together. The chirp rate measures a mass combination, the amplitude measures distance, and kilometre-scale interferometers read the strain against a carefully budgeted noise floor.",
+   "entry": {
+    "invitation": "Two black holes spiralling together stretch and squeeze space itself, by a strain of about 10^-21 at Earth. For an optimally aligned plus-polarised wave that is a differential displacement between the two 4 km arms of about 1/400 of a proton diameter — each arm changes by about half that — yet it is now routine astronomy.",
+    "whyItMatters": "Gravitational waves carry information no telescope can: the masses and spins of merging compact objects from the waveform's phase evolution, and their distance principally from its amplitude once source parameters, orientation, and detector response are accounted for. They opened a new observational window in 2015.",
+    "shortAnswer": "A binary loses orbital energy to gravitational radiation, so its orbit shrinks and both the wave frequency and amplitude climb: the chirp. During the long inspiral, general relativity predicts the frequency evolution depends chiefly on one mass combination, the chirp mass, which can therefore be measured to percent level or better from the phase alone. The wave amplitude then gives the luminosity distance directly, with no calibration ladder, though it is entangled with the binary's orientation. Detectors are laser interferometers with arms kilometres long; a passing wave changes the arm-length difference, shifting the interference pattern. Sensitivity is a noise budget: seismic motion at low frequencies, thermal noise in mirrors and suspensions in the middle, and photon shot noise at high frequencies shape a bucket of best sensitivity near a hundred hertz. Matched filtering correlates the data stream with predicted waveforms from banks of templates, pulling signals with strain near ten to the minus twenty-first out of noise. The first detection, GW150914 in 2015, was a merger of black holes of about 36 and 29 solar masses (total near 65 solar masses, source-frame chirp mass near 28) seen in both LIGO detectors.",
+    "canSay": [
+     "Chirp rate measures detector-frame chirp mass (1+z)ℳ; amplitude measures luminosity distance.",
+     "Strains near 10⁻²¹ are detected by matched filtering against template banks.",
+     "Detector sensitivity is a frequency-dependent noise budget with a bucket near 100 Hz."
+    ],
+    "shouldNotClaim": [
+     "Do not claim distance and inclination are separately measured from one detector.",
+     "Do not treat template-based detection as assumption-free.",
+     "Do not quote strain without noting it is dimensionless and tiny."
+    ],
+    "whereThisLands": "The waveform is the measurement: phase gives masses, amplitude gives distance, and the network gives sky position, each with degeneracies the next unit exploits."
+   },
+   "claims": [
+    {
+     "id": "C01",
+     "claim": "Gravitational-wave strain h is a dimensionless fractional length change; detected signals peak near 10⁻²¹."
+    },
+    {
+     "id": "C02",
+     "claim": "Binary inspiral chirps upward in frequency and amplitude as orbital energy is radiated away."
+    },
+    {
+     "id": "C03",
+     "claim": "Frequency evolution during inspiral depends chiefly on chirp mass, measurable to percent level or better from phase, sub-percent for long neutron-star inspirals."
+    },
+    {
+     "id": "C04",
+     "claim": "Wave amplitude scales inversely with luminosity distance, making binaries standard sirens up to orientation degeneracy."
+    },
+    {
+     "id": "C05",
+     "claim": "Waveforms divide into inspiral, merger, and ringdown phases modelled by post-Newtonian theory, numerical relativity, and perturbation theory."
+    },
+    {
+     "id": "C06",
+     "claim": "Laser interferometers measure differential arm length; kilometre arms convert strain 10⁻²¹ into displacements near 10⁻¹⁸ m."
+    },
+    {
+     "id": "C07",
+     "claim": "Detector noise is frequency-dependent: seismic at low frequency, thermal in the middle, shot noise at high frequency."
+    },
+    {
+     "id": "C08",
+     "claim": "Matched filtering against template banks extracts signals below the instantaneous noise level."
+    },
+    {
+     "id": "C09",
+     "claim": "Arrival-time differences across a detector network localise sources to tens to hundreds of square degrees for typical events."
+    },
+    {
+     "id": "C10",
+     "claim": "GW150914 (2015) was the first direct detection, a binary black-hole merger of roughly 36 and 29 solar masses."
+    }
+   ],
+   "sections": [
+    {
+     "id": "mechanism",
+     "title": "Why binaries chirp",
+     "bullets": [
+      {
+       "text": "Accelerating masses with a changing quadrupole moment radiate gravitational waves; a circular binary emits chiefly at twice its orbital frequency. The radiated power grows steeply as the orbit shrinks, so inspiral accelerates: frequency and amplitude sweep upward together in the chirp that ends at merger, a direct consequence of energy and angular momentum loss.",
+       "claimIds": [
+        "C02"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "longair-high-energy-3e",
+         "locator": "ch. on gravitational radiation"
+        }
+       ]
+      },
+      {
+       "text": "At leading order the frequency derivative depends on frequency to the eleven-thirds power times chirp mass to the five-thirds, where chirp mass combines the component masses as their product to the three-fifths over total mass to the one-fifth. Measuring frequency and its rate of change therefore yields the detector-frame chirp mass, (1+z) times the source-frame chirp mass, without knowing distance; recovering source-frame masses requires redshift information or assumptions, since cosmic expansion stretches the observed waveform exactly as a heavier source would.",
+       "claimIds": [
+        "C03"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "maggiore-gw-vol1",
+         "locator": "Maggiore, Gravitational Waves Vol. 1: gravitational-wave generation and propagation"
+        }
+       ]
+      },
+      {
+       "text": "Amplitude scales as chirp mass to the five-thirds times frequency to the two-thirds, divided by luminosity distance, with factors for orientation and polarisation. Once chirp mass is fixed by phase, amplitude becomes a distance measurement, which is why compact binaries are called standard sirens rather than standard candles.",
+       "claimIds": [
+        "C04"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "abbott-gw170817-siren-2017",
+         "locator": "Nature 551, 85–88 (2017): GW170817 standard-siren Hubble constant"
+        }
+       ]
+      },
+      {
+       "text": "The waveform has three regimes: inspiral described by post-Newtonian expansions in velocity over c, merger requiring full numerical relativity simulations, and ringdown as the remnant black hole's damped quasinormal modes. Stitching these into template families, calibrated against simulations, is what makes precision parameter estimation possible at all.",
+       "claimIds": [
+        "C05"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "longair-high-energy-3e",
+         "locator": "ch. on binary mergers"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "evidence",
+     "title": "Detectors and the first signal",
+     "bullets": [
+      {
+       "text": "Ground-based detectors are Michelson interferometers with Fabry-Perot arm cavities that fold the light path hundreds of times, plus signal recycling to shape sensitivity. A wave stretches one arm while squeezing the other, producing a differential phase shift; common-mode disturbances such as laser frequency noise cancel to first order in the differential readout.",
+       "claimIds": [
+        "C06"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "advanced-ligo-2015",
+         "locator": "Class. Quantum Grav. 32, 074001 (2015): Advanced LIGO instrument and sensitivity"
+        }
+       ]
+      },
+      {
+       "text": "Sensitivity is a noise budget plotted as strain spectral density: seismic and gravity-gradient noise wall off frequencies below about ten hertz, suspension and mirror thermal noise dominate the tens of hertz, and photon shot noise rises at high frequency. The resulting bucket near one hundred hertz decides which masses are visible.",
+       "claimIds": [
+        "C07"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "maggiore-gw-vol1",
+         "locator": "Maggiore, Gravitational Waves Vol. 1: interferometric detectors and noise"
+        }
+       ]
+      },
+      {
+       "text": "Matched filtering correlates months of data against banks of hundreds of thousands of templates spanning masses and spins, weighting each frequency by the inverse noise spectrum. A signal invisible sample-by-sample accumulates signal-to-noise over many cycles, which is why long inspirals of light systems are detectable at all.",
+       "claimIds": [
+        "C08"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "abbott-gw150914-2016",
+         "locator": "Phys. Rev. Lett. 116, 061102 (2016): GW150914 discovery, 36+29 solar-mass merger"
+        }
+       ]
+      },
+      {
+       "text": "On 14 September 2015 both LIGO detectors recorded GW150914, a chirp whose inspiral sweeps from about 35 hertz up to about 150 hertz near peak amplitude in a fifth of a second (the full signal, including merger and ringdown, extends to roughly 250 hertz), consistent with black holes near 36 and 29 solar masses merging about 400 megaparsecs away. The waveform matched numerical-relativity predictions, opening gravitational-wave astronomy with a single unambiguous event.",
+       "claimIds": [
+        "C10"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "abbott-gw150914-2016",
+         "locator": "Phys. Rev. Lett. 116, 061102 (2016): GW150914 discovery, 36+29 solar-mass merger"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "quantitative",
+     "title": "Reading masses and distances",
+     "bullets": [
+      {
+       "text": "Strain of 10^-21 with 4 km arms is, for an optimally aligned plus-polarised wave, a differential displacement between the arms near hL = 4×10^-18 m, about 1/400 of a proton diameter (about 1.7×10^-15 m); each individual arm changes by about half that, near 2×10^-18 m. Interferometers reach this by phase readout of a bright laser, seismic isolation stacks, and averaging over many optical cycles, not by measuring one atom's position.",
+       "claimIds": [
+        "C01"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "advanced-ligo-2015",
+         "locator": "Class. Quantum Grav. 32, 074001 (2015): Advanced LIGO instrument and sensitivity"
+        }
+       ]
+      },
+      {
+       "text": "For a chirp mass of 28 solar masses, the gravitational-wave frequency sweeps through 50 hertz increasing at roughly 250 hertz per second, so the signal spends only tens of milliseconds near that frequency. Heavier systems chirp faster and merge at lower frequency, which is why ground-based detectors favour stellar-mass black holes.",
+       "claimIds": [
+        "C03"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "maggiore-gw-vol1",
+         "locator": "Maggiore, Gravitational Waves Vol. 1: chirp-mass relation and waveform phase"
+        }
+       ]
+      },
+      {
+       "text": "Distance and inclination are degenerate because a face-on binary far away mimics an edge-on binary nearby in a single detector's amplitude. Networks measuring both polarisations, plus higher waveform modes and precession, partly break the degeneracy, but typical distance uncertainties remain tens of percent for individual events.",
+       "claimIds": [
+        "C04"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "abbott-gw170817-siren-2017",
+         "locator": "Nature 551, 85–88 (2017): GW170817 standard-siren Hubble constant"
+        }
+       ]
+      },
+      {
+       "text": "Light-travel time between the two LIGO sites is up to about 10 milliseconds, and actual inter-detector arrival delays range up to that maximum depending on sky direction; it is the sub-millisecond precision with which those delays are measured that localises sources to annuli on the sky. Three or more detectors intersect those annuli into patches of tens to hundreds of square degrees, the search area electromagnetic follow-up must tile.",
+       "claimIds": [
+        "C09"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "maggiore-gw-vol1",
+         "locator": "Maggiore, Gravitational Waves Vol. 1: interferometric detectors and noise"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "limits",
+     "title": "Degeneracies and blind spots",
+     "bullets": [
+      {
+       "text": "Template banks assume general relativity's waveform family; a signal with unmodelled physics, strong eccentricity, or exotic matter could be missed or biased by matched filtering. Unmodelled burst searches trade sensitivity for generality, and consistency tests compare inspiral and ringdown parameter estimates as a check on the assumed theory.",
+       "claimIds": [
+        "C08"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "longair-high-energy-3e",
+         "locator": "ch. on waveform modelling"
+        }
+       ]
+      },
+      {
+       "text": "Ground-based detectors are blind below about ten hertz, where seismic noise dominates, so for mergers of black holes above a few hundred solar masses the inspiral leaves the ground-based band; the merger and ringdown can still fall inside it and remain detectable, but the long inspiral that measures chirp mass precisely is lost. Space interferometers target millihertz frequencies for massive black-hole binaries, a complementary band rather than a replacement.",
+       "claimIds": [
+        "C07"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "advanced-ligo-2015",
+         "locator": "Class. Quantum Grav. 32, 074001 (2015): Advanced LIGO instrument and sensitivity"
+        }
+       ]
+      },
+      {
+       "text": "Spin measurements are entangled: the waveform constrains mainly one effective spin combination aligned with orbital angular momentum, while individual spins and tilt angles remain broad. Population conclusions about formation channels must propagate those degeneracies hierarchically rather than reading point estimates off single-event posteriors.",
+       "claimIds": [
+        "C03"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "maggiore-gw-vol2",
+         "locator": "Maggiore, Gravitational Waves Vol. 2, ch. 14: binary-merger modelling and populations"
+        }
+       ]
+      },
+      {
+       "text": "Calibration uncertainty in converting photodiode output to strain, at the few-percent level in amplitude, feeds directly into distance estimates. It is small beside orientation degeneracy for single events but matters when many sirens combine for cosmology, so calibration is tracked as part of the error budget.",
+       "claimIds": [
+        "C06"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "advanced-ligo-2015",
+         "locator": "Class. Quantum Grav. 32, 074001 (2015): Advanced LIGO instrument and sensitivity"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "diagrams": [
+    {
+     "id": "d1",
+     "title": "Chirp waveform and spectrogram",
+     "kind": "plot",
+     "spec": "Top: strain h (10^-21) vs time (s) -0.4 to 0.05, amplitude and frequency rising to merger then ringdown decay, computed from a schematic chirp formula with chirp mass 28 Msun; bottom: frequency (Hz, log scale declared) vs time track rising 30 to 150 Hz; label inspiral/merger/ringdown regions.",
+     "caption": "Frequency and amplitude climb together; the phase track encodes chirp mass. Schematic figure with illustrative values, not a measured dataset.",
+     "alt": "Schematic plot figure — Chirp waveform and spectrogram: Frequency and amplitude climb together; the phase track encodes chirp mass.",
+     "labels": {
+      "x": "Time from merger (seconds)",
+      "y": "Strain h (10⁻²¹) and frequency (Hz, log scale)",
+      "series": "Inspiral, merger and ringdown: amplitude and frequency climb together"
+     }
+    },
+    {
+     "id": "d2",
+     "title": "Detector noise budget",
+     "kind": "plot",
+     "spec": "x: frequency 5 to 5000 Hz, log scale declared; y: strain amplitude spectral density (1/sqrt(Hz)), log scale declared, 10^-24 to 10^-19; curves: seismic (steep low-f fall), thermal (mid bump), shot noise (rising high-f), total bucket minimum near 100 Hz at about 10^-23; schematic values labelled.",
+     "caption": "Sensitivity is a bucket: seismic, thermal, and shot noise each own a frequency band. Schematic figure with illustrative values, not a measured dataset.",
+     "alt": "Schematic plot figure — Detector noise budget: Sensitivity is a bucket: seismic, thermal, and shot noise each own a frequency band.",
+     "labels": {
+      "x": "Frequency (Hz, log scale)",
+      "y": "Strain amplitude spectral density (per √Hz, log scale)",
+      "series": "Seismic, thermal and shot noise forming the sensitivity bucket near 100 Hz"
+     }
+    }
+   ],
+   "code": {
+    "language": "python",
+    "title": "Chirp mass from frequency evolution",
+    "code": "import numpy as np\n\nG = 6.67430e-11      # SI\nc = 299792458.0      # m/s\nM_SUN = 1.98847e30   # kg\n\ndef chirp_mass_msun(f_hz, fdot_hz_per_s):\n    mc = (c**3/G) * (5*fdot_hz_per_s/(96*np.pi**(8/3)*f_hz**(11/3)))**(3/5)\n    return mc/M_SUN\n\nprint(f\"demo: f=50 Hz, fdot=254 Hz/s -> detector-frame chirp mass {chirp_mass_msun(50,254):.1f} Msun\")\nprint(f\"f=100 Hz, fdot=30 Hz/s -> chirp mass {chirp_mass_msun(100,30):.2f} Msun\")",
+    "explanation": "Inverting the leading-order chirp relation turns two waveform observables, frequency and its derivative, into the chirp mass, independent of distance."
+   },
+   "practice": {
+    "title": "Measure a chirp mass",
+    "prompt": "A signal passes through gravitational-wave frequency f = 60 Hz with frequency derivative fdot = 410 Hz/s. Using the leading-order chirp relation, compute the detector-frame chirp mass in solar masses. Constants: G = 6.67430e-11 SI, c = 299792458 m/s, solar mass 1.98847e30 kg.",
+    "checker": {
+     "type": "numeric",
+     "expected": 25.0,
+     "tolerance": 1.5,
+     "unit": "solar masses"
+    },
+    "rubric": [
+     "Uses fdot proportional to Mc^(5/3) f^(11/3) with the practice inputs, not the demonstration values",
+     "Inverts the relation correctly with constants",
+     "Obtains about 25 solar masses (detector-frame)",
+     "Notes distance is not needed for chirp mass, and source-frame mass needs the redshift"
+    ],
+    "solution": "Mc = (c^3/G) [5 fdot / (96 pi^(8/3) f^(11/3))]^(3/5). Substituting f=60 Hz, fdot=410 Hz/s gives a detector-frame chirp mass Mc ≈ 25 solar masses, typical of a heavy binary black hole; distance comes separately from amplitude, and the source-frame chirp mass is Mc/(1+z)."
+   },
+   "cards": [
+    {
+     "id": "k1",
+     "front": "What is strain h?",
+     "back": "Dimensionless fractional length change ΔL/L; detected peaks near 10⁻²¹.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "advanced-ligo-2015",
+       "locator": "Class. Quantum Grav. 32, 074001 (2015): Advanced LIGO instrument and sensitivity"
+      }
+     ]
+    },
+    {
+     "id": "k2",
+     "front": "Why does inspiral chirp upward?",
+     "back": "Radiated energy shrinks the orbit, raising frequency and amplitude together.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "longair-high-energy-3e",
+       "locator": "ch. on gravitational radiation"
+      }
+     ]
+    },
+    {
+     "id": "k3",
+     "front": "What does chirp rate measure?",
+     "back": "Detector-frame chirp mass (1+z)ℳ, from f and fdot, independent of distance; source-frame mass needs the redshift.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "maggiore-gw-vol1",
+       "locator": "Maggiore, Gravitational Waves Vol. 1: chirp-mass relation and waveform phase"
+      }
+     ]
+    },
+    {
+     "id": "k4",
+     "front": "Why are binaries standard sirens?",
+     "back": "Amplitude ∝ 1/distance once chirp mass is known from phase.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "abbott-gw170817-siren-2017",
+       "locator": "Nature 551, 85–88 (2017): GW170817 standard-siren Hubble constant"
+      }
+     ]
+    },
+    {
+     "id": "k5",
+     "front": "Three waveform regimes?",
+     "back": "Inspiral (post-Newtonian), merger (numerical relativity), ringdown (quasinormal modes).",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "longair-high-energy-3e",
+       "locator": "ch. on binary mergers"
+      }
+     ]
+    },
+    {
+     "id": "k6",
+     "front": "Differential displacement from h=10⁻²¹ with 4 km arms?",
+     "back": "Differential hL about 4×10⁻¹⁸ m between the arms, roughly 1/400 of a proton diameter; each arm moves about half that.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "advanced-ligo-2015",
+       "locator": "Class. Quantum Grav. 32, 074001 (2015): Advanced LIGO instrument and sensitivity"
+      }
+     ]
+    },
+    {
+     "id": "k7",
+     "front": "Noise bucket structure?",
+     "back": "Seismic low, thermal middle, shot noise high; best near 100 Hz.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "maggiore-gw-vol1",
+       "locator": "Maggiore, Gravitational Waves Vol. 1: interferometric detectors and noise"
+      }
+     ]
+    },
+    {
+     "id": "k8",
+     "front": "How does matched filtering help?",
+     "back": "Correlating with templates accumulates SNR over many cycles.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "abbott-gw150914-2016",
+       "locator": "Phys. Rev. Lett. 116, 061102 (2016): GW150914 discovery, 36+29 solar-mass merger"
+      }
+     ]
+    },
+    {
+     "id": "k9",
+     "front": "How are sources localised?",
+     "back": "Arrival-time differences across the network give sky annuli/patches.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "maggiore-gw-vol1",
+       "locator": "Maggiore, Gravitational Waves Vol. 1: interferometric detectors and noise"
+      }
+     ]
+    },
+    {
+     "id": "k10",
+     "front": "GW150914 basics?",
+     "back": "2015, ~36+29 solar-mass black holes, first direct detection.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "abbott-gw150914-2016",
+       "locator": "Phys. Rev. Lett. 116, 061102 (2016): GW150914 discovery, 36+29 solar-mass merger"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q1",
+     "question": "Detector-frame chirp mass is measured primarily from:",
+     "options": [
+      "amplitude and sky position alone",
+      "frequency and its rate of change",
+      "ringdown frequency after merger only",
+      "the detector noise spectrum shape"
+     ],
+     "answerIndex": 1,
+     "explanation": "The phase evolution fdot(f) fixes detector-frame chirp mass (1+z)ℳ.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "maggiore-gw-vol1",
+       "locator": "Maggiore, Gravitational Waves Vol. 1: chirp-mass relation and waveform phase"
+      }
+     ]
+    },
+    {
+     "id": "q2",
+     "question": "A face-on distant binary can mimic an edge-on nearer one because:",
+     "options": [
+      "amplitude mixes distance, orientation",
+      "strain is independent of polarisation",
+      "templates ignore inclination entirely",
+      "frequency mixes mass with redshift only"
+     ],
+     "answerIndex": 0,
+     "explanation": "Distance-inclination degeneracy limits single-event distances.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "abbott-gw170817-siren-2017",
+       "locator": "Nature 551, 85–88 (2017): GW170817 standard-siren Hubble constant"
+      }
+     ]
+    },
+    {
+     "id": "q3",
+     "question": "Ground-based detectors lose sensitivity below ~10 Hz mainly from:",
+     "options": [
+      "laser power fluctuations at high frequency",
+      "photon shot noise in the readout",
+      "seismic and gravity-gradient noise",
+      "mirror coating thermal noise alone"
+     ],
+     "answerIndex": 2,
+     "explanation": "Seismic noise walls off the low-frequency band.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "maggiore-gw-vol1",
+       "locator": "Maggiore, Gravitational Waves Vol. 1: interferometric detectors and noise"
+      }
+     ]
+    },
+    {
+     "id": "q4",
+     "question": "Matched filtering gains sensitivity by:",
+     "options": [
+      "removing the need for waveform templates",
+      "increasing the physical arm length",
+      "cooling the mirrors to absolute zero",
+      "accumulating SNR over many cycles"
+     ],
+     "answerIndex": 3,
+     "explanation": "Correlation with templates weights frequencies by inverse noise.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "abbott-gw150914-2016",
+       "locator": "Phys. Rev. Lett. 116, 061102 (2016): GW150914 discovery, 36+29 solar-mass merger"
+      }
+     ]
+    },
+    {
+     "id": "q5",
+     "question": "Ringdown measures properties of:",
+     "options": [
+      "the detector suspension resonances",
+      "the host galaxy's stellar population",
+      "the remnant black hole's quasinormal modes",
+      "the pre-merger orbital eccentricity alone"
+     ],
+     "answerIndex": 2,
+     "explanation": "Damped modes encode remnant mass and spin.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "longair-high-energy-3e",
+       "locator": "ch. on binary mergers"
+      }
+     ]
+    },
+    {
+     "id": "q6",
+     "question": "Three detectors localise better than two because:",
+     "options": [
+      "seismic noise cancels between continents",
+      "strain amplitude triples at each site",
+      "templates become unnecessary with three",
+      "timing annuli intersect in patches"
+     ],
+     "answerIndex": 3,
+     "explanation": "Intersecting annuli shrink the sky area.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "maggiore-gw-vol1",
+       "locator": "Maggiore, Gravitational Waves Vol. 1: interferometric detectors and noise"
+      }
+     ]
+    },
+    {
+     "id": "q7",
+     "question": "Heavier binaries merge at lower frequency because:",
+     "options": [
+      "their orbital scale is much larger",
+      "they radiate no gravitational waves",
+      "detectors filter out their signals",
+      "chirp mass decreases with total mass"
+     ],
+     "answerIndex": 0,
+     "explanation": "Merger frequency scales inversely with total mass.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "maggiore-gw-vol1",
+       "locator": "Maggiore, Gravitational Waves Vol. 1: chirp-mass relation and waveform phase"
+      }
+     ]
+    },
+    {
+     "id": "q8",
+     "question": "GW150914's importance was that it was the:",
+     "options": [
+      "first percent-level Hubble-constant measure",
+      "first direct gravitational-wave detection",
+      "first primordial B-mode polarisation detection",
+      "first proof of a cosmological constant"
+     ],
+     "answerIndex": 1,
+     "explanation": "A 2015 binary black-hole merger in both LIGO detectors.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "abbott-gw150914-2016",
+       "locator": "Phys. Rev. Lett. 116, 061102 (2016): GW150914 discovery, 36+29 solar-mass merger"
+      }
+     ]
+    }
+   ],
+   "coverage": [
+    {
+     "claimId": "C01",
+     "cardIds": [
+      "k1"
+     ],
+     "quizIds": []
+    },
+    {
+     "claimId": "C02",
+     "cardIds": [
+      "k2"
+     ],
+     "quizIds": [
+      "q7"
+     ]
+    },
+    {
+     "claimId": "C03",
+     "cardIds": [
+      "k3"
+     ],
+     "quizIds": [
+      "q1"
+     ]
+    },
+    {
+     "claimId": "C04",
+     "cardIds": [
+      "k4"
+     ],
+     "quizIds": [
+      "q2"
+     ]
+    },
+    {
+     "claimId": "C05",
+     "cardIds": [
+      "k5"
+     ],
+     "quizIds": [
+      "q5"
+     ]
+    },
+    {
+     "claimId": "C06",
+     "cardIds": [
+      "k6"
+     ],
+     "quizIds": []
+    },
+    {
+     "claimId": "C07",
+     "cardIds": [
+      "k7"
+     ],
+     "quizIds": [
+      "q3"
+     ]
+    },
+    {
+     "claimId": "C08",
+     "cardIds": [
+      "k8"
+     ],
+     "quizIds": [
+      "q4"
+     ]
+    },
+    {
+     "claimId": "C09",
+     "cardIds": [
+      "k9"
+     ],
+     "quizIds": [
+      "q6"
+     ]
+    },
+    {
+     "claimId": "C10",
+     "cardIds": [
+      "k10"
+     ],
+     "quizIds": [
+      "q8"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "sourceId": "longair-high-energy-3e",
+     "note": "Gravitational radiation and merger waveform theory."
+    },
+    {
+     "sourceId": "abbott-gw150914-2016",
+     "note": "GW150914 discovery paper (2016)"
+    },
+    {
+     "sourceId": "maggiore-gw-vol1",
+     "note": "Chirp relation, waveform phase, detector theory (2008)"
+    },
+    {
+     "sourceId": "maggiore-gw-vol2",
+     "note": "Binary mergers and populations (2018)"
+    },
+    {
+     "sourceId": "advanced-ligo-2015",
+     "note": "Advanced LIGO instrument paper (2015)"
+    },
+    {
+     "sourceId": "abbott-gw170817-siren-2017",
+     "note": "GW170817 standard-siren measurement (2017)"
+    },
+    {
+     "sourceId": "abbott-gwtc3-2023",
+     "note": "GWTC-3 compact-binary catalogue, sky localisations (2023)"
+    }
+   ],
+   "datedFacts": [
+    {
+     "fact": "GW150914 first direct detection, ~36+29 solar-mass merger",
+     "asOf": "2015-09-14",
+     "sourceId": "abbott-gw150914-2016"
+    },
+    {
+     "fact": "In GWTC-3, typical network localisations span tens to hundreds of square degrees, with well-observed three-detector events far tighter",
+     "asOf": "GWTC-3 catalogue (events through O3, published 2023)",
+     "sourceId": "abbott-gwtc3-2023"
+    }
+   ]
+  },
+  {
+   "id": "AS90",
+   "slug": "gravitational-waves-populations-sirens",
+   "title": "Gravitational waves II: populations, standard sirens",
+   "half": "astronomy",
+   "sectionId": "astronomy-i",
+   "sectionTitle": "Multi-messenger & data",
+   "prereqs": [
+    "AS86",
+    "AS89"
+   ],
+   "accelerated": false,
+   "hours": 3.5,
+   "question": "What do gravitational-wave populations teach about compact-object formation, and can standard sirens arbitrate the H0 tension?",
+   "summary": "Catalogues of more than ninety mergers through GWTC-3, and over two hundred reported by 2025, form a population whose masses, spins, and rates test formation channels, while their distances plus redshifts offer an independent expansion-rate measurement still limited by statistics and orientation degeneracy.",
+   "entry": {
+    "invitation": "One merger is an event; hundreds are a population. Their masses and spins record how black holes and neutron stars formed, and their distances can measure the expansion rate without any calibration ladder.",
+    "whyItMatters": "Population inference turns detections into astrophysics, and standard sirens are a genuinely independent route into the disagreement between early-universe and local distance-ladder measurements of H0, provided selection effects and degeneracies are handled honestly.",
+    "shortAnswer": "Each gravitational-wave detection measures masses, spins, and distance with broad, correlated uncertainties, and detectors preferentially find heavy, nearby, face-on systems. Population inference therefore works hierarchically: a model for the underlying mass, spin, and rate distributions is fitted to all events at once, correcting for what the detectors would have missed. The inferred black-hole mass spectrum peaks near ten solar masses and declines, with an excess or pile-up near thirty-five solar masses on that falling slope and a dearth above about fifty; a link to pair-instability mass loss is possible but disputed, and spins are typically modest. Rates of order tens of binary black-hole mergers per cubic gigaparsec per year connect to star-formation history with a delay. For cosmology, a merger's distance from its waveform plus a redshift from an electromagnetic counterpart or host-galaxy statistics gives H0 directly: a standard siren. GW170817 remains the single bright siren with an identified host used for H0, giving a value near seventy with roughly fifteen percent uncertainty. Dark sirens use galaxy catalogues statistically. As of the mid-2020s sirens are consistent with both the early-universe and local-ladder H0 values and cannot yet arbitrate; of order a hundred well-measured events, or fewer with better inclination constraints, are needed for two-percent precision.",
+    "canSay": [
+     "Populations require hierarchical inference with selection-effect correction.",
+     "Mass spectrum peaks near 10 solar masses, with an excess near 35 and suppression above ~50, testing stellar evolution.",
+     "Sirens measure H0 independently but remain statistics-limited."
+    ],
+    "shouldNotClaim": [
+     "Do not read formation channels off single-event point estimates.",
+     "Do not claim sirens have resolved the H0 tension.",
+     "Do not ignore detector selection favouring heavy, face-on systems."
+    ],
+    "whereThisLands": "Populations already constrain formation physics; siren cosmology is a precision programme in progress whose error budget is dominated by numbers and orientation, not calibration."
+   },
+   "claims": [
+    {
+     "id": "C01",
+     "claim": "Detectors preferentially find heavy, nearby, face-on binaries, so population inference must correct for selection effects."
+    },
+    {
+     "id": "C02",
+     "claim": "Hierarchical Bayesian inference fits underlying mass, spin, and rate distributions to all events with their uncertainties."
+    },
+    {
+     "id": "C03",
+     "claim": "The binary black-hole primary-mass spectrum peaks near 10 solar masses and declines, with an excess near 35 solar masses on the falling slope and suppression above roughly 50 solar masses."
+    },
+    {
+     "id": "C04",
+     "claim": "Pair-instability supernovae may carve a mass gap whose edges test stellar and nuclear physics, though the link to the 35-solar-mass excess is disputed and some components lie inside the nominal gap."
+    },
+    {
+     "id": "C05",
+     "claim": "Measured effective spins are typically modest, constraining formation channels without uniquely identifying one."
+    },
+    {
+     "id": "C06",
+     "claim": "Merger rates of order tens per Gpc³ per year link compact binaries to star-formation history and delay times."
+    },
+    {
+     "id": "C07",
+     "claim": "A standard siren combines waveform distance with redshift to measure H0 without a calibration ladder."
+    },
+    {
+     "id": "C08",
+     "claim": "GW170817 gave H0 near 70 km/s/Mpc with roughly 15 percent uncertainty, consistent with both chains."
+    },
+    {
+     "id": "C09",
+     "claim": "Dark sirens use galaxy-catalogue statistics for redshift when no counterpart is seen."
+    },
+    {
+     "id": "C10",
+     "claim": "Siren precision is limited by event numbers and distance-inclination degeneracy, not by calibration ladders."
+    },
+    {
+     "id": "C11",
+     "claim": "Spectral sirens use known source-frame mass-spectrum features as redshift markers, since detector-frame masses are source masses times (1+z)."
+    }
+   ],
+   "sections": [
+    {
+     "id": "mechanism",
+     "title": "From events to populations",
+     "bullets": [
+      {
+       "text": "Detection probability rises with chirp mass, the mass combination governing the inspiral frequency evolution, because heavier systems are louder, and with favourable orientation, because face-on binaries radiate more strongly toward the detector. The detected sample is therefore a biased draw; hierarchical inference models the true population and the selection function together, using simulated injections to map what fraction of each system type is found.",
+       "claimIds": [
+        "C01"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "dodelson-schmidt-3e",
+         "locator": "gravitational-wave sections added in the 3rd edition (2025)"
+        }
+       ]
+      },
+      {
+       "text": "Hierarchical inference treats each event's posterior, its probability distribution over parameters given the data, as a likelihood and fits population hyperparameters, the parameters describing the underlying mass, spin and rate distributions, to the ensemble. Uncertainties propagate correctly: an event with a broad spin posterior contributes weak spin information rather than a spurious point value in a histogram.",
+       "claimIds": [
+        "C02"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "dodelson-schmidt-3e",
+         "locator": "ch. 14, Analysis and inference"
+        },
+        {
+         "sourceId": "dodelson-schmidt-3e",
+         "locator": "gravitational-wave sections added in the 3rd edition (2025)"
+        }
+       ]
+      },
+      {
+       "text": "Formation channels predict different joint distributions: isolated binary evolution tends to align spins with the orbit, dynamical assembly in clusters randomises spin directions and can build heavier systems hierarchically, and chemically homogeneous or active-galactic-nucleus channels add their own signatures. Populations test these mixtures statistically, not event by event.",
+       "claimIds": [
+        "C05"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "longair-high-energy-3e",
+         "locator": "ch. 13, Dead stars"
+        }
+       ]
+      },
+      {
+       "text": "The merger rate per comoving volume, of order twenty to thirty binary black-hole mergers per cubic gigaparsec per year locally, convolves cosmic star-formation history with delay-time distributions between star birth and merger. Measuring rate evolution with redshift therefore constrains both stellar evolution and the metallicity dependence of black-hole formation.",
+       "claimIds": [
+        "C06"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "dodelson-schmidt-3e",
+         "locator": "gravitational-wave sections added in the 3rd edition (2025)"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "evidence",
+     "title": "What the population shows",
+     "bullets": [
+      {
+       "text": "The inferred primary-mass distribution peaks near ten solar masses and declines toward higher masses, with an excess or pile-up near thirty-five solar masses on that falling slope and few systems above about fifty solar masses in current catalogues. A smooth power law alone fits poorly; whether the thirty-five-solar-mass excess reflects pulsational pair-instability mass loss, as stellar-evolution models suggest in roughly this range, is disputed in recent analyses, which also shift the feature with population-model choices.",
+       "claimIds": [
+        "C03"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "dodelson-schmidt-3e",
+         "locator": "gravitational-wave sections added in the 3rd edition (2025)"
+        }
+       ]
+      },
+      {
+       "text": "Pair-instability supernovae, in which electron-positron pair creation softens the core's pressure support, should leave no black-hole remnant for progenitor cores in a certain mass range, carving a gap roughly between fifty and one hundred twenty solar masses. Its lower edge location depends on nuclear reaction rates, making gravitational-wave masses a nuclear-physics probe. The gap is not clean in practice: GW190521 had a component inside the nominal gap, plausibly built by an earlier merger, so single events above the edge do not by themselves refute pair instability.",
+       "claimIds": [
+        "C04"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "kippenhahn-stellar-2e",
+         "locator": "ch. 35, Later Phases of Core Evolution; ch. 36, Final Explosions and Collapse"
+        }
+       ]
+      },
+      {
+       "text": "Effective inspiral spins cluster at modest values with a preference for small positive alignment, and few systems demand large misaligned spins. That pattern is compatible with several formation mixtures once measurement breadth is included, so claims that one channel dominates require the full hierarchical machinery and stated priors.",
+       "claimIds": [
+        "C05"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "dodelson-schmidt-3e",
+         "locator": "gravitational-wave sections added in the 3rd edition (2025)"
+        }
+       ]
+      },
+      {
+       "text": "Neutron-star mergers are far rarer in catalogues than black-hole mergers, partly from smaller detection volume and partly from lower intrinsic rates, while neutron-star-black-hole systems test tidal disruption physics. Rate comparisons across types must always divide out the very different volumes each class is visible in.",
+       "claimIds": [
+        "C06"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "dodelson-schmidt-3e",
+         "locator": "gravitational-wave sections added in the 3rd edition (2025)"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "quantitative",
+     "title": "Sirens and the expansion rate",
+     "bullets": [
+      {
+       "text": "A bright siren pairs the waveform luminosity distance with a spectroscopic redshift of the host galaxy, giving H nought approximately c z over distance at low redshift. GW170817, at about forty megaparsecs with recession velocity near three thousand kilometres per second, yielded H nought near seventy with about fifteen percent uncertainty, dominated by distance-inclination degeneracy.",
+       "claimIds": [
+        "C07",
+        "C08"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "openstax-astronomy-2e",
+         "locator": "§23.7, The Mystery of the Gamma-Ray Bursts"
+        },
+        {
+         "sourceId": "dodelson-schmidt-3e",
+         "locator": "gravitational-wave sections added in the 3rd edition (2025)"
+        }
+       ]
+      },
+      {
+       "text": "Dark sirens have no counterpart, so redshift comes from statistical association with galaxies in the localisation volume, weighted by luminosity and completeness of catalogues. Each event contributes a broad, multi-peaked H nought likelihood; combining many events sharpens the result only as fast as catalogue completeness and localisation improve.",
+       "claimIds": [
+        "C09"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "dodelson-schmidt-3e",
+         "locator": "gravitational-wave sections added in the 3rd edition (2025)"
+        }
+       ]
+      },
+      {
+       "text": "Siren errors scale roughly as one over square root of event number once per-event distance errors near twenty percent dominate. Reaching two percent H nought precision therefore needs of order a hundred well-measured sirens, or fewer if electromagnetic jets or higher waveform modes pin down inclination and shrink per-event errors.",
+       "claimIds": [
+        "C10"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "dodelson-schmidt-3e",
+         "locator": "gravitational-wave sections added in the 3rd edition (2025)"
+        }
+       ]
+      },
+      {
+       "text": "Spectral sirens exploit features in the mass spectrum, such as the pair-instability edge, as a redshift marker: detector-frame masses are source masses times one plus redshift, so a known source-frame feature measures redshift statistically. The method's accuracy is hostage to how sharp and universal that mass feature truly is.",
+       "claimIds": [
+        "C11"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "dodelson-schmidt-3e",
+         "locator": "gravitational-wave sections added in the 3rd edition (2025)"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "limits",
+     "title": "Systematics of a new probe",
+     "bullets": [
+      {
+       "text": "Siren cosmology trades ladder calibration for waveform and calibration systematics: detector amplitude calibration at the few-percent level, waveform model errors for high-mass or precessing systems, and peculiar velocities of host galaxies at low redshift all enter the H nought budget and must shrink with event count.",
+       "claimIds": [
+        "C10"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "dodelson-schmidt-3e",
+         "locator": "gravitational-wave sections added in the 3rd edition (2025)"
+        }
+       ]
+      },
+      {
+       "text": "Population features can be mimicked or shifted by selection modelling errors: if injection campaigns misestimate detection probability for high-mass or high-spin systems, inferred spectra tilt accordingly. Sensitivity of conclusions to the assumed population model family is therefore reported alongside any claimed peak or gap edge.",
+       "claimIds": [
+        "C01"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "dodelson-schmidt-3e",
+         "locator": "gravitational-wave sections added in the 3rd edition (2025)"
+        }
+       ]
+      },
+      {
+       "text": "As of the mid-2020s, siren H nought values sit between the early-universe and local-ladder values with uncertainties too large to arbitrate their disagreement. Presenting them as a verdict either way overstates the evidence; their value now is independence, showing no gross inconsistency with either chain.",
+       "claimIds": [
+        "C08",
+        "C10"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "dodelson-schmidt-3e",
+         "locator": "gravitational-wave sections added in the 3rd edition (2025)"
+        }
+       ]
+      },
+      {
+       "text": "Future detectors with larger volumes will detect mergers to high redshift, where H nought alone no longer describes distances and dark-energy parameters enter. Siren cosmology then becomes a joint fit over expansion history, degenerate with the same parameters supernovae and baryon acoustic oscillations (BAO) measure, but with wholly different systematics.",
+       "claimIds": [
+        "C07"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "dodelson-schmidt-3e",
+         "locator": "gravitational-wave sections added in the 3rd edition (2025)"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "diagrams": [
+    {
+     "id": "d1",
+     "title": "Primary mass spectrum schematic",
+     "kind": "plot",
+     "spec": "x: primary black-hole mass 5 to 140 Msun; y: merger rate density (arbitrary units, log scale declared); curve: peak near 10 Msun, power-law fall with Gaussian pile-up near 35 Msun on the falling slope and suppression above about 50 Msun into a shaded pair-instability gap 50-120; annotate selection bias toward high mass; label schematic population model, not catalogue data.",
+     "caption": "The mass spectrum has structure—a pile-up and a high-mass suppression—that stellar evolution must explain. Schematic figure with illustrative values, not a measured dataset.",
+     "alt": "Schematic plot figure — Primary mass spectrum schematic: The mass spectrum has structure—a pile-up and a high-mass suppression—that stellar evolution must explain.",
+     "labels": {
+      "x": "Primary black-hole mass (solar masses)",
+      "y": "Merger rate density (arbitrary units, log scale)",
+      "series": "Peak near 10 solar masses, pile-up near 35, pair-instability gap shaded"
+     }
+    },
+    {
+     "id": "d2",
+     "title": "Siren H0 precision vs event number",
+     "kind": "plot",
+     "spec": "x: number of sirens 1 to 1000, log scale declared; y: fractional H0 uncertainty percent 0.5 to 30, log scale declared; curve 20%/sqrt(N) for well-measured sirens, matching the text; horizontal lines at 8% (size of the early-versus-local gap, not an arbitration threshold: crossing it near N = 6 does not settle the disagreement) and 2% (reached near N = 100); mark both crossings.",
+     "caption": "Two-percent siren precision needs of order a hundred good sirens at 20 percent per-event precision; merely crossing the 8 percent gap size does not arbitrate it.",
+     "alt": "Schematic plot figure — Siren H0 precision vs event number: Two-percent siren precision needs of order a hundred good sirens at 20 percent per-event precision; merely crossing the 8 percent gap size does not arbitrate it.",
+     "labels": {
+      "x": "Number of standard sirens (log scale)",
+      "y": "Fractional H₀ uncertainty (%, log scale)",
+      "series": "Precision improving as 20%/√N; 8% gap size and 2% lines marked"
+     }
+    }
+   ],
+   "code": {
+    "language": "python",
+    "title": "Toy siren H0 posterior",
+    "code": "import numpy as np\n\nrng = np.random.default_rng(7)\n# 40 simulated sirens: true H0=70, distances 40-400 Mpc, 20% distance errors\ntrue_h0 = 70.0\nd_true = rng.uniform(40, 400, 40)          # Mpc\nv = true_h0 * d_true                        # km/s, low-z approx\n# observed distance: lognormal scatter, median unbiased\n# (a Gaussian draw truncated at 5 Mpc would bias H0 high)\nd_obs = d_true * np.exp(rng.normal(0, 0.20, 40))\n\nh0_grid = np.linspace(40, 110, 1401)\n# Gaussian likelihood in log-distance (20% fractional error)\nloglike = -0.5*np.sum(((np.log(d_obs)[:,None]-np.log(v[:,None]/h0_grid[None,:]))/0.20)**2, axis=0)\npost = np.exp(loglike - loglike.max())\ndef trap(y,x): return np.sum((y[1:]+y[:-1])/2*np.diff(x))\npost /= trap(post, h0_grid)\nmean = trap(h0_grid*post, h0_grid)\nvar = trap((h0_grid-mean)**2*post, h0_grid)\nprint(f\"40 sirens: H0 = {mean:.1f} +- {np.sqrt(var):.1f} km/s/Mpc (true 70)\")",
+    "explanation": "Combining forty sirens with twenty-percent distance errors each yields a few-percent H0, illustrating the square-root-of-N scaling and why one event cannot arbitrate the tension."
+   },
+   "practice": {
+    "title": "One siren, one H0",
+    "prompt": "A merger has luminosity distance 43 Mpc and host recession velocity 3000 km/s (peculiar-velocity corrected). Estimate H0 in km/s/Mpc using the low-redshift relation, and state the dominant uncertainty source for a single event.",
+    "checker": {
+     "type": "numeric",
+     "expected": 69.8,
+     "tolerance": 2.0,
+     "unit": "km/s/Mpc"
+    },
+    "rubric": [
+     "Uses H0 = v/d",
+     "Obtains about 69.8 km/s/Mpc",
+     "Names distance-inclination degeneracy as dominant",
+     "Notes peculiar velocities matter at low redshift"
+    ],
+    "solution": "H0 = 3000/43 ≈ 69.8 km/s/Mpc. For one event the distance uncertainty, driven by the distance-inclination degeneracy at the tens-of-percent level, dominates; host peculiar velocity is a secondary term at this distance."
+   },
+   "cards": [
+    {
+     "id": "k1",
+     "front": "Why correct for selection effects?",
+     "back": "Detectors favour heavy, nearby, face-on systems; raw counts misrepresent the population.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "gravitational-wave sections added in the 3rd edition (2025)"
+      }
+     ]
+    },
+    {
+     "id": "k2",
+     "front": "What is hierarchical inference here?",
+     "back": "Fitting population distributions to all events with uncertainties and selection modelled.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "gravitational-wave sections added in the 3rd edition (2025)"
+      }
+     ]
+    },
+    {
+     "id": "k3",
+     "front": "Mass spectrum features?",
+     "back": "Peak near 10 Msun, decline with excess near 35 Msun, suppression above roughly 50 Msun.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "gravitational-wave sections added in the 3rd edition (2025)"
+      }
+     ]
+    },
+    {
+     "id": "k4",
+     "front": "What carves the pair-instability gap?",
+     "back": "Pair creation softens core pressure; stars disrupt leaving no remnant in a mass range.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "kippenhahn-stellar-2e",
+       "locator": "ch. 36, Final Explosions and Collapse"
+      }
+     ]
+    },
+    {
+     "id": "k5",
+     "front": "Typical effective spins?",
+     "back": "Modest, slight positive alignment preference; channels not uniquely identified.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "gravitational-wave sections added in the 3rd edition (2025)"
+      }
+     ]
+    },
+    {
+     "id": "k6",
+     "front": "Local BBH merger rate scale?",
+     "back": "Tens per Gpc³ per year, of order 20-30.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "gravitational-wave sections added in the 3rd edition (2025)"
+      }
+     ]
+    },
+    {
+     "id": "k7",
+     "front": "Bright siren recipe?",
+     "back": "Waveform distance plus host spectroscopic redshift gives H0.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "gravitational-wave sections added in the 3rd edition (2025)"
+      }
+     ]
+    },
+    {
+     "id": "k8",
+     "front": "GW170817 H0 result?",
+     "back": "Near 70 km/s/Mpc, about 15 percent uncertainty.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "openstax-astronomy-2e",
+       "locator": "§23.7, The Mystery of the Gamma-Ray Bursts"
+      },
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "gravitational-wave sections added in the 3rd edition (2025)"
+      }
+     ]
+    },
+    {
+     "id": "k9",
+     "front": "Dark siren redshift source?",
+     "back": "Statistical galaxy-catalogue association in the localisation volume.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "gravitational-wave sections added in the 3rd edition (2025)"
+      }
+     ]
+    },
+    {
+     "id": "k10",
+     "front": "What limits siren precision?",
+     "back": "Event numbers and distance-inclination degeneracy.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "gravitational-wave sections added in the 3rd edition (2025)"
+      }
+     ]
+    },
+    {
+     "id": "k11",
+     "front": "Spectral siren redshift marker?",
+     "back": "A known source-frame mass feature: detector-frame masses are source masses times (1+z).",
+     "claimIds": [
+      "C11"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "gravitational-wave sections added in the 3rd edition (2025)"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q1",
+     "question": "Population inference must model selection because detectors preferentially find:",
+     "options": [
+      "only neutron-star mergers nearby",
+      "systems with very small spins only",
+      "heavy, nearby, face-on binaries",
+      "light, distant, edge-on binaries"
+     ],
+     "answerIndex": 2,
+     "explanation": "Detection probability depends on mass, distance, orientation.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "gravitational-wave sections added in the 3rd edition (2025)"
+      }
+     ]
+    },
+    {
+     "id": "q2",
+     "question": "The pile-up near 35 solar masses is interesting because it may reflect:",
+     "options": [
+      "detector calibration drift over time",
+      "selection effects left entirely unmodelled",
+      "spin distribution of merging systems",
+      "pair-instability mass loss"
+     ],
+     "answerIndex": 3,
+     "explanation": "Stellar evolution predicts structure in that range, though the pair-instability link is disputed.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "gravitational-wave sections added in the 3rd edition (2025)"
+      }
+     ]
+    },
+    {
+     "id": "q3",
+     "question": "A bright siren measures H0 from:",
+     "options": [
+      "Cepheid periods in the host galaxy",
+      "waveform distance and host redshift",
+      "supernova light-curve width alone",
+      "microwave acoustic peak positions"
+     ],
+     "answerIndex": 1,
+     "explanation": "No calibration ladder is involved.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "gravitational-wave sections added in the 3rd edition (2025)"
+      }
+     ]
+    },
+    {
+     "id": "q4",
+     "question": "GW170817's H0 uncertainty was dominated by:",
+     "options": [
+      "distance-inclination degeneracy",
+      "Cepheid crowding corrections",
+      "sound-horizon calibration error",
+      "host redshift measurement error"
+     ],
+     "answerIndex": 0,
+     "explanation": "Orientation uncertainty inflates distance error.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "openstax-astronomy-2e",
+       "locator": "§23.7, The Mystery of the Gamma-Ray Bursts"
+      },
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "gravitational-wave sections added in the 3rd edition (2025)"
+      }
+     ]
+    },
+    {
+     "id": "q5",
+     "question": "Dark sirens obtain redshift from:",
+     "options": [
+      "parallaxes of stars in the host",
+      "the waveform phase evolution alone",
+      "radio afterglow spectra of the merger",
+      "galaxy catalogues in the volume"
+     ],
+     "answerIndex": 3,
+     "explanation": "Statistical association replaces a counterpart.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "gravitational-wave sections added in the 3rd edition (2025)"
+      }
+     ]
+    },
+    {
+     "id": "q6",
+     "question": "Reaching 2 percent siren H0 from 20-percent events needs roughly:",
+     "options": [
+      "of order a hundred good events",
+      "about two events combined",
+      "one event with a bright counterpart",
+      "a thousand events at minimum"
+     ],
+     "answerIndex": 0,
+     "explanation": "Errors scale as 1/sqrt(N): (20/2)^2 = 100.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "gravitational-wave sections added in the 3rd edition (2025)"
+      }
+     ]
+    },
+    {
+     "id": "q7",
+     "question": "Effective spins being modest implies:",
+     "options": [
+      "spin magnitudes are tightly measured",
+      "channels constrained, not identified",
+      "one channel is uniquely favoured",
+      "spin directions are fully random"
+     ],
+     "answerIndex": 1,
+     "explanation": "Several mixtures fit once uncertainties propagate.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "gravitational-wave sections added in the 3rd edition (2025)"
+      }
+     ]
+    },
+    {
+     "id": "q8",
+     "question": "Spectral sirens use mass-spectrum features because detector-frame masses are:",
+     "options": [
+      "set by detector calibration alone",
+      "source masses divided by luminosity distance",
+      "source masses multiplied by (1+z)",
+      "independent of redshift and distance"
+     ],
+     "answerIndex": 2,
+     "explanation": "A known source-frame feature marks redshift.",
+     "claimIds": [
+      "C11"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "gravitational-wave sections added in the 3rd edition (2025)"
+      }
+     ]
+    }
+   ],
+   "coverage": [
+    {
+     "claimId": "C01",
+     "cardIds": [
+      "k1"
+     ],
+     "quizIds": [
+      "q1"
+     ]
+    },
+    {
+     "claimId": "C02",
+     "cardIds": [
+      "k2"
+     ],
+     "quizIds": []
+    },
+    {
+     "claimId": "C03",
+     "cardIds": [
+      "k3"
+     ],
+     "quizIds": [
+      "q2"
+     ]
+    },
+    {
+     "claimId": "C04",
+     "cardIds": [
+      "k4"
+     ],
+     "quizIds": []
+    },
+    {
+     "claimId": "C05",
+     "cardIds": [
+      "k5"
+     ],
+     "quizIds": [
+      "q7"
+     ]
+    },
+    {
+     "claimId": "C06",
+     "cardIds": [
+      "k6"
+     ],
+     "quizIds": []
+    },
+    {
+     "claimId": "C07",
+     "cardIds": [
+      "k7"
+     ],
+     "quizIds": [
+      "q3"
+     ]
+    },
+    {
+     "claimId": "C08",
+     "cardIds": [
+      "k8"
+     ],
+     "quizIds": [
+      "q4"
+     ]
+    },
+    {
+     "claimId": "C09",
+     "cardIds": [
+      "k9"
+     ],
+     "quizIds": [
+      "q5"
+     ]
+    },
+    {
+     "claimId": "C10",
+     "cardIds": [
+      "k10"
+     ],
+     "quizIds": [
+      "q6"
+     ]
+    },
+    {
+     "claimId": "C11",
+     "cardIds": [
+      "k11"
+     ],
+     "quizIds": [
+      "q8"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "sourceId": "dodelson-schmidt-3e",
+     "note": "Gravitational-wave sections added in the 3rd edition (2025); ch. 14, Analysis and inference."
+    },
+    {
+     "sourceId": "openstax-astronomy-2e",
+     "note": "§23.7: GW170817, its burst and kilonova."
+    },
+    {
+     "sourceId": "longair-high-energy-3e",
+     "note": "Ch. 13, Dead stars: compact-object formation theory."
+    },
+    {
+     "sourceId": "kippenhahn-stellar-2e",
+     "note": "Chs. 35-36: late core evolution, final explosions and collapse."
+    }
+   ],
+   "datedFacts": [
+    {
+     "fact": "GW170817 siren H0 near 70 km/s/Mpc with ~15% uncertainty; it remains the single bright siren with an identified host used for H0",
+     "asOf": "2017 event; status as of mid-2020s",
+     "sourceId": "dodelson-schmidt-3e"
+    },
+    {
+     "fact": "Catalogues passed 90 compact-binary mergers with GWTC-3 and exceeded 200 reported events in 2025",
+     "asOf": "2025",
+     "sourceId": "dodelson-schmidt-3e"
+    },
+    {
+     "fact": "Siren measurements cannot yet arbitrate the early-universe versus local-ladder H0 disagreement",
+     "asOf": "mid-2020s",
+     "sourceId": "dodelson-schmidt-3e"
+    },
+    {
+     "fact": "Binary black-hole primary-mass spectrum peaks near 10 solar masses, declines with an excess near 35, suppression above roughly 50, and local rate of order tens per Gpc3 per year",
+     "asOf": "mid-2020s catalogues",
+     "sourceId": "dodelson-schmidt-3e"
+    }
+   ]
+  },
+  {
+   "id": "AS91",
+   "slug": "multi-messenger-gw170817",
+   "title": "Multi-messenger events: GW170817 as worked case",
+   "half": "astronomy",
+   "sectionId": "astronomy-i",
+   "sectionTitle": "Multi-messenger & data",
+   "prereqs": [
+    "AS57",
+    "AS89"
+   ],
+   "accelerated": true,
+   "hours": 3.0,
+   "question": "What did the first neutron-star merger seen in gravitational waves and light teach that neither messenger could alone?",
+   "summary": "GW170817 combined a gravitational-wave chirp, a weak gamma-ray burst, and a kilonova in one event, tying short gamma-ray bursts to neutron-star mergers, evidencing r-process element production, and bounding the speed of gravity.",
+   "entry": {
+    "invitation": "In August 2017, two neutron stars merged 130 million light-years away, and for the first time telescopes caught the light from a gravitational-wave source. One event connected several fields at once.",
+    "whyItMatters": "Multi-messenger astronomy tests physics no single channel can: the speed of gravity, the origin of heavy elements, and the engines of gamma-ray bursts, all from timing and spectra of the same explosion.",
+    "shortAnswer": "On 17 August 2017 the LIGO and Virgo detectors recorded a long chirp from two neutron stars, total mass about 2.74 solar masses, roughly forty megaparsecs away. About 1.7 seconds after merger, the Fermi satellite detected a weak, short gamma-ray burst, GRB 170817A. Within hours, telescopes found a new optical transient in the galaxy NGC 4993 that faded and reddened over days: a kilonova, powered by radioactive decay of freshly synthesised heavy elements. The gravitational waves gave masses, distance, and tidal deformability of the neutron stars; the burst showed a relativistic jet viewed off-axis, far weaker than classic short bursts; the kilonova's colours and spectra indicated lanthanide-rich ejecta, and later analyses identified strontium, evidence that neutron-star mergers forge r-process elements, without resolved lines of individual elements such as gold or platinum. The near-simultaneous arrival of waves and gamma rays after travelling forty megaparsecs bounded any speed difference between gravity and light to about one part in ten to the fifteenth. Radio and X-ray afterglow rising for months confirmed an off-axis structured jet. The remnant, whether a short-lived hypermassive neutron star or prompt black hole, remains uncertain.",
+    "canSay": [
+     "GW170817 linked neutron-star mergers to short gamma-ray bursts and kilonovae.",
+     "Kilonova colours evidenced r-process element production in merger ejecta.",
+     "The 1.7 s delay over 40 Mpc bounds |v_GW − c|/c near 10⁻¹⁵."
+    ],
+    "shouldNotClaim": [
+     "Do not claim the remnant type is known.",
+     "Do not treat GRB 170817A as a typical on-axis short burst.",
+     "Do not quote ejecta masses without model dependence."
+    ],
+    "whereThisLands": "One well-observed event reorganised several subfields; the programme now is building the sample, with rapid localisation and follow-up as the bottleneck."
+   },
+   "claims": [
+    {
+     "id": "C01",
+     "claim": "GW170817 was a binary neutron-star merger of total mass about 2.74 solar masses at roughly 40 Mpc, detected 17 August 2017."
+    },
+    {
+     "id": "C02",
+     "claim": "GRB 170817A, a weak short gamma-ray burst, arrived about 1.7 s after the merger time."
+    },
+    {
+     "id": "C03",
+     "claim": "The kilonova AT 2017gfo faded and reddened over days, powered by radioactive decay of r-process ejecta."
+    },
+    {
+     "id": "C04",
+     "claim": "Kilonova colours indicated lanthanide-rich, high-opacity ejecta, evidencing heavy-element synthesis in mergers."
+    },
+    {
+     "id": "C05",
+     "claim": "The 1.7 s delay over 40 Mpc bounds the fractional speed difference between gravitational waves and light near 10⁻¹⁵."
+    },
+    {
+     "id": "C06",
+     "claim": "Radio and X-ray afterglow rising for months indicated a structured relativistic jet viewed off-axis."
+    },
+    {
+     "id": "C07",
+     "claim": "Tidal deformability measured from the waveform constrains neutron-star radii and the equation of state."
+    },
+    {
+     "id": "C08",
+     "claim": "The host galaxy NGC 4993 supplied redshift, enabling the standard-siren H0 estimate of AS90."
+    },
+    {
+     "id": "C09",
+     "claim": "The remnant's nature—hypermassive neutron star versus prompt black hole—remains uncertain."
+    },
+    {
+     "id": "C10",
+     "claim": "Rapid localisation and tiling follow-up are the practical bottleneck for multi-messenger science."
+    },
+    {
+     "id": "C11",
+     "claim": "Neutrino and high-energy cosmic-ray non-detections for GW170817 set fluence limits constraining jet baryon loading and particle acceleration, rather than measuring those messengers."
+    }
+   ],
+   "sections": [
+    {
+     "id": "mechanism",
+     "title": "One merger, many messengers",
+     "bullets": [
+      {
+       "text": "Two neutron stars inspiralling emit a long gravitational-wave chirp, thousands of cycles in band, because their masses are low and tidal effects accumulate phase. In the final orbits tides deform each star; at merger, dynamical ejecta and a disk wind expel neutron-rich matter, and a relativistic jet may launch along the rotation axis.",
+       "claimIds": [
+        "C01"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "dodelson-schmidt-3e",
+         "locator": "ch. on multi-messenger astronomy"
+        }
+       ]
+      },
+      {
+       "text": "Short gamma-ray bursts, under about two seconds, had long been hypothesised to come from compact mergers rather than massive-star collapse. A merger jet beamed toward Earth gives a bright burst; viewed off-axis, the same jet appears weak and delayed, which is the geometry GW170817 presented to Fermi's detectors.",
+       "claimIds": [
+        "C02"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "longair-high-energy-3e",
+         "locator": "ch. on gamma-ray bursts and relativistic jets"
+        }
+       ]
+      },
+      {
+       "text": "Ejected neutron-rich matter undergoes rapid neutron capture, building heavy nuclei whose radioactive decay heats the expanding cloud. The resulting kilonova glows first blue from lanthanide-poor polar ejecta, then red as lanthanide-rich equatorial material with high opacity dominates, a colour evolution no supernova mimics in detail.",
+       "claimIds": [
+        "C03"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "dodelson-schmidt-3e",
+         "locator": "ch. on kilonovae and r-process ejecta"
+        },
+        {
+         "sourceId": "carroll-ostlie-2e",
+         "locator": "ch. on neutron stars and compact-object mergers"
+        }
+       ]
+      },
+      {
+       "text": "Each messenger carries distinct physics: gravitational waves measure masses, tides, and distance; gamma rays time the jet launch; optical and infrared spectra assay the ejecta composition; radio afterglow tracks jet geometry and ambient density. Multi-messenger value is precisely this complementarity, not merely confirming the same quantity twice.",
+       "claimIds": [
+        "C10"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "dodelson-schmidt-3e",
+         "locator": "ch. on multi-messenger astronomy"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "evidence",
+     "title": "The 2017 event, hour by hour",
+     "bullets": [
+      {
+       "text": "The gravitational-wave signal swept upward for about a hundred seconds, with component masses near 1.46 and 1.27 solar masses and luminosity distance near forty megaparsecs. Virgo's weaker response and a null in its antenna pattern shrank the sky localisation to about thirty square degrees, small enough for galaxy-targeted searches.",
+       "claimIds": [
+        "C01"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "dodelson-schmidt-3e",
+         "locator": "ch. on multi-messenger astronomy"
+        }
+       ]
+      },
+      {
+       "text": "Fermi's Gamma-ray Burst Monitor triggered 1.7 seconds after merger on a weak short burst, GRB 170817A, with isotropic-equivalent energy orders of magnitude below classic short bursts. Its faintness was the first clue that the jet pointed away from Earth rather than the merger lacking a jet altogether.",
+       "claimIds": [
+        "C02"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "longair-high-energy-3e",
+         "locator": "ch. on gamma-ray bursts and relativistic jets"
+        },
+        {
+         "sourceId": "dodelson-schmidt-3e",
+         "locator": "chapters on gravitational waves and multi-messenger astronomy"
+        }
+       ]
+      },
+      {
+       "text": "Within eleven hours, optical telescopes found AT 2017gfo in NGC 4993, brightening then fading within days while reddening dramatically, with broad spectral features from fast, heavy-element-rich ejecta; later analyses identified strontium, while the lanthanide content is inferred from opacity and colours rather than resolved gold or platinum lines. Ejecta mass estimates of a few hundredths of a solar mass, model-dependent, suffice to make mergers major r-process contributors.",
+       "claimIds": [
+        "C04"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "dodelson-schmidt-3e",
+         "locator": "ch. on kilonovae and r-process ejecta"
+        },
+        {
+         "sourceId": "carroll-ostlie-2e",
+         "locator": "ch. on neutron stars and compact-object mergers"
+        }
+       ]
+      },
+      {
+       "text": "X-ray and radio emission appeared days later and rose for roughly five months before turning over, the signature of an off-axis structured jet whose beaming cone gradually widened into the line of sight. Very-long-baseline interferometry later measured apparent superluminal motion of the radio source, confirming relativistic outflow geometry.",
+       "claimIds": [
+        "C06"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "dodelson-schmidt-3e",
+         "locator": "ch. on multi-messenger astronomy"
+        },
+        {
+         "sourceId": "longair-high-energy-3e",
+         "locator": "ch. on gamma-ray bursts and relativistic jets"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "quantitative",
+     "title": "Constraints from timing and tides",
+     "bullets": [
+      {
+       "text": "Light and gravitational waves travelled about forty megaparsecs, a light-travel time near four times ten to the fifteenth seconds, yet arrived within 1.7 seconds. Allowing for intrinsic emission delay, the fractional speed difference is bounded near ten to the minus fifteenth, excluding many alternative gravity theories that predicted measurably different propagation speeds.",
+       "claimIds": [
+        "C05"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "baumann-cosmology",
+         "locator": "ch. on gravitational waves"
+        }
+       ]
+      },
+      {
+       "text": "Tidal deformability quantifies how much each star bulges under its companion's gravity, entering the waveform phase in the last orbits. GW170817 bounded it consistently with radii near eleven to thirteen kilometres and excluded the stiffest equations of state predicting very large stars, a measurement no electromagnetic observation makes directly.",
+       "claimIds": [
+        "C07"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "dodelson-schmidt-3e",
+         "locator": "ch. on neutron-star equation of state"
+        },
+        {
+         "sourceId": "carroll-ostlie-2e",
+         "locator": "ch. on neutron stars and the equation of state"
+        }
+       ]
+      },
+      {
+       "text": "The host galaxy's recession velocity, corrected for peculiar motion, near 3,017 kilometres per second divided by the gravitational-wave distance estimate near 43.8 megaparsecs gave the standard-siren H nought near 69, quoted about 70 kilometres per second per megaparsec, of AS90. Note the inputs: the rounded three thousand over forty would give 75, so the published velocity and distance, not the round numbers, carry the result. One event's roughly fifteen-percent uncertainty shows both the method's independence and its need for a sample.",
+       "claimIds": [
+        "C08"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "dodelson-schmidt-3e",
+         "locator": "ch. on standard sirens"
+        }
+       ]
+      },
+      {
+       "text": "Ejecta kinetic energy, roughly half the ejecta mass times velocity squared with velocities near a fifth of light speed, is of order ten to the fifty-first ergs for a few hundredths of a solar mass. Radioactive heating per gram from r-process decay then sets kilonova luminosity near ten to the forty-second ergs per second at one day.",
+       "claimIds": [
+        "C03"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "dodelson-schmidt-3e",
+         "locator": "ch. on kilonovae and r-process ejecta"
+        },
+        {
+         "sourceId": "carroll-ostlie-2e",
+         "locator": "ch. on neutron stars and compact-object mergers"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "limits",
+     "title": "Open questions after one event",
+     "bullets": [
+      {
+       "text": "Whether the remnant was a hypermassive neutron star surviving seconds to hours or collapsed promptly to a black hole is unresolved; the total mass sits near the threshold, and kilonova and burst properties pull in different directions. A Galactic or nearer event with post-merger gravitational-wave detection would settle the question directly.",
+       "claimIds": [
+        "C09"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "dodelson-schmidt-3e",
+         "locator": "ch. on multi-messenger astronomy"
+        }
+       ]
+      },
+      {
+       "text": "One event cannot give the merger rate, delay-time distribution, or the fraction of r-process elements mergers supply versus rare supernovae; those need populations with selection effects modelled. GW170817 proved the channel operates and can dominate; how much it dominates is a census question still being answered.",
+       "claimIds": [
+        "C04"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "dodelson-schmidt-3e",
+         "locator": "ch. on kilonovae and r-process ejecta"
+        }
+       ]
+      },
+      {
+       "text": "Follow-up is the bottleneck: localisations of tens to hundreds of square degrees, kilonovae fading in days, and daylight and weather constraints mean many mergers get no counterpart. Galaxy-targeted tiling, wide-field surveys, and rapid alerts are engineering requirements that decide how much multi-messenger science actually happens.",
+       "claimIds": [
+        "C10"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "dodelson-schmidt-3e",
+         "locator": "ch. on multi-messenger astronomy"
+        }
+       ]
+      },
+      {
+       "text": "Neutrino and high-energy cosmic-ray counterparts were sought and not detected for GW170817, setting fluence limits rather than measurements. Non-detections still constrain jet baryon loading and particle acceleration, but the field's next leap needs a nearer event or more sensitive instruments across all messengers simultaneously.",
+       "claimIds": [
+        "C11"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "dodelson-schmidt-3e",
+         "locator": "ch. on multi-messenger astronomy"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "diagrams": [
+    {
+     "id": "d1",
+     "title": "GW170817 multi-messenger timeline",
+     "kind": "timeline",
+     "spec": "x: log time since merger (s) from 10^-1 to 10^8, log scale declared; merger t = 0 shown as a labelled origin arrow at the left edge, not as a point on the log axis; markers: GRB 170817A +1.7 s, kilonova found about 11 h (about 4 x 10^4 s), X-ray/radio rise to about 150 d (about 1.3 x 10^7 s), VLBI motion about 230 d (about 2.0 x 10^7 s); annotate messenger and facility class for each; values as reported for the 2017 event.",
+     "caption": "Waves, gamma rays, kilonova, and afterglow arrived on timescales from seconds to months.",
+     "alt": "Schematic timeline figure — GW170817 multi-messenger timeline: Waves, gamma rays, kilonova, and afterglow arrived on timescales from seconds to months.",
+     "labels": {
+      "x": "Time since merger (seconds, log scale)",
+      "y": "Messenger",
+      "series": "Gamma-ray burst, kilonova, X-ray and radio afterglow, VLBI motion"
+     }
+    },
+    {
+     "id": "d2",
+     "title": "Kilonova colour evolution schematic",
+     "kind": "spectrum",
+     "spec": "x: wavelength 300 to 2500 nm, log scale declared; y: relative flux (arbitrary units); curves at 1 d (blue peak), 3 d (intermediate), 7 d (red/infrared peak) computed as blackbody-like curves with falling temperature 8000 K to 3000 K plus high red opacity; label schematic, broad features not shown.",
+     "caption": "The kilonova reddened within days as lanthanide-rich ejecta dominated, unlike ordinary supernovae. Schematic figure with illustrative values, not a measured dataset.",
+     "alt": "Schematic spectrum figure — Kilonova colour evolution schematic: The kilonova reddened within days as lanthanide-rich ejecta dominated, unlike ordinary supernovae.",
+     "labels": {
+      "x": "Wavelength (nm, log scale)",
+      "y": "Relative flux",
+      "series": "Kilonova at 1, 3 and 7 days reddening as temperature falls"
+     }
+    }
+   ],
+   "code": null,
+   "practice": {
+    "title": "Speed-of-gravity bound",
+    "prompt": "Gravitational waves and gamma rays from a merger 40 Mpc away arrive 1.7 s apart. Assuming simultaneous emission, estimate the fractional speed difference |v_GW - c|/c. Use 1 Mpc = 3.086e22 m and c = 2.998e8 m/s.",
+    "checker": {
+     "type": "numeric",
+     "expected": 4.1e-16,
+     "tolerance": 1.5e-16,
+     "unit": "dimensionless"
+    },
+    "rubric": [
+     "Computes light-travel time over 40 Mpc, about 4.1e15 s",
+     "Divides 1.7 s by travel time",
+     "Obtains a few times 10^-16, order 10^-15 bound",
+     "Notes intrinsic emission delay weakens the bound"
+    ],
+    "solution": "Travel time = 40×3.086e22 / 2.998e8 ≈ 4.1e15 s. Fractional difference ≈ 1.7/4.1e15 ≈ 4×10^-16, so allowing intrinsic delay the bound is of order 10^-15: gravity and light travel at the same speed to that precision."
+   },
+   "cards": [
+    {
+     "id": "k1",
+     "front": "GW170817 system and distance?",
+     "back": "Binary neutron stars, total ~2.74 Msun, about 40 Mpc, August 2017.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "ch. on multi-messenger astronomy"
+      }
+     ]
+    },
+    {
+     "id": "k2",
+     "front": "Gamma-ray counterpart and delay?",
+     "back": "GRB 170817A, weak short burst, about 1.7 s after merger.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "chapters on gravitational waves and multi-messenger astronomy"
+      }
+     ]
+    },
+    {
+     "id": "k3",
+     "front": "What powers a kilonova?",
+     "back": "Radioactive decay of freshly synthesised r-process ejecta.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "ch. on kilonovae and r-process ejecta"
+      },
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on neutron stars and compact-object mergers"
+      }
+     ]
+    },
+    {
+     "id": "k4",
+     "front": "Evidence for heavy elements?",
+     "back": "Red colours and spectra indicating lanthanide-rich, high-opacity ejecta, with strontium identified; not resolved gold or platinum lines.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "ch. on kilonovae and r-process ejecta"
+      },
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on neutron stars and compact-object mergers"
+      }
+     ]
+    },
+    {
+     "id": "k5",
+     "front": "Speed-of-gravity bound?",
+     "back": "Fractional difference from c below roughly 10⁻¹⁵.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "baumann-cosmology",
+       "locator": "ch. on gravitational waves"
+      }
+     ]
+    },
+    {
+     "id": "k6",
+     "front": "Afterglow behaviour and meaning?",
+     "back": "Radio/X-ray rose for months: off-axis structured jet.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "ch. on multi-messenger astronomy"
+      },
+      {
+       "sourceId": "longair-high-energy-3e",
+       "locator": "ch. on gamma-ray bursts and relativistic jets"
+      }
+     ]
+    },
+    {
+     "id": "k7",
+     "front": "What do tides constrain?",
+     "back": "Neutron-star radii and equation of state via deformability.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "ch. on neutron-star equation of state"
+      },
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on neutron stars and the equation of state"
+      }
+     ]
+    },
+    {
+     "id": "k8",
+     "front": "Host galaxy and its use?",
+     "back": "NGC 4993; redshift enabled the standard-siren H0 estimate.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "ch. on standard sirens"
+      }
+     ]
+    },
+    {
+     "id": "k9",
+     "front": "Remnant known?",
+     "back": "No; hypermassive neutron star vs prompt black hole unresolved.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "ch. on multi-messenger astronomy"
+      }
+     ]
+    },
+    {
+     "id": "k10",
+     "front": "Practical bottleneck?",
+     "back": "Rapid localisation and follow-up before counterparts fade.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "ch. on multi-messenger astronomy"
+      }
+     ]
+    },
+    {
+     "id": "k11",
+     "front": "Neutrino counterpart to GW170817?",
+     "back": "None detected; non-detection set fluence limits on jet baryon loading and particle acceleration.",
+     "claimIds": [
+      "C11"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "longair-high-energy-3e",
+       "locator": "ch. on gamma-ray bursts and relativistic jets"
+      },
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "chapters on gravitational waves and multi-messenger astronomy"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q1",
+     "question": "GRB 170817A was unusually weak mainly because:",
+     "options": [
+      "gamma rays were absorbed by dust",
+      "no jet was launched at all",
+      "the merger was extremely distant",
+      "the jet was viewed off-axis"
+     ],
+     "answerIndex": 3,
+     "explanation": "Off-axis viewing suppresses beamed emission.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "longair-high-energy-3e",
+       "locator": "ch. on gamma-ray bursts and relativistic jets"
+      },
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "chapters on gravitational waves and multi-messenger astronomy"
+      }
+     ]
+    },
+    {
+     "id": "q2",
+     "question": "Kilonova reddening indicates:",
+     "options": [
+      "a cooling ordinary supernova shell",
+      "dust formation in the host galaxy",
+      "lanthanide-rich, opaque ejecta",
+      "microwave foreground contamination"
+     ],
+     "answerIndex": 2,
+     "explanation": "Heavy r-process material blocks blue light.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "ch. on kilonovae and r-process ejecta"
+      },
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on neutron stars and compact-object mergers"
+      }
+     ]
+    },
+    {
+     "id": "q3",
+     "question": "The 1.7 s delay bounds speed difference because travel time was:",
+     "options": [
+      "about 4×10¹⁵ seconds over 40 Mpc",
+      "unknown without a host galaxy",
+      "set by detector calibration alone",
+      "about 1.7 seconds over 40 Mpc"
+     ],
+     "answerIndex": 0,
+     "explanation": "Fractional difference is delay over travel time.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "baumann-cosmology",
+       "locator": "ch. on gravitational waves"
+      }
+     ]
+    },
+    {
+     "id": "q4",
+     "question": "Tidal deformability is measured from:",
+     "options": [
+      "host galaxy stellar population",
+      "late-inspiral waveform phase",
+      "kilonova colour at one week",
+      "radio afterglow rise time"
+     ],
+     "answerIndex": 1,
+     "explanation": "Tides shift the phase before merger.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "ch. on neutron-star equation of state"
+      },
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on neutron stars and the equation of state"
+      }
+     ]
+    },
+    {
+     "id": "q5",
+     "question": "Virgo's contribution to localisation was:",
+     "options": [
+      "detecting the gamma-ray burst first",
+      "weak/null response shrinking area",
+      "imaging the kilonova in optical light",
+      "measuring the host galaxy redshift"
+     ],
+     "answerIndex": 1,
+     "explanation": "Antenna-pattern nulls constrain position.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "ch. on multi-messenger astronomy"
+      }
+     ]
+    },
+    {
+     "id": "q6",
+     "question": "An ejecta mass of a few hundredths of a solar mass, at observed merger rates, implies mergers are:",
+     "options": [
+      "major r-process contributors",
+      "negligible heavy-element producers",
+      "sources of no heavy elements at all",
+      "remnants with no compact object"
+     ],
+     "answerIndex": 0,
+     "explanation": "Rates times yield can supply Galactic r-process.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "ch. on kilonovae and r-process ejecta"
+      }
+     ]
+    },
+    {
+     "id": "q7",
+     "question": "Rising radio afterglow for months signals:",
+     "options": [
+      "thermal emission from the host nucleus",
+      "a second merger in the same galaxy",
+      "off-axis jet cone widening into view",
+      "detector noise correlated across sites"
+     ],
+     "answerIndex": 2,
+     "explanation": "Structured jet geometry explains the slow rise.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "ch. on multi-messenger astronomy"
+      },
+      {
+       "sourceId": "longair-high-energy-3e",
+       "locator": "ch. on gamma-ray bursts and relativistic jets"
+      }
+     ]
+    },
+    {
+     "id": "q8",
+     "question": "The remnant question would be settled by:",
+     "options": [
+      "deeper kilonova photometry alone",
+      "longer radio afterglow monitoring",
+      "longer gamma-ray burst monitoring",
+      "post-merger gravitational-wave detection"
+     ],
+     "answerIndex": 3,
+     "explanation": "Post-merger oscillations reveal a surviving neutron star.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "ch. on multi-messenger astronomy"
+      }
+     ]
+    }
+   ],
+   "coverage": [
+    {
+     "claimId": "C01",
+     "cardIds": [
+      "k1"
+     ],
+     "quizIds": [
+      "q5"
+     ]
+    },
+    {
+     "claimId": "C02",
+     "cardIds": [
+      "k2"
+     ],
+     "quizIds": [
+      "q1"
+     ]
+    },
+    {
+     "claimId": "C03",
+     "cardIds": [
+      "k3"
+     ],
+     "quizIds": []
+    },
+    {
+     "claimId": "C04",
+     "cardIds": [
+      "k4"
+     ],
+     "quizIds": [
+      "q2",
+      "q6"
+     ]
+    },
+    {
+     "claimId": "C05",
+     "cardIds": [
+      "k5"
+     ],
+     "quizIds": [
+      "q3"
+     ]
+    },
+    {
+     "claimId": "C06",
+     "cardIds": [
+      "k6"
+     ],
+     "quizIds": [
+      "q7"
+     ]
+    },
+    {
+     "claimId": "C07",
+     "cardIds": [
+      "k7"
+     ],
+     "quizIds": [
+      "q4"
+     ]
+    },
+    {
+     "claimId": "C08",
+     "cardIds": [
+      "k8"
+     ],
+     "quizIds": []
+    },
+    {
+     "claimId": "C09",
+     "cardIds": [
+      "k9"
+     ],
+     "quizIds": [
+      "q8"
+     ]
+    },
+    {
+     "claimId": "C10",
+     "cardIds": [
+      "k10"
+     ],
+     "quizIds": []
+    },
+    {
+     "claimId": "C11",
+     "cardIds": [
+      "k11"
+     ],
+     "quizIds": []
+    }
+   ],
+   "sources": [
+    {
+     "sourceId": "dodelson-schmidt-3e",
+     "note": "Post-2017 GW170817 event, standard sirens and remnant status as of the 2025 edition."
+    },
+    {
+     "sourceId": "longair-high-energy-3e",
+     "note": "Pre-2017 short gamma-ray burst and relativistic-jet background only; not a source for the 2017 event itself."
+    },
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "note": "Neutron-star equation of state, tides and merger-ejecta background; pre-event physics, not 2017 event facts."
+    },
+    {
+     "sourceId": "baumann-cosmology",
+     "note": "Speed-of-gravity constraint."
+    }
+   ],
+   "datedFacts": [
+    {
+     "fact": "GW170817 merger and GRB 170817A 1.7 s later; kilonova in NGC 4993",
+     "asOf": "2017-08-17",
+     "sourceId": "dodelson-schmidt-3e"
+    },
+    {
+     "fact": "GW170817 remnant nature, hypermassive neutron star versus prompt black hole, unresolved as assessed in Dodelson & Schmidt 3rd ed.",
+     "asOf": "2025",
+     "sourceId": "dodelson-schmidt-3e"
+    }
+   ],
+   "codeNaReason": "The quantitative work here is the delay/speed-constraint calculation in the practice problem; waveform analysis is covered in AS89."
+  },
+  {
+   "id": "AS92",
+   "slug": "time-domain-astronomy",
+   "title": "Time-domain astronomy: transients, surveys, alerts",
+   "half": "astronomy",
+   "sectionId": "astronomy-i",
+   "sectionTitle": "Multi-messenger & data",
+   "prereqs": [
+    "AS07",
+    "AS52",
+    "AS57"
+   ],
+   "accelerated": false,
+   "hours": 3.5,
+   "question": "How do surveys discover, classify, and follow up transients fast enough that the classification is still useful?",
+   "summary": "Modern surveys image the sky repeatedly and stream alerts within minutes. Classification from light-curve shape, colour, and host context, under severe follow-up scarcity, is the core skill of time-domain astronomy.",
+   "entry": {
+    "invitation": "The sky is not static: stars explode, asteroids streak past, black holes flare. Surveys now photograph huge areas every few nights and announce anything that changed, millions of alerts at a time.",
+    "whyItMatters": "Transients are where much of discovery happens, from supernova cosmology to kilonovae. The challenge is triage: deciding within hours which alerts deserve scarce telescope time before they fade.",
+    "shortAnswer": "Time-domain astronomy rests on difference imaging: each new exposure is subtracted from a reference template, leaving only sources that changed. Detection pipelines measure position, brightness, and shape, filter artefacts and known asteroids, and issue alerts with light-curve history attached, ideally within minutes. The alert stream mixes everything: variable stars, supernovae of many types, gamma-ray burst afterglows, tidal disruption events where a star is shredded by a black hole, kilonovae, fast blue optical transients, and moving solar-system objects. Classification uses rise and decline rates in magnitudes per day, colour and its evolution, peak luminosity given a host redshift, and host-galaxy type and offset. Machine-learning classifiers trained on labelled samples output class probabilities, but training sets are biased toward bright, well-followed events, so probabilities need calibration and human vetting for rare classes. Spectroscopy remains the gold standard and the bottleneck: a single spectrum can settle what photometry argues about, but spectrographs can follow only a tiny fraction of alerts. Survey design trades area, depth, cadence, and filter choice against the science: cadence of days catches supernovae, hours catch kilonovae and afterglows, and colour information breaks degeneracies that a single band cannot.",
+    "canSay": [
+     "Difference imaging plus rapid alerts turn surveys into transient discovery machines.",
+     "Light-curve rate, colour, luminosity, and host context classify most transients.",
+     "Spectroscopic follow-up is the bottleneck; triage quality decides science yield."
+    ],
+    "shouldNotClaim": [
+     "Do not treat classifier probabilities as calibrated truth without checking.",
+     "Do not classify from one epoch or one band when colour evolution matters.",
+     "Do not ignore selection effects in transient rate estimates."
+    ],
+    "whereThisLands": "The field's skill is decision-making under fading light: extract maximum classification information per hour, and spend spectroscopy where it changes the conclusion."
+   },
+   "claims": [
+    {
+     "id": "C01",
+     "claim": "Difference imaging against reference templates isolates variable and transient sources for alert generation."
+    },
+    {
+     "id": "C02",
+     "claim": "Alert streams mix supernovae, kilonovae, afterglows, tidal disruption events, variable stars, and asteroids."
+    },
+    {
+     "id": "C03",
+     "claim": "Rise/decline rates, colour evolution, peak luminosity, and host properties are primary classification features."
+    },
+    {
+     "id": "C04",
+     "claim": "Type Ia supernovae decline about 0.1 mag/day after peak initially; kilonovae fade and redden much faster."
+    },
+    {
+     "id": "C05",
+     "claim": "Machine-learning classifiers inherit training-set biases toward bright, well-followed events."
+    },
+    {
+     "id": "C06",
+     "claim": "Spectroscopy is the classification gold standard and the follow-up bottleneck."
+    },
+    {
+     "id": "C07",
+     "claim": "Survey cadence, depth, area, and filter choice trade against each other for a given science goal."
+    },
+    {
+     "id": "C08",
+     "claim": "Selection effects—detection efficiency versus magnitude, cadence gaps, host extinction—must be modelled for rates."
+    },
+    {
+     "id": "C09",
+     "claim": "Fast transients evolving in hours require rapid-response follow-up, ideally within a night."
+    },
+    {
+     "id": "C10",
+     "claim": "Anomaly detection on alert streams is how genuinely new transient classes are found."
+    }
+   ],
+   "sections": [
+    {
+     "id": "mechanism",
+     "title": "From pixels to alerts",
+     "bullets": [
+      {
+       "text": "Difference imaging aligns and matches the point-spread function of a new exposure to a deep reference template, then subtracts, cancelling static stars and galaxies. Residual point sources are candidate transients or variables; their flux, position, and shape statistics, plus cross-matches to catalogues of known stars and asteroids, populate an alert packet within minutes.",
+       "claimIds": [
+        "C01"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "carroll-ostlie-2e",
+         "locator": "ch. on transient surveys"
+        }
+       ]
+      },
+      {
+       "text": "The transient zoo spans timescales: gamma-ray burst afterglows fade as power laws over hours to days, kilonovae peak in a day and redden within a week, supernovae evolve over weeks to months, and tidal disruption events glow for months near galaxy nuclei. Timescale alone separates many classes before any spectrum exists.",
+       "claimIds": [
+        "C02"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "longair-high-energy-3e",
+         "locator": "ch. on explosive transients"
+        }
+       ]
+      },
+      {
+       "text": "Colour is temperature and composition in disguise: a hot, blue, fast transient suggests shock cooling or a kilonova's early phase, while rapid reddening flags lanthanide-rich ejecta or dust. Two filters observed near-simultaneously are worth far more than one filter twice, because colour evolution breaks degeneracies single-band light curves cannot.",
+       "claimIds": [
+        "C03"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "ryden-peterson",
+         "locator": "ch. on supernovae and transients"
+        }
+       ]
+      },
+      {
+       "text": "Host context is a prior: a transient in a star-forming galaxy's disk is likely a core-collapse supernova, one offset in an elliptical's halo favours Type Ia or a kilonova, and a nuclear flare suggests tidal disruption or active-galaxy variability. Offsets and host type enter classifiers as features with real discriminating power.",
+       "claimIds": [
+        "C03"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "sparke-gallagher-2e",
+         "locator": "ch. on supernova hosts"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "evidence",
+     "title": "Classification in practice",
+     "bullets": [
+      {
+       "text": "Type Ia supernovae rise in about eighteen days and decline roughly a tenth of a magnitude per day after peak, with colour evolution standardised for cosmology. Core-collapse events show plateaus or slower declines and prefer star-forming hosts, while superluminous supernovae reach ten times typical peak luminosity with slow evolution.",
+       "claimIds": [
+        "C04"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "carroll-ostlie-2e",
+         "locator": "ch. on supernova classification"
+        }
+       ]
+      },
+      {
+       "text": "Kilonovae are the speed extreme among optical transients: peak within a day, fading near a magnitude per day and reddening from blue to infrared within a week. That signature, from AS91, is how gravitational-wave follow-up distinguishes a counterpart from the dozens of unrelated supernovae in the same localisation volume.",
+       "claimIds": [
+        "C04"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "dodelson-schmidt-3e",
+         "locator": "ch. on transients and classification"
+        }
+       ]
+      },
+      {
+       "text": "Machine-learning classifiers ingest light-curve features, colours, host properties, and sometimes image cutouts, returning class probabilities in seconds for millions of alerts. Their training sets over-represent bright nearby events with spectra, so performance degrades for faint, high-redshift, or rare classes exactly where discovery value is highest.",
+       "claimIds": [
+        "C05"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "dodelson-schmidt-3e",
+         "locator": "ch. on astrostatistics and classification"
+        }
+       ]
+      },
+      {
+       "text": "A single low-resolution spectrum identifies broad features, expansion velocities from line widths, and redshift, settling classes photometry leaves ambiguous. Because spectrograph time follows only a small fraction of alerts, target selection, often classifier probability plus brightness plus rarity, is itself a scientific decision with selection consequences.",
+       "claimIds": [
+        "C06"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "ryden-peterson",
+         "locator": "ch. on spectroscopy"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "quantitative",
+     "title": "Rates, cadence, completeness",
+     "bullets": [
+      {
+       "text": "Survey grasp, area times depth, sets discovery volume, while cadence sets which timescales are sampled: three-day cadence characterises supernovae but can miss a kilonova entirely. Filter allocation trades colour information against revisit rate, so survey strategy is an optimisation over competing science cases with quantified metrics, not a single best design.",
+       "claimIds": [
+        "C07"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "carroll-ostlie-2e",
+         "locator": "ch. on survey design"
+        }
+       ]
+      },
+      {
+       "text": "Volumetric rates require completeness corrections: detection efficiency falls near the limiting magnitude, cadence gaps lose fast events, and host-galaxy dust hides a fraction entirely. Injection of fake transients into real images measures recovery fraction as a function of magnitude and timescale, the same selection modelling as gravitational-wave populations in AS90.",
+       "claimIds": [
+        "C08"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "dodelson-schmidt-3e",
+         "locator": "ch. on selection effects"
+        }
+       ]
+      },
+      {
+       "text": "Decline rate arithmetic is the first classifier: fading from magnitude eighteen to twenty in two days is 1.0 magnitudes per day, far too fast for a normal Type Ia after peak and, with rapid reddening, kilonova-like. Rates must be computed in flux-aware ways when errors grow as sources fade toward detection limits.",
+       "claimIds": [
+        "C04"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "ryden-peterson",
+         "locator": "ch. on light curves"
+        }
+       ]
+      },
+      {
+       "text": "Alert latency matters quantitatively for fast transients: an afterglow fading as time to the minus one loses half its flux when response time doubles. Pipelines therefore budget minutes from shutter close to alert, and robotic telescopes slew on classifier triggers without waiting for human approval during the night.",
+       "claimIds": [
+        "C09"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "longair-high-energy-3e",
+         "locator": "ch. on gamma-ray burst afterglows"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "limits",
+     "title": "Bias, rarity, and the unknown",
+     "bullets": [
+      {
+       "text": "Classifier probabilities are only as calibrated as their validation on representative data; a quoted ninety percent Type Ia probability trained on bright events may be far lower at the survey limit. Reporting calibration curves by magnitude and class, and vetting high-value candidates with spectra, keeps triage honest under distribution shift.",
+       "claimIds": [
+        "C05"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "dodelson-schmidt-3e",
+         "locator": "ch. on classification calibration"
+        }
+       ]
+      },
+      {
+       "text": "Rare and new classes hide where classifiers are confident they are something else, so anomaly detection flags alerts poorly fit by every known class or lying in sparse feature space. Fast blue optical transients and other recent classes emerged this way; a pipeline that only ever confirms known classes cannot discover new ones.",
+       "claimIds": [
+        "C10"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "dodelson-schmidt-3e",
+         "locator": "ch. on transients and classification"
+        }
+       ]
+      },
+      {
+       "text": "Photometric classification without redshift confuses luminosity with distance: a faint nearby kilonova and a luminous distant supernova can share apparent magnitudes and timescales. Host-galaxy photometric redshifts, with stated uncertainties, are therefore part of the classification evidence, not an optional extra added afterward.",
+       "claimIds": [
+        "C03"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "sparke-gallagher-2e",
+         "locator": "ch. on galaxy distances"
+        }
+       ]
+      },
+      {
+       "text": "As survey alert rates grow toward millions per night, human inspection covers a vanishing fraction, shifting quality control to automated artefact rejection and statistical monitoring. The failure mode to guard is silent: a pipeline change that stops alerting on a real class looks, from inside, exactly like a quiet sky.",
+       "claimIds": [
+        "C01"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "dodelson-schmidt-3e",
+         "locator": "ch. on survey pipelines"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "diagrams": [
+    {
+     "id": "d1",
+     "title": "Transient light-curve zoo",
+     "kind": "plot",
+     "spec": "x: days since peak -20 to 100, symlog or broken axis declared; y: magnitude offset from peak 0 to 6 (fainter downward, labelled); curves: Type Ia (rise 18 d, decline 0.1 mag/d), core-collapse plateau, kilonova (peak 1 d, fade ~1 mag/d), GRB afterglow power-law, tidal disruption (slow, months); schematic templates labelled.",
+     "caption": "Timescale and decline rate separate transient classes before spectra exist. Schematic figure with illustrative values, not a measured dataset.",
+     "alt": "Schematic plot figure — Transient light-curve zoo: Timescale and decline rate separate transient classes before spectra exist.",
+     "labels": {
+      "x": "Days since peak",
+      "y": "Magnitude offset from peak (fainter downward)",
+      "series": "Type Ia, core-collapse plateau, kilonova, GRB afterglow, tidal disruption"
+     }
+    },
+    {
+     "id": "d2",
+     "title": "Colour-magnitude evolution",
+     "kind": "plot",
+     "spec": "x: g-r colour -0.5 to 2.0 mag; y: absolute magnitude -22 to -12 (brighter up, labelled); tracks: Type Ia loop, kilonova fast redward dive, superluminous supernova bright blue, tidal disruption blue nuclear; arrows show time direction; schematic tracks labelled.",
+     "caption": "Colour evolution plus peak luminosity classify transients that single-band light curves confuse. Schematic figure with illustrative values, not a measured dataset.",
+     "alt": "Schematic plot figure — Colour-magnitude evolution: Colour evolution plus peak luminosity classify transients that single-band light curves confuse.",
+     "labels": {
+      "x": "g−r colour (magnitudes)",
+      "y": "Absolute magnitude (brighter upward)",
+      "series": "Type Ia loop, kilonova redward dive, superluminous supernova, tidal disruption"
+     }
+    }
+   ],
+   "code": {
+    "language": "python",
+    "title": "Rule-based transient triage",
+    "code": "def classify(decline_mag_per_day, colour_change, host_offset_kpc, nuclear):\n    \"\"\"Toy triage from light-curve features; returns ranked guesses.\"\"\"\n    scores = {\"kilonova\": 0, \"type Ia\": 0, \"core-collapse\": 0, \"TDE\": 0}\n    if decline_mag_per_day > 0.5: scores[\"kilonova\"] += 2\n    if colour_change > 1.0: scores[\"kilonova\"] += 2      # rapid reddening\n    if 0.05 < decline_mag_per_day < 0.2: scores[\"type Ia\"] += 2\n    if decline_mag_per_day < 0.05 and not nuclear: scores[\"core-collapse\"] += 1\n    if nuclear and decline_mag_per_day < 0.05: scores[\"TDE\"] += 2\n    if host_offset_kpc > 10: scores[\"kilonova\"] += 1; scores[\"type Ia\"] += 1\n    return sorted(scores.items(), key=lambda kv: -kv[1])\n\nprint(classify(0.9, 1.5, 15, False))   # fast, reddening, offset\nprint(classify(0.1, 0.2, 5, False))    # classic Type Ia decline\nprint(classify(0.02, 0.0, 0, True))    # slow nuclear flare",
+    "explanation": "A transparent rule-based triage shows which features drive classification; production systems replace rules with trained classifiers but must audit the same features for bias."
+   },
+   "practice": {
+    "title": "Decline rate and classification",
+    "prompt": "A transient fades from magnitude 18.0 to 20.0 in 2 days after peak while reddening rapidly, offset from an elliptical host. Compute its decline rate in mag/day and give the most likely class with reasoning.",
+    "checker": {
+     "type": "numeric",
+     "expected": 1.0,
+     "tolerance": 0.1,
+     "unit": "mag/day"
+    },
+    "rubric": [
+     "Decline rate 2.0 mag / 2 d = 1.0 mag/day",
+     "Notes this is far faster than a normal Type Ia post-peak decline near 0.1 mag/day",
+     "Uses rapid reddening and elliptical offset as evidence",
+     "Favours kilonova-like fast transient, requests spectrum/colour follow-up"
+    ],
+    "solution": "Rate = (20.0-18.0)/2 = 1.0 mag/day, ten times a typical Type Ia post-peak decline and matching kilonova fading. With rapid reddening and an offset elliptical host, a kilonova-like fast transient is favoured over a normal supernova; urgent colour photometry and spectroscopy should confirm before it fades."
+   },
+   "cards": [
+    {
+     "id": "k1",
+     "front": "What is difference imaging?",
+     "back": "Subtracting a reference template from a new exposure to isolate changed sources.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on transient surveys"
+      }
+     ]
+    },
+    {
+     "id": "k2",
+     "front": "Name five alert-stream classes.",
+     "back": "Supernovae, kilonovae, GRB afterglows, TDEs, variable stars, asteroids.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "ch. on transients and classification"
+      }
+     ]
+    },
+    {
+     "id": "k3",
+     "front": "Primary classification features?",
+     "back": "Decline rate, colour evolution, peak luminosity, host type and offset.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ryden-peterson",
+       "locator": "ch. on supernovae and transients"
+      }
+     ]
+    },
+    {
+     "id": "k4",
+     "front": "Kilonova vs Type Ia decline?",
+     "back": "Kilonova ~1 mag/day with rapid reddening; Ia ~0.1 mag/day after peak.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "ch. on transients and classification"
+      }
+     ]
+    },
+    {
+     "id": "k5",
+     "front": "Classifier training bias?",
+     "back": "Bright, well-followed events over-represented; faint/rare classes degrade.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "ch. on astrostatistics and classification"
+      }
+     ]
+    },
+    {
+     "id": "k6",
+     "front": "Why is spectroscopy the bottleneck?",
+     "back": "It settles classification but can follow only a tiny alert fraction.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ryden-peterson",
+       "locator": "ch. on spectroscopy"
+      }
+     ]
+    },
+    {
+     "id": "k7",
+     "front": "Survey design trade-offs?",
+     "back": "Area, depth, cadence, and filters compete for a given science goal.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on survey design"
+      }
+     ]
+    },
+    {
+     "id": "k8",
+     "front": "How are rates corrected?",
+     "back": "Inject fake transients to measure recovery versus magnitude/timescale.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "ch. on selection effects"
+      }
+     ]
+    },
+    {
+     "id": "k9",
+     "front": "Why does alert latency matter?",
+     "back": "Fast afterglows fade as power laws; doubling delay halves flux.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "longair-high-energy-3e",
+       "locator": "ch. on gamma-ray burst afterglows"
+      }
+     ]
+    },
+    {
+     "id": "k10",
+     "front": "How are new classes found?",
+     "back": "Anomaly detection flagging alerts no known class fits.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "ch. on classification calibration"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q1",
+     "question": "Difference imaging isolates transients by:",
+     "options": [
+      "subtracting a reference template image",
+      "averaging all exposures into one deep image",
+      "removing every source with a catalogue match",
+      "filtering alerts by host-galaxy type alone"
+     ],
+     "answerIndex": 0,
+     "explanation": "Static sky cancels; changed sources remain.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on transient surveys"
+      }
+     ]
+    },
+    {
+     "id": "q2",
+     "question": "Rapid fading plus rapid reddening most suggests:",
+     "options": [
+      "a tidal disruption event flare",
+      "a kilonova-like fast transient",
+      "a variable star in the Milky Way",
+      "a normal Type Ia supernova"
+     ],
+     "answerIndex": 1,
+     "explanation": "Kilonovae fade ~1 mag/day and redden within a week.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "ch. on transients and classification"
+      }
+     ]
+    },
+    {
+     "id": "q3",
+     "question": "Classifier probabilities need calibration because training sets are:",
+     "options": [
+      "identical to the live alert stream",
+      "drawn uniformly from all transients",
+      "labelled without any spectroscopy",
+      "biased to bright, followed events"
+     ],
+     "answerIndex": 3,
+     "explanation": "Distribution shift degrades faint/rare-class performance.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "ch. on classification calibration"
+      }
+     ]
+    },
+    {
+     "id": "q4",
+     "question": "A nuclear, slow, blue flare most suggests:",
+     "options": [
+      "an offset kilonova counterpart",
+      "a core-collapse supernova plateau",
+      "a tidal disruption event",
+      "a moving solar-system asteroid"
+     ],
+     "answerIndex": 2,
+     "explanation": "Nuclear location plus slow evolution fits TDEs.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ryden-peterson",
+       "locator": "ch. on supernovae and transients"
+      }
+     ]
+    },
+    {
+     "id": "q5",
+     "question": "Three-day cadence risks missing kilonovae because they:",
+     "options": [
+      "emit only in radio wavelengths",
+      "appear only inside galaxy nuclei",
+      "peak and fade within a week",
+      "evolve over several years slowly"
+     ],
+     "answerIndex": 2,
+     "explanation": "Fast evolution needs hour-to-day sampling.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "ch. on transients and classification"
+      }
+     ]
+    },
+    {
+     "id": "q6",
+     "question": "Volumetric rates require completeness corrections measured by:",
+     "options": [
+      "using only spectroscopically confirmed events",
+      "counting alerts above a magnitude cut",
+      "assuming detection efficiency is unity",
+      "injecting fake transients into real images"
+     ],
+     "answerIndex": 3,
+     "explanation": "Recovery fraction versus magnitude/timescale is measured.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "ch. on selection effects"
+      }
+     ]
+    },
+    {
+     "id": "q7",
+     "question": "Anomaly detection matters because new classes appear as:",
+     "options": [
+      "the brightest alerts in the stream",
+      "alerts poorly fit by every known class",
+      "events with perfect classifier scores",
+      "transients in elliptical host galaxies"
+     ],
+     "answerIndex": 1,
+     "explanation": "Known-class classifiers cannot discover new classes.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "ch. on astrostatistics and classification"
+      }
+     ]
+    },
+    {
+     "id": "q8",
+     "question": "Without a redshift, classification confuses:",
+     "options": [
+      "luminosity confused with distance",
+      "host offset with nuclear position",
+      "alert latency with cadence",
+      "colour with decline rate"
+     ],
+     "answerIndex": 0,
+     "explanation": "Apparent magnitude mixes intrinsic power and distance.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "sparke-gallagher-2e",
+       "locator": "ch. on galaxy distances"
+      }
+     ]
+    }
+   ],
+   "coverage": [
+    {
+     "claimId": "C01",
+     "cardIds": [
+      "k1"
+     ],
+     "quizIds": [
+      "q1"
+     ]
+    },
+    {
+     "claimId": "C02",
+     "cardIds": [
+      "k2"
+     ],
+     "quizIds": []
+    },
+    {
+     "claimId": "C03",
+     "cardIds": [
+      "k3"
+     ],
+     "quizIds": [
+      "q4",
+      "q8"
+     ]
+    },
+    {
+     "claimId": "C04",
+     "cardIds": [
+      "k4"
+     ],
+     "quizIds": [
+      "q2"
+     ]
+    },
+    {
+     "claimId": "C05",
+     "cardIds": [
+      "k5"
+     ],
+     "quizIds": [
+      "q3"
+     ]
+    },
+    {
+     "claimId": "C06",
+     "cardIds": [
+      "k6"
+     ],
+     "quizIds": []
+    },
+    {
+     "claimId": "C07",
+     "cardIds": [
+      "k7"
+     ],
+     "quizIds": [
+      "q5"
+     ]
+    },
+    {
+     "claimId": "C08",
+     "cardIds": [
+      "k8"
+     ],
+     "quizIds": [
+      "q6"
+     ]
+    },
+    {
+     "claimId": "C09",
+     "cardIds": [
+      "k9"
+     ],
+     "quizIds": []
+    },
+    {
+     "claimId": "C10",
+     "cardIds": [
+      "k10"
+     ],
+     "quizIds": [
+      "q7"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "note": "Difference imaging and survey design."
+    },
+    {
+     "sourceId": "longair-high-energy-3e",
+     "note": "Gamma-ray burst afterglow fading."
+    },
+    {
+     "sourceId": "ryden-peterson",
+     "note": "Light curves, colour, and spectroscopy."
+    },
+    {
+     "sourceId": "sparke-gallagher-2e",
+     "note": "Host-galaxy context and distances."
+    },
+    {
+     "sourceId": "dodelson-schmidt-3e",
+     "note": "Classification, selection effects, and modern alert streams."
+    }
+   ],
+   "datedFacts": [
+    {
+     "fact": "Kilonova decline benchmark near 1 mag/day with rapid reddening from AT 2017gfo",
+     "asOf": "2017 event",
+     "sourceId": "dodelson-schmidt-3e"
+    },
+    {
+     "fact": "Survey alert rates growing toward millions per night in the Rubin era, with spectroscopy following only a small fraction",
+     "asOf": "mid-2020s",
+     "sourceId": "dodelson-schmidt-3e"
+    }
+   ]
+  },
+  {
+   "id": "AS93",
+   "slug": "astrostatistics-inference",
+   "title": "Astrostatistics: inference, hierarchical models, systematics",
+   "half": "astronomy",
+   "sectionId": "astronomy-i",
+   "sectionTitle": "Multi-messenger & data",
+   "prereqs": [
+    "AS12"
+   ],
+   "accelerated": true,
+   "hours": 4.0,
+   "question": "How do astronomers draw defensible conclusions from noisy, selected, systematics-dominated data?",
+   "summary": "Likelihoods, priors, hierarchical models, and selection functions are the machinery behind every measurement in this site. The unit separates statistical from systematic error and Bayesian from frequentist answers on the same data.",
+   "entry": {
+    "invitation": "Astronomical data arrive noisy, incomplete, and biased toward the bright and the nearby. Astrostatistics is how we turn that into measurements with honest error bars instead of wishful thinking.",
+    "whyItMatters": "Every claim in earlier units—distances, populations, tensions—rests on inference choices. Understanding priors, likelihoods, and selection effects is what lets a reader judge whether a quoted sigma means anything.",
+    "shortAnswer": "Inference starts with a likelihood: the probability of the data given parameters, encoding measurement noise. Frequentist methods ask how often an estimator would err over repeated experiments, giving confidence intervals with coverage properties. Bayesian methods combine likelihood with a prior to get a posterior probability for parameters given this data, summarised by credible intervals. With weak priors and Gaussian noise the two agree numerically; with boundaries, small samples, or informative priors they can differ, and the difference is information about assumptions, not a contradiction. Hierarchical models add a population level: individual objects draw parameters from a distribution whose hyperparameters are fitted jointly, pooling strength across noisy objects while propagating uncertainty, as in gravitational-wave populations. Selection effects enter through the detection probability: the likelihood must be normalised by the fraction of the population the survey would detect, or bright-object bias masquerades as astrophysics. Systematics—calibration, modelling, foregrounds—are handled as nuisance parameters with priors, marginalised rather than ignored. Model comparison via evidence or cross-validation penalises flexibility, guarding against overfitting. The practical skill is auditing an analysis: what was the likelihood, prior, selection model, and systematics budget, and would conclusions survive reasonable changes to each?",
+    "canSay": [
+     "Likelihood plus prior gives posterior; frequentist intervals answer a different question.",
+     "Hierarchical models pool noisy objects while propagating uncertainty.",
+     "Selection normalisation and systematics marginalisation are not optional extras."
+    ],
+    "shouldNotClaim": [
+     "Do not equate a credible interval with a confidence interval.",
+     "Do not quote sigma without asking about priors and systematics.",
+     "Do not fit populations without a selection model."
+    ],
+    "whereThisLands": "Good astrostatistics makes assumptions explicit and testable; the numbers are only as defensible as the likelihood, prior, and selection model behind them."
+   },
+   "claims": [
+    {
+     "id": "C01",
+     "claim": "The likelihood encodes probability of data given parameters and is the common core of both inference schools."
+    },
+    {
+     "id": "C02",
+     "claim": "Bayesian posteriors combine likelihood with prior; credible intervals state parameter probability given data and prior."
+    },
+    {
+     "id": "C03",
+     "claim": "Frequentist confidence intervals have coverage over repeated experiments and are not posterior probabilities."
+    },
+    {
+     "id": "C04",
+     "claim": "With weak priors and Gaussian noise, Bayesian and frequentist intervals nearly coincide; boundaries and informative priors separate them."
+    },
+    {
+     "id": "C05",
+     "claim": "Hierarchical models fit population hyperparameters jointly with individual object parameters, pooling information."
+    },
+    {
+     "id": "C06",
+     "claim": "Selection effects require normalising by detection probability, or biases masquerade as population properties."
+    },
+    {
+     "id": "C07",
+     "claim": "Systematic uncertainties are modelled as nuisance parameters and marginalised, not added as afterthoughts."
+    },
+    {
+     "id": "C08",
+     "claim": "Model evidence penalises flexibility automatically; cross-validation checks predictive performance."
+    },
+    {
+     "id": "C09",
+     "claim": "Look-elsewhere effects inflate significance when many hypotheses or sky positions are searched."
+    },
+    {
+     "id": "C10",
+     "claim": "Posterior predictive checks and simulation-based calibration test whether an inference pipeline recovers known truths."
+    }
+   ],
+   "sections": [
+    {
+     "id": "mechanism",
+     "title": "Likelihoods, priors, posteriors",
+     "bullets": [
+      {
+       "text": "A likelihood function assigns probability to the observed data for each parameter value, built from the noise model: Gaussian errors give the familiar chi-squared form, Poisson counts give a different shape, and correlated noise needs a covariance matrix. Getting the likelihood right, including correlations between data points, is prior to any school of inference.",
+       "claimIds": [
+        "C01"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "dodelson-schmidt-3e",
+         "locator": "ch. on likelihood and inference"
+        }
+       ]
+      },
+      {
+       "text": "Bayes' theorem multiplies likelihood by prior probability of parameters and normalises to a posterior. Priors encode genuine prior knowledge, physical bounds such as non-negative flux, or deliberate weakness; the posterior then supports direct probability statements, credible intervals, and marginalisation over nuisance parameters by integration.",
+       "claimIds": [
+        "C02"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "baumann-cosmology",
+         "locator": "ch. on Bayesian inference"
+        }
+       ]
+      },
+      {
+       "text": "Frequentist confidence intervals are constructed so that, over repeated experiments, the interval contains the true value a stated fraction of the time. A single realised ninety-five percent interval either contains the truth or not; assigning it ninety-five percent probability is the Bayesian statement, and conflating the two misreads both.",
+       "claimIds": [
+        "C03"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "ryden-peterson",
+         "locator": "ch. on statistical inference"
+        }
+       ]
+      },
+      {
+       "text": "For a Gaussian measurement with a flat prior, posterior mean and interval match the frequentist estimate and confidence interval numerically. Differences appear with informative priors, parameter boundaries, non-Gaussian likelihoods, or many nuisance parameters, where the frameworks answer their different questions with visibly different numbers that must each be interpreted correctly.",
+       "claimIds": [
+        "C04"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "dodelson-schmidt-3e",
+         "locator": "ch. on Bayesian versus frequentist methods"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "evidence",
+     "title": "Hierarchy and selection in action",
+     "bullets": [
+      {
+       "text": "Hierarchical models have two levels: each object's parameters draw from a population distribution, and hyperparameters describing that distribution are fitted to all objects jointly. Noisy individual measurements shrink toward the population mean by an amount the data themselves determine, improving estimates without pretending objects are identical.",
+       "claimIds": [
+        "C05"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "baumann-cosmology",
+         "locator": "ch. on hierarchical models"
+        }
+       ]
+      },
+      {
+       "text": "Selection enters as a normalisation: the probability of detecting an object with given parameters, integrated over the population, divides the likelihood. Omitting it in a flux-limited survey biases inferred luminosities high and space densities low, the statistical root of Malmquist bias from the distance-ladder unit.",
+       "claimIds": [
+        "C06"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "carroll-ostlie-2e",
+         "locator": "ch. on selection effects"
+        }
+       ]
+      },
+      {
+       "text": "Systematics become nuisance parameters with priors from calibration measurements: a photometric zero-point offset, a foreground amplitude, a waveform-model error scale. Marginalising over them widens posteriors honestly and propagates correlations, instead of the common failure of quoting statistical errors while systematics dominate the budget.",
+       "claimIds": [
+        "C07"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "dodelson-schmidt-3e",
+         "locator": "ch. on systematic uncertainties"
+        }
+       ]
+      },
+      {
+       "text": "Gravitational-wave populations, exoplanet occurrence rates, and supernova cosmology all use this machinery: hyperparameters for mass spectra or occurrence, selection from injection campaigns, nuisance parameters for calibration. The shared structure is why astrostatistics is a unit of its own rather than a footnote in each field.",
+       "claimIds": [
+        "C05"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "baumann-cosmology",
+         "locator": "ch. on population inference"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "quantitative",
+     "title": "Worked inference arithmetic",
+     "bullets": [
+      {
+       "text": "Combining a Gaussian prior, mean seventy width five, with a Gaussian measurement seventy-three width one, precisions add: posterior variance is one over one plus one twenty-fifth, and the mean is precision-weighted, about 72.9. The measurement dominates because its precision is twenty-five times the prior's, a concrete sense of prior influence.",
+       "claimIds": [
+        "C02"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "ryden-peterson",
+         "locator": "ch. on Bayesian updating"
+        }
+       ]
+      },
+      {
+       "text": "Significance must account for trials: a three-sigma fluctuation somewhere in a thousand independent sky positions or frequency bins is expected, not a discovery. The look-elsewhere correction converts local significance at the best spot to global significance over the search, often costing one to two sigma in transient and line searches.",
+       "claimIds": [
+        "C09"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "longair-high-energy-3e",
+         "locator": "ch. on detection significance"
+        }
+       ]
+      },
+      {
+       "text": "Model evidence integrates likelihood over prior volume, automatically penalising models that spread predictions thinly over parameter space. A flexible model must fit substantially better to beat a simple one, which is the quantitative form of Occam's razor; cross-validation instead scores out-of-sample prediction directly.",
+       "claimIds": [
+        "C08"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "dodelson-schmidt-3e",
+         "locator": "ch. on model comparison"
+        }
+       ]
+      },
+      {
+       "text": "Simulation-based calibration validates a pipeline end to end: draw parameters from priors, simulate data, run inference, and check that posterior ranks of true values are uniform. Non-uniform ranks expose biased likelihoods, sampler failures, or selection mis-modelling before the pipeline touches real data and produces confident nonsense.",
+       "claimIds": [
+        "C10"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "baumann-cosmology",
+         "locator": "ch. on inference validation"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "limits",
+     "title": "Failure modes and audits",
+     "bullets": [
+      {
+       "text": "Priors are assumptions with consequences: an informative prior from a disputed measurement can drag posteriors, and improper flat priors in high dimensions can concentrate volume in strange regions. Sensitivity analysis, repeating inference under reasonable prior variants, is part of reporting a result rather than an optional robustness appendix.",
+       "claimIds": [
+        "C02"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "dodelson-schmidt-3e",
+         "locator": "ch. on priors"
+        }
+       ]
+      },
+      {
+       "text": "Underestimated systematics are the classic route to false tensions: formal sigma grows while the actual error floor stays fixed by calibration. The H nought discussion in AS86 is the type example, where significance arithmetic is only as good as two independent systematics budgets that cannot be verified from inside either analysis.",
+       "claimIds": [
+        "C07"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "dodelson-schmidt-3e",
+         "locator": "ch. on the Hubble tension"
+        }
+       ]
+      },
+      {
+       "text": "Overfitting flexible models to noise produces apparent structure, such as spurious spectral lines or population features, that vanishes in new data. Held-out validation, evidence penalties, and pre-registered analysis choices are defences; unblinding discipline in cosmology surveys exists precisely because analyst degrees of freedom inflate significance.",
+       "claimIds": [
+        "C08"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "baumann-cosmology",
+         "locator": "ch. on model selection"
+        }
+       ]
+      },
+      {
+       "text": "Auditing any result means asking four questions: what likelihood and noise model, what priors, what selection function, and what systematics were marginalised. A paper answering all four lets readers recompute conclusions under their own assumptions; one answering none asks for trust, which is not a statistical method.",
+       "claimIds": [
+        "C10"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "dodelson-schmidt-3e",
+         "locator": "ch. on statistical practice"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "diagrams": [
+    {
+     "id": "d1",
+     "title": "Prior, likelihood, posterior",
+     "kind": "plot",
+     "spec": "x: parameter H0 (km/s/Mpc) 55 to 85; y: probability density (arbitrary units); curves computed as Gaussians: prior mean 70 sd 5, likelihood mean 73 sd 1, posterior mean 72.9 sd 0.98; shade posterior 68% credible interval; annotate precision weighting.",
+     "caption": "A precise measurement overwhelms a broad prior; posterior sits near the likelihood. Schematic figure with illustrative values, not a measured dataset.",
+     "alt": "Schematic plot figure — Prior, likelihood, posterior: A precise measurement overwhelms a broad prior; posterior sits near the likelihood.",
+     "labels": {
+      "x": "Parameter H₀ (km/s/Mpc)",
+      "y": "Probability density (arbitrary units)",
+      "series": "Broad prior, precise likelihood and posterior with 68% credible interval"
+     }
+    },
+    {
+     "id": "d2",
+     "title": "Selection bias in a flux-limited sample",
+     "kind": "plot",
+     "spec": "x: luminosity (arbitrary units, log scale declared) 0.1 to 100; y: number density (arbitrary units, log scale declared); curves: true population power law, detected sample with flux-limit cutoff suppressing low luminosity and boosting mean; annotate Malmquist bias direction; schematic.",
+     "caption": "Flux limits distort the detected population; inference must normalise by detection probability. Schematic figure with illustrative values, not a measured dataset.",
+     "alt": "Schematic plot figure — Selection bias in a flux-limited sample: Flux limits distort the detected population; inference must normalise by detection probability.",
+     "labels": {
+      "x": "Luminosity (arbitrary units, log scale)",
+      "y": "Number density (arbitrary units, log scale)",
+      "series": "True population against flux-limited detected sample; Malmquist bias marked"
+     }
+    }
+   ],
+   "code": {
+    "language": "python",
+    "title": "Bayesian versus frequentist on one measurement",
+    "code": "import numpy as np\n\n# Measurement 73 +- 1, prior 70 +- 5 (Gaussian)\nx, s = 73.0, 1.0\nmu0, s0 = 70.0, 5.0\npost_var = 1.0/(1/s**2 + 1/s0**2)\npost_mean = post_var*(x/s**2 + mu0/s0**2)\nprint(f\"Bayesian posterior: {post_mean:.2f} +- {np.sqrt(post_var):.2f}\")\nprint(f\"Frequentist estimate: {x:.2f} +- {s:.2f} (68% confidence interval)\")\n# Weak prior limit\npost_var_w = 1.0/(1/s**2 + 1/100.0**2)\npost_mean_w = post_var_w*(x/s**2 + mu0/100.0**2)\nprint(f\"Weak prior posterior: {post_mean_w:.2f} +- {np.sqrt(post_var_w):.2f}\")",
+    "explanation": "Gaussian conjugacy makes the arithmetic exact: precisions add, the precise measurement dominates, and a weak prior recovers the frequentist numbers."
+   },
+   "practice": {
+    "title": "Precision-weighted posterior",
+    "prompt": "A parameter has Gaussian prior mean 70, sd 5. A measurement gives 73 ± 1 (Gaussian). Compute the posterior mean. State why it lies close to the measurement.",
+    "checker": {
+     "type": "numeric",
+     "expected": 72.88,
+     "tolerance": 0.2,
+     "unit": "same units as parameter"
+    },
+    "rubric": [
+     "Adds precisions 1/25 + 1",
+     "Precision-weights the means",
+     "Obtains about 72.9",
+     "Explains measurement precision is 25x the prior's"
+    ],
+    "solution": "Posterior precision = 1/1 + 1/25 = 1.04, variance 0.96. Mean = (73/1 + 70/25)/1.04 = 75.8/1.04 ≈ 72.9. The measurement dominates because its precision is 25 times the prior precision."
+   },
+   "cards": [
+    {
+     "id": "k1",
+     "front": "What is a likelihood?",
+     "back": "Probability of the data given parameters, from the noise model.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "ch. on likelihood and inference"
+      }
+     ]
+    },
+    {
+     "id": "k2",
+     "front": "Bayesian posterior recipe?",
+     "back": "Likelihood × prior, normalised; credible intervals from posterior mass.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "baumann-cosmology",
+       "locator": "ch. on Bayesian inference"
+      }
+     ]
+    },
+    {
+     "id": "k3",
+     "front": "Confidence interval meaning?",
+     "back": "Coverage over repeated experiments, not probability for this interval.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ryden-peterson",
+       "locator": "ch. on statistical inference"
+      }
+     ]
+    },
+    {
+     "id": "k4",
+     "front": "When do schools agree numerically?",
+     "back": "Weak priors, Gaussian noise, no boundaries.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "ch. on Bayesian versus frequentist methods"
+      }
+     ]
+    },
+    {
+     "id": "k5",
+     "front": "Hierarchical model structure?",
+     "back": "Objects draw from a population; hyperparameters fitted jointly.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "baumann-cosmology",
+       "locator": "ch. on hierarchical models"
+      }
+     ]
+    },
+    {
+     "id": "k6",
+     "front": "Selection normalisation role?",
+     "back": "Divides likelihood by detectable population fraction; prevents Malmquist bias.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on selection effects"
+      }
+     ]
+    },
+    {
+     "id": "k7",
+     "front": "How are systematics handled?",
+     "back": "Nuisance parameters with priors, marginalised over.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "ch. on systematic uncertainties"
+      }
+     ]
+    },
+    {
+     "id": "k8",
+     "front": "Why does evidence penalise flexibility?",
+     "back": "It integrates likelihood over prior volume; spread predictions score lower.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "ch. on model comparison"
+      }
+     ]
+    },
+    {
+     "id": "k9",
+     "front": "Look-elsewhere effect?",
+     "back": "Searching many positions inflates local significance; global correction needed.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "longair-high-energy-3e",
+       "locator": "ch. on detection significance"
+      }
+     ]
+    },
+    {
+     "id": "k10",
+     "front": "Simulation-based calibration checks?",
+     "back": "Posterior ranks of true values should be uniform over simulations.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "baumann-cosmology",
+       "locator": "ch. on inference validation"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q1",
+     "question": "A 95% credible interval means, given data and prior:",
+     "options": [
+      "the data had 95% probability under the model",
+      "95% posterior probability parameter lies inside",
+      "systematics contribute exactly 5% of error",
+      "95% of repeated experiments contain the truth"
+     ],
+     "answerIndex": 1,
+     "explanation": "That is the Bayesian statement; coverage is frequentist.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "baumann-cosmology",
+       "locator": "ch. on Bayesian inference"
+      }
+     ]
+    },
+    {
+     "id": "q2",
+     "question": "Omitting selection normalisation in a flux-limited survey biases:",
+     "options": [
+      "nothing, if the sample is large",
+      "inferred luminosities low and densities high",
+      "only the quoted statistical errors",
+      "inferred luminosities high and densities low"
+     ],
+     "answerIndex": 3,
+     "explanation": "Bright objects are over-represented: Malmquist bias.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "carroll-ostlie-2e",
+       "locator": "ch. on selection effects"
+      }
+     ]
+    },
+    {
+     "id": "q3",
+     "question": "Hierarchical shrinkage means noisy objects are:",
+     "options": [
+      "forced to equal the population mean exactly",
+      "excluded from the population fit entirely",
+      "pulled toward the population mean by the data",
+      "given flat priors regardless of population"
+     ],
+     "answerIndex": 2,
+     "explanation": "Partial pooling improves estimates without assuming identity.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "baumann-cosmology",
+       "locator": "ch. on hierarchical models"
+      }
+     ]
+    },
+    {
+     "id": "q4",
+     "question": "A 3σ peak in 1000 independent bins is:",
+     "options": [
+      "expected; global significance lower",
+      "impossible under Gaussian noise",
+      "proof of a new spectral line",
+      "a discovery at exactly 3σ global"
+     ],
+     "answerIndex": 0,
+     "explanation": "Trials factor inflates local significance.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "longair-high-energy-3e",
+       "locator": "ch. on detection significance"
+      }
+     ]
+    },
+    {
+     "id": "q5",
+     "question": "Marginalising a calibration nuisance parameter:",
+     "options": [
+      "requires the calibration to be exact",
+      "removes the systematic from the budget",
+      "converts systematics into statistical error",
+      "widens posteriors, propagates errors"
+     ],
+     "answerIndex": 3,
+     "explanation": "Integration over the nuisance prior is the honest treatment.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "ch. on systematic uncertainties"
+      }
+     ]
+    },
+    {
+     "id": "q6",
+     "question": "Model evidence prefers simpler models when fits are equal because:",
+     "options": [
+      "simple models always fit data better",
+      "flexible models spread prior volume",
+      "likelihoods ignore parameter count",
+      "priors are forbidden in model comparison"
+     ],
+     "answerIndex": 1,
+     "explanation": "Occam factor from integrating over prior volume.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "ch. on model comparison"
+      }
+     ]
+    },
+    {
+     "id": "q7",
+     "question": "Prior mean 70 sd 5, measurement 73 sd 1: posterior mean is near:",
+     "options": [
+      "72.9, measurement-dominated",
+      "70.0, dominated by the prior",
+      "73.0 exactly, prior ignored wholly",
+      "71.5, midway between the two"
+     ],
+     "answerIndex": 0,
+     "explanation": "Precision weighting: measurement precision is 25× prior.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ryden-peterson",
+       "locator": "ch. on Bayesian updating"
+      }
+     ]
+    },
+    {
+     "id": "q8",
+     "question": "Simulation-based calibration failure shows as:",
+     "options": [
+      "credible intervals matching confidence intervals",
+      "posteriors wider than the prior always",
+      "non-uniform posterior ranks of true values",
+      "likelihoods exceeding one somewhere"
+     ],
+     "answerIndex": 2,
+     "explanation": "Uniform ranks are the calibration signature.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "baumann-cosmology",
+       "locator": "ch. on inference validation"
+      }
+     ]
+    }
+   ],
+   "coverage": [
+    {
+     "claimId": "C01",
+     "cardIds": [
+      "k1"
+     ],
+     "quizIds": []
+    },
+    {
+     "claimId": "C02",
+     "cardIds": [
+      "k2"
+     ],
+     "quizIds": [
+      "q1",
+      "q7"
+     ]
+    },
+    {
+     "claimId": "C03",
+     "cardIds": [
+      "k3"
+     ],
+     "quizIds": []
+    },
+    {
+     "claimId": "C04",
+     "cardIds": [
+      "k4"
+     ],
+     "quizIds": []
+    },
+    {
+     "claimId": "C05",
+     "cardIds": [
+      "k5"
+     ],
+     "quizIds": [
+      "q3"
+     ]
+    },
+    {
+     "claimId": "C06",
+     "cardIds": [
+      "k6"
+     ],
+     "quizIds": [
+      "q2"
+     ]
+    },
+    {
+     "claimId": "C07",
+     "cardIds": [
+      "k7"
+     ],
+     "quizIds": [
+      "q5"
+     ]
+    },
+    {
+     "claimId": "C08",
+     "cardIds": [
+      "k8"
+     ],
+     "quizIds": [
+      "q6"
+     ]
+    },
+    {
+     "claimId": "C09",
+     "cardIds": [
+      "k9"
+     ],
+     "quizIds": [
+      "q4"
+     ]
+    },
+    {
+     "claimId": "C10",
+     "cardIds": [
+      "k10"
+     ],
+     "quizIds": [
+      "q8"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "sourceId": "dodelson-schmidt-3e",
+     "note": "Inference, systematics, and model comparison."
+    },
+    {
+     "sourceId": "baumann-cosmology",
+     "note": "Bayesian, hierarchical, and validation methods."
+    },
+    {
+     "sourceId": "ryden-peterson",
+     "note": "Introductory statistical reasoning."
+    },
+    {
+     "sourceId": "carroll-ostlie-2e",
+     "note": "Selection effects background."
+    },
+    {
+     "sourceId": "longair-high-energy-3e",
+     "note": "Detection significance and trials factors."
+    }
+   ],
+   "datedFacts": [
+    {
+     "fact": "Formal H0 tension near 4.9 sigma from Planck 2018 inference versus SH0ES 2022 ladder, used here as the systematics example",
+     "asOf": "2022 (SH0ES) and 2020 (Planck 2018 results VI)",
+     "sourceId": "dodelson-schmidt-3e"
+    }
+   ]
+  },
+  {
+   "id": "AS94",
+   "slug": "capstone-pinned-archive-investigation",
+   "title": "Capstone: pinned-archive investigation, reproducibility",
+   "half": "astronomy",
+   "sectionId": "astronomy-i",
+   "sectionTitle": "Multi-messenger & data",
+   "prereqs": [
+    "AS93"
+   ],
+   "accelerated": true,
+   "hours": 4.0,
+   "question": "How do you run a small archive investigation whose conclusion a sceptical reader can reproduce and trust?",
+   "summary": "The capstone integrates the site: pose a sharp question, pin archive releases, model selection effects, propagate uncertainties, and package code and provenance so the result can be rerun exactly.",
+   "entry": {
+    "invitation": "Real astronomy now means archives: billions of Gaia stars, thousands of exoplanets, survey catalogues of every kind. This capstone is about asking one sharp question of such data and defending the answer.",
+    "whyItMatters": "Reproducibility is the difference between a result and an anecdote. Pinning data releases, recording queries, and modelling selection effects are what let another scientist check, extend, or refute your conclusion.",
+    "shortAnswer": "A defensible archive investigation starts with a question narrow enough to fail: not explore the exoplanet archive, but whether occurrence of a defined planet class differs between two stellar samples at stated completeness. Data are pinned to named releases, Gaia Data Release 3 of 13 June 2022 or a dated Exoplanet Archive snapshot, because archives change and unpinned numbers cannot be checked. The query itself, with every cut, is recorded as code, not prose. Selection effects are modelled, not lamented: injection-recovery or published completeness maps estimate what fraction of the target population the sample would contain, and conclusions are stated for the corrected population or explicitly limited to the detected sample. Uncertainties propagate from measurement errors, sample variance, and completeness uncertainty, with systematics listed beside statistical errors. Cross-matches between catalogues state match radius and expected false-match rate. The deliverable is a package: pinned inputs or query, versioned code with fixed random seeds, environment specification, figures with error bars and units, and a conclusion scoped to what the data support, including null results stated as limits. That discipline, applied at small scale here, is the same machinery behind every measurement in this site.",
+    "canSay": [
+     "Sharp question first; pinned release and recorded query second.",
+     "Selection/completeness modelling decides what population conclusions cover.",
+     "Reproducible package: code, seeds, versions, provenance, scoped conclusion."
+    ],
+    "shouldNotClaim": [
+     "Do not quote archive counts without release and access date.",
+     "Do not generalise from a detected sample to a population without completeness.",
+     "Do not hide null results or failed cuts."
+    ],
+    "whereThisLands": "The capstone standard is simple: a sceptical reader with your package reaches your numbers, and your conclusion claims exactly what those numbers support."
+   },
+   "claims": [
+    {
+     "id": "C01",
+     "claim": "A defensible investigation starts with a narrow, falsifiable question and pre-stated sample definitions."
+    },
+    {
+     "id": "C02",
+     "claim": "Archive data must be pinned to named releases or dated snapshots; unpinned counts are not checkable."
+    },
+    {
+     "id": "C03",
+     "claim": "Gaia DR3 (released 2022-06-13) and dated NASA Exoplanet Archive snapshots are examples of pinnable sources."
+    },
+    {
+     "id": "C04",
+     "claim": "Queries and cuts belong in versioned code with provenance, not in prose recollection."
+    },
+    {
+     "id": "C05",
+     "claim": "Completeness from injection-recovery or published maps converts detected samples into population statements."
+    },
+    {
+     "id": "C06",
+     "claim": "Cross-matching requires a stated radius and estimated false-match rate."
+    },
+    {
+     "id": "C07",
+     "claim": "Uncertainties include measurement error, sample variance, completeness uncertainty, and named systematics."
+    },
+    {
+     "id": "C08",
+     "claim": "Fixed random seeds, software versions, and environment records make reruns exact."
+    },
+    {
+     "id": "C09",
+     "claim": "Conclusions must be scoped to the population and selection actually probed; nulls are reported as limits."
+    },
+    {
+     "id": "C10",
+     "claim": "Figures carry units, error bars, and sample definitions sufficient to audit the claim."
+    }
+   ],
+   "sections": [
+    {
+     "id": "mechanism",
+     "title": "Design before data",
+     "bullets": [
+      {
+       "text": "Question design decides everything downstream: define the population, the comparison, and the effect size worth detecting before querying, so cuts cannot drift toward a desired answer. Pre-stating sample definitions and the primary statistic, even informally in a dated notebook, converts exploration into a test whose significance means something.",
+       "claimIds": [
+        "C01"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "dodelson-schmidt-3e",
+         "locator": "ch. on statistical practice"
+        }
+       ]
+      },
+      {
+       "text": "Pinning means recording the exact data state: Gaia Data Release 3 released 13 June 2022, or an Exoplanet Archive table downloaded on a stated date with its query. Archives are living databases; counts of confirmed planets or catalogue rows change monthly, and an unpinned number is unverifiable within weeks.",
+       "claimIds": [
+        "C02"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "esa-gaia-dr3",
+         "locator": "Gaia DR3 release documentation"
+        }
+       ]
+      },
+      {
+       "text": "The NASA Exoplanet Archive composite table mixes parameters from different papers per planet, convenient for plotting and dangerous for inference, because correlated quantities may come from inconsistent fits. Choosing the table, and stating that choice with its caveats, is part of methods, not a detail for a footnote.",
+       "claimIds": [
+        "C03"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "nasa-exoplanet-archive",
+         "locator": "archive table documentation"
+        }
+       ]
+      },
+      {
+       "text": "Every cut is a selection function: magnitude limits, quality flags, parallax signal-to-noise thresholds, and host-star criteria each sculpt the sample. Recording cuts as executable code with counts surviving each stage lets readers see where objects were lost and judge whether losses correlate with the quantity under study.",
+       "claimIds": [
+        "C04"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "baumann-cosmology",
+         "locator": "ch. on selection effects"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "evidence",
+     "title": "Selection, matching, completeness",
+     "bullets": [
+      {
+       "text": "Completeness is measured, not assumed: inject synthetic sources with known properties into the detection pipeline or catalogue selection and record recovery fraction versus magnitude, period, or radius. Dividing observed counts by completeness, with its uncertainty, is what licenses statements about the underlying population rather than the detected subset.",
+       "claimIds": [
+        "C05"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "dodelson-schmidt-3e",
+         "locator": "ch. on selection effects"
+        }
+       ]
+      },
+      {
+       "text": "Cross-matching catalogues by position needs a radius matched to astrometric errors and source density; too large invites false matches, too small loses real counterparts with proper motion. The expected false-match count, density times match area times sample size, belongs in the methods beside the match rate actually achieved.",
+       "claimIds": [
+        "C06"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "esa-gaia-dr3",
+         "locator": "Gaia cross-match documentation"
+        }
+       ]
+      },
+      {
+       "text": "Uncertainty budgets separate measurement error on each object, Poisson sample variance on counts, completeness uncertainty from finite injections, and systematics such as calibration or classification error. Adding them in quadrature is a start; stating which dominates tells readers where better data would actually improve the conclusion.",
+       "claimIds": [
+        "C07"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "ryden-peterson",
+         "locator": "ch. on error analysis"
+        }
+       ]
+      },
+      {
+       "text": "Negative and null results are results: an occurrence upper limit at stated completeness constrains formation models as surely as a detection. Reporting the limit with its selection function, rather than abandoning the analysis, keeps the literature from biasing toward positive claims that later fail to replicate.",
+       "claimIds": [
+        "C09"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "dodelson-schmidt-3e",
+         "locator": "ch. on statistical practice"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "quantitative",
+     "title": "A worked miniature",
+     "bullets": [
+      {
+       "text": "Suppose injection tests recover 850 of 1000 synthetic planets in a defined class, so completeness is 0.85 with binomial uncertainty near one percent. An observed count of 170 such planets then implies a corrected population near 200 in the surveyed sample, and the completeness uncertainty contributes about three objects to that estimate's error budget.",
+       "claimIds": [
+        "C05"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "baumann-cosmology",
+         "locator": "ch. on completeness corrections"
+        }
+       ]
+      },
+      {
+       "text": "False-match arithmetic is equally concrete: matching 10000 targets against a catalogue of density 1000 per square degree with radius two arcseconds gives expected random matches near density times pi r squared times targets, about 0.01, negligible. Raising radius to thirty arcseconds multiplies area 225-fold and false matches become a real contaminant.",
+       "claimIds": [
+        "C06"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "esa-gaia-dr3",
+         "locator": "Gaia catalogue density and matching"
+        }
+       ]
+      },
+      {
+       "text": "Sample-size planning uses the same square-root scaling as sirens in AS90: distinguishing occurrence rates of ten versus twelve percent at three sigma needs thousands of surveyed stars per sample once completeness and classification errors enter. Computing that requirement before querying prevents underpowered investigations dressed as discoveries.",
+       "claimIds": [
+        "C01"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "ryden-peterson",
+         "locator": "ch. on statistical power"
+        }
+       ]
+      },
+      {
+       "text": "Figures are quantitative claims: axes with units, error bars defined as one sigma or credible intervals, sample size and cuts in the caption, and completeness limits shaded where corrections explode. A plot a reader cannot audit is decoration, however attractive, and capstone assessment treats it accordingly.",
+       "claimIds": [
+        "C10"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "dodelson-schmidt-3e",
+         "locator": "ch. on presenting results"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "limits",
+     "title": "Reproducibility and scope",
+     "bullets": [
+      {
+       "text": "Reproducibility requires the full chain: pinned inputs or query text, code under version control, fixed random seeds, library versions, and an environment specification. Rerunning should reproduce figures bit-for-bit or within stated Monte Carlo tolerance; if it does not, the package, not the reader, is at fault.",
+       "claimIds": [
+        "C08"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "baumann-cosmology",
+         "locator": "ch. on reproducible inference"
+        }
+       ]
+      },
+      {
+       "text": "Scope discipline closes the investigation: conclusions name the stellar types, period range, and completeness regime actually probed, and extrapolation beyond them is labelled as such. Most archive overclaims are scope errors, applying a bright-star, short-period result to all planets around all stars without the selection arithmetic.",
+       "claimIds": [
+        "C09"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "nasa-exoplanet-archive",
+         "locator": "archive usage guidance"
+        }
+       ]
+      },
+      {
+       "text": "Exploratory findings are legitimate but must be labelled exploration, with confirmatory tests on held-out data or new releases before significance is quoted. The same dataset cannot both suggest a hypothesis and test it at face value; that circularity is the archive version of the look-elsewhere effect from AS93.",
+       "claimIds": [
+        "C01"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "dodelson-schmidt-3e",
+         "locator": "ch. on statistical practice"
+        }
+       ]
+      },
+      {
+       "text": "The capstone deliverable is judged as a package: question, pinned provenance, selection model, uncertainty budget, reproducible code, auditable figures, scoped conclusion. That is the standard every unit in this site has modelled, from distance ladders to sirens, now applied by the learner end to end.",
+       "claimIds": [
+        "C10"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "ryden-peterson",
+         "locator": "ch. on scientific method in astronomy"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "diagrams": [
+    {
+     "id": "d1",
+     "title": "Investigation pipeline with provenance",
+     "kind": "timeline",
+     "spec": "Horizontal flow boxes: sharp question -> pinned release + recorded query -> cuts with surviving counts -> completeness/selection model -> inference with uncertainty budget -> scoped conclusion + reproducible package; under each box the artefact recorded (dated notebook, release id, code commit, injection results, posterior, archive DOI); annotate failure mode each stage prevents.",
+     "caption": "Each stage records an artefact; skipping one breaks reproducibility or scope.",
+     "alt": "Schematic timeline figure — Investigation pipeline with provenance: Each stage records an artefact; skipping one breaks reproducibility or scope.",
+     "labels": {
+      "parts": [
+       "Sharp question",
+       "Pinned release and recorded query",
+       "Cuts with surviving counts",
+       "Completeness and selection model",
+       "Inference with uncertainty budget",
+       "Scoped conclusion and reproducible package"
+      ]
+     }
+    },
+    {
+     "id": "d2",
+     "title": "Completeness correction miniature",
+     "kind": "plot",
+     "spec": "x: planet radius (Earth radii) 1 to 10, log scale declared; y: completeness 0 to 1; curve rising from 0.1 at 1 R_earth to 0.85 at 4 R_earth to 0.95 at 10, computed from a logistic function; shade region below completeness 0.2 labelled corrections unreliable; mark worked example 850/1000 = 0.85.",
+     "caption": "Population statements need measured completeness; where it is low, corrections explode.",
+     "alt": "Schematic plot figure — Completeness correction miniature: Population statements need measured completeness; where it is low, corrections explode.",
+     "labels": {
+      "x": "Planet radius (Earth radii, log scale)",
+      "y": "Detection completeness",
+      "series": "Completeness rising with radius; corrections unreliable below 0.2"
+     }
+    }
+   ],
+   "code": {
+    "language": "python",
+    "title": "Completeness-corrected count with provenance",
+    "code": "import hashlib, json\nimport numpy as np\n\n# Pinned miniature: injection-recovery completeness + observed count\nmanifest = {\"release\": \"pinned-snapshot-example\", \"class\": \"defined planet class\",\n            \"injected\": 1000, \"recovered\": 850, \"observed\": 170, \"seed\": 42}\nprint(\"manifest sha256:\", hashlib.sha256(json.dumps(manifest, sort_keys=True).encode()).hexdigest()[:16])\n\ncomp = manifest[\"recovered\"]/manifest[\"injected\"]\ncomp_err = np.sqrt(comp*(1-comp)/manifest[\"injected\"])\ncorrected = manifest[\"observed\"]/comp\n# error: Poisson count + completeness uncertainty, added in quadrature\nerr = corrected*np.hypot(1/np.sqrt(manifest[\"observed\"]), comp_err/comp)\nprint(f\"completeness = {comp:.3f} +- {comp_err:.3f}\")\nprint(f\"corrected population = {corrected:.0f} +- {err:.0f} (count + completeness)\")",
+    "explanation": "The miniature shows the capstone pattern: a hashed manifest pins inputs, completeness is measured by injection-recovery, and its uncertainty propagates into the corrected count."
+   },
+   "practice": {
+    "title": "Completeness from injections",
+    "prompt": "Injection tests recover 850 of 1000 synthetic sources in your defined class. Compute the completeness as a fraction, and the corrected population if 170 are observed. State one scope limit on the conclusion.",
+    "checker": {
+     "type": "numeric",
+     "expected": 0.85,
+     "tolerance": 0.01,
+     "unit": "dimensionless"
+    },
+    "rubric": [
+     "Completeness 850/1000 = 0.85",
+     "Corrected count 170/0.85 = 200",
+     "Includes completeness/count uncertainty discussion",
+     "Scopes conclusion to the class and selection probed"
+    ],
+    "solution": "Completeness = 0.85. Corrected population = 170/0.85 = 200, with uncertainty from Poisson counts and completeness. The conclusion covers only the defined class, stellar sample, and regime where completeness was measured; extrapolation beyond it needs new injections."
+   },
+   "cards": [
+    {
+     "id": "k1",
+     "front": "First step of a defensible investigation?",
+     "back": "A narrow falsifiable question with pre-stated sample definitions.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "ch. on statistical practice"
+      }
+     ]
+    },
+    {
+     "id": "k2",
+     "front": "Why pin archive releases?",
+     "back": "Archives change; unpinned numbers cannot be checked later.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "esa-gaia-dr3",
+       "locator": "Gaia DR3 release documentation"
+      }
+     ]
+    },
+    {
+     "id": "k3",
+     "front": "Gaia DR3 release date?",
+     "back": "13 June 2022.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "esa-gaia-dr3",
+       "locator": "Gaia DR3 release documentation"
+      }
+     ]
+    },
+    {
+     "id": "k4",
+     "front": "Where do cuts belong?",
+     "back": "In versioned executable code with surviving counts recorded.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "baumann-cosmology",
+       "locator": "ch. on selection effects"
+      }
+     ]
+    },
+    {
+     "id": "k5",
+     "front": "How is completeness measured?",
+     "back": "Injection-recovery of synthetic sources through the selection.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "ch. on selection effects"
+      }
+     ]
+    },
+    {
+     "id": "k6",
+     "front": "Cross-match reporting needs?",
+     "back": "Match radius and expected false-match rate.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "esa-gaia-dr3",
+       "locator": "Gaia cross-match documentation"
+      }
+     ]
+    },
+    {
+     "id": "k7",
+     "front": "Uncertainty budget components?",
+     "back": "Measurement, sample variance, completeness, named systematics.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ryden-peterson",
+       "locator": "ch. on error analysis"
+      }
+     ]
+    },
+    {
+     "id": "k8",
+     "front": "Exact reruns require?",
+     "back": "Pinned inputs, code version, fixed seeds, environment record.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "baumann-cosmology",
+       "locator": "ch. on reproducible inference"
+      }
+     ]
+    },
+    {
+     "id": "k9",
+     "front": "How are nulls reported?",
+     "back": "As limits at stated completeness, scoped to the probed population.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "ch. on statistical practice"
+      }
+     ]
+    },
+    {
+     "id": "k10",
+     "front": "Auditable figure requirements?",
+     "back": "Units, defined error bars, sample size and cuts in caption.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "ch. on presenting results"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q1",
+     "question": "An unpinned archive count is weak evidence because:",
+     "options": [
+      "releases never contain quality flags",
+      "counts are always wrong in archives",
+      "archives change; not recheckable",
+      "queries cannot be recorded as code"
+     ],
+     "answerIndex": 2,
+     "explanation": "Living databases require release/access-date pinning.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "ch. on statistical practice"
+      }
+     ]
+    },
+    {
+     "id": "q2",
+     "question": "Completeness 0.85 with 170 observed implies corrected population:",
+     "options": [
+      "about 145 in the surveyed sample",
+      "about 200 in the surveyed sample",
+      "exactly 170, corrections cancel",
+      "about 1000, the injected number"
+     ],
+     "answerIndex": 1,
+     "explanation": "170/0.85 = 200.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "baumann-cosmology",
+       "locator": "ch. on completeness corrections"
+      }
+     ]
+    },
+    {
+     "id": "q3",
+     "question": "False matches grow with match radius as:",
+     "options": [
+      "radius squared (match area)",
+      "logarithm of radius exactly",
+      "not at all if catalogues are dense",
+      "radius to the first power only"
+     ],
+     "answerIndex": 0,
+     "explanation": "Expected random matches scale with pi r².",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "esa-gaia-dr3",
+       "locator": "Gaia catalogue density and matching"
+      }
+     ]
+    },
+    {
+     "id": "q4",
+     "question": "Using one dataset to suggest and test a hypothesis:",
+     "options": [
+      "guarantees reproducibility of the result",
+      "is valid if the effect looks large",
+      "removes the look-elsewhere effect",
+      "inflates significance; needs hold-out"
+     ],
+     "answerIndex": 3,
+     "explanation": "Exploration and confirmation must be separated.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "ch. on statistical practice"
+      }
+     ]
+    },
+    {
+     "id": "q5",
+     "question": "The Exoplanet Archive composite table caveat is:",
+     "options": [
+      "parameters from inconsistent fits",
+      "it contains no confirmed planets at all",
+      "it cannot be downloaded or queried",
+      "it updates only once per decade"
+     ],
+     "answerIndex": 0,
+     "explanation": "Mixed provenance matters for correlated quantities.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "nasa-exoplanet-archive",
+       "locator": "archive table documentation"
+      }
+     ]
+    },
+    {
+     "id": "q6",
+     "question": "A scope error in archive work is:",
+     "options": [
+      "recording query text with the results",
+      "shading low-completeness regions in figures",
+      "bright-star result applied to all stars",
+      "reporting a null result as a limit"
+     ],
+     "answerIndex": 2,
+     "explanation": "Conclusions must match the selection actually probed.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "nasa-exoplanet-archive",
+       "locator": "archive usage guidance"
+      }
+     ]
+    },
+    {
+     "id": "q7",
+     "question": "Reproducible package includes:",
+     "options": [
+      "the largest available catalogue download",
+      "only the final figure and conclusion",
+      "a prose description of cuts from memory",
+      "pinned inputs, code, seeds, versions"
+     ],
+     "answerIndex": 3,
+     "explanation": "Reruns must reproduce numbers exactly or within tolerance.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "baumann-cosmology",
+       "locator": "ch. on reproducible inference"
+      }
+     ]
+    },
+    {
+     "id": "q8",
+     "question": "Pre-stating sample definitions protects against:",
+     "options": [
+      "all systematic errors in the data",
+      "cuts drifting to a desired answer",
+      "completeness being below one",
+      "false matches in cross-matching"
+     ],
+     "answerIndex": 1,
+     "explanation": "Design before data keeps significance meaningful.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "dodelson-schmidt-3e",
+       "locator": "ch. on statistical practice"
+      }
+     ]
+    }
+   ],
+   "coverage": [
+    {
+     "claimId": "C01",
+     "cardIds": [
+      "k1"
+     ],
+     "quizIds": [
+      "q4",
+      "q8"
+     ]
+    },
+    {
+     "claimId": "C02",
+     "cardIds": [
+      "k2"
+     ],
+     "quizIds": [
+      "q1"
+     ]
+    },
+    {
+     "claimId": "C03",
+     "cardIds": [
+      "k3"
+     ],
+     "quizIds": [
+      "q5"
+     ]
+    },
+    {
+     "claimId": "C04",
+     "cardIds": [
+      "k4"
+     ],
+     "quizIds": []
+    },
+    {
+     "claimId": "C05",
+     "cardIds": [
+      "k5"
+     ],
+     "quizIds": [
+      "q2"
+     ]
+    },
+    {
+     "claimId": "C06",
+     "cardIds": [
+      "k6"
+     ],
+     "quizIds": [
+      "q3"
+     ]
+    },
+    {
+     "claimId": "C07",
+     "cardIds": [
+      "k7"
+     ],
+     "quizIds": []
+    },
+    {
+     "claimId": "C08",
+     "cardIds": [
+      "k8"
+     ],
+     "quizIds": [
+      "q7"
+     ]
+    },
+    {
+     "claimId": "C09",
+     "cardIds": [
+      "k9"
+     ],
+     "quizIds": [
+      "q6"
+     ]
+    },
+    {
+     "claimId": "C10",
+     "cardIds": [
+      "k10"
+     ],
+     "quizIds": []
+    }
+   ],
+   "sources": [
+    {
+     "sourceId": "dodelson-schmidt-3e",
+     "note": "Selection, statistical practice, and presentation."
+    },
+    {
+     "sourceId": "esa-gaia-dr3",
+     "note": "Pinned Gaia release and cross-matching."
+    },
+    {
+     "sourceId": "nasa-exoplanet-archive",
+     "note": "Archive tables and caveats."
+    },
+    {
+     "sourceId": "baumann-cosmology",
+     "note": "Completeness and reproducibility."
+    },
+    {
+     "sourceId": "ryden-peterson",
+     "note": "Error analysis and statistical power."
+    }
+   ],
+   "datedFacts": [
+    {
+     "fact": "Gaia DR3 released 2022-06-13",
+     "asOf": "2022-06-13",
+     "sourceId": "esa-gaia-dr3"
+    },
+    {
+     "fact": "NASA Exoplanet Archive is a living database; composite-table parameters mix inconsistent fits, so snapshots must be dated",
+     "asOf": "mid-2020s archive documentation",
+     "sourceId": "nasa-exoplanet-archive"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,5748 @@
+{
+ "id": "finance",
+ "title": "Finance",
+ "summary": "How money grows, what can hurt it, and how portfolios are assembled — hypothetical illustrations, not financial advice.",
+ "lessons": [
+  {
+   "id": "compounding",
+   "title": "Compounding: growth on growth",
+   "trackId": "finance",
+   "topic": "Finance",
+   "summary": "A two-minute orientation to compound growth — what it is, why time dominates it, and where it runs against you. Hypothetical constant-rate illustrations, not financial advice and not a return promise.",
+   "sources": [
+    {
+     "title": "How does compound interest work? (Consumer Financial Protection Bureau)",
+     "url": "https://www.consumerfinance.gov/ask-cfpb/how-does-compound-interest-work-en-1683/",
+     "kind": "official documentation"
+    },
+    {
+     "title": "What is compound interest? (Investor.gov, U.S. SEC)",
+     "url": "https://www.investor.gov/additional-resources/information/youth/teachers-classroom-resources/what-compound-interest",
+     "kind": "official documentation"
+    },
+    {
+     "title": "Compound Interest Calculator (Investor.gov, U.S. SEC)",
+     "url": "https://www.investor.gov/financial-tools-calculators/calculators/compound-interest-calculator",
+     "kind": "official documentation"
+    },
+    {
+     "title": "Principles of Corporate Finance, 2025 Release (Brealey, Myers, Allen & Edmans, McGraw Hill)",
+     "url": "https://www.mheducation.com/highered/product/principles-of-corporate-finance-brealey.html",
+     "kind": "canonical textbook"
+    },
+    {
+     "title": "Credit cards key terms (Consumer Financial Protection Bureau)",
+     "url": "https://www.consumerfinance.gov/consumer-tools/credit-cards/answers/key-terms/",
+     "kind": "official documentation"
+    },
+    {
+     "title": "Federal Reserve Board FAQs — inflation and purchasing power",
+     "url": "https://www.federalreserve.gov/faqs/economy_14419.htm",
+     "kind": "official documentation"
+    }
+   ],
+   "cards": [
+    {
+     "id": "interest-on-interest",
+     "title": "Interest on interest",
+     "text": "Compound interest pays interest on your savings and on interest already earned. Year two’s 5% applies to $1,050, not the original $1,000.",
+     "visual": {
+      "kind": "stack",
+      "ariaLabel": "Stacked bars for $1,000 at a hypothetical 5 percent a year: $1,000 at the start, $1,050 after year one, $1,102.50 after year two, split into principal and accumulated interest.",
+      "valueFormat": "money",
+      "bars": [
+       {
+        "label": "Start",
+        "segments": [
+         {
+          "label": "Principal",
+          "value": 1000,
+          "tone": "accent"
+         }
+        ]
+       },
+       {
+        "label": "Year 1",
+        "segments": [
+         {
+          "label": "Principal",
+          "value": 1000,
+          "tone": "accent"
+         },
+         {
+          "label": "Interest",
+          "value": 50,
+          "tone": "teal"
+         }
+        ]
+       },
+       {
+        "label": "Year 2",
+        "segments": [
+         {
+          "label": "Principal",
+          "value": 1000,
+          "tone": "accent"
+         },
+         {
+          "label": "Interest",
+          "value": 102.5,
+          "tone": "teal"
+         }
+        ]
+       }
+      ],
+      "note": "Hypothetical 5%/yr, compounded annually."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "cfpb-compound-interest",
+       "locator": "worked $1,000 at 5% example"
+      },
+      {
+       "sourceId": "investor-gov-compound-interest",
+       "locator": "interest you earn on interest"
+      }
+     ]
+    },
+    {
+     "id": "one-formula",
+     "title": "One formula",
+     "text": "Future value = principal × (1 + rate)^years. Time sits in the exponent — that placement is the whole engine.",
+     "visual": {
+      "kind": "curve",
+      "ariaLabel": "Curve of $1,000 growing at a hypothetical constant 5 percent a year for 30 years, ending near $4,322, bending upward as years pass.",
+      "xMax": 30,
+      "xLabel": "Years",
+      "yFormat": "money",
+      "series": [
+       {
+        "label": "$1,000 at 5%/yr",
+        "tone": "accent",
+        "points": [
+         [
+          0,
+          1000
+         ],
+         [
+          1,
+          1050
+         ],
+         [
+          2,
+          1102.5
+         ],
+         [
+          3,
+          1157.6250000000002
+         ],
+         [
+          4,
+          1215.5062500000001
+         ],
+         [
+          5,
+          1276.2815625000003
+         ],
+         [
+          6,
+          1340.0956406250004
+         ],
+         [
+          7,
+          1407.1004226562504
+         ],
+         [
+          8,
+          1477.455443789063
+         ],
+         [
+          9,
+          1551.3282159785163
+         ],
+         [
+          10,
+          1628.894626777442
+         ],
+         [
+          11,
+          1710.3393581163143
+         ],
+         [
+          12,
+          1795.8563260221301
+         ],
+         [
+          13,
+          1885.6491423232367
+         ],
+         [
+          14,
+          1979.9315994393987
+         ],
+         [
+          15,
+          2078.9281794113685
+         ],
+         [
+          16,
+          2182.874588381937
+         ],
+         [
+          17,
+          2292.018317801034
+         ],
+         [
+          18,
+          2406.619233691086
+         ],
+         [
+          19,
+          2526.9501953756403
+         ],
+         [
+          20,
+          2653.2977051444223
+         ],
+         [
+          21,
+          2785.9625904016434
+         ],
+         [
+          22,
+          2925.260719921726
+         ],
+         [
+          23,
+          3071.523755917812
+         ],
+         [
+          24,
+          3225.099943713703
+         ],
+         [
+          25,
+          3386.3549408993886
+         ],
+         [
+          26,
+          3555.6726879443577
+         ],
+         [
+          27,
+          3733.456322341576
+         ],
+         [
+          28,
+          3920.129138458655
+         ],
+         [
+          29,
+          4116.135595381588
+         ],
+         [
+          30,
+          4321.942375150667
+         ]
+        ]
+       }
+      ]
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "brealey-principles-corporate-finance",
+       "locator": "Ch. 2, How to Calculate Present Values"
+      }
+     ]
+    },
+    {
+     "id": "line-vs-curve",
+     "title": "Straight line vs curve",
+     "text": "Simple interest adds the same $50 every year. Compounding adds 5% of a growing balance, so the gap itself grows.",
+     "visual": {
+      "kind": "curve",
+      "ariaLabel": "Two lines over 30 years from $1,000 at 5 percent: simple interest reaches $2,500 in a straight line; compound interest curves up to about $4,322.",
+      "xMax": 30,
+      "xLabel": "Years",
+      "yFormat": "money",
+      "series": [
+       {
+        "label": "Compound",
+        "tone": "accent",
+        "points": [
+         [
+          0,
+          1000
+         ],
+         [
+          1,
+          1050
+         ],
+         [
+          2,
+          1102.5
+         ],
+         [
+          3,
+          1157.6250000000002
+         ],
+         [
+          4,
+          1215.5062500000001
+         ],
+         [
+          5,
+          1276.2815625000003
+         ],
+         [
+          6,
+          1340.0956406250004
+         ],
+         [
+          7,
+          1407.1004226562504
+         ],
+         [
+          8,
+          1477.455443789063
+         ],
+         [
+          9,
+          1551.3282159785163
+         ],
+         [
+          10,
+          1628.894626777442
+         ],
+         [
+          11,
+          1710.3393581163143
+         ],
+         [
+          12,
+          1795.8563260221301
+         ],
+         [
+          13,
+          1885.6491423232367
+         ],
+         [
+          14,
+          1979.9315994393987
+         ],
+         [
+          15,
+          2078.9281794113685
+         ],
+         [
+          16,
+          2182.874588381937
+         ],
+         [
+          17,
+          2292.018317801034
+         ],
+         [
+          18,
+          2406.619233691086
+         ],
+         [
+          19,
+          2526.9501953756403
+         ],
+         [
+          20,
+          2653.2977051444223
+         ],
+         [
+          21,
+          2785.9625904016434
+         ],
+         [
+          22,
+          2925.260719921726
+         ],
+         [
+          23,
+          3071.523755917812
+         ],
+         [
+          24,
+          3225.099943713703
+         ],
+         [
+          25,
+          3386.3549408993886
+         ],
+         [
+          26,
+          3555.6726879443577
+         ],
+         [
+          27,
+          3733.456322341576
+         ],
+         [
+          28,
+          3920.129138458655
+         ],
+         [
+          29,
+          4116.135595381588
+         ],
+         [
+          30,
+          4321.942375150667
+         ]
+        ]
+       },
+       {
+        "label": "Simple",
+        "tone": "dim",
+        "dashed": true,
+        "points": [
+         [
+          0,
+          1000
+         ],
+         [
+          1,
+          1050
+         ],
+         [
+          2,
+          1100
+         ],
+         [
+          3,
+          1150
+         ],
+         [
+          4,
+          1200
+         ],
+         [
+          5,
+          1250
+         ],
+         [
+          6,
+          1300
+         ],
+         [
+          7,
+          1350
+         ],
+         [
+          8,
+          1400
+         ],
+         [
+          9,
+          1450
+         ],
+         [
+          10,
+          1500
+         ],
+         [
+          11,
+          1550
+         ],
+         [
+          12,
+          1600
+         ],
+         [
+          13,
+          1650
+         ],
+         [
+          14,
+          1700.0000000000002
+         ],
+         [
+          15,
+          1750
+         ],
+         [
+          16,
+          1800
+         ],
+         [
+          17,
+          1850
+         ],
+         [
+          18,
+          1900
+         ],
+         [
+          19,
+          1950.0000000000002
+         ],
+         [
+          20,
+          2000
+         ],
+         [
+          21,
+          2050
+         ],
+         [
+          22,
+          2100
+         ],
+         [
+          23,
+          2150.0000000000005
+         ],
+         [
+          24,
+          2200
+         ],
+         [
+          25,
+          2250
+         ],
+         [
+          26,
+          2300
+         ],
+         [
+          27,
+          2350
+         ],
+         [
+          28,
+          2400.0000000000005
+         ],
+         [
+          29,
+          2450
+         ],
+         [
+          30,
+          2500
+         ]
+        ]
+       }
+      ]
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "cfpb-compound-interest",
+       "locator": "definition and worked example"
+      },
+      {
+       "sourceId": "brealey-principles-corporate-finance",
+       "locator": "Ch. 2, How to Calculate Present Values"
+      }
+     ]
+    },
+    {
+     "id": "time-exponent",
+     "title": "Time is the exponent",
+     "text": "Same $1,000, same hypothetical 5%. Each extra decade multiplies the balance by about 1.63 — it never adds a fixed amount.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "Bars for $1,000 at a hypothetical 5 percent a year after 10, 20, 30, and 40 years: about $1,629, $2,653, $4,322, and $7,040.",
+      "valueFormat": "money",
+      "bars": [
+       {
+        "label": "10 years",
+        "value": 1628.894626777442,
+        "tone": "accent"
+       },
+       {
+        "label": "20 years",
+        "value": 2653.2977051444223,
+        "tone": "accent"
+       },
+       {
+        "label": "30 years",
+        "value": 4321.942375150667,
+        "tone": "accent"
+       },
+       {
+        "label": "40 years",
+        "value": 7039.988712124658,
+        "tone": "accent"
+       }
+      ]
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "brealey-principles-corporate-finance",
+       "locator": "Ch. 2, How to Calculate Present Values"
+      },
+      {
+       "sourceId": "investor-gov-compound-interest",
+       "locator": "10- and 25-year illustration"
+      }
+     ]
+    },
+    {
+     "id": "rule-of-72",
+     "title": "The Rule of 72",
+     "text": "Divide 72 by the annual rate to estimate doubling time. At 6%, money doubles in roughly 12 years.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "Rule-of-72 doubling-time estimates at 3, 6, 9, and 12 percent: 24, 12, 8, and 6 years, with ticks marking the exact doubling times.",
+      "valueFormat": "years",
+      "bars": [
+       {
+        "label": "3%/yr",
+        "value": 24,
+        "tone": "teal",
+        "markerValue": 23.449772250437736,
+        "markerLabel": "exact"
+       },
+       {
+        "label": "6%/yr",
+        "value": 12,
+        "tone": "teal",
+        "markerValue": 11.895661045941875,
+        "markerLabel": "exact"
+       },
+       {
+        "label": "9%/yr",
+        "value": 8,
+        "tone": "teal",
+        "markerValue": 8.043231726932047,
+        "markerLabel": "exact"
+       },
+       {
+        "label": "12%/yr",
+        "value": 6,
+        "tone": "teal",
+        "markerValue": 6.1162553741996994,
+        "markerLabel": "exact"
+       }
+      ],
+      "note": "Bar = 72 ÷ rate estimate · tick = exact doubling time."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "investor-gov-compound-interest",
+       "locator": "Rule of 72"
+      }
+     ]
+    },
+    {
+     "id": "rate-lever",
+     "title": "The rate lever",
+     "text": "Small rate differences compound into large gaps. Over 30 years, 7% ends about 3.1× where 3% ends — on identical deposits.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "Bars for $1,000 after 30 years at hypothetical constant rates of 3, 5, and 7 percent: about $2,427, $4,322, and $7,612.",
+      "valueFormat": "money",
+      "bars": [
+       {
+        "label": "3%/yr",
+        "value": 2427.2624711896624,
+        "tone": "accent"
+       },
+       {
+        "label": "5%/yr",
+        "value": 4321.942375150667,
+        "tone": "accent"
+       },
+       {
+        "label": "7%/yr",
+        "value": 7612.255042662042,
+        "tone": "accent"
+       }
+      ],
+      "note": "Hypothetical constant rates; real returns vary."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "cfpb-compound-interest",
+       "locator": "higher rate grows savings faster"
+      },
+      {
+       "sourceId": "brealey-principles-corporate-finance",
+       "locator": "Ch. 2, How to Calculate Present Values"
+      }
+     ]
+    },
+    {
+     "id": "contributions",
+     "title": "Adding as you go",
+     "text": "Saving $2,400 a year for 30 years at a hypothetical 5% ends near $159,000. You paid in $72,000; growth supplied the rest.",
+     "visual": {
+      "kind": "stack",
+      "ariaLabel": "One stacked bar: $2,400 saved yearly for 30 years at a hypothetical 5 percent ends near $159,453, split into $72,000 paid in and about $87,453 of growth.",
+      "valueFormat": "money",
+      "bars": [
+       {
+        "label": "After 30 yrs",
+        "segments": [
+         {
+          "label": "Paid in",
+          "value": 72000,
+          "tone": "accent"
+         },
+         {
+          "label": "Growth",
+          "value": 87453.23400723204,
+          "tone": "teal"
+         }
+        ]
+       }
+      ],
+      "note": "End-of-year deposits, hypothetical constant 5%/yr."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "cfpb-compound-interest",
+       "locator": "adding to principal grows savings faster"
+      },
+      {
+       "sourceId": "investor-gov-compound-calculator",
+       "locator": "monthly contribution input"
+      }
+     ]
+    },
+    {
+     "id": "starting-earlier",
+     "title": "Starting earlier",
+     "text": "Saver A deposits for 10 years, then stops. Saver B deposits twice as much in total, later. A still ends slightly ahead.",
+     "visual": {
+      "kind": "timeline",
+      "ariaLabel": "Timeline over 30 years: saver A deposits $2,400 a year in years 1 to 10 then lets it grow, ending near $80,095; saver B deposits $2,400 a year in years 11 to 30, ending near $79,358.",
+      "xMax": 30,
+      "xLabel": "Years",
+      "rows": [
+       {
+        "label": "A: saves yrs 1–10",
+        "spans": [
+         {
+          "from": 0,
+          "to": 10,
+          "tone": "accent",
+          "label": "$2,400/yr"
+         },
+         {
+          "from": 10,
+          "to": 30,
+          "tone": "teal",
+          "label": "growth only"
+         }
+        ],
+        "outcome": "$80,095"
+       },
+       {
+        "label": "B: saves yrs 11–30",
+        "spans": [
+         {
+          "from": 10,
+          "to": 30,
+          "tone": "amber",
+          "label": "$2,400/yr"
+         }
+        ],
+        "outcome": "$79,358"
+       }
+      ],
+      "note": "A paid in $24,000 · B paid in $48,000 · hypothetical 5%/yr."
+     },
+     "synthesis": {
+      "justification": "Worked arithmetic from the future-value formula (Brealey et al., Ch. 2) with stated hypothetical inputs; no source states this exact comparison."
+     }
+    },
+    {
+     "id": "frequency",
+     "title": "Frequency is a footnote",
+     "text": "Compounding monthly instead of yearly adds about $18 on $1,000 over a decade at 5%. Rate and time matter far more.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "Extra amount over annual compounding for $1,000 at a nominal 5 percent over 10 years: monthly compounding adds about $18, daily about $20.",
+      "valueFormat": "money-delta",
+      "bars": [
+       {
+        "label": "Annual",
+        "value": 0,
+        "tone": "dim"
+       },
+       {
+        "label": "Monthly",
+        "value": 18.114870912838114,
+        "tone": "teal"
+       },
+       {
+        "label": "Daily",
+        "value": 19.770186987792613,
+        "tone": "teal"
+       }
+      ],
+      "note": "Extra vs annual compounding; nominal 5%, 10 years."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "cfpb-compound-interest",
+       "locator": "compounding frequency"
+      },
+      {
+       "sourceId": "brealey-principles-corporate-finance",
+       "locator": "Ch. 2, compounding intervals"
+      }
+     ]
+    },
+    {
+     "id": "inflation",
+     "title": "Inflation compounds too",
+     "text": "At 5% nominal growth and 2% inflation, $1,000 becomes $4,322 in dollars but about $2,386 in today’s purchasing power.",
+     "visual": {
+      "kind": "curve",
+      "ariaLabel": "Two curves over 30 years from $1,000: nominal value at 5 percent reaches about $4,322; purchasing power after 2 percent inflation reaches about $2,386 in today’s dollars.",
+      "xMax": 30,
+      "xLabel": "Years",
+      "yFormat": "money",
+      "series": [
+       {
+        "label": "Nominal $",
+        "tone": "accent",
+        "points": [
+         [
+          0,
+          1000
+         ],
+         [
+          1,
+          1050
+         ],
+         [
+          2,
+          1102.5
+         ],
+         [
+          3,
+          1157.6250000000002
+         ],
+         [
+          4,
+          1215.5062500000001
+         ],
+         [
+          5,
+          1276.2815625000003
+         ],
+         [
+          6,
+          1340.0956406250004
+         ],
+         [
+          7,
+          1407.1004226562504
+         ],
+         [
+          8,
+          1477.455443789063
+         ],
+         [
+          9,
+          1551.3282159785163
+         ],
+         [
+          10,
+          1628.894626777442
+         ],
+         [
+          11,
+          1710.3393581163143
+         ],
+         [
+          12,
+          1795.8563260221301
+         ],
+         [
+          13,
+          1885.6491423232367
+         ],
+         [
+          14,
+          1979.9315994393987
+         ],
+         [
+          15,
+          2078.9281794113685
+         ],
+         [
+          16,
+          2182.874588381937
+         ],
+         [
+          17,
+          2292.018317801034
+         ],
+         [
+          18,
+          2406.619233691086
+         ],
+         [
+          19,
+          2526.9501953756403
+         ],
+         [
+          20,
+          2653.2977051444223
+         ],
+         [
+          21,
+          2785.9625904016434
+         ],
+         [
+          22,
+          2925.260719921726
+         ],
+         [
+          23,
+          3071.523755917812
+         ],
+         [
+          24,
+          3225.099943713703
+         ],
+         [
+          25,
+          3386.3549408993886
+         ],
+         [
+          26,
+          3555.6726879443577
+         ],
+         [
+          27,
+          3733.456322341576
+         ],
+         [
+          28,
+          3920.129138458655
+         ],
+         [
+          29,
+          4116.135595381588
+         ],
+         [
+          30,
+          4321.942375150667
+         ]
+        ]
+       },
+       {
+        "label": "Purchasing power",
+        "tone": "amber",
+        "points": [
+         [
+          0,
+          1000
+         ],
+         [
+          1,
+          1029.4117647058824
+         ],
+         [
+          2,
+          1059.688581314879
+         ],
+         [
+          3,
+          1090.8558925300226
+         ],
+         [
+          4,
+          1122.9398893691412
+         ],
+         [
+          5,
+          1155.9675331741162
+         ],
+         [
+          6,
+          1189.9665782674726
+         ],
+         [
+          7,
+          1224.9655952753396
+         ],
+         [
+          8,
+          1260.993995136379
+         ],
+         [
+          9,
+          1298.082053816861
+         ],
+         [
+          10,
+          1336.260937752651
+         ],
+         [
+          11,
+          1375.562730039494
+         ],
+         [
+          12,
+          1416.0204573935969
+         ],
+         [
+          13,
+          1457.6681179051734
+         ],
+         [
+          14,
+          1500.540709608267
+         ],
+         [
+          15,
+          1544.6742598908631
+         ],
+         [
+          16,
+          1590.1058557700064
+         ],
+         [
+          17,
+          1636.8736750573598
+         ],
+         [
+          18,
+          1685.0170184413998
+         ],
+         [
+          19,
+          1734.576342513206
+         ],
+         [
+          20,
+          1785.5932937635948
+         ],
+         [
+          21,
+          1838.1107435801712
+         ],
+         [
+          22,
+          1892.1728242737058
+         ],
+         [
+          23,
+          1947.8249661641091
+         ],
+         [
+          24,
+          2005.1139357571715
+         ],
+         [
+          25,
+          2064.087875044147
+         ],
+         [
+          26,
+          2124.796341957211
+         ],
+         [
+          27,
+          2187.290352014776
+         ],
+         [
+          28,
+          2251.6224211916815
+         ],
+         [
+          29,
+          2317.8466100502606
+         ],
+         [
+          30,
+          2386.0185691693864
+         ]
+        ]
+       }
+      ]
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "federal-reserve-faqs",
+       "locator": "inflation and purchasing power"
+      },
+      {
+       "sourceId": "brealey-principles-corporate-finance",
+       "locator": "Ch. 2, nominal and real rates"
+      }
+     ]
+    },
+    {
+     "id": "debt-reverse",
+     "title": "The same engine, reversed",
+     "text": "Unpaid card balances can compound daily. $1,000 at a hypothetical 24% APR, untouched for three years, grows past $2,000.",
+     "visual": {
+      "kind": "curve",
+      "ariaLabel": "Curve of a $1,000 unpaid balance at a hypothetical 24 percent APR compounded daily for three years, ending near $2,054, against $1,000 saved at 5 percent ending near $1,158.",
+      "xMax": 3,
+      "xLabel": "Years",
+      "yFormat": "money",
+      "series": [
+       {
+        "label": "Debt at 24% APR",
+        "tone": "red",
+        "points": [
+         [
+          0,
+          1000
+         ],
+         [
+          1,
+          1271.148891441289
+         ],
+         [
+          2,
+          1615.819504212418
+         ],
+         [
+          3,
+          2053.9471715488285
+         ]
+        ]
+       },
+       {
+        "label": "Saved at 5%/yr",
+        "tone": "teal",
+        "points": [
+         [
+          0,
+          1000
+         ],
+         [
+          1,
+          1050
+         ],
+         [
+          2,
+          1102.5
+         ],
+         [
+          3,
+          1157.6250000000002
+         ]
+        ]
+       }
+      ]
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "cfpb-credit-card-key-terms",
+       "locator": "daily periodic rate"
+      }
+     ]
+    },
+    {
+     "id": "assumption-not-promise",
+     "title": "An assumption, not a promise",
+     "text": "Every curve here assumed one constant rate. Real returns vary year to year, and fees and taxes take their cut.",
+     "visual": {
+      "kind": "curve",
+      "ariaLabel": "Fan of three curves for $1,000 over 30 years at hypothetical constant rates of 3, 5, and 7 percent, ending near $2,427, $4,322, and $7,612 — the outcome depends entirely on the assumed rate.",
+      "xMax": 30,
+      "xLabel": "Years",
+      "yFormat": "money",
+      "series": [
+       {
+        "label": "3%/yr",
+        "tone": "dim",
+        "dashed": true,
+        "points": [
+         [
+          0,
+          1000
+         ],
+         [
+          1,
+          1030
+         ],
+         [
+          2,
+          1060.8999999999999
+         ],
+         [
+          3,
+          1092.727
+         ],
+         [
+          4,
+          1125.50881
+         ],
+         [
+          5,
+          1159.2740743000002
+         ],
+         [
+          6,
+          1194.0522965290002
+         ],
+         [
+          7,
+          1229.8738654248702
+         ],
+         [
+          8,
+          1266.7700813876163
+         ],
+         [
+          9,
+          1304.773183829245
+         ],
+         [
+          10,
+          1343.9163793441223
+         ],
+         [
+          11,
+          1384.233870724446
+         ],
+         [
+          12,
+          1425.7608868461793
+         ],
+         [
+          13,
+          1468.5337134515648
+         ],
+         [
+          14,
+          1512.5897248551119
+         ],
+         [
+          15,
+          1557.967416600765
+         ],
+         [
+          16,
+          1604.7064390987882
+         ],
+         [
+          17,
+          1652.8476322717518
+         ],
+         [
+          18,
+          1702.4330612399046
+         ],
+         [
+          19,
+          1753.5060530771016
+         ],
+         [
+          20,
+          1806.111234669415
+         ],
+         [
+          21,
+          1860.2945717094972
+         ],
+         [
+          22,
+          1916.1034088607823
+         ],
+         [
+          23,
+          1973.5865111266057
+         ],
+         [
+          24,
+          2032.794106460404
+         ],
+         [
+          25,
+          2093.777929654216
+         ],
+         [
+          26,
+          2156.5912675438426
+         ],
+         [
+          27,
+          2221.289005570158
+         ],
+         [
+          28,
+          2287.9276757372627
+         ],
+         [
+          29,
+          2356.565506009381
+         ],
+         [
+          30,
+          2427.2624711896624
+         ]
+        ]
+       },
+       {
+        "label": "5%/yr",
+        "tone": "accent",
+        "dashed": false,
+        "points": [
+         [
+          0,
+          1000
+         ],
+         [
+          1,
+          1050
+         ],
+         [
+          2,
+          1102.5
+         ],
+         [
+          3,
+          1157.6250000000002
+         ],
+         [
+          4,
+          1215.5062500000001
+         ],
+         [
+          5,
+          1276.2815625000003
+         ],
+         [
+          6,
+          1340.0956406250004
+         ],
+         [
+          7,
+          1407.1004226562504
+         ],
+         [
+          8,
+          1477.455443789063
+         ],
+         [
+          9,
+          1551.3282159785163
+         ],
+         [
+          10,
+          1628.894626777442
+         ],
+         [
+          11,
+          1710.3393581163143
+         ],
+         [
+          12,
+          1795.8563260221301
+         ],
+         [
+          13,
+          1885.6491423232367
+         ],
+         [
+          14,
+          1979.9315994393987
+         ],
+         [
+          15,
+          2078.9281794113685
+         ],
+         [
+          16,
+          2182.874588381937
+         ],
+         [
+          17,
+          2292.018317801034
+         ],
+         [
+          18,
+          2406.619233691086
+         ],
+         [
+          19,
+          2526.9501953756403
+         ],
+         [
+          20,
+          2653.2977051444223
+         ],
+         [
+          21,
+          2785.9625904016434
+         ],
+         [
+          22,
+          2925.260719921726
+         ],
+         [
+          23,
+          3071.523755917812
+         ],
+         [
+          24,
+          3225.099943713703
+         ],
+         [
+          25,
+          3386.3549408993886
+         ],
+         [
+          26,
+          3555.6726879443577
+         ],
+         [
+          27,
+          3733.456322341576
+         ],
+         [
+          28,
+          3920.129138458655
+         ],
+         [
+          29,
+          4116.135595381588
+         ],
+         [
+          30,
+          4321.942375150667
+         ]
+        ]
+       },
+       {
+        "label": "7%/yr",
+        "tone": "teal",
+        "dashed": true,
+        "points": [
+         [
+          0,
+          1000
+         ],
+         [
+          1,
+          1070
+         ],
+         [
+          2,
+          1144.9
+         ],
+         [
+          3,
+          1225.0430000000001
+         ],
+         [
+          4,
+          1310.7960100000003
+         ],
+         [
+          5,
+          1402.5517307000005
+         ],
+         [
+          6,
+          1500.7303518490005
+         ],
+         [
+          7,
+          1605.7814764784307
+         ],
+         [
+          8,
+          1718.186179831921
+         ],
+         [
+          9,
+          1838.4592124201556
+         ],
+         [
+          10,
+          1967.1513572895665
+         ],
+         [
+          11,
+          2104.8519522998363
+         ],
+         [
+          12,
+          2252.191588960825
+         ],
+         [
+          13,
+          2409.845000188083
+         ],
+         [
+          14,
+          2578.534150201249
+         ],
+         [
+          15,
+          2759.031540715336
+         ],
+         [
+          16,
+          2952.16374856541
+         ],
+         [
+          17,
+          3158.8152109649886
+         ],
+         [
+          18,
+          3379.932275732538
+         ],
+         [
+          19,
+          3616.5275350338165
+         ],
+         [
+          20,
+          3869.6844624861833
+         ],
+         [
+          21,
+          4140.562374860217
+         ],
+         [
+          22,
+          4430.401741100432
+         ],
+         [
+          23,
+          4740.5298629774625
+         ],
+         [
+          24,
+          5072.366953385886
+         ],
+         [
+          25,
+          5427.432640122897
+         ],
+         [
+          26,
+          5807.352924931501
+         ],
+         [
+          27,
+          6213.867629676706
+         ],
+         [
+          28,
+          6648.838363754076
+         ],
+         [
+          29,
+          7114.257049216862
+         ],
+         [
+          30,
+          7612.255042662042
+         ]
+        ]
+       }
+      ]
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "investor-gov-compound-calculator",
+       "locator": "estimated rate and variance range inputs"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q-second-year-base",
+     "question": "$1,000 earns a hypothetical 5% in year one, reaching $1,050. In year two, the 5% is calculated on…",
+     "options": [
+      "$1,000 — the original deposit alone",
+      "$50 — just last year's interest amount",
+      "$1,050 — deposit plus first-year interest"
+     ],
+     "correct": 2,
+     "explanation": "Compounding applies the rate to the whole balance, including interest already earned: 5% of $1,050 is $52.50.",
+     "sourceRefs": [
+      {
+       "sourceId": "cfpb-compound-interest",
+       "locator": "worked $1,000 at 5% example"
+      }
+     ]
+    },
+    {
+     "id": "q-gap-grows",
+     "question": "Why does the gap between compound and simple interest keep widening?",
+     "options": [
+      "The compound rate itself rises each year",
+      "Simple interest payments stop after ten years",
+      "Each year's interest is figured on a larger balance"
+     ],
+     "correct": 2,
+     "explanation": "The rate is constant; the base grows. Simple interest always applies 5% to the original $1,000.",
+     "sourceRefs": [
+      {
+       "sourceId": "investor-gov-compound-interest",
+       "locator": "interest you earn on interest"
+      }
+     ]
+    },
+    {
+     "id": "q-rule-of-72",
+     "question": "Using the Rule of 72, money growing at a constant 6%/yr doubles in about…",
+     "options": [
+      "12 years",
+      "6 years",
+      "18 years"
+     ],
+     "correct": 0,
+     "explanation": "72 ÷ 6 = 12 years (exact: about 11.9 years).",
+     "sourceRefs": [
+      {
+       "sourceId": "investor-gov-compound-interest",
+       "locator": "Rule of 72"
+      }
+     ]
+    },
+    {
+     "id": "q-early-vs-late",
+     "question": "Saver A deposits $2,400/yr for 10 years then stops; saver B deposits $2,400/yr for the following 20 years. At a hypothetical 5%, who ends ahead after 30 years?",
+     "options": [
+      "A, slightly — early deposits get more years of growth",
+      "B, clearly — twice the total deposits must win",
+      "Exactly tied, since the rate is the same for both"
+     ],
+     "correct": 0,
+     "explanation": "A ends near $80,095 on $24,000 paid in; B near $79,358 on $48,000. Time in the exponent beat deposit count.",
+     "synthesis": {
+      "justification": "Worked arithmetic from the future-value formula (Brealey et al., Ch. 2) with stated hypothetical inputs; no source states this exact comparison."
+     }
+    },
+    {
+     "id": "q-frequency-size",
+     "question": "Switching $1,000 at a nominal 5% from annual to monthly compounding for 10 years adds roughly…",
+     "options": [
+      "About $18",
+      "About $180",
+      "About $1,800"
+     ],
+     "correct": 0,
+     "explanation": "Monthly compounding ends near $1,647 vs $1,629 annually. Frequency is real but small next to rate and time.",
+     "sourceRefs": [
+      {
+       "sourceId": "cfpb-compound-interest",
+       "locator": "compounding frequency"
+      }
+     ]
+    },
+    {
+     "id": "q-purchasing-power",
+     "question": "A balance grows 5%/yr while prices rise 2%/yr. After 30 years, its purchasing power has grown by roughly…",
+     "options": [
+      "About 2.4× — inflation compounds against it",
+      "The same 4.3× as the nominal dollar balance",
+      "Nothing at all — inflation cancels growth exactly"
+     ],
+     "correct": 0,
+     "explanation": "Real growth is (1.05/1.02)^30 ≈ 2.39×, even though the nominal balance grew about 4.32×.",
+     "sourceRefs": [
+      {
+       "sourceId": "federal-reserve-faqs",
+       "locator": "inflation and purchasing power"
+      }
+     ]
+    },
+    {
+     "id": "q-debt-daily",
+     "question": "A $1,000 card balance at a hypothetical 24% APR is left untouched (no payments, no fees) for three years. It grows to roughly…",
+     "options": [
+      "$1,720 — 24% times 3 years simply added on",
+      "$1,240 — one year of interest, then it stops",
+      "About $2,054 — interest compounds on interest"
+     ],
+     "correct": 2,
+     "explanation": "Daily compounding charges interest on a balance that already includes yesterday’s interest: $1,000 × (1 + 0.24/365)^1095 ≈ $2,054.",
+     "sourceRefs": [
+      {
+       "sourceId": "cfpb-credit-card-key-terms",
+       "locator": "daily periodic rate"
+      }
+     ]
+    },
+    {
+     "id": "q-constant-rate",
+     "question": "A projection shows $1,000 becoming $4,322 in 30 years at 5%. That number is…",
+     "options": [
+      "A guaranteed outcome if you wait the 30 years",
+      "The result of assuming a constant 5% every year",
+      "The average outcome across every possible path"
+     ],
+     "correct": 1,
+     "explanation": "The formula needs one rate; reality delivers a varying sequence, minus fees and taxes. The projection is an illustration of the assumption.",
+     "sourceRefs": [
+      {
+       "sourceId": "investor-gov-compound-calculator",
+       "locator": "estimated rate and variance range inputs"
+      }
+     ]
+    }
+   ],
+   "coverage": [
+    {
+     "claim": "Compound interest is interest on principal plus already-earned interest",
+     "cardId": "interest-on-interest",
+     "quizItemIds": [
+      "q-second-year-base"
+     ]
+    },
+    {
+     "claim": "Future value = P(1 + r)^t, with time in the exponent",
+     "cardId": "one-formula",
+     "quizItemIds": [
+      "q-gap-grows"
+     ]
+    },
+    {
+     "claim": "Simple interest grows linearly; compounding curves and the gap widens",
+     "cardId": "line-vs-curve",
+     "quizItemIds": [
+      "q-gap-grows"
+     ]
+    },
+    {
+     "claim": "Each equal time span multiplies the balance by the same factor",
+     "cardId": "time-exponent",
+     "quizItemIds": [],
+     "notAssessedReason": "Orientation claim assessed indirectly by q-early-vs-late, which requires applying multiplicative time growth."
+    },
+    {
+     "claim": "Rule of 72 estimates doubling time as 72 ÷ rate",
+     "cardId": "rule-of-72",
+     "quizItemIds": [
+      "q-rule-of-72"
+     ]
+    },
+    {
+     "claim": "Small constant-rate differences produce large long-horizon gaps",
+     "cardId": "rate-lever",
+     "quizItemIds": [],
+     "notAssessedReason": "Assessed indirectly by q-constant-rate (rate assumption drives outcome); a separate recall item would restate the card."
+    },
+    {
+     "claim": "Regular deposits plus growth can exceed total paid in over long horizons",
+     "cardId": "contributions",
+     "quizItemIds": [],
+     "notAssessedReason": "Arithmetic orientation; the discriminating misconception (deposits vs time) is assessed by q-early-vs-late."
+    },
+    {
+     "claim": "Earlier deposits can beat larger later deposits because they compound longer",
+     "cardId": "starting-earlier",
+     "quizItemIds": [
+      "q-early-vs-late"
+     ]
+    },
+    {
+     "claim": "Compounding frequency has a small effect relative to rate and time",
+     "cardId": "frequency",
+     "quizItemIds": [
+      "q-frequency-size"
+     ]
+    },
+    {
+     "claim": "Inflation compounds against purchasing power; real growth < nominal growth",
+     "cardId": "inflation",
+     "quizItemIds": [
+      "q-purchasing-power"
+     ]
+    },
+    {
+     "claim": "Unpaid revolving debt compounds (daily, for many cards) against the borrower",
+     "cardId": "debt-reverse",
+     "quizItemIds": [
+      "q-debt-daily"
+     ]
+    },
+    {
+     "claim": "Constant-rate projections are illustrations of an assumption, not promises",
+     "cardId": "assumption-not-promise",
+     "quizItemIds": [
+      "q-constant-rate"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "asset-classes",
+   "title": "Asset classes: stocks, bonds, cash",
+   "trackId": "finance",
+   "topic": "Finance",
+   "summary": "A two-minute orientation to the three basic things a portfolio can own, and what each one actually is. Hypothetical illustrations, not financial advice and not a return promise.",
+   "sources": [
+    {
+     "title": "Introduction to Investing (Investor.gov, U.S. SEC)",
+     "url": "https://www.investor.gov/introduction-investing",
+     "kind": "official documentation"
+    },
+    {
+     "title": "Beginners' Guide to Asset Allocation, Diversification, and Rebalancing (Investor.gov, U.S. SEC)",
+     "url": "https://www.investor.gov/additional-resources/general-resources/publications-research/info-sheets/beginners-guide-asset",
+     "kind": "official documentation"
+    },
+    {
+     "title": "Principles of Corporate Finance, 2025 Release (Brealey, Myers, Allen & Edmans, McGraw Hill)",
+     "url": "https://www.mheducation.com/highered/product/principles-of-corporate-finance-brealey.html",
+     "kind": "canonical textbook"
+    }
+   ],
+   "cards": [
+    {
+     "id": "three-things",
+     "title": "Three basic things to own",
+     "text": "Most portfolios mix three asset classes: stocks, bonds, and cash. Allocation is just the proportions of each.",
+     "visual": {
+      "kind": "stack",
+      "ariaLabel": "One stacked bar showing a hypothetical portfolio split into 60 percent stocks, 30 percent bonds, and 10 percent cash.",
+      "valueFormat": "percent",
+      "bars": [
+       {
+        "label": "One portfolio",
+        "segments": [
+         {
+          "label": "Stocks",
+          "value": 0.6,
+          "tone": "accent"
+         },
+         {
+          "label": "Bonds",
+          "value": 0.3,
+          "tone": "teal"
+         },
+         {
+          "label": "Cash",
+          "value": 0.1,
+          "tone": "dim"
+         }
+        ]
+       }
+      ],
+      "note": "Hypothetical mix; proportions are the decision."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "investor-gov-introduction-investing",
+       "locator": "Asset Allocation and Diversification"
+      }
+     ]
+    },
+    {
+     "id": "stock-is-ownership",
+     "title": "A stock is ownership",
+     "text": "A share is a slice of a company: a residual claim on whatever is left after everyone else is paid. No promised payment.",
+     "visual": {
+      "kind": "stack",
+      "ariaLabel": "Stacked bar of a hypothetical company payout order: lenders and costs are paid first, shareholders receive only the residual that remains.",
+      "valueFormat": "percent",
+      "bars": [
+       {
+        "label": "Paid first",
+        "segments": [
+         {
+          "label": "Costs + lenders",
+          "value": 0.8,
+          "tone": "dim"
+         },
+         {
+          "label": "Shareholders",
+          "value": 0.2,
+          "tone": "accent"
+         }
+        ]
+       }
+      ],
+      "note": "Hypothetical split; the residual can be zero."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "brealey-principles-corporate-finance",
+       "locator": "Ch. 1, corporations and financial markets"
+      }
+     ]
+    },
+    {
+     "id": "bond-is-a-loan",
+     "title": "A bond is a loan",
+     "text": "A bond is a contract: fixed coupon payments, face value back at maturity — if the borrower does not default.",
+     "visual": {
+      "kind": "timeline",
+      "ariaLabel": "Timeline of a hypothetical 10-year bond: coupon payments each year, then the face value returned at maturity in year 10.",
+      "xMax": 10,
+      "xLabel": "Years",
+      "rows": [
+       {
+        "label": "Bond cash flows",
+        "spans": [
+         {
+          "from": 0,
+          "to": 10,
+          "tone": "teal",
+          "label": "coupons yearly"
+         }
+        ],
+        "outcome": "face back"
+       }
+      ],
+      "note": "Contractual, subject to default risk."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "investor-gov-fixed-income-bonds",
+       "locator": "coupon rate and face value"
+      }
+     ]
+    },
+    {
+     "id": "cash-is-optionality",
+     "title": "Cash is optionality",
+     "text": "Cash barely moves in nominal terms and spends instantly. Its risk is quieter: inflation erodes what it buys.",
+     "visual": {
+      "kind": "curve",
+      "ariaLabel": "Curve of $1,000 held as cash for 10 years at a hypothetical 3 percent inflation: nominal value stays $1,000 while purchasing power falls to about $744.",
+      "xMax": 10,
+      "xLabel": "Years",
+      "yFormat": "money",
+      "series": [
+       {
+        "label": "Nominal $",
+        "tone": "dim",
+        "dashed": true,
+        "points": [
+         [
+          0,
+          1000
+         ],
+         [
+          1,
+          1000
+         ],
+         [
+          2,
+          1000
+         ],
+         [
+          3,
+          1000
+         ],
+         [
+          4,
+          1000
+         ],
+         [
+          5,
+          1000
+         ],
+         [
+          6,
+          1000
+         ],
+         [
+          7,
+          1000
+         ],
+         [
+          8,
+          1000
+         ],
+         [
+          9,
+          1000
+         ],
+         [
+          10,
+          1000
+         ]
+        ]
+       },
+       {
+        "label": "Purchasing power",
+        "tone": "amber",
+        "points": [
+         [
+          0,
+          1000
+         ],
+         [
+          1,
+          970.8737864077669
+         ],
+         [
+          2,
+          942.5959091337544
+         ],
+         [
+          3,
+          915.1416593531595
+         ],
+         [
+          4,
+          888.4870479156888
+         ],
+         [
+          5,
+          862.608784384164
+         ],
+         [
+          6,
+          837.4842566836543
+         ],
+         [
+          7,
+          813.0915113433537
+         ],
+         [
+          8,
+          789.4092343139355
+         ],
+         [
+          9,
+          766.4167323436267
+         ],
+         [
+          10,
+          744.093914896725
+         ]
+        ]
+       }
+      ]
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "federal-reserve-faqs",
+       "locator": "inflation and purchasing power"
+      },
+      {
+       "sourceId": "investor-gov-introduction-investing",
+       "locator": "Savings and Short-Term Investments"
+      }
+     ]
+    },
+    {
+     "id": "risk-reward-order",
+     "title": "The historical ordering",
+     "text": "Historically, stocks have carried the greatest risk and highest returns of the three; bonds sit between stocks and cash.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "Qualitative bars ranking the three classes by historical risk and return: stocks highest, bonds in the middle, cash lowest. Ordering only, not measured values.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "label": "Stocks",
+        "value": 3,
+        "tone": "accent"
+       },
+       {
+        "label": "Bonds",
+        "value": 2,
+        "tone": "teal"
+       },
+       {
+        "label": "Cash",
+        "value": 1,
+        "tone": "dim"
+       }
+      ],
+      "note": "Rank ordering from SEC guidance, not data."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "investor-gov-beginners-guide-allocation",
+       "locator": "Stocks: greatest risk and highest returns"
+      }
+     ]
+    },
+    {
+     "id": "within-class-spread",
+     "title": "Classes are not uniform",
+     "text": "Inside each class the spread is wide: a Treasury bill and a junk bond are both \"bonds\" with very different risk.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "Qualitative risk ranking inside the bond class: Treasury bills lowest, investment-grade bonds higher, high-yield junk bonds highest, approaching stock-like risk.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "label": "Treasury bill",
+        "value": 1,
+        "tone": "teal"
+       },
+       {
+        "label": "Invest-grade",
+        "value": 2,
+        "tone": "amber"
+       },
+       {
+        "label": "High-yield",
+        "value": 3,
+        "tone": "red"
+       }
+      ],
+      "note": "Rank ordering only; labels hide big spreads."
+     },
+     "synthesis": {
+      "justification": "Qualitative ordering synthesized from SEC fixed-income guidance on credit quality and interest-rate risk; no source publishes this exact rank chart."
+     }
+    },
+    {
+     "id": "horizon-match",
+     "title": "Horizon picks the class",
+     "text": "Money needed soon cannot wait out a stock drop. Money not needed for decades can. Horizon comes before return-chasing.",
+     "visual": {
+      "kind": "timeline",
+      "ariaLabel": "Two timelines: a goal two years away matched to cash-like holdings, and a goal thirty years away able to hold stocks through fluctuations.",
+      "xMax": 30,
+      "xLabel": "Years",
+      "rows": [
+       {
+        "label": "Goal in 2 yrs",
+        "spans": [
+         {
+          "from": 0,
+          "to": 2,
+          "tone": "dim",
+          "label": ""
+         }
+        ],
+        "outcome": "cash"
+       },
+       {
+        "label": "Goal in 30 yrs",
+        "spans": [
+         {
+          "from": 0,
+          "to": 30,
+          "tone": "accent",
+          "label": "stocks can ride out drops"
+         }
+        ],
+        "outcome": "spend"
+       }
+      ]
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "investor-gov-introduction-investing",
+       "locator": "Managing Risk: time horizon"
+      }
+     ]
+    },
+    {
+     "id": "no-free-class",
+     "title": "No class is safe, full stop",
+     "text": "Stocks can crash, bonds can default or lose to rates, cash loses to inflation. \"Safe\" only means safe from a named risk.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Argument map: stocks carry market risk, bonds carry rate and default risk, cash carries inflation risk; therefore no asset class is safe from every risk.",
+      "premises": [
+       {
+        "label": "Stocks: market drops",
+        "tone": "accent"
+       },
+       {
+        "label": "Bonds: rates, default",
+        "tone": "teal"
+       },
+       {
+        "label": "Cash: inflation",
+        "tone": "amber"
+       }
+      ],
+      "conclusion": {
+       "label": "Safety is always safety from a named risk"
+      }
+     },
+     "synthesis": {
+      "justification": "Synthesis of the risk descriptions in SEC investor guidance for each class; the conclusion is the lesson framing, not a quoted claim."
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q-residual-claim",
+     "question": "A share of stock is best described as…",
+     "options": [
+      "A residual ownership claim, paid after lenders and costs",
+      "A loan the company must repay with interest on schedule",
+      "A deposit insured against loss by a government agency"
+     ],
+     "correct": 0,
+     "explanation": "Shareholders own what is left. That residual position is why stock returns are not promised.",
+     "sourceRefs": [
+      {
+       "sourceId": "brealey-principles-corporate-finance",
+       "locator": "Ch. 1, corporations and financial markets"
+      }
+     ]
+    },
+    {
+     "id": "q-bond-contract",
+     "question": "A bond held to maturity pays its stated coupons and face value unless…",
+     "options": [
+      "Stock prices fall sharply",
+      "The borrower defaults on it",
+      "Inflation rises faster"
+     ],
+     "correct": 1,
+     "explanation": "The payments are contractual; default is the failure mode. Inflation changes what they buy, not what is paid.",
+     "sourceRefs": [
+      {
+       "sourceId": "investor-gov-fixed-income-bonds",
+       "locator": "hold to maturity: stated interest and face value"
+      }
+     ]
+    },
+    {
+     "id": "q-cash-risk",
+     "question": "$1,000 cash sits untouched for 10 years at 3% inflation. Its purchasing power is roughly…",
+     "options": [
+      "$1,000 — cash does not move",
+      "About $1,344",
+      "About $744"
+     ],
+     "correct": 2,
+     "explanation": "$1,000 / 1.03^10 ≈ $744 in today’s dollars. Nominal calm, real erosion.",
+     "sourceRefs": [
+      {
+       "sourceId": "federal-reserve-faqs",
+       "locator": "inflation and purchasing power"
+      }
+     ]
+    },
+    {
+     "id": "q-historical-order",
+     "question": "In SEC guidance, which class has historically had the greatest risk and highest returns?",
+     "options": [
+      "Cash equivalents",
+      "Stocks",
+      "Bonds"
+     ],
+     "correct": 1,
+     "explanation": "Stocks top both orderings historically — a statement about the past, not a promise about any future decade.",
+     "sourceRefs": [
+      {
+       "sourceId": "investor-gov-beginners-guide-allocation",
+       "locator": "Stocks: greatest risk and highest returns"
+      }
+     ]
+    },
+    {
+     "id": "q-horizon",
+     "question": "Why does a two-year goal argue against holding mostly stocks?",
+     "options": [
+      "Stocks rarely recover from sharp drops at all",
+      "Stocks are restricted for goals under five years",
+      "A drop may not recover before the money is needed"
+     ],
+     "correct": 2,
+     "explanation": "The risk is timing: being forced to sell during a drop. A long horizon can wait; a short one cannot.",
+     "sourceRefs": [
+      {
+       "sourceId": "investor-gov-introduction-investing",
+       "locator": "Managing Risk: time horizon"
+      }
+     ]
+    }
+   ],
+   "coverage": [
+    {
+     "claim": "Portfolios mix stocks, bonds, cash; allocation is the proportions",
+     "cardId": "three-things",
+     "quizItemIds": [],
+     "notAssessedReason": "Orientation framing; assessed in depth by the asset-allocation lesson quiz."
+    },
+    {
+     "claim": "Stock is a residual ownership claim with no promised payment",
+     "cardId": "stock-is-ownership",
+     "quizItemIds": [
+      "q-residual-claim"
+     ]
+    },
+    {
+     "claim": "Bond is a loan contract: coupons plus face, subject to default",
+     "cardId": "bond-is-a-loan",
+     "quizItemIds": [
+      "q-bond-contract"
+     ]
+    },
+    {
+     "claim": "Cash is nominally calm but loses purchasing power to inflation",
+     "cardId": "cash-is-optionality",
+     "quizItemIds": [
+      "q-cash-risk"
+     ]
+    },
+    {
+     "claim": "Historical risk/return ordering: stocks > bonds > cash",
+     "cardId": "risk-reward-order",
+     "quizItemIds": [
+      "q-historical-order"
+     ]
+    },
+    {
+     "claim": "Within-class risk spread is wide; labels hide it",
+     "cardId": "within-class-spread",
+     "quizItemIds": [],
+     "notAssessedReason": "Qualitative ordering; the discriminating idea (named risks) is assessed by q-cash-risk and q-bond-contract."
+    },
+    {
+     "claim": "Time horizon should drive class choice",
+     "cardId": "horizon-match",
+     "quizItemIds": [
+      "q-horizon"
+     ]
+    },
+    {
+     "claim": "Every class carries some risk; safety is risk-specific",
+     "cardId": "no-free-class",
+     "quizItemIds": [],
+     "notAssessedReason": "Synthesis framing assessed indirectly across q-bond-contract, q-cash-risk, q-horizon."
+    }
+   ]
+  },
+  {
+   "id": "risk-diversification",
+   "title": "Risk and diversification",
+   "trackId": "finance",
+   "topic": "Finance",
+   "summary": "A two-minute orientation to risk as spread, correlation as the lever, and what diversification can and cannot remove. Hypothetical illustrations, not financial advice and not a return promise.",
+   "sources": [
+    {
+     "title": "Asset Allocation and Diversification (Investor.gov, U.S. SEC)",
+     "url": "https://www.investor.gov/introduction-investing/getting-started/asset-allocation",
+     "kind": "official documentation"
+    },
+    {
+     "title": "Beginners' Guide to Asset Allocation, Diversification, and Rebalancing (Investor.gov, U.S. SEC)",
+     "url": "https://www.investor.gov/additional-resources/general-resources/publications-research/info-sheets/beginners-guide-asset",
+     "kind": "official documentation"
+    },
+    {
+     "title": "Principles of Corporate Finance, 2025 Release (Brealey, Myers, Allen & Edmans, McGraw Hill)",
+     "url": "https://www.mheducation.com/highered/product/principles-of-corporate-finance-brealey.html",
+     "kind": "canonical textbook"
+    }
+   ],
+   "cards": [
+    {
+     "id": "risk-is-spread",
+     "title": "Risk is spread, not just loss",
+     "text": "Risk here means how widely outcomes scatter — volatility. A certain small loss is low-risk; a coin flip between doubling and halving is high-risk.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "Bars of hypothetical annual volatility: a calm holding at 5 percent, a typical single stock illustration at 20 percent, a wild holding at 40 percent.",
+      "valueFormat": "percent",
+      "bars": [
+       {
+        "label": "Calm",
+        "value": 0.05,
+        "tone": "teal"
+       },
+       {
+        "label": "Single stock",
+        "value": 0.2,
+        "tone": "amber"
+       },
+       {
+        "label": "Wild",
+        "value": 0.4,
+        "tone": "red"
+       }
+      ],
+      "note": "Hypothetical volatilities, for scale only."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "brealey-principles-corporate-finance",
+       "locator": "Ch. 7, risk and return"
+      }
+     ]
+    },
+    {
+     "id": "one-basket",
+     "title": "One basket, one fate",
+     "text": "Hold one company and your result is that company: management, product, lawsuit, luck. Nothing offsets a bad draw.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "Bars showing portfolio impact if a holding halves: a single-stock portfolio loses 50 percent; one of thirty equal holdings halving costs about 1.7 percent.",
+      "valueFormat": "percent",
+      "bars": [
+       {
+        "label": "Only holding",
+        "value": 0.5,
+        "tone": "red"
+       },
+       {
+        "label": "1 of 30",
+        "value": 0.016666666666666666,
+        "tone": "teal"
+       }
+      ],
+      "note": "Loss if that holding halves; equal weights."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "investor-gov-introduction-investing",
+       "locator": "Asset Allocation and Diversification: single company"
+      }
+     ]
+    },
+    {
+     "id": "correlation-lever",
+     "title": "Correlation is the lever",
+     "text": "Two equally volatile holdings, half each: portfolio volatility depends on whether they move together. Less lockstep, less spread.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "Bars of portfolio volatility for two equal holdings each 20 percent volatile: 20 percent if perfectly correlated, about 17 percent at 0.5 correlation, about 14 percent uncorrelated, 10 percent at negative 0.5.",
+      "valueFormat": "percent",
+      "bars": [
+       {
+        "label": "corr 1",
+        "value": 0.2,
+        "tone": "accent"
+       },
+       {
+        "label": "corr 0.5",
+        "value": 0.17320508075688773,
+        "tone": "accent"
+       },
+       {
+        "label": "corr 0",
+        "value": 0.14142135623730953,
+        "tone": "accent"
+       },
+       {
+        "label": "corr -0.5",
+        "value": 0.1,
+        "tone": "accent"
+       }
+      ],
+      "note": "Each holding 20% volatile, equal weights."
+     },
+     "synthesis": {
+      "justification": "Worked arithmetic from the two-asset portfolio variance formula (Brealey et al., Ch. 7) with stated hypothetical inputs."
+     }
+    },
+    {
+     "id": "many-holdings",
+     "title": "More holdings, less idiosyncratic risk",
+     "text": "With uncorrelated equal holdings, volatility falls as 1/√n. Most of the benefit arrives early; the curve flattens fast.",
+     "visual": {
+      "kind": "curve",
+      "ariaLabel": "Curve of portfolio volatility against number of uncorrelated equal holdings each 20 percent volatile: 20 percent at one holding, about 6 percent at ten, about 2 percent at one hundred.",
+      "xMax": 100,
+      "xLabel": "Holdings",
+      "yFormat": "percent",
+      "series": [
+       {
+        "label": "Portfolio vol",
+        "tone": "accent",
+        "points": [
+         [
+          1,
+          0.2
+         ],
+         [
+          2,
+          0.1414213562373095
+         ],
+         [
+          3,
+          0.11547005383792516
+         ],
+         [
+          5,
+          0.08944271909999159
+         ],
+         [
+          10,
+          0.06324555320336758
+         ],
+         [
+          20,
+          0.044721359549995794
+         ],
+         [
+          30,
+          0.03651483716701107
+         ],
+         [
+          50,
+          0.0282842712474619
+         ],
+         [
+          100,
+          0.02
+         ]
+        ]
+       }
+      ]
+     },
+     "synthesis": {
+      "justification": "Worked arithmetic from portfolio variance for uncorrelated equal-weight holdings (Brealey et al., Ch. 7), hypothetical inputs."
+     }
+    },
+    {
+     "id": "two-levels",
+     "title": "Diversify at two levels",
+     "text": "SEC guidance: spread within each asset class and between classes. Thirty tech stocks is one bet wearing thirty tickers.",
+     "visual": {
+      "kind": "stack",
+      "ariaLabel": "Two stacked bars: thirty stocks in one sector still one concentrated bet, versus holdings spread across sectors and asset classes.",
+      "valueFormat": "percent",
+      "bars": [
+       {
+        "label": "One sector",
+        "segments": [
+         {
+          "label": "Tech stocks",
+          "value": 1,
+          "tone": "red"
+         }
+        ]
+       },
+       {
+        "label": "Spread out",
+        "segments": [
+         {
+          "label": "Stocks",
+          "value": 0.6,
+          "tone": "accent"
+         },
+         {
+          "label": "Bonds",
+          "value": 0.3,
+          "tone": "teal"
+         },
+         {
+          "label": "Cash",
+          "value": 0.1,
+          "tone": "dim"
+         }
+        ]
+       }
+      ],
+      "note": "Hypothetical mixes."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "investor-gov-beginners-guide-allocation",
+       "locator": "Diversification 101: two levels"
+      }
+     ]
+    },
+    {
+     "id": "what-remains",
+     "title": "What diversification cannot remove",
+     "text": "Market-wide drops hit most holdings together — correlations rise in crashes. Diversification removes company risk, not market risk.",
+     "visual": {
+      "kind": "stack",
+      "ariaLabel": "Stacked bars of risk composition: a single stock carries market risk plus large company-specific risk; a diversified portfolio keeps mainly the market risk.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "label": "Single stock",
+        "segments": [
+         {
+          "label": "Market risk",
+          "value": 2,
+          "tone": "amber"
+         },
+         {
+          "label": "Company risk",
+          "value": 3,
+          "tone": "red"
+         }
+        ]
+       },
+       {
+        "label": "Diversified",
+        "segments": [
+         {
+          "label": "Market risk",
+          "value": 2,
+          "tone": "amber"
+         },
+         {
+          "label": "Company risk",
+          "value": 0.3,
+          "tone": "red"
+         }
+        ]
+       }
+      ],
+      "note": "Schematic split, not measured values."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "brealey-principles-corporate-finance",
+       "locator": "Ch. 7, diversification and market risk"
+      }
+     ]
+    },
+    {
+     "id": "no-guarantee",
+     "title": "Reduction is not a guarantee",
+     "text": "Diversification can soften losses; it does not promise profit or prevent loss. A diversified portfolio can still fall hard.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Argument map: diversification spreads company-specific risk and softens single-name shocks, but market risk remains; therefore it reduces risk without guaranteeing outcomes.",
+      "premises": [
+       {
+        "label": "Spreads company risk",
+        "tone": "teal"
+       },
+       {
+        "label": "Market risk remains",
+        "tone": "amber"
+       }
+      ],
+      "conclusion": {
+       "label": "Less spread, never a promise"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "investor-gov-asset-allocation",
+       "locator": "What is diversification?"
+      }
+     ]
+    },
+    {
+     "id": "risk-you-choose",
+     "title": "Choose risk you can hold",
+     "text": "The right volatility is the one you will not panic-sell at the bottom. Tolerance and horizon set the budget; diversification spends it efficiently.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "Bars comparing hypothetical portfolio volatility at three mixes: mostly cash about 2 percent, balanced about 10 percent, mostly stocks about 18 percent.",
+      "valueFormat": "percent",
+      "bars": [
+       {
+        "label": "Mostly cash",
+        "value": 0.02,
+        "tone": "dim"
+       },
+       {
+        "label": "Balanced",
+        "value": 0.1,
+        "tone": "teal"
+       },
+       {
+        "label": "Mostly stocks",
+        "value": 0.18,
+        "tone": "accent"
+       }
+      ],
+      "note": "Hypothetical volatilities, for scale only."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "investor-gov-asset-allocation",
+       "locator": "risk tolerance and time horizon"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q-correlation-effect",
+     "question": "Two holdings are each 20% volatile, held half and half. If they are uncorrelated, portfolio volatility is about…",
+     "options": [
+      "20% — averaging changes nothing",
+      "About 2%",
+      "About 14%"
+     ],
+     "correct": 2,
+     "explanation": "0.20 × √((1+0)/2) ≈ 14.1%. Imperfect correlation is exactly where the reduction comes from.",
+     "synthesis": {
+      "justification": "Worked arithmetic from the two-asset portfolio variance formula (Brealey et al., Ch. 7), hypothetical inputs."
+     }
+    },
+    {
+     "id": "q-one-of-many",
+     "question": "One of 30 equal holdings halves in value; the rest are flat. The portfolio loses about…",
+     "options": [
+      "About 1.7% of the portfolio",
+      "About 50% of the portfolio",
+      "About 17% of the portfolio"
+     ],
+     "correct": 0,
+     "explanation": "The holding is 1/30 of the portfolio, so a 50% loss there costs 50/30 ≈ 1.7% overall.",
+     "synthesis": {
+      "justification": "Worked arithmetic on equal weights; no source states this exact example."
+     }
+    },
+    {
+     "id": "q-what-remains",
+     "question": "Diversification mainly removes which risk?",
+     "options": [
+      "Market-wide risk hitting every holding",
+      "Inflation risk eroding purchasing power",
+      "Company-specific (idiosyncratic) risk"
+     ],
+     "correct": 2,
+     "explanation": "Company shocks average out across holdings. Market-wide moves hit the whole portfolio at once.",
+     "sourceRefs": [
+      {
+       "sourceId": "brealey-principles-corporate-finance",
+       "locator": "Ch. 7, diversification and market risk"
+      }
+     ]
+    },
+    {
+     "id": "q-two-levels",
+     "question": "Holding 30 stocks, all in one industry sector, is…",
+     "options": [
+      "Fully diversified — 30 holdings is plenty of spread",
+      "Not diversified in any meaningful sense at all here",
+      "Diversified within a class but concentrated by sector"
+     ],
+     "correct": 2,
+     "explanation": "SEC guidance separates within-class spread from between-class and sector spread. One sector is still one shared shock.",
+     "sourceRefs": [
+      {
+       "sourceId": "investor-gov-beginners-guide-allocation",
+       "locator": "Diversification 101: two levels"
+      }
+     ]
+    },
+    {
+     "id": "q-no-guarantee",
+     "question": "A well-diversified stock portfolio in a market crash will…",
+     "options": [
+      "Still fall, roughly with the market",
+      "Be protected from loss",
+      "Rise, because diversification inverts losses"
+     ],
+     "correct": 0,
+     "explanation": "Diversification removes company risk, not market risk. It softens; it does not shield.",
+     "sourceRefs": [
+      {
+       "sourceId": "investor-gov-asset-allocation",
+       "locator": "What is diversification?"
+      }
+     ]
+    }
+   ],
+   "coverage": [
+    {
+     "claim": "Risk as outcome spread (volatility), not only loss",
+     "cardId": "risk-is-spread",
+     "quizItemIds": [],
+     "notAssessedReason": "Definition card; applied by q-correlation-effect."
+    },
+    {
+     "claim": "Single holding = single fate; weight determines shock size",
+     "cardId": "one-basket",
+     "quizItemIds": [
+      "q-one-of-many"
+     ]
+    },
+    {
+     "claim": "Lower correlation lowers portfolio volatility at equal weights",
+     "cardId": "correlation-lever",
+     "quizItemIds": [
+      "q-correlation-effect"
+     ]
+    },
+    {
+     "claim": "Idiosyncratic volatility falls as 1/√n, flattening fast",
+     "cardId": "many-holdings",
+     "quizItemIds": [],
+     "notAssessedReason": "Curve-reading orientation; mechanism assessed by q-correlation-effect and q-one-of-many."
+    },
+    {
+     "claim": "Diversify within and between asset classes/sectors",
+     "cardId": "two-levels",
+     "quizItemIds": [
+      "q-two-levels"
+     ]
+    },
+    {
+     "claim": "Market risk remains after diversification",
+     "cardId": "what-remains",
+     "quizItemIds": [
+      "q-what-remains"
+     ]
+    },
+    {
+     "claim": "Diversification reduces risk without guaranteeing outcomes",
+     "cardId": "no-guarantee",
+     "quizItemIds": [
+      "q-no-guarantee"
+     ]
+    },
+    {
+     "claim": "Risk budget set by tolerance and horizon",
+     "cardId": "risk-you-choose",
+     "quizItemIds": [],
+     "notAssessedReason": "Judgment framing, assessed in asset-classes q-horizon; no recall item would discriminate."
+    }
+   ]
+  },
+  {
+   "id": "inflation-real-returns",
+   "title": "Inflation and real returns",
+   "trackId": "finance",
+   "topic": "Finance",
+   "summary": "A two-minute orientation to measuring returns in purchasing power, not just dollars. Hypothetical illustrations, not financial advice and not a return promise.",
+   "sources": [
+    {
+     "title": "Federal Reserve Board FAQs — inflation and purchasing power",
+     "url": "https://www.federalreserve.gov/faqs/economy_14419.htm",
+     "kind": "official documentation"
+    },
+    {
+     "title": "Principles of Corporate Finance, 2025 Release (Brealey, Myers, Allen & Edmans, McGraw Hill)",
+     "url": "https://www.mheducation.com/highered/product/principles-of-corporate-finance-brealey.html",
+     "kind": "canonical textbook"
+    },
+    {
+     "title": "Daily Treasury Par Yield Curve Rates (U.S. Department of the Treasury)",
+     "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
+     "kind": "official data"
+    }
+   ],
+   "cards": [
+    {
+     "id": "prices-compound",
+     "title": "Prices compound too",
+     "text": "Inflation is a general rise in prices. At a steady 3%, the price level doubles in about 23 years — the Rule of 72 in reverse.",
+     "visual": {
+      "kind": "curve",
+      "ariaLabel": "Curve of a price index starting at 100 rising at a hypothetical steady 3 percent inflation, reaching about 203 after 24 years.",
+      "xMax": 24,
+      "xLabel": "Years",
+      "yFormat": "index",
+      "series": [
+       {
+        "label": "Price index",
+        "tone": "amber",
+        "points": [
+         [
+          0,
+          100
+         ],
+         [
+          1,
+          103
+         ],
+         [
+          2,
+          106.08999999999999
+         ],
+         [
+          3,
+          109.2727
+         ],
+         [
+          4,
+          112.55088100000002
+         ],
+         [
+          5,
+          115.92740743
+         ],
+         [
+          6,
+          119.40522965290002
+         ],
+         [
+          7,
+          122.98738654248702
+         ],
+         [
+          8,
+          126.67700813876164
+         ],
+         [
+          9,
+          130.4773183829245
+         ],
+         [
+          10,
+          134.39163793441222
+         ],
+         [
+          11,
+          138.4233870724446
+         ],
+         [
+          12,
+          142.57608868461793
+         ],
+         [
+          13,
+          146.8533713451565
+         ],
+         [
+          14,
+          151.25897248551118
+         ],
+         [
+          15,
+          155.79674166007652
+         ],
+         [
+          16,
+          160.47064390987882
+         ],
+         [
+          17,
+          165.28476322717518
+         ],
+         [
+          18,
+          170.24330612399046
+         ],
+         [
+          19,
+          175.35060530771017
+         ],
+         [
+          20,
+          180.61112346694148
+         ],
+         [
+          21,
+          186.0294571709497
+         ],
+         [
+          22,
+          191.61034088607823
+         ],
+         [
+          23,
+          197.35865111266057
+         ],
+         [
+          24,
+          203.2794106460404
+         ]
+        ]
+       }
+      ]
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "federal-reserve-faqs",
+       "locator": "what is inflation"
+      }
+     ]
+    },
+    {
+     "id": "nominal-vs-real",
+     "title": "Nominal is not real",
+     "text": "Nominal return counts dollars. Real return counts purchasing power: (1 + nominal) ÷ (1 + inflation) − 1.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "Bars for a hypothetical year: 5 percent nominal return, 2 percent inflation, and the resulting real return of about 2.9 percent.",
+      "valueFormat": "percent",
+      "bars": [
+       {
+        "label": "Nominal",
+        "value": 0.05,
+        "tone": "accent"
+       },
+       {
+        "label": "Inflation",
+        "value": 0.02,
+        "tone": "amber"
+       },
+       {
+        "label": "Real",
+        "value": 0.02941176470588247,
+        "tone": "teal"
+       }
+      ],
+      "note": "Hypothetical one-year figures."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "brealey-principles-corporate-finance",
+       "locator": "Ch. 2, nominal and real rates"
+      }
+     ]
+    },
+    {
+     "id": "approximation",
+     "title": "Subtraction is an approximation",
+     "text": "Real ≈ nominal − inflation works when both are small. At 8% nominal and 3% inflation, exact real is 4.9%, not 5%.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "Bars comparing the subtraction approximation of 5 percent real return against the exact Fisher result of about 4.9 percent at 8 percent nominal and 3 percent inflation.",
+      "valueFormat": "percent",
+      "bars": [
+       {
+        "label": "Approx 8−3",
+        "value": 0.05,
+        "tone": "dim"
+       },
+       {
+        "label": "Exact",
+        "value": 0.04854368932038833,
+        "tone": "teal"
+       }
+      ],
+      "note": "Gap grows as rates rise."
+     },
+     "synthesis": {
+      "justification": "Worked arithmetic from the Fisher relation (Brealey et al., Ch. 2) with stated hypothetical inputs."
+     }
+    },
+    {
+     "id": "negative-real",
+     "title": "A gain can be a real loss",
+     "text": "Earn 3% while prices rise 5% and the statement shows growth — purchasing power fell about 1.9%.",
+     "visual": {
+      "kind": "curve",
+      "ariaLabel": "Two curves over 10 years from $1,000: nominal value at 3 percent reaches about $1,344 while purchasing power under 5 percent inflation falls to about $826.",
+      "xMax": 10,
+      "xLabel": "Years",
+      "yFormat": "money",
+      "series": [
+       {
+        "label": "Nominal $",
+        "tone": "accent",
+        "points": [
+         [
+          0,
+          1000
+         ],
+         [
+          1,
+          1030
+         ],
+         [
+          2,
+          1060.8999999999999
+         ],
+         [
+          3,
+          1092.727
+         ],
+         [
+          4,
+          1125.50881
+         ],
+         [
+          5,
+          1159.2740743000002
+         ],
+         [
+          6,
+          1194.0522965290002
+         ],
+         [
+          7,
+          1229.8738654248702
+         ],
+         [
+          8,
+          1266.7700813876163
+         ],
+         [
+          9,
+          1304.773183829245
+         ],
+         [
+          10,
+          1343.9163793441223
+         ]
+        ]
+       },
+       {
+        "label": "Purchasing power",
+        "tone": "red",
+        "points": [
+         [
+          0,
+          1000
+         ],
+         [
+          1,
+          980.952380952381
+         ],
+         [
+          2,
+          962.2675736961451
+         ],
+         [
+          3,
+          943.9386675305042
+         ],
+         [
+          4,
+          925.9588833870658
+         ],
+         [
+          5,
+          908.3215713225503
+         ],
+         [
+          6,
+          891.0202080592636
+         ],
+         [
+          7,
+          874.0483945724204
+         ],
+         [
+          8,
+          857.399853723422
+         ],
+         [
+          9,
+          841.0684279382139
+         ],
+         [
+          10,
+          825.048076929867
+         ]
+        ]
+       }
+      ]
+     },
+     "synthesis": {
+      "justification": "Worked arithmetic from the Fisher relation (Brealey et al., Ch. 2) with stated hypothetical inputs."
+     }
+    },
+    {
+     "id": "cash-drag",
+     "title": "Cash drag, measured",
+     "text": "Idle cash at 0% with 3% inflation keeps every dollar and loses about a quarter of its buying power in a decade.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "Bars of $1,000 cash purchasing power at a hypothetical 3 percent inflation: $1,000 today, about $744 after ten years, about $554 after twenty.",
+      "valueFormat": "money",
+      "bars": [
+       {
+        "label": "Today",
+        "value": 1000,
+        "tone": "amber"
+       },
+       {
+        "label": "10 years",
+        "value": 744.093914896725,
+        "tone": "amber"
+       },
+       {
+        "label": "20 years",
+        "value": 553.6757541863345,
+        "tone": "amber"
+       }
+      ],
+      "note": "Hypothetical steady 3% inflation."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "federal-reserve-faqs",
+       "locator": "inflation and purchasing power"
+      }
+     ]
+    },
+    {
+     "id": "borrower-lender",
+     "title": "Surprise inflation redistributes",
+     "text": "Unexpected inflation helps borrowers repay in cheaper dollars and hurts lenders. Expected inflation is already priced into rates.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Argument map: a fixed-rate loan repaid after surprise inflation returns cheaper dollars to the lender; therefore surprise inflation transfers purchasing power from lender to borrower.",
+      "premises": [
+       {
+        "label": "Fixed nominal payments",
+        "tone": "dim"
+       },
+       {
+        "label": "Prices jump unexpectedly",
+        "tone": "amber"
+       }
+      ],
+      "conclusion": {
+       "label": "Borrower gains, lender loses purchasing power"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "brealey-principles-corporate-finance",
+       "locator": "Ch. 2, nominal and real rates"
+      }
+     ]
+    },
+    {
+     "id": "goal-in-real-terms",
+     "title": "State goals in real terms",
+     "text": "\"Double my money in 20 years\" at 3% inflation is barely ahead in purchasing power. Goals should name the real target.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "Bars for $1,000 after 20 years: doubled nominally to $2,000, but worth about $1,107 in today purchasing power at a hypothetical 3 percent inflation.",
+      "valueFormat": "money",
+      "bars": [
+       {
+        "label": "Nominal",
+        "value": 2000,
+        "tone": "accent"
+       },
+       {
+        "label": "Real value",
+        "value": 1107.351508372669,
+        "tone": "teal"
+       }
+      ],
+      "note": "Hypothetical steady 3% inflation."
+     },
+     "synthesis": {
+      "justification": "Worked arithmetic discounting by a stated hypothetical inflation rate; framing is the lesson synthesis."
+     }
+    },
+    {
+     "id": "inflation-uncertain",
+     "title": "Inflation itself is uncertain",
+     "text": "The Fed targets 2% over the longer run, but realized inflation wanders. Real returns are only known after the fact.",
+     "visual": {
+      "kind": "curve",
+      "ariaLabel": "Fan of price-index curves over 20 years at hypothetical steady inflation of 1, 2, and 4 percent, ending near 122, 149, and 219 from a start of 100.",
+      "xMax": 20,
+      "xLabel": "Years",
+      "yFormat": "index",
+      "series": [
+       {
+        "label": "1%/yr",
+        "tone": "dim",
+        "dashed": true,
+        "points": [
+         [
+          0,
+          100
+         ],
+         [
+          1,
+          101
+         ],
+         [
+          2,
+          102.01
+         ],
+         [
+          3,
+          103.03010000000002
+         ],
+         [
+          4,
+          104.060401
+         ],
+         [
+          5,
+          105.10100501000001
+         ],
+         [
+          6,
+          106.15201506010001
+         ],
+         [
+          7,
+          107.21353521070101
+         ],
+         [
+          8,
+          108.28567056280802
+         ],
+         [
+          9,
+          109.36852726843608
+         ],
+         [
+          10,
+          110.46221254112045
+         ],
+         [
+          11,
+          111.56683466653166
+         ],
+         [
+          12,
+          112.68250301319698
+         ],
+         [
+          13,
+          113.80932804332895
+         ],
+         [
+          14,
+          114.94742132376226
+         ],
+         [
+          15,
+          116.09689553699987
+         ],
+         [
+          16,
+          117.25786449236988
+         ],
+         [
+          17,
+          118.43044313729357
+         ],
+         [
+          18,
+          119.6147475686665
+         ],
+         [
+          19,
+          120.81089504435316
+         ],
+         [
+          20,
+          122.0190039947967
+         ]
+        ]
+       },
+       {
+        "label": "2%/yr",
+        "tone": "amber",
+        "dashed": false,
+        "points": [
+         [
+          0,
+          100
+         ],
+         [
+          1,
+          102
+         ],
+         [
+          2,
+          104.03999999999999
+         ],
+         [
+          3,
+          106.12080000000002
+         ],
+         [
+          4,
+          108.243216
+         ],
+         [
+          5,
+          110.40808032
+         ],
+         [
+          6,
+          112.61624192640001
+         ],
+         [
+          7,
+          114.868566764928
+         ],
+         [
+          8,
+          117.16593810022657
+         ],
+         [
+          9,
+          119.50925686223111
+         ],
+         [
+          10,
+          121.89944199947573
+         ],
+         [
+          11,
+          124.33743083946524
+         ],
+         [
+          12,
+          126.82417945625456
+         ],
+         [
+          13,
+          129.36066304537965
+         ],
+         [
+          14,
+          131.94787630628724
+         ],
+         [
+          15,
+          134.586833832413
+         ],
+         [
+          16,
+          137.27857050906124
+         ],
+         [
+          17,
+          140.02414191924248
+         ],
+         [
+          18,
+          142.82462475762733
+         ],
+         [
+          19,
+          145.68111725277987
+         ],
+         [
+          20,
+          148.59473959783548
+         ]
+        ]
+       },
+       {
+        "label": "4%/yr",
+        "tone": "red",
+        "dashed": true,
+        "points": [
+         [
+          0,
+          100
+         ],
+         [
+          1,
+          104
+         ],
+         [
+          2,
+          108.16000000000001
+         ],
+         [
+          3,
+          112.4864
+         ],
+         [
+          4,
+          116.98585600000003
+         ],
+         [
+          5,
+          121.66529024000002
+         ],
+         [
+          6,
+          126.53190184960003
+         ],
+         [
+          7,
+          131.59317792358402
+         ],
+         [
+          8,
+          136.85690504052738
+         ],
+         [
+          9,
+          142.3311812421485
+         ],
+         [
+          10,
+          148.02442849183444
+         ],
+         [
+          11,
+          153.94540563150784
+         ],
+         [
+          12,
+          160.10322185676816
+         ],
+         [
+          13,
+          166.50735073103888
+         ],
+         [
+          14,
+          173.16764476028044
+         ],
+         [
+          15,
+          180.09435055069164
+         ],
+         [
+          16,
+          187.29812457271933
+         ],
+         [
+          17,
+          194.79004955562812
+         ],
+         [
+          18,
+          202.58165153785325
+         ],
+         [
+          19,
+          210.6849175993674
+         ],
+         [
+          20,
+          219.1123143033421
+         ]
+        ]
+       }
+      ]
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "federal-reserve-faqs",
+       "locator": "2 percent longer-run inflation goal"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q-real-exact",
+     "question": "Nominal return 5%, inflation 2%. The exact real return is about…",
+     "options": [
+      "3.0% exactly",
+      "About 2.9%",
+      "About 7%"
+     ],
+     "correct": 1,
+     "explanation": "(1.05 / 1.02) − 1 ≈ 2.94%. Subtraction (3%) is the small-rate approximation.",
+     "sourceRefs": [
+      {
+       "sourceId": "brealey-principles-corporate-finance",
+       "locator": "Ch. 2, nominal and real rates"
+      }
+     ]
+    },
+    {
+     "id": "q-negative-real",
+     "question": "An account earns 3% in a year when inflation is 5%. Purchasing power…",
+     "options": [
+      "Fell about 1.9% in real terms",
+      "Rose about 3% in real terms",
+      "Stayed exactly unchanged overall"
+     ],
+     "correct": 0,
+     "explanation": "(1.03 / 1.05) − 1 ≈ −1.9%. A nominal gain can be a real loss.",
+     "synthesis": {
+      "justification": "Worked arithmetic from the Fisher relation with stated hypothetical inputs."
+     }
+    },
+    {
+     "id": "q-price-doubling",
+     "question": "At a steady 3% inflation, the price level doubles in roughly…",
+     "options": [
+      "About 12 years",
+      "About 33 years",
+      "About 23 years"
+     ],
+     "correct": 2,
+     "explanation": "Rule of 72: 72 ÷ 3 = 24, exact ln2/ln1.03 ≈ 23.4 years.",
+     "sourceRefs": [
+      {
+       "sourceId": "federal-reserve-faqs",
+       "locator": "what is inflation"
+      }
+     ]
+    },
+    {
+     "id": "q-surprise-inflation",
+     "question": "Inflation comes in far above what was expected. For an existing fixed-rate loan, that…",
+     "options": [
+      "Helps the lender, whose claim grows in real value",
+      "Changes nothing real for lender or borrower either",
+      "Helps the borrower, who repays in cheaper dollars"
+     ],
+     "correct": 2,
+     "explanation": "Payments are fixed in nominal terms; surprise inflation shrinks their purchasing power.",
+     "sourceRefs": [
+      {
+       "sourceId": "brealey-principles-corporate-finance",
+       "locator": "Ch. 2, nominal and real rates"
+      }
+     ]
+    },
+    {
+     "id": "q-cash-decade",
+     "question": "$1,000 cash, 0% interest, 3% inflation for 10 years. Purchasing power left is about…",
+     "options": [
+      "$1,000",
+      "About $744",
+      "About $970"
+     ],
+     "correct": 1,
+     "explanation": "$1,000 / 1.03^10 ≈ $744. Every dollar remains; a quarter of the buying power does not.",
+     "sourceRefs": [
+      {
+       "sourceId": "federal-reserve-faqs",
+       "locator": "inflation and purchasing power"
+      }
+     ]
+    }
+   ],
+   "coverage": [
+    {
+     "claim": "Inflation compounds; price level doubles ~72/rate years",
+     "cardId": "prices-compound",
+     "quizItemIds": [
+      "q-price-doubling"
+     ]
+    },
+    {
+     "claim": "Real return = (1+nominal)/(1+inflation) − 1",
+     "cardId": "nominal-vs-real",
+     "quizItemIds": [
+      "q-real-exact"
+     ]
+    },
+    {
+     "claim": "Subtraction is a small-rate approximation",
+     "cardId": "approximation",
+     "quizItemIds": [],
+     "notAssessedReason": "Assessed indirectly by q-real-exact, whose distractor is the subtraction answer."
+    },
+    {
+     "claim": "Nominal gain can be a real loss",
+     "cardId": "negative-real",
+     "quizItemIds": [
+      "q-negative-real"
+     ]
+    },
+    {
+     "claim": "Idle cash loses purchasing power at the inflation rate",
+     "cardId": "cash-drag",
+     "quizItemIds": [
+      "q-cash-decade"
+     ]
+    },
+    {
+     "claim": "Surprise inflation transfers lender to borrower",
+     "cardId": "borrower-lender",
+     "quizItemIds": [
+      "q-surprise-inflation"
+     ]
+    },
+    {
+     "claim": "Goals should be stated in real terms",
+     "cardId": "goal-in-real-terms",
+     "quizItemIds": [],
+     "notAssessedReason": "Framing card; computation assessed by q-cash-decade and q-negative-real."
+    },
+    {
+     "claim": "Inflation is uncertain around the 2% longer-run goal",
+     "cardId": "inflation-uncertain",
+     "quizItemIds": [],
+     "notAssessedReason": "Context card; no discriminating recall item beyond q-price-doubling."
+    }
+   ]
+  },
+  {
+   "id": "index-funds-fee-drag",
+   "title": "Index funds and fee drag",
+   "trackId": "finance",
+   "topic": "Finance",
+   "summary": "A two-minute orientation to what an index fund is, why small fees compound into large gaps, and the arithmetic behind active vs passive. Hypothetical illustrations, not financial advice and not a return promise.",
+   "sources": [
+    {
+     "title": "Introduction to Investing (Investor.gov, U.S. SEC)",
+     "url": "https://www.investor.gov/introduction-investing",
+     "kind": "official documentation"
+    },
+    {
+     "title": "Mutual Fund and ETF Fees and Expenses — Investor Bulletin (Investor.gov, U.S. SEC)",
+     "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/mutual-fund-and-etf-fees-and-expenses-investor-bulletin",
+     "kind": "official documentation"
+    },
+    {
+     "title": "William F. Sharpe, \"The Arithmetic of Active Management\", Financial Analysts Journal 47(1), 1991 (Stanford reprint)",
+     "url": "https://web.stanford.edu/~wfsharpe/art/active/active.htm",
+     "kind": "peer-reviewed paper"
+    }
+   ],
+   "cards": [
+    {
+     "id": "index-is-a-basket",
+     "title": "An index is a basket rule",
+     "text": "A market index measures a defined basket of securities. An index fund holds that basket to track its return, minus costs.",
+     "visual": {
+      "kind": "stack",
+      "ariaLabel": "Stacked bar of a hypothetical index basket: a few large companies dominate the weight, with many smaller companies making up the rest.",
+      "valueFormat": "percent",
+      "bars": [
+       {
+        "label": "Index weight",
+        "segments": [
+         {
+          "label": "Largest few",
+          "value": 0.35,
+          "tone": "accent"
+         },
+         {
+          "label": "Next tier",
+          "value": 0.35,
+          "tone": "teal"
+         },
+         {
+          "label": "Long tail",
+          "value": 0.3,
+          "tone": "dim"
+         }
+        ]
+       }
+      ],
+      "note": "Hypothetical weights; cap-weighted baskets concentrate."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "investor-gov-introduction-investing",
+       "locator": "Asset Allocation and Diversification: index fund"
+      }
+     ]
+    },
+    {
+     "id": "expense-ratio",
+     "title": "The expense ratio",
+     "text": "Total annual operating expenses, as a percent of fund assets, paid out of the fund itself — in good years and bad.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "Bars of annual cost on a hypothetical $10,000 fund holding at expense ratios of 0.05, 0.5, and 1 percent: $5, $50, and $100 a year.",
+      "valueFormat": "money",
+      "bars": [
+       {
+        "label": "0.05%/yr",
+        "value": 5,
+        "tone": "amber"
+       },
+       {
+        "label": "0.5%/yr",
+        "value": 50,
+        "tone": "amber"
+       },
+       {
+        "label": "1%/yr",
+        "value": 100,
+        "tone": "amber"
+       }
+      ],
+      "note": "On a hypothetical $10,000 holding."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "investor-gov-fund-fees",
+       "locator": "expense ratio; paid out of fund assets"
+      }
+     ]
+    },
+    {
+     "id": "fees-compound",
+     "title": "Fees compound against you",
+     "text": "Same hypothetical 6% gross return, 30 years: a 1% fee ends about $13,400 behind a 0.05% fee on $10,000.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "Bars of $10,000 after 30 years at a hypothetical 6 percent gross return with fees of 0.05, 0.5, and 1 percent: about $56,628, $49,840, and $43,219.",
+      "valueFormat": "money",
+      "bars": [
+       {
+        "label": "fee 0.05%",
+        "value": 56627.68810789524,
+        "tone": "accent"
+       },
+       {
+        "label": "fee 0.5%",
+        "value": 49839.51288395057,
+        "tone": "accent"
+       },
+       {
+        "label": "fee 1%",
+        "value": 43219.42375150668,
+        "tone": "accent"
+       }
+      ],
+      "note": "Hypothetical constant 6% gross return."
+     },
+     "synthesis": {
+      "justification": "Worked arithmetic compounding a stated hypothetical gross return minus fee; SEC guidance states the direction, not these figures."
+     }
+    },
+    {
+     "id": "sharpe-arithmetic",
+     "title": "Sharpe's arithmetic",
+     "text": "Before costs, the average actively managed dollar must earn the market return — passive holds the market, so active in aggregate is the market.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Argument map: passive investors hold the market in market proportions and everyone else is active by definition; therefore before costs the average active dollar earns the market return.",
+      "premises": [
+       {
+        "label": "Passive = market weights",
+        "tone": "teal"
+       },
+       {
+        "label": "Active = everyone else",
+        "tone": "amber"
+       }
+      ],
+      "conclusion": {
+       "label": "Average active dollar = market, before costs"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "sharpe-arithmetic-active-management",
+       "locator": "assertions (1) and (2); definitions"
+      }
+     ]
+    },
+    {
+     "id": "after-costs",
+     "title": "After costs, arithmetic bites",
+     "text": "If active costs more than passive, the average active dollar must trail after costs. Some managers win; the average cannot.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "Bars of a hypothetical 6 percent market return minus costs: passive at 0.05 percent cost nets 5.95 percent, average active at 1 percent cost nets 5 percent.",
+      "valueFormat": "percent",
+      "bars": [
+       {
+        "label": "Passive net",
+        "value": 0.0595,
+        "tone": "teal"
+       },
+       {
+        "label": "Active net",
+        "value": 0.049999999999999996,
+        "tone": "amber"
+       }
+      ],
+      "note": "Hypothetical 6% market return before costs."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "sharpe-arithmetic-active-management",
+       "locator": "assertion (2): after costs"
+      }
+     ]
+    },
+    {
+     "id": "tracking-difference",
+     "title": "Tracking is not identity",
+     "text": "The index itself has no costs; the fund does. Fees, trading, and sampling make fund return trail the index slightly.",
+     "visual": {
+      "kind": "curve",
+      "ariaLabel": "Two nearly overlapping curves over 30 years from $10,000 at a hypothetical 6 percent: the index ends near $57,435 and a fund charging 0.05 percent ends near $56,628.",
+      "xMax": 30,
+      "xLabel": "Years",
+      "yFormat": "money",
+      "series": [
+       {
+        "label": "Index (no costs)",
+        "tone": "dim",
+        "dashed": true,
+        "points": [
+         [
+          0,
+          10000
+         ],
+         [
+          1,
+          10600
+         ],
+         [
+          2,
+          11236.000000000002
+         ],
+         [
+          3,
+          11910.16
+         ],
+         [
+          4,
+          12624.769600000003
+         ],
+         [
+          5,
+          13382.255776000004
+         ],
+         [
+          6,
+          14185.191122560003
+         ],
+         [
+          7,
+          15036.302589913606
+         ],
+         [
+          8,
+          15938.480745308423
+         ],
+         [
+          9,
+          16894.78959002693
+         ],
+         [
+          10,
+          17908.476965428545
+         ],
+         [
+          11,
+          18982.98558335426
+         ],
+         [
+          12,
+          20121.964718355513
+         ],
+         [
+          13,
+          21329.282601456845
+         ],
+         [
+          14,
+          22609.03955754426
+         ],
+         [
+          15,
+          23965.581930996916
+         ],
+         [
+          16,
+          25403.51684685673
+         ],
+         [
+          17,
+          26927.727857668135
+         ],
+         [
+          18,
+          28543.39152912823
+         ],
+         [
+          19,
+          30255.995020875922
+         ],
+         [
+          20,
+          32071.35472212848
+         ],
+         [
+          21,
+          33995.63600545619
+         ],
+         [
+          22,
+          36035.37416578356
+         ],
+         [
+          23,
+          38197.49661573058
+         ],
+         [
+          24,
+          40489.34641267442
+         ],
+         [
+          25,
+          42918.70719743488
+         ],
+         [
+          26,
+          45493.829629280975
+         ],
+         [
+          27,
+          48223.45940703784
+         ],
+         [
+          28,
+          51116.866971460106
+         ],
+         [
+          29,
+          54183.87898974772
+         ],
+         [
+          30,
+          57434.91172913258
+         ]
+        ]
+       },
+       {
+        "label": "Fund, 0.05% fee",
+        "tone": "accent",
+        "points": [
+         [
+          0,
+          10000
+         ],
+         [
+          1,
+          10594.999999999998
+         ],
+         [
+          2,
+          11225.402499999997
+         ],
+         [
+          3,
+          11893.313948749998
+         ],
+         [
+          4,
+          12600.966128700618
+         ],
+         [
+          5,
+          13350.723613358305
+         ],
+         [
+          6,
+          14145.091668353123
+         ],
+         [
+          7,
+          14986.724622620131
+         ],
+         [
+          8,
+          15878.434737666028
+         ],
+         [
+          9,
+          16823.201604557154
+         ],
+         [
+          10,
+          17824.1821000283
+         ],
+         [
+          11,
+          18884.720934979985
+         ],
+         [
+          12,
+          20008.361830611295
+         ],
+         [
+          13,
+          21198.85935953266
+         ],
+         [
+          14,
+          22460.191491424855
+         ],
+         [
+          15,
+          23796.57288516463
+         ],
+         [
+          16,
+          25212.468971831924
+         ],
+         [
+          17,
+          26712.61087565592
+         ],
+         [
+          18,
+          28302.011222757443
+         ],
+         [
+          19,
+          29985.980890511506
+         ],
+         [
+          20,
+          31770.146753496938
+         ],
+         [
+          21,
+          33660.470485330006
+         ],
+         [
+          22,
+          35663.26847920713
+         ],
+         [
+          23,
+          37785.232953719955
+         ],
+         [
+          24,
+          40033.45431446629
+         ],
+         [
+          25,
+          42415.44484617702
+         ],
+         [
+          26,
+          44939.16381452456
+         ],
+         [
+          27,
+          47613.04406148876
+         ],
+         [
+          28,
+          50446.02018314734
+         ],
+         [
+          29,
+          53447.5583840446
+         ],
+         [
+          30,
+          56627.68810789524
+         ]
+        ]
+       }
+      ]
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "investor-gov-fund-fees",
+       "locator": "fees and expenses reduce returns"
+      }
+     ]
+    },
+    {
+     "id": "costs-beyond-ratio",
+     "title": "Costs beyond the ratio",
+     "text": "The expense ratio excludes trading costs inside the fund, spreads, and taxes. \"Zero fee\" marketing rarely means zero cost.",
+     "visual": {
+      "kind": "stack",
+      "ariaLabel": "Stacked bar of total cost layers: expense ratio, internal trading costs, bid-ask spread, and taxes stacked beyond the headline fee.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "label": "Total cost",
+        "segments": [
+         {
+          "label": "Expense ratio",
+          "value": 2,
+          "tone": "amber"
+         },
+         {
+          "label": "Trading",
+          "value": 1,
+          "tone": "red"
+         },
+         {
+          "label": "Spread + tax",
+          "value": 1,
+          "tone": "dim"
+         }
+        ]
+       }
+      ],
+      "note": "Schematic layers, not measured values."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "investor-gov-fund-fees",
+       "locator": "costs not in the expense ratio; zero-expense funds"
+      }
+     ]
+    },
+    {
+     "id": "index-choice-remains",
+     "title": "Choosing an index is still a choice",
+     "text": "A single-country stock index is still one asset class, one country, cap-weighted toward its giants. Indexing ≠ total diversification.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Argument map: an index fund faithfully tracks its chosen basket, and the basket choice fixes asset class, country, and concentration; therefore indexing does not by itself diversify everything.",
+      "premises": [
+       {
+        "label": "Fund tracks its basket",
+        "tone": "teal"
+       },
+       {
+        "label": "Basket = one class/country",
+        "tone": "amber"
+       }
+      ],
+      "conclusion": {
+       "label": "The allocation decision remains yours"
+      }
+     },
+     "synthesis": {
+      "justification": "Synthesis of SEC index-fund definition with the diversification two-levels guidance; conclusion is lesson framing."
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q-expense-ratio",
+     "question": "A fund’s expense ratio is…",
+     "options": [
+      "A performance fee charged in profitable years for the fund",
+      "Annual operating expenses as a percent of fund assets",
+      "The manager's bonus rate, paid out of fund profits"
+     ],
+     "correct": 1,
+     "explanation": "It is deducted from fund assets continuously, so it applies in down years too.",
+     "sourceRefs": [
+      {
+       "sourceId": "investor-gov-fund-fees",
+       "locator": "expense ratio; paid out of fund assets"
+      }
+     ]
+    },
+    {
+     "id": "q-fee-gap",
+     "question": "$10,000, hypothetical 6% gross, 30 years. A 1% fee vs a 0.05% fee ends roughly how far behind?",
+     "options": [
+      "About $13,400",
+      "About $950 — 0.95% of the deposit",
+      "About $134,000"
+     ],
+     "correct": 0,
+     "explanation": "About $43,219 vs $56,628. The fee compounds: each year it also removes money that would have grown.",
+     "synthesis": {
+      "justification": "Worked arithmetic compounding stated hypothetical return minus fee."
+     }
+    },
+    {
+     "id": "q-sharpe-average",
+     "question": "Sharpe's arithmetic says the average actively managed dollar, after higher costs, must…",
+     "options": [
+      "Trail the average passive dollar",
+      "Beat the average passive dollar",
+      "Exactly match it after all costs"
+     ],
+     "correct": 0,
+     "explanation": "Before costs the averages are equal by identity; higher active costs then force the after-cost average below.",
+     "sourceRefs": [
+      {
+       "sourceId": "sharpe-arithmetic-active-management",
+       "locator": "assertions (1) and (2)"
+      }
+     ]
+    },
+    {
+     "id": "q-some-managers",
+     "question": "Does Sharpe’s arithmetic prove no active manager can beat an index fund?",
+     "options": [
+      "Yes — Sharpe's identity makes it impossible in principle",
+      "Yes, unless the active managers charge zero fees at all",
+      "No — it constrains the average dollar, not every manager"
+     ],
+     "correct": 2,
+     "explanation": "Sharpe is explicit: some managers can win; they must manage a minority of active dollars.",
+     "sourceRefs": [
+      {
+       "sourceId": "sharpe-arithmetic-active-management",
+       "locator": "some active managers can beat passive"
+      }
+     ]
+    },
+    {
+     "id": "q-index-diversification",
+     "question": "Buying one single-country stock index fund gives you…",
+     "options": [
+      "Complete diversification across asset classes and countries",
+      "No real diversification, since it is a single fund",
+      "Broad diversification inside that one basket of stocks"
+     ],
+     "correct": 2,
+     "explanation": "The fund diversifies within its basket. Asset class, country, and cap-weight concentration remain your choices.",
+     "synthesis": {
+      "justification": "Synthesis of SEC index-fund definition with diversification two-levels guidance."
+     }
+    }
+   ],
+   "coverage": [
+    {
+     "claim": "Index = defined basket; index fund tracks it minus costs",
+     "cardId": "index-is-a-basket",
+     "quizItemIds": [
+      "q-index-diversification"
+     ]
+    },
+    {
+     "claim": "Expense ratio: annual % of assets, paid from fund always",
+     "cardId": "expense-ratio",
+     "quizItemIds": [
+      "q-expense-ratio"
+     ]
+    },
+    {
+     "claim": "Fees compound into large terminal gaps",
+     "cardId": "fees-compound",
+     "quizItemIds": [
+      "q-fee-gap"
+     ]
+    },
+    {
+     "claim": "Before costs, average active dollar = market return",
+     "cardId": "sharpe-arithmetic",
+     "quizItemIds": [
+      "q-sharpe-average"
+     ]
+    },
+    {
+     "claim": "After higher costs, average active trails; some can still win",
+     "cardId": "after-costs",
+     "quizItemIds": [
+      "q-sharpe-average",
+      "q-some-managers"
+     ]
+    },
+    {
+     "claim": "Fund trails its index by costs (tracking difference)",
+     "cardId": "tracking-difference",
+     "quizItemIds": [],
+     "notAssessedReason": "Mechanism assessed by q-expense-ratio and q-fee-gap."
+    },
+    {
+     "claim": "Total cost exceeds expense ratio (trading, spread, tax)",
+     "cardId": "costs-beyond-ratio",
+     "quizItemIds": [],
+     "notAssessedReason": "Orientation list; no discriminating misconception beyond q-expense-ratio."
+    },
+    {
+     "claim": "Index choice leaves allocation/concentration decisions",
+     "cardId": "index-choice-remains",
+     "quizItemIds": [
+      "q-index-diversification"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "efficient-markets",
+   "title": "Efficient markets, honestly",
+   "trackId": "finance",
+   "topic": "Finance",
+   "summary": "A two-minute orientation to what market efficiency claims, what it does not, and why it is hard to test. Hypothetical illustrations, not financial advice and not a return promise.",
+   "sources": [
+    {
+     "title": "Eugene F. Fama, \"Efficient Capital Markets: A Review of Theory and Empirical Work\", Journal of Finance 25(2), 1970",
+     "url": "https://doi.org/10.1111/j.1540-6261.1970.tb00518.x",
+     "kind": "peer-reviewed paper"
+    },
+    {
+     "title": "Eugene F. Fama, \"Efficient Capital Markets: II\", Journal of Finance 46(5), 1991",
+     "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/j.1540-6261.1991.tb04636.x",
+     "kind": "peer-reviewed paper"
+    },
+    {
+     "title": "Principles of Corporate Finance, 2025 Release (Brealey, Myers, Allen & Edmans, McGraw Hill)",
+     "url": "https://www.mheducation.com/highered/product/principles-of-corporate-finance-brealey.html",
+     "kind": "canonical textbook"
+    }
+   ],
+   "cards": [
+    {
+     "id": "price-reflects-info",
+     "title": "The claim: prices reflect information",
+     "text": "Fama’s hypothesis: security prices fully reflect available information. News moves prices because traders compete to act on it first.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Argument map: traders compete to profit from information and their trades move prices; therefore prices tend to reflect available information.",
+      "premises": [
+       {
+        "label": "Traders chase profit",
+        "tone": "accent"
+       },
+       {
+        "label": "Trades move prices",
+        "tone": "teal"
+       }
+      ],
+      "conclusion": {
+       "label": "Prices reflect available information"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "fama-efficient-capital-markets-1991",
+       "locator": "§I, The Theme"
+      }
+     ]
+    },
+    {
+     "id": "three-forms",
+     "title": "Three nested information sets",
+     "text": "Weak form: past prices. Semi-strong: all public information. Strong: even private information. Each form contains the last.",
+     "visual": {
+      "kind": "stack",
+      "ariaLabel": "Stacked bar of nested information sets: past prices inside public information inside all information including private.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "label": "Information",
+        "segments": [
+         {
+          "label": "Past prices",
+          "value": 1,
+          "tone": "dim"
+         },
+         {
+          "label": "Public info",
+          "value": 1,
+          "tone": "teal"
+         },
+         {
+          "label": "Private info",
+          "value": 1,
+          "tone": "red"
+         }
+        ]
+       }
+      ],
+      "note": "Weak ⊂ semi-strong ⊂ strong form."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "fama-efficient-capital-markets-1970",
+       "locator": "weak, semi-strong, strong form tests"
+      }
+     ]
+    },
+    {
+     "id": "event-adjustment",
+     "title": "News lands fast",
+     "text": "Event studies find prices adjust to public announcements quickly, mostly before or at the announcement — little drift left to harvest.",
+     "visual": {
+      "kind": "curve",
+      "ariaLabel": "Schematic price path around a public announcement: price jumps at the announcement and then moves sideways, with no predictable drift afterward.",
+      "xMax": 10,
+      "xLabel": "Days",
+      "yFormat": "index",
+      "series": [
+       {
+        "label": "Price (schematic)",
+        "tone": "accent",
+        "points": [
+         [
+          0,
+          100
+         ],
+         [
+          4,
+          100
+         ],
+         [
+          5,
+          108
+         ],
+         [
+          6,
+          108.4
+         ],
+         [
+          10,
+          108.2
+         ]
+        ]
+       }
+      ]
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "fama-efficient-capital-markets-1991",
+       "locator": "event studies"
+      }
+     ]
+    },
+    {
+     "id": "costs-limit",
+     "title": "Perfect efficiency is impossible",
+     "text": "Gathering information costs money. Prices can only reflect information to the point where acting on it still pays its costs.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Argument map: information and trading cost money, and nobody pays costs for zero expected gain; therefore prices reflect information only up to marginal cost.",
+      "premises": [
+       {
+        "label": "Information costs money",
+        "tone": "amber"
+       },
+       {
+        "label": "No gain, no research",
+        "tone": "dim"
+       }
+      ],
+      "conclusion": {
+       "label": "Efficiency stops at marginal cost"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "fama-efficient-capital-markets-1991",
+       "locator": "§I, weaker version (Jensen 1978)"
+      }
+     ]
+    },
+    {
+     "id": "joint-hypothesis",
+     "title": "The joint-hypothesis problem",
+     "text": "Efficiency alone is untestable: every test also assumes a model of correct prices. An anomaly may indict either one.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Argument map: a test of efficiency needs a pricing model to define correct prices, and anomalous returns can blame the model or the market; therefore efficiency is only tested jointly.",
+      "premises": [
+       {
+        "label": "Tests need a price model",
+        "tone": "accent"
+       },
+       {
+        "label": "Anomaly: model or market?",
+        "tone": "amber"
+       }
+      ],
+      "conclusion": {
+       "label": "Efficiency is tested jointly, never alone"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "fama-efficient-capital-markets-1991",
+       "locator": "§I, joint-hypothesis problem"
+      }
+     ]
+    },
+    {
+     "id": "private-info",
+     "title": "Private information exists",
+     "text": "Strong form fails: corporate insiders demonstrably trade on information not in prices. Evidence on professional managers is murkier.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "Qualitative bars of evidence strength: insider private information clearly supported, professional manager private information murky and contested.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "label": "Insiders",
+        "value": 3,
+        "tone": "red"
+       },
+       {
+        "label": "Managers",
+        "value": 1,
+        "tone": "dim"
+       }
+      ],
+      "note": "Evidence-strength ranking per Fama 1991."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "fama-efficient-capital-markets-1991",
+       "locator": "tests for private information"
+      }
+     ]
+    },
+    {
+     "id": "not-always-right",
+     "title": "Efficient ≠ price is \"right\"",
+     "text": "Efficiency is about information in prices, not prices matching some true value. Bubbles and crashes do not by themselves refute it.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Argument map: efficiency claims information is reflected in price, not that price equals fundamental value; therefore a crash alone does not refute efficiency.",
+      "premises": [
+       {
+        "label": "Claim: info in prices",
+        "tone": "teal"
+       },
+       {
+        "label": "Not claimed: price = truth",
+        "tone": "amber"
+       }
+      ],
+      "conclusion": {
+       "label": "A crash alone refutes nothing"
+      }
+     },
+     "synthesis": {
+      "justification": "Synthesis distinguishing Fama 1991 information-reflection claim from fundamental-value correctness; framing is lesson synthesis."
+     }
+    },
+    {
+     "id": "practical-upshot",
+     "title": "The practical upshot",
+     "text": "Beating the market after costs, persistently, is hard because competitors already priced the obvious. Hard is not impossible — costs decide.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "Bars of a hypothetical gross edge of 1 percent against research and trading costs of 0.4 and 0.8 percent, leaving a thin net edge.",
+      "valueFormat": "percent",
+      "bars": [
+       {
+        "label": "Gross edge",
+        "value": 0.01,
+        "tone": "teal"
+       },
+       {
+        "label": "Costs",
+        "value": 0.008,
+        "tone": "red"
+       },
+       {
+        "label": "Net edge",
+        "value": 0.002,
+        "tone": "accent"
+       }
+      ],
+      "note": "Hypothetical edge and costs."
+     },
+     "synthesis": {
+      "justification": "Illustrative arithmetic applying the Fama 1991 marginal-cost version of efficiency; figures are hypothetical."
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q-three-forms",
+     "question": "Semi-strong form efficiency says prices reflect…",
+     "options": [
+      "All public information",
+      "Only past prices",
+      "Even private insider information"
+     ],
+     "correct": 0,
+     "explanation": "Weak = past prices, semi-strong = public information, strong = everything including private.",
+     "sourceRefs": [
+      {
+       "sourceId": "fama-efficient-capital-markets-1970",
+       "locator": "weak, semi-strong, strong form tests"
+      }
+     ]
+    },
+    {
+     "id": "q-joint-hypothesis",
+     "question": "A study finds returns a pricing model cannot explain. The joint-hypothesis problem says…",
+     "options": [
+      "Market efficiency stands disproven by the anomaly alone",
+      "The return data behind the study must be faulty somehow",
+      "Either markets are inefficient or the pricing model is wrong"
+     ],
+     "correct": 2,
+     "explanation": "Efficiency is only testable jointly with a model of correct prices, so anomalies indict the pair.",
+     "sourceRefs": [
+      {
+       "sourceId": "fama-efficient-capital-markets-1991",
+       "locator": "§I, joint-hypothesis problem"
+      }
+     ]
+    },
+    {
+     "id": "q-costs-limit",
+     "question": "Why can prices never reflect information perfectly?",
+     "options": [
+      "Traders are too irrational to price information correctly in markets",
+      "Costly information stops reflection where acting stops paying",
+      "Exchanges close overnight, so prices lag the news by a full day"
+     ],
+     "correct": 1,
+     "explanation": "Fama’s weaker, economically sensible version: reflection up to marginal benefit equals marginal cost.",
+     "sourceRefs": [
+      {
+       "sourceId": "fama-efficient-capital-markets-1991",
+       "locator": "§I, weaker version (Jensen 1978)"
+      }
+     ]
+    },
+    {
+     "id": "q-strong-form",
+     "question": "Evidence on strong-form efficiency (private information in prices) shows…",
+     "options": [
+      "It holds fully — private information is already in prices",
+      "Insiders clearly hold unreflected information; managers, murkier",
+      "Nobody actually holds private information worth trading on"
+     ],
+     "correct": 1,
+     "explanation": "That is Fama’s 1991 summary of the private-information tests.",
+     "sourceRefs": [
+      {
+       "sourceId": "fama-efficient-capital-markets-1991",
+       "locator": "tests for private information"
+      }
+     ]
+    },
+    {
+     "id": "q-efficient-not-right",
+     "question": "A market crash, by itself, shows that…",
+     "options": [
+      "Markets must be inefficient for prices to fall that far that fast",
+      "Neither — efficiency is about information, not price correctness",
+      "Prices were simply wrong before the crash revealed the error to all"
+     ],
+     "correct": 1,
+     "explanation": "Bad news efficiently reflected also produces crashes. The claim and the crash are compatible.",
+     "synthesis": {
+      "justification": "Synthesis distinguishing Fama 1991 information-reflection claim from fundamental-value correctness."
+     }
+    }
+   ],
+   "coverage": [
+    {
+     "claim": "Efficiency claim: prices reflect available information",
+     "cardId": "price-reflects-info",
+     "quizItemIds": [
+      "q-three-forms"
+     ]
+    },
+    {
+     "claim": "Weak/semi-strong/strong are nested information sets",
+     "cardId": "three-forms",
+     "quizItemIds": [
+      "q-three-forms"
+     ]
+    },
+    {
+     "claim": "Prices adjust quickly to public announcements",
+     "cardId": "event-adjustment",
+     "quizItemIds": [],
+     "notAssessedReason": "Schematic card; claim assessed via q-three-forms semi-strong definition."
+    },
+    {
+     "claim": "Costs bound how far reflection goes",
+     "cardId": "costs-limit",
+     "quizItemIds": [
+      "q-costs-limit"
+     ]
+    },
+    {
+     "claim": "Joint-hypothesis: efficiency untestable alone",
+     "cardId": "joint-hypothesis",
+     "quizItemIds": [
+      "q-joint-hypothesis"
+     ]
+    },
+    {
+     "claim": "Strong form fails for insiders; manager evidence murky",
+     "cardId": "private-info",
+     "quizItemIds": [
+      "q-strong-form"
+     ]
+    },
+    {
+     "claim": "Efficient does not mean price equals true value",
+     "cardId": "not-always-right",
+     "quizItemIds": [
+      "q-efficient-not-right"
+     ]
+    },
+    {
+     "claim": "Persistent after-cost outperformance is hard, not impossible",
+     "cardId": "practical-upshot",
+     "quizItemIds": [],
+     "notAssessedReason": "Synthesis upshot; assessed by index-funds q-sharpe-average in the same track."
+    }
+   ]
+  },
+  {
+   "id": "bonds-interest-rates",
+   "title": "Bonds and interest rates",
+   "trackId": "finance",
+   "topic": "Finance",
+   "summary": "A two-minute orientation to the price–yield seesaw, maturity sensitivity, and the yield curve. Hypothetical illustrations, not financial advice and not a return promise.",
+   "sources": [
+    {
+     "title": "Investor Bulletin: Fixed Income Investments — When Interest Rates Go Up, Prices of Fixed-Rate Bonds Fall (Investor.gov, U.S. SEC)",
+     "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-86",
+     "kind": "official documentation"
+    },
+    {
+     "title": "Principles of Corporate Finance, 2025 Release (Brealey, Myers, Allen & Edmans, McGraw Hill)",
+     "url": "https://www.mheducation.com/highered/product/principles-of-corporate-finance-brealey.html",
+     "kind": "canonical textbook"
+    },
+    {
+     "title": "Daily Treasury Par Yield Curve Rates (U.S. Department of the Treasury)",
+     "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
+     "kind": "official data"
+    }
+   ],
+   "cards": [
+    {
+     "id": "price-is-present-value",
+     "title": "Price is discounted cash flows",
+     "text": "A bond’s price is its coupons plus face value, discounted at the market yield. Change the yield, change the price.",
+     "visual": {
+      "kind": "timeline",
+      "ariaLabel": "Timeline of a hypothetical 10-year bond paying 40 dollar annual coupons on 1,000 dollar face, discounted back to a price today.",
+      "xMax": 10,
+      "xLabel": "Years",
+      "rows": [
+       {
+        "label": "$40/yr coupons",
+        "spans": [
+         {
+          "from": 0,
+          "to": 10,
+          "tone": "teal",
+          "label": "coupons"
+         }
+        ],
+        "outcome": "$1,000"
+       }
+      ],
+      "note": "Hypothetical 4% coupon, $1,000 face."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "brealey-principles-corporate-finance",
+       "locator": "Ch. 3, valuing bonds"
+      }
+     ]
+    },
+    {
+     "id": "seesaw",
+     "title": "The price–yield seesaw",
+     "text": "Market rates up, existing bond prices down — and vice versa. The coupon never changes; the price does the adjusting.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "Bars of price for a hypothetical 10-year 4 percent coupon bond at market yields of 2, 3, 4, 5, and 6 percent: about $1,180, $1,085, $1,000, $923, and $853.",
+      "valueFormat": "money",
+      "bars": [
+       {
+        "label": "yield 2%",
+        "value": 1179.6517001248446,
+        "tone": "accent"
+       },
+       {
+        "label": "yield 3%",
+        "value": 1085.302028367758,
+        "tone": "accent"
+       },
+       {
+        "label": "yield 4%",
+        "value": 999.9999999999997,
+        "tone": "accent"
+       },
+       {
+        "label": "yield 5%",
+        "value": 922.7826507081516,
+        "tone": "accent"
+       },
+       {
+        "label": "yield 6%",
+        "value": 852.7982589717059,
+        "tone": "accent"
+       }
+      ],
+      "note": "Hypothetical 10-yr, 4% coupon, annual pay."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "investor-gov-fixed-income-bonds",
+       "locator": "market rates and bond prices move opposite"
+      }
+     ]
+    },
+    {
+     "id": "coupon-vs-yield",
+     "title": "Coupon is not yield",
+     "text": "Coupon is fixed by contract. Yield to maturity is what a buyer at today’s price earns if held to maturity.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "Bars comparing a fixed 4 percent coupon against yield to maturity at three prices: buying below face yields above 4 percent, at face exactly 4, above face below 4.",
+      "valueFormat": "percent",
+      "bars": [
+       {
+        "label": "Coupon",
+        "value": 0.04,
+        "tone": "dim"
+       },
+       {
+        "label": "Yield @ $923",
+        "value": 0.05,
+        "tone": "teal"
+       },
+       {
+        "label": "Yield @$1,085",
+        "value": 0.03,
+        "tone": "amber"
+       }
+      ],
+      "note": "Same bond, three purchase prices."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "investor-gov-fixed-income-bonds",
+       "locator": "yield to maturity if held to maturity"
+      }
+     ]
+    },
+    {
+     "id": "maturity-sensitivity",
+     "title": "Longer maturity, bigger swings",
+     "text": "Same 1-point yield rise: a 2-year bond loses about 2%, a 10-year about 8%, a 30-year about 15%.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "Bars of price after yields rise from 4 to 5 percent for 4 percent coupon bonds: 2-year about $981, 10-year about $923, 30-year about $846, from $1,000 face.",
+      "valueFormat": "money",
+      "bars": [
+       {
+        "label": "2-year",
+        "value": 981.40589569161,
+        "tone": "red"
+       },
+       {
+        "label": "10-year",
+        "value": 922.7826507081516,
+        "tone": "red"
+       },
+       {
+        "label": "30-year",
+        "value": 846.275489731171,
+        "tone": "red"
+       }
+      ],
+      "note": "Yield 4% → 5%; hypothetical 4% coupons."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "investor-gov-fixed-income-bonds",
+       "locator": "longer maturity, higher interest rate risk"
+      }
+     ]
+    },
+    {
+     "id": "coupon-cushion",
+     "title": "Higher coupons cushion",
+     "text": "Bigger coupons return cash sooner, so price swings less when yields move. Low-coupon long bonds are the twitchiest.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "Bars of 10-year bond prices after yields rise one point: a 2 percent coupon bond falls further than a 6 percent coupon bond from their starting prices.",
+      "valueFormat": "money",
+      "bars": [
+       {
+        "label": "2% coupon",
+        "value": 914.6979716322415,
+        "tone": "red"
+       },
+       {
+        "label": "6% coupon",
+        "value": 929.7641845906737,
+        "tone": "teal"
+       }
+      ],
+      "note": "Each priced at par before a 1-pt rise."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "investor-gov-fixed-income-bonds",
+       "locator": "lower coupon, higher interest rate risk"
+      }
+     ]
+    },
+    {
+     "id": "yield-curve",
+     "title": "The yield curve",
+     "text": "Plot yield against maturity and you get the yield curve. Its shape mixes rate expectations with compensation for locking money up.",
+     "visual": {
+      "kind": "curve",
+      "ariaLabel": "Schematic yield curves: an upward-sloping curve from 3 percent short-term to 5 percent long-term, and a flat curve at 4 percent.",
+      "xMax": 30,
+      "xLabel": "Maturity",
+      "yFormat": "percent",
+      "series": [
+       {
+        "label": "Upward (schematic)",
+        "tone": "accent",
+        "points": [
+         [
+          0,
+          0.03
+         ],
+         [
+          2,
+          0.036
+         ],
+         [
+          10,
+          0.046
+         ],
+         [
+          30,
+          0.05
+         ]
+        ]
+       },
+       {
+        "label": "Flat (schematic)",
+        "tone": "dim",
+        "dashed": true,
+        "points": [
+         [
+          0,
+          0.04
+         ],
+         [
+          30,
+          0.04
+         ]
+        ]
+       }
+      ]
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "treasury-daily-par-yield-curve",
+       "locator": "daily par yield curve rates by maturity"
+      }
+     ]
+    },
+    {
+     "id": "hold-to-maturity",
+     "title": "Holding to maturity",
+     "text": "Price swings only bite if you sell early. Hold to maturity and you receive the stated coupons and face — default aside.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Argument map: contractual coupons and face are paid at maturity regardless of interim prices, barring default; therefore interim price swings matter only if you sell early.",
+      "premises": [
+       {
+        "label": "Contract pays at maturity",
+        "tone": "teal"
+       },
+       {
+        "label": "Interim price floats",
+        "tone": "amber"
+       }
+      ],
+      "conclusion": {
+       "label": "Swings bite only if you sell early"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "investor-gov-fixed-income-bonds",
+       "locator": "hold to maturity: stated interest and face value"
+      }
+     ]
+    },
+    {
+     "id": "other-risks",
+     "title": "Rates are not the only risk",
+     "text": "Credit risk (default), inflation risk (fixed payments shrink in real terms), and reinvestment risk ride along with every bond.",
+     "visual": {
+      "kind": "stack",
+      "ariaLabel": "Stacked bar of bond risk layers: interest-rate risk, credit risk, and inflation risk combined in one holding.",
+      "valueFormat": "index",
+      "bars": [
+       {
+        "label": "Bond risks",
+        "segments": [
+         {
+          "label": "Rate risk",
+          "value": 2,
+          "tone": "amber"
+         },
+         {
+          "label": "Credit risk",
+          "value": 1,
+          "tone": "red"
+         },
+         {
+          "label": "Inflation risk",
+          "value": 1,
+          "tone": "dim"
+         }
+        ]
+       }
+      ],
+      "note": "Schematic layers, not measured values."
+     },
+     "synthesis": {
+      "justification": "Synthesis of SEC fixed-income risk descriptions across its bond bulletins; layer sizes are schematic."
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q-seesaw",
+     "question": "Market yields rise from 4% to 5%. A 10-year bond with a 4% coupon now prices at about…",
+     "options": [
+      "$1,085 — above face",
+      "$1,000 — unchanged",
+      "$923 — below face"
+     ],
+     "correct": 2,
+     "explanation": "New bonds pay 5%, so the old 4% bond must discount to compete: about $923 per $1,000 face.",
+     "synthesis": {
+      "justification": "Worked present-value arithmetic (Brealey et al., Ch. 3), hypothetical inputs."
+     }
+    },
+    {
+     "id": "q-coupon-vs-yield",
+     "question": "You buy that bond at $923 and hold to maturity. Your yield to maturity is…",
+     "options": [
+      "4% — exactly the stated coupon rate",
+      "5% — above the stated coupon rate",
+      "Below 4% — under the coupon rate"
+     ],
+     "correct": 1,
+     "explanation": "Yield reflects purchase price: discount to face plus coupons earns 5%, even though the coupon stays 4%.",
+     "sourceRefs": [
+      {
+       "sourceId": "investor-gov-fixed-income-bonds",
+       "locator": "yield to maturity if held to maturity"
+      }
+     ]
+    },
+    {
+     "id": "q-maturity-swing",
+     "question": "Yields rise one point. Which bond’s price falls most?",
+     "options": [
+      "2-year, high coupon",
+      "10-year, mid coupon",
+      "30-year, low coupon"
+     ],
+     "correct": 2,
+     "explanation": "Longer maturity and lower coupons push cash flows further out, so discounting hits harder.",
+     "sourceRefs": [
+      {
+       "sourceId": "investor-gov-fixed-income-bonds",
+       "locator": "maturity and coupon effects on interest rate risk"
+      }
+     ]
+    },
+    {
+     "id": "q-hold-maturity",
+     "question": "A government bond’s market price falls below face. The government guarantee covers…",
+     "options": [
+      "The market price whenever you choose to sell it",
+      "Coupons and face value at maturity, not interim price",
+      "Protection of purchasing power against rising inflation"
+     ],
+     "correct": 1,
+     "explanation": "SEC guidance is explicit: the guarantee is payment at maturity, not resale value before it.",
+     "sourceRefs": [
+      {
+       "sourceId": "investor-gov-fixed-income-bonds",
+       "locator": "government guarantee does not cover market price"
+      }
+     ]
+    },
+    {
+     "id": "q-yield-curve",
+     "question": "A yield curve plots…",
+     "options": [
+      "Bond prices plotted across calendar time",
+      "Yield against maturity at a point in time",
+      "Inflation plotted against economic growth"
+     ],
+     "correct": 1,
+     "explanation": "One curve, one date: par yields read across maturities, as Treasury publishes daily.",
+     "sourceRefs": [
+      {
+       "sourceId": "treasury-daily-par-yield-curve",
+       "locator": "daily par yield curve rates by maturity"
+      }
+     ]
+    }
+   ],
+   "coverage": [
+    {
+     "claim": "Bond price = discounted coupons + face",
+     "cardId": "price-is-present-value",
+     "quizItemIds": [
+      "q-seesaw"
+     ]
+    },
+    {
+     "claim": "Price and yield move in opposite directions",
+     "cardId": "seesaw",
+     "quizItemIds": [
+      "q-seesaw"
+     ]
+    },
+    {
+     "claim": "Coupon fixed; yield depends on purchase price",
+     "cardId": "coupon-vs-yield",
+     "quizItemIds": [
+      "q-coupon-vs-yield"
+     ]
+    },
+    {
+     "claim": "Longer maturity means larger price swings",
+     "cardId": "maturity-sensitivity",
+     "quizItemIds": [
+      "q-maturity-swing"
+     ]
+    },
+    {
+     "claim": "Higher coupons cushion rate sensitivity",
+     "cardId": "coupon-cushion",
+     "quizItemIds": [
+      "q-maturity-swing"
+     ]
+    },
+    {
+     "claim": "Yield curve: yield vs maturity, shape mixes expectations/premium",
+     "cardId": "yield-curve",
+     "quizItemIds": [
+      "q-yield-curve"
+     ]
+    },
+    {
+     "claim": "Hold to maturity: stated payments, interim price aside",
+     "cardId": "hold-to-maturity",
+     "quizItemIds": [
+      "q-hold-maturity"
+     ]
+    },
+    {
+     "claim": "Credit, inflation, reinvestment risks accompany bonds",
+     "cardId": "other-risks",
+     "quizItemIds": [],
+     "notAssessedReason": "Orientation list; default assessed in asset-classes q-bond-contract."
+    }
+   ]
+  },
+  {
+   "id": "asset-allocation-rebalancing",
+   "title": "Asset allocation and rebalancing",
+   "trackId": "finance",
+   "topic": "Finance",
+   "summary": "A two-minute orientation to choosing a mix, watching it drift, and restoring it on purpose. Hypothetical illustrations, not financial advice and not a return promise.",
+   "sources": [
+    {
+     "title": "Asset Allocation and Diversification (Investor.gov, U.S. SEC)",
+     "url": "https://www.investor.gov/introduction-investing/getting-started/asset-allocation",
+     "kind": "official documentation"
+    },
+    {
+     "title": "Beginners' Guide to Asset Allocation, Diversification, and Rebalancing (Investor.gov, U.S. SEC)",
+     "url": "https://www.investor.gov/additional-resources/general-resources/publications-research/info-sheets/beginners-guide-asset",
+     "kind": "official documentation"
+    },
+    {
+     "title": "Introduction to Investing (Investor.gov, U.S. SEC)",
+     "url": "https://www.investor.gov/introduction-investing",
+     "kind": "official documentation"
+    }
+   ],
+   "cards": [
+    {
+     "id": "allocation-is-policy",
+     "title": "Allocation is a policy",
+     "text": "Asset allocation is the target mix across classes — a policy chosen from horizon and risk tolerance, before markets move.",
+     "visual": {
+      "kind": "stack",
+      "ariaLabel": "Two stacked bars of hypothetical target mixes: a growth mix of 80 percent stocks and 20 percent bonds, and a conservative mix of 40 percent stocks, 50 percent bonds, 10 percent cash.",
+      "valueFormat": "percent",
+      "bars": [
+       {
+        "label": "Growth mix",
+        "segments": [
+         {
+          "label": "Stocks",
+          "value": 0.8,
+          "tone": "accent"
+         },
+         {
+          "label": "Bonds",
+          "value": 0.2,
+          "tone": "teal"
+         }
+        ]
+       },
+       {
+        "label": "Conservative",
+        "segments": [
+         {
+          "label": "Stocks",
+          "value": 0.4,
+          "tone": "accent"
+         },
+         {
+          "label": "Bonds",
+          "value": 0.5,
+          "tone": "teal"
+         },
+         {
+          "label": "Cash",
+          "value": 0.1,
+          "tone": "dim"
+         }
+        ]
+       }
+      ],
+      "note": "Hypothetical targets, not recommendations."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "investor-gov-asset-allocation",
+       "locator": "What is asset allocation?"
+      }
+     ]
+    },
+    {
+     "id": "drift",
+     "title": "Markets drift your mix",
+     "text": "Stocks rise 50%, bonds flat: a 60/40 portfolio becomes about 69/31 without a single trade. Risk crept up silently.",
+     "visual": {
+      "kind": "stack",
+      "ariaLabel": "Stacked bars before and after drift: 60 percent stocks and 40 percent bonds becomes about 69 percent stocks and 31 percent bonds after stocks rise 50 percent.",
+      "valueFormat": "percent",
+      "bars": [
+       {
+        "label": "Target 60/40",
+        "segments": [
+         {
+          "label": "Stocks",
+          "value": 0.6,
+          "tone": "accent"
+         },
+         {
+          "label": "Bonds",
+          "value": 0.4,
+          "tone": "teal"
+         }
+        ]
+       },
+       {
+        "label": "After drift",
+        "segments": [
+         {
+          "label": "Stocks",
+          "value": 0.6923076923076923,
+          "tone": "accent"
+         },
+         {
+          "label": "Bonds",
+          "value": 0.3076923076923077,
+          "tone": "teal"
+         }
+        ]
+       }
+      ],
+      "note": "Hypothetical: stocks +50%, bonds flat."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "investor-gov-asset-allocation",
+       "locator": "Rebalancing: holdings out of alignment"
+      }
+     ]
+    },
+    {
+     "id": "rebalance-act",
+     "title": "Rebalancing restores the policy",
+     "text": "Sell some of what outgrew its target, add to what lagged. On $130,000 drifted 69/31, restoring 60/40 moves $12,000.",
+     "visual": {
+      "kind": "bars",
+      "ariaLabel": "Bars of stock holdings in a hypothetical $130,000 portfolio: $90,000 after drift against a $78,000 target at 60 percent, a $12,000 sale to rebalance.",
+      "valueFormat": "money",
+      "bars": [
+       {
+        "label": "Stocks now",
+        "value": 90000,
+        "tone": "accent"
+       },
+       {
+        "label": "Target 60%",
+        "value": 78000,
+        "tone": "teal"
+       }
+      ],
+      "note": "Hypothetical $130,000 portfolio."
+     },
+     "synthesis": {
+      "justification": "Worked arithmetic on stated hypothetical drift; SEC guidance describes the sell-winners/add-losers mechanism."
+     }
+    },
+    {
+     "id": "risk-control-not-boost",
+     "title": "Risk control, not a return trick",
+     "text": "Rebalancing’s job is keeping risk at the chosen level. It forces buy-low/sell-high mechanically, but guarantees no extra return.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Argument map: rebalancing restores target weights and therefore target risk, while future returns remain uncertain; therefore it is risk control, not a return guarantee.",
+      "premises": [
+       {
+        "label": "Restores target weights",
+        "tone": "teal"
+       },
+       {
+        "label": "Future returns uncertain",
+        "tone": "amber"
+       }
+      ],
+      "conclusion": {
+       "label": "Risk control, not a return promise"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "investor-gov-asset-allocation",
+       "locator": "Rebalancing: buy low and sell high"
+      }
+     ]
+    },
+    {
+     "id": "when-to-rebalance",
+     "title": "Calendar or threshold",
+     "text": "Common rules: check every 6–12 months, or when a class drifts past a set band. Infrequent beats constant tinkering.",
+     "visual": {
+      "kind": "timeline",
+      "ariaLabel": "Timeline of rebalancing checks every twelve months over five years, with a threshold band triggering action only on large drift.",
+      "xMax": 5,
+      "xLabel": "Years",
+      "rows": [
+       {
+        "label": "Annual check",
+        "spans": [
+         {
+          "from": 0,
+          "to": 5,
+          "tone": "teal",
+          "label": "check yearly"
+         }
+        ],
+        "outcome": "act if off"
+       }
+      ],
+      "note": "SEC-cited conventions: 6–12 months or bands."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "investor-gov-asset-allocation",
+       "locator": "Rebalancing: intervals and preset percentage"
+      }
+     ]
+    },
+    {
+     "id": "costs-of-rebalancing",
+     "title": "Rebalancing has costs",
+     "text": "Selling winners can trigger taxes and spreads. New contributions can rebalance without selling — often the cheapest route.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Argument map: selling appreciated holdings can realize taxes and spreads, while directing new contributions to lagging classes restores weights without selling; therefore contributions are often the cheaper rebalancing route.",
+      "premises": [
+       {
+        "label": "Selling may trigger tax",
+        "tone": "amber"
+       },
+       {
+        "label": "New money can top up laggards",
+        "tone": "teal"
+       }
+      ],
+      "conclusion": {
+       "label": "Rebalance with contributions first"
+      }
+     },
+     "synthesis": {
+      "justification": "Synthesis of SEC rebalancing methods (sell, add, redirect contributions) with tax-cost framing; ordering is lesson judgment."
+     }
+    },
+    {
+     "id": "glidepath",
+     "title": "Targets move with horizon",
+     "text": "As a goal nears, target mixes typically shift conservative — target-date funds automate that glidepath and the rebalancing.",
+     "visual": {
+      "kind": "curve",
+      "ariaLabel": "Curve of hypothetical stock allocation gliding from 90 percent thirty years before a goal down to 40 percent at the goal date.",
+      "xMax": 30,
+      "xLabel": "Years",
+      "yFormat": "percent",
+      "series": [
+       {
+        "label": "Stock share",
+        "tone": "accent",
+        "points": [
+         [
+          0,
+          0.9
+         ],
+         [
+          1,
+          0.8833333333333333
+         ],
+         [
+          2,
+          0.8666666666666667
+         ],
+         [
+          3,
+          0.85
+         ],
+         [
+          4,
+          0.8333333333333334
+         ],
+         [
+          5,
+          0.8166666666666667
+         ],
+         [
+          6,
+          0.8
+         ],
+         [
+          7,
+          0.7833333333333333
+         ],
+         [
+          8,
+          0.7666666666666667
+         ],
+         [
+          9,
+          0.75
+         ],
+         [
+          10,
+          0.7333333333333334
+         ],
+         [
+          11,
+          0.7166666666666667
+         ],
+         [
+          12,
+          0.7
+         ],
+         [
+          13,
+          0.6833333333333333
+         ],
+         [
+          14,
+          0.6666666666666667
+         ],
+         [
+          15,
+          0.65
+         ],
+         [
+          16,
+          0.6333333333333333
+         ],
+         [
+          17,
+          0.6166666666666667
+         ],
+         [
+          18,
+          0.6000000000000001
+         ],
+         [
+          19,
+          0.5833333333333334
+         ],
+         [
+          20,
+          0.5666666666666667
+         ],
+         [
+          21,
+          0.55
+         ],
+         [
+          22,
+          0.5333333333333334
+         ],
+         [
+          23,
+          0.5166666666666666
+         ],
+         [
+          24,
+          0.5
+         ],
+         [
+          25,
+          0.48333333333333334
+         ],
+         [
+          26,
+          0.4666666666666667
+         ],
+         [
+          27,
+          0.45
+         ],
+         [
+          28,
+          0.43333333333333335
+         ],
+         [
+          29,
+          0.4166666666666667
+         ],
+         [
+          30,
+          0.4
+         ]
+        ]
+       }
+      ]
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "investor-gov-introduction-investing",
+       "locator": "target date funds shift conservative"
+      }
+     ]
+    },
+    {
+     "id": "allocation-vs-diversification",
+     "title": "Allocation ≠ diversification",
+     "text": "Allocation sets proportions between classes; diversification spreads within them. A portfolio needs both decisions, separately.",
+     "visual": {
+      "kind": "argument",
+      "ariaLabel": "Argument map: allocation chooses proportions between asset classes and diversification spreads holdings within classes; therefore they are separate decisions and both are needed.",
+      "premises": [
+       {
+        "label": "Allocation: between classes",
+        "tone": "accent"
+       },
+       {
+        "label": "Diversification: within",
+        "tone": "teal"
+       }
+      ],
+      "conclusion": {
+       "label": "Two decisions, both required"
+      }
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "investor-gov-beginners-guide-allocation",
+       "locator": "allocation and diversification at two levels"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q-drift-math",
+     "question": "A 60/40 stock/bond portfolio: stocks rise 50%, bonds flat. Stock weight is now about…",
+     "options": [
+      "60% — no trades happened",
+      "About 90%",
+      "About 69%"
+     ],
+     "correct": 2,
+     "explanation": "$60k becomes $90k of a $130k portfolio: 90/130 ≈ 69%. Drift needs no trades.",
+     "synthesis": {
+      "justification": "Worked arithmetic on stated hypothetical returns and weights."
+     }
+    },
+    {
+     "id": "q-rebalance-purpose",
+     "question": "The primary purpose of rebalancing is to…",
+     "options": [
+      "Guarantee higher returns than buy-and-hold",
+      "Restore the portfolio's chosen risk level",
+      "Avoid taxes on gains inside the portfolio"
+     ],
+     "correct": 1,
+     "explanation": "It restores target weights and risk. Any return effect is incidental, not promised.",
+     "sourceRefs": [
+      {
+       "sourceId": "investor-gov-asset-allocation",
+       "locator": "Rebalancing: risk level of portfolio"
+      }
+     ]
+    },
+    {
+     "id": "q-rebalance-direction",
+     "question": "Rebalancing a drifted portfolio mechanically means…",
+     "options": [
+      "Buying more of whatever has risen the most lately",
+      "Selling the whole portfolio and rebuilding it yearly",
+      "Trimming relative winners, adding to relative losers"
+     ],
+     "correct": 2,
+     "explanation": "That is the SEC’s buy-low/sell-high description of restoring target weights.",
+     "sourceRefs": [
+      {
+       "sourceId": "investor-gov-asset-allocation",
+       "locator": "Rebalancing: buy low and sell high"
+      }
+     ]
+    },
+    {
+     "id": "q-rebalance-cadence",
+     "question": "SEC guidance cites which rebalancing conventions?",
+     "options": [
+      "Daily, to keep weights exact at every close",
+      "Every 6–12 months, or past a preset drift band",
+      "At retirement, when the horizon finally shortens"
+     ],
+     "correct": 1,
+     "explanation": "Relatively infrequent rebalancing tends to work best, per the guidance.",
+     "sourceRefs": [
+      {
+       "sourceId": "investor-gov-asset-allocation",
+       "locator": "Rebalancing: intervals and preset percentage"
+      }
+     ]
+    },
+    {
+     "id": "q-allocation-vs-div",
+     "question": "Choosing 60% stocks / 40% bonds is allocation. Holding hundreds of stocks inside the 60% is…",
+     "options": [
+      "Also allocation",
+      "Diversification",
+      "Rebalancing"
+     ],
+     "correct": 1,
+     "explanation": "Between classes is allocation; within classes is diversification.",
+     "sourceRefs": [
+      {
+       "sourceId": "investor-gov-beginners-guide-allocation",
+       "locator": "allocation and diversification at two levels"
+      }
+     ]
+    }
+   ],
+   "coverage": [
+    {
+     "claim": "Allocation is a target-mix policy from horizon/tolerance",
+     "cardId": "allocation-is-policy",
+     "quizItemIds": [
+      "q-allocation-vs-div"
+     ]
+    },
+    {
+     "claim": "Returns drift weights and risk without trades",
+     "cardId": "drift",
+     "quizItemIds": [
+      "q-drift-math"
+     ]
+    },
+    {
+     "claim": "Rebalancing moves money winners to losers to restore target",
+     "cardId": "rebalance-act",
+     "quizItemIds": [
+      "q-rebalance-direction"
+     ]
+    },
+    {
+     "claim": "Rebalancing is risk control, not a return guarantee",
+     "cardId": "risk-control-not-boost",
+     "quizItemIds": [
+      "q-rebalance-purpose"
+     ]
+    },
+    {
+     "claim": "Calendar (6–12mo) or threshold-band rebalancing rules",
+     "cardId": "when-to-rebalance",
+     "quizItemIds": [
+      "q-rebalance-cadence"
+     ]
+    },
+    {
+     "claim": "Rebalancing costs; contributions can avoid selling",
+     "cardId": "costs-of-rebalancing",
+     "quizItemIds": [],
+     "notAssessedReason": "Judgment ordering; mechanism assessed by q-rebalance-direction."
+    },
+    {
+     "claim": "Targets glide conservative as horizon shortens",
+     "cardId": "glidepath",
+     "quizItemIds": [],
+     "notAssessedReason": "Orientation; horizon principle assessed in asset-classes q-horizon."
+    },
+    {
+     "claim": "Allocation (between) vs diversification (within) are distinct",
+     "cardId": "allocation-vs-diversification",
+     "quizItemIds": [
+      "q-allocation-vs-div"
+     ]
+    }
+   ]
+  }
+ ]
+}

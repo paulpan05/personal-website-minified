@@ -1,25 +1,23 @@
 import { expect, test } from "@playwright/test";
 import {
-	COMPOUNDING_LESSON,
 	annuityValue,
-	dailyQuizItems,
-	doublingYears,
-	futureValue,
-} from "../src/lib/big-ideas/content";
-import {
 	bondPrice,
+	dailyQuizItems,
 	diversifiedVolatility,
+	doublingYears,
 	feeDragValue,
+	futureValue,
 	realReturn,
 	twoAssetVolatility,
-} from "../src/lib/big-ideas/finance";
+} from "../src/lib/big-ideas/content";
+import { ETCH_CONTENT_PIN, lessonPath } from "../src/lib/big-ideas/tracks";
 import {
-	BIG_IDEAS_LESSONS,
-	BIG_IDEAS_TRACKS,
-	findLesson,
-	findTrack,
-	lessonPath,
-} from "../src/lib/big-ideas/tracks";
+	BIG_IDEAS_FULL_LESSONS as BIG_IDEAS_LESSONS,
+	BIG_IDEAS_FULL_TRACKS as BIG_IDEAS_TRACKS,
+	COMPOUNDING_LESSON,
+	findFullLesson as findLesson,
+	findFullTrack as findTrack,
+} from "./etch-content";
 import {
 	quizCueErrors,
 	validateDiagram,
@@ -307,4 +305,16 @@ test("quiz cue gate fails on the pre-fix pattern (break-the-fix)", () => {
 	const target = [...lesson.cards, ...lesson.quiz].find((x) => x.synthesis)!;
 	target.synthesis!.justification = `Synthesis: ${target.synthesis!.justification}`;
 	expect(validateLesson(lesson).some((e) => e.includes("Synthesis:"))).toBe(true);
+});
+
+test("etch externalized pin agrees and raw corpus 404s", async ({ request }) => {
+	expect(ETCH_CONTENT_PIN.counts.units).toBe(BIG_IDEAS_LESSONS.length);
+	expect(ETCH_CONTENT_PIN.counts.cards).toBe(
+		BIG_IDEAS_LESSONS.reduce((n, l) => n + l.cards.length, 0),
+	);
+	const origin = process.env.TEST_ORIGIN ?? "http://127.0.0.1:3100";
+	const raw = await request.get(`${origin}/etch-content/finance.json`);
+	expect(raw.status()).toBe(404);
+	const rawPool = await request.get(`${origin}/etch-content/quiz-pool.json`);
+	expect(rawPool.status()).toBe(404);
 });

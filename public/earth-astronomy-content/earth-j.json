@@ -1,0 +1,3990 @@
+{
+ "sectionId": "earth-j",
+ "units": [
+  {
+   "id": "E87",
+   "slug": "geochemistry-isotope-systems-tracers",
+   "title": "Geochemistry, isotope systems as tracers",
+   "half": "earth",
+   "sectionId": "earth-j",
+   "sectionTitle": "Geochemistry, resources, planetary interface, capstone",
+   "prereqs": [
+    "E05",
+    "E18"
+   ],
+   "accelerated": false,
+   "hours": 3.5,
+   "question": "How do elemental and isotopic compositions record the sources, processes, and conditions that formed rocks and waters?",
+   "summary": "Geochemistry reads composition as a process record: partition coefficients sort elements between melt and crystals, stable isotopes fractionate with temperature and biology, and radiogenic isotopes fingerprint reservoirs with distinct histories. Mixing calculations must be concentration-weighted, and every tracer carries assumptions that can be tested.",
+   "entry": {
+    "invitation": "Two basalts can look identical and yet carry different chemical fingerprints of where their melt came from. Geochemistry is the art of reading those fingerprints quantitatively.",
+    "whyItMatters": "Isotope and trace-element tracers connect laboratory measurement to planetary-scale questions: how the mantle is structured, how oceans circulated, what temperature ancient shells grew at, and where ore metals originated. They are among the few tools that see processes no one can observe directly.",
+    "shortAnswer": "Elements partition between phases according to crystal chemistry: incompatible elements prefer melt, compatible elements prefer crystals, quantified by a partition coefficient. Stable isotopes of the same element, such as oxygen-18 and oxygen-16, fractionate slightly during evaporation, condensation, mineral growth, and photosynthesis, with the size of the effect usually shrinking as temperature rises. Results are reported as delta values in parts per thousand relative to a standard. Radiogenic isotopes, such as strontium-87 grown from rubidium-87 decay, accumulate differently in reservoirs with different parent-to-daughter ratios, so old continental crust, depleted mantle, and enriched mantle carry distinct strontium, neodymium, and lead signatures. Mixing two reservoirs produces curves, not straight lines, in isotope-ratio plots unless concentrations are equal, so quantitative mixing must weight by elemental abundance. Used together — several isotope systems plus trace elements — tracers can distinguish source mixing from melting or crystallisation effects, provided alteration, contamination, and analytical blanks are controlled.",
+    "canSay": [
+     "Delta notation reports isotope ratios in per mil relative to an agreed standard.",
+     "Radiogenic isotope ratios fingerprint reservoirs because parent-daughter ratios differ among them.",
+     "Isotope mixing curves are concentration-weighted hyperbolas, not generally straight lines.",
+     "Multiple tracer systems together separate source effects from process effects better than one alone."
+    ],
+    "shouldNotClaim": [
+     "That a single isotope ratio uniquely identifies a source without concentration data.",
+     "That measured ratios are immune to alteration, contamination, or laboratory blank.",
+     "That fractionation factors measured at one temperature apply unchanged at all temperatures."
+    ],
+    "whereThisLands": "Tracers turn composition into history, but only within a stated model of mixing, fractionation, and reservoir evolution. The strongest conclusions are those where independent isotope systems tell the same story."
+   },
+   "claims": [
+    {
+     "id": "C01",
+     "claim": "Partition coefficients quantify how an element divides between crystal and melt; incompatible elements concentrate in melts during partial melting."
+    },
+    {
+     "id": "C02",
+     "claim": "Stable isotope ratios are reported as delta values in per mil relative to standards such as VSMOW for oxygen and VPDB for carbon."
+    },
+    {
+     "id": "C03",
+     "claim": "Equilibrium stable-isotope fractionation decreases with rising temperature, enabling isotope thermometry when both phases are preserved."
+    },
+    {
+     "id": "C04",
+     "claim": "Kinetic fractionation during diffusion, evaporation, and biological uptake favours light isotopes and can overprint equilibrium signatures."
+    },
+    {
+     "id": "C05",
+     "claim": "Rayleigh distillation describes progressive isotope enrichment of a shrinking reservoir, as in rainout from an air mass."
+    },
+    {
+     "id": "C06",
+     "claim": "Radiogenic strontium, neodymium, and lead isotope ratios fingerprint mantle and crustal reservoirs with distinct parent-daughter histories."
+    },
+    {
+     "id": "C07",
+     "claim": "Isotope mixing between two endmembers follows concentration-weighted curves; equal concentrations are the special case giving straight lines."
+    },
+    {
+     "id": "C08",
+     "claim": "Rare-earth element patterns, normalised to a reference reservoir, reveal melting depth and residual mineralogy such as garnet."
+    },
+    {
+     "id": "C09",
+     "claim": "Redox-sensitive isotope systems such as uranium, molybdenum, and chromium record ocean oxygenation and weathering regimes."
+    },
+    {
+     "id": "C10",
+     "claim": "Mass-independent sulfur isotope fractionation in Archean rocks records an atmosphere without a modern ozone shield."
+    },
+    {
+     "id": "C11",
+     "claim": "Analytical precision, blanks, standards, and alteration screening determine whether small per-mil differences are meaningful."
+    }
+   ],
+   "sections": [
+    {
+     "id": "mechanism",
+     "title": "Partitioning and stable-isotope fractionation",
+     "bullets": [
+      {
+       "text": "A partition coefficient D is the ratio of an element's concentration in crystal to that in coexisting melt. Elements whose ionic radius and charge fit crystal sites poorly, such as potassium, rubidium, and the light rare earths in olivine, have D far below one and concentrate into the first small melt fractions. Compatible elements such as nickel in olivine have D well above one and stay behind.",
+       "claimIds": [
+        "C01"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "langmuir-broecker-habitable",
+         "locator": "chapters on geochemical reservoirs and differentiation"
+        }
+       ]
+      },
+      {
+       "text": "Stable isotope results use delta notation: delta equals the sample ratio divided by the standard ratio, minus one, times one thousand, reported in per mil. Oxygen is referenced to Vienna Standard Mean Ocean Water, carbon to Vienna Pee Dee Belemnite. A shell with delta oxygen-18 of plus two per mil is enriched in the heavy isotope by two parts per thousand relative to ocean water.",
+       "claimIds": [
+        "C02"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "bradley-paleoclimatology-3e",
+         "locator": "chapters on isotope proxies and delta notation"
+        }
+       ]
+      },
+      {
+       "text": "At equilibrium, heavy isotopes prefer stronger bonds and lower-temperature phases, and fractionation factors shrink toward one as temperature rises, roughly with inverse temperature squared. The oxygen-isotope difference between coexisting quartz and magnetite, or between shell carbonate and seawater, therefore works as a thermometer — provided later fluids have not reset either phase.",
+       "claimIds": [
+        "C03"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "langmuir-broecker-habitable",
+         "locator": "chapters on isotope fractionation and thermometry"
+        }
+       ]
+      },
+      {
+       "text": "Kinetic processes fractionate differently: light isotopes diffuse and evaporate faster, and enzymes preferentially process light carbon, which is why organic matter is depleted in carbon-13 by roughly twenty-five per mil relative to dissolved inorganic carbon. Kinetic signatures can dominate biological and near-surface systems and must not be read as equilibrium temperatures.",
+       "claimIds": [
+        "C04"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "langmuir-broecker-habitable",
+         "locator": "chapters on the carbon cycle and biosphere"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "evidence",
+     "title": "Radiogenic fingerprints and reservoir structure",
+     "bullets": [
+      {
+       "text": "Rubidium-87 decays to strontium-87 with a half-life near forty-nine billion years, so reservoirs with high rubidium-to-strontium ratios, like old continental crust, evolve to high strontium-87 to strontium-86 ratios near 0.720 or more, while depleted mantle sits near 0.7025. Basalt isotope ratios thus map mantle source composition beneath ridges, arcs, and ocean islands.",
+       "claimIds": [
+        "C06"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "langmuir-broecker-habitable",
+         "locator": "chapters on mantle and crust evolution"
+        }
+       ]
+      },
+      {
+       "text": "Neodymium isotopes, reported as epsilon values in parts per ten thousand relative to a chondritic reference, behave oppositely: depleted mantle has positive epsilon neodymium, old crust negative. Strontium-neodymium plots define the mantle array, and deviations from it identify recycled sediment, enriched lithosphere, or plume components in a source.",
+       "claimIds": [
+        "C06"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "langmuir-broecker-habitable",
+         "locator": "chapters on mantle and crust evolution"
+        }
+       ]
+      },
+      {
+       "text": "Lead isotopes add time resolution because two uranium parents decay at different rates, and thorium adds a third. Ocean-island basalts define distinct lead-isotope provinces, showing the mantle preserves chemical heterogeneity for billions of years despite convection — a constraint any mantle-mixing model must satisfy.",
+       "claimIds": [
+        "C06"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "langmuir-broecker-habitable",
+         "locator": "chapters on mantle heterogeneity and lead isotopes"
+        }
+       ]
+      },
+      {
+       "text": "Rare-earth patterns normalised to chondrite reveal process: a steep light-to-heavy slope with depleted heavy rare earths signals residual garnet, which hoards heavy rare earths, implying melting began deeper than about eighty kilometres. Europium anomalies record plagioclase removal or accumulation. Pattern shape, not absolute abundance, carries most of the information.",
+       "claimIds": [
+        "C08"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "langmuir-broecker-habitable",
+         "locator": "chapters on trace elements and melting"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "quantitative",
+     "title": "Mixing, Rayleigh processes, and redox tracers",
+     "bullets": [
+      {
+       "text": "Mixing two endmembers with isotope ratios R1 and R2 and concentrations C1 and C2 gives a mixture ratio weighted by concentration, producing hyperbolas in ratio-ratio plots whose curvature depends on concentration ratios. Ignoring concentrations can misestimate mixing proportions by factors of several; a defensible mixing model states endmember concentrations, not just ratios.",
+       "claimIds": [
+        "C07"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "langmuir-broecker-habitable",
+         "locator": "chapters on geochemical mass balance"
+        }
+       ]
+      },
+      {
+       "text": "Rayleigh distillation describes a reservoir losing product with a fixed fractionation factor: the residual composition shifts as the fraction remaining falls, following a power law. Rainout progressively depletes vapour in oxygen-18 toward high latitudes and continental interiors, giving meteoric water delta values from near zero in the tropics to minus thirty per mil or lower in polar snow.",
+       "claimIds": [
+        "C05"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "bradley-paleoclimatology-3e",
+         "locator": "chapters on ice-core and isotope proxies"
+        }
+       ]
+      },
+      {
+       "text": "Redox-sensitive systems record oxygen. Molybdenum and uranium isotopes fractionate when they are removed to sediments under reducing conditions, so marine shale compositions track the global extent of ocean anoxia. Chromium isotopes respond to oxidative weathering on land. Together they reconstruct oxygenation episodes that direct oxygen measurements cannot reach.",
+       "claimIds": [
+        "C09"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "bradley-paleoclimatology-3e",
+         "locator": "chapters on geochemical proxies"
+        }
+       ]
+      },
+      {
+       "text": "Sulfur isotopes in Archean rocks older than about 2.4 billion years show mass-independent fractionation — anomalies that do not scale with mass difference — produced by ultraviolet photochemistry in an atmosphere lacking an ozone shield. Its disappearance marks the rise of atmospheric oxygen, one of the clearest geochemical signals in the rock record.",
+       "claimIds": [
+        "C10"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "langmuir-broecker-habitable",
+         "locator": "chapters on early Earth and oxygenation"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "limits",
+     "title": "Measurement quality and interpretive limits",
+     "bullets": [
+      {
+       "text": "Modern mass spectrometers measure isotope ratios to precisions of hundredths of a per mil or better, but accuracy depends on standards, blank correction, and sample preparation. A one-percent contamination by a blank with very different composition can shift a small sample by more than the signal sought, so blank size relative to sample size must be reported.",
+       "claimIds": [
+        "C11"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "marshak-earth-7e",
+         "locator": "chapters on geologic methods and dating"
+        }
+       ]
+      },
+      {
+       "text": "Alteration is the field equivalent of contamination: seawater exchange raises strontium ratios in old basalts, and weathering mobilises uranium and lead. Petrographic screening, leaching experiments, and preferring resistant minerals such as zircon or fresh glass are standard defences, and altered samples are excluded rather than corrected by assumption.",
+       "claimIds": [
+        "C11"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "earle-physical-geology-2e",
+         "locator": "chapters on weathering and rock alteration"
+        }
+       ]
+      },
+      {
+       "text": "Non-uniqueness is intrinsic: a given basalt composition can result from different combinations of source mixture and melting degree. Adding isotope systems with different parent-daughter behaviour, plus trace-element ratios insensitive to melting, narrows the solution set. Conclusions should state which alternative models remain viable, not only the preferred one.",
+       "claimIds": [
+        "C06",
+        "C07"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "langmuir-broecker-habitable",
+         "locator": "chapters on mantle source mixing and non-uniqueness"
+        }
+       ]
+      },
+      {
+       "text": "Tracers also serve applied ends — provenance of sediment, groundwater age and recharge source, ore-metal origin, and forensic matching of materials — but each application inherits the same requirements: characterised endmembers, concentration data, and demonstrated freedom from overprinting. The method is only as strong as its endmember sampling.",
+       "claimIds": [
+        "C07",
+        "C11"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "usgs",
+         "locator": "geochemical and isotope data resources"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "diagrams": [
+    {
+     "id": "d1",
+     "title": "Strontium-neodymium mantle array",
+     "kind": "plot",
+     "spec": "Scatter plot, x-axis 87Sr/86Sr from 0.700 to 0.730, y-axis epsilon Nd from −20 to +15. Computed schematic fields: depleted mantle near (0.7025, +10), enriched mantle near (0.7055, 0), old continental crust near (0.720, −15), seawater near (0.7092, −8). Draw concentration-weighted mixing hyperbola between depleted mantle and crust, curved, plus dashed straight line for comparison. Label fields as schematic.",
+     "caption": "Mantle and crust occupy distinct strontium-neodymium fields, and mixing between them follows a curved, concentration-weighted path. Schematic figure with illustrative values, not a measured dataset.",
+     "alt": "Schematic plot figure — Strontium-neodymium mantle array: Mantle and crust occupy distinct strontium-neodymium fields, and mixing between them follows a curved, concentration-weighted path.",
+     "labels": {
+      "x": "⁸⁷Sr/⁸⁶Sr",
+      "y": "εNd",
+      "series": "Depleted mantle, enriched mantle, continental crust and seawater; curved mixing path"
+     }
+    },
+    {
+     "id": "d2",
+     "title": "Rayleigh rainout isotope depletion",
+     "kind": "plot",
+     "spec": "Line plot, x-axis fraction of vapour remaining from 1.0 to 0.05 (reversed), y-axis delta oxygen-18 of vapour in per mil from 0 to −40. Computed from Rayleigh equation delta = delta0 + 1000*(alpha−1)*ln(f) with alpha−1 = 0.010, delta0 = −10 per mil. Mark tropical, mid-latitude, and polar snow values along the curve.",
+     "caption": "As vapour rains out, remaining moisture becomes progressively depleted in oxygen-18, explaining polar snow values near minus thirty per mil.",
+     "alt": "Schematic plot figure — Rayleigh rainout isotope depletion: As vapour rains out, remaining moisture becomes progressively depleted in oxygen-18, explaining polar snow values near minus thirty per mil.",
+     "labels": {
+      "x": "Fraction of vapour remaining (decreasing rightward)",
+      "y": "δ¹⁸O of vapour (per mil)",
+      "series": "Rayleigh rainout depletion toward polar snow values"
+     }
+    }
+   ],
+   "code": {
+    "language": "python",
+    "title": "Concentration-weighted isotope mixing",
+    "code": "# Two-endmember mixing: mantle melt + crustal contaminant\ndef mix(f_crust, c_m, r_m, c_c, r_c):\n    c = (1-f_crust)*c_m + f_crust*c_c\n    r = ((1-f_crust)*c_m*r_m + f_crust*c_c*r_c) / c\n    return c, r\n# Sr: mantle 100 ppm, 0.7025 ; crust 300 ppm, 0.7200\nfor f in (0.0, 0.05, 0.10, 0.20, 0.50, 1.0):\n    c, r = mix(f, 100, 0.7025, 300, 0.7200)\n    naive = (1-f)*0.7025 + f*0.7200\n    print(f'crust {f:4.0%}: Sr={c:6.1f} ppm ratio={r:.4f} '\n          f'(naive linear {naive:.4f})')",
+    "explanation": "Because crust carries three times the strontium concentration, 10 percent crustal contamination gives a ratio of 0.7069 rather than the naive linear 0.7042, and 50 percent gives 0.7156 rather than 0.7112 — concentration weighting pulls the mixture toward the concentrated endmember."
+   },
+   "practice": {
+    "title": "Mixing proportion from given isotope data",
+    "prompt": "A basalt has 87Sr/86Sr = 0.7050 and Sr = 200 ppm. Pinned endmembers: mantle melt ratio 0.7025, Sr 100 ppm; crust ratio 0.7200, Sr 300 ppm. (a) Using concentration-weighted mixing, solve for the crustal mass fraction f. (b) Compute what fraction a naive linear interpolation of ratios would give. (c) Explain in one or two sentences why the answers differ.",
+    "checker": {
+     "type": "numeric",
+     "expected": 0.053,
+     "tolerance": 0.01,
+     "unit": "crustal mass fraction"
+    },
+    "rubric": [
+     "Mixing equation set up with concentration weighting in numerator and denominator",
+     "Crustal fraction about 0.05 (five percent) obtained",
+     "Naive linear fraction about 0.143 computed for comparison",
+     "Explanation cites the threefold concentration contrast pulling the ratio toward crust"
+    ],
+    "solution": "Mixture ratio R = [(1−f)(100)(0.7025) + f(300)(0.7200)] / [(1−f)(100) + f(300)] = 0.7050. Numerator = 70.25 + 145.75f; denominator = 100 + 200f. So 70.25 + 145.75f = 70.50 + 141.0f, giving 4.75f = 0.25, f ≈ 0.053. Naive linear interpolation gives (0.7050−0.7025)/(0.7200−0.7025) = 0.143. The crust's higher Sr concentration means a small mass fraction dominates the isotope budget."
+   },
+   "cards": [
+    {
+     "id": "k1",
+     "front": "Define a partition coefficient and an incompatible element.",
+     "back": "D = concentration in crystal divided by concentration in melt. Incompatible elements have D far below one and concentrate into early melt fractions.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "geochemical reservoirs"
+      }
+     ]
+    },
+    {
+     "id": "k2",
+     "front": "Write the delta notation definition in words.",
+     "back": "Delta is the sample isotope ratio over the standard ratio, minus one, times one thousand, reported in per mil relative to standards like VSMOW.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "bradley-paleoclimatology-3e",
+       "locator": "isotope proxies"
+      }
+     ]
+    },
+    {
+     "id": "k3",
+     "front": "Why does equilibrium fractionation shrink with temperature?",
+     "back": "Thermal energy increasingly overwhelms the small bond-energy differences between isotopes, so fractionation factors approach one roughly as inverse temperature squared.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "minerals and rocks"
+      }
+     ]
+    },
+    {
+     "id": "k4",
+     "front": "Why is organic carbon depleted in carbon-13?",
+     "back": "Photosynthetic enzymes preferentially fix light carbon-12, a kinetic fractionation leaving organic matter about 25 per mil lighter than dissolved inorganic carbon.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "carbon cycle"
+      }
+     ]
+    },
+    {
+     "id": "k5",
+     "front": "What does Rayleigh distillation predict for polar snow?",
+     "back": "Progressive rainout depletes remaining vapour in oxygen-18, so polar snow reaches delta values near −30 per mil or lower.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "bradley-paleoclimatology-3e",
+       "locator": "isotope proxies"
+      }
+     ]
+    },
+    {
+     "id": "k6",
+     "front": "Why do crust and depleted mantle differ in strontium isotopes?",
+     "back": "Crust has higher rubidium-to-strontium ratios, so rubidium-87 decay has raised its strontium-87/86 ratio over billions of years.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "mantle and crust evolution"
+      }
+     ]
+    },
+    {
+     "id": "k7",
+     "front": "Why are isotope mixing lines usually curved?",
+     "back": "Mixture ratios are weighted by elemental concentrations of the endmembers; unequal concentrations produce hyperbolas, not straight lines.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "mass balance"
+      }
+     ]
+    },
+    {
+     "id": "k8",
+     "front": "What does heavy rare-earth depletion in a basalt indicate?",
+     "back": "Residual garnet in the source, which retains heavy rare earths, implying melting began at depths greater than about eighty kilometres.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "trace elements and melting"
+      }
+     ]
+    },
+    {
+     "id": "k9",
+     "front": "How do molybdenum isotopes record ocean anoxia?",
+     "back": "Molybdenum fractionates when removed to sediments under reducing conditions, so shale compositions track the global extent of anoxic seafloor.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "bradley-paleoclimatology-3e",
+       "locator": "geochemical proxies"
+      }
+     ]
+    },
+    {
+     "id": "k10",
+     "front": "What does Archean mass-independent sulfur fractionation imply?",
+     "back": "Ultraviolet photochemistry in an atmosphere without an ozone shield; its disappearance near 2.4 billion years ago marks atmospheric oxygenation.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "early Earth"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q1",
+     "question": "An element with partition coefficient D = 0.01 during melting will:",
+     "options": [
+      "Stay almost entirely in the residual crystals",
+      "Concentrate strongly into the first melts made",
+      "Divide equally between crystal and melt phases",
+      "Evaporate from the melt at surface conditions"
+     ],
+     "answerIndex": 1,
+     "explanation": "D far below one means strongly incompatible, enriching early melts.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "reservoirs"
+      }
+     ]
+    },
+    {
+     "id": "q2",
+     "question": "A delta oxygen-18 value of +2 per mil, measured to ±0.05 per mil, means the sample is:",
+     "options": [
+      "Two percent heavier than the standard used",
+      "Two degrees warmer than the standard sample",
+      "Enriched in oxygen-18 by two parts per thousand",
+      "Containing two extra neutrons per molecule"
+     ],
+     "answerIndex": 2,
+     "explanation": "Delta values are per-mil deviations from a standard ratio, and the ±0.05 per mil precision makes a +2 per mil offset well resolved rather than measurement noise.",
+     "claimIds": [
+      "C02",
+      "C11"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "bradley-paleoclimatology-3e",
+       "locator": "isotope proxies"
+      }
+     ]
+    },
+    {
+     "id": "q3",
+     "question": "Equilibrium isotope fractionation between two minerals generally:",
+     "options": [
+      "Decreases as temperature rises toward melting",
+      "Increases steadily as temperature rises",
+      "Is independent of temperature in every mineral pair",
+      "Reverses sign at exactly 500 °C"
+     ],
+     "answerIndex": 0,
+     "explanation": "Fractionation factors approach one at high temperature.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "minerals"
+      }
+     ]
+    },
+    {
+     "id": "q4",
+     "question": "Old continental crust typically has strontium-87/86 ratios that are:",
+     "options": [
+      "Lower than depleted-mantle values",
+      "Equal to modern seawater exactly",
+      "Unmeasurable by mass spectrometry",
+      "Higher than depleted-mantle values"
+     ],
+     "answerIndex": 3,
+     "explanation": "High rubidium/strontium over time raises the ratio.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "mantle and crust evolution"
+      }
+     ]
+    },
+    {
+     "id": "q5",
+     "question": "Mixing curves in isotope-ratio plots are straight lines only when:",
+     "options": [
+      "Temperatures exceed one thousand degrees",
+      "The samples are completely unaltered rocks",
+      "Both endmembers have equal concentrations",
+      "Decay constants are exactly equal in value"
+     ],
+     "answerIndex": 2,
+     "explanation": "Equal concentrations are the special linear case.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "mass balance"
+      }
+     ]
+    },
+    {
+     "id": "q6",
+     "question": "Rainout from a cooling air mass leaves remaining vapour:",
+     "options": [
+      "Depleted in oxygen-18 relative to start",
+      "Enriched in oxygen-18 relative to start",
+      "Unchanged in isotope composition",
+      "Converted entirely into carbon dioxide gas"
+     ],
+     "answerIndex": 0,
+     "explanation": "Rayleigh distillation depletes the residual vapour.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "bradley-paleoclimatology-3e",
+       "locator": "proxies"
+      }
+     ]
+    },
+    {
+     "id": "q7",
+     "question": "Heavy rare-earth depletion in basalt most directly suggests:",
+     "options": [
+      "Shallow melting with plagioclase residual",
+      "Seawater alteration after eruption occurred",
+      "Crustal contamination during magma ascent",
+      "Residual garnet during deeper mantle melting"
+     ],
+     "answerIndex": 3,
+     "explanation": "Garnet retains heavy rare earths in the residue.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "trace elements and melting"
+      }
+     ]
+    },
+    {
+     "id": "q8",
+     "question": "Mass-independent sulfur fractionation disappears from the record when:",
+     "options": [
+      "Plate tectonics first begins operating",
+      "Atmospheric oxygen and ozone develop fully",
+      "The oceans first condense from vapour",
+      "Continental crust first forms on the planet"
+     ],
+     "answerIndex": 1,
+     "explanation": "Ozone shielding ends the ultraviolet photochemistry signal.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "early Earth"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "sourceId": "langmuir-broecker-habitable",
+     "note": "Reservoir evolution, isotope systems, and early-Earth oxygenation synthesis."
+    },
+    {
+     "sourceId": "marshak-earth-7e",
+     "note": "Accessible treatment of geochemistry and mantle-crust fingerprints."
+    },
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "note": "Open textbook background on minerals, melting, and alteration."
+    },
+    {
+     "sourceId": "bradley-paleoclimatology-3e",
+     "note": "Isotope proxies, Rayleigh processes, and redox tracers."
+    },
+    {
+     "sourceId": "usgs",
+     "note": "Geochemical data resources and applied tracer use."
+    }
+   ],
+   "datedFacts": [
+    {
+     "fact": "Mass-independent sulfur isotope fractionation in rocks older than about 2.4 billion years disappears as atmospheric oxygen and ozone develop",
+     "asOf": "2012 (Langmuir & Broecker, rev. ed.)",
+     "sourceId": "langmuir-broecker-habitable"
+    },
+    {
+     "fact": "Depleted mantle 87Sr/86Sr near 0.7025 and old continental crust near 0.720 or more are the reference endmembers used in this unit",
+     "asOf": "2012 (Langmuir & Broecker, rev. ed.)",
+     "sourceId": "langmuir-broecker-habitable"
+    }
+   ],
+   "coverage": [
+    {
+     "claimId": "C01",
+     "cardIds": [
+      "k1"
+     ],
+     "quizIds": [
+      "q1"
+     ]
+    },
+    {
+     "claimId": "C02",
+     "cardIds": [
+      "k2"
+     ],
+     "quizIds": [
+      "q2"
+     ]
+    },
+    {
+     "claimId": "C03",
+     "cardIds": [
+      "k3"
+     ],
+     "quizIds": [
+      "q3"
+     ]
+    },
+    {
+     "claimId": "C04",
+     "cardIds": [
+      "k4"
+     ],
+     "quizIds": []
+    },
+    {
+     "claimId": "C05",
+     "cardIds": [
+      "k5"
+     ],
+     "quizIds": [
+      "q6"
+     ]
+    },
+    {
+     "claimId": "C06",
+     "cardIds": [
+      "k6"
+     ],
+     "quizIds": [
+      "q4"
+     ]
+    },
+    {
+     "claimId": "C07",
+     "cardIds": [
+      "k7"
+     ],
+     "quizIds": [
+      "q5"
+     ]
+    },
+    {
+     "claimId": "C08",
+     "cardIds": [
+      "k8"
+     ],
+     "quizIds": [
+      "q7"
+     ]
+    },
+    {
+     "claimId": "C09",
+     "cardIds": [
+      "k9"
+     ],
+     "quizIds": []
+    },
+    {
+     "claimId": "C10",
+     "cardIds": [
+      "k10"
+     ],
+     "quizIds": [
+      "q8"
+     ]
+    },
+    {
+     "claimId": "C11",
+     "cardIds": [],
+     "quizIds": [
+      "q2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "E88",
+   "slug": "element-cycles-weathering-climate-feedback",
+   "title": "Element cycles, weathering–climate feedback",
+   "half": "earth",
+   "sectionId": "earth-j",
+   "sectionTitle": "Geochemistry, resources, planetary interface, capstone",
+   "prereqs": [
+    "E39",
+    "E68",
+    "E87"
+   ],
+   "accelerated": false,
+   "hours": 3.5,
+   "question": "How do element cycles couple rocks, ocean, atmosphere, and life, and how does silicate weathering stabilise climate over geologic time?",
+   "summary": "Carbon, oxygen, nitrogen, phosphorus, and sulfur cycle between reservoirs at rates set by weathering, burial, volcanism, and biology. The silicate-weathering feedback acts as a slow thermostat: warmer, wetter climates weather faster, drawing down carbon dioxide over hundreds of thousands of years.",
+   "entry": {
+    "invitation": "Rain falling on granite is, very slowly, regulating Earth's climate. This unit traces how dissolving rock, burying carbon, and recycling nutrients keep the planet habitable over billions of years.",
+    "whyItMatters": "Element cycles explain why Earth has stayed within liquid-water temperatures despite a brightening Sun, why oxygen accumulated, and what limits ocean productivity. They also set the timescale on which the Earth system can absorb perturbations — fast for some cycles, glacially slow for carbon.",
+    "shortAnswer": "Volcanoes and metamorphism release carbon dioxide; silicate weathering consumes it. Rainwater charged with carbon dioxide forms weak acid that dissolves calcium and magnesium silicates, delivering alkalinity (acid-neutralising capacity, carried mainly as bicarbonate) and dissolved carbon to rivers and ocean, where carbonate precipitation and burial lock carbon into limestone. Net, each mole of silicate weathered and buried removes about one mole of carbon dioxide. Weathering rates rise with temperature, rainfall, and fresh mineral surface, so a warmer climate weathers faster and draws carbon dioxide down — a negative feedback operating over roughly one hundred thousand to a million years. Organic carbon burial additionally releases oxygen, while pyrite burial and oxidation couple sulfur and oxygen budgets. Phosphorus, supplied only by rock weathering, limits productivity on geologic timescales; nitrogen is fixed from the air by biology and lightning and returned to inert N₂ by denitrification (microbes converting nitrate back to nitrogen gas). These cycles share reservoirs and rate-limiting steps, so perturbing one — by uplift, glaciation, or rapid fossil carbon release — propagates through the others at speeds set by reservoir sizes.",
+    "canSay": [
+     "Silicate weathering plus carbonate burial is a net carbon dioxide sink balancing volcanic outgassing.",
+     "The weathering feedback stabilises climate but operates over 10⁵-year timescales, far slower than human emissions.",
+     "Phosphorus supply from weathering limits long-term ocean productivity because it has no gas phase.",
+     "Organic carbon and pyrite burial are the long-term sources of atmospheric oxygen."
+    ],
+    "shouldNotClaim": [
+     "That the weathering thermostat will quickly cancel rapid modern carbon emissions.",
+     "That weathering rate depends on temperature alone, ignoring runoff, lithology, and soil age.",
+     "That element cycles are independent; carbon, oxygen, sulfur, and nutrient cycles are coupled."
+    ],
+    "whereThisLands": "Earth's habitability is maintained by coupled geochemical feedbacks whose strength is reassuring on geologic timescales and whose slowness is the point on human ones."
+   },
+   "claims": [
+    {
+     "id": "C01",
+     "claim": "Silicate weathering consumes carbon dioxide and delivers alkalinity to the ocean; carbonate burial completes a net long-term carbon sink."
+    },
+    {
+     "id": "C02",
+     "claim": "Volcanic and metamorphic outgassing balances weathering drawdown over geologic time, setting the long-term carbon dioxide level."
+    },
+    {
+     "id": "C03",
+     "claim": "The weathering feedback is negative: warming accelerates weathering, which lowers carbon dioxide and cools climate, over about 10⁵–10⁶ years."
+    },
+    {
+     "id": "C04",
+     "claim": "Weathering rates depend on temperature, runoff, lithology, vegetation, and fresh mineral supply, not temperature alone."
+    },
+    {
+     "id": "C05",
+     "claim": "Basalt weathers faster than granite per unit area, so large igneous provinces and tropical basalt terrains are disproportionate carbon sinks."
+    },
+    {
+     "id": "C06",
+     "claim": "Organic carbon burial releases oxygen to the atmosphere; oxidative weathering of old organic carbon consumes it."
+    },
+    {
+     "id": "C07",
+     "claim": "Pyrite burial and oxidation couple the sulfur and oxygen cycles and modulate ocean sulfate and alkalinity."
+    },
+    {
+     "id": "C08",
+     "claim": "Phosphorus has no significant gas phase, so rock weathering supply limits productivity and organic burial on long timescales."
+    },
+    {
+     "id": "C09",
+     "claim": "Nitrogen fixation and denitrification, largely biological, control the reactive nitrogen inventory on shorter timescales."
+    },
+    {
+     "id": "C10",
+     "claim": "Reverse weathering in marine sediments consumes alkalinity and releases carbon dioxide, partly offsetting continental weathering."
+    },
+    {
+     "id": "C11",
+     "claim": "Reservoir size divided by flux gives residence time, which sets how fast each cycle can respond to perturbation."
+    }
+   ],
+   "sections": [
+    {
+     "id": "mechanism",
+     "title": "The silicate-weathering thermostat",
+     "bullets": [
+      {
+       "text": "Carbon dioxide dissolved in rain forms carbonic acid that attacks calcium silicate minerals, schematically CaSiO3 plus two CO2 plus water yielding dissolved calcium, two bicarbonate ions, and silica. Rivers carry the alkalinity, the acid-neutralising capacity held mainly in bicarbonate ions, to the ocean, where carbonate precipitation returns one CO2 and buries CaCO3. Net removal is about one mole of CO2 per mole of silicate weathered and buried.",
+       "claimIds": [
+        "C01"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "langmuir-broecker-habitable",
+         "locator": "chapters on weathering and the carbon cycle"
+        }
+       ]
+      },
+      {
+       "text": "Against this sink stand volcanic outgassing, metamorphic decarbonation (heat-driven release of CO₂ from buried carbonates), and oxidation of ancient organic matter, together releasing on the order of a tenth of a gigatonne of carbon per year. Over millions of years sink and source must balance; the carbon dioxide level at which they balance is set by how fast weathering responds to climate.",
+       "claimIds": [
+        "C02"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "ruddiman-climate-3e",
+         "locator": "chapters on long-term carbon cycle"
+        }
+       ]
+      },
+      {
+       "text": "Weathering kinetics follow an Arrhenius-style temperature dependence (reaction rates rising steeply, roughly exponentially, with temperature) and increase with runoff, soil carbon dioxide from roots and microbes, and supply of fresh mineral surfaces by erosion and uplift. A warmer, wetter world therefore weathers faster, drawing carbon dioxide down until cooling slows weathering again — the negative feedback proposed by Walker, Hays, and Kasting.",
+       "claimIds": [
+        "C03",
+        "C04"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "langmuir-broecker-habitable",
+         "locator": "chapters on climate regulation"
+        }
+       ]
+      },
+      {
+       "text": "Lithology, the rock type, matters as much as climate: basaltic terrains weather several times faster per unit area than granitic shields, and young volcanic islands in the wet tropics are among Earth's strongest carbon sinks per square kilometre. Fresh flood basalts after large igneous province eruptions may have driven some past cooling episodes once eruption outgassing waned.",
+       "claimIds": [
+        "C05"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "langmuir-broecker-habitable",
+         "locator": "chapters on weathering rates and lithology"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "evidence",
+     "title": "Coupled cycles: oxygen, sulfur, nutrients",
+     "bullets": [
+      {
+       "text": "Photosynthesis produces oxygen, but respiration and decay consume it back; only the small fraction of organic carbon buried in sediments — roughly a tenth of a percent of production — leaves net oxygen behind. Atmospheric oxygen near twenty-one percent is thus a burial-maintained disequilibrium, balanced by oxidative weathering of old organic carbon and reduced volcanic gases.",
+       "claimIds": [
+        "C06"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "langmuir-broecker-habitable",
+         "locator": "chapters on oxygen and the biosphere"
+        }
+       ]
+      },
+      {
+       "text": "Pyrite burial in marine sediments similarly releases oxygen and removes sulfur, while pyrite oxidation during uplift consumes oxygen and generates acid. The coupled carbon-sulfur-oxygen system explains why ocean sulfate, carbon isotope records, and oxygen estimates co-vary through the Phanerozoic, and why no one cycle can be modelled in isolation.",
+       "claimIds": [
+        "C07"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "langmuir-broecker-habitable",
+         "locator": "chapters on coupled carbon, sulfur, and oxygen cycles"
+        }
+       ]
+      },
+      {
+       "text": "Phosphorus enters the ocean only from rock weathering and dust, with a residence time near tens of thousands of years, and is removed by burial. Because nitrogen can be fixed from the vast atmospheric reservoir but phosphorus has no such gas phase, phosphorus supply limits total productivity and organic carbon burial on geologic timescales — a control knob linking uplift and weathering to oxygen.",
+       "claimIds": [
+        "C08"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "langmuir-broecker-habitable",
+         "locator": "chapters on nutrient cycles"
+        }
+       ]
+      },
+      {
+       "text": "Reactive nitrogen is fixed by diazotrophs (nitrogen-fixing bacteria and archaea) and by lightning, and is returned to inert N₂ by denitrification, microbes converting nitrate back to nitrogen gas, mostly in ocean oxygen-minimum zones and sediments. Its residence time is only a few thousand years, so the nitrogen cycle responds far faster than phosphorus or carbon, and its inventory adjusts to the ocean redox state, the balance between oxidising and reducing conditions.",
+       "claimIds": [
+        "C09"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "langmuir-broecker-habitable",
+         "locator": "chapters on nutrient cycles"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "quantitative",
+     "title": "Residence times, budgets, and feedback strength",
+     "bullets": [
+      {
+       "text": "Residence time — reservoir divided by through-flux — orders the cycles: atmospheric carbon dioxide turns over in years against gross exchange but its geologic removal takes about one hundred thousand years; ocean phosphorus resides tens of thousands of years; sodium in the ocean, tens of millions. Perturbations shorter than the residence time accumulate; longer ones are buffered.",
+       "claimIds": [
+        "C11"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "langmuir-broecker-habitable",
+         "locator": "chapters on reservoir and flux budgets"
+        }
+       ]
+      },
+      {
+       "text": "The weathering feedback's strength can be expressed as the fractional change in weathering per degree of warming, combining direct kinetics and runoff change; model estimates cluster around a few percent to ten percent per degree, implying carbon dioxide adjusts over roughly one hundred thousand to a million years after a perturbation such as a large igneous province.",
+       "claimIds": [
+        "C03"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "ruddiman-climate-3e",
+         "locator": "chapters on weathering feedback"
+        }
+       ]
+      },
+      {
+       "text": "Reverse weathering — formation of authigenic clays, clays formed in place within marine sediments, from dissolved silica, cations, and bicarbonate — consumes alkalinity and releases carbon dioxide, offsetting perhaps a tenth or more of continental weathering. Its magnitude is debated because it is hard to measure directly, and it may strengthen when silica supply is high.",
+       "claimIds": [
+        "C10"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "langmuir-broecker-habitable",
+         "locator": "chapters on ocean chemistry"
+        }
+       ]
+      },
+      {
+       "text": "Glacial cycles modulate the machinery: ice sheets grind fresh mineral flour that weathers rapidly on deglaciation, sea-level fall exposes shelf organic matter to oxidation and shelf carbonates to dissolution and weathering, and ocean circulation changes burial efficiency. These fast modulations ride on the slow thermostat without replacing it, contributing to glacial-interglacial carbon dioxide swings of about eighty parts per million.",
+       "claimIds": [
+        "C03",
+        "C04"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "bradley-paleoclimatology-3e",
+         "locator": "chapters on glacial carbon cycle"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "limits",
+     "title": "Debates, limits, and timescale honesty",
+     "bullets": [
+      {
+       "text": "The uplift-weathering hypothesis — that Himalayan uplift accelerated weathering and cooled the Cenozoic climate — remains debated: strontium isotope shifts record changed weathering sources, but total flux change is harder to prove, and organic burial changes offer a competing explanation. Tracer evidence constrains source and process more tightly than global flux.",
+       "claimIds": [
+        "C04",
+        "C05"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "ruddiman-climate-3e",
+         "locator": "chapters on uplift, weathering, and long-term climate"
+        },
+        {
+         "sourceId": "langmuir-broecker-habitable",
+         "locator": "chapters on weathering and climate regulation"
+        }
+       ]
+      },
+      {
+       "text": "Supply limitation caps the feedback: in old, deeply weathered tropical soils, minerals are already exhausted and weathering becomes transport-limited, insensitive to further warming. The thermostat works where fresh rock, water, and warmth coincide, which is why geography — where continents sit relative to rainfall belts — shapes long-term climate.",
+       "claimIds": [
+        "C04"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "langmuir-broecker-habitable",
+         "locator": "chapters on weathering rates, soils, and supply limitation"
+        }
+       ]
+      },
+      {
+       "text": "Timescale separation is the central practical point. Human carbon emissions near ten gigatonnes of carbon per year exceed geologic outgassing by roughly two orders of magnitude, so the weathering sink, however reliable over a hundred thousand years, removes only a small fraction on policy-relevant decades. Ocean uptake and carbonate compensation (dissolution of carbonate on the seafloor neutralising added CO₂) act faster but are also capacity-limited.",
+       "claimIds": [
+        "C02",
+        "C11"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "ipcc-ar6",
+         "locator": "AR6 WG1 ch. 5, carbon cycle timescales"
+        }
+       ]
+      },
+      {
+       "text": "Enhanced weathering — spreading crushed silicate rock to accelerate drawdown — applies this unit's mechanism deliberately, but its rate is limited by the same kinetics, surface area, and transport discussed here, and its assessment belongs with mitigation options outside this physical-science treatment. The mechanism is real; the achievable rate is the uncertain quantity.",
+       "claimIds": [
+        "C01",
+        "C04"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "ipcc-ar6",
+         "locator": "AR6 WG1 ch. 5, carbon dioxide removal context"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "diagrams": [
+    {
+     "id": "d1",
+     "title": "Weathering thermostat feedback loop",
+     "kind": "feedback",
+     "spec": "Feedback diagram with four boxes: atmospheric CO2 (ppm), global temperature (°C), weathering rate (Gt C/yr), alkalinity delivery and carbonate burial (Gt C/yr). Arrows signed: CO2 increase raises temperature; temperature and runoff raise weathering; weathering lowers CO2. Annotate loop timescale 10^5-10^6 yr and volcanic outgassing input ~0.1 Gt C/yr balancing sink. Negative loop sign marked.",
+     "caption": "Warming accelerates silicate weathering, which draws down carbon dioxide and cools climate — a slow negative feedback balancing volcanic outgassing.",
+     "alt": "Schematic feedback figure — Weathering thermostat feedback loop: Warming accelerates silicate weathering, which draws down carbon dioxide and cools climate — a slow negative feedback balancing volcanic outgassing.",
+     "labels": {
+      "parts": [
+       "Atmospheric CO₂ raises temperature",
+       "Temperature and runoff raise weathering",
+       "Alkalinity delivery and carbonate burial",
+       "Weathering lowers CO₂: negative loop"
+      ]
+     }
+    },
+    {
+     "id": "d2",
+     "title": "Residence times across element cycles",
+     "kind": "plot",
+     "spec": "Horizontal bar chart, log x-axis time in years from 1 to 10^8 (log scale declared), showing illustrative order-of-magnitude residence times, except phosphorus, which is computed from the stated budget (reservoir 3.0x10^15 mol divided by river input 1.0x10^11 mol/yr gives 3x10^4 yr): reactive nitrogen in the ocean about 3x10^3 yr, ocean phosphorus 3x10^4 yr, ocean sulfate about 1x10^7 yr, ocean sodium about 6x10^7 yr. A separate bar marks geologic CO2 adjustment at about 1x10^5 yr; that is an adjustment time for the weathering feedback, not a reservoir-divided-by-flux residence time. Annotate: response time scales with residence time, so response speed scales inversely — nitrogen responds fastest and sodium slowest. The figure is labelled 'illustrative timescales'.",
+     "caption": "Illustrative timescales: response time grows with residence time, so nitrogen responds in millennia, phosphorus over tens of millennia, geologic carbon adjustment over about a hundred millennia, and major ocean ions such as sodium slowest, over tens of millions of years. Values are illustrative, not a measured dataset.",
+     "alt": "Schematic plot figure — Residence times across element cycles: Illustrative timescales: response time grows with residence time, so nitrogen responds in millennia, phosphorus over tens of millennia, geologic carbon adjustment over about a hundred millennia, and major ocean ions such as sodium slowest, over tens of millions of years.",
+     "labels": {
+      "x": "Residence or adjustment time (years, log scale)",
+      "y": "Element cycle",
+      "series": "Ocean nitrogen, phosphorus, sulfate and sodium; geologic CO₂ adjustment"
+     }
+    }
+   ],
+   "code": {
+    "language": "python",
+    "title": "Single-box model of the weathering thermostat",
+    "code": "# Simplified box model: atmospheric CO2 vs weathering feedback\n# (ocean buffering omitted, so the pace is illustrative, not a forecast)\n# dC/dt = outgassing - weathering, weathering scales with (C/C0)^beta\nC = 560.0        # ppm, doubled preindustrial starting point\nC0 = 280.0\noutgas = 0.10    # GtC/yr geologic source, in ppm-equivalent units below\nk = 0.10         # weathering at C0 balances outgassing\nbeta = 0.5       # weathering sensitivity to CO2 (via temperature/runoff)\ndt = 1000.0     # years per step; 1 ppm ~ 2.12 GtC in atmosphere\nfor step in range(201):\n    if step % 50 == 0:\n        print(f'year {step*1000:6d}: CO2 = {C:6.1f} ppm')\n    weathering = k * (C / C0) ** beta\n    C += (outgas - weathering) / 2.12 * dt\nprint(f'Final CO2 after 200 kyr: {C:.1f} ppm (equilibrium 280)')",
+    "explanation": "Starting from doubled carbon dioxide (560 ppm), weathering exceeds outgassing and draws CO₂ back toward the 280 ppm equilibrium: about 284 ppm after 50,000 years and essentially 280 ppm by 100,000 years in this single-box model. Its near-equilibrium adjustment time is about 12,000 years, roughly ten times shorter than the 10⁵–10⁶-year adjustment taught in the sections, because the model omits ocean buffering: the ocean holds far more carbon than the atmosphere, so in reality each increment of drawdown must also drain that much larger reservoir, stretching the approach. The feedback is reliable but slow, and slower than this simplified model suggests."
+   },
+   "practice": {
+    "title": "Residence time and feedback response from stated budgets",
+    "prompt": "Stated values: ocean phosphorus reservoir = 3.0×10¹⁵ mol; river input = 1.0×10¹¹ mol/yr. Atmospheric-ocean carbon excess from a perturbation = 1000 GtC; weathering sink enhancement = 0.05 GtC/yr above outgassing, assumed constant for this estimate. (a) Compute the phosphorus residence time in years. (b) Compute how long the carbon excess would take to remove at that constant rate, in years. (c) State why the real removal slows as CO₂ falls.",
+    "checker": {
+     "type": "numeric",
+     "expected": 30000,
+     "tolerance": 1000,
+     "unit": "years phosphorus residence time"
+    },
+    "rubric": [
+     "Residence time computed as reservoir/flux = 3.0×10^4 years with units",
+     "Carbon removal time computed as 1000/0.05 = 20,000 years at a constant rate (linear depletion, not e-folding)",
+     "Notes weathering enhancement declines as temperature and CO2 fall, stretching removal",
+     "Distinguishes the constant-rate linear estimate from the feedback-shaped approach with its long tail"
+    ],
+    "solution": "(a) 3.0×10¹⁵ / 1.0×10¹¹ = 3.0×10⁴ years. (b) 1000 GtC / 0.05 GtC/yr = 20,000 years if the enhanced sink stayed constant; a constant sink depletes the excess linearly, so this is a removal time, not an e-folding time. (c) In reality the weathering enhancement scales with the climate perturbation, so as CO₂ and temperature fall toward equilibrium the sink weakens and removal stretches into a long tail, taking several times the constant-rate estimate to mostly complete."
+   },
+   "cards": [
+    {
+     "id": "k1",
+     "front": "Net reaction of silicate weathering plus carbonate burial?",
+     "back": "About one mole of CO₂ removed per mole of calcium silicate weathered and buried as carbonate; the second CO₂ returns during precipitation.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "carbon cycle"
+      }
+     ]
+    },
+    {
+     "id": "k2",
+     "front": "What balances weathering drawdown over geologic time?",
+     "back": "Volcanic and metamorphic outgassing plus oxidation of ancient organic carbon, roughly a tenth of a gigatonne of carbon per year.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ruddiman-climate-3e",
+       "locator": "long-term carbon cycle"
+      }
+     ]
+    },
+    {
+     "id": "k3",
+     "front": "State the weathering feedback and its timescale.",
+     "back": "Warming speeds weathering, drawing down CO₂ and cooling climate — a negative feedback acting over about 10⁵ to 10⁶ years.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "climate regulation"
+      }
+     ]
+    },
+    {
+     "id": "k4",
+     "front": "Name four controls on weathering rate besides temperature.",
+     "back": "Runoff, lithology, vegetation and soil CO₂, and fresh mineral supply from erosion and uplift; old depleted soils become supply-limited.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "chapters on weathering rates and soils"
+      }
+     ]
+    },
+    {
+     "id": "k5",
+     "front": "Why are tropical basalt terrains strong carbon sinks?",
+     "back": "Basalt weathers several times faster per unit area than granite, and warm wet climates maximise kinetics and runoff together.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "chapters on weathering rates and lithology"
+      }
+     ]
+    },
+    {
+     "id": "k6",
+     "front": "What maintains atmospheric oxygen against consumption?",
+     "back": "Burial of organic carbon (and pyrite) leaves net oxygen behind; oxidative weathering and reduced gases consume it in balance.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "oxygen and biosphere"
+      }
+     ]
+    },
+    {
+     "id": "k7",
+     "front": "How are sulfur and oxygen cycles coupled?",
+     "back": "Pyrite burial releases oxygen and removes sulfur; pyrite oxidation consumes oxygen and generates acid, linking sulfate and oxygen budgets.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "coupled element cycles"
+      }
+     ]
+    },
+    {
+     "id": "k8",
+     "front": "Why does phosphorus limit long-term productivity?",
+     "back": "It has no gas phase and enters only by rock weathering, so its supply caps total production and organic burial over geologic time.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "nutrient cycles"
+      }
+     ]
+    },
+    {
+     "id": "k9",
+     "front": "What sets reactive nitrogen inventory?",
+     "back": "Biological fixation and lightning add it; denitrification returns it to inert N₂, with a residence time of only a few thousand years.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "nutrient cycles"
+      }
+     ]
+    },
+    {
+     "id": "k10",
+     "front": "What is reverse weathering and why does it matter?",
+     "back": "Authigenic clay formation (clays formed in place in marine sediments) consumes alkalinity and releases CO₂, offsetting part of continental weathering drawdown.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "ocean chemistry"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q1",
+     "question": "Silicate weathering followed by carbonate burial nets approximately:",
+     "options": [
+      "Two moles of CO₂ removed per mole of silicate",
+      "One mole of CO₂ removed per mole of silicate",
+      "No net change in atmospheric CO₂ over time",
+      "One mole of CO₂ released per mole of silicate"
+     ],
+     "answerIndex": 1,
+     "explanation": "Precipitation returns one of the two CO₂ consumed in dissolution.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "chapters on weathering and the carbon cycle"
+      }
+     ]
+    },
+    {
+     "id": "q2",
+     "question": "The weathering thermostat is a feedback of which sign and speed?",
+     "options": [
+      "Positive and fast, acting within decades",
+      "Positive and slow, acting over 10⁶ years",
+      "Negative and slow, acting over 10⁵ years",
+      "Negative and fast, acting within decades"
+     ],
+     "answerIndex": 2,
+     "explanation": "Warming accelerates drawdown, but over geologic timescales.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "chapters on climate regulation"
+      }
+     ]
+    },
+    {
+     "id": "q3",
+     "question": "In the same warm, wet climate, which terrain weathers fastest per unit area?",
+     "options": [
+      "Young basalt flows with fresh mineral surfaces",
+      "Old granitic shield with depleted soils",
+      "Quartz-rich sandstone with resistant grains",
+      "Gneiss terrain with thick weathered cover"
+     ],
+     "answerIndex": 0,
+     "explanation": "Basalt kinetics are faster than granite or quartz-rich rock at the same climate.",
+     "claimIds": [
+      "C05",
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "chapters on weathering rates and lithology"
+      }
+     ]
+    },
+    {
+     "id": "q4",
+     "question": "Net atmospheric oxygen is maintained primarily by:",
+     "options": [
+      "Photosynthesis proceeding without any burial",
+      "Volcanic outgassing of oxygen gas itself",
+      "Photolysis of water vapour in the stratosphere",
+      "Burial of organic carbon and of pyrite"
+     ],
+     "answerIndex": 3,
+     "explanation": "Only burial leaves oxygen unconsumed by respiration.",
+     "claimIds": [
+      "C06",
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "chapters on oxygen and the biosphere"
+      }
+     ]
+    },
+    {
+     "id": "q5",
+     "question": "Phosphorus limits long-term productivity because it:",
+     "options": [
+      "Escapes rapidly to the upper atmosphere",
+      "Is toxic to most marine phytoplankton species",
+      "Has no significant gas phase in its cycle",
+      "Is locked in sediments beyond any recycling"
+     ],
+     "answerIndex": 2,
+     "explanation": "Supply depends entirely on rock-weathering input.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "chapters on nutrient cycles"
+      }
+     ]
+    },
+    {
+     "id": "q6",
+     "question": "Residence time of a reservoir is defined as:",
+     "options": [
+      "Reservoir size divided by through-flux",
+      "Through-flux divided by reservoir size",
+      "Time elapsed since the reservoir first formed",
+      "Half-life of its most abundant isotope"
+     ],
+     "answerIndex": 0,
+     "explanation": "Size over flux gives the mean residence time.",
+     "claimIds": [
+      "C11"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "chapters on reservoir and flux budgets"
+      }
+     ]
+    },
+    {
+     "id": "q7",
+     "question": "Reverse weathering in marine sediments tends to:",
+     "options": [
+      "Produce alkalinity and consume CO₂ gas",
+      "Fix nitrogen into reactive compounds",
+      "Bury phosphorus at much faster rates",
+      "Consume alkalinity and release CO₂ gas"
+     ],
+     "answerIndex": 3,
+     "explanation": "Clay formation reverses part of continental weathering.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "chapters on ocean chemistry"
+      }
+     ]
+    },
+    {
+     "id": "q8",
+     "question": "Human carbon emissions compared with geologic outgassing are:",
+     "options": [
+      "About equal in magnitude each year",
+      "Roughly one hundred times larger in total",
+      "Roughly one hundred times smaller in total",
+      "Within a factor of two of each other"
+     ],
+     "answerIndex": 1,
+     "explanation": "About ten versus a tenth of a gigatonne of carbon per year.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6",
+       "locator": "AR6 WG1 ch. 5, human carbon emissions"
+      },
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "chapters on geologic outgassing rates"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "sourceId": "langmuir-broecker-habitable",
+     "note": "Synthesis of element cycles, weathering feedback, and oxygenation."
+    },
+    {
+     "sourceId": "ruddiman-climate-3e",
+     "note": "Long-term carbon cycle and weathering feedback treatment."
+    },
+    {
+     "sourceId": "marshak-earth-7e",
+     "note": "Weathering, uplift, and surface-process background."
+    },
+    {
+     "sourceId": "ipcc-ar6",
+     "note": "Carbon-cycle timescales and removal context, assessed values."
+    },
+    {
+     "sourceId": "bradley-paleoclimatology-3e",
+     "note": "Geochemical records of coupled cycles through time."
+    }
+   ],
+   "datedFacts": [
+    {
+     "fact": "Human carbon emissions near 10 GtC/yr, roughly two orders of magnitude above geologic outgassing near 0.1 GtC/yr",
+     "asOf": "2021 (IPCC AR6 WG1)",
+     "sourceId": "ipcc-ar6"
+    },
+    {
+     "fact": "Weathering-feedback adjustment timescale of roughly 10^5–10^6 years",
+     "asOf": "2012 (Langmuir & Broecker, rev. ed.)",
+     "sourceId": "langmuir-broecker-habitable"
+    }
+   ],
+   "coverage": [
+    {
+     "claimId": "C01",
+     "cardIds": [
+      "k1"
+     ],
+     "quizIds": [
+      "q1"
+     ]
+    },
+    {
+     "claimId": "C02",
+     "cardIds": [
+      "k2"
+     ],
+     "quizIds": [
+      "q8"
+     ]
+    },
+    {
+     "claimId": "C03",
+     "cardIds": [
+      "k3"
+     ],
+     "quizIds": [
+      "q2"
+     ]
+    },
+    {
+     "claimId": "C04",
+     "cardIds": [
+      "k4"
+     ],
+     "quizIds": [
+      "q3"
+     ]
+    },
+    {
+     "claimId": "C05",
+     "cardIds": [
+      "k5"
+     ],
+     "quizIds": [
+      "q3"
+     ]
+    },
+    {
+     "claimId": "C06",
+     "cardIds": [
+      "k6"
+     ],
+     "quizIds": [
+      "q4"
+     ]
+    },
+    {
+     "claimId": "C07",
+     "cardIds": [
+      "k7"
+     ],
+     "quizIds": [
+      "q4"
+     ]
+    },
+    {
+     "claimId": "C08",
+     "cardIds": [
+      "k8"
+     ],
+     "quizIds": [
+      "q5"
+     ]
+    },
+    {
+     "claimId": "C09",
+     "cardIds": [
+      "k9"
+     ],
+     "quizIds": []
+    },
+    {
+     "claimId": "C10",
+     "cardIds": [
+      "k10"
+     ],
+     "quizIds": [
+      "q7"
+     ]
+    },
+    {
+     "claimId": "C11",
+     "cardIds": [],
+     "quizIds": [
+      "q6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "E89",
+   "slug": "earth-resources-ore-fossil-fuel-geothermal",
+   "title": "Earth resources: ore, fossil-fuel, geothermal geology",
+   "half": "earth",
+   "sectionId": "earth-j",
+   "sectionTitle": "Geochemistry, resources, planetary interface, capstone",
+   "prereqs": [
+    "E14",
+    "E16",
+    "E27"
+   ],
+   "accelerated": false,
+   "hours": 3,
+   "question": "What geologic processes concentrate metals, hydrocarbons, and heat into deposits worth extracting, and how are their sizes estimated?",
+   "summary": "Ore deposits, oil and gas accumulations, coal seams, and geothermal fields are all products of concentration: fluids, heat, burial, and structure focusing dispersed material. Grade, tonnage, reserves, and resources are distinct quantities, and every estimate carries geologic uncertainty that drilling progressively reduces.",
+   "entry": {
+    "invitation": "Average crust contains a few parts per million of copper — useless. A porphyry deposit contains a billion tonnes at half a percent — a mine. This unit explains the concentrating machinery between those numbers.",
+    "whyItMatters": "Resource geology connects plate tectonics, sedimentation, and fluid flow to the material basis of industry and energy. It also teaches estimation discipline: the difference between a resource and a reserve is economic and legal, not just geologic, and confusing them misleads everyone.",
+    "shortAnswer": "Metals concentrate when hot fluids leach them from large rock volumes and precipitate them in small ones, as in porphyry copper systems above subduction zones, volcanogenic massive sulfides on the seafloor, and sediment-hosted lead-zinc deposits. Other deposits form by magmatic segregation, residual weathering, placer sorting, or chemical precipitation from seawater, as in banded iron formations. Oil and gas form when buried organic matter is heated into the oil and gas windows, migrates buoyantly through permeable rock, and is trapped beneath a seal in a structural or stratigraphic trap; coal forms from peat buried and progressively coalified. Geothermal resources tap heat conducted from depth or carried by magmatic systems, produced as steam or hot water. Deposit size is stated as grade and tonnage; reserves are the part demonstrably extractable under current conditions, resources the broader geologic inventory. Decline curves, material balance, and drilling density quantify uncertainty, which is largest exactly where decisions matter most — before production begins.",
+    "canSay": [
+     "Ore formation is a concentration process requiring source, transport fluid, trap, and precipitation trigger.",
+     "Reserves are an economic subset of resources, not a synonym for total geologic inventory.",
+     "Hydrocarbon accumulation requires source rock, maturation, migration, reservoir, seal, and trap timing.",
+     "Geothermal quality depends on temperature, permeability, and fluid recharge, not heat alone."
+    ],
+    "shouldNotClaim": [
+     "That a reported resource tonnage is guaranteed extractable or profitable.",
+     "That industry resource estimates are neutral science without commercial interest; provenance must be stated.",
+     "That finding a deposit type in one tectonic setting guarantees it in another."
+    ],
+    "whereThisLands": "Deposits are where Earth processes focused value; estimating them honestly means separating geologic inventory from economic reserve and stating uncertainty at every step."
+   },
+   "claims": [
+    {
+     "id": "C01",
+     "claim": "Ore deposits form by concentration processes combining a metal source, transport medium, depositional trap, and precipitation trigger."
+    },
+    {
+     "id": "C02",
+     "claim": "Porphyry copper systems form from magmatic-hydrothermal fluids above subduction zones and supply most of the world's copper."
+    },
+    {
+     "id": "C03",
+     "claim": "Volcanogenic massive sulfide and sediment-hosted deposits precipitate metals where hydrothermal fluids meet cold seawater or reactive sediments."
+    },
+    {
+     "id": "C04",
+     "claim": "Banded iron formations record chemical precipitation from ancient oceans and dominate global iron resources."
+    },
+    {
+     "id": "C05",
+     "claim": "Grade and tonnage describe a deposit; reserves are the economically extractable subset of the broader resource inventory."
+    },
+    {
+     "id": "C06",
+     "claim": "Oil and gas generation requires organic-rich source rock heated through the oil window, roughly 60–150 °C, over geologic time."
+    },
+    {
+     "id": "C07",
+     "claim": "Hydrocarbon traps require reservoir rock, impermeable seal, and trap formation before or during migration."
+    },
+    {
+     "id": "C08",
+     "claim": "Coal rank increases with burial temperature and time, from peat through lignite and bituminous coal to anthracite."
+    },
+    {
+     "id": "C09",
+     "claim": "Unconventional shale resources hold hydrocarbons in the source rock itself and require hydraulic fracturing to produce."
+    },
+    {
+     "id": "C10",
+     "claim": "Geothermal resources combine heat, permeability, and fluid; high-enthalpy fields are tied to magmatic or rift settings."
+    },
+    {
+     "id": "C11",
+     "claim": "Production decline curves and material balance estimate recoverable volumes, with uncertainty shrinking as drilling and production data accumulate."
+    }
+   ],
+   "sections": [
+    {
+     "id": "mechanism",
+     "title": "How metals concentrate",
+     "bullets": [
+      {
+       "text": "Every hydrothermal ore system needs four ingredients: a metal source leached from magma or rock, a hot fluid to carry metals as chloride or sulfide complexes, a pathway of fractures or permeable beds, and a trigger — cooling, mixing, boiling, or reaction with wall rock — that precipitates sulfides or oxides. Missing any ingredient, the same fluids leave only alteration, not ore.",
+       "claimIds": [
+        "C01"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "robb-ore-2e",
+         "locator": "chapters on ore-forming processes and fluid flow"
+        }
+       ]
+      },
+      {
+       "text": "Porphyry copper deposits form when water-rich magma intrudes shallow crust above a subduction zone and exsolves metal-bearing fluid, veining and altering cubic kilometres of rock at grades near 0.3 to 1 percent copper, often with molybdenum and gold. Their huge tonnage at low grade, mined by open pit, supplies the majority of world copper production.",
+       "claimIds": [
+        "C02"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "robb-ore-2e",
+         "locator": "chapters on porphyry and magmatic-hydrothermal systems"
+        }
+       ]
+      },
+      {
+       "text": "At mid-ocean ridges and volcanic arcs, seawater circulated through hot crust returns as black-smoker fluid and precipitates copper, zinc, and lead sulfides on mixing with cold seawater, building volcanogenic massive sulfide mounds. In sedimentary basins, basinal brines precipitated lead-zinc ores where they met reduced sulfur, forming the large sediment-hosted deposits of several continents.",
+       "claimIds": [
+        "C03"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "robb-ore-2e",
+         "locator": "chapters on seafloor and sediment-hosted mineralisation"
+        }
+       ]
+      },
+      {
+       "text": "Banded iron formations, deposited mainly between about 2.5 and 1.8 billion years ago, precipitated iron oxides and silica from oceans that carried dissolved ferrous iron before and during oxygenation. Later enrichment upgraded some to ores above sixty percent iron. They remain the dominant iron resource and a direct product of early ocean chemistry.",
+       "claimIds": [
+        "C04"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "marshak-earth-7e",
+         "locator": "chapters on Earth history and resources"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "evidence",
+     "title": "Fossil fuels: generation, migration, trapping",
+     "bullets": [
+      {
+       "text": "Oil and gas begin as kerogen in organic-rich mudrocks. Burial heating cracks kerogen to oil mainly between about 60 and 150 °C — the oil window — and to gas at higher temperatures, with time substituting partly for temperature. Source rocks that never heated enough stay immature; those heated too far are spent, so basin thermal history controls prospectivity.",
+       "claimIds": [
+        "C06"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "earle-physical-geology-2e",
+         "locator": "chapters on fossil fuels and sedimentary basins"
+        }
+       ]
+      },
+      {
+       "text": "Generated hydrocarbons are less dense than formation water and migrate buoyantly through permeable carrier beds until stopped by an impermeable seal — shale, salt, or tight carbonate — in a structural trap such as an anticline or fault block, or a stratigraphic trap such as a pinch-out reef. Trap must exist before migration finishes, or the charge disperses.",
+       "claimIds": [
+        "C07"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "marshak-earth-7e",
+         "locator": "chapters on sedimentary basins and energy resources"
+        }
+       ]
+      },
+      {
+       "text": "Coal forms where peat accumulates faster than it decays in waterlogged lowlands, then burial drives off water and volatiles, raising carbon content from peat through lignite and bituminous coal to anthracite. Rank records maximum temperature experienced, so coal measures also serve as paleothermometers for basin burial history.",
+       "claimIds": [
+        "C08"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "earle-physical-geology-2e",
+         "locator": "chapters on coal and energy resources"
+        }
+       ]
+      },
+      {
+       "text": "Shale oil and gas remain in or near the source rock, held in nanopores and adsorbed on kerogen, with permeability so low that horizontal drilling and hydraulic fracturing are needed to produce them. The resource in place can be enormous while the recoverable fraction stays modest and well-dependent — a distinction estimates must keep explicit.",
+       "claimIds": [
+        "C09"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "usgs",
+         "locator": "energy resource assessments, unconventional oil and gas"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "quantitative",
+     "title": "Geothermal systems and estimation discipline",
+     "bullets": [
+      {
+       "text": "Geothermal resources require heat, permeability, and fluid recharge together. High-enthalpy fields above about 180 °C, tied to magmatic arcs and rifts, drive steam turbines; moderate-temperature resources serve binary plants and direct heating. A hot but impermeable rock mass is a heat resource only if fractures can be created and sustained, the premise of enhanced geothermal systems.",
+       "claimIds": [
+        "C10"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "usgs",
+         "locator": "geothermal resource assessments"
+        }
+       ]
+      },
+      {
+       "text": "Grade-tonnage reporting states average grade above a cutoff and the tonnage above it; raising the cutoff raises grade and lowers tonnage along a predictable curve. Reserves are that part of the resource demonstrated extractable under current prices, technology, and permits; resources include inferred and uneconomic material. The two numbers answer different questions and are not interchangeable.",
+       "claimIds": [
+        "C05"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "robb-ore-2e",
+         "locator": "chapters on mineral economics and reserve definition"
+        }
+       ]
+      },
+      {
+       "text": "Production from a well or field typically declines as pressure falls and water or gas breakthrough rises; Arps decline curves fit rate against time to estimate ultimate recovery. Early fits are notoriously optimistic when decline exponent is unconstrained, so assessed recoverable volumes widen or narrow with production history and drilling density.",
+       "claimIds": [
+        "C11"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "usgs",
+         "locator": "oil and gas resource assessment methodology"
+        }
+       ]
+      },
+      {
+       "text": "Exploration integrates geologic mapping, geochemistry, gravity, magnetics, seismic imaging, and drilling, each stage reducing uncertainty at rising cost. Because industry funds most resource data, provenance and commercial interest must be stated when estimates are cited, and public assessments by agencies such as the USGS provide the checkable baseline.",
+       "claimIds": [
+        "C05",
+        "C11"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "usgs",
+         "locator": "National Geologic Map Database and resource assessments"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "limits",
+     "title": "Limits, byproducts, and boundaries",
+     "bullets": [
+      {
+       "text": "Most metals arrive as byproducts or co-products — cobalt from nickel and copper ores, indium from zinc, rare earths from iron or phosphate — so supply responds to host-metal economics, not only to the element's own price. Critical-mineral analysis that ignores deposit geology overstates how fast supply can respond.",
+       "claimIds": [
+        "C01",
+        "C05"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "robb-ore-2e",
+         "locator": "chapters on ore deposit types and byproducts"
+        }
+       ]
+      },
+      {
+       "text": "Extraction leaves waste rock, tailings, and acid drainage where sulfides oxidise, and geothermal and hydrocarbon production can induce seismicity through fluid injection or withdrawal. These are physical consequences of the same fluid-rock systems that formed the deposits, and they belong in any complete resource account even though management choices sit elsewhere.",
+       "claimIds": [
+        "C01",
+        "C10"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "robb-ore-2e",
+         "locator": "chapters on ore deposits, waste, and tailings"
+        },
+        {
+         "sourceId": "usgs",
+         "locator": "earthquake and induced-seismicity resources"
+        }
+       ]
+      },
+      {
+       "text": "Depletion is grade decline more than absolute exhaustion for most metals: crustal abundance is vast, but energy and waste per unit metal rise as grade falls. For fossil fuels, the binding constraint assessed in climate science is cumulative emissions, not geologic scarcity of carbon in the ground.",
+       "claimIds": [
+        "C05"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "robb-ore-2e",
+         "locator": "chapters on mineral economics and grade decline"
+        },
+        {
+         "sourceId": "ipcc-ar6",
+         "locator": "AR6 WG1 ch. 5, fossil carbon reservoirs"
+        }
+       ]
+      },
+      {
+       "text": "This unit treats resource geology: how deposits form and how volumes are estimated. Market forecasting, energy-policy choice, and environmental regulation belong to economics and environment treatments. Keeping the geologic estimate separate from the policy argument is what makes the estimate usable by all sides.",
+       "claimIds": [
+        "C05",
+        "C11"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "robb-ore-2e",
+         "locator": "chapters on resources and society"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "diagrams": [
+    {
+     "id": "d1",
+     "title": "Porphyry copper system cross-section",
+     "kind": "cross-section",
+     "spec": "Cross-section 0-6 km wide, 0-4 km deep, north arrow and scale bar. Central porphyry intrusion stock, surrounding potassic alteration core with 0.5% Cu grade shell, phyllic halo, propylitic outer zone, stockwork veining density decreasing outward, volcanic edifice above, water table and supergene enrichment blanket near surface. Annotate fluid exsolution from magma and precipitation on cooling.",
+     "caption": "A shallow intrusion exsolves metal-bearing fluid that veins and alters a large rock volume, creating low-grade, high-tonnage copper ore.",
+     "alt": "Schematic cross-section figure — Porphyry copper system cross-section: A shallow intrusion exsolves metal-bearing fluid that veins and alters a large rock volume, creating low-grade, high-tonnage copper ore.",
+     "labels": {
+      "parts": [
+       "Porphyry intrusion stock",
+       "Potassic core with copper grade shell",
+       "Phyllic halo and propylitic zone",
+       "Supergene enrichment blanket near surface"
+      ]
+     }
+    },
+    {
+     "id": "d2",
+     "title": "Grade-tonnage and reserve-resource relation",
+     "kind": "plot",
+     "spec": "Dual plot: left, tonnage (Mt, log scale declared) versus cutoff grade (% Cu, 0.1-1.0) computed from a lognormal grade distribution with median 0.35% and total 2000 Mt; right, nested boxes showing resource inventory containing indicated and measured subsets and the smaller reserve subset after economic filters. Annotate that raising cutoff raises grade and lowers tonnage.",
+     "caption": "Higher cutoff grades mean higher average grade but lower tonnage, and reserves are the economically filtered subset of resources.",
+     "alt": "Schematic plot figure — Grade-tonnage and reserve-resource relation: Higher cutoff grades mean higher average grade but lower tonnage, and reserves are the economically filtered subset of resources.",
+     "labels": {
+      "x": "Cutoff grade (% Cu)",
+      "y": "Tonnage (Mt, log scale)",
+      "series": "Grade–tonnage trade-off; reserves as the economic subset of resources"
+     }
+    }
+   ],
+   "code": {
+    "language": "python",
+    "title": "Decline-curve recoverable volume estimate",
+    "code": "import math\n# Arps hyperbolic decline: q(t) = qi / (1 + b*Di*t)^(1/b)\nqi, Di, b = 1000.0, 0.08, 0.8   # barrels/day, per month, exponent\ndef rate(t): return qi / (1 + b*Di*t) ** (1/b)\nfor t in (0, 6, 12, 24, 60):\n    print(f'month {t:3d}: {rate(t):7.1f} bbl/day')\n# Cumulative production to economic limit 50 bbl/day, numeric integral\ndt, t, cum = 0.01, 0.0, 0.0\nwhile rate(t) > 50:\n    cum += rate(t) * 30.44 * dt\n    t += dt\nprint(f'Economic life {t:.0f} months, recoverable {cum/1e6:.2f} MMbbl')\n# Sensitivity to decline exponent\nfor bb in (0.5, 0.8, 1.2):\n    b = bb; t, cum = 0.0, 0.0\n    while rate(t) > 50:\n        cum += rate(t) * 30.44 * dt; t += dt\n    print(f'  b={bb}: life {t:.0f} months, {cum/1e6:.2f} MMbbl')",
+    "explanation": "Integrating the Arps decline curve to the 50 bbl/day economic limit gives a 156-month life and 0.86 MMbbl recoverable at b = 0.8. The exponent dominates the estimate: b = 0.5 gives 87 months and 0.59 MMbbl, while b = 1.2 gives 369 months and 1.56 MMbbl, which is why early estimates with unconstrained b are unreliable."
+   },
+   "practice": {
+    "title": "Reserve estimate from given deposit data",
+    "prompt": "Given data: an orebody contains 400 Mt at average grade 0.60% Cu above a 0.30% cutoff. Metallurgical recovery is 85%. Of the total resource, 60% is classified measured plus indicated, and economic filters (price, permits, costs) pass 75% of that classified portion as reserves. (a) Compute contained copper metal in Mt. (b) Compute recoverable copper if all resource were mined. (c) Compute reserve tonnage in Mt and its contained copper assuming the same grade. (d) State why reserve metal is far less than contained metal.",
+    "checker": {
+     "type": "numeric",
+     "expected": 180,
+     "tolerance": 2,
+     "unit": "Mt reserve tonnage"
+    },
+    "rubric": [
+     "Contained metal computed as 400 × 0.006 = 2.4 Mt Cu",
+     "Recoverable metal computed as 2.4 × 0.85 = 2.04 Mt Cu",
+     "Reserve tonnage computed as 400 × 0.60 × 0.75 = 180 Mt, containing 1.08 Mt Cu",
+     "Explanation separates geologic confidence and economic filters from total inventory"
+    ],
+    "solution": "(a) 400 Mt × 0.0060 = 2.4 Mt Cu. (b) 2.4 × 0.85 = 2.04 Mt recoverable if everything were mined. (c) Reserve tonnage = 400 × 0.60 × 0.75 = 180 Mt, containing 180 × 0.006 = 1.08 Mt Cu. (d) Reserves exclude inferred material lacking geologic confidence and material failing economic or permitting filters, so reserve metal is a subset of contained metal by design, not by geologic absence."
+   },
+   "cards": [
+    {
+     "id": "k1",
+     "front": "Four ingredients of a hydrothermal ore system?",
+     "back": "Metal source, hot transport fluid, permeable pathway, and a precipitation trigger such as cooling, mixing, boiling, or wall-rock reaction.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "robb-ore-2e",
+       "locator": "ore-forming processes"
+      }
+     ]
+    },
+    {
+     "id": "k2",
+     "front": "Where do porphyry copper deposits form and at what grade?",
+     "back": "Above subduction zones where shallow water-rich intrusions exsolve metal fluids; typically 0.3–1% Cu over huge tonnages.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "robb-ore-2e",
+       "locator": "porphyry systems"
+      }
+     ]
+    },
+    {
+     "id": "k3",
+     "front": "How do black-smoker sulfide deposits precipitate?",
+     "back": "Hot metal-bearing fluid mixes with cold seawater at vents, dropping sulfide solubility and building massive sulfide mounds.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "robb-ore-2e",
+       "locator": "seafloor mineralisation"
+      }
+     ]
+    },
+    {
+     "id": "k4",
+     "front": "When did banded iron formations mainly deposit, and why?",
+     "back": "About 2.5–1.8 billion years ago, as dissolved iron in oceans precipitated during progressive oxygenation.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "Earth history"
+      }
+     ]
+    },
+    {
+     "id": "k5",
+     "front": "Reserves versus resources: the distinction?",
+     "back": "Resources are the geologic inventory; reserves are the subset demonstrated extractable under current price, technology, and permits.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "robb-ore-2e",
+       "locator": "reserve definition"
+      }
+     ]
+    },
+    {
+     "id": "k6",
+     "front": "What temperature range defines the oil window?",
+     "back": "Roughly 60–150 °C, where kerogen cracks to oil; hotter conditions generate gas, cooler conditions leave source rock immature.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "fossil fuels"
+      }
+     ]
+    },
+    {
+     "id": "k7",
+     "front": "Four requirements for a hydrocarbon accumulation?",
+     "back": "Organic-rich source rock, maturation heating, migration pathway, and a reservoir-seal trap formed before migration ends.",
+     "claimIds": [
+      "C06",
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "energy resources"
+      }
+     ]
+    },
+    {
+     "id": "k8",
+     "front": "What does coal rank record?",
+     "back": "Maximum burial temperature and time, progressing peat to lignite, bituminous coal, and anthracite with rising carbon content.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "coal"
+      }
+     ]
+    },
+    {
+     "id": "k9",
+     "front": "Why does shale production need fracturing?",
+     "back": "Hydrocarbons sit in nanopores of the source rock itself with extremely low permeability, so horizontal wells and fractures create flow paths.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "usgs",
+       "locator": "unconventional assessments"
+      }
+     ]
+    },
+    {
+     "id": "k10",
+     "front": "Three requirements for a geothermal resource?",
+     "back": "Heat, permeability, and fluid recharge together; hot impermeable rock alone is not yet a producible resource.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "usgs",
+       "locator": "geothermal assessments"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q1",
+     "question": "Porphyry copper deposits are characteristically:",
+     "options": [
+      "Small, very high grade, in ancient shields",
+      "Huge tonnage, low grade, above subduction zones",
+      "Formed only on the deep ocean floor today",
+      "Precipitated from evaporating desert lakes"
+     ],
+     "answerIndex": 1,
+     "explanation": "Magmatic-hydrothermal systems above subduction zones make bulk low-grade ore.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "robb-ore-2e",
+       "locator": "porphyry"
+      }
+     ]
+    },
+    {
+     "id": "q2",
+     "question": "A reserve, as distinct from a resource, is material that is:",
+     "options": [
+      "Geologically present regardless of economics",
+      "Inferred from geophysics without drilling",
+      "Extractable under current economic conditions",
+      "Deeper than current mining technology reaches"
+     ],
+     "answerIndex": 2,
+     "explanation": "Reserves pass economic, technological, and permitting filters.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "robb-ore-2e",
+       "locator": "reserves"
+      }
+     ]
+    },
+    {
+     "id": "q3",
+     "question": "The oil window corresponds approximately to temperatures of:",
+     "options": [
+      "60–150 °C during deeper burial stages",
+      "0–30 °C during shallow burial stages",
+      "300–450 °C during metamorphic stages",
+      "600–900 °C during magmatic stages"
+     ],
+     "answerIndex": 0,
+     "explanation": "Kerogen cracks to oil mainly in that range.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "fossil fuels"
+      }
+     ]
+    },
+    {
+     "id": "q4",
+     "question": "A hydrocarbon trap fails if which element is missing?",
+     "options": [
+      "A nearby volcanic arc supplying heat flow",
+      "Ocean water covering the basin surface",
+      "Metamorphic basement beneath the basin",
+      "An impermeable seal above the reservoir"
+     ],
+     "answerIndex": 3,
+     "explanation": "Without a seal, buoyant hydrocarbons escape.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "basins"
+      }
+     ]
+    },
+    {
+     "id": "q5",
+     "question": "Banded iron formations are primarily a product of:",
+     "options": [
+      "Magmatic segregation in layered intrusions",
+      "Placer sorting in high-energy rivers",
+      "Chemical precipitation from ancient oceans",
+      "Residual weathering of tropical soils"
+     ],
+     "answerIndex": 2,
+     "explanation": "Dissolved ocean iron precipitated during oxygenation.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "marshak-earth-7e",
+       "locator": "history"
+      }
+     ]
+    },
+    {
+     "id": "q6",
+     "question": "Coal rank increases mainly with:",
+     "options": [
+      "Burial temperature sustained over time",
+      "Exposure to sunlight at the surface",
+      "Distance transported by rivers to sea",
+      "Salt content of the depositional water"
+     ],
+     "answerIndex": 0,
+     "explanation": "Heat and time drive coalification.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "earle-physical-geology-2e",
+       "locator": "coal"
+      }
+     ]
+    },
+    {
+     "id": "q7",
+     "question": "A high-enthalpy geothermal field requires, besides heat:",
+     "options": [
+      "A thick coal seam above the reservoir",
+      "Complete absence of any groundwater",
+      "Temperatures below one hundred degrees",
+      "Permeability and fluid recharge together"
+     ],
+     "answerIndex": 3,
+     "explanation": "Heat alone without flow paths is not producible.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "usgs",
+       "locator": "geothermal"
+      }
+     ]
+    },
+    {
+     "id": "q8",
+     "question": "Early decline-curve recovery estimates are uncertain mainly because:",
+     "options": [
+      "Production rates cannot be measured at all",
+      "The decline exponent is poorly constrained",
+      "Oil density changes during production",
+      "Wells always produce at constant rate"
+     ],
+     "answerIndex": 1,
+     "explanation": "Exponent choice strongly changes ultimate recovery.",
+     "claimIds": [
+      "C11"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "usgs",
+       "locator": "assessment methodology"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "sourceId": "robb-ore-2e",
+     "note": "Ore-forming processes, deposit types, and reserve concepts."
+    },
+    {
+     "sourceId": "earle-physical-geology-2e",
+     "note": "Open textbook treatment of fossil fuels, coal, and basins."
+    },
+    {
+     "sourceId": "marshak-earth-7e",
+     "note": "Basins, traps, banded iron formations, and energy context."
+    },
+    {
+     "sourceId": "usgs",
+     "note": "Public resource assessments and estimation methodology baseline."
+    },
+    {
+     "sourceId": "ipcc-ar6",
+     "note": "Fossil carbon reservoir context for depletion discussion."
+    }
+   ],
+   "datedFacts": [
+    {
+     "fact": "Porphyry systems supply the majority of world copper production, at typical grades near 0.3-1% Cu",
+     "asOf": "2020 (Robb, 2nd ed.)",
+     "sourceId": "robb-ore-2e"
+    },
+    {
+     "fact": "Banded iron formations were deposited mainly about 2.5-1.8 billion years ago and remain the dominant iron resource",
+     "asOf": "2022 (Marshak, 7th ed.)",
+     "sourceId": "marshak-earth-7e"
+    }
+   ],
+   "coverage": [
+    {
+     "claimId": "C01",
+     "cardIds": [
+      "k1"
+     ],
+     "quizIds": []
+    },
+    {
+     "claimId": "C02",
+     "cardIds": [
+      "k2"
+     ],
+     "quizIds": [
+      "q1"
+     ]
+    },
+    {
+     "claimId": "C03",
+     "cardIds": [
+      "k3"
+     ],
+     "quizIds": []
+    },
+    {
+     "claimId": "C04",
+     "cardIds": [
+      "k4"
+     ],
+     "quizIds": [
+      "q5"
+     ]
+    },
+    {
+     "claimId": "C05",
+     "cardIds": [
+      "k5"
+     ],
+     "quizIds": [
+      "q2"
+     ]
+    },
+    {
+     "claimId": "C06",
+     "cardIds": [
+      "k6",
+      "k7"
+     ],
+     "quizIds": [
+      "q3"
+     ]
+    },
+    {
+     "claimId": "C07",
+     "cardIds": [
+      "k7"
+     ],
+     "quizIds": [
+      "q4"
+     ]
+    },
+    {
+     "claimId": "C08",
+     "cardIds": [
+      "k8"
+     ],
+     "quizIds": [
+      "q6"
+     ]
+    },
+    {
+     "claimId": "C09",
+     "cardIds": [
+      "k9"
+     ],
+     "quizIds": []
+    },
+    {
+     "claimId": "C10",
+     "cardIds": [
+      "k10"
+     ],
+     "quizIds": [
+      "q7"
+     ]
+    },
+    {
+     "claimId": "C11",
+     "cardIds": [],
+     "quizIds": [
+      "q8"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "E90",
+   "slug": "planetary-geology-earth-among-terrestrial-planets",
+   "title": "Planetary geology interface: Earth among terrestrial planets",
+   "half": "earth",
+   "sectionId": "earth-j",
+   "sectionTitle": "Geochemistry, resources, planetary interface, capstone",
+   "prereqs": [
+    "E06",
+    "E22",
+    "E69"
+   ],
+   "accelerated": false,
+   "hours": 3,
+   "question": "Which of Earth's geologic mechanisms operate on other terrestrial planets, and which are unique to Earth?",
+   "summary": "Reading outward from Earth, the same physics — melting, volcanism, impact cratering, weathering, tectonics — produces different planets depending on size, water, atmosphere, and internal heat. Earth is the only known world with plate tectonics and sustained surface liquid water; comparison explains why.",
+   "entry": {
+    "invitation": "Venus, Mars, Mercury, and the Moon are made of similar rock to Earth, yet none has plate tectonics, oceans, or a breathable atmosphere. Comparing them shows which of Earth's features are inevitable and which are contingent.",
+    "whyItMatters": "Comparative planetary geology tests Earth science itself: mechanisms inferred here must predict what spacecraft find elsewhere, and failures — Venus's young surface, Mars's ancient rivers — revise the theory. It also frames, without settling, the question of how special Earth's conditions are.",
+    "shortAnswer": "All terrestrial planets differentiated into core, mantle, and crust, and all were resurfaced by volcanism and impacts. Size controls cooling: small bodies like the Moon and Mercury lost internal heat quickly, their volcanism waned billions of years ago, and their surfaces preserve ancient craters. Mars, intermediate in size, built enormous shield volcanoes, carved channels by flowing water early in its history, then dried and froze as its atmosphere thinned. Venus, nearly Earth's size, kept its heat but lost its water; without water to weaken rock and lubricate subduction, it appears to operate in a stagnant-lid regime, resurfacing through widespread volcanism rather than plate recycling. Earth alone combines large size, surface water, and plate tectonics, which together recycle crust, regulate climate through weathering, and sustain a magnetic dynamo and long-lived atmosphere. Impact cratering, calibrated by lunar samples, dates surfaces across the inner solar system. The comparison is interpretation of remote data, so conclusions carry wider uncertainty than Earth geology and are revised by each mission.",
+    "canSay": [
+     "Planetary size strongly controls cooling rate, volcanic lifetime, and tectonic style.",
+     "Venus likely operates in a stagnant-lid regime rather than Earth-style plate tectonics.",
+     "Mars had surface liquid water early, recorded by channels, deltas, and hydrated minerals.",
+     "Crater counting, calibrated at the Moon, dates planetary surfaces remotely."
+    ],
+    "shouldNotClaim": [
+     "That Earth-like size guarantees plate tectonics, oceans, or habitability.",
+     "That crater-count ages are exact dates rather than model-dependent estimates.",
+     "That absence of detected life or water today proves absence in the past."
+    ],
+    "whereThisLands": "Earth's mechanisms generalise, but Earth's combination — size, water, tectonics, dynamo — does not appear elsewhere in the solar system. Formation, exoplanets, and habitability in general belong to the astronomy half; this unit reads the terrestrial planets through Earth's geology."
+   },
+   "claims": [
+    {
+     "id": "C01",
+     "claim": "All terrestrial planets differentiated into metallic cores, silicate mantles, and crusts, with core size fraction varying by body."
+    },
+    {
+     "id": "C02",
+     "claim": "Planetary size controls heat retention: smaller bodies cool faster, ending volcanism and tectonism earlier."
+    },
+    {
+     "id": "C03",
+     "claim": "Earth is the only known planet with active plate tectonics; other terrestrial bodies show stagnant-lid or episodic regimes."
+    },
+    {
+     "id": "C04",
+     "claim": "Venus's surface is mostly geologically young volcanic plains and coronae with few impact craters, though deformed tessera highlands may preserve older crust."
+    },
+    {
+     "id": "C05",
+     "claim": "Water weakens rock and enables subduction on Earth; Venus's dryness is a leading explanation for its lack of plate tectonics."
+    },
+    {
+     "id": "C06",
+     "claim": "Mars records early surface liquid water in valley networks, deltas, and hydrated minerals, followed by drying and freezing."
+    },
+    {
+     "id": "C07",
+     "claim": "Mars's Tharsis volcanoes grew enormous because a stationary crust let eruptions accumulate over mantle plumes."
+    },
+    {
+     "id": "C08",
+     "claim": "Mercury's contraction scarps record global shrinkage as its large core cooled, and its surface preserves ancient cratered terrain."
+    },
+    {
+     "id": "C09",
+     "claim": "The Moon's maria are basalt floods filling impact basins; lunar samples calibrate crater-count chronology for other bodies."
+    },
+    {
+     "id": "C10",
+     "claim": "Magnetic dynamos require convecting liquid cores; Earth and Mercury retain fields, Mars and the Moon record ancient ones."
+    },
+    {
+     "id": "C11",
+     "claim": "Atmospheric retention depends on gravity, temperature, and loss processes; Mars lost much of its early atmosphere to space."
+    }
+   ],
+   "sections": [
+    {
+     "id": "mechanism",
+     "title": "Shared physics, divergent outcomes",
+     "bullets": [
+      {
+       "text": "Accretion and differentiation gave every terrestrial planet a metallic core, silicate mantle, and crust, but proportions differ: Mercury is mostly core by radius, the Moon has a tiny core, and Earth and Venus sit between. Core fraction, set during formation, still shapes each planet's density, magnetic field, and thermal evolution today.",
+       "claimIds": [
+        "C01"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "depater-lissauer-2e",
+         "locator": "chapters on terrestrial planet interiors"
+        }
+       ]
+      },
+      {
+       "text": "Heat loss scales with surface area while heat content scales with volume, so small bodies cool fast. The Moon's volcanism largely ended about three billion years ago and Mercury's earlier still, freezing in ancient cratered surfaces. Earth and Venus, several times the Moon's radius and far more massive, retain enough internal heat for ongoing volcanism and tectonism.",
+       "claimIds": [
+        "C02"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "depater-lissauer-2e",
+         "locator": "chapters on planetary thermal evolution"
+        }
+       ]
+      },
+      {
+       "text": "Plate tectonics requires a lithosphere that can break into plates and sink. Water lowers rock strength and melting temperature and lubricates faults, helping Earth's slabs subduct. Venus, hot and dry at the surface, has strong, buoyant crust that resists subduction, favouring a stagnant lid punctuated by volcanic resurfacing — the leading, still debated, interpretation of its geology.",
+       "claimIds": [
+        "C03",
+        "C05"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "langmuir-broecker-habitable",
+         "locator": "chapters on comparative planetology"
+        }
+       ]
+      },
+      {
+       "text": "Impact cratering operates everywhere and its rate declined after early solar system bombardment. Crater density therefore dates surfaces: heavily cratered terrain is old, smooth plains are young. Lunar samples with radiometric ages calibrate the clock, but transferring it to Mars or Venus requires modelling impactor populations, so ages carry factor-level uncertainty.",
+       "claimIds": [
+        "C09"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "depater-lissauer-2e",
+         "locator": "chapters on impact cratering and surface ages"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "evidence",
+     "title": "Venus and Mars: the near-Earth experiments",
+     "bullets": [
+      {
+       "text": "Radar mapping shows Venus covered mostly by volcanic plains, shield volcanoes, and coronae — circular tectonic-volcanic structures hundreds of kilometres across — with only about a thousand impact craters, randomly distributed and few degraded. That pattern implies most of the surface is a few hundred million years old and was resurfaced, whether catastrophically or steadily remains argued. The deformed tessera highlands are an exception that may preserve older crust, so 'no ancient terrain' overstates the case.",
+       "claimIds": [
+        "C04"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "depater-lissauer-2e",
+         "locator": "chapters on Venus geology"
+        }
+       ]
+      },
+      {
+       "text": "Venus's atmosphere, about ninety-two bar of carbon dioxide with surface temperature near 464 °C, records runaway greenhouse evolution and water loss: its deuterium enrichment shows hydrogen escaped to space. Whether Venus ever had oceans, and for how long, is an open question that shapes how Earth-like starting conditions are judged.",
+       "claimIds": [
+        "C05",
+        "C11"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "langmuir-broecker-habitable",
+         "locator": "chapters on Venus and climate evolution"
+        }
+       ]
+      },
+      {
+       "text": "Mars preserves valley networks, outflow channels, lake deltas, and hydrated clays and sulfates from its first billion years, when a thicker atmosphere permitted surface liquid water at least episodically. Later, atmospheric loss to space — measured today by orbiters — thinned the air, freezing water into polar caps and subsurface ice and ending sustained rivers.",
+       "claimIds": [
+        "C06",
+        "C11"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "depater-lissauer-2e",
+         "locator": "chapters on Mars geology and climate"
+        }
+       ]
+      },
+      {
+       "text": "Olympus Mons rises about twenty-two kilometres with a footprint of roughly 300,000 square kilometres, about the area of Italy and well below France, because Mars lacks plate motion: a stationary lithosphere let one plume-fed volcano erupt in place for billions of years. Earth's Hawaiian chain, by contrast, is smeared into a track by plate movement — the same plume process, different tectonic frame, different landform.",
+       "claimIds": [
+        "C07"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "depater-lissauer-2e",
+         "locator": "chapters on Mars geology and volcanism"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "quantitative",
+     "title": "Mercury, the Moon, and dynamos",
+     "bullets": [
+      {
+       "text": "Mercury's lobate scarps — thrust-fault cliffs hundreds of kilometres long — record global contraction as its oversized core cooled and partly froze, shrinking the planet's radius by several kilometres. Earth-style extension and subduction are absent; a single plate wrinkling under contraction is the tectonic style of a cooling one-plate world.",
+       "claimIds": [
+        "C08"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "depater-lissauer-2e",
+         "locator": "chapters on Mercury geology"
+        }
+       ]
+      },
+      {
+       "text": "Lunar maria are basalt floods, mostly erupted between about 3.9 and 3.1 billion years ago, filling giant impact basins on the near side. Their smooth, sparsely cratered surfaces, dated by returned samples, anchor the crater chronology applied to Mars and Mercury, while the far side's thick crust and scarce maria record hemispheric asymmetry.",
+       "claimIds": [
+        "C09"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "depater-lissauer-2e",
+         "locator": "chapters on the Moon"
+        }
+       ]
+      },
+      {
+       "text": "A planetary dynamo needs a convecting, electrically conducting liquid core. Earth and Mercury have active fields today; Mars's crustal magnetic stripes record an ancient dynamo that died early; whether losing that magnetic shielding materially hastened atmospheric escape, or whether gravity and solar-wind processes dominated regardless, remains debated. Venus, despite Earth-like size, has no intrinsic field, possibly because its core is not convecting vigorously without plate-driven cooling.",
+       "claimIds": [
+        "C10"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "depater-lissauer-2e",
+         "locator": "chapters on planetary magnetic fields"
+        }
+       ]
+      },
+      {
+       "text": "Atmospheric escape sorts planets by gravity and temperature: hydrogen escapes Earth slowly, Mars lost much of its early atmosphere to solar-wind stripping and photochemistry, and the Moon retains essentially none. Retention is a boundary condition for surface water and climate, coupling interior, atmosphere, and star in ways Earth-only geology would miss.",
+       "claimIds": [
+        "C11"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "langmuir-broecker-habitable",
+         "locator": "chapters on atmospheres and habitability"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "limits",
+     "title": "Interpretation limits and boundaries",
+     "bullets": [
+      {
+       "text": "Planetary geology is remote interpretation: radar, spectra, gravity, and images, with ground truth at a handful of landing sites. Rock types are inferred from spectra, ages from crater models, interiors from gravity and moments of inertia. Conclusions are therefore stated with wider uncertainty and revised by each mission; returned Mars samples would be especially decisive, but sample-return programme status changes over time and must be checked as of the date of reading rather than assumed.",
+       "claimIds": [
+        "C04",
+        "C09"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "depater-lissauer-2e",
+         "locator": "chapters on planetary exploration methods"
+        }
+       ]
+      },
+      {
+       "text": "Whether stagnant-lid planets can sustain long-term climate regulation without plate tectonics is unresolved: weathering feedbacks may operate differently, and Venus's history warns that Earth-size alone does not ensure Earth-like outcomes. These questions inform, but do not settle, assessments of exoplanet habitability owned by the astronomy half.",
+       "claimIds": [
+        "C03",
+        "C05"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "langmuir-broecker-habitable",
+         "locator": "chapters on habitable planet conditions"
+        }
+       ]
+      },
+      {
+       "text": "Early Earth itself is read through this comparative lens: a hotter, more volcanic planet with different atmosphere, closer in some respects to early Mars or Venus than to modern Earth. The comparison disciplines speculation about Earth's first billion years, where the rock record is fragmentary.",
+       "claimIds": [
+        "C02",
+        "C06"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "marshak-earth-7e",
+         "locator": "chapters on early Earth"
+        }
+       ]
+      },
+      {
+       "text": "This unit deliberately stops at comparative geology of the solar system's terrestrial bodies. Solar-system formation, giant planets, exoplanets, and habitability assessment belong to the astronomy half; the Earth mechanisms — melting, tectonics, weathering, cratering — are the contribution carried across the boundary.",
+       "claimIds": [
+        "C03"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "depater-lissauer-2e",
+         "locator": "chapters on terrestrial planets overview"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "diagrams": [
+    {
+     "id": "d1",
+     "title": "Terrestrial planet interior profiles",
+     "kind": "cross-section",
+     "spec": "Five side-by-side radial cross-sections to common scale, radii labelled: Mercury 2440 km with core ~2000 km, Venus 6052 km core ~3200 km, Earth 6371 km core 3480 km, Mars 3390 km core ~1650-1700 km (2023 InSight reanalyses, revised down from earlier ~1830 km estimates), Moon 1737 km core ~330 km. Colour core, mantle, crust (crust exaggerated, noted). Annotate core fraction and presence or absence of active dynamo and plate tectonics.",
+     "caption": "Core fraction and size vary widely among terrestrial planets, shaping cooling, dynamos, and tectonic style.",
+     "alt": "Schematic cross-section figure — Terrestrial planet interior profiles: Core fraction and size vary widely among terrestrial planets, shaping cooling, dynamos, and tectonic style.",
+     "labels": {
+      "parts": [
+       "Mercury: core most of the planet",
+       "Venus",
+       "Earth",
+       "Mars",
+       "Moon: small core"
+      ]
+     }
+    },
+    {
+     "id": "d2",
+     "title": "Surface age and resurfacing comparison",
+     "kind": "timeline",
+     "spec": "Timeline chart, x-axis time from 4.5 billion years ago to present, one row per body (Moon, Mercury, Mars, Venus, Earth). Bars show main volcanic resurfacing intervals and crater-retention age of typical terrain: Moon maria 3.9-3.1 Ga, Mercury plains ~3.8 Ga, Mars highlands >3.7 Ga with young Tharsis flows, Venus surface ~0.3-0.8 Ga, Earth oceanic crust <0.2 Ga with continental nuclei to 4.0 Ga. Log or broken axis declared if used; linear preferred.",
+     "caption": "Small bodies preserve ancient surfaces, Venus was resurfaced within the last billion years, and Earth's ocean floor is younger than 200 million years.",
+     "alt": "Schematic timeline figure — Surface age and resurfacing comparison: Small bodies preserve ancient surfaces, Venus was resurfaced within the last billion years, and Earth's ocean floor is younger than 200 million years.",
+     "labels": {
+      "x": "Time (billion years ago to present)",
+      "y": "Body: Moon, Mercury, Mars, Venus, Earth",
+      "series": "Resurfacing intervals and crater-retention ages of typical terrain"
+     }
+    }
+   ],
+   "code": null,
+   "codeNaReason": "Identification and interpretation unit: comparative planetary geology from remote-sensing evidence; computation is not the method.",
+   "practice": {
+    "title": "Interpreting planetary surface evidence",
+    "prompt": "You are given these given observations. Body A: heavily cratered highlands, valley networks and a delta in an ancient crater lake, hydrated clays, thin carbon dioxide atmosphere near 0.006 bar, giant shield volcano. Body B: radar-smooth volcanic plains, about one thousand randomly distributed craters, coronae, atmosphere near 92 bar carbon dioxide, surface near 464 °C, no plate boundaries detected. Body C: basalt plains filling impact basins dated by samples at 3.9–3.1 billion years, no atmosphere, ancient cratered highlands. (a) Identify each body. (b) For each, state its tectonic regime and one line of evidence. (c) Order the three by typical surface age, oldest to youngest, allowing two to be judged comparable where their age ranges overlap, with reasoning. (d) State one major uncertainty in your interpretation.",
+    "checker": {
+     "type": "rubric"
+    },
+    "rubric": [
+     "Bodies identified as Mars, Venus, and the Moon respectively with matching evidence cited",
+     "Tectonic regimes stated: stagnant lid with plume volcanism, stagnant/episodic resurfacing, one-plate cooling body",
+     "Surface-age ordering justified by crater density and sample or model ages, with Moon and Mars allowed as comparable and Venus youngest",
+     "A genuine uncertainty named, such as crater-chronology transfer or Venus resurfacing style"
+    ],
+    "solution": "A is Mars: channels, delta, clays, thin CO2 air, Olympus Mons. B is Venus: radar plains, coronae, 92 bar CO2, 464 °C, young crater population. C is the Moon: dated maria basalts in impact basins, airless. Regimes: Mars stagnant lid with stationary plume volcanism; Venus stagnant lid with widespread volcanic resurfacing, no plate recycling; Moon one-plate body, volcanism ended billions of years ago. Typical surface age oldest to youngest: Moon highlands/maria and Mars highlands are ancient (over 3.5 Ga), Venus youngest at a few hundred million years; between Moon and Mars, lunar maria at 3.9–3.1 Ga versus Martian highlands older than about 3.7 Ga are comparable within uncertainty. Uncertainty: crater-count ages transferred between bodies depend on impactor-flux models, and Venus resurfacing may have been gradual rather than catastrophic."
+   },
+   "cards": [
+    {
+     "id": "k1",
+     "front": "What did differentiation produce on terrestrial planets, and why do small ones lose volcanism early?",
+     "back": "Differentiation gave each a metallic core, silicate mantle, and crust, with core fraction varying by body. Heat content scales with volume and loss with surface area, so small bodies cool faster and their mantles stop melting sooner.",
+     "claimIds": [
+      "C01",
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "thermal evolution"
+      }
+     ]
+    },
+    {
+     "id": "k2",
+     "front": "Which planet has confirmed active plate tectonics?",
+     "back": "Earth only. Venus, Mars, Mercury, and the Moon show stagnant-lid, episodic, or contractional regimes instead.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "terrestrial planets"
+      }
+     ]
+    },
+    {
+     "id": "k3",
+     "front": "What does Venus's crater population imply?",
+     "back": "About a thousand randomly distributed, little-degraded craters imply a young surface, a few hundred million years old, resurfaced by volcanism.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "Venus geology"
+      }
+     ]
+    },
+    {
+     "id": "k4",
+     "front": "Why might Venus lack plate tectonics?",
+     "back": "A hot, dry surface makes crust strong and buoyant, resisting subduction; water on Earth weakens rock and enables plates.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "comparative planetology"
+      }
+     ]
+    },
+    {
+     "id": "k5",
+     "front": "Evidence for early liquid water on Mars?",
+     "back": "Valley networks, outflow channels, lake deltas, and hydrated clays and sulfates from its first billion years.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "Mars geology"
+      }
+     ]
+    },
+    {
+     "id": "k6",
+     "front": "Why is Olympus Mons so large?",
+     "back": "Mars's stationary lithosphere let plume-fed eruptions accumulate in one place for billions of years, unlike Hawaii's plate-smeared track.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "Mars geology and volcanism"
+      }
+     ]
+    },
+    {
+     "id": "k7",
+     "front": "What do Mercury's lobate scarps record?",
+     "back": "Global contraction thrust faulting as its large core cooled, shrinking the planet's radius by several kilometres.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "Mercury geology"
+      }
+     ]
+    },
+    {
+     "id": "k8",
+     "front": "How are planetary surface ages estimated remotely?",
+     "back": "Crater density counting, calibrated by radiometrically dated lunar samples and transferred with impactor-flux models.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "cratering"
+      }
+     ]
+    },
+    {
+     "id": "k9",
+     "front": "Which terrestrial bodies have active dynamos today?",
+     "back": "Earth and Mercury. Mars and the Moon record ancient fields; Venus has no intrinsic field despite its size.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "magnetic fields"
+      }
+     ]
+    },
+    {
+     "id": "k10",
+     "front": "Why did Mars lose much of its atmosphere?",
+     "back": "Low gravity plus solar-wind stripping and photochemical escape; whether loss of its early magnetic dynamo materially aided escape is debated.",
+     "claimIds": [
+      "C11"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "atmospheres"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q1",
+     "question": "The main control on how long a planet stays volcanically active is:",
+     "options": [
+      "Its distance from the Sun and surface temperature",
+      "Its size, through volume-to-surface cooling",
+      "The colour of its surface rocks",
+      "The number of moons orbiting it"
+     ],
+     "answerIndex": 1,
+     "explanation": "Larger bodies retain internal heat longer.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "thermal evolution"
+      }
+     ]
+    },
+    {
+     "id": "q2",
+     "question": "Venus's surface is interpreted as:",
+     "options": [
+      "Ancient cratered terrain preserved since early bombardment",
+      "Active plate boundaries with spreading ridges",
+      "Young volcanic plains a few hundred million years old",
+      "Ocean-covered with sedimentary continents"
+     ],
+     "answerIndex": 2,
+     "explanation": "Few, undegraded craters imply recent resurfacing of most terrain; tessera highlands may be older.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "Venus"
+      }
+     ]
+    },
+    {
+     "id": "q3",
+     "question": "A leading reason Earth has plate tectonics and Venus does not is:",
+     "options": [
+      "Surface water weakens Earth's lithosphere",
+      "Earth is much larger than Venus",
+      "Venus rotates in the opposite direction",
+      "Earth's core is entirely solid metal"
+     ],
+     "answerIndex": 0,
+     "explanation": "Water enables fault weakening and subduction.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "langmuir-broecker-habitable",
+       "locator": "comparative"
+      }
+     ]
+    },
+    {
+     "id": "q4",
+     "question": "Olympus Mons grew enormous mainly because Mars:",
+     "options": [
+      "Has much stronger gravity than Earth does",
+      "Erupts only rhyolitic lava compositions",
+      "Has no atmosphere to erode the volcano",
+      "Lacks plate motion over its mantle plume"
+     ],
+     "answerIndex": 3,
+     "explanation": "A stationary crust stacks eruptions in place.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "Mars geology and volcanism"
+      }
+     ]
+    },
+    {
+     "id": "q5",
+     "question": "Mercury's lobate scarps are evidence of:",
+     "options": [
+      "Plate subduction consuming old crust",
+      "Ocean tides flexing the surface daily",
+      "Global contraction as the core cooled",
+      "Wind erosion of volcanic deposits"
+     ],
+     "answerIndex": 2,
+     "explanation": "Thrust faults record planetary shrinkage.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "Mercury"
+      }
+     ]
+    },
+    {
+     "id": "q6",
+     "question": "Crater-count ages for Mars depend critically on:",
+     "options": [
+      "Calibration transferred from lunar samples",
+      "Direct radiometric dates from Mars samples",
+      "Counting craters smaller than one metre",
+      "Measuring present-day Martian weather"
+     ],
+     "answerIndex": 0,
+     "explanation": "Lunar sample ages anchor the chronology.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "cratering"
+      }
+     ]
+    },
+    {
+     "id": "q7",
+     "question": "Mars's crustal magnetic stripes indicate:",
+     "options": [
+      "A presently active global dynamo field",
+      "No core ever formed inside the planet",
+      "Magnetic fields from solar wind only",
+      "An ancient dynamo that later died out"
+     ],
+     "answerIndex": 3,
+     "explanation": "Remanent magnetisation records an early field.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "magnetic fields"
+      }
+     ]
+    },
+    {
+     "id": "q8",
+     "question": "Early Mars surface water is evidenced by:",
+     "options": [
+      "Present-day rainfall measured by landers",
+      "Valley networks, deltas, and hydrated minerals",
+      "Ocean tides recorded in coastal deposits",
+      "Glacial moraines at the equator today"
+     ],
+     "answerIndex": 1,
+     "explanation": "Geomorphology and mineralogy record ancient water.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "depater-lissauer-2e",
+       "locator": "Mars"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "sourceId": "depater-lissauer-2e",
+     "note": "Planetary interiors, surfaces, cratering, and magnetic fields."
+    },
+    {
+     "sourceId": "langmuir-broecker-habitable",
+     "note": "Comparative planetology, atmospheres, and habitability context."
+    },
+    {
+     "sourceId": "marshak-earth-7e",
+     "note": "Earth mechanisms — volcanism, tectonics — read outward."
+    }
+   ],
+   "datedFacts": [
+    {
+     "fact": "Venus has about a thousand randomly distributed impact craters, implying a surface age of a few hundred million years",
+     "asOf": "2015 (de Pater & Lissauer, updated 2nd ed.)",
+     "sourceId": "depater-lissauer-2e"
+    },
+    {
+     "fact": "Lunar maria basalts mostly erupted about 3.9-3.1 billion years ago and anchor crater-count chronology",
+     "asOf": "2015 (de Pater & Lissauer, updated 2nd ed.)",
+     "sourceId": "depater-lissauer-2e"
+    }
+   ],
+   "coverage": [
+    {
+     "claimId": "C01",
+     "cardIds": [
+      "k1"
+     ],
+     "quizIds": []
+    },
+    {
+     "claimId": "C02",
+     "cardIds": [
+      "k1"
+     ],
+     "quizIds": [
+      "q1"
+     ]
+    },
+    {
+     "claimId": "C03",
+     "cardIds": [
+      "k2"
+     ],
+     "quizIds": []
+    },
+    {
+     "claimId": "C04",
+     "cardIds": [
+      "k3"
+     ],
+     "quizIds": [
+      "q2"
+     ]
+    },
+    {
+     "claimId": "C05",
+     "cardIds": [
+      "k4"
+     ],
+     "quizIds": [
+      "q3"
+     ]
+    },
+    {
+     "claimId": "C06",
+     "cardIds": [
+      "k5"
+     ],
+     "quizIds": [
+      "q8"
+     ]
+    },
+    {
+     "claimId": "C07",
+     "cardIds": [
+      "k6"
+     ],
+     "quizIds": [
+      "q4"
+     ]
+    },
+    {
+     "claimId": "C08",
+     "cardIds": [
+      "k7"
+     ],
+     "quizIds": [
+      "q5"
+     ]
+    },
+    {
+     "claimId": "C09",
+     "cardIds": [
+      "k8"
+     ],
+     "quizIds": [
+      "q6"
+     ]
+    },
+    {
+     "claimId": "C10",
+     "cardIds": [
+      "k9"
+     ],
+     "quizIds": [
+      "q7"
+     ]
+    },
+    {
+     "claimId": "C11",
+     "cardIds": [
+      "k10"
+     ],
+     "quizIds": []
+    }
+   ]
+  },
+  {
+   "id": "E91",
+   "slug": "capstone-observation-models-uncertainty-investigation",
+   "title": "Capstone: observation, models, uncertainty, data investigation",
+   "half": "earth",
+   "sectionId": "earth-j",
+   "sectionTitle": "Geochemistry, resources, planetary interface, capstone",
+   "prereqs": [
+    "E03"
+   ],
+   "accelerated": true,
+   "hours": 4,
+   "question": "How do you design, execute, and honestly report an Earth-science data investigation from question to conclusion?",
+   "summary": "The capstone integrates the course: frame a testable question, choose primary data with known provenance, quantify uncertainty from measurement through model structure, validate against independent evidence, and report what the result does and does not show. Method, not topic, is the assessed skill.",
+   "entry": {
+    "invitation": "You now have mechanisms, data sources, and quantitative tools. This capstone asks you to combine them into one investigation whose conclusions a sceptical reader could check.",
+    "whyItMatters": "Earth science advances through investigations that survive scrutiny: stated questions, traceable data, propagated uncertainty, and conclusions matched to evidence. Practising that full chain — including its failure modes — is the difference between knowing results and being able to produce them.",
+    "shortAnswer": "Start with a question narrow enough to test, such as whether a tide gauge shows accelerating sea-level rise, and state in advance what evidence would change your mind. Choose primary data — gauge records, satellite products, reanalysis, catalogues — and record provenance: product, version, access date, and known biases. Clean data transparently, documenting gaps, datum shifts, and homogenisation (adjusting a record for station moves and instrument changes so it is comparable over time) rather than silently editing. Analyse with a method matched to the data structure, diagnosing residual dependence, seasonality, and nonstationarity where they occur, and justifying the covariance or resampling model used. Propagate uncertainty from measurement error through sampling and model choice, using resampling or Monte Carlo where analytic formulas fail. Validate against independent data or held-out periods, and test sensitivity to reasonable alternative choices. Report the result with its uncertainty, the choices that matter, and the conclusions the data cannot support. A reproducible pipeline — scripted from raw download to figure — lets others verify every step, which is the standard this capstone assesses.",
+    "canSay": [
+     "A testable question states in advance what evidence would change the conclusion.",
+     "Data provenance — product, version, access date, biases — is part of the result.",
+     "Uncertainty includes measurement, sampling, and model-structure components, not just fit error.",
+     "Reproducibility means a scripted pipeline from raw data to figure that others can rerun."
+    ],
+    "shouldNotClaim": [
+     "That a high correlation or small p-value alone establishes a physical mechanism.",
+     "That reanalysis or model output is raw observation without model influence.",
+     "That uncertainty can be omitted because the central estimate looks clean."
+    ],
+    "whereThisLands": "The deliverable is not a particular answer but a defensible one: question, data, method, uncertainty, and limits, documented so the investigation can be checked, extended, or refuted."
+   },
+   "claims": [
+    {
+     "id": "C01",
+     "claim": "A testable investigation question specifies the quantity, population, and evidence that would change the conclusion."
+    },
+    {
+     "id": "C02",
+     "claim": "Primary data provenance — product, version, access date, and known biases — must be recorded for results to be checkable."
+    },
+    {
+     "id": "C03",
+     "claim": "Reanalysis blends observations with a model and must not be treated as raw observation."
+    },
+    {
+     "id": "C04",
+     "claim": "Data cleaning decisions such as gap handling, datum shifts, and homogenisation must be documented and sensitivity-tested."
+    },
+    {
+     "id": "C05",
+     "claim": "Persistent positive autocorrelation reduces effective sample size and, if ignored, overstates trend significance; the correct standard error depends on the covariance structure, sampling, and estimator."
+    },
+    {
+     "id": "C06",
+     "claim": "Uncertainty propagates from measurement, sampling, and model structure; reporting only fit error understates it."
+    },
+    {
+     "id": "C07",
+     "claim": "Monte Carlo and bootstrap resampling propagate uncertainty when analytic formulas are unavailable or assumptions are doubtful."
+    },
+    {
+     "id": "C08",
+     "claim": "Validation against independent data or held-out periods tests whether a model generalises beyond its fitting set."
+    },
+    {
+     "id": "C09",
+     "claim": "Sensitivity analysis over reasonable alternative choices shows which conclusions are robust and which are choice-dependent."
+    },
+    {
+     "id": "C10",
+     "claim": "Honest visualisation uses labelled axes, stated baselines, and uncertainty display rather than truncated or dual-axis distortion."
+    },
+    {
+     "id": "C11",
+     "claim": "A scripted, versioned pipeline from raw data to figures makes an investigation reproducible and auditable."
+    }
+   ],
+   "sections": [
+    {
+     "id": "mechanism",
+     "title": "Designing the investigation",
+     "bullets": [
+      {
+       "text": "A workable question names a measurable quantity, a place and period, and a comparison: not 'is sea level rising' but 'has the rate at this gauge changed between 1950–1985 and 1986–2020, beyond what internal variability produces'. Stating the decision rule in advance — what result would count against your expectation — protects against quietly moving the goalposts after seeing data.",
+       "claimIds": [
+        "C01"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "ipcc-ar6",
+         "locator": "AR6 WG1 ch. 1, framing and methods"
+        }
+       ]
+      },
+      {
+       "text": "Choose data by fitness for the question, not convenience. Tide gauges measure relative sea level at a coast, including land motion; satellite altimetry measures open-ocean height; Global Navigation Satellite System (GNSS) positioning at the gauge separates land from ocean signal. Using the wrong observable answers a different question precisely, which is worse than answering the right one approximately.",
+       "claimIds": [
+        "C02"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "noaa-ncei",
+         "locator": "tide gauge records and datum documentation"
+        },
+        {
+         "sourceId": "nasa-earthdata",
+         "locator": "satellite altimetry and Earthdata product guides"
+        }
+       ]
+      },
+      {
+       "text": "Record provenance for every dataset: provider, product name and version, spatial and temporal coverage, access date, and known issues such as instrument changes or station moves. Datasets are revised; without version and date, another investigator downloading 'the same' data may get different numbers and be unable to reproduce your result.",
+       "claimIds": [
+        "C02"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "nasa-earthdata",
+         "locator": "Earthdata product guides and versioning"
+        }
+       ]
+      },
+      {
+       "text": "Reanalysis products such as ERA5 assimilate observations into a weather model, producing complete gridded fields. That completeness is their strength and their trap: trends can reflect changing observing systems as well as climate, and fields in data-sparse regions are largely model. Treat reanalysis as model-observation blend and cross-check key results against raw records.",
+       "claimIds": [
+        "C03"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "ecmwf-era5",
+         "locator": "ERA5 documentation and known limitations"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "evidence",
+     "title": "Cleaning, structure, and statistical honesty",
+     "bullets": [
+      {
+       "text": "Cleaning is analysis, not housekeeping. Filling gaps, removing outliers, correcting datum shifts, and homogenising station records each embed assumptions that can create or erase trends. Document every operation, keep the raw data untouched, and rerun the analysis under alternative cleaning choices to show whether conclusions survive them.",
+       "claimIds": [
+        "C04"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "noaa-ncei",
+         "locator": "GHCN homogenisation documentation"
+        }
+       ]
+      },
+      {
+       "text": "Earth data are often autocorrelated: this year's temperature, discharge, or sea level resembles last year's. Diagnose the residual dependence rather than assuming its effect: persistent positive autocorrelation reduces the effective sample size, so a naive standard error that assumes independence is too small and trends look more significant than they are — but autocorrelation in general guarantees no particular direction, and the correct standard error depends on the covariance structure, the sampling, and the estimator. A least-squares trend line — the line minimising the sum of squared residuals — still gives a usable slope estimate under stated assumptions. Remedies include modelling the covariance explicitly, pre-whitening (removing the fitted autocorrelation before testing), block bootstrap, and effective-sample-size corrections; choose among them by how well the dependence model matches the residuals and report sensitivity across reasonable choices — never by picking whichever standard error is largest, which is not a valid statistical principle.",
+       "claimIds": [
+        "C05"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "ipcc-ar6",
+         "locator": "AR6 WG1 ch. 2, observed variability and trend estimation"
+        },
+        {
+         "sourceId": "ipcc-ar6",
+         "locator": "AR6 WG1 ch. 1, uncertainty guidance"
+        }
+       ]
+      },
+      {
+       "text": "Seasonality, diurnal cycles, and known oscillations such as the El Niño–Southern Oscillation (ENSO) need a stated treatment in trend estimation: modelling or removing them changes the quantity being estimated — an ENSO-removed trend is a different estimand from the trend of the observed series, and removal can strip physically relevant variability — so specify the estimand first, justify the choice, and show sensitivity to it. Left unaddressed, such oscillations also leak into the trend depending on endpoints. Choosing start and end dates at oscillation peaks or troughs can double or halve an apparent trend — a sensitivity every report should display, not hide.",
+       "claimIds": [
+        "C05"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "ipcc-ar6",
+         "locator": "AR6 WG1 ch. 2, variability and trend estimation"
+        }
+       ]
+      },
+      {
+       "text": "Correlation is a starting point, not a mechanism. Two trending series correlate spuriously; a physical claim needs a proposed process, correct timing and sign, and ideally a fingerprint that competing explanations do not share — the attribution logic of earlier units applied at project scale.",
+       "claimIds": [
+        "C01",
+        "C05"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "ipcc-ar6",
+         "locator": "AR6 WG1 ch. 3, detection and attribution logic"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "quantitative",
+     "title": "Uncertainty, validation, and sensitivity",
+     "bullets": [
+      {
+       "text": "Total uncertainty combines measurement error, sampling error from finite records, and structural uncertainty from model and method choices. In many Earth investigations structural uncertainty dominates, which is why multi-model and multi-dataset comparisons exist. Reporting only the regression standard error presents one component as if it were the whole, and fit error is often not the largest term.",
+       "claimIds": [
+        "C06"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "ipcc-ar6",
+         "locator": "AR6 WG1 ch. 1, uncertainty guidance"
+        }
+       ]
+      },
+      {
+       "text": "Monte Carlo propagation draws plausible values of uncertain inputs from stated distributions, runs the analysis many times, and reports the output distribution. Bootstrap resampling does the same for sampling uncertainty by resampling the data itself; block resampling preserves short-range dependence only if blocks are long enough to span the correlation range, and it assumes the resampled stretches are well approximated by resampling blocks under suitable stationarity and dependence conditions (stationarity does not imply exchangeability) — so block length and stationarity assumptions belong in the report, with sensitivity shown across reasonable block lengths. Both make assumptions explicit and testable, unlike a single error bar of unknown origin.",
+       "claimIds": [
+        "C07"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "ipcc-ar6",
+         "locator": "AR6 WG1 ch. 1, uncertainty guidance"
+        }
+       ]
+      },
+      {
+       "text": "Validation asks whether the model works where it was not fitted: hold out the last decade, predict a neighbouring gauge, or compare against an independent instrument. A model that only reproduces its training data has demonstrated memory, not understanding, and its projections deserve correspondingly little weight.",
+       "claimIds": [
+        "C08"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "nasa-earthdata",
+         "locator": "Earthdata product user guides, validation sections"
+        }
+       ]
+      },
+      {
+       "text": "Sensitivity analysis varies each consequential choice — dataset version, period, cleaning rule, model form — across its reasonable range and reports which conclusions flip. Robust findings survive all reasonable choices; fragile ones are reported as conditional. This is the project-scale version of assessed ranges in climate science.",
+       "claimIds": [
+        "C09"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "ipcc-ar6",
+         "locator": "AR6 WG1 ch. 1, uncertainty guidance and assessed ranges"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "limits",
+     "title": "Reporting, reproducibility, and limits",
+     "bullets": [
+      {
+       "text": "Figures must not argue harder than the data: label axes with units, state baselines and anomaly reference periods, show uncertainty bands, and avoid truncated axes that exaggerate change or dual axes that manufacture correlation. A reader should be able to read the numbers off the figure and get the same conclusion as the text.",
+       "claimIds": [
+        "C10"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "ipcc-ar6",
+         "locator": "AR6 WG1 ch. 1, uncertainty guidance and communication"
+        }
+       ]
+      },
+      {
+       "text": "Reproducibility requires a scripted pipeline from raw download to final figure, with software versions and random seeds recorded, data files checksummed with dataset versions recorded, and no manual spreadsheet edits in between. If a step cannot be scripted, it is documented as a manual decision with rationale. Auditable beats elegant.",
+       "claimIds": [
+        "C11"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "nasa-earthdata",
+         "locator": "Earthdata product user guides and versioning"
+        }
+       ]
+      },
+      {
+       "text": "Report negative and null results with the same care as positive ones, and state what the investigation cannot decide: the record too short, the signal below variability, the mechanism untested. Naming limits is not weakness; it is what allows the next investigation to be designed better than this one. Reporting follows the IPCC distinction between confidence and likelihood: confidence is a qualitative judgment from evidence and agreement (for example, high confidence that a record is too short to decide), while likelihood is a calibrated probability for an outcome (for example, 'likely' means 66–100 percent probability); the two are not interchangeable, and a high-confidence statement need not carry a likelihood number.",
+       "claimIds": [
+        "C01",
+        "C09"
+       ],
+       "sourceRefs": [
+        {
+         "sourceId": "ipcc-ar6",
+         "locator": "AR6 WG1 ch. 1, confidence and likelihood"
+        }
+       ]
+      },
+      {
+       "text": "This course's own capstone assessment policy — a course policy, not an external standard — weights method over topic: question quality, provenance, cleaning documentation, uncertainty propagation, validation, sensitivity, visualisation honesty, and reproducibility. A modest question answered defensibly outranks an ambitious claim resting on untraceable data — the standard applied throughout this course, now applied to your own work.",
+       "claimIds": [
+        "C11"
+       ],
+       "sourceRefs": []
+      }
+     ]
+    }
+   ],
+   "diagrams": [
+    {
+     "id": "d1",
+     "title": "Investigation workflow with uncertainty entry points",
+     "kind": "timeline",
+     "spec": "Flow diagram left to right: question and decision rule, data selection with provenance, documented cleaning, analysis matched to data structure, uncertainty propagation, validation and sensitivity, reporting with limits. Beneath each stage, annotate the uncertainty entering there (measurement, sampling, structural) and the artefact produced (protocol, data log, script, figure). Feedback arrow from sensitivity back to question refinement.",
+     "caption": "Each investigation stage adds a named uncertainty and produces a checkable artefact, ending in a reported result with stated limits.",
+     "alt": "Schematic timeline figure — Investigation workflow with uncertainty entry points: Each investigation stage adds a named uncertainty and produces a checkable artefact, ending in a reported result with stated limits.",
+     "labels": {
+      "parts": [
+       "Question and decision rule",
+       "Data selection with provenance",
+       "Documented cleaning",
+       "Analysis matched to data structure",
+       "Uncertainty propagation",
+       "Validation, sensitivity and reporting with limits"
+      ]
+     }
+    },
+    {
+     "id": "d2",
+     "title": "Synthetic trend estimate with honest uncertainty",
+     "kind": "plot",
+     "spec": "Line plot of a synthetic series (invented for illustration, not observations), x-axis year 1970-2020, y-axis sea-level anomaly in mm relative to 1993-2012 mean, range -140 to +100. Annual-mean synthetic series computed as 3.0 mm/yr trend plus AR(1) noise phi=0.6, sd 12 mm, seed fixed. Overlay fitted trend with 95% confidence band computed with autocorrelation correction (about ±11 mm at the ends of the record), and dashed naive band ignoring autocorrelation (about ±6 mm at the ends), visibly narrower. The series is synthetic; both slopes and intervals are shown.",
+     "caption": "Synthetic annual series (invented for illustration, not observations): with the positively autocorrelated noise used here, an autocorrelation-aware trend interval is wider than the naive independence-based band, which overstates significance for this covariance structure.",
+     "alt": "Schematic plot figure — Synthetic trend estimate with honest uncertainty: Synthetic annual series: accounting for autocorrelation widens the trend confidence band substantially; the naive band overstates significance.",
+     "labels": {
+      "x": "Year",
+      "y": "Sea-level anomaly relative to 1993–2012 mean (mm)",
+      "series": "Synthetic series with fitted trend; autocorrelation-aware band wider than naive band"
+     }
+    }
+   ],
+   "code": {
+    "language": "python",
+    "title": "End-to-end pipeline: trend with bootstrap uncertainty",
+    "code": "import random, statistics\nrandom.seed(42)\n# Synthetic annual series: trend + autocorrelated noise (seeded, invented data)\nyears = list(range(1970, 2021))\nnoise, series = 0.0, []\nfor i in range(len(years)):\n    noise = 0.6 * noise + random.gauss(0, 10)\n    series.append(3.0 * i + noise)          # mm, true trend 3 mm/yr\ndef slope(xs, ys):\n    mx, my = statistics.mean(xs), statistics.mean(ys)\n    num = sum((x - mx) * (v - my) for x, v in zip(xs, ys))\n    den = sum((x - mx) ** 2 for x in xs)\n    return num / den\nfit = slope(years, series)\nprint(f'Fitted trend: {fit:.2f} mm/yr (true 3.00)')\n# Block bootstrap (10-yr blocks) partly preserves short-range autocorrelation;\n# dependence is still broken at block joins, and only five complete\n# non-overlapping blocks fit in 51 observations (the last is excluded)\nresid = [v - fit * i for i, v in enumerate(series)]\nblocks = [resid[i:i + 10] for i in range(0, len(resid) - 9, 10)]\nslopes = []\nfor _ in range(1000):\n    sample = [v for b in random.choices(blocks, k=6) for v in b][:len(years)]\n    synth = [fit * i + s for i, s in enumerate(sample)]\n    slopes.append(slope(years, synth))\nslopes.sort()\nprint(f'95% bootstrap interval: {slopes[25]:.2f} to {slopes[974]:.2f} mm/yr')",
+    "explanation": "The scripted pipeline fits 2.97 mm/yr to a seeded synthetic record whose true trend is 3.00 mm/yr, and the 10-year block bootstrap gives a 95 percent interval of 2.66 to 3.30 mm/yr, which contains the true value. Even so, that interval is probably too narrow, and the demonstration has structural limits: 51 observations yield only five complete non-overlapping 10-year blocks, the final residual never enters the resampling pool, and dependence is disrupted across block boundaries, so short-range autocorrelation is only partly preserved. With AR(1) noise at φ = 0.6 the true sampling spread of the slope is about ±0.43 mm/yr as an approximate 95 percent half-width, wider than the bootstrap interval; block length, block count, and residual estimation all move the bootstrap width, so report sensitivity across alternative block lengths (for example 5, 10, and 15 years) rather than one interval as exact; it is the reproducible pattern expected in the capstone project."
+   },
+   "practice": {
+    "title": "Capstone investigation proposal and mini-analysis",
+    "prompt": "Design and execute a mini-investigation using these invented illustrative data (not a real station record): annual mean temperature anomalies (°C, relative to the invented series' stated 1971–2000 reference period) for 2001–2020 at a hypothetical station: 0.42, 0.48, 0.51, 0.47, 0.55, 0.60, 0.58, 0.63, 0.61, 0.66, 0.70, 0.68, 0.72, 0.75, 0.79, 0.85, 0.82, 0.88, 0.90, 0.94. (a) State a testable question and decision rule. (b) Compute the linear trend in °C per decade by least squares. (c) Estimate the slope uncertainty with an autocorrelation-aware interval (for example a block bootstrap or an effective-sample-size correction) and state what the interval represents; separately, as a sensitivity check only, split the record into two halves and compare their means — that comparison estimates change, not slope uncertainty. (d) List provenance items you would record for the real dataset and one validation you would perform. (e) State one conclusion these data cannot support.",
+    "checker": {
+     "type": "numeric",
+     "expected": 0.256,
+     "tolerance": 0.03,
+     "unit": "degC per decade trend"
+    },
+    "rubric": [
+     "Testable question with quantity, period, and decision rule stated in advance",
+     "Trend computed near 0.26 °C per decade with method shown",
+     "Uncertainty discussion addresses autocorrelation or split-half comparison, not just fit error",
+     "Provenance items and an independent validation named; unsupported conclusion identified"
+    ],
+    "solution": "(a) Example: has this station warmed between 2001–2020 at a rate exceeding 0.1 °C/decade, judged by the least-squares trend and its autocorrelation-aware interval excluding that threshold. (b) Least-squares slope is about 0.026 °C/yr, i.e. roughly 0.26 °C/decade. (c) An autocorrelation-aware interval (block bootstrap or effective-sample-size correction) is the uncertainty estimate: positive autocorrelation means the effective sample size is well below twenty, so the slope interval is wider than the naive independence-based fit error, and it should be reported as an interval for the slope. As a separate sensitivity check, split-half means are 2001–2010 about 0.55 °C (0.551) and 2011–2020 about 0.80 °C (0.803), a difference of about 0.25 °C (0.252) over the decade separation, consistent with the trend — but that difference is another estimate of change, not an estimate of slope sampling uncertainty, and a qualitative acknowledgment alone is not an uncertainty estimate either. (d) Record provider, product and version, station history, homogenisation, access date; validate against a neighbouring station or reanalysis grid cell. (e) One station over twenty years cannot by itself attribute warming to a specific forcing or establish a global trend."
+   },
+   "cards": [
+    {
+     "id": "k1",
+     "front": "What makes an investigation question testable?",
+     "back": "It names a measurable quantity, place, period, and comparison, plus in advance what evidence would change the conclusion.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6",
+       "locator": "AR6 WG1 ch. 1"
+      }
+     ]
+    },
+    {
+     "id": "k2",
+     "front": "List four provenance items to record for any dataset.",
+     "back": "Provider, product name and version, coverage, access date — plus known biases such as instrument changes or station moves.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "nasa-earthdata",
+       "locator": "Earthdata product user guides"
+      }
+     ]
+    },
+    {
+     "id": "k3",
+     "front": "Why is reanalysis not raw observation?",
+     "back": "It assimilates observations into a model; complete fields partly reflect model physics and changing observing systems.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ecmwf-era5",
+       "locator": "ERA5 documentation"
+      }
+     ]
+    },
+    {
+     "id": "k4",
+     "front": "Why must data cleaning be documented and sensitivity-tested?",
+     "back": "Gap filling, outlier removal, and homogenisation embed assumptions that can create or erase trends; alternatives must be shown not to flip conclusions.",
+     "claimIds": [
+      "C04"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "noaa-ncei",
+       "locator": "GHCN documentation"
+      }
+     ]
+    },
+    {
+     "id": "k5",
+     "front": "How does autocorrelation affect trend significance?",
+     "back": "Persistent positive correlation means years carry less independent information, so effective sample size falls and independence-based standard errors are too small; the correct error depends on the covariance structure, sampling, and estimator, and is not chosen by size.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6",
+       "locator": "AR6 WG1 ch. 2, observed variability and trend estimation"
+      }
+     ]
+    },
+    {
+     "id": "k6",
+     "front": "Three components of total uncertainty?",
+     "back": "Measurement error, sampling error from finite records, and structural uncertainty from model and method choices.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6",
+       "locator": "AR6 WG1 ch. 1"
+      }
+     ]
+    },
+    {
+     "id": "k7",
+     "front": "Monte Carlo versus bootstrap: what does each resample?",
+     "back": "Monte Carlo draws uncertain inputs from stated distributions; bootstrap resamples the data itself, in blocks whose length must span the dependence range to preserve autocorrelation, under stationarity assumptions that should be stated and varied.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6",
+       "locator": "AR6 WG1 ch. 1, uncertainty guidance"
+      }
+     ]
+    },
+    {
+     "id": "k8",
+     "front": "What does held-out validation demonstrate?",
+     "back": "That a model generalises beyond its fitting data — memory of training data alone is not understanding.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "nasa-earthdata",
+       "locator": "Earthdata product user guides, validation sections"
+      }
+     ]
+    },
+    {
+     "id": "k9",
+     "front": "Purpose of sensitivity analysis in a report?",
+     "back": "To show which conclusions survive all reasonable choices and which are conditional on specific datasets, periods, or methods.",
+     "claimIds": [
+      "C09"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6",
+       "locator": "AR6 WG1 ch. 1, uncertainty guidance and assessed ranges"
+      }
+     ]
+    },
+    {
+     "id": "k10",
+     "front": "What makes a pipeline reproducible?",
+     "back": "Scripted steps from raw data to figure, versioned inputs with versions recorded, recorded software and seeds, and no undocumented manual edits.",
+     "claimIds": [
+      "C11"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "nasa-earthdata",
+       "locator": "Earthdata product user guides and versioning"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "id": "q1",
+     "question": "A testable capstone question should specify in advance:",
+     "options": [
+      "The conclusion the investigator prefers",
+      "Which journal will publish the result",
+      "Which station will show the largest trend",
+      "What evidence would change the conclusion"
+     ],
+     "answerIndex": 3,
+     "explanation": "A decision rule stated beforehand prevents goalpost moving.",
+     "claimIds": [
+      "C01"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6",
+       "locator": "AR6 WG1 ch. 1"
+      }
+     ]
+    },
+    {
+     "id": "q2",
+     "question": "Recording dataset version and access date matters because:",
+     "options": [
+      "Older versions are always more accurate than revised ones",
+      "Providers require citation in that exact format",
+      "Datasets are revised and results must be reproducible",
+      "It increases the statistical significance of the result"
+     ],
+     "answerIndex": 2,
+     "explanation": "Without a recorded version and access date, others cannot retrieve identical data.",
+     "claimIds": [
+      "C02"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "nasa-earthdata",
+       "locator": "Earthdata product user guides and versioning"
+      }
+     ]
+    },
+    {
+     "id": "q3",
+     "question": "ERA5 reanalysis fields are best described as:",
+     "options": [
+      "Pure observations on a complete grid",
+      "A model-observation blend with model influence",
+      "Satellite images without any processing",
+      "Forecasts issued before the observations were taken"
+     ],
+     "answerIndex": 1,
+     "explanation": "Assimilation blends model physics with observations.",
+     "claimIds": [
+      "C03"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ecmwf-era5",
+       "locator": "ERA5 documentation"
+      }
+     ]
+    },
+    {
+     "id": "q4",
+     "question": "Ignoring persistent positive autocorrelation in a trend test typically:",
+     "options": [
+      "Biases the fitted slope strongly toward zero",
+      "Removes seasonality from the record fully",
+      "Doubles the length of the data record",
+      "Makes significance look stronger than it is"
+     ],
+     "answerIndex": 3,
+     "explanation": "With persistent positive autocorrelation, effective sample size is overstated and error bars shrink; diagnose the residual dependence and justify the covariance or resampling model rather than picking the largest error.",
+     "claimIds": [
+      "C05"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6",
+       "locator": "AR6 WG1 ch. 2, observed variability and trend estimation"
+      }
+     ]
+    },
+    {
+     "id": "q5",
+     "question": "A regression slope's standard error estimates sampling uncertainty under the model's assumptions. Reporting it alone as the total uncertainty understates the total because it omits which pair of components?",
+     "options": [
+      "Rounding and unit conversion of the fitted slope",
+      "Systematic measurement and model-choice uncertainty",
+      "Baseline and axis choices in the summary figure",
+      "Sampling variability of the fitted slope itself"
+     ],
+     "answerIndex": 1,
+     "explanation": "The standard error is an estimate of sampling uncertainty given the model; it does not include systematic measurement errors (calibration, siting, homogenisation) or structural uncertainty from model and processing choices, which often dominate the total.",
+     "claimIds": [
+      "C06"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6",
+       "locator": "AR6 WG1 ch. 1"
+      }
+     ]
+    },
+    {
+     "id": "q6",
+     "question": "Block bootstrap is preferred over single-point resampling when data are:",
+     "options": [
+      "Autocorrelated in time or space",
+      "Collected at irregular intervals in time",
+      "Shorter than ten observations in total",
+      "Normally distributed around a constant mean"
+     ],
+     "answerIndex": 0,
+     "explanation": "Blocks preserve correlation structure in resamples.",
+     "claimIds": [
+      "C07"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6",
+       "locator": "AR6 WG1 ch. 1, uncertainty guidance"
+      }
+     ]
+    },
+    {
+     "id": "q7",
+     "question": "A model that fits its training data but fails held-out data has shown:",
+     "options": [
+      "Genuine predictive understanding of process",
+      "That the held-out data must be faulty",
+      "That more parameters are always better",
+      "Memory without generalisation to new cases"
+     ],
+     "answerIndex": 3,
+     "explanation": "Validation failure means little weight for projections.",
+     "claimIds": [
+      "C08"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "nasa-earthdata",
+       "locator": "Earthdata product user guides, validation sections"
+      }
+     ]
+    },
+    {
+     "id": "q8",
+     "question": "Honest visualisation requires, among other things:",
+     "options": [
+      "Labelled units, baselines, and uncertainty shown",
+      "Smoothed curves shown without the underlying points",
+      "Anomaly baseline chosen to maximise visual contrast",
+      "Truncated axis matched tightly to the data range"
+     ],
+     "answerIndex": 0,
+     "explanation": "Figures must not argue harder than the data: units, baselines, and uncertainty let a reader recover the numbers; smoothing away points, contrast-maximising baselines, and tight truncation each hide information a reader needs.",
+     "claimIds": [
+      "C10"
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "ipcc-ar6",
+       "locator": "AR6 WG1 ch. 1, uncertainty communication"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "sourceId": "ipcc-ar6",
+     "note": "WG1 uncertainty guidance, attribution logic, and assessment method (the capstone grading weights are this course’s own policy)"
+    },
+    {
+     "sourceId": "noaa-ncei",
+     "note": "Station and tide-gauge records, homogenisation, baselines."
+    },
+    {
+     "sourceId": "nasa-earthdata",
+     "note": "Satellite product provenance, versioning, and validation."
+    },
+    {
+     "sourceId": "ecmwf-era5",
+     "note": "Reanalysis documentation and limitations."
+    }
+   ],
+   "datedFacts": [
+    {
+     "fact": "ERA5 reanalysis record begins in 1940 and is extended to the present; its fields blend observations with a weather model and are not raw observations",
+     "asOf": "2026, ECMWF/Copernicus ERA5 documentation",
+     "sourceId": "ecmwf-era5"
+    },
+    {
+     "fact": "IPCC AR6 WG1, whose confidence and likelihood language this unit uses for reporting uncertainty and limits, was published in 2021",
+     "asOf": "2021 (IPCC AR6 WG1)",
+     "sourceId": "ipcc-ar6"
+    }
+   ],
+   "coverage": [
+    {
+     "claimId": "C01",
+     "cardIds": [
+      "k1"
+     ],
+     "quizIds": [
+      "q1"
+     ]
+    },
+    {
+     "claimId": "C02",
+     "cardIds": [
+      "k2"
+     ],
+     "quizIds": [
+      "q2"
+     ]
+    },
+    {
+     "claimId": "C03",
+     "cardIds": [
+      "k3"
+     ],
+     "quizIds": [
+      "q3"
+     ]
+    },
+    {
+     "claimId": "C04",
+     "cardIds": [
+      "k4"
+     ],
+     "quizIds": []
+    },
+    {
+     "claimId": "C05",
+     "cardIds": [
+      "k5"
+     ],
+     "quizIds": [
+      "q4"
+     ]
+    },
+    {
+     "claimId": "C06",
+     "cardIds": [
+      "k6"
+     ],
+     "quizIds": [
+      "q5"
+     ]
+    },
+    {
+     "claimId": "C07",
+     "cardIds": [
+      "k7"
+     ],
+     "quizIds": [
+      "q6"
+     ]
+    },
+    {
+     "claimId": "C08",
+     "cardIds": [
+      "k8"
+     ],
+     "quizIds": [
+      "q7"
+     ]
+    },
+    {
+     "claimId": "C09",
+     "cardIds": [
+      "k9"
+     ],
+     "quizIds": []
+    },
+    {
+     "claimId": "C10",
+     "cardIds": [],
+     "quizIds": [
+      "q8"
+     ]
+    },
+    {
+     "claimId": "C11",
+     "cardIds": [
+      "k10"
+     ],
+     "quizIds": []
+    }
+   ]
+  }
+ ]
+}

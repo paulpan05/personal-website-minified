@@ -5,6 +5,7 @@ import { headers } from 'next/headers'
 import { assertEtchHost } from '@/lib/study/host-guard'
 import { etchHomeHref } from '@/lib/study/hosts'
 import { BIG_IDEAS_LESSONS } from '@/lib/big-ideas/tracks'
+import { loadEtchQuizPool } from '@/lib/big-ideas/unit-data'
 
 export const dynamic = 'force-dynamic'
 
@@ -47,9 +48,13 @@ export async function generateMetadata({
 /** Etch daily + per-lesson quiz. Etch hosts only — 404 elsewhere. */
 export default async function Page() {
   await assertEtchHost()
+  const pool = await loadEtchQuizPool()
   return (
     <Suspense fallback={<p>Loading…</p>}>
-      <EtchQuiz homeHref={etchHomeHref((await headers()).get('host') ?? '')} />
+      <EtchQuiz
+        homeHref={etchHomeHref((await headers()).get('host') ?? '')}
+        pool={pool}
+      />
     </Suspense>
   )
 }

@@ -4,6 +4,7 @@ import { notFound } from 'next/navigation'
 import StudyGate from '@/components/Study/StudyGate'
 import { SectionFallback } from '@/components/Study/SectionFallback'
 import EconomicsSection from '@/components/Economics/EconomicsSection'
+import { loadEconomicsSection } from '@/lib/economics/unit-data'
 import { assertEconomicsHost } from '@/lib/study/host-guard'
 import { studyMetadata } from '@/lib/study/page-meta'
 import {
@@ -33,6 +34,8 @@ export default async function EconomicsSectionPage({ params }: Params) {
   const { section: slug } = await params
   const section = liveEconomicsSectionBySlug(slug)
   if (!section) notFound()
+  const content = await loadEconomicsSection(section.number)
+  if (!content) notFound()
   return (
     <StudyGate
       backHref="/economics"
@@ -43,7 +46,7 @@ export default async function EconomicsSectionPage({ params }: Params) {
       <Suspense
         fallback={<SectionFallback route={economicsSectionRoute(section)} />}
       >
-        <EconomicsSection section={section} />
+        <EconomicsSection section={section} content={content} />
       </Suspense>
     </StudyGate>
   )

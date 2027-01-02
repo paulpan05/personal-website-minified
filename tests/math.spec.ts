@@ -20,6 +20,7 @@ import {
 	parseMathMetadataKey,
 } from "../src/lib/math/lecture";
 import {
+	MATH_CONTENT_PIN,
 	MATH_GLOBAL_PATHS,
 	MATH_SECTIONS,
 	mathCounts,
@@ -53,8 +54,8 @@ const ORIGIN = process.env.TEST_ORIGIN ?? "http://127.0.0.1:3100";
 // app code loads them lazy per section via unit-data.ts).
 const FULL_SECTIONS: MathSection[] = (() => {
 	const byId = new Map<string, MathSection>();
-	for (const name of readdirSync(join(process.cwd(), "src/lib/math/content")).sort()) {
-		const file = JSON.parse(readFileSync(join(process.cwd(), "src/lib/math/content", name), "utf8"));
+	for (const name of readdirSync(join(process.cwd(), "public/math-content")).sort()) {
+		const file = JSON.parse(readFileSync(join(process.cwd(), "public/math-content", name), "utf8"));
 		const existing = byId.get(file.section.id);
 		if (!existing) {
 			byId.set(file.section.id, { ...file.section, sources: [...file.sources], units: [...file.units] });
@@ -642,4 +643,12 @@ test("390px: diagram labels legible, tick artifact gone", async ({ page }) => {
 	);
 	expect(labels.join(" ")).not.toContain("e-15");
 	expect(labels).toContain("0");
+});
+
+test("math externalized pin agrees and raw corpus 404s", async ({ request }) => {
+	expect(MATH_CONTENT_PIN.counts.units).toBe(mathCounts().units);
+	expect(MATH_CONTENT_PIN.counts.cards).toBe(mathCounts().cards);
+	expect(MATH_CONTENT_PIN.counts.quiz).toBe(mathCounts().quiz);
+	const raw = await request.get(`${ORIGIN}/math-content/foundations-a.json`);
+	expect(raw.status()).toBe(404);
 });

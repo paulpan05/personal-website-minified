@@ -1,23 +1,30 @@
 import { expect, test } from "@playwright/test";
 import { RUBRIC_SCORING } from "../src/lib/study/rubric-scoring";
-import { SYSTEM_DESIGN_RUBRICS } from "../src/lib/study/system-design/rubrics";
-import { LEADERSHIP_RUBRICS } from "../src/lib/study/leadership/rubrics";
-import { AI_RUBRICS } from "../src/lib/study/ai-engineering/rubrics";
-import { GPU_RUBRICS } from "../src/lib/study/gpu/rubrics";
-import { MOBILE_RUBRICS } from "../src/lib/study/mobile/rubrics";
-import { RELIABILITY_RUBRICS } from "../src/lib/study/reliability/rubrics";
-import { DISTRIBUTED_RUBRICS } from "../src/lib/study/distributed-deep/rubrics";
-import { AGENTIC_RUBRICS } from "../src/lib/study/agentic-engineering/content";
-import { PLATFORM_RUBRICS } from "../src/lib/study/agentic-platforms/content";
-import { APOLOGETICS_RUBRICS } from "../src/lib/apologetics/content";
+import { SYSTEM_DESIGN_RUBRICS } from "../content/study/system-design/rubrics";
+import { LEADERSHIP_RUBRICS } from "../content/study/leadership/rubrics";
+import { AI_RUBRICS } from "../content/study/ai-engineering/rubrics";
+import { GPU_RUBRICS } from "../content/study/gpu/rubrics";
+import { MOBILE_RUBRICS } from "../content/study/mobile/rubrics";
+import { RELIABILITY_RUBRICS } from "../content/study/reliability/rubrics";
+import { DISTRIBUTED_RUBRICS } from "../content/study/distributed-deep/rubrics";
+import { AGENTIC_RUBRICS } from "../content/study/agentic-engineering/content";
+import { PLATFORM_RUBRICS } from "../content/study/agentic-platforms/content";
+import { APOLOGETICS_UNITS } from "./apologetics-content";
+const APOLOGETICS_RUBRICS = APOLOGETICS_UNITS.flatMap((u) => u.rubrics);
 import { loadHistoryRubrics } from "../src/lib/history/rubrics";
-import { LITERATURE_RUBRICS } from "../src/lib/literature/content";
-import { ART_RUBRICS } from "../src/lib/art/rubrics";
+import { loadLiteratureRubrics } from "../src/lib/literature/content";
+import { loadArtRubrics } from "../src/lib/art/rubrics";
 import { loadPhysicsRubrics } from "../src/lib/physics/rubrics";
-import { RUBRICS as ECON_MICRO_RUBRICS } from "../src/lib/economics/section-01-rubrics";
-import { RUBRICS as ECON_MACRO_RUBRICS } from "../src/lib/economics/section-02-rubrics";
-import { RUBRICS as ECON_MONEY_RUBRICS } from "../src/lib/economics/section-11-rubrics";
-import { RUBRICS as ECON_PERSONAL_RUBRICS } from "../src/lib/economics/section-16-rubrics";
+import { readFileSync } from "node:fs";
+import { join } from "node:path";
+// Economics rubrics ship as static assets; read them directly.
+const econRubrics = (nn: string): PromptRubric[] =>
+  JSON.parse(
+    readFileSync(
+      join(process.cwd(), `public/economics-content/section-${nn}-rubrics.json`),
+      "utf8",
+    ),
+  ).RUBRICS;
 import type { PromptRubric } from "../src/lib/study/types";
 
 /**
@@ -40,13 +47,13 @@ const FULL: Record<string, PromptRubric[] | (() => Promise<PromptRubric[]>)> = {
   "agentic-platforms": PLATFORM_RUBRICS,
   apologetics: APOLOGETICS_RUBRICS,
   history: loadHistoryRubrics,
-  literature: LITERATURE_RUBRICS,
-  art: ART_RUBRICS,
+  literature: loadLiteratureRubrics,
+  art: loadArtRubrics,
   physics: loadPhysicsRubrics,
-  "econ-micro-theory": ECON_MICRO_RUBRICS,
-  "econ-macroeconomics": ECON_MACRO_RUBRICS,
-  "econ-money-banking": ECON_MONEY_RUBRICS,
-  "econ-personal-finance": ECON_PERSONAL_RUBRICS,
+  "econ-micro-theory": econRubrics("01"),
+  "econ-macroeconomics": econRubrics("02"),
+  "econ-money-banking": econRubrics("11"),
+  "econ-personal-finance": econRubrics("16"),
 };
 
 test("rubric scoring projection matches content rubrics", async () => {

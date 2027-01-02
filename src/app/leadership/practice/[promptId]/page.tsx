@@ -2,8 +2,7 @@ import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import StudyGate from '@/components/Study/StudyGate'
 import { LeadershipProblem } from '@/components/Study/LeadershipSection'
-import { PRACTICE } from '@/lib/study/leadership/content'
-import { LEADERSHIP_RUBRICS } from '@/lib/study/leadership/rubrics'
+import { loadStudySection } from '@/lib/study/content-data'
 import { assertStudyHost } from '@/lib/study/host-guard'
 import { studyMetadata } from '@/lib/study/page-meta'
 
@@ -15,7 +14,8 @@ export async function generateMetadata({
   params: Promise<{ promptId: string }>
 }): Promise<Metadata> {
   const { promptId } = await params
-  const prompt = PRACTICE.find((p) => p.id === promptId)
+  const content = await loadStudySection('leadership')
+  const prompt = content.practice.find((p) => p.id === promptId)
   return studyMetadata({
     title: prompt
       ? `${prompt.title} — Leadership Practice — Study Hub`
@@ -32,7 +32,8 @@ export default async function LeadershipProblemPage({
 }) {
   await assertStudyHost()
   const { promptId } = await params
-  const prompt = PRACTICE.find((p) => p.id === promptId)
+  const content = await loadStudySection('leadership')
+  const prompt = content.practice.find((p) => p.id === promptId)
   if (!prompt) notFound()
   return (
     <StudyGate
@@ -46,7 +47,7 @@ export default async function LeadershipProblemPage({
         </p>
       }
     >
-      <LeadershipProblem promptId={promptId} practice={PRACTICE} rubrics={LEADERSHIP_RUBRICS} />
+      <LeadershipProblem promptId={promptId} practice={content.practice} rubrics={content.rubrics} />
     </StudyGate>
   )
 }

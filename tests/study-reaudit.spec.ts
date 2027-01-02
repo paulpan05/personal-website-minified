@@ -2,7 +2,7 @@ import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { expect, test } from "@playwright/test";
 import { signInErrorMessage } from "../src/lib/study/auth-errors";
-import { GPU_PLATFORM_TABLES } from "../src/lib/study/gpu/platform-tables";
+import { GPU_PLATFORM_TABLES } from "../content/study/gpu/platform-tables";
 import { destinationHref } from "../src/lib/study/last-visit";
 import { sectionPageTitle } from "../src/lib/study/page-meta";
 import { latestAttempt } from "../src/lib/study/quiz-history";
@@ -12,8 +12,8 @@ import {
 	linkReferenceSource,
 } from "../src/lib/study/reference-sources";
 import { SOURCE_REGISTRY } from "../src/lib/study/sources";
-import { UNITS as AI_UNITS } from "../src/lib/study/ai-engineering/content";
-import { UNITS as MOBILE_UNITS } from "../src/lib/study/mobile/content";
+import { UNITS as AI_UNITS } from "../content/study/ai-engineering/content";
+import { UNITS as MOBILE_UNITS } from "../content/study/mobile/content";
 
 // Signed-out learner defects (re-audit, Dec 31 2026).
 
@@ -387,7 +387,7 @@ test("hub copy is auth-aware in both session states", async ({ page }) => {
 
 test("gpu platform quiz options are never punctuation duplicates", async () => {
 	const { GPU_PLATFORM_QUIZ } = await import(
-		"../src/lib/study/gpu/platform-assessment"
+		"../content/study/gpu/platform-assessment"
 	);
 	const norm = (s: string) =>
 		s.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();

@@ -1,13 +1,14 @@
 // Faith Tech gates over converted content + mutation fixtures.
 // node scripts/faithtech-gates.mjs  (exit 1 on any failure)
 import { readFileSync, readdirSync } from 'node:fs'
+import { verifyPin } from './content-store-lib.mjs'
 import { dirname, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 const repo = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const meta = JSON.parse(readFileSync(join(repo, 'src/lib/faithtech/meta-data.json'), 'utf8'))
-const units = readdirSync(join(repo, 'src/lib/faithtech'))
-  .filter((f) => f.startsWith('units-') && f.endsWith('.json'))
-  .flatMap((f) => JSON.parse(readFileSync(join(repo, 'src/lib/faithtech', f), 'utf8')))
+const units = readdirSync(join(repo, 'public/faithtech-content'))
+  .filter((f) => f.endsWith('.json'))
+  .flatMap((f) => JSON.parse(readFileSync(join(repo, 'public/faithtech-content', f), 'utf8')))
   .sort((a, b) => a.section - b.section || a.id.localeCompare(b.id))
 const data = { sections: meta.sections, sources: meta.sources, units }
 // Mirror of src/lib/faithtech/gates.ts (script runs without TS);
@@ -51,7 +52,9 @@ const fixtures = {
   translation: (u) => { const s = u.flatMap((x) => x.blocks).find((b) => b.type === 'scripture'); if (s) s.translation = 'ESV' },
   fingerprint: (u) => { u[0].fingerprint = '' },
 }
-let failed = real.length > 0
+const pinErrors = verifyPin(repo, meta.pin)
+pinErrors.forEach((e) => console.log(' pin:', e))
+let failed = real.length > 0 || pinErrors.length > 0
 for (const [name, mutate] of Object.entries(fixtures)) {
   const units = clone(); mutate(units)
   const got = errors(units, sourceIds)

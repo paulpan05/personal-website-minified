@@ -876,7 +876,7 @@ function objectArrayEdits(edits, arr, items, labelPrefix, quote, sf) {
 
 /* SD content: UNITS + UNITS.push(...), CARD_ROWS/QUIZ_ROWS tuples, PRACTICE */
 function transformSd() {
-  const rel = 'src/lib/study/system-design/content.ts'
+  const rel = 'content/study/system-design/content.ts'
   const { filePath, sf } = parseFile(rel)
   const edits = []
   // Unit objects: initial array + push() arguments, in data order.
@@ -920,7 +920,7 @@ function transformSd() {
 }
 
 function transformDsa() {
-  const rel = 'src/lib/dsa/content.ts'
+  const rel = 'content/dsa/content.ts'
   const { filePath, sf } = parseFile(rel)
   const edits = []
   const unitsArr = exportedArray(sf, 'DSA_UNITS')
@@ -937,7 +937,7 @@ function transformDsa() {
 }
 
 function transformLibrary() {
-  const rel = 'src/lib/study/library-assessment.ts'
+  const rel = 'content/study/library-assessment.ts'
   const { filePath, sf } = parseFile(rel)
   const edits = []
   objectArrayEdits(edits, exportedArray(sf, 'LIBRARY_CARDS'), library.LIBRARY_CARDS, 'library card', '"', sf)

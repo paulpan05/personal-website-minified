@@ -182,12 +182,19 @@ test("host guards both ways", async ({ request }) => {
 		);
 		expect(raw.status(), `${host} raw corpus`).toBe(404);
 	}
-	// Lecture API: unknown media 404s even on biology hosts.
+	// Lecture API: manifest-gated serving. Known unit without a
+	// signed media token is 403; unknown unit 404s even on biology
+	// hosts. (Full media serving needs the R2 binding: preview/live.)
 	const lecture = await request.get(
 		`${ORIGIN}/api/biology-lecture/${firstSection.id}/${firstUnit.id}/short.mp4`,
 		{ headers: { host: "biology.paulpan.net" } },
 	);
-	expect(lecture.status()).toBe(404);
+	expect(lecture.status()).toBe(403);
+	const unknownLecture = await request.get(
+		`${ORIGIN}/api/biology-lecture/${firstSection.id}/no-such-unit/short.mp4`,
+		{ headers: { host: "biology.paulpan.net" } },
+	);
+	expect(unknownLecture.status()).toBe(404);
 });
 
 test("quiz session survives refresh", async ({ page }) => {

@@ -9,10 +9,10 @@ import {
   artUnitMeta,
   loadArtUnit,
 } from '@/lib/art/content'
-import { artImagesForUnit } from '@/lib/art/images'
+import { artImagesForUnit } from '@/lib/art/image-data'
 import { artLectureFor } from '@/lib/art/lecture'
 import { artSectionByNumber, artSectionBySlug } from '@/lib/art/sections'
-import { ART_SOURCE_BY_ID } from '@/lib/art/sources'
+import { loadArtSourceById } from '@/lib/art/sources'
 import { assertArtHost } from '@/lib/study/host-guard'
 import { artHomeHref } from '@/lib/study/hosts'
 import { artMetadata } from '@/lib/study/page-meta'
@@ -56,10 +56,11 @@ export default async function Page({
   collect(unit.cards)
   collect(unit.quiz)
 
+  const sourceById = await loadArtSourceById()
   const sourceLabels: Record<string, string> = {}
   const references: { id: string; label: string; url?: string }[] = []
   for (const id of [...citedIds].sort()) {
-    const source = ART_SOURCE_BY_ID.get(id)
+    const source = sourceById.get(id)
     if (!source) continue
     sourceLabels[id] = `${source.author} (${source.year}), ${source.title}`
     references.push({
@@ -100,7 +101,7 @@ export default async function Page({
       homeHref={artHomeHref((await headers()).get('host') ?? '')}
       sourceLabels={sourceLabels}
       references={references}
-      images={artImagesForUnit(unitId)}
+      images={await artImagesForUnit(unitId)}
       lecture={artLectureFor(unitId) ?? null}
       prerequisites={prerequisites}
       prev={prev}

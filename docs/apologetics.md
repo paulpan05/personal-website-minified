@@ -39,8 +39,8 @@ with a narrated slide lecture per unit (below).
   No aggregate assessment page exists (removed Dec 28, 2026;
   test-enforced 404 + no home link).
 - **Unit** (`/apologetics/<unit>`): plain-English **entry layer**
-  first (`src/lib/apologetics/entry/track-*.ts`, attached in
-  `content.ts`): why it matters, what your friend might say, short
+  first (entry map in `public/apologetics-content/track-*.json`,
+  assembled in `content.ts`): why it matters, what your friend might say, short
   answer, what you can say / not claim, 60-second version, where
   this lands in plain prose, glossary terms defined. Then optional
   lecture, then **Go deeper** study layer: strongest objections
@@ -52,7 +52,7 @@ with a narrated slide lecture per unit (below).
   from the unit's cited bullets/how-to-say/honest-limits; hedges
   preserved. The readability gate (`readability.ts`, test-enforced
   incl. known-bad mutations) caps entry words/sentences, bans
-  undefined jargon (glossary in `glossary.ts`), process narration,
+  undefined jargon (glossary in `public/apologetics-content/glossary.json`), process narration,
   verdict stamps, and claim-status label words. First
   flashcard/quiz item per unit is
   entry-derived (plain takeaway / what-not-to-claim); the rest of
@@ -196,14 +196,16 @@ Only cited verses ship: `scripts/generate-bsb-verses.mjs`
 parses every cited locator (ranges, comma lists, cross-chapter,
 whole chapters/books, `;` continuations, `Psalms`->`Psalm`,
 annotations stripped), fails on any unresolved locator, and writes
-the deduped verses + locator map to the generated
-`src/lib/apologetics/bsb-verses.ts` with retrieval date and source
-SHA-256 in its header/meta. The data is a lazy-loaded chunk fetched
-on first expand, never in the initial bundle; long expansions
+the deduped verses + locator map to
+`public/apologetics-content/bsb.json` with retrieval date and source
+SHA-256 in its meta (and regenerates the content pin). The corpus
+ships as static assets loaded server-side through the ASSETS
+binding (Physics #206 pattern; raw `/apologetics-content/*` 404s);
+pages pass exactly the cited BSB subset to the client. Long expansions
 render capped with a show-all control. Verses the BSB omits (empty
 rows in the source) render as an explicit "omitted in BSB" note —
-never substituted from another translation — and a failed load
-degrades to a reference-only note. `npm run citations` and
+never substituted from another translation — and an unmapped
+locator degrades to a reference-only note. `npm run citations` and
 `tests/apologetics.spec.ts` gate that every cited locator resolves
 in the generated data, so adding a Scripture citation means
 rerunning `npm run bsb`.

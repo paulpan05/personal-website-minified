@@ -2,7 +2,11 @@ import type { Metadata } from 'next'
 import { headers } from 'next/headers'
 import { notFound } from 'next/navigation'
 import { ApologeticsUnitPage } from '@/components/Apologetics/ApologeticsApp'
-import { apologeticsUnit } from '@/lib/apologetics/content'
+import { BsbDataProvider } from '@/components/Apologetics/ScriptureCitation'
+import {
+  apologeticsUnitMeta,
+  loadApologeticsUnit,
+} from '@/lib/apologetics/content'
 import { apologeticsUnitExtras } from '@/lib/apologetics/view'
 import { assertApologeticsHost } from '@/lib/study/host-guard'
 import { apologeticsHomeHref } from '@/lib/study/hosts'
@@ -14,7 +18,7 @@ export async function generateMetadata({
 }: {
   params: Promise<{ unit: string }>
 }): Promise<Metadata> {
-  const unit = apologeticsUnit((await params).unit)
+  const unit = apologeticsUnitMeta((await params).unit)
   return {
     title: unit ? `${unit.title} · Apologetics` : 'Apologetics',
     description: unit?.summary,
@@ -28,13 +32,18 @@ export default async function Page({
   params: Promise<{ unit: string }>
 }) {
   await assertApologeticsHost()
-  const unit = apologeticsUnit((await params).unit)
+  const unit = await loadApologeticsUnit((await params).unit)
   if (!unit) notFound()
+  const extras = await apologeticsUnitExtras(unit)
   return (
-    <ApologeticsUnitPage
-      unit={unit}
-      {...apologeticsUnitExtras(unit)}
-      homeHref={apologeticsHomeHref((await headers()).get('host') ?? '')}
-    />
+    <BsbDataProvider data={extras.bsb}>
+      <ApologeticsUnitPage
+        unit={unit}
+        trackTitle={extras.trackTitle}
+        lecture={extras.lecture}
+        glossaryTerms={extras.glossaryTerms}
+        homeHref={apologeticsHomeHref((await headers()).get('host') ?? '')}
+      />
+    </BsbDataProvider>
   )
 }

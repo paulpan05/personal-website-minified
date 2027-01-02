@@ -1,16 +1,26 @@
 import {
   APOLOGETICS_TRACKS,
-  APOLOGETICS_UNITS,
+  APOLOGETICS_UNIT_META,
+  loadApologeticsBsb,
+  loadApologeticsUnits,
+  type ApologeticsBsbData,
 } from '@/lib/apologetics/content'
-import { apologeticsLectureFor } from '@/lib/apologetics/lecture'
+import {
+  glossaryByTerm,
+  loadApologeticsGlossary,
+  type GlossaryTerm,
+} from '@/lib/apologetics/glossary'
+import {
+  apologeticsLectureFor,
+  type ApologeticsLectureEntry,
+} from '@/lib/apologetics/lecture'
 import {
   START_HERE,
   apologeticsCardPool,
-  entryReadingMinutes,
   objectionIndex,
   type ObjectionIndexEntry,
 } from '@/lib/apologetics/platform'
-import { entryText, wordCount } from '@/lib/apologetics/readability'
+import { entryText, glossaryTermsUsed } from '@/lib/apologetics/readability'
 import type {
   ApologeticsHomeData,
   ApologeticsReviewData,
@@ -21,29 +31,33 @@ import type {
  * Server-side view models for Apologetics client components.
  * Pages build these and pass them as props so ApologeticsApp
  * never imports the full content modules (Worker bundle
- * duplication — see ApologeticsUnitSummary in types.ts).
+ * duplication — see ApologeticsUnitSummary in types.ts). Home
+ * derives from metadata only; review/objections load the full
+ * corpus server-side from static assets.
  */
 
-export function apologeticsHomeData(): ApologeticsHomeData {
+export async function apologeticsHomeData(): Promise<ApologeticsHomeData> {
+  const glossary = await loadApologeticsGlossary()
   return {
     counts: {
-      units: APOLOGETICS_UNITS.length,
-      cards: APOLOGETICS_UNITS.reduce((n, u) => n + u.cards.length, 0),
-      quiz: APOLOGETICS_UNITS.reduce((n, u) => n + u.quiz.length, 0),
-      prompts: APOLOGETICS_UNITS.reduce((n, u) => n + u.prompts.length, 0),
+      units: APOLOGETICS_UNIT_META.length,
+      cards: APOLOGETICS_UNIT_META.reduce((n, u) => n + u.cards, 0),
+      quiz: APOLOGETICS_UNIT_META.reduce((n, u) => n + u.quiz, 0),
+      prompts: APOLOGETICS_UNIT_META.reduce((n, u) => n + u.prompts, 0),
     },
-    objectionCount: objectionIndex(APOLOGETICS_UNITS).length,
+    objectionCount: APOLOGETICS_UNIT_META.reduce(
+      (n, u) => n + u.objections,
+      0,
+    ),
     startHere: START_HERE.flatMap((step) => {
-      const unit = APOLOGETICS_UNITS.find((u) => u.id === step.unitId)
+      const unit = APOLOGETICS_UNIT_META.find((u) => u.id === step.unitId)
       if (!unit) return []
       return [
         {
           unitId: step.unitId,
           note: step.note,
           title: unit.title,
-          readingMinutes: unit.entry
-            ? entryReadingMinutes(wordCount(entryText(unit.entry)))
-            : null,
+          readingMinutes: unit.readingMinutes,
         },
       ]
     }),
@@ -52,36 +66,94 @@ export function apologeticsHomeData(): ApologeticsHomeData {
       title: track.title,
       summary: track.summary,
       plannedTopics: track.plannedTopics,
-      units: APOLOGETICS_UNITS.filter((u) => u.trackId === track.id).map(
+      units: APOLOGETICS_UNIT_META.filter((u) => u.trackId === track.id).map(
         (u) => ({ id: u.id, title: u.title, summary: u.summary }),
       ),
     })),
-    cardIds: apologeticsCardPool(APOLOGETICS_UNITS).map((c) => c.id),
+    cardIds: APOLOGETICS_UNIT_META.flatMap((u) => u.cardIds),
+    glossary,
   }
 }
 
-export function apologeticsReviewData(): ApologeticsReviewData {
+/** BSB subset for exactly the locators cited in `items`. */
+export function bsbSubset(
+  data: ApologeticsBsbData,
+  items: readonly unknown[],
+): ApologeticsBsbData {
+  const locators: Record<string, string[]> = {}
+  const verses: Record<string, string | null> = {}
+  const walk = (value: unknown) => {
+    if (Array.isArray(value)) return value.forEach(walk)
+    if (!value || typeof value !== 'object') return
+    const record = value as Record<string, unknown>
+    if (record.sourceId === 'bsb' && typeof record.locator === 'string') {
+      const refs = data.locators[record.locator]
+      if (refs) {
+        locators[record.locator] = refs
+        for (const ref of refs) verses[ref] = data.verses[ref] ?? null
+      }
+    }
+    Object.values(record).forEach(walk)
+  }
+  items.forEach(walk)
+  return { meta: data.meta, verses, locators }
+}
+
+export async function apologeticsReviewData(): Promise<ApologeticsReviewData> {
+  const units = await loadApologeticsUnits()
+  const cards = apologeticsCardPool(units)
   return {
-    cards: apologeticsCardPool(APOLOGETICS_UNITS),
-    unitTitles: APOLOGETICS_UNITS.map((u) => ({ id: u.id, title: u.title })),
-    unitCount: APOLOGETICS_UNITS.length,
+    cards,
+    unitTitles: units.map((u) => ({ id: u.id, title: u.title })),
+    unitCount: units.length,
+    bsb: bsbSubset(await loadApologeticsBsb(), cards),
   }
 }
 
-export function apologeticsObjectionData(): {
+export async function apologeticsObjectionData(): Promise<{
   index: ObjectionIndexEntry[]
   unitCount: number
-} {
+}> {
+  const units = await loadApologeticsUnits()
   return {
-    index: objectionIndex(APOLOGETICS_UNITS),
-    unitCount: APOLOGETICS_UNITS.length,
+    index: objectionIndex(units),
+    unitCount: units.length,
   }
 }
 
-export function apologeticsUnitExtras(unit: ApologeticsUnit) {
+export interface ApologeticsUnitExtras {
+  trackTitle: string
+  lecture: ApologeticsLectureEntry | null
+  glossaryTerms: GlossaryTerm[]
+  bsb: ApologeticsBsbData
+}
+
+export async function apologeticsUnitExtras(
+  unit: ApologeticsUnit,
+): Promise<ApologeticsUnitExtras> {
+  const [lecture, glossary, bsb] = await Promise.all([
+    apologeticsLectureFor(unit.id),
+    loadApologeticsGlossary(),
+    loadApologeticsBsb(),
+  ])
+  const byTerm = glossaryByTerm(glossary)
+  const glossaryTerms = unit.entry
+    ? glossaryTermsUsed(entryText(unit.entry), unit.id, glossary)
+        .map((term) => byTerm.get(term.toLowerCase()))
+        .filter((t): t is GlossaryTerm => Boolean(t))
+    : []
   return {
     trackTitle:
       APOLOGETICS_TRACKS.find((t) => t.id === unit.trackId)?.title ?? '',
-    lecture: apologeticsLectureFor(unit.id) ?? null,
+    lecture: lecture ?? null,
+    glossaryTerms,
+    bsb: bsbSubset(bsb, [unit]),
   }
+}
+
+/** BSB subset for a unit's cards/quiz pages. */
+export async function apologeticsUnitBsb(
+  unit: ApologeticsUnit,
+): Promise<ApologeticsBsbData> {
+  return bsbSubset(await loadApologeticsBsb(), [unit])
 }

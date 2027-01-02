@@ -7,6 +7,11 @@
  * screen hit — a flagged screen needs a recorded resolution, and
  * `describe-and-link` records are never hosted.
  *
+ * Records live in `public/art-content/image-records.json`,
+ * loaded server-side by ./image-data (static assets, never
+ * imported — Worker bundle limit); this module stays client-safe
+ * (types, URL helper, validation only).
+ *
  * Derivatives are pre-generated into private R2 under
  * `art/images/<id>/<kind>.webp` (plus a JPEG at display size,
  * `display.jpg`) and served by /api/art-image;
@@ -14,8 +19,6 @@
  * A record whose derivatives are not yet uploaded renders a
  * graceful fallback (caption, credit, link to the object record).
  */
-
-import { ART_IMAGE_RECORDS_DATA } from './image-records'
 
 export const ART_IMAGE_LICENSE_ALLOWLIST = [
   'CC0',
@@ -97,45 +100,6 @@ export interface ArtImageRecord {
     answerLeak: boolean
   }
   screens: Record<ArtScreenKey, ArtProtocolScreen>
-}
-
-/**
- * Rights-cleared records (118: Wave A 56 in sections 1, 2, 3, 4,
- * 10; Wave B+C 62 in sections 5, 6, 8, 9, 11, 12, 13). Generated
- * data lives in ./image-records so this module's
- * client-imported helpers stay small; the records themselves are
- * only reached through the functions below on the server and in
- * tests. Derivatives are uploaded to R2 before records land here
- * (manifest last), so a listed record's thumb/display/zoom serve
- * real objects; the component fallback covers transient failures.
- */
-export const ART_IMAGE_RECORDS: ArtImageRecord[] = ART_IMAGE_RECORDS_DATA
-
-export function artImagesForUnit(unitId: string): ArtImageRecord[] {
-  return ART_IMAGE_RECORDS.filter((r) => r.unitIds.includes(unitId))
-}
-
-export function artImageById(id: string): ArtImageRecord | undefined {
-  return ART_IMAGE_RECORDS.find((r) => r.id === id)
-}
-
-/** Derivative kinds the /api/art-image route may serve for a record. */
-export function parseArtImageKey(
-  id: string,
-  kind: string,
-): { key: string; contentType: string } | null {
-  const record = artImageById(id)
-  if (!record) return null
-  const candidates = record.file.derivatives.filter((d) => d.kind === kind)
-  if (candidates.length === 0) return null
-  // Display ships as JPEG + WebP; serve the JPEG (the route's
-  // long-standing display contract). Thumb/zoom are WebP-only.
-  const derivative =
-    candidates.find((d) => d.r2Key.endsWith('.jpg')) ?? candidates[0]
-  const contentType = derivative.r2Key.endsWith('.webp')
-    ? 'image/webp'
-    : 'image/jpeg'
-  return { key: derivative.r2Key, contentType }
 }
 
 export function artImageUrl(id: string, kind: ArtImageDerivativeKind): string {

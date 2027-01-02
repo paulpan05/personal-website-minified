@@ -2,6 +2,10 @@ import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import StudyGate from '@/components/Study/StudyGate'
 import { EconomicsProblem } from '@/components/Economics/EconomicsSection'
+import {
+  loadEconomicsRubrics,
+  loadEconomicsSection,
+} from '@/lib/economics/unit-data'
 import { assertEconomicsHost } from '@/lib/study/host-guard'
 import { studyMetadata } from '@/lib/study/page-meta'
 import {
@@ -31,6 +35,11 @@ export default async function EconomicsProblemPage({ params }: Params) {
   const { section: slug, itemId } = await params
   const section = liveEconomicsSectionBySlug(slug)
   if (!section) notFound()
+  const [content, rubrics] = await Promise.all([
+    loadEconomicsSection(section.number),
+    loadEconomicsRubrics(section.number),
+  ])
+  if (!content) notFound()
   return (
     <StudyGate
       backHref={`${economicsSectionRoute(section)}?tab=practice`}
@@ -43,7 +52,7 @@ export default async function EconomicsProblemPage({ params }: Params) {
         </p>
       }
     >
-      <EconomicsProblem section={section} promptId={itemId} />
+      <EconomicsProblem section={section} promptId={itemId} content={content} rubrics={rubrics} />
     </StudyGate>
   )
 }
