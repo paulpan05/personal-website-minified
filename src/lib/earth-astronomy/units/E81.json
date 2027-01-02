@@ -311,7 +311,12 @@
    "kind": "plot",
    "spec": "Log-log scatter x record span years 100 to 10 million (log), y resolution years per sample 1 to 10000 (log): tree rings annual/1000yr, ice cores annual-decadal/800k, corals annual/centuries, speleothems decadal/100k, marine sediment centennial-millennial/millions. Log scales declared.",
    "caption": "Archives trade resolution against span: tree rings are annual but short, sediments span millions of years but smooth signals.",
-   "alt": "Schematic plot figure — Proxy archives by resolution and span: Archives trade resolution against span: tree rings are annual but short, sediments span millions of years but smooth signals."
+   "alt": "Schematic plot figure — Proxy archives by resolution and span: Archives trade resolution against span: tree rings are annual but short, sediments span millions of years but smooth signals.",
+   "labels": {
+    "x": "Record span (years, log scale)",
+    "y": "Resolution (years per sample, log scale)",
+    "series": "Tree rings, ice cores, corals, speleothems and marine sediment"
+   }
   },
   {
    "id": "d2",
@@ -319,7 +324,12 @@
    "kind": "plot",
    "spec": "Dual time series 800 ka to present: Antarctic isotope temperature anomaly degC and bubble CO2 ppm 180-300, glacial minima near 190 ppm and -8 C, interglacial near 280 ppm; modern CO2 about 425 ppm (2024 annual mean) marked off-scale arrow.",
    "caption": "Ice cores show carbon dioxide and Antarctic temperature rising and falling together through glacial cycles.",
-   "alt": "Schematic plot figure — Ice-core carbon dioxide and temperature: Ice cores show carbon dioxide and Antarctic temperature rising and falling together through glacial cycles."
+   "alt": "Schematic plot figure — Ice-core carbon dioxide and temperature: Ice cores show carbon dioxide and Antarctic temperature rising and falling together through glacial cycles.",
+   "labels": {
+    "x": "Age (thousands of years before present)",
+    "y": "CO₂ (ppm) and Antarctic temperature anomaly (°C)",
+    "series": "Glacial minima and interglacials; modern CO₂ off scale"
+   }
   }
  ],
  "code": {

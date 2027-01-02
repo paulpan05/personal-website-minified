@@ -43,6 +43,10 @@ export interface UnitDiagram {
    * disclosure where the values are illustrative. */
   caption: string
   alt: string
+  /** Finished figure-specific in-figure labels: real axis quantities
+   * (x/y, with units) plus a series/legend line, or the actual named
+   * parts/stages. Generic placeholder labels are gate-banned. */
+  labels: { x?: string; y?: string; series?: string; parts?: string[] }
 }
 
 export interface UnitCode {

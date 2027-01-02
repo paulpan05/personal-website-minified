@@ -295,7 +295,12 @@
    "kind": "plot",
    "spec": "X stage h 0-5 m, y discharge Q 0-300 m3/s, log scale declared for y. Curve Q=18*(h-0.4)^1.8 for h>0.4. Pinned pairs (h,Q): (1.0,7.2), (2.0,41.9), (3.2,114.9), (4.0,180.6), (5.0,280.7). Mark bankfull stage 3.2 m, Q about 115 m3/s; shaded uncertainty band widening above highest measured point at h=4.0 m.",
    "caption": "Stage converts to discharge through a fitted curve whose extrapolation is uncertain.",
-   "alt": "Schematic plot figure \u2014 Rating curve and bankfull: Stage converts to discharge through a fitted curve whose extrapolation is uncertain."
+   "alt": "Schematic plot figure — Rating curve and bankfull: Stage converts to discharge through a fitted curve whose extrapolation is uncertain.",
+   "labels": {
+    "x": "Stage h (m)",
+    "y": "Discharge Q (m³/s, log scale)",
+    "series": "Rating curve; bankfull stage marked; extrapolation uncertainty shaded"
+   }
   },
   {
    "id": "d2",
@@ -303,7 +308,15 @@
    "kind": "cross-section",
    "spec": "Three schematic channel cross-sections, common scale width 0-60 m, depth 0-6 m: meandering single thread 30 m wide, 4 m deep with point bar; braided threads 5-12 m wide, 1-2 m deep around bars across 60 m; incised armored channel 20 m wide, 6 m deep. Annotate supply versus capacity arrows and bank strength. Label schematic dimensions.",
    "caption": "Schematic sections: pattern records supply, capacity, and bank resistance, not discharge alone. Values are illustrative, not a measured dataset.",
-   "alt": "Schematic cross-section figure \u2014 Channel pattern and Lane balance: Schematic sections: pattern records supply, capacity, and bank resistance, not discharge alone."
+   "alt": "Schematic cross-section figure — Channel pattern and Lane balance: Schematic sections: pattern records supply, capacity, and bank resistance, not discharge alone.",
+   "labels": {
+    "parts": [
+     "Meandering single thread with point bar",
+     "Braided threads around bars",
+     "Incised armoured channel",
+     "Supply versus capacity"
+    ]
+   }
   }
  ],
  "practice": {

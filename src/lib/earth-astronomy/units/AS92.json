@@ -297,7 +297,12 @@
    "kind": "plot",
    "spec": "x: days since peak -20 to 100, symlog or broken axis declared; y: magnitude offset from peak 0 to 6 (fainter downward, labelled); curves: Type Ia (rise 18 d, decline 0.1 mag/d), core-collapse plateau, kilonova (peak 1 d, fade ~1 mag/d), GRB afterglow power-law, tidal disruption (slow, months); schematic templates labelled.",
    "caption": "Timescale and decline rate separate transient classes before spectra exist. Schematic figure with illustrative values, not a measured dataset.",
-   "alt": "Schematic plot figure — Transient light-curve zoo: Timescale and decline rate separate transient classes before spectra exist."
+   "alt": "Schematic plot figure — Transient light-curve zoo: Timescale and decline rate separate transient classes before spectra exist.",
+   "labels": {
+    "x": "Days since peak",
+    "y": "Magnitude offset from peak (fainter downward)",
+    "series": "Type Ia, core-collapse plateau, kilonova, GRB afterglow, tidal disruption"
+   }
   },
   {
    "id": "d2",
@@ -305,7 +310,12 @@
    "kind": "plot",
    "spec": "x: g-r colour -0.5 to 2.0 mag; y: absolute magnitude -22 to -12 (brighter up, labelled); tracks: Type Ia loop, kilonova fast redward dive, superluminous supernova bright blue, tidal disruption blue nuclear; arrows show time direction; schematic tracks labelled.",
    "caption": "Colour evolution plus peak luminosity classify transients that single-band light curves confuse. Schematic figure with illustrative values, not a measured dataset.",
-   "alt": "Schematic plot figure — Colour-magnitude evolution: Colour evolution plus peak luminosity classify transients that single-band light curves confuse."
+   "alt": "Schematic plot figure — Colour-magnitude evolution: Colour evolution plus peak luminosity classify transients that single-band light curves confuse.",
+   "labels": {
+    "x": "g−r colour (magnitudes)",
+    "y": "Absolute magnitude (brighter upward)",
+    "series": "Type Ia loop, kilonova redward dive, superluminous supernova, tidal disruption"
+   }
   }
  ],
  "code": {

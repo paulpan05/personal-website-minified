@@ -315,7 +315,12 @@
    "kind": "plot",
    "spec": "Computed plot: x-axis pH 7.4-8.6, y-axis fraction of DIC 0-1; curves for dissolved CO2, bicarbonate, carbonate from equilibrium constants pK1=5.85, pK2=8.92 at surface conditions; mark preindustrial pH 8.2 and current 8.1 vertical lines, annotate carbonate fraction falling. Linear axes.",
    "caption": "As pH falls, carbonate ion fraction declines while bicarbonate dominates dissolved inorganic carbon.",
-   "alt": "Schematic plot figure — Carbonate speciation versus pH: As pH falls, carbonate ion fraction declines while bicarbonate dominates dissolved inorganic carbon."
+   "alt": "Schematic plot figure — Carbonate speciation versus pH: As pH falls, carbonate ion fraction declines while bicarbonate dominates dissolved inorganic carbon.",
+   "labels": {
+    "x": "pH",
+    "y": "Fraction of dissolved inorganic carbon",
+    "series": "Dissolved CO₂, bicarbonate and carbonate; preindustrial and current pH marked"
+   }
   },
   {
    "id": "d2",
@@ -323,7 +328,15 @@
    "kind": "budget",
    "spec": "Budget diagram boxes with fluxes in petagrams carbon per year, circa recent decades: atmosphere to ocean uptake about 2.5 net, gross air-sea exchange about 80 each way, biological pump export 5-10, deep storage inventory labelled cumulative about 160 Pg C over 1850-2019, sediment burial about 0.2; arrow widths schematic, not to scale (gross fluxes would dwarf net uptake); values labelled, circa recent decades per IPCC AR6.",
    "caption": "Approximate budget, arrows not to scale: gross exchanges dwarf net uptake; the ocean stores a large cumulative share of human emissions. Schematic figure with illustrative values, not a measured dataset.",
-   "alt": "Schematic budget figure — Ocean carbon budget schematic: Approximate budget, arrows not to scale: gross exchanges dwarf net uptake; the ocean stores a large cumulative share of human emissions."
+   "alt": "Schematic budget figure — Ocean carbon budget schematic: Approximate budget, arrows not to scale: gross exchanges dwarf net uptake; the ocean stores a large cumulative share of human emissions.",
+   "labels": {
+    "parts": [
+     "Gross air–sea exchange about 80 Pg C/yr each way",
+     "Net ocean uptake about 2.5 Pg C/yr",
+     "Biological pump export",
+     "Deep storage and sediment burial"
+    ]
+   }
   }
  ],
  "code": {

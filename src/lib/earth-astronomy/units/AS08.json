@@ -327,7 +327,12 @@
    "kind": "profile",
    "spec": "Radial PSF profile log intensity vs arcsec 0-2; seeing Gaussian FWHM 0.8 arcsec, AO core FWHM 0.05 arcsec with halo, diffraction Airy pattern; annotate Strehl peak ratio.",
    "caption": "Adaptive optics concentrates light into a diffraction core inside the seeing halo.",
-   "alt": "Schematic profile figure — Seeing disc versus diffraction core: Adaptive optics concentrates light into a diffraction core inside the seeing halo."
+   "alt": "Schematic profile figure — Seeing disc versus diffraction core: Adaptive optics concentrates light into a diffraction core inside the seeing halo.",
+   "labels": {
+    "x": "Radius from star centre (arcsec)",
+    "y": "Intensity (log scale)",
+    "series": "Seeing disc, adaptive-optics core with halo, diffraction Airy pattern"
+   }
   },
   {
    "id": "d2",
@@ -335,7 +340,12 @@
    "kind": "map",
    "spec": "uv plane axes in millions of wavelengths; points tracing elliptical arcs from Earth rotation for 6 baselines; conjugate points mirrored; mark max baseline resolution lambda/B.",
    "caption": "Each baseline samples one Fourier component; rotation fills the uv plane.",
-   "alt": "Schematic map figure — uv coverage of an interferometer: Each baseline samples one Fourier component; rotation fills the uv plane."
+   "alt": "Schematic map figure — uv coverage of an interferometer: Each baseline samples one Fourier component; rotation fills the uv plane.",
+   "labels": {
+    "x": "u baseline coordinate (millions of wavelengths)",
+    "y": "v baseline coordinate (millions of wavelengths)",
+    "series": "Earth-rotation tracks for six baselines and conjugate points"
+   }
   }
  ],
  "practice": {

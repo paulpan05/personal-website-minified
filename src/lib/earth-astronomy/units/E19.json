@@ -303,7 +303,12 @@
    "kind": "profile",
    "spec": "x: differential stress MPa 0-600; y: depth 0-40 km inverted; brittle line rising with depth, ductile curves for quartz/feldspar/olivine falling with T; mark brittle-ductile transition 10-15 km, earthquake zone",
    "caption": "Strength peaks mid-crust where brittle and ductile curves cross.",
-   "alt": "Schematic profile figure \u2014 Yield strength envelope: Strength peaks mid-crust where brittle and ductile curves cross."
+   "alt": "Schematic profile figure — Yield strength envelope: Strength peaks mid-crust where brittle and ductile curves cross.",
+   "labels": {
+    "x": "Differential stress (MPa)",
+    "y": "Depth (km, increasing downward)",
+    "series": "Brittle strength rising, ductile strength falling; brittle–ductile transition marked"
+   }
   },
   {
    "id": "d2",
@@ -311,7 +316,12 @@
    "kind": "plot",
    "spec": "x: normal stress MPa 0-300; y: shear stress MPa 0-150; Mohr circles for increasing differential stress touching Coulomb line tau=C+mu sigma_n; show pore pressure shifting circle left",
    "caption": "Failure when circle touches envelope; fluids shift effective stress toward failure.",
-   "alt": "Schematic plot figure \u2014 Mohr circle failure diagram: Failure when circle touches envelope; fluids shift effective stress toward failure."
+   "alt": "Schematic plot figure — Mohr circle failure diagram: Failure when circle touches envelope; fluids shift effective stress toward failure.",
+   "labels": {
+    "x": "Normal stress (MPa)",
+    "y": "Shear stress (MPa)",
+    "series": "Mohr circles growing to the Coulomb failure line; pore pressure shifts circles left"
+   }
   }
  ],
  "practice": {

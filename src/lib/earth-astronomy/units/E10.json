@@ -305,7 +305,12 @@
    "kind": "plot",
    "spec": "Table-plot rows quartz, feldspar, calcite, mica, amphibole, pyroxene, olivine, magnetite, pyrite; columns Mohs hardness 1-10 bar, cleavage count symbol, streak colour chip, specific gravity value 2.6-5.2.",
    "caption": "Combined properties separate look-alike minerals reliably.",
-   "alt": "Schematic plot figure — Property chart for common minerals: Combined properties separate look-alike minerals reliably."
+   "alt": "Schematic plot figure — Property chart for common minerals: Combined properties separate look-alike minerals reliably.",
+   "labels": {
+    "x": "Mohs hardness",
+    "y": "Mineral",
+    "series": "Quartz, feldspar, calcite, mica, amphibole, pyroxene, olivine, magnetite, pyrite"
+   }
   },
   {
    "id": "d2",
@@ -313,7 +318,15 @@
    "kind": "cross-section",
    "spec": "Crystal cross-sections showing feldspar cleavages at 90 degrees, amphibole at 120/60 degrees, mica single sheet cleavage, quartz conchoidal fracture; angles labelled in degrees.",
    "caption": "Cleavage angles fingerprint chain and framework silicates.",
-   "alt": "Schematic cross-section figure — Cleavage angle geometry: Cleavage angles fingerprint chain and framework silicates."
+   "alt": "Schematic cross-section figure — Cleavage angle geometry: Cleavage angles fingerprint chain and framework silicates.",
+   "labels": {
+    "parts": [
+     "Feldspar cleavages at 90°",
+     "Amphibole cleavages at 120°/60°",
+     "Mica single sheet cleavage",
+     "Quartz conchoidal fracture"
+    ]
+   }
   }
  ],
  "code": null,

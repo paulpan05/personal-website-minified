@@ -314,7 +314,12 @@
    "kind": "cross-section",
    "spec": "Computed cross-section: x-axis distance across current 0-200 km, y-axis depth 0-1000 m downward; sea-surface height line falling 1.0 m from south (left, warm) to north (right, cold) using eta(x)=0.5*tanh((100-x)/30) metres; schematic isotherms (20, 15, 10, 5 degrees Celsius) sloping upward toward cold side; arrows into page sized by geostrophic speed from thermal wind, peak about 1.6 m/s at surface core, from (g/f)|d-eta/dx| with f=1.0e-4 per second. Label high water on right of flow for Northern Hemisphere eastward current.",
    "caption": "Schematic cross-section: a one-metre sea-surface drop across a front implies a swift current flowing along, not down, the slope. Values are illustrative, not a measured dataset.",
-   "alt": "Schematic cross-section figure \u2014 Sea-surface slope and geostrophic flow: Schematic cross-section: a one-metre sea-surface drop across a front implies a swift current flowing along, not down, the slope."
+   "alt": "Schematic cross-section figure — Sea-surface slope and geostrophic flow: Schematic cross-section: a one-metre sea-surface drop across a front implies a swift current flowing along, not down, the slope.",
+   "labels": {
+    "x": "Distance across the current (km)",
+    "y": "Depth (m, increasing downward)",
+    "series": "Sea-surface slope, sloping isotherms and geostrophic flow along the front"
+   }
   },
   {
    "id": "d2",
@@ -322,7 +327,14 @@
    "kind": "map",
    "spec": "Map schematic 20-45N, 80-40W equirectangular with scale bar and north arrow: dynamic-height contours 0-1.2 m at 0.1 m interval forming closed clockwise gyre, contours tightly packed along western boundary indicating swift Gulf Stream, sparse in interior; annotate contour spacing inversely proportional to speed.",
    "caption": "Schematic map: tightly packed height contours mark the swift western boundary current; sparse contours mark slow interior flow. Values are illustrative, not a measured dataset.",
-   "alt": "Schematic map figure \u2014 Dynamic height map of a gyre: Schematic map: tightly packed height contours mark the swift western boundary current; sparse contours mark slow interior flow."
+   "alt": "Schematic map figure — Dynamic height map of a gyre: Schematic map: tightly packed height contours mark the swift western boundary current; sparse contours mark slow interior flow.",
+   "labels": {
+    "parts": [
+     "Closed dynamic-height contours of the gyre",
+     "Tight contours at the Gulf Stream",
+     "Sparse contours in the slow interior"
+    ]
+   }
   }
  ],
  "code": {

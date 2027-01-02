@@ -300,7 +300,15 @@
    "kind": "map",
    "spec": "Plan-view map, x -1000 to 1000 m, y -600 to 600 m, north arrow and scale bar: regional flow left to right, well at origin pumping 0.05 m3/s, capture-zone boundary widening upstream to 500 m total width, stagnation point 80 m downstream, head contours bending toward well.",
    "caption": "The capture zone is a swath upstream, not a circle; its width follows rate over regional flux.",
-   "alt": "Schematic map figure — Cone of depression and capture zone: The capture zone is a swath upstream, not a circle; its width follows rate over regional flux."
+   "alt": "Schematic map figure — Cone of depression and capture zone: The capture zone is a swath upstream, not a circle; its width follows rate over regional flux.",
+   "labels": {
+    "parts": [
+     "Regional flow left to right",
+     "Pumping well at origin",
+     "Capture zone widening upstream",
+     "Stagnation point downstream"
+    ]
+   }
   },
   {
    "id": "d2",
@@ -308,7 +316,12 @@
    "kind": "plot",
    "spec": "Semi-log plot, time 1 to 10000 minutes log x-axis declared, drawdown 0-6 m y-axis: Theis curve straightening to Cooper-Jacob line slope 1.2 m per log cycle, dashed variants steepening for no-flow boundary and flattening for recharge boundary after 1000 minutes.",
    "caption": "Slope per log cycle gives transmissivity; late bending diagnoses boundaries.",
-   "alt": "Schematic plot figure — Drawdown versus log time: Slope per log cycle gives transmissivity; late bending diagnoses boundaries."
+   "alt": "Schematic plot figure — Drawdown versus log time: Slope per log cycle gives transmissivity; late bending diagnoses boundaries.",
+   "labels": {
+    "x": "Time since pumping began (minutes, log scale)",
+    "y": "Drawdown (m)",
+    "series": "Theis curve straightening to Cooper–Jacob line; boundary effects bending late"
+   }
   }
  ],
  "code": {

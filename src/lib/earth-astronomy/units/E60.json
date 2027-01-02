@@ -301,7 +301,12 @@
    "kind": "profile",
    "spec": "Illustrative schematic profiles, not a measured cast: depth 0-1000 m vertical; temperature 26 C at the surface falling through a thermocline at 100-600 m to 4 C; salinity 36 at the surface, minimum 34.5 at 800 m; density anomaly 24 at the surface rising to 27.5. Three panels sharing the depth axis, mixed layer shaded over the top 60 m. The figure is labelled 'illustrative profile'.",
    "caption": "Illustrative schematic profile, not measured data: a warm surface layer, sharp thermocline and pycnocline, and cold deep water define the stratification. Values are illustrative, not a measured dataset.",
-   "alt": "Schematic profile figure — Illustrative temperature, salinity, density profiles: Illustrative schematic profile, not measured data: a warm surface layer, sharp thermocline and pycnocline, and cold deep water define the stratification."
+   "alt": "Schematic profile figure — Illustrative temperature, salinity, density profiles: Illustrative schematic profile, not measured data: a warm surface layer, sharp thermocline and pycnocline, and cold deep water define the stratification.",
+   "labels": {
+    "x": "Temperature, salinity and density anomaly",
+    "y": "Depth (m, increasing downward)",
+    "series": "Mixed layer, thermocline and pycnocline, cold deep water"
+   }
   },
   {
    "id": "d2",
@@ -309,7 +314,12 @@
    "kind": "plot",
    "spec": "Schematic temperature-salinity diagram with illustrative coordinates: salinity 33-37 g/kg x-axis, temperature -2 to 28 C y-axis; curved density-anomaly contours 24-28; an illustrative warm salty surface-water cluster centred near salinity 36.0, temperature 24 C; an illustrative cold deep-water cluster centred near salinity 34.8, temperature 3 C; a straight mixing line between illustrative end members (35.8 g/kg, 18 C) and (34.6 g/kg, 2 C); a cabbeling arrow from the mixing-line midpoint toward higher density. The figure is labelled 'schematic'.",
    "caption": "Schematic temperature-salinity diagram with illustrative water-mass clusters: water masses fingerprint formation conditions, and mixing lines and density contours are read off the diagram. Values are illustrative, not a measured dataset.",
-   "alt": "Schematic plot figure — Temperature-salinity diagram (schematic): Schematic temperature-salinity diagram with illustrative water-mass clusters: water masses fingerprint formation conditions, and mixing lines and density contours are read off the diagram."
+   "alt": "Schematic plot figure — Temperature-salinity diagram (schematic): Schematic temperature-salinity diagram with illustrative water-mass clusters: water masses fingerprint formation conditions, and mixing lines and density contours are read off the diagram.",
+   "labels": {
+    "x": "Salinity (g/kg)",
+    "y": "Temperature (°C)",
+    "series": "Density contours, warm salty and cold deep water masses, mixing line"
+   }
   }
  ],
  "code": {

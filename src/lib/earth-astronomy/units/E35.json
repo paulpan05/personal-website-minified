@@ -310,7 +310,14 @@
    "kind": "map",
    "spec": "Three world maps Mollweide projection, scale bar, north arrow: Triassic 220 Ma Pangea intact, Jurassic 170 Ma Central Atlantic opening, Cretaceous 90 Ma South Atlantic open and India rafting north, continents labelled, spreading ridges marked. Latitude lines every 30 degrees.",
    "caption": "Pangea fragmented progressively into the modern continental arrangement.",
-   "alt": "Schematic map figure \u2014 Pangea breakup sequence: Pangea fragmented progressively into the modern continental arrangement."
+   "alt": "Schematic map figure — Pangea breakup sequence: Pangea fragmented progressively into the modern continental arrangement.",
+   "labels": {
+    "parts": [
+     "Triassic: Pangea intact",
+     "Jurassic: Central Atlantic opening",
+     "Cretaceous: South Atlantic open, India rafting north"
+    ]
+   }
   },
   {
    "id": "d2",
@@ -318,7 +325,12 @@
    "kind": "plot",
    "spec": "Plot x axis age 250 to 66 Ma reversed, left y axis sea level relative present 0 to 250 m schematic curve rising to Cretaceous highstand, not a data compilation,, right y axis carbon dioxide 0 to 2500 ppm proxy band shaded with uncertainty, oceanic anoxic events marked at 120 and 94 Ma.",
    "caption": "Warm greenhouse conditions and high sea level characterized much of the Mesozoic. Schematic figure with illustrative values, not a measured dataset.",
-   "alt": "Schematic plot figure \u2014 Sea level and carbon dioxide through the Mesozoic: Warm greenhouse conditions and high sea level characterized much of the Mesozoic."
+   "alt": "Schematic plot figure — Sea level and carbon dioxide through the Mesozoic: Warm greenhouse conditions and high sea level characterized much of the Mesozoic.",
+   "labels": {
+    "x": "Age (Ma before present, reversed)",
+    "y": "Sea level relative to present (m) and CO₂ (ppm)",
+    "series": "Cretaceous sea-level highstand; oceanic anoxic events marked"
+   }
   }
  ],
  "code": null,

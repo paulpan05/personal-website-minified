@@ -304,7 +304,12 @@
    "kind": "budget",
    "spec": "Stacked bar for a cluster with M500 = 5e14 solar masses: stars 1e13 (2 percent), hot gas 6e13 (12 percent), dark matter 4.3e14 (86 percent). Linear mass axis in solar masses with percentage labels; second bar shows cosmic baryon fraction 0.156 for comparison.",
    "caption": "Gas outweighs stars severalfold, yet both together are only about 15 percent of cluster mass.",
-   "alt": "Schematic budget figure — Mass components within r500: Gas outweighs stars severalfold, yet both together are only about 15 percent of cluster mass."
+   "alt": "Schematic budget figure — Mass components within r500: Gas outweighs stars severalfold, yet both together are only about 15 percent of cluster mass.",
+   "labels": {
+    "x": "Cluster mass within r₅₀₀, and cosmic average",
+    "y": "Mass fraction (stacked)",
+    "series": "Stars, hot gas and dark matter fractions"
+   }
   },
   {
    "id": "d2",
@@ -312,7 +317,12 @@
    "kind": "profile",
    "spec": "Plot radius 0.1 to 2 Mpc (log) versus enclosed mass 10^13 to 10^15 solar masses (log). Series computed from M(r) = -(kT r / G mu m_p)(d ln rho/d ln r + d ln T/d ln r) with kT = 8 keV falling to 5 keV, density slope -1 to -2.5; mark r500 and r200; shaded band plus/minus 20 percent for non-thermal pressure bias.",
    "caption": "Enclosed mass grows with radius; hydrostatic estimates carry a systematic band from non-thermal pressure.",
-   "alt": "Schematic profile figure — Hydrostatic mass profile from temperature and density slopes: Enclosed mass grows with radius; hydrostatic estimates carry a systematic band from non-thermal pressure."
+   "alt": "Schematic profile figure — Hydrostatic mass profile from temperature and density slopes: Enclosed mass grows with radius; hydrostatic estimates carry a systematic band from non-thermal pressure.",
+   "labels": {
+    "x": "Radius (Mpc, log scale)",
+    "y": "Enclosed mass (solar masses, log scale)",
+    "series": "Hydrostatic mass profile with non-thermal-pressure bias band; r₅₀₀ and r₂₀₀ marked"
+   }
   }
  ],
  "code": {

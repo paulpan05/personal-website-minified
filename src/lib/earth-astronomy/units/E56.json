@@ -300,7 +300,12 @@
    "kind": "profile",
    "spec": "Depth 0-200 m vertical axis, velocity 0-60 m/yr horizontal: deformation-only curve u(z) rising from 0 at bed to 40 m/yr at surface, steepest near bed (Glen exponent 3 profile), depth-average 32 m/yr marked; sliding case offset by 20 m/yr at bed reaching 60 at surface, depth-average 52 m/yr marked.",
    "caption": "Deformation shears most near the bed; sliding adds a uniform offset.",
-   "alt": "Schematic profile figure — Velocity profile through ice: Deformation shears most near the bed; sliding adds a uniform offset."
+   "alt": "Schematic profile figure — Velocity profile through ice: Deformation shears most near the bed; sliding adds a uniform offset.",
+   "labels": {
+    "x": "Ice velocity (m/yr)",
+    "y": "Depth in ice (m, increasing downward)",
+    "series": "Deformation-only profile against deformation plus basal sliding"
+   }
   },
   {
    "id": "d2",
@@ -308,7 +313,12 @@
    "kind": "plot",
    "spec": "Schematic seasonal cycle, month 1-12 x-axis, velocity m/day left axis 0-2 and melt input mm/day right axis: velocity baseline 0.5, spring speed-up peak 1.8 as melt reaches bed, late-summer decline to 0.7 as channels form, small rain-event spikes. Schematic magnitudes for a temperate valley glacier, not a named glacier.",
    "caption": "Schematic: basal water pressure, tracked by melt timing, modulates sliding seasonally. Values are illustrative, not a measured dataset.",
-   "alt": "Schematic plot figure — Seasonal velocity and melt input: Schematic: basal water pressure, tracked by melt timing, modulates sliding seasonally."
+   "alt": "Schematic plot figure — Seasonal velocity and melt input: Schematic: basal water pressure, tracked by melt timing, modulates sliding seasonally.",
+   "labels": {
+    "x": "Month",
+    "y": "Glacier velocity (m/day) and melt input (mm/day)",
+    "series": "Spring speed-up as melt reaches the bed, late-summer decline"
+   }
   }
  ],
  "code": {

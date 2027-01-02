@@ -298,7 +298,16 @@
    "kind": "cross-section",
    "spec": "Central black hole and disk, broad-line region sub-pc, dusty torus parsec scale, narrow-line region cone hundreds pc, jet axis vertical; sightlines face-on Type 1, edge-on Type 2, jet-on blazar marked; log radial scale declared.",
    "caption": "Orientation and torus obscuration produce Type 1, Type 2 and blazar views.",
-   "alt": "Schematic cross-section figure — Unified model geometry: Orientation and torus obscuration produce Type 1, Type 2 and blazar views."
+   "alt": "Schematic cross-section figure — Unified model geometry: Orientation and torus obscuration produce Type 1, Type 2 and blazar views.",
+   "labels": {
+    "parts": [
+     "Black hole and accretion disk",
+     "Broad-line region",
+     "Dusty torus",
+     "Narrow-line cone and jet",
+     "Type 1, Type 2 and blazar sightlines"
+    ]
+   }
   },
   {
    "id": "d2",
@@ -306,7 +315,12 @@
    "kind": "plot",
    "spec": "Schematic log-log plot, placements illustrative and not a measured sample: x-axis black hole mass 10⁶–10¹⁰ M☉, y-axis luminosity 10⁴²–10⁴⁹ erg/s, so the Eddington line L_Edd = 1.26×10³⁸(M/M☉) erg/s, reaching 1.26×10⁴⁸ erg/s at 10¹⁰ M☉, stays inside the axes. Illustrative points (mass M☉, luminosity erg/s): Seyferts (10⁷, 10⁴³) and (10⁸, 10⁴⁴), well below the line; quasars (10⁸, 10⁴⁶), (10⁹, 5×10⁴⁷) and (3×10⁹, 10⁴⁸), near the line; Sgr A* at (4×10⁶, 10³⁶) lies below the axis range and is shown by a labelled inset arrow, about 2×10⁻⁹ of Eddington.",
    "caption": "Eddington ratio orders quasars, Seyferts and quiet nuclei. Schematic figure with illustrative values, not a measured dataset.",
-   "alt": "Schematic plot figure — Eddington ratio versus mass: Eddington ratio orders quasars, Seyferts and quiet nuclei."
+   "alt": "Schematic plot figure — Eddington ratio versus mass: Eddington ratio orders quasars, Seyferts and quiet nuclei.",
+   "labels": {
+    "x": "Black hole mass (solar masses, log scale)",
+    "y": "Luminosity (erg/s, log scale)",
+    "series": "Eddington line; quasars near it, Seyferts below, Sgr A* far below"
+   }
   }
  ],
  "code": null,

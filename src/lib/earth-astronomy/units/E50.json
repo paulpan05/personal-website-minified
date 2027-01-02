@@ -308,7 +308,14 @@
    "kind": "cross-section",
    "spec": "Schematic hillslope cross-section, horizontal distance 0-200 m, soil depth 0-2 m with vertical exaggeration, labelled schematic: left panel rainfall intensity 40 mm/h over infiltration capacity 8 mm/h, so 32 mm/h becomes sheet flow; right panel rainfall 10 mm/h over a saturated wedge expanding from the channel at x=190 m upslope 60 m, where the full 10 mm/h becomes saturation-excess runoff. Arrows sized by these stated fluxes in mm/h; subsurface inflow arrow to the wedge labelled qualitative.",
    "caption": "Schematic: runoff starts either where rain outruns intake or where storage fills; location differs. Values are illustrative, not a measured dataset.",
-   "alt": "Schematic cross-section figure — Two runoff mechanisms: Schematic: runoff starts either where rain outruns intake or where storage fills; location differs."
+   "alt": "Schematic cross-section figure — Two runoff mechanisms: Schematic: runoff starts either where rain outruns intake or where storage fills; location differs.",
+   "labels": {
+    "parts": [
+     "Infiltration-excess runoff where rain outruns intake",
+     "Saturation-excess runoff from the saturated wedge",
+     "Subsurface inflow to the wedge"
+    ]
+   }
   },
   {
    "id": "d2",
@@ -316,7 +323,12 @@
    "kind": "plot",
    "spec": "Synthetic computed example: time 0-24 h x-axis, discharge m3/s y-axis; effective rainfall bars 10 mm at 0-2 h and 20 mm at 2-4 h (secondary axis mm); given unit hydrograph ordinates [0,2,5,8,6,4,2,1,0] m3/s per 10 mm in 2 h steps; two lagged scaled direct-runoff responses dashed; summed direct-runoff hydrograph solid, peaking at 22 m3/s at 8 h, matching the code example. The ordinates are a synthetic example.",
    "caption": "Superposing lagged responses builds a multi-pulse flood wave from one unit response. Schematic figure with illustrative values, not a measured dataset.",
-   "alt": "Schematic plot figure — Unit hydrograph convolution: Superposing lagged responses builds a multi-pulse flood wave from one unit response."
+   "alt": "Schematic plot figure — Unit hydrograph convolution: Superposing lagged responses builds a multi-pulse flood wave from one unit response.",
+   "labels": {
+    "x": "Time (hours)",
+    "y": "Discharge (m³/s) and effective rainfall (mm)",
+    "series": "Two lagged unit-hydrograph responses summing to the flood hydrograph"
+   }
   }
  ],
  "code": {

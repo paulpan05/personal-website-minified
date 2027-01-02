@@ -16,7 +16,7 @@
  "entry": {
   "invitation": "Two basalts can look identical and yet carry different chemical fingerprints of where their melt came from. Geochemistry is the art of reading those fingerprints quantitatively.",
   "whyItMatters": "Isotope and trace-element tracers connect laboratory measurement to planetary-scale questions: how the mantle is structured, how oceans circulated, what temperature ancient shells grew at, and where ore metals originated. They are among the few tools that see processes no one can observe directly.",
-  "shortAnswer": "Elements partition between phases according to crystal chemistry: incompatible elements prefer melt, compatible elements prefer crystals, quantified by a partition coefficient. Stable isotopes of the same element, such as oxygen-18 and oxygen-16, fractionate slightly during evaporation, condensation, mineral growth, and photosynthesis, with the size of the effect usually shrinking as temperature rises. Results are reported as delta values in parts per thousand relative to a standard. Radiogenic isotopes, such as strontium-87 grown from rubidium-87 decay, accumulate differently in reservoirs with different parent-to-daughter ratios, so old continental crust, depleted mantle, and enriched mantle carry distinct strontium, neodymium, and lead signatures. Mixing two reservoirs produces curves, not straight lines, in isotope-ratio plots unless concentrations are equal, so quantitative mixing must weight by elemental abundance. Used together \u2014 several isotope systems plus trace elements \u2014 tracers can distinguish source mixing from melting or crystallisation effects, provided alteration, contamination, and analytical blanks are controlled.",
+  "shortAnswer": "Elements partition between phases according to crystal chemistry: incompatible elements prefer melt, compatible elements prefer crystals, quantified by a partition coefficient. Stable isotopes of the same element, such as oxygen-18 and oxygen-16, fractionate slightly during evaporation, condensation, mineral growth, and photosynthesis, with the size of the effect usually shrinking as temperature rises. Results are reported as delta values in parts per thousand relative to a standard. Radiogenic isotopes, such as strontium-87 grown from rubidium-87 decay, accumulate differently in reservoirs with different parent-to-daughter ratios, so old continental crust, depleted mantle, and enriched mantle carry distinct strontium, neodymium, and lead signatures. Mixing two reservoirs produces curves, not straight lines, in isotope-ratio plots unless concentrations are equal, so quantitative mixing must weight by elemental abundance. Used together — several isotope systems plus trace elements — tracers can distinguish source mixing from melting or crystallisation effects, provided alteration, contamination, and analytical blanks are controlled.",
   "canSay": [
    "Delta notation reports isotope ratios in per mil relative to an agreed standard.",
    "Radiogenic isotope ratios fingerprint reservoirs because parent-daughter ratios differ among them.",
@@ -106,7 +106,7 @@
      ]
     },
     {
-     "text": "At equilibrium, heavy isotopes prefer stronger bonds and lower-temperature phases, and fractionation factors shrink toward one as temperature rises, roughly with inverse temperature squared. The oxygen-isotope difference between coexisting quartz and magnetite, or between shell carbonate and seawater, therefore works as a thermometer \u2014 provided later fluids have not reset either phase.",
+     "text": "At equilibrium, heavy isotopes prefer stronger bonds and lower-temperature phases, and fractionation factors shrink toward one as temperature rises, roughly with inverse temperature squared. The oxygen-isotope difference between coexisting quartz and magnetite, or between shell carbonate and seawater, therefore works as a thermometer — provided later fluids have not reset either phase.",
      "claimIds": [
       "C03"
      ],
@@ -160,7 +160,7 @@
      ]
     },
     {
-     "text": "Lead isotopes add time resolution because two uranium parents decay at different rates, and thorium adds a third. Ocean-island basalts define distinct lead-isotope provinces, showing the mantle preserves chemical heterogeneity for billions of years despite convection \u2014 a constraint any mantle-mixing model must satisfy.",
+     "text": "Lead isotopes add time resolution because two uranium parents decay at different rates, and thorium adds a third. Ocean-island basalts define distinct lead-isotope provinces, showing the mantle preserves chemical heterogeneity for billions of years despite convection — a constraint any mantle-mixing model must satisfy.",
      "claimIds": [
       "C06"
      ],
@@ -226,7 +226,7 @@
      ]
     },
     {
-     "text": "Sulfur isotopes in Archean rocks older than about 2.4 billion years show mass-independent fractionation \u2014 anomalies that do not scale with mass difference \u2014 produced by ultraviolet photochemistry in an atmosphere lacking an ozone shield. Its disappearance marks the rise of atmospheric oxygen, one of the clearest geochemical signals in the rock record.",
+     "text": "Sulfur isotopes in Archean rocks older than about 2.4 billion years show mass-independent fractionation — anomalies that do not scale with mass difference — produced by ultraviolet photochemistry in an atmosphere lacking an ozone shield. Its disappearance marks the rise of atmospheric oxygen, one of the clearest geochemical signals in the rock record.",
      "claimIds": [
       "C10"
      ],
@@ -281,7 +281,7 @@
      ]
     },
     {
-     "text": "Tracers also serve applied ends \u2014 provenance of sediment, groundwater age and recharge source, ore-metal origin, and forensic matching of materials \u2014 but each application inherits the same requirements: characterised endmembers, concentration data, and demonstrated freedom from overprinting. The method is only as strong as its endmember sampling.",
+     "text": "Tracers also serve applied ends — provenance of sediment, groundwater age and recharge source, ore-metal origin, and forensic matching of materials — but each application inherits the same requirements: characterised endmembers, concentration data, and demonstrated freedom from overprinting. The method is only as strong as its endmember sampling.",
      "claimIds": [
       "C07",
       "C11"
@@ -301,24 +301,34 @@
    "id": "d1",
    "title": "Strontium-neodymium mantle array",
    "kind": "plot",
-   "spec": "Scatter plot, x-axis 87Sr/86Sr from 0.700 to 0.730, y-axis epsilon Nd from \u221220 to +15. Computed schematic fields: depleted mantle near (0.7025, +10), enriched mantle near (0.7055, 0), old continental crust near (0.720, \u221215), seawater near (0.7092, \u22128). Draw concentration-weighted mixing hyperbola between depleted mantle and crust, curved, plus dashed straight line for comparison. Label fields as schematic.",
+   "spec": "Scatter plot, x-axis 87Sr/86Sr from 0.700 to 0.730, y-axis epsilon Nd from −20 to +15. Computed schematic fields: depleted mantle near (0.7025, +10), enriched mantle near (0.7055, 0), old continental crust near (0.720, −15), seawater near (0.7092, −8). Draw concentration-weighted mixing hyperbola between depleted mantle and crust, curved, plus dashed straight line for comparison. Label fields as schematic.",
    "caption": "Mantle and crust occupy distinct strontium-neodymium fields, and mixing between them follows a curved, concentration-weighted path. Schematic figure with illustrative values, not a measured dataset.",
-   "alt": "Schematic plot figure \u2014 Strontium-neodymium mantle array: Mantle and crust occupy distinct strontium-neodymium fields, and mixing between them follows a curved, concentration-weighted path."
+   "alt": "Schematic plot figure — Strontium-neodymium mantle array: Mantle and crust occupy distinct strontium-neodymium fields, and mixing between them follows a curved, concentration-weighted path.",
+   "labels": {
+    "x": "⁸⁷Sr/⁸⁶Sr",
+    "y": "εNd",
+    "series": "Depleted mantle, enriched mantle, continental crust and seawater; curved mixing path"
+   }
   },
   {
    "id": "d2",
    "title": "Rayleigh rainout isotope depletion",
    "kind": "plot",
-   "spec": "Line plot, x-axis fraction of vapour remaining from 1.0 to 0.05 (reversed), y-axis delta oxygen-18 of vapour in per mil from 0 to \u221240. Computed from Rayleigh equation delta = delta0 + 1000*(alpha\u22121)*ln(f) with alpha\u22121 = 0.010, delta0 = \u221210 per mil. Mark tropical, mid-latitude, and polar snow values along the curve.",
+   "spec": "Line plot, x-axis fraction of vapour remaining from 1.0 to 0.05 (reversed), y-axis delta oxygen-18 of vapour in per mil from 0 to −40. Computed from Rayleigh equation delta = delta0 + 1000*(alpha−1)*ln(f) with alpha−1 = 0.010, delta0 = −10 per mil. Mark tropical, mid-latitude, and polar snow values along the curve.",
    "caption": "As vapour rains out, remaining moisture becomes progressively depleted in oxygen-18, explaining polar snow values near minus thirty per mil.",
-   "alt": "Schematic plot figure \u2014 Rayleigh rainout isotope depletion: As vapour rains out, remaining moisture becomes progressively depleted in oxygen-18, explaining polar snow values near minus thirty per mil."
+   "alt": "Schematic plot figure — Rayleigh rainout isotope depletion: As vapour rains out, remaining moisture becomes progressively depleted in oxygen-18, explaining polar snow values near minus thirty per mil.",
+   "labels": {
+    "x": "Fraction of vapour remaining (decreasing rightward)",
+    "y": "δ¹⁸O of vapour (per mil)",
+    "series": "Rayleigh rainout depletion toward polar snow values"
+   }
   }
  ],
  "code": {
   "language": "python",
   "title": "Concentration-weighted isotope mixing",
   "code": "# Two-endmember mixing: mantle melt + crustal contaminant\ndef mix(f_crust, c_m, r_m, c_c, r_c):\n    c = (1-f_crust)*c_m + f_crust*c_c\n    r = ((1-f_crust)*c_m*r_m + f_crust*c_c*r_c) / c\n    return c, r\n# Sr: mantle 100 ppm, 0.7025 ; crust 300 ppm, 0.7200\nfor f in (0.0, 0.05, 0.10, 0.20, 0.50, 1.0):\n    c, r = mix(f, 100, 0.7025, 300, 0.7200)\n    naive = (1-f)*0.7025 + f*0.7200\n    print(f'crust {f:4.0%}: Sr={c:6.1f} ppm ratio={r:.4f} '\n          f'(naive linear {naive:.4f})')",
-  "explanation": "Because crust carries three times the strontium concentration, 10 percent crustal contamination gives a ratio of 0.7069 rather than the naive linear 0.7042, and 50 percent gives 0.7156 rather than 0.7112 \u2014 concentration weighting pulls the mixture toward the concentrated endmember."
+  "explanation": "Because crust carries three times the strontium concentration, 10 percent crustal contamination gives a ratio of 0.7069 rather than the naive linear 0.7042, and 50 percent gives 0.7156 rather than 0.7112 — concentration weighting pulls the mixture toward the concentrated endmember."
  },
  "practice": {
   "title": "Mixing proportion from given isotope data",
@@ -335,7 +345,7 @@
    "Naive linear fraction about 0.143 computed for comparison",
    "Explanation cites the threefold concentration contrast pulling the ratio toward crust"
   ],
-  "solution": "Mixture ratio R = [(1\u2212f)(100)(0.7025) + f(300)(0.7200)] / [(1\u2212f)(100) + f(300)] = 0.7050. Numerator = 70.25 + 145.75f; denominator = 100 + 200f. So 70.25 + 145.75f = 70.50 + 141.0f, giving 4.75f = 0.25, f \u2248 0.053. Naive linear interpolation gives (0.7050\u22120.7025)/(0.7200\u22120.7025) = 0.143. The crust's higher Sr concentration means a small mass fraction dominates the isotope budget."
+  "solution": "Mixture ratio R = [(1−f)(100)(0.7025) + f(300)(0.7200)] / [(1−f)(100) + f(300)] = 0.7050. Numerator = 70.25 + 145.75f; denominator = 100 + 200f. So 70.25 + 145.75f = 70.50 + 141.0f, giving 4.75f = 0.25, f ≈ 0.053. Naive linear interpolation gives (0.7050−0.7025)/(0.7200−0.7025) = 0.143. The crust's higher Sr concentration means a small mass fraction dominates the isotope budget."
  },
  "cards": [
   {
@@ -397,7 +407,7 @@
   {
    "id": "k5",
    "front": "What does Rayleigh distillation predict for polar snow?",
-   "back": "Progressive rainout depletes remaining vapour in oxygen-18, so polar snow reaches delta values near \u221230 per mil or lower.",
+   "back": "Progressive rainout depletes remaining vapour in oxygen-18, so polar snow reaches delta values near −30 per mil or lower.",
    "claimIds": [
     "C05"
    ],
@@ -503,7 +513,7 @@
   },
   {
    "id": "q2",
-   "question": "A delta oxygen-18 value of +2 per mil, measured to \u00b10.05 per mil, means the sample is:",
+   "question": "A delta oxygen-18 value of +2 per mil, measured to ±0.05 per mil, means the sample is:",
    "options": [
     "Two percent heavier than the standard used",
     "Two degrees warmer than the standard sample",
@@ -511,7 +521,7 @@
     "Containing two extra neutrons per molecule"
    ],
    "answerIndex": 2,
-   "explanation": "Delta values are per-mil deviations from a standard ratio, and the \u00b10.05 per mil precision makes a +2 per mil offset well resolved rather than measurement noise.",
+   "explanation": "Delta values are per-mil deviations from a standard ratio, and the ±0.05 per mil precision makes a +2 per mil offset well resolved rather than measurement noise.",
    "claimIds": [
     "C02",
     "C11"
@@ -530,7 +540,7 @@
     "Decreases as temperature rises toward melting",
     "Increases steadily as temperature rises",
     "Is independent of temperature in every mineral pair",
-    "Reverses sign at exactly 500 \u00b0C"
+    "Reverses sign at exactly 500 °C"
    ],
    "answerIndex": 0,
    "explanation": "Fractionation factors approach one at high temperature.",

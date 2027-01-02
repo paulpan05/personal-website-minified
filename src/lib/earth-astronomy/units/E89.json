@@ -15,9 +15,9 @@
  "question": "What geologic processes concentrate metals, hydrocarbons, and heat into deposits worth extracting, and how are their sizes estimated?",
  "summary": "Ore deposits, oil and gas accumulations, coal seams, and geothermal fields are all products of concentration: fluids, heat, burial, and structure focusing dispersed material. Grade, tonnage, reserves, and resources are distinct quantities, and every estimate carries geologic uncertainty that drilling progressively reduces.",
  "entry": {
-  "invitation": "Average crust contains a few parts per million of copper \u2014 useless. A porphyry deposit contains a billion tonnes at half a percent \u2014 a mine. This unit explains the concentrating machinery between those numbers.",
+  "invitation": "Average crust contains a few parts per million of copper — useless. A porphyry deposit contains a billion tonnes at half a percent — a mine. This unit explains the concentrating machinery between those numbers.",
   "whyItMatters": "Resource geology connects plate tectonics, sedimentation, and fluid flow to the material basis of industry and energy. It also teaches estimation discipline: the difference between a resource and a reserve is economic and legal, not just geologic, and confusing them misleads everyone.",
-  "shortAnswer": "Metals concentrate when hot fluids leach them from large rock volumes and precipitate them in small ones, as in porphyry copper systems above subduction zones, volcanogenic massive sulfides on the seafloor, and sediment-hosted lead-zinc deposits. Other deposits form by magmatic segregation, residual weathering, placer sorting, or chemical precipitation from seawater, as in banded iron formations. Oil and gas form when buried organic matter is heated into the oil and gas windows, migrates buoyantly through permeable rock, and is trapped beneath a seal in a structural or stratigraphic trap; coal forms from peat buried and progressively coalified. Geothermal resources tap heat conducted from depth or carried by magmatic systems, produced as steam or hot water. Deposit size is stated as grade and tonnage; reserves are the part demonstrably extractable under current conditions, resources the broader geologic inventory. Decline curves, material balance, and drilling density quantify uncertainty, which is largest exactly where decisions matter most \u2014 before production begins.",
+  "shortAnswer": "Metals concentrate when hot fluids leach them from large rock volumes and precipitate them in small ones, as in porphyry copper systems above subduction zones, volcanogenic massive sulfides on the seafloor, and sediment-hosted lead-zinc deposits. Other deposits form by magmatic segregation, residual weathering, placer sorting, or chemical precipitation from seawater, as in banded iron formations. Oil and gas form when buried organic matter is heated into the oil and gas windows, migrates buoyantly through permeable rock, and is trapped beneath a seal in a structural or stratigraphic trap; coal forms from peat buried and progressively coalified. Geothermal resources tap heat conducted from depth or carried by magmatic systems, produced as steam or hot water. Deposit size is stated as grade and tonnage; reserves are the part demonstrably extractable under current conditions, resources the broader geologic inventory. Decline curves, material balance, and drilling density quantify uncertainty, which is largest exactly where decisions matter most — before production begins.",
   "canSay": [
    "Ore formation is a concentration process requiring source, transport fluid, trap, and precipitation trigger.",
    "Reserves are an economic subset of resources, not a synonym for total geologic inventory.",
@@ -54,7 +54,7 @@
   },
   {
    "id": "C06",
-   "claim": "Oil and gas generation requires organic-rich source rock heated through the oil window, roughly 60\u2013150 \u00b0C, over geologic time."
+   "claim": "Oil and gas generation requires organic-rich source rock heated through the oil window, roughly 60–150 °C, over geologic time."
   },
   {
    "id": "C07",
@@ -83,7 +83,7 @@
    "title": "How metals concentrate",
    "bullets": [
     {
-     "text": "Every hydrothermal ore system needs four ingredients: a metal source leached from magma or rock, a hot fluid to carry metals as chloride or sulfide complexes, a pathway of fractures or permeable beds, and a trigger \u2014 cooling, mixing, boiling, or reaction with wall rock \u2014 that precipitates sulfides or oxides. Missing any ingredient, the same fluids leave only alteration, not ore.",
+     "text": "Every hydrothermal ore system needs four ingredients: a metal source leached from magma or rock, a hot fluid to carry metals as chloride or sulfide complexes, a pathway of fractures or permeable beds, and a trigger — cooling, mixing, boiling, or reaction with wall rock — that precipitates sulfides or oxides. Missing any ingredient, the same fluids leave only alteration, not ore.",
      "claimIds": [
       "C01"
      ],
@@ -137,7 +137,7 @@
    "title": "Fossil fuels: generation, migration, trapping",
    "bullets": [
     {
-     "text": "Oil and gas begin as kerogen in organic-rich mudrocks. Burial heating cracks kerogen to oil mainly between about 60 and 150 \u00b0C \u2014 the oil window \u2014 and to gas at higher temperatures, with time substituting partly for temperature. Source rocks that never heated enough stay immature; those heated too far are spent, so basin thermal history controls prospectivity.",
+     "text": "Oil and gas begin as kerogen in organic-rich mudrocks. Burial heating cracks kerogen to oil mainly between about 60 and 150 °C — the oil window — and to gas at higher temperatures, with time substituting partly for temperature. Source rocks that never heated enough stay immature; those heated too far are spent, so basin thermal history controls prospectivity.",
      "claimIds": [
       "C06"
      ],
@@ -149,7 +149,7 @@
      ]
     },
     {
-     "text": "Generated hydrocarbons are less dense than formation water and migrate buoyantly through permeable carrier beds until stopped by an impermeable seal \u2014 shale, salt, or tight carbonate \u2014 in a structural trap such as an anticline or fault block, or a stratigraphic trap such as a pinch-out reef. Trap must exist before migration finishes, or the charge disperses.",
+     "text": "Generated hydrocarbons are less dense than formation water and migrate buoyantly through permeable carrier beds until stopped by an impermeable seal — shale, salt, or tight carbonate — in a structural trap such as an anticline or fault block, or a stratigraphic trap such as a pinch-out reef. Trap must exist before migration finishes, or the charge disperses.",
      "claimIds": [
       "C07"
      ],
@@ -173,7 +173,7 @@
      ]
     },
     {
-     "text": "Shale oil and gas remain in or near the source rock, held in nanopores and adsorbed on kerogen, with permeability so low that horizontal drilling and hydraulic fracturing are needed to produce them. The resource in place can be enormous while the recoverable fraction stays modest and well-dependent \u2014 a distinction estimates must keep explicit.",
+     "text": "Shale oil and gas remain in or near the source rock, held in nanopores and adsorbed on kerogen, with permeability so low that horizontal drilling and hydraulic fracturing are needed to produce them. The resource in place can be enormous while the recoverable fraction stays modest and well-dependent — a distinction estimates must keep explicit.",
      "claimIds": [
       "C09"
      ],
@@ -191,7 +191,7 @@
    "title": "Geothermal systems and estimation discipline",
    "bullets": [
     {
-     "text": "Geothermal resources require heat, permeability, and fluid recharge together. High-enthalpy fields above about 180 \u00b0C, tied to magmatic arcs and rifts, drive steam turbines; moderate-temperature resources serve binary plants and direct heating. A hot but impermeable rock mass is a heat resource only if fractures can be created and sustained, the premise of enhanced geothermal systems.",
+     "text": "Geothermal resources require heat, permeability, and fluid recharge together. High-enthalpy fields above about 180 °C, tied to magmatic arcs and rifts, drive steam turbines; moderate-temperature resources serve binary plants and direct heating. A hot but impermeable rock mass is a heat resource only if fractures can be created and sustained, the premise of enhanced geothermal systems.",
      "claimIds": [
       "C10"
      ],
@@ -246,7 +246,7 @@
    "title": "Limits, byproducts, and boundaries",
    "bullets": [
     {
-     "text": "Most metals arrive as byproducts or co-products \u2014 cobalt from nickel and copper ores, indium from zinc, rare earths from iron or phosphate \u2014 so supply responds to host-metal economics, not only to the element's own price. Critical-mineral analysis that ignores deposit geology overstates how fast supply can respond.",
+     "text": "Most metals arrive as byproducts or co-products — cobalt from nickel and copper ores, indium from zinc, rare earths from iron or phosphate — so supply responds to host-metal economics, not only to the element's own price. Critical-mineral analysis that ignores deposit geology overstates how fast supply can respond.",
      "claimIds": [
       "C01",
       "C05"
@@ -314,7 +314,15 @@
    "kind": "cross-section",
    "spec": "Cross-section 0-6 km wide, 0-4 km deep, north arrow and scale bar. Central porphyry intrusion stock, surrounding potassic alteration core with 0.5% Cu grade shell, phyllic halo, propylitic outer zone, stockwork veining density decreasing outward, volcanic edifice above, water table and supergene enrichment blanket near surface. Annotate fluid exsolution from magma and precipitation on cooling.",
    "caption": "A shallow intrusion exsolves metal-bearing fluid that veins and alters a large rock volume, creating low-grade, high-tonnage copper ore.",
-   "alt": "Schematic cross-section figure \u2014 Porphyry copper system cross-section: A shallow intrusion exsolves metal-bearing fluid that veins and alters a large rock volume, creating low-grade, high-tonnage copper ore."
+   "alt": "Schematic cross-section figure — Porphyry copper system cross-section: A shallow intrusion exsolves metal-bearing fluid that veins and alters a large rock volume, creating low-grade, high-tonnage copper ore.",
+   "labels": {
+    "parts": [
+     "Porphyry intrusion stock",
+     "Potassic core with copper grade shell",
+     "Phyllic halo and propylitic zone",
+     "Supergene enrichment blanket near surface"
+    ]
+   }
   },
   {
    "id": "d2",
@@ -322,7 +330,12 @@
    "kind": "plot",
    "spec": "Dual plot: left, tonnage (Mt, log scale declared) versus cutoff grade (% Cu, 0.1-1.0) computed from a lognormal grade distribution with median 0.35% and total 2000 Mt; right, nested boxes showing resource inventory containing indicated and measured subsets and the smaller reserve subset after economic filters. Annotate that raising cutoff raises grade and lowers tonnage.",
    "caption": "Higher cutoff grades mean higher average grade but lower tonnage, and reserves are the economically filtered subset of resources.",
-   "alt": "Schematic plot figure \u2014 Grade-tonnage and reserve-resource relation: Higher cutoff grades mean higher average grade but lower tonnage, and reserves are the economically filtered subset of resources."
+   "alt": "Schematic plot figure — Grade-tonnage and reserve-resource relation: Higher cutoff grades mean higher average grade but lower tonnage, and reserves are the economically filtered subset of resources.",
+   "labels": {
+    "x": "Cutoff grade (% Cu)",
+    "y": "Tonnage (Mt, log scale)",
+    "series": "Grade–tonnage trade-off; reserves as the economic subset of resources"
+   }
   }
  ],
  "code": {
@@ -341,12 +354,12 @@
    "unit": "Mt reserve tonnage"
   },
   "rubric": [
-   "Contained metal computed as 400 \u00d7 0.006 = 2.4 Mt Cu",
-   "Recoverable metal computed as 2.4 \u00d7 0.85 = 2.04 Mt Cu",
-   "Reserve tonnage computed as 400 \u00d7 0.60 \u00d7 0.75 = 180 Mt, containing 1.08 Mt Cu",
+   "Contained metal computed as 400 × 0.006 = 2.4 Mt Cu",
+   "Recoverable metal computed as 2.4 × 0.85 = 2.04 Mt Cu",
+   "Reserve tonnage computed as 400 × 0.60 × 0.75 = 180 Mt, containing 1.08 Mt Cu",
    "Explanation separates geologic confidence and economic filters from total inventory"
   ],
-  "solution": "(a) 400 Mt \u00d7 0.0060 = 2.4 Mt Cu. (b) 2.4 \u00d7 0.85 = 2.04 Mt recoverable if everything were mined. (c) Reserve tonnage = 400 \u00d7 0.60 \u00d7 0.75 = 180 Mt, containing 180 \u00d7 0.006 = 1.08 Mt Cu. (d) Reserves exclude inferred material lacking geologic confidence and material failing economic or permitting filters, so reserve metal is a subset of contained metal by design, not by geologic absence."
+  "solution": "(a) 400 Mt × 0.0060 = 2.4 Mt Cu. (b) 2.4 × 0.85 = 2.04 Mt recoverable if everything were mined. (c) Reserve tonnage = 400 × 0.60 × 0.75 = 180 Mt, containing 180 × 0.006 = 1.08 Mt Cu. (d) Reserves exclude inferred material lacking geologic confidence and material failing economic or permitting filters, so reserve metal is a subset of contained metal by design, not by geologic absence."
  },
  "cards": [
   {
@@ -366,7 +379,7 @@
   {
    "id": "k2",
    "front": "Where do porphyry copper deposits form and at what grade?",
-   "back": "Above subduction zones where shallow water-rich intrusions exsolve metal fluids; typically 0.3\u20131% Cu over huge tonnages.",
+   "back": "Above subduction zones where shallow water-rich intrusions exsolve metal fluids; typically 0.3–1% Cu over huge tonnages.",
    "claimIds": [
     "C02"
    ],
@@ -394,7 +407,7 @@
   {
    "id": "k4",
    "front": "When did banded iron formations mainly deposit, and why?",
-   "back": "About 2.5\u20131.8 billion years ago, as dissolved iron in oceans precipitated during progressive oxygenation.",
+   "back": "About 2.5–1.8 billion years ago, as dissolved iron in oceans precipitated during progressive oxygenation.",
    "claimIds": [
     "C04"
    ],
@@ -422,7 +435,7 @@
   {
    "id": "k6",
    "front": "What temperature range defines the oil window?",
-   "back": "Roughly 60\u2013150 \u00b0C, where kerogen cracks to oil; hotter conditions generate gas, cooler conditions leave source rock immature.",
+   "back": "Roughly 60–150 °C, where kerogen cracks to oil; hotter conditions generate gas, cooler conditions leave source rock immature.",
    "claimIds": [
     "C06"
    ],
@@ -538,10 +551,10 @@
    "id": "q3",
    "question": "The oil window corresponds approximately to temperatures of:",
    "options": [
-    "60\u2013150 \u00b0C during deeper burial stages",
-    "0\u201330 \u00b0C during shallow burial stages",
-    "300\u2013450 \u00b0C during metamorphic stages",
-    "600\u2013900 \u00b0C during magmatic stages"
+    "60–150 °C during deeper burial stages",
+    "0–30 °C during shallow burial stages",
+    "300–450 °C during metamorphic stages",
+    "600–900 °C during magmatic stages"
    ],
    "answerIndex": 0,
    "explanation": "Kerogen cracks to oil mainly in that range.",

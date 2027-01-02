@@ -308,7 +308,12 @@
    "kind": "plot",
    "spec": "Pressure GPa 0-4 vertical, temperature C 1000-1700 horizontal; dry solidus rising curve, wet solidus shifted 200 C lower, mantle adiabat; arrows decompression path crossing dry solidus, flux path crossing wet solidus at constant T, plume hotter adiabat.",
    "caption": "Decompression, water flux, and extra heat each cross the solidus.",
-   "alt": "Schematic plot figure — Solidus crossing diagram: Decompression, water flux, and extra heat each cross the solidus."
+   "alt": "Schematic plot figure — Solidus crossing diagram: Decompression, water flux, and extra heat each cross the solidus.",
+   "labels": {
+    "x": "Temperature (°C)",
+    "y": "Pressure (GPa)",
+    "series": "Dry and wet solidus, mantle adiabat; decompression, flux and plume paths"
+   }
   },
   {
    "id": "d2",
@@ -316,7 +321,12 @@
    "kind": "plot",
    "spec": "x melt fraction F 0.01-0.30, y enrichment Cl/C0 log scale 0.1-100, with a marked unity line separating enrichment (above 1) from depletion (below 1); curves partition coefficient D=0.01, 0.1, 1, 5 computed Cl/C0=1/(D+F(1-D)); annotate 5 percent melt D=0.01 enrichment ~17.",
    "caption": "Batch-melting enrichment Cl/C0 against melt fraction for partition coefficients D = 0.01, 0.1, 1, and 5, on a logarithmic axis from 0.1 to 100 with the unity line marked: incompatible elements (D below 1) enrich most strongly at low melt fractions, while the compatible D = 5 curve stays below unity (about 0.20–0.26), depleted in the melt.",
-   "alt": "Schematic plot figure — Batch melting enrichment curves: enrichment falls with melt fraction for incompatible elements, and the compatible-element curve lies below the unity line across the plotted range."
+   "alt": "Schematic plot figure — Batch melting enrichment curves: enrichment falls with melt fraction for incompatible elements, and the compatible-element curve lies below the unity line across the plotted range.",
+   "labels": {
+    "x": "Melt fraction F",
+    "y": "Enrichment in melt, Cl/C0 (log scale)",
+    "series": "Partition coefficients D = 0.01, 0.1, 1 and 5; unity line marked"
+   }
   }
  ],
  "code": {

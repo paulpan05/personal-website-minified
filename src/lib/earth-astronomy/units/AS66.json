@@ -33,7 +33,7 @@
  "claims": [
   {
    "id": "C01",
-   "claim": "[Fe/H] is log\u2081\u2080(Fe/H) relative to solar; [alpha/Fe] tracks prompt versus delayed enrichment."
+   "claim": "[Fe/H] is log₁₀(Fe/H) relative to solar; [alpha/Fe] tracks prompt versus delayed enrichment."
   },
   {
    "id": "C02",
@@ -78,7 +78,7 @@
    "title": "Sources and timescales",
    "bullets": [
     {
-     "text": "Notation first: [Fe/H] is the base-ten logarithm of the iron-to-hydrogen number ratio minus the solar value, so the Sun sits at zero, a star at minus one has one tenth the solar iron fraction, and the most metal-poor halo stars reach minus four or below. Alpha elements \u2014 oxygen, magnesium, silicon, calcium \u2014 are grouped because massive-star burning produces them together in similar proportions.",
+     "text": "Notation first: [Fe/H] is the base-ten logarithm of the iron-to-hydrogen number ratio minus the solar value, so the Sun sits at zero, a star at minus one has one tenth the solar iron fraction, and the most metal-poor halo stars reach minus four or below. Alpha elements — oxygen, magnesium, silicon, calcium — are grouped because massive-star burning produces them together in similar proportions.",
      "claimIds": [
       "C01"
      ],
@@ -132,7 +132,7 @@
    "title": "The closed box and its failure",
    "bullets": [
     {
-     "text": "The simplest model treats a galaxy as a closed box: gas turns into stars, a fixed fraction returns enriched, and metallicity grows as the yield times the logarithm of the inverse gas fraction. It predicts many long-lived low-mass stars should be very metal-poor, since early generations formed from nearly pristine gas, yet locally such G dwarfs are far scarcer than predicted \u2014 the classic G-dwarf problem.",
+     "text": "The simplest model treats a galaxy as a closed box: gas turns into stars, a fixed fraction returns enriched, and metallicity grows as the yield times the logarithm of the inverse gas fraction. It predicts many long-lived low-mass stars should be very metal-poor, since early generations formed from nearly pristine gas, yet locally such G dwarfs are far scarcer than predicted — the classic G-dwarf problem.",
      "claimIds": [
       "C05"
      ],
@@ -297,7 +297,12 @@
    "kind": "plot",
    "spec": "x-axis [Fe/H] -2.5 to 0.5, y-axis [alpha/Fe] -0.2 to 0.6; thick-disk track plateau 0.4 to knee at -0.5 then declining to 0; dwarf-galaxy track knee at -1.5; scatter band 0.05 dex.",
    "caption": "Knee metallicity measures how fast early star formation proceeded.",
-   "alt": "Schematic plot figure \u2014 Alpha knee diagram: Knee metallicity measures how fast early star formation proceeded."
+   "alt": "Schematic plot figure — Alpha knee diagram: Knee metallicity measures how fast early star formation proceeded.",
+   "labels": {
+    "x": "Metallicity [Fe/H]",
+    "y": "Alpha enhancement [α/Fe]",
+    "series": "Thick-disk track and dwarf-galaxy track with knees at different metallicities"
+   }
   },
   {
    "id": "d2",
@@ -305,18 +310,23 @@
    "kind": "plot",
    "spec": "x-axis [Fe/H] -2 to 0.5, y-axis fraction of stars per dex; closed-box curve broad metal-poor tail; inflow model peaked near -0.1 with suppressed tail; observed histogram schematic.",
    "caption": "Inflow suppresses the metal-poor tail that closed-box models overproduce. Schematic figure with illustrative values, not a measured dataset.",
-   "alt": "Schematic plot figure \u2014 Metallicity distribution: closed box vs inflow: Inflow suppresses the metal-poor tail that closed-box models overproduce."
+   "alt": "Schematic plot figure — Metallicity distribution: closed box vs inflow: Inflow suppresses the metal-poor tail that closed-box models overproduce.",
+   "labels": {
+    "x": "Metallicity [Fe/H]",
+    "y": "Fraction of stars per dex",
+    "series": "Closed-box model, inflow model and observed distribution"
+   }
   }
  ],
  "code": {
   "language": "python",
   "title": "Closed-box metallicity versus gas fraction",
   "code": "import math\ny=0.01  # true yield by mass\nfor mu in [0.9,0.5,0.2,0.1,0.05]:\n    Z=y*math.log(1/mu)\n    print(f'gas fraction {mu:.2f}  Z={Z:.4f}  Z/Zsun~{Z/0.014:.2f}')",
-  "explanation": "Closed-box Z = y ln(1/\u03bc) shows metallicity rising steeply only once most gas is consumed."
+  "explanation": "Closed-box Z = y ln(1/μ) shows metallicity rising steeply only once most gas is consumed."
  },
  "practice": {
   "title": "Closed-box metallicity",
-  "prompt": "A closed box has yield y = 0.010 by mass and present gas fraction \u03bc = 0.10. Using Z = y ln(1/\u03bc), compute the metal mass fraction Z.",
+  "prompt": "A closed box has yield y = 0.010 by mass and present gas fraction μ = 0.10. Using Z = y ln(1/μ), compute the metal mass fraction Z.",
   "checker": {
    "type": "numeric",
    "expected": 0.023,
@@ -329,7 +339,7 @@
    "Result near 0.023",
    "Comparison with solar Z~0.014 noted"
   ],
-  "solution": "Z = 0.010 \u00d7 ln(10) = 0.010 \u00d7 2.303 \u2248 0.023, above solar, illustrating why flows/effective yield are needed."
+  "solution": "Z = 0.010 × ln(10) = 0.010 × 2.303 ≈ 0.023, above solar, illustrating why flows/effective yield are needed."
  },
  "cards": [
   {
@@ -363,7 +373,7 @@
   {
    "id": "k3",
    "front": "Type Ia contribution and delay?",
-   "back": "Mostly iron (~0.6 M\u2609), delays ~0.1 to several Gyr, driving [alpha/Fe] down.",
+   "back": "Mostly iron (~0.6 M☉), delays ~0.1 to several Gyr, driving [alpha/Fe] down.",
    "claimIds": [
     "C03"
    ],
@@ -526,7 +536,7 @@
     "Light elements like lithium"
    ],
    "answerIndex": 1,
-   "explanation": "About 0.6 M\u2609 of iron-group material.",
+   "explanation": "About 0.6 M☉ of iron-group material.",
    "claimIds": [
     "C03"
    ],

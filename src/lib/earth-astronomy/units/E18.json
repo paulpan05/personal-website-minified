@@ -309,7 +309,15 @@
    "kind": "budget",
    "spec": "Boxes: depleted mantle, continental crust, sediment, ocean, atmosphere with inventories labelled; arrows subduction, arc magmatism, weathering, burial with flux orders of magnitude; note steady-state assumption",
    "caption": "Inventories and fluxes together give residence times and recycling rates.",
-   "alt": "Schematic budget figure \u2014 Reservoir box and flux diagram: Inventories and fluxes together give residence times and recycling rates."
+   "alt": "Schematic budget figure — Reservoir box and flux diagram: Inventories and fluxes together give residence times and recycling rates.",
+   "labels": {
+    "parts": [
+     "Depleted mantle",
+     "Continental crust and sediment",
+     "Ocean and atmosphere",
+     "Subduction, arc magmatism, weathering and burial fluxes"
+    ]
+   }
   },
   {
    "id": "d2",
@@ -317,7 +325,12 @@
    "kind": "profile",
    "spec": "Two columns depth 0-45 km: oceanic 7 km basalt/gabbro density 2.9, continental 38 km upper granitic/lower mafic density 2.7; silica wt% profile beside each",
    "caption": "Thickness, density and silica contrast explains elevation and longevity differences.",
-   "alt": "Schematic profile figure \u2014 Crust composition comparison: Thickness, density and silica contrast explains elevation and longevity differences."
+   "alt": "Schematic profile figure — Crust composition comparison: Thickness, density and silica contrast explains elevation and longevity differences.",
+   "labels": {
+    "x": "Silica content (weight %)",
+    "y": "Depth (km)",
+    "series": "Oceanic crust beside continental crust; thickness and density contrasted"
+   }
   }
  ],
  "practice": {

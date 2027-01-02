@@ -310,7 +310,17 @@
    "kind": "feedback",
    "spec": "Flow boxes: disc priors, embryo growth, gas accretion, migration, post-disc dynamics and loss, synthetic population, survey selection, joint-distribution comparison, parameter inference loop back to priors. Annotate leading uncertainties: disc mass and lifetime scatter; pebble flux and planetesimal formation; critical core mass; Type I torque saturation; scattering strength; envelope-loss efficiency; survey completeness model; prior degeneracy.",
    "caption": "Comparison happens after selection; inference loops over priors, not single tuned runs. Schematic figure with illustrative values, not a measured dataset.",
-   "alt": "Schematic feedback figure — Synthesis pipeline and selection forward model: Comparison happens after selection; inference loops over priors, not single tuned runs."
+   "alt": "Schematic feedback figure — Synthesis pipeline and selection forward model: Comparison happens after selection; inference loops over priors, not single tuned runs.",
+   "labels": {
+    "parts": [
+     "Disc priors",
+     "Embryo growth and gas accretion",
+     "Migration, dynamics and loss",
+     "Synthetic population",
+     "Survey selection",
+     "Comparison and inference back to priors"
+    ]
+   }
   },
   {
    "id": "d2",
@@ -318,7 +328,12 @@
    "kind": "plot",
    "spec": "Axes: x period 1 to 1000 days log scale; y radius 0.8 to 20 Earth radii log scale. Illustrative synthetic density, not catalogue data: occurrence density per log period per log radius = 0.3 exp[-(log10(R/1.3))^2/(2×0.08^2)] + 0.4 exp[-(log10(R/2.4))^2/(2×0.12^2)] + 0.05 exp[-(log10(R/11))^2/(2×0.15^2)] for periods 1-1000 days, leaving a valley near 1.8 Earth radii. Overlaid total-completeness contours 0.01 and 0.1 from geometric probability 0.00465/a with a = (P/1 year)^(2/3) AU times a pipeline efficiency rising with radius; geometry caps completeness below about 0.2 at all periods shown.",
    "caption": "Illustrative intrinsic population and detected subset differ most at small radius and long period. Values are illustrative, not a measured dataset.",
-   "alt": "Schematic plot figure — Period-radius population, model versus selection: Illustrative intrinsic population and detected subset differ most at small radius and long period."
+   "alt": "Schematic plot figure — Period-radius population, model versus selection: Illustrative intrinsic population and detected subset differ most at small radius and long period.",
+   "labels": {
+    "x": "Orbital period (days, log scale)",
+    "y": "Planet radius (Earth radii, log scale)",
+    "series": "Intrinsic population density with detection-completeness contours overlaid"
+   }
   }
  ],
  "code": {

@@ -305,7 +305,15 @@
    "kind": "cross-section",
    "spec": "Three panels normal dip 60, thrust dip 30, strike-slip map view; hanging wall/footwall labels, slip arrows, rake angle inset, stratigraphic offset markers",
    "caption": "Hanging-wall motion classifies fault regime and crustal strain.",
-   "alt": "Schematic cross-section figure \u2014 Fault types and slip vectors: Hanging-wall motion classifies fault regime and crustal strain."
+   "alt": "Schematic cross-section figure — Fault types and slip vectors: Hanging-wall motion classifies fault regime and crustal strain.",
+   "labels": {
+    "parts": [
+     "Normal fault: hanging wall down",
+     "Thrust fault: hanging wall up",
+     "Strike-slip fault in map view",
+     "Slip vectors and rake"
+    ]
+   }
   },
   {
    "id": "d2",
@@ -313,7 +321,14 @@
    "kind": "cross-section",
    "spec": "Left: anticline-syncline pair with hinge, limbs, axial plane, interlimb angle; right: shear zone strain gradient, S-C fabric, porphyroclast tails indicating dextral shear; scale bars",
    "caption": "Fold shape and shear fabrics record shortening and transport direction.",
-   "alt": "Schematic cross-section figure \u2014 Fold profile and shear zone: Fold shape and shear fabrics record shortening and transport direction."
+   "alt": "Schematic cross-section figure — Fold profile and shear zone: Fold shape and shear fabrics record shortening and transport direction.",
+   "labels": {
+    "parts": [
+     "Anticline–syncline pair with axial plane",
+     "Shear zone with S–C fabric",
+     "Porphyroclast tails show dextral shear"
+    ]
+   }
   }
  ],
  "practice": {

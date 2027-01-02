@@ -295,7 +295,15 @@
    "kind": "cross-section",
    "spec": "Slope section beta=30 degrees, soil thickness z=2 m over bedrock, failure plane parallel to surface. Pinned values gamma=18 kN/m3: driving shear tau=gamma*z*sin(beta)*cos(beta)=15.6 kPa; total normal stress sigma=gamma*z*cos^2(beta)=27.0 kPa. Vectors weight, normal and shear components, pore pressure u at plane. Annotate strength c'+(sigma-u)*tan(phi'), c'=2 kPa, phi'=35 degrees.",
    "caption": "Water pressure at the failure plane subtracts directly from frictional strength.",
-   "alt": "Schematic cross-section figure \u2014 Infinite-slope stress balance: Water pressure at the failure plane subtracts directly from frictional strength."
+   "alt": "Schematic cross-section figure — Infinite-slope stress balance: Water pressure at the failure plane subtracts directly from frictional strength.",
+   "labels": {
+    "parts": [
+     "Soil layer 2 m thick on 30° slope",
+     "Weight vector",
+     "Normal and shear stress on failure plane",
+     "Pore pressure at the plane"
+    ]
+   }
   },
   {
    "id": "d2",
@@ -303,7 +311,12 @@
    "kind": "plot",
    "spec": "X saturated fraction m 0-1, y factor of safety 0-1.6. FS=[c'+(gamma*z*cos^2(beta)-m*gamma_w*z*cos^2(beta))*tan(phi')]/(gamma*z*sin(beta)*cos(beta)), beta=30, phi'=35 degrees, c'=2 kPa, gamma=18 kN/m3, gamma_w=9.81 kN/m3, z=2 m. Checkpoints: m=0, FS=1.34; m=0.5, FS=1.01; m=1, FS=0.68. Horizontal line FS=1.",
    "caption": "Saturation alone can carry a marginally stable slope across failure.",
-   "alt": "Schematic plot figure \u2014 Factor of safety versus saturation: Saturation alone can carry a marginally stable slope across failure."
+   "alt": "Schematic plot figure — Factor of safety versus saturation: Saturation alone can carry a marginally stable slope across failure.",
+   "labels": {
+    "x": "Saturated fraction of soil thickness",
+    "y": "Factor of safety",
+    "series": "Stability falling through 1 as saturation rises"
+   }
   }
  ],
  "practice": {

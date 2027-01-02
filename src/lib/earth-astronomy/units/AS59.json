@@ -297,7 +297,12 @@
    "kind": "plot",
    "spec": "Log-log plot: x = density 0.001 to 1000 per cubic centimetre, y = pressure nT 100 to 10^5 K/cm^3. Schematic S-shaped equilibrium curve through anchor points (density per cm^3, nT in K/cm^3): (0.1, 800), (0.4, 3200) warm branch near 8000 K, (1, 3000) and (10, 3000) unstable middle segment dashed, (30, 3000) cold branch near 100 K, (100, 8000); horizontal line at typical pressure 3000 K/cm^3 intersecting warm, unstable, and cold points.",
    "caption": "At one pressure, cold and warm gas are stable and intermediate gas is not. Schematic figure with illustrative values, not a measured dataset.",
-   "alt": "Schematic plot figure \u2014 Thermal equilibrium curve: At one pressure, cold and warm gas are stable and intermediate gas is not."
+   "alt": "Schematic plot figure — Thermal equilibrium curve: At one pressure, cold and warm gas are stable and intermediate gas is not.",
+   "labels": {
+    "x": "Gas density (per cm³, log scale)",
+    "y": "Pressure nT (K/cm³, log scale)",
+    "series": "Warm stable, unstable and cold stable branches at one pressure"
+   }
   },
   {
    "id": "d2",
@@ -305,7 +310,12 @@
    "kind": "budget",
    "spec": "Paired bar chart: phases hot, warm ionised, warm neutral, cold neutral, molecular. Volume fractions roughly 50, 20, 25, 4, 1 percent; mass fractions roughly 1, 10, 25, 30, 34 percent; annotate temperatures 10^6, 8000, 8000, 100, 15 K.",
    "caption": "Hot gas fills volume; cold and molecular gas hold the mass.",
-   "alt": "Schematic budget figure \u2014 Phase fractions by volume and mass: Hot gas fills volume; cold and molecular gas hold the mass."
+   "alt": "Schematic budget figure — Phase fractions by volume and mass: Hot gas fills volume; cold and molecular gas hold the mass.",
+   "labels": {
+    "x": "Hot, warm ionised, warm neutral, cold neutral, molecular gas",
+    "y": "Fraction (%)",
+    "series": "Volume fraction beside mass fraction for each interstellar phase"
+   }
   }
  ],
  "practice": {

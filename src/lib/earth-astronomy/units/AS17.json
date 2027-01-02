@@ -298,7 +298,12 @@
    "kind": "budget",
    "spec": "Bar chart for Venus, Earth, Mars: equilibrium temperature (K) beside actual mean surface temperature (K): Venus 232 vs 737, Earth 255 vs 288, Mars 210 vs 215. Annotate greenhouse warming in K and surface pressure in bar above each pair; y axis 0-800 K.",
    "caption": "Greenhouse opacity, not sunlight alone, separates the three climates; Venus warms by about 500 K.",
-   "alt": "Schematic budget figure — Surface temperature versus equilibrium temperature: Greenhouse opacity, not sunlight alone, separates the three climates; Venus warms by about 500 K."
+   "alt": "Schematic budget figure — Surface temperature versus equilibrium temperature: Greenhouse opacity, not sunlight alone, separates the three climates; Venus warms by about 500 K.",
+   "labels": {
+    "x": "Venus, Earth and Mars",
+    "y": "Temperature (K)",
+    "series": "Equilibrium temperature beside actual mean surface temperature"
+   }
   },
   {
    "id": "d2",
@@ -306,7 +311,12 @@
    "kind": "budget",
    "spec": "Stacked bars (log scale, bar-equivalent CO2): Venus atmosphere 92 bar; Earth atmosphere 0.0004 bar plus carbonate rock reservoir of order 60 bar-equivalent; Mars atmosphere 0.006 bar plus polar/sequestered component. Y axis log10 bar-equivalent from 10^-4 to 10^2.",
    "caption": "Similar carbon inventories partition differently: Venus keeps carbon in air, Earth buries it in rock.",
-   "alt": "Schematic budget figure — Carbon partitioning among air and rock: Similar carbon inventories partition differently: Venus keeps carbon in air, Earth buries it in rock."
+   "alt": "Schematic budget figure — Carbon partitioning among air and rock: Similar carbon inventories partition differently: Venus keeps carbon in air, Earth buries it in rock.",
+   "labels": {
+    "x": "Venus, Earth and Mars",
+    "y": "Carbon reservoir (bar-equivalent CO₂, log scale)",
+    "series": "Atmosphere versus carbonate-rock and sequestered carbon"
+   }
   }
  ],
  "practice": {

@@ -297,7 +297,12 @@
    "kind": "plot",
    "spec": "Computed plot: x-axis central temperature 1.0–3.0×10⁷ K, logarithmic; y-axis energy generation rate normalised to equality at 1.7×10⁷ K, logarithmic. Series: pp ∝ (T/1.7×10⁷ K)⁴, CNO ∝ (T/1.7×10⁷ K)¹⁷, both at solar composition and fixed density, declared. Mark Sun at 1.57×10⁷ K on pp-dominated side; shade CNO-dominant region above crossover.",
    "caption": "CNO's far steeper temperature dependence produces a sharp crossover near 1.7×10⁷ K.",
-   "alt": "Schematic plot figure — pp versus CNO energy generation versus temperature: CNO's far steeper temperature dependence produces a sharp crossover near 1.7×10⁷ K."
+   "alt": "Schematic plot figure — pp versus CNO energy generation versus temperature: CNO's far steeper temperature dependence produces a sharp crossover near 1.7×10⁷ K.",
+   "labels": {
+    "x": "Central temperature (K, log scale)",
+    "y": "Energy generation rate, normalised at crossover (log scale)",
+    "series": "Proton–proton chain and CNO cycle; Sun marked"
+   }
   },
   {
    "id": "d2",
@@ -305,7 +310,12 @@
    "kind": "plot",
    "spec": "Computed plot: x-axis particle energy 0–30 keV; y-axis relative probability, logarithmic. Series: Maxwell–Boltzmann tail exp(−E/kT) at T=1.5×10⁷ K (kT≈1.3 keV), tunnelling factor exp(−√(E_G/E)) for p+p with Gamow energy E_G≈493 keV, and their product peaking near 6 keV. Annotate Coulomb barrier scale far above the window.",
    "caption": "Fusion samples a narrow Gamow window where thermal tail and tunnelling probability compromise.",
-   "alt": "Schematic plot figure — Gamow window: Fusion samples a narrow Gamow window where thermal tail and tunnelling probability compromise."
+   "alt": "Schematic plot figure — Gamow window: Fusion samples a narrow Gamow window where thermal tail and tunnelling probability compromise.",
+   "labels": {
+    "x": "Particle energy (keV)",
+    "y": "Relative probability (log scale)",
+    "series": "Maxwell–Boltzmann tail, tunnelling factor and their Gamow-window product"
+   }
   }
  ],
  "practice": {

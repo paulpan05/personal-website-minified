@@ -312,7 +312,15 @@
    "kind": "budget",
    "spec": "Budget diagram, rounded fluxes in W/m2 after IPCC AR6/Trenberth-style budgets (approximate, residual is the small imbalance): incoming solar 340 top of atmosphere, reflected 100 (albedo 0.30), absorbed 240; surface solar absorbed about 160, downwelling longwave about 340, surface emission about 395, latent heat about 85 and sensible heat about 20 upward, outgoing longwave to space about 240 with atmospheric-window contribution labelled; arrows roughly proportional to flux, imbalance 0.5-1 annotated as small residual.",
    "caption": "Approximate budget: Earth absorbs about 240 W/m2 solar and emits the same infrared to space, while surface fluxes are much larger.",
-   "alt": "Schematic budget figure \u2014 Planetary energy budget: Approximate budget: Earth absorbs about 240 W/m2 solar and emits the same infrared to space, while surface fluxes are much larger."
+   "alt": "Schematic budget figure — Planetary energy budget: Approximate budget: Earth absorbs about 240 W/m2 solar and emits the same infrared to space, while surface fluxes are much larger.",
+   "labels": {
+    "parts": [
+     "Incoming solar 340 W/m², reflected 100",
+     "Absorbed solar 240 W/m²",
+     "Surface emission, latent and sensible heat",
+     "Outgoing longwave to space 240 W/m²"
+    ]
+   }
   },
   {
    "id": "d2",
@@ -320,7 +328,12 @@
    "kind": "spectrum",
    "spec": "Computed schematic spectrum: x-axis wavenumber 200-1600 per cm, y-axis brightness temperature 200-300 K; continuum near 288 K in 800-1200 window, deep trough to 215 K at CO2 667 per cm band, ozone dip 1040 per cm, water vapour absorption below 600 and above 1300; annotate emission level colder in absorption bands. Label schematic after satellite interferometer spectra.",
    "caption": "Schematic spectrum: absorption bands carve troughs in outgoing spectrum where emission comes from cold air aloft. Values are illustrative, not a measured dataset.",
-   "alt": "Schematic spectrum figure \u2014 Outgoing infrared spectrum: Schematic spectrum: absorption bands carve troughs in outgoing spectrum where emission comes from cold air aloft."
+   "alt": "Schematic spectrum figure — Outgoing infrared spectrum: Schematic spectrum: absorption bands carve troughs in outgoing spectrum where emission comes from cold air aloft.",
+   "labels": {
+    "x": "Wavenumber (per cm)",
+    "y": "Brightness temperature (K)",
+    "series": "Atmospheric window, CO₂ trough, ozone dip and water-vapour absorption"
+   }
   }
  ],
  "code": {

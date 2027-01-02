@@ -301,7 +301,12 @@
    "kind": "plot",
    "spec": "Schematic frequency curve, log return period x-axis 2-1000 years (log declared), discharge m3/s y-axis 0-2000: fitted curve Q = 800 + 640×log10(T/10) m3/s, giving about 800 at 10 years, 1440 at 100 years and 1890 at 500 years; illustrative ranked peaks plotted at Weibull positions T = 49/rank for a 48-year record scattered about the curve; shaded 90 percent interval widening beyond 50 years. Schematic values, not a named gauge record.",
    "caption": "Schematic: the curve is anchored by data at short return periods and extrapolated, with widening uncertainty, into the tail. Values are illustrative, not a measured dataset.",
-   "alt": "Schematic plot figure — Frequency curve with uncertainty: Schematic: the curve is anchored by data at short return periods and extrapolated, with widening uncertainty, into the tail."
+   "alt": "Schematic plot figure — Frequency curve with uncertainty: Schematic: the curve is anchored by data at short return periods and extrapolated, with widening uncertainty, into the tail.",
+   "labels": {
+    "x": "Return period (years, log scale)",
+    "y": "Discharge (m³/s)",
+    "series": "Fitted frequency curve, ranked peaks and widening confidence interval"
+   }
   },
   {
    "id": "d2",
@@ -309,7 +314,12 @@
    "kind": "plot",
    "spec": "Years of exposure 0-100 x-axis, probability of at least one exceedance percent y-axis: curves for annual probabilities 0.10, 0.02, 0.01, 0.002 computed as 1-(1-p)^n; mark 26 percent at 30 years for p=0.01.",
    "caption": "Even a 1 percent annual chance accumulates to about one in four over a mortgage.",
-   "alt": "Schematic plot figure — Lifetime exceedance risk: Even a 1 percent annual chance accumulates to about one in four over a mortgage."
+   "alt": "Schematic plot figure — Lifetime exceedance risk: Even a 1 percent annual chance accumulates to about one in four over a mortgage.",
+   "labels": {
+    "x": "Years of exposure",
+    "y": "Probability of at least one exceedance (%)",
+    "series": "Annual probabilities 10%, 2%, 1% and 0.2%"
+   }
   }
  ],
  "code": {

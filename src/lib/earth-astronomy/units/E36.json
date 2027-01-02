@@ -305,7 +305,12 @@
    "kind": "plot",
    "spec": "Plot x axis age 66 to 0 Ma reversed, y axis benthic oxygen isotope per mil 0 to 5 increasing upward labelled colder and more ice, schematic curve, not plotted data: low in Eocene, step up at 34 Ma, Miocene variation, rise after 2.7 Ma with glacial oscillations. Events PETM 56, Eocene-Oligocene 34, Panama 3 Ma annotated.",
    "caption": "Stepwise cooling and ice growth replaced Eocene warmth over the Cenozoic. Schematic figure with illustrative values, not a measured dataset.",
-   "alt": "Schematic plot figure \u2014 Cenozoic temperature and ice volume curve: Stepwise cooling and ice growth replaced Eocene warmth over the Cenozoic."
+   "alt": "Schematic plot figure — Cenozoic temperature and ice volume curve: Stepwise cooling and ice growth replaced Eocene warmth over the Cenozoic.",
+   "labels": {
+    "x": "Age (Ma before present, reversed)",
+    "y": "Benthic oxygen isotope (per mil; colder, more ice upward)",
+    "series": "Eocene warmth, step at 34 Ma, rise after 2.7 Ma; PETM and Panama marked"
+   }
   },
   {
    "id": "d2",
@@ -313,7 +318,16 @@
    "kind": "map",
    "spec": "World map Mollweide projection, scale bar, north arrow, modern continents faint, arrows showing Drake Passage circumpolar flow, Panama closure blocking Pacific-Caribbean flow, Tethys closure, Himalaya and Andes uplift hatched, Antarctic ice cap white. Labels with approximate ages.",
    "caption": "Gateways and uplift reorganized circulation and weathering as climate cooled.",
-   "alt": "Schematic map figure \u2014 Gateway changes map: Gateways and uplift reorganized circulation and weathering as climate cooled."
+   "alt": "Schematic map figure — Gateway changes map: Gateways and uplift reorganized circulation and weathering as climate cooled.",
+   "labels": {
+    "parts": [
+     "Drake Passage circumpolar flow",
+     "Panama closure blocks Pacific–Caribbean flow",
+     "Tethys closure",
+     "Himalaya and Andes uplift",
+     "Antarctic ice cap"
+    ]
+   }
   }
  ],
  "code": {

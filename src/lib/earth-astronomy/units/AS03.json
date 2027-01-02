@@ -314,7 +314,12 @@
    "kind": "plot",
    "spec": "Histogram schematic x semi-major axis 2.0-3.5 AU, y relative asteroid counts; gaps marked 3:1 at 2.50, 5:2 at 2.82, 7:3 at 2.95, 2:1 at 3.28 AU.",
    "caption": "Jupiter's resonances empty narrow lanes in the asteroid belt. Schematic figure with illustrative values, not a measured dataset.",
-   "alt": "Schematic plot figure — Kirkwood gaps and resonances: Jupiter's resonances empty narrow lanes in the asteroid belt."
+   "alt": "Schematic plot figure — Kirkwood gaps and resonances: Jupiter's resonances empty narrow lanes in the asteroid belt.",
+   "labels": {
+    "x": "Semi-major axis (AU)",
+    "y": "Relative asteroid count",
+    "series": "Gaps at 3:1, 5:2, 7:3 and 2:1 resonances with Jupiter"
+   }
   },
   {
    "id": "d2",
@@ -322,7 +327,15 @@
    "kind": "orbit",
    "spec": "Body radius R, perturber at distance d to right; arrows showing gravity at near point, centre, far point with lengths scaling 1/(d-R)^2, 1/d^2, 1/(d+R)^2; two bulges drawn.",
    "caption": "Differential gravity stretches a body along the perturber line, making two tidal bulges.",
-   "alt": "Schematic orbit figure — Tidal stretching geometry: Differential gravity stretches a body along the perturber line, making two tidal bulges."
+   "alt": "Schematic orbit figure — Tidal stretching geometry: Differential gravity stretches a body along the perturber line, making two tidal bulges.",
+   "labels": {
+    "parts": [
+     "Near point: strongest gravity",
+     "Centre",
+     "Far point: weakest gravity",
+     "Two tidal bulges"
+    ]
+   }
   }
  ],
  "practice": {

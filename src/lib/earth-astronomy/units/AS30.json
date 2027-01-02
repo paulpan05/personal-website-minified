@@ -11,7 +11,7 @@
  "accelerated": true,
  "hours": 3.0,
  "question": "What do mass and radius together reveal about interiors, and why is there a valley between rocky planets and sub-Neptunes?",
- "summary": "Mass-radius relations separate rocky, water-rich, and gas-enveloped planets only probabilistically because interiors degenerate. The radius valley near 1.5-2 Earth radii is widely interpreted as a record of atmospheric loss sculpting small planets over billions of years — a leading explanation, with formation-based alternatives still in play.",
+ "summary": "Mass-radius relations separate rocky, water-rich, and gas-enveloped planets only probabilistically, because different interior compositions can produce the same measured mass and radius. The radius valley near 1.5-2 Earth radii is widely interpreted as a record of atmospheric loss sculpting small planets over billions of years — a leading explanation, with formation-based alternatives still in play.",
  "entry": {
   "invitation": "Weigh a planet and measure its size and you know its average density, but not uniquely what it is made of; the pattern across many planets tells the deeper story.",
   "whyItMatters": "Interior inference decides whether a world is rock, water, or gas, and the radius valley is population evidence consistent with atmospheric escape sculpting small planets, with formation-based explanations still under investigation. Both require honest degeneracy: density constrains families of compositions, and valley location tests loss mechanisms.",
@@ -320,7 +320,12 @@
    "kind": "plot",
    "spec": "Axes: x planet mass 0.3 to 30 Earth masses, log scale; y radius 0.7 to 6 Earth radii, log scale. Schematic curves (offsets illustrative, not equations of state): Earth-like rock R = M^0.27 Earth radii; water-rich R = 1.25 M^0.27; rocky core plus about 1 percent hydrogen-helium R = 1.4 M^0.27; plus about 5 percent R = 1.8 M^0.27, M in Earth masses. Illustrative points at (M,R) = (1,1), (5,1.55), (8,2.6), (6,3.2) with error bars 20 percent mass, 5 percent radius. No archive census implied.",
    "caption": "Same mass and radius can match water-rich or gas-enveloped interiors; density gives families. Schematic figure with illustrative values, not a measured dataset.",
-   "alt": "Schematic plot figure — Mass-radius diagram with composition curves: Same mass and radius can match water-rich or gas-enveloped interiors; density gives families."
+   "alt": "Schematic plot figure — Mass-radius diagram with composition curves: Same mass and radius can match water-rich or gas-enveloped interiors; density gives families.",
+   "labels": {
+    "x": "Planet mass (Earth masses, log scale)",
+    "y": "Planet radius (Earth radii, log scale)",
+    "series": "Earth-like rock, water-rich, and rocky cores with hydrogen/helium envelopes"
+   }
   },
   {
    "id": "d2",
@@ -328,7 +333,12 @@
    "kind": "plot",
    "spec": "Axes: x radius 0.8 to 4 Earth radii; y occurrence per star per log radius interval. Illustrative model curves, not raw counts: occurrence per log radius = A exp[-(log10(R/1.3))^2/(2×0.07^2)] + B exp[-(log10(R/2.4))^2/(2×0.10^2)] with A = 0.20, B = 0.25 for 10-day period (valley near 1.7 Earth radii), and peaks shifted to 1.25 and 2.2 with A = 0.16, B = 0.22 for 100-day period (valley near 1.6). No error bars, since normalisation is illustrative.",
    "caption": "Illustrative bimodal radii with a period-shifting valley, as envelope-loss models predict for small planets. Values are illustrative, not a measured dataset.",
-   "alt": "Schematic plot figure — Radius distribution and valley shift: Illustrative bimodal radii with a period-shifting valley, as envelope-loss models predict for small planets."
+   "alt": "Schematic plot figure — Radius distribution and valley shift: Illustrative bimodal radii with a period-shifting valley, as envelope-loss models predict for small planets.",
+   "labels": {
+    "x": "Planet radius (Earth radii)",
+    "y": "Occurrence per star per log radius",
+    "series": "Super-Earth and sub-Neptune peaks with the radius valley between, at 10- and 100-day periods"
+   }
   }
  ],
  "code": {

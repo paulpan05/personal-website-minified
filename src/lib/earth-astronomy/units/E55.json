@@ -275,7 +275,7 @@
      ]
     },
     {
-     "text": "Glacierized headwaters add ice melt after seasonal snow disappears, buffering late-summer flow in dry years; losing that buffer as glaciers shrink is the peak-water problem treated with ice sheets later. Snow and ice contributions must be separated by tracers or modelling before attributing runoff trends. In many basins the snow signal dominates volume while ice dominates late-season reliability.",
+     "text": "Glacierized headwaters add ice melt after seasonal snow disappears, buffering late-summer flow in dry years; as glaciers shrink, glacier-derived runoff first rises to a maximum — peak water — and then declines as the ice reservoir dwindles, losing that late-summer buffer; the peak-water trajectory is treated with ice sheets later. Snow and ice contributions must be separated by tracers or modelling before attributing runoff trends. In many basins the snow signal dominates volume while ice dominates late-season reliability.",
      "claimIds": [
       "C08"
      ],
@@ -308,7 +308,12 @@
    "kind": "profile",
    "spec": "Vertical profile, depth 0-2 m, temperature -6 to 0 C and density 100-500 kg/m3 dual axes: early winter cold low-density layers, spring isothermal 0 C ripe pack at 400 kg/m3, liquid water content shading; annotate cold content removal before drainage.",
    "caption": "Snowpack ripening: bulk warming toward an isothermal, water-holding pack precedes free meltwater drainage in the simple model, while preferential flow can route water through still-cold snow and percolating water may refreeze. Schematic profile with illustrative values.",
-   "alt": "Schematic profile figure — Snowpack ripening and melt: a cold layered pack warms toward an isothermal ripe pack before bulk drainage, with preferential flow as a bypass."
+   "alt": "Schematic profile figure — Snowpack ripening and melt: a cold layered pack warms toward an isothermal ripe pack before bulk drainage, with preferential flow as a bypass.",
+   "labels": {
+    "x": "Temperature (°C) and density (kg/m³)",
+    "y": "Snow depth (m, increasing downward)",
+    "series": "Early-winter cold pack against spring ripe isothermal pack"
+   }
   },
   {
    "id": "d2",
@@ -316,7 +321,12 @@
    "kind": "plot",
    "spec": "Day of year 60-220 x-axis, melt rate mm/day y-axis: schematic Gaussian melt curves for elevation bands 1500, 2000, 2500, 3000 m, melt = A×exp(−(day−peak)²/(2×25²)) with peaks at days 100, 127, 153, 180 and amplitudes 18, 16, 14, 12 mm/day; cumulative runoff curve (secondary axis, normalised) reaching half volume at centre timing. Schematic timing, not a named basin.",
    "caption": "Melt migrates upslope, stretching basin runoff over weeks. Schematic figure with illustrative values, not a measured dataset.",
-   "alt": "Schematic plot figure — Elevation-banded melt season: Melt migrates upslope, stretching basin runoff over weeks."
+   "alt": "Schematic plot figure — Elevation-banded melt season: Melt migrates upslope, stretching basin runoff over weeks.",
+   "labels": {
+    "x": "Day of year",
+    "y": "Melt rate (mm/day)",
+    "series": "Melt curves for elevation bands 1,500–3,000 m; cumulative runoff timing"
+   }
   }
  ],
  "code": {

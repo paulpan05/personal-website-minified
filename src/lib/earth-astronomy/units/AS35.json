@@ -310,7 +310,12 @@
    "kind": "profile",
    "spec": "Axes: x radius 0 to 1 solar radii; y temperature kelvin log scale and density g/cm3 log scale, dual series by log-linear interpolation through schematic standard-model anchor points (r/R, T, density): (0, 15.7 MK, 150 g/cm3), (0.25, 7 MK, 30), (0.5, 3.5 MK, 2), (0.71, 2.2 MK, 0.2), (0.9, 0.5 MK, 0.002), (1.0, 5770 K, 2×10^-7). Anchors are order-of-magnitude model values, not a tabulated model. Shade core, radiative zone, convective envelope with boundary error band ±0.01 R.",
    "caption": "Temperature and density plunge outward; transport switches from radiation to convection at 0.71 R. Schematic figure with illustrative values, not a measured dataset.",
-   "alt": "Schematic profile figure — Solar interior profile: Temperature and density plunge outward; transport switches from radiation to convection at 0.71 R."
+   "alt": "Schematic profile figure — Solar interior profile: Temperature and density plunge outward; transport switches from radiation to convection at 0.71 R.",
+   "labels": {
+    "x": "Radius (solar radii)",
+    "y": "Temperature (K) and density (g/cm³), log scales",
+    "series": "Core, radiative zone and convective envelope; boundary at 0.71 solar radii"
+   }
   },
   {
    "id": "d2",
@@ -318,7 +323,12 @@
    "kind": "plot",
    "spec": "Axes: x central temperature relative to standard 0.95 to 1.05; y neutrino flux relative to standard, log scale. Computed power laws: proton-proton flux exponent -1.2 approx via luminosity constraint, beryllium-7 exponent 10, boron-8 exponent 24. Mark measurement uncertainty bands illustrative 3-10 percent.",
    "caption": "Rare branches are steep core thermometers; total flux anchors fusion rate. Schematic figure with illustrative values, not a measured dataset.",
-   "alt": "Schematic plot figure — Neutrino branch temperature sensitivity: Rare branches are steep core thermometers; total flux anchors fusion rate."
+   "alt": "Schematic plot figure — Neutrino branch temperature sensitivity: Rare branches are steep core thermometers; total flux anchors fusion rate.",
+   "labels": {
+    "x": "Central temperature relative to standard model",
+    "y": "Neutrino flux relative to standard model (log scale)",
+    "series": "Proton–proton, beryllium-7 and boron-8 neutrino branches"
+   }
   }
  ],
  "code": null,

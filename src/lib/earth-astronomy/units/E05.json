@@ -312,7 +312,12 @@
    "kind": "plot",
    "spec": "Semilog y parent fraction 1 to 0.001, x time scaled in half-lives 0-10; annotate carbon-14 half-life 5730 yr, potassium-40 1.25 Gyr, uranium-238 4.47 Gyr; shade measurable window 0.1-10 half-lives.",
    "caption": "Each system measures ages within about ten of its half-lives.",
-   "alt": "Schematic plot figure — Decay curves for three systems: Each system measures ages within about ten of its half-lives."
+   "alt": "Schematic plot figure — Decay curves for three systems: Each system measures ages within about ten of its half-lives.",
+   "labels": {
+    "x": "Time (half-lives)",
+    "y": "Parent fraction remaining (log scale)",
+    "series": "Carbon-14, potassium-40 and uranium-238 decay; measurable window shaded"
+   }
   },
   {
    "id": "d2",
@@ -320,7 +325,12 @@
    "kind": "plot",
    "spec": "Rubidium-strontium isochron: x 87Rb/86Sr ratio 0-10, y 87Sr/86Sr ratio 0.70-0.90; five mineral points on line of slope 0.014 (exp(lambda t)-1 for t=1.0 Gyr, lambda=1.42e-11/yr), intercept 0.70 initial ratio; two disturbed points off line flagged; error bars on points.",
    "caption": "Isochron slope gives age, intercept initial composition, scatter warns of disturbance.",
-   "alt": "Schematic plot figure — Isochron diagram: Isochron slope gives age, intercept initial composition, scatter warns of disturbance."
+   "alt": "Schematic plot figure — Isochron diagram: Isochron slope gives age, intercept initial composition, scatter warns of disturbance.",
+   "labels": {
+    "x": "⁸⁷Rb/⁸⁶Sr ratio",
+    "y": "⁸⁷Sr/⁸⁶Sr ratio",
+    "series": "Mineral points on the isochron; slope gives age, intercept initial ratio"
+   }
   }
  ],
  "code": {

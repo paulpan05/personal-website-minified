@@ -305,7 +305,12 @@
    "kind": "profile",
    "spec": "Schematic computed profile (illustrative values, not a named station): x-axes temperature 0-28 degrees Celsius and density anomaly 22-28 kilograms per cubic metre on twin axes, y-axis depth 0-1000 metres increasing downward. Temperature through points (depth m, temperature C): (0,24),(50,23.9),(80,20),(150,14),(300,9),(600,5.5),(1000,4), smoothly interpolated; density anomaly through (0,23.5),(50,23.6),(80,24.8),(150,26.0),(300,26.8),(600,27.3),(1000,27.6). Annotate mixed layer 0-50 m, seasonal thermocline near 60-80 m, permanent thermocline 150-600 m. Linear axes.",
    "caption": "Schematic profile: a uniform mixed layer sits above a sharp thermocline, below which cold deep water changes only slowly. Values are illustrative, not a measured dataset.",
-   "alt": "Schematic profile figure \u2014 Temperature and density profile: Schematic profile: a uniform mixed layer sits above a sharp thermocline, below which cold deep water changes only slowly."
+   "alt": "Schematic profile figure — Temperature and density profile: Schematic profile: a uniform mixed layer sits above a sharp thermocline, below which cold deep water changes only slowly.",
+   "labels": {
+    "x": "Temperature (°C) and density anomaly (kg/m³)",
+    "y": "Depth (m, increasing downward)",
+    "series": "Mixed layer, seasonal and permanent thermoclines"
+   }
   },
   {
    "id": "d2",
@@ -313,7 +318,12 @@
    "kind": "plot",
    "spec": "Scatter/line plot: x-axis salinity 33.5-36.5 practical salinity units, y-axis potential temperature 0-28 degrees Celsius. Schematic plot of three synthetic water-mass curves (illustrative end-members, not station data) converging by mixing: subtropical surface (24 C, 36.2), Antarctic Intermediate Water (4 C, 34.2), North Atlantic Deep Water (3 C, 34.9); draw straight mixing lines between end members and label density contours 25-28 kilograms per cubic metre.",
    "caption": "Schematic temperature-salinity diagram with synthetic end-members: water masses form distinct clusters, and mixing moves samples along lines between them. Values are illustrative, not a measured dataset.",
-   "alt": "Schematic plot figure \u2014 Temperature-salinity diagram: Schematic temperature-salinity diagram with synthetic end-members: water masses form distinct clusters, and mixing moves samples along lines between them."
+   "alt": "Schematic plot figure — Temperature-salinity diagram: Schematic temperature-salinity diagram with synthetic end-members: water masses form distinct clusters, and mixing moves samples along lines between them.",
+   "labels": {
+    "x": "Salinity (practical salinity units)",
+    "y": "Potential temperature (°C)",
+    "series": "Subtropical surface, Antarctic Intermediate and North Atlantic Deep Water"
+   }
   }
  ],
  "code": {

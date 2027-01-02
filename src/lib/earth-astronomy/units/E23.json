@@ -15,7 +15,7 @@
  "entry": {
   "invitation": "A plate does not slide in one direction everywhere; it rotates on a sphere. One pole and one angular rate describe motion at every point.",
   "whyItMatters": "Euler-pole models predict boundary rates, earthquake slip budgets and past continent positions. Reconstruction errors propagate into paleoclimate, resource and tectonic interpretations.",
-  "shortAnswer": "Motion of a rigid plate on a spherical Earth is a rotation about an axis through Earth's centre, specified by an Euler pole latitude and longitude and an angular velocity in degrees per million years. Surface velocity at any point is the cross product of angular velocity and position vector, zero at the pole and maximum ninety degrees away, directed along small circles, circles of constant angular distance, about the pole. Fracture zones follow those small circles \u2014 their bends can preserve the traces of changing historical Euler poles \u2014 and magnetic anomaly spacing on one flank gives half-spreading rates; transform fault azimuths (directions) are tangent to the small circles, so the great circles perpendicular to those azimuths intersect at the pole, together solving for poles. GPS now measures velocities directly in a global reference frame, while paleomagnetism, the record of ancient field direction frozen into rocks, gives paleolatitude and orientation but not paleolongitude. Finite rotations, single pole-plus-angle rotations, reconstruct past positions, while stage poles describe motion over the interval between dated magnetic anomalies. Uncertainties grow backward in time, especially before ocean floor records exist, where paleomagnetism and geological correlations carry the reconstruction in place of the missing ocean record, with hotspot tracks contributing only where they are preserved, and correspondingly larger stated uncertainties in every reconstructed position.",
+  "shortAnswer": "Motion of a rigid plate on a spherical Earth is a rotation about an axis through Earth's centre, specified by an Euler pole latitude and longitude and an angular velocity in degrees per million years. Surface velocity at any point is the cross product of angular velocity and position vector, zero at the pole and maximum ninety degrees away, directed along small circles, circles of constant angular distance, about the pole. Fracture zones follow those small circles — their bends can preserve the traces of changing historical Euler poles — and magnetic anomaly spacing on one flank gives half-spreading rates; transform fault azimuths (directions) are tangent to the small circles, so the great circles perpendicular to those azimuths intersect at the pole, together solving for poles. GPS now measures velocities directly in a global reference frame, while paleomagnetism, the record of ancient field direction frozen into rocks, gives paleolatitude and orientation but not paleolongitude. Finite rotations, single pole-plus-angle rotations, reconstruct past positions, while stage poles describe motion over the interval between dated magnetic anomalies. Uncertainties grow backward in time, especially before ocean floor records exist, where paleomagnetism and geological correlations carry the reconstruction in place of the missing ocean record, with hotspot tracks contributing only where they are preserved, and correspondingly larger stated uncertainties in every reconstructed position.",
   "canSay": [
    "Euler pole plus angular velocity specifies rigid plate motion everywhere.",
    "Velocity magnitude varies with angular distance from the pole.",
@@ -108,7 +108,7 @@
      ]
     },
     {
-     "text": "Transform faults and fracture zones trend along small circles centred on the Euler pole, tangent to them at each point, so the great circles perpendicular to transform azimuths at several locations intersect at the pole. Spreading-rate variation along a ridge, faster far from the pole, provides an independent geometric check on the same solution.",
+     "text": "Transform faults and fracture zones trend along small circles centred on the Euler pole, tangent to them at each point, so the great circles perpendicular to transform azimuths at several locations intersect at the pole. Spreading-rate variation along a ridge — speed rising with angular distance from the pole only up to 90 degrees, then falling toward the antipodal pole — provides an independent geometric check on the same solution. Perpendicular great circles by themselves locate an antipodal pole pair; the sense of motion resolves which directed rotation applies.",
      "claimIds": [
       "C03"
      ],
@@ -138,7 +138,7 @@
    "title": "Measuring present and recent motion",
    "bullets": [
     {
-     "text": "GPS station velocities \u2014 horizontal components at long-lived, stable stations with decade-scale records reach formal precisions of fractions of a millimetre per year in global solutions such as ITRF2020, whose rigid plate-motion model represents the velocity field to about 0.25 mm/yr WRMS, while vertical components and short or noisy records are far less precise \u2014 define present-day poles when stations on stable plate interiors are fit by rigid rotation. Residuals reveal intraplate deformation, glacial rebound, and local fault locking that must be modelled out.",
+     "text": "GPS station velocities — horizontal components at long-lived, stable stations with decade-scale records reach formal precisions of fractions of a millimetre per year in global solutions such as ITRF2020, whose rigid plate-motion model represents the velocity field to about 0.25 mm/yr WRMS, while vertical components and short or noisy records are far less precise — define present-day poles when stations on stable plate interiors are fit by rigid rotation. Residuals reveal intraplate deformation, glacial rebound, and local fault locking that must be modelled out.",
      "claimIds": [
       "C05"
      ],
@@ -154,7 +154,7 @@
      ]
     },
     {
-     "text": "Magnetic anomaly spacing on one ridge flank divided by the age difference from the reversal timescale gives a half-spreading rate \u2014 the rate at which that flank moves away from the axis; the full relative opening rate between the two plates is the sum of the two half-rates (twice the half-rate for symmetric spreading), and the two must not be conflated. Dated anomalies give finite rotations: Anomaly 5, about 11 million years, positions reconstruct ocean basins at that time. Stage poles between successive anomalies capture motion changes, such as Pacific direction shifts recorded in fracture zone bends.",
+     "text": "Magnetic anomaly spacing on one ridge flank divided by the age difference from the reversal timescale gives a half-spreading rate — the rate at which that flank moves away from the axis; the full relative opening rate between the two plates is the sum of the two half-rates (twice the half-rate for symmetric spreading), and the two must not be conflated. Dated anomalies give finite rotations: Anomaly 5, about 11 million years, positions reconstruct ocean basins at that time. Stage poles between successive anomalies capture motion changes, such as Pacific direction shifts recorded in fracture zone bends.",
      "claimIds": [
       "C04"
      ],
@@ -307,7 +307,12 @@
    "kind": "map",
    "spec": "Schematic generic plate outline (not a named plate) in a relative-motion frame with the neighbouring plate held fixed. Euler pole at the left edge; small-circle flow lines about the pole; angular velocity 0.5 degrees per million years. Sample points at angular distances 0, 30, 60 and 90 degrees from the pole carry computed speeds 0, 27.8, 48.1 and 55.6 mm/yr (55.6 times the sine of angular distance), with arrows scaled to those values. The relative-motion frame is stated on the figure.",
    "caption": "Schematic plate: velocity varies across a plate, zero at the pole and maximum 90 degrees away. Values are illustrative, not a measured dataset.",
-   "alt": "Schematic map figure \u2014 Euler pole velocity field (schematic plate, computed values): Schematic plate: velocity varies across a plate, zero at the pole and maximum 90 degrees away."
+   "alt": "Schematic map figure — Euler pole velocity field (schematic plate, computed values): Schematic plate: velocity varies across a plate, zero at the pole and maximum 90 degrees away.",
+   "labels": {
+    "x": "Angular distance from Euler pole (degrees)",
+    "y": "Surface speed (mm/yr)",
+    "series": "Speed zero at the pole, maximum 90° away; small-circle flow lines"
+   }
   },
   {
    "id": "d2",
@@ -315,12 +320,19 @@
    "kind": "map",
    "spec": "Synthetic illustrative example only, not a real plate pair or measured reconstruction: two generic continental blocks A and B in three panels at 0, 50 and 100 Ma, with invented finite rotations of block B relative to its present position labelled each stage (0 Ma: angle 0 degrees; 50 Ma: pole 20 N, 30 W, angle 12 degrees; 100 Ma: pole 25 N, 35 W, angle 24 degrees). Conjugate margins close and matching magnetic anomaly picks align as age increases; uncertainty shading widens qualitatively with age. The figure is synthetic, with invented rotations.",
    "caption": "Synthetic illustrative example with invented rotations, not a real plate pair or measured reconstruction: finite rotations restore conjugate margins across three stages, and uncertainty grows with age.",
-   "alt": "Schematic map figure \u2014 Reconstruction sequence (synthetic example): two generic blocks rotate back into alignment over 100 million years, with widening uncertainty shading."
+   "alt": "Schematic map figure — Reconstruction sequence (synthetic example): two generic blocks rotate back into alignment over 100 million years, with widening uncertainty shading.",
+   "labels": {
+    "parts": [
+     "Present day, 0 Ma: blocks A and B apart",
+     "50 Ma: finite rotation partly closes margins",
+     "100 Ma: conjugate margins restored, uncertainty widest"
+    ]
+   }
   }
  ],
  "practice": {
   "title": "Euler velocity and paleolatitude",
-  "prompt": "A plate rotates 0.8 degrees/Myr. Compute maximum surface velocity in mm/yr (R=6371 km) and velocity 30 degrees from pole. A lava has inclination 50 degrees: compute paleolatitude.",
+  "prompt": "A plate rotates 0.8 degrees/Myr. Compute maximum surface velocity in mm/yr (R=6371 km) and velocity 30 degrees from pole. A lava has inclination 50 degrees: assuming normal polarity (or a polarity-corrected inclination) and the geocentric axial dipole approximation, compute paleolatitude.",
   "checker": {
    "type": "numeric",
    "expected": 89,

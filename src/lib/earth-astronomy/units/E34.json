@@ -305,7 +305,14 @@
    "kind": "map",
    "spec": "Three world maps in Mollweide projection with scale bar and north arrow: Cambrian 500 Ma continents dispersed southern hemisphere, Devonian 390 Ma Laurussia and Gondwana approaching, Permian 270 Ma Pangea assembled with Panthalassa ocean. Equator and latitude lines every 30 degrees, orogenic belts hatched.",
    "caption": "Continents dispersed after Rodinia, then assembled into Pangea by the Permian.",
-   "alt": "Schematic map figure \u2014 Paleozoic paleogeography sequence: Continents dispersed after Rodinia, then assembled into Pangea by the Permian."
+   "alt": "Schematic map figure — Paleozoic paleogeography sequence: Continents dispersed after Rodinia, then assembled into Pangea by the Permian.",
+   "labels": {
+    "parts": [
+     "Cambrian: continents dispersed",
+     "Devonian: Laurussia and Gondwana approach",
+     "Permian: Pangea assembled, Panthalassa ocean"
+    ]
+   }
   },
   {
    "id": "d2",
@@ -313,7 +320,12 @@
    "kind": "plot",
    "spec": "Plot x axis age 539 to 250 Ma reversed, y axis carbon dioxide relative to present 0 to 20 times, schematic proxy band with error bars falling, not a data compilation, Devonian to Carboniferous, shaded glacial intervals Ordovician and late Paleozoic at bottom. Log or linear scale declared; use linear with broken axis note if needed.",
    "caption": "Forest expansion and coal burial coincided with carbon dioxide drawdown and glaciation. Schematic figure with illustrative values, not a measured dataset.",
-   "alt": "Schematic plot figure \u2014 Carbon dioxide and glaciation through the Paleozoic: Forest expansion and coal burial coincided with carbon dioxide drawdown and glaciation."
+   "alt": "Schematic plot figure — Carbon dioxide and glaciation through the Paleozoic: Forest expansion and coal burial coincided with carbon dioxide drawdown and glaciation.",
+   "labels": {
+    "x": "Age (Ma before present, reversed)",
+    "y": "Carbon dioxide relative to present",
+    "series": "Proxy band falling through Devonian–Carboniferous; glacial intervals shaded"
+   }
   }
  ],
  "code": null,

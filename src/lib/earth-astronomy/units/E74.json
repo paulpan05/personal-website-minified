@@ -308,7 +308,12 @@
    "kind": "cross-section",
    "spec": "Latitude-height section, x latitude -60 to 60 deg, y pressure 1000 to 100 hPa (log). Streamfunction-style arrows: Hadley cells rising at equator sinking at +/-30 deg; weaker Ferrel residuals 30-60 deg. Jet cores marked at (30 deg,200 hPa,40 m/s) and (50 deg,300 hPa,30 m/s); ITCZ rain band at equator.",
    "caption": "Hadley cells and subtropical jets sit near 30 degrees, while eddy-driven jets and storm tracks occupy midlatitudes.",
-   "alt": "Schematic cross-section figure — Meridional circulation and jets: Hadley cells and subtropical jets sit near 30 degrees, while eddy-driven jets and storm tracks occupy midlatitudes."
+   "alt": "Schematic cross-section figure — Meridional circulation and jets: Hadley cells and subtropical jets sit near 30 degrees, while eddy-driven jets and storm tracks occupy midlatitudes.",
+   "labels": {
+    "x": "Latitude (degrees)",
+    "y": "Pressure (hPa, log scale)",
+    "series": "Hadley cells, Ferrel residuals, subtropical and eddy-driven jet cores"
+   }
   },
   {
    "id": "d2",
@@ -316,7 +321,12 @@
    "kind": "plot",
    "spec": "Line plot x latitude -70 to 70 deg, y transport PW, total transport peaking +5.5 PW at 35N and -5 PW at 35S, atmosphere about 4 PW and ocean about 1.5 PW components; zero at equator and poles. Formula: integral of net top-of-atmosphere radiation poleward of latitude.",
    "caption": "Total poleward energy transport peaks at several petawatts in midlatitudes, mostly carried by the atmosphere.",
-   "alt": "Schematic plot figure — Poleward energy transport: Total poleward energy transport peaks at several petawatts in midlatitudes, mostly carried by the atmosphere."
+   "alt": "Schematic plot figure — Poleward energy transport: Total poleward energy transport peaks at several petawatts in midlatitudes, mostly carried by the atmosphere.",
+   "labels": {
+    "x": "Latitude (degrees)",
+    "y": "Poleward energy transport (petawatts)",
+    "series": "Total, atmosphere and ocean transport peaking in midlatitudes"
+   }
   }
  ],
  "code": {

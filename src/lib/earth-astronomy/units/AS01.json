@@ -307,7 +307,15 @@
    "kind": "orbit",
    "spec": "Celestial sphere schematic: equator, ecliptic tilted 23.44 deg, poles, observer horizon at latitude 40 deg; mark declination, right ascension from equinox, hour angle to meridian; angles in degrees.",
    "caption": "Two coordinate systems share one sky: equatorial coordinates are fixed to the stars, horizon coordinates rotate with the observer. Schematic figure with illustrative values, not a measured dataset.",
-   "alt": "Schematic orbit figure — Equatorial and horizon coordinates: Two coordinate systems share one sky: equatorial coordinates are fixed to the stars, horizon coordinates rotate with the observer."
+   "alt": "Schematic orbit figure — Equatorial and horizon coordinates: Two coordinate systems share one sky: equatorial coordinates are fixed to the stars, horizon coordinates rotate with the observer.",
+   "labels": {
+    "parts": [
+     "Celestial equator",
+     "Ecliptic (23.44° tilt)",
+     "Observer horizon (latitude 40°)",
+     "Declination and hour angle"
+    ]
+   }
   },
   {
    "id": "d2",
@@ -315,7 +323,12 @@
    "kind": "plot",
    "spec": "x: day of year 0-365; left y: noon altitude deg at latitude 40 from 90-|40-dec|, dec=23.44 sin curve; right y: day length hours from cosH=-tan40 tan(dec); mark solstices and equinoxes with values.",
    "caption": "Tilt makes noon Sun height and day length vary together, reinforcing seasonal heating contrast at mid-latitudes.",
-   "alt": "Schematic plot figure — Noon solar altitude and day length versus date: Tilt makes noon Sun height and day length vary together, reinforcing seasonal heating contrast at mid-latitudes."
+   "alt": "Schematic plot figure — Noon solar altitude and day length versus date: Tilt makes noon Sun height and day length vary together, reinforcing seasonal heating contrast at mid-latitudes.",
+   "labels": {
+    "x": "Day of year",
+    "y": "Noon Sun altitude at latitude 40° (degrees)",
+    "series": "Day length (hours, second curve); solstices and equinoxes marked"
+   }
   }
  ],
  "practice": {

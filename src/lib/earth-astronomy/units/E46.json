@@ -13,7 +13,7 @@
  "question": "How do we reconstruct vanished ice sheets from the landforms and sediments they left behind?",
  "summary": "Glaciers erode by abrasion and plucking, transport debris, and deposit unsorted till and sorted meltwater sediment. Moraines, drumlins, eskers, outwash plains, and varved lake sediments map former ice extent, flow direction, and retreat history. Quaternary deposits record repeated glaciations over the last 2.58 million years.",
  "entry": {
-  "invitation": "Boulders sitting on bedrock of a different rock type, far from any cliff, are receipts for transport by ice.",
+  "invitation": "Boulders sitting on bedrock of a different rock type, far from any cliff, are strong evidence for transport by ice — though lithological mismatch alone cannot uniquely prove glacial transport, since floods and landslides also move rock.",
   "whyItMatters": "Ice sheets covered much of northern continents repeatedly, shaping soils, lakes, coasts, and groundwater aquifers. Their deposits date landscape evolution and calibrate how ice responds to climate change recorded in the Quaternary.",
   "shortAnswer": "Glaciers erode bedrock by abrasion, where debris-laden ice grinds and striates surfaces, and by plucking, where freeze-on and pressure changes quarry jointed blocks. Erosional forms include cirques, aretes, horns, U-shaped valleys, hanging valleys, and fjords. Deposition produces till, unsorted sediment from clay to boulders dropped directly by ice, and stratified drift sorted by meltwater into outwash plains, eskers, and kames. Moraines mark former ice margins, terminal at maximum extent and recessional during pauses in retreat, while drumlins and striations record flow direction. Erratics, boulders of foreign lithology, trace transport paths from source outcrops. Proglacial lakes deposit varves, annual couplets of summer silt and winter clay, and dropstones from icebergs. The Quaternary Period, the last 2.58 million years, saw repeated glacial-interglacial cycles, with ice sheets reaching mid-latitudes and sea level falling to about 134 metres below present in the Lambeck et al. (2014) reconstruction near the last glacial maximum around 21,000 years ago (broad teaching estimates often quote about 120 metres). Dating by radiocarbon, luminescence, and cosmogenic nuclides ties landforms to that chronology.",
   "canSay": [
@@ -142,7 +142,7 @@
      ]
     },
     {
-     "text": "End moraines accumulate at ice margins that stay roughly in place: a stationary margin is an ice balance, with ice advance toward the margin approximately balancing ice loss by melting and calving, and debris delivered to that near-fixed margin can then pile up into a ridge \u2014 terminal moraines at maximum extent and recessional moraines at stillstands during retreat. The sediment accumulation and the ice-margin balance are two separate balances. Lateral moraines line valley-glacier edges and merge into medial moraines where tributaries join.",
+     "text": "End moraines accumulate at ice margins that stay roughly in place: a stationary margin is an ice balance, with ice advance toward the margin approximately balancing ice loss by melting and calving, and debris delivered to that near-fixed margin can then pile up into a ridge — terminal moraines at maximum extent and recessional moraines at stillstands during retreat. The sediment accumulation and the ice-margin balance are two separate balances. Lateral moraines line valley-glacier edges and merge into medial moraines where tributaries join.",
      "claimIds": [
       "C03"
      ],
@@ -154,7 +154,7 @@
      ]
     },
     {
-     "text": "Drumlins are streamlined hills of till or bedrock, often steep at the up-flow end and tapered down-flow \u2014 though asymmetry varies and some examples reverse the conventional pattern \u2014 occurring in swarms that map fast ice flow. Their orientation reconstructs flow patterns of vanished ice sheets when corroborated by the surrounding landform assemblage, such as striations and erratic trains.",
+     "text": "Drumlins are streamlined hills of till or bedrock, often steep at the up-flow end and tapered down-flow — though asymmetry varies and some examples reverse the conventional pattern — occurring in swarms that map fast ice flow. Their orientation reconstructs flow patterns of vanished ice sheets when corroborated by the surrounding landform assemblage, such as striations and erratic trains.",
      "claimIds": [
       "C04"
      ],
@@ -231,7 +231,7 @@
       },
       {
        "sourceId": "hays-orbital-1976",
-       "locator": "Science 194, 1121\u20131132: orbital pacing of ice ages"
+       "locator": "Science 194, 1121–1132: orbital pacing of ice ages"
       },
       {
        "sourceId": "lisiecki-raymo-2005",
@@ -253,11 +253,11 @@
      "sourceRefs": [
       {
        "sourceId": "clark-lgm-2009",
-       "locator": "Science 325, 710\u2013714: LGM extent and timing"
+       "locator": "Science 325, 710–714: LGM extent and timing"
       },
       {
        "sourceId": "lambeck-sealevel-2014",
-       "locator": "PNAS 111, 15296\u201315303: sea level falls to about \u2212134 m from 29 to 21 ka BP"
+       "locator": "PNAS 111, 15296–15303: sea level falls to about −134 m from 29 to 21 ka BP"
       }
      ]
     },
@@ -269,7 +269,7 @@
      "sourceRefs": [
       {
        "sourceId": "peltier-ice6g-2015",
-       "locator": "JGR Solid Earth 120, 450\u2013487: ICE-6G_C glacial-isostatic adjustment and rebound"
+       "locator": "JGR Solid Earth 120, 450–487: ICE-6G_C glacial-isostatic adjustment and rebound"
       }
      ]
     },
@@ -311,7 +311,16 @@
    "kind": "map",
    "spec": "Plan map 0-50 km, north arrow, scale bar, schematic layout: terminal moraine arc at x=40 km, recessional arcs at x=32 and 24 km, drumlin swarm oriented NW-SE in centre, esker sinuous ridge running NW-SE, outwash plain SE of terminal moraine, kettle lakes, erratic train from marked source at NW corner. Ice-flow arrows NW to SE. The map is schematic.",
    "caption": "Schematic map: margin positions and flow direction are read from landform assemblages. Values are illustrative, not a measured dataset.",
-   "alt": "Schematic map figure \u2014 Glacial landform map: Schematic map: margin positions and flow direction are read from landform assemblages."
+   "alt": "Schematic map figure — Glacial landform map: Schematic map: margin positions and flow direction are read from landform assemblages.",
+   "labels": {
+    "parts": [
+     "Terminal and recessional moraine arcs",
+     "Drumlin swarm",
+     "Esker ridge",
+     "Outwash plain and kettle lakes",
+     "Erratic train from source"
+    ]
+   }
   },
   {
    "id": "d2",
@@ -319,7 +328,14 @@
    "kind": "cross-section",
    "spec": "Two measured-style schematic sections 0-10 m deep: left, 0-6 m unsorted matrix-supported till (clay to boulders, striated clasts) over striated bedrock at 6 m; right, 0-8 m layered sorted outwash sand/gravel with cross-bedding, kettle fill lens 2-5 m. Grain-size annotations each layer. The sections is schematic.",
    "caption": "Schematic sections: sorting and structure distinguish direct ice deposition from meltwater deposition. Values are illustrative, not a measured dataset.",
-   "alt": "Schematic cross-section figure \u2014 Till versus stratified drift sections: Schematic sections: sorting and structure distinguish direct ice deposition from meltwater deposition."
+   "alt": "Schematic cross-section figure — Till versus stratified drift sections: Schematic sections: sorting and structure distinguish direct ice deposition from meltwater deposition.",
+   "labels": {
+    "parts": [
+     "Unsorted matrix-supported till over striated bedrock",
+     "Layered sorted outwash sand and gravel",
+     "Kettle-fill lens"
+    ]
+   }
   }
  ],
  "practice": {
@@ -459,7 +475,7 @@
    "sourceRefs": [
     {
      "sourceId": "lambeck-sealevel-2014",
-     "locator": "PNAS 111, 15296\u201315303: sea level falls to about \u2212134 m from 29 to 21 ka BP"
+     "locator": "PNAS 111, 15296–15303: sea level falls to about −134 m from 29 to 21 ka BP"
     }
    ]
   },
@@ -486,7 +502,7 @@
     "Red colour versus grey colour in all cases",
     "Presence of fossils versus absence of fossils",
     "Deposition in lakes versus deposition on land",
-    "Unsorted matrix-supported versus sorted layers"
+    "Typically unsorted, often matrix-supported till versus sorted, layered outwash"
    ],
    "answerIndex": 3,
    "explanation": "Sorting records water versus direct ice deposition.",
@@ -622,7 +638,7 @@
    "sourceRefs": [
     {
      "sourceId": "lambeck-sealevel-2014",
-     "locator": "PNAS 111, 15296\u201315303: sea level falls to about \u2212134 m from 29 to 21 ka BP"
+     "locator": "PNAS 111, 15296–15303: sea level falls to about −134 m from 29 to 21 ka BP"
     }
    ]
   },
@@ -776,7 +792,7 @@
  "datedFacts": [
   {
    "fact": "Quaternary Period spans the last 2.58 million years (IUGS chart boundary age)",
-   "asOf": "IUGS International Chronostratigraphic Chart",
+   "asOf": "IUGS International Chronostratigraphic Chart, Quaternary boundary age as charted (2.58 Ma)",
    "sourceId": "iugs-timescale"
   },
   {

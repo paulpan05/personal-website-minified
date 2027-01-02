@@ -300,7 +300,12 @@
    "kind": "cross-section",
    "spec": "Horizontal axis distance 0 to 800 km, vertical axis elevation/depth +8 to -80 km, vertical exaggeration stated as 3x. Show foreland basin 4 km deep, thrust stack, plateau at 5 km, crust thickening from 35 km to 70 km with root, Moho line, flexed lithosphere profile dashed, forebulge. Scale bar 100 km horizontal.",
    "caption": "Thickened crust floats with a deep root, and its load bends the neighbouring lithosphere into a foreland basin.",
-   "alt": "Schematic cross-section figure \u2014 Orogen cross-section with root and foreland basin: Thickened crust floats with a deep root, and its load bends the neighbouring lithosphere into a foreland basin."
+   "alt": "Schematic cross-section figure — Orogen cross-section with root and foreland basin: Thickened crust floats with a deep root, and its load bends the neighbouring lithosphere into a foreland basin.",
+   "labels": {
+    "x": "Distance across the orogen (km)",
+    "y": "Elevation and depth (km)",
+    "series": "Foreland basin, thrust stack, plateau, crustal root and flexed lithosphere"
+   }
   },
   {
    "id": "d2",
@@ -308,7 +313,12 @@
    "kind": "plot",
    "spec": "Line plot: x axis distance across range 0 to 800 km, y axis Bouguer anomaly -500 to +100 mGal. Schematic curve, not measured data: near 0 in foreland, falling to -400 mGal over plateau centre, recovering on far side; second curve free-air anomaly oscillating near 0 plus/minus 50 mGal. Legend distinguishes curves; units on both axes.",
    "caption": "A strongly negative Bouguer anomaly with near-zero free-air anomaly is the gravity signature of isostatic compensation. Schematic figure with illustrative values, not a measured dataset.",
-   "alt": "Schematic plot figure \u2014 Bouguer gravity profile across a compensated range: A strongly negative Bouguer anomaly with near-zero free-air anomaly is the gravity signature of isostatic compensation."
+   "alt": "Schematic plot figure — Bouguer gravity profile across a compensated range: A strongly negative Bouguer anomaly with near-zero free-air anomaly is the gravity signature of isostatic compensation.",
+   "labels": {
+    "x": "Distance across the range (km)",
+    "y": "Gravity anomaly (mGal)",
+    "series": "Bouguer anomaly strongly negative over the root; free-air anomaly near zero"
+   }
   }
  ],
  "code": {

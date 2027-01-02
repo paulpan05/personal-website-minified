@@ -26,7 +26,7 @@
   "shouldNotClaim": [
    "That the stellar halo and dark halo are the same component; one is stars, the other inferred mass.",
    "That arm count and pitch angle are known exactly from inside the disk.",
-   "That enclosed mass from v\u00b2r/G is exact for a flattened disk without geometry corrections."
+   "That enclosed mass from v²r/G is exact for a flattened disk without geometry corrections."
   ],
   "whereThisLands": "Component structure plus a flat rotation curve give a Galaxy dominated in mass by an extended dark halo and in light by its disk."
  },
@@ -53,7 +53,7 @@
   },
   {
    "id": "C06",
-   "claim": "Dark halo contains most of the ~10\u00b9\u00b2 M\u2609 total mass within the virial radius."
+   "claim": "Dark halo contains most of the ~10¹² M☉ total mass within the virial radius."
   },
   {
    "id": "C07",
@@ -133,7 +133,7 @@
    "title": "Weighing the Galaxy",
    "bullets": [
     {
-     "text": "The Sun's distance to the centre, about 8.2 kiloparsecs from stellar orbits around the central black hole and from maser parallaxes, anchors every galactic scale. Its circular speed, 220 to 235 kilometres per second depending on method and reference frame, sets the orbital period near 220 million years and the enclosed mass within the solar circle near 9\u00d710\u00b9\u2070 solar masses from v squared r over G.",
+     "text": "The Sun's distance to the centre, about 8.2 kiloparsecs from stellar orbits around the central black hole and from maser parallaxes, anchors every galactic scale. Its circular speed, 220 to 235 kilometres per second depending on method and reference frame, sets the orbital period near 220 million years and the enclosed mass within the solar circle near 9×10¹⁰ solar masses from v squared r over G.",
      "claimIds": [
       "C04"
      ],
@@ -157,7 +157,7 @@
      ]
     },
     {
-     "text": "That unseen, extended mass is the dark halo: within a virial radius near 200 kiloparsecs the total mass is of order 10\u00b9\u00b2 solar masses, roughly twenty times the stellar mass near 5\u00d710\u00b9\u2070 solar masses. The halo's density profile, concentration and shape are inferred jointly from the rotation curve, stellar streams and satellite motions, and different tracers still shift the total by tens of percent.",
+     "text": "That unseen, extended mass is the dark halo: within a virial radius near 200 kiloparsecs the total mass is of order 10¹² solar masses, roughly twenty times the stellar mass near 5×10¹⁰ solar masses. The halo's density profile, concentration and shape are inferred jointly from the rotation curve, stellar streams and satellite motions, and different tracers still shift the total by tens of percent.",
      "claimIds": [
       "C06"
      ],
@@ -169,7 +169,7 @@
      ]
     },
     {
-     "text": "Independent checks agree in outline: the local escape velocity from high-speed stars near the Sun, about 550 kilometres per second, requires a deep potential well, and the motions of dwarf satellites and the Magellanic Clouds at 50 kiloparsecs and beyond require the same extended mass. Each method carries distinct systematics \u2014 anisotropy, tracer equilibrium, reference frame \u2014 which is why concordance across them carries weight.",
+     "text": "Independent checks agree in outline: the local escape velocity from high-speed stars near the Sun, about 550 kilometres per second, requires a deep potential well, and the motions of dwarf satellites and the Magellanic Clouds at 50 kiloparsecs and beyond require the same extended mass. Each method carries distinct systematics — anisotropy, tracer equilibrium, reference frame — which is why concordance across them carries weight.",
      "claimIds": [
       "C10"
      ],
@@ -277,7 +277,7 @@
      ]
     },
     {
-     "text": "Finally, component labels are conveniences over continua: thin and thick disks, bulge and bar, halo and accreted debris overlap in every observable. The productive use of the labels is predictive \u2014 each predicts different age, chemistry and orbit distributions \u2014 and where a star violates its label's predictions, that tension, not the label, is the discovery.",
+     "text": "Finally, component labels are conveniences over continua: thin and thick disks, bulge and bar, halo and accreted debris overlap in every observable. The productive use of the labels is predictive — each predicts different age, chemistry and orbit distributions — and where a star violates its label's predictions, that tension, not the label, is the discovery.",
      "claimIds": [
       "C03"
      ],
@@ -298,7 +298,12 @@
    "kind": "cross-section",
    "spec": "x-axis radius -20 to 20 kpc, y-axis height -5 to 5 kpc; thin disk scale height 0.3 kpc, thick 0.9 kpc, bar/bulge to 3 kpc, stellar halo dots to 20 kpc, Sun marked at 8.2 kpc; dark halo shaded to 50 kpc inset note.",
    "caption": "Disk, bar and stellar halo sit inside a much larger dark halo.",
-   "alt": "Schematic cross-section figure \u2014 Milky Way components, edge-on: Disk, bar and stellar halo sit inside a much larger dark halo."
+   "alt": "Schematic cross-section figure — Milky Way components, edge-on: Disk, bar and stellar halo sit inside a much larger dark halo.",
+   "labels": {
+    "x": "Galactocentric radius (kpc)",
+    "y": "Height above the plane (kpc)",
+    "series": "Thin disk, thick disk, bar and bulge, stellar halo; Sun marked"
+   }
   },
   {
    "id": "d2",
@@ -306,18 +311,23 @@
    "kind": "plot",
    "spec": "x-axis radius 0-30 kpc, y-axis circular speed 0-260 km/s; observed flat ~225 km/s points with error bars; disk+bulge-only model falling to ~130 km/s at 30 kpc; disk+halo model flat.",
    "caption": "Flat rotation far beyond the bright disk requires extended dark mass.",
-   "alt": "Schematic plot figure \u2014 Rotation curve with and without halo: Flat rotation far beyond the bright disk requires extended dark mass."
+   "alt": "Schematic plot figure — Rotation curve with and without halo: Flat rotation far beyond the bright disk requires extended dark mass.",
+   "labels": {
+    "x": "Galactocentric radius (kpc)",
+    "y": "Circular speed (km/s)",
+    "series": "Observed flat rotation; disk and bulge only; disk plus dark halo"
+   }
   }
  ],
  "code": {
   "language": "python",
   "title": "Enclosed mass from rotation speed",
   "code": "G=6.674e-11; Msun=1.989e30; kpc=3.086e19\nfor r_kpc,v in [(8.2,230),(20,220),(30,220)]:\n    M=(v*1e3)**2*(r_kpc*kpc)/G/Msun\n    print(f'r={r_kpc} kpc v={v} km/s  M(<r)={M:.2e} Msun')",
-  "explanation": "Spherical estimator M=v\u00b2r/G at three radii shows enclosed mass keeps growing where speed stays flat."
+  "explanation": "Spherical estimator M=v²r/G at three radii shows enclosed mass keeps growing where speed stays flat."
  },
  "practice": {
   "title": "Mass inside the solar circle",
-  "prompt": "Take circular speed v = 220 km/s at r = 8.0 kpc. Using M = v\u00b2r/G with G = 6.674\u00d710\u207b\u00b9\u00b9 SI, 1 kpc = 3.086\u00d710\u00b9\u2079 m and 1 M\u2609 = 1.989\u00d710\u00b3\u2070 kg, compute enclosed mass in solar masses.",
+  "prompt": "Take circular speed v = 220 km/s at r = 8.0 kpc. Using M = v²r/G with G = 6.674×10⁻¹¹ SI, 1 kpc = 3.086×10¹⁹ m and 1 M☉ = 1.989×10³⁰ kg, compute enclosed mass in solar masses.",
   "checker": {
    "type": "numeric",
    "expected": 90000000000.0,
@@ -325,12 +335,12 @@
    "unit": "Msun"
   },
   "rubric": [
-   "v\u00b2r/G applied correctly",
+   "v²r/G applied correctly",
    "SI conversions for kpc and km/s",
-   "Result near 9\u00d710\u00b9\u2070 M\u2609",
+   "Result near 9×10¹⁰ M☉",
    "Spherical-estimator caveat noted"
   ],
-  "solution": "M = (2.2\u00d710\u2075)\u00b2 \u00d7 8\u00d73.086\u00d710\u00b9\u2079 / 6.674\u00d710\u207b\u00b9\u00b9 \u2248 1.79\u00d710\u2074\u00b9 kg \u2248 9.0\u00d710\u00b9\u2070 M\u2609."
+  "solution": "M = (2.2×10⁵)² × 8×3.086×10¹⁹ / 6.674×10⁻¹¹ ≈ 1.79×10⁴¹ kg ≈ 9.0×10¹⁰ M☉."
  },
  "cards": [
   {
@@ -378,7 +388,7 @@
   {
    "id": "k4",
    "front": "Sun's galactic orbit numbers?",
-   "back": "R\u2080\u22488.2 kpc, circular speed 220-235 km/s, period ~220 Myr.",
+   "back": "R₀≈8.2 kpc, circular speed 220-235 km/s, period ~220 Myr.",
    "claimIds": [
     "C04"
    ],
@@ -392,7 +402,7 @@
   {
    "id": "k5",
    "front": "Flat rotation curve implication?",
-   "back": "Enclosed mass grows \u221d r far beyond the light: extended dark halo required.",
+   "back": "Enclosed mass grows ∝ r far beyond the light: extended dark halo required.",
    "claimIds": [
     "C05"
    ],
@@ -406,7 +416,7 @@
   {
    "id": "k6",
    "front": "Milky Way total vs stellar mass?",
-   "back": "Total ~10\u00b9\u00b2 M\u2609 within ~200 kpc; stars ~5\u00d710\u00b9\u2070 M\u2609, so dark matter dominates.",
+   "back": "Total ~10¹² M☉ within ~200 kpc; stars ~5×10¹⁰ M☉, so dark matter dominates.",
    "claimIds": [
     "C06"
    ],
@@ -542,13 +552,13 @@
    "id": "q4",
    "question": "Enclosed mass within the solar circle is about:",
    "options": [
-    "9\u00d710\u2076 solar masses total",
-    "9\u00d710\u00b9\u2070 solar masses total",
-    "9\u00d710\u00b9\u00b2 solar masses total",
-    "9\u00d710\u2078 solar masses total"
+    "9×10⁶ solar masses total",
+    "9×10¹⁰ solar masses total",
+    "9×10¹² solar masses total",
+    "9×10⁸ solar masses total"
    ],
    "answerIndex": 1,
-   "explanation": "v\u00b2r/G with 220 km/s at 8 kpc gives ~9\u00d710\u00b9\u2070 M\u2609.",
+   "explanation": "v²r/G with 220 km/s at 8 kpc gives ~9×10¹⁰ M☉.",
    "claimIds": [
     "C04"
    ],
@@ -569,7 +579,7 @@
     "Stay exactly constant forever"
    ],
    "answerIndex": 0,
-   "explanation": "Fixed enclosed mass gives Keplerian v \u221d r^-0.5.",
+   "explanation": "Fixed enclosed mass gives Keplerian v ∝ r^-0.5.",
    "claimIds": [
     "C05"
    ],

@@ -306,7 +306,12 @@
    "kind": "spectrum",
    "spec": "Axes: x wavelength 0.6 to 5 micrometres, log scale; y transit depth offset in parts per million relative to continuum. Schematic Gaussian bands in log wavelength, offset = sum over bands of A exp[-(ln(lambda/lambda0))^2/(2×0.08^2)] with lambda0 = 1.4, 1.9, 2.7 micrometres (water), A = 250 ppm clear and A = 60 ppm with a cloud deck at 1 millibar; flat line at 0 for high mean molecular weight. Error bars 30 ppm per bin. Band positions and amplitudes are schematic, not a retrieved spectrum.",
    "caption": "Clouds truncate molecular features; flat spectra remain ambiguous between clouds and compact air. Schematic figure with illustrative values, not a measured dataset.",
-   "alt": "Schematic spectrum figure — Transmission spectrum, clear versus cloudy: Clouds truncate molecular features; flat spectra remain ambiguous between clouds and compact air."
+   "alt": "Schematic spectrum figure — Transmission spectrum, clear versus cloudy: Clouds truncate molecular features; flat spectra remain ambiguous between clouds and compact air.",
+   "labels": {
+    "x": "Wavelength (micrometres, log scale)",
+    "y": "Transit-depth offset (parts per million)",
+    "series": "Clear atmosphere, cloudy atmosphere and compact high-mass air; water bands marked"
+   }
   },
   {
    "id": "d2",
@@ -314,7 +319,12 @@
    "kind": "plot",
    "spec": "Axes: x scale height 5 to 1000 kilometres, log scale; y transmission feature amplitude parts per million, log scale. Computed lines amplitude per scale height = 2 (H/R_p) (R_p/R_star)^2 in ppm: Earth-Sun (R_p = 6371 km, ratio 0.0092, slope 0.027 ppm per km of H), sub-Neptune around K dwarf (R_p = 16000 km, ratio 0.04, slope 0.20), hot Jupiter around Sun (R_p = 70000 km, ratio 0.1, slope 0.29). Mark systematics floors at 10 and 50 ppm.",
    "caption": "Puffy hydrogen atmospheres are loud; temperate rocky atmospheres whisper below systematics floors.",
-   "alt": "Schematic plot figure — Signal size versus scale height: Puffy hydrogen atmospheres are loud; temperate rocky atmospheres whisper below systematics floors."
+   "alt": "Schematic plot figure — Signal size versus scale height: Puffy hydrogen atmospheres are loud; temperate rocky atmospheres whisper below systematics floors.",
+   "labels": {
+    "x": "Atmospheric scale height (km, log scale)",
+    "y": "Transmission feature amplitude (parts per million, log scale)",
+    "series": "Earth–Sun, sub-Neptune at a K dwarf, hot Jupiter; systematics floors marked"
+   }
   }
  ],
  "code": {

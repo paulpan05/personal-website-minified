@@ -298,7 +298,12 @@
    "kind": "plot",
    "spec": "Log-log plot: x = radius 1 to 1000 gravitational radii, y = disk temperature normalised to inner-edge value. Two schematic series, each normalised at its inner edge: T/T_inner = (r/r_ISCO)^-3/4, with ISCO at 6 radii (Schwarzschild) and approaching 1 radius (ideal maximal Kerr); annotate that at fixed Eddington fraction inner temperature scales as M^-1/4, so stellar-mass disks peak in X-rays and supermassive disks in ultraviolet.",
    "caption": "Smaller holes run hotter disks; spin moves the inner edge and raises efficiency. Schematic figure with illustrative values, not a measured dataset.",
-   "alt": "Schematic plot figure \u2014 Accretion disk temperature profile: Smaller holes run hotter disks; spin moves the inner edge and raises efficiency."
+   "alt": "Schematic plot figure — Accretion disk temperature profile: Smaller holes run hotter disks; spin moves the inner edge and raises efficiency.",
+   "labels": {
+    "x": "Radius (gravitational radii, log scale)",
+    "y": "Disk temperature relative to inner edge (log scale)",
+    "series": "Non-spinning hole, inner edge at 6 radii; maximally spinning hole near 1 radius"
+   }
   },
   {
    "id": "d2",
@@ -306,7 +311,12 @@
    "kind": "budget",
    "spec": "Bar chart: x = energy source (chemical, fusion, Schwarzschild accretion, maximal Kerr accretion), y = efficiency percent (log scale 0.00000001 to 100). Approximate values: chemical 0.0000001, fusion 0.7, Schwarzschild accretion 6, ideal maximal-Kerr accretion 42 percent, with labels.",
    "caption": "Accretion onto a spinning hole converts mass to energy far more efficiently than fusion.",
-   "alt": "Schematic budget figure \u2014 Efficiency comparison: Accretion onto a spinning hole converts mass to energy far more efficiently than fusion."
+   "alt": "Schematic budget figure — Efficiency comparison: Accretion onto a spinning hole converts mass to energy far more efficiently than fusion.",
+   "labels": {
+    "x": "Chemical, fusion, Schwarzschild and Kerr accretion",
+    "y": "Efficiency (%, log scale)",
+    "series": "Mass-to-energy efficiency by energy source"
+   }
   }
  ],
  "practice": {

@@ -311,7 +311,12 @@
    "kind": "plot",
    "spec": "Log-log scatter: x-axis bulge velocity dispersion sigma 70 to 400 km/s, y-axis black hole mass 10^5 to 10^10 solar masses. Series: power law M = 10^8.5 (sigma/200)^4.5 solar masses as a line, band of plus/minus 0.3 dex intrinsic scatter shaded, illustrative points scattered within band with 0.4 dex error bars, pseudobulge points plotted as open symbols offset below the line. Both axes logarithmic, declared.",
    "caption": "Black hole mass rises steeply with bulge velocity dispersion, with real scatter and pseudobulges falling below the main relation. Schematic figure with illustrative values, not a measured dataset.",
-   "alt": "Schematic plot figure — The M-sigma relation with scatter: Black hole mass rises steeply with bulge velocity dispersion, with real scatter and pseudobulges falling below the main relation."
+   "alt": "Schematic plot figure — The M-sigma relation with scatter: Black hole mass rises steeply with bulge velocity dispersion, with real scatter and pseudobulges falling below the main relation.",
+   "labels": {
+    "x": "Bulge velocity dispersion σ (km/s, log scale)",
+    "y": "Black hole mass (solar masses, log scale)",
+    "series": "M–σ relation with intrinsic scatter; pseudobulges below the line"
+   }
   },
   {
    "id": "d2",
@@ -319,7 +324,12 @@
    "kind": "budget",
    "spec": "Bar budget in erg, logarithmic y-axis 10^55 to 10^62: binding energy of 10^10 solar masses of gas at sigma 300 km/s (about 10^58 erg), supernova energy from forming 10^10 solar masses of stars, about one supernova per 100 solar masses at 10^51 erg each (about 10^59 erg), AGN output growing a 10^8 solar-mass black hole at efficiency 0.1 (about 10^61 erg), and 1 percent coupled fraction of that output (about 10^59 erg).",
    "caption": "Even one percent coupling of AGN output exceeds the binding energy of bulge gas, so coupling and timing, not total energy, are the constraints.",
-   "alt": "Schematic budget figure — Feedback energy budget versus gas binding energy: Even one percent coupling of AGN output exceeds the binding energy of bulge gas, so coupling and timing, not total energy, are the constraints."
+   "alt": "Schematic budget figure — Feedback energy budget versus gas binding energy: Even one percent coupling of AGN output exceeds the binding energy of bulge gas, so coupling and timing, not total energy, are the constraints.",
+   "labels": {
+    "x": "Bulge gas binding, supernovae, AGN output, 1% coupled AGN",
+    "y": "Energy (erg, log scale)",
+    "series": "Feedback energy budget against gas binding energy"
+   }
   }
  ],
  "code": null,

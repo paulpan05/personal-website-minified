@@ -327,7 +327,12 @@
    "kind": "spectrum",
    "spec": "Linear axes, computed from the Planck function: x wavelength 100-3000 nm, y B_lambda in absolute units (not normalised), curves for T = 3000, 5778 and 10000 K. Mark peaks at 966, 502 and 290 nm. Annotate full integrated areas relative to the 3000 K curve as 1 : 13.8 : 123 (the T^4 ratio over all wavelengths; the plotted wavelength range is truncated, so visible area alone is not the full integral).",
    "caption": "On absolute linear scales, hotter blackbodies peak at shorter wavelengths and emit far more total power, with integrated area growing as T^4.",
-   "alt": "Schematic spectrum figure — Blackbody spectra at three temperatures: On absolute linear scales, hotter blackbodies peak at shorter wavelengths and emit far more total power, with integrated area growing as T^4."
+   "alt": "Schematic spectrum figure — Blackbody spectra at three temperatures: On absolute linear scales, hotter blackbodies peak at shorter wavelengths and emit far more total power, with integrated area growing as T^4.",
+   "labels": {
+    "x": "Wavelength (nm)",
+    "y": "Spectral radiance Bλ (absolute units)",
+    "series": "Blackbodies at 3,000 K, 5,778 K and 10,000 K; peaks marked"
+   }
   },
   {
    "id": "d2",
@@ -335,7 +340,12 @@
    "kind": "spectrum",
    "spec": "Four stacked spectra on a common wavelength axis 450-700 nm: continuum; emission lines at 486, 589 and 656 nm; absorption lines at the same wavelengths; and the absorption pattern receding at 600 km/s (delta lambda / lambda = 0.00200), so the lines move to 486.97, 590.18 and 657.31 nm, shifts of +0.97, +1.18 and +1.31 nm respectively. Label each shifted line with its own shift; the fractional shift, not the nanometre shift, is common to all lines.",
    "caption": "Gas geometry decides emission versus absorption; motion shifts the whole pattern.",
-   "alt": "Schematic spectrum figure — Kirchhoff configurations and Doppler shift: Gas geometry decides emission versus absorption; motion shifts the whole pattern."
+   "alt": "Schematic spectrum figure — Kirchhoff configurations and Doppler shift: Gas geometry decides emission versus absorption; motion shifts the whole pattern.",
+   "labels": {
+    "x": "Wavelength (nm)",
+    "y": "Relative flux (stacked spectra)",
+    "series": "Continuum; emission lines; absorption lines; absorption receding at 600 km/s"
+   }
   }
  ],
  "practice": {

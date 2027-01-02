@@ -16,9 +16,9 @@
  "entry": {
   "invitation": "A globular cluster packs a hundred thousand old stars into a ball a few parsecs across, shining as a single fuzzy point to the naked eye.",
   "whyItMatters": "These clusters are among the oldest datable objects in the Galaxy and many arrived inside accreted dwarfs, so their ages and orbits reconstruct assembly. Their internal dynamics also test stellar dynamics in a clean, self-gravitating laboratory.",
-  "shortAnswer": "The Milky Way holds about 150 known globular clusters, each typically 10\u2075 solar masses within a half-mass radius of a few parsecs, with central densities reaching 10\u2075 stars per cubic parsec. Their colour-magnitude diagrams show main-sequence turnoffs implying ages mostly 10 to 13 billion years, setting a lower bound on the age of the universe that cosmological models must respect. Metallicities divide roughly into metal-poor halo clusters near [Fe/H] of minus 1.5 on eccentric orbits and more metal-rich disk or bulge clusters near minus 0.5, with accreted clusters identifiable by orbits, ages and chemistry jointly. Inside a cluster, gravitational encounters between pairs of stars exchange energy, driving heavy stars inward, light stars outward, and slowly evaporating members through the tidal boundary. That relaxation can run away into core collapse, seen as a steep central density cusp, until binary stars in the core inject energy and halt or reverse it. Multiple stellar populations with distinct light-element abundances in almost every cluster show enrichment was retained early, a puzzle for how such shallow potentials held onto processed gas.",
+  "shortAnswer": "The Milky Way holds about 150 known globular clusters, each typically 10⁵ solar masses within a half-mass radius of a few parsecs, with central densities reaching 10⁵ stars per cubic parsec. Their colour-magnitude diagrams show main-sequence turnoffs implying ages mostly 10 to 13 billion years, setting a lower bound on the age of the universe that cosmological models must respect. Metallicities divide roughly into metal-poor halo clusters near [Fe/H] of minus 1.5 on eccentric orbits and more metal-rich disk or bulge clusters near minus 0.5, with accreted clusters identifiable by orbits, ages and chemistry jointly. Inside a cluster, gravitational encounters between pairs of stars exchange energy, driving heavy stars inward, light stars outward, and slowly evaporating members through the tidal boundary. That relaxation can run away into core collapse, seen as a steep central density cusp, until binary stars in the core inject energy and halt or reverse it. Multiple stellar populations with distinct light-element abundances in almost every cluster show enrichment was retained early, a puzzle for how such shallow potentials held onto processed gas.",
   "canSay": [
-   "About 150 Milky Way globular clusters, typically 10\u2075 M\u2609 and 10-13 Gyr old.",
+   "About 150 Milky Way globular clusters, typically 10⁵ M☉ and 10-13 Gyr old.",
    "Turnoff ages bound the age of the universe from below.",
    "Two-body relaxation drives segregation, evaporation and possible core collapse.",
    "Multiple populations with light-element variations occur in nearly every cluster."
@@ -33,7 +33,7 @@
  "claims": [
   {
    "id": "C01",
-   "claim": "~150 known Milky Way globular clusters; typical mass ~10\u2075 M\u2609, half-mass radius a few pc."
+   "claim": "~150 known Milky Way globular clusters; typical mass ~10⁵ M☉, half-mass radius a few pc."
   },
   {
    "id": "C02",
@@ -45,7 +45,7 @@
   },
   {
    "id": "C04",
-   "claim": "Two-body relaxation time scales as N/ln N crossing times; ~10\u2078-10\u2079 yr for typical clusters."
+   "claim": "Two-body relaxation time scales as N/ln N crossing times; ~10⁸-10⁹ yr for typical clusters."
   },
   {
    "id": "C05",
@@ -65,7 +65,7 @@
   },
   {
    "id": "C09",
-   "claim": "Cluster mass function peaks near 2\u00d710\u2075 M\u2609, shaped by formation plus destruction of low-mass clusters."
+   "claim": "Cluster mass function peaks near 2×10⁵ M☉, shaped by formation plus destruction of low-mass clusters."
   },
   {
    "id": "C10",
@@ -78,7 +78,7 @@
    "title": "Structure and stellar content",
    "bullets": [
     {
-     "text": "A typical globular cluster contains about 100,000 stars and 10\u2075 solar masses within a half-mass radius near 3 parsecs, with surface density falling from a dense core through a King-model profile to a tidal truncation radius where the Galaxy's gravity strips members. Central densities reach 10\u2075 stars per cubic parsec, so stellar encounters and collisions, negligible in the field, shape evolution and create exotic binaries.",
+     "text": "A typical globular cluster contains about 100,000 stars and 10⁵ solar masses within a half-mass radius near 3 parsecs, with surface density falling from a dense core through a King-model profile to a tidal truncation radius where the Galaxy's gravity strips members. Central densities reach 10⁵ stars per cubic parsec, so stellar encounters and collisions, negligible in the field, shape evolution and create exotic binaries.",
      "claimIds": [
       "C01"
      ],
@@ -198,7 +198,7 @@
      ]
     },
     {
-     "text": "The present cluster mass function peaks near 2\u00d710\u2075 solar masses with a roughly log-normal shape, although young massive clusters in starbursts form with a power-law mass function extending to lower masses. Preferential destruction of low-mass clusters over a Hubble time reshapes power law into peak, so the peak records evaporation physics as much as formation conditions, a conclusion supported by its similarity across galaxies.",
+     "text": "The present cluster mass function peaks near 2×10⁵ solar masses with a roughly log-normal shape, although young massive clusters in starbursts form with a power-law mass function extending to lower masses. Preferential destruction of low-mass clusters over a Hubble time reshapes power law into peak, so the peak records evaporation physics as much as formation conditions, a conclusion supported by its similarity across galaxies.",
      "claimIds": [
       "C09"
      ],
@@ -222,7 +222,7 @@
      ]
     },
     {
-     "text": "Central intermediate-mass black holes, thousands of solar masses, are often claimed from central velocity rises or pulsar accelerations, but a segregated cluster of stellar remnants can mimic the same signal. Confirmed detection requires resolving the black hole's sphere of influence, about 0.1 to 0.4 parsec for 10\u2074 solar masses at velocity dispersions of 20 to 10 kilometres per second, or excluding remnant-cluster models dynamically; as of current evidence no Milky Way cluster case is settled.",
+     "text": "Central intermediate-mass black holes, thousands of solar masses, are often claimed from central velocity rises or pulsar accelerations, but a segregated cluster of stellar remnants can mimic the same signal. Confirmed detection requires resolving the black hole's sphere of influence, about 0.1 to 0.4 parsec for 10⁴ solar masses at velocity dispersions of 20 to 10 kilometres per second, or excluding remnant-cluster models dynamically; as of current evidence no Milky Way cluster case is settled.",
      "claimIds": [
       "C10"
      ],
@@ -297,7 +297,12 @@
    "kind": "profile",
    "spec": "log-log x-axis radius 0.01-30 pc, y-axis surface density; King model flat core then falloff to tidal radius 30 pc; core-collapsed volume-density cusp slope -2.2 (projected surface-density slope about -1.2) continuing inward; mark half-mass radius 3 pc.",
    "caption": "Flat cores versus collapsed cusps mark dynamical evolutionary stage.",
-   "alt": "Schematic profile figure \u2014 Cluster density profile and core collapse: Flat cores versus collapsed cusps mark dynamical evolutionary stage."
+   "alt": "Schematic profile figure — Cluster density profile and core collapse: Flat cores versus collapsed cusps mark dynamical evolutionary stage.",
+   "labels": {
+    "x": "Radius from cluster centre (pc, log scale)",
+    "y": "Surface density (log scale)",
+    "series": "King-model flat core against core-collapsed cusp; tidal radius marked"
+   }
   },
   {
    "id": "d2",
@@ -305,13 +310,18 @@
    "kind": "hr",
    "spec": "x-axis colour B-V 0-1.6, y-axis absolute magnitude 8 to -3 inverted; isochrones 10, 12, 13 Gyr with turnoffs marked; red giant and horizontal branches sketched.",
    "caption": "Turnoff luminosity dates the cluster; older isochrones turn off fainter.",
-   "alt": "Schematic hr figure \u2014 Colour-magnitude diagram and turnoff age: Turnoff luminosity dates the cluster; older isochrones turn off fainter."
+   "alt": "Schematic hr figure — Colour-magnitude diagram and turnoff age: Turnoff luminosity dates the cluster; older isochrones turn off fainter.",
+   "labels": {
+    "x": "B−V colour",
+    "y": "Absolute magnitude (inverted)",
+    "series": "Isochrones at 10, 12 and 13 Gyr; turnoffs, giant and horizontal branches"
+   }
   }
  ],
  "code": null,
  "practice": {
   "title": "Relaxation time estimate",
-  "prompt": "A cluster has N = 2.0\u00d710\u2075 stars, half-mass radius r_h = 5 pc and velocity dispersion \u03c3 = 10 km/s. Crossing time t_cross = r_h/\u03c3. Estimate half-mass relaxation time t_rh \u2248 0.1 (N/ln N) t_cross in Gyr (1 pc = 3.086\u00d710\u00b9\u2076 m).",
+  "prompt": "A cluster has N = 2.0×10⁵ stars, half-mass radius r_h = 5 pc and velocity dispersion σ = 10 km/s. Crossing time t_cross = r_h/σ. Estimate half-mass relaxation time t_rh ≈ 0.1 (N/ln N) t_cross in Gyr (1 pc = 3.086×10¹⁶ m).",
   "checker": {
    "type": "numeric",
    "expected": 0.8,
@@ -324,13 +334,13 @@
    "Result near 0.8 Gyr",
    "Conclusion relaxation reshapes cluster"
   ],
-  "solution": "t_cross = 5\u00d73.086\u00d710\u00b9\u2076/10\u2074 \u2248 1.54\u00d710\u00b9\u00b3 s \u2248 0.49 Myr. t_rh \u2248 0.1\u00d7(2\u00d710\u2075/12.2)\u00d70.49 Myr \u2248 0.80 Gyr, well below cluster age."
+  "solution": "t_cross = 5×3.086×10¹⁶/10⁴ ≈ 1.54×10¹³ s ≈ 0.49 Myr. t_rh ≈ 0.1×(2×10⁵/12.2)×0.49 Myr ≈ 0.80 Gyr, well below cluster age."
  },
  "cards": [
   {
    "id": "k1",
    "front": "Typical globular cluster mass and size?",
-   "back": "~10\u2075 M\u2609, ~10\u2075 stars, half-mass radius a few pc; ~150 known in Milky Way.",
+   "back": "~10⁵ M☉, ~10⁵ stars, half-mass radius a few pc; ~150 known in Milky Way.",
    "claimIds": [
     "C01"
    ],
@@ -414,7 +424,7 @@
   {
    "id": "k7",
    "front": "Tidal truncation scaling?",
-   "back": "Jacobi radius \u221d M^(1/3) R_gal^(2/3); disk/bulge shocks destroy inner clusters fastest.",
+   "back": "Jacobi radius ∝ M^(1/3) R_gal^(2/3); disk/bulge shocks destroy inner clusters fastest.",
    "claimIds": [
     "C07"
    ],
@@ -441,7 +451,7 @@
   },
   {
    "id": "k9",
-   "front": "Why mass function peaks near 2\u00d710\u2075 M\u2609?",
+   "front": "Why mass function peaks near 2×10⁵ M☉?",
    "back": "Preferential destruction of low-mass clusters reshapes initial power law over Hubble time.",
    "claimIds": [
     "C09"
@@ -500,7 +510,7 @@
     "A million years in total"
    ],
    "answerIndex": 1,
-   "explanation": "Order 10\u2078-10\u2079 yr, below cluster age.",
+   "explanation": "Order 10⁸-10⁹ yr, below cluster age.",
    "claimIds": [
     "C04"
    ],

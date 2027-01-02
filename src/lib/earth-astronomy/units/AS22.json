@@ -306,8 +306,13 @@
    "title": "Tidal heating scaling across moons",
    "kind": "plot",
    "spec": "Log-log plot: x orbital distance in planetary radii 4-30, y tidal heat flux W/m^2 (log 10^-4 to 10). Points Io about 2, Europa about 0.05 (range bar), Enceladus south-polar terrain about 0.2 as a LOCAL average over the south-polar terrain only (labelled local, not a global mean; the other moons are global averages), Ganymede and Titan lower with uncertainty bars; annotate eccentricity values.",
-   "caption": "Tidal heat flux against orbital distance for Io, Europa, Enceladus, Ganymede, and Titan. Enceladus is plotted as a local south-polar average, while the other moons are global averages — the two are not directly comparable. Heating falls steeply with distance; resonances keep eccentricities, and oceans, alive. Values are schematic with uncertainty ranges.",
-   "alt": "Schematic plot figure — Tidal heating scaling across moons: heat flux falls steeply with orbital distance, with Enceladus shown as a local south-polar average rather than a global mean."
+   "caption": "Tidal heat flux against orbital distance for Io, Europa, Enceladus, Ganymede, and Titan. Enceladus is plotted as a local south-polar average, while the other moons are global averages — the two are not directly comparable. For a single moon moved outward at fixed eccentricity, radius and interior, heating would fall steeply with distance, but these moons orbit different planets and differ in all of those, so no distance-only trend can be read off the scatter; resonances keep eccentricities, and oceans, alive. Values are schematic with uncertainty ranges.",
+   "alt": "Schematic plot figure — Tidal heating scaling across moons: heat fluxes differ across moons at different orbital distances, with Enceladus shown as a local south-polar average rather than a global mean.",
+   "labels": {
+    "x": "Orbital distance (planetary radii, log scale)",
+    "y": "Tidal heat flux (W/m², log scale)",
+    "series": "Io, Europa, Ganymede and Titan global means; Enceladus local south-polar mean"
+   }
   },
   {
    "id": "d2",
@@ -315,7 +320,15 @@
    "kind": "cross-section",
    "spec": "Cross-sections of Europa and Enceladus to scale: ice shell thickness ranges, ocean depth, rocky core, plume at Enceladus south pole, induced magnetic field lines at Europa; annotate shell thickness uncertainty ranges in km.",
    "caption": "Oceans hide under ice shells whose thickness balances heating against conduction.",
-   "alt": "Schematic cross-section figure — Ice shell and ocean cross-sections: Oceans hide under ice shells whose thickness balances heating against conduction."
+   "alt": "Schematic cross-section figure — Ice shell and ocean cross-sections: Oceans hide under ice shells whose thickness balances heating against conduction.",
+   "labels": {
+    "parts": [
+     "Europa: ice shell over ocean",
+     "Enceladus: plume at south pole",
+     "Ocean depth",
+     "Rocky core"
+    ]
+   }
   }
  ],
  "practice": {
@@ -333,7 +346,7 @@
    "Result stated with units and comparison to Moon A",
    "Real-world deviations tied to rheology or resonance history"
   ],
-  "solution": "(a) Ratio F_B/F_A = (0.005/0.010)^2 × (2630/1560)^3 × (671/1070)^(15/2) = 0.25 × 4.80 × 0.030 ≈ 0.036. So F_B ≈ 0.05 × 0.036 ≈ 0.0018 W/m^2. The a^(15/2) combines the a^6 tidal-amplitude factor with the mean motion n ∝ a^-3/2: the more distant moon is also flexed less often. (b) Compare the three numerical factors: eccentricity contributes 0.25, radius 4.80, and distance 0.030. The distance factor is the largest change, overwhelming Moon B's larger radius; dominance is decided by these ratios, not by the exponents alone. (c) Real interiors differ in rheology and melt fraction, changing dissipation efficiency by orders of magnitude; heating location, ice shell versus rocky core, and time-variable eccentricity from resonance evolution also break the simple scaling."
+  "solution": "(a) Ratio F_B/F_A = (0.005/0.010)^2 × (2630/1560)^3 × (671/1070)^(15/2) = 0.25 × 4.80 × 0.030 ≈ 0.036. So F_B ≈ 0.05 × 0.036 ≈ 0.0018 W/m^2. The a^(15/2) combines the squared tide-raising forcing with the mean motion n ∝ a^-3/2: the quadrupolar tidal forcing amplitude scales as a^-3, and because dissipated power goes as the square of the flexing amplitude, that contributes a^-6; the more distant moon is also flexed less often. (b) Compare the three numerical factors: eccentricity contributes 0.25, radius 4.80, and distance 0.030. The distance factor is the largest change, overwhelming Moon B's larger radius; dominance is decided by these ratios, not by the exponents alone. (c) Real interiors differ in rheology and melt fraction, changing dissipation efficiency by orders of magnitude; heating location, ice shell versus rocky core, and time-variable eccentricity from resonance evolution also break the simple scaling."
  },
  "cards": [
   {

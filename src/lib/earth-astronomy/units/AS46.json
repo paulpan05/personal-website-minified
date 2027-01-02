@@ -298,7 +298,12 @@
    "kind": "hr",
    "spec": "Computed schematic HR diagram: x-axis effective temperature 3,000–10,000 K decreasing rightward logarithmic; y-axis luminosity 0.1–10⁴ L☉ logarithmic. Series: 1 M☉ metal-poor track from turnoff (~6,000 K, 3 L☉) across subgiant branch, up red-giant branch to tip (~3,800 K, 2,500 L☉), then horizontal branch near 50 L☉ spanning 5,000–10,000 K. Annotate energy source per segment: core H, shell H, flash, core He + shell H. Declared schematic anchored at stated luminosities.",
    "caption": "Shell burning climbs the giant branch; the flash resets the star to the horizontal branch. Schematic figure with illustrative values, not a measured dataset.",
-   "alt": "Schematic hr figure — Evolutionary track: turnoff to horizontal branch: Shell burning climbs the giant branch; the flash resets the star to the horizontal branch."
+   "alt": "Schematic hr figure — Evolutionary track: turnoff to horizontal branch: Shell burning climbs the giant branch; the flash resets the star to the horizontal branch.",
+   "labels": {
+    "x": "Effective temperature (K, decreasing rightward, log scale)",
+    "y": "Luminosity (solar luminosities, log scale)",
+    "series": "Turnoff, subgiant branch, red-giant branch, helium flash, horizontal branch"
+   }
   },
   {
    "id": "d2",
@@ -306,7 +311,12 @@
    "kind": "plot",
    "spec": "Computed plot: x-axis helium core mass 0.20–0.50 M☉; y-axis luminosity 1–10⁴ L☉ logarithmic. Series: schematic steep relation L∝M_c⁷ normalised to 2,500 L☉ at M_c=0.45 M☉, declared as illustrative exponent; mark tip at flash core mass; second series showing weak envelope-mass dependence as narrow band ±10%.",
    "caption": "Giant luminosity is set by core mass, capping at the flash and making the tip a distance indicator. Schematic figure with illustrative values, not a measured dataset.",
-   "alt": "Schematic plot figure — Core mass–luminosity on the red-giant branch: Giant luminosity is set by core mass, capping at the flash and making the tip a distance indicator."
+   "alt": "Schematic plot figure — Core mass–luminosity on the red-giant branch: Giant luminosity is set by core mass, capping at the flash and making the tip a distance indicator.",
+   "labels": {
+    "x": "Helium core mass (solar masses)",
+    "y": "Luminosity (solar luminosities, log scale)",
+    "series": "Steep core mass–luminosity relation; red-giant tip at the flash"
+   }
   }
  ],
  "practice": {

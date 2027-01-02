@@ -16,9 +16,9 @@
  "entry": {
   "invitation": "Massive stars are violent neighbours: they blow winds, explode, and stir the gas around them for millions of years.",
   "whyItMatters": "Without this feedback, cold gas would collapse into stars far faster than observed. The observed few-percent efficiency per free-fall time, the thickness of galactic disks, and the escape of enriched gas all trace back to how stellar energy couples to the interstellar medium.",
-  "shortAnswer": "A massive star returns energy through radiation, a fast wind carrying roughly 10\u00b3\u2076 to 10\u00b3\u2077 erg per second, and finally a supernova releasing about 10\u2075\u00b9 erg of kinetic energy. In a clustered association, dozens of supernovae over tens of millions of years inflate a superbubble hundreds of parsecs across, sweeping gas into a shell that can trigger or suppress further collapse. Much of the hot interior energy is radiated away where the shell cools, so momentum, roughly a few times 10\u2075 solar masses times kilometres per second per supernova, is often the more robust currency. The same motions drive interstellar turbulence with a linewidth-size relation near sigma proportional to size to the one-half power, providing support against gravity. Feedback therefore self-regulates: star formation raises pressure and turbulence until gas is dispersed or expelled, keeping the efficiency per free-fall time near one percent in typical disks and higher only in dense starbursts.",
+  "shortAnswer": "A massive star returns energy through radiation, a fast wind carrying roughly 10³⁶ to 10³⁷ erg per second, and finally a supernova releasing about 10⁵¹ erg of kinetic energy. In a clustered association, dozens of supernovae over tens of millions of years inflate a superbubble hundreds of parsecs across, sweeping gas into a shell that can trigger or suppress further collapse. Much of the hot interior energy is radiated away where the shell cools, so momentum, roughly a few times 10⁵ solar masses times kilometres per second per supernova, is often the more robust currency. The same motions drive interstellar turbulence with a linewidth-size relation near sigma proportional to size to the one-half power, providing support against gravity. Feedback therefore self-regulates: star formation raises pressure and turbulence until gas is dispersed or expelled, keeping the efficiency per free-fall time near one percent in typical disks and higher only in dense starbursts.",
   "canSay": [
-   "Supernovae supply about 10\u2075\u00b9 erg each, but radiative losses make momentum the sturdier budget.",
+   "Supernovae supply about 10⁵¹ erg each, but radiative losses make momentum the sturdier budget.",
    "Clustered supernovae inflate superbubbles hundreds of parsecs wide over tens of millions of years.",
    "Feedback keeps star-formation efficiency near one percent per free-fall time in normal disks.",
    "Turbulence driven by feedback helps support gas against gravitational collapse."
@@ -33,15 +33,15 @@
  "claims": [
   {
    "id": "C01",
-   "claim": "A core-collapse supernova releases ~10\u2075\u00b9 erg kinetic energy; winds and radiation act before it explodes."
+   "claim": "A core-collapse supernova releases ~10⁵¹ erg kinetic energy; winds and radiation act before it explodes."
   },
   {
    "id": "C02",
-   "claim": "Radiative cooling in dense shells removes much thermal energy, so terminal momentum per supernova (~2-4\u00d710\u2075 M\u2609 km/s) is comparatively robust."
+   "claim": "Radiative cooling in dense shells removes much thermal energy, so terminal momentum per supernova (~2-4×10⁵ M☉ km/s) is comparatively robust."
   },
   {
    "id": "C03",
-   "claim": "Clustered supernovae inflate superbubbles; Weaver-type solutions give R \u221d (L/n)^(1/5) t^(3/5)."
+   "claim": "Clustered supernovae inflate superbubbles; Weaver-type solutions give R ∝ (L/n)^(1/5) t^(3/5)."
   },
   {
    "id": "C04",
@@ -49,7 +49,7 @@
   },
   {
    "id": "C05",
-   "claim": "Feedback drives ISM turbulence with linewidth increasing with scale, roughly \u03c3 \u221d L^0.5."
+   "claim": "Feedback drives ISM turbulence with linewidth increasing with scale, roughly σ ∝ L^0.5."
   },
   {
    "id": "C06",
@@ -78,7 +78,7 @@
    "title": "Energy and momentum injection",
    "bullets": [
     {
-     "text": "Before exploding, a massive star pushes on its surroundings three ways: radiation pressure on dust, photoionization heating gas to 10,000 kelvin, and a wind at 1,000 to 3,000 kilometres per second losing up to 10\u207b\u2075 solar masses per year. At mechanical luminosities of 10\u00b3\u2076 to 10\u00b3\u2077 erg per second sustained for a few million years, the wind alone delivers roughly 10\u2075\u2070 to 10\u2075\u00b9 erg, comparable to the supernova that follows, but spread over time enough to carve a cavity first.",
+     "text": "Before exploding, a massive star pushes on its surroundings three ways: radiation pressure on dust, photoionization heating gas to 10,000 kelvin, and a wind at 1,000 to 3,000 kilometres per second losing up to 10⁻⁵ solar masses per year. At mechanical luminosities of 10³⁶ to 10³⁷ erg per second sustained for a few million years, the wind alone delivers roughly 10⁵⁰ to 10⁵¹ erg, comparable to the supernova that follows, but spread over time enough to carve a cavity first.",
      "claimIds": [
       "C01"
      ],
@@ -90,7 +90,7 @@
      ]
     },
     {
-     "text": "The supernova itself deposits about 10\u2075\u00b9 erg as kinetic energy of ejecta moving near 10,000 kilometres per second. The blast wave sweeps up interstellar gas, and once the shocked shell cools below about a million kelvin it radiates efficiently, collapsing to a thin dense shell. From then on the bubble expands mainly by momentum conservation, and the surviving momentum, a few 10\u2075 solar masses kilometres per second, varies only weakly with ambient density.",
+     "text": "The supernova itself deposits about 10⁵¹ erg as kinetic energy of ejecta moving near 10,000 kilometres per second. The blast wave sweeps up interstellar gas, and once the shocked shell cools below about a million kelvin it radiates efficiently, collapsing to a thin dense shell. From then on the bubble expands mainly by momentum conservation, and the surviving momentum, a few 10⁵ solar masses kilometres per second, varies only weakly with ambient density.",
      "claimIds": [
       "C02"
      ],
@@ -102,7 +102,7 @@
      ]
     },
     {
-     "text": "Massive stars form in clusters, so supernovae arrive in sequence over 10 to 40 million years inside the cavity earlier explosions cleared. With mechanical luminosity L sustained in gas of density n, the classic Weaver solution gives bubble radius growing as (L/n) to the one-fifth times t to the three-fifths; a luminosity of 10\u00b3\u2078 erg per second in unit-density gas reaches about 100 parsecs in 10 million years.",
+     "text": "Massive stars form in clusters, so supernovae arrive in sequence over 10 to 40 million years inside the cavity earlier explosions cleared. With mechanical luminosity L sustained in gas of density n, the classic Weaver solution gives bubble radius growing as (L/n) to the one-fifth times t to the three-fifths; a luminosity of 10³⁸ erg per second in unit-density gas reaches about 100 parsecs in 10 million years.",
      "claimIds": [
       "C03"
      ],
@@ -144,7 +144,7 @@
      ]
     },
     {
-     "text": "That turbulence is not decoration; together with thermal, magnetic and cosmic-ray pressure it supports the gas disk against its own weight. In the Milky Way the midplane pressure is of order 10\u2074 kelvin per cubic centimetre in Boltzmann units, and galaxies with higher star-formation surface density show proportionally higher pressure, as expected if feedback supplies the support that gravity demands.",
+     "text": "That turbulence is not decoration; together with thermal, magnetic and cosmic-ray pressure it supports the gas disk against its own weight. In the Milky Way the midplane pressure is of order 10⁴ kelvin per cubic centimetre in Boltzmann units, and galaxies with higher star-formation surface density show proportionally higher pressure, as expected if feedback supplies the support that gravity demands.",
      "claimIds": [
       "C06"
      ],
@@ -186,7 +186,7 @@
    "title": "Budgets that decide outcomes",
    "bullets": [
     {
-     "text": "A useful sanity check compares momentum supply with disk weight: each supernova delivers roughly 3\u00d710\u2075 solar masses kilometres per second, and one supernova per hundred solar masses of stars formed gives about 3,000 kilometres per second of momentum per unit stellar mass. Maintaining turbulence at 10 kilometres per second in gas that dissipates in a crossing time requires a comparable supply, which is why the numbers close without fine tuning.",
+     "text": "A useful sanity check compares momentum supply with disk weight: each supernova delivers roughly 3×10⁵ solar masses kilometres per second, and one supernova per hundred solar masses of stars formed gives about 3,000 kilometres per second of momentum per unit stellar mass. Maintaining turbulence at 10 kilometres per second in gas that dissipates in a crossing time requires a comparable supply, which is why the numbers close without fine tuning.",
      "claimIds": [
       "C02"
      ],
@@ -210,7 +210,7 @@
      ]
     },
     {
-     "text": "Radiation pressure matters most early, when the cluster is still embedded: a luminous cluster of 10\u2076 solar luminosities exerts force L/c, about 10\u00b2\u2079 dynes, and on dusty gas the effective opacity boosts coupling well above electron scattering. Whether radiation expels the natal cloud before supernovae begin depends on cluster mass and gas surface density, a threshold that separates gentle dispersal from bound cluster survival.",
+     "text": "Radiation pressure matters most early, when the cluster is still embedded: a luminous cluster of 10⁶ solar luminosities exerts force L/c, about 10²⁹ dynes, and on dusty gas the effective opacity boosts coupling well above electron scattering. Whether radiation expels the natal cloud before supernovae begin depends on cluster mass and gas surface density, a threshold that separates gentle dispersal from bound cluster survival.",
      "claimIds": [
       "C09"
      ],
@@ -264,7 +264,7 @@
      ]
     },
     {
-     "text": "The timing problem is real: most star formation in a cloud may finish before the first supernova, since massive stars live 3 to 10 million years while clouds disperse in a similar span. Pre-supernova feedback \u2014 ionization, winds, radiation \u2014 must therefore do much of the regulating, and models that only inject supernova energy systematically form stars too efficiently in dense gas.",
+     "text": "The timing problem is real: most star formation in a cloud may finish before the first supernova, since massive stars live 3 to 10 million years while clouds disperse in a similar span. Pre-supernova feedback — ionization, winds, radiation — must therefore do much of the regulating, and models that only inject supernova energy systematically form stars too efficiently in dense gas.",
      "claimIds": [
       "C09"
      ],
@@ -297,7 +297,12 @@
    "kind": "plot",
    "spec": "x-axis time 0-30 Myr, y-axis radius pc; Weaver curves R=27(L38/n0)^(1/5) t6^(3/5) pc for L38=0.3,1,3 at n0=1/cm3; mark 107 pc at 10 Myr for L38=1; linear axes.",
    "caption": "Clustered supernovae inflate bubbles to hundreds of parsecs within tens of millions of years.",
-   "alt": "Schematic plot figure \u2014 Superbubble growth: Clustered supernovae inflate bubbles to hundreds of parsecs within tens of millions of years."
+   "alt": "Schematic plot figure — Superbubble growth: Clustered supernovae inflate bubbles to hundreds of parsecs within tens of millions of years.",
+   "labels": {
+    "x": "Time (Myr)",
+    "y": "Superbubble radius (pc)",
+    "series": "Wind and supernova power at three luminosities in uniform gas"
+   }
   },
   {
    "id": "d2",
@@ -305,13 +310,18 @@
    "kind": "plot",
    "spec": "log-log: x-axis cloud size 0.1-100 pc, y-axis velocity dispersion 0.1-10 km/s; line sigma=0.7 L^0.5 km/s with L in pc; horizontal line at thermal 0.2 km/s for 15 K; shaded scatter factor 2.",
    "caption": "Turbulent linewidths grow with scale and far exceed thermal motion in molecular clouds.",
-   "alt": "Schematic plot figure \u2014 Linewidth-size relation: Turbulent linewidths grow with scale and far exceed thermal motion in molecular clouds."
+   "alt": "Schematic plot figure — Linewidth-size relation: Turbulent linewidths grow with scale and far exceed thermal motion in molecular clouds.",
+   "labels": {
+    "x": "Cloud size (pc, log scale)",
+    "y": "Velocity dispersion (km/s, log scale)",
+    "series": "Turbulent linewidth–size relation above the thermal linewidth"
+   }
   }
  ],
  "code": null,
  "practice": {
   "title": "Superbubble radius",
-  "prompt": "An association supplies mechanical luminosity L = 1.0\u00d710\u00b3\u2078 erg/s into gas of density n\u2080 = 1 cm\u207b\u00b3 for t = 10 Myr. Using R = 27 (L\u2083\u2088/n\u2080)^(1/5) t\u2086^(3/5) pc, where L\u2083\u2088 is L in 10\u00b3\u2078 erg/s and t\u2086 is t in Myr, compute R in parsecs.",
+  "prompt": "An association supplies mechanical luminosity L = 1.0×10³⁸ erg/s into gas of density n₀ = 1 cm⁻³ for t = 10 Myr. Using R = 27 (L₃₈/n₀)^(1/5) t₆^(3/5) pc, where L₃₈ is L in 10³⁸ erg/s and t₆ is t in Myr, compute R in parsecs.",
   "checker": {
    "type": "numeric",
    "expected": 107.5,
@@ -324,13 +334,13 @@
    "Units stated as parsecs",
    "Result near 107 pc"
   ],
-  "solution": "R = 27 \u00d7 1^(1/5) \u00d7 10^(3/5) = 27 \u00d7 3.98 \u2248 107 pc."
+  "solution": "R = 27 × 1^(1/5) × 10^(3/5) = 27 × 3.98 ≈ 107 pc."
  },
  "cards": [
   {
    "id": "k1",
    "front": "Kinetic energy of a core-collapse supernova?",
-   "back": "About 10\u2075\u00b9 erg, initially in ejecta near 10,000 km/s.",
+   "back": "About 10⁵¹ erg, initially in ejecta near 10,000 km/s.",
    "claimIds": [
     "C01"
    ],
@@ -344,7 +354,7 @@
   {
    "id": "k2",
    "front": "Why is momentum the robust feedback currency?",
-   "back": "Shells radiate much thermal energy, but terminal momentum ~2-4\u00d710\u2075 M\u2609 km/s per supernova varies weakly with density.",
+   "back": "Shells radiate much thermal energy, but terminal momentum ~2-4×10⁵ M☉ km/s per supernova varies weakly with density.",
    "claimIds": [
     "C02"
    ],
@@ -358,7 +368,7 @@
   {
    "id": "k3",
    "front": "Superbubble radius scaling?",
-   "back": "R \u221d (L/n)^(1/5) t^(3/5); L=10\u00b3\u2078 erg/s, n=1/cm\u00b3 gives ~107 pc at 10 Myr.",
+   "back": "R ∝ (L/n)^(1/5) t^(3/5); L=10³⁸ erg/s, n=1/cm³ gives ~107 pc at 10 Myr.",
    "claimIds": [
     "C03"
    ],
@@ -386,7 +396,7 @@
   {
    "id": "k5",
    "front": "Linewidth-size relation form?",
-   "back": "\u03c3 grows roughly as L^0.5, e.g. 2-3 km/s at 10 pc versus 0.2 km/s thermal at 15 K.",
+   "back": "σ grows roughly as L^0.5, e.g. 2-3 km/s at 10 pc versus 0.2 km/s thermal at 15 K.",
    "claimIds": [
     "C05"
    ],
@@ -456,7 +466,7 @@
   {
    "id": "k10",
    "front": "Mass loading trend with galaxy mass?",
-   "back": "Outflow/star-formation ratio near \u22641 in massive disks, can exceed 10 in dwarfs with shallow potentials.",
+   "back": "Outflow/star-formation ratio near ≤1 in massive disks, can exceed 10 in dwarfs with shallow potentials.",
    "claimIds": [
     "C10"
    ],
@@ -473,13 +483,13 @@
    "id": "q1",
    "question": "A supernova's kinetic energy is closest to:",
    "options": [
-    "10\u2075\u2075 erg in total",
-    "10\u2075\u00b9 erg in total",
-    "10\u2074\u00b3 erg in total",
-    "10\u2074\u2077 erg in total"
+    "10⁵⁵ erg in total",
+    "10⁵¹ erg in total",
+    "10⁴³ erg in total",
+    "10⁴⁷ erg in total"
    ],
    "answerIndex": 1,
-   "explanation": "Core-collapse events release about 10\u2075\u00b9 erg kinetically.",
+   "explanation": "Core-collapse events release about 10⁵¹ erg kinetically.",
    "claimIds": [
     "C01"
    ],
@@ -521,7 +531,7 @@
     "Factor 4.00 roughly"
    ],
    "answerIndex": 2,
-   "explanation": "R \u221d t^(3/5); 2^0.6 = 1.52.",
+   "explanation": "R ∝ t^(3/5); 2^0.6 = 1.52.",
    "claimIds": [
     "C03"
    ],
@@ -626,7 +636,7 @@
     "Their potentials are shallow"
    ],
    "answerIndex": 3,
-   "explanation": "Fixed feedback per stellar mass versus binding \u221d v_circ\u00b2.",
+   "explanation": "Fixed feedback per stellar mass versus binding ∝ v_circ².",
    "claimIds": [
     "C10"
    ],

@@ -304,7 +304,15 @@
    "kind": "map",
    "spec": "Topographic valley contours V upstream, contacts for horizontal, vertical, downstream-dipping 30 and upstream-dipping 60 beds; north arrow, scale bar 1 km; annotate V direction versus dip",
    "caption": "Outcrop pattern encodes dip relative to valley gradient.",
-   "alt": "Schematic map figure \u2014 Rule of Vs map pattern: Outcrop pattern encodes dip relative to valley gradient."
+   "alt": "Schematic map figure — Rule of Vs map pattern: Outcrop pattern encodes dip relative to valley gradient.",
+   "labels": {
+    "parts": [
+     "Valley contours point upstream",
+     "Horizontal beds",
+     "Vertical beds",
+     "Downstream- and upstream-dipping beds"
+    ]
+   }
   },
   {
    "id": "d2",
@@ -312,7 +320,15 @@
    "kind": "plot",
    "spec": "Equal-area lower-hemisphere net, poles to folded bedding along great-circle girdle, fold axis point labelled trend/plunge, limb great circles intersecting at axis; angular grid 10 degrees",
    "caption": "Pole girdle normal gives fold axis from many bedding orientations.",
-   "alt": "Schematic plot figure \u2014 Stereonet pi diagram: Pole girdle normal gives fold axis from many bedding orientations."
+   "alt": "Schematic plot figure — Stereonet pi diagram: Pole girdle normal gives fold axis from many bedding orientations.",
+   "labels": {
+    "parts": [
+     "Poles to folded bedding",
+     "Great-circle girdle",
+     "Fold axis trend and plunge",
+     "Limb great circles"
+    ]
+   }
   }
  ],
  "practice": {

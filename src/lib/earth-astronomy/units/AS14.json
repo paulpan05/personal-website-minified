@@ -297,7 +297,12 @@
    "kind": "timeline",
    "spec": "Log-log plot: x time 10^3-10^7 yr (log), y largest-body mass 10^-6 to 10^2 Earth masses (log). Series: runaway segment steepening, oligarchic segment shallower, pebble-accretion track reaching 10 Earth masses by 10^6 yr, horizontal dashed line at 10 Earth masses labelled critical core, vertical band 3-10 Myr disk dispersal.",
    "caption": "Growth accelerates, then slows into oligarchy; pebbles can reach the critical core mass before the disk disperses.",
-   "alt": "Schematic timeline figure — Growth regimes from planetesimal to embryo: Growth accelerates, then slows into oligarchy; pebbles can reach the critical core mass before the disk disperses."
+   "alt": "Schematic timeline figure — Growth regimes from planetesimal to embryo: Growth accelerates, then slows into oligarchy; pebbles can reach the critical core mass before the disk disperses.",
+   "labels": {
+    "x": "Time (years, log scale)",
+    "y": "Largest-body mass (Earth masses, log scale)",
+    "series": "Runaway growth, oligarchic growth, pebble accretion; critical core mass"
+   }
   },
   {
    "id": "d2",
@@ -305,7 +310,12 @@
    "kind": "plot",
    "spec": "Log-log plot: x radius 0.5-30 au, y isolation mass in Earth masses. Compute M_iso proportional to Sigma_solid^1.5 * r^3 with Sigma_solid=7*(r/1au)^-1.5 g/cm^2, times 3.5 beyond 2.7 au; normalise so M_iso(1 au)=0.05 Earth masses. Mark Earth, Jupiter-core, and Neptune positions.",
    "caption": "In-place feeding zones yield bigger embryos farther out, but still short of giant cores without pebbles or migration.",
-   "alt": "Schematic plot figure — Isolation mass versus distance: In-place feeding zones yield bigger embryos farther out, but still short of giant cores without pebbles or migration."
+   "alt": "Schematic plot figure — Isolation mass versus distance: In-place feeding zones yield bigger embryos farther out, but still short of giant cores without pebbles or migration.",
+   "labels": {
+    "x": "Radius in the disk (au, log scale)",
+    "y": "Isolation mass (Earth masses, log scale)",
+    "series": "Feeding-zone mass; Earth, Jupiter-core and Neptune positions marked"
+   }
   }
  ],
  "practice": {

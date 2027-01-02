@@ -301,7 +301,12 @@
    "kind": "cross-section",
    "spec": "Profile dune/beach berm through surf-zone bars to offshore, horizontal 0-500 m, elevation -10 to +5 m relative to mean sea level, schematic profile points: dune crest +5 m at 0 m, berm +2 m at 60 m, shoreline 0 m at 120 m, bar crest -2 m at 220 m, offshore -10 m at 500 m. Budget arrows with pinned example values: river/cliff supply +30,000, longshore net -20,000, offshore loss -10,000, nourishment 0, net 0 m3/yr (illustrative, labelled). Storm-cut and recovery envelopes dashed.",
    "caption": "Schematic profile: shoreline position follows the sediment budget across the active profile. Values are illustrative, not a measured dataset.",
-   "alt": "Schematic cross-section figure \u2014 Coastal profile and sediment budget: Schematic profile: shoreline position follows the sediment budget across the active profile."
+   "alt": "Schematic cross-section figure — Coastal profile and sediment budget: Schematic profile: shoreline position follows the sediment budget across the active profile.",
+   "labels": {
+    "x": "Distance across the shore (m)",
+    "y": "Elevation relative to mean sea level (m)",
+    "series": "Dune, berm, shoreline, surf-zone bar and offshore profile; sediment budget arrows"
+   }
   },
   {
    "id": "d2",
@@ -309,7 +314,12 @@
    "kind": "plot",
    "spec": "X year 1900-2020, y cumulative relative sea-level change mm, schematic series (labelled schematic, not gauge data): global mean reaching +200 mm by 2018 (IPCC AR6 assessed 1901-2018); rebounding-coast gauge falling at -5 mm/yr to -600 mm by 2020; subsiding-delta gauge rising at +8 mm/yr to +960 mm by 2020. Annotate rates with periods; note satellite altimetry begins early 1990s; uncertainty bands schematic.",
    "caption": "Schematic series: local relative trends differ from global ocean change by land motion. Values are illustrative, not a measured dataset.",
-   "alt": "Schematic plot figure \u2014 Relative sea-level records compared: Schematic series: local relative trends differ from global ocean change by land motion."
+   "alt": "Schematic plot figure — Relative sea-level records compared: Schematic series: local relative trends differ from global ocean change by land motion.",
+   "labels": {
+    "x": "Year",
+    "y": "Cumulative relative sea-level change (mm)",
+    "series": "Global mean, rebounding coast falling, subsiding delta rising"
+   }
   }
  ],
  "practice": {
