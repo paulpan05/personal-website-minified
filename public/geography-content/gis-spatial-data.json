@@ -26,7 +26,7 @@
     },
     {
      "heading": "Vector data: points, lines, polygons, and attributes",
-     "body": "Vector geometry uses coordinates to draw points, lines, and polygons. A point might mark a water pump in rural Malawi; a line, a bus route in Bogotá; a polygon, a rice paddy near Can Tho. Attributes live in a linked table, one row per feature, so a polygon can carry its area, crop, and irrigation status. Vector data are compact for sparse, sharply bounded things and preserve exact boundaries, which is why cadastral parcels and administrative areas are almost always vector. Their weaknesses follow from the same sharpness. A polygon edge claims a crisp transition where the ground may grade gradually, as at a wetland margin on Lake Chad. Lines have no width unless you add it, and points have no extent, so a city reduced to a point cannot support area calculations. Topology, the stored record of how features connect and adjoin, is optional in many formats, which later units show can quietly break network and adjacency analysis.",
+     "body": "Vector geometry uses coordinates to draw points, lines, and polygons. A point might mark a water pump in rural Malawi; a line, a bus route in Bogotá; a polygon, a rice paddy near Can Tho, Vietnam. Attributes live in a linked table, one row per feature, so a polygon can carry its area, crop, and irrigation status. Vector data are compact for sparse, sharply bounded things and preserve exact boundaries, which is why cadastral parcels and administrative areas are almost always vector. Their weaknesses follow from the same sharpness. A polygon edge claims a crisp transition where the ground may grade gradually, as at a wetland margin on Lake Chad. Lines have no width unless you add it, and points have no extent, so a city reduced to a point cannot support area calculations. Topology, the stored record of how features connect and adjoin, is optional in many formats, which later units show can quietly break network and adjacency analysis.",
      "sourceRefs": [
       "longley2015",
       "pebesma2023"
@@ -134,20 +134,18 @@
    "maps": [
     {
      "id": "models-delta-locator",
-     "title": "Object and field views in a river delta",
-     "kind": "diagram",
-     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Schematic inset not to scale; cell counts are original teaching values.",
-     "license": "Public domain (Natural Earth); original teaching values for cell counts",
-     "attribution": "Made with Natural Earth. Boundaries and names shown do not imply official endorsement or acceptance. Cell counts computed from the stated cell sizes.",
-     "projection": "Equal Earth (equal-area) for the locator; schematic inset not to scale",
-     "normalization": "Not applicable: locator and schematic, no rates mapped",
-     "classBreaks": "None; highlight only",
-     "claim": "The same delta supports an object view (parcels, settlements) and a field view (flood depth, salinity).",
+     "title": "Bangladesh and Vietnam locator with a grid cell count example",
+     "kind": "locator",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Cell counts are calculated for square grids.",
+     "license": "Public domain (Natural Earth) basemap; dashed overlay lines and Crimea fill override are course-drawn original schematic geometry carrying no third-party licence and no open licence, so reuse beyond this course requires the publisher's permission. Grid calculations are course examples.",
+     "attribution": "Made with Natural Earth (public domain). Schematic boundary overlays drawn for this course. Boundaries and names shown do not imply official endorsement or acceptance. Cell counts computed from the stated cell sizes.",
+     "projection": "Equal Earth (equal-area)",
+     "normalization": "Square cells per square kilometre, rounded. The countries carry no measured values.",
+     "classBreaks": "One locator highlight for both countries. Cell counts are listed separately.",
+     "claim": "A river delta can be stored as objects (parcels, settlements) or as fields (flood depth, salinity). Vietnam and Bangladesh locate the Mekong and Bengal delta examples respectively; the chart shows how cell size sets cell count.",
      "highlightRegions": [
       "Bangladesh",
-      "Vietnam",
-      "Nigeria",
-      "Netherlands"
+      "Vietnam"
      ],
      "chartData": [
       {
@@ -173,7 +171,7 @@
       "longley2015",
       "natural-earth"
      ],
-     "altText": "Object and field views in a river delta. Highlighted: Bangladesh, Vietnam, Nigeria, Netherlands. The same delta supports an object view (parcels, settlements) and a field view (flood depth, salinity). Chart values: Cells per km² at 100 m: 100 cells; Cells per km² at 30 m: 1111 cells; Cells per km² at 10 m: 10000 cells.",
+     "altText": "Bangladesh and Vietnam locator with a grid cell count example. Highlighted: Bangladesh, Vietnam. A river delta can be stored as objects (parcels, settlements) or as fields (flood depth, salinity). Vietnam and Bangladesh locate the Mekong and Bengal delta examples respectively; the chart shows how cell size sets cell count. Chart values: Cells per km² at 100 m: 100 cells; Cells per km² at 30 m: 1111 cells; Cells per km² at 10 m: 10000 cells.",
      "accessibility": "All chart values are labelled directly in the alt text; no information is carried by colour alone. Where units differ, values are shown in separate labelled panels and bar lengths are not comparable."
     }
    ],
@@ -261,12 +259,12 @@
      ]
     },
     {
-     "question": "Halving cell width from 30 m to 15 m changes cell count for a fixed extent by what factor?",
+     "question": "A square grid covers a fixed rectangle made up of whole cells. How does the cell count change when cell width falls from 30 m to 15 m?",
      "options": [
-      "It roughly quadruples cell count",
-      "It leaves the cell count unchanged",
-      "It roughly doubles the cell count",
-      "It roughly triples the cell count"
+      "It quadruples",
+      "It stays the same",
+      "It doubles",
+      "It triples"
      ],
      "answerIndex": 0,
      "explanation": "Cells tile two dimensions, so halving width and height gives four times as many cells.",
@@ -280,7 +278,7 @@
     {
      "question": "Which resampling rule is safe for a land-cover class raster?",
      "options": [
-      "Mean filtering across neighbouring cell",
+      "Mean filtering across neighbouring cells",
       "Cubic convolution of the class codes",
       "Bilinear interpolation of class codes",
       "Nearest-neighbour assignment of class"
@@ -294,12 +292,12 @@
      ]
     },
     {
-     "question": "A cadastral parcel layer is normally vector mainly because parcels need what?",
+     "question": "What makes vector polygons useful for a register of separately identified land parcels?",
      "options": [
       "Smooth gradients between the parcels",
       "Imagery bands for spectral analysis",
-      "Cell values at every ground location",
-      "Exact boundaries and legal identity"
+      "Cell values across the whole surface",
+      "Parcel boundaries and identifiers"
      ],
      "answerIndex": 3,
      "explanation": "Parcels are legal objects; identity and precise boundary matter more than continuous variation.",
@@ -310,12 +308,12 @@
      ]
     },
     {
-     "question": "Vectorising a classified raster produces boundaries that are best described how?",
+     "question": "Without smoothing, what shape often appears along a diagonal class boundary when a raster is converted to polygons?",
      "options": [
-      "Exact limits of the ground classes",
-      "Staircase artefacts of cell size",
-      "Surveyed edges of the real features",
-      "Legally recognised property borders"
+      "A curve fitted through the cell centres",
+      "A stepped line along individual cell edges",
+      "A straight segment between the endpoints",
+      "A strip centred on neighbouring cells"
      ],
      "answerIndex": 1,
      "explanation": "The steps follow cell edges, so apparent precision is an artefact of resolution.",
@@ -330,7 +328,7 @@
      "options": [
       "Storing too many attribute table rows",
       "Joining attributes to the wrong feature",
-      "Claiming sharp edge where ground grades",
+      "Claiming a sharp edge where ground grades",
       "Using a projection with area distortion"
      ],
      "answerIndex": 2,
@@ -378,9 +376,9 @@
     {
      "prompt": "In Python, compute how many cells cover a 2 km by 3 km study area at cell sizes 100 m, 30 m, and 10 m, and print the three counts.",
      "kind": "deterministic",
-     "checkerSpec": "Checker runs the submitted function cell_count(width_m, height_m, cell_m) and asserts cell_count(2000,3000,100)==600, cell_count(2000,3000,30)==6667 (ceiling per dimension), cell_count(2000,3000,10)==60000, within exact integer equality.",
+     "checkerSpec": "Checker runs the submitted function cell_count(width_m, height_m, cell_m) and asserts cell_count(2000,3000,100)==600, cell_count(2000,3000,30)==6700 (ceiling per dimension), cell_count(2000,3000,10)==60000, within exact integer equality.",
      "rubric": "Full credit: ceiling applied per dimension, counts exact, and a sentence noting the storage implication.",
-     "modelAnswer": "600, 6667, and 60000 cells; finer cells multiply storage and computation roughly with the square of resolution.",
+     "modelAnswer": "600, 6700, and 60000 cells. At 30 m the grid needs 67 columns and 100 rows, because 2,000/30 is rounded up; finer cells multiply storage and computation roughly with the inverse square of cell size.",
      "sourceRefs": [
       "longley2015"
      ]
@@ -417,7 +415,7 @@
     {
      "id": "natural-earth",
      "citation": "Natural Earth. Admin 0 – Countries, 110m (ne_110m_admin_0_countries; dataset version not recorded). naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
-     "locator": "110m Admin 0 Countries (the basemap polygons); dataset version not recorded.",
+     "locator": "Natural Earth 110m Admin 0 Countries. The course uses a simplified copy with no release version recorded. The course boundary specification gives the copy identifier, feature matching and overlay geometry in sections 2–5 and 10.",
      "vintage": "Dataset version not recorded (110m Admin 0 basemap)"
     }
    ],
@@ -448,16 +446,16 @@
        "heading": "Vector data: points, lines, polygons, and attributes",
        "bullets": [
         "Vector geometry uses coordinates to draw points, lines, and polygons.",
-        "A point might mark a water pump in rural Malawi; a line, a bus route in Bogotá; a polygon, a rice paddy near Can Tho."
-       ],
-       "mapRef": "models-delta-locator"
+        "A point might mark a water pump in rural Malawi; a line, a bus route in Bogotá; a polygon, a rice paddy near Can Tho, Vietnam."
+       ]
       },
       {
        "heading": "Raster data: cells, resolution, and extent",
        "bullets": [
         "A raster divides space into a regular grid of cells, each storing one value per band.",
         "Satellite imagery, elevation models, and interpolated rainfall are rasters."
-       ]
+       ],
+       "mapRef": "models-delta-locator"
       },
       {
        "heading": "Choosing a model for a real question",
@@ -512,10 +510,9 @@
        "heading": "Vector data: points, lines, polygons, and attributes",
        "bullets": [
         "Vector geometry uses coordinates to draw points, lines, and polygons.",
-        "A point might mark a water pump in rural Malawi; a line, a bus route in Bogotá; a polygon, a rice paddy near Can Tho.",
+        "A point might mark a water pump in rural Malawi; a line, a bus route in Bogotá; a polygon, a rice paddy near Can Tho, Vietnam.",
         "Attributes live in a linked table, one row per feature, so a polygon can carry its area, crop, and irrigation status."
-       ],
-       "mapRef": "models-delta-locator"
+       ]
       },
       {
        "heading": "Raster data: cells, resolution, and extent",
@@ -523,7 +520,8 @@
         "A raster divides space into a regular grid of cells, each storing one value per band.",
         "Satellite imagery, elevation models, and interpolated rainfall are rasters.",
         "Three properties define a raster's behaviour: cell size, extent, and the rule for assigning values to cells."
-       ]
+       ],
+       "mapRef": "models-delta-locator"
       },
       {
        "heading": "Choosing a model for a real question",
@@ -602,7 +600,7 @@
    "hoursNormal": 4.5,
    "hoursAccelerated": 0,
    "title": "Data formats and open tooling: GeoPackage, GeoJSON, GeoTIFF, QGIS/GDAL/Python",
-   "entry": "Spatial data only help if other people, and your future self, can open them. This unit covers the open formats and tools that now carry most geographic work without licence fees or locked files. GeoPackage stores vector layers, rasters, and tables in one portable file. GeoJSON exchanges features as readable text, ideal for the web. GeoTIFF stores gridded imagery and elevation with its map reference embedded. Around them sits an open toolchain: QGIS for interactive mapping, GDAL for translating and processing files, and Python libraries for scripted, repeatable analysis. You will learn what each format preserves, what it silently drops, and how to choose so a project in Nairobi, Jakarta, or Lima stays readable in a decade, long after the original software, staff, and funding have changed.",
+   "entry": "Spatial data only help if other people, and your future self, can open them. This unit covers the open formats and tools that now carry most geographic work without licence fees or locked files. GeoPackage stores vector layers, rasters, and tables in one portable file. GeoJSON exchanges features as readable text, ideal for the web. GeoTIFF stores gridded imagery and elevation with its map reference embedded. Around them sits an open toolchain: QGIS for interactive mapping, GDAL for translating and processing files, and Python libraries for scripted, repeatable analysis. You will learn what each format preserves and what it drops. Imagine handing over a project in Nairobi, Jakarta or Lima. Could another team read its files in ten years with different software?",
    "study": [
     {
      "heading": "Why open formats are a methods decision",
@@ -638,7 +636,7 @@
     },
     {
      "heading": "The open toolchain: QGIS, GDAL, and Python",
-     "body": "QGIS is a free, open-source desktop GIS for viewing, editing, and analysing spatial data, with a processing toolbox that exposes hundreds of algorithms. GDAL is the translation and processing library underneath much of the ecosystem: its command-line tools convert formats, reproject rasters, and build overviews, and nearly every other tool reads files through it. Python ties the stack together for reproducibility. Libraries such as GeoPandas and shapely handle vector geometry, rasterio reads and writes GeoTIFF, and pyproj manages coordinate transformations. A typical defensible workflow prototypes interactively in QGIS, then records the final steps as a Python script or GDAL commands so the result can be rerun on updated data — for example, re-running a flood-extent extraction for Bangladesh each monsoon season with identical parameters. Version-pin the tools in project notes; algorithm defaults occasionally change between releases, and a result you cannot rerun is a result you cannot defend.",
+     "body": "QGIS is a free, open-source desktop GIS for viewing, editing, and analysing spatial data, with a toolbox for processing layers. GDAL is the translation and processing library underneath much of the ecosystem: its command-line tools convert formats, reproject rasters, and build overviews, and other GIS tools can use it to read files. Python ties the stack together for reproducibility. Libraries such as GeoPandas and shapely handle vector geometry, rasterio reads and writes GeoTIFF, and pyproj manages coordinate transformations. A typical defensible workflow prototypes interactively in QGIS, then records the final steps as a Python script or GDAL commands so the result can be rerun on updated data — for example, re-running a flood-extent extraction for Bangladesh each monsoon season with identical parameters. Version-pin the tools in project notes; algorithm defaults occasionally change between releases, and a result you cannot rerun is a result you cannot defend.",
      "sourceRefs": [
       "qgis-docs",
       "gdal-docs"
@@ -712,7 +710,7 @@
     },
     {
      "term": "Sidecar files",
-     "definition": "Companion files a format needs, such as shapefile .shx/.dbf/.prj; losing one corrupts the dataset.",
+     "definition": "Companion files a format needs, such as shapefile .shx, .dbf, and .prj. Losing one can remove the index, attributes, or coordinate reference.",
      "sourceRefs": [
       "ogc-geopackage",
       "qgis-docs"
@@ -722,19 +720,17 @@
    "maps": [
     {
      "id": "formats-workflow-locator",
-     "title": "Illustrative locator countries for open formats and tooling (locator)",
+     "title": "Example country for open formats: Bangladesh (locator)",
      "kind": "locator",
-     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Highlighted countries are named in the title, claim, and alt text.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: no city, corridor, territory, flow or measured values are plotted. The caption and alt text list the highlighted countries.",
      "license": "Public domain (Natural Earth) basemap; dashed overlay lines and Crimea fill override are course-drawn original schematic geometry carrying no third-party licence and no open licence, so reuse beyond this course requires the publisher's permission",
-     "attribution": "Made with Natural Earth. Boundaries and names shown do not imply official endorsement or acceptance.",
+     "attribution": "Made with Natural Earth (public domain). Schematic boundary overlays drawn for this course. Boundaries and names shown do not imply official endorsement or acceptance.",
      "projection": "Equal Earth (equal-area)",
      "normalization": "Not applicable: locator map, no rates mapped",
      "classBreaks": "No class breaks: highlighted countries form a single highlight class; other countries are unhighlighted basemap.",
-     "claim": "Illustrative locator only: these countries are not taught cases, and no deployment, workflow, or values in them are claimed. Open formats and tools are discussed in the text without a country case. Locator only: highlighted countries locate the settings; named places, features, and processes are not plotted.",
+     "claim": "Bangladesh is a setting for examples in this lesson. The locator shows geography alone.",
      "highlightRegions": [
-      "Colombia",
-      "Peru",
-      "Indonesia"
+      "Bangladesh"
      ],
      "sourceRef": "natural-earth",
      "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
@@ -742,7 +738,7 @@
       "natural-earth",
       "qgis-docs"
      ],
-     "altText": "Illustrative locator countries for open formats and tooling (locator). Highlighted: Colombia, Peru, Indonesia. Illustrative locator only: these countries are not taught cases, and no deployment, workflow, or values in them are claimed. Open formats and tools are discussed in the text without a country case. Locator only: highlighted countries locate the settings; named places, features, and processes are not plotted.",
+     "altText": "Example country for open formats: Bangladesh (locator). Highlighted: Bangladesh. Bangladesh is a setting for examples in this lesson. The locator shows geography alone.",
      "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
     }
    ],
@@ -816,7 +812,7 @@
     {
      "question": "A field team needs one portable file with points, boundaries, and a lookup table. Best choice?",
      "options": [
-      "A GeoPackage holding all layers",
+      "A GeoPackage with several tables",
       "A GeoTIFF image of the study region",
       "A screenshot exported from the GIS",
       "A GeoJSON text file for the web map"
@@ -830,7 +826,7 @@
      ]
     },
     {
-     "question": "GeoJSON coordinates under RFC 7946 are always expressed in which system?",
+     "question": "Under RFC 7946, which horizontal coordinate convention is the default for GeoJSON?",
      "options": [
       "WGS 84 longitude and latitude order",
       "UTM easting and northing in metres",
@@ -846,11 +842,11 @@
      ]
     },
     {
-     "question": "An elevation GeoTIFF must use which compression to preserve values exactly?",
+     "question": "When compressing an elevation GeoTIFF, which approach preserves the stored values exactly?",
      "options": [
       "Compression that rounds to integers",
       "Lossless compression of cell values",
-      "No compression under any conditions",
+      "Resampling to a coarser cell size",
       "Lossy compression tuned for photos"
      ],
      "answerIndex": 1,
@@ -862,7 +858,7 @@
      ]
     },
     {
-     "question": "Missing rainfall cells averaged as zeros most likely indicate which omission?",
+     "question": "A workflow treats a rainfall raster’s missing-value code of zero as a real measurement. Which metadata omission most directly explains this?",
      "options": [
       "The no-data value was not declared",
       "The palette was not colourblind-safe",
@@ -878,15 +874,15 @@
      ]
     },
     {
-     "question": "Emailing only the .shp part of a shapefile loses what?",
+     "question": "A colleague sends a .shp file without its .dbf, .shx and .prj companions. Which components are missing?",
      "options": [
-      "Nothing, the format is one file",
-      "The geometry of every feature",
-      "Only the display colour settings",
-      "Attributes, index, datum files"
+      "The feature coordinates and geometry types",
+      "The vertices and polygon ring order",
+      "The layer styles and printed map layout",
+      "The attributes, index and CRS definition"
      ],
      "answerIndex": 3,
-     "explanation": "Shapefiles spread data across sidecar files; geometry alone is nearly useless.",
+     "explanation": "Shapefiles spread data across sidecar files. The .shp alone holds geometry but not attributes, index, or coordinate reference.",
      "claimRef": "data-formats-open-tooling:common-errors",
      "sourceRefs": [
       "qgis-docs",
@@ -971,7 +967,7 @@
      "id": "ogc-geopackage",
      "citation": "Open Geospatial Consortium (2017). OGC GeoPackage Encoding Standard, version 1.2.",
      "locator": "OGC GeoPackage Encoding Standard: core requirements for vector features, tiles and metadata",
-     "vintage": ""
+     "vintage": "Version 1.2 (2017)"
     },
     {
      "id": "rfc7946",
@@ -1003,7 +999,7 @@
     {
      "id": "natural-earth",
      "citation": "Natural Earth. Admin 0 – Countries, 110m (ne_110m_admin_0_countries; dataset version not recorded). naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
-     "locator": "110m Admin 0 Countries (the basemap polygons); dataset version not recorded.",
+     "locator": "Natural Earth 110m Admin 0 Countries. The course uses a simplified copy with no release version recorded. The course boundary specification gives the copy identifier, feature matching and overlay geometry in sections 2–5 and 10.",
      "vintage": "Dataset version not recorded (110m Admin 0 basemap)"
     }
    ],
@@ -1057,8 +1053,8 @@
       {
        "heading": "The open toolchain: QGIS, GDAL, and Python",
        "bullets": [
-        "QGIS is a free, open-source desktop GIS for viewing, editing, and analysing spatial data, with a processing toolbox that exposes hundreds of algorithms.",
-        "GDAL is the translation and processing library underneath much of the ecosystem: its command-line tools convert formats, reproject rasters, and build overviews, and nearly every other tool reads files through it."
+        "QGIS is a free, open-source desktop GIS for viewing, editing, and analysing spatial data, with a toolbox for processing layers.",
+        "GDAL is the translation and processing library underneath much of the ecosystem: its command-line tools convert formats, reproject rasters, and build overviews, and other GIS tools can use it to read files."
        ]
       },
       {
@@ -1124,8 +1120,8 @@
       {
        "heading": "The open toolchain: QGIS, GDAL, and Python",
        "bullets": [
-        "QGIS is a free, open-source desktop GIS for viewing, editing, and analysing spatial data, with a processing toolbox that exposes hundreds of algorithms.",
-        "GDAL is the translation and processing library underneath much of the ecosystem: its command-line tools convert formats, reproject rasters, and build overviews, and nearly every other tool reads files through it.",
+        "QGIS is a free, open-source desktop GIS for viewing, editing, and analysing spatial data, with a toolbox for processing layers.",
+        "GDAL is the translation and processing library underneath much of the ecosystem: its command-line tools convert formats, reproject rasters, and build overviews, and other GIS tools can use it to read files.",
         "Python ties the stack together for reproducibility."
        ]
       },
@@ -1173,7 +1169,10 @@
     }
    },
    "entrySourceRefs": [
-    "ogc-geopackage"
+    "ogc-geopackage",
+    "rfc7946",
+    "gdal-docs",
+    "qgis-docs"
    ],
    "exampleRegions": [
     "Bangladesh",
@@ -1311,21 +1310,17 @@
    "maps": [
     {
      "id": "georef-case-locator",
-     "title": "Illustrative locator countries for creating spatial data (locator)",
+     "title": "Example countries for creating spatial data: Mozambique, Rwanda (locator)",
      "kind": "locator",
-     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Highlighted countries are named in the title, claim, and alt text.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: no city, corridor, territory, flow or measured values are plotted. The caption and alt text list the highlighted countries.",
      "license": "Public domain (Natural Earth) basemap; dashed overlay lines and Crimea fill override are course-drawn original schematic geometry carrying no third-party licence and no open licence, so reuse beyond this course requires the publisher's permission",
-     "attribution": "Made with Natural Earth. Boundaries and names shown do not imply official endorsement or acceptance.",
+     "attribution": "Made with Natural Earth (public domain). Schematic boundary overlays drawn for this course. Boundaries and names shown do not imply official endorsement or acceptance.",
      "projection": "Equal Earth (equal-area)",
      "normalization": "Not applicable: locator map, no rates mapped",
      "classBreaks": "No class breaks: highlighted countries form a single highlight class; other countries are unhighlighted basemap.",
-     "claim": "Illustrative locator only: these countries are not taught cases, and no georeferencing, digitizing, or deployment in them is claimed. Locator only: highlighted countries locate the settings; named places, features, and processes are not plotted.",
+     "claim": "The locator shows Mozambique and Rwanda for the examples in the text.",
      "highlightRegions": [
-      "Morocco",
-      "India",
-      "Zambia",
       "Mozambique",
-      "Peru",
       "Rwanda"
      ],
      "sourceRef": "natural-earth",
@@ -1334,7 +1329,7 @@
       "natural-earth",
       "qgis-docs"
      ],
-     "altText": "Illustrative locator countries for creating spatial data (locator). Highlighted: Morocco, India, Zambia, Mozambique, Peru, Rwanda. Illustrative locator only: these countries are not taught cases, and no georeferencing, digitizing, or deployment in them is claimed. Locator only: highlighted countries locate the settings; named places, features, and processes are not plotted.",
+     "altText": "Example countries for creating spatial data: Mozambique, Rwanda (locator). Highlighted: Mozambique, Rwanda. The locator shows Mozambique and Rwanda for the examples in the text.",
      "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
     }
    ],
@@ -1406,15 +1401,15 @@
    ],
    "quiz": [
     {
-     "question": "Independent check points are withheld from fitting mainly to estimate what?",
+     "question": "Why reserve independent points when fitting a spatial transformation?",
      "options": [
-      "The best colour palette for display",
-      "True positional error of alignment",
-      "The number of features to digitize",
-      "The file size of the final dataset"
+      "To select a polynomial that minimises fitting error",
+      "To check alignment at locations excluded from fitting",
+      "To raise the number of points in the fitted model",
+      "To enforce a uniform transformation across the sheet"
      ],
      "answerIndex": 1,
-     "explanation": "Only points not used in fitting give an honest accuracy estimate.",
+     "explanation": "Points used in the fit can make alignment look better than it is at new locations.",
      "claimRef": "georeferencing-digitizing-topology:georeferencing-control-points-and-transformation-choice",
      "sourceRefs": [
       "qgis-docs",
@@ -1470,12 +1465,12 @@
      ]
     },
     {
-     "question": "Digitizing at a fixed display scale mainly ensures what?",
+     "question": "What does a common display scale help digitizers keep consistent?",
      "options": [
-      "Faster completion of the whole layer",
-      "Automatic correction of attribute errors",
-      "Consistent vertex density and precision",
-      "Smaller files when the layer is saved"
+      "The time taken to complete a sheet",
+      "The accuracy of the original survey",
+      "The level of detail they capture",
+      "The size of the exported image file"
      ],
      "answerIndex": 2,
      "explanation": "Zoom level controls how finely features are traced, so consistency requires fixing it.",
@@ -1502,12 +1497,12 @@
      ]
     },
     {
-     "question": "Snapping during digitizing primarily guarantees what?",
+     "question": "When a new road endpoint snaps to an existing junction, what changes?",
      "options": [
-      "Attributes are spelled consistently",
-      "Shared boundaries and junctions coincide",
-      "Imagery aligns with ground control",
-      "Polygons contain no attribute errors"
+      "The road inherits the junction's attributes",
+      "The endpoint takes the junction’s position",
+      "The scan aligns with ground control",
+      "The road takes the junction's identifier"
      ],
      "answerIndex": 1,
      "explanation": "Snapping forces new vertices onto existing geometry exactly.",
@@ -1518,12 +1513,12 @@
      ]
     },
     {
-     "question": "A written digitizing specification matters most because it ensures what?",
+     "question": "What is the main purpose of giving several digitizers the same feature definitions and capture rules?",
      "options": [
-      "Different digitizers produce comparable data",
-      "Coordinates keep maximum decimal places throughout",
-      "The software runs faster on big layers",
-      "Maps print in the correct page size"
+      "Consistent records across digitizers",
+      "Equal numbers of features per sheet",
+      "Uniform survey accuracy across sources",
+      "Matching pixel sizes in source scans"
      ],
      "answerIndex": 0,
      "explanation": "Shared feature definitions make datasets comparable across people and time.",
@@ -1584,7 +1579,7 @@
     {
      "id": "natural-earth",
      "citation": "Natural Earth. Admin 0 – Countries, 110m (ne_110m_admin_0_countries; dataset version not recorded). naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
-     "locator": "110m Admin 0 Countries (the basemap polygons); dataset version not recorded.",
+     "locator": "Natural Earth 110m Admin 0 Countries. The course uses a simplified copy with no release version recorded. The course boundary specification gives the copy identifier, feature matching and overlay geometry in sections 2–5 and 10.",
      "vintage": "Dataset version not recorded (110m Admin 0 basemap)"
     }
    ],
@@ -1754,7 +1749,8 @@
     }
    },
    "entrySourceRefs": [
-    "chrisman1987"
+    "chrisman1987",
+    "qgis-docs"
    ],
    "exampleRegions": [
     "India",
@@ -1894,22 +1890,19 @@
    "maps": [
     {
      "id": "vector-case-locator",
-     "title": "Illustrative locator countries for vector analysis (locator)",
+     "title": "Example countries for vector analysis: Ghana, Kenya, Mozambique (locator)",
      "kind": "locator",
-     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Highlighted countries are named in the title, claim, and alt text.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: no city, corridor, territory, flow or measured values are plotted. The caption and alt text list the highlighted countries.",
      "license": "Public domain (Natural Earth) basemap; dashed overlay lines and Crimea fill override are course-drawn original schematic geometry carrying no third-party licence and no open licence, so reuse beyond this course requires the publisher's permission",
-     "attribution": "Made with Natural Earth. Boundaries and names shown do not imply official endorsement or acceptance.",
+     "attribution": "Made with Natural Earth (public domain). Schematic boundary overlays drawn for this course. Boundaries and names shown do not imply official endorsement or acceptance.",
      "projection": "Equal Earth (equal-area)",
      "normalization": "Not applicable: locator map, no rates mapped",
      "classBreaks": "No class breaks: highlighted countries form a single highlight class; other countries are unhighlighted basemap.",
-     "claim": "Illustrative locator only: these countries are not taught cases, and no buffer, overlay, join, or deployment in them is claimed. Locator only: highlighted countries locate the settings; named places, features, and processes are not plotted.",
+     "claim": "The locator shows Ghana, Kenya and Mozambique for the examples in the text.",
      "highlightRegions": [
-      "Zambia",
-      "Myanmar",
-      "Colombia",
-      "Mozambique",
-      "India",
-      "Ghana"
+      "Ghana",
+      "Kenya",
+      "Mozambique"
      ],
      "sourceRef": "natural-earth",
      "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
@@ -1917,7 +1910,7 @@
       "natural-earth",
       "longley2015"
      ],
-     "altText": "Illustrative locator countries for vector analysis (locator). Highlighted: Zambia, Myanmar, Colombia, Mozambique, India, Ghana. Illustrative locator only: these countries are not taught cases, and no buffer, overlay, join, or deployment in them is claimed. Locator only: highlighted countries locate the settings; named places, features, and processes are not plotted.",
+     "altText": "Example countries for vector analysis: Ghana, Kenya, Mozambique (locator). Highlighted: Ghana, Kenya, Mozambique. The locator shows Ghana, Kenya and Mozambique for the examples in the text.",
      "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
     }
    ],
@@ -1991,7 +1984,7 @@
     {
      "question": "Buffering clinic locations in degrees of longitude mainly causes which distortion?",
      "options": [
-      "Zones overlap every neighbouring zone",
+      "Zones overlap their neighbouring zones",
       "Zones become polygons with no area",
       "Zones stretch or shrink with latitude",
       "Zones lose their attribute table rows"
@@ -2005,19 +1998,19 @@
      ]
     },
     {
-     "question": "Counting households in two overlapping water-point buffers requires which step first?",
+     "question": "Two water points have overlapping vector buffers. Which operation creates a single polygonal coverage for counting households within either buffer?",
      "options": [
-      "Convert buffers to a raster grid file",
+      "Clip one buffer to the other",
       "Dissolve buffers into a single zone",
       "Join buffers to the district layer",
       "Reproject buffers to Web Mercator"
      ],
      "answerIndex": 1,
      "explanation": "Dissolving removes the overlap so households there are counted once.",
-     "claimRef": "vector-analysis:overlay-intersecting-layers-and-inheriting-attributes",
+     "claimRef": "vector-analysis:buffers-proximity-zones-and-their-assumptions",
      "sourceRefs": [
       "longley2015",
-      "openshaw1984"
+      "osullivan2010"
      ]
     },
     {
@@ -2026,7 +2019,7 @@
       "Clean with a stated tolerance rule",
       "Average the attributes of fragments",
       "Convert the layer to point features",
-      "Delete silently with no record kept"
+      "Delete the smallest ones before export"
      ],
      "answerIndex": 0,
      "explanation": "A stated tolerance distinguishes artefacts from genuine narrow features.",
@@ -2037,15 +2030,15 @@
      ]
     },
     {
-     "question": "A spatial join that duplicates rows and inflates sums most likely used which predicate?",
+     "question": "A road line crosses two adjacent non-overlapping wards. Which join predicate returns both wards because the road shares points with each?",
      "options": [
-      "Contains, with polygons inside wards",
-      "Within, with points inside polygons",
-      "Nearest, with a distance threshold set",
-      "Intersects, with border-crossing rows"
+      "Contains, with the line containing the wards",
+      "Within, with the line inside a single ward",
+      "Touches, with contact restricted to boundaries",
+      "Intersects, including interior crossings"
      ],
      "answerIndex": 3,
-     "explanation": "Intersects matches a feature to every polygon it touches, duplicating it.",
+     "explanation": "An interior crossing satisfies Intersects for both wards. A join returning one record per match will list the road twice.",
      "claimRef": "vector-analysis:spatial-joins-transferring-attributes-by-location",
      "sourceRefs": [
       "pebesma2023",
@@ -2053,12 +2046,12 @@
      ]
     },
     {
-     "question": "Moving a disease rate to redrawn wards should be done by which method?",
+     "question": "How should annual incidence be recomputed after new cases and populations at risk are allocated to redrawn wards?",
      "options": [
-      "Recomputing from moved counts",
-      "Weighting rates by polygon perimeter",
-      "Averaging the old ward rate values",
-      "Copying the rate of the largest ward"
+      "Divide cases by population at risk",
+      "Weight old rates by polygon perimeter",
+      "Average rates from the former wards",
+      "Copy the rate of the largest old ward"
      ],
      "answerIndex": 0,
      "explanation": "Numerator and denominator move separately; the rate is then recomputed.",
@@ -2085,12 +2078,12 @@
      ]
     },
     {
-     "question": "A nearest-market join returning a market 80 km away indicates which missing step?",
+     "question": "A project limits access to markets within 20 km. A nearest-market join assigns one 80 km away. Which check is missing?",
      "options": [
       "Dissolving the market point layer",
       "Converting markets to polygon areas",
       "Distance reporting and thresholding",
-      "Buffering villages before the join"
+      "Matching village and market names"
      ],
      "answerIndex": 2,
      "explanation": "Nearest joins need distance checks; far matches may be meaningless.",
@@ -2101,15 +2094,15 @@
      ]
     },
     {
-     "question": "Inherited overlay attributes for a flooded ward fragment should be reported as what?",
+     "question": "An analyst assigns 30% of a ward’s population to a flood zone covering 30% of its land. What does this figure represent?",
      "options": [
-      "Legal facts about the flooded area",
-      "Measured values for that fragment",
-      "Estimates assuming uniform spread",
-      "Exact counts from the census table"
+      "An observed count of displaced residents",
+      "A count from matching household points",
+      "An estimate assuming uniform density",
+      "A census count for the flooded portion"
      ],
      "answerIndex": 2,
-     "explanation": "Parent attributes are assumed uniform, so fragment values are estimates.",
+     "explanation": "The area fraction estimates a population fraction under uniform density. A clipped polygon alone retains the parent record.",
      "claimRef": "vector-analysis:overlay-intersecting-layers-and-inheriting-attributes",
      "sourceRefs": [
       "longley2015",
@@ -2123,7 +2116,7 @@
      "kind": "deterministic",
      "checkerSpec": "Checker imports union_area() and asserts the returned union area is less than twice pi*500^2, greater than pi*500^2, and within 1 percent of the shapely-computed reference for the stated inputs.",
      "rubric": "Full credit: union computed after dissolve, overlap not double-counted, comparison stated numerically.",
-     "modelAnswer": "Separate buffers total about 1,570,796 m²; the dissolved union is smaller by the lens-shaped overlap, roughly 1,430,000 m² depending on curve resolution.",
+     "modelAnswer": "Separate buffers total about 1,570,796 m². The lens-shaped overlap is about 223,648 m², so the dissolved union is about 1,347,149 m²; shapely returns slightly less because it approximates circles with straight segments.",
      "sourceRefs": [
       "osullivan2010",
       "longley2015"
@@ -2167,7 +2160,7 @@
     {
      "id": "natural-earth",
      "citation": "Natural Earth. Admin 0 – Countries, 110m (ne_110m_admin_0_countries; dataset version not recorded). naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
-     "locator": "110m Admin 0 Countries (the basemap polygons); dataset version not recorded.",
+     "locator": "Natural Earth 110m Admin 0 Countries. The course uses a simplified copy with no release version recorded. The course boundary specification gives the copy identifier, feature matching and overlay geometry in sections 2–5 and 10.",
      "vintage": "Dataset version not recorded (110m Admin 0 basemap)"
     }
    ],
@@ -2337,7 +2330,9 @@
     }
    },
    "entrySourceRefs": [
-    "openshaw1984"
+    "openshaw1984",
+    "pebesma2023",
+    "longley2015"
    ],
    "exampleRegions": [
     "Colombia",
@@ -2357,11 +2352,11 @@
    "hoursNormal": 4.5,
    "hoursAccelerated": 2.9,
    "title": "Raster analysis: map algebra, terrain derivatives, cost surfaces",
-   "entry": "Raster analysis computes with grids. Map algebra combines cell values layer by layer, the way arithmetic combines numbers, so slope, rainfall, and soil layers can be scored and summed into an erosion-risk surface for Ethiopian highland farms. Terrain derivatives extract slope, aspect, and flow direction from an elevation grid, turning heights into hydrology. Cost surfaces assign each cell a cost of crossing it, so least-cost paths can route a road, a pipeline, or a walking route to a clinic around swamps and steep slopes. These methods are powerful because every cell is treated by the same explicit rule. They are also easy to misuse when cell size, no-data handling, or arbitrary weights go unexamined. This unit teaches the operations with their assumptions attached.",
+   "entry": "Raster analysis computes with grids. Map algebra combines cell values layer by layer, the way arithmetic combines numbers, so slope, rainfall, and soil layers can be scored and summed into an erosion-risk surface for Ethiopian highland farms. Terrain derivatives extract slope, aspect, and flow direction from an elevation grid, turning heights into hydrology. Cost surfaces can assign each cell a cost per metre travelled, so least-cost paths can route a road, a pipeline, or a walking route to a clinic around swamps and steep slopes. These methods are powerful because every cell is treated by the same explicit rule. They are also easy to misuse when cell size, no-data handling, or arbitrary weights go unexamined. This unit teaches the operations with their assumptions attached.",
    "study": [
     {
      "heading": "Map algebra: local, focal, zonal, and global operations",
-     "body": "Map algebra, formalised by Tomlin, classifies grid operations by the neighbourhood they use: Tomlin's own taxonomy named local, focal and zonal operations, and later textbooks and software add a fourth, global, kind. Local operations compute each output cell from the same cell across input layers: adding rainfall and irrigation grids, or scoring land suitability as a weighted sum. Focal operations use a moving window, such as the mean elevation in a three-by-three neighbourhood, to smooth or detect edges. Zonal operations summarise cells within zones, reporting mean slope per watershed in Nepal or total rainfall per district in Kenya. Global operations, the later addition, use the whole grid, as in distance and cost accumulation. The classification matters because each type has distinct failure modes: local weighted sums hide arbitrary weights, focal windows blur sharp boundaries, zonal means conceal within-zone variation. Writing the operation type and formula beside the output map is a minimal reproducibility standard, and most GIS software will record the expression if the analyst bothers to save it.",
+     "body": "Map algebra, formalised by Tomlin, classifies grid operations by the neighbourhood they use: Tomlin's own taxonomy named local, focal and zonal operations, and later textbooks and software add a fourth, global, kind. Local operations compute each output cell from the same cell across input layers: adding rainfall and irrigation grids, or scoring land suitability as a weighted sum. Focal operations use a moving window, such as the mean elevation in a three-by-three neighbourhood, to smooth or detect edges. Zonal operations summarise cells within zones, reporting mean slope per watershed in Nepal or area-weighted mean rainfall depth per district in Kenya for one storm. Summing rainfall depths would depend on the number of cells; a rainfall volume needs each depth multiplied by its cell area. Global operations, the later addition, use the whole grid, as in distance and cost accumulation. The classification matters because each type has distinct failure modes: local weighted sums hide arbitrary weights, focal windows blur sharp boundaries, zonal means conceal within-zone variation. Writing the operation type and formula beside the output map is a minimal reproducibility standard, and most GIS software will record the expression if the analyst bothers to save it.",
      "sourceRefs": [
       "tomlin1990",
       "longley2015"
@@ -2384,7 +2379,7 @@
     },
     {
      "heading": "Cost surfaces and least-cost paths",
-     "body": "A cost surface assigns each cell a friction value: cost per unit distance of crossing it, so the movement cost of a step is friction multiplied by the traversal distance, and a diagonal step, being longer than an orthogonal step across the same cell, costs more at equal friction, combining slope, land cover, rivers, roads, and land tenure into a friction grid. Accumulated cost from an origin, computed by spreading outward through cheapest cells first, gives travel time or effort to every location; tracing back from a destination yields the least-cost path. Applications range from routing transmission lines in Kenya and pipelines in Central Asia to modelling walking time to clinics in rural Zambia, where the cost surface replaces the naive circular buffer. The method's honesty depends on the friction values: if swamp is scored ten times costlier than grassland because a textbook said so, the path inherits that guess. Sensitivity analysis, rerunning with plausible alternative weights, shows which route segments are robust and which flip. Anisotropic costs, where uphill and downhill differ, matter for walking and cycling but complicate computation; state whether direction was modelled.",
+     "body": "A cost surface assigns each cell a friction value: the cost per unit distance of crossing it. Friction can combine slope, land cover, rivers, roads, and land tenure. The cost of a step is friction multiplied by distance, so a diagonal step costs more than an orthogonal step at equal friction. Accumulated cost from an origin, computed by spreading outward through cheapest cells first, gives travel time or effort to every location; tracing back from a destination yields the least-cost path. Applications can include routing a transmission line in Kenya or modelling walking time to clinics in rural Zambia, where the cost surface replaces a circular buffer. The method's honesty depends on the friction values: if swamp is scored ten times costlier than grassland because a textbook said so, the path inherits that guess. Sensitivity analysis, rerunning with plausible alternative weights, shows which route segments are robust and which flip. Anisotropic costs, where uphill and downhill differ, matter for walking and cycling but complicate computation; state whether direction was modelled.",
      "sourceRefs": [
       "longley2015",
       "osullivan2010"
@@ -2473,21 +2468,20 @@
    "maps": [
     {
      "id": "raster-case-locator",
-     "title": "Illustrative locator countries for raster analysis (locator)",
+     "title": "Example countries for raster analysis: Ethiopia, Nepal, Malawi, Zambia (locator)",
      "kind": "locator",
-     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Highlighted countries are named in the title, claim, and alt text.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: no city, corridor, territory, flow or measured values are plotted. The caption and alt text list the highlighted countries.",
      "license": "Public domain (Natural Earth) basemap; dashed overlay lines and Crimea fill override are course-drawn original schematic geometry carrying no third-party licence and no open licence, so reuse beyond this course requires the publisher's permission",
-     "attribution": "Made with Natural Earth. Boundaries and names shown do not imply official endorsement or acceptance.",
+     "attribution": "Made with Natural Earth (public domain). Schematic boundary overlays drawn for this course. Boundaries and names shown do not imply official endorsement or acceptance.",
      "projection": "Equal Earth (equal-area)",
      "normalization": "Not applicable: locator map, no rates mapped",
      "classBreaks": "No class breaks: highlighted countries form a single highlight class; other countries are unhighlighted basemap.",
-     "claim": "Illustrative locator only: highlighted countries locate settings named in the text; no terrain, flow, or cost-surface result for them is plotted or claimed. Locator only: highlighted countries locate the settings; named places, features, and processes are not plotted.",
+     "claim": "The locator shows Ethiopia, Nepal, Malawi and Zambia for the examples in the text.",
      "highlightRegions": [
       "Ethiopia",
       "Nepal",
       "Malawi",
-      "Zambia",
-      "Ghana"
+      "Zambia"
      ],
      "sourceRef": "natural-earth",
      "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
@@ -2495,7 +2489,7 @@
       "natural-earth",
       "tomlin1990"
      ],
-     "altText": "Illustrative locator countries for raster analysis (locator). Highlighted: Ethiopia, Nepal, Malawi, Zambia, Ghana. Illustrative locator only: highlighted countries locate settings named in the text; no terrain, flow, or cost-surface result for them is plotted or claimed. Locator only: highlighted countries locate the settings; named places, features, and processes are not plotted.",
+     "altText": "Example countries for raster analysis: Ethiopia, Nepal, Malawi, Zambia (locator). Highlighted: Ethiopia, Nepal, Malawi, Zambia. The locator shows Ethiopia, Nepal, Malawi and Zambia for the examples in the text.",
      "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
     }
    ],
@@ -2533,8 +2527,8 @@
      ]
     },
     {
-     "front": "Why fill depressions before flow routing?",
-     "back": "Sinks trap flow; filling or breaching lets drainage continue, though the choice alters flat-area results.",
+     "front": "Why condition depressions before flow routing?",
+     "back": "Artefact sinks trap flow; filling or breaching them lets drainage continue. Real closed basins may need preserving, and the choice alters flat-area results.",
      "sourceRefs": [
       "jenson1988",
       "osullivan2010"
@@ -2585,10 +2579,10 @@
     {
      "question": "Slope computed from elevation in metres and cells in degrees, with no unit conversion or geodesic correction, produces what?",
      "options": [
-      "Nonsense values from mismatched units",
-      "Slightly smoothed but usable slopes",
-      "Flow accumulation in the wrong units",
-      "Aspect values rotated by ninety degrees"
+      "Slope errors from incompatible units",
+      "Mild smoothing of the estimated slopes",
+      "A shift in the origin of the grid",
+      "A change in the horizontal resolution"
      ],
      "answerIndex": 0,
      "explanation": "Uncorrected rise over run mixes metres with degrees; slope needs reconciled units or a stated z-factor/geodesic correction.",
@@ -2598,12 +2592,12 @@
      ]
     },
     {
-     "question": "Averaging aspects of 350 and 10 degrees arithmetically gives which wrong result?",
+     "question": "What direction results from using an ordinary arithmetic mean for aspects of 350° and 10°?",
      "options": [
-      "North, which is actually correct here",
-      "East, rotated ninety degrees clockwise",
-      "South, opposite the true mean facing",
-      "Undefined, because aspect has no mean"
+      "North at 0 degrees",
+      "East at 90 degrees",
+      "South at 180 degrees",
+      "West at 270 degrees"
      ],
      "answerIndex": 2,
      "explanation": "The arithmetic mean is 180 degrees, due south, while both slopes face roughly north.",
@@ -2613,12 +2607,12 @@
      ]
     },
     {
-     "question": "Flow stopping mid-slope in a watershed model most likely indicates what?",
+     "question": "Which terrain feature can trap downhill flow in a digital elevation model?",
      "options": [
-      "A cost surface with excessive friction",
-      "A join predicate set to intersects",
-      "An unfilled depression trapping flow",
-      "A buffer computed in degree units"
+      "A ridge aligned with a watershed divide",
+      "A steep slope leading to a gentler descent",
+      "A closed depression lacking an outlet",
+      "A valley with a continuous downhill path"
      ],
      "answerIndex": 2,
      "explanation": "An unfilled depression or sink traps D8 flow; artefact sinks are conditioned, while real closed basins may need preserving.",
@@ -2629,12 +2623,12 @@
      ]
     },
     {
-     "question": "In a cost surface, a cell friction value of 4 means:",
+     "question": "A raster stores travel cost per metre. How should a path algorithm use a value of 4?",
      "options": [
-      "Crossing costs 4 units per unit distance travelled",
-      "Crossing the whole cell always costs 4 units total",
-      "The cell is 4 metres wider than its neighbours",
-      "Four raster bands were used to build the surface"
+      "Multiply 4 by the distance travelled in the cell",
+      "Add 4 for each cell entered regardless of step length",
+      "Divide the path length in the cell by 4",
+      "Multiply 4 by the area of the cell"
      ],
      "answerIndex": 0,
      "explanation": "Friction is cost per unit distance; movement cost is friction times traversal distance, so a longer diagonal step costs more than an orthogonal step at the same friction.",
@@ -2644,12 +2638,12 @@
      ]
     },
     {
-     "question": "Weighted-overlay suitability maps must disclose weights mainly because weights are what?",
+     "question": "In a suitability overlay with priorities chosen by planners, why publish the weights?",
      "options": [
-      "Hidden inside the elevation model",
-      "Computed automatically by the software",
-      "Identical across all study regions",
-      "Judgements, not measurements from data"
+      "They define the coordinate system for the inputs",
+      "They identify the resolution of the output grid",
+      "They correct for missing observations in each layer",
+      "They reveal how the priorities affect scores"
      ],
      "answerIndex": 3,
      "explanation": "Weights encode values and priorities, so readers must see and contest them.",
@@ -2676,15 +2670,15 @@
      ]
     },
     {
-     "question": "Extracting streams with too low a flow-accumulation threshold produces what?",
+     "question": "On a fixed drainage grid, what does lowering the upstream area threshold allow?",
      "options": [
-      "Cost paths that avoid all water bodies",
-      "Streams on nearly every hillside cell",
-      "Only the largest main river channels",
-      "Watersheds with no pour point defined"
+      "Tributaries to cross drainage divides",
+      "Smaller catchments to initiate channels",
+      "Main stems to flow towards ridges",
+      "Water to drain uphill across a basin"
      ],
      "answerIndex": 1,
-     "explanation": "Low thresholds classify trivial drainage as streams, flooding the network.",
+     "explanation": "A smaller contributing area is enough to mark a cell as part of the channel network.",
      "claimRef": "raster-analysis:flow-routing-and-watershed-delineation",
      "sourceRefs": [
       "jenson1988",
@@ -2741,7 +2735,7 @@
     {
      "id": "natural-earth",
      "citation": "Natural Earth. Admin 0 – Countries, 110m (ne_110m_admin_0_countries; dataset version not recorded). naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
-     "locator": "110m Admin 0 Countries (the basemap polygons); dataset version not recorded.",
+     "locator": "Natural Earth 110m Admin 0 Countries. The course uses a simplified copy with no release version recorded. The course boundary specification gives the copy identifier, feature matching and overlay geometry in sections 2–5 and 10.",
      "vintage": "Dataset version not recorded (110m Admin 0 basemap)"
     }
    ],
@@ -2788,7 +2782,7 @@
       {
        "heading": "Cost surfaces and least-cost paths",
        "bullets": [
-        "A cost surface assigns each cell a friction value: cost per unit distance of crossing it, so the movement cost of a step is friction multiplied by the traversal distance, and a diagonal step, being longer than an orthogonal step across the same cell, costs more at equal friction, combining slope, land cover, rivers, roads, and land tenure into a friction grid.",
+        "A cost surface assigns each cell a friction value: the cost per unit distance of crossing it. Friction can combine slope, land cover, rivers, roads, and land tenure. The cost of a step is friction multiplied by distance, so a diagonal step costs more than an orthogonal step at equal friction.",
         "Accumulated cost from an origin, computed by spreading outward through cheapest cells first, gives travel time or effort to every location; tracing back from a destination yields the least-cost path."
        ]
       },
@@ -2854,9 +2848,9 @@
       {
        "heading": "Cost surfaces and least-cost paths",
        "bullets": [
-        "A cost surface assigns each cell a friction value: cost per unit distance of crossing it, so the movement cost of a step is friction multiplied by the traversal distance, and a diagonal step, being longer than an orthogonal step across the same cell, costs more at equal friction, combining slope, land cover, rivers, roads, and land tenure into a friction grid.",
+        "A cost surface assigns each cell a friction value: the cost per unit distance of crossing it. Friction can combine slope, land cover, rivers, roads, and land tenure. The cost of a step is friction multiplied by distance, so a diagonal step costs more than an orthogonal step at equal friction.",
         "Accumulated cost from an origin, computed by spreading outward through cheapest cells first, gives travel time or effort to every location; tracing back from a destination yields the least-cost path.",
-        "Applications range from routing transmission lines in Kenya and pipelines in Central Asia to modelling walking time to clinics in rural Zambia, where the cost surface replaces the naive circular buffer."
+        "Applications can include routing a transmission line in Kenya or modelling walking time to clinics in rural Zambia, where the cost surface replaces a circular buffer."
        ]
       },
       {
@@ -2911,7 +2905,8 @@
     }
    },
    "entrySourceRefs": [
-    "tomlin1990"
+    "tomlin1990",
+    "longley2015"
    ],
    "exampleRegions": [
     "Bangladesh",
@@ -2930,19 +2925,21 @@
    "hoursNormal": 4.5,
    "hoursAccelerated": 0,
    "title": "Networks and accessibility: routing, service areas, gravity models (preview)",
-   "entry": "Roads, rivers, bus routes, and footpaths form networks, and much of geography is about movement along them. Network analysis finds shortest or fastest routes, draws service areas reachable within a time budget, and measures accessibility: how easily people in a place can reach jobs, clinics, or markets. A village ten kilometres from a hospital in Malawi may face a two-hour walk on paths and a river crossing, while a suburb the same distance from a hospital in Kuala Lumpur sits twenty minutes away by road. Straight-line distance cannot see that difference; networks can. This unit covers graph representation, routing algorithms, service areas, and a preview of gravity models that weight destinations by size and distance. The payoff is evidence about real journeys rather than geometry, which is what transport and service planning decisions actually need.",
+   "entry": "Roads, rivers, bus routes, and footpaths form networks, and much of geography is about movement along them. Network analysis finds shortest or fastest routes, draws service areas reachable within a time budget, and measures accessibility: how easily people in a place can reach jobs, clinics, or markets. Imagine a village ten kilometres from a hospital in Malawi. Suppose the walk takes two hours and involves a river crossing. A road trip of the same distance in Kuala Lumpur might take twenty minutes. Straight-line distance cannot see that difference; networks can. This unit covers graph representation, routing algorithms, service areas, and a preview of gravity models that weight destinations by size and distance. The payoff is evidence about real journeys rather than geometry, which is what transport and service planning decisions actually need.",
    "study": [
     {
      "heading": "Networks as graphs: nodes, edges, and impedance",
-     "body": "A network is stored as a graph: nodes where movement can change direction or mode, edges connecting them, and impedance values on edges representing length, travel time, cost, or restrictions such as one-way streets and turn bans. Building a routable network from raw line data is where most effort goes. Lines must be noded (split) where movement can actually transfer between them, and endpoints must coincide there; a bridge passing over a road, or a grade-separated interchange with no connecting ramp, must not create a node. Attributes must carry direction and speed by mode and time of day, and on a directed or one-way network the reachable area travelling to a facility can differ from the area travelling from it, so the travel direction must be stated. OpenStreetMap provides openly licensed road and path data whose completeness varies sharply by place, from motorways around Jakarta to footpaths in the Ethiopian highlands, with completeness varying by place and mapper activity. Impedance choices are modelling decisions: routing ambulances in Nairobi by distance rather than congested travel time, or pedestrians in Dhaka ignoring flooded streets in monsoon season, produces routes nobody can use. State the impedance, its source, and its date beside every routing result.",
+     "body": "A network is stored as a graph: nodes where movement can change direction or mode, edges connecting them, and impedance values on edges representing length, travel time, cost, or restrictions such as one-way streets and turn bans. Building a routable network from raw line data is where most effort goes. Lines must be noded (split) where movement can actually transfer between them, and endpoints must coincide there; a bridge passing over a road, or a grade-separated interchange with no connecting ramp, must not create a node. Attributes must carry direction and speed by mode and time of day, and on a directed or one-way network the reachable area travelling to a facility can differ from the area travelling from it, so the travel direction must be stated. OpenStreetMap provides openly licensed road and path data, and studies find that its completeness varies by place. Check local coverage before routing on it. Impedance choices are modelling decisions: routing ambulances in Nairobi by distance rather than congested travel time, or pedestrians in Dhaka ignoring flooded streets in monsoon season, produces routes nobody can use. State the impedance, its source, and its date beside every routing result.",
      "sourceRefs": [
       "dijkstra1959",
-      "longley2015"
+      "longley2015",
+      "haklay2010",
+      "barrington-leigh2017"
      ]
     },
     {
      "heading": "Shortest paths and routing algorithms",
-     "body": "Shortest-path algorithms, classically Dijkstra's, grow a tree of cheapest routes from an origin by repeatedly settling the nearest unsettled node, guaranteeing optimal routes for non-negative impedance. Variants handle turn costs, time-dependent speeds, and multiple destinations, and production routers add hierarchies and contraction tricks to answer large-network queries far faster than naive path enumeration. For analysis, the algorithm is rarely the weak point; the network and impedance are. A missing bridge over the Irrawaddy, a path mapped as a road, or average speeds that ignore market-day congestion in Kumasi will bend results far more than algorithm choice. Routing outputs should be sanity-checked against known journeys: if the model says forty minutes for a trip residents report at two hours, believe the residents and find the network error. Origin-destination matrices, the table of costs between many origins and destinations, are the usual product feeding accessibility measures. A worked check: if A-B takes 4 minutes, B-D 7, A-C 3 and C-D 5, the shortest A-D route is A-C-D at 8 minutes, not the 11-minute A-B-D route, and one closed bridge on C-D reroutes all traffic to the longer path — network time is a property of the graph, not of straight-line distance.",
+     "body": "Shortest-path algorithms, classically Dijkstra's, grow a tree of cheapest routes from an origin by repeatedly settling the nearest unsettled node, guaranteeing optimal routes for non-negative impedance. Variants handle turn costs, time-dependent speeds, and multiple destinations, and production routers add hierarchies and contraction tricks to answer large-network queries far faster than naive path enumeration. For analysis, the algorithm is rarely the weak point; the network and impedance are. A missing bridge over the Irrawaddy, a path mapped as a road, or average speeds that ignore market-day congestion in Kumasi will bend results far more than algorithm choice. Routing outputs should be sanity-checked against known journeys: if the model says forty minutes for a trip residents report at two hours, first confirm that both describe the same mode, departure time, endpoints, and waiting time. If they do, check the network and its impedance values. Origin-destination matrices, the table of costs between many origins and destinations, are the usual product feeding accessibility measures. A worked check: if A-B takes 4 minutes, B-D 7, A-C 3 and C-D 5, the shortest A-D route is A-C-D at 8 minutes, not the 11-minute A-B-D route, and one closed bridge on C-D reroutes all traffic to the longer path — network time is a property of the graph, not of straight-line distance.",
      "sourceRefs": [
       "dijkstra1959",
       "rodrigue2024"
@@ -2950,7 +2947,7 @@
     },
     {
      "heading": "Service areas: reachable territory, not circles",
-     "body": "A service area is the territory reachable within a stated impedance budget along the network: thirty minutes' drive from a fire station in Istanbul, one hour's walk from a clinic in rural Zambia. Unlike circular buffers, service areas stretch along fast roads and stop at rivers without bridges, matching lived geography. Computation must follow the travel direction the question asks about. Outward accumulation from a facility models dispatch or delivery coverage travelling from the facility. Access to a clinic or school is travel toward the facility, so on a directed or one-way network it is computed on the reversed network (equivalently, routing each origin inbound to the facility); the two areas can differ. Reached edges are then polygonised, a step that involves interpolation choices at the boundary. Service areas support coverage analysis: which settlements fall outside any clinic's one-hour walk, where a new school in a growing district of Luanda would cover the most unserved children. Their limits mirror network limits: informal paths, seasonal passability, safety after dark, and transport cost are absent unless modelled. Reporting the impedance budget, mode, and network date, and mapping unserved population with denominators, keeps coverage claims defensible.",
+     "body": "A service area is the territory reachable within a stated impedance budget along the network: thirty minutes' drive from a fire station in Istanbul, one hour's walk from a clinic in rural Zambia. Unlike circular buffers, service areas stretch along fast roads and stop at rivers without bridges, matching lived geography. Computation must follow the travel direction the question asks about. Outward accumulation from a facility models dispatch or delivery coverage travelling from the facility. Access to a clinic or school is travel toward the facility, so on a directed or one-way network with fixed edge costs it is computed on the reversed network (equivalently, routing each origin inbound to the facility). Where costs change by time of day, route each origin inbound instead. The outward and inward areas can differ. Reached edges are then polygonised, a step that involves interpolation choices at the boundary. Service areas support coverage analysis: which settlements fall outside any clinic's one-hour walk, where a new school in a growing district of Luanda would cover the most unserved children. Their limits mirror network limits: informal paths, seasonal passability, safety after dark, and transport cost are absent unless modelled. Reporting the impedance budget, mode, and network date, and mapping unserved population with denominators, keeps coverage claims defensible.",
      "sourceRefs": [
       "longley2015",
       "luo2003"
@@ -2966,7 +2963,7 @@
     },
     {
      "heading": "Equity, mode, and time: whose accessibility?",
-     "body": "Accessibility differs by mode, income, gender, disability, and time of day. A job-access map for car owners in Johannesburg says little about minibus-taxi riders; a clinic reachable by day may be unreachable at night where transport stops or routes feel unsafe — a constraint to measure locally, by mode and time of day, rather than assume from a citywide average. Serious accessibility analysis therefore computes measures per mode, including walking and informal transit where data allow, and disaggregates by population group rather than reporting citywide averages that hide the worst-served. Temporal variation matters equally: monsoon flooding in Dhaka, harvest-season labour demand, and school-term timetables all reshape reachable opportunity. Where network data for informal modes are missing, participatory mapping with residents, covered in the fieldwork section, can supply routes that official data never recorded. The equity question — accessible to whom, by what means, at what time — is part of the method, not an afterthought. Data collection for these dimensions is improving through community mapping and transit-feed standards, but coverage remains patchy outside large cities. Analysts should therefore report which modes and groups their measure represents in the title or subtitle of every accessibility map, not buried in a methods appendix. A map titled simply 'access to hospitals' that silently assumes car ownership misleads decision-makers even when every computation behind it is correct and complete.",
+     "body": "Accessibility differs by mode, income, gender, disability, and time of day. A job-access map for car owners in Johannesburg says little about minibus-taxi riders; a clinic reachable by day may be unreachable at night where transport stops or routes feel unsafe — a constraint to measure locally, by mode and time of day, rather than assume from a citywide average. Serious accessibility analysis therefore computes measures per mode, including walking and informal transit where data allow, and disaggregates by population group rather than reporting citywide averages that hide the worst-served. Temporal variation matters equally: monsoon flooding in Dhaka, harvest-season labour demand, and school-term timetables all reshape reachable opportunity. Where network data for informal modes are missing, participatory mapping with residents, covered in the fieldwork section, can supply routes that official data never recorded. The equity question — accessible to whom, by what means, at what time — is part of the method, not an afterthought. Community mapping and transit-feed standards can supply some of these data, but coverage must be checked for each study area. Analysts should therefore report which modes and groups their measure represents in the title or subtitle of every accessibility map, not buried in a methods appendix. A map titled simply 'access to hospitals' that silently assumes car ownership misleads decision-makers even when every computation behind it is correct and complete.",
      "sourceRefs": [
       "rodrigue2024",
       "luo2003"
@@ -3008,7 +3005,7 @@
     },
     {
      "term": "Service area",
-     "definition": "Territory within an impedance budget along the network in a stated travel direction: outward from a facility for dispatch coverage, or inbound to it (computed on the reversed directed network) for access to a clinic or school.",
+     "definition": "Territory within an impedance budget along the network in a stated travel direction: outward from a facility for dispatch coverage, or inbound to it (computed on the reversed directed network for fixed travel costs) for access to a clinic or school.",
      "sourceRefs": [
       "longley2015",
       "luo2003"
@@ -3050,20 +3047,17 @@
    "maps": [
     {
      "id": "networks-case-locator",
-     "title": "Illustrative locator countries for network analysis (locator)",
+     "title": "Example country for network analysis: Malawi (locator)",
      "kind": "locator",
-     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Highlighted countries are named in the title, claim, and alt text.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: no city, corridor, territory, flow or measured values are plotted. The caption and alt text list the highlighted countries.",
      "license": "Public domain (Natural Earth) basemap; dashed overlay lines and Crimea fill override are course-drawn original schematic geometry carrying no third-party licence and no open licence, so reuse beyond this course requires the publisher's permission",
-     "attribution": "Made with Natural Earth. Boundaries and names shown do not imply official endorsement or acceptance.",
+     "attribution": "Made with Natural Earth (public domain). Schematic boundary overlays drawn for this course. Boundaries and names shown do not imply official endorsement or acceptance.",
      "projection": "Equal Earth (equal-area)",
      "normalization": "Not applicable: locator map, no rates mapped",
      "classBreaks": "No class breaks: highlighted countries form a single highlight class; other countries are unhighlighted basemap.",
-     "claim": "Illustrative locator only: these countries are not all taught cases, and no routing result or deployment in them is claimed. Locator only: highlighted countries locate the settings; named places, features, and processes are not plotted.",
+     "claim": "Malawi is a setting for examples in this lesson. The locator shows geography alone.",
      "highlightRegions": [
-      "Malawi",
-      "Malaysia",
-      "Colombia",
-      "South Africa"
+      "Malawi"
      ],
      "sourceRef": "natural-earth",
      "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
@@ -3071,7 +3065,7 @@
       "natural-earth",
       "rodrigue2024"
      ],
-     "altText": "Illustrative locator countries for network analysis (locator). Highlighted: Malawi, Malaysia, Colombia, South Africa. Illustrative locator only: these countries are not all taught cases, and no routing result or deployment in them is claimed. Locator only: highlighted countries locate the settings; named places, features, and processes are not plotted.",
+     "altText": "Example country for network analysis: Malawi (locator). Highlighted: Malawi. Malawi is a setting for examples in this lesson. The locator shows geography alone.",
      "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
     }
    ],
@@ -3159,12 +3153,12 @@
      ]
     },
     {
-     "question": "Dijkstra's algorithm requires edge impedance to be what?",
+     "question": "Which condition on edge costs guarantees that the standard Dijkstra algorithm works for a finite road network?",
      "options": [
-      "Non-negative for guaranteed optimality",
-      "Free of any turn restriction rules",
-      "Measured only in kilometres of length",
-      "Identical on every edge in the graph"
+      "Costs are non-negative",
+      "Costs are whole numbers",
+      "Costs measure distance",
+      "Costs are symmetric"
      ],
      "answerIndex": 0,
      "explanation": "Negative costs break the settling argument that guarantees optimal paths.",
@@ -3239,15 +3233,15 @@
      ]
     },
     {
-     "question": "Modelled travel time far below residents' reported journeys most likely signals what?",
+     "question": "A model gives far shorter travel times than residents report for the same trip, mode, and departure time. What should be checked first?",
      "options": [
-      "The algorithm needs a faster variant",
-      "Network or impedance data are wrong",
-      "Attributes need a spatial join first",
-      "The projection is not equal-area"
+      "Whether a faster routing algorithm is available",
+      "The network links and impedance values",
+      "Whether an attribute join was carried out",
+      "The map projection used for display"
      ],
      "answerIndex": 1,
-     "explanation": "Missing barriers or unrealistic speeds bend results more than algorithm choice.",
+     "explanation": "Once the journeys are comparable, missing barriers or unrealistic speeds are the likeliest sources of the gap.",
      "claimRef": "networks-accessibility:shortest-paths-and-routing-algorithms",
      "sourceRefs": [
       "longley2015",
@@ -3255,19 +3249,19 @@
      ]
     },
     {
-     "question": "OpenStreetMap-based routing in informal settlements requires which caution?",
+     "question": "OpenStreetMap shows few footpaths in an informal settlement. What should be checked before concluding that few exist?",
      "options": [
-      "Impedance values cannot vary by travel mode",
-      "Paths cannot carry impedance values",
-      "Nodes cannot represent junctions",
-      "Mapping completeness varies by place"
+      "Whether impedance is stored in metres or minutes",
+      "Whether the router handles turn restrictions",
+      "Whether the settlement lies in one map zone",
+      "Whether local mapping of its paths is complete"
      ],
      "answerIndex": 3,
-     "explanation": "Volunteer mapping completeness varies by place and feature type, so missing paths in an informal settlement may record mapping effort rather than absence of paths; check completeness before routing conclusions are drawn.",
+     "explanation": "Volunteer mapping completeness varies by place. Missing paths in an informal settlement may record mapping effort rather than absence of paths, so check completeness before drawing routing conclusions.",
      "claimRef": "networks-accessibility:networks-as-graphs-nodes-edges-and-impedance",
      "sourceRefs": [
-      "rodrigue2024",
-      "longley2015"
+      "haklay2010",
+      "barrington-leigh2017"
      ]
     }
    ],
@@ -3320,8 +3314,18 @@
     {
      "id": "natural-earth",
      "citation": "Natural Earth. Admin 0 – Countries, 110m (ne_110m_admin_0_countries; dataset version not recorded). naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
-     "locator": "110m Admin 0 Countries (the basemap polygons); dataset version not recorded.",
+     "locator": "Natural Earth 110m Admin 0 Countries. The course uses a simplified copy with no release version recorded. The course boundary specification gives the copy identifier, feature matching and overlay geometry in sections 2–5 and 10.",
      "vintage": "Dataset version not recorded (110m Admin 0 basemap)"
+    },
+    {
+     "id": "haklay2010",
+     "citation": "Haklay, M. (2010). How good is volunteered geographical information? A comparative study of OpenStreetMap and Ordnance Survey datasets. Environment and Planning B: Planning and Design, 37(4), 682–703. doi:10.1068/b35097",
+     "locator": "Whole article: positional accuracy and completeness of OpenStreetMap compared with Ordnance Survey data"
+    },
+    {
+     "id": "barrington-leigh2017",
+     "citation": "Barrington-Leigh, C. & Millard-Ball, A. (2017). The world's user-generated road map is more than 80% complete. PLOS ONE, 12(8), e0180698. doi:10.1371/journal.pone.0180698",
+     "locator": "Whole article: country-level estimates of OpenStreetMap road completeness"
     }
    ],
    "prerequisites": [
@@ -3427,7 +3431,7 @@
        "bullets": [
         "A service area is the territory reachable within a stated impedance budget along the network: thirty minutes' drive from a fire station in Istanbul, one hour's walk from a clinic in rural Zambia.",
         "Unlike circular buffers, service areas stretch along fast roads and stop at rivers without bridges, matching lived geography.",
-        "Computation must follow the travel direction the question asks about. Outward accumulation from a facility models dispatch or delivery coverage travelling from the facility. Access to a clinic or school is travel toward the facility, so on a directed or one-way network it is computed on the reversed network (equivalently, routing each origin inbound to the facility); the two areas can differ. Reached edges are then polygonised, a step that involves interpolation choices at the boundary."
+        "Computation must follow the travel direction the question asks about. Outward accumulation from a facility models dispatch or delivery coverage travelling from the facility. Access to a clinic or school is travel toward the facility, so on a directed or one-way network with fixed edge costs it is computed on the reversed network (equivalently, routing each origin inbound to the facility). Where costs change by time of day, route each origin inbound instead. The outward and inward areas can differ. Reached edges are then polygonised, a step that involves interpolation choices at the boundary."
        ]
       },
       {
@@ -3475,7 +3479,7 @@
       {
        "heading": "Concept: Service area",
        "bullets": [
-        "Territory reachable within an impedance budget along the network from a facility."
+        "Territory reachable within an impedance budget along the network, in a stated travel direction."
        ]
       },
       {
@@ -3490,7 +3494,9 @@
     }
    },
    "entrySourceRefs": [
-    "dijkstra1959"
+    "dijkstra1959",
+    "rodrigue2024",
+    "longley2015"
    ],
    "exampleRegions": [
     "Bangladesh",
@@ -3509,7 +3515,7 @@
    "hoursNormal": 4.5,
    "hoursAccelerated": 0,
    "title": "Spatial databases and reproducibility: PostGIS concepts, scripts over clicks",
-   "entry": "Projects outgrow folders of files. When several people edit the same layers, when queries must run over millions of features, or when an analysis must be rerun every month on fresh data, spatial databases and scripted workflows earn their keep. PostGIS adds geographic types and functions to the PostgreSQL database, so questions like 'which clinics lie within each district' become declarative queries over indexed tables. Reproducibility is the companion discipline: recording data versions, parameters, and code so another analyst, or you in a year, can regenerate every map and number. This unit covers spatial database concepts, indexing, and the habits that make geographic work auditable rather than anecdotal. Together they turn one-off mapping exercises into infrastructure that a whole organisation, and eventually the public, can rely on and reuse with confidence.",
+   "entry": "Projects outgrow folders of files. Several people may need to edit the same layers. A monthly analysis may have to process millions of features. Spatial databases and scripts help teams manage both tasks. PostGIS adds geographic types and functions to the PostgreSQL database, so questions like 'which clinics lie within each district' become declarative queries over indexed tables. Reproducibility is the companion discipline: recording data versions, parameters, and code so another analyst, or you in a year, can regenerate every map and number. This unit covers spatial database concepts, indexing, and the habits that make geographic work auditable rather than anecdotal. Together they turn one-off mapping exercises into infrastructure that a whole organisation, and eventually the public, can rely on and reuse with confidence.",
    "study": [
     {
      "heading": "Why a database: integrity, concurrency, and scale",
@@ -3521,15 +3527,16 @@
     },
     {
      "heading": "PostGIS concepts: geometry types, functions, and SRIDs",
-     "body": "PostGIS extends PostgreSQL with geometry and geography types and hundreds of spatial functions. Each geometry carries a spatial reference identifier, SRID, naming its coordinate system; mixing incompatible SRIDs in an operation that enforces SRID checks raises an error rather than silently computing nonsense; explicitly transform to a common SRID first, a guardrail file formats often lack. Functions follow a naming pattern: ST_Intersects, ST_Buffer, ST_Distance, ST_Transform for reprojection. The geography type computes distances on the spheroid for longitude-latitude data. The geometry type computes planar distances in whatever coordinate units the stored coordinates use — metres in a projected system, degrees if the coordinates are longitude-latitude — so the type alone does not guarantee metre units; choosing wrongly is a classic source of degree-versus-metre errors. Queries read declaratively: select district names and counts of clinics where points fall within polygons, grouped by district. Because the database executes the spatial predicate with an index, the same query scales from a pilot district in Malawi to a national facility registry without rewriting. Views can publish stable derived layers, such as unserved settlements, that update as base tables change.",
+     "body": "PostGIS extends PostgreSQL with geometry and geography types and hundreds of spatial functions. Each geometry carries a spatial reference identifier, SRID, naming its coordinate system; mixing incompatible SRIDs in an operation that enforces SRID checks raises an error rather than silently computing nonsense; explicitly transform to a common SRID first, a guardrail file formats often lack. Functions follow a naming pattern: ST_Intersects, ST_Buffer, ST_Distance, ST_Transform for reprojection. The geography type computes distances on the spheroid for longitude-latitude data. The geometry type computes planar distances in whatever coordinate units the stored coordinates use — metres in a projected system, degrees if the coordinates are longitude-latitude — so the type alone does not guarantee metre units; choosing wrongly is a classic source of degree-versus-metre errors. Queries read declaratively: select district names and counts of clinics where points fall within polygons, grouped by district. The same query text can serve a pilot district in Malawi or a national facility registry. Speed on the larger table depends on a spatial index existing and the planner using it. Views can publish stable derived layers, such as unserved settlements, that update as base tables change.",
      "sourceRefs": [
       "postgis-docs",
-      "pebesma2023"
+      "pebesma2023",
+      "postgres-view"
      ]
     },
     {
      "heading": "Spatial indexes: why queries stay fast",
-     "body": "Without an index, finding clinics inside a district tests every clinic against the polygon. A spatial index — commonly an R-tree variant over bounding boxes, though other index types exist — organises geometries hierarchically so a query that uses it tests only candidates whose bounding boxes overlap the search area, then confirms with exact geometry; the query planner can still choose a sequential scan. PostGIS builds such indexes with GiST (a generalised search-tree index; R-tree-style bounding-box organisation is the usual mental model), and the query planner (the component that chooses how a query runs) may use them for predicates like intersects and within when its cost estimates favour an index scan; a sequential scan remains possible, especially on small tables or unselective predicates. Indexing is the difference between a national query over building footprints in Indonesia taking seconds or hours. Two habits matter: create the index after bulk loading rather than before, so loading stays fast; and analyse tables so the planner has statistics. Analysts should also know the bounding-box prefilter explains a subtle behaviour: index-assisted queries are exact, because candidates are rechecked, so speed costs no correctness. When a spatial query is slow, checking whether the index exists and is used is the first diagnostic, before rewriting anything.",
+     "body": "Without a suitable index or another filter, a query for clinics inside a district may scan the whole table. A spatial index — commonly an R-tree variant over bounding boxes, though other index types exist — organises geometries hierarchically so a query that uses it tests only candidates whose bounding boxes overlap the search area, then confirms with exact geometry; the query planner can still choose a sequential scan. PostGIS builds such indexes with GiST (a generalised search-tree index; R-tree-style bounding-box organisation is the usual mental model), and the query planner (the component that chooses how a query runs) may use them for predicates like intersects and within when its cost estimates favour an index scan; a sequential scan remains possible, especially on small tables or unselective predicates. Indexing can greatly shorten a selective query over a large table, such as national building footprints in Indonesia. Two habits matter: create the index after bulk loading rather than before, so loading stays fast; and analyse tables so the planner has statistics. Analysts should also know the bounding-box prefilter explains a subtle behaviour: index-assisted queries are exact, because candidates are rechecked, so speed costs no correctness. When a spatial query is slow, checking whether the index exists and is used is the first diagnostic, before rewriting anything.",
      "sourceRefs": [
       "postgis-docs",
       "guting1994"
@@ -3548,7 +3555,8 @@
      "body": "A national health facility registry illustrates the unit. Facilities arrive from district teams as spreadsheets and GPS points of varying quality. In a PostGIS database, staging tables accept raw submissions; validation queries flag points outside their claimed district, duplicate names within a small radius, and missing attributes; constraints prevent invalid geometries entering the master table. A view publishes current facilities with district assignment computed by spatial join, so boundary changes propagate automatically. Monthly, a script regenerates coverage statistics and maps from the database, writing outputs with the data snapshot date in every filename and caption. When a district disputes its clinic count, the team can trace each record to its submission and validation history. None of this requires exotic technology; it requires deciding that the database, not the latest spreadsheet, is the source of truth, and that every output is generated, never hand-edited.",
      "sourceRefs": [
       "postgis-docs",
-      "longley2015"
+      "longley2015",
+      "postgres-view"
      ]
     },
     {
@@ -3587,7 +3595,7 @@
     },
     {
      "term": "Geometry vs geography",
-     "definition": "Planar computation in the stored coordinate units, which are degrees if geographic coordinates are stored as geometry versus spheroidal computation for longitude-latitude.",
+     "definition": "Geometry computes on a plane in the units of the stored coordinates, which are degrees for longitude-latitude. Geography computes on the spheroid and returns metres.",
      "sourceRefs": [
       "postgis-docs",
       "pebesma2023"
@@ -3595,7 +3603,7 @@
     },
     {
      "term": "Spatial index",
-     "definition": "R-tree over bounding boxes letting queries test only candidate geometries, then confirm exactly.",
+     "definition": "A structure, often tree-based over bounding boxes, that lets a query test candidate geometries before an exact check.",
      "sourceRefs": [
       "postgis-docs",
       "guting1994"
@@ -3629,20 +3637,19 @@
    "maps": [
     {
      "id": "database-case-locator",
-     "title": "Illustrative locator countries for spatial databases (locator)",
+     "title": "Example countries for spatial databases: Rwanda, Mozambique, Indonesia (locator)",
      "kind": "locator",
-     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Highlighted countries are named in the title, claim, and alt text.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: no city, corridor, territory, flow or measured values are plotted. The caption and alt text list the highlighted countries.",
      "license": "Public domain (Natural Earth) basemap; dashed overlay lines and Crimea fill override are course-drawn original schematic geometry carrying no third-party licence and no open licence, so reuse beyond this course requires the publisher's permission",
-     "attribution": "Made with Natural Earth. Boundaries and names shown do not imply official endorsement or acceptance.",
+     "attribution": "Made with Natural Earth (public domain). Schematic boundary overlays drawn for this course. Boundaries and names shown do not imply official endorsement or acceptance.",
      "projection": "Equal Earth (equal-area)",
      "normalization": "Not applicable: locator map, no rates mapped",
      "classBreaks": "No class breaks: highlighted countries form a single highlight class; other countries are unhighlighted basemap.",
-     "claim": "Illustrative locator only: these countries are not taught cases, and no shared database, registry, scripted workflow, or deployment in them is claimed; PostGIS documentation does not document deployment there. Locator only: highlighted countries locate the settings; named places, features, and processes are not plotted.",
+     "claim": "The locator shows Rwanda, Mozambique and Indonesia for the examples in the text.",
      "highlightRegions": [
       "Rwanda",
       "Mozambique",
-      "Indonesia",
-      "Angola"
+      "Indonesia"
      ],
      "sourceRef": "natural-earth",
      "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
@@ -3650,7 +3657,7 @@
       "natural-earth",
       "postgis-docs"
      ],
-     "altText": "Illustrative locator countries for spatial databases (locator). Highlighted: Rwanda, Mozambique, Indonesia, Angola. Illustrative locator only: these countries are not taught cases, and no shared database, registry, scripted workflow, or deployment in them is claimed; PostGIS documentation does not document deployment there. Locator only: highlighted countries locate the settings; named places, features, and processes are not plotted.",
+     "altText": "Example countries for spatial databases: Rwanda, Mozambique, Indonesia (locator). Highlighted: Rwanda, Mozambique, Indonesia. The locator shows Rwanda, Mozambique and Indonesia for the examples in the text.",
      "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
     }
    ],
@@ -3673,7 +3680,7 @@
     },
     {
      "front": "Geometry versus geography type in PostGIS?",
-     "back": "Geometry computes planar distances in projected units; geography computes spheroidal distances.",
+     "back": "Geometry computes on a plane in stored coordinate units, whatever they are; geography computes on the spheroid and returns metres.",
      "sourceRefs": [
       "postgis-docs",
       "pebesma2023"
@@ -3681,7 +3688,7 @@
     },
     {
      "front": "How does a spatial index speed up queries?",
-     "back": "An R-tree over bounding boxes selects candidates, which are then checked with exact geometry.",
+     "back": "It narrows the search to candidates, often by bounding box, which are then checked with exact geometry.",
      "sourceRefs": [
       "postgis-docs",
       "guting1994"
@@ -3724,7 +3731,7 @@
     {
      "question": "Mixing two incompatible SRIDs in one PostGIS operation that enforces SRID checks typically does what?",
      "options": [
-      "Raises an error instead of computing",
+      "Reports an error for the mismatched inputs",
       "Returns results in the older coordinate system",
       "Converts both inputs to a common system first",
       "Uses whichever SRID was stored most recently"
@@ -3738,15 +3745,15 @@
      ]
     },
     {
-     "question": "Distances computed on longitude-latitude data should use which type?",
+     "question": "Which PostGIS ST_Distance inputs yield metres directly for two WGS 84 longitude–latitude points?",
      "options": [
-      "Raster, sampled at cell centres",
-      "Text, parsed at query time only",
-      "Geography, for spheroidal distances",
-      "Geometry, for planar distances in degrees"
+      "Geometry with SRID 4326",
+      "Geometry with no SRID",
+      "Geography on the spheroid",
+      "Geometry with reversed axes"
      ],
      "answerIndex": 2,
-     "explanation": "The geography type measures on the spheroid; geometry assumes planar units.",
+     "explanation": "Geography measures on the spheroid and returns metres. Geometry on longitude-latitude coordinates returns planar distances in degrees.",
      "claimRef": "spatial-databases-reproducibility:postgis-concepts-geometry-types-functions-and-srids",
      "sourceRefs": [
       "postgis-docs",
@@ -3754,15 +3761,15 @@
      ]
     },
     {
-     "question": "A spatial index accelerates queries mainly by which mechanism?",
+     "question": "How does a bounding-box spatial index speed up a polygon intersection query?",
      "options": [
-      "Storing geometries in a smaller binary format",
-      "Testing only bounding-box candidates first",
-      "Caching every possible query result",
-      "Removing the need for exact predicates"
+      "It compresses the coordinate arrays",
+      "It filters candidates before exact tests",
+      "It reuses the results of recent queries",
+      "It replaces polygon tests with box tests"
      ],
      "answerIndex": 1,
-     "explanation": "Candidates from the R-tree are rechecked exactly, so speed costs no correctness.",
+     "explanation": "Candidates from the index are rechecked with exact geometry, so speed costs no correctness.",
      "claimRef": "spatial-databases-reproducibility:spatial-indexes-why-queries-stay-fast",
      "sourceRefs": [
       "postgis-docs",
@@ -3786,12 +3793,12 @@
      ]
     },
     {
-     "question": "A map produced by unrecorded clicks fails reproducibility because it cannot be what?",
+     "question": "Which task is hardest when a map is produced through unrecorded clicks?",
      "options": [
-      "Shared with colleagues without the parameters used",
-      "Printed at large page sizes without loss",
-      "Regenerated, reviewed, or rerun from records",
-      "Displayed in a web mapping library as tiles"
+      "Sharing the exported image with colleagues",
+      "Checking colours in a printed copy",
+      "Repeating the analysis from its records",
+      "Publishing the finished image on the web"
      ],
      "answerIndex": 2,
      "explanation": "Without recorded parameters, outputs cannot be regenerated or audited.",
@@ -3831,19 +3838,20 @@
      "sourceRefs": [
       "pebesma2023",
       "longley2015",
-      "postgis-docs"
+      "postgis-docs",
+      "postgres-view"
      ]
     },
     {
-     "question": "Recording library versions matters because which change can alter numerical results when identical recorded commands are rerun?",
+     "question": "The same recorded commands give different numbers a year later on the same data. Which unrecorded change could explain it?",
      "options": [
-      "File extensions of saved outputs changing",
-      "Algorithm defaults and behaviours changing",
-      "Licence terms of public datasets changing",
-      "Licence terms of public datasets changing over time"
+      "The file names of the saved outputs",
+      "The default settings of an updated library",
+      "The licence wording of the source dataset",
+      "The folder where the script is stored"
      ],
      "answerIndex": 1,
-     "explanation": "Changed defaults make reruns differ unless versions are pinned and recorded; the other changes do not alter the numbers identical commands produce.",
+     "explanation": "Algorithm defaults can change between releases. Pinning and recording library versions makes the difference traceable.",
      "claimRef": "spatial-databases-reproducibility:scripts-over-clicks-reproducible-workflows",
      "sourceRefs": [
       "pebesma2023",
@@ -3878,8 +3886,8 @@
    "sources": [
     {
      "id": "postgis-docs",
-     "citation": "PostGIS Project. PostGIS Documentation: spatial types, functions, indexing, and views. postgis.net.",
-     "locator": "PostGIS documentation: geometry/geography types, SRID handling, GiST spatial indexes, and ordinary views recomputed from base tables on each query (materialised views, by contrast, store a snapshot)",
+     "citation": "PostGIS Project. PostGIS Documentation: spatial types, functions, indexing, and views. postgis.net; data management chapter at https://postgis.net/docs/using_postgis_dbmanagement.html.",
+     "locator": "Data management chapter, geometry and geography types, SRIDs and spatial indexes. For distance units see https://postgis.net/docs/manual-3.2/ST_Distance.html and for SRID and index requirements see https://postgis.net/docs/manual-3.2/ST_DWithin.html. For planner choice and bounding-box filtering see Introduction to PostGIS, section 15, Spatial Indexing. https://postgis.net/workshops/postgis-intro/indexing.html",
      "vintage": "PostGIS manual as accessed 1 January 2027"
     },
     {
@@ -3900,8 +3908,13 @@
     {
      "id": "natural-earth",
      "citation": "Natural Earth. Admin 0 – Countries, 110m (ne_110m_admin_0_countries; dataset version not recorded). naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
-     "locator": "110m Admin 0 Countries (the basemap polygons); dataset version not recorded.",
+     "locator": "Natural Earth 110m Admin 0 Countries. The course uses a simplified copy with no release version recorded. The course boundary specification gives the copy identifier, feature matching and overlay geometry in sections 2–5 and 10.",
      "vintage": "Dataset version not recorded (110m Admin 0 basemap)"
+    },
+    {
+     "id": "postgres-view",
+     "citation": "PostgreSQL Global Development Group. PostgreSQL 18 Documentation. CREATE VIEW. https://www.postgresql.org/docs/18/sql-createview.html",
+     "locator": "Description of ordinary views. The defining query runs when the view is referenced."
     }
    ],
    "prerequisites": [
@@ -3940,7 +3953,7 @@
       {
        "heading": "Spatial indexes: why queries stay fast",
        "bullets": [
-        "Without an index, finding clinics inside a district tests every clinic against the polygon.",
+        "Without a suitable index or another filter, a query for clinics inside a district may scan the whole table.",
         "A spatial index — commonly an R-tree variant over bounding boxes, though other index types exist — organises geometries hierarchically so a query that uses it tests only candidates whose bounding boxes overlap the search area, then confirms with exact geometry; the query planner can still choose a sequential scan."
        ]
       },
@@ -4005,7 +4018,7 @@
       {
        "heading": "Spatial indexes: why queries stay fast",
        "bullets": [
-        "Without an index, finding clinics inside a district tests every clinic against the polygon.",
+        "Without a suitable index or another filter, a query for clinics inside a district may scan the whole table.",
         "A spatial index — commonly an R-tree variant over bounding boxes, though other index types exist — organises geometries hierarchically so a query that uses it tests only candidates whose bounding boxes overlap the search area, then confirms with exact geometry; the query planner can still choose a sequential scan.",
         "PostGIS builds such indexes with GiST (a generalised search-tree index; R-tree-style bounding-box organisation is the usual mental model), and the query planner may use them for predicates like intersects and within when its cost estimates favour an index scan; a sequential scan remains possible, especially on small tables or unselective predicates."
        ]
@@ -4055,7 +4068,7 @@
       {
        "heading": "Concept: Geometry vs geography",
        "bullets": [
-        "Planar computation in projected units versus spheroidal computation for longitude-latitude."
+        "Geometry computes on a plane in stored coordinate units; geography computes on the spheroid and returns metres."
        ]
       },
       {
@@ -4070,7 +4083,9 @@
     }
    },
    "entrySourceRefs": [
-    "postgis-docs"
+    "postgis-docs",
+    "pebesma2023",
+    "postgres-view"
    ],
    "exampleRegions": [
     "Angola",
@@ -4089,11 +4104,11 @@
    "hoursNormal": 4.5,
    "hoursAccelerated": 2.9,
    "title": "Open data ecosystems: OSM, Natural Earth, geoBoundaries — licenses in practice",
-   "entry": "Much of the world's geographic data is now openly licensed: streets mapped by volunteers in OpenStreetMap, coastlines and boundaries from Natural Earth, administrative areas compiled by geoBoundaries, imagery from public satellite programmes. Open does not mean condition-free, and the conditions differ by family: public-domain data such as Natural Earth require no legal attribution, attribution licences require credit, and database share-alike licences such as the ODbL add redistribution conditions for derivative databases. An honest account of provenance and completeness is professional practice in every case, which is different from a legal licence term. Boundaries carry political weight, so presentation choices need a stated policy rather than silent defaults. This unit teaches how to find, evaluate, license-check, and cite open spatial data, so a project mapping flood risk in Bangladesh or school access in Ghana can legally publish its maps and let others build on them. Handled well, open data let small teams produce work of national value; handled carelessly, they expose those same teams to legal risk and quiet factual error.",
+   "entry": "Open geographic data come from many sources: streets mapped by volunteers in OpenStreetMap, coastlines and boundaries from Natural Earth, administrative areas compiled by geoBoundaries, imagery from public satellite programmes. Open data come with different terms. Natural Earth is in the public domain. Attribution licences require credit. The Open Database Licence also sets conditions on sharing derivative databases. An honest account of provenance and completeness is professional practice in every case, which is different from a legal licence term. Boundaries carry political weight, so presentation choices need a stated policy rather than silent defaults. You will learn to find, evaluate and cite open spatial data. Before publishing a flood map of Bangladesh or a school access map of Ghana, check what each licence permits and requires. Handled well, open data let small teams produce work of national value; handled carelessly, they expose those same teams to legal risk and quiet factual error.",
    "study": [
     {
      "heading": "The open data landscape for geography",
-     "body": "Four families supply most open spatial data. Volunteer mapping, led by OpenStreetMap, provides roads, paths, buildings, and points of interest with street-level detail in many cities from Jakarta to Nairobi. Public-domain compilations such as Natural Earth provide coastlines, country boundaries, and physical features at small scales for reference mapping. Curated boundary collections such as geoBoundaries assemble administrative areas worldwide with per-boundary source and licence records. Official open data — census geographies, statistics, satellite imagery from Landsat and Copernicus Sentinel — adds authoritative measurements under varied terms. Each family has characteristic strengths and gaps: volunteer data are detailed but uneven, Natural Earth is clean but generalised, boundary collections inherit source inconsistencies, official data may lag or restrict redistribution. Choosing among them, and combining them with licences intact, is a core geographic skill. Ecosystems also include the communities that maintain the data: local mapping groups, national statistics offices, and research teams whose corrections and updates keep resources alive. Citing datasets properly, reporting errors back to maintainers, and contributing improvements where licences allow are part of professional practice, not optional courtesy. A project that only extracts open data without returning corrections slowly degrades the commons it depends on, while one that contributes back leaves every later user better off.",
+     "body": "Four kinds of open spatial data appear often in geographic work. Volunteer mapping, led by OpenStreetMap, provides roads, paths, buildings, and points of interest with street-level detail in many cities from Jakarta to Nairobi. Public-domain compilations such as Natural Earth provide coastlines, country boundaries, and physical features at small scales for reference mapping. Curated boundary collections such as geoBoundaries assemble administrative areas worldwide with per-boundary source and licence records. Official open data — census geographies, statistics, satellite imagery from Landsat and Copernicus Sentinel — adds authoritative measurements under varied terms. Each family has characteristic strengths and gaps: volunteer data are detailed but uneven, Natural Earth is clean but generalised, boundary collections inherit source inconsistencies, official data may lag or restrict redistribution. Choosing among them, and combining them with licences intact, is a core geographic skill. Ecosystems also include the communities that maintain the data: local mapping groups, national statistics offices, and research teams whose corrections and updates keep resources alive. Citing datasets properly, reporting errors back to maintainers, and contributing improvements where licences allow are part of professional practice, not optional courtesy. A project that returns corrections where licences allow can leave later users with better data.",
      "sourceRefs": [
       "haklay2008",
       "runfola2020"
@@ -4101,7 +4116,7 @@
     },
     {
      "heading": "OpenStreetMap and the ODbL in practice",
-     "body": "OpenStreetMap data are available under the Open Database License, ODbL 1.0. You may use and adapt the data, including commercially, provided you attribute OpenStreetMap contributors. Private use carries no sharing duty. Public use is different: if you publicly use a derivative database, or publicly use a produced work — such as a rendered map — made from a derivative database, the ODbL's share-alike provisions (sections 4.3–4.6) can require offering that derivative database under the ODbL and telling recipients how to obtain it, even if you never separately hand over the database file. The rendered map itself, as a produced work, needs attribution and can carry your own terms for the image; that freedom does not cancel the duties attaching to the adapted database behind it. Read the operative ODbL text, not a summary, before publishing. Practically, this means keeping the extract you used, crediting contributors on every map, and being ready to share the derivative database. Tile servers are a separate matter: the standard tile service is donation-funded, and its published usage policy (accessed 1 January 2027) forbids heavy use without permission and bulk downloading, and warns commercial services that access may be withdrawn — it does not ban commercial use of the data, which the ODbL permits with attribution — so serious projects render their own maps from extracts. Completeness varies sharply — central districts of well-mapped cities rival commercial data, while rural paths and informal settlements may be sparse until local mapping efforts fill them, which any analysis must acknowledge. Haklay and Weber (2008) describe the volunteer mapping model from before the ODbL regime; the licence obligations above rest on the ODbL text itself, not on that article.",
+     "body": "OpenStreetMap data are available under the Open Database License, ODbL 1.0. You may use and adapt the data, including commercially, provided you attribute OpenStreetMap contributors. Private use carries no sharing duty. Public use is different: if you publicly use a derivative database, or publicly use a produced work — such as a rendered map — made from a derivative database, the ODbL's share-alike provisions (sections 4.3–4.6) can require offering that derivative database under the ODbL and telling recipients how to obtain it, even if you never separately hand over the database file. The rendered map itself, as a produced work, needs attribution and can carry your own terms for the image; that freedom does not cancel the duties attaching to the adapted database behind it. Read the operative ODbL text, not a summary, before publishing. Practically, this means keeping the extract you used, crediting contributors on every map, and being ready to share the derivative database. Tile servers are a separate matter: the standard tile service is donation-funded, and its published usage policy (accessed 1 January 2027) forbids heavy use without permission and bulk downloading, and warns commercial services that access may be withdrawn — it does not ban commercial use of the data, which the ODbL permits with attribution — so serious projects render their own maps from extracts. Completeness varies by place and feature type, and rural paths or informal settlements may be sparsely mapped until local efforts fill them. Any analysis must check and report this. Haklay and Weber (2008) describe the volunteer mapping model from before the ODbL regime; the licence obligations above rest on the ODbL text itself, not on that article.",
      "sourceRefs": [
       "osm-license",
       "haklay2008",
@@ -4113,7 +4128,8 @@
      "body": "Natural Earth data are in the public domain: no permission or attribution is legally required, though crediting the source is good practice and helps readers judge scale and vintage. Its boundaries are generalised for small-scale mapping and are a de facto depiction, so they suit locator and reference maps, not legal or large-scale claims. The geoBoundaries gbOpen product compiles administrative boundaries from many sources under licences compatible with CC BY 4.0 or ODbL; credit geoBoundaries and follow the licence and attribution listed in each boundary record (its boundaryLicense field) before redistribution. Other geoBoundaries products carry different terms, so name the product. Its research value is consistency: one access pattern for districts in Ghana, provinces in Indonesia, and municipalities in Brazil, with a citable paper describing construction. Both sources need the same user discipline: record version and download date, state scale limits, and never present compiled boundaries as legal determinations. Where boundaries are contested, the contested-boundaries presentation policy stated in this unit and in each map's boundary note applies.",
      "sourceRefs": [
       "natural-earth",
-      "runfola2020"
+      "runfola2020",
+      "geoboundaries-terms"
      ]
     },
     {
@@ -4126,7 +4142,7 @@
     },
     {
      "heading": "Contested boundaries and place names: a stated policy",
-     "body": "Boundaries and names are geographic claims, so this course uses one stated presentation, given in the boundary note on each map. Place names use the common English form with the local endonym at first mention in regional material. The presentation is stated openly because alternatives exist. A de facto basemap depiction is not the same as drawing every line of control: apart from the Kashmir Line of Control named in the boundary note, these maps draw no control lines. An alternative could follow lines of control more generally, or label every competing claim, each with costs in consistency or readability. What is not acceptable is silent mixing: taking boundaries from one source for one map and another source for the next, so a region changes shape between chapters without explanation. Consistency, attribution in prose where claims differ, and a stated presentation let readers use the maps without being misled about what a line asserts.",
+     "body": "Boundaries and names are geographic claims, so this course uses one stated presentation, given in the boundary note on each map. Place names use the common English form. The presentation is stated openly because alternatives exist. A de facto basemap depiction is not the same as drawing every line of control: apart from the Kashmir Line of Control named in the boundary note, these maps draw no control lines. An alternative could follow lines of control more generally, or label every competing claim, each with costs in consistency or readability. What is not acceptable is silent mixing: taking boundaries from one source for one map and another source for the next, so a region changes shape between chapters without explanation. Consistency, attribution in prose where claims differ, and a stated presentation let readers use the maps without being misled about what a line asserts.",
      "sourceRefs": [
       "runfola2020",
       "natural-earth"
@@ -4208,15 +4224,15 @@
    "maps": [
     {
      "id": "open-data-locator",
-     "title": "Illustrative locator countries for open data (locator)",
+     "title": "Example countries for open data: Indonesia, Ghana, Brazil (locator)",
      "kind": "locator",
-     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Highlighted countries are named in the title, claim, and alt text.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: no city, corridor, territory, flow or measured values are plotted. The caption and alt text list the highlighted countries.",
      "license": "Public domain (Natural Earth) basemap; dashed overlay lines and Crimea fill override are course-drawn original schematic geometry carrying no third-party licence and no open licence, so reuse beyond this course requires the publisher's permission",
-     "attribution": "Made with Natural Earth. Boundaries and names shown do not imply official endorsement or acceptance.",
+     "attribution": "Made with Natural Earth (public domain). Schematic boundary overlays drawn for this course. Boundaries and names shown do not imply official endorsement or acceptance.",
      "projection": "Equal Earth (equal-area)",
      "normalization": "Not applicable: locator map, no rates mapped",
      "classBreaks": "No class breaks: highlighted countries form a single highlight class; other countries are unhighlighted basemap.",
-     "claim": "Illustrative locator only: these countries are not taught cases, and no open-data deployment or publishable mapping in them is claimed. Locator only: highlighted countries locate the settings; named places, features, and processes are not plotted.",
+     "claim": "Indonesia, Ghana and Brazil locate examples of open data use. The map shows country locations.",
      "highlightRegions": [
       "Indonesia",
       "Ghana",
@@ -4227,7 +4243,7 @@
      "sourceRefs": [
       "natural-earth"
      ],
-     "altText": "Illustrative locator countries for open data (locator). Highlighted: Indonesia, Ghana, Brazil. Illustrative locator only: these countries are not taught cases, and no open-data deployment or publishable mapping in them is claimed. Locator only: highlighted countries locate the settings; named places, features, and processes are not plotted.",
+     "altText": "Example countries for open data: Indonesia, Ghana, Brazil (locator). Highlighted: Indonesia, Ghana, Brazil. Indonesia, Ghana and Brazil locate examples of open data use. The map shows country locations.",
      "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
     }
    ],
@@ -4258,10 +4274,10 @@
     },
     {
      "front": "What must be checked per boundary in geoBoundaries?",
-     "back": "Its source and licence evidence, since terms are CC BY or ODbL compatible per boundary.",
+     "back": "The licence and attribution in that boundary's own record; gbOpen terms are compatible with CC BY 4.0 or ODbL, and other products differ.",
      "sourceRefs": [
-      "osm-license",
-      "natural-earth"
+      "geoboundaries-terms",
+      "runfola2020"
      ]
     },
     {
@@ -4282,7 +4298,7 @@
     },
     {
      "front": "What boundary policy does this course state?",
-     "back": "Natural Earth 110m Admin 0 Countries (public domain), a de facto depiction — not a statement of legal status and no United Nations map geometry. Contested-status polygons are dashed and hatched and never inherit a highlight (Somaliland and Northern Cyprus follow Somalia and Cyprus, hatching retained); course-drawn dashed lines mark the Kashmir, Crimea and Donbas claim lines, Crimea takes Ukraine's fill, and Antarctic claim sectors are not drawn. Boundaries and names shown do not imply official endorsement or acceptance.",
+     "back": "Natural Earth 110m Admin 0 Countries (public domain), a de facto depiction — not a statement of legal status and no United Nations map geometry. Contested-status polygons are dashed and hatched and can be highlighted directly (Somaliland also follows Somalia and Northern Cyprus follows Cyprus, with hatching retained); course-drawn dashed lines mark the Kashmir Line of Control and separate Crimea and Donetsk and Luhansk inside Ukraine's recognised boundary, Crimea takes Ukraine's fill, and Antarctic claim sectors are not drawn. Boundaries and names shown do not imply official endorsement or acceptance.",
      "sourceRefs": [
       "runfola2020",
       "natural-earth"
@@ -4299,12 +4315,12 @@
    ],
    "quiz": [
     {
-     "question": "Publishing a map made from OpenStreetMap data requires which credit?",
+     "question": "Which credit identifies the OpenStreetMap data source on a public map?",
      "options": [
-      "Payment of a royalty to the foundation each year",
-      "Permission from each individual mapper",
-      "A licence fee based on map print run",
-      "Attribution to OpenStreetMap contributors"
+      "Credit to the map rendering software",
+      "Credit to the local planning department",
+      "Credit to the organisation hosting the tiles",
+      "Credit to OpenStreetMap contributors"
      ],
      "answerIndex": 3,
      "explanation": "ODbL requires attribution; use itself, including commercial use, is permitted.",
@@ -4314,15 +4330,15 @@
      ]
     },
     {
-     "question": "A team publicly uses a rendered map made from a derivative database built from OpenStreetMap data. Under the ODbL, share-alike can require:",
+     "question": "A team publishes a map made from a derivative database built on OpenStreetMap data. What can the ODbL's share-alike terms require?",
      "options": [
-      "Keeping the derivative database private in all cases",
+      "Releasing the map's artwork into the public domain",
       "Offering the derivative database under the ODbL",
-      "Paying a royalty for each printed map copy",
-      "Attributing only the tile server that rendered it"
+      "Paying a royalty for each printed copy of the map",
+      "Crediting the tile server that rendered the image"
      ],
-     "answerIndex": 3,
-     "explanation": "Public use of a produced work made from a derivative database can trigger ODbL share-alike for that derivative database, with attribution.",
+     "answerIndex": 1,
+     "explanation": "Public use of a produced work made from a derivative database can trigger share-alike for that database, alongside attribution. The image itself can carry its own terms.",
      "claimRef": "open-data-ecosystems:openstreetmap-and-the-odbl-in-practice",
      "sourceRefs": [
       "osm-license"
@@ -4348,15 +4364,15 @@
      "question": "Before redistributing a geoBoundaries gbOpen boundary, the user must check what?",
      "options": [
       "The map projection used by the source site",
-      "Whether districts contain any clinics at all",
+      "The display colour chosen for the boundary",
       "The boundary record’s licence and attribution",
-      "The colour palette of the final map design"
+      "The number of vertices in the boundary file"
      ],
      "answerIndex": 2,
      "explanation": "gbOpen licences are compatible with CC BY 4.0 or ODbL per boundary; credit geoBoundaries and follow the licence in that boundary record.",
      "claimRef": "open-data-ecosystems:natural-earth-and-geoboundaries-boundaries-with-provenance",
      "sourceRefs": [
-      "natural-earth",
+      "geoboundaries-terms",
       "runfola2020"
      ]
     },
@@ -4365,8 +4381,8 @@
      "options": [
       "Download price does not settle redistribution rights",
       "Free download implies public-domain status for the data",
-      "Attribution alone permits commercial resale of the data",
-      "Private study requires a commercial licence for the data"
+      "Attribution alone permits commercial resale of it",
+      "Private study of it requires a commercial licence"
      ],
      "answerIndex": 0,
      "explanation": "Licence terms, not download price, govern commercial use and onward sharing; some free boundary data bar both, while private study is a different use from redistribution.",
@@ -4377,12 +4393,12 @@
      ]
     },
     {
-     "question": "Silent mixing of boundary sources between maps mainly risks what?",
+     "question": "Two editions use different boundary files for the same year without explanation. What might a reader mistake for a real boundary change?",
      "options": [
-      "Maps rendering more slowly in browsers",
-      "Projections becoming non-equal-area",
-      "Regions changing shape without explanation",
-      "Attributes joining silently to wrong districts"
+      "A difference in browser drawing speed",
+      "A change to the labels' typeface",
+      "A shift in the mapped outline",
+      "A revised source citation"
      ],
      "answerIndex": 2,
      "explanation": "Inconsistent sources make geography appear to change between figures.",
@@ -4393,15 +4409,15 @@
      ]
     },
     {
-     "question": "Few mapped paths in a rural district in OpenStreetMap most safely indicates what?",
+     "question": "A rural district has few footpaths in OpenStreetMap. Which check addresses whether this reflects a gap in the data?",
      "options": [
-      "Residents there rarely travel on foot",
-      "Footpaths are absent from that district",
-      "Paths there are mapped as roads instead",
-      "Mapping may be incomplete there"
+      "The average length of the mapped roads",
+      "The extent of motor vehicle ownership",
+      "The road map's display scale on phones",
+      "Agreement with a field survey of footpaths"
      ],
      "answerIndex": 3,
-     "explanation": "Volunteer completeness varies; absence of data is not evidence of absence.",
+     "explanation": "Compare the map with an independent record of paths on the ground. Sparse mapped coverage alone cannot separate missing records from few paths.",
      "claimRef": "open-data-ecosystems:openstreetmap-and-the-odbl-in-practice",
      "sourceRefs": [
       "haklay2008",
@@ -4409,12 +4425,12 @@
      ]
     },
     {
-     "question": "A licence register in a project mainly provides what?",
+     "question": "Which question does a licence register help a team answer before publishing a map?",
      "options": [
-      "A record for checking terms and generating credits",
-      "A guarantee that every output will comply",
-      "Faster downloads from remote data servers",
-      "Alignment of boundaries across all source datasets"
+      "Which credits do the sources require?",
+      "Which layers meet accuracy targets?",
+      "Which files need a datum conversion?",
+      "Which borders reflect the survey year?"
      ],
      "answerIndex": 0,
      "explanation": "Recorded terms let credits be generated and checked reliably for every output; recording them does not by itself guarantee subsequent compliance.",
@@ -4464,9 +4480,9 @@
     },
     {
      "id": "osm-license",
-     "citation": "Open Data Commons. Open Database License (ODbL) 1.0 (operative licence text); OpenStreetMap Foundation, Licence and Legal FAQ. opendatacommons.org/licenses/odbl/1-0; openstreetmap.org/copyright.",
+     "citation": "Open Data Commons. Open Database License (ODbL) 1.0. https://opendatacommons.org/licenses/odbl/1-0/ and OpenStreetMap. Copyright and License. https://www.openstreetmap.org/copyright",
      "locator": "ODbL 1.0 sections 4.2–4.6: attribution, share-alike for derivative databases, and public use of produced works made from derivative databases; commercial use permitted",
-     "vintage": "ODbL 1.0 fixed licence text; FAQ as accessed 1 January 2027"
+     "vintage": "ODbL 1.0. OpenStreetMap copyright page as accessed 1 January 2027."
     },
     {
      "id": "osm-tile-policy",
@@ -4477,8 +4493,14 @@
     {
      "id": "natural-earth",
      "citation": "Natural Earth. Admin 0 – Countries, 110m (ne_110m_admin_0_countries; dataset version not recorded). naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
-     "locator": "110m Admin 0 Countries (the basemap polygons); dataset version not recorded.",
+     "locator": "Natural Earth 110m Admin 0 Countries. The course uses a simplified copy with no release version recorded. The course boundary specification gives the copy identifier, feature matching and overlay geometry in sections 2–5 and 10.",
      "vintage": "Dataset version not recorded (110m Admin 0 basemap)"
+    },
+    {
+     "id": "geoboundaries-terms",
+     "citation": "geoBoundaries. geoBoundaries Global Administrative Database: product descriptions and terms. https://www.geoboundaries.org/",
+     "locator": "gbOpen terms: licences compatible with CC BY 4.0 or ODbL; attribution to geoBoundaries required",
+     "vintage": "As accessed 1 January 2027"
     }
    ],
    "prerequisites": [
@@ -4493,14 +4515,14 @@
       {
        "heading": "Open data ecosystems: OSM, Natural Earth, geoBoundaries — licenses in practice",
        "bullets": [
-        "Much of the world's geographic data is now openly licensed: streets mapped by volunteers in OpenStreetMap, coastlines and boundaries from Natural Earth, administrative areas compiled by geoBoundaries, imagery from public satellite programmes.",
+        "Open geographic data come from many sources: streets mapped by volunteers in OpenStreetMap, coastlines and boundaries from Natural Earth, administrative areas compiled by geoBoundaries, imagery from public satellite programmes.",
         "Worked cases, error modes, and a checked exercise."
        ]
       },
       {
        "heading": "The open data landscape for geography",
        "bullets": [
-        "Four families supply most open spatial data.",
+        "Four kinds of open spatial data appear often in geographic work.",
         "Volunteer mapping, led by OpenStreetMap, provides roads, paths, buildings, and points of interest with street-level detail in many cities from Jakarta to Nairobi."
        ]
       },
@@ -4508,7 +4530,7 @@
        "heading": "OpenStreetMap and the ODbL in practice",
        "bullets": [
         "OpenStreetMap data are available under the Open Database License, ODbL.",
-        "You may use, adapt, and publish maps made from the data, including commercially, provided you attribute OpenStreetMap contributors and, if you distribute a derivative database, offer it under the same licence."
+        "You may use and adapt the data, including commercially, provided you attribute OpenStreetMap contributors. Public use of a derivative database, or of a map made from one, can require offering that database under the ODbL."
        ],
        "mapRef": "open-data-locator"
       },
@@ -4530,7 +4552,7 @@
        "heading": "Contested boundaries and place names: a stated policy",
        "bullets": [
         "Boundaries and names are geographic claims.",
-        "Natural Earth 110m Admin 0 Countries (public domain), a de facto depiction — not a statement of legal status and no United Nations map geometry. Contested-status polygons are dashed and hatched and never inherit a highlight (Somaliland and Northern Cyprus follow Somalia and Cyprus, hatching retained); course-drawn dashed lines mark the Kashmir, Crimea and Donbas claim lines, Crimea takes Ukraine's fill, and Antarctic claim sectors are not drawn. Boundaries and names shown do not imply official endorsement or acceptance."
+        "Natural Earth 110m Admin 0 Countries (public domain), a de facto depiction — not a statement of legal status and no United Nations map geometry. Contested-status polygons are dashed and hatched and can be highlighted directly (Somaliland also follows Somalia and Northern Cyprus follows Cyprus, with hatching retained); course-drawn dashed lines mark the Kashmir Line of Control and separate Crimea and Donetsk and Luhansk inside Ukraine's recognised boundary, Crimea takes Ukraine's fill, and Antarctic claim sectors are not drawn. Boundaries and names shown do not imply official endorsement or acceptance."
        ]
       },
       {
@@ -4556,14 +4578,14 @@
       {
        "heading": "Open data ecosystems: OSM, Natural Earth, geoBoundaries — licenses in practice",
        "bullets": [
-        "Much of the world's geographic data is now openly licensed: streets mapped by volunteers in OpenStreetMap, coastlines and boundaries from Natural Earth, administrative areas compiled by geoBoundaries, imagery from public satellite programmes.",
+        "Open geographic data come from many sources: streets mapped by volunteers in OpenStreetMap, coastlines and boundaries from Natural Earth, administrative areas compiled by geoBoundaries, imagery from public satellite programmes.",
         "Worked cases, error modes, and a checked exercise."
        ]
       },
       {
        "heading": "The open data landscape for geography",
        "bullets": [
-        "Four families supply most open spatial data.",
+        "Four kinds of open spatial data appear often in geographic work.",
         "Volunteer mapping, led by OpenStreetMap, provides roads, paths, buildings, and points of interest with street-level detail in many cities from Jakarta to Nairobi.",
         "Public-domain compilations such as Natural Earth provide coastlines, country boundaries, and physical features at small scales for reference mapping."
        ]
@@ -4572,8 +4594,8 @@
        "heading": "OpenStreetMap and the ODbL in practice",
        "bullets": [
         "OpenStreetMap data are available under the Open Database License, ODbL.",
-        "You may use, adapt, and publish maps made from the data, including commercially, provided you attribute OpenStreetMap contributors and, if you distribute a derivative database, offer it under the same licence.",
-        "A rendered map is a produced work: it needs attribution but can carry your own terms, while the underlying adapted database remains share-alike."
+        "You may use and adapt the data, including commercially, provided you attribute OpenStreetMap contributors. Public use of a derivative database, or of a map made from one, can require offering that database under the ODbL.",
+        "A rendered map is a produced work: it needs attribution but can carry your own terms, while public use of it can trigger share-alike duties for the adapted database behind it."
        ],
        "mapRef": "open-data-locator"
       },
@@ -4597,8 +4619,8 @@
        "heading": "Contested boundaries and place names: a stated policy",
        "bullets": [
         "Boundaries and names are geographic claims.",
-        "Natural Earth 110m Admin 0 Countries (public domain), a de facto depiction — not a statement of legal status and no United Nations map geometry. Contested-status polygons are dashed and hatched and never inherit a highlight (Somaliland and Northern Cyprus follow Somalia and Cyprus, hatching retained); course-drawn dashed lines mark the Kashmir, Crimea and Donbas claim lines, Crimea takes Ukraine's fill, and Antarctic claim sectors are not drawn. Boundaries and names shown do not imply official endorsement or acceptance.",
-        "Place names use the common English form with the local endonym at first mention in regional material."
+        "Natural Earth 110m Admin 0 Countries (public domain), a de facto depiction — not a statement of legal status and no United Nations map geometry. Contested-status polygons are dashed and hatched and can be highlighted directly (Somaliland also follows Somalia and Northern Cyprus follows Cyprus, with hatching retained); course-drawn dashed lines mark the Kashmir Line of Control and separate Crimea and Donetsk and Luhansk inside Ukraine's recognised boundary, Crimea takes Ukraine's fill, and Antarctic claim sectors are not drawn. Boundaries and names shown do not imply official endorsement or acceptance.",
+        "Place names use the common English form."
        ]
       },
       {
@@ -4612,7 +4634,7 @@
       {
        "heading": "Concept: Open Database License",
        "bullets": [
-        "OSM's licence: attribution required, derivative databases shared alike, produced works freer."
+        "OSM's licence requires attribution and shares derivative databases alike, including when a map made from one is used publicly."
        ]
       },
       {
@@ -4645,7 +4667,10 @@
     }
    },
    "entrySourceRefs": [
-    "haklay2008"
+    "haklay2008",
+    "osm-license",
+    "natural-earth",
+    "geoboundaries-terms"
    ],
    "exampleRegions": [
     "Bangladesh",

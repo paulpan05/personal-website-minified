@@ -12,7 +12,7 @@
    "order": 1,
    "accelerated": true,
    "title": "What geographers ask: space, place, scale, and spatial thinking",
-   "entry": "Geography begins with a simple habit: asking where things are, why they are there, and what difference location makes. A flood in the Ganges–Brahmaputra delta, a bus route in Nairobi, and a drought in the Sahel are not only events; they happen somewhere, affect people unevenly across space, and connect to distant places through rivers, trade, weather, and migration. This unit introduces the core vocabulary geographers use to turn that habit into disciplined questions. Space means extent and arrangement. Place means a location loaded with meaning and lived experience. Scale means the level at which we look, from a household plot to the whole planet. You will learn to move between those levels deliberately, to spot patterns without assuming every pattern has one cause, and to ask who benefits, who is exposed, and what evidence would change your mind.",
+   "entry": "Geography begins with a simple habit: asking where things are, why they are there, and what difference location makes. Consider a flood in the Ganges–Brahmaputra delta, a bus route in Nairobi or a drought in the Sahel. Each affects people unevenly and connects places through rivers, trade, weather or migration. This unit introduces the core vocabulary geographers use to turn that habit into disciplined questions. Space means extent and arrangement. Place means a location loaded with meaning and lived experience. Scale means the level at which we look, from a household plot to the whole planet. You will learn to change scales and spot patterns without jumping to a single cause. Ask who benefits, who faces danger and what evidence would change your mind.",
    "study": [
     {
      "heading": "The geographic questions: where, why there, so what",
@@ -56,7 +56,7 @@
     },
     {
      "heading": "Worked synthesis: reading a flood map geographically",
-     "body": "Suppose a map shades districts of a delta province by the number of households affected in the last major flood, with the darkest shading near the coast. Spatial thinking starts by refusing the first impression. Where: affected households cluster coastally, but the shading uses raw counts, so populous districts dominate; convert to a share of households before comparing. Why there: elevation, embankment condition, river discharge, settlement history, and land tenure interact, and neighbouring districts at similar elevation may differ because one polder was maintained and another was not. Place matters because residents' attachment, debt, and livelihood ties explain why households remain or return despite risk, which a hazard map alone cannot. Scale matters because the flood process is basin-wide while relief is allocated by district. So what: investment should follow exposure and vulnerability together, not counts alone. Each concept from this unit has done specific work in that reading, and each step states what further evidence would test it.",
+     "body": "Suppose a map shades districts of a delta province by the number of households affected in the last major flood, with the darkest shading near the coast. Spatial thinking starts by refusing the first impression. Where: affected households cluster coastally, but the shading uses raw counts, so populous districts can dominate whatever their rates; convert to a share of households before comparing. Why there: elevation, embankment condition, river discharge, settlement history, and land tenure interact, and neighbouring districts at similar elevation may differ because one polder was maintained and another was not. Place matters because residents' attachment, debt, and livelihood ties explain why households remain or return despite risk, which a hazard map alone cannot. Scale matters because the flood process is basin-wide while relief is allocated by district. So what: investment should follow exposure and vulnerability together, not counts alone. Each concept from this unit has done specific work in that reading, and each step states what further evidence would test it.",
      "sourceRefs": [
       "cresswell-2013",
       "slocum-2023"
@@ -64,7 +64,7 @@
     },
     {
      "heading": "Common errors",
-     "body": "Five errors recur. First, treating location as explanation: saying a district is poor because it is peripheral merely restates the map. Second, scale slippage: using national averages to describe a neighbourhood, or one village study to characterise a country. Third, assuming distance is only physical, ignoring cost, borders, language, and social permission to travel. Fourth, reading a choropleth of raw counts as if it showed intensity, when larger or more populous areas dominate by construction; rates need denominators, a theme the cartography units develop. A fifth, subtler error is placelessness: importing a model built for one city and applying it unchanged to another. The antidote in each case is explicitness — state the scale, the denominator, the mechanism proposed, and the local evidence that supports or limits it.",
+     "body": "Five errors recur. First, treating location as explanation: saying a district is poor because it is peripheral merely restates the map. Second, scale slippage: using national averages to describe a neighbourhood, or one village study to characterise a country. Third, assuming distance is only physical, ignoring cost, borders, language, and social permission to travel. Fourth, reading a choropleth of raw counts as if it showed intensity, when larger or more populous areas can dominate simply because they contain more land or people; rates need denominators, a theme the cartography units develop. A fifth, subtler error is placelessness: importing a model built for one city and applying it unchanged to another. The antidote in each case is explicitness — state the scale, the denominator, the mechanism proposed, and the local evidence that supports or limits it.",
      "sourceRefs": [
       "cresswell-2013",
       "slocum-2023"
@@ -140,18 +140,18 @@
    "maps": [
     {
      "id": "u1-delta-cities",
-     "title": "Countries containing the delta-city cases: Bangladesh, Myanmar, Vietnam (locator)",
+     "title": "Countries containing the delta-city examples: Bangladesh, Myanmar, Vietnam (locator)",
      "kind": "locator",
      "highlightRegions": [
       "Bangladesh",
       "Myanmar",
       "Vietnam"
      ],
-     "claim": "Similar delta settings host different institutions and flood outcomes, so setting alone does not explain results. Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted.",
+     "claim": "Bangladesh, Myanmar and Vietnam locate the Dhaka, Yangon and Ho Chi Minh City examples. The map shows countries. Flood outcomes require separate evidence.",
      "sourceRef": "natural-earth",
-     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Highlighted countries are named in the title, claim, and alt text.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: no city, corridor, territory, flow or measured values are plotted. The caption and alt text list the highlighted countries.",
      "license": "Public domain (Natural Earth) basemap; dashed overlay lines and Crimea fill override are course-drawn original schematic geometry carrying no third-party licence and no open licence, so reuse beyond this course requires the publisher's permission",
-     "attribution": "Made with Natural Earth. Boundaries and names shown do not imply official endorsement or acceptance.",
+     "attribution": "Made with Natural Earth (public domain). Schematic boundary overlays drawn for this course. Boundaries and names shown do not imply official endorsement or acceptance.",
      "projection": "Equal Earth (equal-area)",
      "normalization": "None — locator highlight only, no quantitative shading",
      "classBreaks": "No class breaks: highlighted countries form a single highlight class; other countries are unhighlighted basemap.",
@@ -161,23 +161,23 @@
       "natural-earth",
       "cresswell-2013"
      ],
-     "altText": "Countries containing the delta-city cases: Bangladesh, Myanmar, Vietnam (locator). Highlighted: Bangladesh, Myanmar, Vietnam. Similar delta settings host different institutions and flood outcomes, so setting alone does not explain results. Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted.",
+     "altText": "Countries containing the delta-city examples: Bangladesh, Myanmar, Vietnam (locator). Highlighted: Bangladesh, Myanmar, Vietnam. Bangladesh, Myanmar and Vietnam locate the Dhaka, Yangon and Ho Chi Minh City examples. The map shows countries. Flood outcomes require separate evidence.",
      "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
     },
     {
      "id": "u1-informal-transit",
-     "title": "Countries containing the informal-transit city cases (locator)",
+     "title": "Countries containing the informal-transit examples: Kenya, Philippines, Nigeria (locator)",
      "kind": "locator",
      "highlightRegions": [
       "Kenya",
       "Philippines",
       "Nigeria"
      ],
-     "claim": "Route patterns reflect land use, income, regulation, and history, not distance alone. Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted.",
+     "claim": "Kenya, Philippines and Nigeria locate the Nairobi, Manila and Lagos transit examples. The map shows countries. It does not trace routes.",
      "sourceRef": "natural-earth",
-     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Highlighted countries are named in the title, claim, and alt text.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: no city, corridor, territory, flow or measured values are plotted. The caption and alt text list the highlighted countries.",
      "license": "Public domain (Natural Earth) basemap; dashed overlay lines and Crimea fill override are course-drawn original schematic geometry carrying no third-party licence and no open licence, so reuse beyond this course requires the publisher's permission",
-     "attribution": "Made with Natural Earth. Boundaries and names shown do not imply official endorsement or acceptance.",
+     "attribution": "Made with Natural Earth (public domain). Schematic boundary overlays drawn for this course. Boundaries and names shown do not imply official endorsement or acceptance.",
      "projection": "Equal Earth (equal-area)",
      "normalization": "None — locator highlight only, no quantitative shading",
      "classBreaks": "No class breaks: highlighted countries form a single highlight class; other countries are unhighlighted basemap.",
@@ -187,7 +187,7 @@
       "natural-earth",
       "rubenstein-2023"
      ],
-     "altText": "Countries containing the informal-transit city cases (locator). Highlighted: Kenya, Philippines, Nigeria. Route patterns reflect land use, income, regulation, and history, not distance alone. Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted.",
+     "altText": "Countries containing the informal-transit examples: Kenya, Philippines, Nigeria (locator). Highlighted: Kenya, Philippines, Nigeria. Kenya, Philippines and Nigeria locate the Nairobi, Manila and Lagos transit examples. The map shows countries. It does not trace routes.",
      "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
     }
    ],
@@ -250,7 +250,7 @@
     },
     {
      "front": "Why compare Dhaka, Yangon, and Ho Chi Minh City?",
-     "back": "Similar delta settings with different institutions and outcomes show physical setting alone does not determine results.",
+     "back": "All three are delta cities, which makes comparison useful; how alike the settings are, and how far flood outcomes differ, must be shown with evidence for each city.",
      "sourceRefs": [
       "clifford-2016",
       "cresswell-2013"
@@ -258,7 +258,7 @@
     },
     {
      "front": "What error is reading raw counts as intensity?",
-     "back": "Larger or more populous areas dominate by construction; rates with explicit denominators are needed.",
+     "back": "Larger or more populous areas can dominate the shading simply because they contain more land or people; rates with explicit denominators are needed.",
      "sourceRefs": [
       "cresswell-2013",
       "slocum-2023"
@@ -275,7 +275,7 @@
    ],
    "quiz": [
     {
-     "question": "A study maps matatu routes in Nairobi, with route frequencies shown, but offers no explanation. Which question remains unanswered?",
+     "question": "A Nairobi map shows matatu routes, service frequencies and district and neighbourhood boundaries. Which question needs evidence beyond the map?",
      "options": [
       "Where the routes are located in the city",
       "Why the routes take this pattern here",
@@ -291,15 +291,15 @@
      ]
     },
     {
-     "question": "Two villages are equally far from Dhaka in kilometres, but one is cut off in the wet season. This shows:",
+     "question": "Two villages are equally far from Dhaka in a straight line. A flood forces drivers from one village to take a long detour. Which measure changes?",
      "options": [
-      "Scale choice affects map appearance more than access",
-      "Relative distance can differ from straight-line distance",
-      "Place meaning outweighs season and transport cost",
-      "Kilometres travelled best predict access in most seasons"
+      "The scale used to measure their separation",
+      "The distance travelled by road to Dhaka",
+      "The physical location of the city centre",
+      "The length of the straight line to Dhaka"
      ],
      "answerIndex": 1,
-     "explanation": "Time, season, and cost make relative distance diverge from straight-line distance.",
+     "explanation": "The detour increases route length even though the two endpoints and their straight-line distance stay fixed.",
      "claimRef": "what-geographers-ask-space-place-scale:space-arrangement-distance-and-connection",
      "sourceRefs": [
       "cresswell-2013",
@@ -323,12 +323,12 @@
      ]
     },
     {
-     "question": "National average income is used to describe one neighbourhood. The error is:",
+     "question": "An analyst assigns the national mean income to one neighbourhood without local evidence. Which error is apparent?",
      "options": [
-      "Scale slippage between levels of analysis",
-      "Comparing places with similar settings",
-      "Treating distance as time and cost",
-      "Treating a rate denominator as a population total"
+      "Transferring a result across scales",
+      "Confusing income with accumulated wealth",
+      "Using a median to represent a skewed distribution",
+      "Comparing incomes for different years"
      ],
      "answerIndex": 0,
      "explanation": "Findings at one scale cannot be assumed to hold at another without checking.",
@@ -339,15 +339,15 @@
      ]
     },
     {
-     "question": "Dense settlement along the Nile is best treated initially as:",
+     "question": "An analyst maps a dense band of settlement along a river. What does this observation establish before any causes are tested?",
      "options": [
-      "A pattern needing several tested explanations",
-      "Evidence that institutions outweigh soils and trade",
-      "A pattern explained mainly by river proximity",
-      "Evidence that settlement form follows water access"
+      "A pattern for further investigation",
+      "The influence of local land tenure",
+      "The size of the irrigation effect",
+      "The direction of migration flows"
      ],
      "answerIndex": 0,
-     "explanation": "Pattern description precedes process explanation; river proximity, soils, trade routes and institutions are rival mechanisms to test, not conclusions the pattern alone supplies.",
+     "explanation": "The pattern suggests questions about access, soils and history. A map of locations alone cannot isolate a cause.",
      "claimRef": "what-geographers-ask-space-place-scale:pattern-is-not-process-reading-distributions-carefully",
      "sourceRefs": [
       "clifford-2016",
@@ -355,12 +355,12 @@
      ]
     },
     {
-     "question": "A choropleth shades provinces by total cases with no denominator. The main problem is:",
+     "question": "Two provinces have different populations. Why is shading them by total cases a poor way to compare individual risk over the same year?",
      "options": [
-      "Equal-area projection distorts the provinces’ shapes",
-      "Place meanings are missing from the legend text",
-      "Counts confound population exposure with frequency",
-      "Locator maps cannot show provincial boundaries"
+      "The class breaks conceal the dates of infection",
+      "The polygons weight rural populations too lightly",
+      "Counts reflect population size as well as risk",
+      "The totals give smaller provinces more visual weight"
      ],
      "answerIndex": 2,
      "explanation": "Counts confound population exposure with frequency: populous provinces can dominate shading when rates are comparable, so a rate with a stated denominator is needed.",
@@ -466,7 +466,7 @@
     {
      "id": "natural-earth",
      "citation": "Natural Earth. Admin 0 – Countries, 110m (ne_110m_admin_0_countries; dataset version not recorded). naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
-     "locator": "110m Admin 0 Countries (the basemap polygons); dataset version not recorded.",
+     "locator": "Natural Earth 110m Admin 0 Countries. The course uses a simplified copy with no release version recorded. The course boundary specification gives the copy identifier, feature matching and overlay geometry in sections 2–5 and 10.",
      "vintage": "Dataset version not recorded (110m Admin 0 basemap)"
     }
    ],
@@ -598,11 +598,11 @@
    "order": 2,
    "accelerated": false,
    "title": "Geographic thought I: environmental determinism, possibilism, and their critics",
-   "entry": "Why do societies differ from place to place? Early modern geography often answered: because environments differ, and climate in particular shapes what people can do and even who they are. That claim, called environmental determinism, influenced school textbooks, colonial administration, and popular ideas about whole peoples. Its critics, grouped under possibilism and later cultural geography, replied that environments offer possibilities and constraints, while culture, technology, and history shape which possibilities are taken. This unit traces that argument honestly: what determinists actually claimed, why their evidence failed, how possibilists improved the account, and why the debate still matters whenever someone explains poverty, farming, or city growth by pointing only at latitude, rainfall, or terrain. Examples run from the Sahel and the Andes to Singapore's transformation within a generation.",
+   "entry": "Why do societies differ from place to place? Early modern geography often answered: because environments differ, and climate in particular shapes what people can do and even who they are. That claim, called environmental determinism, influenced school textbooks, colonial administration, and popular ideas about whole peoples. Its critics, grouped under possibilism and later cultural geography, replied that environments offer possibilities and constraints, while culture, technology, and history shape which possibilities are taken. This unit examines what determinists claimed, why their evidence failed and how possibilists responded. You will test explanations of poverty, farming and urban growth that rely entirely on latitude, rainfall or terrain. Examples run from the Andes and the Sahel to the Bengal delta. What evidence would distinguish a climatic constraint from a political choice?",
    "study": [
     {
      "heading": "Before determinism: environment in older geographic traditions",
-     "body": "Linking environment and society is ancient and global. Greek writers associated climate with temperament; older traditions in many regions linked livelihood and environment in their own terms, a history named here only in outline; Andean farmers encoded altitude, frost risk, and crop choice in vertical archipelagos of fields at different elevations. These traditions varied widely in method and purpose. Some were observational and practical, others speculative. Remembering this wider history matters for two reasons. First, determinism was not the only available way to think about environment and society, even in its heyday. Second, careful local environmental knowledge — Sahelian pastoralists reading pasture and rainfall variability, for example — is empirical expertise, not determinism, and should not be dismissed with it.",
+     "body": "Linking environment and society is ancient and global. Greek writers associated climate with temperament. Older traditions in many regions linked livelihood and environment in their own terms. Andean farmers, for example, spread crops and frost risk across vertical archipelagos of fields at different elevations. These traditions varied widely in method and purpose. Some were observational and practical, others speculative. Remembering this wider history matters for two reasons. First, determinism was not the only available way to think about environment and society, even in its heyday. Second, careful local environmental knowledge — Sahelian pastoralists reading pasture and rainfall variability, for example — is empirical expertise, not determinism, and should not be dismissed with it.",
      "sourceRefs": [
       "cresswell-2013",
       "murra-1972"
@@ -620,7 +620,7 @@
     },
     {
      "heading": "Why the determinist evidence failed",
-     "body": "Critics pressed three weaknesses. First, the evidence was selective: favourable cases were highlighted, awkward ones ignored, and climate zones were drawn after the outcomes they supposedly explained. Second, the mechanism was vague. Claims that heat enervates or cold invigorates were asserted from anecdote and racial stereotype rather than measured, and they could not explain change over time in the same climate — the rise and decline of irrigation societies in Mesopotamia or the Indus, or rapid economic transformation in tropical Singapore and subtropical Shenzhen within a generation (illustrative cases; pace and drivers in each need dated case sources before carrying a stronger claim). Third, determinism confused correlation with cause and ignored institutions, trade, technology, and power. Richard Peet's historical analysis argued that determinism flourished where it served imperial and racial ideologies, which helps explain its persistence despite weak evidence. A claim that cannot specify what observation would refute it is not yet a scientific explanation.",
+     "body": "Critics pressed three weaknesses. First, the evidence was selective: favourable cases were highlighted, awkward ones ignored, and climate zones were drawn after the outcomes they supposedly explained. Second, the mechanism was vague. Claims that heat enervates or cold invigorates were asserted from anecdote and racial stereotype rather than measured, and they could not explain change over time in the same climate. If a region's economy is transformed within a generation while its climate stays much the same, climate alone cannot be the explanation. Third, determinism confused correlation with cause and ignored institutions, trade, technology, and power. Richard Peet's historical analysis argued that determinism flourished where it served imperial and racial ideologies, which helps explain its persistence despite weak evidence. A claim that cannot specify what observation would refute it is not yet a scientific explanation.",
      "sourceRefs": [
       "peet-1985",
       "cresswell-2013"
@@ -628,7 +628,7 @@
     },
     {
      "heading": "Possibilism: environment as a set of possibilities",
-     "body": "French geographer Paul Vidal de la Blache and his school proposed possibilism: nature sets a range of possibilities, and human groups, through their techniques, institutions, and genre de vie — their way of life — select among them. The same Mediterranean climate supports different farming systems in Morocco, Spain, and California because water law, markets, labour, and history differ. The same Sahelian rainfall variability supports mobile pastoralism, flood-recession farming along the Niger, and irrigated schemes, with different risks and beneficiaries. Possibilism restored human agency and cultural difference to explanation. Its limits were also real: early possibilists sometimes described ways of life as harmonious adaptations and underplayed conflict, inequality, and the state's coercive role, for instance in colonial land and labour regimes in Kenya, whose specific forms and legacies need case sources. Agency exists, but it is unequally distributed.",
+     "body": "French geographer Paul Vidal de la Blache and his school proposed possibilism: nature sets a range of possibilities, and human groups, through their techniques, institutions, and genre de vie — their way of life — select among them. The same Mediterranean climate can support different farming systems in, say, Morocco, Spain, and California where water law, markets, labour, and history differ. The same Sahelian rainfall variability can support mobile pastoralism, flood-recession farming along the Niger, and irrigated schemes, with different risks and beneficiaries. Possibilism restored human agency and cultural difference to explanation. Its limits were also real: early possibilists sometimes described ways of life as harmonious adaptations and underplayed conflict, inequality, and the state's coercive role, for instance in colonial land and labour regimes. Agency exists, but it is unequally distributed.",
      "sourceRefs": [
       "cresswell-2013"
      ]
@@ -728,18 +728,18 @@
    "maps": [
     {
      "id": "u2-sahel-niger",
-     "title": "Illustrative Sahel locator countries: Mali, Niger, Burkina Faso (locator)",
+     "title": "Sahel example countries: Mali, Niger, Burkina Faso (locator)",
      "kind": "locator",
      "highlightRegions": [
       "Mali",
       "Niger",
       "Burkina Faso"
      ],
-     "claim": "Illustrative Sahel context only: no individual country case is taught for Mali, Niger, or Burkina Faso, and no rainfall, pastoralism, farming, or irrigation outcome in them is claimed. Locator only: highlighted countries locate the region; named places and processes are not plotted.",
+     "claim": "Mali, Niger and Burkina Faso locate the Sahel discussion. The map shows countries without classifying rainfall or livelihoods.",
      "sourceRef": "natural-earth",
-     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Highlighted countries are named in the title, claim, and alt text.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: no city, corridor, territory, flow or measured values are plotted. The caption and alt text list the highlighted countries.",
      "license": "Public domain (Natural Earth) basemap; dashed overlay lines and Crimea fill override are course-drawn original schematic geometry carrying no third-party licence and no open licence, so reuse beyond this course requires the publisher's permission",
-     "attribution": "Made with Natural Earth. Boundaries and names shown do not imply official endorsement or acceptance.",
+     "attribution": "Made with Natural Earth (public domain). Schematic boundary overlays drawn for this course. Boundaries and names shown do not imply official endorsement or acceptance.",
      "projection": "Equal Earth (equal-area)",
      "normalization": "None — locator highlight only, no quantitative shading",
      "classBreaks": "No class breaks: highlighted countries form a single highlight class; other countries are unhighlighted basemap.",
@@ -749,22 +749,22 @@
       "natural-earth",
       "cresswell-2013"
      ],
-     "altText": "Illustrative Sahel locator countries: Mali, Niger, Burkina Faso (locator). Highlighted: Mali, Niger, Burkina Faso. Illustrative Sahel context only: no individual country case is taught for Mali, Niger, or Burkina Faso, and no rainfall, pastoralism, farming, or irrigation outcome in them is claimed. Locator only: highlighted countries locate the region; named places and processes are not plotted.",
+     "altText": "Sahel example countries: Mali, Niger, Burkina Faso (locator). Highlighted: Mali, Niger, Burkina Faso. Mali, Niger and Burkina Faso locate the Sahel discussion. The map shows countries without classifying rainfall or livelihoods.",
      "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
     },
     {
      "id": "u2-bengal-delta",
-     "title": "Bengal delta case countries: Bangladesh and India (locator)",
+     "title": "Bengal delta countries: Bangladesh and India (locator)",
      "kind": "locator",
      "highlightRegions": [
       "Bangladesh",
       "India"
      ],
-     "claim": "Cyclone outcomes depend on elevation interacting with embankment condition, housing fragility, warning response and shelter access. Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted.",
+     "claim": "Bangladesh and India locate the Bengal delta example. The map shows country outlines. It does not delineate the delta or measure exposure.",
      "sourceRef": "natural-earth",
-     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Highlighted countries are named in the title, claim, and alt text.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: no city, corridor, territory, flow or measured values are plotted. The caption and alt text list the highlighted countries.",
      "license": "Public domain (Natural Earth) basemap; dashed overlay lines and Crimea fill override are course-drawn original schematic geometry carrying no third-party licence and no open licence, so reuse beyond this course requires the publisher's permission",
-     "attribution": "Made with Natural Earth. Boundaries and names shown do not imply official endorsement or acceptance.",
+     "attribution": "Made with Natural Earth (public domain). Schematic boundary overlays drawn for this course. Boundaries and names shown do not imply official endorsement or acceptance.",
      "projection": "Equal Earth (equal-area)",
      "normalization": "None — locator highlight only, no quantitative shading",
      "classBreaks": "No class breaks: highlighted countries form a single highlight class; other countries are unhighlighted basemap.",
@@ -774,7 +774,7 @@
       "natural-earth",
       "alam-2023"
      ],
-     "altText": "Bengal delta case countries: Bangladesh and India (locator). Highlighted: Bangladesh, India. Cyclone outcomes depend on elevation interacting with embankment condition, housing fragility, warning response and shelter access. Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted.",
+     "altText": "Bengal delta countries: Bangladesh and India (locator). Highlighted: Bangladesh, India. Bangladesh and India locate the Bengal delta example. The map shows country outlines. It does not delineate the delta or measure exposure.",
      "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
     }
    ],
@@ -801,7 +801,7 @@
     },
     {
      "front": "Give one refutation of climatic destiny.",
-     "back": "Rapid transformation within a generation in tropical Singapore or subtropical Shenzhen, with climate unchanged.",
+     "back": "An economy transformed within a generation while its climate stays much the same: a near-constant cannot by itself explain a change.",
      "sourceRefs": [
       "peet-1985",
       "cresswell-2013"
@@ -880,15 +880,15 @@
      ]
     },
     {
-     "question": "Rapid change in Singapore within a generation challenges determinism because:",
+     "question": "Suppose a tropical city's economy is transformed within a generation while its climate stays much the same. This challenges determinism because:",
      "options": [
-      "Its population ignored environmental constraints",
-      "Regional demand for its port services remained unchanged",
-      "Outcomes changed greatly while climate did not",
-      "Its climate changed at the same rapid pace"
+      "A tropical climate must have favoured rapid growth",
+      "The city's growth shows that climate has no effect",
+      "The outcome changed while the supposed cause did not",
+      "The city's people were unaffected by heat and rainfall"
      ],
      "answerIndex": 2,
-     "explanation": "Same climate, transformed outcome: climate alone cannot be destiny.",
+     "explanation": "A near-constant climate cannot by itself explain a large change in outcome. The case does not show that climate has no effect, or that it favoured growth.",
      "claimRef": "geographic-thought-i-determinism-possibilism:why-the-determinist-evidence-failed",
      "sourceRefs": [
       "peet-1985",
@@ -930,8 +930,8 @@
      "question": "Peet's critique emphasised that determinism persisted partly because it:",
      "options": [
       "Predicted economic change with great accuracy",
-      "Served imperial and racial ideologies of its time",
-      "Was supported by careful controlled experiments in the field",
+      "Served the imperial and racial ideologies of its time",
+      "Was supported by careful controlled field experiments",
       "Was required by possibilist theory in France"
      ],
      "answerIndex": 1,
@@ -959,12 +959,12 @@
      ]
     },
     {
-     "question": "Suppose herders read pasture and rainfall variability closely to time their movements. That practice is best described as:",
+     "question": "Herders time movements using repeated observations of pasture and rainfall. Which kind of reasoning does this illustrate?",
      "options": [
-      "A cultural landscape read without local knowledge",
-      "Empirical local environmental knowledge and expertise",
-      "Environmental determinism in its strong, classical form",
-      "Evidence that climate determines character traits"
+      "Reconstructing landscape history from field boundaries",
+      "Using local observations to guide decisions",
+      "Predicting choices from a fixed climate zone",
+      "Inferring cultural traits from rainfall averages"
      ],
      "answerIndex": 1,
      "explanation": "Skilled observation of variability, in this hypothetical, is empirical expertise, not a determinist theory about climate fixing character.",
@@ -974,9 +974,9 @@
      ]
     },
     {
-     "question": "A defensible account of Bengal delta cyclone outcomes would:",
+     "question": "How should an analyst connect cyclone hazard, exposure and protective measures in a study of Bengal delta losses?",
      "options": [
-      "Show hazard interacting with polders, shelters, and housing",
+      "Relate surge exposure to housing, polders and shelters",
       "Explain outcomes by elevation and distance from the coast",
       "Rank districts by exposure to storm surge and flooding",
       "Attribute deaths mainly to housing quality and warning access"
@@ -1048,7 +1048,7 @@
     {
      "id": "natural-earth",
      "citation": "Natural Earth. Admin 0 – Countries, 110m (ne_110m_admin_0_countries; dataset version not recorded). naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
-     "locator": "110m Admin 0 Countries (the basemap polygons); dataset version not recorded.",
+     "locator": "Natural Earth 110m Admin 0 Countries. The course uses a simplified copy with no release version recorded. The course boundary specification gives the copy identifier, feature matching and overlay geometry in sections 2–5 and 10.",
      "vintage": "Dataset version not recorded (110m Admin 0 basemap)"
     },
     {
@@ -1069,7 +1069,7 @@
       {
        "heading": "Older traditions",
        "bullets": [
-        "Gazetteers and Andean verticality in older traditions"
+        "Greek writers and Andean vertical farming"
        ]
       },
       {
@@ -1112,7 +1112,7 @@
       {
        "heading": "Environment and society before 1900",
        "bullets": [
-        "Greek, North African, and Andean traditions"
+        "Greek writers, Andean farmers, Sahelian herders"
        ]
       },
       {
@@ -1192,7 +1192,7 @@
    "order": 3,
    "accelerated": false,
    "title": "Geographic thought II: quantitative revolution, spatial science, and systems",
-   "entry": "In the 1950s and 1960s many geographers rebelled against purely descriptive regional studies. They wanted general laws of spatial organisation, tested with statistics and mathematics: why cities are spaced as they are, how shoppers choose centres, how innovations spread across a map. This quantitative revolution created spatial science, transformed methods training, and laid groundwork for geographic information systems. It also generated lasting criticism: models built on tidy assumptions fitted some landscapes poorly, treated people as identical particles, and sometimes mistook a good statistical fit for a good explanation. This unit explains what changed, the classic models and what they actually predict, how systems thinking entered geography, and how to use quantitative models today without either worshipping or dismissing them. Cases include market towns in West Africa and hospital-access modelling.",
+   "entry": "In the 1950s and 1960s many geographers rebelled against purely descriptive regional studies. They wanted general laws of spatial organisation, tested with statistics and mathematics: why cities are spaced as they are, how shoppers choose centres, how innovations spread across a map. This quantitative revolution created spatial science, transformed methods training, and laid groundwork for geographic information systems. It also generated lasting criticism: models built on tidy assumptions fitted some landscapes poorly, treated people as identical particles, and sometimes mistook a good statistical fit for a good explanation. This unit explains what changed, the classic models and what they actually predict, how systems thinking entered geography, and how to use quantitative models today without either worshipping or dismissing them. Examples include market towns in West Africa and hospital-access modelling.",
    "study": [
     {
      "heading": "The rebellion against description: Schaefer versus Hartshorne",
@@ -1205,7 +1205,7 @@
     },
     {
      "heading": "Classic spatial models: what they predict and assume",
-     "body": "Several models became canonical. Central place theory, from Walter Christaller's work on southern Germany, predicts a hierarchy of service centres with nested market areas under assumptions of uniform plain, evenly spread population, and consumers minimising travel. Gravity and spatial interaction models predict flows between places as increasing with size and decreasing with distance, and are still used, in adapted form, for migration and retail catchments. Diffusion models describe how innovations spread outward from origins, as in Torsten Hägerstrand's work. Von Thünen's agricultural land-use rings around a market town remain a teaching device for rent and transport cost. Each model is a deliberate simplification. Its value lies in making assumptions visible so deviations become informative: when market towns in northern Ghana or periodic markets in Kenya do not form neat hexagons, the reasons — roads, borders, ethnicity, seasonality, periodic rather than daily demand — are findings, not failures to be hidden.",
+     "body": "Several models became canonical. Central place theory, from Walter Christaller's work on southern Germany, predicts a hierarchy of service centres with nested market areas under assumptions of uniform plain, evenly spread population, and consumers minimising travel. Gravity and spatial interaction models predict flows between places as increasing with size and decreasing with distance, and are still used, in adapted form, for migration and retail catchments. Diffusion models describe how innovations spread outward from origins, as in Torsten Hägerstrand's work. Von Thünen's agricultural land-use rings around a market town remain a teaching device for rent and transport cost. Each model is a deliberate simplification. Its value lies in making assumptions visible so deviations become informative. Suppose market towns in northern Ghana or periodic markets in northern Nigeria do not form neat hexagons. Candidate reasons — roads, borders, seasonality, or periodic rather than daily demand — are then questions to test with local evidence, not failures to be hidden.",
      "sourceRefs": [
       "cresswell-2013",
       "longley-2015"
@@ -1223,7 +1223,7 @@
     },
     {
      "heading": "Systems thinking enters geography",
-     "body": "Alongside spatial science, geographers adopted systems language from ecology and engineering: inputs, outputs, feedback, equilibrium, and thresholds. A drainage basin, a city-region, or a farming system could be modelled as interacting components. In physical geography this supported process studies of slopes, channels, and coasts. In human geography it informed urban and regional modelling, including large land-use transport models. Systems thinking usefully discouraged single-cause stories and highlighted feedback — for example, road building inducing traffic and sprawl around Jakarta or Bangkok, which then justifies more road building. Its weakness was a tendency toward equilibrium imagery: systems portrayed as self-balancing can obscure conflict, abrupt political change, and the fact that someone sets the rules within which feedback operates. Feedback explains persistence; it does not by itself explain who benefits.",
+     "body": "Alongside spatial science, geographers adopted systems language from ecology and engineering: inputs, outputs, feedback, equilibrium, and thresholds. A drainage basin, a city-region, or a farming system could be modelled as interacting components. In physical geography this supported process studies of slopes, channels, and coasts. In human geography it informed urban and regional modelling, including large land-use transport models. Systems thinking usefully discouraged single-cause stories and highlighted feedback — for example, new roads can induce traffic and sprawl, which are then used to justify more roads. Its weakness was a tendency toward equilibrium imagery: systems portrayed as self-balancing can obscure conflict, abrupt political change, and the fact that someone sets the rules within which feedback operates. Feedback explains persistence; it does not by itself explain who benefits.",
      "sourceRefs": [
       "cresswell-2013",
       "clifford-2016"
@@ -1328,17 +1328,17 @@
    "maps": [
     {
      "id": "u3-west-africa-markets",
-     "title": "West Africa market case countries: Ghana and Nigeria (locator)",
+     "title": "West Africa market example countries: Ghana and Nigeria (locator)",
      "kind": "locator",
      "highlightRegions": [
       "Ghana",
       "Nigeria"
      ],
-     "claim": "Deviations from central place hexagons reveal roads, borders, seasonality, and periodic demand. Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted.",
+     "claim": "Ghana and Nigeria locate the market exercise. Use the text to consider what roads and borders might do to market areas.",
      "sourceRef": "natural-earth",
-     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Highlighted countries are named in the title, claim, and alt text.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: no city, corridor, territory, flow or measured values are plotted. The caption and alt text list the highlighted countries.",
      "license": "Public domain (Natural Earth) basemap; dashed overlay lines and Crimea fill override are course-drawn original schematic geometry carrying no third-party licence and no open licence, so reuse beyond this course requires the publisher's permission",
-     "attribution": "Made with Natural Earth. Boundaries and names shown do not imply official endorsement or acceptance.",
+     "attribution": "Made with Natural Earth (public domain). Schematic boundary overlays drawn for this course. Boundaries and names shown do not imply official endorsement or acceptance.",
      "projection": "Equal Earth (equal-area)",
      "normalization": "None — locator highlight only, no quantitative shading",
      "classBreaks": "No class breaks: highlighted countries form a single highlight class; other countries are unhighlighted basemap.",
@@ -1348,23 +1348,23 @@
       "natural-earth",
       "cresswell-2013"
      ],
-     "altText": "West Africa market case countries: Ghana and Nigeria (locator). Highlighted: Ghana, Nigeria. Deviations from central place hexagons reveal roads, borders, seasonality, and periodic demand. Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted.",
+     "altText": "West Africa market example countries: Ghana and Nigeria (locator). Highlighted: Ghana, Nigeria. Ghana and Nigeria locate the market exercise. Use the text to consider what roads and borders might do to market areas.",
      "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
     },
     {
      "id": "u3-access-malawi-tanzania-nepal",
-     "title": "Clinic-access case countries: Malawi, Tanzania, Nepal (locator)",
+     "title": "Clinic-access example countries: Malawi, Tanzania, Nepal (locator)",
      "kind": "locator",
      "highlightRegions": [
       "Malawi",
       "Tanzania",
       "Nepal"
      ],
-     "claim": "Shortest-path access depends on mode, season, and passability assumptions that need local checking. Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted.",
+     "claim": "Malawi, Tanzania and Nepal locate the access examples. Mode, season and passability enter the exercise in the text.",
      "sourceRef": "natural-earth",
-     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Highlighted countries are named in the title, claim, and alt text.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: no city, corridor, territory, flow or measured values are plotted. The caption and alt text list the highlighted countries.",
      "license": "Public domain (Natural Earth) basemap; dashed overlay lines and Crimea fill override are course-drawn original schematic geometry carrying no third-party licence and no open licence, so reuse beyond this course requires the publisher's permission",
-     "attribution": "Made with Natural Earth. Boundaries and names shown do not imply official endorsement or acceptance.",
+     "attribution": "Made with Natural Earth (public domain). Schematic boundary overlays drawn for this course. Boundaries and names shown do not imply official endorsement or acceptance.",
      "projection": "Equal Earth (equal-area)",
      "normalization": "None — locator highlight only, no quantitative shading",
      "classBreaks": "No class breaks: highlighted countries form a single highlight class; other countries are unhighlighted basemap.",
@@ -1374,7 +1374,7 @@
       "natural-earth",
       "longley-2015"
      ],
-     "altText": "Clinic-access case countries: Malawi, Tanzania, Nepal (locator). Highlighted: Malawi, Tanzania, Nepal. Shortest-path access depends on mode, season, and passability assumptions that need local checking. Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted.",
+     "altText": "Clinic-access example countries: Malawi, Tanzania, Nepal (locator). Highlighted: Malawi, Tanzania, Nepal. Malawi, Tanzania and Nepal locate the access examples. Mode, season and passability enter the exercise in the text.",
      "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
     }
    ],
@@ -1471,8 +1471,8 @@
     {
      "question": "Schaefer's 'exceptionalism' charge was that geography:",
      "options": [
-      "Relied wholly on computer-based spatial analysis",
-      "Ignored the study of regions and places",
+      "Relied too heavily on computer-based analysis",
+      "Gave too little attention to regions and places",
       "Used too much mathematics in its models",
       "Exempted itself from seeking general laws"
      ],
@@ -1485,15 +1485,15 @@
      ]
     },
     {
-     "question": "Central place hexagons fail to appear in northern Ghana mainly because:",
+     "question": "A central place model assumes travel costs are the same in every direction. Which comparison tests that assumption?",
      "options": [
-      "Market towns do not exist in West Africa",
-      "Roads, borders, and periodic demand violate assumptions",
-      "Consumers there minimise travel costs above all else",
-      "The theory was designed for European coastal regions"
+      "Travel times by the population of the destination",
+      "Fares for equal distances in different directions",
+      "Road lengths in miles and kilometres",
+      "Town rankings under two growth forecasts"
      ],
      "answerIndex": 1,
-     "explanation": "Deviations from assumptions are findings about real structuring factors.",
+     "explanation": "Compare trips of the same length in different directions, holding mode and time fixed. A barrier or road alignment can make travel costs directional.",
      "claimRef": "geographic-thought-ii-quantitative-revolution:classic-spatial-models-what-they-predict-and-assume",
      "sourceRefs": [
       "cresswell-2013",
@@ -1501,10 +1501,10 @@
      ]
     },
     {
-     "question": "A gravity model predicts migration flow will rise when:",
+     "question": "In a simple gravity model with other factors fixed, which change increases predicted migration?",
      "options": [
       "Destination size increases and distance falls",
-      "Information about destinations disappears from the model",
+      "Destination size falls and distance increases",
       "Borders become harder for migrants to cross",
       "Distance between origin and destination increases"
      ],
@@ -1517,12 +1517,12 @@
      ]
     },
     {
-     "question": "Systems thinking's characteristic weakness in geography was:",
+     "question": "What can an emphasis on self-regulating equilibrium obscure in a study of a regional system?",
      "options": [
-      "Treating every place as unique and incomparable",
-      "Refusing to consider any feedback effects in the system",
-      "Rejecting measurement of inputs and outputs",
-      "Equilibrium imagery obscuring conflict and rule-setting"
+      "The balance between inflows and outflows",
+      "The role of feedback in stabilising prices",
+      "The size of the system's material reserves",
+      "Disputes over who sets the system’s rules"
      ],
      "answerIndex": 3,
      "explanation": "Self-balancing imagery can hide power and abrupt political change.",
@@ -1537,8 +1537,8 @@
      "options": [
       "Ignored poverty, racism, war, and environmental damage",
       "Produced models that were too easy to test",
-      "Depended on regional description and place inventories alone",
-      "Refused to use statistics in any form"
+      "Depended on regional description and place inventories",
+      "Relied on statistics that it did not publish"
      ],
      "answerIndex": 0,
      "explanation": "Critics demanded geography address pressing social problems.",
@@ -1549,15 +1549,15 @@
      ]
     },
     {
-     "question": "A clinic-access model for rural Malawi must state assumptions about:",
+     "question": "For a given route to a clinic in rural Malawi, which inputs most directly determine journey time?",
      "options": [
-      "Travel mode, season, speed, and road passability",
-      "The colour scheme used in the final map",
-      "The history of quantitative revolution debates in geography",
-      "Central place hierarchies in southern Germany"
+      "Travel mode, speed, season and road conditions",
+      "Clinic staffing, opening hours, and drug stocks",
+      "District population, age structure, and growth",
+      "Household income, land tenure, and crop choice"
      ],
      "answerIndex": 0,
-     "explanation": "Accessibility results inherit mode and season assumptions that need checking.",
+     "explanation": "Travel time follows from how people travel, when, how fast, and whether the road is passable. Staffing, population, and income matter for service use, but they do not set the travel time.",
      "claimRef": "geographic-thought-ii-quantitative-revolution:spatial-science-and-the-computer",
      "sourceRefs": [
       "longley-2015"
@@ -1580,12 +1580,12 @@
      ]
     },
     {
-     "question": "Modern quantitative geography's mature position is best described as:",
+     "question": "Which approach tests whether a quantitative model transfers to a new region?",
      "options": [
-      "Rejecting all models as positivist impositions",
-      "Using models critically with locally checked assumptions",
-      "Returning to description without any generalisation",
-      "Accepting any model with a good statistical fit to past data"
+      "Rejecting models as positivist impositions",
+      "Checking its assumptions against local evidence",
+      "Returning to description without generalising",
+      "Accepting a model because it fits past data well"
      ],
      "answerIndex": 1,
      "explanation": "Tools are retained while assumptions, validation, and missing data are scrutinised.",
@@ -1658,7 +1658,7 @@
     {
      "id": "natural-earth",
      "citation": "Natural Earth. Admin 0 – Countries, 110m (ne_110m_admin_0_countries; dataset version not recorded). naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
-     "locator": "110m Admin 0 Countries (the basemap polygons); dataset version not recorded.",
+     "locator": "Natural Earth 110m Admin 0 Countries. The course uses a simplified copy with no release version recorded. The course boundary specification gives the copy identifier, feature matching and overlay geometry in sections 2–5 and 10.",
      "vintage": "Dataset version not recorded (110m Admin 0 basemap)"
     }
    ],
@@ -1737,7 +1737,7 @@
       {
        "heading": "Diffusion and Hägerstrand",
        "bullets": [
-        "Spread, barriers, information fields"
+        "Spread outward from origins"
        ]
       },
       {
@@ -1749,7 +1749,7 @@
       {
        "heading": "Systems and feedback",
        "bullets": [
-        "Jakarta and Bangkok road-sprawl feedback"
+        "Road-building and sprawl feedback"
        ]
       },
       {
@@ -1792,11 +1792,11 @@
    "order": 4,
    "accelerated": false,
    "title": "Geographic thought III: humanistic, Marxist, feminist, and postcolonial turns",
-   "entry": "From the 1970s, geographers challenged spatial science from several directions at once. Humanistic geographers asked how places are experienced and given meaning. Marxist geographers asked how capital, class, and the state produce uneven landscapes. Feminist geographers showed that supposedly neutral space is gendered, from unsafe streets to unpaid care work. Postcolonial geographers examined how empire shaped both landscapes and the discipline's own categories. These turns disagreed with each other, sometimes sharply, but together they changed what counts as a geographic question and whose experience counts as evidence. This unit introduces each turn through its central claims, key writers, and concrete cases — from garment workers in Dhaka and domestic workers in Gulf cities to Indigenous land struggles in Amazonia and Australia — and shows how their insights combine in contemporary research.",
+   "entry": "From the 1970s, geographers challenged spatial science from several directions at once. Humanistic geographers asked how places are experienced and given meaning. Marxist geographers asked how capital, class, and the state produce uneven landscapes. Feminist geographers showed that supposedly neutral space is gendered, from unsafe streets to unpaid care work. Postcolonial geographers examined how empire shaped both landscapes and the discipline's own categories. These turns disagreed with each other, sometimes sharply, but together they changed what counts as a geographic question and whose experience counts as evidence. This unit introduces each turn through its central claims, key writers, and worked examples, and shows how their insights combine in contemporary research. The examples include Dhaka's garment production networks, settlement upgrading in Nairobi, and platform delivery work.",
    "study": [
     {
      "heading": "Humanistic geography: experience, meaning, and place",
-     "body": "Humanistic geography, associated with Yi-Fu Tuan, Edward Relph, and Anne Buttimer, reacted against models in which people were particles. Drawing on phenomenology, it studied how places are lived: attachment to home, the feel of a neighbourhood, fear in particular streets, the meaning of sacred sites. Tuan's 1976 article 'Humanistic geography' set out a programme centred on human experience and meaning. Relph warned about placelessness, the erosion of distinctive places by standardised development — a concern recognisable in identical mall-and-highway landscapes from Kuala Lumpur to Nairobi. The turn's lasting gift is methodological seriousness about lived experience, now routine in interview and ethnographic work. Its critics, including Marxist and feminist geographers, argued that early humanistic work sometimes universalised one subject's experience — implicitly male, settled, and propertied — and underplayed the structures that make some people's place-attachment secure and others' precarious, as for tenants facing eviction in Lagos or Mumbai.",
+     "body": "Humanistic geography, associated with Yi-Fu Tuan, Edward Relph, and Anne Buttimer, reacted against models in which people were particles. Drawing on phenomenology, it studied how places are lived: attachment to home, the feel of a neighbourhood, fear in particular streets, the meaning of sacred sites. Tuan's 1976 article 'Humanistic geography' set out a programme centred on human experience and meaning. Relph warned about placelessness, the erosion of distinctive places by standardised development, such as near-identical malls and highways. The turn's lasting gift is methodological seriousness about lived experience, now routine in interview and ethnographic work. Its critics, including Marxist and feminist geographers, argued that early humanistic work sometimes universalised one subject's experience — implicitly male, settled, and propertied — and underplayed the structures that make some people's place-attachment secure and others' precarious, as for tenants at risk of eviction.",
      "sourceRefs": [
       "tuan-1976",
       "cresswell-2013"
@@ -1804,7 +1804,7 @@
     },
     {
      "heading": "Marxist geography: capital produces space",
-     "body": "Marxist geography argued that landscapes are produced by economic and political processes, not merely occupied by them. David Harvey's Social Justice and the City (1973) and later work on the spatial fix examined how capital invests in built environments, devalues them, and moves on, producing cycles of development and abandonment. Neil Smith's concept of uneven development and his analysis of gentrification as a rent-gap process — capital returning where potential ground rent far exceeds current rent — remain widely used and debated. Applied beyond the West, this lens illuminates garment production networks linking Dhaka factories to distant retailers, extractive frontiers in the Congo Basin and Amazonia, and state-led megaprojects. Its strength is connecting local landscapes to wider accumulation and class relations. Critics have pressed it to attend more to race, gender, colonial history, and ecology rather than treating class as the single master key — a debate that produced richer, hybrid work.",
+     "body": "Marxist geography argued that landscapes are produced by economic and political processes, not merely occupied by them. David Harvey's Social Justice and the City (1973) and later work on the spatial fix examined how capital invests in built environments, devalues them, and moves on, producing cycles of development and abandonment. Neil Smith's concept of uneven development and his analysis of gentrification as a rent-gap process — capital returning where potential ground rent far exceeds current rent — remain widely used and debated. Beyond the West, this lens can be applied to garment production networks linking Dhaka factories to distant retailers, to extractive frontiers, and to state-led megaprojects. Its strength is connecting local landscapes to wider accumulation and class relations. Critics have pressed it to attend more to race, gender, colonial history, and ecology rather than treating class as the single master key — a debate that produced richer, hybrid work.",
      "sourceRefs": [
       "harvey-1973",
       "cresswell-2013"
@@ -1812,7 +1812,7 @@
     },
     {
      "heading": "Feminist geography: space is gendered",
-     "body": "Feminist geographers demonstrated that space is not neutral: it is organised by gendered divisions of labour, mobility, safety, and care. Gillian Rose's Feminism and Geography (1993) criticised the discipline's masculine gaze and its supposedly detached observer. Doreen Massey showed how gender relations and spatial organisation shape each other, from industrial location to household labour. Concrete research followed: women's travel patterns chained around care and school runs in cities from Bogotá to Delhi; harassment constraining route choice; domestic workers in Gulf cities living in employers' homes with restricted mobility; women farmers in Malawi and Kenya farming land they may not formally own, with consequences for credit and tree planting. Feminist geography also changed method, insisting researchers state their position and attend to power in interviews. Its central lesson generalises: ask for whom a space works, at what times, and at whose unpaid expense.",
+     "body": "Feminist geographers demonstrated that space is not neutral: it is organised by gendered divisions of labour, mobility, safety, and care. Gillian Rose's Feminism and Geography (1993) criticised the discipline's masculine gaze and its supposedly detached observer. Doreen Massey showed how gender relations and spatial organisation shape each other, from industrial location to household labour. That shift opened concrete research questions. How do care and school runs chain women's trips together? How does harassment constrain route choice? How free to move are live-in domestic workers, whose home is also their workplace? Who holds title to the land that women farm, and what follows for credit and tree planting? Feminist geography also changed method, insisting researchers state their position and attend to power in interviews. Its central lesson generalises: ask for whom a space works, at what times, and at whose unpaid expense.",
      "sourceRefs": [
       "rose-1993",
       "massey-1994",
@@ -1829,7 +1829,7 @@
     },
     {
      "heading": "How the turns combine: one landscape, several questions",
-     "body": "Contemporary research rarely uses one turn alone. Consider informal settlement upgrading in Nairobi. A humanistic lens asks what home and neighbourhood mean to residents and what demolition destroys beyond shelter. A Marxist lens asks who owns the land, who captures rising values after upgrading, and whether tenants are displaced by the improvement meant for them. A feminist lens asks how water collection, safety, lighting, and care work are redistributed, and whose names go on tenure documents. A postcolonial lens asks how colonial planning produced the settlement's location and legal status in the first place. None of these questions cancels the others; together they prevent a technically competent upgrading plan from failing the people it names. The same combination applies to studying platform delivery work in Jakarta, irrigation reform in the Indus basin, or tourism development on the Swahili Coast.",
+     "body": "Contemporary research rarely uses one turn alone. Consider informal settlement upgrading in Nairobi. A humanistic lens asks what home and neighbourhood mean to residents and what demolition destroys beyond shelter. A Marxist lens asks who owns the land, who captures rising values after upgrading, and whether tenants are displaced by the improvement meant for them. A feminist lens asks how water collection, safety, lighting, and care work are redistributed, and whose names go on tenure documents. A postcolonial lens asks whether and how colonial planning shaped the settlement's location and legal status. None of these questions cancels the others; together they prevent a technically competent upgrading plan from failing the people it names. The same combination applies to studying platform delivery work in Jakarta, irrigation reform in the Indus basin, or tourism development on the Swahili Coast.",
      "sourceRefs": [
       "cresswell-2013",
       "clifford-2016"
@@ -1837,7 +1837,7 @@
     },
     {
      "heading": "Worked synthesis: four lenses on platform delivery work",
-     "body": "Food delivery riders in Jakarta, Bangkok, or São Paulo offer a compact test of the four turns. Humanistic geography recovers riders' own knowledge of the city: shortcuts, waiting places, dangerous junctions, and the pride or stigma attached to the work. Marxist geography follows the money: platform commissions, incentive structures that transfer demand risk to riders, and the property interests shaping where kitchens and customers cluster. Feminist geography asks how safety, harassment, toilet access, and care responsibilities determine who can ride, at what hours, and in which districts — questions invisible in a gender-neutral model of labour supply. Postcolonial geography traces how colonial port and plantation geographies, and later development planning, produced the road hierarchies and informal settlements through which riders now move. A study using only platform data would see trips and times; a study using these lenses sees a city. The methodological point is that each lens specifies different evidence — interviews, accounts, travel diaries, archives — so combining them is a research design decision, not a decorative gesture.",
+     "body": "Food delivery riders in Jakarta, Bangkok, or São Paulo offer a compact test of the four turns. Humanistic geography recovers riders' own knowledge of the city: shortcuts, waiting places, dangerous junctions, and the pride or stigma attached to the work. Marxist geography follows the money: platform commissions, incentive structures that transfer demand risk to riders, and the property interests shaping where kitchens and customers cluster. Feminist geography asks how safety, harassment, toilet access, and care responsibilities determine who can ride, at what hours, and in which districts — questions invisible in a gender-neutral model of labour supply. Postcolonial geography asks how far colonial port and plantation geographies, and later development planning, shaped the road hierarchies and settlements through which riders now move. A study using only platform data would see trips and times; a study using these lenses sees a city. The methodological point is that each lens specifies different evidence — interviews, accounts, travel diaries, archives — so combining them is a research design decision, not a decorative gesture.",
      "sourceRefs": [
       "cresswell-2013",
       "clifford-2016"
@@ -1923,16 +1923,16 @@
    "maps": [
     {
      "id": "u4-nairobi-upgrading",
-     "title": "Kenya locator for the Nairobi upgrading case",
+     "title": "Kenya locator for the Nairobi upgrading example",
      "kind": "locator",
      "highlightRegions": [
       "Kenya"
      ],
-     "claim": "One landscape, several lenses: meaning, land value, gendered care, colonial planning history. Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted.",
+     "claim": "Kenya locates the Nairobi upgrading example. The map shows the country without outlining a settlement.",
      "sourceRef": "natural-earth",
-     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Highlighted countries are named in the title, claim, and alt text.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: no city, corridor, territory, flow or measured values are plotted. The caption and alt text list the highlighted countries.",
      "license": "Public domain (Natural Earth) basemap; dashed overlay lines and Crimea fill override are course-drawn original schematic geometry carrying no third-party licence and no open licence, so reuse beyond this course requires the publisher's permission",
-     "attribution": "Made with Natural Earth. Boundaries and names shown do not imply official endorsement or acceptance.",
+     "attribution": "Made with Natural Earth (public domain). Schematic boundary overlays drawn for this course. Boundaries and names shown do not imply official endorsement or acceptance.",
      "projection": "Equal Earth (equal-area)",
      "normalization": "None — locator highlight only, no quantitative shading",
      "classBreaks": "No class breaks: highlighted countries form a single highlight class; other countries are unhighlighted basemap.",
@@ -1942,21 +1942,21 @@
       "natural-earth",
       "cresswell-2013"
      ],
-     "altText": "Kenya locator for the Nairobi upgrading case. Highlighted: Kenya. One landscape, several lenses: meaning, land value, gendered care, colonial planning history. Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted.",
+     "altText": "Kenya locator for the Nairobi upgrading example. Highlighted: Kenya. Kenya locates the Nairobi upgrading example. The map shows the country without outlining a settlement.",
      "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
     },
     {
      "id": "u4-dhaka-garments",
-     "title": "Bangladesh locator for the Dhaka garment case",
+     "title": "Bangladesh locator for the Dhaka garment example",
      "kind": "locator",
      "highlightRegions": [
       "Bangladesh"
      ],
-     "claim": "Local factory landscapes connect to global production networks and class relations. Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted.",
+     "claim": "Bangladesh locates the Dhaka example. Consider how a garment factory might connect to distant retailers. The locator shows the country alone.",
      "sourceRef": "natural-earth",
-     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Highlighted countries are named in the title, claim, and alt text.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: no city, corridor, territory, flow or measured values are plotted. The caption and alt text list the highlighted countries.",
      "license": "Public domain (Natural Earth) basemap; dashed overlay lines and Crimea fill override are course-drawn original schematic geometry carrying no third-party licence and no open licence, so reuse beyond this course requires the publisher's permission",
-     "attribution": "Made with Natural Earth. Boundaries and names shown do not imply official endorsement or acceptance.",
+     "attribution": "Made with Natural Earth (public domain). Schematic boundary overlays drawn for this course. Boundaries and names shown do not imply official endorsement or acceptance.",
      "projection": "Equal Earth (equal-area)",
      "normalization": "None — locator highlight only, no quantitative shading",
      "classBreaks": "No class breaks: highlighted countries form a single highlight class; other countries are unhighlighted basemap.",
@@ -1966,7 +1966,7 @@
       "natural-earth",
       "harvey-1973"
      ],
-     "altText": "Bangladesh locator for the Dhaka garment case. Highlighted: Bangladesh. Local factory landscapes connect to global production networks and class relations. Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted.",
+     "altText": "Bangladesh locator for the Dhaka garment example. Highlighted: Bangladesh. Bangladesh locates the Dhaka example. Consider how a garment factory might connect to distant retailers. The locator shows the country alone.",
      "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
     }
    ],
@@ -2021,8 +2021,8 @@
      ]
     },
     {
-     "front": "Give a feminist-geography finding about travel.",
-     "back": "Women's trips often chain care, school, and shopping, differing from single-purpose commute models.",
+     "front": "What does feminist geography ask about travel?",
+     "back": "Who makes which trips, when, and for whom: for example, whether care, school, and shopping trips are chained in ways that commute models miss.",
      "sourceRefs": [
       "rose-1993",
       "massey-1994",
@@ -2060,8 +2060,8 @@
      "options": [
       "Used maps instead of written description",
       "Treated people as identical particles without meaning",
-      "Ignored the physical environment and material livelihoods",
-      "Refused to study cities and urban regions"
+      "Ignored the physical environment of settlements",
+      "Gave too little attention to cities and regions"
      ],
      "answerIndex": 1,
      "explanation": "Experience and meaning were missing from particle-like models.",
@@ -2074,7 +2074,7 @@
     {
      "question": "Harvey's spatial fix refers to capital:",
      "options": [
-      "Settling permanently in one location only",
+      "Settling permanently in one location",
       "Fixing prices through state regulation",
       "Resolving crises by investing in new places",
       "Repairing buildings in declining districts after closure"
@@ -2091,7 +2091,7 @@
      "question": "Feminist geography showed that supposedly neutral space is organised by:",
      "options": [
       "Diffusion of innovations from urban origins",
-      "Climate zones and latitude bands alone",
+      "Climate zones and latitude bands",
       "Central place hierarchies and market areas",
       "Gendered labour, mobility, safety, and care"
      ],
@@ -2106,10 +2106,10 @@
     {
      "question": "Postcolonial geography treats colonial provenance of a dataset as:",
      "options": [
-      "Proof the data should be discarded without examination",
+      "A reason to discard the data unexamined",
       "Part of the evidence requiring examination",
       "A matter for historians rather than data users",
-      "Irrelevant decoration around the evidence and its categories"
+      "Background detail separate from the evidence"
      ],
      "answerIndex": 1,
      "explanation": "Categories and maps carry histories that shape what they show.",
@@ -2138,10 +2138,10 @@
     {
      "question": "Treating the turns as a parade where each replaces the last is an error because:",
      "options": [
-      "Each of them produced research in isolation from the others",
-      "None of them influenced later geography",
+      "Each later turn rejected the earlier ones outright",
+      "Quantitative geography had already absorbed them",
       "They coexist, combine, and continue to argue",
-      "They all ended before quantitative methods began"
+      "Their founders worked in separate disciplines"
      ],
      "answerIndex": 2,
      "explanation": "The turns are live, overlapping programmes, not superseded stages.",
@@ -2154,9 +2154,9 @@
     {
      "question": "Lived experience in critical geography is best treated as:",
      "options": [
-      "Irrelevant beside statistical model output",
-      "Correct by standpoint alone, without further checking",
-      "Evidence that is partial, strengthened by triangulation",
+      "Secondary to the output of statistical models",
+      "Correct because of the speaker's standpoint",
+      "Partial evidence to check against other sources",
       "Useful mainly for describing sacred or symbolic sites"
      ],
      "answerIndex": 2,
@@ -2168,15 +2168,15 @@
      ]
     },
     {
-     "question": "Domestic workers in Gulf cities living in employers' homes illustrate:",
+     "question": "Women employed as live-in domestic workers need permission to leave the house, while male employees do not. Which issue would a feminist geographer examine first?",
      "options": [
-      "Gendered and racialised restriction of mobility",
-      "Central place hierarchy in urban service provision",
-      "Diffusion of innovation across a region",
+      "Gender differences in freedom of movement",
+      "Central place hierarchy in service provision",
+      "Diffusion of a practice across a region",
       "Placelessness from standardised development"
      ],
      "answerIndex": 0,
-     "explanation": "Live-in arrangements structure mobility, safety, and labour by gender and status.",
+     "explanation": "The rule ties mobility to a gendered, unequal work relation. The evidence to collect is who sets the rule, who can refuse it, and with what consequences.",
      "claimRef": "geographic-thought-iii-humanistic-marxist-feminist-postcolonial:feminist-geography-space-is-gendered",
      "sourceRefs": [
       "rose-1993",
@@ -2248,7 +2248,7 @@
     {
      "id": "natural-earth",
      "citation": "Natural Earth. Admin 0 – Countries, 110m (ne_110m_admin_0_countries; dataset version not recorded). naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
-     "locator": "110m Admin 0 Countries (the basemap polygons); dataset version not recorded.",
+     "locator": "Natural Earth 110m Admin 0 Countries. The course uses a simplified copy with no release version recorded. The course boundary specification gives the copy identifier, feature matching and overlay geometry in sections 2–5 and 10.",
      "vintage": "Dataset version not recorded (110m Admin 0 basemap)"
     }
    ],
@@ -2265,7 +2265,8 @@
       {
        "heading": "Marxist",
        "bullets": [
-        "Capital produces space; spatial fix"
+        "Capital produces space; spatial fix",
+        "Use the Bangladesh locator to place the Dhaka garment example."
        ],
        "mapRef": "u4-dhaka-garments"
       },
@@ -2314,14 +2315,15 @@
       {
        "heading": "Harvey and Smith",
        "bullets": [
-        "Spatial fix, uneven development, rent gap"
+        "Spatial fix, uneven development, rent gap",
+        "Use the Bangladesh locator to place the Dhaka garment example."
        ],
        "mapRef": "u4-dhaka-garments"
       },
       {
        "heading": "Garment and extractive frontiers",
        "bullets": [
-        "Dhaka, Congo Basin, Amazonia"
+        "Garment networks, extractive frontiers, megaprojects"
        ]
       },
       {
@@ -2333,7 +2335,7 @@
       {
        "heading": "Care, mobility, and tenure",
        "bullets": [
-        "Bogotá, Delhi, Gulf cities, Malawi"
+        "Care trips, harassment, live-in work, land title"
        ]
       },
       {
@@ -2382,7 +2384,7 @@
    "order": 5,
    "accelerated": true,
    "title": "Concepts that do work: region, landscape, territory, network, mobility",
-   "entry": "Geographers use a small set of concepts again and again because each one does analytical work: it tells you what to look for and what kind of explanation to build. A region groups places by some stated criterion. A landscape is what can be seen and read in a stretch of country or city. Territory is space over which an actor claims authority and attempts control. A network is nodes joined by links along which things flow. Mobility is movement — of people, goods, ideas, and organisms — and the unequal freedom to move. This unit defines each concept precisely, shows where they overlap and where they pull apart. It then applies them to a worked corridor case from Mombasa through Nairobi to Kampala, with the Mekong basin countries and landlocked Mali, Burkina Faso and Nepal highlighted on the unit's locators (the basin itself is not plotted). Used loosely these words decorate prose; used precisely they structure research.",
+   "entry": "Geographers use a small set of concepts again and again because each one does analytical work: it tells you what to look for and what kind of explanation to build. A region groups places by some stated criterion. A landscape is what can be seen and read in a stretch of country or city. Territory is space over which an actor claims authority and attempts control. A network is nodes joined by links along which things flow. Mobility is movement — of people, goods, ideas, and organisms — and the unequal freedom to move. This unit defines each concept precisely, shows where they overlap and where they pull apart. It then applies them to a worked corridor from Mombasa through Nairobi to Kampala. A second example considers landlocked Mali, Burkina Faso, and Nepal. Used loosely these words decorate prose; used precisely they structure research.",
    "study": [
     {
      "heading": "Region: grouping places by a stated criterion",
@@ -2394,7 +2396,7 @@
     },
     {
      "heading": "Landscape: reading what is visible, and what made it",
-     "body": "Landscape is the visible surface of a place — fields, settlements, roads, vegetation, skyline — read as evidence of the processes that made it. Sauer's cultural landscape tradition taught close reading of field patterns and settlement forms. Later work added that landscapes are also represented and valued: the same terraced hillside in Yunnan or the Philippine Cordillera is simultaneously a farming system, a heritage attraction, a watershed, and a homeland, and those readings can conflict in policy. Landscape analysis therefore proceeds in two moves: describe form precisely, then infer process and meaning with dated evidence — old maps, photographs, land records, oral history. A landscape is not a synonym for scenery or for environment. It is an argument waiting to be checked: these features, in this arrangement, because of these decisions and constraints, benefiting these people.",
+     "body": "Landscape is the visible surface of a place — fields, settlements, roads, vegetation, skyline — read as evidence of the processes that made it. Sauer's cultural landscape tradition taught close reading of field patterns and settlement forms. Later work added that landscapes are also represented and valued: the same terraced hillside in Yunnan or the Philippine Cordillera can be simultaneously a farming system, a heritage attraction, a watershed, and a homeland, and those readings can conflict in policy. Landscape analysis therefore proceeds in two moves: describe form precisely, then infer process and meaning with dated evidence — old maps, photographs, land records, oral history. A landscape is not a synonym for scenery or for environment. It is an argument waiting to be checked: these features, in this arrangement, because of these decisions and constraints, benefiting these people.",
      "sourceRefs": [
       "sauer-1925",
       "cresswell-2013"
@@ -2402,7 +2404,7 @@
     },
     {
      "heading": "Territory: claimed, bounded, controlled space",
-     "body": "Territory is space over which an actor claims authority and attempts control: states most obviously, but also municipalities, customary authorities, firms with concessions, and armed groups. Robert Sack defined territoriality as the attempt to affect behaviour by delimiting and controlling an area. Territory differs from region because it involves power and enforcement — borders patrolled, licences required, trespass punished — and from place because it need not be loved or even inhabited. Examples range from national parks excluding pastoralists in East Africa, to special economic zones with distinct labour and tax rules in Vietnam or Ethiopia, to Indigenous territories in Amazonia whose legal recognition is contested. Analysing territory means asking who claims, by what legitimacy, with what enforcement, against whose counter-claim, and with what effects on movement and livelihood. Lines on maps are claims; control on the ground is a separate, empirical question.",
+     "body": "Territory is space over which an actor claims authority and attempts control: states most obviously, but also municipalities, customary authorities, firms with concessions, and armed groups. Robert Sack defined territoriality as the attempt to affect behaviour by delimiting and controlling an area. Territory differs from region because it involves power and enforcement — borders patrolled, licences required, trespass punished — and from place because it need not be loved or even inhabited. Examples range from national parks that exclude pastoralists, to special economic zones with distinct labour or tax rules, to Indigenous territories whose legal recognition is contested. Analysing territory means asking who claims, by what legitimacy, with what enforcement, against whose counter-claim, and with what effects on movement and livelihood. Lines on maps are claims; control on the ground is a separate, empirical question.",
      "sourceRefs": [
       "sack-1986",
       "cresswell-2013"
@@ -2427,7 +2429,7 @@
     },
     {
      "heading": "Worked synthesis: one corridor, five concepts",
-     "body": "Take the corridor from Mombasa port through Nairobi to Kampala and onward to eastern Congo. As region, it can be drawn formally by the states it crosses, functionally by the port's hinterland, or vernacularly as part of an imagined East African Community space — three different maps with three different memberships. As landscape, it is a visible sequence of port cranes, container depots, highway towns, fuel stations, and roadside markets whose forms record successive investment decisions. As territory, it is segmented by customs posts, weighbridges, police checkpoints, and county and national jurisdictions where rules change and payments are extracted. As network, it has hubs, bottlenecks, and competing alternatives through Dar es Salaam, with capacity and delay determining real access. As mobility, it carries containers along the corridor while nearby residents may lack affordable transport along the same road; border and transit delays are dated, sourced quantities, not standing facts to assert without a current source. No single concept captures the corridor; together they prevent the commonest analytical failures.",
+     "body": "Take the corridor from Mombasa port through Nairobi to Kampala and onward to eastern Congo. As region, it can be drawn formally by the states it crosses, functionally by the port's hinterland, or vernacularly as part of an imagined East African Community space — three different maps with three different memberships. As landscape, it is a visible sequence of port cranes, container depots, highway towns, fuel stations, and roadside markets whose forms record successive investment decisions. As territory, it is segmented by customs posts, weighbridges, police checkpoints, and county and national jurisdictions where rules change and payments are extracted. As network, it has hubs, bottlenecks, and competing alternatives through Dar es Salaam, with capacity and delay determining real access. As mobility, it carries containers while nearby residents may lack affordable transport along the same road. Border and transit delays change over time, so any delay figure needs its date and source. No single concept captures the corridor; together they prevent the commonest analytical failures.",
      "sourceRefs": [
       "amin-2004",
       "rodrigue-2024",
@@ -2511,22 +2513,19 @@
    ],
    "maps": [
     {
-     "id": "u5-mekong-region",
-     "title": "Mekong basin countries (locator; basin and corridors not plotted)",
+     "id": "u5-northern-corridor",
+     "title": "Northern Corridor example countries: Kenya, Uganda, Dem. Rep. Congo (locator; route not plotted)",
      "kind": "locator",
      "highlightRegions": [
-      "China",
-      "Myanmar",
-      "Thailand",
-      "Laos",
-      "Vietnam",
-      "Cambodia"
+      "Kenya",
+      "Uganda",
+      "Dem. Rep. Congo"
      ],
-     "claim": "The Mekong basin countries are located here; the basin itself, its corridors and any trade flows are not plotted, and the unit's worked case is the Mombasa–Nairobi–Kampala corridor. Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted.",
+     "claim": "Kenya, Uganda and Dem. Rep. Congo locate the Mombasa, Kampala and eastern Congo examples along the Northern Corridor. No route or traffic volume is drawn.",
      "sourceRef": "natural-earth",
-     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Highlighted countries are named in the title, claim, and alt text.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: no city, corridor, territory, flow or measured values are plotted. The caption and alt text list the highlighted countries.",
      "license": "Public domain (Natural Earth) basemap; dashed overlay lines and Crimea fill override are course-drawn original schematic geometry carrying no third-party licence and no open licence, so reuse beyond this course requires the publisher's permission",
-     "attribution": "Made with Natural Earth. Boundaries and names shown do not imply official endorsement or acceptance.",
+     "attribution": "Made with Natural Earth (public domain). Schematic boundary overlays drawn for this course. Boundaries and names shown do not imply official endorsement or acceptance.",
      "projection": "Equal Earth (equal-area)",
      "normalization": "None — locator highlight only, no quantitative shading",
      "classBreaks": "No class breaks: highlighted countries form a single highlight class; other countries are unhighlighted basemap.",
@@ -2534,25 +2533,25 @@
      "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth",
-      "amin-2004"
+      "ncttca-northern-corridor"
      ],
-     "altText": "Mekong basin countries (locator; basin and corridors not plotted). Highlighted: China, Myanmar, Thailand, Laos, Vietnam, Cambodia. The Mekong basin countries are located here; the basin itself, its corridors and any trade flows are not plotted, and the unit's worked case is the Mombasa–Nairobi–Kampala corridor. Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted.",
+     "altText": "Northern Corridor example countries: Kenya, Uganda, Dem. Rep. Congo (locator; route not plotted). Highlighted: Kenya, Uganda, Dem. Rep. Congo. Kenya, Uganda and Dem. Rep. Congo locate the Mombasa, Kampala and eastern Congo examples along the Northern Corridor. No route or traffic volume is drawn.",
      "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
     },
     {
      "id": "u5-landlocked-corridors",
-     "title": "Landlocked case countries: Mali, Burkina Faso, Nepal (locator; corridors not plotted)",
+     "title": "Landlocked example countries: Mali, Burkina Faso, Nepal (locator; corridors not plotted)",
      "kind": "locator",
      "highlightRegions": [
       "Mali",
       "Burkina Faso",
       "Nepal"
      ],
-     "claim": "Access depends on network position and corridors through neighbours, not location alone. Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted.",
+     "claim": "Mali, Burkina Faso and Nepal are the landlocked examples. The text discusses routes to ports. The map locates the countries.",
      "sourceRef": "natural-earth",
-     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Highlighted countries are named in the title, claim, and alt text.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: no city, corridor, territory, flow or measured values are plotted. The caption and alt text list the highlighted countries.",
      "license": "Public domain (Natural Earth) basemap; dashed overlay lines and Crimea fill override are course-drawn original schematic geometry carrying no third-party licence and no open licence, so reuse beyond this course requires the publisher's permission",
-     "attribution": "Made with Natural Earth. Boundaries and names shown do not imply official endorsement or acceptance.",
+     "attribution": "Made with Natural Earth (public domain). Schematic boundary overlays drawn for this course. Boundaries and names shown do not imply official endorsement or acceptance.",
      "projection": "Equal Earth (equal-area)",
      "normalization": "None — locator highlight only, no quantitative shading",
      "classBreaks": "No class breaks: highlighted countries form a single highlight class; other countries are unhighlighted basemap.",
@@ -2562,7 +2561,7 @@
       "natural-earth",
       "rodrigue-2024"
      ],
-     "altText": "Landlocked case countries: Mali, Burkina Faso, Nepal (locator; corridors not plotted). Highlighted: Mali, Burkina Faso, Nepal. Access depends on network position and corridors through neighbours, not location alone. Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted.",
+     "altText": "Landlocked example countries: Mali, Burkina Faso, Nepal (locator; corridors not plotted). Highlighted: Mali, Burkina Faso, Nepal. Mali, Burkina Faso and Nepal are the landlocked examples. The text discusses routes to ports. The map locates the countries.",
      "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
     }
    ],
@@ -2685,7 +2684,7 @@
     {
      "question": "Reading terraced hillsides as farming system, heritage, and homeland shows landscape as:",
      "options": [
-      "Scenery valued only for its beauty",
+      "Scenery valued mainly for its beauty",
       "A formal region with measurable attributes and boundaries",
       "A synonym for the natural environment",
       "Visible form carrying process and contested meaning"
@@ -2715,27 +2714,27 @@
      ]
     },
     {
-     "question": "Mali's access to world trade depends most directly on:",
+     "question": "For a shipment by sea from landlocked Mali, which connection is essential?",
      "options": [
-      "Its position as a network node via neighbours' corridors",
-      "Hexagonal market areas around its towns and border posts",
-      "The meaning residents attach to home places",
-      "The size of its formal climate regions"
+      "Corridors through its neighbours' ports and borders",
+      "Straight-line distance from its capital to the sea",
+      "The length of land border it shares with neighbours",
+      "The size of its population and domestic market"
      ],
      "answerIndex": 0,
-     "explanation": "Corridor and border conditions govern landlocked access.",
+     "explanation": "Goods must cross a neighbour's territory to reach a port, so corridor quality and border procedures govern access more directly than distance, border length, or market size.",
      "claimRef": "concepts-region-landscape-territory-network-mobility:network-nodes-links-and-what-flows",
      "sourceRefs": [
       "rodrigue-2024"
      ]
     },
     {
-     "question": "Counting all movement as freedom commits which error?",
+     "question": "A report counts every border crossing as evidence of free choice, including journeys by people who were deported. Which error is this?",
      "options": [
-      "Region used as explanation for every outcome observed",
-      "Landscape treated as scenery only",
-      "Mobility equated with liberty despite coercion",
-      "Territory read from map colour alone"
+      "Region used as an explanation of outcomes",
+      "Landscape treated as scenery to admire",
+      "Mobility read as freedom despite coercion",
+      "Territory read straight from map colour"
      ],
      "answerIndex": 2,
      "explanation": "Who is moved, who waits, and who profits must be asked.",
@@ -2746,12 +2745,12 @@
      ]
     },
     {
-     "question": "Assuming a coloured state polygon means uniform control is:",
+     "question": "A report treats a state's uniform map colour as proof of effective control throughout its territory. What has the report confused?",
      "options": [
-      "Network analysis with specified flows",
-      "Functional regionalisation using flow data alone",
-      "Territory read from map colour without checking control",
-      "Landscape reading with dated evidence"
+      "A transport link with an observed flow",
+      "An informal region with a legal district",
+      "Mapped territory with effective control",
+      "A boundary survey with a census count"
      ],
      "answerIndex": 2,
      "explanation": "Claims on maps and control on the ground are separate questions.",
@@ -2846,7 +2845,7 @@
     {
      "id": "natural-earth",
      "citation": "Natural Earth. Admin 0 – Countries, 110m (ne_110m_admin_0_countries; dataset version not recorded). naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
-     "locator": "110m Admin 0 Countries (the basemap polygons); dataset version not recorded.",
+     "locator": "Natural Earth 110m Admin 0 Countries. The course uses a simplified copy with no release version recorded. The course boundary specification gives the copy identifier, feature matching and overlay geometry in sections 2–5 and 10.",
      "vintage": "Dataset version not recorded (110m Admin 0 basemap)"
     }
    ],
@@ -2859,7 +2858,7 @@
        "bullets": [
         "Formal, functional, vernacular; state the criterion"
        ],
-       "mapRef": "u5-mekong-region"
+       "mapRef": "u5-northern-corridor"
       },
       {
        "heading": "Landscape",
@@ -2906,9 +2905,9 @@
       {
        "heading": "Three kinds of region",
        "bullets": [
-        "Mekong basin three ways"
+        "One corridor drawn three ways"
        ],
-       "mapRef": "u5-mekong-region"
+       "mapRef": "u5-northern-corridor"
       },
       {
        "heading": "Amin and relational regions",
@@ -2950,7 +2949,7 @@
       {
        "heading": "Combining concepts on one place",
        "bullets": [
-        "Mombasa through three lenses"
+        "One corridor through five concepts"
        ]
       },
       {
@@ -2980,11 +2979,11 @@
    "order": 6,
    "accelerated": true,
    "title": "Representation and power: maps, categories, and who counts as data",
-   "entry": "Every map, category, and dataset represents the world in one way rather than another, and those choices have consequences. A boundary drawn or omitted, a settlement counted or ignored, a language named or merged into another — each decision shapes what governments fund, what researchers can see, and whose claims are recognised. This unit examines representation as a geographic act with power attached. You will study how maps persuade, how official categories create the populations they claim only to describe, how some people and places become data while others remain uncounted, and how communities have answered with counter-mapping and their own data practices. Cases range from Indigenous mapping in Amazonia and Canada to informal settlement enumeration in Kenya and India, and disputed boundaries handled under a consistent, attributed policy.",
+   "entry": "Every map, category, and dataset represents the world in one way rather than another, and those choices have consequences. A mapmaker can omit a boundary, leave out a settlement or merge two language categories. Such decisions shape research, funding and recognition. This unit examines representation as a geographic act with power attached. You will examine how maps persuade and how official categories shape population counts. You will also consider whose knowledge is missing and how communities produce maps and records of their own. Cases range from Indigenous mapping in Canada and Alaska to settlement enumeration in India, Kenya, and South Africa, and disputed boundaries handled under a consistent, attributed policy. When you read a disputed boundary, ask whose position the line represents and when it was recorded.",
    "study": [
     {
      "heading": "Maps are arguments: Harley and the deconstruction of cartography",
-     "body": "J. B. Harley's 1989 article 'Deconstructing the map' argued that maps are not neutral mirrors of territory but texts shaped by the power of their makers: what is centred, enlarged, named, coloured, or left blank expresses interests. Colonial survey maps of Africa and South Asia rendered land legible for taxation, extraction, and military movement, often depicting inhabited country as empty and available. Mark Monmonier's How to Lie with Maps (1991) showed the everyday mechanics: projection, classification, symbol size, and selective omission can each mislead while remaining technically defensible. The lesson is not that maps lie and should be discarded. It is that every map must be read with questions: who made it, for whom, from what data, with what omissions, and what action does it invite? Those questions apply equally to a government planning map, an NGO appeal map, and a community counter-map.",
+     "body": "J. B. Harley's 1989 article 'Deconstructing the map' argued that maps are not neutral mirrors of territory but texts shaped by the power of their makers: what is centred, enlarged, named, coloured, or left blank expresses interests. Colonial survey maps of Africa and South Asia rendered land legible for taxation, extraction, and military movement, and could depict inhabited country as empty and available. Mark Monmonier's How to Lie with Maps (1991) showed the everyday mechanics: projection, classification, symbol size, and selective omission can each mislead while remaining technically defensible. The lesson is not that maps lie and should be discarded. It is that every map must be read with questions: who made it, for whom, from what data, with what omissions, and what action does it invite? Those questions apply equally to a government planning map, an NGO appeal map, and a community counter-map.",
      "sourceRefs": [
       "harley-1989",
       "monmonier-1991"
@@ -2992,7 +2991,7 @@
     },
     {
      "heading": "Categories create populations: counting and classification",
-     "body": "Official categories do not merely describe populations; they help create them as governable groups. Census ethnic and language categories can freeze fluid identities into boxes with political consequences for representation and resources — and the choice of categories is itself political: where a census omits ethnicity and religion questions, no direct enumeration of ethnic or religious groups by that census instrument exists to cite (other official or unofficial estimates may still exist), while other states enumerate and publish such categories — so the presence or absence of a published group count is itself a category decision, not a demographic fact. Urban definitions decide who counts as urban, so informal settlement residents may be statistically invisible in one definition and a majority of the city in another. Poverty lines, disability categories, and 'household head' conventions similarly shape who receives support. Geographers therefore treat classification as an intervention: state who defined the category, when, for what purpose, what it merges, what it splits, and who falls outside it. Changing a category boundary can change a measured trend without anything changing on the ground — a pattern learners will meet again in areal data and indicator units.",
+     "body": "Official categories do not merely describe populations; they help create them as governable groups. Census ethnic and language categories can freeze fluid identities into boxes, with political consequences for representation and resources. The choice of categories is itself political. A census that leaves out ethnicity and religion yields no direct count of ethnic or religious groups, although other estimates may exist. Other censuses collect and publish such counts. Whether a group count exists is therefore a decision about categories, not a demographic fact. Urban definitions decide who counts as urban, so residents of an informal settlement may be counted under one definition and left out under another. Poverty lines, disability categories, and 'household head' conventions similarly shape who receives support. Geographers therefore treat classification as an intervention: state who defined the category, when, for what purpose, what it merges, what it splits, and who falls outside it. Changing a category boundary can change a measured trend without anything changing on the ground — a pattern learners will meet again in areal data and indicator units.",
      "sourceRefs": [
       "cresswell-2013",
       "clifford-2016",
@@ -3001,7 +3000,7 @@
     },
     {
      "heading": "Who counts as data: visibility, absence, and the uncounted",
-     "body": "Data absence is rarely random. Informal workers, undocumented migrants, residents of unrecognised settlements, pastoralists moving across borders, and people in conflict zones are systematically undercounted in official statistics, while property owners, formal employees, and registered voters are comparatively visible. Satellite imagery can reveal settlement extent in Lagos or Dhaka while revealing nothing about tenure, rent, or fear of eviction. Mobile phone data illuminate movement for subscribers and erase those without phones or with shared handsets, often women and the poorest. The geographic response is to map absence itself: ask whose presence the dataset cannot register, what decisions will be made as if they were not there, and what complementary evidence — enumeration, testimony, participatory mapping — can correct the picture without exposing people to new risks. Visibility can protect, but it can also endanger; both possibilities must be weighed with the communities concerned.",
+     "body": "Data absence is rarely random. Informal workers, undocumented migrants, residents of unrecognised settlements, pastoralists moving across borders, and people in conflict zones are often undercounted in official statistics, while property owners, formal employees, and registered voters are comparatively visible. Satellite imagery can reveal settlement extent in Lagos or Dhaka while revealing nothing about tenure, rent, or fear of eviction. Mobile phone data show the movement of subscribers, miss people without phones, and blur those who share a handset. The geographic response is to map absence itself: ask whose presence the dataset cannot register, what decisions will be made as if they were not there, and what complementary evidence — enumeration, testimony, participatory mapping — can correct the picture without exposing people to new risks. Visibility can protect, but it can also endanger; both possibilities must be weighed with the communities concerned.",
      "sourceRefs": [
       "clifford-2016",
       "cresswell-2013",
@@ -3011,16 +3010,17 @@
     },
     {
      "heading": "Counter-mapping and community data",
-     "body": "Communities have long answered official representation with their own. Indigenous peoples in many regions have produced maps of territories, hunting grounds, and sacred sites to support land claims; where sensitive locations are withheld from public versions, that withholding is itself a governance decision to respect, and any specific case needs its own named source before it can carry a claim here. Slum dwellers' federations in India, Kenya, and South Africa have enumerated settlements household by household, producing data that governments lacked and could not easily dismiss in negotiations over water, sanitation, and tenure. Participatory mapping in pastoralist areas of East Africa has recorded seasonal grazing routes that fixed-boundary maps erase. Counter-maps are not automatically innocent — they too select, simplify, and can be captured by local elites — but they redistribute who gets to represent. Evaluating any map, official or community-made, uses the same questions about authorship, purpose, omission, and consequence.",
+     "body": "Communities have long answered official representation with their own. Indigenous peoples in many regions have mapped their lands to support claims to them. Chapin and colleagues trace this work to projects in Canada and Alaska in the 1960s, from which it spread to other regions. Where a community withholds sensitive locations from a public version, that is a governance decision to respect. Slum dwellers' federations in India, Kenya, and South Africa have enumerated settlements household by household, producing data they could use in negotiations over water, sanitation, and tenure. Participatory mapping can also record seasonal grazing routes that fixed-boundary maps leave out. Counter-maps are not automatically innocent — they too select, simplify, and can be captured by local elites — but they redistribute who gets to represent. Evaluating any map, official or community-made, uses the same questions about authorship, purpose, omission, and consequence.",
      "sourceRefs": [
       "cresswell-2013",
       "clifford-2016",
-      "patel-baptist-dcruz-2012"
+      "patel-baptist-dcruz-2012",
+      "chapin-etal-2005"
      ]
     },
     {
      "heading": "Boundaries and names: a consistent, attributed policy",
-     "body": "Disputed boundaries and place names force representation choices that cannot be evaded by silence: any map must draw something and label something. The maps in this course use one stated presentation, given in full in the boundary note on each map. In brief: the basemap is Natural Earth 110m Admin 0 Countries (public domain), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course, mark the Kashmir Line of Control (a line of control, not a claim line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn, Crimea lies in the basemap's Russia polygon, so a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria, and Antarctic claim sectors are not drawn.\n\nRead that presentation for what it is. A de facto basemap shows a generalised depiction of administration; it does not by itself draw every line of control, and apart from the Kashmir Line of Control named above these maps draw no control lines. The dashed lines are schematic: they signal that a separation is being marked, not a surveyed position, so they must not be measured or quoted as precise locations. Other presentations are possible — following lines of control more generally, or labelling every competing claim — and each trades readability against information. Whichever presentation a map adopts, the scholarly requirement is the same: state it, apply it consistently, attribute competing claims in prose to their claimants, and never present a cartographic convention as a legal determination.\n\nAttributed positions, in brief, with the dates that fix them. Morocco administers most of Western Sahara; the Polisario Front claims it for the Sahrawi Arab Democratic Republic, proclaimed in 1976. Somaliland's authorities administer Somaliland, whose independence was declared in 1991; Somalia claims it, and Reuters reported in November 2026 that Israel had in December 2025 become the first country to formally recognise it — recognition as of that dated report, not a standing count. Turkish Cypriot authorities administer the north of Cyprus, declared in 1983; the Republic of Cyprus claims the island except the United Kingdom Sovereign Base Areas retained under the 1960 settlement. Palestinian administration and Israeli control in the West Bank and Gaza are fragmented and time-sensitive, so no single control line or dated administrator list is asserted here; a Palestinian state was declared in 1988, the UN General Assembly accorded Palestine non-member observer State status in resolution 67/19 (29 November 2012), and Jerusalem's status is claimed differently by the parties. Authorities in Taipei administer Taiwan; Beijing claims Taiwan as part of China. Kosovo's authorities administer Kosovo, whose independence was declared in 2008; Serbia claims it. Kashmir is administered in parts by India, Pakistan, and China. India's stated position treats Jammu and Kashmir as an integral part of India; Pakistan's stated position calls for a plebiscite under earlier UN resolutions — positions differing in form as well as content, not symmetrical claims to the whole former princely state. The Line of Control, from the 17 December 1971 cease-fire, was to be respected without prejudice to either side's recognized position under the 1972 Simla Agreement. Ukraine's internationally recognised territory includes Crimea and the four oblasts named above; Russia claimed to annex Crimea in 2014 and the four oblasts in September 2022, the UN General Assembly in resolution ES-11/4 (12 October 2022) reaffirmed Ukraine's territorial integrity and condemned the attempted annexations, and actual control has differed from both the recognised boundary and the claimed annexations. Where a unit's prose discusses a contested territory, positions are attributed there with their holders; a locator highlight alone attributes no position. Place names use the English exonym with the local endonym at first use in regional units.",
+     "body": "Does a coloured polygon tell you who has legal title, who administers a place today, or how the mapmaker drew it? Start with the last question. These maps use a simplified Natural Earth 110m de facto basemap and a course-drawn overlay. No United Nations map geometry is used. A line that looks precise on screen can be schematic. A dated account of administration needs independent evidence.\n\nConsider a highlight. Six contested polygons have dashed edges and hatching. A map can select one directly. Somaliland also follows Somalia’s highlight, and Northern Cyprus follows Cyprus’s. Both keep their hatching. The Western Sahara polygon covers the eastern part, with the coast in the Morocco polygon. The UN lists Western Sahara as a Non-Self-Governing Territory. The shape tells you neither the extent of the listed territory nor the positions of the parties.\n\nRecognition and administration answer different questions. Reuters reported in November 2026 that Israel recognised Somaliland in December 2025 and that Somalia regards it as part of Somalia. In Cyprus, Security Council resolution 541 rejected the Turkish Cypriot declaration of independence in 1983 and called on states to recognise no Cypriot state other than the Republic of Cyprus. General Assembly resolution 67/19 accorded Palestine non-member observer State status in 2012. None of these records maps present control.\n\nAsk whose position a document records. Beijing's 2022 white paper claims Taiwan as part of China. General Assembly resolution 2758 concerns China's representation at the UN. Serbia's 2006 constitution describes Kosovo as part of Serbia. In 2010 the International Court of Justice found that Kosovo’s 2008 declaration of independence did not violate international law. That finding does not decide recognition.\n\nIn Kashmir the dashed line represents the Line of Control. Under the 1972 Simla Agreement, India and Pakistan agreed to respect that line without prejudice to their respective positions. In Ukraine, separate dashed lines distinguish Crimea from the mainland and mark Donetsk and Luhansk. The course map gives Crimea the same fill as Ukraine. The underlying basemap includes it in Russia’s polygon. General Assembly resolution 68/262 affirmed Ukraine's territorial integrity in 2014. Resolution ES-11/4 condemned Russia's attempted annexation of Donetsk, Kherson, Luhansk and Zaporizhzhia regions in 2022. Of those four, just Donetsk and Luhansk have a schematic separation line here; Kherson and Zaporizhzhia have no separate line drawn.\n\nLabelling competing claims can make them clearer at the cost of crowding a small map. Read the boundary note, identify the claimant and date, and keep the cartographic convention separate from a legal judgement.",
      "sourceRefs": [
       "cresswell-2013",
       "slocum-2023",
@@ -3033,7 +3033,10 @@
       "un-western-sahara",
       "unga-2758",
       "simla-1972",
-      "reuters-somaliland-2026"
+      "reuters-somaliland-2026",
+      "unga-68-262",
+      "serbia-constitution-2006",
+      "prc-taiwan-2022"
      ]
     },
     {
@@ -3067,6 +3070,7 @@
      "term": "Counter-mapping",
      "definition": "Community production of maps to contest official representation and support claims.",
      "sourceRefs": [
+      "chapin-etal-2005",
       "cresswell-2013",
       "clifford-2016"
      ]
@@ -3090,7 +3094,7 @@
     },
     {
      "term": "Data absence",
-     "definition": "Systematic undercounting of some groups, rarely random, with decision consequences.",
+     "definition": "Undercounting of some groups that is rarely random and carries consequences for decisions.",
      "sourceRefs": [
       "clifford-2016",
       "cresswell-2013"
@@ -3123,19 +3127,18 @@
    ],
    "maps": [
     {
-     "id": "u6-amazon-territories",
-     "title": "Illustrative Amazonia locator countries: Brazil, Peru, Colombia (locator; territories not plotted)",
+     "id": "u6-indigenous-mapping",
+     "title": "Early Indigenous land-mapping countries: Canada and United States of America (locator; territories not plotted)",
      "kind": "locator",
      "highlightRegions": [
-      "Brazil",
-      "Peru",
-      "Colombia"
+      "Canada",
+      "United States of America"
      ],
-     "claim": "Indigenous counter-mapping in Amazonia is discussed in the text as a general practice; this locator names no specific people, territory, or claim. Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted.",
+     "claim": "Canada and the United States of America locate the early mapping projects in Canada and Alaska discussed by Chapin and colleagues. No Indigenous territory is delineated.",
      "sourceRef": "natural-earth",
-     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Highlighted countries are named in the title, claim, and alt text.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: no city, corridor, territory, flow or measured values are plotted. The caption and alt text list the highlighted countries.",
      "license": "Public domain (Natural Earth) basemap; dashed overlay lines and Crimea fill override are course-drawn original schematic geometry carrying no third-party licence and no open licence, so reuse beyond this course requires the publisher's permission",
-     "attribution": "Made with Natural Earth. Boundaries and names shown do not imply official endorsement or acceptance.",
+     "attribution": "Made with Natural Earth (public domain). Schematic boundary overlays drawn for this course. Boundaries and names shown do not imply official endorsement or acceptance.",
      "projection": "Equal Earth (equal-area)",
      "normalization": "None — locator highlight only, no quantitative shading",
      "classBreaks": "No class breaks: highlighted countries form a single highlight class; other countries are unhighlighted basemap.",
@@ -3143,25 +3146,25 @@
      "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth",
-      "cresswell-2013"
+      "chapin-etal-2005"
      ],
-     "altText": "Illustrative Amazonia locator countries: Brazil, Peru, Colombia (locator; territories not plotted). Highlighted: Brazil, Peru, Colombia. Indigenous counter-mapping in Amazonia is discussed in the text as a general practice; this locator names no specific people, territory, or claim. Locator only: highlighted countries locate the settings; the named places, features, and processes are not plotted.",
+     "altText": "Early Indigenous land-mapping countries: Canada and United States of America (locator; territories not plotted). Highlighted: Canada, United States of America. Canada and the United States of America locate the early mapping projects in Canada and Alaska discussed by Chapin and colleagues. No Indigenous territory is delineated.",
      "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
     },
     {
      "id": "u6-enumeration-cities",
-     "title": "Federation contexts named in the text: Kenya, India, South Africa (locator)",
+     "title": "Federation countries named in the text: Kenya, India, South Africa (locator)",
      "kind": "locator",
      "highlightRegions": [
       "Kenya",
       "India",
       "South Africa"
      ],
-     "claim": "Slum dwellers’ federations in India, Kenya, and South Africa are the enumeration contexts named in the text; no city case is named or plotted. Locator only: highlighted countries locate those contexts.",
+     "claim": "Slum dwellers’ federations in India, Kenya, and South Africa are the enumeration examples named in the text; no city or settlement is named or plotted.",
      "sourceRef": "natural-earth",
-     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: highlighted countries locate the case settings; no city, corridor, territory, flow or measured values are plotted. Highlighted countries are named in the title, claim, and alt text.",
+     "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (dataset version not recorded). Locator only: no city, corridor, territory, flow or measured values are plotted. The caption and alt text list the highlighted countries.",
      "license": "Public domain (Natural Earth) basemap; dashed overlay lines and Crimea fill override are course-drawn original schematic geometry carrying no third-party licence and no open licence, so reuse beyond this course requires the publisher's permission",
-     "attribution": "Made with Natural Earth. Boundaries and names shown do not imply official endorsement or acceptance.",
+     "attribution": "Made with Natural Earth (public domain). Schematic boundary overlays drawn for this course. Boundaries and names shown do not imply official endorsement or acceptance.",
      "projection": "Equal Earth (equal-area)",
      "normalization": "None — locator highlight only, no quantitative shading",
      "classBreaks": "No class breaks: highlighted countries form a single highlight class; other countries are unhighlighted basemap.",
@@ -3172,7 +3175,7 @@
       "clifford-2016",
       "patel-baptist-dcruz-2012"
      ],
-     "altText": "Federation contexts named in the text: Kenya, India, South Africa (locator). Highlighted: Kenya, India, South Africa. Slum dwellers’ federations in India, Kenya, and South Africa are the enumeration contexts named in the text; no city case is named or plotted. Locator only: highlighted countries locate those contexts.",
+     "altText": "Federation countries named in the text: Kenya, India, South Africa (locator). Highlighted: Kenya, India, South Africa. Slum dwellers’ federations in India, Kenya, and South Africa are the enumeration examples named in the text; no city or settlement is named or plotted.",
      "accessibility": "Highlighted countries are named in the alt text and caption and must not be identified by colour alone; small states use a point marker or inset where stated."
     }
    ],
@@ -3203,7 +3206,7 @@
     },
     {
      "front": "Why is data absence rarely random?",
-     "back": "Informal workers, undocumented migrants, and unrecognised settlements are systematically undercounted.",
+     "back": "The way official data are collected often misses informal workers, undocumented migrants, and residents of unrecognised settlements.",
      "sourceRefs": [
       "clifford-2016",
       "cresswell-2013"
@@ -3227,7 +3230,7 @@
     },
     {
      "front": "What did slum dwellers' federations produce by enumeration?",
-     "back": "Household-level data governments lacked, used to negotiate water, sanitation, and tenure.",
+     "back": "Household-level settlement data, used in negotiations over water, sanitation, and tenure.",
      "sourceRefs": [
       "cresswell-2013",
       "clifford-2016",
@@ -3236,7 +3239,7 @@
     },
     {
      "front": "State the boundary policy used in this course.",
-     "back": "Natural Earth 110m Admin 0 Countries (public domain), a de facto depiction — not a statement of legal status and no United Nations map geometry. Contested-status polygons are dashed and hatched and never inherit a highlight (Somaliland and Northern Cyprus follow Somalia and Cyprus, hatching retained); course-drawn dashed lines mark the Kashmir, Crimea and Donbas claim lines, Crimea takes Ukraine's fill, and Antarctic claim sectors are not drawn. Boundaries and names shown do not imply official endorsement or acceptance.",
+     "back": "Natural Earth 110m Admin 0 Countries (public domain), a de facto depiction — not a statement of legal status and no United Nations map geometry. Contested polygons retain hatching when selected directly. Somaliland also follows Somalia’s highlight and Northern Cyprus follows Cyprus’s. Course-drawn dashed lines mark the Kashmir Line of Control and separate Crimea and Donetsk/Luhansk inside Ukraine's recognised boundary. Crimea takes Ukraine's fill. Boundaries and names shown do not imply official endorsement or acceptance.",
      "sourceRefs": [
       "course-boundary-policy",
       "natural-earth"
@@ -3277,12 +3280,12 @@
      ]
     },
     {
-     "question": "A census merges two language groups into one category. The likely effect is:",
+     "question": "A census merges two language categories while respondents and their speech stay the same. What happens in its published table?",
      "options": [
-      "No change in measured population shares",
-      "The groups merge their identities at once",
-      "Maps of the region become more accurate",
-      "Measured shares and claims change, ground unchanged"
+      "The smaller group is excluded from the total",
+      "Bilingual speakers gain a second entry",
+      "The two groups retain separate shares",
+      "A single share replaces the two entries"
      ],
      "answerIndex": 3,
      "explanation": "Classification changes statistics and politics independently of lived reality.",
@@ -3293,7 +3296,7 @@
      ]
     },
     {
-     "question": "Mobile phone movement data systematically under-represent:",
+     "question": "Phone records are used to estimate trips, with one handset treated as one person. Which travellers are especially liable to be missed or conflated?",
      "options": [
       "Formal employees with registered contracts",
       "Subscribers who travel between large cities",
@@ -3301,7 +3304,7 @@
       "People without phones or sharing handsets"
      ],
      "answerIndex": 3,
-     "explanation": "Phone ownership is uneven by income and gender, biasing visibility.",
+     "explanation": "Handset data record subscribers, so people without a phone are missed and people who share one are blurred together.",
      "claimRef": "representation-and-power-maps-categories-data:who-counts-as-data-visibility-absence-and-the-uncounted",
      "sourceRefs": [
       "clifford-2016",
@@ -3309,12 +3312,12 @@
      ]
     },
     {
-     "question": "Indigenous counter-maps sometimes withhold sacred site locations because:",
+     "question": "A community omits a sacred site from its public map to prevent looting. Which trade-off motivates the decision?",
      "options": [
-      "Visibility can endanger what the map protects",
-      "Counter-maps must copy state cartography",
-      "Official maps already show them accurately and safely",
-      "The sites are already mapped in official datasets"
+      "Public visibility versus site protection",
+      "Positional precision versus survey cost",
+      "Official recognition versus local naming",
+      "Legal ownership versus seasonal use"
      ],
      "answerIndex": 0,
      "explanation": "Representation choices weigh protection against exposure.",
@@ -3325,15 +3328,15 @@
      ]
     },
     {
-     "question": "A locator highlights Russia for a governance context in Sápmi. Under this course's boundary presentation, Crimea should:",
+     "question": "A course locator highlights Russia alone. Which fill does the map give Crimea under the boundary note?",
      "options": [
-      "Take Russia's highlight fill, since Russia administers it",
-      "Stay outside Russia's highlight, inside Ukraine's recognised boundary",
-      "Be omitted from the basemap until its status is settled",
-      "Take the same hatched fill as Western Sahara and Kosovo"
+      "The same highlight as Russia",
+      "Ukraine's unhighlighted land fill",
+      "A gap without a land polygon",
+      "A separate hatched highlight of its own"
      ],
      "answerIndex": 1,
-     "explanation": "Crimea lies in the basemap's Russia polygon, so the course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's; administration alone does not set the fill, Crimea is not omitted, and it is not one of the dashed-and-hatched contested-status polygons listed in the policy.",
+     "explanation": "The course draws Crimea with Ukraine's fill. With Ukraine unselected it has ordinary land fill.",
      "claimRef": "representation-and-power-maps-categories-data:boundaries-and-names-a-consistent-attributed-policy",
      "sourceRefs": [
       "course-boundary-policy",
@@ -3357,7 +3360,7 @@
      ]
     },
     {
-     "question": "Comparing urban population shares across countries with different urban definitions is:",
+     "question": "An analyst compares national urban shares without checking how each country defines urban. What problem does this illustrate?",
      "options": [
       "Territoriality as Sack defined the term",
       "Diffusion analysis of urban growth",
@@ -3373,15 +3376,15 @@
      ]
     },
     {
-     "question": "A representation audit states a map's:",
+     "question": "A map audit already records the author and purpose. Which further checks complete this unit’s representation audit?",
      "options": [
-      "Author's biography and institutional history in detail",
-      "Projection name without any other information about the data",
-      "Author, purpose, categories, omissions, boundary policy, and consequence",
-      "Projection, scale bar, north arrow, and colour palette"
+      "Publisher, funder, publication date and sale price",
+      "Projection, datum, graticule and coordinate units",
+      "Categories, omissions, boundary choices and consequences",
+      "Title placement, typeface, legend size and label spacing"
      ],
      "answerIndex": 2,
-     "explanation": "The audit makes representation choices visible to the reader.",
+     "explanation": "Check how the map groups people, whom it leaves out, how it treats boundaries and what follows from those decisions.",
      "claimRef": "representation-and-power-maps-categories-data:common-errors",
      "sourceRefs": [
       "harley-1989",
@@ -3451,13 +3454,13 @@
     {
      "id": "natural-earth",
      "citation": "Natural Earth. Admin 0 – Countries, 110m (ne_110m_admin_0_countries; dataset version not recorded). naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
-     "locator": "110m Admin 0 Countries (the basemap polygons); dataset version not recorded.",
+     "locator": "Natural Earth 110m Admin 0 Countries. The course uses a simplified copy with no release version recorded. The course boundary specification gives the copy identifier, feature matching and overlay geometry in sections 2–5 and 10.",
      "vintage": "Dataset version not recorded (110m Admin 0 basemap)"
     },
     {
      "id": "course-boundary-policy",
      "citation": "Course definition: the boundary presentation stated in this unit.",
-     "locator": "The boundary presentation stated in this unit; basemap polygons from Natural Earth (see natural-earth)."
+     "locator": "Course boundary specification, sections 2–5 and 10. Natural Earth 110m Admin 0 Countries, simplified for the course. Section 10 specifies the schematic lines and Crimea polygon. Section 3 gives the name and point lookup rules."
     },
     {
      "id": "unga-es-11-4",
@@ -3498,6 +3501,26 @@
      "id": "reuters-somaliland-2026",
      "citation": "Reuters (2026). Somaliland briefly detains Americans accused of threatening national security, 16 November 2026. https://www.reuters.com/world/africa/somaliland-briefly-detains-americans-accused-threatening-national-security-2026-11-16/",
      "locator": "Reports Israel in December 2025 became the first country to formally recognise Somaliland, which declared independence in 1991; Somalia regards it as part of Somalia."
+    },
+    {
+     "id": "chapin-etal-2005",
+     "citation": "Chapin, M., Lamb, Z. and Threlkeld, B. (2005). Mapping Indigenous Lands. Annual Review of Anthropology, 34, 619–638. doi:10.1146/annurev.anthro.34.081804.120429",
+     "locator": "Whole article: Indigenous land mapping, begun in Canada and Alaska in the 1960s, and its spread to other regions"
+    },
+    {
+     "id": "unga-68-262",
+     "citation": "United Nations General Assembly (2014). Resolution 68/262, Territorial integrity of Ukraine. Adopted 27 March 2014. https://digitallibrary.un.org/record/767883",
+     "locator": "Affirms commitment to the territorial integrity of Ukraine within its internationally recognized borders"
+    },
+    {
+     "id": "serbia-constitution-2006",
+     "citation": "Republic of Serbia (2006). Constitution of the Republic of Serbia. https://www.constituteproject.org/constitution/Serbia_2006 (accessed 1 January 2027).",
+     "locator": "Preamble: Kosovo and Metohija described as an integral part of the territory of Serbia"
+    },
+    {
+     "id": "prc-taiwan-2022",
+     "citation": "People's Republic of China, Taiwan Affairs Office of the State Council and State Council Information Office (2022). The Taiwan Question and China's Reunification in the New Era. August 2022. http://us.china-embassy.gov.cn/eng/zgyw/202208/t20220810_10740168.htm",
+     "locator": "Section I: states the People's Republic of China's claim that Taiwan is part of China"
     }
    ],
    "lecture": {
@@ -3538,9 +3561,10 @@
       {
        "heading": "Representation audit",
        "bullets": [
-        "Author, purpose, omission, consequence"
+        "Author, purpose, categories, omissions, boundary choices and consequence",
+        "Apply these questions to a community map. The locator shows the countries of the early projects."
        ],
-       "mapRef": "u6-amazon-territories"
+       "mapRef": "u6-indigenous-mapping"
       }
      ]
     },
@@ -3568,7 +3592,7 @@
       {
        "heading": "Classification as intervention",
        "bullets": [
-        "Nigeria census categories as classification in action"
+        "Census categories as classification in action"
        ]
       },
       {
@@ -3586,9 +3610,9 @@
       {
        "heading": "Counter-mapping and enumeration",
        "bullets": [
-        "Amazonia and Canada: counter-mapping and enumeration"
+        "Counter-mapping and household enumeration"
        ],
-       "mapRef": "u6-amazon-territories"
+       "mapRef": "u6-indigenous-mapping"
       },
       {
        "heading": "Visibility and risk",
@@ -3597,15 +3621,16 @@
        ]
       },
       {
-       "heading": "Boundary policy compared",
+       "heading": "Reading a contested boundary",
        "bullets": [
-        "Alternative boundary policies and their trade-offs"
+        "A highlight shows a map choice. Check legal claims against dated documents."
        ]
       },
       {
        "heading": "Takeaways",
        "bullets": [
-        "Audit every representation you use"
+        "Audit every representation you use",
+        "Consider the household enumeration examples in Kenya, India and South Africa."
        ],
        "mapRef": "u6-enumeration-cities"
       }
