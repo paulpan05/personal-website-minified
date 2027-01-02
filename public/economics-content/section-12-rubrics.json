@@ -1,0 +1,1162 @@
+{
+ "section": 12,
+ "RUBRICS": [
+  {
+   "promptId": "financial-statements-i-12.1-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "financial-statements-i-12.1-p1-c1",
+     "section": "answer",
+     "criterion": "Runs under pure-stdlib Python 3 without external packages",
+     "points": 34,
+     "guidance": "Runs under pure-stdlib Python 3 without external packages"
+    },
+    {
+     "id": "financial-statements-i-12.1-p1-c2",
+     "section": "answer",
+     "criterion": "Produces the stated worked-example values within rounding",
+     "points": 33,
+     "guidance": "Produces the stated worked-example values within rounding"
+    },
+    {
+     "id": "financial-statements-i-12.1-p1-c3",
+     "section": "answer",
+     "criterion": "Handles edge cases named in the prompt or states assumptions",
+     "points": 33,
+     "guidance": "Handles edge cases named in the prompt or states assumptions"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "def cfo(ni, dep, d_rec, d_inv, d_pay):\n    bridge = ni + dep - d_rec - d_inv + d_pay\n    print(f'net income {ni} + depreciation {dep} - receivables {d_rec} - inventory {d_inv} + payables {d_pay} = CFO {bridge}')\n    return bridge\n# test: cfo(75, 60, 70, 40, 15) prints the bridge and returns 40"
+   },
+   "sources": [
+    {
+     "title": "Principles of Corporate Finance",
+     "url": "https://www.mheducation.co.uk/higher-education/feature/brealey/principles-14",
+     "kind": "textbook"
+    },
+    {
+     "title": "FASB Accounting Standards Codification (US GAAP)",
+     "url": "https://fasb.org/page/pageContent?pageId=/staticpages/accounting-standards-updates-issued--content.html",
+     "kind": "official-doc"
+    },
+    {
+     "title": "IFRS Accounting Standards (IASB)",
+     "url": "https://www.ifrs.org/issued-standards/list-of-standards/ias-2-inventories/.",
+     "kind": "official-doc"
+    }
+   ]
+  },
+  {
+   "promptId": "financial-statements-i-12.1-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "financial-statements-i-12.1-p2-c1",
+     "section": "answer",
+     "criterion": "Benign: genuine growth, longer terms to win sound customers",
+     "points": 34,
+     "guidance": "Benign: genuine growth, longer terms to win sound customers"
+    },
+    {
+     "id": "financial-statements-i-12.1-p2-c2",
+     "section": "answer",
+     "criterion": "Worrying: revenue pulled forward, uncollectible receivables, channel stuffing",
+     "points": 33,
+     "guidance": "Worrying: revenue pulled forward, uncollectible receivables, channel stuffing"
+    },
+    {
+     "id": "financial-statements-i-12.1-p2-c3",
+     "section": "answer",
+     "criterion": "Evidence: collections after period-end, ageing schedule, customer concentration, returns/allowances",
+     "points": 33,
+     "guidance": "Evidence: collections after period-end, ageing schedule, customer concentration, returns/allowances"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "(1) Benign: genuine growth, longer terms to win sound customers; (2) Worrying: revenue pulled forward, uncollectible receivables, channel stuffing; (3) Evidence: collections after period-end, ageing schedule, customer concentration, returns/allowances."
+   },
+   "sources": [
+    {
+     "title": "Principles of Corporate Finance",
+     "url": "https://www.mheducation.co.uk/higher-education/feature/brealey/principles-14",
+     "kind": "textbook"
+    },
+    {
+     "title": "FASB Accounting Standards Codification (US GAAP)",
+     "url": "https://fasb.org/page/pageContent?pageId=/staticpages/accounting-standards-updates-issued--content.html",
+     "kind": "official-doc"
+    },
+    {
+     "title": "IFRS Accounting Standards (IASB)",
+     "url": "https://www.ifrs.org/issued-standards/list-of-standards/ias-2-inventories/.",
+     "kind": "official-doc"
+    }
+   ]
+  },
+  {
+   "promptId": "financial-statements-ii-12.2-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "financial-statements-ii-12.2-p1-c1",
+     "section": "answer",
+     "criterion": "Runs under pure-stdlib Python 3 without external packages",
+     "points": 34,
+     "guidance": "Runs under pure-stdlib Python 3 without external packages"
+    },
+    {
+     "id": "financial-statements-ii-12.2-p1-c2",
+     "section": "answer",
+     "criterion": "Produces the stated worked-example values within rounding",
+     "points": 33,
+     "guidance": "Produces the stated worked-example values within rounding"
+    },
+    {
+     "id": "financial-statements-ii-12.2-p1-c3",
+     "section": "answer",
+     "criterion": "Handles edge cases named in the prompt or states assumptions",
+     "points": 33,
+     "guidance": "Handles edge cases named in the prompt or states assumptions"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "def dupont(ni,sales,assets,equity):\n    return ni/sales, sales/assets, assets/equity\nm,t,l = dupont(96,1200,1000,556)\nassert abs(m*t*l - 96/556) < 1e-9"
+   },
+   "sources": [
+    {
+     "title": "Principles of Corporate Finance",
+     "url": "https://www.mheducation.co.uk/higher-education/feature/brealey/principles-14",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "financial-statements-ii-12.2-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "financial-statements-ii-12.2-p2-c1",
+     "section": "answer",
+     "criterion": "Lender prefers margin/turnover-driven ROE; leverage-driven ROE signals thinner equity cushion",
+     "points": 34,
+     "guidance": "Lender prefers margin/turnover-driven ROE; leverage-driven ROE signals thinner equity cushion"
+    },
+    {
+     "id": "financial-statements-ii-12.2-p2-c2",
+     "section": "answer",
+     "criterion": "Check coverage, maturity profile, lease obligations, cycle position",
+     "points": 33,
+     "guidance": "Check coverage, maturity profile, lease obligations, cycle position"
+    },
+    {
+     "id": "financial-statements-ii-12.2-p2-c3",
+     "section": "answer",
+     "criterion": "State that industry norms and trend matter, not the level alone",
+     "points": 33,
+     "guidance": "State that industry norms and trend matter, not the level alone"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "(1) Lender prefers margin/turnover-driven ROE; leverage-driven ROE signals thinner equity cushion; (2) Check coverage, maturity profile, lease obligations, cycle position; (3) State that industry norms and trend matter, not the level alone."
+   },
+   "sources": [
+    {
+     "title": "Principles of Corporate Finance",
+     "url": "https://www.mheducation.co.uk/higher-education/feature/brealey/principles-14",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "time-value-capital-budgeting-12.3-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "time-value-capital-budgeting-12.3-p1-c1",
+     "section": "answer",
+     "criterion": "Runs under pure-stdlib Python 3 without external packages",
+     "points": 34,
+     "guidance": "Runs under pure-stdlib Python 3 without external packages"
+    },
+    {
+     "id": "time-value-capital-budgeting-12.3-p1-c2",
+     "section": "answer",
+     "criterion": "Produces the stated worked-example values within rounding",
+     "points": 33,
+     "guidance": "Produces the stated worked-example values within rounding"
+    },
+    {
+     "id": "time-value-capital-budgeting-12.3-p1-c3",
+     "section": "answer",
+     "criterion": "Handles edge cases named in the prompt or states assumptions",
+     "points": 33,
+     "guidance": "Handles edge cases named in the prompt or states assumptions"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "def npv(r,cfs): return sum(c/(1+r)**t for t,c in enumerate(cfs))\ndef irr(cfs,lo=-0.9,hi=10.0):\n    for _ in range(200):\n        mid=(lo+hi)/2\n        if npv(mid,cfs)>0: lo=mid\n        else: hi=mid\n    return (lo+hi)/2"
+   },
+   "sources": [
+    {
+     "title": "Principles of Corporate Finance",
+     "url": "https://www.mheducation.co.uk/higher-education/feature/brealey/principles-14",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "time-value-capital-budgeting-12.3-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "time-value-capital-budgeting-12.3-p2-c1",
+     "section": "answer",
+     "criterion": "NPV measures value; payback ignores later flows",
+     "points": 34,
+     "guidance": "NPV measures value; payback ignores later flows"
+    },
+    {
+     "id": "time-value-capital-budgeting-12.3-p2-c2",
+     "section": "answer",
+     "criterion": "Payback proxies liquidity and forecast-risk exposure",
+     "points": 33,
+     "guidance": "Payback proxies liquidity and forecast-risk exposure"
+    },
+    {
+     "id": "time-value-capital-budgeting-12.3-p2-c3",
+     "section": "answer",
+     "criterion": "Policy: NPV primary, payback as disclosed secondary constraint, not silent veto",
+     "points": 33,
+     "guidance": "Policy: NPV primary, payback as disclosed secondary constraint, not silent veto"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "(1) NPV measures value; payback ignores later flows; (2) Payback proxies liquidity and forecast-risk exposure; (3) Policy: NPV primary, payback as disclosed secondary constraint, not silent veto."
+   },
+   "sources": [
+    {
+     "title": "Principles of Corporate Finance",
+     "url": "https://www.mheducation.co.uk/higher-education/feature/brealey/principles-14",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "cost-of-capital-12.4-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "cost-of-capital-12.4-p1-c1",
+     "section": "answer",
+     "criterion": "Runs under pure-stdlib Python 3 without external packages",
+     "points": 34,
+     "guidance": "Runs under pure-stdlib Python 3 without external packages"
+    },
+    {
+     "id": "cost-of-capital-12.4-p1-c2",
+     "section": "answer",
+     "criterion": "Produces the stated worked-example values within rounding",
+     "points": 33,
+     "guidance": "Produces the stated worked-example values within rounding"
+    },
+    {
+     "id": "cost-of-capital-12.4-p1-c3",
+     "section": "answer",
+     "criterion": "Handles edge cases named in the prompt or states assumptions",
+     "points": 33,
+     "guidance": "Handles edge cases named in the prompt or states assumptions"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "def wacc(we,ke,wd,kd,t): return we*ke+wd*kd*(1-t)\nfor beta in (0.8,1.0,1.2,1.4):\n    ke=0.04+beta*0.055\n    print(beta, round(wacc(0.6,ke,0.4,0.05,0.25),4))"
+   },
+   "sources": [
+    {
+     "title": "Principles of Corporate Finance",
+     "url": "https://www.mheducation.co.uk/higher-education/feature/brealey/principles-14",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "cost-of-capital-12.4-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "cost-of-capital-12.4-p2-c1",
+     "section": "answer",
+     "criterion": "Equity cost rises with leverage (beta relevering); debt spreads widen",
+     "points": 34,
+     "guidance": "Equity cost rises with leverage (beta relevering); debt spreads widen"
+    },
+    {
+     "id": "cost-of-capital-12.4-p2-c2",
+     "section": "answer",
+     "criterion": "Tax shield is the main genuine benefit, bounded by distress/agency costs (12.7)",
+     "points": 33,
+     "guidance": "Tax shield is the main genuine benefit, bounded by distress/agency costs (12.7)"
+    },
+    {
+     "id": "cost-of-capital-12.4-p2-c3",
+     "section": "answer",
+     "criterion": "Weights must be a sustainable target mix, not an assumed extreme",
+     "points": 33,
+     "guidance": "Weights must be a sustainable target mix, not an assumed extreme"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "(1) Equity cost rises with leverage (beta relevering); debt spreads widen; (2) Tax shield is the main genuine benefit, bounded by distress/agency costs (12.7); (3) Weights must be a sustainable target mix, not an assumed extreme."
+   },
+   "sources": [
+    {
+     "title": "Principles of Corporate Finance",
+     "url": "https://www.mheducation.co.uk/higher-education/feature/brealey/principles-14",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "dcf-valuation-12.5-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "dcf-valuation-12.5-p1-c1",
+     "section": "answer",
+     "criterion": "Runs under pure-stdlib Python 3 without external packages",
+     "points": 34,
+     "guidance": "Runs under pure-stdlib Python 3 without external packages"
+    },
+    {
+     "id": "dcf-valuation-12.5-p1-c2",
+     "section": "answer",
+     "criterion": "Produces the stated worked-example values within rounding",
+     "points": 33,
+     "guidance": "Produces the stated worked-example values within rounding"
+    },
+    {
+     "id": "dcf-valuation-12.5-p1-c3",
+     "section": "answer",
+     "criterion": "Handles edge cases named in the prompt or states assumptions",
+     "points": 33,
+     "guidance": "Handles edge cases named in the prompt or states assumptions"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "def ev(fcfs,wacc,g):\n    pv=sum(c/(1+wacc)**(i+1) for i,c in enumerate(fcfs))\n    tv=fcfs[-1]*(1+g)/(wacc-g)\n    return pv+tv/(1+wacc)**len(fcfs)\nprint(round(ev([90,95,100],0.09,0.03),1))"
+   },
+   "sources": [
+    {
+     "title": "Investment Valuation",
+     "url": "https://mitpressbookstore.mit.edu/book/9781118011522",
+     "kind": "textbook"
+    },
+    {
+     "title": "Principles of Corporate Finance",
+     "url": "https://www.mheducation.co.uk/higher-education/feature/brealey/principles-14",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "dcf-valuation-12.5-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "dcf-valuation-12.5-p2-c1",
+     "section": "answer",
+     "criterion": "5% perpetual nominal growth likely exceeds long-run economy growth; firm would outgrow economy",
+     "points": 34,
+     "guidance": "5% perpetual nominal growth likely exceeds long-run economy growth; firm would outgrow economy"
+    },
+    {
+     "id": "dcf-valuation-12.5-p2-c2",
+     "section": "answer",
+     "criterion": "Show sensitivity at lower g and implied exit multiple",
+     "points": 33,
+     "guidance": "Show sensitivity at lower g and implied exit multiple"
+    },
+    {
+     "id": "dcf-valuation-12.5-p2-c3",
+     "section": "answer",
+     "criterion": "Use reverse DCF to state what market implies and argue the difference with evidence",
+     "points": 33,
+     "guidance": "Use reverse DCF to state what market implies and argue the difference with evidence"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "(1) 5% perpetual nominal growth likely exceeds long-run economy growth; firm would outgrow economy; (2) Show sensitivity at lower g and implied exit multiple; (3) Use reverse DCF to state what market implies and argue the difference with evidence."
+   },
+   "sources": [
+    {
+     "title": "Investment Valuation",
+     "url": "https://mitpressbookstore.mit.edu/book/9781118011522",
+     "kind": "textbook"
+    },
+    {
+     "title": "Principles of Corporate Finance",
+     "url": "https://www.mheducation.co.uk/higher-education/feature/brealey/principles-14",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "multiples-relative-valuation-12.6-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "multiples-relative-valuation-12.6-p1-c1",
+     "section": "answer",
+     "criterion": "Runs under pure-stdlib Python 3 without external packages",
+     "points": 34,
+     "guidance": "Runs under pure-stdlib Python 3 without external packages"
+    },
+    {
+     "id": "multiples-relative-valuation-12.6-p1-c2",
+     "section": "answer",
+     "criterion": "Produces the stated worked-example values within rounding",
+     "points": 33,
+     "guidance": "Produces the stated worked-example values within rounding"
+    },
+    {
+     "id": "multiples-relative-valuation-12.6-p1-c3",
+     "section": "answer",
+     "criterion": "Handles edge cases named in the prompt or states assumptions",
+     "points": 33,
+     "guidance": "Handles edge cases named in the prompt or states assumptions"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "def multiples(price,eps_t,eps_n,mcap,net_debt,ebitda):\n    return price/eps_t, price/eps_n, (mcap+net_debt)/ebitda\nprint(multiples(48,4.0,3.2,2400,400,350))"
+   },
+   "sources": [
+    {
+     "title": "Investment Valuation",
+     "url": "https://mitpressbookstore.mit.edu/book/9781118011522",
+     "kind": "textbook"
+    },
+    {
+     "title": "Principles of Corporate Finance",
+     "url": "https://www.mheducation.co.uk/higher-education/feature/brealey/principles-14",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "multiples-relative-valuation-12.6-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "multiples-relative-valuation-12.6-p2-c1",
+     "section": "answer",
+     "criterion": "One-offs/cycle in denominator; normalized earnings",
+     "points": 25,
+     "guidance": "One-offs/cycle in denominator; normalized earnings"
+    },
+    {
+     "id": "multiples-relative-valuation-12.6-p2-c2",
+     "section": "answer",
+     "criterion": "Leverage differences — check EV multiples",
+     "points": 25,
+     "guidance": "Leverage differences — check EV multiples"
+    },
+    {
+     "id": "multiples-relative-valuation-12.6-p2-c3",
+     "section": "answer",
+     "criterion": "Growth, margin, ROIC, accounting policy differences",
+     "points": 25,
+     "guidance": "Growth, margin, ROIC, accounting policy differences"
+    },
+    {
+     "id": "multiples-relative-valuation-12.6-p2-c4",
+     "section": "answer",
+     "criterion": "Peer-set construction and dispersion; forecast vs trailing",
+     "points": 25,
+     "guidance": "Peer-set construction and dispersion; forecast vs trailing"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "(1) One-offs/cycle in denominator; normalized earnings; (2) Leverage differences — check EV multiples; (3) Growth, margin, ROIC, accounting policy differences; (4) Peer-set construction and dispersion; forecast vs trailing."
+   },
+   "sources": [
+    {
+     "title": "Investment Valuation",
+     "url": "https://mitpressbookstore.mit.edu/book/9781118011522",
+     "kind": "textbook"
+    },
+    {
+     "title": "Principles of Corporate Finance",
+     "url": "https://www.mheducation.co.uk/higher-education/feature/brealey/principles-14",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "capital-structure-i-12.7-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "capital-structure-i-12.7-p1-c1",
+     "section": "answer",
+     "criterion": "Runs under pure-stdlib Python 3 without external packages",
+     "points": 34,
+     "guidance": "Runs under pure-stdlib Python 3 without external packages"
+    },
+    {
+     "id": "capital-structure-i-12.7-p1-c2",
+     "section": "answer",
+     "criterion": "No-tax WACC stays at 10% for every D/E; with 25% tax WACC falls (9.17% at D/E=0.5) under the stated Hamada form",
+     "points": 33,
+     "guidance": "No-tax WACC stays at 10% for every D/E; with 25% tax WACC falls (9.17% at D/E=0.5) under the stated Hamada form"
+    },
+    {
+     "id": "capital-structure-i-12.7-p1-c3",
+     "section": "answer",
+     "criterion": "Handles edge cases named in the prompt or states assumptions",
+     "points": 33,
+     "guidance": "Handles edge cases named in the prompt or states assumptions"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "ku,kd,t=0.10,0.05,0.25\nfor de in (0,0.25,0.5,1,2):\n    ke=ku+de*(ku-kd)  # no tax\n    wacc=(ke+de*kd)/(1+de)\n    ke_tax=ku+de*(ku-kd)*(1-t)  # Hamada form with tax\n    wacc_tax=(ke_tax+de*kd*(1-t))/(1+de)\n    print(de,round(ke,4),round(wacc,4),round(ke_tax,4),round(wacc_tax,4))"
+   },
+   "sources": [
+    {
+     "title": "Principles of Corporate Finance",
+     "url": "https://www.mheducation.co.uk/higher-education/feature/brealey/principles-14",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "capital-structure-i-12.7-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "capital-structure-i-12.7-p2-c1",
+     "section": "answer",
+     "criterion": "Equity cost and spreads reprice; WACC does not fall mechanically",
+     "points": 34,
+     "guidance": "Equity cost and spreads reprice; WACC does not fall mechanically"
+    },
+    {
+     "id": "capital-structure-i-12.7-p2-c2",
+     "section": "answer",
+     "criterion": "Shield value versus high expected distress/underinvestment costs for this firm type",
+     "points": 33,
+     "guidance": "Shield value versus high expected distress/underinvestment costs for this firm type"
+    },
+    {
+     "id": "capital-structure-i-12.7-p2-c3",
+     "section": "answer",
+     "criterion": "Tax-shield usability in loss years; flexibility value",
+     "points": 33,
+     "guidance": "Tax-shield usability in loss years; flexibility value"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "(1) Equity cost and spreads reprice; WACC does not fall mechanically; (2) Shield value versus high expected distress/underinvestment costs for this firm type; (3) Tax-shield usability in loss years; flexibility value."
+   },
+   "sources": [
+    {
+     "title": "Principles of Corporate Finance",
+     "url": "https://www.mheducation.co.uk/higher-education/feature/brealey/principles-14",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "capital-structure-ii-12.8-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "capital-structure-ii-12.8-p1-c1",
+     "section": "answer",
+     "criterion": "Runs under pure-stdlib Python 3 without external packages",
+     "points": 34,
+     "guidance": "Runs under pure-stdlib Python 3 without external packages"
+    },
+    {
+     "id": "capital-structure-ii-12.8-p1-c2",
+     "section": "answer",
+     "criterion": "Produces the stated worked-example values within rounding",
+     "points": 33,
+     "guidance": "Produces the stated worked-example values within rounding"
+    },
+    {
+     "id": "capital-structure-ii-12.8-p1-c3",
+     "section": "answer",
+     "criterion": "Handles edge cases named in the prompt or states assumptions",
+     "points": 33,
+     "guidance": "Handles edge cases named in the prompt or states assumptions"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "def fund(need, internal, debt_cap):\n    deficit=max(0,need-internal)\n    debt=min(deficit,debt_cap)\n    return deficit, debt, deficit-debt\nprint(fund(300,180,200))  # (120, 120, 0)"
+   },
+   "sources": [
+    {
+     "title": "Principles of Corporate Finance",
+     "url": "https://www.mheducation.co.uk/higher-education/feature/brealey/principles-14",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "capital-structure-ii-12.8-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "capital-structure-ii-12.8-p2-c1",
+     "section": "answer",
+     "criterion": "Adverse selection/overvaluation signal",
+     "points": 25,
+     "guidance": "Adverse selection/overvaluation signal"
+    },
+    {
+     "id": "capital-structure-ii-12.8-p2-c2",
+     "section": "answer",
+     "criterion": "Acquisition overpayment expectation",
+     "points": 25,
+     "guidance": "Acquisition overpayment expectation"
+    },
+    {
+     "id": "capital-structure-ii-12.8-p2-c3",
+     "section": "answer",
+     "criterion": "Leverage-target/agency reassessment",
+     "points": 25,
+     "guidance": "Leverage-target/agency reassessment"
+    },
+    {
+     "id": "capital-structure-ii-12.8-p2-c4",
+     "section": "answer",
+     "criterion": "Evidence: deal terms, prior guidance, insider trading, subsequent performance",
+     "points": 25,
+     "guidance": "Evidence: deal terms, prior guidance, insider trading, subsequent performance"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "(1) Adverse selection/overvaluation signal; (2) Acquisition overpayment expectation; (3) Leverage-target/agency reassessment; (4) Evidence: deal terms, prior guidance, insider trading, subsequent performance."
+   },
+   "sources": [
+    {
+     "title": "Principles of Corporate Finance",
+     "url": "https://www.mheducation.co.uk/higher-education/feature/brealey/principles-14",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "payout-policy-12.9-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "payout-policy-12.9-p1-c1",
+     "section": "answer",
+     "criterion": "Runs under pure-stdlib Python 3 without external packages",
+     "points": 34,
+     "guidance": "Runs under pure-stdlib Python 3 without external packages"
+    },
+    {
+     "id": "payout-policy-12.9-p1-c2",
+     "section": "answer",
+     "criterion": "Produces the stated worked-example values within rounding",
+     "points": 33,
+     "guidance": "Produces the stated worked-example values within rounding"
+    },
+    {
+     "id": "payout-policy-12.9-p1-c3",
+     "section": "answer",
+     "criterion": "Handles edge cases named in the prompt or states assumptions",
+     "points": 33,
+     "guidance": "Handles edge cases named in the prompt or states assumptions"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "def compare(price,shares,ni,payout,rate=0.0):\n    div=payout/shares\n    retired=payout/price\n    eps_after=(ni-payout*rate)/(shares-retired)\n    return div, price-div, eps_after\nprint(compare(50,1000,200,100))"
+   },
+   "sources": [
+    {
+     "title": "Principles of Corporate Finance",
+     "url": "https://www.mheducation.co.uk/higher-education/feature/brealey/principles-14",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "payout-policy-12.9-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "payout-policy-12.9-p2-c1",
+     "section": "answer",
+     "criterion": "Leverage/distress effect of debt funding",
+     "points": 34,
+     "guidance": "Leverage/distress effect of debt funding"
+    },
+    {
+     "id": "payout-policy-12.9-p2-c2",
+     "section": "answer",
+     "criterion": "Whether cut capex was positive-NPV (value destruction) or waste (discipline)",
+     "points": 33,
+     "guidance": "Whether cut capex was positive-NPV (value destruction) or waste (discipline)"
+    },
+    {
+     "id": "payout-policy-12.9-p2-c3",
+     "section": "answer",
+     "criterion": "Price paid vs intrinsic value; net share count; signalling",
+     "points": 33,
+     "guidance": "Price paid vs intrinsic value; net share count; signalling"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "(1) Leverage/distress effect of debt funding; (2) Whether cut capex was positive-NPV (value destruction) or waste (discipline); (3) Price paid vs intrinsic value; net share count; signalling."
+   },
+   "sources": [
+    {
+     "title": "Principles of Corporate Finance",
+     "url": "https://www.mheducation.co.uk/higher-education/feature/brealey/principles-14",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "raising-capital-12.10-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "raising-capital-12.10-p1-c1",
+     "section": "answer",
+     "criterion": "Runs under pure-stdlib Python 3 without external packages",
+     "points": 34,
+     "guidance": "Runs under pure-stdlib Python 3 without external packages"
+    },
+    {
+     "id": "raising-capital-12.10-p1-c2",
+     "section": "answer",
+     "criterion": "Produces the stated worked-example values within rounding",
+     "points": 33,
+     "guidance": "Produces the stated worked-example values within rounding"
+    },
+    {
+     "id": "raising-capital-12.10-p1-c3",
+     "section": "answer",
+     "criterion": "Handles edge cases named in the prompt or states assumptions",
+     "points": 33,
+     "guidance": "Handles edge cases named in the prompt or states assumptions"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "def ipo(existing,new,offer,close):\n    return new*offer,(close-offer)*new,existing/(existing+new)\nprint(ipo(100,10,20,24))"
+   },
+   "sources": [
+    {
+     "title": "Principles of Corporate Finance",
+     "url": "https://www.mheducation.co.uk/higher-education/feature/brealey/principles-14",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "raising-capital-12.10-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "raising-capital-12.10-p2-c1",
+     "section": "answer",
+     "criterion": "Staging prices uncertainty and preserves abandonment",
+     "points": 34,
+     "guidance": "Staging prices uncertainty and preserves abandonment"
+    },
+    {
+     "id": "raising-capital-12.10-p2-c2",
+     "section": "answer",
+     "criterion": "Milestone design, tranche triggers, board/control terms",
+     "points": 33,
+     "guidance": "Milestone design, tranche triggers, board/control terms"
+    },
+    {
+     "id": "raising-capital-12.10-p2-c3",
+     "section": "answer",
+     "criterion": "Compromise: larger first tranche with milestone-based ratchets",
+     "points": 33,
+     "guidance": "Compromise: larger first tranche with milestone-based ratchets"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "(1) Staging prices uncertainty and preserves abandonment; (2) Milestone design, tranche triggers, board/control terms; (3) Compromise: larger first tranche with milestone-based ratchets."
+   },
+   "sources": [
+    {
+     "title": "Principles of Corporate Finance",
+     "url": "https://www.mheducation.co.uk/higher-education/feature/brealey/principles-14",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "mergers-acquisitions-12.11-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "mergers-acquisitions-12.11-p1-c1",
+     "section": "answer",
+     "criterion": "Runs under pure-stdlib Python 3 without external packages",
+     "points": 34,
+     "guidance": "Runs under pure-stdlib Python 3 without external packages"
+    },
+    {
+     "id": "mergers-acquisitions-12.11-p1-c2",
+     "section": "answer",
+     "criterion": "Produces the stated worked-example values within rounding",
+     "points": 33,
+     "guidance": "Produces the stated worked-example values within rounding"
+    },
+    {
+     "id": "mergers-acquisitions-12.11-p1-c3",
+     "section": "answer",
+     "criterion": "Handles edge cases named in the prompt or states assumptions",
+     "points": 33,
+     "guidance": "Handles edge cases named in the prompt or states assumptions"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "def acq_gain(syn,premium): return syn-premium\nprint([acq_gain(s,150) for s in (90,120,150,180,240)])\nprint('lbo exit equity', 900-(500-200))"
+   },
+   "sources": [
+    {
+     "title": "Principles of Corporate Finance",
+     "url": "https://www.mheducation.co.uk/higher-education/feature/brealey/principles-14",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "mergers-acquisitions-12.11-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "mergers-acquisitions-12.11-p2-c1",
+     "section": "answer",
+     "criterion": "Mechanism and margin on revenue synergy; churn/dis-synergy",
+     "points": 25,
+     "guidance": "Mechanism and margin on revenue synergy; churn/dis-synergy"
+    },
+    {
+     "id": "mergers-acquisitions-12.11-p2-c2",
+     "section": "answer",
+     "criterion": "Premium versus synergy under downside case; walk-away price",
+     "points": 25,
+     "guidance": "Premium versus synergy under downside case; walk-away price"
+    },
+    {
+     "id": "mergers-acquisitions-12.11-p2-c3",
+     "section": "answer",
+     "criterion": "Consideration form, financing, integration owner and costs",
+     "points": 25,
+     "guidance": "Consideration form, financing, integration owner and costs"
+    },
+    {
+     "id": "mergers-acquisitions-12.11-p2-c4",
+     "section": "answer",
+     "criterion": "Alternatives: partnership, minority stake, organic build",
+     "points": 25,
+     "guidance": "Alternatives: partnership, minority stake, organic build"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "(1) Mechanism and margin on revenue synergy; churn/dis-synergy; (2) Premium versus synergy under downside case; walk-away price; (3) Consideration form, financing, integration owner and costs; (4) Alternatives: partnership, minority stake, organic build."
+   },
+   "sources": [
+    {
+     "title": "Principles of Corporate Finance",
+     "url": "https://www.mheducation.co.uk/higher-education/feature/brealey/principles-14",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "corporate-governance-agency-12.12-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "corporate-governance-agency-12.12-p1-c1",
+     "section": "answer",
+     "criterion": "Runs under pure-stdlib Python 3 without external packages",
+     "points": 34,
+     "guidance": "Runs under pure-stdlib Python 3 without external packages"
+    },
+    {
+     "id": "corporate-governance-agency-12.12-p1-c2",
+     "section": "answer",
+     "criterion": "Produces the stated worked-example values within rounding",
+     "points": 33,
+     "guidance": "Produces the stated worked-example values within rounding"
+    },
+    {
+     "id": "corporate-governance-agency-12.12-p1-c3",
+     "section": "answer",
+     "criterion": "Handles edge cases named in the prompt or states assumptions",
+     "points": 33,
+     "guidance": "Handles edge cases named in the prompt or states assumptions"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "def ceo_wealth(price, strike=50, options=100000, salary=1e6, bonus=1e6):\n    return salary+bonus+options*max(0,price-strike)\nfor p in (40,50,60,80): print(p, ceo_wealth(p))"
+   },
+   "sources": [
+    {
+     "title": "Principles of Corporate Finance",
+     "url": "https://www.mheducation.co.uk/higher-education/feature/brealey/principles-14",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "corporate-governance-agency-12.12-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "corporate-governance-agency-12.12-p2-c1",
+     "section": "answer",
+     "criterion": "Metrics resistant to buyback/cycle gaming (ROIC, relative TSR)",
+     "points": 34,
+     "guidance": "Metrics resistant to buyback/cycle gaming (ROIC, relative TSR)"
+    },
+    {
+     "id": "corporate-governance-agency-12.12-p2-c2",
+     "section": "answer",
+     "criterion": "Vesting/holding/clawback terms",
+     "points": 33,
+     "guidance": "Vesting/holding/clawback terms"
+    },
+    {
+     "id": "corporate-governance-agency-12.12-p2-c3",
+     "section": "answer",
+     "criterion": "Cap and downside exposure; peer group discipline",
+     "points": 33,
+     "guidance": "Cap and downside exposure; peer group discipline"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "(1) Metrics resistant to buyback/cycle gaming (ROIC, relative TSR); (2) Vesting/holding/clawback terms; (3) Cap and downside exposure; peer group discipline."
+   },
+   "sources": [
+    {
+     "title": "Principles of Corporate Finance",
+     "url": "https://www.mheducation.co.uk/higher-education/feature/brealey/principles-14",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "real-options-12.13-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "real-options-12.13-p1-c1",
+     "section": "answer",
+     "criterion": "Runs under pure-stdlib Python 3 without external packages",
+     "points": 34,
+     "guidance": "Runs under pure-stdlib Python 3 without external packages"
+    },
+    {
+     "id": "real-options-12.13-p1-c2",
+     "section": "answer",
+     "criterion": "Produces the stated worked-example values within rounding",
+     "points": 33,
+     "guidance": "Produces the stated worked-example values within rounding"
+    },
+    {
+     "id": "real-options-12.13-p1-c3",
+     "section": "answer",
+     "criterion": "Handles edge cases named in the prompt or states assumptions",
+     "points": 33,
+     "guidance": "Handles edge cases named in the prompt or states assumptions"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "def defer(vg,vb,p,inv=100,r=0.10):\n    return (p*max(vg-inv,0)+(1-p)*max(vb-inv,0))/(1+r)\nfor vg in (120,140,160): print(vg, round(defer(vg,70,0.5),2))"
+   },
+   "sources": [
+    {
+     "title": "Principles of Corporate Finance",
+     "url": "https://www.mheducation.co.uk/higher-education/feature/brealey/principles-14",
+     "kind": "textbook"
+    },
+    {
+     "title": "Options, Futures, and Other Derivatives",
+     "url": "https://www.pearson.com/en-ca/subject-catalog/p/options-futures-and-other-derivatives/P200000005938?view=educator",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "real-options-12.13-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "real-options-12.13-p2-c1",
+     "section": "answer",
+     "criterion": "Named options: defer/expand/abandon with triggers and expiry",
+     "points": 34,
+     "guidance": "Named options: defer/expand/abandon with triggers and expiry"
+    },
+    {
+     "id": "real-options-12.13-p2-c2",
+     "section": "answer",
+     "criterion": "Volatility/uncertainty source; pre-emption and forgone cash flows",
+     "points": 33,
+     "guidance": "Volatility/uncertainty source; pre-emption and forgone cash flows"
+    },
+    {
+     "id": "real-options-12.13-p2-c3",
+     "section": "answer",
+     "criterion": "Decision-tree valuation with consistent discounting; review plan",
+     "points": 33,
+     "guidance": "Decision-tree valuation with consistent discounting; review plan"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "(1) Named options: defer/expand/abandon with triggers and expiry; (2) Volatility/uncertainty source; pre-emption and forgone cash flows; (3) Decision-tree valuation with consistent discounting; review plan."
+   },
+   "sources": [
+    {
+     "title": "Principles of Corporate Finance",
+     "url": "https://www.mheducation.co.uk/higher-education/feature/brealey/principles-14",
+     "kind": "textbook"
+    },
+    {
+     "title": "Options, Futures, and Other Derivatives",
+     "url": "https://www.pearson.com/en-ca/subject-catalog/p/options-futures-and-other-derivatives/P200000005938?view=educator",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "accounting-standards-audit-12.14-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "accounting-standards-audit-12.14-p1-c1",
+     "section": "answer",
+     "criterion": "Runs under pure-stdlib Python 3 without external packages",
+     "points": 34,
+     "guidance": "Runs under pure-stdlib Python 3 without external packages"
+    },
+    {
+     "id": "accounting-standards-audit-12.14-p1-c2",
+     "section": "answer",
+     "criterion": "Produces the stated worked-example values within rounding",
+     "points": 33,
+     "guidance": "Produces the stated worked-example values within rounding"
+    },
+    {
+     "id": "accounting-standards-audit-12.14-p1-c3",
+     "section": "answer",
+     "criterion": "Handles edge cases named in the prompt or states assumptions",
+     "points": 33,
+     "guidance": "Handles edge cases named in the prompt or states assumptions"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "def path(capitalize):\n    asset=60 if capitalize else 0; out=[]\n    for yr in range(1,6):\n        exp=12 if capitalize else (60 if yr==1 else 0)\n        asset=max(0,asset-12) if capitalize else 0\n        out.append((yr,exp,asset))\n    return out\ncap,exp=path(True),path(False)\nfor (yr,e1,a1),(_,e2,a2) in zip(cap,exp):\n    print(yr,'expense cap/exp',e1,e2,'asset',a1,a2,'pre-tax profit diff (cap-exp)',e2-e1)"
+   },
+   "sources": [
+    {
+     "title": "FASB Accounting Standards Codification (US GAAP)",
+     "url": "https://fasb.org/page/pageContent?pageId=/staticpages/accounting-standards-updates-issued--content.html",
+     "kind": "official-doc"
+    },
+    {
+     "title": "IFRS Accounting Standards (IASB)",
+     "url": "https://www.ifrs.org/issued-standards/list-of-standards/ias-2-inventories/.",
+     "kind": "official-doc"
+    },
+    {
+     "title": "Principles of Corporate Finance",
+     "url": "https://www.mheducation.co.uk/higher-education/feature/brealey/principles-14",
+     "kind": "textbook"
+    },
+    {
+     "title": "PCAOB Auditing Standards",
+     "url": "http://assets.pcaobus.org/pcaob-dev/docs/default-source/standards/documents/auditing_standards_audits_fybeginning_on_or_after_december_15_2025.pdf",
+     "kind": "official-doc"
+    },
+    {
+     "title": "SEC Administrative Proceeding: Arthur Andersen LLP (Waste Management audits)",
+     "url": "https://www.sec.gov/enforcement-litigation/administrative-proceedings/34-44444",
+     "kind": "official-doc"
+    },
+    {
+     "title": "FRC Final Settlement Decision Notices: KPMG audits of Carillion plc",
+     "url": "https://www.frc.org.uk/news-and-events/news/2024/05/publication-of-final-settlement-decision-notices-in-respect-of-kpmg-and-two-former-partners/",
+     "kind": "official-doc"
+    }
+   ]
+  },
+  {
+   "promptId": "accounting-standards-audit-12.14-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "accounting-standards-audit-12.14-p2-c1",
+     "section": "answer",
+     "criterion": "Development capitalization adjustment to profit/assets, including US GAAP software exceptions (ASC 350-40, ASC 985-20) before assuming full expensing",
+     "points": 34,
+     "guidance": "Development capitalization adjustment to profit/assets, including US GAAP software exceptions (ASC 350-40, ASC 985-20) before assuming full expensing"
+    },
+    {
+     "id": "accounting-standards-audit-12.14-p2-c2",
+     "section": "answer",
+     "criterion": "Inventory, impairment, lease/policy differences",
+     "points": 33,
+     "guidance": "Inventory, impairment, lease/policy differences"
+    },
+    {
+     "id": "accounting-standards-audit-12.14-p2-c3",
+     "section": "answer",
+     "criterion": "Cash-flow comparison as cross-check; note disclosures",
+     "points": 33,
+     "guidance": "Cash-flow comparison as cross-check; note disclosures"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "(1) Development capitalization adjustment to profit/assets, including US GAAP software exceptions (ASC 350-40, ASC 985-20) before assuming full expensing; (2) Inventory, impairment, lease/policy differences; (3) Cash-flow comparison as cross-check; note disclosures."
+   },
+   "sources": [
+    {
+     "title": "FASB Accounting Standards Codification (US GAAP)",
+     "url": "https://fasb.org/page/pageContent?pageId=/staticpages/accounting-standards-updates-issued--content.html",
+     "kind": "official-doc"
+    },
+    {
+     "title": "IFRS Accounting Standards (IASB)",
+     "url": "https://www.ifrs.org/issued-standards/list-of-standards/ias-2-inventories/.",
+     "kind": "official-doc"
+    },
+    {
+     "title": "Principles of Corporate Finance",
+     "url": "https://www.mheducation.co.uk/higher-education/feature/brealey/principles-14",
+     "kind": "textbook"
+    },
+    {
+     "title": "PCAOB Auditing Standards",
+     "url": "http://assets.pcaobus.org/pcaob-dev/docs/default-source/standards/documents/auditing_standards_audits_fybeginning_on_or_after_december_15_2025.pdf",
+     "kind": "official-doc"
+    },
+    {
+     "title": "SEC Administrative Proceeding: Arthur Andersen LLP (Waste Management audits)",
+     "url": "https://www.sec.gov/enforcement-litigation/administrative-proceedings/34-44444",
+     "kind": "official-doc"
+    },
+    {
+     "title": "FRC Final Settlement Decision Notices: KPMG audits of Carillion plc",
+     "url": "https://www.frc.org.uk/news-and-events/news/2024/05/publication-of-final-settlement-decision-notices-in-respect-of-kpmg-and-two-former-partners/",
+     "kind": "official-doc"
+    }
+   ]
+  }
+ ]
+}

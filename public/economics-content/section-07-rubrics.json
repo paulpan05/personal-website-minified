@@ -1,0 +1,1001 @@
+{
+ "section": 7,
+ "RUBRICS": [
+  {
+   "promptId": "labor-supply-taxes-transfers-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "labor-supply-taxes-transfers-p1-c1",
+     "section": "answer",
+     "criterion": "Adds tax and withdrawal",
+     "points": 34,
+     "guidance": "Adds tax and withdrawal"
+    },
+    {
+     "id": "labor-supply-taxes-transfers-p1-c2",
+     "section": "answer",
+     "criterion": "Multiplies by one minus EMTR",
+     "points": 33,
+     "guidance": "Multiplies by one minus EMTR"
+    },
+    {
+     "id": "labor-supply-taxes-transfers-p1-c3",
+     "section": "answer",
+     "criterion": "Contrasts statutory rate",
+     "points": 33,
+     "guidance": "Contrasts statutory rate"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "EMTR 57 percent; keeps 10.75."
+   },
+   "sources": [
+    {
+     "title": "Labor Economics",
+     "url": "https://qastg.mheducation.com/highered/product/labor-economics-borjas.html",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "labor-supply-taxes-transfers-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "labor-supply-taxes-transfers-p2-c1",
+     "section": "answer",
+     "criterion": "Separates participation and hours",
+     "points": 34,
+     "guidance": "Separates participation and hours"
+    },
+    {
+     "id": "labor-supply-taxes-transfers-p2-c2",
+     "section": "answer",
+     "criterion": "Notes cost and eligibility rise",
+     "points": 33,
+     "guidance": "Notes cost and eligibility rise"
+    },
+    {
+     "id": "labor-supply-taxes-transfers-p2-c3",
+     "section": "answer",
+     "criterion": "Attributes elasticities to group and horizon",
+     "points": 33,
+     "guidance": "Attributes elasticities to group and horizon"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Better incentives in phase-out range, higher spending, wider eligibility."
+   },
+   "sources": [
+    {
+     "title": "Labor Economics",
+     "url": "https://qastg.mheducation.com/highered/product/labor-economics-borjas.html",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "labor-demand-elasticity-automation-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "labor-demand-elasticity-automation-p1-c1",
+     "section": "answer",
+     "criterion": "Multiplies elasticity by cost change",
+     "points": 34,
+     "guidance": "Multiplies elasticity by cost change"
+    },
+    {
+     "id": "labor-demand-elasticity-automation-p1-c2",
+     "section": "answer",
+     "criterion": "Signs negative",
+     "points": 33,
+     "guidance": "Signs negative"
+    },
+    {
+     "id": "labor-demand-elasticity-automation-p1-c3",
+     "section": "answer",
+     "criterion": "Attributes gap to capital adjustment",
+     "points": 33,
+     "guidance": "Attributes gap to capital adjustment"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Short run -1.8 percent; long run -5.4 percent."
+   },
+   "sources": [
+    {
+     "title": "Labor Economics",
+     "url": "https://qastg.mheducation.com/highered/product/labor-economics-borjas.html",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "labor-demand-elasticity-automation-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "labor-demand-elasticity-automation-p2-c1",
+     "section": "answer",
+     "criterion": "Standard library only",
+     "points": 34,
+     "guidance": "Standard library only"
+    },
+    {
+     "id": "labor-demand-elasticity-automation-p2-c2",
+     "section": "answer",
+     "criterion": "Labels horizon",
+     "points": 33,
+     "guidance": "Labels horizon"
+    },
+    {
+     "id": "labor-demand-elasticity-automation-p2-c3",
+     "section": "answer",
+     "criterion": "Handles zero change",
+     "points": 33,
+     "guidance": "Handles zero change"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Loop over label-elasticity pairs, print product."
+   },
+   "sources": [
+    {
+     "title": "Labor Economics",
+     "url": "https://qastg.mheducation.com/highered/product/labor-economics-borjas.html",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "human-capital-schooling-signaling-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "human-capital-schooling-signaling-p1-c1",
+     "section": "answer",
+     "criterion": "Annuity formula",
+     "points": 34,
+     "guidance": "Annuity formula"
+    },
+    {
+     "id": "human-capital-schooling-signaling-p1-c2",
+     "section": "answer",
+     "criterion": "Compares PV with cost",
+     "points": 33,
+     "guidance": "Compares PV with cost"
+    },
+    {
+     "id": "human-capital-schooling-signaling-p1-c3",
+     "section": "answer",
+     "criterion": "Hurdle dependence",
+     "points": 33,
+     "guidance": "Hurdle dependence"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Factor about 13.59; PV about 20,385; positive."
+   },
+   "sources": [
+    {
+     "title": "Labor Economics",
+     "url": "https://qastg.mheducation.com/highered/product/labor-economics-borjas.html",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "human-capital-schooling-signaling-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "human-capital-schooling-signaling-p2-c1",
+     "section": "answer",
+     "criterion": "Selection and signaling",
+     "points": 34,
+     "guidance": "Selection and signaling"
+    },
+    {
+     "id": "human-capital-schooling-signaling-p2-c2",
+     "section": "answer",
+     "criterion": "Margin and compliers",
+     "points": 33,
+     "guidance": "Margin and compliers"
+    },
+    {
+     "id": "human-capital-schooling-signaling-p2-c3",
+     "section": "answer",
+     "criterion": "Private versus social return",
+     "points": 33,
+     "guidance": "Private versus social return"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Raw gaps mix channels; marginal students differ."
+   },
+   "sources": [
+    {
+     "title": "Labor Economics",
+     "url": "https://qastg.mheducation.com/highered/product/labor-economics-borjas.html",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "wage-distribution-inequality-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "wage-distribution-inequality-p1-c1",
+     "section": "answer",
+     "criterion": "Three ratios",
+     "points": 50,
+     "guidance": "Three ratios"
+    },
+    {
+     "id": "wage-distribution-inequality-p1-c2",
+     "section": "answer",
+     "criterion": "Upper versus lower half",
+     "points": 50,
+     "guidance": "Upper versus lower half"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "4.29, 2.50, 1.71; upper dominates."
+   },
+   "sources": [
+    {
+     "title": "Labor Economics",
+     "url": "https://qastg.mheducation.com/highered/product/labor-economics-borjas.html",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "wage-distribution-inequality-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "wage-distribution-inequality-p2-c1",
+     "section": "answer",
+     "criterion": "Standard library",
+     "points": 34,
+     "guidance": "Standard library"
+    },
+    {
+     "id": "wage-distribution-inequality-p2-c2",
+     "section": "answer",
+     "criterion": "Percentile convention documented",
+     "points": 33,
+     "guidance": "Percentile convention documented"
+    },
+    {
+     "id": "wage-distribution-inequality-p2-c3",
+     "section": "answer",
+     "criterion": "Empty-input guard",
+     "points": 33,
+     "guidance": "Empty-input guard"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Sort, index percentiles, divide."
+   },
+   "sources": [
+    {
+     "title": "Labor Economics",
+     "url": "https://qastg.mheducation.com/highered/product/labor-economics-borjas.html",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "monopsony-minimum-wages-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "monopsony-minimum-wages-p1-c1",
+     "section": "answer",
+     "criterion": "Divides floor by median",
+     "points": 50,
+     "guidance": "Divides floor by median"
+    },
+    {
+     "id": "monopsony-minimum-wages-p1-c2",
+     "section": "answer",
+     "criterion": "Links bite to margins",
+     "points": 50,
+     "guidance": "Links bite to margins"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "0.50 to 0.75; more bound, larger effects."
+   },
+   "sources": [
+    {
+     "title": "Labor Economics",
+     "url": "https://qastg.mheducation.com/highered/product/labor-economics-borjas.html",
+     "kind": "textbook"
+    },
+    {
+     "title": "The Effect of Minimum Wages on Low-Wage Jobs",
+     "url": "https://ideas.repec.org/a/oup/qjecon/v134y2019i3p1405-1454..html",
+     "kind": "paper"
+    },
+    {
+     "title": "The Minimum Wage, Fringe Benefits, and Worker Welfare",
+     "url": "https://www.nber.org/papers/w24635",
+     "kind": "preprint"
+    },
+    {
+     "title": "Myth or measurement: What does the new minimum wage research say about minimum wages and job loss in the United States?",
+     "url": "https://ideas.repec.org/a/bla/indres/v61y2022i4p384-417.html",
+     "kind": "paper"
+    }
+   ]
+  },
+  {
+   "promptId": "monopsony-minimum-wages-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "monopsony-minimum-wages-p2-c1",
+     "section": "answer",
+     "criterion": "Bite, horizon, group, margin",
+     "points": 34,
+     "guidance": "Bite, horizon, group, margin"
+    },
+    {
+     "id": "monopsony-minimum-wages-p2-c2",
+     "section": "answer",
+     "criterion": "Pre-trends and controls",
+     "points": 33,
+     "guidance": "Pre-trends and controls"
+    },
+    {
+     "id": "monopsony-minimum-wages-p2-c3",
+     "section": "answer",
+     "criterion": "Hours, fringes, prices",
+     "points": 33,
+     "guidance": "Hours, fringes, prices"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Separate headcount from other margins, match bite."
+   },
+   "sources": [
+    {
+     "title": "Labor Economics",
+     "url": "https://qastg.mheducation.com/highered/product/labor-economics-borjas.html",
+     "kind": "textbook"
+    },
+    {
+     "title": "The Effect of Minimum Wages on Low-Wage Jobs",
+     "url": "https://ideas.repec.org/a/oup/qjecon/v134y2019i3p1405-1454..html",
+     "kind": "paper"
+    },
+    {
+     "title": "The Minimum Wage, Fringe Benefits, and Worker Welfare",
+     "url": "https://www.nber.org/papers/w24635",
+     "kind": "preprint"
+    },
+    {
+     "title": "Myth or measurement: What does the new minimum wage research say about minimum wages and job loss in the United States?",
+     "url": "https://ideas.repec.org/a/bla/indres/v61y2022i4p384-417.html",
+     "kind": "paper"
+    }
+   ]
+  },
+  {
+   "promptId": "discrimination-taste-statistical-audit-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "discrimination-taste-statistical-audit-p1-c1",
+     "section": "answer",
+     "criterion": "Subtracts rates",
+     "points": 34,
+     "guidance": "Subtracts rates"
+    },
+    {
+     "id": "discrimination-taste-statistical-audit-p1-c2",
+     "section": "answer",
+     "criterion": "Divides rates",
+     "points": 33,
+     "guidance": "Divides rates"
+    },
+    {
+     "id": "discrimination-taste-statistical-audit-p1-c3",
+     "section": "answer",
+     "criterion": "Limits claim to callback stage",
+     "points": 33,
+     "guidance": "Limits claim to callback stage"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "3 points; ratio 1.5; callback treatment for studied jobs."
+   },
+   "sources": [
+    {
+     "title": "Labor Economics",
+     "url": "https://qastg.mheducation.com/highered/product/labor-economics-borjas.html",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "discrimination-taste-statistical-audit-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "discrimination-taste-statistical-audit-p2-c1",
+     "section": "answer",
+     "criterion": "Names unobservables in residual",
+     "points": 34,
+     "guidance": "Names unobservables in residual"
+    },
+    {
+     "id": "discrimination-taste-statistical-audit-p2-c2",
+     "section": "answer",
+     "criterion": "Notes explained part may embed earlier inequality",
+     "points": 33,
+     "guidance": "Notes explained part may embed earlier inequality"
+    },
+    {
+     "id": "discrimination-taste-statistical-audit-p2-c3",
+     "section": "answer",
+     "criterion": "Proposes audit or design-based evidence",
+     "points": 33,
+     "guidance": "Proposes audit or design-based evidence"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Residual is descriptive; audits identify stage-specific treatment."
+   },
+   "sources": [
+    {
+     "title": "Labor Economics",
+     "url": "https://qastg.mheducation.com/highered/product/labor-economics-borjas.html",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "unions-bargaining-strikes-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "unions-bargaining-strikes-p1-c1",
+     "section": "answer",
+     "criterion": "Divides wages",
+     "points": 34,
+     "guidance": "Divides wages"
+    },
+    {
+     "id": "unions-bargaining-strikes-p1-c2",
+     "section": "answer",
+     "criterion": "Takes log ratio",
+     "points": 33,
+     "guidance": "Takes log ratio"
+    },
+    {
+     "id": "unions-bargaining-strikes-p1-c3",
+     "section": "answer",
+     "criterion": "Names worker or firm selection",
+     "points": 33,
+     "guidance": "Names worker or firm selection"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "20 percent; log about 0.182."
+   },
+   "sources": [
+    {
+     "title": "Labor Economics",
+     "url": "https://qastg.mheducation.com/highered/product/labor-economics-borjas.html",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "unions-bargaining-strikes-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "unions-bargaining-strikes-p2-c1",
+     "section": "answer",
+     "criterion": "Separates density from coverage",
+     "points": 34,
+     "guidance": "Separates density from coverage"
+    },
+    {
+     "id": "unions-bargaining-strikes-p2-c2",
+     "section": "answer",
+     "criterion": "States coordination externality",
+     "points": 33,
+     "guidance": "States coordination externality"
+    },
+    {
+     "id": "unions-bargaining-strikes-p2-c3",
+     "section": "answer",
+     "criterion": "Notes outsider employment margin",
+     "points": 33,
+     "guidance": "Notes outsider employment margin"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Sectoral systems compress more and cover more, with less firm-level adjustment."
+   },
+   "sources": [
+    {
+     "title": "Labor Economics",
+     "url": "https://qastg.mheducation.com/highered/product/labor-economics-borjas.html",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "unemployment-search-matching-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "unemployment-search-matching-p1-c1",
+     "section": "answer",
+     "criterion": "Applies flow formula",
+     "points": 50,
+     "guidance": "Applies flow formula"
+    },
+    {
+     "id": "unemployment-search-matching-p1-c2",
+     "section": "answer",
+     "criterion": "Inverts job-finding rate",
+     "points": 50,
+     "guidance": "Inverts job-finding rate"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "u=5 percent; duration about 3.5 months."
+   },
+   "sources": [
+    {
+     "title": "Labor Economics",
+     "url": "https://qastg.mheducation.com/highered/product/labor-economics-borjas.html",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "unemployment-search-matching-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "unemployment-search-matching-p2-c1",
+     "section": "answer",
+     "criterion": "Standard library only",
+     "points": 34,
+     "guidance": "Standard library only"
+    },
+    {
+     "id": "unemployment-search-matching-p2-c2",
+     "section": "answer",
+     "criterion": "Shows convergence",
+     "points": 33,
+     "guidance": "Shows convergence"
+    },
+    {
+     "id": "unemployment-search-matching-p2-c3",
+     "section": "answer",
+     "criterion": "Labels rates monthly",
+     "points": 33,
+     "guidance": "Labels rates monthly"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Iterate the recurrence; converges near 0.05."
+   },
+   "sources": [
+    {
+     "title": "Labor Economics",
+     "url": "https://qastg.mheducation.com/highered/product/labor-economics-borjas.html",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "immigration-mobility-local-labor-markets-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "immigration-mobility-local-labor-markets-p1-c1",
+     "section": "answer",
+     "criterion": "Divides by elasticity",
+     "points": 50,
+     "guidance": "Divides by elasticity"
+    },
+    {
+     "id": "immigration-mobility-local-labor-markets-p1-c2",
+     "section": "answer",
+     "criterion": "Names capital and product-mix adjustment",
+     "points": 50,
+     "guidance": "Names capital and product-mix adjustment"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "About -2 percent short run."
+   },
+   "sources": [
+    {
+     "title": "Labor Economics",
+     "url": "https://qastg.mheducation.com/highered/product/labor-economics-borjas.html",
+     "kind": "textbook"
+    },
+    {
+     "title": "Immigration Economics by George J. Borjas: A Review Essay",
+     "url": "https://www.aeaweb.org/articles?id=10.1257/jel.20151248",
+     "kind": "paper"
+    }
+   ]
+  },
+  {
+   "promptId": "immigration-mobility-local-labor-markets-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "immigration-mobility-local-labor-markets-p2-c1",
+     "section": "answer",
+     "criterion": "Names skill cell",
+     "points": 34,
+     "guidance": "Names skill cell"
+    },
+    {
+     "id": "immigration-mobility-local-labor-markets-p2-c2",
+     "section": "answer",
+     "criterion": "Asks mobility and capital horizon",
+     "points": 33,
+     "guidance": "Asks mobility and capital horizon"
+    },
+    {
+     "id": "immigration-mobility-local-labor-markets-p2-c3",
+     "section": "answer",
+     "criterion": "Separates rents and fiscal effects",
+     "points": 33,
+     "guidance": "Separates rents and fiscal effects"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Without those qualifiers the number has no estimand."
+   },
+   "sources": [
+    {
+     "title": "Labor Economics",
+     "url": "https://qastg.mheducation.com/highered/product/labor-economics-borjas.html",
+     "kind": "textbook"
+    },
+    {
+     "title": "Immigration Economics by George J. Borjas: A Review Essay",
+     "url": "https://www.aeaweb.org/articles?id=10.1257/jel.20151248",
+     "kind": "paper"
+    }
+   ]
+  },
+  {
+   "promptId": "education-production-school-finance-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "education-production-school-finance-p1-c1",
+     "section": "answer",
+     "criterion": "Divides gain by thousands spent",
+     "points": 50,
+     "guidance": "Divides gain by thousands spent"
+    },
+    {
+     "id": "education-production-school-finance-p1-c2",
+     "section": "answer",
+     "criterion": "Notes setting transportability",
+     "points": 50,
+     "guidance": "Notes setting transportability"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "A 0.06, B 0.10 SD per 1,000; B ahead on these numbers."
+   },
+   "sources": [
+    {
+     "title": "Public Finance and Public Policy",
+     "url": "https://economics.mit.edu/people/faculty/jonathan-gruber/books-and-manuscripts",
+     "kind": "textbook"
+    },
+    {
+     "title": "The Tennessee Study of Class Size in the Early School Grades",
+     "url": "https://edsource.org/wp-content/uploads/old/STAR.pdf?ref=adiutor.co",
+     "kind": "paper"
+    },
+    {
+     "title": "Measuring the Impacts of Teachers I and II",
+     "url": "https://www.aeaweb.org/articles?id=10.1257/aer.104.9.2593",
+     "kind": "paper"
+    }
+   ]
+  },
+  {
+   "promptId": "education-production-school-finance-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "education-production-school-finance-p2-c1",
+     "section": "answer",
+     "criterion": "Scopes STAR to early grades",
+     "points": 34,
+     "guidance": "Scopes STAR to early grades"
+    },
+    {
+     "id": "education-production-school-finance-p2-c2",
+     "section": "answer",
+     "criterion": "Models hiring quality response",
+     "points": 33,
+     "guidance": "Models hiring quality response"
+    },
+    {
+     "id": "education-production-school-finance-p2-c3",
+     "section": "answer",
+     "criterion": "Compares tutoring alternative",
+     "points": 33,
+     "guidance": "Compares tutoring alternative"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Universal cuts are costly and dilute hiring; targeted versions fit evidence better."
+   },
+   "sources": [
+    {
+     "title": "Public Finance and Public Policy",
+     "url": "https://economics.mit.edu/people/faculty/jonathan-gruber/books-and-manuscripts",
+     "kind": "textbook"
+    },
+    {
+     "title": "The Tennessee Study of Class Size in the Early School Grades",
+     "url": "https://edsource.org/wp-content/uploads/old/STAR.pdf?ref=adiutor.co",
+     "kind": "paper"
+    },
+    {
+     "title": "Measuring the Impacts of Teachers I and II",
+     "url": "https://www.aeaweb.org/articles?id=10.1257/aer.104.9.2593",
+     "kind": "paper"
+    }
+   ]
+  },
+  {
+   "promptId": "health-insurance-selection-moral-hazard-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "health-insurance-selection-moral-hazard-p1-c1",
+     "section": "answer",
+     "criterion": "Weights expected claims",
+     "points": 50,
+     "guidance": "Weights expected claims"
+    },
+    {
+     "id": "health-insurance-selection-moral-hazard-p1-c2",
+     "section": "answer",
+     "criterion": "Recomputes with sick only",
+     "points": 50,
+     "guidance": "Recomputes with sick only"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Average 2,360; sick-only 6,000."
+   },
+   "sources": [
+    {
+     "title": "Public Finance and Public Policy",
+     "url": "https://economics.mit.edu/people/faculty/jonathan-gruber/books-and-manuscripts",
+     "kind": "textbook"
+    },
+    {
+     "title": "Health insurance and the demand for medical care: evidence from a randomized experiment",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10046806/",
+     "kind": "paper"
+    },
+    {
+     "title": "The Oregon Health Insurance Experiment: Evidence from the First Year",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3535298/",
+     "kind": "paper"
+    }
+   ]
+  },
+  {
+   "promptId": "health-insurance-selection-moral-hazard-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "health-insurance-selection-moral-hazard-p2-c1",
+     "section": "answer",
+     "criterion": "Pairs rating rules with mandate or subsidies",
+     "points": 34,
+     "guidance": "Pairs rating rules with mandate or subsidies"
+    },
+    {
+     "id": "health-insurance-selection-moral-hazard-p2-c2",
+     "section": "answer",
+     "criterion": "Adds risk adjustment or reinsurance",
+     "points": 33,
+     "guidance": "Adds risk adjustment or reinsurance"
+    },
+    {
+     "id": "health-insurance-selection-moral-hazard-p2-c3",
+     "section": "answer",
+     "criterion": "Separates coverage from premium effects",
+     "points": 33,
+     "guidance": "Separates coverage from premium effects"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Stabilizers must keep healthy in and compensate plans for sick enrollees."
+   },
+   "sources": [
+    {
+     "title": "Public Finance and Public Policy",
+     "url": "https://economics.mit.edu/people/faculty/jonathan-gruber/books-and-manuscripts",
+     "kind": "textbook"
+    },
+    {
+     "title": "Health insurance and the demand for medical care: evidence from a randomized experiment",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10046806/",
+     "kind": "paper"
+    },
+    {
+     "title": "The Oregon Health Insurance Experiment: Evidence from the First Year",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3535298/",
+     "kind": "paper"
+    }
+   ]
+  },
+  {
+   "promptId": "health-systems-provider-payment-pharma-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "health-systems-provider-payment-pharma-p1-c1",
+     "section": "answer",
+     "criterion": "Subtracts marginal cost",
+     "points": 50,
+     "guidance": "Subtracts marginal cost"
+    },
+    {
+     "id": "health-systems-provider-payment-pharma-p1-c2",
+     "section": "answer",
+     "criterion": "Names reward versus access",
+     "points": 50,
+     "guidance": "Names reward versus access"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Markups 195 and 20; lower price expands access, cuts reward."
+   },
+   "sources": [
+    {
+     "title": "Public Finance and Public Policy",
+     "url": "https://economics.mit.edu/people/faculty/jonathan-gruber/books-and-manuscripts",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "health-systems-provider-payment-pharma-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "health-systems-provider-payment-pharma-p2-c1",
+     "section": "answer",
+     "criterion": "Matches scheme to coordination needs",
+     "points": 34,
+     "guidance": "Matches scheme to coordination needs"
+    },
+    {
+     "id": "health-systems-provider-payment-pharma-p2-c2",
+     "section": "answer",
+     "criterion": "Adds risk adjustment and quality measures",
+     "points": 33,
+     "guidance": "Adds risk adjustment and quality measures"
+    },
+    {
+     "id": "health-systems-provider-payment-pharma-p2-c3",
+     "section": "answer",
+     "criterion": "States monitoring for stinting",
+     "points": 33,
+     "guidance": "States monitoring for stinting"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Capitation or bundles with risk adjustment and quality floors fit chronic care."
+   },
+   "sources": [
+    {
+     "title": "Public Finance and Public Policy",
+     "url": "https://economics.mit.edu/people/faculty/jonathan-gruber/books-and-manuscripts",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "family-fertility-care-gender-gaps-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "family-fertility-care-gender-gaps-p1-c1",
+     "section": "answer",
+     "criterion": "Multiplies hours by 52 and each wage",
+     "points": 50,
+     "guidance": "Multiplies hours by 52 and each wage"
+    },
+    {
+     "id": "family-fertility-care-gender-gaps-p1-c2",
+     "section": "answer",
+     "criterion": "States question each valuation answers",
+     "points": 50,
+     "guidance": "States question each valuation answers"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "18,720 versus 31,200 per year."
+   },
+   "sources": [
+    {
+     "title": "Labor Economics",
+     "url": "https://qastg.mheducation.com/highered/product/labor-economics-borjas.html",
+     "kind": "textbook"
+    },
+    {
+     "title": "Child Penalties across Countries: Evidence and Explanations",
+     "url": "https://www.aeaweb.org/articles?id=10.1257/pandp.20191078",
+     "kind": "paper"
+    }
+   ]
+  },
+  {
+   "promptId": "family-fertility-care-gender-gaps-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "family-fertility-care-gender-gaps-p2-c1",
+     "section": "answer",
+     "criterion": "Separates employment from earnings effects",
+     "points": 34,
+     "guidance": "Separates employment from earnings effects"
+    },
+    {
+     "id": "family-fertility-care-gender-gaps-p2-c2",
+     "section": "answer",
+     "criterion": "Notes expectation effects on hiring",
+     "points": 33,
+     "guidance": "Notes expectation effects on hiring"
+    },
+    {
+     "id": "family-fertility-care-gender-gaps-p2-c3",
+     "section": "answer",
+     "criterion": "Proposes shared-leave alternative",
+     "points": 33,
+     "guidance": "Proposes shared-leave alternative"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Long mother-only leave risks penalties; shared quotas spread expectations."
+   },
+   "sources": [
+    {
+     "title": "Labor Economics",
+     "url": "https://qastg.mheducation.com/highered/product/labor-economics-borjas.html",
+     "kind": "textbook"
+    },
+    {
+     "title": "Child Penalties across Countries: Evidence and Explanations",
+     "url": "https://www.aeaweb.org/articles?id=10.1257/pandp.20191078",
+     "kind": "paper"
+    }
+   ]
+  }
+ ]
+}

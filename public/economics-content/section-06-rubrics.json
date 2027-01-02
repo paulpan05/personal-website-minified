@@ -1,0 +1,1201 @@
+{
+ "section": 6,
+ "RUBRICS": [
+  {
+   "promptId": "monopoly-pricing-market-power-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "monopoly-pricing-market-power-p1-c1",
+     "section": "answer",
+     "criterion": "Marginal revenue derived as 120 - 4Q",
+     "points": 25,
+     "guidance": "Marginal revenue derived as 120 - 4Q"
+    },
+    {
+     "id": "monopoly-pricing-market-power-p1-c2",
+     "section": "answer",
+     "criterion": "Monopoly Q=25, P=70 from MR=MC",
+     "points": 25,
+     "guidance": "Monopoly Q=25, P=70 from MR=MC"
+    },
+    {
+     "id": "monopoly-pricing-market-power-p1-c3",
+     "section": "answer",
+     "criterion": "Competitive Q=50 where P=MC",
+     "points": 25,
+     "guidance": "Competitive Q=50 where P=MC"
+    },
+    {
+     "id": "monopoly-pricing-market-power-p1-c4",
+     "section": "answer",
+     "criterion": "Deadweight loss = 0.5 x (70-20) x (50-25) = 625",
+     "points": 25,
+     "guidance": "Deadweight loss = 0.5 x (70-20) x (50-25) = 625"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "MR=120-4Q=20 gives Q=25, P=70; P=MC gives Q=50; triangle area 625."
+   },
+   "sources": [
+    {
+     "title": "The Theory of Industrial Organization",
+     "url": "https://mitpress.mit.edu/9780262200714/the-theory-of-industrial-organization/",
+     "kind": "textbook"
+    },
+    {
+     "title": "The Economy 2.0",
+     "url": "https://books.core-econ.org/the-economy/index.html",
+     "kind": "textbook"
+    },
+    {
+     "title": "14.271 Industrial Organization I, Fall 2022, lecture notes",
+     "url": "https://ocw.mit.edu/courses/14-271-industrial-organization-i-fall-2022/lists/lecture-notes/",
+     "kind": "university"
+    }
+   ]
+  },
+  {
+   "promptId": "monopoly-pricing-market-power-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "monopoly-pricing-market-power-p2-c1",
+     "section": "answer",
+     "criterion": "Price computed as MC/(1-1/|elasticity|)",
+     "points": 25,
+     "guidance": "Price computed as MC/(1-1/|elasticity|)"
+    },
+    {
+     "id": "monopoly-pricing-market-power-p2-c2",
+     "section": "answer",
+     "criterion": "Lerner index equals 1/|elasticity|",
+     "points": 25,
+     "guidance": "Lerner index equals 1/|elasticity|"
+    },
+    {
+     "id": "monopoly-pricing-market-power-p2-c3",
+     "section": "answer",
+     "criterion": "Table values correct: 200, 80, 53.33, 44.44",
+     "points": 25,
+     "guidance": "Table values correct: 200, 80, 53.33, 44.44"
+    },
+    {
+     "id": "monopoly-pricing-market-power-p2-c4",
+     "section": "answer",
+     "criterion": "Assumption named: interior optimum, uniform pricing, elasticity at optimum",
+     "points": 25,
+     "guidance": "Assumption named: interior optimum, uniform pricing, elasticity at optimum"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Loop over elasticities, compute price and Lerner index, note the first-order-condition assumptions."
+   },
+   "sources": [
+    {
+     "title": "The Theory of Industrial Organization",
+     "url": "https://mitpress.mit.edu/9780262200714/the-theory-of-industrial-organization/",
+     "kind": "textbook"
+    },
+    {
+     "title": "The Economy 2.0",
+     "url": "https://books.core-econ.org/the-economy/index.html",
+     "kind": "textbook"
+    },
+    {
+     "title": "14.271 Industrial Organization I, Fall 2022, lecture notes",
+     "url": "https://ocw.mit.edu/courses/14-271-industrial-organization-i-fall-2022/lists/lecture-notes/",
+     "kind": "university"
+    }
+   ]
+  },
+  {
+   "promptId": "price-discrimination-screening-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "price-discrimination-screening-p1-c1",
+     "section": "answer",
+     "criterion": "Segment 1 price 30, Lerner 2/3",
+     "points": 25,
+     "guidance": "Segment 1 price 30, Lerner 2/3"
+    },
+    {
+     "id": "price-discrimination-screening-p1-c2",
+     "section": "answer",
+     "criterion": "Segment 2 price 15, Lerner 1/3",
+     "points": 25,
+     "guidance": "Segment 2 price 15, Lerner 1/3"
+    },
+    {
+     "id": "price-discrimination-screening-p1-c3",
+     "section": "answer",
+     "criterion": "Resale/arbitrage between segments must be preventable",
+     "points": 25,
+     "guidance": "Resale/arbitrage between segments must be preventable"
+    },
+    {
+     "id": "price-discrimination-screening-p1-c4",
+     "section": "answer",
+     "criterion": "Prices follow elasticity, not cost, since MC is common",
+     "points": 25,
+     "guidance": "Prices follow elasticity, not cost, since MC is common"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "P=MC/(1-1/|e|): 10/(1-2/3)=30; 10/(1-1/3)=15."
+   },
+   "sources": [
+    {
+     "title": "The Theory of Industrial Organization",
+     "url": "https://mitpress.mit.edu/9780262200714/the-theory-of-industrial-organization/",
+     "kind": "textbook"
+    },
+    {
+     "title": "Models in Microeconomic Theory",
+     "url": "https://thoth.pub/books/27f481ed-0592-4bb5-a814-116627030e53",
+     "kind": "textbook"
+    },
+    {
+     "title": "14.271 Industrial Organization I, Fall 2022, lecture notes",
+     "url": "https://ocw.mit.edu/courses/14-271-industrial-organization-i-fall-2022/lists/lecture-notes/",
+     "kind": "university"
+    }
+   ]
+  },
+  {
+   "promptId": "price-discrimination-screening-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "price-discrimination-screening-p2-c1",
+     "section": "answer",
+     "criterion": "Identifies third-degree discrimination with verification cost",
+     "points": 25,
+     "guidance": "Identifies third-degree discrimination with verification cost"
+    },
+    {
+     "id": "price-discrimination-screening-p2-c2",
+     "section": "answer",
+     "criterion": "Names arbitrage/account-sharing and concealment responses",
+     "points": 25,
+     "guidance": "Names arbitrage/account-sharing and concealment responses"
+    },
+    {
+     "id": "price-discrimination-screening-p2-c3",
+     "section": "answer",
+     "criterion": "Separates output expansion from surplus transfer",
+     "points": 25,
+     "guidance": "Separates output expansion from surplus transfer"
+    },
+    {
+     "id": "price-discrimination-screening-p2-c4",
+     "section": "answer",
+     "criterion": "States measurable evidence: new subscribers versus cannibalized full-price buyers",
+     "points": 25,
+     "guidance": "States measurable evidence: new subscribers versus cannibalized full-price buyers"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Assess segment opening versus cannibalization; verification and resale determine feasibility."
+   },
+   "sources": [
+    {
+     "title": "The Theory of Industrial Organization",
+     "url": "https://mitpress.mit.edu/9780262200714/the-theory-of-industrial-organization/",
+     "kind": "textbook"
+    },
+    {
+     "title": "Models in Microeconomic Theory",
+     "url": "https://thoth.pub/books/27f481ed-0592-4bb5-a814-116627030e53",
+     "kind": "textbook"
+    },
+    {
+     "title": "14.271 Industrial Organization I, Fall 2022, lecture notes",
+     "url": "https://ocw.mit.edu/courses/14-271-industrial-organization-i-fall-2022/lists/lecture-notes/",
+     "kind": "university"
+    }
+   ]
+  },
+  {
+   "promptId": "oligopoly-cournot-bertrand-differentiation-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "oligopoly-cournot-bertrand-differentiation-p1-c1",
+     "section": "answer",
+     "criterion": "Reaction function derived correctly",
+     "points": 25,
+     "guidance": "Reaction function derived correctly"
+    },
+    {
+     "id": "oligopoly-cournot-bertrand-differentiation-p1-c2",
+     "section": "answer",
+     "criterion": "Each q = 15, total Q = 45, P = 45",
+     "points": 25,
+     "guidance": "Each q = 15, total Q = 45, P = 45"
+    },
+    {
+     "id": "oligopoly-cournot-bertrand-differentiation-p1-c3",
+     "section": "answer",
+     "criterion": "Lerner index = (45-30)/45 = 1/3, matching share/elasticity",
+     "points": 25,
+     "guidance": "Lerner index = (45-30)/45 = 1/3, matching share/elasticity"
+    },
+    {
+     "id": "oligopoly-cournot-bertrand-differentiation-p1-c4",
+     "section": "answer",
+     "criterion": "Monopoly price 60 noted as higher",
+     "points": 25,
+     "guidance": "Monopoly price 60 noted as higher"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Symmetric Cournot: q=(90-30)/(3+1)=15 each; P=45; monopoly P=60."
+   },
+   "sources": [
+    {
+     "title": "The Theory of Industrial Organization",
+     "url": "https://mitpress.mit.edu/9780262200714/the-theory-of-industrial-organization/",
+     "kind": "textbook"
+    },
+    {
+     "title": "14.271 Industrial Organization I, Fall 2022, lecture notes",
+     "url": "https://ocw.mit.edu/courses/14-271-industrial-organization-i-fall-2022/lists/lecture-notes/",
+     "kind": "university"
+    },
+    {
+     "title": "An Introduction to Game Theory",
+     "url": "https://www.oup.com.au/books/higher-education/economics-finance/9780195128956",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "oligopoly-cournot-bertrand-differentiation-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "oligopoly-cournot-bertrand-differentiation-p2-c1",
+     "section": "answer",
+     "criterion": "Quantity per firm 80/(n+1) used or reaction functions solved",
+     "points": 25,
+     "guidance": "Quantity per firm 80/(n+1) used or reaction functions solved"
+    },
+    {
+     "id": "oligopoly-cournot-bertrand-differentiation-p2-c2",
+     "section": "answer",
+     "criterion": "Price falls from 60 toward 20 as n rises",
+     "points": 25,
+     "guidance": "Price falls from 60 toward 20 as n rises"
+    },
+    {
+     "id": "oligopoly-cournot-bertrand-differentiation-p2-c3",
+     "section": "answer",
+     "criterion": "Lerner index computed as (P-MC)/P",
+     "points": 25,
+     "guidance": "Lerner index computed as (P-MC)/P"
+    },
+    {
+     "id": "oligopoly-cournot-bertrand-differentiation-p2-c4",
+     "section": "answer",
+     "criterion": "Output table correct for at least n=1,2,3",
+     "points": 25,
+     "guidance": "Output table correct for at least n=1,2,3"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Closed-form symmetric Cournot; verify n=1 gives monopoly price 60."
+   },
+   "sources": [
+    {
+     "title": "The Theory of Industrial Organization",
+     "url": "https://mitpress.mit.edu/9780262200714/the-theory-of-industrial-organization/",
+     "kind": "textbook"
+    },
+    {
+     "title": "14.271 Industrial Organization I, Fall 2022, lecture notes",
+     "url": "https://ocw.mit.edu/courses/14-271-industrial-organization-i-fall-2022/lists/lecture-notes/",
+     "kind": "university"
+    },
+    {
+     "title": "An Introduction to Game Theory",
+     "url": "https://www.oup.com.au/books/higher-education/economics-finance/9780195128956",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "entry-exit-sunk-costs-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "entry-exit-sunk-costs-p1-c1",
+     "section": "answer",
+     "criterion": "Sunk cost 150 in the first case; 120 < 150, no entry",
+     "points": 25,
+     "guidance": "Sunk cost 150 in the first case; 120 < 150, no entry"
+    },
+    {
+     "id": "entry-exit-sunk-costs-p1-c2",
+     "section": "answer",
+     "criterion": "Sunk cost 80 in the second case; 120 > 80, entry",
+     "points": 25,
+     "guidance": "Sunk cost 80 in the second case; 120 > 80, entry"
+    },
+    {
+     "id": "entry-exit-sunk-costs-p1-c3",
+     "section": "answer",
+     "criterion": "Distinguishes sunk from total investment",
+     "points": 25,
+     "guidance": "Distinguishes sunk from total investment"
+    },
+    {
+     "id": "entry-exit-sunk-costs-p1-c4",
+     "section": "answer",
+     "criterion": "Notes certainty assumption; uncertainty would raise the threshold",
+     "points": 25,
+     "guidance": "Notes certainty assumption; uncertainty would raise the threshold"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Compare expected operating profit with sunk portion only."
+   },
+   "sources": [
+    {
+     "title": "The Theory of Industrial Organization",
+     "url": "https://mitpress.mit.edu/9780262200714/the-theory-of-industrial-organization/",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "entry-exit-sunk-costs-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "entry-exit-sunk-costs-p2-c1",
+     "section": "answer",
+     "criterion": "States subadditivity test explicitly",
+     "points": 25,
+     "guidance": "States subadditivity test explicitly"
+    },
+    {
+     "id": "entry-exit-sunk-costs-p2-c2",
+     "section": "answer",
+     "criterion": "Names evidence: cost of duplicating network, franchise terms, rival cost estimates",
+     "points": 25,
+     "guidance": "Names evidence: cost of duplicating network, franchise terms, rival cost estimates"
+    },
+    {
+     "id": "entry-exit-sunk-costs-p2-c3",
+     "section": "answer",
+     "criterion": "Separates diagnosis from remedy (regulation, franchise auction, entry subsidy)",
+     "points": 25,
+     "guidance": "Separates diagnosis from remedy (regulation, franchise auction, entry subsidy)"
+    },
+    {
+     "id": "entry-exit-sunk-costs-p2-c4",
+     "section": "answer",
+     "criterion": "Acknowledges technology change can dissolve natural monopoly",
+     "points": 25,
+     "guidance": "Acknowledges technology change can dissolve natural monopoly"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Diagnosis first: cost structure, legal rights, and efficiency give different remedies."
+   },
+   "sources": [
+    {
+     "title": "The Theory of Industrial Organization",
+     "url": "https://mitpress.mit.edu/9780262200714/the-theory-of-industrial-organization/",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "collusion-antitrust-enforcement-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "collusion-antitrust-enforcement-p1-c1",
+     "section": "answer",
+     "criterion": "Critical delta = 40/70, about 0.571",
+     "points": 25,
+     "guidance": "Critical delta = 40/70, about 0.571"
+    },
+    {
+     "id": "collusion-antitrust-enforcement-p1-c2",
+     "section": "answer",
+     "criterion": "Cooperation value at 0.8 is 300",
+     "points": 25,
+     "guidance": "Cooperation value at 0.8 is 300"
+    },
+    {
+     "id": "collusion-antitrust-enforcement-p1-c3",
+     "section": "answer",
+     "criterion": "Deviation value is 100 + 0.8x150 = 220",
+     "points": 25,
+     "guidance": "Deviation value is 100 + 0.8x150 = 220"
+    },
+    {
+     "id": "collusion-antitrust-enforcement-p1-c4",
+     "section": "answer",
+     "criterion": "Conclusion: collusion sustainable at delta 0.8",
+     "points": 25,
+     "guidance": "Conclusion: collusion sustainable at delta 0.8"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Compare present values or compare delta with the critical value."
+   },
+   "sources": [
+    {
+     "title": "An Introduction to Game Theory",
+     "url": "https://www.oup.com.au/books/higher-education/economics-finance/9780195128956",
+     "kind": "textbook"
+    },
+    {
+     "title": "The Theory of Industrial Organization",
+     "url": "https://mitpress.mit.edu/9780262200714/the-theory-of-industrial-organization/",
+     "kind": "textbook"
+    },
+    {
+     "title": "Handbook of Industrial Organization, Volume 5",
+     "url": "https://www.sciencedirect.com/handbook/handbook-of-industrial-organization/vol/5/issue/1",
+     "kind": "academic-book"
+    }
+   ]
+  },
+  {
+   "promptId": "collusion-antitrust-enforcement-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "collusion-antitrust-enforcement-p2-c1",
+     "section": "answer",
+     "criterion": "Notes parallelism alone is insufficient",
+     "points": 25,
+     "guidance": "Notes parallelism alone is insufficient"
+    },
+    {
+     "id": "collusion-antitrust-enforcement-p2-c2",
+     "section": "answer",
+     "criterion": "Seeks plus factors: communications, announcements, data sharing",
+     "points": 25,
+     "guidance": "Seeks plus factors: communications, announcements, data sharing"
+    },
+    {
+     "id": "collusion-antitrust-enforcement-p2-c3",
+     "section": "answer",
+     "criterion": "Considers common cost shocks as alternative explanation",
+     "points": 25,
+     "guidance": "Considers common cost shocks as alternative explanation"
+    },
+    {
+     "id": "collusion-antitrust-enforcement-p2-c4",
+     "section": "answer",
+     "criterion": "States what finding would change the assessment",
+     "points": 25,
+     "guidance": "States what finding would change the assessment"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Interdependence baseline first, then plus factors and facilitating practices."
+   },
+   "sources": [
+    {
+     "title": "An Introduction to Game Theory",
+     "url": "https://www.oup.com.au/books/higher-education/economics-finance/9780195128956",
+     "kind": "textbook"
+    },
+    {
+     "title": "The Theory of Industrial Organization",
+     "url": "https://mitpress.mit.edu/9780262200714/the-theory-of-industrial-organization/",
+     "kind": "textbook"
+    },
+    {
+     "title": "Handbook of Industrial Organization, Volume 5",
+     "url": "https://www.sciencedirect.com/handbook/handbook-of-industrial-organization/vol/5/issue/1",
+     "kind": "academic-book"
+    }
+   ]
+  },
+  {
+   "promptId": "vertical-restraints-foreclosure-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "vertical-restraints-foreclosure-p1-c1",
+     "section": "answer",
+     "criterion": "Integrated: Q=40, P=80",
+     "points": 25,
+     "guidance": "Integrated: Q=40, P=80"
+    },
+    {
+     "id": "vertical-restraints-foreclosure-p1-c2",
+     "section": "answer",
+     "criterion": "Retailer reaction Q=(120-w)/2",
+     "points": 25,
+     "guidance": "Retailer reaction Q=(120-w)/2"
+    },
+    {
+     "id": "vertical-restraints-foreclosure-p1-c3",
+     "section": "answer",
+     "criterion": "Manufacturer sets w=80, retail P=100, Q=20",
+     "points": 25,
+     "guidance": "Manufacturer sets w=80, retail P=100, Q=20"
+    },
+    {
+     "id": "vertical-restraints-foreclosure-p1-c4",
+     "section": "answer",
+     "criterion": "Notes double markup halves quantity again",
+     "points": 25,
+     "guidance": "Notes double markup halves quantity again"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Integrated MR=MC; successive monopoly pricing stacks markups."
+   },
+   "sources": [
+    {
+     "title": "The Theory of Industrial Organization",
+     "url": "https://mitpress.mit.edu/9780262200714/the-theory-of-industrial-organization/",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "vertical-restraints-foreclosure-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "vertical-restraints-foreclosure-p2-c1",
+     "section": "answer",
+     "criterion": "Identifies free-riding/service rationale to be tested",
+     "points": 25,
+     "guidance": "Identifies free-riding/service rationale to be tested"
+    },
+    {
+     "id": "vertical-restraints-foreclosure-p2-c2",
+     "section": "answer",
+     "criterion": "Checks interbrand competition strength and market power",
+     "points": 25,
+     "guidance": "Checks interbrand competition strength and market power"
+    },
+    {
+     "id": "vertical-restraints-foreclosure-p2-c3",
+     "section": "answer",
+     "criterion": "Requests price/output/service evidence before and after adoption",
+     "points": 25,
+     "guidance": "Requests price/output/service evidence before and after adoption"
+    },
+    {
+     "id": "vertical-restraints-foreclosure-p2-c4",
+     "section": "answer",
+     "criterion": "Considers less restrictive alternatives such as service fees",
+     "points": 25,
+     "guidance": "Considers less restrictive alternatives such as service fees"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Structure, rationale specificity, and effects evidence decide the assessment."
+   },
+   "sources": [
+    {
+     "title": "The Theory of Industrial Organization",
+     "url": "https://mitpress.mit.edu/9780262200714/the-theory-of-industrial-organization/",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "platforms-network-effects-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "platforms-network-effects-p1-c1",
+     "section": "answer",
+     "criterion": "Seller revenue gain 80,000 exceeds cost 50,000",
+     "points": 25,
+     "guidance": "Seller revenue gain 80,000 exceeds cost 50,000"
+    },
+    {
+     "id": "platforms-network-effects-p1-c2",
+     "section": "answer",
+     "criterion": "Net gain 30,000 before other effects",
+     "points": 25,
+     "guidance": "Net gain 30,000 before other effects"
+    },
+    {
+     "id": "platforms-network-effects-p1-c3",
+     "section": "answer",
+     "criterion": "Notes user-side value, churn, and rival response",
+     "points": 25,
+     "guidance": "Notes user-side value, churn, and rival response"
+    },
+    {
+     "id": "platforms-network-effects-p1-c4",
+     "section": "answer",
+     "criterion": "Notes acquisition cost per user is 25",
+     "points": 25,
+     "guidance": "Notes acquisition cost per user is 25"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Compare cross-side revenue gain with subsidy cost; then list omitted margins."
+   },
+   "sources": [
+    {
+     "title": "The Economics of Platforms: Concepts and Strategy",
+     "url": "https://assets.cambridge.org/97811084/82578/frontmatter/9781108482578_frontmatter.pdf",
+     "kind": "textbook"
+    },
+    {
+     "title": "Industrial Organization: Markets and Strategies",
+     "url": "https://assets.cambridge.org/97811070/69978/excerpt/9781107069978_excerpt.pdf",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "platforms-network-effects-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "platforms-network-effects-p2-c1",
+     "section": "answer",
+     "criterion": "States integration efficiency hypotheses",
+     "points": 25,
+     "guidance": "States integration efficiency hypotheses"
+    },
+    {
+     "id": "platforms-network-effects-p2-c2",
+     "section": "answer",
+     "criterion": "Requests evidence on rival traffic, multihoming, prices, quality",
+     "points": 25,
+     "guidance": "Requests evidence on rival traffic, multihoming, prices, quality"
+    },
+    {
+     "id": "platforms-network-effects-p2-c3",
+     "section": "answer",
+     "criterion": "Considers ranking transparency and equal-treatment remedies",
+     "points": 25,
+     "guidance": "Considers ranking transparency and equal-treatment remedies"
+    },
+    {
+     "id": "platforms-network-effects-p2-c4",
+     "section": "answer",
+     "criterion": "Names evidence that would change the assessment",
+     "points": 25,
+     "guidance": "Names evidence that would change the assessment"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Counterfactual first: what happens to rivals and consumers without the preference?"
+   },
+   "sources": [
+    {
+     "title": "The Economics of Platforms: Concepts and Strategy",
+     "url": "https://assets.cambridge.org/97811084/82578/frontmatter/9781108482578_frontmatter.pdf",
+     "kind": "textbook"
+    },
+    {
+     "title": "Industrial Organization: Markets and Strategies",
+     "url": "https://assets.cambridge.org/97811070/69978/excerpt/9781107069978_excerpt.pdf",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "auctions-procurement-design-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "auctions-procurement-design-p1-c1",
+     "section": "answer",
+     "criterion": "Highest value 90 wins, pays 70, surplus 20",
+     "points": 25,
+     "guidance": "Highest value 90 wins, pays 70, surplus 20"
+    },
+    {
+     "id": "auctions-procurement-design-p1-c2",
+     "section": "answer",
+     "criterion": "Bidding 60 loses to 70, surplus 0",
+     "points": 25,
+     "guidance": "Bidding 60 loses to 70, surplus 0"
+    },
+    {
+     "id": "auctions-procurement-design-p1-c3",
+     "section": "answer",
+     "criterion": "Payment set by runner-up, not winner's bid",
+     "points": 25,
+     "guidance": "Payment set by runner-up, not winner's bid"
+    },
+    {
+     "id": "auctions-procurement-design-p1-c4",
+     "section": "answer",
+     "criterion": "Truthful bidding weakly dominant",
+     "points": 25,
+     "guidance": "Truthful bidding weakly dominant"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Second-price payment equals second-highest bid."
+   },
+   "sources": [
+    {
+     "title": "Models in Microeconomic Theory",
+     "url": "https://thoth.pub/books/27f481ed-0592-4bb5-a814-116627030e53",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "auctions-procurement-design-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "auctions-procurement-design-p2-c1",
+     "section": "answer",
+     "criterion": "Equilibrium shading formula used",
+     "points": 25,
+     "guidance": "Equilibrium shading formula used"
+    },
+    {
+     "id": "auctions-procurement-design-p2-c2",
+     "section": "answer",
+     "criterion": "Fixed seed for reproducibility",
+     "points": 25,
+     "guidance": "Fixed seed for reproducibility"
+    },
+    {
+     "id": "auctions-procurement-design-p2-c3",
+     "section": "answer",
+     "criterion": "Average revenue near 66.7, matching second-price expectation",
+     "points": 25,
+     "guidance": "Average revenue near 66.7, matching second-price expectation"
+    },
+    {
+     "id": "auctions-procurement-design-p2-c4",
+     "section": "answer",
+     "criterion": "States revenue-equivalence assumptions",
+     "points": 25,
+     "guidance": "States revenue-equivalence assumptions"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Expected highest of 5 uniform values is about 83.3; times 4/5 gives about 66.7, the expected second-highest value."
+   },
+   "sources": [
+    {
+     "title": "Models in Microeconomic Theory",
+     "url": "https://thoth.pub/books/27f481ed-0592-4bb5-a814-116627030e53",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "innovation-rd-patents-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "innovation-rd-patents-p1-c1",
+     "section": "answer",
+     "criterion": "10-year value about 160.5",
+     "points": 25,
+     "guidance": "10-year value about 160.5"
+    },
+    {
+     "id": "innovation-rd-patents-p1-c2",
+     "section": "answer",
+     "criterion": "20-year value about 256.6",
+     "points": 25,
+     "guidance": "20-year value about 256.6"
+    },
+    {
+     "id": "innovation-rd-patents-p1-c3",
+     "section": "answer",
+     "criterion": "Doubling length raises value by about 60 percent, not double",
+     "points": 25,
+     "guidance": "Doubling length raises value by about 60 percent, not double"
+    },
+    {
+     "id": "innovation-rd-patents-p1-c4",
+     "section": "answer",
+     "criterion": "Distortion accrues for all 20 years",
+     "points": 25,
+     "guidance": "Distortion accrues for all 20 years"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Geometric series: 20 x (1-0.95^T)/0.05."
+   },
+   "sources": [
+    {
+     "title": "The Theory of Industrial Organization",
+     "url": "https://mitpress.mit.edu/9780262200714/the-theory-of-industrial-organization/",
+     "kind": "textbook"
+    },
+    {
+     "title": "Handbook of Industrial Organization, Volume 5",
+     "url": "https://www.sciencedirect.com/handbook/handbook-of-industrial-organization/vol/5/issue/1",
+     "kind": "academic-book"
+    }
+   ]
+  },
+  {
+   "promptId": "innovation-rd-patents-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "innovation-rd-patents-p2-c1",
+     "section": "answer",
+     "criterion": "Identifies spillover/appropriability structure",
+     "points": 25,
+     "guidance": "Identifies spillover/appropriability structure"
+    },
+    {
+     "id": "innovation-rd-patents-p2-c2",
+     "section": "answer",
+     "criterion": "Assesses whether the target is specifiable and verifiable",
+     "points": 25,
+     "guidance": "Assesses whether the target is specifiable and verifiable"
+    },
+    {
+     "id": "innovation-rd-patents-p2-c3",
+     "section": "answer",
+     "criterion": "Considers diffusion and stewardship after invention",
+     "points": 25,
+     "guidance": "Considers diffusion and stewardship after invention"
+    },
+    {
+     "id": "innovation-rd-patents-p2-c4",
+     "section": "answer",
+     "criterion": "States evidence that would change the recommendation",
+     "points": 25,
+     "guidance": "States evidence that would change the recommendation"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Mechanism choice turns on measurability and post-invention access goals."
+   },
+   "sources": [
+    {
+     "title": "The Theory of Industrial Organization",
+     "url": "https://mitpress.mit.edu/9780262200714/the-theory-of-industrial-organization/",
+     "kind": "textbook"
+    },
+    {
+     "title": "Handbook of Industrial Organization, Volume 5",
+     "url": "https://www.sciencedirect.com/handbook/handbook-of-industrial-organization/vol/5/issue/1",
+     "kind": "academic-book"
+    }
+   ]
+  },
+  {
+   "promptId": "regulation-utilities-natural-monopoly-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "regulation-utilities-natural-monopoly-p1-c1",
+     "section": "answer",
+     "criterion": "MC price 5, quantity 750, loss equals fixed cost 2,000",
+     "points": 25,
+     "guidance": "MC price 5, quantity 750, loss equals fixed cost 2,000"
+    },
+    {
+     "id": "regulation-utilities-natural-monopoly-p1-c2",
+     "section": "answer",
+     "criterion": "Break-even solves (P-5)(1000-50P)=2000",
+     "points": 25,
+     "guidance": "Break-even solves (P-5)(1000-50P)=2000"
+    },
+    {
+     "id": "regulation-utilities-natural-monopoly-p1-c3",
+     "section": "answer",
+     "criterion": "Higher-quantity break-even price about 8.47, quantity about 577",
+     "points": 25,
+     "guidance": "Higher-quantity break-even price about 8.47, quantity about 577"
+    },
+    {
+     "id": "regulation-utilities-natural-monopoly-p1-c4",
+     "section": "answer",
+     "criterion": "Notes distortion versus MC pricing",
+     "points": 25,
+     "guidance": "Notes distortion versus MC pricing"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Quadratic: (P-5)(1000-50P)=2000 gives P about 8.47 or 16.53; choose lower price."
+   },
+   "sources": [
+    {
+     "title": "The Theory of Industrial Organization",
+     "url": "https://mitpress.mit.edu/9780262200714/the-theory-of-industrial-organization/",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "regulation-utilities-natural-monopoly-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "regulation-utilities-natural-monopoly-p2-c1",
+     "section": "answer",
+     "criterion": "Separates fixed-cost recovery from usage price",
+     "points": 25,
+     "guidance": "Separates fixed-cost recovery from usage price"
+    },
+    {
+     "id": "regulation-utilities-natural-monopoly-p2-c2",
+     "section": "answer",
+     "criterion": "Chooses cap or rate-of-return with stated tradeoff",
+     "points": 25,
+     "guidance": "Chooses cap or rate-of-return with stated tradeoff"
+    },
+    {
+     "id": "regulation-utilities-natural-monopoly-p2-c3",
+     "section": "answer",
+     "criterion": "Includes measurable quality standards",
+     "points": 25,
+     "guidance": "Includes measurable quality standards"
+    },
+    {
+     "id": "regulation-utilities-natural-monopoly-p2-c4",
+     "section": "answer",
+     "criterion": "Funds universal service explicitly rather than hidden cross-subsidy",
+     "points": 25,
+     "guidance": "Funds universal service explicitly rather than hidden cross-subsidy"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Balance efficiency, incentives, participation, and equity explicitly."
+   },
+   "sources": [
+    {
+     "title": "The Theory of Industrial Organization",
+     "url": "https://mitpress.mit.edu/9780262200714/the-theory-of-industrial-organization/",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "merger-analysis-demand-estimation-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "merger-analysis-demand-estimation-p1-c1",
+     "section": "answer",
+     "criterion": "UPP on A = 15",
+     "points": 25,
+     "guidance": "UPP on A = 15"
+    },
+    {
+     "id": "merger-analysis-demand-estimation-p1-c2",
+     "section": "answer",
+     "criterion": "UPP on B = 8",
+     "points": 25,
+     "guidance": "UPP on B = 8"
+    },
+    {
+     "id": "merger-analysis-demand-estimation-p1-c3",
+     "section": "answer",
+     "criterion": "HHI delta = 2 x 0.25 x 0.15 = 0.075",
+     "points": 25,
+     "guidance": "HHI delta = 2 x 0.25 x 0.15 = 0.075"
+    },
+    {
+     "id": "merger-analysis-demand-estimation-p1-c4",
+     "section": "answer",
+     "criterion": "Notes asymmetry reflects diversion and margins",
+     "points": 25,
+     "guidance": "Notes asymmetry reflects diversion and margins"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Apply UPP and HHI-delta formulas in both directions."
+   },
+   "sources": [
+    {
+     "title": "Handbook of Industrial Organization, Volume 5",
+     "url": "https://www.sciencedirect.com/handbook/handbook-of-industrial-organization/vol/5/issue/1",
+     "kind": "academic-book"
+    },
+    {
+     "title": "Merger Guidelines",
+     "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/2023_merger_guidelines_final_12.18.2023.pdf",
+     "kind": "official-doc"
+    },
+    {
+     "title": "14.271 Industrial Organization I, Fall 2022, lecture notes",
+     "url": "https://ocw.mit.edu/courses/14-271-industrial-organization-i-fall-2022/lists/lecture-notes/",
+     "kind": "university"
+    },
+    {
+     "title": "Introduction to Industrial Organization",
+     "url": "https://mitpress.mit.edu/9780262035941/introduction-to-industrial-organization/",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "merger-analysis-demand-estimation-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "merger-analysis-demand-estimation-p2-c1",
+     "section": "answer",
+     "criterion": "UPP formula correct",
+     "points": 25,
+     "guidance": "UPP formula correct"
+    },
+    {
+     "id": "merger-analysis-demand-estimation-p2-c2",
+     "section": "answer",
+     "criterion": "Net UPP subtracts efficiency credit",
+     "points": 25,
+     "guidance": "Net UPP subtracts efficiency credit"
+    },
+    {
+     "id": "merger-analysis-demand-estimation-p2-c3",
+     "section": "answer",
+     "criterion": "Table values: -1, 2, 5, 8, 11",
+     "points": 25,
+     "guidance": "Table values: -1, 2, 5, 8, 11"
+    },
+    {
+     "id": "merger-analysis-demand-estimation-p2-c4",
+     "section": "answer",
+     "criterion": "Interpretation: sign change flags screening concern, not proof",
+     "points": 25,
+     "guidance": "Interpretation: sign change flags screening concern, not proof"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Loop diversion values; note assumptions behind the screen."
+   },
+   "sources": [
+    {
+     "title": "Handbook of Industrial Organization, Volume 5",
+     "url": "https://www.sciencedirect.com/handbook/handbook-of-industrial-organization/vol/5/issue/1",
+     "kind": "academic-book"
+    },
+    {
+     "title": "Merger Guidelines",
+     "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/2023_merger_guidelines_final_12.18.2023.pdf",
+     "kind": "official-doc"
+    },
+    {
+     "title": "14.271 Industrial Organization I, Fall 2022, lecture notes",
+     "url": "https://ocw.mit.edu/courses/14-271-industrial-organization-i-fall-2022/lists/lecture-notes/",
+     "kind": "university"
+    },
+    {
+     "title": "Introduction to Industrial Organization",
+     "url": "https://mitpress.mit.edu/9780262035941/introduction-to-industrial-organization/",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "law-economics-property-tort-contract-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "law-economics-property-tort-contract-p1-c1",
+     "section": "answer",
+     "criterion": "Totals: 120, 90, 95",
+     "points": 25,
+     "guidance": "Totals: 120, 90, 95"
+    },
+    {
+     "id": "law-economics-property-tort-contract-p1-c2",
+     "section": "answer",
+     "criterion": "Efficient care is low, total 90",
+     "points": 25,
+     "guidance": "Efficient care is low, total 90"
+    },
+    {
+     "id": "law-economics-property-tort-contract-p1-c3",
+     "section": "answer",
+     "criterion": "Negligence standard set at low care induces compliance to avoid liability",
+     "points": 25,
+     "guidance": "Negligence standard set at low care induces compliance to avoid liability"
+    },
+    {
+     "id": "law-economics-property-tort-contract-p1-c4",
+     "section": "answer",
+     "criterion": "Notes strict liability also induces low care here",
+     "points": 25,
+     "guidance": "Notes strict liability also induces low care here"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Minimize precaution plus expected loss; standard at the efficient level."
+   },
+   "sources": [
+    {
+     "title": "Law and Economics",
+     "url": "https://lawcat.berkeley.edu/record/360275?ln=en",
+     "kind": "textbook"
+    },
+    {
+     "title": "Economic Analysis of Law",
+     "url": "http://chicagounbound.uchicago.edu/books/709",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "law-economics-property-tort-contract-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "law-economics-property-tort-contract-p2-c1",
+     "section": "answer",
+     "criterion": "Identifies high transaction costs and holdout among many households",
+     "points": 25,
+     "guidance": "Identifies high transaction costs and holdout among many households"
+    },
+    {
+     "id": "law-economics-property-tort-contract-p2-c2",
+     "section": "answer",
+     "criterion": "Weighs court valuation error against bargaining failure",
+     "points": 25,
+     "guidance": "Weighs court valuation error against bargaining failure"
+    },
+    {
+     "id": "law-economics-property-tort-contract-p2-c3",
+     "section": "answer",
+     "criterion": "Considers activity level and victim-side adjustments",
+     "points": 25,
+     "guidance": "Considers activity level and victim-side adjustments"
+    },
+    {
+     "id": "law-economics-property-tort-contract-p2-c4",
+     "section": "answer",
+     "criterion": "Addresses judgment-proofness and insurance or regulation complements",
+     "points": 25,
+     "guidance": "Addresses judgment-proofness and insurance or regulation complements"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Many-party harm favours liability rules; activity and solvency decide the rest."
+   },
+   "sources": [
+    {
+     "title": "Law and Economics",
+     "url": "https://lawcat.berkeley.edu/record/360275?ln=en",
+     "kind": "textbook"
+    },
+    {
+     "title": "Economic Analysis of Law",
+     "url": "http://chicagounbound.uchicago.edu/books/709",
+     "kind": "textbook"
+    }
+   ]
+  }
+ ]
+}

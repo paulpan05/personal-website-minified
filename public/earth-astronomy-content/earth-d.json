@@ -2548,6 +2548,10 @@
         {
          "sourceId": "ruddiman-climate-3e",
          "locator": "topic: Cenozoic carbon dioxide decline and cooling"
+        },
+        {
+         "sourceId": "noaa-ncei",
+         "locator": "atmospheric carbon dioxide record through 2025"
         }
        ]
       },
@@ -3135,14 +3139,14 @@
     "whyItMatters": "These events reset ecosystems, carbon cycling, and ocean chemistry, and they test how sensitive the Earth system is to fast and slow forcing. They also teach how to argue causation from timing, mechanism, and fingerprints rather than coincidence alone.",
     "shortAnswer": "A mass extinction is not simply many species dying; it is a geologically brief interval in which losses across unrelated groups and habitats greatly exceed normal background rates. Two physical drivers recur in the record. An impact converts kinetic energy into shock, heat, ejecta, wildfires, and stratospheric aerosols within hours to years, abruptly cutting sunlight and photosynthesis. A large igneous province, or LIP, erupts millions of cubic kilometres of basalt over hundreds of thousands to a few million years, emitting carbon dioxide, sulfur gases, halogens, and mercury in pulses that warm climate, acidify oceans, and expand oxygen-poor waters. The end-Cretaceous extinction at 66 million years ago coincides with the Chicxulub crater, a global iridium-rich layer, shocked quartz, and spherules, so an impact is the primary trigger identified by converging evidence. The end-Permian crisis at about 252 million years ago coincides with the Siberian Traps LIP and shows warming, carbon-cycle disruption, and ocean anoxia without a confirmed crater of matching age. Timing alone never suffices: ages must overlap within uncertainty, the proposed forcing must be large enough, and its predicted fingerprints must appear in the right order.",
     "canSay": [
-     "State the impact and LIP mechanisms with their characteristic timescales.",
-     "Use iridium, shocked quartz, spherules, mercury, and carbon isotopes as fingerprints.",
-     "Compare end-Cretaceous and end-Permian evidence without forcing one cause on both."
+     "Impact and large-igneous-province mechanisms act on different characteristic timescales.",
+     "Iridium, shocked quartz, spherules, mercury, and carbon isotopes are extinction-event fingerprints.",
+     "End-Cretaceous and end-Permian evidence need not share one cause."
     ],
     "shouldNotClaim": [
-     "Claim every mass extinction has one proven single cause.",
-     "Treat a crater or lava province of roughly similar age as proof by itself.",
-     "Quote extinction percentages as exact censuses of all species."
+     "Do not claim every mass extinction has one proven single cause.",
+     "Do not treat a crater or lava province of roughly similar age as proof by itself.",
+     "Do not quote extinction percentages as exact censuses of all species."
     ],
     "whereThisLands": "Extinctions are Earth-system failures with identifiable forcing, duration, and fingerprints; the strongest cases match all three in the same stratigraphic order."
    },
@@ -3918,14 +3922,14 @@
     "whyItMatters": "This unit separates what the rock record can prove from what it cannot: exact ancestry of every species is usually beyond reach, while succession, transitions, and diversity change are testable with counts, ranges, and independent dating.",
     "shortAnswer": "Fossilization favours organisms with hard parts, living where sediment accumulates, buried quickly, and later exposed in accessible rock. Soft-bodied, upland, rare, or small organisms are systematically under-recorded, so absence from a bed is weak evidence of absence from Earth. Even so, superposition and radiometric dating show a repeatable global order: trilobites before dinosaurs, dinosaurs before hominins, flowering plants expanding only in the Cretaceous. Transitional fossils combine traits in mosaic fashion, such as feathered dinosaurs with teeth and clawed hands, or early whales with land-mammal ankles and reduced hind limbs; they need not be direct ancestors to document trait acquisition. Diversity curves must correct for rock area, sampling intensity, and taxonomic practice, using methods such as rarefaction and occurrence-based standardization. First appearances underestimate true origins and last appearances predate true extinctions, an effect called range truncation. With those corrections stated, the fossil record, comparative anatomy, biogeography, and molecular phylogenies converge on common descent with modification over deep time.",
     "canSay": [
-     "Explain the main biases between a living community and a fossil assemblage.",
-     "Use range charts, first and last appearances, and sampling correction correctly.",
-     "Describe transitional fossils as trait mosaics, not half-formed organisms."
+     "Preservation, transport, and sampling bias the step from living community to fossil assemblage.",
+     "Range charts record first and last appearances, and sampling correction changes what they mean.",
+     "Transitional fossils are trait mosaics, not half-formed organisms."
     ],
     "shouldNotClaim": [
-     "Claim a gap in sampling disproves an otherwise ordered succession.",
-     "Name a particular fossil as the direct ancestor without exceptional evidence.",
-     "Compare raw fossil counts between intervals with very different rock records."
+     "Do not claim a gap in sampling disproves an otherwise ordered succession.",
+     "Do not name a particular fossil as the direct ancestor without exceptional evidence.",
+     "Do not compare raw fossil counts between intervals with very different rock records."
     ],
     "whereThisLands": "The fossil record is a filtered archive: incomplete for individuals, powerful for sequence, transitions, and diversity when sampling is treated quantitatively."
    },

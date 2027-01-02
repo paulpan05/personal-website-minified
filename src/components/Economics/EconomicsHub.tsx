@@ -6,10 +6,9 @@ import {
 import { ECONOMICS_COUNTS } from '@/lib/economics/manifest'
 
 /**
- * Economics & Finance hub: the full 16-section structure with live
- * sections linked (derived counts from the converter manifest) and
- * later-wave sections listed honestly as coming in their wave —
- * no dead links. Server-rendered; no section content bundles here.
+ * Economics & Finance hub: all 16 sections live and linked
+ * (derived counts from the converter manifest). Server-rendered;
+ * no section content bundles here.
  */
 export default function EconomicsHub() {
   const live = ECONOMICS_SECTIONS.filter((section) => section.live)
@@ -67,7 +66,7 @@ export default function EconomicsHub() {
                 </>
               ) : (
                 <p className="study-unit-meta">
-                  {`Coming in Wave ${section.wave} — not yet available.`}
+                  Not yet available.
                 </p>
               )}
             </article>
