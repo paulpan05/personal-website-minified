@@ -334,7 +334,7 @@
     {
      "question": "Which gas varies most between desert and humid tropics?",
      "options": [
-      "Oxygen",
+      "Molecular oxygen",
       "Water vapour",
       "Nitrogen",
       "Argon"
@@ -426,7 +426,7 @@
      "id": "aguado-burt",
      "citation": "Aguado & Burt, Understanding Weather and Climate, 7th ed., Pearson, 2014",
      "locator": "Chapter 1 (Composition and Structure of the Atmosphere), Understanding Weather and Climate",
-     "vintage": "2014 edition; station magnitudes from WMO 1991-2020 normals where quoted"
+     "vintage": "2014 edition"
     },
     {
      "id": "hersbach-era5",
@@ -437,8 +437,8 @@
     {
      "id": "natural-earth",
      "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
-     "locator": "Admin 0 Countries basemap.",
-     "vintage": "Public domain. Dataset version not recorded in the source record (see boundary note)."
+     "locator": "De facto country geometry; join by country name or alias. The course adds schematic lines, hatching and the Crimea fill override. Overlay vertices in longitude, latitude order in degrees: kashmir-loc (74.0, 32.9), (74.2, 33.6), (74.8, 34.1), (75.7, 34.4), (76.8, 35.0). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (36.9, 49.9), (37.6, 48.9), (38.4, 48.2), (39.6, 47.9). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line at this level of detail; that omission has no legal meaning. Point markers: for a place with a basemap polygon the marker sits at the centre of its largest ring (circular-mean longitude, mean latitude of that ring's vertices); for a place with no 110m polygon the course supplies an approximate point (longitude, latitude in degrees): Kiribati (172.97, 1.43); Tuvalu (179.2, -8.52); Maldives (73.51, 4.18); Marshall Islands (171.27, 7.12); Singapore (103.85, 1.29); Vanuatu (168.31, -17.74). Markers are locators only, not boundaries.",
+     "vintage": "Public domain. Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022 (see boundary note)."
     },
     {
      "id": "noaa-gml-co2",
@@ -671,26 +671,26 @@
      "title": "Temperature and elevation in a worked example",
      "kind": "chart",
      "claim": "A constant lapse rate gives a sea-level estimate from an upland temperature.",
-     "dataSource": "Second practice exercise. Add 2.4 km times 6.5 °C per km to the given 14 °C.",
+     "dataSource": "Model exercise constructed for this unit. Add 2.4 km times 6.5 °C per km to the given 14 °C.",
      "license": "Original teaching calculation and artwork. No redistribution licence for the original artwork is granted by this record.",
      "attribution": "Original course exercise. No external station records.",
      "projection": "Not applicable (chart/diagram; no map projection)",
      "normalization": "Mean air temperature at two elevations for one hypothetical climate period. Constant lapse rate.",
      "classBreaks": "Directly labelled exercise values with no class breaks.",
-     "sourceRef": "synthesis",
+     "sourceRef": "constructed-energy-budget-temperature-geography",
      "highlightRegions": [],
      "chartData": [
       {
        "label": "At 2,400 m",
        "value": 14,
        "unit": "°C",
-       "sourceRef": "synthesis"
+       "sourceRef": "constructed-energy-budget-temperature-geography"
       },
       {
        "label": "Sea-level estimate",
        "value": 29.6,
        "unit": "°C",
-       "sourceRef": "synthesis"
+       "sourceRef": "constructed-energy-budget-temperature-geography"
       }
      ],
      "boundaryPolicy": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
@@ -718,7 +718,7 @@
       "South Africa"
      ],
      "chartData": [],
-     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, geometry reproduced from that commit), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Schematic lines drawn for this course, not taken from a separate geometry dataset, mark the Kashmir Line of Control with a dash-dot line (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary with dashed claim lines; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed or dash-dot lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "altText": "Warm and cold boundary currents. Countries bordering major cold eastern-boundary currents (Peru/Chile, Namibia/South Africa) and warm western-boundary currents (Japan, Brazil) are highlighted as locators; current paths and coastal temperatures are described in the text, not encoded by the highlights. Highlighted: Peru, Chile, Namibia, Japan, Brazil, South Africa.",
      "accessibility": "The text alternative names the highlighted countries so that identification does not depend on colour."
     }
@@ -930,7 +930,7 @@
      "id": "aguado-burt",
      "citation": "Aguado & Burt, Understanding Weather and Climate, 7th ed., Pearson, 2014",
      "locator": "Chapters 2-3 (Solar Radiation and the Seasons; Energy Balance and Temperature), Understanding Weather and Climate",
-     "vintage": "2014 edition; station magnitudes from WMO 1991-2020 normals where quoted"
+     "vintage": "2014 edition"
     },
     {
      "id": "ipcc-ar6-wgi",
@@ -941,13 +941,13 @@
     {
      "id": "natural-earth",
      "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
-     "locator": "Admin 0 Countries basemap.",
-     "vintage": "Public domain. Dataset version not recorded in the source record (see boundary note)."
+     "locator": "De facto country geometry; join by country name or alias. The course adds schematic lines, hatching and the Crimea fill override. Overlay vertices in longitude, latitude order in degrees: kashmir-loc (74.0, 32.9), (74.2, 33.6), (74.8, 34.1), (75.7, 34.4), (76.8, 35.0). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (36.9, 49.9), (37.6, 48.9), (38.4, 48.2), (39.6, 47.9). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line at this level of detail; that omission has no legal meaning. Point markers: for a place with a basemap polygon the marker sits at the centre of its largest ring (circular-mean longitude, mean latitude of that ring's vertices); for a place with no 110m polygon the course supplies an approximate point (longitude, latitude in degrees): Kiribati (172.97, 1.43); Tuvalu (179.2, -8.52); Maldives (73.51, 4.18); Marshall Islands (171.27, 7.12); Singapore (103.85, 1.29); Vanuatu (168.31, -17.74). Markers are locators only, not boundaries.",
+     "vintage": "Public domain. Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022 (see boundary note)."
     },
     {
-     "id": "synthesis",
+     "id": "constructed-energy-budget-temperature-geography",
      "citation": "Original illustrative examples constructed for this unit (teaching data, not measured values).",
-     "locator": "Second practice exercise. Add 2.4 km times 6.5 °C per km to the given 14 °C.",
+     "locator": "Model exercise constructed for this unit. Add 2.4 km times 6.5 °C per km to the given 14 °C.",
      "vintage": "Constructed for this unit; no external dataset vintage"
     }
    ],
@@ -1078,7 +1078,7 @@
     },
     {
      "heading": "Seasonal migration of belts",
-     "body": "Circulation belts follow the Sun's seasonal shift, moving poleward in each hemisphere's summer and equatorward in winter, by roughly 5-10 degrees of latitude, more over continents. The equatorial rain belt moves north over West Africa and South Asia in northern summer and south over northern Australia, southern Africa, and Brazil in southern summer. Subtropical highs likewise shift, so Mediterranean climates get winter rain when westerlies and storm tracks move equatorward, then dry summers under sinking air. Monsoons are the continental extreme of this migration, where land heating reverses pressure patterns and winds. Comparing January with July therefore matters, because a place can sit under sinking dry air in one season and storm-bearing westerlies in another. In January the southern belts sit poleward, so Perth, Cape Town and Santiago lie under the subtropical high and are dry, while northern westerlies reach California with winter rain. In July the pattern is mirrored: westerly fronts bring rain to Perth, Cape Town and Santiago, and the northern subtropical high keeps California dry.",
+     "body": "Circulation belts follow the Sun's seasonal shift, moving poleward in each hemisphere's summer and equatorward in winter, by an amount that varies with the circulation feature, longitude and season rather than by one fixed number of degrees. The equatorial rain belt moves north over West Africa and South Asia in northern summer and south over northern Australia, southern Africa, and Brazil in southern summer. Subtropical highs likewise shift, so Mediterranean climates get winter rain when westerlies and storm tracks move equatorward, then dry summers under sinking air. Monsoons are the continental extreme of this migration, where land heating reverses pressure patterns and winds. Comparing January with July therefore matters, because a place can sit under sinking dry air in one season and storm-bearing westerlies in another. In January the southern belts sit poleward, so Perth, Cape Town and Santiago lie under the subtropical high and are dry, while northern westerlies reach California with winter rain. In July the pattern is mirrored: westerly fronts bring rain to Perth, Cape Town and Santiago, and the northern subtropical high keeps California dry.",
      "sourceRefs": [
       "aguado-burt"
      ]
@@ -1234,7 +1234,7 @@
       "Indonesia"
      ],
      "chartData": [],
-     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, geometry reproduced from that commit), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Schematic lines drawn for this course, not taken from a separate geometry dataset, mark the Kashmir Line of Control with a dash-dot line (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary with dashed claim lines; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed or dash-dot lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "altText": "Seasonal rain-belt migration regions: locator. Highlighted countries locate regions where the equatorial rain belt migrates seasonally (West Africa, South Asia, northern Australia, Amazonia and maritime Southeast Asia); January and July belt positions are described in the text, not drawn. Highlighted: Nigeria, India, Australia, Brazil, Indonesia. Note the whole-country highlight for Australia locates its northern monsoon region only.",
      "accessibility": "The text alternative names the highlighted countries so that identification does not depend on colour."
     }
@@ -1270,7 +1270,7 @@
     },
     {
      "front": "How far do circulation belts migrate seasonally?",
-     "back": "Roughly 5-10 degrees of latitude, more over continents.",
+     "back": "Poleward in local summer and equatorward in local winter; the distance varies by feature, longitude and season.",
      "sourceRefs": [
       "aguado-burt"
      ]
@@ -1444,7 +1444,7 @@
      "id": "aguado-burt",
      "citation": "Aguado & Burt, Understanding Weather and Climate, 7th ed., Pearson, 2014",
      "locator": "Chapters 4 and 8 (Atmospheric Pressure and Wind; Atmospheric Circulation and Pressure Distributions), Understanding Weather and Climate",
-     "vintage": "2014 edition; station magnitudes from WMO 1991-2020 normals where quoted"
+     "vintage": "2014 edition"
     },
     {
      "id": "hersbach-era5",
@@ -1455,8 +1455,8 @@
     {
      "id": "natural-earth",
      "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
-     "locator": "Admin 0 Countries basemap.",
-     "vintage": "Public domain. Dataset version not recorded in the source record (see boundary note)."
+     "locator": "De facto country geometry; join by country name or alias. The course adds schematic lines, hatching and the Crimea fill override. Overlay vertices in longitude, latitude order in degrees: kashmir-loc (74.0, 32.9), (74.2, 33.6), (74.8, 34.1), (75.7, 34.4), (76.8, 35.0). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (36.9, 49.9), (37.6, 48.9), (38.4, 48.2), (39.6, 47.9). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line at this level of detail; that omission has no legal meaning. Point markers: for a place with a basemap polygon the marker sits at the centre of its largest ring (circular-mean longitude, mean latitude of that ring's vertices); for a place with no 110m polygon the course supplies an approximate point (longitude, latitude in degrees): Kiribati (172.97, 1.43); Tuvalu (179.2, -8.52); Maldives (73.51, 4.18); Marshall Islands (171.27, 7.12); Singapore (103.85, 1.29); Vanuatu (168.31, -17.74). Markers are locators only, not boundaries.",
+     "vintage": "Public domain. Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022 (see boundary note)."
     }
    ],
    "lecture": {
@@ -1487,7 +1487,7 @@
       {
        "heading": "Seasonal migration of belts",
        "bullets": [
-        "Circulation belts follow the Sun's seasonal shift, moving poleward in each hemisphere's summer and equatorward in winter, by roughly 5-10 degrees of latitude, more over continents."
+        "Circulation belts follow the Sun's seasonal shift, moving poleward in each hemisphere's summer and equatorward in winter, by an amount that varies with the circulation feature, longitude and season rather than by one fixed number of degrees."
        ],
        "mapRef": null
       }
@@ -1520,7 +1520,7 @@
       {
        "heading": "Seasonal migration of belts",
        "bullets": [
-        "Circulation belts follow the Sun's seasonal shift, moving poleward in each hemisphere's summer and equatorward in winter, by roughly 5-10 degrees of latitude, more over continents."
+        "Circulation belts follow the Sun's seasonal shift, moving poleward in each hemisphere's summer and equatorward in winter, by an amount that varies with the circulation feature, longitude and season rather than by one fixed number of degrees."
        ],
        "mapRef": "seasonal-shift"
       },
@@ -1570,7 +1570,7 @@
    "study": [
     {
      "heading": "Humidity, saturation, and dew point",
-     "body": "Warm air can hold far more water vapour than cold air: saturation capacity roughly doubles for each 10 degrees Celsius of warming. Relative humidity compares actual vapour with that capacity, so the same air can feel damp at dawn and dry by afternoon without losing moisture. The dew point, the temperature at which air becomes saturated on cooling, is a better measure of actual moisture content, and forecasters map it to find fuel for thunderstorms. When unsaturated air rises it cools at about 9.8 degrees per kilometre; once saturated, condensing vapour releases latent heat and cooling slows to roughly 5-6 degrees per kilometre. That difference governs stability. Where the surrounding air cools faster with height than a rising parcel, a parcel that has been lifted to warmer-than-surroundings conditions stays buoyant, so the air is unstable. Thunderstorms follow only if there is also enough moisture, a lifting trigger and no strong inhibiting layer, conditions often met over parts of the Amazon, Congo Basin, and Maritime Continent on wet-season afternoons.",
+     "body": "Warm air can hold far more water vapour than cold air: saturation capacity roughly doubles for each 10 degrees Celsius of warming. Relative humidity compares actual vapour with that capacity, so the same air can feel damp at dawn and dry by afternoon without losing moisture. The dew point, the temperature at which air becomes saturated on cooling, is a better measure of actual moisture content, and forecasters map it to find fuel for thunderstorms. When unsaturated air rises it cools at about 9.8 degrees per kilometre; once saturated, condensing vapour releases latent heat and cooling slows, to roughly 5-6 degrees per kilometre in warm, moist air and by more in cold air, where less vapour condenses. That difference governs stability. Where the surrounding air cools faster with height than a rising parcel, a parcel that has been lifted to warmer-than-surroundings conditions stays buoyant, so the air is unstable. Thunderstorms follow only if there is also enough moisture, a lifting trigger and no strong inhibiting layer, conditions often met over parts of the Amazon, Congo Basin, and Maritime Continent on wet-season afternoons.",
      "sourceRefs": [
       "ipcc-ar6-wgi",
       "aguado-burt"
@@ -1588,7 +1588,7 @@
      "body": "Annual rainfall peaks near the equator where convergence and convection are persistent, falls to minima under subtropical highs near 30 degrees, rises again in midlatitude storm tracks, and declines toward cold poles where air holds little moisture. Oceans and coasts complicate the bands: warm currents and onshore winds wet eastern coasts of continents in the subtropics, as in subtropical Brisbane and Durban and tropical Salvador on Brazil's east coast, while cold currents, subsidence and offshore flow dry particular western coasts at similar latitudes, as in Lima and Walvis Bay; other west coasts at those latitudes are wet where onshore flow and lifting dominate. Perth is the instructive exception on a west coast: the warm, poleward Leeuwin Current brings tropical water south along Western Australia, so southwestern Australia's dry summers come from subtropical high pressure and seasonal wind shifts, not a cold current. Consider two places that each receive 1,200 millimetres of rain in a model year. With equal monthly amounts, June to September brings 400 millimetres. With 90 percent of the annual rain in those four months, the same period brings 1,080 millimetres. The second place must bridge a longer interval with little rain. Seasonality, intensity, and reliability matter as much as the annual mean for farming, flooding, and water storage.",
      "sourceRefs": [
       "aguado-burt",
-      "synthesis"
+      "constructed-moisture-precipitation-patterns"
      ]
     },
     {
@@ -1607,14 +1607,14 @@
     },
     {
      "heading": "Common errors",
-     "body": "First, equating humidity with rain: the Sahara can have moist air aloft yet sinking motion prevents saturation, while cool maritime air rains with modest moisture. Second, reading annual totals without seasonality, equating Mumbai with Singapore. Third, assuming mountains are always wet: rain shadows and high cold plateaus can be deserts. Fourth, treating gauge records as complete truth in mountains and oceans where gauges are sparse. Fifth, calling every dry place hot: the Antarctic interior and much of the Gobi are cold deserts, and dry leeward Patagonia is cool and windy rather than hot. A sound explanation names moisture source, lifting mechanism, season, and reliability before quoting a total.",
+     "body": "First, equating humidity with rain: the Sahara can have moist air aloft yet sinking motion prevents saturation, while cool maritime air rains with modest moisture. Second, reading annual totals without seasonality, treating two places with the same annual total as having the same rainfall regime. Third, assuming mountains are always wet: rain shadows and high cold plateaus can be deserts. Fourth, treating gauge records as complete truth in mountains and oceans where gauges are sparse. Fifth, calling every dry place hot: the Antarctic interior and much of the Gobi are cold deserts, and dry leeward Patagonia is cool and windy rather than hot. A sound explanation names moisture source, lifting mechanism, season, and reliability before quoting a total.",
      "sourceRefs": [
       "aguado-burt"
      ]
     },
     {
      "heading": "Reading the evidence in space",
-     "body": "Precipitation is the hardest common climate variable to measure well. Gauges undercatch snow and wind-blown rain, sit disproportionately in valleys and towns, and miss mountain maxima where orographic rain peaks. Weather radar maps intensity over land but has range, blockage, and calibration limits in complex terrain. Satellite missions such as Global Precipitation Measurement estimate rain over oceans and data-sparse continents, with larger uncertainty for light rain, snow, and shallow orographic cloud. Gridded products blend these sources and must be read with their period and resolution stated. For geographic argument, the robust approach triangulates: station normals for seasonality, satellite or reanalysis fields for spatial pattern, and extremes records for flood relevance. A single annual rainfall choropleth with undisclosed breaks can manufacture wet and dry regions; fixed breaks, equal-area projection, and a variability companion map are the minimum honest presentation for the patterns taught in this unit.",
+     "body": "Precipitation is particularly difficult to measure consistently across places. Gauges undercatch snow and wind-blown rain, sit disproportionately in valleys and towns, and miss mountain maxima where orographic rain peaks. Weather radar maps intensity over land but has range, blockage, and calibration limits in complex terrain. Satellite missions such as Global Precipitation Measurement estimate rain over oceans and data-sparse continents, with larger uncertainty for light rain, snow, and shallow orographic cloud. Gridded products blend these sources and must be read with their period and resolution stated. For geographic argument, the robust approach triangulates: station normals for seasonality, satellite or reanalysis fields for spatial pattern, and extremes records for flood relevance. A single annual rainfall choropleth with undisclosed breaks can manufacture wet and dry regions; fixed breaks, equal-area projection, and a variability companion map are the minimum honest presentation for the patterns taught in this unit.",
      "sourceRefs": [
       "aguado-burt",
       "ipcc-ar6-wgi"
@@ -1681,30 +1681,30 @@
    ],
    "maps": [
     {
-     "id": "rainfall-stations",
+     "id": "model-rainfall-seasonality",
      "title": "Rainfall under two seasonal patterns",
      "kind": "chart",
      "claim": "The same annual rainfall can produce different four-month totals.",
-     "dataSource": "Apply the monsoon practice example of 1,200 mm a year and 90 percent in June to September. Compare with the same depth spread evenly over twelve months.",
+     "dataSource": "Model year constructed for this unit: 1,200 mm a year with 90 percent in June to September, compared with the same depth spread evenly over twelve months; no observed station series is plotted.",
      "license": "Original teaching calculation and artwork. No redistribution licence for the original artwork is granted by this record.",
      "attribution": "Original course exercise. No external station records.",
      "projection": "Not applicable (chart/diagram; no map projection)",
      "normalization": "June to September depth in a model year with 1,200 mm of rain in each case.",
      "classBreaks": "Directly labelled exercise values with no class breaks.",
-     "sourceRef": "synthesis",
+     "sourceRef": "constructed-moisture-precipitation-patterns",
      "highlightRegions": [],
      "chartData": [
       {
        "label": "Even distribution",
        "value": 400,
        "unit": "mm in June to September",
-       "sourceRef": "synthesis"
+       "sourceRef": "constructed-moisture-precipitation-patterns"
       },
       {
        "label": "Concentrated rainfall",
        "value": 1080,
        "unit": "mm in June to September",
-       "sourceRef": "synthesis"
+       "sourceRef": "constructed-moisture-precipitation-patterns"
       }
      ],
      "boundaryPolicy": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
@@ -1731,7 +1731,7 @@
       "China"
      ],
      "chartData": [],
-     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, geometry reproduced from that commit), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Schematic lines drawn for this course, not taken from a separate geometry dataset, mark the Kashmir Line of Control with a dash-dot line (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary with dashed claim lines; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed or dash-dot lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "altText": "Windward and leeward cases: locator countries. Countries containing the named windward and leeward cases (Meghalaya and the Western Ghats in India, Hawaii in the United States, Fiordland in New Zealand, Patagonia in Argentina, the Tibetan Plateau margins in China) are highlighted as locators; rain-shadow extents are not quantified in the text and are not encoded by the highlights. Highlighted: India, United States of America, New Zealand, Argentina, China.",
      "accessibility": "The text alternative names the highlighted countries so that identification does not depend on colour."
     }
@@ -1818,20 +1818,19 @@
      ]
     },
     {
-     "question": "Two places each receive 1,200 mm a year. One gets 90% in June to September and one gets equal monthly totals. How much falls in those four months, respectively?",
+     "question": "Two hypothetical places each receive 900 mm a year. One gets 80% in June to September and the other gets equal monthly totals. How much falls in those four months, respectively?",
      "options": [
-      "900 and 300 mm",
-      "1,080 and 300 mm",
-      "1,080 and 400 mm",
-      "900 and 400 mm"
+      "720 and 300 mm",
+      "675 and 300 mm",
+      "720 and 225 mm",
+      "800 and 300 mm"
      ],
-     "answerIndex": 2,
-     "explanation": "Multiply 1,200 by 0.90 for the first place and by 4/12 for the second.",
+     "answerIndex": 0,
+     "explanation": "Multiply 900 by 0.80 for the first place (720 mm) and by 4/12 for the second (300 mm). These are new exercise values, not the chart values.",
      "claimRef": "moisture-precipitation-patterns:the-global-rainfall-map",
      "sourceRefs": [
-      "synthesis"
-     ],
-     "mapRef": "rainfall-stations"
+      "constructed-moisture-precipitation-patterns"
+     ]
     },
     {
      "question": "Saturated rising air cools more slowly because what?",
@@ -1882,7 +1881,7 @@
     {
      "question": "Water vapour content and pressure stay constant overnight. What raises relative humidity?",
      "options": [
-      "A rise in the dew point",
+      "A rise in the dew point of the air",
       "Heating of the surface",
       "Cooling toward saturation",
       "Mixing with warmer air"
@@ -1944,7 +1943,7 @@
      "id": "aguado-burt",
      "citation": "Aguado & Burt, Understanding Weather and Climate, 7th ed., Pearson, 2014",
      "locator": "Chapters 5-7 (Atmospheric Moisture; Cloud Development and Forms; Precipitation Processes), Understanding Weather and Climate",
-     "vintage": "2014 edition; station magnitudes from WMO 1991-2020 normals where quoted"
+     "vintage": "2014 edition"
     },
     {
      "id": "ipcc-ar6-wgi",
@@ -1955,13 +1954,13 @@
     {
      "id": "natural-earth",
      "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
-     "locator": "Admin 0 Countries basemap.",
-     "vintage": "Public domain. Dataset version not recorded in the source record (see boundary note)."
+     "locator": "De facto country geometry; join by country name or alias. The course adds schematic lines, hatching and the Crimea fill override. Overlay vertices in longitude, latitude order in degrees: kashmir-loc (74.0, 32.9), (74.2, 33.6), (74.8, 34.1), (75.7, 34.4), (76.8, 35.0). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (36.9, 49.9), (37.6, 48.9), (38.4, 48.2), (39.6, 47.9). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line at this level of detail; that omission has no legal meaning. Point markers: for a place with a basemap polygon the marker sits at the centre of its largest ring (circular-mean longitude, mean latitude of that ring's vertices); for a place with no 110m polygon the course supplies an approximate point (longitude, latitude in degrees): Kiribati (172.97, 1.43); Tuvalu (179.2, -8.52); Maldives (73.51, 4.18); Marshall Islands (171.27, 7.12); Singapore (103.85, 1.29); Vanuatu (168.31, -17.74). Markers are locators only, not boundaries.",
+     "vintage": "Public domain. Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022 (see boundary note)."
     },
     {
-     "id": "synthesis",
+     "id": "constructed-moisture-precipitation-patterns",
      "citation": "Original illustrative examples constructed for this unit (teaching data, not measured values).",
-     "locator": "Apply the monsoon practice example of 1,200 mm a year and 90 percent in June to September. Compare with the same depth spread evenly over twelve months.",
+     "locator": "Model year constructed for this unit: 1,200 mm a year with 90 percent in June to September, compared with the same depth spread evenly over twelve months.",
      "vintage": "Constructed for this unit; no external dataset vintage"
     }
    ],
@@ -1987,7 +1986,7 @@
        "bullets": [
         "Annual rainfall peaks near the equator where convergence and convection are persistent, falls to minima under subtropical highs near 30 degrees, rises again in midlatitude storm tracks, and declines toward cold poles where air holds little moisture."
        ],
-       "mapRef": "rainfall-stations"
+       "mapRef": "model-rainfall-seasonality"
       },
       {
        "heading": "Clouds as visible geography",
@@ -2019,7 +2018,7 @@
        "bullets": [
         "Annual rainfall peaks near the equator where convergence and convection are persistent, falls to minima under subtropical highs near 30 degrees, rises again in midlatitude storm tracks, and declines toward cold poles where air holds little moisture."
        ],
-       "mapRef": "rainfall-stations"
+       "mapRef": "model-rainfall-seasonality"
       },
       {
        "heading": "Clouds as visible geography",
@@ -2044,7 +2043,7 @@
       {
        "heading": "Reading the evidence in space",
        "bullets": [
-        "Precipitation is the hardest common climate variable to measure well."
+        "Precipitation is particularly difficult to measure consistently across places."
        ]
       }
      ]
@@ -2100,7 +2099,7 @@
     },
     {
      "heading": "Impacts and forecasting geography",
-     "body": "Cyclones deliver beneficial rain to Mediterranean winter wheat, Cape Town's dams, and New Zealand pastures, and destructive wind, surge, and flood when intense or slow. Atmospheric rivers, narrow corridors of moisture transport often tied to cyclones, bring extreme rain to California, Chile, western Europe, and New Zealand, and their landfall latitude decides drought or flood for whole regions. Forecast skill depends on observations: dense networks over North America and Europe, sparse over the Southern Ocean and parts of Africa and Central Asia, so satellite data and reanalysis matter most where gauges are few. Geographers map exposure along coasts and floodplains, because the same cyclone causes different losses depending on settlement, drainage, and warning systems, a theme the hazards section develops.",
+     "body": "Cyclones deliver beneficial rain to Mediterranean winter wheat, Cape Town's dams, and New Zealand pastures, and destructive wind, surge, and flood when intense or slow. Atmospheric rivers, narrow corridors of moisture transport often tied to cyclones, bring extreme rain to California, Chile, western Europe, and New Zealand, and where they make landfall helps decide which catchments receive extreme rain, while duration, storm sequencing and antecedent storage shape whether that rain becomes flooding, drought relief, or different outcomes in different places. Forecast skill depends on observations: dense networks over North America and Europe, sparse over the Southern Ocean and parts of Africa and Central Asia, so satellite data and reanalysis matter most where gauges are few. Geographers map exposure along coasts and floodplains, because the same cyclone causes different losses depending on settlement, drainage, and warning systems, a theme the hazards section develops.",
      "sourceRefs": [
       "hersbach-era5",
       "aguado-burt"
@@ -2201,7 +2200,7 @@
       "New Zealand"
      ],
      "chartData": [],
-     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, geometry reproduced from that commit), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Schematic lines drawn for this course, not taken from a separate geometry dataset, mark the Kashmir Line of Control with a dash-dot line (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary with dashed claim lines; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed or dash-dot lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth",
       "aguado-burt"
@@ -2230,7 +2229,7 @@
       "China"
      ],
      "chartData": [],
-     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, geometry reproduced from that commit), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Schematic lines drawn for this course, not taken from a separate geometry dataset, mark the Kashmir Line of Control with a dash-dot line (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary with dashed claim lines; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed or dash-dot lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "altText": "Air-mass source regions: locator countries. Highlighted countries locate continental source-region examples and coasts beside maritime source regions described in the text; ocean source areas are not shaded. Highlighted: Mexico, Russia, Canada, Australia, Brazil, China.",
      "accessibility": "The text alternative names the highlighted countries so that identification does not depend on colour."
     }
@@ -2392,7 +2391,7 @@
      ]
     },
     {
-     "question": "Which region has sparse surface observations for forecasting?",
+     "question": "Which region does this lesson identify as having few surface stations, so that forecasts there rely heavily on satellites and reanalysis?",
      "options": [
       "North Pacific shipping lanes",
       "Southern Ocean storm track",
@@ -2400,7 +2399,7 @@
       "East Asian monsoon region"
      ],
      "answerIndex": 1,
-     "explanation": "The oceanic southern track has few surface stations and relies heavily on satellites and reanalysis.",
+     "explanation": "The lesson identifies the Southern Ocean storm track as sparse in surface observations and dependent on satellite data and reanalysis; the question asks for that taught identification, not a universal station-density ranking.",
      "claimRef": "air-masses-fronts-midlatitude-cyclones:impacts-and-forecasting-geography",
      "sourceRefs": [
       "hersbach-era5",
@@ -2441,7 +2440,7 @@
      "id": "aguado-burt",
      "citation": "Aguado & Burt, Understanding Weather and Climate, 7th ed., Pearson, 2014",
      "locator": "Chapters 9-10 (Air Masses and Fronts; Midlatitude Cyclones), Understanding Weather and Climate",
-     "vintage": "2014 edition; station magnitudes from WMO 1991-2020 normals where quoted"
+     "vintage": "2014 edition"
     },
     {
      "id": "hersbach-era5",
@@ -2452,8 +2451,8 @@
     {
      "id": "natural-earth",
      "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
-     "locator": "Admin 0 Countries basemap.",
-     "vintage": "Public domain. Dataset version not recorded in the source record (see boundary note)."
+     "locator": "De facto country geometry; join by country name or alias. The course adds schematic lines, hatching and the Crimea fill override. Overlay vertices in longitude, latitude order in degrees: kashmir-loc (74.0, 32.9), (74.2, 33.6), (74.8, 34.1), (75.7, 34.4), (76.8, 35.0). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (36.9, 49.9), (37.6, 48.9), (38.4, 48.2), (39.6, 47.9). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line at this level of detail; that omission has no legal meaning. Point markers: for a place with a basemap polygon the marker sits at the centre of its largest ring (circular-mean longitude, mean latitude of that ring's vertices); for a place with no 110m polygon the course supplies an approximate point (longitude, latitude in degrees): Kiribati (172.97, 1.43); Tuvalu (179.2, -8.52); Maldives (73.51, 4.18); Marshall Islands (171.27, 7.12); Singapore (103.85, 1.29); Vanuatu (168.31, -17.74). Markers are locators only, not boundaries.",
+     "vintage": "Public domain. Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022 (see boundary note)."
     }
    ],
    "lecture": {
@@ -2576,7 +2575,7 @@
     },
     {
      "heading": "South Asia: onset, breaks and withdrawal",
-     "body": "The South Asian summer monsoon, roughly June to September, draws moist air from the Arabian Sea and Bay of Bengal toward the heated subcontinent and Tibetan Plateau, reversing the dry northeasterly winter flow. Onset typically reaches Kerala in late May or early June and advances northwest; withdrawal retreats through autumn. Rainfall is sculpted by the Western Ghats, Himalaya foothills, and the monsoon trough, with Meghalaya among Earth's wettest places, where moist Bay of Bengal flow is lifted by the Khasi hills and Rajasthan and interior Deccan much drier. Active and break spells alternate as troughs and depressions move; a long break or failed onset raises drought risk, conditional on later rain, accumulated deficits and the drought measure used, while intense depressions flood the Ganges-Brahmaputra delta. The winter northeast monsoon brings rain to Tamil Nadu and Sri Lanka's east. Rain-fed agriculture, reservoirs, and groundwater recharge across the subcontinent depend on this timing, so onset forecasts carry economic weight far beyond meteorology.",
+     "body": "The South Asian summer monsoon, roughly June to September, draws moist air from the Arabian Sea and Bay of Bengal toward the heated subcontinent and Tibetan Plateau, reversing the dry northeasterly winter flow. Onset typically reaches Kerala in late May or early June and advances northwest; withdrawal retreats through autumn. Rainfall is sculpted by the Western Ghats, Himalaya foothills, and the monsoon trough, with Meghalaya among Earth's wettest places, where moist Bay of Bengal flow is lifted by the Khasi hills. Rajasthan and the interior Deccan are much drier. Active and break spells alternate as troughs and depressions move; a long break or failed onset raises drought risk, conditional on later rain, accumulated deficits and the drought measure used, while intense depressions flood the Ganges-Brahmaputra delta. The winter northeast monsoon brings rain to Tamil Nadu and Sri Lanka's east. Rain-fed agriculture, reservoirs, and groundwater recharge across the subcontinent depend on this timing, so onset forecasts carry economic weight far beyond meteorology. The chart in this unit is a model year, not an observed station record: it spreads a hypothetical 1,200 mm with 90 percent in June to September (270 mm in each of those four months and 15 mm in each remaining month) so the seasonal concentration can be read directly.",
      "sourceRefs": [
       "aguado-burt",
       "trenberth-monsoon"
@@ -2584,7 +2583,7 @@
     },
     {
      "heading": "West Africa: a migrating rain belt",
-     "body": "The West African monsoon is the seasonal northward march of the equatorial rain belt as the Sahara heats and a thermal low deepens, drawing moist southwesterly air from the Gulf of Guinea over Nigeria, Ghana, Burkina Faso, Mali, and Senegal. Rain peaks in July-August in the Sahel, then retreats south, leaving a long dry season under northeasterly Harmattan winds carrying Saharan dust. The Sahel's rainfall is famously variable on decadal scales: relatively wet decades, severe droughts in the 1970s-1980s, and partial recovery since, linked in research to ocean temperatures in the Atlantic, Indian, and Pacific and to land-surface feedbacks. Because farming and pastoralism span the sharp rainfall gradient from humid coast to desert edge, small shifts in how far north the rain belt penetrates decide grazing, millet harvests, and migration. Attribution of past Sahel shifts remains an active research area with ocean forcing central.",
+     "body": "The West African monsoon is the seasonal northward march of the equatorial rain belt as the Sahara heats and a thermal low deepens, drawing moist southwesterly air from the Gulf of Guinea over Nigeria, Ghana, Burkina Faso, Mali, and Senegal. Rain peaks in July-August in the Sahel, then retreats south, leaving a long dry season under northeasterly Harmattan winds carrying Saharan dust. The Sahel's rainfall is famously variable on decadal scales: relatively wet decades, severe droughts in the 1970s-1980s, and a partial recovery in the decades after the 1980s droughts; apportioning that change among ocean temperatures in the Atlantic, Indian and Pacific, land-surface feedbacks and other drivers requires a dated Sahel-specific attribution study, so no shares are asserted here. Because farming and pastoralism span the sharp rainfall gradient from humid coast to desert edge, small shifts in how far north the rain belt penetrates decide grazing, millet harvests, and migration. Attribution of past Sahel shifts remains an active research area with ocean forcing central.",
      "sourceRefs": [
       "aguado-burt",
       "trenberth-monsoon"
@@ -2603,7 +2602,8 @@
      "body": "Monsoons vary within seasons, between years, and across decades. El Niño often weakens the South Asian and Australian monsoons and shifts West African rain, while the Indian Ocean Dipole can reinforce or offset that influence with opposite signs on its two sides: a negative dipole, with warmer water near Australia, tends to favour wetter conditions in parts of Australia, whereas a positive dipole has a relatively warm western Indian Ocean; its effects are assessed region by region in the cited assessment rather than read off the dipole sign alone. ENSO and other influences modify these relationships, so neither sign guarantees a wet season. Aerosol pollution over South Asia, land-use change, irrigation, and warming oceans are all studied as modifiers of monsoon circulation and rainfall intensity; IPCC AR6 makes two distinct statements here. The Summary for Policymakers (B.3.3) projects a global increase in monsoon precipitation over the medium to long term with high confidence. It highlights South and Southeast Asia, East Asia and much of West Africa, excluding the far western Sahel from that regional statement. A global average therefore does not settle any one region's future, and totals, timing, and extremes need not move together. For geography, the map of who depends on rain-fed farming, who stores water, and who floods when bursts intensify is as important as the circulation diagram.",
      "sourceRefs": [
       "bom-iod",
-      "ipcc-ar6-wgi"
+      "ipcc-ar6-wgi",
+      "aguado-burt"
      ]
     },
     {
@@ -2692,7 +2692,7 @@
      "license": "Public domain (Natural Earth 110m Admin 0 basemap); region selection as described in the text. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap. No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
      "attribution": "Basemap: Natural Earth 110m Admin 0 (public domain).",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
-     "normalization": "Categorical highlights of the three monsoon regions only; seasonal rainfall shares are charted separately, not encoded by colour. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
+     "normalization": "Categorical highlights of the three monsoon regions only; a separate hypothetical chart compares seasonal concentration in a constructed year; it does not chart seasonal shares for these three systems, and no share is encoded by colour. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
      "classBreaks": "No class breaks. Locator assignment: South Asian monsoon — India, Pakistan; West African monsoon — Nigeria, Mali, Senegal; northern Australian monsoon — Australia (north only). Whole-country highlights locate the system; they do not draw monsoon extent.",
      "sourceRef": "natural-earth",
      "highlightRegions": [
@@ -2704,7 +2704,7 @@
       "Australia"
      ],
      "chartData": [],
-     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, geometry reproduced from that commit), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Schematic lines drawn for this course, not taken from a separate geometry dataset, mark the Kashmir Line of Control with a dash-dot line (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary with dashed claim lines; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed or dash-dot lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "altText": "Three monsoon systems: locator countries. South Asian, West African and northern Australian monsoons peak in their local summers. Whole-country highlights are locators only: in Australia only the north is monsoonal, and monsoon extent within India, Pakistan, Nigeria, Mali and Senegal is not the whole highlighted area. Highlighted: India, Pakistan, Nigeria, Mali, Senegal, Australia.",
      "accessibility": "The text alternative names the highlighted countries so that identification does not depend on colour."
     },
@@ -2713,26 +2713,26 @@
      "title": "Rainfall through a model monsoon year",
      "kind": "chart",
      "claim": "The wet season in the practice example concentrates rainfall into four months.",
-     "dataSource": "Second practice exercise. Divide 90 percent of 1,200 mm equally among June to September and the remaining rain equally among eight months.",
+     "dataSource": "Model year constructed for this unit. Divide 90 percent of 1,200 mm equally among June to September and the remaining rain equally among eight months; no observed station series is plotted.",
      "license": "Original teaching calculation and artwork. No redistribution licence for the original artwork is granted by this record.",
      "attribution": "Original course exercise. No external station records.",
      "projection": "Not applicable (chart/diagram; no map projection)",
      "normalization": "Mean monthly rainfall depth within each part of one hypothetical year. Actual rainfall within a season varies.",
      "classBreaks": "Directly labelled exercise values with no class breaks.",
-     "sourceRef": "synthesis",
+     "sourceRef": "constructed-monsoons-south-asia-west-africa-northern-australia",
      "highlightRegions": [],
      "chartData": [
       {
        "label": "June to September",
        "value": 270,
        "unit": "mm per month",
-       "sourceRef": "synthesis"
+       "sourceRef": "constructed-monsoons-south-asia-west-africa-northern-australia"
       },
       {
        "label": "October to May",
        "value": 15,
        "unit": "mm per month",
-       "sourceRef": "synthesis"
+       "sourceRef": "constructed-monsoons-south-asia-west-africa-northern-australia"
       }
      ],
      "boundaryPolicy": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
@@ -2873,7 +2873,7 @@
     {
      "question": "How does El Niño typically affect the risk of weak summer monsoon rainfall over South Asia?",
      "options": [
-      "It lowers the risk in dry years",
+      "It lowers the risk of a shortfall in dry years",
       "It leaves the odds unchanged",
       "It raises the risk of a shortfall",
       "It shifts the risk to winter"
@@ -2882,7 +2882,7 @@
      "explanation": "El Niño favours a weaker summer monsoon over South Asia. Other drivers also affect the outcome.",
      "claimRef": "monsoons-south-asia-west-africa-northern-australia:variability-teleconnections-and-change",
      "sourceRefs": [
-      "bom-iod",
+      "aguado-burt",
       "ipcc-ar6-wgi"
      ]
     },
@@ -2936,7 +2936,7 @@
      "modelAnswer": "1,080 mm in four months; storage/flood vs dry-season scarcity problem.",
      "checkerSpec": "Deterministic numeric check against model answer with stated tolerance; Python-first.",
      "sourceRefs": [
-      "synthesis"
+      "constructed-monsoons-south-asia-west-africa-northern-australia"
      ]
     }
    ],
@@ -2951,7 +2951,7 @@
      "id": "aguado-burt",
      "citation": "Aguado & Burt, Understanding Weather and Climate, 7th ed., Pearson, 2014",
      "locator": "Chapters 8 and 15 (Atmospheric Circulation; Earth's Climates), Understanding Weather and Climate",
-     "vintage": "2014 edition; station magnitudes from WMO 1991-2020 normals where quoted"
+     "vintage": "2014 edition"
     },
     {
      "id": "trenberth-monsoon",
@@ -2975,18 +2975,18 @@
      "id": "bom-iod",
      "citation": "Australian Bureau of Meteorology, Understanding the Indian Ocean Dipole (IOD): positive, neutral and negative phases and Australian rainfall effects.",
      "locator": "Negative phase: warmer water near Australia favouring rain; positive phase: warm water shifted towards Africa, less rain over central and south-east Australia",
-     "vintage": "Bureau climate-driver explainer, accessed December 2026"
+     "vintage": "Bureau climate-driver explainer; no publication date or URL is stated in this source record"
     },
     {
      "id": "natural-earth",
      "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
-     "locator": "Admin 0 Countries basemap.",
-     "vintage": "Public domain. Dataset version not recorded in the source record (see boundary note)."
+     "locator": "De facto country geometry; join by country name or alias. The course adds schematic lines, hatching and the Crimea fill override. Overlay vertices in longitude, latitude order in degrees: kashmir-loc (74.0, 32.9), (74.2, 33.6), (74.8, 34.1), (75.7, 34.4), (76.8, 35.0). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (36.9, 49.9), (37.6, 48.9), (38.4, 48.2), (39.6, 47.9). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line at this level of detail; that omission has no legal meaning. Point markers: for a place with a basemap polygon the marker sits at the centre of its largest ring (circular-mean longitude, mean latitude of that ring's vertices); for a place with no 110m polygon the course supplies an approximate point (longitude, latitude in degrees): Kiribati (172.97, 1.43); Tuvalu (179.2, -8.52); Maldives (73.51, 4.18); Marshall Islands (171.27, 7.12); Singapore (103.85, 1.29); Vanuatu (168.31, -17.74). Markers are locators only, not boundaries.",
+     "vintage": "Public domain. Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022 (see boundary note)."
     },
     {
-     "id": "synthesis",
+     "id": "constructed-monsoons-south-asia-west-africa-northern-australia",
      "citation": "Original illustrative examples constructed for this unit (teaching data, not measured values).",
-     "locator": "Second practice exercise. Divide 90 percent of 1,200 mm equally among June to September and the remaining rain equally among eight months.",
+     "locator": "Model year constructed for this unit: 90 percent of 1,200 mm divided equally among June to September and the remaining rain equally among eight months.",
      "vintage": "Constructed for this unit; no external dataset vintage"
     }
    ],
@@ -3107,14 +3107,14 @@
     },
     {
      "heading": "Basins and seasons",
-     "body": "Western North Pacific typhoons threaten the Philippines, Taiwan, China, Japan, Korea, and Vietnam, particularly in late summer and autumn. The Atlantic hurricane season runs roughly June-November and the eastern Pacific season starts somewhat earlier, from about mid-May, with Caribbean, Gulf of Mexico, and US coasts exposed. The North Indian Ocean has twin peaks before and after the summer monsoon, sending cyclones into the Bay of Bengal toward Bangladesh, Myanmar, and eastern India, and into the Arabian Sea toward Oman, Pakistan, and western India. Southern Hemisphere basins, the South Indian Ocean toward Madagascar and Mozambique, the Australian region, and the South Pacific toward Fiji, Vanuatu, and Queensland, have their broad cyclone season roughly from November to April, within which months of maximum climatological activity are narrower and basin-specific. The South Atlantic rarely produces cyclones because of cooler water and shear, a useful negative case. Basin climatology is a probability map, not a schedule.",
+     "body": "Western North Pacific typhoons threaten the Philippines, Taiwan, China, Japan, Korea, and Vietnam, particularly in late summer and autumn. The Atlantic hurricane season runs roughly June-November, exposing Caribbean, Gulf of Mexico and US coasts. The eastern Pacific season starts somewhat earlier, from about mid-May, exposing the Pacific coasts of Mexico and Central America. The North Indian Ocean has twin peaks before and after the summer monsoon, sending cyclones into the Bay of Bengal toward Bangladesh, Myanmar, and eastern India, and into the Arabian Sea toward Oman, Pakistan, and western India. Southern Hemisphere basins, the South Indian Ocean toward Madagascar and Mozambique, the Australian region, and the South Pacific toward Fiji, Vanuatu, and Queensland, have their broad cyclone season roughly from November to April, within which months of maximum climatological activity are narrower and basin-specific. The South Atlantic rarely produces cyclones because of cooler water and shear, a useful negative case. Basin climatology is a probability map, not a schedule.",
      "sourceRefs": [
       "aguado-burt"
      ]
     },
     {
      "heading": "Tracks and steering",
-     "body": "Young storms move with the trade winds, generally westward and slightly poleward. As they deepen and move poleward they encounter the subtropical ridge, then westerlies and troughs that curve them poleward and eastward, recurvature, into midlatitudes where they may become powerful extratropical storms affecting Japan, eastern North America, or New Zealand. Steering highs and troughs decide landfall: a strong ridge pushes storms into the Caribbean or Philippines, a weakness in the ridge lets them turn out to sea. Southern Hemisphere storms mirror the pattern, moving west then curving poleward and east, as with cyclones striking Mozambique, Madagascar, and Western Australia. Forecast cones show track uncertainty growing with lead time; the cone is not the storm's size, and hazards extend well outside it, especially rain and surge on the onshore-wind side.",
+     "body": "Young storms move with the trade winds, generally westward and slightly poleward. As they deepen and move poleward they encounter the subtropical ridge, then westerlies and troughs that curve them poleward and eastward, recurvature, into midlatitudes where they may become powerful extratropical storms affecting Japan, eastern North America, or New Zealand. Steering highs and troughs decide landfall: a strong ridge pushes storms into the Caribbean or Philippines, a weakness in the ridge lets them turn out to sea. Many Southern Hemisphere storms first move generally westward and later curve poleward and eastward, but tracks vary by basin and steering pattern, as the different landfall settings of Mozambique, Madagascar and Western Australia show. Forecast cones show track uncertainty growing with lead time; the cone is not the storm's size, and hazards extend well outside it, especially rain and surge on the onshore-wind side.",
      "sourceRefs": [
       "aguado-burt"
      ]
@@ -3220,7 +3220,7 @@
      "attribution": "Basemap: Natural Earth (public domain). Basin and season facts: Aguado & Burt, as cited in the unit sources.",
      "projection": "Natural Earth projection; categorical highlights only, no area comparison claimed",
      "normalization": "Categorical highlights of basin-bordering countries only; storm counts, tracks and intensities are described in the text, not encoded by colour. Point markers show approximate locations only. Each carries its place name and encodes no boundary, extent or magnitude. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
-     "classBreaks": "No class breaks. Locator assignment: western North Pacific — Philippines, Japan; eastern North Pacific — Mexico; North Indian Ocean — Bangladesh; South Indian Ocean — Mozambique, Madagascar; Australian region — Australia; South Pacific — Fiji (point marker, because its polygon may be too small to read at 110m).",
+     "classBreaks": "No class breaks. Locator assignment: western North Pacific — Philippines, Japan; eastern North Pacific — Mexico (Pacific coast); North Atlantic — Cuba, Mexico (Gulf coast, so Mexico is assigned to two basins); North Indian Ocean — Bangladesh; South Indian Ocean — Mozambique, Madagascar; Australian region — Australia; South Pacific — Fiji (point marker, because its polygon may be too small to read at 110m).",
      "highlightRegions": [
       "Philippines",
       "Japan",
@@ -3229,25 +3229,26 @@
       "Madagascar",
       "Australia",
       "Fiji",
-      "Mexico"
+      "Mexico",
+      "Cuba"
      ],
      "chartData": [],
-     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
-     "altText": "Tropical cyclone basins: locator countries. Highlighted countries locate the main tropical-cyclone basins. The text describes regional seasons and coastal hazards. Basin extents, tracks and season curves are not drawn. Highlighted: Philippines, Japan, Bangladesh, Mozambique, Madagascar, Australia, Fiji, Mexico. A point marker locates Fiji, which is too small to read as a polygon at this scale.",
+     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, geometry reproduced from that commit), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Schematic lines drawn for this course, not taken from a separate geometry dataset, mark the Kashmir Line of Control with a dash-dot line (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary with dashed claim lines; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed or dash-dot lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "altText": "Tropical cyclone basins: locator countries. Highlighted countries locate the main tropical-cyclone basins. The text describes regional seasons and coastal hazards. Basin extents, tracks and season curves are not drawn. Highlighted: Philippines, Japan, Bangladesh, Mozambique, Madagascar, Australia, Fiji, Mexico, Cuba. A point marker locates Fiji, which is too small to read as a polygon at this scale.",
      "sourceRefs": [
       "aguado-burt",
       "natural-earth"
      ],
-     "accessibility": "The text alternative names the highlighted countries so that identification does not depend on colour. Approximate point locations are supplied for Fiji.",
+     "accessibility": "The text alternative names the highlighted countries so that identification does not depend on colour. The Fiji point marker sits at the centre of Fiji's largest basemap ring (circular-mean longitude and mean latitude of that ring's vertices); it is a locator, not a boundary.",
      "pointMarkers": [
       "Fiji"
      ]
     },
     {
      "id": "landfall-exposure",
-     "title": "Delta and island landfall cases: locator countries",
+     "title": "Delta, island and low-coast landfall cases: locator countries",
      "kind": "locator",
-     "claim": "Low deltas and islands face surge: Bangladesh, Myanmar, Mozambique, Philippines, Caribbean, Queensland. Whole-country highlights locate the named subnational and regional cases only (Queensland within Australia, the Caribbean represented by Cuba) and do not encode exposure extent.",
+     "claim": "Low deltas, islands and low coasts face surge in the cases located here: Bangladesh, Myanmar, Mozambique, Philippines, Caribbean, Queensland. Whole-country highlights locate the named subnational and regional cases only (Queensland within Australia, the Caribbean represented by Cuba) and do not encode exposure extent.",
      "dataSource": "Natural Earth 110m Admin 0 Countries (locator basemap only); surge-exposure cases from the unit text",
      "license": "Public domain (Natural Earth). Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap. No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
      "attribution": "Data: Natural Earth 110m Admin 0 Countries, public domain; basemap: Natural Earth (public domain)",
@@ -3264,8 +3265,8 @@
       "Australia"
      ],
      "chartData": [],
-     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
-     "altText": "Delta and island landfall cases: locator countries. Low deltas and islands face surge: Bangladesh, Myanmar, Mozambique, Philippines, Caribbean, Queensland. Highlighted: Bangladesh, Myanmar, Mozambique, Philippines, Cuba, Australia. Whole-country highlights locate the named subnational and regional cases only (Queensland within Australia, the Caribbean represented by Cuba) and do not encode exposure extent.",
+     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, geometry reproduced from that commit), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Schematic lines drawn for this course, not taken from a separate geometry dataset, mark the Kashmir Line of Control with a dash-dot line (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary with dashed claim lines; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed or dash-dot lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "altText": "Delta, island and low-coast landfall cases: locator countries. Low deltas, islands and low coasts face surge in the cases located here: Bangladesh, Myanmar, Mozambique, Philippines, Caribbean, Queensland. Highlighted: Bangladesh, Myanmar, Mozambique, Philippines, Cuba, Australia. Whole-country highlights locate the named subnational and regional cases only (Queensland within Australia, the Caribbean represented by Cuba) and do not encode exposure extent.",
      "accessibility": "The text alternative names the highlighted countries so that identification does not depend on colour."
     }
    ],
@@ -3475,7 +3476,7 @@
      "id": "aguado-burt",
      "citation": "Aguado & Burt, Understanding Weather and Climate, 7th ed., Pearson, 2014",
      "locator": "Chapter 12 (Tropical Storms and Hurricanes), Understanding Weather and Climate",
-     "vintage": "2014 edition; station magnitudes from WMO 1991-2020 normals where quoted"
+     "vintage": "2014 edition"
     },
     {
      "id": "knutson-tc",
@@ -3498,8 +3499,8 @@
     {
      "id": "natural-earth",
      "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
-     "locator": "Admin 0 Countries basemap.",
-     "vintage": "Public domain. Dataset version not recorded in the source record (see boundary note)."
+     "locator": "De facto country geometry; join by country name or alias. The course adds schematic lines, hatching and the Crimea fill override. Overlay vertices in longitude, latitude order in degrees: kashmir-loc (74.0, 32.9), (74.2, 33.6), (74.8, 34.1), (75.7, 34.4), (76.8, 35.0). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (36.9, 49.9), (37.6, 48.9), (38.4, 48.2), (39.6, 47.9). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line at this level of detail; that omission has no legal meaning. Point markers: for a place with a basemap polygon the marker sits at the centre of its largest ring (circular-mean longitude, mean latitude of that ring's vertices); for a place with no 110m polygon the course supplies an approximate point (longitude, latitude in degrees): Kiribati (172.97, 1.43); Tuvalu (179.2, -8.52); Maldives (73.51, 4.18); Marshall Islands (171.27, 7.12); Singapore (103.85, 1.29); Vanuatu (168.31, -17.74). Markers are locators only, not boundaries.",
+     "vintage": "Public domain. Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022 (see boundary note)."
     }
    ],
    "lecture": {
@@ -3614,16 +3615,16 @@
    "study": [
     {
      "heading": "Reading a climograph",
-     "body": "A climograph pairs monthly rainfall bars with a line for monthly mean temperature. Check the units on each axis. The crossing of a line and a bar has no physical significance when the scales differ. In a real record, check the station, elevation and averaging period before comparing places. A climate normal usually covers thirty years. A monthly mean can hide a heatwave or a long dry spell.\n\nRead the three model years below from January to December. Each receives 1,200 mm. The first distributes it evenly. The others put 90 percent in four months, as in the monsoon exercise. That gives 270 mm per wet month and 15 mm per remaining month. The temperature steps use classification thresholds to show how the tests work. Treat the twelve monthly means as equally weighted.",
+     "body": "A climograph pairs monthly rainfall bars with a line for monthly mean temperature. Check the units on each axis. The crossing of a line and a bar has no physical significance when the scales differ. In a real record, check the station, elevation and averaging period before comparing places. A climate normal usually covers thirty years. A monthly mean can hide a heatwave or a long dry spell.\n\nRead the three model years below from January to December. Each receives 1,200 mm. The first distributes it evenly. The others put 90 percent in four months, as in the monsoon exercise. That gives 270 mm per wet month and 15 mm per remaining month. The temperature steps use classification thresholds to show how the tests work. Treat the twelve monthly means as equally weighted. These model years teach the letter rules; they are not station normals, and classifying a real place still requires its station or grid-cell record, elevation and averaging period.",
      "sourceRefs": [
       "beck-koppen",
-      "synthesis",
+      "constructed-climate-classification-climographs",
       "aguado-burt"
      ]
     },
     {
      "heading": "The Köppen-Geiger letters",
-     "body": "The five main Köppen-Geiger groups relate climate to vegetation. This exercise uses a classroom decision rule based on Beck and colleagues (2023, Table 1). At thresholds use the conventions below. For a published grid cell check the authors' implementation.\n\nFirst test for dry climate B. Let P be annual rain in millimetres and T mean temperature in °C. Take the warmer of April–September and October–March as summer. If equally warm, use April–September for this exercise. Start with 20 times T. Add 280 mm if over 70 percent of P falls in summer, zero if over 70 percent falls in winter and 140 mm otherwise. If P falls below this threshold the class is B. Below half the threshold gives desert BW, otherwise steppe BS. Append h at T of at least 18 °C and k below it.\n\nFor remaining cases a warmest month at or below 10 °C gives polar E. Above 0 °C this is tundra ET, otherwise ice cap EF. A coldest month at or above 18 °C gives tropical A. If the driest month receives at least 60 mm, use Af. Otherwise use Am if it receives at least 100 minus P/25 mm and Aw if it receives less. This convention groups dry tropical seasons together.\n\nThe remaining groups are temperate C for a coldest month above 0 °C and continental D for 0 °C or colder. Some versions use minus 3 °C instead. A dry summer (s) needs a summer month below 40 mm and below one third of the wettest winter month. A dry winter (w) needs a winter month below one tenth of the wettest summer month. If both apply, choose the drier half by total rain, using s for equal totals in this exercise. Use f if neither applies.\n\nAppend a for a warmest month of at least 22 °C. Otherwise use b for at least four months above 10 °C. For fewer such months use c, except that D with a coldest month below minus 38 °C takes d.",
+     "body": "The five main Köppen-Geiger groups relate climate to vegetation. This exercise uses a classroom decision rule based on Beck and colleagues (2023, Table 1). At thresholds use the conventions below. For a published grid cell check the authors' implementation.\n\nFirst test for dry climate B. Let P be annual rain in millimetres and T mean temperature in °C. Take the warmer of April–September and October–March as summer. If equally warm, use April–September for this exercise. Start with 20 times T. Add 280 mm if summer precipitation exceeds 0.7P, zero if winter precipitation exceeds 0.7P and 140 mm otherwise. If P is zero, neither seasonal total exceeds 0.7P, so this classroom convention adds 140 mm and the dry threshold is 20T + 140 mm; a rainless record is then B only when 0 is below that threshold. If P falls below this threshold the class is B. Below half the threshold gives desert BW, otherwise steppe BS. Append h at T of at least 18 °C and k below it.\n\nFor remaining cases a warmest month at or below 10 °C gives polar E. Above 0 °C this is tundra ET, otherwise ice cap EF. A coldest month at or above 18 °C gives tropical A. If the driest month receives at least 60 mm, use Af. Otherwise use Am if it receives at least 100 minus P/25 mm and Aw if it receives less. This convention groups dry tropical seasons together.\n\nThe remaining groups are temperate C for a coldest month above 0 °C and continental D for 0 °C or colder. Some versions use minus 3 °C instead. A dry summer (s) needs a summer month below 40 mm and below one third of the wettest winter month. A dry winter (w) needs a winter month below one tenth of the wettest summer month. If both apply, choose the drier half by total rain, using s for equal totals in this exercise. Use f if neither applies.\n\nAppend a for a warmest month of at least 22 °C. Otherwise use b for at least four months above 10 °C. For fewer such months use c, except that D with a coldest month below minus 38 °C takes d.",
      "sourceRefs": [
       "kottek-koppen",
       "beck-koppen"
@@ -3631,7 +3632,7 @@
     },
     {
      "heading": "What the map explains well",
-     "body": "The classification earns its keep in comparison. It predicts broad vegetation, from rainforest in Af to tundra in ET; farming possibilities, from Mediterranean winter-rain wheat and vines to steppe grazing; water stress in B climates; and building and energy needs in D and E climates. It also reveals analogues: Perth, Cape Town, Santiago, Los Angeles, and the Mediterranean share Csa/Csb rhythms despite different continents, while tropical highlands create C-like climates inside A regions, as around Bogotá and Nairobi. Updated maps let researchers track boundary shifts as warming moves isotherms poleward and upslope, expanding some dry and tropical zones in models. It combines a few readily available variables with a legible world pattern, which helps explain why textbooks, atlases, and impact studies still use it.",
+     "body": "The classification earns its keep in comparison. It predicts broad vegetation, from rainforest in Af to tundra in ET; farming possibilities, from Mediterranean winter-rain wheat and vines to steppe grazing; water stress in B climates; and building and energy needs in D and E climates. It also groups analogues: places on different continents can share a winter-wet, summer-dry rhythm, so a shared class invites comparison of seasonal timing rather than identity of place. A place-specific class still needs the dataset, period and exact cell coordinates, or station values and normal period, behind it. Tropical highlands can likewise produce cool monthly means at tropical latitudes. Updated maps let researchers track boundary shifts as warming moves isotherms poleward and upslope, expanding some dry and tropical zones in models. It combines a few readily available variables with a legible world pattern, which helps explain why textbooks, atlases, and impact studies still use it.",
      "sourceRefs": [
       "aguado-burt",
       "kottek-koppen"
@@ -3639,7 +3640,7 @@
     },
     {
      "heading": "Critics: thresholds, transitions, and what is missing",
-     "body": "Critics make several sound points. Hard thresholds turn gradual transitions into lines: a station at 17.9 and 18.1 degrees coldest month falls in different groups though its lived climate barely differs, and boundary placement shifts with dataset and normal period, as Beck's 1-km map and Kottek's update show. The system uses monthly means, so it misses extremes, frost days, heatwaves, rainfall intensity, humidity, wind, and interannual variability: two steppe stations with identical letters can have very different drought risk. It is also static and vegetation-calibrated, so it describes pattern more than process, and under rapid change vegetation lags climate. Alternatives emphasise water balance, as Thornthwaite's system does, or air-mass frequency, or continuous climate spaces without classes. The mature use is explicit: Köppen-Geiger as a comparative shorthand, supplemented by climographs, extremes, and process explanation.",
+     "body": "Critics make several sound points. Hard thresholds turn gradual transitions into lines: two otherwise similar records that have already passed the non-B test, with coldest months of 17.9 and 18.1 °C and warmest months above 10 °C, fall on opposite sides of the A/C boundary though their lived climates barely differ, and boundary placement shifts with dataset and normal period, as Beck's 1-km map and Kottek's update show. The system uses monthly means, so it misses extremes, frost days, heatwaves, rainfall intensity, humidity, wind, and interannual variability: two steppe stations with identical letters can have very different drought risk. It is also static and vegetation-calibrated, so it describes pattern more than process, and under rapid change vegetation lags climate. Alternatives emphasise water balance, as Thornthwaite's system does, or air-mass frequency, or continuous climate spaces without classes. The mature use is explicit: Köppen-Geiger as a comparative shorthand, supplemented by climographs, extremes, and process explanation.",
      "sourceRefs": [
       "kottek-koppen",
       "beck-koppen",
@@ -3652,7 +3653,7 @@
      "body": "Check the dry threshold before assigning any temperature group. In each example April to September is the warmer half.\n\nEven rain. Six months at 22 °C and six at 18 °C give T of 20 °C. Half the rain falls in summer. The threshold is 20 × 20 + 140 = 540 mm. Annual rain of 1,200 mm rules out B. A coldest month of 18 °C gives A. Each month gets 100 mm, above 60 mm, giving Af.\n\nSummer rain. The same temperatures give T of 20 °C. June to September alone receives 90 percent of the rain. The threshold rises to 680 mm, still below 1,200 mm. October to March stays at 18 °C, so use A. January gets 15 mm, below 60 mm and below the Am threshold of 100 − 1,200/25 = 52 mm. That leaves Aw.\n\nWinter rain. Six months at 22 °C and six at 10 °C give T of 16 °C. December to March gets 90 percent of the rain. The dry threshold falls to 320 mm, below 1,200 mm. January at 10 °C and July at 22 °C establish C. July rain of 15 mm is below 40 mm and below one third of January's 270 mm. That gives s. July reaches 22 °C, giving a. The class is Csa.",
      "sourceRefs": [
       "beck-koppen",
-      "synthesis",
+      "constructed-climate-classification-climographs",
       "aguado-burt"
      ]
     },
@@ -3666,7 +3667,7 @@
     },
     {
      "heading": "Reading the evidence in space",
-     "body": "Modern Köppen-Geiger maps are built from gridded temperature and precipitation datasets, so their boundaries inherit the resolution, station density, and period of those grids. Beck and colleagues produced Version 2 1-kilometre maps for historical periods ending in 1991-2020 and for future projections, while Kottek and colleagues updated the classic map from gridded temperature and precipitation data centred earlier; comparing them shows both real warming shifts and dataset effects. Mountain boundaries are especially sensitive because temperature changes rapidly with elevation within a grid cell. A responsible map states dataset, period, and threshold version, especially whether the temperate-continental boundary uses 0 or minus 3 degrees for the coldest month, a variant that moves large areas of North America and Eurasia between C and D. Classification exercises in this unit therefore require the deciding monthly values, not just letters, so that another reader with a different dataset can see exactly where agreement would break.",
+     "body": "Modern Köppen-Geiger maps are built from gridded temperature and precipitation datasets, so their boundaries inherit the resolution, station density, and period of those grids. Beck and colleagues produced Version 2 1-kilometre maps for historical periods ending in 1991-2020 and for future projections, while Kottek and colleagues updated the classic map from gridded temperature and precipitation data centred earlier; comparing them mixes any warming shift with differences in period, input grids and threshold implementation, so a difference between the two maps alone cannot be read as the size of a warming effect; that needs a matched-method comparison over time. Mountain boundaries are especially sensitive because temperature changes rapidly with elevation within a grid cell. A responsible map states dataset, period, and threshold version, especially whether the temperate-continental boundary uses 0 or minus 3 degrees for the coldest month, a variant that moves large areas of North America and Eurasia between C and D. Classification exercises in this unit therefore require the deciding monthly values, not just letters, so that another reader with a different dataset can see exactly where agreement would break.",
      "sourceRefs": [
       "kottek-koppen",
       "beck-koppen"
@@ -3756,7 +3757,7 @@
      ],
      "chartData": [],
      "chartNote": "All highlighted countries share one uniform locator fill, which carries no climate class. The reference dataset (Beck et al. 2023, CC BY 4.0) is a 1-km classified grid; classes belong to grid cells and are not averaged by country.",
-     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, geometry reproduced from that commit), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Schematic lines drawn for this course, not taken from a separate geometry dataset, mark the Kashmir Line of Control with a dash-dot line (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary with dashed claim lines; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed or dash-dot lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "altText": "Köppen-Geiger class regions: locator examples by main group. Highlighted countries locate example regions only, and most span several classes: Brazil and Indonesia locate tropical (A) examples, Algeria and Australia dry (B) examples, South Africa and Chile temperate (C) examples including Mediterranean-climate coasts, and Canada and Russia continental (D) and polar (E) examples. No classified grid is drawn; highlighted countries use one uniform locator highlight (not classification-dependent country fills), and a highlight does not assign the whole country to one class. Highlighted: Brazil, Indonesia, Algeria, Australia, Canada, Russia, South Africa, Chile.",
      "sourceRefs": [
       "beck-koppen",
@@ -3775,259 +3776,259 @@
      "projection": "Not applicable (chart; no map projection)",
      "normalization": "Each panel covers January to December of a model year. Monthly rainfall bars in mm and a mean temperature line in °C use separate labelled axes. The annual temperature is the arithmetic mean of twelve monthly means.",
      "classBreaks": "Directly labelled exercise values with no class breaks.",
-     "sourceRef": "synthesis",
+     "sourceRef": "constructed-climate-classification-climographs",
      "highlightRegions": [],
      "chartData": [
       {
        "label": "Even Jan",
        "value": 100,
        "unit": "mm rainfall, mean temperature 18 °C",
-       "sourceRef": "synthesis",
+       "sourceRef": "constructed-climate-classification-climographs",
        "temperatureC": 18
       },
       {
        "label": "Even Feb",
        "value": 100,
        "unit": "mm rainfall, mean temperature 18 °C",
-       "sourceRef": "synthesis",
+       "sourceRef": "constructed-climate-classification-climographs",
        "temperatureC": 18
       },
       {
        "label": "Even Mar",
        "value": 100,
        "unit": "mm rainfall, mean temperature 18 °C",
-       "sourceRef": "synthesis",
+       "sourceRef": "constructed-climate-classification-climographs",
        "temperatureC": 18
       },
       {
        "label": "Even Apr",
        "value": 100,
        "unit": "mm rainfall, mean temperature 22 °C",
-       "sourceRef": "synthesis",
+       "sourceRef": "constructed-climate-classification-climographs",
        "temperatureC": 22
       },
       {
        "label": "Even May",
        "value": 100,
        "unit": "mm rainfall, mean temperature 22 °C",
-       "sourceRef": "synthesis",
+       "sourceRef": "constructed-climate-classification-climographs",
        "temperatureC": 22
       },
       {
        "label": "Even Jun",
        "value": 100,
        "unit": "mm rainfall, mean temperature 22 °C",
-       "sourceRef": "synthesis",
+       "sourceRef": "constructed-climate-classification-climographs",
        "temperatureC": 22
       },
       {
        "label": "Even Jul",
        "value": 100,
        "unit": "mm rainfall, mean temperature 22 °C",
-       "sourceRef": "synthesis",
+       "sourceRef": "constructed-climate-classification-climographs",
        "temperatureC": 22
       },
       {
        "label": "Even Aug",
        "value": 100,
        "unit": "mm rainfall, mean temperature 22 °C",
-       "sourceRef": "synthesis",
+       "sourceRef": "constructed-climate-classification-climographs",
        "temperatureC": 22
       },
       {
        "label": "Even Sep",
        "value": 100,
        "unit": "mm rainfall, mean temperature 22 °C",
-       "sourceRef": "synthesis",
+       "sourceRef": "constructed-climate-classification-climographs",
        "temperatureC": 22
       },
       {
        "label": "Even Oct",
        "value": 100,
        "unit": "mm rainfall, mean temperature 18 °C",
-       "sourceRef": "synthesis",
+       "sourceRef": "constructed-climate-classification-climographs",
        "temperatureC": 18
       },
       {
        "label": "Even Nov",
        "value": 100,
        "unit": "mm rainfall, mean temperature 18 °C",
-       "sourceRef": "synthesis",
+       "sourceRef": "constructed-climate-classification-climographs",
        "temperatureC": 18
       },
       {
        "label": "Even Dec",
        "value": 100,
        "unit": "mm rainfall, mean temperature 18 °C",
-       "sourceRef": "synthesis",
+       "sourceRef": "constructed-climate-classification-climographs",
        "temperatureC": 18
       },
       {
        "label": "Summer rain Jan",
        "value": 15,
        "unit": "mm rainfall, mean temperature 18 °C",
-       "sourceRef": "synthesis",
+       "sourceRef": "constructed-climate-classification-climographs",
        "temperatureC": 18
       },
       {
        "label": "Summer rain Feb",
        "value": 15,
        "unit": "mm rainfall, mean temperature 18 °C",
-       "sourceRef": "synthesis",
+       "sourceRef": "constructed-climate-classification-climographs",
        "temperatureC": 18
       },
       {
        "label": "Summer rain Mar",
        "value": 15,
        "unit": "mm rainfall, mean temperature 18 °C",
-       "sourceRef": "synthesis",
+       "sourceRef": "constructed-climate-classification-climographs",
        "temperatureC": 18
       },
       {
        "label": "Summer rain Apr",
        "value": 15,
        "unit": "mm rainfall, mean temperature 22 °C",
-       "sourceRef": "synthesis",
+       "sourceRef": "constructed-climate-classification-climographs",
        "temperatureC": 22
       },
       {
        "label": "Summer rain May",
        "value": 15,
        "unit": "mm rainfall, mean temperature 22 °C",
-       "sourceRef": "synthesis",
+       "sourceRef": "constructed-climate-classification-climographs",
        "temperatureC": 22
       },
       {
        "label": "Summer rain Jun",
        "value": 270,
        "unit": "mm rainfall, mean temperature 22 °C",
-       "sourceRef": "synthesis",
+       "sourceRef": "constructed-climate-classification-climographs",
        "temperatureC": 22
       },
       {
        "label": "Summer rain Jul",
        "value": 270,
        "unit": "mm rainfall, mean temperature 22 °C",
-       "sourceRef": "synthesis",
+       "sourceRef": "constructed-climate-classification-climographs",
        "temperatureC": 22
       },
       {
        "label": "Summer rain Aug",
        "value": 270,
        "unit": "mm rainfall, mean temperature 22 °C",
-       "sourceRef": "synthesis",
+       "sourceRef": "constructed-climate-classification-climographs",
        "temperatureC": 22
       },
       {
        "label": "Summer rain Sep",
        "value": 270,
        "unit": "mm rainfall, mean temperature 22 °C",
-       "sourceRef": "synthesis",
+       "sourceRef": "constructed-climate-classification-climographs",
        "temperatureC": 22
       },
       {
        "label": "Summer rain Oct",
        "value": 15,
        "unit": "mm rainfall, mean temperature 18 °C",
-       "sourceRef": "synthesis",
+       "sourceRef": "constructed-climate-classification-climographs",
        "temperatureC": 18
       },
       {
        "label": "Summer rain Nov",
        "value": 15,
        "unit": "mm rainfall, mean temperature 18 °C",
-       "sourceRef": "synthesis",
+       "sourceRef": "constructed-climate-classification-climographs",
        "temperatureC": 18
       },
       {
        "label": "Summer rain Dec",
        "value": 15,
        "unit": "mm rainfall, mean temperature 18 °C",
-       "sourceRef": "synthesis",
+       "sourceRef": "constructed-climate-classification-climographs",
        "temperatureC": 18
       },
       {
        "label": "Winter rain Jan",
        "value": 270,
        "unit": "mm rainfall, mean temperature 10 °C",
-       "sourceRef": "synthesis",
+       "sourceRef": "constructed-climate-classification-climographs",
        "temperatureC": 10
       },
       {
        "label": "Winter rain Feb",
        "value": 270,
        "unit": "mm rainfall, mean temperature 10 °C",
-       "sourceRef": "synthesis",
+       "sourceRef": "constructed-climate-classification-climographs",
        "temperatureC": 10
       },
       {
        "label": "Winter rain Mar",
        "value": 270,
        "unit": "mm rainfall, mean temperature 10 °C",
-       "sourceRef": "synthesis",
+       "sourceRef": "constructed-climate-classification-climographs",
        "temperatureC": 10
       },
       {
        "label": "Winter rain Apr",
        "value": 15,
        "unit": "mm rainfall, mean temperature 22 °C",
-       "sourceRef": "synthesis",
+       "sourceRef": "constructed-climate-classification-climographs",
        "temperatureC": 22
       },
       {
        "label": "Winter rain May",
        "value": 15,
        "unit": "mm rainfall, mean temperature 22 °C",
-       "sourceRef": "synthesis",
+       "sourceRef": "constructed-climate-classification-climographs",
        "temperatureC": 22
       },
       {
        "label": "Winter rain Jun",
        "value": 15,
        "unit": "mm rainfall, mean temperature 22 °C",
-       "sourceRef": "synthesis",
+       "sourceRef": "constructed-climate-classification-climographs",
        "temperatureC": 22
       },
       {
        "label": "Winter rain Jul",
        "value": 15,
        "unit": "mm rainfall, mean temperature 22 °C",
-       "sourceRef": "synthesis",
+       "sourceRef": "constructed-climate-classification-climographs",
        "temperatureC": 22
       },
       {
        "label": "Winter rain Aug",
        "value": 15,
        "unit": "mm rainfall, mean temperature 22 °C",
-       "sourceRef": "synthesis",
+       "sourceRef": "constructed-climate-classification-climographs",
        "temperatureC": 22
       },
       {
        "label": "Winter rain Sep",
        "value": 15,
        "unit": "mm rainfall, mean temperature 22 °C",
-       "sourceRef": "synthesis",
+       "sourceRef": "constructed-climate-classification-climographs",
        "temperatureC": 22
       },
       {
        "label": "Winter rain Oct",
        "value": 15,
        "unit": "mm rainfall, mean temperature 10 °C",
-       "sourceRef": "synthesis",
+       "sourceRef": "constructed-climate-classification-climographs",
        "temperatureC": 10
       },
       {
        "label": "Winter rain Nov",
        "value": 15,
        "unit": "mm rainfall, mean temperature 10 °C",
-       "sourceRef": "synthesis",
+       "sourceRef": "constructed-climate-classification-climographs",
        "temperatureC": 10
       },
       {
        "label": "Winter rain Dec",
        "value": 270,
        "unit": "mm rainfall, mean temperature 10 °C",
-       "sourceRef": "synthesis",
+       "sourceRef": "constructed-climate-classification-climographs",
        "temperatureC": 10
       }
      ],
@@ -4073,8 +4074,8 @@
      ]
     },
     {
-     "front": "Name Csa/Csb analogues on four continents.",
-     "back": "Perth, Cape Town, Santiago, Los Angeles, and the Mediterranean.",
+     "front": "What must accompany a place-specific Köppen class read from a published map?",
+     "back": "The dataset, period and exact cell coordinates, or the station values and normal period — not the class letters alone.",
      "sourceRefs": [
       "kottek-koppen",
       "aguado-burt"
@@ -4115,7 +4116,7 @@
      "explanation": "The station passes the dry test, a coldest month of at least 18 C gives A, and a driest month of at least 60 mm gives Af before Am or Aw is considered.",
      "claimRef": "climate-classification-climographs:classification-in-practice-worked-comparisons",
      "sourceRefs": [
-      "synthesis",
+      "constructed-climate-classification-climographs",
       "beck-koppen"
      ]
     },
@@ -4131,9 +4132,10 @@
      "explanation": "The summer minimum is below 40 mm and below one third of the winter maximum.",
      "claimRef": "climate-classification-climographs:classification-in-practice-worked-comparisons",
      "sourceRefs": [
-      "synthesis",
+      "constructed-climate-classification-climographs",
       "beck-koppen"
-     ]
+     ],
+     "mapRef": "climograph-data"
     },
     {
      "question": "Group B is defined by what?",
@@ -4151,15 +4153,15 @@
      ]
     },
     {
-     "question": "At a temperate station the warmest month is February and the coldest is August. Which half-year is most likely warmer?",
+     "question": "A station has a regular annual cycle: monthly means rise smoothly to a February peak and fall smoothly to an August trough, and each October-March month is warmer than the April-September month six months from it. Which half-year is warmer?",
      "options": [
       "April to September",
       "October to March",
-      "June to November",
-      "March to August"
+      "The two half-years are equal in mean temperature",
+      "It cannot be told from the monthly means given"
      ],
      "answerIndex": 1,
-     "explanation": "February and August suggest a Southern Hemisphere cycle. October to March spans the summer there.",
+     "explanation": "The stated month-by-month comparison makes the October-March mean larger. The classification procedure compares exactly these two half-years.",
      "claimRef": "climate-classification-climographs:reading-a-climograph",
      "sourceRefs": [
       "aguado-burt",
@@ -4209,7 +4211,7 @@
      "explanation": "The non-dry year meets A. Its 15 mm minimum fails Af and also falls below the Am cutoff of 52 mm, leaving Aw.",
      "claimRef": "climate-classification-climographs:classification-in-practice-worked-comparisons",
      "sourceRefs": [
-      "synthesis",
+      "constructed-climate-classification-climographs",
       "beck-koppen"
      ]
     }
@@ -4223,7 +4225,7 @@
      "checkerSpec": null,
      "sourceRefs": [
       "beck-koppen",
-      "synthesis"
+      "constructed-climate-classification-climographs"
      ]
     },
     {
@@ -4260,13 +4262,13 @@
      "id": "aguado-burt",
      "citation": "Aguado & Burt, Understanding Weather and Climate, 7th ed., Pearson, 2014",
      "locator": "Chapter 15 (Earth's Climates), Understanding Weather and Climate",
-     "vintage": "2014 edition; station magnitudes from WMO 1991-2020 normals where quoted"
+     "vintage": "2014 edition"
     },
     {
      "id": "natural-earth",
      "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
-     "locator": "Admin 0 Countries basemap.",
-     "vintage": "Public domain. Dataset version not recorded in the source record (see boundary note)."
+     "locator": "De facto country geometry; join by country name or alias. The course adds schematic lines, hatching and the Crimea fill override. Overlay vertices in longitude, latitude order in degrees: kashmir-loc (74.0, 32.9), (74.2, 33.6), (74.8, 34.1), (75.7, 34.4), (76.8, 35.0). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (36.9, 49.9), (37.6, 48.9), (38.4, 48.2), (39.6, 47.9). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line at this level of detail; that omission has no legal meaning. Point markers: for a place with a basemap polygon the marker sits at the centre of its largest ring (circular-mean longitude, mean latitude of that ring's vertices); for a place with no 110m polygon the course supplies an approximate point (longitude, latitude in degrees): Kiribati (172.97, 1.43); Tuvalu (179.2, -8.52); Maldives (73.51, 4.18); Marshall Islands (171.27, 7.12); Singapore (103.85, 1.29); Vanuatu (168.31, -17.74). Markers are locators only, not boundaries.",
+     "vintage": "Public domain. Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022 (see boundary note)."
     },
     {
      "id": "thornthwaite-1948",
@@ -4275,7 +4277,7 @@
      "vintage": "1948"
     },
     {
-     "id": "synthesis",
+     "id": "constructed-climate-classification-climographs",
      "citation": "Original illustrative examples constructed for this unit (teaching data, not measured values).",
      "locator": "Classroom calculation from the monsoon exercise and temperature thresholds in the worked comparisons. Use equal monthly rainfall or distribute 90 percent equally over four months and the balance over eight. No observed series.",
      "vintage": "Constructed for this unit; no external dataset vintage"
@@ -4521,7 +4523,7 @@
       "Australia"
      ],
      "chartData": [],
-     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, geometry reproduced from that commit), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Schematic lines drawn for this course, not taken from a separate geometry dataset, mark the Kashmir Line of Control with a dash-dot line (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary with dashed claim lines; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed or dash-dot lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "altText": "Five Mediterranean-climate regions. Highlighted countries contain the five Mediterranean-climate regions: the Mediterranean Basin, California, central Chile, the Western Cape, and southwestern Australia. Highlighted: Spain, Italy, United States of America, Chile, South Africa, Australia.",
      "sourceRefs": [
       "beck-koppen",
@@ -4540,26 +4542,26 @@
      "projection": "Not applicable (chart/diagram; no map projection)",
      "normalization": "Mean rainfall depth per month in a model year, rounded to one decimal place where needed.",
      "classBreaks": "Directly labelled exercise values with no class breaks.",
-     "sourceRef": "synthesis",
+     "sourceRef": "constructed-regional-climates-compared",
      "highlightRegions": [],
      "chartData": [
       {
        "label": "Steppe example, uniform",
        "value": 33.3,
        "unit": "mm per month",
-       "sourceRef": "synthesis"
+       "sourceRef": "constructed-regional-climates-compared"
       },
       {
        "label": "Seasonal example, wet months",
        "value": 270,
        "unit": "mm per month",
-       "sourceRef": "synthesis"
+       "sourceRef": "constructed-regional-climates-compared"
       },
       {
        "label": "Seasonal example, dry months",
        "value": 15,
        "unit": "mm per month",
-       "sourceRef": "synthesis"
+       "sourceRef": "constructed-regional-climates-compared"
       }
      ],
      "boundaryPolicy": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
@@ -4637,7 +4639,7 @@
      "question": "Which set lists Mediterranean-climate regions?",
      "options": [
       "Sahara, Arabia, Gobi, Atacama",
-      "Kazakhstan, Mongolia, Karoo, Great Plains",
+      "Kazakhstan, Mongolia, Karoo, Great Plains, Patagonia",
       "California, central Chile, Western Cape, Perth",
       "Amazon, Congo Basin, Borneo, Sumatra"
      ],
@@ -4759,7 +4761,7 @@
      "modelAnswer": "The ratio is 3 to 1. During eight months the seasonal site receives 15 mm a month against about 33.3 mm at the uniform site. Crop timing and storage matter.",
      "checkerSpec": "Deterministic numeric check against model answer with stated tolerance; Python-first.",
      "sourceRefs": [
-      "synthesis",
+      "constructed-regional-climates-compared",
       "aguado-burt"
      ]
     }
@@ -4787,7 +4789,7 @@
      "id": "aguado-burt",
      "citation": "Aguado & Burt, Understanding Weather and Climate, 7th ed., Pearson, 2014",
      "locator": "Chapter 15 (Earth's Climates), Understanding Weather and Climate",
-     "vintage": "2014 edition; station magnitudes from WMO 1991-2020 normals where quoted"
+     "vintage": "2014 edition"
     },
     {
      "id": "ipcc-ar6-wgi",
@@ -4798,11 +4800,11 @@
     {
      "id": "natural-earth",
      "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
-     "locator": "Admin 0 Countries basemap.",
-     "vintage": "Public domain. Dataset version not recorded in the source record (see boundary note)."
+     "locator": "De facto country geometry; join by country name or alias. The course adds schematic lines, hatching and the Crimea fill override. Overlay vertices in longitude, latitude order in degrees: kashmir-loc (74.0, 32.9), (74.2, 33.6), (74.8, 34.1), (75.7, 34.4), (76.8, 35.0). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (36.9, 49.9), (37.6, 48.9), (38.4, 48.2), (39.6, 47.9). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line at this level of detail; that omission has no legal meaning. Point markers: for a place with a basemap polygon the marker sits at the centre of its largest ring (circular-mean longitude, mean latitude of that ring's vertices); for a place with no 110m polygon the course supplies an approximate point (longitude, latitude in degrees): Kiribati (172.97, 1.43); Tuvalu (179.2, -8.52); Maldives (73.51, 4.18); Marshall Islands (171.27, 7.12); Singapore (103.85, 1.29); Vanuatu (168.31, -17.74). Markers are locators only, not boundaries.",
+     "vintage": "Public domain. Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022 (see boundary note)."
     },
     {
-     "id": "synthesis",
+     "id": "constructed-regional-climates-compared",
      "citation": "Original illustrative examples constructed for this unit (teaching data, not measured values).",
      "locator": "Use the 400 mm steppe example and the monsoon exercise of 1,200 mm with 90 percent in four wet months. For the steppe example assume equal monthly rainfall.",
      "vintage": "Constructed for this unit; no external dataset vintage"

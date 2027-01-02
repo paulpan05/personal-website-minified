@@ -11,12 +11,12 @@
    "id": "what-a-region-is-formal-functional-vernacular",
    "order": 1,
    "accelerated": true,
-   "title": "What a Region Is: Formal, Functional, and Vernacular Regions on Real Maps",
-   "entry": "A farmer, a bus operator and a statistician draw quite different maps of East Africa. Each has a reason to include Kenya. Which map would you use to plan a service? A formal region groups places by a shared trait. A functional region forms around a connection. Vernacular regions depend on names people use. Kenya was an East African Community partner when Somalia joined on 4 March 2024. Western Kenya offers another way to draw a region. A regional label helps organise evidence but has no single will. What is wrong with treating “the Sahel chose to migrate” as an account of household decisions? Reification turns a category into an actor. Where would a rainfall boundary cut across the selected countries?",
+   "title": "What a Region Is: Formal, Functional, and Vernacular Regions",
+   "entry": "A farmer, a bus operator and a statistician draw quite different maps of East Africa. Each has a reason to include Kenya. Which map would you use to plan a service? Throughout, the key question is what each boundary is meant to do, and what it leaves outside. The unit then works through formal region in East Africa, functional region in Nairobi, vernacular region in the Sahel, institutional membership in Kenya, surface drainage basin in western Kenya and coverage bias in eastern Africa. A final section tests common errors in reading the two locators.",
    "study": [
     {
      "heading": "Formal region — East Africa",
-     "body": "A formal region groups places by a shared trait. A rainfall belt can cross the national outlines used for statistical reporting in the UN M49 scheme. A formal region is defined by a property shared across places, with a threshold if needed.\n\nTry changing the threshold in East Africa while holding the survey and the year fixed. A place near the cutoff might switch sides even if conditions on the ground stay the same. List the places that keep their classification and then examine those that move. The stable core gives a useful starting point for fieldwork. At the edge, compare the original readings before explaining a sharp colour change as a sudden change in the landscape.",
+     "body": "A formal region groups places by a shared trait. A rainfall belt can cross the national outlines used for statistical reporting in the UN M49 scheme. A formal region is defined by a property shared across places, with a threshold if needed.\n\nTry changing the threshold in East Africa while holding the survey and the year fixed. A place near the cutoff might switch sides even if conditions on the ground stay the same. List the places that keep their classification and then examine those that move. The stable core gives a useful starting point for fieldwork. At the edge, compare the original readings before explaining a sharp colour change as a sudden change in the landscape. A discriminating test: move the threshold slightly and list which places switch sides; a stable core with a marginal edge is more honest than a single sharp line.",
      "takeaway": "A formal region is defined by a property shared across places, with a threshold if needed.",
      "sourceRefs": [
       "un-m49",
@@ -26,7 +26,7 @@
     },
     {
      "heading": "Functional region — Nairobi",
-     "body": "A functional region forms around a connection. A bus operator looking for Nairobi’s labour market needs evidence of actual travel across the city edge. Connections to a centre define the region. Paired endpoints reveal which places actually exchange travellers.\n\nTake a morning service in Nairobi. A passenger can board at one stop, change vehicles at another and finish a journey at a third. Counting boardings measures demand on vehicles but risks counting one traveller twice. To trace the reach of a centre, pair the starting place with the final destination. Record the purpose of the trip too. The catchment for a hospital can extend beyond the area that sends daily commuters.",
+     "body": "A functional region forms around a connection. A bus operator looking for Nairobi’s labour market needs evidence of actual travel across the city edge. Connections to a centre define the region. Paired endpoints reveal which places actually exchange travellers.\n\nTake a morning service in Nairobi. A passenger can board at one stop, change vehicles at another and finish a journey at a third. Counting boardings measures demand on vehicles but risks counting one traveller twice. To trace the reach of a centre, pair the starting place with the final destination. Record the purpose of the trip too. The catchment for a hospital can extend beyond the area that sends daily commuters. A discriminating test: if most recorded journeys end inside the proposed boundary and few cross it, the boundary fits the flows; if endpoints scatter well beyond it, redraw the region or change the centre.",
      "takeaway": "Connections to a centre define the region. Paired endpoints reveal which places actually exchange travellers.",
      "sourceRefs": [
       "geog-regions",
@@ -44,7 +44,7 @@
     },
     {
      "heading": "Institutional membership — Kenya",
-     "body": "Kenya was an East African Community partner when Somalia joined on 4 March 2024. Inclusion here depends on formal participation. Changing a rainfall cutoff could redraw a dry belt without changing the organisation. Participation under a defined status at a particular date is established by the organisation’s roster.\n\nTake an organisation relevant to Kenya and choose the day on which you want to describe it. Check the status of each participant on that day. An observer, an applicant and a full member might all attend the same meeting. A photograph of the delegates would therefore be poor evidence for the roster. Repeat the exercise for a different date before interpreting an apparent change in the size of the region.",
+     "body": "Kenya was an East African Community partner when Somalia joined on 4 March 2024. Inclusion here depends on formal participation. Changing a rainfall cutoff could redraw a dry belt without changing the organisation. Participation under a defined status at a particular date is established by the organisation’s roster.\n\nTake an organisation relevant to Kenya and choose the day on which you want to describe it. Check the status of each participant on that day. An observer, an applicant and a full member might all attend the same meeting. A photograph of the delegates would therefore be poor evidence for the roster. Repeat the exercise for a different date before interpreting an apparent change in the size of the region. A discriminating test: fix the date first, then read the roster; observers, applicants and full members can attend the same meeting with different statuses.",
      "takeaway": "Participation under a defined status at a particular date is established by the organisation’s roster.",
      "sourceRefs": [
       "eac-partner-states",
@@ -53,7 +53,7 @@
     },
     {
      "heading": "Surface drainage basin — western Kenya",
-     "body": "Western Kenya offers another way to draw a region. Trace surface water draining through Lake Victoria into the Nile system. Membership of a river organisation is a separate question. Land draining over the surface to a chosen outlet belongs to its catchment.\n\nChoose an outlet in western Kenya. Work uphill along the ridges that divide water flowing to that point from water flowing elsewhere. A settlement on the other side might still receive water by pipe. A well beside the outlet might draw water that entered the ground across the divide. Specify that the line represents surface drainage under the assumed terrain and channel network. A change of outlet changes which tributaries belong to the study.",
+     "body": "Western Kenya offers another way to draw a region. Trace surface water draining through Lake Victoria into the Nile system. Membership of a river organisation is a separate question. Land draining over the surface to a chosen outlet belongs to its catchment.\n\nChoose an outlet in western Kenya. Work uphill along the ridges that divide water flowing to that point from water flowing elsewhere. A settlement on the other side might still receive water by pipe. A well beside the outlet might draw water that entered the ground across the divide. Specify that the line represents surface drainage under the assumed terrain and channel network. A change of outlet changes which tributaries belong to the study. A discriminating test: rain falling just inside the divide reaches the outlet by surface flow, while rain just outside it does not, however close the two points are on the map.",
      "takeaway": "Land draining over the surface to a chosen outlet belongs to its catchment.",
      "sourceRefs": [
       "nile-basin-initiative",
@@ -63,16 +63,15 @@
     },
     {
      "heading": "Coverage bias — eastern Africa",
-     "body": "A regional label helps organise evidence but has no single will. Saying that East Africa decided to move treats a category as an actor. Ask who decided and who was heard. A sample frame that excludes part of the target population can distort an estimate even with many responses.\n\nImagine interviewing people in eastern Africa at a bus station on a weekday morning. Anyone who walks to work or stays home has little chance of being selected. More interviews at the same stop could give a precise picture of those passengers and still miss much of the population. Compare the sampling frame with the group the conclusions refer to. Plan a second round that reaches people overlooked by the original design.",
+     "body": "Ask who was reached by the survey and who was not. A sample frame that excludes part of the target population can distort an estimate even with many responses.\n\nImagine interviewing people in eastern Africa at a bus station on a weekday morning. Anyone who walks to work or stays home has little chance of being selected. More interviews at the same stop could give a precise picture of those passengers and still miss much of the population. Compare the sampling frame with the group the conclusions refer to. Plan a second round that reaches people overlooked by the original design. A discriminating test: compare the sampling frame with the population the conclusion names; precision inside the frame does not repair exclusion outside it.",
      "takeaway": "A sample frame that excludes part of the target population can distort an estimate even with many responses.",
      "sourceRefs": [
-      "paasi-2010",
       "method-sample"
      ]
     },
     {
      "heading": "Common errors — Drawing a region around Kenya",
-     "body": "What is wrong with treating “the Sahel chose to migrate” as an account of household decisions? Reification turns a category into an actor. A family choosing whether to leave and a government deciding who can cross a border exercise different powers. A single regional label can conceal their disagreement.\n\nUse the two locators to choose the extent of a field study. The first selection includes Mali, Niger, Chad, Kenya, Tanzania, Algeria, Tunisia. The second includes Kenya, Uganda, United Republic of Tanzania, Rwanda, Burundi, South Sudan, Somalia, Democratic Republic of the Congo. A place in both selections, such as Kenya, provides a starting point for tracing how a change of study area affects the question. Read the highlight as a choice of places. The colours give no scale of intensity. For the first selection, consider the following question. Where would a rainfall boundary cut across the selected countries? For the second, change the focus of the inquiry. Why date a roster before using it to define a region? A locator cannot supply those local observations. On a separate sketch, mark a possible observation site and describe what you would record there. Choose another site where you expect a different result and identify one condition you would keep the same. A useful comparison needs the same observation period and a consistent procedure at both sites. If access favours one site, describe how that could affect the answer. Check the boundary note before reading a line at local scale. Enlarging a simplified polygon cannot recover a route, a settlement edge or a precise survey line.",
+     "body": "What is wrong with treating “the Sahel chose to migrate” as an account of household decisions? Reification turns a category into an actor. A family choosing whether to leave and a government deciding who can cross a border exercise different powers. A single regional label can conceal their disagreement.\n\nReading the locators. Use the two locators to choose the extent of a field study. The first selection includes Mali, Niger, Chad, Kenya, Tanzania, Algeria, Tunisia. The second includes Kenya, Uganda, Tanzania, Rwanda, Burundi, South Sudan, Somalia, Democratic Republic of the Congo. A place in both selections, such as Kenya, provides a starting point for tracing how a change of study area affects the question. Read the highlight as a choice of places. The colours give no scale of intensity. For the first selection, consider the following question. Where would a rainfall boundary cut across the selected countries? Mali, Niger and Chad anchor the Sahel example, Kenya and Tanzania the East African example, and Algeria and Tunisia are included to test where a vernacular or rainfall region stops to the north. For the second, change the focus of the inquiry. Why date a roster before using it to define a region? A locator cannot supply those local observations. On a separate sketch, mark a possible observation site and describe what you would record there. Choose another site where you expect a different result and identify one condition you would keep the same. A useful comparison needs the same observation period and a consistent procedure at both sites. If access favours one site, describe how that could affect the answer. Check the boundary note before reading a line at local scale. Enlarging a simplified polygon cannot recover a route, a settlement edge or a precise survey line.",
      "takeaway": "Reification turns a category into an actor.",
      "sourceRefs": [
       "paasi-2010",
@@ -84,7 +83,7 @@
    "concepts": [
     {
      "term": "Formal region",
-     "definition": "A formal region is defined by a property shared across places, with a threshold if needed. A formal region groups places by a shared trait. A rainfall belt can cross the national outlines used for statistical reporting in the UN M49 scheme.",
+     "definition": "A formal region is defined by a property shared across places, with a threshold if needed. Applied to East African rainfall, the same threshold rule must be used for every place, and places near the cutoff should be reported as marginal rather than silently assigned.",
      "sourceRefs": [
       "un-m49",
       "geog-regions",
@@ -93,7 +92,7 @@
     },
     {
      "term": "Functional region",
-     "definition": "Connections to a centre define the region. Paired endpoints reveal which places actually exchange travellers. A functional region forms around a connection. A bus operator looking for Nairobi’s labour market needs evidence of actual travel across the city edge.",
+     "definition": "Connections to a centre define the region. Paired endpoints reveal which places actually exchange travellers. For Nairobi, the boundary follows observed journeys, so it can change when services or fares change even though administrative lines stay put.",
      "sourceRefs": [
       "geog-regions",
       "nijman-2020"
@@ -101,7 +100,7 @@
     },
     {
      "term": "Vernacular region",
-     "definition": "A name in everyday use can refer to different areas for different speakers. Ask people which places they include. Vernacular regions depend on names people use. A resident and a distant reader might draw quite different edges for the Sahel.",
+     "definition": "A name in everyday use can refer to different areas for different speakers. Ask people which places they include. For the Sahel, disagreement between sketches is itself evidence about the name's meaning, not simply measurement error.",
      "sourceRefs": [
       "geog-regions",
       "nijman-2020"
@@ -109,7 +108,7 @@
     },
     {
      "term": "Institutional membership",
-     "definition": "Participation under a defined status at a particular date is established by the organisation’s roster. Kenya was an East African Community partner when Somalia joined on 4 March 2024. Inclusion here depends on formal participation. Changing a rainfall cutoff could redraw a dry belt without changing the organisation.",
+     "definition": "Participation under a defined status at a particular date is established by the organisation's roster. Kenya's East African Community membership is therefore a dated roster fact, separate from rainfall, trade or language patterns.",
      "sourceRefs": [
       "eac-partner-states",
       "nijman-2020"
@@ -117,7 +116,7 @@
     },
     {
      "term": "Surface drainage basin",
-     "definition": "Land draining over the surface to a chosen outlet belongs to its catchment. Western Kenya offers another way to draw a region. Trace surface water draining through Lake Victoria into the Nile system. Membership of a river organisation is a separate question.",
+     "definition": "Land draining over the surface to a chosen outlet belongs to its catchment. In western Kenya the relevant boundary is the surface divide towards Lake Victoria and the Nile system, not a membership list or a piped supply area.",
      "sourceRefs": [
       "nile-basin-initiative",
       "basin",
@@ -126,15 +125,14 @@
     },
     {
      "term": "Coverage bias",
-     "definition": "A sample frame that excludes part of the target population can distort an estimate even with many responses. A regional label helps organise evidence but has no single will. Saying that East Africa decided to move treats a category as an actor. Ask who decided and who was heard.",
+     "definition": "A sample frame that excludes part of the target population can distort an estimate even with many responses. In eastern Africa, a town-based poll that misses rural households measures the covered population, not the region it names.",
      "sourceRefs": [
-      "paasi-2010",
       "method-sample"
      ]
     },
     {
      "term": "Locator selection",
-     "definition": "A set of places identified for orientation. Use the two locators to choose the extent of a field study. The first selection includes Mali, Niger, Chad, Kenya, Tanzania, Algeria, Tunisia. The second includes Kenya, Uganda, United Republic of Tanzania, Rwanda, Burundi, South Sudan, Somalia, Democratic Republic of the Congo. A place in both selections, such as Kenya, provides a starting point for tracing how a change of study area affects the question.",
+     "definition": "A set of places identified for orientation. Use the two locators to choose the extent of a field study. The first selection includes Mali, Niger, Chad, Kenya, Tanzania, Algeria, Tunisia. The second includes Kenya, Uganda, Tanzania, Rwanda, Burundi, South Sudan, Somalia, Democratic Republic of the Congo. A place in both selections, such as Kenya, provides a starting point for tracing how a change of study area affects the question.",
      "sourceRefs": [
       "natural-earth",
       "eac-partner-states"
@@ -169,9 +167,9 @@
      "license": "Natural Earth 110m Admin 0 Countries, public domain. Course-drawn boundary overlay and course point locators are original work.",
      "attribution": "Made with Natural Earth (public domain). Boundary overlay geometry is course-drawn original work. Approximate point locators compiled for this course.",
      "projection": "Albers Equal Area (standard parallels and central meridian derived from the highlighted extent)",
-     "normalization": "Locator highlights show the selected places without measuring a variable. No statistics or internal features are plotted.",
+     "normalization": "Locator highlights show the selected places without measuring a variable. No quantitative thematic series or local physical features are plotted, apart from the boundary annotations described in the boundary note.",
      "classBreaks": "None. No quantitative classes.",
-     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, geometry reproduced from that commit), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Schematic lines drawn for this course, not taken from a separate geometry dataset, mark the Kashmir Line of Control with a dash-dot line (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary with dashed claim lines; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed or dash-dot lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth"
      ],
@@ -202,15 +200,15 @@
       "Dem. Rep. Congo"
      ],
      "chartData": [],
-     "claim": "Locator selection — Kenya, Uganda, United Republic of Tanzania, Rwanda, Burundi, South Sudan, Somalia, Democratic Republic of the Congo. Somaliland shares Somalia’s highlight under hatching. Why date a roster before using it to define a region?",
+     "claim": "Locator selection — Kenya, Uganda, Tanzania, Rwanda, Burundi, South Sudan, Somalia, Democratic Republic of the Congo. Somaliland shares Somalia’s highlight under hatching. Why date a roster before using it to define a region?",
      "sourceRef": "natural-earth",
      "dataSource": "Natural Earth 110m Admin 0 Countries, simplified de facto polygons. Course schematic overlays and approximate point locators where applicable.",
      "license": "Natural Earth 110m Admin 0 Countries, public domain. Course-drawn boundary overlay and course point locators are original work.",
      "attribution": "Made with Natural Earth (public domain). Boundary overlay geometry is course-drawn original work. Approximate point locators compiled for this course.",
      "projection": "Albers Equal Area (standard parallels and central meridian derived from the highlighted extent)",
-     "normalization": "Locator highlights show the selected places without measuring a variable. No statistics or internal features are plotted.",
+     "normalization": "Locator highlights show the selected places without measuring a variable. No quantitative thematic series or local physical features are plotted, apart from the boundary annotations described in the boundary note.",
      "classBreaks": "None. No quantitative classes.",
-     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, geometry reproduced from that commit), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Schematic lines drawn for this course, not taken from a separate geometry dataset, mark the Kashmir Line of Control with a dash-dot line (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary with dashed claim lines; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed or dash-dot lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth",
       "eac-partner-states"
@@ -219,14 +217,14 @@
      "highlightDisplayNames": {
       "Kenya": "Kenya",
       "Uganda": "Uganda",
-      "Tanzania": "United Republic of Tanzania",
+      "Tanzania": "Tanzania",
       "Rwanda": "Rwanda",
       "Burundi": "Burundi",
       "South Sudan": "South Sudan",
       "Somalia": "Somalia",
       "Dem. Rep. Congo": "Democratic Republic of the Congo"
      },
-     "altText": "Locator selection — Kenya, Uganda, United Republic of Tanzania, Rwanda, Burundi, South Sudan, Somalia, Democratic Republic of the Congo. Somaliland shares Somalia’s highlight under hatching."
+     "altText": "Locator selection — Kenya, Uganda, Tanzania, Rwanda, Burundi, South Sudan, Somalia, Democratic Republic of the Congo. Somaliland shares Somalia’s highlight under hatching."
     }
    ],
    "cards": [
@@ -276,12 +274,11 @@
      "front": "A poll about East African identity misses households outside towns by design. What limits its regional reach?",
      "back": "Coverage error. A sample frame that excludes part of the target population can distort an estimate even with many responses.",
      "sourceRefs": [
-      "paasi-2010",
       "method-sample"
      ]
     },
     {
-     "front": "What is wrong with treating “the Sahel chose to migrate” as an account of household decisions?",
+     "front": "A report says “the highlands rejected the new seed” when only two cooperatives were consulted. What is wrong with that wording?",
      "back": "Reification turns a category into an actor. A family choosing whether to leave and a government deciding who can cross a border exercise different powers. A single regional label can conceal their disagreement.",
      "sourceRefs": [
       "paasi-2010"
@@ -289,7 +286,7 @@
     },
     {
      "front": "Which country is selected on the East African Community locator?",
-     "back": "The selection for East African Community partners on 4 March 2024 includes Kenya, Uganda, United Republic of Tanzania, Rwanda, Burundi, South Sudan, Somalia, Democratic Republic of the Congo.",
+     "back": "The selection for East African Community partners on 4 March 2024 includes Kenya, Uganda, Tanzania, Rwanda, Burundi, South Sudan, Somalia, Democratic Republic of the Congo.",
      "sourceRefs": [
       "natural-earth",
       "eac-partner-states"
@@ -316,12 +313,12 @@
     {
      "question": "What determines membership of a formal region drawn by annual rainfall class?",
      "options": [
-      "A daily flow",
       "A popular name",
-      "A legal jurisdiction",
-      "A shared attribute"
+      "A shared attribute",
+      "A daily flow",
+      "A legal jurisdiction"
      ],
-     "answerIndex": 3,
+     "answerIndex": 1,
      "explanation": "A formal region is defined by a property shared across places, with a threshold if needed. A formal region groups places by a shared trait. A rainfall belt can cross the national outlines used for statistical reporting in the UN M49 scheme.",
      "claimRef": "what-a-region-is-formal-functional-vernacular:formal-region-east-africa",
      "mapRef": null,
@@ -334,12 +331,12 @@
     {
      "question": "Which records reveal the commuting links that define Nairobi’s functional region?",
      "options": [
-      "Trip origins and destinations",
       "Population by age group",
-      "Terminal capacity by area",
-      "Road distances between towns"
+      "Road distances between the main towns",
+      "Trip origins and destinations",
+      "Terminal capacity by area"
      ],
-     "answerIndex": 0,
+     "answerIndex": 2,
      "explanation": "Connections to a centre define the region. Paired endpoints reveal which places actually exchange travellers. A functional region forms around a connection. A bus operator looking for Nairobi’s labour market needs evidence of actual travel across the city edge.",
      "claimRef": "what-a-region-is-formal-functional-vernacular:functional-region-nairobi",
      "mapRef": null,
@@ -351,12 +348,12 @@
     {
      "question": "What would directly test which districts residents include when they say “the Sahel”?",
      "options": [
-      "A schedule of bus departures",
-      "A census of home languages",
       "A register of land titles",
-      "A survey of regional names"
+      "A census of home languages",
+      "A survey of regional names",
+      "A schedule of bus departures"
      ],
-     "answerIndex": 3,
+     "answerIndex": 2,
      "explanation": "A name in everyday use can refer to different areas for different speakers. Ask people which places they include. Vernacular regions depend on names people use. A resident and a distant reader might draw quite different edges for the Sahel.",
      "claimRef": "what-a-region-is-formal-functional-vernacular:vernacular-region-the-sahel",
      "mapRef": null,
@@ -368,10 +365,10 @@
     {
      "question": "What establishes whether Kenya belonged to the East African Community on a given date?",
      "options": [
-      "A map of trade flows",
+      "A meeting agenda",
       "A dated roster",
-      "A regional opinion poll",
-      "A meeting agenda"
+      "A map of trade flows",
+      "A regional opinion poll"
      ],
      "answerIndex": 1,
      "explanation": "Participation under a defined status at a particular date is established by the organisation’s roster. Kenya was an East African Community partner when Somalia joined on 4 March 2024. Inclusion here depends on formal participation. Changing a rainfall cutoff could redraw a dry belt without changing the organisation.",
@@ -386,12 +383,12 @@
      "question": "Which area contributes surface runoff to a chosen Nile outlet?",
      "options": [
       "The irrigated command area",
-      "The seasonal floodplain",
       "The upstream catchment",
-      "The groundwater recharge zone"
+      "The groundwater recharge zone",
+      "The seasonal floodplain"
      ],
-     "answerIndex": 2,
-     "explanation": "Land draining over the surface to a chosen outlet belongs to its catchment. Western Kenya offers another way to draw a region. Trace surface water draining through Lake Victoria into the Nile system. Membership of a river organisation is a separate question.",
+     "answerIndex": 1,
+     "explanation": "Land draining over the surface to a chosen outlet belongs to its catchment. Western Kenya offers another way to draw a region. Trace surface water draining through Lake Victoria into the Nile system.",
      "claimRef": "what-a-region-is-formal-functional-vernacular:surface-drainage-basin-western-kenya",
      "mapRef": null,
      "sourceRefs": [
@@ -404,29 +401,28 @@
      "question": "A poll about East African identity misses households outside towns by design. What limits its regional reach?",
      "options": [
       "Coverage error",
-      "Recall bias",
+      "Sampling variability",
       "Coding error",
-      "Sampling variability"
+      "Recall bias"
      ],
      "answerIndex": 0,
-     "explanation": "A sample frame that excludes part of the target population can distort an estimate even with many responses. A regional label helps organise evidence but has no single will. Saying that East Africa decided to move treats a category as an actor. Ask who decided and who was heard.",
+     "explanation": "The poll's frame excludes rural households by design, so its results describe the covered town population. Adding more town interviews would not repair that coverage gap.",
      "claimRef": "what-a-region-is-formal-functional-vernacular:coverage-bias-eastern-africa",
      "mapRef": null,
      "sourceRefs": [
-      "paasi-2010",
       "method-sample"
      ]
     },
     {
-     "question": "What is wrong with treating “the Sahel chose to migrate” as an account of household decisions?",
+     "question": "A report says “the highlands rejected the new seed” when only two cooperatives were consulted. What is wrong with that wording?",
      "options": [
-      "It traces a seasonal grazing path",
-      "It assigns a date to a journey",
       "It gives a region a single will",
-      "It classifies households by location"
+      "It assigns a date to a journey",
+      "It classifies households by location",
+      "It traces a seasonal grazing path"
      ],
-     "answerIndex": 2,
-     "explanation": "Reification turns a category into an actor. A family choosing whether to leave and a government deciding who can cross a border exercise different powers. A single regional label can conceal their disagreement.",
+     "answerIndex": 0,
+     "explanation": "The wording treats a regional category as a single deciding actor. The evidence covers two cooperatives; other households in the highlands may have decided differently or not been asked.",
      "claimRef": "what-a-region-is-formal-functional-vernacular:common-errors-drawing-a-region-around-kenya",
      "mapRef": null,
      "sourceRefs": [
@@ -437,12 +433,12 @@
      "question": "Which country is selected on the East African Community locator?",
      "options": [
       "Malawi",
-      "Uganda",
       "Zambia",
-      "Ethiopia"
+      "Ethiopia",
+      "Uganda"
      ],
-     "answerIndex": 1,
-     "explanation": "The selection for East African Community partners on 4 March 2024 includes Kenya, Uganda, United Republic of Tanzania, Rwanda, Burundi, South Sudan, Somalia, Democratic Republic of the Congo.",
+     "answerIndex": 3,
+     "explanation": "The selection for East African Community partners on 4 March 2024 includes Kenya, Uganda, Tanzania, Rwanda, Burundi, South Sudan, Somalia, Democratic Republic of the Congo.",
      "claimRef": "what-a-region-is-formal-functional-vernacular:common-errors-drawing-a-region-around-kenya",
      "mapRef": "framing-kenya-memberships",
      "sourceRefs": [
@@ -492,8 +488,8 @@
     {
      "id": "natural-earth",
      "citation": "Natural Earth. Natural Earth 110m Admin 0 Countries (public domain).",
-     "locator": "Natural Earth de facto country polygons, simplified for the course. Course boundary specification §§2–5 and 10 identifies the basemap by SHA-256 5610dbc67dd82912be7bb631b06a1398903704308ff0fad647b995e7b25322ed and records the schematic line and fill coordinates. Region keys use region-aliases.json, with region-points.json for point locators. https://www.naturalearthdata.com/",
-     "vintage": "110m Admin 0 Countries, dataset version not recorded in the source record",
+     "locator": "Natural Earth de facto country polygons, simplified for the course. Course boundary specification §§2–5 and 10 identifies the basemap by SHA-256 5610dbc67dd82912be7bb631b06a1398903704308ff0fad647b995e7b25322ed and records the schematic line and fill coordinates. Region keys use region-aliases.json, with region-points.json for point locators. Schematic overlay coordinates (lon, lat), drawn for this course: Kashmir Line of Control (74.0, 32.9), (74.2, 33.6), (74.8, 34.1), (75.7, 34.4), (76.8, 35.0); Crimea claim line (33.3, 46.15), (34.0, 45.95), (34.7, 45.85); Donbas claim line (36.9, 49.9), (37.6, 48.9), (38.4, 48.2), (39.6, 47.9); Crimea fill override (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). https://www.naturalearthdata.com/",
+     "vintage": "110m Admin 0 Countries, pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022",
      "url": "https://www.naturalearthdata.com/"
     },
     {
@@ -524,14 +520,14 @@
     },
     {
      "id": "geog-regions",
-     "citation": "Thinking Geographically. Human Geography, chapter 1, Pressbooks.",
-     "locator": "Discussion of formal, functional and vernacular regions.",
+     "citation": "Introduction to Human Geography, Chapter 1: Thinking Geographically. Pressbooks (open textbook).",
+     "locator": "Section 1.5, Regions: formal, functional and vernacular regions.",
      "url": "https://pressbooks.pub/humangeo/chapter/chapter-1/",
      "vintage": "Online edition"
     },
     {
      "id": "method-sample",
-     "citation": "Statistics Canada. Section 3, Coverage errors.",
+     "citation": "Statistics Canada (archived). Section 3, Coverage errors (catalogue 62f0026m, 2010001).",
      "locator": "Illustration of mismatch between the population of interest and the people covered by a survey.",
      "url": "https://www150.statcan.gc.ca/n1/pub/62f0026m/2010001/section3-eng.htm",
      "vintage": "Online edition"
@@ -539,7 +535,7 @@
    ],
    "lecture": {
     "short": {
-     "title": "What a Region Is: Formal, Functional, and Vernacular Regions on Real Maps",
+     "title": "What a Region Is: Formal, Functional, and Vernacular Regions",
      "slides": [
       {
        "heading": "Drawing a region around Kenya",
@@ -594,7 +590,7 @@
      ]
     },
     "deep": {
-     "title": "What a Region Is: Formal, Functional, and Vernacular Regions on Real Maps — in depth",
+     "title": "What a Region Is: Formal, Functional, and Vernacular Regions — in depth",
      "slides": [
       {
        "heading": "Drawing a region around Kenya",
@@ -606,7 +602,7 @@
       {
        "heading": "African regional examples — locator",
        "bullets": [
-        "Locator highlights show the selected places without measuring a variable. No statistics or internal features are plotted.",
+        "Locator highlights show the selected places without measuring a variable. No quantitative thematic series or local physical features are plotted, apart from the boundary annotations described in the boundary note.",
         "Where would a rainfall boundary cut across the selected countries?"
        ],
        "mapRef": "framing-region-types"
@@ -635,7 +631,7 @@
       {
        "heading": "East African Community partners on 4 March 2024 — locator",
        "bullets": [
-        "Locator highlights show the selected places without measuring a variable. No statistics or internal features are plotted.",
+        "Locator highlights show the selected places without measuring a variable. No quantitative thematic series or local physical features are plotted, apart from the boundary annotations described in the boundary note.",
         "Why date a roster before using it to define a region?"
        ],
        "mapRef": "framing-kenya-memberships"
@@ -698,12 +694,12 @@
    "id": "reading-regional-data-density-hierarchies-flows",
    "order": 2,
    "accelerated": true,
-   "title": "Reading Regional Data: Population Density, Urban Hierarchies, and Flow Maps Without Being Misled",
-   "entry": "How crowded is the Nile valley? A national average and a survey of occupied streets answer different questions. The same difficulty arises when Accra grows across an administrative line. A density for Egypt spreads residents across the chosen national area. Counting births tells a clinic how many deliveries to plan for. An urban hierarchy orders settlements by a chosen measure. A census question about where residents were born can describe a migrant population on census day. Imagine arrows between Accra and Kumasi. A district and a continuous settlement are different ways to group urban residents. Accra annexes a suburb without a move by any household. What can raise the reported city population in this case? A change of statistical area can add existing residents to a count.",
+   "title": "Reading Regional Data: Population Density, Urban Hierarchies, and Flows Without Being Misled",
+   "entry": "How crowded is the Nile valley? A national average and a survey of occupied streets answer different questions. The same difficulty arises when Accra grows across an administrative line. The aim is to read each number with its area, population, boundary and time period kept clearly in view. The unit then works through residential density in Egypt, event rate in Egypt, morphological city in Accra, stock in Ghana, gross two-way flow in Ghana and spatial intersection in Accra. A final section tests common errors in reading the two locators and the city chart.",
    "study": [
     {
      "heading": "Residential density — Egypt",
-     "body": "A density for Egypt spreads residents across the chosen national area. To examine the Nile valley, restrict the population as well as the land to the valley. Divide the resident count by the area of the same footprint at the same date.\n\nImagine two districts in Egypt with the same population. One includes a broad tract outside the settled strip. Its average density will be smaller because the divisor is larger. To compare crowding inside the strip, count the residents within it and measure that same footprint. Dividing the whole district population by the strip area silently moves people across the boundary. Check whether the proposed measure concerns land, buildings or space inside homes.",
+     "body": "A density for Egypt spreads residents across the chosen national area. To examine the Nile valley, restrict the population as well as the land to the valley. Divide the resident count by the area of the same footprint at the same date.\n\nImagine two districts in Egypt with the same population. One includes a broad tract outside the settled strip. Its average density will be smaller because the divisor is larger. To compare crowding inside the strip, count the residents within it and measure that same footprint. Dividing the whole district population by the strip area silently moves people across the boundary. Check whether the proposed measure concerns land, buildings or space inside homes. Worked check with invented numbers: 2,000 residents in a 40-hectare strip give 50 residents per hectare; widening the footprint to 400 hectares of mostly empty land drops the average to 5 per hectare without anyone moving. Report which footprint each figure uses.",
      "takeaway": "Divide the resident count by the area of the same footprint at the same date.",
      "sourceRefs": [
       "method-area",
@@ -712,7 +708,7 @@
     },
     {
      "heading": "Event rate — Egypt",
-     "body": "Counting births tells a clinic how many deliveries to plan for. A comparison of birth frequency needs a time window and the relevant population in each district. Divide occurrences during a specified interval by the population at risk, accounting for unequal time at risk where necessary.\n\nSuppose a count doubles in Egypt. If the population exposed also doubles over the same period, the number of events per person remains unchanged. For repeated events, distinguish the number of occurrences from the number of people experiencing at least one. Someone can appear twice in the event file. Before comparing districts, check that eligibility, reporting coverage and observation time agree. A change in any of them could change the apparent pattern.",
+     "body": "Counting births tells a clinic how many deliveries to plan for. A comparison of birth frequency needs a time window and the relevant population in each district. Divide occurrences during a specified interval by the population at risk, accounting for unequal time at risk where necessary.\n\nSuppose a count doubles in Egypt. If the population exposed also doubles over the same period, the number of events per person remains unchanged. For repeated events, distinguish the number of occurrences from the number of people experiencing at least one. Someone can appear twice in the event file. Before comparing districts, check that eligibility, reporting coverage and observation time agree. A change in any of them could change the apparent pattern. Worked check with invented numbers: 50 events among 10,000 people at risk over a year is 5 per 1,000 per year; doubling both events and population leaves the rate unchanged.",
      "takeaway": "Divide occurrences during a specified interval by the population at risk, accounting for unequal time at risk where necessary.",
      "sourceRefs": [
       "method-rate",
@@ -721,7 +717,7 @@
     },
     {
      "heading": "Morphological city — Accra",
-     "body": "An urban hierarchy orders settlements by a chosen measure. Apply the same definition across Ghana before ordering cities by population. A district called Accra need not cover the full settlement. A rule joining neighbouring densely settled cells defines a physical population cluster that can cross municipal boundaries.\n\nImagine tracing the outer limit of Accra by moving across a grid from cell to cell. A settlement can extend across an administrative line and still belong to a single cluster of densely settled cells. A commuter from a village across a broad gap can contribute to the city economy while living outside that cluster. Try both boundaries on a sketch. Which would you choose to plan refuse collection under a municipal budget, and which to plan rail services?",
+     "body": "An urban hierarchy orders settlements by a chosen measure. Apply the same definition across Ghana before ordering cities by population. A district called Accra need not cover the full settlement. A rule joining neighbouring densely settled cells defines a physical population cluster that can cross municipal boundaries.\n\nImagine tracing the outer limit of Accra by moving across a grid from cell to cell. A settlement can extend across an administrative line and still belong to a single cluster of densely settled cells. A commuter from a village across a broad gap can contribute to the city economy while living outside that cluster. Try both boundaries on a sketch. Which would you choose to plan refuse collection under a municipal budget, and which to plan rail services? A discriminating test: apply the same cell rule to both cities before ranking them; a municipal total for one and a dense-cluster total for the other is not a comparison.",
      "takeaway": "A rule joining neighbouring densely settled cells defines a physical population cluster that can cross municipal boundaries.",
      "sourceRefs": [
       "un-wup-2025",
@@ -730,7 +726,7 @@
     },
     {
      "heading": "Stock — Ghana",
-     "body": "A census question about where residents were born can describe a migrant population on census day. It cannot reconstruct every journey made since birth. An inventory counts what is present at an instant. Additions and departures are flows measured over intervals.\n\nDraw an imaginary line around Ghana and choose a date. The amount present inside at that instant is a stock. A delivery across the line adds to the stock, while a departure subtracts from it. A busy place could have an unchanged closing balance if additions matched departures. To reconcile the accounts, check for internal gains or losses and for changes to the boundary itself. Record the opening balance before interpreting a difference.",
+     "body": "A census question about where residents were born can describe a migrant population on census day. It cannot reconstruct every journey made since birth. An inventory counts what is present at an instant. Additions and departures are flows measured over intervals.\n\nDraw an imaginary line around Ghana and choose a date. The amount present inside at that instant is a stock. A delivery across the line adds to the stock, while a departure subtracts from it. Large additions and departures could leave the closing balance unchanged if they matched. To reconcile the accounts, check for internal gains or losses and for changes to the boundary itself. Record the opening balance before interpreting a difference. Worked check with invented numbers: an opening stock of 100, additions of 30 and departures of 30 leave a closing stock of 100; large flows in both directions left the stock unchanged.",
      "takeaway": "An inventory counts what is present at an instant. Additions and departures are flows measured over intervals.",
      "sourceRefs": [
       "method-stock",
@@ -739,7 +735,7 @@
     },
     {
      "heading": "Gross two-way flow — Ghana",
-     "body": "Imagine arrows between Accra and Kumasi. Label their width in passenger journeys per week. A return traveller contributes one journey to each direction. Adding the two directional totals counts traffic in both directions. Subtraction gives a signed net flow.\n\nFor Ghana, use a gross exchange convention that adds the movements in both directions during the same interval. Keep the two original counts. If they match, net movement is zero even though the connection may be busy. Draw separate arrows if direction matters and label their units. A broad arrow could stand for tonnes of cargo, individual trips or passengers. Length gives no measure of volume unless the legend explicitly assigns it that role.",
+     "body": "Imagine arrows between Accra and Kumasi. Label their width in passenger journeys per week. A return traveller contributes one journey to each direction. Adding the two directional totals counts traffic in both directions. Subtraction gives a signed net flow.\n\nFor Ghana, use a gross exchange convention that adds the movements in both directions during the same interval. Keep the two original counts. If they match, net movement is zero even though the connection may be busy. Draw separate arrows if direction matters and label their units. A broad arrow could stand for tonnes of cargo, individual trips or passengers. Length gives no measure of volume unless the legend explicitly assigns it that role. Worked check with invented numbers: 70 journeys one way and 70 back give gross traffic of 140 and net flow of zero.",
      "takeaway": "Adding the two directional totals counts traffic in both directions. Subtraction gives a signed net flow.",
      "sourceRefs": [
       "method-flow",
@@ -748,16 +744,16 @@
     },
     {
      "heading": "Spatial intersection — Accra",
-     "body": "A district and a continuous settlement are different ways to group urban residents. The boundary matters even when a pair of totals happens to agree. The overlap includes places meeting both boundary rules. Combining the outlines instead includes places meeting either one.\n\nOverlay two proposed boundaries for Accra and mark the land they share. Count the residents in that common area from the same dated population surface. Then count those included by each boundary separately outside the overlap. Two equal totals can conceal a large change in membership if different neighbourhoods enter and leave. Cells cut by a line require a rule for allocating their population. State how sensitive the result is to that choice.",
+     "body": "A district and a continuous settlement are different ways to group urban residents. The boundary matters even when a pair of totals happens to agree. The overlap includes places meeting both boundary rules. Combining the outlines instead includes places meeting either one.\n\nOverlay two proposed boundaries for Accra and mark the land they share. Count the residents in that common area from the same dated population surface. Then count those included by each boundary separately outside the overlap. Two equal totals can conceal a large change in membership if different neighbourhoods enter and leave. Cells cut by a line require a rule for allocating their population. State how sensitive the result is to that choice. Worked check with invented numbers: if one boundary counts 100 residents, another counts 100, and 60 are in the overlap, the union counts 140 — equal totals conceal different membership.",
      "takeaway": "The overlap includes places meeting both boundary rules. Combining the outlines instead includes places meeting either one.",
      "sourceRefs": [
-      "ghana-census-2021",
-      "nijman-2020"
+      "method-area",
+      "un-wup-2025"
      ]
     },
     {
      "heading": "Common errors — Counting residents and movements",
-     "body": "Accra annexes a suburb without a move by any household. What can raise the reported city population in this case? A change of statistical area can add existing residents to a count. To measure demographic change, reconstruct the earlier population on the later footprint before comparing totals.\n\nUse the two locators to choose the extent of a field study. The first selection includes Egypt, Sudan, Libya. The second includes Ghana. The selections have no places in common. Keep a separate record of the boundaries used in each setting. Read the highlight as a choice of places. The colours give no scale of intensity. Read the separate bars as mid-2025 estimates in millions of residents. The figures are Accra 5.59, Kumasi 4.3. The UN Degree of Urbanization identifies cities using connected dense grid cells. The method starts from cells of one square kilometre, a density threshold of 1,500 people per square kilometre and a cluster population of at least 50,000. File 21 reports thousands of residents. Divide by a thousand to express the estimates in millions. The displayed values are rounded to two decimal places. A difference between two bars describes the selected cities at one date. It leaves the rate of growth, the extent of the commuting area and the distribution of residents within each city open.",
+     "body": "A change of statistical area can add existing residents to a count. To measure demographic change, reconstruct the earlier population on the later footprint before comparing totals. Ghana's 2021 census reports district populations; those totals do not by themselves show how a boundary revision changes a count — that step is accounting on a stated footprint.\n\nReading the figures. Use the two locators to choose the extent of a field study. The first selection includes Egypt, Sudan, Libya. The second includes Ghana. The selections have no places in common. Keep a separate record of the boundaries used in each setting. Read the highlight as a choice of places. The colours give no scale of intensity. Read the separate bars as mid-2025 estimates in millions of residents. The figures are Accra 5.59, Kumasi 4.3. The bars are mid-2025 Degree of Urbanization estimates in millions of residents (File 21, converted from thousands and rounded to the nearest hundredth of a million). A difference between bars compares the selected cities at one date; it says nothing about growth, commuting extent or distribution within a city.",
      "takeaway": "A change of statistical area can add existing residents to a count.",
      "sourceRefs": [
       "ghana-census-2021",
@@ -770,7 +766,7 @@
    "concepts": [
     {
      "term": "Residential density",
-     "definition": "Divide the resident count by the area of the same footprint at the same date. A density for Egypt spreads residents across the chosen national area. To examine the Nile valley, restrict the population as well as the land to the valley.",
+     "definition": "Divide the resident count by the area of the same footprint at the same date. Numerator and denominator must cover the same footprint at the same date; homes per hectare and people per home measure different things.",
      "sourceRefs": [
       "method-area",
       "nijman-2020"
@@ -778,7 +774,7 @@
     },
     {
      "term": "Event rate",
-     "definition": "Divide occurrences during a specified interval by the population at risk, accounting for unequal time at risk where necessary. Counting births tells a clinic how many deliveries to plan for. A comparison of birth frequency needs a time window and the relevant population in each district.",
+     "definition": "Divide occurrences during a specified interval by the population at risk, accounting for unequal time at risk where necessary. Occurrences are divided by the population at risk over a specified interval; repeated events for one person must be distinguished from people affected.",
      "sourceRefs": [
       "method-rate",
       "nijman-2020"
@@ -786,7 +782,7 @@
     },
     {
      "term": "Morphological city",
-     "definition": "A rule joining neighbouring densely settled cells defines a physical population cluster that can cross municipal boundaries. An urban hierarchy orders settlements by a chosen measure. Apply the same definition across Ghana before ordering cities by population. A district called Accra need not cover the full settlement.",
+     "definition": "A rule joining neighbouring densely settled cells defines a physical population cluster that can cross municipal boundaries. It is delineated by the density-and-contiguity rule, not by a municipal boundary, a commuting catchment or a fare zone; changing the cell threshold changes the cluster.",
      "sourceRefs": [
       "un-wup-2025",
       "nijman-2020"
@@ -794,7 +790,7 @@
     },
     {
      "term": "Stock",
-     "definition": "An inventory counts what is present at an instant. Additions and departures are flows measured over intervals. A census question about where residents were born can describe a migrant population on census day. It cannot reconstruct every journey made since birth.",
+     "definition": "An inventory counts what is present at an instant. A stock is counted at an instant; additions and departures over an interval are flows, and a busy place can have an unchanged closing stock.",
      "sourceRefs": [
       "method-stock",
       "nijman-2020"
@@ -802,7 +798,7 @@
     },
     {
      "term": "Gross two-way flow",
-     "definition": "Adding the two directional totals counts traffic in both directions. Subtraction gives a signed net flow. Imagine arrows between Accra and Kumasi. Label their width in passenger journeys per week. A return traveller contributes one journey to each direction.",
+     "definition": "Adding the two directional totals counts traffic in both directions. Adding both directions counts total traffic; subtracting gives net flow, which can be zero on a busy connection.",
      "sourceRefs": [
       "method-flow",
       "nijman-2020"
@@ -810,7 +806,7 @@
     },
     {
      "term": "Spatial intersection",
-     "definition": "The overlap includes places meeting both boundary rules. Combining the outlines instead includes places meeting either one. A district and a continuous settlement are different ways to group urban residents. The boundary matters even when a pair of totals happens to agree.",
+     "definition": "The overlap includes places meeting both boundary rules. The overlap counts residents included by both boundary rules; the union counts those included by either, and cells cut by a line need an allocation rule.",
      "sourceRefs": [
       "ghana-census-2021",
       "nijman-2020"
@@ -848,9 +844,9 @@
      "license": "Natural Earth 110m Admin 0 Countries, public domain. Course-drawn boundary overlay and course point locators are original work.",
      "attribution": "Made with Natural Earth (public domain). Boundary overlay geometry is course-drawn original work. Approximate point locators compiled for this course.",
      "projection": "Albers Equal Area (standard parallels and central meridian derived from the highlighted extent)",
-     "normalization": "Locator highlights show the selected places without measuring a variable. No statistics or internal features are plotted.",
+     "normalization": "Locator highlights show the selected places without measuring a variable. No quantitative thematic series or local physical features are plotted, apart from the boundary annotations described in the boundary note.",
      "classBreaks": "None. No quantitative classes.",
-     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, geometry reproduced from that commit), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Schematic lines drawn for this course, not taken from a separate geometry dataset, mark the Kashmir Line of Control with a dash-dot line (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary with dashed claim lines; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed or dash-dot lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth"
      ],
@@ -891,7 +887,7 @@
      "projection": "Albers Equal Area (standard parallels and central meridian derived from the highlighted extent)",
      "normalization": "Locator highlights show the selected places without measuring a variable. Separate bars use estimated mid-2025 residents in millions for cities defined by contiguous dense grid cells under the Degree of Urbanization. City limits and locations are not plotted.",
      "classBreaks": "None. No quantitative classes.",
-     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, geometry reproduced from that commit), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Schematic lines drawn for this course, not taken from a separate geometry dataset, mark the Kashmir Line of Control with a dash-dot line (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary with dashed claim lines; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed or dash-dot lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth",
       "un-wup-2025"
@@ -953,7 +949,7 @@
      ]
     },
     {
-     "front": "Accra annexes a suburb without a move by any household. What can raise the reported city population in this case?",
+     "front": "Accra annexes a suburb overnight; no household moves and no births or deaths occur. What immediately raises the reported city population?",
      "back": "A change of statistical area can add existing residents to a count. To measure demographic change, reconstruct the earlier population on the later footprint before comparing totals.",
      "sourceRefs": [
       "ghana-census-2021",
@@ -961,8 +957,8 @@
      ]
     },
     {
-     "front": "Which city has a mid-2025 estimate of 4.3 million residents in the chart?",
-     "back": "The bar for Kumasi represents 4.3 million residents under the Degree of Urbanization definition. The estimate covers the city cluster at mid-year.",
+     "front": "Using the chart, about how many times the mid-2025 estimate for Kumasi is the estimate for Accra?",
+     "back": "The chart gives Accra 5.59 million and Kumasi 4.30 million at mid-2025 under the Degree of Urbanization definition. 5.59 divided by 4.30 is about 1.3, so Accra's estimate is about 1.3 times Kumasi's.",
      "sourceRefs": [
       "un-wup-2025"
      ]
@@ -989,12 +985,12 @@
      "question": "Which quantity measures the population density of a defined valley strip?",
      "options": [
       "Homes per hectare",
-      "Rooms per dwelling",
       "Residents per hectare",
-      "People per home"
+      "People per home",
+      "Rooms per dwelling"
      ],
-     "answerIndex": 2,
-     "explanation": "Divide the resident count by the area of the same footprint at the same date. A density for Egypt spreads residents across the chosen national area. To examine the Nile valley, restrict the population as well as the land to the valley.",
+     "answerIndex": 1,
+     "explanation": "Divide the resident count by the area of the same footprint at the same date. That is why “Residents per hectare” fits the residential density question; “Homes per hectare”, “People per home” and “Rooms per dwelling” name different measures, places or processes.",
      "claimRef": "reading-regional-data-density-hierarchies-flows:residential-density-egypt",
      "mapRef": null,
      "sourceRefs": [
@@ -1005,13 +1001,13 @@
     {
      "question": "Which measure adjusts annual event counts for different sizes of the exposed population?",
      "options": [
+      "Events per person at risk",
       "Events per reporting office",
-      "People per occupied dwelling",
       "People per mapped district",
-      "Events per person at risk"
+      "People per occupied dwelling"
      ],
-     "answerIndex": 3,
-     "explanation": "Divide occurrences during a specified interval by the population at risk, accounting for unequal time at risk where necessary. Counting births tells a clinic how many deliveries to plan for. A comparison of birth frequency needs a time window and the relevant population in each district.",
+     "answerIndex": 0,
+     "explanation": "Divide occurrences during a specified interval by the population at risk, accounting for unequal time at risk where necessary. That is why “Events per person at risk” fits the event rate question; “Events per reporting office”, “People per mapped district” and “People per occupied dwelling” name different measures, places or processes.",
      "claimRef": "reading-regional-data-density-hierarchies-flows:event-rate-egypt",
      "mapRef": null,
      "sourceRefs": [
@@ -1023,12 +1019,12 @@
      "question": "What spatial unit results from joining neighbouring dense population cells in Accra?",
      "options": [
       "A commuting catchment",
-      "A municipal district",
       "A dense urban cluster",
-      "A planning area"
+      "A planning area",
+      "A municipal district"
      ],
-     "answerIndex": 2,
-     "explanation": "A rule joining neighbouring densely settled cells defines a physical population cluster that can cross municipal boundaries. An urban hierarchy orders settlements by a chosen measure. Apply the same definition across Ghana before ordering cities by population. A district called Accra need not cover the full settlement.",
+     "answerIndex": 1,
+     "explanation": "A rule joining neighbouring densely settled cells defines a physical population cluster that can cross municipal boundaries. That is why “A dense urban cluster” fits the morphological city question; “A commuting catchment”, “A planning area” and “A municipal district” name different measures, places or processes.",
      "claimRef": "reading-regional-data-density-hierarchies-flows:morphological-city-accra",
      "mapRef": null,
      "sourceRefs": [
@@ -1040,12 +1036,12 @@
      "question": "What does the number of Ghana residents born abroad and present on census day measure?",
      "options": [
       "A stock at one date",
-      "A net change",
       "An annual average",
-      "An annual flow"
+      "An annual flow",
+      "A net change"
      ],
      "answerIndex": 0,
-     "explanation": "An inventory counts what is present at an instant. Additions and departures are flows measured over intervals. A census question about where residents were born can describe a migrant population on census day. It cannot reconstruct every journey made since birth.",
+     "explanation": "An inventory counts what is present at an instant. Additions and departures are flows measured over intervals. That is why “A stock at one date” fits the stock question; “An annual average”, “An annual flow” and “A net change” name different measures, places or processes.",
      "claimRef": "reading-regional-data-density-hierarchies-flows:stock-ghana",
      "mapRef": null,
      "sourceRefs": [
@@ -1056,13 +1052,13 @@
     {
      "question": "Under a two-way gross convention, what gives total weekly traffic between Accra and Kumasi?",
      "options": [
-      "The sum of both directions",
+      "The mean of the two counts",
       "The larger directional count",
-      "The difference between directions",
-      "The mean of the two counts"
+      "The sum of both directions",
+      "The difference between directions"
      ],
-     "answerIndex": 0,
-     "explanation": "Adding the two directional totals counts traffic in both directions. Subtraction gives a signed net flow. Imagine arrows between Accra and Kumasi. Label their width in passenger journeys per week. A return traveller contributes one journey to each direction.",
+     "answerIndex": 2,
+     "explanation": "Adding the two directional totals counts traffic in both directions. Subtraction gives a signed net flow. That is why “The sum of both directions” fits the gross two-way flow question; “The mean of the two counts”, “The larger directional count” and “The difference between directions” name different measures, places or processes.",
      "claimRef": "reading-regional-data-density-hierarchies-flows:gross-two-way-flow-ghana",
      "mapRef": null,
      "sourceRefs": [
@@ -1073,47 +1069,46 @@
     {
      "question": "Which count measures residents included by both the district and settlement definitions of Accra?",
      "options": [
-      "Sum of the two counts",
+      "Difference in the totals",
       "Residents in the overlap",
-      "Residents across the union",
-      "Difference in the totals"
+      "Sum of the two counts",
+      "Residents across the union"
      ],
      "answerIndex": 1,
-     "explanation": "The overlap includes places meeting both boundary rules. Combining the outlines instead includes places meeting either one. A district and a continuous settlement are different ways to group urban residents. The boundary matters even when a pair of totals happens to agree.",
+     "explanation": "The overlap includes places meeting both boundary rules. Combining the outlines instead includes places meeting either one. That is why “Residents in the overlap” fits the spatial intersection question; “Difference in the totals”, “Sum of the two counts” and “Residents across the union” name different measures, places or processes.",
      "claimRef": "reading-regional-data-density-hierarchies-flows:spatial-intersection-accra",
      "mapRef": null,
      "sourceRefs": [
-      "ghana-census-2021",
-      "nijman-2020"
+      "method-area",
+      "un-wup-2025"
      ]
     },
     {
-     "question": "Accra annexes a suburb without a move by any household. What can raise the reported city population in this case?",
+     "question": "Accra annexes a suburb overnight; no household moves and no births or deaths occur. What immediately raises the reported city population?",
      "options": [
-      "A fall in mortality",
       "Net inward migration",
-      "A rise in fertility",
-      "A boundary revision"
+      "A boundary revision",
+      "A fall in mortality",
+      "A rise in fertility"
      ],
-     "answerIndex": 3,
+     "answerIndex": 1,
      "explanation": "A change of statistical area can add existing residents to a count. To measure demographic change, reconstruct the earlier population on the later footprint before comparing totals.",
      "claimRef": "reading-regional-data-density-hierarchies-flows:common-errors-counting-residents-and-movements",
      "mapRef": null,
      "sourceRefs": [
-      "ghana-census-2021",
-      "nijman-2020"
+      "method-area"
      ]
     },
     {
-     "question": "Which city has a mid-2025 estimate of 4.3 million residents in the chart?",
+     "question": "Using the chart, about how many times the mid-2025 estimate for Kumasi is the estimate for Accra?",
      "options": [
-      "Lagos",
-      "Kumasi",
-      "Abidjan",
-      "Accra"
+      "About 1.3 times",
+      "About 2.0 times",
+      "About 0.8 times",
+      "About 0.5 times"
      ],
-     "answerIndex": 1,
-     "explanation": "The bar for Kumasi represents 4.3 million residents under the Degree of Urbanization definition. The estimate covers the city cluster at mid-year.",
+     "answerIndex": 0,
+     "explanation": "The chart gives Accra 5.59 million and Kumasi 4.30 million at mid-2025 under the Degree of Urbanization definition. 5.59 divided by 4.30 is about 1.3, so Accra's estimate is about 1.3 times Kumasi's.",
      "claimRef": "reading-regional-data-density-hierarchies-flows:common-errors-counting-residents-and-movements",
      "mapRef": "framing-city-definitions",
      "sourceRefs": [
@@ -1154,8 +1149,8 @@
     {
      "id": "natural-earth",
      "citation": "Natural Earth. Natural Earth 110m Admin 0 Countries (public domain).",
-     "locator": "Natural Earth de facto country polygons, simplified for the course. Course boundary specification §§2–5 and 10 identifies the basemap by SHA-256 5610dbc67dd82912be7bb631b06a1398903704308ff0fad647b995e7b25322ed and records the schematic line and fill coordinates. Region keys use region-aliases.json, with region-points.json for point locators. https://www.naturalearthdata.com/",
-     "vintage": "110m Admin 0 Countries, dataset version not recorded in the source record",
+     "locator": "Natural Earth de facto country polygons, simplified for the course. Course boundary specification §§2–5 and 10 identifies the basemap by SHA-256 5610dbc67dd82912be7bb631b06a1398903704308ff0fad647b995e7b25322ed and records the schematic line and fill coordinates. Region keys use region-aliases.json, with region-points.json for point locators. Schematic overlay coordinates (lon, lat), drawn for this course: Kashmir Line of Control (74.0, 32.9), (74.2, 33.6), (74.8, 34.1), (75.7, 34.4), (76.8, 35.0); Crimea claim line (33.3, 46.15), (34.0, 45.95), (34.7, 45.85); Donbas claim line (36.9, 49.9), (37.6, 48.9), (38.4, 48.2), (39.6, 47.9); Crimea fill override (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). https://www.naturalearthdata.com/",
+     "vintage": "110m Admin 0 Countries, pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022",
      "url": "https://www.naturalearthdata.com/"
     },
     {
@@ -1167,7 +1162,7 @@
     {
      "id": "un-wup-2025",
      "citation": "United Nations, Department of Economic and Social Affairs, Population Division (2025). World Urbanization Prospects: The 2025 Revision, Online Edition.",
-     "locator": "File 21, POP/DB/WUP/Rev.2025/F21, Data sheet, 2025 column. Mid-year population in thousands, Degree of Urbanization. City_Code — Accra 3336, Kumasi 1468. Divide by 1,000 and round to hundredths of a million. See info sheet for definition and CC BY 3.0 IGO.",
+     "locator": "File 21, POP/DB/WUP/Rev.2025/F21, Data sheet, 2025 column. Mid-year population in thousands, Degree of Urbanization. City_Code — Accra 3336, Kumasi 1468. Divide by 1,000 and round to hundredths of a million. See info sheet for definition and CC BY 3.0 IGO. Displayed values were checked cell-by-cell against the Data sheet 2025 column for the City_Codes listed.",
      "vintage": "2025 revision, mid-2025",
      "url": "https://population.un.org/wup/assets/Download/Cities/WUP2025-F21-DEGURBA-Cities_Pop.xlsx"
     },
@@ -1180,10 +1175,10 @@
     },
     {
      "id": "method-flow",
-     "citation": "International Organization for Migration. Handbook on Migration Terminology.",
+     "citation": "International Organization for Migration (2011). Handbook on Migration Terminology (Russian–English).",
      "locator": "Total versus net movement. The example applies the same arithmetic to journeys.",
      "url": "https://russia.iom.int/sites/g/files/tmzbdl1036/files/documents/handbook_on_migration_terminology.pdf#page=119",
-     "vintage": "Online edition"
+     "vintage": "2011"
     },
     {
      "id": "method-rate",
@@ -1202,7 +1197,7 @@
    ],
    "lecture": {
     "short": {
-     "title": "Reading Regional Data: Population Density, Urban Hierarchies, and Flow Maps Without Being Misled",
+     "title": "Reading Regional Data: Population Density, Urban Hierarchies, and Flows Without Being Misled",
      "slides": [
       {
        "heading": "Counting residents and movements",
@@ -1257,7 +1252,7 @@
      ]
     },
     "deep": {
-     "title": "Reading Regional Data: Population Density, Urban Hierarchies, and Flow Maps Without Being Misled — in depth",
+     "title": "Reading Regional Data: Population Density, Urban Hierarchies, and Flows Without Being Misled — in depth",
      "slides": [
       {
        "heading": "Counting residents and movements",
@@ -1269,7 +1264,7 @@
       {
        "heading": "Egypt and its neighbours — locator",
        "bullets": [
-        "Locator highlights show the selected places without measuring a variable. No statistics or internal features are plotted.",
+        "Locator highlights show the selected places without measuring a variable. No quantitative thematic series or local physical features are plotted, apart from the boundary annotations described in the boundary note.",
         "How much of a national polygon would a valley survey cover?"
        ],
        "mapRef": "framing-density-egypt"
@@ -1327,7 +1322,7 @@
       {
        "heading": "Common errors — Counting residents and movements",
        "bullets": [
-        "Accra annexes a suburb without a move by any household.",
+        "Accra annexes a suburb overnight; no household moves and no births or deaths occur.",
         "A change of statistical area can add existing residents to a count."
        ],
        "mapRef": "framing-city-definitions"

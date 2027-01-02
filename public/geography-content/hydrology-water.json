@@ -13,7 +13,7 @@
    "water-scarcity-access"
   ],
   "hoursAccelerated": 7.8,
-  "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+  "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, geometry reproduced from that commit), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Schematic lines drawn for this course, not taken from a separate geometry dataset, mark the Kashmir Line of Control with a dash-dot line (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary with dashed claim lines; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed or dash-dot lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
   "exampleGeographyNote": "Worked cases span Africa (Nile, Chad, Nubian, Sahel, Congo, Zambezi), Asia (Mekong, Ganges-Brahmaputra, Indus, North China Plain, Tonlé Sap), South America (Amazon, Paraná, São Paulo), Oceania (Murray-Darling, Great Artesian Basin), Europe (Danube), and North America (Ogallala, Colorado, Great Lakes); North America plus Europe cases are a minority."
  },
  "units": [
@@ -33,7 +33,7 @@
    "study": [
     {
      "heading": "Stores: where the water actually is",
-     "body": "Start with size. The oceans hold about 96.5 percent of all water on Earth. Ice caps, glaciers, and permanent snow hold roughly 1.7 percent, and groundwater about 1.7 percent. Everything else — lakes, soil moisture, atmospheric vapour, swamps, rivers, and water inside living things — together amounts to well under a tenth of one percent, and rivers alone hold only a few ten-thousandths of one percent. That distribution explains a persistent misunderstanding: the planet is wet, but the fresh water that is liquid, reachable, and renewed on human timescales is a thin film moving through a much larger, slower system. Geography begins here, because the stores are not spread evenly. Ice is concentrated in Antarctica and Greenland. Deep groundwater sits in sedimentary basins such as the Nubian Sandstone system beneath the Sahara and the Great Artesian Basin in Australia. Soil moisture and shallow groundwater follow climate and relief, swelling in monsoon Asia and the Amazon basin and thinning across the Sahel and interior Australia. A store map is therefore already a map of opportunity and constraint: who can drill, who must wait for rain, and who depends on meltwater arriving from mountains hundreds of kilometres away.",
+     "body": "Start with size. The oceans hold about 96.5 percent of all water on Earth. Ice caps, glaciers, and permanent snow hold roughly 1.7 percent, and groundwater about 1.7 percent. Everything else — ground ice and permafrost, lakes, soil moisture, atmospheric vapour, swamps, rivers, and water inside living things — together amounts to well under a tenth of one percent, and rivers alone hold only a few ten-thousandths of one percent. That distribution explains a persistent misunderstanding: the planet is wet, but the fresh water that is liquid, reachable, and renewed on human timescales is a thin film moving through a much larger, slower system. Geography begins here, because the stores are not spread evenly. Ice is concentrated in Antarctica and Greenland. Deep groundwater sits in sedimentary basins such as the Nubian Sandstone system beneath the Sahara and the Great Artesian Basin in Australia. Soil moisture and shallow groundwater follow climate and relief, swelling in monsoon Asia and the Amazon basin and thinning across the Sahel and interior Australia. A store map is therefore already a map of opportunity and constraint: who can drill, who must wait for rain, and who depends on meltwater arriving from mountains hundreds of kilometres away.",
      "sourceRefs": [
       "usgs-water",
       "davie-quinn-2019"
@@ -41,7 +41,7 @@
     },
     {
      "heading": "Fluxes: the moves between stores",
-     "body": "Fluxes are rates of transfer: precipitation, evaporation, transpiration from plants, infiltration into soil, percolation to groundwater, surface runoff, streamflow, and groundwater discharge back to rivers and wetlands. Globally, evaporation from the oceans exceeds precipitation over the oceans, and the surplus vapour is carried over land, where precipitation exceeds evaporation; runoff and groundwater flow return the difference to the sea. That net land-to-ocean transfer is the renewable freshwater supply of the continents. Its geography is sharply uneven. The Amazon, Congo, and the great monsoon-fed rivers of South and Southeast Asia carry a disproportionate share of global runoff from a modest share of land area, while large parts of North Africa, the Arabian Peninsula, Central Asia, and interior Australia generate almost no runoff in most years. Two places with the same annual rainfall can also have very different fluxes: in a cool highland, much of the rain becomes runoff or recharge; in a hot lowland, most returns to the air. Energy, not rainfall alone, sets the split, which is why hydrologists compare precipitation with potential evapotranspiration — the water the atmosphere could take if water were freely available.",
+     "body": "Fluxes are rates of transfer: precipitation, evaporation, transpiration from plants, infiltration into soil, percolation to groundwater, surface runoff, streamflow, and groundwater discharge back to rivers and wetlands. Globally, evaporation from the oceans exceeds precipitation over the oceans, and the surplus vapour is carried over land, where precipitation exceeds evaporation; runoff and groundwater flow return the difference to the sea. That net land-to-ocean transfer is a long-term global water-balance term, not by itself the renewable supply of any particular basin: internally drained basins can receive renewable inflow without surface export to the sea, and storage change, reuse and evapotranspiration separate basin supply from ocean discharge. Its geography is sharply uneven. The Amazon, Congo, and the great monsoon-fed rivers of South and Southeast Asia carry a disproportionate share of global runoff from a modest share of land area, while large parts of North Africa, the Arabian Peninsula, Central Asia, and interior Australia generate almost no runoff in most years. Two places with the same annual rainfall can also have very different fluxes: in a cool highland, much of the rain becomes runoff or recharge; in a hot lowland, most returns to the air. Energy, not rainfall alone, sets the split, which is why hydrologists compare precipitation with potential evapotranspiration — the water the atmosphere could take if water were freely available.",
      "sourceRefs": [
       "usgs-water",
       "davie-quinn-2019"
@@ -194,7 +194,7 @@
      "normalization": "Categorical highlight only; no rates are encoded by colour, so no normalization applies. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
      "classBreaks": "No class breaks. Locator assignment: major runoff-generating humid tropical and monsoon basins — Brazil, Dem. Rep. Congo, India, Bangladesh, Myanmar, Indonesia; large low-runoff drylands — Libya, Algeria, Saudi Arabia, Kazakhstan, Australia. Whole-country highlights locate the region; runoff is not shaded by country.",
      "claim": "Renewable freshwater flux is concentrated in humid tropical and monsoon basins and scarce across large drylands.",
-     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, geometry reproduced from that commit), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Schematic lines drawn for this course, not taken from a separate geometry dataset, mark the Kashmir Line of Control with a dash-dot line (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary with dashed claim lines; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed or dash-dot lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth",
       "oki-kanae-2006"
@@ -402,15 +402,15 @@
      ]
     },
     {
-     "question": "Two basins have equal rain and negligible storage change and transfers. Why does the cooler basin yield more runoff?",
+     "question": "Two basins have equal rain, negligible storage change and transfers, and no upstream inflow or groundwater exchange. Why can the cooler basin yield more runoff?",
      "options": [
       "Cold air holds more water vapour",
       "Less of its rain is evaporated",
       "Its rivers flow over flatter ground",
-      "Its rocks release stored water"
+      "Its rocks release large volumes of stored water"
      ],
      "answerIndex": 1,
-     "explanation": "Lower potential evapotranspiration in cool highlands leaves a larger share of precipitation as runoff or recharge.",
+     "explanation": "With boundary flows and storage held comparable, lower actual evapotranspiration leaves more of the same rainfall for runoff. Potential demand alone would not establish that actual loss.",
      "claimRef": "hydrologic-cycle-spatial-system:fluxes-the-moves-between-stores",
      "sourceRefs": [
       "usgs-water",
@@ -453,7 +453,7 @@
     "language": "python",
     "snippet": "def runoff_volume(precip_mm, et_mm, storage_change_mm, area_km2):\n    runoff_mm = precip_mm - et_mm - storage_change_mm\n    volume_m3 = (runoff_mm / 1000) * area_km2 * 1e6\n    return runoff_mm, volume_m3\nprint(runoff_volume(900, 650, 0, 500)) # (250, 125000000.0)",
     "sourceRefs": [
-     "synthesis"
+     "constructed-hydrologic-cycle-spatial-system"
     ]
    },
    "sources": [
@@ -502,11 +502,11 @@
     {
      "id": "natural-earth",
      "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
-     "locator": "Admin 0 Countries basemap.",
-     "vintage": "Public domain. Dataset version not recorded in the source record (see boundary note)."
+     "locator": "De facto country geometry; join by country name or alias. The course adds schematic lines, hatching and the Crimea fill override. Overlay vertices in longitude, latitude order in degrees: kashmir-loc (74.0, 32.9), (74.2, 33.6), (74.8, 34.1), (75.7, 34.4), (76.8, 35.0). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (36.9, 49.9), (37.6, 48.9), (38.4, 48.2), (39.6, 47.9). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line at this level of detail; that omission has no legal meaning. Point markers: for a place with a basemap polygon the marker sits at the centre of its largest ring (circular-mean longitude, mean latitude of that ring's vertices); for a place with no 110m polygon the course supplies an approximate point (longitude, latitude in degrees): Kiribati (172.97, 1.43); Tuvalu (179.2, -8.52); Maldives (73.51, 4.18); Marshall Islands (171.27, 7.12); Singapore (103.85, 1.29); Vanuatu (168.31, -17.74). Markers are locators only, not boundaries.",
+     "vintage": "Public domain. Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022 (see boundary note)."
     },
     {
-     "id": "synthesis",
+     "id": "constructed-hydrologic-cycle-spatial-system",
      "citation": "Original illustrative examples constructed for this unit (teaching data, not measured values).",
      "locator": "Constructed material in this unit: exercises, the original code snippet and its illustrative input values, original illustrative wording; figures are illustrative teaching data, not measured values.",
      "vintage": "Constructed for this unit; no external dataset vintage"
@@ -756,7 +756,7 @@
      "normalization": "Categorical highlight of host countries; no flow rates encoded by colour. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
      "classBreaks": "No class breaks. Locator assignment: Amazon and Paraná — Brazil; Congo — Dem. Rep. Congo; Brahmaputra — Bangladesh; White Nile through the Sudd — South Sudan; Todd River — Australia; snowmelt-fed rivers of Central Asia — Kazakhstan. Basin extents are not drawn, and each country locates only part of a shared basin.",
      "claim": "Six host countries locate rivers whose size, storage and climate rhythm give contrasting hydrographs. Basin outlines and flows are not drawn.",
-     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, geometry reproduced from that commit), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Schematic lines drawn for this course, not taken from a separate geometry dataset, mark the Kashmir Line of Control with a dash-dot line (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary with dashed claim lines; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed or dash-dot lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth",
       "davie-quinn-2019"
@@ -785,32 +785,32 @@
      "claim": "In this example the flashy basin peaks earlier and at a higher discharge.",
      "boundaryPolicy": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
      "sourceRefs": [
-      "synthesis"
+      "constructed-drainage-basins-streamflow"
      ],
      "chartData": [
       {
        "label": "Flashy basin peak (hour 3)",
        "value": 85,
        "unit": "m3/s, illustrative",
-       "sourceRef": "synthesis"
+       "sourceRef": "constructed-drainage-basins-streamflow"
       },
       {
        "label": "Flashy basin flow (hour 12)",
        "value": 12,
        "unit": "m3/s, illustrative",
-       "sourceRef": "synthesis"
+       "sourceRef": "constructed-drainage-basins-streamflow"
       },
       {
        "label": "Storage-rich basin peak (hour 10)",
        "value": 38,
        "unit": "m3/s, illustrative",
-       "sourceRef": "synthesis"
+       "sourceRef": "constructed-drainage-basins-streamflow"
       },
       {
        "label": "Storage-rich basin flow (hour 24)",
        "value": 20,
        "unit": "m3/s, illustrative",
-       "sourceRef": "synthesis"
+       "sourceRef": "constructed-drainage-basins-streamflow"
       }
      ],
      "altText": "The flashy basin peaks at 85 m³/s in hour 3 and flows at 12 m³/s in hour 12. The storage-rich basin peaks at 38 m³/s in hour 10 and flows at 20 m³/s in hour 24.",
@@ -942,7 +942,7 @@
     {
      "question": "A gauge converts river stage to discharge. Why are its extreme-flood values especially uncertain?",
      "options": [
-      "Stage is recorded less often as rivers rise",
+      "Stage is recorded less often as rivers rise in flood",
       "Discharge falls as stage rises in a flood",
       "Rainfall replaces stage in the conversion",
       "The rating curve is stretched beyond its data"
@@ -1054,7 +1054,7 @@
     "language": "python",
     "snippet": "def peak_and_recession(flows):\n    peak = max(flows)\n    hour = flows.index(peak)\n    later = peak * 0.5 ** 3 # 9 h later, halving every 3 h\n    return peak, hour, round(later, 1)\nprint(peak_and_recession([5, 8, 30, 85, 40, 18, 12])) # (85, 3, 10.6)",
     "sourceRefs": [
-     "synthesis"
+     "constructed-drainage-basins-streamflow"
     ]
    },
    "sources": [
@@ -1085,11 +1085,11 @@
     {
      "id": "natural-earth",
      "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
-     "locator": "Admin 0 Countries basemap.",
-     "vintage": "Public domain. Dataset version not recorded in the source record (see boundary note)."
+     "locator": "De facto country geometry; join by country name or alias. The course adds schematic lines, hatching and the Crimea fill override. Overlay vertices in longitude, latitude order in degrees: kashmir-loc (74.0, 32.9), (74.2, 33.6), (74.8, 34.1), (75.7, 34.4), (76.8, 35.0). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (36.9, 49.9), (37.6, 48.9), (38.4, 48.2), (39.6, 47.9). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line at this level of detail; that omission has no legal meaning. Point markers: for a place with a basemap polygon the marker sits at the centre of its largest ring (circular-mean longitude, mean latitude of that ring's vertices); for a place with no 110m polygon the course supplies an approximate point (longitude, latitude in degrees): Kiribati (172.97, 1.43); Tuvalu (179.2, -8.52); Maldives (73.51, 4.18); Marshall Islands (171.27, 7.12); Singapore (103.85, 1.29); Vanuatu (168.31, -17.74). Markers are locators only, not boundaries.",
+     "vintage": "Public domain. Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022 (see boundary note)."
     },
     {
-     "id": "synthesis",
+     "id": "constructed-drainage-basins-streamflow",
      "citation": "Original illustrative examples constructed for this unit (teaching data, not measured values).",
      "locator": "Constructed material in this unit: exercises, chart/diagram values, the original code snippet and its illustrative input values; figures are illustrative teaching data, not measured values.",
      "vintage": "Constructed for this unit; no external dataset vintage"
@@ -1341,7 +1341,7 @@
      "normalization": "Categorical highlight by country group; no depletion rates encoded by colour. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
      "classBreaks": "No class breaks. Locator assignment: Ogallala — United States of America; North China Plain — China; Nubian Sandstone — Egypt, Libya, Sudan, Chad. Aquifer extents are not drawn; highlights locate the system by host country.",
      "claim": "Recharge relative to pumping decides whether groundwater use is harvest or mining. Highlights locate host countries; aquifer extents are not drawn.",
-     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, geometry reproduced from that commit), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Schematic lines drawn for this course, not taken from a separate geometry dataset, mark the Kashmir Line of Control with a dash-dot line (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary with dashed claim lines; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed or dash-dot lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth",
       "famiglietti-2014"
@@ -1368,7 +1368,7 @@
      "normalization": "Categorical highlight only; no trend value, rate or direction is encoded by colour. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
      "classBreaks": "No class breaks and no legend classes. Locator assignment: storage loss — India (northwest), China (north), Saudi Arabia (Arabian aquifer), United States of America (Central Valley and southern High Plains); storage gain in part of the country — Brazil, Australia. Highlights do not show direction or magnitude.",
      "claim": "Host countries locate regions discussed in Rodell et al. (2018), some losing and some gaining stored water over 2002-2016. Trends are regional, not national, and no trend grid is drawn.",
-     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, geometry reproduced from that commit), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Schematic lines drawn for this course, not taken from a separate geometry dataset, mark the Kashmir Line of Control with a dash-dot line (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary with dashed claim lines; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed or dash-dot lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "rodell-2018",
       "natural-earth"
@@ -1574,7 +1574,7 @@
     {
      "question": "How does a confined artesian aquifer differ from an unconfined one?",
      "options": [
-      "Its upper surface is a free water table",
+      "Its upper surface is a free, unconfined water table",
       "Its water occupies open fractures",
       "Its recharge enters evenly from above",
       "Its well water rises above the aquifer top"
@@ -1623,7 +1623,7 @@
     "language": "python",
     "snippet": "def storage_change(recharge, discharge, pumping):\n    return recharge - discharge - pumping\ndef storage_loss(area_km2, decline_m, specific_yield):\n    return area_km2 * 1e6 * decline_m * specific_yield / 1e6 # million m3\nprint(storage_change(40, 15, 55)) # -30 million m3/yr\nprint(storage_loss(200, 0.8, 0.12)) # 19.2 million m3/yr",
     "sourceRefs": [
-     "synthesis"
+     "constructed-groundwater-aquifers-depletion"
     ]
    },
    "sources": [
@@ -1666,11 +1666,11 @@
     {
      "id": "natural-earth",
      "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
-     "locator": "Admin 0 Countries basemap.",
-     "vintage": "Public domain. Dataset version not recorded in the source record (see boundary note)."
+     "locator": "De facto country geometry; join by country name or alias. The course adds schematic lines, hatching and the Crimea fill override. Overlay vertices in longitude, latitude order in degrees: kashmir-loc (74.0, 32.9), (74.2, 33.6), (74.8, 34.1), (75.7, 34.4), (76.8, 35.0). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (36.9, 49.9), (37.6, 48.9), (38.4, 48.2), (39.6, 47.9). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line at this level of detail; that omission has no legal meaning. Point markers: for a place with a basemap polygon the marker sits at the centre of its largest ring (circular-mean longitude, mean latitude of that ring's vertices); for a place with no 110m polygon the course supplies an approximate point (longitude, latitude in degrees): Kiribati (172.97, 1.43); Tuvalu (179.2, -8.52); Maldives (73.51, 4.18); Marshall Islands (171.27, 7.12); Singapore (103.85, 1.29); Vanuatu (168.31, -17.74). Markers are locators only, not boundaries.",
+     "vintage": "Public domain. Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022 (see boundary note)."
     },
     {
-     "id": "synthesis",
+     "id": "constructed-groundwater-aquifers-depletion",
      "citation": "Original illustrative examples constructed for this unit (teaching data, not measured values).",
      "locator": "Constructed material in this unit: the original code snippet and its illustrative input values; figures are illustrative teaching data, not measured values.",
      "vintage": "Constructed for this unit; no external dataset vintage"
@@ -1831,7 +1831,7 @@
      "sourceRefs": [
       "icpdr-tnmn",
       "un-wwdr-2024",
-      "synthesis"
+      "constructed-transboundary-rivers"
      ]
     },
     {
@@ -1839,7 +1839,7 @@
      "body": "A practical agreement starts with a shared record. Specify where gauges sit, how withdrawals are measured and how operators report storage. Next, test the allocation against drought. In the exercise below, fixed annual claims add to 50 cubic kilometres. A year yielding 35 leaves a gap of 15. A proportional division shares the shortfall but may still leave some communities below their basic needs. Set aside environmental flows and discuss priorities before dividing the available balance.\n\nConsider sharing benefits as well as water. Power sales, flood control, navigation and trade can give parties a reason to agree even when they want the same unit of water at different times. A standing technical team can keep records across changes of government and flag a proposed release that would disrupt seasonal fishing. None of these measures removes power differences. A downstream state might finance a project while an upstream operator controls its gates.",
      "sourceRefs": [
       "un-wwdr-2024",
-      "synthesis",
+      "constructed-transboundary-rivers",
       "icpdr-tnmn"
      ]
     },
@@ -1922,7 +1922,7 @@
      "normalization": "One categorical locator highlight per selected country.",
      "classBreaks": "One locator highlight. Nile — Ethiopia, Sudan, Egypt; Mekong — China, Myanmar, Laos, Thailand, Cambodia, Vietnam; Danube — Germany, Austria, Hungary, Romania, Ukraine; Colorado — United States of America, Mexico.",
      "claim": "Country highlights locate the examples without drawing catchments or identifying treaty members.",
-     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, geometry reproduced from that commit), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Schematic lines drawn for this course, not taken from a separate geometry dataset, mark the Kashmir Line of Control with a dash-dot line (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary with dashed claim lines; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed or dash-dot lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth",
       "un-wwdr-2024"
@@ -1983,7 +1983,7 @@
      "front": "What is paper water?",
      "back": "An allocation that exceeds the supply available for delivery.",
      "sourceRefs": [
-      "synthesis"
+      "constructed-transboundary-rivers"
      ]
     },
     {
@@ -2065,7 +2065,7 @@
      "explanation": "A wet record overstates the flow available in drier years.",
      "claimRef": "transboundary-rivers:the-danube-and-the-colorado-institutions-that-bind",
      "sourceRefs": [
-      "synthesis"
+      "constructed-transboundary-rivers"
      ]
     },
     {
@@ -2081,7 +2081,7 @@
      "claimRef": "transboundary-rivers:the-danube-and-the-colorado-institutions-that-bind",
      "sourceRefs": [
       "icpdr-tnmn",
-      "synthesis"
+      "constructed-transboundary-rivers"
      ]
     },
     {
@@ -2158,7 +2158,7 @@
      "rubric": "Credit: shortfall identified; proportional deliveries 21/14; comment on who bears drought risk under each rule.",
      "modelAnswer": "Fixed shares claim 50 km³ against 35 available — 15 km³ of paper water needing a shortage rule. Proportional 60/40 shares deliver 21 and 14 km³, spreading drought risk by design.",
      "sourceRefs": [
-      "synthesis"
+      "constructed-transboundary-rivers"
      ]
     },
     {
@@ -2167,7 +2167,7 @@
      "rubric": "Link storage timing to downstream use and name two relevant measurements.",
      "modelAnswer": "Holding water back through planting could leave farms short even if annual releases are unchanged. Compare monthly releases and downstream deliveries against the planting calendar.",
      "sourceRefs": [
-      "synthesis",
+      "constructed-transboundary-rivers",
       "swain-1997"
      ]
     }
@@ -2202,8 +2202,8 @@
     {
      "id": "natural-earth",
      "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
-     "locator": "Admin 0 Countries basemap.",
-     "vintage": "Public domain. Dataset version not recorded in the source record (see boundary note)."
+     "locator": "De facto country geometry; join by country name or alias. The course adds schematic lines, hatching and the Crimea fill override. Overlay vertices in longitude, latitude order in degrees: kashmir-loc (74.0, 32.9), (74.2, 33.6), (74.8, 34.1), (75.7, 34.4), (76.8, 35.0). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (36.9, 49.9), (37.6, 48.9), (38.4, 48.2), (39.6, 47.9). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line at this level of detail; that omission has no legal meaning. Point markers: for a place with a basemap polygon the marker sits at the centre of its largest ring (circular-mean longitude, mean latitude of that ring's vertices); for a place with no 110m polygon the course supplies an approximate point (longitude, latitude in degrees): Kiribati (172.97, 1.43); Tuvalu (179.2, -8.52); Maldives (73.51, 4.18); Marshall Islands (171.27, 7.12); Singapore (103.85, 1.29); Vanuatu (168.31, -17.74). Markers are locators only, not boundaries.",
+     "vintage": "Public domain. Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022 (see boundary note)."
     },
     {
      "id": "nile-basin-cfa-2024",
@@ -2212,7 +2212,7 @@
      "vintage": "13 October 2024"
     },
     {
-     "id": "synthesis",
+     "id": "constructed-transboundary-rivers",
      "citation": "Original illustrative examples constructed for this unit (teaching data, not measured values).",
      "locator": "Constructed material in this unit: exercises, original illustrative wording; figures are illustrative teaching data, not measured values.",
      "vintage": "Constructed for this unit; no external dataset vintage"
@@ -2371,7 +2371,7 @@
     },
     {
      "heading": "Lake Chad: variability is the system",
-     "body": "Lake Chad, shared by Chad, Niger, Nigeria, and Cameroon at the edge of the Sahara, shrank dramatically from the 1960s to the 1980s as Sahel rainfall fell and irrigation withdrawals from its tributaries, especially the Chari–Logone system, grew. The visible extent depends on whether an observer includes flooded vegetation as well as open water. The lake expands in wetter years, and its shallow southern pool, marshes, and seasonally flooded margins support fishing, recession farming, and pastoralism for millions. Attributing change requires care: rainfall variability over the basin explains much of the level record, withdrawals add a growing human term, and proposals to transfer water from the Congo basin raise cost, ecological, and political questions that a shoreline photograph cannot answer. For the Lake Chad Basin Commission's member states, the practical issues are managing variable fisheries and farmland on exposed bed, cross-border movement of people and herds as water shifts, and security in a region where livelihood stress and armed groups interact — hydrology as one strand, not a single-cause story.",
+     "body": "Lake Chad, shared by Chad, Niger, Nigeria, and Cameroon at the edge of the Sahara, shrank dramatically from the 1960s to the 1980s as Sahel rainfall fell and irrigation withdrawals from its tributaries, especially the Chari–Logone system, grew. The visible extent depends on whether an observer includes flooded vegetation as well as open water. The lake expands in wetter years, and its shallow southern pool, marshes, and seasonally flooded margins support fishing, recession farming, and pastoralism for millions. Attributing change requires care: rainfall variability, withdrawals and other basin changes are candidate drivers whose shares need a dated basin attribution study; this lesson does not apportion them, and proposals to transfer water from the Congo basin raise cost, ecological, and political questions that a shoreline photograph cannot answer. For the Lake Chad Basin Commission's member states, the practical issues are managing variable fisheries and farmland on exposed bed, cross-border movement of people and herds as water shifts, and security in a region where livelihood stress and armed groups interact — hydrology as one strand, not a single-cause story.",
      "sourceRefs": [
       "davie-quinn-2019",
       "un-wwdr-2024"
@@ -2379,7 +2379,7 @@
     },
     {
      "heading": "The Aral Sea: diversion made visible",
-     "body": "The Aral Sea illustrates the effects of upstream diversion on a terminal lake. From the 1960s, Soviet irrigation expansion diverted the Amu Darya and Syr Darya to cotton in Uzbekistan, Turkmenistan, and Kazakhstan; inflow collapsed, the lake split into northern and southern remnants, salinity rose beyond the tolerance of its fishery, and the exposed bed became a source of salt and dust storms affecting regional health and agriculture. The North Aral in Kazakhstan is the partial-restoration case in this unit: the Kokaral dam (2005) was built to retain Syr Darya inflow to the northern remnant, raising its level and letting part of the fishery return. It shows that holding inflow in a smaller basin can restore part of a terminal lake. The southern remnants in Uzbekistan continue to shrink and salinise, and the eastern basin has at times dried almost completely. The Aral teaches the arithmetic of terminal lakes without euphemism: evaporative loss is surface area times evaporation depth over the period. Either factor can change. If losses exceed inputs; the lake contracts until evaporation volume, together with seepage and any outflow, balances reduced inflow plus direct precipitation and groundwater input. Shoreline works alone do not change that balance; recovery depends on inflow, or on holding inflow in a smaller basin.",
+     "body": "The Aral Sea illustrates the effects of upstream diversion on a terminal lake. From the 1960s, Soviet irrigation expansion diverted the Amu Darya and Syr Darya to cotton in Uzbekistan, Turkmenistan, and Kazakhstan; inflow collapsed, the lake split into northern and southern remnants, salinity rose beyond the tolerance of its fishery, and the exposed bed became a source of salt and dust storms affecting regional health and agriculture. The North Aral in Kazakhstan is the partial-restoration case in this unit: the Kokaral dam (2005) was built to retain Syr Darya inflow to the northern remnant, raising its level and letting part of the fishery return. It shows that holding inflow in a smaller basin can restore part of a terminal lake. The southern remnants in Uzbekistan continue to shrink and salinise, and the eastern basin has at times dried almost completely. The Aral teaches the arithmetic of terminal lakes without euphemism: evaporative loss is surface area times evaporation depth over the period. Either factor can change. If losses exceed inputs, the lake contracts until evaporation volume, together with seepage and any outflow, balances reduced inflow plus direct precipitation and groundwater input. Shoreline works alone do not change that balance; recovery depends on the whole balance: more inflow, less evaporation or seepage, more direct precipitation, or holding inflow in a smaller basin can each move it.",
      "sourceRefs": [
       "micklin-2016",
       "davie-quinn-2019"
@@ -2387,7 +2387,7 @@
     },
     {
      "heading": "Great Lakes and Tonlé Sap: stability and pulse",
-     "body": "The Laurentian Great Lakes — Superior, Michigan, Huron, Erie, Ontario — drain through the St. Lawrence. Water quantity is managed chiefly by the eight Great Lakes states and the provinces of Ontario and Québec under the Great Lakes–St. Lawrence River Basin Sustainable Water Resources Agreement, signed 13 December 2005, implemented in the United States through the companion interstate compact, effective 8 December 2008; together they generally prohibit new or increased diversions out of the basin, with limited exceptions. (The separate Canada–United States Great Lakes Water Quality Agreement, first signed in 1972 and amended in 2012, concerns water quality, not diversion quantity.) Their problems are less about quantity than quality and ecology: nutrient-driven algal blooms in Lake Erie from agricultural runoff, invasive species arriving through shipping and canals, legacy industrial contamination, and level fluctuations that alternately flood and strand shorelines.\n\nDuring the monsoon the rising Mekong can reverse flow in Cambodia’s Tonlé Sap River. The lake expands into surrounding forests, opening up nursery habitat for fish. Compare dry-season images with dry-season images in other years to separate seasonal flooding from a longer shift in area. Upstream Mekong dams that flatten the flood pulse, plus local fishing pressure and floodplain conversion, threaten that productivity — a case where the valuable variable is not mean level but the seasonal amplitude and timing of inundation.",
+     "body": "The Laurentian Great Lakes — Superior, Michigan, Huron, Erie, Ontario — drain through the St. Lawrence. Water quantity is managed chiefly by the eight Great Lakes states and the provinces of Ontario and Québec under the Great Lakes–St. Lawrence River Basin Sustainable Water Resources Agreement, signed 13 December 2005, implemented in the United States through the companion interstate compact, effective 8 December 2008; together they generally prohibit new or increased diversions out of the basin, with limited exceptions. (The separate Canada–United States Great Lakes Water Quality Agreement, first signed in 1972 and amended in 2012, concerns water quality, not diversion quantity.) Their problems are less about quantity than quality and ecology: nutrient-driven algal blooms in Lake Erie from agricultural runoff, invasive species arriving through shipping and canals, legacy industrial contamination, and level fluctuations that alternately flood and strand shorelines.\n\nDuring the monsoon the rising Mekong can reverse flow in Cambodia’s Tonlé Sap River. The lake expands into surrounding forests, opening up nursery habitat for fish. Compare dry-season images with dry-season images in other years to separate seasonal flooding from a longer shift in area. Changes that flatten the flood pulse, together with local fishing pressure and floodplain conversion, are pressures to investigate for that productivity; their relative effects need Mekong-specific evidence and are not apportioned here — a case where the valuable variable is not mean level but the seasonal amplitude and timing of inundation.",
      "sourceRefs": [
       "epa-great-lakes",
       "ijc-glwqa",
@@ -2473,7 +2473,7 @@
    "maps": [
     {
      "id": "u5-four-lakes",
-     "title": "Four lake regimes on one map",
+     "title": "Four lake systems with contrasting water balances",
      "kind": "locator",
      "dataSource": "Natural Earth 110m Admin 0 Countries (locator highlights); regime characterisation from Pekel et al. (2016). Country highlights are locators only; river, lake and physical extents are described in the text and are not drawn as separate linework.",
      "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap. No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
@@ -2482,7 +2482,7 @@
      "normalization": "Categorical highlight of host countries; lake areas not encoded by colour. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
      "classBreaks": "No class breaks. Locator assignment: Lake Chad — Chad, Niger, Nigeria, Cameroon; Aral Sea — Kazakhstan, Uzbekistan; Great Lakes — United States of America, Canada; Tonlé Sap — Cambodia. Lake extents are not drawn.",
      "claim": "Four lake systems have contrasting water balances: shallow Lake Chad, the terminal Aral Sea, the outlet-drained Great Lakes and the flood-pulse Tonlé Sap. Lake extents are not drawn.",
-     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, geometry reproduced from that commit), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Schematic lines drawn for this course, not taken from a separate geometry dataset, mark the Kashmir Line of Control with a dash-dot line (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary with dashed claim lines; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed or dash-dot lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "natural-earth",
       "pekel-2016"
@@ -2498,7 +2498,7 @@
       "Canada",
       "Cambodia"
      ],
-     "altText": "Four lake regimes on one map. Four lake systems have contrasting water balances: shallow Lake Chad, the terminal Aral Sea, the outlet-drained Great Lakes and the flood-pulse Tonlé Sap. Lake extents are not drawn. Highlighted: Chad, Niger, Nigeria, Cameroon, Kazakhstan, Uzbekistan, United States of America, Canada, Cambodia.",
+     "altText": "Four lake systems with contrasting water balances. Four lake systems have contrasting water balances: shallow Lake Chad, the terminal Aral Sea, the outlet-drained Great Lakes and the flood-pulse Tonlé Sap. Lake extents are not drawn. Highlighted: Chad, Niger, Nigeria, Cameroon, Kazakhstan, Uzbekistan, United States of America, Canada, Cambodia.",
      "accessibility": "The text alternative names the highlighted countries so that identification does not depend on colour."
     },
     {
@@ -2643,15 +2643,15 @@
      ]
     },
     {
-     "question": "Lake Chad's level record is best attributed to which combination?",
+     "question": "Which statement about Lake Chad's level record is defensible from this lesson?",
      "options": [
-      "Rainfall variability and tributary withdrawals",
-      "Glacier retreat and deeper outlet channels",
-      "Sediment infilling and coastal subsidence",
-      "Dam removal and falling evaporation"
+      "Rainfall variability and withdrawals are candidate drivers whose shares need a dated basin study",
+      "Glacier retreat and deeper outlet channels explain the whole record",
+      "Sediment infilling and coastal subsidence explain the whole record",
+      "Dam removal and falling evaporation explain the whole record"
      ],
      "answerIndex": 0,
-     "explanation": "Sahel rainfall decline explains much of the record; withdrawals add a growing human contribution, so single-cause attributions in either direction fail.",
+     "explanation": "The lesson names candidate drivers but does not apportion them; that requires a dated basin attribution study.",
      "claimRef": "lakes-wetlands-inland-seas:lake-chad-variability-is-the-system",
      "sourceRefs": [
       "davie-quinn-2019",
@@ -2708,7 +2708,7 @@
     {
      "question": "Why can a wetland decline despite protection of its mapped boundary?",
      "options": [
-      "Its mapped area determines its climate",
+      "Its mapped area determines its local climate regime",
       "Its soils store more water once drained",
       "Its plants need salt water to survive",
       "Its ecology depends on when water arrives"
@@ -2814,8 +2814,8 @@
     {
      "id": "natural-earth",
      "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
-     "locator": "Admin 0 Countries basemap.",
-     "vintage": "Public domain. Dataset version not recorded in the source record (see boundary note)."
+     "locator": "De facto country geometry; join by country name or alias. The course adds schematic lines, hatching and the Crimea fill override. Overlay vertices in longitude, latitude order in degrees: kashmir-loc (74.0, 32.9), (74.2, 33.6), (74.8, 34.1), (75.7, 34.4), (76.8, 35.0). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (36.9, 49.9), (37.6, 48.9), (38.4, 48.2), (39.6, 47.9). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line at this level of detail; that omission has no legal meaning. Point markers: for a place with a basemap polygon the marker sits at the centre of its largest ring (circular-mean longitude, mean latitude of that ring's vertices); for a place with no 110m polygon the course supplies an approximate point (longitude, latitude in degrees): Kiribati (172.97, 1.43); Tuvalu (179.2, -8.52); Maldives (73.51, 4.18); Marshall Islands (171.27, 7.12); Singapore (103.85, 1.29); Vanuatu (168.31, -17.74). Markers are locators only, not boundaries.",
+     "vintage": "Public domain. Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022 (see boundary note)."
     },
     {
      "id": "gsgp-2005",
@@ -2968,7 +2968,7 @@
       "mekonnen-hoekstra-2016",
       "un-wwdr-2024",
       "fao-sdg642",
-      "synthesis"
+      "constructed-water-scarcity-access"
      ]
     },
     {
@@ -2981,7 +2981,7 @@
     },
     {
      "heading": "Economic scarcity: water present, access absent",
-     "body": "Many districts in sub-Saharan Africa, and poor districts in water-rich countries elsewhere, face economic scarcity: renewable water exists, but infrastructure, finance, maintenance, and institutions do not deliver safe supply. The symptoms are time and health rather than empty rivers — hours spent collecting water, disproportionately by women and girls; reliance on unprotected sources; intermittent piped supply that forces household storage and contamination. Global monitoring by the WHO/UNICEF Joint Monitoring Programme tracks safely managed drinking water and sanitation at national and rural/urban level. The 2025 household report covers 2000–2024. The comparison here keeps the 2022 reference year for both water resources and drinking-water access. National and rural/urban monitoring cannot by itself locate deficits inside particular informal settlements of otherwise water-abundant cities; that requires settlement-level study. Economic scarcity also has a quality dimension: arsenic in Bengal delta groundwater, fluoride in parts of the East African Rift, and industrial pollution in mining regions render present water unsafe. Remedies here are investment, maintenance systems, water-quality protection, and accountable utilities — building another dam does nothing for a broken handpump network or an unchlorinated supply.",
+     "body": "Many districts in sub-Saharan Africa, and poor districts in water-rich countries elsewhere, face economic scarcity: renewable water exists, but infrastructure, finance, maintenance, and institutions do not deliver safe supply. The symptoms are time and health rather than empty rivers — hours spent collecting water, disproportionately by women and girls; reliance on unprotected sources; intermittent piped supply that forces household storage and contamination. Global monitoring by the WHO/UNICEF Joint Monitoring Programme tracks safely managed drinking water and sanitation at national and rural/urban level. The 2025 household report covers 2000–2024. No country values are plotted here: the locator names countries for investigation, and any comparison of renewable water with drinking-water access must state the reference year and definitions for both indicators before values are compared. National and rural/urban monitoring cannot by itself locate deficits inside particular informal settlements of otherwise water-abundant cities; that requires settlement-level study. Economic scarcity also has a quality dimension: arsenic in Bengal delta groundwater, fluoride in parts of the East African Rift, and industrial pollution in mining regions render present water unsafe. Remedies here are investment, maintenance systems, water-quality protection, and accountable utilities — building another dam does nothing for a broken handpump network or an unchlorinated supply.",
      "sourceRefs": [
       "who-jmp-2024",
       "un-wwdr-2024",
@@ -3086,7 +3086,7 @@
      "normalization": "Categorical locator. No statistics are encoded.",
      "classBreaks": "One locator highlight. Saudi Arabia, Egypt, Pakistan, India, Nigeria, Democratic Republic of the Congo, Ethiopia, Brazil.",
      "claim": "For each country, ask how renewable water per person could differ from household access to safe drinking water. The highlights locate countries without showing indicator values.",
-     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, geometry reproduced from that commit), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Schematic lines drawn for this course, not taken from a separate geometry dataset, mark the Kashmir Line of Control with a dash-dot line (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary with dashed claim lines; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed or dash-dot lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "fao-aquastat",
       "natural-earth",
@@ -3298,15 +3298,15 @@
      ]
     },
     {
-     "question": "A drought restriction begins and metered residential use halves within months. Available supply is unchanged. Which conclusion follows?",
+     "question": "A drought restriction begins. Metered residential use halves within months, while unmetered use, substitution to private wells and unmet demand are not measured. Which conclusion follows?",
      "options": [
-      "A new source filled the supply gap",
+      "Total household demand fell by half",
+      "Metered residential use fell, but total household demand is not established",
       "Each district halved its withdrawals",
-      "Reservoir capacity fell by half",
-      "Total household demand fell rapidly"
+      "The restriction caused the whole measured fall in residential use"
      ],
-     "answerIndex": 3,
-     "explanation": "Aggregate use fell. The figures do not isolate the effect of the restriction or give district changes.",
+     "answerIndex": 1,
+     "explanation": "Only the metered component is observed. Unmetered use, substitution and unmet demand could offset part of the fall, and the timing alone does not prove the restriction caused all of it.",
      "claimRef": "water-scarcity-access:who-gets-water-allocation-inside-societies",
      "sourceRefs": [
       "mekonnen-hoekstra-2016",
@@ -3381,7 +3381,7 @@
     "language": "python",
     "snippet": "def scarcity(renewable_km3, env_flow_km3, demand_km3, population):\n    per_capita = renewable_km3 * 1e9 / population\n    ratio = demand_km3 / (renewable_km3 - env_flow_km3)\n    return per_capita, round(ratio, 2)\nprint(scarcity(12, 3, 10, 8_000_000)) # (1500.0, 1.11)",
     "sourceRefs": [
-     "synthesis"
+     "constructed-water-scarcity-access"
     ]
    },
    "sources": [
@@ -3424,8 +3424,8 @@
     {
      "id": "natural-earth",
      "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
-     "locator": "Admin 0 Countries basemap.",
-     "vintage": "Public domain. Dataset version not recorded in the source record (see boundary note)."
+     "locator": "De facto country geometry; join by country name or alias. The course adds schematic lines, hatching and the Crimea fill override. Overlay vertices in longitude, latitude order in degrees: kashmir-loc (74.0, 32.9), (74.2, 33.6), (74.8, 34.1), (75.7, 34.4), (76.8, 35.0). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (36.9, 49.9), (37.6, 48.9), (38.4, 48.2), (39.6, 47.9). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line at this level of detail; that omission has no legal meaning. Point markers: for a place with a basemap polygon the marker sits at the centre of its largest ring (circular-mean longitude, mean latitude of that ring's vertices); for a place with no 110m polygon the course supplies an approximate point (longitude, latitude in degrees): Kiribati (172.97, 1.43); Tuvalu (179.2, -8.52); Maldives (73.51, 4.18); Marshall Islands (171.27, 7.12); Singapore (103.85, 1.29); Vanuatu (168.31, -17.74). Markers are locators only, not boundaries.",
+     "vintage": "Public domain. Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022 (see boundary note)."
     },
     {
      "id": "fao-sdg642",
@@ -3440,7 +3440,7 @@
      "vintage": "2023 report (published 5 July 2023), with 2022 estimates. JMP revises its series in later editions, so later editions may give different 2022 values."
     },
     {
-     "id": "synthesis",
+     "id": "constructed-water-scarcity-access",
      "citation": "Original illustrative examples constructed for this unit (teaching data, not measured values).",
      "locator": "Constructed material in this unit: the original code snippet and its illustrative input values; figures are illustrative teaching data, not measured values.",
      "vintage": "Constructed for this unit; no external dataset vintage"
@@ -3448,7 +3448,8 @@
     {
      "id": "jmp-2025",
      "citation": "WHO/UNICEF Joint Monitoring Programme (2025). Progress on household drinking water, sanitation and hygiene 2000–2024: special focus on inequalities.",
-     "locator": "August 2025 report, monitoring period. https://washdata.org/reports/jmp-2025-wash-households"
+     "locator": "August 2025 report, monitoring period 2000-2024. https://washdata.org/reports/jmp-2025-wash-households",
+     "vintage": "2025 report; monitoring period 2000-2024"
     }
    ],
    "lecture": {
@@ -3581,7 +3582,7 @@
     },
     {
      "heading": "Sediment: the downstream cost that arrives slowly",
-     "body": "Rivers carry sediment as surely as water, and dams trap it. Reservoirs fill with silt at rates that shorten their useful life, while downstream channels, deprived of sediment, erode their beds and banks — 'hungry water' — and deltas, no longer rebuilt against subsidence and sea-level rise, shrink and salinise. Syvitski and colleagues showed that many of the world's great deltas, including the Mekong, Irrawaddy, Ganges–Brahmaputra, Nile, and Mississippi, are sinking through the combined effects of sediment trapping upstream, groundwater and hydrocarbon extraction, and compaction. Egypt's Aswan High Dam ended the Nile flood and its silt delivery to the delta, enabling perennial irrigation and flood protection while contributing to delta erosion and the loss of a sardine fishery nourished by flood-borne nutrients. Sediment management — flushing, sluicing, bypass tunnels as in Japan and Switzerland, and operating rules that pass flood-season sediment — can mitigate but rarely eliminate trapping, especially on large mainstream dams such as those planned and built on the Mekong, where sediment is the delta's building material and its loss is measured in land.",
+     "body": "Rivers carry sediment as surely as water, and dams trap it. Reservoirs fill with silt at rates that shorten their useful life, while downstream channels, deprived of sediment, erode their beds and banks — 'hungry water' — and deltas, no longer rebuilt against subsidence and sea-level rise, shrink and salinise. Syvitski and colleagues showed that many of the world's great deltas, including the Mekong, Irrawaddy, Ganges–Brahmaputra, Nile, and Mississippi, are sinking through the combined effects of sediment trapping upstream, groundwater and hydrocarbon extraction, and compaction. Egypt's Aswan High Dam ended the Nile flood and its silt delivery to the delta, enabling perennial irrigation and flood protection while contributing to delta erosion and to changes in the coastal fishery that had depended on flood-borne nutrients; the size and timing of that fishery change need case-specific evidence and are not quantified here. Sediment management — flushing, sluicing, bypass tunnels as in Japan and Switzerland, and operating rules that pass flood-season sediment — can mitigate but rarely eliminate trapping, especially on large mainstream dams such as those planned and built on the Mekong, where sediment is the delta's building material and its loss is measured in land.",
      "sourceRefs": [
       "syvitski-2009",
       "davie-quinn-2019"
@@ -3589,7 +3590,7 @@
     },
     {
      "heading": "Flow regime, fisheries, and floodplains",
-     "body": "Ecosystems read the hydrograph's shape, not its annual total. Dams flatten flood peaks, raise dry-season flows for hydropower or irrigation, and can impose rapid daily fluctuations for peaking power — each change rewriting habitat. Migratory fish are severed from spawning grounds: Mekong catfish by tributary dams in Laos and Cambodia, and salmon on the Columbia by mainstem dams. Grill and colleagues mapped the world's rivers and found only about 37 percent of rivers longer than 1,000 km remain free-flowing over their entire length, and only about 23 percent flow uninterrupted to the ocean, with fragmentation concentrated in densely populated, dammed regions and the last free-flowing giants in the Amazon, Congo, and Arctic basins. Environmental-flow releases — managed floods below dams on the Colorado, Zambezi, and Snowy rivers — partly restore cues and sediment movement, but they require giving up some storage or power, which is why they are negotiated, monitored, and argued over rather than automatic.",
+     "body": "Ecosystems read the hydrograph's shape, not its annual total. Dams flatten flood peaks, raise dry-season flows for hydropower or irrigation, and can impose rapid daily fluctuations for peaking power — each change rewriting habitat. Migratory fish are severed from spawning grounds: Mekong catfish by tributary dams in Laos and Cambodia, and salmon on the Columbia by mainstem dams. Grill and colleagues mapped the world's rivers and found only about 37 percent of rivers longer than 1,000 km remain free-flowing over their entire length, and only about 23 percent flow uninterrupted to the ocean, with fragmentation concentrated in densely populated, dammed regions and the last free-flowing giants in the Amazon, Congo, and Arctic basins. Environmental-flow releases — managed flood releases below some dams, designed and monitored case by case — partly restore cues and sediment movement, but they require giving up some storage or power, which is why they are negotiated, monitored, and argued over rather than automatic.",
      "sourceRefs": [
       "grill-2019",
       "davie-quinn-2019"
@@ -3690,7 +3691,7 @@
      "normalization": "River reaches are classified by connectivity status in the source assessment; no reach layer or legend classes are drawn here, and status is a property of the reach, not of the highlighted country. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
      "classBreaks": "No class breaks and no country classes. The chart gives two published global shares for rivers longer than 1,000 km; highlighted countries locate remnant and fragmented river regions only, and no river-reach layer is drawn.",
      "claim": "About 37% of rivers longer than 1,000 km remain free-flowing throughout (charted); highlighted countries locate the Amazon, Congo and Arctic remnants and fragmented Asian rivers; no river-reach layer is drawn.",
-     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, geometry reproduced from that commit), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Schematic lines drawn for this course, not taken from a separate geometry dataset, mark the Kashmir Line of Control with a dash-dot line (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary with dashed claim lines; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed or dash-dot lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "grill-2019",
       "natural-earth"
@@ -3725,7 +3726,7 @@
     },
     {
      "id": "u7-delta-sediment",
-     "title": "Deltas sinking under sediment starvation",
+     "title": "Sinking deltas: sediment, extraction and compaction",
      "kind": "locator",
      "dataSource": "Natural Earth 110m countries; delta assessment from Syvitski et al. (2009)",
      "license": "Public domain (Natural Earth); case selection and labels are original to this unit. Boundary overlay (dashed and hatched contested-status polygons, dashed schematic claim and control lines, and the Crimea fill override) is original schematic geometry drawn for this course, credited alongside the Natural Earth basemap. No open licence is granted for the original artwork, overlay geometry or case selection; reuse beyond this course requires the publisher's permission.",
@@ -3734,7 +3735,7 @@
      "normalization": "Categorical highlight of delta-hosting countries; subsidence rates not encoded by colour. Country highlights are locators only; they do not encode the phenomenon's extent, rate or magnitude. Highlights join by exact string: an alias table first (for example United States to United States of America), then a basemap feature matching on name, long name, ISO code, continent, region or subregion, then a compiled point locator for places with no polygon; display names change labels only, never the join, and a name matching nothing fails rather than silently vanishing.",
      "classBreaks": "No class breaks. Locator assignment: Nile Delta — Egypt; Mekong Delta — Vietnam; Ganges-Brahmaputra Delta — Bangladesh; Irrawaddy Delta — Myanmar; Mississippi Delta — United States of America. Delta extents are not drawn.",
      "claim": "Syvitski and colleagues (2009) link sinking deltas to trapped sediment, fluid extraction and compaction. Highlights locate host countries; delta extents and sinking rates are not drawn.",
-     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; dataset version not recorded in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Dashed schematic lines, drawn for this course and not taken from a separate geometry dataset, mark the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+     "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, geometry reproduced from that commit), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Schematic lines drawn for this course, not taken from a separate geometry dataset, mark the Kashmir Line of Control with a dash-dot line (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary with dashed claim lines; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed or dash-dot lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "sourceRefs": [
       "syvitski-2009",
       "natural-earth"
@@ -3746,7 +3747,7 @@
       "Myanmar",
       "United States of America"
      ],
-     "altText": "Deltas sinking under sediment starvation. Syvitski and colleagues (2009) link sinking deltas to trapped sediment, fluid extraction and compaction. Highlights locate host countries; delta extents and sinking rates are not drawn. Highlighted: Egypt, Vietnam, Bangladesh, Myanmar, United States of America.",
+     "altText": "Sinking deltas: sediment, extraction and compaction. Syvitski and colleagues (2009) link sinking deltas to trapped sediment, fluid extraction and compaction. Highlights locate host countries; delta extents and sinking rates are not drawn. Highlighted: Egypt, Vietnam, Bangladesh, Myanmar, United States of America.",
      "accessibility": "The text alternative names the highlighted countries so that identification does not depend on colour."
     }
    ],
@@ -3781,7 +3782,7 @@
     },
     {
      "front": "Aswan High Dam: one gain, one downstream cost.",
-     "back": "Gain: perennial irrigation, flood control, power. Cost: delta sediment starvation, erosion, lost sardine fishery.",
+     "back": "Gain: perennial irrigation, flood control, power. Cost: delta sediment starvation, erosion, coastal fishery change.",
      "sourceRefs": [
       "syvitski-2009"
      ]
@@ -3828,7 +3829,7 @@
      "question": "A delta below a new mainstream dam is expected to shrink mainly because:",
      "options": [
       "Cold reservoir water slows crop growth",
-      "Reservoir storage weakens coastal tides",
+      "Reservoir storage weakens coastal tides and currents",
       "Fish carry less sediment to the shore",
       "Trapped sediment no longer offsets sinking"
      ],
@@ -3922,7 +3923,7 @@
     {
      "question": "Hydropeaking harms downstream ecology chiefly by:",
      "options": [
-      "Releasing decades of sediment at once",
+      "Releasing decades of stored sediment all at once",
       "Changing water levels rapidly each day",
       "Raising the river's total annual flow",
       "Holding the river at one steady level"
@@ -4008,8 +4009,8 @@
     {
      "id": "natural-earth",
      "citation": "Natural Earth 110m Admin 0 Countries (public domain).",
-     "locator": "Admin 0 Countries basemap.",
-     "vintage": "Public domain. Dataset version not recorded in the source record (see boundary note)."
+     "locator": "De facto country geometry; join by country name or alias. The course adds schematic lines, hatching and the Crimea fill override. Overlay vertices in longitude, latitude order in degrees: kashmir-loc (74.0, 32.9), (74.2, 33.6), (74.8, 34.1), (75.7, 34.4), (76.8, 35.0). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (36.9, 49.9), (37.6, 48.9), (38.4, 48.2), (39.6, 47.9). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line at this level of detail; that omission has no legal meaning. Point markers: for a place with a basemap polygon the marker sits at the centre of its largest ring (circular-mean longitude, mean latitude of that ring's vertices); for a place with no 110m polygon the course supplies an approximate point (longitude, latitude in degrees): Kiribati (172.97, 1.43); Tuvalu (179.2, -8.52); Maldives (73.51, 4.18); Marshall Islands (171.27, 7.12); Singapore (103.85, 1.29); Vanuatu (168.31, -17.74). Markers are locators only, not boundaries.",
+     "vintage": "Public domain. Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022 (see boundary note)."
     },
     {
      "id": "klamath-renewal-2024",
