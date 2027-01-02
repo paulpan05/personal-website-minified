@@ -42,7 +42,7 @@
 				"blurb": "Public recipes, browsable signed-out.",
 				"audience": "For anyone cooking from the recipes."
 			},
-			"authEnvPrefix": "COOKING_",
+			"authEnvPrefix": "COOKING",
 			"contentDir": null,
 			"previewRoute": null
 		},
@@ -57,7 +57,7 @@
 				"blurb": "Visual microlearning: short card lessons and a daily quiz across finance, philosophy, psychology, history, science, and internet & computing.",
 				"audience": "For two-minute daily learning."
 			},
-			"authEnvPrefix": "ETCH_",
+			"authEnvPrefix": "ETCH",
 			"contentDir": "public/etch-content",
 			"previewRoute": "/etch"
 		},
@@ -87,7 +87,7 @@
 				"blurb": "College geography — physical, human, and regional geography plus GIS, cartography, and methods — with maps, plans, flashcards, quiz, practice, and lectures.",
 				"audience": "For self-learners studying place, space, and human-environment systems."
 			},
-			"authEnvPrefix": "GEOGRAPHY_",
+			"authEnvPrefix": "GEOGRAPHY",
 			"contentDir": "public/geography-content",
 			"previewRoute": "/geography"
 		},
@@ -102,7 +102,7 @@
 				"blurb": "College-level world history, c. 15,000 BCE to 2000: every region, cited study layers, maps, timelines, flashcards, quiz, and source-criticism practice.",
 				"audience": "For anyone studying history itself, in depth."
 			},
-			"authEnvPrefix": "HISTORY_",
+			"authEnvPrefix": "HISTORY",
 			"contentDir": "public/history-content",
 			"previewRoute": "/history"
 		},
@@ -117,7 +117,7 @@
 				"blurb": "University mathematics from proof foundations through calculus, linear algebra, discrete mathematics, and probability — plans, flashcards, quiz, and practice from vetted textbooks.",
 				"audience": "For self-learners and engineers building real fluency."
 			},
-			"authEnvPrefix": "MATH_",
+			"authEnvPrefix": "MATH",
 			"contentDir": "public/math-content",
 			"previewRoute": "/math"
 		},
@@ -132,7 +132,7 @@
 				"blurb": "College biology from molecules to ecosystems: mechanism-first units with diagrams, flashcards, quiz, practice, and lectures.",
 				"audience": "For self-learners studying biology at college depth."
 			},
-			"authEnvPrefix": "BIOLOGY_",
+			"authEnvPrefix": "BIOLOGY",
 			"contentDir": "public/biology-content",
 			"previewRoute": "/biology"
 		},
@@ -147,7 +147,7 @@
 				"blurb": "College-level literature across the world's traditions — close reading, form, theory, and criticism in named editions and translations, with plans, flashcards, quiz, practice, and lectures.",
 				"audience": "For readers studying literature in depth."
 			},
-			"authEnvPrefix": "LITERATURE_",
+			"authEnvPrefix": "LITERATURE",
 			"contentDir": "public/literature-content",
 			"previewRoute": "/literature"
 		},
@@ -162,7 +162,7 @@
 				"blurb": "Visual art as a college survey: seeing, materials, global history, architecture, design and film, studio practice, theory, and museums — with cited study layers, cards, quiz, and lectures.",
 				"audience": "For self-learners who want to see, make, and judge art."
 			},
-			"authEnvPrefix": "ART_",
+			"authEnvPrefix": "ART",
 			"contentDir": "public/art-content",
 			"previewRoute": "/art"
 		},
@@ -177,7 +177,7 @@
 				"blurb": "Technology in service of the church: theology of technology, Bible software, AI ethics, church media, missions, discipleship, privacy, and tentmaking.",
 				"audience": "For Christians building and governing church and mission technology."
 			},
-			"authEnvPrefix": "FAITHTECH_",
+			"authEnvPrefix": "FAITHTECH",
 			"contentDir": "public/faithtech-content",
 			"previewRoute": "/faithtech"
 		},
@@ -192,7 +192,7 @@
 				"blurb": "College-depth Earth-system science and astronomy/astrophysics: cited units with diagrams, practice, flashcards, quiz, and short/deep lectures.",
 				"audience": "For self-learners studying the planet and the cosmos."
 			},
-			"authEnvPrefix": "EARTH_ASTRONOMY_",
+			"authEnvPrefix": "EARTH_ASTRONOMY",
 			"contentDir": "public/earth-astronomy-content",
 			"previewRoute": "/earth-astronomy"
 		},
@@ -207,7 +207,7 @@
 				"blurb": "College physics from foundations to advanced theory: entry explanations, derivations, computed diagrams, flashcards, quiz, and practice.",
 				"audience": "For self-learners and engineers studying physics in depth."
 			},
-			"authEnvPrefix": "PHYSICS_",
+			"authEnvPrefix": "PHYSICS",
 			"contentDir": "public/physics-content",
 			"previewRoute": "/physics"
 		},
@@ -222,7 +222,7 @@
 				"blurb": "Economics and finance from first principles — micro and macro theory, money and banking, personal finance — with plain-language entries, cited study layers, flashcards, quiz, and practice.",
 				"audience": "For anyone learning how economies and finance actually work."
 			},
-			"authEnvPrefix": "ECON_",
+			"authEnvPrefix": "ECON",
 			"contentDir": "public/economics-content",
 			"previewRoute": "/economics"
 		},
@@ -237,7 +237,7 @@
 				"blurb": "The practical competence of adult life — health, money, home, work, law and safety, relationships, digital life, and life administration — with cited reading, diagrams, cards, quiz, practice, and lectures.",
 				"audience": "For adults who want everyday competence taught in depth."
 			},
-			"authEnvPrefix": "LIFE_",
+			"authEnvPrefix": "LIFE",
 			"contentDir": "public/life-data",
 			"previewRoute": "/life"
 		},
@@ -252,7 +252,7 @@
 				"blurb": "Apologetics training for Christians: argument-shaped units with cards, quiz, and practice.",
 				"audience": "For Christians learning to defend the faith."
 			},
-			"authEnvPrefix": "APOLOGETICS_",
+			"authEnvPrefix": "APOLOGETICS",
 			"contentDir": "public/apologetics-content",
 			"previewRoute": "/apologetics"
 		},
@@ -274,7 +274,7 @@
 			"status": "not-live",
 			"indexable": false,
 			"hub": null,
-			"authEnvPrefix": "CHEMISTRY_",
+			"authEnvPrefix": "CHEMISTRY",
 			"contentDir": null,
 			"previewRoute": null
 		},
@@ -285,7 +285,7 @@
 			"status": "not-live",
 			"indexable": false,
 			"hub": null,
-			"authEnvPrefix": "PHILOSOPHY_",
+			"authEnvPrefix": "PHILOSOPHY",
 			"contentDir": null,
 			"previewRoute": null
 		},
@@ -296,7 +296,7 @@
 			"status": "not-live",
 			"indexable": false,
 			"hub": null,
-			"authEnvPrefix": "LANGUAGE_",
+			"authEnvPrefix": "LANGUAGE",
 			"contentDir": null,
 			"previewRoute": null
 		}
