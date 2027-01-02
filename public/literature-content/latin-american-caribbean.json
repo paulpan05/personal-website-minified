@@ -17,14 +17,14 @@
    "entry": {
     "invitation": "A cloistered nun in colonial Mexico out-argues a bishop, in prose that still feels electric.",
     "whyItMatters": "Colonial Latin America was not silent: Indigenous, Spanish, and creole writers argued about empire in chronicles, poems, and letters. Sor Juana shows how a woman with almost no permitted public role could turn the system's own learning against its rules for her.",
-    "shortAnswer": "Under Spanish colonial rule, writing was licensed by church and crown, centred in cities such as Mexico City and Lima, and dominated by educated men writing in Spanish or Latin. Yet others wrote back: Bartolomé de las Casas denounced violence against Indigenous peoples, and the Andean writer Guaman Poma addressed a vast illustrated chronicle to the Spanish king. Sor Juana Inés de la Cruz, a nun of the Order of St Jerome (Hieronymite) in Mexico City, entered this world through poetry and then defended women's learning in her Respuesta a Sor Filotea, written in 1691 and published posthumously in 1700. She does not reject the church or its authorities outright. Instead she piles up biblical and classical examples of learned women, argues that intellect is God-given, and exposes the double standard that blames women for faults men provoke. Her obedience is real, and so is her defiance; the tension between them is the point.",
+    "shortAnswer": "Under Spanish colonial rule, writing was licensed by church and crown, centred in cities such as Mexico City and Lima, and dominated by educated men writing in Spanish or Latin. Yet others wrote back: Bartolomé de las Casas denounced violence against Indigenous peoples, and the Andean writer Guaman Poma addressed a vast illustrated chronicle to the Spanish king. Sor Juana Inés de la Cruz, a nun of the Order of St Jerome (Hieronymite) in Mexico City, entered this world through poetry and then defended women's learning in her Respuesta a Sor Filotea, written in 1691 and published posthumously in 1700. The exchange began when her Carta atenagórica, critiquing a sermon, was printed at Puebla de los Ángeles in 1690 with a prefatory 'Sor Filotea' letter urging her to subordinate secular learning to sacred study, not to abandon books altogether. She does not reject the church or its authorities outright. Instead she piles up biblical and classical examples of learned women, argues that intellect is God-given, and exposes the double standard that blames women for faults men provoke. Her obedience is real, and so is her defiance; the tension between them is the point.",
     "canSay": [
      "Sor Juana defends women's learning from inside Catholic and classical authorities, not outside them.",
      "Colonial writing includes Indigenous and creole voices, not only Spanish officials.",
      "Genre and permission shaped who could speak: sermon, chronicle, letter, and poem carried different risks."
     ],
     "shouldNotClaim": [
-     "Do not claim Sor Juana was a modern feminist in a present-day sense; her terms are theological and early modern.",
+     "Do not claim Sor Juana was a modern feminist in a present-day sense; her terms are theological and early modern. Nor claim Sor Filotea demanded she abandon secular learning altogether, or that the humble letter was the sole genre open to her.",
      "Do not claim colonial subjects simply had no voice; access was unequal, not absent."
     ],
     "sixtySeconds": "Colonial writing was controlled by church and crown, yet Las Casas, Guaman Poma, and Sor Juana each found a genre in which to argue back. Sor Juana's Respuesta defends women's learning using the Bible, classical examples, and logic her critics claimed to respect. She obeys the institution that confines her while showing that its rule against her mind cannot justify itself."
@@ -46,7 +46,7 @@
      "title": "Context and stakes",
      "bullets": [
       {
-       "text": "Mexico City had a printing press from 1539 and Lima from 1584, but publication needed licences and faced Inquisition censorship; manuscript circulation among elites mattered as much as print.",
+       "text": "Mexico City had a printing press from 1539. A press reached Lima around 1581 but could not print books openly until authorization in 1584, the year of the earliest surviving Peruvian imprints. Publication needed licences and faced Inquisition censorship; manuscript circulation among elites mattered as much as print.",
        "sourceRefs": [
         {
          "sourceId": "s3",
@@ -112,7 +112,7 @@
      "title": "Form and structure",
      "bullets": [
       {
-       "text": "The Respuesta is formally a humble letter of obedience, which lets a nun say things a treatise by a woman could not; humility is both sincere convention and protective device.",
+       "text": "The Respuesta is formally a humble letter of obedience — one of the genres open to a cloistered nun, alongside devotional writing, commissioned poetry, and drama — which lets Sor Juana argue at length while performing submission. Humility is both sincere convention and protective device; and since the letter, written in 1691, was published only posthumously in 1700, its form is not evidence she was permitted to publish it.",
        "sourceRefs": [
         {
          "sourceId": "prim",
@@ -130,11 +130,15 @@
        ]
       },
       {
-       "text": "Guaman Poma's chronicle pairs text with hundreds of drawings, so image and writing argue together; Las Casas uses the legal-theological report to indict the encomienda system.",
+       "text": "Guaman Poma's chronicle pairs text with hundreds of drawings, so image and writing argue together; Las Casas, in the Brevísima relación (1552), uses the legal-theological report to indict the encomienda system.",
        "sourceRefs": [
         {
          "sourceId": "prim",
          "locator": "Nueva corónica, opening address and drawings"
+        },
+        {
+         "sourceId": "prim",
+         "locator": "Brevísima relación, prologue and Hispaniola chapters, on Spanish violence and the encomienda system"
         }
        ]
       }
@@ -221,8 +225,8 @@
       "detail": "Guaman Poma completes his illustrated chronicle for the king; it is not published."
      },
      {
-      "label": "1690, Mexico City",
-      "detail": "Sor Juana's Carta atenagórica, critiquing a sermon, is published with 'Sor Filotea's' letter, provoking the exchange."
+      "label": "1690, Puebla de los Ángeles",
+      "detail": "Sor Juana's Carta atenagórica, critiquing a sermon, is printed there by Diego Fernández de León with 'Sor Filotea's' letter, provoking the exchange."
      },
      {
       "label": "1691, written; published 1700",
@@ -264,7 +268,7 @@
     {
      "id": "LA1-C1",
      "front": "What is the Respuesta formally, and why does that form matter?",
-     "back": "A letter of obedience to 'Sor Filotea' (in fact Bishop Manuel Fernández de Santa Cruz). The humble-letter form lets Sor Juana argue at length while performing submission.",
+     "back": "A letter of obedience to 'Sor Filotea' (in fact Bishop Manuel Fernández de Santa Cruz of Puebla), whose prefatory letter was printed with her Carta atenagórica at Puebla de los Ángeles in 1690. The humble-letter form lets Sor Juana argue at length while performing submission.",
      "sourceRefs": [
       {
        "sourceId": "prim",
@@ -339,7 +343,7 @@
       "A royal order closing most convent schools in New Spain"
      ],
      "correct": 2,
-     "explanation": "Her Carta atenagórica criticising a sermon was published in 1690 with a letter from 'Sor Filotea' (Bishop Fernández de Santa Cruz) urging secular study be dropped; the Respuesta answers that letter.",
+     "explanation": "Her Carta atenagórica criticising a sermon was printed at Puebla de los Ángeles in 1690, by Diego Fernández de León, with a letter from 'Sor Filotea' (Bishop Fernández de Santa Cruz) urging her to subordinate secular learning to sacred study — not to abandon books altogether. The Respuesta answers that letter.",
      "sourceRefs": [
       {
        "sourceId": "prim",
@@ -424,12 +428,12 @@
      "question": "Why did genre matter so much under colonial rule?",
      "options": [
       "Rules of form set permission and risk",
-      "Genres were assigned by lottery each year",
+      "Only sermons needed a licence; other genres circulated freely",
       "Poetry was the licensed form to criticise anyone",
       "Printers refused most prose in the colonies before 1700"
      ],
      "correct": 0,
-     "explanation": "Sermon, chronicle, letter, and lyric had different licences, audiences, and dangers.",
+     "explanation": "Sermon, chronicle, letter, and lyric had different licences, audiences, and dangers; a form's conventions set who could use it and at what risk.",
      "sourceRefs": [
       {
        "sourceId": "s3",
@@ -480,7 +484,7 @@
      }
     ],
     "modelAnswer": {
-     "claim": "Obedience enables the argument: the humble letter is the only genre in which a nun could publish a defence of her mind, and she fills it with authorities her critics cannot dismiss.",
+     "claim": "Obedience enables the argument: the humble letter was one genre open to a cloistered nun — she also wrote devotional works, commissioned poetry, and drama — and in it she fills a submissive address with authorities her critics cannot dismiss. That the Respuesta itself was published only posthumously, in 1700, limits what its form can prove about permission to publish.",
      "evidence": "In the Respuesta she recounts her failed attempts to stop studying, lists learned women from scripture and antiquity, and turns kitchen work into natural philosophy, all while addressing a supposed sister nun with deference. The one poem, the ‘Hombres necios’ redondillas, shows the same reversal in miniature: ‘Hombres necios que acusáis / a la mujer sin razón’ convicts the accusers by their own logic.",
      "counter": "A rival reading holds that the obedience was finally real and costly: she later renounced study and gave up her books and instruments. That ending does not erase the argument, but it shows the institution could still collect its price."
     },

@@ -5253,7 +5253,7 @@
    "entry": {
     "invitation": "Narratology builds a precise vocabulary for how stories are told: order, duration, frequency, voice, and who perceives.",
     "whyItMatters": "Precise terms let readers compare narratives across cultures and test claims instead of trading impressions. The vocabulary is now shared by literary study, film, and game studies.",
-    "shortAnswer": "Narratology studies narrative structure. Gérard Genette distinguished story, the events in chronological order, from narrative discourse, the order and manner of their telling, and analysed order, flashback and flashforward, duration, summary and scene, and frequency, how often an event is told. He separated voice, who speaks, from focalization, who perceives: a narrator may tell what a character sees. Mieke Bal systematised these levels and added the fabula, the logical sequence of events a reader reconstructs. Monika Fludernik, in Towards a Natural Narratology, and cognitive narratologists after her ask how readers build story worlds from cues. James Phelan stresses rhetoric: narratives communicate to audiences with ethical effects. The method notices telling as distinct from told. It can be blind to content, history, and why this story matters, if terminology becomes an end in itself.",
+    "shortAnswer": "Narratology studies narrative structure. Gérard Genette distinguished story, the events in chronological order, from narrative discourse, the order and manner of their telling. He analysed five things separately: order (analepsis or flashback, prolepsis or flashforward), duration (summary against scene), frequency (how often an event is told), voice (who speaks), and focalization (who perceives) — so a narrator may tell what a character sees. Mieke Bal systematised levels of text, story, and fabula; fabula, a term with earlier roots in Russian Formalism (Shklovsky, Tomashevsky), names the logical, chronological sequence of events a reader reconstructs, and Bal adapted rather than coined it. Monika Fludernik, in Towards a Natural Narratology, and cognitive narratologists after her ask how readers build story worlds from cues. James Phelan stresses rhetoric: narratives communicate to audiences with ethical effects. The method notices telling as distinct from told. It can be blind to content, history, and why this story matters, if terminology becomes an end in itself.",
     "canSay": [
      "Genette separates story, narrative discourse, and narrating act.",
      "Focalization is who perceives; voice is who speaks.",
@@ -5263,7 +5263,7 @@
      "Do not use narrator and author interchangeably; the narrator is a textual function.",
      "Do not label every first-person narrator unreliable without textual evidence."
     ],
-    "sixtySeconds": "Genette distinguishes events from their telling: order, duration, frequency, voice, and focalization. Bal systematises the levels readers reconstruct. Narratology notices how telling shapes meaning; it must not stop at labelling."
+    "sixtySeconds": "Genette distinguishes events from their telling: order, duration, frequency, voice, and focalization. Bal systematises text, story, and fabula levels — fabula itself is older, from Russian Formalism. Narratology notices how telling shapes meaning; it must not stop at labelling."
    },
    "primary": {
     "work": "Gérard Genette, Narrative Discourse, parts on order, duration, mood, and voice (trans. Jane E. Lewin, in copyright, assigned not reproduced); Mieke Bal, Narratology on focalization (trans. Christine van Boheemen, in copyright, assigned not reproduced); Jane Austen, Pride and Prejudice (1813, public domain), chapter 1, as test narrative",
@@ -5291,7 +5291,7 @@
        ]
       },
       {
-       "text": "Bal's Narratology (1985) made the toolkit teachable across media, distinguishing text, story, and fabula as levels of analysis.",
+       "text": "Bal's Narratology (1985) made the toolkit teachable across media, systematising text, story, and fabula as levels of analysis — fabula adapted from earlier Russian Formalist usage, not coined by Bal.",
        "sourceRefs": [
         {
          "sourceId": "bal-narratology",
@@ -5315,7 +5315,7 @@
      "title": "Close reading",
      "bullets": [
       {
-       "text": "Test voice and focalization on Austen's opening: an apparently omniscient narrator states a universal truth that the novel will show is a neighbourhood's mercenary assumption; voice and perception pull apart, creating irony.",
+       "text": "Test voice and focalization on Austen's opening: a third-person narrator states a universal truth that the novel will show is the surrounding families' mercenary assumption; voice and perception pull apart, creating irony.",
        "sourceRefs": [
         {
          "sourceId": "austen-pride-prejudice",
@@ -5558,6 +5558,10 @@
       {
        "sourceId": "genette-narrative-discourse",
        "locator": "ch. 4, “Mood”"
+      },
+      {
+       "sourceId": "genette-narrative-discourse",
+       "locator": "ch. 5, “Voice”"
       }
      ]
     },
@@ -5585,8 +5589,8 @@
     },
     {
      "id": "LT11-C5",
-     "front": "Bal's fabula?",
-     "back": "The logical, chronological sequence of events a reader reconstructs.",
+     "front": "Fabula, in Bal's system?",
+     "back": "The logical, chronological sequence of events a reader reconstructs; the term predates Bal, with roots in Russian Formalism.",
      "sourceRefs": [
       {
        "sourceId": "bal-narratology",
@@ -5653,7 +5657,7 @@
       "Voice and belief pull apart"
      ],
      "correct": 3,
-     "explanation": "The universal truth is a neighbourhood assumption, not the narrator's.",
+     "explanation": "The universal truth is the surrounding families' assumption, not the narrator's own belief.",
      "sourceRefs": [
       {
        "sourceId": "austen-pride-prejudice",
@@ -5699,15 +5703,15 @@
     },
     {
      "id": "LT11-Q6",
-     "question": "A fair caution about narratology is that labelling may what?",
+     "question": "A fair caution about narratology is that an analysis may…",
      "options": [
-      "Require learning many languages",
-      "Make reading too historical",
-      "Replace interpretation with mere labelling",
-      "Prevent comparing narratives"
+      "Show that historical context never affects how a narrative is read",
+      "Prove a narrator unreliable whenever focalization is internal",
+      "Name devices accurately yet never explain their effect on meaning or judgment",
+      "Make comparison across narratives impossible by supplying shared terms"
      ],
      "correct": 2,
-     "explanation": "Terminology must serve claims about meaning and effect.",
+     "explanation": "Terminology must serve claims about meaning, effect, and judgment, as Phelan's rhetorical account insists.",
      "sourceRefs": [
       {
        "sourceId": "phelan-experiencing-fiction",
@@ -5758,9 +5762,9 @@
      }
     ],
     "modelAnswer": {
-     "claim": "Pride and Prejudice chapter 1 creates its irony by separating voice from belief: the narrator states a 'truth universally acknowledged' that the chapter shows to be Mrs Bennet's neighbourhood assumption, so focalization, not event, produces the comedy.",
-     "evidence": "Order: the chapter is a single scene of dialogue in the narrative present, with no analepsis; everything the reader needs about Netherfield Park arrives inside the conversation. Duration: one conversation fills the chapter, while the opening sentence compresses a whole neighbourhood’s settled assumption into a single summary-like generalisation. Frequency: the telling is singulative — this conversation, once — though Mr Bennet’s teasing manner implies a habit the chapter shows in a single instance, an inference the analyst should label as such. Voice and focalization: an apparently omniscient voice reports what “a single man in possession of a good fortune, must be in want of a wife”, while the perception behind the truth belongs to the marriage market around him, as Mrs Bennet’s first speeches immediately show.",
-     "counter": "A historical reading would stress entail, income, and the marriage market that make Mrs Bennet's assumption rational. That explains why the belief exists; narratology explains how the telling makes readers judge it. Labelling alone, without that consequence, would replace interpretation."
+     "claim": "Pride and Prejudice chapter 1 creates its irony by separating voice from belief: the narrator states a 'truth universally acknowledged' that the chapter shows to be the surrounding families' marriage-market assumption, so focalization, not event, produces the comedy.",
+     "evidence": "Order: the present-tense frame is a dialogue between Mr and Mrs Bennet, but the chapter is not a single present scene with no retrospection. Inside the conversation Mrs Bennet recounts earlier events — Bingley's coming down to see Netherfield and agreeing to rent it — and Mr Bennet refers back to her nerves as old friends he has heard mentioned for at least twenty years. The chapter then closes outside the dialogue, with the narrator looking back over the Bennets' twenty-three years of marriage and their habitual behaviour. Discourse order therefore moves from present exchange, to reported past, to a retrospective summary of a whole marriage. Duration: the dialogue is scene, told at roughly the pace of the exchange; the opening sentence compresses a neighbourhood's settled assumption into one summary-like generalisation; and the closing summary compresses twenty-three years and settled habits into a short paragraph. Those shifts in the ratio of telling time to story time locate significance in judgment of the marriage, not in the Netherfield news itself. Frequency: the conversation is singulative, told once, but it is set against iterative material told once for many occasions — the nerves mentioned repeatedly over twenty years, Mr Bennet's teasing as an established habit, and the closing account of what Mrs Bennet's life and solace habitually were. Voice and focalization: a third-person voice reports what “a single man in possession of a good fortune, must be in want of a wife”, while the perception and belief behind that truth belong to the marriage market around him, as Mrs Bennet's speeches and the closing summary immediately show.",
+     "counter": "A historical reading would stress entail, income, and the marriage market that make Mrs Bennet's assumption rational. That explains why the belief exists; narratology explains how the telling — including its retrospective frame and closing summary — makes readers judge it. What the toolkit misses on its own is that material history; naming devices without that consequence would not yet be interpretation."
     },
     "sourceRefs": [
      {
@@ -5770,6 +5774,22 @@
      {
       "sourceId": "genette-narrative-discourse",
       "locator": "ch. 1, “Order”"
+     },
+     {
+      "sourceId": "genette-narrative-discourse",
+      "locator": "ch. 2, “Duration”"
+     },
+     {
+      "sourceId": "genette-narrative-discourse",
+      "locator": "ch. 3, “Frequency”"
+     },
+     {
+      "sourceId": "genette-narrative-discourse",
+      "locator": "ch. 4, “Mood”"
+     },
+     {
+      "sourceId": "genette-narrative-discourse",
+      "locator": "ch. 5, “Voice”"
      }
     ]
    }

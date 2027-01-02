@@ -15,7 +15,7 @@
    "entry": {
     "invitation": "Start with a love poem, a sermon, an almanac-maker's life story, and poems by an enslaved young poet — all claiming to speak for a new place.",
     "whyItMatters": "These writers built the habits later American literature inherits: reading events as signs, confessing a self in public, and arguing about who counts as American. Seeing the invention happen makes later claims easier to test.",
-    "shortAnswer": "Colonial writing did not simply record a ready-made America; it argued one into being. Puritan writers such as Anne Bradstreet and Jonathan Edwards read daily events as signs of a divine plan, a habit called typology, in which a present event echoes a biblical pattern. Benjamin Franklin later replaced the sermon with a practical story of self-making through industry and reputation. Phillis Wheatley, enslaved in Boston, used classical forms to claim a poetic voice her society denied her, and Native writers such as Samson Occom wrote back to the missions that had educated them. The American self these texts invent is therefore argued over from the start: settler, convert, enslaved poet, and Indigenous minister do not mean the same thing by belonging. Reading them together, rather than as a single origin story, is the module's basic discipline and its reward for patient attention.",
+    "shortAnswer": "Colonial writing did not simply record a ready-made America; it argued one into being. Puritan writers such as Anne Bradstreet and Jonathan Edwards read daily events providentially, as signs of a divine plan; typology, more specifically, reads a present person or event as the echo or fulfilment of a biblical pattern. Benjamin Franklin later replaced the sermon with a practical story of self-making through industry and reputation. Phillis Wheatley, enslaved in Boston, used classical forms to claim a poetic voice her society denied her, and Native writers such as Samson Occom wrote within, against, and beyond the missions that had educated them. The American self these texts invent is therefore argued over from the start: settler, convert, enslaved poet, and Indigenous minister do not mean the same thing by belonging, and admission to a settler covenant is only one possible aim among others. Reading them together, rather than as a single origin story, is the module's basic discipline and its reward for patient attention.",
     "canSay": [
      "Puritan typology reads present events through biblical patterns.",
      "Franklin recasts self-examination as practical self-making.",
@@ -25,18 +25,18 @@
      "Colonial writing speaks with one American voice.",
      "The land was empty of literature before settlers wrote."
     ],
-    "sixtySeconds": "Colonial writers argued an American self into being rather than finding one ready-made. Puritans read events as biblical signs, Franklin turned that scrutiny into self-making, and Wheatley and Occom claimed voices the settler order denied. Belonging was argued over from the first page."
+    "sixtySeconds": "Colonial writers argued an American self into being rather than finding one ready-made. Puritans read events providentially and typologically, Franklin turned that scrutiny into self-making, and Wheatley and Occom claimed voices the settler order denied. Belonging was argued over from the first page."
    },
    "primary": {
     "work": "Anne Bradstreet, 'To My Dear and Loving Husband'; Edward Taylor, Preparatory Meditations, First Series, Meditations 1 and 8; Jonathan Edwards, 'Sinners in the Hands of an Angry God' (1741); Mary Rowlandson, The Narrative of the Captivity and Restoration of Mrs. Mary Rowlandson (1682); Benjamin Franklin, Autobiography, Parts 1–2 (Part 2 for the virtue ledger); Phillis Wheatley, 'On Being Brought from Africa to America' and 'To the Right Honourable William, Earl of Dartmouth'; Samson Occom, 'A Sermon, Preached at the Execution of Moses Paul' (1772)",
-    "edition": "Public-domain texts via Project Gutenberg, Standard Ebooks, and university open archives; anthologised in The Norton Anthology of American Literature, Vol. A (W. W. Norton)",
+    "edition": "Most named texts in public-domain editions via Project Gutenberg, Standard Ebooks, and university open archives; Taylor's meditations, first published in book form in 1939, read in The Norton Anthology of American Literature, Vol. A (W. W. Norton) or a library edition — no blanket public-domain claim is made for Taylor or for modern editorial matter",
     "translator": null,
     "rights": "public-domain",
     "excerpt": {
      "text": "If ever two were one, then surely we. If ever man were lov'd by wife, then thee;",
      "attribution": "Anne Bradstreet, 'To My Dear and Loving Husband' (1678), public domain"
     },
-    "readingNote": "Read the excerpt first, then Bradstreet's poem whole, Taylor's two named meditations, Edwards's sermon, Rowlandson's Narrative, Franklin's Autobiography Parts 1–2, the two named Wheatley poems and Occom's 1772 sermon. All are public domain and readable in full at Project Gutenberg or Standard Ebooks."
+    "readingNote": "Read the excerpt first, then Bradstreet's poem whole, Taylor's two named meditations, Edwards's sermon, Rowlandson's Narrative, Franklin's Autobiography Parts 1–2, the two named Wheatley poems and Occom's 1772 sermon. Most are readable in public-domain editions at Project Gutenberg, Standard Ebooks, or university open archives; read Taylor in the Norton anthology or a library edition, since his poems were first published in book form only in 1939 and this module does not certify them, or modern editorial matter, as public domain."
    },
    "sections": [
     {
@@ -53,11 +53,15 @@
        ]
       },
       {
-       "text": "Print was scarce and London publication mattered: Bradstreet's first book appeared in London in 1650, and Wheatley's Poems on Various Subjects appeared in London in 1773 after she failed to secure Boston publication.",
+       "text": "Print was scarce and London publication mattered: Bradstreet's first book appeared in London in 1650. Boston printers had printed Wheatley's elegy on George Whitefield in 1770, but her 1772 Boston subscription proposal for a collected volume failed to find enough subscribers, and Poems on Various Subjects appeared in London in 1773.",
        "sourceRefs": [
         {
          "sourceId": "cambridge-history-us-1",
          "locator": "vol. 1, chapters on colonial print culture and London publication"
+        },
+        {
+         "sourceId": "gates-trials-wheatley",
+         "locator": "chapters on Wheatley's 1770 Whitefield elegy, the failed Boston subscription proposal, and the 1773 London volume"
         }
        ]
       },
@@ -132,7 +136,7 @@
        "sourceRefs": [
         {
          "sourceId": "us1-primary-texts",
-         "locator": "Wheatley, 'On Being Brought from Africa to America' and 'To the Right Honourable William, Earl of Dartmouth'"
+         "locator": "Bradstreet, 'To My Dear and Loving Husband'; Taylor, Preparatory Meditations, First Series, Meditations 1 and 8; Wheatley, 'On Being Brought from Africa to America' and 'To the Right Honourable William, Earl of Dartmouth'"
         }
        ]
       }
@@ -176,7 +180,7 @@
      "title": "Limits and open questions",
      "bullets": [
       {
-       "text": "Survival is uneven: Edward Taylor's poems were unpublished until the twentieth century, so 'what colonial readers read' and 'what we now value' are different sets.",
+       "text": "Survival is uneven: Edward Taylor's poems were unpublished until the twentieth century — first published in book form in 1939, in The Poetical Works of Edward Taylor — so 'what colonial readers read' and 'what we now value' are different sets.",
        "sourceRefs": [
         {
          "sourceId": "cambridge-history-us-1",
@@ -256,7 +260,7 @@
      "id": "us1-primary-texts",
      "title": "Named poems, sermon, captivity narrative, Autobiography Parts 1–2 and sermon of Bradstreet, Taylor, Edwards, Rowlandson, Franklin, Wheatley and Occom",
      "author": "Anne Bradstreet; Edward Taylor; Jonathan Edwards; Mary Rowlandson; Benjamin Franklin; Phillis Wheatley; Samson Occom",
-     "publisher": "Project Gutenberg / Standard Ebooks",
+     "publisher": "Project Gutenberg / Standard Ebooks / university open archives; Taylor via The Norton Anthology of American Literature, Vol. A, or a library edition",
      "kind": "primary-text"
     },
     {
@@ -286,18 +290,18 @@
      "sourceRefs": [
       {
        "sourceId": "us1-primary-texts",
-       "locator": "Edwards, 'Sinners in the Hands of an Angry God'; Rowlandson, The Narrative of the Captivity and Restoration of Mrs. Mary Rowlandson (1682); Franklin, Autobiography, Part 1"
+       "locator": "Franklin, Autobiography, Part 2 (the virtue ledger), with Part 1 on industry and reputation"
       }
      ]
     },
     {
      "id": "US1-C3",
      "front": "Why was Wheatley's 1773 volume published in London?",
-     "back": "Boston printers would not publish an enslaved African poet; London patrons and printers made the book possible.",
+     "back": "Boston printers had printed her 1770 elegy on George Whitefield, but the 1772 subscription proposal for a collected volume failed to attract enough Boston subscribers, amid doubt that an enslaved African could have written the poems. London patrons and a London printer then made the 1773 volume possible.",
      "sourceRefs": [
       {
        "sourceId": "gates-trials-wheatley",
-       "locator": "chapters on Wheatley's 1773 London volume and its patrons"
+       "locator": "chapters on Wheatley's 1770 Whitefield elegy, the failed Boston subscription proposal, the attestation, and the 1773 London volume"
       }
      ]
     },
@@ -326,7 +330,7 @@
     {
      "id": "US1-C6",
      "front": "Why were Edward Taylor's poems unknown to colonial readers?",
-     "back": "He did not publish them; his manuscripts surfaced and were printed only in the twentieth century.",
+     "back": "He did not publish them; his manuscripts surfaced in the twentieth century and were first published in book form in 1939.",
      "sourceRefs": [
       {
        "sourceId": "cambridge-history-us-1",
@@ -415,10 +419,10 @@
       "Printed colonial writing in London alone",
       "Included Native writers answering back in print",
       "Ignored religion in favour of trade news",
-      "Excluded Indigenous voices from print culture"
+      "Native writers reached print wholly outside missionary networks, unmediated"
      ],
      "correct": 1,
-     "explanation": "Occom published within and against missionary networks, complicating any settler-only story.",
+     "explanation": "Occom published within and against missionary networks, complicating any settler-only story; his text still reaches us through that mediation, so it is not an unmediated voice outside those networks.",
      "sourceRefs": [
       {
        "sourceId": "cambridge-history-us-1",
@@ -487,9 +491,9 @@
      }
     ],
     "modelAnswer": {
-     "claim": "Belonging is defined differently by position: the settler text presumes a covenant community, while Wheatley or Occom must argue for admission to it.",
-     "evidence": "Bradstreet's marital 'we' in 'To My Dear and Loving Husband' presumes a sanctioned household inside the colony, whereas Wheatley's address to the Earl of Dartmouth stages a poet requesting the recognition her couplets already earn.",
-     "counter": "A rival reading says Wheatley's classicism simply assimilates to settler norms; but the need to perform mastery at all exposes the gatekeeping those norms enforce."
+     "claim": "Belonging is defined differently by position: Bradstreet's settler household presumes a sanctioned place inside the colony, while Occom speaks as a Mohegan minister to Native and English hearers, claiming moral authority that does not reduce to seeking admission to a settler covenant.",
+     "evidence": "Bradstreet's marital 'we' in 'To My Dear and Loving Husband' — 'If ever two were one, then surely we' — presumes a recognised household whose unity needs no public proof. Occom's 1772 sermon at the execution of Moses Paul addresses the condemned man as 'bone of my bone' and turns to his Native kindred against drunkenness, while also preaching Romans 6:23 to the whole concourse: he instructs, warns, and judges from a Native ministerial standpoint, using the mission's sermon form for ends that include his own people's survival. The contrast is not insider versus applicant; it is two different grounds of authority, one presumed and one asserted across audiences.",
+     "counter": "A rival reading says Occom's sermon simply assimilates to missionary norms, since it preaches orthodox doctrine through missionary print networks. The mediation is real and limits what we can recover, but it does not erase the sermon's direct address to Native hearers or its warning to Native hearers that drunkenness is destroying them; assimilation and independent authority can coexist in one text."
     },
     "sourceRefs": [
      {
@@ -498,7 +502,11 @@
      },
      {
       "sourceId": "us1-primary-texts",
-      "locator": "Wheatley, 'On Being Brought from Africa to America' and 'To the Right Honourable William, Earl of Dartmouth'"
+      "locator": "Occom, 'A Sermon, Preached at the Execution of Moses Paul' (1772)"
+     },
+     {
+      "sourceId": "cambridge-history-us-1",
+      "locator": "vol. 1, chapters on Samson Occom and Native writing in print"
      }
     ]
    }

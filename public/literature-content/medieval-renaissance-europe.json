@@ -3091,7 +3091,7 @@
    "code": "MR7",
    "slug": "chaucer-canterbury",
    "title": "Chaucer & *The Canterbury Tales*",
-   "question": "How does a frame of competing voices let Chaucer judge a whole society without a single verdict?",
+   "question": "How does a frame of competing voices let Chaucer judge a whole society — and is there a single verdict?",
    "prereqs": [
     "MR5"
    ],
@@ -3099,18 +3099,18 @@
    "accelerated": true,
    "entry": {
     "invitation": "Thirty pilgrims ride to Canterbury telling stories to pass the road. A knight, a miller, a wife, a pardoner: each tale argues with the teller before it.",
-    "whyItMatters": "Chaucer's frame tale is a foundation of English literature and of social satire. It teaches how voice, genre, and ordering create judgment without an authorial sermon.",
-    "shortAnswer": "Chaucer frames The Canterbury Tales as a storytelling contest among pilgrims from across society: knight, prioress, monk, miller, wife of Bath, pardoner, parson, and more. The General Prologue sketches each pilgrim with details that praise and quietly expose. Then tales answer tales. The Knight's ordered romance is quited, repaid, by the Miller's bawdy fabliau, a comic tale of trickery. The Wife of Bath argues from experience against male authority, then tells a tale about what women most desire. The Pardoner preaches against greed while selling pardons. No single voice settles the argument. Judgment emerges from juxtaposition: estate against estate, genre against genre, claim against conduct. Chaucer judges a society by letting it speak, interrupt, and incriminate itself. The road to Canterbury becomes a moving cross-section of England.",
+    "whyItMatters": "Chaucer's frame tale is a foundation of English literature and of social satire. It teaches how voice, genre, and ordering can create judgment without a single authorial sermon — and why readers still dispute whether the Parson or the Retraction supplies a final word.",
+    "shortAnswer": "Chaucer frames The Canterbury Tales as a storytelling contest among pilgrims from across society: knight, prioress, monk, miller, wife of Bath, pardoner, parson, and more. Here an estate means a ranked social order — clergy, nobility, or labourers — not property. The General Prologue sketches each pilgrim with details that praise and quietly expose. Then tales answer tales. The Knight's ordered romance is quited, repaid, by the Miller's bawdy fabliau, a comic tale of trickery. The Wife of Bath argues from experience against male authority, then tells a tale about what women most desire. The Pardoner preaches against greed while selling pardons. On the reading developed here, no single voice settles the argument: judgment emerges from juxtaposition, estate (social order) against estate, genre against genre, claim against conduct. Other readers give the Parson or the Retraction final-word weight; that dispute is part of the work's afterlife, not a detail to hide. The road to Canterbury becomes a moving cross-section of England.",
     "canSay": [
-     "The pilgrimage frame gathers rival estates and voices.",
+     "The pilgrimage frame gathers rival estates (social orders) and voices.",
      "Tales answer and repay earlier tales in genre and theme.",
-     "Judgment emerges from juxtaposition, not one spokesman."
+     "On one influential reading, judgment emerges from juxtaposition, not one spokesman."
     ],
     "shouldNotClaim": [
      "Do not claim Chaucer endorses every opinion his pilgrims voice.",
-     "Do not treat the unfinished, unordered tales as a completed final design."
+     "Do not treat the unfinished, variably ordered tales as a completed final design, or assume the Retraction settles every earlier tale."
     ],
-    "sixtySeconds": "Chaucer puts a whole society on the road and lets its members tell competing tales. Romance is answered by fabliau, preaching by confession of greed. We judge by juxtaposition, since no single pilgrim speaks for Chaucer."
+    "sixtySeconds": "Chaucer puts a whole society on the road and lets its members tell competing tales. Romance is answered by fabliau, preaching by confession of greed. On the juxtaposition reading, we judge by placing voices side by side, since no single pilgrim simply speaks for Chaucer — though the Retraction's weight remains disputed."
    },
    "primary": {
     "work": "The Canterbury Tales selections: General Prologue, Miller's, Wife of Bath's, Pardoner's, and Nun's Priest's Tales",
@@ -3142,11 +3142,15 @@
        ]
       },
       {
-       "text": "Pilgrimage to Becket's shrine at Canterbury was a real social cross-section, mixing estates that rarely travelled together.",
+       "text": "Pilgrimage to Becket's shrine at Canterbury gathers, in Chaucer's fiction, a social cross-section: the General Prologue places clergy, nobility, and labour and trade on one road.",
        "sourceRefs": [
         {
+         "sourceId": "skeat-chaucer",
+         "locator": "General Prologue: the pilgrim portraits"
+        },
+        {
          "sourceId": "mann-chaucer",
-         "locator": "Introduction, on Chaucer, estates satire, and the General Prologue"
+         "locator": "on social classes and the General Prologue portraits"
         }
        ]
       },
@@ -3166,11 +3170,15 @@
      "title": "Close reading",
      "bullets": [
       {
-       "text": "The General Prologue's Prioress has exquisite manners and a brooch reading 'Love conquers all', leaving readers to weigh devotion against worldliness.",
+       "text": "The General Prologue's Prioress has exquisite manners and a gold brooch inscribed in Latin, 'Amor vincit omnia' ('Love conquers all'), leaving readers to weigh devotion against worldliness — and to ask which love the Latin motto names.",
        "sourceRefs": [
         {
          "sourceId": "skeat-chaucer",
-         "locator": "General Prologue: the Prioress"
+         "locator": "General Prologue, lines 118–162: the Prioress and her brooch"
+        },
+        {
+         "sourceId": "harvard-chaucer",
+         "locator": "General Prologue, lines 158–162: 'Amor vincit omnia'"
         }
        ]
       },
@@ -3203,7 +3211,7 @@
        "sourceRefs": [
         {
          "sourceId": "mann-chaucer",
-         "locator": "Introduction, on Chaucer, estates satire, and the General Prologue"
+         "locator": "on medieval estates satire and the literature of social classes behind the General Prologue"
         }
        ]
       },
@@ -3232,11 +3240,11 @@
      "title": "How it has been read",
      "bullets": [
       {
-       "text": "Jill Mann read the General Prologue through estates satire, showing how traditional types are invoked and destabilised.",
+       "text": "Jill Mann, in Chaucer and Medieval Estates Satire (1973), read the General Prologue through estates satire, showing how traditional social types are invoked and destabilised.",
        "sourceRefs": [
         {
          "sourceId": "mann-chaucer",
-         "locator": "Introduction, on Chaucer, estates satire, and the General Prologue"
+         "locator": "on estates satire, social classes, and the General Prologue"
         }
        ]
       },
@@ -3278,7 +3286,7 @@
        "sourceRefs": [
         {
          "sourceId": "mann-chaucer",
-         "locator": "Introduction, on Chaucer, estates satire, and the General Prologue"
+         "locator": "on traditional social types invoked and destabilised in the General Prologue"
         }
        ]
       },
@@ -3297,7 +3305,7 @@
    "diagram": {
     "kind": "compare",
     "title": "Estates on the road",
-    "caption": "Traditional orders, individually complicated.",
+    "caption": "Traditional social orders (estates), individually complicated.",
     "items": [
      {
       "label": "Nobility",
@@ -3327,9 +3335,9 @@
     },
     {
      "id": "mann-chaucer",
-     "title": "Geoffrey Chaucer",
+     "title": "Chaucer and Medieval Estates Satire: The Literature of Social Classes and the General Prologue to the Canterbury Tales",
      "author": "Jill Mann",
-     "publisher": "Harvester Wheatsheaf",
+     "publisher": "Cambridge University Press",
      "kind": "academic-book"
     },
     {
@@ -3398,11 +3406,11 @@
     {
      "id": "MR7-C4",
      "front": "What is estates satire?",
-     "back": "Judging clergy, nobility, and labourers against their proper social duties.",
+     "back": "Judging the estates — clergy, nobility, and labourers, the ranked social orders — against their proper social duties.",
      "sourceRefs": [
       {
        "sourceId": "mann-chaucer",
-       "locator": "Introduction, on Chaucer, estates satire, and the General Prologue"
+       "locator": "on medieval estates satire and social classes"
       }
      ]
     },
@@ -3498,13 +3506,13 @@
      "sourceRefs": [
       {
        "sourceId": "mann-chaucer",
-       "locator": "Introduction, on Chaucer, estates satire, and the General Prologue"
+       "locator": "on medieval estates satire and social classes"
       }
      ]
     },
     {
      "id": "MR7-Q5",
-     "question": "Chaucer's judgment of society emerges mainly through",
+     "question": "In this module's juxtaposition reading — which does not treat the Retraction as a single final verdict — Chaucer's judgment of society emerges mainly through",
      "options": [
       "One spokesman pilgrim who speaks for Chaucer throughout",
       "Juxtaposition of rival voices, estates, genres, and conduct",
@@ -3512,11 +3520,15 @@
       "The Retraction, revoking the worldly tales told earlier"
      ],
      "correct": 1,
-     "explanation": "Tales and portraits argue with each other.",
+     "explanation": "On that reading, tales and portraits argue with each other. Whether the Parson or the Retraction should carry final-word weight is a live interpretive dispute, acknowledged in the limits section, not settled by this question.",
      "sourceRefs": [
       {
-       "sourceId": "cambridge-chaucer",
-       "locator": "Editors’ introduction, on Chaucer and the Canterbury Tales"
+       "sourceId": "cooper-structure",
+       "locator": "Introduction and conclusion, on juxtaposition of tales and voices"
+      },
+      {
+       "sourceId": "skeat-chaucer",
+       "locator": "the Retraction"
       }
      ]
     },
@@ -3581,18 +3593,18 @@
      }
     ],
     "modelAnswer": {
-     "claim": "Chaucer judges by placing rival estates, genres, and claims side by side until they expose each other.",
-     "evidence": "The Knight's ordered romance and the Miller's fabliau treat love and honour in opposite registers; the Pardoner's confession beside his sermon lets true doctrine condemn its speaker without narrator comment.",
-     "counter": "A rival reading takes the Parson or the Retraction as Chaucer's final word. They matter, but the frame's energy and manuscript disorder resist reducing the work to one voice."
+     "claim": "Chaucer judges by placing rival estates, genres, and claims side by side until they expose each other; the Knight–Miller pairing shows the mechanism in miniature.",
+     "evidence": "Passage one, the Knight's Tale: Theseus contains Palamon and Arcite's rival love for Emily by staging a formal tournament, with lists, rules, and prayers to the gods, so desire is channelled into chivalric order — yet the winner still dies, and order proves fragile. Passage two, the Miller's Tale, told to 'quite' (repay) the Knight: Nicholas persuades the carpenter John that a second Flood is coming, hangs tubs from the rafters for the household to sleep in, and uses the trick to bed John's wife Alison, while Absolon's courtly wooing ends in a branding. The wording and form do the judging: the Miller's Prologue announces the repayment, and fabliau trickery — body, money, and cunning — answers romance's regulated desire with a household where every order (marriage, craft, courtship) is turned upside down. Neither tale needs a narrator's verdict; each re-reads the other.",
+     "counter": "A rival reading takes the Parson or the Retraction as Chaucer's final word, revoking the worldly tales. They matter and may frame the whole, but the frame's energy, the explicit quiting between tales, and manuscript disorder resist reducing the work to that one voice without argument."
     },
     "sourceRefs": [
      {
       "sourceId": "mann-chaucer",
-      "locator": "Introduction, on Chaucer, estates satire, and the General Prologue"
+      "locator": "on estates satire, social classes, and the General Prologue"
      },
      {
       "sourceId": "skeat-chaucer",
-      "locator": "General Prologue; Knight’s Tale and Miller’s Tale; Pardoner’s Prologue and Tale"
+      "locator": "Miller's Prologue (quiting the Knight); Knight's Tale (Theseus's tournament); Miller's Tale (Nicholas's Flood trick)"
      }
     ]
    }

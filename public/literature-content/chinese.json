@@ -5062,26 +5062,26 @@
    "accelerated": false,
    "entry": {
     "invitation": "Modernity arrives not only in streets and manifestos, but in diaries, kitchens, marriages, and occupied Shanghai flats.",
-    "whyItMatters": "Women writers test May Fourth promises against household power and war. Eileen Chang's anti-romances became modern Chinese fiction's most influential style.",
-    "shortAnswer": "May Fourth promised the 'new woman': educated, choosing love, escaping the patriarchal family. Women writers recorded the bill. Ding Ling's Miss Sophia's Diary (1928) gave female desire a frank, restless first person; Xiao Hong remembered a northeastern village and a woman's suffering body under war and poverty. Eileen Chang, writing in Japanese-occupied Shanghai, refused uplift altogether. Love in a Fallen City lets a divorced woman win marriage only because Hong Kong falls; The Golden Cangue shows a woman deformed by the family that bought her. Chang's glittering surfaces — clothes, rooms, gestures — carry historical pressure without slogans. Together these writers move modernity indoors, where power actually lives. Their work also complicates any account in which modern literature moves simply from tradition to liberation.",
+    "whyItMatters": "May Fourth — the 1919 protest movement and the wider New Culture campaign for vernacular literature, science, democracy, and women's emancipation — promised a 'new woman'; women writers tested that promise against household power and war. Eileen Chang's anti-romances show how marriage and money, not liberation, decide her heroines' fates.",
+    "shortAnswer": "May Fourth, the movement that took its name from the Beijing student protests of 4 May 1919 and grew into a wider campaign for cultural and social reform, promised the 'new woman': educated, choosing love, escaping the patriarchal family. Women writers recorded the bill. Ding Ling's Miss Sophia's Diary, written in 1927 and published in 1928, gave female desire a frank, restless first person. Xiao Hong, writing Tales of Hulan River in wartime exile, remembered the northeastern town of her childhood and the suffering it inflicted, above all on women. Eileen Chang, writing in Japanese-occupied Shanghai, often withholds redemptive uplift: Love in a Fallen City lets a divorced woman win marriage only because Hong Kong falls, and The Golden Cangue shows a woman deformed by the family that bought her. Chang's glittering surfaces — clothes, rooms, gestures — carry historical pressure without slogans. Together these writers move modernity indoors, where power actually lives, and complicate any account in which modern literature moves simply from tradition to liberation.",
     "canSay": [
      "Ding Ling gives female desire a frank diary voice.",
-     "Xiao Hong writes village, body, and war.",
-     "Chang's anti-romance refuses May Fourth uplift."
+     "Xiao Hong writes a remembered childhood town, the body, and endurance.",
+     "Chang's anti-romance tests May Fourth uplift against marriage and money."
     ],
     "shouldNotClaim": [
      "Women writers merely illustrated male reform programmes.",
      "Chang is only a writer of romantic love stories."
     ],
-    "sixtySeconds": "Ding Ling and Xiao Hong test new-woman promises against family, body, and war. Eileen Chang turns occupied Shanghai surfaces into historical pressure. Modernity moves indoors, where power lives."
+    "sixtySeconds": "Ding Ling and Xiao Hong test new-woman promises against family, body, and memory. Eileen Chang turns occupied Shanghai surfaces into historical pressure. Modernity moves indoors, where power lives."
    },
    "primary": {
     "work": "Eileen Chang, Love in a Fallen City and The Golden Cangue; Ding Ling, Miss Sophia's Diary; Xiao Hong, Tales of Hulan River excerpts",
-    "edition": "Eileen Chang, Love in a Fallen City and Other Stories, translated by Karen S. Kingsbury (NYRB Classics, 2007); Ding Ling, 'Miss Sophia's Diary' (written 1927, published 1928), translated by Tani E. Barlow, in Tani E. Barlow with Gary J. Bjorge (eds.), I Myself Am a Woman: Selected Writings of Ding Ling (Beacon Press, 1989); Xiao Hong, Tales of Hulan River, translated by Howard Goldblatt (Indiana University Press)",
-    "translator": "Karen S. Kingsbury; Tani E. Barlow (Ding Ling); Howard Goldblatt",
+    "edition": "Eileen Chang, Love in a Fallen City and Other Stories, translated by Karen S. Kingsbury and Eileen Chang (NYRB Classics, 2006), with 'Love in a Fallen City' in Kingsbury's translation and 'The Golden Cangue' in Chang's own translation; Ding Ling, 'Miss Sophia's Diary' (written 1927, published 1928), translated by Tani E. Barlow, in Tani E. Barlow with Gary J. Bjorge (eds.), I Myself Am a Woman: Selected Writings of Ding Ling (Beacon Press, 1989); Xiao Hong, Tales of Hulan River, translated by Howard Goldblatt (Indiana University Press)",
+    "translator": "Karen S. Kingsbury and Eileen Chang (Chang stories, as specified in the edition note); Tani E. Barlow (Ding Ling); Howard Goldblatt (Xiao Hong)",
     "rights": "in-copyright-brief-quote",
     "excerpt": null,
-    "readingNote": "Read one Chang novella in Kingsbury, Miss Sophia's Diary in Barlow, and Tales of Hulan River excerpts in Goldblatt. No excerpt is quoted here because the assigned translations are in copyright; use library copies of the named editions."
+    "readingNote": "Read 'Love in a Fallen City' in Kingsbury's translation and 'The Golden Cangue' in Chang's own translation, both in the NYRB collection; Miss Sophia's Diary in Barlow's translation; and Tales of Hulan River excerpts in Goldblatt's translation. No excerpt is quoted here because the assigned translations are in copyright; use library copies of the named editions."
    },
    "sections": [
     {
@@ -5107,11 +5107,11 @@
        ]
       },
       {
-       "text": "War with Japan displaced Xiao Hong and shadowed writing across the 1930s and 1940s.",
+       "text": "Xiao Hong wrote Tales of Hulan River in wartime exile, looking back to the northeastern town of her childhood — the time of composition and the time remembered are different.",
        "sourceRefs": [
         {
-         "sourceId": "chow-modernity",
-         "locator": "the discussion of women, modernity, and reading between West and East"
+         "sourceId": "goldblatt-xiaohong",
+         "locator": "Tales of Hulan River, in Howard Goldblatt's translation"
         }
        ]
       }
@@ -5143,8 +5143,8 @@
        "text": "The Golden Cangue follows Qiqiao from bought bride to tyrannical mother, damage reproducing itself.",
        "sourceRefs": [
         {
-         "sourceId": "chow-modernity",
-         "locator": "the discussion of women, modernity, and reading between West and East"
+         "sourceId": "kingsbury-chang",
+         "locator": "'The Golden Cangue', in Eileen Chang's own translation"
         }
        ]
       }
@@ -5173,11 +5173,11 @@
        ]
       },
       {
-       "text": "Xiao Hong's episodic village memory mixes lyric observation with scenes of cruelty and endurance.",
+       "text": "Xiao Hong's episodic memory of the Hulan town of her childhood mixes lyric observation with scenes of cruelty and endurance.",
        "sourceRefs": [
         {
-         "sourceId": "chow-modernity",
-         "locator": "the discussion of women, modernity, and reading between West and East"
+         "sourceId": "goldblatt-xiaohong",
+         "locator": "Tales of Hulan River, in Howard Goldblatt's translation: the remembered Hulan town"
         }
        ]
       }
@@ -5230,11 +5230,11 @@
        ]
       },
       {
-       "text": "Kingsbury's translations are in copyright and stylistically strong; wording claims should name her and the edition used.",
+       "text": "The NYRB Chang translations are in copyright and split between translators — Kingsbury for 'Love in a Fallen City', Chang herself for 'The Golden Cangue' — so wording claims should name the story's translator and the edition used.",
        "sourceRefs": [
         {
          "sourceId": "kingsbury-chang",
-         "locator": "'Love in a Fallen City' and 'The Golden Cangue'"
+         "locator": "'Love in a Fallen City' in Karen S. Kingsbury's translation and 'The Golden Cangue' in Eileen Chang's own translation"
         }
        ]
       }
@@ -5256,7 +5256,7 @@
      },
      {
       "label": "Xiao Hong",
-      "detail": "Village body under war"
+      "detail": "Childhood town remembered in exile"
      },
      {
       "label": "Eileen Chang",
@@ -5293,8 +5293,8 @@
     {
      "id": "kingsbury-chang",
      "title": "Love in a Fallen City and Other Stories",
-     "author": "Eileen Chang, translated by Karen S. Kingsbury",
-     "publisher": "NYRB Classics, 2007",
+     "author": "Eileen Chang, translated by Karen S. Kingsbury and Eileen Chang ('The Golden Cangue' translated by Chang herself)",
+     "publisher": "NYRB Classics, 2006",
      "kind": "primary-text"
     },
     {
@@ -5316,7 +5316,7 @@
     {
      "id": "CN11-C1",
      "front": "Who wrote Miss Sophia's Diary?",
-     "back": "Ding Ling, in 1928.",
+     "back": "Ding Ling — written in 1927, published in 1928.",
      "sourceRefs": [
       {
        "sourceId": "barlow-women",
@@ -5331,7 +5331,7 @@
      "sourceRefs": [
       {
        "sourceId": "kingsbury-chang",
-       "locator": "'Love in a Fallen City'"
+       "locator": "'Love in a Fallen City', in Karen S. Kingsbury's translation"
       }
      ]
     },
@@ -5341,19 +5341,19 @@
      "back": "The bought bride turned tyrannical mother in The Golden Cangue.",
      "sourceRefs": [
       {
-       "sourceId": "chow-modernity",
-       "locator": "the discussion of Eileen Chang and The Golden Cangue"
+       "sourceId": "kingsbury-chang",
+       "locator": "'The Golden Cangue', in Eileen Chang's own translation"
       }
      ]
     },
     {
      "id": "CN11-C4",
-     "front": "Who translated Chang for this module?",
-     "back": "Karen S. Kingsbury.",
+     "front": "Who translated the two Chang stories in this module?",
+     "back": "Karen S. Kingsbury translated 'Love in a Fallen City'; Eileen Chang translated 'The Golden Cangue' herself.",
      "sourceRefs": [
       {
        "sourceId": "kingsbury-chang",
-       "locator": "'Love in a Fallen City' and 'The Golden Cangue'"
+       "locator": "'Love in a Fallen City' in Karen S. Kingsbury's translation and 'The Golden Cangue' in Eileen Chang's own translation"
       }
      ]
     },
@@ -5430,8 +5430,8 @@
      "explanation": "Qiqiao's injury becomes tyranny.",
      "sourceRefs": [
       {
-       "sourceId": "chow-modernity",
-       "locator": "the discussion of women, modernity, and reading between West and East"
+       "sourceId": "kingsbury-chang",
+       "locator": "'The Golden Cangue', in Eileen Chang's own translation"
       }
      ]
     },
@@ -5459,15 +5459,15 @@
      "options": [
       "A southern treaty port in wartime",
       "A Beijing university in the 1920s",
-      "A northeastern village of her childhood",
+      "The northeastern town of her childhood",
       "A Shanghai ballroom and its dance hall crowd"
      ],
      "correct": 2,
-     "explanation": "Village memory under poverty and war.",
+     "explanation": "Written in wartime exile, it recalls the Hulan town of her childhood; the war belongs to its composition, not to the setting remembered.",
      "sourceRefs": [
       {
-       "sourceId": "chow-modernity",
-       "locator": "the discussion of women, modernity, and reading between West and East"
+       "sourceId": "goldblatt-xiaohong",
+       "locator": "Tales of Hulan River, in Howard Goldblatt's translation"
       }
      ]
     },
@@ -5493,7 +5493,7 @@
    "practice": {
     "id": "CN11-P1",
     "title": "Modernity indoors",
-    "prompt": "Compare Eileen Chang in Karen S. Kingsbury's translation with Ding Ling's Miss Sophia's Diary in Tani E. Barlow's translation. Argue how household, body, or city surface carries historical pressure.",
+    "prompt": "Compare Eileen Chang — 'Love in a Fallen City' in Karen S. Kingsbury's translation and 'The Golden Cangue' in Chang's own translation — with Ding Ling's Miss Sophia's Diary in Tani E. Barlow's translation. Argue how household, body, or city surface carries historical pressure.",
     "answerSections": [
      {
       "id": "claim",
@@ -5533,13 +5533,21 @@
     ],
     "modelAnswer": {
      "claim": "These writers locate modernity where power is exercised daily: marriage markets, rented rooms, and a body that cannot exit the family or the war.",
-     "evidence": "Sophia's diary in Barlow's translation turns desire into self-interrogation, while Chang in Kingsbury's lets Hong Kong's fall price a marriage in Love in a Fallen City and Qiqiao's household in The Golden Cangue convert injury into rule over others.",
-     "counter": "A public-history reading may call this private; the texts show the private sphere deciding who eats, marries, and survives."
+     "evidence": "Sophia's diary in Barlow's translation turns desire into self-interrogation, while Chang lets Hong Kong's fall price a marriage in 'Love in a Fallen City', in Kingsbury's translation, and Qiqiao's household in 'The Golden Cangue', in Chang's own translation, convert injury into rule over others.",
+     "counter": "The strongest rival is a public-history reading: May Fourth reform campaigns, the war with Japan, and the fall of Hong Kong are the real agents, and these interiors merely register forces decided elsewhere — on that view, Sophia's diary is a symptom of new-woman discourse and the heroine's marriage in 'Love in a Fallen City' a footnote to the war. That reading rightly insists the household is not sealed off from history, and the claim should concede it: war and reform supply the pressure. But it cannot explain the direction of the outcomes — why liberation talk leaves Sophia scrutinising herself, or why a city's fall, not love or reform, is what finally makes a marriage possible. The interiors are where public forces are converted into who may eat, marry, and survive, which is a mechanism, not a backdrop."
     },
     "sourceRefs": [
      {
       "sourceId": "huang-domesticity",
       "locator": "the discussion of Eileen Chang, Shanghai, war, and domesticity"
+     },
+     {
+      "sourceId": "kingsbury-chang",
+      "locator": "'Love in a Fallen City' in Karen S. Kingsbury's translation and 'The Golden Cangue' in Eileen Chang's own translation"
+     },
+     {
+      "sourceId": "barlow-dingling",
+      "locator": "'Miss Sophia's Diary', in Tani E. Barlow's translation"
      }
     ]
    }
