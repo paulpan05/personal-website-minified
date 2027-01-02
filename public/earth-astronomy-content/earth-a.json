@@ -3178,12 +3178,12 @@
    "entry": {
     "invitation": "Some atoms are clocks: they transform into other atoms at a rate no furnace or pressure can change.",
     "whyItMatters": "Radiometric dating supplies the numbers that relative dating cannot, from the 4.54-billion-year age of Earth to ash beds that pin fossil boundaries. Understanding its assumptions is what separates a date from a guess.",
-    "shortAnswer": "Radioactive parent isotopes decay to daughter isotopes with a constant probability per unit time, characterized by a half-life: after one half-life half the parent remains, after two a quarter, and so on exponentially. Measuring parent and daughter amounts therefore gives elapsed time, provided the system stayed closed and initial daughter is accounted for. Different systems suit different ages and materials: carbon-14, half-life about 5,730 years, dates once-living material to roughly fifty thousand years; potassium-argon and argon-argon date volcanic rocks over millions to billions of years; uranium-lead in zircon, with half-lives of 704 million and 4.47 billion years, reaches Earth's earliest history. The isochron method removes the initial-daughter assumption by plotting several minerals from one rock: closed-system samples of one age fall on a straight line whose slope gives the age and whose intercept gives initial composition, while disturbed samples scatter and warn the analyst. Concordance between independent decay systems in the same rock is the strongest check. Dated ash beds and intrusions bracketing fossil zones calibrate the geologic timescale maintained by the IUGS, whose boundaries carry stated uncertainties that shrink as methods improve.",
+    "shortAnswer": "Radioactive parent isotopes decay to daughter isotopes with a constant probability per unit time, characterized by a half-life: after one half-life half the parent remains, after two a quarter, and so on exponentially. Measuring parent and daughter amounts therefore gives elapsed time, provided the system stayed closed and initial daughter is accounted for. Different systems suit different ages and materials: carbon-14, half-life about 5,730 years, dates once-living material to roughly fifty thousand years; potassium-argon and argon-argon date volcanic rocks over millions to billions of years; uranium-lead in zircon, with half-lives of 704 million and 4.47 billion years, reaches Earth's earliest history. The isochron method estimates the unknown initial daughter-isotope ratio instead of assuming it, by plotting several minerals from one rock: closed-system samples of one age that shared one initial composition fall on a straight line whose slope gives the age and whose intercept gives that shared initial composition, while disturbed samples scatter and warn the analyst — though mixing two components can also fake a straight line. Concordance between independent decay systems in the same rock is the strongest check. Dated ash beds and intrusions bracketing fossil zones calibrate the geologic timescale maintained by the IUGS; each boundary age and its uncertainty come from the dating studies behind that boundary and shrink as methods improve.",
     "canSay": [
      "Age follows from parent-daughter ratio and half-life through exponential decay.",
      "Match the decay system to the age range and material being dated.",
-     "Isochron linearity tests closed-system behaviour; scatter warns of disturbance.",
-     "Independent systems agreeing is the strongest confirmation of an age."
+     "Isochron linearity tests closed-system behaviour given a shared initial ratio; scatter warns of disturbance, and mixing can mimic a line.",
+     "Chemically distinct systems agreeing is the strongest confirmation of an age."
     ],
     "shouldNotClaim": [
      "Do not date a rock with a system whose half-life mismatches its age.",
@@ -3211,15 +3211,15 @@
     },
     {
      "id": "C05",
-     "claim": "Isochron slope gives age and intercept gives initial daughter composition."
+     "claim": "Isochron slope gives age and intercept gives the shared initial daughter-isotope ratio."
     },
     {
      "id": "C06",
-     "claim": "Isochron scatter indicates open-system disturbance or mixed ages."
+     "claim": "Isochron scatter indicates open-system disturbance or mixed ages; mixing can also mimic an isochron line."
     },
     {
      "id": "C07",
-     "claim": "Concordant ages from independent decay systems confirm reliability."
+     "claim": "Concordant ages from chemically distinct decay systems confirm reliability; the two uranium-lead clocks share chemistry."
     },
     {
      "id": "C08",
@@ -3248,7 +3248,7 @@
      "title": "Decay law and clock selection",
      "bullets": [
       {
-       "text": "Each unstable nucleus decays with fixed probability per unit time, so a population follows an exponential: remaining parent equals initial parent times e to the minus decay constant times time. Half-life, the time for half to decay, is the natural unit. After about ten half-lives too little parent remains to measure precisely, setting each system's range.",
+       "text": "Each unstable nucleus decays with fixed probability per unit time, so a population follows an exponential: remaining parent equals initial parent times e to the minus decay constant times time. Half-life, the time for half to decay, is the natural unit. After about ten half-lives only about a thousandth of the parent remains; whether that is measurable depends on analytical sensitivity, daughter accumulation, initial composition, and contamination, so ten half-lives is a rule of thumb for a system's range, not a hard limit.",
        "claimIds": [
         "C01",
         "C02"
@@ -3286,7 +3286,7 @@
        ]
       },
       {
-       "text": "Long-lived systems match deep time. Uranium-238 decays to lead-206 with a 4.47-billion-year half-life and uranium-235 to lead-207 at 704 million years, giving two clocks in one zircon crystal. Potassium-40 to argon-40, half-life 1.25 billion years, dates volcanic feldspar and mica, while rubidium-strontium and samarium-neodymium suit whole-rock and mantle studies.",
+       "text": "Long-lived systems match deep time. Uranium-238 decays to lead-206 with a 4.47-billion-year half-life and uranium-235 to lead-207 at 704 million years, giving two clocks in one zircon crystal. Potassium-40, half-life 1.25 billion years, dates volcanic feldspar and mica through its argon-40 branch — only about a tenth of potassium-40 decays produce argon-40, the rest mostly calcium-40, and the age equation accounts for that branching ratio — while rubidium-strontium and samarium-neodymium suit whole-rock and mantle studies.",
        "claimIds": [
         "C04"
        ],
@@ -3304,7 +3304,7 @@
      "title": "Isochrons, concordance, and disturbance",
      "bullets": [
       {
-       "text": "An isochron plots daughter-to-stable-isotope ratio against parent-to-stable-isotope ratio for co-genetic minerals with differing parent content. If all share one age and initial composition and stayed closed, points define a line whose slope increases with age. The intercept recovers initial daughter, so no assumption about starting composition is needed.",
+       "text": "An isochron plots daughter-to-stable-isotope ratio against parent-to-stable-isotope ratio for co-genetic minerals with differing parent content. If all share one age and initial composition and stayed closed, points define a line whose slope increases with age. The intercept recovers that shared initial daughter-isotope ratio, so its value need not be assumed in advance — but the samples must genuinely share one initial composition and one age, and mixing two components of different composition can also produce an apparently excellent straight line, so linearity alone does not prove an isochron age.",
        "claimIds": [
         "C05"
        ],
@@ -3329,7 +3329,7 @@
        ]
       },
       {
-       "text": "Concordance is the decisive test: uranium-238 and uranium-235 clocks in one zircon, or argon-argon and uranium-lead ages on one ash bed, involve different elements, chemistry, and decay modes. Agreement within uncertainty is exceedingly unlikely if either system was disturbed, which is why concordant ages anchor timescale boundaries and extinction horizons.",
+       "text": "Concordance is the decisive test, with a distinction. The uranium-238 and uranium-235 clocks in one zircon are isotopically distinct but not chemically independent: both are uranium decaying through alpha and beta steps to lead in the same crystal, so shared disturbance, and especially complete resetting, can move both together and yield concordant ages for the resetting event. Argon-argon and uranium-lead ages on one ash bed involve different elements, chemistry, and decay modes, so their agreement within uncertainty is exceedingly unlikely if either system was disturbed. That is why concordant ages from chemically distinct systems anchor timescale boundaries and extinction horizons.",
        "claimIds": [
         "C07"
        ],
@@ -3360,7 +3360,7 @@
      "title": "Timescale construction and Earth's age",
      "bullets": [
       {
-       "text": "The geologic timescale merges relative order with numerical calibration. Boundaries are defined at reference sections by fossil or magnetic markers, then dated by bracketing ash beds and intrusions with radiometric ages. The IUGS chart publishes each boundary age with uncertainty; the Cretaceous-Paleogene boundary near 66.0 million years is known to within about one hundred thousand years.",
+       "text": "The geologic timescale merges relative order with numerical calibration. Boundaries are defined at reference sections by fossil or magnetic markers, then dated by bracketing ash beds and intrusions with radiometric ages. The IUGS International Chronostratigraphic Chart lists the resulting boundary ages, but not every entry carries an explicit uncertainty: some boundaries are defined numerically and others at reference sections, and the uncertainty lives in the dating studies behind each age. For example, argon-argon and uranium-lead dating put the Cretaceous-Paleogene boundary at 66.043 million years with an uncertainty of about 43,000 years.",
        "claimIds": [
         "C10"
        ],
@@ -3368,11 +3368,15 @@
         {
          "sourceId": "iugs-timescale",
          "locator": "International Chronostratigraphic Chart, current version"
+        },
+        {
+         "sourceId": "renne-2013-kpg",
+         "locator": "Science 339, 684-687 (2013): K-Pg boundary 66.043 ± 0.043 Ma"
         }
        ]
       },
       {
-       "text": "Earth's age comes from meteorites, because Earth's oldest rocks have been recycled. Lead isotope ratios in iron meteorites and the Canyon Diablo meteorite define an isochron near 4.54 billion years, interpreted as solar-system formation, with Earth accreting shortly after. Oldest terrestrial zircons near 4.4 billion years and lunar rocks near 4.5 billion years corroborate the scale.",
+       "text": "Earth's age comes from meteorites, because Earth's oldest rocks have been recycled. Lead-lead dating compares lead isotope ratios across meteorites: troilite in the Canyon Diablo iron meteorite, nearly free of uranium, preserves the primitive lead composition the Solar System started with, and other meteorites plus terrestrial lead fall on the isochron defined from that starting point, giving about 4.54 billion years for Earth and the meteorites as one system. That is younger than the earliest dated Solar System solids, calcium-aluminium-rich inclusions in primitive meteorites at about 4.567 billion years: Earth finished accreting tens of millions of years after the first solids formed. Oldest terrestrial zircons near 4.4 billion years and lunar rocks near 4.5 billion years corroborate the scale.",
        "claimIds": [
         "C11"
        ],
@@ -3380,6 +3384,10 @@
         {
          "sourceId": "langmuir-broecker-habitable",
          "locator": "chapters on dating, early Earth, and planetary chronology"
+        },
+        {
+         "sourceId": "connelly-2012-cai",
+         "locator": "Science 338, 651-655 (2012): CAI lead-lead age 4567.30 ± 0.16 Ma"
         }
        ]
       },
@@ -3397,7 +3405,7 @@
        ]
       },
       {
-       "text": "Closure temperature governs what a date means. Zircon retains lead above roughly nine hundred degrees Celsius, so uranium-lead dates crystallization; mica retains argon below about three hundred fifty degrees, so argon ages date cooling during exhumation. The same rock legitimately yields different ages from different systems, each recording a different point on its thermal path.",
+       "text": "Closure temperature governs what a date means. Zircon's effective closure temperature for lead is very high, commonly around or above nine hundred degrees Celsius: lead diffusion becomes negligible once the crystal cools below closure, so uranium-lead dates crystallization, though grain size, cooling history, and radiation damage shift the effective threshold. Mica retains argon below about three hundred fifty degrees, so argon ages date cooling during exhumation. The same rock legitimately yields different ages from different systems, each recording a different point on its thermal path.",
        "claimIds": [
         "C08"
        ],
@@ -3474,8 +3482,8 @@
      "title": "Decay curves for three systems",
      "kind": "plot",
      "spec": "Semilog y parent fraction 1 to 0.001, x time scaled in half-lives 0-10; annotate carbon-14 half-life 5730 yr, potassium-40 1.25 Gyr, uranium-238 4.47 Gyr; shade measurable window 0.1-10 half-lives.",
-     "caption": "Each system measures ages within about ten of its half-lives.",
-     "alt": "Schematic plot figure — Decay curves for three systems: Each system measures ages within about ten of its half-lives.",
+     "caption": "Decay curves: after about ten half-lives only a thousandth of the parent remains, a rule-of-thumb range limit set by measurement sensitivity.",
+     "alt": "Schematic plot figure — Decay curves for three systems: Decay curves: after about ten half-lives only a thousandth of the parent remains, a rule-of-thumb range limit set by measurement sensitivity.",
      "labels": {
       "x": "Time (half-lives)",
       "y": "Parent fraction remaining (log scale)",
@@ -3565,7 +3573,7 @@
     {
      "id": "k4",
      "front": "Why zircon uranium-lead for oldest rocks?",
-     "back": "Two long half-lives, robust crystal, high lead closure temperature near 900 °C.",
+     "back": "Two long half-lives, robust crystal, lead closure temperature near or above 900 °C, retaining lead once cooled below it.",
      "claimIds": [
       "C04"
      ],
@@ -3579,7 +3587,7 @@
     {
      "id": "k5",
      "front": "Isochron slope and intercept mean what?",
-     "back": "Slope gives age; intercept gives initial daughter isotope composition.",
+     "back": "Slope gives age; intercept gives the shared initial daughter isotope ratio, which all samples must genuinely have in common.",
      "claimIds": [
       "C05"
      ],
@@ -3593,7 +3601,7 @@
     {
      "id": "k6",
      "front": "Isochron scatter indicates what?",
-     "back": "Open-system disturbance, mixing, or samples of differing age or initial composition.",
+     "back": "Open-system disturbance, mixing, or samples of differing age or initial composition; mixing can also fake a straight line.",
      "claimIds": [
       "C06"
      ],
@@ -3607,7 +3615,7 @@
     {
      "id": "k7",
      "front": "Strongest confirmation of an age?",
-     "back": "Concordance between independent decay systems with different chemistry and decay modes.",
+     "back": "Concordance between chemically distinct decay systems; the two uranium-lead clocks share chemistry, so complete resetting can concordantly date the reset.",
      "claimIds": [
       "C07"
      ],
@@ -3735,7 +3743,7 @@
       "Reworking of detrital grains"
      ],
      "answerIndex": 0,
-     "explanation": "Two independent clocks agreeing confirms the age.",
+     "explanation": "Two uranium-lead clocks agreeing is concordance; they share chemistry, so it is weaker than agreement between chemically distinct systems.",
      "claimIds": [
       "C07"
      ],
@@ -3756,7 +3764,7 @@
       "Meteorite lead isotope isochrons"
      ],
      "answerIndex": 3,
-     "explanation": "Meteorites preserve solar-system formation lead ratios.",
+     "explanation": "Meteorite lead-lead isochrons, anchored by primitive lead in Canyon Diablo troilite, give about 4.54 billion years; the earliest Solar System solids are older, near 4.567 billion years.",
      "claimIds": [
       "C11"
      ],
@@ -3945,11 +3953,19 @@
     {
      "sourceId": "langmuir-broecker-habitable",
      "note": "Early Earth and planetary chronology"
+    },
+    {
+     "sourceId": "renne-2013-kpg",
+     "note": "Argon-argon and uranium-lead age of the Cretaceous-Paleogene boundary, 66.043 ± 0.043 Ma."
+    },
+    {
+     "sourceId": "connelly-2012-cai",
+     "note": "Lead-lead age of calcium-aluminium-rich inclusions, the earliest dated Solar System solids, 4567.30 ± 0.16 Ma."
     }
    ],
    "datedFacts": [
     {
-     "fact": "Boundary ages quoted (e.g. Cretaceous-Paleogene near 66.0 Ma) are those of the current IUGS International Chronostratigraphic Chart and are revised as dating improves",
+     "fact": "Boundary ages quoted are those of the current IUGS International Chronostratigraphic Chart and are revised as dating improves; the Cretaceous-Paleogene age 66.043 ± 0.043 Ma and its uncertainty come from the dating study cited, not from a universal chart uncertainty",
      "asOf": "2026",
      "sourceId": "iugs-timescale"
     }

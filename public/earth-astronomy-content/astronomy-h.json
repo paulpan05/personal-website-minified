@@ -5638,7 +5638,7 @@
    "accelerated": false,
    "hours": 3.5,
    "question": "Why do early-universe and local measurements of the expansion rate disagree, and what would resolve the disagreement?",
-   "summary": "The microwave background, interpreted inside LambdaCDM, infers H0 near 67 km/s/Mpc, while the local distance ladder measures near 73. Both chains are laid out with their error budgets, and neither is declared the winner.",
+   "summary": "The microwave background, interpreted inside LambdaCDM, infers H0 near 67 km/s/Mpc, while the local distance ladder measures near 73. Both chains are laid out with their leading error terms, and neither is declared the winner.",
    "entry": {
     "invitation": "Two careful ways of measuring how fast the universe expands give answers about 8 percent apart, each claiming precision near 1 percent. That mismatch is one of the sharpest open problems in cosmology.",
     "whyItMatters": "H0 sets the age and size scales of the universe and anchors every extragalactic distance. If the gap is a systematic error, finding it sharpens all of cosmology; if it is new physics, it points to something missing in the standard model.",
@@ -5703,7 +5703,7 @@
      "title": "Two different kinds of measurement",
      "bullets": [
       {
-       "text": "The microwave background measures an angle: the acoustic peak scale is the sound horizon at recombination divided by the angular-diameter distance to redshift about 1090. Given the physical matter and baryon densities from peak heights, flat LambdaCDM turns that angle into an expansion rate today, which is why the Planck value is an inference inside a model.",
+       "text": "The microwave background measures an angle: the acoustic peak scale is the comoving sound horizon at recombination divided by the comoving transverse distance to redshift about 1090, θ* = r_s(z*)/D_M(z*) — equivalently the physical sound horizon then divided by the angular-diameter distance. Given the physical matter and baryon densities from peak heights, flat LambdaCDM turns that angle into an expansion rate today, which is why the Planck value is an inference inside a model.",
        "claimIds": [
         "C01"
        ],
@@ -5715,7 +5715,7 @@
        ]
       },
       {
-       "text": "The sound horizon is how far sound waves in the photon-baryon plasma travelled before recombination, about 147 megaparsecs comoving. It depends on the expansion rate before recombination, hence on radiation density and any early dark energy, and on the baryon-to-photon ratio that sets the sound speed through the epoch.",
+       "text": "The sound horizon is how far sound waves in the photon-baryon plasma travelled before recombination: about 144 megaparsecs comoving at recombination itself, growing to about 147 megaparsecs at the slightly later baryon-drag epoch, the scale galaxy surveys use as the BAO ruler. The two numbers are often conflated; they differ by about two percent. It depends on the expansion rate before recombination, hence on radiation density and any early dark energy, and on the baryon-to-photon ratio that sets the sound speed through the epoch.",
        "claimIds": [
         "C04"
        ],
@@ -5769,7 +5769,7 @@
        ]
       },
       {
-       "text": "The SH0ES programme reported 73.0 plus or minus 1.0 kilometres per second per megaparsec in 2022 from 42 Type Ia supernovae in 37 host galaxies with Cepheid distances. Its error budget is dominated by the supernova Hubble-flow sample and Cepheid calibration terms, each at the one to two percent level, added with covariances between rungs.",
+       "text": "The SH0ES programme reported 73.0 plus or minus 1.0 kilometres per second per megaparsec in 2022 from 42 Type Ia supernovae in 37 host galaxies with Cepheid distances. Its error budget combines the geometric-anchor and Cepheid-calibration uncertainty on the calibrator supernovae with the Hubble-flow supernova intercept uncertainty, added with covariances between rungs; no single term dominates, and the total is about 1.4 percent.",
        "claimIds": [
         "C02"
        ],
@@ -5777,6 +5777,10 @@
         {
          "sourceId": "dodelson-schmidt-3e",
          "locator": "ch. on local H0 measurements"
+        },
+        {
+         "sourceId": "riess-2022-shoes",
+         "locator": "ApJ 934, L7 (2022): 42 Type Ia supernovae, Cepheid calibration"
         }
        ]
       },
@@ -5811,7 +5815,7 @@
      "title": "Where the leverage sits",
      "bullets": [
       {
-       "text": "The acoustic angle is measured to about 0.03 percent, so raising the early inference from 67.4 to 73 at fixed angle requires shrinking the sound horizon by roughly 8 percent, about 12 megaparsecs. Any early-universe fix must remove that much sound travel without spoiling the peak-height ratios that fix baryon and matter densities.",
+       "text": "The acoustic angle is measured to about 0.03 percent. In the illustrative scaling where everything else in the late-time expansion history is held fixed, raising the early inference from 67.4 to 73 at fixed angle requires shrinking the sound horizon by roughly 8 percent, about 12 megaparsecs: fixing the angle forces the sound horizon and the distance to recombination to change in proportion, and that distance also depends on the expansion history and other cosmological parameters, so the proportionality is conditional, not a law. Any early-universe fix must remove that much sound travel without spoiling the peak-height ratios that fix baryon and matter densities.",
        "claimIds": [
         "C04"
        ],
@@ -5835,7 +5839,7 @@
        ]
       },
       {
-       "text": "The inverse distance ladder combines BAO distances, including DESI measurements released from 2024, with a sound-horizon calibration from big-bang nucleosynthesis baryon density instead of the microwave background. DESI BAO with that calibration gives H nought near 68.5, close to the Planck value, which means the disagreement is between the local ladder and the sound-horizon scale generally, not with one satellite's analysis choices.",
+       "text": "The inverse distance ladder combines BAO distances, including DESI measurements released from 2024, with a sound-horizon calibration from big-bang nucleosynthesis baryon density instead of the microwave background. Turning that baryon density into a BAO ruler still assumes standard early-universe physics — the radiation content and expansion rate before recombination that set the drag-epoch sound horizon — so it is independent of the local ladder, not assumption-free. DESI BAO with that calibration gives H nought near 68.5, close to the Planck value, which means the disagreement is between the local ladder and the sound-horizon scale generally, not with one satellite's analysis choices.",
        "claimIds": [
         "C09"
        ],
@@ -5895,8 +5899,12 @@
        ],
        "sourceRefs": [
         {
-         "sourceId": "ryden-cosmology-2e",
-         "locator": "ch. on the Hubble tension"
+         "sourceId": "riess-2024-jwst-cepheids",
+         "locator": "ApJ Letters 962, L17 (2024): JWST Cepheid photometry rejects unrecognized crowding at 8.2 sigma"
+        },
+        {
+         "sourceId": "riess-2022-shoes",
+         "locator": "ApJ 934, L7 (2022): SH0ES H0 = 73.0 ± 1.0 km/s/Mpc"
         }
        ]
       },
@@ -5933,20 +5941,20 @@
      "id": "d2",
      "title": "Sound-horizon leverage",
      "kind": "plot",
-     "spec": "x: fractional change in sound horizon r_s from -12% to +2%; y: inferred H0 (km/s/Mpc) 64 to 76 computed as 67.4/(1+delta) at fixed acoustic angle; mark delta=0 (67.4) and delta=-8% (about 73); shade region excluded by peak-height fits qualitatively.",
-     "caption": "Raising the early H0 to the local value requires shrinking the sound horizon by about 8 percent.",
-     "alt": "Schematic plot figure — Sound-horizon leverage: Raising the early H0 to the local value requires shrinking the sound horizon by about 8 percent.",
+     "spec": "x: fractional change in sound horizon r_s from -12% to +2%; y: inferred H0 (km/s/Mpc) 64 to 76 computed as 67.4/(1+delta), the illustrative fixed-acoustic-angle scaling with the late-time expansion history and other parameters held fixed; mark delta=0 (67.4) and delta=-8% (about 73); shade region excluded by peak-height fits qualitatively.",
+     "caption": "Illustrative fixed-angle scaling, other parameters held fixed: raising the early H0 to the local value requires shrinking the sound horizon by about 8 percent.",
+     "alt": "Schematic plot figure — Sound-horizon leverage: Illustrative fixed-angle scaling, other parameters held fixed: raising the early H0 to the local value requires shrinking the sound horizon by about 8 percent.",
      "labels": {
       "x": "Fractional change in sound horizon r_s",
       "y": "Inferred H₀ (km/s/Mpc)",
-      "series": "Shrinking the sound horizon by about 8% raises inferred H₀ to the local value"
+      "series": "Fixed-angle scaling, other parameters held fixed: shrinking r_s by about 8% raises inferred H₀ to the local value"
      }
     }
    ],
    "code": {
     "language": "python",
     "title": "Tension arithmetic and sound-horizon leverage",
-    "code": "import numpy as np\n\nearly, early_err = 67.4, 0.5     # Planck 2018, flat LambdaCDM\nlocal, local_err = 73.04, 1.04   # SH0ES 2022 ladder\n\ndiff = local - early\nsigma = diff / np.hypot(early_err, local_err)\nprint(f\"difference = {diff:.2f} km/s/Mpc\")\nprint(f\"formal significance = {sigma:.2f} sigma (if budgets complete)\")\n# At fixed acoustic angle, inferred H0 scales as 1/r_s:\nprint(f\"sound-horizon shrink needed: {100*(1-early/local):.1f} percent\")\nprint(f\"equivalent distance-modulus shift: {5*np.log10(local/early):.3f} mag\")",
+    "code": "import numpy as np\n\nearly, early_err = 67.4, 0.5     # Planck 2018, flat LambdaCDM\nlocal, local_err = 73.04, 1.04   # SH0ES 2022 ladder\n\ndiff = local - early\nsigma = diff / np.hypot(early_err, local_err)\nprint(f\"difference = {diff:.2f} km/s/Mpc\")\nprint(f\"formal significance = {sigma:.2f} sigma (if budgets complete)\")\n# Illustrative scaling only: at fixed acoustic angle AND fixed late-time\n# expansion history/other parameters, inferred H0 scales as 1/r_s.\nprint(f\"sound-horizon shrink needed: {100*(1-early/local):.1f} percent\")\nprint(f\"equivalent distance-modulus shift: {5*np.log10(local/early):.3f} mag\")",
     "explanation": "The same 8 percent gap expressed three ways: formal sigma, required sound-horizon change, and required magnitude-calibration shift. Each framing tells a different community how big its fix must be."
    },
    "practice": {
@@ -6012,7 +6020,7 @@
     {
      "id": "k4",
      "front": "What sets the sound horizon?",
-     "back": "Sound travel in the photon-baryon plasma before recombination; about 147 Mpc.",
+     "back": "Sound travel in the photon-baryon plasma before recombination; about 144 Mpc comoving at recombination, about 147 Mpc at the later baryon-drag epoch (the BAO ruler).",
      "claimIds": [
       "C04"
      ],
@@ -6068,7 +6076,7 @@
     {
      "id": "k8",
      "front": "How does early dark energy help?",
-     "back": "It shrinks the sound horizon, raising inferred H₀ at fixed acoustic angle.",
+     "back": "It shrinks the sound horizon, raising inferred H₀ at fixed acoustic angle if the late-time expansion history is otherwise unchanged.",
      "claimIds": [
       "C08"
      ],
@@ -6132,7 +6140,7 @@
     },
     {
      "id": "q2",
-     "question": "To raise the early inference to 73 at fixed acoustic angle, the sound horizon must:",
+     "question": "To raise the early inference to 73 at fixed acoustic angle, other parameters held fixed, the sound horizon must:",
      "options": [
       "shrink by roughly 8 percent",
       "stay fixed while matter density doubles",
@@ -6140,7 +6148,7 @@
       "grow by roughly 8 percent"
      ],
      "answerIndex": 0,
-     "explanation": "Inferred H₀ scales inversely with the sound horizon.",
+     "explanation": "In the illustrative fixed-angle scaling with other parameters held fixed, inferred H₀ scales inversely with the sound horizon; in a full fit the distance also moves with the expansion history.",
      "claimIds": [
       "C04"
      ],
@@ -6182,7 +6190,7 @@
       "supernova light-curve widths alone"
      ],
      "answerIndex": 1,
-     "explanation": "BBN fixes the sound horizon without the local ladder.",
+     "explanation": "BBN baryon density plus standard early-universe physics fixes the drag-epoch sound horizon without the local ladder.",
      "claimIds": [
       "C09"
      ],
@@ -6381,11 +6389,19 @@
     },
     {
      "sourceId": "dodelson-schmidt-3e",
-     "note": "Local ladder, DESI/JWST cross-checks, and candidate resolutions."
+     "note": "Sound horizon, DESI inverse ladder, and candidate resolutions background."
     },
     {
      "sourceId": "ryden-cosmology-2e",
      "note": "Accessible treatment of the tension arithmetic."
+    },
+    {
+     "sourceId": "riess-2022-shoes",
+     "note": "SH0ES distance-ladder H0 = 73.0 ± 1.0 km/s/Mpc (2022), the local value in the tension arithmetic."
+    },
+    {
+     "sourceId": "riess-2024-jwst-cepheids",
+     "note": "JWST Cepheid cross-check of HST crowding corrections (2024), postdating the 2017 textbook treatment."
     }
    ],
    "datedFacts": [
@@ -6397,7 +6413,7 @@
     {
      "fact": "SH0ES local ladder H0 = 73.0 ± 1.0 km/s/Mpc",
      "asOf": "2022",
-     "sourceId": "dodelson-schmidt-3e"
+     "sourceId": "riess-2022-shoes"
     },
     {
      "fact": "DESI BAO with BBN sound-horizon calibration gives H0 near 68.5 km/s/Mpc, near the early-universe value",
@@ -6405,9 +6421,9 @@
      "sourceId": "dodelson-schmidt-3e"
     },
     {
-     "fact": "JWST near-infrared Cepheid photometry cross-checks HST crowding corrections without closing the H0 gap",
+     "fact": "JWST near-infrared Cepheid photometry of over 1,000 Cepheids found no crowding offset from HST distances (−0.01 ± 0.03 mag), rejecting crowding as the H0-gap cause at 8.2 sigma",
      "asOf": "2024",
-     "sourceId": "dodelson-schmidt-3e"
+     "sourceId": "riess-2024-jwst-cepheids"
     }
    ]
   },

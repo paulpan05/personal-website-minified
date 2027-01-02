@@ -2422,7 +2422,7 @@
    "entry": {
     "invitation": "A heated object glows red, then orange, then white. That colour sequence is a thermometer written in light.",
     "whyItMatters": "Almost everything astronomers know arrives as photons. Reading temperature from colour, composition from lines, and velocity from line shifts is the foundation every later measurement stands on.",
-    "shortAnswer": "An ideal blackbody absorbs all incident light and emits a spectrum depending only on temperature. As temperature rises, total emitted power grows as the fourth power of temperature, and the peak wavelength moves to shorter values inversely with temperature. Real stars approximate blackbodies well enough that colour gives effective temperature. Kirchhoff's laws describe departures: a hot dense source emits a continuum, a hot thin gas emits bright lines at element-specific wavelengths, and a cool thin gas in front of a continuum absorbs at those same wavelengths. That is why stellar spectra show dark lines on a continuum. Motion shifts all lines together: receding sources shift to longer wavelengths, approaching to shorter, by a fraction equal to velocity over light speed at low speeds. Combining continuum shape, line identities, and line shifts yields temperature, composition, and radial velocity from one spectrum. That is why a single well-calibrated spectrum can classify a star, measure its motion, and test whether its atmosphere matches theoretical models.",
+    "shortAnswer": "An ideal blackbody absorbs all incident light and emits a spectrum depending only on temperature. As temperature rises, total emitted power grows as the fourth power of temperature, and the peak wavelength moves to shorter values inversely with temperature. Real stars approximate blackbodies well enough that colour gives effective temperature. Kirchhoff's laws describe departures: a hot dense source emits a continuum, a hot thin gas emits bright lines at element-specific wavelengths on a weaker free-free and free-bound continuum, and a cool thin gas in front of a continuum absorbs at those same wavelengths. That is why stellar spectra show dark lines on a continuum. Motion shifts all lines together: receding sources shift to longer wavelengths, approaching to shorter, by a fraction equal to velocity over light speed at low speeds. Combining continuum shape, line identities, and line shifts yields temperature, composition, and radial velocity from one spectrum. That is why a single well-calibrated spectrum can classify a star, measure its motion, and test whether its atmosphere matches theoretical models.",
     "canSay": [
      "Blackbody peak wavelength is inversely proportional to temperature.",
      "Total blackbody power per area grows as T^4 (Stefan–Boltzmann).",
@@ -2451,7 +2451,7 @@
     },
     {
      "id": "C04",
-     "claim": "Kirchhoff: hot dense gas gives continuum, hot thin gas emission lines, cool thin gas absorption lines."
+     "claim": "Kirchhoff idealization: hot dense gas gives continuum, hot thin gas mainly emission lines (plus weak free-free/free-bound continuum), cool thin gas absorption lines."
     },
     {
      "id": "C05",
@@ -2517,7 +2517,7 @@
        ]
       },
       {
-       "text": "Kirchhoff's laws follow from atoms absorbing and emitting at discrete transitions. Hot dense matter, where collisions broaden levels into a continuum, radiates smoothly. Hot thin gas emits only at transition wavelengths. Cool thin gas before a continuum source removes photons at those wavelengths, producing absorption lines whose depths encode column density (the number of absorbing atoms per unit area along the line of sight) and temperature.",
+       "text": "Kirchhoff's laws are idealizations of how opacity and optical depth shape a spectrum. Hot dense matter is optically thick across a broad range of wavelengths: continuum opacity from free-free and free-bound transitions, pressure-broadened lines, and scattering thermalize the radiation, so it radiates a smooth continuum near the Planck function. Hot thin gas in the idealized Kirchhoff configuration emits mainly at discrete transition wavelengths, but real thin plasmas also emit free-free and free-bound continuum, which is why nebular and coronal spectra show lines on a weak continuum. Cool thin gas before a continuum source removes photons at those wavelengths, producing absorption lines whose depths encode column density (the number of absorbing atoms per unit area along the line of sight) and temperature.",
        "claimIds": [
         "C04"
        ],
@@ -2580,7 +2580,7 @@
        ]
       },
       {
-       "text": "Doppler shifts measure radial velocities from metres per second for exoplanet hosts to large fractions of light speed for quasars. A shift of 1 nm at 500 nm means 600 km/s. Because the fractional shift delta lambda / lambda is the same for every line, the shift in nanometres grows with wavelength. Binary star orbits, galaxy rotation, and cosmic expansion all enter through this single relation, with the relativistic form at high speed.",
+       "text": "Doppler shifts measure radial velocities from metres per second for exoplanet hosts to large fractions of light speed for quasars. A shift of 1 nm at 500 nm means 600 km/s. Because the fractional shift delta lambda / lambda is the same for every line, the shift in nanometres grows with wavelength. Binary star orbits and galaxy rotation enter through this relation — the relativistic form at high speed — because they are peculiar velocities, motion through space. Cosmological redshift is different: it is not a velocity through space but the stretching of wavelength by expansion, 1+z = a_observed/a_emitted, the ratio of cosmic scale factors between emission and observation; the two add for a galaxy with both recession and peculiar motion, and only at low redshift does the cosmological part approximate a Doppler shift.",
        "claimIds": [
         "C06",
         "C07"
@@ -2656,7 +2656,7 @@
        ]
       },
       {
-       "text": "Radio astronomers quote brightness temperature through the Rayleigh-Jeans form for specific intensity per unit frequency, I_nu = 2 k T_b / lambda^2. A synchrotron source (radiation from relativistic electrons spiralling in magnetic fields) can show T_b above 10^11 K, impossible for thermal emission in equilibrium, immediately flagging non-thermal processes. The number is a diagnostic precisely because blackbody physics caps thermal brightness.",
+       "text": "Radio astronomers quote brightness temperature through the Rayleigh-Jeans form for specific intensity per unit frequency, I_nu = 2 k T_b / lambda^2. A synchrotron source (radiation from relativistic electrons spiralling in magnetic fields) can show T_b above 10^11 K. Blackbody physics imposes no universal ceiling at that value — a thermal source that hot is not forbidden in principle — but in ordinary compact radio sources no plausible thermal gas reaches such brightness, and incoherent synchrotron emission itself faces an inverse-Compton limit near 10^11 to 10^12 K. So in that context T_b above 10^11 K strongly flags non-thermal processes.",
        "claimIds": [
         "C11"
        ],
@@ -2734,12 +2734,12 @@
      "id": "d1",
      "title": "Blackbody spectra at three temperatures",
      "kind": "spectrum",
-     "spec": "Linear axes, computed from the Planck function: x wavelength 100-3000 nm, y B_lambda in absolute units (not normalised), curves for T = 3000, 5778 and 10000 K. Mark peaks at 966, 502 and 290 nm. Annotate full integrated areas relative to the 3000 K curve as 1 : 13.8 : 123 (the T^4 ratio over all wavelengths; the plotted wavelength range is truncated, so visible area alone is not the full integral).",
+     "spec": "Linear axes, computed from the Planck function: x wavelength 100-3000 nm, y B_lambda on an absolute scale (not normalised; relative heights between curves are physical), curves for T = 3000, 5778 and 10000 K. Mark peaks at 966, 502 and 290 nm. Annotate full integrated areas relative to the 3000 K curve as 1 : 13.8 : 123 (the T^4 ratio over all wavelengths; the plotted wavelength range is truncated, so visible area alone is not the full integral).",
      "caption": "On absolute linear scales, hotter blackbodies peak at shorter wavelengths and emit far more total power, with integrated area growing as T^4.",
      "alt": "Schematic spectrum figure — Blackbody spectra at three temperatures: On absolute linear scales, hotter blackbodies peak at shorter wavelengths and emit far more total power, with integrated area growing as T^4.",
      "labels": {
       "x": "Wavelength (nm)",
-      "y": "Spectral radiance Bλ (absolute units)",
+      "y": "Spectral radiance Bλ (absolute scale, not normalised)",
       "series": "Blackbodies at 3,000 K, 5,778 K and 10,000 K; peaks marked"
      }
     },
@@ -2807,7 +2807,7 @@
     {
      "id": "k3",
      "front": "Kirchhoff's three cases?",
-     "back": "Hot dense: continuum. Hot thin: emission lines. Cool thin before continuum: absorption lines.",
+     "back": "Hot dense: continuum. Hot thin: mainly emission lines, plus weak free-free/free-bound continuum. Cool thin before continuum: absorption lines.",
      "claimIds": [
       "C04"
      ],
@@ -2864,7 +2864,7 @@
     {
      "id": "k7",
      "front": "Brightness temperature use?",
-     "back": "Rayleigh-Jeans equivalent temperature from I_nu = 2 k T_b / lambda^2; values above 10^11 K flag non-thermal emission.",
+     "back": "Rayleigh-Jeans equivalent temperature from I_nu = 2 k T_b / lambda^2; in compact radio sources values above 10^11 K strongly suggest non-thermal emission — no universal thermal ceiling, but no plausible thermal gas there is that bright.",
      "claimIds": [
       "C11"
      ],
@@ -3047,7 +3047,7 @@
     },
     {
      "id": "q7",
-     "question": "Brightness temperature above 1e11 K indicates:",
+     "question": "A compact radio source shows brightness temperature above 1e11 K, far above any plausible thermal gas temperature in it. This indicates:",
      "options": [
       "Cold dust cloud emission",
       "A perfect blackbody source",
@@ -3055,7 +3055,7 @@
       "Non-thermal source"
      ],
      "answerIndex": 3,
-     "explanation": "Thermal equilibrium cannot sustain such brightness.",
+     "explanation": "No blackbody law caps brightness temperature at 1e11 K, but in compact radio sources such brightness is not plausibly thermal and strongly suggests non-thermal (synchrotron) emission.",
      "claimIds": [
       "C11"
      ],

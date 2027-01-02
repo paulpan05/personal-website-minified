@@ -15,11 +15,11 @@
    "accelerated": true,
    "hours": 4.0,
    "question": "How does a merging binary's gravitational-wave chirp encode its masses and distance, and how do interferometers detect strains near 10⁻²¹?",
-   "summary": "Inspiralling binaries radiate gravitational waves whose frequency and amplitude rise together. The chirp rate measures a mass combination, the amplitude measures distance, and kilometre-scale interferometers read the strain against a carefully budgeted noise floor.",
+   "summary": "Inspiralling binaries radiate gravitational waves whose frequency and amplitude rise together through inspiral to merger, then ring down with decaying amplitude. The chirp rate measures a mass combination, the amplitude measures distance, and kilometre-scale interferometers read the strain against a carefully budgeted noise floor.",
    "entry": {
     "invitation": "Two black holes spiralling together stretch and squeeze space itself, by a strain of about 10^-21 at Earth. For an optimally aligned plus-polarised wave that is a differential displacement between the two 4 km arms of about 1/400 of a proton diameter — each arm changes by about half that — yet it is now routine astronomy.",
     "whyItMatters": "Gravitational waves carry information no telescope can: the masses and spins of merging compact objects from the waveform's phase evolution, and their distance principally from its amplitude once source parameters, orientation, and detector response are accounted for. They opened a new observational window in 2015.",
-    "shortAnswer": "A binary loses orbital energy to gravitational radiation, so its orbit shrinks and both the wave frequency and amplitude climb: the chirp. During the long inspiral, general relativity predicts the frequency evolution depends chiefly on one mass combination, the chirp mass, which can therefore be measured to percent level or better from the phase alone. The wave amplitude then gives the luminosity distance directly, with no calibration ladder, though it is entangled with the binary's orientation. Detectors are laser interferometers with arms kilometres long; a passing wave changes the arm-length difference, shifting the interference pattern. Sensitivity is a noise budget: seismic motion at low frequencies, thermal noise in mirrors and suspensions in the middle, and photon shot noise at high frequencies shape a bucket of best sensitivity near a hundred hertz. Matched filtering correlates the data stream with predicted waveforms from banks of templates, pulling signals with strain near ten to the minus twenty-first out of noise. The first detection, GW150914 in 2015, was a merger of black holes of about 36 and 29 solar masses (total near 65 solar masses, source-frame chirp mass near 28) seen in both LIGO detectors.",
+    "shortAnswer": "A binary loses orbital energy to gravitational radiation, so its orbit shrinks and both the wave frequency and amplitude climb through inspiral: the chirp. That rise ends at merger; the ringdown that follows has decaying amplitude at the remnant's characteristic mode frequencies. During the long inspiral, general relativity predicts the frequency evolution depends chiefly on one mass combination, the chirp mass, which can therefore be measured to percent level or better from the phase alone. The wave amplitude then gives the luminosity distance directly, with no calibration ladder, though it is entangled with the binary's orientation. Detectors are laser interferometers with arms kilometres long; a passing wave changes the arm-length difference, shifting the interference pattern. Sensitivity is a noise budget: seismic motion at low frequencies, thermal noise in mirrors and suspensions in the middle, and photon shot noise at high frequencies shape a bucket of best sensitivity near a hundred hertz. Matched filtering correlates the data stream with predicted waveforms from banks of templates, pulling signals with strain near ten to the minus twenty-first out of noise. The first detection, GW150914 in 2015, was a merger of black holes of about 36 and 29 solar masses (total near 65 solar masses, source-frame chirp mass near 28) seen in both LIGO detectors.",
     "canSay": [
      "Chirp rate measures detector-frame chirp mass (1+z)ℳ; amplitude measures luminosity distance.",
      "Strains near 10⁻²¹ are detected by matched filtering against template banks.",
@@ -39,7 +39,7 @@
     },
     {
      "id": "C02",
-     "claim": "Binary inspiral chirps upward in frequency and amplitude as orbital energy is radiated away."
+     "claim": "Binary inspiral chirps upward in frequency and amplitude as orbital energy is radiated away; after merger the ringdown amplitude decays at characteristic mode frequencies."
     },
     {
      "id": "C03",
@@ -80,7 +80,7 @@
      "title": "Why binaries chirp",
      "bullets": [
       {
-       "text": "Accelerating masses with a changing quadrupole moment radiate gravitational waves; a circular binary emits chiefly at twice its orbital frequency. The radiated power grows steeply as the orbit shrinks, so inspiral accelerates: frequency and amplitude sweep upward together in the chirp that ends at merger, a direct consequence of energy and angular momentum loss.",
+       "text": "Accelerating masses with a changing quadrupole moment radiate gravitational waves; a circular binary emits chiefly at twice its orbital frequency. The radiated power grows steeply as the orbit shrinks, so inspiral accelerates: frequency and amplitude sweep upward together in the inspiral chirp that ends at merger — after which ringdown amplitude decays while its frequency settles to the remnant's mode frequencies — a direct consequence of energy and angular momentum loss.",
        "claimIds": [
         "C02"
        ],
@@ -298,12 +298,12 @@
      "title": "Chirp waveform and spectrogram",
      "kind": "plot",
      "spec": "Top: strain h (10^-21) vs time (s) -0.4 to 0.05, amplitude and frequency rising to merger then ringdown decay, computed from a schematic chirp formula with chirp mass 28 Msun; bottom: frequency (Hz, log scale declared) vs time track rising 30 to 150 Hz; label inspiral/merger/ringdown regions.",
-     "caption": "Frequency and amplitude climb together; the phase track encodes chirp mass. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic plot figure — Chirp waveform and spectrogram: Frequency and amplitude climb together; the phase track encodes chirp mass.",
+     "caption": "Inspiral frequency and amplitude climb together to merger, then ringdown amplitude decays; the phase track encodes chirp mass. Schematic figure with illustrative values, not a measured dataset.",
+     "alt": "Schematic plot figure — Chirp waveform and spectrogram: Inspiral frequency and amplitude climb together to merger, then ringdown amplitude decays; the phase track encodes chirp mass.",
      "labels": {
       "x": "Time from merger (seconds)",
       "y": "Strain h (10⁻²¹) and frequency (Hz, log scale)",
-      "series": "Inspiral, merger and ringdown: amplitude and frequency climb together"
+      "series": "Inspiral amplitude and frequency climb to merger; ringdown amplitude decays"
      }
     },
     {
@@ -341,7 +341,7 @@
      "Obtains about 25 solar masses (detector-frame)",
      "Notes distance is not needed for chirp mass, and source-frame mass needs the redshift"
     ],
-    "solution": "Mc = (c^3/G) [5 fdot / (96 pi^(8/3) f^(11/3))]^(3/5). Substituting f=60 Hz, fdot=410 Hz/s gives a detector-frame chirp mass Mc ≈ 25 solar masses, typical of a heavy binary black hole; distance comes separately from amplitude, and the source-frame chirp mass is Mc/(1+z)."
+    "solution": "Mc = (c^3/G) [5 fdot / (96 pi^(8/3) f^(11/3))]^(3/5), the whole bracket raised to the power three-fifths. Substituting f=60 Hz, fdot=410 Hz/s gives a detector-frame chirp mass Mc ≈ 25 solar masses, typical of a heavy binary black hole; distance comes separately from amplitude, and the source-frame chirp mass is Mc/(1+z)."
    },
    "cards": [
     {
@@ -361,7 +361,7 @@
     {
      "id": "k2",
      "front": "Why does inspiral chirp upward?",
-     "back": "Radiated energy shrinks the orbit, raising frequency and amplitude together.",
+     "back": "Radiated energy shrinks the orbit, raising frequency and amplitude together through inspiral; ringdown after merger decays in amplitude.",
      "claimIds": [
       "C02"
      ],
@@ -403,7 +403,7 @@
     {
      "id": "k5",
      "front": "Three waveform regimes?",
-     "back": "Inspiral (post-Newtonian), merger (numerical relativity), ringdown (quasinormal modes).",
+     "back": "Inspiral (post-Newtonian, rising amplitude and frequency), merger (numerical relativity, peak amplitude), ringdown (quasinormal modes, decaying amplitude).",
      "claimIds": [
       "C05"
      ],
