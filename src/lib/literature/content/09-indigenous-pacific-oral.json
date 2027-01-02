@@ -1517,7 +1517,7 @@
       "code": "IN4",
       "slug": "native-north-american-oral-early-written",
       "title": "Native North American Oral Tradition and Early Written Literature",
-      "question": "How do trickster cycles, origin narratives, and early Native-authored print (Apess, Zitkala-Ša, Mourning Dove) negotiate oral form, English literacy, and colonial mediation?",
+      "question": "How do a Ho-Chunk trickster cycle recorded in syllabary and early Native-authored print (Apess, Zitkala-Ša, Mourning Dove) negotiate oral form, English literacy, and colonial mediation? No origin narrative is assigned in this module.",
       "prereqs": [
         "IN1",
         "AF2"
@@ -1527,25 +1527,25 @@
       "entry": {
         "invitation": "Trickster stories and early Native books reached print through interpreters, editors, and boarding-school English.",
         "whyItMatters": "These texts are neither pure oral tradition nor simple assimilation. They show Native authors and tellers working inside colonial mediation while keeping tribal story, humour, and protest alive.",
-        "shortAnswer": "Native North American oral traditions are many and distinct: a Ho-Chunk trickster cycle and a Dakota story do different cultural work in different languages. The Ho-Chunk trickster cycle was written down in the Ho-Chunk syllabary by Sam Blowsnake and reached print through Paul Radin’s collecting, translation, and editing for outside readers. William Apess, a Pequot writer, published A Son of the Forest in 1829 and turned English autobiography and Christian language against settler injustice. Zitkala-Ša, a Yankton Dakota writer also known as Gertrude Bonnin, wrote American Indian Stories about Dakota childhood and the violence of boarding-school assimilation. Mourning Dove, a Syilx writer also known as Christine Quintasket, published Cogewea in 1927, a novel of Indigenous life heavily shaped by her non-Native editor Lucullus Virgil McWhorter. Each case asks who speaks, who edits, and what oral form survives in print.",
+        "shortAnswer": "Native North American oral traditions are many and distinct: a Ho-Chunk trickster cycle and a Dakota story do different cultural work in different languages. The Ho-Chunk cycle was told by an older, unidentified Ho-Chunk narrator and recorded in the Ho-Chunk syllabary by Sam Blowsnake; John Baptiste and Oliver Lamere made the initial translation, which Paul Radin then revised, edited, and framed for outside readers. William Apess, a Pequot writer, published A Son of the Forest in 1829 and turned English autobiography and Christian language against settler injustice. Zitkala-Ša, a Yankton Dakota writer also known as Gertrude Bonnin, wrote American Indian Stories about Dakota childhood and the violence of boarding-school assimilation. Mourning Dove, a Syilx writer also known as Christine Quintasket, published Cogewea in 1927, a novel of Indigenous life heavily shaped by her non-Native editor Lucullus Virgil McWhorter. Each case asks who speaks, who records, who translates, who edits, and what oral form survives in print.",
         "canSay": [
           "Name the tribal nation and teller or author for every narrative.",
           "Apess, Zitkala-Ša, and Mourning Dove wrote in English without surrendering Native critique.",
-          "Radin's Ho-Chunk collection must be read with its mediation in view."
+          "The Ho-Chunk cycle must be read through its full chain: unidentified older narrator, Sam Blowsnake as recorder, John Baptiste and Oliver Lamere as initial translators, and Radin as reviser and editor."
         ],
         "shouldNotClaim": [
           "That trickster figures are identical across all Native nations.",
           "That English literacy by itself proves assimilation or loss of tribal identity."
         ],
-        "sixtySeconds": "Ho-Chunk trickster narratives reached print through Paul Radin's collecting and editing, so mediation is part of the text. Apess, Zitkala-Ša, and Mourning Dove then turned English print toward protest, memory, and tribal life. Read each work by nation, author, editor, and audience."
+        "sixtySeconds": "The Ho-Chunk trickster cycle reached print from an older, unidentified narrator through Sam Blowsnake's syllabary recording, John Baptiste and Oliver Lamere's initial translation, and Paul Radin's revision and editing, so mediation is part of the text. Apess, Zitkala-Ša, and Mourning Dove then turned English print toward protest, memory, and tribal life. Read each work by nation, narrator or author, recorder, translator, editor, and audience."
       },
       "primary": {
-        "work": "Ho-Chunk trickster cycle told and written down by Sam Blowsnake, via Paul Radin, The Trickster (1956); William Apess, A Son of the Forest (1829); Zitkala-Ša, American Indian Stories (1921); Mourning Dove, Cogewea (1927)",
-        "edition": "Radin’s The Trickster (1956, in copyright) for the Blowsnake cycle; Apess, Zitkala-Ša, and Mourning Dove (1927) in public-domain editions",
-        "translator": "Paul Radin (Ho-Chunk cycle, from Sam Blowsnake’s syllabary text)",
+        "work": "Ho-Chunk trickster cycle told by an older, unidentified Ho-Chunk narrator and recorded in syllabary by Sam Blowsnake, in Paul Radin, The Trickster (1956); William Apess, A Son of the Forest (1829); Zitkala-Ša, American Indian Stories (1921); Mourning Dove, Cogewea (1927)",
+        "edition": "Radin's The Trickster (1956, in copyright) for the Ho-Chunk cycle; Apess, Zitkala-Ša, and Mourning Dove (1927) in public-domain editions",
+        "translator": "John Baptiste and Oliver Lamere (initial translation of Sam Blowsnake's syllabary text), revised by Paul Radin",
         "rights": "in-copyright-brief-quote",
         "excerpt": null,
-        "readingNote": "Read the Ho-Chunk cycle in Radin’s The Trickster, naming Sam Blowsnake as teller and Radin as collector and translator, then Apess and Zitkala-Ša excerpts in open public-domain editions and the Cogewea excerpt, noting McWhorter’s editing. No excerpt is reproduced here: Radin’s 1956 collection and translation are in copyright, and wording in the public-domain texts varies by edition, so paraphrase is used."
+        "readingNote": "Read the Ho-Chunk cycle in Radin's The Trickster, naming the older, unidentified Ho-Chunk narrator, Sam Blowsnake as recorder, John Baptiste and Oliver Lamere as initial translators, and Radin as reviser and editor, then Apess and Zitkala-Ša excerpts in open public-domain editions and the Cogewea excerpt, noting McWhorter's editing. No excerpt is reproduced here: Radin's 1956 collection is in copyright, and wording in the public-domain texts varies by edition, so paraphrase is used."
       },
       "sections": [
         {
@@ -1553,11 +1553,11 @@
           "title": "Context and stakes",
           "bullets": [
             {
-              "text": "The Ho-Chunk trickster cycle in Radin’s The Trickster was written down by Sam Blowsnake, who had it from an older Ho-Chunk teller, and was then translated, ordered, and framed by Radin for non-Native scholarly readers.",
+              "text": "The Ho-Chunk trickster cycle in Radin's The Trickster was told by an older, unidentified Ho-Chunk narrator, recorded in the Ho-Chunk syllabary by Sam Blowsnake, initially translated by John Baptiste and Oliver Lamere, and then revised, ordered, and framed by Radin for non-Native scholarly readers.",
               "sourceRefs": [
                 {
                   "sourceId": "radin-trickster",
-                  "locator": "Introduction, on Sam Blowsnake’s manuscript"
+                  "locator": "Part Three, section I, 'The Text', on the narrator, Blowsnake's manuscript, and the Baptiste-Lamere translation"
                 }
               ]
             },
@@ -1698,7 +1698,7 @@
               ]
             },
             {
-              "text": "Some origin and ceremonial narratives are restricted; public anthology versions do not license speculation about closed knowledge.",
+              "text": "Some ceremonial narratives are restricted; public anthology versions do not license speculation about closed knowledge, and no origin narrative is assigned or analysed here.",
               "sourceRefs": [
                 {
                   "sourceId": "allen-sacred-hoop",
@@ -1724,20 +1724,20 @@
         "caption": "Each link can preserve, distort, or redirect a story; name every link you can.",
         "items": [
           {
-            "label": "Teller",
-            "detail": "Sam Blowsnake writes down a cycle heard from an older Ho-Chunk teller."
+            "label": "Narrator",
+            "detail": "An older, unidentified Ho-Chunk narrator tells the cycle."
           },
           {
-            "label": "Interpreter",
-            "detail": "Translation begins, with choices about humour and sacred terms."
+            "label": "Recorder",
+            "detail": "Sam Blowsnake records it in the Ho-Chunk syllabary."
           },
           {
-            "label": "Collector",
-            "detail": "Radin selects, orders, and frames episodes for print."
+            "label": "Translators",
+            "detail": "John Baptiste and Oliver Lamere make the initial translation; Radin revises it."
           },
           {
-            "label": "Editor and anthology",
-            "detail": "Later editors excerpt and introduce the cycle to new readers."
+            "label": "Collector and editor",
+            "detail": "Radin selects, orders, and frames episodes for print; later editors excerpt them."
           },
           {
             "label": "Classroom reader",
@@ -1777,7 +1777,7 @@
         {
           "id": "radin-trickster",
           "title": "The Trickster: A Study in American Indian Mythology",
-          "author": "Paul Radin, ed. and trans.",
+          "author": "Paul Radin (ed.; initial translation by John Baptiste and Oliver Lamere, revised by Radin)",
           "publisher": "Philosophical Library",
           "kind": "primary-text"
         },
@@ -1792,12 +1792,12 @@
       "cards": [
         {
           "id": "IN4-C1",
-          "front": "Which nation does Radin's trickster cycle in this module come from?",
-          "back": "The Ho-Chunk (Winnebago) nation: Sam Blowsnake wrote the cycle down in the Ho-Chunk syllabary, and Paul Radin collected, translated, and edited it.",
+          "front": "Which nation does the trickster cycle in this module come from, and through whom did it reach print?",
+          "back": "The Ho-Chunk (Winnebago) nation: an older, unidentified Ho-Chunk narrator told it, Sam Blowsnake recorded it in the Ho-Chunk syllabary, John Baptiste and Oliver Lamere made the initial translation, and Paul Radin revised that translation and edited the cycle.",
           "sourceRefs": [
             {
               "sourceId": "radin-trickster",
-              "locator": "Introduction, on Sam Blowsnake’s manuscript"
+              "locator": "Part Three, section I, 'The Text', on the narrator, Blowsnake's manuscript, and the Baptiste-Lamere translation"
             }
           ]
         },
@@ -1862,17 +1862,17 @@
           "id": "IN4-Q1",
           "question": "Radin’s trickster cycle in this module comes from which nation, and through whom?",
           "options": [
-            "Ho-Chunk nation, written down by Sam Blowsnake and edited by Radin",
+            "Ho-Chunk nation, recorded by Sam Blowsnake, initially translated by John Baptiste and Oliver Lamere, and revised and edited by Radin",
             "Yankton Dakota, through boarding-school memoir writing in English",
             "Laguna Pueblo, through a single printed novel text of the 1970s",
             "Pequot nation, through an 1829 printed autobiography by Apess"
           ],
           "correct": 0,
-          "explanation": "Sam Blowsnake wrote the Ho-Chunk cycle down; Radin collected, translated, and edited it.",
+          "explanation": "The narrator was an older, unidentified Ho-Chunk teller; Blowsnake recorded the cycle, Baptiste and Lamere translated it first, and Radin revised their translation and edited it.",
           "sourceRefs": [
             {
               "sourceId": "radin-trickster",
-              "locator": "Introduction, on Sam Blowsnake’s manuscript"
+              "locator": "Part Three, section I, 'The Text', on the narrator, Blowsnake's manuscript, and the Baptiste-Lamere translation"
             }
           ]
         },
@@ -2009,8 +2009,8 @@
           }
         ],
         "modelAnswer": {
-          "claim": "A responsible edition names nation, teller or author, interpreter, collector, editor, and known consent history, and flags restricted context without describing it.",
-          "evidence": "For the Ho-Chunk cycle, the documented chain runs from an older Ho-Chunk teller to Sam Blowsnake’s syllabary manuscript to Radin’s translation and ordering in The Trickster, and episode order in print is Radin’s editorial arrangement, not a performance transcript; consent terms for reuse are not documented in the edition.",
+          "claim": "A responsible edition names nation, narrator or author, recorder, translators, editor, and known consent history, and flags restricted context without describing it — for the Ho-Chunk cycle that means the unidentified older narrator, Sam Blowsnake, John Baptiste, Oliver Lamere, and Paul Radin, not Radin alone.",
+          "evidence": "The documented chain runs from an older, unidentified Ho-Chunk narrator to Sam Blowsnake's syllabary manuscript, to John Baptiste and Oliver Lamere's initial translation, to Radin's revision and ordering in The Trickster; episode order in print is Radin's editorial arrangement, not a performance transcript, and consent terms for reuse are not documented in the edition.",
           "counter": "A rival view says disclosure distracts from literature; that view misses how mediation is part of the literary form readers actually receive."
         },
         "sourceRefs": [
@@ -2020,7 +2020,7 @@
           },
           {
             "sourceId": "radin-trickster",
-            "locator": "Introduction, on Sam Blowsnake’s manuscript"
+            "locator": "Part Three, section I, 'The Text', on the narrator, Blowsnake's manuscript, and the Baptiste-Lamere translation"
           },
           {
             "sourceId": "zitkala-stories",
