@@ -583,7 +583,7 @@
      "title": "Close reading",
      "bullets": [
       {
-       "text": "The dice game in Book 2 turns a courtly contest into public humiliation, and Draupadi's question about who was wagered first exposes the assembly's silence.",
+       "text": "The dice game in Book 2 turns a courtly contest into public humiliation. Draupadi asks who was wagered first; Vikarna argues she was improperly won, Karna disputes him, and the assembly reaches no authoritative resolution.",
        "sourceRefs": [
         {
          "sourceId": "van-buitenen-mahabharata",
@@ -649,7 +649,7 @@
      "title": "How it has been read",
      "bullets": [
       {
-       "text": "Van Buitenen reads the epic as a vast inquiry into dharma under pressure, where teaching passages belong to the design.",
+       "text": "Van Buitenen's introduction distinguishes a central epic narrative from successive expansions, including a later phase of Brahmanisation and extensive didactic additions; on this analytical account the teaching passages are not all part of one original design.",
        "sourceRefs": [
         {
          "sourceId": "van-buitenen-mahabharata",
@@ -658,7 +658,7 @@
        ]
       },
       {
-       "text": "Hiltebeitel argues for reading the whole epic's architecture, resisting reduction to the war alone.",
+       "text": "Hiltebeitel, by contrast, argues for reading the whole received epic's architecture, resisting reduction to the war alone; that whole-epic approach should not be attributed to van Buitenen.",
        "sourceRefs": [
         {
          "sourceId": "hiltebeitel-rethinking",
@@ -700,7 +700,7 @@
        ]
       },
       {
-       "text": "Devotional and theological readings of the Gita and the epic have their own long commentarial traditions; describing them accurately is part of literary study, whether or not a reader shares them.",
+       "text": "The assigned Gita chapters (1-3) show one situated dialogue; they do not by themselves document the later devotional and theological commentarial traditions, which need their own sources and should be described accurately whether or not a reader shares them.",
        "sourceRefs": [
         {
          "sourceId": "primary-mahabharata",
@@ -730,7 +730,7 @@
      },
      {
       "label": "Gita dialogue",
-      "detail": "Krishna counsels Arjuna inside the battle narration"
+      "detail": "Sanjaya reports Krishna counselling Arjuna to Dhritarashtra"
      }
     ]
    },
@@ -790,7 +790,7 @@
     {
      "id": "SA2-C3",
      "front": "Where does the Bhagavad Gita sit?",
-     "back": "In Book 6, as Krishna's battlefield counsel to Arjuna inside the larger narration.",
+     "back": "In Book 6, as Krishna's battlefield counsel to Arjuna, reported by Sanjaya to Dhritarashtra inside the larger narration.",
      "sourceRefs": [
       {
        "sourceId": "primary-mahabharata",
@@ -801,7 +801,7 @@
     {
      "id": "SA2-C4",
      "front": "Why does Draupadi's dice-game question matter?",
-     "back": "It exposes the assembly's failure to answer a precise legal and moral challenge.",
+     "back": "Vikarna argues she was improperly won and Karna disputes him, yet the assembly reaches no just or authoritative resolution.",
      "sourceRefs": [
       {
        "sourceId": "van-buitenen-mahabharata",
@@ -823,11 +823,11 @@
     {
      "id": "SA2-C6",
      "front": "Why flag Ganguli's translation?",
-     "back": "It is public domain and complete, but dated and sometimes inaccurate beside modern editions.",
+     "back": "It is public domain, but its nineteenth-century diction is dated; check wording against modern editions where interpretation turns on it.",
      "sourceRefs": [
       {
        "sourceId": "primary-mahabharata",
-       "locator": "Book 18 (Ganguli translation)"
+       "locator": "Books 12 and 18 (Ganguli translation)"
       }
      ]
     }
@@ -837,13 +837,13 @@
      "id": "SA2-Q1",
      "question": "Draupadi's question in the dice hall chiefly exposes:",
      "options": [
-      "A disagreement over wedding gift customs",
-      "The price of grain stored in the royal storehouses",
-      "The assembly's silence on a legal challenge",
-      "A dispute about the rules of chariot racing"
+      "A disagreement over the order of wedding gifts and dowry",
+      "The division of royal grain among the assembled kings",
+      "The assembly's failure to resolve her legal challenge",
+      "A dispute over the rules governing chariot warfare"
      ],
      "correct": 2,
-     "explanation": "Her precise question about the wager meets evasion, indicting the elders present.",
+     "explanation": "Vikarna argues Draupadi was improperly won and Karna disputes him, but the assembly produces no authoritative resolution.",
      "sourceRefs": [
       {
        "sourceId": "van-buitenen-mahabharata",
@@ -861,7 +861,7 @@
       "A separate novel bound with the epic later"
      ],
      "correct": 2,
-     "explanation": "It is an embedded dialogue at the battle's start, inside Sanjaya's narration.",
+     "explanation": "It is an embedded dialogue at the battle's start, inside Sanjaya's narration to Dhritarashtra.",
      "sourceRefs": [
       {
        "sourceId": "primary-mahabharata",
@@ -889,15 +889,15 @@
     },
     {
      "id": "SA2-Q4",
-     "question": "Van Buitenen's reading treats teaching passages as:",
+     "question": "Van Buitenen's introduction treats many teaching passages as:",
      "options": [
-      "Printer's errors from the first edition",
-      "Part of the epic's inquiry into dharma",
-      "Footnotes added by colonial officials in Calcutta",
-      "Stage directions for a modern theatre"
+      "Central episodes composed with the oldest war narrative",
+      "Later expansions, including extensive didactic additions",
+      "Passages preserved only in regional manuscript traditions",
+      "Interludes whose metre marks them as the earliest layer"
      ],
      "correct": 1,
-     "explanation": "Law and philosophy belong to the design, not merely to later clutter.",
+     "explanation": "Van Buitenen distinguishes a central epic narrative from successive expansions, including later Brahmanisation and didactic additions; whole-epic readings such as Hiltebeitel's are a contrasting approach.",
      "sourceRefs": [
       {
        "sourceId": "van-buitenen-mahabharata",
@@ -927,13 +927,13 @@
      "id": "SA2-Q6",
      "question": "Calling a passage an interpolation means, strictly:",
      "options": [
-      "Its transmission history appears layered",
-      "Its author is known by name, date, and lineage",
-      "It must be worthless for interpretation",
-      "It was written in a modern European tongue"
+      "Material inserted into an existing text during transmission",
+      "Material whose author, date, and lineage are securely known",
+      "Material that must be worthless for later interpretation",
+      "Material first composed in a modern European language"
      ],
      "correct": 0,
-     "explanation": "Layered composition describes how the text grew; value is a separate question.",
+     "explanation": "An interpolation is material inserted into an existing text; whether it has interpretive value is a separate question.",
      "sourceRefs": [
       {
        "sourceId": "van-buitenen-mahabharata",
@@ -945,7 +945,7 @@
    "practice": {
     "id": "SA2-P1",
     "title": "Who tells, who judges?",
-    "prompt": "Show how the narrator and listener of the Bhagavad Gita change its bearing on the war story, contrasting Draupadi's question in the Book 2 dice hall.",
+    "prompt": "Show how the narrators and listeners of the Bhagavad Gita — Krishna counselling Arjuna, within Sanjaya's report to Dhritarashtra — change its bearing on the war story, contrasting Draupadi's question in the Book 2 dice hall.",
     "answerSections": [
      {
       "id": "claim",
@@ -985,13 +985,13 @@
     ],
     "modelAnswer": {
      "claim": "Embedded narration turns teaching into situated persuasion, so the same maxim judges differently depending on who hears it.",
-     "evidence": "Krishna's counsel in the Bhagavad Gita (Book 6, trans. Barbara Stoler Miller) gains force because Arjuna has just refused to fight, while Draupadi's unanswered question in the Book 2 dice hall (trans. J. A. B. van Buitenen) indicts the silent assembly that hears it.",
+     "evidence": "Krishna's counsel in the Bhagavad Gita (Book 6, trans. Barbara Stoler Miller) gains force because Arjuna has just refused to fight, and it reaches the audience through Sanjaya reporting to Dhritarashtra, the blind king whose sons are at war. By contrast, Draupadi's question in the Book 2 dice hall (trans. J. A. B. van Buitenen) is argued over — Vikarna says she was improperly won, Karna disputes him — yet the assembly reaches no authoritative resolution, indicting the elders who hear it.",
      "counter": "A rival reading treats teaching as detachable doctrine, which Hiltebeitel's whole-epic reading resists; the frame shows why timing, speaker, and listener are part of the meaning."
     },
     "sourceRefs": [
      {
       "sourceId": "primary-mahabharata",
-      "locator": "Bhagavad Gita, Chapters 1-3 (Book 6); Book 2, dice game"
+      "locator": "Bhagavad Gita, Chapters 1-3 (Book 6), Sanjaya reporting to Dhritarashtra; Book 2, dice game and Draupadi's question"
      }
     ]
    }

@@ -1532,21 +1532,21 @@
    "entry": {
     "invitation": "Achilles withdraws from battle over an insult, and an army pays for one man's honour.",
     "whyItMatters": "The Iliad shows how a heroic code can make glory and death inseparable. Its repeated phrases also reveal poetry composed for performance, not first written for silent readers.",
-    "shortAnswer": "The Iliad tells a few weeks in the tenth year of the Trojan War, not the whole war. Agamemnon insults Achilles by taking his prize, Briseis, so Achilles withdraws and asks his mother Thetis to let the Trojans prevail. Hector kills Achilles' beloved companion Patroclus, and Achilles returns in rage, kills Hector, and dishonours his body. In Book 24, Hector's father Priam begs for the body, and the two enemies weep together. Honour, called time, is public worth that must be seen and defended; kleos is the fame that survives death. Because heroes die young, fame is both compensation and trap. The poem's repeated epithets and type-scenes reflect oral-formulaic composition, a system of phrases that helped singers perform long poems.",
+    "shortAnswer": "The Iliad tells a few weeks in the tenth year of the Trojan War, not the whole war. Agamemnon insults Achilles by taking his prize, Briseis, so Achilles withdraws and asks his mother Thetis to let the Trojans prevail. Hector kills Achilles' beloved companion Patroclus, and Achilles returns in rage, kills Hector, and dishonours his body. In Book 24, Hector's father Priam begs for the body, and the two enemies weep together; Hector's body is returned to Troy, and the poem closes with his funeral. Honour, called timē (TEE-may), is public worth that must be seen and defended; kleos is the fame that survives death. Because heroes die young, fame is both compensation and trap. The poem's repeated epithets and type-scenes reflect oral-formulaic composition, a system of phrases that helped singers perform long poems.",
     "canSay": [
      "The plot covers weeks, not the entire Trojan War or the fall of Troy.",
-     "Time (honour) and kleos (fame) explain choices that look merely proud.",
+     "Timē (honour) and kleos (fame) explain choices that look merely proud.",
      "Formulaic repetition is a compositional system, not careless copying."
     ],
     "shouldNotClaim": [
      "That Achilles simply learns humility and the heroic code is discarded.",
      "That one historical author and date explain every feature of the text."
     ],
-    "sixtySeconds": "Achilles' wrath over honour drives the Iliad. Patroclus dies, Hector dies, and Priam's visit ends the poem in shared grief. In this world fame survives death, which is why honour is worth dying for and why it destroys."
+    "sixtySeconds": "Achilles' wrath over honour drives the Iliad. Patroclus dies, Hector dies, and Priam ransoms Hector's body, the enemies share grief, and Hector's funeral ends the poem. In this world fame survives death, which is why honour is worth dying for and why it destroys."
    },
    "primary": {
     "work": "Iliad, Books 1, 6, 9, 16, 22, 24 (core excerpts)",
-    "edition": "Samuel Butler translation (1898, public domain); Alexander Pope for reception; Emily Wilson (Norton, 2023) for brief comparison",
+    "edition": "Samuel Butler translation (1898, public domain); Alexander Pope (1715–1720) for reception; Emily Wilson (Norton, 2023) for brief comparison",
     "translator": "Samuel Butler",
     "rights": "public-domain",
     "excerpt": {
@@ -1574,7 +1574,7 @@
        "sourceRefs": [
         {
          "sourceId": "lord",
-         "locator": "Chapter 2, 'The Formula', and Chapter 3, 'The Theme'"
+         "locator": "Chapter 3, 'The Formula', and Chapter 4, 'The Theme'"
         }
        ]
       },
@@ -1612,11 +1612,11 @@
        ]
       },
       {
-       "text": "Book 24 mirrors Book 1: supplication, ransom, and shared food replace seizure. Priam and Achilles recognise common mortality without cancelling enmity.",
+       "text": "Book 24 mirrors Book 1: supplication, ransom, and shared food replace seizure. Priam and Achilles recognise common mortality without cancelling enmity. The ransom is not the ending: the body is carried back to Troy, lamented, and buried, and Hector's funeral is the poem's last scene.",
        "sourceRefs": [
         {
          "sourceId": "primary-iliad",
-         "locator": "Book 24 (Priam's supplication)"
+         "locator": "Book 24 (Priam's supplication, the return of the body, and Hector's funeral)"
         }
        ]
       }
@@ -1711,6 +1711,10 @@
         {
          "sourceId": "wilson-iliad",
          "locator": "Translator's Note"
+        },
+        {
+         "sourceId": "pope-iliad",
+         "locator": "Book 1 (1715; complete translation 1720), rhymed iambic pentameter couplets"
         }
        ]
       }
@@ -1720,7 +1724,7 @@
    "diagram": {
     "kind": "flow",
     "title": "Wrath arc",
-    "caption": "Insult to shared grief.",
+    "caption": "Insult to Hector's funeral.",
     "items": [
      {
       "label": "Book 1",
@@ -1740,7 +1744,7 @@
      },
      {
       "label": "Book 24",
-      "detail": "Priam ransoms Hector's body"
+      "detail": "Priam ransoms Hector's body; Hector is buried"
      }
     ]
    },
@@ -1779,6 +1783,13 @@
      "author": "Emily Wilson, trans.",
      "publisher": "W. W. Norton",
      "kind": "primary-text"
+    },
+    {
+     "id": "pope-iliad",
+     "title": "The Iliad of Homer, translated by Alexander Pope (Book 1, 1715; complete, 1720)",
+     "author": "Homer, trans. Alexander Pope",
+     "publisher": "public-domain edition",
+     "kind": "primary-text"
     }
    ],
    "cards": [
@@ -1811,7 +1822,7 @@
      "sourceRefs": [
       {
        "sourceId": "lord",
-       "locator": "Chapter 2, 'The Formula'"
+       "locator": "Chapter 3, 'The Formula'"
       }
      ]
     },
@@ -1829,7 +1840,7 @@
     {
      "id": "AW4-C5",
      "front": "How does the poem end?",
-     "back": "Priam ransoms Hector's body; enemies share grief and food.",
+     "back": "Priam ransoms Hector's body and shares grief and food with Achilles; the body returns to Troy and Hector's funeral closes the poem.",
      "sourceRefs": [
       {
        "sourceId": "primary-iliad",
@@ -1900,7 +1911,7 @@
      "sourceRefs": [
       {
        "sourceId": "lord",
-       "locator": "Chapter 2, 'The Formula'"
+       "locator": "Chapter 3, 'The Formula'"
       }
      ]
     },
@@ -1929,10 +1940,10 @@
       "Marriage sealing Greek victory",
       "The sack and burning of Troy",
       "Achilles sailing home in triumph",
-      "Priam ransoming the body of Hector"
+      "The funeral rites for Hector in Troy"
      ],
      "correct": 3,
-     "explanation": "Shared grief closes the wrath arc.",
+     "explanation": "Priam's ransom comes first; the body is then returned to Troy, lamented, and buried, and Hector's funeral is the poem's closing scene.",
      "sourceRefs": [
       {
        "sourceId": "primary-iliad",
@@ -2002,7 +2013,7 @@
     ],
     "modelAnswer": {
      "claim": "The poem affirms honour's reality while exposing its cost; Book 24 suspends, but does not abolish, the code.",
-     "evidence": "Book 1 shows honour as zero-sum seizure; Book 24 shows ransom, weeping, and food between enemies who remain enemies.",
+     "evidence": "Book 1 shows honour as zero-sum seizure; Book 24 shows ransom, weeping, and food between enemies who remain enemies, and it ends not with the ransom but with Hector's funeral in Troy.",
      "counter": "Griffin's honour-and-mortality frame keeps the cost visible: Achilles still expects fame and Troy still falls, so pity coexists with the code rather than replacing it."
     },
     "sourceRefs": [
