@@ -1551,7 +1551,7 @@
    ],
    "tradeoffs": [
     {
-     "text": "Allowing mixed strategies guarantees a Nash equilibrium exists in finite games; that equilibrium may be pure but can predict fragile, hard-to-observe frequencies.",
+     "text": "Allowing mixed strategies guarantees a Nash equilibrium exists in finite games; that equilibrium may be pure. Mixed-strategy predictions can be fragile and hard to observe as frequencies.",
      "synthesis": {
       "justification": "Original synthesis of the trade-offs in unit 4.3 (Mixed strategies & rationalisability), drawn from its cited reading."
      }

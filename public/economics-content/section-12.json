@@ -4690,7 +4690,7 @@
      "assessedBy": "12.9-q6"
     },
     {
-     "claim": "Write Python comparing dividend vs buyback per-share wealth and EPS for given price, shares, NI, payout, and funding rate.",
+     "claim": "Write Python comparing dividend vs buyback per-share wealth and EPS for given price, shares, NI, payout, and funding rate. Ignore taxes: apply the same pre-tax funding cost to both payout forms.",
      "assessedBy": "12.9-p1"
     },
     {
@@ -10864,7 +10864,7 @@
    "synthesis": {
     "justification": "Original code practice problem applying unit 12.9 (Payout policy — dividends vs buybacks, clientele/tax, payout irrelevance conditions); rubric criteria trace to the unit's cited reading."
    },
-   "promptText": "Write Python comparing dividend vs buyback per-share wealth and EPS for given price, shares, NI, payout, and funding rate."
+   "promptText": "Write Python comparing dividend vs buyback per-share wealth and EPS for given price, shares, NI, payout, and funding rate. Ignore taxes: apply the same pre-tax funding cost to both payout forms."
   },
   {
    "id": "payout-policy-12.9-p2",

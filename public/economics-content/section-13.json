@@ -5830,7 +5830,7 @@
    "accelerated": false,
    "entry": {
     "why": "Whether returns are predictable — and whether predictability means mispricing or varying risk compensation — is asset pricing's longest argument.",
-    "plainAnswer": "Expected bond term premiums and equity risk premiums appear to vary over time with yields and valuation ratios — expected returns, which are not directly observed, must be distinguished from realised returns, which mix expected return with news. Forecast performance is judged out of sample, not by in-sample fit. The evidence is real but fragile: fits on the same data used to discover them flatter, out-of-sample performance is modest, and rational discount-rate variation can explain predictability without inefficiency — one side of a live debate (see the attributed positions in the reading).",
+    "plainAnswer": "Expected bond term premiums and equity risk premiums appear to vary over time with yields and valuation ratios — expected returns, which are not directly observed, must be distinguished from realised returns, which mix expected return with news. Forecast performance is judged out of sample, not by in-sample fit. The evidence is real but fragile: fits on the same data used to discover them flatter, out-of-sample performance is modest, and rational discount-rate variation can explain predictability without inefficiency — one side of a live debate.",
     "canSay": [
      "Decompose yields into expected rates and term premium",
      "Evaluate return-predictability regressions with proper scepticism",
@@ -6278,7 +6278,7 @@
      "assessedBy": "c7"
     },
     {
-     "claim": "What broke dividend-yield relations?",
+     "claim": "What can break dividend-yield relations?",
      "assessedBy": "c8"
     },
     {
@@ -6290,7 +6290,7 @@
      "assessedBy": "q2"
     },
     {
-     "claim": "In-sample return predictability with a persistent predictor often overstates evidence because:",
+     "claim": "In-sample return predictability with a persistent predictor can overstate evidence because:",
      "assessedBy": "q3"
     },
     {
@@ -8487,8 +8487,8 @@
   {
    "id": "term-structure-risk-premia-c8",
    "unitId": "term-structure-risk-premia",
-   "front": "What broke dividend-yield relations?",
-   "back": "Payout shifting from dividends toward buybacks changed what yields measure.",
+   "front": "What can break dividend-yield relations?",
+   "back": "Structural breaks, such as payout shifting from dividends toward buybacks, which change what the yield measures.",
    "sourceRefs": [
     {
      "sourceId": "bkm",
@@ -9955,7 +9955,7 @@
   {
    "id": "term-structure-risk-premia-q3",
    "unitId": "term-structure-risk-premia",
-   "question": "In-sample return predictability with a persistent predictor often overstates evidence because:",
+   "question": "In-sample return predictability with a persistent predictor can overstate evidence because:",
    "options": [
     "Conventional tests are biased when errors correlate with predictor innovations",
     "R-squared mechanically falls as samples grow longer over time",

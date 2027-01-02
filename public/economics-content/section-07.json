@@ -4615,7 +4615,7 @@
     ],
     "shouldNotClaim": [
      "That immigration has one wage effect for all natives",
-     "Do not treat gateway-city estimates as national effects without mobility adjustment"
+     "That gateway-city estimates are national effects without mobility adjustment"
     ],
     "whereItLands": "Skill-cell logic from wage distribution meets place-based adjustment here."
    },
@@ -8416,8 +8416,8 @@
   {
    "id": "immigration-mobility-local-labor-markets-c4",
    "unitId": "immigration-mobility-local-labor-markets",
-   "front": "Housing supply elasticity decides what?",
-   "back": "Whether adjustment falls on rents or population.",
+   "front": "Housing supply elasticity influences what?",
+   "back": "How adjustment divides between rents and population, other determinants fixed; both can move.",
    "sourceRefs": [
     {
      "sourceId": "borjas",
@@ -11273,7 +11273,7 @@
    "synthesis": {
     "justification": "Original calculation practice problem applying unit 7.9 (Immigration, mobility & local labor markets); rubric criteria trace to the unit's cited reading."
    },
-   "promptText": "Cell supply rises 8 percent, substitution elasticity 4. Compute short-run wage effect and state two long-run offsets."
+   "promptText": "Relative cell supply rises 8 percent; substitution elasticity is 4. Compute the relative wage change holding aggregates constant. Then name two long-run adjustments affecting average wages and explain why the relative effect can persist."
   },
   {
    "id": "immigration-mobility-local-labor-markets-p2",

@@ -5249,7 +5249,7 @@
     ],
     "shouldNotClaim": [
      "That Hotelling price paths describe actual commodity prices without extraction costs, substitutes, and market power.",
-     "Do not equate maximum sustainable yield with economic efficiency.",
+     "That maximum sustainable yield equals economic efficiency.",
      "That resource abundance mechanically causes poor outcomes; institutions mediate the mechanisms."
     ],
     "whereItLands": "You can model extraction and harvest decisions and diagnose why resource wealth helps some countries and harms others."
@@ -8419,7 +8419,7 @@
   {
    "id": "exhaustible-renewable-resources-q1",
    "unitId": "exhaustible-renewable-resources",
-   "question": "In the basic Hotelling model with no extraction cost, the resource price path satisfies:",
+   "question": "In the basic competitive Hotelling model with no extraction cost, the resource price path satisfies:",
    "options": [
     "Price falls at the interest rate as substitutes are developed",
     "Price rises at the interest rate along the equilibrium path",
@@ -8429,7 +8429,7 @@
    "correct": 1,
    "explanation": "Arbitrage between selling now and later forces price growth at the interest rate. Constant price would make owners sell immediately.",
    "synthesis": {
-    "justification": "Derived in this unit from its stated definitions and worked example, applied to: In the basic Hotelling model with no extraction cost, the resource price path satisfies:"
+    "justification": "Derived in this unit from its stated definitions and worked example, applied to: In the basic competitive Hotelling model with no extraction cost, the resource price path satisfies:"
    }
   },
   {
@@ -9543,7 +9543,7 @@
    "synthesis": {
     "justification": "Original calculation practice problem applying unit 8.12 (Exhaustible & renewable resources); rubric criteria trace to the unit's cited reading."
    },
-   "promptText": "Net resource price today is 40, interest rate 5%. Under the Hotelling rule, what is net price in 10 and 20 years? A backstop substitute costs 90; when does price reach it?"
+   "promptText": "Net resource price today is 40, interest rate 5%. Assume zero extraction cost and annual compounding. Ignoring any backstop, what is the price in 10 and 20 years? If a backstop substitute is available at 90, when is it reached, and what does that imply for the 20-year figure?"
   },
   {
    "id": "exhaustible-renewable-resources-p2",
@@ -9586,7 +9586,7 @@
    "synthesis": {
     "justification": "Original code practice problem applying unit 8.12 (Exhaustible & renewable resources); rubric criteria trace to the unit's cited reading."
    },
-   "promptText": "Write Python (standard library only) simulating logistic stock growth G(S)=rS(1-S/K) under constant harvest, reporting stock path and whether it collapses."
+   "promptText": "Write Python (standard library only) simulating logistic stock growth G(S)=gS(1-S/K) under constant harvest, with g the biological growth rate, reporting stock path and whether it collapses."
   },
   {
    "id": "political-economy-of-policy-p1",

@@ -4512,7 +4512,7 @@
     "shouldNotClaim": [
      "That rent control has one effect regardless of design; coverage and vacancy decontrol change the predictions.",
      "That zoning restrictions are costless because they preserve neighborhood character; costs fall on excluded households measurably.",
-     "That historical land values before 1820 are precisely measured; Maddison-era reconstructions carry wide uncertainty."
+     "That rent-control effects estimated in one city and design transfer unchanged to another design or horizon."
     ],
     "whereItLands": "Transport investment in Unit 10.10 shifts these gradients, and regional policy in Unit 10.11 inherits the housing-supply constraint on where growth can go."
    },
@@ -8132,7 +8132,7 @@
     "Land values are taxed at high rates"
    ],
    "correct": 2,
-   "explanation": "Fixed quantity means subsidy bids up price.",
+   "explanation": "When quantity responds little, more of the subsidy shows up in rents.",
    "sourceRefs": [
     {
      "sourceId": "osullivan-urban-economics-9e",

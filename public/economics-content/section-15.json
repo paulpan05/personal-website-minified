@@ -5859,7 +5859,7 @@
      "heading": "Why conduct is its own problem",
      "bullets": [
       {
-       "text": "Retail customers face complexity, infrequent purchase and credence qualities (qualities the buyer cannot easily judge even after use) they cannot verify even after use, weakening market discipline.",
+       "text": "Retail customers face complexity, infrequent purchase and credence qualities (qualities the buyer cannot easily judge even after use), weakening market discipline.",
        "sourceRefs": [
         {
          "sourceId": "mishkin13",
@@ -5976,7 +5976,7 @@
      "heading": "Financial literacy evidence, attributed",
      "bullets": [
       {
-       "text": "Reviews of financial-education interventions disagree: Fernandes, Lynch and Netemeyer (2014), meta-analysing earlier studies, found small average effects decaying over time, while Kaiser, Lusardi, Menkhoff and Urban (2022), meta-analysing randomised trials, report larger effects without rapid decay; the two accounts disagree on effect size and decay; defaults are a separate intervention class; default design is a separate intervention class, not evaluated as education in either meta-analysis.",
+       "text": "Reviews of financial-education interventions disagree: Fernandes, Lynch and Netemeyer (2014), meta-analysing earlier studies, found small average effects decaying over time, while Kaiser, Lusardi, Menkhoff and Urban (2022), meta-analysing randomised trials, report larger effects without rapid decay; the two accounts disagree on effect size and decay; default design is a separate intervention class, not evaluated as education in either meta-analysis.",
        "sourceRefs": [
         {
          "sourceId": "bodie13",
@@ -6057,7 +6057,7 @@
    ],
    "notes": [
     {
-     "text": "Retail customers face complexity, infrequent purchase and credence qualities (qualities the buyer cannot easily judge even after use) they cannot verify even after use, weakening market discipline.",
+     "text": "Retail customers face complexity, infrequent purchase and credence qualities (qualities the buyer cannot easily judge even after use), weakening market discipline.",
      "sourceRefs": [
       {
        "sourceId": "mishkin13",
@@ -6159,7 +6159,7 @@
      }
     },
     {
-     "text": "Reviews of financial-education interventions disagree: Fernandes, Lynch and Netemeyer (2014), meta-analysing earlier studies, found small average effects decaying over time, while Kaiser, Lusardi, Menkhoff and Urban (2022), meta-analysing randomised trials, report larger effects without rapid decay; the two accounts disagree on effect size and decay; defaults are a separate intervention class; default design is a separate intervention class, not evaluated as education in either meta-analysis.",
+     "text": "Reviews of financial-education interventions disagree: Fernandes, Lynch and Netemeyer (2014), meta-analysing earlier studies, found small average effects decaying over time, while Kaiser, Lusardi, Menkhoff and Urban (2022), meta-analysing randomised trials, report larger effects without rapid decay; the two accounts disagree on effect size and decay; default design is a separate intervention class, not evaluated as education in either meta-analysis.",
      "sourceRefs": [
       {
        "sourceId": "bodie13",
@@ -10376,10 +10376,10 @@
     "Small, decaying average behaviour effects",
     "Effects exceeding product redesign",
     "Large permanent behaviour transformation",
-    "No effect in any study ever run"
+    "No effect in the studies reviewed here"
    ],
    "correct": 0,
-   "explanation": "That meta-analysis found small, decaying average effects; a later meta-analysis of randomised trials (Kaiser, Lusardi, Menkhoff and Urban, 2022) reports larger effects and does not support rapid decay, so the finding is attributed, not settled. The two meta-analyses disagree on size and decay; defaults are a separate intervention class, so the finding is attributed, not settled.",
+   "explanation": "That meta-analysis found small, decaying average effects; a later meta-analysis of randomised trials (Kaiser, Lusardi, Menkhoff and Urban, 2022) reports larger effects and does not support rapid decay, so the finding is attributed, not settled. The two meta-analyses disagree on size and decay; defaults are a separate intervention class.",
    "sourceRefs": [
     {
      "sourceId": "bodie13",

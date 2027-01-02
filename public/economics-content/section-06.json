@@ -4498,8 +4498,8 @@
     },
     {
      "tex": "U_i = v + \\alpha n_{-i} - p_i",
-     "spoken": "user utility equals standalone value plus network benefit from the other side minus price",
-     "meaning": "Reduced-form cross-side network effect."
+     "spoken": "user utility equals standalone value plus alpha times other-side participation, where alpha can be negative, minus price",
+     "meaning": "Reduced-form cross-side network effect; alpha can be negative (congestion, spam)."
     },
     {
      "tex": "\\text{take rate} = \\text{platform revenue}/\\text{transaction value}",
@@ -4575,11 +4575,11 @@
      "assessedBy": "quiz q7"
     },
     {
-     "claim": "A platform has 10,000 sellers each paying 100 per month. A user-acquisition program costing 50,000 per month returns how much, and is it profitable?",
+     "claim": "A platform has 10,000 sellers each paying 100 per month. A user-acquisition program costing 50,000 per month raises seller-fee revenue by 8 per seller per month; is it profitable on seller revenue alone?",
      "assessedBy": "practice p1"
     },
     {
-     "claim": "A marketplace ranks its own products first. Assess self-preferencing: efficiencies, foreclosure evidence, and the counterfactual.",
+     "claim": "A marketplace ranks its own products first. Assess self-preferencing: efficiencies, foreclosure evidence, and remedies short of breakup.",
      "assessedBy": "practice p2"
     },
     {
@@ -11093,7 +11093,7 @@
    "synthesis": {
     "justification": "Original calculation practice problem applying unit 6.7 (Platforms & network effects); rubric criteria trace to the unit's cited reading."
    },
-   "promptText": "A platform has 10,000 sellers each paying 100 per month. A user-acquisition program costing 50,000 per month raises seller-fee revenue by 8 per seller (captured by the platform) and adds 2,000 users. Is it profitable on seller revenue alone? What else matters?"
+   "promptText": "A platform has 10,000 sellers each paying 100 per month. A user-acquisition program costing 50,000 per month raises seller-fee revenue by 8 per seller per month (captured by the platform) and adds 2,000 users. Is it profitable on seller revenue alone? What else matters?"
   },
   {
    "id": "platforms-network-effects-p2",

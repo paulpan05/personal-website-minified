@@ -4519,7 +4519,7 @@
        ]
       },
       {
-       "text": "Covariates should be smooth through the cutoff; jumps in predetermined covariates signal sorting or a bundled policy changing at the same threshold.",
+       "text": "Covariates should be smooth through the cutoff; jumps in predetermined covariates signal changed composition or sorting; a simultaneous bundled policy can also be present even when covariates are smooth.",
        "sourceRefs": [
         {
          "sourceId": "cunningham-2021",
@@ -4674,7 +4674,7 @@
      ]
     },
     {
-     "text": "Covariates should be smooth through the cutoff; jumps in predetermined covariates signal sorting or a bundled policy changing at the same threshold.",
+     "text": "Covariates should be smooth through the cutoff; jumps in predetermined covariates signal changed composition or sorting; a simultaneous bundled policy can also be present even when covariates are smooth.",
      "sourceRefs": [
       {
        "sourceId": "cunningham-2021",

@@ -163,7 +163,7 @@ export const ECONOMICS_COUNTS: Record<number, EconomicsSectionCounts> = {
 
 export const ECONOMICS_CONTENT_PIN: ContentPin = {
  "surface": "economics",
- "version": "d9727e3afc425e8d",
+ "version": "7a8eaab54736adcf",
  "counts": {
   "sections": 32,
   "units": 207,
@@ -172,8 +172,8 @@ export const ECONOMICS_CONTENT_PIN: ContentPin = {
  },
  "sections": {
   "section-01": {
-   "sha256": "fa171eea1ac04c7ae374f3013f0e586494c4d5f5f3e73264f4665322238da463",
-   "bytes": 549882,
+   "sha256": "5cf18dae441f0c464ba0bf08d77309eba446427a0c9c0d0182c10c362149861b",
+   "bytes": 549907,
    "units": 18
   },
   "section-01-rubrics": {
@@ -182,8 +182,8 @@ export const ECONOMICS_CONTENT_PIN: ContentPin = {
    "units": 0
   },
   "section-02": {
-   "sha256": "f369a9c5eb96cc506bf162e0ef5e569088f27ddaff02d1ff7559564d094ca1f8",
-   "bytes": 611830,
+   "sha256": "2f1cdf949b9c7890255c832ce3e93e18292b194ad0c1a4820106654bffb5144a",
+   "bytes": 611112,
    "units": 16
   },
   "section-02-rubrics": {
@@ -192,8 +192,8 @@ export const ECONOMICS_CONTENT_PIN: ContentPin = {
    "units": 0
   },
   "section-03": {
-   "sha256": "c1b9ae2b938998c1e6676956980c0e3ea46ae18188b0b653845aa09a630600fc",
-   "bytes": 410874,
+   "sha256": "193d1b71fdbb43f9d62b8f02af01ea5005f80719f4f0b9bd490c2b186b6b7ad6",
+   "bytes": 410984,
    "units": 14
   },
   "section-03-rubrics": {
@@ -202,8 +202,8 @@ export const ECONOMICS_CONTENT_PIN: ContentPin = {
    "units": 0
   },
   "section-04": {
-   "sha256": "41479e8f77cfd9664c2b03e981dab4b2cecd3ce8e524e9785885d55a4a269eef",
-   "bytes": 314142,
+   "sha256": "99df7ef5d7040a64caa40cf40a2ed7850f936dc7d000e6a77178e688632bb3e5",
+   "bytes": 314167,
    "units": 10
   },
   "section-04-rubrics": {
@@ -222,8 +222,8 @@ export const ECONOMICS_CONTENT_PIN: ContentPin = {
    "units": 0
   },
   "section-06": {
-   "sha256": "eb13c63309979aeedcd9af54fbcb19cb6305b1674753ed6e2000061241edf19e",
-   "bytes": 483194,
+   "sha256": "71cadb22b4ddac6a47d235c556cb1b7f0badce3395f015c6f16d3c197b8cee49",
+   "bytes": 483339,
    "units": 12
   },
   "section-06-rubrics": {
@@ -232,18 +232,18 @@ export const ECONOMICS_CONTENT_PIN: ContentPin = {
    "units": 0
   },
   "section-07": {
-   "sha256": "598fea49e8b36526a7fb8a72711ce88410e49bd0644ddce30a0da13efb0237f3",
-   "bytes": 398871,
+   "sha256": "b3c79dafaffd42a6aa98a2239d41e8c7b847805b5a3ba5def517445a00fa220e",
+   "bytes": 399032,
    "units": 13
   },
   "section-07-rubrics": {
-   "sha256": "fc919eb3b3adb5b450ede634754e45602bfcccd4a27005806718242c2ada51fc",
-   "bytes": 28018,
+   "sha256": "32f59f494def0cb9b1f07d7106c79db5064caf3881e62a814ee5c97810e3b2ff",
+   "bytes": 28165,
    "units": 0
   },
   "section-08": {
-   "sha256": "f9056e2092192f8f3b25894bab7d38588b02324658ae24730f8a156d2a2aaa31",
-   "bytes": 378986,
+   "sha256": "2dfe54533bed739c1030984418184564886a2c325b5dd475638effa5c03eddc0",
+   "bytes": 379143,
    "units": 13
   },
   "section-08-rubrics": {
@@ -252,8 +252,8 @@ export const ECONOMICS_CONTENT_PIN: ContentPin = {
    "units": 0
   },
   "section-09": {
-   "sha256": "930a3f6bc630bfe705e6618e15d25e5d78a243b3666f46732653f64158d221e3",
-   "bytes": 466123,
+   "sha256": "5e691b8701ffc14ce038d9c42e6836ddf11222181830aa09e403e912feb6f3c4",
+   "bytes": 466178,
    "units": 14
   },
   "section-09-rubrics": {
@@ -262,8 +262,8 @@ export const ECONOMICS_CONTENT_PIN: ContentPin = {
    "units": 0
   },
   "section-10": {
-   "sha256": "ad4d16b5fea4cc187432adecab22dd8e077450f94eda5f5c19c544c72e08f900",
-   "bytes": 413419,
+   "sha256": "92d334c561eef49d1fb19ccd8ed6555b411210da90ea9a246184735236fccf2c",
+   "bytes": 413436,
    "units": 11
   },
   "section-10-rubrics": {
@@ -272,8 +272,8 @@ export const ECONOMICS_CONTENT_PIN: ContentPin = {
    "units": 0
   },
   "section-11": {
-   "sha256": "bc56715490da58f95f33313154e9c60f43dbb0b2bf22b7579903975402a0c6d8",
-   "bytes": 347990,
+   "sha256": "b1e2cd1103f8d29ea2b39700dd1e775cba83b30cc2b4ee734170891c74f0ddb6",
+   "bytes": 348082,
    "units": 12
   },
   "section-11-rubrics": {
@@ -282,8 +282,8 @@ export const ECONOMICS_CONTENT_PIN: ContentPin = {
    "units": 0
   },
   "section-12": {
-   "sha256": "b989d3c9757a7b458661af0595b028d288f3c46784922adfb050ba69a3f6eaba",
-   "bytes": 403437,
+   "sha256": "9a4135467a0aa60b78105f3b471166fc2ccca1938d8ddb770761f488d3735167",
+   "bytes": 403581,
    "units": 14
   },
   "section-12-rubrics": {
@@ -292,8 +292,8 @@ export const ECONOMICS_CONTENT_PIN: ContentPin = {
    "units": 0
   },
   "section-13": {
-   "sha256": "c1564a521f8b61bf2352dd5f830bfcb4925995cdd1c0baad9ab2b729b7a9f943",
-   "bytes": 429529,
+   "sha256": "f9ee514901111a6e9084817508e5762b5bce88adc5ace22ea05b9ecd0c143c65",
+   "bytes": 429522,
    "units": 14
   },
   "section-13-rubrics": {
@@ -302,8 +302,8 @@ export const ECONOMICS_CONTENT_PIN: ContentPin = {
    "units": 0
   },
   "section-14": {
-   "sha256": "8eb6ac840ee6043be55482c507030f5ae4bc061840e78181ea5c42413fad7efe",
-   "bytes": 542367,
+   "sha256": "3aa3076fd0ce60cfd6d7265aa139756e44646fe09e897cde2e4b7b9e937e381a",
+   "bytes": 542381,
    "units": 14
   },
   "section-14-rubrics": {
@@ -312,8 +312,8 @@ export const ECONOMICS_CONTENT_PIN: ContentPin = {
    "units": 0
   },
   "section-15": {
-   "sha256": "e7aba84d82a9ef473fe27b29b9ea4d695dcf55e002c5d83921d456d927c1e9e1",
-   "bytes": 418860,
+   "sha256": "f42bb4e3137f4b9d5fa14b216525f7543add9f82d1dedd44359d2650f21e1c98",
+   "bytes": 418668,
    "units": 12
   },
   "section-15-rubrics": {
@@ -322,8 +322,8 @@ export const ECONOMICS_CONTENT_PIN: ContentPin = {
    "units": 0
   },
   "section-16": {
-   "sha256": "79e07f0ecda3c5ed26a90151f6c7d057e858ed04df24bca6b18123c726ff9453",
-   "bytes": 366752,
+   "sha256": "d58599b50d7780487df946639b43206b4486ae1a9cb1853ef5a8d272c78dd7dd",
+   "bytes": 366754,
    "units": 10
   },
   "section-16-rubrics": {

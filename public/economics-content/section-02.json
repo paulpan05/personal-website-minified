@@ -4058,7 +4058,7 @@
      "Treat filtered cycles as observed data",
      "Quote cycle amplitudes without sample period"
     ],
-    "whereItLands": "Empirical target for is-LM/AD-AS (2.8-2.9) and RBC/NK models (2.12-2.13)."
+    "whereItLands": "Empirical target for IS-LM/AD-AS (2.8-2.9) and RBC/NK models (2.12-2.13)."
    },
    "readingSections": [
     {
@@ -4162,7 +4162,7 @@
      "heading": "Productivity cyclicality; Inflation and cycle",
      "bullets": [
       {
-       "text": "Measured labour productivity was mildly procyclical in postwar US data, a pattern that weakened or vanished after the mid-1980s as measured productivity became less cyclical, partly through labour hoarding and utilisation; the later weakening is a separate fact needing its own explanation.",
+       "text": "Measured labour productivity was procyclical in postwar US data, partly because of labour hoarding and variable utilisation. The pattern weakened or vanished after the mid-1980s, a separate fact needing its own explanation.",
        "sourceRefs": [
         {
          "sourceId": "mankiw-macro-9e",
@@ -4392,7 +4392,7 @@
      ]
     },
     {
-     "text": "Measured labour productivity was mildly procyclical in postwar US data, a pattern that weakened or vanished after the mid-1980s as measured productivity became less cyclical, partly through labour hoarding and utilisation; the later weakening is a separate fact needing its own explanation.",
+     "text": "Measured labour productivity was procyclical in postwar US data, partly because of labour hoarding and variable utilisation. The pattern weakened or vanished after the mid-1980s, a separate fact needing its own explanation.",
      "sourceRefs": [
       {
        "sourceId": "mankiw-macro-9e",
@@ -4623,7 +4623,7 @@
    "datedFacts": [],
    "coverage": [
     {
-     "claim": "A business cycle is a recurrent, irregular fluctuation in aggregate activity around trend, not a periodic wave.",
+     "claim": "Definition of a business cycle",
      "assessedBy": "card c1"
     },
     {
@@ -4631,19 +4631,19 @@
      "assessedBy": "card c2 and quiz q2, quiz q3"
     },
     {
-     "claim": "Consumption, investment, employment, and imports typically rise in expansions and fall in contractions.",
+     "claim": "Cyclical behaviour of major aggregates",
      "assessedBy": "card c3"
     },
     {
-     "claim": "Unemployment rises in contractions and falls in expansions, usually lagging output turning points.",
+     "claim": "Unemployment over the cycle",
      "assessedBy": "card c4"
     },
     {
-     "claim": "Measured labour productivity was mildly procyclical in postwar US data, a pattern that weakened or vanished after the mid-1980s as measured productivity became less cyclical, partly through labour hoarding and utilisation; the later weakening is a separate fact needing its own explanation.",
+     "claim": "Cyclicality of measured productivity",
      "assessedBy": "card c5"
     },
     {
-     "claim": "Inflation often rises late in expansions and falls after contractions, with long and variable lags.",
+     "claim": "Inflation timing over the cycle",
      "assessedBy": "card c6"
     },
     {
@@ -4655,7 +4655,7 @@
      "assessedBy": "card c8 and quiz q7"
     },
     {
-     "claim": "Yield-curve slope, permits, orders, and sentiment have led turning points in some samples.",
+     "claim": "Leading indicators and their reliability",
      "assessedBy": "card c9"
     },
     {
@@ -11465,7 +11465,7 @@
    "id": "business-cycles-facts-measurement-c5",
    "unitId": "business-cycles-facts-measurement",
    "front": "2.7 · Productivity cyclicality: what is it and why does it matter?",
-   "back": "Measured labour productivity was mildly procyclical in postwar US data, a pattern that weakened or vanished after the mid-1980s as measured productivity became less cyclical, partly through labour hoarding and utilisation; the later weakening is a separate fact needing its own explanation. Cyclical productivity movements do not by themselves prove technology shocks caused the cycle.",
+   "back": "Measured labour productivity was procyclical in postwar US data, partly because of labour hoarding and variable utilisation. The pattern weakened or vanished after the mid-1980s, a separate fact needing its own explanation. Cyclical productivity movements do not by themselves prove technology shocks caused the cycle.",
    "sourceRefs": [
     {
      "sourceId": "mankiw-macro-9e",
@@ -15429,7 +15429,7 @@
    "synthesis": {
     "justification": "Original rubric practice problem applying unit 2.7 (Business cycles: facts & measurement); rubric criteria trace to the unit's cited reading."
    },
-   "promptText": "Given the illustrative table, rank variables by volatility and state one model implication and one measurement caveat."
+   "promptText": "Given the illustrative table, rank consumption and investment by volatility (unemployment is given by correlation, not volatility) and state one model implication and one measurement caveat."
   },
   {
    "id": "short-run-i-is-lm-goods-money-markets-p1",

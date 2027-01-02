@@ -2470,13 +2470,13 @@
      "At (x,y)=(25,10), MRS=0.4: the local willingness-to-trade rate is 0.4 units of y per unit of x (a marginal rate; a full extra unit costs slightly less).",
      "At (10,25), MRS=2.5: x is scarcer relative to y, so willingness to trade y for x is higher."
     ],
-    "result": "MRS falls as x rises along the curve: diminishing MRS from convexity."
+    "result": "MRS falls as x rises along the curve: diminishing MRS from strict convexity."
    },
    "datedFacts": [],
    "coverage": [
     {
      "claim": "State completeness, transitivity, monotonicity, and convexity and what each buys",
-     "assessedBy": "quiz q3 and card c1"
+     "assessedBy": "quiz q3, quiz q5, card c1 and card c4"
     },
     {
      "claim": "Compute MRS and interpret it as a willingness-to-trade rate",

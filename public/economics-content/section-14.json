@@ -554,7 +554,7 @@
    ],
    "tradeoffs": [
     {
-     "text": "Bootstrapping exact instruments versus smoothing: exact repricing establishes calibration to the input prices; arbitrage consistency also needs coherent inputs and valid discount factors and interpolation but passes quote noise into forwards.",
+     "text": "Bootstrapping exact instruments versus smoothing: exact repricing establishes calibration to the input prices; arbitrage consistency also needs coherent inputs and valid discount factors and interpolation but interpolation passes quote noise into forwards.",
      "synthesis": {
       "justification": "Original synthesis of the trade-offs in unit 14.1 (Yield curves — spot/forward rates, bootstrapping, expectations vs term premium), drawn from its cited reading."
      }
@@ -10219,7 +10219,7 @@
    "options": [
     "Raise the 30-year yield relative to neighbours",
     "Leave every yield on the curve unchanged",
-    "Invert the entire curve at every maturity point",
+    "Invert the entire curve at all maturities shown",
     "Lower the 30-year yield relative to neighbours"
    ],
    "correct": 3,

@@ -5030,7 +5030,7 @@
      "assessedBy": "11.10-card-4"
     },
     {
-     "claim": "Why is low facility take-up not failure?",
+     "claim": "Why is low facility take-up not necessarily failure?",
      "assessedBy": "11.10-card-5"
     },
     {
@@ -6986,8 +6986,8 @@
   {
    "id": "lender-of-last-resort-crisis-lending-11.10-card-5",
    "unitId": "lender-of-last-resort-crisis-lending",
-   "front": "Why is low facility take-up not failure?",
-   "back": "A credible promise can stop the scramble, so little borrowing is needed.",
+   "front": "Why is low facility take-up not necessarily failure?",
+   "back": "A credible promise can stop the scramble, so little borrowing is needed; stigma can also depress take-up, so usage alone is a poor metric.",
    "sourceRefs": [
     {
      "sourceId": "mishkin",
@@ -6999,7 +6999,7 @@
    "id": "lender-of-last-resort-crisis-lending-11.10-card-6",
    "unitId": "lender-of-last-resort-crisis-lending",
    "front": "What did 2023 change about run assumptions?",
-   "back": "Uninsured deposits flee electronically within hours, demanding pre-positioned collateral and ready access.",
+   "back": "Uninsured deposits can flee electronically within hours, demanding pre-positioned collateral and ready access.",
    "sourceRefs": [
     {
      "sourceId": "mishkin",
@@ -8294,10 +8294,10 @@
    "unitId": "lender-of-last-resort-crisis-lending",
    "question": "A facility announced but barely used may indicate:",
    "options": [
-    "Excessive haircuts as the only possible explanation",
-    "Proof that no crisis existed in funding markets",
+    "Excessive haircuts as a complete explanation on their own",
+    "Evidence that funding markets were already calm",
     "Credible insurance that stopped the scramble",
-    "Certain failure of the facility to restore confidence"
+    "Failure of the facility to restore confidence"
    ],
    "correct": 2,
    "explanation": "The promise itself can restore confidence, so take-up is a poor success metric.",
