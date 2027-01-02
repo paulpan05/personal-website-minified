@@ -44,7 +44,8 @@
     "apologetics:gates": "node scripts/apologetics-gates.mjs",
     "apologetics:meta": "node scripts/generate-apologetics-meta.mjs",
     "study:content": "node scripts/generate-study-content.mjs",
-    "ui-parity:gates": "node scripts/ui-parity-gate.mjs --self-test && node scripts/ui-parity-gate.mjs"
+    "ui-parity:gates": "node scripts/ui-parity-gate.mjs --self-test && node scripts/ui-parity-gate.mjs",
+    "diagram:gates": "node scripts/diagram-gates.mjs --self-test"
   },
   "dependencies": {
     "@amap/amap-jsapi-loader": "^1.0.1",
