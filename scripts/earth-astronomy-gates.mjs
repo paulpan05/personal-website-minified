@@ -181,6 +181,10 @@ const RESIDUE_PATTERNS = [
   [/needs[- ]review/i, 'review-status disclosure wording'],
   [/not[- ]human[- ]reviewed/i, 'review-status disclosure wording'],
   [/ai[- ](drafted|generated|written)/i, 'review-status disclosure wording'],
+  [/Schematic (horizontal|vertical) axis/, 'generic placeholder axis label'],
+  [/Schematic (trend|layout|sequence)\b/, 'generic placeholder figure label'],
+  [/\b(Part|Step) \d+ of \d+\b/, 'anonymous numbered figure part'],
+  [/code demonstration above uses different/i, 'false code-demonstration claim'],
 ]
 
 function walkStrings(value, path, fn) {
@@ -285,6 +289,8 @@ export function componentGateErrors(componentSources) {
     const caption = src.match(/<figcaption>[\s\S]*?<\/figcaption>/)?.[0] ?? ''
     if (caption.includes('.spec')) errors.push(`${name}: figcaption renders internal spec`)
     if (name === 'DiagramFigure.tsx') {
+      if (/Schematic (horizontal|vertical) axis|Schematic (trend|layout|sequence)|Part \$\{|Step \$\{/.test(src))
+        errors.push(`${name}: generic placeholder diagram label (author figure-specific labels in unit data)`)
       if (/\.spec\b/.test(src))
         errors.push(`${name}: figure renders internal spec text (truncated label fragments)`)
       if (/\btrunc\b|\.slice\(0,/.test(src))
@@ -320,10 +326,31 @@ export function wrapComplete(text, perLine = DIAGRAM_TITLE_WRAP) {
   return lines
 }
 
+const GENERIC_LABEL = /Schematic (horizontal|vertical) axis|Schematic (trend|layout|sequence)\b|\b(Part|Step) \d+ of \d+\b|see caption|full description in the caption/i
+
 export function diagramLabelErrors(units) {
   const errors = []
   for (const u of units) {
     for (const d of u.diagrams ?? []) {
+      const labels = d.labels ?? {}
+      const hasAxes = Boolean(labels.x?.trim() && labels.y?.trim())
+      const parts = labels.parts ?? []
+      if (!hasAxes && parts.length < 2)
+        errors.push(`${u.id}/${d.id}: diagram labels missing (need figure-specific x/y axes or named parts)`)
+      if (hasAxes && labels.x.trim().toLowerCase() === labels.y.trim().toLowerCase())
+        errors.push(`${u.id}/${d.id}: diagram x and y labels identical: ${labels.x}`)
+      if (parts.length > 8)
+        errors.push(`${u.id}/${d.id}: diagram has ${parts.length} labelled parts (max 8 fit the figure)`)
+      if (new Set(parts.map((s) => s.trim().toLowerCase())).size !== parts.length)
+        errors.push(`${u.id}/${d.id}: diagram part labels not distinct`)
+      for (const [field, value] of [['x', labels.x], ['y', labels.y], ['series', labels.series],
+                                    ...parts.map((s, i) => [`parts[${i}]`, s])]) {
+        if (!value) continue
+        if (GENERIC_LABEL.test(value))
+          errors.push(`${u.id}/${d.id}: generic placeholder diagram label ${field}: ${value}`)
+        if (value.length > 140)
+          errors.push(`${u.id}/${d.id}: diagram label ${field} too long to wrap in figure: ${value}`)
+      }
       const lines = wrapComplete(d.title ?? '')
       if (lines.join(' ') !== (d.title ?? '').split(/\s+/).filter(Boolean).join(' '))
         errors.push(`${u.id}/${d.id}: diagram title does not wrap losslessly: ${d.title}`)
@@ -634,7 +661,7 @@ function selfTest() {
   const base = {
     id: 'E01', slug: 'sample-unit', title: 'Sample', half: 'earth',
     sectionId: 'earth-a', sectionTitle: 'Foundations', prereqs: [], accelerated: true,
-    diagrams: [{ id: 'd1', title: 'Fig', kind: 'plot', spec: 'x a; y b', caption: 'Finished caption.', alt: 'Schematic plot figure — Fig: takeaway sentence here.' }],
+    diagrams: [{ id: 'd1', title: 'Fig', kind: 'plot', spec: 'x a; y b', caption: 'Finished caption.', alt: 'Schematic plot figure — Fig: takeaway sentence here.', labels: { x: 'Orbital distance (AU)', y: 'Heat flux (W/m²)', series: 'Io and Europa' } }],
     practice: { rubric: ['step'], solution: 'worked', checker: { type: 'numeric', expected: 1 } },
     sources: [{ sourceId: 's1', note: 'note' }],
   }
@@ -665,9 +692,19 @@ function selfTest() {
   expect('lecture checking placeholder fires',
     componentGateErrors({ 'LecturePlayer.tsx': '<p>Checking for lecture media…</p>' }), 1)
   expect('overlong diagram title fires',
-    diagramLabelErrors([{ id: 'E01', diagrams: [{ id: 'd1', title: 'word '.repeat(40).trim() }] }]), 1)
+    diagramLabelErrors([{ id: 'E01', diagrams: [{ id: 'd1', title: 'word '.repeat(40).trim(), labels: { x: 'Distance (km)', y: 'Speed (km/s)' } }] }]), 1)
+  expect('generic placeholder axis label fires',
+    diagramLabelErrors([{ id: 'E01', diagrams: [{ id: 'd1', title: 'Fig', labels: { x: 'Schematic horizontal axis — see caption', y: 'Heat flux (W/m²)' } }] }]), 1)
+  expect('anonymous part label fires',
+    diagramLabelErrors([{ id: 'E01', diagrams: [{ id: 'd1', title: 'Fig', labels: { parts: ['Part 1 of 4', 'Ocean layer'] } }] }]), 1)
+  expect('missing diagram labels fire',
+    diagramLabelErrors([{ id: 'E01', diagrams: [{ id: 'd1', title: 'Fig' }] }]), 1)
+  expect('figure-specific labels pass',
+    diagramLabelErrors([{ id: 'E01', diagrams: [{ id: 'd1', title: 'Fig', labels: { parts: ['0 Ma stage', '50 Ma stage', '100 Ma stage'] } }] }]), 0)
+  expect('generic label in component fires',
+    componentGateErrors({ 'DiagramFigure.tsx': '<text>Schematic horizontal axis — see caption</text>' }), 1)
   expect('diagram title wrap is lossless',
-    diagramLabelErrors([{ id: 'E01', diagrams: [{ id: 'd1', title: 'Euler pole velocity field (schematic plate, computed values)' }] }]), 0)
+    diagramLabelErrors([{ id: 'E01', diagrams: [{ id: 'd1', title: 'Euler pole velocity field (schematic plate, computed values)', labels: { x: 'Angular distance from pole (degrees)', y: 'Surface speed (mm/yr)' } }] }]), 0)
   // Lecture/reading alignment: aligned passes, stale/missing fail.
   const unitText = JSON.stringify({ id: 'E01', title: 'Sample', hours: 3.0, ratio: 2.5e-5 })
   const fp = unitSourceFingerprint(unitText)

@@ -315,7 +315,12 @@
      "kind": "budget",
      "spec": "Horizontal bar chart of IPCC AR6 assessed feedback parameters W/m2/K: Planck -3.22, water vapour plus lapse rate combined +1.30, surface albedo +0.35, cloud +0.42, other -0.01, with very likely range whiskers; net -1.16. Annotate ECS ≈ 3.9/1.16 ≈ 3.4 °C (illustrative arithmetic from assessed feedbacks and AR6 effective forcing; AR6 best estimate 3 °C).",
      "caption": "Amplifying feedbacks offset much of Planck damping, leaving net feedback near 1.16 W/m2 per kelvin; dividing AR6 effective forcing 3.9 by it gives an illustrative 3.4 degrees, above the AR6 best estimate of 3 degrees. Values are illustrative, not a measured dataset.",
-     "alt": "Schematic budget figure — Feedback contributions to sensitivity: Amplifying feedbacks offset much of Planck damping, leaving net feedback near 1.16 W/m2 per kelvin; dividing AR6 effective forcing 3.9 by it gives an illustrative 3.4 degrees, above the AR6 best estimate of 3 degrees."
+     "alt": "Schematic budget figure — Feedback contributions to sensitivity: Amplifying feedbacks offset much of Planck damping, leaving net feedback near 1.16 W/m2 per kelvin; dividing AR6 effective forcing 3.9 by it gives an illustrative 3.4 degrees, above the AR6 best estimate of 3 degrees.",
+     "labels": {
+      "x": "Feedback parameter (W/m²/K)",
+      "y": "Feedback",
+      "series": "Planck damping, water vapour and lapse rate, albedo, cloud; net feedback"
+     }
     },
     {
      "id": "d2",
@@ -323,7 +328,12 @@
      "kind": "plot",
      "spec": "Time series years 0-300, forcing ramp to doubling at year 70 then constant; surface warming curve reaching TCR ~1.8 °C at doubling and approaching ECS 3 °C asymptotically; ocean heat uptake shading. Linear axes.",
      "caption": "Ocean heat uptake delays warming, so transient response at doubling is well below equilibrium sensitivity.",
-     "alt": "Schematic plot figure — Equilibrium versus transient warming: Ocean heat uptake delays warming, so transient response at doubling is well below equilibrium sensitivity."
+     "alt": "Schematic plot figure — Equilibrium versus transient warming: Ocean heat uptake delays warming, so transient response at doubling is well below equilibrium sensitivity.",
+     "labels": {
+      "x": "Years since forcing begins",
+      "y": "Surface warming (°C)",
+      "series": "Transient response at doubling approaching equilibrium sensitivity; ocean uptake"
+     }
     }
    ],
    "code": {
@@ -1087,7 +1097,14 @@
      "kind": "cross-section",
      "spec": "Two longitude-depth sections 120E-80W, depth 0-300 m: normal/La Nina steep thermocline, cold east, strong trades, convection west; El Nino flat thermocline, warm east, weak trades, convection central-east. SST anomaly shading, Walker circulation arrows.",
      "caption": "El Niño flattens the thermocline and shifts warm water and convection east; La Niña steepens it with stronger trades.",
-     "alt": "Schematic cross-section figure — ENSO phases in the equatorial Pacific: El Niño flattens the thermocline and shifts warm water and convection east; La Niña steepens it with stronger trades."
+     "alt": "Schematic cross-section figure — ENSO phases in the equatorial Pacific: El Niño flattens the thermocline and shifts warm water and convection east; La Niña steepens it with stronger trades.",
+     "labels": {
+      "parts": [
+       "Normal and La Niña: steep thermocline, cold east, strong trades",
+       "El Niño: flat thermocline, warm east, weak trades",
+       "Walker circulation shifts"
+      ]
+     }
     },
     {
      "id": "d2",
@@ -1095,7 +1112,12 @@
      "kind": "plot",
      "spec": "Line plot years 1950-2024, Niño3.4 anomaly degC, thresholds +/-0.5 shaded bands, major El Nino peaks 1982-83, 1997-98, 2015-16 labelled near +2 to +2.5, La Nina troughs below -1. Data source NOAA index definition stated.",
      "caption": "ENSO oscillates irregularly every few years, with major warm events exceeding plus two degrees in Niño3.4.",
-     "alt": "Schematic plot figure — Niño3.4 index time series: ENSO oscillates irregularly every few years, with major warm events exceeding plus two degrees in Niño3.4."
+     "alt": "Schematic plot figure — Niño3.4 index time series: ENSO oscillates irregularly every few years, with major warm events exceeding plus two degrees in Niño3.4.",
+     "labels": {
+      "x": "Year",
+      "y": "Niño3.4 sea-surface temperature anomaly (°C)",
+      "series": "Major El Niño peaks and La Niña troughs against ±0.5 °C thresholds"
+     }
     }
    ],
    "code": {
@@ -1874,7 +1896,12 @@
      "kind": "plot",
      "spec": "Log-log scatter x record span years 100 to 10 million (log), y resolution years per sample 1 to 10000 (log): tree rings annual/1000yr, ice cores annual-decadal/800k, corals annual/centuries, speleothems decadal/100k, marine sediment centennial-millennial/millions. Log scales declared.",
      "caption": "Archives trade resolution against span: tree rings are annual but short, sediments span millions of years but smooth signals.",
-     "alt": "Schematic plot figure — Proxy archives by resolution and span: Archives trade resolution against span: tree rings are annual but short, sediments span millions of years but smooth signals."
+     "alt": "Schematic plot figure — Proxy archives by resolution and span: Archives trade resolution against span: tree rings are annual but short, sediments span millions of years but smooth signals.",
+     "labels": {
+      "x": "Record span (years, log scale)",
+      "y": "Resolution (years per sample, log scale)",
+      "series": "Tree rings, ice cores, corals, speleothems and marine sediment"
+     }
     },
     {
      "id": "d2",
@@ -1882,7 +1909,12 @@
      "kind": "plot",
      "spec": "Dual time series 800 ka to present: Antarctic isotope temperature anomaly degC and bubble CO2 ppm 180-300, glacial minima near 190 ppm and -8 C, interglacial near 280 ppm; modern CO2 about 425 ppm (2024 annual mean) marked off-scale arrow.",
      "caption": "Ice cores show carbon dioxide and Antarctic temperature rising and falling together through glacial cycles.",
-     "alt": "Schematic plot figure — Ice-core carbon dioxide and temperature: Ice cores show carbon dioxide and Antarctic temperature rising and falling together through glacial cycles."
+     "alt": "Schematic plot figure — Ice-core carbon dioxide and temperature: Ice cores show carbon dioxide and Antarctic temperature rising and falling together through glacial cycles.",
+     "labels": {
+      "x": "Age (thousands of years before present)",
+      "y": "CO₂ (ppm) and Antarctic temperature anomaly (°C)",
+      "series": "Glacial minima and interglacials; modern CO₂ off scale"
+     }
     }
    ],
    "code": {
@@ -2647,7 +2679,12 @@
      "kind": "plot",
      "spec": "Stacked time series past 500 ka: eccentricity 0-0.06, obliquity 22-24.5 deg, precession index, and 65N summer insolation 430-550 W/m2; annotate periods 100/41/23 ka. Linear axes, time reversed toward present.",
      "caption": "Three orbital rhythms combine to vary northern summer insolation by tens of watts per square metre.",
-     "alt": "Schematic plot figure — Orbital parameters and insolation: Three orbital rhythms combine to vary northern summer insolation by tens of watts per square metre."
+     "alt": "Schematic plot figure — Orbital parameters and insolation: Three orbital rhythms combine to vary northern summer insolation by tens of watts per square metre.",
+     "labels": {
+      "x": "Age (thousands of years before present)",
+      "y": "Eccentricity, obliquity, precession, 65°N summer insolation",
+      "series": "Orbital rhythms at 100, 41 and 23 thousand-year periods"
+     }
     },
     {
      "id": "d2",
@@ -2655,7 +2692,12 @@
      "kind": "plot",
      "spec": "Benthic isotope / sea-level curve past 800 ka: sea level 0 to -130 m, slow falls over ~90 ka and rapid rises at terminations, glacial maxima labelled; carbon dioxide 190-280 ppm secondary axis.",
      "caption": "Ice volume grows slowly and collapses rapidly, with carbon dioxide tracking glacial state.",
-     "alt": "Schematic plot figure — Ice volume sawtooth: Ice volume grows slowly and collapses rapidly, with carbon dioxide tracking glacial state."
+     "alt": "Schematic plot figure — Ice volume sawtooth: Ice volume grows slowly and collapses rapidly, with carbon dioxide tracking glacial state.",
+     "labels": {
+      "x": "Age (thousands of years before present)",
+      "y": "Sea level (m) and CO₂ (ppm)",
+      "series": "Slow ice growth and rapid terminations; carbon dioxide tracking glacial state"
+     }
     }
    ],
    "code": {
@@ -3428,7 +3470,12 @@
      "kind": "plot",
      "spec": "Illustrative synthetic sawtooth, not ice-core data: a schematic Greenland temperature-anomaly curve against age from 60 to 25 ka, drawn from the stated pattern of repeated abrupt warmings of about +8 C within decades followed by gradual cooling over 1-2 ka, with cold stadials marked and a schematic Younger Dryas inset from 13 to 11.5 ka. No measured dataset is plotted; The figure is labelled 'illustrative pattern, not a record'. Linear axes.",
      "caption": "Illustrative schematic, not measured ice-core data: glacial Greenland warmed abruptly many times in a sawtooth pattern, showing fast reorganisation under glacial conditions. Values are illustrative, not a measured dataset.",
-     "alt": "Schematic plot figure — Dansgaard–Oeschger sawtooth pattern (illustrative): Illustrative schematic, not measured ice-core data: glacial Greenland warmed abruptly many times in a sawtooth pattern, showing fast reorganisation under glacial conditions."
+     "alt": "Schematic plot figure — Dansgaard–Oeschger sawtooth pattern (illustrative): Illustrative schematic, not measured ice-core data: glacial Greenland warmed abruptly many times in a sawtooth pattern, showing fast reorganisation under glacial conditions.",
+     "labels": {
+      "x": "Age (thousands of years before present)",
+      "y": "Greenland temperature anomaly (°C)",
+      "series": "Abrupt Dansgaard–Oeschger warmings, gradual cooling, Younger Dryas inset"
+     }
     },
     {
      "id": "d2",
@@ -3436,7 +3483,12 @@
      "kind": "feedback",
      "spec": "Schematic hysteresis diagram with illustrative values: x-axis freshwater forcing from 0 to 1 in arbitrary units; y-axis overturning strength from 0 to 20 Sv (1 Sv, one sverdrup, is a flow of one million cubic metres per second). An upper strong branch near 15 Sv ends at an illustrative collapse fold at forcing 0.65; a lower weak branch near 3 Sv ends at an illustrative recovery fold at forcing 0.35; an unstable middle branch is dashed between the folds, with arrows tracing the hysteresis loop. Annotate the salt-advection feedback and The figure is labelled 'schematic'.",
      "caption": "Schematic hysteresis diagram with illustrative values: overturning can have two stable states, so recovery may require forcing to fall well below the collapse threshold. Values are illustrative, not a measured dataset.",
-     "alt": "Schematic feedback figure — Hysteresis stability diagram (schematic): Schematic hysteresis diagram with illustrative values: overturning can have two stable states, so recovery may require forcing to fall well below the collapse threshold."
+     "alt": "Schematic feedback figure — Hysteresis stability diagram (schematic): Schematic hysteresis diagram with illustrative values: overturning can have two stable states, so recovery may require forcing to fall well below the collapse threshold.",
+     "labels": {
+      "x": "Freshwater forcing (arbitrary units)",
+      "y": "Overturning strength (sverdrups)",
+      "series": "Strong and weak stable branches, unstable middle branch, hysteresis loop"
+     }
     }
    ],
    "code": {
@@ -4234,7 +4286,12 @@
      "kind": "plot",
      "spec": "Two panels 1850-2020 (IPCC AR6 assessed values): surface temperature anomaly vs 1850-1900 reaching +1.1 C in 2011-2020 mean with uncertainty band; sea level 1900-2018 rising 0.20 m by 2018 with rate annotations 1.3, 1.9, 3.7 mm/yr for successive periods. Sources NOAA/IPCC AR6 stated.",
      "caption": "Temperature and sea level both rise with acceleration in recent decades, within quantified uncertainty bands.",
-     "alt": "Schematic plot figure — Global temperature and sea-level records: Temperature and sea level both rise with acceleration in recent decades, within quantified uncertainty bands."
+     "alt": "Schematic plot figure — Global temperature and sea-level records: Temperature and sea level both rise with acceleration in recent decades, within quantified uncertainty bands.",
+     "labels": {
+      "x": "Year",
+      "y": "Temperature anomaly (°C) and sea-level rise (m)",
+      "series": "Surface warming and accelerating sea-level rise with uncertainty bands"
+     }
     },
     {
      "id": "d2",
@@ -4242,7 +4299,12 @@
      "kind": "budget",
      "spec": "Stacked bar excess energy accumulation 1971-2018 by reservoir (IPCC AR6 shares): ocean about 91 percent, land about 5 percent, ice melt about 3 percent, atmosphere about 1 percent; annotate ocean heat as dominant term confirming planetary imbalance.",
      "caption": "Ocean heat gain dominates excess energy accumulation, dwarfing atmosphere and land warming terms.",
-     "alt": "Schematic budget figure — Energy accumulation by reservoir: Ocean heat gain dominates excess energy accumulation, dwarfing atmosphere and land warming terms."
+     "alt": "Schematic budget figure — Energy accumulation by reservoir: Ocean heat gain dominates excess energy accumulation, dwarfing atmosphere and land warming terms.",
+     "labels": {
+      "x": "Excess energy accumulation 1971–2018",
+      "y": "Share of total (%)",
+      "series": "Ocean about 91%, land, ice melt and atmosphere shares"
+     }
     }
    ],
    "code": {
@@ -5027,7 +5089,12 @@
      "kind": "budget",
      "spec": "Horizontal bar chart, x-axis effective radiative forcing in W m⁻² from −2.5 to +4.5. Bars (IPCC AR6 assessed 1750–2019 values): well-mixed greenhouse gases +3.32, ozone +0.47, stratospheric water vapour +0.05, aerosols −1.06 with whiskers −1.7 to −0.4, land-use albedo −0.20, light-absorbing particles on snow and ice +0.08, contrails and aviation cirrus +0.06, net human +2.72 with whiskers +1.96 to +3.48. Component bars sum to the net bar. Zero line emphasised; annotate that aerosol cooling offsets about one third of greenhouse-gas forcing.",
      "caption": "Well-mixed greenhouse gases add +3.32 watts per square metre and aerosols offset about a third of greenhouse forcing, leaving net human forcing near +2.72 watts per square metre.",
-     "alt": "Schematic budget figure — Forcing budget 1750–2019: Well-mixed greenhouse gases add +3.32 watts per square metre and aerosols offset about a third of greenhouse forcing, leaving net human forcing near +2.72 watts per square metre."
+     "alt": "Schematic budget figure — Forcing budget 1750–2019: Well-mixed greenhouse gases add +3.32 watts per square metre and aerosols offset about a third of greenhouse forcing, leaving net human forcing near +2.72 watts per square metre.",
+     "labels": {
+      "x": "Effective radiative forcing 1750–2019 (W/m²)",
+      "y": "Forcing agent",
+      "series": "Greenhouse gases, ozone, aerosols, land-use albedo and net human forcing"
+     }
     },
     {
      "id": "d2",
@@ -5035,7 +5102,12 @@
      "kind": "profile",
      "spec": "Line plot, x-axis temperature trend in °C per decade from −0.6 to +0.4, y-axis altitude 0–50 km. Two computed schematic series anchored to assessed patterns: greenhouse-gas response warming +0.2 °C/decade in troposphere crossing zero near 12 km to −0.5 °C/decade in mid-stratosphere; solar-brightening response positive at all heights. Mark tropopause; label as schematic pattern, not a single dataset.",
      "caption": "Greenhouse forcing warms below and cools above the tropopause, while solar brightening would warm both layers — the observed pattern matches greenhouse forcing. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic profile figure — Vertical fingerprint of greenhouse forcing: Greenhouse forcing warms below and cools above the tropopause, while solar brightening would warm both layers — the observed pattern matches greenhouse forcing."
+     "alt": "Schematic profile figure — Vertical fingerprint of greenhouse forcing: Greenhouse forcing warms below and cools above the tropopause, while solar brightening would warm both layers — the observed pattern matches greenhouse forcing.",
+     "labels": {
+      "x": "Temperature trend (°C per decade)",
+      "y": "Altitude (km)",
+      "series": "Greenhouse response warming below and cooling above the tropopause; solar response warming throughout"
+     }
     }
    ],
    "code": {
@@ -5820,7 +5892,12 @@
      "kind": "plot",
      "spec": "Line plot, x-axis year 1950–2100, y-axis global warming °C relative to 1850–1900 from 0 to 6. Historical observed line to ~2020 at 1.1 °C. Five scenario bands from AR6 assessed best estimates: SSP1-1.9 peaking at about 1.6 °C in 2041–2060 then declining to 1.4, SSP1-2.6 to 1.8, SSP2-4.5 to 2.7, SSP3-7.0 to 3.6, SSP5-8.5 to 4.4 °C by 2081–2100, each with very likely range shading (SSP5-8.5 very likely range 3.3–5.7 °C, fully inside the axis). Annotate divergence after ~2040.",
      "caption": "Scenarios barely separate before 2040, then fan out from about 1.4 to over 4 degrees by 2100 depending on emissions.",
-     "alt": "Schematic plot figure — Scenario spread in projected warming: Scenarios barely separate before 2040, then fan out from about 1.4 to over 4 degrees by 2100 depending on emissions."
+     "alt": "Schematic plot figure — Scenario spread in projected warming: Scenarios barely separate before 2040, then fan out from about 1.4 to over 4 degrees by 2100 depending on emissions.",
+     "labels": {
+      "x": "Year",
+      "y": "Global warming relative to 1850–1900 (°C)",
+      "series": "Scenario bands SSP1-1.9 to SSP5-8.5 fanning out after 2040"
+     }
     },
     {
      "id": "d2",
@@ -5828,7 +5905,12 @@
      "kind": "budget",
      "spec": "Stacked-area chart, x-axis years ahead 0–80, y-axis fraction of total projection variance 0–1. Computed schematic fractions: internal variability 0.6 at year 5 falling to 0.05 by year 80; model response ~0.35 throughout; scenario 0.05 at year 5 rising to 0.6 by year 80. Label as schematic decomposition after Hawkins and Sutton style analysis.",
      "caption": "Internal variability dominates early projection spread, scenario choice dominates late, and model response matters throughout. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic budget figure — Uncertainty sources by time horizon: Internal variability dominates early projection spread, scenario choice dominates late, and model response matters throughout."
+     "alt": "Schematic budget figure — Uncertainty sources by time horizon: Internal variability dominates early projection spread, scenario choice dominates late, and model response matters throughout.",
+     "labels": {
+      "x": "Years ahead",
+      "y": "Fraction of projection variance",
+      "series": "Internal variability early, model response throughout, scenario choice late"
+     }
     }
    ],
    "code": {

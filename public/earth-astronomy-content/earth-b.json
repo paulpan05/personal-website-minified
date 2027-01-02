@@ -308,7 +308,16 @@
      "kind": "cross-section",
      "spec": "Tetrahedra diagrams: isolated (olivine) Si:O 1:4, single chain (pyroxene) 1:3, double chain (amphibole) 4:11, sheet (mica) 2:5, framework (quartz) 1:2; annotate shared corners 0-4 and weathering resistance arrow.",
      "caption": "More shared oxygens mean fewer cations and greater weathering resistance.",
-     "alt": "Schematic cross-section figure — Silicate polymerization series: More shared oxygens mean fewer cations and greater weathering resistance."
+     "alt": "Schematic cross-section figure — Silicate polymerization series: More shared oxygens mean fewer cations and greater weathering resistance.",
+     "labels": {
+      "parts": [
+       "Isolated tetrahedra: olivine",
+       "Single chains: pyroxene",
+       "Double chains: amphibole",
+       "Sheets: mica",
+       "Framework: quartz"
+      ]
+     }
     },
     {
      "id": "d2",
@@ -316,7 +325,12 @@
      "kind": "plot",
      "spec": "Olivine composition axis forsterite Mg2SiO4 to fayalite Fe2SiO4, mole percent Fo 0-100; density line 3.22 to 4.39 g/cm3 and melting temperature 1890 to 1205 C computed by linear interpolation labelled as approximation.",
      "caption": "Substitution varies properties continuously between end-members.",
-     "alt": "Schematic plot figure — Solid solution and charge balance: Substitution varies properties continuously between end-members."
+     "alt": "Schematic plot figure — Solid solution and charge balance: Substitution varies properties continuously between end-members.",
+     "labels": {
+      "x": "Olivine composition (mole % forsterite)",
+      "y": "Density (g/cm³) and melting temperature (°C)",
+      "series": "Forsterite to fayalite solid solution"
+     }
     }
    ],
    "code": {
@@ -1066,7 +1080,12 @@
      "kind": "plot",
      "spec": "Table-plot rows quartz, feldspar, calcite, mica, amphibole, pyroxene, olivine, magnetite, pyrite; columns Mohs hardness 1-10 bar, cleavage count symbol, streak colour chip, specific gravity value 2.6-5.2.",
      "caption": "Combined properties separate look-alike minerals reliably.",
-     "alt": "Schematic plot figure — Property chart for common minerals: Combined properties separate look-alike minerals reliably."
+     "alt": "Schematic plot figure — Property chart for common minerals: Combined properties separate look-alike minerals reliably.",
+     "labels": {
+      "x": "Mohs hardness",
+      "y": "Mineral",
+      "series": "Quartz, feldspar, calcite, mica, amphibole, pyroxene, olivine, magnetite, pyrite"
+     }
     },
     {
      "id": "d2",
@@ -1074,7 +1093,15 @@
      "kind": "cross-section",
      "spec": "Crystal cross-sections showing feldspar cleavages at 90 degrees, amphibole at 120/60 degrees, mica single sheet cleavage, quartz conchoidal fracture; angles labelled in degrees.",
      "caption": "Cleavage angles fingerprint chain and framework silicates.",
-     "alt": "Schematic cross-section figure — Cleavage angle geometry: Cleavage angles fingerprint chain and framework silicates."
+     "alt": "Schematic cross-section figure — Cleavage angle geometry: Cleavage angles fingerprint chain and framework silicates.",
+     "labels": {
+      "parts": [
+       "Feldspar cleavages at 90°",
+       "Amphibole cleavages at 120°/60°",
+       "Mica single sheet cleavage",
+       "Quartz conchoidal fracture"
+      ]
+     }
     }
    ],
    "code": null,
@@ -1814,7 +1841,12 @@
      "kind": "plot",
      "spec": "Grid x silica wt percent 40-75 felsic to ultramafic reversed, y grain size mm log scale; fields granite/rhyolite, diorite/andesite, gabbro/basalt, peridotite; annotate phaneritic above 1 mm, aphanitic below, glass at quench edge.",
      "caption": "Texture and composition jointly name igneous rocks.",
-     "alt": "Schematic plot figure — Classification by texture and composition: Texture and composition jointly name igneous rocks."
+     "alt": "Schematic plot figure — Classification by texture and composition: Texture and composition jointly name igneous rocks.",
+     "labels": {
+      "x": "Silica content (weight %, felsic to ultramafic)",
+      "y": "Grain size (mm, log scale)",
+      "series": "Granite/rhyolite, diorite/andesite, gabbro/basalt and peridotite fields"
+     }
     },
     {
      "id": "d2",
@@ -1822,7 +1854,16 @@
      "kind": "cross-section",
      "spec": "Section 10 km wide, 4 km deep: batholith, stock, dike cutting strata, sill parallel to bedding, laccolith doming strata, volcanic neck and flow above; chilled margins and baked aureole shaded; scale bar and no vertical exaggeration.",
      "caption": "Geometry records magma pathways and emplacement level.",
-     "alt": "Schematic cross-section figure — Intrusive geometry cross-section: Geometry records magma pathways and emplacement level."
+     "alt": "Schematic cross-section figure — Intrusive geometry cross-section: Geometry records magma pathways and emplacement level.",
+     "labels": {
+      "parts": [
+       "Batholith and stock",
+       "Dike cutting strata",
+       "Sill parallel to bedding",
+       "Laccolith doming strata",
+       "Volcanic neck and flow"
+      ]
+     }
     }
    ],
    "code": null,
@@ -2568,7 +2609,12 @@
      "kind": "plot",
      "spec": "Pressure GPa 0-4 vertical, temperature C 1000-1700 horizontal; dry solidus rising curve, wet solidus shifted 200 C lower, mantle adiabat; arrows decompression path crossing dry solidus, flux path crossing wet solidus at constant T, plume hotter adiabat.",
      "caption": "Decompression, water flux, and extra heat each cross the solidus.",
-     "alt": "Schematic plot figure — Solidus crossing diagram: Decompression, water flux, and extra heat each cross the solidus."
+     "alt": "Schematic plot figure — Solidus crossing diagram: Decompression, water flux, and extra heat each cross the solidus.",
+     "labels": {
+      "x": "Temperature (°C)",
+      "y": "Pressure (GPa)",
+      "series": "Dry and wet solidus, mantle adiabat; decompression, flux and plume paths"
+     }
     },
     {
      "id": "d2",
@@ -2576,7 +2622,12 @@
      "kind": "plot",
      "spec": "x melt fraction F 0.01-0.30, y enrichment Cl/C0 log scale 0.1-100, with a marked unity line separating enrichment (above 1) from depletion (below 1); curves partition coefficient D=0.01, 0.1, 1, 5 computed Cl/C0=1/(D+F(1-D)); annotate 5 percent melt D=0.01 enrichment ~17.",
      "caption": "Batch-melting enrichment Cl/C0 against melt fraction for partition coefficients D = 0.01, 0.1, 1, and 5, on a logarithmic axis from 0.1 to 100 with the unity line marked: incompatible elements (D below 1) enrich most strongly at low melt fractions, while the compatible D = 5 curve stays below unity (about 0.20–0.26), depleted in the melt.",
-     "alt": "Schematic plot figure — Batch melting enrichment curves: enrichment falls with melt fraction for incompatible elements, and the compatible-element curve lies below the unity line across the plotted range."
+     "alt": "Schematic plot figure — Batch melting enrichment curves: enrichment falls with melt fraction for incompatible elements, and the compatible-element curve lies below the unity line across the plotted range.",
+     "labels": {
+      "x": "Melt fraction F",
+      "y": "Enrichment in melt, Cl/C0 (log scale)",
+      "series": "Partition coefficients D = 0.01, 0.1, 1 and 5; unity line marked"
+     }
     }
    ],
    "code": {
@@ -3332,7 +3383,12 @@
      "kind": "plot",
      "spec": "x: melt fraction F from 1.0 to 0.05 (linear, reversed); y: C_l/C_0 log scale 0.01 to 10, declared log; series D=0.1, 0.5, 2, 5 from C_l/C_0=F^(D-1); annotate F=0.5 values",
      "caption": "Incompatible elements enrich modestly while compatible elements collapse as melt fraction falls.",
-     "alt": "Schematic plot figure — Rayleigh fractionation curves: Incompatible elements enrich modestly while compatible elements collapse as melt fraction falls."
+     "alt": "Schematic plot figure — Rayleigh fractionation curves: Incompatible elements enrich modestly while compatible elements collapse as melt fraction falls.",
+     "labels": {
+      "x": "Melt fraction F (decreasing rightward)",
+      "y": "Concentration ratio Cl/C0 (log scale)",
+      "series": "Rayleigh fractionation for D = 0.1, 0.5, 2 and 5"
+     }
     },
     {
      "id": "d2",
@@ -3340,7 +3396,15 @@
      "kind": "cross-section",
      "spec": "Depth 0-8 km vertical, width 12 km; layers: eruptible melt lens, crystal mush 50-70% crystals, cumulate floor, recharge dike from below, assimilating wall rock; label heat and mass fluxes with arrows scaled qualitatively",
      "caption": "Chambers are mostly mush, remobilized by recharge and melt extraction rather than stored as liquid tanks.",
-     "alt": "Schematic cross-section figure — Mush chamber cross-section: Chambers are mostly mush, remobilized by recharge and melt extraction rather than stored as liquid tanks."
+     "alt": "Schematic cross-section figure — Mush chamber cross-section: Chambers are mostly mush, remobilized by recharge and melt extraction rather than stored as liquid tanks.",
+     "labels": {
+      "parts": [
+       "Eruptible melt lens",
+       "Crystal mush, 50–70% crystals",
+       "Cumulate floor",
+       "Recharge dike and assimilating wall rock"
+      ]
+     }
     }
    ],
    "practice": {
@@ -4103,7 +4167,12 @@
      "kind": "plot",
      "spec": "x: melt viscosity log10 Pa s from 1 to 9 (log declared); y: dissolved water wt% 0-6; schematic regime boundary polyline through (log viscosity, water) points (3,6), (5,3), (7,1.5), (9,0.5), effusive below-left, explosive above-right, labelled schematic because ascent rate shifts it; points: basalt (2, 0.5) near 1200 C, andesite (5, 2) near 1000 C, rhyolite (7.5, 5) near 800 C",
      "caption": "Explosivity rises with viscosity and volatile content, but ascent rate shifts boundaries. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic plot figure — Viscosity-explosivity regime diagram: Explosivity rises with viscosity and volatile content, but ascent rate shifts boundaries."
+     "alt": "Schematic plot figure — Viscosity-explosivity regime diagram: Explosivity rises with viscosity and volatile content, but ascent rate shifts boundaries.",
+     "labels": {
+      "x": "Melt viscosity (log₁₀ Pa·s)",
+      "y": "Dissolved water (weight %)",
+      "series": "Effusive and explosive regimes; basalt, andesite and rhyolite points"
+     }
     },
     {
      "id": "d2",
@@ -4111,7 +4180,16 @@
      "kind": "cross-section",
      "spec": "Horizontal distance 0-40 km, elevation exaggerated; edifice, conduit, magma chamber at 4-7 km; footprints: ballistics <2 km, PDC to 15 km, lava to 20 km in valley, lahar channel to 40 km, ash plume downwind",
      "caption": "Each hazard has a different footprint, so safe distance depends on hazard type and terrain.",
-     "alt": "Schematic cross-section figure — Volcano hazard cross-section: Each hazard has a different footprint, so safe distance depends on hazard type and terrain."
+     "alt": "Schematic cross-section figure — Volcano hazard cross-section: Each hazard has a different footprint, so safe distance depends on hazard type and terrain.",
+     "labels": {
+      "parts": [
+       "Ballistics within 2 km",
+       "Pyroclastic density currents to 15 km",
+       "Lava flows to 20 km",
+       "Lahars to 40 km",
+       "Ash plume downwind"
+      ]
+     }
     }
    ],
    "practice": {
@@ -4895,7 +4973,12 @@
      "kind": "plot",
      "spec": "x: grain diameter mm log scale 0.001-100 (log declared); y: mean flow velocity cm/s log scale 0.1-1000; erosion-threshold curve through approximate points (diameter mm, velocity cm/s): (0.001, 100), (0.01, 60), (0.1, 25), (1, 30), (10, 100), (100, 300), minimum near 0.1-1 mm; deposition-threshold curve below it through (0.001, 0.1), (0.01, 0.5), (0.1, 5), (1, 20), (10, 80); fields erosion/transport/deposition; curves schematic after Hjulstrom",
      "caption": "Sand moves easiest; clay resists erosion through cohesion but settles slowest. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic plot figure — Hjulstrom diagram: Sand moves easiest; clay resists erosion through cohesion but settles slowest."
+     "alt": "Schematic plot figure — Hjulstrom diagram: Sand moves easiest; clay resists erosion through cohesion but settles slowest.",
+     "labels": {
+      "x": "Grain diameter (mm, log scale)",
+      "y": "Mean flow velocity (cm/s, log scale)",
+      "series": "Erosion and deposition thresholds; erosion, transport and deposition fields"
+     }
     },
     {
      "id": "d2",
@@ -4903,7 +4986,12 @@
      "kind": "plot",
      "spec": "x: diameter mm log 0.001-10; y: settling velocity m/s log 1e-6 to 1; Stokes line v = (2/9)(2650-1000)(9.81) r^2 / 0.001 for fine grains, slope 2 on log-log axes, bending below that line in the drag regime for sand and gravel; mark silt 0.02 mm near 0.00036 m/s, sand 0.2 mm near 0.02 m/s observed",
      "caption": "Settling speed spans orders of magnitude, driving sorting and graded bedding.",
-     "alt": "Schematic plot figure — Settling velocity curve: Settling speed spans orders of magnitude, driving sorting and graded bedding."
+     "alt": "Schematic plot figure — Settling velocity curve: Settling speed spans orders of magnitude, driving sorting and graded bedding.",
+     "labels": {
+      "x": "Grain diameter (mm, log scale)",
+      "y": "Settling velocity (m/s, log scale)",
+      "series": "Stokes settling for fine grains bending into the drag regime for sand"
+     }
     }
    ],
    "practice": {
@@ -5693,7 +5781,12 @@
      "kind": "cross-section",
      "spec": "Horizontal 0-50 km shoreline trajectory, vertical stratigraphy 0-200 m; facies belts offshore mud, shoreface sand, beach, coastal plain; show retrogradational then progradational parasequence sets with flooding surfaces",
      "caption": "Stacking direction records accommodation versus supply, not sea level alone.",
-     "alt": "Schematic cross-section figure — Transgressive-regressive stacking panel: Stacking direction records accommodation versus supply, not sea level alone."
+     "alt": "Schematic cross-section figure — Transgressive-regressive stacking panel: Stacking direction records accommodation versus supply, not sea level alone.",
+     "labels": {
+      "x": "Shoreline position (km)",
+      "y": "Stratigraphic height (m)",
+      "series": "Offshore mud, shoreface sand, beach and coastal plain; flooding surfaces"
+     }
     },
     {
      "id": "d2",
@@ -5701,7 +5794,12 @@
      "kind": "cross-section",
      "spec": "Three wells 10 km apart, depth 0-500 m; sandstone body diachronous, crossing horizontal time lines dated by ash beds at 10, 9 and 8 million years from west to east, so the same sandstone differs in age by about 2 million years across the panel; flooding surface as correlation datum; annotate that age offset",
      "caption": "Correlating rock type miscorrelates time when facies migrate.",
-     "alt": "Schematic cross-section figure — Correlation panel: lithology versus time: Correlating rock type miscorrelates time when facies migrate."
+     "alt": "Schematic cross-section figure — Correlation panel: lithology versus time: Correlating rock type miscorrelates time when facies migrate.",
+     "labels": {
+      "x": "Well position (km)",
+      "y": "Depth (m)",
+      "series": "Diachronous sandstone crossing ash-bed time lines from west to east"
+     }
     }
    ],
    "practice": {
@@ -6498,7 +6596,12 @@
      "kind": "plot",
      "spec": "x: temperature 0-1000 C; y: pressure 0-30 kbar increasing upward (depth twin axis approximately 0-110 km at 3.6 km/kbar); fields zeolite, greenschist, blueschist, amphibolite, granulite, eclogite, plus a low-pressure high-temperature contact/hornfels field; geotherms 5, 15, 30 C/km",
      "caption": "Facies fields plus geotherm gradient distinguish subduction, collision and contact settings.",
-     "alt": "Schematic plot figure — Facies in pressure-temperature space: Facies fields plus geotherm gradient distinguish subduction, collision and contact settings."
+     "alt": "Schematic plot figure — Facies in pressure-temperature space: Facies fields plus geotherm gradient distinguish subduction, collision and contact settings.",
+     "labels": {
+      "x": "Temperature (°C)",
+      "y": "Pressure (kbar)",
+      "series": "Zeolite, greenschist, blueschist, amphibolite, granulite, eclogite and hornfels fields"
+     }
     },
     {
      "id": "d2",
@@ -6506,7 +6609,12 @@
      "kind": "profile",
      "spec": "x: temperature 300-800 C; y: pressure 0-15 kbar increasing upward (state this convention on the axis; with this convention the loop runs clockwise); loop burial, heating to peak T after peak P, decompression-cooling; time ticks in Ma along path; garnet core/rim points",
      "caption": "Path shape, not peak point alone, identifies collisional burial and exhumation.",
-     "alt": "Schematic profile figure — Clockwise P-T-t path: Path shape, not peak point alone, identifies collisional burial and exhumation."
+     "alt": "Schematic profile figure — Clockwise P-T-t path: Path shape, not peak point alone, identifies collisional burial and exhumation.",
+     "labels": {
+      "x": "Temperature (°C)",
+      "y": "Pressure (kbar, increasing upward)",
+      "series": "Clockwise burial, heating, decompression and cooling path with time ticks"
+     }
     }
    ],
    "practice": {
@@ -7308,7 +7416,15 @@
      "kind": "budget",
      "spec": "Boxes: depleted mantle, continental crust, sediment, ocean, atmosphere with inventories labelled; arrows subduction, arc magmatism, weathering, burial with flux orders of magnitude; note steady-state assumption",
      "caption": "Inventories and fluxes together give residence times and recycling rates.",
-     "alt": "Schematic budget figure — Reservoir box and flux diagram: Inventories and fluxes together give residence times and recycling rates."
+     "alt": "Schematic budget figure — Reservoir box and flux diagram: Inventories and fluxes together give residence times and recycling rates.",
+     "labels": {
+      "parts": [
+       "Depleted mantle",
+       "Continental crust and sediment",
+       "Ocean and atmosphere",
+       "Subduction, arc magmatism, weathering and burial fluxes"
+      ]
+     }
     },
     {
      "id": "d2",
@@ -7316,7 +7432,12 @@
      "kind": "profile",
      "spec": "Two columns depth 0-45 km: oceanic 7 km basalt/gabbro density 2.9, continental 38 km upper granitic/lower mafic density 2.7; silica wt% profile beside each",
      "caption": "Thickness, density and silica contrast explains elevation and longevity differences.",
-     "alt": "Schematic profile figure — Crust composition comparison: Thickness, density and silica contrast explains elevation and longevity differences."
+     "alt": "Schematic profile figure — Crust composition comparison: Thickness, density and silica contrast explains elevation and longevity differences.",
+     "labels": {
+      "x": "Silica content (weight %)",
+      "y": "Depth (km)",
+      "series": "Oceanic crust beside continental crust; thickness and density contrasted"
+     }
     }
    ],
    "practice": {

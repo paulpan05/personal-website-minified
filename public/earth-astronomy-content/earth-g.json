@@ -308,7 +308,15 @@
      "kind": "cross-section",
      "spec": "Cross-section 0-6000 km horizontal, depth 0-10 km vertical exaggerated: passive margin shelf-slope-rise with sediment wedge left, abyssal plain 5 km, mid-ocean ridge 2.5 km centre, trench 8 km and volcanic arc right; age labels increasing from ridge; scale and vertical exaggeration stated.",
      "caption": "One transect shows ridge creation, margin types, and trench consumption.",
-     "alt": "Schematic cross-section figure — Basin cross-section, passive to active margin: One transect shows ridge creation, margin types, and trench consumption."
+     "alt": "Schematic cross-section figure — Basin cross-section, passive to active margin: One transect shows ridge creation, margin types, and trench consumption.",
+     "labels": {
+      "parts": [
+       "Passive margin shelf, slope and rise",
+       "Abyssal plain",
+       "Mid-ocean ridge",
+       "Trench and volcanic arc"
+      ]
+     }
     },
     {
      "id": "d2",
@@ -316,7 +324,15 @@
      "kind": "map",
      "spec": "World ocean schematic map with legend: terrigenous near margins and big river fans, calcareous ooze in warm shallow-deep basins above compensation depth, siliceous ooze Southern Ocean and equatorial Pacific, red clay deepest Pacific; north arrow, scale bar, projection named.",
      "caption": "Sediment type maps source, productivity, and dissolution together. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic map figure — Sediment type map logic: Sediment type maps source, productivity, and dissolution together."
+     "alt": "Schematic map figure — Sediment type map logic: Sediment type maps source, productivity, and dissolution together.",
+     "labels": {
+      "parts": [
+       "Terrigenous sediment near margins and river fans",
+       "Calcareous ooze above compensation depth",
+       "Siliceous ooze in Southern Ocean and equatorial Pacific",
+       "Red clay in deepest Pacific"
+      ]
+     }
     }
    ],
    "code": null,
@@ -1080,7 +1096,12 @@
      "kind": "profile",
      "spec": "Illustrative schematic profiles, not a measured cast: depth 0-1000 m vertical; temperature 26 C at the surface falling through a thermocline at 100-600 m to 4 C; salinity 36 at the surface, minimum 34.5 at 800 m; density anomaly 24 at the surface rising to 27.5. Three panels sharing the depth axis, mixed layer shaded over the top 60 m. The figure is labelled 'illustrative profile'.",
      "caption": "Illustrative schematic profile, not measured data: a warm surface layer, sharp thermocline and pycnocline, and cold deep water define the stratification. Values are illustrative, not a measured dataset.",
-     "alt": "Schematic profile figure — Illustrative temperature, salinity, density profiles: Illustrative schematic profile, not measured data: a warm surface layer, sharp thermocline and pycnocline, and cold deep water define the stratification."
+     "alt": "Schematic profile figure — Illustrative temperature, salinity, density profiles: Illustrative schematic profile, not measured data: a warm surface layer, sharp thermocline and pycnocline, and cold deep water define the stratification.",
+     "labels": {
+      "x": "Temperature, salinity and density anomaly",
+      "y": "Depth (m, increasing downward)",
+      "series": "Mixed layer, thermocline and pycnocline, cold deep water"
+     }
     },
     {
      "id": "d2",
@@ -1088,7 +1109,12 @@
      "kind": "plot",
      "spec": "Schematic temperature-salinity diagram with illustrative coordinates: salinity 33-37 g/kg x-axis, temperature -2 to 28 C y-axis; curved density-anomaly contours 24-28; an illustrative warm salty surface-water cluster centred near salinity 36.0, temperature 24 C; an illustrative cold deep-water cluster centred near salinity 34.8, temperature 3 C; a straight mixing line between illustrative end members (35.8 g/kg, 18 C) and (34.6 g/kg, 2 C); a cabbeling arrow from the mixing-line midpoint toward higher density. The figure is labelled 'schematic'.",
      "caption": "Schematic temperature-salinity diagram with illustrative water-mass clusters: water masses fingerprint formation conditions, and mixing lines and density contours are read off the diagram. Values are illustrative, not a measured dataset.",
-     "alt": "Schematic plot figure — Temperature-salinity diagram (schematic): Schematic temperature-salinity diagram with illustrative water-mass clusters: water masses fingerprint formation conditions, and mixing lines and density contours are read off the diagram."
+     "alt": "Schematic plot figure — Temperature-salinity diagram (schematic): Schematic temperature-salinity diagram with illustrative water-mass clusters: water masses fingerprint formation conditions, and mixing lines and density contours are read off the diagram.",
+     "labels": {
+      "x": "Salinity (g/kg)",
+      "y": "Temperature (°C)",
+      "series": "Density contours, warm salty and cold deep water masses, mixing line"
+     }
     }
    ],
    "code": {
@@ -1865,7 +1891,12 @@
      "kind": "profile",
      "spec": "Schematic computed profile (illustrative values, not a named station): x-axes temperature 0-28 degrees Celsius and density anomaly 22-28 kilograms per cubic metre on twin axes, y-axis depth 0-1000 metres increasing downward. Temperature through points (depth m, temperature C): (0,24),(50,23.9),(80,20),(150,14),(300,9),(600,5.5),(1000,4), smoothly interpolated; density anomaly through (0,23.5),(50,23.6),(80,24.8),(150,26.0),(300,26.8),(600,27.3),(1000,27.6). Annotate mixed layer 0-50 m, seasonal thermocline near 60-80 m, permanent thermocline 150-600 m. Linear axes.",
      "caption": "Schematic profile: a uniform mixed layer sits above a sharp thermocline, below which cold deep water changes only slowly. Values are illustrative, not a measured dataset.",
-     "alt": "Schematic profile figure — Temperature and density profile: Schematic profile: a uniform mixed layer sits above a sharp thermocline, below which cold deep water changes only slowly."
+     "alt": "Schematic profile figure — Temperature and density profile: Schematic profile: a uniform mixed layer sits above a sharp thermocline, below which cold deep water changes only slowly.",
+     "labels": {
+      "x": "Temperature (°C) and density anomaly (kg/m³)",
+      "y": "Depth (m, increasing downward)",
+      "series": "Mixed layer, seasonal and permanent thermoclines"
+     }
     },
     {
      "id": "d2",
@@ -1873,7 +1904,12 @@
      "kind": "plot",
      "spec": "Scatter/line plot: x-axis salinity 33.5-36.5 practical salinity units, y-axis potential temperature 0-28 degrees Celsius. Schematic plot of three synthetic water-mass curves (illustrative end-members, not station data) converging by mixing: subtropical surface (24 C, 36.2), Antarctic Intermediate Water (4 C, 34.2), North Atlantic Deep Water (3 C, 34.9); draw straight mixing lines between end members and label density contours 25-28 kilograms per cubic metre.",
      "caption": "Schematic temperature-salinity diagram with synthetic end-members: water masses form distinct clusters, and mixing moves samples along lines between them. Values are illustrative, not a measured dataset.",
-     "alt": "Schematic plot figure — Temperature-salinity diagram: Schematic temperature-salinity diagram with synthetic end-members: water masses form distinct clusters, and mixing moves samples along lines between them."
+     "alt": "Schematic plot figure — Temperature-salinity diagram: Schematic temperature-salinity diagram with synthetic end-members: water masses form distinct clusters, and mixing moves samples along lines between them.",
+     "labels": {
+      "x": "Salinity (practical salinity units)",
+      "y": "Potential temperature (°C)",
+      "series": "Subtropical surface, Antarctic Intermediate and North Atlantic Deep Water"
+     }
     }
    ],
    "code": {
@@ -2658,7 +2694,12 @@
      "kind": "profile",
      "spec": "Computed classical Ekman spiral for eastward wind stress in the Northern Hemisphere: depth 0-80 m downward; current speed 0.3*exp(-z/25) m/s with z in metres, direction rotating clockwise (rightward) from 45 degrees right of the wind at the surface by a further z/25 radians. Plot hodograph (eastward vs northward velocity components, m/s) plus arrow for depth-integrated transport 90 degrees right of the wind (southward for eastward stress).",
      "caption": "Current rotates and weakens with depth, while net transport points ninety degrees to the wind.",
-     "alt": "Schematic profile figure — Ekman spiral and net transport: Current rotates and weakens with depth, while net transport points ninety degrees to the wind."
+     "alt": "Schematic profile figure — Ekman spiral and net transport: Current rotates and weakens with depth, while net transport points ninety degrees to the wind.",
+     "labels": {
+      "x": "Eastward velocity (m/s)",
+      "y": "Northward velocity (m/s)",
+      "series": "Ekman spiral rotating with depth; net transport 90° right of the wind"
+     }
     },
     {
      "id": "d2",
@@ -2666,7 +2707,15 @@
      "kind": "map",
      "spec": "Map schematic, North Pacific-like basin 120E-120W, 0-60N, equirectangular with scale bar and north arrow: trade-wind arrows near 15N pointing west, westerlies near 45N pointing east, Ekman transport arrows converging near 30N, sea-surface height contours 0-1 m mound centred 30N, clockwise geostrophic arrows, narrow intense western boundary current on west side labelled 30 Sv.",
      "caption": "Schematic map: converging Ekman transport builds a sea-surface mound; geostrophic flow circulates around it, returning in a western boundary current. Values are illustrative, not a measured dataset.",
-     "alt": "Schematic map figure — Subtropical gyre schematic map: Schematic map: converging Ekman transport builds a sea-surface mound; geostrophic flow circulates around it, returning in a western boundary current."
+     "alt": "Schematic map figure — Subtropical gyre schematic map: Schematic map: converging Ekman transport builds a sea-surface mound; geostrophic flow circulates around it, returning in a western boundary current.",
+     "labels": {
+      "parts": [
+       "Trade winds and westerlies",
+       "Ekman convergence near 30°N",
+       "Sea-surface height mound",
+       "Clockwise gyre with western boundary current"
+      ]
+     }
     }
    ],
    "code": {
@@ -3451,7 +3500,12 @@
      "kind": "cross-section",
      "spec": "Computed cross-section: x-axis distance across current 0-200 km, y-axis depth 0-1000 m downward; sea-surface height line falling 1.0 m from south (left, warm) to north (right, cold) using eta(x)=0.5*tanh((100-x)/30) metres; schematic isotherms (20, 15, 10, 5 degrees Celsius) sloping upward toward cold side; arrows into page sized by geostrophic speed from thermal wind, peak about 1.6 m/s at surface core, from (g/f)|d-eta/dx| with f=1.0e-4 per second. Label high water on right of flow for Northern Hemisphere eastward current.",
      "caption": "Schematic cross-section: a one-metre sea-surface drop across a front implies a swift current flowing along, not down, the slope. Values are illustrative, not a measured dataset.",
-     "alt": "Schematic cross-section figure — Sea-surface slope and geostrophic flow: Schematic cross-section: a one-metre sea-surface drop across a front implies a swift current flowing along, not down, the slope."
+     "alt": "Schematic cross-section figure — Sea-surface slope and geostrophic flow: Schematic cross-section: a one-metre sea-surface drop across a front implies a swift current flowing along, not down, the slope.",
+     "labels": {
+      "x": "Distance across the current (km)",
+      "y": "Depth (m, increasing downward)",
+      "series": "Sea-surface slope, sloping isotherms and geostrophic flow along the front"
+     }
     },
     {
      "id": "d2",
@@ -3459,7 +3513,14 @@
      "kind": "map",
      "spec": "Map schematic 20-45N, 80-40W equirectangular with scale bar and north arrow: dynamic-height contours 0-1.2 m at 0.1 m interval forming closed clockwise gyre, contours tightly packed along western boundary indicating swift Gulf Stream, sparse in interior; annotate contour spacing inversely proportional to speed.",
      "caption": "Schematic map: tightly packed height contours mark the swift western boundary current; sparse contours mark slow interior flow. Values are illustrative, not a measured dataset.",
-     "alt": "Schematic map figure — Dynamic height map of a gyre: Schematic map: tightly packed height contours mark the swift western boundary current; sparse contours mark slow interior flow."
+     "alt": "Schematic map figure — Dynamic height map of a gyre: Schematic map: tightly packed height contours mark the swift western boundary current; sparse contours mark slow interior flow.",
+     "labels": {
+      "parts": [
+       "Closed dynamic-height contours of the gyre",
+       "Tight contours at the Gulf Stream",
+       "Sparse contours in the slow interior"
+      ]
+     }
     }
    ],
    "code": {
@@ -4243,7 +4304,12 @@
      "kind": "cross-section",
      "spec": "Schematic latitude-depth section, x-axis latitude 70S-70N, y-axis depth 0-5000 m downward: sinking arrows in North Atlantic near 60N to 3000 m and around Antarctica 65S to bottom; southward deep flow at 2000-4000 m labelled 15-20 Sv; northward bottom water below 4000 m; upwelling arrows in Southern Ocean 50S and diffuse interior mixing symbols; warm surface return flow northward in upper 1000 m. Not to geographic scale, label as schematic.",
      "caption": "Schematic section: dense water sinks at high latitudes, spreads at depth, and returns through Southern Ocean upwelling and mixing. Values are illustrative, not a measured dataset.",
-     "alt": "Schematic cross-section figure — Overturning schematic section: Schematic section: dense water sinks at high latitudes, spreads at depth, and returns through Southern Ocean upwelling and mixing."
+     "alt": "Schematic cross-section figure — Overturning schematic section: Schematic section: dense water sinks at high latitudes, spreads at depth, and returns through Southern Ocean upwelling and mixing.",
+     "labels": {
+      "x": "Latitude",
+      "y": "Depth (m, increasing downward)",
+      "series": "Sinking in North Atlantic and around Antarctica, deep flow, Southern Ocean upwelling"
+     }
     },
     {
      "id": "d2",
@@ -4251,7 +4317,12 @@
      "kind": "plot",
      "spec": "SCHEMATIC illustrative series, explicitly not RAPID or any measured data: x-axis year 2004-2024, y-axis transport 10-25 Sv; line = 17 + 2*sin(2*pi*(year-2004)/7) + 1.5*sin(2*pi*(year-2004)) sampled monthly, invented solely to show the scale of seasonal and interannual swings of several sverdrups around a mean near 17 Sv reported for the RAPID array; annotate \"schematic, not data\" on the plot and that record length limits trend detection.",
      "caption": "Schematic, not measured data: an invented series centred near 17 sverdrups illustrates swings of several sverdrups, so trends need long records. Values are illustrative, not a measured dataset.",
-     "alt": "Schematic plot figure — Overturning transport variability (schematic): Schematic, not measured data: an invented series centred near 17 sverdrups illustrates swings of several sverdrups, so trends need long records."
+     "alt": "Schematic plot figure — Overturning transport variability (schematic): Schematic, not measured data: an invented series centred near 17 sverdrups illustrates swings of several sverdrups, so trends need long records.",
+     "labels": {
+      "x": "Year",
+      "y": "Overturning transport (sverdrups)",
+      "series": "Seasonal and interannual swings of several sverdrups around the mean"
+     }
     }
    ],
    "code": {
@@ -5028,7 +5099,12 @@
      "kind": "plot",
      "spec": "Computed plot: x-axis period 2-20 s, y-axis phase speed and group velocity 0-35 m/s; deep-water c=gT/(2pi), cg=c/2; shallow-water curves for h=10 m and h=50 m from omega^2=gk tanh(kh) solved numerically; annotate 10 s deep-water wavelength 156 m. Linear axes.",
      "caption": "Longer-period waves travel faster in deep water, while shallow-water speed is capped by depth.",
-     "alt": "Schematic plot figure — Dispersion curves: Longer-period waves travel faster in deep water, while shallow-water speed is capped by depth."
+     "alt": "Schematic plot figure — Dispersion curves: Longer-period waves travel faster in deep water, while shallow-water speed is capped by depth.",
+     "labels": {
+      "x": "Wave period (seconds)",
+      "y": "Phase speed and group velocity (m/s)",
+      "series": "Deep-water dispersion against shallow-water curves at 10 m and 50 m depth"
+     }
     },
     {
      "id": "d2",
@@ -5036,7 +5112,12 @@
      "kind": "cross-section",
      "spec": "Computed section: x-axis distance offshore 0-500 m, depth profile from 20 m to 0 m linear beach slope 0.04; wave height from shoaling coefficient Ks=(cg0/cg)^0.5 with initial H=1 m, T=10 s, capped by breaking H=0.78h; plot height in metres on secondary axis and wavelength shortening; mark breaking point. Linear axes.",
      "caption": "As depth falls, wavelength shortens and height grows until depth-limited breaking dissipates energy.",
-     "alt": "Schematic cross-section figure — Shoaling cross-section: As depth falls, wavelength shortens and height grows until depth-limited breaking dissipates energy."
+     "alt": "Schematic cross-section figure — Shoaling cross-section: As depth falls, wavelength shortens and height grows until depth-limited breaking dissipates energy.",
+     "labels": {
+      "x": "Distance offshore (m)",
+      "y": "Water depth (m) and wave height (m)",
+      "series": "Shoaling height growth and wavelength shortening to depth-limited breaking"
+     }
     }
    ],
    "code": {
@@ -5820,7 +5901,12 @@
      "kind": "plot",
      "spec": "Computed plot: x-axis time 0-15 days, y-axis height -2 to 2 m; series M2 amplitude 1.2 m period 12.42 h, S2 amplitude 0.4 m period 12.00 h, sum showing spring range 3.2 m near day 0 and neap range 1.6 m near day 7.4; annotate beat period 14.8 days. Linear axes.",
      "caption": "Two constituents beating together produce the spring-neap cycle in tidal range.",
-     "alt": "Schematic plot figure — Harmonic tide synthesis: Two constituents beating together produce the spring-neap cycle in tidal range."
+     "alt": "Schematic plot figure — Harmonic tide synthesis: Two constituents beating together produce the spring-neap cycle in tidal range.",
+     "labels": {
+      "x": "Time (days)",
+      "y": "Tide height (m)",
+      "series": "M2 and S2 constituents beating into spring and neap ranges"
+     }
     },
     {
      "id": "d2",
@@ -5828,7 +5914,15 @@
      "kind": "map",
      "spec": "Map schematic of rectangular basin 0-60E, 0-40N with scale bar and north arrow: amphidromic point at centre with range 0 m, cotidal lines radiating labelled high-water phase 0-11 h rotating anticlockwise (Northern Hemisphere), corange contours 0.2, 0.5, 1.0, 2.0 m increasing toward coasts; annotate resonance amplification at bay head.",
      "caption": "Schematic map: tidal waves rotate around amphidromic points; range grows toward coasts and resonant bays. Values are illustrative, not a measured dataset.",
-     "alt": "Schematic map figure — Amphidromic system schematic: Schematic map: tidal waves rotate around amphidromic points; range grows toward coasts and resonant bays."
+     "alt": "Schematic map figure — Amphidromic system schematic: Schematic map: tidal waves rotate around amphidromic points; range grows toward coasts and resonant bays.",
+     "labels": {
+      "parts": [
+       "Amphidromic point with zero range",
+       "Cotidal lines rotating anticlockwise",
+       "Corange contours growing toward coasts",
+       "Resonant bay head"
+      ]
+     }
     }
    ],
    "code": {
@@ -6605,7 +6699,12 @@
      "kind": "profile",
      "spec": "Computed profile: x-axis distance to shore 0-1000 km, depth h(x)=10+3990*(x/1000)^2 metres (10 m at shore, 4000 m offshore); speed curve sqrt(g h) in m/s from 198 offshore to 10 at shore, wavelength for 20-minute period from 238 km to 12 km, height amplification (4000/h)^0.25 normalised to 0.5 m deep-ocean height, capped annotation at shore. Twin axes labelled, linear distance.",
      "caption": "Tsunamis slow and compress as depth shoals, and height amplifies toward shore.",
-     "alt": "Schematic profile figure — Tsunami speed and shoaling: Tsunamis slow and compress as depth shoals, and height amplifies toward shore."
+     "alt": "Schematic profile figure — Tsunami speed and shoaling: Tsunamis slow and compress as depth shoals, and height amplifies toward shore.",
+     "labels": {
+      "x": "Distance to shore (km)",
+      "y": "Wave speed (m/s), wavelength and height",
+      "series": "Tsunami slowing, compressing and amplifying as depth shoals"
+     }
     },
     {
      "id": "d2",
@@ -6613,7 +6712,15 @@
      "kind": "cross-section",
      "spec": "Schematic coastal section: x-axis offshore distance 0-100 km, depth 50 m shelf to shoreline, illustrative sea-surface setup curve rising 0 m offshore to 4 m at coast (schematic values, not a named storm), wind arrows onshore, low-pressure centre marked, tide level dashed at 1 m, inundation extent over land elevation profile to 5 m; annotate inverted barometer contribution 0.5 m for 50 hPa deficit.",
      "caption": "Schematic section: wind stress over a shallow shelf piles water against the coast, adding to tide and pressure effects. Values are illustrative, not a measured dataset.",
-     "alt": "Schematic cross-section figure — Storm surge setup schematic: Schematic section: wind stress over a shallow shelf piles water against the coast, adding to tide and pressure effects."
+     "alt": "Schematic cross-section figure — Storm surge setup schematic: Schematic section: wind stress over a shallow shelf piles water against the coast, adding to tide and pressure effects.",
+     "labels": {
+      "parts": [
+       "Wind stress over shallow shelf",
+       "Sea-surface setup rising to the coast",
+       "Low-pressure centre",
+       "Tide level and inundation extent"
+      ]
+     }
     }
    ],
    "code": {
@@ -7400,7 +7507,12 @@
      "kind": "plot",
      "spec": "Computed plot: x-axis pH 7.4-8.6, y-axis fraction of DIC 0-1; curves for dissolved CO2, bicarbonate, carbonate from equilibrium constants pK1=5.85, pK2=8.92 at surface conditions; mark preindustrial pH 8.2 and current 8.1 vertical lines, annotate carbonate fraction falling. Linear axes.",
      "caption": "As pH falls, carbonate ion fraction declines while bicarbonate dominates dissolved inorganic carbon.",
-     "alt": "Schematic plot figure — Carbonate speciation versus pH: As pH falls, carbonate ion fraction declines while bicarbonate dominates dissolved inorganic carbon."
+     "alt": "Schematic plot figure — Carbonate speciation versus pH: As pH falls, carbonate ion fraction declines while bicarbonate dominates dissolved inorganic carbon.",
+     "labels": {
+      "x": "pH",
+      "y": "Fraction of dissolved inorganic carbon",
+      "series": "Dissolved CO₂, bicarbonate and carbonate; preindustrial and current pH marked"
+     }
     },
     {
      "id": "d2",
@@ -7408,7 +7520,15 @@
      "kind": "budget",
      "spec": "Budget diagram boxes with fluxes in petagrams carbon per year, circa recent decades: atmosphere to ocean uptake about 2.5 net, gross air-sea exchange about 80 each way, biological pump export 5-10, deep storage inventory labelled cumulative about 160 Pg C over 1850-2019, sediment burial about 0.2; arrow widths schematic, not to scale (gross fluxes would dwarf net uptake); values labelled, circa recent decades per IPCC AR6.",
      "caption": "Approximate budget, arrows not to scale: gross exchanges dwarf net uptake; the ocean stores a large cumulative share of human emissions. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic budget figure — Ocean carbon budget schematic: Approximate budget, arrows not to scale: gross exchanges dwarf net uptake; the ocean stores a large cumulative share of human emissions."
+     "alt": "Schematic budget figure — Ocean carbon budget schematic: Approximate budget, arrows not to scale: gross exchanges dwarf net uptake; the ocean stores a large cumulative share of human emissions.",
+     "labels": {
+      "parts": [
+       "Gross air–sea exchange about 80 Pg C/yr each way",
+       "Net ocean uptake about 2.5 Pg C/yr",
+       "Biological pump export",
+       "Deep storage and sediment burial"
+      ]
+     }
     }
    ],
    "code": {

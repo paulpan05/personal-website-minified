@@ -307,7 +307,12 @@
      "kind": "budget",
      "spec": "Grouped bars in millimetres per year for two pinned basins: humid P=1100, ET=650, Q=430, storage change=+20; arid P=280, ET=265, Q=10, storage change=+5. Error bars at 5, 10, 5 percent on P, ET, Q. Linear axis 0-1200 mm/yr.",
      "caption": "Humid basins split precipitation between air and stream; arid basins return nearly all of it to the air.",
-     "alt": "Schematic budget figure — Watershed budget bars: Humid basins split precipitation between air and stream; arid basins return nearly all of it to the air."
+     "alt": "Schematic budget figure — Watershed budget bars: Humid basins split precipitation between air and stream; arid basins return nearly all of it to the air.",
+     "labels": {
+      "x": "Precipitation, evapotranspiration, runoff, storage change",
+      "y": "Water flux (mm/yr)",
+      "series": "Humid basin beside arid basin"
+     }
     },
     {
      "id": "d2",
@@ -315,7 +320,12 @@
      "kind": "plot",
      "spec": "Log-scale horizontal bars, residence time in days: atmosphere 9, rivers 16, soil moisture 60, lakes 17 years, groundwater 300 years, ocean 3200 years, ice sheets 10000 years. Log axis declared, days from 1 to 10^7.",
      "caption": "Fast stores respond to weather; slow stores buffer drought and carry long memory.",
-     "alt": "Schematic plot figure — Residence-time ladder: Fast stores respond to weather; slow stores buffer drought and carry long memory."
+     "alt": "Schematic plot figure — Residence-time ladder: Fast stores respond to weather; slow stores buffer drought and carry long memory.",
+     "labels": {
+      "x": "Residence time (days, log scale)",
+      "y": "Water store",
+      "series": "Atmosphere, rivers, soil moisture, lakes, groundwater, ocean and ice sheets"
+     }
     }
    ],
    "code": {
@@ -1094,7 +1104,14 @@
      "kind": "cross-section",
      "spec": "Schematic hillslope cross-section, horizontal distance 0-200 m, soil depth 0-2 m with vertical exaggeration, labelled schematic: left panel rainfall intensity 40 mm/h over infiltration capacity 8 mm/h, so 32 mm/h becomes sheet flow; right panel rainfall 10 mm/h over a saturated wedge expanding from the channel at x=190 m upslope 60 m, where the full 10 mm/h becomes saturation-excess runoff. Arrows sized by these stated fluxes in mm/h; subsurface inflow arrow to the wedge labelled qualitative.",
      "caption": "Schematic: runoff starts either where rain outruns intake or where storage fills; location differs. Values are illustrative, not a measured dataset.",
-     "alt": "Schematic cross-section figure — Two runoff mechanisms: Schematic: runoff starts either where rain outruns intake or where storage fills; location differs."
+     "alt": "Schematic cross-section figure — Two runoff mechanisms: Schematic: runoff starts either where rain outruns intake or where storage fills; location differs.",
+     "labels": {
+      "parts": [
+       "Infiltration-excess runoff where rain outruns intake",
+       "Saturation-excess runoff from the saturated wedge",
+       "Subsurface inflow to the wedge"
+      ]
+     }
     },
     {
      "id": "d2",
@@ -1102,7 +1119,12 @@
      "kind": "plot",
      "spec": "Synthetic computed example: time 0-24 h x-axis, discharge m3/s y-axis; effective rainfall bars 10 mm at 0-2 h and 20 mm at 2-4 h (secondary axis mm); given unit hydrograph ordinates [0,2,5,8,6,4,2,1,0] m3/s per 10 mm in 2 h steps; two lagged scaled direct-runoff responses dashed; summed direct-runoff hydrograph solid, peaking at 22 m3/s at 8 h, matching the code example. The ordinates are a synthetic example.",
      "caption": "Superposing lagged responses builds a multi-pulse flood wave from one unit response. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic plot figure — Unit hydrograph convolution: Superposing lagged responses builds a multi-pulse flood wave from one unit response."
+     "alt": "Schematic plot figure — Unit hydrograph convolution: Superposing lagged responses builds a multi-pulse flood wave from one unit response.",
+     "labels": {
+      "x": "Time (hours)",
+      "y": "Discharge (m³/s) and effective rainfall (mm)",
+      "series": "Two lagged unit-hydrograph responses summing to the flood hydrograph"
+     }
     }
    ],
    "code": {
@@ -1870,7 +1892,12 @@
      "kind": "plot",
      "spec": "Schematic frequency curve, log return period x-axis 2-1000 years (log declared), discharge m3/s y-axis 0-2000: fitted curve Q = 800 + 640×log10(T/10) m3/s, giving about 800 at 10 years, 1440 at 100 years and 1890 at 500 years; illustrative ranked peaks plotted at Weibull positions T = 49/rank for a 48-year record scattered about the curve; shaded 90 percent interval widening beyond 50 years. Schematic values, not a named gauge record.",
      "caption": "Schematic: the curve is anchored by data at short return periods and extrapolated, with widening uncertainty, into the tail. Values are illustrative, not a measured dataset.",
-     "alt": "Schematic plot figure — Frequency curve with uncertainty: Schematic: the curve is anchored by data at short return periods and extrapolated, with widening uncertainty, into the tail."
+     "alt": "Schematic plot figure — Frequency curve with uncertainty: Schematic: the curve is anchored by data at short return periods and extrapolated, with widening uncertainty, into the tail.",
+     "labels": {
+      "x": "Return period (years, log scale)",
+      "y": "Discharge (m³/s)",
+      "series": "Fitted frequency curve, ranked peaks and widening confidence interval"
+     }
     },
     {
      "id": "d2",
@@ -1878,7 +1905,12 @@
      "kind": "plot",
      "spec": "Years of exposure 0-100 x-axis, probability of at least one exceedance percent y-axis: curves for annual probabilities 0.10, 0.02, 0.01, 0.002 computed as 1-(1-p)^n; mark 26 percent at 30 years for p=0.01.",
      "caption": "Even a 1 percent annual chance accumulates to about one in four over a mortgage.",
-     "alt": "Schematic plot figure — Lifetime exceedance risk: Even a 1 percent annual chance accumulates to about one in four over a mortgage."
+     "alt": "Schematic plot figure — Lifetime exceedance risk: Even a 1 percent annual chance accumulates to about one in four over a mortgage.",
+     "labels": {
+      "x": "Years of exposure",
+      "y": "Probability of at least one exceedance (%)",
+      "series": "Annual probabilities 10%, 2%, 1% and 0.2%"
+     }
     }
    ],
    "code": {
@@ -2644,7 +2676,15 @@
      "kind": "cross-section",
      "spec": "Cross-section 0-5000 m horizontal, 0-200 m depth: water table sloping from 180 m to 120 m elevation, confined sand aquifer between clay aquitards, potentiometric surface dashed, equipotential lines every 5 m head, flow lines with arrows, recharge and discharge zones labelled.",
      "caption": "Head contours, not topography alone, set flow direction from recharge to discharge.",
-     "alt": "Schematic cross-section figure — Aquifer cross-section and flow net: Head contours, not topography alone, set flow direction from recharge to discharge."
+     "alt": "Schematic cross-section figure — Aquifer cross-section and flow net: Head contours, not topography alone, set flow direction from recharge to discharge.",
+     "labels": {
+      "parts": [
+       "Water table sloping to discharge",
+       "Confined sand aquifer between clay aquitards",
+       "Equipotential lines and flow lines",
+       "Recharge and discharge zones"
+      ]
+     }
     },
     {
      "id": "d2",
@@ -2652,7 +2692,12 @@
      "kind": "plot",
      "spec": "Log-scale horizontal bars, hydraulic conductivity m/s from 1e-12 to 1e-1 (log declared): clay 1e-10, silt 1e-7, fine sand 1e-5, coarse sand 1e-4, gravel 1e-2, fractured rock range 1e-7 to 1e-4 shown as span bar.",
      "caption": "Conductivity spans many orders of magnitude; aquifers and aquitards differ by contrast.",
-     "alt": "Schematic plot figure — Conductivity by material: Conductivity spans many orders of magnitude; aquifers and aquitards differ by contrast."
+     "alt": "Schematic plot figure — Conductivity by material: Conductivity spans many orders of magnitude; aquifers and aquitards differ by contrast.",
+     "labels": {
+      "x": "Hydraulic conductivity (m/s, log scale)",
+      "y": "Material",
+      "series": "Clay, silt, fine sand, coarse sand, gravel and fractured rock"
+     }
     }
    ],
    "code": {
@@ -3411,7 +3456,15 @@
      "kind": "map",
      "spec": "Plan-view map, x -1000 to 1000 m, y -600 to 600 m, north arrow and scale bar: regional flow left to right, well at origin pumping 0.05 m3/s, capture-zone boundary widening upstream to 500 m total width, stagnation point 80 m downstream, head contours bending toward well.",
      "caption": "The capture zone is a swath upstream, not a circle; its width follows rate over regional flux.",
-     "alt": "Schematic map figure — Cone of depression and capture zone: The capture zone is a swath upstream, not a circle; its width follows rate over regional flux."
+     "alt": "Schematic map figure — Cone of depression and capture zone: The capture zone is a swath upstream, not a circle; its width follows rate over regional flux.",
+     "labels": {
+      "parts": [
+       "Regional flow left to right",
+       "Pumping well at origin",
+       "Capture zone widening upstream",
+       "Stagnation point downstream"
+      ]
+     }
     },
     {
      "id": "d2",
@@ -3419,7 +3472,12 @@
      "kind": "plot",
      "spec": "Semi-log plot, time 1 to 10000 minutes log x-axis declared, drawdown 0-6 m y-axis: Theis curve straightening to Cooper-Jacob line slope 1.2 m per log cycle, dashed variants steepening for no-flow boundary and flattening for recharge boundary after 1000 minutes.",
      "caption": "Slope per log cycle gives transmissivity; late bending diagnoses boundaries.",
-     "alt": "Schematic plot figure — Drawdown versus log time: Slope per log cycle gives transmissivity; late bending diagnoses boundaries."
+     "alt": "Schematic plot figure — Drawdown versus log time: Slope per log cycle gives transmissivity; late bending diagnoses boundaries.",
+     "labels": {
+      "x": "Time since pumping began (minutes, log scale)",
+      "y": "Drawdown (m)",
+      "series": "Theis curve straightening to Cooper–Jacob line; boundary effects bending late"
+     }
     }
    ],
    "code": {
@@ -4172,7 +4230,15 @@
      "kind": "cross-section",
      "spec": "Cross-section 0-600 m horizontal, 0-40 m depth, water table at 8 m: source at x=50 m, plume core elongating downgradient to 450 m with concentration contours 1000, 100, 10 micrograms per litre, clay lens at 20-28 m depth with diffusion halo, monitoring wells screened at two depths.",
      "caption": "Plumes are three-dimensional; screen depth decides whether a well sees contamination.",
-     "alt": "Schematic cross-section figure — Plume in cross-section: Plumes are three-dimensional; screen depth decides whether a well sees contamination."
+     "alt": "Schematic cross-section figure — Plume in cross-section: Plumes are three-dimensional; screen depth decides whether a well sees contamination.",
+     "labels": {
+      "parts": [
+       "Contaminant source",
+       "Plume core elongating downgradient",
+       "Clay lens with diffusion halo",
+       "Monitoring wells at two screen depths"
+      ]
+     }
     },
     {
      "id": "d2",
@@ -4180,7 +4246,12 @@
      "kind": "plot",
      "spec": "Time 0-60 years x-axis, relative concentration 0-1 y-axis: conservative tracer breakthrough peaking near year 10, retarded solute with retardation factor 4 peaking near year 40 (four times later) with lower broader peak, long tail from matrix diffusion dashed.",
      "caption": "Sorption delays and spreads arrival; back-diffusion stretches the tail.",
-     "alt": "Schematic plot figure — Breakthrough curves with retardation: Sorption delays and spreads arrival; back-diffusion stretches the tail."
+     "alt": "Schematic plot figure — Breakthrough curves with retardation: Sorption delays and spreads arrival; back-diffusion stretches the tail.",
+     "labels": {
+      "x": "Time (years)",
+      "y": "Relative concentration",
+      "series": "Conservative tracer against retarded solute with matrix-diffusion tail"
+     }
     }
    ],
    "code": {
@@ -4913,7 +4984,7 @@
        ]
       },
       {
-       "text": "Glacierized headwaters add ice melt after seasonal snow disappears, buffering late-summer flow in dry years; losing that buffer as glaciers shrink is the peak-water problem treated with ice sheets later. Snow and ice contributions must be separated by tracers or modelling before attributing runoff trends. In many basins the snow signal dominates volume while ice dominates late-season reliability.",
+       "text": "Glacierized headwaters add ice melt after seasonal snow disappears, buffering late-summer flow in dry years; as glaciers shrink, glacier-derived runoff first rises to a maximum — peak water — and then declines as the ice reservoir dwindles, losing that late-summer buffer; the peak-water trajectory is treated with ice sheets later. Snow and ice contributions must be separated by tracers or modelling before attributing runoff trends. In many basins the snow signal dominates volume while ice dominates late-season reliability.",
        "claimIds": [
         "C08"
        ],
@@ -4946,7 +5017,12 @@
      "kind": "profile",
      "spec": "Vertical profile, depth 0-2 m, temperature -6 to 0 C and density 100-500 kg/m3 dual axes: early winter cold low-density layers, spring isothermal 0 C ripe pack at 400 kg/m3, liquid water content shading; annotate cold content removal before drainage.",
      "caption": "Snowpack ripening: bulk warming toward an isothermal, water-holding pack precedes free meltwater drainage in the simple model, while preferential flow can route water through still-cold snow and percolating water may refreeze. Schematic profile with illustrative values.",
-     "alt": "Schematic profile figure — Snowpack ripening and melt: a cold layered pack warms toward an isothermal ripe pack before bulk drainage, with preferential flow as a bypass."
+     "alt": "Schematic profile figure — Snowpack ripening and melt: a cold layered pack warms toward an isothermal ripe pack before bulk drainage, with preferential flow as a bypass.",
+     "labels": {
+      "x": "Temperature (°C) and density (kg/m³)",
+      "y": "Snow depth (m, increasing downward)",
+      "series": "Early-winter cold pack against spring ripe isothermal pack"
+     }
     },
     {
      "id": "d2",
@@ -4954,7 +5030,12 @@
      "kind": "plot",
      "spec": "Day of year 60-220 x-axis, melt rate mm/day y-axis: schematic Gaussian melt curves for elevation bands 1500, 2000, 2500, 3000 m, melt = A×exp(−(day−peak)²/(2×25²)) with peaks at days 100, 127, 153, 180 and amplitudes 18, 16, 14, 12 mm/day; cumulative runoff curve (secondary axis, normalised) reaching half volume at centre timing. Schematic timing, not a named basin.",
      "caption": "Melt migrates upslope, stretching basin runoff over weeks. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic plot figure — Elevation-banded melt season: Melt migrates upslope, stretching basin runoff over weeks."
+     "alt": "Schematic plot figure — Elevation-banded melt season: Melt migrates upslope, stretching basin runoff over weeks.",
+     "labels": {
+      "x": "Day of year",
+      "y": "Melt rate (mm/day)",
+      "series": "Melt curves for elevation bands 1,500–3,000 m; cumulative runoff timing"
+     }
     }
    ],
    "code": {
@@ -5736,7 +5817,12 @@
      "kind": "profile",
      "spec": "Depth 0-200 m vertical axis, velocity 0-60 m/yr horizontal: deformation-only curve u(z) rising from 0 at bed to 40 m/yr at surface, steepest near bed (Glen exponent 3 profile), depth-average 32 m/yr marked; sliding case offset by 20 m/yr at bed reaching 60 at surface, depth-average 52 m/yr marked.",
      "caption": "Deformation shears most near the bed; sliding adds a uniform offset.",
-     "alt": "Schematic profile figure — Velocity profile through ice: Deformation shears most near the bed; sliding adds a uniform offset."
+     "alt": "Schematic profile figure — Velocity profile through ice: Deformation shears most near the bed; sliding adds a uniform offset.",
+     "labels": {
+      "x": "Ice velocity (m/yr)",
+      "y": "Depth in ice (m, increasing downward)",
+      "series": "Deformation-only profile against deformation plus basal sliding"
+     }
     },
     {
      "id": "d2",
@@ -5744,7 +5830,12 @@
      "kind": "plot",
      "spec": "Schematic seasonal cycle, month 1-12 x-axis, velocity m/day left axis 0-2 and melt input mm/day right axis: velocity baseline 0.5, spring speed-up peak 1.8 as melt reaches bed, late-summer decline to 0.7 as channels form, small rain-event spikes. Schematic magnitudes for a temperate valley glacier, not a named glacier.",
      "caption": "Schematic: basal water pressure, tracked by melt timing, modulates sliding seasonally. Values are illustrative, not a measured dataset.",
-     "alt": "Schematic plot figure — Seasonal velocity and melt input: Schematic: basal water pressure, tracked by melt timing, modulates sliding seasonally."
+     "alt": "Schematic plot figure — Seasonal velocity and melt input: Schematic: basal water pressure, tracked by melt timing, modulates sliding seasonally.",
+     "labels": {
+      "x": "Month",
+      "y": "Glacier velocity (m/day) and melt input (mm/day)",
+      "series": "Spring speed-up as melt reaches the bed, late-summer decline"
+     }
     }
    ],
    "code": {
@@ -6509,7 +6600,12 @@
      "kind": "budget",
      "spec": "Bar budget gigatonnes per year, Greenland 2010-2019 average consistent with the assessed net loss: accumulation +700, melt runoff -500, discharge -443, net -243 Gt/yr with uncertainty whiskers 40 Gt on each component term; annotate net equals about 0.67 mm/yr sea level. Component split is rounded and illustrative; the net is the AR6-assessed rate.",
      "caption": "Net loss is a small residual of large opposing fluxes. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic budget figure — Mass-balance components: Net loss is a small residual of large opposing fluxes."
+     "alt": "Schematic budget figure — Mass-balance components: Net loss is a small residual of large opposing fluxes.",
+     "labels": {
+      "x": "Accumulation, melt runoff, discharge, net balance",
+      "y": "Mass change (gigatonnes/yr)",
+      "series": "Greenland budget: net loss is a small residual of large fluxes"
+     }
     },
     {
      "id": "d2",
@@ -6517,7 +6613,15 @@
      "kind": "cross-section",
      "spec": "Cross-section 0-100 km inland, bed elevation -800 to 500 m, sea level datum: grounded ice thinning toward grounding line, floating shelf beyond, bed deepening inland, arrows showing retreat into thicker ice and increased discharge; stable case on seaward-deepening bed inset.",
      "caption": "Retreat into deeper, thicker ice can sustain itself; bed slope decides.",
-     "alt": "Schematic cross-section figure — Grounding-line retreat on reverse slope: Retreat into deeper, thicker ice can sustain itself; bed slope decides."
+     "alt": "Schematic cross-section figure — Grounding-line retreat on reverse slope: Retreat into deeper, thicker ice can sustain itself; bed slope decides.",
+     "labels": {
+      "parts": [
+       "Grounded ice thinning to the grounding line",
+       "Floating ice shelf",
+       "Bed deepening inland",
+       "Retreat into thicker ice raises discharge"
+      ]
+     }
     }
    ],
    "code": {
@@ -7282,7 +7386,12 @@
      "kind": "plot",
      "spec": "Month 1-12 x-axis, extent million km2 y-axis 0-20: schematic monthly climatology curves, Arctic maximum about 15 in March and minimum about 6.5 in September for 1981-2010, with September monthly means for 2015–2024, about 4.0–5.0 million km2, marked as a band; Antarctic opposite phase, maximum about 18 in September, minimum about 3 in February. Schematic seasonal shape from NSIDC records, not a single named year.",
      "caption": "The poles are out of phase and behaving differently; Arctic September decline is the clear signal. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic plot figure — Seasonal sea-ice extent, both poles: The poles are out of phase and behaving differently; Arctic September decline is the clear signal."
+     "alt": "Schematic plot figure — Seasonal sea-ice extent, both poles: The poles are out of phase and behaving differently; Arctic September decline is the clear signal.",
+     "labels": {
+      "x": "Month",
+      "y": "Sea-ice extent (million km²)",
+      "series": "Arctic and Antarctic seasonal cycles out of phase; recent Arctic September band"
+     }
     },
     {
      "id": "d2",
@@ -7290,7 +7399,12 @@
      "kind": "profile",
      "spec": "Illustrative profile for a hypothetical site (values chosen for illustration, not measurements from a named location). Depth 0-30 m vertical, temperature -8 to 4 C horizontal: summer profile crossing 0 C at 1.2 m active layer, winter profile, permafrost below with warming trend dashed, zero annual amplitude depth near 15 m; annotate that most permafrost carbon sits in the upper metres, with a deep tail in ice-rich deposits.",
      "caption": "Illustrative profile: seasonal thaw deepens into carbon-rich frozen ground as climate warms. Values are illustrative, not a measured dataset.",
-     "alt": "Schematic profile figure — Illustrative permafrost profile and active layer: Illustrative profile: seasonal thaw deepens into carbon-rich frozen ground as climate warms."
+     "alt": "Schematic profile figure — Illustrative permafrost profile and active layer: Illustrative profile: seasonal thaw deepens into carbon-rich frozen ground as climate warms.",
+     "labels": {
+      "x": "Ground temperature (°C)",
+      "y": "Depth (m, increasing downward)",
+      "series": "Summer and winter profiles, active layer, permafrost warming trend"
+     }
     }
    ],
    "code": {

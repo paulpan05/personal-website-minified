@@ -307,7 +307,12 @@
      "kind": "budget",
      "spec": "Horizontal bars on a declared log10 scale for water storage: atmosphere 1.3e4 km3, groundwater 2.3e7 km3, ice 2.9e7 km3, ocean 1.37e9 km3; arrows/annotation labelled with fluxes in km3/yr (evaporation ~5e5, river discharge ~3.7e4); axis labelled log10 km3 so bar lengths are not read as linear proportions.",
      "caption": "On a log scale the ocean still stores about 50 times the ice or groundwater and about 100,000 times atmospheric water, while the atmosphere exchanges fastest.",
-     "alt": "Schematic budget figure — Reservoir-flux budget: On a log scale the ocean still stores about 50 times the ice or groundwater and about 100,000 times atmospheric water, while the atmosphere exchanges fastest."
+     "alt": "Schematic budget figure — Reservoir-flux budget: On a log scale the ocean still stores about 50 times the ice or groundwater and about 100,000 times atmospheric water, while the atmosphere exchanges fastest.",
+     "labels": {
+      "x": "Water storage (km³, log₁₀ scale)",
+      "y": "Reservoir",
+      "series": "Atmosphere, groundwater, ice and ocean storage; evaporation and river fluxes annotated"
+     }
     },
     {
      "id": "d2",
@@ -315,7 +320,12 @@
      "kind": "timeline",
      "spec": "Horizontal log10 axis, residence time in years from 1e-2 to 1e9; points: water vapour 0.025 yr, river water 0.05 yr, soil carbon ~30 yr, deep-ocean ventilation ~1000 yr (labelled mixing time, not whole-ocean residence), whole ocean against river input ~3.7e4 yr, ice sheets ~10000 yr, rock carbon ~1e8 yr; each labelled with reservoir and flux used.",
      "caption": "Residence times span about 9.6 orders of magnitude, so response speed is reservoir-specific.",
-     "alt": "Schematic timeline figure — Residence-time ladder: Residence times span about 9.6 orders of magnitude, so response speed is reservoir-specific."
+     "alt": "Schematic timeline figure — Residence-time ladder: Residence times span about 9.6 orders of magnitude, so response speed is reservoir-specific.",
+     "labels": {
+      "x": "Residence time (years, log₁₀ scale)",
+      "y": "Reservoir",
+      "series": "Water vapour, rivers, soil carbon, deep ocean, ice sheets and rock carbon"
+     }
     }
    ],
    "code": {
@@ -1085,7 +1095,15 @@
      "kind": "map",
      "spec": "Three world outlines (Mercator, Mollweide equal-area, Robinson) at same width with Tissot ellipses every 30 degrees lat/lon; annotate Greenland vs Africa true area ratio 1:14 and Mercator area scale sec^2(lat) at 0, 60, 80 degrees = 1, 4, 33.",
      "caption": "Mercator preserves shape and inflates polar area; equal-area preserves size and distorts shape.",
-     "alt": "Schematic map figure — Projection distortion compared: Mercator preserves shape and inflates polar area; equal-area preserves size and distorts shape."
+     "alt": "Schematic map figure — Projection distortion compared: Mercator preserves shape and inflates polar area; equal-area preserves size and distorts shape.",
+     "labels": {
+      "parts": [
+       "Mercator: shape kept, polar area inflated",
+       "Mollweide: equal area, shape distorted",
+       "Robinson compromise",
+       "Tissot distortion ellipses"
+      ]
+     }
     },
     {
      "id": "d2",
@@ -1093,7 +1111,12 @@
      "kind": "plot",
      "spec": "Log-log scatter, x pixel size in metres (1 to 1000), y revisit interval in days (0.5 to 30); points MODIS 500 m/1 d, Sentinel-2 10 m/5 d, Landsat 30 m/8 d combined, commercial 0.5 m tasked; shade region inaccessible to single wide-swath sensor.",
      "caption": "Finer pixels generally mean narrower coverage or slower revisit.",
-     "alt": "Schematic plot figure — Sensor resolution and revisit: Finer pixels generally mean narrower coverage or slower revisit."
+     "alt": "Schematic plot figure — Sensor resolution and revisit: Finer pixels generally mean narrower coverage or slower revisit.",
+     "labels": {
+      "x": "Pixel size (metres, log scale)",
+      "y": "Revisit interval (days, log scale)",
+      "series": "MODIS, Sentinel-2, Landsat and tasked commercial imagery"
+     }
     }
    ],
    "code": {
@@ -1880,7 +1903,12 @@
      "kind": "plot",
      "spec": "Log scale of rates in m/yr from 1e-6 to 1e1; markers: erosion 1e-4, sea-level rise 3.5e-3, plate motion 5e-2, glacier flow 1e2 off-scale arrow, river incision 1e-3; twin axis km per million years computed as rate x 1e3.",
      "caption": "Centimetres per year become tens of kilometres per million years.",
-     "alt": "Schematic plot figure — Rate conversion ladder: Centimetres per year become tens of kilometres per million years."
+     "alt": "Schematic plot figure — Rate conversion ladder: Centimetres per year become tens of kilometres per million years.",
+     "labels": {
+      "x": "Rate (metres per year, log scale)",
+      "y": "Process",
+      "series": "Erosion, river incision, sea-level rise, plate motion and glacier flow"
+     }
     },
     {
      "id": "d2",
@@ -1888,7 +1916,12 @@
      "kind": "plot",
      "spec": "Forest plot of sea-level rise estimates in mm/yr with 95 percent intervals: tide gauges 3.2±0.4, altimetry 3.6±0.3, mass+expansion sum 3.4±0.5 (illustrative values labelled as such); vertical band showing overlap region.",
      "caption": "Independent methods agreeing within intervals is stronger evidence than one precise value; interval overlap alone is not a significance test. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic plot figure — Error bars and agreement: Independent methods agreeing within intervals is stronger evidence than one precise value; interval overlap alone is not a significance test."
+     "alt": "Schematic plot figure — Error bars and agreement: Independent methods agreeing within intervals is stronger evidence than one precise value; interval overlap alone is not a significance test.",
+     "labels": {
+      "x": "Sea-level rise estimate (mm/yr) with 95% intervals",
+      "y": "Method",
+      "series": "Tide gauges, satellite altimetry and mass-plus-expansion sum"
+     }
     }
    ],
    "code": {
@@ -2665,7 +2698,15 @@
      "kind": "cross-section",
      "spec": "Column 0-100 m: basement granite, angular unconformity at 30 m over tilted shale/sandstone (dip 60 deg), flat limestone 30-60 m, dike cutting basement to 45 m, fault offsetting limestone; labels for superposition, cross-cutting, inclusions; vertical scale bar, no horizontal exaggeration.",
      "caption": "Order events by superposition, cross-cutting, and the unconformity gap.",
-     "alt": "Schematic cross-section figure — Stratigraphic column with unconformity: Order events by superposition, cross-cutting, and the unconformity gap."
+     "alt": "Schematic cross-section figure — Stratigraphic column with unconformity: Order events by superposition, cross-cutting, and the unconformity gap.",
+     "labels": {
+      "parts": [
+       "Flat limestone",
+       "Angular unconformity",
+       "Tilted shale and sandstone",
+       "Basement granite cut by dike and fault"
+      ]
+     }
     },
     {
      "id": "d2",
@@ -2673,7 +2714,12 @@
      "kind": "profile",
      "spec": "Three measured sections 10 km apart, thickness in metres; sandstone tongue younging eastward, shale westward, fossil datums as horizontal time lines crossing lithologic boundaries; ash bed marker at same datum in all sections.",
      "caption": "Time lines cross rock-type boundaries as environments migrate.",
-     "alt": "Schematic profile figure — Correlation panel across facies: Time lines cross rock-type boundaries as environments migrate."
+     "alt": "Schematic profile figure — Correlation panel across facies: Time lines cross rock-type boundaries as environments migrate.",
+     "labels": {
+      "x": "Distance between sections (km)",
+      "y": "Thickness (metres)",
+      "series": "Sandstone and shale tongues crossing fossil time lines; ash-bed datum"
+     }
     }
    ],
    "code": null,
@@ -3429,7 +3475,12 @@
      "kind": "plot",
      "spec": "Semilog y parent fraction 1 to 0.001, x time scaled in half-lives 0-10; annotate carbon-14 half-life 5730 yr, potassium-40 1.25 Gyr, uranium-238 4.47 Gyr; shade measurable window 0.1-10 half-lives.",
      "caption": "Each system measures ages within about ten of its half-lives.",
-     "alt": "Schematic plot figure — Decay curves for three systems: Each system measures ages within about ten of its half-lives."
+     "alt": "Schematic plot figure — Decay curves for three systems: Each system measures ages within about ten of its half-lives.",
+     "labels": {
+      "x": "Time (half-lives)",
+      "y": "Parent fraction remaining (log scale)",
+      "series": "Carbon-14, potassium-40 and uranium-238 decay; measurable window shaded"
+     }
     },
     {
      "id": "d2",
@@ -3437,7 +3488,12 @@
      "kind": "plot",
      "spec": "Rubidium-strontium isochron: x 87Rb/86Sr ratio 0-10, y 87Sr/86Sr ratio 0.70-0.90; five mineral points on line of slope 0.014 (exp(lambda t)-1 for t=1.0 Gyr, lambda=1.42e-11/yr), intercept 0.70 initial ratio; two disturbed points off line flagged; error bars on points.",
      "caption": "Isochron slope gives age, intercept initial composition, scatter warns of disturbance.",
-     "alt": "Schematic plot figure — Isochron diagram: Isochron slope gives age, intercept initial composition, scatter warns of disturbance."
+     "alt": "Schematic plot figure — Isochron diagram: Isochron slope gives age, intercept initial composition, scatter warns of disturbance.",
+     "labels": {
+      "x": "⁸⁷Rb/⁸⁶Sr ratio",
+      "y": "⁸⁷Sr/⁸⁶Sr ratio",
+      "series": "Mineral points on the isochron; slope gives age, intercept initial ratio"
+     }
     }
    ],
    "code": {
@@ -4211,7 +4267,15 @@
      "kind": "profile",
      "spec": "Radial cross-section radius 0-6371 km: core 0-3480 km density ~11 g/cm3, mantle 3480-6340 km ~4.5, crust thin shell; arrows metal sinking, silicate rising; annotate siderophile vs lithophile partitioning.",
      "caption": "Density sorting in a magma ocean built core, mantle, and crust.",
-     "alt": "Schematic profile figure — Differentiation profile: Density sorting in a magma ocean built core, mantle, and crust."
+     "alt": "Schematic profile figure — Differentiation profile: Density sorting in a magma ocean built core, mantle, and crust.",
+     "labels": {
+      "parts": [
+       "Thin crust",
+       "Silicate mantle",
+       "Metal core",
+       "Siderophile elements sink, lithophile elements rise"
+      ]
+     }
     },
     {
      "id": "d2",
@@ -4219,7 +4283,12 @@
      "kind": "timeline",
      "spec": "Time axis 4.6 to 3.8 Ga reversed; markers: first solids 4.567 Ga, core formation 4.54-4.50 Ga band, Moon impact ~4.50 Ga with uncertainty bar, oldest zircons 4.40 Ga, oldest rocks ~4.0 Ga; band widths show uncertainty.",
      "caption": "Differentiation and oceans were established within the first few hundred million years.",
-     "alt": "Schematic timeline figure — Hadean timeline: Differentiation and oceans were established within the first few hundred million years."
+     "alt": "Schematic timeline figure — Hadean timeline: Differentiation and oceans were established within the first few hundred million years.",
+     "labels": {
+      "x": "Time (Ga before present, reversed)",
+      "y": "Hadean event",
+      "series": "First solids, core formation, Moon impact, oldest zircons and rocks"
+     }
     }
    ],
    "code": {
@@ -4988,7 +5057,12 @@
      "kind": "budget",
      "spec": "Bars in W/m2 log scale: incoming solar 340, reflected 100, absorbed 240, outgoing infrared 240, internal heat 0.09, tidal 0.007; annotate imbalance <1 W/m2; log axis declared.",
      "caption": "Sunlight throughput dwarfs internal heat flow at the surface.",
-     "alt": "Schematic budget figure — Planetary energy budget: Sunlight throughput dwarfs internal heat flow at the surface."
+     "alt": "Schematic budget figure — Planetary energy budget: Sunlight throughput dwarfs internal heat flow at the surface.",
+     "labels": {
+      "x": "Energy flux (W/m², log scale)",
+      "y": "Budget term",
+      "series": "Incoming solar, reflected, absorbed, outgoing infrared, internal and tidal heat"
+     }
     },
     {
      "id": "d2",
@@ -4996,7 +5070,15 @@
      "kind": "map",
      "spec": "World schematic with heat flow in mW/m2: ridges 100-300, arcs 80-150, shields 35-45, ocean basins 50-70; colour scale labelled, projection equal-area stated, north arrow and scale bar.",
      "caption": "Heat flow maps tectonic setting: high at ridges and arcs, low on shields. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic map figure — Heat-flow map pattern: Heat flow maps tectonic setting: high at ridges and arcs, low on shields."
+     "alt": "Schematic map figure — Heat-flow map pattern: Heat flow maps tectonic setting: high at ridges and arcs, low on shields.",
+     "labels": {
+      "parts": [
+       "Mid-ocean ridges: highest heat flow",
+       "Volcanic arcs",
+       "Ocean basins",
+       "Continental shields: lowest heat flow"
+      ]
+     }
     }
    ],
    "code": {
@@ -5772,7 +5854,12 @@
      "kind": "timeline",
      "spec": "Linear axis 4.54 Ga to present; segments Hadean 4.54-4.03, Archean 4.03-2.5, Proterozoic 2.5-0.539, Phanerozoic 0.539-0 Ga with widths to scale; markers oldest zircons ~4.4 Ga, GOE 2.4 Ga, Snowball episodes 0.72-0.635 Ga, Paleozoic land colonization within 0.539-0.252 Ga, K-Pg 0.066 Ga, humans final sliver enlarged inset.",
      "caption": "Precambrian dominates Earth history; familiar life is recent.",
-     "alt": "Schematic timeline figure — Eon timescale to scale: Precambrian dominates Earth history; familiar life is recent."
+     "alt": "Schematic timeline figure — Eon timescale to scale: Precambrian dominates Earth history; familiar life is recent.",
+     "labels": {
+      "x": "Time (Ga before present)",
+      "y": "Eon",
+      "series": "Hadean, Archean, Proterozoic and Phanerozoic to scale; key events marked"
+     }
     },
     {
      "id": "d2",
@@ -5780,7 +5867,12 @@
      "kind": "timeline",
      "spec": "Schematic rows for crust, atmosphere, life, climate against time 4.54-0 Ga, with approximate labelled ranges, not precise event dates: craton growth mainly 4.03-2.5 Ga (proxy: surviving cratons and isotope ages); oxygen rise steps from 2.4 Ga to near-modern by about 0.4 Ga (proxy: sulfur isotopes, red beds, paleosols); eukaryotes present by about 1.6 Ga onward (proxy: microfossils); land plants about 0.47 Ga onward (proxy: spores and plant fossils); present icehouse onset about 0.034 Ga onward (proxy: glacial deposits and ocean isotopes). Label all bar ends approximate.",
      "caption": "Each transition rests on distinct proxy evidence; some Precambrian boundaries are agreed numerical ages. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic timeline figure — Transition evidence map: Each transition rests on distinct proxy evidence; some Precambrian boundaries are agreed numerical ages."
+     "alt": "Schematic timeline figure — Transition evidence map: Each transition rests on distinct proxy evidence; some Precambrian boundaries are agreed numerical ages.",
+     "labels": {
+      "x": "Time (Ga before present)",
+      "y": "Transition: crust, atmosphere, life, climate",
+      "series": "Craton growth, oxygen rise, eukaryotes, land plants and icehouse onset"
+     }
     }
    ],
    "code": null,

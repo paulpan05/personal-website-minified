@@ -311,7 +311,12 @@
      "kind": "plot",
      "spec": "Axes: x time from mid-transit in hours, -6 to 6; y relative flux, parts per million offset. Computed curves for period 10 days, scaled semimajor axis a/R_star = 20, quadratic limb darkening u1 = 0.3, u2 = 0.2, radius ratios 0.0092 (Earth-Sun, 84 ppm), 0.04 (Neptune-like, 1600 ppm), 0.1 (Jupiter-like, 10000 ppm, separate broken axis declared), each at impact parameters 0 and 0.8. Duration from T = (P/pi) arcsin[(R_star/a) sqrt((1+k)^2 - b^2)] (about 3.9 hours central for the smallest case); depth from k^2 with limb-darkening weighting, so the b = 0.8 chord is shorter and slightly shallower, not yet grazing. Noise band ±30 ppm per 30-minute bin.",
      "caption": "Depth scales as radius ratio squared; higher impact parameter shortens the chord and, through limb darkening, slightly shallows the dip.",
-     "alt": "Schematic plot figure — Transit light curves by planet size and chord: Depth scales as radius ratio squared; higher impact parameter shortens the chord and, through limb darkening, slightly shallows the dip."
+     "alt": "Schematic plot figure — Transit light curves by planet size and chord: Depth scales as radius ratio squared; higher impact parameter shortens the chord and, through limb darkening, slightly shallows the dip.",
+     "labels": {
+      "x": "Time from mid-transit (hours)",
+      "y": "Relative flux (parts per million)",
+      "series": "Earth-, Neptune- and Jupiter-sized planets; central and off-centre chords"
+     }
     },
     {
      "id": "d2",
@@ -319,7 +324,12 @@
      "kind": "plot",
      "spec": "Axes: x semimajor axis 0.01 to 3 astronomical units, log scale; y transit probability percent, log scale. Computed line probability = R_star/a for Sun-like star, with band for stellar radius 0.5 to 1.5 solar radii. Mark 3-day, 100-day, and 1-year orbits.",
      "caption": "Close-in planets transit often; Earth analogues almost never align, driving survey design.",
-     "alt": "Schematic plot figure — Transit probability versus orbital distance: Close-in planets transit often; Earth analogues almost never align, driving survey design."
+     "alt": "Schematic plot figure — Transit probability versus orbital distance: Close-in planets transit often; Earth analogues almost never align, driving survey design.",
+     "labels": {
+      "x": "Semi-major axis (AU, log scale)",
+      "y": "Transit probability (%, log scale)",
+      "series": "Sun-like star; 3-day, 100-day and 1-year orbits marked"
+     }
     }
    ],
    "code": {
@@ -1098,7 +1108,12 @@
      "kind": "plot",
      "spec": "Axes: x semimajor axis 0.01 to 100 astronomical units, log scale; y planet mass 0.1 Earth to 10 Jupiter masses, log scale. Computed radial-velocity lines from K = 28.4 m/s (Mp sin i / Jupiter mass) (P/1 year)^(-1/3) (M_star/solar mass)^(-2/3) with P from Kepler's law P^2 = a^3 for a solar-mass host, drawn at K = 1 and 0.1 m/s; microlensing band 1-10 AU peaking at 2-5 AU for mass ratios above about 10^-5; imaging region above 5 AU and above about 1 Jupiter mass for young systems (contrast near 10^-6); astrometry line for 10 microarcsecond signature at 10 parsecs, alpha = (Mp/M_star)(a/d). Bands are schematic sensitivity boundaries, not survey completeness. Shade overlap regions.",
      "caption": "Methods tile different mass-separation regions; gaps are selection, not absence. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic plot figure — Method sensitivity in mass-separation space: Methods tile different mass-separation regions; gaps are selection, not absence."
+     "alt": "Schematic plot figure — Method sensitivity in mass-separation space: Methods tile different mass-separation regions; gaps are selection, not absence.",
+     "labels": {
+      "x": "Semi-major axis (AU, log scale)",
+      "y": "Planet mass (log scale)",
+      "series": "Radial velocity, microlensing, direct imaging and astrometry sensitivity"
+     }
     },
     {
      "id": "d2",
@@ -1106,7 +1121,12 @@
      "kind": "plot",
      "spec": "Axes: x time in days, -40 to 40; y magnification 1 to 10, log scale. Computed single-lens curve A=(u²+2)/(u sqrt(u²+4)) with u from impact parameter 0.3 and Einstein time 25 days, plus a schematic planet anomaly A_total = A [1 + 0.08 exp(-(t-2 days)^2/(2 (0.64 days)^2))], an 8 percent bump of 1.5-day full width at half maximum near peak; real anomalies are caustic-shaped, not Gaussian. Error bars 1 percent photometry.",
      "caption": "Schematic: a brief anomaly on a smooth achromatic event encodes mass ratio and projected separation. Values are illustrative, not a measured dataset.",
-     "alt": "Schematic plot figure — Microlensing light curve with planet anomaly: Schematic: a brief anomaly on a smooth achromatic event encodes mass ratio and projected separation."
+     "alt": "Schematic plot figure — Microlensing light curve with planet anomaly: Schematic: a brief anomaly on a smooth achromatic event encodes mass ratio and projected separation.",
+     "labels": {
+      "x": "Time (days)",
+      "y": "Magnification (log scale)",
+      "series": "Smooth single-lens event with a brief planetary anomaly near peak"
+     }
     }
    ],
    "code": {
@@ -1877,7 +1897,12 @@
      "kind": "plot",
      "spec": "Axes: x orbital period 1 to 1000 days, log scale; y planet radius 0.5 to 15 Earth radii, log scale. Computed total-completeness contours 0.001, 0.01, 0.1 (geometry alone caps completeness near 0.2 even at 1-day period) from geometric probability R_star/a, with a = (P/1 year)^(2/3) AU and R_star = 0.00465 AU, times pipeline efficiency 1/(1+exp(-(SNR-7.1))) where SNR = depth/100 ppm × sqrt(number of transits in a 4-year baseline) and depth = (Rp/109 Earth radii)^2 for a Sun-like star. Schematic noise model, not a named survey. Mark Earth analogue and hot Jupiter locations.",
      "caption": "Completeness collapses toward small radius and long period, where extrapolation begins. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic plot figure — Completeness versus period and radius: Completeness collapses toward small radius and long period, where extrapolation begins."
+     "alt": "Schematic plot figure — Completeness versus period and radius: Completeness collapses toward small radius and long period, where extrapolation begins.",
+     "labels": {
+      "x": "Orbital period (days, log scale)",
+      "y": "Planet radius (Earth radii, log scale)",
+      "series": "Detection completeness contours; Earth analogue and hot Jupiter marked"
+     }
     },
     {
      "id": "d2",
@@ -1885,7 +1910,15 @@
      "kind": "budget",
      "spec": "Step budget for a defined box, each step labelled with its value: 40 detected candidates; × reliability 0.9 gives 36 expected real detections; ÷ mean completeness 0.08 gives 450 inferred planets in the surveyed sample; ÷ 2000 surveyed stars gives occurrence 0.225 planets per star. Poisson whisker on the final bar from sqrt(40)/40, about 16 percent, before completeness systematics.",
      "caption": "Each correction multiplies the raw count; sparse detections dominate uncertainty.",
-     "alt": "Schematic budget figure — Occurrence weighting illustration: Each correction multiplies the raw count; sparse detections dominate uncertainty."
+     "alt": "Schematic budget figure — Occurrence weighting illustration: Each correction multiplies the raw count; sparse detections dominate uncertainty.",
+     "labels": {
+      "parts": [
+       "40 detected candidates",
+       "× reliability 0.9 → 36 real",
+       "÷ completeness 0.08 → 450 planets",
+       "÷ 2,000 stars → 0.225 per star"
+      ]
+     }
     }
    ],
    "code": {
@@ -2367,7 +2400,7 @@
    "accelerated": true,
    "hours": 3.0,
    "question": "What do mass and radius together reveal about interiors, and why is there a valley between rocky planets and sub-Neptunes?",
-   "summary": "Mass-radius relations separate rocky, water-rich, and gas-enveloped planets only probabilistically because interiors degenerate. The radius valley near 1.5-2 Earth radii is widely interpreted as a record of atmospheric loss sculpting small planets over billions of years — a leading explanation, with formation-based alternatives still in play.",
+   "summary": "Mass-radius relations separate rocky, water-rich, and gas-enveloped planets only probabilistically, because different interior compositions can produce the same measured mass and radius. The radius valley near 1.5-2 Earth radii is widely interpreted as a record of atmospheric loss sculpting small planets over billions of years — a leading explanation, with formation-based alternatives still in play.",
    "entry": {
     "invitation": "Weigh a planet and measure its size and you know its average density, but not uniquely what it is made of; the pattern across many planets tells the deeper story.",
     "whyItMatters": "Interior inference decides whether a world is rock, water, or gas, and the radius valley is population evidence consistent with atmospheric escape sculpting small planets, with formation-based explanations still under investigation. Both require honest degeneracy: density constrains families of compositions, and valley location tests loss mechanisms.",
@@ -2676,7 +2709,12 @@
      "kind": "plot",
      "spec": "Axes: x planet mass 0.3 to 30 Earth masses, log scale; y radius 0.7 to 6 Earth radii, log scale. Schematic curves (offsets illustrative, not equations of state): Earth-like rock R = M^0.27 Earth radii; water-rich R = 1.25 M^0.27; rocky core plus about 1 percent hydrogen-helium R = 1.4 M^0.27; plus about 5 percent R = 1.8 M^0.27, M in Earth masses. Illustrative points at (M,R) = (1,1), (5,1.55), (8,2.6), (6,3.2) with error bars 20 percent mass, 5 percent radius. No archive census implied.",
      "caption": "Same mass and radius can match water-rich or gas-enveloped interiors; density gives families. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic plot figure — Mass-radius diagram with composition curves: Same mass and radius can match water-rich or gas-enveloped interiors; density gives families."
+     "alt": "Schematic plot figure — Mass-radius diagram with composition curves: Same mass and radius can match water-rich or gas-enveloped interiors; density gives families.",
+     "labels": {
+      "x": "Planet mass (Earth masses, log scale)",
+      "y": "Planet radius (Earth radii, log scale)",
+      "series": "Earth-like rock, water-rich, and rocky cores with hydrogen/helium envelopes"
+     }
     },
     {
      "id": "d2",
@@ -2684,7 +2722,12 @@
      "kind": "plot",
      "spec": "Axes: x radius 0.8 to 4 Earth radii; y occurrence per star per log radius interval. Illustrative model curves, not raw counts: occurrence per log radius = A exp[-(log10(R/1.3))^2/(2×0.07^2)] + B exp[-(log10(R/2.4))^2/(2×0.10^2)] with A = 0.20, B = 0.25 for 10-day period (valley near 1.7 Earth radii), and peaks shifted to 1.25 and 2.2 with A = 0.16, B = 0.22 for 100-day period (valley near 1.6). No error bars, since normalisation is illustrative.",
      "caption": "Illustrative bimodal radii with a period-shifting valley, as envelope-loss models predict for small planets. Values are illustrative, not a measured dataset.",
-     "alt": "Schematic plot figure — Radius distribution and valley shift: Illustrative bimodal radii with a period-shifting valley, as envelope-loss models predict for small planets."
+     "alt": "Schematic plot figure — Radius distribution and valley shift: Illustrative bimodal radii with a period-shifting valley, as envelope-loss models predict for small planets.",
+     "labels": {
+      "x": "Planet radius (Earth radii)",
+      "y": "Occurrence per star per log radius",
+      "series": "Super-Earth and sub-Neptune peaks with the radius valley between, at 10- and 100-day periods"
+     }
     }
    ],
    "code": {
@@ -3479,7 +3522,12 @@
      "kind": "spectrum",
      "spec": "Axes: x wavelength 0.6 to 5 micrometres, log scale; y transit depth offset in parts per million relative to continuum. Schematic Gaussian bands in log wavelength, offset = sum over bands of A exp[-(ln(lambda/lambda0))^2/(2×0.08^2)] with lambda0 = 1.4, 1.9, 2.7 micrometres (water), A = 250 ppm clear and A = 60 ppm with a cloud deck at 1 millibar; flat line at 0 for high mean molecular weight. Error bars 30 ppm per bin. Band positions and amplitudes are schematic, not a retrieved spectrum.",
      "caption": "Clouds truncate molecular features; flat spectra remain ambiguous between clouds and compact air. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic spectrum figure — Transmission spectrum, clear versus cloudy: Clouds truncate molecular features; flat spectra remain ambiguous between clouds and compact air."
+     "alt": "Schematic spectrum figure — Transmission spectrum, clear versus cloudy: Clouds truncate molecular features; flat spectra remain ambiguous between clouds and compact air.",
+     "labels": {
+      "x": "Wavelength (micrometres, log scale)",
+      "y": "Transit-depth offset (parts per million)",
+      "series": "Clear atmosphere, cloudy atmosphere and compact high-mass air; water bands marked"
+     }
     },
     {
      "id": "d2",
@@ -3487,7 +3535,12 @@
      "kind": "plot",
      "spec": "Axes: x scale height 5 to 1000 kilometres, log scale; y transmission feature amplitude parts per million, log scale. Computed lines amplitude per scale height = 2 (H/R_p) (R_p/R_star)^2 in ppm: Earth-Sun (R_p = 6371 km, ratio 0.0092, slope 0.027 ppm per km of H), sub-Neptune around K dwarf (R_p = 16000 km, ratio 0.04, slope 0.20), hot Jupiter around Sun (R_p = 70000 km, ratio 0.1, slope 0.29). Mark systematics floors at 10 and 50 ppm.",
      "caption": "Puffy hydrogen atmospheres are loud; temperate rocky atmospheres whisper below systematics floors.",
-     "alt": "Schematic plot figure — Signal size versus scale height: Puffy hydrogen atmospheres are loud; temperate rocky atmospheres whisper below systematics floors."
+     "alt": "Schematic plot figure — Signal size versus scale height: Puffy hydrogen atmospheres are loud; temperate rocky atmospheres whisper below systematics floors.",
+     "labels": {
+      "x": "Atmospheric scale height (km, log scale)",
+      "y": "Transmission feature amplitude (parts per million, log scale)",
+      "series": "Earth–Sun, sub-Neptune at a K dwarf, hot Jupiter; systematics floors marked"
+     }
     }
    ],
    "code": {
@@ -4265,7 +4318,12 @@
      "kind": "plot",
      "spec": "Axes: x orbital phase 0 to 1 with secondary eclipse at 0.5; y planet-to-star flux parts per million. Computed curves F(phi) = F_min + A [1 + cos(2 pi (phi - phi_max))]/2, phi = 0 at transit and 0.5 at secondary eclipse: efficient redistribution F_min = 700 ppm, A = 200 ppm, phi_max = 0.50; jet-shifted F_min = 300 ppm, A = 600 ppm, phi_max = 0.42; poor redistribution F_min = 20 ppm, A = 1000 ppm, phi_max = 0.50. A is peak-to-trough amplitude. Error bars 40 ppm per phase bin.",
      "caption": "Amplitude measures day-night contrast; maximum before eclipse marks eastward hot-spot shift.",
-     "alt": "Schematic plot figure — Thermal phase curves by redistribution efficiency: Amplitude measures day-night contrast; maximum before eclipse marks eastward hot-spot shift."
+     "alt": "Schematic plot figure — Thermal phase curves by redistribution efficiency: Amplitude measures day-night contrast; maximum before eclipse marks eastward hot-spot shift.",
+     "labels": {
+      "x": "Orbital phase (secondary eclipse at 0.5)",
+      "y": "Planet-to-star flux (parts per million)",
+      "series": "Efficient redistribution, jet-shifted hot spot and poor redistribution"
+     }
     },
     {
      "id": "d2",
@@ -4273,7 +4331,12 @@
      "kind": "plot",
      "spec": "Axes: x pressure 1e-4 to 10 bar, log scale; y timescale hours, log scale. Computed radiative timescale tau_hours = P c_p/(g 4 sigma T^3)/3600 with c_p = 1.3×10^4 J/kg/K, g = 25 m/s², for T = 1500 K (about 19 hours at 1 bar) and 800 K (about 120 hours at 1 bar), tau proportional to pressure over T cubed. Horizontal dynamical-time band 10-50 hours (planet radius 70000 km divided by wind 0.4-2 km/s). Crossing points marked.",
      "caption": "Where radiative time is shorter than transport time, large day-night contrast survives.",
-     "alt": "Schematic plot figure — Timescale competition diagram: Where radiative time is shorter than transport time, large day-night contrast survives."
+     "alt": "Schematic plot figure — Timescale competition diagram: Where radiative time is shorter than transport time, large day-night contrast survives.",
+     "labels": {
+      "x": "Pressure (bar, log scale)",
+      "y": "Timescale (hours, log scale)",
+      "series": "Radiative timescale at 1,500 K and 800 K against the dynamical-time band"
+     }
     }
    ],
    "code": null,
@@ -5039,7 +5102,12 @@
      "kind": "plot",
      "spec": "Axes: x stellar effective temperature 3000 to 7000 kelvin; y insolation relative to Earth, log scale. Schematic curves through stated anchor points (stellar effective temperature, inner moist-greenhouse insolation, outer maximum-greenhouse insolation, relative to Earth): (3000 K, 0.95, 0.28), (4000 K, 1.00, 0.32), (5800 K, 1.02, 0.35), (7000 K, 1.05, 0.38), log-linear interpolation between anchors; illustrative model spread, not a named climate-model table. Equilibrium-temperature contours T_eq = 255 S^(1/4) kelvin for albedo 0.3 and 278 S^(1/4) for albedo 0. Shade zone band and mark Earth (S = 1), Venus (1.9), Mars (0.43) insolation.",
      "caption": "Zone is a model insolation band whose edges move with stellar spectrum and assumptions. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic plot figure — Habitable zone insolation limits by stellar type: Zone is a model insolation band whose edges move with stellar spectrum and assumptions."
+     "alt": "Schematic plot figure — Habitable zone insolation limits by stellar type: Zone is a model insolation band whose edges move with stellar spectrum and assumptions.",
+     "labels": {
+      "x": "Stellar effective temperature (K)",
+      "y": "Insolation relative to Earth (log scale)",
+      "series": "Moist-greenhouse inner edge and maximum-greenhouse outer edge; Venus, Earth, Mars"
+     }
     },
     {
      "id": "d2",
@@ -5047,7 +5115,19 @@
      "kind": "feedback",
      "spec": "Flow diagram boxes in order: insolation in zone, mass-radius composition constrained, atmosphere detected, water and climate context, candidate gas abundance, abiotic routes excluded, disequilibrium or pattern, independent confirmation. Annotate failure modes in order: airless or Venus-like despite insolation; mass-radius degeneracy unresolved, or a sub-Neptune envelope hides the surface; flat spectrum from clouds or no air; dry or carbon-monoxide-rich context favours abiotic oxygen; abundance posterior too wide to need replenishment flux; serpentinisation or photolysis supplies the gas; single gas without disequilibrium partner; systematics or stellar contamination not reproduced by a second instrument.",
      "caption": "Claim strength is capped by the weakest completed link in the evidence chain.",
-     "alt": "Schematic feedback figure — Biosignature evidence chain: Claim strength is capped by the weakest completed link in the evidence chain."
+     "alt": "Schematic feedback figure — Biosignature evidence chain: Claim strength is capped by the weakest completed link in the evidence chain.",
+     "labels": {
+      "parts": [
+       "Insolation in the habitable zone",
+       "Mass–radius composition constrained",
+       "Atmosphere detected",
+       "Water and climate context",
+       "Candidate gas abundance",
+       "Abiotic routes excluded",
+       "Disequilibrium pattern",
+       "Independent confirmation"
+      ]
+     }
     }
    ],
    "code": null,
@@ -5829,7 +5909,17 @@
      "kind": "feedback",
      "spec": "Flow boxes: disc priors, embryo growth, gas accretion, migration, post-disc dynamics and loss, synthetic population, survey selection, joint-distribution comparison, parameter inference loop back to priors. Annotate leading uncertainties: disc mass and lifetime scatter; pebble flux and planetesimal formation; critical core mass; Type I torque saturation; scattering strength; envelope-loss efficiency; survey completeness model; prior degeneracy.",
      "caption": "Comparison happens after selection; inference loops over priors, not single tuned runs. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic feedback figure — Synthesis pipeline and selection forward model: Comparison happens after selection; inference loops over priors, not single tuned runs."
+     "alt": "Schematic feedback figure — Synthesis pipeline and selection forward model: Comparison happens after selection; inference loops over priors, not single tuned runs.",
+     "labels": {
+      "parts": [
+       "Disc priors",
+       "Embryo growth and gas accretion",
+       "Migration, dynamics and loss",
+       "Synthetic population",
+       "Survey selection",
+       "Comparison and inference back to priors"
+      ]
+     }
     },
     {
      "id": "d2",
@@ -5837,7 +5927,12 @@
      "kind": "plot",
      "spec": "Axes: x period 1 to 1000 days log scale; y radius 0.8 to 20 Earth radii log scale. Illustrative synthetic density, not catalogue data: occurrence density per log period per log radius = 0.3 exp[-(log10(R/1.3))^2/(2×0.08^2)] + 0.4 exp[-(log10(R/2.4))^2/(2×0.12^2)] + 0.05 exp[-(log10(R/11))^2/(2×0.15^2)] for periods 1-1000 days, leaving a valley near 1.8 Earth radii. Overlaid total-completeness contours 0.01 and 0.1 from geometric probability 0.00465/a with a = (P/1 year)^(2/3) AU times a pipeline efficiency rising with radius; geometry caps completeness below about 0.2 at all periods shown.",
      "caption": "Illustrative intrinsic population and detected subset differ most at small radius and long period. Values are illustrative, not a measured dataset.",
-     "alt": "Schematic plot figure — Period-radius population, model versus selection: Illustrative intrinsic population and detected subset differ most at small radius and long period."
+     "alt": "Schematic plot figure — Period-radius population, model versus selection: Illustrative intrinsic population and detected subset differ most at small radius and long period.",
+     "labels": {
+      "x": "Orbital period (days, log scale)",
+      "y": "Planet radius (Earth radii, log scale)",
+      "series": "Intrinsic population density with detection-completeness contours overlaid"
+     }
     }
    ],
    "code": {

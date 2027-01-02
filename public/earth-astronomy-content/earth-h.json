@@ -311,7 +311,12 @@
      "kind": "profile",
      "spec": "Computed standard-atmosphere-style profiles: y-axis altitude 0-60 km; x-axes temperature -90 to 30 C and pressure log scale 1000 to 0.1 hPa declared logarithmic; temperature piecewise: 15 C at surface, -6.5 K/km to 11 km, isothermal -56.5 C to 20 km, +1 K/km to 32 km, +2.8 K/km to 47 km, isothermal to 51 km, -2.8 K/km above; pressure by integrating hydrostatic balance dp/dz=-p g/(R T(z)) from 1013 hPa with that temperature profile. Annotate troposphere, tropopause, stratosphere, ozone layer.",
      "caption": "Standard-atmosphere profile: temperature falls through the troposphere then rises in the ozone-heated stratosphere, while pressure falls exponentially.",
-     "alt": "Schematic profile figure — Temperature and pressure profiles: Standard-atmosphere profile: temperature falls through the troposphere then rises in the ozone-heated stratosphere, while pressure falls exponentially."
+     "alt": "Schematic profile figure — Temperature and pressure profiles: Standard-atmosphere profile: temperature falls through the troposphere then rises in the ozone-heated stratosphere, while pressure falls exponentially.",
+     "labels": {
+      "x": "Temperature (°C) and pressure (hPa, log scale)",
+      "y": "Altitude (km)",
+      "series": "Troposphere, tropopause, ozone-heated stratosphere; pressure falling exponentially"
+     }
     },
     {
      "id": "d2",
@@ -319,7 +324,12 @@
      "kind": "plot",
      "spec": "Bar/line combination: dry-air composition percent by volume nitrogen 78.08, oxygen 20.95, argon 0.93, carbon dioxide 0.042 on log-scale bar axis declared; second panel water vapour mixing ratio profile q(z)=15*exp(-z/2) g/kg for z 0-10 km; annotate trace gases with large radiative effect.",
      "caption": "Major gases dominate volume, water vapour hugs the surface, and trace gases still control radiation.",
-     "alt": "Schematic plot figure — Composition and water vapour: Major gases dominate volume, water vapour hugs the surface, and trace gases still control radiation."
+     "alt": "Schematic plot figure — Composition and water vapour: Major gases dominate volume, water vapour hugs the surface, and trace gases still control radiation.",
+     "labels": {
+      "x": "Dry-air composition (% by volume, log scale) and water vapour (g/kg)",
+      "y": "Gas and altitude (km)",
+      "series": "Nitrogen, oxygen, argon, carbon dioxide; water vapour hugging the surface"
+     }
     }
    ],
    "code": {
@@ -1098,7 +1108,15 @@
      "kind": "budget",
      "spec": "Budget diagram, rounded fluxes in W/m2 after IPCC AR6/Trenberth-style budgets (approximate, residual is the small imbalance): incoming solar 340 top of atmosphere, reflected 100 (albedo 0.30), absorbed 240; surface solar absorbed about 160, downwelling longwave about 340, surface emission about 395, latent heat about 85 and sensible heat about 20 upward, outgoing longwave to space about 240 with atmospheric-window contribution labelled; arrows roughly proportional to flux, imbalance 0.5-1 annotated as small residual.",
      "caption": "Approximate budget: Earth absorbs about 240 W/m2 solar and emits the same infrared to space, while surface fluxes are much larger.",
-     "alt": "Schematic budget figure — Planetary energy budget: Approximate budget: Earth absorbs about 240 W/m2 solar and emits the same infrared to space, while surface fluxes are much larger."
+     "alt": "Schematic budget figure — Planetary energy budget: Approximate budget: Earth absorbs about 240 W/m2 solar and emits the same infrared to space, while surface fluxes are much larger.",
+     "labels": {
+      "parts": [
+       "Incoming solar 340 W/m², reflected 100",
+       "Absorbed solar 240 W/m²",
+       "Surface emission, latent and sensible heat",
+       "Outgoing longwave to space 240 W/m²"
+      ]
+     }
     },
     {
      "id": "d2",
@@ -1106,7 +1124,12 @@
      "kind": "spectrum",
      "spec": "Computed schematic spectrum: x-axis wavenumber 200-1600 per cm, y-axis brightness temperature 200-300 K; continuum near 288 K in 800-1200 window, deep trough to 215 K at CO2 667 per cm band, ozone dip 1040 per cm, water vapour absorption below 600 and above 1300; annotate emission level colder in absorption bands. Label schematic after satellite interferometer spectra.",
      "caption": "Schematic spectrum: absorption bands carve troughs in outgoing spectrum where emission comes from cold air aloft. Values are illustrative, not a measured dataset.",
-     "alt": "Schematic spectrum figure — Outgoing infrared spectrum: Schematic spectrum: absorption bands carve troughs in outgoing spectrum where emission comes from cold air aloft."
+     "alt": "Schematic spectrum figure — Outgoing infrared spectrum: Schematic spectrum: absorption bands carve troughs in outgoing spectrum where emission comes from cold air aloft.",
+     "labels": {
+      "x": "Wavenumber (per cm)",
+      "y": "Brightness temperature (K)",
+      "series": "Atmospheric window, CO₂ trough, ozone dip and water-vapour absorption"
+     }
     }
    ],
    "code": {
@@ -1896,7 +1919,12 @@
      "kind": "profile",
      "spec": "Computed profile for a stated illustrative sounding: x-axis temperature -60 to 35 C, y-axis height 0-12 km; environment 30 C at the surface lapsing at 7.0 K/km throughout; parcel starting at 33 C with dewpoint 24 C, dry-adiabatic at 9.8 K/km to the LCL near 1.1 km, then moist-adiabatic at 5.5 K/km to 5 km, 7.0 K/km from 5 to 8 km, and 9.0 K/km above 8 km as little vapour remains to condense. The parcel is slightly colder than the environment just above the LCL, crosses it at the level of free convection near 1.2 km, stays warmer through the middle troposphere, and crosses back at the equilibrium level near 10.8 km. Shade the positive-buoyancy area between the curves from the level of free convection to the equilibrium level and label it CAPE (about 1,350 J/kg for this illustrative sounding); a second dashed scenario adds an inversion warming of 2 K between 2 and 2.5 km. Linear axes.",
      "caption": "Illustrative computed profile: above the lifting condensation level the parcel cools more slowly than the environment through the middle troposphere, then faster above about 8 km, so the curves cross at the level of free convection near 1.2 km and again at the equilibrium level near 10.8 km; the enclosed positive-buoyancy area is the CAPE. Values are illustrative, not a measured dataset.",
-     "alt": "Schematic profile figure — Parcel versus environment lapse rates: Illustrative computed profile: above the lifting condensation level the parcel cools more slowly than the environment through the middle troposphere, then faster above about 8 km, so the curves cross at the level of free convection near 1.2 km and again at the equilibrium level near 10.8 km; the enclosed positive-buoyancy area is the CAPE."
+     "alt": "Schematic profile figure — Parcel versus environment lapse rates: Illustrative computed profile: above the lifting condensation level the parcel cools more slowly than the environment through the middle troposphere, then faster above about 8 km, so the curves cross at the level of free convection near 1.2 km and again at the equilibrium level near 10.8 km; the enclosed positive-buoyancy area is the CAPE.",
+     "labels": {
+      "x": "Temperature (°C)",
+      "y": "Height (km)",
+      "series": "Environment and parcel lapse rates; lifting condensation, free convection and equilibrium levels; CAPE shaded"
+     }
     },
     {
      "id": "d2",
@@ -1904,7 +1932,12 @@
      "kind": "plot",
      "spec": "Schematic skew-T: x-axis temperature skewed, y-axis pressure log scale 1000-200 hPa declared logarithmic; sounding temperature and dewpoint curves, dry adiabats and moist adiabats faint, parcel path highlighted, markers for LCL near 850 hPa, LFC 800 hPa, equilibrium level 250 hPa, cap inversion shaded. Label schematic, not operational chart.",
      "caption": "Schematic sounding diagram: cloud base, cap, and buoyant layer for parcel ascent. Values are illustrative, not a measured dataset.",
-     "alt": "Schematic plot figure — Skew-T style sounding schematic: Schematic sounding diagram: cloud base, cap, and buoyant layer for parcel ascent."
+     "alt": "Schematic plot figure — Skew-T style sounding schematic: Schematic sounding diagram: cloud base, cap, and buoyant layer for parcel ascent.",
+     "labels": {
+      "x": "Temperature (skewed axis)",
+      "y": "Pressure (hPa, log scale)",
+      "series": "Sounding temperature and dewpoint, parcel path, cap inversion"
+     }
     }
    ],
    "code": {
@@ -2681,7 +2714,12 @@
      "kind": "plot",
      "spec": "Computed plot: x-axis temperature -30 to 40 C, y-axis saturation vapour pressure 0-75 hPa from Magnus formula es=6.112*exp(17.67T/(T+243.5)) hPa, second curve over ice below 0 C from Magnus-over-ice es=6.112*exp(22.46T/(T+272.62)) hPa, lower than over water, annotate 23.4 hPa at 20 C, 6.1 at 0 C, Bergeron gap near -15 C shaded. Linear axes.",
      "caption": "Saturation vapour pressure rises steeply with temperature and is lower over ice than supercooled water.",
-     "alt": "Schematic plot figure — Saturation vapour pressure curve: Saturation vapour pressure rises steeply with temperature and is lower over ice than supercooled water."
+     "alt": "Schematic plot figure — Saturation vapour pressure curve: Saturation vapour pressure rises steeply with temperature and is lower over ice than supercooled water.",
+     "labels": {
+      "x": "Temperature (°C)",
+      "y": "Saturation vapour pressure (hPa)",
+      "series": "Over water and over ice; Bergeron gap shaded"
+     }
     },
     {
      "id": "d2",
@@ -2689,7 +2727,12 @@
      "kind": "plot",
      "spec": "Schematic log-log plot, logarithmic both axes declared: x-axis particle radius 1 micrometre to 3 mm; fall-speed curve through stated approximate points (radius, speed): (10 um, 0.01 m/s), (100 um, 0.7 m/s), (1 mm, 6.5 m/s), (2.5 mm, 9 m/s cap); mass relative to a 10 um-radius droplet = (r/10 um)^3 on second axis; mark cloud droplet 10 um radius, drizzle 100 um, raindrop 1 mm radius, growth regimes condensation, coalescence, Bergeron/aggregation shaded; annotate millionfold mass increase from 10 um to 1 mm radius.",
      "caption": "Schematic: precipitation requires growth across orders of magnitude in size and fall speed, by coalescence or ice processes. Values are illustrative, not a measured dataset.",
-     "alt": "Schematic plot figure — Droplet to raindrop growth: Schematic: precipitation requires growth across orders of magnitude in size and fall speed, by coalescence or ice processes."
+     "alt": "Schematic plot figure — Droplet to raindrop growth: Schematic: precipitation requires growth across orders of magnitude in size and fall speed, by coalescence or ice processes.",
+     "labels": {
+      "x": "Particle radius (log scale)",
+      "y": "Fall speed (m/s, log scale)",
+      "series": "Cloud droplet, drizzle and raindrop; condensation, coalescence and ice growth"
+     }
     }
    ],
    "code": {
@@ -3172,7 +3215,7 @@
    "entry": {
     "invitation": "Stand outside at midday and at dawn: the air touching your skin is being mixed, heated, cooled, and moistened by the ground or water beneath it.",
     "whyItMatters": "Almost all weather people feel, crops experience, and pollutants disperse through happens in this layer. Its fluxes also feed back on climate, because wet soil, dry soil, forest, and ocean return the same sunlight to the air in very different forms.",
-    "shortAnswer": "The boundary layer is the part of the atmosphere stirred directly by friction and heating at the surface, usually reaching from about 100 metres on a calm clear night to 1–2 kilometres on a sunny afternoon. Sunlight absorbed at the surface is partitioned into heating the air directly, evaporating water, warming the soil or ocean, and emitting infrared radiation. Turbulent eddies carry these fluxes upward, so potential temperature (temperature adjusted to a standard pressure) and water-vapour mixing ratio become nearly uniform through a daytime mixed layer — actual temperature still falls with height, near the dry-adiabatic rate of about 9.8 K per kilometre — while at night cooling near the ground creates a shallow stable layer with sharp gradients. Over the ocean, evaporation and sensible heat transfer follow bulk formulas using wind speed and air–sea differences in humidity and temperature. Over land, soil moisture and vegetation strongly control the split between heating and evaporation, measured by the Bowen ratio. These fluxes set fog, low cloud, heat extremes, and the supply of moisture to storms, which is why forecast and climate models parameterise them carefully rather than resolving every eddy.",
+    "shortAnswer": "The boundary layer is the part of the atmosphere stirred directly by friction and heating at the surface, usually reaching from about 100 metres on a calm clear night to 1–2 kilometres on a sunny afternoon. Sunlight absorbed at the surface is partitioned into heating the air directly, evaporating water, warming the soil or ocean, and emitting infrared radiation. Turbulent eddies carry the sensible-heat and water-vapour fluxes upward, while infrared radiation and subsurface heat storage follow separate, non-turbulent pathways, so potential temperature (temperature adjusted to a standard pressure) and water-vapour mixing ratio become nearly uniform through a daytime mixed layer — actual temperature still falls with height, near the dry-adiabatic rate of about 9.8 K per kilometre — while at night cooling near the ground creates a shallow stable layer with sharp gradients. Over the ocean, evaporation and sensible heat transfer follow bulk formulas using wind speed and air–sea differences in humidity and temperature. Over land, soil moisture and vegetation strongly control the split between heating and evaporation, measured by the Bowen ratio. These fluxes set fog, low cloud, heat extremes, and the supply of moisture to storms, which is why forecast and climate models parameterise them carefully rather than resolving every eddy.",
     "canSay": [
      "Daytime boundary layers are typically 1–2 km deep and well mixed; stable night layers can be under 200 m.",
      "Surface net radiation is partitioned among sensible heat, latent heat, and ground or ocean heat storage.",
@@ -3492,7 +3535,12 @@
      "kind": "profile",
      "spec": "Idealised profiles (values chosen for illustration, not observations from a named day). Two panels sharing height axis 0-2.5 km. Potential temperature (K) and mixing ratio (g/kg) profiles: night stable layer (potential temperature surface 285 K rising to 292 K at 0.2 km, then 3 K/km; mixing ratio 6 g/kg at surface falling to 4 g/kg at 0.2 km), midday mixed layer (constant 300 K and 10 g/kg to 1.5 km, jump +4 K and -4 g/kg at cap). Mark layer depths.",
      "caption": "Idealised profiles: daytime mixing makes potential temperature and mixing ratio nearly uniform to about 1.5 km (actual temperature still decreases with height), while night cooling traps a shallow stable layer near the ground. Values are illustrative, not observations from a named day.",
-     "alt": "Schematic profile figure — Idealised diurnal boundary-layer profiles: daytime mixing makes potential temperature and mixing ratio nearly uniform to about 1.5 km while actual temperature falls with height; night cooling traps a shallow stable layer near the ground."
+     "alt": "Schematic profile figure — Idealised diurnal boundary-layer profiles: daytime mixing makes potential temperature and mixing ratio nearly uniform to about 1.5 km while actual temperature falls with height; night cooling traps a shallow stable layer near the ground.",
+     "labels": {
+      "x": "Potential temperature (K) and mixing ratio (g/kg)",
+      "y": "Height (km)",
+      "series": "Night stable layer against midday mixed layer capped near 1.5 km"
+     }
     },
     {
      "id": "d2",
@@ -3500,7 +3548,12 @@
      "kind": "budget",
      "spec": "Illustrative stacked bars of midday net radiation normalised to 500 W/m2 for ocean, wet forest, dry soil: sensible/latent/storage splits (10/120/370), (150/300/50), (350/50/100) W/m2; annotate Bowen ratios 0.08, 0.5, 7. Note that over ocean most midday net radiation is stored in the upper water column and released later, while evaporation continues through the day. Linear axes.",
      "caption": "Illustrative partitioning: at midday the ocean stores most net radiation in the water column, wet land spends it mainly on evaporation, and dry land on direct heating, with much higher Bowen ratios. Values are illustrative, not a measured dataset.",
-     "alt": "Schematic budget figure — Illustrative surface energy partitioning by surface type: Illustrative partitioning: at midday the ocean stores most net radiation in the water column, wet land spends it mainly on evaporation, and dry land on direct heating, with much higher Bowen ratios."
+     "alt": "Schematic budget figure — Illustrative surface energy partitioning by surface type: Illustrative partitioning: at midday the ocean stores most net radiation in the water column, wet land spends it mainly on evaporation, and dry land on direct heating, with much higher Bowen ratios.",
+     "labels": {
+      "x": "Ocean, wet forest and dry soil",
+      "y": "Midday net radiation split (W/m², stacked to 500)",
+      "series": "Sensible heat, latent heat and storage; Bowen ratios annotated"
+     }
     }
    ],
    "code": {
@@ -3717,12 +3770,12 @@
     },
     {
      "id": "q3",
-     "question": "A Bowen ratio of 4 indicates a surface that is:",
+     "question": "A Bowen ratio of 4 means that, of the two turbulent fluxes, the surface is:",
      "options": [
       "mostly evaporating water into the air",
       "storing all energy in deep ocean water",
       "reflecting most incoming solar radiation",
-      "mostly heating air directly, likely dry"
+      "sending four times as much energy into sensible heat as into latent heat (the storage term is not specified by the ratio)"
      ],
      "answerIndex": 3,
      "explanation": "Sensible flux is four times latent flux, characteristic of dry surfaces.",
@@ -4279,7 +4332,12 @@
      "kind": "cross-section",
      "spec": "Latitude-height section, x latitude -60 to 60 deg, y pressure 1000 to 100 hPa (log). Streamfunction-style arrows: Hadley cells rising at equator sinking at +/-30 deg; weaker Ferrel residuals 30-60 deg. Jet cores marked at (30 deg,200 hPa,40 m/s) and (50 deg,300 hPa,30 m/s); ITCZ rain band at equator.",
      "caption": "Hadley cells and subtropical jets sit near 30 degrees, while eddy-driven jets and storm tracks occupy midlatitudes.",
-     "alt": "Schematic cross-section figure — Meridional circulation and jets: Hadley cells and subtropical jets sit near 30 degrees, while eddy-driven jets and storm tracks occupy midlatitudes."
+     "alt": "Schematic cross-section figure — Meridional circulation and jets: Hadley cells and subtropical jets sit near 30 degrees, while eddy-driven jets and storm tracks occupy midlatitudes.",
+     "labels": {
+      "x": "Latitude (degrees)",
+      "y": "Pressure (hPa, log scale)",
+      "series": "Hadley cells, Ferrel residuals, subtropical and eddy-driven jet cores"
+     }
     },
     {
      "id": "d2",
@@ -4287,7 +4345,12 @@
      "kind": "plot",
      "spec": "Line plot x latitude -70 to 70 deg, y transport PW, total transport peaking +5.5 PW at 35N and -5 PW at 35S, atmosphere about 4 PW and ocean about 1.5 PW components; zero at equator and poles. Formula: integral of net top-of-atmosphere radiation poleward of latitude.",
      "caption": "Total poleward energy transport peaks at several petawatts in midlatitudes, mostly carried by the atmosphere.",
-     "alt": "Schematic plot figure — Poleward energy transport: Total poleward energy transport peaks at several petawatts in midlatitudes, mostly carried by the atmosphere."
+     "alt": "Schematic plot figure — Poleward energy transport: Total poleward energy transport peaks at several petawatts in midlatitudes, mostly carried by the atmosphere.",
+     "labels": {
+      "x": "Latitude (degrees)",
+      "y": "Poleward energy transport (petawatts)",
+      "series": "Total, atmosphere and ocean transport peaking in midlatitudes"
+     }
     }
    ],
    "code": {
@@ -5057,7 +5120,15 @@
      "kind": "map",
      "spec": "Plan map 3000x2000 km, north arrow, scale bar. Surface low 980 hPa centre, isobars every 4 hPa, warm front east, cold front southwest, occluded/bent-back front north; 500 hPa trough dashed west of low, jet axis 40 m/s; precipitation shield shaded ahead of warm front, narrow band on cold front.",
      "caption": "A growing cyclone couples a surface low and fronts to an upper trough displaced westward, organising broad and narrow precipitation zones.",
-     "alt": "Schematic map figure — Cyclone surface and upper-air map: A growing cyclone couples a surface low and fronts to an upper trough displaced westward, organising broad and narrow precipitation zones."
+     "alt": "Schematic map figure — Cyclone surface and upper-air map: A growing cyclone couples a surface low and fronts to an upper trough displaced westward, organising broad and narrow precipitation zones.",
+     "labels": {
+      "parts": [
+       "Surface low with isobars",
+       "Warm front east, cold front southwest",
+       "500 hPa trough west of the low",
+       "Precipitation shield and cold-front band"
+      ]
+     }
     },
     {
      "id": "d2",
@@ -5065,7 +5136,14 @@
      "kind": "cross-section",
      "spec": "Two vertical sections height 0-8 km, distance -500 to 500 km across front: warm front slope 1:100 with stratiform cloud above cold wedge; cold front slope 1:50 with convective towers at leading edge. Temperature contours every 4 K, arrows for relative airflow.",
      "caption": "Warm fronts slope gently with broad layered cloud; cold fronts are steeper with narrow, stronger lift.",
-     "alt": "Schematic cross-section figure — Frontal cross-sections: Warm fronts slope gently with broad layered cloud; cold fronts are steeper with narrow, stronger lift."
+     "alt": "Schematic cross-section figure — Frontal cross-sections: Warm fronts slope gently with broad layered cloud; cold fronts are steeper with narrow, stronger lift.",
+     "labels": {
+      "parts": [
+       "Warm front: gentle slope, stratiform cloud",
+       "Cold front: steep slope, convective towers",
+       "Temperature contours and relative airflow"
+      ]
+     }
     }
    ],
    "code": {
@@ -5830,7 +5908,16 @@
      "kind": "cross-section",
      "spec": "Vertical section x -20 to 20 km, z 0-14 km: rotating updraft tilted with shear, mesocyclone marked 5 km wide, anvil spreading downwind, hail core in updraft, rain shaft and downdraft behind, tornado vortex at ground beneath wall cloud; inflow arrows at surface, storm motion vector.",
      "caption": "Shear tilts and rotates the supercell updraft, separating it from the downdraft and sustaining hail and possible tornadoes.",
-     "alt": "Schematic cross-section figure — Supercell structure: Shear tilts and rotates the supercell updraft, separating it from the downdraft and sustaining hail and possible tornadoes."
+     "alt": "Schematic cross-section figure — Supercell structure: Shear tilts and rotates the supercell updraft, separating it from the downdraft and sustaining hail and possible tornadoes.",
+     "labels": {
+      "parts": [
+       "Rotating updraft and mesocyclone",
+       "Anvil spreading downwind",
+       "Hail core",
+       "Rain shaft and downdraft",
+       "Wall cloud and tornado vortex"
+      ]
+     }
     },
     {
      "id": "d2",
@@ -5838,7 +5925,12 @@
      "kind": "plot",
      "spec": "Left: hodograph u-v wind components m/s at 0 km (2,-6), 1 km (8,-4), 3 km (14,2), 6 km (20,10) showing turning shear, storm motion marked, helicity shading. Right: skew-T style profile temperature/dewpoint vs pressure 1000-200 hPa log, parcel path, CAPE area shaded 2500 J/kg, cap layer labelled.",
      "caption": "Turning shear on the hodograph plus large CAPE area on the sounding mark a supercell-favourable environment.",
-     "alt": "Schematic plot figure — Hodograph and CAPE sounding: Turning shear on the hodograph plus large CAPE area on the sounding mark a supercell-favourable environment."
+     "alt": "Schematic plot figure — Hodograph and CAPE sounding: Turning shear on the hodograph plus large CAPE area on the sounding mark a supercell-favourable environment.",
+     "labels": {
+      "x": "Wind components u and v (m/s); temperature (°C)",
+      "y": "Height level; pressure (hPa, log scale)",
+      "series": "Hodograph turning shear beside sounding with CAPE shaded"
+     }
     }
    ],
    "code": {
@@ -6606,7 +6698,12 @@
      "kind": "cross-section",
      "spec": "Radial section radius 0-400 km, height 0-16 km: eye subsidence at centre, eyewall updraft at 30 km, spiral rainbands, inflow layer at surface, outflow aloft; pressure profile inset 920 hPa centre to 1010 hPa at 400 km; wind profile peaking 65 m/s at eyewall.",
      "caption": "The eyewall rings a calm eye, with inflow below, outflow aloft, and maximum winds at small radius.",
-     "alt": "Schematic cross-section figure — Tropical cyclone cross-section: The eyewall rings a calm eye, with inflow below, outflow aloft, and maximum winds at small radius."
+     "alt": "Schematic cross-section figure — Tropical cyclone cross-section: The eyewall rings a calm eye, with inflow below, outflow aloft, and maximum winds at small radius.",
+     "labels": {
+      "x": "Radius from storm centre (km)",
+      "y": "Height (km)",
+      "series": "Calm eye, eyewall updraft, spiral rainbands, inflow below and outflow aloft"
+     }
     },
     {
      "id": "d2",
@@ -6614,7 +6711,14 @@
      "kind": "map",
      "spec": "World map, genesis density computed as counts per 5x5 degree box from HURDAT2/IBTrACS best tracks 1980-2023, shaded in tropical ocean basins between 5 and 30 deg latitude both hemispheres; schematic typical recurving tracks poleward and eastward drawn as arrows (not data); equator band marked low genesis; scale and north arrow included.",
      "caption": "Cyclones form over warm tropical oceans away from the equator and typically recurve poleward. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic map figure — Track density and genesis regions: Cyclones form over warm tropical oceans away from the equator and typically recurve poleward."
+     "alt": "Schematic map figure — Track density and genesis regions: Cyclones form over warm tropical oceans away from the equator and typically recurve poleward.",
+     "labels": {
+      "parts": [
+       "Tropical genesis basins 5°–30° latitude",
+       "Recurving tracks poleward and eastward",
+       "Equator band: low genesis"
+      ]
+     }
     }
    ],
    "code": {
@@ -7394,7 +7498,12 @@
      "kind": "plot",
      "spec": "Log-log style scatter x lifetime seconds to centuries (log scale declared), y typical mixing scale km (log): hydroxyl 1 s / 1 km local, aerosols 1 week / 1,000 km regional, methane 10 yr / 10,000 km hemispheric-global, nitrous oxide 110 yr / 20,000 km global, carbon dioxide perturbation centuries / 20,000 km global. Annotate each species.",
      "caption": "Longer atmospheric lifetime means wider spatial influence, from local radicals to global long-lived gases.",
-     "alt": "Schematic plot figure — Lifetime versus spatial scale: Longer atmospheric lifetime means wider spatial influence, from local radicals to global long-lived gases."
+     "alt": "Schematic plot figure — Lifetime versus spatial scale: Longer atmospheric lifetime means wider spatial influence, from local radicals to global long-lived gases.",
+     "labels": {
+      "x": "Atmospheric lifetime (log scale)",
+      "y": "Typical mixing scale (km, log scale)",
+      "series": "Hydroxyl local, aerosols regional, methane and nitrous oxide global"
+     }
     },
     {
      "id": "d2",
@@ -7402,7 +7511,12 @@
      "kind": "profile",
      "spec": "Left: ozone concentration vs altitude 0-50 km peaking near 25 km, tropospheric values low. Right: catalytic cycle diagram chlorine + ozone -> chlorine monoxide + oxygen; chlorine monoxide + oxygen atom -> chlorine + oxygen, net ozone destruction, polar stratospheric cloud activation noted.",
      "caption": "Ozone peaks in the stratosphere where chlorine catalysis can destroy many molecules per atom.",
-     "alt": "Schematic profile figure — Ozone profile and catalytic cycle: Ozone peaks in the stratosphere where chlorine catalysis can destroy many molecules per atom."
+     "alt": "Schematic profile figure — Ozone profile and catalytic cycle: Ozone peaks in the stratosphere where chlorine catalysis can destroy many molecules per atom.",
+     "labels": {
+      "x": "Ozone concentration; chlorine catalytic cycle",
+      "y": "Altitude (km)",
+      "series": "Ozone peaking near 25 km; chlorine destroying ozone catalytically"
+     }
     }
    ],
    "code": {

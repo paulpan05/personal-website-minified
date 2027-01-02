@@ -308,7 +308,12 @@
      "kind": "timeline",
      "spec": "Horizontal axis age 4.6 to 0.5 Ga before present, reversed. Markers: accretion 4.54, oldest zircons 4.4, stromatolites 3.5, Great Oxidation 2.4, banded iron decline 1.8, Rodinia 1.0, Snowball episodes 0.72 and 0.635, Cambrian boundary 0.539 Ga. Lower panel schematic oxygen level log scale rising in steps at 2.4 and after 0.8 Ga, uncertainty bands shaded.",
      "caption": "Oxygen rose in steps billions of years after life and photosynthesis appeared. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic timeline figure — Precambrian timeline with oxygen steps: Oxygen rose in steps billions of years after life and photosynthesis appeared."
+     "alt": "Schematic timeline figure — Precambrian timeline with oxygen steps: Oxygen rose in steps billions of years after life and photosynthesis appeared.",
+     "labels": {
+      "x": "Age (Ga before present, reversed)",
+      "y": "Oxygen level (log scale)",
+      "series": "Stromatolites, Great Oxidation, banded iron decline, Snowball episodes, Cambrian boundary"
+     }
     },
     {
      "id": "d2",
@@ -316,7 +321,15 @@
      "kind": "cross-section",
      "spec": "Cross-section horizontal distance 0 to 1500 km, depth 0 to 350 km. Craton crust 40 km, depleted lithospheric root to 250 km, adjacent younger lithosphere 100 km thick, asthenosphere below, greenstone belt and granite at surface, kimberlite pipe at craton edge. Labels with depths.",
      "caption": "Thick buoyant roots explain why cratons survive for billions of years.",
-     "alt": "Schematic cross-section figure — Craton cross-section: Thick buoyant roots explain why cratons survive for billions of years."
+     "alt": "Schematic cross-section figure — Craton cross-section: Thick buoyant roots explain why cratons survive for billions of years.",
+     "labels": {
+      "parts": [
+       "Craton crust and greenstone belt",
+       "Depleted root to 250 km",
+       "Younger thinner lithosphere beside it",
+       "Kimberlite pipe at craton edge"
+      ]
+     }
     }
    ],
    "code": {
@@ -1072,7 +1085,14 @@
      "kind": "map",
      "spec": "Three world maps in Mollweide projection with scale bar and north arrow: Cambrian 500 Ma continents dispersed southern hemisphere, Devonian 390 Ma Laurussia and Gondwana approaching, Permian 270 Ma Pangea assembled with Panthalassa ocean. Equator and latitude lines every 30 degrees, orogenic belts hatched.",
      "caption": "Continents dispersed after Rodinia, then assembled into Pangea by the Permian.",
-     "alt": "Schematic map figure — Paleozoic paleogeography sequence: Continents dispersed after Rodinia, then assembled into Pangea by the Permian."
+     "alt": "Schematic map figure — Paleozoic paleogeography sequence: Continents dispersed after Rodinia, then assembled into Pangea by the Permian.",
+     "labels": {
+      "parts": [
+       "Cambrian: continents dispersed",
+       "Devonian: Laurussia and Gondwana approach",
+       "Permian: Pangea assembled, Panthalassa ocean"
+      ]
+     }
     },
     {
      "id": "d2",
@@ -1080,7 +1100,12 @@
      "kind": "plot",
      "spec": "Plot x axis age 539 to 250 Ma reversed, y axis carbon dioxide relative to present 0 to 20 times, schematic proxy band with error bars falling, not a data compilation, Devonian to Carboniferous, shaded glacial intervals Ordovician and late Paleozoic at bottom. Log or linear scale declared; use linear with broken axis note if needed.",
      "caption": "Forest expansion and coal burial coincided with carbon dioxide drawdown and glaciation. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic plot figure — Carbon dioxide and glaciation through the Paleozoic: Forest expansion and coal burial coincided with carbon dioxide drawdown and glaciation."
+     "alt": "Schematic plot figure — Carbon dioxide and glaciation through the Paleozoic: Forest expansion and coal burial coincided with carbon dioxide drawdown and glaciation.",
+     "labels": {
+      "x": "Age (Ma before present, reversed)",
+      "y": "Carbon dioxide relative to present",
+      "series": "Proxy band falling through Devonian–Carboniferous; glacial intervals shaded"
+     }
     }
    ],
    "code": null,
@@ -1838,7 +1863,14 @@
      "kind": "map",
      "spec": "Three world maps Mollweide projection, scale bar, north arrow: Triassic 220 Ma Pangea intact, Jurassic 170 Ma Central Atlantic opening, Cretaceous 90 Ma South Atlantic open and India rafting north, continents labelled, spreading ridges marked. Latitude lines every 30 degrees.",
      "caption": "Pangea fragmented progressively into the modern continental arrangement.",
-     "alt": "Schematic map figure — Pangea breakup sequence: Pangea fragmented progressively into the modern continental arrangement."
+     "alt": "Schematic map figure — Pangea breakup sequence: Pangea fragmented progressively into the modern continental arrangement.",
+     "labels": {
+      "parts": [
+       "Triassic: Pangea intact",
+       "Jurassic: Central Atlantic opening",
+       "Cretaceous: South Atlantic open, India rafting north"
+      ]
+     }
     },
     {
      "id": "d2",
@@ -1846,7 +1878,12 @@
      "kind": "plot",
      "spec": "Plot x axis age 250 to 66 Ma reversed, left y axis sea level relative present 0 to 250 m schematic curve rising to Cretaceous highstand, not a data compilation,, right y axis carbon dioxide 0 to 2500 ppm proxy band shaded with uncertainty, oceanic anoxic events marked at 120 and 94 Ma.",
      "caption": "Warm greenhouse conditions and high sea level characterized much of the Mesozoic. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic plot figure — Sea level and carbon dioxide through the Mesozoic: Warm greenhouse conditions and high sea level characterized much of the Mesozoic."
+     "alt": "Schematic plot figure — Sea level and carbon dioxide through the Mesozoic: Warm greenhouse conditions and high sea level characterized much of the Mesozoic.",
+     "labels": {
+      "x": "Age (Ma before present, reversed)",
+      "y": "Sea level relative to present (m) and CO₂ (ppm)",
+      "series": "Cretaceous sea-level highstand; oceanic anoxic events marked"
+     }
     }
    ],
    "code": null,
@@ -2602,7 +2639,12 @@
      "kind": "plot",
      "spec": "Plot x axis age 66 to 0 Ma reversed, y axis benthic oxygen isotope per mil 0 to 5 increasing upward labelled colder and more ice, schematic curve, not plotted data: low in Eocene, step up at 34 Ma, Miocene variation, rise after 2.7 Ma with glacial oscillations. Events PETM 56, Eocene-Oligocene 34, Panama 3 Ma annotated.",
      "caption": "Stepwise cooling and ice growth replaced Eocene warmth over the Cenozoic. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic plot figure — Cenozoic temperature and ice volume curve: Stepwise cooling and ice growth replaced Eocene warmth over the Cenozoic."
+     "alt": "Schematic plot figure — Cenozoic temperature and ice volume curve: Stepwise cooling and ice growth replaced Eocene warmth over the Cenozoic.",
+     "labels": {
+      "x": "Age (Ma before present, reversed)",
+      "y": "Benthic oxygen isotope (per mil; colder, more ice upward)",
+      "series": "Eocene warmth, step at 34 Ma, rise after 2.7 Ma; PETM and Panama marked"
+     }
     },
     {
      "id": "d2",
@@ -2610,7 +2652,16 @@
      "kind": "map",
      "spec": "World map Mollweide projection, scale bar, north arrow, modern continents faint, arrows showing Drake Passage circumpolar flow, Panama closure blocking Pacific-Caribbean flow, Tethys closure, Himalaya and Andes uplift hatched, Antarctic ice cap white. Labels with approximate ages.",
      "caption": "Gateways and uplift reorganized circulation and weathering as climate cooled.",
-     "alt": "Schematic map figure — Gateway changes map: Gateways and uplift reorganized circulation and weathering as climate cooled."
+     "alt": "Schematic map figure — Gateway changes map: Gateways and uplift reorganized circulation and weathering as climate cooled.",
+     "labels": {
+      "parts": [
+       "Drake Passage circumpolar flow",
+       "Panama closure blocks Pacific–Caribbean flow",
+       "Tethys closure",
+       "Himalaya and Andes uplift",
+       "Antarctic ice cap"
+      ]
+     }
     }
    ],
    "code": {
@@ -3375,7 +3426,14 @@
      "kind": "timeline",
      "spec": "Two horizontal timelines, age Ma decreasing rightward. End-Permian panel 254-248 Ma: Siberian Traps pulse band 252.3-251.5 Ma (schematic pulse positions), boundary line 251.9 Ma, carbon-isotope excursion and anoxia band 252-250 Ma. End-Cretaceous panel 68-64 Ma: single impact horizon at 66.0 Ma, iridium spike marker, crater marker. Annotate duration contrast 10^5-10^6 yr pulsed forcing versus days-to-years impact forcing; age uncertainty bars +/-0.1 Ma (end-Cretaceous) and +/-0.3 Ma (end-Permian), labelled schematic.",
      "caption": "Schematic timelines: a LIP crisis is prolonged pulsed forcing; the end-Cretaceous impact is a near-instant horizon with a long ecological aftermath. Values are illustrative, not a measured dataset.",
-     "alt": "Schematic timeline figure — Event stratigraphy for two crises: Schematic timelines: a LIP crisis is prolonged pulsed forcing; the end-Cretaceous impact is a near-instant horizon with a long ecological aftermath."
+     "alt": "Schematic timeline figure — Event stratigraphy for two crises: Schematic timelines: a LIP crisis is prolonged pulsed forcing; the end-Cretaceous impact is a near-instant horizon with a long ecological aftermath.",
+     "labels": {
+      "parts": [
+       "End-Permian: Siberian Traps pulses over 10⁵–10⁶ years",
+       "Boundary at 251.9 Ma with anoxia",
+       "End-Cretaceous: single impact horizon at 66.0 Ma"
+      ]
+     }
     },
     {
      "id": "d2",
@@ -3383,7 +3441,12 @@
      "kind": "plot",
      "spec": "Log-log plot: impactor diameter 0.1-20 km (x, log) versus kinetic energy joules (y, log), E=0.5*(4/3*pi*r^3*rho)*v^2, rho=3000 kg/m3, v=20 km/s. Computed points to plot: 0.1 km = 3.14e17 J; 1 km = 3.14e20 J; 10 km = 3.14e23 J; 20 km = 2.51e24 J. Mark 1 km and 10 km; annotate transient crater roughly 10-20x impactor diameter as a stated range, not a data series.",
      "caption": "Energy rises with diameter cubed, so modest size increases cross planetary thresholds.",
-     "alt": "Schematic plot figure — Crater geometry and energy scaling: Energy rises with diameter cubed, so modest size increases cross planetary thresholds."
+     "alt": "Schematic plot figure — Crater geometry and energy scaling: Energy rises with diameter cubed, so modest size increases cross planetary thresholds.",
+     "labels": {
+      "x": "Impactor diameter (km, log scale)",
+      "y": "Kinetic energy (joules, log scale)",
+      "series": "Energy rising with diameter cubed; transient crater 10–20× impactor diameter"
+     }
     }
    ],
    "practice": {
@@ -4137,7 +4200,12 @@
      "kind": "timeline",
      "spec": "Range chart, x-axis age Ma 500 to 0 (reversed). Illustrative schematic taxa (labelled schematic, not measured ranges), observed first-last Ma and occurrence count n: A 480-420, n=12; B 450-380, n=6; C 400-300, n=20; D 360-250, n=8; E 300-200, n=15; F 250-66, n=25; G 200-100, n=7; H 150-0, n=30; I 100-0, n=18; J 66-0, n=22. Pale extension each end = observed range/(n-1) Ma (heuristic, stated on figure). Mark two exceptional-deposit horizons at 508 Ma and 150 Ma.",
      "caption": "Schematic range chart: observed ranges are minimum ranges; denser sampling narrows the likely extension. Values are illustrative, not a measured dataset.",
-     "alt": "Schematic timeline figure — Range chart with truncation: Schematic range chart: observed ranges are minimum ranges; denser sampling narrows the likely extension."
+     "alt": "Schematic timeline figure — Range chart with truncation: Schematic range chart: observed ranges are minimum ranges; denser sampling narrows the likely extension.",
+     "labels": {
+      "x": "Age (Ma before present, reversed)",
+      "y": "Taxon observed range",
+      "series": "Observed ranges with sampling extensions; exceptional-deposit horizons marked"
+     }
     },
     {
      "id": "d2",
@@ -4145,7 +4213,12 @@
      "kind": "plot",
      "spec": "Rarefaction plot, x subsample occurrences 0-118, y expected taxa. Assemblage A counts [40,30,20,10,5,5,3,2,2,1] (N=118, 10 taxa); assemblage B counts [80,15,8,5,4,3,2,1] (N=118, 8 taxa). Compute E[S_n]=sum_i (1 - C(N-Ni,n)/C(N,n)). Checkpoints: n=10, A=4.77, B=3.42; n=30, A=7.24, B=5.66; n=50, A=8.45, B=6.73; n=80, A=9.44, B=7.53. Mark comparison at n=50.",
      "caption": "Equal-effort comparison can reverse a raw-count diversity ranking.",
-     "alt": "Schematic plot figure — Rarefaction curves: Equal-effort comparison can reverse a raw-count diversity ranking."
+     "alt": "Schematic plot figure — Rarefaction curves: Equal-effort comparison can reverse a raw-count diversity ranking.",
+     "labels": {
+      "x": "Subsampled occurrences",
+      "y": "Expected taxa",
+      "series": "Rarefaction curves for assemblages A and B compared at equal effort"
+     }
     }
    ],
    "practice": {

@@ -300,7 +300,12 @@
      "kind": "profile",
      "spec": "Log-log plot: x radius 0.03-200 au (log), y midplane temperature 10-2000 K (log). Series T=280*(r/1au)^-0.5 K with shaded band for exponent -0.75 to -0.5. Horizontal markers at 1400 K (refractory), 170 K (water), 80 K (CO2), 25 K (CO); vertical dashed lines where each crosses the central curve, labelled with radius in au.",
      "caption": "Temperature falls outward, so each compound freezes at its own radius; water ice appears only beyond a few au.",
-     "alt": "Schematic profile figure — Disk temperature and condensation fronts: Temperature falls outward, so each compound freezes at its own radius; water ice appears only beyond a few au."
+     "alt": "Schematic profile figure — Disk temperature and condensation fronts: Temperature falls outward, so each compound freezes at its own radius; water ice appears only beyond a few au.",
+     "labels": {
+      "x": "Radius in the disk (au, log scale)",
+      "y": "Midplane temperature (K, log scale)",
+      "series": "Disk temperature profile; refractory, water, CO₂ and CO fronts"
+     }
     },
     {
      "id": "d2",
@@ -308,7 +313,12 @@
      "kind": "budget",
      "spec": "Log-log plot: x radius 0.3-50 au, y solid surface density in g/cm^2. Series Sigma_solid=7*(r/1au)^-1.5 inside 2.7 au, multiplied by 3.5 beyond 2.7 au (water snow line, vertical dashed). Annotate rocky-only vs rocky+ice regimes and integrated solid mass from 0.3 to 30 au, about 48 Earth masses by the stated integral.",
      "caption": "Freezing water multiplies solid feedstock several-fold beyond the snow line, favouring core growth there.",
-     "alt": "Schematic budget figure — Solid surface density jump at the snow line: Freezing water multiplies solid feedstock several-fold beyond the snow line, favouring core growth there."
+     "alt": "Schematic budget figure — Solid surface density jump at the snow line: Freezing water multiplies solid feedstock several-fold beyond the snow line, favouring core growth there.",
+     "labels": {
+      "x": "Radius in the disk (au, log scale)",
+      "y": "Solid surface density (g/cm², log scale)",
+      "series": "Rocky solids inside the snow line; rocky plus icy solids beyond 2.7 au"
+     }
     }
    ],
    "practice": {
@@ -1054,7 +1064,12 @@
      "kind": "timeline",
      "spec": "Log-log plot: x time 10^3-10^7 yr (log), y largest-body mass 10^-6 to 10^2 Earth masses (log). Series: runaway segment steepening, oligarchic segment shallower, pebble-accretion track reaching 10 Earth masses by 10^6 yr, horizontal dashed line at 10 Earth masses labelled critical core, vertical band 3-10 Myr disk dispersal.",
      "caption": "Growth accelerates, then slows into oligarchy; pebbles can reach the critical core mass before the disk disperses.",
-     "alt": "Schematic timeline figure — Growth regimes from planetesimal to embryo: Growth accelerates, then slows into oligarchy; pebbles can reach the critical core mass before the disk disperses."
+     "alt": "Schematic timeline figure — Growth regimes from planetesimal to embryo: Growth accelerates, then slows into oligarchy; pebbles can reach the critical core mass before the disk disperses.",
+     "labels": {
+      "x": "Time (years, log scale)",
+      "y": "Largest-body mass (Earth masses, log scale)",
+      "series": "Runaway growth, oligarchic growth, pebble accretion; critical core mass"
+     }
     },
     {
      "id": "d2",
@@ -1062,7 +1077,12 @@
      "kind": "plot",
      "spec": "Log-log plot: x radius 0.5-30 au, y isolation mass in Earth masses. Compute M_iso proportional to Sigma_solid^1.5 * r^3 with Sigma_solid=7*(r/1au)^-1.5 g/cm^2, times 3.5 beyond 2.7 au; normalise so M_iso(1 au)=0.05 Earth masses. Mark Earth, Jupiter-core, and Neptune positions.",
      "caption": "In-place feeding zones yield bigger embryos farther out, but still short of giant cores without pebbles or migration.",
-     "alt": "Schematic plot figure — Isolation mass versus distance: In-place feeding zones yield bigger embryos farther out, but still short of giant cores without pebbles or migration."
+     "alt": "Schematic plot figure — Isolation mass versus distance: In-place feeding zones yield bigger embryos farther out, but still short of giant cores without pebbles or migration.",
+     "labels": {
+      "x": "Radius in the disk (au, log scale)",
+      "y": "Isolation mass (Earth masses, log scale)",
+      "series": "Feeding-zone mass; Earth, Jupiter-core and Neptune positions marked"
+     }
     }
    ],
    "practice": {
@@ -1813,7 +1833,12 @@
      "kind": "orbit",
      "spec": "Plot: x radius 0.05-30 au (log), y planet mass 0.1-1000 Earth masses (log). Shade Type I region below gap-opening mass curve M_gap rising with radius, Type II above it; mark Earth, Jupiter, hot Jupiter at 0.05 au, and vertical trap lines at 0.1 au disk edge and 2.7 au snow line.",
      "caption": "Low-mass planets face fast Type I drift; gap-opening giants migrate with the disk; traps can halt drift.",
-     "alt": "Schematic orbit figure — Migration regimes and traps: Low-mass planets face fast Type I drift; gap-opening giants migrate with the disk; traps can halt drift."
+     "alt": "Schematic orbit figure — Migration regimes and traps: Low-mass planets face fast Type I drift; gap-opening giants migrate with the disk; traps can halt drift.",
+     "labels": {
+      "x": "Orbital radius (au, log scale)",
+      "y": "Planet mass (Earth masses, log scale)",
+      "series": "Type I and Type II migration regions; disk-edge and snow-line traps"
+     }
     },
     {
      "id": "d2",
@@ -1821,7 +1846,12 @@
      "kind": "plot",
      "spec": "Plot: x time 0-2 Myr, y period ratio P_outer/P_inner 1.2-2.6. Series ratio declining from 2.4, flattening at 2.0 (2:1 capture) with small libration oscillation; dashed lines at 2.0 and 1.5 labelled 2:1 and 3:2; annotate eccentricity damping by gas.",
      "caption": "Convergent migration locks period ratios at simple fractions, leaving resonant chains as records.",
-     "alt": "Schematic plot figure — Resonant capture during convergent migration: Convergent migration locks period ratios at simple fractions, leaving resonant chains as records."
+     "alt": "Schematic plot figure — Resonant capture during convergent migration: Convergent migration locks period ratios at simple fractions, leaving resonant chains as records.",
+     "labels": {
+      "x": "Time (Myr)",
+      "y": "Period ratio, outer to inner planet",
+      "series": "Convergent migration captured into the 2:1 resonance; 3:2 dashed"
+     }
     }
    ],
    "practice": {
@@ -2573,7 +2603,16 @@
      "kind": "cross-section",
      "spec": "Cross-sections of Mercury, Venus, Earth, Mars and the Moon drawn to a common radius scale, radii labelled (2440, 6052, 6371, 3390 and 1737 km). Core radius fractions, approximate and labelled as such: Mercury 0.85, Venus about 0.5, Earth 0.55, Mars about 0.54, Moon 0.2. Annotate mean density in g/cm^3 (5.4, 5.2, 5.5, 3.9, 3.3) and present intrinsic dynamo: Mercury weak yes, Venus none detected, Earth yes, Mars no, Moon no.",
      "caption": "Iron core fraction and size together set density, cooling, and magnetic history.",
-     "alt": "Schematic cross-section figure — Terrestrial planet interiors to scale: Iron core fraction and size together set density, cooling, and magnetic history."
+     "alt": "Schematic cross-section figure — Terrestrial planet interiors to scale: Iron core fraction and size together set density, cooling, and magnetic history.",
+     "labels": {
+      "parts": [
+       "Mercury: large iron core",
+       "Venus",
+       "Earth",
+       "Mars",
+       "Moon: small core"
+      ]
+     }
     },
     {
      "id": "d2",
@@ -2581,7 +2620,12 @@
      "kind": "plot",
      "spec": "Computed plot: x molecular mass 1-44 amu (log), y speed km/s (log). Thermal rms speed curves at 300 K and 1000 K from sqrt(3 k T / m). Horizontal lines at escape velocities Moon 2.4, Mercury 4.3, Mars 5.0 and Earth 11.2 km/s, each with its own dashed line at one sixth of that world's escape velocity (0.40, 0.72, 0.83 and 1.87 km/s). For a given world, the rapid-loss zone is where the thermal-speed curve lies above that world's one-sixth line; shade and label the four zones separately by world, not as one common region. Mark H2, N2 and CO2 at 1000 K (3.5, 0.94 and 0.75 km/s).",
      "caption": "Light gases escape small worlds; Earth retains nitrogen and oxygen but leaks hydrogen.",
-     "alt": "Schematic plot figure — Escape velocity versus thermal speed: Light gases escape small worlds; Earth retains nitrogen and oxygen but leaks hydrogen."
+     "alt": "Schematic plot figure — Escape velocity versus thermal speed: Light gases escape small worlds; Earth retains nitrogen and oxygen but leaks hydrogen.",
+     "labels": {
+      "x": "Molecular mass (amu, log scale)",
+      "y": "Speed (km/s, log scale)",
+      "series": "Thermal speed at 300 K and 1,000 K; escape speeds of Moon to Earth"
+     }
     }
    ],
    "practice": {
@@ -3333,7 +3377,12 @@
      "kind": "budget",
      "spec": "Bar chart for Venus, Earth, Mars: equilibrium temperature (K) beside actual mean surface temperature (K): Venus 232 vs 737, Earth 255 vs 288, Mars 210 vs 215. Annotate greenhouse warming in K and surface pressure in bar above each pair; y axis 0-800 K.",
      "caption": "Greenhouse opacity, not sunlight alone, separates the three climates; Venus warms by about 500 K.",
-     "alt": "Schematic budget figure — Surface temperature versus equilibrium temperature: Greenhouse opacity, not sunlight alone, separates the three climates; Venus warms by about 500 K."
+     "alt": "Schematic budget figure — Surface temperature versus equilibrium temperature: Greenhouse opacity, not sunlight alone, separates the three climates; Venus warms by about 500 K.",
+     "labels": {
+      "x": "Venus, Earth and Mars",
+      "y": "Temperature (K)",
+      "series": "Equilibrium temperature beside actual mean surface temperature"
+     }
     },
     {
      "id": "d2",
@@ -3341,7 +3390,12 @@
      "kind": "budget",
      "spec": "Stacked bars (log scale, bar-equivalent CO2): Venus atmosphere 92 bar; Earth atmosphere 0.0004 bar plus carbonate rock reservoir of order 60 bar-equivalent; Mars atmosphere 0.006 bar plus polar/sequestered component. Y axis log10 bar-equivalent from 10^-4 to 10^2.",
      "caption": "Similar carbon inventories partition differently: Venus keeps carbon in air, Earth buries it in rock.",
-     "alt": "Schematic budget figure — Carbon partitioning among air and rock: Similar carbon inventories partition differently: Venus keeps carbon in air, Earth buries it in rock."
+     "alt": "Schematic budget figure — Carbon partitioning among air and rock: Similar carbon inventories partition differently: Venus keeps carbon in air, Earth buries it in rock.",
+     "labels": {
+      "x": "Venus, Earth and Mars",
+      "y": "Carbon reservoir (bar-equivalent CO₂, log scale)",
+      "series": "Atmosphere versus carbonate-rock and sequestered carbon"
+     }
     }
    ],
    "practice": {
@@ -4101,7 +4155,12 @@
      "kind": "budget",
      "spec": "Two-panel budget: left, spin angular momentum of Earth and orbital angular momentum of Moon in units of 10^34 kg m^2/s, computed with Earth's present moment of inertia and neglecting solar tides and lunar spin: early (Moon at 5 Earth radii, orbital 0.83, spin 2.64, day about 5.3 hours, total 3.47) and present (60 Earth radii, orbital 2.89, spin 0.59, 24-hour day, total 3.48), with total conserved line; right, schematic recession rate in cm/yr versus lunar distance in Earth radii (log-log) for constant dissipation parameters, marking present 3.8 cm/yr at 60 Earth radii and annotating that lower past ocean dissipation kept the real rate below this curve.",
      "caption": "Tides move angular momentum from Earth's spin to the Moon's orbit; early evolution was far faster. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic budget figure — Earth-Moon angular momentum exchange: Tides move angular momentum from Earth's spin to the Moon's orbit; early evolution was far faster."
+     "alt": "Schematic budget figure — Earth-Moon angular momentum exchange: Tides move angular momentum from Earth's spin to the Moon's orbit; early evolution was far faster.",
+     "labels": {
+      "x": "Lunar distance (Earth radii, log scale)",
+      "y": "Angular momentum (10³⁴ kg m²/s)",
+      "series": "Earth spin and Moon orbital angular momentum; total conserved"
+     }
     },
     {
      "id": "d2",
@@ -4109,7 +4168,15 @@
      "kind": "map",
      "spec": "Schematic near-side map with crater density shading: highlands labelled about 4.4 Gyr anorthosite, maria 3.9-3.1 Gyr basalt, major basins outlined; side bar of crater density versus age calibration points from Apollo sample sites with error bars.",
      "caption": "Crater density calibrated by samples dates lunar terrains and anchors inner Solar System chronology. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic map figure — Lunar surface ages: highlands versus maria: Crater density calibrated by samples dates lunar terrains and anchors inner Solar System chronology."
+     "alt": "Schematic map figure — Lunar surface ages: highlands versus maria: Crater density calibrated by samples dates lunar terrains and anchors inner Solar System chronology.",
+     "labels": {
+      "parts": [
+       "Highlands: 4.4 Gyr anorthosite",
+       "Maria: 3.9–3.1 Gyr basalt",
+       "Major impact basins",
+       "Crater-density age calibration"
+      ]
+     }
     }
    ],
    "practice": {
@@ -4861,7 +4928,12 @@
      "kind": "budget",
      "spec": "Grouped bars for Jupiter and Saturn: absorbed solar power versus emitted infrared power in W/m^2 (Jupiter about 8.2 absorbed, 13.6 emitted; Saturn about 2.4 absorbed, 4.6 emitted), ratio labels 1.6 and 1.9; annotate internal heat flux as difference.",
      "caption": "Both giants radiate substantially more than they absorb, proving internal heat sources.",
-     "alt": "Schematic budget figure — Giant planet energy balance: Both giants radiate substantially more than they absorb, proving internal heat sources."
+     "alt": "Schematic budget figure — Giant planet energy balance: Both giants radiate substantially more than they absorb, proving internal heat sources.",
+     "labels": {
+      "x": "Jupiter and Saturn",
+      "y": "Power (W/m²)",
+      "series": "Absorbed sunlight beside emitted infrared; internal heat is the excess"
+     }
     },
     {
      "id": "d2",
@@ -4869,7 +4941,15 @@
      "kind": "cross-section",
      "spec": "Side-by-side cross-sections to scale: molecular hydrogen envelope, metallic hydrogen region, dilute heavy-element core; annotate pressure in megabars and temperature in kelvin at centre, magnetic field lines tilted 10 degrees for Jupiter and near-aligned for Saturn.",
      "caption": "Metallic hydrogen hosts the dynamo; heavy elements are dilute, not a compact core.",
-     "alt": "Schematic cross-section figure — Interior structure of Jupiter and Saturn: Metallic hydrogen hosts the dynamo; heavy elements are dilute, not a compact core."
+     "alt": "Schematic cross-section figure — Interior structure of Jupiter and Saturn: Metallic hydrogen hosts the dynamo; heavy elements are dilute, not a compact core.",
+     "labels": {
+      "parts": [
+       "Molecular hydrogen envelope",
+       "Metallic hydrogen dynamo region",
+       "Dilute heavy-element core",
+       "Tilted magnetic field"
+      ]
+     }
     }
    ],
    "practice": {
@@ -5624,7 +5704,12 @@
      "kind": "budget",
      "spec": "Stacked bars of mass fraction: Jupiter, Saturn, Uranus, Neptune split into H/He, ices (water/ammonia/methane compounds), rock, with ranges shown as error whiskers; annotate total mass in Earth masses (318, 95, 14.5, 17).",
      "caption": "Ice giants invert the recipe: heavy compounds dominate, hydrogen is the minority.",
-     "alt": "Schematic budget figure — Gas giants versus ice giants composition: Ice giants invert the recipe: heavy compounds dominate, hydrogen is the minority."
+     "alt": "Schematic budget figure — Gas giants versus ice giants composition: Ice giants invert the recipe: heavy compounds dominate, hydrogen is the minority.",
+     "labels": {
+      "x": "Jupiter, Saturn, Uranus and Neptune",
+      "y": "Mass fraction (stacked)",
+      "series": "Hydrogen/helium, ices and rock fractions; total masses annotated"
+     }
     },
     {
      "id": "d2",
@@ -5632,7 +5717,12 @@
      "kind": "plot",
      "spec": "Plot: x mass 5-30 Earth masses, y radius 2-6 Earth radii. Curves for pure rock, pure water ice, and 50/50 rock-ice with 5, 10, 20 percent H/He envelopes; mark Uranus and Neptune with error bars; shade region matching Neptune radius at 17 Earth masses across compositions.",
      "caption": "One mass-radius point matches many interiors; spectra and age must break the degeneracy.",
-     "alt": "Schematic plot figure — Mass-radius degeneracy at Neptune mass: One mass-radius point matches many interiors; spectra and age must break the degeneracy."
+     "alt": "Schematic plot figure — Mass-radius degeneracy at Neptune mass: One mass-radius point matches many interiors; spectra and age must break the degeneracy.",
+     "labels": {
+      "x": "Planet mass (Earth masses)",
+      "y": "Planet radius (Earth radii)",
+      "series": "Pure rock, pure ice and rock–ice with hydrogen/helium envelopes"
+     }
     }
    ],
    "practice": {
@@ -6382,7 +6472,12 @@
      "kind": "orbit",
      "spec": "Schematic radial profile (not a measured trace): x distance from Saturn centre 65,000-145,000 km, y optical depth (log). Draw plateau ranges of roughly tau 0.05-0.15 in the C ring, 0.4 to above 2 in the B ring, 0.05-0.15 in the Cassini Division, and 0.4-1 in the A ring, dropping near zero in the Encke Gap (Pan) and Keeler Gap (Daphnis). Mark the B-ring outer edge / Cassini Division inner boundary at about 117,500 km labelled Mimas 2:1 resonance (edge only, not the full division width), and a vertical line at the Roche-limit estimate of about 134,000 km for solid-ice particle density, noting the value depends on assumed particle density.",
      "caption": "Resonances and moonlets carve gaps in an otherwise continuous particle disk. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic orbit figure — Saturn ring structure and resonances: Resonances and moonlets carve gaps in an otherwise continuous particle disk."
+     "alt": "Schematic orbit figure — Saturn ring structure and resonances: Resonances and moonlets carve gaps in an otherwise continuous particle disk.",
+     "labels": {
+      "x": "Distance from Saturn's centre (km)",
+      "y": "Ring optical depth (log scale)",
+      "series": "C ring, B ring, Cassini Division and A ring; Encke and Keeler gaps"
+     }
     },
     {
      "id": "d2",
@@ -6390,7 +6485,15 @@
      "kind": "cross-section",
      "spec": "Schematic: planet centre, Roche limit circle at 2.44 planetary radii (fluid, equal density), ring particles inside, moons outside; annotate tidal stretching exceeding self-gravity inside, accretion possible outside, and note that narrow rings outside the Roche limit require confinement against spreading; inset shepherd moons flanking a narrow ring with torque arrows.",
      "caption": "Inside the Roche limit material stays as particles; shepherds confine narrow rings at edges. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic cross-section figure — Roche limit and ring confinement: Inside the Roche limit material stays as particles; shepherds confine narrow rings at edges."
+     "alt": "Schematic cross-section figure — Roche limit and ring confinement: Inside the Roche limit material stays as particles; shepherds confine narrow rings at edges.",
+     "labels": {
+      "parts": [
+       "Ring particles inside the Roche limit",
+       "Roche limit at 2.44 planetary radii",
+       "Moons accrete outside",
+       "Shepherd moons confine narrow rings"
+      ]
+     }
     }
    ],
    "practice": {
@@ -7171,8 +7274,13 @@
      "title": "Tidal heating scaling across moons",
      "kind": "plot",
      "spec": "Log-log plot: x orbital distance in planetary radii 4-30, y tidal heat flux W/m^2 (log 10^-4 to 10). Points Io about 2, Europa about 0.05 (range bar), Enceladus south-polar terrain about 0.2 as a LOCAL average over the south-polar terrain only (labelled local, not a global mean; the other moons are global averages), Ganymede and Titan lower with uncertainty bars; annotate eccentricity values.",
-     "caption": "Tidal heat flux against orbital distance for Io, Europa, Enceladus, Ganymede, and Titan. Enceladus is plotted as a local south-polar average, while the other moons are global averages — the two are not directly comparable. Heating falls steeply with distance; resonances keep eccentricities, and oceans, alive. Values are schematic with uncertainty ranges.",
-     "alt": "Schematic plot figure — Tidal heating scaling across moons: heat flux falls steeply with orbital distance, with Enceladus shown as a local south-polar average rather than a global mean."
+     "caption": "Tidal heat flux against orbital distance for Io, Europa, Enceladus, Ganymede, and Titan. Enceladus is plotted as a local south-polar average, while the other moons are global averages — the two are not directly comparable. For a single moon moved outward at fixed eccentricity, radius and interior, heating would fall steeply with distance, but these moons orbit different planets and differ in all of those, so no distance-only trend can be read off the scatter; resonances keep eccentricities, and oceans, alive. Values are schematic with uncertainty ranges.",
+     "alt": "Schematic plot figure — Tidal heating scaling across moons: heat fluxes differ across moons at different orbital distances, with Enceladus shown as a local south-polar average rather than a global mean.",
+     "labels": {
+      "x": "Orbital distance (planetary radii, log scale)",
+      "y": "Tidal heat flux (W/m², log scale)",
+      "series": "Io, Europa, Ganymede and Titan global means; Enceladus local south-polar mean"
+     }
     },
     {
      "id": "d2",
@@ -7180,7 +7288,15 @@
      "kind": "cross-section",
      "spec": "Cross-sections of Europa and Enceladus to scale: ice shell thickness ranges, ocean depth, rocky core, plume at Enceladus south pole, induced magnetic field lines at Europa; annotate shell thickness uncertainty ranges in km.",
      "caption": "Oceans hide under ice shells whose thickness balances heating against conduction.",
-     "alt": "Schematic cross-section figure — Ice shell and ocean cross-sections: Oceans hide under ice shells whose thickness balances heating against conduction."
+     "alt": "Schematic cross-section figure — Ice shell and ocean cross-sections: Oceans hide under ice shells whose thickness balances heating against conduction.",
+     "labels": {
+      "parts": [
+       "Europa: ice shell over ocean",
+       "Enceladus: plume at south pole",
+       "Ocean depth",
+       "Rocky core"
+      ]
+     }
     }
    ],
    "practice": {
@@ -7198,7 +7314,7 @@
      "Result stated with units and comparison to Moon A",
      "Real-world deviations tied to rheology or resonance history"
     ],
-    "solution": "(a) Ratio F_B/F_A = (0.005/0.010)^2 × (2630/1560)^3 × (671/1070)^(15/2) = 0.25 × 4.80 × 0.030 ≈ 0.036. So F_B ≈ 0.05 × 0.036 ≈ 0.0018 W/m^2. The a^(15/2) combines the a^6 tidal-amplitude factor with the mean motion n ∝ a^-3/2: the more distant moon is also flexed less often. (b) Compare the three numerical factors: eccentricity contributes 0.25, radius 4.80, and distance 0.030. The distance factor is the largest change, overwhelming Moon B's larger radius; dominance is decided by these ratios, not by the exponents alone. (c) Real interiors differ in rheology and melt fraction, changing dissipation efficiency by orders of magnitude; heating location, ice shell versus rocky core, and time-variable eccentricity from resonance evolution also break the simple scaling."
+    "solution": "(a) Ratio F_B/F_A = (0.005/0.010)^2 × (2630/1560)^3 × (671/1070)^(15/2) = 0.25 × 4.80 × 0.030 ≈ 0.036. So F_B ≈ 0.05 × 0.036 ≈ 0.0018 W/m^2. The a^(15/2) combines the squared tide-raising forcing with the mean motion n ∝ a^-3/2: the quadrupolar tidal forcing amplitude scales as a^-3, and because dissipated power goes as the square of the flexing amplitude, that contributes a^-6; the more distant moon is also flexed less often. (b) Compare the three numerical factors: eccentricity contributes 0.25, radius 4.80, and distance 0.030. The distance factor is the largest change, overwhelming Moon B's larger radius; dominance is decided by these ratios, not by the exponents alone. (c) Real interiors differ in rheology and melt fraction, changing dissipation efficiency by orders of magnitude; heating location, ice shell versus rocky core, and time-variable eccentricity from resonance evolution also break the simple scaling."
    },
    "cards": [
     {
@@ -7937,7 +8053,15 @@
      "kind": "budget",
      "spec": "Two schematic cycles side by side: Titan methane evaporation, clouds, rain, lakes, channels at 94 K and 1.5 bar; Pluto nitrogen sublimation, atmosphere 10 microbar, condensation, glacier flow at 40 K. Annotate reservoir masses qualitatively and escape loss arrows for hydrogen (Titan) and nitrogen (Pluto).",
      "caption": "Same cycle logic, different fluids: methane weather on Titan, nitrogen transport on Pluto. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic budget figure — Volatile cycles compared: Titan versus Pluto: Same cycle logic, different fluids: methane weather on Titan, nitrogen transport on Pluto."
+     "alt": "Schematic budget figure — Volatile cycles compared: Titan versus Pluto: Same cycle logic, different fluids: methane weather on Titan, nitrogen transport on Pluto.",
+     "labels": {
+      "parts": [
+       "Titan: methane rain and lakes at 94 K",
+       "Pluto: nitrogen sublimation and glaciers at 40 K",
+       "Hydrogen escape from Titan",
+       "Nitrogen escape from Pluto"
+      ]
+     }
     },
     {
      "id": "d2",
@@ -7945,7 +8069,12 @@
      "kind": "plot",
      "spec": "Plot: x surface temperature 30-300 K, y surface pressure bar (log 10^-6 to 10). Points Triton, Pluto near 40 K and 10^-5 bar, Titan 94 K 1.5 bar, Mars, Earth for reference; nitrogen vapour-pressure curve showing Pluto/Triton points lying on it.",
      "caption": "Pluto and Triton pressures are set by nitrogen vapour pressure; Titan's thick air is a different regime.",
-     "alt": "Schematic plot figure — Atmospheric pressure and temperature of volatile worlds: Pluto and Triton pressures are set by nitrogen vapour pressure; Titan's thick air is a different regime."
+     "alt": "Schematic plot figure — Atmospheric pressure and temperature of volatile worlds: Pluto and Triton pressures are set by nitrogen vapour pressure; Titan's thick air is a different regime.",
+     "labels": {
+      "x": "Surface temperature (K)",
+      "y": "Surface pressure (bar, log scale)",
+      "series": "Triton, Pluto, Titan, Mars and Earth; nitrogen vapour-pressure curve"
+     }
     }
    ],
    "practice": {
@@ -8697,7 +8826,12 @@
      "kind": "plot",
      "spec": "Scatter spec: x semimajor axis 0.5-100 au (log), y eccentricity 0-1. Populations: main belt cluster 2.1-3.3 au low e, near-Earth high e low a, Trojans at 5.2 au, Plutinos at 39.4 au, cold classicals 42-47 au low e, scattered disk high e beyond 30 au; annotate Kirkwood gap locations.",
      "caption": "Orbital-element space separates reservoirs sculpted by different planets and histories.",
-     "alt": "Schematic plot figure — Small-body reservoirs by semimajor axis and eccentricity: Orbital-element space separates reservoirs sculpted by different planets and histories."
+     "alt": "Schematic plot figure — Small-body reservoirs by semimajor axis and eccentricity: Orbital-element space separates reservoirs sculpted by different planets and histories.",
+     "labels": {
+      "x": "Semi-major axis (au, log scale)",
+      "y": "Orbital eccentricity",
+      "series": "Main belt, near-Earth asteroids, Trojans, Plutinos, cold classicals, scattered disk"
+     }
     },
     {
      "id": "d2",
@@ -8705,7 +8839,12 @@
      "kind": "plot",
      "spec": "Histogram spec: x inclination 0-40 degrees, y debiased population density. Cold classical narrow peak under 5 degrees, hot classical broad distribution to 30 degrees; annotate detection-bias correction and note raw counts overrepresent low inclinations.",
      "caption": "Cold classicals formed quietly; hot populations were excited during instability.",
-     "alt": "Schematic plot figure — Kuiper belt inclination distributions: cold versus hot: Cold classicals formed quietly; hot populations were excited during instability."
+     "alt": "Schematic plot figure — Kuiper belt inclination distributions: cold versus hot: Cold classicals formed quietly; hot populations were excited during instability.",
+     "labels": {
+      "x": "Orbital inclination (degrees)",
+      "y": "Debiased population density",
+      "series": "Cold classicals narrowly peaked; hot classicals broadly spread"
+     }
     }
    ],
    "practice": {
@@ -9470,7 +9609,12 @@
      "kind": "plot",
      "spec": "Log-log axes: x impact energy 10^12 to 10^24 joules, y final crater diameter 0.1 to 300 kilometres. Series computed from D = 3.0 km × (E/10^18 J)^0.28 (schematic rocky-target scaling) for rocky target, with shaded band for exponent 0.25-0.33 and coefficient ±40 percent. Mark airburst regime below roughly 10^16 joules where no crater need form.",
      "caption": "Crater size grows slowly with energy, so huge energy increases make only moderately larger craters. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic plot figure — Crater diameter versus impact energy: Crater size grows slowly with energy, so huge energy increases make only moderately larger craters."
+     "alt": "Schematic plot figure — Crater diameter versus impact energy: Crater size grows slowly with energy, so huge energy increases make only moderately larger craters.",
+     "labels": {
+      "x": "Impact energy (joules, log scale)",
+      "y": "Final crater diameter (km, log scale)",
+      "series": "Rocky-target scaling with uncertainty band; airburst regime marked"
+     }
     },
     {
      "id": "d2",
@@ -9478,7 +9622,12 @@
      "kind": "plot",
      "spec": "Axes: x diameter 10 metres to 2 kilometres, log scale; y catalogued fraction 0 to 1. Schematic model curves (not survey data): completeness = 1/(1+(D50/D)^2) with D50 = 120 metres for bright albedo 0.25 and D50 = 300 metres for dark albedo 0.05, giving roughly 0.6 and 0.2 at 140 metres and above 0.9 at 1 kilometre. Error band ±0.1 in fraction to show population-model uncertainty.",
      "caption": "Schematic completeness is a diameter-and-albedo function, near complete at kilometre scale and partial at 140 metres. Values are illustrative, not a measured dataset.",
-     "alt": "Schematic plot figure — Survey completeness versus diameter: Schematic completeness is a diameter-and-albedo function, near complete at kilometre scale and partial at 140 metres."
+     "alt": "Schematic plot figure — Survey completeness versus diameter: Schematic completeness is a diameter-and-albedo function, near complete at kilometre scale and partial at 140 metres.",
+     "labels": {
+      "x": "Asteroid diameter (log scale)",
+      "y": "Catalogued fraction",
+      "series": "Bright asteroids (albedo 0.25) and dark asteroids (albedo 0.05)"
+     }
     }
    ],
    "code": {
@@ -10251,7 +10400,12 @@
      "kind": "plot",
      "spec": "Computed plot, log-log: x equatorial surface field 10^-7 to 10^-3 tesla, y subsolar standoff in planetary radii, 1 to 120. Curves R/Rp = (2 B0^2/(mu0 P))^(1/6) (boundary field twice the dipole value, as in the practice) drawn separately for each planet's stated wind pressure: Mercury 7, Earth 1, Jupiter 0.04 and Saturn 0.01 nanopascals, each curve labelled with its pressure. Markers show observed standoff, with an open symbol at the dipole-only prediction from the same inputs: Mercury B0 200 nT, predicted 1.45, observed about 1.4 radii; Earth 30 microtesla, predicted 10.6 at 1 nanopascal, observed about 10; Jupiter 430 microtesla, predicted 44, observed about 50-100 (drawn as a range bar); Saturn 21 microtesla, predicted 20.3, observed about 20. Annotate only Jupiter as lying outside its dipole-only prediction, inflated by internal Io plasma and rapid rotation; Saturn's observed standoff matches the dipole estimate despite Enceladus plasma. Wind pressure varies with time, so markers move along their pressure curves.",
      "caption": "Standoff grows only as the sixth root of the pressure ratio; Jupiter alone sits well outside its dipole-only prediction, while Mercury, Earth and Saturn match theirs.",
-     "alt": "Schematic plot figure — Magnetopause standoff across planets: Standoff grows only as the sixth root of the pressure ratio; Jupiter alone sits well outside its dipole-only prediction, while Mercury, Earth and Saturn match theirs."
+     "alt": "Schematic plot figure — Magnetopause standoff across planets: Standoff grows only as the sixth root of the pressure ratio; Jupiter alone sits well outside its dipole-only prediction, while Mercury, Earth and Saturn match theirs.",
+     "labels": {
+      "x": "Equatorial surface magnetic field (tesla, log scale)",
+      "y": "Magnetopause standoff (planetary radii, log scale)",
+      "series": "Mercury, Earth, Jupiter and Saturn at their solar-wind pressures"
+     }
     },
     {
      "id": "d2",
@@ -10259,7 +10413,15 @@
      "kind": "cross-section",
      "spec": "Meridian-plane schematic, labelled as schematic. Inner field lines (inside about 6 Earth radii) computed from a centred dipole; outer field lines drawn schematically to show a compressed dayside and stretched tail, not computed dipole lines, and none crossing the magnetopause. Bow shock at 13 Earth radii, magnetopause at 10 radii subsolar flaring to 15 at the flanks, tail extending beyond 60 radii with a declared broken axis. Annotate auroral oval footpoints at 70 degrees magnetic latitude and radiation-belt peaks near 1.5 and 4 radii.",
      "caption": "Geometry shows cavity, tail, belts, and auroral mapping in one pressure-balanced structure. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic cross-section figure — Magnetosphere cross-section: Geometry shows cavity, tail, belts, and auroral mapping in one pressure-balanced structure."
+     "alt": "Schematic cross-section figure — Magnetosphere cross-section: Geometry shows cavity, tail, belts, and auroral mapping in one pressure-balanced structure.",
+     "labels": {
+      "parts": [
+       "Bow shock",
+       "Magnetopause: compressed dayside",
+       "Stretched magnetotail",
+       "Radiation belts and auroral oval"
+      ]
+     }
     }
    ],
    "code": null,

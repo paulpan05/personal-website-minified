@@ -8,7 +8,7 @@ import type { EarthAstronomyUnitMeta } from './types'
 
 export const EARTH_ASTRONOMY_CONTENT_PIN: ContentPin = {
  "surface": "earth-astronomy",
- "version": "0d36aeb9da62946f",
+ "version": "ed83220ff0b73183",
  "counts": {
   "sections": 19,
   "units": 185,
@@ -17,98 +17,98 @@ export const EARTH_ASTRONOMY_CONTENT_PIN: ContentPin = {
  },
  "sections": {
   "astronomy-a": {
-   "sha256": "2e8b9a88a41621c96ed8c19bb285182ab3079fbb79f1edb560c8d0b19cdb3909",
-   "bytes": 337965,
+   "sha256": "cd9252dfec216803da68980aba17f5ce8f1f6d5300503fa627a1fa9f41d8978a",
+   "bytes": 342901,
    "units": 12
   },
   "astronomy-b": {
-   "sha256": "f897361292153d11019fda3f5f532155c0d81a4a57f55c5e48372284dfdc3057",
-   "bytes": 414721,
+   "sha256": "ac17bdb0e2e07da95c5195c68b97b847a1cfa36c9e65a47d6c4b172d2143fd77",
+   "bytes": 420709,
    "units": 14
   },
   "astronomy-c": {
-   "sha256": "4909b926273bbead6d903b4ccd08654944aa236ffb8b0a92eb118be14c03a3fc",
-   "bytes": 237363,
+   "sha256": "6629bdb6950f82eb9699869d6831fc5a238f70e4530c16f3871f7dd7d29a019f",
+   "bytes": 241029,
    "units": 8
   },
   "astronomy-d": {
-   "sha256": "8eb7f3f948ccd206709c6f941413a70dd0a2691afbaf4898814024ff70697615",
-   "bytes": 466902,
+   "sha256": "3ccd13ba872c0a3af02e920c9cd6d85ae42714d5744dd7ccf96a09e5175607be",
+   "bytes": 473936,
    "units": 16
   },
   "astronomy-e": {
-   "sha256": "658b567a7d793c4190c3ddaee025dd7844f4ac01fec2d3ea36eb540b56f18700",
-   "bytes": 221060,
+   "sha256": "32d025a72c7eb79d4372c17aa93349f56170de203290c38523efebb191f62d1a",
+   "bytes": 224411,
    "units": 8
   },
   "astronomy-f": {
-   "sha256": "fa45f85fe7162d148499e7c81216999d2053ddad8a3de2bb1054a1ff966accb4",
-   "bytes": 280766,
+   "sha256": "5e50af151e93448e2fb775db53ea888f21a597b7f6b3d0cbe4bd3470cb548f11",
+   "bytes": 285317,
    "units": 10
   },
   "astronomy-g": {
-   "sha256": "9d12a4ff81ca492e42ced8a00e7f11082f50a371b5cfc10ceb025a861a62912a",
-   "bytes": 289453,
+   "sha256": "c1691b3edce8024abd00d1b33396139a44e3996e6cc4b6a303638fd53dcc863a",
+   "bytes": 293931,
    "units": 10
   },
   "astronomy-h": {
-   "sha256": "d7623e8a0bde644ff40ee991278bc3c61360d4fdc70d2c55320c4cc1035d6f34",
-   "bytes": 284320,
+   "sha256": "616f22318fa509957c6b9feae9929c441c04307ab098ff0a881d8fbf0c444560",
+   "bytes": 288407,
    "units": 10
   },
   "astronomy-i": {
-   "sha256": "06310e95e37b23906f9c89037925cc7b43f0d4170d2ee1ec580631919002fe2a",
-   "bytes": 175615,
+   "sha256": "a3b7c28a544b7e7a76cca3c5b941777f1cd4cfd2b8123890b74315944bde8883",
+   "bytes": 178264,
    "units": 6
   },
   "earth-a": {
-   "sha256": "29df9dee7790ba9cf225e14d838d08d7b8459a8f3e9f019dca7674b16a74c591",
-   "bytes": 226799,
+   "sha256": "00f28025412b39cf6022ba884dd9950745970b642261cea25c22ee2753dcdd37",
+   "bytes": 229893,
    "units": 8
   },
   "earth-b": {
-   "sha256": "54f86d5fe7143c4e71e05f6fc980dc486ffc97dc3dcb6431f550bb8feec15ab9",
-   "bytes": 271282,
+   "sha256": "19b1fb9990a86f491466ed538c29b7b6941ca8f9616ad89e5c144e8c08852ba0",
+   "bytes": 275236,
    "units": 10
   },
   "earth-c": {
-   "sha256": "3ca927798e1ad0f42743e95268e6b67a5c456c3c49112b81b0751f3ed1fd4fc2",
-   "bytes": 388782,
+   "sha256": "7276743c24c03b41a3feaa747dde4561e2db1b8d689fc7c730f248b4125bcf4f",
+   "bytes": 394670,
    "units": 14
   },
   "earth-d": {
-   "sha256": "7a506869876354b0b53165a85fe34737d28eac00a3f067be89df398c34b91da0",
-   "bytes": 170897,
+   "sha256": "e059f85179aba8c94832c269648113ac87ec1fe7c6d918626cb4b0b4b0d1148b",
+   "bytes": 173446,
    "units": 6
   },
   "earth-e": {
-   "sha256": "a6f9887614025f5164dbf7532c387e18bf859eed9383a7af809c77a1efdf4230",
-   "bytes": 265341,
+   "sha256": "5cb937a34a5640e98f8a31da09daa0723ab70ea2aaf972521fe9229753e6a260",
+   "bytes": 269569,
    "units": 10
   },
   "earth-f": {
-   "sha256": "d8eee2820e8374f1551cf97d12363887ad7277847ef69593e6beb1f6feb51e63",
-   "bytes": 294451,
+   "sha256": "98e8b026d8179aa079c36a3683138b75b2a74940144b12eec0264db596cc5d70",
+   "bytes": 298512,
    "units": 10
   },
   "earth-g": {
-   "sha256": "334bc6ebedfbd9d9c17caf815097d50adfe339ba5088b793b3f57f802ee027a4",
-   "bytes": 284879,
+   "sha256": "29e1dc312a085f1fb403f44d523371facbc2467ddce33b626b15592c4b8281d2",
+   "bytes": 288899,
    "units": 10
   },
   "earth-h": {
-   "sha256": "060fe4421ae0ebc2e1076c7b930b69975b5bc57d9fb0822f024ba980e87dd7c5",
-   "bytes": 287932,
+   "sha256": "756e95e110702f020d61a016d8a6c1d69db2dd83c03d9b52491b47fb7811fdf8",
+   "bytes": 292252,
    "units": 10
   },
   "earth-i": {
-   "sha256": "0e37a4bf9e558568f5ca8bfbcf4ed1eb06101c78ec102eed8d9bbc75534099f9",
-   "bytes": 236047,
+   "sha256": "1338614f06fd9a89afee1e6a6020d52f289aabf67402256f2272401ec41dc40c",
+   "bytes": 239332,
    "units": 8
   },
   "earth-j": {
-   "sha256": "eba7ff0d38c3f6a8d548c562de709f6f12cd8a318298e53a4db9d2e238e65e70",
-   "bytes": 165116,
+   "sha256": "2ef63f50bbb57c934bf72925bbbc8cdb8c0112cb53b56640deae6cb854a0749e",
+   "bytes": 167425,
    "units": 5
   },
   "sources": {
@@ -2239,7 +2239,7 @@ export const EARTH_ASTRONOMY_UNIT_META: EarthAstronomyUnitMeta[] = [
   "accelerated": true,
   "hours": 3,
   "question": "What do mass and radius together reveal about interiors, and why is there a valley between rocky planets and sub-Neptunes?",
-  "summary": "Mass-radius relations separate rocky, water-rich, and gas-enveloped planets only probabilistically because interiors degenerate. The radius valley near 1.5-2 Earth radii is widely interpreted as a record of atmospheric loss sculpting small planets over billions of years — a leading explanation, with formation-based alternatives still in play.",
+  "summary": "Mass-radius relations separate rocky, water-rich, and gas-enveloped planets only probabilistically, because different interior compositions can produce the same measured mass and radius. The radius valley near 1.5-2 Earth radii is widely interpreted as a record of atmospheric loss sculpting small planets over billions of years — a leading explanation, with formation-based alternatives still in play.",
   "cardCount": 10,
   "quizCount": 8
  },

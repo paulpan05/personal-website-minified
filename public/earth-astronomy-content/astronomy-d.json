@@ -313,7 +313,12 @@
      "kind": "profile",
      "spec": "Axes: x radius 0 to 1 solar radii; y temperature kelvin log scale and density g/cm3 log scale, dual series by log-linear interpolation through schematic standard-model anchor points (r/R, T, density): (0, 15.7 MK, 150 g/cm3), (0.25, 7 MK, 30), (0.5, 3.5 MK, 2), (0.71, 2.2 MK, 0.2), (0.9, 0.5 MK, 0.002), (1.0, 5770 K, 2×10^-7). Anchors are order-of-magnitude model values, not a tabulated model. Shade core, radiative zone, convective envelope with boundary error band ±0.01 R.",
      "caption": "Temperature and density plunge outward; transport switches from radiation to convection at 0.71 R. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic profile figure — Solar interior profile: Temperature and density plunge outward; transport switches from radiation to convection at 0.71 R."
+     "alt": "Schematic profile figure — Solar interior profile: Temperature and density plunge outward; transport switches from radiation to convection at 0.71 R.",
+     "labels": {
+      "x": "Radius (solar radii)",
+      "y": "Temperature (K) and density (g/cm³), log scales",
+      "series": "Core, radiative zone and convective envelope; boundary at 0.71 solar radii"
+     }
     },
     {
      "id": "d2",
@@ -321,7 +326,12 @@
      "kind": "plot",
      "spec": "Axes: x central temperature relative to standard 0.95 to 1.05; y neutrino flux relative to standard, log scale. Computed power laws: proton-proton flux exponent -1.2 approx via luminosity constraint, beryllium-7 exponent 10, boron-8 exponent 24. Mark measurement uncertainty bands illustrative 3-10 percent.",
      "caption": "Rare branches are steep core thermometers; total flux anchors fusion rate. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic plot figure — Neutrino branch temperature sensitivity: Rare branches are steep core thermometers; total flux anchors fusion rate."
+     "alt": "Schematic plot figure — Neutrino branch temperature sensitivity: Rare branches are steep core thermometers; total flux anchors fusion rate.",
+     "labels": {
+      "x": "Central temperature relative to standard model",
+      "y": "Neutrino flux relative to standard model (log scale)",
+      "series": "Proton–proton, beryllium-7 and boron-8 neutrino branches"
+     }
     }
    ],
    "code": null,
@@ -1086,7 +1096,12 @@
      "kind": "plot",
      "spec": "Axes: x time years 0 to 33 covering three cycles; y emergence latitude -40 to 40 degrees. Schematic generated points, not observations: 60 points per cycle per hemisphere at deterministic pseudo-random times (seed 11), latitude magnitude = 32 - 26×(cycle phase) degrees plus Gaussian scatter of 4 degrees, polarity colour alternating by cycle, point size proportional to a drawn spot area. Declare schematic in the figure caption.",
      "caption": "Schematic butterfly diagram: spots migrate equatorward each cycle while polarity reverses, giving a 22-year magnetic period. Values are illustrative, not a measured dataset.",
-     "alt": "Schematic plot figure — Butterfly diagram schematic: Schematic butterfly diagram: spots migrate equatorward each cycle while polarity reverses, giving a 22-year magnetic period."
+     "alt": "Schematic plot figure — Butterfly diagram schematic: Schematic butterfly diagram: spots migrate equatorward each cycle while polarity reverses, giving a 22-year magnetic period.",
+     "labels": {
+      "x": "Time (years, three cycles)",
+      "y": "Sunspot emergence latitude (degrees)",
+      "series": "Spots migrate equatorward each cycle; magnetic polarity alternates"
+     }
     },
     {
      "id": "d2",
@@ -1094,7 +1109,12 @@
      "kind": "profile",
      "spec": "Axes: x heliocentric distance 1 to 10 solar radii, log scale; left y temperature kelvin, log scale, through anchor points (1.0 R, 5770 K), (1.01 R, 20000 K chromosphere), (1.05 R, 500000 K transition region), (1.5 R, 1.5 MK corona), (10 R, 1 MK), log-linear interpolation; right y wind speed km/s, schematic Parker-like curves v = v_inf sqrt(1-exp(-(r/R-1)/2)) with v_inf = 400 slow and 700 fast. Mark chromosphere and transition region.",
      "caption": "Temperature rises outward into corona while wind accelerates along open field lines. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic profile figure — Coronal temperature and wind speed profile: Temperature rises outward into corona while wind accelerates along open field lines."
+     "alt": "Schematic profile figure — Coronal temperature and wind speed profile: Temperature rises outward into corona while wind accelerates along open field lines.",
+     "labels": {
+      "x": "Heliocentric distance (solar radii, log scale)",
+      "y": "Temperature (K, log scale) and wind speed (km/s)",
+      "series": "Photosphere, chromosphere, transition region, corona; slow and fast wind"
+     }
     }
    ],
    "code": {
@@ -1857,7 +1877,12 @@
      "kind": "hr",
      "spec": "Computed plot: x-axis effective temperature 2,500–40,000 K, logarithmic, decreasing left to right; y-axis luminosity 10⁻⁴–10⁶ L☉, logarithmic. Series: main-sequence band from (40,000 K, 10⁵ L☉) to (2,600 K, 10⁻⁴ L☉); giant branch near 3,500–5,000 K, 10²–10⁴ L☉; white-dwarf sequence 5,000–20,000 K, 10⁻⁴–10⁻² L☉; dashed constant-radius lines R = 0.01, 1, 10, 100 R☉ from L/L☉ = (R/R☉)²(T/5,772 K)⁴. Mark Sun at (5,772 K, 1 L☉).",
      "caption": "Sequences are separated mainly by radius and mass: giants large and luminous, white dwarfs small and faint, main sequence a mass ladder.",
-     "alt": "Schematic hr figure — HR diagram with constant-radius lines: Sequences are separated mainly by radius and mass: giants large and luminous, white dwarfs small and faint, main sequence a mass ladder."
+     "alt": "Schematic hr figure — HR diagram with constant-radius lines: Sequences are separated mainly by radius and mass: giants large and luminous, white dwarfs small and faint, main sequence a mass ladder.",
+     "labels": {
+      "x": "Effective temperature (K, decreasing rightward, log scale)",
+      "y": "Luminosity (solar luminosities, log scale)",
+      "series": "Main sequence, giant branch, white dwarfs; constant-radius lines; Sun marked"
+     }
     },
     {
      "id": "d2",
@@ -1865,7 +1890,12 @@
      "kind": "plot",
      "spec": "Computed plot: x-axis luminosity 10⁻³–10⁴ L☉, logarithmic; y-axis surveyed volume relative to a 1 L☉ star in a magnitude-limited survey, V ∝ L³ᐟ², logarithmic, normalised to 1 at 1 L☉. Annotate 100 L☉ → 1,000× volume. Second series: volume-limited sample, flat line at the stated completeness volume.",
      "caption": "Magnitude-limited diagrams massively over-represent luminous stars; point density is not space density.",
-     "alt": "Schematic plot figure — Selection volume versus luminosity: Magnitude-limited diagrams massively over-represent luminous stars; point density is not space density."
+     "alt": "Schematic plot figure — Selection volume versus luminosity: Magnitude-limited diagrams massively over-represent luminous stars; point density is not space density.",
+     "labels": {
+      "x": "Luminosity (solar luminosities, log scale)",
+      "y": "Surveyed volume relative to a Sun-like star (log scale)",
+      "series": "Magnitude-limited survey volume grows as luminosity to the three-halves"
+     }
     }
    ],
    "practice": {
@@ -2615,7 +2645,12 @@
      "kind": "plot",
      "spec": "Computed plot: x-axis orbital phase 0-1; y-axis radial velocity -80 to +80 km/s; systemic velocity gamma = 0. Series: star 1 circular K1 = 50 km/s sine; star 2 circular K2 = 75 km/s anti-phase sine; star 1 eccentric e = 0.4, same K1, computed from the Kepler equation with v_r = K1 [cos(nu + omega) + e cos omega], argument of periastron omega = 0 degrees and periastron passage at phase 0.25, giving a sharp maximum near +70 km/s at periastron and a shallow minimum near -30 km/s at apastron. Declare e, omega and gamma on the plot; zero line marked.",
      "caption": "Anti-phase amplitudes give the mass ratio; eccentricity visibly breaks the sine shape.",
-     "alt": "Schematic plot figure — Radial-velocity curves, circular and eccentric: Anti-phase amplitudes give the mass ratio; eccentricity visibly breaks the sine shape."
+     "alt": "Schematic plot figure — Radial-velocity curves, circular and eccentric: Anti-phase amplitudes give the mass ratio; eccentricity visibly breaks the sine shape.",
+     "labels": {
+      "x": "Orbital phase",
+      "y": "Radial velocity (km/s)",
+      "series": "Two stars in anti-phase; eccentric orbit breaks the sine shape"
+     }
     },
     {
      "id": "d2",
@@ -2623,7 +2658,12 @@
      "kind": "plot",
      "spec": "Computed plot: x-axis phase 0–1; y-axis normalised flux 0.55–1.02. Toy model: R₁=1.5 R☉, R₂=1.0 R☉, surface-brightness ratio 0.5, inclination 89°, limb darkening neglected and declared; primary eclipse at phase 0 depth to flux ≈0.64 (blocked area πR₂² of total π(R₁²+0.5R₂²)), secondary at phase 0.5 to ≈0.82, durations from (R₁+R₂)/a with a=25 R☉. Annotate flat bottom if total.",
      "caption": "Eclipse depths encode area and surface-brightness ratios; duration encodes radii over separation. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic plot figure — Eclipsing-binary light curve geometry: Eclipse depths encode area and surface-brightness ratios; duration encodes radii over separation."
+     "alt": "Schematic plot figure — Eclipsing-binary light curve geometry: Eclipse depths encode area and surface-brightness ratios; duration encodes radii over separation.",
+     "labels": {
+      "x": "Orbital phase",
+      "y": "Normalised flux",
+      "series": "Primary eclipse at phase 0 and secondary eclipse at phase 0.5"
+     }
     }
    ],
    "practice": {
@@ -3374,7 +3414,12 @@
      "kind": "profile",
      "spec": "Computed plot: x-axis radius 0–1 R☉; twin series on logarithmic axes: density from 150 g/cm³ at centre to 2×10⁻⁷ g/cm³ at photosphere, temperature from 1.57×10⁷ K to 5,772 K, pressure from 2.5×10¹⁶ Pa downward. Use standard-model-like tabulated anchor points (r/R, T, rho): (0,1.57e7,150),(0.25,7e6,20),(0.5,3.4e6,1.5),(0.71,2.2e6,0.2),(0.9,5e5,0.005),(1,5772,2e-7); interpolate smoothly, log y-axes labelled with units.",
      "caption": "Density, temperature and pressure all plunge outward; most mass sits in the inner half by radius.",
-     "alt": "Schematic profile figure — Solar interior profiles: Density, temperature and pressure all plunge outward; most mass sits in the inner half by radius."
+     "alt": "Schematic profile figure — Solar interior profiles: Density, temperature and pressure all plunge outward; most mass sits in the inner half by radius.",
+     "labels": {
+      "x": "Radius (solar radii)",
+      "y": "Density, temperature and pressure (log scales)",
+      "series": "Solar interior profiles from centre to photosphere"
+     }
     },
     {
      "id": "d2",
@@ -3382,7 +3427,12 @@
      "kind": "profile",
      "spec": "Computed plot: x-axis dimensionless radius ξ 0–7; y-axis θ(ξ), density proportional to θⁿ, 0–1. Series for n=0 (analytic parabola to ξ=√6), n=1 (sin ξ/ξ to ξ=π), n=1.5 (first zero ξ≈3.65), n=3 (first zero ξ≈6.90), integrated from Lane–Emden equation with θ(0)=1, θ′(0)=0. Mark first zeros.",
      "caption": "Higher polytropic index means stronger central concentration and larger dimensionless radius.",
-     "alt": "Schematic profile figure — Lane–Emden polytrope profiles: Higher polytropic index means stronger central concentration and larger dimensionless radius."
+     "alt": "Schematic profile figure — Lane–Emden polytrope profiles: Higher polytropic index means stronger central concentration and larger dimensionless radius.",
+     "labels": {
+      "x": "Dimensionless radius ξ",
+      "y": "Polytrope function θ(ξ)",
+      "series": "Polytropic indices n = 0, 1, 1.5 and 3; first zeros marked"
+     }
     }
    ],
    "practice": {
@@ -4128,7 +4178,12 @@
      "kind": "plot",
      "spec": "Computed plot: x-axis central temperature 1.0–3.0×10⁷ K, logarithmic; y-axis energy generation rate normalised to equality at 1.7×10⁷ K, logarithmic. Series: pp ∝ (T/1.7×10⁷ K)⁴, CNO ∝ (T/1.7×10⁷ K)¹⁷, both at solar composition and fixed density, declared. Mark Sun at 1.57×10⁷ K on pp-dominated side; shade CNO-dominant region above crossover.",
      "caption": "CNO's far steeper temperature dependence produces a sharp crossover near 1.7×10⁷ K.",
-     "alt": "Schematic plot figure — pp versus CNO energy generation versus temperature: CNO's far steeper temperature dependence produces a sharp crossover near 1.7×10⁷ K."
+     "alt": "Schematic plot figure — pp versus CNO energy generation versus temperature: CNO's far steeper temperature dependence produces a sharp crossover near 1.7×10⁷ K.",
+     "labels": {
+      "x": "Central temperature (K, log scale)",
+      "y": "Energy generation rate, normalised at crossover (log scale)",
+      "series": "Proton–proton chain and CNO cycle; Sun marked"
+     }
     },
     {
      "id": "d2",
@@ -4136,7 +4191,12 @@
      "kind": "plot",
      "spec": "Computed plot: x-axis particle energy 0–30 keV; y-axis relative probability, logarithmic. Series: Maxwell–Boltzmann tail exp(−E/kT) at T=1.5×10⁷ K (kT≈1.3 keV), tunnelling factor exp(−√(E_G/E)) for p+p with Gamow energy E_G≈493 keV, and their product peaking near 6 keV. Annotate Coulomb barrier scale far above the window.",
      "caption": "Fusion samples a narrow Gamow window where thermal tail and tunnelling probability compromise.",
-     "alt": "Schematic plot figure — Gamow window: Fusion samples a narrow Gamow window where thermal tail and tunnelling probability compromise."
+     "alt": "Schematic plot figure — Gamow window: Fusion samples a narrow Gamow window where thermal tail and tunnelling probability compromise.",
+     "labels": {
+      "x": "Particle energy (keV)",
+      "y": "Relative probability (log scale)",
+      "series": "Maxwell–Boltzmann tail, tunnelling factor and their Gamow-window product"
+     }
     }
    ],
    "practice": {
@@ -4879,7 +4939,12 @@
      "kind": "profile",
      "spec": "Computed plot: x-axis radius 0–1 R; y-axis logarithmic gradient ∇ 0.05–1. Series: Sun-like star ∇_rad rising from ~0.15 in core to >0.4 beyond r=0.71 R, ∇_ad≈0.4 with dips to ~0.1 in ionisation zones near surface; massive star ∇_rad>0.4 inside r<0.25 R (convective core), below outside. Shade convective regions where ∇_rad>∇_ad. Schematic profiles declared, anchored at solar convection-zone base 0.713 R☉.",
      "caption": "Where the radiative gradient exceeds the adiabatic, convection takes over: envelope for Sun-like, core for massive stars. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic profile figure — Radiative versus adiabatic gradient in two stars: Where the radiative gradient exceeds the adiabatic, convection takes over: envelope for Sun-like, core for massive stars."
+     "alt": "Schematic profile figure — Radiative versus adiabatic gradient in two stars: Where the radiative gradient exceeds the adiabatic, convection takes over: envelope for Sun-like, core for massive stars.",
+     "labels": {
+      "x": "Radius (stellar radii)",
+      "y": "Temperature gradient ∇ (log scale)",
+      "series": "Radiative and adiabatic gradients for Sun-like and massive stars; convective regions shaded"
+     }
     },
     {
      "id": "d2",
@@ -4887,7 +4952,12 @@
      "kind": "plot",
      "spec": "Computed plot: x-axis temperature 10⁴–10⁸ K logarithmic; y-axis opacity κ in cm²/g logarithmic, at stated fixed density ρ=1 g/cm³ declared; schematic shapes only, not opacity-table values. Series: Kramers bound-free/free-free κ∝T⁻³·⁵ normalised to 1 cm²/g at 10⁶ K for shape comparison, drawn only at and above about 10⁴ K where the gas is sufficiently ionised at the stated density; below that the Kramers extrapolation fails and H⁻ and molecular opacity take over in cool layers, not plotted at this density; electron scattering flat at κ≈0.34 cm²/g for solar composition; schematic iron opacity bump near 2×10⁵ K. Total as upper envelope.",
      "caption": "Scattering floors the opacity in hot interiors; Kramers processes and metal bumps dominate cooler interior layers, until H⁻ takes over near cool surfaces. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic plot figure — Opacity regimes versus temperature: Scattering floors the opacity in hot interiors; Kramers processes and metal bumps dominate cooler interior layers, until H⁻ takes over near cool surfaces."
+     "alt": "Schematic plot figure — Opacity regimes versus temperature: Scattering floors the opacity in hot interiors; Kramers processes and metal bumps dominate cooler interior layers, until H⁻ takes over near cool surfaces.",
+     "labels": {
+      "x": "Temperature (K, log scale)",
+      "y": "Opacity κ (cm²/g, log scale)",
+      "series": "Kramers opacity, electron scattering floor and iron opacity bump"
+     }
     }
    ],
    "practice": {
@@ -5635,7 +5705,12 @@
      "kind": "plot",
      "spec": "Computed plot: x-axis mass 0.1–60 M☉ logarithmic; y-axis lifetime 10⁶–10¹² yr logarithmic. Series: t=10 Gyr (M/M☉)⁻²·⁵ reference line; flattening variant above 20 M☉ through anchor points (20 M☉, 5 Myr) and (60 M☉, 3 Myr), approaching a few-Myr floor; mark Sun (1 M☉,10 Gyr), 2 M☉ (1.8 Gyr), 0.5 M☉ (~57 Gyr on reference scaling, declared as scaling estimate), 20 M☉ (~5 Myr region). Horizontal line at 13.8 Gyr labelled current age of universe, dated as standard cosmological value.",
      "caption": "Lifetime collapses with mass; below ~0.8 M☉ it exceeds the age of the universe.",
-     "alt": "Schematic plot figure — Main-sequence lifetime versus mass: Lifetime collapses with mass; below ~0.8 M☉ it exceeds the age of the universe."
+     "alt": "Schematic plot figure — Main-sequence lifetime versus mass: Lifetime collapses with mass; below ~0.8 M☉ it exceeds the age of the universe.",
+     "labels": {
+      "x": "Stellar mass (solar masses, log scale)",
+      "y": "Main-sequence lifetime (years, log scale)",
+      "series": "Lifetime scaling flattening for massive stars; age of the universe marked"
+     }
     },
     {
      "id": "d2",
@@ -5643,7 +5718,12 @@
      "kind": "hr",
      "spec": "Computed schematic HR diagram: x-axis effective temperature 3,000–10,000 K decreasing rightward, logarithmic; y-axis luminosity 10⁻²–10³ L☉ logarithmic. Series: main sequences at solar metallicity and at one-tenth solar metallicity, the latter shifted hotter/bluer by roughly 300–500 K at fixed luminosity in the 1–10 L☉ range, declared schematic from model-track behaviour; mark 1 M☉ points on each.",
      "caption": "Lower metallicity shifts the main sequence blueward at fixed mass and age. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic hr figure — Metallicity shift of the main sequence: Lower metallicity shifts the main sequence blueward at fixed mass and age."
+     "alt": "Schematic hr figure — Metallicity shift of the main sequence: Lower metallicity shifts the main sequence blueward at fixed mass and age.",
+     "labels": {
+      "x": "Effective temperature (K, decreasing rightward, log scale)",
+      "y": "Luminosity (solar luminosities, log scale)",
+      "series": "Main sequence at solar metallicity and at one-tenth solar metallicity"
+     }
     }
    ],
    "practice": {
@@ -6392,7 +6472,12 @@
      "kind": "plot",
      "spec": "Computed plot: x-axis number density 10²–10⁸ molecules/cm³ logarithmic; y-axis Jeans mass 10⁻²–10³ M☉ logarithmic. Series M_J ∝ T³ᐟ² n⁻¹ᐟ² for T=10, 20, 50 K with μ=2.3, normalised M_J≈2.9 M☉ at 10 K, 10⁴/cm³. Mark typical core (10 K, 10⁴/cm³) and diffuse cloud (15 K, 10²/cm³) points; horizontal line at 1 M☉.",
      "caption": "Cold dense gas has Jeans masses of a few solar masses; warm diffuse gas cannot collapse.",
-     "alt": "Schematic plot figure — Jeans mass across cloud conditions: Cold dense gas has Jeans masses of a few solar masses; warm diffuse gas cannot collapse."
+     "alt": "Schematic plot figure — Jeans mass across cloud conditions: Cold dense gas has Jeans masses of a few solar masses; warm diffuse gas cannot collapse.",
+     "labels": {
+      "x": "Number density (molecules/cm³, log scale)",
+      "y": "Jeans mass (solar masses, log scale)",
+      "series": "Gas at 10 K, 20 K and 50 K; typical core and diffuse cloud marked"
+     }
     },
     {
      "id": "d2",
@@ -6400,7 +6485,12 @@
      "kind": "budget",
      "spec": "Computed budget diagram: x-axis scale 0.05–50 pc logarithmic; y-axis energy density or equivalent velocity dispersion km/s logarithmic. Series: thermal sound speed 0.19 km/s flat at 10 K; turbulent dispersion σ≈0.5 km/s (L/1 pc)⁰·⁵ Larson-like scaling; Alfvén speed (magnetic wave speed) schematic 0.5–1 km/s band; gravitational virial velocity σ_vir=√(GM/R) for stated mass-size relation M=1,000 M☉ (R/10 pc)². Annotate where gravity exceeds support.",
      "caption": "Turbulence dominates support on cloud scales; thermal pressure matters inside cores. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic budget figure — Energy support versus scale in a cloud: Turbulence dominates support on cloud scales; thermal pressure matters inside cores."
+     "alt": "Schematic budget figure — Energy support versus scale in a cloud: Turbulence dominates support on cloud scales; thermal pressure matters inside cores.",
+     "labels": {
+      "x": "Cloud scale (pc, log scale)",
+      "y": "Velocity dispersion (km/s, log scale)",
+      "series": "Thermal, turbulent, magnetic and gravitational support against scale"
+     }
     }
    ],
    "practice": {
@@ -7171,7 +7261,15 @@
      "kind": "cross-section",
      "spec": "Schematic cross-section, not to linear scale: central protostar radius ~2 R☉ (greatly enlarged, declared), disk radius 100 AU with flaring h/r≈0.1, envelope radius 5,000 AU with density falling as r^-1.5, bipolar jet cones half-angle ~10° extending 0.1-1 pc at 200 km/s (beyond the plotted region, annotated with its length rather than drawn to scale), outflow cavity walls. Radial distance annotated logarithmically with labelled decade ticks at 1, 10, 100, 1,000 and 10,000 AU and no linear scale bar, since a single scale bar cannot be valid on a logarithmic radius; label accretion flow arrows in disk, infall arrows in envelope.",
      "caption": "Star, disk, envelope and jet form together; geometry channels accretion and escape of radiation. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic cross-section figure — Protostar, disk, envelope and jet schematic scales: Star, disk, envelope and jet form together; geometry channels accretion and escape of radiation."
+     "alt": "Schematic cross-section figure — Protostar, disk, envelope and jet schematic scales: Star, disk, envelope and jet form together; geometry channels accretion and escape of radiation.",
+     "labels": {
+      "parts": [
+       "Protostar (enlarged, not to scale)",
+       "Accretion disk, 100 AU",
+       "Infalling envelope, 5,000 AU",
+       "Bipolar jets and outflow cavity"
+      ]
+     }
     },
     {
      "id": "d2",
@@ -7179,7 +7277,12 @@
      "kind": "plot",
      "spec": "Computed plot: x-axis mass 0.01–100 M☉ logarithmic; y-axis dN/dlogM normalised to peak =1, logarithmic. Series: lognormal peak at 0.25 M☉ width 0.55 dex below 1 M☉ joined to power law dN/dM∝M⁻²·³⁵ (dN/dlogM∝M⁻¹·³⁵) above 1 M☉, continuous at 1 M☉. Mark brown-dwarf regime below 0.08 M☉ and massive-star regime above 10 M☉; annotate relative numbers.",
      "caption": "Low-mass stars dominate by number; the Salpeter tail makes massive stars rare.",
-     "alt": "Schematic plot figure — Initial mass function: Low-mass stars dominate by number; the Salpeter tail makes massive stars rare."
+     "alt": "Schematic plot figure — Initial mass function: Low-mass stars dominate by number; the Salpeter tail makes massive stars rare.",
+     "labels": {
+      "x": "Stellar mass (solar masses, log scale)",
+      "y": "Number per log mass interval, normalised (log scale)",
+      "series": "Lognormal peak near 0.25 solar masses; Salpeter power-law tail"
+     }
     }
    ],
    "practice": {
@@ -7930,7 +8033,12 @@
      "kind": "hr",
      "spec": "Computed schematic HR diagram: x-axis effective temperature 3,000–10,000 K decreasing rightward logarithmic; y-axis luminosity 10⁻²–10³ L☉ logarithmic. Series: tracks for 0.5, 1, 2 M☉ starting at large radius/high L, descending near-vertically (Hayashi) then turning left (Henyey) to main-sequence points; main-sequence band marked; age ticks at 0.1, 1, 10, 30 Myr along 1 M☉ track through approximate anchors (4,000 K, 10 L☉), (4,300 K, 3 L☉), (5,000 K, 1.2 L☉), (5,772 K, 1 L☉); 0.5 M☉ ends near (3,800 K, 0.05 L☉), 2 M☉ near (9,000 K, 16 L☉); declared schematic from standard track behaviour.",
      "caption": "Young stars contract down Hayashi tracks, then heat along Henyey tracks onto the main sequence. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic hr figure — Hayashi and Henyey tracks to the main sequence: Young stars contract down Hayashi tracks, then heat along Henyey tracks onto the main sequence."
+     "alt": "Schematic hr figure — Hayashi and Henyey tracks to the main sequence: Young stars contract down Hayashi tracks, then heat along Henyey tracks onto the main sequence.",
+     "labels": {
+      "x": "Effective temperature (K, decreasing rightward, log scale)",
+      "y": "Luminosity (solar luminosities, log scale)",
+      "series": "Hayashi and Henyey tracks for 0.5, 1 and 2 solar masses to the main sequence"
+     }
     },
     {
      "id": "d2",
@@ -7938,7 +8046,12 @@
      "kind": "spectrum",
      "spec": "Computed plot: x-axis wavelength 0.5–1,000 μm logarithmic; y-axis λF_λ normalised at 2.2 μm, logarithmic. Series: Class I rising to far-infrared peak near 100 μm; Class II flat-to-falling with 10 μm silicate feature schematic; Class III photospheric fall beyond near-infrared. Shade 2.2–10 μm interval used for spectral index α; annotate α ranges per class and example slopes in the shaded interval: Class I α≈+1, Class II α≈−1, Class III α≈−2.5.",
      "caption": "Infrared slope orders envelope, disk and photosphere dominance, subject to inclination and extinction. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic spectrum figure — Spectral energy distributions by class: Infrared slope orders envelope, disk and photosphere dominance, subject to inclination and extinction."
+     "alt": "Schematic spectrum figure — Spectral energy distributions by class: Infrared slope orders envelope, disk and photosphere dominance, subject to inclination and extinction.",
+     "labels": {
+      "x": "Wavelength (micrometres, log scale)",
+      "y": "λFλ normalised at 2.2 micrometres (log scale)",
+      "series": "Class I, II and III spectral energy distributions; spectral-index interval shaded"
+     }
     }
    ],
    "practice": {
@@ -8683,7 +8796,12 @@
      "kind": "hr",
      "spec": "Computed schematic HR diagram: x-axis effective temperature 3,000–10,000 K decreasing rightward logarithmic; y-axis luminosity 0.1–10⁴ L☉ logarithmic. Series: 1 M☉ metal-poor track from turnoff (~6,000 K, 3 L☉) across subgiant branch, up red-giant branch to tip (~3,800 K, 2,500 L☉), then horizontal branch near 50 L☉ spanning 5,000–10,000 K. Annotate energy source per segment: core H, shell H, flash, core He + shell H. Declared schematic anchored at stated luminosities.",
      "caption": "Shell burning climbs the giant branch; the flash resets the star to the horizontal branch. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic hr figure — Evolutionary track: turnoff to horizontal branch: Shell burning climbs the giant branch; the flash resets the star to the horizontal branch."
+     "alt": "Schematic hr figure — Evolutionary track: turnoff to horizontal branch: Shell burning climbs the giant branch; the flash resets the star to the horizontal branch.",
+     "labels": {
+      "x": "Effective temperature (K, decreasing rightward, log scale)",
+      "y": "Luminosity (solar luminosities, log scale)",
+      "series": "Turnoff, subgiant branch, red-giant branch, helium flash, horizontal branch"
+     }
     },
     {
      "id": "d2",
@@ -8691,7 +8809,12 @@
      "kind": "plot",
      "spec": "Computed plot: x-axis helium core mass 0.20–0.50 M☉; y-axis luminosity 1–10⁴ L☉ logarithmic. Series: schematic steep relation L∝M_c⁷ normalised to 2,500 L☉ at M_c=0.45 M☉, declared as illustrative exponent; mark tip at flash core mass; second series showing weak envelope-mass dependence as narrow band ±10%.",
      "caption": "Giant luminosity is set by core mass, capping at the flash and making the tip a distance indicator. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic plot figure — Core mass–luminosity on the red-giant branch: Giant luminosity is set by core mass, capping at the flash and making the tip a distance indicator."
+     "alt": "Schematic plot figure — Core mass–luminosity on the red-giant branch: Giant luminosity is set by core mass, capping at the flash and making the tip a distance indicator.",
+     "labels": {
+      "x": "Helium core mass (solar masses)",
+      "y": "Luminosity (solar luminosities, log scale)",
+      "series": "Steep core mass–luminosity relation; red-giant tip at the flash"
+     }
     }
    ],
    "practice": {
@@ -9436,7 +9559,12 @@
      "kind": "hr",
      "spec": "Computed schematic HR diagram: x-axis effective temperature 2,500–150,000 K decreasing rightward logarithmic; y-axis luminosity 10⁻²–10⁴·⁵ L☉ logarithmic. Series: AGB ascent to ~10⁴ L☉ at 3,000 K with thermal-pulse loops schematic; constant-luminosity heating track to 100,000 K; white-dwarf cooling descent. Mark planetary-nebula visibility window where T>30,000 K and envelope still dense, declared schematic.",
      "caption": "Envelope loss ends the AGB; the core heats, ionises ejecta, then cools as a white dwarf. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic hr figure — AGB to planetary nebula to white dwarf track: Envelope loss ends the AGB; the core heats, ionises ejecta, then cools as a white dwarf."
+     "alt": "Schematic hr figure — AGB to planetary nebula to white dwarf track: Envelope loss ends the AGB; the core heats, ionises ejecta, then cools as a white dwarf.",
+     "labels": {
+      "x": "Effective temperature (K, decreasing rightward, log scale)",
+      "y": "Luminosity (solar luminosities, log scale)",
+      "series": "AGB ascent, heating to planetary nebula, white-dwarf cooling"
+     }
     },
     {
      "id": "d2",
@@ -9444,7 +9572,12 @@
      "kind": "plot",
      "spec": "Computed plot: x-axis expansion velocity 10–50 km/s; y-axis age in years logarithmic 10³–10⁵. Series: age = r/v for nebular radii r=0.1, 0.3, 1.0 pc. Mark typical point 0.3 pc at 20 km/s ≈ 14,700 yr. Annotate visibility window roughly 10⁴ yr before dispersal and central-star fading.",
      "caption": "Expansion ages of order ten thousand years match nebular visibility lifetimes.",
-     "alt": "Schematic plot figure — Nebular expansion age and size: Expansion ages of order ten thousand years match nebular visibility lifetimes."
+     "alt": "Schematic plot figure — Nebular expansion age and size: Expansion ages of order ten thousand years match nebular visibility lifetimes.",
+     "labels": {
+      "x": "Expansion velocity (km/s)",
+      "y": "Nebular age (years, log scale)",
+      "series": "Nebular radii 0.1, 0.3 and 1.0 pc; visibility window marked"
+     }
     }
    ],
    "practice": {
@@ -10201,7 +10334,12 @@
      "kind": "plot",
      "spec": "Computed plot with illustrative anchors, not measured stars: x-axis mass 10–150 M☉ logarithmic; y-axis Eddington ratio Γ 0.01–1.5 logarithmic. Smooth log-log interpolation through illustrative (mass M☉, luminosity L☉) anchors (10, 1×10⁴), (20, 8×10⁴), (40, 5×10⁵), (80, 1.5×10⁶), (120, 2.5×10⁶), (150, 3.5×10⁶), giving Γ ≈ 0.03, 0.12, 0.38, 0.57, 0.63, 0.71 with L_Edd = 3.3×10⁴(M/M☉) L☉ on the pure-hydrogen electron-scattering scale; horizontal line Γ=1 labelled Eddington limit.",
      "caption": "Massive stars climb toward the Eddington limit, where envelopes inflate and erupt. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic plot figure — Eddington ratio across massive-star masses: Massive stars climb toward the Eddington limit, where envelopes inflate and erupt."
+     "alt": "Schematic plot figure — Eddington ratio across massive-star masses: Massive stars climb toward the Eddington limit, where envelopes inflate and erupt.",
+     "labels": {
+      "x": "Stellar mass (solar masses, log scale)",
+      "y": "Eddington ratio Γ (log scale)",
+      "series": "Massive stars climbing toward the Eddington limit at Γ = 1"
+     }
     },
     {
      "id": "d2",
@@ -10209,7 +10347,12 @@
      "kind": "plot",
      "spec": "Computed plot: x-axis luminosity 10⁵–10⁶·⁵ L☉ logarithmic; y-axis wind momentum Ṁv∞ in units of L/c, logarithmic 0.01–10. Series: O-star winds Ṁ=10⁻⁶ M☉/yr, v∞=2,000 km/s; Wolf–Rayet winds Ṁ=10⁻⁵ M☉/yr, v∞=2,000 km/s; horizontal line at ratio 1, single-scattering limit. Each series plots ratio Ṁv∞c/L from stated fixed Ṁ and v∞, falling as 1/L, with c=3×10⁵ km/s; the Wolf–Rayet series crosses ratio 1 near 10⁶ L☉ and falls to about 0.31 at 10⁶·⁵ L☉.",
      "caption": "In this fixed-rate illustration, dense Wolf–Rayet winds exceed single-scattering momentum below about a million solar luminosities, requiring multiple photon scattering there; the ratio falls below one at higher luminosity.",
-     "alt": "Schematic plot figure — Wind momentum versus photon momentum: In this fixed-rate illustration, dense Wolf–Rayet winds exceed single-scattering momentum below about a million solar luminosities, requiring multiple photon scattering there; the ratio falls below one at higher luminosity."
+     "alt": "Schematic plot figure — Wind momentum versus photon momentum: In this fixed-rate illustration, dense Wolf–Rayet winds exceed single-scattering momentum below about a million solar luminosities, requiring multiple photon scattering there; the ratio falls below one at higher luminosity.",
+     "labels": {
+      "x": "Luminosity (solar luminosities, log scale)",
+      "y": "Wind momentum in units of L/c (log scale)",
+      "series": "O-star and Wolf–Rayet winds against the single-scattering limit"
+     }
     }
    ],
    "practice": {
@@ -10963,7 +11106,12 @@
      "kind": "plot",
      "spec": "Scatter/line plot: x = log10(period in days) from -0.7 to 2.0, y = absolute visual magnitude from 1 to -7 (inverted). Series: classical Cepheid line M = -2.76 logP - 1.40 with shaded band of plus/minus 0.15 mag; RR Lyrae cluster near logP -0.3 to 0, M near 0.6 with 0.1 mag scatter; Type II Cepheid line offset 1.5 mag fainter. Mark a 10-day Cepheid at M = -4.16.",
      "caption": "Longer period means brighter for Cepheids, while RR Lyrae cluster at one luminosity; the three families must not be mixed.",
-     "alt": "Schematic plot figure — Period-luminosity relations: Longer period means brighter for Cepheids, while RR Lyrae cluster at one luminosity; the three families must not be mixed."
+     "alt": "Schematic plot figure — Period-luminosity relations: Longer period means brighter for Cepheids, while RR Lyrae cluster at one luminosity; the three families must not be mixed.",
+     "labels": {
+      "x": "log₁₀ period (days)",
+      "y": "Absolute visual magnitude (inverted)",
+      "series": "Classical Cepheids, Type II Cepheids and RR Lyrae stars"
+     }
     },
     {
      "id": "d2",
@@ -10971,7 +11119,12 @@
      "kind": "hr",
      "spec": "HR diagram: x = effective temperature 3000 to 10000 K decreasing rightward (log scale), y = luminosity 10 to 10^5 solar luminosities (log scale). Draw main sequence, red-giant branch, horizontal branch; shade instability strip as a near-vertical band near 5500-7500 K crossing both branches; annotate Cepheid and RR Lyrae locations.",
      "caption": "Pulsators live where the helium ionisation zone sits at the right depth: one strip, two very different populations.",
-     "alt": "Schematic hr figure — Instability strip on the HR diagram: Pulsators live where the helium ionisation zone sits at the right depth: one strip, two very different populations."
+     "alt": "Schematic hr figure — Instability strip on the HR diagram: Pulsators live where the helium ionisation zone sits at the right depth: one strip, two very different populations.",
+     "labels": {
+      "x": "Effective temperature (K, decreasing rightward, log scale)",
+      "y": "Luminosity (solar luminosities, log scale)",
+      "series": "Instability strip crossing the giant and horizontal branches"
+     }
     }
    ],
    "practice": {
@@ -11510,7 +11663,7 @@
      "title": "Mechanism",
      "bullets": [
       {
-       "text": "A cluster is useful because it controls variables. Its stars formed within a few million years from gas of one composition, so position in a colour-magnitude diagram is mostly a function of mass and age. Few other astronomical samples offer hundreds of stars with two of three key parameters held fixed.",
+       "text": "A cluster is useful because it controls variables. Its stars are modelled as forming within a few million years from gas of one composition — coevality and chemical homogeneity are modelling approximations, and most globular clusters are not chemically simple — so position in a colour-magnitude diagram is mostly a function of mass and age. Few other astronomical samples offer hundreds of stars with two of three key parameters held fixed.",
        "claimIds": [
         "C01"
        ],
@@ -11731,7 +11884,12 @@
      "kind": "hr",
      "spec": "Three panels sharing axes: x = B-V colour -0.4 to 1.6 mag (extending below zero for hot young stars), y = absolute visual magnitude 12 to -6 (inverted). Isochrones for ages 0.1, 1, and 12 Gyr at fixed metallicity, consistent with the toy lifetime law t = 10 Gyr (M/Msun)^-2.5 taught in this unit, giving turnoff masses 6.31, 2.51, and 0.93 solar masses respectively (realistic stellar-evolution grids depart from this elementary power law); mark turnoff, red-giant branch, horizontal branch on the oldest panel; add binary sequence 0.75 mag above main sequence.",
      "caption": "Colour–magnitude diagrams at 0.1, 1, and 12 Gyr with the B−V axis extending below zero for hot young stars. Turnoff masses 6.31, 2.51, and 0.93 solar masses follow the toy lifetime law t = 10 Gyr (M/M☉)^-2.5 used in this unit; realistic stellar models depart from that power law. As a cluster ages its turnoff retreats to fainter, redder stars; that retreat is the clock.",
-     "alt": "Schematic hr figure — Colour-magnitude diagrams at three ages: As a cluster ages its turnoff retreats to fainter, redder stars; that retreat is the clock."
+     "alt": "Schematic hr figure — Colour-magnitude diagrams at three ages: As a cluster ages its turnoff retreats to fainter, redder stars; that retreat is the clock.",
+     "labels": {
+      "x": "B−V colour (magnitudes)",
+      "y": "Absolute visual magnitude (inverted)",
+      "series": "Isochrones at 0.1, 1 and 12 Gyr; turnoffs, giant and horizontal branches"
+     }
     },
     {
      "id": "d2",
@@ -11739,7 +11897,12 @@
      "kind": "plot",
      "spec": "Plot: x = metallicity [Fe/H] from -2.5 to 0 dex, y = fitted age 3 to 30 Gyr, with the region above about 13.8 Gyr shaded and labelled physically excluded (older than the universe): contour values there are unconstrained mathematical solutions of the toy model, not candidate ages. Contours of constant turnoff colour from a toy model age proportional to 10^(-0.4[Fe/H]) normalised to 12 Gyr at [Fe/H] = -1.5; mark a photometry-only error ellipse elongated along a contour and a smaller ellipse after adding spectroscopic [Fe/H] plus/minus 0.05 dex.",
      "caption": "Age–metallicity degeneracy: photometry alone trades age against metallicity along a contour, while spectroscopy and parallax shrink the allowed region. Ages above about 13.8 Gyr are shaded as physically excluded — older than the universe — and contour values there are unconstrained mathematical solutions, not candidate ages.",
-     "alt": "Schematic plot figure — Age-metallicity degeneracy: Photometry alone trades age against metallicity; spectroscopy and parallax shrink the allowed region."
+     "alt": "Schematic plot figure — Age-metallicity degeneracy: Photometry alone trades age against metallicity; spectroscopy and parallax shrink the allowed region.",
+     "labels": {
+      "x": "Metallicity [Fe/H] (dex)",
+      "y": "Fitted age (Gyr)",
+      "series": "Constant turnoff-colour contours; ages above the universe's age excluded"
+     }
     }
    ],
    "practice": {
@@ -12195,7 +12358,7 @@
    "code": {
     "language": "python",
     "title": "Synthetic cluster colour-magnitude diagram",
-    "code": "import numpy as np\nrng=np.random.default_rng(3)\nN=800\nmass=0.3*(1+rng.pareto(1.35,N))       # Salpeter-like power law above 0.3 Msun\nage_gyr=4.0\nt_ms=10*mass**-2.5                     # main-sequence lifetime, Gyr\non_ms=t_ms>age_gyr\nL=mass**3.5                            # solar luminosities\nM=4.83-2.5*np.log10(L)                 # absolute visual magnitude\ncolour=0.65-0.55*np.log10(mass)+rng.normal(0,0.02,N)  # toy colour-mass relation\nprint(f'turnoff mass {(10/age_gyr)**0.4:.2f} Msun at {age_gyr} Gyr')\nprint(f'{on_ms.sum()} of {N} stars still on main sequence')\nprint(f'brightest MS star M_V = {M[on_ms].min():.2f}, colour {colour[on_ms][np.argmin(M[on_ms])]:.2f}')",
+    "code": "import numpy as np\nrng=np.random.default_rng(3)\nN=800\nmass=0.3*(1+rng.pareto(1.35,N))       # Salpeter-like power law above 0.3 Msun\nage_gyr=4.0\nt_ms=10*mass**-2.5                     # main-sequence lifetime, Gyr\non_ms=t_ms>age_gyr\nL=mass**3.5                            # solar luminosities\nM=4.83-2.5*np.log10(L)                 # bolometric magnitude approx. (visual needs a bolometric correction)\ncolour=0.65-0.55*np.log10(mass)+rng.normal(0,0.02,N)  # toy colour-mass relation\nprint(f'turnoff mass {(10/age_gyr)**0.4:.2f} Msun at {age_gyr} Gyr')\nprint(f'{on_ms.sum()} of {N} stars still on main sequence')\nprint(f'brightest MS star M_V = {M[on_ms].min():.2f}, colour {colour[on_ms][np.argmin(M[on_ms])]:.2f}')",
     "explanation": "A toy cluster shows the turnoff mass set by age through the lifetime-mass scaling."
    }
   }

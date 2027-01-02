@@ -170,7 +170,7 @@
        ]
       },
       {
-       "text": "On 14 September 2015 both LIGO detectors recorded GW150914, a chirp sweeping from about 35 to 150 hertz in a fifth of a second, consistent with black holes near 36 and 29 solar masses merging about 400 megaparsecs away. The waveform matched numerical-relativity predictions, opening gravitational-wave astronomy with a single unambiguous event.",
+       "text": "On 14 September 2015 both LIGO detectors recorded GW150914, a chirp whose inspiral sweeps from about 35 hertz up to about 150 hertz near peak amplitude in a fifth of a second (the full signal, including merger and ringdown, extends to roughly 250 hertz), consistent with black holes near 36 and 29 solar masses merging about 400 megaparsecs away. The waveform matched numerical-relativity predictions, opening gravitational-wave astronomy with a single unambiguous event.",
        "claimIds": [
         "C10"
        ],
@@ -299,7 +299,12 @@
      "kind": "plot",
      "spec": "Top: strain h (10^-21) vs time (s) -0.4 to 0.05, amplitude and frequency rising to merger then ringdown decay, computed from a schematic chirp formula with chirp mass 28 Msun; bottom: frequency (Hz, log scale declared) vs time track rising 30 to 150 Hz; label inspiral/merger/ringdown regions.",
      "caption": "Frequency and amplitude climb together; the phase track encodes chirp mass. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic plot figure — Chirp waveform and spectrogram: Frequency and amplitude climb together; the phase track encodes chirp mass."
+     "alt": "Schematic plot figure — Chirp waveform and spectrogram: Frequency and amplitude climb together; the phase track encodes chirp mass.",
+     "labels": {
+      "x": "Time from merger (seconds)",
+      "y": "Strain h (10⁻²¹) and frequency (Hz, log scale)",
+      "series": "Inspiral, merger and ringdown: amplitude and frequency climb together"
+     }
     },
     {
      "id": "d2",
@@ -307,7 +312,12 @@
      "kind": "plot",
      "spec": "x: frequency 5 to 5000 Hz, log scale declared; y: strain amplitude spectral density (1/sqrt(Hz)), log scale declared, 10^-24 to 10^-19; curves: seismic (steep low-f fall), thermal (mid bump), shot noise (rising high-f), total bucket minimum near 100 Hz at about 10^-23; schematic values labelled.",
      "caption": "Sensitivity is a bucket: seismic, thermal, and shot noise each own a frequency band. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic plot figure — Detector noise budget: Sensitivity is a bucket: seismic, thermal, and shot noise each own a frequency band."
+     "alt": "Schematic plot figure — Detector noise budget: Sensitivity is a bucket: seismic, thermal, and shot noise each own a frequency band.",
+     "labels": {
+      "x": "Frequency (Hz, log scale)",
+      "y": "Strain amplitude spectral density (per √Hz, log scale)",
+      "series": "Seismic, thermal and shot noise forming the sensitivity bucket near 100 Hz"
+     }
     }
    ],
    "code": {
@@ -318,7 +328,7 @@
    },
    "practice": {
     "title": "Measure a chirp mass",
-    "prompt": "A signal passes through gravitational-wave frequency f = 60 Hz with frequency derivative fdot = 410 Hz/s. Using the leading-order chirp relation, compute the detector-frame chirp mass in solar masses. Constants: G = 6.67430e-11 SI, c = 299792458 m/s, solar mass 1.98847e30 kg. (The code demonstration above uses different input values; do not copy its result.)",
+    "prompt": "A signal passes through gravitational-wave frequency f = 60 Hz with frequency derivative fdot = 410 Hz/s. Using the leading-order chirp relation, compute the detector-frame chirp mass in solar masses. Constants: G = 6.67430e-11 SI, c = 299792458 m/s, solar mass 1.98847e30 kg.",
     "checker": {
      "type": "numeric",
      "expected": 25.0,
@@ -1088,7 +1098,12 @@
      "kind": "plot",
      "spec": "x: primary black-hole mass 5 to 140 Msun; y: merger rate density (arbitrary units, log scale declared); curve: peak near 10 Msun, power-law fall with Gaussian pile-up near 35 Msun on the falling slope and suppression above about 50 Msun into a shaded pair-instability gap 50-120; annotate selection bias toward high mass; label schematic population model, not catalogue data.",
      "caption": "The mass spectrum has structure—a pile-up and a high-mass suppression—that stellar evolution must explain. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic plot figure — Primary mass spectrum schematic: The mass spectrum has structure—a pile-up and a high-mass suppression—that stellar evolution must explain."
+     "alt": "Schematic plot figure — Primary mass spectrum schematic: The mass spectrum has structure—a pile-up and a high-mass suppression—that stellar evolution must explain.",
+     "labels": {
+      "x": "Primary black-hole mass (solar masses)",
+      "y": "Merger rate density (arbitrary units, log scale)",
+      "series": "Peak near 10 solar masses, pile-up near 35, pair-instability gap shaded"
+     }
     },
     {
      "id": "d2",
@@ -1096,7 +1111,12 @@
      "kind": "plot",
      "spec": "x: number of sirens 1 to 1000, log scale declared; y: fractional H0 uncertainty percent 0.5 to 30, log scale declared; curve 20%/sqrt(N) for well-measured sirens, matching the text; horizontal lines at 8% (size of the early-versus-local gap, not an arbitration threshold: crossing it near N = 6 does not settle the disagreement) and 2% (reached near N = 100); mark both crossings.",
      "caption": "Two-percent siren precision needs of order a hundred good sirens at 20 percent per-event precision; merely crossing the 8 percent gap size does not arbitrate it.",
-     "alt": "Schematic plot figure — Siren H0 precision vs event number: Two-percent siren precision needs of order a hundred good sirens at 20 percent per-event precision; merely crossing the 8 percent gap size does not arbitrate it."
+     "alt": "Schematic plot figure — Siren H0 precision vs event number: Two-percent siren precision needs of order a hundred good sirens at 20 percent per-event precision; merely crossing the 8 percent gap size does not arbitrate it.",
+     "labels": {
+      "x": "Number of standard sirens (log scale)",
+      "y": "Fractional H₀ uncertainty (%, log scale)",
+      "series": "Precision improving as 20%/√N; 8% gap size and 2% lines marked"
+     }
     }
    ],
    "code": {
@@ -1918,7 +1938,12 @@
      "kind": "timeline",
      "spec": "x: log time since merger (s) from 10^-1 to 10^8, log scale declared; merger t = 0 shown as a labelled origin arrow at the left edge, not as a point on the log axis; markers: GRB 170817A +1.7 s, kilonova found about 11 h (about 4 x 10^4 s), X-ray/radio rise to about 150 d (about 1.3 x 10^7 s), VLBI motion about 230 d (about 2.0 x 10^7 s); annotate messenger and facility class for each; values as reported for the 2017 event.",
      "caption": "Waves, gamma rays, kilonova, and afterglow arrived on timescales from seconds to months.",
-     "alt": "Schematic timeline figure — GW170817 multi-messenger timeline: Waves, gamma rays, kilonova, and afterglow arrived on timescales from seconds to months."
+     "alt": "Schematic timeline figure — GW170817 multi-messenger timeline: Waves, gamma rays, kilonova, and afterglow arrived on timescales from seconds to months.",
+     "labels": {
+      "x": "Time since merger (seconds, log scale)",
+      "y": "Messenger",
+      "series": "Gamma-ray burst, kilonova, X-ray and radio afterglow, VLBI motion"
+     }
     },
     {
      "id": "d2",
@@ -1926,7 +1951,12 @@
      "kind": "spectrum",
      "spec": "x: wavelength 300 to 2500 nm, log scale declared; y: relative flux (arbitrary units); curves at 1 d (blue peak), 3 d (intermediate), 7 d (red/infrared peak) computed as blackbody-like curves with falling temperature 8000 K to 3000 K plus high red opacity; label schematic, broad features not shown.",
      "caption": "The kilonova reddened within days as lanthanide-rich ejecta dominated, unlike ordinary supernovae. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic spectrum figure — Kilonova colour evolution schematic: The kilonova reddened within days as lanthanide-rich ejecta dominated, unlike ordinary supernovae."
+     "alt": "Schematic spectrum figure — Kilonova colour evolution schematic: The kilonova reddened within days as lanthanide-rich ejecta dominated, unlike ordinary supernovae.",
+     "labels": {
+      "x": "Wavelength (nm, log scale)",
+      "y": "Relative flux",
+      "series": "Kilonova at 1, 3 and 7 days reddening as temperature falls"
+     }
     }
    ],
    "code": null,
@@ -2734,7 +2764,12 @@
      "kind": "plot",
      "spec": "x: days since peak -20 to 100, symlog or broken axis declared; y: magnitude offset from peak 0 to 6 (fainter downward, labelled); curves: Type Ia (rise 18 d, decline 0.1 mag/d), core-collapse plateau, kilonova (peak 1 d, fade ~1 mag/d), GRB afterglow power-law, tidal disruption (slow, months); schematic templates labelled.",
      "caption": "Timescale and decline rate separate transient classes before spectra exist. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic plot figure — Transient light-curve zoo: Timescale and decline rate separate transient classes before spectra exist."
+     "alt": "Schematic plot figure — Transient light-curve zoo: Timescale and decline rate separate transient classes before spectra exist.",
+     "labels": {
+      "x": "Days since peak",
+      "y": "Magnitude offset from peak (fainter downward)",
+      "series": "Type Ia, core-collapse plateau, kilonova, GRB afterglow, tidal disruption"
+     }
     },
     {
      "id": "d2",
@@ -2742,7 +2777,12 @@
      "kind": "plot",
      "spec": "x: g-r colour -0.5 to 2.0 mag; y: absolute magnitude -22 to -12 (brighter up, labelled); tracks: Type Ia loop, kilonova fast redward dive, superluminous supernova bright blue, tidal disruption blue nuclear; arrows show time direction; schematic tracks labelled.",
      "caption": "Colour evolution plus peak luminosity classify transients that single-band light curves confuse. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic plot figure — Colour-magnitude evolution: Colour evolution plus peak luminosity classify transients that single-band light curves confuse."
+     "alt": "Schematic plot figure — Colour-magnitude evolution: Colour evolution plus peak luminosity classify transients that single-band light curves confuse.",
+     "labels": {
+      "x": "g−r colour (magnitudes)",
+      "y": "Absolute magnitude (brighter upward)",
+      "series": "Type Ia loop, kilonova redward dive, superluminous supernova, tidal disruption"
+     }
     }
    ],
    "code": {
@@ -3499,7 +3539,12 @@
      "kind": "plot",
      "spec": "x: parameter H0 (km/s/Mpc) 55 to 85; y: probability density (arbitrary units); curves computed as Gaussians: prior mean 70 sd 5, likelihood mean 73 sd 1, posterior mean 72.9 sd 0.98; shade posterior 68% credible interval; annotate precision weighting.",
      "caption": "A precise measurement overwhelms a broad prior; posterior sits near the likelihood. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic plot figure — Prior, likelihood, posterior: A precise measurement overwhelms a broad prior; posterior sits near the likelihood."
+     "alt": "Schematic plot figure — Prior, likelihood, posterior: A precise measurement overwhelms a broad prior; posterior sits near the likelihood.",
+     "labels": {
+      "x": "Parameter H₀ (km/s/Mpc)",
+      "y": "Probability density (arbitrary units)",
+      "series": "Broad prior, precise likelihood and posterior with 68% credible interval"
+     }
     },
     {
      "id": "d2",
@@ -3507,7 +3552,12 @@
      "kind": "plot",
      "spec": "x: luminosity (arbitrary units, log scale declared) 0.1 to 100; y: number density (arbitrary units, log scale declared); curves: true population power law, detected sample with flux-limit cutoff suppressing low luminosity and boosting mean; annotate Malmquist bias direction; schematic.",
      "caption": "Flux limits distort the detected population; inference must normalise by detection probability. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic plot figure — Selection bias in a flux-limited sample: Flux limits distort the detected population; inference must normalise by detection probability."
+     "alt": "Schematic plot figure — Selection bias in a flux-limited sample: Flux limits distort the detected population; inference must normalise by detection probability.",
+     "labels": {
+      "x": "Luminosity (arbitrary units, log scale)",
+      "y": "Number density (arbitrary units, log scale)",
+      "series": "True population against flux-limited detected sample; Malmquist bias marked"
+     }
     }
    ],
    "code": {
@@ -4259,7 +4309,17 @@
      "kind": "timeline",
      "spec": "Horizontal flow boxes: sharp question -> pinned release + recorded query -> cuts with surviving counts -> completeness/selection model -> inference with uncertainty budget -> scoped conclusion + reproducible package; under each box the artefact recorded (dated notebook, release id, code commit, injection results, posterior, archive DOI); annotate failure mode each stage prevents.",
      "caption": "Each stage records an artefact; skipping one breaks reproducibility or scope.",
-     "alt": "Schematic timeline figure — Investigation pipeline with provenance: Each stage records an artefact; skipping one breaks reproducibility or scope."
+     "alt": "Schematic timeline figure — Investigation pipeline with provenance: Each stage records an artefact; skipping one breaks reproducibility or scope.",
+     "labels": {
+      "parts": [
+       "Sharp question",
+       "Pinned release and recorded query",
+       "Cuts with surviving counts",
+       "Completeness and selection model",
+       "Inference with uncertainty budget",
+       "Scoped conclusion and reproducible package"
+      ]
+     }
     },
     {
      "id": "d2",
@@ -4267,7 +4327,12 @@
      "kind": "plot",
      "spec": "x: planet radius (Earth radii) 1 to 10, log scale declared; y: completeness 0 to 1; curve rising from 0.1 at 1 R_earth to 0.85 at 4 R_earth to 0.95 at 10, computed from a logistic function; shade region below completeness 0.2 labelled corrections unreliable; mark worked example 850/1000 = 0.85.",
      "caption": "Population statements need measured completeness; where it is low, corrections explode.",
-     "alt": "Schematic plot figure — Completeness correction miniature: Population statements need measured completeness; where it is low, corrections explode."
+     "alt": "Schematic plot figure — Completeness correction miniature: Population statements need measured completeness; where it is low, corrections explode.",
+     "labels": {
+      "x": "Planet radius (Earth radii, log scale)",
+      "y": "Detection completeness",
+      "series": "Completeness rising with radius; corrections unreliable below 0.2"
+     }
     }
    ],
    "code": {

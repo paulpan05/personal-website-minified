@@ -1,16 +1,16 @@
 import type { UnitDiagram } from '@/lib/earth-astronomy/types'
 
 /**
- * Original schematic SVG for a diagram. The internal spec is compose
- * data (axes, units, series, values) and is never rendered to
- * students — not even as in-figure label fragments, which previously
- * truncated spec sentences into unreadable partial text. In-figure
- * text is therefore only complete, finished wording: the diagram
- * title wrapped in full (never truncated), complete generic axis /
- * part labels, and a schematic notice. The finished caption under
- * the figure carries the data description; the alt field is the
+ * Original schematic SVG for a diagram. In-figure text is finished,
+ * figure-specific wording from the diagram's authored labels: real
+ * axis quantities with units and a series/legend line for axis
+ * figures, or the actual named parts/stages for layout figures.
+ * Generic placeholder labels are banned by the content gates.
+ * The internal spec is
+ * compose data and is never rendered; the finished caption under
+ * the figure carries the data description and the alt field is the
  * accessible description. Geometry is seeded deterministically by
- * unit+diagram id.
+ * unit+diagram id; label text always wraps in full, never cut.
  */
 
 export const DIAGRAM_TITLE_WRAP = 46
@@ -50,20 +50,24 @@ export function DiagramFigure({
   seed: string
 }) {
   const h = seedHash(seed)
-  const kind = diagram.kind
+  const labels = diagram.labels
   const titleLines = wrapComplete(diagram.title, DIAGRAM_TITLE_WRAP)
   const titleFont = titleLines.length > 2 ? 28 : 34
+  const bodyTop = 64 + titleLines.length * (titleFont + 8)
 
   let body: React.ReactNode
-  if (['plot', 'spectrum', 'hr', 'profile', 'lightcurve'].includes(kind)) {
+  if (labels.x && labels.y) {
     const pts = Array.from({ length: 8 }, (_, i) => {
-      const y = 470 - (((h >> i) % 6) + 2) * 52 - i * 14
-      return { x: 150 + i * 105, y }
+      const y = 460 - (((h >> i) % 6) + 2) * 44 - i * 10
+      return { x: 190 + i * 100, y: Math.max(y, bodyTop + 90) }
     })
+    const xLines = wrapComplete(labels.x, 58)
+    const yLines = wrapComplete(labels.y, 40)
+    const seriesLines = labels.series ? wrapComplete(labels.series, 52) : []
     body = (
       <>
-        <line x1="130" y1="500" x2="990" y2="500" stroke="#12355b" strokeWidth="4" />
-        <line x1="130" y1="500" x2="130" y2="170" stroke="#12355b" strokeWidth="4" />
+        <line x1="170" y1="478" x2="990" y2="478" stroke="#12355b" strokeWidth="4" />
+        <line x1="170" y1="478" x2="170" y2={bodyTop + 60} stroke="#12355b" strokeWidth="4" />
         <polyline
           points={pts.map((p) => `${p.x},${p.y}`).join(' ')}
           fill="none"
@@ -73,95 +77,88 @@ export function DiagramFigure({
         {pts.map((p, i) => (
           <circle key={i} cx={p.x} cy={p.y} r="9" fill="#b45309" />
         ))}
-        <text x="560" y="545" fontSize="26" fill="#12355b" fontFamily="sans-serif" textAnchor="middle">
-          Schematic horizontal axis — see caption
-        </text>
-        <text
-          x="52"
-          y="335"
-          fontSize="26"
-          fill="#12355b"
-          fontFamily="sans-serif"
-          textAnchor="middle"
-          transform="rotate(-90 52 335)"
-        >
-          Schematic vertical axis — see caption
-        </text>
-        <text x="700" y="200" fontSize="27" fill="#0f766e" fontFamily="sans-serif">
-          Schematic trend
-        </text>
-      </>
-    )
-  } else if (['cross-section', 'map', 'orbit', 'timeline'].includes(kind)) {
-    body = (
-      <>
-        {[0, 1, 2, 3].map((i) => {
-          const y = 200 + ((h >> i) % 3) * 45
-          const ht = 300 - ((h >> i) % 3) * 45
-          return (
-            <g key={i}>
-              <rect
-                x={90 + i * 235}
-                y={y}
-                width="205"
-                height={ht}
-                rx="14"
-                fill={i % 2 ? '#0f766e' : '#d97706'}
-                opacity="0.72"
-              />
-              <text
-                x={192 + i * 235}
-                y={y + 44}
-                fontSize="25"
-                fill="#ffffff"
-                fontFamily="sans-serif"
-                textAnchor="middle"
-              >
-                {`Part ${i + 1} of 4`}
-              </text>
-            </g>
-          )
-        })}
-        <text x="536" y="560" fontSize="26" fill="#12355b" fontFamily="sans-serif" textAnchor="middle">
-          Schematic layout — full description in the caption below
-        </text>
+        {seriesLines.map((line, i) => (
+          <text
+            key={`s${i}`}
+            x="990"
+            y={bodyTop + 34 + i * 30}
+            fontSize="24"
+            fill="#0f766e"
+            fontFamily="sans-serif"
+            textAnchor="end"
+          >
+            {line}
+          </text>
+        ))}
+        {xLines.map((line, i) => (
+          <text
+            key={`x${i}`}
+            x="580"
+            y={522 + i * 30}
+            fontSize="25"
+            fill="#12355b"
+            fontFamily="sans-serif"
+            textAnchor="middle"
+          >
+            {line}
+          </text>
+        ))}
+        {yLines.map((line, i) => (
+          <text
+            key={`y${i}`}
+            x={44 + i * 30}
+            y="330"
+            fontSize="25"
+            fill="#12355b"
+            fontFamily="sans-serif"
+            textAnchor="middle"
+            transform={`rotate(-90 ${44 + i * 30} 330)`}
+          >
+            {line}
+          </text>
+        ))}
       </>
     )
   } else {
+    const parts = labels.parts ?? []
+    const n = Math.max(parts.length, 1)
+    const gap = 16
+    const boxW = (1072 - 80 - (n - 1) * gap) / n
+    const perLine = Math.max(10, Math.floor(boxW / 12.5))
+    const boxY = bodyTop + 70
+    const boxH = 596 - boxY - 70
     body = (
       <>
-        {[0, 1, 2, 3].map((i) => (
-          <g key={i}>
-            <rect
-              x={70 + i * 245}
-              y="245"
-              width="200"
-              height="150"
-              rx="16"
-              fill="#fffdf8"
-              stroke="#0f766e"
-              strokeWidth="5"
-            />
-            <text
-              x={170 + i * 245}
-              y="330"
-              fontSize="26"
-              fill="#12355b"
-              fontFamily="sans-serif"
-              textAnchor="middle"
-            >
-              {`Step ${i + 1} of 4`}
-            </text>
-            {i < 3 && (
-              <text x={272 + i * 245} y="335" fontSize="46" fill="#b45309" textAnchor="middle">
-                →
-              </text>
-            )}
-          </g>
-        ))}
-        <text x="536" y="480" fontSize="26" fill="#12355b" fontFamily="sans-serif" textAnchor="middle">
-          Schematic sequence — full description in the caption below
-        </text>
+        {parts.map((part, i) => {
+          const lines = wrapComplete(part, perLine)
+          const x = 40 + i * (boxW + gap)
+          return (
+            <g key={i}>
+              <rect
+                x={x}
+                y={boxY}
+                width={boxW}
+                height={boxH}
+                rx="14"
+                fill={i % 2 ? '#0f766e' : '#d97706'}
+                opacity="0.82"
+              />
+              {lines.map((line, j) => (
+                <text
+                  key={j}
+                  x={x + boxW / 2}
+                  y={boxY + 46 + j * 30}
+                  fontSize="23"
+                  fill="#ffffff"
+                  fontFamily="sans-serif"
+                  textAnchor="middle"
+                >
+                  {line}
+                </text>
+              ))}
+            </g>
+          )
+        })}
       </>
     )
   }

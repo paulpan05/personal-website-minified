@@ -306,7 +306,12 @@
      "kind": "profile",
      "spec": "x: differential stress MPa 0-600; y: depth 0-40 km inverted; brittle line rising with depth, ductile curves for quartz/feldspar/olivine falling with T; mark brittle-ductile transition 10-15 km, earthquake zone",
      "caption": "Strength peaks mid-crust where brittle and ductile curves cross.",
-     "alt": "Schematic profile figure — Yield strength envelope: Strength peaks mid-crust where brittle and ductile curves cross."
+     "alt": "Schematic profile figure — Yield strength envelope: Strength peaks mid-crust where brittle and ductile curves cross.",
+     "labels": {
+      "x": "Differential stress (MPa)",
+      "y": "Depth (km, increasing downward)",
+      "series": "Brittle strength rising, ductile strength falling; brittle–ductile transition marked"
+     }
     },
     {
      "id": "d2",
@@ -314,7 +319,12 @@
      "kind": "plot",
      "spec": "x: normal stress MPa 0-300; y: shear stress MPa 0-150; Mohr circles for increasing differential stress touching Coulomb line tau=C+mu sigma_n; show pore pressure shifting circle left",
      "caption": "Failure when circle touches envelope; fluids shift effective stress toward failure.",
-     "alt": "Schematic plot figure — Mohr circle failure diagram: Failure when circle touches envelope; fluids shift effective stress toward failure."
+     "alt": "Schematic plot figure — Mohr circle failure diagram: Failure when circle touches envelope; fluids shift effective stress toward failure.",
+     "labels": {
+      "x": "Normal stress (MPa)",
+      "y": "Shear stress (MPa)",
+      "series": "Mohr circles growing to the Coulomb failure line; pore pressure shifts circles left"
+     }
     }
    ],
    "practice": {
@@ -1124,7 +1134,15 @@
      "kind": "cross-section",
      "spec": "Three panels normal dip 60, thrust dip 30, strike-slip map view; hanging wall/footwall labels, slip arrows, rake angle inset, stratigraphic offset markers",
      "caption": "Hanging-wall motion classifies fault regime and crustal strain.",
-     "alt": "Schematic cross-section figure — Fault types and slip vectors: Hanging-wall motion classifies fault regime and crustal strain."
+     "alt": "Schematic cross-section figure — Fault types and slip vectors: Hanging-wall motion classifies fault regime and crustal strain.",
+     "labels": {
+      "parts": [
+       "Normal fault: hanging wall down",
+       "Thrust fault: hanging wall up",
+       "Strike-slip fault in map view",
+       "Slip vectors and rake"
+      ]
+     }
     },
     {
      "id": "d2",
@@ -1132,7 +1150,14 @@
      "kind": "cross-section",
      "spec": "Left: anticline-syncline pair with hinge, limbs, axial plane, interlimb angle; right: shear zone strain gradient, S-C fabric, porphyroclast tails indicating dextral shear; scale bars",
      "caption": "Fold shape and shear fabrics record shortening and transport direction.",
-     "alt": "Schematic cross-section figure — Fold profile and shear zone: Fold shape and shear fabrics record shortening and transport direction."
+     "alt": "Schematic cross-section figure — Fold profile and shear zone: Fold shape and shear fabrics record shortening and transport direction.",
+     "labels": {
+      "parts": [
+       "Anticline–syncline pair with axial plane",
+       "Shear zone with S–C fabric",
+       "Porphyroclast tails show dextral shear"
+      ]
+     }
     }
    ],
    "practice": {
@@ -1930,7 +1955,15 @@
      "kind": "map",
      "spec": "Topographic valley contours V upstream, contacts for horizontal, vertical, downstream-dipping 30 and upstream-dipping 60 beds; north arrow, scale bar 1 km; annotate V direction versus dip",
      "caption": "Outcrop pattern encodes dip relative to valley gradient.",
-     "alt": "Schematic map figure — Rule of Vs map pattern: Outcrop pattern encodes dip relative to valley gradient."
+     "alt": "Schematic map figure — Rule of Vs map pattern: Outcrop pattern encodes dip relative to valley gradient.",
+     "labels": {
+      "parts": [
+       "Valley contours point upstream",
+       "Horizontal beds",
+       "Vertical beds",
+       "Downstream- and upstream-dipping beds"
+      ]
+     }
     },
     {
      "id": "d2",
@@ -1938,7 +1971,15 @@
      "kind": "plot",
      "spec": "Equal-area lower-hemisphere net, poles to folded bedding along great-circle girdle, fold axis point labelled trend/plunge, limb great circles intersecting at axis; angular grid 10 degrees",
      "caption": "Pole girdle normal gives fold axis from many bedding orientations.",
-     "alt": "Schematic plot figure — Stereonet pi diagram: Pole girdle normal gives fold axis from many bedding orientations."
+     "alt": "Schematic plot figure — Stereonet pi diagram: Pole girdle normal gives fold axis from many bedding orientations.",
+     "labels": {
+      "parts": [
+       "Poles to folded bedding",
+       "Great-circle girdle",
+       "Fold axis trend and plunge",
+       "Limb great circles"
+      ]
+     }
     }
    ],
    "practice": {
@@ -2727,7 +2768,15 @@
      "kind": "map",
      "spec": "World map, plate boundaries coloured divergent/convergent/transform, velocity arrows scaled cm/yr, earthquake epicentres as dots, plate names; Robinson projection stated",
      "caption": "Boundaries traced by seismicity/volcanism organize plate motion globally.",
-     "alt": "Schematic map figure — Global plate boundary map: Boundaries traced by seismicity/volcanism organize plate motion globally."
+     "alt": "Schematic map figure — Global plate boundary map: Boundaries traced by seismicity/volcanism organize plate motion globally.",
+     "labels": {
+      "parts": [
+       "Divergent boundaries",
+       "Convergent boundaries",
+       "Transform boundaries",
+       "Plate velocity arrows and earthquake epicentres"
+      ]
+     }
     },
     {
      "id": "d2",
@@ -2735,7 +2784,14 @@
      "kind": "cross-section",
      "spec": "Three panels: ridge with new crust and magnetic stripes, subduction with slab to 660 km and arc, transform offset; depth scale km, lithosphere thickness labelled",
      "caption": "Creation, destruction and lateral slip at three boundary types.",
-     "alt": "Schematic cross-section figure — Boundary cross-sections: Creation, destruction and lateral slip at three boundary types."
+     "alt": "Schematic cross-section figure — Boundary cross-sections: Creation, destruction and lateral slip at three boundary types.",
+     "labels": {
+      "parts": [
+       "Ridge: new crust and magnetic stripes",
+       "Subduction: slab and volcanic arc",
+       "Transform: lateral offset"
+      ]
+     }
     }
    ],
    "practice": {
@@ -3317,7 +3373,7 @@
        ]
       },
       {
-       "text": "Transform faults and fracture zones trend along small circles centred on the Euler pole, tangent to them at each point, so the great circles perpendicular to transform azimuths at several locations intersect at the pole. Spreading-rate variation along a ridge, faster far from the pole, provides an independent geometric check on the same solution.",
+       "text": "Transform faults and fracture zones trend along small circles centred on the Euler pole, tangent to them at each point, so the great circles perpendicular to transform azimuths at several locations intersect at the pole. Spreading-rate variation along a ridge — speed rising with angular distance from the pole only up to 90 degrees, then falling toward the antipodal pole — provides an independent geometric check on the same solution. Perpendicular great circles by themselves locate an antipodal pole pair; the sense of motion resolves which directed rotation applies.",
        "claimIds": [
         "C03"
        ],
@@ -3516,7 +3572,12 @@
      "kind": "map",
      "spec": "Schematic generic plate outline (not a named plate) in a relative-motion frame with the neighbouring plate held fixed. Euler pole at the left edge; small-circle flow lines about the pole; angular velocity 0.5 degrees per million years. Sample points at angular distances 0, 30, 60 and 90 degrees from the pole carry computed speeds 0, 27.8, 48.1 and 55.6 mm/yr (55.6 times the sine of angular distance), with arrows scaled to those values. The relative-motion frame is stated on the figure.",
      "caption": "Schematic plate: velocity varies across a plate, zero at the pole and maximum 90 degrees away. Values are illustrative, not a measured dataset.",
-     "alt": "Schematic map figure — Euler pole velocity field (schematic plate, computed values): Schematic plate: velocity varies across a plate, zero at the pole and maximum 90 degrees away."
+     "alt": "Schematic map figure — Euler pole velocity field (schematic plate, computed values): Schematic plate: velocity varies across a plate, zero at the pole and maximum 90 degrees away.",
+     "labels": {
+      "x": "Angular distance from Euler pole (degrees)",
+      "y": "Surface speed (mm/yr)",
+      "series": "Speed zero at the pole, maximum 90° away; small-circle flow lines"
+     }
     },
     {
      "id": "d2",
@@ -3524,12 +3585,19 @@
      "kind": "map",
      "spec": "Synthetic illustrative example only, not a real plate pair or measured reconstruction: two generic continental blocks A and B in three panels at 0, 50 and 100 Ma, with invented finite rotations of block B relative to its present position labelled each stage (0 Ma: angle 0 degrees; 50 Ma: pole 20 N, 30 W, angle 12 degrees; 100 Ma: pole 25 N, 35 W, angle 24 degrees). Conjugate margins close and matching magnetic anomaly picks align as age increases; uncertainty shading widens qualitatively with age. The figure is synthetic, with invented rotations.",
      "caption": "Synthetic illustrative example with invented rotations, not a real plate pair or measured reconstruction: finite rotations restore conjugate margins across three stages, and uncertainty grows with age.",
-     "alt": "Schematic map figure — Reconstruction sequence (synthetic example): two generic blocks rotate back into alignment over 100 million years, with widening uncertainty shading."
+     "alt": "Schematic map figure — Reconstruction sequence (synthetic example): two generic blocks rotate back into alignment over 100 million years, with widening uncertainty shading.",
+     "labels": {
+      "parts": [
+       "Present day, 0 Ma: blocks A and B apart",
+       "50 Ma: finite rotation partly closes margins",
+       "100 Ma: conjugate margins restored, uncertainty widest"
+      ]
+     }
     }
    ],
    "practice": {
     "title": "Euler velocity and paleolatitude",
-    "prompt": "A plate rotates 0.8 degrees/Myr. Compute maximum surface velocity in mm/yr (R=6371 km) and velocity 30 degrees from pole. A lava has inclination 50 degrees: compute paleolatitude.",
+    "prompt": "A plate rotates 0.8 degrees/Myr. Compute maximum surface velocity in mm/yr (R=6371 km) and velocity 30 degrees from pole. A lava has inclination 50 degrees: assuming normal polarity (or a polarity-corrected inclination) and the geocentric axial dipole approximation, compute paleolatitude.",
     "checker": {
      "type": "numeric",
      "expected": 89,
@@ -4320,7 +4388,12 @@
      "kind": "plot",
      "spec": "x: age Ma 0-160; y: depth m 2000-6500 inverted; half-space curve d=2500+350 sqrt(t) for t under 70 Ma, plate-model curve d=6400-3200 exp(-t/62.8) flattening at older ages, both computed from those formulas; annotate heat flow twin curve q=510/sqrt(t) mW/m2",
      "caption": "Depth follows square-root cooling then flattens for old lithosphere.",
-     "alt": "Schematic plot figure — Depth-age cooling curve: Depth follows square-root cooling then flattens for old lithosphere."
+     "alt": "Schematic plot figure — Depth-age cooling curve: Depth follows square-root cooling then flattens for old lithosphere.",
+     "labels": {
+      "x": "Oceanic crust age (Ma)",
+      "y": "Seafloor depth (m, increasing downward)",
+      "series": "Half-space cooling, plate-model flattening and heat flow"
+     }
     },
     {
      "id": "d2",
@@ -4328,7 +4401,14 @@
      "kind": "cross-section",
      "spec": "Two panels fast axial high with magma lens, slow axial valley with detachment fault and core complex; crust layers, dikes, hydrothermal circulation arrows, scale km",
      "caption": "Spreading rate controls morphology and magmatic versus tectonic extension.",
-     "alt": "Schematic cross-section figure — Ridge cross-sections by spreading rate: Spreading rate controls morphology and magmatic versus tectonic extension."
+     "alt": "Schematic cross-section figure — Ridge cross-sections by spreading rate: Spreading rate controls morphology and magmatic versus tectonic extension.",
+     "labels": {
+      "parts": [
+       "Fast spreading: axial high with magma lens",
+       "Slow spreading: axial valley and detachment fault",
+       "Dikes and hydrothermal circulation"
+      ]
+     }
     }
    ],
    "practice": {
@@ -5098,7 +5178,12 @@
      "kind": "cross-section",
      "spec": "Horizontal axis distance from trench 0 to 500 km, vertical axis depth 0 to 300 km, equal aspect. Draw slab top dipping 45 degrees from trench at x=0 to depth 300 km, overriding crust 35 km thick, mantle wedge, volcanic arc at x=120 km where slab depth is about 120 km, Wadati-Benioff hypocentres along slab, fluid arrows from slab at 80 to 150 km depth into wedge, accretionary wedge at trench. North arrow not applicable; scale bar 100 km.",
      "caption": "Arc volcanoes sit above the depth where the slab releases fluids into the hot wedge.",
-     "alt": "Schematic cross-section figure — Slab, wedge, and arc cross-section: Arc volcanoes sit above the depth where the slab releases fluids into the hot wedge."
+     "alt": "Schematic cross-section figure — Slab, wedge, and arc cross-section: Arc volcanoes sit above the depth where the slab releases fluids into the hot wedge.",
+     "labels": {
+      "x": "Distance from trench (km)",
+      "y": "Depth (km, increasing downward)",
+      "series": "Slab dipping 45°, mantle wedge, volcanic arc, fluid release from slab"
+     }
     },
     {
      "id": "d2",
@@ -5106,7 +5191,12 @@
      "kind": "plot",
      "spec": "Scatter plot: x axis slab age 0 to 160 Ma, y axis vertical descent rate 0 to 12 cm per year. Contours of constant thermal parameter (age in Ma times vertical rate in cm per year) at 100, 500, and 1000 Ma cm per year. Plot illustrative points: old fast slab (130 Ma, 8 cm/yr), young slow slab (10 Ma, 2 cm/yr), intermediate (50 Ma, 5 cm/yr), each labelled. Linear axes.",
      "caption": "Old, fast slabs stay cold and seismogenic to great depth; young, slow slabs heat and dehydrate shallowly. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic plot figure — Thermal parameter comparison: Old, fast slabs stay cold and seismogenic to great depth; young, slow slabs heat and dehydrate shallowly."
+     "alt": "Schematic plot figure — Thermal parameter comparison: Old, fast slabs stay cold and seismogenic to great depth; young, slow slabs heat and dehydrate shallowly.",
+     "labels": {
+      "x": "Slab age (Ma)",
+      "y": "Vertical descent rate (cm/yr)",
+      "series": "Thermal-parameter contours; old fast, intermediate and young slow slabs"
+     }
     }
    ],
    "code": {
@@ -5861,7 +5951,12 @@
      "kind": "cross-section",
      "spec": "Horizontal axis distance 0 to 800 km, vertical axis elevation/depth +8 to -80 km, vertical exaggeration stated as 3x. Show foreland basin 4 km deep, thrust stack, plateau at 5 km, crust thickening from 35 km to 70 km with root, Moho line, flexed lithosphere profile dashed, forebulge. Scale bar 100 km horizontal.",
      "caption": "Thickened crust floats with a deep root, and its load bends the neighbouring lithosphere into a foreland basin.",
-     "alt": "Schematic cross-section figure — Orogen cross-section with root and foreland basin: Thickened crust floats with a deep root, and its load bends the neighbouring lithosphere into a foreland basin."
+     "alt": "Schematic cross-section figure — Orogen cross-section with root and foreland basin: Thickened crust floats with a deep root, and its load bends the neighbouring lithosphere into a foreland basin.",
+     "labels": {
+      "x": "Distance across the orogen (km)",
+      "y": "Elevation and depth (km)",
+      "series": "Foreland basin, thrust stack, plateau, crustal root and flexed lithosphere"
+     }
     },
     {
      "id": "d2",
@@ -5869,7 +5964,12 @@
      "kind": "plot",
      "spec": "Line plot: x axis distance across range 0 to 800 km, y axis Bouguer anomaly -500 to +100 mGal. Schematic curve, not measured data: near 0 in foreland, falling to -400 mGal over plateau centre, recovering on far side; second curve free-air anomaly oscillating near 0 plus/minus 50 mGal. Legend distinguishes curves; units on both axes.",
      "caption": "A strongly negative Bouguer anomaly with near-zero free-air anomaly is the gravity signature of isostatic compensation. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic plot figure — Bouguer gravity profile across a compensated range: A strongly negative Bouguer anomaly with near-zero free-air anomaly is the gravity signature of isostatic compensation."
+     "alt": "Schematic plot figure — Bouguer gravity profile across a compensated range: A strongly negative Bouguer anomaly with near-zero free-air anomaly is the gravity signature of isostatic compensation.",
+     "labels": {
+      "x": "Distance across the range (km)",
+      "y": "Gravity anomaly (mGal)",
+      "series": "Bouguer anomaly strongly negative over the root; free-air anomaly near zero"
+     }
     }
    ],
    "code": {
@@ -6634,7 +6734,14 @@
      "kind": "cross-section",
      "spec": "Three stacked cross-sections, horizontal axis distance 0 to 600 km, vertical depth 0 to 40 km, vertical exaggeration 4x stated. Panel 1 syn-rift: normal faults, half-graben, crust 35 km thinning to 20 km. Panel 2 breakup: oceanic crust centre, thinned margins. Panel 3 post-rift: sediment wedge 8 km thick over margin, cooled lithosphere. Scale bar 100 km.",
      "caption": "Stretching faulted the crust; cooling afterward sank the margin beneath a thickening sediment wedge.",
-     "alt": "Schematic cross-section figure — Rift to passive margin evolution: Stretching faulted the crust; cooling afterward sank the margin beneath a thickening sediment wedge."
+     "alt": "Schematic cross-section figure — Rift to passive margin evolution: Stretching faulted the crust; cooling afterward sank the margin beneath a thickening sediment wedge.",
+     "labels": {
+      "parts": [
+       "Syn-rift: normal faults and half-graben",
+       "Breakup: new oceanic crust",
+       "Post-rift: sediment wedge over cooled margin"
+      ]
+     }
     },
     {
      "id": "d2",
@@ -6642,7 +6749,12 @@
      "kind": "plot",
      "spec": "Line plot: x axis time since rifting 0 to 200 Myr, y axis water-loaded tectonic subsidence 0 to 4 km increasing downward. Curves for beta 1.5, 2, 3 computed as S_max times (1-exp(-t/60 Myr)) with S_max 1.6, 2.6, 3.8 km, plus syn-rift step at t=0. Legend with beta values.",
      "caption": "Larger stretching gives more subsidence, decaying exponentially as the lithosphere cools.",
-     "alt": "Schematic plot figure — Tectonic subsidence curves for different beta: Larger stretching gives more subsidence, decaying exponentially as the lithosphere cools."
+     "alt": "Schematic plot figure — Tectonic subsidence curves for different beta: Larger stretching gives more subsidence, decaying exponentially as the lithosphere cools.",
+     "labels": {
+      "x": "Time since rifting (Myr)",
+      "y": "Tectonic subsidence (km, increasing downward)",
+      "series": "Stretching factors β = 1.5, 2 and 3"
+     }
     }
    ],
    "code": {
@@ -7395,7 +7507,15 @@
      "kind": "profile",
      "spec": "Circular Earth cross-section radius scaled to 6371 km, earthquake at top, concentric boundaries at 410, 660, 2890 km depth and inner core radius 1220 km. Draw P rays turning in mantle to 103 degrees, shadow band 103 to 142 degrees shaded, PKP rays through core beyond 142 degrees, S rays terminating at core-mantle boundary. Angular distance labels around circumference.",
      "caption": "S waves stop at the liquid outer core and P waves refract through it, creating shadow zones that locate the core.",
-     "alt": "Schematic profile figure — Ray paths and shadow zones: S waves stop at the liquid outer core and P waves refract through it, creating shadow zones that locate the core."
+     "alt": "Schematic profile figure — Ray paths and shadow zones: S waves stop at the liquid outer core and P waves refract through it, creating shadow zones that locate the core.",
+     "labels": {
+      "parts": [
+       "P rays turn in the mantle",
+       "Shadow zone 103°–142°",
+       "PKP rays through the core",
+       "S rays stop at the core–mantle boundary"
+      ]
+     }
     },
     {
      "id": "d2",
@@ -7403,7 +7523,12 @@
      "kind": "profile",
      "spec": "Two-panel plot sharing y axis depth 0 to 6371 km increasing downward. Left panel x axis wave speed 0 to 14 km per second, P and S curves with jumps at 410, 660, drop of P and loss of S at 2890 km, rise in inner core. Right panel density 0 to 14 g per cubic centimetre rising stepwise to about 13 at centre. Boundary labels on right.",
      "caption": "Velocity jumps and the loss of S waves at 2890 km define Earth's major layers.",
-     "alt": "Schematic profile figure — Velocity and density profile with depth: Velocity jumps and the loss of S waves at 2890 km define Earth's major layers."
+     "alt": "Schematic profile figure — Velocity and density profile with depth: Velocity jumps and the loss of S waves at 2890 km define Earth's major layers.",
+     "labels": {
+      "x": "Wave speed (km/s) and density (g/cm³)",
+      "y": "Depth (km, increasing downward)",
+      "series": "P and S velocities with jumps at 410, 660 and 2,890 km; density stepwise"
+     }
     }
    ],
    "code": {
@@ -8159,7 +8284,12 @@
      "kind": "plot",
      "spec": "Line plot: x axis horizontal distance -6 to +6 km, y axis gravity anomaly 0 to 2.5 mGal. Curve 1: sphere radius 1 km, contrast 300 kg/m3, centre depth 2 km, peaking near 2.1 mGal. Curve 2 (dashed): concentric sphere radius 1.26 km, contrast 150 kg/m3, same centre depth and same excess mass, overlaying curve 1. Legend distinguishes models and labels the size-density trade-off at fixed depth.",
      "caption": "Different buried bodies can fit the same gravity profile; potential-field models are non-unique.",
-     "alt": "Schematic plot figure — Gravity anomaly over a buried sphere: Different buried bodies can fit the same gravity profile; potential-field models are non-unique."
+     "alt": "Schematic plot figure — Gravity anomaly over a buried sphere: Different buried bodies can fit the same gravity profile; potential-field models are non-unique.",
+     "labels": {
+      "x": "Horizontal distance (km)",
+      "y": "Gravity anomaly (mGal)",
+      "series": "Small dense sphere and larger lighter sphere fitting the same profile"
+     }
     },
     {
      "id": "d2",
@@ -8167,7 +8297,12 @@
      "kind": "cross-section",
      "spec": "Schematic illustration, not a data model: cross-section horizontal distance 0 to 2000 km, depth 0 to 1000 km. Colour scale velocity perturbation -3 to +3 percent, blue fast slab dipping to 660 km, red slow wedge and back-arc, grey where ray coverage poor masked. Depth lines at 410 and 660 km labelled. Title and caption must state 'schematic'.",
      "caption": "Schematic only: fast slabs and slow hot regions appear as percent-level velocity anomalies, masked where data cannot resolve structure. Values are illustrative, not a measured dataset.",
-     "alt": "Schematic cross-section figure — Schematic tomographic section through a subduction zone: Schematic only: fast slabs and slow hot regions appear as percent-level velocity anomalies, masked where data cannot resolve structure."
+     "alt": "Schematic cross-section figure — Schematic tomographic section through a subduction zone: Schematic only: fast slabs and slow hot regions appear as percent-level velocity anomalies, masked where data cannot resolve structure.",
+     "labels": {
+      "x": "Horizontal distance (km)",
+      "y": "Depth (km, increasing downward)",
+      "series": "Fast slab, slow wedge and back-arc; grey where ray coverage is poor"
+     }
     }
    ],
    "code": {
@@ -8930,7 +9065,15 @@
      "kind": "profile",
      "spec": "Earth circle with tilted dipole axis about 10 degrees from rotation axis, field lines looping pole to pole, surface points at latitudes 0, 30, 60 degrees with inclination arrows 0, 49, 74 degrees computed from tan I = 2 tan latitude. Labels for declination and inclination at one site.",
      "caption": "Inclination steepens with latitude in a dipole field, letting rocks record paleolatitude.",
-     "alt": "Schematic profile figure — Dipole field geometry and inclination: Inclination steepens with latitude in a dipole field, letting rocks record paleolatitude."
+     "alt": "Schematic profile figure — Dipole field geometry and inclination: Inclination steepens with latitude in a dipole field, letting rocks record paleolatitude.",
+     "labels": {
+      "parts": [
+       "Dipole axis tilted from rotation axis",
+       "Field lines pole to pole",
+       "Inclination steepens with latitude",
+       "Declination at the site"
+      ]
+     }
     },
     {
      "id": "d2",
@@ -8938,7 +9081,12 @@
      "kind": "timeline",
      "spec": "Horizontal time axis 0 to 10 Ma before present, black bars normal polarity, white bars reversed, bar widths proportional to chron durations, Brunhes normal chron 0 to 0.773 Ma labelled, Matuyama reversed with subchrons. Note irregular interval lengths.",
      "caption": "Reversal intervals are irregular, from tens of thousands to millions of years.",
-     "alt": "Schematic timeline figure — Geomagnetic polarity timescale excerpt: Reversal intervals are irregular, from tens of thousands to millions of years."
+     "alt": "Schematic timeline figure — Geomagnetic polarity timescale excerpt: Reversal intervals are irregular, from tens of thousands to millions of years.",
+     "labels": {
+      "x": "Time before present (Ma)",
+      "y": "Polarity chron",
+      "series": "Brunhes normal chron, Matuyama reversed chron with subchrons; irregular durations"
+     }
     }
    ],
    "code": {
@@ -9696,7 +9844,15 @@
      "kind": "cross-section",
      "spec": "Cross-section width 6000 km, depth 0 to 2900 km, vertical scale compressed and stated. Show ridge upwelling passive, slab descending to lower mantle, plume conduit from core-mantle boundary to hotspot, phase boundaries at 410 and 660 km, plates labelled with velocities cm per year, dynamic topography curve above surface plus/minus 500 m.",
      "caption": "Plates and slabs are the cold boundary layer of whole-mantle convection, with plumes as hot upwellings.",
-     "alt": "Schematic cross-section figure — Whole-mantle convection schematic: Plates and slabs are the cold boundary layer of whole-mantle convection, with plumes as hot upwellings."
+     "alt": "Schematic cross-section figure — Whole-mantle convection schematic: Plates and slabs are the cold boundary layer of whole-mantle convection, with plumes as hot upwellings.",
+     "labels": {
+      "parts": [
+       "Passive ridge upwelling",
+       "Slab descending to lower mantle",
+       "Plume from core–mantle boundary",
+       "Plates and dynamic topography"
+      ]
+     }
     },
     {
      "id": "d2",
@@ -9704,7 +9860,12 @@
      "kind": "profile",
      "spec": "Plot x axis viscosity log scale 10^19 to 10^24 pascal-seconds, y axis depth 0 to 2900 km downward. Curve low in asthenosphere near 10^19 to 10^20, rising to 10^21 upper mantle, jump at 660 km to 10^22 lower mantle, shaded uncertainty band factor of ten. Log scale declared in axis label.",
      "caption": "Viscosity rises with depth by orders of magnitude, with broad uncertainty bands.",
-     "alt": "Schematic profile figure — Viscosity profile with depth: Viscosity rises with depth by orders of magnitude, with broad uncertainty bands."
+     "alt": "Schematic profile figure — Viscosity profile with depth: Viscosity rises with depth by orders of magnitude, with broad uncertainty bands.",
+     "labels": {
+      "x": "Viscosity (Pa·s, log scale)",
+      "y": "Depth (km, increasing downward)",
+      "series": "Weak asthenosphere, stronger upper mantle, jump at 660 km to lower mantle"
+     }
     }
    ],
    "code": {
@@ -10479,7 +10640,12 @@
      "kind": "cross-section",
      "spec": "Cross-section across a strike-slip fault, horizontal axis distance -50 to +50 km, surface displacement profile curves for interseismic locking showing arctangent shape with 30 mm/yr far-field, coseismic step of 3 m at fault, postseismic relaxation dashed. Depth to locking 15 km marked.",
      "caption": "Strain accumulates across a locked fault and releases as a displacement step in rupture.",
-     "alt": "Schematic cross-section figure — Fault cycle: locking, strain, rupture: Strain accumulates across a locked fault and releases as a displacement step in rupture."
+     "alt": "Schematic cross-section figure — Fault cycle: locking, strain, rupture: Strain accumulates across a locked fault and releases as a displacement step in rupture.",
+     "labels": {
+      "x": "Distance across the fault (km)",
+      "y": "Surface displacement",
+      "series": "Interseismic strain across locked fault, coseismic step, postseismic relaxation"
+     }
     },
     {
      "id": "d2",
@@ -10487,7 +10653,12 @@
      "kind": "plot",
      "spec": "Plot x axis magnitude 3 to 8, y axis log10 cumulative number per year 3 to -2 decreasing. Straight line slope b=1 passing through 1000 events at M3 and 0.01 at M8, points below completeness threshold M4.5 greyed, extrapolation dashed beyond largest observed. Axes labelled with units.",
      "caption": "Tenfold fewer earthquakes occur per magnitude unit, with completeness limits at small magnitudes.",
-     "alt": "Schematic plot figure — Gutenberg-Richter frequency-magnitude plot: Tenfold fewer earthquakes occur per magnitude unit, with completeness limits at small magnitudes."
+     "alt": "Schematic plot figure — Gutenberg-Richter frequency-magnitude plot: Tenfold fewer earthquakes occur per magnitude unit, with completeness limits at small magnitudes.",
+     "labels": {
+      "x": "Magnitude",
+      "y": "log₁₀ cumulative earthquakes per year",
+      "series": "Gutenberg–Richter slope b = 1; incomplete small magnitudes greyed"
+     }
     }
    ],
    "code": {

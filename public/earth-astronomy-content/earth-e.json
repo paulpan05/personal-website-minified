@@ -298,7 +298,16 @@
      "kind": "profile",
      "spec": "Cross-section, depth 0-30 m vertical, horizontal 0-100 m, schematic layer boundaries: soil 0-1 m, saprolite with corestones along joints 1-12 m, fractured bedrock 12-20 m, fresh bedrock below 20 m. Arrows: infiltration down, solute export lateral, erosion stripping top, weathering front advancing down. Annotate thickness change = front advance minus erosion (rates in m/yr left as variables). Label schematic.",
      "caption": "Schematic profile: thickness is a race between downward front advance and surface erosion. Values are illustrative, not a measured dataset.",
-     "alt": "Schematic profile figure — Weathering profile and front: Schematic profile: thickness is a race between downward front advance and surface erosion."
+     "alt": "Schematic profile figure — Weathering profile and front: Schematic profile: thickness is a race between downward front advance and surface erosion.",
+     "labels": {
+      "parts": [
+       "Soil",
+       "Saprolite with corestones",
+       "Fractured bedrock",
+       "Fresh bedrock",
+       "Infiltration down, erosion stripping the top"
+      ]
+     }
     },
     {
      "id": "d2",
@@ -306,7 +315,12 @@
      "kind": "plot",
      "spec": "X temperature 0-40 C, y relative rate log scale, exp[-Ea/R*(1/T-1/298.15)], normalized at 25 C. Curves Ea=40, 60, 80 kJ/mol. Checkpoints at 5 C: 0.31, 0.18, 0.10; at 25 C: 1.00 each; at 35 C: 1.69, 2.19, 2.85. Mark 5 C and 25 C on the 60 kJ/mol curve (0.18 and 1, ratio about 5.7).",
      "caption": "Warming multiplies silicate rates severalfold, with sensitivity set by activation energy.",
-     "alt": "Schematic plot figure — Arrhenius rate scaling: Warming multiplies silicate rates severalfold, with sensitivity set by activation energy."
+     "alt": "Schematic plot figure — Arrhenius rate scaling: Warming multiplies silicate rates severalfold, with sensitivity set by activation energy.",
+     "labels": {
+      "x": "Temperature (°C)",
+      "y": "Relative weathering rate (log scale)",
+      "series": "Activation energies 40, 60 and 80 kJ/mol, normalised at 25 °C"
+     }
     }
    ],
    "practice": {
@@ -1057,7 +1071,15 @@
      "kind": "cross-section",
      "spec": "Slope cross-section 0-200 m horizontal, 0-20 m elevation, with an inset profile column at each position whose horizon thickness is vertically exaggerated about twentyfold so horizons are visible; inset depths are labelled with true values and marked not to scale: ridge A 0-0.15 m over C/R; backslope A 0-0.25 m, B 0.25-0.7 m; footslope A 0-0.4 m, clay-rich B 0.4-1.2 m; depression A 0-0.3 m, gleyed B below 0.3 m with water table at 0.3 m depth. Arrows for runoff, throughflow, and deposition. Label the profile insets schematic with exaggerated thickness.",
      "caption": "Schematic catena: landscape position redistributes water and sediment, so one climate yields a soil sequence. Values are illustrative, not a measured dataset.",
-     "alt": "Schematic cross-section figure — Catena across a hillslope: Schematic catena: landscape position redistributes water and sediment, so one climate yields a soil sequence."
+     "alt": "Schematic cross-section figure — Catena across a hillslope: Schematic catena: landscape position redistributes water and sediment, so one climate yields a soil sequence.",
+     "labels": {
+      "parts": [
+       "Ridge soil: thin A over rock",
+       "Backslope A and B horizons",
+       "Footslope clay-rich B",
+       "Depression gleyed soil at the water table"
+      ]
+     }
     },
     {
      "id": "d2",
@@ -1065,7 +1087,15 @@
      "kind": "plot",
      "spec": "Ternary diagram of sand-silt-clay percentages summing to 100, with standard texture-class fields. Plot pinned samples (sand/silt/clay): 80/10/10 (sandy loam near the loamy-sand boundary), 40/40/20, 20/30/50. Annotate typical approximate available water capacity 0.10, 0.20, 0.18 m3/m3 respectively, labelled typical approximate values, not measurements of these samples.",
      "caption": "Texture predicts water storage and permeability better than colour alone.",
-     "alt": "Schematic plot figure — Texture triangle with water behaviour: Texture predicts water storage and permeability better than colour alone."
+     "alt": "Schematic plot figure — Texture triangle with water behaviour: Texture predicts water storage and permeability better than colour alone.",
+     "labels": {
+      "parts": [
+       "Sand corner",
+       "Silt corner",
+       "Clay corner",
+       "Texture-class fields with sample points and water capacity"
+      ]
+     }
     }
    ],
    "practice": {
@@ -1802,7 +1832,15 @@
      "kind": "cross-section",
      "spec": "Slope section beta=30 degrees, soil thickness z=2 m over bedrock, failure plane parallel to surface. Pinned values gamma=18 kN/m3: driving shear tau=gamma*z*sin(beta)*cos(beta)=15.6 kPa; total normal stress sigma=gamma*z*cos^2(beta)=27.0 kPa. Vectors weight, normal and shear components, pore pressure u at plane. Annotate strength c'+(sigma-u)*tan(phi'), c'=2 kPa, phi'=35 degrees.",
      "caption": "Water pressure at the failure plane subtracts directly from frictional strength.",
-     "alt": "Schematic cross-section figure — Infinite-slope stress balance: Water pressure at the failure plane subtracts directly from frictional strength."
+     "alt": "Schematic cross-section figure — Infinite-slope stress balance: Water pressure at the failure plane subtracts directly from frictional strength.",
+     "labels": {
+      "parts": [
+       "Soil layer 2 m thick on 30° slope",
+       "Weight vector",
+       "Normal and shear stress on failure plane",
+       "Pore pressure at the plane"
+      ]
+     }
     },
     {
      "id": "d2",
@@ -1810,7 +1848,12 @@
      "kind": "plot",
      "spec": "X saturated fraction m 0-1, y factor of safety 0-1.6. FS=[c'+(gamma*z*cos^2(beta)-m*gamma_w*z*cos^2(beta))*tan(phi')]/(gamma*z*sin(beta)*cos(beta)), beta=30, phi'=35 degrees, c'=2 kPa, gamma=18 kN/m3, gamma_w=9.81 kN/m3, z=2 m. Checkpoints: m=0, FS=1.34; m=0.5, FS=1.01; m=1, FS=0.68. Horizontal line FS=1.",
      "caption": "Saturation alone can carry a marginally stable slope across failure.",
-     "alt": "Schematic plot figure — Factor of safety versus saturation: Saturation alone can carry a marginally stable slope across failure."
+     "alt": "Schematic plot figure — Factor of safety versus saturation: Saturation alone can carry a marginally stable slope across failure.",
+     "labels": {
+      "x": "Saturated fraction of soil thickness",
+      "y": "Factor of safety",
+      "series": "Stability falling through 1 as saturation rises"
+     }
     }
    ],
    "practice": {
@@ -2558,7 +2601,12 @@
      "kind": "plot",
      "spec": "X stage h 0-5 m, y discharge Q 0-300 m3/s, log scale declared for y. Curve Q=18*(h-0.4)^1.8 for h>0.4. Pinned pairs (h,Q): (1.0,7.2), (2.0,41.9), (3.2,114.9), (4.0,180.6), (5.0,280.7). Mark bankfull stage 3.2 m, Q about 115 m3/s; shaded uncertainty band widening above highest measured point at h=4.0 m.",
      "caption": "Stage converts to discharge through a fitted curve whose extrapolation is uncertain.",
-     "alt": "Schematic plot figure — Rating curve and bankfull: Stage converts to discharge through a fitted curve whose extrapolation is uncertain."
+     "alt": "Schematic plot figure — Rating curve and bankfull: Stage converts to discharge through a fitted curve whose extrapolation is uncertain.",
+     "labels": {
+      "x": "Stage h (m)",
+      "y": "Discharge Q (m³/s, log scale)",
+      "series": "Rating curve; bankfull stage marked; extrapolation uncertainty shaded"
+     }
     },
     {
      "id": "d2",
@@ -2566,7 +2614,15 @@
      "kind": "cross-section",
      "spec": "Three schematic channel cross-sections, common scale width 0-60 m, depth 0-6 m: meandering single thread 30 m wide, 4 m deep with point bar; braided threads 5-12 m wide, 1-2 m deep around bars across 60 m; incised armored channel 20 m wide, 6 m deep. Annotate supply versus capacity arrows and bank strength. Label schematic dimensions.",
      "caption": "Schematic sections: pattern records supply, capacity, and bank resistance, not discharge alone. Values are illustrative, not a measured dataset.",
-     "alt": "Schematic cross-section figure — Channel pattern and Lane balance: Schematic sections: pattern records supply, capacity, and bank resistance, not discharge alone."
+     "alt": "Schematic cross-section figure — Channel pattern and Lane balance: Schematic sections: pattern records supply, capacity, and bank resistance, not discharge alone.",
+     "labels": {
+      "parts": [
+       "Meandering single thread with point bar",
+       "Braided threads around bars",
+       "Incised armoured channel",
+       "Supply versus capacity"
+      ]
+     }
     }
    ],
    "practice": {
@@ -3316,7 +3372,16 @@
      "kind": "cross-section",
      "spec": "Valley cross-section 0-2 km wide, elevation 0-15 m, schematic: active channel bed at 8 m elevation, levee crests 12 m, distal floodplain 9 m, crevasse splay wedge 0.5-2 m thick, abandoned channel mud plug, older channel-belt sandstone ribbon 5 m thick encased in mudstone below 5 m. Annotate active-belt superelevation about 3 m above distal floodplain. Label schematic.",
      "caption": "Schematic section: levee growth superelevates the belt until avulsion relocates the channel. Values are illustrative, not a measured dataset.",
-     "alt": "Schematic cross-section figure — Floodplain cross-section and avulsion: Schematic section: levee growth superelevates the belt until avulsion relocates the channel."
+     "alt": "Schematic cross-section figure — Floodplain cross-section and avulsion: Schematic section: levee growth superelevates the belt until avulsion relocates the channel.",
+     "labels": {
+      "parts": [
+       "Active channel and levee crests",
+       "Crevasse splay wedge",
+       "Distal floodplain",
+       "Abandoned channel mud plug",
+       "Older channel-belt sandstone"
+      ]
+     }
     },
     {
      "id": "d2",
@@ -3324,7 +3389,15 @@
      "kind": "plot",
      "spec": "Ternary river-wave-tide influence (percent, summing to 100) with illustrative positions: river-dominated 70/15/15, wave-dominated 20/65/15, tide-dominated 20/15/65, labelled illustrative. Beside it budget bars in million m3/yr for the pinned example: supply 62, wave/tide removal 15, accommodation 40, net +7 (progradation).",
      "caption": "Delta shape follows process dominance; growth follows the volume budget. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic plot figure — Delta dominance ternary and budget: Delta shape follows process dominance; growth follows the volume budget."
+     "alt": "Schematic plot figure — Delta dominance ternary and budget: Delta shape follows process dominance; growth follows the volume budget.",
+     "labels": {
+      "parts": [
+       "River-dominated delta",
+       "Wave-dominated delta",
+       "Tide-dominated delta",
+       "Supply, removal and accommodation budget"
+      ]
+     }
     }
    ],
    "practice": {
@@ -4068,7 +4141,12 @@
      "kind": "plot",
      "spec": "X grain diameter 0.001-10 mm log scale, y threshold friction velocity 0-1.6 m/s. Gravity branch u*t=0.1*sqrt(((2650-1.2)/1.2)*9.81*d), d in metres: checkpoints 0.1 mm=0.15, 0.25=0.23, 0.5=0.33, 1=0.47, 2=0.66, 5=1.04, 10=1.47 m/s. Cohesion branch below 0.1 mm drawn rising to about 0.5 m/s at 0.01 mm and 1.0 m/s at 0.001 mm, labelled schematic. Mark minimum near 0.1 mm; label creep, saltation, suspension fields.",
      "caption": "Fine dust is hard to lift directly; fine sand moves first. Cohesion branch is schematic. Values are illustrative, not a measured dataset.",
-     "alt": "Schematic plot figure — Threshold velocity versus grain size: Fine dust is hard to lift directly; fine sand moves first. Cohesion branch is schematic."
+     "alt": "Schematic plot figure — Threshold velocity versus grain size: Fine dust is hard to lift directly; fine sand moves first. Cohesion branch is schematic.",
+     "labels": {
+      "x": "Grain diameter (mm, log scale)",
+      "y": "Threshold friction velocity (m/s)",
+      "series": "Gravity branch, cohesion branch for dust; creep, saltation and suspension fields"
+     }
     },
     {
      "id": "d2",
@@ -4076,7 +4154,16 @@
      "kind": "cross-section",
      "spec": "Plan and section panels, schematic scale bars in metres: barchan (horns downwind), transverse ridges, linear dunes, star dune, each with wind arrows. Section: windward erosion slope, brink, lee slip face at 34 degrees, migration arrow, cross-bed foresets dipping downwind. Label schematic forms.",
      "caption": "Dune form encodes wind variability and sand supply; slip faces record migration. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic cross-section figure — Dune types and migration: Dune form encodes wind variability and sand supply; slip faces record migration."
+     "alt": "Schematic cross-section figure — Dune types and migration: Dune form encodes wind variability and sand supply; slip faces record migration.",
+     "labels": {
+      "parts": [
+       "Barchan horns downwind",
+       "Transverse ridges",
+       "Linear dunes",
+       "Star dune",
+       "Lee slip face at 34° with cross-beds"
+      ]
+     }
     }
    ],
    "practice": {
@@ -4822,7 +4909,16 @@
      "kind": "cross-section",
      "spec": "Section 0-2 km wide, 0-200 m depth, schematic: soil with high CO2 0-2 m, epikarst 2-15 m, sinkhole, vertical shaft to conduit at 80 m depth below water table at 60 m, spring at valley floor, drained cave passage at 40 m depth with stalactites/stalagmites. Arrows infiltration, conduit flow, degassing precipitation. Annotate saturation index along path: soil water SI=-1, conduit SI about -0.2, drip water in cave SI=+0.3 (illustrative values, labelled).",
      "caption": "Schematic section: water dissolves where undersaturated along fractures and precipitates where it degasses in caves. Values are illustrative, not a measured dataset.",
-     "alt": "Schematic cross-section figure — Karst cross-section: Schematic section: water dissolves where undersaturated along fractures and precipitates where it degasses in caves."
+     "alt": "Schematic cross-section figure — Karst cross-section: Schematic section: water dissolves where undersaturated along fractures and precipitates where it degasses in caves.",
+     "labels": {
+      "parts": [
+       "Soil and epikarst",
+       "Sinkhole and vertical shaft",
+       "Conduit below the water table",
+       "Drained cave passage with speleothems",
+       "Spring at valley floor"
+      ]
+     }
     },
     {
      "id": "d2",
@@ -4830,7 +4926,12 @@
      "kind": "plot",
      "spec": "X saturation index -2 to +1, y schematic relative rate (arbitrary units, labelled schematic): dissolution rate rising left of SI=0, zero at SI=0, precipitation rising right of SI=0 with shallower slope. Mark pinned examples SI=-1 (IAP/K=0.1) and SI=+0.3 (IAP/K=2). Annotate kinetic inhibition caveat.",
      "caption": "Schematic rate curve: the sign of saturation index predicts tendency; kinetics sets rate. Values are illustrative, not a measured dataset.",
-     "alt": "Schematic plot figure — Saturation index scale: Schematic rate curve: the sign of saturation index predicts tendency; kinetics sets rate."
+     "alt": "Schematic plot figure — Saturation index scale: Schematic rate curve: the sign of saturation index predicts tendency; kinetics sets rate.",
+     "labels": {
+      "x": "Saturation index",
+      "y": "Relative rate (arbitrary units)",
+      "series": "Dissolution when undersaturated, precipitation when supersaturated, zero at equilibrium"
+     }
     }
    ],
    "practice": {
@@ -5301,7 +5402,7 @@
    "question": "How do we reconstruct vanished ice sheets from the landforms and sediments they left behind?",
    "summary": "Glaciers erode by abrasion and plucking, transport debris, and deposit unsorted till and sorted meltwater sediment. Moraines, drumlins, eskers, outwash plains, and varved lake sediments map former ice extent, flow direction, and retreat history. Quaternary deposits record repeated glaciations over the last 2.58 million years.",
    "entry": {
-    "invitation": "Boulders sitting on bedrock of a different rock type, far from any cliff, are receipts for transport by ice.",
+    "invitation": "Boulders sitting on bedrock of a different rock type, far from any cliff, are strong evidence for transport by ice — though lithological mismatch alone cannot uniquely prove glacial transport, since floods and landslides also move rock.",
     "whyItMatters": "Ice sheets covered much of northern continents repeatedly, shaping soils, lakes, coasts, and groundwater aquifers. Their deposits date landscape evolution and calibrate how ice responds to climate change recorded in the Quaternary.",
     "shortAnswer": "Glaciers erode bedrock by abrasion, where debris-laden ice grinds and striates surfaces, and by plucking, where freeze-on and pressure changes quarry jointed blocks. Erosional forms include cirques, aretes, horns, U-shaped valleys, hanging valleys, and fjords. Deposition produces till, unsorted sediment from clay to boulders dropped directly by ice, and stratified drift sorted by meltwater into outwash plains, eskers, and kames. Moraines mark former ice margins, terminal at maximum extent and recessional during pauses in retreat, while drumlins and striations record flow direction. Erratics, boulders of foreign lithology, trace transport paths from source outcrops. Proglacial lakes deposit varves, annual couplets of summer silt and winter clay, and dropstones from icebergs. The Quaternary Period, the last 2.58 million years, saw repeated glacial-interglacial cycles, with ice sheets reaching mid-latitudes and sea level falling to about 134 metres below present in the Lambeck et al. (2014) reconstruction near the last glacial maximum around 21,000 years ago (broad teaching estimates often quote about 120 metres). Dating by radiocarbon, luminescence, and cosmogenic nuclides ties landforms to that chronology.",
     "canSay": [
@@ -5599,7 +5700,16 @@
      "kind": "map",
      "spec": "Plan map 0-50 km, north arrow, scale bar, schematic layout: terminal moraine arc at x=40 km, recessional arcs at x=32 and 24 km, drumlin swarm oriented NW-SE in centre, esker sinuous ridge running NW-SE, outwash plain SE of terminal moraine, kettle lakes, erratic train from marked source at NW corner. Ice-flow arrows NW to SE. The map is schematic.",
      "caption": "Schematic map: margin positions and flow direction are read from landform assemblages. Values are illustrative, not a measured dataset.",
-     "alt": "Schematic map figure — Glacial landform map: Schematic map: margin positions and flow direction are read from landform assemblages."
+     "alt": "Schematic map figure — Glacial landform map: Schematic map: margin positions and flow direction are read from landform assemblages.",
+     "labels": {
+      "parts": [
+       "Terminal and recessional moraine arcs",
+       "Drumlin swarm",
+       "Esker ridge",
+       "Outwash plain and kettle lakes",
+       "Erratic train from source"
+      ]
+     }
     },
     {
      "id": "d2",
@@ -5607,7 +5717,14 @@
      "kind": "cross-section",
      "spec": "Two measured-style schematic sections 0-10 m deep: left, 0-6 m unsorted matrix-supported till (clay to boulders, striated clasts) over striated bedrock at 6 m; right, 0-8 m layered sorted outwash sand/gravel with cross-bedding, kettle fill lens 2-5 m. Grain-size annotations each layer. The sections is schematic.",
      "caption": "Schematic sections: sorting and structure distinguish direct ice deposition from meltwater deposition. Values are illustrative, not a measured dataset.",
-     "alt": "Schematic cross-section figure — Till versus stratified drift sections: Schematic sections: sorting and structure distinguish direct ice deposition from meltwater deposition."
+     "alt": "Schematic cross-section figure — Till versus stratified drift sections: Schematic sections: sorting and structure distinguish direct ice deposition from meltwater deposition.",
+     "labels": {
+      "parts": [
+       "Unsorted matrix-supported till over striated bedrock",
+       "Layered sorted outwash sand and gravel",
+       "Kettle-fill lens"
+      ]
+     }
     }
    ],
    "practice": {
@@ -5774,7 +5891,7 @@
       "Red colour versus grey colour in all cases",
       "Presence of fossils versus absence of fossils",
       "Deposition in lakes versus deposition on land",
-      "Unsorted matrix-supported versus sorted layers"
+      "Typically unsorted, often matrix-supported till versus sorted, layered outwash"
      ],
      "answerIndex": 3,
      "explanation": "Sorting records water versus direct ice deposition.",
@@ -6064,7 +6181,7 @@
    "datedFacts": [
     {
      "fact": "Quaternary Period spans the last 2.58 million years (IUGS chart boundary age)",
-     "asOf": "IUGS International Chronostratigraphic Chart",
+     "asOf": "IUGS International Chronostratigraphic Chart, Quaternary boundary age as charted (2.58 Ma)",
      "sourceId": "iugs-timescale"
     },
     {
@@ -6379,7 +6496,12 @@
      "kind": "cross-section",
      "spec": "Profile dune/beach berm through surf-zone bars to offshore, horizontal 0-500 m, elevation -10 to +5 m relative to mean sea level, schematic profile points: dune crest +5 m at 0 m, berm +2 m at 60 m, shoreline 0 m at 120 m, bar crest -2 m at 220 m, offshore -10 m at 500 m. Budget arrows with pinned example values: river/cliff supply +30,000, longshore net -20,000, offshore loss -10,000, nourishment 0, net 0 m3/yr (illustrative, labelled). Storm-cut and recovery envelopes dashed.",
      "caption": "Schematic profile: shoreline position follows the sediment budget across the active profile. Values are illustrative, not a measured dataset.",
-     "alt": "Schematic cross-section figure — Coastal profile and sediment budget: Schematic profile: shoreline position follows the sediment budget across the active profile."
+     "alt": "Schematic cross-section figure — Coastal profile and sediment budget: Schematic profile: shoreline position follows the sediment budget across the active profile.",
+     "labels": {
+      "x": "Distance across the shore (m)",
+      "y": "Elevation relative to mean sea level (m)",
+      "series": "Dune, berm, shoreline, surf-zone bar and offshore profile; sediment budget arrows"
+     }
     },
     {
      "id": "d2",
@@ -6387,7 +6509,12 @@
      "kind": "plot",
      "spec": "X year 1900-2020, y cumulative relative sea-level change mm, schematic series (labelled schematic, not gauge data): global mean reaching +200 mm by 2018 (IPCC AR6 assessed 1901-2018); rebounding-coast gauge falling at -5 mm/yr to -600 mm by 2020; subsiding-delta gauge rising at +8 mm/yr to +960 mm by 2020. Annotate rates with periods; note satellite altimetry begins early 1990s; uncertainty bands schematic.",
      "caption": "Schematic series: local relative trends differ from global ocean change by land motion. Values are illustrative, not a measured dataset.",
-     "alt": "Schematic plot figure — Relative sea-level records compared: Schematic series: local relative trends differ from global ocean change by land motion."
+     "alt": "Schematic plot figure — Relative sea-level records compared: Schematic series: local relative trends differ from global ocean change by land motion.",
+     "labels": {
+      "x": "Year",
+      "y": "Cumulative relative sea-level change (mm)",
+      "series": "Global mean, rebounding coast falling, subsiding delta rising"
+     }
     }
    ],
    "practice": {
@@ -7140,7 +7267,12 @@
      "kind": "profile",
      "spec": "X distance from divide 0-50 km, y elevation 0-2000 m. Steady concave profile from slope S=0.05*A^-0.45 (A drainage area km2): slope checkpoints A=1, 0.050; A=10, 0.018; A=100, 0.0063; A=1000, 0.0022. Integrate downstream with area growing 1 to 1000 km2. Second profile identical upstream, knickpoint at 30 km separating relict upstream reach from incised downstream reach 200 m lower; terrace treads marked above channel.",
      "caption": "Concavity and knickpoints record incision history and perturbations.",
-     "alt": "Schematic profile figure — River long profile and knickpoint: Concavity and knickpoints record incision history and perturbations."
+     "alt": "Schematic profile figure — River long profile and knickpoint: Concavity and knickpoints record incision history and perturbations.",
+     "labels": {
+      "x": "Distance from divide (km)",
+      "y": "Elevation (m)",
+      "series": "Steady concave profile against profile with knickpoint and terraces"
+     }
     },
     {
      "id": "d2",
@@ -7148,7 +7280,12 @@
      "kind": "plot",
      "spec": "X local relief 0-3000 m, y erosion rate 0.001-10 mm/yr log scale declared. Schematic bands (labelled schematic, not plotted measurements): craton relief 0-300 m, 0.01-0.05 mm/yr; moderate relief 300-1000 m, about 0.1 mm/yr; active orogen 1000-3000 m, 1-5+ mm/yr. Method symbols: sediment yield (years-decades), cosmogenic (millennia), dated surface (10^4-10^6 yr), with averaging timescales annotated.",
      "caption": "Schematic bands: erosion rises with relief and activity across orders of magnitude, by method and timescale. Values are illustrative, not a measured dataset.",
-     "alt": "Schematic plot figure — Erosion rate versus relief: Schematic bands: erosion rises with relief and activity across orders of magnitude, by method and timescale."
+     "alt": "Schematic plot figure — Erosion rate versus relief: Schematic bands: erosion rises with relief and activity across orders of magnitude, by method and timescale.",
+     "labels": {
+      "x": "Local relief (m)",
+      "y": "Erosion rate (mm/yr, log scale)",
+      "series": "Craton, moderate relief and active orogen bands by measurement method"
+     }
     }
    ],
    "practice": {

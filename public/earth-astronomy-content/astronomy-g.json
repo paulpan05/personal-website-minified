@@ -300,7 +300,12 @@
      "kind": "plot",
      "spec": "x-axis rotation speed 50-350 km/s log scale, y-axis absolute magnitude -16 to -23 inverted; relation M=-21-7.5log10(v/200) with 0.3 mag scatter band; points schematic.",
      "caption": "Disk luminosity rises steeply with rotation speed, enabling distances. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic plot figure — Tully-Fisher relation: Disk luminosity rises steeply with rotation speed, enabling distances."
+     "alt": "Schematic plot figure — Tully-Fisher relation: Disk luminosity rises steeply with rotation speed, enabling distances.",
+     "labels": {
+      "x": "Rotation speed (km/s, log scale)",
+      "y": "Absolute magnitude (inverted)",
+      "series": "Tully–Fisher relation with scatter band"
+     }
     },
     {
      "id": "d2",
@@ -308,7 +313,12 @@
      "kind": "plot",
      "spec": "x-axis stellar mass 1e7-1e12 Msun log, left y-axis number density per dex log Schechter curve turnover 1e11 Msun; right curve efficiency versus halo mass peaking 20% at 1e12 Msun halo.",
      "caption": "Census turns over at high mass; efficiency peaks at intermediate halos.",
-     "alt": "Schematic plot figure — Stellar mass function and efficiency: Census turns over at high mass; efficiency peaks at intermediate halos."
+     "alt": "Schematic plot figure — Stellar mass function and efficiency: Census turns over at high mass; efficiency peaks at intermediate halos.",
+     "labels": {
+      "x": "Stellar mass (solar masses, log scale)",
+      "y": "Number density per dex (log scale)",
+      "series": "Galaxy stellar mass function; star-formation efficiency peaking at intermediate halo mass"
+     }
     }
    ],
    "code": {
@@ -1067,7 +1077,12 @@
      "kind": "plot",
      "spec": "x-axis radius 0-30 kpc, y-axis speed 0-260 km/s; observed flat points with errors; stellar disk component peaking 150 km/s at 7 kpc declining; gas component low; halo component rising to 200; total flat.",
      "caption": "Components sum to flat total; disk-halo trade-off is the degeneracy.",
-     "alt": "Schematic plot figure — Rotation curve decomposition: Components sum to flat total; disk-halo trade-off is the degeneracy."
+     "alt": "Schematic plot figure — Rotation curve decomposition: Components sum to flat total; disk-halo trade-off is the degeneracy.",
+     "labels": {
+      "x": "Galactocentric radius (kpc)",
+      "y": "Circular speed (km/s)",
+      "series": "Stellar disk, gas and halo components summing to the flat total"
+     }
     },
     {
      "id": "d2",
@@ -1075,7 +1090,12 @@
      "kind": "plot",
      "spec": "log-log x-axis radius 0.1-10 kpc, y-axis density; NFW cusp slope -1 inner, cored profile flat inner; inset rotation speed rising steeply versus slowly.",
      "caption": "Inner density slope distinguishes cusped from cored halos in dwarfs.",
-     "alt": "Schematic plot figure — Cusp versus core in dwarfs: Inner density slope distinguishes cusped from cored halos in dwarfs."
+     "alt": "Schematic plot figure — Cusp versus core in dwarfs: Inner density slope distinguishes cusped from cored halos in dwarfs.",
+     "labels": {
+      "x": "Radius (kpc, log scale)",
+      "y": "Dark-matter density (log scale)",
+      "series": "NFW cusp against cored profile in dwarf galaxies"
+     }
     }
    ],
    "code": {
@@ -1831,7 +1851,12 @@
      "kind": "plot",
      "spec": "log-log x-axis gas surface density 1-1e4 Msun/pc2, y-axis SFR surface density 10⁻⁴ to 10² M☉/yr/kpc², normalisation Σ_SFR≈2.5×10⁻⁴ Σ_gas^1.4 in those units; total-gas power law slope 1.4; HI branch saturating at 10 Msun/pc2; molecular branch linear with depletion 2 Gyr and starburst offset to 50 Myr.",
      "caption": "Molecular gas tracks star formation; HI saturates as shielding converts it.",
-     "alt": "Schematic plot figure — Kennicutt-Schmidt relation by phase: Molecular gas tracks star formation; HI saturates as shielding converts it."
+     "alt": "Schematic plot figure — Kennicutt-Schmidt relation by phase: Molecular gas tracks star formation; HI saturates as shielding converts it.",
+     "labels": {
+      "x": "Gas surface density (solar masses/pc², log scale)",
+      "y": "Star-formation-rate surface density (log scale)",
+      "series": "Total gas, atomic gas saturating, molecular gas linear, starbursts offset"
+     }
     },
     {
      "id": "d2",
@@ -1839,7 +1864,15 @@
      "kind": "budget",
      "spec": "Box diagram: circumgalactic medium -> accretion -> gas reservoir -> star formation -> stars; outflow arrow with mass loading eta to halo, fountain return arrow; annotate depletion time and recycling fraction.",
      "caption": "Reservoir balance among accretion, consumption, outflow and return sets SFR.",
-     "alt": "Schematic budget figure — Baryon cycle regulator: Reservoir balance among accretion, consumption, outflow and return sets SFR."
+     "alt": "Schematic budget figure — Baryon cycle regulator: Reservoir balance among accretion, consumption, outflow and return sets SFR.",
+     "labels": {
+      "parts": [
+       "Circumgalactic medium",
+       "Accretion into the gas reservoir",
+       "Star formation into stars",
+       "Outflow to the halo and fountain return"
+      ]
+     }
     }
    ],
    "code": {
@@ -2591,7 +2624,16 @@
      "kind": "cross-section",
      "spec": "Central black hole and disk, broad-line region sub-pc, dusty torus parsec scale, narrow-line region cone hundreds pc, jet axis vertical; sightlines face-on Type 1, edge-on Type 2, jet-on blazar marked; log radial scale declared.",
      "caption": "Orientation and torus obscuration produce Type 1, Type 2 and blazar views.",
-     "alt": "Schematic cross-section figure — Unified model geometry: Orientation and torus obscuration produce Type 1, Type 2 and blazar views."
+     "alt": "Schematic cross-section figure — Unified model geometry: Orientation and torus obscuration produce Type 1, Type 2 and blazar views.",
+     "labels": {
+      "parts": [
+       "Black hole and accretion disk",
+       "Broad-line region",
+       "Dusty torus",
+       "Narrow-line cone and jet",
+       "Type 1, Type 2 and blazar sightlines"
+      ]
+     }
     },
     {
      "id": "d2",
@@ -2599,7 +2641,12 @@
      "kind": "plot",
      "spec": "Schematic log-log plot, placements illustrative and not a measured sample: x-axis black hole mass 10⁶–10¹⁰ M☉, y-axis luminosity 10⁴²–10⁴⁹ erg/s, so the Eddington line L_Edd = 1.26×10³⁸(M/M☉) erg/s, reaching 1.26×10⁴⁸ erg/s at 10¹⁰ M☉, stays inside the axes. Illustrative points (mass M☉, luminosity erg/s): Seyferts (10⁷, 10⁴³) and (10⁸, 10⁴⁴), well below the line; quasars (10⁸, 10⁴⁶), (10⁹, 5×10⁴⁷) and (3×10⁹, 10⁴⁸), near the line; Sgr A* at (4×10⁶, 10³⁶) lies below the axis range and is shown by a labelled inset arrow, about 2×10⁻⁹ of Eddington.",
      "caption": "Eddington ratio orders quasars, Seyferts and quiet nuclei. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic plot figure — Eddington ratio versus mass: Eddington ratio orders quasars, Seyferts and quiet nuclei."
+     "alt": "Schematic plot figure — Eddington ratio versus mass: Eddington ratio orders quasars, Seyferts and quiet nuclei.",
+     "labels": {
+      "x": "Black hole mass (solar masses, log scale)",
+      "y": "Luminosity (erg/s, log scale)",
+      "series": "Eddington line; quasars near it, Seyferts below, Sgr A* far below"
+     }
     }
    ],
    "code": null,
@@ -3378,7 +3425,12 @@
      "kind": "plot",
      "spec": "Log-log scatter: x-axis bulge velocity dispersion sigma 70 to 400 km/s, y-axis black hole mass 10^5 to 10^10 solar masses. Series: power law M = 10^8.5 (sigma/200)^4.5 solar masses as a line, band of plus/minus 0.3 dex intrinsic scatter shaded, illustrative points scattered within band with 0.4 dex error bars, pseudobulge points plotted as open symbols offset below the line. Both axes logarithmic, declared.",
      "caption": "Black hole mass rises steeply with bulge velocity dispersion, with real scatter and pseudobulges falling below the main relation. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic plot figure — The M-sigma relation with scatter: Black hole mass rises steeply with bulge velocity dispersion, with real scatter and pseudobulges falling below the main relation."
+     "alt": "Schematic plot figure — The M-sigma relation with scatter: Black hole mass rises steeply with bulge velocity dispersion, with real scatter and pseudobulges falling below the main relation.",
+     "labels": {
+      "x": "Bulge velocity dispersion σ (km/s, log scale)",
+      "y": "Black hole mass (solar masses, log scale)",
+      "series": "M–σ relation with intrinsic scatter; pseudobulges below the line"
+     }
     },
     {
      "id": "d2",
@@ -3386,7 +3438,12 @@
      "kind": "budget",
      "spec": "Bar budget in erg, logarithmic y-axis 10^55 to 10^62: binding energy of 10^10 solar masses of gas at sigma 300 km/s (about 10^58 erg), supernova energy from forming 10^10 solar masses of stars, about one supernova per 100 solar masses at 10^51 erg each (about 10^59 erg), AGN output growing a 10^8 solar-mass black hole at efficiency 0.1 (about 10^61 erg), and 1 percent coupled fraction of that output (about 10^59 erg).",
      "caption": "Even one percent coupling of AGN output exceeds the binding energy of bulge gas, so coupling and timing, not total energy, are the constraints.",
-     "alt": "Schematic budget figure — Feedback energy budget versus gas binding energy: Even one percent coupling of AGN output exceeds the binding energy of bulge gas, so coupling and timing, not total energy, are the constraints."
+     "alt": "Schematic budget figure — Feedback energy budget versus gas binding energy: Even one percent coupling of AGN output exceeds the binding energy of bulge gas, so coupling and timing, not total energy, are the constraints.",
+     "labels": {
+      "x": "Bulge gas binding, supernovae, AGN output, 1% coupled AGN",
+      "y": "Energy (erg, log scale)",
+      "series": "Feedback energy budget against gas binding energy"
+     }
     }
    ],
    "code": null,
@@ -4149,7 +4206,12 @@
      "kind": "budget",
      "spec": "Stacked bar for a cluster with M500 = 5e14 solar masses: stars 1e13 (2 percent), hot gas 6e13 (12 percent), dark matter 4.3e14 (86 percent). Linear mass axis in solar masses with percentage labels; second bar shows cosmic baryon fraction 0.156 for comparison.",
      "caption": "Gas outweighs stars severalfold, yet both together are only about 15 percent of cluster mass.",
-     "alt": "Schematic budget figure — Mass components within r500: Gas outweighs stars severalfold, yet both together are only about 15 percent of cluster mass."
+     "alt": "Schematic budget figure — Mass components within r500: Gas outweighs stars severalfold, yet both together are only about 15 percent of cluster mass.",
+     "labels": {
+      "x": "Cluster mass within r₅₀₀, and cosmic average",
+      "y": "Mass fraction (stacked)",
+      "series": "Stars, hot gas and dark matter fractions"
+     }
     },
     {
      "id": "d2",
@@ -4157,7 +4219,12 @@
      "kind": "profile",
      "spec": "Plot radius 0.1 to 2 Mpc (log) versus enclosed mass 10^13 to 10^15 solar masses (log). Series computed from M(r) = -(kT r / G mu m_p)(d ln rho/d ln r + d ln T/d ln r) with kT = 8 keV falling to 5 keV, density slope -1 to -2.5; mark r500 and r200; shaded band plus/minus 20 percent for non-thermal pressure bias.",
      "caption": "Enclosed mass grows with radius; hydrostatic estimates carry a systematic band from non-thermal pressure.",
-     "alt": "Schematic profile figure — Hydrostatic mass profile from temperature and density slopes: Enclosed mass grows with radius; hydrostatic estimates carry a systematic band from non-thermal pressure."
+     "alt": "Schematic profile figure — Hydrostatic mass profile from temperature and density slopes: Enclosed mass grows with radius; hydrostatic estimates carry a systematic band from non-thermal pressure.",
+     "labels": {
+      "x": "Radius (Mpc, log scale)",
+      "y": "Enclosed mass (solar masses, log scale)",
+      "series": "Hydrostatic mass profile with non-thermal-pressure bias band; r₅₀₀ and r₂₀₀ marked"
+     }
     }
    ],
    "code": {
@@ -4932,7 +4999,16 @@
      "kind": "orbit",
      "spec": "Schematic computed geometry: observer at origin, lens plane at D_l, source plane at D_s; rays from source at beta = 0, 0.5, 1.5 theta_E bending at lens plane to images theta solving theta - theta_E^2/theta = beta for a point mass, theta_E = 1 arcsec. Mark Einstein ring radius, image positions, and caustic point.",
      "caption": "Perfect alignment gives an Einstein ring; offset sources give two images of unequal brightness. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic orbit figure — Lens geometry and Einstein ring: Perfect alignment gives an Einstein ring; offset sources give two images of unequal brightness."
+     "alt": "Schematic orbit figure — Lens geometry and Einstein ring: Perfect alignment gives an Einstein ring; offset sources give two images of unequal brightness.",
+     "labels": {
+      "parts": [
+       "Observer",
+       "Lens plane: rays bend",
+       "Source plane",
+       "Einstein ring at perfect alignment",
+       "Two images when offset"
+      ]
+     }
     },
     {
      "id": "d2",
@@ -4940,7 +5016,12 @@
      "kind": "plot",
      "spec": "Plot magnification A(u) = (u^2+2)/(u sqrt(u^2+4)) versus time in units of Einstein crossing time t_E, u(t)=sqrt(u_min^2+(t/t_E)^2), for u_min = 0.1, 0.3, 1.0. Y-axis magnification 1 to 12, x-axis -3 to 3 t_E. Symmetric curves, identical in all bands.",
      "caption": "Microlensing light curves are symmetric, achromatic, and peak higher for closer alignment.",
-     "alt": "Schematic plot figure — Microlensing magnification curve: Microlensing light curves are symmetric, achromatic, and peak higher for closer alignment."
+     "alt": "Schematic plot figure — Microlensing magnification curve: Microlensing light curves are symmetric, achromatic, and peak higher for closer alignment.",
+     "labels": {
+      "x": "Time (Einstein crossing times)",
+      "y": "Magnification",
+      "series": "Microlensing curves for closest approaches 0.1, 0.3 and 1.0 Einstein radii"
+     }
     }
    ],
    "code": {
@@ -5717,7 +5798,12 @@
      "kind": "plot",
      "spec": "Log-log plot xi(r) versus r 0.5 to 200 Mpc/h: power law (r/5)^-1.8 to 30 Mpc/h, then falling through zero near 100, with a few-percent bump near 105 Mpc/h labelled BAO (150 Mpc comoving). Horizontal line xi=0, vertical line at r0=5. Error bars growing at large r from cosmic variance.",
      "caption": "Clustering is a steep power law on small scales with a small acoustic bump near 100 Mpc/h.",
-     "alt": "Schematic plot figure — Correlation function with BAO feature: Clustering is a steep power law on small scales with a small acoustic bump near 100 Mpc/h."
+     "alt": "Schematic plot figure — Correlation function with BAO feature: Clustering is a steep power law on small scales with a small acoustic bump near 100 Mpc/h.",
+     "labels": {
+      "x": "Separation r (Mpc/h, log scale)",
+      "y": "Correlation function ξ(r) (log scale)",
+      "series": "Power-law clustering with the baryon acoustic oscillation bump near 105 Mpc/h"
+     }
     },
     {
      "id": "d2",
@@ -5725,7 +5811,12 @@
      "kind": "plot",
      "spec": "Log-log P(k) in (Mpc/h)^3 versus k 0.001 to 1 h/Mpc: rising as k at low k, peak near k=0.02 h/Mpc, falling roughly k^-1.5 at high k, percent-level BAO wiggles superimposed between 0.05 and 0.3. Annotate equality horizon and nonlinear scale.",
      "caption": "The power spectrum peaks at the equality horizon scale, with acoustic wiggles on smaller scales.",
-     "alt": "Schematic plot figure — Matter power spectrum turnover: The power spectrum peaks at the equality horizon scale, with acoustic wiggles on smaller scales."
+     "alt": "Schematic plot figure — Matter power spectrum turnover: The power spectrum peaks at the equality horizon scale, with acoustic wiggles on smaller scales.",
+     "labels": {
+      "x": "Wavenumber k (h/Mpc, log scale)",
+      "y": "Matter power spectrum P(k) (log scale)",
+      "series": "Turnover at the equality horizon; acoustic wiggles at smaller scales"
+     }
     }
    ],
    "code": {
@@ -6495,7 +6586,12 @@
      "kind": "plot",
      "spec": "Plot log SFR density (Msun/yr/Mpc^3) versus redshift 0 to 8 (reversed axis, time increasing right to left optional): values approx z=0:0.01, z=1:0.06, z=2:0.10 peak, z=3:0.08, z=4:0.05, z=6:0.015, z=8:0.005. Shaded uncertainty band factor 1.5; annotate integrated stellar mass density check.",
      "caption": "Star formation density peaks near redshift 2 at ten times today's value.",
-     "alt": "Schematic plot figure — Madau plot: cosmic star formation density: Star formation density peaks near redshift 2 at ten times today's value."
+     "alt": "Schematic plot figure — Madau plot: cosmic star formation density: Star formation density peaks near redshift 2 at ten times today's value.",
+     "labels": {
+      "x": "Redshift",
+      "y": "Star-formation-rate density (solar masses/yr/Mpc³, log scale)",
+      "series": "Cosmic star formation peaking near redshift 2"
+     }
     },
     {
      "id": "d2",
@@ -6503,7 +6599,12 @@
      "kind": "plot",
      "spec": "Log-log SFR (0.01 to 300 Msun/yr) versus stellar mass (10^8 to 10^12 Msun): main-sequence lines at z=2 (SFR approx 3e-9 x Mstar per year) and z=0 (SFR approx 1e-10 x Mstar per year, thirty times lower), scatter band 0.3 dex, quenched cloud 1-2 dex below sequence at high mass, arrow showing quenching path through green valley.",
      "caption": "Galaxies grow along a main sequence that sinks with time; quenched systems fall well below it.",
-     "alt": "Schematic plot figure — Main sequence and quenching departure: Galaxies grow along a main sequence that sinks with time; quenched systems fall well below it."
+     "alt": "Schematic plot figure — Main sequence and quenching departure: Galaxies grow along a main sequence that sinks with time; quenched systems fall well below it.",
+     "labels": {
+      "x": "Stellar mass (solar masses, log scale)",
+      "y": "Star formation rate (solar masses/yr, log scale)",
+      "series": "Main sequence at redshift 2 and today; quenched galaxies below"
+     }
     }
    ],
    "code": null,
@@ -7292,15 +7393,25 @@
      "kind": "plot",
      "spec": "Plot log phi (per Mpc^3 per mag) versus M_UV -23 to -16. Curves are Schechter functions phi(M) = 0.4 ln(10) phi* 10^(-0.4 (M-M*) (alpha+1)) exp(-10^(-0.4 (M-M*))) with schematic parameters z=6: M*=-20.9, phi*=5e-4, alpha=-1.9; z=10: M*=-20.4, phi*=3e-5, alpha=-2.0; z=12: M*=-20.1, phi*=1e-5, alpha=-2.0. Points with Poisson error bars at the bright end sampled from the z=10 and z=12 curves; shaded band a factor of 3-10 below the z=10 bright end labelled pre-JWST extrapolation. Parameters are schematic, not a fitted data release.",
      "caption": "Schematic UV luminosity functions at z = 6, 10, and 12 (parameters illustrative, not a fitted data release): bright early galaxies sit above older extrapolations and the bright end cuts off exponentially, while number density per magnitude rises steeply toward fainter magnitudes for the plotted faint-end slopes of −1.9 to −2.0.",
-     "alt": "Schematic plot figure — UV luminosity function at z=6, 10, 12: bright-end points lie above a pre-JWST extrapolation band, the bright end cuts off exponentially, and the faint end rises steeply toward faint magnitudes."
+     "alt": "Schematic plot figure — UV luminosity function at z=6, 10, 12: bright-end points lie above a pre-JWST extrapolation band, the bright end cuts off exponentially, and the faint end rises steeply toward faint magnitudes.",
+     "labels": {
+      "x": "Absolute ultraviolet magnitude M_UV",
+      "y": "Number density φ (per Mpc³ per mag, log scale)",
+      "series": "Luminosity functions at z = 6, 10 and 12 above the pre-JWST extrapolation"
+     }
     },
     {
      "id": "d2",
      "title": "Lyman break dropout signature",
      "kind": "spectrum",
      "spec": "Schematic spectrum flux versus observed wavelength 0.8 to 3 micrometres for z=10 galaxy: zero flux below 1.34 micrometres (redshifted Ly-alpha), rising continuum redward with rest-ultraviolet emission line spikes (C III], C IV); overlay dusty z=3 interloper with gradual red slope and no sharp break; mark filter bands.",
-     "caption": "A sharp flux cutoff distinguishes a true high-redshift galaxy from a dusty interloper. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic spectrum figure — Lyman break dropout signature: A sharp flux cutoff distinguishes a true high-redshift galaxy from a dusty interloper."
+     "caption": "A sharp flux cutoff is the dropout signature of a high-redshift galaxy, but broadband photometry alone can be mimicked by a dusty interloper; a sufficiently resolved spectroscopic break is what discriminates between the two. Schematic figure with illustrative values, not a measured dataset.",
+     "alt": "Schematic spectrum figure — Lyman break dropout signature: A sharp flux cutoff is the dropout signature of a high-redshift galaxy, but broadband photometry alone can be mimicked by a dusty interloper; a sufficiently resolved spectroscopic break is what discriminates between the two.",
+     "labels": {
+      "x": "Observed wavelength (micrometres)",
+      "y": "Flux",
+      "series": "High-redshift galaxy with sharp Lyman break; dusty interloper with gradual slope"
+     }
     }
    ],
    "code": null,
@@ -7788,7 +7899,7 @@
      "sourceId": "naidu-mom-z14-2025"
     },
     {
-     "fact": "Early JWST surveys find more UV-bright z=10-12 galaxies than many pre-JWST luminosity-function extrapolations, by factors of several depending on corrections; spectroscopic confirmations have since extended to z about 14.4 (2025)",
+     "fact": "Early JWST surveys find more UV-bright z=10-12 galaxies than many pre-JWST luminosity-function extrapolations, by factors of several depending on corrections (the z about 14.4 spectroscopic record is the separate 2025 result in the preceding dated fact, Naidu et al. 2025)",
      "asOf": "2022-2025 surveys",
      "sourceId": "harikane-jwst-lf-2023"
     }

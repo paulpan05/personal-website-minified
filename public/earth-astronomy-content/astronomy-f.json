@@ -300,7 +300,12 @@
      "kind": "plot",
      "spec": "Log-log plot: x = density 0.001 to 1000 per cubic centimetre, y = pressure nT 100 to 10^5 K/cm^3. Schematic S-shaped equilibrium curve through anchor points (density per cm^3, nT in K/cm^3): (0.1, 800), (0.4, 3200) warm branch near 8000 K, (1, 3000) and (10, 3000) unstable middle segment dashed, (30, 3000) cold branch near 100 K, (100, 8000); horizontal line at typical pressure 3000 K/cm^3 intersecting warm, unstable, and cold points.",
      "caption": "At one pressure, cold and warm gas are stable and intermediate gas is not. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic plot figure — Thermal equilibrium curve: At one pressure, cold and warm gas are stable and intermediate gas is not."
+     "alt": "Schematic plot figure — Thermal equilibrium curve: At one pressure, cold and warm gas are stable and intermediate gas is not.",
+     "labels": {
+      "x": "Gas density (per cm³, log scale)",
+      "y": "Pressure nT (K/cm³, log scale)",
+      "series": "Warm stable, unstable and cold stable branches at one pressure"
+     }
     },
     {
      "id": "d2",
@@ -308,7 +313,12 @@
      "kind": "budget",
      "spec": "Paired bar chart: phases hot, warm ionised, warm neutral, cold neutral, molecular. Volume fractions roughly 50, 20, 25, 4, 1 percent; mass fractions roughly 1, 10, 25, 30, 34 percent; annotate temperatures 10^6, 8000, 8000, 100, 15 K.",
      "caption": "Hot gas fills volume; cold and molecular gas hold the mass.",
-     "alt": "Schematic budget figure — Phase fractions by volume and mass: Hot gas fills volume; cold and molecular gas hold the mass."
+     "alt": "Schematic budget figure — Phase fractions by volume and mass: Hot gas fills volume; cold and molecular gas hold the mass.",
+     "labels": {
+      "x": "Hot, warm ionised, warm neutral, cold neutral, molecular gas",
+      "y": "Fraction (%)",
+      "series": "Volume fraction beside mass fraction for each interstellar phase"
+     }
     }
    ],
    "practice": {
@@ -1062,7 +1072,12 @@
      "kind": "spectrum",
      "spec": "Schematic plot, both curves on the same normalisation: x = inverse wavelength 0 to 8 per micrometre, y = A_lambda/E(B-V) 0 to 18. Anchor points (inverse wavelength, Milky Way with R_V = 3.1, SMC with R_V ≈ 2.7), schematic shapes after the extinction-curve discussion in Draine, not measured data: (0, 0, 0), (1.8, 3.1, 2.7) at V, (2.3, 4.1, 3.7) at B, (2.7, 5.0, 4.7), (3.5, 6.2, 6.8), (4.6, 9.0, 8.2) at the 2175-angstrom bump, where the Milky Way bumps and the SMC rises smoothly, (6, 8.0, 11.3), (8, 10.0, 17.0) far-ultraviolet rise; mark B and V bands. The SMC sits lower at V because its R_V is smaller, then far higher in the far ultraviolet because its curve is steeper.",
      "caption": "On a common A_lambda/E(B-V) scale, the SMC curve starts below the Milky Way at V, lacks its ultraviolet bump, then rises far more steeply into the far ultraviolet. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic spectrum figure — Extinction curves: On a common A_lambda/E(B-V) scale, the SMC curve starts below the Milky Way at V, lacks its ultraviolet bump, then rises far more steeply into the far ultraviolet."
+     "alt": "Schematic spectrum figure — Extinction curves: On a common A_lambda/E(B-V) scale, the SMC curve starts below the Milky Way at V, lacks its ultraviolet bump, then rises far more steeply into the far ultraviolet.",
+     "labels": {
+      "x": "Inverse wavelength (per micrometre)",
+      "y": "Extinction Aλ/E(B−V)",
+      "series": "Milky Way curve with 2175 Å bump; SMC curve steeper in far ultraviolet"
+     }
     },
     {
      "id": "d2",
@@ -1070,7 +1085,12 @@
      "kind": "spectrum",
      "spec": "Log-log schematic plot: x = wavelength 1 to 1000 micrometres, y = flux density arbitrary units. PAH spikes at 3.3, 6.2, 7.7, 11.3 micrometres, warm continuum, and a cold modified-blackbody continuum F_lambda proportional to lambda^-beta times the Planck function with emissivity index beta = 1.5, peaking near 123 micrometres for 18 K grains (a pure blackbody, beta = 0, would peak near 162 micrometres); annotate silicate absorption at 9.7 micrometres.",
      "caption": "Absorbed starlight re-emerges as PAH bands plus thermal far-infrared continuum. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic spectrum figure — Dust infrared spectrum: Absorbed starlight re-emerges as PAH bands plus thermal far-infrared continuum."
+     "alt": "Schematic spectrum figure — Dust infrared spectrum: Absorbed starlight re-emerges as PAH bands plus thermal far-infrared continuum.",
+     "labels": {
+      "x": "Wavelength (micrometres, log scale)",
+      "y": "Flux density (arbitrary units, log scale)",
+      "series": "PAH bands, silicate absorption and cold thermal continuum"
+     }
     }
    ],
    "practice": {
@@ -1825,7 +1845,15 @@
      "kind": "cross-section",
      "spec": "Horizontal distance from ionizing star 0-10 pc (log scale declared); layers: HII region to Strömgren radius 3.1 pc for Q=1e49/s, n=100/cm3, PDR shell 3.1-4 pc, molecular cloud beyond; annotate T=1e4, 300, 15 K and dominant tracers H-alpha, [CII], CO.",
      "caption": "One cloud, three regimes: ionized, photodissociation and molecular layers each emit different lines.",
-     "alt": "Schematic cross-section figure — Layered cloud cross-section: One cloud, three regimes: ionized, photodissociation and molecular layers each emit different lines."
+     "alt": "Schematic cross-section figure — Layered cloud cross-section: One cloud, three regimes: ionized, photodissociation and molecular layers each emit different lines.",
+     "labels": {
+      "parts": [
+       "H II region around the ionising star",
+       "Photodissociation region shell",
+       "Molecular cloud beyond",
+       "Hα, [C II] and CO tracers"
+      ]
+     }
     },
     {
      "id": "d2",
@@ -1833,7 +1861,12 @@
      "kind": "spectrum",
      "spec": "x-axis LSR velocity -150 to +150 km/s, y-axis brightness temperature K; synthetic HI profile with peaks at -40, +20 km/s and sharp terminal edge at +110 km/s for longitude 30 degrees; mark tangent-point velocity.",
      "caption": "The sharp edge of an HI profile at the terminal velocity traces inner-Galaxy rotation. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic spectrum figure — 21-cm spectrum and terminal velocity: The sharp edge of an HI profile at the terminal velocity traces inner-Galaxy rotation."
+     "alt": "Schematic spectrum figure — 21-cm spectrum and terminal velocity: The sharp edge of an HI profile at the terminal velocity traces inner-Galaxy rotation.",
+     "labels": {
+      "x": "Velocity relative to local standard of rest (km/s)",
+      "y": "Brightness temperature (K)",
+      "series": "21-cm profile with sharp terminal-velocity edge at the tangent point"
+     }
     }
    ],
    "code": {
@@ -2592,7 +2625,12 @@
      "kind": "plot",
      "spec": "x-axis time 0-30 Myr, y-axis radius pc; Weaver curves R=27(L38/n0)^(1/5) t6^(3/5) pc for L38=0.3,1,3 at n0=1/cm3; mark 107 pc at 10 Myr for L38=1; linear axes.",
      "caption": "Clustered supernovae inflate bubbles to hundreds of parsecs within tens of millions of years.",
-     "alt": "Schematic plot figure — Superbubble growth: Clustered supernovae inflate bubbles to hundreds of parsecs within tens of millions of years."
+     "alt": "Schematic plot figure — Superbubble growth: Clustered supernovae inflate bubbles to hundreds of parsecs within tens of millions of years.",
+     "labels": {
+      "x": "Time (Myr)",
+      "y": "Superbubble radius (pc)",
+      "series": "Wind and supernova power at three luminosities in uniform gas"
+     }
     },
     {
      "id": "d2",
@@ -2600,7 +2638,12 @@
      "kind": "plot",
      "spec": "log-log: x-axis cloud size 0.1-100 pc, y-axis velocity dispersion 0.1-10 km/s; line sigma=0.7 L^0.5 km/s with L in pc; horizontal line at thermal 0.2 km/s for 15 K; shaded scatter factor 2.",
      "caption": "Turbulent linewidths grow with scale and far exceed thermal motion in molecular clouds.",
-     "alt": "Schematic plot figure — Linewidth-size relation: Turbulent linewidths grow with scale and far exceed thermal motion in molecular clouds."
+     "alt": "Schematic plot figure — Linewidth-size relation: Turbulent linewidths grow with scale and far exceed thermal motion in molecular clouds.",
+     "labels": {
+      "x": "Cloud size (pc, log scale)",
+      "y": "Velocity dispersion (km/s, log scale)",
+      "series": "Turbulent linewidth–size relation above the thermal linewidth"
+     }
     }
    ],
    "code": null,
@@ -3348,7 +3391,12 @@
      "kind": "cross-section",
      "spec": "x-axis radius -20 to 20 kpc, y-axis height -5 to 5 kpc; thin disk scale height 0.3 kpc, thick 0.9 kpc, bar/bulge to 3 kpc, stellar halo dots to 20 kpc, Sun marked at 8.2 kpc; dark halo shaded to 50 kpc inset note.",
      "caption": "Disk, bar and stellar halo sit inside a much larger dark halo.",
-     "alt": "Schematic cross-section figure — Milky Way components, edge-on: Disk, bar and stellar halo sit inside a much larger dark halo."
+     "alt": "Schematic cross-section figure — Milky Way components, edge-on: Disk, bar and stellar halo sit inside a much larger dark halo.",
+     "labels": {
+      "x": "Galactocentric radius (kpc)",
+      "y": "Height above the plane (kpc)",
+      "series": "Thin disk, thick disk, bar and bulge, stellar halo; Sun marked"
+     }
     },
     {
      "id": "d2",
@@ -3356,7 +3404,12 @@
      "kind": "plot",
      "spec": "x-axis radius 0-30 kpc, y-axis circular speed 0-260 km/s; observed flat ~225 km/s points with error bars; disk+bulge-only model falling to ~130 km/s at 30 kpc; disk+halo model flat.",
      "caption": "Flat rotation far beyond the bright disk requires extended dark mass.",
-     "alt": "Schematic plot figure — Rotation curve with and without halo: Flat rotation far beyond the bright disk requires extended dark mass."
+     "alt": "Schematic plot figure — Rotation curve with and without halo: Flat rotation far beyond the bright disk requires extended dark mass.",
+     "labels": {
+      "x": "Galactocentric radius (kpc)",
+      "y": "Circular speed (km/s)",
+      "series": "Observed flat rotation; disk and bulge only; disk plus dark halo"
+     }
     }
    ],
    "code": {
@@ -4111,7 +4164,12 @@
      "kind": "plot",
      "spec": "x-axis Lz -2000 to 2000 kpc km/s, y-axis energy in 1e5 km2/s2 from -2.5 to -0.5; disk cluster near Lz=1800, Gaia-Sausage-Enceladus near Lz=0 high eccentricity, Sagittarius clump offset; schematic computed points with stated spreads.",
      "caption": "Accreted debris clusters in conserved quantities long after spreading on the sky. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic plot figure — Energy-angular momentum clustering: Accreted debris clusters in conserved quantities long after spreading on the sky."
+     "alt": "Schematic plot figure — Energy-angular momentum clustering: Accreted debris clusters in conserved quantities long after spreading on the sky.",
+     "labels": {
+      "x": "Angular momentum Lz (kpc km/s)",
+      "y": "Orbital energy (10⁵ km²/s²)",
+      "series": "Disk stars, Gaia-Sausage-Enceladus debris and Sagittarius debris"
+     }
     },
     {
      "id": "d2",
@@ -4119,7 +4177,12 @@
      "kind": "plot",
      "spec": "x-axis vertical position z -0.6 to 0.6 kpc, y-axis vertical velocity -40 to 40 km/s; Archimedean spiral density ridge winding twice, generated parametrically; annotate perturbation clock.",
      "caption": "A wound phase spiral proves recent disk perturbation and disequilibrium.",
-     "alt": "Schematic plot figure — Vertical phase spiral: A wound phase spiral proves recent disk perturbation and disequilibrium."
+     "alt": "Schematic plot figure — Vertical phase spiral: A wound phase spiral proves recent disk perturbation and disequilibrium.",
+     "labels": {
+      "x": "Vertical position z (kpc)",
+      "y": "Vertical velocity (km/s)",
+      "series": "Wound phase spiral from a past disk perturbation"
+     }
     }
    ],
    "code": {
@@ -4801,7 +4864,7 @@
        ]
       },
       {
-       "text": "Bondi capture estimates from the surrounding hot gas give an inflow rate around 10⁻⁵ solar masses per year at the capture radius, but polarisation and rotation-measure limits require the rate reaching the horizon to be far smaller, of order 10⁻⁸ to 10⁻⁷ solar masses per year. The difference leaves in winds from the flow itself, so the black hole is fed through a leaky funnel that throttles its growth.",
+       "text": "Bondi capture estimates from the surrounding hot gas give an inflow rate around 10⁻⁵ solar masses per year at the capture radius, but polarisation and rotation-measure limits require the rate reaching the horizon to be far smaller, of order 10⁻⁸ to 10⁻⁷ solar masses per year. The difference supports substantial mass loss or suppressed inflow between the capture radius and the horizon — winds from the flow are a leading candidate, but the rates are model-dependent and the difference alone does not uniquely measure how much the winds carry away — so the black hole is fed through a leaky funnel that throttles its growth.",
        "claimIds": [
         "C07"
        ],
@@ -4825,7 +4888,7 @@
        ]
       },
       {
-       "text": "Because Sgr A* is taken to sit at the dynamical centre, its distance and the Sun's orbit around it anchor the Galactic constants: R₀ near 8.2 kiloparsecs from S-star orbits and maser parallaxes, and circular speed from the source's apparent proper motion against distant quasars. Errors in these constants propagate into every Milky Way mass and rotation measurement, which is why percent-level centre astrometry matters Galaxy-wide.",
+       "text": "Because Sgr A* is taken to sit at the dynamical centre, its distance and the Sun's orbit around it anchor the Galactic constants: R₀ near 8.2 kiloparsecs from S-star orbits and maser parallaxes, and the Sun's angular motion about the Galactic centre from the source's apparent proper motion against distant quasars; recovering the local circular speed from that proper motion also requires the Galactic-centre distance, a correction for the Sun's peculiar azimuthal velocity, and the assumption that Sgr A* itself is at rest at the dynamical centre. Errors in these constants propagate into every Milky Way mass and rotation measurement, which is why percent-level centre astrometry matters Galaxy-wide.",
        "claimIds": [
         "C10"
        ],
@@ -4904,7 +4967,12 @@
      "kind": "orbit",
      "spec": "x/y axes AU, -2000 to 2000 (apocentre 2a - pericentre = 1880 AU, so the full ellipse fits); ellipse a=1000 AU, pericentre 120 AU marked, focus at origin Sgr A*; annotate P=16 yr, v_peri=7700 km/s, relativistic precession exaggerated inset.",
      "caption": "S2's 16-year ellipse (semi-major axis about 1,000 AU, pericentre about 120 AU, apocentre about 1,880 AU, plotted on ±2,000 AU axes so the full orbit fits) weighs the central mass and tests relativity.",
-     "alt": "Schematic orbit figure — S2 orbit around Sgr A*: S2's 16-year ellipse weighs the central mass and tests relativity."
+     "alt": "Schematic orbit figure — S2 orbit around Sgr A*: S2's 16-year ellipse weighs the central mass and tests relativity.",
+     "labels": {
+      "x": "Offset east of Sgr A* (AU)",
+      "y": "Offset north of Sgr A* (AU)",
+      "series": "S2 ellipse: 16-year period, pericentre 120 AU, Sgr A* at the focus"
+     }
     },
     {
      "id": "d2",
@@ -4912,13 +4980,18 @@
      "kind": "plot",
      "spec": "log-log x-axis black hole mass 1e5-1e10 Msun, y-axis luminosity 1e34-1e48 erg/s; Eddington line L=1.26e38(M/Msun); Sgr A* point 4.3e6 Msun, 1e36 erg/s; quasar band near Eddington.",
      "caption": "Sgr A* shines a billionth of its Eddington limit, unlike quasars.",
-     "alt": "Schematic plot figure — Luminosity versus Eddington: Sgr A* shines a billionth of its Eddington limit, unlike quasars."
+     "alt": "Schematic plot figure — Luminosity versus Eddington: Sgr A* shines a billionth of its Eddington limit, unlike quasars.",
+     "labels": {
+      "x": "Black hole mass (solar masses, log scale)",
+      "y": "Luminosity (erg/s, log scale)",
+      "series": "Eddington limit line; Sgr A* far below it; quasars near it"
+     }
     }
    ],
    "code": null,
    "practice": {
-    "title": "Mass from S2's orbit",
-    "prompt": "A star orbits the Galactic centre with period P = 20 yr and semi-major axis a = 1200 AU. Using M/M☉ = a³/P² with a in AU and P in years, compute the enclosed mass in solar masses.",
+    "title": "Mass from a hypothetical star's orbit",
+    "prompt": "A hypothetical star (not S2, whose period is about 16 years and semi-major axis about 1,033 AU) orbits the Galactic centre with period P = 20 yr and semi-major axis a = 1200 AU. Using M/M☉ = a³/P² with a in AU and P in years, compute the enclosed mass in solar masses.",
     "checker": {
      "type": "numeric",
      "expected": 4320000.0,
@@ -5716,7 +5789,12 @@
      "kind": "plot",
      "spec": "x-axis [Fe/H] -2.5 to 0.5, y-axis [alpha/Fe] -0.2 to 0.6; thick-disk track plateau 0.4 to knee at -0.5 then declining to 0; dwarf-galaxy track knee at -1.5; scatter band 0.05 dex.",
      "caption": "Knee metallicity measures how fast early star formation proceeded.",
-     "alt": "Schematic plot figure — Alpha knee diagram: Knee metallicity measures how fast early star formation proceeded."
+     "alt": "Schematic plot figure — Alpha knee diagram: Knee metallicity measures how fast early star formation proceeded.",
+     "labels": {
+      "x": "Metallicity [Fe/H]",
+      "y": "Alpha enhancement [α/Fe]",
+      "series": "Thick-disk track and dwarf-galaxy track with knees at different metallicities"
+     }
     },
     {
      "id": "d2",
@@ -5724,7 +5802,12 @@
      "kind": "plot",
      "spec": "x-axis [Fe/H] -2 to 0.5, y-axis fraction of stars per dex; closed-box curve broad metal-poor tail; inflow model peaked near -0.1 with suppressed tail; observed histogram schematic.",
      "caption": "Inflow suppresses the metal-poor tail that closed-box models overproduce. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic plot figure — Metallicity distribution: closed box vs inflow: Inflow suppresses the metal-poor tail that closed-box models overproduce."
+     "alt": "Schematic plot figure — Metallicity distribution: closed box vs inflow: Inflow suppresses the metal-poor tail that closed-box models overproduce.",
+     "labels": {
+      "x": "Metallicity [Fe/H]",
+      "y": "Fraction of stars per dex",
+      "series": "Closed-box model, inflow model and observed distribution"
+     }
     }
    ],
    "code": {
@@ -6479,7 +6562,12 @@
      "kind": "profile",
      "spec": "log-log x-axis radius 0.01-30 pc, y-axis surface density; King model flat core then falloff to tidal radius 30 pc; core-collapsed volume-density cusp slope -2.2 (projected surface-density slope about -1.2) continuing inward; mark half-mass radius 3 pc.",
      "caption": "Flat cores versus collapsed cusps mark dynamical evolutionary stage.",
-     "alt": "Schematic profile figure — Cluster density profile and core collapse: Flat cores versus collapsed cusps mark dynamical evolutionary stage."
+     "alt": "Schematic profile figure — Cluster density profile and core collapse: Flat cores versus collapsed cusps mark dynamical evolutionary stage.",
+     "labels": {
+      "x": "Radius from cluster centre (pc, log scale)",
+      "y": "Surface density (log scale)",
+      "series": "King-model flat core against core-collapsed cusp; tidal radius marked"
+     }
     },
     {
      "id": "d2",
@@ -6487,7 +6575,12 @@
      "kind": "hr",
      "spec": "x-axis colour B-V 0-1.6, y-axis absolute magnitude 8 to -3 inverted; isochrones 10, 12, 13 Gyr with turnoffs marked; red giant and horizontal branches sketched.",
      "caption": "Turnoff luminosity dates the cluster; older isochrones turn off fainter.",
-     "alt": "Schematic hr figure — Colour-magnitude diagram and turnoff age: Turnoff luminosity dates the cluster; older isochrones turn off fainter."
+     "alt": "Schematic hr figure — Colour-magnitude diagram and turnoff age: Turnoff luminosity dates the cluster; older isochrones turn off fainter.",
+     "labels": {
+      "x": "B−V colour",
+      "y": "Absolute magnitude (inverted)",
+      "series": "Isochrones at 10, 12 and 13 Gyr; turnoffs, giant and horizontal branches"
+     }
     }
    ],
    "code": null,
@@ -7269,7 +7362,15 @@
      "kind": "cross-section",
      "spec": "Disk cross-section radius 0-15 kpc, height -3 to 3 kpc; spiral ordered field lines in plane, turbulent tangles, halo field opening upward; annotate synchrotron (electrons x B_perp), RM (n_e B_parallel), dust polarization (orientation).",
      "caption": "Each tracer weights the field differently; together they constrain structure.",
-     "alt": "Schematic cross-section figure — Field tracers and weightings: Each tracer weights the field differently; together they constrain structure."
+     "alt": "Schematic cross-section figure — Field tracers and weightings: Each tracer weights the field differently; together they constrain structure.",
+     "labels": {
+      "parts": [
+       "Ordered spiral field in the disk plane",
+       "Turbulent field tangles",
+       "Halo field opening upward",
+       "Synchrotron, rotation-measure and dust tracers"
+      ]
+     }
     },
     {
      "id": "d2",
@@ -7277,7 +7378,12 @@
      "kind": "spectrum",
      "spec": "log-log x-axis energy 1e9-1e18 eV, y-axis flux E^2.7 scaled; power law steepening at knee 3e15 eV; annotate diffusion coefficient rising with energy and residence 15 Myr at GeV.",
      "caption": "Spectrum steepening reflects energy-dependent escape and source limits.",
-     "alt": "Schematic spectrum figure — Cosmic-ray spectrum and escape: Spectrum steepening reflects energy-dependent escape and source limits."
+     "alt": "Schematic spectrum figure — Cosmic-ray spectrum and escape: Spectrum steepening reflects energy-dependent escape and source limits.",
+     "labels": {
+      "x": "Cosmic-ray energy (eV, log scale)",
+      "y": "Flux × E²·⁷ (scaled, log scale)",
+      "series": "Power law steepening at the knee; escape quickens with energy"
+     }
     }
    ],
    "code": null,

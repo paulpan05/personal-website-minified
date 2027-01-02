@@ -310,7 +310,15 @@
      "kind": "orbit",
      "spec": "Celestial sphere schematic: equator, ecliptic tilted 23.44 deg, poles, observer horizon at latitude 40 deg; mark declination, right ascension from equinox, hour angle to meridian; angles in degrees.",
      "caption": "Two coordinate systems share one sky: equatorial coordinates are fixed to the stars, horizon coordinates rotate with the observer. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic orbit figure — Equatorial and horizon coordinates: Two coordinate systems share one sky: equatorial coordinates are fixed to the stars, horizon coordinates rotate with the observer."
+     "alt": "Schematic orbit figure — Equatorial and horizon coordinates: Two coordinate systems share one sky: equatorial coordinates are fixed to the stars, horizon coordinates rotate with the observer.",
+     "labels": {
+      "parts": [
+       "Celestial equator",
+       "Ecliptic (23.44° tilt)",
+       "Observer horizon (latitude 40°)",
+       "Declination and hour angle"
+      ]
+     }
     },
     {
      "id": "d2",
@@ -318,7 +326,12 @@
      "kind": "plot",
      "spec": "x: day of year 0-365; left y: noon altitude deg at latitude 40 from 90-|40-dec|, dec=23.44 sin curve; right y: day length hours from cosH=-tan40 tan(dec); mark solstices and equinoxes with values.",
      "caption": "Tilt makes noon Sun height and day length vary together, reinforcing seasonal heating contrast at mid-latitudes.",
-     "alt": "Schematic plot figure — Noon solar altitude and day length versus date: Tilt makes noon Sun height and day length vary together, reinforcing seasonal heating contrast at mid-latitudes."
+     "alt": "Schematic plot figure — Noon solar altitude and day length versus date: Tilt makes noon Sun height and day length vary together, reinforcing seasonal heating contrast at mid-latitudes.",
+     "labels": {
+      "x": "Day of year",
+      "y": "Noon Sun altitude at latitude 40° (degrees)",
+      "series": "Day length (hours, second curve); solstices and equinoxes marked"
+     }
     }
    ],
    "practice": {
@@ -1100,7 +1113,15 @@
      "kind": "orbit",
      "spec": "Ellipse a=2 units, e=0.5, focus marked, periapsis a(1-e), apoapsis a(1+e), true anomaly arc, equal-area sectors for equal times near periapsis and apoapsis.",
      "caption": "The primary sits at a focus; equal areas mean faster motion near periapsis.",
-     "alt": "Schematic orbit figure — Ellipse geometry and elements: The primary sits at a focus; equal areas mean faster motion near periapsis."
+     "alt": "Schematic orbit figure — Ellipse geometry and elements: The primary sits at a focus; equal areas mean faster motion near periapsis.",
+     "labels": {
+      "parts": [
+       "Primary at focus",
+       "Periapsis a(1−e)",
+       "Apoapsis a(1+e)",
+       "Equal-area sectors, equal times"
+      ]
+     }
     },
     {
      "id": "d2",
@@ -1108,7 +1129,12 @@
      "kind": "plot",
      "spec": "Log-log plot x a in AU 0.3-40, y period years from P=sqrt(a^3); mark Mercury, Earth, Jupiter, Saturn with values; slope 3/2 annotated.",
      "caption": "Kepler's third law is a straight line of slope three-halves on log-log axes.",
-     "alt": "Schematic plot figure — Period versus semi-major axis: Kepler's third law is a straight line of slope three-halves on log-log axes."
+     "alt": "Schematic plot figure — Period versus semi-major axis: Kepler's third law is a straight line of slope three-halves on log-log axes.",
+     "labels": {
+      "x": "Semi-major axis a (AU, log scale)",
+      "y": "Orbital period (years, log scale)",
+      "series": "Kepler line P = √a³, slope 3/2; Mercury, Earth, Jupiter, Saturn"
+     }
     }
    ],
    "practice": {
@@ -1899,7 +1925,12 @@
      "kind": "plot",
      "spec": "Histogram schematic x semi-major axis 2.0-3.5 AU, y relative asteroid counts; gaps marked 3:1 at 2.50, 5:2 at 2.82, 7:3 at 2.95, 2:1 at 3.28 AU.",
      "caption": "Jupiter's resonances empty narrow lanes in the asteroid belt. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic plot figure — Kirkwood gaps and resonances: Jupiter's resonances empty narrow lanes in the asteroid belt."
+     "alt": "Schematic plot figure — Kirkwood gaps and resonances: Jupiter's resonances empty narrow lanes in the asteroid belt.",
+     "labels": {
+      "x": "Semi-major axis (AU)",
+      "y": "Relative asteroid count",
+      "series": "Gaps at 3:1, 5:2, 7:3 and 2:1 resonances with Jupiter"
+     }
     },
     {
      "id": "d2",
@@ -1907,7 +1938,15 @@
      "kind": "orbit",
      "spec": "Body radius R, perturber at distance d to right; arrows showing gravity at near point, centre, far point with lengths scaling 1/(d-R)^2, 1/d^2, 1/(d+R)^2; two bulges drawn.",
      "caption": "Differential gravity stretches a body along the perturber line, making two tidal bulges.",
-     "alt": "Schematic orbit figure — Tidal stretching geometry: Differential gravity stretches a body along the perturber line, making two tidal bulges."
+     "alt": "Schematic orbit figure — Tidal stretching geometry: Differential gravity stretches a body along the perturber line, making two tidal bulges.",
+     "labels": {
+      "parts": [
+       "Near point: strongest gravity",
+       "Centre",
+       "Far point: weakest gravity",
+       "Two tidal bulges"
+      ]
+     }
     }
    ],
    "practice": {
@@ -2697,7 +2736,12 @@
      "kind": "spectrum",
      "spec": "Linear axes, computed from the Planck function: x wavelength 100-3000 nm, y B_lambda in absolute units (not normalised), curves for T = 3000, 5778 and 10000 K. Mark peaks at 966, 502 and 290 nm. Annotate full integrated areas relative to the 3000 K curve as 1 : 13.8 : 123 (the T^4 ratio over all wavelengths; the plotted wavelength range is truncated, so visible area alone is not the full integral).",
      "caption": "On absolute linear scales, hotter blackbodies peak at shorter wavelengths and emit far more total power, with integrated area growing as T^4.",
-     "alt": "Schematic spectrum figure — Blackbody spectra at three temperatures: On absolute linear scales, hotter blackbodies peak at shorter wavelengths and emit far more total power, with integrated area growing as T^4."
+     "alt": "Schematic spectrum figure — Blackbody spectra at three temperatures: On absolute linear scales, hotter blackbodies peak at shorter wavelengths and emit far more total power, with integrated area growing as T^4.",
+     "labels": {
+      "x": "Wavelength (nm)",
+      "y": "Spectral radiance Bλ (absolute units)",
+      "series": "Blackbodies at 3,000 K, 5,778 K and 10,000 K; peaks marked"
+     }
     },
     {
      "id": "d2",
@@ -2705,7 +2749,12 @@
      "kind": "spectrum",
      "spec": "Four stacked spectra on a common wavelength axis 450-700 nm: continuum; emission lines at 486, 589 and 656 nm; absorption lines at the same wavelengths; and the absorption pattern receding at 600 km/s (delta lambda / lambda = 0.00200), so the lines move to 486.97, 590.18 and 657.31 nm, shifts of +0.97, +1.18 and +1.31 nm respectively. Label each shifted line with its own shift; the fractional shift, not the nanometre shift, is common to all lines.",
      "caption": "Gas geometry decides emission versus absorption; motion shifts the whole pattern.",
-     "alt": "Schematic spectrum figure — Kirchhoff configurations and Doppler shift: Gas geometry decides emission versus absorption; motion shifts the whole pattern."
+     "alt": "Schematic spectrum figure — Kirchhoff configurations and Doppler shift: Gas geometry decides emission versus absorption; motion shifts the whole pattern.",
+     "labels": {
+      "x": "Wavelength (nm)",
+      "y": "Relative flux (stacked spectra)",
+      "series": "Continuum; emission lines; absorption lines; absorption receding at 600 km/s"
+     }
     }
    ],
    "practice": {
@@ -3491,7 +3540,15 @@
      "kind": "profile",
      "spec": "Cross-section: atmosphere layers temperature decreasing upward; vertical ray tau=1 deep, slant limb ray tau=1 high; annotate e^-tau weighting peaking near tau=1.",
      "caption": "We see each wavelength from the depth where its optical depth is about one.",
-     "alt": "Schematic profile figure — Optical depth and escape layer: We see each wavelength from the depth where its optical depth is about one."
+     "alt": "Schematic profile figure — Optical depth and escape layer: We see each wavelength from the depth where its optical depth is about one.",
+     "labels": {
+      "parts": [
+       "Upper atmosphere: slant ray escapes",
+       "τ = 1 escape layer",
+       "Deep layers: vertical ray absorbed",
+       "e^−τ weighting peak"
+      ]
+     }
     },
     {
      "id": "d2",
@@ -3499,7 +3556,12 @@
      "kind": "plot",
      "spec": "Log-log x column density N, y equivalent width; three regimes labelled linear, flat sqrt(ln N), damping sqrt(N) with slopes 1, shallow, 1/2.",
      "caption": "Line strength saturates; regime determines how abundance is inferred.",
-     "alt": "Schematic plot figure — Curve of growth: Line strength saturates; regime determines how abundance is inferred."
+     "alt": "Schematic plot figure — Curve of growth: Line strength saturates; regime determines how abundance is inferred.",
+     "labels": {
+      "x": "Column density N (log scale)",
+      "y": "Equivalent width (log scale)",
+      "series": "Linear, flat and damping regimes of the curve of growth"
+     }
     }
    ],
    "practice": {
@@ -4300,7 +4362,12 @@
      "kind": "spectrum",
      "spec": "Log-log x frequency Hz 1e7-1e18, y nu F_nu; power-law segments alpha=0.6 below break 1e14 Hz, alpha=1.1 above; mark self-absorption turnover low end.",
      "caption": "Cooling steepens the synchrotron spectrum by half a power above the break.",
-     "alt": "Schematic spectrum figure — Synchrotron spectrum with cooling break: Cooling steepens the synchrotron spectrum by half a power above the break."
+     "alt": "Schematic spectrum figure — Synchrotron spectrum with cooling break: Cooling steepens the synchrotron spectrum by half a power above the break.",
+     "labels": {
+      "x": "Frequency (Hz, log scale)",
+      "y": "νFν (log scale)",
+      "series": "Synchrotron power law steepening at the cooling break, 10¹⁴ Hz"
+     }
     },
     {
      "id": "d2",
@@ -4308,7 +4375,12 @@
      "kind": "spectrum",
      "spec": "x photon energy keV 0.1-20 log, y emissivity; curves kT=2,5,10 keV flat then exp(-E/kT) cutoff; iron line spike near 6.7 keV marked.",
      "caption": "The exponential cutoff reads hot-gas temperature directly.",
-     "alt": "Schematic spectrum figure — Bremsstrahlung spectra at cluster temperatures: The exponential cutoff reads hot-gas temperature directly."
+     "alt": "Schematic spectrum figure — Bremsstrahlung spectra at cluster temperatures: The exponential cutoff reads hot-gas temperature directly.",
+     "labels": {
+      "x": "Photon energy (keV, log scale)",
+      "y": "Bremsstrahlung emissivity",
+      "series": "Gas at kT = 2, 5 and 10 keV; iron line near 6.7 keV"
+     }
     }
    ],
    "practice": {
@@ -5090,7 +5162,12 @@
      "kind": "plot",
      "spec": "Illustrative log-log plot, x exposure time 1-1e4 s, y SNR 1-2000, for stated rates source 100 e/s and sky 200 e/s in the aperture, 25 pixels, read noise 3 e/pixel, dark 0.01 e/s/pixel. Curves: source-limited SNR = sqrt(100t); background-limited SNR = 100t/sqrt(200t) = 7.1 sqrt(t); full budget SNR = 100t/sqrt(300t + 0.25t + 225), which is read-noise-limited and near-linear (about 6.7t) at short times, then bends to the background-limited slope. Mark SNR = 5 detection line and label the rates as illustrative.",
      "caption": "Which noise dominates decides how exposure time buys sensitivity. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic plot figure — SNR growth by regime: Which noise dominates decides how exposure time buys sensitivity."
+     "alt": "Schematic plot figure — SNR growth by regime: Which noise dominates decides how exposure time buys sensitivity.",
+     "labels": {
+      "x": "Exposure time (s, log scale)",
+      "y": "Signal-to-noise ratio (log scale)",
+      "series": "Source-limited, background-limited and full noise budget; SNR = 5 line"
+     }
     },
     {
      "id": "d2",
@@ -5098,7 +5175,12 @@
      "kind": "budget",
      "spec": "Illustrative stacked variance bars at 60 s exposure, sky 200 e/s in the aperture (B = 12,000 e), dark variance 15 e^2 (0.01 e/s/pixel x 25 pixels x 60 s), read-noise variance 225 e^2 (25 pixels x (3 e)^2), for three source rates: bright 10,000 e/s (S = 600,000 e, total variance 612,240 e^2), faint 100 e/s (S = 6,000 e, total 18,240 e^2), very faint 10 e/s (S = 600 e, total 12,840 e^2). Stack source, sky, dark and read-noise components in electrons squared, label each component value and each total, use separate panels or a broken/log annotation so the faint bars remain legible, and label the rates illustrative.",
      "caption": "Faint-source budgets are usually sky-dominated; bright ones source-dominated. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic budget figure — Noise variance budget bars: Faint-source budgets are usually sky-dominated; bright ones source-dominated."
+     "alt": "Schematic budget figure — Noise variance budget bars: Faint-source budgets are usually sky-dominated; bright ones source-dominated.",
+     "labels": {
+      "x": "Source brightness: bright, faint, very faint",
+      "y": "Variance (electrons², stacked)",
+      "series": "Source, sky, dark-current and read-noise variance at 60 s"
+     }
     }
    ],
    "practice": {
@@ -5886,7 +5968,12 @@
      "kind": "profile",
      "spec": "Radial PSF profile log intensity vs arcsec 0-2; seeing Gaussian FWHM 0.8 arcsec, AO core FWHM 0.05 arcsec with halo, diffraction Airy pattern; annotate Strehl peak ratio.",
      "caption": "Adaptive optics concentrates light into a diffraction core inside the seeing halo.",
-     "alt": "Schematic profile figure — Seeing disc versus diffraction core: Adaptive optics concentrates light into a diffraction core inside the seeing halo."
+     "alt": "Schematic profile figure — Seeing disc versus diffraction core: Adaptive optics concentrates light into a diffraction core inside the seeing halo.",
+     "labels": {
+      "x": "Radius from star centre (arcsec)",
+      "y": "Intensity (log scale)",
+      "series": "Seeing disc, adaptive-optics core with halo, diffraction Airy pattern"
+     }
     },
     {
      "id": "d2",
@@ -5894,7 +5981,12 @@
      "kind": "map",
      "spec": "uv plane axes in millions of wavelengths; points tracing elliptical arcs from Earth rotation for 6 baselines; conjugate points mirrored; mark max baseline resolution lambda/B.",
      "caption": "Each baseline samples one Fourier component; rotation fills the uv plane.",
-     "alt": "Schematic map figure — uv coverage of an interferometer: Each baseline samples one Fourier component; rotation fills the uv plane."
+     "alt": "Schematic map figure — uv coverage of an interferometer: Each baseline samples one Fourier component; rotation fills the uv plane.",
+     "labels": {
+      "x": "u baseline coordinate (millions of wavelengths)",
+      "y": "v baseline coordinate (millions of wavelengths)",
+      "series": "Earth-rotation tracks for six baselines and conjugate points"
+     }
     }
    ],
    "practice": {
@@ -6679,7 +6771,12 @@
      "kind": "plot",
      "spec": "x B-V -0.4 to 2.0, y U-B -1.2 to 2.0; stellar locus curve O to M; reddening arrow slope E(U-B)/E(B-V) about 0.72 length E(B-V)=0.5; mark Sun.",
      "caption": "Dust moves stars along a known vector away from intrinsic locus.",
-     "alt": "Schematic plot figure — Colour-colour diagram with reddening vector: Dust moves stars along a known vector away from intrinsic locus."
+     "alt": "Schematic plot figure — Colour-colour diagram with reddening vector: Dust moves stars along a known vector away from intrinsic locus.",
+     "labels": {
+      "x": "B−V colour",
+      "y": "U−B colour",
+      "series": "Stellar locus from O to M; reddening vector; Sun marked"
+     }
     },
     {
      "id": "d2",
@@ -6687,7 +6784,12 @@
      "kind": "plot",
      "spec": "x distance pc log 10-1e5, y m-M 0-20 from 5log(d/10); second curve plus A=1 mag extinction; annotate 10 pc modulus 0, 1 kpc modulus 10.",
      "caption": "Extinction shifts modulus upward, inflating naive distances.",
-     "alt": "Schematic plot figure — Distance modulus versus distance: Extinction shifts modulus upward, inflating naive distances."
+     "alt": "Schematic plot figure — Distance modulus versus distance: Extinction shifts modulus upward, inflating naive distances.",
+     "labels": {
+      "x": "Distance (pc, log scale)",
+      "y": "Distance modulus m−M (magnitudes)",
+      "series": "No extinction, and with 1 magnitude of extinction"
+     }
     }
    ],
    "practice": {
@@ -7483,7 +7585,12 @@
      "kind": "spectrum",
      "spec": "Stacked normalized spectra 380-700 nm for O,B,A,F,G,K,M templates: He lines O, Balmer peak A, metal lines G, TiO bands M; annotate Teff each.",
      "caption": "Line patterns march with temperature along O to M sequence.",
-     "alt": "Schematic spectrum figure — Spectral sequence schematics: Line patterns march with temperature along O to M sequence."
+     "alt": "Schematic spectrum figure — Spectral sequence schematics: Line patterns march with temperature along O to M sequence.",
+     "labels": {
+      "x": "Wavelength (nm)",
+      "y": "Normalised flux (stacked spectra)",
+      "series": "Spectral types O, B, A, F, G, K, M with effective temperatures"
+     }
     },
     {
      "id": "d2",
@@ -7491,7 +7598,12 @@
      "kind": "spectrum",
      "spec": "One absorption line at R=1000, 10000, 50000 profiles normalized; x velocity km/s -300 to 300; mark FWHM c/R values.",
      "caption": "Higher resolution resolves profile shape at cost of photons per element.",
-     "alt": "Schematic spectrum figure — Resolving power and line profile: Higher resolution resolves profile shape at cost of photons per element."
+     "alt": "Schematic spectrum figure — Resolving power and line profile: Higher resolution resolves profile shape at cost of photons per element.",
+     "labels": {
+      "x": "Velocity across the line (km/s)",
+      "y": "Normalised flux",
+      "series": "Same absorption line at resolving powers 1,000, 10,000 and 50,000"
+     }
     }
    ],
    "practice": {
@@ -8106,7 +8218,7 @@
      "title": "Evidence: from Bessel to Gaia revolution",
      "bullets": [
       {
-       "text": "First stellar parallax — Bessel, 1838, for 61 Cygni, about 0.3 arcsec — ended the debate on stellar distances and the scale of the universe. Ground programmes reached milliarcsecond precision for thousands of stars; the Hipparcos satellite (1989–93) measured one hundred eighteen thousand stars near one milliarcsecond, calibrating Cepheid and main-sequence distances.",
+       "text": "First stellar parallax — Bessel, 1838, for 61 Cygni, about 0.3 arcsec — established the first reliable direct stellar distance. The size of the Milky Way and the extragalactic distance scale remained open questions for much longer. Ground programmes reached milliarcsecond precision for thousands of stars; the Hipparcos satellite (1989–93) measured one hundred eighteen thousand stars near one milliarcsecond, calibrating Cepheid and main-sequence distances.",
        "claimIds": [
         "C01"
        ],
@@ -8177,7 +8289,7 @@
        ]
       },
       {
-       "text": "Lutz-Kelker bias: uniform space density means more stars scatter into sample from larger true distances with smaller true parallaxes, biasing naive reciprocal distances low for parallax-selected samples. Bayesian posterior with volume prior, exponentially decreasing space density scale length fitted or stated, corrects inference; prior choice matters when parallax SNR below about five and must be reported.",
+       "text": "Lutz-Kelker bias: uniform space density means more stars scatter into sample from larger true distances with smaller true parallaxes, biasing naive reciprocal distances low for parallax-selected samples. Bayesian posterior with volume prior, exponentially decreasing space density scale length fitted or stated, can improve inference but does not by itself remove selection bias — reciprocal-transformation bias and parallax-selection effects are distinct, and the selection function must be modelled where it matters; prior choice matters when parallax SNR below about five and must be reported.",
        "claimIds": [
         "C06"
        ],
@@ -8256,7 +8368,7 @@
        ]
       },
       {
-       "text": "Future releases extend baseline, improving parallax and proper motion roughly as time span powers, and add epoch astrometry. As of writing from DR3 baseline, later-release numbers must be dated when used; mixing releases without noting frame and zero-point changes creates spurious motions. Dated-fact discipline applies to catalogues as much as counts.",
+       "text": "Future releases extend baseline, improving parallax and proper motion roughly as time span powers, and add epoch astrometry. Each Gaia release recalibrates the reference frame and parallax zero-point, so numbers from different releases are not interchangeable: mixing releases without noting frame and zero-point changes creates spurious motions, and catalogue values must be cited with their release just as counts must be dated. Release-dependent calibration applies to catalogues as much as counts.",
        "claimIds": [
         "C03"
        ],
@@ -8293,7 +8405,12 @@
      "kind": "orbit",
      "spec": "Sky path over 3 years: annual ellipse amplitude p=10 mas plus linear proper motion drift 50 mas/yr; axes mas; mark epoch positions.",
      "caption": "Annual parallax wobble rides on linear proper-motion drift; fitting separates them.",
-     "alt": "Schematic orbit figure — Parallax ellipse and proper motion: Annual parallax wobble rides on linear proper-motion drift; fitting separates them."
+     "alt": "Schematic orbit figure — Parallax ellipse and proper motion: Annual parallax wobble rides on linear proper-motion drift; fitting separates them.",
+     "labels": {
+      "x": "Right-ascension offset (mas)",
+      "y": "Declination offset (mas)",
+      "series": "Annual parallax ellipse (10 mas) on linear proper-motion drift"
+     }
     },
     {
      "id": "d2",
@@ -8301,7 +8418,12 @@
      "kind": "plot",
      "spec": "x parallax SNR 2-20, y fractional distance upper/lower error percent from 1/(p-/+sigma); two curves diverging at low SNR; mark SNR=10 near symmetric.",
      "caption": "Low parallax SNR gives asymmetric distance errors and prior dependence.",
-     "alt": "Schematic plot figure — Parallax SNR and distance asymmetry: Low parallax SNR gives asymmetric distance errors and prior dependence."
+     "alt": "Schematic plot figure — Parallax SNR and distance asymmetry: Low parallax SNR gives asymmetric distance errors and prior dependence.",
+     "labels": {
+      "x": "Parallax signal-to-noise ratio",
+      "y": "Fractional distance error (%)",
+      "series": "Upper and lower distance errors diverge at low signal-to-noise"
+     }
     }
    ],
    "practice": {
@@ -9096,7 +9218,12 @@
      "kind": "timeline",
      "spec": "Horizontal log distance axis pc 1 to 1e9; bars parallax to 10 kpc, Cepheid/TRGB to 30 Mpc, SNe Ia to 1 Gpc, Hubble flow beyond; overlap calibration zones marked.",
      "caption": "Each rung overlaps the next so calibration can transfer upward.",
-     "alt": "Schematic timeline figure — Distance ladder rungs and reach: Each rung overlaps the next so calibration can transfer upward."
+     "alt": "Schematic timeline figure — Distance ladder rungs and reach: Each rung overlaps the next so calibration can transfer upward.",
+     "labels": {
+      "x": "Distance (pc, log scale)",
+      "y": "Distance-ladder rung",
+      "series": "Parallax, Cepheid/TRGB, Type Ia supernovae, Hubble flow; overlaps marked"
+     }
     },
     {
      "id": "d2",
@@ -9104,7 +9231,12 @@
      "kind": "plot",
      "spec": "x distance, y absolute magnitude; detection limit diagonal m_lim; population scatter band; detected points skewed bright at large distance; mean detected vs population lines.",
      "caption": "Flux limits select brighter objects at larger distances, biasing means.",
-     "alt": "Schematic plot figure — Malmquist bias in flux-limited sample: Flux limits select brighter objects at larger distances, biasing means."
+     "alt": "Schematic plot figure — Malmquist bias in flux-limited sample: Flux limits select brighter objects at larger distances, biasing means.",
+     "labels": {
+      "x": "Distance",
+      "y": "Absolute magnitude",
+      "series": "Detection limit; detected stars skewed bright at large distance"
+     }
     }
    ],
    "practice": {

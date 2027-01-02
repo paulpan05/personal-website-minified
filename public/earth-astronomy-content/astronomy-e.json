@@ -305,7 +305,12 @@
      "kind": "plot",
      "spec": "Plot: x = mass 0.2 to 1.45 solar masses, y = radius 0 to 0.025 solar radii. Curve from R proportional to M^-1/3 normalised to 0.0125 solar radii at 0.6 solar masses, steepening to zero radius at 1.44 solar masses; mark Earth radius 0.0092 solar radii as horizontal line and a typical 0.6 solar-mass dwarf.",
      "caption": "Adding mass shrinks a white dwarf until support fails entirely at the Chandrasekhar mass.",
-     "alt": "Schematic plot figure — White dwarf mass-radius relation: Adding mass shrinks a white dwarf until support fails entirely at the Chandrasekhar mass."
+     "alt": "Schematic plot figure — White dwarf mass-radius relation: Adding mass shrinks a white dwarf until support fails entirely at the Chandrasekhar mass.",
+     "labels": {
+      "x": "White dwarf mass (solar masses)",
+      "y": "White dwarf radius (solar radii)",
+      "series": "Mass–radius relation ending at the Chandrasekhar mass; Earth radius marked"
+     }
     },
     {
      "id": "d2",
@@ -313,7 +318,12 @@
      "kind": "plot",
      "spec": "Plot: x = cooling age 0.01 to 15 Gyr (log scale), y = effective temperature 3000 to 30000 K (log scale). Mestel-like track T proportional to t^-0.35 normalised to 10000 K at 1 Gyr for a 0.6 solar-mass DA dwarf; shade crystallisation slowdown near 6000 K; mark age of universe 13.8 Gyr vertical line.",
      "caption": "White dwarfs cool for longer than the universe has existed, making the faintest ones population clocks.",
-     "alt": "Schematic plot figure — Cooling track: White dwarfs cool for longer than the universe has existed, making the faintest ones population clocks."
+     "alt": "Schematic plot figure — Cooling track: White dwarfs cool for longer than the universe has existed, making the faintest ones population clocks.",
+     "labels": {
+      "x": "Cooling age (Gyr, log scale)",
+      "y": "Effective temperature (K, log scale)",
+      "series": "Cooling 0.6 solar-mass dwarf; crystallisation slowdown shaded"
+     }
     }
    ],
    "practice": {
@@ -1085,7 +1095,12 @@
      "kind": "plot",
      "spec": "Plot: x = decline rate delta-m15 from 0.8 to 1.9 mag, y = peak absolute magnitude -20 to -17.5 (inverted). Points along a relation brightening toward low decline rate with 0.4 mag raw scatter band; inset annotation showing residual scatter 0.1 mag after correction; mark normal, 1991T-like, 1991bg-like regions.",
      "caption": "Brighter Type Ia events decline more slowly; correcting for width turns them into distance indicators.",
-     "alt": "Schematic plot figure — Width-luminosity standardisation: Brighter Type Ia events decline more slowly; correcting for width turns them into distance indicators."
+     "alt": "Schematic plot figure — Width-luminosity standardisation: Brighter Type Ia events decline more slowly; correcting for width turns them into distance indicators.",
+     "labels": {
+      "x": "Decline rate Δm₁₅ (magnitudes)",
+      "y": "Peak absolute magnitude (inverted)",
+      "series": "Width–luminosity relation; normal, 1991T-like and 1991bg-like events"
+     }
     },
     {
      "id": "d2",
@@ -1093,7 +1108,12 @@
      "kind": "plot",
      "spec": "Plot: x = redshift 0.01 to 1.5 (log scale), y = distance modulus 33 to 45 mag. Curves for a flat matter-only decelerating model (matter density parameter 1), an open matter-only model (0.3), and a flat accelerating model with dark energy (matter 0.3, dark energy 0.7); the accelerating curve lies about 0.40 mag above the flat matter-only curve and about 0.22 mag above the open curve at z = 0.5; synthetic standardised points with 0.15 mag error bars following the accelerating curve.",
      "caption": "Distant Type Ia supernovae are fainter than a named matter-only decelerating model predicts, the acceleration signature. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic plot figure — Hubble diagram schematic: Distant Type Ia supernovae are fainter than a named matter-only decelerating model predicts, the acceleration signature."
+     "alt": "Schematic plot figure — Hubble diagram schematic: Distant Type Ia supernovae are fainter than a named matter-only decelerating model predicts, the acceleration signature.",
+     "labels": {
+      "x": "Redshift (log scale)",
+      "y": "Distance modulus (magnitudes)",
+      "series": "Matter-only decelerating models against the accelerating model; supernova points"
+     }
     }
    ],
    "practice": {
@@ -1863,7 +1883,12 @@
      "kind": "timeline",
      "spec": "Timeline with log time axis from 0.01 s to 10 s: iron core collapse, bounce at nuclear density, shock stall near 150 km at 0.1 s, neutrino heating and shock revival near 0.5 s, proto-neutron star cooling over 10 s. Annotate energies: neutrinos 10^53 erg, kinetic 10^51 erg, light 10^49 erg.",
      "caption": "Collapse is fast, the shock stalls, and neutrino heating over the next second decides the explosion.",
-     "alt": "Schematic timeline figure — Core-collapse sequence: Collapse is fast, the shock stalls, and neutrino heating over the next second decides the explosion."
+     "alt": "Schematic timeline figure — Core-collapse sequence: Collapse is fast, the shock stalls, and neutrino heating over the next second decides the explosion.",
+     "labels": {
+      "x": "Time after collapse begins (seconds, log scale)",
+      "y": "Core-collapse stage",
+      "series": "Collapse, bounce, shock stall, neutrino revival, proto-neutron-star cooling"
+     }
     },
     {
      "id": "d2",
@@ -1871,7 +1896,12 @@
      "kind": "plot",
      "spec": "Plot: x = period 0.001 to 10 s (log), y = period derivative 10^-21 to 10^-10 (log). Diagonal lines of constant field 10^8, 10^12, 10^15 gauss from B = 3.2 x 10^19 sqrt(P Pdot) gauss; clusters marked millisecond pulsars, ordinary pulsars, magnetars; diagonal characteristic-age lines tau = P/(2 Pdot) at 10^3 and 10^7 years.",
      "caption": "One diagram separates recycled, ordinary, and magnetar populations by field and age.",
-     "alt": "Schematic plot figure — Pulsar period-period-derivative diagram: One diagram separates recycled, ordinary, and magnetar populations by field and age."
+     "alt": "Schematic plot figure — Pulsar period-period-derivative diagram: One diagram separates recycled, ordinary, and magnetar populations by field and age.",
+     "labels": {
+      "x": "Pulsar period (seconds, log scale)",
+      "y": "Period derivative (log scale)",
+      "series": "Millisecond pulsars, ordinary pulsars and magnetars; field and age lines"
+     }
     }
    ],
    "practice": {
@@ -2626,7 +2656,12 @@
      "kind": "plot",
      "spec": "Log-log plot: x = age 10 to 10^6 years, y = radius 0.1 to 100 pc. Schematic segments joined continuously: free expansion R = 3.3 pc x (t/300 yr) to 300 yr; Sedov R = 5.3 pc x (t/1000 yr)^0.4 (E = 10^51 erg, n = 1 per cubic centimetre) to 3 x 10^4 yr, reaching about 21 pc; radiative R = 21 pc x (t/(3 x 10^4 yr))^0.25 thereafter; mark Crab, Tycho, Cygnus Loop ages.",
      "caption": "Expansion law changes as swept-up mass grows and cooling takes over. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic plot figure — Remnant expansion phases: Expansion law changes as swept-up mass grows and cooling takes over."
+     "alt": "Schematic plot figure — Remnant expansion phases: Expansion law changes as swept-up mass grows and cooling takes over.",
+     "labels": {
+      "x": "Remnant age (years, log scale)",
+      "y": "Remnant radius (pc, log scale)",
+      "series": "Free expansion, Sedov and radiative phases; Crab, Tycho, Cygnus Loop"
+     }
     },
     {
      "id": "d2",
@@ -2634,7 +2669,12 @@
      "kind": "budget",
      "spec": "Grouped bar chart: x = element (O, Si, S, Ca, Fe), y = yield in solar masses (log scale 0.001 to 3). Schematic typical yields in solar masses: Type Ia O 0.05, Si 0.15, S 0.08, Ca 0.02, Fe 0.7; core-collapse (15 solar-mass progenitor) O 1.0, Si 0.10, S 0.05, Ca 0.01, Fe 0.10; error bars of plus/minus 30 percent.",
      "caption": "Iron-rich versus oxygen-rich yields fingerprint the explosion type. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic budget figure — Yield comparison: Iron-rich versus oxygen-rich yields fingerprint the explosion type."
+     "alt": "Schematic budget figure — Yield comparison: Iron-rich versus oxygen-rich yields fingerprint the explosion type.",
+     "labels": {
+      "x": "Element: oxygen, silicon, sulfur, calcium, iron",
+      "y": "Yield (solar masses, log scale)",
+      "series": "Type Ia yields beside core-collapse yields"
+     }
     }
    ],
    "practice": {
@@ -3389,7 +3429,12 @@
      "kind": "plot",
      "spec": "Log-log plot: x = radius 1 to 1000 gravitational radii, y = disk temperature normalised to inner-edge value. Two schematic series, each normalised at its inner edge: T/T_inner = (r/r_ISCO)^-3/4, with ISCO at 6 radii (Schwarzschild) and approaching 1 radius (ideal maximal Kerr); annotate that at fixed Eddington fraction inner temperature scales as M^-1/4, so stellar-mass disks peak in X-rays and supermassive disks in ultraviolet.",
      "caption": "Smaller holes run hotter disks; spin moves the inner edge and raises efficiency. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic plot figure — Accretion disk temperature profile: Smaller holes run hotter disks; spin moves the inner edge and raises efficiency."
+     "alt": "Schematic plot figure — Accretion disk temperature profile: Smaller holes run hotter disks; spin moves the inner edge and raises efficiency.",
+     "labels": {
+      "x": "Radius (gravitational radii, log scale)",
+      "y": "Disk temperature relative to inner edge (log scale)",
+      "series": "Non-spinning hole, inner edge at 6 radii; maximally spinning hole near 1 radius"
+     }
     },
     {
      "id": "d2",
@@ -3397,7 +3442,12 @@
      "kind": "budget",
      "spec": "Bar chart: x = energy source (chemical, fusion, Schwarzschild accretion, maximal Kerr accretion), y = efficiency percent (log scale 0.00000001 to 100). Approximate values: chemical 0.0000001, fusion 0.7, Schwarzschild accretion 6, ideal maximal-Kerr accretion 42 percent, with labels.",
      "caption": "Accretion onto a spinning hole converts mass to energy far more efficiently than fusion.",
-     "alt": "Schematic budget figure — Efficiency comparison: Accretion onto a spinning hole converts mass to energy far more efficiently than fusion."
+     "alt": "Schematic budget figure — Efficiency comparison: Accretion onto a spinning hole converts mass to energy far more efficiently than fusion.",
+     "labels": {
+      "x": "Chemical, fusion, Schwarzschild and Kerr accretion",
+      "y": "Efficiency (%, log scale)",
+      "series": "Mass-to-energy efficiency by energy source"
+     }
     }
    ],
    "practice": {
@@ -4144,7 +4194,12 @@
      "kind": "plot",
      "spec": "Plot: x = hardness ratio 0.2 to 2 (log scale), y = X-ray intensity 0.01 to 1 Eddington (log scale). Loop path with arrows: rise along hard branch, transition to soft at high intensity, decay soft, return to hard at lower intensity; mark compact jet on hard branch, ejection at transition, jet off in soft state.",
      "caption": "Outbursts loop through states; the same luminosity can be hard or soft depending on history.",
-     "alt": "Schematic plot figure — Hardness-intensity diagram: Outbursts loop through states; the same luminosity can be hard or soft depending on history."
+     "alt": "Schematic plot figure — Hardness-intensity diagram: Outbursts loop through states; the same luminosity can be hard or soft depending on history.",
+     "labels": {
+      "x": "X-ray hardness ratio (log scale)",
+      "y": "X-ray intensity (Eddington units, log scale)",
+      "series": "Outburst loop: hard branch, soft state, decay; jet on, ejection, jet off"
+     }
     },
     {
      "id": "d2",
@@ -4152,7 +4207,12 @@
      "kind": "spectrum",
      "spec": "Plot: x = frequency 0.01 to 500 Hz (log), y = power density arbitrary units (log). Schematic broadband noise continuum proportional to f^-1, narrow Lorentzian Type-C QPO peak near 5 Hz (width 0.5 Hz) with harmonic at 10 Hz, weaker high-frequency pair near 200 and 300 Hz; annotate quality factor Q = f/width.",
      "caption": "Timing peaks clock inner-flow motion against a broadband noise continuum. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic spectrum figure — Power spectrum with QPOs: Timing peaks clock inner-flow motion against a broadband noise continuum."
+     "alt": "Schematic spectrum figure — Power spectrum with QPOs: Timing peaks clock inner-flow motion against a broadband noise continuum.",
+     "labels": {
+      "x": "Frequency (Hz, log scale)",
+      "y": "Power density (arbitrary units, log scale)",
+      "series": "Broadband noise with Type-C quasi-periodic oscillation and harmonic"
+     }
     }
    ],
    "practice": {
@@ -4940,7 +5000,15 @@
      "kind": "orbit",
      "spec": "Schematic: central engine, two opposed cones of half-angle theta = 0.1 rad, observer inside one cone. Annotate isotropic-equivalent energy 10^53 erg, beaming factor theta^2/2 = 0.005, true energy 5 x 10^50 erg; off-axis observer arrow seeing only late afterglow.",
      "caption": "Narrow beaming inflates apparent energy and hides most events from gamma-ray view. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic orbit figure — Beaming geometry and energy correction: Narrow beaming inflates apparent energy and hides most events from gamma-ray view."
+     "alt": "Schematic orbit figure — Beaming geometry and energy correction: Narrow beaming inflates apparent energy and hides most events from gamma-ray view.",
+     "labels": {
+      "parts": [
+       "Central engine",
+       "Two opposed relativistic jets (half-angle 0.1 rad)",
+       "Observer inside one cone",
+       "Off-axis observer sees late afterglow only"
+      ]
+     }
     },
     {
      "id": "d2",
@@ -4948,7 +5016,12 @@
      "kind": "plot",
      "spec": "Illustrative, not data: log-log plot, x = time 1 to 10^7 s, y = flux arbitrary units. Power-law decay slope -1 steepening to -2.2 after jet break at 10^5 s, same break in X-ray, optical, radio series offset vertically; mark prompt phase before about 10 s.",
      "caption": "Illustrative light curve: an achromatic steepening marks the jet edge entering view and measures opening angle. Values are illustrative, not a measured dataset.",
-     "alt": "Schematic plot figure — Afterglow light curve with jet break: Illustrative light curve: an achromatic steepening marks the jet edge entering view and measures opening angle."
+     "alt": "Schematic plot figure — Afterglow light curve with jet break: Illustrative light curve: an achromatic steepening marks the jet edge entering view and measures opening angle.",
+     "labels": {
+      "x": "Time since burst (seconds, log scale)",
+      "y": "Flux (arbitrary units, log scale)",
+      "series": "X-ray, optical and radio afterglow steepening together at the jet break"
+     }
     }
    ],
    "practice": {
@@ -5754,7 +5827,12 @@
      "kind": "spectrum",
      "spec": "Log-log plot: x = energy 10^9 to 10^21 eV, y = flux times E^2.7 (arbitrary units) to flatten the power law. Schematic continuous broken power law in flux: index -2.7 below the knee at 3 x 10^15 eV, -3.1 from knee to ankle at 10^18.5 eV, -2.7 above the ankle; annotate solar modulation below 10^9 eV.",
      "caption": "A power law with knee and ankle separates Galactic from extragalactic populations. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic spectrum figure — Cosmic ray spectrum: A power law with knee and ankle separates Galactic from extragalactic populations."
+     "alt": "Schematic spectrum figure — Cosmic ray spectrum: A power law with knee and ankle separates Galactic from extragalactic populations.",
+     "labels": {
+      "x": "Cosmic-ray energy (eV, log scale)",
+      "y": "Flux × E²·⁷ (arbitrary units, log scale)",
+      "series": "Knee and ankle in the cosmic-ray spectrum"
+     }
     },
     {
      "id": "d2",
@@ -5762,7 +5840,12 @@
      "kind": "plot",
      "spec": "Plot: x = energy per nucleon 1 to 1000 GeV (log), y = boron-to-carbon ratio 0.01 to 0.5 (log). Falling curve proportional to E^-0.4 normalised to 0.3 at 1 GeV; annotate grammage 10 g/cm^2 at GeV and confinement 15 Myr from beryllium-10.",
      "caption": "Secondary ratios show higher-energy cosmic rays escape the Galaxy faster.",
-     "alt": "Schematic plot figure — Confinement diagnostics: Secondary ratios show higher-energy cosmic rays escape the Galaxy faster."
+     "alt": "Schematic plot figure — Confinement diagnostics: Secondary ratios show higher-energy cosmic rays escape the Galaxy faster.",
+     "labels": {
+      "x": "Energy per nucleon (GeV, log scale)",
+      "y": "Boron-to-carbon ratio (log scale)",
+      "series": "Secondary ratio falling as higher-energy cosmic rays escape faster"
+     }
     }
    ],
    "practice": {
