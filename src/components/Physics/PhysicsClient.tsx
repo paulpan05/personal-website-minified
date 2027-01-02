@@ -7,6 +7,7 @@ import { gradeCardSm2 } from '@/lib/study/polish-logic'
 import { draftStatusLabel, useDraft } from '@/lib/study/use-draft'
 import type { SectionState } from '@/components/Study/StudySection'
 import type { PhysicsPlan } from '@/lib/physics/types'
+import { SectionUnitsDetails } from '@/components/StudyForm/HomeUnits'
 
 /* ------------------------------------------------------------------ */
 /* Shared prop shapes (server pre-renders math HTML into these)         */
@@ -155,6 +156,10 @@ export function PhysicsHubClient({
                 {' · '}
                 {sectionDone} done
               </p>
+              <SectionUnitsDetails
+                label={`Units in ${section.title}`}
+                count={units.length}
+              >
               <ul className="physics-unit-list">
                 {units.map((unit) => {
                   const status = statusOf(state?.topics, unit.id)
@@ -179,6 +184,7 @@ export function PhysicsHubClient({
                   )
                 })}
               </ul>
+              </SectionUnitsDetails>
             </li>
           )
         })}

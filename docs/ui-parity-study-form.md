@@ -73,3 +73,20 @@ so existing sessions restore.
   button classes.
 - **Etch** — intentional microlearning variant (card lessons,
   daily quiz), not a Study-form module surface.
+
+## Home depth (Jan 2, 2027)
+
+Surface homes are Study-hub-style section cards, not every unit
+expanded down the page: each section/track/plan unit list folds
+into a closed native `<details>` (`SectionUnitsDetails`,
+`src/components/StudyForm/HomeUnits.tsx`, pill summary in
+`_study-form.scss`) naming its section and unit count. The full
+list stays in the DOM (find-in-page expands it); search, plan
+controls, and continue/start links stay outside the disclosure.
+Migrated: Physics, Geography (plan grouped by section), Earth &
+Astronomy, Literature, Apologetics (tracks; Start here and the
+objection finder stay open), FaithTech (normal sections and
+plan/role views grouped by section), Biology (plan preview;
+section/path cards already Study-form), History (schedule and
+section lists; search results stay expanded). Covered by
+`tests/home-depth.spec.ts`.

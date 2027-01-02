@@ -5,6 +5,7 @@ import { useCallback, useEffect, useRef, useState } from 'react'
 import { LocalMergePrompt } from '@/components/Study/AuthForms'
 import { RubricAttemptView } from '@/components/Study/RubricPractice'
 import { ModuleTabs } from '@/components/StudyForm/StudyForm'
+import { SectionUnitsDetails } from '@/components/StudyForm/HomeUnits'
 import type { SectionContext, SectionState } from '@/components/Study/StudySection'
 import type { LitLectureEntry } from '@/lib/literature/lecture'
 import type {
@@ -177,16 +178,22 @@ export function LiteratureHome({
               {mods.length} modules · about{' '}
               {Math.round(mods.reduce((a, m) => a + m.hours, 0))} hours
             </p>
-            <ul className="literature-module-list">
-              {mods.map((m) => (
-                <li key={m.code}>
-                  <Link href={moduleHref(m)}>
-                    {m.code} · {m.title}
-                  </Link>
-                  {statusOf(ctx, m) === 'completed' ? ' ✓' : ''}
-                </li>
-              ))}
-            </ul>
+            <SectionUnitsDetails
+              label={`Modules in ${def.title}`}
+              count={mods.length}
+              countLabel={mods.length === 1 ? 'module' : 'modules'}
+            >
+              <ul className="literature-module-list">
+                {mods.map((m) => (
+                  <li key={m.code}>
+                    <Link href={moduleHref(m)}>
+                      {m.code} · {m.title}
+                    </Link>
+                    {statusOf(ctx, m) === 'completed' ? ' ✓' : ''}
+                  </li>
+                ))}
+              </ul>
+            </SectionUnitsDetails>
           </section>
         )
       })}

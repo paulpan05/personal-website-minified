@@ -11,6 +11,7 @@ import type { SectionContext, SectionState } from '@/components/Study/StudySecti
 import type { HistoryCard, HistoryHomeData, HistoryPathId, HistoryReviewData, HistoryUnit, HistoryUnitNav, } from '@/lib/history/types'
 import { applyLocalAction, loadLocalState } from '@/lib/study/local-state'
 import { buildCardQueue, DEFAULT_NEW_CARDS_PER_DAY, dueCardCounts, gradeCardSm2, introducedTodayKey } from '@/lib/study/polish-logic'
+import { SectionUnitsDetails } from '@/components/StudyForm/HomeUnits'
 
 /** History client surfaces. Progress under section key `history` via
  * shared section-keyed state: signed-out localStorage, merged at
@@ -101,8 +102,10 @@ export function HistoryHome({ homeHref, data }: { homeHref: string; data: Histor
           <label className="sf-label">Missed weeks <input className="sf-input" type="number" min={0} max={52} value={missedWeeks} onChange={e => setMissedWeeks(Math.max(0, Number(e.target.value) || 0))} /></label>
         </div>
         <p>{data.paths.find(p => p.id === path)?.blurb} Scheduling is path-relative: position comes from the selected path, plan, and weekly hours; missed weeks shift the projected finish ({finishWeeks} weeks) and never drop units silently. Accelerated covers {counts.accelerated} published units ({counts.acceleratedHours}h) of {counts.units} ({counts.hours}h); skipped units remain as reference.</p>
-        <ol className="history-schedule">{schedule.slice(0, 30).map(s => <li key={s.unit.id}>Week {s.startWeek}{s.endWeek !== s.startWeek ? `–${s.endWeek}` : ''}: <Link href={unitHref(s.unit)}>{s.unit.title}</Link> <span className="history-meta">({s.unit.hours}h · {unitStatus(ctx, s.unit)})</span></li>)}</ol>
-        {schedule.length > 30 ? <p className="history-meta">First 30 of {schedule.length} scheduled units shown; full order is the section list below.</p> : null}
+        <SectionUnitsDetails label="Scheduled units" count={Math.min(30, schedule.length)}>
+          <ol className="history-schedule">{schedule.slice(0, 30).map(s => <li key={s.unit.id}>Week {s.startWeek}{s.endWeek !== s.startWeek ? `–${s.endWeek}` : ''}: <Link href={unitHref(s.unit)}>{s.unit.title}</Link> <span className="history-meta">({s.unit.hours}h · {unitStatus(ctx, s.unit)})</span></li>)}</ol>
+          {schedule.length > 30 ? <p className="history-meta">First 30 of {schedule.length} scheduled units shown; full order is the section list below.</p> : null}
+        </SectionUnitsDetails>
       </section>
       <section aria-labelledby="history-sections">
         <h2 id="history-sections">Sections</h2>
@@ -110,7 +113,7 @@ export function HistoryHome({ homeHref, data }: { homeHref: string; data: Histor
           const present = section.units
           return <article key={section.id} className="history-card"><h3>{section.title}</h3><p>{section.blurb}</p>
             <p className="history-meta">{present.length} of {section.plannedUnits} units published{present.length ? ` · ${present.filter(u => u.accelerated).length} accelerated` : ''}</p>
-            {present.length ? <ul>{present.map(u => <li key={u.id}><Link href={unitHref(u)}>{u.title}</Link> <span className="history-meta">{u.dateRange} · {u.hours}h{u.accelerated ? ' · accelerated' : ''} · {unitStatus(ctx, u)}</span></li>)}</ul> : <p className="history-meta">In preparation.</p>}
+            {present.length ? <SectionUnitsDetails label={`Units in ${section.title}`} count={present.length}><ul>{present.map(u => <li key={u.id}><Link href={unitHref(u)}>{u.title}</Link> <span className="history-meta">{u.dateRange} · {u.hours}h{u.accelerated ? ' · accelerated' : ''} · {unitStatus(ctx, u)}</span></li>)}</ul></SectionUnitsDetails> : <p className="history-meta">In preparation.</p>}
           </article>
         })}</div>
       </section>

@@ -12,6 +12,7 @@ import {
 } from 'react'
 import { ApologeticsCitationLine } from '@/components/Apologetics/ScriptureCitation'
 import { LocalMergePrompt } from '@/components/Study/AuthForms'
+import { SectionUnitsDetails } from '@/components/StudyForm/HomeUnits'
 import {
   RubricAttemptView,
   RubricPromptList,
@@ -321,7 +322,12 @@ export function ApologeticsHome({
               <h3>{track.title}</h3>
               <p>{track.summary}</p>
               {units.length > 0 ? (
-                units.map((unit) => (
+                <SectionUnitsDetails
+                  label={`Topics in ${track.title}`}
+                  count={units.length}
+                  countLabel={units.length === 1 ? 'topic' : 'topics'}
+                >
+                {units.map((unit) => (
                   <div key={unit.id} className="apologetics-unit-entry">
                     <h4>
                       <Link href={unitHref(unit)}>{unit.title}</Link>
@@ -343,7 +349,8 @@ export function ApologeticsHome({
                       practice are at the end of each topic
                     </p>
                   </div>
-                ))
+                ))}
+                </SectionUnitsDetails>
               ) : (
                 <p className="apologetics-meta">
                   Planned: {track.plannedTopics.join(' · ')}

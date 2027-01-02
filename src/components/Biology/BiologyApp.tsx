@@ -5,6 +5,7 @@ import { useCallback, useEffect, useState } from 'react'
 import { BiologyDiagramFigure } from '@/components/Biology/Diagram'
 import { BiologyLecturePlayer } from '@/components/Biology/LecturePlayer'
 import { FlashcardDeck, ModulePanel, ModuleTabs, QuizPanel } from '@/components/StudyForm/StudyForm'
+import { SectionUnitsDetails } from '@/components/StudyForm/HomeUnits'
 import { SharedLecturePlaceholder } from '@/components/shared/LecturePlayer'
 import type { BiologyLectureEntry } from '@/lib/biology/lecture'
 import { biologySectionHref, biologyUnitHref } from '@/lib/biology/links'
@@ -215,12 +216,22 @@ export function BiologyHome({
             ? 'Every unit in section order, at full depth.'
             : 'The core spine only: the units later material depends on.'}
         </p>
-        <UnitList base={base} units={(plan === 'accelerated' ? data.planUnits.filter((u) => u.core) : data.planUnits).slice(0, 12)} ctx={ctx} />
-        {data.plans[plan].unitCount > 12 && (
-          <p className="biology-meta">
-            First 12 shown; the full plan runs through the sections below.
-          </p>
-        )}
+        {(() => {
+          const preview = (plan === 'accelerated' ? data.planUnits.filter((u) => u.core) : data.planUnits).slice(0, 12)
+          return (
+            <SectionUnitsDetails
+              label={`First units in the ${data.plans[plan].label} plan`}
+              count={preview.length}
+            >
+              <UnitList base={base} units={preview} ctx={ctx} />
+              {data.plans[plan].unitCount > 12 && (
+                <p className="biology-meta">
+                  First 12 shown; the full plan runs through the sections below.
+                </p>
+              )}
+            </SectionUnitsDetails>
+          )
+        })()}
       </section>
 
       <section aria-label="Sections">
