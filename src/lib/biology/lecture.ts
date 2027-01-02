@@ -17,7 +17,13952 @@ export interface BiologyLectureEntry {
   sourceHash: string
 }
 
-export const BIOLOGY_LECTURE_MANIFEST: BiologyLectureEntry[] = []
+export const BIOLOGY_LECTURE_MANIFEST: BiologyLectureEntry[] = [
+ {
+  "sectionId": "neuroscience",
+  "unitId": "action-potential",
+  "tier": "short",
+  "durationSec": 412,
+  "bytes": 9283918,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Core mechanism",
+    "startSec": 50
+   },
+   {
+    "title": "Quantities and limits",
+    "startSec": 215
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 353
+   }
+  ],
+  "sourceHash": "bf34564eee4f3fc9a2c66efdf647c79a9ff1980cee56f28f535d4fb698a2087c"
+ },
+ {
+  "sectionId": "neuroscience",
+  "unitId": "action-potential",
+  "tier": "deep",
+  "durationSec": 1112,
+  "bytes": 24265172,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 103
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 419
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 543
+   },
+   {
+    "title": "Common errors",
+    "startSec": 772
+   },
+   {
+    "title": "Worked example",
+    "startSec": 965
+   }
+  ],
+  "sourceHash": "bf34564eee4f3fc9a2c66efdf647c79a9ff1980cee56f28f535d4fb698a2087c"
+ },
+ {
+  "sectionId": "evolution-ecology",
+  "unitId": "adaptation-constraints",
+  "tier": "short",
+  "durationSec": 451,
+  "bytes": 9966762,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanism",
+    "startSec": 107
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 206
+   },
+   {
+    "title": "Evidence",
+    "startSec": 244
+   },
+   {
+    "title": "Limits",
+    "startSec": 324
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 364
+   }
+  ],
+  "sourceHash": "4a2eb6db3c8d91926b1c036a68664b34f60e928d55fc46a811949abb5ad6d7da"
+ },
+ {
+  "sectionId": "evolution-ecology",
+  "unitId": "adaptation-constraints",
+  "tier": "deep",
+  "durationSec": 1164,
+  "bytes": 24979085,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanism",
+    "startSec": 97
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 446
+   },
+   {
+    "title": "Evidence",
+    "startSec": 635
+   },
+   {
+    "title": "Common errors",
+    "startSec": 857
+   },
+   {
+    "title": "Worked example",
+    "startSec": 1033
+   }
+  ],
+  "sourceHash": "4a2eb6db3c8d91926b1c036a68664b34f60e928d55fc46a811949abb5ad6d7da"
+ },
+ {
+  "sectionId": "neuroscience",
+  "unitId": "animal-behavior-neuroethology",
+  "tier": "short",
+  "durationSec": 404,
+  "bytes": 9168671,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Core mechanism",
+    "startSec": 44
+   },
+   {
+    "title": "Quantities and limits",
+    "startSec": 202
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 383
+   }
+  ],
+  "sourceHash": "63363fbb8367442314da65819d2fb4b05540848daf4d6c60e28093d6bcd4b05f"
+ },
+ {
+  "sectionId": "neuroscience",
+  "unitId": "animal-behavior-neuroethology",
+  "tier": "deep",
+  "durationSec": 1119,
+  "bytes": 24834954,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 116
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 436
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 624
+   },
+   {
+    "title": "Common errors",
+    "startSec": 851
+   },
+   {
+    "title": "Worked example",
+    "startSec": 1015
+   }
+  ],
+  "sourceHash": "63363fbb8367442314da65819d2fb4b05540848daf4d6c60e28093d6bcd4b05f"
+ },
+ {
+  "sectionId": "micro-immuno",
+  "unitId": "antimicrobial-resistance",
+  "tier": "short",
+  "durationSec": 481,
+  "bytes": 10496973,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Core ideas",
+    "startSec": 227
+   }
+  ],
+  "sourceHash": "ec2b7490dea9005a1affeb0333ce5859dc7629044354bc7280713184ead9da33"
+ },
+ {
+  "sectionId": "micro-immuno",
+  "unitId": "antimicrobial-resistance",
+  "tier": "deep",
+  "durationSec": 1386,
+  "bytes": 29567609,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Deep dive",
+    "startSec": 227
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 1279
+   }
+  ],
+  "sourceHash": "ec2b7490dea9005a1affeb0333ce5859dc7629044354bc7280713184ead9da33"
+ },
+ {
+  "sectionId": "micro-immuno",
+  "unitId": "archaea-microbial-diversity",
+  "tier": "short",
+  "durationSec": 539,
+  "bytes": 11696087,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Core ideas",
+    "startSec": 165
+   }
+  ],
+  "sourceHash": "5dad9d534bdcf3eaa9f6ea5d4124ae0d76688ab34b6d17e11152a8deba2c5cf2"
+ },
+ {
+  "sectionId": "micro-immuno",
+  "unitId": "archaea-microbial-diversity",
+  "tier": "deep",
+  "durationSec": 1371,
+  "bytes": 29181517,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 589
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 916
+   },
+   {
+    "title": "Common errors",
+    "startSec": 1169
+   }
+  ],
+  "sourceHash": "5dad9d534bdcf3eaa9f6ea5d4124ae0d76688ab34b6d17e11152a8deba2c5cf2"
+ },
+ {
+  "sectionId": "foundations",
+  "unitId": "atoms-bonds-interactions",
+  "tier": "short",
+  "durationSec": 472,
+  "bytes": 10540085,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 83
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 118
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 196
+   },
+   {
+    "title": "Common errors",
+    "startSec": 248
+   },
+   {
+    "title": "Worked reasoning",
+    "startSec": 275
+   },
+   {
+    "title": "Practice",
+    "startSec": 400
+   },
+   {
+    "title": "Close",
+    "startSec": 447
+   }
+  ],
+  "sourceHash": "54718ef4af9112e26910b8ee9d6d54cbe363e44cc22432f124a40e44fb832ef8"
+ },
+ {
+  "sectionId": "foundations",
+  "unitId": "atoms-bonds-interactions",
+  "tier": "deep",
+  "durationSec": 1077,
+  "bytes": 23643555,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Part 1",
+    "startSec": 116
+   },
+   {
+    "title": "Part 2",
+    "startSec": 239
+   },
+   {
+    "title": "Part 3",
+    "startSec": 401
+   },
+   {
+    "title": "Part 4",
+    "startSec": 497
+   },
+   {
+    "title": "Worked reasoning",
+    "startSec": 764
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 1015
+   }
+  ],
+  "sourceHash": "54718ef4af9112e26910b8ee9d6d54cbe363e44cc22432f124a40e44fb832ef8"
+ },
+ {
+  "sectionId": "neuroscience",
+  "unitId": "attention-working-memory",
+  "tier": "short",
+  "durationSec": 417,
+  "bytes": 9523066,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Core mechanism",
+    "startSec": 78
+   },
+   {
+    "title": "Quantities and limits",
+    "startSec": 216
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 388
+   }
+  ],
+  "sourceHash": "24da4e149af1d73efeb8e71fb90fd368c58190d23dfe84e480129991fa331a57"
+ },
+ {
+  "sectionId": "neuroscience",
+  "unitId": "attention-working-memory",
+  "tier": "deep",
+  "durationSec": 1139,
+  "bytes": 25133613,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 104
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 437
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 618
+   },
+   {
+    "title": "Common errors",
+    "startSec": 840
+   },
+   {
+    "title": "Worked example",
+    "startSec": 1005
+   }
+  ],
+  "sourceHash": "24da4e149af1d73efeb8e71fb90fd368c58190d23dfe84e480129991fa331a57"
+ },
+ {
+  "sectionId": "micro-immuno",
+  "unitId": "autoimmunity-hypersensitivity",
+  "tier": "short",
+  "durationSec": 441,
+  "bytes": 9625527,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Core ideas",
+    "startSec": 202
+   }
+  ],
+  "sourceHash": "3414b7ff1be0c606c26018bf2206c1a73a39e9725ff8fdde7638e7b31b658600"
+ },
+ {
+  "sectionId": "micro-immuno",
+  "unitId": "autoimmunity-hypersensitivity",
+  "tier": "deep",
+  "durationSec": 1293,
+  "bytes": 27610267,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Deep dive",
+    "startSec": 202
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 1189
+   }
+  ],
+  "sourceHash": "3414b7ff1be0c606c26018bf2206c1a73a39e9725ff8fdde7638e7b31b658600"
+ },
+ {
+  "sectionId": "physiology",
+  "unitId": "autonomic-neuroendocrine-integration",
+  "tier": "short",
+  "durationSec": 516,
+  "bytes": 11213796,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Core mechanism",
+    "startSec": 138
+   },
+   {
+    "title": "Quantities and limits",
+    "startSec": 342
+   }
+  ],
+  "sourceHash": "f91044ae9dce83659bf8718134929f958a8eda5d542cedc179414af562507763"
+ },
+ {
+  "sectionId": "physiology",
+  "unitId": "autonomic-neuroendocrine-integration",
+  "tier": "deep",
+  "durationSec": 1341,
+  "bytes": 28722771,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 535
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 799
+   },
+   {
+    "title": "Common errors",
+    "startSec": 1003
+   }
+  ],
+  "sourceHash": "f91044ae9dce83659bf8718134929f958a8eda5d542cedc179414af562507763"
+ },
+ {
+  "sectionId": "micro-immuno",
+  "unitId": "b-cells-antibodies",
+  "tier": "short",
+  "durationSec": 463,
+  "bytes": 9887422,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Core ideas",
+    "startSec": 187
+   }
+  ],
+  "sourceHash": "1d9ba1f3312792816ddd1c37fde00b139df1647fed2383cd582887fcd3fa57a9"
+ },
+ {
+  "sectionId": "micro-immuno",
+  "unitId": "b-cells-antibodies",
+  "tier": "deep",
+  "durationSec": 1349,
+  "bytes": 28246116,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Deep dive",
+    "startSec": 187
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 1247
+   }
+  ],
+  "sourceHash": "1d9ba1f3312792816ddd1c37fde00b139df1647fed2383cd582887fcd3fa57a9"
+ },
+ {
+  "sectionId": "micro-immuno",
+  "unitId": "bacterial-cell-envelope",
+  "tier": "short",
+  "durationSec": 554,
+  "bytes": 11940046,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Core ideas",
+    "startSec": 163
+   }
+  ],
+  "sourceHash": "3a51bba846ec988baab9197977db1fc5a94144259b1e1fca003817082191ad1e"
+ },
+ {
+  "sectionId": "micro-immuno",
+  "unitId": "bacterial-cell-envelope",
+  "tier": "deep",
+  "durationSec": 1345,
+  "bytes": 28366243,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 685
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 987
+   },
+   {
+    "title": "Common errors",
+    "startSec": 1152
+   }
+  ],
+  "sourceHash": "3a51bba846ec988baab9197977db1fc5a94144259b1e1fca003817082191ad1e"
+ },
+ {
+  "sectionId": "micro-immuno",
+  "unitId": "bacterial-gene-regulation-quorum",
+  "tier": "short",
+  "durationSec": 524,
+  "bytes": 11304721,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Core ideas",
+    "startSec": 155
+   }
+  ],
+  "sourceHash": "a6ecf6b2ce73a101de53b240f454d10468dfab7031c91bd75fbf7066ca21f11d"
+ },
+ {
+  "sectionId": "micro-immuno",
+  "unitId": "bacterial-gene-regulation-quorum",
+  "tier": "deep",
+  "durationSec": 1232,
+  "bytes": 26236051,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 627
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 917
+   },
+   {
+    "title": "Common errors",
+    "startSec": 1059
+   }
+  ],
+  "sourceHash": "a6ecf6b2ce73a101de53b240f454d10468dfab7031c91bd75fbf7066ca21f11d"
+ },
+ {
+  "sectionId": "evolution-ecology",
+  "unitId": "behavioral-ecology-foraging",
+  "tier": "short",
+  "durationSec": 348,
+  "bytes": 7909985,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 69
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 130
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 158
+   },
+   {
+    "title": "Common errors",
+    "startSec": 253
+   },
+   {
+    "title": "Closing",
+    "startSec": 293
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 311
+   }
+  ],
+  "sourceHash": "2573b2f7d3394173bb61c72e3f5e2341ca05147aba57cc8c0ebc88491ad027b4"
+ },
+ {
+  "sectionId": "evolution-ecology",
+  "unitId": "behavioral-ecology-foraging",
+  "tier": "deep",
+  "durationSec": 1071,
+  "bytes": 23398027,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 105
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 410
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 591
+   },
+   {
+    "title": "Common errors",
+    "startSec": 763
+   },
+   {
+    "title": "Worked example",
+    "startSec": 946
+   }
+  ],
+  "sourceHash": "2573b2f7d3394173bb61c72e3f5e2341ca05147aba57cc8c0ebc88491ad027b4"
+ },
+ {
+  "sectionId": "micro-immuno",
+  "unitId": "biofilms-microbial-communities",
+  "tier": "short",
+  "durationSec": 473,
+  "bytes": 10074825,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Core ideas",
+    "startSec": 152
+   }
+  ],
+  "sourceHash": "70b323e6ee8f16bc9eb9ffb6cb3d68b1b7cb3b55d21b4069324e03470307a53d"
+ },
+ {
+  "sectionId": "micro-immuno",
+  "unitId": "biofilms-microbial-communities",
+  "tier": "deep",
+  "durationSec": 1250,
+  "bytes": 26634154,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 540
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 845
+   },
+   {
+    "title": "Common errors",
+    "startSec": 1062
+   }
+  ],
+  "sourceHash": "70b323e6ee8f16bc9eb9ffb6cb3d68b1b7cb3b55d21b4069324e03470307a53d"
+ },
+ {
+  "sectionId": "evolution-ecology",
+  "unitId": "biogeochemistry-climate-interface",
+  "tier": "short",
+  "durationSec": 531,
+  "bytes": 11546862,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 127
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 267
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 315
+   },
+   {
+    "title": "Common errors",
+    "startSec": 390
+   },
+   {
+    "title": "Practice",
+    "startSec": 436
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 478
+   }
+  ],
+  "sourceHash": "4165b87638885266bdc73deb1e9fac1584d6947ebd6eced273d8295bfb780b74"
+ },
+ {
+  "sectionId": "evolution-ecology",
+  "unitId": "biogeochemistry-climate-interface",
+  "tier": "deep",
+  "durationSec": 1240,
+  "bytes": 26659188,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 135
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 470
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 724
+   },
+   {
+    "title": "Common errors",
+    "startSec": 909
+   },
+   {
+    "title": "Worked example",
+    "startSec": 1103
+   }
+  ],
+  "sourceHash": "4165b87638885266bdc73deb1e9fac1584d6947ebd6eced273d8295bfb780b74"
+ },
+ {
+  "sectionId": "evolution-ecology",
+  "unitId": "bioinformatics-databases-search",
+  "tier": "short",
+  "durationSec": 380,
+  "bytes": 8709555,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 67
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 172
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 217
+   },
+   {
+    "title": "Common errors",
+    "startSec": 276
+   },
+   {
+    "title": "Closing",
+    "startSec": 306
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 324
+   }
+  ],
+  "sourceHash": "afc62698d978eb44262396234e574735dffb0727bf4027d5d377329ecf1d9dae"
+ },
+ {
+  "sectionId": "evolution-ecology",
+  "unitId": "bioinformatics-databases-search",
+  "tier": "deep",
+  "durationSec": 1105,
+  "bytes": 24094173,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 107
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 423
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 637
+   },
+   {
+    "title": "Common errors",
+    "startSec": 812
+   },
+   {
+    "title": "Worked example",
+    "startSec": 982
+   }
+  ],
+  "sourceHash": "afc62698d978eb44262396234e574735dffb0727bf4027d5d377329ecf1d9dae"
+ },
+ {
+  "sectionId": "physiology",
+  "unitId": "blood-gas-transport-acid-base",
+  "tier": "short",
+  "durationSec": 534,
+  "bytes": 11537849,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Core mechanism",
+    "startSec": 128
+   },
+   {
+    "title": "Quantities and limits",
+    "startSec": 351
+   }
+  ],
+  "sourceHash": "bc36cfba3f4e481da3fa45ccd0c399963ba3e5301d380c932171fb9903ccb5a5"
+ },
+ {
+  "sectionId": "physiology",
+  "unitId": "blood-gas-transport-acid-base",
+  "tier": "deep",
+  "durationSec": 1367,
+  "bytes": 29218119,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 549
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 831
+   },
+   {
+    "title": "Common errors",
+    "startSec": 1043
+   }
+  ],
+  "sourceHash": "bc36cfba3f4e481da3fa45ccd0c399963ba3e5301d380c932171fb9903ccb5a5"
+ },
+ {
+  "sectionId": "physiology",
+  "unitId": "body-fluids-compartments-transport",
+  "tier": "short",
+  "durationSec": 482,
+  "bytes": 10382266,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Core mechanism",
+    "startSec": 136
+   },
+   {
+    "title": "Quantities and limits",
+    "startSec": 293
+   }
+  ],
+  "sourceHash": "9c49f994e9e453167eef60a6ab5ca1e51a6e836bed7ececc3362076463d00c93"
+ },
+ {
+  "sectionId": "physiology",
+  "unitId": "body-fluids-compartments-transport",
+  "tier": "deep",
+  "durationSec": 1270,
+  "bytes": 26929423,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 474
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 767
+   },
+   {
+    "title": "Common errors",
+    "startSec": 956
+   }
+  ],
+  "sourceHash": "9c49f994e9e453167eef60a6ab5ca1e51a6e836bed7ececc3362076463d00c93"
+ },
+ {
+  "sectionId": "physiology",
+  "unitId": "bone-remodeling-calcium",
+  "tier": "short",
+  "durationSec": 468,
+  "bytes": 10133545,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Short lecture",
+    "startSec": 126
+   }
+  ],
+  "sourceHash": "b0e31be7c844814ba98fae6bfe9e903b3ed2692f08b9758038506d0970bf8939"
+ },
+ {
+  "sectionId": "physiology",
+  "unitId": "bone-remodeling-calcium",
+  "tier": "deep",
+  "durationSec": 1311,
+  "bytes": 27714287,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 430
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 789
+   },
+   {
+    "title": "Common errors",
+    "startSec": 993
+   }
+  ],
+  "sourceHash": "b0e31be7c844814ba98fae6bfe9e903b3ed2692f08b9758038506d0970bf8939"
+ },
+ {
+  "sectionId": "neuroscience",
+  "unitId": "brain-disorders-neurodegeneration",
+  "tier": "short",
+  "durationSec": 486,
+  "bytes": 10868919,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Core mechanism",
+    "startSec": 114
+   },
+   {
+    "title": "Quantities and limits",
+    "startSec": 262
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 427
+   }
+  ],
+  "sourceHash": "cafb5c9810083d6f0555f881ae6bffa256f1ceac01241bdd4383baef2b895799"
+ },
+ {
+  "sectionId": "neuroscience",
+  "unitId": "brain-disorders-neurodegeneration",
+  "tier": "deep",
+  "durationSec": 1202,
+  "bytes": 26386003,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 123
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 465
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 654
+   },
+   {
+    "title": "Common errors",
+    "startSec": 897
+   },
+   {
+    "title": "Worked example",
+    "startSec": 1060
+   }
+  ],
+  "sourceHash": "cafb5c9810083d6f0555f881ae6bffa256f1ceac01241bdd4383baef2b895799"
+ },
+ {
+  "sectionId": "neuroscience",
+  "unitId": "brain-disorders-psychiatric",
+  "tier": "short",
+  "durationSec": 516,
+  "bytes": 11436033,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Core mechanism",
+    "startSec": 156
+   },
+   {
+    "title": "Quantities and limits",
+    "startSec": 340
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 493
+   }
+  ],
+  "sourceHash": "bdb3b13e83ac79e77dfe55d1ff3d7bec83122b9c374f2d910023ce05621c1ab2"
+ },
+ {
+  "sectionId": "neuroscience",
+  "unitId": "brain-disorders-psychiatric",
+  "tier": "deep",
+  "durationSec": 1225,
+  "bytes": 26831661,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 118
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 459
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 688
+   },
+   {
+    "title": "Common errors",
+    "startSec": 911
+   },
+   {
+    "title": "Worked example",
+    "startSec": 1105
+   }
+  ],
+  "sourceHash": "bdb3b13e83ac79e77dfe55d1ff3d7bec83122b9c374f2d910023ce05621c1ab2"
+ },
+ {
+  "sectionId": "foundations",
+  "unitId": "carbon-functional-groups",
+  "tier": "short",
+  "durationSec": 438,
+  "bytes": 9716125,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 79
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 112
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 141
+   },
+   {
+    "title": "Common errors",
+    "startSec": 192
+   },
+   {
+    "title": "Worked reasoning",
+    "startSec": 240
+   },
+   {
+    "title": "Practice",
+    "startSec": 357
+   },
+   {
+    "title": "Close",
+    "startSec": 401
+   }
+  ],
+  "sourceHash": "e9539b179be46f814a1f7212f1ada796f9ba2d20fdc1e97689e7f4c3c014d02b"
+ },
+ {
+  "sectionId": "foundations",
+  "unitId": "carbon-functional-groups",
+  "tier": "deep",
+  "durationSec": 1006,
+  "bytes": 22211238,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Part 1",
+    "startSec": 110
+   },
+   {
+    "title": "Part 2",
+    "startSec": 208
+   },
+   {
+    "title": "Part 3",
+    "startSec": 356
+   },
+   {
+    "title": "Part 4",
+    "startSec": 470
+   },
+   {
+    "title": "Worked reasoning",
+    "startSec": 750
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 955
+   }
+  ],
+  "sourceHash": "e9539b179be46f814a1f7212f1ada796f9ba2d20fdc1e97689e7f4c3c014d02b"
+ },
+ {
+  "sectionId": "physiology",
+  "unitId": "cardiac-cycle-cardiac-output",
+  "tier": "short",
+  "durationSec": 490,
+  "bytes": 10578407,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Core mechanism",
+    "startSec": 119
+   },
+   {
+    "title": "Quantities and limits",
+    "startSec": 299
+   }
+  ],
+  "sourceHash": "dd8acbd92e59d69f6061ba0f0a46e9e0d610b5d7e8b3a6106bb66d5f0647b5f8"
+ },
+ {
+  "sectionId": "physiology",
+  "unitId": "cardiac-cycle-cardiac-output",
+  "tier": "deep",
+  "durationSec": 1322,
+  "bytes": 27991794,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 520
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 790
+   },
+   {
+    "title": "Common errors",
+    "startSec": 998
+   }
+  ],
+  "sourceHash": "dd8acbd92e59d69f6061ba0f0a46e9e0d610b5d7e8b3a6106bb66d5f0647b5f8"
+ },
+ {
+  "sectionId": "physiology",
+  "unitId": "cardiac-excitation-contraction",
+  "tier": "short",
+  "durationSec": 489,
+  "bytes": 10713157,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Core mechanism",
+    "startSec": 123
+   },
+   {
+    "title": "Quantities and limits",
+    "startSec": 346
+   }
+  ],
+  "sourceHash": "222737ad1c88e4186aa92c3d031da29ea5425479b5b19e8c502d2772cad18234"
+ },
+ {
+  "sectionId": "physiology",
+  "unitId": "cardiac-excitation-contraction",
+  "tier": "deep",
+  "durationSec": 1284,
+  "bytes": 27110150,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 487
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 746
+   },
+   {
+    "title": "Common errors",
+    "startSec": 940
+   }
+  ],
+  "sourceHash": "222737ad1c88e4186aa92c3d031da29ea5425479b5b19e8c502d2772cad18234"
+ },
+ {
+  "sectionId": "physiology",
+  "unitId": "circadian-sleep-physiology",
+  "tier": "short",
+  "durationSec": 514,
+  "bytes": 11151591,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 139
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 265
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 412
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 472
+   }
+  ],
+  "sourceHash": "d805464f68a6f26767437bac4ba7863a9c06657ce3314f36271e43f9aeb05df5"
+ },
+ {
+  "sectionId": "physiology",
+  "unitId": "circadian-sleep-physiology",
+  "tier": "deep",
+  "durationSec": 1289,
+  "bytes": 27403633,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 423
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 770
+   },
+   {
+    "title": "Common errors",
+    "startSec": 958
+   }
+  ],
+  "sourceHash": "d805464f68a6f26767437bac4ba7863a9c06657ce3314f36271e43f9aeb05df5"
+ },
+ {
+  "sectionId": "evolution-ecology",
+  "unitId": "communication-learning-culture",
+  "tier": "short",
+  "durationSec": 422,
+  "bytes": 9457965,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 103
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 190
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 219
+   },
+   {
+    "title": "Common errors",
+    "startSec": 276
+   },
+   {
+    "title": "Closing",
+    "startSec": 323
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 393
+   }
+  ],
+  "sourceHash": "4062e70f86d9483c105c25ffee30566af22ec76121ef8648be68cde9ea562cef"
+ },
+ {
+  "sectionId": "evolution-ecology",
+  "unitId": "communication-learning-culture",
+  "tier": "deep",
+  "durationSec": 1180,
+  "bytes": 25743758,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 137
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 453
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 651
+   },
+   {
+    "title": "Common errors",
+    "startSec": 888
+   },
+   {
+    "title": "Worked example",
+    "startSec": 1050
+   }
+  ],
+  "sourceHash": "4062e70f86d9483c105c25ffee30566af22ec76121ef8648be68cde9ea562cef"
+ },
+ {
+  "sectionId": "evolution-ecology",
+  "unitId": "community-diversity-biogeography",
+  "tier": "short",
+  "durationSec": 472,
+  "bytes": 10479598,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 54
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 156
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 236
+   },
+   {
+    "title": "Common errors",
+    "startSec": 321
+   },
+   {
+    "title": "Practice",
+    "startSec": 360
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 401
+   }
+  ],
+  "sourceHash": "0a58ee14ecfbb0f92a1fc549a67937df0de204a0108adb258e64af19a8a83e32"
+ },
+ {
+  "sectionId": "evolution-ecology",
+  "unitId": "community-diversity-biogeography",
+  "tier": "deep",
+  "durationSec": 1205,
+  "bytes": 26112149,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 121
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 457
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 685
+   },
+   {
+    "title": "Common errors",
+    "startSec": 878
+   },
+   {
+    "title": "Worked example",
+    "startSec": 1060
+   }
+  ],
+  "sourceHash": "0a58ee14ecfbb0f92a1fc549a67937df0de204a0108adb258e64af19a8a83e32"
+ },
+ {
+  "sectionId": "physiology",
+  "unitId": "comparative-osmoregulation",
+  "tier": "short",
+  "durationSec": 492,
+  "bytes": 10784950,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 123
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 243
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 340
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 381
+   }
+  ],
+  "sourceHash": "87f1ac7bd291a420583b857cd9d069f41e4720bc325f3bb769807589ad8cda23"
+ },
+ {
+  "sectionId": "physiology",
+  "unitId": "comparative-osmoregulation",
+  "tier": "deep",
+  "durationSec": 1266,
+  "bytes": 27055721,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 461
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 739
+   },
+   {
+    "title": "Common errors",
+    "startSec": 939
+   }
+  ],
+  "sourceHash": "87f1ac7bd291a420583b857cd9d069f41e4720bc325f3bb769807589ad8cda23"
+ },
+ {
+  "sectionId": "physiology",
+  "unitId": "comparative-respiratory-circulatory-design",
+  "tier": "short",
+  "durationSec": 467,
+  "bytes": 10212211,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 123
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 222
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 315
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 358
+   }
+  ],
+  "sourceHash": "653ad690471d1407642a7d0b61596d26447aa20063fc47888602d0d03eff288b"
+ },
+ {
+  "sectionId": "physiology",
+  "unitId": "comparative-respiratory-circulatory-design",
+  "tier": "deep",
+  "durationSec": 1236,
+  "bytes": 26442063,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 438
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 729
+   },
+   {
+    "title": "Common errors",
+    "startSec": 906
+   }
+  ],
+  "sourceHash": "653ad690471d1407642a7d0b61596d26447aa20063fc47888602d0d03eff288b"
+ },
+ {
+  "sectionId": "evolution-ecology",
+  "unitId": "competition-coexistence",
+  "tier": "short",
+  "durationSec": 452,
+  "bytes": 10003457,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 51
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 145
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 229
+   },
+   {
+    "title": "Common errors",
+    "startSec": 309
+   },
+   {
+    "title": "Practice",
+    "startSec": 351
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 392
+   }
+  ],
+  "sourceHash": "392d8c20f55a0d01ded6b1f12c5a12b42684d79824c354d9175993142bb749af"
+ },
+ {
+  "sectionId": "evolution-ecology",
+  "unitId": "competition-coexistence",
+  "tier": "deep",
+  "durationSec": 1164,
+  "bytes": 25188326,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 123
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 488
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 695
+   },
+   {
+    "title": "Common errors",
+    "startSec": 875
+   },
+   {
+    "title": "Worked example",
+    "startSec": 1045
+   }
+  ],
+  "sourceHash": "392d8c20f55a0d01ded6b1f12c5a12b42684d79824c354d9175993142bb749af"
+ },
+ {
+  "sectionId": "micro-immuno",
+  "unitId": "complement-interferon-effectors",
+  "tier": "short",
+  "durationSec": 474,
+  "bytes": 10332789,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 166
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 295
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 333
+   },
+   {
+    "title": "Common errors",
+    "startSec": 445
+   }
+  ],
+  "sourceHash": "da974ddd122f6e9a19b6074d401e1affa7cbfa52c51600aee8050bdc0c52d238"
+ },
+ {
+  "sectionId": "micro-immuno",
+  "unitId": "complement-interferon-effectors",
+  "tier": "deep",
+  "durationSec": 1260,
+  "bytes": 26465041,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 166
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 652
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 880
+   },
+   {
+    "title": "Common errors",
+    "startSec": 1096
+   }
+  ],
+  "sourceHash": "da974ddd122f6e9a19b6074d401e1affa7cbfa52c51600aee8050bdc0c52d238"
+ },
+ {
+  "sectionId": "neuroscience",
+  "unitId": "consciousness-open-question",
+  "tier": "short",
+  "durationSec": 478,
+  "bytes": 10708621,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Core mechanism",
+    "startSec": 43
+   },
+   {
+    "title": "Quantities and limits",
+    "startSec": 188
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 420
+   }
+  ],
+  "sourceHash": "31ba147ad5d936be0a58fd86229aeb13db4201306c5b7a288ec54488fc5b0f5b"
+ },
+ {
+  "sectionId": "neuroscience",
+  "unitId": "consciousness-open-question",
+  "tier": "deep",
+  "durationSec": 1192,
+  "bytes": 26239554,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 128
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 447
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 627
+   },
+   {
+    "title": "Common errors",
+    "startSec": 903
+   },
+   {
+    "title": "Worked example",
+    "startSec": 1073
+   }
+  ],
+  "sourceHash": "31ba147ad5d936be0a58fd86229aeb13db4201306c5b7a288ec54488fc5b0f5b"
+ },
+ {
+  "sectionId": "evolution-ecology",
+  "unitId": "conservation-prioritization",
+  "tier": "short",
+  "durationSec": 384,
+  "bytes": 8746574,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 65
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 164
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 199
+   },
+   {
+    "title": "Common errors",
+    "startSec": 251
+   },
+   {
+    "title": "Closing",
+    "startSec": 294
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 315
+   }
+  ],
+  "sourceHash": "8bb4aa98ba5d403c412aae14666b600907199895c171028a549424850b293abe"
+ },
+ {
+  "sectionId": "evolution-ecology",
+  "unitId": "conservation-prioritization",
+  "tier": "deep",
+  "durationSec": 1277,
+  "bytes": 27814979,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 112
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 446
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 659
+   },
+   {
+    "title": "Common errors",
+    "startSec": 841
+   },
+   {
+    "title": "Worked example",
+    "startSec": 1006
+   }
+  ],
+  "sourceHash": "8bb4aa98ba5d403c412aae14666b600907199895c171028a549424850b293abe"
+ },
+ {
+  "sectionId": "evolution-ecology",
+  "unitId": "conservation-viability",
+  "tier": "short",
+  "durationSec": 519,
+  "bytes": 11343595,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 126
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 256
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 332
+   },
+   {
+    "title": "Common errors",
+    "startSec": 406
+   },
+   {
+    "title": "Practice",
+    "startSec": 445
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 485
+   }
+  ],
+  "sourceHash": "6fa2fda985988c41cc5b4abc7b0e5858335decefa5669a64d13c8290272d4db3"
+ },
+ {
+  "sectionId": "evolution-ecology",
+  "unitId": "conservation-viability",
+  "tier": "deep",
+  "durationSec": 1220,
+  "bytes": 26149683,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 129
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 500
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 780
+   },
+   {
+    "title": "Common errors",
+    "startSec": 975
+   },
+   {
+    "title": "Worked example",
+    "startSec": 1115
+   }
+  ],
+  "sourceHash": "6fa2fda985988c41cc5b4abc7b0e5858335decefa5669a64d13c8290272d4db3"
+ },
+ {
+  "sectionId": "development",
+  "unitId": "dev-aging-senescence",
+  "tier": "short",
+  "durationSec": 590,
+  "bytes": 12602707,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanism",
+    "startSec": 124
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 313
+   },
+   {
+    "title": "Evidence",
+    "startSec": 382
+   },
+   {
+    "title": "Takeaways",
+    "startSec": 433
+   }
+  ],
+  "sourceHash": "426677c872f8b517c54a6d503c0152494bbde943e727b87a5981b14568e08dcb"
+ },
+ {
+  "sectionId": "development",
+  "unitId": "dev-aging-senescence",
+  "tier": "deep",
+  "durationSec": 1254,
+  "bytes": 26849898,
+  "chapters": [
+   {
+    "title": "Mechanism",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 468
+   },
+   {
+    "title": "Evidence",
+    "startSec": 712
+   },
+   {
+    "title": "Common errors",
+    "startSec": 1025
+   }
+  ],
+  "sourceHash": "426677c872f8b517c54a6d503c0152494bbde943e727b87a5981b14568e08dcb"
+ },
+ {
+  "sectionId": "development",
+  "unitId": "dev-axes-organizers",
+  "tier": "short",
+  "durationSec": 547,
+  "bytes": 12076659,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanisms",
+    "startSec": 116
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 250
+   },
+   {
+    "title": "Evidence",
+    "startSec": 386
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 444
+   }
+  ],
+  "sourceHash": "53fdfdcdc4e4941289a07ebdd75a36fe4a2c6f92b53635037b3e7a6501043b81"
+ },
+ {
+  "sectionId": "development",
+  "unitId": "dev-axes-organizers",
+  "tier": "deep",
+  "durationSec": 1259,
+  "bytes": 27264918,
+  "chapters": [
+   {
+    "title": "Mechanisms",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 481
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 729
+   },
+   {
+    "title": "Common errors",
+    "startSec": 1066
+   }
+  ],
+  "sourceHash": "53fdfdcdc4e4941289a07ebdd75a36fe4a2c6f92b53635037b3e7a6501043b81"
+ },
+ {
+  "sectionId": "development",
+  "unitId": "dev-cleavage-fate",
+  "tier": "short",
+  "durationSec": 603,
+  "bytes": 13177561,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanisms",
+    "startSec": 119
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 253
+   },
+   {
+    "title": "Evidence",
+    "startSec": 418
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 484
+   }
+  ],
+  "sourceHash": "752c35730ef04a24e3731f8ef3c4d5e2735163dca016aa99e818f7c9a6341fc1"
+ },
+ {
+  "sectionId": "development",
+  "unitId": "dev-cleavage-fate",
+  "tier": "deep",
+  "durationSec": 1352,
+  "bytes": 28895007,
+  "chapters": [
+   {
+    "title": "Mechanisms",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 463
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 765
+   },
+   {
+    "title": "Common errors",
+    "startSec": 1123
+   }
+  ],
+  "sourceHash": "752c35730ef04a24e3731f8ef3c4d5e2735163dca016aa99e818f7c9a6341fc1"
+ },
+ {
+  "sectionId": "development",
+  "unitId": "dev-differentiation-reprogramming",
+  "tier": "short",
+  "durationSec": 492,
+  "bytes": 10887343,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanism",
+    "startSec": 86
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 220
+   },
+   {
+    "title": "Evidence",
+    "startSec": 329
+   },
+   {
+    "title": "Takeaways",
+    "startSec": 375
+   }
+  ],
+  "sourceHash": "ab08623d4f37969e34b50af245a90f2f32cf0722be63dda60001dc0ab45a0bb0"
+ },
+ {
+  "sectionId": "development",
+  "unitId": "dev-differentiation-reprogramming",
+  "tier": "deep",
+  "durationSec": 1196,
+  "bytes": 25562664,
+  "chapters": [
+   {
+    "title": "Mechanism",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 388
+   },
+   {
+    "title": "Evidence",
+    "startSec": 663
+   },
+   {
+    "title": "Common errors",
+    "startSec": 947
+   }
+  ],
+  "sourceHash": "ab08623d4f37969e34b50af245a90f2f32cf0722be63dda60001dc0ab45a0bb0"
+ },
+ {
+  "sectionId": "development",
+  "unitId": "dev-evo-devo",
+  "tier": "short",
+  "durationSec": 527,
+  "bytes": 11575659,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanism",
+    "startSec": 125
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 253
+   },
+   {
+    "title": "Evidence",
+    "startSec": 349
+   },
+   {
+    "title": "Takeaways",
+    "startSec": 396
+   }
+  ],
+  "sourceHash": "769866c7745755ca8c338dfe6a83c70f1f6150d3c32b587fcc88c1af87408233"
+ },
+ {
+  "sectionId": "development",
+  "unitId": "dev-evo-devo",
+  "tier": "deep",
+  "durationSec": 1241,
+  "bytes": 26496002,
+  "chapters": [
+   {
+    "title": "Mechanism",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 377
+   },
+   {
+    "title": "Evidence",
+    "startSec": 651
+   },
+   {
+    "title": "Common errors",
+    "startSec": 939
+   }
+  ],
+  "sourceHash": "769866c7745755ca8c338dfe6a83c70f1f6150d3c32b587fcc88c1af87408233"
+ },
+ {
+  "sectionId": "development",
+  "unitId": "dev-fertilization",
+  "tier": "short",
+  "durationSec": 679,
+  "bytes": 14791858,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanisms",
+    "startSec": 132
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 295
+   },
+   {
+    "title": "Evidence",
+    "startSec": 442
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 531
+   }
+  ],
+  "sourceHash": "fd9d101f33da47c4ddaa6989006bff494dfbf53b606dec1a58be568f15a12532"
+ },
+ {
+  "sectionId": "development",
+  "unitId": "dev-fertilization",
+  "tier": "deep",
+  "durationSec": 1456,
+  "bytes": 31549385,
+  "chapters": [
+   {
+    "title": "Mechanisms",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 545
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 812
+   },
+   {
+    "title": "Common errors",
+    "startSec": 1185
+   }
+  ],
+  "sourceHash": "fd9d101f33da47c4ddaa6989006bff494dfbf53b606dec1a58be568f15a12532"
+ },
+ {
+  "sectionId": "development",
+  "unitId": "dev-gametogenesis",
+  "tier": "short",
+  "durationSec": 810,
+  "bytes": 17409201,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanisms",
+    "startSec": 102
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 344
+   },
+   {
+    "title": "Evidence",
+    "startSec": 569
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 651
+   }
+  ],
+  "sourceHash": "b6453a7d3b8f458f460d3f2c0ce8c4725f2742da3946f40933d94880cda0ad9e"
+ },
+ {
+  "sectionId": "development",
+  "unitId": "dev-gametogenesis",
+  "tier": "deep",
+  "durationSec": 1672,
+  "bytes": 36004459,
+  "chapters": [
+   {
+    "title": "Mechanisms",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 594
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 994
+   },
+   {
+    "title": "Common errors",
+    "startSec": 1356
+   }
+  ],
+  "sourceHash": "b6453a7d3b8f458f460d3f2c0ce8c4725f2742da3946f40933d94880cda0ad9e"
+ },
+ {
+  "sectionId": "development",
+  "unitId": "dev-gastrulation",
+  "tier": "short",
+  "durationSec": 648,
+  "bytes": 14040157,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanisms",
+    "startSec": 138
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 303
+   },
+   {
+    "title": "Evidence",
+    "startSec": 431
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 512
+   }
+  ],
+  "sourceHash": "bb34136c2f9c713df7864da3e28bd650dbcf6759cccdc516e28867d16e3668af"
+ },
+ {
+  "sectionId": "development",
+  "unitId": "dev-gastrulation",
+  "tier": "deep",
+  "durationSec": 1402,
+  "bytes": 30166018,
+  "chapters": [
+   {
+    "title": "Mechanisms",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 572
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 815
+   },
+   {
+    "title": "Common errors",
+    "startSec": 1126
+   }
+  ],
+  "sourceHash": "bb34136c2f9c713df7864da3e28bd650dbcf6759cccdc516e28867d16e3668af"
+ },
+ {
+  "sectionId": "development",
+  "unitId": "dev-gut-endoderm",
+  "tier": "short",
+  "durationSec": 547,
+  "bytes": 12022954,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanism",
+    "startSec": 89
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 286
+   },
+   {
+    "title": "Evidence",
+    "startSec": 395
+   },
+   {
+    "title": "Takeaways",
+    "startSec": 449
+   }
+  ],
+  "sourceHash": "6c82afc2ec62726dde625a3fa9ae6fa8097b912ff5a2bd6221458127fc4fd2eb"
+ },
+ {
+  "sectionId": "development",
+  "unitId": "dev-gut-endoderm",
+  "tier": "deep",
+  "durationSec": 1232,
+  "bytes": 26506724,
+  "chapters": [
+   {
+    "title": "Mechanism",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 433
+   },
+   {
+    "title": "Evidence",
+    "startSec": 691
+   },
+   {
+    "title": "Common errors",
+    "startSec": 973
+   }
+  ],
+  "sourceHash": "6c82afc2ec62726dde625a3fa9ae6fa8097b912ff5a2bd6221458127fc4fd2eb"
+ },
+ {
+  "sectionId": "development",
+  "unitId": "dev-heart",
+  "tier": "short",
+  "durationSec": 562,
+  "bytes": 12316373,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanism",
+    "startSec": 107
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 309
+   },
+   {
+    "title": "Evidence",
+    "startSec": 391
+   },
+   {
+    "title": "Takeaways",
+    "startSec": 439
+   }
+  ],
+  "sourceHash": "822f64fb54216265120658d9b9ddd89bd5f295a41ad00abc51fc8410233aa6b8"
+ },
+ {
+  "sectionId": "development",
+  "unitId": "dev-heart",
+  "tier": "deep",
+  "durationSec": 1276,
+  "bytes": 27465327,
+  "chapters": [
+   {
+    "title": "Mechanism",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 452
+   },
+   {
+    "title": "Evidence",
+    "startSec": 688
+   },
+   {
+    "title": "Common errors",
+    "startSec": 970
+   }
+  ],
+  "sourceHash": "822f64fb54216265120658d9b9ddd89bd5f295a41ad00abc51fc8410233aa6b8"
+ },
+ {
+  "sectionId": "development",
+  "unitId": "dev-limb",
+  "tier": "short",
+  "durationSec": 636,
+  "bytes": 13665097,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanisms",
+    "startSec": 137
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 309
+   },
+   {
+    "title": "Evidence",
+    "startSec": 435
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 507
+   }
+  ],
+  "sourceHash": "029c2bed8d76a91411f8a62f9f48d895ee624b9cd6952e1cb3be7d61cbe5621c"
+ },
+ {
+  "sectionId": "development",
+  "unitId": "dev-limb",
+  "tier": "deep",
+  "durationSec": 1336,
+  "bytes": 28470754,
+  "chapters": [
+   {
+    "title": "Mechanisms",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 537
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 807
+   },
+   {
+    "title": "Common errors",
+    "startSec": 1091
+   }
+  ],
+  "sourceHash": "029c2bed8d76a91411f8a62f9f48d895ee624b9cd6952e1cb3be7d61cbe5621c"
+ },
+ {
+  "sectionId": "development",
+  "unitId": "dev-morphogens",
+  "tier": "short",
+  "durationSec": 688,
+  "bytes": 14867195,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanisms",
+    "startSec": 98
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 258
+   },
+   {
+    "title": "Evidence",
+    "startSec": 468
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 564
+   }
+  ],
+  "sourceHash": "c3b1e01fb8c6117aef85e467f17db2c9b94a54f588dc9467547ad65657e7386d"
+ },
+ {
+  "sectionId": "development",
+  "unitId": "dev-morphogens",
+  "tier": "deep",
+  "durationSec": 1436,
+  "bytes": 30680361,
+  "chapters": [
+   {
+    "title": "Mechanisms",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 509
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 833
+   },
+   {
+    "title": "Common errors",
+    "startSec": 1196
+   }
+  ],
+  "sourceHash": "c3b1e01fb8c6117aef85e467f17db2c9b94a54f588dc9467547ad65657e7386d"
+ },
+ {
+  "sectionId": "development",
+  "unitId": "dev-neural-crest",
+  "tier": "short",
+  "durationSec": 539,
+  "bytes": 11812714,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanisms",
+    "startSec": 120
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 259
+   },
+   {
+    "title": "Evidence",
+    "startSec": 401
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 436
+   }
+  ],
+  "sourceHash": "b349c1604dc894ee91be7e4c18fee23a01b7ae8167aa7843cb3bc4a867e9d03c"
+ },
+ {
+  "sectionId": "development",
+  "unitId": "dev-neural-crest",
+  "tier": "deep",
+  "durationSec": 1262,
+  "bytes": 27428399,
+  "chapters": [
+   {
+    "title": "Mechanisms",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 504
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 741
+   },
+   {
+    "title": "Common errors",
+    "startSec": 1008
+   }
+  ],
+  "sourceHash": "b349c1604dc894ee91be7e4c18fee23a01b7ae8167aa7843cb3bc4a867e9d03c"
+ },
+ {
+  "sectionId": "development",
+  "unitId": "dev-neurulation",
+  "tier": "short",
+  "durationSec": 564,
+  "bytes": 12390729,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanisms",
+    "startSec": 113
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 268
+   },
+   {
+    "title": "Evidence",
+    "startSec": 425
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 459
+   }
+  ],
+  "sourceHash": "0dfe4691514879c04d56c29082e1a4a80bf2546425015968f08f37cccaa921d4"
+ },
+ {
+  "sectionId": "development",
+  "unitId": "dev-neurulation",
+  "tier": "deep",
+  "durationSec": 1272,
+  "bytes": 27508732,
+  "chapters": [
+   {
+    "title": "Mechanisms",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 486
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 734
+   },
+   {
+    "title": "Common errors",
+    "startSec": 1009
+   }
+  ],
+  "sourceHash": "0dfe4691514879c04d56c29082e1a4a80bf2546425015968f08f37cccaa921d4"
+ },
+ {
+  "sectionId": "development",
+  "unitId": "dev-organogenesis",
+  "tier": "short",
+  "durationSec": 574,
+  "bytes": 12406862,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanisms",
+    "startSec": 119
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 257
+   },
+   {
+    "title": "Evidence",
+    "startSec": 399
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 459
+   }
+  ],
+  "sourceHash": "1bc060b7e200d142a3a785dda373d4edb3e861313d1a19067fbe067de7fc83b9"
+ },
+ {
+  "sectionId": "development",
+  "unitId": "dev-organogenesis",
+  "tier": "deep",
+  "durationSec": 1220,
+  "bytes": 26334184,
+  "chapters": [
+   {
+    "title": "Mechanisms",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 427
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 681
+   },
+   {
+    "title": "Common errors",
+    "startSec": 1022
+   }
+  ],
+  "sourceHash": "1bc060b7e200d142a3a785dda373d4edb3e861313d1a19067fbe067de7fc83b9"
+ },
+ {
+  "sectionId": "development",
+  "unitId": "dev-organoids-models",
+  "tier": "short",
+  "durationSec": 560,
+  "bytes": 12195150,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanism",
+    "startSec": 94
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 314
+   },
+   {
+    "title": "Evidence",
+    "startSec": 410
+   },
+   {
+    "title": "Takeaways",
+    "startSec": 456
+   }
+  ],
+  "sourceHash": "d01666ac370a413bb79dc52e74a8f1414d7e15a2fd96d121172416a443184e62"
+ },
+ {
+  "sectionId": "development",
+  "unitId": "dev-organoids-models",
+  "tier": "deep",
+  "durationSec": 1287,
+  "bytes": 27675942,
+  "chapters": [
+   {
+    "title": "Mechanism",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 421
+   },
+   {
+    "title": "Evidence",
+    "startSec": 663
+   },
+   {
+    "title": "Common errors",
+    "startSec": 1016
+   }
+  ],
+  "sourceHash": "d01666ac370a413bb79dc52e74a8f1414d7e15a2fd96d121172416a443184e62"
+ },
+ {
+  "sectionId": "development",
+  "unitId": "dev-plant-embryo-meristem",
+  "tier": "short",
+  "durationSec": 508,
+  "bytes": 11177934,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanism",
+    "startSec": 88
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 275
+   },
+   {
+    "title": "Evidence",
+    "startSec": 356
+   },
+   {
+    "title": "Takeaways",
+    "startSec": 406
+   }
+  ],
+  "sourceHash": "3cc03e0b09309ae5772bc5d1354fd7cc7449be50a1be90c57440ef1f9f4a41a1"
+ },
+ {
+  "sectionId": "development",
+  "unitId": "dev-plant-embryo-meristem",
+  "tier": "deep",
+  "durationSec": 1174,
+  "bytes": 25225425,
+  "chapters": [
+   {
+    "title": "Mechanism",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 400
+   },
+   {
+    "title": "Evidence",
+    "startSec": 632
+   },
+   {
+    "title": "Common errors",
+    "startSec": 912
+   }
+  ],
+  "sourceHash": "3cc03e0b09309ae5772bc5d1354fd7cc7449be50a1be90c57440ef1f9f4a41a1"
+ },
+ {
+  "sectionId": "development",
+  "unitId": "dev-plant-hormones",
+  "tier": "short",
+  "durationSec": 510,
+  "bytes": 11149101,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanism",
+    "startSec": 80
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 283
+   },
+   {
+    "title": "Evidence",
+    "startSec": 347
+   },
+   {
+    "title": "Takeaways",
+    "startSec": 389
+   }
+  ],
+  "sourceHash": "63fb8ce054a8fb22c5484f41ed359b300004e3768cb1fcbf6accabb1908ccfcf"
+ },
+ {
+  "sectionId": "development",
+  "unitId": "dev-plant-hormones",
+  "tier": "deep",
+  "durationSec": 1192,
+  "bytes": 25628209,
+  "chapters": [
+   {
+    "title": "Mechanism",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 428
+   },
+   {
+    "title": "Evidence",
+    "startSec": 660
+   },
+   {
+    "title": "Common errors",
+    "startSec": 926
+   }
+  ],
+  "sourceHash": "63fb8ce054a8fb22c5484f41ed359b300004e3768cb1fcbf6accabb1908ccfcf"
+ },
+ {
+  "sectionId": "development",
+  "unitId": "dev-regeneration",
+  "tier": "short",
+  "durationSec": 504,
+  "bytes": 11101794,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanism",
+    "startSec": 95
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 236
+   },
+   {
+    "title": "Evidence",
+    "startSec": 341
+   },
+   {
+    "title": "Takeaways",
+    "startSec": 387
+   }
+  ],
+  "sourceHash": "09d7923ac2ef84711c3301751e16fef9804d92290a4821670d0d1faaa645c0b4"
+ },
+ {
+  "sectionId": "development",
+  "unitId": "dev-regeneration",
+  "tier": "deep",
+  "durationSec": 1181,
+  "bytes": 25633136,
+  "chapters": [
+   {
+    "title": "Mechanism",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 363
+   },
+   {
+    "title": "Evidence",
+    "startSec": 604
+   },
+   {
+    "title": "Common errors",
+    "startSec": 879
+   }
+  ],
+  "sourceHash": "09d7923ac2ef84711c3301751e16fef9804d92290a4821670d0d1faaa645c0b4"
+ },
+ {
+  "sectionId": "development",
+  "unitId": "dev-reproduction-endocrine",
+  "tier": "short",
+  "durationSec": 522,
+  "bytes": 11512399,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanism",
+    "startSec": 74
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 256
+   },
+   {
+    "title": "Evidence",
+    "startSec": 334
+   },
+   {
+    "title": "Takeaways",
+    "startSec": 384
+   }
+  ],
+  "sourceHash": "fb128851e7eee05fd0344a61ff24cf1e711bd1391d20c7232d43edab5a5727dd"
+ },
+ {
+  "sectionId": "development",
+  "unitId": "dev-reproduction-endocrine",
+  "tier": "deep",
+  "durationSec": 1197,
+  "bytes": 25949033,
+  "chapters": [
+   {
+    "title": "Mechanism",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 353
+   },
+   {
+    "title": "Evidence",
+    "startSec": 620
+   },
+   {
+    "title": "Common errors",
+    "startSec": 900
+   }
+  ],
+  "sourceHash": "fb128851e7eee05fd0344a61ff24cf1e711bd1391d20c7232d43edab5a5727dd"
+ },
+ {
+  "sectionId": "development",
+  "unitId": "dev-segmentation-hox",
+  "tier": "short",
+  "durationSec": 583,
+  "bytes": 12773706,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanisms",
+    "startSec": 106
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 235
+   },
+   {
+    "title": "Evidence",
+    "startSec": 416
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 473
+   }
+  ],
+  "sourceHash": "39ac23f38a5fadd1e67a0084227d7167f7af21e79034445113190212cc24ef58"
+ },
+ {
+  "sectionId": "development",
+  "unitId": "dev-segmentation-hox",
+  "tier": "deep",
+  "durationSec": 1242,
+  "bytes": 26599186,
+  "chapters": [
+   {
+    "title": "Mechanisms",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 431
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 753
+   },
+   {
+    "title": "Common errors",
+    "startSec": 1056
+   }
+  ],
+  "sourceHash": "39ac23f38a5fadd1e67a0084227d7167f7af21e79034445113190212cc24ef58"
+ },
+ {
+  "sectionId": "development",
+  "unitId": "dev-stem-cells",
+  "tier": "short",
+  "durationSec": 526,
+  "bytes": 11210367,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanism",
+    "startSec": 96
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 286
+   },
+   {
+    "title": "Evidence",
+    "startSec": 376
+   },
+   {
+    "title": "Takeaways",
+    "startSec": 424
+   }
+  ],
+  "sourceHash": "cce3811816971ed25d75b289db7aa1d5fa6d44f8cea75e27eb574e2d62c0637a"
+ },
+ {
+  "sectionId": "development",
+  "unitId": "dev-stem-cells",
+  "tier": "deep",
+  "durationSec": 1193,
+  "bytes": 25492847,
+  "chapters": [
+   {
+    "title": "Mechanism",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 408
+   },
+   {
+    "title": "Evidence",
+    "startSec": 641
+   },
+   {
+    "title": "Common errors",
+    "startSec": 929
+   }
+  ],
+  "sourceHash": "cce3811816971ed25d75b289db7aa1d5fa6d44f8cea75e27eb574e2d62c0637a"
+ },
+ {
+  "sectionId": "foundations",
+  "unitId": "diffusion-osmosis-gradients",
+  "tier": "short",
+  "durationSec": 442,
+  "bytes": 9650469,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 94
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 135
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 185
+   },
+   {
+    "title": "Common errors",
+    "startSec": 239
+   },
+   {
+    "title": "Worked reasoning",
+    "startSec": 266
+   },
+   {
+    "title": "Practice",
+    "startSec": 363
+   },
+   {
+    "title": "Close",
+    "startSec": 409
+   }
+  ],
+  "sourceHash": "394f8e1bb952d85221bf8dc5c8f02d1b05d9715c6baa024d57b4e6281a2a541d"
+ },
+ {
+  "sectionId": "foundations",
+  "unitId": "diffusion-osmosis-gradients",
+  "tier": "deep",
+  "durationSec": 1007,
+  "bytes": 22035157,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Part 1",
+    "startSec": 125
+   },
+   {
+    "title": "Part 2",
+    "startSec": 224
+   },
+   {
+    "title": "Part 3",
+    "startSec": 334
+   },
+   {
+    "title": "Part 4",
+    "startSec": 448
+   },
+   {
+    "title": "Worked reasoning",
+    "startSec": 748
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 967
+   }
+  ],
+  "sourceHash": "394f8e1bb952d85221bf8dc5c8f02d1b05d9715c6baa024d57b4e6281a2a541d"
+ },
+ {
+  "sectionId": "evolution-ecology",
+  "unitId": "ecological-evolutionary-modeling",
+  "tier": "short",
+  "durationSec": 445,
+  "bytes": 9937760,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 106
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 179
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 209
+   },
+   {
+    "title": "Common errors",
+    "startSec": 311
+   },
+   {
+    "title": "Closing",
+    "startSec": 358
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 388
+   }
+  ],
+  "sourceHash": "22d0d5941573344e10fa52141846d74f2d71921f772da5bfc48cb93e3310f4d2"
+ },
+ {
+  "sectionId": "evolution-ecology",
+  "unitId": "ecological-evolutionary-modeling",
+  "tier": "deep",
+  "durationSec": 1192,
+  "bytes": 26078861,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 113
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 439
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 678
+   },
+   {
+    "title": "Common errors",
+    "startSec": 885
+   },
+   {
+    "title": "Worked example",
+    "startSec": 1062
+   }
+  ],
+  "sourceHash": "22d0d5941573344e10fa52141846d74f2d71921f772da5bfc48cb93e3310f4d2"
+ },
+ {
+  "sectionId": "evolution-ecology",
+  "unitId": "ecosystems-energy-nutrients",
+  "tier": "short",
+  "durationSec": 428,
+  "bytes": 9594109,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 48
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 212
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 251
+   },
+   {
+    "title": "Common errors",
+    "startSec": 314
+   },
+   {
+    "title": "Practice",
+    "startSec": 355
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 394
+   }
+  ],
+  "sourceHash": "93b7b68748d8f090cfbc02b3f6634dfa1b74261424b7746d0af9ac1818afbe54"
+ },
+ {
+  "sectionId": "evolution-ecology",
+  "unitId": "ecosystems-energy-nutrients",
+  "tier": "deep",
+  "durationSec": 1217,
+  "bytes": 26418919,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 121
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 514
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 751
+   },
+   {
+    "title": "Common errors",
+    "startSec": 920
+   },
+   {
+    "title": "Worked example",
+    "startSec": 1104
+   }
+  ],
+  "sourceHash": "93b7b68748d8f090cfbc02b3f6634dfa1b74261424b7746d0af9ac1818afbe54"
+ },
+ {
+  "sectionId": "neuroscience",
+  "unitId": "emotion-stress",
+  "tier": "short",
+  "durationSec": 457,
+  "bytes": 10284108,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Core mechanism",
+    "startSec": 47
+   },
+   {
+    "title": "Quantities and limits",
+    "startSec": 226
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 405
+   }
+  ],
+  "sourceHash": "3151485b52f0f2898f61187955e6b170b9fa8b3e6e295cb283cf19bbf1922370"
+ },
+ {
+  "sectionId": "neuroscience",
+  "unitId": "emotion-stress",
+  "tier": "deep",
+  "durationSec": 1206,
+  "bytes": 26115521,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 120
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 485
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 662
+   },
+   {
+    "title": "Common errors",
+    "startSec": 910
+   },
+   {
+    "title": "Worked example",
+    "startSec": 1077
+   }
+  ],
+  "sourceHash": "3151485b52f0f2898f61187955e6b170b9fa8b3e6e295cb283cf19bbf1922370"
+ },
+ {
+  "sectionId": "physiology",
+  "unitId": "endocrine-signaling-principles",
+  "tier": "short",
+  "durationSec": 498,
+  "bytes": 10822573,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Core mechanism",
+    "startSec": 131
+   },
+   {
+    "title": "Quantities and limits",
+    "startSec": 319
+   }
+  ],
+  "sourceHash": "40ac6343e30d726e2e3e18e8fdefde40d8b9539e1283c750a59f305d52f0f08b"
+ },
+ {
+  "sectionId": "physiology",
+  "unitId": "endocrine-signaling-principles",
+  "tier": "deep",
+  "durationSec": 1260,
+  "bytes": 26383036,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 467
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 744
+   },
+   {
+    "title": "Common errors",
+    "startSec": 921
+   }
+  ],
+  "sourceHash": "40ac6343e30d726e2e3e18e8fdefde40d8b9539e1283c750a59f305d52f0f08b"
+ },
+ {
+  "sectionId": "physiology",
+  "unitId": "energy-balance-appetite",
+  "tier": "short",
+  "durationSec": 478,
+  "bytes": 10244619,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Short lecture",
+    "startSec": 126
+   }
+  ],
+  "sourceHash": "127a26552df68da276dcb45f29ea22cd13ceb00312cf3ebbd9814e49b231d453"
+ },
+ {
+  "sectionId": "physiology",
+  "unitId": "energy-balance-appetite",
+  "tier": "deep",
+  "durationSec": 1288,
+  "bytes": 27545841,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 412
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 728
+   },
+   {
+    "title": "Common errors",
+    "startSec": 917
+   }
+  ],
+  "sourceHash": "127a26552df68da276dcb45f29ea22cd13ceb00312cf3ebbd9814e49b231d453"
+ },
+ {
+  "sectionId": "physiology",
+  "unitId": "environmental-extremes-acclimation",
+  "tier": "short",
+  "durationSec": 470,
+  "bytes": 10365623,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 128
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 278
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 388
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 429
+   }
+  ],
+  "sourceHash": "1911bda0e86f328213a3355e90a24325f898e05a070c63ce2f1355db57c34502"
+ },
+ {
+  "sectionId": "physiology",
+  "unitId": "environmental-extremes-acclimation",
+  "tier": "deep",
+  "durationSec": 1302,
+  "bytes": 27649370,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 459
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 742
+   },
+   {
+    "title": "Common errors",
+    "startSec": 957
+   }
+  ],
+  "sourceHash": "1911bda0e86f328213a3355e90a24325f898e05a070c63ce2f1355db57c34502"
+ },
+ {
+  "sectionId": "micro-immuno",
+  "unitId": "epidemiology-measures-inference",
+  "tier": "short",
+  "durationSec": 448,
+  "bytes": 9750712,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Core ideas",
+    "startSec": 214
+   }
+  ],
+  "sourceHash": "67ae93a73f42b9575574e61f88e2c117061ae11fb4a84596b6a827ef1a88a83e"
+ },
+ {
+  "sectionId": "micro-immuno",
+  "unitId": "epidemiology-measures-inference",
+  "tier": "deep",
+  "durationSec": 1188,
+  "bytes": 25272586,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Deep dive",
+    "startSec": 214
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 1101
+   }
+  ],
+  "sourceHash": "67ae93a73f42b9575574e61f88e2c117061ae11fb4a84596b6a827ef1a88a83e"
+ },
+ {
+  "sectionId": "evolution-ecology",
+  "unitId": "evidence-common-descent",
+  "tier": "short",
+  "durationSec": 488,
+  "bytes": 10641095,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanism",
+    "startSec": 116
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 245
+   },
+   {
+    "title": "Evidence",
+    "startSec": 292
+   },
+   {
+    "title": "Limits",
+    "startSec": 363
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 402
+   }
+  ],
+  "sourceHash": "34d7d3fc68c9a0f9934bfc0fc300d7159171a43335b72c25f7b2b85c926f4cb0"
+ },
+ {
+  "sectionId": "evolution-ecology",
+  "unitId": "evidence-common-descent",
+  "tier": "deep",
+  "durationSec": 1182,
+  "bytes": 25722669,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanism",
+    "startSec": 107
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 495
+   },
+   {
+    "title": "Evidence",
+    "startSec": 729
+   },
+   {
+    "title": "Common errors",
+    "startSec": 900
+   },
+   {
+    "title": "Worked example",
+    "startSec": 1046
+   }
+  ],
+  "sourceHash": "34d7d3fc68c9a0f9934bfc0fc300d7159171a43335b72c25f7b2b85c926f4cb0"
+ },
+ {
+  "sectionId": "physiology",
+  "unitId": "exercise-physiology-integration",
+  "tier": "short",
+  "durationSec": 488,
+  "bytes": 10643912,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 129
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 219
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 366
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 444
+   }
+  ],
+  "sourceHash": "3c983b5259aa7d766ab19bdc1e60fc0d4a74fbb7a69c04d39d4b9098f35d520e"
+ },
+ {
+  "sectionId": "physiology",
+  "unitId": "exercise-physiology-integration",
+  "tier": "deep",
+  "durationSec": 1275,
+  "bytes": 26864793,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 455
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 729
+   },
+   {
+    "title": "Common errors",
+    "startSec": 933
+   }
+  ],
+  "sourceHash": "3c983b5259aa7d766ab19bdc1e60fc0d4a74fbb7a69c04d39d4b9098f35d520e"
+ },
+ {
+  "sectionId": "foundations",
+  "unitId": "experimental-design",
+  "tier": "short",
+  "durationSec": 494,
+  "bytes": 11040689,
+  "chapters": [
+   {
+    "title": "The question",
+    "startSec": 0
+   },
+   {
+    "title": "Core mechanism",
+    "startSec": 104
+   },
+   {
+    "title": "A second mechanism",
+    "startSec": 144
+   },
+   {
+    "title": "The quantitative picture",
+    "startSec": 210
+   },
+   {
+    "title": "Working with quantities",
+    "startSec": 242
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 274
+   },
+   {
+    "title": "Takeaway",
+    "startSec": 327
+   }
+  ],
+  "sourceHash": "9b15a1037b18ba2e15a7d127155499fde56caf501426f53f261df3415cc6bae7"
+ },
+ {
+  "sectionId": "foundations",
+  "unitId": "experimental-design",
+  "tier": "deep",
+  "durationSec": 1147,
+  "bytes": 25383927,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "The quantitative picture",
+    "startSec": 320
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 490
+   },
+   {
+    "title": "Worked reasoning",
+    "startSec": 657
+   },
+   {
+    "title": "Common errors",
+    "startSec": 902
+   }
+  ],
+  "sourceHash": "9b15a1037b18ba2e15a7d127155499fde56caf501426f53f261df3415cc6bae7"
+ },
+ {
+  "sectionId": "micro-immuno",
+  "unitId": "fungi-biology",
+  "tier": "short",
+  "durationSec": 440,
+  "bytes": 9636849,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 142
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 262
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 302
+   },
+   {
+    "title": "Common errors",
+    "startSec": 410
+   }
+  ],
+  "sourceHash": "515c92f051cbe937b220cd73ca30358b5198eccbb974647e497b1c77b615ec59"
+ },
+ {
+  "sectionId": "micro-immuno",
+  "unitId": "fungi-biology",
+  "tier": "deep",
+  "durationSec": 1211,
+  "bytes": 25793934,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 142
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 592
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 824
+   },
+   {
+    "title": "Common errors",
+    "startSec": 1038
+   }
+  ],
+  "sourceHash": "515c92f051cbe937b220cd73ca30358b5198eccbb974647e497b1c77b615ec59"
+ },
+ {
+  "sectionId": "physiology",
+  "unitId": "gastrointestinal-motility-secretion",
+  "tier": "short",
+  "durationSec": 461,
+  "bytes": 10093747,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Short lecture",
+    "startSec": 118
+   }
+  ],
+  "sourceHash": "a7e73bf9cdc7a79e428baf366f3a856df0e99f539023502a5fdb8c51de67a5cb"
+ },
+ {
+  "sectionId": "physiology",
+  "unitId": "gastrointestinal-motility-secretion",
+  "tier": "deep",
+  "durationSec": 1230,
+  "bytes": 26434951,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 378
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 672
+   },
+   {
+    "title": "Common errors",
+    "startSec": 888
+   }
+  ],
+  "sourceHash": "a7e73bf9cdc7a79e428baf366f3a856df0e99f539023502a5fdb8c51de67a5cb"
+ },
+ {
+  "sectionId": "genetics",
+  "unitId": "gen01-mendelian-inheritance-probability",
+  "tier": "short",
+  "durationSec": 693,
+  "bytes": 15184460,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 113
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 329
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 453
+   },
+   {
+    "title": "Common errors",
+    "startSec": 529
+   }
+  ],
+  "sourceHash": "eaa5c5f9a114b8094f57e68cffe672349f793c92c98b2e96f607367dd03282ab"
+ },
+ {
+  "sectionId": "genetics",
+  "unitId": "gen01-mendelian-inheritance-probability",
+  "tier": "deep",
+  "durationSec": 1270,
+  "bytes": 27612423,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 95
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 623
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 791
+   },
+   {
+    "title": "Common errors",
+    "startSec": 1027
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 1177
+   }
+  ],
+  "sourceHash": "eaa5c5f9a114b8094f57e68cffe672349f793c92c98b2e96f607367dd03282ab"
+ },
+ {
+  "sectionId": "genetics",
+  "unitId": "gen02-meiosis-recombination-linkage",
+  "tier": "short",
+  "durationSec": 611,
+  "bytes": 13387500,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 102
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 244
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 371
+   },
+   {
+    "title": "Common errors",
+    "startSec": 429
+   }
+  ],
+  "sourceHash": "af74d9ae8d332364e0c02ec3ea5a83b4c61ce73fe0f410cbce3ee8f417e6af27"
+ },
+ {
+  "sectionId": "genetics",
+  "unitId": "gen02-meiosis-recombination-linkage",
+  "tier": "deep",
+  "durationSec": 1182,
+  "bytes": 26055342,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 80
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 532
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 730
+   },
+   {
+    "title": "Common errors",
+    "startSec": 925
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 1094
+   }
+  ],
+  "sourceHash": "af74d9ae8d332364e0c02ec3ea5a83b4c61ce73fe0f410cbce3ee8f417e6af27"
+ },
+ {
+  "sectionId": "genetics",
+  "unitId": "gen03-sex-chromosomes-dosage-compensation",
+  "tier": "short",
+  "durationSec": 652,
+  "bytes": 14283745,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 102
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 254
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 449
+   },
+   {
+    "title": "Common errors",
+    "startSec": 508
+   }
+  ],
+  "sourceHash": "ec823ae613390101af4f9df3aa9028e4a225e2e7be6e2a21b5430fb2d562f38c"
+ },
+ {
+  "sectionId": "genetics",
+  "unitId": "gen03-sex-chromosomes-dosage-compensation",
+  "tier": "deep",
+  "durationSec": 1233,
+  "bytes": 27216504,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 86
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 634
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 826
+   },
+   {
+    "title": "Common errors",
+    "startSec": 1022
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 1170
+   }
+  ],
+  "sourceHash": "ec823ae613390101af4f9df3aa9028e4a225e2e7be6e2a21b5430fb2d562f38c"
+ },
+ {
+  "sectionId": "genetics",
+  "unitId": "gen04-chromosome-variation-aneuploidy",
+  "tier": "short",
+  "durationSec": 618,
+  "bytes": 13666233,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 100
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 289
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 425
+   },
+   {
+    "title": "Common errors",
+    "startSec": 486
+   }
+  ],
+  "sourceHash": "d8bdf0926adf32911c2463aefea66b1b00b6f15c54ac5e296521fbcda09c7140"
+ },
+ {
+  "sectionId": "genetics",
+  "unitId": "gen04-chromosome-variation-aneuploidy",
+  "tier": "deep",
+  "durationSec": 1200,
+  "bytes": 26351535,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 74
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 582
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 814
+   },
+   {
+    "title": "Common errors",
+    "startSec": 994
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 1128
+   }
+  ],
+  "sourceHash": "d8bdf0926adf32911c2463aefea66b1b00b6f15c54ac5e296521fbcda09c7140"
+ },
+ {
+  "sectionId": "genetics",
+  "unitId": "gen05-pedigrees-penetrance-risk-inference",
+  "tier": "short",
+  "durationSec": 655,
+  "bytes": 14441180,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 88
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 257
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 412
+   },
+   {
+    "title": "Common errors",
+    "startSec": 506
+   }
+  ],
+  "sourceHash": "8b269ebb8b47627e72379226d8de5151df7042601619668a468455057c3ba5d3"
+ },
+ {
+  "sectionId": "genetics",
+  "unitId": "gen05-pedigrees-penetrance-risk-inference",
+  "tier": "deep",
+  "durationSec": 1186,
+  "bytes": 26233683,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 83
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 573
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 742
+   },
+   {
+    "title": "Common errors",
+    "startSec": 960
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 1100
+   }
+  ],
+  "sourceHash": "8b269ebb8b47627e72379226d8de5151df7042601619668a468455057c3ba5d3"
+ },
+ {
+  "sectionId": "genetics",
+  "unitId": "gen06-quantitative-traits-heritability",
+  "tier": "short",
+  "durationSec": 669,
+  "bytes": 14618237,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 119
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 261
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 477
+   },
+   {
+    "title": "Common errors",
+    "startSec": 537
+   }
+  ],
+  "sourceHash": "532db45c350e77c692c1e2199b4432c2ede8147352e0c9cce4f551db6fedede3"
+ },
+ {
+  "sectionId": "genetics",
+  "unitId": "gen06-quantitative-traits-heritability",
+  "tier": "deep",
+  "durationSec": 1204,
+  "bytes": 26630232,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 79
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 622
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 795
+   },
+   {
+    "title": "Common errors",
+    "startSec": 988
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 1118
+   }
+  ],
+  "sourceHash": "532db45c350e77c692c1e2199b4432c2ede8147352e0c9cce4f551db6fedede3"
+ },
+ {
+  "sectionId": "genetics",
+  "unitId": "gen07-genome-organization-gene-structure",
+  "tier": "short",
+  "durationSec": 654,
+  "bytes": 14398425,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 145
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 299
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 422
+   },
+   {
+    "title": "Common errors",
+    "startSec": 483
+   }
+  ],
+  "sourceHash": "43202af0335a283d63bcb7cf7106a521039f6bad045d53d5678725ae28dce884"
+ },
+ {
+  "sectionId": "genetics",
+  "unitId": "gen07-genome-organization-gene-structure",
+  "tier": "deep",
+  "durationSec": 1220,
+  "bytes": 26683571,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 95
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 615
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 757
+   },
+   {
+    "title": "Common errors",
+    "startSec": 944
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 1089
+   }
+  ],
+  "sourceHash": "43202af0335a283d63bcb7cf7106a521039f6bad045d53d5678725ae28dce884"
+ },
+ {
+  "sectionId": "genetics",
+  "unitId": "gen08-dna-replication",
+  "tier": "short",
+  "durationSec": 644,
+  "bytes": 13873661,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 90
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 254
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 460
+   },
+   {
+    "title": "Common errors",
+    "startSec": 508
+   }
+  ],
+  "sourceHash": "40c784c9b820ec7c183fd1ec4613e31b5da1cc0fa4f347aebbb18e244bccb068"
+ },
+ {
+  "sectionId": "genetics",
+  "unitId": "gen08-dna-replication",
+  "tier": "deep",
+  "durationSec": 1178,
+  "bytes": 25941753,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 69
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 621
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 808
+   },
+   {
+    "title": "Common errors",
+    "startSec": 972
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 1094
+   }
+  ],
+  "sourceHash": "40c784c9b820ec7c183fd1ec4613e31b5da1cc0fa4f347aebbb18e244bccb068"
+ },
+ {
+  "sectionId": "genetics",
+  "unitId": "gen09-dna-damage-repair-mutation",
+  "tier": "short",
+  "durationSec": 666,
+  "bytes": 14603793,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 99
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 310
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 463
+   },
+   {
+    "title": "Common errors",
+    "startSec": 519
+   }
+  ],
+  "sourceHash": "3dbe5690d787773eef6032d25bd1020cc968083f305e41c56cb16d7945eaf9d4"
+ },
+ {
+  "sectionId": "genetics",
+  "unitId": "gen09-dna-damage-repair-mutation",
+  "tier": "deep",
+  "durationSec": 1229,
+  "bytes": 26743543,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 87
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 659
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 814
+   },
+   {
+    "title": "Common errors",
+    "startSec": 995
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 1123
+   }
+  ],
+  "sourceHash": "3dbe5690d787773eef6032d25bd1020cc968083f305e41c56cb16d7945eaf9d4"
+ },
+ {
+  "sectionId": "genetics",
+  "unitId": "gen10-transcription-gene-regulation",
+  "tier": "short",
+  "durationSec": 704,
+  "bytes": 15587437,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 99
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 303
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 472
+   },
+   {
+    "title": "Common errors",
+    "startSec": 529
+   }
+  ],
+  "sourceHash": "6b00cf1d2895d8ca94258d42e73ac286c0e189aa8aa98a425c1e2a8fdca21b09"
+ },
+ {
+  "sectionId": "genetics",
+  "unitId": "gen10-transcription-gene-regulation",
+  "tier": "deep",
+  "durationSec": 1239,
+  "bytes": 27167243,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 95
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 658
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 798
+   },
+   {
+    "title": "Common errors",
+    "startSec": 970
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 1159
+   }
+  ],
+  "sourceHash": "6b00cf1d2895d8ca94258d42e73ac286c0e189aa8aa98a425c1e2a8fdca21b09"
+ },
+ {
+  "sectionId": "genetics",
+  "unitId": "gen11-rna-processing-alternative-splicing",
+  "tier": "short",
+  "durationSec": 630,
+  "bytes": 13843707,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 116
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 288
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 430
+   },
+   {
+    "title": "Common errors",
+    "startSec": 486
+   }
+  ],
+  "sourceHash": "f5806c8faf5674551093ef1b9a6a88a516d92423ddcd4c5d22f1c301c8d3ad70"
+ },
+ {
+  "sectionId": "genetics",
+  "unitId": "gen11-rna-processing-alternative-splicing",
+  "tier": "deep",
+  "durationSec": 1227,
+  "bytes": 26960136,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 101
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 606
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 789
+   },
+   {
+    "title": "Common errors",
+    "startSec": 962
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 1140
+   }
+  ],
+  "sourceHash": "f5806c8faf5674551093ef1b9a6a88a516d92423ddcd4c5d22f1c301c8d3ad70"
+ },
+ {
+  "sectionId": "genetics",
+  "unitId": "gen12-bacterial-operons-regulatory-networks",
+  "tier": "short",
+  "durationSec": 679,
+  "bytes": 14923604,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 91
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 260
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 446
+   },
+   {
+    "title": "Common errors",
+    "startSec": 499
+   }
+  ],
+  "sourceHash": "4109d6b184dfaf0d34212d13462e2b0d496afe0fb70a9a47d3842dfab9398046"
+ },
+ {
+  "sectionId": "genetics",
+  "unitId": "gen12-bacterial-operons-regulatory-networks",
+  "tier": "deep",
+  "durationSec": 1233,
+  "bytes": 27028605,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 79
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 644
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 776
+   },
+   {
+    "title": "Common errors",
+    "startSec": 979
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 1152
+   }
+  ],
+  "sourceHash": "4109d6b184dfaf0d34212d13462e2b0d496afe0fb70a9a47d3842dfab9398046"
+ },
+ {
+  "sectionId": "genetics",
+  "unitId": "gen13-noncoding-rna-rna-silencing",
+  "tier": "short",
+  "durationSec": 674,
+  "bytes": 14819231,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 214
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 423
+   },
+   {
+    "title": "Common errors",
+    "startSec": 623
+   }
+  ],
+  "sourceHash": "555b85838154ab0e1a084fc6312e851b2cbcba640a8f6fb038420c9fd63ba091"
+ },
+ {
+  "sectionId": "genetics",
+  "unitId": "gen13-noncoding-rna-rna-silencing",
+  "tier": "deep",
+  "durationSec": 1249,
+  "bytes": 27013244,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 445
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 696
+   },
+   {
+    "title": "Common errors",
+    "startSec": 958
+   }
+  ],
+  "sourceHash": "555b85838154ab0e1a084fc6312e851b2cbcba640a8f6fb038420c9fd63ba091"
+ },
+ {
+  "sectionId": "genetics",
+  "unitId": "gen14-translation-genetic-code-targeting",
+  "tier": "short",
+  "durationSec": 667,
+  "bytes": 14636264,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 186
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 407
+   },
+   {
+    "title": "Common errors",
+    "startSec": 621
+   }
+  ],
+  "sourceHash": "a3e3152cd7842233d312b2d263a8f4f11a24f83dd726c59ff928d4b735d62ea0"
+ },
+ {
+  "sectionId": "genetics",
+  "unitId": "gen14-translation-genetic-code-targeting",
+  "tier": "deep",
+  "durationSec": 1158,
+  "bytes": 25491012,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 390
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 630
+   },
+   {
+    "title": "Common errors",
+    "startSec": 889
+   }
+  ],
+  "sourceHash": "a3e3152cd7842233d312b2d263a8f4f11a24f83dd726c59ff928d4b735d62ea0"
+ },
+ {
+  "sectionId": "genetics",
+  "unitId": "gen15-chromatin-nucleosomes-accessibility",
+  "tier": "short",
+  "durationSec": 626,
+  "bytes": 14031739,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 167
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 413
+   },
+   {
+    "title": "Common errors",
+    "startSec": 584
+   }
+  ],
+  "sourceHash": "89ace3931492656ed895f593dc1a4fb09ad6bf0d6722b6b1cd4a617814356e7e"
+ },
+ {
+  "sectionId": "genetics",
+  "unitId": "gen15-chromatin-nucleosomes-accessibility",
+  "tier": "deep",
+  "durationSec": 1159,
+  "bytes": 25442397,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 378
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 652
+   },
+   {
+    "title": "Common errors",
+    "startSec": 894
+   }
+  ],
+  "sourceHash": "89ace3931492656ed895f593dc1a4fb09ad6bf0d6722b6b1cd4a617814356e7e"
+ },
+ {
+  "sectionId": "genetics",
+  "unitId": "gen16-histone-marks-dna-methylation",
+  "tier": "short",
+  "durationSec": 650,
+  "bytes": 14304424,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 205
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 439
+   },
+   {
+    "title": "Common errors",
+    "startSec": 604
+   }
+  ],
+  "sourceHash": "939bdf9d8a08f9e90cb337b9b4875d19efaf88a5880f9275db8e8c25390dd750"
+ },
+ {
+  "sectionId": "genetics",
+  "unitId": "gen16-histone-marks-dna-methylation",
+  "tier": "deep",
+  "durationSec": 1211,
+  "bytes": 25868569,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 374
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 682
+   },
+   {
+    "title": "Common errors",
+    "startSec": 949
+   }
+  ],
+  "sourceHash": "939bdf9d8a08f9e90cb337b9b4875d19efaf88a5880f9275db8e8c25390dd750"
+ },
+ {
+  "sectionId": "genetics",
+  "unitId": "gen17-3d-genome-enhancer-communication",
+  "tier": "short",
+  "durationSec": 621,
+  "bytes": 13862058,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 171
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 421
+   },
+   {
+    "title": "Common errors",
+    "startSec": 582
+   }
+  ],
+  "sourceHash": "6508e9555cf113c9891df25e39070f0a18ea4548e6faffec287564d59cc5d105"
+ },
+ {
+  "sectionId": "genetics",
+  "unitId": "gen17-3d-genome-enhancer-communication",
+  "tier": "deep",
+  "durationSec": 1180,
+  "bytes": 25654688,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 358
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 721
+   },
+   {
+    "title": "Common errors",
+    "startSec": 928
+   }
+  ],
+  "sourceHash": "6508e9555cf113c9891df25e39070f0a18ea4548e6faffec287564d59cc5d105"
+ },
+ {
+  "sectionId": "genetics",
+  "unitId": "gen18-epigenetic-inheritance-reprogramming",
+  "tier": "short",
+  "durationSec": 637,
+  "bytes": 14073942,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 185
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 427
+   },
+   {
+    "title": "Common errors",
+    "startSec": 601
+   }
+  ],
+  "sourceHash": "18bd529d3c049469d51c5e85022bca41db3cfe25f6b7e54b896b5dd8c715e027"
+ },
+ {
+  "sectionId": "genetics",
+  "unitId": "gen18-epigenetic-inheritance-reprogramming",
+  "tier": "deep",
+  "durationSec": 1212,
+  "bytes": 26411478,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 403
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 727
+   },
+   {
+    "title": "Common errors",
+    "startSec": 943
+   }
+  ],
+  "sourceHash": "18bd529d3c049469d51c5e85022bca41db3cfe25f6b7e54b896b5dd8c715e027"
+ },
+ {
+  "sectionId": "genetics",
+  "unitId": "gen19-human-genome-variation-reference",
+  "tier": "short",
+  "durationSec": 672,
+  "bytes": 14807935,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 183
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 451
+   },
+   {
+    "title": "Common errors",
+    "startSec": 622
+   }
+  ],
+  "sourceHash": "8abc0295c3a503330d6f20dce3033c43cea16a1f5fa43d1ea5220cc5f2d585bc"
+ },
+ {
+  "sectionId": "genetics",
+  "unitId": "gen19-human-genome-variation-reference",
+  "tier": "deep",
+  "durationSec": 1180,
+  "bytes": 25765222,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 383
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 701
+   },
+   {
+    "title": "Common errors",
+    "startSec": 909
+   }
+  ],
+  "sourceHash": "8abc0295c3a503330d6f20dce3033c43cea16a1f5fa43d1ea5220cc5f2d585bc"
+ },
+ {
+  "sectionId": "genetics",
+  "unitId": "gen20-linkage-association-gwas",
+  "tier": "short",
+  "durationSec": 650,
+  "bytes": 14322441,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 181
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 416
+   },
+   {
+    "title": "Common errors",
+    "startSec": 613
+   }
+  ],
+  "sourceHash": "ca5bbdaddf58c456a8da9a337efc250febd05784f410e3afbd46fe8226a418cd"
+ },
+ {
+  "sectionId": "genetics",
+  "unitId": "gen20-linkage-association-gwas",
+  "tier": "deep",
+  "durationSec": 1226,
+  "bytes": 26431171,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 385
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 678
+   },
+   {
+    "title": "Common errors",
+    "startSec": 953
+   }
+  ],
+  "sourceHash": "ca5bbdaddf58c456a8da9a337efc250febd05784f410e3afbd46fe8226a418cd"
+ },
+ {
+  "sectionId": "genetics",
+  "unitId": "gen21-polygenic-scores-prediction-limits",
+  "tier": "short",
+  "durationSec": 664,
+  "bytes": 14808235,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 205
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 448
+   },
+   {
+    "title": "Common errors",
+    "startSec": 628
+   }
+  ],
+  "sourceHash": "f006c66e9ff8afaf7dccff62ccc4bbc3c3e1d1c0941684ace69dc3cba26cccdc"
+ },
+ {
+  "sectionId": "genetics",
+  "unitId": "gen21-polygenic-scores-prediction-limits",
+  "tier": "deep",
+  "durationSec": 1184,
+  "bytes": 26067547,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 378
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 670
+   },
+   {
+    "title": "Common errors",
+    "startSec": 920
+   }
+  ],
+  "sourceHash": "f006c66e9ff8afaf7dccff62ccc4bbc3c3e1d1c0941684ace69dc3cba26cccdc"
+ },
+ {
+  "sectionId": "genetics",
+  "unitId": "gen22-qtl-mapping-genetic-screens",
+  "tier": "short",
+  "durationSec": 682,
+  "bytes": 15070354,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 178
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 442
+   },
+   {
+    "title": "Common errors",
+    "startSec": 624
+   }
+  ],
+  "sourceHash": "7618b87a3982eba71cdacbda79d1850f1f6742122e8e51b2b2eb7b4f48e31a27"
+ },
+ {
+  "sectionId": "genetics",
+  "unitId": "gen22-qtl-mapping-genetic-screens",
+  "tier": "deep",
+  "durationSec": 1202,
+  "bytes": 26356465,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 370
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 712
+   },
+   {
+    "title": "Common errors",
+    "startSec": 931
+   }
+  ],
+  "sourceHash": "7618b87a3982eba71cdacbda79d1850f1f6742122e8e51b2b2eb7b4f48e31a27"
+ },
+ {
+  "sectionId": "genetics",
+  "unitId": "gen23-variant-interpretation-evidence",
+  "tier": "short",
+  "durationSec": 684,
+  "bytes": 15040500,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 222
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 474
+   },
+   {
+    "title": "Common errors",
+    "startSec": 624
+   }
+  ],
+  "sourceHash": "8c118dff9b8a503eaeae16692e1e5628fdb04e4f39d2a4afdf36bbf791022c01"
+ },
+ {
+  "sectionId": "genetics",
+  "unitId": "gen23-variant-interpretation-evidence",
+  "tier": "deep",
+  "durationSec": 1249,
+  "bytes": 27282003,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 397
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 710
+   },
+   {
+    "title": "Common errors",
+    "startSec": 935
+   }
+  ],
+  "sourceHash": "8c118dff9b8a503eaeae16692e1e5628fdb04e4f39d2a4afdf36bbf791022c01"
+ },
+ {
+  "sectionId": "genetics",
+  "unitId": "gen24-monogenic-disease-mechanisms",
+  "tier": "short",
+  "durationSec": 623,
+  "bytes": 13565004,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanism",
+    "startSec": 73
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 253
+   },
+   {
+    "title": "Evidence",
+    "startSec": 401
+   },
+   {
+    "title": "Pitfalls",
+    "startSec": 456
+   },
+   {
+    "title": "Takeaway",
+    "startSec": 583
+   }
+  ],
+  "sourceHash": "95ba0155679cdc68c09e76879132803162e8c9f171989286cf5a55de36997631"
+ },
+ {
+  "sectionId": "genetics",
+  "unitId": "gen24-monogenic-disease-mechanisms",
+  "tier": "deep",
+  "durationSec": 1195,
+  "bytes": 26070881,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 310
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 603
+   },
+   {
+    "title": "Common errors",
+    "startSec": 750
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 926
+   },
+   {
+    "title": "Practice",
+    "startSec": 1115
+   }
+  ],
+  "sourceHash": "95ba0155679cdc68c09e76879132803162e8c9f171989286cf5a55de36997631"
+ },
+ {
+  "sectionId": "genetics",
+  "unitId": "gen25-cancer-genetics-somatic-evolution",
+  "tier": "short",
+  "durationSec": 678,
+  "bytes": 14989227,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanism",
+    "startSec": 67
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 308
+   },
+   {
+    "title": "Evidence",
+    "startSec": 427
+   },
+   {
+    "title": "Pitfalls",
+    "startSec": 499
+   },
+   {
+    "title": "Takeaway",
+    "startSec": 638
+   }
+  ],
+  "sourceHash": "217d912e9a5e9b4dabe2c4bfc78e8d1dad47978850adc5fc74d9399428a3707d"
+ },
+ {
+  "sectionId": "genetics",
+  "unitId": "gen25-cancer-genetics-somatic-evolution",
+  "tier": "deep",
+  "durationSec": 1218,
+  "bytes": 26565795,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 282
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 578
+   },
+   {
+    "title": "Common errors",
+    "startSec": 759
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 937
+   },
+   {
+    "title": "Practice",
+    "startSec": 1140
+   }
+  ],
+  "sourceHash": "217d912e9a5e9b4dabe2c4bfc78e8d1dad47978850adc5fc74d9399428a3707d"
+ },
+ {
+  "sectionId": "genetics",
+  "unitId": "gen26-recombinant-dna-concepts",
+  "tier": "short",
+  "durationSec": 624,
+  "bytes": 13815555,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanism",
+    "startSec": 64
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 252
+   },
+   {
+    "title": "Evidence",
+    "startSec": 367
+   },
+   {
+    "title": "Pitfalls",
+    "startSec": 441
+   },
+   {
+    "title": "Takeaway",
+    "startSec": 591
+   }
+  ],
+  "sourceHash": "d989e99e4313f001fd7991cf805842dce7a9a4bc14a3077bb06bcaede6b32bbb"
+ },
+ {
+  "sectionId": "genetics",
+  "unitId": "gen26-recombinant-dna-concepts",
+  "tier": "deep",
+  "durationSec": 1190,
+  "bytes": 25909888,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 295
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 548
+   },
+   {
+    "title": "Common errors",
+    "startSec": 712
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 895
+   },
+   {
+    "title": "Practice",
+    "startSec": 1086
+   }
+  ],
+  "sourceHash": "d989e99e4313f001fd7991cf805842dce7a9a4bc14a3077bb06bcaede6b32bbb"
+ },
+ {
+  "sectionId": "genetics",
+  "unitId": "gen27-sequencing-technologies",
+  "tier": "short",
+  "durationSec": 682,
+  "bytes": 15066713,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanism",
+    "startSec": 82
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 299
+   },
+   {
+    "title": "Evidence",
+    "startSec": 467
+   },
+   {
+    "title": "Pitfalls",
+    "startSec": 529
+   },
+   {
+    "title": "Takeaway",
+    "startSec": 647
+   }
+  ],
+  "sourceHash": "c33021e9464936c00f0fc919771d59865bf1dd1f6d57f68c7521915fd5652eb2"
+ },
+ {
+  "sectionId": "genetics",
+  "unitId": "gen27-sequencing-technologies",
+  "tier": "deep",
+  "durationSec": 1182,
+  "bytes": 25915146,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 279
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 569
+   },
+   {
+    "title": "Common errors",
+    "startSec": 720
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 884
+   },
+   {
+    "title": "Practice",
+    "startSec": 1088
+   }
+  ],
+  "sourceHash": "c33021e9464936c00f0fc919771d59865bf1dd1f6d57f68c7521915fd5652eb2"
+ },
+ {
+  "sectionId": "genetics",
+  "unitId": "gen28-assembly-annotation-read-mapping",
+  "tier": "short",
+  "durationSec": 608,
+  "bytes": 13420072,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanism",
+    "startSec": 66
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 255
+   },
+   {
+    "title": "Evidence",
+    "startSec": 429
+   },
+   {
+    "title": "Pitfalls",
+    "startSec": 484
+   },
+   {
+    "title": "Takeaway",
+    "startSec": 577
+   }
+  ],
+  "sourceHash": "709752cfec16ff6c831bac3869230c22f9f306952420692e0a90beec638b8ccc"
+ },
+ {
+  "sectionId": "genetics",
+  "unitId": "gen28-assembly-annotation-read-mapping",
+  "tier": "deep",
+  "durationSec": 1138,
+  "bytes": 24905882,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 236
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 543
+   },
+   {
+    "title": "Common errors",
+    "startSec": 683
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 835
+   },
+   {
+    "title": "Practice",
+    "startSec": 1027
+   }
+  ],
+  "sourceHash": "709752cfec16ff6c831bac3869230c22f9f306952420692e0a90beec638b8ccc"
+ },
+ {
+  "sectionId": "genetics",
+  "unitId": "gen29-transcriptomics-single-cell-omics",
+  "tier": "short",
+  "durationSec": 630,
+  "bytes": 14116685,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanism",
+    "startSec": 65
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 285
+   },
+   {
+    "title": "Evidence",
+    "startSec": 415
+   },
+   {
+    "title": "Pitfalls",
+    "startSec": 475
+   },
+   {
+    "title": "Takeaway",
+    "startSec": 567
+   }
+  ],
+  "sourceHash": "6bb26981314c80e675a3aebe61116360e0f42c71e7a6b1d22aa6ac37e7ac8f59"
+ },
+ {
+  "sectionId": "genetics",
+  "unitId": "gen29-transcriptomics-single-cell-omics",
+  "tier": "deep",
+  "durationSec": 1157,
+  "bytes": 25542447,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 259
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 546
+   },
+   {
+    "title": "Common errors",
+    "startSec": 699
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 855
+   },
+   {
+    "title": "Practice",
+    "startSec": 1056
+   }
+  ],
+  "sourceHash": "6bb26981314c80e675a3aebe61116360e0f42c71e7a6b1d22aa6ac37e7ac8f59"
+ },
+ {
+  "sectionId": "genetics",
+  "unitId": "gen30-spatial-omics-multiomics",
+  "tier": "short",
+  "durationSec": 697,
+  "bytes": 15022778,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanism",
+    "startSec": 101
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 273
+   },
+   {
+    "title": "Evidence",
+    "startSec": 486
+   },
+   {
+    "title": "Pitfalls",
+    "startSec": 548
+   },
+   {
+    "title": "Takeaway",
+    "startSec": 662
+   }
+  ],
+  "sourceHash": "6c3cfd406c2fec9b25347dcec082340a9a433e7a4695dacc442341c72fd66096"
+ },
+ {
+  "sectionId": "genetics",
+  "unitId": "gen30-spatial-omics-multiomics",
+  "tier": "deep",
+  "durationSec": 1223,
+  "bytes": 26665294,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 270
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 625
+   },
+   {
+    "title": "Common errors",
+    "startSec": 768
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 946
+   },
+   {
+    "title": "Practice",
+    "startSec": 1121
+   }
+  ],
+  "sourceHash": "6c3cfd406c2fec9b25347dcec082340a9a433e7a4695dacc442341c72fd66096"
+ },
+ {
+  "sectionId": "genetics",
+  "unitId": "gen31-genome-editing-concepts",
+  "tier": "short",
+  "durationSec": 600,
+  "bytes": 13359198,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanism",
+    "startSec": 72
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 243
+   },
+   {
+    "title": "Evidence",
+    "startSec": 376
+   },
+   {
+    "title": "Pitfalls",
+    "startSec": 466
+   },
+   {
+    "title": "Takeaway",
+    "startSec": 569
+   }
+  ],
+  "sourceHash": "06bc1e44964cb4f26bf9b53005a6fbcac2257a659a960f44b96d4f258282fac7"
+ },
+ {
+  "sectionId": "genetics",
+  "unitId": "gen31-genome-editing-concepts",
+  "tier": "deep",
+  "durationSec": 1155,
+  "bytes": 25164695,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 282
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 576
+   },
+   {
+    "title": "Common errors",
+    "startSec": 752
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 904
+   },
+   {
+    "title": "Practice",
+    "startSec": 1091
+   }
+  ],
+  "sourceHash": "06bc1e44964cb4f26bf9b53005a6fbcac2257a659a960f44b96d4f258282fac7"
+ },
+ {
+  "sectionId": "genetics",
+  "unitId": "gen32-synthetic-biology-biomanufacturing",
+  "tier": "short",
+  "durationSec": 636,
+  "bytes": 14128852,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanism",
+    "startSec": 65
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 302
+   },
+   {
+    "title": "Evidence",
+    "startSec": 445
+   },
+   {
+    "title": "Pitfalls",
+    "startSec": 499
+   },
+   {
+    "title": "Takeaway",
+    "startSec": 595
+   }
+  ],
+  "sourceHash": "c386a77fcee02d8eb1089e9ff667ff1f496165c7710a67320fbdbb3ef735fd85"
+ },
+ {
+  "sectionId": "genetics",
+  "unitId": "gen32-synthetic-biology-biomanufacturing",
+  "tier": "deep",
+  "durationSec": 1178,
+  "bytes": 26017878,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 289
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 572
+   },
+   {
+    "title": "Common errors",
+    "startSec": 730
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 896
+   },
+   {
+    "title": "Practice",
+    "startSec": 1055
+   }
+  ],
+  "sourceHash": "c386a77fcee02d8eb1089e9ff667ff1f496165c7710a67320fbdbb3ef735fd85"
+ },
+ {
+  "sectionId": "genetics",
+  "unitId": "gen33-genetic-testing-counseling-evidence",
+  "tier": "short",
+  "durationSec": 682,
+  "bytes": 15122802,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanism",
+    "startSec": 89
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 270
+   },
+   {
+    "title": "Evidence",
+    "startSec": 477
+   },
+   {
+    "title": "Pitfalls",
+    "startSec": 531
+   },
+   {
+    "title": "Takeaway",
+    "startSec": 648
+   }
+  ],
+  "sourceHash": "e37d62733af5582b81b67c53789675fe08e544965791da3967b17a5010b0ab94"
+ },
+ {
+  "sectionId": "genetics",
+  "unitId": "gen33-genetic-testing-counseling-evidence",
+  "tier": "deep",
+  "durationSec": 1182,
+  "bytes": 26092618,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 301
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 650
+   },
+   {
+    "title": "Common errors",
+    "startSec": 789
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 939
+   },
+   {
+    "title": "Practice",
+    "startSec": 1097
+   }
+  ],
+  "sourceHash": "e37d62733af5582b81b67c53789675fe08e544965791da3967b17a5010b0ab94"
+ },
+ {
+  "sectionId": "genetics",
+  "unitId": "gen34-ethics-governance-genetic-information",
+  "tier": "short",
+  "durationSec": 618,
+  "bytes": 13846589,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanism",
+    "startSec": 62
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 215
+   },
+   {
+    "title": "Evidence",
+    "startSec": 378
+   },
+   {
+    "title": "Pitfalls",
+    "startSec": 476
+   },
+   {
+    "title": "Takeaway",
+    "startSec": 586
+   }
+  ],
+  "sourceHash": "115b073aff4fcf000e1695a234ad82150d33fc9dbfa60fc6954d467dd8800cf1"
+ },
+ {
+  "sectionId": "genetics",
+  "unitId": "gen34-ethics-governance-genetic-information",
+  "tier": "deep",
+  "durationSec": 1207,
+  "bytes": 26462874,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 289
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 575
+   },
+   {
+    "title": "Common errors",
+    "startSec": 767
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 921
+   },
+   {
+    "title": "Practice",
+    "startSec": 1100
+   }
+  ],
+  "sourceHash": "115b073aff4fcf000e1695a234ad82150d33fc9dbfa60fc6954d467dd8800cf1"
+ },
+ {
+  "sectionId": "micro-immuno",
+  "unitId": "germinal-centers-memory",
+  "tier": "short",
+  "durationSec": 463,
+  "bytes": 9949625,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Core ideas",
+    "startSec": 200
+   }
+  ],
+  "sourceHash": "f83077be3c0de5fc3d146aac709a6d05a14df536bb4b8721e216774e97eac24c"
+ },
+ {
+  "sectionId": "micro-immuno",
+  "unitId": "germinal-centers-memory",
+  "tier": "deep",
+  "durationSec": 1236,
+  "bytes": 26248572,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Deep dive",
+    "startSec": 200
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 1141
+   }
+  ],
+  "sourceHash": "f83077be3c0de5fc3d146aac709a6d05a14df536bb4b8721e216774e97eac24c"
+ },
+ {
+  "sectionId": "physiology",
+  "unitId": "glomerular-filtration-clearance",
+  "tier": "short",
+  "durationSec": 547,
+  "bytes": 11808548,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Core mechanism",
+    "startSec": 140
+   },
+   {
+    "title": "Quantities and limits",
+    "startSec": 363
+   }
+  ],
+  "sourceHash": "26d857a9d028b8f7270da0299b71618ec1f4f6bb9fc11f35f119a7164b0cf43a"
+ },
+ {
+  "sectionId": "physiology",
+  "unitId": "glomerular-filtration-clearance",
+  "tier": "deep",
+  "durationSec": 1351,
+  "bytes": 28677626,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 545
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 817
+   },
+   {
+    "title": "Common errors",
+    "startSec": 1034
+   }
+  ],
+  "sourceHash": "26d857a9d028b8f7270da0299b71618ec1f4f6bb9fc11f35f119a7164b0cf43a"
+ },
+ {
+  "sectionId": "physiology",
+  "unitId": "glucose-homeostasis-pancreas",
+  "tier": "short",
+  "durationSec": 449,
+  "bytes": 9717989,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Short lecture",
+    "startSec": 114
+   }
+  ],
+  "sourceHash": "6aa0318bacfcdb9825f63e93ee8e25bc4ce0753d8f5152293495c2a0f1f1e901"
+ },
+ {
+  "sectionId": "physiology",
+  "unitId": "glucose-homeostasis-pancreas",
+  "tier": "deep",
+  "durationSec": 1249,
+  "bytes": 26851154,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 395
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 728
+   },
+   {
+    "title": "Common errors",
+    "startSec": 914
+   }
+  ],
+  "sourceHash": "6aa0318bacfcdb9825f63e93ee8e25bc4ce0753d8f5152293495c2a0f1f1e901"
+ },
+ {
+  "sectionId": "foundations",
+  "unitId": "graphs-models-functions",
+  "tier": "short",
+  "durationSec": 425,
+  "bytes": 9425341,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 92
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 151
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 180
+   },
+   {
+    "title": "Common errors",
+    "startSec": 220
+   },
+   {
+    "title": "Worked reasoning",
+    "startSec": 244
+   },
+   {
+    "title": "Practice",
+    "startSec": 355
+   },
+   {
+    "title": "Close",
+    "startSec": 396
+   }
+  ],
+  "sourceHash": "03a8f704505970d6d429c7b838ac77e5558f392d16abcfbcd6729982abc01bf7"
+ },
+ {
+  "sectionId": "foundations",
+  "unitId": "graphs-models-functions",
+  "tier": "deep",
+  "durationSec": 962,
+  "bytes": 21102416,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Part 1",
+    "startSec": 122
+   },
+   {
+    "title": "Part 2",
+    "startSec": 252
+   },
+   {
+    "title": "Part 3",
+    "startSec": 338
+   },
+   {
+    "title": "Part 4",
+    "startSec": 448
+   },
+   {
+    "title": "Worked reasoning",
+    "startSec": 696
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 930
+   }
+  ],
+  "sourceHash": "03a8f704505970d6d429c7b838ac77e5558f392d16abcfbcd6729982abc01bf7"
+ },
+ {
+  "sectionId": "neuroscience",
+  "unitId": "hearing-balance",
+  "tier": "short",
+  "durationSec": 449,
+  "bytes": 9973001,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Core mechanism",
+    "startSec": 95
+   },
+   {
+    "title": "Quantities and limits",
+    "startSec": 221
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 388
+   }
+  ],
+  "sourceHash": "3018204786062141e9e83c24b1df9e63393f53cb653b0c797db440a577081a3f"
+ },
+ {
+  "sectionId": "neuroscience",
+  "unitId": "hearing-balance",
+  "tier": "deep",
+  "durationSec": 1113,
+  "bytes": 24130319,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 140
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 423
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 556
+   },
+   {
+    "title": "Common errors",
+    "startSec": 803
+   },
+   {
+    "title": "Worked example",
+    "startSec": 955
+   }
+  ],
+  "sourceHash": "3018204786062141e9e83c24b1df9e63393f53cb653b0c797db440a577081a3f"
+ },
+ {
+  "sectionId": "physiology",
+  "unitId": "hemostasis-erythropoiesis",
+  "tier": "short",
+  "durationSec": 444,
+  "bytes": 9660928,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Short lecture",
+    "startSec": 120
+   }
+  ],
+  "sourceHash": "28c650d782fa77bca404724caf80cbd1c6659dde562532fafc7997d6ed838ed8"
+ },
+ {
+  "sectionId": "physiology",
+  "unitId": "hemostasis-erythropoiesis",
+  "tier": "deep",
+  "durationSec": 1276,
+  "bytes": 27391124,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 430
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 778
+   },
+   {
+    "title": "Common errors",
+    "startSec": 965
+   }
+  ],
+  "sourceHash": "28c650d782fa77bca404724caf80cbd1c6659dde562532fafc7997d6ed838ed8"
+ },
+ {
+  "sectionId": "evolution-ecology",
+  "unitId": "history-of-life-fossils",
+  "tier": "short",
+  "durationSec": 392,
+  "bytes": 8649909,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanism",
+    "startSec": 107
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 174
+   },
+   {
+    "title": "Evidence",
+    "startSec": 234
+   },
+   {
+    "title": "Limits",
+    "startSec": 289
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 316
+   }
+  ],
+  "sourceHash": "a383b3f5da11b1c11cdb58645ccc889512f9bafe862680d0f604caa37cb419a9"
+ },
+ {
+  "sectionId": "evolution-ecology",
+  "unitId": "history-of-life-fossils",
+  "tier": "deep",
+  "durationSec": 1207,
+  "bytes": 25909960,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanism",
+    "startSec": 106
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 473
+   },
+   {
+    "title": "Evidence",
+    "startSec": 743
+   },
+   {
+    "title": "Common errors",
+    "startSec": 911
+   },
+   {
+    "title": "Worked example",
+    "startSec": 1086
+   }
+  ],
+  "sourceHash": "a383b3f5da11b1c11cdb58645ccc889512f9bafe862680d0f604caa37cb419a9"
+ },
+ {
+  "sectionId": "physiology",
+  "unitId": "homeostasis-feedback-control",
+  "tier": "short",
+  "durationSec": 444,
+  "bytes": 9697239,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Core mechanism",
+    "startSec": 122
+   },
+   {
+    "title": "Quantities and limits",
+    "startSec": 314
+   }
+  ],
+  "sourceHash": "d1113d52a0d6e77877b925175562845a1ce3555100966ad9f74a523e94cbc88d"
+ },
+ {
+  "sectionId": "physiology",
+  "unitId": "homeostasis-feedback-control",
+  "tier": "deep",
+  "durationSec": 1168,
+  "bytes": 24676043,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 424
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 699
+   },
+   {
+    "title": "Common errors",
+    "startSec": 862
+   }
+  ],
+  "sourceHash": "d1113d52a0d6e77877b925175562845a1ce3555100966ad9f74a523e94cbc88d"
+ },
+ {
+  "sectionId": "micro-immuno",
+  "unitId": "horizontal-gene-transfer",
+  "tier": "short",
+  "durationSec": 452,
+  "bytes": 9816612,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Core ideas",
+    "startSec": 156
+   }
+  ],
+  "sourceHash": "ce9cd795b3997371ea7640475d9de39f77c7c24c80578325a427348ff49858dd"
+ },
+ {
+  "sectionId": "micro-immuno",
+  "unitId": "horizontal-gene-transfer",
+  "tier": "deep",
+  "durationSec": 1192,
+  "bytes": 25209786,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 507
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 774
+   },
+   {
+    "title": "Common errors",
+    "startSec": 981
+   }
+  ],
+  "sourceHash": "ce9cd795b3997371ea7640475d9de39f77c7c24c80578325a427348ff49858dd"
+ },
+ {
+  "sectionId": "micro-immuno",
+  "unitId": "host-microbiome-interactions",
+  "tier": "short",
+  "durationSec": 450,
+  "bytes": 9817107,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 152
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 263
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 305
+   },
+   {
+    "title": "Common errors",
+    "startSec": 421
+   }
+  ],
+  "sourceHash": "b8319b189eac323c970b9c4cabfffe76de29c06abd7febd9c52c5d9ac07e000f"
+ },
+ {
+  "sectionId": "micro-immuno",
+  "unitId": "host-microbiome-interactions",
+  "tier": "deep",
+  "durationSec": 1171,
+  "bytes": 25058648,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 152
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 578
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 800
+   },
+   {
+    "title": "Common errors",
+    "startSec": 1008
+   }
+  ],
+  "sourceHash": "b8319b189eac323c970b9c4cabfffe76de29c06abd7febd9c52c5d9ac07e000f"
+ },
+ {
+  "sectionId": "micro-immuno",
+  "unitId": "host-pathogen-coevolution",
+  "tier": "short",
+  "durationSec": 484,
+  "bytes": 10574147,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Core ideas",
+    "startSec": 237
+   }
+  ],
+  "sourceHash": "861ed219a981857c7b62dbd20930fe56080cd766ed973aa5bc80d680089a45a4"
+ },
+ {
+  "sectionId": "micro-immuno",
+  "unitId": "host-pathogen-coevolution",
+  "tier": "deep",
+  "durationSec": 1242,
+  "bytes": 26513037,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Deep dive",
+    "startSec": 237
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 1154
+   }
+  ],
+  "sourceHash": "861ed219a981857c7b62dbd20930fe56080cd766ed973aa5bc80d680089a45a4"
+ },
+ {
+  "sectionId": "foundations",
+  "unitId": "hypothesis-tests-power",
+  "tier": "short",
+  "durationSec": 484,
+  "bytes": 10753086,
+  "chapters": [
+   {
+    "title": "The question",
+    "startSec": 0
+   },
+   {
+    "title": "Core mechanism",
+    "startSec": 97
+   },
+   {
+    "title": "A second mechanism",
+    "startSec": 130
+   },
+   {
+    "title": "The quantitative picture",
+    "startSec": 198
+   },
+   {
+    "title": "Working with quantities",
+    "startSec": 252
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 292
+   },
+   {
+    "title": "Takeaway",
+    "startSec": 341
+   }
+  ],
+  "sourceHash": "5f73d36e384309d5195d742c1ec8bf7a69e2da82382ff726db4c914d084cdbb9"
+ },
+ {
+  "sectionId": "foundations",
+  "unitId": "hypothesis-tests-power",
+  "tier": "deep",
+  "durationSec": 1165,
+  "bytes": 25508714,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "The quantitative picture",
+    "startSec": 308
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 501
+   },
+   {
+    "title": "Worked reasoning",
+    "startSec": 706
+   },
+   {
+    "title": "Common errors",
+    "startSec": 946
+   }
+  ],
+  "sourceHash": "5f73d36e384309d5195d742c1ec8bf7a69e2da82382ff726db4c914d084cdbb9"
+ },
+ {
+  "sectionId": "physiology",
+  "unitId": "inflammation-fever-sickness",
+  "tier": "short",
+  "durationSec": 457,
+  "bytes": 9958409,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Short lecture",
+    "startSec": 124
+   }
+  ],
+  "sourceHash": "2445c09369a69fef3d20b33ec37408bcf26257bcc39621dc90548b603409d202"
+ },
+ {
+  "sectionId": "physiology",
+  "unitId": "inflammation-fever-sickness",
+  "tier": "deep",
+  "durationSec": 1246,
+  "bytes": 26545446,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 450
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 725
+   },
+   {
+    "title": "Common errors",
+    "startSec": 931
+   }
+  ],
+  "sourceHash": "2445c09369a69fef3d20b33ec37408bcf26257bcc39621dc90548b603409d202"
+ },
+ {
+  "sectionId": "micro-immuno",
+  "unitId": "innate-barriers-cells",
+  "tier": "short",
+  "durationSec": 488,
+  "bytes": 10528361,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 148
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 257
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 294
+   },
+   {
+    "title": "Common errors",
+    "startSec": 456
+   }
+  ],
+  "sourceHash": "5e9dac3dfc4e90d1be568b5bf51d909ba4d362fdb42d66bab9ec161b55921697"
+ },
+ {
+  "sectionId": "micro-immuno",
+  "unitId": "innate-barriers-cells",
+  "tier": "deep",
+  "durationSec": 1200,
+  "bytes": 25628461,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 148
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 566
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 789
+   },
+   {
+    "title": "Common errors",
+    "startSec": 1037
+   }
+  ],
+  "sourceHash": "5e9dac3dfc4e90d1be568b5bf51d909ba4d362fdb42d66bab9ec161b55921697"
+ },
+ {
+  "sectionId": "micro-immuno",
+  "unitId": "innate-sensing-inflammation",
+  "tier": "short",
+  "durationSec": 490,
+  "bytes": 10652625,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 172
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 295
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 334
+   },
+   {
+    "title": "Common errors",
+    "startSec": 463
+   }
+  ],
+  "sourceHash": "087b853e73bcc082f8fcd643fa35bae00ef8e803226a7972f514c5b3745a973a"
+ },
+ {
+  "sectionId": "micro-immuno",
+  "unitId": "innate-sensing-inflammation",
+  "tier": "deep",
+  "durationSec": 1266,
+  "bytes": 27035372,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 172
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 645
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 867
+   },
+   {
+    "title": "Common errors",
+    "startSec": 1114
+   }
+  ],
+  "sourceHash": "087b853e73bcc082f8fcd643fa35bae00ef8e803226a7972f514c5b3745a973a"
+ },
+ {
+  "sectionId": "foundations",
+  "unitId": "kinetics-catalysis",
+  "tier": "short",
+  "durationSec": 460,
+  "bytes": 10205404,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 84
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 148
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 181
+   },
+   {
+    "title": "Common errors",
+    "startSec": 228
+   },
+   {
+    "title": "Worked reasoning",
+    "startSec": 253
+   },
+   {
+    "title": "Practice",
+    "startSec": 367
+   },
+   {
+    "title": "Close",
+    "startSec": 413
+   }
+  ],
+  "sourceHash": "2ae07946d3cedd2449e972b453be1bfc8a0a64e3761f6b21585d8671b80ff1c6"
+ },
+ {
+  "sectionId": "foundations",
+  "unitId": "kinetics-catalysis",
+  "tier": "deep",
+  "durationSec": 1005,
+  "bytes": 22055267,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Part 1",
+    "startSec": 122
+   },
+   {
+    "title": "Part 2",
+    "startSec": 245
+   },
+   {
+    "title": "Part 3",
+    "startSec": 376
+   },
+   {
+    "title": "Part 4",
+    "startSec": 466
+   },
+   {
+    "title": "Worked reasoning",
+    "startSec": 720
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 974
+   }
+  ],
+  "sourceHash": "2ae07946d3cedd2449e972b453be1bfc8a0a64e3761f6b21585d8671b80ff1c6"
+ },
+ {
+  "sectionId": "neuroscience",
+  "unitId": "language-social-cognition",
+  "tier": "short",
+  "durationSec": 451,
+  "bytes": 10159420,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Core mechanism",
+    "startSec": 58
+   },
+   {
+    "title": "Quantities and limits",
+    "startSec": 238
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 415
+   }
+  ],
+  "sourceHash": "1af281f3741a1cf89eab7cadc31bebef32ac4d08e0277b6f334726cf24ab4fb6"
+ },
+ {
+  "sectionId": "neuroscience",
+  "unitId": "language-social-cognition",
+  "tier": "deep",
+  "durationSec": 1181,
+  "bytes": 25901186,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 124
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 438
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 658
+   },
+   {
+    "title": "Common errors",
+    "startSec": 898
+   },
+   {
+    "title": "Worked example",
+    "startSec": 1082
+   }
+  ],
+  "sourceHash": "1af281f3741a1cf89eab7cadc31bebef32ac4d08e0277b6f334726cf24ab4fb6"
+ },
+ {
+  "sectionId": "neuroscience",
+  "unitId": "learning-memory-systems",
+  "tier": "short",
+  "durationSec": 446,
+  "bytes": 9927249,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Core mechanism",
+    "startSec": 43
+   },
+   {
+    "title": "Quantities and limits",
+    "startSec": 204
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 391
+   }
+  ],
+  "sourceHash": "951cd1194ed83784a922f7aa2e094c14e5cbaecb00db8eb2a2f87a1fdaafca4d"
+ },
+ {
+  "sectionId": "neuroscience",
+  "unitId": "learning-memory-systems",
+  "tier": "deep",
+  "durationSec": 1240,
+  "bytes": 27234308,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 126
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 448
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 623
+   },
+   {
+    "title": "Common errors",
+    "startSec": 892
+   },
+   {
+    "title": "Worked example",
+    "startSec": 1112
+   }
+  ],
+  "sourceHash": "951cd1194ed83784a922f7aa2e094c14e5cbaecb00db8eb2a2f87a1fdaafca4d"
+ },
+ {
+  "sectionId": "foundations",
+  "unitId": "logarithms-exponentials",
+  "tier": "short",
+  "durationSec": 476,
+  "bytes": 10597951,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 82
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 121
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 167
+   },
+   {
+    "title": "Common errors",
+    "startSec": 237
+   },
+   {
+    "title": "Worked reasoning",
+    "startSec": 301
+   },
+   {
+    "title": "Practice",
+    "startSec": 398
+   },
+   {
+    "title": "Close",
+    "startSec": 440
+   }
+  ],
+  "sourceHash": "caadf190baf2976f20a674b425a463ac14121cf88c3d85074e28992534faa337"
+ },
+ {
+  "sectionId": "foundations",
+  "unitId": "logarithms-exponentials",
+  "tier": "deep",
+  "durationSec": 1058,
+  "bytes": 23102023,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Part 1",
+    "startSec": 116
+   },
+   {
+    "title": "Part 2",
+    "startSec": 212
+   },
+   {
+    "title": "Part 3",
+    "startSec": 298
+   },
+   {
+    "title": "Part 4",
+    "startSec": 469
+   },
+   {
+    "title": "Worked reasoning",
+    "startSec": 772
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 1022
+   }
+  ],
+  "sourceHash": "caadf190baf2976f20a674b425a463ac14121cf88c3d85074e28992534faa337"
+ },
+ {
+  "sectionId": "micro-immuno",
+  "unitId": "lymphoid-tissues-antigen-presentation",
+  "tier": "short",
+  "durationSec": 443,
+  "bytes": 9601274,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 160
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 273
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 308
+   },
+   {
+    "title": "Common errors",
+    "startSec": 414
+   }
+  ],
+  "sourceHash": "594cf9e3d86d8113c3cd9a4d0d7d4ae0fb097ad7ab22380851a3ec4fa7482d2b"
+ },
+ {
+  "sectionId": "micro-immuno",
+  "unitId": "lymphoid-tissues-antigen-presentation",
+  "tier": "deep",
+  "durationSec": 1194,
+  "bytes": 25435684,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 160
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 582
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 806
+   },
+   {
+    "title": "Common errors",
+    "startSec": 1034
+   }
+  ],
+  "sourceHash": "594cf9e3d86d8113c3cd9a4d0d7d4ae0fb097ad7ab22380851a3ec4fa7482d2b"
+ },
+ {
+  "sectionId": "evolution-ecology",
+  "unitId": "macroevolution-radiations-extinctions",
+  "tier": "short",
+  "durationSec": 449,
+  "bytes": 9875399,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 46
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 172
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 222
+   },
+   {
+    "title": "Common errors",
+    "startSec": 293
+   },
+   {
+    "title": "Practice",
+    "startSec": 336
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 414
+   }
+  ],
+  "sourceHash": "fd01957a29175ecfc742e905ee8f460215752e107fd9d7b1134144b1ec64b5ea"
+ },
+ {
+  "sectionId": "evolution-ecology",
+  "unitId": "macroevolution-radiations-extinctions",
+  "tier": "deep",
+  "durationSec": 1206,
+  "bytes": 26265670,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 129
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 519
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 732
+   },
+   {
+    "title": "Common errors",
+    "startSec": 906
+   },
+   {
+    "title": "Worked example",
+    "startSec": 1104
+   }
+  ],
+  "sourceHash": "fd01957a29175ecfc742e905ee8f460215752e107fd9d7b1134144b1ec64b5ea"
+ },
+ {
+  "sectionId": "foundations",
+  "unitId": "macromolecules-polymers",
+  "tier": "short",
+  "durationSec": 484,
+  "bytes": 10697180,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 86
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 136
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 194
+   },
+   {
+    "title": "Common errors",
+    "startSec": 248
+   },
+   {
+    "title": "Worked reasoning",
+    "startSec": 276
+   },
+   {
+    "title": "Practice",
+    "startSec": 409
+   },
+   {
+    "title": "Close",
+    "startSec": 451
+   }
+  ],
+  "sourceHash": "531536c291df726adb6680e7ee7192c2c9c5c372117476f08ef9890214b7a1a3"
+ },
+ {
+  "sectionId": "foundations",
+  "unitId": "macromolecules-polymers",
+  "tier": "deep",
+  "durationSec": 1074,
+  "bytes": 23602184,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Part 1",
+    "startSec": 115
+   },
+   {
+    "title": "Part 2",
+    "startSec": 246
+   },
+   {
+    "title": "Part 3",
+    "startSec": 346
+   },
+   {
+    "title": "Part 4",
+    "startSec": 469
+   },
+   {
+    "title": "Worked reasoning",
+    "startSec": 760
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 1038
+   }
+  ],
+  "sourceHash": "531536c291df726adb6680e7ee7192c2c9c5c372117476f08ef9890214b7a1a3"
+ },
+ {
+  "sectionId": "molecular-cell",
+  "unitId": "mc02-protein-structure-folding",
+  "tier": "short",
+  "durationSec": 630,
+  "bytes": 13559741,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanism",
+    "startSec": 114
+   },
+   {
+    "title": "Quantities",
+    "startSec": 268
+   },
+   {
+    "title": "Evidence",
+    "startSec": 384
+   },
+   {
+    "title": "Common errors",
+    "startSec": 427
+   },
+   {
+    "title": "Takeaway",
+    "startSec": 460
+   }
+  ],
+  "sourceHash": "d3b43fa69369bc1f625d5e510f66234dda37f174b730ebb18261ef9baa17e669"
+ },
+ {
+  "sectionId": "molecular-cell",
+  "unitId": "mc02-protein-structure-folding",
+  "tier": "deep",
+  "durationSec": 1214,
+  "bytes": 26646386,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanism",
+    "startSec": 178
+   },
+   {
+    "title": "Quantities",
+    "startSec": 481
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 649
+   },
+   {
+    "title": "Common errors",
+    "startSec": 808
+   },
+   {
+    "title": "Worked reasoning",
+    "startSec": 899
+   },
+   {
+    "title": "Common errors",
+    "startSec": 1098
+   }
+  ],
+  "sourceHash": "d3b43fa69369bc1f625d5e510f66234dda37f174b730ebb18261ef9baa17e669"
+ },
+ {
+  "sectionId": "molecular-cell",
+  "unitId": "mc03-binding-allostery",
+  "tier": "short",
+  "durationSec": 594,
+  "bytes": 12893908,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanism",
+    "startSec": 124
+   },
+   {
+    "title": "Quantities",
+    "startSec": 227
+   },
+   {
+    "title": "Evidence",
+    "startSec": 365
+   },
+   {
+    "title": "Common errors",
+    "startSec": 406
+   },
+   {
+    "title": "Takeaway",
+    "startSec": 443
+   }
+  ],
+  "sourceHash": "b43fad7671992444f0df61b47a41bd0f5aa4e14d958397c807f8715c13d9ab0f"
+ },
+ {
+  "sectionId": "molecular-cell",
+  "unitId": "mc03-binding-allostery",
+  "tier": "deep",
+  "durationSec": 1211,
+  "bytes": 26644251,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanism",
+    "startSec": 185
+   },
+   {
+    "title": "Quantities",
+    "startSec": 462
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 637
+   },
+   {
+    "title": "Common errors",
+    "startSec": 784
+   },
+   {
+    "title": "Worked reasoning",
+    "startSec": 888
+   },
+   {
+    "title": "Common errors",
+    "startSec": 1095
+   }
+  ],
+  "sourceHash": "b43fad7671992444f0df61b47a41bd0f5aa4e14d958397c807f8715c13d9ab0f"
+ },
+ {
+  "sectionId": "molecular-cell",
+  "unitId": "mc04-enzyme-catalysis-kinetics",
+  "tier": "short",
+  "durationSec": 604,
+  "bytes": 13143530,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanism",
+    "startSec": 105
+   },
+   {
+    "title": "Quantities",
+    "startSec": 236
+   },
+   {
+    "title": "Evidence",
+    "startSec": 348
+   },
+   {
+    "title": "Common errors",
+    "startSec": 388
+   },
+   {
+    "title": "Takeaway",
+    "startSec": 446
+   }
+  ],
+  "sourceHash": "ea48f6b860cb6a593283df36c1ae0a97c01fbf522043abd93707763ce38e82b9"
+ },
+ {
+  "sectionId": "molecular-cell",
+  "unitId": "mc04-enzyme-catalysis-kinetics",
+  "tier": "deep",
+  "durationSec": 1116,
+  "bytes": 24544764,
+  "chapters": [
+   {
+    "title": "Mechanism",
+    "startSec": 0
+   },
+   {
+    "title": "Quantities",
+    "startSec": 378
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 558
+   },
+   {
+    "title": "Common errors",
+    "startSec": 705
+   },
+   {
+    "title": "Worked reasoning",
+    "startSec": 798
+   },
+   {
+    "title": "Common errors",
+    "startSec": 1008
+   }
+  ],
+  "sourceHash": "ea48f6b860cb6a593283df36c1ae0a97c01fbf522043abd93707763ce38e82b9"
+ },
+ {
+  "sectionId": "molecular-cell",
+  "unitId": "mc05-enzyme-regulation-inhibition",
+  "tier": "short",
+  "durationSec": 607,
+  "bytes": 13342199,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanism",
+    "startSec": 108
+   },
+   {
+    "title": "Quantities",
+    "startSec": 236
+   },
+   {
+    "title": "Evidence",
+    "startSec": 382
+   },
+   {
+    "title": "Common errors",
+    "startSec": 424
+   },
+   {
+    "title": "Takeaway",
+    "startSec": 461
+   }
+  ],
+  "sourceHash": "756c416377e9c1c02bcff84c7f41d0a52a19152adad2ab754f206d7e29bc8750"
+ },
+ {
+  "sectionId": "molecular-cell",
+  "unitId": "mc05-enzyme-regulation-inhibition",
+  "tier": "deep",
+  "durationSec": 1203,
+  "bytes": 26543917,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanism",
+    "startSec": 177
+   },
+   {
+    "title": "Quantities",
+    "startSec": 459
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 621
+   },
+   {
+    "title": "Common errors",
+    "startSec": 776
+   },
+   {
+    "title": "Worked reasoning",
+    "startSec": 902
+   },
+   {
+    "title": "Common errors",
+    "startSec": 1101
+   }
+  ],
+  "sourceHash": "756c416377e9c1c02bcff84c7f41d0a52a19152adad2ab754f206d7e29bc8750"
+ },
+ {
+  "sectionId": "molecular-cell",
+  "unitId": "mc06-proteostasis-degradation",
+  "tier": "short",
+  "durationSec": 608,
+  "bytes": 13410536,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanism",
+    "startSec": 100
+   },
+   {
+    "title": "Quantities",
+    "startSec": 243
+   },
+   {
+    "title": "Evidence",
+    "startSec": 371
+   },
+   {
+    "title": "Common errors",
+    "startSec": 415
+   },
+   {
+    "title": "Takeaway",
+    "startSec": 454
+   }
+  ],
+  "sourceHash": "3371e8eb59eb8e624aa9292d2598da6cc7a347ab42bf3026662b091f9a8eb27a"
+ },
+ {
+  "sectionId": "molecular-cell",
+  "unitId": "mc06-proteostasis-degradation",
+  "tier": "deep",
+  "durationSec": 1180,
+  "bytes": 26019047,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanism",
+    "startSec": 160
+   },
+   {
+    "title": "Quantities",
+    "startSec": 449
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 630
+   },
+   {
+    "title": "Common errors",
+    "startSec": 781
+   },
+   {
+    "title": "Worked reasoning",
+    "startSec": 882
+   },
+   {
+    "title": "Common errors",
+    "startSec": 1076
+   }
+  ],
+  "sourceHash": "3371e8eb59eb8e624aa9292d2598da6cc7a347ab42bf3026662b091f9a8eb27a"
+ },
+ {
+  "sectionId": "molecular-cell",
+  "unitId": "mc07-membrane-structure",
+  "tier": "short",
+  "durationSec": 578,
+  "bytes": 12746285,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanism",
+    "startSec": 106
+   },
+   {
+    "title": "Quantities",
+    "startSec": 226
+   },
+   {
+    "title": "Evidence",
+    "startSec": 330
+   },
+   {
+    "title": "Common errors",
+    "startSec": 397
+   },
+   {
+    "title": "Takeaway",
+    "startSec": 430
+   }
+  ],
+  "sourceHash": "a76ce6dfeaacf32ede2c7c0ac9154d7dd30da9db719c2702abd9e3a88334bf9d"
+ },
+ {
+  "sectionId": "molecular-cell",
+  "unitId": "mc07-membrane-structure",
+  "tier": "deep",
+  "durationSec": 1203,
+  "bytes": 26246404,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanism",
+    "startSec": 159
+   },
+   {
+    "title": "Quantities",
+    "startSec": 439
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 597
+   },
+   {
+    "title": "Common errors",
+    "startSec": 740
+   },
+   {
+    "title": "Worked reasoning",
+    "startSec": 823
+   },
+   {
+    "title": "Common errors",
+    "startSec": 1110
+   }
+  ],
+  "sourceHash": "a76ce6dfeaacf32ede2c7c0ac9154d7dd30da9db719c2702abd9e3a88334bf9d"
+ },
+ {
+  "sectionId": "molecular-cell",
+  "unitId": "mc08-membrane-transport",
+  "tier": "short",
+  "durationSec": 595,
+  "bytes": 12947114,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanism",
+    "startSec": 110
+   },
+   {
+    "title": "Quantities",
+    "startSec": 242
+   },
+   {
+    "title": "Evidence",
+    "startSec": 377
+   },
+   {
+    "title": "Common errors",
+    "startSec": 416
+   },
+   {
+    "title": "Takeaway",
+    "startSec": 453
+   }
+  ],
+  "sourceHash": "5981a8c9cf8533649010d715ffd90f5c8d3d35b20248c165d43bd70e7d747a0d"
+ },
+ {
+  "sectionId": "molecular-cell",
+  "unitId": "mc08-membrane-transport",
+  "tier": "deep",
+  "durationSec": 1152,
+  "bytes": 25267057,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanism",
+    "startSec": 161
+   },
+   {
+    "title": "Quantities",
+    "startSec": 440
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 631
+   },
+   {
+    "title": "Common errors",
+    "startSec": 786
+   },
+   {
+    "title": "Worked reasoning",
+    "startSec": 857
+   },
+   {
+    "title": "Common errors",
+    "startSec": 1057
+   }
+  ],
+  "sourceHash": "5981a8c9cf8533649010d715ffd90f5c8d3d35b20248c165d43bd70e7d747a0d"
+ },
+ {
+  "sectionId": "molecular-cell",
+  "unitId": "mc09-endomembrane-trafficking",
+  "tier": "short",
+  "durationSec": 615,
+  "bytes": 13437042,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanism",
+    "startSec": 112
+   },
+   {
+    "title": "Quantities",
+    "startSec": 268
+   },
+   {
+    "title": "Evidence",
+    "startSec": 380
+   },
+   {
+    "title": "Common errors",
+    "startSec": 423
+   },
+   {
+    "title": "Takeaway",
+    "startSec": 464
+   }
+  ],
+  "sourceHash": "295c33aa59045b46f08c733f8f749089c4fd82886486be593451a59192470b29"
+ },
+ {
+  "sectionId": "molecular-cell",
+  "unitId": "mc09-endomembrane-trafficking",
+  "tier": "deep",
+  "durationSec": 1166,
+  "bytes": 25442578,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanism",
+    "startSec": 169
+   },
+   {
+    "title": "Quantities",
+    "startSec": 461
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 623
+   },
+   {
+    "title": "Common errors",
+    "startSec": 775
+   },
+   {
+    "title": "Worked reasoning",
+    "startSec": 854
+   },
+   {
+    "title": "Common errors",
+    "startSec": 1067
+   }
+  ],
+  "sourceHash": "295c33aa59045b46f08c733f8f749089c4fd82886486be593451a59192470b29"
+ },
+ {
+  "sectionId": "molecular-cell",
+  "unitId": "mc10-organelles-compartmentalization",
+  "tier": "short",
+  "durationSec": 614,
+  "bytes": 13339199,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanism",
+    "startSec": 131
+   },
+   {
+    "title": "Quantities",
+    "startSec": 264
+   },
+   {
+    "title": "Evidence",
+    "startSec": 390
+   },
+   {
+    "title": "Common errors",
+    "startSec": 427
+   },
+   {
+    "title": "Takeaway",
+    "startSec": 462
+   }
+  ],
+  "sourceHash": "3f857dce9a6bad3ff7afc11e19605751656ec05dc4cbb193376f305f722b49d6"
+ },
+ {
+  "sectionId": "molecular-cell",
+  "unitId": "mc10-organelles-compartmentalization",
+  "tier": "deep",
+  "durationSec": 1246,
+  "bytes": 27338422,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanism",
+    "startSec": 190
+   },
+   {
+    "title": "Quantities",
+    "startSec": 485
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 699
+   },
+   {
+    "title": "Common errors",
+    "startSec": 849
+   },
+   {
+    "title": "Worked reasoning",
+    "startSec": 952
+   },
+   {
+    "title": "Common errors",
+    "startSec": 1151
+   }
+  ],
+  "sourceHash": "3f857dce9a6bad3ff7afc11e19605751656ec05dc4cbb193376f305f722b49d6"
+ },
+ {
+  "sectionId": "molecular-cell",
+  "unitId": "mc11-cytoskeleton-motors",
+  "tier": "short",
+  "durationSec": 584,
+  "bytes": 12702249,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanism",
+    "startSec": 109
+   },
+   {
+    "title": "Quantities",
+    "startSec": 241
+   },
+   {
+    "title": "Evidence",
+    "startSec": 359
+   },
+   {
+    "title": "Common errors",
+    "startSec": 403
+   },
+   {
+    "title": "Takeaway",
+    "startSec": 441
+   }
+  ],
+  "sourceHash": "09e30e3bf8ef0eb95dfbb0eca9d288d07cc5895edae2a8d0557f5d54a80a32ef"
+ },
+ {
+  "sectionId": "molecular-cell",
+  "unitId": "mc11-cytoskeleton-motors",
+  "tier": "deep",
+  "durationSec": 1234,
+  "bytes": 26992723,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanism",
+    "startSec": 176
+   },
+   {
+    "title": "Quantities",
+    "startSec": 476
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 675
+   },
+   {
+    "title": "Common errors",
+    "startSec": 821
+   },
+   {
+    "title": "Worked reasoning",
+    "startSec": 938
+   },
+   {
+    "title": "Common errors",
+    "startSec": 1138
+   }
+  ],
+  "sourceHash": "09e30e3bf8ef0eb95dfbb0eca9d288d07cc5895edae2a8d0557f5d54a80a32ef"
+ },
+ {
+  "sectionId": "molecular-cell",
+  "unitId": "mc12-bioenergetics-atp-redox",
+  "tier": "short",
+  "durationSec": 630,
+  "bytes": 13752508,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanism",
+    "startSec": 121
+   },
+   {
+    "title": "Quantities",
+    "startSec": 277
+   },
+   {
+    "title": "Evidence",
+    "startSec": 412
+   },
+   {
+    "title": "Common errors",
+    "startSec": 454
+   },
+   {
+    "title": "Takeaway",
+    "startSec": 484
+   }
+  ],
+  "sourceHash": "cc75d71aee58f050768f64b8f5fc1dfa3b243ca83d9e617a74c4f6baeac7e8d4"
+ },
+ {
+  "sectionId": "molecular-cell",
+  "unitId": "mc12-bioenergetics-atp-redox",
+  "tier": "deep",
+  "durationSec": 1275,
+  "bytes": 27775802,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanism",
+    "startSec": 185
+   },
+   {
+    "title": "Quantities",
+    "startSec": 544
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 720
+   },
+   {
+    "title": "Common errors",
+    "startSec": 889
+   },
+   {
+    "title": "Worked reasoning",
+    "startSec": 976
+   },
+   {
+    "title": "Common errors",
+    "startSec": 1186
+   }
+  ],
+  "sourceHash": "cc75d71aee58f050768f64b8f5fc1dfa3b243ca83d9e617a74c4f6baeac7e8d4"
+ },
+ {
+  "sectionId": "molecular-cell",
+  "unitId": "mc13-glycolysis-fermentation",
+  "tier": "short",
+  "durationSec": 537,
+  "bytes": 11938278,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 119
+   },
+   {
+    "title": "Numbers and budgets",
+    "startSec": 206
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 276
+   },
+   {
+    "title": "Common errors",
+    "startSec": 346
+   },
+   {
+    "title": "Takeaway",
+    "startSec": 382
+   }
+  ],
+  "sourceHash": "e873a6042b6818ae7f8597b3b794c1435e5418455b3c2570738e78dabad03642"
+ },
+ {
+  "sectionId": "molecular-cell",
+  "unitId": "mc13-glycolysis-fermentation",
+  "tier": "deep",
+  "durationSec": 1207,
+  "bytes": 25998049,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Numbers and budgets",
+    "startSec": 340
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 635
+   },
+   {
+    "title": "Worked reasoning",
+    "startSec": 799
+   },
+   {
+    "title": "Common errors",
+    "startSec": 1003
+   }
+  ],
+  "sourceHash": "e873a6042b6818ae7f8597b3b794c1435e5418455b3c2570738e78dabad03642"
+ },
+ {
+  "sectionId": "molecular-cell",
+  "unitId": "mc14-citric-acid-cycle",
+  "tier": "short",
+  "durationSec": 544,
+  "bytes": 11769502,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 114
+   },
+   {
+    "title": "Numbers and budgets",
+    "startSec": 211
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 264
+   },
+   {
+    "title": "Common errors",
+    "startSec": 364
+   },
+   {
+    "title": "Takeaway",
+    "startSec": 394
+   }
+  ],
+  "sourceHash": "36e18318e04705a6c01708061637cfb1ce83e09e2876a844a5c733029ae3e940"
+ },
+ {
+  "sectionId": "molecular-cell",
+  "unitId": "mc14-citric-acid-cycle",
+  "tier": "deep",
+  "durationSec": 1177,
+  "bytes": 25538222,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Numbers and budgets",
+    "startSec": 353
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 620
+   },
+   {
+    "title": "Worked reasoning",
+    "startSec": 818
+   },
+   {
+    "title": "Common errors",
+    "startSec": 1004
+   }
+  ],
+  "sourceHash": "36e18318e04705a6c01708061637cfb1ce83e09e2876a844a5c733029ae3e940"
+ },
+ {
+  "sectionId": "molecular-cell",
+  "unitId": "mc15-oxidative-phosphorylation",
+  "tier": "short",
+  "durationSec": 539,
+  "bytes": 11945607,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 112
+   },
+   {
+    "title": "Numbers and budgets",
+    "startSec": 178
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 249
+   },
+   {
+    "title": "Common errors",
+    "startSec": 330
+   },
+   {
+    "title": "Takeaway",
+    "startSec": 385
+   }
+  ],
+  "sourceHash": "cfbc3ac58c5b8e9a4124100696073064772e2557059d18cafc95e84d6a51b7c5"
+ },
+ {
+  "sectionId": "molecular-cell",
+  "unitId": "mc15-oxidative-phosphorylation",
+  "tier": "deep",
+  "durationSec": 1164,
+  "bytes": 25162331,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Numbers and budgets",
+    "startSec": 329
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 586
+   },
+   {
+    "title": "Worked reasoning",
+    "startSec": 761
+   },
+   {
+    "title": "Common errors",
+    "startSec": 955
+   }
+  ],
+  "sourceHash": "cfbc3ac58c5b8e9a4124100696073064772e2557059d18cafc95e84d6a51b7c5"
+ },
+ {
+  "sectionId": "molecular-cell",
+  "unitId": "mc16-photosynthesis-light-reactions",
+  "tier": "short",
+  "durationSec": 536,
+  "bytes": 11960973,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 114
+   },
+   {
+    "title": "Numbers and budgets",
+    "startSec": 223
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 275
+   },
+   {
+    "title": "Common errors",
+    "startSec": 356
+   },
+   {
+    "title": "Takeaway",
+    "startSec": 387
+   }
+  ],
+  "sourceHash": "36ce276049e4c7495dbfeca47067995b7b1f0031fbd6cf4101d4985dc8960640"
+ },
+ {
+  "sectionId": "molecular-cell",
+  "unitId": "mc16-photosynthesis-light-reactions",
+  "tier": "deep",
+  "durationSec": 1169,
+  "bytes": 25441576,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Numbers and budgets",
+    "startSec": 360
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 643
+   },
+   {
+    "title": "Worked reasoning",
+    "startSec": 811
+   },
+   {
+    "title": "Common errors",
+    "startSec": 999
+   }
+  ],
+  "sourceHash": "36ce276049e4c7495dbfeca47067995b7b1f0031fbd6cf4101d4985dc8960640"
+ },
+ {
+  "sectionId": "molecular-cell",
+  "unitId": "mc17-carbon-fixation",
+  "tier": "short",
+  "durationSec": 522,
+  "bytes": 11433423,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 113
+   },
+   {
+    "title": "Numbers and budgets",
+    "startSec": 200
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 271
+   },
+   {
+    "title": "Common errors",
+    "startSec": 348
+   },
+   {
+    "title": "Takeaway",
+    "startSec": 372
+   }
+  ],
+  "sourceHash": "d68b3c79312e17e3762e7644f1f7fcf888c518f2ec84f5a53df78260aaf87c76"
+ },
+ {
+  "sectionId": "molecular-cell",
+  "unitId": "mc17-carbon-fixation",
+  "tier": "deep",
+  "durationSec": 1166,
+  "bytes": 25320349,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Numbers and budgets",
+    "startSec": 345
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 582
+   },
+   {
+    "title": "Worked reasoning",
+    "startSec": 790
+   },
+   {
+    "title": "Common errors",
+    "startSec": 1003
+   }
+  ],
+  "sourceHash": "d68b3c79312e17e3762e7644f1f7fcf888c518f2ec84f5a53df78260aaf87c76"
+ },
+ {
+  "sectionId": "molecular-cell",
+  "unitId": "mc18-metabolic-integration-regulation",
+  "tier": "short",
+  "durationSec": 530,
+  "bytes": 11673490,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 107
+   },
+   {
+    "title": "Numbers and budgets",
+    "startSec": 153
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 184
+   },
+   {
+    "title": "Common errors",
+    "startSec": 263
+   },
+   {
+    "title": "Worked reasoning",
+    "startSec": 327
+   },
+   {
+    "title": "Takeaway",
+    "startSec": 470
+   }
+  ],
+  "sourceHash": "e7bf8880f969caa990a4b1ef04c1a6083694862a30bfdb5af321df399fdc2493"
+ },
+ {
+  "sectionId": "molecular-cell",
+  "unitId": "mc18-metabolic-integration-regulation",
+  "tier": "deep",
+  "durationSec": 1200,
+  "bytes": 25804743,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Numbers and budgets",
+    "startSec": 293
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 539
+   },
+   {
+    "title": "Worked reasoning",
+    "startSec": 775
+   },
+   {
+    "title": "Common errors",
+    "startSec": 993
+   }
+  ],
+  "sourceHash": "e7bf8880f969caa990a4b1ef04c1a6083694862a30bfdb5af321df399fdc2493"
+ },
+ {
+  "sectionId": "molecular-cell",
+  "unitId": "mc19-signaling-principles-receptors",
+  "tier": "short",
+  "durationSec": 534,
+  "bytes": 11893451,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 108
+   },
+   {
+    "title": "Numbers and budgets",
+    "startSec": 198
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 268
+   },
+   {
+    "title": "Common errors",
+    "startSec": 343
+   },
+   {
+    "title": "Takeaway",
+    "startSec": 373
+   }
+  ],
+  "sourceHash": "7aad96e5dbdd1b4e184b8ef8dc97f00bc382b0c8485723a9303bb83ed7d041a4"
+ },
+ {
+  "sectionId": "molecular-cell",
+  "unitId": "mc19-signaling-principles-receptors",
+  "tier": "deep",
+  "durationSec": 1208,
+  "bytes": 26366022,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Numbers and budgets",
+    "startSec": 333
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 593
+   },
+   {
+    "title": "Worked reasoning",
+    "startSec": 820
+   },
+   {
+    "title": "Common errors",
+    "startSec": 1048
+   }
+  ],
+  "sourceHash": "7aad96e5dbdd1b4e184b8ef8dc97f00bc382b0c8485723a9303bb83ed7d041a4"
+ },
+ {
+  "sectionId": "molecular-cell",
+  "unitId": "mc20-gpcr-second-messengers",
+  "tier": "short",
+  "durationSec": 598,
+  "bytes": 12875865,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 124
+   },
+   {
+    "title": "Numbers and budgets",
+    "startSec": 256
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 335
+   },
+   {
+    "title": "Common errors",
+    "startSec": 414
+   },
+   {
+    "title": "Takeaway",
+    "startSec": 445
+   }
+  ],
+  "sourceHash": "0a490523c522e484b3c3733968b9de4b380ee427d5804f24c9b988f50d7472dc"
+ },
+ {
+  "sectionId": "molecular-cell",
+  "unitId": "mc20-gpcr-second-messengers",
+  "tier": "deep",
+  "durationSec": 1220,
+  "bytes": 26180652,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Numbers and budgets",
+    "startSec": 350
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 617
+   },
+   {
+    "title": "Worked reasoning",
+    "startSec": 793
+   },
+   {
+    "title": "Common errors",
+    "startSec": 1018
+   }
+  ],
+  "sourceHash": "0a490523c522e484b3c3733968b9de4b380ee427d5804f24c9b988f50d7472dc"
+ },
+ {
+  "sectionId": "molecular-cell",
+  "unitId": "mc21-kinase-cascades-growth-signaling",
+  "tier": "short",
+  "durationSec": 552,
+  "bytes": 12275503,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 126
+   },
+   {
+    "title": "Numbers and budgets",
+    "startSec": 183
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 249
+   },
+   {
+    "title": "Common errors",
+    "startSec": 373
+   },
+   {
+    "title": "Takeaway",
+    "startSec": 404
+   }
+  ],
+  "sourceHash": "9f43fec8a212e2e16cacf0f3ecacc9e402edc5614c7b569996cca81b8e7d6355"
+ },
+ {
+  "sectionId": "molecular-cell",
+  "unitId": "mc21-kinase-cascades-growth-signaling",
+  "tier": "deep",
+  "durationSec": 1234,
+  "bytes": 27108003,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Numbers and budgets",
+    "startSec": 382
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 664
+   },
+   {
+    "title": "Worked reasoning",
+    "startSec": 884
+   },
+   {
+    "title": "Common errors",
+    "startSec": 1067
+   }
+  ],
+  "sourceHash": "9f43fec8a212e2e16cacf0f3ecacc9e402edc5614c7b569996cca81b8e7d6355"
+ },
+ {
+  "sectionId": "molecular-cell",
+  "unitId": "mc22-calcium-lipid-signaling",
+  "tier": "short",
+  "durationSec": 538,
+  "bytes": 11802565,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 107
+   },
+   {
+    "title": "Numbers and budgets",
+    "startSec": 180
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 217
+   },
+   {
+    "title": "Common errors",
+    "startSec": 329
+   },
+   {
+    "title": "Takeaway",
+    "startSec": 381
+   }
+  ],
+  "sourceHash": "73889fe00cbf4cc8f41cd4e268a4987a4c06b9696b584a8721a99dbed70afbb8"
+ },
+ {
+  "sectionId": "molecular-cell",
+  "unitId": "mc22-calcium-lipid-signaling",
+  "tier": "deep",
+  "durationSec": 1192,
+  "bytes": 25855529,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Numbers and budgets",
+    "startSec": 344
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 615
+   },
+   {
+    "title": "Worked reasoning",
+    "startSec": 829
+   },
+   {
+    "title": "Common errors",
+    "startSec": 1034
+   }
+  ],
+  "sourceHash": "73889fe00cbf4cc8f41cd4e268a4987a4c06b9696b584a8721a99dbed70afbb8"
+ },
+ {
+  "sectionId": "molecular-cell",
+  "unitId": "mc23-nutrient-stress-sensing",
+  "tier": "short",
+  "durationSec": 563,
+  "bytes": 12275976,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 112
+   },
+   {
+    "title": "Numbers and budgets",
+    "startSec": 193
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 254
+   },
+   {
+    "title": "Common errors",
+    "startSec": 333
+   },
+   {
+    "title": "Takeaway",
+    "startSec": 408
+   }
+  ],
+  "sourceHash": "fa88cd055af955e96c650d8482ea46bd6e62361fd92c61b9c6ca741e9074a855"
+ },
+ {
+  "sectionId": "molecular-cell",
+  "unitId": "mc23-nutrient-stress-sensing",
+  "tier": "deep",
+  "durationSec": 1245,
+  "bytes": 27140719,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Numbers and budgets",
+    "startSec": 338
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 611
+   },
+   {
+    "title": "Worked reasoning",
+    "startSec": 840
+   },
+   {
+    "title": "Common errors",
+    "startSec": 1065
+   }
+  ],
+  "sourceHash": "fa88cd055af955e96c650d8482ea46bd6e62361fd92c61b9c6ca741e9074a855"
+ },
+ {
+  "sectionId": "molecular-cell",
+  "unitId": "mc24-cell-cycle-control",
+  "tier": "short",
+  "durationSec": 613,
+  "bytes": 13289905,
+  "chapters": [
+   {
+    "title": "Core idea",
+    "startSec": 0
+   },
+   {
+    "title": "Takeaway",
+    "startSec": 450
+   }
+  ],
+  "sourceHash": "0c7ddda7f9650061ef57353536ce89deb48674bffd1163400abea191e9179eda"
+ },
+ {
+  "sectionId": "molecular-cell",
+  "unitId": "mc24-cell-cycle-control",
+  "tier": "deep",
+  "durationSec": 1338,
+  "bytes": 28975360,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 408
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 617
+   },
+   {
+    "title": "Worked reasoning",
+    "startSec": 838
+   },
+   {
+    "title": "Common errors",
+    "startSec": 1132
+   }
+  ],
+  "sourceHash": "0c7ddda7f9650061ef57353536ce89deb48674bffd1163400abea191e9179eda"
+ },
+ {
+  "sectionId": "molecular-cell",
+  "unitId": "mc25-mitosis-division",
+  "tier": "short",
+  "durationSec": 543,
+  "bytes": 11979697,
+  "chapters": [
+   {
+    "title": "Core idea",
+    "startSec": 0
+   },
+   {
+    "title": "Takeaway",
+    "startSec": 385
+   }
+  ],
+  "sourceHash": "01d820b5ce923c92e9a6c4f75f6efd806fc214a3ff23afb6a62be10d59e69928"
+ },
+ {
+  "sectionId": "molecular-cell",
+  "unitId": "mc25-mitosis-division",
+  "tier": "deep",
+  "durationSec": 1229,
+  "bytes": 26799341,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 385
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 559
+   },
+   {
+    "title": "Worked reasoning",
+    "startSec": 755
+   },
+   {
+    "title": "Common errors",
+    "startSec": 1042
+   }
+  ],
+  "sourceHash": "01d820b5ce923c92e9a6c4f75f6efd806fc214a3ff23afb6a62be10d59e69928"
+ },
+ {
+  "sectionId": "molecular-cell",
+  "unitId": "mc26-dna-damage-checkpoints",
+  "tier": "short",
+  "durationSec": 536,
+  "bytes": 11860727,
+  "chapters": [
+   {
+    "title": "Core idea",
+    "startSec": 0
+   },
+   {
+    "title": "Takeaway",
+    "startSec": 359
+   }
+  ],
+  "sourceHash": "207a675671c7893c6216bb16770069a0666e24f350566f3f3c52bd95097f6751"
+ },
+ {
+  "sectionId": "molecular-cell",
+  "unitId": "mc26-dna-damage-checkpoints",
+  "tier": "deep",
+  "durationSec": 1169,
+  "bytes": 25556368,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 340
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 525
+   },
+   {
+    "title": "Worked reasoning",
+    "startSec": 716
+   },
+   {
+    "title": "Common errors",
+    "startSec": 997
+   }
+  ],
+  "sourceHash": "207a675671c7893c6216bb16770069a0666e24f350566f3f3c52bd95097f6751"
+ },
+ {
+  "sectionId": "molecular-cell",
+  "unitId": "mc27-cell-death",
+  "tier": "short",
+  "durationSec": 556,
+  "bytes": 12345084,
+  "chapters": [
+   {
+    "title": "Core idea",
+    "startSec": 0
+   },
+   {
+    "title": "Takeaway",
+    "startSec": 376
+   }
+  ],
+  "sourceHash": "ee2cea2ae8c611ae93f3a97439fc74ab447a89fbdbfb316bd2e0c8e244960a0f"
+ },
+ {
+  "sectionId": "molecular-cell",
+  "unitId": "mc27-cell-death",
+  "tier": "deep",
+  "durationSec": 1251,
+  "bytes": 27380486,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 363
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 527
+   },
+   {
+    "title": "Worked reasoning",
+    "startSec": 772
+   },
+   {
+    "title": "Common errors",
+    "startSec": 1058
+   }
+  ],
+  "sourceHash": "ee2cea2ae8c611ae93f3a97439fc74ab447a89fbdbfb316bd2e0c8e244960a0f"
+ },
+ {
+  "sectionId": "molecular-cell",
+  "unitId": "mc28-cancer-control-failure",
+  "tier": "short",
+  "durationSec": 533,
+  "bytes": 11943203,
+  "chapters": [
+   {
+    "title": "Core idea",
+    "startSec": 0
+   },
+   {
+    "title": "Takeaway",
+    "startSec": 374
+   }
+  ],
+  "sourceHash": "e853c706c793be55d14e81959811c59671d91a70563ce1174bf98048ad5f1a63"
+ },
+ {
+  "sectionId": "molecular-cell",
+  "unitId": "mc28-cancer-control-failure",
+  "tier": "deep",
+  "durationSec": 1180,
+  "bytes": 25901142,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 340
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 525
+   },
+   {
+    "title": "Worked reasoning",
+    "startSec": 711
+   },
+   {
+    "title": "Common errors",
+    "startSec": 989
+   }
+  ],
+  "sourceHash": "e853c706c793be55d14e81959811c59671d91a70563ce1174bf98048ad5f1a63"
+ },
+ {
+  "sectionId": "molecular-cell",
+  "unitId": "mc29-ecm-adhesion-junctions",
+  "tier": "short",
+  "durationSec": 500,
+  "bytes": 11128802,
+  "chapters": [
+   {
+    "title": "Core idea",
+    "startSec": 0
+   },
+   {
+    "title": "Takeaway",
+    "startSec": 347
+   }
+  ],
+  "sourceHash": "b6895e9ab04a9e404ebcc1acaf116bba941134b3f5d3454e88ce3abcc3f66edc"
+ },
+ {
+  "sectionId": "molecular-cell",
+  "unitId": "mc29-ecm-adhesion-junctions",
+  "tier": "deep",
+  "durationSec": 1183,
+  "bytes": 25880050,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 358
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 508
+   },
+   {
+    "title": "Worked reasoning",
+    "startSec": 730
+   },
+   {
+    "title": "Common errors",
+    "startSec": 996
+   }
+  ],
+  "sourceHash": "b6895e9ab04a9e404ebcc1acaf116bba941134b3f5d3454e88ce3abcc3f66edc"
+ },
+ {
+  "sectionId": "molecular-cell",
+  "unitId": "mc30-polarity-migration",
+  "tier": "short",
+  "durationSec": 564,
+  "bytes": 12292946,
+  "chapters": [
+   {
+    "title": "Core idea",
+    "startSec": 0
+   },
+   {
+    "title": "Takeaway",
+    "startSec": 401
+   }
+  ],
+  "sourceHash": "1a79a1784da8a17a58b43a40390fd49a7ec5417e9afd92dbc698de73dd4cc266"
+ },
+ {
+  "sectionId": "molecular-cell",
+  "unitId": "mc30-polarity-migration",
+  "tier": "deep",
+  "durationSec": 1238,
+  "bytes": 27186534,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 334
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 486
+   },
+   {
+    "title": "Worked reasoning",
+    "startSec": 716
+   },
+   {
+    "title": "Common errors",
+    "startSec": 1005
+   }
+  ],
+  "sourceHash": "1a79a1784da8a17a58b43a40390fd49a7ec5417e9afd92dbc698de73dd4cc266"
+ },
+ {
+  "sectionId": "molecular-cell",
+  "unitId": "mc31-mechanotransduction-tissue",
+  "tier": "short",
+  "durationSec": 510,
+  "bytes": 11221310,
+  "chapters": [
+   {
+    "title": "Core idea",
+    "startSec": 0
+   },
+   {
+    "title": "Takeaway",
+    "startSec": 354
+   }
+  ],
+  "sourceHash": "ee7445efefa18cdf6ffe7a8a081dbe46d64f4828d71e05ef1c46d76001009f4b"
+ },
+ {
+  "sectionId": "molecular-cell",
+  "unitId": "mc31-mechanotransduction-tissue",
+  "tier": "deep",
+  "durationSec": 1180,
+  "bytes": 25756840,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 326
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 488
+   },
+   {
+    "title": "Worked reasoning",
+    "startSec": 713
+   },
+   {
+    "title": "Common errors",
+    "startSec": 988
+   }
+  ],
+  "sourceHash": "ee7445efefa18cdf6ffe7a8a081dbe46d64f4828d71e05ef1c46d76001009f4b"
+ },
+ {
+  "sectionId": "molecular-cell",
+  "unitId": "mc32-quantitative-cell-scales",
+  "tier": "short",
+  "durationSec": 484,
+  "bytes": 10708216,
+  "chapters": [
+   {
+    "title": "Core idea",
+    "startSec": 0
+   },
+   {
+    "title": "Takeaway",
+    "startSec": 331
+   }
+  ],
+  "sourceHash": "fec354f2ba89668f5a47fe38a36b47d1a30dca4f751134a04ab879023c225800"
+ },
+ {
+  "sectionId": "molecular-cell",
+  "unitId": "mc32-quantitative-cell-scales",
+  "tier": "deep",
+  "durationSec": 1197,
+  "bytes": 26307149,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 330
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 499
+   },
+   {
+    "title": "Worked reasoning",
+    "startSec": 681
+   },
+   {
+    "title": "Common errors",
+    "startSec": 950
+   }
+  ],
+  "sourceHash": "fec354f2ba89668f5a47fe38a36b47d1a30dca4f751134a04ab879023c225800"
+ },
+ {
+  "sectionId": "molecular-cell",
+  "unitId": "mc33-imaging-measuring-cells",
+  "tier": "short",
+  "durationSec": 489,
+  "bytes": 10836248,
+  "chapters": [
+   {
+    "title": "Core idea",
+    "startSec": 0
+   },
+   {
+    "title": "Takeaway",
+    "startSec": 337
+   }
+  ],
+  "sourceHash": "2ce73fa91c46a15421708f15f00d6136b70f32042fe5d074405690fae8517a9f"
+ },
+ {
+  "sectionId": "molecular-cell",
+  "unitId": "mc33-imaging-measuring-cells",
+  "tier": "deep",
+  "durationSec": 1224,
+  "bytes": 26662544,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 397
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 542
+   },
+   {
+    "title": "Worked reasoning",
+    "startSec": 781
+   },
+   {
+    "title": "Common errors",
+    "startSec": 1067
+   }
+  ],
+  "sourceHash": "2ce73fa91c46a15421708f15f00d6136b70f32042fe5d074405690fae8517a9f"
+ },
+ {
+  "sectionId": "molecular-cell",
+  "unitId": "mc34-modeling-networks-noise",
+  "tier": "short",
+  "durationSec": 490,
+  "bytes": 10937869,
+  "chapters": [
+   {
+    "title": "Core idea",
+    "startSec": 0
+   },
+   {
+    "title": "Takeaway",
+    "startSec": 318
+   }
+  ],
+  "sourceHash": "f683f3e2d1f9824806930a9d7f603fe5396e515c67c359c754f5d4374d857c58"
+ },
+ {
+  "sectionId": "molecular-cell",
+  "unitId": "mc34-modeling-networks-noise",
+  "tier": "deep",
+  "durationSec": 1166,
+  "bytes": 25850461,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 335
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 478
+   },
+   {
+    "title": "Worked reasoning",
+    "startSec": 690
+   },
+   {
+    "title": "Common errors",
+    "startSec": 983
+   }
+  ],
+  "sourceHash": "f683f3e2d1f9824806930a9d7f603fe5396e515c67c359c754f5d4374d857c58"
+ },
+ {
+  "sectionId": "foundations",
+  "unitId": "measurement-assays",
+  "tier": "short",
+  "durationSec": 502,
+  "bytes": 11130178,
+  "chapters": [
+   {
+    "title": "The question",
+    "startSec": 0
+   },
+   {
+    "title": "Core mechanism",
+    "startSec": 120
+   },
+   {
+    "title": "A second mechanism",
+    "startSec": 184
+   },
+   {
+    "title": "The quantitative picture",
+    "startSec": 219
+   },
+   {
+    "title": "Working with quantities",
+    "startSec": 255
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 289
+   },
+   {
+    "title": "Takeaway",
+    "startSec": 321
+   }
+  ],
+  "sourceHash": "edc132700e1e52d98bbec2a6f86c2fb5105aeb6efe3960c4d5b3b217fe9f10e8"
+ },
+ {
+  "sectionId": "foundations",
+  "unitId": "measurement-assays",
+  "tier": "deep",
+  "durationSec": 1164,
+  "bytes": 25702551,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "The quantitative picture",
+    "startSec": 342
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 542
+   },
+   {
+    "title": "Worked reasoning",
+    "startSec": 714
+   },
+   {
+    "title": "Common errors",
+    "startSec": 956
+   }
+  ],
+  "sourceHash": "edc132700e1e52d98bbec2a6f86c2fb5105aeb6efe3960c4d5b3b217fe9f10e8"
+ },
+ {
+  "sectionId": "neuroscience",
+  "unitId": "measuring-manipulating-circuits",
+  "tier": "short",
+  "durationSec": 480,
+  "bytes": 10651560,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Core mechanism",
+    "startSec": 102
+   },
+   {
+    "title": "Quantities and limits",
+    "startSec": 248
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 430
+   }
+  ],
+  "sourceHash": "dda72756b1b080a2eaa775bae91f209b1a75dcd582ed4d34669c5199551dd328"
+ },
+ {
+  "sectionId": "neuroscience",
+  "unitId": "measuring-manipulating-circuits",
+  "tier": "deep",
+  "durationSec": 1181,
+  "bytes": 26084968,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 100
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 424
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 678
+   },
+   {
+    "title": "Common errors",
+    "startSec": 900
+   },
+   {
+    "title": "Worked example",
+    "startSec": 1060
+   }
+  ],
+  "sourceHash": "dda72756b1b080a2eaa775bae91f209b1a75dcd582ed4d34669c5199551dd328"
+ },
+ {
+  "sectionId": "neuroscience",
+  "unitId": "membrane-potential",
+  "tier": "short",
+  "durationSec": 445,
+  "bytes": 9817971,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Core mechanism",
+    "startSec": 87
+   },
+   {
+    "title": "Quantities and limits",
+    "startSec": 233
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 378
+   }
+  ],
+  "sourceHash": "1324542fef2e7d5c2d018705a68b2faec121491834953c95c8792d4df22bb9b1"
+ },
+ {
+  "sectionId": "neuroscience",
+  "unitId": "membrane-potential",
+  "tier": "deep",
+  "durationSec": 1134,
+  "bytes": 24823400,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 113
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 396
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 558
+   },
+   {
+    "title": "Common errors",
+    "startSec": 801
+   },
+   {
+    "title": "Worked example",
+    "startSec": 981
+   }
+  ],
+  "sourceHash": "1324542fef2e7d5c2d018705a68b2faec121491834953c95c8792d4df22bb9b1"
+ },
+ {
+  "sectionId": "evolution-ecology",
+  "unitId": "metapopulations-landscape",
+  "tier": "short",
+  "durationSec": 430,
+  "bytes": 9443811,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 59
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 186
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 227
+   },
+   {
+    "title": "Common errors",
+    "startSec": 302
+   },
+   {
+    "title": "Practice",
+    "startSec": 344
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 380
+   }
+  ],
+  "sourceHash": "9a949cffa44a38aa5e12c5246b4343f12adafcb7b264819a3cd2aa9fa4e6acbe"
+ },
+ {
+  "sectionId": "evolution-ecology",
+  "unitId": "metapopulations-landscape",
+  "tier": "deep",
+  "durationSec": 1202,
+  "bytes": 26163760,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 117
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 511
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 746
+   },
+   {
+    "title": "Common errors",
+    "startSec": 935
+   },
+   {
+    "title": "Worked example",
+    "startSec": 1076
+   }
+  ],
+  "sourceHash": "9a949cffa44a38aa5e12c5246b4343f12adafcb7b264819a3cd2aa9fa4e6acbe"
+ },
+ {
+  "sectionId": "micro-immuno",
+  "unitId": "microbial-growth-kinetics",
+  "tier": "short",
+  "durationSec": 516,
+  "bytes": 11097583,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Core ideas",
+    "startSec": 137
+   }
+  ],
+  "sourceHash": "4ab39dbe4bf0913b1bc22e4922be3766289ca0f4aee08aff3b38d445451040ef"
+ },
+ {
+  "sectionId": "micro-immuno",
+  "unitId": "microbial-growth-kinetics",
+  "tier": "deep",
+  "durationSec": 1219,
+  "bytes": 25897632,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 523
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 889
+   },
+   {
+    "title": "Common errors",
+    "startSec": 1030
+   }
+  ],
+  "sourceHash": "4ab39dbe4bf0913b1bc22e4922be3766289ca0f4aee08aff3b38d445451040ef"
+ },
+ {
+  "sectionId": "micro-immuno",
+  "unitId": "microbial-metabolism-energy",
+  "tier": "short",
+  "durationSec": 512,
+  "bytes": 11118579,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Core ideas",
+    "startSec": 152
+   }
+  ],
+  "sourceHash": "70320abead4516ced440f0cc824ca368f92792c9adeb09f6896c0508de4aae6f"
+ },
+ {
+  "sectionId": "micro-immuno",
+  "unitId": "microbial-metabolism-energy",
+  "tier": "deep",
+  "durationSec": 1173,
+  "bytes": 25098177,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 618
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 866
+   },
+   {
+    "title": "Common errors",
+    "startSec": 1004
+   }
+  ],
+  "sourceHash": "70320abead4516ced440f0cc824ca368f92792c9adeb09f6896c0508de4aae6f"
+ },
+ {
+  "sectionId": "micro-immuno",
+  "unitId": "microbial-world-germ-theory",
+  "tier": "short",
+  "durationSec": 498,
+  "bytes": 10554336,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Core ideas",
+    "startSec": 175
+   }
+  ],
+  "sourceHash": "fe9a1ac60f22d137f941806a8d535667df946287b145a6c5de7ae09756771250"
+ },
+ {
+  "sectionId": "micro-immuno",
+  "unitId": "microbial-world-germ-theory",
+  "tier": "deep",
+  "durationSec": 1186,
+  "bytes": 25191793,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 512
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 811
+   },
+   {
+    "title": "Common errors",
+    "startSec": 1005
+   }
+  ],
+  "sourceHash": "fe9a1ac60f22d137f941806a8d535667df946287b145a6c5de7ae09756771250"
+ },
+ {
+  "sectionId": "micro-immuno",
+  "unitId": "microbiome-measurement-causality",
+  "tier": "short",
+  "durationSec": 460,
+  "bytes": 9995722,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 155
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 271
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 310
+   },
+   {
+    "title": "Common errors",
+    "startSec": 432
+   }
+  ],
+  "sourceHash": "26bb665798bcbae2d63f7fb9af474d3d53185c155ed201949b7991872b52a03e"
+ },
+ {
+  "sectionId": "micro-immuno",
+  "unitId": "microbiome-measurement-causality",
+  "tier": "deep",
+  "durationSec": 1154,
+  "bytes": 24406914,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 155
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 585
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 791
+   },
+   {
+    "title": "Common errors",
+    "startSec": 999
+   }
+  ],
+  "sourceHash": "26bb665798bcbae2d63f7fb9af474d3d53185c155ed201949b7991872b52a03e"
+ },
+ {
+  "sectionId": "physiology",
+  "unitId": "microcirculation-fluid-exchange",
+  "tier": "short",
+  "durationSec": 528,
+  "bytes": 11244394,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Core mechanism",
+    "startSec": 122
+   },
+   {
+    "title": "Quantities and limits",
+    "startSec": 383
+   }
+  ],
+  "sourceHash": "ddb37de6dcdd020deda474eae720f9bbef02512acc3850426ec62886ed49b6ec"
+ },
+ {
+  "sectionId": "physiology",
+  "unitId": "microcirculation-fluid-exchange",
+  "tier": "deep",
+  "durationSec": 1396,
+  "bytes": 29502713,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 531
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 825
+   },
+   {
+    "title": "Common errors",
+    "startSec": 1025
+   }
+  ],
+  "sourceHash": "ddb37de6dcdd020deda474eae720f9bbef02512acc3850426ec62886ed49b6ec"
+ },
+ {
+  "sectionId": "foundations",
+  "unitId": "microscopy-imaging",
+  "tier": "short",
+  "durationSec": 491,
+  "bytes": 11042640,
+  "chapters": [
+   {
+    "title": "The question",
+    "startSec": 0
+   },
+   {
+    "title": "Core mechanism",
+    "startSec": 109
+   },
+   {
+    "title": "A second mechanism",
+    "startSec": 167
+   },
+   {
+    "title": "The quantitative picture",
+    "startSec": 199
+   },
+   {
+    "title": "Working with quantities",
+    "startSec": 232
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 279
+   },
+   {
+    "title": "Takeaway",
+    "startSec": 323
+   }
+  ],
+  "sourceHash": "b9030df8e86860c909e67d463d24d609e6f1fa99e63bb71ffeb8079e647da854"
+ },
+ {
+  "sectionId": "foundations",
+  "unitId": "microscopy-imaging",
+  "tier": "deep",
+  "durationSec": 1160,
+  "bytes": 25665622,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "The quantitative picture",
+    "startSec": 333
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 500
+   },
+   {
+    "title": "Worked reasoning",
+    "startSec": 694
+   },
+   {
+    "title": "Common errors",
+    "startSec": 943
+   }
+  ],
+  "sourceHash": "b9030df8e86860c909e67d463d24d609e6f1fa99e63bb71ffeb8079e647da854"
+ },
+ {
+  "sectionId": "evolution-ecology",
+  "unitId": "molecular-evolution-neutral",
+  "tier": "short",
+  "durationSec": 439,
+  "bytes": 9734711,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanism",
+    "startSec": 113
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 220
+   },
+   {
+    "title": "Evidence",
+    "startSec": 260
+   },
+   {
+    "title": "Limits",
+    "startSec": 340
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 379
+   }
+  ],
+  "sourceHash": "017190dfcde0fb527d3a7b43dcec810b14d945c3d3de06c10691859761f654eb"
+ },
+ {
+  "sectionId": "evolution-ecology",
+  "unitId": "molecular-evolution-neutral",
+  "tier": "deep",
+  "durationSec": 1226,
+  "bytes": 26005526,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanism",
+    "startSec": 103
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 497
+   },
+   {
+    "title": "Evidence",
+    "startSec": 728
+   },
+   {
+    "title": "Common errors",
+    "startSec": 892
+   },
+   {
+    "title": "Worked example",
+    "startSec": 1102
+   }
+  ],
+  "sourceHash": "017190dfcde0fb527d3a7b43dcec810b14d945c3d3de06c10691859761f654eb"
+ },
+ {
+  "sectionId": "neuroscience",
+  "unitId": "motivation-reward",
+  "tier": "short",
+  "durationSec": 476,
+  "bytes": 10622451,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Core mechanism",
+    "startSec": 46
+   },
+   {
+    "title": "Quantities and limits",
+    "startSec": 248
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 417
+   }
+  ],
+  "sourceHash": "a9e122206ce609efec0adc746dfa584ee37a86ecf9fc770fd80b07e6eb4fab6e"
+ },
+ {
+  "sectionId": "neuroscience",
+  "unitId": "motivation-reward",
+  "tier": "deep",
+  "durationSec": 1182,
+  "bytes": 25925849,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 114
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 488
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 628
+   },
+   {
+    "title": "Common errors",
+    "startSec": 877
+   },
+   {
+    "title": "Worked example",
+    "startSec": 1047
+   }
+  ],
+  "sourceHash": "a9e122206ce609efec0adc746dfa584ee37a86ecf9fc770fd80b07e6eb4fab6e"
+ },
+ {
+  "sectionId": "neuroscience",
+  "unitId": "motor-systems",
+  "tier": "short",
+  "durationSec": 434,
+  "bytes": 9679087,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Core mechanism",
+    "startSec": 124
+   },
+   {
+    "title": "Quantities and limits",
+    "startSec": 269
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 411
+   }
+  ],
+  "sourceHash": "2f17e7fa7c5f8930611529e6985fb1808b3a315761f1f1dd0113d1db7bd83396"
+ },
+ {
+  "sectionId": "neuroscience",
+  "unitId": "motor-systems",
+  "tier": "deep",
+  "durationSec": 1122,
+  "bytes": 24510183,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 101
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 382
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 565
+   },
+   {
+    "title": "Common errors",
+    "startSec": 805
+   },
+   {
+    "title": "Worked example",
+    "startSec": 1002
+   }
+  ],
+  "sourceHash": "2f17e7fa7c5f8930611529e6985fb1808b3a315761f1f1dd0113d1db7bd83396"
+ },
+ {
+  "sectionId": "physiology",
+  "unitId": "motor-units-locomotion",
+  "tier": "short",
+  "durationSec": 432,
+  "bytes": 9364098,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Short lecture",
+    "startSec": 124
+   }
+  ],
+  "sourceHash": "eb55a4122c0467790eb78e650417f0aed41bfa9c4b0a9106f168243b77291a38"
+ },
+ {
+  "sectionId": "physiology",
+  "unitId": "motor-units-locomotion",
+  "tier": "deep",
+  "durationSec": 1181,
+  "bytes": 25109790,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 394
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 686
+   },
+   {
+    "title": "Common errors",
+    "startSec": 886
+   }
+  ],
+  "sourceHash": "eb55a4122c0467790eb78e650417f0aed41bfa9c4b0a9106f168243b77291a38"
+ },
+ {
+  "sectionId": "foundations",
+  "unitId": "multiplicity-bayesian-reasoning",
+  "tier": "short",
+  "durationSec": 478,
+  "bytes": 10761630,
+  "chapters": [
+   {
+    "title": "The question",
+    "startSec": 0
+   },
+   {
+    "title": "Core mechanism",
+    "startSec": 98
+   },
+   {
+    "title": "A second mechanism",
+    "startSec": 129
+   },
+   {
+    "title": "The quantitative picture",
+    "startSec": 164
+   },
+   {
+    "title": "Working with quantities",
+    "startSec": 242
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 302
+   },
+   {
+    "title": "Takeaway",
+    "startSec": 325
+   }
+  ],
+  "sourceHash": "46f31964a5c2d0fed68a455240285da6529724d155508bc19777b854010754cc"
+ },
+ {
+  "sectionId": "foundations",
+  "unitId": "multiplicity-bayesian-reasoning",
+  "tier": "deep",
+  "durationSec": 1142,
+  "bytes": 25295697,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "The quantitative picture",
+    "startSec": 284
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 523
+   },
+   {
+    "title": "Worked reasoning",
+    "startSec": 691
+   },
+   {
+    "title": "Common errors",
+    "startSec": 905
+   }
+  ],
+  "sourceHash": "46f31964a5c2d0fed68a455240285da6529724d155508bc19777b854010754cc"
+ },
+ {
+  "sectionId": "evolution-ecology",
+  "unitId": "mutualism-food-webs",
+  "tier": "short",
+  "durationSec": 432,
+  "bytes": 9674161,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 53
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 139
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 189
+   },
+   {
+    "title": "Common errors",
+    "startSec": 260
+   },
+   {
+    "title": "Practice",
+    "startSec": 302
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 376
+   }
+  ],
+  "sourceHash": "e1c3eb2a00065a0f14d0cfbb03ef7dc1aeb36aa2ff7290ceb6d46d1305973eb9"
+ },
+ {
+  "sectionId": "evolution-ecology",
+  "unitId": "mutualism-food-webs",
+  "tier": "deep",
+  "durationSec": 1165,
+  "bytes": 24954171,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 106
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 478
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 711
+   },
+   {
+    "title": "Common errors",
+    "startSec": 874
+   },
+   {
+    "title": "Worked example",
+    "startSec": 1048
+   }
+  ],
+  "sourceHash": "e1c3eb2a00065a0f14d0cfbb03ef7dc1aeb36aa2ff7290ceb6d46d1305973eb9"
+ },
+ {
+  "sectionId": "evolution-ecology",
+  "unitId": "natural-selection-fitness",
+  "tier": "short",
+  "durationSec": 446,
+  "bytes": 9922726,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanism",
+    "startSec": 104
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 178
+   },
+   {
+    "title": "Evidence",
+    "startSec": 240
+   },
+   {
+    "title": "Limits",
+    "startSec": 303
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 357
+   }
+  ],
+  "sourceHash": "ebbdb4f22047fce5838930208f9dedfc011f17e7513e0e08932c3e4bc0d09a16"
+ },
+ {
+  "sectionId": "evolution-ecology",
+  "unitId": "natural-selection-fitness",
+  "tier": "deep",
+  "durationSec": 1199,
+  "bytes": 25978964,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanism",
+    "startSec": 97
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 459
+   },
+   {
+    "title": "Evidence",
+    "startSec": 699
+   },
+   {
+    "title": "Common errors",
+    "startSec": 914
+   },
+   {
+    "title": "Worked example",
+    "startSec": 1078
+   }
+  ],
+  "sourceHash": "ebbdb4f22047fce5838930208f9dedfc011f17e7513e0e08932c3e4bc0d09a16"
+ },
+ {
+  "sectionId": "neuroscience",
+  "unitId": "nervous-system-development",
+  "tier": "short",
+  "durationSec": 451,
+  "bytes": 10142159,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Core mechanism",
+    "startSec": 79
+   },
+   {
+    "title": "Quantities and limits",
+    "startSec": 202
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 372
+   }
+  ],
+  "sourceHash": "ad513eef7230bb50d00e878d5503169fab5e096af3ca63d9ce00ea5bfcb70f15"
+ },
+ {
+  "sectionId": "neuroscience",
+  "unitId": "nervous-system-development",
+  "tier": "deep",
+  "durationSec": 1108,
+  "bytes": 24243138,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 98
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 354
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 566
+   },
+   {
+    "title": "Common errors",
+    "startSec": 803
+   },
+   {
+    "title": "Worked example",
+    "startSec": 989
+   }
+  ],
+  "sourceHash": "ad513eef7230bb50d00e878d5503169fab5e096af3ca63d9ce00ea5bfcb70f15"
+ },
+ {
+  "sectionId": "neuroscience",
+  "unitId": "neural-circuits-coding",
+  "tier": "short",
+  "durationSec": 478,
+  "bytes": 10730531,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Core mechanism",
+    "startSec": 84
+   },
+   {
+    "title": "Quantities and limits",
+    "startSec": 272
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 410
+   }
+  ],
+  "sourceHash": "03e53bb5786ae3fe2a8922487d1819df5289387ccddda56529d6c5f21c91c5d9"
+ },
+ {
+  "sectionId": "neuroscience",
+  "unitId": "neural-circuits-coding",
+  "tier": "deep",
+  "durationSec": 1114,
+  "bytes": 24416767,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 105
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 428
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 643
+   },
+   {
+    "title": "Common errors",
+    "startSec": 837
+   },
+   {
+    "title": "Worked example",
+    "startSec": 988
+   }
+  ],
+  "sourceHash": "03e53bb5786ae3fe2a8922487d1819df5289387ccddda56529d6c5f21c91c5d9"
+ },
+ {
+  "sectionId": "neuroscience",
+  "unitId": "neuron-cell-biology",
+  "tier": "short",
+  "durationSec": 464,
+  "bytes": 10262192,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Core mechanism",
+    "startSec": 94
+   },
+   {
+    "title": "Quantities and limits",
+    "startSec": 236
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 389
+   }
+  ],
+  "sourceHash": "4790a30412c70cb2cc46f8d9a46dd2e6674570a1d41844514e639b767cb0144d"
+ },
+ {
+  "sectionId": "neuroscience",
+  "unitId": "neuron-cell-biology",
+  "tier": "deep",
+  "durationSec": 1128,
+  "bytes": 24419477,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 111
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 417
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 555
+   },
+   {
+    "title": "Common errors",
+    "startSec": 813
+   },
+   {
+    "title": "Worked example",
+    "startSec": 1011
+   }
+  ],
+  "sourceHash": "4790a30412c70cb2cc46f8d9a46dd2e6674570a1d41844514e639b767cb0144d"
+ },
+ {
+  "sectionId": "neuroscience",
+  "unitId": "neurotransmitters-modulators",
+  "tier": "short",
+  "durationSec": 435,
+  "bytes": 9786369,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Core mechanism",
+    "startSec": 116
+   },
+   {
+    "title": "Quantities and limits",
+    "startSec": 242
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 391
+   }
+  ],
+  "sourceHash": "70a0e386242b0a6479e042af86f44707a908774639c74ce6e939db4bde3446b6"
+ },
+ {
+  "sectionId": "neuroscience",
+  "unitId": "neurotransmitters-modulators",
+  "tier": "deep",
+  "durationSec": 1114,
+  "bytes": 24294930,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 103
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 369
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 557
+   },
+   {
+    "title": "Common errors",
+    "startSec": 820
+   },
+   {
+    "title": "Worked example",
+    "startSec": 1005
+   }
+  ],
+  "sourceHash": "70a0e386242b0a6479e042af86f44707a908774639c74ce6e939db4bde3446b6"
+ },
+ {
+  "sectionId": "physiology",
+  "unitId": "nutrient-absorption-liver-integration",
+  "tier": "short",
+  "durationSec": 450,
+  "bytes": 9719197,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Short lecture",
+    "startSec": 118
+   }
+  ],
+  "sourceHash": "78fc353b8379b2f10866324cff9976b4b1ee083345a9d6621080572082033a9f"
+ },
+ {
+  "sectionId": "physiology",
+  "unitId": "nutrient-absorption-liver-integration",
+  "tier": "deep",
+  "durationSec": 1225,
+  "bytes": 26140709,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 397
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 722
+   },
+   {
+    "title": "Common errors",
+    "startSec": 930
+   }
+  ],
+  "sourceHash": "78fc353b8379b2f10866324cff9976b4b1ee083345a9d6621080572082033a9f"
+ },
+ {
+  "sectionId": "evolution-ecology",
+  "unitId": "origin-of-life-research",
+  "tier": "short",
+  "durationSec": 422,
+  "bytes": 9377563,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 52
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 148
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 192
+   },
+   {
+    "title": "Common errors",
+    "startSec": 286
+   },
+   {
+    "title": "Practice",
+    "startSec": 328
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 369
+   }
+  ],
+  "sourceHash": "bbdb60d77fd420ec1fece3885efaa2842e19fafe01b1c61fcc6b5fb8140f03ef"
+ },
+ {
+  "sectionId": "evolution-ecology",
+  "unitId": "origin-of-life-research",
+  "tier": "deep",
+  "durationSec": 1207,
+  "bytes": 26212561,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 131
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 481
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 715
+   },
+   {
+    "title": "Common errors",
+    "startSec": 909
+   },
+   {
+    "title": "Worked example",
+    "startSec": 1085
+   }
+  ],
+  "sourceHash": "bbdb60d77fd420ec1fece3885efaa2842e19fafe01b1c61fcc6b5fb8140f03ef"
+ },
+ {
+  "sectionId": "physiology",
+  "unitId": "phloem-source-sink-nutrition",
+  "tier": "short",
+  "durationSec": 482,
+  "bytes": 10512836,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 122
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 257
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 344
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 433
+   }
+  ],
+  "sourceHash": "a6dfc9aed1c028105f64d6377335e7cd9155c5845b65538196a31b9eb624e7a4"
+ },
+ {
+  "sectionId": "physiology",
+  "unitId": "phloem-source-sink-nutrition",
+  "tier": "deep",
+  "durationSec": 1200,
+  "bytes": 25874688,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 445
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 695
+   },
+   {
+    "title": "Common errors",
+    "startSec": 879
+   }
+  ],
+  "sourceHash": "a6dfc9aed1c028105f64d6377335e7cd9155c5845b65538196a31b9eb624e7a4"
+ },
+ {
+  "sectionId": "physiology",
+  "unitId": "photosynthesis-in-situ",
+  "tier": "short",
+  "durationSec": 498,
+  "bytes": 10637303,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 126
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 268
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 360
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 407
+   }
+  ],
+  "sourceHash": "fcfe3a6cadb9c2c5e81e176bdfa89ebbed2e1515452c1ce6899f9e76e579446c"
+ },
+ {
+  "sectionId": "physiology",
+  "unitId": "photosynthesis-in-situ",
+  "tier": "deep",
+  "durationSec": 1265,
+  "bytes": 27002212,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 437
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 741
+   },
+   {
+    "title": "Common errors",
+    "startSec": 933
+   }
+  ],
+  "sourceHash": "fcfe3a6cadb9c2c5e81e176bdfa89ebbed2e1515452c1ce6899f9e76e579446c"
+ },
+ {
+  "sectionId": "evolution-ecology",
+  "unitId": "phylogenetics-reading-trees",
+  "tier": "short",
+  "durationSec": 392,
+  "bytes": 8695114,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanism",
+    "startSec": 102
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 177
+   },
+   {
+    "title": "Evidence",
+    "startSec": 222
+   },
+   {
+    "title": "Limits",
+    "startSec": 275
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 335
+   }
+  ],
+  "sourceHash": "03fa5e22ac059fe4c7c0e6c62faeb5bb754beda723f4923ee688728568890fb9"
+ },
+ {
+  "sectionId": "evolution-ecology",
+  "unitId": "phylogenetics-reading-trees",
+  "tier": "deep",
+  "durationSec": 1158,
+  "bytes": 25019893,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanism",
+    "startSec": 103
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 452
+   },
+   {
+    "title": "Evidence",
+    "startSec": 663
+   },
+   {
+    "title": "Common errors",
+    "startSec": 837
+   },
+   {
+    "title": "Worked example",
+    "startSec": 1043
+   }
+  ],
+  "sourceHash": "03fa5e22ac059fe4c7c0e6c62faeb5bb754beda723f4923ee688728568890fb9"
+ },
+ {
+  "sectionId": "evolution-ecology",
+  "unitId": "phylogenomics-comparative",
+  "tier": "short",
+  "durationSec": 401,
+  "bytes": 9080828,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 66
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 145
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 182
+   },
+   {
+    "title": "Common errors",
+    "startSec": 286
+   },
+   {
+    "title": "Closing",
+    "startSec": 318
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 340
+   }
+  ],
+  "sourceHash": "6df815bac22fd745e9ed8634acdb3c8a36b31a3ec0c0467a6d691af5f5cfe8e0"
+ },
+ {
+  "sectionId": "evolution-ecology",
+  "unitId": "phylogenomics-comparative",
+  "tier": "deep",
+  "durationSec": 1198,
+  "bytes": 26200690,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 127
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 532
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 765
+   },
+   {
+    "title": "Common errors",
+    "startSec": 926
+   },
+   {
+    "title": "Worked example",
+    "startSec": 1078
+   }
+  ],
+  "sourceHash": "6df815bac22fd745e9ed8634acdb3c8a36b31a3ec0c0467a6d691af5f5cfe8e0"
+ },
+ {
+  "sectionId": "evolution-ecology",
+  "unitId": "phylogeny-inference-models",
+  "tier": "short",
+  "durationSec": 426,
+  "bytes": 9466477,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanism",
+    "startSec": 107
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 189
+   },
+   {
+    "title": "Evidence",
+    "startSec": 251
+   },
+   {
+    "title": "Limits",
+    "startSec": 313
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 346
+   }
+  ],
+  "sourceHash": "e51ef841c72951ee7f82c70d7d15e2cc28e9056d6302571875ab2565f702ed55"
+ },
+ {
+  "sectionId": "evolution-ecology",
+  "unitId": "phylogeny-inference-models",
+  "tier": "deep",
+  "durationSec": 1204,
+  "bytes": 25972986,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanism",
+    "startSec": 94
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 445
+   },
+   {
+    "title": "Evidence",
+    "startSec": 690
+   },
+   {
+    "title": "Common errors",
+    "startSec": 881
+   },
+   {
+    "title": "Worked example",
+    "startSec": 1085
+   }
+  ],
+  "sourceHash": "e51ef841c72951ee7f82c70d7d15e2cc28e9056d6302571875ab2565f702ed55"
+ },
+ {
+  "sectionId": "physiology",
+  "unitId": "plant-hormone-signals",
+  "tier": "short",
+  "durationSec": 480,
+  "bytes": 10514056,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 130
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 227
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 317
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 385
+   }
+  ],
+  "sourceHash": "07e61c2b6f30214583df142f0fdafff65ab95b0ccec674de3dcc25ec63660586"
+ },
+ {
+  "sectionId": "physiology",
+  "unitId": "plant-hormone-signals",
+  "tier": "deep",
+  "durationSec": 1238,
+  "bytes": 25975311,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 397
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 723
+   },
+   {
+    "title": "Common errors",
+    "startSec": 931
+   }
+  ],
+  "sourceHash": "07e61c2b6f30214583df142f0fdafff65ab95b0ccec674de3dcc25ec63660586"
+ },
+ {
+  "sectionId": "physiology",
+  "unitId": "plant-water-relations-xylem",
+  "tier": "short",
+  "durationSec": 466,
+  "bytes": 10088546,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 120
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 222
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 326
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 413
+   }
+  ],
+  "sourceHash": "8a71e2a59e981d862aab0126e481de345ba54823780c2307365cf8c11b732b89"
+ },
+ {
+  "sectionId": "physiology",
+  "unitId": "plant-water-relations-xylem",
+  "tier": "deep",
+  "durationSec": 1202,
+  "bytes": 25812818,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 391
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 719
+   },
+   {
+    "title": "Common errors",
+    "startSec": 910
+   }
+  ],
+  "sourceHash": "8a71e2a59e981d862aab0126e481de345ba54823780c2307365cf8c11b732b89"
+ },
+ {
+  "sectionId": "evolution-ecology",
+  "unitId": "population-genetics-drift",
+  "tier": "short",
+  "durationSec": 470,
+  "bytes": 10297722,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanism",
+    "startSec": 136
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 248
+   },
+   {
+    "title": "Evidence",
+    "startSec": 287
+   },
+   {
+    "title": "Limits",
+    "startSec": 343
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 382
+   }
+  ],
+  "sourceHash": "8e7cb8e63c1391467136cc6ec0016ceb3bcfd69873e24883cbbaef215d50473e"
+ },
+ {
+  "sectionId": "evolution-ecology",
+  "unitId": "population-genetics-drift",
+  "tier": "deep",
+  "durationSec": 1195,
+  "bytes": 25725460,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanism",
+    "startSec": 111
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 497
+   },
+   {
+    "title": "Evidence",
+    "startSec": 711
+   },
+   {
+    "title": "Common errors",
+    "startSec": 904
+   },
+   {
+    "title": "Worked example",
+    "startSec": 1060
+   }
+  ],
+  "sourceHash": "8e7cb8e63c1391467136cc6ec0016ceb3bcfd69873e24883cbbaef215d50473e"
+ },
+ {
+  "sectionId": "evolution-ecology",
+  "unitId": "population-growth-regulation",
+  "tier": "short",
+  "durationSec": 438,
+  "bytes": 9743561,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 57
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 144
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 224
+   },
+   {
+    "title": "Common errors",
+    "startSec": 307
+   },
+   {
+    "title": "Practice",
+    "startSec": 348
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 387
+   }
+  ],
+  "sourceHash": "585ae0a65147bf3a2781a8f05cd2040768cabf0d4f686a62636c938aba94127c"
+ },
+ {
+  "sectionId": "evolution-ecology",
+  "unitId": "population-growth-regulation",
+  "tier": "deep",
+  "durationSec": 1177,
+  "bytes": 25627116,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 121
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 446
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 717
+   },
+   {
+    "title": "Common errors",
+    "startSec": 917
+   },
+   {
+    "title": "Worked example",
+    "startSec": 1060
+   }
+  ],
+  "sourceHash": "585ae0a65147bf3a2781a8f05cd2040768cabf0d4f686a62636c938aba94127c"
+ },
+ {
+  "sectionId": "evolution-ecology",
+  "unitId": "population-structure-coalescent",
+  "tier": "short",
+  "durationSec": 446,
+  "bytes": 9821508,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanism",
+    "startSec": 108
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 186
+   },
+   {
+    "title": "Evidence",
+    "startSec": 236
+   },
+   {
+    "title": "Limits",
+    "startSec": 339
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 377
+   }
+  ],
+  "sourceHash": "6b42a56ed84ca3f7b592d39d91f8e68e7dae3718ce365b96a844b07013681524"
+ },
+ {
+  "sectionId": "evolution-ecology",
+  "unitId": "population-structure-coalescent",
+  "tier": "deep",
+  "durationSec": 1221,
+  "bytes": 26254875,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanism",
+    "startSec": 124
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 495
+   },
+   {
+    "title": "Evidence",
+    "startSec": 727
+   },
+   {
+    "title": "Common errors",
+    "startSec": 936
+   },
+   {
+    "title": "Worked example",
+    "startSec": 1120
+   }
+  ],
+  "sourceHash": "6b42a56ed84ca3f7b592d39d91f8e68e7dae3718ce365b96a844b07013681524"
+ },
+ {
+  "sectionId": "physiology",
+  "unitId": "potassium-acid-base-renal-endocrine",
+  "tier": "short",
+  "durationSec": 444,
+  "bytes": 9693700,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Short lecture",
+    "startSec": 113
+   }
+  ],
+  "sourceHash": "dd8741d18325219c692adc877c559616f415e850d941cf3438f8ea2de4bc029e"
+ },
+ {
+  "sectionId": "physiology",
+  "unitId": "potassium-acid-base-renal-endocrine",
+  "tier": "deep",
+  "durationSec": 1258,
+  "bytes": 26865839,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 427
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 715
+   },
+   {
+    "title": "Common errors",
+    "startSec": 922
+   }
+  ],
+  "sourceHash": "dd8741d18325219c692adc877c559616f415e850d941cf3438f8ea2de4bc029e"
+ },
+ {
+  "sectionId": "evolution-ecology",
+  "unitId": "predation-parasitism-disease",
+  "tier": "short",
+  "durationSec": 520,
+  "bytes": 11363242,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 110
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 232
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 286
+   },
+   {
+    "title": "Common errors",
+    "startSec": 368
+   },
+   {
+    "title": "Practice",
+    "startSec": 410
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 454
+   }
+  ],
+  "sourceHash": "f855e31fa43876ec530b5f7e83f54a8416faf1d9d56ae054f8a1d299881ae908"
+ },
+ {
+  "sectionId": "evolution-ecology",
+  "unitId": "predation-parasitism-disease",
+  "tier": "deep",
+  "durationSec": 1200,
+  "bytes": 26080028,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 115
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 482
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 745
+   },
+   {
+    "title": "Common errors",
+    "startSec": 920
+   },
+   {
+    "title": "Worked example",
+    "startSec": 1077
+   }
+  ],
+  "sourceHash": "f855e31fa43876ec530b5f7e83f54a8416faf1d9d56ae054f8a1d299881ae908"
+ },
+ {
+  "sectionId": "foundations",
+  "unitId": "probability-distributions",
+  "tier": "short",
+  "durationSec": 504,
+  "bytes": 11339081,
+  "chapters": [
+   {
+    "title": "The question",
+    "startSec": 0
+   },
+   {
+    "title": "Core mechanism",
+    "startSec": 98
+   },
+   {
+    "title": "A second mechanism",
+    "startSec": 135
+   },
+   {
+    "title": "The quantitative picture",
+    "startSec": 195
+   },
+   {
+    "title": "Working with quantities",
+    "startSec": 260
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 297
+   },
+   {
+    "title": "Takeaway",
+    "startSec": 332
+   }
+  ],
+  "sourceHash": "0458f14591fb9d31929fc7748915433522bf9d83d7ff590534d3d72efd93ff6d"
+ },
+ {
+  "sectionId": "foundations",
+  "unitId": "probability-distributions",
+  "tier": "deep",
+  "durationSec": 1201,
+  "bytes": 26425039,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "The quantitative picture",
+    "startSec": 352
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 506
+   },
+   {
+    "title": "Worked reasoning",
+    "startSec": 692
+   },
+   {
+    "title": "Common errors",
+    "startSec": 934
+   }
+  ],
+  "sourceHash": "0458f14591fb9d31929fc7748915433522bf9d83d7ff590534d3d72efd93ff6d"
+ },
+ {
+  "sectionId": "micro-immuno",
+  "unitId": "protists-parasite-mechanisms",
+  "tier": "short",
+  "durationSec": 414,
+  "bytes": 9066023,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 136
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 243
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 280
+   },
+   {
+    "title": "Common errors",
+    "startSec": 386
+   }
+  ],
+  "sourceHash": "4ecb513ccbf875f17574cee9cea3033715265e1b30beb03f249389b0aeab9b5f"
+ },
+ {
+  "sectionId": "micro-immuno",
+  "unitId": "protists-parasite-mechanisms",
+  "tier": "deep",
+  "durationSec": 1151,
+  "bytes": 24522885,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 136
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 587
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 793
+   },
+   {
+    "title": "Common errors",
+    "startSec": 999
+   }
+  ],
+  "sourceHash": "4ecb513ccbf875f17574cee9cea3033715265e1b30beb03f249389b0aeab9b5f"
+ },
+ {
+  "sectionId": "evolution-ecology",
+  "unitId": "quantitative-genetics-response",
+  "tier": "short",
+  "durationSec": 441,
+  "bytes": 9882828,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanism",
+    "startSec": 98
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 199
+   },
+   {
+    "title": "Evidence",
+    "startSec": 235
+   },
+   {
+    "title": "Limits",
+    "startSec": 308
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 347
+   }
+  ],
+  "sourceHash": "1632680b14a1af47d79496719da1ac984bc6c29830ea89bda614284c9543dd15"
+ },
+ {
+  "sectionId": "evolution-ecology",
+  "unitId": "quantitative-genetics-response",
+  "tier": "deep",
+  "durationSec": 1233,
+  "bytes": 26838901,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanism",
+    "startSec": 92
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 492
+   },
+   {
+    "title": "Evidence",
+    "startSec": 710
+   },
+   {
+    "title": "Common errors",
+    "startSec": 901
+   },
+   {
+    "title": "Worked example",
+    "startSec": 1099
+   }
+  ],
+  "sourceHash": "1632680b14a1af47d79496719da1ac984bc6c29830ea89bda614284c9543dd15"
+ },
+ {
+  "sectionId": "foundations",
+  "unitId": "reading-primary-literature",
+  "tier": "short",
+  "durationSec": 440,
+  "bytes": 9879709,
+  "chapters": [
+   {
+    "title": "The question",
+    "startSec": 0
+   },
+   {
+    "title": "Core mechanism",
+    "startSec": 99
+   },
+   {
+    "title": "A second mechanism",
+    "startSec": 134
+   },
+   {
+    "title": "The quantitative picture",
+    "startSec": 181
+   },
+   {
+    "title": "Working with quantities",
+    "startSec": 216
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 250
+   },
+   {
+    "title": "Takeaway",
+    "startSec": 293
+   }
+  ],
+  "sourceHash": "eac3a910cc9ef6daca10c636cfcdececf3dff2cdf290acc7946035650675bdc2"
+ },
+ {
+  "sectionId": "foundations",
+  "unitId": "reading-primary-literature",
+  "tier": "deep",
+  "durationSec": 1088,
+  "bytes": 23972366,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "The quantitative picture",
+    "startSec": 309
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 456
+   },
+   {
+    "title": "Worked reasoning",
+    "startSec": 636
+   },
+   {
+    "title": "Common errors",
+    "startSec": 871
+   }
+  ],
+  "sourceHash": "eac3a910cc9ef6daca10c636cfcdececf3dff2cdf290acc7946035650675bdc2"
+ },
+ {
+  "sectionId": "micro-immuno",
+  "unitId": "receptor-diversity-clonal-selection",
+  "tier": "short",
+  "durationSec": 482,
+  "bytes": 10398319,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 168
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 289
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 321
+   },
+   {
+    "title": "Common errors",
+    "startSec": 454
+   }
+  ],
+  "sourceHash": "6adb3a978ecd121ed266901d358cf0dc80075325d044e604e2e47e72ae6ca500"
+ },
+ {
+  "sectionId": "micro-immuno",
+  "unitId": "receptor-diversity-clonal-selection",
+  "tier": "deep",
+  "durationSec": 1220,
+  "bytes": 25765848,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 168
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 592
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 807
+   },
+   {
+    "title": "Common errors",
+    "startSec": 1059
+   }
+  ],
+  "sourceHash": "6adb3a978ecd121ed266901d358cf0dc80075325d044e604e2e47e72ae6ca500"
+ },
+ {
+  "sectionId": "foundations",
+  "unitId": "regression-confounding",
+  "tier": "short",
+  "durationSec": 538,
+  "bytes": 11869953,
+  "chapters": [
+   {
+    "title": "The question",
+    "startSec": 0
+   },
+   {
+    "title": "Core mechanism",
+    "startSec": 108
+   },
+   {
+    "title": "A second mechanism",
+    "startSec": 194
+   },
+   {
+    "title": "The quantitative picture",
+    "startSec": 238
+   },
+   {
+    "title": "Working with quantities",
+    "startSec": 275
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 308
+   },
+   {
+    "title": "Takeaway",
+    "startSec": 350
+   }
+  ],
+  "sourceHash": "f780bdb5c173dcef6a4424aa2af79d37bc12201656ab42504de13ef8ae6261dc"
+ },
+ {
+  "sectionId": "foundations",
+  "unitId": "regression-confounding",
+  "tier": "deep",
+  "durationSec": 1187,
+  "bytes": 26116775,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "The quantitative picture",
+    "startSec": 324
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 539
+   },
+   {
+    "title": "Worked reasoning",
+    "startSec": 727
+   },
+   {
+    "title": "Common errors",
+    "startSec": 967
+   }
+  ],
+  "sourceHash": "f780bdb5c173dcef6a4424aa2af79d37bc12201656ab42504de13ef8ae6261dc"
+ },
+ {
+  "sectionId": "foundations",
+  "unitId": "replication-pseudoreplication",
+  "tier": "short",
+  "durationSec": 470,
+  "bytes": 10301792,
+  "chapters": [
+   {
+    "title": "The question",
+    "startSec": 0
+   },
+   {
+    "title": "Core mechanism",
+    "startSec": 100
+   },
+   {
+    "title": "A second mechanism",
+    "startSec": 133
+   },
+   {
+    "title": "The quantitative picture",
+    "startSec": 182
+   },
+   {
+    "title": "Working with quantities",
+    "startSec": 216
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 248
+   },
+   {
+    "title": "Takeaway",
+    "startSec": 289
+   }
+  ],
+  "sourceHash": "9c893ea45d99ff5fe359e12112646b8a5473195ffc2c97c2e42734983e0fe3e1"
+ },
+ {
+  "sectionId": "foundations",
+  "unitId": "replication-pseudoreplication",
+  "tier": "deep",
+  "durationSec": 1130,
+  "bytes": 24855420,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "The quantitative picture",
+    "startSec": 328
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 488
+   },
+   {
+    "title": "Worked reasoning",
+    "startSec": 677
+   },
+   {
+    "title": "Common errors",
+    "startSec": 894
+   }
+  ],
+  "sourceHash": "9c893ea45d99ff5fe359e12112646b8a5473195ffc2c97c2e42734983e0fe3e1"
+ },
+ {
+  "sectionId": "foundations",
+  "unitId": "reproducibility-inference-history",
+  "tier": "short",
+  "durationSec": 497,
+  "bytes": 11086143,
+  "chapters": [
+   {
+    "title": "The question",
+    "startSec": 0
+   },
+   {
+    "title": "Core mechanism",
+    "startSec": 110
+   },
+   {
+    "title": "A second mechanism",
+    "startSec": 161
+   },
+   {
+    "title": "The quantitative picture",
+    "startSec": 208
+   },
+   {
+    "title": "Working with quantities",
+    "startSec": 267
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 302
+   },
+   {
+    "title": "Takeaway",
+    "startSec": 333
+   }
+  ],
+  "sourceHash": "876590639b534d0a8a6cb3c1d3c802b19156acb7fe9febc0f7bd893e280479d7"
+ },
+ {
+  "sectionId": "foundations",
+  "unitId": "reproducibility-inference-history",
+  "tier": "deep",
+  "durationSec": 1206,
+  "bytes": 26264025,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "The quantitative picture",
+    "startSec": 319
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 508
+   },
+   {
+    "title": "Worked reasoning",
+    "startSec": 705
+   },
+   {
+    "title": "Common errors",
+    "startSec": 984
+   }
+  ],
+  "sourceHash": "876590639b534d0a8a6cb3c1d3c802b19156acb7fe9febc0f7bd893e280479d7"
+ },
+ {
+  "sectionId": "physiology",
+  "unitId": "respiratory-control-hypoxia",
+  "tier": "short",
+  "durationSec": 542,
+  "bytes": 11723886,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Core mechanism",
+    "startSec": 139
+   },
+   {
+    "title": "Quantities and limits",
+    "startSec": 334
+   }
+  ],
+  "sourceHash": "665886a33f3ec98b26aee55c73650ddc2b30b0fd17feb6ba255da7ddbb28e3a2"
+ },
+ {
+  "sectionId": "physiology",
+  "unitId": "respiratory-control-hypoxia",
+  "tier": "deep",
+  "durationSec": 1433,
+  "bytes": 30368395,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 520
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 843
+   },
+   {
+    "title": "Common errors",
+    "startSec": 1074
+   }
+  ],
+  "sourceHash": "665886a33f3ec98b26aee55c73650ddc2b30b0fd17feb6ba255da7ddbb28e3a2"
+ },
+ {
+  "sectionId": "foundations",
+  "unitId": "sampling-estimation",
+  "tier": "short",
+  "durationSec": 434,
+  "bytes": 9722296,
+  "chapters": [
+   {
+    "title": "The question",
+    "startSec": 0
+   },
+   {
+    "title": "Core mechanism",
+    "startSec": 94
+   },
+   {
+    "title": "A second mechanism",
+    "startSec": 129
+   },
+   {
+    "title": "The quantitative picture",
+    "startSec": 185
+   },
+   {
+    "title": "Working with quantities",
+    "startSec": 228
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 251
+   },
+   {
+    "title": "Takeaway",
+    "startSec": 283
+   }
+  ],
+  "sourceHash": "69a22339be283ffa1c0e0cd04c2ae6a043ee120e330d2aa9a193d6b38a7b69c0"
+ },
+ {
+  "sectionId": "foundations",
+  "unitId": "sampling-estimation",
+  "tier": "deep",
+  "durationSec": 1090,
+  "bytes": 23875245,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "The quantitative picture",
+    "startSec": 303
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 456
+   },
+   {
+    "title": "Worked reasoning",
+    "startSec": 629
+   },
+   {
+    "title": "Common errors",
+    "startSec": 866
+   }
+  ],
+  "sourceHash": "69a22339be283ffa1c0e0cd04c2ae6a043ee120e330d2aa9a193d6b38a7b69c0"
+ },
+ {
+  "sectionId": "foundations",
+  "unitId": "scaling-surface-volume",
+  "tier": "short",
+  "durationSec": 463,
+  "bytes": 10210190,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 82
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 124
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 181
+   },
+   {
+    "title": "Common errors",
+    "startSec": 237
+   },
+   {
+    "title": "Worked reasoning",
+    "startSec": 262
+   },
+   {
+    "title": "Practice",
+    "startSec": 388
+   },
+   {
+    "title": "Close",
+    "startSec": 430
+   }
+  ],
+  "sourceHash": "b522a6f4dd8bee04f79ec401529caca90fc813536c9c86f9257ad6894c9ee441"
+ },
+ {
+  "sectionId": "foundations",
+  "unitId": "scaling-surface-volume",
+  "tier": "deep",
+  "durationSec": 990,
+  "bytes": 21808638,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Part 1",
+    "startSec": 103
+   },
+   {
+    "title": "Part 2",
+    "startSec": 245
+   },
+   {
+    "title": "Part 3",
+    "startSec": 361
+   },
+   {
+    "title": "Part 4",
+    "startSec": 467
+   },
+   {
+    "title": "Worked reasoning",
+    "startSec": 717
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 957
+   }
+  ],
+  "sourceHash": "b522a6f4dd8bee04f79ec401529caca90fc813536c9c86f9257ad6894c9ee441"
+ },
+ {
+  "sectionId": "evolution-ecology",
+  "unitId": "sequence-alignment-hmm",
+  "tier": "short",
+  "durationSec": 422,
+  "bytes": 9541387,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 53
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 140
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 191
+   },
+   {
+    "title": "Common errors",
+    "startSec": 264
+   },
+   {
+    "title": "Closing",
+    "startSec": 317
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 358
+   }
+  ],
+  "sourceHash": "aae62206533ed1a1a5f87396a33b8b05cae19bf3004574e3a7fa61b91e1168f3"
+ },
+ {
+  "sectionId": "evolution-ecology",
+  "unitId": "sequence-alignment-hmm",
+  "tier": "deep",
+  "durationSec": 1167,
+  "bytes": 25059447,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 116
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 523
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 743
+   },
+   {
+    "title": "Common errors",
+    "startSec": 913
+   },
+   {
+    "title": "Worked example",
+    "startSec": 1015
+   }
+  ],
+  "sourceHash": "aae62206533ed1a1a5f87396a33b8b05cae19bf3004574e3a7fa61b91e1168f3"
+ },
+ {
+  "sectionId": "evolution-ecology",
+  "unitId": "sexual-selection-mating",
+  "tier": "short",
+  "durationSec": 365,
+  "bytes": 8308186,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 86
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 165
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 203
+   },
+   {
+    "title": "Common errors",
+    "startSec": 249
+   },
+   {
+    "title": "Closing",
+    "startSec": 280
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 301
+   }
+  ],
+  "sourceHash": "53746762e3b718c6ab50f25673bc771c900944ae88ad072110f1b1b4dc548573"
+ },
+ {
+  "sectionId": "evolution-ecology",
+  "unitId": "sexual-selection-mating",
+  "tier": "deep",
+  "durationSec": 1185,
+  "bytes": 25688670,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 109
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 479
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 708
+   },
+   {
+    "title": "Common errors",
+    "startSec": 906
+   },
+   {
+    "title": "Worked example",
+    "startSec": 1055
+   }
+  ],
+  "sourceHash": "53746762e3b718c6ab50f25673bc771c900944ae88ad072110f1b1b4dc548573"
+ },
+ {
+  "sectionId": "physiology",
+  "unitId": "skeletal-muscle-contraction",
+  "tier": "short",
+  "durationSec": 463,
+  "bytes": 10156359,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Short lecture",
+    "startSec": 119
+   }
+  ],
+  "sourceHash": "008bc235c94a07e3669c9e622c7bd76344aff17c96f60e8d58e2d686d3abcb6e"
+ },
+ {
+  "sectionId": "physiology",
+  "unitId": "skeletal-muscle-contraction",
+  "tier": "deep",
+  "durationSec": 1270,
+  "bytes": 27137539,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 412
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 749
+   },
+   {
+    "title": "Common errors",
+    "startSec": 952
+   }
+  ],
+  "sourceHash": "008bc235c94a07e3669c9e622c7bd76344aff17c96f60e8d58e2d686d3abcb6e"
+ },
+ {
+  "sectionId": "neuroscience",
+  "unitId": "sleep-circadian",
+  "tier": "short",
+  "durationSec": 458,
+  "bytes": 9877228,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Core mechanism",
+    "startSec": 37
+   },
+   {
+    "title": "Quantities and limits",
+    "startSec": 190
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 394
+   }
+  ],
+  "sourceHash": "40a2b5f87ac53d95554bd2a50e7bc5e2a5a3a263d4e1d590dd7126fa21367036"
+ },
+ {
+  "sectionId": "neuroscience",
+  "unitId": "sleep-circadian",
+  "tier": "deep",
+  "durationSec": 1224,
+  "bytes": 26835495,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 121
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 465
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 643
+   },
+   {
+    "title": "Common errors",
+    "startSec": 889
+   },
+   {
+    "title": "Worked example",
+    "startSec": 1097
+   }
+  ],
+  "sourceHash": "40a2b5f87ac53d95554bd2a50e7bc5e2a5a3a263d4e1d590dd7126fa21367036"
+ },
+ {
+  "sectionId": "evolution-ecology",
+  "unitId": "social-evolution-cooperation",
+  "tier": "short",
+  "durationSec": 437,
+  "bytes": 9751671,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 109
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 174
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 219
+   },
+   {
+    "title": "Common errors",
+    "startSec": 287
+   },
+   {
+    "title": "Closing",
+    "startSec": 341
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 406
+   }
+  ],
+  "sourceHash": "94ead9ef3486f0a04e9cd14768bf4cd11a6dd66d9cb15ccda5194071203c1c14"
+ },
+ {
+  "sectionId": "evolution-ecology",
+  "unitId": "social-evolution-cooperation",
+  "tier": "deep",
+  "durationSec": 1186,
+  "bytes": 25663816,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 107
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 503
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 755
+   },
+   {
+    "title": "Common errors",
+    "startSec": 906
+   },
+   {
+    "title": "Worked example",
+    "startSec": 1067
+   }
+  ],
+  "sourceHash": "94ead9ef3486f0a04e9cd14768bf4cd11a6dd66d9cb15ccda5194071203c1c14"
+ },
+ {
+  "sectionId": "evolution-ecology",
+  "unitId": "speciation-reproductive-isolation",
+  "tier": "short",
+  "durationSec": 464,
+  "bytes": 10310564,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanism",
+    "startSec": 116
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 199
+   },
+   {
+    "title": "Evidence",
+    "startSec": 247
+   },
+   {
+    "title": "Limits",
+    "startSec": 323
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 366
+   }
+  ],
+  "sourceHash": "cffae76bc6175f1b5c7de512bc174e0e586d2eb3680ca9ec0d594deb31c5b7a2"
+ },
+ {
+  "sectionId": "evolution-ecology",
+  "unitId": "speciation-reproductive-isolation",
+  "tier": "deep",
+  "durationSec": 1258,
+  "bytes": 27192906,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanism",
+    "startSec": 100
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 492
+   },
+   {
+    "title": "Evidence",
+    "startSec": 755
+   },
+   {
+    "title": "Common errors",
+    "startSec": 946
+   },
+   {
+    "title": "Worked example",
+    "startSec": 1143
+   }
+  ],
+  "sourceHash": "cffae76bc6175f1b5c7de512bc174e0e586d2eb3680ca9ec0d594deb31c5b7a2"
+ },
+ {
+  "sectionId": "physiology",
+  "unitId": "stomata-transpiration-control",
+  "tier": "short",
+  "durationSec": 471,
+  "bytes": 10313420,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 119
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 210
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 353
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 418
+   }
+  ],
+  "sourceHash": "b2d5353c015111ea8eee31176106c9eb344131780f85118977b232cbac50166c"
+ },
+ {
+  "sectionId": "physiology",
+  "unitId": "stomata-transpiration-control",
+  "tier": "deep",
+  "durationSec": 1247,
+  "bytes": 26758995,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 389
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 711
+   },
+   {
+    "title": "Common errors",
+    "startSec": 907
+   }
+  ],
+  "sourceHash": "b2d5353c015111ea8eee31176106c9eb344131780f85118977b232cbac50166c"
+ },
+ {
+  "sectionId": "evolution-ecology",
+  "unitId": "structural-prediction-confidence",
+  "tier": "short",
+  "durationSec": 440,
+  "bytes": 9890231,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 108
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 215
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 235
+   },
+   {
+    "title": "Common errors",
+    "startSec": 304
+   },
+   {
+    "title": "Closing",
+    "startSec": 335
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 357
+   }
+  ],
+  "sourceHash": "5f83b13cdd7eca30acb02a337171d82791ab62da7c3edc2b40f969ef08ccc73c"
+ },
+ {
+  "sectionId": "evolution-ecology",
+  "unitId": "structural-prediction-confidence",
+  "tier": "deep",
+  "durationSec": 1208,
+  "bytes": 26149499,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 125
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 499
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 723
+   },
+   {
+    "title": "Common errors",
+    "startSec": 904
+   },
+   {
+    "title": "Worked example",
+    "startSec": 1049
+   }
+  ],
+  "sourceHash": "5f83b13cdd7eca30acb02a337171d82791ab62da7c3edc2b40f969ef08ccc73c"
+ },
+ {
+  "sectionId": "micro-immuno",
+  "unitId": "symbiosis-host-microbe",
+  "tier": "short",
+  "durationSec": 450,
+  "bytes": 9831556,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 158
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 277
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 313
+   },
+   {
+    "title": "Common errors",
+    "startSec": 423
+   }
+  ],
+  "sourceHash": "30e75d61a7d81b120b32d32b15e794dea27fd49ff7cfd1504a73e88e61a7a150"
+ },
+ {
+  "sectionId": "micro-immuno",
+  "unitId": "symbiosis-host-microbe",
+  "tier": "deep",
+  "durationSec": 1137,
+  "bytes": 24423646,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 158
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 582
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 778
+   },
+   {
+    "title": "Common errors",
+    "startSec": 990
+   }
+  ],
+  "sourceHash": "30e75d61a7d81b120b32d32b15e794dea27fd49ff7cfd1504a73e88e61a7a150"
+ },
+ {
+  "sectionId": "neuroscience",
+  "unitId": "synaptic-plasticity",
+  "tier": "short",
+  "durationSec": 488,
+  "bytes": 10588353,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Core mechanism",
+    "startSec": 44
+   },
+   {
+    "title": "Quantities and limits",
+    "startSec": 203
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 414
+   }
+  ],
+  "sourceHash": "0225cc09d14655824739e07d27d01a3556858190d8886764c6eaae973a0afd96"
+ },
+ {
+  "sectionId": "neuroscience",
+  "unitId": "synaptic-plasticity",
+  "tier": "deep",
+  "durationSec": 1260,
+  "bytes": 27392968,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 119
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 471
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 657
+   },
+   {
+    "title": "Common errors",
+    "startSec": 944
+   },
+   {
+    "title": "Worked example",
+    "startSec": 1125
+   }
+  ],
+  "sourceHash": "0225cc09d14655824739e07d27d01a3556858190d8886764c6eaae973a0afd96"
+ },
+ {
+  "sectionId": "neuroscience",
+  "unitId": "synaptic-transmission",
+  "tier": "short",
+  "durationSec": 432,
+  "bytes": 9745306,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Core mechanism",
+    "startSec": 91
+   },
+   {
+    "title": "Quantities and limits",
+    "startSec": 231
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 381
+   }
+  ],
+  "sourceHash": "957e8998a2d50798c6c2efbfea9a440aa9dd305a3e76386863ec07acf6cdcbf9"
+ },
+ {
+  "sectionId": "neuroscience",
+  "unitId": "synaptic-transmission",
+  "tier": "deep",
+  "durationSec": 1146,
+  "bytes": 25129283,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 105
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 418
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 635
+   },
+   {
+    "title": "Common errors",
+    "startSec": 861
+   },
+   {
+    "title": "Worked example",
+    "startSec": 1015
+   }
+  ],
+  "sourceHash": "957e8998a2d50798c6c2efbfea9a440aa9dd305a3e76386863ec07acf6cdcbf9"
+ },
+ {
+  "sectionId": "micro-immuno",
+  "unitId": "t-cells-mhc",
+  "tier": "short",
+  "durationSec": 478,
+  "bytes": 10210329,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Core ideas",
+    "startSec": 229
+   }
+  ],
+  "sourceHash": "7d4686df824a0bf809557ad52c4dc8efe31696c2536d7c43b1c5bfde87dda390"
+ },
+ {
+  "sectionId": "micro-immuno",
+  "unitId": "t-cells-mhc",
+  "tier": "deep",
+  "durationSec": 1250,
+  "bytes": 26337467,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Deep dive",
+    "startSec": 229
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 1155
+   }
+  ],
+  "sourceHash": "7d4686df824a0bf809557ad52c4dc8efe31696c2536d7c43b1c5bfde87dda390"
+ },
+ {
+  "sectionId": "neuroscience",
+  "unitId": "taste-smell",
+  "tier": "short",
+  "durationSec": 438,
+  "bytes": 9879371,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Core mechanism",
+    "startSec": 50
+   },
+   {
+    "title": "Quantities and limits",
+    "startSec": 195
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 376
+   }
+  ],
+  "sourceHash": "2ed9e262bfa9ecd6dd00697eec17df7740fc6c2c7cf017a2e750ffa3099313df"
+ },
+ {
+  "sectionId": "neuroscience",
+  "unitId": "taste-smell",
+  "tier": "deep",
+  "durationSec": 1103,
+  "bytes": 24069923,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 100
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 435
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 607
+   },
+   {
+    "title": "Common errors",
+    "startSec": 838
+   },
+   {
+    "title": "Worked example",
+    "startSec": 982
+   }
+  ],
+  "sourceHash": "2ed9e262bfa9ecd6dd00697eec17df7740fc6c2c7cf017a2e750ffa3099313df"
+ },
+ {
+  "sectionId": "foundations",
+  "unitId": "thermodynamics-equilibrium",
+  "tier": "short",
+  "durationSec": 471,
+  "bytes": 10348715,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 92
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 129
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 160
+   },
+   {
+    "title": "Common errors",
+    "startSec": 227
+   },
+   {
+    "title": "Worked reasoning",
+    "startSec": 281
+   },
+   {
+    "title": "Practice",
+    "startSec": 407
+   },
+   {
+    "title": "Close",
+    "startSec": 449
+   }
+  ],
+  "sourceHash": "ca2f538a813f09c0a39de567aa31e78f9763e84ea15700ae8e7459f2e1f24a6a"
+ },
+ {
+  "sectionId": "foundations",
+  "unitId": "thermodynamics-equilibrium",
+  "tier": "deep",
+  "durationSec": 1056,
+  "bytes": 23237397,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Part 1",
+    "startSec": 128
+   },
+   {
+    "title": "Part 2",
+    "startSec": 252
+   },
+   {
+    "title": "Part 3",
+    "startSec": 345
+   },
+   {
+    "title": "Part 4",
+    "startSec": 471
+   },
+   {
+    "title": "Worked reasoning",
+    "startSec": 775
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 1020
+   }
+  ],
+  "sourceHash": "ca2f538a813f09c0a39de567aa31e78f9763e84ea15700ae8e7459f2e1f24a6a"
+ },
+ {
+  "sectionId": "physiology",
+  "unitId": "thermoregulation-heat-balance",
+  "tier": "short",
+  "durationSec": 480,
+  "bytes": 10462444,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 112
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 242
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 389
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 431
+   }
+  ],
+  "sourceHash": "9b055296652026801a4c2074ecd5e14b806cbcc8cb56a088d1b18d1c06184182"
+ },
+ {
+  "sectionId": "physiology",
+  "unitId": "thermoregulation-heat-balance",
+  "tier": "deep",
+  "durationSec": 1250,
+  "bytes": 26700739,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 408
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 740
+   },
+   {
+    "title": "Common errors",
+    "startSec": 933
+   }
+  ],
+  "sourceHash": "9b055296652026801a4c2074ecd5e14b806cbcc8cb56a088d1b18d1c06184182"
+ },
+ {
+  "sectionId": "physiology",
+  "unitId": "thyroid-adrenal-stress-axis",
+  "tier": "short",
+  "durationSec": 503,
+  "bytes": 11023721,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Short lecture",
+    "startSec": 129
+   }
+  ],
+  "sourceHash": "fec73a7a4410298c93e79950fa0ab469c91b3046acb5b91be3cf051839445705"
+ },
+ {
+  "sectionId": "physiology",
+  "unitId": "thyroid-adrenal-stress-axis",
+  "tier": "deep",
+  "durationSec": 1284,
+  "bytes": 27252392,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 378
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 748
+   },
+   {
+    "title": "Common errors",
+    "startSec": 929
+   }
+  ],
+  "sourceHash": "fec73a7a4410298c93e79950fa0ab469c91b3046acb5b91be3cf051839445705"
+ },
+ {
+  "sectionId": "micro-immuno",
+  "unitId": "tolerance-regulation",
+  "tier": "short",
+  "durationSec": 451,
+  "bytes": 9816973,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Core ideas",
+    "startSec": 213
+   }
+  ],
+  "sourceHash": "30361ce5926579566f8774a77719aee0c7548dc8e692955d1d700c3f4aaacf89"
+ },
+ {
+  "sectionId": "micro-immuno",
+  "unitId": "tolerance-regulation",
+  "tier": "deep",
+  "durationSec": 1178,
+  "bytes": 25277621,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Deep dive",
+    "startSec": 213
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 1089
+   }
+  ],
+  "sourceHash": "30361ce5926579566f8774a77719aee0c7548dc8e692955d1d700c3f4aaacf89"
+ },
+ {
+  "sectionId": "neuroscience",
+  "unitId": "touch-pain-proprioception",
+  "tier": "short",
+  "durationSec": 470,
+  "bytes": 10413191,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Core mechanism",
+    "startSec": 122
+   },
+   {
+    "title": "Quantities and limits",
+    "startSec": 252
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 416
+   }
+  ],
+  "sourceHash": "94fed4ea196dcc67300452f84a60c8512cf89d487608e04f4457232f2634bff4"
+ },
+ {
+  "sectionId": "neuroscience",
+  "unitId": "touch-pain-proprioception",
+  "tier": "deep",
+  "durationSec": 1120,
+  "bytes": 24573365,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 100
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 374
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 600
+   },
+   {
+    "title": "Common errors",
+    "startSec": 841
+   },
+   {
+    "title": "Worked example",
+    "startSec": 986
+   }
+  ],
+  "sourceHash": "94fed4ea196dcc67300452f84a60c8512cf89d487608e04f4457232f2634bff4"
+ },
+ {
+  "sectionId": "micro-immuno",
+  "unitId": "transmission-models-outbreak-inference",
+  "tier": "short",
+  "durationSec": 444,
+  "bytes": 9783298,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Core ideas",
+    "startSec": 202
+   }
+  ],
+  "sourceHash": "4563f88875a8fc8fcbac23ab5963a5b9eb7e5edc439fa46ca15c591c8129b093"
+ },
+ {
+  "sectionId": "micro-immuno",
+  "unitId": "transmission-models-outbreak-inference",
+  "tier": "deep",
+  "durationSec": 1158,
+  "bytes": 24830749,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Deep dive",
+    "startSec": 202
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 1069
+   }
+  ],
+  "sourceHash": "4563f88875a8fc8fcbac23ab5963a5b9eb7e5edc439fa46ca15c591c8129b093"
+ },
+ {
+  "sectionId": "evolution-ecology",
+  "unitId": "tree-of-life-lineages",
+  "tier": "short",
+  "durationSec": 415,
+  "bytes": 9349805,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanism",
+    "startSec": 115
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 192
+   },
+   {
+    "title": "Evidence",
+    "startSec": 230
+   },
+   {
+    "title": "Limits",
+    "startSec": 293
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 327
+   }
+  ],
+  "sourceHash": "b7fe264a15a08432b60df44e517e6b2997db8f5c1ab2e68b588be6ec39b70a63"
+ },
+ {
+  "sectionId": "evolution-ecology",
+  "unitId": "tree-of-life-lineages",
+  "tier": "deep",
+  "durationSec": 1259,
+  "bytes": 27200418,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Mechanism",
+    "startSec": 102
+   },
+   {
+    "title": "Quantitative",
+    "startSec": 499
+   },
+   {
+    "title": "Evidence",
+    "startSec": 730
+   },
+   {
+    "title": "Common errors",
+    "startSec": 923
+   },
+   {
+    "title": "Worked example",
+    "startSec": 1137
+   }
+  ],
+  "sourceHash": "b7fe264a15a08432b60df44e517e6b2997db8f5c1ab2e68b588be6ec39b70a63"
+ },
+ {
+  "sectionId": "physiology",
+  "unitId": "tubular-transport-sodium-water",
+  "tier": "short",
+  "durationSec": 493,
+  "bytes": 10797299,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Short lecture",
+    "startSec": 115
+   }
+  ],
+  "sourceHash": "8aacee1271f1170c625002e01c053ae455aa25dd5d6c65f5b8b8d7491542af27"
+ },
+ {
+  "sectionId": "physiology",
+  "unitId": "tubular-transport-sodium-water",
+  "tier": "deep",
+  "durationSec": 1263,
+  "bytes": 26808306,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 364
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 689
+   },
+   {
+    "title": "Common errors",
+    "startSec": 910
+   }
+  ],
+  "sourceHash": "8aacee1271f1170c625002e01c053ae455aa25dd5d6c65f5b8b8d7491542af27"
+ },
+ {
+  "sectionId": "foundations",
+  "unitId": "units-measurement-uncertainty",
+  "tier": "short",
+  "durationSec": 462,
+  "bytes": 10131421,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 81
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 133
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 164
+   },
+   {
+    "title": "Common errors",
+    "startSec": 237
+   },
+   {
+    "title": "Worked reasoning",
+    "startSec": 280
+   },
+   {
+    "title": "Practice",
+    "startSec": 387
+   },
+   {
+    "title": "Close",
+    "startSec": 430
+   }
+  ],
+  "sourceHash": "945c0adf590b26ba20c6da1db08bda6d4502452bbe715d0387768c8eead2c81a"
+ },
+ {
+  "sectionId": "foundations",
+  "unitId": "units-measurement-uncertainty",
+  "tier": "deep",
+  "durationSec": 1010,
+  "bytes": 21969251,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Part 1",
+    "startSec": 109
+   },
+   {
+    "title": "Part 2",
+    "startSec": 245
+   },
+   {
+    "title": "Part 3",
+    "startSec": 328
+   },
+   {
+    "title": "Part 4",
+    "startSec": 460
+   },
+   {
+    "title": "Worked reasoning",
+    "startSec": 759
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 982
+   }
+  ],
+  "sourceHash": "945c0adf590b26ba20c6da1db08bda6d4502452bbe715d0387768c8eead2c81a"
+ },
+ {
+  "sectionId": "micro-immuno",
+  "unitId": "vaccines-mechanisms-evidence",
+  "tier": "short",
+  "durationSec": 456,
+  "bytes": 9958779,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Core ideas",
+    "startSec": 221
+   }
+  ],
+  "sourceHash": "bf1487601555a1755004884bc3d8692183ce6ad0fa0685b1dbb8db097f1ac3c2"
+ },
+ {
+  "sectionId": "micro-immuno",
+  "unitId": "vaccines-mechanisms-evidence",
+  "tier": "deep",
+  "durationSec": 1195,
+  "bytes": 25430510,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Deep dive",
+    "startSec": 221
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 1100
+   }
+  ],
+  "sourceHash": "bf1487601555a1755004884bc3d8692183ce6ad0fa0685b1dbb8db097f1ac3c2"
+ },
+ {
+  "sectionId": "physiology",
+  "unitId": "vascular-hemodynamics-blood-pressure",
+  "tier": "short",
+  "durationSec": 510,
+  "bytes": 11033710,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Core mechanism",
+    "startSec": 131
+   },
+   {
+    "title": "Quantities and limits",
+    "startSec": 322
+   }
+  ],
+  "sourceHash": "eb0d2644d275bfbf5b33d1e25869718ec0ac7af396e2655b58b95fe36ef9e2c8"
+ },
+ {
+  "sectionId": "physiology",
+  "unitId": "vascular-hemodynamics-blood-pressure",
+  "tier": "deep",
+  "durationSec": 1310,
+  "bytes": 27967007,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 482
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 773
+   },
+   {
+    "title": "Common errors",
+    "startSec": 978
+   }
+  ],
+  "sourceHash": "eb0d2644d275bfbf5b33d1e25869718ec0ac7af396e2655b58b95fe36ef9e2c8"
+ },
+ {
+  "sectionId": "physiology",
+  "unitId": "ventilation-gas-exchange",
+  "tier": "short",
+  "durationSec": 550,
+  "bytes": 11755440,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Core mechanism",
+    "startSec": 133
+   },
+   {
+    "title": "Quantities and limits",
+    "startSec": 383
+   }
+  ],
+  "sourceHash": "a697f0cc35f631206a1b6ff460399f032df775c83b0f6ee3370c4743865f87c5"
+ },
+ {
+  "sectionId": "physiology",
+  "unitId": "ventilation-gas-exchange",
+  "tier": "deep",
+  "durationSec": 1321,
+  "bytes": 28365071,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 541
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 818
+   },
+   {
+    "title": "Common errors",
+    "startSec": 983
+   }
+  ],
+  "sourceHash": "a697f0cc35f631206a1b6ff460399f032df775c83b0f6ee3370c4743865f87c5"
+ },
+ {
+  "sectionId": "micro-immuno",
+  "unitId": "viral-evolution-emergence",
+  "tier": "short",
+  "durationSec": 494,
+  "bytes": 10591070,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Core ideas",
+    "startSec": 163
+   }
+  ],
+  "sourceHash": "b82da861c3432cdf96155eb76f8a6dddf8c15c93cbf9119006122485c0c4f9b8"
+ },
+ {
+  "sectionId": "micro-immuno",
+  "unitId": "viral-evolution-emergence",
+  "tier": "deep",
+  "durationSec": 1162,
+  "bytes": 24787797,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 582
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 836
+   },
+   {
+    "title": "Common errors",
+    "startSec": 952
+   }
+  ],
+  "sourceHash": "b82da861c3432cdf96155eb76f8a6dddf8c15c93cbf9119006122485c0c4f9b8"
+ },
+ {
+  "sectionId": "micro-immuno",
+  "unitId": "viral-replication-strategies",
+  "tier": "short",
+  "durationSec": 509,
+  "bytes": 11110348,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Core ideas",
+    "startSec": 158
+   }
+  ],
+  "sourceHash": "a621fe4d418d7c7fa4d5e2d35b93e1df2f447c43bcb715c66b54411780a08ea8"
+ },
+ {
+  "sectionId": "micro-immuno",
+  "unitId": "viral-replication-strategies",
+  "tier": "deep",
+  "durationSec": 1186,
+  "bytes": 25212740,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 638
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 872
+   },
+   {
+    "title": "Common errors",
+    "startSec": 989
+   }
+  ],
+  "sourceHash": "a621fe4d418d7c7fa4d5e2d35b93e1df2f447c43bcb715c66b54411780a08ea8"
+ },
+ {
+  "sectionId": "micro-immuno",
+  "unitId": "virus-structure-baltimore",
+  "tier": "short",
+  "durationSec": 480,
+  "bytes": 10046115,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Core ideas",
+    "startSec": 156
+   }
+  ],
+  "sourceHash": "f6f9447bb7f5daabc98df5ce4a9a03faa751376b827043b2e7825ce58a87d8e8"
+ },
+ {
+  "sectionId": "micro-immuno",
+  "unitId": "virus-structure-baltimore",
+  "tier": "deep",
+  "durationSec": 1160,
+  "bytes": 24599309,
+  "chapters": [
+   {
+    "title": "How it works",
+    "startSec": 0
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 589
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 841
+   },
+   {
+    "title": "Common errors",
+    "startSec": 965
+   }
+  ],
+  "sourceHash": "f6f9447bb7f5daabc98df5ce4a9a03faa751376b827043b2e7825ce58a87d8e8"
+ },
+ {
+  "sectionId": "neuroscience",
+  "unitId": "vision-transduction",
+  "tier": "short",
+  "durationSec": 458,
+  "bytes": 10149221,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Core mechanism",
+    "startSec": 55
+   },
+   {
+    "title": "Quantities and limits",
+    "startSec": 218
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 381
+   }
+  ],
+  "sourceHash": "632a7c967347984d8963bd4114b11f8e65f90ac5082b29c074319b729af693a0"
+ },
+ {
+  "sectionId": "neuroscience",
+  "unitId": "vision-transduction",
+  "tier": "deep",
+  "durationSec": 1154,
+  "bytes": 25264361,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 113
+   },
+   {
+    "title": "Quantitative relationships",
+    "startSec": 430
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 604
+   },
+   {
+    "title": "Common errors",
+    "startSec": 850
+   },
+   {
+    "title": "Worked example",
+    "startSec": 1016
+   }
+  ],
+  "sourceHash": "632a7c967347984d8963bd4114b11f8e65f90ac5082b29c074319b729af693a0"
+ },
+ {
+  "sectionId": "foundations",
+  "unitId": "water-solutions-acids-bases",
+  "tier": "short",
+  "durationSec": 484,
+  "bytes": 10709089,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "How it works",
+    "startSec": 84
+   },
+   {
+    "title": "Quantitative reasoning",
+    "startSec": 125
+   },
+   {
+    "title": "Evidence and limits",
+    "startSec": 189
+   },
+   {
+    "title": "Common errors",
+    "startSec": 240
+   },
+   {
+    "title": "Worked reasoning",
+    "startSec": 267
+   },
+   {
+    "title": "Practice",
+    "startSec": 402
+   },
+   {
+    "title": "Close",
+    "startSec": 446
+   }
+  ],
+  "sourceHash": "44305d82b74e34e1ce9afadf1d984ad1029c585ba2b13c7b717995786e609023"
+ },
+ {
+  "sectionId": "foundations",
+  "unitId": "water-solutions-acids-bases",
+  "tier": "deep",
+  "durationSec": 1074,
+  "bytes": 23289417,
+  "chapters": [
+   {
+    "title": "Opening",
+    "startSec": 0
+   },
+   {
+    "title": "Part 1",
+    "startSec": 113
+   },
+   {
+    "title": "Part 2",
+    "startSec": 257
+   },
+   {
+    "title": "Part 3",
+    "startSec": 411
+   },
+   {
+    "title": "Part 4",
+    "startSec": 511
+   },
+   {
+    "title": "Worked reasoning",
+    "startSec": 795
+   },
+   {
+    "title": "Synthesis",
+    "startSec": 1045
+   }
+  ],
+  "sourceHash": "44305d82b74e34e1ce9afadf1d984ad1029c585ba2b13c7b717995786e609023"
+ }
+]
 
 export const BIOLOGY_LECTURE_FILES = [
   'short.mp4',
