@@ -24,6 +24,8 @@ export function BiologyLecturePlayer({
   const [tier, setTier] = useState(lectures[0]?.tier ?? 'short')
   const lecture = lectures.find((l) => l.tier === tier) ?? lectures[0]
   const [mediaToken, setMediaToken] = useState<string | null>(null)
+  const [loadError, setLoadError] = useState<string | null>(null)
+  const [retryNonce, setRetryNonce] = useState(0)
   const videoRef = useRef<HTMLVideoElement | null>(null)
 
   useEffect(() => {
@@ -38,13 +40,23 @@ export function BiologyLecturePlayer({
         r.ok ? (r.json() as Promise<{ exp: number; sig: string }>) : null,
       )
       .then((t) => {
-        if (!cancelled && t) setMediaToken(`exp=${t.exp}&sig=${t.sig}`)
+        if (cancelled) return
+        if (t) {
+          setMediaToken(`exp=${t.exp}&sig=${t.sig}`)
+          setLoadError(null)
+        } else {
+          setLoadError('Lecture media could not be authorized. Retry to reload it.')
+        }
       })
-      .catch(() => {})
+      .catch(() => {
+        if (!cancelled) {
+          setLoadError('Lecture media could not be loaded. Retry to reload it.')
+        }
+      })
     return () => {
       cancelled = true
     }
-  }, [lecture])
+  }, [lecture, retryNonce])
 
   if (!lecture) return null
   const resumeKey = `biology:lecture:${lecture.sectionId}/${lecture.unitId}:${lecture.tier}`
@@ -88,17 +100,35 @@ export function BiologyLecturePlayer({
         disablePictureInPicture
         onContextMenu={(e) => e.preventDefault()}
         src={urlFor(`${lecture.tier}.mp4` as BiologyLectureFile)}
+        onError={() => {
+          // Signed tokens expire; a media error most often means the
+          // token aged out, so offer a one-click token refresh.
+          if (mediaToken) {
+            setLoadError(
+              'Lecture playback failed, possibly because the media link expired. Retry to reload it.',
+            )
+          }
+        }}
         onLoadedMetadata={(e) => {
-          const saved = Number(window.localStorage.getItem(resumeKey) ?? 0)
+          let saved = 0
+          try {
+            saved = Number(window.localStorage.getItem(resumeKey) ?? 0)
+          } catch {
+            saved = 0
+          }
           if (saved > 5 && saved < lecture.durationSec - 5) {
             e.currentTarget.currentTime = saved
           }
         }}
         onTimeUpdate={(e) => {
-          window.localStorage.setItem(
-            resumeKey,
-            String(Math.floor(e.currentTarget.currentTime)),
-          )
+          try {
+            window.localStorage.setItem(
+              resumeKey,
+              String(Math.floor(e.currentTarget.currentTime)),
+            )
+          } catch {
+            // Resume position is best-effort (private mode / quota).
+          }
         }}
       >
         {mediaToken && (
@@ -111,6 +141,22 @@ export function BiologyLecturePlayer({
           />
         )}
       </video>
+      {loadError && (
+        <p className="biology-meta" role="alert">
+          {loadError}{' '}
+          <button
+            type="button"
+            className="biology-button biology-button-ghost"
+            onClick={() => {
+              setLoadError(null)
+              setMediaToken(null)
+              setRetryNonce((n) => n + 1)
+            }}
+          >
+            Retry
+          </button>
+        </p>
+      )}
       {lecture.chapters.length > 0 && (
         <details>
           <summary>Jump to a part</summary>
