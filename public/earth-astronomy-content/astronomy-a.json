@@ -2671,7 +2671,7 @@
     },
     {
      "id": "limits",
-     "title": "Limits: real sources are not ideal blackbodies",
+     "title": "Limits: opacity, dust, redshift degeneracies, non-equilibrium",
      "bullets": [
       {
        "text": "Stellar atmospheres have wavelength-dependent opacity (how strongly matter blocks light at each wavelength), so different wavelengths escape from different depths and temperatures. The observed spectrum is a superposition, not a single Planck curve; colour temperature (from a spectral ratio), effective temperature (from total flux), and excitation temperature (from atomic level populations) differ measurably. Model atmospheres, the next unit's subject, replace the blackbody shortcut when percent accuracy matters.",
@@ -4861,11 +4861,11 @@
    "entry": {
     "invitation": "A bigger telescope gathers more light, but faint-object astronomy is a fight against noise, not just darkness.",
     "whyItMatters": "Every observation proposal, survey design, and non-detection claim rests on a noise budget. Getting it right separates a detection from a wish.",
-    "shortAnswer": "A telescope collects photons at a rate proportional to its collecting area and the source flux, reduced by atmospheric transmission, mirror reflectivity, instrument throughput, and detector quantum efficiency. Those source photons arrive randomly, so counting them carries Poisson noise equal to the square root of the count. The sky itself glows, from airglow, zodiacal light (sunlight scattered by interplanetary dust), and thermal emission, adding background photons in every pixel whose Poisson noise often dominates for faint sources. Detectors add read noise per pixel per readout and dark current that grows with exposure time and temperature. Signal-to-noise ratio is source counts divided by the square root of all variance terms: source, sky, dark, and read noise squared summed over pixels. In the background-limited regime signal-to-noise grows as telescope diameter times square root of exposure time; 2× the diameter equals 4× the exposure time. Resolution, field of view, and spectral coverage trade against sensitivity, so instrument design is budget allocation under physics constraints.",
+    "shortAnswer": "A telescope collects photons at a rate proportional to its collecting area and the source flux, reduced by atmospheric transmission, mirror reflectivity, instrument throughput, and detector quantum efficiency. Those source photons arrive randomly, so counting them carries Poisson noise equal to the square root of the count. The sky itself glows, from airglow, zodiacal light (sunlight scattered by interplanetary dust), and thermal emission, adding background photons in every pixel whose Poisson noise often dominates for faint sources. Detectors add read noise per pixel per readout and dark current that grows with exposure time and temperature. Signal-to-noise ratio is source counts divided by the square root of all variance terms: source, sky, dark, and read noise squared summed over pixels. In the background-limited regime, for a fixed angular aperture and fixed throughput and conditions, signal-to-noise grows as telescope diameter times square root of exposure time; 2× the diameter then equals 4× the exposure time. A diffraction-limited extraction, whose aperture shrinks as diameter grows, can instead scale as diameter squared times square root of time. Resolution, field of view, and spectral coverage trade against sensitivity, so instrument design is budget allocation under physics constraints.",
     "canSay": [
      "Signal counts scale with area, throughput, quantum efficiency, time.",
      "Poisson noise is square root of counts for source and sky alike.",
-     "Background-limited signal-to-noise scales as diameter times root time.",
+     "Background-limited signal-to-noise scales as diameter times root time at fixed angular aperture; diffraction-limited extraction can gain another factor of diameter.",
      "Read noise and dark current add variance per pixel."
     ],
     "shouldNotClaim": [
@@ -4890,7 +4890,7 @@
     },
     {
      "id": "C04",
-     "claim": "Background-limited SNR scales as D sqrt(t); source-limited SNR scales as D sqrt(t) with different constants, read-noise-limited as D^2 t."
+     "claim": "Background-limited SNR scales as D sqrt(t) at fixed angular aperture and throughput, and can scale as D^2 sqrt(t) for diffraction-limited extraction; source-limited SNR scales as D sqrt(t) with different constants, read-noise-limited as D^2 t."
     },
     {
      "id": "C05",
@@ -4951,7 +4951,7 @@
        ]
       },
       {
-       "text": "Detector terms enter differently. Read noise, a few electrons rms in modern devices, adds variance per pixel per read independent of exposure time, favouring long exposures and pixel binning. Dark current accumulates with time and roughly doubles every six to seven degrees Celsius, favouring cooling. Optimal strategy balances these against saturation and cosmic rays.",
+       "text": "Detector terms enter differently. Read noise, a few electrons rms in modern devices, adds variance per pixel per read independent of exposure time, favouring long exposures and on-detector pixel binning, which reads combined charge once; software binning after readout does not remove read noise already incurred. Dark current accumulates with time and roughly doubles every six to seven degrees Celsius, favouring cooling. Optimal strategy balances these against saturation and cosmic rays.",
        "claimIds": [
         "C03"
        ],
@@ -4963,7 +4963,7 @@
        ]
       },
       {
-       "text": "Signal-to-noise regimes follow which variance dominates. Source-limited: SNR grows as sqrt(S). Background-limited: SNR proportional to S over sqrt(B), scaling as diameter times sqrt(time). Read-noise-limited: SNR proportional to S itself, scaling as D squared times t, so aperture is doubly precious. Naming the regime is the first step of any feasibility claim.",
+       "text": "Signal-to-noise regimes follow which variance dominates. Source-limited: SNR grows as sqrt(S). Background-limited: SNR proportional to S over sqrt(B), scaling as diameter times sqrt(time) when the angular aperture, throughput and conditions are held fixed; if the extraction aperture is diffraction-limited and shrinks with diameter, the sky in the aperture falls and scaling can approach diameter squared times sqrt(time). Read-noise-limited: SNR proportional to S itself, scaling as D squared times t, so aperture is doubly precious. Naming the regime is the first step of any feasibility claim.",
        "claimIds": [
         "C04",
         "C03"
@@ -5022,7 +5022,7 @@
        ]
       },
       {
-       "text": "Bright-source precision hits systematics, not photons. Flat-field errors, shutter timing, nonlinearity, and atmospheric scintillation floor single-star ground-based photometry near a tenth of a percent, about one millimagnitude. Differential ensemble methods, which average many comparison stars, can improve on that single-star floor and reach millimagnitude precision, and below it in favourable cases, while stable space photometry reaches tens of parts per million over suitable timescales. Claims below the demonstrated systematic floor need the budget shown, not just photon counts.",
+       "text": "Bright-source precision hits systematics, not photons. Flat-field errors, shutter timing, nonlinearity, and atmospheric scintillation floor single-star ground-based photometry in the range of a tenth of a percent to a percent, roughly one to ten millimagnitudes depending on conditions and calibration. Differential ensemble methods, which average many comparison stars, can improve on that single-star floor and reach about millimagnitude precision, and below it in favourable cases, while stable space photometry reaches tens of parts per million over suitable timescales. Claims below the demonstrated systematic floor need the budget shown, not just photon counts.",
        "claimIds": [
         "C09"
        ],
@@ -5455,7 +5455,7 @@
      "id": "q6",
      "question": "Read noise favours which strategy?",
      "options": [
-      "Longer exposures, binning",
+      "Longer exposures, on-detector binning",
       "Higher detector temperature",
       "Many very short exposures",
       "Much smaller pixels"

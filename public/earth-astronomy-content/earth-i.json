@@ -1555,7 +1555,7 @@
     },
     {
      "sourceId": "ipcc-ar6",
-     "note": "Variability and ENSO change assessment; provenance as in E79."
+     "note": "Variability and ENSO change assessment; IPCC assessment of peer-reviewed literature, summaries government-approved."
     },
     {
      "sourceId": "noaa-ncei",
@@ -2356,7 +2356,7 @@
     },
     {
      "sourceId": "ipcc-ar6",
-     "note": "Paleoclimate assessment and multiproxy reconstructions; provenance as in E79."
+     "note": "Paleoclimate assessment and multiproxy reconstructions; IPCC assessment of peer-reviewed literature, summaries government-approved."
     }
    ],
    "datedFacts": [
@@ -3141,7 +3141,7 @@
     },
     {
      "sourceId": "ipcc-ar6",
-     "note": "Paleoclimate forcing and feedback assessment; provenance as in E79."
+     "note": "Paleoclimate forcing and feedback assessment; IPCC assessment of peer-reviewed literature, summaries government-approved."
     }
    ],
    "datedFacts": [
@@ -4050,7 +4050,7 @@
    "sections": [
     {
      "id": "mechanism",
-     "title": "What is measured: the observing system",
+     "title": "What is measured: surface, satellite, ocean, tide-gauge records",
      "bullets": [
       {
        "text": "Surface temperature records combine land stations and sea surface measurements, homogenised for station moves and instrument changes, with coverage and bias uncertainties quantified. Independent groups using different methods agree on warming magnitude within about a tenth of a degree over the instrumental era.",

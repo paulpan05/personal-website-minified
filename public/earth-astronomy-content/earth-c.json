@@ -7223,7 +7223,7 @@
    "entry": {
     "invitation": "Tap one side of a melon and listen on the other; the sound tells you about the inside. Earthquakes tap the planet, and seismometers around the world listen.",
     "whyItMatters": "Interior structure is the foundation for plate tectonics, geomagnetism, and planetary comparison. Every claim about mantle convection, core formation, or slab fate rests on seismic evidence for where layers are and what they are made of.",
-    "shortAnswer": "Earthquakes radiate compressional P waves, which travel through solids and liquids, and shear S waves, which need a rigid solid. Their speeds depend on elastic moduli and density, so they change at compositional and phase boundaries. Refraction at the Mohorovicic discontinuity, about 35 kilometres deep under continents, first showed crust over mantle. P waves refract strongly at the core-mantle boundary 2890 kilometres down, leaving a shadow zone between about 103 and 142 degrees of angular distance, while S waves vanish beyond about 103 degrees because the outer core is liquid and cannot transmit shear. Waves reflected from and transmitted through the inner core show it is solid, with radius near 1220 kilometres. The 410 and 660 kilometre discontinuities mark mineral phase transitions in olivine-rich mantle. Combining travel times, amplitudes, free oscillations of the whole planet, and Earth's mass and moment of inertia yields reference models such as PREM, with layer boundary depths known to kilometres and densities to about a percent in well-sampled regions.",
+    "shortAnswer": "Earthquakes radiate compressional P waves, which travel through solids and liquids, and shear S waves, which need a rigid solid. Their speeds depend on elastic moduli and density, so they change at compositional and phase boundaries. Refraction at the Mohorovicic discontinuity, about 35 kilometres deep under continents, first showed crust over mantle. P waves refract strongly at the core-mantle boundary 2890 kilometres down, leaving a shadow zone between about 103 and 142 degrees of angular distance, while direct S waves vanish beyond about 103 degrees because the outer core is liquid and cannot transmit shear (converted SKS phases still arrive beyond it). Compressional phases through the inner core fix its radius near 1220 kilometres, while shear-sensitive normal modes show it is solid; direct S waves vanish beyond about 103 degrees, though converted phases such as SKS arrive farther. The 410 and 660 kilometre discontinuities mark mineral phase transitions in olivine-rich mantle. Combining travel times, amplitudes, free oscillations of the whole planet, and Earth's mass and moment of inertia yields reference models such as PREM, with layer boundary depths known to kilometres and densities to about a percent in well-sampled regions.",
     "canSay": [
      "S waves do not traverse the outer core, which is therefore liquid.",
      "Shadow zones locate the core-mantle boundary at about 2890 kilometres depth.",
@@ -7251,7 +7251,7 @@
     },
     {
      "id": "C04",
-     "claim": "S-wave shadow beyond about 103 degrees shows the outer core is liquid."
+     "claim": "Direct S-wave shadow beyond about 103 degrees shows the outer core is liquid; converted SKS phases arrive beyond it."
     },
     {
      "id": "C05",
@@ -7259,7 +7259,7 @@
     },
     {
      "id": "C06",
-     "claim": "Inner-core phases and normal modes show a solid inner core of radius about 1220 km."
+     "claim": "Inner-core compressional phases fix a radius of about 1220 km; shear-sensitive normal modes show the inner core is solid."
     },
     {
      "id": "C07",
@@ -7354,7 +7354,7 @@
        ]
       },
       {
-       "text": "S waves disappear at angular distances beyond about 103 degrees from an earthquake, exactly as expected if a liquid layer blocks shear transmission. Direct P waves are absent between roughly 103 and 142 degrees, apart from weak diffracted and converted arrivals, then reappear refracted through the core, locating the core-mantle boundary at 2890 kilometres depth with kilometre-scale precision.",
+       "text": "Direct mantle S waves disappear at angular distances beyond about 103 degrees from an earthquake, exactly as expected if a liquid layer blocks shear transmission; converted phases such as SKS, which travel as P through the core and convert back to S in the mantle, can still arrive beyond that distance, so the shadow is a statement about direct S, not all shear arrivals. Direct P waves are absent between roughly 103 and 142 degrees (the P-wave shadow), apart from weak diffracted and converted arrivals, then reappear refracted through the core, locating the core-mantle boundary at 2890 kilometres depth with kilometre-scale precision.",
        "claimIds": [
         "C04"
        ],
@@ -7366,7 +7366,7 @@
        ]
       },
       {
-       "text": "Phases traversing the inner core arrive with speeds requiring a solid, denser region of radius about 1220 kilometres, and whole-Earth free oscillations, with periods from minutes to nearly an hour, independently require inner-core solidity and constrain density throughout the planet when combined with total mass.",
+       "text": "Compressional phases traversing the inner core constrain its radius, about 1220 kilometres, and its P-wave speed, but compressional speeds alone do not establish shear rigidity. Solidity rests on shear-sensitive evidence: whole-Earth free oscillations (normal modes), with periods from minutes to nearly an hour, whose frequencies require a finite shear modulus in the inner core, together with inner-core phases and density constraints from total mass and moment of inertia.",
        "claimIds": [
         "C06"
        ],
@@ -7408,7 +7408,7 @@
        ]
       },
       {
-       "text": "Ray parameter, the derivative of travel time with respect to angular distance, equals horizontal slowness and identifies the turning depth of each ray. Plotting travel time against distance and differentiating the curve therefore maps velocity at the deepest point of each ray path, the basis of classical velocity-depth inversion.",
+       "text": "The ray parameter p is the derivative of travel time with respect to angular distance in radians, p = dT/dDelta = r sin i / v, where r is radius, i the incidence angle from radial, and v the local wave speed. It is radius times the local horizontal slowness, not horizontal slowness itself, which is p/r. At a ray turning point i is 90 degrees, so p = r_t/v_t: that one ratio supplies neither turning radius nor velocity separately. Recovering velocity versus depth needs the full travel-time curve and an inversion (classically the Herglotz-Wiechert integral) that uses how p varies with distance, with trade-offs between layers.",
        "claimIds": [
         "C08"
        ],
@@ -7474,7 +7474,7 @@
        ]
       },
       {
-       "text": "Inner-core anisotropy and possible super-rotation of the inner core relative to the mantle are inferred from small travel-time changes over decades. Estimates have been revised downward as data improved, illustrating how temporal claims require careful treatment of earthquake location error and mantle heterogeneity along the path.",
+       "text": "Inner-core anisotropy is inferred from directional travel-time differences: waves travelling roughly parallel to the rotation axis cross the inner core faster than equatorial paths. Possible differential rotation of the inner core relative to the mantle is a separate, temporal claim, investigated with repeating earthquakes whose paths sample the inner core differently over decades; estimates have been revised downward as data improved, illustrating how temporal claims require careful treatment of earthquake location error and mantle heterogeneity along the path.",
        "claimIds": [
         "C06"
        ],
@@ -7511,7 +7511,7 @@
      "labels": {
       "parts": [
        "P rays turn in the mantle",
-       "Shadow zone 103°–142°",
+       "P-wave shadow zone 103°–142°",
        "PKP rays through the core",
        "S rays stop at the core–mantle boundary"
       ]
@@ -7615,7 +7615,7 @@
     {
      "id": "k5",
      "front": "How is inner-core solidity established?",
-     "back": "Phases through the inner core and whole-Earth normal modes require shear rigidity in a region of radius about 1220 km.",
+     "back": "Normal-mode frequencies require shear rigidity in the inner core; compressional phases through it fix its radius near 1220 km but alone would not prove solidity.",
      "claimIds": [
       "C06"
      ],
@@ -7700,7 +7700,7 @@
    "quiz": [
     {
      "id": "q1",
-     "question": "S waves vanish beyond about 103 degrees because the outer core is what?",
+     "question": "Direct S waves vanish beyond about 103 degrees, while converted SKS phases arrive farther, because the outer core is what?",
      "options": [
       "Liquid, with no shear rigidity to transmit them",
       "Too hot for seismometers to record any signal",
@@ -7708,7 +7708,7 @@
       "Solid iron that absorbs all shear wave energy"
      ],
      "answerIndex": 0,
-     "explanation": "Liquids cannot support shear waves.",
+     "explanation": "Liquids cannot support shear waves, so direct S stops at the core; SKS crosses the core as P and converts back to S.",
      "claimIds": [
       "C04"
      ],
@@ -7747,7 +7747,7 @@
       "The boundary between mantle and liquid core",
       "A layer of liquid magma covering the mantle at that depth",
       "A mineral phase transition in olivine-rich mantle",
-      "The base of the crust beneath mountain ranges in continental crust"
+      "A compositional boundary between crust and mantle"
      ],
      "answerIndex": 2,
      "explanation": "Laboratory phase transitions match the seismic jump.",
@@ -7788,7 +7788,7 @@
      "options": [
       "Composition of sediment on the ocean floor",
       "Exact age of the oldest continental crust",
-      "Daily weather patterns in the upper atmosphere",
+      "Crustal thickness beneath mountain ranges",
       "Density distribution and inner-core solidity"
      ],
      "answerIndex": 3,

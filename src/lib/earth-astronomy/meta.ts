@@ -8,7 +8,7 @@ import type { EarthAstronomyUnitMeta } from './types'
 
 export const EARTH_ASTRONOMY_CONTENT_PIN: ContentPin = {
  "surface": "earth-astronomy",
- "version": "6619e80ed0d3f828",
+ "version": "aa84c6773e872c1d",
  "counts": {
   "sections": 19,
   "units": 185,
@@ -17,18 +17,18 @@ export const EARTH_ASTRONOMY_CONTENT_PIN: ContentPin = {
  },
  "sections": {
   "astronomy-a": {
-   "sha256": "eb2212e42f0a4c21ccabdfb06d550f4e8a12da63e202e259cb72d1beeff1e0c6",
-   "bytes": 346034,
+   "sha256": "75ca9c5f13d5d8b79f85bb4c37f18a7c971f31905f9e345d637ece31a9c22b0e",
+   "bytes": 346911,
    "units": 12
   },
   "astronomy-b": {
-   "sha256": "ac17bdb0e2e07da95c5195c68b97b847a1cfa36c9e65a47d6c4b172d2143fd77",
-   "bytes": 420709,
+   "sha256": "7f2cb87e1f9651ec685af37364535dd596c88c59aa0dbb58a0192a2179c68cf0",
+   "bytes": 422229,
    "units": 14
   },
   "astronomy-c": {
-   "sha256": "462477cb4130889fc226185a65b0e3603ba3eb8e60a27c011519e2fbbe74f69b",
-   "bytes": 242438,
+   "sha256": "7dbe27672bfaaa28315bb872087d2525c0c9f052d4af42c8c86ea5d82f8f0e7c",
+   "bytes": 243884,
    "units": 8
   },
   "astronomy-d": {
@@ -37,8 +37,8 @@ export const EARTH_ASTRONOMY_CONTENT_PIN: ContentPin = {
    "units": 16
   },
   "astronomy-e": {
-   "sha256": "da31e241d79f6be2180e9f5d0ec4a4baff8bb136e622450ed72eb2a5a442ce1f",
-   "bytes": 225154,
+   "sha256": "6f724ae7a646c40019df0f849b62f2e78dd9f1728ecf8f1723aa6ffc1e92f627",
+   "bytes": 228175,
    "units": 8
   },
   "astronomy-f": {
@@ -47,13 +47,13 @@ export const EARTH_ASTRONOMY_CONTENT_PIN: ContentPin = {
    "units": 10
   },
   "astronomy-g": {
-   "sha256": "6e3a5f07725cf46610b31ed4cc8e42476cef9bdce71a59aaf42a66150a260fee",
-   "bytes": 294569,
+   "sha256": "7fe4c1bce63e8d80bddf62a199259f6f6fd012979768538ed85243af500f3286",
+   "bytes": 295809,
    "units": 10
   },
   "astronomy-h": {
-   "sha256": "66d969a63ecf75e0c6f76f80a3234be92fd18a6c6a09f328c66717b4dc895e59",
-   "bytes": 292160,
+   "sha256": "7ba453f820c04feac2242f9b224a8138562980e44134d04e08b63d18f3978928",
+   "bytes": 292824,
    "units": 10
   },
   "astronomy-i": {
@@ -62,18 +62,18 @@ export const EARTH_ASTRONOMY_CONTENT_PIN: ContentPin = {
    "units": 6
   },
   "earth-a": {
-   "sha256": "5a227d2361d2efb5b7ab7b6abf4e1e5f19b32e10134794faf7a2ee57f86b4b7d",
-   "bytes": 234511,
+   "sha256": "bce2fe1028213363937302f7fb88132113f4234d28a4c6012d9740b152280745",
+   "bytes": 235393,
    "units": 8
   },
   "earth-b": {
-   "sha256": "8d3d6517aa6ee84db64e30f3f8b48512cfa5ee5f7cad1cffd82ab095e63cc583",
-   "bytes": 275261,
+   "sha256": "6976b67c0e0de626c896e3a2816fcedcb0cc5e4f73bf0eeea6701cad73a807c6",
+   "bytes": 276742,
    "units": 10
   },
   "earth-c": {
-   "sha256": "ac638c869e4f1377d84b242f6fdd60829bef74fb2bd3cb961ee35e85c88c2756",
-   "bytes": 394903,
+   "sha256": "681806fa0261bb4e00a6264ba3a56411c7b17b7bcbcd7394bc9df72ae273549a",
+   "bytes": 396262,
    "units": 14
   },
   "earth-d": {
@@ -82,13 +82,13 @@ export const EARTH_ASTRONOMY_CONTENT_PIN: ContentPin = {
    "units": 6
   },
   "earth-e": {
-   "sha256": "8d73145f089b3720a41b3ca579b463cea16cd40dce40e85a05633c3da6f5e38c",
-   "bytes": 270487,
+   "sha256": "a6182a592001740b1b224a0228285350d02ad6b609301d1e5bd15907df29e78d",
+   "bytes": 271518,
    "units": 10
   },
   "earth-f": {
-   "sha256": "757ec29679fca35b4cbea92c19ec9614adf224008bd7b09eaac9964ba4a4c7df",
-   "bytes": 299394,
+   "sha256": "dcf93d1d4708889cea6ff45d073e6f3ca4a1cdb994c27851576b8d996dfa0357",
+   "bytes": 300349,
    "units": 10
   },
   "earth-g": {
@@ -97,24 +97,24 @@ export const EARTH_ASTRONOMY_CONTENT_PIN: ContentPin = {
    "units": 10
   },
   "earth-h": {
-   "sha256": "416cdf11bde47e71c32fdd14fe5bb4ebda7abdd86af01710f3de3abacae6a5f9",
-   "bytes": 292278,
+   "sha256": "96bfb1d02e7e29ae4b92c783e4511b22465742d0482c60528fd15fdb69f7424d",
+   "bytes": 293386,
    "units": 10
   },
   "earth-i": {
-   "sha256": "e80be7c7e7d4bd4bb2985b2f157f7072e60940d0b146b861b7fd11fe03e0aa76",
-   "bytes": 241127,
+   "sha256": "7bcde0fe958c2db36b14f92c7ac70276e52ea621df1e88fd29db85b249bc4504",
+   "bytes": 241314,
    "units": 8
   },
   "earth-j": {
-   "sha256": "2ef63f50bbb57c934bf72925bbbc8cdb8c0112cb53b56640deae6cb854a0749e",
-   "bytes": 167425,
+   "sha256": "860545ca291cdec3e78643004aa7a2f04b764a00a105c74e29d932bda9063f52",
+   "bytes": 167648,
    "units": 5
   },
   "sources": {
-   "sha256": "0c9bec886a322ca48381f4a3730ecfeb844e4b7f3895aae3f68c1a30f3bc63f1",
-   "bytes": 15729,
-   "units": 94
+   "sha256": "1bc1ddab91cb217c4ce2897c36e69911a14ed16122566934352a5f2ad7ec6fbb",
+   "bytes": 16954,
+   "units": 100
   }
  }
 }
@@ -1446,7 +1446,7 @@ export const EARTH_ASTRONOMY_UNIT_META: EarthAstronomyUnitMeta[] = [
   "accelerated": true,
   "hours": 3,
   "question": "What ingredients turn an ordinary thunderstorm into a supercell, hailstorm, or tornado producer?",
-  "summary": "Severe convection requires instability, moisture, lift, and vertical wind shear in combination. CAPE measures buoyant energy, shear organises rotating supercells and squall lines, and tornadoes concentrate rotation to small scales, with predictability limits that keep warnings probabilistic.",
+  "summary": "Thunderstorm initiation requires instability, moisture and lift; strong vertical wind shear then favours organised, persistent severe storms, while weak-shear pulse storms can still produce severe hail and damaging downbursts. CAPE measures buoyant energy, shear organises rotating supercells and squall lines, and tornadoes concentrate rotation to small scales, with predictability limits that keep warnings probabilistic.",
   "cardCount": 10,
   "quizCount": 8
  },
