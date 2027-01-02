@@ -57,7 +57,8 @@ export function HistoryMap({ map }: { map: HistoryMapData }) {
       <p className="history-meta">{map.dateLabel}<CitationLine item={map} /></p>
       <p>{map.caveat}</p>
       <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={`${map.title}, ${map.dateLabel}. Schematic only; places listed in text below.`} className="history-map-svg">
-        {map.routes?.map((route, i) => <line key={i} x1={PAD + 14 + i * 18} y1={H - PAD - 6} x2={W - PAD - 14 - i * 18} y2={PAD + 6} className="history-map-route" />)}
+        {/* Routes are listed in text below; no diagonal line is drawn
+            across labels (it carried no geographic meaning). */}
         {rows.map((row, r) => row.map((cell, c) => {
           const x = PAD + c * COL_W
           const y = rowY[r]
