@@ -3,7 +3,7 @@ import { ART_CONTENT_PIN } from './index-data'
 import type { ArtImageDerivativeKind, ArtImageRecord } from './images'
 
 /**
- * Rights-cleared Art image records (119), externalized to
+ * Rights-cleared Art image records (118), externalized to
  * `public/art-content/image-records.json` and loaded server-side
  * via the static-assets binding (see src/lib/content-store.ts) —
  * never imported, Worker bundle limit. Types, the URL helper, and

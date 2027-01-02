@@ -68,18 +68,16 @@ async function fetchContentFile<T>(
     const assets = getCloudflareContext().env.ASSETS
     if (assets) {
       const res = await assets.fetch(`https://content-store.local/${rel}`)
-      if (!res.ok) {
-        throw new ContentUnavailableError(
-          `${pin.surface}: assets fetch ${rel} failed with ${res.status}`,
-        )
-      }
-      return (await res.json()) as T
+      if (res.ok) return (await res.json()) as T
+      // Assets miss: under plain `next start`/tests the dev
+      // ASSETS mock points at the (absent) .open-next/assets
+      // directory and 404s every file, so fall through to the
+      // filesystem. In a real Worker deploy the filesystem read
+      // below fails too and the error still surfaces.
     }
-  } catch (err) {
-    // A failed assets fetch is a real deploy defect; only fall
-    // through to the filesystem when there is no Worker context
-    // at all (plain `next start`, tests, gates).
-    if (err instanceof ContentUnavailableError) throw err
+  } catch {
+    // No Worker context at all (plain `next start`, tests,
+    // gates): fall through to the filesystem.
   }
   try {
     const { readFile } = await import('node:fs/promises')

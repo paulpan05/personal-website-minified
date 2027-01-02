@@ -157,7 +157,7 @@
    "visuals": [
     {
      "kind": "diagram",
-     "spec": "Staged step-sequence stills (numbered, original diagrams or photographs of hands, tool angle, and material state at each decision point): Draw the subject from front, side, and top with three measurements each -> Bend the main axis in wire and finish every cut end -> Add limb or support wires and fix the armature to a cardboard base -> Bulk the large volumes with foil, smaller than the final surface -> Check height, width, and depth ratios against the drawings -> Photograph four viewpoints and mark one correction. Motion and pressure are inferred from the stages plus practice feedback; a missing intermediate stage is a production defect.",
+     "spec": "Numbered step-sequence diagram panels (original diagrams of hands, tool angle, and material state at each decision point; diagrams, not photographs): Draw the subject from front, side, and top with three measurements each -> Bend the main axis in wire and finish every cut end -> Add limb or support wires and fix the armature to a cardboard base -> Bulk the large volumes with foil, smaller than the final surface -> Check height, width, and depth ratios against the drawings -> Photograph four viewpoints and mark one correction. Motion and pressure are inferred from the stages plus practice feedback.",
      "role": "demonstration step sequence",
      "altDraft": "Numbered stages showing: Draw the subject from front, side, and top with three measurements each; Bend the main axis in wire and finish every cut end; Add limb or support wires and fix the armature to a cardboard base; Bulk the large volumes with foil, smaller than the final surface; Check height, width, and depth ratios against the drawings; Photograph four viewpoints and mark one correction.",
      "captionDraft": "Step sequence for Sculpture thinking: mass, space, armature. Follow the stages in order and compare your material state at each stage.",
@@ -183,7 +183,7 @@
    ],
    "cards": [
     {
-     "front": "What is wire-end safety in this unit?",
+     "front": "What does 'wire-end safety' mean in this unit?",
      "back": "Cut wire ends are bent back, taped, or buried in foil at once; a bare end at eye or hand height is a puncture hazard, so ends are finished before modeling starts.",
      "sourceRefs": [
       {
@@ -193,7 +193,7 @@
      ]
     },
     {
-     "front": "What is mass in this unit?",
+     "front": "What does 'mass' mean in this unit?",
      "back": "Mass is the solid volume a form occupies; judging it means judging depth as well as height and width.",
      "sourceRefs": [
       {
@@ -203,7 +203,7 @@
      ]
     },
     {
-     "front": "What is negative space in this unit?",
+     "front": "What does 'negative space' mean in this unit?",
      "back": "The shaped gaps inside and between solids are part of the composition and change with viewpoint.",
      "sourceRefs": [
       {
@@ -213,7 +213,7 @@
      ]
     },
     {
-     "front": "What is in the round in this unit?",
+     "front": "What does 'in the round' mean in this unit?",
      "back": "A work in the round is meant to be seen from many sides, so no single outline can carry the design.",
      "sourceRefs": [
       {
@@ -223,12 +223,12 @@
      ]
     },
     {
-     "front": "What is main axis in this unit?",
+     "front": "What does 'main axis' mean in this unit?",
      "back": "The main axis is the dominant directional line of a pose or object; secondary parts are checked against it before detail is added.",
      "synthesis": "Original studio exercise design applying the cited process and safety sources to a home table."
     },
     {
-     "front": "What is center of gravity in this unit?",
+     "front": "What does 'center of gravity' mean in this unit?",
      "back": "A standing form stays up when its center of gravity falls inside its base of support; a maquette reveals tipping problems while they are cheap to fix.",
      "sourceRefs": [
       {
@@ -238,12 +238,12 @@
      ]
     },
     {
-     "front": "What is viewpoint check in this unit?",
+     "front": "What does 'viewpoint check' mean in this unit?",
      "back": "Front, side, and top views must agree on the same volumes; disagreement usually means one view was invented rather than observed.",
      "synthesis": "Original studio exercise design applying the cited process and safety sources to a home table."
     },
     {
-     "front": "What is silhouette test in this unit?",
+     "front": "What does 'silhouette test' mean in this unit?",
      "back": "Turning a model against plain light and reading only its outline exposes weak axes and accidental lumps that surface detail can hide.",
      "synthesis": "Original studio exercise design applying the cited process and safety sources to a home table."
     }
@@ -253,7 +253,7 @@
      "question": "Which option correctly defines in the round?",
      "options": [
       "Weight center kept inside the base",
-      "Eye protection, controlled offcuts, and every cut end bent, taped, or buried",
+      "Wire ends bent inward for safe handling",
       "Designed for viewing from many sides",
       "Shaped gaps that change with viewpoint"
      ],
@@ -287,7 +287,7 @@
      "question": "In practice, main axis refers to what?",
      "options": [
       "Structural join between form and ground",
-      "Eye protection, controlled offcuts, and every cut end bent, taped, or buried",
+      "Direction of the bent wire ends",
       "Dominant line secondary parts answer to",
       "Inner skeleton smaller than the surface"
      ],
@@ -333,9 +333,9 @@
      "question": "Which statement best describes wire-end safety?",
      "options": [
       "Eye protection, controlled offcuts, and every cut end bent, taped, or buried",
-      "Quarter turns against one favored view as the main point under those conditions",
-      "Shaped gaps that change with viewpoint on its own terms in this account",
-      "Cheap bulk that keeps clay layers thin for the works discussed"
+      "Quarter turns of the armature to point exposed tips away from the sculptor",
+      "Wide gaps between exposed wire tips to leave room for the modeling hand",
+      "Foil packed around the wire shafts with bare tips left to anchor the clay"
      ],
      "answerIndex": 0,
      "explanation": "Cut wire ends are bent back, taped, or buried in foil at once; a bare end at eye or hand height is a puncture hazard, so ends are finished before modeling starts.",
@@ -349,7 +349,7 @@
     }
    ],
    "practice": {
-    "prompt": "Complete the practice for sculpture thinking: mass, space, armature: Analyze form in the round and build a wire and foil armature to a measured maquette. Materials — Minimal tier: foil, wire, cardboard. Standard tier: armature wire, modeling clay. No purchase is required to read, take the quiz, or attempt the exercise in Minimal form. Follow the staged step-sequence stills in order, keep or photograph each stage, and finish with the self-checks and rubric below.",
+    "prompt": "Complete the practice for sculpture thinking: mass, space, armature: Analyze form in the round and build a wire and foil armature to a measured maquette. Materials — Minimal tier: foil, wire, cardboard. Standard tier: armature wire, modeling clay. No purchase is required to read, take the quiz, or attempt the exercise in Minimal form. Follow the numbered stage list in this practice and the step-sequence diagram in the visuals in order (the stages are given as text and labelled diagram panels, not photographs), keep or photograph each stage, and finish with the self-checks and rubric below.",
     "materials": {
      "minimal": "foil, wire, cardboard",
      "standard": "armature wire, modeling clay"
@@ -428,6 +428,8 @@
      "Slide: One form in front, side and top views with axis, gravity center, base and inner armature — read the diagram as a chain of checks",
      "Slide: Numbered build stages from measured drawing to foil bulk — correct the skeleton before it disappears",
      "Slide: Model beside its photographs, ratios and standing test — cited reading explains the rule but your record tests the object",
+     "Slide: Side and overhead views of a crouching animal with limb spacing marked; say a hidden gap may survive in depth",
+     "Slide: Enlargement table with drawing dimensions and measured maquette ratios; say the planned depth determines the percentage error",
      "Slide: rubric levels with exemplars. Spoken point: place your work by observable evidence and choose one revision."
     ],
     "deepScript": [
@@ -776,6 +778,46 @@
        {
         "source": "slobodkin-1949",
         "locator": "balance and support"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Side and overhead views of a crouching animal with limb spacing marked; say a hidden gap may survive in depth",
+      "narration": "A crouching animal has a gap between two limbs in your measured drawing. In the side view of the maquette, the gap disappears. Should you move a limb? First follow the nearer limb as you turn the model toward a three quarter view. If the second limb emerges behind it and the gap opens, the two limbs may simply line up from the side. Check their spacing from above against the top drawing. If the foil actually joins them where the drawing leaves space, find out whether the support wires are too close or the foil extends too far. That distinction tells you whether to correct the limb position or reduce the bulk along the gap.",
+      "slideTitle": "Where did the limb gap go?",
+      "slideBullets": [
+       "Two separate limbs can share an outline from one viewpoint.",
+       "The overhead drawing provides a reference for the intended spacing.",
+       "Excess foil can close a gap between correctly positioned wires."
+      ],
+      "sourceRefs": [
+       {
+        "source": "slobodkin-1949",
+        "locator": "space and silhouette in sculpture"
+       },
+       {
+        "source": "slobodkin-1949",
+        "locator": "modeling supports and bulk"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Enlargement table with drawing dimensions and measured maquette ratios; say the planned depth determines the percentage error",
+      "narration": "How deep should an enlarged maquette be? Suppose the drawing gives a height of ten units, a width of six, and a depth of four. You choose a height of twenty, so the corresponding width is twelve and the depth is eight. Your model measures twenty by twelve by nine. A single extra unit sounds small until you ask what fraction of the planned depth it represents. Divide that extra unit by eight and you get twelve and a half percent. That exceeds the ten percent allowance even though the front proportions agree exactly. Mark the excess depth on the side view, then consult the top view to locate which mass extends too far.",
+      "slideTitle": "One extra unit of depth",
+      "slideBullets": [
+       "Doubling the intended height also doubles the planned width and depth.",
+       "Nine units of depth exceed the target by twelve and a half percent.",
+       "Side and top views help locate the excess volume."
+      ],
+      "sourceRefs": [
+       {
+        "source": "slobodkin-1949",
+        "locator": "maquettes and enlargement"
+       },
+       {
+        "source": "slobodkin-1949",
+        "locator": "sculpture in the round; mass and volume"
        }
       ]
      },
@@ -1183,7 +1225,7 @@
    "visuals": [
     {
      "kind": "diagram",
-     "spec": "Staged step-sequence stills (numbered, original diagrams or photographs of hands, tool angle, and material state at each decision point): Make a full-size drawing and number regions by intended level -> Roll or press an even background slab on a board -> Add the farthest layer first, keeping edges sloped -> Build nearer layers in order, checking overlaps against the drawing -> Model detail only after all levels exist -> Check with raking light from both sides and measure three depths. Motion and pressure are inferred from the stages plus practice feedback; a missing intermediate stage is a production defect.",
+     "spec": "Numbered step-sequence diagram panels (original diagrams of hands, tool angle, and material state at each decision point; diagrams, not photographs): Make a full-size drawing and number regions by intended level -> Roll or press an even background slab on a board -> Add the farthest layer first, keeping edges sloped -> Build nearer layers in order, checking overlaps against the drawing -> Model detail only after all levels exist -> Check with raking light from both sides and measure three depths. Motion and pressure are inferred from the stages plus practice feedback.",
      "role": "demonstration step sequence",
      "altDraft": "Numbered stages showing: Make a full-size drawing and number regions by intended level; Roll or press an even background slab on a board; Add the farthest layer first, keeping edges sloped; Build nearer layers in order, checking overlaps against the drawing; Model detail only after all levels exist; Check with raking light from both sides and measure three depths.",
      "captionDraft": "Step sequence for Clay modeling I: relief. Follow the stages in order and compare your material state at each stage.",
@@ -1209,7 +1251,7 @@
    ],
    "cards": [
     {
-     "front": "What is wet clay cleanup in this unit?",
+     "front": "What does 'wet clay cleanup' mean in this unit?",
      "back": "Clay dust is cleaned wet, never dry-swept or blown: dried clay contains silica-bearing minerals, and wet wiping keeps fine particles out of the air.",
      "sourceRefs": [
       {
@@ -1219,7 +1261,7 @@
      ]
     },
     {
-     "front": "What is relief in this unit?",
+     "front": "What does 'relief' mean in this unit?",
      "back": "Relief is sculpture attached to a background plane, with forms projecting toward the viewer by a controlled amount.",
      "sourceRefs": [
       {
@@ -1229,12 +1271,12 @@
      ]
     },
     {
-     "front": "What is depth compression in this unit?",
+     "front": "What does 'depth compression' mean in this unit?",
      "back": "Depth compression translates a deep scene into shallow real height by assigning each layer a planned level.",
      "synthesis": "Original studio exercise design applying the cited process and safety sources to a home table."
     },
     {
-     "front": "What is background plane in this unit?",
+     "front": "What does 'background plane' mean in this unit?",
      "back": "The background is the deepest level of the relief and the reference against which every raised edge is measured.",
      "sourceRefs": [
       {
@@ -1244,7 +1286,7 @@
      ]
     },
     {
-     "front": "What is low and high relief in this unit?",
+     "front": "What does 'low and high relief' mean in this unit?",
      "back": "Low relief projects slightly and relies on overlap and edge; high relief projects strongly and uses cast shadow as design.",
      "sourceRefs": [
       {
@@ -1254,17 +1296,17 @@
      ]
     },
     {
-     "front": "What is full-size drawing in this unit?",
+     "front": "What does 'full-size drawing' mean in this unit?",
      "back": "A drawing at final size fixes shapes and overlaps before clay work, so modeling decisions are about height, not invention.",
      "synthesis": "Original studio exercise design applying the cited process and safety sources to a home table."
     },
     {
-     "front": "What is level map in this unit?",
+     "front": "What does 'level map' mean in this unit?",
      "back": "Numbering regions of the drawing by intended height turns depth into a plan that can be checked with a depth gauge or pin.",
      "synthesis": "Original studio exercise design applying the cited process and safety sources to a home table."
     },
     {
-     "front": "What is overlap order in this unit?",
+     "front": "What does 'overlap order' mean in this unit?",
      "back": "In relief, nearer forms overlap farther ones exactly as in drawing; reversing an overlap reverses the reading of space.",
      "sourceRefs": [
       {
@@ -1330,7 +1372,7 @@
     {
      "question": "Which description of low and high relief is accurate?",
      "options": [
-      "Deepest level; reference for all heights",
+      "Lower versus higher placement on the slab",
       "Forms projecting from a background plane",
       "Dried, unfired, not waterproof or food-safe",
       "Slight projection versus strong projection"
@@ -1370,7 +1412,7 @@
     }
    ],
    "practice": {
-    "prompt": "Complete the practice for clay modeling i: relief: Model a relief with controlled depth compression from a drawing. Materials — Minimal tier: air-dry or modeling clay, household tools. Standard tier: oil-based modeling clay, loop tools. No purchase is required to read, take the quiz, or attempt the exercise in Minimal form. Follow the staged step-sequence stills in order, keep or photograph each stage, and finish with the self-checks and rubric below.",
+    "prompt": "Complete the practice for clay modeling i: relief: Model a relief with controlled depth compression from a drawing. Materials — Minimal tier: air-dry or modeling clay, household tools. Standard tier: oil-based modeling clay, loop tools. No purchase is required to read, take the quiz, or attempt the exercise in Minimal form. Follow the numbered stage list in this practice and the step-sequence diagram in the visuals in order (the stages are given as text and labelled diagram panels, not photographs), keep or photograph each stage, and finish with the self-checks and rubric below.",
     "materials": {
      "minimal": "air-dry or modeling clay, household tools",
      "standard": "oil-based modeling clay, loop tools"
@@ -1449,6 +1491,8 @@
      "Slide: Cross-section of a background plane with four numbered levels and pin depths — the cut view reveals height and edge support",
      "Slide: Build stages from even slab to nearest layer — an ordered build protects levels, detail and cleanliness",
      "Slide: Soft and sharp edges under side and frontal light beside a wet cloth — different claims need different evidence",
+     "Slide: Level map and table of three planned and measured heights; say acceptable individual readings can conceal a reversed step",
+     "Slide: Two slab plans with clockwise corner thickness readings; say equal thickness ranges can conceal different distributions of clay",
      "Slide: rubric levels with exemplars. Spoken point: place your work by observable evidence and choose one revision."
     ],
     "deepScript": [
@@ -1793,6 +1837,50 @@
        {
         "source": "peterson-2012",
         "locator": "drying and shrinkage"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Level map and table of three planned and measured heights; say acceptable individual readings can conceal a reversed step",
+      "narration": "Can three pin readings all pass while two levels trade places? Suppose your map calls for heights of two, four, and six millimetres above the background. Your readings come back at two, five, and four millimetres, in that order. The first point is exact, the second is one millimetre high, and the third is two millimetres low. All three fall within the stated tolerance. But follow the clay from the second point toward the third. Where you planned a rise of two millimetres, you have a drop of one. Circle that pair on the level map. If you raise the third point to six millimetres, you recover the intended order, though the step is still smaller than planned. Bringing the second point back to four restores the full step. Record both the individual errors and the direction of the step between neighboring levels.",
+      "slideTitle": "Three acceptable readings, one reversed step",
+      "slideBullets": [
+       "Each measured height falls within two millimetres of its target.",
+       "The final pair descends where the level map calls for a rise.",
+       "Correcting both points restores the intended height difference."
+      ],
+      "sourceRefs": [
+       {
+        "source": "slobodkin-1949",
+        "locator": "relief ground and projection"
+       },
+       {
+        "source": "slobodkin-1949",
+        "locator": "relief composition"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Two slab plans with clockwise corner thickness readings; say equal thickness ranges can conceal different distributions of clay",
+      "narration": "The four corners of a clay slab can tell two different stories even when the thickness range is identical. Imagine measuring clockwise around one slab and getting six, six, eight, and eight millimetres. On another you get six, eight, six, and eight. Subtract the thinnest reading from the thickest and both ranges come to two millimetres. On the first slab the thick corners share an edge. On the second they sit diagonally across from each other. Sketch the board and put each reading at its corner so you know where to check the clay between them. Even four matching corners would leave the middle unmeasured. Skim light across the bare slab from opposite sides to find any hollow there before building up the relief. The two millimetre allowance applies to projection above the background. It gives you no cutoff for deciding whether the slab itself is even.",
+      "slideTitle": "Mapping thickness around the slab",
+      "slideBullets": [
+       "Identical thickness ranges can come from different arrangements of thick corners.",
+       "Four corner measurements leave the central clay thickness unknown.",
+       "The projection tolerance supplies no separate limit for slab unevenness."
+      ],
+      "sourceRefs": [
+       {
+        "source": "peterson-2012",
+        "locator": "drying and shrinkage"
+       },
+       {
+        "source": "slobodkin-1949",
+        "locator": "relief ground and projection"
+       },
+       {
+        "source": "slobodkin-1949",
+        "locator": "light and edge in relief"
        }
       ]
      },
@@ -2201,7 +2289,7 @@
    "visuals": [
     {
      "kind": "diagram",
-     "spec": "Staged step-sequence stills (numbered, original diagrams or photographs of hands, tool angle, and material state at each decision point): Block cranium and face wedge, or pelvis and rib cage, at measured size -> Mark brow, cheek, jaw, and chin landmarks with small clay pellets -> Check front, profile, back, and top views before adding features -> Add nose, eye sockets, and mouth onto the structure in that order -> Turn a quarter turn after each addition and correct the silhouette -> Unify surfaces and photograph four viewpoints with measurements. Motion and pressure are inferred from the stages plus practice feedback; a missing intermediate stage is a production defect.",
+     "spec": "Numbered step-sequence diagram panels (original diagrams of hands, tool angle, and material state at each decision point; diagrams, not photographs): Block cranium and face wedge, or pelvis and rib cage, at measured size -> Mark brow, cheek, jaw, and chin landmarks with small clay pellets -> Check front, profile, back, and top views before adding features -> Add nose, eye sockets, and mouth onto the structure in that order -> Turn a quarter turn after each addition and correct the silhouette -> Unify surfaces and photograph four viewpoints with measurements. Motion and pressure are inferred from the stages plus practice feedback.",
      "role": "demonstration step sequence",
      "altDraft": "Numbered stages showing: Block cranium and face wedge, or pelvis and rib cage, at measured size; Mark brow, cheek, jaw, and chin landmarks with small clay pellets; Check front, profile, back, and top views before adding features; Add nose, eye sockets, and mouth onto the structure in that order; Turn a quarter turn after each addition and correct the silhouette; Unify surfaces and photograph four viewpoints with measurements.",
      "captionDraft": "Step sequence for Clay modeling II: head & figure. Follow the stages in order and compare your material state at each stage.",
@@ -2227,7 +2315,7 @@
    ],
    "cards": [
     {
-     "front": "What is modeling hygiene in this unit?",
+     "front": "What does 'modeling hygiene' mean in this unit?",
      "back": "Modeling clay is kept off food surfaces, hands are washed after work, and dried crumbs are wet-wiped rather than brushed into the air.",
      "sourceRefs": [
       {
@@ -2237,7 +2325,7 @@
      ]
     },
     {
-     "front": "What is cranium and face wedge in this unit?",
+     "front": "What does 'cranium and face wedge' mean in this unit?",
      "back": "The skull reads as a large cranium mass with a smaller face wedge set into its front; modeling both masses precedes any feature.",
      "sourceRefs": [
       {
@@ -2247,7 +2335,7 @@
      ]
     },
     {
-     "front": "What is brow, cheek, jaw landmarks in this unit?",
+     "front": "What does 'brow, cheek, jaw landmarks' mean in this unit?",
      "back": "Brow ridge, cheekbones, jaw angle, and chin are findable points whose spacing can be measured and compared on the model.",
      "sourceRefs": [
       {
@@ -2257,7 +2345,7 @@
      ]
     },
     {
-     "front": "What is eye socket in this unit?",
+     "front": "What does 'eye socket' mean in this unit?",
      "back": "Eyes sit in sockets beneath the brow ridge, not on the surface of a sphere; the socket shadow is part of the form.",
      "sourceRefs": [
       {
@@ -2267,7 +2355,7 @@
      ]
     },
     {
-     "front": "What is nose projection in this unit?",
+     "front": "What does 'nose projection' mean in this unit?",
      "back": "The nose projects from between the eyes on a triangular structure; its length and angle are checked in profile first.",
      "sourceRefs": [
       {
@@ -2277,7 +2365,7 @@
      ]
     },
     {
-     "front": "What is mouth wrap in this unit?",
+     "front": "What does 'mouth wrap' mean in this unit?",
      "back": "The mouth curves around the dental arch, so its corners sit back from the center line in three-quarter view.",
      "sourceRefs": [
       {
@@ -2287,12 +2375,12 @@
      ]
     },
     {
-     "front": "What is neck angle in this unit?",
+     "front": "What does 'neck angle' mean in this unit?",
      "back": "The neck meets the skull at an angle that sets the head's alertness; a vertical cylinder under a head reads as a mannequin.",
      "synthesis": "Original studio exercise design applying the cited process and safety sources to a home table."
     },
     {
-     "front": "What is symmetry check in this unit?",
+     "front": "What does 'symmetry check' mean in this unit?",
      "back": "Measuring paired landmarks left and right, and viewing the model in a mirror, exposes asymmetry the eye has learned to ignore.",
      "synthesis": "Original studio exercise design applying the cited process and safety sources to a home table."
     }
@@ -2403,7 +2491,7 @@
     }
    ],
    "practice": {
-    "prompt": "Complete the practice for clay modeling ii: head & figure: Model a head or figure additively with landmark checks from multiple viewpoints. Materials — Minimal tier: air-dry or modeling clay, household tools. Standard tier: oil-based modeling clay plus turntable (lazy Susan substitute). No purchase is required to read, take the quiz, or attempt the exercise in Minimal form. Follow the staged step-sequence stills in order, keep or photograph each stage, and finish with the self-checks and rubric below.",
+    "prompt": "Complete the practice for clay modeling ii: head & figure: Model a head or figure additively with landmark checks from multiple viewpoints. Materials — Minimal tier: air-dry or modeling clay, household tools. Standard tier: oil-based modeling clay plus turntable (lazy Susan substitute). No purchase is required to read, take the quiz, or attempt the exercise in Minimal form. Follow the numbered stage list in this practice and the step-sequence diagram in the visuals in order (the stages are given as text and labelled diagram panels, not photographs), keep or photograph each stage, and finish with the self-checks and rubric below.",
     "materials": {
      "minimal": "air-dry or modeling clay, household tools",
      "standard": "oil-based modeling clay plus turntable (lazy Susan substitute)"
@@ -2482,6 +2570,8 @@
      "Slide: Blocked cranium and face wedge with landmark pellets — place and verify the structure before adding features",
      "Slide: Applied features on a smooth ball versus features built on planes — turning and relighting exposes the difference",
      "Slide: Mouth arch seen from three-quarter and above — reading explains the construction while your views test your model",
+     "Slide: Paired head profiles with equal depth and height measurements; say the same ratio can describe two different divisions of head volume",
+     "Slide: Front and side arm studies with three cross sections; say a convincing taper needs checking through the depth of the limb",
      "Slide: rubric levels with exemplars. Spoken point: place your work by observable evidence and choose one revision."
     ],
     "deepScript": [
@@ -2826,6 +2916,42 @@
        {
         "source": "bammes-2017",
         "locator": "mouth and teeth arch"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Paired head profiles with equal depth and height measurements; say the same ratio can describe two different divisions of head volume",
+      "narration": "Suppose your clay head measures ninety millimetres from front to back and one hundred and twenty from chin to crown. That gives you a depth of three quarters of the height. Imagine a second head with exactly those measurements, taken before either nose goes on. On the second head, more of the depth lies in the face wedge, leaving less for the rounded cranium. How could you tell the two apart from the measurement record? You would need the profiles that go with the numbers. Trace each outline from the brow over the top and down the back, then compare how far the wedge comes forward. The ratio records total depth, but it leaves the division between the masses open.",
+      "slideTitle": "Two heads with the same ratio",
+      "slideBullets": [
+       "Both heads measure ninety millimetres deep and one hundred and twenty high.",
+       "A larger face wedge can leave less depth for the cranium.",
+       "Compare the profile outlines to locate differences between the two masses."
+      ],
+      "sourceRefs": [
+       {
+        "source": "bammes-2017",
+        "locator": "head construction and proportions"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Front and side arm studies with three cross sections; say a convincing taper needs checking through the depth of the limb",
+      "narration": "An arm can taper convincingly from elbow to wrist in front view and still look like a tube from the side. Imagine that you built the taper by pressing in only the left and right edges of the clay. What happened to the distance from front to back? Compare that distance near the elbow, halfway along the arm, and near the wrist. At each spot, picture the shape you would see if you could slice straight across the arm. If the middle needs more depth, blend a small addition there and turn the arm again. Watch the front outline as you blend, since spreading that clay sideways could undo the taper you already had.",
+      "slideTitle": "Taper through the arm",
+      "slideBullets": [
+       "A narrowing front outline can conceal a uniform side profile.",
+       "Compare cross sections near both joints and midway between them.",
+       "Check whether added depth changes the width of the arm."
+      ],
+      "sourceRefs": [
+       {
+        "source": "bammes-2017",
+        "locator": "limb construction"
+       },
+       {
+        "source": "slobodkin-1949",
+        "locator": "additive modeling technique"
        }
       ]
      },
@@ -3243,7 +3369,7 @@
    "visuals": [
     {
      "kind": "diagram",
-     "spec": "Staged step-sequence stills (numbered, original diagrams or photographs of hands, tool angle, and material state at each decision point): Choose a shallow relief with sloped sides and no undercuts -> Build a container wall and seal every seam against leaks -> Measure water, sift in plaster wearing a fitted respirator, slake, mix briefly -> Pour a thin detail coat, then fill the mold body -> Wait through the heat peak and full set before release -> Cast, release, and clean everything wet into a lined bucket. Motion and pressure are inferred from the stages plus practice feedback; a missing intermediate stage is a production defect.",
+     "spec": "Numbered step-sequence diagram panels (original diagrams of hands, tool angle, and material state at each decision point; diagrams, not photographs): Choose a shallow relief with sloped sides and no undercuts -> Build a container wall and seal every seam against leaks -> Measure water, sift in plaster wearing a fitted respirator, slake, mix briefly -> Pour a thin detail coat, then fill the mold body -> Wait through the heat peak and full set before release -> Cast, release, and clean everything wet into a lined bucket. Motion and pressure are inferred from the stages plus practice feedback.",
      "role": "demonstration step sequence",
      "altDraft": "Numbered stages showing: Choose a shallow relief with sloped sides and no undercuts; Build a container wall and seal every seam against leaks; Measure water, sift in plaster wearing a fitted respirator, slake, mix briefly; Pour a thin detail coat, then fill the mold body; Wait through the heat peak and full set before release; Cast, release, and clean everything wet into a lined bucket.",
      "captionDraft": "Step sequence for Mold-making & casting basics. Follow the stages in order and compare your material state at each stage.",
@@ -3269,7 +3395,7 @@
    ],
    "cards": [
     {
-     "front": "What is plaster heat rule in this unit?",
+     "front": "What does 'plaster heat rule' mean in this unit?",
      "back": "Setting plaster releases heat and a thick mass can burn skin; plaster is never cast around hands or any body part, without exception.",
      "sourceRefs": [
       {
@@ -3279,7 +3405,7 @@
      ]
     },
     {
-     "front": "What is mold negative in this unit?",
+     "front": "What does 'mold negative' mean in this unit?",
      "back": "A mold records the original in reverse: original projections become hollows in the mold negative and projections again in the cast, and original hollows become mold projections and hollows again in the cast.",
      "sourceRefs": [
       {
@@ -3289,7 +3415,7 @@
      ]
     },
     {
-     "front": "What is undercut in this unit?",
+     "front": "What does 'undercut' mean in this unit?",
      "back": "An undercut is any part that hooks behind another and prevents release; first molds avoid undercuts by design.",
      "sourceRefs": [
       {
@@ -3299,7 +3425,7 @@
      ]
     },
     {
-     "front": "What is one-piece mold in this unit?",
+     "front": "What does 'one-piece mold' mean in this unit?",
      "back": "A one-piece mold suits shallow reliefs and sloped forms that can lift straight out along one direction.",
      "sourceRefs": [
       {
@@ -3309,7 +3435,7 @@
      ]
     },
     {
-     "front": "What is draft angle in this unit?",
+     "front": "What does 'draft angle' mean in this unit?",
      "back": "Slightly sloped sides, called draft, let a cast slide free instead of gripping the mold walls.",
      "sourceRefs": [
       {
@@ -3319,7 +3445,7 @@
      ]
     },
     {
-     "front": "What is plaster and water ratio in this unit?",
+     "front": "What does 'plaster and water ratio' mean in this unit?",
      "back": "Plaster is sifted into measured water, never the reverse, and the ratio decides strength, detail, and setting time.",
      "sourceRefs": [
       {
@@ -3329,12 +3455,12 @@
      ]
     },
     {
-     "front": "What is slaking and mixing in this unit?",
+     "front": "What does 'slaking and mixing' mean in this unit?",
      "back": "Letting plaster slake, absorb water undisturbed, then mixing briefly gives a smooth pour without whipping in air bubbles.",
      "synthesis": "Original studio exercise design applying the cited process and safety sources to a home table."
     },
     {
-     "front": "What is working time in this unit?",
+     "front": "What does 'working time' mean in this unit?",
      "back": "Plaster passes from liquid to cream to set in minutes; the pour must finish before thickening traps bubbles against the surface.",
      "sourceRefs": [
       {
@@ -3351,7 +3477,7 @@
       "Sloped sides letting casts slide free",
       "Single mold lifting in one direction",
       "Pour finished before thickening begins",
-      "Residue set in bucket, never drained"
+      "Tilt of the bucket for pouring plaster"
      ],
      "answerIndex": 0,
      "explanation": "Slightly sloped sides, called draft, let a cast slide free instead of gripping the mold walls.",
@@ -3436,7 +3562,7 @@
      "options": [
       "Plaster sifted into measured water",
       "Single mold lifting in one direction",
-      "Setting plaster heats; never on skin",
+      "Heat released as plaster hardens",
       "Original recorded in reverse relief"
      ],
      "answerIndex": 3,
@@ -3450,7 +3576,7 @@
     }
    ],
    "practice": {
-    "prompt": "Complete the practice for mold-making & casting basics: Make a one-piece plaster mold and cast in plaster under a full dust and heat safety protocol. Materials — Minimal tier: plaster of Paris, container mold. Standard tier: mold rubber (small kit) plus plaster. No purchase is required to read, take the quiz, or attempt the exercise in Minimal form. Follow the staged step-sequence stills in order, keep or photograph each stage, and finish with the self-checks and rubric below. Before mixing, apply plaster-to-plaster separator where plaster meets plaster, use product-specific eye and skin protection, and monitor the heat peak by product timing or a non-contact method without touching setting plaster. Never cast body parts.",
+    "prompt": "Complete the practice for mold-making & casting basics: Make a one-piece plaster mold and cast in plaster under a full dust and heat safety protocol. Materials — Minimal tier: plaster of Paris, container mold. Standard tier: mold rubber (small kit) plus plaster. No purchase is required to read, take the quiz, or attempt the exercise in Minimal form. Follow the numbered stage list in this practice and the step-sequence diagram in the visuals in order (the stages are given as text and labelled diagram panels, not photographs), keep or photograph each stage, and finish with the self-checks and rubric below. Before mixing, apply plaster-to-plaster separator where plaster meets plaster, use product-specific eye and skin protection, and monitor the heat peak by product timing or a non-contact method without touching setting plaster. Never cast body parts.",
     "materials": {
      "minimal": "plaster of Paris, container mold",
      "standard": "mold rubber (small kit) plus plaster"
@@ -3529,6 +3655,8 @@
      "Slide: Cross-section of relief, one-piece mold, draft angle and cast thickness — reading the drawing along the direction of the lift predicts where a pour will succeed or snag.",
      "Slide: Three measuring points on the finished cast beside the stage record — thickness, detail and release are judged from evidence, and a miss changes one named variable.",
      "Slide: Process diagram with heat-peak marks next to the safety notes — each kind of cited evidence settles a particular claim and leaves your own practice to your log.",
+     "Slide: Relief, mold, and cast comparison panel with three marked hollows; say an intended hollow must be distinguished from a bubble pit",
+     "Slide: Plaster timeline separating heat peak, full set, release, and cure; say each timing mark answers a different handling question",
      "Slide: rubric levels with exemplars. Spoken point: place your work by observable evidence and choose one revision."
     ],
     "deepScript": [
@@ -3873,6 +4001,42 @@
        {
         "source": "niosh-2018-176",
         "locator": "air-purifying respirator filter classes"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Relief, mold, and cast comparison panel with three marked hollows; say an intended hollow must be distinguished from a bubble pit",
+      "narration": "A tiny hollow on a plaster cast might be exactly what you wanted. Suppose your relief carries a fine raised line with a small hollow on either side. The cast comes out with three hollows near the line. How many pits belong on your fault sketch? Find the two hollows on the original and follow their positions across to the mold, where you should find two little bumps. Match those bumps to the hollows on the cast. For the third hollow, check whether the mold face is smooth at that spot. If it is, mark just that one as a possible bubble pit. Counting all three would penalize the cast for copying the relief faithfully.",
+      "slideTitle": "Which hollow is a fault?",
+      "slideBullets": [
+       "Two intended hollows flank the raised line on the original.",
+       "Corresponding projections in the mold account for two cast hollows.",
+       "A third hollow against a smooth mold face suggests trapped air."
+      ],
+      "sourceRefs": [
+       {
+        "source": "slobodkin-1949",
+        "locator": "molds and casting"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Plaster timeline separating heat peak, full set, release, and cure; say each timing mark answers a different handling question",
+      "narration": "Once you pass the required safety quiz item, plan a timeline for the plaster. Imagine that your last two entries give the heat peak and a later release time. They establish which came first, but did the plaster reach full set before release? Add a separate mark for full set, using the product information to interpret the timing. Track the heat peak by product timing or a method that requires no contact. Never touch setting plaster to find out how warm it is. Release has to wait for both marks. Extend the record beyond release to include the full cure time the product specifies for handling and finishing. A hard surface alone cannot tell you how damp the cast remains inside.",
+      "slideTitle": "The missing full set mark",
+      "slideBullets": [
+       "Record full set separately from the passing of the heat peak.",
+       "Monitor setting heat without bringing skin into contact with plaster.",
+       "Product cure times govern when handling and finishing can proceed."
+      ],
+      "sourceRefs": [
+       {
+        "source": "slobodkin-1949",
+        "locator": "plaster setting stages"
+       },
+       {
+        "source": "rossol-2001",
+        "locator": "plaster hazards; exothermic setting"
        }
       ]
      },
@@ -4284,7 +4448,7 @@
    "visuals": [
     {
      "kind": "diagram",
-     "spec": "Staged step-sequence stills (numbered, original diagrams or photographs of hands, tool angle, and material state at each decision point): Draw front and side profiles on the block faces -> Clamp the block or set it on a bench hook; glove the holding hand -> Rough out the largest unwanted volumes, cutting away from the body -> Check profiles and thinnest remaining section with a ruler -> Refine planes, then cut detail last -> Wet-wipe dust, cap blades, and photograph the result. Motion and pressure are inferred from the stages plus practice feedback; a missing intermediate stage is a production defect.",
+     "spec": "Numbered step-sequence diagram panels (original diagrams of hands, tool angle, and material state at each decision point; diagrams, not photographs): Draw front and side profiles on the block faces -> Clamp the block or set it on a bench hook; glove the holding hand -> Rough out the largest unwanted volumes, cutting away from the body -> Check profiles and thinnest remaining section with a ruler -> Refine planes, then cut detail last -> Wet-wipe dust, cap blades, and photograph the result. Motion and pressure are inferred from the stages plus practice feedback.",
      "role": "demonstration step sequence",
      "altDraft": "Numbered stages showing: Draw front and side profiles on the block faces; Clamp the block or set it on a bench hook; glove the holding hand; Rough out the largest unwanted volumes, cutting away from the body; Check profiles and thinnest remaining section with a ruler; Refine planes, then cut detail last; Wet-wipe dust, cap blades, and photograph the result.",
      "captionDraft": "Step sequence for Carving: subtractive form. Follow the stages in order and compare your material state at each stage.",
@@ -4310,7 +4474,7 @@
    ],
    "cards": [
     {
-     "front": "What is cut-away discipline in this unit?",
+     "front": "What does 'cut-away discipline' mean in this unit?",
      "back": "Every cut travels away from the body with the holding hand behind the edge; a cut toward a thumb is stopped and re-planned, not forced.",
      "sourceRefs": [
       {
@@ -4320,7 +4484,7 @@
      ]
     },
     {
-     "front": "What is subtractive form in this unit?",
+     "front": "What does 'subtractive form' mean in this unit?",
      "back": "Carving removes material to reveal form, so the design must exist in plan before cutting begins.",
      "sourceRefs": [
       {
@@ -4330,12 +4494,12 @@
      ]
     },
     {
-     "front": "What is block profile map in this unit?",
+     "front": "What does 'block profile map' mean in this unit?",
      "back": "Drawing the intended profile on two faces of the block gives a measurable map for roughing cuts.",
      "synthesis": "Original studio exercise design applying the cited process and safety sources to a home table."
     },
     {
-     "front": "What is roughing out in this unit?",
+     "front": "What does 'roughing out' mean in this unit?",
      "back": "Roughing removes the largest unwanted volumes first while the form stays oversized and blocky.",
      "sourceRefs": [
       {
@@ -4345,7 +4509,7 @@
      ]
     },
     {
-     "front": "What is wood grain in this unit?",
+     "front": "What does 'wood grain' mean in this unit?",
      "back": "Wood grain is the direction of its fibers; cutting with the grain slices cleanly, cutting against it tears and splits ahead of the blade.",
      "sourceRefs": [
       {
@@ -4355,12 +4519,12 @@
      ]
     },
     {
-     "front": "What is soap and foam substitute in this unit?",
+     "front": "What does 'soap and foam substitute' mean in this unit?",
      "back": "Soap and foam are labeled learning substitutes with little grain: they teach planning and edge control, not wood or stone behavior.",
      "synthesis": "Original studio exercise design applying the cited process and safety sources to a home table."
     },
     {
-     "front": "What is soapstone dust in this unit?",
+     "front": "What does 'soapstone dust' mean in this unit?",
      "back": "Soapstone and stone carving produce mineral dust that can contain silica; wet carving, ventilation, and a fitted respirator replace dry grinding.",
      "sourceRefs": [
       {
@@ -4370,7 +4534,7 @@
      ]
     },
     {
-     "front": "What is wood dust in this unit?",
+     "front": "What does 'wood dust' mean in this unit?",
      "back": "Sanding and carving wood creates inhalable dust; small work is wet-wiped clean and larger sanding moves outdoors with a respirator.",
      "sourceRefs": [
       {
@@ -4413,7 +4577,7 @@
     {
      "question": "Which description of subtractive form is accurate?",
      "options": [
-      "Measured planes before any detail",
+      "Form built from stacked planes",
       "Dust wiped wet; sanding ventilated",
       "Wet carving replaces dry grinding",
       "Form revealed by planned removal"
@@ -4476,7 +4640,7 @@
     }
    ],
    "practice": {
-    "prompt": "Complete the practice for carving: subtractive form: Carve a small form in soap or foam, or wood or soapstone, with grain and tool control and cut safety. Materials — Minimal tier: soap bar with no-blade tools (complete no-blade sequence), or soap bar, craft knife, cut-resistant glove, and a holding device or bench hook (no-blade foam and tear substitute available). Standard tier: basswood or soapstone, gouges, glove. No purchase is required to read, take the quiz, or attempt the exercise in Minimal form. Follow the staged step-sequence stills in order, keep or photograph each stage, and finish with the self-checks and rubric below.",
+    "prompt": "Complete the practice for carving: subtractive form: Carve a small form in soap or foam, or wood or soapstone, with grain and tool control and cut safety. Materials — Minimal tier: soap bar with no-blade tools (complete no-blade sequence), or soap bar, craft knife, cut-resistant glove, and a holding device or bench hook (no-blade foam and tear substitute available). Standard tier: basswood or soapstone, gouges, glove. No purchase is required to read, take the quiz, or attempt the exercise in Minimal form. Follow the numbered stage list in this practice and the step-sequence diagram in the visuals in order (the stages are given as text and labelled diagram panels, not photographs), keep or photograph each stage, and finish with the self-checks and rubric below.",
     "materials": {
      "minimal": "soap bar with no-blade tools (complete no-blade sequence), or soap bar, craft knife, cut-resistant glove, and a holding device or bench hook (no-blade foam and tear substitute available)",
      "standard": "basswood or soapstone, gouges, glove"
@@ -4555,6 +4719,8 @@
      "Slide: Carved object with visible tool facets beside the grain-arrow diagram — surface marks can be read as decisions, within limits.",
      "Slide: Numbered stage strip from drawn block to refined planes — photographs and short notes taken at the right moments make sequence and safety checkable.",
      "Slide: Soapstone and wood samples with dust notes — matching each dust claim to its own evidence prevents one material's precautions from standing in for another's.",
+     "Slide: Foam handle worksheet with planned and remaining thicknesses; say both faces share the material available for removal",
+     "Slide: Two block positions with grain arrows, clamp, and gloved hand; say rotating the block changes how grain direction relates to a safe stroke",
      "Slide: rubric levels with exemplars. Spoken point: place your work by observable evidence and choose one revision."
     ],
     "deepScript": [
@@ -4891,6 +5057,46 @@
        {
         "source": "rossol-2001",
         "locator": "wood dust hazards"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Foam handle worksheet with planned and remaining thicknesses; say both faces share the material available for removal",
+      "narration": "For a blade-free rehearsal, imagine tearing a handle shape out of foam. Your plan calls for a handle twelve millimetres thick at its narrowest point. After roughing, you have sixteen millimetres there. That leaves four millimetres to remove across both faces combined. If you take four from each face, you end up with eight. The overall height, width, and depth of the piece might still match your drawings exactly. Check where each face of the handle falls against the profile before you decide how to divide those four millimetres. One face might already sit on its line, leaving all the spare foam on the other side.",
+      "slideTitle": "Four millimetres between two faces",
+      "slideBullets": [
+       "The rough handle exceeds its planned thickness by four millimetres.",
+       "Removing four millimetres twice would leave the handle too thin.",
+       "The profile determines which face still has foam to spare."
+      ],
+      "sourceRefs": [
+       {
+        "source": "slobodkin-1949",
+        "locator": "carving and subtractive sculpture"
+       },
+       {
+        "source": "slobodkin-1949",
+        "locator": "roughing and finishing stages"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Two block positions with grain arrows, clamp, and gloved hand; say rotating the block changes how grain direction relates to a safe stroke",
+      "narration": "Which way should the grain arrow point if you turn a wood block around on the bench? The arrow turns with the block because it describes the fibers. The safe direction for the blade depends on where your body and holding hand are. On a sketch, draw a cut that follows the grain but runs toward your gloved thumb. Cross out that cut and redraw the block in a different position, carrying the grain arrow with it. Mark the clamp and the new position of your holding hand behind the edge. Can you draw a stroke along the fibers that travels away from both hand and body? If you cannot, leave that cut out of the plan.",
+      "slideTitle": "When the grain points toward you",
+      "slideBullets": [
+       "The grain arrow follows the wood as the block turns.",
+       "Reject any proposed stroke that heads toward the gloved thumb.",
+       "Reposition the block and check the stroke against both safety requirements."
+      ],
+      "sourceRefs": [
+       {
+        "source": "slobodkin-1949",
+        "locator": "wood carving and grain"
+       },
+       {
+        "source": "rossol-2001",
+        "locator": "sharp-tool and cutting safety in studio practice"
        }
       ]
      },
@@ -5274,7 +5480,7 @@
    "visuals": [
     {
      "kind": "diagram",
-     "spec": "Staged step-sequence stills (numbered, original diagrams or photographs of hands, tool angle, and material state at each decision point): Screen, wash, and photograph candidate found materials -> Sketch the composition and trace the load path to the base -> Dry-fit parts and test balance before any permanent join -> Join mechanically first, adhesive second, and let cures finish -> Decide surface treatment part by part and record the reasons -> Run tilt and nudge tests and photograph four viewpoints. Motion and pressure are inferred from the stages plus practice feedback; a missing intermediate stage is a production defect.",
+     "spec": "Numbered step-sequence diagram panels (original diagrams of hands, tool angle, and material state at each decision point; diagrams, not photographs): Screen, wash, and photograph candidate found materials -> Sketch the composition and trace the load path to the base -> Dry-fit parts and test balance before any permanent join -> Join mechanically first, adhesive second, and let cures finish -> Decide surface treatment part by part and record the reasons -> Run tilt and nudge tests and photograph four viewpoints. Motion and pressure are inferred from the stages plus practice feedback.",
      "role": "demonstration step sequence",
      "altDraft": "Numbered stages showing: Screen, wash, and photograph candidate found materials; Sketch the composition and trace the load path to the base; Dry-fit parts and test balance before any permanent join; Join mechanically first, adhesive second, and let cures finish; Decide surface treatment part by part and record the reasons; Run tilt and nudge tests and photograph four viewpoints.",
      "captionDraft": "Step sequence for Assemblage & mixed media. Follow the stages in order and compare your material state at each stage.",
@@ -5300,7 +5506,7 @@
    ],
    "cards": [
     {
-     "front": "What is found-material screening in this unit?",
+     "front": "What does 'found-material screening' mean in this unit?",
      "back": "Unknown found material is screened before use: no lead-painted, chemically treated, battery-bearing, or sharp-edged items enter the work unsafely.",
      "sourceRefs": [
       {
@@ -5310,7 +5516,7 @@
      ]
     },
     {
-     "front": "What is assemblage in this unit?",
+     "front": "What does 'assemblage' mean in this unit?",
      "back": "Assemblage composes sculpture from pre-existing objects and fragments joined into a new whole.",
      "sourceRefs": [
       {
@@ -5320,32 +5526,32 @@
      ]
     },
     {
-     "front": "What is literal and abstract reading in this unit?",
+     "front": "What does 'literal and abstract reading' mean in this unit?",
      "back": "A found object reads both as the thing it was and as mass, line, and texture in the new composition.",
      "synthesis": "Original studio exercise design applying the cited process and safety sources to a home table."
     },
     {
-     "front": "What is association control in this unit?",
+     "front": "What does 'association control' mean in this unit?",
      "back": "Former use brings associations the maker can keep, sharpen, or cancel by placement, covering, or surface treatment.",
      "synthesis": "Original studio exercise design applying the cited process and safety sources to a home table."
     },
     {
-     "front": "What is load path in this unit?",
+     "front": "What does 'load path' mean in this unit?",
      "back": "Weight travels through joints to the base; tracing that path on a sketch exposes joints that only glue pretends to hold.",
      "synthesis": "Original studio exercise design applying the cited process and safety sources to a home table."
     },
     {
-     "front": "What is mechanical joinery in this unit?",
+     "front": "What does 'mechanical joinery' mean in this unit?",
      "back": "Screws, wire lashing, brackets, and interlocking shapes carry structural loads more reliably than adhesive alone.",
      "synthesis": "Original studio exercise design applying the cited process and safety sources to a home table."
     },
     {
-     "front": "What is adhesive limits in this unit?",
+     "front": "What does 'adhesive limits' mean in this unit?",
      "back": "Glue bonds surfaces, not structures; heavy or levered parts need mechanical support while adhesive cures and after.",
      "synthesis": "Original studio exercise design applying the cited process and safety sources to a home table."
     },
     {
-     "front": "What is center of gravity in this unit?",
+     "front": "What does 'center of gravity' mean in this unit?",
      "back": "An assemblage stands when its combined center of gravity stays inside the base, tested before surface finishing.",
      "synthesis": "Original studio exercise design applying the cited process and safety sources to a home table."
     }
@@ -5410,7 +5616,7 @@
       "Tilt and nudge test exposing loose joints",
       "Screen out lead paint, chemicals, sharps",
       "Repeated units unifying unlike materials",
-      "Brushed water-based; never spray indoors"
+      "Brush on a water-based protective coat"
      ],
      "answerIndex": 1,
      "explanation": "Unknown found material is screened before use: no lead-painted, chemically treated, battery-bearing, or sharp-edged items enter the work unsafely.",
@@ -5436,7 +5642,7 @@
     }
    ],
    "practice": {
-    "prompt": "Complete the practice for assemblage & mixed media: Build a stable assemblage from found or recycled material with joinery and surface decisions documented. Materials — Minimal tier: recycled materials, glue, wire. Standard tier: basic hand tools added. No purchase is required to read, take the quiz, or attempt the exercise in Minimal form. Follow the staged step-sequence stills in order, keep or photograph each stage, and finish with the self-checks and rubric below.",
+    "prompt": "Complete the practice for assemblage & mixed media: Build a stable assemblage from found or recycled material with joinery and surface decisions documented. Materials — Minimal tier: recycled materials, glue, wire. Standard tier: basic hand tools added. No purchase is required to read, take the quiz, or attempt the exercise in Minimal form. Follow the numbered stage list in this practice and the step-sequence diagram in the visuals in order (the stages are given as text and labelled diagram panels, not photographs), keep or photograph each stage, and finish with the self-checks and rubric below.",
     "materials": {
      "minimal": "recycled materials, glue, wire",
      "standard": "basic hand tools added"
@@ -5515,6 +5721,8 @@
      "Slide: Assemblage silhouette with load arrows and center of gravity over the base — walking the weight downward joint by joint exposes where balance and joinery are separate problems.",
      "Slide: Same found parts shown raw and unified by one coating — surface treatment changes what an object says, not whether it was safe to use.",
      "Slide: Row of repeated caps beside safety and composition references — visual claims are tested by looking, while hazard claims need evidence beyond appearance.",
+     "Slide: Safety worksheet comparing sharp scrap, an intact lid, and bottle caps; say the quality worth keeping guides the choice of a safer part.",
+     "Slide: Front and end views of four slats in straight and staggered rows; say the openings between repeated parts change as you circle the base.",
      "Slide: rubric levels with exemplars. Spoken point: place your work by observable evidence and choose one revision."
     ],
     "deepScript": [
@@ -5851,6 +6059,46 @@
        {
         "source": "epa-lead",
         "locator": "lead hazard context for old painted material"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Safety worksheet comparing sharp scrap, an intact lid, and bottle caps; say the quality worth keeping guides the choice of a safer part.",
+      "narration": "Suppose a piece of sharp scrap metal gives you exactly the glossy patch you wanted against a length of rough rope. Could you keep it if you planned to enclose the edge? That question puts the finishing decision ahead of the safety decision. The scrap fails the initial screen. Leave edge repairs for properly equipped instruction. Instead, describe what you would miss if the scrap disappeared. Was it the gloss, the smoothness, or the size of the patch? If gloss mattered most, a clean, intact tin lid with a glossy face and safe edges might do the job. If the broad mass mattered more, several small glossy caps might break it up too much. Record which quality guided your substitution. You can explain why the lid belongs next to the rope without ever handling the rejected scrap.",
+      "slideTitle": "Replacing sharp scrap",
+      "slideBullets": [
+       "Sharp scrap fails screening even when you plan to enclose its edges.",
+       "Identify the surface quality or mass worth preserving in a substitute.",
+       "An intact glossy lid can maintain the contrast with rough rope."
+      ],
+      "sourceRefs": [
+       {
+        "source": "rossol-2001",
+        "locator": "sharp materials handling"
+       },
+       {
+        "source": "slobodkin-1949",
+        "locator": "assembled and constructed sculpture"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Front and end views of four slats in straight and staggered rows; say the openings between repeated parts change as you circle the base.",
+      "narration": "How many slats can you see from the end of a row? Imagine four upright slats spaced evenly on a base. From the front you see four narrow masses with three openings between them. From one end the nearest slat hides the other three. You might welcome that shift from a steady rhythm to a single still shape. But suppose you want the eye to keep moving around the corner. On your sketch, move alternate slats a little farther back. Predict the view from the end before you try the new arrangement. Two slats should now be visible there, with a gap if the stagger is wide enough. Check both views during the dry fit, then test balance again. In your four finished views, track where the gaps open and close as you move around the base.",
+      "slideTitle": "Rhythm around the corner",
+      "slideBullets": [
+       "Four evenly spaced slats can appear as one mass from the end.",
+       "Staggering alternate slats changes which openings remain visible from each viewpoint.",
+       "Check the revised spacing and balance before making permanent joins."
+      ],
+      "sourceRefs": [
+       {
+        "source": "betti-sale-2011",
+        "locator": "composition: repetition and rhythm"
+       },
+       {
+        "source": "slobodkin-1949",
+        "locator": "assembled and constructed sculpture"
        }
       ]
      },
@@ -6268,7 +6516,7 @@
    "visuals": [
     {
      "kind": "diagram",
-     "spec": "Staged step-sequence stills (numbered, original diagrams or photographs of hands, tool angle, and material state at each decision point): Draw the design mirrored, planning white lines and black fields -> Transfer to the block and cut away from the holding hand on a bench hook -> Pull a proof and mark faults directly on the proof -> Correct the block, then ink thinly with a brayer -> Register each sheet against stops and hand-burnish evenly -> Number the edition, label proofs, and measure registration offsets. Motion and pressure are inferred from the stages plus practice feedback; a missing intermediate stage is a production defect.",
+     "spec": "Numbered step-sequence diagram panels (original diagrams of hands, tool angle, and material state at each decision point; diagrams, not photographs): Draw the design mirrored, planning white lines and black fields -> Transfer to the block and cut away from the holding hand on a bench hook -> Pull a proof and mark faults directly on the proof -> Correct the block, then ink thinly with a brayer -> Register each sheet against stops and hand-burnish evenly -> Number the edition, label proofs, and measure registration offsets. Motion and pressure are inferred from the stages plus practice feedback.",
      "role": "demonstration step sequence",
      "altDraft": "Numbered stages showing: Draw the design mirrored, planning white lines and black fields; Transfer to the block and cut away from the holding hand on a bench hook; Pull a proof and mark faults directly on the proof; Correct the block, then ink thinly with a brayer; Register each sheet against stops and hand-burnish evenly; Number the edition, label proofs, and measure registration offsets.",
      "captionDraft": "Step sequence for Relief print: linocut & woodcut. Follow the stages in order and compare your material state at each stage.",
@@ -6294,7 +6542,7 @@
    ],
    "cards": [
     {
-     "front": "What is cutter safety in this unit?",
+     "front": "What does 'cutter safety' mean in this unit?",
      "back": "Relief cutters travel away from the holding hand on a bench hook; the free hand never waits in front of the blade path.",
      "sourceRefs": [
       {
@@ -6304,7 +6552,7 @@
      ]
     },
     {
-     "front": "What is relief printing in this unit?",
+     "front": "What does 'relief printing' mean in this unit?",
      "back": "In relief printing the raised, uncut surface receives ink and prints; carved areas stay the color of the paper.",
      "sourceRefs": [
       {
@@ -6314,7 +6562,7 @@
      ]
     },
     {
-     "front": "What is mirror reversal in this unit?",
+     "front": "What does 'mirror reversal' mean in this unit?",
      "back": "The print reverses the block left to right, so text and asymmetric motifs are drawn mirrored on the block.",
      "sourceRefs": [
       {
@@ -6324,12 +6572,12 @@
      ]
     },
     {
-     "front": "What is white-line thinking in this unit?",
+     "front": "What does 'white-line thinking' mean in this unit?",
      "back": "Carved white lines out of a dark field are a primary relief language, planned as deliberately as black lines.",
      "synthesis": "Original studio exercise design applying the cited process and safety sources to a home table."
     },
     {
-     "front": "What is wood grain in print in this unit?",
+     "front": "What does 'wood grain in print' mean in this unit?",
      "back": "Woodcut grain can print as texture and splinter against the cut; linoleum cuts evenly without grain direction.",
      "sourceRefs": [
       {
@@ -6339,7 +6587,7 @@
      ]
     },
     {
-     "front": "What is mokuhanga in this unit?",
+     "front": "What does 'mokuhanga' mean in this unit?",
      "back": "Japanese woodblock printing uses water-based pigment, brush application, and a baren hand pad, with carved registration marks for layered color.",
      "sourceRefs": [
       {
@@ -6349,7 +6597,7 @@
      ]
     },
     {
-     "front": "What is gouge profiles in this unit?",
+     "front": "What does 'gouge profiles' mean in this unit?",
      "back": "U- and V-shaped gouges clear areas and draw lines respectively; the tool profile is visible in the printed mark.",
      "sourceRefs": [
       {
@@ -6359,7 +6607,7 @@
      ]
     },
     {
-     "front": "What is proofing in this unit?",
+     "front": "What does 'proofing' mean in this unit?",
      "back": "A proof print is a test impression that reveals uncut ridges, weak lines, and ink problems before the edition begins.",
      "sourceRefs": [
       {
@@ -6404,7 +6652,7 @@
      "question": "In practice, wood grain in print refers to what?",
      "options": [
       "Hand pressure varies; impressions vary more",
-      "Same sheet position for every impression",
+      "Sheet alignment against registration stops",
       "Substitutes teaching reversal, not cutting",
       "Grain texture versus even linoleum cutting"
      ],
@@ -6420,7 +6668,7 @@
     {
      "question": "What does relief printing mean in this unit?",
      "options": [
-      "Same sheet position for every impression",
+      "Matching sheet positions across color runs",
       "Raised surface prints; carving stays white",
       "Water pigment, brush, baren, carved registration",
       "Hand pressure varies; impressions vary more"
@@ -6470,7 +6718,7 @@
     }
    ],
    "practice": {
-    "prompt": "Complete the practice for relief print: linocut & woodcut: Design for reversal, cut, and hand-burnish an editioned relief print with registration. Materials — Minimal tier: foam or eraser block with no-blade tools, or block, craft knife, stamp pad, cut-resistant glove, and a holding device or bench hook. Standard tier: linoleum, cutters, brayer, water-based ink, print paper. No purchase is required to read, take the quiz, or attempt the exercise in Minimal form. Follow the staged step-sequence stills in order, keep or photograph each stage, and finish with the self-checks and rubric below.",
+    "prompt": "Complete the practice for relief print: linocut & woodcut: Design for reversal, cut, and hand-burnish an editioned relief print with registration. Materials — Minimal tier: foam or eraser block with no-blade tools, or block, craft knife, stamp pad, cut-resistant glove, and a holding device or bench hook. Standard tier: linoleum, cutters, brayer, water-based ink, print paper. No purchase is required to read, take the quiz, or attempt the exercise in Minimal form. Follow the numbered stage list in this practice and the step-sequence diagram in the visuals in order (the stages are given as text and labelled diagram panels, not photographs), keep or photograph each stage, and finish with the self-checks and rubric below.",
     "materials": {
      "minimal": "foam or eraser block with no-blade tools, or block, craft knife, stamp pad, cut-resistant glove, and a holding device or bench hook",
      "standard": "linoleum, cutters, brayer, water-based ink, print paper"
@@ -6549,6 +6797,8 @@
      "Slide: White-line carved print examined mark by mark — stroke shape and black areas reveal decisions that can be traced back to the block.",
      "Slide: Brayer, registration stops and spoon in working order — inking, placing and burnishing are kept consistent so differences between impressions can be explained.",
      "Slide: Numbered impression beside a foam-block print — cited methods define the terms, while only the sheets and measurements can support claims about this edition.",
+     "Slide: Mirrored block plan with a continuous curve crossing from white into black; say the cut changes sides where the printed line changes color.",
+     "Slide: Registration table tracking sheet margins and the gap between two color layers; say a consistent margin can conceal a misplaced second color.",
      "Slide: rubric levels with exemplars. Spoken point: place your work by observable evidence and choose one revision."
     ],
     "deepScript": [
@@ -6893,6 +7143,50 @@
        {
         "source": "grabowski-fick-2015",
         "locator": "woodcut versus linocut materials"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Mirrored block plan with a continuous curve crossing from white into black; say the cut changes sides where the printed line changes color.",
+      "narration": "A single curve in a pattern can ask for two quite different cuts. Suppose you draw a sweeping black line on white paper. Halfway across the sheet it crosses into a black field and continues in white. Trace that curve backward from the intended print onto your mirrored plan. On the white side, mark both edges of the black stroke. The narrow strip between them needs to stand high enough to take ink. On the dark side, the strip itself becomes the hollow. What happens right where the colors exchange places? If you run the line cut past the boundary, you take a bite out of the black stroke you meant to save. Mark that stopping point before cutting. Secure the block on a bench hook and direct each cut away from your holding hand. On the proof, follow both edges through the change. Does the eye carry the curve smoothly across, or does one half seem to jump sideways?",
+      "slideTitle": "Where the curve changes color",
+      "slideBullets": [
+       "Preserve a raised strip wherever the curve should print black.",
+       "The white continuation requires a hollow along the same curved path.",
+       "Check the proof for a sideways jump where the colors exchange places."
+      ],
+      "sourceRefs": [
+       {
+        "source": "grabowski-fick-2015",
+        "locator": "relief processes: woodcut and linocut"
+       },
+       {
+        "source": "grabowski-fick-2015",
+        "locator": "reversal in printmaking"
+       },
+       {
+        "source": "rossol-2001",
+        "locator": "sharp-tool and cutting safety in studio practice"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Registration table tracking sheet margins and the gap between two color layers; say a consistent margin can conceal a misplaced second color.",
+      "narration": "Two colors can land in exactly the wrong relationship on every sheet of an edition. Imagine a Japanese woodblock pattern in which a narrow band of one color should meet the edge of a broad field of another. On every impression, a strip of bare paper separates them. Yet the corner of the broad field sits exactly the same distance from the sheet edge each time. How can both observations be true? You measured the position of just one layer. Pick a point where the two colors should meet and measure the gap there across the set. If the gap stays constant, compare the planned edges on the blocks with their carved registration marks. If it changes, check how consistently you seated the paper against those marks for each color. A uniform gap could even belong to the design. Your drawing tells you whether that strip of paper was supposed to be there.",
+      "slideTitle": "Two layers, two measurements",
+      "slideBullets": [
+       "A steady sheet margin establishes the position of only one color.",
+       "Measure the gap between layers at a consistent point across impressions.",
+       "Compare a persistent gap with the drawing and carved registration marks."
+      ],
+      "sourceRefs": [
+       {
+        "source": "grabowski-fick-2015",
+        "locator": "Japanese woodblock method"
+       },
+       {
+        "source": "grabowski-fick-2015",
+        "locator": "registration methods"
        }
       ]
      },
@@ -7305,7 +7599,7 @@
    "visuals": [
     {
      "kind": "diagram",
-     "spec": "Staged step-sequence stills (numbered, original diagrams or photographs of hands, tool angle, and material state at each decision point): Paint a planned image on acetate, wiping lights from a dark field -> Register damp paper and burnish evenly with a spoon -> Pull the monotype and a ghost impression; label both -> Glue textured materials to a collagraph plate and seal it -> Ink the collagraph, wipe recesses, roll the surface, and print -> Compare unique and repeatable results and record plate wear. Motion and pressure are inferred from the stages plus practice feedback; a missing intermediate stage is a production defect.",
+     "spec": "Numbered step-sequence diagram panels (original diagrams of hands, tool angle, and material state at each decision point; diagrams, not photographs): Paint a planned image on acetate, wiping lights from a dark field -> Register damp paper and burnish evenly with a spoon -> Pull the monotype and a ghost impression; label both -> Glue textured materials to a collagraph plate and seal it -> Ink the collagraph, wipe recesses, roll the surface, and print -> Compare unique and repeatable results and record plate wear. Motion and pressure are inferred from the stages plus practice feedback.",
      "role": "demonstration step sequence",
      "altDraft": "Numbered stages showing: Paint a planned image on acetate, wiping lights from a dark field; Register damp paper and burnish evenly with a spoon; Pull the monotype and a ghost impression; label both; Glue textured materials to a collagraph plate and seal it; Ink the collagraph, wipe recesses, roll the surface, and print; Compare unique and repeatable results and record plate wear.",
      "captionDraft": "Step sequence for Monotype & collagraph. Follow the stages in order and compare your material state at each stage.",
@@ -7331,7 +7625,7 @@
    ],
    "cards": [
     {
-     "front": "What is solvent-free plate work in this unit?",
+     "front": "What does 'solvent-free plate work' mean in this unit?",
      "back": "Monotype at home uses acrylic or water-based ink on acetate; oil paint with solvents is explained, not required, and cleanup is water only.",
      "sourceRefs": [
       {
@@ -7341,7 +7635,7 @@
      ]
     },
     {
-     "front": "What is monotype in this unit?",
+     "front": "What does 'monotype' mean in this unit?",
      "back": "A monotype is a unique print transferred from a painted plate, usually yielding one strong impression and a faint ghost.",
      "sourceRefs": [
       {
@@ -7351,7 +7645,7 @@
      ]
     },
     {
-     "front": "What is ghost print in this unit?",
+     "front": "What does 'ghost print' mean in this unit?",
      "back": "The second, paler impression from residual paint is called a ghost and can be worked over as a new image base.",
      "sourceRefs": [
       {
@@ -7361,7 +7655,7 @@
      ]
     },
     {
-     "front": "What is additive and subtractive painting in this unit?",
+     "front": "What does 'additive and subtractive painting' mean in this unit?",
      "back": "Paint can be brushed on the plate additively or wiped away subtractively to draw lights out of a dark field.",
      "sourceRefs": [
       {
@@ -7371,7 +7665,7 @@
      ]
     },
     {
-     "front": "What is transfer reversal in this unit?",
+     "front": "What does 'transfer reversal' mean in this unit?",
      "back": "The print mirrors the painted plate, so gestures and any lettering reverse in transfer.",
      "sourceRefs": [
       {
@@ -7381,17 +7675,17 @@
      ]
     },
     {
-     "front": "What is plate surface in this unit?",
+     "front": "What does 'plate surface' mean in this unit?",
      "back": "A smooth, non-absorbent plate releases paint evenly; scratches and texture on the plate print whether intended or not.",
      "synthesis": "Original studio exercise design applying the cited process and safety sources to a home table."
     },
     {
-     "front": "What is working time in this unit?",
+     "front": "What does 'working time' mean in this unit?",
      "back": "Acrylic on a plate dries fast, so the image is planned, painted, and printed inside a short open time, or a retarder is used by label.",
      "synthesis": "Original studio exercise design applying the cited process and safety sources to a home table."
     },
     {
-     "front": "What is collagraph in this unit?",
+     "front": "What does 'collagraph' mean in this unit?",
      "back": "A collagraph plate is built by gluing textured materials to a support, then inking and printing the constructed surface.",
      "sourceRefs": [
       {
@@ -7420,7 +7714,7 @@
       "Sealed plate surviving ink and wiping",
       "Spoon pressure uneven on deep texture",
       "One strong impression, one faint ghost",
-      "Acrylic on acetate; water cleanup only"
+      "Dried acrylic stencil for repeat prints"
      ],
      "answerIndex": 2,
      "explanation": "A monotype is a unique print transferred from a painted plate, usually yielding one strong impression and a faint ghost.",
@@ -7502,7 +7796,7 @@
     }
    ],
    "practice": {
-    "prompt": "Complete the practice for monotype & collagraph: Produce painterly monotypes and a collagraph plate, and explain unique versus editioned prints. Materials — Minimal tier: acrylic on acetate or suitable acrylic sheet, spoon burnish (glass only if a purpose-appropriate intact plate with protected edges; no improvised thin picture-frame glass). Standard tier: print ink, plexiglass plate, press substitute. No purchase is required to read, take the quiz, or attempt the exercise in Minimal form. Follow the staged step-sequence stills in order, keep or photograph each stage, and finish with the self-checks and rubric below.",
+    "prompt": "Complete the practice for monotype & collagraph: Produce painterly monotypes and a collagraph plate, and explain unique versus editioned prints. Materials — Minimal tier: acrylic on acetate or suitable acrylic sheet, spoon burnish (glass only if a purpose-appropriate intact plate with protected edges; no improvised thin picture-frame glass). Standard tier: print ink, plexiglass plate, press substitute. No purchase is required to read, take the quiz, or attempt the exercise in Minimal form. Follow the numbered stage list in this practice and the step-sequence diagram in the visuals in order (the stages are given as text and labelled diagram panels, not photographs), keep or photograph each stage, and finish with the self-checks and rubric below.",
     "materials": {
      "minimal": "acrylic on acetate or suitable acrylic sheet, spoon burnish (glass only if a purpose-appropriate intact plate with protected edges; no improvised thin picture-frame glass)",
      "standard": "print ink, plexiglass plate, press substitute"
@@ -7581,6 +7875,8 @@
      "Slide: process diagram of painted plate, damp paper and spoon path — work backward from printed marks to the actions that made them",
      "Slide: blurred pull beside the planned image — softness only counts when it was intended, so isolate one cause and repaint",
      "Slide: sealed plate with texture map and pull count — cited passages test the general rule while your own record sets the plate's limit",
+     "Slide: Three acetate plans for a light band made by wiping, brushing, and combining both; say the edges reveal differences within a monotype series.",
+     "Slide: Collagraph cross section and paired pulls with and without surface rolling; say two impressions help distinguish ink from raised and recessed areas.",
      "Slide: rubric levels with exemplars. Spoken point: place your work by observable evidence and choose one revision."
     ],
     "deepScript": [
@@ -7925,6 +8221,50 @@
        {
         "source": "grabowski-fick-2015",
         "locator": "unique prints and editions"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Three acetate plans for a light band made by wiping, brushing, and combining both; say the edges reveal differences within a monotype series.",
+      "narration": "Imagine three monotypes built around a single band of light running through a dark field. In the first, wipe a broad path through wet acrylic on acetate. For the second, brush two dark areas toward each other, leaving a strip of clear acetate between them. For the third, wipe the band and then brush back into it from one side. All three plans could give you much the same light shape. The difference you want to study lies along its edges. Where does a brushstroke reach into the light? Where can you follow the drag of a wipe through the dark? Describe each edge on the print before consulting your notes. If you cannot tell which way you made one band, keep that result in the series. Two different gestures on acetate may leave remarkably similar edges on paper.",
+      "slideTitle": "Three ways to make light",
+      "slideBullets": [
+       "A shared band of light connects three individually painted monotypes.",
+       "Brushing around clear acetate offers another way to shape the light.",
+       "Compare transferred edges before checking how each band was made."
+      ],
+      "sourceRefs": [
+       {
+        "source": "grabowski-fick-2015",
+        "locator": "monotype painting methods"
+       },
+       {
+        "source": "grabowski-fick-2015",
+        "locator": "unique prints and editions"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Collagraph cross section and paired pulls with and without surface rolling; say two impressions help distinguish ink from raised and recessed areas.",
+      "narration": "Imagine a dark line running alongside a raised strip of string on a collagraph. Did the top of the string print, or did ink collect beside it? Try separating the two stages of inking on a sealed plate made from screened materials. For one impression, wipe ink into the recesses and leave off the final roll. For the next, repeat that wiping and roll ink over the raised surface too. Keep the paper slightly damp for both and follow the same spoon path. If a narrow line appears on the first sheet and broadens on the second, you have evidence that both levels contributed. A missing line is harder to interpret. A spoon may fail to press paper into a deep recess even when ink is there. Label both pulls as hand burnished and include them in your plate count.",
+      "slideTitle": "Where the string prints dark",
+      "slideBullets": [
+       "Compare a wiped impression with one that also receives surface rolling.",
+       "A broader printed line suggests contributions from both levels of the plate.",
+       "Hand burnishing can leave ink behind in deep recesses."
+      ],
+      "sourceRefs": [
+       {
+        "source": "grabowski-fick-2015",
+        "locator": "collagraph inking methods"
+       },
+       {
+        "source": "grabowski-fick-2015",
+        "locator": "collagraph inking and tone"
+       },
+       {
+        "source": "grabowski-fick-2015",
+        "locator": "paper preparation"
        }
       ]
      },
@@ -8342,7 +8682,7 @@
    "visuals": [
     {
      "kind": "diagram",
-     "spec": "Staged step-sequence stills (numbered, original diagrams or photographs of hands, tool angle, and material state at each decision point): Incise test lines at varied angle and pressure on a plate corner -> Draw the image in reverse and incise main lines, raising burr -> Ink the plate, forcing ink into lines, then wipe to chosen tone -> Lay damp paper, register, and burnish firmly and evenly -> Pull impressions in numbered order and compare line richness -> Clean with water-based methods and cap the needle. Motion and pressure are inferred from the stages plus practice feedback; a missing intermediate stage is a production defect.",
+     "spec": "Numbered step-sequence diagram panels (original diagrams of hands, tool angle, and material state at each decision point; diagrams, not photographs): Incise test lines at varied angle and pressure on a plate corner -> Draw the image in reverse and incise main lines, raising burr -> Ink the plate, forcing ink into lines, then wipe to chosen tone -> Lay damp paper, register, and burnish firmly and evenly -> Pull impressions in numbered order and compare line richness -> Clean with water-based methods and cap the needle. Motion and pressure are inferred from the stages plus practice feedback.",
      "role": "demonstration step sequence",
      "altDraft": "Numbered stages showing: Incise test lines at varied angle and pressure on a plate corner; Draw the image in reverse and incise main lines, raising burr; Ink the plate, forcing ink into lines, then wipe to chosen tone; Lay damp paper, register, and burnish firmly and evenly; Pull impressions in numbered order and compare line richness; Clean with water-based methods and cap the needle.",
      "captionDraft": "Step sequence for Intaglio without acid: drypoint. Follow the stages in order and compare your material state at each stage.",
@@ -8368,7 +8708,7 @@
    ],
    "cards": [
     {
-     "front": "What is no acid at home in this unit?",
+     "front": "What does 'no acid at home' mean in this unit?",
      "back": "Acid etching is explained as history and chemistry but never performed in this course; drypoint substitutes a needle for the acid bath.",
      "sourceRefs": [
       {
@@ -8378,7 +8718,7 @@
      ]
     },
     {
-     "front": "What is intaglio in this unit?",
+     "front": "What does 'intaglio' mean in this unit?",
      "back": "Intaglio holds ink in recessed lines below the plate surface; wiping cleans the surface so only lines print.",
      "sourceRefs": [
       {
@@ -8388,7 +8728,7 @@
      ]
     },
     {
-     "front": "What is drypoint in this unit?",
+     "front": "What does 'drypoint' mean in this unit?",
      "back": "Drypoint scratches lines directly into the plate with a needle, without acid, ground, or biting.",
      "sourceRefs": [
       {
@@ -8398,7 +8738,7 @@
      ]
     },
     {
-     "front": "What is burr in this unit?",
+     "front": "What does 'burr' mean in this unit?",
      "back": "The needle throws up a ridge of displaced material, the burr, which holds extra ink and prints a soft velvety line.",
      "sourceRefs": [
       {
@@ -8408,7 +8748,7 @@
      ]
     },
     {
-     "front": "What is burr fragility in this unit?",
+     "front": "What does 'burr fragility' mean in this unit?",
      "back": "Printing pressure flattens burr quickly, so drypoint editions are small and early impressions print richest.",
      "sourceRefs": [
       {
@@ -8418,7 +8758,7 @@
      ]
     },
     {
-     "front": "What is plate tone in this unit?",
+     "front": "What does 'plate tone' mean in this unit?",
      "back": "A thin film of ink left by incomplete wiping prints as plate tone, a deliberate gray atmosphere when controlled.",
      "sourceRefs": [
       {
@@ -8428,7 +8768,7 @@
      ]
     },
     {
-     "front": "What is wiping sequence in this unit?",
+     "front": "What does 'wiping sequence' mean in this unit?",
      "back": "Ink is pushed into lines, then wiped with tarlatan or a substitute cloth, then hand-wiped to the chosen tone.",
      "sourceRefs": [
       {
@@ -8438,7 +8778,7 @@
      ]
     },
     {
-     "front": "What is damp paper in this unit?",
+     "front": "What does 'damp paper' mean in this unit?",
      "back": "Dampened paper softens and is pressed into recessed lines to lift ink out; dry paper cannot reach it.",
      "sourceRefs": [
       {
@@ -8455,7 +8795,7 @@
       "Displaced ridge holding extra ink",
       "Damp paper pressed into recessed lines",
       "Ink in, cloth wipe, hand finish",
-      "Needle-scratched lines, no acid used"
+      "Groove cut beneath the plate surface"
      ],
      "answerIndex": 0,
      "explanation": "The needle throws up a ridge of displaced material, the burr, which holds extra ink and prints a soft velvety line.",
@@ -8471,7 +8811,7 @@
      "options": [
       "Embossed border recording plate pressure",
       "Residual film printing as gray atmosphere",
-      "Etching studied, never performed at home",
+      "Etching acid dissolving the raised burr",
       "Pressure flattening burr; small editions"
      ],
      "answerIndex": 3,
@@ -8540,7 +8880,7 @@
      "options": [
       "Residual film printing as gray atmosphere",
       "Ground protects; needle exposes; acid bites",
-      "Etching studied, never performed at home",
+      "Depth of a line bitten into an etched plate",
       "Pressure flattening burr; small editions"
      ],
      "answerIndex": 0,
@@ -8554,7 +8894,7 @@
     }
    ],
    "practice": {
-    "prompt": "Complete the practice for intaglio without acid: drypoint: Incise, ink, wipe, and hand-print a drypoint, with acid etching explained but not performed at home. Materials — Minimal tier: acetate or old CD, needle, ink. Standard tier: copper or zinc plate, etching needle, tarlatan substitute. No purchase is required to read, take the quiz, or attempt the exercise in Minimal form. Follow the staged step-sequence stills in order, keep or photograph each stage, and finish with the self-checks and rubric below.",
+    "prompt": "Complete the practice for intaglio without acid: drypoint: Incise, ink, wipe, and hand-print a drypoint, with acid etching explained but not performed at home. Materials — Minimal tier: acetate or old CD, needle, ink. Standard tier: copper or zinc plate, etching needle, tarlatan substitute. No purchase is required to read, take the quiz, or attempt the exercise in Minimal form. Follow the numbered stage list in this practice and the step-sequence diagram in the visuals in order (the stages are given as text and labelled diagram panels, not photographs), keep or photograph each stage, and finish with the self-checks and rubric below.",
     "materials": {
      "minimal": "acetate or old CD, needle, ink",
      "standard": "copper or zinc plate, etching needle, tarlatan substitute"
@@ -8633,6 +8973,8 @@
      "Slide: cross-section of incised line, burr ridge and damp paper — each part of the diagram has a visible counterpart on the sheet",
      "Slide: scratched old CD beside a metal plate — a labeled substitute teaches incising and wiping but limits what you may conclude",
      "Slide: numbered impressions with wiping notes — match each claim to the kind of cited passage or record that can test it",
+     "Slide: Plate and paper panels with three unequal strokes; say mirror transfer changes which side the short strokes occupy",
+     "Slide: Three copper plate trials with columns for angle, pressure, width, and burr; say paired trials separate the effects of two needle adjustments",
      "Slide: rubric levels with exemplars. Spoken point: place your work by observable evidence and choose one revision."
     ],
     "deepScript": [
@@ -8985,6 +9327,50 @@
        {
         "source": "rossol-2001",
         "locator": "acids and etching hazards"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Plate and paper panels with three unequal strokes; say mirror transfer changes which side the short strokes occupy",
+      "narration": "Suppose you want the finished print to have a long upright line with two short strokes to its left. The upper stroke should be shorter than the lower one. Before you incise anything, describe the arrangement on the plate. Both short strokes belong on the right of the upright. Which one goes on top? The shorter one still does. You can check your drawing by tracing the pair from top to bottom, then reading across from left to right. Only the second reading should change when you go from plate to paper. Imagine the printed strokes end up on the correct side, but the longer one sits above the shorter one. Blaming the transfer would send you back to the wrong stage. Compare the reversed drawing with the incised plate to find where you swapped the two lengths. Even a beautifully printed burr line can be in the wrong place.",
+      "slideTitle": "Which stroke goes on top?",
+      "slideBullets": [
+       "The short strokes change sides when the plate prints.",
+       "The upper stroke keeps its position above the lower stroke.",
+       "Comparing drawing and plate helps locate an error in placement."
+      ],
+      "sourceRefs": [
+       {
+        "source": "grabowski-fick-2015",
+        "locator": "drypoint technique"
+       },
+       {
+        "source": "grabowski-fick-2015",
+        "locator": "plate mark and impression"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Three copper plate trials with columns for angle, pressure, width, and burr; say paired trials separate the effects of two needle adjustments",
+      "narration": "How much of a wider line came from pressing harder, and how much came from tipping the needle? Imagine three trial strokes in the corner of a copper plate. For the first, choose a comfortable needle angle and light pressure. For the second, keep that angle and press harder. For the third, return to light pressure and change the angle. Cut away from your holding hand throughout, then cap the needle. On the first impression, compare strokes one and two for the effect of pressure. Compare one and three for the effect of angle. What would you learn from comparing two and three alone? Both settings changed, so either could account for a difference in width. Give the softness along each edge a separate place in your notes. If you want a narrow stroke with a generous halo, you need to know which trial gave you both qualities together.",
+      "slideTitle": "Three strokes, two needle adjustments",
+      "slideBullets": [
+       "Two strokes at the same angle isolate the pressure change.",
+       "Light pressure provides a common setting for comparing needle angles.",
+       "Record printed width and edge softness separately for each trial."
+      ],
+      "sourceRefs": [
+       {
+        "source": "grabowski-fick-2015",
+        "locator": "drypoint technique"
+       },
+       {
+        "source": "grabowski-fick-2015",
+        "locator": "drypoint burr"
+       },
+       {
+        "source": "rossol-2001",
+        "locator": "sharp tool storage"
        }
       ]
      },
@@ -9393,7 +9779,7 @@
    "visuals": [
     {
      "kind": "diagram",
-     "spec": "Staged step-sequence stills (numbered, original diagrams or photographs of hands, tool angle, and material state at each decision point): Separate the image into two color layers with bridges planned -> Cut paper or film stencils and attach them to the screen -> Set registration marks and stops for identical sheet placement -> Print color one, dry fully, then register and print color two -> Clean the screen promptly before ink dries, in a dedicated non-food wash area after removing excess ink, capturing residues and wash water where required for disposal under product and local wastewater rules -> Measure corner offsets and count full-coverage impressions. Motion and pressure are inferred from the stages plus practice feedback; a missing intermediate stage is a production defect.",
+     "spec": "Numbered step-sequence diagram panels (original diagrams of hands, tool angle, and material state at each decision point; diagrams, not photographs): Separate the image into two color layers with bridges planned -> Cut paper or film stencils and attach them to the screen -> Set registration marks and stops for identical sheet placement -> Print color one, dry fully, then register and print color two -> Clean the screen promptly before ink dries, in a dedicated non-food wash area after removing excess ink, capturing residues and wash water where required for disposal under product and local wastewater rules -> Measure corner offsets and count full-coverage impressions. Motion and pressure are inferred from the stages plus practice feedback.",
      "role": "demonstration step sequence",
      "altDraft": "Numbered stages showing: Separate the image into two color layers with bridges planned; Cut paper or film stencils and attach them to the screen; Set registration marks and stops for identical sheet placement; Print color one, dry fully, then register and print color two; Clean the screen promptly before ink dries, in a dedicated non-food wash area after removing excess ink, capturing residues and wash water where required for disposal under product and local wastewater rules; Measure corner offsets and count full-coverage impressions.",
      "captionDraft": "Step sequence for Screenprint & stencil. Follow the stages in order and compare your material state at each stage.",
@@ -9401,11 +9787,11 @@
     },
     {
      "kind": "image",
-     "spec": "Public-domain screenprint or stencil print with flat layered color.",
+     "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "imageQuery": "Met Open Access public domain screenprint",
      "role": "exemplar",
-     "altDraft": "Screenprint or stencil print with flat layered color.",
-     "captionDraft": "Study the exemplar against the unit criteria before starting the practice.",
+     "altDraft": "No image is shown for this study. Screenprint or stencil print with flat layered color.",
+     "captionDraft": "Text-only study: Study the exemplar against the unit criteria before starting the practice.",
      "synthesis": "Selection criteria for this unit; any hosted image must carry a complete CC0, public-domain, or CC BY rights record and a cultural-protocol screen before use; sacred or funerary material is described rather than copied, and historical figure exemplars are presented in a sober academic frame."
     },
     {
@@ -9419,7 +9805,7 @@
    ],
    "cards": [
     {
-     "front": "What is water-based ink rule in this unit?",
+     "front": "What does 'water-based ink rule' mean in this unit?",
      "back": "Screenprinting here uses water-based ink and paper or film stencils; solvent inks and photo-emulsion chemicals are substituted away at home.",
      "sourceRefs": [
       {
@@ -9429,7 +9815,7 @@
      ]
     },
     {
-     "front": "What is stencil principle in this unit?",
+     "front": "What does 'stencil principle' mean in this unit?",
      "back": "A stencil blocks ink where it covers the mesh and lets ink pass where the mesh is open, printing flat color areas.",
      "sourceRefs": [
       {
@@ -9439,7 +9825,7 @@
      ]
     },
     {
-     "front": "What is mesh and squeegee in this unit?",
+     "front": "What does 'mesh and squeegee' mean in this unit?",
      "back": "The squeegee forces ink through open mesh in one firm pass; angle and pressure decide ink deposit.",
      "sourceRefs": [
       {
@@ -9449,7 +9835,7 @@
      ]
     },
     {
-     "front": "What is layer separation in this unit?",
+     "front": "What does 'layer separation' mean in this unit?",
      "back": "Each color needs its own stencil and pass, so the image is separated into layers before any printing begins.",
      "sourceRefs": [
       {
@@ -9459,7 +9845,7 @@
      ]
     },
     {
-     "front": "What is stencil bridges in this unit?",
+     "front": "What does 'stencil bridges' mean in this unit?",
      "back": "Islands inside a stencil need bridges of material to hold them, and those bridges print as gaps in the color.",
      "sourceRefs": [
       {
@@ -9469,17 +9855,17 @@
      ]
     },
     {
-     "front": "What is transparent overlap in this unit?",
+     "front": "What does 'transparent overlap' mean in this unit?",
      "back": "Transparent inks create new colors where layers overlap, planned on a test strip before the edition.",
      "synthesis": "Original studio exercise design applying the cited process and safety sources to a home table."
     },
     {
-     "front": "What is paper-white lines in this unit?",
+     "front": "What does 'paper-white lines' mean in this unit?",
      "back": "Deliberate small gaps between layers print as lines of bare paper, a drawn element made by absence.",
      "synthesis": "Original studio exercise design applying the cited process and safety sources to a home table."
     },
     {
-     "front": "What is registration marks in this unit?",
+     "front": "What does 'registration marks' mean in this unit?",
      "back": "Marks outside the image area align each color pass to the same sheet position within a millimetre.",
      "sourceRefs": [
       {
@@ -9513,7 +9899,7 @@
       "Overlap colors planned on test strips",
       "Corner offsets measured in millimetres",
       "Water-based ink; no emulsion chemicals",
-      "Outside marks aligning every color pass"
+      "Margin marks aligning successive colors"
      ],
      "answerIndex": 2,
      "explanation": "Screenprinting here uses water-based ink and paper or film stencils; solvent inks and photo-emulsion chemicals are substituted away at home.",
@@ -9529,9 +9915,9 @@
      "question": "Which description of mesh and squeegee is accurate?",
      "options": [
       "Flood fills mesh; print stroke drives",
-      "One firm pass forcing ink through as a general claim",
+      "One firm squeegee pass driving ink through open mesh",
       "Labels checked; toxic metals excluded",
-      "Overlap colors planned on test strips in practice"
+      "Mesh density determines the hue of overlapping inks"
      ],
      "answerIndex": 1,
      "explanation": "The squeegee forces ink through open mesh in one firm pass; angle and pressure decide ink deposit.",
@@ -9546,7 +9932,7 @@
      "question": "In practice, stencil principle refers to what?",
      "options": [
       "Blocked mesh stops ink; open mesh prints",
-      "Water-based ink; no emulsion chemicals",
+      "Water-based ink dissolves the stencil",
       "Full-coverage impressions counted against misprints",
       "Wash now; dried ink blocks permanently"
      ],
@@ -9562,7 +9948,7 @@
     {
      "question": "A learner asks about transparent overlap. Which answer is correct?",
      "options": [
-      "Water-based ink; no emulsion chemicals",
+      "Water-based layers mask earlier colors",
       "Overlap colors planned on test strips",
       "Wash now; dried ink blocks permanently",
       "Corner offsets measured in millimetres"
@@ -9590,7 +9976,7 @@
     }
    ],
    "practice": {
-    "prompt": "Complete the practice for screenprint & stencil: Build a paper or film stencil screen and print a two-color registered image with water-based ink. Materials — Minimal tier: stencil plus sponge stipple. Standard tier: screen frame, squeegee, water-based screen ink. No purchase is required to read, take the quiz, or attempt the exercise in Minimal form. Follow the staged step-sequence stills in order, keep or photograph each stage, and finish with the self-checks and rubric below.",
+    "prompt": "Complete the practice for screenprint & stencil: Build a paper or film stencil screen and print a two-color registered image with water-based ink. Materials — Minimal tier: stencil plus sponge stipple. Standard tier: screen frame, squeegee, water-based screen ink. No purchase is required to read, take the quiz, or attempt the exercise in Minimal form. Follow the numbered stage list in this practice and the step-sequence diagram in the visuals in order (the stages are given as text and labelled diagram panels, not photographs), keep or photograph each stage, and finish with the self-checks and rubric below.",
     "materials": {
      "minimal": "stencil plus sponge stipple",
      "standard": "screen frame, squeegee, water-based screen ink"
@@ -9669,6 +10055,8 @@
      "Slide: diagram of mesh, squeegee angle and off-contact gap — rehearse the motion from flood stroke to lifting mesh",
      "Slide: test strip crossing two inks — an overlap color stays a prediction until the dried layers are actually tried",
      "Slide: ink jar label beside the stencil kit — pigment safety and print quality are settled by different kinds of evidence",
+     "Slide: Two stencil plans with a bridge crossing a transparent overlap; say a bridge can leave a line of the second color",
+     "Slide: Five-pull worksheet with paired corner offsets and coverage results; say averaging corner measurements can hide a registration failure",
      "Slide: rubric levels with exemplars. Spoken point: place your work by observable evidence and choose one revision."
     ],
     "deepScript": [
@@ -10009,6 +10397,46 @@
        {
         "source": "rossol-2001",
         "locator": "pigment hazards and labels"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Two stencil plans with a bridge crossing a transparent overlap; say a bridge can leave a line of the second color",
+      "narration": "What color will a stencil bridge leave inside an overlap? Imagine a bridge running across an opening in your first stencil. The second stencil has an opening that crosses half the length of that bridge. Follow the bridge from one end to the other after both transparent colors have printed. Along the first half, neither ink reaches the paper, so the line stays white. Along the other half, the second ink reaches bare paper. There the line takes the second color alone, surrounded by the mixed color of the overlap. A single continuous strip of stencil material has produced a line that changes color halfway along. If you want white along its entire length, trace the bridge onto your second separation drawing and plan where that stencil must also block the mesh.",
+      "slideTitle": "A bridge that changes color",
+      "slideBullets": [
+       "A bridge blocks only the ink passing through its own stencil.",
+       "The second color can occupy part of the bridge gap.",
+       "A continuous white line requires both stencils to block ink there."
+      ],
+      "sourceRefs": [
+       {
+        "source": "grabowski-fick-2015",
+        "locator": "stencil cutting and bridges"
+       },
+       {
+        "source": "grabowski-fick-2015",
+        "locator": "color separation for screenprint"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Five-pull worksheet with paired corner offsets and coverage results; say averaging corner measurements can hide a registration failure",
+      "narration": "Suppose you pull five sheets and four have full, even color. That gives you eighty percent coverage yield. On one of those four good sheets, the second color sits one millimetre away from its intended position at one corner and three millimetres away at the other. The average comes to two millimetres, which sounds comfortably within the exercise limit. Would you accept that sheet for registration? The three millimetre reading puts one corner outside the limit. Keep the sheet in your count of four for coverage, though. The ink filled both shapes evenly wherever they landed. You can see why it helps to give each sheet a row with separate spaces for the two offsets and the coverage result. Otherwise, calling four sheets successful could conceal the very alignment problem your stops need to address.",
+      "slideTitle": "The corner an average hides",
+      "slideBullets": [
+       "Four evenly printed sheets from five pulls give eighty percent coverage yield.",
+       "An average of two millimetres can conceal excessive corner drift.",
+       "A fully inked sheet can still fall outside registration limits."
+      ],
+      "sourceRefs": [
+       {
+        "source": "grabowski-fick-2015",
+        "locator": "registration in screenprint"
+       },
+       {
+        "source": "grabowski-fick-2015",
+        "locator": "screenprinting technique"
        }
       ]
      },
@@ -10396,7 +10824,7 @@
    "visuals": [
     {
      "kind": "diagram",
-     "spec": "Staged step-sequence stills (numbered, original diagrams or photographs of hands, tool angle, and material state at each decision point): Warp a cardboard or frame loom at a measured sett -> Weave plain-weave rows, checking edges against draw-in -> Build a tapestry color area with discontinuous weft -> Read a supplied draft and predict its interlacement grid -> Stitch a sampler of running, back, and satin stitch -> Measure sett, beat, and finished dimensions; record draw-in. Motion and pressure are inferred from the stages plus practice feedback; a missing intermediate stage is a production defect.",
+     "spec": "Numbered step-sequence diagram panels (original diagrams of hands, tool angle, and material state at each decision point; diagrams, not photographs): Warp a cardboard or frame loom at a measured sett -> Weave plain-weave rows, checking edges against draw-in -> Build a tapestry color area with discontinuous weft -> Read a supplied draft and predict its interlacement grid -> Stitch a sampler of running, back, and satin stitch -> Measure sett, beat, and finished dimensions; record draw-in. Motion and pressure are inferred from the stages plus practice feedback.",
      "role": "demonstration step sequence",
      "altDraft": "Numbered stages showing: Warp a cardboard or frame loom at a measured sett; Weave plain-weave rows, checking edges against draw-in; Build a tapestry color area with discontinuous weft; Read a supplied draft and predict its interlacement grid; Stitch a sampler of running, back, and satin stitch; Measure sett, beat, and finished dimensions; record draw-in.",
      "captionDraft": "Step sequence for Fiber & textile studio. Follow the stages in order and compare your material state at each stage.",
@@ -10422,7 +10850,7 @@
    ],
    "cards": [
     {
-     "front": "What is dye substitution in this unit?",
+     "front": "What does 'dye substitution' mean in this unit?",
      "back": "Pre-dyed yarn and fabric scraps substitute for home dyeing; mordant dye processes are explained, not run in food areas or food pots.",
      "sourceRefs": [
       {
@@ -10432,7 +10860,7 @@
      ]
     },
     {
-     "front": "What is warp and weft in this unit?",
+     "front": "What does 'warp and weft' mean in this unit?",
      "back": "Warp threads run lengthwise under tension on the loom; weft threads pass crosswise over and under them.",
      "sourceRefs": [
       {
@@ -10442,7 +10870,7 @@
      ]
     },
     {
-     "front": "What is interlacement in this unit?",
+     "front": "What does 'interlacement' mean in this unit?",
      "back": "Each crossing records which thread is on top; the pattern of a cloth is the sum of those decisions.",
      "sourceRefs": [
       {
@@ -10452,7 +10880,7 @@
      ]
     },
     {
-     "front": "What is plain weave in this unit?",
+     "front": "What does 'plain weave' mean in this unit?",
      "back": "Plain weave alternates weft over and under successive warp threads, reversing the order each row.",
      "sourceRefs": [
       {
@@ -10462,7 +10890,7 @@
      ]
     },
     {
-     "front": "What is twill in this unit?",
+     "front": "What does 'twill' mean in this unit?",
      "back": "Twill shifts the over-under pattern each row, producing diagonal lines and a more draping cloth.",
      "sourceRefs": [
       {
@@ -10472,7 +10900,7 @@
      ]
     },
     {
-     "front": "What is tapestry weft in this unit?",
+     "front": "What does 'tapestry weft' mean in this unit?",
      "back": "Tapestry uses discontinuous weft built area by area, so pictorial image and cloth structure are made in the same act.",
      "sourceRefs": [
       {
@@ -10482,12 +10910,12 @@
      ]
     },
     {
-     "front": "What is sett and beat in this unit?",
+     "front": "What does 'sett and beat' mean in this unit?",
      "back": "Sett is warp threads per unit width; beating packs weft rows, and together they decide cloth density and image clarity.",
      "synthesis": "Original studio exercise design applying the cited process and safety sources to a home table."
     },
     {
-     "front": "What is draw-in in this unit?",
+     "front": "What does 'draw-in' mean in this unit?",
      "back": "Weaving pulls the cloth narrower than the warp width, called draw-in, so finished width is planned smaller than loom width.",
      "synthesis": "Original studio exercise design applying the cited process and safety sources to a home table."
     }
@@ -10514,9 +10942,9 @@
      "question": "Which option correctly defines tapestry weft?",
      "options": [
       "Shifted pattern making diagonal lines",
-      "Color areas built shape by shape by itself",
+      "Discontinuous weft building separate color areas",
       "Warp assignment plus lifting sequence",
-      "Grid score predicting every crossing in that setting"
+      "Grid chart mapping warp and weft crossings"
      ],
      "answerIndex": 1,
      "explanation": "Tapestry uses discontinuous weft built area by area, so pictorial image and cloth structure are made in the same act.",
@@ -10547,8 +10975,8 @@
     {
      "question": "A learner asks about twill. Which answer is correct?",
      "options": [
-      "Grid score predicting every crossing",
-      "Needles parked and counted, never loose",
+      "Grid of evenly spaced square motifs",
+      "Interlocking loops formed with needles",
       "Alternating over-under, reversed each row",
       "Shifted pattern making diagonal lines"
      ],
@@ -10566,7 +10994,7 @@
      "options": [
       "Pattern summed from thread crossings",
       "Shifted pattern making diagonal lines",
-      "Grid score predicting every crossing",
+      "Grid chart recording yarn colors",
       "Warp assignment plus lifting sequence"
      ],
      "answerIndex": 0,
@@ -10584,7 +11012,7 @@
       "Pre-dyed yarn replaces home dyeing",
       "Shifted pattern making diagonal lines",
       "Warp assignment plus lifting sequence",
-      "Grid score predicting every crossing"
+      "Color chart replacing a weave draft"
      ],
      "answerIndex": 0,
      "explanation": "Pre-dyed yarn and fabric scraps substitute for home dyeing; mordant dye processes are explained, not run in food areas or food pots.",
@@ -10598,7 +11026,7 @@
     }
    ],
    "practice": {
-    "prompt": "Complete the practice for fiber & textile studio: Weave a small tapestry or structure sample, stitch with household materials, and read a weave draft. Materials — Minimal tier: cardboard loom, yarn and fabric scraps. Standard tier: frame loom, wool or cotton yarn. No purchase is required to read, take the quiz, or attempt the exercise in Minimal form. Follow the staged step-sequence stills in order, keep or photograph each stage, and finish with the self-checks and rubric below.",
+    "prompt": "Complete the practice for fiber & textile studio: Weave a small tapestry or structure sample, stitch with household materials, and read a weave draft. Materials — Minimal tier: cardboard loom, yarn and fabric scraps. Standard tier: frame loom, wool or cotton yarn. No purchase is required to read, take the quiz, or attempt the exercise in Minimal form. Follow the numbered stage list in this practice and the step-sequence diagram in the visuals in order (the stages are given as text and labelled diagram panels, not photographs), keep or photograph each stage, and finish with the self-checks and rubric below.",
     "materials": {
      "minimal": "cardboard loom, yarn and fabric scraps",
      "standard": "frame loom, wool or cotton yarn"
@@ -10677,6 +11105,8 @@
      "Slide: plain weave and twill grids beside two cloth scraps — drape in the hand has several possible causes, so compare fairly",
      "Slide: weave draft beside a cardboard loom — hand-picking rows tests your reading of the grid, not shaft weaving",
      "Slide: diagonal color stripe over a plain-weave grid — judge structure by thread paths and know what each cited passage can settle",
+     "Slide: Paired weave drafts with identical threading and different treadle connections; say changing the tie-up can reverse a predicted crossing",
+     "Slide: Sampler worksheet separating woven crossings from three stitch paths; say tracing the added thread distinguishes stitch coverage from woven structure",
      "Slide: rubric levels with exemplars. Spoken point: place your work by observable evidence and choose one revision."
     ],
     "deepScript": [
@@ -11025,6 +11455,46 @@
        {
         "source": "rossol-2001",
         "locator": "dye and mordant hazards"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Paired weave drafts with identical threading and different treadle connections; say changing the tie-up can reverse a predicted crossing",
+      "narration": "Imagine two drafts that assign the first warp thread to shaft one and the second to shaft two. Both call for the first treadle on the opening row. Can you fill in those first two crossings yet? In the first draft, suppose the tie-up makes that treadle raise shaft one alone. The first warp comes above the weft and the second stays below. In the other draft, the same treadle raises shaft two alone. Both predictions reverse, although the threading and the treadling agree exactly. If your predicted row looks upside down against the supplied grid, follow the connection from treadle to shaft before changing your threading. With a liftplan, you can read which shaft rises directly from the row.",
+      "slideTitle": "The missing treadle connection",
+      "slideBullets": [
+       "Identical threading and treadling can support different predictions about crossings.",
+       "The tie-up determines which shaft responds to the chosen treadle.",
+       "A liftplan gives the raised shafts directly for each row."
+      ],
+      "sourceRefs": [
+       {
+        "source": "emery-1966",
+        "locator": "interlaced structures"
+       },
+       {
+        "source": "emery-1966",
+        "locator": "warp and weft elements"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Sampler worksheet separating woven crossings from three stitch paths; say tracing the added thread distinguishes stitch coverage from woven structure",
+      "narration": "A stitch sampler on woven cloth gives you two thread paths to untangle. Choose a scrap whose plain weave you can follow easily. Trace a weft row across the unstitch​ed cloth, then follow it toward your running stitches. Wherever the stitching covers a crossing, leave that crossing unmarked until you can actually follow the woven threads there. Repeat the comparison under the back stitch and satin stitch. Which path leaves the most underlying crossings visible on your sampler? Which covers the most cloth? Record those observations beside the stitch names. A stretch of stitching that hides several crossings could make your plain weave appear to break its rhythm. Trace the added thread separately before counting a weaving error.",
+      "slideTitle": "Where stitches hide the weave",
+      "slideBullets": [
+       "Trace a visible weft row toward each stitched area.",
+       "Compare how much woven cloth remains visible beneath different stitches.",
+       "A hidden crossing leaves the underlying interlacement uncertain."
+      ],
+      "sourceRefs": [
+       {
+        "source": "emery-1966",
+        "locator": "plain weave structure"
+       },
+       {
+        "source": "emery-1966",
+        "locator": "warp and weft elements"
        }
       ]
      },
@@ -11452,7 +11922,7 @@
    "visuals": [
     {
      "kind": "diagram",
-     "spec": "Staged step-sequence stills (numbered, original diagrams or photographs of hands, tool angle, and material state at each decision point): Make a shrinkage test bar marked at 100 mm while wet -> Pinch a small bowl, checking wall thickness by touch and gauge -> Coil a vessel ring by ring, blending every join inside and out -> Slab-build a small box or cylinder with scored, slipped joins -> Cover all work for slow, even drying -> Measure test bar, wall variance, and finished dimensions. Motion and pressure are inferred from the stages plus practice feedback; a missing intermediate stage is a production defect.",
+     "spec": "Numbered step-sequence diagram panels (original diagrams of hands, tool angle, and material state at each decision point; diagrams, not photographs): Make a shrinkage test bar marked at 100 mm while wet -> Pinch a small bowl, checking wall thickness by touch and gauge -> Coil a vessel ring by ring, blending every join inside and out -> Slab-build a small box or cylinder with scored, slipped joins -> Cover all work for slow, even drying -> Measure test bar, wall variance, and finished dimensions. Motion and pressure are inferred from the stages plus practice feedback.",
      "role": "demonstration step sequence",
      "altDraft": "Numbered stages showing: Make a shrinkage test bar marked at 100 mm while wet; Pinch a small bowl, checking wall thickness by touch and gauge; Coil a vessel ring by ring, blending every join inside and out; Slab-build a small box or cylinder with scored, slipped joins; Cover all work for slow, even drying; Measure test bar, wall variance, and finished dimensions.",
      "captionDraft": "Step sequence for Ceramics I: handbuilding. Follow the stages in order and compare your material state at each stage.",
@@ -11460,11 +11930,11 @@
     },
     {
      "kind": "image",
-     "spec": "Public-domain handbuilt ceramic vessel showing coil or pinch construction.",
+     "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "imageQuery": "Met Open Access public domain coil pottery",
      "role": "exemplar",
-     "altDraft": "Handbuilt ceramic vessel showing coil or pinch construction.",
-     "captionDraft": "Study the exemplar against the unit criteria before starting the practice.",
+     "altDraft": "No image is shown for this study. Handbuilt ceramic vessel showing coil or pinch construction.",
+     "captionDraft": "Text-only study: Study the exemplar against the unit criteria before starting the practice.",
      "synthesis": "Selection criteria for this unit; any hosted image must carry a complete CC0, public-domain, or CC BY rights record and a cultural-protocol screen before use; sacred or funerary material is described rather than copied, and historical figure exemplars are presented in a sober academic frame."
     },
     {
@@ -11478,7 +11948,7 @@
    ],
    "cards": [
     {
-     "front": "What is silica wet cleanup in this unit?",
+     "front": "What does 'silica wet cleanup' mean in this unit?",
      "back": "Clay contains silica-bearing minerals; dried residue is wet-wiped and clay is never dry-swept, blown, or sanded dry at home.",
      "sourceRefs": [
       {
@@ -11488,7 +11958,7 @@
      ]
     },
     {
-     "front": "What is plastic clay in this unit?",
+     "front": "What does 'plastic clay' mean in this unit?",
      "back": "Plastic clay deforms under pressure and holds the new shape; water content decides whether it bends, cracks, or slumps.",
      "sourceRefs": [
       {
@@ -11498,7 +11968,7 @@
      ]
     },
     {
-     "front": "What is leather-hard in this unit?",
+     "front": "What does 'leather-hard' mean in this unit?",
      "back": "Leather-hard clay is firm enough to handle and trim yet still damp enough to join and carve.",
      "sourceRefs": [
       {
@@ -11508,7 +11978,7 @@
      ]
     },
     {
-     "front": "What is shrinkage in this unit?",
+     "front": "What does 'shrinkage' mean in this unit?",
      "back": "Clay shrinks as water leaves in drying and again in firing; a marked test bar measures total shrinkage as a percent.",
      "sourceRefs": [
       {
@@ -11518,7 +11988,7 @@
      ]
     },
     {
-     "front": "What is pinching in this unit?",
+     "front": "What does 'pinching' mean in this unit?",
      "back": "Pinching opens a clay ball and thins walls between thumb and fingers while rotating, keeping thickness even by feel and check.",
      "sourceRefs": [
       {
@@ -11528,7 +11998,7 @@
      ]
     },
     {
-     "front": "What is coiling in this unit?",
+     "front": "What does 'coiling' mean in this unit?",
      "back": "Coiling stacks clay ropes ring by ring, each coil joined to the last, allowing controlled swelling and narrowing profiles.",
      "sourceRefs": [
       {
@@ -11538,7 +12008,7 @@
      ]
     },
     {
-     "front": "What is coil join in this unit?",
+     "front": "What does 'coil join' mean in this unit?",
      "back": "Each coil is pressed and blended into the previous ring inside and out, or the seam opens during drying.",
      "sourceRefs": [
       {
@@ -11548,7 +12018,7 @@
      ]
     },
     {
-     "front": "What is slab building in this unit?",
+     "front": "What does 'slab building' mean in this unit?",
      "back": "Slab building joins rolled clay sheets at cut edges to form boxes, cylinders, and planar vessels.",
      "sourceRefs": [
       {
@@ -11563,9 +12033,9 @@
      "question": "In practice, coiling refers to what?",
      "options": [
       "Ropes stacked ring by ring, joined",
-      "Wet wiping; never dry sweeping clay",
-      "Fragile dry clay; never sanded dry",
-      "Coils blended inside and out fully"
+      "Wet wiping to collect clay residue",
+      "Dry clay wrapped around a former",
+      "Slabs rolled flat, cut to shape, and joined at the edges"
      ],
      "answerIndex": 0,
      "explanation": "Coiling stacks clay ropes ring by ring, each coil joined to the last, allowing controlled swelling and narrowing profiles.",
@@ -11648,7 +12118,7 @@
      "question": "Which description of silica wet cleanup is accurate?",
      "options": [
       "Coils blended inside and out fully",
-      "Fragile dry clay; never sanded dry",
+      "Dry sanding of bone-dry clay edges",
       "Wet wiping; never dry sweeping clay",
       "Rib compression reducing edge cracks"
      ],
@@ -11664,7 +12134,7 @@
     }
    ],
    "practice": {
-    "prompt": "Complete the practice for ceramics i: handbuilding: Pinch, coil, and slab-build vessels with even walls, sound joins, and measured shrinkage. Materials — Minimal tier: air-dry clay (labeled non-ceramic substitute). Standard tier: stoneware clay, basic pottery tools. No purchase is required to read, take the quiz, or attempt the exercise in Minimal form. Follow the staged step-sequence stills in order, keep or photograph each stage, and finish with the self-checks and rubric below.",
+    "prompt": "Complete the practice for ceramics i: handbuilding: Pinch, coil, and slab-build vessels with even walls, sound joins, and measured shrinkage. Materials — Minimal tier: air-dry clay (labeled non-ceramic substitute). Standard tier: stoneware clay, basic pottery tools. No purchase is required to read, take the quiz, or attempt the exercise in Minimal form. Follow the numbered stage list in this practice and the step-sequence diagram in the visuals in order (the stages are given as text and labelled diagram panels, not photographs), keep or photograph each stage, and finish with the self-checks and rubric below.",
     "materials": {
      "minimal": "air-dry clay (labeled non-ceramic substitute)",
      "standard": "stoneware clay, basic pottery tools"
@@ -11743,6 +12213,8 @@
      "Slide: Pinched, coiled and slab forms in outline, foot to rim — judge each profile before any decoration goes on",
      "Slide: Leather-hard box beside a dry one with an open seam — the two firm states allow very different repairs and handling",
      "Slide: Claims paired with the passages that test them — published method explains, while your own bar and record supply the evidence",
+     "Slide: Paired thickness tables for two pinched bowls with equal averages; say an average can conceal adjacent thick and thin spots",
+     "Slide: Coil profile sequence marking the widest ring and the first inward turn; say the stages distinguish misplaced rings from a later slump",
      "Slide: rubric levels with exemplars. Spoken point: place your work by observable evidence and choose one revision."
     ],
     "deepScript": [
@@ -12091,6 +12563,46 @@
        {
         "source": "peterson-2012",
         "locator": "firing and vitrification"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Paired thickness tables for two pinched bowls with equal averages; say an average can conceal adjacent thick and thin spots",
+      "narration": "Suppose two pinched bowls each have an average wall thickness of five millimetres. Would you expect them to dry alike? In the first bowl, all eight readings are five. In the second, six readings are five, one is three, and one is seven. The thin spot and the thick spot cancel each other out in the average, yet they sit right next to each other in the clay. That leaves a difference of four millimetres across a short stretch of wall, twice the allowed range for the entire bowl. Imagine trying to correct that stretch while the clay is still plastic. If you pinch all the way around with equal pressure, which part of the wall are you trying to spare? Find the thinnest spot by touch, confirm it with the gauge, and leave it alone. Concentrate the thinning where you measured seven millimetres. Then measure again, including the transition between those two spots.",
+      "slideTitle": "Two bowls with the same average",
+      "slideBullets": [
+       "Both bowls average five millimetres despite very different thickness ranges.",
+       "Adjacent thick and thin sections can shrink at different rates.",
+       "Direct the next pinch toward the thickest part of the wall."
+      ],
+      "sourceRefs": [
+       {
+        "source": "peterson-2012",
+        "locator": "pinch forming"
+       },
+       {
+        "source": "peterson-2012",
+        "locator": "wall thickness and cracking"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Coil profile sequence marking the widest ring and the first inward turn; say the stages distinguish misplaced rings from a later slump",
+      "narration": "A coiled pot can end up wider than planned even when every ring stays exactly where you put it. How could you tell that from a slump? Suppose your plan calls for the widest part halfway up the vessel, with the rings drawing inward from there to the opening. In the record of the build, find the first ring whose outer edge sits inside the edge of the ring below. Count how many more outward steps you took after the intended halfway point. If you kept widening for two extra rings and the outline held as you added the rest, you can account for the extra width through placement. Try turning inward two rings earlier on the next pot. But suppose the outline matched your plan until the upper rings went on, and then the lower curve spread. In that case, moving the turn would miss the change you observed. Check how well the damp clay held its shape as the vessel grew taller.",
+      "slideTitle": "Where the coils turn inward",
+      "slideBullets": [
+       "Locate the first inward ring against the planned widest point.",
+       "Extra outward rings can explain excess width without any slumping.",
+       "A lower curve that spreads during building suggests a different problem."
+      ],
+      "sourceRefs": [
+       {
+        "source": "peterson-2012",
+        "locator": "coil building"
+       },
+       {
+        "source": "peterson-2012",
+        "locator": "clay properties and workability"
        }
       ]
      },
@@ -12503,7 +13015,7 @@
    "visuals": [
     {
      "kind": "diagram",
-     "spec": "Staged step-sequence stills (numbered, original diagrams or photographs of hands, tool angle, and material state at each decision point): Study the staged centering and pulling sequence before touching clay -> At a community wheel, center, open, and pull a straight cylinder -> Or coil-build the same cylinder profile as the labeled substitute -> Compress the rim and dry covered to leather-hard -> Trim a foot and refine the profile against a template -> Apply slip or carved surface decoration at the correct clay state. Motion and pressure are inferred from the stages plus practice feedback; a missing intermediate stage is a production defect.",
+     "spec": "Numbered step-sequence diagram panels (original diagrams of hands, tool angle, and material state at each decision point; diagrams, not photographs): Study the staged centering and pulling sequence before touching clay -> At a community wheel, center, open, and pull a straight cylinder -> Or coil-build the same cylinder profile as the labeled substitute -> Compress the rim and dry covered to leather-hard -> Trim a foot and refine the profile against a template -> Apply slip or carved surface decoration at the correct clay state. Motion and pressure are inferred from the stages plus practice feedback.",
      "role": "demonstration step sequence",
      "altDraft": "Numbered stages showing: Study the staged centering and pulling sequence before touching clay; At a community wheel, center, open, and pull a straight cylinder; Or coil-build the same cylinder profile as the labeled substitute; Compress the rim and dry covered to leather-hard; Trim a foot and refine the profile against a template; Apply slip or carved surface decoration at the correct clay state.",
      "captionDraft": "Step sequence for Ceramics II: wheel, trimming & surface. Follow the stages in order and compare your material state at each stage.",
@@ -12529,7 +13041,7 @@
    ],
    "cards": [
     {
-     "front": "What is community wheel labeling in this unit?",
+     "front": "What does 'community wheel labeling' mean in this unit?",
      "back": "Wheel work happens at a community studio under its rules, or not at all; the home substitute is labeled non-equivalent and teaches form, not centering.",
      "sourceRefs": [
       {
@@ -12539,7 +13051,7 @@
      ]
     },
     {
-     "front": "What is centering in this unit?",
+     "front": "What does 'centering' mean in this unit?",
      "back": "Centering presses spinning clay into a true-running mass without wobble; every later stage inherits its accuracy.",
      "sourceRefs": [
       {
@@ -12549,7 +13061,7 @@
      ]
     },
     {
-     "front": "What is opening in this unit?",
+     "front": "What does 'opening' mean in this unit?",
      "back": "Opening pushes into the centered mass to form the interior floor, leaving planned base thickness for trimming.",
      "sourceRefs": [
       {
@@ -12559,7 +13071,7 @@
      ]
     },
     {
-     "front": "What is pulling walls in this unit?",
+     "front": "What does 'pulling walls' mean in this unit?",
      "back": "Walls are pulled upward between inside and outside fingers in even passes, thinning and raising the form together.",
      "sourceRefs": [
       {
@@ -12569,7 +13081,7 @@
      ]
     },
     {
-     "front": "What is rim compression in this unit?",
+     "front": "What does 'rim compression' mean in this unit?",
      "back": "Compressing the rim with a sponge or chamois aligns particles and prevents the rim cracking in drying.",
      "sourceRefs": [
       {
@@ -12579,12 +13091,12 @@
      ]
     },
     {
-     "front": "What is cylinder as test in this unit?",
+     "front": "What does 'cylinder as test' mean in this unit?",
      "back": "A straight cylinder exposes uneven pulls, wall thickness drift, and base problems that curved profiles hide.",
      "synthesis": "Original studio exercise design applying the cited process and safety sources to a home table."
     },
     {
-     "front": "What is trimming stage in this unit?",
+     "front": "What does 'trimming stage' mean in this unit?",
      "back": "Trimming cuts excess clay from the leather-hard inverted pot to form a foot and refine the profile.",
      "sourceRefs": [
       {
@@ -12594,7 +13106,7 @@
      ]
     },
     {
-     "front": "What is foot design in this unit?",
+     "front": "What does 'foot design' mean in this unit?",
      "back": "The foot lifts the form, defines its contact ring, and must suit the vessel's weight and intended surface.",
      "sourceRefs": [
       {
@@ -12629,7 +13141,7 @@
       "Straight walls exposing uneven pulls",
       "Profile taught; centering not taught",
       "Even passes thinning and raising walls",
-      "Wet cleaning; never dry sweeping studios"
+      "Wet sponging to clean the wheel head"
      ],
      "answerIndex": 2,
      "explanation": "Walls are pulled upward between inside and outside fingers in even passes, thinning and raising the form together.",
@@ -12655,7 +13167,7 @@
     {
      "question": "A learner asks about opening. Which answer is correct?",
      "options": [
-      "Wet cleaning; never dry sweeping studios",
+      "Damp sponging to remove slip from the wheel",
       "Template stating silhouette error in millimetres",
       "Interior floor with planned base thickness",
       "Community wheel, or labeled substitute study"
@@ -12692,7 +13204,7 @@
       "Even passes thinning and raising walls",
       "Compressed rim resisting drying cracks",
       "Contact ring suiting weight and surface",
-      "True-running mass without any wobble"
+      "Centering clay to reduce wheel wobble"
      ],
      "answerIndex": 1,
      "explanation": "Compressing the rim with a sponge or chamois aligns particles and prevents the rim cracking in drying.",
@@ -12705,7 +13217,7 @@
     }
    ],
    "practice": {
-    "prompt": "Complete the practice for ceramics ii: wheel, trimming & surface: Center, throw, and trim a cylinder or bowl at a community wheel or through a labeled substitute study, and apply surface decoration. Materials — Minimal tier: substitute: coil-built thrown-form study plus staged step sequence. Standard tier: community-studio wheel time, clay, tools. No purchase is required to read, take the quiz, or attempt the exercise in Minimal form. Follow the staged step-sequence stills in order, keep or photograph each stage, and finish with the self-checks and rubric below.",
+    "prompt": "Complete the practice for ceramics ii: wheel, trimming & surface: Center, throw, and trim a cylinder or bowl at a community wheel or through a labeled substitute study, and apply surface decoration. Materials — Minimal tier: substitute: coil-built thrown-form study plus staged step sequence. Standard tier: community-studio wheel time, clay, tools. No purchase is required to read, take the quiz, or attempt the exercise in Minimal form. Follow the numbered stage list in this practice and the step-sequence diagram in the visuals in order (the stages are given as text and labelled diagram panels, not photographs), keep or photograph each stage, and finish with the self-checks and rubric below.",
     "materials": {
      "minimal": "substitute: coil-built thrown-form study plus staged step sequence",
      "standard": "community-studio wheel time, clay, tools"
@@ -12784,6 +13296,8 @@
      "Slide: Two bowls, one damp and one leather-hard — the clay's state decides whether slip or carving comes next",
      "Slide: Template marked at three heights beside a trimmed foot — check silhouette and stability as two separate results",
      "Slide: Wheel stages matched to cited passages — references explain technique, but only your record shows what you achieved",
+     "Slide: Two centering panels with the cylinder upright and inverted; say a wobble before trimming calls for checking the second centering",
+     "Slide: Diameter worksheet comparing an eighty millimetre cylinder with three measured widths; say a profile can meet every tolerance and still flare outward",
      "Slide: rubric levels with exemplars. Spoken point: place your work by observable evidence and choose one revision."
     ],
     "deepScript": [
@@ -13136,6 +13650,46 @@
        {
         "source": "osha-silica",
         "locator": "wet cleanup in ceramics workplaces"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Two centering panels with the cylinder upright and inverted; say a wobble before trimming calls for checking the second centering",
+      "narration": "Think of centering as two separate entries in a wheel record. The first describes the spinning lump just before you open it. The second describes the inverted vessel just before you trim it. Suppose you recorded a steady outline all through the pulls, yet the leather-hard cylinder wobbles when you put it back on the wheel upside down. Blaming your opening would leave out the moment when you repositioned the piece. At the community studio, follow the studio rules and check that second centering before cutting away any clay. If the wobble disappears when you recenter the inverted cylinder, you have a reason to revise the trimming entry. Keep the original entry for throwing intact. It describes a different moment, with the rim uppermost and the foot still to come.",
+      "slideTitle": "Centering the cylinder twice",
+      "slideBullets": [
+       "Record the initial centering separately from centering the inverted vessel.",
+       "A steady outline during pulling can precede a wobble during trimming.",
+       "Check whether recentering resolves the wobble before removing clay."
+      ],
+      "sourceRefs": [
+       {
+        "source": "peterson-2012",
+        "locator": "centering clay on the wheel"
+       },
+       {
+        "source": "peterson-2012",
+        "locator": "trimming and foot formation"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Diameter worksheet comparing an eighty millimetre cylinder with three measured widths; say a profile can meet every tolerance and still flare outward",
+      "narration": "Imagine a straight cylinder designed to measure eighty millimetres across at all three heights. With the wheel fully stopped and the loose template kept clear of the mechanism, you compare the diameters. You get seventy-seven at the base, eighty in the middle, and eighty-three at the rim. Does the cylinder pass the profile check? Each diameter falls within three millimetres of its target, so it does. Yet the opening is six millimetres wider than the base. You can see why the cylinder looks slightly flared even though the measurements pass. Write down whether each diameter falls short of the target or exceeds it. If you record only the size of each error, the base and rim both get a three, and you lose the direction of the change that explains the flare.",
+      "slideTitle": "A flare within the tolerance",
+      "slideBullets": [
+       "All three diameters fall within the permitted profile tolerance.",
+       "The rim still measures six millimetres wider than the base.",
+       "Recording which widths exceed the target reveals the outward flare."
+      ],
+      "sourceRefs": [
+       {
+        "source": "peterson-2012",
+        "locator": "pulling and shaping walls"
+       },
+       {
+        "source": "peterson-2012",
+        "locator": "wheel throwing fundamentals"
        }
       ]
      },
@@ -13557,9 +14111,9 @@
    "visuals": [
     {
      "kind": "diagram",
-     "spec": "Staged step-sequence stills (numbered, original diagrams or photographs of hands, tool angle, and material state at each decision point): Read a glaze recipe and test-tile log; verify ingredient totals -> Write the capstone brief with medium, form, and success criteria -> Make the capstone object with staged photographs and measurements -> Glaze ceramic work with commercial lead-free glaze, or finish the chosen medium -> Plan the community-kiln firing: ware list, schedule, cost, collection -> Assess fired or finished results against the log and complete the portfolio. Motion and pressure are inferred from the stages plus practice feedback; a missing intermediate stage is a production defect.",
+     "spec": "Numbered step-sequence diagram panels (original diagrams of hands, tool angle, and material state at each decision point; diagrams, not photographs): Read a glaze recipe and test-tile log. Motion and pressure are inferred from the stages plus practice feedback.",
      "role": "demonstration step sequence",
-     "altDraft": "Numbered stages showing: Read a glaze recipe and test-tile log; verify ingredient totals; Write the capstone brief with medium, form, and success criteria; Make the capstone object with staged photographs and measurements; Glaze ceramic work with commercial lead-free glaze, or finish the chosen medium; Plan the community-kiln firing: ware list, schedule, cost, collection; Assess fired or finished results against the log and complete the portfolio.",
+     "altDraft": "Numbered stages showing: Read a glaze recipe and test-tile log; Write the capstone brief with medium, form, and success criteria; Make the capstone object with staged photographs and measurements; Glaze ceramic work with commercial lead-free glaze, or finish the chosen medium; Plan the community-kiln firing: ware list, schedule, cost, collection; Assess fired or finished results against the log and complete the portfolio.",
      "captionDraft": "Step sequence for Glaze, firing & craft capstone. Follow the stages in order and compare your material state at each stage.",
      "synthesis": "Original staged demonstration specified for this unit; stage order follows the practice sequence in the cited studio sources."
     },
@@ -13583,7 +14137,7 @@
    ],
    "cards": [
     {
-     "front": "What is community kiln rule in this unit?",
+     "front": "What does 'community kiln rule' mean in this unit?",
      "back": "Firing happens in a community kiln run by its operator; no home kiln is assumed, and kilns are never opened hot or loaded against facility rules.",
      "sourceRefs": [
       {
@@ -13593,7 +14147,7 @@
      ]
     },
     {
-     "front": "What is vitrification in this unit?",
+     "front": "What does 'vitrification' mean in this unit?",
      "back": "Sintering bonds particles into ceramic; vitrification is the further development of a glassy phase with reduced porosity, and porous earthenware is ceramic without being fully vitrified.",
      "sourceRefs": [
       {
@@ -13603,7 +14157,7 @@
      ]
     },
     {
-     "front": "What is bisque and glaze firing in this unit?",
+     "front": "What does 'bisque and glaze firing' mean in this unit?",
      "back": "A first bisque firing hardens ware for glazing; a second firing melts glaze and matures the body.",
      "sourceRefs": [
       {
@@ -13613,7 +14167,7 @@
      ]
     },
     {
-     "front": "What is cone and schedule in this unit?",
+     "front": "What does 'cone and schedule' mean in this unit?",
      "back": "Pyrometric cones and firing schedules state heat-work, temperature over time, which decides maturity more than peak temperature alone.",
      "sourceRefs": [
       {
@@ -13623,7 +14177,7 @@
      ]
     },
     {
-     "front": "What is glaze as glass in this unit?",
+     "front": "What does 'glaze as glass' mean in this unit?",
      "back": "Glaze is a thin glass layer whose silica, flux, and alumina balance decides melt, gloss, and fit on the clay body.",
      "sourceRefs": [
       {
@@ -13633,7 +14187,7 @@
      ]
     },
     {
-     "front": "What is recipe by weight in this unit?",
+     "front": "What does 'recipe by weight' mean in this unit?",
      "back": "Glaze recipes list dry ingredients by weight percent; reading one means checking totals and ingredient roles before any use.",
      "sourceRefs": [
       {
@@ -13643,7 +14197,7 @@
      ]
     },
     {
-     "front": "What is no dry glaze mixing in this unit?",
+     "front": "What does 'no dry glaze mixing' mean in this unit?",
      "back": "Dry glaze powders are not mixed at home because of silica and chemical dust; commercial wet lead-free glaze is the substitute.",
      "sourceRefs": [
       {
@@ -13653,7 +14207,7 @@
      ]
     },
     {
-     "front": "What is lead glaze exclusion in this unit?",
+     "front": "What does 'lead glaze exclusion' mean in this unit?",
      "back": "Lead glazes are excluded from all home work and taught as hazard and history; commercial lead-free glaze only.",
      "sourceRefs": [
       {
@@ -13670,7 +14224,7 @@
       "Heat-work over time deciding maturity",
       "Fumes managed by ventilation and rules",
       "Silica, flux, alumina balancing melt",
-      "Weight percents checked before any use"
+      "Water percentage determining fired gloss"
      ],
      "answerIndex": 2,
      "explanation": "Glaze is a thin glass layer whose silica, flux, and alumina balance decides melt, gloss, and fit on the clay body.",
@@ -13685,7 +14239,7 @@
      "question": "In practice, cone and schedule refers to what?",
      "options": [
       "Silica, flux, alumina balancing melt",
-      "Weight percents checked before any use",
+      "Dry ingredient weights in a glaze batch",
       "Fumes managed by ventilation and rules",
       "Heat-work over time deciding maturity"
      ],
@@ -13701,9 +14255,9 @@
     {
      "question": "A learner asks about vitrification. Which answer is correct?",
      "options": [
-      "Lead excluded; lead-free commercial only",
+      "Formation of a lead-free glaze coating over a porous clay body",
       "Fumes managed by ventilation and rules",
-      "Heat-work over time deciding maturity as a complete account",
+      "Combined effect of firing time and temperature measured by cones",
       "Glassy phase developing and porosity falling as firing matures"
      ],
      "answerIndex": 3,
@@ -13718,10 +14272,10 @@
     {
      "question": "Which option correctly defines bisque and glaze firing?",
      "options": [
-      "Bisque first, glaze firing second in the cases considered",
-      "Heat-work over time deciding maturity without further qualification",
+      "Bisque firing hardens ware, then glaze firing melts the glaze",
+      "A single firing that hardens raw clay and melts its glaze together",
       "Fumes managed by ventilation and rules",
-      "Weight percents checked before any use"
+      "Bisque and glaze classified by batch weight percentages"
      ],
      "answerIndex": 0,
      "explanation": "A first bisque firing hardens ware for glazing; a second firing melts glaze and matures the body.",
@@ -13769,7 +14323,7 @@
     }
    ],
    "practice": {
-    "prompt": "Complete the practice for glaze, firing & craft capstone: Read a glaze recipe and test-tile log, plan a community-kiln firing, assess fired results, and complete a capstone object in any Section 11 medium with portfolio documentation. Materials — Minimal tier: test-tile analysis on paper, capstone in Minimal materials. Standard tier: commercial lead-free glaze, community kiln firing fee. No purchase is required to read, take the quiz, or attempt the exercise in Minimal form. Follow the staged step-sequence stills in order, keep or photograph each stage, and finish with the self-checks and rubric below.",
+    "prompt": "Complete the practice for glaze, firing & craft capstone: Read a glaze recipe and test-tile log, plan a community-kiln firing, assess fired results, and complete a capstone object in any Section 11 medium with portfolio documentation. Materials — Minimal tier: test-tile analysis on paper, capstone in Minimal materials. Standard tier: commercial lead-free glaze, community kiln firing fee. No purchase is required to read, take the quiz, or attempt the exercise in Minimal form. Follow the numbered stage list in this practice and the step-sequence diagram in the visuals in order (the stages are given as text and labelled diagram panels, not photographs), keep or photograph each stage, and finish with the self-checks and rubric below.",
     "materials": {
      "minimal": "test-tile analysis on paper, capstone in Minimal materials",
      "standard": "commercial lead-free glaze, community kiln firing fee"
@@ -13848,6 +14402,7 @@
      "Slide: Firing curve with cone markers over time — peak temperature alone does not describe what the ware received",
      "Slide: Firing plan sheet with ware list and dates — write it so the kiln operator can act on it",
      "Slide: Test-tile log grid linked to references — each claim about a fired surface needs its own kind of evidence",
+     "Slide: Glaze recipe worksheet separating the base subtotal from a colorant addition; say the recipe headings determine which weights must total one hundred",
      "Slide: rubric levels with exemplars. Spoken point: place your work by observable evidence and choose one revision."
     ],
     "deepScript": [
@@ -14188,6 +14743,26 @@
        {
         "source": "rossol-2001",
         "locator": "kiln emissions and ventilation"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Glaze recipe worksheet separating the base subtotal from a colorant addition; say the recipe headings determine which weights must total one hundred",
+      "narration": "Can a glaze recipe add up to one hundred and two and still have a correct base total? Suppose the ingredients under the heading for the base come to one hundred parts by weight. Below them, the recipe lists two parts of colorant as an addition to that base. Draw a line under the base ingredients and write their subtotal there. The extra two parts belong below the line. If you reduced the base to ninety-eight to make the whole column add up to one hundred, you would change the proportions the recipe specifies. Try the reverse case. Suppose the base itself totals only ninety-eight and a separate colorant addition brings the column to one hundred. That tidy total hides a discrepancy worth flagging in your annotated recipe. Keep this calculation on paper. For glazing at home, use only commercial wet glaze labeled lead-free and leave dry powders unmixed.",
+      "slideTitle": "When a glaze total exceeds one hundred",
+      "slideBullets": [
+       "Check the base subtotal before counting any separately listed additions.",
+       "Two extra colorant parts can leave the specified base proportions intact.",
+       "A combined total of one hundred can conceal an incomplete base."
+      ],
+      "sourceRefs": [
+       {
+        "source": "rhodes-2000",
+        "locator": "reading glaze recipes"
+       },
+       {
+        "source": "osha-silica",
+        "locator": "silica dust controls"
        }
       ]
      },

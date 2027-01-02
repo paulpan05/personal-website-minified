@@ -137,14 +137,16 @@
    "visuals": [
     {
      "kind": "image",
-     "spec": "Portable carved figure or engraved ochre piece, museum photograph, scale visible",
+     "spec": "Vinca Idol, fired clay with paint, ca. 4000 BCE, Neolithic Vinça culture, Serbia, Cleveland Museum of Art (2000.202): a small modelled clay figure, not a Palaeolithic carving and not rock art. Use it as a later portable-object comparison — material, scale, and find context are the first evidence — and do not date it by the hand stencils discussed in the study text.",
      "role": "evidence for portable art and material",
-     "altDraft": "Small carved figure shown against a plain ground with a scale bar.",
-     "captionDraft": "Portable carving: material, scale, and find context are the first evidence.",
+     "altDraft": "Small fired-clay standing figure with stub arms, large eyes, and incised patterning on its skirt.",
+     "captionDraft": "Vinca Idol (ca. 4000 BCE), fired clay with paint, Cleveland Museum of Art: Neolithic modelled figure, later than the first marks by tens of millennia.",
      "protocolScreen": "funerary association check; no human remains shown",
      "imageQuery": "Met Open Access Palaeolithic carved figure bone ivory",
      "auditNotes": "Caption production note removed: CC0 candidate, verify per image.",
-     "rightsNote": "CC0/PD/CC BY candidate only; verify per-image rights record before use"
+     "rightsNote": "CC0/PD/CC BY candidate only; verify per-image rights record before use",
+     "holderName": "The Cleveland Museum of Art",
+     "holderUrl": "https://clevelandart.org/art/2000.202"
     },
     {
      "kind": "diagram",
@@ -157,10 +159,10 @@
     },
     {
      "kind": "image",
-     "spec": "Hand stencil panel, openly licensed site photograph only where permission is documented",
+     "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "technique and presence",
-     "altDraft": "Pale hand outline surrounded by sprayed red pigment on stone.",
-     "captionDraft": "Hand stencil: presence is secure, meaning is argued.",
+     "altDraft": "No image is shown for this study. Pale hand outline surrounded by sprayed red pigment on stone.",
+     "captionDraft": "Text-only study: Hand stencil: presence is secure, meaning is argued.",
      "protocolScreen": "Indigenous/sacred screen: describe-or-substitute by default",
      "imageQuery": "Cleveland Museum Open Access hand stencil rock art",
      "auditNotes": "Caption production note removed: Substitute a diagram if permission is unclear.",
@@ -271,12 +273,12 @@
      "question": "Which claim goes beyond what a hand stencil alone shows?",
      "options": [
       "The outline records the hand's shape and size",
-      "A hand was pressed flat against the stone surface",
+      "A hand was held against or near the stone surface",
       "Pigment was sprayed around a hand held to stone",
       "It was made as a ritual signature of identity"
      ],
      "answerIndex": 3,
-     "explanation": "Intent needs context beyond the outline itself; spraying pigment around a hand only shows how the stencil was made.",
+     "explanation": "Intent needs context beyond the outline itself; spraying pigment around a hand only shows how the stencil was made. The outline shows a hand was held against or near the surface while pigment was applied; it does not show flat pressure, identity, or ritual meaning.",
      "sourceRefs": [
       {
        "source": "smarthistory",
@@ -288,9 +290,9 @@
      "question": "Why can absence of early images mislead?",
      "options": [
       "Materials survive at very different rates",
-      "Early people never made images at all",
-      "Pigment always survives better than bone or wood",
-      "All early images were made on stone"
+      "Image-making began with settled farming",
+      "Pigment preserves the wood beneath it",
+      "Stone was the earliest known image medium by millennia"
      ],
      "answerIndex": 0,
      "explanation": "The surviving record is filtered by decay, so missing images may mean missing materials, not missing image-making.",
@@ -305,7 +307,7 @@
      "question": "Ethnographic analogy is strongest when what is shown?",
      "options": [
       "A close visual resemblance to recent rock paintings",
-      "An absence of any written records nearby",
+      "A gap in the region's written records",
       "A large number of similar images worldwide",
       "Documented continuity with recorded practice"
      ],
@@ -340,7 +342,7 @@
      "options": [
       "The years between painting episodes",
       "The relative order of the images there",
-      "That one artist painted every layer",
+      "Common authorship of the overlapping images",
       "The calendar date of each painted image layer"
      ],
      "answerIndex": 1,
@@ -349,7 +351,7 @@
     }
    ],
    "practice": {
-    "prompt": "Take one early image (or its permitted substitute). Write 300 words in three headed parts: observed, dated, interpreted. Every interpreted claim must name who holds it or what evidence would test it.",
+    "prompt": "Take the portable object reproduced in this unit's visuals — the Vinca Idol, fired clay with paint, ca. 4000 BCE, Neolithic Serbia, Cleveland Museum of Art — as a permitted substitute object, not as an early image: it is tens of millennia later than the Palaeolithic hand stencils and marks discussed in the study text. Write what its material, scale, and find context do and do not prove, then state separately what a hand stencil alone does and does not prove, without transferring evidence between the two.",
     "rubric": [
      "Observation names material, scale, and surface without meaning claims",
      "Dating states method and range, not a single year",
@@ -387,6 +389,10 @@
      "Slide: Small carved figure with scale bar beside three headed columns — build the written task so observation never borrows from interpretation",
      "Slide: A claim card reading hunting magic, traced back to its support — use the cited discussions to find what a reading rests on",
      "Slide: Regional map with date ranges and no arrows — side-by-side dates do not make a line of descent",
+     "Slide: Cave wall panel tracing pigment across a bulge and crack; say the rock can contribute to an animal’s outline in several distinct ways",
+     "Slide: Two layered panels with a stencil, animal and mineral crust; say the position of the crust determines which marks inherit a minimum age",
+     "Slide: Permission table separating viewing, copying and explanation; say permission for one activity can leave the other two restricted",
+     "Slide: Vinca figure worksheet separating body, skirt pattern, title and collection history; say the incised surface and museum title can each mislead a description",
      "Slide: Original diagram: panel stratigraphy and superimposition, three layers with date ranges as bars — spoken point: Dating rests on stratigraphy, associated deposits, mineral crusts, or datable pigment ingredients; each gives a range with stated uncertainty, not a single year."
     ],
     "deepScript": [
@@ -699,6 +705,82 @@
        {
         "source": "local-contexts",
         "locator": "TK Labels"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Cave wall panel tracing pigment across a bulge and crack; say the rock can contribute to an animal’s outline in several distinct ways",
+      "narration": "Suppose a painted animal in a European cave has a back that swells out toward you. How much of that curve belongs to the painted line? Trace the line in your mind on a flat surface. If it still arches, you can describe a curve that the maker drew. If the line runs almost straight but crosses a bulge, the stone supplies much of the roundness you see. A crack might even carry the outline across a gap in the pigment. Imagine the same crack continuing beyond the animal into darkness. Where would you stop counting it as part of the back? You have a stronger case where the painted line picks up again along the course of the crack. That gives you a way to argue for the maker’s use of the rock even if the animal’s purpose remains uncertain.",
+      "slideTitle": "Where the rock completes the animal",
+      "slideBullets": [
+       "A curved back may owe its roundness partly to the stone.",
+       "Following the pigment separately reveals how much curvature the maker drew.",
+       "Pigment resuming along a crack strengthens the case for its deliberate use."
+      ],
+      "sourceRefs": [
+       {
+        "source": "chippindale-tacon-1998",
+        "locator": "informed and formal methods"
+       },
+       {
+        "source": "smarthistory",
+        "locator": "Palaeolithic art"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Two layered panels with a stencil, animal and mineral crust; say the position of the crust determines which marks inherit a minimum age",
+      "narration": "A mineral crust can help you date a mark it never touches. The trick is to follow the order of events across the stone. Suppose the red spray from a hand stencil lies over part of a painted animal. Farther along, a dated crust covers some of that same spray. The animal came before the spray, and the spray came before the crust. Both marks must therefore be at least as old as the crust, allowing for uncertainty in its date. Move just the crust in this imaginary case. Put it over a different part of the animal where there is no red spray. Which came first, the crust or the hand? Either could have followed the animal first. You still have a minimum age for the animal, but the stencil has lost the only link that gave it a minimum age too.",
+      "slideTitle": "How far a crust date reaches",
+      "slideBullets": [
+       "Overlapping marks can extend dating evidence beyond the crust itself.",
+       "A crust covering the later mark establishes a minimum age for both.",
+       "Separate patches over an animal leave their own relative order uncertain."
+      ],
+      "sourceRefs": [
+       {
+        "source": "chippindale-tacon-1998",
+        "locator": "dating discussion"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Permission table separating viewing, copying and explanation; say permission for one activity can leave the other two restricted",
+      "narration": "If a community allows you to view a particular Aboriginal Australian rock work, could you explain its meaning to someone else? Suppose the terms allow viewing but reserve explanation and forbid copying. A drawing of the outlines would still copy the work, even if you left out every trace of colour. And a spoken account of what the marks mean would cross the other boundary even if you drew nothing. You can still explain why the discussion stops there. Local Contexts distinguishes protocol and permission labels, and its treatment of culturally sensitive material gives you a place to check the terms you encounter. For the particular work, follow the conditions set by the community and the holding institution. If viewing itself is restricted, leave the work out and discuss the restriction without describing what it protects.",
+      "slideTitle": "Permission to see, copy or explain",
+      "slideBullets": [
+       "Permission to view a work can coexist with restrictions on explanation.",
+       "Removing colour from a drawing still leaves a copy.",
+       "A discussion of cultural restrictions can respect the knowledge they protect."
+      ],
+      "sourceRefs": [
+       {
+        "source": "local-contexts",
+        "locator": "TK protocol and permission labels"
+       },
+       {
+        "source": "local-contexts",
+        "locator": "TK Labels: culturally sensitive and secret/sacred"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Vinca figure worksheet separating body, skirt pattern, title and collection history; say the incised surface and museum title can each mislead a description",
+      "narration": "What happens if you call the Vinca Idol a small carved figure? You have let the lines on the skirt stand in for the making of the whole body. The standing figure was modelled in clay. It has short arms and large eyes, and the pattern on its skirt was incised. Paint adds another kind of surface work to the fired clay. Small describes its scale only in broad terms. Even the word Idol deserves a second hearing. It belongs to the title, so quoting it gives you no independent evidence that anyone worshipped the figure. The record places this permitted substitute in Neolithic Serbia around four thousand years before the common era and names the Cleveland Museum of Art. Those two places leave a gap. We lack the precise excavation context, the basis for that approximate date, and the history of how the figure reached Cleveland.",
+      "slideTitle": "Reading the Vinca Idol’s label",
+      "slideBullets": [
+       "The modelled clay body carries both incised patterning and paint.",
+       "The title alone cannot establish how people used the figure.",
+       "The stated region and present collection leave its excavation history unresolved."
+      ],
+      "sourceRefs": [
+       {
+        "source": "met-heilbrunn",
+        "locator": "early art and chronology"
+       },
+       {
+        "source": "chippindale-tacon-1998",
+        "locator": "interpretation and analogy"
        }
       ]
      },
@@ -1127,10 +1209,10 @@
     {
      "question": "A very large early monument most directly shows what?",
      "options": [
-      "A king directing every stage of work",
+      "A king supervising the construction crews",
       "Contact with a distant stone-building culture",
       "Coordinated labour over an extended period",
-      "A single belief shared by all builders"
+      "A shared religious creed among the builders"
      ],
      "answerIndex": 2,
      "explanation": "Scale evidences coordinated labour over time; it does not by itself prove a king directed every stage.",
@@ -1157,9 +1239,9 @@
      "question": "Why can later texts mislead about early jade?",
      "options": [
       "Meanings were assigned long after manufacture",
-      "Early jade pieces have no find contexts",
-      "Texts always describe objects accurately",
-      "Jade was never worked before writing began in China"
+      "Early jade finds come from unrecorded sites",
+      "Later scribes mistook carved jade for bronze",
+      "Jade carving began after the first Chinese inscriptions"
      ],
      "answerIndex": 0,
      "explanation": "Later texts assigned meanings long after manufacture, so they are not direct evidence for early jade's first use.",
@@ -1207,10 +1289,10 @@
     {
      "question": "Pottery helps date layers chiefly because what changes?",
      "options": [
-      "Pots were always buried with metal grave goods",
-      "Clay becomes harder with every century",
+      "The metal grave goods buried with pots",
+      "The hardness of fired clay as it ages",
       "Vessel shapes and decoration over time",
-      "Decoration never repeats between regions"
+      "Decorative motifs stayed fixed within each region"
      ],
      "answerIndex": 2,
      "explanation": "Vessel shapes and decoration change over time within layers; clay does not simply harden with age.",
@@ -1261,6 +1343,10 @@
      "Slide: Two-object comparison of a megalithic tomb and a painted pot — structure the written argument around evidence, date, and unknowns",
      "Slide: Alignment diagram with measured bearing and a chance check — verify that a source's caution survives into the summary",
      "Slide: Two columns, excavated features and proposed readings — every interpretation about settlement life must show its support",
+     "Slide: Three-layer pottery table tracking geometric bands and vessel shapes; say two features on one vessel can narrow its place in a sequence",
+     "Slide: Labour worksheet comparing two schedules for raising equal stone circles; say total labour and the largest daily workforce answer different questions",
+     "Slide: Settlement worksheet comparing wall decoration, relief and floor burials across rooms; say the distribution of features matters to the shrine interpretation",
+     "Slide: Parallel timelines for Atlantic megaliths and Chinese Neolithic jade; say overlapping regional spans permit several different sequences for a particular pair",
      "Slide: Jade bi disc or cong, museum CC0 photograph with scale — spoken point: Sedentism and stored surplus make large, slow projects possible, but monument scale alone does not prove kingship or a state."
     ],
     "deepScript": [
@@ -1573,6 +1659,82 @@
        {
         "source": "stokstad-cothren-2025",
         "locator": "Neolithic Near East"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Three-layer pottery table tracking geometric bands and vessel shapes; say two features on one vessel can narrow its place in a sequence",
+      "narration": "How much of a painted pot would you need to place it in a sequence? Imagine three successive layers of broken earthenware. The same geometric bands occur in the lower and middle layers, while a particular vessel shape occurs in the middle and upper layers. A fragment bearing only the bands leaves you choosing between two layers. Another piece preserving only the shape leaves you with a different pair. Suppose enough of one vessel survives to give you both features together. Only the middle layer in this imagined sequence offers a match for that combination. You can see why it matters whether the pieces belong to one pot. Combining the bands from one vessel with the shape of another could give you a beautifully precise answer for a pot that never existed.",
+      "slideTitle": "When two pottery features coincide",
+      "slideBullets": [
+       "A painted band may persist through several successive layers.",
+       "Vessel shape can narrow the possibilities left by decoration alone.",
+       "The strongest comparison here requires both features on the same pot."
+      ],
+      "sourceRefs": [
+       {
+        "source": "kleiner-concise-2023",
+        "locator": "Neolithic ceramics"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Labour worksheet comparing two schedules for raising equal stone circles; say total labour and the largest daily workforce answer different questions",
+      "narration": "Imagine two farming communities raising the same number of stones of the same size. Both have stored food. One community gathers enough people to move and raise several stones together. The other raises one stone at a time, returning to the project whenever food stores allow. Which one needed more people on the same day? Assuming each stone takes the same effort and each group works at the same pace, the first community did. Which one needed more labour altogether? On those assumptions the work of moving and raising the stones could come out even. The difference lies in how the builders distributed that effort. Stored food helps explain how people could spend time building in either case. The completed circles could look identical, leaving you unable to tell which community could spare more hands at once.",
+      "slideTitle": "How many hands at once?",
+      "slideBullets": [
+       "Equal stone circles could require very different numbers of workers daily.",
+       "Spreading construction across episodes can reduce the largest gathering of workers.",
+       "Estimates of total effort depend on assumptions about working pace."
+      ],
+      "sourceRefs": [
+       {
+        "source": "thomas-2013",
+        "locator": "monument labour discussion"
+       },
+       {
+        "source": "thomas-2013",
+        "locator": "megalithic architecture"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Settlement worksheet comparing wall decoration, relief and floor burials across rooms; say the distribution of features matters to the shrine interpretation",
+      "narration": "At Çatalhöyük, a claim about one room depends partly on what you find in the rooms around it. Suppose you want to argue that a room with painted walls, relief and a burial beneath the floor served as a shrine. What if each of those features occurs widely across the settlement? You might still have a case if the three regularly occur together in just a few rooms. That pattern would give you grounds for asking whether those rooms had a distinctive use. If the combination turns up just as often elsewhere, it does little to single them out. Even a striking concentration would leave a further question. What connects that particular use with worship? Counting rooms can help establish a difference long before you can explain why people decorated and used them differently.",
+      "slideTitle": "Was this room exceptional?",
+      "slideBullets": [
+       "Compare decorated rooms with other rooms across the same settlement.",
+       "Common features might form an unusual combination in a few rooms.",
+       "Distinctive use would still leave the shrine interpretation open to debate."
+      ],
+      "sourceRefs": [
+       {
+        "source": "stokstad-cothren-2025",
+        "locator": "Neolithic Near East"
+       },
+       {
+        "source": "smarthistory",
+        "locator": "Neolithic essays"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Parallel timelines for Atlantic megaliths and Chinese Neolithic jade; say overlapping regional spans permit several different sequences for a particular pair",
+      "narration": "Could an Atlantic megalith and a Chinese jade disc be equally old? Lay out the two broad spans in years before the common era. Chinese Neolithic jade runs from about five thousand to two thousand. Atlantic megaliths run from roughly four thousand five hundred to two thousand five hundred. The entire span given for the megaliths fits inside the one for jade. So yes, a disc and a monument could belong to the same period. But try the opposite possibility. A disc near the early end of its range could predate the monument, while one near the late end could follow it. To put a particular pair in order, you would need dates tied to the working of that disc and to the specific building episode you mean. A later alteration to the tomb would give you another comparison altogether.",
+      "slideTitle": "A disc and a tomb in time",
+      "slideBullets": [
+       "The broad jade chronology contains the entire Atlantic megalithic range.",
+       "An individual disc could precede or follow a particular monument.",
+       "Choosing a different building episode changes the comparison with jade."
+      ],
+      "sourceRefs": [
+       {
+        "source": "clunas-2009",
+        "locator": "early China"
+       },
+       {
+        "source": "thomas-2013",
+        "locator": "megalithic architecture"
        }
       ]
      },
@@ -1893,10 +2055,10 @@
    "visuals": [
     {
      "kind": "image",
-     "spec": "Cylinder seal with its rolled impression beside it, museum CC0 pair",
+     "spec": "Text-only image study — no image is reproduced on this page. Cylinder seal with its rolled impression beside it, museum CC0 pair Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "seal as signature",
-     "altDraft": "Small carved cylinder next to the continuous scene it rolls in clay.",
-     "captionDraft": "Seal and impression: image plus inscription as identification.",
+     "altDraft": "No image is shown for this study. Small carved cylinder next to the continuous scene it rolls in clay.",
+     "captionDraft": "Text-only study: Seal and impression: image plus inscription as identification.",
      "protocolScreen": "provenance stated",
      "imageQuery": "Met Open Access cylinder seal impression Mesopotamia",
      "auditNotes": "Caption production note removed: CC0 candidate.",
@@ -1915,10 +2077,10 @@
     },
     {
      "kind": "image",
-     "spec": "Glazed brick panel with animal motif, museum CC0 photograph",
+     "spec": "Text-only image study — no image is reproduced on this page. Glazed brick panel with animal motif, museum CC0 photograph Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "colour and procession",
-     "altDraft": "Blue glazed bricks forming a striding animal in profile.",
-     "captionDraft": "Glazed brick: durable colour on processional walls.",
+     "altDraft": "No image is shown for this study. Blue glazed bricks forming a striding animal in profile.",
+     "captionDraft": "Text-only study: Glazed brick: durable colour on processional walls.",
      "protocolScreen": "provenance stated",
      "imageQuery": "Met Open Access glazed brick Babylon animal",
      "auditNotes": "Caption production note removed: CC0 candidate.",
@@ -2034,7 +2196,7 @@
      "options": [
       "Maps of the territory a king controlled",
       "Neutral reports checked by both sides",
-      "Private diaries carved for the king alone to read",
+      "Private campaign diaries for the king's use",
       "Royal claims staged for specific audiences"
      ],
      "answerIndex": 3,
@@ -2097,7 +2259,7 @@
      "options": [
       "Exchange with local transformation each time",
       "Imposition that erased local traditions",
-      "Coincidence without any contact at all",
+      "Independent invention in isolated workshops",
       "One-way copying from a single Mesopotamian source"
      ],
      "answerIndex": 0,
@@ -2149,6 +2311,10 @@
      "Slide: Relief figures in ordered rows — carved order is a claim that still needs testing",
      "Slide: Two-column plan for seal and relief — a balanced comparison keeps makers, audiences, claims, and limits distinct",
      "Slide: Claims matched to the places that could test them — each kind of evidence settles some questions and not others",
+     "Slide: Seal impression worksheet separating name, title, and prayer; say each part of the inscription supports a different inference about the sealed jar.",
+     "Slide: Comparison panel with a glazed animal in profile and palace registers; say the direction figures face carries less political information than their actions.",
+     "Slide: Persepolis gift rows paired with a hypothetical tablet sequence; say evidence for a delivery differs from evidence for the order of arrival.",
+     "Slide: Attribution table linking royal funding, institutional workshops, and the audience room; say palace placement alone cannot identify the workshop responsible.",
      "Slide: Assyrian palace relief panel, museum CC0 photograph — spoken point: Seal imagery and inscriptions together carry identity: picture, name, title, and sometimes a prayer, compressed to a few centimetres."
     ],
     "deepScript": [
@@ -2465,6 +2631,86 @@
       ]
      },
      {
+      "beat": "Slide: Seal impression worksheet separating name, title, and prayer; say each part of the inscription supports a different inference about the sealed jar.",
+      "narration": "Suppose a jar bears a seal impression with a picture, a name, a title, and a prayer. Which part would you consult if you wanted to know whose authority stood behind the sealing? The name picks out a person, while the title gives you a reason to consider the office that person held. Try leaving the title out of your account. You can still identify the named person, but you lose the clearest clue to the capacity in which that person acted. Leave out the prayer instead, and you risk making the owner's choice of words sound purely administrative. Yet a prayer on a seal hardly puts the jar in a temple store. For that conclusion you would need evidence connecting the jar itself to the store.",
+      "slideTitle": "What the seal's title adds",
+      "slideBullets": [
+       "A personal name and an official title answer different questions about authority.",
+       "A prayer adds another dimension to the owner's chosen inscription.",
+       "Identifying a temple store requires evidence beyond the prayer itself."
+      ],
+      "sourceRefs": [
+       {
+        "source": "bahrani-2017",
+        "locator": "seals and administration"
+       },
+       {
+        "source": "bahrani-2017",
+        "locator": "temple and palace"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Comparison panel with a glazed animal in profile and palace registers; say the direction figures face carries less political information than their actions.",
+      "narration": "A striding animal in blue glazed brick and a row of figures in an Assyrian palace relief have something in common. Both present bodies in profile. How much of an argument about royal power can that shared feature carry? A profile makes the direction of a stride easy to follow. Imagine repeating the animal along a processional wall, then reversing every animal while leaving the route alone. The strides would point the other way, yet people could still follow the same path. So even a strong directional pattern cannot settle which way a procession went. In the palace, ask what the figures are doing in their rows. Identifying the action as tribute would give you a reason to read a political relationship into the arrangement that profile alone could never supply.",
+      "slideTitle": "Which way does the procession go?",
+      "slideBullets": [
+       "A striding animal in profile gives the wall a visible direction.",
+       "Reversing the animals would leave the processional route physically unchanged.",
+       "Recognising tribute gives the palace rows a more specific political meaning."
+      ],
+      "sourceRefs": [
+       {
+        "source": "met-heilbrunn",
+        "locator": "glazed brick essays"
+       },
+       {
+        "source": "bahrani-2017",
+        "locator": "Assyrian palace"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Persepolis gift rows paired with a hypothetical tablet sequence; say evidence for a delivery differs from evidence for the order of arrival.",
+      "narration": "At Persepolis, two questions often get folded into one. Did subject peoples bring gifts, and did they bring them in the precise order the relief assigns them? Imagine finding a sealed tablet that identified a gift and the people who brought it. Such a find could support a particular delivery while leaving the sequence of the rows entirely unexplained. What if a series of tablets also listed the peoples in the same order as the relief? That correspondence would give the administrative reading considerably more weight. Even then, a list might arrange names for its own purposes, and the order of names might differ from the order of arrival. The royal claim could draw much of its force from making an administrative arrangement look like the way people actually behaved.",
+      "slideTitle": "Gift lists and royal order",
+      "slideBullets": [
+       "A hypothetical tablet could corroborate one delivery represented at Persepolis.",
+       "Matching sequences across several records would strengthen an administrative interpretation.",
+       "The order of recorded names could differ from actual arrivals."
+      ],
+      "sourceRefs": [
+       {
+        "source": "frankfort-1996",
+        "locator": "Achaemenid"
+       },
+       {
+        "source": "bahrani-2017",
+        "locator": "seals and administration"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Attribution table linking royal funding, institutional workshops, and the audience room; say palace placement alone cannot identify the workshop responsible.",
+      "narration": "What do you mean when you say a king made an Assyrian palace relief? A king, a workshop, and an individual maker can all enter the answer, but each belongs with a different verb. Suppose you know that a king funded both a palace and a temple, and that a relief occupied a palace audience room. You can connect the king to the funding and the relief to the palace programme. Can you assign the work to the palace workshop? The palace had a workshop of its own, so that attribution is plausible. The room tells you where the relief did its work for the king, though, and you still need evidence of where it was made. Even a secure workshop attribution would leave open which individual cut the figures into stone.",
+      "slideTitle": "Who made the palace relief?",
+      "slideBullets": [
+       "Royal funding could extend across institutions with separate workshops.",
+       "An audience room establishes the setting for a relief's royal message.",
+       "Identifying a workshop still leaves the individual maker an open question."
+      ],
+      "sourceRefs": [
+       {
+        "source": "bahrani-2017",
+        "locator": "temple and palace"
+       },
+       {
+        "source": "bahrani-2017",
+        "locator": "Assyrian palace"
+       }
+      ]
+     },
+     {
       "beat": "Slide: Assyrian palace relief panel, museum CC0 photograph — spoken point: Seal imagery and inscriptions together carry identity: picture, name, title, and sometimes a prayer, compressed to a few centimetres.",
       "narration": "Seal imagery and inscriptions together carry identity: picture, name, title, and sometimes a prayer, compressed to a few centimetres. Seal styles changed by period and workshop, so seals help date contexts, but heirloom seals were reused and complicate dating by style alone. Between the Tigris and Euphrates, and across the Iranian plateau, cities, temples, and kings produced images for administration, worship, and display over roughly three thousand years. Place the work in time before placing it in a story. A date range tells you which comparisons are possible and which would be anachronistic. To test yourself, apply the unit standard: audience and placement are specific, not 'the public'; Claims are distinguished from verified events.",
       "slideTitle": "Synthesis: what the evidence can show",
@@ -2775,25 +3021,29 @@
    "visuals": [
     {
      "kind": "image",
-     "spec": "Painted tomb relief or wall painting fragment, museum CC0 photograph",
+     "spec": "Granite statue of the female pharaoh Hatshepsut, ca. 1473–1458 BCE, Metropolitan Museum of Art (29.3.3): seated royal figure in nemes headdress, hands on knees. This is sculpture, not a tomb painting — canon here is carried by stone, scale, and pose.",
      "role": "tomb programme and colour",
-     "altDraft": "Painted figures in registers with hieroglyphic captions.",
-     "captionDraft": "Tomb painting: ideal provision for a named dead person.",
+     "altDraft": "Weathered granite statue of a seated pharaoh in nemes headdress, hands resting on knees.",
+     "captionDraft": "Unknown maker, The Female Pharaoh Hatshepsut (ca. 1473–1458 BCE), granite statue, Metropolitan Museum of Art: royal canon in stone, not tomb painting.",
      "protocolScreen": "funerary context stated",
      "imageQuery": "Met Open Access Egyptian tomb painting fragment",
      "auditNotes": "Caption production note removed: CC0 candidate.",
-     "rightsNote": "CC0/PD/CC BY candidate only; verify per-image rights record before use"
+     "rightsNote": "CC0/PD/CC BY candidate only; verify per-image rights record before use",
+     "holderName": "The Metropolitan Museum of Art",
+     "holderUrl": "https://www.metmuseum.org/art/collection/search/544849"
     },
     {
      "kind": "image",
-     "spec": "Kushite royal sculpture or stela, museum CC0 photograph",
+     "spec": "Text-only image study — no image is reproduced on this page. Shabti of Taharqo, 690–664 BCE, granite of a Nubian variety, Metropolitan Museum of Art (18.2.10), probably from the Kushite king Taharqo's pyramid at Nuri in Nubia. Inspect it at the linked record: a small funerary figure of a Kushite king who ruled Egypt, buried in his Nubian homeland.",
      "role": "Kush as peer",
-     "altDraft": "Dark stone royal figure with Kushite regalia.",
-     "captionDraft": "Kushite royal image: Egyptian forms, Kushite presentation.",
+     "altDraft": "Link card for the Shabti of Taharqo at the Metropolitan Museum of Art; no image is shown here.",
+     "captionDraft": "Shabti of Taharqo (690–664 BCE), Nubian granite, Metropolitan Museum of Art: Kushite royal image, small scale, Nuri burial context.",
      "protocolScreen": "provenance stated",
      "imageQuery": "Cleveland Museum Open Access Kushite sculpture Nubia",
      "auditNotes": "Caption production note removed: CC0 candidate.",
-     "rightsNote": "CC0/PD/CC BY candidate only; verify per-image rights record before use"
+     "rightsNote": "CC0/PD/CC BY candidate only; verify per-image rights record before use",
+     "holderName": "The Metropolitan Museum of Art",
+     "holderUrl": "https://www.metmuseum.org/art/collection/search/544883"
     },
     {
      "kind": "diagram",
@@ -2896,7 +3146,7 @@
      "question": "Proportion canon in Egyptian art chiefly evidences what?",
      "options": [
       "Workshop training and expected correct form",
-      "A law forbidding any stylistic change",
+      "A royal decree fixing the style of figures",
       "Inability to draw figures naturalistically",
       "Copying from earlier Mesopotamian figure models"
      ],
@@ -2914,7 +3164,7 @@
      "options": [
       "Ideal provision for the dead person's afterlife",
       "Menus listing rations for temple kitchen staff and priests",
-      "Evidence that famine never occurred in Egypt",
+      "Evidence of uninterrupted agricultural abundance",
       "Literal records of daily meals eaten in life"
      ],
      "answerIndex": 0,
@@ -2932,7 +3182,7 @@
       "The 25th Dynasty, with Kushite kings",
       "The Ptolemaic kingdom after Alexander's conquest",
       "The Old Kingdom pyramid-building age",
-      "No Kushite ever ruled in Egypt"
+      "The 26th Dynasty, based at Sais"
      ],
      "answerIndex": 0,
      "explanation": "Kushite kings ruled Egypt as the 25th Dynasty, centuries before Roman provincial administration.",
@@ -2947,7 +3197,7 @@
      "question": "A pyramid should be analysed together with what?",
      "options": [
       "Pyramids built later in Nubia and elsewhere",
-      "Only the burial chamber deep inside it",
+      "The burial chamber considered apart from its ritual complex",
       "Its mortuary temple, causeway, and valley temple",
       "The later town that grew beside the pyramid complex"
      ],
@@ -2963,7 +3213,7 @@
     {
      "question": "Bare stone Egyptian sculpture today usually lacks what?",
      "options": [
-      "Any inscription naming its owner",
+      "The owner's name carved into the base",
       "Its original painted surface and detail",
       "A findspot recorded at excavation",
       "Evidence of the stone it was carved from"
@@ -2996,7 +3246,7 @@
     }
    ],
    "practice": {
-    "prompt": "Compare an Egyptian tomb image and a Kushite royal image. Date each by at least two kinds of evidence and state what each setting allowed viewers to see. 350 words.",
+    "prompt": "Compare the two royal images supplied in this unit's visuals: the granite statue of Hatshepsut (ca. 1473–1458 BCE, reproduced on this page) and the Shabti of Taharqo (690–664 BCE, Kushite king, linked to its Metropolitan Museum of Art record in the visuals). For each, separate what the image shows from what its material, scale, and find context add, and state what neither image can prove about belief. Name maker or culture, date, medium, and holder for both.",
     "rubric": [
      "Two dating evidence types per object",
      "Setting and audience specified",
@@ -3034,6 +3284,10 @@
      "Slide: Plan of pyramid, causeway, and temples — what a viewer could see depended on where they were allowed to be",
      "Slide: Captioned tomb painting paired with Kushite royal figure — two dating strands and an honest setting make the comparison hold",
      "Slide: Grid, tomb scene, and Kushite figure each matched to a check — knowing what would count against a claim keeps it honest",
+     "Slide: Proportion worksheet comparing seated knees and a standing figure grid; say a change of pose can account for an apparent departure from the canon.",
+     "Slide: Timeline nesting Hatshepsut and Taharqo within their respective periods; say agreement with a period range can leave the original dating evidence untested.",
+     "Slide: Material and setting table for Hatshepsut's granite and Taharqo's Nubian granite; say the origin of the stone and the identity of its maker require separate evidence.",
+     "Slide: Paired evidence panel for Hatshepsut's pose and Taharqo's burial setting; say funerary provision offers limited access to a ruler's personal beliefs.",
      "Slide: Kushite royal sculpture or stela, museum CC0 photograph — spoken point: Canon changed over time — notably in the Amarna period — and such departures are read against the norm they break."
     ],
     "deepScript": [
@@ -3354,6 +3608,98 @@
       ]
      },
      {
+      "beat": "Slide: Proportion worksheet comparing seated knees and a standing figure grid; say a change of pose can account for an apparent departure from the canon.",
+      "narration": "The hands of Hatshepsut rest on her knees. That simple observation gives you a way to catch a mistake in applying a proportion grid. Suppose you compare the height of her knees above the base of the seated figure with the height of the knees on a standing figure. Even if you make both figures the same total height, what have you measured? Sitting changes how much of that height the legs take up. A difference between the two measurements could arise entirely from the pose. For a closer comparison, choose another seated royal figure and mark where the hands meet the knees in each. Then ask whether the proportions of the arms agree as well as the gesture. Two workshops could follow the same convention for placing a ruler's hands while using different proportions to get them there. The gesture alone would hide that difference.",
+      "slideTitle": "Hatshepsut's knees and the grid",
+      "slideBullets": [
+       "Seated and standing figures distribute their total height differently.",
+       "Compare Hatshepsut's proportions with another ruler in a seated pose.",
+       "Matching hand positions can conceal differences in the proportions of arms."
+      ],
+      "sourceRefs": [
+       {
+        "source": "robins-2008",
+        "locator": "proportion and canon"
+       },
+       {
+        "source": "met-heilbrunn",
+        "locator": "Egyptian art essays"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Timeline nesting Hatshepsut and Taharqo within their respective periods; say agreement with a period range can leave the original dating evidence untested.",
+      "narration": "Hatshepsut and Taharqo give you a useful puzzle in dating. How many dates do you actually have when you know both a ruler's name and a period label? The Metropolitan Museum of Art holds both works. The granite statue of Hatshepsut dates to about 1473 to 1458 before the common era, well within the New Kingdom. The Shabti of Taharqo dates from six hundred and ninety to six hundred and sixty four before the common era, within the Kushite twenty fifth Dynasty. In each case you can place the narrower range inside the broader one just by comparing the numbers. That makes a useful check against a mistaken period label. It gives you no independent confirmation of either range. If the ruler's identity supplied the date in the first place, looking up that same ruler in a king list would take you back to your starting point. An independently dated burial at Nuri could offer a different kind of check for Taharqo.",
+      "slideTitle": "When two dates count as one",
+      "slideBullets": [
+       "Hatshepsut's statue falls within the scholarly dates for the New Kingdom.",
+       "Taharqo's shabti fits the chronology of the Kushite twenty fifth Dynasty.",
+       "A king list may repeat the evidence already used for dating."
+      ],
+      "sourceRefs": [
+       {
+        "source": "met-heilbrunn",
+        "locator": "Egyptian art essays"
+       },
+       {
+        "source": "met-heilbrunn",
+        "locator": "Nubia essays"
+       },
+       {
+        "source": "visona-2008",
+        "locator": "Kush"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Material and setting table for Hatshepsut's granite and Taharqo's Nubian granite; say the origin of the stone and the identity of its maker require separate evidence.",
+      "narration": "Granite might seem like the easiest part of this comparison. You can put the same word next to both rulers and move on. But listen to what drops out when you shorten Nubian granite to granite. You have lost a connection between the stone of Taharqo's shabti and the region where Kushite rulers built their own pyramids and temples. The burial at Nuri gives you a second connection, this time through the setting chosen for the small royal figure. Could you go further and say that the maker came from the same place as the stone? Trade between Nubia and Egypt gives you good reason to question any automatic link between the origins of materials and the people who worked them. For Hatshepsut the maker is unknown, and the description of the stone gives you no comparable regional designation. Leave that difference in the two records visible.",
+      "slideTitle": "What Nubian granite tells us",
+      "slideBullets": [
+       "The description of Taharqo's granite preserves a specific regional connection.",
+       "Nuri supplies separate evidence about the setting of the royal shabti.",
+       "A material's geographic origin cannot establish where its maker came from."
+      ],
+      "sourceRefs": [
+       {
+        "source": "visona-2008",
+        "locator": "Nubia and Kush"
+       },
+       {
+        "source": "met-heilbrunn",
+        "locator": "Nubia essays"
+       },
+       {
+        "source": "met-heilbrunn",
+        "locator": "Egyptian art essays"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Paired evidence panel for Hatshepsut's pose and Taharqo's burial setting; say funerary provision offers limited access to a ruler's personal beliefs.",
+      "narration": "Imagine someone describing Hatshepsut as calmly confident about the afterlife because she sits with her hands resting on her knees. There are two leaps in that reading. The nemes headdress and the formal pose support an account of how the sculptor presented a pharaoh. They give you little access to Hatshepsut's state of mind, and nothing in the pose places this statue in a tomb. With Taharqo, the first question to settle is who the figure was for. Its burial context makes a strong case for reading the shabti as equipment for the dead king. That gives you a much firmer basis for discussing the afterlife here. It also gives you a useful distinction between the person for whom a tomb was equipped and the people who equipped it. What they provided for Taharqo tells you about funerary choices, even when you cannot say how the king himself understood those choices.",
+      "slideTitle": "Royal poses and private beliefs",
+      "slideBullets": [
+       "Hatshepsut's headdress and seated pose establish a formal presentation of kingship.",
+       "The burial setting connects Taharqo's shabti directly to funerary provision.",
+       "Those preparing a royal burial made choices that cannot establish personal belief."
+      ],
+      "sourceRefs": [
+       {
+        "source": "met-heilbrunn",
+        "locator": "Egyptian art essays"
+       },
+       {
+        "source": "met-heilbrunn",
+        "locator": "Nubia essays"
+       },
+       {
+        "source": "visona-2008",
+        "locator": "Kush"
+       }
+      ]
+     },
+     {
       "beat": "Slide: Kushite royal sculpture or stela, museum CC0 photograph — spoken point: Canon changed over time — notably in the Amarna period — and such departures are read against the norm they break.",
       "narration": "Canon changed over time — notably in the Amarna period — and such departures are read against the norm they break. Most stone sculpture and relief was painted; present bare surfaces understate original colour and detail. Calling Kushite work a copy misses that history. A period label is a tool, not a container. Works made near its edges often expose how much the label hides as well as what it groups. To test yourself, apply the unit standard: two dating evidence types per object; Setting and audience specified. Dating uses inscriptions, king lists, style, and context together. Picture this: Dark stone royal figure with Kushite regalia.",
       "slideTitle": "Synthesis: what the evidence can show",
@@ -3669,10 +4015,10 @@
    "visuals": [
     {
      "kind": "image",
-     "spec": "Phoenician ivory plaque with mixed motifs, museum CC0 photograph",
+     "spec": "Text-only image study — no image is reproduced on this page. Phoenician ivory plaque with mixed motifs, museum CC0 photograph Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "mixed motifs, local workshop",
-     "altDraft": "Carved ivory plaque with figure and plant motifs in low relief.",
-     "captionDraft": "Ivory plaque: motifs travel, workshops localise.",
+     "altDraft": "No image is shown for this study. Carved ivory plaque with figure and plant motifs in low relief.",
+     "captionDraft": "Text-only study: Ivory plaque: motifs travel, workshops localise.",
      "protocolScreen": "provenance stated",
      "imageQuery": "Met Open Access Phoenician ivory plaque",
      "auditNotes": "Caption production note removed: CC0 candidate.",
@@ -3680,10 +4026,10 @@
     },
     {
      "kind": "image",
-     "spec": "Mycenaean gold or inlaid object, museum CC0 photograph",
+     "spec": "Text-only image study — no image is reproduced on this page. Mycenaean gold or inlaid object, museum CC0 photograph Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "mainland elite display",
-     "altDraft": "Gold vessel with repoussé decoration against plain ground.",
-     "captionDraft": "Mycenaean metalwork: Cretan forms, mainland context.",
+     "altDraft": "No image is shown for this study. Gold vessel with repoussé decoration against plain ground.",
+     "captionDraft": "Text-only study: Mycenaean metalwork: Cretan forms, mainland context.",
      "protocolScreen": "funerary provenance stated",
      "imageQuery": "Cleveland Museum Open Access Mycenaean gold vessel",
      "auditNotes": "Caption production note removed: CC0 candidate.",
@@ -3806,10 +4152,10 @@
     {
      "question": "A shipwreck cargo of mixed origins best evidences what?",
      "options": [
-      "That sailors made every good on board",
-      "A single empire controlling all trade",
+      "A shipboard workshop run by the crew",
+      "An imperial monopoly over maritime trade",
       "An exchange network linking many ports",
-      "That motifs never changed when travelling"
+      "The unchanged transmission of decorative motifs"
      ],
      "answerIndex": 2,
      "explanation": "Mixed cargo means many ports and sources; it does not prove one empire controlled all trade.",
@@ -3823,9 +4169,9 @@
     {
      "question": "Reconstructed fresco areas should be shown how?",
      "options": [
-      "Omitted so only fragments are discussed",
+      "Cropped out of the published reconstruction",
       "Completed from later Greek vase painting conventions",
-      "Painted to match without any indication",
+      "Blended seamlessly into the ancient plaster",
       "Distinguished clearly from surviving plaster"
      ],
      "answerIndex": 3,
@@ -3842,7 +4188,7 @@
      "options": [
       "Replacement of palaces by temples and shrines",
       "Continued mainland tomb and fortification traditions",
-      "Abandonment of all mainland burial and fortification practices",
+      "Abandonment of mainland citadels and chamber tombs",
       "Adoption of the Egyptian language and script"
      ],
      "answerIndex": 1,
@@ -3928,6 +4274,10 @@
      "Slide: Wall outline with surviving fragments shaded and gaps blank — vivid reconstructions and famous names cannot carry a comparison.",
      "Slide: Transfer argument chain from motif to verdict — build each link from evidence and stop honestly where one fails.",
      "Slide: One claim split into parts, each paired with a reference — match every part of a sentence to evidence that can bear it.",
+     "Slide: Threshold comparison panel for a Hittite capital, sanctuary and mainland fortification; say a shared entrance arrangement deserves separate investigation from a shared figure.",
+     "Slide: Worksheet comparing hypothetical figure and plant pairings on ivory and metal; say two motifs could have reached a Phoenician maker together.",
+     "Slide: Gold vessel table separating shape, repoussé ornament and mainland display; say a comparison of vessel forms cannot establish which motifs travelled.",
+     "Slide: Palace worksheet linking processions, wall locations and Linear B records; say an administrative setting leaves the subject of a procession open.",
      "Slide: Mycenaean gold or inlaid object, museum CC0 photograph — spoken point: Objects, makers, and ideas travel differently: an imported ivory, a migrant carver, and a copied motif leave different traces in the record."
     ],
     "deepScript": [
@@ -4244,6 +4594,94 @@
        {
         "source": "poursat-2022",
         "locator": "exchange"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Threshold comparison panel for a Hittite capital, sanctuary and mainland fortification; say a shared entrance arrangement deserves separate investigation from a shared figure.",
+      "narration": "What would count as a Hittite contribution to a Mycenaean fortification? A gate at a Hittite capital and a fortified mainland palace give you two places to ask how rulers made their power visible. But a gate is already a place where people pass from one side of a boundary to the other. Two communities could exploit that fact without either borrowing a design. To isolate the choice Hittite makers made, compare the capital gate with a sanctuary threshold in Anatolia. What carries across those settings is the association of passage with reliefs of kingship and the gods. Suppose you then found a related figure at a Mycenaean gate. You could compare the figure itself and its position relative to someone entering. A match in both would give you grounds to investigate whether the arrangement travelled with the motif. The evidence for mainland fortification alone supplies neither the figure nor its placement.",
+      "slideTitle": "What travelled with the figure?",
+      "slideBullets": [
+       "Capital gates and sanctuary thresholds offer two settings for Hittite relief.",
+       "Communities could independently exploit the experience of passing through a gate.",
+       "Matching figures and placement would justify investigating a shared arrangement."
+      ],
+      "sourceRefs": [
+       {
+        "source": "frankfort-1996",
+        "locator": "Hittite"
+       },
+       {
+        "source": "pedley-2011",
+        "locator": "Mycenae"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Worksheet comparing hypothetical figure and plant pairings on ivory and metal; say two motifs could have reached a Phoenician maker together.",
+      "narration": "How many journeys did the designs on a Phoenician bowl make? Imagine a metal bowl bearing a figure in Egyptian style and a Mesopotamian plant, just like the pair on the ivory. One proposal has the metalworker selecting each motif separately. Another has the maker adopting a pairing already familiar in a Levantine workshop. Which proposal better explains the bowl? Compare the space between the figure and the plant on both pieces. Suppose the plant fits around the figure in the same distinctive way, even as the design moves from a plaque to a vessel. That would favour transmission of the pair as a unit. If only the individual forms match, independent selection remains quite plausible. Even a very close match leaves room for a third possibility. Both makers might have followed another version of the pair. Counting two regional associations gives you no reliable count of the contacts behind this particular bowl.",
+      "slideTitle": "Did the motifs arrive together?",
+      "slideBullets": [
+       "A metalworker might adopt a pairing already familiar on ivory.",
+       "Distinctive spacing could support the transfer of an entire arrangement.",
+       "Both workshops might also have followed another version of the pair."
+      ],
+      "sourceRefs": [
+       {
+        "source": "met-heilbrunn",
+        "locator": "Phoenician art essays"
+       },
+       {
+        "source": "stokstad-cothren-2025",
+        "locator": "Phoenician"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Gold vessel table separating shape, repoussé ornament and mainland display; say a comparison of vessel forms cannot establish which motifs travelled.",
+      "narration": "The word Cretan can wander across a description of a gold vessel before you notice it. Does it qualify the form of the vessel, the repoussé decoration, or the workshop that produced the piece? Try covering the decoration in your mind. What comparison could you still make? You could compare vessel shapes, provided you had a Cretan example with a known shape. The description of gold with raised ornament against a plain ground gives you little to go on there. Reverse the exercise and consider just the ornament. You know how it stands out from the ground, yet you still couldn't say whether it features a bull or anything marine. What you can discuss is the mainland use of vessels of Cretan form for elite display. To make this particular vessel evidence for the transfer of a marine motif, you'd first have to establish that such a motif is present.",
+      "slideTitle": "Which part of the vessel is Cretan?",
+      "slideBullets": [
+       "A comparison of vessel shapes requires evidence about both forms.",
+       "Raised decoration against plain gold leaves the subject of ornament open.",
+       "Mainland elite display provides a context for adopting Cretan vessel forms."
+      ],
+      "sourceRefs": [
+       {
+        "source": "met-heilbrunn",
+        "locator": "Mycenaean essays"
+       },
+       {
+        "source": "poursat-2022",
+        "locator": "Minoan minor arts"
+       },
+       {
+        "source": "poursat-2022",
+        "locator": "Mycenaean"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Palace worksheet linking processions, wall locations and Linear B records; say an administrative setting leaves the subject of a procession open.",
+      "narration": "Suppose a procession survives on both a Cretan palace wall and a mainland one. A tempting argument runs from the early Greek records of Mycenaean administration to an administrative reading of both scenes. Follow that argument backwards. To reach Crete you have to assume that the procession kept its meaning when mainland painters adopted it. Even on the mainland you have to assume that what the palace recorded was also what the painters depicted. The Linear B tablets establish an administrative setting for palace art. A procession could still have a ritual subject in that setting. On Crete, try asking a smaller question about the wall itself. Did the procession occupy a court, or was it associated with a space used for cult? A secure location could strengthen one interpretation of the scene while leaving the primary function of the palace open. A single wall has less to explain than the whole complex of courts, storage areas and cult spaces.",
+      "slideTitle": "A procession in an administrative palace",
+      "slideBullets": [
+       "Mycenaean administrative records provide institutional context for mainland palace art.",
+       "A procession could carry ritual meaning within an administrative setting.",
+       "Wall location may clarify a scene while palace functions remain disputed."
+      ],
+      "sourceRefs": [
+       {
+        "source": "pedley-2011",
+        "locator": "Minoan palace"
+       },
+       {
+        "source": "poursat-2022",
+        "locator": "Minoan fresco"
+       },
+       {
+        "source": "poursat-2022",
+        "locator": "Mycenaean"
        }
       ]
      },
@@ -4574,14 +5012,16 @@
     },
     {
      "kind": "image",
-     "spec": "Stupa gateway or railing relief detail, museum CC0 photograph",
+     "spec": "Sandstone torso of a Patravahaka yaksha, ca. 50 BCE, Metropolitan Museum of Art: a nature-spirit attendant figure in the round, not a stupa relief. Read the carved body and its fragment state; stupa narrative relief is discussed in the study text, not shown in this image.",
      "role": "narrative relief",
      "altDraft": "Stone relief crowded with figures, trees, and architecture in tiers.",
-     "captionDraft": "Stupa relief: story carved for circumambulation.",
+     "captionDraft": "Patravahaka yaksha (ca. 50 BCE), sandstone torso, Metropolitan Museum of Art: attendant figure, fragment, and what it cannot show about stupa relief.",
      "protocolScreen": "sacred imagery: respectful context",
      "imageQuery": "Cleveland Museum Open Access Sanchi railing relief",
      "auditNotes": "Caption production note removed: CC0 candidate.",
-     "rightsNote": "CC0/PD/CC BY candidate only; verify per-image rights record before use"
+     "rightsNote": "CC0/PD/CC BY candidate only; verify per-image rights record before use",
+     "holderName": "The Metropolitan Museum of Art",
+     "holderUrl": "https://www.metmuseum.org/art/collection/search/38468"
     },
     {
      "kind": "diagram",
@@ -4705,9 +5145,9 @@
     {
      "question": "Absence of agreed Indus palaces means what for argument?",
      "options": [
-      "All Indus buildings were temples instead",
-      "Excavation has found nothing at all there",
-      "Indus cities certainly had no leaders or councils",
+      "Large civic buildings served as royal palaces",
+      "Excavations have yet to uncover urban architecture",
+      "Indus cities demonstrably lacked governing councils",
       "Kingship claims must stay limited and explicit"
      ],
      "answerIndex": 3,
@@ -4739,10 +5179,10 @@
     {
      "question": "Donor inscriptions on stupa railings evidence what?",
      "options": [
-      "That donors never visited the stupa",
+      "That donors sent gifts in place of visiting",
       "That railings were carved in one year",
       "Patronage well beyond royal courts alone",
-      "That only kings funded Buddhist monuments"
+      "A royal monopoly on Buddhist patronage"
      ],
      "answerIndex": 2,
      "explanation": "Donor inscriptions name monks, nuns, merchants, and laypeople, so patronage was not royal only.",
@@ -4757,7 +5197,7 @@
      "question": "Ashokan pillars made edicts into what kind of medium?",
      "options": [
       "Permanent public royal instruction in stone",
-      "Private letters sealed for officials only to read",
+      "Confidential dispatches to provincial officials",
       "Paintings renewed at annual festivals",
       "Coins circulated through market towns"
      ],
@@ -4775,7 +5215,7 @@
      "options": [
       "From a single fixed seat facing the gateway",
       "Standing still before one panel at eye level",
-      "Only by priests inside the solid mound",
+      "By priests entering an interior shrine chamber",
       "While walking around the mound in devotion"
      ],
      "answerIndex": 3,
@@ -4827,6 +5267,10 @@
      "Slide: Circular stupa plan with mound, railing, gates, and path — position and movement shape what a relief can tell you.",
      "Slide: Two-column comparison of seal and relief — pair each disputed claim with a test and a stated gap.",
      "Slide: Polished pillar with animal capital, claim broken into parts — text, form, and later reuse each need separate checking.",
+     "Slide: Indus worksheet connecting standard bricks, clay impressions and possible authorities; say coordinated construction and marking goods could involve different people.",
+     "Slide: Patravahaka yaksha timeline aligned with the Sanchi and Bharhut gateways; say a contemporary attendant fragment cannot establish its place in a stupa story.",
+     "Slide: Circular stupa plan with two hypothetical routes and a tiered relief panel; say narrative sequence can hold across different viewing routes.",
+     "Slide: Inscription table comparing Ashokan instruction with a hypothetical railing donation; say naming a donor leaves her interpretation of a nearby symbol uncertain.",
      "Slide: Stupa gateway or railing relief detail, museum CC0 photograph — spoken point: Planned streets, drainage, and standardised brick at Indus cities evidence municipal organisation; the absence of agreed palaces or royal imagery limits kingship claims."
     ],
     "deepScript": [
@@ -5143,6 +5587,94 @@
       ]
      },
      {
+      "beat": "Slide: Indus worksheet connecting standard bricks, clay impressions and possible authorities; say coordinated construction and marking goods could involve different people.",
+      "narration": "Suppose someone tells you an Indus king controlled goods because the same authority must have organised brick production and issued the seals. Where does that word same come from? At Mohenjo-daro or Harappa, standard bricks fit an account of people coordinating construction across a city. An impression in clay fits an account of someone marking goods. You could accept both accounts even if the people marking goods had nothing to do with the people organising construction. To connect them, you'd want evidence such as repeated seal impressions associated with the provision of bricks. Even that hypothetical discovery would link two activities more readily than it would identify a king. Calling the seal royal because the streets were planned, then citing the seal to prove a king planned them, makes the argument run in a circle.",
+      "slideTitle": "Who organised bricks and seals?",
+      "slideBullets": [
+       "Standard bricks suggest coordination among people responsible for urban construction.",
+       "Marking goods could involve people outside the organisation of construction.",
+       "Evidence connecting these activities would still leave royal authority uncertain."
+      ],
+      "sourceRefs": [
+       {
+        "source": "huntington-1985",
+        "locator": "Indus"
+       },
+       {
+        "source": "met-heilbrunn",
+        "locator": "Indus essays"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Patravahaka yaksha timeline aligned with the Sanchi and Bharhut gateways; say a contemporary attendant fragment cannot establish its place in a stupa story.",
+      "narration": "A sandstone torso in the Metropolitan Museum of Art offers a useful puzzle about Sanchi and Bharhut. The Patravahaka yaksha dates to about fifty years before the common era, close enough in time to invite comparison with the gateways. What could this attendant have attended? The surviving torso alone cannot put a particular figure next to it, supply a story, or place it on either gateway. Even identifying the figure as a yaksha leaves several religious settings possible. Local deities entered Buddhist, Jain and Hindu settings, and craftspeople worked across traditions. To argue that the attendant played a part in a particular Jataka tale, you'd need evidence linking the fragment to a relief where the surrounding action supports that reading. A date can make the comparison worthwhile while leaving the attendant's original company unknown.",
+      "slideTitle": "The yaksha's missing companions",
+      "slideBullets": [
+       "The Patravahaka torso invites comparison with gateways of roughly similar date.",
+       "Several religious traditions accommodated figures associated with local deity cults.",
+       "Identifying a particular tale requires evidence of the attendant's narrative surroundings."
+      ],
+      "sourceRefs": [
+       {
+        "source": "huntington-1985",
+        "locator": "yaksha"
+       },
+       {
+        "source": "huntington-1985",
+        "locator": "stupa"
+       },
+       {
+        "source": "mitter-2001",
+        "locator": "early Buddhist art"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Circular stupa plan with two hypothetical routes and a tiered relief panel; say narrative sequence can hold across different viewing routes.",
+      "narration": "Imagine two devotees entering a stupa enclosure through different gates. Each follows the circular path around the mound. Even if they walk in the same direction, a relief encountered early by one could come late for the other. Does that mean a sculptor couldn't tell a story in a particular order? Consider a single crowded relief arranged in tiers. You can ask which figures belong together by tracing how trees and buildings divide the groups, then ask whether the action in one group helps explain another. Suppose the groups suggest successive moments in the Buddha's life. That proposal can be checked against the episodes depicted within the relief. It can hold for both walkers even though they encountered the gateways in a different order. A story can have a beginning without the circular path prescribing one for everyone.",
+      "slideTitle": "Two entrances, one story",
+      "slideBullets": [
+       "Different gateways could give devotees different starting points around the mound.",
+       "Trees and architecture may help distinguish groups within a crowded relief.",
+       "The sequence of depicted events can survive changes in viewing order."
+      ],
+      "sourceRefs": [
+       {
+        "source": "met-heilbrunn",
+        "locator": "stupa essays"
+       },
+       {
+        "source": "mitter-2001",
+        "locator": "Buddhist art"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Inscription table comparing Ashokan instruction with a hypothetical railing donation; say naming a donor leaves her interpretation of a nearby symbol uncertain.",
+      "narration": "On an Ashokan pillar, the king's moral instruction gives you words you can attribute to royal authority. Suppose a railing inscription at a stupa names a nun as the donor and a nearby relief includes an empty seat. Can you attribute an interpretation of the seat to her as confidently as you attribute the instruction to Ashoka? First establish whether her gift included that relief. Mere proximity on a railing leaves the extent of the gift uncertain. Even if the inscription identifies the very piece she gave, she could have supported its making without choosing the subject. To distinguish her own explanation of the seat from the various readings specialists propose, you'd need wording that actually expresses her view. Her name still earns her a place in the history of patronage.",
+      "slideTitle": "Did the donor choose the subject?",
+      "slideBullets": [
+       "Ashokan edicts preserve moral instruction attributable to royal authority.",
+       "A nearby donor inscription may leave the gift's extent unclear.",
+       "Supporting a relief does not establish how its donor understood it."
+      ],
+      "sourceRefs": [
+       {
+        "source": "huntington-1985",
+        "locator": "Ashokan pillars"
+       },
+       {
+        "source": "met-heilbrunn",
+        "locator": "stupa"
+       },
+       {
+        "source": "mitter-2001",
+        "locator": "early Buddhist art"
+       }
+      ]
+     },
+     {
       "beat": "Slide: Stupa gateway or railing relief detail, museum CC0 photograph — spoken point: Planned streets, drainage, and standardised brick at Indus cities evidence municipal organisation; the absence of agreed palaces or royal imagery limits kingship claims.",
       "narration": "Planned streets, drainage, and standardised brick at Indus cities evidence municipal organisation; the absence of agreed palaces or royal imagery limits kingship claims. Terracotta figurines and small objects from Indus sites are abundant; assigning them single religious meanings goes beyond context evidence. South Asia's region-specific sequence then runs through Vedic, Maurya, Shunga, Satavahana, and Kushan periods, among others. Place the work in time before placing it in a story. A date range tells you which comparisons are possible and which would be anachronistic. To test yourself, apply the unit standard: claims are tied to object, context, and inscriptions where present; Disputed claims are attributed, not asserted.",
       "slideTitle": "Synthesis: what the evidence can show",
@@ -5454,14 +5986,15 @@
    "visuals": [
     {
      "kind": "image",
-     "spec": "Ritual bronze vessel with inscription detail, museum CC0 photograph",
+     "spec": "Text-only image study — no image is reproduced on this page. Inspect the work at the holder record linked below. Ritual bronze vessel with inscription detail, museum CC0 photograph This is a sacred or ceremonial work: read the holder record for its context and any display or handling sensitivities before describing it in detail.",
      "role": "bronze as rite and document",
-     "altDraft": "Cast bronze tripod vessel with patterned bands and handles.",
-     "captionDraft": "Ritual bronze: offering vessel and inscribed document.",
+     "altDraft": "Green-patinated bronze tripod cauldron with two upright handles and relief animal-mask bands.",
+     "captionDraft": "China, Ritual tripod cauldron (Ding) (12th–11th century BCE), Bronze. Ritual bronze: offering vessel and inscribed document.",
      "protocolScreen": "funerary/ritual context stated",
      "imageQuery": "Met Open Access Chinese ritual bronze vessel ding",
      "auditNotes": "Caption production note removed: CC0 candidate.",
-     "rightsNote": "CC0/PD/CC BY candidate only; verify per-image rights record before use"
+     "rightsNote": "CC0/PD/CC BY candidate only; verify per-image rights record before use",
+     "holderUrl": "https://www.metmuseum.org/art/collection/search/61239"
     },
     {
      "kind": "image",
@@ -5616,7 +6149,7 @@
       "The dead continue a household existence",
       "Houses were too costly to build in life",
       "Tombs served as public housing stores",
-      "Pottery replaced all wooden architecture"
+      "Fired clay had displaced timber in house building"
      ],
      "answerIndex": 0,
      "explanation": "Han tomb models provision a continued household for the dead; they do not show houses were unbuildable in life.",
@@ -5630,10 +6163,10 @@
     {
      "question": "Continuity of a jade form over centuries proves what alone?",
      "options": [
-      "That jade was never traded, gifted, or inherited",
+      "That jade passed down through family lines",
       "That later makers understood Neolithic rites",
       "Continuity of shape, not necessarily meaning",
-      "Unchanging belief across all dynasties"
+      "Continuity of religious belief across dynasties"
      ],
      "answerIndex": 2,
      "explanation": "Continuity of jade shape does not prove unchanging belief or that later makers understood earlier rites.",
@@ -5648,9 +6181,9 @@
      "question": "Piece-mould casting at foundry scale evidences what?",
      "options": [
       "Import of finished vessels from distant foundries",
-      "A single smith working alone in a household",
+      "Small-scale production by a household smith",
       "Organised labour, materials, and specialisation",
-      "Use of wax obtained from distant trade only"
+      "Reliance on imported wax for casting models"
      ],
      "answerIndex": 2,
      "explanation": "Foundry-scale piece-mould casting needs organised labour and materials; one smith alone cannot explain it.",
@@ -5665,7 +6198,7 @@
      "question": "A looted tomb vessel without context has lost what?",
      "options": [
       "Its bronze material and cast surface decoration",
-      "Any inscription cast inside the vessel wall",
+      "The inscription cast into its inner wall",
       "Dating and association evidence from excavation",
       "Its physical weight, height, and dimensions"
      ],
@@ -5713,6 +6246,10 @@
      "Slide: Reconstructed tomb plan with chambers, models, vessels and coffin — position turns separate goods into an arrangement",
      "Slide: Vessel and house model in two matched columns — one shared question organises the written comparison",
      "Slide: A sweeping claim checked against an inscribed vessel — evidence reaches only as far as the object carrying it",
+     "Slide: Timeline of the ding date range across the Shang and Zhou boundary; say the possible casting dates fall on both sides of the dynastic change",
+     "Slide: Inscription worksheet with spaces for giver, recipient, gift and ancestor; say a recorded gift and an ancestral dedication establish different relationships",
+     "Slide: Paired sequences for the foundry clay model and the Han pottery house; say the two models occupy different stages of making and use",
+     "Slide: Hypothetical Han burial inventories before and after the loss of silk and lacquer; say unequal survival can distort comparisons of wealth and funerary purpose",
      "Slide: Han pottery tomb model house or stove, museum CC0 photograph — spoken point: Jade forms continued into later dynasties with changing meanings; continuity of shape does not prove continuity of belief."
     ],
     "deepScript": [
@@ -6021,6 +6558,86 @@
        {
         "source": "clunas-2009",
         "locator": "bronze"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Timeline of the ding date range across the Shang and Zhou boundary; say the possible casting dates fall on both sides of the dynastic change",
+      "narration": "Which dynasty gets the tripod cauldron if you have to put it in a single column? The date given for this ding runs from the twelfth into the eleventh century before the common era. The boundary between Shang and Zhou falls in the year one thousand forty-six before the common era, within the eleventh century. So try placing the vessel twice. An early date within the range would put it under Shang, while a date toward the very end could put it under Zhou. Would its role in an offering to ancestors settle the choice? Both dynasties used cast bronze vessels for that purpose. You would need evidence that narrows the date of this particular casting, perhaps from an inscription or from finds securely associated with it. A timeline can carry a band for the possible dates of the ding across that boundary, with a separate mark for the change of dynasty.",
+      "slideTitle": "Dating the ding across a dynasty change",
+      "slideBullets": [
+       "The tripod cauldron has a date range spanning two centuries.",
+       "The Shang and Zhou boundary falls within the eleventh century.",
+       "Ancestor offerings alone cannot distinguish between these two possible dynastic settings."
+      ],
+      "sourceRefs": [
+       {
+        "source": "clunas-2009",
+        "locator": "bronze"
+       },
+       {
+        "source": "stokstad-cothren-2025",
+        "locator": "early China"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Inscription worksheet with spaces for giver, recipient, gift and ancestor; say a recorded gift and an ancestral dedication establish different relationships",
+      "narration": "Suppose the words cast inside a bronze cauldron record a gift and dedicate the vessel to an ancestor. Was the cauldron itself the gift? It would be easy to imagine someone handing over the cauldron, especially since the account of the gift is right there in the metal. But try reading the sentence about the gift without supplying a noun from the vessel in your hands. Does the inscription actually say what changed hands? If it names a giver and a recipient but leaves the gift unnamed, you can still trace an obligation between those people. Then follow the dedication to the ancestor. That gives you a second relationship, between the person making the dedication and the ancestor being honoured. When the cauldron holds food for an offering, the family performs a rite with the very vessel that preserves the record of the first relationship.",
+      "slideTitle": "Was the bronze itself the gift?",
+      "slideBullets": [
+       "A gift recorded in bronze could remain unnamed in the inscription.",
+       "The giver and recipient establish one relationship of obligation.",
+       "An ancestral dedication adds a lineage relationship to the same vessel."
+      ],
+      "sourceRefs": [
+       {
+        "source": "met-heilbrunn",
+        "locator": "bronze inscription essays"
+       },
+       {
+        "source": "clunas-2009",
+        "locator": "bronze"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Paired sequences for the foundry clay model and the Han pottery house; say the two models occupy different stages of making and use",
+      "narration": "The word model does two quite different jobs in the story of the bronze ding and the Han pottery house. Ask what comes next for each piece of clay. In the foundry, the answer is a set of mould sections. The clay model gives its form to something that will eventually be cast in metal. In the tomb, the earthenware house with its tiled roof has already reached the place it was made for. Nobody needs to build a house from it for the model to do its work. That difference matters when you compare labour. You can follow the foundry model forward into the work of fitting moulds and casting bronze. With the Han house, distinguish the labour of shaping a roof in clay from the labour of building the roof it represents. Even an elaborate model roof would give you little basis for estimating the size of the pottery workshop.",
+      "slideTitle": "Two jobs for a clay model",
+      "slideBullets": [
+       "The foundry model supplies a form for the mould sections.",
+       "The finished pottery house serves its purpose within the burial.",
+       "Roof construction and representing a roof in clay involve different labour."
+      ],
+      "sourceRefs": [
+       {
+        "source": "clunas-2009",
+        "locator": "bronze"
+       },
+       {
+        "source": "clunas-2009",
+        "locator": "Han tombs"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Hypothetical Han burial inventories before and after the loss of silk and lacquer; say unequal survival can distort comparisons of wealth and funerary purpose",
+      "narration": "Imagine two Han burials that originally held exactly the same things, including a silk banner, lacquerware, a bronze vessel and a jade disc. In one, all four survive. In the other, only the bronze and jade remain. If you ranked the households by how many luxury materials they could afford, you would put the first household ahead. You would also be wrong, even with a perfect record of where every surviving piece lay. Consider what else disappears with the banner. You lose a place where words and figures could have worked together to present the dead person or offer protection. The loss changes which purposes you can recognize as well as how much wealth you see. In an actual excavation, of course, you have no matching inventory to consult. You can explain why the missing silk matters without adding a banner to a burial where none has been found.",
+      "slideTitle": "When equal burials leave unequal records",
+      "slideBullets": [
+       "Identical burial provisions could leave very different groups of surviving materials.",
+       "The loss of silk can obscure evidence of funerary protection.",
+       "Exceptional survival makes household wealth difficult to rank from materials alone."
+      ],
+      "sourceRefs": [
+       {
+        "source": "clunas-2009",
+        "locator": "lacquer and silk"
+       },
+       {
+        "source": "met-heilbrunn",
+        "locator": "Han tomb essays"
        }
       ]
      },
@@ -6361,14 +6978,15 @@
     },
     {
      "kind": "image",
-     "spec": "Haniwa figure, museum CC0 photograph",
+     "spec": "Text-only image study — no image is reproduced on this page. Inspect the work at the holder record linked below. Haniwa figure, museum CC0 photograph This work comes from an Indigenous community: use the community and maker names in the holder record, and do not treat the object as a generic type.",
      "role": "landscape burial staging",
-     "altDraft": "Terracotta figure with cylindrical base and simple facial features.",
-     "captionDraft": "Haniwa: figures staged on the mound landscape.",
+     "altDraft": "Terracotta haniwa horse with cylindrical legs, saddle, and traces of pigment, in profile.",
+     "captionDraft": "Japan, Kofun period (300–710 CE), Haniwa Horse (400s–500s CE), earthenware with traces of pigment. Haniwa: figures staged on the mound landscape.",
      "protocolScreen": "funerary context stated",
      "imageQuery": "Art Institute Chicago public domain haniwa figure",
      "auditNotes": "Caption production note removed: CC0 candidate.",
-     "rightsNote": "CC0/PD/CC BY candidate only; verify per-image rights record before use"
+     "rightsNote": "CC0/PD/CC BY candidate only; verify per-image rights record before use",
+     "holderUrl": "https://clevelandart.org/art/1957.27"
     },
     {
      "kind": "diagram",
@@ -6483,10 +7101,10 @@
     {
      "question": "A Silla gold crown in a tomb most directly evidences what?",
      "options": [
-      "Import of crowns from Han China only",
+      "Import of finished crowns from Han China",
       "That crowns were currency in markets",
       "Goldworking access and funerary display",
-      "Daily dress worn by all Silla people at court"
+      "Standard daily dress for Silla courtiers"
      ],
      "answerIndex": 2,
      "explanation": "A crown in a tomb shows goldworking access and funerary display, not daily dress for all Silla people.",
@@ -6517,7 +7135,7 @@
     {
      "question": "A Korean-style ornament in a Japanese tomb could be what?",
      "options": [
-      "Proof of no contact across the strait",
+      "Proof of cultural isolation across the strait",
       "Import, gift, local copy, or migrant work",
       "Proof Japan was ruled directly from Korea",
       "A later heirloom deposited long after manufacture"
@@ -6536,8 +7154,8 @@
      "options": [
       "Settled as fertility goddesses everywhere",
       "Debated; ritual readings are attributed claims",
-      "Proven to be children's toys and nothing else at all",
-      "Known from inscriptions on every figure"
+      "Established as toys for Jōmon children",
+      "Established by ritual texts inscribed on dogū"
      ],
      "answerIndex": 1,
      "explanation": "Dogū function is debated and ritual readings are attributed; neither goddess nor toy is settled for all figures.",
@@ -6554,7 +7172,7 @@
       "Proof the two regions shared one spoken language",
       "Debated among shared-origin and parallel readings",
       "Settled as copying in one direction, Korea to Japan",
-      "Evidence the tombs had no local meaning or rite"
+      "Proof that both regions used identical burial rites"
      ],
      "answerIndex": 1,
      "explanation": "Similar tomb forms are debated among shared-origin and parallel readings; one-direction copying is not settled.",
@@ -6600,6 +7218,10 @@
      "Slide: Silla crown paired with a Goguryeo painted chamber — a buried object and a painted wall are different evidence",
      "Slide: Three object columns with a crossed-out claim under each — choosing tempting claims makes the limits sharp",
      "Slide: Chinese mirror with arrows for link versus submission — checking where a political claim outruns its sources",
+     "Slide: Long Jōmon timeline with a shorter band for flame rims; say the earliest pottery and the elaborate rims belong to different parts of the period",
+     "Slide: Yayoi bell worksheet separating placement, form and casting location; say local deposition and local manufacture answer different questions about contact",
+     "Slide: Comparison panel pairing the haniwa horse saddle with Silla crown pendants; say a represented saddle and buried gold belong to different kinds of evidence",
+     "Slide: Strait map with paired mound dates and three proposed explanations; say contemporary tomb forms still leave the political explanation open",
      "Slide: Silla gold crown or crown ornament, museum CC0 photograph — spoken point: Dogū clay figures vary widely in form and context; fertility or ritual readings are attributed interpretations, not settled functions."
     ],
     "deepScript": [
@@ -6916,6 +7538,90 @@
        {
         "source": "mason-2005",
         "locator": "Kofun"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Long Jōmon timeline with a shorter band for flame rims; say the earliest pottery and the elaborate rims belong to different parts of the period",
+      "narration": "How early is that flame rim? If you give it the earliest date associated with Jōmon pottery, you move it back thousands of years. Jōmon is a modern scholarly label for an enormous stretch of time, beginning roughly fourteen thousand years before the common era. The vessels with flame rims belong much later, roughly between thirty-five hundred and twenty-five hundred before the common era. Imagine drawing a line for the full Jōmon span and marking just the part occupied by those vessels. Most of the line would lie to the left of your mark. That leaves you with two different achievements to discuss. The early date concerns pottery making among communities that hunted, gathered and fished. The later vessels show how far makers took the shaping of a rim into elaborate projections.",
+      "slideTitle": "Where the flame rim falls in time",
+      "slideBullets": [
+       "The scholarly term Jōmon covers many thousands of years.",
+       "Flame rims appear well after the beginning of the Jōmon period.",
+       "Early pottery making and elaborate rim shaping deserve separate chronological claims."
+      ],
+      "sourceRefs": [
+       {
+        "source": "mason-2005",
+        "locator": "Jōmon"
+       },
+       {
+        "source": "met-heilbrunn",
+        "locator": "Jōmon essays"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Yayoi bell worksheet separating placement, form and casting location; say local deposition and local manufacture answer different questions about contact",
+      "narration": "Try following a Yayoi bronze bell backwards from the place where people left it. Suppose its placement matches a local pattern, while the shape of the bell has close parallels on the continent. Could the finished bell have crossed the strait? Yes, because people could have deposited an imported bell according to local custom. The next question concerns the casting. Suppose you also have evidence that a workshop in Japan cast this particular bell. That would rule out the arrival of the finished bell from the continent, yet leave plenty of room for contact. A technique could have travelled, or a craftsperson could have moved. Even if you knew where the workshop stood, you would still need separate evidence to say where its workers learned to cast a dōtaku.",
+      "slideTitle": "Following a dōtaku backwards",
+      "slideBullets": [
+       "Local deposition practices could accommodate a bell made elsewhere.",
+       "Establishing a Japanese casting location would exclude importing the finished bell.",
+       "The workshop location alone leaves the movement of craftspeople unresolved."
+      ],
+      "sourceRefs": [
+       {
+        "source": "mason-2005",
+        "locator": "Yayoi"
+       },
+       {
+        "source": "park-jungmann-rhi-2020",
+        "locator": "exchange"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Comparison panel pairing the haniwa horse saddle with Silla crown pendants; say a represented saddle and buried gold belong to different kinds of evidence",
+      "narration": "The saddle makes the haniwa horse a particularly useful partner for the Silla crown. Both bring us close to things people might have used in life, but in quite different ways. The crown puts actual gold into an elite grave, right down to its branching ornaments and pendants. What went onto a Japanese mound was a horse made of clay, saddle included. Follow the horse in profile from its cylindrical legs up to the saddle. You can describe how the maker represented equipment on an animal, and the traces of pigment tell you that colour played a part. Would you count a saddle among the goods recovered from that burial? Only if there were separate evidence for one. The clay saddle belongs in your description of the figure, just as the gold pendants belong in your account of the crown.",
+      "slideTitle": "Does the saddle count as tomb equipment?",
+      "slideBullets": [
+       "The Silla crown brings worked gold directly into the grave.",
+       "The haniwa maker represented a saddled horse in earthenware.",
+       "A saddle represented in clay cannot establish a separate saddle burial."
+      ],
+      "sourceRefs": [
+       {
+        "source": "mason-2005",
+        "locator": "haniwa"
+       },
+       {
+        "source": "park-jungmann-rhi-2020",
+        "locator": "Silla"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Strait map with paired mound dates and three proposed explanations; say contemporary tomb forms still leave the political explanation open",
+      "narration": "Suppose someone connects similar tomb mounds across the Korea Strait with a political alliance. What would the dates have to show? First you would need to place the building of both mounds within the period of the proposed alliance. A broad overlap between the centuries of Silla gold crowns and the date of the Kofun horse might look promising. Yet those dates belong to crowns and a clay figure, and neither dates the pair of mounds in your argument. Even if excavation established that both mounds were built at about the same time, parallel development would still be possible. So would a shared origin for the tomb form. To argue for alliance, you would need evidence connecting the political relationship itself to the choice of how to shape the two burials.",
+      "slideTitle": "Can matching mounds establish an alliance?",
+      "slideBullets": [
+       "Dates for crowns and haniwa cannot independently date two proposed mound sites.",
+       "Contemporary construction remains consistent with several explanations for similar tomb forms.",
+       "An alliance argument must connect political relations to decisions about burial forms."
+      ],
+      "sourceRefs": [
+       {
+        "source": "park-jungmann-rhi-2020",
+        "locator": "exchange"
+       },
+       {
+        "source": "mason-2005",
+        "locator": "Kofun"
+       },
+       {
+        "source": "park-jungmann-rhi-2020",
+        "locator": "Silla"
        }
       ]
      },
@@ -7351,10 +8057,10 @@
     {
      "question": "Dating a kouros responsibly requires what combination?",
      "options": [
-      "Marble colour alone, without findspot or inscription",
+      "Marble colour matched to a sequence of quarry dates",
       "Style traits together with context and inscription",
-      "Hairstyle alone, read from a single photograph",
-      "Size alone, since figures grew each decade"
+      "Hairstyle matched to a dated chart of curl patterns",
+      "Height and a presumed steady increase in statue size"
      ],
      "answerIndex": 1,
      "explanation": "Dating combines style traits with context and inscription; hairstyle, size, or marble colour alone is insufficient.",
@@ -7368,9 +8074,9 @@
     {
      "question": "A white, empty temple ruin misleads because temples were what?",
      "options": [
-      "Built only after the Roman conquest of Greece",
+      "Originally built as Roman imperial monuments",
       "Used as houses for priests and their families",
-      "Always left undecorated by Greek choice and custom",
+      "Left bare to honour the natural colour of marble",
       "Painted, sculptured, and crowded with offerings"
      ],
      "answerIndex": 3,
@@ -7388,7 +8094,7 @@
       "Clay fired blue instead of orange-red",
       "Figures reserved in clay, detail brushed on",
       "Scenes carved in relief around the vessel",
-      "Figures incised through black silhouette only"
+      "Details incised into black silhouettes"
      ],
      "answerIndex": 1,
      "explanation": "Red-figure reserves figures in clay colour and brushes detail on, unlike black-figure silhouette with incision.",
@@ -7400,15 +8106,15 @@
      ]
     },
     {
-     "question": "Many famous Greek bronzes are known through what?",
+     "question": "Many famous Greek bronzes are known visually through what surviving evidence?",
      "options": [
-      "Inscriptions describing them in detail only",
-      "Complete bronze originals in every case",
+      "Statue-base inscriptions detailing poses",
+      "Intact bronze originals preserved in temples",
       "Later Roman marble copies of lost originals",
       "Written descriptions by travellers who saw them"
      ],
      "answerIndex": 2,
-     "explanation": "Many bronzes survive through later Roman marble copies; complete originals and traveller descriptions are not the usual evidence.",
+     "explanation": "Many bronzes are known visually through later Roman marble copies of lost originals. Written descriptions by travellers are real evidence for a bronze’s existence and subject, but they do not preserve its visual form the way a surviving copy does.",
      "sourceRefs": [
       {
        "source": "pedley-2011",
@@ -7422,7 +8128,7 @@
       "A later historical framing to examine critically",
       "A neutral description Greeks used themselves",
       "A dating method for Archaic sculpture and vases",
-      "Proof Athenian art surpassed all other Greek art"
+      "Proof of Athenian artistic superiority over Sparta"
      ],
      "answerIndex": 0,
      "explanation": "The classical ideal is a later framing to examine, not a neutral label Greeks used for themselves.",
@@ -7447,7 +8153,7 @@
     }
    ],
    "practice": {
-    "prompt": "Date one figure or vase by three traits, then describe its original setting and one thing the classical-ideal frame would hide about it. 350 words.",
+    "prompt": "Date and interpret one of the two works reproduced in this unit's visuals — the black-figure belly-amphora by the Painter of Tarquinia RC 3984 (550–540 BCE, Art Institute of Chicago) or the marble Torso of a Kouros (c. 550 BCE, Cleveland Museum of Art) — using at least three visible traits plus context, and state what would change your dating. Name maker or culture, date, medium, and holder.",
     "rubric": [
      "Three dating traits named with context",
      "Original colour/setting addressed",
@@ -7485,6 +8191,9 @@
      "Slide: Painted vessel with figures around its body — plan the written answer around one pot's traits, use, workshop and what the ideal hides.",
      "Slide: Temple front diagram with shaded pediment, metopes and frieze — a colour reconstruction must be traced back to pigment evidence.",
      "Slide: Marble figure beside a temple diagram — identify whether you face an original, a copy or a removed block before judging it.",
+     "Slide: Parallel timeline for the Cleveland torso and Chicago belly-amphora; say their dates allow a comparison across materials at roughly the same moment.",
+     "Slide: Temple worksheet with separate rows for column, capital and entablature; say a mixed order leaves the builders' regional origins open.",
+     "Slide: Comparison table for sporting scenes on drinking cups and mixing bowls; say the share of each shape carrying sport helps assess buyer preferences.",
      "Slide: Kouros or kore figure, museum CC0 photograph — spoken point: Marble source, tool marks, and findspot distinguish workshop and region, complicating a single Greek style sequence."
     ],
     "deepScript": [
@@ -7793,6 +8502,70 @@
        {
         "source": "pedley-2011",
         "locator": "temple architecture"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Parallel timeline for the Cleveland torso and Chicago belly-amphora; say their dates allow a comparison across materials at roughly the same moment.",
+      "narration": "The marble Torso of a Kouros in the Cleveland Museum of Art and the black-figure belly-amphora in the Art Institute of Chicago make an unusual pair for dating. The torso dates to about five hundred and fifty before the common era. The amphora falls between five hundred and fifty and five hundred and forty. Could the two have been made in the same year? Possibly, though that first date is approximate. What you can defend is a comparison between two ways of representing the body at roughly the same moment. Choose a passage of anatomy preserved on the torso and find the corresponding part on a figure around the vessel, if you can. Ask where the sculptor changes the shape of the marble and where the vase painter cuts a line through a silhouette. If one body seems stiffer, you have a reason to investigate what each technique allows before putting the stiffer figure earlier in an Archaic sequence.",
+      "slideTitle": "Two Archaic bodies around the same date",
+      "slideBullets": [
+       "The Cleveland torso has an approximate date near the Chicago amphora's range.",
+       "Corresponding parts of the body allow comparison across marble and ceramic.",
+       "Differences in technique could help explain an apparent difference in stiffness."
+      ],
+      "sourceRefs": [
+       {
+        "source": "pedley-2011",
+        "locator": "Archaic sculpture"
+       },
+       {
+        "source": "pedley-2011",
+        "locator": "vase painting"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Temple worksheet with separate rows for column, capital and entablature; say a mixed order leaves the builders' regional origins open.",
+      "narration": "Suppose a Greek temple has a capital you recognise as Ionic. You predict that the rest of the building will follow suit. How could you catch a mistake in that prediction? Cover the capital in your notes and describe the rest of the column. Then classify the entablature independently. Suppose both of those comparisons point toward Doric forms. You might be tempted to count two votes for Doric and one for Ionic. That vote would erase the very choice you set out to explain. Keep the Ionic capital in your account of how the builders combined the orders. Next consider a stronger claim, that the builders themselves came from two different regions. Which observation would require two groups of builders? A single group choosing among forms with different regional associations could produce exactly the combination you described. Even a perfect identification of every architectural part would still leave you needing independent evidence for the builders' origins.",
+      "slideTitle": "An Ionic capital among Doric forms",
+      "slideBullets": [
+       "Classify the entablature independently of the capital above the column.",
+       "A majority vote among architectural features obscures deliberate combinations.",
+       "One group of builders could draw on several regional traditions."
+      ],
+      "sourceRefs": [
+       {
+        "source": "stokstad-cothren-2025",
+        "locator": "Greek orders"
+       },
+       {
+        "source": "pedley-2011",
+        "locator": "temple architecture"
+       },
+       {
+        "source": "pedley-2011",
+        "locator": "regional"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Comparison table for sporting scenes on drinking cups and mixing bowls; say the share of each shape carrying sport helps assess buyer preferences.",
+      "narration": "Imagine a buyer choosing a drinking cup decorated with sport. Does the scene tell you that the buyer took part in athletics? Try explaining the choice without making the buyer an athlete. Perhaps sport was a subject buyers liked to see on drinking cups. That explanation gives you a comparison you can actually make across surviving vases. Gather cups and mixing bowls, keeping the date range and workshop as similar as the evidence permits. Count how often sport appears on each shape. If you have many more cups than bowls, ask what share of each group carries the subject. A larger pile of cups with athletes might simply reflect how many cups survived. A higher share on cups would support a link with that particular shape even though both vessels have a place in drinking. Similar shares would weaken that explanation. Repeat the comparison in another workshop before extending the pattern to Greek vase buyers generally. Either result leaves the individual buyer's athletic activities unknown.",
+      "slideTitle": "Did athletes prefer drinking cups?",
+      "slideBullets": [
+       "A sporting scene alone reveals little about the buyer's athletic activities.",
+       "Compare cups and bowls from similar dates and workshop contexts.",
+       "Calculate proportions separately because the two shapes may survive in unequal numbers."
+      ],
+      "sourceRefs": [
+       {
+        "source": "pedley-2011",
+        "locator": "vase function"
+       },
+       {
+        "source": "met-heilbrunn",
+        "locator": "vase essays"
        }
       ]
      },
@@ -8108,21 +8881,22 @@
    "visuals": [
     {
      "kind": "image",
-     "spec": "Gandharan Buddha figure in schist, museum CC0 photograph",
+     "spec": "Text-only image study — no image is reproduced on this page. Inspect the work at the holder record linked below. Gandharan Buddha figure in schist, museum CC0 photograph This is a sacred or ceremonial work: read the holder record for its context and any display or handling sensitivities before describing it in detail.",
      "role": "recombination in one figure",
-     "altDraft": "Standing Buddha with heavy carved drapery folds and halo.",
-     "captionDraft": "Gandharan Buddha: Buddhist iconography, multi-tradition carving.",
+     "altDraft": "Standing robed Buddha in gray schist with halo, one hand raised, on a carved pedestal.",
+     "captionDraft": "Pakistan (ancient region of Gandhara), Standing Buddha (ca. 3rd–4th century), Schist. Gandharan Buddha: Buddhist iconography, multi-tradition carving.",
      "protocolScreen": "sacred imagery: respectful context; provenance stated",
      "imageQuery": "Met Open Access Gandhara Buddha schist",
      "auditNotes": "Caption production note removed: CC0 candidate.",
-     "rightsNote": "CC0/PD/CC BY candidate only; verify per-image rights record before use"
+     "rightsNote": "CC0/PD/CC BY candidate only; verify per-image rights record before use",
+     "holderUrl": "https://www.metmuseum.org/art/collection/search/38820"
     },
     {
      "kind": "image",
-     "spec": "Indo-Greek or Bactrian coin, both sides, museum CC0 photograph",
+     "spec": "Text-only image study — no image is reproduced on this page. Indo-Greek or Bactrian coin, both sides, museum CC0 photograph Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "bilingual object",
-     "altDraft": "Coin shown obverse and reverse with portrait and deity.",
-     "captionDraft": "Coin as two-audience object.",
+     "altDraft": "No image is shown for this study. Coin shown obverse and reverse with portrait and deity.",
+     "captionDraft": "Text-only study: Coin as two-audience object.",
      "protocolScreen": "provenance stated",
      "imageQuery": "Cleveland Museum Open Access Bactrian coin",
      "auditNotes": "Caption production note removed: CC0 candidate.",
@@ -8229,8 +9003,8 @@
      "question": "Calling Gandharan Buddha imagery 'Greek' fails because what?",
      "options": [
       "Schist cannot be carved with drapery folds",
-      "No Greek-speaking kingdom existed nearby",
-      "Buddhist monks forbade all sculpture in Gandhara",
+      "Greek influence reached Gandhara through Rome",
+      "Monastic rules barred sculpted Buddha images",
       "Iconography, gesture, and setting are Buddhist"
      ],
      "answerIndex": 3,
@@ -8245,7 +9019,7 @@
     {
      "question": "A bilingual coin addresses what?",
      "options": [
-      "Only tax collectors working at royal mints",
+      "Tax collectors checking royal mint quotas",
       "Priests conducting temple rituals daily at shrines",
       "Merchants who could not read either script",
       "Multiple audiences through script and image"
@@ -8264,8 +9038,8 @@
      "options": [
       "Selective, varying by place and patron",
       "Total replacement of local traditions",
-      "Identical in every Hellenistic kingdom",
-      "Refusal of every Greek form offered"
+      "Standardised across the successor kingdoms",
+      "Civic rejection of Greek artistic models"
      ],
      "answerIndex": 0,
      "explanation": "Hellenistic adoption was selective by place and patron; neither total replacement nor total refusal fits.",
@@ -8296,9 +9070,9 @@
     {
      "question": "The Silk Road label risks implying what?",
      "options": [
-      "That coins never circulated beyond mints",
-      "That monasteries owned no imported objects",
-      "That no goods moved across Central Asia",
+      "That coins stayed within mint towns",
+      "That monasteries barred foreign wares",
+      "That trade bypassed Central Asia",
       "One road carrying one unified style"
      ],
      "answerIndex": 3,
@@ -8316,7 +9090,7 @@
       "By replacing excavation context entirely",
       "By showing portraits were copied exactly",
       "By mapping circulation and hoarding directly",
-      "By proving every motif travelled with the coins themselves"
+      "By proving coins introduced local sculptural motifs"
      ],
      "answerIndex": 2,
      "explanation": "Coin find distribution maps circulation and hoarding; it does not prove every motif travelled with coins.",
@@ -8362,6 +9136,10 @@
      "Slide: Five strands converging on a coin outline — write the practice answer strand by strand before making a narrow influence claim.",
      "Slide: Buddha figure set within a connected-worlds network — test what evidence could settle priority between Gandhara and Mathura.",
      "Slide: Strand diagram with the setting strand left blank — show what a looted relief loses compared with a recorded figure.",
+     "Slide: Paired portrait worksheet for a Hellenistic ruler and philosopher; say signs of age can serve either sitter's claim to character.",
+     "Slide: City timeline pairing a new Greek-style theatre with a continuing local cult; say the pace of change depends on which activities you follow.",
+     "Slide: Branching timeline for imported metalwork passing through local reworking, gift and burial; say the order of events changes who shaped the gift.",
+     "Slide: Timeline spanning Greek Bactria and the Gandharan Standing Buddha in schist; say the intervening centuries rule out direct teaching between these particular makers.",
      "Slide: Indo-Greek or Bactrian coin, both sides, museum CC0 photograph — spoken point: New Greek-style cities and theatres coexisted with local temples, languages, and cults; adoption was selective by place and patron."
     ],
     "deepScript": [
@@ -8670,6 +9448,90 @@
        {
         "source": "behrendt-2007",
         "locator": "materials and settings"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Paired portrait worksheet for a Hellenistic ruler and philosopher; say signs of age can serve either sitter's claim to character.",
+      "narration": "Suppose you have two Hellenistic portraits, one of a ruler and one of a philosopher, but you have lost track of which is which. Would you give the older face to the philosopher? Try reversing the assignment. The signs of age can still make sense on the ruler, where a claim about character can serve a claim to authority. Even the impression that you could pick this person out of a crowd tells you how convincingly the sculptor individualised the face. It gives you little help with the sitter's identity. An inscription identifying the ruler would change the exercise. You could then ask why this particular portrait makes age so conspicuous and how that choice shapes the authority the ruler claims. How old the ruler actually was would remain a separate question.",
+      "slideTitle": "Which face belongs to the ruler?",
+      "slideBullets": [
+       "Both philosophers and rulers could appear visibly aged in Hellenistic portraits.",
+       "A distinctive face can leave the sitter's identity uncertain.",
+       "An identifying inscription would help frame questions about the ruler's authority."
+      ],
+      "sourceRefs": [
+       {
+        "source": "met-heilbrunn",
+        "locator": "Hellenistic essays"
+       },
+       {
+        "source": "pedley-2011",
+        "locator": "Hellenistic"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: City timeline pairing a new Greek-style theatre with a continuing local cult; say the pace of change depends on which activities you follow.",
+      "narration": "A theatre can make a whole Hellenistic city sound Greek if it happens to be the only building in your account. Imagine a city where a new theatre follows Greek models while a local temple continues to serve an older cult. Draw up two short histories for that city, one organised around new construction, the other around religious practice. The first might give the impression of a sudden break. The second might make the same years sound almost unchanged. Where would you put evidence that a local language remained in use? It strengthens the case for continuity without telling you which language anyone spoke in the theatre. To connect the two buildings more closely, ask whether the same patron supported both. If so, the choice between traditions could vary even within one patron's commissions.",
+      "slideTitle": "Two histories of one Hellenistic city",
+      "slideBullets": [
+       "New construction and continuing religious practice can suggest different rates of change.",
+       "Local language use leaves the theatre's spoken language an open question.",
+       "Shared patronage could reveal selective adoption within a single patron's choices."
+      ],
+      "sourceRefs": [
+       {
+        "source": "stokstad-cothren-2025",
+        "locator": "Hellenistic"
+       },
+       {
+        "source": "met-heilbrunn",
+        "locator": "Hellenistic essays"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Branching timeline for imported metalwork passing through local reworking, gift and burial; say the order of events changes who shaped the gift.",
+      "narration": "Follow a hypothetical piece of imported metalwork backwards from a burial in Central Asia. Suppose you know that someone reworked it locally and that it changed hands as a gift. Which came first, the gift or the reworking? In one account, a recipient had the imported piece altered. In another, someone gave away a piece already transformed by a local maker. Both accounts end with the same metalwork in the same burial, yet they give different people a role in deciding what the gift would look like. You would need evidence of its appearance when it changed hands to choose between them. On a map of exchange, mark the burial place and distinguish it from any known place of manufacture. Leave the place of the gift open unless you can locate that exchange too.",
+      "slideTitle": "Was the metalwork altered before gifting?",
+      "slideBullets": [
+       "Local reworking could precede a gift or follow its receipt.",
+       "The sequence affects whose choices shaped the metalwork at the exchange.",
+       "A documented burial place need not locate an earlier gift exchange."
+      ],
+      "sourceRefs": [
+       {
+        "source": "met-heilbrunn",
+        "locator": "Silk Road essays"
+       },
+       {
+        "source": "frankfort-1996",
+        "locator": "Iranian and steppe"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Timeline spanning Greek Bactria and the Gandharan Standing Buddha in schist; say the intervening centuries rule out direct teaching between these particular makers.",
+      "narration": "How much time does the phrase Greek influence compress? Take the standing Buddha in grey schist from Gandhara, dated to roughly the third or fourth century of the common era. Greek Bactria belongs much earlier, ending around one hundred and thirty before the common era. Even the earliest end of the sculpture's range leaves several centuries between them. Imagine claiming that a sculptor from Greek Bactria taught the maker of this particular Buddha to carve those robe folds. The dates rule out that meeting. They still allow a different question. How might ways of shaping cloth have passed through successive workshops in Iranian and Greek-speaking worlds? A series of dated comparisons would help trace the folds across that interval. The raised hand and halo help you read the Buddhist figure, but neither can supply the missing sequence of workshops.",
+      "slideTitle": "Centuries between Bactria and the standing Buddha",
+      "slideBullets": [
+       "The schist Buddha dates several centuries after Greek Bactria ended.",
+       "The chronology rules out direct instruction by a sculptor from Greek Bactria.",
+       "Dated examples of drapery could help trace successive workshop connections."
+      ],
+      "sourceRefs": [
+       {
+        "source": "behrendt-2007",
+        "locator": "Gandhara historical background"
+       },
+       {
+        "source": "behrendt-2007",
+        "locator": "Gandharan sculpture"
+       },
+       {
+        "source": "pedley-2011",
+        "locator": "Hellenistic"
        }
       ]
      },
@@ -8994,14 +9856,16 @@
     },
     {
      "kind": "image",
-     "spec": "Roman wall painting fragment or mosaic, museum CC0 photograph",
+     "spec": "Roman mosaic floor panel, 2nd century CE, stone, tile, and glass, Metropolitan Museum of Art: a floor surface meant to be walked around and over, not a wall painting. Read pattern, wear, and room scale from the floor up.",
      "role": "domestic programme",
      "altDraft": "Painted panel with fictive architecture and figure scene.",
-     "captionDraft": "Wall painting: room-scaled fictive space.",
+     "captionDraft": "Roman mosaic floor panel (2nd century CE), stone, tile, and glass, Metropolitan Museum of Art: floor, not wall — fictive space underfoot.",
      "protocolScreen": "excavation context stated",
      "imageQuery": "Art Institute Chicago public domain Roman wall painting",
      "auditNotes": "Caption production note removed: CC0 candidate.",
-     "rightsNote": "CC0/PD/CC BY candidate only; verify per-image rights record before use"
+     "rightsNote": "CC0/PD/CC BY candidate only; verify per-image rights record before use",
+     "holderName": "The Metropolitan Museum of Art",
+     "holderUrl": "https://www.metmuseum.org/art/collection/search/253565"
     },
     {
      "kind": "diagram",
@@ -9142,7 +10006,7 @@
     {
      "question": "Triumphal column relief should not be read as what?",
      "options": [
-      "A private diary carved for the emperor alone",
+      "A private diary carved for the emperor",
       "Commemoration presenting an official version",
       "Carved narrative in stacked registers",
       "Sequential neutral reportage of a campaign"
@@ -9154,9 +10018,9 @@
     {
      "question": "Generalising from Pompeii alone risks what error?",
      "options": [
-      "Assuming mosaics were never used in Roman baths",
+      "Assuming Roman baths lacked mosaic floors",
       "Treating exceptional preservation as typical",
-      "Dating all Roman houses to a single year",
+      "Dating Roman domestic building to AD 79",
       "Ignoring wall painting entirely in Italy"
      ],
      "answerIndex": 1,
@@ -9171,10 +10035,10 @@
     {
      "question": "Provincial Roman art is best characterised how?",
      "options": [
-      "Work made without any Roman formats, models, or patrons",
-      "Art produced only by officials sent from Rome",
+      "Local workshops rejecting Roman artistic models",
+      "Art made by imperial officials posted from Rome",
       "Local workshops adapting formats to local patrons",
-      "Exact copies shipped from Rome in all cases"
+      "Standardised replicas shipped from Roman workshops"
      ],
      "answerIndex": 2,
      "explanation": "Provincial workshops adapted Roman formats to local patrons; they neither copied Rome exactly nor ignored it.",
@@ -9191,7 +10055,7 @@
       "Marble whiteness and modern cleaning",
       "Size of the bust, its base, pedestal, and plinth",
       "Inscription, context, and coin comparisons",
-      "Resemblance to a famous emperor alone"
+      "Facial resemblance to a renowned emperor"
      ],
      "answerIndex": 2,
      "explanation": "Portrait dating combines hairstyle with inscription, context, and coins; bust size alone is weak evidence.",
@@ -9242,6 +10106,10 @@
      "Slide: Four evidence boxes converging on a date range — matching each cited reading to the kind of claim it can check",
      "Slide: Two-column planning grid for an imperial portrait and a provincial monument — building the comparison around parallel questions",
      "Slide: Provincial city plan with labelled civic buildings and a local temple — separating an object's present position from its first setting",
+     "Slide: Floor and wall viewing positions on a room plan; say a viewer can walk into the space occupied by a mosaic scene",
+     "Slide: Pompeian room table with subjects temporarily concealed; say room function needs evidence independent of the decoration being studied",
+     "Slide: Two bearded portrait profiles with inscription and coin comparisons; say a fashionable beard can complicate a military reading",
+     "Slide: Provincial forum plan with an Augustan statue and local dedication; say a familiar imperial face can give local patrons public visibility",
      "Slide: Roman wall painting fragment or mosaic, museum CC0 photograph — spoken point: Augustan portraiture presents the emperor with youthful, idealised calm across empire-wide copies, making recognisability a political medium."
     ],
     "deepScript": [
@@ -9550,6 +10418,90 @@
        {
         "source": "met-heilbrunn",
         "locator": "imperial cult"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Floor and wall viewing positions on a room plan; say a viewer can walk into the space occupied by a mosaic scene",
+      "narration": "The second century Roman mosaic at the Metropolitan Museum of Art gives you a puzzle about where to stand. Its stone, tile, and glass create an imaginary space underfoot. Suppose you want to compare that effect with a painted garden in a Pompeian dining room. Imagine standing at the entrance to each room, then moving towards the middle. What happens to the distance between you and the scene? You can step onto the very part of the floor you were studying from the entrance. The garden stays on its wall, even as your angle of view changes. To reconstruct what a diner could see, though, you would need the position of the diner and the placement of the garden. Nothing in the museum description places that particular mosaic in a Pompeian dining room.",
+      "slideTitle": "Walking across fictive space",
+      "slideBullets": [
+       "The Roman mosaic creates an imagined space beneath the viewer's feet.",
+       "Moving across a room changes how much floor lies ahead.",
+       "A garden wall requires its own reconstruction of the diner's viewpoint."
+      ],
+      "sourceRefs": [
+       {
+        "source": "ramage-2015",
+        "locator": "mosaic"
+       },
+       {
+        "source": "ramage-2015",
+        "locator": "wall painting"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Pompeian room table with subjects temporarily concealed; say room function needs evidence independent of the decoration being studied",
+      "narration": "Suppose every Pompeian reception room in your comparison has a myth panel, while every dining room has a garden view. Would that make the subject a reliable guide to the room's use? First ask how you identified the rooms. If you called a room a dining room because you saw a garden there, you could get a perfect match simply by sorting the rooms that way. Try covering the decoration in your notes and see which room functions you can still establish from the house itself. Leave uncertain rooms unclassified for this comparison. Then bring back the subjects and count the matches again. Even if the pattern holds, you have a finding about those Pompeian houses. Extending it to provincial houses would require examples from other sites where you could identify room function independently too.",
+      "slideTitle": "Does a garden identify a dining room?",
+      "slideBullets": [
+       "Sorting rooms by decoration can manufacture a perfect match.",
+       "Establish room functions independently before comparing gardens and myth scenes.",
+       "Other sites must supply evidence for a wider Roman pattern."
+      ],
+      "sourceRefs": [
+       {
+        "source": "smarthistory",
+        "locator": "Pompeii essays"
+       },
+       {
+        "source": "ramage-2015",
+        "locator": "wall painting"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Two bearded portrait profiles with inscription and coin comparisons; say a fashionable beard can complicate a military reading",
+      "narration": "Two private portraits might carry exactly the same beard and still invite different readings. Suppose one comes with an inscription identifying a military role, while all you know about the other is that its hairstyle and beard match those on a contemporary imperial coin. Which sitter would you describe as making a military claim? The inscription gives you a reason to explore that reading for the first portrait. But try a harder question. Does the beard itself tell you about military service? If the same beard appears on people with different identities, it might tell you more about fashion. For the second sitter, even a very close match to the emperor leaves a choice open. Someone could adopt a fashionable way of wearing a beard without intending to claim a particular connection to imperial rule.",
+      "slideTitle": "Whose beard signals military service?",
+      "slideBullets": [
+       "An inscription can establish a sitter's military role independently.",
+       "Shared beard styles across different identities strengthen the fashion explanation.",
+       "Resemblance to an imperial coin leaves personal intentions uncertain."
+      ],
+      "sourceRefs": [
+       {
+        "source": "met-heilbrunn",
+        "locator": "Roman portrait essays"
+       },
+       {
+        "source": "met-heilbrunn",
+        "locator": "portraits"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Provincial forum plan with an Augustan statue and local dedication; say a familiar imperial face can give local patrons public visibility",
+      "narration": "An imperial portrait and a provincial monument can actually be the same work. Suppose a statue in a provincial forum combines the familiar youthful face of Augustus with an inscription naming the local people who paid for it. Try reading the dedication from the point of view of someone who passes through the forum daily. Whose names can that person learn from the monument even if they recognise Augustus at once? The patrons gain public visibility through the very act of honouring the emperor. A local workshop could carve the familiar face in local stone and leave the imperial type virtually unchanged. If you looked only for departures in the features, you would miss what the dedication adds. It gives the townspeople a way to recognise who in their own city made this display possible.",
+      "slideTitle": "Local names beneath Augustus",
+      "slideBullets": [
+       "A provincial statue can also serve as an imperial portrait.",
+       "Forum visitors could recognise Augustus and learn the local patrons' names.",
+       "Local adaptation can appear in a dedication beneath familiar features."
+      ],
+      "sourceRefs": [
+       {
+        "source": "met-heilbrunn",
+        "locator": "imperial cult essays"
+       },
+       {
+        "source": "met-heilbrunn",
+        "locator": "provincial art essays"
+       },
+       {
+        "source": "ramage-2015",
+        "locator": "Augustan"
        }
       ]
      },
@@ -9866,21 +10818,22 @@
    "visuals": [
     {
      "kind": "image",
-     "spec": "Nok terracotta head, museum CC0 photograph with provenance note",
+     "spec": "Text-only image study — no image is reproduced on this page. Inspect the work at the holder record linked below. Nok terracotta head, museum CC0 photograph with provenance note This work comes from an Indigenous community: use the community and maker names in the holder record, and do not treat the object as a generic type.",
      "role": "modelled clay, lost context",
-     "altDraft": "Terracotta head with pierced eyes and elaborate hairstyle.",
-     "captionDraft": "Nok head: modelling secure, context often looted away.",
+     "altDraft": "Elongated terracotta head with heavy-lidded eyes, flared nostrils, and a patterned coiffure band.",
+     "captionDraft": "Africa, West Africa, Nigeria, Nok-culture style region, unknown female ceramicist, Head (thermoluminescence date 20–620 CE), terracotta. Nok head: modelling secure, context often looted away.",
      "protocolScreen": "looting/provenance stated plainly",
      "imageQuery": "Met Open Access Nok terracotta head",
      "auditNotes": "Caption production note removed: CC0 candidate.",
-     "rightsNote": "CC0/PD/CC BY candidate only; verify per-image rights record before use"
+     "rightsNote": "CC0/PD/CC BY candidate only; verify per-image rights record before use",
+     "holderUrl": "https://clevelandart.org/art/1995.21"
     },
     {
      "kind": "image",
-     "spec": "Aksumite coin or stela detail, museum CC0 photograph",
+     "spec": "Text-only image study — no image is reproduced on this page. Aksumite coin or stela detail, museum CC0 photograph Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "coinage as royal medium",
-     "altDraft": "Small gold or bronze coin with royal portrait and inscription.",
-     "captionDraft": "Aksumite coin: portrait, name, symbol in miniature.",
+     "altDraft": "No image is shown for this study. Small gold or bronze coin with royal portrait and inscription.",
+     "captionDraft": "Text-only study: Aksumite coin: portrait, name, symbol in miniature.",
      "protocolScreen": "provenance stated",
      "imageQuery": "Cleveland Museum Open Access Aksum coin",
      "auditNotes": "Caption production note removed: CC0 candidate.",
@@ -9989,7 +10942,7 @@
       "Excavation context for date and function",
       "Its terracotta material and modelled eyes",
       "Its hairstyle and ornament details",
-      "Any possibility of scientific dating tests"
+      "The firing date recorded in its clay minerals"
      ],
      "answerIndex": 0,
      "explanation": "A looted Nok head loses excavation context for date and function, though material and hairstyle may remain.",
@@ -10039,7 +10992,7 @@
      "options": [
       "Ethnography, archaeology, and descendant knowledge",
       "Egyptian hieroglyphic parallels taken on their own",
-      "Assumption of hunting magic behind every image",
+      "Reading animal scenes as spells for hunting success",
       "Universal symbols readable without local context"
      ],
      "answerIndex": 0,
@@ -10066,10 +11019,10 @@
     {
      "question": "Aksum's inscriptions in several scripts evidence what?",
      "options": [
-      "That Ge'ez was never written down at Aksum",
+      "That Ge'ez remained an unwritten court language",
       "Red Sea connections and multilingual court culture",
       "Political rule over Greece and southern Arabia",
-      "Isolation from all neighbouring regions, seas, and courts"
+      "Cultural isolation from neighbouring Red Sea courts"
      ],
      "answerIndex": 1,
      "explanation": "Inscriptions in several scripts map Red Sea connections; they do not prove rule over Greece or isolation.",
@@ -10120,6 +11073,9 @@
      "Slide: Cited readings on Aksum and rock-art dating matched to separate claims — deciding what would confirm or undercut each",
      "Slide: Three columns for material, context quality, and unsupported claim — drafting the chronology task tradition by tradition",
      "Slide: Offset horizontal date bars with gaps and uncertain edges marked — reading what the spacing does and does not imply",
+     "Slide: Nok chronology with a separate thermoluminescence range for the terracotta head; say the date of one head complicates the broader period label",
+     "Slide: Aksumite stela elevation paired with a blank floor plan; say stacked windows suggest storeys without establishing an interior arrangement",
+     "Slide: Southern African chronology worksheet with two pigment layers and one date range; say the earlier layer could fall within the later layer's dating range",
      "Slide: Aksumite coin or stela detail, museum CC0 photograph — spoken point: Many Nok pieces were looted and sold without excavation context, limiting function and association claims for museum examples."
     ],
     "deepScript": [
@@ -10428,6 +11384,70 @@
        {
         "source": "visona-2008",
         "locator": "Nok"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Nok chronology with a separate thermoluminescence range for the terracotta head; say the date of one head complicates the broader period label",
+      "narration": "The elongated terracotta head with the patterned band across its hair poses a real dating problem. The caption places it in the Nok culture style region and gives a thermoluminescence range of twenty to six hundred and twenty in the common era. Even the earliest end of that range falls beyond the approximate end of the Nok period used here, around the year one. What would happen if you stretched the whole Nok chronology to fit this head? You would be turning a date for one piece of fired clay into a new end date for a culture. Instead, give the head a narrow row of its own directly beneath the Nok bar. Label the row with the dating method and retain the wording about style and region. That way you can see exactly where the dates diverge without pretending the patterned hair explains the discrepancy.",
+      "slideTitle": "A head beyond the Nok date range",
+      "slideBullets": [
+       "The terracotta head's reported date extends beyond the broad Nok chronology.",
+       "A separate row preserves the full thermoluminescence range for this head.",
+       "The regional style designation leaves the chronological discrepancy unresolved."
+      ],
+      "sourceRefs": [
+       {
+        "source": "met-heilbrunn",
+        "locator": "Nok"
+       },
+       {
+        "source": "visona-2008",
+        "locator": "Nok context"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Aksumite stela elevation paired with a blank floor plan; say stacked windows suggest storeys without establishing an interior arrangement",
+      "narration": "Could you reconstruct an Aksumite building from a stela? Try drawing a line across the shaft at each successive level of windows. You can count how many storeys the maker chose to suggest and mark where a door appears in relation to them. Then try drawing the plan of just one of those storeys. Where would you put the rooms? Which of them would the door open into? The carved windows give you no way to choose between several possible arrangements. There is a further difficulty with materials. We know that Aksumite builders worked in stone and timber. The fact that a single stone carries all those windows tells you how the monument was made, while leaving the use of timber in any building it might evoke unresolved. At an elite burial area, you can argue that the makers wanted viewers to recognise a tall building without claiming that a particular building stood there.",
+      "slideTitle": "Can a stela yield a floor plan?",
+      "slideBullets": [
+       "Window levels establish how many storeys the shaft suggests.",
+       "Several possible room arrangements could fit the same carved exterior.",
+       "The stela's stone cannot establish how builders might have used timber."
+      ],
+      "sourceRefs": [
+       {
+        "source": "met-heilbrunn",
+        "locator": "Aksum essays"
+       },
+       {
+        "source": "stokstad-cothren-2025",
+        "locator": "Aksum"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Southern African chronology worksheet with two pigment layers and one date range; say the earlier layer could fall within the later layer's dating range",
+      "narration": "Imagine you have permission to discuss how a particular San rock painting was dated, and the community protocol rules out reproducing the scene or explaining its meaning. What can you put on a chronology bar? Check the terms of that permission and the applicable heritage law before deciding what to include. Suppose the permitted dating account describes two layers of pigment and gives a date for the upper layer alone. You can place that layer within its reported range and mark the lower one as earlier than the application of the upper pigment. Be careful where you put the mark. If the upper layer could fall anywhere within a range, the lower one might also fall inside that range. Two applications of pigment only a short time apart would fit the evidence. Giving the lower layer a date before the entire range would claim too much. You can explain that uncertainty in words while leaving both the scene and its interpretation out of your account.",
+      "slideTitle": "Two pigment layers, one dated range",
+      "slideBullets": [
+       "Permission to discuss dating can exclude reproducing or explaining a scene.",
+       "The lower pigment layer precedes the actual application above it.",
+       "Both applications could fall within the same reported date range."
+      ],
+      "sourceRefs": [
+       {
+        "source": "chippindale-tacon-1998",
+        "locator": "dating"
+       },
+       {
+        "source": "local-contexts",
+        "locator": "TK Labels"
+       },
+       {
+        "source": "visona-2008",
+        "locator": "southern African rock art"
        }
       ]
      },
@@ -10741,25 +11761,27 @@
    "visuals": [
     {
      "kind": "image",
-     "spec": "Olmec jade figure or carved celt, museum CC0 photograph (colossal head via permitted site image only)",
+     "spec": "Text-only image study — no image is reproduced on this page. Inspect the work at the holder record linked below. Olmec jade figure or carved celt, museum CC0 photograph (colossal head via permitted site image only) This work comes from an Indigenous community: use the community and maker names in the holder record, and do not treat the object as a generic type.",
      "role": "elite material and iconography",
-     "altDraft": "Greenstone standing figure with carved facial features.",
-     "captionDraft": "Olmec jade: elite material, debated iconography.",
+     "altDraft": "Smooth polished green jade celt, teardrop-shaped, standing upright against a gray ground.",
+     "captionDraft": "Olmec artist(s), Celt (votive axe) (10th–4th century BCE), Jade. Olmec jade: elite material, debated iconography.",
      "protocolScreen": "Indigenous heritage provenance stated",
      "imageQuery": "Met Open Access Olmec jade figure",
      "auditNotes": "Caption production note removed: CC0 candidate.",
-     "rightsNote": "CC0/PD/CC BY candidate only; verify per-image rights record before use"
+     "rightsNote": "CC0/PD/CC BY candidate only; verify per-image rights record before use",
+     "holderUrl": "https://www.metmuseum.org/art/collection/search/316288"
     },
     {
      "kind": "image",
-     "spec": "Andean stirrup-spout vessel, museum CC0 photograph",
+     "spec": "Text-only image study — no image is reproduced on this page. Inspect the work at the holder record linked below. Andean stirrup-spout vessel, museum CC0 photograph This work comes from an Indigenous community: use the community and maker names in the holder record, and do not treat the object as a generic type.",
      "role": "ceramic imagery and burial context",
-     "altDraft": "Ceramic vessel with arched spout and modelled figure.",
-     "captionDraft": "Stirrup-spout vessel: form, image, context together.",
+     "altDraft": "Dark ceramic stirrup-spout vessel with a loop handle and sculpted feline faces around its body.",
+     "captionDraft": "Chavín, Stirrup-Spout Vessel with Feline and Cactus (900–200 BCE), Ceramic. Stirrup-spout vessel: form, image, context together.",
      "protocolScreen": "funerary provenance stated",
      "imageQuery": "Art Institute Chicago public domain stirrup spout vessel Andes",
      "auditNotes": "Caption production note removed: CC0 candidate.",
-     "rightsNote": "CC0/PD/CC BY candidate only; verify per-image rights record before use"
+     "rightsNote": "CC0/PD/CC BY candidate only; verify per-image rights record before use",
+     "holderUrl": "https://www.artic.edu/artworks/155964"
     },
     {
      "kind": "diagram",
@@ -10857,9 +11879,9 @@
      "question": "The 'mother culture' label is problematic because it assumes what?",
      "options": [
       "That ceramics cannot evidence interaction between centres",
-      "That Olmec centres built no monuments",
+      "That Olmec centres lacked monumental art",
       "A single origin later cultures derived from",
-      "That motifs never moved between regions"
+      "That shared motifs arose independently in each region"
      ],
      "answerIndex": 2,
      "explanation": "'Mother culture' assumes a single origin later cultures derived from; interaction among peers is an alternative model.",
@@ -10936,8 +11958,8 @@
     {
      "question": "Formative ceramics in Mesoamerica show what pattern?",
      "options": [
-      "One uniform ware across all Formative centres",
-      "No decoration before the Classic period",
+      "A standardised ware shared across Formative centres",
+      "The emergence of decoration in the Classic period",
       "Exclusive import from Andean workshops",
       "Regional styles within interaction networks"
      ],
@@ -10990,6 +12012,10 @@
      "Slide: Fanged beings set against a checklist of distribution, date, and context — a resemblance alone cannot establish which way an idea moved.",
      "Slide: Two-column essay plan pairing a colossal head with a mound and court — build the comparison one axis at a time and end on a refused claim.",
      "Slide: Claim cards matched to cited readings — test whether each kind of evidence can carry the sentence you wrote.",
+     "Slide: Olmec jade celt worksheet separating form, use, and meaning; say the term votive makes a claim about use that leaves the imagery open to interpretation",
+     "Slide: Chavín vessel worksheet pairing the spout outline with feline positions; say the vessel form and the arrangement of faces make different demands on a viewer",
+     "Slide: Andean fibre survival table comparing coastal and other settings; say the distribution of surviving fibre affects every claim about the geography of a woven design",
+     "Slide: Timeline aligning Norte Chico, Chavín, the jade celt, and the feline vessel; say two works across regions could be closer in time than two Andean monument traditions",
      "Slide: Andean stirrup-spout vessel, museum CC0 photograph — spoken point: Olmec jade figures, celts, and carved altars show elite materials and iconography of transformation and ancestry, interpreted with debate."
     ],
     "deepScript": [
@@ -11298,6 +12324,86 @@
        {
         "source": "miller-2019",
         "locator": "Formative debate"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Olmec jade celt worksheet separating form, use, and meaning; say the term votive makes a claim about use that leaves the imagery open to interpretation",
+      "narration": "What does the word votive add to a description of the Olmec jade celt? You can follow the outline of a teardrop and see how smoothly the green stone has been polished. You could describe both features without ever deciding what anyone did with the piece. Calling it a votive axe already offers a reading of its use. Calling the jade an elite material makes a different claim, about its social value. Suppose you put those two claims together and conclude that the axe represents an ancestor. Where did the ancestor come from? Ancestry is one interpretation discussed for Olmec imagery, alongside transformation. To argue for it here, you would have to identify a feature of this particular celt that favours that reading. The description leaves open whether the celt represents anyone at all.",
+      "slideTitle": "What Votive Adds to Jade",
+      "slideBullets": [
+       "The polished green surface and teardrop outline support a description of form.",
+       "The term votive offers an interpretation of the axe's use.",
+       "An ancestral reading requires evidence beyond the social value of jade."
+      ],
+      "sourceRefs": [
+       {
+        "source": "miller-2019",
+        "locator": "Olmec iconography"
+       },
+       {
+        "source": "met-heilbrunn",
+        "locator": "Olmec"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Chavín vessel worksheet pairing the spout outline with feline positions; say the vessel form and the arrangement of faces make different demands on a viewer",
+      "narration": "Imagine holding the Chavín vessel still and changing where you stand. The loop of the stirrup spout gives you one feature to keep track of as you move. The sculpted feline faces are distributed around the rounded body. As one face comes fully into view, what happens to the others? Try drawing the vessel twice, once to place the spout and once to trace the sequence of faces around the body. The first drawing helps you recognise the vessel form even if you leave out every feline. The second asks how much of the imagery a viewer could take in from any one position. That distinction matters if you propose a ritual use involving several viewers. They might recognise the same kind of vessel while each seeing a different face. Whether anyone actually gathered around it remains open.",
+      "slideTitle": "Feline Faces Around a Vessel",
+      "slideBullets": [
+       "The loop provides a reference point for comparing different views.",
+       "Feline faces occupy several positions around the ceramic body.",
+       "Different viewing positions could reveal different parts of the same design."
+      ],
+      "sourceRefs": [
+       {
+        "source": "stone-2012",
+        "locator": "ceramics"
+       },
+       {
+        "source": "stone-2012",
+        "locator": "Chavín"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Andean fibre survival table comparing coastal and other settings; say the distribution of surviving fibre affects every claim about the geography of a woven design",
+      "narration": "Suppose a woven pattern survives in several dry coastal settings and nowhere else in the Andean record you have assembled. Would you call it a coastal design? First count how many settings outside the coast have preserved any fibre on which you could have found that pattern. If the answer is none, every design in your sample will look coastal, however widely people once wove it. If many comparable pieces survive elsewhere and carry other designs, the concentration becomes more interesting. You can then ask whether the pieces belong to comparable periods. Even a strong coastal concentration would tell you more about where people used a pattern than where they invented it. And a match on carved stone could extend the known range of the design while leaving the distribution of weaving unresolved.",
+      "slideTitle": "Where Could Fibre Survive?",
+      "slideBullets": [
+       "Count settings with surviving fibre before mapping a particular woven pattern.",
+       "Comparable pieces from similar periods make geographic differences easier to assess.",
+       "A design preserved in stone leaves questions about weaving unanswered."
+      ],
+      "sourceRefs": [
+       {
+        "source": "stone-2012",
+        "locator": "textiles"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Timeline aligning Norte Chico, Chavín, the jade celt, and the feline vessel; say two works across regions could be closer in time than two Andean monument traditions",
+      "narration": "Which pair could be closer in time, two Andean monuments or an Olmec celt and a Chavín vessel? Take a Norte Chico mound and a gallery at Chavín de Huántar. Using the broad regional dates, even the end of Norte Chico falls about nine hundred years before the opening of the Chavín range. That gap helps explain why the Late Preceramic matters when you describe the mound. Now try the jade and the ceramic. The celt falls somewhere between the tenth and fourth centuries before the common era. The vessel falls between nine hundred and two hundred before the common era. Their ranges overlap for centuries, although we cannot tell whether their makers were contemporaries. So the closer possible pairing crosses regions, while the wider gap separates two traditions within the Andes. That overlap supplies no evidence of contact.",
+      "slideTitle": "A Gap Within the Andes",
+      "slideBullets": [
+       "About nine hundred years separate the Norte Chico and Chavín ranges.",
+       "The Olmec celt and Chavín vessel have overlapping date ranges.",
+       "Chronological overlap alone establishes neither contemporary makers nor contact between regions."
+      ],
+      "sourceRefs": [
+       {
+        "source": "stone-2012",
+        "locator": "Norte Chico"
+       },
+       {
+        "source": "stone-2012",
+        "locator": "Chavín"
+       },
+       {
+        "source": "met-heilbrunn",
+        "locator": "Olmec"
        }
       ]
      },
@@ -11617,25 +12723,27 @@
    "visuals": [
     {
      "kind": "image",
-     "spec": "Maya carved stela or codex-style vessel, museum CC0 photograph",
+     "spec": "Text-only image study — no image is reproduced on this page. Inspect the work at the holder record linked below. Maya carved stela or codex-style vessel, museum CC0 photograph This work comes from an Indigenous community: use the community and maker names in the holder record, and do not treat the object as a generic type.",
      "role": "image plus writing",
-     "altDraft": "Carved stone slab with standing figure and glyph columns.",
-     "captionDraft": "Maya stela: portrait, date, and name as one argument.",
+     "altDraft": "Tall carved limestone stela covered in relief figure and glyph columns, on a plinth.",
+     "captionDraft": "Maya, Stela (c. 702), Limestone. Maya stela: portrait, date, and name as one argument.",
      "protocolScreen": "Indigenous heritage provenance stated",
      "imageQuery": "Met Open Access Maya stela carved limestone",
      "auditNotes": "Caption production note removed: CC0 candidate.",
-     "rightsNote": "CC0/PD/CC BY candidate only; verify per-image rights record before use"
+     "rightsNote": "CC0/PD/CC BY candidate only; verify per-image rights record before use",
+     "holderUrl": "https://www.artic.edu/artworks/75645"
     },
     {
      "kind": "image",
-     "spec": "Moche portrait vessel, museum CC0 photograph",
+     "spec": "Text-only image study — no image is reproduced on this page. Inspect the work at the holder record linked below. Moche portrait vessel, museum CC0 photograph This work comes from an Indigenous community: use the community and maker names in the holder record, and do not treat the object as a generic type.",
      "role": "modelled portrait debate",
-     "altDraft": "Ceramic vessel modelled as a human head with headdress.",
-     "captionDraft": "Moche portrait vessel: individual or type, debated.",
+     "altDraft": "Round ceramic portrait-head vessel with large ear spools and a small spout on top.",
+     "captionDraft": "Peru, North Coast, Moche style, Portrait Head Vessel (200–550 CE), earthenware with colored slips. Moche portrait vessel: individual or type, debated.",
      "protocolScreen": "funerary provenance stated",
      "imageQuery": "Art Institute Chicago public domain Moche portrait vessel",
      "auditNotes": "Caption production note removed: CC0 candidate.",
-     "rightsNote": "CC0/PD/CC BY candidate only; verify per-image rights record before use"
+     "rightsNote": "CC0/PD/CC BY candidate only; verify per-image rights record before use",
+     "holderUrl": "https://clevelandart.org/art/1930.627"
     },
     {
      "kind": "diagram",
@@ -11762,7 +12870,7 @@
       "Proof pyramids built themselves over time",
       "Evidence portraits were banned by rival Maya kings nearby",
       "A debated pattern, possibly linked to collective rule",
-      "Proof the city had no inhabitants or rulers"
+      "Proof the city was a shrine without a resident population"
      ],
      "answerIndex": 2,
      "explanation": "Teotihuacan's portrait pattern is debated and may link to collective rule; it does not prove an empty city.",
@@ -11794,7 +12902,7 @@
      "question": "Nazca geoglyph purpose is best stated how?",
      "options": [
       "Multiple specialist proposals, none agreed",
-      "Settled as astronomical calendar only",
+      "Established as a calendar of solar events",
       "Proven as landing strips for aircraft",
       "Known from written Nazca records of the time"
      ],
@@ -11810,9 +12918,9 @@
     {
      "question": "Teotihuacan-style goods abroad prove what by themselves?",
      "options": [
-      "Direct imperial rule in every place they occur",
+      "Direct imperial administration of the receiving cities",
       "That Teotihuacan potters travelled everywhere",
-      "No contact between the regions at any point",
+      "Independent invention of similar styles in isolation",
       "Exchange or emulation, mechanism still debated"
      ],
      "answerIndex": 3,
@@ -11830,7 +12938,7 @@
       "That dates were added in colonial times",
       "Named historical content in image programmes",
       "That portraits were copied from Teotihuacan workshops abroad",
-      "That stelae carried no readable text at all"
+      "That stela glyphs were decorative imitations of writing"
      ],
      "answerIndex": 1,
      "explanation": "Decipherment revealed named historical content in image programmes; stelae were not textless portraits.",
@@ -11881,6 +12989,10 @@
      "Slide: Stela and head-shaped vessel in paired columns — compare how each argues, keeping observation apart from debated identification.",
      "Slide: Cross-section of dark stones cleared from pale ground — a mark made by subtraction raises questions about who could see it and how.",
      "Slide: Arrows from a central city to scattered finds, each marked with a question — traces of a style do not reveal how it travelled.",
+     "Slide: Maya stela worksheet linking a standing figure to names and events; say an ancestor can contribute to a dynastic argument without appearing as another figure",
+     "Slide: Moche viewing distance panel pairing the plaza with the portrait vessel; say the visibility of the spout changes how a viewer might recognise the modelled head",
+     "Slide: Teotihuacan avenue plan with two possible procession directions; say reversing a proposed route reveals which choices come from the city plan",
+     "Slide: Nazca worksheet separating a possible route, ritual purpose, and astronomical reading; say compatible explanations still require evidence for each proposed function",
      "Slide: Moche portrait vessel, museum CC0 photograph — spoken point: Maya murals and codex-style ceramics paint court, myth, and underworld scenes for elite and funerary settings."
     ],
     "deepScript": [
@@ -12189,6 +13301,86 @@
        {
         "source": "stone-2012",
         "locator": "Moche painting"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Maya stela worksheet linking a standing figure to names and events; say an ancestor can contribute to a dynastic argument without appearing as another figure",
+      "narration": "Suppose you find two names in the glyph columns of a Classic Maya stela and only one standing figure. Which name belongs to the figure? If one name belongs to an ancestor, counting names and matching them to bodies will get you into trouble. Ask instead how the text connects each person to the event it records. Who took part, and whose place in the line of descent matters to the claim being made? A date poses a similar puzzle. The limestone stela here is dated to about seven hundred and two of the common era. That estimate alone gives you no reading of a particular column of glyphs. You would need the deciphered passage to say which event a carved date belongs to. An ancestor can therefore matter enormously to a royal portrait without appearing as a second figure.",
+      "slideTitle": "Two Names, One Standing Figure",
+      "slideBullets": [
+       "A Maya inscription can name more people than the portrait depicts.",
+       "The recorded event helps distinguish an ancestor from a participant.",
+       "Dating the limestone stela leaves individual glyph passages to be deciphered."
+      ],
+      "sourceRefs": [
+       {
+        "source": "met-heilbrunn",
+        "locator": "Maya writing essays"
+       },
+       {
+        "source": "miller-2019",
+        "locator": "Classic Maya"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Moche viewing distance panel pairing the plaza with the portrait vessel; say the visibility of the spout changes how a viewer might recognise the modelled head",
+      "narration": "From a Moche plaza, a viewer could direct attention upwards to ritual on an adobe pyramid. Could that same viewer have made out the large ear spools on the portrait head vessel? The question sounds precise, but it quietly places the vessel on the pyramid. Nothing in the description puts it there. Try a different experiment with distance. Imagine the round earthenware head near enough for the small spout on top to be clear. At that distance you can read the head in two ways at once, as a face wearing ear spools and as the body of a container. Move far enough away in imagination for the spout to disappear. You might still recognise a face while missing what makes it a vessel. That gives you a reason to discuss viewing distance even when the original audience remains unknown.",
+      "slideTitle": "When the Spout Disappears",
+      "slideBullets": [
+       "The Moche plaza establishes a viewing position for pyramid rituals.",
+       "Placing this particular portrait vessel on the pyramid would require evidence.",
+       "At greater distances, the face might remain recognisable after the spout disappears."
+      ],
+      "sourceRefs": [
+       {
+        "source": "stone-2012",
+        "locator": "Moche"
+       },
+       {
+        "source": "met-heilbrunn",
+        "locator": "Moche essays"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Teotihuacan avenue plan with two possible procession directions; say reversing a proposed route reveals which choices come from the city plan",
+      "narration": "A procession painted inside a Teotihuacan apartment compound would make a tempting guide to the city's great avenue. Suppose you wanted to trace that procession on the street plan. Where would you put the first figure? The avenue offers a long line, and the pyramids along it offer possible destinations. But those choices come from your reading of the plan. Try tracing the same procession in the opposite direction. If the emblematic figures fit either route equally well, their arrangement has given you no reason to prefer one destination. You would want some feature in the painted setting that identifies a particular pyramid or fixes the direction of travel relative to it. The avenue and the procession do share a way of organising space. One orders buildings along a line, while the other orders figures in relation to one another.",
+      "slideTitle": "Which Way Along the Avenue?",
+      "slideBullets": [
+       "The great avenue suggests several possible destinations for a procession.",
+       "Reversing a proposed route exposes assumptions about its direction.",
+       "Identifying a particular pyramid would strengthen the connection between procession and plan."
+      ],
+      "sourceRefs": [
+       {
+        "source": "miller-2019",
+        "locator": "Teotihuacan"
+       },
+       {
+        "source": "smarthistory",
+        "locator": "Teotihuacan essays"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Nazca worksheet separating a possible route, ritual purpose, and astronomical reading; say compatible explanations still require evidence for each proposed function",
+      "narration": "Could a Nazca line be both a processional path and part of a rite concerned with water? Those proposals answer different questions. Procession describes how people might have moved along a line. Water or fertility gives a possible reason for making that journey. Suppose a plan makes it easy to trace a continuous course between two trapezoids. That would help you explain how a procession could move between them. What in that course would pick out water as the concern of the participants? An astronomical reading has a different burden again. It would need to explain what the line marked and why its particular direction mattered. Combining all three proposals leaves you responsible for supporting each part. Keep the tracing on a plan without location information, since leaving established paths can damage the fragile surface that makes the line visible.",
+      "slideTitle": "A Route and Its Purpose",
+      "slideBullets": [
+       "Procession and water ritual could explain different aspects of one line.",
+       "An astronomical interpretation must account for the significance of direction.",
+       "Study possible routes on plans without location information to protect fragile surfaces."
+      ],
+      "sourceRefs": [
+       {
+        "source": "stone-2012",
+        "locator": "Nazca debate"
+       },
+       {
+        "source": "stone-2012",
+        "locator": "Nazca"
        }
       ]
      },
@@ -12502,7 +13694,7 @@
    "visuals": [
     {
      "kind": "diagram",
-     "spec": "Original plan of geometric earthwork enclosures (circle-square-avenue), no restricted site detail",
+     "spec": "Original plan of geometric earthwork enclosures (circle-square-avenue)",
      "role": "landscape geometry",
      "altDraft": "Plan diagram of circle and square enclosures joined by an avenue.",
      "captionDraft": "Earthwork plan diagram; the ground-level experience differed from this view.",
@@ -12511,21 +13703,22 @@
     },
     {
      "kind": "image",
-     "spec": "Ancestral Pueblo black-on-white ceramic vessel, museum CC0 photograph with tribal consultation note",
+     "spec": "Text-only image study — no image is reproduced on this page. Inspect the work at the holder record linked below. Ancestral Pueblo black-on-white ceramic vessel, museum CC0 photograph with tribal consultation note This work comes from an Indigenous community: use the community and maker names in the holder record, and do not treat the object as a generic type.",
      "role": "ceramic design and community style",
-     "altDraft": "White ceramic vessel painted with black geometric designs.",
-     "captionDraft": "Black-on-white vessel: design, community style, exchange.",
+     "altDraft": "Globular black-on-white jar painted with bold interlocking geometric scroll designs.",
+     "captionDraft": "Ancestral Pueblo, Native American, Socorro black-on-white storage jar (ca. 1050–1100), Clay and pigment. Black-on-white vessel: design, community style, exchange.",
      "protocolScreen": "descendant-community protocol check; funerary provenance stated",
      "imageQuery": "Met Open Access Ancestral Pueblo black on white pottery",
      "auditNotes": "Caption production note removed: CC0 candidate, protocol check required.",
-     "rightsNote": "CC0/PD/CC BY candidate only; verify per-image rights record before use"
+     "rightsNote": "CC0/PD/CC BY candidate only; verify per-image rights record before use",
+     "holderUrl": "https://www.metmuseum.org/art/collection/search/717563"
     },
     {
      "kind": "image",
-     "spec": "Hopewell copper or mica cutout, museum CC0 photograph only if protocol-cleared, else substitute diagram",
+     "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "exchange materials, specialised making",
-     "altDraft": "Thin copper cutout in animal or geometric form.",
-     "captionDraft": "Hopewell cutout: distant material, ceremonial making.",
+     "altDraft": "No image is shown for this study. Thin copper cutout in animal or geometric form.",
+     "captionDraft": "Text-only study: Hopewell cutout: distant material, ceremonial making.",
      "protocolScreen": "sacred/funerary screen: describe-or-substitute by default",
      "imageQuery": "Cleveland Museum Open Access Hopewell copper cutout",
      "auditNotes": "Caption production note removed: Substitute if not cleared.",
@@ -12624,7 +13817,7 @@
      "options": [
       "A bird's-eye plan as the builders' experience",
       "The view from a later mound across the enclosure",
-      "A map-like overview no participant could see",
+      "A satellite view emphasising geometric symmetry",
       "Ground-level procession, horizon, and gathering"
      ],
      "answerIndex": 3,
@@ -12634,7 +13827,7 @@
     {
      "question": "Hopewell exchange materials in burials evidence what?",
      "options": [
-      "Trade conducted only along the great rivers by canoe",
+      "A canoe trade confined to major river channels",
       "Wide interaction networks and ceremonial making",
       "A single Hopewell empire ruling the east",
       "That copper was mined in Ohio valley pits"
@@ -12654,7 +13847,7 @@
       "Archaeological label for interacting communities",
       "Dynasty ruling from the Ohio valley towns",
       "Name of one nation with a capital city",
-      "Language spoken across eastern North America by all"
+      "Common language of eastern trading communities"
      ],
      "answerIndex": 0,
      "explanation": "'Hopewell' is an archaeological label for interacting communities, not one nation, language, or dynasty.",
@@ -12664,7 +13857,7 @@
      "question": "Tree-ring dating contributes what in the Southwest?",
      "options": [
       "Proof of contact with Mesoamerican cities",
-      "Dates for every ceramic vessel ever painted",
+      "Direct firing dates for painted ceramic vessels",
       "Precise construction dates for some great houses",
       "Ages of earthworks in the distant Ohio valley towns"
      ],
@@ -12698,9 +13891,9 @@
      "question": "Black-on-white Pueblo ceramics evidence what besides design?",
      "options": [
       "Community styles and exchange between Pueblo towns",
-      "Import of all vessels from distant Mesoamerica by traders",
+      "Dependence on imported vessels from Mesoamerican kilns",
       "A single workshop supplying the Southwest",
-      "Use only as cooking pots over open fires"
+      "Specialised production of pots for open-fire cooking"
      ],
      "answerIndex": 0,
      "explanation": "Black-on-white ceramics show community styles and exchange between Pueblo towns, not wholesale Mesoamerican import.",
@@ -12751,6 +13944,9 @@
      "Slide: Earthwork plan next to great-house section — build the comparison on matched questions with limits stated",
      "Slide: Great-house section marked with evidence types — match each claim to what could actually support it",
      "Slide: Black-on-white vessel beside a thin copper cutout — two kinds of designed form demand different questions",
+     "Slide: Poverty Point plan with two possible walks across concentric ridges; say the relationship between ridges helps explain the labour of laying them out",
+     "Slide: Great-house section with two stacked rooms and a plaza; say vertical distance complicates an argument about access to gathering spaces",
+     "Slide: Socorro jar and great-house date ranges on a shared timeline; say overlapping dates allow comparison while a vessel's journey needs separate evidence",
      "Slide: Ancestral Pueblo black-on-white ceramic vessel, museum CC0 photograph with tribal consultation note — spoken point: Hopewell geometric enclosures in the Ohio valley combine circles, squares, and avenues at landscape scale, aligned and measured with precision."
     ],
     "deepScript": [
@@ -13071,6 +14267,70 @@
       ]
      },
      {
+      "beat": "Slide: Poverty Point plan with two possible walks across concentric ridges; say the relationship between ridges helps explain the labour of laying them out",
+      "narration": "At Poverty Point, what difference would it make if you walked along a ridge instead of crossing several of them? Imagine following the curve of one ridge in Louisiana. You could keep roughly the same distance from the centre even as the direction you faced kept changing. Take a second walk, this time heading straight towards that centre. Each ridge you cross would mark another stage of the approach. Both walks depend on the same feature of the plan, the way several curves share a centre. That relationship also gives you a way to talk about labour. Moving enough earth to build a ridge is one part of the task. Keeping its course in relation to the other ridges is another. Even without a count of workers, you can explain why coordination mattered to the design. Leave the mounds in your account too, but resist assigning one as the destination of either imagined walk.",
+      "slideTitle": "Along and across the ridges",
+      "slideBullets": [
+       "Following a concentric ridge changes your direction as you walk.",
+       "Crossing successive ridges could mark stages of an approach.",
+       "Maintaining the relationship between ridges required coordination among builders."
+      ],
+      "sourceRefs": [
+       {
+        "source": "berlo-phillips-2014",
+        "locator": "earthworks"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Great-house section with two stacked rooms and a plaza; say vertical distance complicates an argument about access to gathering spaces",
+      "narration": "Two rooms can be equally close to a plaza on paper and quite different places to gather. Suppose an Ancestral Pueblo great house has one room directly above another at the edge of the plaza. Trace their outlines from above and the two could coincide. A section through the building separates them immediately. Imagine that the lower room opens straight onto the plaza. Someone leaving the upper room would still have to change levels to join a gathering there. What would you need to know to compare the actual journeys? You would need evidence for the openings and for how people moved between storeys. The reconstructed section gives you the stacked rooms, the plaza and a round kiva. The route between the upper room and the plaza remains uncertain. If you draw a route continuing into the kiva, you're also making a claim about ceremonial access. An account of who could enter would need support from knowledge descendant communities consent to share.",
+      "slideTitle": "Which room opens onto the plaza?",
+      "slideBullets": [
+       "Stacked rooms can occupy the same position in plan.",
+       "Access to the plaza depends partly on connections between storeys.",
+       "Claims about ceremonial access require attention to descendant community protocols."
+      ],
+      "sourceRefs": [
+       {
+        "source": "berlo-phillips-2014",
+        "locator": "Southwest"
+       },
+       {
+        "source": "met-heilbrunn",
+        "locator": "Pueblo"
+       },
+       {
+        "source": "local-contexts",
+        "locator": "TK Labels: provenance and protocol"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Socorro jar and great-house date ranges on a shared timeline; say overlapping dates allow comparison while a vessel's journey needs separate evidence",
+      "narration": "The Socorro storage jar gives you a surprisingly narrow span to compare with the centuries of great house construction. Made around 1050 to 1100, the jar falls well inside the broader Ancestral Pueblo range. Could you place it in one of those rooms? Only if you had evidence connecting this particular vessel to that particular building. Even a precise tree ring date for the room would leave the jar's whereabouts unsettled. What you can place in that period is a specific design choice, the fitting of bold interlocking black scrolls to a rounded clay body. Suppose a second jar bearing similar scrolls turned up in a great house. You'd have a reason to compare community styles and investigate exchange. You'd still need to distinguish the movement of a vessel from the sharing of a design. Evidence about where each jar was made and where it was found would help you decide how far the clay itself had travelled.",
+      "slideTitle": "Where did the Socorro jar travel?",
+      "slideBullets": [
+       "The Socorro jar dates within the centuries of great house construction.",
+       "Dating a room cannot establish which vessels it contained.",
+       "Similar scrolls could prompt investigation into how potters shared designs."
+      ],
+      "sourceRefs": [
+       {
+        "source": "berlo-phillips-2014",
+        "locator": "ceramics"
+       },
+       {
+        "source": "berlo-phillips-2014",
+        "locator": "Southwest"
+       },
+       {
+        "source": "berlo-phillips-2014",
+        "locator": "exchange"
+       }
+      ]
+     },
+     {
       "beat": "Slide: Ancestral Pueblo black-on-white ceramic vessel, museum CC0 photograph with tribal consultation note — spoken point: Hopewell geometric enclosures in the Ohio valley combine circles, squares, and avenues at landscape scale, aligned and measured with precision.",
       "narration": "Hopewell geometric enclosures in the Ohio valley combine circles, squares, and avenues at landscape scale, aligned and measured with precision. Effigy mounds in animal forms shape ridge-top landscapes; their meanings are held and debated with descendant-community knowledge central. In the Ohio valley, Hopewell communities built geometric enclosures and burial mounds and exchanged copper, mica, shell, and obsidian across half a continent, working them into cutouts, earspools, and effigy pipes. Chronology here is a range with reasons, not a birthday. Ask whether the date rests on inscription, stratigraphy, associated finds, or style alone. To test yourself, apply the unit standard: plan and ground views both argued; Labour and dating evidence named.",
       "slideTitle": "Synthesis: what the evidence can show",
@@ -13382,10 +14642,10 @@
    "visuals": [
     {
      "kind": "image",
-     "spec": "Lapita dentate-stamped pottery sherd or vessel, museum CC0 photograph",
+     "spec": "Text-only image study — no image is reproduced on this page. Lapita dentate-stamped pottery sherd or vessel, museum CC0 photograph Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "design distribution and localisation",
-     "altDraft": "Earthenware fragment stamped with intricate geometric patterns.",
-     "captionDraft": "Lapita pottery: shared repertoire, island localisation.",
+     "altDraft": "No image is shown for this study. Earthenware fragment stamped with intricate geometric patterns.",
+     "captionDraft": "Text-only study: Lapita pottery: shared repertoire, island localisation.",
      "protocolScreen": "Indigenous heritage provenance stated",
      "imageQuery": "Met Open Access Lapita pottery dentate stamped",
      "auditNotes": "Caption production note removed: CC0 candidate.",
@@ -13393,14 +14653,15 @@
     },
     {
      "kind": "image",
-     "spec": "Carved Pacific canoe prow or paddle, museum CC0 photograph if protocol-cleared",
+     "spec": "Text-only image study — no image is reproduced on this page. Inspect the work at the holder record linked below.  This work comes from an Indigenous community: use the community and maker names in the holder record, and do not treat the object as a generic type.",
      "role": "voyaging knowledge in form",
-     "altDraft": "Carved wooden prow board with curvilinear openwork design.",
-     "captionDraft": "Canoe carving: navigation and identity in form.",
+     "altDraft": "Dark carved wooden canoe prow in the form of a tattooed head with shell-inlaid eyes, on a stand.",
+     "captionDraft": "Polynesia, New Zealand, Maori people, 19th century, Fishing Canoe Prow (1800s), wood with haliotis (pearl) shell inlay. Canoe carving: navigation and identity in form.",
      "protocolScreen": "community protocol check required",
      "imageQuery": "Cleveland Museum Open Access Pacific canoe prow carving",
      "auditNotes": "Caption production note removed: Substitute if not cleared.",
-     "rightsNote": "CC0/PD/CC BY candidate only; verify per-image rights record before use"
+     "rightsNote": "CC0/PD/CC BY candidate only; verify per-image rights record before use",
+     "holderUrl": "https://clevelandart.org/art/1967.231"
     },
     {
      "kind": "diagram",
@@ -13416,7 +14677,7 @@
      "spec": "Original dentate-stamp technique diagram: toothed tool, impression, pattern build-up",
      "role": "making process",
      "altDraft": "Stages showing a toothed stamp pressed into clay forming a motif.",
-     "captionDraft": "Dentate-stamping diagram; no restricted motif copied.",
+     "captionDraft": "Dentate-stamping diagram.",
      "protocolScreen": "no restricted design reproduced",
      "rightsNote": "original diagram; label reconstructions with basis"
     }
@@ -13553,10 +14814,10 @@
     {
      "question": "Fibre arts are underrepresented in collections because what?",
      "options": [
-      "Museums refuse all woven material offered to them",
+      "Museum acquisition rules exclude woven objects",
       "Perishable materials survive poorly over time",
       "Fibre cannot carry pattern, design, or meaning",
-      "Pacific communities made no fibre objects"
+      "Pacific weaving began with European settlement"
      ],
      "answerIndex": 1,
      "explanation": "Fibre survives poorly, so collections underrepresent it; Pacific communities made extensive fibre arts.",
@@ -13573,7 +14834,7 @@
       "Maps copied from later European sea charts",
       "Ownership marks required by colonial law",
       "Navigation knowledge, genealogy, and identity",
-      "Only the carver's personal taste in pattern and colour"
+      "The carver's preferred pigments and tool sizes"
      ],
      "answerIndex": 2,
      "explanation": "Canoe carving encodes navigation, genealogy, and identity, not only personal taste or copied charts.",
@@ -13587,9 +14848,9 @@
     {
      "question": "A single 'Pacific style' label fails because traditions are what?",
      "options": [
-      "Identical across every island group in the Pacific",
+      "Uniform in design across the island groups",
       "Named, local, and governed by differing rules",
-      "Known only from colonial written records",
+      "Reconstructions based on colonial travel diaries",
       "Without design systems or rules of their own"
      ],
      "answerIndex": 1,
@@ -13636,6 +14897,10 @@
      "Slide: Stamped fragment paired with a description of woven mats — build the comparison and decide how to present images",
      "Slide: Carved prow board with openwork — what visible form suggests versus what community knowledge establishes",
      "Slide: Checklist linking claims to cited evidence, with no restricted motif — test who can confirm permission",
+     "Slide: Māori fishing canoe prow with wood and shell identified; say shell inlay raises a question about exchange that the prow alone cannot answer",
+     "Slide: Lapita distribution map with New Caledonia and regional date ranges; say the site that supplies a name cannot establish an itinerary",
+     "Slide: Two-column worksheet comparing a carried pot with local stamping; say a finished vessel and a learned technique can travel separately",
+     "Slide: Seasonal permissions worksheet separating viewing, copying and explanation; say permission to see an engraving has limits on later teaching",
      "Slide: Carved Pacific canoe prow or paddle, museum CC0 photograph if protocol-cleared — spoken point: Lapita designs localise island by island within a shared stamped repertoire, evidencing community identity inside connection."
     ],
     "deepScript": [
@@ -13948,6 +15213,90 @@
        {
         "source": "brunt-thomas-2012",
         "locator": "collections"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Māori fishing canoe prow with wood and shell identified; say shell inlay raises a question about exchange that the prow alone cannot answer",
+      "narration": "The eyes of the Māori Fishing Canoe Prow are made with shell inlaid into dark wood. The wood gives the prow the form of a tattooed head, and the maker chose another material for the eyes. That choice matters if you're comparing the prow with shell valuables carried between islands. In one account, shell is part of a face. In the other, shell itself circulates through exchange. Did the shell in these eyes travel through such a network? You'd need evidence of where it came from and how it reached the maker in New Zealand. The title gives you another useful limit. This nineteenth century prow belonged to a fishing canoe. Its presence alone tells you little about the construction of a canoe intended for a voyage of settlement.",
+      "slideTitle": "Shell eyes on a Māori fishing canoe",
+      "slideBullets": [
+       "Shell inlay forms the eyes of the tattooed wooden head.",
+       "Tracing the shell's journey requires evidence of its origin.",
+       "The prow belongs to a nineteenth century fishing canoe."
+      ],
+      "sourceRefs": [
+       {
+        "source": "brunt-thomas-2012",
+        "locator": "voyaging"
+       },
+       {
+        "source": "smarthistory",
+        "locator": "Pacific exchange essays"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Lapita distribution map with New Caledonia and regional date ranges; say the site that supplies a name cannot establish an itinerary",
+      "narration": "Why does a site in New Caledonia lend its name to pottery found as far afield as Tonga and Samoa? Lapita is the name scholars use for the pottery, and the naming site can be easy to mistake for a point of departure. Imagine erasing that name from a map while leaving every island and every regional date range in place. Would you still choose New Caledonia as the first stop on a voyage from the Bismarck Archipelago? To argue for that stop, you'd need evidence linking the settlements in that order. The name does something useful even when the itinerary remains uncertain. It lets you ask how widely people shared the practice of pressing geometric patterns into clay with a toothed stamp.",
+      "slideTitle": "What the name Lapita locates",
+      "slideBullets": [
+       "A site in New Caledonia supplies the name Lapita.",
+       "The naming site alone establishes no sequence of island settlement.",
+       "Regional dates help evaluate proposed connections between particular settlements."
+      ],
+      "sourceRefs": [
+       {
+        "source": "brunt-thomas-2012",
+        "locator": "Lapita"
+       },
+       {
+        "source": "met-heilbrunn",
+        "locator": "Lapita"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Two-column worksheet comparing a carried pot with local stamping; say a finished vessel and a learned technique can travel separately",
+      "narration": "Suppose a Lapita voyager brings a finished pot to an island. Suppose instead that the voyager knows how to stamp clay and makes a pot after arriving. Either journey could leave a fragment with the same pattern in the same place. Only the first requires the fired clay to cross the water. To tell the stories apart, you'd want evidence of where the pot was made. Even evidence for local making would leave room for both kinds of travel, since voyagers carried pottery as well as technologies. The second possibility helps explain how a shared technique could produce local differences. A potter could change the spacing or arrangement of impressions on each new vessel while keeping the same way of working the clay.",
+      "slideTitle": "Did the pot cross the water?",
+      "slideBullets": [
+       "Voyagers could carry finished pottery or the knowledge of stamping.",
+       "A fragment's discovery place leaves its place of manufacture uncertain.",
+       "Local potters could vary arrangements while retaining a shared technique."
+      ],
+      "sourceRefs": [
+       {
+        "source": "brunt-thomas-2012",
+        "locator": "Lapita design"
+       },
+       {
+        "source": "brunt-thomas-2012",
+        "locator": "Lapita"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Seasonal permissions worksheet separating viewing, copying and explanation; say permission to see an engraving has limits on later teaching",
+      "narration": "A season can change what you may do with an Aboriginal rock engraving even when nothing about the engraving has changed. Suppose the custodians of a particular regional tradition permit a group to see an engraving during one season. Someone in that group wants to copy it for teaching later in the year. Which part of that plan did the custodians approve? Viewing during the specified season. Copying, showing the copy later and explaining the engraving each raise separate questions. Without permission for those uses, leave the engraving out and explain the seasonal condition if the custodians allow that much to be shared. An account of how custodians govern access today can teach continuity without disclosing anything about the design they protect.",
+      "slideTitle": "When viewing permission ends",
+      "slideBullets": [
+       "Custodians may limit access to an engraving by season.",
+       "Permission to view leaves copying and later teaching undecided.",
+       "Permitted discussion of custodianship can demonstrate a tradition's continuing life."
+      ],
+      "sourceRefs": [
+       {
+        "source": "brunt-thomas-2012",
+        "locator": "Australia"
+       },
+       {
+        "source": "local-contexts",
+        "locator": "TK Labels: protocol conditions"
+       },
+       {
+        "source": "local-contexts",
+        "locator": "TK permission labels"
        }
       ]
      },

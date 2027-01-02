@@ -231,10 +231,10 @@ test("no disclosure wording in Art data, UI, or docs (mutation-proven)", async (
 });
 
 test("image rights absence gate (mutation-proven)", async () => {
-	// Wave A + B+C records: 119 rights-cleared, all validate.
+	// Wave A + B+C records: 118 rights-cleared, all validate.
 	const ART_IMAGE_RECORDS = await loadArtImageRecords();
-	expect(ART_IMAGE_RECORDS.length).toBe(119);
-	expect(new Set(ART_IMAGE_RECORDS.map((r) => r.id)).size).toBe(119);
+	expect(ART_IMAGE_RECORDS.length).toBe(118);
+	expect(new Set(ART_IMAGE_RECORDS.map((r) => r.id)).size).toBe(118);
 	expect(new Set(ART_IMAGE_RECORDS.flatMap((r) => r.unitIds)).size)
 		.toBe(105);
 	for (const record of ART_IMAGE_RECORDS) {

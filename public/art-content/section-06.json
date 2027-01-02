@@ -213,30 +213,35 @@
    "visuals": [
     {
      "kind": "image",
-     "spec": "Caspar David Friedrich, Wanderer above the Sea of Fog, c.1818, or Chalk Cliffs on Rügen, 1818; public-domain painting, CC0 candidate",
+     "spec": "Text-only image study — no image is reproduced on this page. Caspar David Friedrich, Wanderer above the Sea of Fog, c. 1817, oil on canvas, Hamburger Kunsthalle (HK-5161, on permanent loan from the Stiftung Hamburger Kunstsammlungen). Inspect it at the linked record: back figure, rocky spur, fog sea — a composite landscape, not a surveyed view.",
      "role": "scale and the backs-turned figure",
-     "altDraft": "A man with a cane stands on rocks above fog-covered mountains",
-     "captionDraft": "Friedrich: the viewer shares the figure's stance before a vast view.",
+     "altDraft": "Link card for Friedrich's Wanderer above the Sea of Fog at the Hamburger Kunsthalle; no image is shown here.",
+     "captionDraft": "Caspar David Friedrich, Wanderer above the Sea of Fog (c. 1817), oil on canvas, Hamburger Kunsthalle: back figure over a composite fog sea.",
      "rightsNote": "PD work (artist d.1840); CC0/PD candidate only, verify photograph licence.",
-     "imageQuery": "Met Open Access Friedrich Wanderer public domain"
+     "imageQuery": "Met Open Access Friedrich Wanderer public domain",
+     "holderName": "Hamburger Kunsthalle",
+     "holderUrl": "https://online-sammlung.hamburger-kunsthalle.de/de/objekt/HK-5161"
     },
     {
      "kind": "image",
-     "spec": "J.M.W. Turner, The Slave Ship, 1840, Museum of Fine Arts Boston; public-domain painting",
+     "spec": "Text-only image study — no image is reproduced on this page. J. M. W. Turner, Slave Ship (Slavers Throwing Overboard the Dead and Dying, Typhoon Coming On), exhibited 1840, oil on canvas, Museum of Fine Arts, Boston (99.22). Inspect it at the linked record: typhoon light, chains and hands in the water, abolitionist polemic tied to the Zong massacre of 1781.",
      "role": "weather, violence, abolition context",
-     "altDraft": "A ship in a stormy red sea with figures in the water",
-     "captionDraft": "Turner's Slave Ship (1840), shown at the Royal Academy in London, makes a storm at sea an argument about the slave trade and the people thrown overboard.",
+     "altDraft": "Link card for Turner's Slave Ship at the Museum of Fine Arts, Boston; no image is shown here.",
+     "captionDraft": "J. M. W. Turner, Slave Ship (1840), oil on canvas, Museum of Fine Arts, Boston: sublime weather as abolitionist argument.",
      "rightsNote": "PD work (d.1851); verify museum image terms.",
-     "imageQuery": "Turner Slave Ship 1840 public domain museum"
+     "imageQuery": "Turner Slave Ship 1840 public domain museum",
+     "holderName": "Museum of Fine Arts, Boston",
+     "holderUrl": "https://collections.mfa.org/objects/31102"
     },
     {
      "kind": "image",
-     "spec": "Frederic Edwin Church, The Heart of the Andes, 1859, Met; CC0 candidate",
+     "spec": "Text-only image study — no image is reproduced on this page. Inspect the work at the holder record linked below. Frederic Edwin Church, The Heart of the Andes, 1859, Met; This is a sacred or ceremonial work: read the holder record for its context and any display or handling sensitivities before describing it in detail. This work comes from an Indigenous community: use the community and maker names in the holder record, and do not treat the object as a generic type.",
      "role": "exhibition landscape and empire",
-     "altDraft": "A lush mountain valley with a waterfall and tiny figures",
-     "captionDraft": "Church composed observed detail into a spectacle of South American nature.",
+     "altDraft": "A lush green valley with a waterfall and dense trees opens toward distant snow-capped Andean peaks under a pale sky.",
+     "captionDraft": "Frederic Edwin Church, Heart of the Andes (1859), Oil on canvas. Church composed observed detail into a spectacle of South American nature.",
      "rightsNote": "PD work (d.1900); Met CC0 candidate, verify record.",
-     "imageQuery": "Met Open Access Church Heart of the Andes"
+     "imageQuery": "Met Open Access Church Heart of the Andes",
+     "holderUrl": "https://www.metmuseum.org/art/collection/search/10481"
     },
     {
      "kind": "diagram",
@@ -351,7 +356,7 @@
      "question": "Géricault's Raft of the Medusa mattered politically because it:",
      "options": [
       "Celebrated a naval victory won by the French fleet",
-      "Avoided all reference to contemporary French politics",
+      "Defended the French government's handling of the wreck",
       "Turned a recent official scandal into history painting",
       "Copied an ancient Roman relief scene for scene exactly"
      ],
@@ -404,7 +409,7 @@
       "A portrait commission from the ship's wealthy owner",
       "A celebration of the slave trade's commercial success",
       "A moral and political subject: the slave trade itself",
-      "A neutral study of waves with no human subject matter"
+      "A scientific study of wave formation for navigators"
      ],
      "answerIndex": 2,
      "explanation": "Weather and subject must be read together.",
@@ -434,7 +439,7 @@
     }
    ],
    "practice": {
-    "prompt": "Choose one landscape or history painting from the unit. In 350 words, describe scale, light, and figure placement, then connect two of those choices to nation or empire using patron and first venue.",
+    "prompt": "Choose one of the three paintings named and linked in this unit's image studies — Friedrich's Wanderer above the Sea of Fog (c. 1817), Turner's Slave Ship (1840), or Frederic Edwin Church's Heart of the Andes (1859) — and inspect it at its holder record before writing. Analyse how landscape, nation, and empire are argued in that one work, separating what is visible from what title, exhibition, and patronage add. Name maker, title, date, medium, and holder.",
     "rubric": [
      "Describes scale, light, and figures from the image itself",
      "Links at least two visual choices to nation or empire",
@@ -1249,29 +1254,30 @@
    "visuals": [
     {
      "kind": "image",
-     "spec": "Carte-de-visite portrait with painted backdrop and studio stamp, 1860s-80s, CC0 museum candidate; sitter and studio named where known",
+     "spec": "Text-only image study — no image is reproduced on this page. Inspect the work at the holder record linked below. sitter and studio named where known It depicts an identifiable person: check the holder record for who is shown and on what terms the image circulates.",
      "role": "studio staging and circulation",
-     "altDraft": "A seated sitter before a painted backdrop on a small card",
-     "captionDraft": "Small card portraits travelled through albums and post.",
+     "altDraft": "Eight small sepia carte-de-visite portraits of the same bearded man in formal dress are arranged in two rows.",
+     "captionDraft": "André Adolphe-Eugène Disdéri (French, 1819–1889), Monsieur Merlen (1861), albumen print from wet collodion negative, uncut carte-de-visite proof print. Small card portraits travelled through albums and post.",
      "rightsNote": "PD photograph candidate; verify CC0 record and sitter protocol.",
-     "imageQuery": "Met Open Access carte de visite portrait studio"
+     "imageQuery": "Met Open Access carte de visite portrait studio",
+     "holderUrl": "https://clevelandart.org/art/1995.179"
     },
     {
      "kind": "image",
-     "spec": "West African studio portrait, Lagos or Freetown, late 19th century, museum CC0 candidate with named photographer where possible",
+     "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "self-fashioning through cloth and pose",
-     "altDraft": "A sitter in formal dress and jewellery posed in a studio",
-     "captionDraft": "Cloth, pose, and props address viewers who can read status and lineage.",
+     "altDraft": "No image is shown for this study. A sitter in formal dress and jewellery posed in a studio",
+     "captionDraft": "Text-only study: Cloth, pose, and props address viewers who can read status and lineage.",
      "rightsNote": "PD/CC0 candidate only; no colonial postcard substituted for a commissioned portrait.",
      "imageQuery": "Smithsonian Open Access African studio portrait Lagos",
      "substitution": "Substitution rule: if no cleared commissioned portrait is found, show the studio diagram and describe-and-link a named museum portrait; never substitute a colonial postcard; any substitute shown is a separate visual with its own caption and purpose, never under the described work's caption."
     },
     {
      "kind": "image",
-     "spec": "Hand-coloured Yokohama albumen portrait, 1870s-90s, CC0 candidate",
+     "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "export market and hand-colouring",
-     "altDraft": "A hand-coloured portrait against a painted studio backdrop",
-     "captionDraft": "Yokohama studios served foreign buyers and Japanese clients; colour was hand work.",
+     "altDraft": "No image is shown for this study. A hand-coloured portrait against a painted studio backdrop",
+     "captionDraft": "Text-only study: Yokohama studios served foreign buyers and Japanese clients; colour was hand work.",
      "rightsNote": "PD candidate; verify licence and caption against staging.",
      "imageQuery": "Met Open Access Yokohama albumen hand coloured portrait"
     },
@@ -1371,8 +1377,8 @@
      "question": "The calotype's key advantage over the daguerreotype was:",
      "options": [
       "It produced colour images without hand work",
-      "It needed no chemicals or darkroom work at all",
-      "It worked only for landscapes, never portraits",
+      "It used plain water to develop the image",
+      "It captured moving landscapes in an instant",
       "Its paper negative could print many copies"
      ],
      "answerIndex": 3,
@@ -1389,7 +1395,7 @@
      "options": [
       "The sitter owned a palace with marble columns",
       "That the sitting took place in a classical building",
-      "A legal claim to noble rank in every country",
+      "Official recognition of the sitter's noble rank",
       "Borrowed status language from painted portraiture"
      ],
      "answerIndex": 3,
@@ -1421,8 +1427,8 @@
     {
      "question": "Hand-colouring on a Yokohama print shows that:",
      "options": [
-      "Japanese studios employed no skilled workers",
-      "Foreign buyers refused all coloured images",
+      "Studios sent prints to Europe for colouring",
+      "Foreign buyers favoured uncoloured prints",
       "Photographic truth was worked on by hand",
       "Colour film had already replaced albumen paper"
      ],
@@ -1438,7 +1444,7 @@
     {
      "question": "Carte-de-visite portraits changed likeness by making it:",
      "options": [
-      "A purely private object never shown to others",
+      "A private keepsake sealed in a protective case",
       "Collectable, exchangeable, and sent across distance",
       "Impossible to copy once the sitting had ended",
       "Available chiefly to royalty and wealthy court sitters"
@@ -1457,7 +1463,7 @@
      "options": [
       "The season and weather on the day of the sitting",
       "Whether the sitter’s family kept the portrait at home",
-      "The exact chemistry of every print in the album",
+      "The chemical formula used to sensitise the paper",
       "Price, authorship, kinship, and circulation paths"
      ],
      "answerIndex": 3,
@@ -2286,28 +2292,28 @@
    "visuals": [
     {
      "kind": "image",
-     "spec": "Gustave Courbet, A Burial at Ornans, 1849-50, Musée d'Orsay; public-domain painting, verify museum image terms",
+     "spec": "Text-only image study — no image is reproduced on this page. Gustave Courbet, A Burial at Ornans, 1849-50, Musée d'Orsay; Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "monumental scale for provincial life",
-     "altDraft": "A large funeral procession of provincial mourners outdoors",
-     "captionDraft": "Courbet gives ordinary mourners the scale of history painting.",
+     "altDraft": "No image is shown for this study. A large funeral procession of provincial mourners outdoors",
+     "captionDraft": "Text-only study: Courbet gives ordinary mourners the scale of history painting.",
      "rightsNote": "PD work (d.1877); verify photograph licence.",
      "imageQuery": "Courbet Burial at Ornans public domain"
     },
     {
      "kind": "image",
-     "spec": "Jean-François Millet, The Gleaners, 1857, Musée d'Orsay; public-domain painting",
+     "spec": "Text-only image study — no image is reproduced on this page. Jean-François Millet, The Gleaners, 1857, Musée d'Orsay; Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "labour without narrative rescue",
-     "altDraft": "Three women bend to gather leftover grain in a field",
-     "captionDraft": "Millet makes gleaning monumental and still.",
+     "altDraft": "No image is shown for this study. Three women bend to gather leftover grain in a field",
+     "captionDraft": "Text-only study: Millet makes gleaning monumental and still.",
      "rightsNote": "PD work (d.1875); verify image terms.",
      "imageQuery": "Millet Gleaners 1857 public domain museum"
     },
     {
      "kind": "image",
-     "spec": "Ilya Repin, Barge Haulers on the Volga, 1870-73, Russian Museum; public-domain painting",
+     "spec": "Text-only image study — no image is reproduced on this page. Ilya Repin, Barge Haulers on the Volga, 1870-73, Russian Museum; Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "Russian realism and individual faces",
-     "altDraft": "Men haul a barge along a riverbank with ropes",
-     "captionDraft": "Repin individualises labourers at near-history scale.",
+     "altDraft": "No image is shown for this study. Men haul a barge along a riverbank with ropes",
+     "captionDraft": "Text-only study: Repin individualises labourers at near-history scale.",
      "rightsNote": "PD work (d.1930); verify museum image terms and provenance.",
      "imageQuery": "Repin Barge Haulers Volga public domain"
     },
@@ -2409,7 +2415,7 @@
       "Painting a funeral outdoors in broken sunlight",
       "Giving provincial mourners monumental scale",
       "Using oil on canvas rather than fresco or tempera",
-      "Refusing to exhibit the work anywhere at all"
+      "Withholding the painting from the Paris Salon"
      ],
      "answerIndex": 1,
      "explanation": "Scale transferred history painting's honour to ordinary people.",
@@ -2423,9 +2429,9 @@
     {
      "question": "Nochlin's account of realism stresses that it is:",
      "options": [
-      "A style confined to France in the 1850s alone",
-      "Only photography, never painting or printmaking",
-      "A transparent window with no conventions at all",
+      "A French school that dissolved in 1860",
+      "A photographic process distinct from painting",
+      "A direct transcription of visible reality",
       "Conventions that produce an effect of truth"
      ],
      "answerIndex": 3,
@@ -2442,8 +2448,8 @@
      "options": [
       "Taking exhibitions to provincial towns and cities",
       "Exhibiting chiefly inside imperial palace galleries",
-      "Selling work only to foreign colonial buyers",
-      "Banning all pictures of peasants and officials"
+      "Directing sales chiefly to collectors abroad",
+      "Excluding peasant subjects from exhibitions"
      ],
      "answerIndex": 0,
      "explanation": "Travelling exhibitions widened the audience.",
@@ -2474,10 +2480,10 @@
     {
      "question": "Company painting in India must be read with attention to:",
      "options": [
-      "Sitters controlling every image for family albums",
+      "Indian sitters directing production for family albums",
       "A complete absence of Indian painters' skill",
       "British buyers' demand under colonial inequality",
-      "Oil technique imported unchanged from Paris only"
+      "Parisian oil painting as its technical foundation"
      ],
      "answerIndex": 2,
      "explanation": "Demand shaped subject and type.",
@@ -2493,7 +2499,7 @@
      "options": [
       "A figure inside the painted crowd by necessity",
       "The employer who commissioned the work itself",
-      "Always a neutral recording machine in the scene",
+      "An impartial recorder of working conditions",
       "Equal, judge, or tourist, by pictorial choice"
      ],
      "answerIndex": 3,
@@ -2507,7 +2513,7 @@
     }
    ],
    "practice": {
-    "prompt": "Compare a French and a Russian or other non-French realist work. In 400 words, analyse scale, gaze, and public, and state each work's politics with evidence rather than subject alone.",
+    "prompt": "Compare a French and a Russian or other non-French realist work. In 400 words, analyse scale, gaze, and public, and state each work's politics with evidence rather than subject alone. Inspect the specific work you write about through a linked holder record in this unit's image studies or a museum collection page, and name its maker, title, date, medium, and holder in your answer; if no linked record fits your choice, say so and state how you found the work you used.",
     "rubric": [
      "Compares scale, gaze, and detail in both works",
      "Names each work's public and patronage context",
@@ -3318,16 +3324,16 @@
    "visuals": [
     {
      "kind": "image",
-     "spec": "Claude Monet, Impression, Sunrise, 1872, or a Rouen Cathedral series canvas; public-domain painting",
+     "spec": "Text-only image study — no image is reproduced on this page. Claude Monet, Impression, Sunrise, 1872, or a Rouen Cathedral series canvas; Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "broken touch and series looking",
-     "altDraft": "A hazy harbour at sunrise with orange sun and boats",
-     "captionDraft": "Monet's touch registers light before detail.",
+     "altDraft": "No image is shown for this study. A hazy harbour at sunrise with orange sun and boats",
+     "captionDraft": "Text-only study: Monet's touch registers light before detail.",
      "rightsNote": "PD work (d.1926); verify photograph licence.",
      "imageQuery": "Monet Impression Sunrise public domain museum"
     },
     {
      "kind": "image",
-     "spec": "Utagawa Hiroshige, a One Hundred Famous Views of Edo print, 1856-58, Met CC0 candidate",
+     "spec": "Utagawa Hiroshige, a One Hundred Famous Views of Edo print, 1856-58, Met",
      "role": "the print source: cropping and high viewpoint",
      "altDraft": "A woodblock print with a high viewpoint over water and a bridge",
      "captionDraft": "Hiroshige's cropping and flat colour were collected and copied in Paris.",
@@ -3336,10 +3342,10 @@
     },
     {
      "kind": "image",
-     "spec": "Mary Cassatt or Berthe Morisot painting of modern social life, public-domain candidate",
+     "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "women Impressionists and access",
-     "altDraft": "A woman and child in a bright interior painted with loose touches",
-     "captionDraft": "Morisot and Cassatt exhibited professionally within gendered limits on access.",
+     "altDraft": "No image is shown for this study. A woman and child in a bright interior painted with loose touches",
+     "captionDraft": "Text-only study: Morisot and Cassatt exhibited professionally within gendered limits on access.",
      "rightsNote": "PD work; verify CC0 record.",
      "imageQuery": "Met Open Access Mary Cassatt public domain"
     },
@@ -3438,7 +3444,7 @@
     {
      "question": "Broken touch in Impressionism aimed chiefly to:",
      "options": [
-      "Make paintings readable only from far away",
+      "Sharpen distant contours for gallery viewing",
       "Register light and atmosphere over smooth finish",
       "Conceal weak drawing beneath sketchy, broken paint",
       "Copy Japanese prints colour for colour exactly"
@@ -3457,8 +3463,8 @@
      "options": [
       "A vague feeling that East and West are similar",
       "Prints owned, copied, cropped from, and dated",
-      "Later posters that never reached Paris at all",
-      "Any flat colour anywhere in European painting"
+      "Japanese posters printed decades after the paintings",
+      "Flat colour in European paintings predating trade with Japan"
      ],
      "answerIndex": 1,
      "explanation": "Influence needs objects, dates, and access.",
@@ -3472,9 +3478,9 @@
     {
      "question": "Women Impressionists such as Morisot and Cassatt:",
      "options": [
-      "Painted only copies after male artists' canvases",
+      "Built their careers copying male painters’ canvases",
       "Worked mainly as models within male painters’ studios",
-      "Were barred from every exhibition in their lifetimes",
+      "Were excluded from the Impressionist group shows",
       "Exhibited professionally within gendered limits"
      ],
      "answerIndex": 3,
@@ -3506,7 +3512,7 @@
     {
      "question": "Japanese art in the 1880s was simultaneously:",
      "options": [
-      "Exported only as ceramics, never as prints",
+      "Withdrawing prints from export in favour of ceramics",
       "Frozen and unchanged for European collectors",
       "Little known to artists working in Paris at the time",
       "Debating yōga oil painting and nihonga at home"
@@ -3523,10 +3529,10 @@
     {
      "question": "Cézanne's modulated patches moved painting toward:",
      "options": [
-      "Photographic detail in every square centimetre",
+      "Photographic precision in rendering textures",
       "Structure built from colour, toward Cubism",
       "A return to academic smooth finish and glaze",
-      "Pure decoration with no observed motif at all"
+      "Ornamental patterns detached from observation"
      ],
      "answerIndex": 1,
      "explanation": "Structure, not optical flicker alone.",
@@ -4350,7 +4356,7 @@
    "visuals": [
     {
      "kind": "image",
-     "spec": "William Morris textile or wallpaper pattern, 1870s-80s, Met CC0 candidate",
+     "spec": "William Morris textile or wallpaper pattern, 1870s-80s, Met",
      "role": "pattern, plant source, workshop production",
      "altDraft": "A repeating floral textile pattern in muted colours",
      "captionDraft": "Morris pattern joins plant observation to workshop manufacture.",
@@ -4359,20 +4365,20 @@
     },
     {
      "kind": "image",
-     "spec": "Hector Guimard Paris Métro entrance, 1900; photograph licence to verify, design public domain",
+     "spec": "Text-only image study — no image is reproduced on this page. Hector Guimard Paris Métro entrance, 1900; Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "cast iron and mass transit",
-     "altDraft": "A green cast-iron metro entrance with curving plant-like forms",
-     "captionDraft": "Guimard cast organic line for a modern transit system.",
+     "altDraft": "No image is shown for this study. A green cast-iron metro entrance with curving plant-like forms",
+     "captionDraft": "Text-only study: Guimard cast organic line for a modern transit system.",
      "rightsNote": "PD design (d.1942); photograph must be CC0/CC BY verified per file.",
      "imageQuery": "Guimard Metro entrance Paris public domain photograph",
      "substitution": "Substitution: if no cleared photograph, use the original diagram of whiplash line and describe-and-link a museum or city page; do not use an unverified photo; any substitute shown is a separate visual with its own caption and purpose, never under the described work's caption."
     },
     {
      "kind": "image",
-     "spec": "Charles Rennie Mackintosh chair or Margaret Macdonald panel, c.1900, museum candidate",
+     "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "geometry thinning plant line",
-     "altDraft": "A tall-backed chair with elongated vertical slats",
-     "captionDraft": "Glasgow design thins plant line into geometry.",
+     "altDraft": "No image is shown for this study. A tall-backed chair with elongated vertical slats",
+     "captionDraft": "Text-only study: Glasgow design thins plant line into geometry.",
      "rightsNote": "PD works (Mackintosh d.1928, Macdonald d.1933); verify image licence.",
      "imageQuery": "Met Open Access Mackintosh chair Glasgow"
     },
@@ -4473,8 +4479,8 @@
      "options": [
       "A wish to replace handwork with cast-iron manufacture",
       "Division of labour degrading maker and product",
-      "Opposition to pattern of any kind in the home",
-      "Support for cheaper imitation ornament for all"
+      "Opposition to floral patterns in domestic interiors",
+      "The need to cut costs by imitating carved ornament"
      ],
      "answerIndex": 1,
      "explanation": "Design split from making was the target.",
@@ -4491,7 +4497,7 @@
       "Removed the need for skilled makers entirely",
       "Made reform goods cheaper than factory products",
       "Raised prices beyond most workers' reach",
-      "Was sold only through colonial exhibitions"
+      "Relied chiefly on sales at colonial exhibitions"
      ],
      "answerIndex": 2,
      "explanation": "Reform goods reached wealthy clients.",
@@ -4523,7 +4529,7 @@
      "question": "Swadeshi craft promotion in India tied handwork to:",
      "options": [
       "Export of luxury goods to Parisian department stores",
-      "Pure decoration with no political meaning at all",
+      "Aesthetic reform detached from nationalist politics",
       "Resistance to British imports and colonial rule",
       "A campaign to import finer British factory cloth"
      ],
@@ -4540,9 +4546,9 @@
      "question": "Vienna's Wiener Werkstätte pursued:",
      "options": [
       "Total design across furniture, textiles, dress",
-      "Painting only, with no applied design at all",
+      "The separation of easel painting from applied art",
       "Anonymous mass production for department-store sale",
-      "A return to academic history painting alone"
+      "A revival of academic history painting in Vienna"
      ],
      "answerIndex": 0,
      "explanation": "Gesamtkunstwerk across media.",
@@ -4556,9 +4562,9 @@
     {
      "question": "Curve versus grid in design reform is best read as:",
      "options": [
-      "Evidence that makers had no social claims",
+      "A retreat from social reform into decorative taste",
       "Progress from false decoration to final truth",
-      "A purely French story with no variants abroad",
+      "A rivalry between Parisian schools of furniture design",
       "Two reform languages with patrons and markets"
      ],
      "answerIndex": 3,
@@ -5359,32 +5365,36 @@
    "visuals": [
     {
      "kind": "image",
-     "spec": "Edvard Munch, The Scream, 1893 version or 1895 lithograph; public-domain work, verify holder image terms",
+     "spec": "Text-only image study — no image is reproduced on this page. Edvard Munch, The Scream, 1893 version or 1895 lithograph; Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "symbolist line and anxiety",
-     "altDraft": "A figure holds its head on a bridge under a wavy red sky",
-     "captionDraft": "Munch makes line and colour carry inner state.",
+     "altDraft": "No image is shown for this study. A figure holds its head on a bridge under a wavy red sky",
+     "captionDraft": "Text-only study: Munch makes line and colour carry inner state.",
      "rightsNote": "PD work (d.1944); verify photograph licence per version.",
      "imageQuery": "Munch Scream 1893 public domain museum"
     },
     {
      "kind": "image",
-     "spec": "Ernst Ludwig Kirchner woodcut or painting, Die Brücke period; public-domain work candidate",
+     "spec": "Ernst Ludwig Kirchner, Man's Head with Nude, 1908, lithograph, Art Institute of Chicago: a printed image, not a carving. Crude, gouged-looking marks here are lithographic crayon and stone, multiplied by printing — medium changes what 'primitivist' roughness means.",
      "role": "expressionist carving and colour",
      "altDraft": "A woodcut figure with angular black lines and flat colour",
-     "captionDraft": "Kirchner's crude carving was a chosen anti-academic language.",
+     "captionDraft": "Ernst Ludwig Kirchner, Man's Head with Nude (1908), lithograph, Art Institute of Chicago: printed roughness, not carved wood.",
      "rightsNote": "PD work (d.1938); verify image licence.",
-     "imageQuery": "Kirchner woodcut public domain museum"
+     "imageQuery": "Kirchner woodcut public domain museum",
+     "holderName": "The Art Institute of Chicago",
+     "holderUrl": "https://www.artic.edu/artworks/90123"
     },
     {
      "kind": "image",
-     "spec": "DESCRIBE-AND-LINK, no image reproduced: Pablo Picasso, Les Demoiselles d'Avignon, 1907, Museum of Modern Art, New York. Five nude figures, fractured planes, two mask-like faces at right; link to MoMA collection page for looking.",
+     "spec": "Text-only image study — no image is reproduced on this page. Pablo Picasso, Les Demoiselles d'Avignon, Paris, June–July 1907, oil on canvas, Museum of Modern Art, New York. Inspect it at the MoMA record linked below: five nude figures, fractured planes, two mask-like faces at right. Read the mask-like faces with the provenance of the African and Iberian sources Picasso drew on, not as free-floating 'influence'.",
      "role": "mask-like faces and fractured bodies, read with provenance of sources",
-     "altDraft": "Description only: five angular nude figures, two with mask-like faces",
-     "captionDraft": "Picasso's Les Demoiselles d'Avignon (1907) fractures five figures, two with mask-like faces drawn from African and Iberian sources that reached Paris through colonial routes.",
+     "altDraft": "Link card for Picasso's Les Demoiselles d'Avignon at the Museum of Modern Art; no image is shown here.",
+     "captionDraft": "Pablo Picasso, Les Demoiselles d'Avignon (1907), oil on canvas, Museum of Modern Art: mask-like faces and fractured bodies, read with the provenance of their sources.",
      "rightsNote": "In copyright; describe-and-link only, no reproduction, no traced substitute.",
      "imageQuery": "MoMA Les Demoiselles d'Avignon collection page",
      "substitution": "Substitution rule: a Kirchner woodcut or Munch print, if shown, is a separate visual captioned as that work and used for distortion or mask-like simplification; Picasso's painting is described and linked and no substitute is shown under its caption.",
-     "rightsFlag": "describe-and-link: in-copyright or protocol-restricted, no image reproduced"
+     "rightsFlag": "describe-and-link: in-copyright or protocol-restricted, no image reproduced",
+     "holderName": "The Museum of Modern Art",
+     "holderUrl": "https://www.moma.org/collection/works/79766"
     },
     {
      "kind": "diagram",
@@ -5481,9 +5491,9 @@
     {
      "question": "Symbolist suggestion works chiefly by:",
      "options": [
-      "Describing every event in full narrative detail",
+      "Spelling out the sequence and causes of events",
       "Withholding narrative so viewers complete meaning",
-      "Using only academic perspective and smooth finish",
+      "Creating spatial illusion through academic perspective",
       "Copying photographs of dreams as they occurred"
      ],
      "answerIndex": 1,
@@ -5501,7 +5511,7 @@
       "Imposed by Dresden academy teaching on its students",
       "Copied exactly from Japanese print workshops",
       "A chosen language against bourgeois respectability",
-      "A failure to learn carving from any teacher"
+      "An unintended result of inadequate carving skills"
      ],
      "answerIndex": 2,
      "explanation": "Distortion was programme, not accident.",
@@ -5532,7 +5542,7 @@
     {
      "question": "Calling African sculpture primitive in 1910 framing:",
      "options": [
-      "Described only the object’s materials and dimensions",
+      "Identified a carving technique by its tool marks",
       "Cast living cultures as raw material for Europe",
       "Was a term African artists chose for themselves",
       "Named its makers, uses, and contemporary life"
@@ -5549,10 +5559,10 @@
     {
      "question": "Rubin's 1984 affinity exhibition was criticised for:",
      "options": [
-      "Refusing to publish any catalogue or labels",
+      "Replacing the exhibition catalogue with a price list",
       "Returning source objects to their places of origin",
       "Centring European modernism over source cultures",
-      "Showing no modern art beside source objects"
+      "Separating modern paintings from the source objects"
      ],
      "answerIndex": 2,
      "explanation": "Affinity flattened makers and uses.",
@@ -5566,8 +5576,8 @@
     {
      "question": "An influence claim about a mask and a painting needs:",
      "options": [
-      "Resemblance alone, with no dates or access shown",
-      "Proof the cultures met as equals in all respects",
+      "An exact match in facial proportions and contours",
+      "Evidence of equal bargaining power in the exchange",
       "Object, route, date, and what was misunderstood",
       "A modern poster that pairs the two images now"
      ],
@@ -6377,20 +6387,20 @@
    "visuals": [
     {
      "kind": "image",
-     "spec": "Henri Matisse, Woman with a Hat, 1905, or André Derain Charing Cross Bridge, 1906; Matisse d.1954, Derain d.1954, verify per-work rights",
+     "spec": "Text-only image study — no image is reproduced on this page. Henri Matisse, Woman with a Hat, 1905, or André Derain Charing Cross Bridge, 1906; Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "fauvist non-natural colour",
-     "altDraft": "A portrait with green and pink colour zones and a large hat",
-     "captionDraft": "Fauvist colour describes feeling and structure, not local tone.",
+     "altDraft": "No image is shown for this study. A portrait with green and pink colour zones and a large hat",
+     "captionDraft": "Text-only study: Fauvist colour describes feeling and structure, not local tone.",
      "rightsNote": "Life+70 clear in many jurisdictions (d.1954); verify work and photograph licence before use.",
      "imageQuery": "Matisse Woman with a Hat 1905 museum",
      "substitution": "Substitution rule: if the Matisse record is not cleared, describe and link it and use the original colour-zones diagram; Derain (d.1954) may be shown only as a separate, verified visual with its own caption. Vlaminck (d.1958) is still in copyright in life-plus-70 jurisdictions and is not a cleared substitute."
     },
     {
      "kind": "image",
-     "spec": "Georges Braque or Juan Gris Cubist still life, 1911-14; Braque d.1963 and Gris d.1927: prefer Gris for clearance, verify",
+     "spec": "Text-only image study — no image is reproduced on this page. Georges Braque or Juan Gris Cubist still life, 1911-14; Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "faceting and shallow space",
-     "altDraft": "A still life of bottle and glass broken into grey-brown planes",
-     "captionDraft": "Cubist faceting rebuilds the object from several viewpoints.",
+     "altDraft": "No image is shown for this study. A still life of bottle and glass broken into grey-brown planes",
+     "captionDraft": "Text-only study: Cubist faceting rebuilds the object from several viewpoints.",
      "rightsNote": "Gris PD in life+70; verify photograph licence. Braque works describe-and-link.",
      "imageQuery": "Juan Gris still life public domain museum",
      "substitution": "Substitution listed: Juan Gris (d.1927) cleared substitute carries faceting; Picasso (d.1973) and Braque (d.1963) key works described and linked; any substitute shown is a separate visual with its own caption and purpose, never under the described work's caption."
@@ -6499,9 +6509,9 @@
     {
      "question": "Fauvist colour is best described as:",
      "options": [
-      "Colour removed in favour of grey faceting only",
+      "Muted greys used to distinguish interlocking planes",
       "Local colour copied exactly from outdoor nature",
-      "Poster colour used only for advertising work",
+      "Commercial poster inks chosen for cheap reproduction",
       "Non-natural hue carrying structure and feeling"
      ],
      "answerIndex": 3,
@@ -6518,7 +6528,7 @@
      "options": [
       "Paint speed and machinery in bright colour",
       "Restore single-point perspective as sole truth",
-      "Copy African masks without any change at all",
+      "Reproduce the carved surfaces of African masks",
       "Rebuild objects from multiple viewpoints"
      ],
      "answerIndex": 3,
@@ -6535,7 +6545,7 @@
      "options": [
       "Marble fragments carved in a stone workshop",
       "Photographs developed inside the canvas itself",
-      "Only oil paint ground by the artist alone",
+      "Hand-ground pigments mixed with linseed oil",
       "Real newspaper, cloth, and print culture"
      ],
      "answerIndex": 3,
@@ -6553,7 +6563,7 @@
       "A rejection of machines, speed, and modern cities",
       "Praise of war and later fascist ties in Italy",
       "Defence of museums and libraries as sacred",
-      "Silence about politics in every published text"
+      "Commitment to political neutrality during wartime"
      ],
      "answerIndex": 1,
      "explanation": "Formal innovation and politics together.",
@@ -6569,7 +6579,7 @@
      "options": [
       "Terms from ancient Greek art theory textbooks",
       "Dealer trademarks protected under patent and copyright law",
-      "Names artists registered before any exhibition",
+      "Names chosen by artists for their debut exhibitions",
       "Critic-made insults or remarks, then negotiated"
      ],
      "answerIndex": 3,
@@ -6586,7 +6596,7 @@
      "options": [
       "The exact price of works at first exhibition",
       "Intention, audience, and recruitment strategy",
-      "Proof every painting achieved its stated aim",
+      "The success of paintings in meeting stated aims",
       "Later museum labels written a century afterward"
      ],
      "answerIndex": 1,
@@ -7390,7 +7400,7 @@
    "visuals": [
     {
      "kind": "image",
-     "spec": "Wassily Kandinsky, Composition or Improvisation, 1911-13; public-domain work (d.1944), museum candidate",
+     "spec": "Wassily Kandinsky, Composition or Improvisation, 1911-13; public-domain work (d.1944)",
      "role": "colour and line as inner necessity",
      "altDraft": "Swirling colour shapes and black lines without a clear object",
      "captionDraft": "Kandinsky links abstraction to music and spiritual effect.",
@@ -7399,19 +7409,19 @@
     },
     {
      "kind": "image",
-     "spec": "Kazimir Malevich, Black Square, 1915 version; public-domain work (d.1935)",
+     "spec": "Text-only image study — no image is reproduced on this page. Kazimir Malevich, Black Square, 1915 version; Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "Suprematist zero of form",
-     "altDraft": "A black square on a white ground",
-     "captionDraft": "Hung like an icon in 1915, Black Square claimed a new beginning.",
+     "altDraft": "No image is shown for this study. A black square on a white ground",
+     "captionDraft": "Text-only study: Hung like an icon in 1915, Black Square claimed a new beginning.",
      "rightsNote": "PD work; verify image licence and version.",
      "imageQuery": "Malevich Black Square 1915 public domain"
     },
     {
      "kind": "image",
-     "spec": "Hilma af Klint, a large abstract series painting, 1906-15; public-domain work (d.1944), museum candidate",
+     "spec": "Text-only image study — no image is reproduced on this page. Hilma af Klint, a large abstract series painting, 1906-15; Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "early abstraction, delayed public",
-     "altDraft": "Large pastel geometric and organic shapes with symbols",
-     "captionDraft": "Af Klint made abstraction from 1906 and showed little in her lifetime.",
+     "altDraft": "No image is shown for this study. Large pastel geometric and organic shapes with symbols",
+     "captionDraft": "Text-only study: Af Klint made abstraction from 1906 and showed little in her lifetime.",
      "rightsNote": "PD in life+70; verify holder image terms.",
      "imageQuery": "Hilma af Klint abstract painting museum"
     },
@@ -7512,7 +7522,7 @@
      "question": "Kandinsky's abstraction claimed kinship with:",
      "options": [
       "Academic history painting and its hierarchies",
-      "Only the price system of Parisian dealers",
+      "The pricing strategies of Parisian art dealers",
       "Photographic recording of industrial machinery",
       "Music and inner spiritual necessity in art"
      ],
@@ -7547,7 +7557,7 @@
      "options": [
       "High across a corner, in the place of an icon",
       "Flat on the floor as a rug for visitors",
-      "Behind other paintings, hidden from all viewers",
+      "At eye level between two figurative paintings",
       "Inside a shop window to advertise paint"
      ],
      "answerIndex": 0,
@@ -7580,7 +7590,7 @@
      "question": "Delaunay simultaneity builds abstraction from:",
      "options": [
       "Woodcut distortion of the human figure",
-      "Black square forms on white grounds only",
+      "Black squares set against white fields",
       "Colour contrast and modern electric light",
       "Faceted still life in near-monochrome grey"
      ],
@@ -7597,9 +7607,9 @@
      "question": "Comparing abstract systems should weigh:",
      "options": [
       "Rule, source, claim, and public together",
-      "Resemblance between finished surfaces, taken alone",
+      "Visual similarity as proof of shared origins",
       "Auction records and later poster popularity",
-      "Only the earliest date any artist claimed"
+      "Priority based on artists’ retrospective dates"
      ],
      "answerIndex": 0,
      "explanation": "Systems differ even when surfaces rhyme.",
@@ -8403,34 +8413,40 @@
    "visuals": [
     {
      "kind": "image",
-     "spec": "Hannah Höch, Cut with the Kitchen Knife, 1919–20; Höch (d.1978) is in copyright in life-plus-70 jurisdictions, so describe and link unless a cleared record is verified. Hans Arp (d.1966) is also still in copyright in life-plus-70 jurisdictions and is not a cleared substitute; a Tzara-era journal cover may be used only if its own rights are verified",
+     "spec": "Text-only image study — no image is reproduced on this page. Hannah Höch, Cut with the Kitchen Knife Dada through the Last Weimar Beer-Belly Cultural Epoch in Germany, 1919–20, photomontage and collage, Nationalgalerie, Staatliche Museen zu Berlin. The linked Smarthistory essay reproduces and analyses it: cut photographs, printed words, and a map make Weimar politics into a single crowded field.",
      "role": "photomontage and Weimar politics",
-     "altDraft": "Description: a large collage of politicians, dancers, maps, and machine parts",
-     "captionDraft": "Höch maps Weimar power and gender by cutting the illustrated press.",
+     "altDraft": "Link card for Hannah Höch's Cut with the Kitchen Knife Dada photomontage; no image is shown here.",
+     "captionDraft": "Hannah Höch, Cut with the Kitchen Knife Dada through the Last Weimar Beer-Belly Cultural Epoch in Germany (1919–20), photomontage, Nationalgalerie Berlin: scissors as argument.",
      "rightsNote": "In copyright (d.1978); describe-and-link, no reproduction without verified clearance.",
      "imageQuery": "Hannah Hoch Cut with the Kitchen Knife museum",
-     "substitution": "Substitution rule: a verified public-domain Dada journal cover, shown as a separate visual with its own caption, may carry cheap-print politics; Höch, Duchamp (d.1968), Dalí (d.1989), Magritte (d.1967), and Arp (d.1966) are described and linked, not reproduced as cleared substitutes."
+     "substitution": "Substitution rule: a verified public-domain Dada journal cover, shown as a separate visual with its own caption, may carry cheap-print politics; Höch, Duchamp (d.1968), Dalí (d.1989), Magritte (d.1967), and Arp (d.1966) are described and linked, not reproduced as cleared substitutes.",
+     "holderName": "Smarthistory",
+     "holderUrl": "https://smarthistory.org/hannah-hoch-cut-kitchen-knife-dada-weimar-beer-belly-germany/"
     },
     {
      "kind": "image",
-     "spec": "DESCRIBE-AND-LINK, no image reproduced: Marcel Duchamp, Fountain, 1917, later replica held by Tate and other museums. A porcelain urinal turned on its back, signed R. Mutt; link to museum collection page.",
+     "spec": "Text-only image study — no image is reproduced on this page. Marcel Duchamp, Fountain, 1917: a porcelain urinal turned on its back and signed 'R. Mutt', submitted to the Society of Independent Artists and hidden behind a screen. The 1917 original is lost; what museums display today are later authorised replicas, so the object as well as its context has a history. Inspect a replica record at the Philadelphia Museum of Art link below.",
      "role": "readymade, selection, institution",
-     "altDraft": "Description only: a white urinal on its back signed R. Mutt",
-     "captionDraft": "The gesture tests who decides what counts as art.",
+     "altDraft": "Link card for Duchamp's Fountain replica record at the Philadelphia Museum of Art; no image is shown here.",
+     "captionDraft": "Marcel Duchamp, Fountain (1917, original lost; later authorised replicas in museums): submission, hiding, loss, and replica are all part of the work's history.",
      "rightsNote": "In copyright (d.1968); describe-and-link only.",
      "imageQuery": "Tate Duchamp Fountain collection page",
      "substitution": "Substitution listed: original diagram of selection-title-venue carries the mechanism; no fake urinal image presented as the work; any substitute shown is a separate visual with its own caption and purpose, never under the described work's caption.",
-     "rightsFlag": "describe-and-link: in-copyright or protocol-restricted, no image reproduced"
+     "rightsFlag": "describe-and-link: in-copyright or protocol-restricted, no image reproduced",
+     "holderName": "Philadelphia Museum of Art",
+     "holderUrl": "https://www.philamuseum.org/objects/92488"
     },
     {
      "kind": "image",
-     "spec": "Max Ernst frottage or collage work, 1920s; Ernst (d.1976) is in copyright in life-plus-70 jurisdictions, so describe and link. Man Ray (d.1976) is likewise still in copyright and is not a cleared substitute",
+     "spec": "Text-only image study — no image is reproduced on this page. Max Ernst, The Origin of the Clock, from Natural History (Histoire naturelle), c. 1925, published 1926, collotype after frottage, Museum of Modern Art, New York (29.1958.26). The linked record is a printed collotype made after a rubbing, not the original frottage sheet: note what reproduction does to texture.",
      "role": "automatism and chance texture",
-     "altDraft": "Description: rubbed textures forming strange forest-like creatures",
-     "captionDraft": "Frottage lets chance texture propose the image.",
+     "altDraft": "Link card for Max Ernst's The Origin of the Clock at the Museum of Modern Art; no image is shown here.",
+     "captionDraft": "Max Ernst, The Origin of the Clock (c. 1925, published 1926), collotype after frottage, Museum of Modern Art: chance texture, reproduced.",
      "rightsNote": "In copyright; describe-and-link.",
      "imageQuery": "Max Ernst frottage museum collection",
-     "substitution": "Substitution rule: the original chance-procedure diagram, which learners can test, carries the method as a separate visual with its own caption; Ernst, Dalí, and Man Ray (d.1976) are described and linked."
+     "substitution": "Substitution rule: the original chance-procedure diagram, which learners can test, carries the method as a separate visual with its own caption; Ernst, Dalí, and Man Ray (d.1976) are described and linked.",
+     "holderName": "The Museum of Modern Art",
+     "holderUrl": "https://www.moma.org/collection/works/94250/"
     },
     {
      "kind": "diagram",
@@ -8527,7 +8543,7 @@
     {
      "question": "Dada's chance and nonsense answered chiefly:",
      "options": [
-      "Academic rules for landscape composition alone",
+      "Academic prescriptions for composing landscape paintings",
       "A shortage of materials in wartime Zurich studios",
       "Respectable culture blamed for mass slaughter in war",
       "Demand for more heroic war memorials in Europe"
@@ -8562,7 +8578,7 @@
      "question": "Photomontage critiqued propaganda by:",
      "options": [
       "Painting generals in academic heroic poses",
-      "Printing only text with no images at all",
+      "Replacing press photographs with typeset slogans",
       "Avoiding photographs and newspapers as source material",
       "Cutting the illustrated press against itself"
      ],
@@ -8598,7 +8614,7 @@
       "Anti-colonial and anti-fascist politics in Egypt and the Caribbean",
       "Pure decoration for department store windows",
       "Support for European colonial exhibitions and missions",
-      "Rejection of dream and desire in all work"
+      "A programme to replace dream imagery with documentary realism"
      ],
      "answerIndex": 0,
      "explanation": "Exile and anti-colonial thought remade it.",
@@ -8615,7 +8631,7 @@
       "Ended primitivist collecting among Paris Surrealists",
       "Returned objects to makers with full payment",
       "Repeated taking even amid anti-colonial positions",
-      "Had no relation to colonial routes or dealers"
+      "Bypassed colonial dealers through direct artist exchanges"
      ],
      "answerIndex": 2,
      "explanation": "Both records stand together.",
@@ -9420,30 +9436,34 @@
    "visuals": [
     {
      "kind": "image",
-     "spec": "Marcel Breuer tubular-steel chair, 1925–28, and Bauhaus weaving by Anni Albers or Gunta Stölzl; Breuer (d.1981), Albers (d.1994), and Stölzl (d.1983) are in copyright, so describe and link the chair and weaving with production and price data, or use an original diagram of the prototype-to-production claim",
+     "spec": "Text-only image study — no image is reproduced on this page. Marcel Breuer, Wassily chair, 1925, tubular steel and fabric, San Francisco Museum of Modern Art (96.590). Inspect it at the linked record: bent tube as structure, slung planes as seat and back. Bauhaus weaving by Anni Albers and Gunta Stölzl belongs to the same workshop system; this link covers the chair only, so name a specific weaving and its holder separately if you write about one.",
      "role": "prototype for industry, read with price and production",
-     "altDraft": "Description: a chair of bent tubular steel with fabric seat and back",
-     "captionDraft": "Breuer's tubular-steel chair (1925–28) was a prototype claim about industry: bent tube and fabric meant for manufacture, not only a silhouette.",
+     "altDraft": "Link card for Marcel Breuer's Wassily chair at SFMOMA; no image is shown here.",
+     "captionDraft": "Marcel Breuer, Wassily chair (1925), tubular steel and fabric, SFMOMA: workshop design as a system of parts.",
      "rightsNote": "In copyright for the named designers; describe and link, or use an original diagram. A Kandinsky or Klee print is a different work and must not be shown under a Breuer-chair caption.",
      "imageQuery": "Bauhaus chair museum collection Breuer",
-     "substitution": "Substitution rule: no Kandinsky or Klee print stands in for the chair. If Bauhaus form teaching is shown separately, it is a separate visual captioned as that print; the chair and weaving are described and linked with production data."
+     "substitution": "Substitution rule: no Kandinsky or Klee print stands in for the chair. If Bauhaus form teaching is shown separately, it is a separate visual captioned as that print; the chair and weaving are described and linked with production data.",
+     "holderName": "San Francisco Museum of Modern Art",
+     "holderUrl": "https://www.sfmoma.org/artwork/96.590/"
     },
     {
      "kind": "image",
-     "spec": "Gerrit Rietveld Red and Blue Chair, 1917–23; Rietveld (d.1964) is in copyright in life-plus-70 jurisdictions, so describe and link the chair with client and price context",
+     "spec": "Text-only image study — no image is reproduced on this page. Gerrit Rietveld, Red Blue Chair, designed 1918, painted wood, Museum of Modern Art, New York (487.1953); the red-blue-yellow-black colour scheme dates to about 1923. Inspect it at the linked record and ask who could afford, sit in, and maintain it — client and price are part of the design evidence.",
      "role": "Neo-Plastic relations in furniture",
-     "altDraft": "Description: a chair of black lines with red and blue planes",
-     "captionDraft": "Rietveld's Red and Blue Chair (1917–23) builds Neo-Plastic relations of line and plane into furniture, at bespoke rather than mass-market cost.",
+     "altDraft": "Link card for Gerrit Rietveld's Red Blue Chair at the Museum of Modern Art; no image is shown here.",
+     "captionDraft": "Gerrit Rietveld, Red Blue Chair (designed 1918, colour scheme c. 1923), painted wood, Museum of Modern Art: planes and lines, priced for a client.",
      "rightsNote": "In copyright; describe and link. A Mondrian painting is a different work and must not be shown under a Rietveld-chair caption.",
      "imageQuery": "Rietveld Red Blue Chair museum",
-     "substitution": "Substitution rule: no Mondrian painting stands in for the chair. If Neo-Plastic relations are shown separately, the painting is a separate visual captioned as that painting; the chair is described with client and price context."
+     "substitution": "Substitution rule: no Mondrian painting stands in for the chair. If Neo-Plastic relations are shown separately, the painting is a separate visual captioned as that painting; the chair is described with client and price context.",
+     "holderName": "The Museum of Modern Art",
+     "holderUrl": "https://www.moma.org/collection/works/4044"
     },
     {
      "kind": "image",
-     "spec": "El Lissitzky, Beat the Whites with the Red Wedge, 1919 poster; Lissitzky d.1941, public-domain candidate",
+     "spec": "Text-only image study — no image is reproduced on this page. El Lissitzky, Beat the Whites with the Red Wedge, 1919 poster; Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "constructivist poster and civil war address",
-     "altDraft": "A red triangle drives into a white circle on a poster",
-     "captionDraft": "Geometry becomes political address for mass literacy and war.",
+     "altDraft": "No image is shown for this study. A red triangle drives into a white circle on a poster",
+     "captionDraft": "Text-only study: Geometry becomes political address for mass literacy and war.",
      "rightsNote": "PD in life+70; verify photograph licence.",
      "imageQuery": "Lissitzky Red Wedge poster public domain"
     },
@@ -9560,8 +9580,8 @@
      "question": "Bauhaus prototypes such as Breuer chairs were aimed at:",
      "options": [
       "Industrial manufacture beyond the workshop",
-      "Stage scenery never meant for daily use",
-      "Unique handcraft for one royal patron only",
+      "Temporary sets for experimental theatre",
+      "Bespoke furnishings for royal residences",
       "Copying medieval furniture in solid oak"
      ],
      "answerIndex": 0,
@@ -9596,7 +9616,7 @@
       "Luxury jewellery for export to Paris shops",
       "Academic history scenes for the imperial court",
       "Posters, books, textiles, and workers' clubs",
-      "Only easel paintings for private collectors"
+      "Easel paintings for private collectors’ salons"
      ],
      "answerIndex": 2,
      "explanation": "Useful design for a new society.",
@@ -9610,7 +9630,7 @@
     {
      "question": "Women at the Bauhaus were steered toward weaving despite:",
      "options": [
-      "A rule that no women could enrol at all",
+      "An admissions rule reserving places for men",
       "Weaving being closed to women as a workshop",
       "Textiles counting as minor work beside painting",
       "Formal claims of equality in the school"
@@ -9628,7 +9648,7 @@
      "question": "Nazi closure and Stalinist doctrine show that programmes were bent by:",
      "options": [
       "State power, not style preference alone",
-      "Journal editors refusing all illustrations",
+      "Design journals switching to text-based reviews",
       "A sudden lack of tubular steel in Europe",
       "Local taste in Weimar, Dessau, and Moscow changing"
      ],
@@ -10430,32 +10450,34 @@
    "visuals": [
     {
      "kind": "image",
-     "spec": "Abanindranath Tagore wash painting, c.1905-10; Tagore d.1951, life+70 clear in many jurisdictions, verify Indian law and holder terms",
+     "spec": "Text-only image study — no image is reproduced on this page. Abanindranath Tagore wash painting, c.1905-10; Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "Bengal School wash and nation",
-     "altDraft": "A veiled female figure in pale wash holding objects",
-     "captionDraft": "Bharat Mata made nation visible in wash, not academic oil.",
+     "altDraft": "No image is shown for this study. A veiled female figure in pale wash holding objects",
+     "captionDraft": "Text-only study: Bharat Mata made nation visible in wash, not academic oil.",
      "rightsNote": "Verify per jurisdiction and photograph licence before use.",
      "imageQuery": "Abanindranath Tagore Bharat Mata wash painting museum",
      "substitution": "Substitution if clearance fails: describe-and-link Tagore and show a verified cleared Sher-Gil (d.1941) record instead; any substitute shown is a separate visual with its own caption and purpose, never under the described work's caption."
     },
     {
      "kind": "image",
-     "spec": "Amrita Sher-Gil, Three Girls or Village Scene, 1935-38; Sher-Gil d.1941, public-domain candidate",
+     "spec": "Text-only image study — no image is reproduced on this page. Amrita Sher-Gil, Three Girls or Village Scene, 1935-38; Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "modernist simplification and village life",
-     "altDraft": "Three seated girls in bright saris against a flat ground",
-     "captionDraft": "Sher-Gil joins Paris training to Indian rural subjects.",
+     "altDraft": "No image is shown for this study. Three seated girls in bright saris against a flat ground",
+     "captionDraft": "Text-only study: Sher-Gil joins Paris training to Indian rural subjects.",
      "rightsNote": "PD in life+70; verify holder image terms.",
      "imageQuery": "Amrita Sher-Gil Three Girls museum"
     },
     {
      "kind": "image",
-     "spec": "Xu Beihong ink horse or history painting study, 1930s; Xu d.1953, verify; Lin Fengmian d.1991 describe-and-link",
+     "spec": "Text-only image study — no image is reproduced on this page. Xu Beihong, Heavenly Horse, dated 1942, hanging scroll, ink on paper, Metropolitan Museum of Art (2005.509.15). Inspect it at the linked record: ink modelling of a rearing horse carries a modern national symbol in a traditional scroll format. Note the date is 1942, wartime, not the 1930s.",
      "role": "academic realism and ink in China",
-     "altDraft": "A galloping horse in ink with muscular anatomy",
-     "captionDraft": "Xu joined academic anatomy to ink for national renewal.",
+     "altDraft": "Link card for Xu Beihong's Heavenly Horse at the Metropolitan Museum of Art; no image is shown here.",
+     "captionDraft": "Xu Beihong, Heavenly Horse (1942), hanging scroll, ink on paper, Metropolitan Museum of Art: ink tradition under wartime pressure.",
      "rightsNote": "Verify per work; Lin Fengmian in copyright, describe-and-link.",
      "imageQuery": "Xu Beihong horse ink painting museum",
-     "substitution": "Substitution listed: Xu Beihong cleared candidate carries the China case; Lin Fengmian described and linked, never faked; any substitute shown is a separate visual with its own caption and purpose, never under the described work's caption."
+     "substitution": "Substitution listed: Xu Beihong cleared candidate carries the China case; Lin Fengmian described and linked, never faked; any substitute shown is a separate visual with its own caption and purpose, never under the described work's caption.",
+     "holderName": "The Metropolitan Museum of Art",
+     "holderUrl": "https://www.metmuseum.org/art/collection/search/72778"
     },
     {
      "kind": "diagram",
@@ -10555,7 +10577,7 @@
       "Colonial academic oil conventions in art schools",
       "Contact with Japanese art, teachers, and techniques",
       "Exhibition of paintings on walls in Calcutta",
-      "All use of Indian myth or history as subject"
+      "The revival of Indian epic and historical subjects"
      ],
      "answerIndex": 0,
      "explanation": "Medium was a national argument.",
@@ -10571,7 +10593,7 @@
      "options": [
       "A monopoly on selling prints to foreign tourists",
       "Recognition by European academies and salons in Paris",
-      "Permission to use colour in any painting at all",
+      "Exclusive licences to import European pigments",
       "State exhibition space and institutional support"
      ],
      "answerIndex": 3,
@@ -10587,7 +10609,7 @@
      "question": "Xu Beihong's academic realism served:",
      "options": [
       "Pure decoration for Shanghai calendar posters",
-      "Colonial administration in British India only",
+      "British colonial education in India",
       "A rejection of drawing in favour of chance",
       "National renewal in Republican China"
      ],
@@ -10603,7 +10625,7 @@
     {
      "question": "Korean modern painting under colonial rule must be read for:",
      "options": [
-      "Style resemblance to Paris with no institutions",
+      "Direct Parisian training inferred from brushwork",
       "A complete absence of ink tradition after 1910",
       "Freedom from imperial framing in official exhibitions",
       "Academy, exhibition categories, and censorship together"
@@ -10637,7 +10659,7 @@
     {
      "question": "Comparing Asian modernisms should start with:",
      "options": [
-      "Surface resemblance to European movements alone",
+      "Ranking works by fidelity to European stylistic models",
       "Later market prices in London and New York",
       "Institution, medium, subject, and public together",
       "Whether artists travelled and studied outside Asia"
@@ -11424,34 +11446,38 @@
    "visuals": [
     {
      "kind": "image",
-     "spec": "DESCRIBE-AND-LINK, no image reproduced: Aaron Douglas mural, Aspects of Negro Life, 1934, Schomburg Center, New York. Silhouetted figures, concentric light, African and Egyptian motifs; link to NYPL page.",
+     "spec": "Text-only image study — no image is reproduced on this page. Aaron Douglas, Aspects of Negro Life, 1934, four mural panels painted for the Schomburg Center for Research in Black Culture, New York, under the Public Works of Art Project. The linked NYPL page discusses the murals in the Schomburg reading room: silhouetted figures, concentric bands of light, African and Egyptian motifs.",
      "role": "Harlem mural, migration, silhouette system",
-     "altDraft": "Description: silhouetted figures in bands of blue and gold light",
-     "captionDraft": "Aaron Douglas's Aspects of Negro Life (1934) uses silhouetted figures and concentric light to picture migration and Black history on a library wall.",
+     "altDraft": "Link card for Aaron Douglas's Aspects of Negro Life murals via NYPL; no image is shown here.",
+     "captionDraft": "Aaron Douglas, Aspects of Negro Life (1934), murals at the Schomburg Center, New York: silhouette, light, and diasporic history on a public wall.",
      "rightsNote": "In copyright; describe-and-link only.",
      "imageQuery": "NYPL Aaron Douglas Aspects of Negro Life",
      "substitution": "Substitution rule: a Mokhtar monument photograph or the silhouette-system diagram, if shown, is a separate visual with its own caption; Douglas, Fuller (d.1968), Savage (d.1962), and Sekoto (d.1993) are described and linked.",
-     "rightsFlag": "describe-and-link: in-copyright or protocol-restricted, no image reproduced"
+     "rightsFlag": "describe-and-link: in-copyright or protocol-restricted, no image reproduced",
+     "holderName": "New York Public Library",
+     "holderUrl": "https://www.nypl.org/blog/2024/05/09/exploring-harlem-renaissance-through-nypls-collections"
     },
     {
      "kind": "image",
-     "spec": "Mahmoud Mokhtar, Egypt's Awakening monument, unveiled 1928, Cairo; sculptor d.1934, photograph licence to verify",
+     "spec": "Text-only image study — no image is reproduced on this page. Mahmoud Mokhtar, Egypt's Awakening monument, unveiled 1928, Cairo; Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "national monument and pharaonic reference",
-     "altDraft": "A granite sphinx-like figure and standing woman monument",
-     "captionDraft": "Mokhtar joins pharaonic reference to modern Egyptian nationhood.",
+     "altDraft": "No image is shown for this study. A granite sphinx-like figure and standing woman monument",
+     "captionDraft": "Text-only study: Mokhtar joins pharaonic reference to modern Egyptian nationhood.",
      "rightsNote": "PD sculptor in life+70; photograph must be CC0/CC BY verified.",
      "imageQuery": "Mokhtar Egypt Awakening statue public domain photograph",
      "substitution": "Substitution if no cleared photo: describe-and-link a museum page and use the institutions diagram; no unverified photo; any substitute shown is a separate visual with its own caption and purpose, never under the described work's caption."
     },
     {
      "kind": "image",
-     "spec": "Harlem Renaissance journal cover or print, 1920s, with named artist and verified rights per work; Aaron Douglas covers are in copyright (d.1979) and are describe-and-link only",
+     "spec": "Text-only image study — no image is reproduced on this page. Aaron Douglas, cover for Opportunity magazine, June 1926, relief print, Spencer Museum of Art, University of Kansas. Inspect it at the linked record: a journal cover is a public, reproducible image, made with poet Langston Hughes's circle for a Black readership — circulation is part of the work.",
      "role": "publishing as visual institution",
-     "altDraft": "A magazine cover with bold silhouetted figures and lettering",
-     "captionDraft": "Journals carried Black modern images to wide publics.",
+     "altDraft": "Link card for Aaron Douglas's 1926 Opportunity cover at the Spencer Museum of Art; no image is shown here.",
+     "captionDraft": "Aaron Douglas, Opportunity magazine cover (June 1926), relief print, Spencer Museum of Art: print circulation as modernist public.",
      "rightsNote": "Verify artist death date and US publication status per cover.",
      "imageQuery": "Harlem Renaissance journal cover 1920s library record",
-     "substitution": "Substitution rule: use only a verified public-domain cover as a separate visual with its own caption; otherwise describe the journal and link a library record. No Douglas cover is presented as public domain."
+     "substitution": "Substitution rule: use only a verified public-domain cover as a separate visual with its own caption; otherwise describe the journal and link a library record. No Douglas cover is presented as public domain.",
+     "holderName": "Spencer Museum of Art",
+     "holderUrl": "https://spencerart.ku.edu/art/collections-online/object/21892"
     },
     {
      "kind": "diagram",
@@ -11549,9 +11575,9 @@
      "question": "Harlem Renaissance visual art was inseparable from:",
      "options": [
       "Journals, theatre, music, and publishing networks",
-      "A single state academy controlling all exhibitions",
+      "A state academy licensing exhibitions in Harlem",
       "Colonial exhibitions staged in Paris and Brussels",
-      "Rejection of African heritage by every artist"
+      "A collective campaign to abandon African visual traditions"
      ],
      "answerIndex": 0,
      "explanation": "Image and publishing together.",
@@ -11583,9 +11609,9 @@
      "question": "Négritude affirmed Black cultural value against:",
      "options": [
       "French colonial assimilation in Paris and empire",
-      "Surrealist method in every Caribbean painting",
+      "The spread of Surrealist techniques in Caribbean art",
       "Egyptian national sculpture after independence in 1922",
-      "All use of French language by Black writers"
+      "The choice of French as a literary language by Black poets"
      ],
      "answerIndex": 0,
      "explanation": "Anti-colonial programme, debated since.",
@@ -11599,7 +11625,7 @@
     {
      "question": "Mokhtar's pharaonic reference is best read as:",
      "options": [
-      "Medieval revival with no modern public at all",
+      "A revival of medieval sculpture for religious patrons",
       "European primitivist borrowing from ancient Egypt",
       "A copy made for a colonial exhibition in Paris",
       "Egyptian nation building by an Egyptian sculptor"
@@ -11634,8 +11660,8 @@
      "question": "Holding these scenes in one frame requires:",
      "options": [
       "Shared questions, different institutions and publics",
-      "Treating Paris as the origin of every scene",
-      "Claiming one shared style across all of them",
+      "Tracing their beginnings to a common Parisian school",
+      "Tracing a shared visual style from Harlem to Cairo",
       "Setting race, nation, and colonial power aside"
      ],
      "answerIndex": 0,
@@ -12444,35 +12470,41 @@
    "visuals": [
     {
      "kind": "image",
-     "spec": "DESCRIBE-AND-LINK, no image reproduced: Diego Rivera, History of Mexico mural, National Palace, Mexico City, 1929-35. Crowded historical bands from pre-Hispanic world to revolution; link to museum or government page. Rivera d.1957, Mexican term life+100.",
+     "spec": "Text-only image study — no image is reproduced on this page. Diego Rivera, History of Mexico, 1929–35, mural in the National Palace, Mexico City. The linked Open University page reproduces and discusses the mural: crowded historical bands run from the pre-Hispanic world to the revolution on a government wall, so patron and site are part of the argument.",
      "role": "state wall and didactic history",
-     "altDraft": "Description: a vast stairwell mural with crowded bands of Mexican history",
-     "captionDraft": "Rivera's wall teaches national history to everyone who passes.",
+     "altDraft": "Link card for Diego Rivera's History of Mexico mural via The Open University; no image is shown here.",
+     "captionDraft": "Diego Rivera, History of Mexico (1929–35), National Palace, Mexico City: state wall, crowded historical bands.",
      "rightsNote": "In copyright; describe-and-link only.",
      "imageQuery": "Rivera National Palace mural museum page",
      "substitution": "Substitution rule: an original wall-and-public diagram carries the site argument as a separate visual; Rivera, Siqueiros (d.1974), Tarsila (d.1973), and Orozco (d.1949, still in copyright under Mexico's life-plus-100 term) are described and linked, not shown as cleared substitutes.",
-     "rightsFlag": "describe-and-link: in-copyright or protocol-restricted, no image reproduced"
+     "rightsFlag": "describe-and-link: in-copyright or protocol-restricted, no image reproduced",
+     "holderName": "The Open University",
+     "holderUrl": "https://www.open.edu/openlearn/history-the-arts/art-and-the-mexican-revolution/content-section-2"
     },
     {
      "kind": "image",
-     "spec": "José Clemente Orozco mural detail, Hospicio Cabañas, Guadalajara, 1936–39; Orozco (d.1949) remains in copyright under Mexico's life-plus-100 term, so describe and link unless a specific licence is verified",
+     "spec": "Text-only image study — no image is reproduced on this page. José Clemente Orozco, murals of the Hospicio Cabañas, Guadalajara, 1936–39, including El Hombre de Fuego (Man of Fire) in the dome. The linked UNESCO page documents the building and its murals: a former hospice turned into a public argument about conquest, charity, and modern Mexico.",
      "role": "sceptical muralism and fire imagery",
-     "altDraft": "A domed mural with a figure surrounded by flames",
-     "captionDraft": "Orozco doubts heroes where Rivera narrates progress.",
+     "altDraft": "Link card for Orozco's Hospicio Cabañas murals via UNESCO; no image is shown here.",
+     "captionDraft": "José Clemente Orozco, Hospicio Cabañas murals (1936–39), Guadalajara: dome, fire, and institutional history.",
      "rightsNote": "In copyright under Mexico's life-plus-100 term; describe and link unless a specific licence is verified.",
      "imageQuery": "Orozco Hospicio Cabanas mural photograph",
-     "substitution": "Substitution rule: describe and link Orozco and carry the unit with the diagram; no other muralist's work is shown under an Orozco caption."
+     "substitution": "Substitution rule: describe and link Orozco and carry the unit with the diagram; no other muralist's work is shown under an Orozco caption.",
+     "holderName": "UNESCO World Heritage Centre",
+     "holderUrl": "https://whc.unesco.org/en/list/815"
     },
     {
      "kind": "image",
-     "spec": "DESCRIBE-AND-LINK, no image reproduced: Tarsila do Amaral, Abaporu, 1928, MALBA Buenos Aires. A seated figure with huge foot and small head beside a cactus; link to museum page.",
+     "spec": "Text-only image study — no image is reproduced on this page. Tarsila do Amaral, Abaporu, 1928, oil on canvas, MALBA, Buenos Aires (2003.33). Inspect it at the linked record: a seated figure with a huge foot and small head beside a cactus, painted as a birthday gift and soon a manifesto image for Brazilian modernism's 'anthropophagy'.",
      "role": "Brazilian modernismo and anthropophagy emblem",
-     "altDraft": "Description: a seated figure with an oversized foot beside a cactus",
-     "captionDraft": "Abaporu became an emblem of devouring Europe to make Brazil modern.",
+     "altDraft": "Link card for Tarsila do Amaral's Abaporu at MALBA; no image is shown here.",
+     "captionDraft": "Tarsila do Amaral, Abaporu (1928), oil on canvas, MALBA: huge foot, small head, manifesto afterlife.",
      "rightsNote": "In copyright (d.1973); describe-and-link only.",
      "imageQuery": "MALBA Tarsila Abaporu collection",
      "substitution": "Substitution listed: original anthropophagy diagram and journal-cover candidate if cleared; painting described, never faked; any substitute shown is a separate visual with its own caption and purpose, never under the described work's caption.",
-     "rightsFlag": "describe-and-link: in-copyright or protocol-restricted, no image reproduced"
+     "rightsFlag": "describe-and-link: in-copyright or protocol-restricted, no image reproduced",
+     "holderName": "MALBA",
+     "holderUrl": "https://coleccion.malba.org.ar/Detail/objects/201"
     },
     {
      "kind": "diagram",
@@ -12586,7 +12618,7 @@
     {
      "question": "Orozco's muralism differs from Rivera's by:",
      "options": [
-      "Refusing all large walls and public buildings",
+      "Favouring private interiors over public commissions",
       "Copying Rivera's bands scene for scene exactly",
       "Scepticism toward heroes, crowds, and promise",
       "Working mainly in small watercolours for journals"
@@ -12638,7 +12670,7 @@
      "question": "A mural's meaning depends on wall and passing public because:",
      "options": [
       "Paint and plaster behaving differently on each wall",
-      "Murals cannot be photographed or described at all",
+      "Fresco pigments resist reproduction in photographs",
       "Ministry, school, and street address different viewers",
       "Iconography mattering less than scale and colour"
      ],
@@ -13457,34 +13489,38 @@
    "visuals": [
     {
      "kind": "image",
-     "spec": "Native flat-style painting on paper, 1920s-30s, museum candidate with tribal attribution and protocol check; artist death date verified per work",
+     "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "market, ceremony, continuity",
-     "altDraft": "A flat detailed painting of dancers in regalia on paper",
-     "captionDraft": "Flat style carried ceremony and daily life to exhibition and market publics.",
+     "altDraft": "No image is shown for this study. A flat detailed painting of dancers in regalia on paper",
+     "captionDraft": "Text-only study: Flat style carried ceremony and daily life to exhibition and market publics.",
      "rightsNote": "CC0 candidate only after protocol screen; sacred content withheld if community guidance requires.",
      "imageQuery": "Smithsonian Open Access Native American painting flat style",
      "substitution": "Substitution rule: if protocol or rights unclear, describe-and-link a tribal or museum page and show the protocol diagram; never substitute a generic Native image; any substitute shown is a separate visual with its own caption and purpose, never under the described work's caption."
     },
     {
      "kind": "image",
-     "spec": "DESCRIBE-AND-LINK, no image reproduced without verified clearance: Albert Namatjira watercolour landscape, Central Australia, 1930s-40s. Pale ranges, white-trunked gums, clear light; link to holding museum. Namatjira d.1959.",
+     "spec": "Text-only image study — no image is reproduced on this page. Albert Namatjira (Western Arrarnta), Central Australia, MacDonnell Ranges, 1958, watercolour over pencil, National Gallery of Victoria, Melbourne (2022.225). Inspect it at the linked record: pale ranges and white-trunked gums painted on his own Country, in a medium and market shaped by the Hermannsburg mission. Note this example is dated 1958, late in his life.",
      "role": "landscape success under restriction",
-     "altDraft": "Description: pale mountain ranges and white gum trees in clear light",
-     "captionDraft": "Namatjira sold widely while denied citizenship most of his life.",
+     "altDraft": "Link card for Albert Namatjira's Central Australia, MacDonnell Ranges at the National Gallery of Victoria; no image is shown here.",
+     "captionDraft": "Albert Namatjira, Central Australia, MacDonnell Ranges (1958), watercolour, National Gallery of Victoria: Country, mission, and market in one landscape.",
      "rightsNote": "In copyright in life+70 (d.1959); describe-and-link.",
      "imageQuery": "Namatjira watercolour museum collection",
      "substitution": "Substitution listed: original restriction-and-market diagram carries the case; painting described with Arrernte context, never faked; any substitute shown is a separate visual with its own caption and purpose, never under the described work's caption.",
-     "rightsFlag": "describe-and-link: in-copyright or protocol-restricted, no image reproduced"
+     "rightsFlag": "describe-and-link: in-copyright or protocol-restricted, no image reproduced",
+     "holderName": "National Gallery of Victoria",
+     "holderUrl": "https://www.ngv.vic.gov.au/explore/collection/work/148799/"
     },
     {
      "kind": "image",
-     "spec": "Wharenui carved post or interior, photograph only with iwi and holder permission verified; otherwise describe-and-link",
+     "spec": "Text-only image study — no image is reproduced on this page. Te Hono ki Hawaiki, the contemporary wharenui (meeting house) of Rongomaraeroa, the marae inside the Museum of New Zealand Te Papa Tongarewa, Wellington, opened 1997, made under master carver Cliff Whiting with about forty carvers. The linked Te Papa page names its parts — tekoteko, maihi, amo, tāhuhu, heke, poupou — and explains the carved and painted manufactured timber. This is a living meeting house cared for in partnership with iwi, not a historic interior photographed without permission; older wharenui belong to their iwi and hapū, and their images are not generic illustrations.",
      "role": "genealogy in carved form",
-     "altDraft": "Description: carved ancestral figures and painted patterns inside a meeting house",
-     "captionDraft": "Carving is genealogy and claim, not decoration alone.",
+     "altDraft": "Link card for Te Hono ki Hawaiki wharenui at Te Papa; no image is shown here.",
+     "captionDraft": "Te Hono ki Hawaiki (opened 1997), contemporary wharenui at Te Papa, Wellington: a living meeting house, named parts, iwi partnership.",
      "rightsNote": "Protocol and photograph rights both required; withhold if either unclear.",
      "imageQuery": "wharenui carving museum Māori meeting house",
-     "substitution": "Substitution rule: describe-and-link an iwi or museum page; diagram explains pou, tekoteko, and tukutuku roles in abstract form; any substitute shown is a separate visual with its own caption and purpose, never under the described work's caption."
+     "substitution": "Substitution rule: describe-and-link an iwi or museum page; diagram explains pou, tekoteko, and tukutuku roles in abstract form; any substitute shown is a separate visual with its own caption and purpose, never under the described work's caption.",
+     "holderName": "Museum of New Zealand Te Papa Tongarewa",
+     "holderUrl": "https://www.tepapa.govt.nz/about/our-buildings/rongomaraeroa-our-marae/wharenui-te-hono-ki-hawaiki"
     },
     {
      "kind": "diagram",
@@ -13615,8 +13651,8 @@
     {
      "question": "Rotorua School carving training joined:",
      "options": [
-      "State tradition framing to iwi purposes in practice",
-      "A ban on Māori language in all art training",
+      "State definitions of tradition to iwi carving priorities",
+      "Carving instruction to a ban on Māori terminology",
       "European academic life drawing as sole subject",
       "Separation from wharenui commissions and iwi patronage"
      ],
@@ -13633,9 +13669,9 @@
      "question": "Protocol screens before image use exist because:",
      "options": [
       "Restricted knowledge may require withholding cleared images",
-      "Artists never publish views about their own work",
-      "Copyright clearance settling every question of showing",
-      "Museums holding no Indigenous objects or records"
+      "Artists’ published statements expire with exhibition loans",
+      "Copyright permission also grants cultural authority to display",
+      "Museums lack custody of Indigenous objects and their records"
      ],
      "answerIndex": 0,
      "explanation": "Rights and protocol are separate gates.",
@@ -13649,10 +13685,10 @@
     {
      "question": "Pacific barkcloth and carving under mission and plantation regimes:",
      "options": [
-      "Ended at contact and never changed afterward",
-      "Lost all genealogy and rank meaning for viewers",
+      "Ceased with the arrival of European missionaries",
+      "Replaced signs of rank and descent with trade marks",
       "Continued and changed with materials and demand",
-      "Were made only for distant museums from the start"
+      "Originated as commissions for European museums"
      ],
      "answerIndex": 2,
      "explanation": "Continuity through adaptation.",
@@ -13666,10 +13702,10 @@
     {
      "question": "Adaptation, resistance, and continuity in one work:",
      "options": [
-      "Matter only when white critics name them so",
+      "Require endorsement by settler art critics",
       "Can coexist, each needing separate evidence",
-      "Cannot coexist; only one label may ever apply",
-      "Are proved by market price alone in every case"
+      "Represent mutually exclusive artistic strategies",
+      "Can be inferred from rising auction prices"
      ],
      "answerIndex": 1,
      "explanation": "State evidence for each word.",
@@ -14441,21 +14477,23 @@
    "visuals": [
     {
      "kind": "image",
-     "spec": "DESCRIBE-AND-LINK, no image reproduced: John Heartfield, AIZ photomontage such as Adolf the Superman, 1932. Hitler figure with coins in throat, caption attacking money behind fascism; link to museum page. Heartfield d.1968.",
+     "spec": "Text-only image study — no image is reproduced on this page. John Heartfield, Adolf, der Übermensch. Schluckt Gold und redet Blech (Adolf, the Superman. Swallows gold and spouts rubbish), 1932, photomontage published in the Arbeiter-Illustrierte-Zeitung (AIZ). Inspect it at the linked IVAM record: X-ray throat full of coins, caption doing the accusing — magazine page as weapon.",
      "role": "montage, caption, newsstand address",
-     "altDraft": "Description: a speaking Hitler figure with gold coins visible in his throat",
-     "captionDraft": "Heartfield's caption and juxtaposition argue at newsstand speed.",
+     "altDraft": "Link card for John Heartfield's Adolf, the Superman photomontage at IVAM; no image is shown here.",
+     "captionDraft": "John Heartfield, Adolf, the Superman. Swallows gold and spouts rubbish (1932), AIZ photomontage: caption and X-ray as argument.",
      "rightsNote": "In copyright; describe-and-link only.",
      "imageQuery": "Heartfield Adolf Superman AIZ museum",
      "substitution": "Substitution rule: a public-domain FSA photograph and the original montage-mechanism diagram carry method as separate visuals with their own captions; Heartfield (d.1968) and Rodchenko (d.1956, still in copyright in life-plus-70 jurisdictions) are described and linked unless a specific licence is verified.",
-     "rightsFlag": "describe-and-link: in-copyright or protocol-restricted, no image reproduced"
+     "rightsFlag": "describe-and-link: in-copyright or protocol-restricted, no image reproduced",
+     "holderName": "Institut Valencià d’Art Modern",
+     "holderUrl": "https://ivam.es/en/artwork/adolf-der-ubermensch-schluckt-gold-und-redet-blech/d8c50588-ea2f-4565-af1a-d6efbdb01c02/"
     },
     {
      "kind": "image",
-     "spec": "Dorothea Lange, Migrant Mother, 1936, FSA, Library of Congress; US government work, public domain",
+     "spec": "Text-only image study — no image is reproduced on this page. Dorothea Lange, Migrant Mother, 1936, FSA, Library of Congress; US government work, public domain Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "documentary icon, crop, caption, file",
-     "altDraft": "A mother with hand to chin and two children turned away",
-     "captionDraft": "The icon survives through crop, caption, and repetition from a sequence.",
+     "altDraft": "No image is shown for this study. A mother with hand to chin and two children turned away",
+     "captionDraft": "Text-only study: The icon survives through crop, caption, and repetition from a sequence.",
      "rightsNote": "Public domain US government work; verify LOC record.",
      "imageQuery": "Library of Congress Lange Migrant Mother FSA"
     },
@@ -14564,9 +14602,9 @@
      "question": "Heartfield's montage argument depends on:",
      "options": [
       "A single untouched press photograph, without text",
-      "Readers ignoring text and reading faces only",
+      "Readers inferring the satire from facial expressions",
       "Juxtaposition plus caption plus magazine venue",
-      "Oil technique and Salon exhibition, taken alone"
+      "Oil painting techniques and display at the Salon"
      ],
      "answerIndex": 2,
      "explanation": "Remove one element, claim weakens.",
@@ -14599,8 +14637,8 @@
      "options": [
       "Shaped by scripts, captions, and file selection",
       "Unedited truth passing straight to newspapers",
-      "Confined to photographers' private albums only",
-      "Made without any state purpose or public in mind"
+      "Organized for photographers' private portfolios",
+      "Produced independently of government policy goals"
      ],
      "answerIndex": 0,
      "explanation": "State file, public persuasion.",
@@ -14614,10 +14652,10 @@
     {
      "question": "Migrant Mother's contact sequence teaches that icons are:",
      "options": [
-      "Always the first frame a photographer exposes",
+      "Typically drawn from the opening exposure",
       "Free of race, gender, and deservingness frames",
       "Selected through crop, caption, and repetition",
-      "Found complete with no editorial choice involved"
+      "Recognised in the field before editorial selection"
      ],
      "answerIndex": 2,
      "explanation": "The contact sequence shows selection at work: Lange's icon emerged through framing choices, cropping, captioning, and repetition, not as a single found frame.",
@@ -14631,9 +14669,9 @@
     {
      "question": "Soviet montage editing produces meaning by:",
      "options": [
-      "Painted sets borrowed from German theatre only",
+      "Distorted sets modeled on German stage design",
       "Collision of shots, beyond either shot alone",
-      "Newsreel selection of crowds and enemies only",
+      "Choosing newsreel subjects for their dramatic appeal",
       "Long takes that preserve continuous real time"
      ],
      "answerIndex": 1,
@@ -15460,34 +15498,38 @@
    "visuals": [
     {
      "kind": "image",
-     "spec": "DESCRIBE-AND-LINK, no image reproduced: Pablo Picasso, Guernica, 1937, Museo Reina Sofía, Madrid. Huge grey canvas, screaming mother, bull, wounded horse, lamp, broken bodies; link to museum page. Picasso d.1973.",
+     "spec": "Text-only image study — no image is reproduced on this page. Pablo Picasso, Guernica, 1937, oil on canvas, Museo Reina Sofía, Madrid. Inspect it at the museum's linked Guernica site: huge grey canvas, screaming mother, bull, wounded horse, lamp, broken bodies — painted for the Spanish Republic's pavilion after the bombing of Gernika.",
      "role": "witness without heroic battle narrative",
-     "altDraft": "Description: a huge grey mural of screaming, broken figures, bull, and horse",
-     "captionDraft": "Guernica answers a named bombing; it is not a generic war scene.",
+     "altDraft": "Link card for Picasso's Guernica at Museo Reina Sofía; no image is shown here.",
+     "captionDraft": "Pablo Picasso, Guernica (1937), oil on canvas, Museo Reina Sofía: grey scale, broken bodies, pavilion politics.",
      "rightsNote": "In copyright; describe-and-link only, no traced substitute.",
      "imageQuery": "Museo Reina Sofia Guernica Picasso collection",
      "substitution": "Substitution rule: the original composition diagram in abstract zones carries structure as a separate visual; Guernica is described and linked, and no FSA photograph or poster is shown under its caption.",
-     "rightsFlag": "describe-and-link: in-copyright or protocol-restricted, no image reproduced"
+     "rightsFlag": "describe-and-link: in-copyright or protocol-restricted, no image reproduced",
+     "holderName": "Museo Nacional Centro de Arte Reina Sofía",
+     "holderUrl": "https://guernica.museoreinasofia.es/en"
     },
     {
      "kind": "image",
-     "spec": "Degenerate Art exhibition installation photograph, Munich 1937, or Great German Art approved work; photograph rights and propaganda framing to verify, caption must name mocking display",
+     "spec": "Text-only image study — no image is reproduced on this page. Degenerate Art exhibition installation photograph, Munich 1937, or Great German Art approved work; Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "policing by exhibition and label",
-     "altDraft": "Description: crowded walls of modern paintings with mocking text labels",
-     "captionDraft": "The regime taught contempt by hanging and labelling.",
+     "altDraft": "No image is shown for this study. Description: crowded walls of modern paintings with mocking text labels",
+     "captionDraft": "Text-only study: The regime taught contempt by hanging and labelling.",
      "rightsNote": "Verify archive licence; never present propaganda photograph as neutral record.",
      "imageQuery": "Entartete Kunst exhibition 1937 photograph archive",
      "substitution": "Substitution rule: if no cleared archive image, use the policing-system diagram and describe-and-link a museum history page; any substitute shown is a separate visual with its own caption and purpose, never under the described work's caption."
     },
     {
      "kind": "image",
-     "spec": "Socialist realist painting or poster, 1930s, candidate with artist death date and state commission verified; many in copyright, describe-and-link unless cleared",
+     "spec": "Text-only image study — no image is reproduced on this page. Aleksandr Deineka, At the Women's Meeting, 1937, oil on canvas, Chelyabinsk State Museum of Fine Arts, painted as a state-sponsored monumental canvas in the year of the Terror. The linked Courtauld page reproduces it in discussion of Christina Kiaer's Collective Body: Aleksandr Deineka at the Limit of Socialist Realism — collective bodies, lyrical scale, and coercion held in one frame. Name the state commission context when you write about it; do not treat socialist realism as a neutral style label.",
      "role": "doctrine, legibility, monopoly patronage",
-     "altDraft": "Description: heroic workers and leader in clear academic style",
-     "captionDraft": "Socialist realism demanded optimistic legibility from 1934.",
+     "altDraft": "Link card for Aleksandr Deineka's At the Women's Meeting via the Courtauld; no image is shown here.",
+     "captionDraft": "Aleksandr Deineka, At the Women's Meeting (1937), oil on canvas, Chelyabinsk State Museum of Fine Arts: socialist realism as state system, not just style.",
      "rightsNote": "Verify per work; describe-and-link in-copyright examples.",
      "imageQuery": "socialist realist poster 1930s museum",
-     "substitution": "Substitution rule: a Lissitzky-era poster, if shown, is a separate visual captioned as avant-garde work before doctrine; the socialist-realist example is described with its commission data and no poster stands in for it."
+     "substitution": "Substitution rule: a Lissitzky-era poster, if shown, is a separate visual captioned as avant-garde work before doctrine; the socialist-realist example is described with its commission data and no poster stands in for it.",
+     "holderName": "Courtauld Institute of Art",
+     "holderUrl": "https://courtauld.ac.uk/whats-on/collective-body-book-launch-and-panel-discussion-on-the-limits-of-socialist-realism-with-author-christina-kiaer-and-maria-mileeva-michal-murawski-alex-potts-and-sarah-wilson/"
     },
     {
      "kind": "diagram",
@@ -15602,9 +15644,9 @@
      "question": "Socialist realism as doctrine combined approved style with:",
      "options": [
       "Monopoly patronage, juries, and punishment for formalism",
-      "Support for abstraction in every Soviet exhibition",
+      "State sponsorship of geometric abstraction in public murals",
       "A ban on depicting workers, farms, and leaders",
-      "Free market competition among private dealers only"
+      "Competitive bidding by private dealers for state commissions"
      ],
      "answerIndex": 0,
      "explanation": "System, not taste alone.",
@@ -15618,8 +15660,8 @@
     {
      "question": "Fascist Italy's art patronage differed from Nazi Germany by:",
      "options": [
-      "Rejecting empire and spectacle in all public art",
-      "Banning classical reference from every monument",
+      "Discouraging imperial imagery in public celebrations",
+      "Prohibiting Roman imperial imagery in public monuments",
       "Adopting socialist realism as the official method",
       "Allowing romanità and some modernist design together"
      ],
@@ -15652,7 +15694,7 @@
     {
      "question": "Guernica's exile at MoMA until 1981 shows that:",
      "options": [
-      "Touring never raised funds or opinion for the Republic",
+      "The painting toured to raise funds for Franco's forces",
       "The work was forgotten until the twenty-first century",
       "Paintings have political lives beyond first exhibition",
       "Franco commissioned it for a Madrid ministry wall"
@@ -15671,7 +15713,7 @@
      "options": [
       "Commission, choice, coercion, and consequence case by case",
       "Later auction price as proof of wartime conduct",
-      "A style label applied uniformly to every artist",
+      "Treating modernist style as proof of political resistance",
       "Nationality as sufficient evidence of loyalty or guilt"
      ],
      "answerIndex": 0,

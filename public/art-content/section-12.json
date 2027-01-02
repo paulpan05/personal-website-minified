@@ -84,11 +84,11 @@
      "heading": "Institutional and historical answers",
      "bullets": [
       {
-       "text": "George Dickie held that an artifact becomes art when someone acting for the artworld in Dickie's early formulation, confers on it the status of candidate for appreciation (the 1984 The Art Circle reformulates the account around artifacts created for presentation to an artworld public within an interlocking system).",
+       "text": "In Dickie's early institutional theory, an artifact becomes art when someone acting on behalf of the artworld confers on it the status of candidate for appreciation. In The Art Circle (1984) he reformulated the account: a work of art is an artifact created to be presented to an artworld public within an interlocking system of roles and practices.",
        "sourceRefs": [
         {
          "source": "dickie-1984",
-         "locator": "institutional theory chapters"
+         "locator": "chapters presenting the reformulated institutional theory"
         }
        ]
       },
@@ -134,11 +134,11 @@
        ]
       },
       {
-       "text": "The art/craft hierarchy that demotes textiles, ceramics, and carving is a historically specific European ranking, not a neutral sorting of objects.",
+       "text": "The hierarchy that ranks painting and sculpture above textiles, ceramics, and carving belongs to a historically specific European system of the arts, not a neutral sorting of objects: Kristeller dates the modern system of the fine arts to the eighteenth century.",
        "sourceRefs": [
         {
-         "source": "nochlin-1971",
-         "locator": "institutional barriers argument"
+         "source": "kristeller-1951",
+         "locator": "argument that the modern system of the fine arts crystallized in the eighteenth century"
         }
        ]
       },
@@ -194,19 +194,23 @@
     },
     {
      "kind": "image",
-     "spec": "CC0/PD candidate only; verify per-image licence and cultural-protocol screen at build; describe-and-link if no cleared image. A readymade-type object photograph only if rights-cleared; otherwise a labelled diagram of a urinal form, never presented as the artwork.",
+     "spec": "Text-only image study — no image is reproduced on this page. Marcel Duchamp, Fountain, 1917: porcelain urinal turned on its back, signed 'R. Mutt', submitted and hidden. The 1917 original is lost; museums display later authorised replicas. Inspect a replica record at the Philadelphia Museum of Art link below.",
      "imageQuery": "Met Open Access readymade Duchamp",
      "role": "Hard case for essentialism",
-     "altDraft": "A plain diagram of a manufactured plumbing fixture with a signature line.",
-     "captionDraft": "The readymade as a test case, described rather than reproduced without rights."
+     "altDraft": "Link card for Duchamp's Fountain replica record at the Philadelphia Museum of Art; no image is shown here.",
+     "captionDraft": "Marcel Duchamp, Fountain (1917, original lost; later authorised replicas): definition tested against a lost original and its replicas.",
+     "holderName": "Philadelphia Museum of Art",
+     "holderUrl": "https://www.philamuseum.org/objects/92488"
     },
     {
      "kind": "image",
-     "spec": "CC0/PD candidate only; verify per-image licence and cultural-protocol screen at build; describe-and-link if no cleared image. Yoruba carved palace door or Chinese handscroll, full view, protocol-screened.",
+     "spec": "Text-only image study — no image is reproduced on this page. Olowe of Ise, Ìlẹ̀kùn ààfin (Ìsẹ̀ palace door), ca. 1904–1910, wood and pigment, Metropolitan Museum of Art (promised gift, on loan, L.2025.4.1; right panel in the Smithsonian National Museum of African Art). Inspect it at the linked Met record: six registers of retainers around a European in a litter, commemorating the Arinjale of Ise welcoming a British delegation.",
      "imageQuery": "Met Open Access Yoruba door carving",
      "role": "Non-Western central case",
-     "altDraft": "A carved wooden door with repeated figures, or a long horizontal scroll painting.",
-     "captionDraft": "A central work from another tradition tests any definition's scope."
+     "altDraft": "Link card for Olowe of Ise's Ìsẹ̀ palace door at the Metropolitan Museum of Art; no image is shown here.",
+     "captionDraft": "Olowe of Ise, Ìlẹ̀kùn ààfin (Ìsẹ̀ palace door) (ca. 1904–1910), wood and pigment, Metropolitan Museum of Art: palace door, named maker and patron, colonial encounter carved in registers.",
+     "holderName": "The Metropolitan Museum of Art",
+     "holderUrl": "https://www.metmuseum.org/art/collection/search/841603"
     }
    ],
    "cards": [
@@ -242,7 +246,7 @@
     },
     {
      "front": "What is Dickie's institutional claim?",
-     "back": "An artifact becomes art when the artworld confers candidate-for-appreciation status on it.",
+     "back": "In early Dickie, an artifact becomes art when the artworld confers candidate-for-appreciation status on it; The Art Circle (1984) reformulates this around presentation to an artworld public.",
      "sourceRefs": [
       {
        "source": "dickie-1984",
@@ -293,7 +297,7 @@
       "Materials used before 1800",
       "The artist's birthplace and training",
       "Ways earlier artworks were regarded",
-      "Ancient Greek practice only"
+      "Ancient Greek standards of beauty"
      ],
      "answerIndex": 2,
      "explanation": "Levinson ties art status to intended regard continuous with past art.",
@@ -308,7 +312,7 @@
      "question": "Danto's indiscernibles show that art status can depend on what?",
      "options": [
       "How long the object took to make",
-      "Chemical analysis of the surface alone",
+      "The chemical composition of the surface",
       "The object's weight and dimensions",
       "Interpretation and art-historical context"
      ],
@@ -324,9 +328,9 @@
     {
      "question": "Weitz's open-concept argument claims what?",
      "options": [
-      "Only museums may ever use the word art",
+      "Museum curators determine the boundaries of art",
       "New work can stretch the concept beyond closed rules",
-      "Definitions of art are wholly useless in practice",
+      "Definitions of art should be discarded by critics",
       "Art has one hidden essence awaiting discovery"
      ],
      "answerIndex": 1,
@@ -341,7 +345,7 @@
     {
      "question": "Dickie's early conferral theory locates art status where?",
      "options": [
-      "In the object's visible beauty for the works discussed",
+      "In the visible beauty of the object's proportions",
       "In status conferred by the artworld (early Dickie)",
       "In the maker's private feelings",
       "In the price achieved at auction"
@@ -360,8 +364,8 @@
      "options": [
       "Enough listed criteria, none required alone",
       "Approval from a museum director",
-      "Beauty above all other criteria on its own terms",
-      "Every listed criterion in every work"
+      "Beauty as a mandatory starting criterion",
+      "A fixed set of jointly necessary criteria"
      ],
      "answerIndex": 0,
      "explanation": "Gaut's cluster needs a sufficient subset, no single criterion being necessary.",
@@ -386,7 +390,7 @@
     }
    ],
    "practice": {
-    "prompt": "Write 600 words: state one definition, apply it to Fountain, a Yoruba palace door, and a sunset, then revise or defend it against the hardest counterexample.",
+    "prompt": "Write 600 words: state one definition of art, apply it to three cases — Marcel Duchamp's Fountain (1917, original lost, known through photographs and later authorised replicas), Olowe of Ise's Ìlẹ̀kùn ààfin (Ìsẹ̀ palace door), ca. 1904–1910, described and linked in the materials below, and a sunset — then revise or defend your definition against the hardest counterexample. Describe each case accurately, with dates and context, before you classify it.",
     "rubric": [
      "Definition stated before cases are discussed",
      "Each case described accurately with dates/context",
@@ -394,7 +398,8 @@
      "Traditions judged by argued criteria, not assumed ones",
      "Conclusion attributes rival positions by name"
     ],
-    "modelAnswer": "Model outline: cluster definition stated; Fountain meets originality/challenge but not skill/beauty; door meets skill/expression/function; sunset excluded as unmade; objection that cluster list is culture-bound answered by revising list openly."
+    "modelAnswer": "Model outline: cluster definition stated; Fountain meets originality/challenge but not skill/beauty; door meets skill/expression/function; sunset excluded as unmade; objection that cluster list is culture-bound answered by revising list openly.",
+    "materials": "Case 2, supplied record: Olowe of Ise (Nigerian, ca. 1873–1938), Ìlẹ̀kùn ààfin (Ìsẹ̀ palace door), ca. 1904–1910, wood and pigment, 217.8 × 65.1 × 10 cm, Metropolitan Museum of Art, promised gift, on loan (L.2025.4.1): https://www.metmuseum.org/art/collection/search/841603 The Met panel is the left panel of the door; the right panel is in the Smithsonian National Museum of African Art. Six superimposed horizontal registers of frontally facing retainers surround a European carried in a litter in profile; together the panels commemorate the Arinjale (king) of Ise welcoming Captain Ambrose's British delegation at the beginning of the twentieth century. Use that record — maker, patron, palace setting, colonial encounter — rather than writing about 'a Yoruba door' in general. Case 1 note: Fountain's 1917 original is lost; photographs and later authorised replicas are what survive, and that loss is part of the case."
    },
    "lecture": {
     "shortBeats": [
@@ -417,7 +422,7 @@
      "Slide: primary-text or case panel for 'Function, craft, and the category problem'; say function does not settle status by itself: a ritual mask and a cathedral altarpiece both served uses beyond display, yet both are studied as art.",
      "Slide: diagram for 'Testing a definition in practice'; say a fair test states the definition, lists clear cases it must include and exclude, then applies it to a borderline case without adjusting the rules mid-test.",
      "Slide: primary-text or case panel for 'Testing a definition in practice'; say if a definition excludes a whole tradition's central works, that is evidence against the definition's scope, not evidence against the tradition.",
-     "Slide: practice brief; say write 600 words: state one definition, apply it to fountain, a yoruba palace door, and a sunset, then revise or defend it against the hardest counterexample.",
+     "Slide: practice brief; say write 600 words: state one definition, apply it to Duchamp's Fountain (1917, original lost), Olowe of Ise's Ìsẹ̀ palace door (ca. 1904–1910, linked in the materials), and a sunset, then revise or defend it against the hardest counterexample.",
      "Slide: rubric and model outline; say judge the argument against stated criteria, not taste alone.",
      "Slide: open questions; say name what evidence would change your reading.",
      "Slide: Four overlapping circles for the definition families with Fountain among them — running one object through all four to see what each asks",
@@ -426,6 +431,9 @@
      "Slide: Two identical boxes, shop and gallery — a difference in status must rest on something looking cannot find",
      "Slide: Sunset and chair placed at the overlap edges — excluding each one requires a different reason",
      "Slide: A draft sentence checked against its cited author — sources confirm claims and facts, while arguments still need testing",
+     "Slide: Palace door panel with six registers and contrasting figure orientations; say the arrangement supports a claim about skill while the commemorative meaning requires context",
+     "Slide: Comparison table for Fountain in 1917 and later authorised replicas; say originality can attach to Duchamp's intervention while intellectual challenge survives in a replica",
+     "Slide: Worksheet pairing beauty, skill, and intellectual challenge for a sunset; say a maker can become necessary through the combinations a cluster rule permits",
      "Slide: summary map; say restate each position with its author's name attached."
     ],
     "deepScript": [
@@ -590,7 +598,7 @@
       ]
      },
      {
-      "beat": "Slide: practice brief; say write 600 words: state one definition, apply it to fountain, a yoruba palace door, and a sunset, then revise or defend it against the hardest counterexample.",
+      "beat": "Slide: practice brief; say write 600 words: state one definition, apply it to Duchamp's Fountain (1917, original lost), Olowe of Ise's Ìsẹ̀ palace door (ca. 1904–1910, linked in the materials), and a sunset, then revise or defend it against the hardest counterexample.",
       "narration": "Stay with Testing a definition in practice for a moment. A fair test states the definition, lists clear cases it must include and exclude, then applies it to a borderline case without adjusting the rules mid-test. Name the material and the process before you name the style; style labels explain less than they appear to. Some essentialist answers look for one shared property; others propose several jointly necessary and sufficient conditions.",
       "slideTitle": "Testing a definition in practice",
       "slideBullets": [
@@ -758,8 +766,72 @@
       ]
      },
      {
+      "beat": "Slide: Palace door panel with six registers and contrasting figure orientations; say the arrangement supports a claim about skill while the commemorative meaning requires context",
+      "narration": "What can you learn about Olowe of Ise's palace door from the direction a figure faces? On the left panel, six horizontal registers of retainers face out toward you. A European carried in a litter appears in profile. You could pick him out by that change of direction even if you knew nothing about the encounter. That gives you a concrete argument for skill in arranging figures. Try going further and identifying the occasion from the profile alone. Where would you get the name of Captain Ambrose, or the fact that the king of Ise welcomed his British delegation? Those connections come from the account of what the two panels commemorate. The Metropolitan Museum holds the left panel on loan, and the Smithsonian holds the right. If you count expression alongside skill, explain how singling out the visitor helps the door commemorate that particular welcome.",
+      "slideTitle": "The visitor in profile",
+      "slideBullets": [
+       "Frontally facing retainers surround a European carried in profile.",
+       "The contrast in orientation supports an argument about Olowe's skill.",
+       "The commemorative account identifies the encounter represented across both panels."
+      ],
+      "sourceRefs": [
+       {
+        "source": "abiodun-2014",
+        "locator": "Function, craft, and the category problem"
+       },
+       {
+        "source": "gaut-2000",
+        "locator": "cluster account"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Comparison table for Fountain in 1917 and later authorised replicas; say originality can attach to Duchamp's intervention while intellectual challenge survives in a replica",
+      "narration": "Which Fountain gets credit for originality? The urinal Duchamp submitted in 1917 is lost. Suppose you argue that the original move was to buy a urinal, sign it, and submit it to an exhibition that claimed to take every entry. A later authorised replica presents a puzzle for that argument. You can grant the replica the power to raise the very same intellectual challenge. Can you also credit it with making that move for the first time? If you say yes because it presents Duchamp's work, you have shifted the question from the originality of this particular replica to the originality of the work it presents. Try writing two verdicts, one for each. Suppose your rule requires any two of skill, beauty, originality, and intellectual challenge. If you award neither skill nor beauty to either version, that single decision about originality determines whether the replica qualifies.",
+      "slideTitle": "Whose originality does a replica carry?",
+      "slideBullets": [
+       "The loss of Fountain's original complicates judgments about surviving replicas.",
+       "A replica might preserve the challenge of Duchamp's submission.",
+       "Crediting originality to the work can change the replica's classification."
+      ],
+      "sourceRefs": [
+       {
+        "source": "harrison-wood-2003",
+        "locator": "Duchamp documents and commentary"
+       },
+       {
+        "source": "gaut-2000",
+        "locator": "cluster account of art"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Worksheet pairing beauty, skill, and intellectual challenge for a sunset; say a maker can become necessary through the combinations a cluster rule permits",
+      "narration": "Here's a way a sunset can expose a hidden requirement in a cluster account. Suppose any two of beauty, skill, and intellectual challenge will do. You find a sunset beautiful, and the difficulty of deciding whether it counts as art gives you quite an intellectual challenge. By your arithmetic, the sunset qualifies. But where did the challenge come from? If the puzzle of classification itself earns a point, every difficult case gets a head start just for being difficult. You might decide to count only challenges that a maker intended to pose. That revision has a surprising effect. Skill already implies a maker, and now intellectual challenge does too. Beauty is the only point a sunset can earn. Every winning pair therefore requires a maker, even though no single listed trait appears in every pair. You've built a necessary condition into the combinations on your list.",
+      "slideTitle": "A maker hidden in the list",
+      "slideBullets": [
+       "Difficulty classifying a sunset could mistakenly earn it a point.",
+       "Requiring intended challenges changes which traits an unmade sunset can satisfy.",
+       "Every qualifying pair can share an unlisted requirement."
+      ],
+      "sourceRefs": [
+       {
+        "source": "gaut-2000",
+        "locator": "cluster account"
+       },
+       {
+        "source": "carroll-1999",
+        "locator": "discussion of cluster and family resemblance"
+       },
+       {
+        "source": "gaut-lopes-2013",
+        "locator": "discussion of testing a definition in practice"
+       }
+      ]
+     },
+     {
       "beat": "Slide: summary map; say restate each position with its author's name attached.",
-      "narration": "Bring the threads together before you practise. Some rules point to beauty. Some point to skill. Some point to feeling, meaning, or the maker's intention. Some point to museums, critics, and history. This unit does not hand you one final rule. It teaches you to test rules. A good definition should include the clear cases, exclude the clear non-cases, and explain the borderline ones without special pleading. Your practice task is this: write 600 words: state one definition, apply it to Fountain, a Yoruba palace door, and a sunset, then revise or defend it against the hardest counterexample. Judge the attempt against these tests: definition stated before cases are discussed; each case described accurately with dates/context; counterexample answered without changing rules silently. Finish by stating, in one sentence, what evidence would change your judgement; that sentence is the difference between an opinion and an argument.",
+      "narration": "Bring the threads together before you practise. Some rules point to beauty. Some point to skill. Some point to feeling, meaning, or the maker's intention. Some point to museums, critics, and history. This unit does not hand you one final rule. It teaches you to test rules. A good definition should include the clear cases, exclude the clear non-cases, and explain the borderline ones without special pleading. Your practice task is this: write 600 words: state one definition, apply it to Duchamp's Fountain (1917, original lost), Olowe of Ise's Ìsẹ̀ palace door (ca. 1904–1910, linked in the materials), and a sunset, then revise or defend it against the hardest counterexample. Judge the attempt against these tests: definition stated before cases are discussed; each case described accurately with dates/context; counterexample answered without changing rules silently. Finish by stating, in one sentence, what evidence would change your judgement; that sentence is the difference between an opinion and an argument.",
       "slideTitle": "Practice and judgement",
       "slideBullets": [
        "Write 600 words",
@@ -873,7 +945,7 @@
      },
      {
       "beat": "Slide: practice brief; say state your definition before touching the cases.",
-      "narration": "Close with practice, not with summary alone. Your task: write 600 words: state one definition, apply it to Fountain, a Yoruba palace door, and a sunset, then revise or defend it against the hardest counterexample. Check yourself against this standard: definition stated before cases are discussed; each case described accurately with dates/context. One last check to keep in mind: Weitz argued novelty defeats closed necessary-and-sufficient definitions. If you can explain the unit to a friend in plain words, and say what evidence would change your mind, the short version has done its job.",
+      "narration": "Close with practice, not with summary alone. Your task: write 600 words: state one definition, apply it to Duchamp's Fountain (1917, original lost), Olowe of Ise's Ìsẹ̀ palace door (ca. 1904–1910, linked in the materials), and a sunset, then revise or defend it against the hardest counterexample. Check yourself against this standard: definition stated before cases are discussed; each case described accurately with dates/context. One last check to keep in mind: Weitz argued novelty defeats closed necessary-and-sufficient definitions. If you can explain the unit to a friend in plain words, and say what evidence would change your mind, the short version has done its job.",
       "slideTitle": "Practice and judgement",
       "slideBullets": [
        "Write 600 words",
@@ -1150,7 +1222,7 @@
     },
     {
      "kind": "image",
-     "spec": "CC0/PD candidate only; verify per-image licence and cultural-protocol screen at build; describe-and-link if no cleared image. Greek vase painting or theatre mask, protocol-screened.",
+     "spec": "Greek vase painting or theatre mask, protocol-screened.",
      "imageQuery": "Met Open Access Greek vase painting",
      "role": "Primary-period object",
      "altDraft": "A painted Greek vessel with figures in profile.",
@@ -1246,7 +1318,7 @@
       "Fine art in the modern sense",
       "Craft knowledge with principles",
       "Mere manual labor without thought",
-      "Religious inspiration alone"
+      "Divine inspiration from the Muses"
      ],
      "answerIndex": 1,
      "explanation": "Techne covers skilled making with an account.",
@@ -1277,8 +1349,8 @@
     {
      "question": "Applying mimesis to geometric ornament requires what?",
      "options": [
-      "No argument; it fits automatically",
-      "Permission from a museum as a complete account",
+      "An assumption that repetition counts as imitation",
+      "A museum's classification of the pattern as fine art",
       "Translation into Greek first",
       "Argument, since representation may not govern it"
      ],
@@ -1290,7 +1362,7 @@
      "question": "Aristotle's defense of imitation rests on what?",
      "options": [
       "Obedience to city censorship",
-      "Its power to deceive viewers as the main point",
+      "Its ability to fool the viewer's eye",
       "Learning and pleasure in recognition",
       "Exact copying of single events"
      ],
@@ -1306,10 +1378,10 @@
     {
      "question": "Catharsis is disputed partly because what is true?",
      "options": [
-      "No translation exists at all in this account in practice",
-      "Aristotle defined it in three places as a general claim in that setting",
+      "The Greek word for catharsis was lost from the surviving manuscripts of the Poetics, leaving translators to reconstruct it from later commentaries",
+      "Aristotle gives three conflicting definitions of tragic catharsis in the Poetics, assigning a different emotional effect to each major type of tragedy",
       "The surviving definition of tragedy gives little explanation of catharsis in that aesthetic sense (the word also appears in a ritual-purification context in the Poetics and is discussed elsewhere)",
-      "Plato invented the term later under those conditions by itself"
+      "Plato introduced catharsis into the theory of tragedy after Aristotle wrote the Poetics, and later editors inserted Plato's wording into Aristotle's definition"
      ],
      "answerIndex": 2,
      "explanation": "Little explanation in the tragedy definition supports rival readings, including clarification as one interpretation among others.",
@@ -1323,7 +1395,7 @@
     {
      "question": "Neoclassical 'rules' from Aristotle were what?",
      "options": [
-      "Rejected by all later critics",
+      "Relaxed by French classicists",
       "Written by Plato instead",
       "Stricter than the text states",
       "Quoted verbatim from the Poetics"
@@ -1379,6 +1451,9 @@
      "Slide: Three descending steps labeled Form, made bed, painted bed — ask what is lost at each step, then try the ranking on a painted vessel",
      "Slide: Two columns headed Ion and Republic X — the charge of missing knowledge differs from the charge of feeding the soul's irrational part",
      "Slide: A timeline from the Poetics to neoclassical critics — trace the strict unities to see who actually stated the rule",
+     "Slide: Greek vessel panel linking a figure in profile to recognition and knowledge; say Plato could grant the pleasure of recognition while questioning how much it teaches",
+     "Slide: Two-column plot worksheet matching the same incidents with different explanations; say an actual sequence can yield a general insight when its connections become intelligible",
+     "Slide: Catharsis comparison table for understanding, relief, and moral improvement; say clarification could occur while Plato's concern about emotional government remains unanswered",
      "Slide: summary map; say restate each position with its author's name attached."
     ],
     "deepScript": [
@@ -1707,6 +1782,70 @@
        {
         "source": "halliwell-1986",
         "locator": "discussion of plato and aristotle: mimesis, catharsis, craft"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Greek vessel panel linking a figure in profile to recognition and knowledge; say Plato could grant the pleasure of recognition while questioning how much it teaches",
+      "narration": "Suppose a viewer recognises a human figure in profile on the Greek vessel and takes pleasure in getting it right. What would Plato have to concede to Aristotle? Try putting the viewer's discovery into words. I can tell what this represents. That modest success gives Aristotle something to explain in chapter four of the Poetics. The pleasure comes from working out the connection between the marks and the person represented. Plato could grant the whole experience and still ask how much the viewer knows about the person. Think of the carpenter's bed. Being able to recognise its appearance gives you no guarantee that you know how to make one. So a reply to Plato can take two routes. You might defend recognition itself as a genuine piece of learning, or try to establish that the viewer learned something further. The profile alone gives stronger support to the first defence.",
+      "slideTitle": "What recognition teaches",
+      "slideBullets": [
+       "Recognising a figure offers a modest example of learning through imitation.",
+       "Plato could question how far knowledge of appearances extends.",
+       "Recognising a bed hardly establishes the viewer's competence in carpentry."
+      ],
+      "sourceRefs": [
+       {
+        "source": "aristotle-poetics",
+        "locator": "chapter 4, 1448b"
+       },
+       {
+        "source": "plato-republic",
+        "locator": "Book X, 595a-602b"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Two-column plot worksheet matching the same incidents with different explanations; say an actual sequence can yield a general insight when its connections become intelligible",
+      "narration": "Can a poet keep every incident exactly as it happened and still meet Aristotle's standard for poetry? Imagine two accounts of the same action. In both, a rhapsode feels afraid and goes ahead with a performance. Asked why the performance follows the fear, the first speaker says only that this was the order of events. The second explains why someone of this rhapsode's character would probably perform despite being afraid. Nothing in the sequence has changed. What the second speaker offers is a connection you can question. Would refusing to perform have been just as likely for someone of that character? If so, the appeal to probability needs more support. That's where the comparison with history in chapter nine gets its force. A poet could invent every incident and still give you nothing beyond one event after another. An actual event could carry the more general insight if the plot makes that connection intelligible.",
+      "slideTitle": "Why the rhapsode performs",
+      "slideBullets": [
+       "Two accounts can preserve identical incidents while explaining them differently.",
+       "An equally plausible refusal would challenge the proposed connection.",
+       "Inventing events alone cannot guarantee the philosophical value Aristotle claims for poetry."
+      ],
+      "sourceRefs": [
+       {
+        "source": "aristotle-poetics",
+        "locator": "chapter 9, 1451a-b"
+       },
+       {
+        "source": "aristotle-poetics",
+        "locator": "chapters 6-9"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Catharsis comparison table for understanding, relief, and moral improvement; say clarification could occur while Plato's concern about emotional government remains unanswered",
+      "narration": "Imagine an audience leaving a tragedy with a clearer understanding of its pity and fear, yet feeling both as strongly as ever. Would that count as catharsis? A critic who translates the word as clarification has a ready case. A defender of purgation would want evidence of relief, precisely what this audience seems to lack. For moral purification, you would need to explain what had improved morally about the way these people felt. Then let Plato question the first critic. Does understanding your grief give reason any more power over it? If the answer is uncertain, the critic could have a good reading of catharsis and still owe Plato a defence of drama. That gap matters when you read later critics who enlisted Aristotle against moral attacks on the theatre. Chapter six connects tragedy with catharsis through pity and fear. The claim that this makes drama safe for the city takes another argument.",
+      "slideTitle": "Clearer feelings, equally strong",
+      "slideBullets": [
+       "An audience might understand its fear without feeling any relief.",
+       "Moral purification requires an account of what improves emotionally.",
+       "Clarification alone leaves Plato's concern about reason's authority unresolved."
+      ],
+      "sourceRefs": [
+       {
+        "source": "aristotle-poetics",
+        "locator": "chapter 6, 1449b"
+       },
+       {
+        "source": "halliwell-1986",
+        "locator": "catharsis debate"
+       },
+       {
+        "source": "plato-republic",
+        "locator": "Book X, 602c-608b; Book III, 386a-403c"
        }
       ]
      },
@@ -2093,15 +2232,15 @@
     },
     {
      "kind": "image",
-     "spec": "CC0/PD candidate only; verify per-image licence and cultural-protocol screen at build; describe-and-link if no cleared image. Song-dynasty ink landscape handscroll or hanging scroll, full view plus brush detail.",
+     "spec": "Text-only image study — no image is reproduced on this page. Song-dynasty ink landscape handscroll or hanging scroll, full view plus brush detail. Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "imageQuery": "Met Open Access Song landscape scroll ink",
      "role": "Brush and blank space",
-     "altDraft": "An ink landscape scroll with mountains, mist, and unpainted areas.",
-     "captionDraft": "Ink, blank silk, and brush structure as positive resources."
+     "altDraft": "No image is shown for this study. An ink landscape scroll with mountains, mist, and unpainted areas.",
+     "captionDraft": "Text-only study: Ink, blank silk, and brush structure as positive resources."
     },
     {
      "kind": "image",
-     "spec": "CC0/PD candidate only; verify per-image licence and cultural-protocol screen at build; describe-and-link if no cleared image. Literati bamboo or orchid ink painting with inscription and seals visible.",
+     "spec": "Literati bamboo or orchid ink painting with inscription and seals visible.",
      "imageQuery": "Met Open Access literati bamboo ink painting",
      "role": "Literati work as text-image",
      "altDraft": "Ink bamboo beside columns of calligraphy and red seals.",
@@ -2194,10 +2333,10 @@
     {
      "question": "Qiyun is kept in transliteration because what is true?",
      "options": [
-      "No scholar has attempted a gloss",
+      "Scholars have yet to propose an English gloss",
       "Chinese terms cannot be discussed",
       "Each English gloss foregrounds only one strand",
-      "The term was invented recently without further qualification"
+      "It was coined by twentieth-century art historians"
      ],
      "answerIndex": 2,
      "explanation": "Breath, resonance, and life strands compete in translation.",
@@ -2211,7 +2350,7 @@
     {
      "question": "A seal and colophon on a scroll are what?",
      "options": [
-      "Damage to be removed on its own terms",
+      "Surface damage requiring cleaning",
       "Part of the work's history and value",
       "Proof of forgery by themselves",
       "Modern museum labels"
@@ -2228,10 +2367,10 @@
     {
      "question": "In Xie He's order, likeness comes where?",
      "options": [
-      "First, before all else",
-      "Last, after copying in the cases considered",
+      "First, ahead of vitality",
+      "Sixth, following copying",
       "Third, after life and brush",
-      "It is never mentioned"
+      "Fifth, after the use of color"
      ],
      "answerIndex": 2,
      "explanation": "Vitality and brush precede correspondence to the object.",
@@ -2246,9 +2385,9 @@
      "question": "The literati ideal also served what?",
      "options": [
       "Status: scholars ranked their own amateur painting highest",
-      "Military training for the works discussed",
-      "Only religious devotion as the main point",
-      "Foreign trade promotion in this account under those conditions"
+      "Military training through landscape studies for field officers",
+      "Religious instruction through standardized temple imagery",
+      "Export trade through designs tailored to foreign buyers"
      ],
      "answerIndex": 0,
      "explanation": "Bush notes the social stake in scholar rankings.",
@@ -2263,9 +2402,9 @@
      "question": "Blank silk in an ink landscape is what?",
      "options": [
       "A positive resource: mist, water, reserve",
-      "Evidence of pigment shortage in that setting",
-      "Unfinished work as a general claim",
-      "A later erasure in practice by itself"
+      "A sign that the painter ran short of ink",
+      "An unfinished area awaiting a final wash",
+      "A trace of ink removed during restoration"
      ],
      "answerIndex": 0,
      "explanation": "Reserved blank is a deliberate pictorial resource.",
@@ -2280,7 +2419,7 @@
      "question": "Copying under the sixth principle is what?",
      "options": [
       "Transmission and training",
-      "Always forgery as a complete account",
+      "A form of artistic fraud",
       "Forbidden to students",
       "A modern invention"
      ],
@@ -2335,6 +2474,9 @@
      "Slide: Ink landscape scroll with mountains, mist, and unpainted areas — read blank ground and ink tone as deliberate choices",
      "Slide: An original marked lost beside its close copy — sort what the copy can and cannot show about the missing painting",
      "Slide: Three layers labeled translation, early usage, Ming theory — each kind of evidence answers a different question about qiyun",
+     "Slide: Two readings of qiyun shengdong above a mountain and mist study; say Soper's choice of through proposes a relationship between resonance and animation.",
+     "Slide: Bamboo worksheet with separate columns for color and placement; say a red seal supplies different evidence under the fourth and fifth principles.",
+     "Slide: Two landscape assessments before and after disclosure of the painters' status; say a change in ranking can expose the social weight of the literati ideal.",
      "Slide: summary map; say restate each position with its author's name attached."
     ],
     "deepScript": [
@@ -2675,6 +2817,78 @@
        {
         "source": "sullivan-2008",
         "locator": "discussion of chinese aesthetics: qi resonance, brush, literati ideal"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Two readings of qiyun shengdong above a mountain and mist study; say Soper's choice of through proposes a relationship between resonance and animation.",
+      "narration": "One little word does a lot of work in Alexander Soper's rendering of qiyun shengdong. Listen for it in the phrase “animation through spirit consonance.” Through tells you how the animation comes about. If you hear consonance between two brushstrokes, you have a possible explanation for why the passage feels alive. Try reading qiyun and shengdong as two linked terms and leave the link open for a moment. Suppose two mountain forms answer each other across a stretch of mist, yet the whole landscape feels lifeless to you. You could describe the resonance quite precisely and still wonder where the animation went. Read the expression as a single phrase, though, and you might question whether that visual echo ever qualified as qiyun shengdong. The scroll helps you hear the difference between those readings. To decide how the Chinese words fit together, you would need the sort of evidence Goldin examines about grammar and early usage.",
+      "slideTitle": "What Soper's “through” implies",
+      "slideBullets": [
+       "Soper makes spirit consonance a means of achieving animation.",
+       "Echoing mountain forms might leave the landscape feeling lifeless.",
+       "Early usage matters when deciding how the Chinese terms connect."
+      ],
+      "sourceRefs": [
+       {
+        "source": "xie-he-soper",
+        "locator": "translator's notes on qiyun and the first of Xie He's six principles"
+       },
+       {
+        "source": "hu-2016-qiyun",
+        "locator": "qi yun translation dispute"
+       },
+       {
+        "source": "goldin-2018",
+        "locator": "two notes on the six criteria"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Bamboo worksheet with separate columns for color and placement; say a red seal supplies different evidence under the fourth and fifth principles.",
+      "narration": "How many times can you count a single red seal when judging an ink bamboo scroll? Under color according to kind, the red gives you a chance to catch a mistake. Suppose you praise the painter for giving the bamboo just the right touch of red. Where does that red actually occur? If it belongs entirely to the seal, you still owe an account of how the painter used ink tones to distinguish leaf from stalk. Under planning and placement, however, the very same seal might matter a great deal. Imagine it occupying the blank space between the last column of a poem and the bamboo. Mentally lift it away and see how far the writing seems to stand from the plant. If the gap seems wider, you can argue that the seal helps connect the two. A seal could have joined the scroll centuries later. Whether the bamboo painter planned that connection depends on whose seal it was and when it arrived.",
+      "slideTitle": "Where the red belongs",
+      "slideBullets": [
+       "A seal's red tells us little about the bamboo's coloring.",
+       "The seal may visually connect the poem and the plant.",
+       "The seal's history matters when attributing the arrangement to the painter."
+      ],
+      "sourceRefs": [
+       {
+        "source": "xie-he-soper",
+        "locator": "six principles passage"
+       },
+       {
+        "source": "sullivan-2008",
+        "locator": "Brush, bone, and calligraphy"
+       },
+       {
+        "source": "sullivan-2008",
+        "locator": "Copying, models, and originality"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Two landscape assessments before and after disclosure of the painters' status; say a change in ranking can expose the social weight of the literati ideal.",
+      "narration": "Suppose two ink landscapes come up for judgment, one by a scholar and one by a court professional. You know that much, but you have no idea which is which. On the first pass, you find the stronger brush structure in the more highly finished work. You also find that its wet and dry strokes answer one another more vividly across the mist. Then you learn that the professional made it, and suddenly the other landscape seems more expressive. What changed your mind about those strokes? Susan Bush's account of literati rankings gives you a reason to take that shift seriously. Scholars who valued self-cultivation also had the power to rank the kind of work they made. You might still prefer the scholar's landscape for the learning it displays. Point to where you find that learning, perhaps in the relation between an inscribed poem and the mountains. Then explain why it outweighs your earlier judgment about the professional's brush.",
+      "slideTitle": "When the painter's rank becomes known",
+      "slideBullets": [
+       "Assess both landscapes before learning which painter held court employment.",
+       "Scholar critics helped establish the standing of their own practice.",
+       "An inscribed poem might support a judgment about the painter's learning."
+      ],
+      "sourceRefs": [
+       {
+        "source": "bush-1971",
+        "locator": "The literati ideal"
+       },
+       {
+        "source": "bush-1971",
+        "locator": "brush criteria"
+       },
+       {
+        "source": "sullivan-2008",
+        "locator": "discussion of the literati ideal"
        }
       ]
      },
@@ -3063,7 +3277,7 @@
     },
     {
      "kind": "image",
-     "spec": "CC0/PD candidate only; verify per-image licence and cultural-protocol screen at build; describe-and-link if no cleared image. Indian miniature painting of a narrative scene, protocol-screened, no restricted sacred subject.",
+     "spec": "Indian miniature painting of a narrative scene, protocol-screened.",
      "imageQuery": "Met Open Access Indian miniature painting",
      "role": "Rasa in painting",
      "altDraft": "A detailed miniature with figures in a landscape setting.",
@@ -3166,7 +3380,7 @@
       "A moral lesson to memorize",
       "The spectator's emotion manifested and savored",
       "Identical to personal grief",
-      "Created fresh in the actor without further qualification"
+      "A new emotion produced within the actor"
      ],
      "answerIndex": 1,
      "explanation": "Manifestation and savoring, freed from personal circumstance.",
@@ -3180,8 +3394,8 @@
     {
      "question": "The rasa-sutra combines which ingredients?",
      "options": [
-      "Plot, character, and diction alone",
-      "Pigment, binder, and varnish in the cases considered",
+      "Dramatic plot, characterization, and diction",
+      "Pigment, binding medium, and surface varnish",
       "Patron, priest, and performer",
       "Determinants, consequents, transitory states"
      ],
@@ -3197,9 +3411,9 @@
     {
      "question": "Translating rasa simply as 'emotion' loses what?",
      "options": [
-      "Only its spelling for the works discussed",
-      "Its connection to theatre in this account",
-      "Nothing; it is exact as the main point under those conditions",
+      "Its grammatical role as a Sanskrit verb",
+      "Its restriction to staged theatrical tragedy",
+      "Its emphasis on the actor's private feelings",
       "Its cultivated, generalized, savored character"
      ],
      "answerIndex": 3,
@@ -3234,7 +3448,7 @@
       "As a later, debated ninth rasa",
       "In the twentieth century",
       "In Bharata's first list",
-      "From Greek theory as a general claim"
+      "Through Greek accounts of catharsis"
      ],
      "answerIndex": 0,
      "explanation": "Later theorists added and argued over shanta.",
@@ -3248,9 +3462,9 @@
     {
      "question": "Dhvani names which poetic power?",
      "options": [
-      "Rhyme and meter alone",
-      "Literal denotation only",
-      "Historical accuracy on its own terms",
+      "Musicality of rhyme and meter",
+      "Direct lexical denotation",
+      "Fidelity to historical events",
       "Suggestion beyond the literal"
      ],
      "answerIndex": 3,
@@ -3304,6 +3518,9 @@
      "Slide: Detailed miniature of figures in a landscape — hunt for each rasa ingredient in a still image before naming a flavor",
      "Slide: Rasa and catharsis side by side — shared concern with audience emotion, different mechanisms",
      "Slide: The rasa-sutra at the base with commentators' answers stacked above — separate what the formula says from how later thinkers explained it",
+     "Slide: Two-column table pairing the marvelous rasa with camatkara; say wonder can describe either the emotion savored or the experience of savoring.",
+     "Slide: Paired reader accounts of a verse implying a lovers' meeting; say agreement about the lovers can coexist with different experiences of rasa.",
+     "Slide: Taste analogy mapped against a spectator's experience before and during a love story; say a fresh experience of flavor is compatible with an enduring capacity for love.",
      "Slide: summary map; say restate each position with its author's name attached."
     ],
     "deepScript": [
@@ -3632,6 +3849,74 @@
        {
         "source": "pollock-2016",
         "locator": "Bhatta Lollata, Shankuka, Bhatta Nayaka selections"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Two-column table pairing the marvelous rasa with camatkara; say wonder can describe either the emotion savored or the experience of savoring.",
+      "narration": "Does a spectator who savors grief with wonder experience two rasas at once? The puzzle comes from two jobs that wonder can do in the vocabulary of rasa. In Bharata's list, wonder supplies the stable emotion for the marvelous. In Abhinavagupta's account, you can also hear wonder in camatkara, the heightened awareness that marks the act of savoring. Imagine a prepared spectator describing a familiar scene of loss. She says that what held her attention was grief itself, and that she marveled at being able to savor it. Ask which part of her account describes the feeling sustained by the action on stage. The loss and the actor's expressive signs give you grounds for calling that feeling grief. Her wonder concerns what happened as she attended to it. To argue for the marvelous as well, you would need to show how the performance sustained wonder as an emotion in its own right.",
+      "slideTitle": "Two senses of wonder",
+      "slideBullets": [
+       "Bharata connects the marvelous rasa with a stable emotion of wonder.",
+       "Camatkara describes the spectator's heightened awareness while savoring an emotion.",
+       "Wonder at savoring grief need not imply a second rasa."
+      ],
+      "sourceRefs": [
+       {
+        "source": "pollock-2016",
+        "locator": "Bharata, Natyashastra chapter 6"
+       },
+       {
+        "source": "pollock-2016",
+        "locator": "Abhinavagupta"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Paired reader accounts of a verse implying a lovers' meeting; say agreement about the lovers can coexist with different experiences of rasa.",
+      "narration": "Imagine two readers who agree that the lovers in a verse have arranged to meet. Both can point to the same words as clues, and both arrive at the same conclusion. Only one describes the experience of reading the verse as a delight. Does that difference settle the argument between Mahima Bhatta and Anandavardhana? Give Mahima Bhatta the harder question first. Could the second reader infer the lovers' mood as readily as the meeting itself? Suppose both readers do infer love, yet only one savors the erotic rasa. That leaves a difference even after you grant inference quite a lot. Abhinavagupta can ask how the verse suggests love in a way that awakens it in the reader. But his account also gives you a reason to hesitate. If the readers differ in attention or cultivation, their responses alone cannot tell you whether the words worked through suggestion. You need an account of what each reader attended to in the verse.",
+      "slideTitle": "Two readers infer the same meeting",
+      "slideBullets": [
+       "Both readers might infer the meeting and the lovers' mood.",
+       "Their agreement leaves room for different experiences of erotic rasa.",
+       "Differences in preparation complicate the argument for poetic suggestion."
+      ],
+      "sourceRefs": [
+       {
+        "source": "pollock-2016",
+        "locator": "Anandavardhana examples"
+       },
+       {
+        "source": "pollock-2016",
+        "locator": "Mahima Bhatta selection"
+       },
+       {
+        "source": "pollock-2016",
+        "locator": "sahridaya passages"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Taste analogy mapped against a spectator's experience before and during a love story; say a fresh experience of flavor is compatible with an enduring capacity for love.",
+      "narration": "Bharata's comparison with taste raises a difficulty for Abhinavagupta. If the ingredients yield a flavor that none of them has alone, how can the spectator already possess what the performance brings forth? Try finishing two sentences about a familiar love story. Before the performance, the spectator already had the capacity for love. During the performance, the spectator came to savor love freed from the circumstances of any particular attachment. What belongs in the gap between those sentences? In Sheldon Pollock's selections, Bhatta Nayaka gives poetic language a specific job there. It loosens the tie between emotion and the particular people whose story the words tell. Abhinavagupta helps explain whose love can then become available for savoring. It belongs to the spectator, even when the lovers on stage have a story quite unlike the spectator's own. So you can keep the freshness of the flavor in Bharata's comparison without claiming that the play created a new stable emotion.",
+      "slideTitle": "A fresh flavor from a familiar emotion",
+      "slideBullets": [
+       "Bharata's ingredients yield a flavor unavailable from any ingredient alone.",
+       "Bhatta Nayaka gives poetic language a role in freeing love from particular circumstances.",
+       "For Abhinavagupta, the spectator brings an enduring capacity for love."
+      ],
+      "sourceRefs": [
+       {
+        "source": "pollock-2016",
+        "locator": "Bharata, taste analogy"
+       },
+       {
+        "source": "pollock-2016",
+        "locator": "Bhatta Nayaka selection"
+       },
+       {
+        "source": "pollock-2016",
+        "locator": "Abhinavagupta's commentary on rasa in the Natyashastra tradition (chapter 6 rasa discussion)"
        }
       ]
      },
@@ -4008,19 +4293,20 @@
    "visuals": [
     {
      "kind": "image",
-     "spec": "CC0/PD candidate only; verify per-image licence and cultural-protocol screen at build; describe-and-link if no cleared image. Mosque interior or mihrab with calligraphy and geometric tile, protocol-screened, no worshippers identifiable.",
+     "spec": "Text-only image study — no image is reproduced on this page. Inspect the work at the holder record linked below. Mosque interior or mihrab with calligraphy and geometric tile, protocol-screened, no worshippers identifiable. This is a sacred or ceremonial work: read the holder record for its context and any display or handling sensitivities before describing it in detail.",
      "imageQuery": "Met Open Access mihrab tile calligraphy",
      "role": "Aniconic religious decoration",
-     "altDraft": "A tiled prayer niche with calligraphic bands and geometric pattern.",
-     "captionDraft": "Calligraphy and geometry in a religious setting."
+     "altDraft": "A blue mosaic-tile prayer niche with a pointed arch and geometric patterns is set into a rectangular frame.",
+     "captionDraft": "Unknown maker, Mihrab (Prayer Niche) (dated 755 AH/1354–55 CE), Mosaic of polychrome-glazed cut tiles on stonepaste body; set into mortar. Calligraphy and geometry in a religious setting.",
+     "holderUrl": "https://www.metmuseum.org/art/collection/search/449537"
     },
     {
      "kind": "image",
-     "spec": "CC0/PD candidate only; verify per-image licence and cultural-protocol screen at build; describe-and-link if no cleared image. Persian or Mughal miniature with figures, protocol-screened.",
+     "spec": "Text-only image study — no image is reproduced on this page. Persian or Mughal miniature with figures, protocol-screened. Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "imageQuery": "Met Open Access Persian miniature figures",
      "role": "Figural practice",
-     "altDraft": "A manuscript painting with courtiers in a garden scene.",
-     "captionDraft": "Figural painting under Muslim patronage."
+     "altDraft": "No image is shown for this study. A manuscript painting with courtiers in a garden scene.",
+     "captionDraft": "Text-only study: Figural painting under Muslim patronage."
     },
     {
      "kind": "diagram",
@@ -4111,8 +4397,8 @@
     {
      "question": "Calligraphy's prestige rested chiefly on what?",
      "options": [
-      "Avoiding all skill",
-      "European demand without further qualification",
+      "Ease of mastering the script",
+      "Demand from European courts",
       "Being cheap to produce",
       "Carrying the Qur'anic word"
      ],
@@ -4129,7 +4415,7 @@
      "question": "Leaman warns that 'Islamic aesthetics' is what?",
      "options": [
       "Identical to theology",
-      "Forbidden to study in the cases considered",
+      "A field prohibited by medieval jurists",
       "Partly a modern scholarly construction",
       "A medieval textbook title"
      ],
@@ -4146,9 +4432,9 @@
      "question": "Qusayr Amra frescoes show what?",
      "options": [
       "Figural palace painting in the Umayyad period",
-      "No figures anywhere early for the works discussed",
+      "An early palace ban on human imagery",
       "A modern restoration style",
-      "Only geometric pattern on its own terms"
+      "Geometric tile designs for mosque interiors"
      ],
      "answerIndex": 0,
      "explanation": "Early palace walls carried hunters and dancers.",
@@ -4162,7 +4448,7 @@
     {
      "question": "The strongest image warnings come from where?",
      "options": [
-      "Greek philosophy alone",
+      "Greek philosophical critiques of imitation",
       "A Qur'anic list of banned subjects",
       "Hadith reports about image-makers",
       "Ottoman tax law"
@@ -4179,9 +4465,9 @@
     {
      "question": "Aniconism is best described as what?",
      "options": [
-      "A European invention with no basis in that setting",
-      "A rule only about sculpture in practice",
-      "A timeless essence of Muslim art by itself",
+      "A European convention imported into mosque design",
+      "A ban on images in palace decoration",
+      "A defining feature of Islamic palace decoration",
       "A debated practice varying by place and setting"
      ],
      "answerIndex": 3,
@@ -4196,8 +4482,8 @@
     {
      "question": "The Topkapi Scroll is evidence for what?",
      "options": [
-      "Calligraphy proportions only",
-      "A ban on ornament as a complete account",
+      "Proportional rules for copying Qur'anic scripts",
+      "Restrictions on architectural ornament",
       "Geometry as workshop template knowledge",
       "Mughal portraiture"
      ],
@@ -4252,6 +4538,9 @@
      "Slide: Polygon tiles beside the star pattern they generate — trace how shapes build the design before asking what it meant",
      "Slide: Palace wall, coin, home, book, and prayer niche in a row — each setting poses its own image question",
      "Slide: The terms husn, jamal, and ihsan with speakers attached — check whether a claimed doctrine matches who actually wrote what",
+     "Slide: Prayer niche panel with arch, frame, and script bands; say the arrangement of lettering and the words it carries answer different questions",
+     "Slide: Table sorting garden courtiers by book, home, maker, and owner; say a private manuscript can fall under several different juristic questions",
+     "Slide: Comparison worksheet pairing mosques and court portraits across Istanbul and Delhi; say matching commissions across cities helps isolate regional differences",
      "Slide: summary map; say restate each position with its author's name attached."
     ],
     "deepScript": [
@@ -4580,6 +4869,66 @@
        {
         "source": "leaman-2004",
         "locator": "introduction"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Prayer niche panel with arch, frame, and script bands; say the arrangement of lettering and the words it carries answer different questions",
+      "narration": "The blue prayer niche poses a puzzle for anyone who wants to read its bands of script. You can trace their position in relation to the pointed arch and the rectangular frame without knowing a word of what they say. How much would change if you could read them? Imagine two buildings with exactly the same arrangement of lettering. On one, a foundation text invites you to consider the founding of the building. On the other, a poem invites you to hear a poet's voice as you enter. Even a perfect match in the proportions of the letters would leave that difference intact. Back at the niche, the Qur'anic associations of calligraphy make a verse a tempting guess. To identify the passage, though, you would need a reading of the actual words. Until then, you can explain how writing frames the space and leave open what it tells a worshipper.",
+      "slideTitle": "What does the lettering say?",
+      "slideBullets": [
+       "The pointed arch and rectangular frame help locate the script bands.",
+       "Similar lettering can carry a foundation text or a poem.",
+       "Identifying a Qur'anic passage requires reading the inscription itself."
+      ],
+      "sourceRefs": [
+       {
+        "source": "blair-2006",
+        "locator": "Calligraphy: the word made visible"
+       },
+       {
+        "source": "blair-2006",
+        "locator": "scripts and prestige"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Table sorting garden courtiers by book, home, maker, and owner; say a private manuscript can fall under several different juristic questions",
+      "narration": "Where would you put a private manuscript of courtiers in a garden if you were sorting figural works by setting? Suppose its owner keeps it at home. Does a jurist's warning about figures in homes settle the question of figures in that book? A jurist could distinguish those situations even when a single manuscript belongs to both categories. Home tells you where the owner keeps the manuscript. Book tells you where the courtiers appear. Even the category of book leaves something out. A Qur'an manuscript and a volume of court scenes could occupy the same home and still ask very different things of their makers. To apply the warning, you would need to know whether that jurist included figures on the pages of private books. A hadith addressing the maker raises yet another question. How far does a warning about making figures extend to the person who keeps them?",
+      "slideTitle": "A book inside a home",
+      "slideBullets": [
+       "A private manuscript belongs to overlapping categories of setting and use.",
+       "Books kept together can follow different conventions for figural decoration.",
+       "Warnings addressed to makers leave questions about owners to investigate."
+      ],
+      "sourceRefs": [
+       {
+        "source": "leaman-2004",
+        "locator": "Image debates: texts and practice"
+       },
+       {
+        "source": "gonzalez-2001",
+        "locator": "discussion of image debates: texts and practice"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Comparison worksheet pairing mosques and court portraits across Istanbul and Delhi; say matching commissions across cities helps isolate regional differences",
+      "narration": "Could you demonstrate a regional difference in aniconism by comparing an Ottoman mosque in Istanbul with a Mughal portrait in Delhi? Imagine that you have dated both works to the same period. If you find figures only in Delhi, two explanations still compete. The difference might follow the city, or it might follow the kind of commission. Expand the comparison by seeking a mosque program in Delhi and a court portrait in Istanbul from that period. Suppose both mosques avoid figures and both courts commission portraits. Then the strongest contrast runs through each city, between court and mosque. Suppose instead that the two mosque programs differ in their treatment of living beings. That would give you a reason to investigate local patronage and juristic opinion. Even then, each program would speak first for the people who commissioned it, and only further comparisons could establish a regional pattern.",
+      "slideTitle": "Does the difference follow the city?",
+      "slideBullets": [
+       "Comparing a mosque with a portrait changes two conditions at once.",
+       "Matching commissions across cities helps distinguish regional practice from setting.",
+       "Differences between mosque programs warrant investigation of local juristic opinion."
+      ],
+      "sourceRefs": [
+       {
+        "source": "leaman-2004",
+        "locator": "Against essentialism, both ways"
+       },
+       {
+        "source": "grabar-1973",
+        "locator": "Image debates: texts and practice"
        }
       ]
      },
@@ -4958,7 +5307,7 @@
    "visuals": [
     {
      "kind": "image",
-     "spec": "CC0/PD candidate only; verify per-image licence and cultural-protocol screen at build; describe-and-link if no cleared image. Raku tea bowl, protocol-screened, with box or documentation if available.",
+     "spec": "Raku tea bowl, protocol-screened, with box or documentation if available.",
      "imageQuery": "Met Open Access Raku tea bowl",
      "role": "Wabi utensil",
      "altDraft": "A rough, dark, hand-formed tea bowl with uneven glaze.",
@@ -4966,7 +5315,7 @@
     },
     {
      "kind": "image",
-     "spec": "CC0/PD candidate only; verify per-image licence and cultural-protocol screen at build; describe-and-link if no cleared image. Noh mask or stage photograph only if rights-cleared; otherwise diagram of stage and mask types.",
+     "spec": "Noh mask or stage photograph only if rights-cleared; otherwise diagram of stage and mask types.",
      "imageQuery": "Met Open Access Noh mask",
      "role": "Yugen in performance",
      "altDraft": "A carved wooden Noh mask with restrained expression.",
@@ -5064,7 +5413,7 @@
       "Edo street fashion",
       "Modern design blogs",
       "Medieval poetry and Noh theatre",
-      "Tea packaging as a complete account"
+      "Commercial tea packaging in Edo"
      ],
      "answerIndex": 2,
      "explanation": "Shunzei's poetics and Zeami's treatises.",
@@ -5078,10 +5427,10 @@
     {
      "question": "Who made mono no aware central to an 18th-century reading of The Tale of Genji?",
      "options": [
-      "Okakura Kakuzo in this account",
-      "Sen no Rikyu as the main point",
+      "Okakura Kakuzo, the Meiji-era critic",
+      "Rikyu, the 16th-century tea master",
       "Motoori Norinaga, in the 18th century",
-      "The Genji author herself under those conditions"
+      "Murasaki Shikibu, the novel's author"
      ],
      "answerIndex": 2,
      "explanation": "Norinaga theorized mono no aware centrally in his reading of Genji; that is distinct from originating the term or the sensibility.",
@@ -5095,10 +5444,10 @@
     {
      "question": "Iki's tension, for Kuki, is between what?",
      "options": [
-      "East and West only",
+      "Eastern and Western tastes",
       "Desire and detachment",
       "Color and monochrome",
-      "Wealth and poverty alone"
+      "Luxury and poverty"
      ],
      "answerIndex": 1,
      "explanation": "Allure held back by pride and resignation.",
@@ -5112,10 +5461,10 @@
     {
      "question": "'Wabi-sabi' as a global slogan is what?",
      "options": [
-      "A medieval doctrine in practice in that setting",
+      "A unified doctrine of medieval Zen monks",
       "Largely a modern fusion and popularization",
-      "Untranslatable law as a general claim",
-      "A tea-house rule from Rikyu by itself"
+      "A classical poetic law against translation",
+      "A tea ceremony maxim coined by Rikyū"
      ],
      "answerIndex": 1,
      "explanation": "Wabi and sabi were distinct; the compound is modern.",
@@ -5131,8 +5480,8 @@
      "options": [
       "In English, presenting Japan to Western readers",
       "As a medieval tea manual",
-      "As a temple record in the cases considered",
-      "For Edo townspeople without further qualification"
+      "As a chronicle of tea rituals at a Kyoto temple",
+      "For merchants in the tea houses of Edo"
      ],
      "answerIndex": 0,
      "explanation": "1906, under pressure of modernization.",
@@ -5146,7 +5495,7 @@
     {
      "question": "A rough tea bowl under wabi is judged how?",
      "options": [
-      "By price alone on its own terms",
+      "By its resale value at auction",
       "As careless work",
       "As unfinished pottery",
       "As connoisseurship of austerity"
@@ -5202,6 +5551,9 @@
      "Slide: Carved Noh mask with restrained expression — testing what yugen can and cannot be claimed from a still object",
      "Slide: Timeline separating tea-room and Edo-street labels — iki requires both allure and restraint, unlike mere plainness",
      "Slide: Dated timeline with a gap before the joined phrase — checking a claim of medieval origin against the kind of witness offered",
+     "Slide: Two lighting conditions for the same lacquer and patina; say admiration for age can survive a disagreement about shadows",
+     "Slide: Tea room and Edo street comparison with Okakura and Kuki dates; say the bamboo scoop tests how far Okakura's account of tea can reach",
+     "Slide: Noh performance worksheet comparing suggested feeling with fully expressed sadness; say changing the actor's restraint separates yugen from sensitivity to pathos",
      "Slide: summary map; say restate each position with its author's name attached."
     ],
     "deepScript": [
@@ -5534,6 +5886,74 @@
        {
         "source": "marra-2001",
         "locator": "introduction"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Two lighting conditions for the same lacquer and patina; say admiration for age can survive a disagreement about shadows",
+      "narration": "Imagine a piece of lacquer with a patina you value for its age. In a room at dusk you admire it, and under bright electric light you admire it just as much. Have you agreed with Tanizaki? You share his appreciation of patina, yet your judgment gives shadows very little work to do. Try the comparison again, this time imagining that the lacquer loses much of its appeal when the room brightens. The age of the surface has stayed constant. What changed is the light in which you encountered it. Sabi helps you explain why you prize the traces of age in either setting. Tanizaki's defense of dim interiors in 1933 gives you a way to argue for one setting over the other. You can even disagree with his preference for shadows while accepting that lighting matters, if the brighter room lets you appreciate the patina more.",
+      "slideTitle": "Lacquer under changing light",
+      "slideBullets": [
+       "The same aged surface can be judged under different lighting conditions.",
+       "Sabi directs attention to the appeal of accumulated patina.",
+       "A preference for brighter light would challenge Tanizaki's particular judgment."
+      ],
+      "sourceRefs": [
+       {
+        "source": "tanizaki-1977",
+        "locator": "shadow and lacquer passages"
+       },
+       {
+        "source": "sep-japanese-aesthetics",
+        "locator": "wabi and sabi"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Tea room and Edo street comparison with Okakura and Kuki dates; say the bamboo scoop tests how far Okakura's account of tea can reach",
+      "narration": "A reader of Okakura might wonder how much of Japan can fit inside a tea room. The Book of Tea offered English readers in 1906 a way to understand a whole culture through one practice. Follow that invitation as far as the bamboo scoop. The care spent judging and treasuring such a plain utensil makes a strong case for the importance of cultivated austerity in tea. Where does that leave the chic restraint of Edo townspeople? To make the scoop stand for their taste too, you would have to explain how its austerity accounts for the play of desire and detachment in iki. That difficulty gives you a reason to question the reach of Okakura's claim. It also matters who supplied the comparison. You are reading Okakura against Kuki Shuzo's philosophical account of 1930, so the two sides of your argument are both modern interpretations.",
+      "slideTitle": "Can a scoop stand for Japan?",
+      "slideBullets": [
+       "The treasured bamboo scoop supports a claim about cultivated tea taste.",
+       "Edo chic introduces tensions that austerity alone struggles to explain.",
+       "Okakura and Kuki offer distinct modern accounts of earlier practices."
+      ],
+      "sourceRefs": [
+       {
+        "source": "okakura-1906",
+        "locator": "tea chapters, read critically"
+       },
+       {
+        "source": "marra-2001",
+        "locator": "Kuki selection"
+       },
+       {
+        "source": "sep-japanese-aesthetics",
+        "locator": "iki section"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Noh performance worksheet comparing suggested feeling with fully expressed sadness; say changing the actor's restraint separates yugen from sensitivity to pathos",
+      "narration": "Suppose a Noh actor wearing the wooden mask suggests just enough sadness for you to sense a feeling left unspoken. Two students disagree about what makes the performance moving. One credits the actor's restraint. The other says she felt the pathos of things. Imagine the actor expressing the sadness fully, leaving very little for the audience to supply. The second student might feel the pathos just as keenly. The first would lose her strongest reason for invoking yugen, the depth achieved here through suggestion. That difference lets you write two judgments of a single performance without using two Japanese words for sadness. Zeami's medieval writings give the first student criteria from within Noh itself. The second borrows mono no aware from Motoori Norinaga's eighteenth century reading of The Tale of Genji. She still owes us an account of what moved her and why that reading of a court novel travels well to the theatre.",
+      "slideTitle": "Would the sadness survive?",
+      "slideBullets": [
+       "Full expression could preserve pathos while reducing the scope for suggestion.",
+       "Zeami supplies criteria for judging restraint within medieval Noh performance.",
+       "Applying Norinaga's literary interpretation to theatre requires a further argument."
+      ],
+      "sourceRefs": [
+       {
+        "source": "marra-2001",
+        "locator": "Zeami selections"
+       },
+       {
+        "source": "sep-japanese-aesthetics",
+        "locator": "mono no aware section"
+       },
+       {
+        "source": "sep-japanese-aesthetics",
+        "locator": "yugen"
        }
       ]
      },
@@ -5905,11 +6325,11 @@
    "visuals": [
     {
      "kind": "image",
-     "spec": "CC0/PD candidate only; verify per-image licence and cultural-protocol screen at build; describe-and-link if no cleared image. Yoruba carved figure or palace door, protocol-screened; consecrated objects describe-and-link only.",
+     "spec": "Text-only image study — no image is reproduced on this page. Yoruba carved figure or palace door, protocol-screened; Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "imageQuery": "Met Open Access Yoruba carved figure",
      "role": "Yoruba carving criteria",
-     "altDraft": "A carved wooden figure with enlarged head and patterned surface.",
-     "captionDraft": "Head, character, and power in Yoruba judgment."
+     "altDraft": "No image is shown for this study. A carved wooden figure with enlarged head and patterned surface.",
+     "captionDraft": "Text-only study: Head, character, and power in Yoruba judgment."
     },
     {
      "kind": "diagram",
@@ -5920,11 +6340,11 @@
     },
     {
      "kind": "image",
-     "spec": "CC0/PD candidate only; verify per-image licence and cultural-protocol screen at build; describe-and-link if no cleared image. Akan goldweight or Kongo object, protocol-screened, labeled by people and language.",
+     "spec": "Text-only image study — no image is reproduced on this page. Akan goldweight or Kongo object, protocol-screened, labeled by people and language. Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "imageQuery": "Met Open Access Akan goldweight",
      "role": "Distinct tradition",
-     "altDraft": "A small brass goldweight with proverb imagery.",
-     "captionDraft": "Akan criteria are not Yoruba criteria."
+     "altDraft": "No image is shown for this study. A small brass goldweight with proverb imagery.",
+     "captionDraft": "Text-only study: Akan criteria are not Yoruba criteria."
     }
    ],
    "cards": [
@@ -6008,10 +6428,10 @@
     {
      "question": "Àṣẹ is best kept in Yoruba because glosses do what?",
      "options": [
-      "Change every year for the works discussed",
+      "Shift with the annual ritual calendar",
       "Are forbidden by scholars",
       "Capture only part: force, power, authority",
-      "Refer only to color"
+      "Describe the intensity of ritual colors"
      ],
      "answerIndex": 2,
      "explanation": "Each English gloss is partial; retain the term.",
@@ -6042,10 +6462,10 @@
     {
      "question": "Thompson's Atlantic chapters show Yoruba concepts doing what?",
      "options": [
-      "Replacing all local art",
+      "Displacing Indigenous artistic traditions",
       "Transforming under slavery and new religions",
       "Staying unchanged forever",
-      "Vanishing without trace as a general claim"
+      "Disappearing from religious art in Brazil"
      ],
      "answerIndex": 1,
      "explanation": "Diaspora art reworked inherited concepts.",
@@ -6059,9 +6479,9 @@
     {
      "question": "Ẹwà ties beauty to what?",
      "options": [
-      "Surface shine alone",
-      "Large size as the main point",
-      "Imported materials in this account",
+      "The reflective sheen of polished wood",
+      "Monumental scale in carved figures",
+      "The prestige of imported materials",
       "Character, ìwà, in conduct and making"
      ],
      "answerIndex": 3,
@@ -6078,7 +6498,7 @@
      "options": [
       "The object's weight",
       "Maker, language, people, and use",
-      "Nothing important in practice",
+      "The distinction between wood and metal",
       "Its museum number"
      ],
      "answerIndex": 1,
@@ -6088,7 +6508,7 @@
     {
      "question": "An enlarged carved head most likely signals what?",
      "options": [
-      "Unfinished work under those conditions",
+      "A carving awaiting final reduction",
       "Head as seat of destiny and character",
       "Sculptor's mistake",
       "European influence"
@@ -6104,7 +6524,7 @@
     }
    ],
    "practice": {
-    "prompt": "Write 600 words: analyze one Yoruba work through àṣẹ and ẹwà with glosses attributed, then rewrite its museum label with people, language, use, and provenance questions included.",
+    "prompt": "Write 600 words: analyze one Yoruba work through àṣẹ and ẹwà with glosses attributed, then rewrite its museum label with people, language, use, and provenance questions included. Inspect the specific work you write about through a linked holder record in this unit's image studies or a museum collection page, and name its maker, title, date, medium, and holder in your answer; if no linked record fits your choice, say so and state how you found the work you used.",
     "rubric": [
      "Yoruba terms retained with attributed glosses",
      "Form linked to character and efficacy, not looks alone",
@@ -6144,6 +6564,9 @@
      "Slide: Two glosses of àṣẹ set beside a carved figure — a definition cannot by itself prove anything about one object",
      "Slide: Carved figure with enlarged head and patterned surface — fine form and surface do not complete a judgment of ẹwà",
      "Slide: Map with labeled regions and separate concept tags extended across the Atlantic — diaspora works require tracing what changed and under what conditions",
+     "Slide: Two columns for the judgment and effects of Yoruba praise poetry; say a verse can express a judgment and exercise power",
+     "Slide: Comparison panel holding head size constant while varying surface patterns; say clarity can reinforce the emphasis given by scale",
+     "Slide: Worksheet comparing Yoruba and European collection records with museum labels; say missing information can reveal different decisions about display",
      "Slide: summary map; say restate each position with its author's name attached."
     ],
     "deepScript": [
@@ -6464,6 +6887,70 @@
        {
         "source": "thompson-1983",
         "locator": "Atlantic chapters"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Two columns for the judgment and effects of Yoruba praise poetry; say a verse can express a judgment and exercise power",
+      "narration": "Could a line of Yoruba praise poetry belong in two different parts of your account of a figure? Suppose the line praises someone for good conduct. In Abiodun’s account of ẹwà, you have a reason to ask what makes that conduct beautiful. The praise gives you a judgment about ìwà, the character someone displays in acting well. But try changing the question from what the words praise to what the words accomplish. That brings you to àṣẹ, the power to effect change that Abiodun locates in speech as well as in things people make. What evidence would connect the two readings? You would want to know when the praise was spoken, about whom, and what it was understood to do. Even a striking agreement about character would leave open whether anyone spoke those words in connection with this figure.",
+      "slideTitle": "What praise can accomplish",
+      "slideBullets": [
+       "Praise for good conduct can express a judgment about ìwà.",
+       "Asking what spoken praise accomplishes brings àṣẹ into the analysis.",
+       "Connecting a verse to a particular figure requires evidence of use."
+      ],
+      "sourceRefs": [
+       {
+        "source": "abiodun-2014",
+        "locator": "verbal arts"
+       },
+       {
+        "source": "abiodun-2014",
+        "locator": "ewa and iwa"
+       },
+       {
+        "source": "abiodun-1994",
+        "locator": "concept of ase"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Comparison panel holding head size constant while varying surface patterns; say clarity can reinforce the emphasis given by scale",
+      "narration": "Imagine two versions of the wooden figure, both with the same enlarged head. In one, the pattern makes the outline of the head easy to follow. In the other, you have trouble telling where the head meets the body. Which version gives the head more emphasis? If you measure only proportion, you have to call it a tie. Yet the first version might give the head greater prominence through clarity of form, one of the criteria Thompson discusses. That changes how you can argue for a reading of the head as the seat of destiny. You can point to two choices working together, scale and the handling of pattern. The description we actually have says only that the surface is patterned. It leaves the relation between pattern and outline for you to establish on the work you choose.",
+      "slideTitle": "How pattern emphasizes the head",
+      "slideBullets": [
+       "Two heads of equal size can differ in visual prominence.",
+       "Surface patterns might clarify where the head meets the body.",
+       "Scale and clarity together could strengthen a reading about destiny."
+      ],
+      "sourceRefs": [
+       {
+        "source": "thompson-1974",
+        "locator": "Yoruba sculpture criteria"
+       },
+       {
+        "source": "abiodun-2014",
+        "locator": "head and destiny"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Worksheet comparing Yoruba and European collection records with museum labels; say missing information can reveal different decisions about display",
+      "narration": "How would you tell whether a museum knew more about a Yoruba figure than its label let on? Imagine finding a maker’s name and an account of use in the museum’s own collection record. The label gives only a continent, a material, and a century. You can now identify a decision about what visitors get to learn, even if you have no evidence about why the museum made it. Compare the treatment of a European work for which the museum holds similar information. Does the maker’s name make it onto that label? If it does, you have a specific instance of unequal treatment. Suppose instead that both records lack makers’ names. You need to investigate what information came with each work when it entered the collection and what happened to that information afterward.",
+      "slideTitle": "What the museum already knows",
+      "slideBullets": [
+       "A collection record may preserve information omitted from public display.",
+       "Compare labels for works whose records contain similar information.",
+       "Missing names in collection records raise questions about collecting history."
+      ],
+      "sourceRefs": [
+       {
+        "source": "abiodun-2014",
+        "locator": "Critique of the museum frame"
+       },
+       {
+        "source": "abiodun-2014",
+        "locator": "introduction, collecting history"
        }
       ]
      },
@@ -6864,7 +7351,7 @@
     },
     {
      "kind": "image",
-     "spec": "CC0/PD candidate only; verify per-image licence and cultural-protocol screen at build; describe-and-link if no cleared image. Mountain or storm landscape painting, pre-1900, protocol-screened.",
+     "spec": "Mountain or storm landscape painting, pre-1900, protocol-screened.",
      "imageQuery": "Met Open Access mountain landscape sublime",
      "role": "Sublime case",
      "altDraft": "A vast mountain scene with tiny human figures.",
@@ -6957,8 +7444,8 @@
     {
      "question": "Circularity is charged against Hume because what?",
      "options": [
-      "No works survive on its own terms",
-      "He wrote in circles for the works discussed",
+      "The earliest critical records have been lost",
+      "He repeats his opening thesis at the end",
       "Judges and durable works certify each other",
       "Taste changes hourly"
      ],
@@ -6991,10 +7478,10 @@
     {
      "question": "Hume allows blameless differences from what?",
      "options": [
-      "Only ignorance",
+      "Ignorance of artistic conventions",
       "Age, temperament, and culture",
-      "Wealth alone in this account",
-      "Nothing at all"
+      "Differences in purchasing power",
+      "Prejudice against the artist"
      ],
      "answerIndex": 1,
      "explanation": "Some variation no standard should override.",
@@ -7011,7 +7498,7 @@
       "Religious doctrine",
       "Disinterested form",
       "Terror and self-preservation",
-      "Craft skill as the main point"
+      "Mastery of artistic technique"
      ],
      "answerIndex": 2,
      "explanation": "Kant recast Burke's psychology of terror.",
@@ -7026,7 +7513,7 @@
      "question": "The dynamical sublime involves what?",
      "options": [
       "Moral instruction",
-      "Vast number without further qualification",
+      "Magnitude beyond imaginative grasp",
       "Delicate ornament",
       "Nature's might judged from safety"
      ],
@@ -7042,10 +7529,10 @@
     {
      "question": "Kantian beauty is disinterested meaning what?",
      "options": [
-      "Judged by strangers only as a complete account",
+      "Judged by viewers unfamiliar with the artist",
       "Pleasing apart from desire, use, or moral approval",
-      "Boring to everyone by itself in the cases considered",
-      "Free of all feeling in that setting"
+      "Incapable of sustaining the viewer's attention",
+      "Determined by reason apart from feelings of pleasure"
      ],
      "answerIndex": 1,
      "explanation": "Disinterest separates beauty from agreeable and good.",
@@ -7098,6 +7585,9 @@
      "Slide: Five true-judge qualities with age and temperament set outside the circle — separating blameless difference from faulty judging",
      "Slide: Beautiful column marked with a universal voice — distinguishing what Kant's text asserts from whether the assertion holds",
      "Slide: Verdict traced back to practice, comparison and schooling — a practical way to answer the distinction objection",
+     "Slide: Table comparing admiration across countries with admiration across centuries; say Hume needs evidence of both historical and cultural reach",
+     "Slide: Panel linking originality, exemplary form, and an unstated artistic rule; say Kant’s genius must offer other artists more than an unusual result",
+     "Slide: Paired worksheet for a participant’s and a spectator’s accounts of pleasure; say agreement about beauty can conceal different grounds for pleasure",
      "Slide: summary map; say restate each position with its author's name attached."
     ],
     "deepScript": [
@@ -7422,6 +7912,66 @@
        {
         "source": "hume-1757",
         "locator": "true judges"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Table comparing admiration across countries with admiration across centuries; say Hume needs evidence of both historical and cultural reach",
+      "narration": "Suppose a work has delighted audiences in many countries, all within a single age. Another has held the admiration of one country for centuries. Which has the stronger claim on Hume’s standard? The first gives you evidence about variation across nations while leaving durability over time undecided. The second lets you ask how far admiration survives a change of age while leaving its cultural reach uncertain. Hume’s argument gives you a reason to value both kinds of evidence, but no way here to trade a century of admiration for another country’s approval. You can still improve either case. For the first work, seek judgments from another age. For the second, seek judgments from elsewhere. And for both, ask what those audiences actually admired. A record showing that people knew the work for centuries would leave you short of the sustained praise that makes Hume’s inference persuasive.",
+      "slideTitle": "Centuries of praise or countries of admirers?",
+      "slideBullets": [
+       "Widespread admiration within one age leaves historical durability uncertain.",
+       "Centuries of local praise leave the work’s cultural reach open.",
+       "Evidence of continued familiarity alone cannot establish enduring admiration."
+      ],
+      "sourceRefs": [
+       {
+        "source": "hume-1757",
+        "locator": "durability argument"
+       },
+       {
+        "source": "hume-1757",
+        "locator": "true judges"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Panel linking originality, exemplary form, and an unstated artistic rule; say Kant’s genius must offer other artists more than an unusual result",
+      "narration": "How can a work give a rule to art if its maker cannot tell you the rule? Imagine an artist whose way of arranging a form strikes you as original. You ask how to produce another work just as original, and the artist has no answer. That silence might seem to confirm Kant’s account of genius. It could equally leave you with an artist who has done something unusual once and cannot explain it. The missing word is exemplary. What could another artist learn from this particular arrangement? Suppose all you can suggest is to repeat the arrangement exactly. That would give the second artist a procedure at the cost of the very originality you admired. The challenge is to explain how the first work could guide a fresh act of making. That is the sense in which an example can carry a rule its maker cannot put into instructions.",
+      "slideTitle": "How genius gives a rule",
+      "slideBullets": [
+       "An artist’s inability to explain originality leaves genius unproven.",
+       "Exact repetition would sacrifice the originality admired in the first work.",
+       "An exemplary work can guide another artist toward an original result."
+      ],
+      "sourceRefs": [
+       {
+        "source": "kant-1790",
+        "locator": "genius sections 46-49"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Paired worksheet for a participant’s and a spectator’s accounts of pleasure; say agreement about beauty can conceal different grounds for pleasure",
+      "narration": "Imagine that you take part in a work and find pleasure in how your participation helps give it form. A friend who watches finds the form beautiful too. You agree on the verdict, so why worry about disinterest? Ask your friend to describe the order that gives pleasure without referring to any end the work serves. Then try to give your own account while leaving out what you wanted to accomplish by taking part. Perhaps you can still describe the same satisfying order. In that case Kant helps you identify a pleasure you share with the spectator. But suppose the pleasure you most want to explain disappears from your account the moment you leave out your purpose. You have found a limit to what disinterested judgment can explain about participation. Your friend’s agreement on beauty could easily conceal that difference in what each of you values.",
+      "slideTitle": "Does participation change the pleasure?",
+      "slideBullets": [
+       "Participants and spectators might agree about the beauty of a work.",
+       "Both can ask how much pleasure survives setting purpose aside.",
+       "Disinterest may leave the distinctive pleasure of participation unexplained."
+      ],
+      "sourceRefs": [
+       {
+        "source": "kant-1790",
+        "locator": "Analytic of the Beautiful, moments 1-2"
+       },
+       {
+        "source": "kant-1790",
+        "locator": "third moment, purposiveness"
+       },
+       {
+        "source": "gaut-lopes-2013",
+        "locator": "discussion of standard objections"
        }
       ]
      },
@@ -7804,15 +8354,15 @@
    "visuals": [
     {
      "kind": "image",
-     "spec": "CC0/PD candidate only; verify per-image licence and cultural-protocol screen at build; describe-and-link if no cleared image. Abstract painting pre-1970 only if rights-cleared; otherwise original diagram of flat color relations, labeled as diagram.",
+     "spec": "Text-only image study — no image is reproduced on this page. otherwise original diagram of flat color relations, labeled as diagram. Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "imageQuery": "Met Open Access abstract painting",
      "role": "Formal relations",
-     "altDraft": "Flat fields of color in a rectangular composition, shown as diagram if uncleared.",
-     "captionDraft": "Flatness and relation, Greenberg's terms tested."
+     "altDraft": "No image is shown for this study.",
+     "captionDraft": "Text-only study: Flatness and relation, Greenberg's terms tested."
     },
     {
      "kind": "image",
-     "spec": "CC0/PD candidate only; verify per-image licence and cultural-protocol screen at build; describe-and-link if no cleared image. Expressive portrait or landscape with visible gestural brushwork, pre-1900 candidate.",
+     "spec": "Expressive portrait or landscape with visible gestural brushwork, pre-1900 candidate.",
      "imageQuery": "Met Open Access expressive landscape brushwork",
      "role": "Expression case",
      "altDraft": "A landscape with sweeping visible brushstrokes and high color.",
@@ -7912,8 +8462,8 @@
     {
      "question": "Tolstoy judges art chiefly by what?",
      "options": [
-      "Technical difficulty alone",
-      "Price and rarity under those conditions",
+      "Difficulty of artistic execution",
+      "Market price and scarcity",
       "Sincerity of transmitted feeling",
       "Flatness of support"
      ],
@@ -7932,7 +8482,7 @@
       "The whole of value",
       "Proof of skill",
       "Irrelevant to aesthetic value",
-      "A moral duty as a general claim"
+      "An artist's ethical obligation"
      ],
      "answerIndex": 2,
      "explanation": "Significant form, not depiction, carries value.",
@@ -7948,7 +8498,7 @@
      "options": [
       "One universal geometry",
       "Girih, Yoruba, and ink criteria differing",
-      "Frame design without further qualification",
+      "Standardized dimensions for picture frames",
       "Museum lighting"
      ],
      "answerIndex": 1,
@@ -7958,10 +8508,10 @@
     {
      "question": "Steinberg and Clark charged formalism with suppressing what?",
      "options": [
-      "Brushwork as a complete account",
+      "The direction and rhythm of brushstrokes",
       "Subject, history, and social meaning",
       "Color relations",
-      "Canvas texture in the cases considered"
+      "The visible grain of the canvas"
      ],
      "answerIndex": 1,
      "explanation": "Formal reading hid what works visibly carry.",
@@ -7993,9 +8543,9 @@
      "question": "Expression theory struggles most with which work?",
      "options": [
       "Cold, calculated, collaborative work",
-      "A sincere lyric poem by itself",
-      "Improvised song in practice",
-      "A grief-stricken portrait in that setting"
+      "A heartfelt lyric poem about loss",
+      "An improvised song expressing joy",
+      "A portrait conveying the painter's grief"
      ],
      "answerIndex": 0,
      "explanation": "No single sincere feeling need be transmitted.",
@@ -8048,6 +8598,9 @@
      "Slide: Flat color fields beside two dated essays — matching a claim about flatness to what each Greenberg essay can support",
      "Slide: Feeling-flow diagram split between discharge and clarification — strong emotion alone does not make expression",
      "Slide: Formalist arrow questioned by a second tradition — using non-Western criteria to test assumptions before stating a verdict",
+     "Slide: Timeline of delight, tranquil recollection, and a reader's response; say the reader's feeling may match the wrong moment in the poet's experience.",
+     "Slide: Portrait worksheet comparing recognition, line relations, and emotional response; say recognizing a face could change which formal relations you notice.",
+     "Slide: Table comparing a stated design rule with admission to the canon; say an excluded craft work can expose an unstated criterion.",
      "Slide: summary map; say restate each position with its author's name attached."
     ],
     "deepScript": [
@@ -8380,6 +8933,66 @@
        {
         "source": "carroll-1999",
         "locator": "discussion of expression and formalism: romanticism to greenberg"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Timeline of delight, tranquil recollection, and a reader's response; say the reader's feeling may match the wrong moment in the poet's experience.",
+      "narration": "Suppose a poet recalls a moment of delight in tranquility, writes a poem about that delight, and leaves you feeling wonderfully calm. Has the feeling crossed from poet to reader? You have two possible matches to consider. Your calm resembles the poet's state during recollection. It differs from the delight the poet remembers. Wordsworth gives you a reason to expect both feelings to matter in the making of the poem. Tolstoy's question about transmission forces you to decide which feeling the poet expressed. Imagine the poet tells you that delight was what came through most clearly in the finished lines. That testimony would make your calm a poor match, even though the poet also felt calm while writing. If you simply list the emotions that poet and reader have in common, you can make transmission look successful by matching your response to the wrong moment.",
+      "slideTitle": "Which Feeling Reached the Reader?",
+      "slideBullets": [
+       "A poet can recall delight while feeling perfectly calm.",
+       "The reader's response might resemble the mood of recollection.",
+       "The poet's testimony helps identify which feeling the poem expresses."
+      ],
+      "sourceRefs": [
+       {
+        "source": "harrison-wood-2003",
+        "locator": "Wordsworth selection"
+       },
+       {
+        "source": "tolstoy-1897",
+        "locator": "definition chapters"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Portrait worksheet comparing recognition, line relations, and emotional response; say recognizing a face could change which formal relations you notice.",
+      "narration": "Suppose you find a portrait moving only once you recognize it as a portrait. Before that moment, you noticed a balance of lines and colors but felt little. Does your experience count against Bell? It depends on what recognition did for you. Perhaps seeing a face helped you pick out a relation between lines that you'd missed. Bell could still give that relation all the credit for the aesthetic emotion. Or perhaps you can trace the same lines just as clearly either way, and what moves you is the person represented. Bell could classify that response as something other than aesthetic emotion. But then you can press him for a way of telling the two emotions apart. If the sole reason for dismissing your response is that it depends on representation, his claim about representation has become immune to the very experience that might challenge it.",
+      "slideTitle": "The Moment You Recognize a Face",
+      "slideBullets": [
+       "Recognizing a portrait may reveal previously unnoticed relations between lines.",
+       "The person depicted might also account for the viewer's response.",
+       "Bell needs independent grounds for distinguishing aesthetic emotion from other feelings."
+      ],
+      "sourceRefs": [
+       {
+        "source": "bell-1914",
+        "locator": "representation passages"
+       },
+       {
+        "source": "bell-1914",
+        "locator": "significant form"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Table comparing a stated design rule with admission to the canon; say an excluded craft work can expose an unstated criterion.",
+      "narration": "Imagine a critic who draws a universal rule of design from celebrated paintings and then points out how well those paintings satisfy it. A feminist critic asks how the works got into that group. Were women and craft media already excluded when the critic went looking for common features? If so, even a perfect account of the selected works leaves the claim to universality in doubt. Try running the argument in reverse. Write down the rule of design first. Apply it to a work in a craft medium that the canon left out. If the work satisfies the rule, the critic owes you an explanation for its exclusion. If the critic refuses even to consider it because it's craft, you've found a second criterion at work. Membership depends partly on medium, whatever the stated rule of design says.",
+      "slideTitle": "Who Qualified for the Canon?",
+      "slideBullets": [
+       "Earlier exclusions shape which formal qualities a critic finds in common.",
+       "An excluded craft work might satisfy the critic's stated design rule.",
+       "Refusing to assess craft reveals a further restriction on membership."
+      ],
+      "sourceRefs": [
+       {
+        "source": "nochlin-1971",
+        "locator": "canon argument"
+       },
+       {
+        "source": "carroll-1999",
+        "locator": "formalism"
        }
       ]
      },
@@ -8754,10 +9367,10 @@
    "visuals": [
     {
      "kind": "diagram",
-     "spec": "Original diagram: Fountain submission timeline 1917 to museum replica, context changing, object constant.",
+     "spec": "Timeline diagram: Fountain submitted 1917, hidden behind a screen, original lost, known through Alfred Stieglitz's photograph, then later authorised replicas enter museums. Context changes and the physical object changes too — lost original, photograph, and replicas are different things.",
      "role": "Context change",
-     "altDraft": "A timeline with the same fixture icon at submission, hiding, and museum display.",
-     "captionDraft": "Same object, changing context and status."
+     "altDraft": "Timeline from the 1917 Fountain submission through hiding and loss of the original to photograph and later museum replicas.",
+     "captionDraft": "Lost original, later replicas: status and object both have histories."
     },
     {
      "kind": "diagram",
@@ -8768,11 +9381,11 @@
     },
     {
      "kind": "image",
-     "spec": "CC0/PD candidate only; verify per-image licence and cultural-protocol screen at build; describe-and-link if no cleared image. Gallery interior with sparse conceptual installation only if rights-cleared; otherwise diagram of instruction wall drawing grid.",
+     "spec": "Text-only image study — no image is reproduced on this page. otherwise diagram of instruction wall drawing grid. Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "imageQuery": "Met Open Access conceptual art installation",
      "role": "Instruction work",
-     "altDraft": "A wall grid with instruction text beside it, as diagram if uncleared.",
-     "captionDraft": "Idea as machine that makes the art."
+     "altDraft": "No image is shown for this study.",
+     "captionDraft": "Text-only study: Idea as machine that makes the art."
     }
    ],
    "cards": [
@@ -8861,7 +9474,7 @@
     {
      "question": "A ritual object outside Western institutions tests which claim?",
      "options": [
-      "That urinals are plumbing as a general claim",
+      "That a urinal loses its function in a gallery",
       "That ideas need execution",
       "That chairs have definitions",
       "That artworld conferral explains art everywhere"
@@ -8878,10 +9491,10 @@
     {
      "question": "Conceptual art strained formalism by doing what?",
      "options": [
-      "Refusing all viewers in practice in that setting",
+      "Restricting exhibition access to practicing artists",
       "Dematerializing the object into idea and instruction",
-      "Using thicker paint as a general claim",
-      "Returning to portraiture by itself as a complete account"
+      "Building up thick layers of paint to emphasize texture",
+      "Reviving portraiture as a test of visual likeness"
      ],
      "answerIndex": 1,
      "explanation": "Medium-specific criteria lose their object.",
@@ -8896,9 +9509,9 @@
      "question": "Fountain's later status changed through what history?",
      "options": [
       "Its reception through photographs and replicas",
-      "Its signature for the works discussed under those conditions",
-      "Its price on its own terms in this account",
-      "Its plumbing function as the main point"
+      "The discovery of Duchamp's signature beneath Mutt's",
+      "The original's record-breaking auction sale",
+      "Its installation as working gallery plumbing"
      ],
      "answerIndex": 0,
      "explanation": "The original submission was lost or destroyed; reception through photographs, reconstructions, and replicas changed its status, unlike Danto's hypothetical perceptually identical pair.",
@@ -8907,9 +9520,9 @@
     {
      "question": "Institutional critique exposes what?",
      "options": [
-      "Only bad lighting on its own terms in this account",
-      "Forged signatures for the works discussed",
-      "Ticket prices alone as the main point under those conditions",
+      "Lighting defects that distort the color of paintings",
+      "Forged signatures revealed by pigment analysis",
+      "The relationship between ticket prices and resale value",
       "Museum framing, funding, and labor as part of the work"
      ],
      "answerIndex": 3,
@@ -8925,7 +9538,7 @@
      "question": "Danto's later definition requires what?",
      "options": [
       "Embodied meaning: aboutness embodied",
-      "Museum ownership in the cases considered",
+      "Acquisition by a public art museum",
       "Artist signature",
       "Expensive materials"
      ],
@@ -8943,7 +9556,7 @@
      "options": [
       "Ways past art was correctly regarded",
       "Ancient materials",
-      "Future markets without further qualification",
+      "Anticipated demand from collectors",
       "National schools"
      ],
      "answerIndex": 0,
@@ -8957,7 +9570,7 @@
     }
    ],
    "practice": {
-    "prompt": "Write 600 words testing Danto, Dickie, and Levinson against Fountain, a LeWitt instruction piece, and one ritual object, stating where each theory strains.",
+    "prompt": "Write 600 words testing Danto, Dickie, and Levinson against Fountain, a LeWitt instruction piece, and one ritual object, stating where each theory strains. Inspect the specific work you write about through a linked holder record in this unit's image studies or a museum collection page, and name its maker, title, date, medium, and holder in your answer; if no linked record fits your choice, say so and state how you found the work you used.",
     "rubric": [
      "Each theory stated from its author",
      "Three cases described accurately",
@@ -8997,12 +9610,15 @@
      "Slide: Three panels labeled object, photograph, dictionary definition — testing each panel as the artwork shows that the relation among them carries the work",
      "Slide: Two parallel paths from maker and from artworld to one object — Levinson's intention test and Dickie's conferral test can come apart",
      "Slide: Timeline icon at the hiding stage, flanked by document and interview markers — different evidence settles different claims about Fountain",
+     "Slide: Three panels comparing Kosuth's arrangement with a substituted chair likeness; say changing which chair appears alters how the arrangement embodies meaning.",
+     "Slide: Wall drawing worksheet separating prescribed choices from open choices; say LeWitt's general account cannot settle every decision about execution.",
+     "Slide: Fountain timeline paired with a museum collection record worksheet; say a museum's account can preserve the challenge to exhibition authority or emphasize fame.",
      "Slide: summary map; say restate each position with its author's name attached."
     ],
     "deepScript": [
      {
       "beat": "Slide: diagram for 'Readymades and the avant-garde challenge'; say duchamp's fountain (1917), a purchased urinal signed 'r.",
-      "narration": "This lecture is about Avant-Garde, Conceptual Art, the Artworld: Danto and Dickie. By the end, you should be able to do this: explain how readymades and conceptual work forced institutional and historical theories. In 1917 Marcel Duchamp bought a urinal, signed it R. Mutt, and submitted it to an exhibition that had promised to show anything. The work, Fountain, was hidden behind a screen. Look at the image on screen: fountain submission timeline 1917 to museum replica, context changing, object constant; describe what you actually see before you interpret it. Separate what is observed from what is inferred; the observation can be checked by anyone, while the inference has to earn its keep.",
+      "narration": "This lecture is about Avant-Garde, Conceptual Art, the Artworld: Danto and Dickie. By the end, you should be able to do this: explain how readymades and conceptual work forced institutional and historical theories. In 1917 Marcel Duchamp bought a urinal, signed it R. Mutt, and submitted it to an exhibition that had promised to show anything. The work, Fountain, was hidden behind a screen. Look at the image on screen: fountain timeline: 1917 submission, hiding, loss of the original, photograph, later authorised replicas — context and object both change; describe what you actually see before you interpret it. Separate what is observed from what is inferred; the observation can be checked by anyone, while the inference has to earn its keep.",
       "slideTitle": "Avant-Garde, Conceptual Art, the Artworld",
       "slideBullets": [
        "Duchamp's Fountain (1917), a purchased urinal signed 'R. Mutt', was submitted",
@@ -9325,6 +9941,70 @@
       ]
      },
      {
+      "beat": "Slide: Three panels comparing Kosuth's arrangement with a substituted chair likeness; say changing which chair appears alters how the arrangement embodies meaning.",
+      "narration": "Change just one thing in a hypothetical version of One and Three Chairs. Leave the chair and the dictionary entry in place, but substitute a photograph of a different chair. The definition still fits both chairs. What breaks is the link between this particular chair and the one you see in the photograph. That difference gives you a way to argue for a reading of Kosuth using Danto's later terms. Say the work is about how we identify something as a chair. Then explain how the arrangement embodies that question. In Kosuth's version, you can move from the chair to its photograph without changing which chair you're considering. In the altered version, you have to decide how two different chairs can answer to the same word. Both arrangements could carry meaning, so identifying the subject alone would miss the difference between them.",
+      "slideTitle": "What If the Chairs Differed?",
+      "slideBullets": [
+       "A different chair could still fit the same dictionary definition.",
+       "The substitution breaks the connection to one particular chair.",
+       "Danto's account asks how the arrangement gives its subject concrete form."
+      ],
+      "sourceRefs": [
+       {
+        "source": "harrison-wood-2003",
+        "locator": "Kosuth selection"
+       },
+       {
+        "source": "danto-1981",
+        "locator": "definition chapters"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Wall drawing worksheet separating prescribed choices from open choices; say LeWitt's general account cannot settle every decision about execution.",
+      "narration": "LeWitt calls execution perfunctory. How much follows from that word? Imagine two people carrying out the same instruction for a wall drawing. They disagree about whether they can choose the spacing of the lines in a grid. Before deciding which drawing follows LeWitt's idea, find the words that would settle their disagreement. If the instruction specifies the spacing, you can explain why one execution departs from it. If the instruction leaves that choice open, the two results might differ while remaining equally faithful to the idea. There's a limit here to what you can learn from LeWitt's Sentences on Conceptual Art. His account of the role of execution gives you a reason to consult the instruction. It can't supply the missing terms of a particular drawing. That distinction matters when you credit LeWitt for the idea and describe the work others did.",
+      "slideTitle": "Who Decides the Line Spacing?",
+      "slideBullets": [
+       "A particular instruction may settle how far apart lines belong.",
+       "Open choices could allow equally faithful drawings to differ visibly.",
+       "LeWitt's general statements leave individual drawing instructions to be examined."
+      ],
+      "sourceRefs": [
+       {
+        "source": "harrison-wood-2003",
+        "locator": "LeWitt sentences"
+       },
+       {
+        "source": "harrison-wood-2003",
+        "locator": "LeWitt"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Fountain timeline paired with a museum collection record worksheet; say a museum's account can preserve the challenge to exhibition authority or emphasize fame.",
+      "narration": "Suppose you find a museum collection entry for a replica of Fountain. How would you use it to argue that the work still challenges museums? First, give the replica its own date and medium, along with the maker, title, and holding museum as the record gives them. Reserve nineteen seventeen for the submission. Then read the museum's account for what it asks visitors to appreciate. Does it draw attention to the gap between the Society of Independent Artists' open entry rule and its decision to hide the work? Or does it lean on Fountain's later fame as evidence of importance? The first approach could turn the museum visit into an occasion to question who controls exhibition. The second could make institutional approval the point of the visit. A museum could even do both. Acquisition alone tells you too little to decide whether Duchamp's challenge survives.",
+      "slideTitle": "Fountain After Museum Acceptance",
+      "slideBullets": [
+       "The replica's collection record should distinguish its date from the original submission.",
+       "Museum accounts can invite visitors to question control over exhibitions.",
+       "Celebrating Fountain's fame may reinforce the authority it once challenged."
+      ],
+      "sourceRefs": [
+       {
+        "source": "harrison-wood-2003",
+        "locator": "Duchamp documents"
+       },
+       {
+        "source": "harrison-wood-2003",
+        "locator": "institutional critique selections"
+       },
+       {
+        "source": "dickie-1984",
+        "locator": "institutional theory"
+       }
+      ]
+     },
+     {
       "beat": "Slide: summary map; say restate each position with its author's name attached.",
       "narration": "Bring the threads together before you practise. If art can be an idea, an instruction, or a purchased object, what makes it art? Philosophers answered with context. Arthur Danto argued an atmosphere of art theory and history, the artworld, makes the difference between a Brillo box and art. George Dickie argued institutions confer art status. Jerrold Levinson argued history links new work to old ways of regarding. Your practice task is this: write 600 words testing Danto, Dickie, and Levinson against Fountain, a LeWitt instruction piece, and one ritual object, stating where each theory strains. Judge the attempt against these tests: each theory stated from its author; three cases described accurately; gatekeeper and scope objections addressed. Finish by stating, in one sentence, what evidence would change your judgement; that sentence is the difference between an opinion and an argument.",
       "slideTitle": "Practice and judgement",
@@ -9360,7 +10040,7 @@
      },
      {
       "beat": "Slide: LeWitt sentences panel; say the idea makes the art.",
-      "narration": "First, Readymades and the avant-garde challenge. Duchamp's Fountain (1917), a purchased urinal signed 'R. Mutt', was submitted to the Society of Independent Artists, which hid it despite its open-entry rule. Duchamp's readymades attacked retinal art and handcraft criteria, choosing objects with visual indifference, by his account. One check to keep in mind: What happened to Fountain in 1917? Submitted to an open-entry show, it was hidden behind a screen. Decades later it topped polls of influential modern art. State the strongest version of the rival view before answering it, or the answer proves nothing. Look at the image on screen: fountain submission timeline 1917 to museum replica, context changing, object constant; describe what you actually see before you interpret it. Ask what a sceptic would demand next, and whether the material in this unit can supply it or honestly cannot. One more check to keep in mind: Artists turned the frame into subject matter.",
+      "narration": "First, Readymades and the avant-garde challenge. Duchamp's Fountain (1917), a purchased urinal signed 'R. Mutt', was submitted to the Society of Independent Artists, which hid it despite its open-entry rule. Duchamp's readymades attacked retinal art and handcraft criteria, choosing objects with visual indifference, by his account. One check to keep in mind: What happened to Fountain in 1917? Submitted to an open-entry show, it was hidden behind a screen. Decades later it topped polls of influential modern art. State the strongest version of the rival view before answering it, or the answer proves nothing. Look at the image on screen: fountain timeline: 1917 submission, hiding, loss of the original, photograph, later authorised replicas — context and object both change; describe what you actually see before you interpret it. Ask what a sceptic would demand next, and whether the material in this unit can supply it or honestly cannot. One more check to keep in mind: Artists turned the frame into subject matter.",
       "slideTitle": "Readymades and the avant-garde challenge",
       "slideBullets": [
        "Duchamp's Fountain (1917), a purchased urinal signed 'R. Mutt', was submitted",
@@ -9695,11 +10375,11 @@
     },
     {
      "kind": "image",
-     "spec": "CC0/PD candidate only; verify per-image licence and cultural-protocol screen at build; describe-and-link if no cleared image. European oil painting with female figure, pre-1900, protocol-screened, for gaze analysis.",
+     "spec": "Text-only image study — no image is reproduced on this page. European oil painting with female figure, pre-1900, protocol-screened, for gaze analysis. Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "imageQuery": "Met Open Access reclining figure painting",
      "role": "Gaze case",
-     "altDraft": "A reclining figure in an interior, gaze directed outward.",
-     "captionDraft": "Who looks, who is looked at: argue from the picture."
+     "altDraft": "No image is shown for this study. A reclining figure in an interior, gaze directed outward.",
+     "captionDraft": "Text-only study: Who looks, who is looked at: argue from the picture."
     },
     {
      "kind": "diagram",
@@ -9791,9 +10471,9 @@
      "question": "Gaze analysis must be argued from what?",
      "options": [
       "Composition and context",
-      "Assumption alone",
-      "Artist gender alone",
-      "Ticket sales in practice"
+      "Presumed viewer motives",
+      "The artist's gender",
+      "Exhibition ticket sales"
      ],
      "answerIndex": 0,
      "explanation": "Evidence in picture and setting, not slogan.",
@@ -9821,8 +10501,8 @@
      "options": [
       "Leaves canon criteria untouched",
       "Removes men from history",
-      "Ends all judgment by itself",
-      "Completes art history in that setting"
+      "Eliminates judgments of merit",
+      "Completes the historical record"
      ],
      "answerIndex": 0,
      "explanation": "Criteria, not only names, must change.",
@@ -9836,8 +10516,8 @@
     {
      "question": "Appropriation versus influence is distinguished by what?",
      "options": [
-      "Age of the source in the cases considered",
-      "Medium used as a complete account",
+      "The time elapsed since the source was made",
+      "Whether the borrowing changes the medium",
       "The borrower's fame",
       "Evidence about power, consent, and benefit"
      ],
@@ -9848,10 +10528,10 @@
     {
      "question": "Critique of canon aims at what, finally?",
      "options": [
-      "Abolishing all judgment on its own terms",
+      "Abandoning judgments of artistic merit",
       "Judgment with stated criteria answering for exclusions",
-      "Replacing one essence with another as the main point",
-      "Counting without reading for the works discussed"
+      "Defining a new universal essence of artistic greatness",
+      "Measuring inclusion through artist headcounts"
      ],
      "answerIndex": 1,
      "explanation": "Nochlin: criteria stated, exclusions answered.",
@@ -9865,8 +10545,8 @@
     {
      "question": "Access belongs in aesthetics because it decides what?",
      "options": [
-      "Only ticket pricing",
-      "Frame colors without further qualification",
+      "How museums calculate ticket revenue",
+      "Which frame colors suit a painting",
       "Storage temperature",
       "Whose looking counts in the museum"
      ],
@@ -9916,6 +10596,9 @@
      "Slide: Five-stage funnel with red exclusion marks — a gap visible at the narrow end may have opened much earlier",
      "Slide: Funnel diagram with an academy record beside a tally sheet — records of barriers and counts of disparity prove different things",
      "Slide: Reclining or displayed figure beside steps, lighting and label icons — how a body is shown and who can get in are separate tests",
+     "Slide: Three possible museum labels for a domestic portrait; say the wording can supply a relationship the portrait leaves open",
+     "Slide: Table pairing revised museum wording with a collecting history; say correcting an exotic description leaves the circumstances of transfer unresolved",
+     "Slide: Audit table assigning roles to Nochlin, Pollock and the Guerrilla Girls; say a poster campaign can supply both an example and a critical method",
      "Slide: summary map; say restate each position with its author's name attached."
     ],
     "deepScript": [
@@ -10248,6 +10931,70 @@
        {
         "source": "siebers-2010",
         "locator": "disability aesthetics"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Three possible museum labels for a domestic portrait; say the wording can supply a relationship the portrait leaves open",
+      "narration": "Suppose a museum label describes two people in a domestic portrait as husband and wife. A second label calls them lovers, and a third suggests chosen kinship. How much of that language can the interior support? It places the figures together in a domestic setting. Even if you accept that they share a home, you still need evidence for the relationship each label proposes. Try crossing out just the words husband and wife. If the case for marriage disappears with those words, you have located the straight default in the writing. A queer reading can make that discovery without settling whom either person desired. To go further, identify what you think codes desire in the portrait and explain how the context supports that reading. Chosen kinship deserves its own argument too. Calling two people kin makes a different claim from saying they desire each other.",
+      "slideTitle": "Who supplied the marriage?",
+      "slideBullets": [
+       "A shared domestic setting leaves several possible relationships open.",
+       "Removing the label's marriage claim can expose a heterosexual assumption.",
+       "Coded desire and chosen kinship require distinct supporting arguments."
+      ],
+      "sourceRefs": [
+       {
+        "source": "meyer-2013",
+        "locator": "queer art history"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Table pairing revised museum wording with a collecting history; say correcting an exotic description leaves the circumstances of transfer unresolved",
+      "narration": "Imagine a metropolitan museum that rewrites a label after reading Edward Said. The old wording offered one work as a picture of an entire exotic Orient. The new wording attributes that idea to the Western writers who constructed it. What has the museum corrected? You can point to a change in who gets to speak for whom. But suppose the museum also claims that the revision answers an objection about coercion. For that claim you need a different part of the museum's account. Trace the work's movement into the collection and ask who could consent to the transfer and under what conditions. Who held power over the decision, and who benefited from it? Where coercion is documented, say so directly. Where the record is silent, a history of coercion in many colonial collections gives you good reason to investigate this transfer. It cannot supply the missing evidence of how this particular work changed hands.",
+      "slideTitle": "A revised label and an unresolved transfer",
+      "slideBullets": [
+       "Revised wording can identify who constructed an exotic account.",
+       "Collecting histories address the circumstances under which works changed hands.",
+       "Documented colonial coercion warrants investigating the circumstances of individual transfers."
+      ],
+      "sourceRefs": [
+       {
+        "source": "said-1978",
+        "locator": "introduction"
+       },
+       {
+        "source": "abiodun-2014",
+        "locator": "collecting history"
+       },
+       {
+        "source": "harrison-wood-2003",
+        "locator": "postcolonial selections"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Audit table assigning roles to Nochlin, Pollock and the Guerrilla Girls; say a poster campaign can supply both an example and a critical method",
+      "narration": "Here's a small count you can check inside the study section on Nochlin. Count named contributors once each, allowing a collective to count as one. You get three entries, Linda Nochlin, Griselda Pollock, and the Guerrilla Girls. How many supply a method you could borrow? If you count only those credited with an explicit argument about the canon, you might enter two. Nochlin explains institutional exclusion and Pollock questions the terms of recovery. The poster campaigns appear as an example. But try borrowing the Guerrilla Girls' procedure. Count women in a gallery and make the result part of an argument about the gallery itself. By that criterion, all three entries offer ways to conduct a critique. I would give the posters both roles, example and method, and report the overlap. Otherwise the audit risks repeating the very judgment it was meant to examine about where theory can be found.",
+      "slideTitle": "Counting the posters twice",
+      "slideBullets": [
+       "Counting the Guerrilla Girls collectively yields three named contributors.",
+       "The posters demonstrate a procedure another gallery critic could adopt.",
+       "Allowing overlapping roles changes how the audit recognizes critical methods."
+      ],
+      "sourceRefs": [
+       {
+        "source": "harrison-wood-2003",
+        "locator": "Guerrilla Girls selection"
+       },
+       {
+        "source": "pollock-griselda-1988",
+        "locator": "counter-practices"
+       },
+       {
+        "source": "gaut-lopes-2013",
+        "locator": "Turning the critique on this selection"
        }
       ]
      },
@@ -10730,7 +11477,7 @@
       "Too much documentation",
       "Excessive difficulty",
       "Smoothing over exclusion and conflict",
-      "Ignoring audiences in this account"
+      "Reducing audiences to passive spectators"
      ],
      "answerIndex": 2,
      "explanation": "Antagonism may be honester than harmony.",
@@ -10761,9 +11508,9 @@
     {
      "question": "A model output shown as evidence of art quality would violate what?",
      "options": [
-      "Framing custom by itself",
-      "Nothing at all in that setting",
-      "Color theory in practice as a complete account",
+      "Gallery conventions for framing digital prints",
+      "A requirement to disclose the model's training date",
+      "A rule favoring complementary color schemes",
       "This unit's diagram-only rule for model outputs"
      ],
      "answerIndex": 3,
@@ -10775,7 +11522,7 @@
      "options": [
       "Works cannot be documented",
       "Participants labor; the artist signs",
-      "Nobody attends under those conditions",
+      "Low attendance prevents attribution",
       "Audiences refuse credit"
      ],
      "answerIndex": 1,
@@ -10791,7 +11538,7 @@
      "question": "Hertzmann argues image systems chiefly do what?",
      "options": [
       "Extend human tools and intentions",
-      "End copyright as a general claim",
+      "Make artistic copyright obsolete",
       "Prove machines feel",
       "Replace artists entirely"
      ],
@@ -10808,7 +11555,7 @@
      "question": "Platform metrics matter aesthetically because they do what?",
      "options": [
       "Replace conservation",
-      "Mix pigments in the cases considered",
+      "Determine digital pigment ratios",
       "Set canvas sizes",
       "Gatekeep visibility and attention"
      ],
@@ -10823,7 +11570,7 @@
     }
    ],
    "practice": {
-    "prompt": "Write 700 words arguing one live question — participation, AI-made images, or everyday aesthetics — from two primary statements and one critic, all dated, ending with your verdict and what evidence would change it.",
+    "prompt": "Write 700 words arguing one live question — participation, AI-made images, or everyday aesthetics — from two primary statements and one critic, all dated, ending with your verdict and what evidence would change it. Inspect the specific work you write about through a linked holder record in this unit's image studies or a museum collection page, and name its maker, title, date, medium, and holder in your answer; if no linked record fits your choice, say so and state how you found the work you used.",
     "rubric": [
      "Two primary statements and one critic, dated",
      "Older framework (expression/form/institution) mapped",
@@ -10863,6 +11610,9 @@
      "Slide: One software work branching into a migrated version and an emulated version — preserving digital art means choosing which behaviors must survive",
      "Slide: Participation diagram with dated source tags on its arrows — each source supports only claims that fit its moment and subject",
      "Slide: Interface frame inside a larger platform feed — design shapes the encounter while metrics shape who reaches it",
+     "Slide: Paired panels of a staged meal and an ordinary meal; say appetite can inform aesthetic judgment on either occasion",
+     "Slide: Worksheet linking participant decisions to the museum's collection record; say credit for documenting a conversation can differ from credit for shaping it",
+     "Slide: Prompt and selection worksheet paired with a 2018 to 2025 timeline; say evidence of expressive choice leaves copyrightability a separate question",
      "Slide: summary map; say restate each position with its author's name attached."
     ],
     "deepScript": [
@@ -11195,6 +11945,74 @@
        {
         "source": "paul-2015",
         "locator": "digital art survey"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Paired panels of a staged meal and an ordinary meal; say appetite can inform aesthetic judgment on either occasion",
+      "narration": "Would a meal lose its aesthetic interest if the artist never staged it? Imagine the same meal on two occasions. On the first, an artist brings people together to eat. On the second, they eat together in the ordinary course of the day. Keep the food, the company, and even the conversation the same. Bourriaud gives you a reason to single out the first occasion as art. Someone has made the encounter itself the form of the work. Saito gives you a reason to attend just as carefully to the second occasion. Consider how the meal looks to you when you are hungry and how it looks once you have eaten. If appetite changes which qualities draw your attention, setting appetite aside would cost you part of the experience you wanted to describe. You could therefore defend the aesthetic interest of both meals while reserving your judgment about whether the second one counts as a work of art.",
+      "slideTitle": "The meal without the artist",
+      "slideBullets": [
+       "Staging makes the shared encounter available as an artistic form.",
+       "Hunger can influence which qualities of a meal attract attention.",
+       "An ordinary meal can sustain aesthetic interest outside an artistic encounter."
+      ],
+      "sourceRefs": [
+       {
+        "source": "bourriaud-2002",
+        "locator": "relational form"
+       },
+       {
+        "source": "saito-2007",
+        "locator": "against disinterest"
+       },
+       {
+        "source": "saito-2007",
+        "locator": "everyday aesthetics"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Worksheet linking participant decisions to the museum's collection record; say credit for documenting a conversation can differ from credit for shaping it",
+      "narration": "An artist says the audience made the work. The museum collection page names only the artist. Before calling that a contradiction, find out which question each statement answers. Suppose the work consisted of a conversation and the museum holds documentation of it. Copy down the title and date the museum gives, then read the medium carefully. Does that entry identify the encounter, its documentation, or a version of a digital work that incorporates the conversation? Pair the credited maker with exactly what the museum holds. Then return to the artist's statement and ask which decisions the participants made about the exchange. They might have shaped every turn of the conversation while having no say in how it was documented. That would give you grounds for a claim about shared authorship of the encounter, and a reason to investigate who controlled its later presentation. If none of the linked records fits, explain how you located the work and identify the record you actually consulted.",
+      "slideTitle": "Who authored the documentation?",
+      "slideBullets": [
+       "The listed medium helps identify what the museum actually holds.",
+       "Participants might shape an exchange without controlling its later presentation.",
+       "Compare the museum's attribution with decisions described in the artist's account."
+      ],
+      "sourceRefs": [
+       {
+        "source": "bishop-2012",
+        "locator": "artificial hells, labor chapters"
+       },
+       {
+        "source": "kester-2004",
+        "locator": "dialogical aesthetics"
+       },
+       {
+        "source": "paul-2015",
+        "locator": "digital art"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Prompt and selection worksheet paired with a 2018 to 2025 timeline; say evidence of expressive choice leaves copyrightability a separate question",
+      "narration": "Consider the leap from saying a prompt expresses an intention to saying the prompter holds copyright in the finished picture. How many questions did that sentence skip? Take a hypothetical prompt asking for a well-kept room. The words tell you something about the room the person wanted. They tell you very little about which surface qualities of the room led that person to choose one machine-made picture over another. A record of the alternatives and the reasons for choosing would strengthen an argument about expression through selection. Aaron Hertzmann's 2018 account of computers as tools gives you a way to frame that argument. Applying it to this particular room is your move. For the separate question of copyrightability, consult the United States Copyright Office's 2025 report on human authorship, prompting, and selection. Check which human decisions its discussion addresses before drawing any conclusion about the room. Even a convincing account of why someone preferred one version leaves the legal question open.",
+      "slideTitle": "From expressive choice to copyrightability",
+      "slideBullets": [
+       "A prompt reveals only part of the prompter's expressive intention.",
+       "Rejected alternatives can clarify the significance of the final selection.",
+       "The 2025 copyright report addresses human authorship, prompting, and selection."
+      ],
+      "sourceRefs": [
+       {
+        "source": "hertzmann-2018",
+        "locator": "authorship discussion"
+       },
+       {
+        "source": "usco-ai-2025",
+        "locator": "human authorship, prompting and selection (2025 report)"
        }
       ]
      },

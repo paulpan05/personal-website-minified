@@ -7,6 +7,7 @@ import {
   type ArtLectureEntry,
   type ArtLectureTier,
 } from '@/lib/art/lecture'
+import { readerText } from './readerText'
 
 /**
  * Unit lecture player (short/deep tiers, Study parity): tier

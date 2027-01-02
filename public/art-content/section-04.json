@@ -243,10 +243,10 @@
    "visuals": [
     {
      "kind": "image",
-     "spec": "Sarcophagus relief with biblical scenes, museum-held, CC0 candidate only; funerary context stated in caption",
+     "spec": "Text-only image study — no image is reproduced on this page. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "close looking at shared workshop style",
-     "altDraft": "Marble sarcophagus front carved with small biblical scenes in two registers",
-     "captionDraft": "A late Roman sarcophagus: familiar carving, new stories.",
+     "altDraft": "No image is shown for this study. Marble sarcophagus front carved with small biblical scenes in two registers",
+     "captionDraft": "Text-only study: A late Roman sarcophagus: familiar carving, new stories.",
      "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
      "imageQuery": "Met Open Access sarcophagus Jonah late Roman marble",
      "auditNotes": "Caption production note removed: Holder, date, and provenance to be verified per image record.",
@@ -254,10 +254,10 @@
     },
     {
      "kind": "image",
-     "spec": "Synagogue mosaic floor detail with zodiac and Torah shrine; site photography rights and sacred-space protocol check required",
+     "spec": "Text-only image study — no image is reproduced on this page. Synagogue mosaic floor detail with zodiac and Torah shrine; Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "setting and communal identity",
-     "altDraft": "Mosaic floor with a zodiac wheel and panels of Jewish symbols",
-     "captionDraft": "Synagogue mosaic imagery inside Roman floor conventions.",
+     "altDraft": "No image is shown for this study. Mosaic floor with a zodiac wheel and panels of Jewish symbols",
+     "captionDraft": "Text-only study: Synagogue mosaic imagery inside Roman floor conventions.",
      "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
      "imageQuery": "Beth Alpha synagogue mosaic zodiac public domain",
      "auditNotes": "Caption production note removed: verify photograph licence before use. Caption production wording removed: Synagogue mosaic imagery inside Roman floor conventions;.",
@@ -265,10 +265,10 @@
     },
     {
      "kind": "image",
-     "spec": "Sasanian silver plate with hunting king, CC0 museum candidate",
+     "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "court gift and royal claim",
-     "altDraft": "Silver plate showing a mounted king hunting animals",
-     "captionDraft": "Sasanian court silver travelled widely beyond Iran.",
+     "altDraft": "No image is shown for this study. Silver plate showing a mounted king hunting animals",
+     "captionDraft": "Text-only study: Sasanian court silver travelled widely beyond Iran.",
      "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
      "imageQuery": "Met Open Access Sasanian silver plate hunting king",
      "protocolScreen": "protocol/provenance screen in rightsNote and spec; retained",
@@ -383,7 +383,7 @@
     {
      "question": "A carved shepherd appears on a tomb. What best identifies its meaning?",
      "options": [
-      "Its resemblance to earlier Greek statues alone, without context",
+      "Its formal resemblance to Greek shepherd statues",
       "Its size relative to the burial chamber walls",
       "Its material cost compared with other tombs",
       "Its setting, inscriptions, and neighbouring scenes"
@@ -400,10 +400,10 @@
     {
      "question": "Elsner's account of late-antique art stresses what?",
      "options": [
-      "Complete rejection of every Roman form",
+      "Abandonment of Roman visual conventions",
       "Adaptation of Roman habits to new uses",
       "A single style imposed by one religion",
-      "Sudden collapse of all craft skill at once"
+      "Rapid decline in Roman workshop skills"
      ],
      "answerIndex": 1,
      "explanation": "Change is read as reworking, not simple decline.",
@@ -455,7 +455,7 @@
     {
      "question": "Donor portraits in church mosaics show what?",
      "options": [
-      "That churches banned all other figures",
+      "That churches prohibited images of saints",
       "That worshippers ignored the apse image",
       "Patronage made visible in sacred space",
       "That donors painted the mosaics themselves"
@@ -472,7 +472,7 @@
     {
      "question": "Which dating evidence is strongest here?",
      "options": [
-      "A modern guess based on subject alone",
+      "A date inferred from the biblical subject",
       "A dealer's story about an old collection",
       "An inscription tied to a building phase",
       "A resemblance to a famous older work"
@@ -492,7 +492,7 @@
     }
    ],
    "practice": {
-    "prompt": "Choose one object type (sarcophagus, synagogue mosaic, church apse, or Sasanian plate). In 300 words, identify its setting, material, audience, and claim, then state one thing the evidence cannot settle.",
+    "prompt": "Choose one object type (sarcophagus, synagogue mosaic, church apse, or Sasanian plate). In 300 words, identify its setting, material, audience, and claim, then state one thing the evidence cannot settle. Inspect the specific work you write about through a linked holder record in this unit's image studies or a museum collection page, and name its maker, title, date, medium, and holder in your answer; if no linked record fits your choice, say so and state how you found the work you used.",
     "rubric": [
      "Names setting, material, and likely audience from visual evidence",
      "Separates shared style from community-specific meaning",
@@ -531,6 +531,9 @@
      "Slide: Synagogue zodiac floor beside the silver hunting plate — two literal readings fail for the same reason",
      "Slide: Silver plate with a mounted hunting king — building the written analysis from identification through comparison to uncertainty",
      "Slide: Diagram of claims matched to evidence — broad interpretations and single dates need different kinds of checking",
+     "Slide: Basilica plan with aisles, altar, and apse portraits; say the donor's position allows status and hope for salvation to coexist.",
+     "Slide: Comparison table of royal rock reliefs and silver hunting plates; say the landscape and the gift give royal power different kinds of reach.",
+     "Slide: Synagogue floor worksheet separating building date, panel subjects, and restored colour; say a secure building date leaves the original colour match uncertain.",
      "Slide: comparison table — mechanism, material, patron, and uncertainty side by side."
     ],
     "deepScript": [
@@ -871,6 +874,66 @@
        {
         "source": "hoffman-2007",
         "locator": "reading evidence honestly"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Basilica plan with aisles, altar, and apse portraits; say the donor's position allows status and hope for salvation to coexist.",
+      "narration": "Suppose the only part of an early church plan you could recover was a long hall with aisles. Would you know whether people gathered there for Christian worship? A civic basilica could give you the same outline. Add an altar and an apse mosaic of Christ, and you can explain how the hall directed attention during worship. Now suppose a donor appears in that mosaic too. Does the donor compete with Christ for your attention? Try answering by describing what each figure brings to the apse. Christ helps identify the focus of worship. The donor gives the worshippers a person to associate with the wealth that helped furnish their church. The placement also allows a second reading of that public display of wealth. Someone whose status was visible to the congregation could also be pictured there in hope of salvation. Those two readings of the portrait can hold together.",
+      "slideTitle": "A donor in the apse",
+      "slideBullets": [
+       "An aisled hall alone could equally suggest a civic basilica.",
+       "The altar and apse mosaic help establish Christian use.",
+       "A donor portrait can express both social standing and religious hope."
+      ],
+      "sourceRefs": [
+       {
+        "source": "elsner-2018",
+        "locator": "synagogue, church, and public image"
+       },
+       {
+        "source": "hoffman-2007",
+        "locator": "synagogue, church, and public image"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Comparison table of royal rock reliefs and silver hunting plates; say the landscape and the gift give royal power different kinds of reach.",
+      "narration": "How much of a Sasanian king's claim could travel with a gift? Imagine trying to send the message of a victory relief on a silver hunting plate. You could keep the king at the centre of the action, exchanging victory for the hunt as a way to show his power. What would you lose in the exchange? The rock face itself belongs to a landscape associated with earlier Iranian memory. A recipient could take the silver away and still see the mounted hunter, but the landscape would stay behind. The plate gains something in return. Giving it makes the court part of an exchange in which someone receives a costly piece of silver bearing the royal claim. That helps explain why a map of plate finds and a map of royal reliefs would answer different questions. One traces the reach of portable silver, the other the places kings chose to associate with victory.",
+      "slideTitle": "Royal power on rock and silver",
+      "slideBullets": [
+       "The landscape connects royal victories with earlier Iranian memory.",
+       "A court gift carries the royal hunter into another person's hands.",
+       "Relief locations and plate findspots reveal different aspects of royal power."
+      ],
+      "sourceRefs": [
+       {
+        "source": "hoffman-2007",
+        "locator": "sasanian iran and the east"
+       },
+       {
+        "source": "met-heilbrunn",
+        "locator": "sasanian iran and the east"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Synagogue floor worksheet separating building date, panel subjects, and restored colour; say a secure building date leaves the original colour match uncertain.",
+      "narration": "Imagine a museum record for a synagogue floor that gives a date for the building and mentions repainting but says nothing about which panels were restored. You want to argue that matching colours link the zodiac to the Torah shrine. How much of that argument survives the gap in the record? First, put the colour match into words you can defend. The panels share colours as they appear today. Next, ask whether the building date puts those colours there when the floor was laid. Even a secure date for that phase of the synagogue would leave the repainting question open. You would need a record identifying the areas repainted before you could rely on the match. Meanwhile, you can still ask why a community placed a zodiac and a Torah shrine on the same floor. That question depends on the subjects surviving together, and you can pursue it without assigning a meaning to their colours.",
+      "slideTitle": "Did the mosaic colours always match?",
+      "slideBullets": [
+       "Matching colours today might reflect later work on the floor.",
+       "A restoration record could identify which panels received new colour.",
+       "The surviving subjects still invite comparison within their synagogue setting."
+      ],
+      "sourceRefs": [
+       {
+        "source": "met-heilbrunn",
+        "locator": "reading evidence honestly"
+       },
+       {
+        "source": "hoffman-2007",
+        "locator": "synagogue, church, and public image"
        }
       ]
      },
@@ -1312,21 +1375,22 @@
    "visuals": [
     {
      "kind": "image",
-     "spec": "Icon of Virgin and Child or Christ, museum-held CC0 candidate; sacred-use protocol screen and respectful caption required",
+     "spec": "Text-only image study — no image is reproduced on this page. Inspect the work at the holder record linked below.",
      "role": "presence, gaze, gold ground",
-     "altDraft": "Painted icon with gold background and frontal holy figures meeting the viewer's gaze",
-     "captionDraft": "An icon made for prayer, with gold ground and frontal holy figures.",
+     "altDraft": "Icon of the Virgin in dark red mantle holding the Christ child cheek to cheek on gold ground.",
+     "captionDraft": "Angelos Akotantos (Cretan, died 1450), Icon of the Mother of God and Infant Christ (Virgin Eleousa) (c. 1425–50), tempera and gold on wood. An icon made for prayer, with gold ground and frontal holy figures.",
      "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
      "imageQuery": "Met Open Access Byzantine icon Virgin and Child gold ground",
      "auditNotes": "Caption production note removed: holder, provenance, and protocol status to be verified before display. Caption production wording removed: An icon made for prayer;.",
-     "protocolScreen": "protocol/provenance screen in rightsNote and spec; retained"
+     "protocolScreen": "protocol/provenance screen in rightsNote and spec; retained",
+     "holderUrl": "https://clevelandart.org/art/2010.154"
     },
     {
      "kind": "image",
-     "spec": "Church dome mosaic programme, wide interior; site photography restrictions and worship-use check required",
+     "spec": "Text-only image study — no image is reproduced on this page. Church dome mosaic programme, wide interior; site photography restrictions and worship-use check required Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "programme mapped onto architecture",
-     "altDraft": "Domed church interior with mosaic figures arranged by architectural zone",
-     "captionDraft": "Mosaic programmes organise heaven by building zone.",
+     "altDraft": "No image is shown for this study. Domed church interior with mosaic figures arranged by architectural zone",
+     "captionDraft": "Text-only study: Mosaic programmes organise heaven by building zone.",
      "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
      "imageQuery": "Hagia Sophia OR Hosios Loukas dome mosaic public domain",
      "protocolScreen": "protocol/provenance screen in rightsNote and spec; retained",
@@ -1334,10 +1398,10 @@
     },
     {
      "kind": "image",
-     "spec": "Illuminated manuscript miniature, CC0 library/museum candidate only; restrictive terms common, verify per image",
+     "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "book, text, and image",
-     "altDraft": "Manuscript page with gold miniature beside written text",
-     "captionDraft": "Manuscript images join reading and devotion.",
+     "altDraft": "No image is shown for this study. Manuscript page with gold miniature beside written text",
+     "captionDraft": "Text-only study: Manuscript images join reading and devotion.",
      "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
      "imageQuery": "Met Open Access Byzantine manuscript miniature gold",
      "auditNotes": "Caption production note removed: licence verified per folio. Caption production wording removed: Manuscript images join reading and devotion;.",
@@ -1471,7 +1535,7 @@
       "Wood panels were cheaper than mosaics",
       "Christ became visible in the Incarnation",
       "Emperors had ordered images for taxes",
-      "Painters needed work in every city and town"
+      "Churches owed painters regular commissions"
      ],
      "answerIndex": 1,
      "explanation": "Visibility of Christ authorised his image.",
@@ -1507,7 +1571,7 @@
      "question": "Wear on an icon's surface can evidence what?",
      "options": [
       "That it was painted in a single day",
-      "That it was never used by anyone in prayer",
+      "That the icon was reserved for secular display",
       "That gold ground was added later on",
       "Repeated devotional touching and kissing"
      ],
@@ -1524,9 +1588,9 @@
      "question": "Rus' and Balkan fresco programmes show what?",
      "options": [
       "Replacement of fresco by imported panel icons",
-      "Rejection of all Orthodox imagery",
+      "Abandonment of Orthodox saint imagery",
       "Local adaptation of Byzantine schemes",
-      "Passive copying without any choices"
+      "Faithful duplication of imperial models"
      ],
      "answerIndex": 2,
      "explanation": "Materials, saints, and patrons localised the programme.",
@@ -1599,6 +1663,10 @@
      "Slide: Timeline from eighth-century disputes to 843 — the quarrel concerned permitted devotion, and its record is lopsided",
      "Slide: Two columns pairing icon and church interior — presence as the single thread compared point by point",
      "Slide: Mosaic interior beside a fresco interior — testing a claim of decline against local evidence",
+     "Slide: Virgin Eleousa panel with dark red mantle, touching cheeks, and gold ground; say the embrace offers a way to discuss devotional closeness.",
+     "Slide: Church cross section with imperial portrait, dome, and separate dates; say later decoration can change how worshippers encounter imperial authority.",
+     "Slide: Manuscript page worksheet linking a gold miniature and adjacent writing; say readers can move between words and figures in either direction.",
+     "Slide: Ownership timeline distinguishing transfer, later inscription, and repainting; say subsequent devotion cannot establish whether a transfer was voluntary.",
      "Slide: comparison table — mechanism, material, patron, and uncertainty side by side."
     ],
     "deepScript": [
@@ -1938,6 +2006,86 @@
        },
        {
         "source": "hoffman-2007",
+        "locator": "rus', balkan, and wider orthodox worlds"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Virgin Eleousa panel with dark red mantle, touching cheeks, and gold ground; say the embrace offers a way to discuss devotional closeness.",
+      "narration": "Mary holds the infant Christ so close that their cheeks touch. In the Virgin Eleousa by Angelos Akotantos, that contact gives you a way into the icon even before you consider where either figure looks. Follow the dark red mantle around Mary, then shift your attention to the two faces against the gold. How many kinds of closeness can you describe here? There is the touch between mother and child, visible to anyone who sees the panel. Then there is the closeness that someone praying might seek with the holy figures. The first gives you a way to discuss the second without claiming to know how any particular person felt. Even if you found no wear on the wood, the contact between the painted faces would still be there.",
+      "slideTitle": "Cheek to cheek in the Virgin Eleousa",
+      "slideBullets": [
+       "Akotantos places the faces of Mary and Christ in direct contact.",
+       "Mary's dark red mantle stands against a ground of gold.",
+       "The embrace suggests devotional closeness while individual responses remain uncertain."
+      ],
+      "sourceRefs": [
+       {
+        "source": "cormack-2018",
+        "locator": "icon, presence, and prayer"
+       },
+       {
+        "source": "met-heilbrunn",
+        "locator": "icon, presence, and prayer"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Church cross section with imperial portrait, dome, and separate dates; say later decoration can change how worshippers encounter imperial authority.",
+      "narration": "How many roles can an emperor play in a single church portrait? Imagine an imperial portrait that identifies the ruler as a patron of the church. Mark its position in relation to Christ Pantokrator. If Christ occupies the dome and the ruler appears below, the word ruler takes on two different scales. The emperor exercises earthly power within an order whose highest position belongs to Christ. Before attributing that arrangement to the emperor, though, check when each figure entered the programme. At a church repeatedly redecorated, as Hagia Sophia was, an imperial portrait might have acquired a different neighbour centuries later. In that case you could describe the relationship later worshippers saw while leaving the emperor's intentions open.",
+      "slideTitle": "An emperor below Christ",
+      "slideBullets": [
+       "An imperial portrait can identify a ruler as a church patron.",
+       "Christ's position above the emperor suggests a hierarchy of authority.",
+       "Separate dates help distinguish imperial intentions from later viewing experiences."
+      ],
+      "sourceRefs": [
+       {
+        "source": "cormack-2018",
+        "locator": "mosaic programmes and architecture"
+       },
+       {
+        "source": "hoffman-2007",
+        "locator": "mosaic programmes and architecture"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Manuscript page worksheet linking a gold miniature and adjacent writing; say readers can move between words and figures in either direction.",
+      "narration": "A gold miniature sits next to a passage of writing. Which did the reader need to understand the other? Try reading the page in both directions. Going from words to miniature, ask whether the passage names a holy figure you might otherwise struggle to identify. Going from miniature to words, ask which part of the passage draws your attention once you have seen that figure. Without the wording, you can describe the invitation to move between reading and looking, but the precise connection remains open. There is a further complication if you recognise the figure from an icon. A workshop could pass on a pattern that carried authority across both forms. The resemblance alone gives you no way to decide whether the maker of the miniature ever saw that particular panel.",
+      "slideTitle": "Reading across the manuscript page",
+      "slideBullets": [
+       "Written names may help readers identify figures in a miniature.",
+       "A familiar figure can direct attention back towards particular words.",
+       "Shared workshop patterns could explain a resemblance between miniature and icon."
+      ],
+      "sourceRefs": [
+       {
+        "source": "cormack-2018",
+        "locator": "manuscripts, enamel, and metalwork"
+       },
+       {
+        "source": "met-heilbrunn",
+        "locator": "manuscripts, enamel, and metalwork"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Ownership timeline distinguishing transfer, later inscription, and repainting; say subsequent devotion cannot establish whether a transfer was voluntary.",
+      "narration": "Suppose a later inscription on an icon names a new owner in the Balkans. Someone calls it a gift because the owner had it repainted for devotion. What would that explanation require you to believe? First, that the new owner commissioned the repainting. You would want the inscription to connect the owner with that work. Second, that the way someone cared for an icon tells you how they came by it. An icon taken as war loot could also become the focus of prayer in a new home. So could one received as a dowry. To call the transfer a gift, you would need evidence about the giving itself. If the record establishes seizure, say who took the icon when known, even if later owners honoured it.",
+      "slideTitle": "Was the travelling icon a gift?",
+      "slideBullets": [
+       "An inscription naming an owner may leave the transfer unexplained.",
+       "Later devotion is compatible with several different histories of ownership.",
+       "Documented seizure belongs in the account of an icon's travels."
+      ],
+      "sourceRefs": [
+       {
+        "source": "hoffman-2007",
+        "locator": "rus', balkan, and wider orthodox worlds"
+       },
+       {
+        "source": "cormack-2018",
         "locator": "rus', balkan, and wider orthodox worlds"
        }
       ]
@@ -2381,21 +2529,22 @@
    "visuals": [
     {
      "kind": "image",
-     "spec": "Qur'an manuscript folio with calligraphy, CC0 museum candidate; sacred-text protocol, no decorative cropping",
+     "spec": "Text-only image study — no image is reproduced on this page. Inspect the work at the holder record linked below. sacred-text protocol, no decorative cropping This is a sacred or ceremonial work: read the holder record for its context and any display or handling sensitivities before describing it in detail.",
      "role": "script as image",
-     "altDraft": "Manuscript folio with large formal Arabic calligraphy and verse markers",
-     "captionDraft": "A Qur'an folio: script carries reverence and design.",
+     "altDraft": "Manuscript folio of large black Arabic calligraphy lines on aged tan paper within a ruled border.",
+     "captionDraft": "Unknown maker, Folio from a Qur'an Manuscript (ca. 1180), Ink, opaque watercolor, and gold on paper. A Qur'an folio: script carries reverence and design.",
      "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
      "imageQuery": "Met Open Access Qur'an folio calligraphy parchment",
      "protocolScreen": "protocol/provenance screen in rightsNote and spec; retained",
-     "auditNotes": "Caption production wording removed: A Qur'an folio: script carries reverence and design; licence and protocol verified per folio."
+     "auditNotes": "Caption production wording removed: A Qur'an folio: script carries reverence and design; licence and protocol verified per folio.",
+     "holderUrl": "https://www.metmuseum.org/art/collection/search/448283"
     },
     {
      "kind": "image",
-     "spec": "Mosque interior or courtyard with mihrab, openly licensed photograph candidate; worship-space protocol check",
+     "spec": "Text-only image study — no image is reproduced on this page. worship-space protocol check Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "prayer setting and orientation",
-     "altDraft": "Mosque interior with rows of arches leading toward a decorated mihrab",
-     "captionDraft": "Mosque space organises communal prayer.",
+     "altDraft": "No image is shown for this study. Mosque interior with rows of arches leading toward a decorated mihrab",
+     "captionDraft": "Text-only study: Mosque space organises communal prayer.",
      "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
      "imageQuery": "Great Mosque Cordoba OR Kairouan mosque public domain photograph",
      "auditNotes": "Caption production note removed: photograph rights verified separately. Caption production wording removed: Mosque space organises communal prayer;.",
@@ -2403,7 +2552,7 @@
     },
     {
      "kind": "image",
-     "spec": "Lusterware bowl with inscription or figural design, CC0 museum candidate",
+     "spec": "Lusterware bowl with inscription or figural design, CC0",
      "role": "ceramic technique and exchange",
      "altDraft": "Glazed ceramic bowl with metallic sheen and painted inscription",
      "captionDraft": "Lusterware travelled and was reworked regionally.",
@@ -2520,9 +2669,9 @@
     {
      "question": "Figural imagery in early Islamic contexts is best described how?",
      "options": [
-      "Required on every mosque wall surface",
+      "Prescribed for mosque prayer niches",
       "Common in palaces, restrained in mosques",
-      "Limited only to coins and small seals",
+      "Confined to coinage and official seals",
       "Banned everywhere without exception or variation"
      ],
      "answerIndex": 1,
@@ -2537,8 +2686,8 @@
     {
      "question": "An inscription on a mosque wall can do what?",
      "options": [
-      "Prove the building was never altered",
-      "Date every later repair to the fabric",
+      "Prove the original floor plan survives intact",
+      "Predict the dates of subsequent repairs",
       "Name patron and verse while guiding the eye",
       "Replace the need for a prayer hall altogether"
      ],
@@ -2554,10 +2703,10 @@
     {
      "question": "Lusterware's spread from Iraq shows what?",
      "options": [
-      "Ceramics were imported, never made locally",
+      "Iraqi imports displaced local production",
       "Techniques travelled and were transformed",
-      "Glaze recipes never changed anywhere",
-      "One workshop supplied every region"
+      "Glaze recipes remained uniform across regions",
+      "A Baghdad workshop monopolised production"
      ],
      "answerIndex": 1,
      "explanation": "Regional makers reworked the technique.",
@@ -2612,7 +2761,7 @@
       "It misrepresents a sacred text object",
       "Script cannot be read at small size",
       "Calligraphy was meant as ornament, not reading",
-      "Manuscripts were never illuminated"
+      "Qur'an manuscripts lacked illumination"
      ],
      "answerIndex": 0,
      "explanation": "Respectful presentation keeps text whole.",
@@ -2668,6 +2817,10 @@
      "Slide: Lusterware bowl with metallic sheen and painted inscription — the glaze names a technique, while other clues separate making from use.",
      "Slide: Worksheet ordered as facts, surface, effect, parallel, limits — build the written answer in that sequence.",
      "Slide: Claim of one style set against divisions by dynasty and region — a survey's periodisation can question the claim but cannot place a single object.",
+     "Slide: Mosque plan with lines for arches and prayer rows; say the arches lead toward a wall that worshippers face together.",
+     "Slide: Timeline placing the Qur'an folio against two historical spans; say the later page offers a comparison across a substantial gap.",
+     "Slide: Three hypothetical rim bands with stars, plant scrolls, and script; say each band calls for a different way of finding repetition.",
+     "Slide: Comparison table for porcelain imitation and regional lusterware; say two histories of ceramic exchange leave a gap between them.",
      "Slide: comparison table — mechanism, material, patron, and uncertainty side by side."
     ],
     "deepScript": [
@@ -3012,6 +3165,86 @@
        {
         "source": "grove-islamic-2009",
         "locator": "terms and evidence"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Mosque plan with lines for arches and prayer rows; say the arches lead toward a wall that worshippers face together.",
+      "narration": "If you traced the rows of arches in a mosque and called them prayer rows, what would your drawing get wrong? The arches in our example lead your eye toward a decorated mihrab. Follow one row of arches to the niche and mark the wall it belongs to. Then imagine several worshippers standing shoulder to shoulder, all facing that wall. Add another row of worshippers behind them. You now have two quite different ways of describing a row in the same space. One carries your gaze toward the wall, while the other extends across the space facing it. Try placing a worshipper well to one side of the niche, several arches away from the row you traced. That person still faces the qibla wall. The decorated niche can draw everyone's attention to one spot while marking a direction shared by the entire congregation.",
+      "slideTitle": "Which way do the rows run?",
+      "slideBullets": [
+       "The arches lead the eye toward the decorated mihrab.",
+       "Worshippers in successive rows face the same qibla wall.",
+       "The niche marks a direction even for worshippers standing well to either side."
+      ],
+      "sourceRefs": [
+       {
+        "source": "grove-islamic-2009",
+        "locator": "mosque, palace, and city"
+       },
+       {
+        "source": "met-heilbrunn",
+        "locator": "mosque, palace, and city"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Timeline placing the Qur'an folio against two historical spans; say the later page offers a comparison across a substantial gap.",
+      "narration": "The large black lines of Arabic writing inside a ruled border belong to a Qur'an folio dated around 1180. How did a page that late get into a discussion that ends around 1000? Consider the difference between the dates of a survey and the dates of our question. The survey by Richard Ettinghausen, Oleg Grabar, and Marilyn Jenkins-Madina runs from six hundred and fifty to 1250. The folio falls comfortably inside that span, about a hundred and eighty years beyond our stopping point. We can ask how the border holds those black lines together as a field of writing on tan paper. To argue that a reader before 1000 encountered the same arrangement, though, we'd need a folio dated to that earlier period. That earlier page would let us compare the spacing and the boundaries of the text directly.",
+      "slideTitle": "A folio beyond the cutoff",
+      "slideBullets": [
+       "The paper folio dates to around 1180, well beyond the early period.",
+       "The survey extends to 1250 and accommodates this later example.",
+       "An earlier folio would allow a direct comparison of page layouts."
+      ],
+      "sourceRefs": [
+       {
+        "source": "ettinghausen-grabar-2001",
+        "locator": "terms and evidence"
+       },
+       {
+        "source": "met-heilbrunn",
+        "locator": "calligraphy as image and authority"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Three hypothetical rim bands with stars, plant scrolls, and script; say each band calls for a different way of finding repetition.",
+      "narration": "Suppose a ceramic rim carries three bands, one of stars, one of scrolling plants, and one of Arabic writing. How much of the rim would you have to follow before you could predict what comes next? In the first band, pick out two neighbouring stars and measure the interval between them. See whether a third star falls where you expect it. In the second, trace the plant until the scroll turns back into the same position. A single leaf might give you too short a stretch to catch the whole turn. The writing poses a different problem. Even if the letters rise at regular intervals, would you expect the same word to return each time? You'd have to read the inscription to find out whether the rhythm you see corresponds to any repetition in the wording.",
+      "slideTitle": "Where does the pattern repeat?",
+      "slideBullets": [
+       "Intervals between neighbouring stars suggest where another star might fall.",
+       "A complete turn of the scroll may extend beyond one leaf.",
+       "Regular spacing in calligraphy can accompany quite different words."
+      ],
+      "sourceRefs": [
+       {
+        "source": "grove-islamic-2009",
+        "locator": "pattern, geometry, and figural art"
+       },
+       {
+        "source": "ettinghausen-grabar-2001",
+        "locator": "calligraphy as image and authority"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Comparison table for porcelain imitation and regional lusterware; say two histories of ceramic exchange leave a gap between them.",
+      "narration": "An Abbasid workshop imitates Chinese porcelain. An Iberian workshop reworks Iraqi lusterware. Suppose someone draws a single line from China through Iraq to Iberia and labels it the journey of a ceramic technique. Where does the evidence for that line break down? On the first stretch, we know what the makers admired enough to imitate. We still need to ask which qualities of the porcelain they tried to achieve and how they went about it. On the second stretch, we can name a particular surface effect, the metallic sheen of lusterware. To join the two stretches, we'd need evidence that efforts to imitate porcelain produced the metallic glaze that other workshops took up. Nothing in either comparison establishes that link. For Egypt, too, the comparison we can support concerns what local makers did with Iraqi lusterware.",
+      "slideTitle": "Two histories of ceramic imitation",
+      "slideBullets": [
+       "Chinese porcelain offered Abbasid ceramic makers a model for imitation.",
+       "Egyptian and Iberian makers reworked a metallic glaze associated with Iraq.",
+       "Connecting porcelain imitation to lusterware development would require further technical evidence."
+      ],
+      "sourceRefs": [
+       {
+        "source": "ettinghausen-grabar-2001",
+        "locator": "ceramics, glass, textiles, and trade"
+       },
+       {
+        "source": "met-heilbrunn",
+        "locator": "ceramics, glass, textiles, and trade"
        }
       ]
      },
@@ -3449,10 +3682,10 @@
    "visuals": [
     {
      "kind": "image",
-     "spec": "Andalusi ivory casket or silk textile, CC0 museum candidate; later treasury provenance stated",
+     "spec": "Text-only image study — no image is reproduced on this page. later treasury provenance stated Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "court gift and secondary context",
-     "altDraft": "Carved ivory casket with figural scenes and inscription band",
-     "captionDraft": "Andalusi court work later held in Christian treasuries.",
+     "altDraft": "No image is shown for this study. Carved ivory casket with figural scenes and inscription band",
+     "captionDraft": "Text-only study: Andalusi court work later held in Christian treasuries.",
      "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
      "imageQuery": "Met Open Access Andalusi ivory casket inscription",
      "protocolScreen": "protocol/provenance screen in rightsNote and spec; retained",
@@ -3460,10 +3693,10 @@
     },
     {
      "kind": "image",
-     "spec": "Ilkhanid tile or mina'i ceramic with figural scene, CC0 museum candidate",
+     "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "Mongol-era exchange in material",
-     "altDraft": "Glazed ceramic with painted figures and gilded detail",
-     "captionDraft": "Court ceramics join painting, glaze, and narrative.",
+     "altDraft": "No image is shown for this study. Glazed ceramic with painted figures and gilded detail",
+     "captionDraft": "Text-only study: Court ceramics join painting, glaze, and narrative.",
      "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
      "imageQuery": "Met Open Access Ilkhanid tile OR mina'i bowl",
      "protocolScreen": "protocol/provenance screen in rightsNote and spec; retained",
@@ -3471,10 +3704,10 @@
     },
     {
      "kind": "image",
-     "spec": "Mamluk inlaid brass basin or ewer, CC0 museum candidate",
+     "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "metalwork inlay and heraldry",
-     "altDraft": "Brass vessel inlaid with silver bands of inscription and figures",
-     "captionDraft": "Mamluk metalwork travelled to Europe and was remounted.",
+     "altDraft": "No image is shown for this study. Brass vessel inlaid with silver bands of inscription and figures",
+     "captionDraft": "Text-only study: Mamluk metalwork travelled to Europe and was remounted.",
      "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
      "imageQuery": "Met Open Access Mamluk inlaid brass basin inscription",
      "protocolScreen": "protocol/provenance screen in rightsNote and spec; retained",
@@ -3592,7 +3825,7 @@
       "A second life with changed meaning",
       "That its makers were Christian monks",
       "That ivory was carved in that church",
-      "That inscriptions were always read"
+      "That clergy read its Arabic text"
      ],
      "answerIndex": 0,
      "explanation": "Secondary context is part of the history.",
@@ -3645,7 +3878,7 @@
      "question": "Seljuk patterned brickwork served what effect?",
      "options": [
       "Animating walls with pattern and shadow",
-      "Replacing all tile and stone carving",
+      "Eliminating the need for carved stone trim",
       "Making towers invisible from distance",
       "Hiding brick under plain whitewash and plaster"
      ],
@@ -3661,7 +3894,7 @@
     {
      "question": "Sultanate architecture in India shows what?",
      "options": [
-      "No involvement of local craftspeople",
+      "Imported masons displacing local workshops",
       "Local stone and craft adapting new forms",
       "Rejection of dome and arch entirely",
       "Exact copies of Iranian buildings in local stone"
@@ -3678,10 +3911,10 @@
     {
      "question": "A strong exchange claim must specify what?",
      "options": [
-      "Only the ruler's personal taste",
-      "Only the modern museum location of the object",
+      "The ruler's preferred ornamental motifs",
+      "The object's present museum and gallery",
       "Mechanism, material, and transformation",
-      "Only that two motifs look similar"
+      "A visual match between two court motifs"
      ],
      "answerIndex": 2,
      "explanation": "Resemblance alone does not explain movement.",
@@ -3698,7 +3931,7 @@
     }
    ],
    "practice": {
-    "prompt": "Compare two courts through one object type (tile, metalwork, manuscript, or tomb). In 300 words, state mechanism of any exchange and how material or meaning changed.",
+    "prompt": "Compare two courts through one object type (tile, metalwork, manuscript, or tomb). In 300 words, state mechanism of any exchange and how material or meaning changed. Inspect the specific work you write about through a linked holder record in this unit's image studies or a museum collection page, and name its maker, title, date, medium, and holder in your answer; if no linked record fits your choice, say so and state how you found the work you used.",
     "rubric": [
      "Compares two named courts with dates",
      "States exchange mechanism with evidence",
@@ -3737,6 +3970,10 @@
      "Slide: Two-court comparison chart for one object type — move from dates and materials to mechanism, change, and difference.",
      "Slide: Layered monument timeline with Umayyad, taifa, and Nasrid phases — check which phase a feature belongs to before generalising.",
      "Slide: Two-column record of patron and labourer beside surviving stone — weigh hidden workers and lost materials before comparing courts.",
+     "Slide: Paired wall studies of Seljuk brick bonding and Mamluk ablaq; say the placement of joints and the colour of stone produce different patterns.",
+     "Slide: Worksheet separating a brass vessel, a later mount, and a possible copy; say each addition or copy raises its own question of date.",
+     "Slide: Manuscript comparison table for royal history and Qur'an endowment; say court activity enters the written record in different ways.",
+     "Slide: Collection worksheet for glazed ceramics with figures and gilding; say shared descriptive terms can guide a search without settling attribution.",
      "Slide: comparison table — mechanism, material, patron, and uncertainty side by side."
     ],
     "deepScript": [
@@ -4077,6 +4314,86 @@
        {
         "source": "grove-islamic-2009",
         "locator": "sultanate india and comparison"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Paired wall studies of Seljuk brick bonding and Mamluk ablaq; say the placement of joints and the colour of stone produce different patterns.",
+      "narration": "How many ways can a mason make a wall look patterned? For a Seljuk brick mausoleum and a Mamluk funerary complex with ablaq masonry, try describing the pattern twice. First, leave colour out of your account. Trace the edges of the bricks and follow the way one course of brickwork meets the next. That gives you a way to explain how the Seljuk mason could build a pattern into the wall itself. Then put colour back into the comparison. The alternating light and dark stone courses give the Mamluk wall its stripes. Where glazed tile accompanies patterned brick, ask what the tile contributes beyond the arrangement of the bricks. Calling both walls patterned captures a first impression while losing the distinction between arranging joints and alternating stone colours.",
+      "slideTitle": "Brick joints and stone stripes",
+      "slideBullets": [
+       "The edges of Seljuk bricks reveal patterns in their arrangement.",
+       "Glazed tile can add colour to an already patterned brick surface.",
+       "Mamluk ablaq produces stripes through alternating colours of stone."
+      ],
+      "sourceRefs": [
+       {
+        "source": "blair-bloom-1994",
+        "locator": "seljuk and anatolian production"
+       },
+       {
+        "source": "blair-bloom-1994",
+        "locator": "mamluk cairo and damascus"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Worksheet separating a brass vessel, a later mount, and a possible copy; say each addition or copy raises its own question of date.",
+      "narration": "Suppose a Mamluk brass vessel turns up in Europe with a later mount. Has someone copied the vessel? A mount alone gives you evidence for a change to the piece that travelled. Copying would raise a question about a second piece. Suppose that second vessel also has figures and writing in bands of silver inlay. You could compare the order of the figures, where the lettering begins, and how the two bands meet. Even an exact match would leave you asking which vessel came first. Dates for the brass bodies matter here, since a date for the mount could make the earlier vessel seem later. A mistaken attribution could follow if someone took the place where the mount was added for the place where the brass was inlaid.",
+      "slideTitle": "Dating the brass and its mount",
+      "slideBullets": [
+       "A later mount records a change to the travelling vessel.",
+       "The sequence of figures offers a way to compare possible copies.",
+       "Dating the mount alone can distort the chronology of the brass."
+      ],
+      "sourceRefs": [
+       {
+        "source": "grove-islamic-2009",
+        "locator": "mamluk cairo and damascus"
+       },
+       {
+        "source": "blair-bloom-1994",
+        "locator": "mamluk cairo and damascus"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Manuscript comparison table for royal history and Qur'an endowment; say court activity enters the written record in different ways.",
+      "narration": "What makes a manuscript useful evidence for the history of a court? An Ilkhanid account of royal history and a large Mamluk Qur'an offer quite different answers. Suppose an illustrated passage in the royal history describes a ruler. Read the passage for the part the ruler plays, then ask how much space the painter gives that ruler among the other figures. Does the distribution of attention agree with the written account? For the Mamluk volume, the crucial distinction is between the words of scripture and the words recording the endowment. If a name appears in the endowment inscription, establish what role the inscription assigns that person. You could have evidence of support for the manuscript even if you know nothing about the hand responsible for its calligraphy.",
+      "slideTitle": "Royal history and endowment",
+      "slideBullets": [
+       "An Ilkhanid royal history invites comparison between written and visual emphasis.",
+       "A Mamluk Qur'an may preserve an inscription recording its endowment.",
+       "An endowment inscription can identify a supporter while leaving the calligrapher unknown."
+      ],
+      "sourceRefs": [
+       {
+        "source": "blair-bloom-1994",
+        "locator": "ilkhanid iran and the mongol exchange"
+       },
+       {
+        "source": "grove-islamic-2009",
+        "locator": "mamluk cairo and damascus"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Collection worksheet for glazed ceramics with figures and gilding; say shared descriptive terms can guide a search without settling attribution.",
+      "narration": "Two descriptions might lead you to the same ceramic in a collection search. One mentions a glazed surface with painted figures and touches of gold. The other identifies painting and gilding as features of mina'i ware under the Seljuks. Can you safely attach that name to the ceramic described in the study of Mongol exchange? The overlap gives you useful search terms, but neither description identifies a particular vessel. Find a museum entry for the piece you intend to discuss and check how the museum classifies it. Record its title and date, the materials listed, the collection holding it, and any maker the entry identifies. If the museum leaves the maker unnamed, a court label cannot fill that space. If no linked entry fits, explain that gap and how you located your example. Keep the museum's attribution attached to that piece alone.",
+      "slideTitle": "Is the ceramic mina'i ware?",
+      "slideBullets": [
+       "Painted figures and gilding provide useful terms for a collection search.",
+       "A museum entry connects a particular vessel to a documented classification.",
+       "A court attribution alone cannot supply a missing maker's name."
+      ],
+      "sourceRefs": [
+       {
+        "source": "ettinghausen-grabar-2001",
+        "locator": "seljuk and anatolian production"
+       },
+       {
+        "source": "grove-islamic-2009",
+        "locator": "ilkhanid iran and the mongol exchange"
        }
       ]
      },
@@ -4511,10 +4828,10 @@
    "visuals": [
     {
      "kind": "image",
-     "spec": "Nagara temple exterior with shikhara, openly licensed photograph candidate; active-worship site protocol check",
+     "spec": "Text-only image study — no image is reproduced on this page. active-worship site protocol check Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "northern tower and wall programme",
-     "altDraft": "Stone temple with curving tower and densely carved walls",
-     "captionDraft": "Nagara form in stone, curving over the sanctum.",
+     "altDraft": "No image is shown for this study. Stone temple with curving tower and densely carved walls",
+     "captionDraft": "Text-only study: Nagara form in stone, curving over the sanctum.",
      "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
      "imageQuery": "Khajuraho OR Odisha Nagara temple shikhara public domain photograph",
      "protocolScreen": "protocol/provenance screen in rightsNote and spec; retained",
@@ -4522,10 +4839,10 @@
     },
     {
      "kind": "image",
-     "spec": "Dravida temple vimana and gopuram, openly licensed photograph candidate; active-worship protocol check",
+     "spec": "Text-only image study — no image is reproduced on this page. active-worship protocol check Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "southern stepped tower and courtyard",
-     "altDraft": "Stepped pyramidal temple tower rising over walled courtyards",
-     "captionDraft": "Dravida form organises approach and hierarchy.",
+     "altDraft": "No image is shown for this study. Stepped pyramidal temple tower rising over walled courtyards",
+     "captionDraft": "Text-only study: Dravida form organises approach and hierarchy.",
      "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
      "imageQuery": "Thanjavur Brihadeeswarar vimana public domain photograph",
      "protocolScreen": "protocol/provenance screen in rightsNote and spec; retained",
@@ -4533,14 +4850,15 @@
     },
     {
      "kind": "image",
-     "spec": "Chola bronze Shiva Nataraja or processional deity, CC0 museum candidate; temple-origin provenance and return history stated",
+     "spec": "Text-only image study — no image is reproduced on this page. Inspect the work at the holder record linked below. temple-origin provenance and return history stated This is a sacred or ceremonial work: read the holder record for its context and any display or handling sensitivities before describing it in detail.",
      "role": "lost-wax bronze and procession",
-     "altDraft": "Bronze deity dancing within a ring of flames on a pedestal with lugs",
-     "captionDraft": "Chola processional bronze, shown undressed as museums display it.",
+     "altDraft": "Bronze Shiva Nataraja dancing inside a ring of flames, one foot raised, arms outstretched.",
+     "captionDraft": "South India, Tamil Nadu, Chola period (900–1200s), Nataraja, Shiva as the Lord of Dance (1000s), Bronze. Chola processional bronze, shown undressed as museums display it.",
      "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
      "imageQuery": "Met Open Access Chola bronze Shiva Nataraja",
      "protocolScreen": "protocol/provenance screen in rightsNote and spec; retained",
-     "auditNotes": "Caption production wording removed: Chola processional bronze, shown undressed as museums display it; provenance required."
+     "auditNotes": "Caption production wording removed: Chola processional bronze, shown undressed as museums display it; provenance required.",
+     "holderUrl": "https://clevelandart.org/art/1930.331"
     },
     {
      "kind": "diagram",
@@ -4667,9 +4985,9 @@
     {
      "question": "Processional bronzes differ from sanctum images because they what?",
      "options": [
-      "Are never dressed or garlanded at all",
+      "Are displayed bare during festival rites",
       "Are carved from a single stone block",
-      "Remain hidden from public view always",
+      "Stay behind screens during festivals",
       "Move through streets during festivals"
      ],
      "answerIndex": 3,
@@ -4708,7 +5026,7 @@
       "Donors, endowments, staff, and repairs",
       "Wages paid to sculptors for each image",
       "Lists of pilgrims who visited each shrine",
-      "Only the architect's private opinions"
+      "Architects' personal reflections on design"
      ],
      "answerIndex": 0,
      "explanation": "Temples were social and economic institutions.",
@@ -4739,10 +5057,10 @@
     {
      "question": "A bronze in a museum case is missing what context?",
      "options": [
-      "Any connection to temple worship",
+      "Its original role as a palace ornament",
       "Dress, garlands, lamps, and procession",
       "Its copper alloy material entirely",
-      "All evidence of how the bronze was cast"
+      "Casting traces preserved in the metal"
      ],
      "answerIndex": 1,
      "explanation": "Gallery display strips ritual use.",
@@ -4798,6 +5116,10 @@
      "Slide: Three columns for tower, bronze, and page — one shared question turns three descriptions into a comparison of presence.",
      "Slide: Evidence ladder from object to inscription to survey — a general practice is not the documented life of one bronze.",
      "Slide: Palm-leaf folio with wooden covers held close — the page draws the body near and asks which convention you are seeing.",
+     "Slide: Dravida courtyard plan with towers at the gate and sanctum; say the position of each tower identifies its role in the approach",
+     "Slide: Nataraja panel tracing the flame ring, outstretched arms, and raised foot; say the wax model established the balance of Shiva's dance",
+     "Slide: Hypothetical inscription table pairing a queen's commission with village repairs; say different patrons can account for different chapters of a temple's history",
+     "Slide: Jain palm leaf worksheet pairing miniature, script, and recitation; say the relationship between a figure and the adjoining passage requires interpretation",
      "Slide: comparison table — mechanism, material, patron, and uncertainty side by side."
     ],
     "deepScript": [
@@ -5129,6 +5451,86 @@
       "sourceRefs": [
        {
         "source": "dehejia-2021",
+        "locator": "manuscripts: jain, buddhist, hindu"
+       },
+       {
+        "source": "met-heilbrunn",
+        "locator": "manuscripts: jain, buddhist, hindu"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Dravida courtyard plan with towers at the gate and sanctum; say the position of each tower identifies its role in the approach",
+      "narration": "Suppose you enter a walled Dravida courtyard through a great tower and find a second tower rising farther in. Which one belongs over the garbhagriha? If you choose the one that caught your eye from the road, you might end up putting the deity at the gate. Trace the walls on the plan until you find the opening where you crossed into the courtyard. The tower at that crossing is a gopuram. Follow the halls to the chamber where offerings are made, and you have located the vimana above it. Try describing the approach again, this time from inside the courtyard. You have already passed beneath one tower while the other still marks the destination of your walk.",
+      "slideTitle": "Which tower marks the sanctum?",
+      "slideBullets": [
+       "A prominent tower might mark the entrance to a walled courtyard.",
+       "The gopuram stands where the route crosses the courtyard wall.",
+       "The position of the offering chamber identifies the vimana above it."
+      ],
+      "sourceRefs": [
+       {
+        "source": "huntington-1985",
+        "locator": "temple form: nagara and dravida"
+       },
+       {
+        "source": "met-heilbrunn",
+        "locator": "temple form: nagara and dravida"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Nataraja panel tracing the flame ring, outstretched arms, and raised foot; say the wax model established the balance of Shiva's dance",
+      "narration": "Shiva can dance even when the bronze stays perfectly still. How would you account for that sense of movement in the Nataraja from Tamil Nadu? Trace the ring of flames until your eye comes back to its starting point. Then follow the reach of the outstretched arms across the space inside that circle. The raised foot breaks the expectation that both feet will meet the pedestal. Together those choices let you see balance in the middle of a dance. Think back to the wax model. The maker had to give that lifted foot a position in wax for the clay mould to preserve when the wax ran out. The solid copper alloy holds a moment of the dance that you might expect to last only an instant.",
+      "slideTitle": "Holding a moment of dance",
+      "slideBullets": [
+       "Shiva's arms extend across the circle formed by the flames.",
+       "The lifted foot makes the difficulty of balancing apparent.",
+       "The clay mould preserved a pose established in wax."
+      ],
+      "sourceRefs": [
+       {
+        "source": "dehejia-2021",
+        "locator": "lost-wax bronze casting"
+       },
+       {
+        "source": "met-heilbrunn",
+        "locator": "lost-wax bronze casting"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Hypothetical inscription table pairing a queen's commission with village repairs; say different patrons can account for different chapters of a temple's history",
+      "narration": "Imagine two inscriptions from one temple. In the first, a Chola queen commissions a bronze. In the second, a village assembly supports repairs. Would you call this a royal temple? Try writing the history twice, first as an account of who commissioned the bronze and then as an account of who kept the building in use. The queen takes the lead in one account and the assembly in the other. Neither record tells you who first built the temple. To answer that question you would want an inscription linking a patron to the commission for the building itself. Even if that patron turned out to be the queen, calling the whole history royal would leave the assembly's contribution out of the story.",
+      "slideTitle": "Who supported the temple?",
+      "slideBullets": [
+       "A queen's bronze commission establishes her role in furnishing the temple.",
+       "A repair record could document a village assembly's contribution to upkeep.",
+       "Both records leave the original building commission open to investigation."
+      ],
+      "sourceRefs": [
+       {
+        "source": "dehejia-2021",
+        "locator": "patronage and region"
+       },
+       {
+        "source": "huntington-1985",
+        "locator": "temple form: nagara and dravida"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Jain palm leaf worksheet pairing miniature, script, and recitation; say the relationship between a figure and the adjoining passage requires interpretation",
+      "narration": "What happens to a Jain manuscript page if your description stops at the edge of the miniature? Suppose a palm leaf carries both a passage of sacred text and a figure with a projecting eye against vivid flat colour. You might describe how quickly the eye draws your attention, then ask where you would pick up the script to recite the passage. Does the figure illustrate the very words you would be speaking? Sharing a leaf makes that a reasonable question, but answering it takes a reading of the passage and a comparison with the figure. There is a further question before you do that reading. Which sacred text protocols and library restrictions apply to this particular folio? Even the next leaf under the same wooden covers may carry different terms.",
+      "slideTitle": "Does the miniature follow the words?",
+      "slideBullets": [
+       "A projecting eye may draw attention away from the surrounding script.",
+       "Reading the adjoining passage helps establish what the miniature illustrates.",
+       "Library restrictions can vary between leaves of the same manuscript."
+      ],
+      "sourceRefs": [
+       {
+        "source": "huntington-1985",
         "locator": "manuscripts: jain, buddhist, hindu"
        },
        {
@@ -5555,10 +5957,10 @@
    "visuals": [
     {
      "kind": "image",
-     "spec": "Angkor Wat causeway and five towers, openly licensed photograph candidate; living-site protocol check",
+     "spec": "Text-only image study — no image is reproduced on this page. living-site protocol check Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "temple-mountain and landscape",
-     "altDraft": "Stone temple with five towers reflected across a moat and causeway",
-     "captionDraft": "Angkor Wat joins cosmos, kingship, and water landscape.",
+     "altDraft": "No image is shown for this study. Stone temple with five towers reflected across a moat and causeway",
+     "captionDraft": "Text-only study: Angkor Wat joins cosmos, kingship, and water landscape.",
      "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
      "imageQuery": "Angkor Wat public domain photograph causeway towers",
      "auditNotes": "Caption production note removed: photograph licence verified. Caption production wording removed: Angkor Wat joins cosmos, kingship, and water landscape;.",
@@ -5566,17 +5968,17 @@
     },
     {
      "kind": "image",
-     "spec": "Bagan plain with brick temples and stupas, openly licensed photograph candidate; restoration state noted",
+     "spec": "Text-only image study — no image is reproduced on this page. restoration state noted Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "merit-making landscape",
-     "altDraft": "Dry plain crowded with brick temples and stupas of many sizes",
-     "captionDraft": "Bagan's density records generations of merit-making patronage.",
+     "altDraft": "No image is shown for this study. Dry plain crowded with brick temples and stupas of many sizes",
+     "captionDraft": "Text-only study: Bagan's density records generations of merit-making patronage.",
      "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
      "imageQuery": "Bagan temples plain public domain photograph",
      "protocolScreen": "protocol/provenance screen in rightsNote and spec; retained"
     },
     {
      "kind": "image",
-     "spec": "Cham sandstone sculpture or Srivijaya bronze, CC0 museum candidate; provenance and national-claim note",
+     "spec": "Cham sandstone sculpture or Srivijaya bronze, CC0; provenance and national-claim note",
      "role": "maritime and coastal courts",
      "altDraft": "Carved stone deity or bronze figure with detailed jewellery",
      "captionDraft": "Coastal and maritime courts localised Indic forms.",
@@ -5698,7 +6100,7 @@
     {
      "question": "Guy's account of early Southeast Asian art stresses what?",
      "options": [
-      "Isolation from all outside contact",
+      "Artistic isolation from Indian Ocean networks",
       "Metamorphosis of Indic imagery locally",
       "Rejection of Hindu and Buddhist ideas",
       "Passive copying of Indian models without change"
@@ -5716,7 +6118,7 @@
      "question": "Bagan's many brick temples best evidence what?",
      "options": [
       "Generations of merit-making patronage",
-      "A single king building every temple",
+      "A building campaign under a single king",
       "Use of stone imported from Angkor",
       "A city without Buddhist practice or monasteries"
      ],
@@ -5733,9 +6135,9 @@
      "question": "Cham brick towers served which combined cults?",
      "options": [
       "Shiva worship and ancestral honour",
-      "Only royal burial without worship",
-      "Only Buddhist monastic education",
-      "Only maritime trade administration"
+      "Royal burial and Egyptian-style solar worship",
+      "Buddhist relic and bodhisattva cults",
+      "Sea god worship and merchant guild rites"
      ],
      "answerIndex": 0,
      "explanation": "Local ancestors joined Hindu devotion.",
@@ -5769,7 +6171,7 @@
       "Identical to Khmer Angkor practice",
       "Hindu, Buddhist, and ancestral joined",
       "Without stone, brick, or terracotta work of its own",
-      "Purely imported court culture only"
+      "Court art transplanted intact from India"
      ],
      "answerIndex": 1,
      "explanation": "Java synthesised multiple traditions.",
@@ -5821,6 +6223,10 @@
      "Slide: Bagan's crowded plain with a four-step answer outline — a strong response moves from facts to transformation to caution.",
      "Slide: Bayon face tower beside a scale of certainty — stated link, interpretation, and open question need separate wording.",
      "Slide: Surviving brick and terracotta beside faded outlines of wood and textile — what endured shapes what you can compare.",
+     "Slide: Comparison table of Cham brick towers and Bagan brick stupas; say shared building materials can serve different religious purposes",
+     "Slide: Hypothetical worksheet comparing Sanskrit and local records of one deity; say the purpose recorded for worship can reveal selection by a court",
+     "Slide: Bagan table comparing monument counts, Jataka plaques, and possible donors; say repeated stories and repeated gifts leave different kinds of evidence",
+     "Slide: Route map linking the Angkor moat, Irrawaddy plain, and Srivijaya ports; say water provides different evidence for movement at each site",
      "Slide: comparison table — mechanism, material, patron, and uncertainty side by side."
     ],
     "deepScript": [
@@ -6149,6 +6555,90 @@
        {
         "source": "smarthistory",
         "locator": "majapahit and synthesis"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Comparison table of Cham brick towers and Bagan brick stupas; say shared building materials can serve different religious purposes",
+      "narration": "A brick tower on the Vietnamese coast and a brick stupa on the plain at Bagan give you a puzzle. If local material explains local religious practice, why does brick serve such different ends? Keep the brick constant and vary the question. Who receives devotion at the Cham tower with its carved lintel? Shiva and local ancestors both belong in the answer. What might a family at Bagan hope to gain by giving toward a stupa? The gift could earn spiritual merit. Notice how much you would lose by assigning brick a single religious meaning, even within the Cham example. The strongest evidence for a local choice there lies in the decision to honour ancestors alongside Shiva in the towers of a contested coast.",
+      "slideTitle": "Two religious uses of brick",
+      "slideBullets": [
+       "Cham towers and Bagan stupas share a principal building material.",
+       "Cham worship brought devotion to Shiva together with ancestral practice.",
+       "A family at Bagan could seek merit through gifts towards construction."
+      ],
+      "sourceRefs": [
+       {
+        "source": "guy-2014",
+        "locator": "champa, srivijaya, and maritime worlds"
+       },
+       {
+        "source": "smarthistory",
+        "locator": "bagan and merit-making"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Hypothetical worksheet comparing Sanskrit and local records of one deity; say the purpose recorded for worship can reveal selection by a court",
+      "narration": "Imagine a court inscription in Sanskrit and a second record in a local language. Suppose both mention the same deity, whom you can also recognise in a sculpture. One reader argues that the court adopted an entire religious tradition unchanged. Another argues that the court selected certain elements for its own purposes. How much does the agreement on the deity settle? It gives both readers good reason to connect the sculpture with the texts. For evidence of selection, compare what each record says about the purpose of worship. Does either one connect the deity to local ancestors, as in Champa? If both do, the Sanskrit inscription itself could carry evidence of a local choice. You would miss that evidence if you sorted the records by language alone.",
+      "slideTitle": "What could Sanskrit record?",
+      "slideBullets": [
+       "Agreement about a deity connects two hypothetical records with a sculpture.",
+       "The language of an inscription alone cannot establish unchanged adoption.",
+       "A Sanskrit account of ancestral worship could reveal a court's choices."
+      ],
+      "sourceRefs": [
+       {
+        "source": "guy-2014",
+        "locator": "arrival and localisation"
+       },
+       {
+        "source": "met-heilbrunn",
+        "locator": "champa, srivijaya, and maritime worlds"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Bagan table comparing monument counts, Jataka plaques, and possible donors; say repeated stories and repeated gifts leave different kinds of evidence",
+      "narration": "At Bagan you can count repetitions at two very different distances. From across the dry plain, count how often a temple or stupa rises into view. Up close, imagine following a succession of glazed plaques around a single monument. Could you count each appearance of a Jataka story as a separate gift? A whole series might teach you about the Buddha's past lives even if one family supported it all. Reverse the experiment and imagine several families contributing to one temple. A single building would then stand for several acts of giving. The crowded plain makes the scale of building over generations apparent, while the plaques let you ask how often a viewer encountered a story. Neither count gives you a total for the donors who sought merit at Bagan.",
+      "slideTitle": "Counting stories, buildings, and gifts",
+      "slideBullets": [
+       "One family might support an entire sequence of Jataka plaques.",
+       "Several acts of giving could contribute to a single temple.",
+       "Monument density reveals the scale of construction across generations."
+      ],
+      "sourceRefs": [
+       {
+        "source": "met-heilbrunn",
+        "locator": "bagan and merit-making"
+       },
+       {
+        "source": "smarthistory",
+        "locator": "bagan and merit-making"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Route map linking the Angkor moat, Irrawaddy plain, and Srivijaya ports; say water provides different evidence for movement at each site",
+      "narration": "Water takes a different verb at each of three places. At Angkor Wat you cross it. At Bagan you see monuments rising beside it. In the maritime world of Srivijaya you travel on it. Try exchanging those verbs and listen for the point where the evidence runs out. Could someone have travelled by river to Bagan? The Irrawaddy makes that journey plausible, but a view of brick temples from the river tells you little about the route a particular family took. At Angkor Wat the causeway itself marks a crossing over the moat. You can trace that stretch of a visitor's journey in the construction of the temple approach. For Srivijaya, inscriptions and bronzes connect Buddhist communities across Sumatra, the Malay Peninsula, and Java. Those connections give you grounds to describe a maritime network even when you cannot reconstruct the voyage of a particular bronze.",
+      "slideTitle": "Crossing, approaching, and travelling by water",
+      "slideBullets": [
+       "Angkor Wat's causeway provides physical evidence for a particular crossing.",
+       "Bagan's riverside setting leaves individual patrons' journeys open to question.",
+       "Srivijaya's Buddhist connections help establish the extent of maritime exchange."
+      ],
+      "sourceRefs": [
+       {
+        "source": "smarthistory",
+        "locator": "khmer angkor and temple-mountain"
+       },
+       {
+        "source": "met-heilbrunn",
+        "locator": "bagan and merit-making"
+       },
+       {
+        "source": "guy-2014",
+        "locator": "champa, srivijaya, and maritime worlds"
        }
       ]
      },
@@ -6575,10 +7065,10 @@
    "visuals": [
     {
      "kind": "image",
-     "spec": "Song hanging scroll landscape, CC0 museum candidate; mounting and seals noted, attribution caveat",
+     "spec": "Text-only image study — no image is reproduced on this page. mounting and seals noted, attribution caveat Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "landscape, emptiness, brushwork",
-     "altDraft": "Hanging scroll with layered mountains, water, and small traveller amid empty silk",
-     "captionDraft": "Song landscape: emptiness is mist and thought.",
+     "altDraft": "No image is shown for this study. Hanging scroll with layered mountains, water, and small traveller amid empty silk",
+     "captionDraft": "Text-only study: Song landscape: emptiness is mist and thought.",
      "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
      "imageQuery": "Met Open Access Song dynasty landscape hanging scroll",
      "protocolScreen": "protocol/provenance screen in rightsNote and spec; retained",
@@ -6586,10 +7076,10 @@
     },
     {
      "kind": "image",
-     "spec": "Tang sancai tomb figure, CC0 museum candidate; burial context stated",
+     "spec": "Text-only image study — no image is reproduced on this page. burial context stated Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "court, tomb, cosmopolitan goods",
-     "altDraft": "Glazed ceramic tomb figure in green, amber, and cream colours",
-     "captionDraft": "Tang tomb figures provisioned the dead; they were not domestic ornaments.",
+     "altDraft": "No image is shown for this study. Glazed ceramic tomb figure in green, amber, and cream colours",
+     "captionDraft": "Text-only study: Tang tomb figures provisioned the dead; they were not domestic ornaments.",
      "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
      "imageQuery": "Met Open Access Tang sancai tomb figure horse OR attendant",
      "protocolScreen": "protocol/provenance screen in rightsNote and spec; retained",
@@ -6597,10 +7087,10 @@
     },
     {
      "kind": "image",
-     "spec": "Song celadon or Yuan blue-and-white vessel, CC0 museum candidate",
+     "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "kiln, glaze, export",
-     "altDraft": "Green-glazed stoneware or blue-and-white porcelain vessel with painted decoration",
-     "captionDraft": "Ceramics join chemistry, kiln organisation, and trade.",
+     "altDraft": "No image is shown for this study. Green-glazed stoneware or blue-and-white porcelain vessel with painted decoration",
+     "captionDraft": "Text-only study: Ceramics join chemistry, kiln organisation, and trade.",
      "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
      "imageQuery": "Met Open Access Longquan celadon OR Yuan blue and white porcelain",
      "protocolScreen": "protocol/provenance screen in rightsNote and spec; retained"
@@ -6768,7 +7258,7 @@
     {
      "question": "Yuan blue-and-white porcelain evidences what?",
      "options": [
-      "Isolation from all foreign trade",
+      "Withdrawal from overseas ceramic trade",
       "Chinese kilns answering global taste",
       "End of porcelain production in China",
       "Imitation of imported glassware from the west"
@@ -6822,7 +7312,7 @@
     }
    ],
    "practice": {
-    "prompt": "Compare a landscape scroll, a ceramic vessel, and a printed image. In 300 words, distinguish their audiences and handling, and what each reveals about Tang-Song-Yuan visual cultures.",
+    "prompt": "Compare a landscape scroll, a ceramic vessel, and a printed image. In 300 words, distinguish their audiences and handling, and what each reveals about Tang-Song-Yuan visual cultures. Inspect the specific work you write about through a linked holder record in this unit's image studies or a museum collection page, and name its maker, title, date, medium, and holder in your answer; if no linked record fits your choice, say so and state how you found the work you used.",
     "rubric": [
      "Names dynasty, audience, and format for each",
      "Reads emptiness/brushwork or glaze/print evidence",
@@ -6861,6 +7351,10 @@
      "Slide: Abbreviated ink beside a sparse landscape — similar spareness can serve Chan insight or Yuan withdrawal, so context must decide",
      "Slide: Blue-and-white vessel with ports and shipwreck findspots — testing the export claim means asking what cargoes can and cannot show",
      "Slide: Three-column plan of scroll, vessel and print — a strong comparison gives each object dynasty, audience, format and one visible clue",
+     "Slide: Paired scroll formats with a traveller, bare silk, and a distant peak; say the width of a gap can become an interval in the viewing experience",
+     "Slide: Scroll worksheet separating landscape brushwork, a later poem, and a collector’s seal; say a poem can identify a reader more securely than a painter",
+     "Slide: Comparison table for Longquan and Yaozhou celadons and Jingdezhen white wares; say green glaze narrows the choice without identifying a single kiln",
+     "Slide: Audience table pairing a Buddhist woodblock print and a calendar with purchase and use; say a single buyer can belong to commercial and devotional audiences",
      "Slide: comparison table — mechanism, material, patron, and uncertainty side by side."
     ],
     "deepScript": [
@@ -7205,6 +7699,86 @@
        {
         "source": "met-heilbrunn",
         "locator": "print and yuan withdrawal"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Paired scroll formats with a traveller, bare silk, and a distant peak; say the width of a gap can become an interval in the viewing experience",
+      "narration": "Imagine the small traveller and the most distant peak in the Song landscape separated by a long stretch of bare silk. How long does it take to get from one to the other? On a hanging scroll you can glance straight from the figure to the peak, then let your eye drift back across the mist. Suppose the same stretch of silk ran along a handscroll, and only a section fitted between your hands. As you unrolled it, the traveller might disappear before the mountain came into view. For a moment you might have nothing to see but silk. You would have to remember the traveller to measure how far you had come. In that arrangement, the distance you see on the wall becomes time you spend waiting for the mountain.",
+      "slideTitle": "How long does the mist last?",
+      "slideBullets": [
+       "A hanging scroll lets the eye move freely between traveller and peak.",
+       "Unrolling a handscroll could temporarily leave both landmarks out of sight.",
+       "Remembering the traveller helps a viewer measure the journey across empty silk."
+      ],
+      "sourceRefs": [
+       {
+        "source": "clunas-2009",
+        "locator": "song landscape and literati values"
+       },
+       {
+        "source": "met-heilbrunn",
+        "locator": "song landscape and literati values"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Scroll worksheet separating landscape brushwork, a later poem, and a collector’s seal; say a poem can identify a reader more securely than a painter",
+      "narration": "Whose character are you reading when you read the calligraphy on a landscape? Suppose a collection record describes a scroll attributed to a Song scholar, a poem added by a later collector, and that collector’s seal. Try pairing the brushwork in the mountains with the brushwork in the poem. You can compare the marks directly, but whose hand would the comparison establish? Even a close resemblance would leave open the possibility of copying. The seal gives you a firmer starting point for a different question. What did a later owner make of the landscape? If the poem speaks of travel, you have evidence that at least one collector read the mountains as a journey. Keep the words attributed to when you name the painter, and give the collector credit for that reading.",
+      "slideTitle": "Whose hand wrote the poem?",
+      "slideBullets": [
+       "Landscape strokes and calligraphy on one scroll can belong to different hands.",
+       "Copying complicates attempts to identify a painter through similarities in brushwork.",
+       "A collector’s poem can document a later interpretation of the mountains."
+      ],
+      "sourceRefs": [
+       {
+        "source": "clunas-2009",
+        "locator": "song landscape and literati values"
+       },
+       {
+        "source": "smarthistory",
+        "locator": "song landscape and literati values"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Comparison table for Longquan and Yaozhou celadons and Jingdezhen white wares; say green glaze narrows the choice without identifying a single kiln",
+      "narration": "A kiln name can sound wonderfully precise. Suppose you have a Song vessel identified as green glazed stoneware, and you want to call it Longquan celadon. Before you commit to Longquan, try substituting Yaozhou in your description. Does anything you have said about the green glaze stop making sense? Both kilns produced celadon, so the substitution costs you nothing. You need a reason in the collection record to prefer one kiln over the other. Try the substitution again with the white wares of Jingdezhen. This time you would have to change the colour you recorded for the vessel. You have learned exactly how far colour takes you among these examples. It separates the green and white wares, while leaving two possible sources for the green and both court and market buyers in play.",
+      "slideTitle": "Can green glaze identify a kiln?",
+      "slideBullets": [
+       "Both Longquan and Yaozhou remain possible sources for a Song celadon.",
+       "Jingdezhen white wares give the comparison a different colour to consider.",
+       "A specific kiln attribution requires evidence beyond the vessel’s green glaze."
+      ],
+      "sourceRefs": [
+       {
+        "source": "clunas-2009",
+        "locator": "ceramics, kilns, and export"
+       },
+       {
+        "source": "met-heilbrunn",
+        "locator": "ceramics, kilns, and export"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Audience table pairing a Buddhist woodblock print and a calendar with purchase and use; say a single buyer can belong to commercial and devotional audiences",
+      "narration": "Who counts as the audience for a printed Buddhist image sold in a market? Imagine a merchant buying one for devotion. If you put the merchant under commercial audiences and reserve religious audiences for monks, where does the merchant go once the purchase is over? The difficulty comes from asking one label to describe both a transaction and a use. Compare a calendar printed from a woodblock. The two prints share a way of reaching many buyers, even if you know nothing about what those buyers did with their copies. The Buddhist subject gives you a reason to consider devotion. Evidence of a sale would give you a reason to discuss commerce. Together they explain how a market could extend the reach of Buddhist imagery beyond a monastery, while the motives of any particular buyer might remain unknown.",
+      "slideTitle": "A merchant buys a Buddhist print",
+      "slideBullets": [
+       "A merchant could purchase a Buddhist print for personal devotion.",
+       "Calendars and Buddhist prints shared a means of reaching numerous buyers.",
+       "Evidence of a sale leaves the buyer’s particular motives open."
+      ],
+      "sourceRefs": [
+       {
+        "source": "clunas-2009",
+        "locator": "print and yuan withdrawal"
+       },
+       {
+        "source": "met-heilbrunn",
+        "locator": "chan, court academy, and other audiences"
        }
       ]
      },
@@ -7643,7 +8217,7 @@
    "visuals": [
     {
      "kind": "image",
-     "spec": "Goryeo celadon maebyong with sanggam inlay, CC0 museum candidate",
+     "spec": "Goryeo celadon maebyong with sanggam inlay, CC0",
      "role": "kiln technique and glaze",
      "altDraft": "Grey-green celadon vase with inlaid cranes and clouds under glossy glaze",
      "captionDraft": "Goryeo celadon: sanggam inlay under a jade-like glaze.",
@@ -7654,21 +8228,22 @@
     },
     {
      "kind": "image",
-     "spec": "Emaki picture scroll section, CC0 museum candidate; text-image sequence preserved, no isolated cropping",
+     "spec": "Text-only image study — no image is reproduced on this page. Inspect the work at the holder record linked below. text-image sequence preserved, no isolated cropping This is a sacred or ceremonial work: read the holder record for its context and any display or handling sensitivities before describing it in detail.",
      "role": "scroll narrative and court viewing",
-     "altDraft": "Picture scroll section with flat colour court scene and calligraphy",
-     "captionDraft": "Emaki unroll tale and text together in sequence.",
+     "altDraft": "Handscroll section showing small figures on a pale riverbank beneath trees and green hills.",
+     "captionDraft": "Japan, Section of Jin'o-ji Engi Emaki (early 14th century), Handscroll section, mounted as a\n hanging scroll; ink, color on paper. Emaki unroll tale and text together in sequence.",
      "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
      "imageQuery": "Met Open Access emaki picture scroll Heian narrative",
      "protocolScreen": "protocol/provenance screen in rightsNote and spec; retained",
-     "auditNotes": "Caption production wording removed: Emaki unroll tale and text together; keep sequence intact."
+     "auditNotes": "Caption production wording removed: Emaki unroll tale and text together; keep sequence intact.",
+     "holderUrl": "https://www.metmuseum.org/art/collection/search/670952"
     },
     {
      "kind": "image",
-     "spec": "Kamakura wooden Buddhist sculpture, CC0 museum candidate; sacred-use protocol screen",
+     "spec": "Text-only image study — no image is reproduced on this page. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "assembled wood and realism",
-     "altDraft": "Carved wooden Buddhist figure with forceful expression and drapery",
-     "captionDraft": "Kamakura sculpture made for temple rebuilding.",
+     "altDraft": "No image is shown for this study. Carved wooden Buddhist figure with forceful expression and drapery",
+     "captionDraft": "Text-only study: Kamakura sculpture made for temple rebuilding.",
      "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
      "imageQuery": "Met Open Access Kamakura wooden Buddhist sculpture",
      "protocolScreen": "protocol/provenance screen in rightsNote and spec; retained",
@@ -7799,10 +8374,10 @@
     {
      "question": "Emaki viewing differs from a hanging scroll how?",
      "options": [
-      "It has no writing of any kind",
+      "Images replace written narration",
       "It is fixed permanently on a wall",
       "Text and scene unroll in sequence",
-      "It is read only in a temple rite"
+      "It is displayed upright during rites"
      ],
      "answerIndex": 2,
      "explanation": "Sequence shapes narrative time.",
@@ -7856,7 +8431,7 @@
      "options": [
       "Goryeo celadon kiln decoration",
       "Tang dynasty tomb mural conventions in ink",
-      "Heian emaki flat colour only",
+      "Heian court scrolls in flat colour",
       "Song and Yuan Chinese painting"
      ],
      "answerIndex": 3,
@@ -7871,7 +8446,7 @@
     {
      "question": "Goryeo paintings preserved in Japan require what in captions?",
      "options": [
-      "Only their present museum number",
+      "Museum numbers as proof of origin",
       "Silence about how they travelled",
       "Claim they were painted in Japan by local artists",
       "Provenance of their movement there"
@@ -7930,6 +8505,9 @@
      "Slide: Carved wooden figure set against monochrome ink — assembled wood and adapted ink models answer different patrons and settings",
      "Slide: Gold-on-silk Amitabha with a route marked by question marks — a general pattern of survival in Japan cannot prove how one work travelled",
      "Slide: Three-part plan of celadon, emaki and one later work — process verbs organise a comparison without bridge or copy framing",
+     "Slide: Riverbank panel from Jin'o-ji Engi Emaki with handscroll and hanging scroll formats; say the surviving mount changes how much of the tale a viewer can follow",
+     "Slide: Kiln comparison table varying slip colour and the presence of inlaid cranes; say separate choices account for the green glaze and the contrasting birds",
+     "Slide: Patronage worksheet linking a Kamakura guardian and Goryeo Buddhist silk to patrons and destinations; say the patron’s social position and the work’s setting answer different questions",
      "Slide: comparison table — mechanism, material, patron, and uncertainty side by side."
     ],
     "deepScript": [
@@ -8270,6 +8848,66 @@
        {
         "source": "portal-2000",
         "locator": "korea and japan ii: celadon, buddhist art, emaki, and ink"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Riverbank panel from Jin'o-ji Engi Emaki with handscroll and hanging scroll formats; say the surviving mount changes how much of the tale a viewer can follow",
+      "narration": "The small figures on the pale riverbank belong to a handscroll you could hang on a wall. How can both descriptions be right? The title identifies a section of the Jin'o-ji Engi Emaki, and the caption tells us that someone mounted that section as a hanging scroll. Follow the riverbank up to the trees and green hills. You can describe those relationships within the surviving section, even if you have no idea which scene came next. To recover the place of these figures in the tale, you would want the adjoining sections and the text that went with them. There is also a trap in dating the work. The section in ink and colour on paper dates to the early fourteenth century, well after the Heian court period. It can help you explain what happens when an emaki is divided up. It cannot stand as a surviving example of a Heian court commission.",
+      "slideTitle": "A riverbank removed from its tale",
+      "slideBullets": [
+       "The Jin'o-ji Engi Emaki section survives mounted as a hanging scroll.",
+       "Adjoining scenes and text could clarify the riverbank figures’ narrative roles.",
+       "The early fourteenth century date places this section after the Heian period."
+      ],
+      "sourceRefs": [
+       {
+        "source": "mason-2005",
+        "locator": "heian court and emaki"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Kiln comparison table varying slip colour and the presence of inlaid cranes; say separate choices account for the green glaze and the contrasting birds",
+      "narration": "Suppose two Goryeo vases come out of a kiln with much the same grey green colour. One carries cranes and clouds in white slip, while the other has no inlay at all. Which part of the potter’s work would you investigate to explain the resemblance? For the shared colour, you would ask about iron in the clay and glaze, then about reduction firing in a sealed kiln. The white slip could hardly account for a colour that appears on the plain vase too. Reverse the problem. Imagine two inlaid cranes, one white and one black, beneath equally green glazes. Changing the slip would account for the difference between the birds without requiring a change in firing. That gives you two separate things to praise in a single maebyong. The potter could control the colour across the vessel and also pick out a crane against that colour by choosing what went into the cuts.",
+      "slideTitle": "Green glaze, black and white cranes",
+      "slideBullets": [
+       "Plain and inlaid celadons can share the same grey green colour.",
+       "Iron and reduction firing help explain the colour across both vessels.",
+       "Different slips can distinguish two cranes beneath equally green glazes."
+      ],
+      "sourceRefs": [
+       {
+        "source": "mckillop-portal-2024",
+        "locator": "goryeo celadon and sanggam inlay"
+       },
+       {
+        "source": "portal-2000",
+        "locator": "goryeo celadon and sanggam inlay"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Patronage worksheet linking a Kamakura guardian and Goryeo Buddhist silk to patrons and destinations; say the patron’s social position and the work’s setting answer different questions",
+      "narration": "A warrior pays for a large wooden guardian for a temple being rebuilt after a fire. In that hypothetical Kamakura commission, would you call the sculpture warrior art or temple art? Follow the money and you arrive at the warrior. Follow the figure and you arrive at the temple. The rebuilding helps explain why a large guardian was wanted, while the joined blocks tell you how a workshop could build one. Try carrying that distinction over to a Goryeo Buddhist work in gold and colour on silk. Imagine an aristocratic patron who used inlaid celadon and also helped fund a temple and its manuscripts. Knowing the patron’s rank alone would leave you unsure whether the silk was intended for devotion at court or in a temple. You would want a record of where the work was meant to go. Across both commissions, the person who paid and the people who encountered the finished work belong in separate parts of your account.",
+      "slideTitle": "Who paid for the temple guardian?",
+      "slideBullets": [
+       "Warrior patronage and temple use can describe the same Kamakura guardian.",
+       "Temple rebuilding explains demand while joined wood explains construction.",
+       "A Goryeo aristocrat could support both court arts and temple devotion."
+      ],
+      "sourceRefs": [
+       {
+        "source": "mason-2005",
+        "locator": "kamakura sculpture and muromachi ink"
+       },
+       {
+        "source": "portal-2000",
+        "locator": "goryeo buddhist art and court"
+       },
+       {
+        "source": "mckillop-portal-2024",
+        "locator": "goryeo buddhist art and court"
        }
       ]
      },
@@ -8705,10 +9343,10 @@
    "visuals": [
     {
      "kind": "image",
-     "spec": "Sogdian wall painting fragment or silver vessel, CC0 museum candidate; excavation/removal provenance stated",
+     "spec": "Text-only image study — no image is reproduced on this page. excavation/removal provenance stated Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "merchant city visual culture",
-     "altDraft": "Painted banquet scene or silver vessel with figural decoration",
-     "captionDraft": "Sogdian art records a connected merchant world.",
+     "altDraft": "No image is shown for this study. Painted banquet scene or silver vessel with figural decoration",
+     "captionDraft": "Text-only study: Sogdian art records a connected merchant world.",
      "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
      "imageQuery": "Met Open Access Sogdian silver OR wall painting Penjikent",
      "protocolScreen": "protocol/provenance screen in rightsNote and spec; retained",
@@ -8716,18 +9354,19 @@
     },
     {
      "kind": "image",
-     "spec": "Tibetan thangka with deity or lineage teachers, CC0 museum candidate; sacred-use protocol and verso inscription noted",
+     "spec": "Text-only image study — no image is reproduced on this page. Inspect the work at the holder record linked below. sacred-use protocol and verso inscription noted This is a sacred or ceremonial work: read the holder record for its context and any display or handling sensitivities before describing it in detail.",
      "role": "portable sacred painting",
-     "altDraft": "Painted scroll with central deity, attendants, and textile mounting",
-     "captionDraft": "Thangka join image, lineage, and ritual use.",
+     "altDraft": "Colorful thangka of a blue wrathful deity surrounded by smaller figures within brocade borders.",
+     "captionDraft": "Tibet, The Wrathful Protector Mahakala, Tantric Protective Form of Avalokiteshvara (early 18th century), Distemper on cloth. Thangka join image, lineage, and ritual use.",
      "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
      "imageQuery": "Met Open Access Tibetan thangka deity mandala",
      "auditNotes": "Caption production note removed: protocol screen applies. Caption production wording removed: Thangka join image, lineage, and ritual use;.",
-     "protocolScreen": "protocol/provenance screen in rightsNote and spec; retained"
+     "protocolScreen": "protocol/provenance screen in rightsNote and spec; retained",
+     "holderUrl": "https://www.metmuseum.org/art/collection/search/37808"
     },
     {
      "kind": "image",
-     "spec": "Mongol-era gold-brocaded silk textile fragment, CC0 museum candidate",
+     "spec": "Mongol-era gold-brocaded silk textile fragment, CC0",
      "role": "textile technology and court taste",
      "altDraft": "Silk textile woven with gold thread in repeating animal or floral pattern",
      "captionDraft": "Gold brocade travelled with weavers and courts.",
@@ -8833,9 +9472,9 @@
     {
      "question": "Sogdian art best evidences what kind of world?",
      "options": [
-      "Art made only for burial chambers",
+      "A society centred on royal tomb building",
       "Isolated villages without outside contact",
-      "A single empire ruling all Asia",
+      "A unified empire governing the Silk Roads",
       "Merchant cities linking several regions"
      ],
      "answerIndex": 3,
@@ -8869,8 +9508,8 @@
      "options": [
       "Manuals, lineages, and regional styles",
       "Illustrated manuals printed for general sale",
-      "Court payrolls listing every painter by name",
-      "Complete anonymity of all makers and workshops"
+      "A central court register of Tibetan painters",
+      "Anonymous guild registers from Lhasa"
      ],
      "answerIndex": 0,
      "explanation": "Jackson names traditions and painters.",
@@ -8884,9 +9523,9 @@
     {
      "question": "Mongol-era artisan movement must be described how?",
      "options": [
-      "Only pilgrimage by Buddhist monks",
-      "Only free trade between equals",
-      "No movement of makers between regions at all",
+      "Buddhist pilgrimage drove recruitment",
+      "Artisans negotiated as equal partners",
+      "Goods travelled while makers stayed local",
       "Coercion and employment both operated"
      ],
      "answerIndex": 3,
@@ -8973,6 +9612,9 @@
      "Slide: Gold-thread silk with a labelled movement diagram — building a short trace of nasij means pairing each claim about movement with a mechanism and a change",
      "Slide: Diagram of cities with labelled mechanisms — checking a claim about named Tibetan painting traditions against its cited locator shows what a source can and cannot settle",
      "Slide: Painted banquet scene beside a map of oasis cities — what survives and where it now sits limits how confidently you can describe the original world",
+     "Slide: Route map linking Samarkand, Penjikent, and China with separate paths for tales and silver; say a banquet story could travel independently of a decorated vessel",
+     "Slide: Turfan worksheet separating donor dress, inscription language, and intended readers; say the donor and the intended reader could be different people",
+     "Slide: Mahakala panel pairing the blue central figure with the full sacred title; say the title explains how wrathful appearance serves protection",
      "Slide: comparison table — mechanism, material, patron, and uncertainty side by side."
     ],
     "deepScript": [
@@ -9305,6 +9947,66 @@
        {
         "source": "jackson-1996",
         "locator": "sogdian cities and merchants"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Route map linking Samarkand, Penjikent, and China with separate paths for tales and silver; say a banquet story could travel independently of a decorated vessel",
+      "narration": "A merchant can carry a story about a banquet without carrying a single piece of silver. Imagine a Sogdian merchant from Samarkand telling that story in China. Back in Central Asia, suppose a painter at Penjikent gives the guests local dress, while a silversmith puts a banquet on a vessel that travels to China. How many journeys have you just described? The merchant makes one, the vessel makes another, and the painted banquet stays on the wall. Yet the story could reach listeners even if the silver never arrived. To connect the two banquets to that particular story, you would need something more distinctive than guests in local dress. An inscription naming the same episode on both works would help. Even then, the painter and the silversmith might each have heard the tale independently. You could argue that the two makers shared a story while leaving open whether either had ever seen the other's work.",
+      "slideTitle": "Two journeys for a Sogdian banquet",
+      "slideBullets": [
+       "A merchant could carry a banquet tale independently of decorated silver.",
+       "Matching inscriptions could connect two scenes to a particular episode.",
+       "Two makers might independently illustrate a story familiar to both."
+      ],
+      "sourceRefs": [
+       {
+        "source": "clunas-2009",
+        "locator": "sogdian cities and merchants"
+       },
+       {
+        "source": "met-heilbrunn",
+        "locator": "mechanisms and evidence"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Turfan worksheet separating donor dress, inscription language, and intended readers; say the donor and the intended reader could be different people",
+      "narration": "Who is speaking to whom in a cave temple at Turfan? Suppose a donor appears in Uyghur dress alongside a Buddhist subject brought into the oasis from elsewhere. A Chinese inscription accompanies the portrait. If you call the donor a Chinese speaker, you have quietly turned the intended reader into the person portrayed. Try reading the inscription for what it actually says about the donor. Does it name that person, identify the community behind the gift, or address readers without saying who commissioned the work? Even if the text names the donor, someone else could have chosen the language to reach a particular audience. The clothes do a different job. They give an oasis patron a place within a religious scene whose imagery has travelled. The interesting possibility here is that a viewer might recognise the donor's dress without reading Chinese, while a reader of Chinese might need the inscription to identify the donor.",
+      "slideTitle": "Who could read the donor's name?",
+      "slideBullets": [
+       "An inscription can address people other than the donor portrayed.",
+       "Uyghur dress connects an imported Buddhist subject to oasis patronage.",
+       "Recognising local clothing and reading Chinese require different kinds of knowledge."
+      ],
+      "sourceRefs": [
+       {
+        "source": "clunas-2009",
+        "locator": "uyghur oasis cultures"
+       },
+       {
+        "source": "met-heilbrunn",
+        "locator": "uyghur oasis cultures"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Mahakala panel pairing the blue central figure with the full sacred title; say the title explains how wrathful appearance serves protection",
+      "narration": "The word wrathful describes how Mahakala appears. What tells you what that wrath is for? In the early eighteenth century Tibetan thangka, the central figure is blue, with smaller figures gathered around it inside brocade borders. Colour and relative size make it possible to pick out the figure even if you have never heard the name Mahakala. But try getting from blue to protective. The crucial evidence comes from the title, which identifies Mahakala as a tantric protective form of Avalokiteshvara. That wording lets you explain how a wrathful appearance can belong to a protector. It also changes the question you ask about the smaller figures. Are they teachers recording a lineage, or attendants of the protector? Their size alone cannot decide that, and the title identifies only the central figure. Where a scroll remains in religious use, check what worship protocols allow you to show or discuss before presenting even a tentative reading of those figures.",
+      "slideTitle": "How Mahakala's title explains wrath",
+      "slideBullets": [
+       "Colour and scale distinguish Mahakala within the surrounding group.",
+       "The sacred title identifies a protective form of Avalokiteshvara.",
+       "Smaller figures require further evidence before identification as lineage teachers."
+      ],
+      "sourceRefs": [
+       {
+        "source": "met-heilbrunn",
+        "locator": "tibetan thangka and lineage"
+       },
+       {
+        "source": "jackson-1996",
+        "locator": "tibetan thangka and lineage"
        }
       ]
      },
@@ -9720,21 +10422,22 @@
    "visuals": [
     {
      "kind": "image",
-     "spec": "Ife brass or terracotta head, CC0 museum candidate; excavation and export provenance stated",
+     "spec": "Text-only image study — no image is reproduced on this page. Inspect the work at the holder record linked below. excavation and export provenance stated This work comes from an Indigenous community: use the community and maker names in the holder record, and do not treat the object as a generic type. Its history of ownership and removal is part of the evidence: check the holder record for provenance before drawing conclusions.",
      "role": "casting and royal presence",
-     "altDraft": "Cast head with smooth naturalistic face, scarification lines, and beaded regalia",
-     "captionDraft": "Ife casting joins technique to kingship.",
+     "altDraft": "Dark copper-alloy ancestral head with beaded cap, coral-bead collar, and serene face.",
+     "captionDraft": "Nigeria, Benin Kingdom, Ẹdo peoples, members of the Igun Eronmwon (royal brasscasters) guild, Ancestral Commemorative Head (uhunmwun-elao) (possibly mid-1500s or early 1600s), Copper alloy and iron. Ife casting joins technique to kingship.",
      "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
      "imageQuery": "Met Open Access Ife head brass terracotta Yoruba",
      "protocolScreen": "protocol/provenance screen in rightsNote and spec; retained",
-     "auditNotes": "Caption production wording removed: Ife casting joins technique to kingship; provenance required."
+     "auditNotes": "Caption production wording removed: Ife casting joins technique to kingship; provenance required.",
+     "holderUrl": "https://clevelandart.org/art/1938.6"
     },
     {
      "kind": "image",
-     "spec": "Great Zimbabwe dry-stone wall and conical tower, openly licensed photograph candidate",
+     "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "dry-stone architecture",
-     "altDraft": "Curved granite dry-stone wall enclosing a conical tower",
-     "captionDraft": "Shona builders fitted stone without mortar; archaeology corrected colonial denial.",
+     "altDraft": "No image is shown for this study. Curved granite dry-stone wall enclosing a conical tower",
+     "captionDraft": "Text-only study: Shona builders fitted stone without mortar; archaeology corrected colonial denial.",
      "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
      "imageQuery": "Great Zimbabwe stone wall conical tower public domain photograph",
      "protocolScreen": "protocol/provenance screen in rightsNote and spec; retained",
@@ -9742,10 +10445,10 @@
     },
     {
      "kind": "image",
-     "spec": "Lalibela rock-hewn church exterior, openly licensed photograph candidate; living-worship protocol check",
+     "spec": "Text-only image study — no image is reproduced on this page. living-worship protocol check Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "rock cutting and worship",
-     "altDraft": "Cross-shaped church cut down into living rock with carved windows",
-     "captionDraft": "Lalibela churches remain in worship.",
+     "altDraft": "No image is shown for this study. Cross-shaped church cut down into living rock with carved windows",
+     "captionDraft": "Text-only study: Lalibela churches remain in worship.",
      "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
      "imageQuery": "Lalibela Bete Giyorgis rock church public domain photograph",
      "protocolScreen": "protocol/provenance screen in rightsNote and spec; retained",
@@ -9914,7 +10617,7 @@
     {
      "question": "Lalibela churches differ from built churches how?",
      "options": [
-      "They were assembled from timber only",
+      "They were built from interlocking logs",
       "They were cut down into living rock",
       "They were cast in bronze sections",
       "They float on lake islands of reed"
@@ -9949,8 +10652,8 @@
      "question": "Benin works in foreign museums require what context?",
      "options": [
       "Looting history and restitution claims",
-      "Claim they were gifts in every case",
-      "Only their brass alloy composition",
+      "An account of the 1897 haul as royal gifts",
+      "Brass composition as proof of legal title",
       "Silence about how they left Benin City in 1897"
      ],
      "answerIndex": 0,
@@ -10007,6 +10710,9 @@
      "Slide: Curved granite wall enclosing a conical tower — a practice answer on Great Zimbabwe moves from fitted stone to social claim to the record of colonial denial",
      "Slide: Diagram of a coastal town's excavated layers with porcelain, glass, and local pottery — checking the Swahili claim means asking what each find can support",
      "Slide: Cross-shaped church cut into living rock beside a cast head — removal to museums and continuing worship call for different kinds of care",
+     "Slide: Benin head attribution table with guild, materials, regalia, and proposed dates; say the named royal guild anchors the attribution more securely than familiar beads",
+     "Slide: Paired plans of a curved granite enclosure and a cross-shaped Lalibela church; say the edges reveal different decisions about placing and removing stone",
+     "Slide: Ife evidence worksheet grouping brass heads, terracotta figures, and pavement shards; say selecting faces alone distorts an account of ritual practice",
      "Slide: comparison table — mechanism, material, patron, and uncertainty side by side."
     ],
     "deepScript": [
@@ -10331,6 +11037,66 @@
        {
         "source": "visona-2008",
         "locator": "benin beginnings"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Benin head attribution table with guild, materials, regalia, and proposed dates; say the named royal guild anchors the attribution more securely than familiar beads",
+      "narration": "A beaded cap and a coral bead collar frame the serene face of the Ancestral Commemorative Head from Benin. Why might someone label it as a work from Ife? If you have just studied beaded regalia on Ife heads, the beads may be the first thing you recognise. Try building the label around the makers instead. The attribution names members of the Igun Eronmwon, the guild of royal brasscasters in the Edo kingdom of Benin. Keep the material equally specific. The head combines copper alloy and iron. The guild's name tells you who made the work, while the material description tells you what went into it. The proposed date is tentative, possibly the middle of the sixteenth century or the early seventeenth century. Once those facts are in place, the beads become useful again. You can ask how artists at two courts framed a face with regalia to evoke royal presence, without assigning both heads to the same tradition.",
+      "slideTitle": "Identifying a Benin guild work",
+      "slideBullets": [
+       "The Igun Eronmwon attribution connects this head to Benin royal production.",
+       "Copper alloy and iron both belong in the material description.",
+       "Shared beaded regalia invite comparison across distinct court traditions."
+      ],
+      "sourceRefs": [
+       {
+        "source": "met-heilbrunn",
+        "locator": "benin beginnings"
+       },
+       {
+        "source": "visona-2008",
+        "locator": "ife casting and naturalism"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Paired plans of a curved granite enclosure and a cross-shaped Lalibela church; say the edges reveal different decisions about placing and removing stone",
+      "narration": "Imagine tracing the curve of a granite enclosure at Great Zimbabwe and then tracing the cross shape of a church at Lalibela. Your hand follows an edge in both cases. What would a builder have to do to move that edge? For the Shona builders, the curve depended on where they placed each stone and how it fitted against its neighbours in the course. Imagine shifting a stretch of wall outward. You would have to fit the stones together again along the new curve. At Lalibela, builders cutting down into living rock had to decide which rock to leave standing. Once they cut away part of the cross, they could hardly shift another stretch of the church over to replace it. Think of a carved window in the same way. The opening takes shape as rock comes away, and the stone left around it forms the window's edges. Even a small opening can help you explain the method behind the whole church.",
+      "slideTitle": "Where the stone stays",
+      "slideBullets": [
+       "Shona builders established a curve through the placement of individual stones.",
+       "Lalibela builders preserved the church form while cutting surrounding rock away.",
+       "A window opening reveals the same principle as the church outline."
+      ],
+      "sourceRefs": [
+       {
+        "source": "visona-2008",
+        "locator": "great zimbabwe and stone building"
+       },
+       {
+        "source": "heldman-1993",
+        "locator": "ethiopia: lalibela and manuscripts"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Ife evidence worksheet grouping brass heads, terracotta figures, and pavement shards; say selecting faces alone distorts an account of ritual practice",
+      "narration": "What would disappear from a history of ritual at Ile-Ife if you admitted only works with recognisable faces? Brass heads would still give you a strong account of kingship and ancestry. You might include terracotta figures too, wherever you could recognise a face. Pavement shards would drop out altogether. That leaves you with a peculiar problem. You chose evidence for its ability to portray people, and now almost everything you have suggests that ritual centred on portraying people. Reverse the order of the argument. Ask first what kinds of evidence survive for ritual practice at Ile-Ife. Give the pavement shards a place alongside the terracotta figures before asking what the cast heads contribute. The shards widen the account beyond court portraiture even though they cannot tell you which ceremony took place or who participated. The heads then answer a more focused question about how Yoruba artists gave royal ancestors a lifelike presence in brass.",
+      "slideTitle": "What Ife pavement shards contribute",
+      "slideBullets": [
+       "Selecting recognisable faces excludes pavement evidence from the outset.",
+       "Terracotta figures and pavement shards broaden the history of Ife ritual.",
+       "Brass heads address a narrower question about royal ancestral presence."
+      ],
+      "sourceRefs": [
+       {
+        "source": "visona-2008",
+        "locator": "ife casting and naturalism"
+       },
+       {
+        "source": "met-heilbrunn",
+        "locator": "ife casting and naturalism"
        }
       ]
      },
@@ -10728,10 +11494,10 @@
    "visuals": [
     {
      "kind": "image",
-     "spec": "Mexica stone sculpture or turquoise mosaic, CC0 museum candidate; tribute and conquest provenance stated",
+     "spec": "Text-only image study — no image is reproduced on this page. tribute and conquest provenance stated Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "state art and tribute materials",
-     "altDraft": "Turquoise mosaic object or carved stone with calendar and deity imagery",
-     "captionDraft": "Mexica court work made from tribute materials.",
+     "altDraft": "No image is shown for this study. Turquoise mosaic object or carved stone with calendar and deity imagery",
+     "captionDraft": "Text-only study: Mexica court work made from tribute materials.",
      "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
      "imageQuery": "Met Open Access Mexica Aztec turquoise mosaic OR stone sculpture",
      "protocolScreen": "protocol/provenance screen in rightsNote and spec; retained",
@@ -10739,10 +11505,10 @@
     },
     {
      "kind": "image",
-     "spec": "Mixtec codex page facsimile or gold pendant, CC0 candidate; codex holding-library terms verified per image",
+     "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "pictorial writing and goldwork",
-     "altDraft": "Gold pendant or codex page with figures, place signs, and genealogy",
-     "captionDraft": "Mixtec pictorial writing records history.",
+     "altDraft": "No image is shown for this study. Gold pendant or codex page with figures, place signs, and genealogy",
+     "captionDraft": "Text-only study: Mixtec pictorial writing records history.",
      "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
      "imageQuery": "Met Open Access Mixtec gold pendant OR codex facsimile",
      "auditNotes": "Caption production note removed: licence verified per folio. Caption production wording removed: Mixtec pictorial writing records history;.",
@@ -10750,14 +11516,15 @@
     },
     {
      "kind": "image",
-     "spec": "Chimú blackware vessel or Inca tunic textile, CC0 museum candidate; funerary protocol screen",
+     "spec": "Text-only image study — no image is reproduced on this page. Inspect the work at the holder record linked below. funerary, and do not treat the object as a generic type.",
      "role": "Andean cloth and ceramic production",
-     "altDraft": "Black ceramic vessel or woven tunic with geometric pattern blocks",
-     "captionDraft": "Andean cloth carried rank and value.",
+     "altDraft": "Woven tunic with a red stepped yoke above a black-and-white checkerboard body, on a stand.",
+     "captionDraft": "Inca artist(s), Tunic (1400–1535 CE), Camelid fiber. Andean cloth carried rank and value.",
      "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
      "imageQuery": "Met Open Access Chimu blackware OR Inca tunic textile tocapu",
      "protocolScreen": "protocol/provenance screen in rightsNote and spec; retained",
-     "auditNotes": "Caption production wording removed: Andean cloth carried rank and value; funerary context stated."
+     "auditNotes": "Caption production wording removed: Andean cloth carried rank and value; funerary context stated.",
+     "holderUrl": "https://www.metmuseum.org/art/collection/search/751901"
     },
     {
      "kind": "diagram",
@@ -10908,7 +11675,7 @@
      "options": [
       "Painted alphabetic titles along the hem",
       "Heraldic shields copied from Spanish banners",
-      "Gold discs sewn onto every state garment",
+      "Gold discs numbered according to rank",
       "Woven pattern blocks and fine cloth"
      ],
      "answerIndex": 3,
@@ -10923,8 +11690,8 @@
     {
      "question": "Spanish conquest survival bias means what?",
      "options": [
-      "Codices were all preserved intact",
-      "Goldwork was never valued by Spain",
+      "Spanish archives preserved most codices",
+      "Spain discarded goldwork as worthless",
       "Melted and burned works are missing",
       "Everything made still survives today"
      ],
@@ -10940,9 +11707,9 @@
     {
      "question": "State art analysis must include what besides splendour?",
      "options": [
-      "Only the splendour visible in museum display",
-      "Only the ruler's personal taste",
-      "Only resemblance to art from other empires",
+      "Modern gallery lighting schemes",
+      "The ruler's favourite colours",
+      "Stylistic rankings of rival empires",
       "Labour, tribute, and coercion"
      ],
      "answerIndex": 3,
@@ -10995,6 +11762,9 @@
      "Slide: Black ceramic vessel beside a woven tunic with pattern blocks — adobe, blackware, and cloth each need a different kind of evidence check",
      "Slide: Turquoise mosaic and woven tunic placed side by side — a strong comparison runs both objects through the same questions",
      "Slide: State art diagram with a break after display marking conquest — what is missing shapes the argument as much as what survives",
+     "Slide: Tunic panel marking the stepped yoke and checkerboard body; say the garment's pattern and date leave its particular wearer and distribution uncertain",
+     "Slide: Two-column table of Mexica gold payments and Mixtec casting; say evidence for tribute and workshop technique supports different claims about gold",
+     "Slide: Hypothetical Chan Chan compound plan with two possible frieze positions; say the placement of a relief changes who could encounter royal display",
      "Slide: comparison table — mechanism, material, patron, and uncertainty side by side."
     ],
     "deepScript": [
@@ -11319,6 +12089,66 @@
        {
         "source": "stone-2012",
         "locator": "conquest and survival"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Tunic panel marking the stepped yoke and checkerboard body; say the garment's pattern and date leave its particular wearer and distribution uncertain",
+      "narration": "The red stepped yoke gives you a way to describe the Inca tunic without assigning it to a particular wearer. Below the yoke, black and white squares repeat across the body. Try shortening that description in your mind and calling the whole tunic a checkerboard. You lose the point where the pattern changes, just where the red steps give the upper part its distinctive shape. That boundary is worth recording even if you cannot say which rank the red marked, or whether it marked rank at all. The date presents a similar temptation. The tunic is dated from fourteen hundred to fifteen thirty-five, and Inca expansion from Cusco began after about fourteen thirty-eight. Could you call this a tunic made during expansion? Possibly, but the range also allows an earlier date. To connect this particular garment to expansion, you would need to narrow its date and establish how it came to be distributed. Even a later date alone would leave that second question open.",
+      "slideTitle": "Where the checkerboard ends",
+      "slideBullets": [
+       "The red stepped yoke interrupts the black and white checkerboard.",
+       "The colour alone cannot establish the particular rank of a wearer.",
+       "The tunic's date range extends across the beginning of Inca expansion."
+      ],
+      "sourceRefs": [
+       {
+        "source": "stone-2012",
+        "locator": "inca stone, cloth, and roads"
+       },
+       {
+        "source": "met-heilbrunn",
+        "locator": "inca stone, cloth, and roads"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Two-column table of Mexica gold payments and Mixtec casting; say evidence for tribute and workshop technique supports different claims about gold",
+      "narration": "Suppose a single line in your notes reads, gold pendant made from Mexica tribute by a Mixtec artist in Oaxaca. How many separate claims have slipped into that line? Gold appears in accounts of what subject peoples had to supply to the Mexica, so you have evidence for an imperial demand. To follow that gold into the pendant, you would need a link between a particular payment and the workshop that received it. Try approaching the pendant from the workshop end instead. Mixtec goldworkers in Oaxaca knew how to cast gold using the lost wax process. Even if you could establish that the pendant was cast that way, the technique alone would leave the source of the gold unresolved. Your revised comparison can still make a strong claim about power. At the Mexica court, the question is who could compel people to supply gold. For Mixtec court goldwork, the evidence here brings the skill of the people who shaped it into sharper focus.",
+      "slideTitle": "Whose gold, whose workshop?",
+      "slideBullets": [
+       "Mexica tribute records establish demands for gold from subject peoples.",
+       "Mixtec court workshops in Oaxaca employed lost wax casting.",
+       "Connecting a specific pendant to tribute requires evidence linking payment and workshop."
+      ],
+      "sourceRefs": [
+       {
+        "source": "miller-2019",
+        "locator": "mexica tenochtitlan and state stone"
+       },
+       {
+        "source": "miller-2019",
+        "locator": "mixtec codices and goldwork"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Hypothetical Chan Chan compound plan with two possible frieze positions; say the placement of a relief changes who could encounter royal display",
+      "narration": "How public was a statement of royal power at Chan Chan? Imagine tracing a path from outside a walled compound to a relief frieze somewhere inside it. Suppose the frieze could be seen only after you passed through the entrance. Whoever controlled entry could then control who saw that part of the ruler's display. Move the same frieze to the outer face of the wall and the argument changes. People could encounter it without entering the compound at all. To decide between those readings for an actual Chimú frieze, you need its position and evidence about access along that path. The comparison with Tenochtitlan helps explain why the question matters. There, the public temple precinct gives you a setting in which to connect monumental sculpture with the public expression of sacrificial ideology. At Chan Chan, even if you knew exactly how many people it took to build an adobe wall, you would still have to establish who could see the relief.",
+      "slideTitle": "Which side of the compound wall?",
+      "slideBullets": [
+       "An interior frieze could make viewing dependent on access to the compound.",
+       "An outward facing relief could reach people who remained outside.",
+       "Public temple precincts provide a different setting for Mexica monumental sculpture."
+      ],
+      "sourceRefs": [
+       {
+        "source": "stone-2012",
+        "locator": "chimú chan chan and coastal production"
+       },
+       {
+        "source": "miller-2019",
+        "locator": "mexica tenochtitlan and state stone"
        }
       ]
      },
@@ -11744,38 +12574,40 @@
    "visuals": [
     {
      "kind": "image",
-     "spec": "Māori carved tekoteko or treasure box, museum candidate only with iwi affiliation, provenance, and protocol screen; CC0 alone insufficient",
+     "spec": "Text-only image study — no image is reproduced on this page. Inspect the work at the holder record linked below. CC0 alone insufficient This work comes from an Indigenous community: use the community and maker names in the holder record, and do not treat the object as a generic type.",
      "role": "whakairo and whakapapa",
-     "altDraft": "Carved wooden ancestral figure with spiral surface patterning",
-     "captionDraft": "Taonga carry genealogy and affiliation.",
+     "altDraft": "Reddish carved wooden tekoteko figure with spiral tattoo patterns, tongue out, holding a shell disc.",
+     "captionDraft": "Māori artist, Tekoteko (gable figure) (1820s), Wood, paint. Taonga carry genealogy and affiliation.",
      "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
      "imageQuery": "Met Open Access Maori carving tekoteko OR waka huia",
      "protocolScreen": "protocol/provenance screen in rightsNote and spec; retained",
-     "auditNotes": "Caption production wording removed: Taonga carry genealogy and affiliation; permission and provenance required."
+     "auditNotes": "Caption production wording removed: Taonga carry genealogy and affiliation; permission and provenance required.",
+     "holderUrl": "https://www.metmuseum.org/art/collection/search/313626"
     },
     {
      "kind": "image",
-     "spec": "Rapa Nui moai on ahu, openly licensed photograph candidate; restoration state and heritage governance noted",
+     "spec": "Text-only image study — no image is reproduced on this page. restoration state and heritage governance noted Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "monument, transport, toppling",
-     "altDraft": "Large stone figures standing on a coastal platform facing inland",
-     "captionDraft": "Moai histories include quarrying, erection, toppling, and restoration.",
+     "altDraft": "No image is shown for this study. Large stone figures standing on a coastal platform facing inland",
+     "captionDraft": "Text-only study: Moai histories include quarrying, erection, toppling, and restoration.",
      "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
      "imageQuery": "Rapa Nui moai ahu public domain photograph",
      "protocolScreen": "protocol/provenance screen in rightsNote and spec; retained"
     },
     {
      "kind": "image",
-     "spec": "Tapa bark cloth or woven mat, CC0 museum candidate; maker/community attribution where known",
+     "spec": "Text-only image study — no image is reproduced on this page. Inspect the work at the holder record linked below. maker/community attribution where known This work comes from an Indigenous community: use the community and maker names in the holder record, and do not treat the object as a generic type.",
      "role": "fibre arts and pattern knowledge",
-     "altDraft": "Bark cloth with geometric painted or rubbed pattern bands",
-     "captionDraft": "Fibre arts carry design knowledge often missed by stone-focused histories.",
+     "altDraft": "Rectangular tapa cloth with repeating brown geometric star patterns in three panels.",
+     "captionDraft": "Pacific Islands, Tapa Cloth (n.d. ), medium not given in API record. Fibre arts carry design knowledge often missed by stone-focused histories.",
      "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
      "imageQuery": "Met Open Access tapa bark cloth Polynesia OR woven mat",
-     "protocolScreen": "protocol/provenance screen in rightsNote and spec; retained"
+     "protocolScreen": "protocol/provenance screen in rightsNote and spec; retained",
+     "holderUrl": "https://www.artic.edu/artworks/16249"
     },
     {
      "kind": "diagram",
-     "spec": "Original diagram: exchange valuables circulating between islands/villages, obligation and rank labelled, no restricted imagery reproduced",
+     "spec": "Original diagram: exchange valuables circulating between islands/villages, obligation and rank labelled",
      "role": "circulation creates relationship",
      "altDraft": "Diagram of valuables moving in a ring between communities",
      "captionDraft": "Modern diagram of exchange principle; specific systems differ.",
@@ -11881,7 +12713,7 @@
     {
      "question": "Māori meeting-house carving primarily records what?",
      "options": [
-      "Maps of voyaging routes between islands only",
+      "Navigation charts for island crossings",
       "Decoration without social meaning",
       "Ornament copied from voyaging canoe prows",
       "Genealogy and ancestral presence"
@@ -11899,7 +12731,7 @@
      "question": "Moko designs should be treated how?",
      "options": [
       "As identity under cultural authority",
-      "As free patterns for any reuse or copying",
+      "As decorative motifs free to reproduce",
       "As writing in a European alphabet",
       "As temporary festival face paint"
      ],
@@ -11916,8 +12748,8 @@
      "question": "Moai toppling evidences what?",
      "options": [
       "Carving by visitors from another island",
-      "Earthquakes as the only possible cause",
-      "That moai were never erected at all",
+      "A single island-wide seismic disaster",
+      "An abandoned plan to raise the statues",
       "Changing authority and social order"
      ],
      "answerIndex": 3,
@@ -11953,7 +12785,7 @@
     {
      "question": "A CC0 licence on Indigenous imagery settles what?",
      "options": [
-      "Community permission in every case",
+      "Community consent to public reproduction",
       "Legal reuse only, not cultural authority",
       "Sacred status of the imagery shown",
       "Accuracy of museum attribution and dating"
@@ -11971,9 +12803,9 @@
      "question": "Tapa and mats matter to art history because they what?",
      "options": [
       "Carry pattern knowledge and women's expertise",
-      "Have no design conventions, named patterns, or makers",
+      "Derive their patterns from European design books",
       "Survive better than stone monuments",
-      "Were made only for European buyers"
+      "Originated as goods for European collectors"
      ],
      "answerIndex": 0,
      "explanation": "Perishable media hold knowledge.",
@@ -12029,6 +12861,9 @@
      "Slide: Valuables moving in a ring between communities — a shelved exchange object loses the movement that gave it meaning",
      "Slide: Bark cloth with geometric pattern bands — a good practice answer joins visible pattern, knowledge holders, and an explicit image decision",
      "Slide: Layered check of licence, community protocol, and permission — an open licence cannot answer a question of cultural authority",
+     "Slide: Route worksheet distinguishing waka travel, moai transport, and inland orientation; say each direction supports a different account of movement and place",
+     "Slide: Three-panel tapa worksheet comparing repeated stars and panel divisions; say studying design decisions gives fibre expertise a place that survival counts obscure",
+     "Slide: Permission worksheet separating tekoteko display, spiral tracing, and moko; say permission for one use leaves other uses subject to their own authority",
      "Slide: comparison table — mechanism, material, patron, and uncertainty side by side."
     ],
     "deepScript": [
@@ -12373,6 +13208,62 @@
        {
         "source": "brown-ellis-2024",
         "locator": "aboriginal continuity and protocol"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Route worksheet distinguishing waka travel, moai transport, and inland orientation; say each direction supports a different account of movement and place",
+      "narration": "Three quite different directions come into play when you put a Māori waka and a Rapa Nui moai into the same account of voyaging. A canoe can carry a carved ancestor along a sea route. That gives you a way to explain how whakapapa could travel with people. To argue that the ancestor also told people which way to travel, you would need evidence of how voyagers used the carving to navigate. On Rapa Nui, you can trace a second kind of movement from Rano Raraku to an ahu. Here the stone figure itself made the journey, and the quarry and platform give you its two ends. The third direction is the one the moai faced once it stood on the platform. Imagine drawing an arrow from the figure toward the settlement inland. That arrow tells you how the monument addressed a community, even if you know nothing about the precise path people took to bring the stone there.",
+      "slideTitle": "A journey and a direction of gaze",
+      "slideBullets": [
+       "An ancestral figure aboard a waka could carry whakapapa across the sea.",
+       "A navigational interpretation requires evidence about how voyagers used the figure.",
+       "The inland orientation of moai differs from their route of transport."
+      ],
+      "sourceRefs": [
+       {
+        "source": "brown-ellis-2024",
+        "locator": "whakairo, whakapapa, and meeting houses"
+       },
+       {
+        "source": "brunt-thomas-2012",
+        "locator": "rapa nui moai and ahu"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Three-panel tapa worksheet comparing repeated stars and panel divisions; say studying design decisions gives fibre expertise a place that survival counts obscure",
+      "narration": "Suppose you're writing a history of design knowledge across Polynesia and Melanesia, and you decide to give each practice space in proportion to the number of surviving works. How much room would women who made bark cloth get? Every time a piece of tapa perished, your method would take a little more space away from their expertise. The Pacific Islands tapa with three panels suggests another way to organise the history. Ask how a maker handles repetition at two different scales. At the smaller scale, brown geometric stars recur across the cloth. At the larger scale, the division into three panels gives you places to compare how those repetitions are arranged. Do the stars keep the same spacing as you pass from one panel to the next? Even without an answer about spacing, you can explain why a history organised around design decisions would give fibre artists a different place from one organised around museum counts.",
+      "slideTitle": "Counting stars or counting survivors",
+      "slideBullets": [
+       "Museum counts can understate women's contributions to bark cloth design.",
+       "Repeated brown stars establish one scale of organisation across the tapa.",
+       "Three panel divisions invite comparison of spacing across the whole cloth."
+      ],
+      "sourceRefs": [
+       {
+        "source": "brunt-thomas-2012",
+        "locator": "moko, tapa, and fibre arts"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Permission worksheet separating tekoteko display, spiral tracing, and moko; say permission for one use leaves other uses subject to their own authority",
+      "narration": "Imagine that the iwi and hapū connected to a Māori tekoteko have agreed to let you show the gable figure in a discussion of whakairo. Someone then proposes an exercise in copying the spiral tattoo patterns from the figure. What exactly did the permission cover? The agreement in this example concerned showing a particular taonga for a particular discussion. Tracing the spirals would be another use, and moving them onto skin would raise the further question of authority over moko. There's a way to explore the connection without copying a single line. Ask where identity is carried in each practice. The tekoteko gives ancestral form a place on a building, while moko records a person's genealogy and standing on their own skin. Brown and Ellis bring both practices into a history written from within Māori scholarship. That history helps you frame the comparison, while the people with authority over the taonga determine whether you may show it at all. If that permission is absent, keep the discussion verbal and leave the figure out of view.",
+      "slideTitle": "What permission covers for a tekoteko",
+      "slideBullets": [
+       "Permission to display a tekoteko does not automatically extend to tracing its patterns.",
+       "Copying designs onto skin raises questions of authority over moko.",
+       "A verbal comparison can explore ancestral identity without reproducing protected designs."
+      ],
+      "sourceRefs": [
+       {
+        "source": "brown-ellis-2024",
+        "locator": "whakairo, whakapapa, and meeting houses"
+       },
+       {
+        "source": "brown-ellis-2024",
+        "locator": "moko, tapa, and fibre arts"
        }
       ]
      },
@@ -12812,10 +13703,10 @@
    "visuals": [
     {
      "kind": "image",
-     "spec": "Insular Gospel book carpet page or evangelist portrait, CC0 library candidate only; restrictive terms common, verify per folio",
+     "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "monastic book and pattern",
-     "altDraft": "Manuscript page filled with interlace pattern and animal ornament",
-     "captionDraft": "Carpet pages slow reading before sacred text.",
+     "altDraft": "No image is shown for this study. Manuscript page filled with interlace pattern and animal ornament",
+     "captionDraft": "Text-only study: Carpet pages slow reading before sacred text.",
      "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
      "imageQuery": "Met Open Access Insular manuscript carpet page OR Lindisfarne facsimile",
      "auditNotes": "Caption production note removed: licence verified per folio. Caption production wording removed: Carpet pages slow reading before sacred text;.",
@@ -12834,10 +13725,10 @@
     },
     {
      "kind": "image",
-     "spec": "Reliquary in gold and enamel, CC0 museum candidate; human-remains restraint, container not spectacle",
+     "spec": "Text-only image study — no image is reproduced on this page. human-remains restraint, container not spectacle Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "portable holiness",
-     "altDraft": "Gold and enamel reliquary casket with crystal window and figures",
-     "captionDraft": "Reliquaries make presence portable.",
+     "altDraft": "No image is shown for this study. Gold and enamel reliquary casket with crystal window and figures",
+     "captionDraft": "Text-only study: Reliquaries make presence portable.",
      "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
      "imageQuery": "Met Open Access reliquary enamel gold medieval",
      "protocolScreen": "protocol/provenance screen in rightsNote and spec; retained",
@@ -12951,9 +13842,9 @@
     {
      "question": "Insular interlace in Gospel books serves what?",
      "options": [
-      "Copying of Islamic calligraphy alone",
+      "Imitation of Arabic script for scribal training",
       "Monastic meditation and sacred framing",
-      "Marginal ornament copied from metalwork alone",
+      "Recording metalwork designs for goldsmiths",
       "Diagrams mapping pilgrimage routes to Rome"
      ],
      "answerIndex": 1,
@@ -12969,7 +13860,7 @@
      "question": "Carolingian revival of Roman forms claimed what?",
      "options": [
       "Return to pre-Christian Roman religion",
-      "Independence from all manuscripts",
+      "The decline of manuscript authority",
       "Rejection of church patronage",
       "Christian imperial legitimacy"
      ],
@@ -12986,9 +13877,9 @@
      "question": "Viking styles spread through what mechanisms?",
      "options": [
       "Settlement, trade, raiding, and gifts",
-      "No movement beyond Scandinavia or its coasts",
-      "Only Christian missionaries carrying books",
-      "Only royal decree from one capital"
+      "Local exchange confined to Scandinavia",
+      "Missionary distribution of Latin missals",
+      "Royal design edicts issued from Jelling"
      ],
      "answerIndex": 0,
      "explanation": "Diaspora carried ornament.",
@@ -13006,9 +13897,9 @@
     {
      "question": "A Last Judgment tympanum addresses whom?",
      "options": [
-      "Only pilgrims who could read Latin",
-      "Only the sculptor's workshop crew",
-      "Only monks inside the cloister and choir",
+      "Pilgrims trained to decipher Latin verse",
+      "Apprentices studying workshop techniques",
+      "Monks attending services in the choir",
       "Everyone crossing the church threshold"
      ],
      "answerIndex": 3,
@@ -13024,7 +13915,7 @@
      "question": "Relic translation between churches was what?",
      "options": [
       "A purely private family matter without ceremony",
-      "Forbidden by all church authorities",
+      "A violation of papal rules on pilgrimage",
       "A political as well as religious act",
       "Unknown to medieval communities"
      ],
@@ -13040,9 +13931,9 @@
     {
      "question": "Romanesque regional variety means what?",
      "options": [
-      "Round arches were never used",
+      "Pointed arches displaced round arches by 1000",
       "France, Spain, Italy, and England differ",
-      "No sculpture on any portal, capital, or font",
+      "Portal sculpture was confined to France",
       "One identical church everywhere"
      ],
      "answerIndex": 1,
@@ -13099,6 +13990,10 @@
      "Slide: Diagram linking objects to court or monastery — the argument about early medieval media is tested one work at a time",
      "Slide: Page, casket and doorway in three columns — the comparison task is organised by how each work makes people move",
      "Slide: Church plan with portal, aisles, ambulatory and chapels — walking the route explains how crowds approached relics",
+     "Slide: Two possible routes from a Roman model to an Ottonian manuscript; say a shared change could reveal a Carolingian intermediary.",
+     "Slide: Comparison table for gripping beasts on a brooch and a stave church portal; say familiar ornament could acquire a different meaning at a Christian threshold.",
+     "Slide: Tympanum worksheet separating subject identification from doorway placement; say the entrance establishes a mixed audience even when the subject remains uncertain.",
+     "Slide: Branching route map for a returning procession and a transfer between churches; say the destination and circumstances of a relic transfer require separate evidence.",
      "Slide: comparison table — mechanism, material, patron, and uncertainty side by side."
     ],
     "deepScript": [
@@ -13435,6 +14330,86 @@
        {
         "source": "stokstad-medieval-2004",
         "locator": "romanesque churches and pilgrimage"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Two possible routes from a Roman model to an Ottonian manuscript; say a shared change could reveal a Carolingian intermediary.",
+      "narration": "Suppose you find a Roman form in an Ottonian manuscript. How many steps might separate that form from Rome? Try tracing two possible histories for it. In the first, the maker went straight to a Roman model. In the second, a Carolingian manuscript supplied the form. That second route deserves attention because a deliberate revival at one court could become a model for another. To choose between them, you would want to find a change the Carolingian maker introduced and see whether the Ottonian maker repeated it. A shared departure from the Roman model would strengthen the case for an intermediate step. Even then, leave room for Byzantine models elsewhere in the same manuscript. Different features of one book could have different histories.",
+      "slideTitle": "How Roman forms reached Ottonian courts",
+      "slideBullets": [
+       "A Carolingian revival could supply models for later Ottonian makers.",
+       "Shared departures from Roman forms could help establish that connection.",
+       "Other features of the manuscript might draw on Byzantine models."
+      ],
+      "sourceRefs": [
+       {
+        "source": "nees-2002",
+        "locator": "carolingian and ottonian courts"
+       },
+       {
+        "source": "stokstad-medieval-2004",
+        "locator": "carolingian and ottonian courts"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Comparison table for gripping beasts on a brooch and a stave church portal; say familiar ornament could acquire a different meaning at a Christian threshold.",
+      "narration": "A gripping beast on a stave church portal poses a curious question. What, exactly, has survived from before Christianisation? Imagine a brooch and a church doorway that share the same arrangement of gripping animals. Trace what the animals grip and how their bodies join the surrounding interlace. Suppose even the turns in the interlace match. You could make a strong case that the makers shared a way of organising ornament. Could you go further and say that people entering the church understood the beasts just as someone wearing the brooch did? The doorway gives you a reason to hesitate. It puts a familiar pattern to work at a Christian threshold. To argue for continuity of meaning, you would need evidence about how each audience understood those animals.",
+      "slideTitle": "Gripping beasts at a Christian doorway",
+      "slideBullets": [
+       "Compare the animals’ grips and the turns of the interlace.",
+       "Matching patterns support an argument about shared ornamental conventions.",
+       "The Christian setting raises fresh questions about the beasts’ meaning."
+      ],
+      "sourceRefs": [
+       {
+        "source": "met-heilbrunn",
+        "locator": "viking art and diaspora"
+       },
+       {
+        "source": "stokstad-medieval-2004",
+        "locator": "viking art and diaspora"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Tympanum worksheet separating subject identification from doorway placement; say the entrance establishes a mixed audience even when the subject remains uncertain.",
+      "narration": "How much of a Romanesque portal programme can you recover from the words Christ and figures? You might be tempted to supply the title Last Judgment, especially if you already know how often that subject appears over church doors. But Christ in Majesty also belongs above a doorway. Before choosing a title, ask what the other figures are doing and how they relate to Christ. The description leaves those questions open. It gives you much firmer ground for an argument about audience. The semicircle sits directly over the entrance, where a pilgrim and someone coming for parish worship could both encounter it. The portal could reach both visitors even if only the pilgrim went on to the ambulatory.",
+      "slideTitle": "Who passes beneath Christ?",
+      "slideBullets": [
+       "Christ and surrounding figures alone leave the precise subject uncertain.",
+       "The figures’ actions could help distinguish two common portal subjects.",
+       "Pilgrims and parish worshippers could encounter the same entrance sculpture."
+      ],
+      "sourceRefs": [
+       {
+        "source": "met-heilbrunn",
+        "locator": "romanesque churches and pilgrimage"
+       },
+       {
+        "source": "stokstad-medieval-2004",
+        "locator": "romanesque churches and pilgrimage"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Branching route map for a returning procession and a transfer between churches; say the destination and circumstances of a relic transfer require separate evidence.",
+      "narration": "Imagine watching a gold and enamel casket leave a church in procession. If you followed it only as far as the doorway, could you tell whether the relics were changing hands? The same sight could belong to a procession that returns or to a transfer between churches. That transfer has a particular name, translation. Even if you established that the relics reached another church and stayed there, you would still have a political question to answer. Did one church give them up willingly, or did someone take them? An account of the transfer could help distinguish a gift from a theft. The crystal window and precious metal tell you how the shrine presented the saint to viewers. You can explain that public presence while keeping human remains out of view.",
+      "slideTitle": "Procession, gift, or theft?",
+      "slideBullets": [
+       "A shrine leaving church could return after a procession.",
+       "Translation describes the movement of relics between churches.",
+       "Written accounts may help distinguish willing gifts from relic theft."
+      ],
+      "sourceRefs": [
+       {
+        "source": "nees-2002",
+        "locator": "reliquaries and portable holiness"
+       },
+       {
+        "source": "met-heilbrunn",
+        "locator": "reliquaries and portable holiness"
        }
       ]
      },
@@ -13876,10 +14851,10 @@
    "visuals": [
     {
      "kind": "image",
-     "spec": "Gothic cathedral interior with rib vaults and stained glass, openly licensed photograph candidate; worship-space protocol check",
+     "spec": "Text-only image study — no image is reproduced on this page. worship-space protocol check Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "structure making light",
-     "altDraft": "Tall church interior with pointed arches, rib vaults, and coloured windows",
-     "captionDraft": "Structure frees walls for glass.",
+     "altDraft": "No image is shown for this study. Tall church interior with pointed arches, rib vaults, and coloured windows",
+     "captionDraft": "Text-only study: Structure frees walls for glass.",
      "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
      "imageQuery": "Chartres OR Amiens cathedral interior stained glass public domain photograph",
      "protocolScreen": "protocol/provenance screen in rightsNote and spec; retained",
@@ -13887,7 +14862,7 @@
     },
     {
      "kind": "image",
-     "spec": "Stained glass window detail with donor or guild scene, CC0 museum candidate or verified site photograph",
+     "spec": "Stained glass window detail with donor or guild scene, CC0 or verified site photograph",
      "role": "glass, narrative, patronage",
      "altDraft": "Coloured glass window panels with figures, borders, and donor scene",
      "captionDraft": "Windows join story, light, and funding.",
@@ -13898,14 +14873,15 @@
     },
     {
      "kind": "image",
-     "spec": "Book of Hours miniature or panel altarpiece, CC0 museum candidate; library terms verified per folio",
+     "spec": "Text-only image study — no image is reproduced on this page. Inspect the work at the holder record linked below.  This is a sacred or ceremonial work: read the holder record for its context and any display or handling sensitivities before describing it in detail.",
      "role": "private devotion and panel painting",
-     "altDraft": "Manuscript miniature or painted panel with gold ground and detailed figures",
-     "captionDraft": "Devotion at home and at the altar.",
+     "altDraft": "Open illuminated prayer book: miniature of two kneeling figures facing a page of script with a decorated initial.",
+     "captionDraft": "Simon Bening, Book of Hours (ca. 1530–35), Tempera, gold, and ink on parchment; modern red leather binding. Devotion at home and at the altar.",
      "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
      "imageQuery": "Met Open Access Book of Hours miniature OR altarpiece panel",
      "auditNotes": "Caption production note removed: licence verified per image. Caption production wording removed: Devotion at home and altar;.",
-     "protocolScreen": "protocol/provenance screen in rightsNote and spec; retained"
+     "protocolScreen": "protocol/provenance screen in rightsNote and spec; retained",
+     "holderUrl": "https://www.metmuseum.org/art/collection/search/684184"
     },
     {
      "kind": "diagram",
@@ -14015,9 +14991,9 @@
     {
      "question": "Flying buttresses primarily allow what?",
      "options": [
-      "Walls without any thrust at all",
+      "Vault thrust directed into nave walls",
       "Taller walls pierced by windows",
-      "Removal of all interior piers",
+      "Nave arcades spanning without piers",
       "Flat timber roofs over naves"
      ],
      "answerIndex": 1,
@@ -14032,8 +15008,8 @@
     {
      "question": "Stained glass programmes addressed viewers through what?",
      "options": [
-      "Latin text alone without images or colour",
-      "Sermons preached only in Latin to clergy",
+      "Extended Latin passages in clear glass",
+      "Latin sermon texts aimed at clergy",
       "Stories, saints, and guild emblems",
       "Written labels placed beside each window panel"
      ],
@@ -14107,7 +15083,7 @@
       "Claim of untouched medieval survival",
       "Releading, reordering, and replaced panels",
       "Silence about donor inscriptions and heraldry",
-      "Only the cathedral's modern city name"
+      "The modern city name as the place of manufacture"
      ],
      "answerIndex": 1,
      "explanation": "Present state is layered.",
@@ -14163,6 +15139,10 @@
      "Slide: Two timelines with different end points — mismatched date ranges show how to weigh a label against building evidence",
      "Slide: Donor window beside a manuscript miniature — a strong written answer matches each audience claim to visible evidence",
      "Slide: Nave interior set against a page held at home — pace and setting separate shared from private devotion",
+     "Slide: Facing pages of Simon Bening’s prayer book with kneeling figures and decorated initial; say the opening connects a posture of prayer with the words a reader encounters.",
+     "Slide: Two arrangements of a donor scene and a stained glass narrative; say changing panel order can alter the apparent relationship between donors and sacred figures.",
+     "Slide: Audience table linking a framed panel, a guild altar, and the wider church; say a guild could express urban identity through shared devotion.",
+     "Slide: Cathedral town worksheet comparing surviving buildings with activities in the square; say durable stone can dominate the surviving evidence for urban life.",
      "Slide: comparison table — mechanism, material, patron, and uncertainty side by side."
     ],
     "deepScript": [
@@ -14507,6 +15487,82 @@
        {
         "source": "wilson-2000",
         "locator": "panel, altarpiece, and books of hours"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Facing pages of Simon Bening’s prayer book with kneeling figures and decorated initial; say the opening connects a posture of prayer with the words a reader encounters.",
+      "narration": "Two figures kneel on one page of Simon Bening’s Book of Hours. Across the opening, a decorated initial stands out among lines of script. Imagine covering the written page. You can still recognise a posture of devotion, but you lose the chance to move directly from that posture to the words of prayer. Cover the miniature instead, and the initial still gives your eye a place to enter the writing. With both pages open, the reader can move back and forth between an example of prayer and a text to read. That relationship survives a question we cannot answer from the opening alone. Were the kneeling figures the people who paid for the book? Their posture tells us too little to identify them as patrons.",
+      "slideTitle": "Across Bening’s open prayer book",
+      "slideBullets": [
+       "Two kneeling figures face a page of decorated script.",
+       "The initial offers the reader an entry into the written prayer.",
+       "A devotional posture alone cannot establish who commissioned the book."
+      ],
+      "sourceRefs": [
+       {
+        "source": "stokstad-medieval-2004",
+        "locator": "panel, altarpiece, and books of hours"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Two arrangements of a donor scene and a stained glass narrative; say changing panel order can alter the apparent relationship between donors and sacred figures.",
+      "narration": "Imagine two coloured glass panels, one with a donor scene and the other with figures from a sacred story. Suppose the donors face the figures across a narrow border. You might argue that the window presents those who funded it as witnesses to the sacred story. How much of that reading depends on the panels being neighbours? Move the donor scene to the other side of the window in your mind. The donors still have a public presence, but the argument about whom they face may fall apart. Replacing the lead strips that hold the glass together can change the order of the panels. To attribute that exchange of glances to the medieval design, you need evidence that the panels originally stood together in that order.",
+      "slideTitle": "Which way do the donors face?",
+      "slideBullets": [
+       "Adjacent panels can suggest a relationship between donors and sacred figures.",
+       "Releading may change which scenes appear next to one another.",
+       "Evidence of original placement matters when interpreting the donors’ gaze."
+      ],
+      "sourceRefs": [
+       {
+        "source": "frankl-crossley-2000",
+        "locator": "stained glass and light"
+       },
+       {
+        "source": "stokstad-medieval-2004",
+        "locator": "stained glass and light"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Audience table linking a framed panel, a guild altar, and the wider church; say a guild could express urban identity through shared devotion.",
+      "narration": "Where would you put a guild altar on a scale running from a crowded nave to a single reader at home? Imagine a painted panel in a carved and gilded frame at that altar. Describe the whole arrangement before trying to identify its audience. The frame tells you where the painted scene ends, and the altar gives the panel a place in shared devotion. Neither gold nor the choice of oil or tempera identifies the group that gathered there. For that, you need evidence connecting the particular altar to the guild. Once you have it, the simple division between public and private starts to break down. A guild could pray together inside a church while also making its place in the life of the town visible.",
+      "slideTitle": "A guild gathered at its altar",
+      "slideBullets": [
+       "The frame and altar help establish how a panel served devotion.",
+       "Gold and paint alone cannot identify a particular guild.",
+       "Shared worship could express the guild’s place in urban life."
+      ],
+      "sourceRefs": [
+       {
+        "source": "stokstad-medieval-2004",
+        "locator": "panel, altarpiece, and books of hours"
+       },
+       {
+        "source": "wilson-2000",
+        "locator": "sculpture, tomb, and civic identity"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Cathedral town worksheet comparing surviving buildings with activities in the square; say durable stone can dominate the surviving evidence for urban life.",
+      "narration": "Suppose you tried to reconstruct a cathedral town by counting what still stands. A stone church would have a good chance of making your list. Timber houses would have a poorer chance, and how would you count a guild procession? Try a second inventory organised around what people did in the square. Include the movement of a procession, the sound of bells and the activity of a street market. Then ask which of those uses you could recover simply by measuring the surviving church and town hall. Both buildings could make claims about urban identity, yet neither gives you a measure of how much time townspeople spent in worship or trade. The first inventory tells you as much about durability as it does about civic priorities.",
+      "slideTitle": "What survives of the cathedral town?",
+      "slideBullets": [
+       "Stone churches survive more readily than timber houses and temporary displays.",
+       "Markets and guild processions belong in an account of the square.",
+       "Surviving buildings offer an incomplete measure of civic priorities."
+      ],
+      "sourceRefs": [
+       {
+        "source": "frankl-crossley-2000",
+        "locator": "regional gothic and limits"
+       },
+       {
+        "source": "stokstad-medieval-2004",
+        "locator": "sculpture, tomb, and civic identity"
        }
       ]
      },
@@ -14946,10 +16002,10 @@
    "visuals": [
     {
      "kind": "image",
-     "spec": "Cappella Palatina interior mosaic and ceiling, openly licensed photograph candidate; worship/museum protocol check",
+     "spec": "Text-only image study — no image is reproduced on this page. worship/museum protocol check Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "court mixture in one room",
-     "altDraft": "Chapel interior with gold mosaics and painted wooden ceiling",
-     "captionDraft": "Norman Sicily joins mosaic, inscription, and ceiling painting.",
+     "altDraft": "No image is shown for this study. Chapel interior with gold mosaics and painted wooden ceiling",
+     "captionDraft": "Text-only study: Norman Sicily joins mosaic, inscription, and ceiling painting.",
      "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
      "imageQuery": "Cappella Palatina Palermo mosaic ceiling public domain photograph",
      "protocolScreen": "protocol/provenance screen in rightsNote and spec; retained",
@@ -14957,10 +16013,10 @@
     },
     {
      "kind": "image",
-     "spec": "Mantle of Roger II or Andalusi silk textile, museum candidate with restrictive terms likely; verify, describe-and-link if blocked",
+     "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "kingship in multiple visual languages",
-     "altDraft": "Silk mantle embroidered in gold with animal combat and inscription band",
-     "captionDraft": "Royal silk speaks Arabic and Latin kingship at once.",
+     "altDraft": "No image is shown for this study. Silk mantle embroidered in gold with animal combat and inscription band",
+     "captionDraft": "Text-only study: Royal silk speaks Arabic and Latin kingship at once.",
      "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
      "imageQuery": "Mantle of Roger II silk embroidery Arabic inscription museum",
      "auditNotes": "Caption production note removed: rights verified. Caption production wording removed: Royal silk speaks Arabic and Latin kingship at once;.",
@@ -14968,10 +16024,10 @@
     },
     {
      "kind": "image",
-     "spec": "Venetian St Mark's facade detail with spoils, openly licensed photograph candidate",
+     "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "spoil, imitation, civic myth",
-     "altDraft": "Church facade with marble revetment, arches, and sculptural spoils",
-     "captionDraft": "Venice displays spoils beside imitation; the 1204 looting is part of their history.",
+     "altDraft": "No image is shown for this study. Church facade with marble revetment, arches, and sculptural spoils",
+     "captionDraft": "Text-only study: Venice displays spoils beside imitation; the 1204 looting is part of their history.",
      "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
      "imageQuery": "St Mark Venice facade Tetrarchs horses public domain photograph",
      "protocolScreen": "protocol/provenance screen in rightsNote and spec; retained",
@@ -15120,9 +16176,9 @@
      "question": "Venetian spoils at St Mark's require what context?",
      "options": [
       "Looting and civic display together",
-      "Claim Venice carved every piece itself at home",
+      "Attribution to Venetian sculptors",
       "Silence about Constantinople 1204",
-      "Only admiration of marble colour"
+      "Marble colour as proof of Venetian origin"
      ],
      "answerIndex": 0,
      "explanation": "Provenance is meaning.",
@@ -15140,10 +16196,10 @@
     {
      "question": "Hoffman's portability argument shifts focus to what?",
      "options": [
-      "Only modern museum classification",
+      "Classification by modern museum department",
       "Circulation and recontextualisation",
-      "Only chemical analysis of materials",
-      "Only original workshop production"
+      "Chemical identification of raw materials",
+      "Attribution to the workshop of origin"
      ],
      "answerIndex": 1,
      "explanation": "Movement changes objects.",
@@ -15157,7 +16213,7 @@
     {
      "question": "A converted mosque-church building records what?",
      "options": [
-      "Complete rebuilding every generation",
+      "Demolition of the original mosque",
       "Absence of earlier worship there",
       "Timeless harmony without conflict",
       "Shifting power in surviving fabric"
@@ -15233,6 +16289,10 @@
      "Slide: Church facade with sculptural spoils and five evidence questions — work the bronze horses through the practice task and admit the blanks",
      "Slide: Claim written as form, source, and route — a trade connection shows opportunity but does not by itself show borrowing",
      "Slide: Crusader icon evidence beside a portolan chart — contact can be real without having been friendly",
+     "Slide: Mantle worksheet separating inscription language from royal display; say Latin kingship can find expression through Arabic writing",
+     "Slide: Iberian manuscript table comparing two possible workshop assignments; say additional stylistic matches can leave the maker's identity unresolved",
+     "Slide: Paired silk timelines reversing the order of gift and seizure; say each transfer carries its own power relation",
+     "Slide: Palermo chapel panel pairing court employment with ceiling subjects; say the court appears as both employer and subject",
      "Slide: comparison table — mechanism, material, patron, and uncertainty side by side."
     ],
     "deepScript": [
@@ -15573,6 +16633,82 @@
        {
         "source": "cormack-2018",
         "locator": "portability and method"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Mantle worksheet separating inscription language from royal display; say Latin kingship can find expression through Arabic writing",
+      "narration": "How many languages can you actually read on Roger the Second's mantle? You might be tempted to answer two, since the cloak speaks both Arabic and Latin in accounts of Norman kingship. But try writing down the words you would have to translate. The band carries an Arabic inscription. Nothing in the description gives you a second band in Latin. Latin here describes the Christian rulers whose authority the cloak proclaims. So how does the cloak make that authority visible? Follow the gold embroidery across the silk and consider the animal combat together with the writing. Both belong to the display of a king, even if you cannot say what the animals stand for. To argue that the Arabic words explain the combat, you would need their wording and a reason to connect it to the animals.",
+      "slideTitle": "How many languages on the mantle?",
+      "slideBullets": [
+       "The inscription band supplies direct evidence of Arabic writing.",
+       "Latin kingship describes the political setting of the royal display.",
+       "Connecting the inscription to animal combat requires evidence from its wording."
+      ],
+      "sourceRefs": [
+       {
+        "source": "ettinghausen-grabar-2001",
+        "locator": "norman sicily and court mixture"
+       },
+       {
+        "source": "cormack-2018",
+        "locator": "norman sicily and court mixture"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Iberian manuscript table comparing two possible workshop assignments; say additional stylistic matches can leave the maker's identity unresolved",
+      "narration": "Imagine an illuminated Hebrew manuscript commissioned by a Jewish patron in Iberia. A reader recognises Islamic conventions in the ornament and concludes that the patron hired a Muslim craftsperson. Another reader thinks the patron asked a Jewish maker to adopt those conventions. Which reading accounts better for the figures? Suppose the figures also follow conventions familiar from Islamic art. That strengthens the comparison considerably, because it now extends beyond ornament to the way figures are represented. Yet both proposed workshops could still account for everything you have described. To choose between them, you need evidence identifying who worked on this particular book. And even if you could identify the maker, how would you establish who chose the ornament? The terms of the commission would matter there, since paying for a book and directing its decoration are different claims.",
+      "slideTitle": "Who chose the manuscript ornament?",
+      "slideBullets": [
+       "Figures and ornament can strengthen the same stylistic comparison.",
+       "Several possible makers could account for those shared conventions.",
+       "Identifying a patron leaves room for questions about decorative choices."
+      ],
+      "sourceRefs": [
+       {
+        "source": "ettinghausen-grabar-2001",
+        "locator": "iberia: conversion and coexistence"
+       },
+       {
+        "source": "hoffman-2007",
+        "locator": "iberia: conversion and coexistence"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Paired silk timelines reversing the order of gift and seizure; say each transfer carries its own power relation",
+      "narration": "Could a piece of silk be both a gift and loot? Hoffman's emphasis on circulation gives you a way to answer by following each change of hands. Suppose a court receives silk as a gift and later loses it to looting. For the first transfer, identify the giver and the court that accepted it. For the second, identify who seized it and from whom. Reverse the order and imagine someone presenting looted silk to a ruler. This time a court can celebrate the gift while the people who lost the silk still experienced a seizure. The gold embroidery could look exactly the same in either history. What would settle the order is evidence dating the gift and the seizure of that particular silk. Calling it a royal gift alone would let the last transfer erase the violence of the first.",
+      "slideTitle": "A gift before or after seizure",
+      "slideBullets": [
+       "One silk can pass through both voluntary and coercive transfers.",
+       "Dating each transfer establishes whose possession came first.",
+       "A royal gift may carry an earlier history of looting."
+      ],
+      "sourceRefs": [
+       {
+        "source": "hoffman-2007",
+        "locator": "portability and method"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Palermo chapel panel pairing court employment with ceiling subjects; say the court appears as both employer and subject",
+      "narration": "What would count against Tronzo's reading of the chapel at Palermo? Consider a rival explanation grounded in the ordinary workings of the Norman court. If the ruler already employed craftspeople with different skills, their work might come together in a chapel even without a plan to make the mixture itself speak for kingship. The list of court employees fits either account. For evidence that might favour Tronzo, shift your attention to what those craftspeople represented. The wooden ceiling brings scenes of court life into the very room where Christ appears in mosaic. That gives the court a place in the chapel both as employer and as subject. The stronger claim that someone planned a particular relationship between Christ and the courtly scenes would gain support if you could show how their placement invites viewers to connect them.",
+      "slideTitle": "The court enters the chapel",
+      "slideBullets": [
+       "Court employment alone fits two explanations of the chapel's mixture.",
+       "Ceiling scenes make court life part of the chapel's subject matter.",
+       "Placement could strengthen an argument linking royal display with Christ."
+      ],
+      "sourceRefs": [
+       {
+        "source": "cormack-2018",
+        "locator": "norman sicily and court mixture"
+       },
+       {
+        "source": "hoffman-2007",
+        "locator": "norman sicily and court mixture"
        }
       ]
      },
@@ -16016,18 +17152,18 @@
    "visuals": [
     {
      "kind": "image",
-     "spec": "Blue-and-white porcelain dish with export context, CC0 museum candidate; findspot/provenance stated",
+     "spec": "Blue-and-white porcelain dish of the unit's period, c. 1000-1500 (Yuan or early Ming Jingdezhen export ware), CC0; findspot/provenance stated. Post-1500 porcelain, such as 17th/18th-century Japanese Arita ware, does not satisfy this slot.",
      "role": "porcelain itinerary",
-     "altDraft": "Blue-and-white porcelain dish with painted floral or landscape decoration",
-     "captionDraft": "Porcelain made for distant tables.",
+     "altDraft": "Blue-and-white Yuan or early Ming porcelain dish with painted floral or landscape decoration",
+     "captionDraft": "Porcelain made for distant tables, c. 1000-1500.",
      "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
-     "imageQuery": "Met Open Access blue and white porcelain export dish Jingdezhen",
+     "imageQuery": "Met Open Access blue and white porcelain export dish Jingdezhen Yuan Ming 14th 15th century",
      "protocolScreen": "protocol/provenance screen in rightsNote and spec; retained",
      "auditNotes": "Caption production wording removed: Porcelain made for distant tables; documented and inferred steps separated."
     },
     {
      "kind": "image",
-     "spec": "Ivory casket or Mamluk metalwork with later mount, CC0 museum candidate; secondary context visible",
+     "spec": "Ivory casket or Mamluk metalwork with later mount, CC0; secondary context visible",
      "role": "recontextualisation and mounting",
      "altDraft": "Carved ivory casket or inlaid basin with later European mount",
      "captionDraft": "Later mounts record second lives.",
@@ -16038,10 +17174,10 @@
     },
     {
      "kind": "image",
-     "spec": "Silk textile fragment with gold thread, CC0 museum candidate; conservation state noted",
+     "spec": "Text-only image study — no image is reproduced on this page. conservation state noted Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "textile travel and survival",
-     "altDraft": "Silk fragment woven with gold thread in repeating pattern",
-     "captionDraft": "Textiles travel light and survive poorly; fragments are evidence.",
+     "altDraft": "No image is shown for this study. Silk fragment woven with gold thread in repeating pattern",
+     "captionDraft": "Text-only study: Textiles travel light and survive poorly; fragments are evidence.",
      "rightsNote": "CC0/PD/CC BY candidate only; per-image licence, provenance, and protocol screen required before use. No substitute artwork presented as evidence.",
      "imageQuery": "Met Open Access silk textile gold thread medieval",
      "protocolScreen": "protocol/provenance screen in rightsNote and spec; retained"
@@ -16155,7 +17291,7 @@
     {
      "question": "A shipwreck cargo of porcelain dates what most directly?",
      "options": [
-      "Name of every potter who made it",
+      "The potters’ years of apprenticeship",
       "Price paid by the final owner overseas",
       "Deposition of goods on that voyage",
       "Exact year each kiln was founded"
@@ -16210,7 +17346,7 @@
     {
      "question": "A dashed route on an itinerary map means what?",
      "options": [
-      "A sea route used by every later shipment",
+      "A scheduled maritime trade route",
       "Certain travel by named carrier",
       "Inferred, not documented, movement",
       "A road built expressly for that one object"
@@ -16229,7 +17365,7 @@
      "options": [
       "That inlay was added in Venice",
       "That Mamluk makers mounted it so",
-      "That the basin was never used",
+      "That the basin left Egypt unfinished",
       "Second life and changed taste"
      ],
      "answerIndex": 3,
@@ -16244,10 +17380,10 @@
     {
      "question": "Present responsibility in a capstone includes what?",
      "options": [
-      "Only admiration of craftsmanship",
+      "Ranking craftsmanship by technical difficulty",
       "Silence about colonial collecting",
       "Holding claim, protocol, and display advice",
-      "Only the object's market value at auction today"
+      "Estimating the object's current auction price"
      ],
      "answerIndex": 2,
      "explanation": "Itinerary ends in the present.",
@@ -16303,6 +17439,10 @@
      "Slide: Ivory casket timeline with a labelled gap before the treasury — draft the practice itinerary by stating what fills each step",
      "Slide: A draft sentence split into manufacture and destination — check each half against evidence of the matching kind",
      "Slide: Three outcomes branching from present holding — choose display, return research, or no-image teaching according to history and protocol",
+     "Slide: Silk fragment worksheet distinguishing pattern repeats from surviving dimensions; say a fragment preserves several different kinds of scale",
+     "Slide: Basin timeline separating manufacture, Venetian mounting, and later inscription; say a later date can constrain the chronology of earlier work",
+     "Slide: Paired maps of porcelain finds and an individual dish's proposed journey; say a documented wreck can be irrelevant to one dish's route",
+     "Slide: Manuscript label worksheet linking holding history, community guidance, and return research; say a display restriction leaves restitution questions open",
      "Slide: comparison table — mechanism, material, patron, and uncertainty side by side."
     ],
     "deepScript": [
@@ -16655,6 +17795,86 @@
        {
         "source": "met-heilbrunn",
         "locator": "present holding and responsibility"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Silk fragment worksheet distinguishing pattern repeats from surviving dimensions; say a fragment preserves several different kinds of scale",
+      "narration": "How much silk travelled if all you have left is a fragment? Imagine that gold thread traces a pattern you can follow through two complete repeats before the silk breaks off. You can measure the repeat and compare it with the same pattern on a local silk. You can even ask whether the local weaver made the pattern larger while keeping the sequence intact. But suppose you want to say the imported cloth itself was smaller. The length of a repeat gives you no count of how many repeats the complete cloth once carried. Record the size of the surviving piece separately from the scale of its pattern, and leave the original dimensions open. Since silk survives poorly, even a count of surviving fragments would be a poor guide to how much cloth once moved between regions.",
+      "slideTitle": "What a silk fragment can measure",
+      "slideBullets": [
+       "Complete repeats allow comparisons of pattern scale across surviving silks.",
+       "Fragment dimensions leave the original length of cloth uncertain.",
+       "Poor survival complicates estimates of the quantity of silk transported."
+      ],
+      "sourceRefs": [
+       {
+        "source": "hoffman-2007",
+        "locator": "choosing an object and a question"
+       },
+       {
+        "source": "met-heilbrunn",
+        "locator": "comparison and transformation"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Basin timeline separating manufacture, Venetian mounting, and later inscription; say a later date can constrain the chronology of earlier work",
+      "narration": "A name and a date on a metal basin seem to offer two firm points for an itinerary. Suppose both belong to an inscription identifying a later owner on a mount added in Venice. Write a short museum label for this hypothetical Mamluk basin and see where the name lands. Put it under ownership, keep the maker unknown, and attach the date to the inscription. If someone added the inscription after fitting the mount, even the date of mounting remains open. What you do have is a latest possible date by which the mount had to exist. The basin itself must already have existed when someone fitted the mount. So a date that cannot tell you the year of manufacture can still narrow the range. Count the named owner and the date together as evidence for one episode until you have independent support for another.",
+      "slideTitle": "Dating backward from a basin mount",
+      "slideBullets": [
+       "A later owner's name belongs in the ownership record.",
+       "An inscription added after mounting establishes a limit for the mounting date.",
+       "Two facts from one inscription may document a single episode."
+      ],
+      "sourceRefs": [
+       {
+        "source": "met-heilbrunn",
+        "locator": "evidence at each step"
+       },
+       {
+        "source": "hoffman-2007",
+        "locator": "evidence at each step"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Paired maps of porcelain finds and an individual dish's proposed journey; say a documented wreck can be irrelevant to one dish's route",
+      "narration": "A tempting way to fill the gap between Jingdezhen and the Swahili coast is to put a shipwreck in the middle. Suppose a wreck in Southeast Asia yielded porcelain dishes matching a dish excavated in East Africa. All three places might deserve solid marks on a map of porcelain finds and production. Try reading the same map aloud as the journey of the excavated dish. You would have to say that this dish was aboard the wrecked ship and somehow travelled on to East Africa. Matching decoration cannot carry that claim. Give the wreck its own entry in a comparison of cargoes and finds, with a date for deposition. Then draw the itinerary of the individual dish separately. If its manufacture at Jingdezhen is documented, connect that point to the African findspot with a dashed line labelled as an inference, leaving intermediate stops unknown.",
+      "slideTitle": "Does the wreck belong on this route?",
+      "slideBullets": [
+       "A distribution map can include finds from several separate journeys.",
+       "Similar decoration cannot place a particular dish aboard a wrecked ship.",
+       "An inferred connection can leave every intermediate stop unspecified."
+      ],
+      "sourceRefs": [
+       {
+        "source": "met-heilbrunn",
+        "locator": "evidence at each step"
+       },
+       {
+        "source": "hoffman-2007",
+        "locator": "comparison and transformation"
+       }
+      ]
+     },
+     {
+      "beat": "Slide: Manuscript label worksheet linking holding history, community guidance, and return research; say a display restriction leaves restitution questions open",
+      "narration": "Suppose a museum holds a sacred manuscript and the record documents wartime looting. A descendant community asks that the manuscript stay out of public view. What should a visitor learn if the museum follows that protocol? Draft a label that can stand on its own without showing the manuscript. Identify the museum as the present holder and explain the basis of its claim if known. Give the looting a sentence of its own, naming who took the manuscript from whom wherever the evidence permits. For the display decision, follow community guidance about what may be said publicly, including whether a Local Contexts label applies. Finally, recommend research into return and explain why the documented seizure warrants it. Keeping the manuscript out of public view honours the restriction on display while leaving the question of restitution unresolved.",
+      "slideTitle": "A label for a manuscript withheld",
+      "slideBullets": [
+       "A written label can acknowledge documented wartime seizure without displaying the manuscript.",
+       "Community guidance determines what sacred information may be shared publicly.",
+       "Respecting display restrictions leaves room for further research into return."
+      ],
+      "sourceRefs": [
+       {
+        "source": "local-contexts",
+        "locator": "present holding and responsibility"
+       },
+       {
+        "source": "met-heilbrunn",
+        "locator": "mechanisms and power"
        }
       ]
      },
