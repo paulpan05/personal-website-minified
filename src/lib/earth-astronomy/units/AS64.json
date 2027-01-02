@@ -264,7 +264,7 @@
      ]
     },
     {
-     "text": "Merger dating carries method spread: stellar ages from isochrones, chemical clocks and disk-heating signatures give overlapping but not identical epochs for Gaia-Sausage-Enceladus within the 8 to 11 billion year range. The event's existence and scale are firmly established by independent lines; its precise timing and progenitor mass, estimated near a few 10\u00b9\u2070 solar masses total, remain ranges, and honest reporting keeps them as ranges.",
+     "text": "Merger dating carries method spread: stellar ages from isochrones, chemical clocks and disk-heating signatures give overlapping but not identical epochs for Gaia-Sausage-Enceladus within the 8 to 11 billion year range. The event's existence and scale are firmly established by independent lines; its precise timing and progenitor mass, estimated near a few 10¹⁰ solar masses total, remain ranges, and honest reporting keeps them as ranges.",
      "claimIds": [
       "C03"
      ],
@@ -297,7 +297,12 @@
    "kind": "plot",
    "spec": "x-axis Lz -2000 to 2000 kpc km/s, y-axis energy in 1e5 km2/s2 from -2.5 to -0.5; disk cluster near Lz=1800, Gaia-Sausage-Enceladus near Lz=0 high eccentricity, Sagittarius clump offset; schematic computed points with stated spreads.",
    "caption": "Accreted debris clusters in conserved quantities long after spreading on the sky. Schematic figure with illustrative values, not a measured dataset.",
-   "alt": "Schematic plot figure \u2014 Energy-angular momentum clustering: Accreted debris clusters in conserved quantities long after spreading on the sky."
+   "alt": "Schematic plot figure — Energy-angular momentum clustering: Accreted debris clusters in conserved quantities long after spreading on the sky.",
+   "labels": {
+    "x": "Angular momentum Lz (kpc km/s)",
+    "y": "Orbital energy (10⁵ km²/s²)",
+    "series": "Disk stars, Gaia-Sausage-Enceladus debris and Sagittarius debris"
+   }
   },
   {
    "id": "d2",
@@ -305,7 +310,12 @@
    "kind": "plot",
    "spec": "x-axis vertical position z -0.6 to 0.6 kpc, y-axis vertical velocity -40 to 40 km/s; Archimedean spiral density ridge winding twice, generated parametrically; annotate perturbation clock.",
    "caption": "A wound phase spiral proves recent disk perturbation and disequilibrium.",
-   "alt": "Schematic plot figure \u2014 Vertical phase spiral: A wound phase spiral proves recent disk perturbation and disequilibrium."
+   "alt": "Schematic plot figure — Vertical phase spiral: A wound phase spiral proves recent disk perturbation and disequilibrium.",
+   "labels": {
+    "x": "Vertical position z (kpc)",
+    "y": "Vertical velocity (km/s)",
+    "series": "Wound phase spiral from a past disk perturbation"
+   }
   }
  ],
  "code": {
@@ -316,7 +326,7 @@
  },
  "practice": {
   "title": "Solar orbital period",
-  "prompt": "A star orbits at r = 8.0 kpc with circular speed v = 220 km/s. Compute the orbital period in Myr (1 kpc = 3.086\u00d710\u00b9\u2079 m; 1 yr = 3.154\u00d710\u2077 s).",
+  "prompt": "A star orbits at r = 8.0 kpc with circular speed v = 220 km/s. Compute the orbital period in Myr (1 kpc = 3.086×10¹⁹ m; 1 yr = 3.154×10⁷ s).",
   "checker": {
    "type": "numeric",
    "expected": 223.6,
@@ -324,12 +334,12 @@
    "unit": "Myr"
   },
   "rubric": [
-   "Period = 2\u03c0r/v applied",
+   "Period = 2πr/v applied",
    "Unit conversions correct",
    "Result near 224 Myr",
    "Units stated"
   ],
-  "solution": "P = 2\u03c0 \u00d7 8\u00d73.086\u00d710\u00b9\u2079 / 2.2\u00d710\u2075 \u2248 7.05\u00d710\u00b9\u2075 s \u2248 223 Myr."
+  "solution": "P = 2π × 8×3.086×10¹⁹ / 2.2×10⁵ ≈ 7.05×10¹⁵ s ≈ 223 Myr."
  },
  "cards": [
   {
@@ -461,7 +471,7 @@
   {
    "id": "k10",
    "front": "Age-velocity-dispersion relation?",
-   "back": "Dispersion rises ~10 km/s young to \u226540 km/s at 10 Gyr; jumps test merger heating.",
+   "back": "Dispersion rises ~10 km/s young to ≥40 km/s at 10 Gyr; jumps test merger heating.",
    "claimIds": [
     "C10"
    ],

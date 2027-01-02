@@ -304,7 +304,16 @@
    "kind": "orbit",
    "spec": "Schematic computed geometry: observer at origin, lens plane at D_l, source plane at D_s; rays from source at beta = 0, 0.5, 1.5 theta_E bending at lens plane to images theta solving theta - theta_E^2/theta = beta for a point mass, theta_E = 1 arcsec. Mark Einstein ring radius, image positions, and caustic point.",
    "caption": "Perfect alignment gives an Einstein ring; offset sources give two images of unequal brightness. Schematic figure with illustrative values, not a measured dataset.",
-   "alt": "Schematic orbit figure — Lens geometry and Einstein ring: Perfect alignment gives an Einstein ring; offset sources give two images of unequal brightness."
+   "alt": "Schematic orbit figure — Lens geometry and Einstein ring: Perfect alignment gives an Einstein ring; offset sources give two images of unequal brightness.",
+   "labels": {
+    "parts": [
+     "Observer",
+     "Lens plane: rays bend",
+     "Source plane",
+     "Einstein ring at perfect alignment",
+     "Two images when offset"
+    ]
+   }
   },
   {
    "id": "d2",
@@ -312,7 +321,12 @@
    "kind": "plot",
    "spec": "Plot magnification A(u) = (u^2+2)/(u sqrt(u^2+4)) versus time in units of Einstein crossing time t_E, u(t)=sqrt(u_min^2+(t/t_E)^2), for u_min = 0.1, 0.3, 1.0. Y-axis magnification 1 to 12, x-axis -3 to 3 t_E. Symmetric curves, identical in all bands.",
    "caption": "Microlensing light curves are symmetric, achromatic, and peak higher for closer alignment.",
-   "alt": "Schematic plot figure — Microlensing magnification curve: Microlensing light curves are symmetric, achromatic, and peak higher for closer alignment."
+   "alt": "Schematic plot figure — Microlensing magnification curve: Microlensing light curves are symmetric, achromatic, and peak higher for closer alignment.",
+   "labels": {
+    "x": "Time (Einstein crossing times)",
+    "y": "Magnification",
+    "series": "Microlensing curves for closest approaches 0.1, 0.3 and 1.0 Einstein radii"
+   }
   }
  ],
  "code": {

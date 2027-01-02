@@ -15,7 +15,7 @@
  "summary": "Flat disk rotation curves and elliptical velocity-dispersion profiles require extended dark halos beyond the stellar body. Decomposition into disk, bulge and halo is degenerate, broken partly by lensing, satellite dynamics and stellar-population mass-to-light ratios.",
  "entry": {
   "invitation": "Stars and gas at galaxy edges move too fast for the visible mass to hold them, in disks and ellipticals alike.",
-  "whyItMatters": "Dark halos are inferred dynamically in every galaxy type, and their profiles test both gravity and galaxy-formation physics. Knowing the degeneracies \u2014 disk versus halo, anisotropy versus mass \u2014 is what separates a measurement from a model preference.",
+  "whyItMatters": "Dark halos are inferred dynamically in every galaxy type, and their profiles test both gravity and galaxy-formation physics. Knowing the degeneracies — disk versus halo, anisotropy versus mass — is what separates a measurement from a model preference.",
   "shortAnswer": "In disk galaxies, rotation speed stays roughly constant to the last measured point, often beyond 20 kiloparsecs, where starlight has fallen by orders of magnitude; enclosed mass therefore keeps rising and a dark halo dominates the outer potential. Decomposing a rotation curve into stellar disk, gas and halo is degenerate because a heavier disk with a cored halo can mimic a lighter disk with a cusped halo, until stellar-population mass-to-light ratios, vertical disk kinematics or lensing pin the disk mass. Ellipticals show the same need through velocity-dispersion profiles that stay high at large radius and through X-ray gas and gravitational lensing masses exceeding stellar mass. Halo profiles from simulations are cusped, density rising toward the centre roughly as radius to the minus one, while some dwarf rotation curves prefer cores, a tension feedback may resolve by expelling gas and flattening central dark matter. Modified-gravity alternatives fit many rotation curves with one acceleration scale but struggle with clusters, lensing and cosmology jointly, so the working model remains dark halos with stated profile uncertainties.",
   "canSay": [
    "Flat rotation to large radius requires extended dark halos in disks.",
@@ -45,7 +45,7 @@
   },
   {
    "id": "C04",
-   "claim": "Elliptical \u03c3 profiles, X-ray hydrostatic masses and lensing require dark halos beyond stars."
+   "claim": "Elliptical σ profiles, X-ray hydrostatic masses and lensing require dark halos beyond stars."
   },
   {
    "id": "C05",
@@ -53,7 +53,7 @@
   },
   {
    "id": "C06",
-   "claim": "Simulated halos are cusped (NFW-like, inner \u03c1\u221dr\u207b\u00b9); some dwarfs prefer cores, feedback is a candidate cause."
+   "claim": "Simulated halos are cusped (NFW-like, inner ρ∝r⁻¹); some dwarfs prefer cores, feedback is a candidate cause."
   },
   {
    "id": "C07",
@@ -65,7 +65,7 @@
   },
   {
    "id": "C09",
-   "claim": "Modified dynamics fits many rotation curves with acceleration scale a\u2080~1.2\u00d710\u207b\u00b9\u2070 m/s\u00b2 but faces cluster/cosmology tests."
+   "claim": "Modified dynamics fits many rotation curves with acceleration scale a₀~1.2×10⁻¹⁰ m/s² but faces cluster/cosmology tests."
   },
   {
    "id": "C10",
@@ -90,7 +90,7 @@
      ]
     },
     {
-     "text": "Fitting components \u2014 exponential stellar disk, gas disk, bulge and a halo profile such as Navarro-Frenk-White or cored isothermal \u2014 exposes the disk-halo degeneracy: raising disk mass-to-light ratio to the maximum allowed by the inner curve lets a low-density cored halo fit the outer points, while a submaximal disk needs a denser, cuspier halo. Both fit; priors decide, so priors must be reported.",
+     "text": "Fitting components — exponential stellar disk, gas disk, bulge and a halo profile such as Navarro-Frenk-White or cored isothermal — exposes the disk-halo degeneracy: raising disk mass-to-light ratio to the maximum allowed by the inner curve lets a low-density cored halo fit the outer points, while a submaximal disk needs a denser, cuspier halo. Both fit; priors decide, so priors must be reported.",
      "claimIds": [
       "C02"
      ],
@@ -240,7 +240,7 @@
    "title": "Alternatives and open edges",
    "bullets": [
     {
-     "text": "Modified Newtonian dynamics fits many rotation curves with a single acceleration scale near 1.2\u00d710\u207b\u00b9\u2070 metres per square second below which gravity is boosted, predicting flat curves and the baryonic Tully-Fisher relation naturally. Its difficulties lie elsewhere: galaxy clusters still need unseen mass, gravitational lensing and cosmic microwave background fits require additional fields or matter, and relativistic completions remain actively tested rather than excluded by rotation data alone.",
+     "text": "Modified Newtonian dynamics fits many rotation curves with a single acceleration scale near 1.2×10⁻¹⁰ metres per square second below which gravity is boosted, predicting flat curves and the baryonic Tully-Fisher relation naturally. Its difficulties lie elsewhere: galaxy clusters still need unseen mass, gravitational lensing and cosmic microwave background fits require additional fields or matter, and relativistic completions remain actively tested rather than excluded by rotation data alone.",
      "claimIds": [
       "C09"
      ],
@@ -305,7 +305,12 @@
    "kind": "plot",
    "spec": "x-axis radius 0-30 kpc, y-axis speed 0-260 km/s; observed flat points with errors; stellar disk component peaking 150 km/s at 7 kpc declining; gas component low; halo component rising to 200; total flat.",
    "caption": "Components sum to flat total; disk-halo trade-off is the degeneracy.",
-   "alt": "Schematic plot figure \u2014 Rotation curve decomposition: Components sum to flat total; disk-halo trade-off is the degeneracy."
+   "alt": "Schematic plot figure — Rotation curve decomposition: Components sum to flat total; disk-halo trade-off is the degeneracy.",
+   "labels": {
+    "x": "Galactocentric radius (kpc)",
+    "y": "Circular speed (km/s)",
+    "series": "Stellar disk, gas and halo components summing to the flat total"
+   }
   },
   {
    "id": "d2",
@@ -313,7 +318,12 @@
    "kind": "plot",
    "spec": "log-log x-axis radius 0.1-10 kpc, y-axis density; NFW cusp slope -1 inner, cored profile flat inner; inset rotation speed rising steeply versus slowly.",
    "caption": "Inner density slope distinguishes cusped from cored halos in dwarfs.",
-   "alt": "Schematic plot figure \u2014 Cusp versus core in dwarfs: Inner density slope distinguishes cusped from cored halos in dwarfs."
+   "alt": "Schematic plot figure — Cusp versus core in dwarfs: Inner density slope distinguishes cusped from cored halos in dwarfs.",
+   "labels": {
+    "x": "Radius (kpc, log scale)",
+    "y": "Dark-matter density (log scale)",
+    "series": "NFW cusp against cored profile in dwarf galaxies"
+   }
   }
  ],
  "code": {
@@ -324,7 +334,7 @@
  },
  "practice": {
   "title": "Dynamical mass of an elliptical",
-  "prompt": "An elliptical has velocity dispersion \u03c3 = 250 km/s and effective radius R_e = 5.0 kpc. Using M \u2248 5\u03c3\u00b2R_e/G (G = 6.674\u00d710\u207b\u00b9\u00b9 SI, 1 kpc = 3.086\u00d710\u00b9\u2079 m, 1 M\u2609 = 1.989\u00d710\u00b3\u2070 kg), compute M in solar masses, state whether it is a total or within-Re mass, and estimate the mass within Re.",
+  "prompt": "An elliptical has velocity dispersion σ = 250 km/s and effective radius R_e = 5.0 kpc. Using M ≈ 5σ²R_e/G (G = 6.674×10⁻¹¹ SI, 1 kpc = 3.086×10¹⁹ m, 1 M☉ = 1.989×10³⁰ kg), compute M in solar masses, state whether it is a total or within-Re mass, and estimate the mass within Re.",
   "checker": {
    "type": "numeric",
    "expected": 363000000000.0,
@@ -385,7 +395,7 @@
   {
    "id": "k4",
    "front": "Elliptical dark halo evidence?",
-   "back": "High \u03c3 at large radius, X-ray hydrostatic mass, lensing mass exceeding stellar mass.",
+   "back": "High σ at large radius, X-ray hydrostatic mass, lensing mass exceeding stellar mass.",
    "claimIds": [
     "C04"
    ],
@@ -413,7 +423,7 @@
   {
    "id": "k6",
    "front": "NFW profile inner/outer slopes?",
-   "back": "Density \u221d r\u207b\u00b9 inner, r\u207b\u00b3 outer in dark-matter-only simulations.",
+   "back": "Density ∝ r⁻¹ inner, r⁻³ outer in dark-matter-only simulations.",
    "claimIds": [
     "C06"
    ],
@@ -455,7 +465,7 @@
   {
    "id": "k9",
    "front": "Modified dynamics acceleration scale and issues?",
-   "back": "a\u2080~1.2\u00d710\u207b\u00b9\u2070 m/s\u00b2 fits rotation curves; clusters, lensing and CMB need more.",
+   "back": "a₀~1.2×10⁻¹⁰ m/s² fits rotation curves; clusters, lensing and CMB need more.",
    "claimIds": [
     "C09"
    ],

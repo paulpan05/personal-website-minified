@@ -11,16 +11,16 @@
  "accelerated": true,
  "hours": 3.5,
  "question": "How are galaxies classified and weighed statistically, and what do their scaling relations reveal?",
- "summary": "Hubble types describe structure, not evolution, while scaling relations \u2014 Tully-Fisher for disks, Faber-Jackson and the fundamental plane for ellipticals \u2014 link luminosity to dynamics. The galaxy mass function counts how many galaxies exist at each mass and constrains formation efficiency.",
+ "summary": "Hubble types describe structure, not evolution, while scaling relations — Tully-Fisher for disks, Faber-Jackson and the fundamental plane for ellipticals — link luminosity to dynamics. The galaxy mass function counts how many galaxies exist at each mass and constrains formation efficiency.",
  "entry": {
   "invitation": "Galaxies come as disks, smooth ellipticals and irregulars, spanning a millionfold range in mass.",
   "whyItMatters": "Classification plus scaling relations turn pictures into physics: rotation speed predicts disk luminosity, velocity dispersion predicts elliptical size and brightness, and the census by mass shows where star formation was efficient and where feedback suppressed it.",
-  "shortAnswer": "Hubble's tuning fork sorts galaxies by structure: ellipticals, smooth and pressure-supported; spirals with disks, bulges and arms; barred variants; and irregulars, with the sequence describing morphology rather than an evolutionary path. Disk galaxies obey the Tully-Fisher relation, luminosity rising roughly as rotation speed to the third or fourth power with scatter near 0.3 magnitudes, making linewidth a distance indicator once calibrated. Ellipticals obey the Faber-Jackson relation between luminosity and central velocity dispersion and, more tightly, the fundamental plane linking size, surface brightness and dispersion, a virial relation with systematic tilts from stellar populations and dark matter. Counting galaxies by stellar mass gives a Schechter-like mass function: a power law at low masses turning over above a characteristic mass near 10\u00b9\u00b9 solar masses. Comparing that census with the dark-matter halo mass function shows star formation converts only a few percent of baryons into stars in dwarfs, peaks near 20 percent in Milky-Way-mass halos, and falls again in massive systems where feedback and hot halos suppress cooling.",
+  "shortAnswer": "Hubble's tuning fork sorts galaxies by structure: ellipticals, smooth and pressure-supported; spirals with disks, bulges and arms; barred variants; and irregulars, with the sequence describing morphology rather than an evolutionary path. Disk galaxies obey the Tully-Fisher relation, luminosity rising roughly as rotation speed to the third or fourth power with scatter near 0.3 magnitudes, making linewidth a distance indicator once calibrated. Ellipticals obey the Faber-Jackson relation between luminosity and central velocity dispersion and, more tightly, the fundamental plane linking size, surface brightness and dispersion, a virial relation with systematic tilts from stellar populations and dark matter. Counting galaxies by stellar mass gives a Schechter-like mass function: a power law at low masses turning over above a characteristic mass near 10¹¹ solar masses. Comparing that census with the dark-matter halo mass function shows star formation converts only a few percent of baryons into stars in dwarfs, peaks near 20 percent in Milky-Way-mass halos, and falls again in massive systems where feedback and hot halos suppress cooling.",
   "canSay": [
    "Hubble type is structural description, not an evolutionary sequence.",
    "Tully-Fisher links disk luminosity to rotation speed with ~0.3 mag scatter.",
    "Fundamental plane is a virial relation for ellipticals with informative tilts.",
-   "Stellar mass function turns over near 10\u00b9\u00b9 M\u2609; efficiency peaks at Milky Way halo mass."
+   "Stellar mass function turns over near 10¹¹ M☉; efficiency peaks at Milky Way halo mass."
   ],
   "shouldNotClaim": [
    "That ellipticals evolve into spirals along the tuning fork; mergers move galaxies the other way.",
@@ -36,7 +36,7 @@
   },
   {
    "id": "C02",
-   "claim": "Tully-Fisher: luminosity \u221d v_rot^3-4, scatter ~0.3 mag, usable as distance indicator after calibration."
+   "claim": "Tully-Fisher: luminosity ∝ v_rot^3-4, scatter ~0.3 mag, usable as distance indicator after calibration."
   },
   {
    "id": "C03",
@@ -44,7 +44,7 @@
   },
   {
    "id": "C04",
-   "claim": "Faber-Jackson L \u221d \u03c3^4 approximately; fundamental plane links R_e, surface brightness and \u03c3 tightly."
+   "claim": "Faber-Jackson L ∝ σ^4 approximately; fundamental plane links R_e, surface brightness and σ tightly."
   },
   {
    "id": "C05",
@@ -52,11 +52,11 @@
   },
   {
    "id": "C06",
-   "claim": "Stellar mass function is Schechter-like with characteristic mass ~10\u00b9\u00b9 M\u2609 and low-mass power-law slope."
+   "claim": "Stellar mass function is Schechter-like with characteristic mass ~10¹¹ M☉ and low-mass power-law slope."
   },
   {
    "id": "C07",
-   "claim": "Star-formation efficiency versus halo mass peaks near Milky-Way halos (~10\u00b9\u00b2 M\u2609), falling both ways."
+   "claim": "Star-formation efficiency versus halo mass peaks near Milky-Way halos (~10¹² M☉), falling both ways."
   },
   {
    "id": "C08",
@@ -186,7 +186,7 @@
    "title": "The mass census",
    "bullets": [
     {
-     "text": "Counting galaxies per volume interval of stellar mass gives the stellar mass function, well described by a Schechter form: a power law rising toward low masses with slope near minus 1.3 to minus 1.6 for the full population, exponentially cut off above a characteristic mass near 10\u00b9\u00b9 solar masses. Red and blue populations have different shapes, blue dominating low masses, red dominating the massive end.",
+     "text": "Counting galaxies per volume interval of stellar mass gives the stellar mass function, well described by a Schechter form: a power law rising toward low masses with slope near minus 1.3 to minus 1.6 for the full population, exponentially cut off above a characteristic mass near 10¹¹ solar masses. Red and blue populations have different shapes, blue dominating low masses, red dominating the massive end.",
      "claimIds": [
       "C06"
      ],
@@ -198,7 +198,7 @@
      ]
     },
     {
-     "text": "Comparing stellar mass with halo mass from abundance matching, lensing and satellite dynamics gives star-formation efficiency peaking where halo mass is near 10\u00b9\u00b2 solar masses, converting roughly 20 percent of available baryons into stars. Dwarfs convert a few percent or less because supernova feedback expels gas; massive halos convert less because virial shock heating and active-galactic-nucleus feedback keep gas hot.",
+     "text": "Comparing stellar mass with halo mass from abundance matching, lensing and satellite dynamics gives star-formation efficiency peaking where halo mass is near 10¹² solar masses, converting roughly 20 percent of available baryons into stars. Dwarfs convert a few percent or less because supernova feedback expels gas; massive halos convert less because virial shock heating and active-galactic-nucleus feedback keep gas hot.",
      "claimIds": [
       "C07"
      ],
@@ -297,7 +297,12 @@
    "kind": "plot",
    "spec": "x-axis rotation speed 50-350 km/s log scale, y-axis absolute magnitude -16 to -23 inverted; relation M=-21-7.5log10(v/200) with 0.3 mag scatter band; points schematic.",
    "caption": "Disk luminosity rises steeply with rotation speed, enabling distances. Schematic figure with illustrative values, not a measured dataset.",
-   "alt": "Schematic plot figure \u2014 Tully-Fisher relation: Disk luminosity rises steeply with rotation speed, enabling distances."
+   "alt": "Schematic plot figure — Tully-Fisher relation: Disk luminosity rises steeply with rotation speed, enabling distances.",
+   "labels": {
+    "x": "Rotation speed (km/s, log scale)",
+    "y": "Absolute magnitude (inverted)",
+    "series": "Tully–Fisher relation with scatter band"
+   }
   },
   {
    "id": "d2",
@@ -305,7 +310,12 @@
    "kind": "plot",
    "spec": "x-axis stellar mass 1e7-1e12 Msun log, left y-axis number density per dex log Schechter curve turnover 1e11 Msun; right curve efficiency versus halo mass peaking 20% at 1e12 Msun halo.",
    "caption": "Census turns over at high mass; efficiency peaks at intermediate halos.",
-   "alt": "Schematic plot figure \u2014 Stellar mass function and efficiency: Census turns over at high mass; efficiency peaks at intermediate halos."
+   "alt": "Schematic plot figure — Stellar mass function and efficiency: Census turns over at high mass; efficiency peaks at intermediate halos.",
+   "labels": {
+    "x": "Stellar mass (solar masses, log scale)",
+    "y": "Number density per dex (log scale)",
+    "series": "Galaxy stellar mass function; star-formation efficiency peaking at intermediate halo mass"
+   }
   }
  ],
  "code": {
@@ -316,7 +326,7 @@
  },
  "practice": {
   "title": "Tully-Fisher distance",
-  "prompt": "A disk has corrected linewidth corresponding to W = 300 km/s and apparent magnitude m = 12.0. Using M = \u221221.0 \u2212 7.5 log\u2081\u2080(W/200), compute its distance in Mpc from m \u2212 M = 5 log\u2081\u2080(d/Mpc) + 25.",
+  "prompt": "A disk has corrected linewidth corresponding to W = 300 km/s and apparent magnitude m = 12.0. Using M = −21.0 − 7.5 log₁₀(W/200), compute its distance in Mpc from m − M = 5 log₁₀(d/Mpc) + 25.",
   "checker": {
    "type": "numeric",
    "expected": 73.1,
@@ -329,7 +339,7 @@
    "Result near 73 Mpc",
    "Scatter uncertainty noted"
   ],
-  "solution": "M = \u221221 \u22127.5 log\u2081\u2080(1.5) \u2248 \u221222.32; m\u2212M = 34.32; d = 10^((34.32\u221225)/5) \u2248 73 Mpc. 0.3 mag scatter implies ~15% distance uncertainty."
+  "solution": "M = −21 −7.5 log₁₀(1.5) ≈ −22.32; m−M = 34.32; d = 10^((34.32−25)/5) ≈ 73 Mpc. 0.3 mag scatter implies ~15% distance uncertainty."
  },
  "cards": [
   {
@@ -349,7 +359,7 @@
   {
    "id": "k2",
    "front": "Tully-Fisher form and scatter?",
-   "back": "L \u221d v^3-4, scatter ~0.3 mag near-infrared; linewidth distance indicator after calibration.",
+   "back": "L ∝ v^3-4, scatter ~0.3 mag near-infrared; linewidth distance indicator after calibration.",
    "claimIds": [
     "C02"
    ],
@@ -405,7 +415,7 @@
   {
    "id": "k6",
    "front": "Stellar mass function shape?",
-   "back": "Schechter-like, low-mass power law, exponential cutoff near 10\u00b9\u00b9 M\u2609.",
+   "back": "Schechter-like, low-mass power law, exponential cutoff near 10¹¹ M☉.",
    "claimIds": [
     "C06"
    ],
@@ -419,7 +429,7 @@
   {
    "id": "k7",
    "front": "Efficiency peak location and value?",
-   "back": "Halo ~10\u00b9\u00b2 M\u2609 converts ~20% of baryons to stars; dwarfs and giants convert less.",
+   "back": "Halo ~10¹² M☉ converts ~20% of baryons to stars; dwarfs and giants convert less.",
    "claimIds": [
     "C07"
    ],
@@ -562,13 +572,13 @@
    "id": "q5",
    "question": "Stellar mass function cutoff mass is near:",
    "options": [
-    "10\u00b9\u00b9 solar masses total",
-    "10\u00b9\u2074 solar masses total",
-    "10\u2078 solar masses total",
-    "10\u2075 solar masses total"
+    "10¹¹ solar masses total",
+    "10¹⁴ solar masses total",
+    "10⁸ solar masses total",
+    "10⁵ solar masses total"
    ],
    "answerIndex": 0,
-   "explanation": "Schechter characteristic mass near 10\u00b9\u00b9 M\u2609.",
+   "explanation": "Schechter characteristic mass near 10¹¹ M☉.",
    "claimIds": [
     "C06"
    ],
@@ -583,10 +593,10 @@
    "id": "q6",
    "question": "Star-formation efficiency peaks for halos near:",
    "options": [
-    "10\u2076 solar masses total",
-    "10\u00b9\u00b2 solar masses total",
-    "10\u2079 solar masses total",
-    "10\u00b9\u2075 solar masses total"
+    "10⁶ solar masses total",
+    "10¹² solar masses total",
+    "10⁹ solar masses total",
+    "10¹⁵ solar masses total"
    ],
    "answerIndex": 1,
    "explanation": "Milky-Way-mass halos convert most baryons.",
@@ -751,7 +761,7 @@
  ],
  "datedFacts": [
   {
-   "fact": "Stellar-to-halo efficiency peak near 10\u00b9\u00b2 M\u2609 halos, as assessed in Mo et al. (2010); refresh against later abundance matching",
+   "fact": "Stellar-to-halo efficiency peak near 10¹² M☉ halos, as assessed in Mo et al. (2010); refresh against later abundance matching",
    "asOf": "2010",
    "sourceId": "mo-galaxy-formation"
   }

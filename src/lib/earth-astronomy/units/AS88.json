@@ -297,7 +297,12 @@
    "kind": "plot",
    "spec": "x: redshift 12 to 4 (decreasing rightward optional, labelled); y: volume-averaged neutral fraction x_HI 0 to 1; curve falling from near 1 at z=10 through 0.5 near z=7.7 to below 0.01 by z=5.5; shaded band for extended vs abrupt histories with same tau=0.054; annotate Gunn-Peterson era and forest era.",
    "caption": "Reionisation was extended: many histories share the same optical depth but differ in timing and patchiness.",
-   "alt": "Schematic plot figure — Neutral fraction versus redshift: Reionisation was extended: many histories share the same optical depth but differ in timing and patchiness."
+   "alt": "Schematic plot figure — Neutral fraction versus redshift: Reionisation was extended: many histories share the same optical depth but differ in timing and patchiness.",
+   "labels": {
+    "x": "Redshift",
+    "y": "Neutral hydrogen fraction x_HI",
+    "series": "Extended and abrupt reionisation histories with the same optical depth"
+   }
   },
   {
    "id": "d2",
@@ -305,7 +310,12 @@
    "kind": "budget",
    "spec": "Horizontal bars in photons per hydrogen atom: required 1 (first ionisation) + about 2 (recombinations, clumping-dependent) = 3; supplied scenarios: intrinsic production 10 x f_esc 0.1 = 1 (shortfall), 10 x 0.3 = 3 (closes), 20 x 0.15 = 3 (closes); label values illustrative.",
    "caption": "Closing the budget needs a few escaping photons per atom; escape fraction and faint-galaxy output decide whether galaxies suffice. Schematic figure with illustrative values, not a measured dataset.",
-   "alt": "Schematic budget figure — Photon budget balance: Closing the budget needs a few escaping photons per atom; escape fraction and faint-galaxy output decide whether galaxies suffice."
+   "alt": "Schematic budget figure — Photon budget balance: Closing the budget needs a few escaping photons per atom; escape fraction and faint-galaxy output decide whether galaxies suffice.",
+   "labels": {
+    "x": "Photons required and supplied per hydrogen atom",
+    "y": "Photons per hydrogen atom",
+    "series": "First ionisation plus recombinations against escaping-photon scenarios"
+   }
   }
  ],
  "code": null,

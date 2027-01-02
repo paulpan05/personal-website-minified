@@ -306,7 +306,12 @@
    "kind": "plot",
    "spec": "Plot D(a) normalised D(1)=1 versus a 0.01 to 1 (log x): LambdaCDM Omega_m=0.315 curve computed by integrating growth equation, matter-only D=a line, mark growth stalling after a=0.7. Secondary annotation f=Omega_m(z)^0.55 values at z=0,1.",
    "caption": "Growth tracks scale factor early, then stalls as Lambda dominates.",
-   "alt": "Schematic plot figure — Growth factor versus scale factor: Growth tracks scale factor early, then stalls as Lambda dominates."
+   "alt": "Schematic plot figure — Growth factor versus scale factor: Growth tracks scale factor early, then stalls as Lambda dominates.",
+   "labels": {
+    "x": "Scale factor a (log scale)",
+    "y": "Growth factor D(a), normalised today",
+    "series": "ΛCDM growth stalling as Λ dominates; matter-only growth for comparison"
+   }
   },
   {
    "id": "d2",
@@ -314,7 +319,12 @@
    "kind": "plot",
    "spec": "Plot xi(r) versus r 50 to 200 Mpc: smooth falling curve plus Gaussian bump of schematic amplitude 0.002 centred 147 Mpc width 10 Mpc; dashed curve without BAO wiggles (no-wiggle reference); error bars typical of large survey. Mark r_d.",
    "caption": "A small bump at the sound horizon scale sits on smooth clustering. Schematic figure with illustrative values, not a measured dataset.",
-   "alt": "Schematic plot figure — BAO bump in correlation function: A small bump at the sound horizon scale sits on smooth clustering."
+   "alt": "Schematic plot figure — BAO bump in correlation function: A small bump at the sound horizon scale sits on smooth clustering.",
+   "labels": {
+    "x": "Separation r (Mpc)",
+    "y": "Correlation function ξ(r)",
+    "series": "Smooth clustering plus the acoustic bump at the sound horizon"
+   }
   }
  ],
  "code": {

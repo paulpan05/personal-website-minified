@@ -167,7 +167,7 @@
      ]
     },
     {
-     "text": "On 14 September 2015 both LIGO detectors recorded GW150914, a chirp sweeping from about 35 to 150 hertz in a fifth of a second, consistent with black holes near 36 and 29 solar masses merging about 400 megaparsecs away. The waveform matched numerical-relativity predictions, opening gravitational-wave astronomy with a single unambiguous event.",
+     "text": "On 14 September 2015 both LIGO detectors recorded GW150914, a chirp whose inspiral sweeps from about 35 hertz up to about 150 hertz near peak amplitude in a fifth of a second (the full signal, including merger and ringdown, extends to roughly 250 hertz), consistent with black holes near 36 and 29 solar masses merging about 400 megaparsecs away. The waveform matched numerical-relativity predictions, opening gravitational-wave astronomy with a single unambiguous event.",
      "claimIds": [
       "C10"
      ],
@@ -296,7 +296,12 @@
    "kind": "plot",
    "spec": "Top: strain h (10^-21) vs time (s) -0.4 to 0.05, amplitude and frequency rising to merger then ringdown decay, computed from a schematic chirp formula with chirp mass 28 Msun; bottom: frequency (Hz, log scale declared) vs time track rising 30 to 150 Hz; label inspiral/merger/ringdown regions.",
    "caption": "Frequency and amplitude climb together; the phase track encodes chirp mass. Schematic figure with illustrative values, not a measured dataset.",
-   "alt": "Schematic plot figure — Chirp waveform and spectrogram: Frequency and amplitude climb together; the phase track encodes chirp mass."
+   "alt": "Schematic plot figure — Chirp waveform and spectrogram: Frequency and amplitude climb together; the phase track encodes chirp mass.",
+   "labels": {
+    "x": "Time from merger (seconds)",
+    "y": "Strain h (10⁻²¹) and frequency (Hz, log scale)",
+    "series": "Inspiral, merger and ringdown: amplitude and frequency climb together"
+   }
   },
   {
    "id": "d2",
@@ -304,7 +309,12 @@
    "kind": "plot",
    "spec": "x: frequency 5 to 5000 Hz, log scale declared; y: strain amplitude spectral density (1/sqrt(Hz)), log scale declared, 10^-24 to 10^-19; curves: seismic (steep low-f fall), thermal (mid bump), shot noise (rising high-f), total bucket minimum near 100 Hz at about 10^-23; schematic values labelled.",
    "caption": "Sensitivity is a bucket: seismic, thermal, and shot noise each own a frequency band. Schematic figure with illustrative values, not a measured dataset.",
-   "alt": "Schematic plot figure — Detector noise budget: Sensitivity is a bucket: seismic, thermal, and shot noise each own a frequency band."
+   "alt": "Schematic plot figure — Detector noise budget: Sensitivity is a bucket: seismic, thermal, and shot noise each own a frequency band.",
+   "labels": {
+    "x": "Frequency (Hz, log scale)",
+    "y": "Strain amplitude spectral density (per √Hz, log scale)",
+    "series": "Seismic, thermal and shot noise forming the sensitivity bucket near 100 Hz"
+   }
   }
  ],
  "code": {
@@ -315,7 +325,7 @@
  },
  "practice": {
   "title": "Measure a chirp mass",
-  "prompt": "A signal passes through gravitational-wave frequency f = 60 Hz with frequency derivative fdot = 410 Hz/s. Using the leading-order chirp relation, compute the detector-frame chirp mass in solar masses. Constants: G = 6.67430e-11 SI, c = 299792458 m/s, solar mass 1.98847e30 kg. (The code demonstration above uses different input values; do not copy its result.)",
+  "prompt": "A signal passes through gravitational-wave frequency f = 60 Hz with frequency derivative fdot = 410 Hz/s. Using the leading-order chirp relation, compute the detector-frame chirp mass in solar masses. Constants: G = 6.67430e-11 SI, c = 299792458 m/s, solar mass 1.98847e30 kg.",
   "checker": {
    "type": "numeric",
    "expected": 25.0,

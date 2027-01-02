@@ -305,7 +305,12 @@
    "kind": "spectrum",
    "spec": "Plot polarisation power l(l+1)C_l/2pi (microkelvin^2, log) versus l 2 to 2000: EE spectrum with reionisation bump at l<10, acoustic peaks offset from TT peaking at tens of microkelvin^2, roughly a hundred times below the TT peak; BB lensing curve peaking near l=1000 at 0.01; BB primordial curves for r=0.1, 0.01 with degree-scale bump near l=80.",
    "caption": "E modes confirm acoustics; B modes split into lensing and possible primordial components.",
-   "alt": "Schematic spectrum figure — E and B mode power spectra: E modes confirm acoustics; B modes split into lensing and possible primordial components."
+   "alt": "Schematic spectrum figure — E and B mode power spectra: E modes confirm acoustics; B modes split into lensing and possible primordial components.",
+   "labels": {
+    "x": "Multipole ℓ (log scale)",
+    "y": "Polarisation power (microkelvin², log scale)",
+    "series": "E modes, lensing B modes and primordial B modes for r = 0.1 and 0.01"
+   }
   },
   {
    "id": "d2",
@@ -313,7 +318,12 @@
    "kind": "spectrum",
    "spec": "Plot brightness temperature versus frequency 20 to 400 GHz (log-log): CMB constant in thermodynamic units, synchrotron falling roughly nu^-3, thermal dust rising roughly nu^1.5 above 100 GHz, minimum total foreground near 70-100 GHz marked as observing window.",
    "caption": "Foreground spectra bracket the CMB, defining a cleanest frequency window.",
-   "alt": "Schematic spectrum figure — Foreground versus CMB spectra: Foreground spectra bracket the CMB, defining a cleanest frequency window."
+   "alt": "Schematic spectrum figure — Foreground versus CMB spectra: Foreground spectra bracket the CMB, defining a cleanest frequency window.",
+   "labels": {
+    "x": "Frequency (GHz, log scale)",
+    "y": "Brightness temperature (log scale)",
+    "series": "CMB, synchrotron and thermal dust; cleanest observing window marked"
+   }
   }
  ],
  "code": null,

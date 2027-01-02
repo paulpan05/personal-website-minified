@@ -25,7 +25,7 @@
   ],
   "shouldNotClaim": [
    "That CMB anisotropies are temperature of today's gas clouds.",
-   "That peak positions alone give H\u2080 without a model for the sound horizon.",
+   "That peak positions alone give H₀ without a model for the sound horizon.",
    "That the dipole anisotropy is primordial rather than our motion."
   ],
   "whereThisLands": "The acoustic peak pattern turns the CMB into a precision instrument; remaining work is foregrounds, lensing, and polarisation, taken up next."
@@ -37,7 +37,7 @@
   },
   {
    "id": "C02",
-   "claim": "Recombination at z\u22481100, T\u22483000 K, decoupled photons from baryons."
+   "claim": "Recombination at z≈1100, T≈3000 K, decoupled photons from baryons."
   },
   {
    "id": "C03",
@@ -49,7 +49,7 @@
   },
   {
    "id": "C05",
-   "claim": "Photon-baryon acoustic oscillations had sound speed near c/\u221a3, lowered by baryon loading."
+   "claim": "Photon-baryon acoustic oscillations had sound speed near c/√3, lowered by baryon loading."
   },
   {
    "id": "C06",
@@ -233,7 +233,7 @@
      ]
     },
     {
-     "text": "Large angles, l under 30, show the Sachs-Wolfe plateau: photons climbing out of potential wells lose energy, giving delta T over T near potential over 3c squared. Its amplitude normalises primordial fluctuations, delta near 10\u207b\u2075, consistent across scales with near scale-invariant initial conditions.",
+     "text": "Large angles, l under 30, show the Sachs-Wolfe plateau: photons climbing out of potential wells lose energy, giving delta T over T near potential over 3c squared. Its amplitude normalises primordial fluctuations, delta near 10⁻⁵, consistent across scales with near scale-invariant initial conditions.",
      "claimIds": [
       "C12"
      ],
@@ -308,7 +308,12 @@
    "kind": "spectrum",
    "spec": "Plot l(l+1)C_l/2pi in microkelvin^2 versus multipole l 2 to 2500 (log x): Sachs-Wolfe plateau near 1000 at low l, peaks at l approx 220 (height 5700), 540 (2600), 810 (2500), then damping tail falling to under 500 by l=2000. Error band widening at low l from cosmic variance.",
    "caption": "Acoustic peaks and damping tail encode geometry and densities.",
-   "alt": "Schematic spectrum figure \u2014 CMB angular power spectrum: Acoustic peaks and damping tail encode geometry and densities."
+   "alt": "Schematic spectrum figure — CMB angular power spectrum: Acoustic peaks and damping tail encode geometry and densities.",
+   "labels": {
+    "x": "Multipole ℓ (log scale)",
+    "y": "ℓ(ℓ+1)Cℓ/2π (microkelvin²)",
+    "series": "Sachs–Wolfe plateau, acoustic peaks and damping tail"
+   }
   },
   {
    "id": "d2",
@@ -316,7 +321,12 @@
    "kind": "plot",
    "spec": "Plot temperature perturbation versus wavenumber k for modes at recombination: cosine oscillation in k with period set by sound horizon about 145 Mpc, amplitude modulated by baryon loading offset; mark compression maxima (odd peaks) enhanced over rarefaction minima (even peaks). X-axis k in 1/Mpc 0 to 0.3.",
    "caption": "Modes caught at compression or rarefaction produce the peak series; baryons enhance compressions.",
-   "alt": "Schematic plot figure \u2014 Acoustic oscillation phase at recombination: Modes caught at compression or rarefaction produce the peak series; baryons enhance compressions."
+   "alt": "Schematic plot figure — Acoustic oscillation phase at recombination: Modes caught at compression or rarefaction produce the peak series; baryons enhance compressions.",
+   "labels": {
+    "x": "Wavenumber k (per Mpc)",
+    "y": "Temperature perturbation at recombination",
+    "series": "Acoustic oscillation: compression maxima enhanced over rarefaction minima"
+   }
   }
  ],
  "code": {

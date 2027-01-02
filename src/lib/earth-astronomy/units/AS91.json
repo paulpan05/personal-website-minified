@@ -20,7 +20,7 @@
   "canSay": [
    "GW170817 linked neutron-star mergers to short gamma-ray bursts and kilonovae.",
    "Kilonova colours evidenced r-process element production in merger ejecta.",
-   "The 1.7 s delay over 40 Mpc bounds |v_GW \u2212 c|/c near 10\u207b\u00b9\u2075."
+   "The 1.7 s delay over 40 Mpc bounds |v_GW − c|/c near 10⁻¹⁵."
   ],
   "shouldNotClaim": [
    "Do not claim the remnant type is known.",
@@ -48,7 +48,7 @@
   },
   {
    "id": "C05",
-   "claim": "The 1.7 s delay over 40 Mpc bounds the fractional speed difference between gravitational waves and light near 10\u207b\u00b9\u2075."
+   "claim": "The 1.7 s delay over 40 Mpc bounds the fractional speed difference between gravitational waves and light near 10⁻¹⁵."
   },
   {
    "id": "C06",
@@ -64,7 +64,7 @@
   },
   {
    "id": "C09",
-   "claim": "The remnant's nature\u2014hypermassive neutron star versus prompt black hole\u2014remains uncertain."
+   "claim": "The remnant's nature—hypermassive neutron star versus prompt black hole—remains uncertain."
   },
   {
    "id": "C10",
@@ -324,7 +324,12 @@
    "kind": "timeline",
    "spec": "x: log time since merger (s) from 10^-1 to 10^8, log scale declared; merger t = 0 shown as a labelled origin arrow at the left edge, not as a point on the log axis; markers: GRB 170817A +1.7 s, kilonova found about 11 h (about 4 x 10^4 s), X-ray/radio rise to about 150 d (about 1.3 x 10^7 s), VLBI motion about 230 d (about 2.0 x 10^7 s); annotate messenger and facility class for each; values as reported for the 2017 event.",
    "caption": "Waves, gamma rays, kilonova, and afterglow arrived on timescales from seconds to months.",
-   "alt": "Schematic timeline figure \u2014 GW170817 multi-messenger timeline: Waves, gamma rays, kilonova, and afterglow arrived on timescales from seconds to months."
+   "alt": "Schematic timeline figure — GW170817 multi-messenger timeline: Waves, gamma rays, kilonova, and afterglow arrived on timescales from seconds to months.",
+   "labels": {
+    "x": "Time since merger (seconds, log scale)",
+    "y": "Messenger",
+    "series": "Gamma-ray burst, kilonova, X-ray and radio afterglow, VLBI motion"
+   }
   },
   {
    "id": "d2",
@@ -332,7 +337,12 @@
    "kind": "spectrum",
    "spec": "x: wavelength 300 to 2500 nm, log scale declared; y: relative flux (arbitrary units); curves at 1 d (blue peak), 3 d (intermediate), 7 d (red/infrared peak) computed as blackbody-like curves with falling temperature 8000 K to 3000 K plus high red opacity; label schematic, broad features not shown.",
    "caption": "The kilonova reddened within days as lanthanide-rich ejecta dominated, unlike ordinary supernovae. Schematic figure with illustrative values, not a measured dataset.",
-   "alt": "Schematic spectrum figure \u2014 Kilonova colour evolution schematic: The kilonova reddened within days as lanthanide-rich ejecta dominated, unlike ordinary supernovae."
+   "alt": "Schematic spectrum figure — Kilonova colour evolution schematic: The kilonova reddened within days as lanthanide-rich ejecta dominated, unlike ordinary supernovae.",
+   "labels": {
+    "x": "Wavelength (nm, log scale)",
+    "y": "Relative flux",
+    "series": "Kilonova at 1, 3 and 7 days reddening as temperature falls"
+   }
   }
  ],
  "code": null,
@@ -351,7 +361,7 @@
    "Obtains a few times 10^-16, order 10^-15 bound",
    "Notes intrinsic emission delay weakens the bound"
   ],
-  "solution": "Travel time = 40\u00d73.086e22 / 2.998e8 \u2248 4.1e15 s. Fractional difference \u2248 1.7/4.1e15 \u2248 4\u00d710^-16, so allowing intrinsic delay the bound is of order 10^-15: gravity and light travel at the same speed to that precision."
+  "solution": "Travel time = 40×3.086e22 / 2.998e8 ≈ 4.1e15 s. Fractional difference ≈ 1.7/4.1e15 ≈ 4×10^-16, so allowing intrinsic delay the bound is of order 10^-15: gravity and light travel at the same speed to that precision."
  },
  "cards": [
   {
@@ -421,7 +431,7 @@
   {
    "id": "k5",
    "front": "Speed-of-gravity bound?",
-   "back": "Fractional difference from c below roughly 10\u207b\u00b9\u2075.",
+   "back": "Fractional difference from c below roughly 10⁻¹⁵.",
    "claimIds": [
     "C05"
    ],
@@ -584,7 +594,7 @@
    "id": "q3",
    "question": "The 1.7 s delay bounds speed difference because travel time was:",
    "options": [
-    "about 4\u00d710\u00b9\u2075 seconds over 40 Mpc",
+    "about 4×10¹⁵ seconds over 40 Mpc",
     "unknown without a host galaxy",
     "set by detector calibration alone",
     "about 1.7 seconds over 40 Mpc"

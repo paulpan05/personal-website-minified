@@ -310,7 +310,12 @@
    "kind": "plot",
    "spec": "Log-log plot xi(r) versus r 0.5 to 200 Mpc/h: power law (r/5)^-1.8 to 30 Mpc/h, then falling through zero near 100, with a few-percent bump near 105 Mpc/h labelled BAO (150 Mpc comoving). Horizontal line xi=0, vertical line at r0=5. Error bars growing at large r from cosmic variance.",
    "caption": "Clustering is a steep power law on small scales with a small acoustic bump near 100 Mpc/h.",
-   "alt": "Schematic plot figure — Correlation function with BAO feature: Clustering is a steep power law on small scales with a small acoustic bump near 100 Mpc/h."
+   "alt": "Schematic plot figure — Correlation function with BAO feature: Clustering is a steep power law on small scales with a small acoustic bump near 100 Mpc/h.",
+   "labels": {
+    "x": "Separation r (Mpc/h, log scale)",
+    "y": "Correlation function ξ(r) (log scale)",
+    "series": "Power-law clustering with the baryon acoustic oscillation bump near 105 Mpc/h"
+   }
   },
   {
    "id": "d2",
@@ -318,7 +323,12 @@
    "kind": "plot",
    "spec": "Log-log P(k) in (Mpc/h)^3 versus k 0.001 to 1 h/Mpc: rising as k at low k, peak near k=0.02 h/Mpc, falling roughly k^-1.5 at high k, percent-level BAO wiggles superimposed between 0.05 and 0.3. Annotate equality horizon and nonlinear scale.",
    "caption": "The power spectrum peaks at the equality horizon scale, with acoustic wiggles on smaller scales.",
-   "alt": "Schematic plot figure — Matter power spectrum turnover: The power spectrum peaks at the equality horizon scale, with acoustic wiggles on smaller scales."
+   "alt": "Schematic plot figure — Matter power spectrum turnover: The power spectrum peaks at the equality horizon scale, with acoustic wiggles on smaller scales.",
+   "labels": {
+    "x": "Wavenumber k (h/Mpc, log scale)",
+    "y": "Matter power spectrum P(k) (log scale)",
+    "series": "Turnover at the equality horizon; acoustic wiggles at smaller scales"
+   }
   }
  ],
  "code": {
