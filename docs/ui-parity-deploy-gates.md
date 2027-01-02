@@ -33,13 +33,17 @@ UI-convergence adds:
   classes no component references must be deleted, not left as
   dead weight from the shared-player migration.
 
-The two residuals checks **fail on purpose** until the migration
+The residuals checks **fail on purpose** until the migration
 legs land: at introduction they named 24 bespoke panels
 (Apologetics, Art, Biology Practice, Earth & Astronomy, Geography,
 History, Literature, Math, Physics) and 24 dead player classes.
-Green means converged; do not add allowlists to silence them —
-migrate or delete, or change the check with the reason recorded
-here.
+The dead player CSS was deleted in the UI-convergence quick-wins
+leg (study/apologetics/art/biology/earth/geography/history/
+literature/a11y ranges; live wrappers kept), so
+`no-dead-player-css` passes; `no-bespoke-panels` still fails
+until the panel migration legs land. Green means converged; do
+not add allowlists to silence them — migrate or delete, or change
+the check with the reason recorded here.
 
 Every check has a seeded-violation fixture in `--self-test`
 (clean fixture passes all, each seed fails its check).

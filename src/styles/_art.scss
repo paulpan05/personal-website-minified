@@ -306,27 +306,6 @@
   padding: 0.625rem 0.75rem;
 }
 
-.art-video {
-  display: block;
-  width: 100%;
-  max-width: 100%;
-  border-radius: $radius-sm;
-  background-color: $surface2;
-}
-
-.art-chapters {
-  margin: 0.5rem 0;
-  padding-inline-start: 1.25rem;
-}
-
-.art-chapter {
-  background: none;
-  border: none;
-  color: $accent;
-  text-align: start;
-  padding: 0.25rem 0;
-}
-
 .art-prev-next {
   display: flex;
   justify-content: space-between;

@@ -537,8 +537,9 @@ Workers via OpenNext. Canonical origin:
 
 - Literature at literature.paulpan.net + literature.panpaul.com
   root (home `/`, sections `/literature/<section>`, modules
-  `/literature/<section>/<slug>` with Read/Cards/Quiz/Practice/
-  Lecture tabs; preview home `/literature` on dev hosts); other
+  `/literature/<section>/<slug>` with Learn/Cards/Quiz/Practice
+  tabs, lecture inside Learn (`?tab=lecture` maps to Learn);
+  preview home `/literature` on dev hosts); other
   hosts 404 those paths, literature hosts 404 other apps' paths.
   Public signed-out, noindex, sign-in only for progress. Separate
   Study-form college site (224 modules, 18 sections, owner-approved

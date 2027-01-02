@@ -238,33 +238,6 @@
   line-height: 1.5;
 }
 
-.ea-video {
-  width: 100%;
-  max-width: 100%;
-  height: auto;
-  aspect-ratio: 16 / 9;
-  display: block;
-  margin-top: 0.5rem;
-  background-color: $surface2;
-}
-
-.ea-chapters {
-  margin: 0.75rem 0 0;
-  padding-left: 1.25rem;
-
-  li {
-    margin-bottom: 0.25rem;
-  }
-}
-
-.ea-chapter {
-  background: none;
-  border: none;
-  padding: 0;
-  color: $accent;
-  text-align: left;
-}
-
 .ea-flashcard {
   border: 1px solid $border;
   border-radius: $radius-sm;

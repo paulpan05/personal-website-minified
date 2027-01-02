@@ -22,14 +22,15 @@ import { LiteratureLecturePlayer } from './LecturePlayer'
 import { SharedLecturePlaceholder } from '@/components/shared/LecturePlayer'
 
 const SECTION = 'literature'
-const TABS = ['read', 'cards', 'quiz', 'practice', 'lecture'] as const
+// Lecture lives inside Learn (Study-form standard), never its own
+// tab; legacy ?tab=lecture deep links map to 'read' below.
+const TABS = ['read', 'cards', 'quiz', 'practice'] as const
 type Tab = (typeof TABS)[number]
 const TAB_LABELS: Record<Tab, string> = {
   read: 'Learn',
   cards: 'Cards',
   quiz: 'Quiz',
   practice: 'Practice',
-  lecture: 'Lecture',
 }
 
 function useLiteratureState(): { ctx: SectionContext | null; error: string } {
@@ -235,7 +236,15 @@ export function LiteratureSectionPage({
   )
 }
 
-function ReadTab({ m, ctx }: { m: LitModule; ctx: SectionContext | null }) {
+function ReadTab({
+  m,
+  ctx,
+  lecture,
+}: {
+  m: LitModule
+  ctx: SectionContext | null
+  lecture: LitLectureEntry | null
+}) {
   const status = statusOf(ctx, m)
   const setStatus = (next: string) => {
     void ctx?.post({ type: 'setTopic', topicId: m.slug, status: next })
@@ -274,6 +283,14 @@ function ReadTab({ m, ctx }: { m: LitModule; ctx: SectionContext | null }) {
           <span className="literature-meta">Status: {status}</span>
         </p>
       </section>
+      {lecture ? (
+        <LiteratureLecturePlayer lecture={lecture} title={m.title} />
+      ) : (
+        <SharedLecturePlaceholder
+          sectionClassName="literature-card"
+          message="No lecture is published for this module yet."
+        />
+      )}
       <section className="literature-card" aria-label="Primary text">
         <h2>Primary text</h2>
         <p>
@@ -518,7 +535,11 @@ export function LiteratureModulePage({
 }) {
   const { ctx, error } = useLiteratureState()
   const [tab, setTab] = useState<Tab>(
-    TABS.includes(initialTab as Tab) ? (initialTab as Tab) : 'read',
+    // ?tab=lecture (pre-convergence deep link) lands on Learn,
+    // where the lecture player now lives.
+    initialTab === 'lecture' || !TABS.includes(initialTab as Tab)
+      ? 'read'
+      : (initialTab as Tab),
   )
   const def = nav.section
   const prev = nav.prev
@@ -558,7 +579,7 @@ export function LiteratureModulePage({
         value={tab}
         onChange={setTab}
       />
-      {tab === 'read' ? <ReadTab m={m} ctx={ctx} /> : null}
+      {tab === 'read' ? <ReadTab m={m} ctx={ctx} lecture={lecture} /> : null}
       {tab === 'cards' ? <CardsTab key={m.slug} m={m} ctx={ctx} /> : null}
       {tab === 'quiz' ? <QuizTab key={m.slug} m={m} ctx={ctx} /> : null}
       {tab === 'practice' ? (
@@ -577,16 +598,6 @@ export function LiteratureModulePage({
             <p className="literature-meta" role="status">Loading practice…</p>
           )}
         </section>
-      ) : null}
-      {tab === 'lecture' ? (
-        lecture ? (
-          <LiteratureLecturePlayer lecture={lecture} title={m.title} />
-        ) : (
-          <SharedLecturePlaceholder
-            sectionClassName="literature-card"
-            message="No lecture is published for this module yet."
-          />
-        )
       ) : null}
       <nav className="literature-prevnext" aria-label="Modules">
         {prev ? <Link href={moduleHref(prev)}>← {prev.code} · {prev.title}</Link> : <span />}

@@ -45,9 +45,10 @@ so existing sessions restore.
   cards/quiz panels (citations via footer slots; quiz storage
   shape unchanged), practice/status controls into pill classes.
 - **Literature** — module tabs on shared `ModuleTabs`, labels
-  standardized to Learn/Cards/Quiz/Practice/Lecture (tab ids
-  unchanged, deep links keep working); SM2 grade pills, quiz
-  option pills, primary reveal/retake/next pills.
+  standardized to Learn/Cards/Quiz/Practice, lecture player
+  inside Learn after the entry (legacy `?tab=lecture` maps to
+  Learn/`read`); SM2 grade pills, quiz option pills, primary
+  reveal/retake/next pills.
 - **History** — home search/Path/Plan/hours inputs into pill
   inputs/selects (was raw unstyled), unit Cards/Quiz/Practice
   route links + status buttons as pills, SRS grade pills
@@ -56,9 +57,6 @@ so existing sessions restore.
 
 ## Residual (named, not migrated here)
 
-- **Literature Lecture tab** — transitional extra tab; standard is
-  lecture inside Learn. Moving it touches the lecture player
-  placement (separate leg).
 - **Biology Practice panel** — bespoke (code starter/checker,
   save separate from reveal); controls are pill classes, panel is
   not `PracticePanel`.
