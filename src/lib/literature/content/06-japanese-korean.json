@@ -4485,7 +4485,7 @@
    "entry": {
     "invitation": "A woman stops eating meat and a family unravels; a Korean family in Japan endures in English: two routes to world readers.",
     "whyItMatters": "Korean writing's global rise joins state translation support, prizes, skilled translators, and diaspora authors. It also raises a selection question: which Koreas travel, and which stay home?",
-    "shortAnswer": "Han Kang's The Vegetarian, published in Korean in 2007 and in Deborah Smith's English translation in 2015, won the Man Booker International Prize in 2016 and helped trigger a wider wave of Korean translation. Its heroine, Yeong-hye, stops eating meat after violent dreams; husband, brother-in-law, and sister narrate her refusal as it becomes art, madness, and a wish to become a plant. Translation support from bodies such as the Literature Translation Institute of Korea, plus prizes and review coverage, lowered the risk for foreign publishers. Diaspora writers take another route: Min Jin Lee wrote Pachinko in English about a Korean family in Japan across generations. Kim Hyesoon's poems, translated by Don Mee Choi, bring feminist experiment that resists smooth export. Globalisation here means institutions and choices, not a sudden discovery of quality.",
+    "shortAnswer": "Han Kang's The Vegetarian, published in Korean in 2007 and in Deborah Smith's English translation in 2015, won the Man Booker International Prize in 2016 and helped trigger a wider wave of Korean translation. Its heroine, Yeong-hye, stops eating meat after violent dreams; her husband narrates the first part in the first person, while the later parts use third-person narration focalised through her brother-in-law and then her sister, with Yeong-hye's own voice entering in dream passages and monologues as her refusal becomes art, madness, and a wish to become a plant. Translation support from bodies such as the Literature Translation Institute of Korea, plus prizes and review coverage, lowered the risk for foreign publishers. Diaspora writers take another route: Min Jin Lee wrote Pachinko in English about a Korean family in Japan across generations. Kim Hyesoon's poems, translated by Don Mee Choi, bring feminist experiment that resists smooth export. Globalisation here means institutions and choices, not a sudden discovery of quality.",
     "canSay": [
      "Han Kang's Vegetarian reached English through Deborah Smith and a major prize.",
      "Translation institutes, prizes, and reviews lower publisher risk.",
@@ -4511,29 +4511,33 @@
      "title": "Context and stakes",
      "bullets": [
       {
-       "text": "Literature Translation Institute of Korea support, sample translations, and translator training reduced foreign publishers' costs.",
+       "text": "Translation support of the kind offered by the Literature Translation Institute of Korea — sample translations and translator training — can lower foreign publishers' costs; Kwon and Fulton themselves acknowledge an LTI Korea grant supporting their survey's publication.",
        "sourceRefs": [
         {
          "sourceId": "kwon-fulton",
-         "locator": "the discussion of translation, prizes, and what Korean literature is"
+         "locator": "Preface (pp. vii-ix), acknowledgment of the LTI Korea grant supporting publication"
         }
        ]
       },
       {
-       "text": "Prizes and review pages concentrate attention, so one success can open shelf space for unlike books; Kwon and Fulton's volume documents that gatekeeping from inside Korean literary studies.",
+       "text": "Prizes and review pages concentrate attention: the 2016 Man Booker International Prize focused attention on The Vegetarian and Deborah Smith's translation. Whether one success opens shelf space for unlike books is a selection question, not an automatic effect.",
        "sourceRefs": [
         {
-         "sourceId": "kwon-fulton",
-         "locator": "the discussion of translation, prizes, and what Korean literature is"
+         "sourceId": "smith-vegetarian",
+         "locator": "Deborah Smith's 2015 translation, Man Booker International Prize 2016"
         }
        ]
       },
       {
-       "text": "Korean diasporas in Japan, the United States, and Central Asia supply histories that national literature alone cannot hold.",
+       "text": "Korean diasporas supply histories that a Korean-language national definition cannot hold: Pachinko, written in English about a Korean family in Japan, sits outside Kwon and Fulton's definition of Korean literature as transmitted through the Korean language.",
        "sourceRefs": [
         {
+         "sourceId": "lee-pachinko",
+         "locator": "the assigned Pachinko excerpts, written in English"
+        },
+        {
          "sourceId": "kwon-fulton",
-         "locator": "the discussion of translation, prizes, and what Korean literature is"
+         "locator": "'What Is Korean Literature?' (pp. xi-xii), definition through the Korean language"
         }
        ]
       }
@@ -4544,7 +4548,7 @@
      "title": "Close reading",
      "bullets": [
       {
-       "text": "The Vegetarian withholds Yeong-hye's own narration, so refusal is seen through husband, brother-in-law, and sister.",
+       "text": "The Vegetarian mediates Yeong-hye: her husband narrates part one in the first person, parts two and three are third-person focalised through her brother-in-law and sister, and her own voice enters in dream passages and monologues rather than sustained narration.",
        "sourceRefs": [
         {
          "sourceId": "smith-vegetarian",
@@ -4598,8 +4602,8 @@
        "text": "Diaspora saga form trades lyric compression for generations, migration, and historical explanation.",
        "sourceRefs": [
         {
-         "sourceId": "kwon-fulton",
-         "locator": "the discussion of translation, prizes, and what Korean literature is"
+         "sourceId": "lee-pachinko",
+         "locator": "the assigned Pachinko excerpts"
         }
        ]
       }
@@ -4610,25 +4614,25 @@
      "title": "How it has been read",
      "bullets": [
       {
-       "text": "Bruce Fulton, co-editor of the assigned critical volume, has long argued for Korean fiction abroad while warning that market categories simplify it.",
+       "text": "Bruce Fulton, co-author (not editor) of What Is Korean Literature?, developed its chapter 10 on late-twentieth- and early-twenty-first-century literature; the preface explains that the survey's translations were selected to preserve a work's flavour while remaining viable as English-language literature.",
        "sourceRefs": [
         {
          "sourceId": "kwon-fulton",
-         "locator": "the discussion of translation, prizes, and what Korean literature is"
+         "locator": "Preface (pp. vii-ix), on authorship, chapter 10, and translation selection"
         }
        ]
       },
       {
-       "text": "Kwon and Fulton's volume asks what Korean literature is, refusing a single national definition.",
+       "text": "Kwon and Fulton define Korean literature as a distinct literature developed and transmitted by Koreans through the Korean language — a definition this module tests against diaspora writing in English.",
        "sourceRefs": [
         {
          "sourceId": "kwon-fulton",
-         "locator": "the discussion of translation, prizes, and what Korean literature is"
+         "locator": "'What Is Korean Literature?' (pp. xi-xii), the authors' definition"
         }
        ]
       },
       {
-       "text": "Ji-Eun Lee reads women writers against scripts prepared for them, a lens for Yeong-hye's narrators.",
+       "text": "Ji-Eun Lee reads women writers against scripts prepared for them, a lens for the figures who mediate Yeong-hye.",
        "sourceRefs": [
         {
          "sourceId": "lee-women",
@@ -4643,11 +4647,15 @@
      "title": "Limits and open questions",
      "bullets": [
       {
-       "text": "Prize-led selection can favour translatable themes and styles; untranslated genres remain invisible abroad.",
+       "text": "Prize-led selection can favour translatable themes and styles — the prize-winning Vegetarian travelled further than formally resistant work such as Kim Hyesoon's poems in Don Mee Choi's translation — so untranslated genres can remain invisible abroad.",
        "sourceRefs": [
         {
-         "sourceId": "kwon-fulton",
-         "locator": "the discussion of translation, prizes, and what Korean literature is"
+         "sourceId": "smith-vegetarian",
+         "locator": "Deborah Smith's translation and the 2016 Man Booker International Prize"
+        },
+        {
+         "sourceId": "choi-kimhyesoon",
+         "locator": "the assigned Autobiography of Death poems"
         }
        ]
       },
@@ -4655,8 +4663,8 @@
        "text": "Deborah Smith's Han Kang translation sparked debate over additions, omissions, and tone, with defenders stressing fluency and the author's approval; JK12 takes that debate up directly with parallel evidence.",
        "sourceRefs": [
         {
-         "sourceId": "kwon-fulton",
-         "locator": "the discussion of translation, prizes, and global reception"
+         "sourceId": "smith-vegetarian",
+         "locator": "Deborah Smith's translation; translation debate examined in JK12"
         }
        ]
       }
@@ -4697,7 +4705,7 @@
     {
      "id": "kwon-fulton",
      "title": "What Is Korean Literature?",
-     "author": "Youngmin Kwon and Bruce Fulton (editors)",
+     "author": "Youngmin Kwon and Bruce Fulton",
      "publisher": "Institute of East Asian Studies, UC Berkeley, 2020",
      "kind": "academic-book"
     },
@@ -4745,7 +4753,7 @@
     {
      "id": "JK10-C2",
      "front": "How is The Vegetarian narrated?",
-     "back": "By husband, brother-in-law, and sister, while Yeong-hye's own voice is largely withheld.",
+     "back": "Her husband narrates part one in the first person; parts two and three are third-person focalised through her brother-in-law and sister, with Yeong-hye's voice in dream passages and monologues.",
      "sourceRefs": [
       {
        "sourceId": "smith-vegetarian",
@@ -4771,7 +4779,7 @@
      "sourceRefs": [
       {
        "sourceId": "kwon-fulton",
-       "locator": "the discussion of translation support, prizes, and global reception"
+       "locator": "Preface (pp. vii-ix), acknowledgment of the LTI Korea grant supporting publication"
       }
      ]
     },
@@ -4792,8 +4800,12 @@
      "back": "Prizes and markets favour some themes and styles, leaving other writing untranslated.",
      "sourceRefs": [
       {
-       "sourceId": "kwon-fulton",
-       "locator": "the discussion of translation, prizes, and what Korean literature is"
+       "sourceId": "smith-vegetarian",
+       "locator": "Deborah Smith's translation and the 2016 Man Booker International Prize"
+      },
+      {
+       "sourceId": "choi-kimhyesoon",
+       "locator": "the assigned Autobiography of Death poems"
       }
      ]
     }
@@ -4827,7 +4839,7 @@
       "Leaving a small room in colonial Seoul"
      ],
      "correct": 0,
-     "explanation": "Meat refusal escalates through family narration.",
+     "explanation": "Meat refusal escalates through the husband's first-person narration and the later focalised accounts.",
      "sourceRefs": [
       {
        "sourceId": "smith-vegetarian",
@@ -4857,17 +4869,17 @@
      "id": "JK10-Q4",
      "question": "Translation institutes chiefly lower what?",
      "options": [
-      "Rank barriers at the Heian court",
-      "Syllable counts in sijo lines",
+      "The copyright term applying to translated works",
+      "The retail price set for imported hardback editions",
       "The publishing cost borne by foreign houses",
-      "Season references in haiku poems"
+      "The number of reviews a prize shortlist receives"
      ],
      "correct": 2,
      "explanation": "Support, samples, and training make acquisition safer.",
      "sourceRefs": [
       {
        "sourceId": "kwon-fulton",
-       "locator": "the discussion of translation, prizes, and what Korean literature is"
+       "locator": "Preface (pp. vii-ix), acknowledgment of the LTI Korea grant supporting publication"
       }
      ]
     },
@@ -4902,8 +4914,12 @@
      "explanation": "Prizes and shelves concentrate on what travels easily.",
      "sourceRefs": [
       {
-       "sourceId": "kwon-fulton",
-       "locator": "the discussion of translation, prizes, and what Korean literature is"
+       "sourceId": "smith-vegetarian",
+       "locator": "Deborah Smith's translation and the 2016 Man Booker International Prize"
+      },
+      {
+       "sourceId": "choi-kimhyesoon",
+       "locator": "the assigned Autobiography of Death poems"
       }
      ]
     }
@@ -4950,14 +4966,14 @@
      }
     ],
     "modelAnswer": {
-     "claim": "The Vegetarian travelled because a withholding narration met Deborah Smith's fluent translation, the 2016 Man Booker International Prize, and prior Korean translation support; remove any one and the wave looks different.",
-     "evidence": "Yeong-hye seen through husband, brother-in-law, and sister invites discussion, Smith's English carried it to Portobello and Hogarth readers, the prize concentrated reviews, and state-supported translation infrastructure (LTI Korea) had already built translator capacity, though no specific subsidy for Smith's translation is claimed here.",
+     "claim": "The Vegetarian travelled because its mediated narration met Deborah Smith's fluent translation, the 2016 Man Booker International Prize, and prior Korean translation support; remove any one and the wave looks different.",
+     "evidence": "Yeong-hye is reached through her husband's first-person narration, then third-person sections focalised through her brother-in-law and sister, with her dream passages and monologues interrupting that mediation; Smith's English carried the novel to Portobello and Hogarth readers, the prize concentrated reviews, and state-supported translation infrastructure (LTI Korea) had already built translator capacity, though no specific subsidy for Smith's translation is claimed here.",
      "counter": "Quality alone cannot explain timing: strong Korean writing existed for decades before this infrastructure and attention converged."
     },
     "sourceRefs": [
      {
       "sourceId": "kwon-fulton",
-      "locator": "the discussion of translation, prizes, and global reception"
+      "locator": "Preface (pp. vii-ix), LTI Korea grant acknowledgment and translation selection; 'What Is Korean Literature?' (pp. xi-xii), definition"
      },
      {
       "sourceId": "smith-vegetarian",
