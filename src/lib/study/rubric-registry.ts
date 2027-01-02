@@ -25,7 +25,19 @@ export const RUBRICS_BY_SECTION: Record<StudySection, ScoringRubric[]> & {
   physics: ScoringRubric[]
   'econ-micro-theory': ScoringRubric[]
   'econ-macroeconomics': ScoringRubric[]
+  'econ-econometrics': ScoringRubric[]
+  'econ-game-theory': ScoringRubric[]
+  'econ-behavioral': ScoringRubric[]
+  'econ-firms-competition-law': ScoringRubric[]
+  'econ-labor-health-education': ScoringRubric[]
+  'econ-public-finance-environment': ScoringRubric[]
+  'econ-trade-development': ScoringRubric[]
+  'econ-history-systems-cities': ScoringRubric[]
   'econ-money-banking': ScoringRubric[]
+  'econ-corporate-finance': ScoringRubric[]
+  'econ-investments': ScoringRubric[]
+  'econ-fixed-income-derivatives': ScoringRubric[]
+  'econ-institutions-regulation': ScoringRubric[]
   'econ-personal-finance': ScoringRubric[]
 } = {
   'system-design': RUBRIC_SCORING['system-design'],
@@ -47,7 +59,19 @@ export const RUBRICS_BY_SECTION: Record<StudySection, ScoringRubric[]> & {
   // projection, like every surface above).
   'econ-micro-theory': RUBRIC_SCORING['econ-micro-theory'],
   'econ-macroeconomics': RUBRIC_SCORING['econ-macroeconomics'],
+  'econ-econometrics': RUBRIC_SCORING['econ-econometrics'],
+  'econ-game-theory': RUBRIC_SCORING['econ-game-theory'],
+  'econ-behavioral': RUBRIC_SCORING['econ-behavioral'],
+  'econ-firms-competition-law': RUBRIC_SCORING['econ-firms-competition-law'],
+  'econ-labor-health-education': RUBRIC_SCORING['econ-labor-health-education'],
+  'econ-public-finance-environment': RUBRIC_SCORING['econ-public-finance-environment'],
+  'econ-trade-development': RUBRIC_SCORING['econ-trade-development'],
+  'econ-history-systems-cities': RUBRIC_SCORING['econ-history-systems-cities'],
   'econ-money-banking': RUBRIC_SCORING['econ-money-banking'],
+  'econ-corporate-finance': RUBRIC_SCORING['econ-corporate-finance'],
+  'econ-investments': RUBRIC_SCORING['econ-investments'],
+  'econ-fixed-income-derivatives': RUBRIC_SCORING['econ-fixed-income-derivatives'],
+  'econ-institutions-regulation': RUBRIC_SCORING['econ-institutions-regulation'],
   'econ-personal-finance': RUBRIC_SCORING['econ-personal-finance'],
 }
 

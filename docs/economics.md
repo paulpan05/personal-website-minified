@@ -11,10 +11,10 @@ Public signed-out, noindex, sign-in only to save/sync progress.
 ## Structure
 
 16 sections in the approved plan structure, shipped in waves
-(Wave 1: §§1, 2, 11, 16 live; Waves 2–3 listed on the hub as coming,
-no dead links). Registry: `src/lib/economics/sections.ts` — each live
-section is its own progress key (`econ-micro-theory`,
-`econ-macroeconomics`, `econ-money-banking`, `econ-personal-finance`)
+(Wave 1: §§1, 2, 11, 16; Wave 2: §§3–8; Wave 3: §§9, 10, 12–15 —
+all 16 live, 207 units). Registry: `src/lib/economics/sections.ts`
+— each section is its own progress key (`econ-micro-theory` …
+`econ-personal-finance`)
 reusing the Study engine: Normal/Accelerated plans, plain-language
 entry layer, cited study layer with KaTeX formulas, figures with data
 tables, worked examples, flashcards, quiz, rubric practice
@@ -27,10 +27,17 @@ economics section keys, study hosts 404 them.
 ## Content pipeline
 
 Staging JSON (one file per section) is converted by
-`scripts/convert-economics-content.mjs` into per-section modules
-under `src/lib/economics/` (content + rubrics + counts manifest),
-committed so builds never depend on the staging tree. Section pages
-dynamic-import only their own section module; KaTeX bundles only on
+`scripts/convert-economics-content.mjs` (all 16 sections by
+default) into per-section static-asset JSON under
+`public/economics-content/` (content + rubrics), with derived
+counts + content pin in `src/lib/economics/manifest.ts`
+(`scripts/generate-economics-manifest.mjs`); committed so builds
+never depend on the staging tree. Section pages load only their
+own section server-side via the ASSETS binding
+(`src/lib/economics/unit-data.ts`) — content is never imported
+into the Worker bundle. Gates: `npm run economics:gates`.
+Rubric scoring for `/api/state` is the generated projection
+(`scripts/generate-rubric-scoring.mjs`). KaTeX bundles only on
 economics routes. Citations validate against each section's own
 source registry via the shared validator (`src/lib/study/citations.ts`
 with a registry argument) in `tests/economics.spec.ts`.

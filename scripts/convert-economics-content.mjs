@@ -10,7 +10,7 @@
  * Usage:
  *   node scripts/convert-economics-content.mjs \
  *     [--content-dir ~/workspace/economics-finance/content] \
- *     [--sections 1,2,11,16]
+ *     [--sections 1,2,…,16]
  *
  * The staging JSON is the source of truth for content; generated
  * modules are committed so builds never depend on the staging tree.
@@ -33,7 +33,10 @@ const contentDir = argValue(
   '--content-dir',
   join(homedir(), 'workspace/economics-finance/content'),
 ).replace(/^~/, homedir())
-const sectionNumbers = argValue('--sections', '1,2,11,16')
+const sectionNumbers = argValue(
+  '--sections',
+  '1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16',
+)
   .split(',')
   .map((n) => Number(n.trim()))
 
@@ -58,6 +61,20 @@ const KIND_MAP = {
   university: 'university',
   'practitioner-book': 'practitioner-book',
   'academic-book': 'academic-book',
+  // Waves 2–3 staging kinds (same registry kinds, no new labels):
+  'peer-reviewed': 'paper',
+  'peer-reviewed-review': 'paper',
+  'conference-proceedings-paper': 'paper',
+  'working-paper': 'preprint',
+  'scholarly-book': 'academic-book',
+  'edited-volume': 'academic-book',
+  course: 'university',
+  official: 'official-doc',
+  'official-report': 'official-doc',
+  'official-standard': 'official-doc',
+  'official-enforcement': 'official-doc',
+  assessment: 'official-doc',
+  dataset: 'dataset',
 }
 
 function fail(message) {

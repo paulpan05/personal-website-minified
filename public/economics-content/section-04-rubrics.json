@@ -1,0 +1,964 @@
+{
+ "section": 4,
+ "RUBRICS": [
+  {
+   "promptId": "strategic-games-nash-equilibrium-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "strategic-games-nash-equilibrium-p1-c1",
+     "section": "answer",
+     "criterion": "Matrix fully specified with payoffs for both players",
+     "points": 25,
+     "guidance": "Matrix fully specified with payoffs for both players"
+    },
+    {
+     "id": "strategic-games-nash-equilibrium-p1-c2",
+     "section": "answer",
+     "criterion": "Best responses correct in every row and column",
+     "points": 25,
+     "guidance": "Best responses correct in every row and column"
+    },
+    {
+     "id": "strategic-games-nash-equilibrium-p1-c3",
+     "section": "answer",
+     "criterion": "Equilibria verified by unilateral-deviation checks",
+     "points": 25,
+     "guidance": "Equilibria verified by unilateral-deviation checks"
+    },
+    {
+     "id": "strategic-games-nash-equilibrium-p1-c4",
+     "section": "answer",
+     "criterion": "Efficiency of equilibria assessed separately",
+     "points": 25,
+     "guidance": "Efficiency of equilibria assessed separately"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Specify payoffs, mark best responses cell by cell, intersect mutual best responses, then compare equilibrium payoffs with other profiles for Pareto comparisons."
+   },
+   "sources": [
+    {
+     "title": "An Introduction to Game Theory",
+     "url": "https://www.oup.com.au/books/higher-education/economics-finance/9780195128956",
+     "kind": "textbook"
+    },
+    {
+     "title": "Models in Microeconomic Theory",
+     "url": "https://thoth.pub/books/27f481ed-0592-4bb5-a814-116627030e53",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "strategic-games-nash-equilibrium-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "strategic-games-nash-equilibrium-p2-c1",
+     "section": "answer",
+     "criterion": "Correct best-response logic for both players",
+     "points": 25,
+     "guidance": "Correct best-response logic for both players"
+    },
+    {
+     "id": "strategic-games-nash-equilibrium-p2-c2",
+     "section": "answer",
+     "criterion": "Handles ties without dropping equilibria",
+     "points": 25,
+     "guidance": "Handles ties without dropping equilibria"
+    },
+    {
+     "id": "strategic-games-nash-equilibrium-p2-c3",
+     "section": "answer",
+     "criterion": "Tested on a game with no pure equilibrium",
+     "points": 25,
+     "guidance": "Tested on a game with no pure equilibrium"
+    },
+    {
+     "id": "strategic-games-nash-equilibrium-p2-c4",
+     "section": "answer",
+     "criterion": "Output states profiles, not just payoffs",
+     "points": 25,
+     "guidance": "Output states profiles, not just payoffs"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Loop over cells; a cell is Nash if row payoff is maximal in its column and column payoff maximal in its row; dominance compares full rows/columns."
+   },
+   "sources": [
+    {
+     "title": "An Introduction to Game Theory",
+     "url": "https://www.oup.com.au/books/higher-education/economics-finance/9780195128956",
+     "kind": "textbook"
+    },
+    {
+     "title": "Models in Microeconomic Theory",
+     "url": "https://thoth.pub/books/27f481ed-0592-4bb5-a814-116627030e53",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "canonical-games-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "canonical-games-p1-c1",
+     "section": "answer",
+     "criterion": "Payoff ordering stated for each player",
+     "points": 25,
+     "guidance": "Payoff ordering stated for each player"
+    },
+    {
+     "id": "canonical-games-p1-c2",
+     "section": "answer",
+     "criterion": "Classification follows from best responses",
+     "points": 25,
+     "guidance": "Classification follows from best responses"
+    },
+    {
+     "id": "canonical-games-p1-c3",
+     "section": "answer",
+     "criterion": "Omitted feature and its likely effect named",
+     "points": 25,
+     "guidance": "Omitted feature and its likely effect named"
+    },
+    {
+     "id": "canonical-games-p1-c4",
+     "section": "answer",
+     "criterion": "Evidence for incentives cited or flagged as assumed",
+     "points": 25,
+     "guidance": "Evidence for incentives cited or flagged as assumed"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Map actions, derive best responses from the claimed ordering, classify, then stress-test with repetition/information/exit."
+   },
+   "sources": [
+    {
+     "title": "An Introduction to Game Theory",
+     "url": "https://www.oup.com.au/books/higher-education/economics-finance/9780195128956",
+     "kind": "textbook"
+    },
+    {
+     "title": "Models in Microeconomic Theory",
+     "url": "https://thoth.pub/books/27f481ed-0592-4bb5-a814-116627030e53",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "canonical-games-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "canonical-games-p2-c1",
+     "section": "answer",
+     "criterion": "Deviation loss at (Stag,Stag) is 4-3=1; deviation loss at (Hare,Hare) is 3-0=3",
+     "points": 34,
+     "guidance": "Deviation loss at (Stag,Stag) is 4-3=1; deviation loss at (Hare,Hare) is 3-0=3"
+    },
+    {
+     "id": "canonical-games-p2-c2",
+     "section": "answer",
+     "criterion": "Risk dominance distinguished from payoff dominance: (Hare,Hare) is risk-dominant (larger deviation loss), (Stag,Stag) is payoff-dominant",
+     "points": 33,
+     "guidance": "Risk dominance distinguished from payoff dominance: (Hare,Hare) is risk-dominant (larger deviation loss), (Stag,Stag) is payoff-dominant"
+    },
+    {
+     "id": "canonical-games-p2-c3",
+     "section": "answer",
+     "criterion": "Interpretation under partner uncertainty: Hare is the safe choice when the partner's action is in doubt",
+     "points": 33,
+     "guidance": "Interpretation under partner uncertainty: Hare is the safe choice when the partner's action is in doubt"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "At (Stag,Stag) deviating loses 4-3=1; at (Hare,Hare) deviating loses 3-0=3, so (Hare,Hare) is risk-dominant while (Stag,Stag) is payoff-dominant."
+   },
+   "sources": [
+    {
+     "title": "An Introduction to Game Theory",
+     "url": "https://www.oup.com.au/books/higher-education/economics-finance/9780195128956",
+     "kind": "textbook"
+    },
+    {
+     "title": "Models in Microeconomic Theory",
+     "url": "https://thoth.pub/books/27f481ed-0592-4bb5-a814-116627030e53",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "mixed-strategies-rationalisability-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "mixed-strategies-rationalisability-p1-c1",
+     "section": "answer",
+     "criterion": "Indifference equations set up from opponent payoffs",
+     "points": 25,
+     "guidance": "Indifference equations set up from opponent payoffs"
+    },
+    {
+     "id": "mixed-strategies-rationalisability-p1-c2",
+     "section": "answer",
+     "criterion": "Mixtures solved and within [0,1]",
+     "points": 25,
+     "guidance": "Mixtures solved and within [0,1]"
+    },
+    {
+     "id": "mixed-strategies-rationalisability-p1-c3",
+     "section": "answer",
+     "criterion": "Outside-support payoffs checked",
+     "points": 25,
+     "guidance": "Outside-support payoffs checked"
+    },
+    {
+     "id": "mixed-strategies-rationalisability-p1-c4",
+     "section": "answer",
+     "criterion": "Comparative static for one payoff change stated",
+     "points": 25,
+     "guidance": "Comparative static for one payoff change stated"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Let opponent mix q; equate your two expected payoffs to solve q; repeat symmetrically; verify no profitable pure deviation."
+   },
+   "sources": [
+    {
+     "title": "An Introduction to Game Theory",
+     "url": "https://www.oup.com.au/books/higher-education/economics-finance/9780195128956",
+     "kind": "textbook"
+    },
+    {
+     "title": "Models in Microeconomic Theory",
+     "url": "https://thoth.pub/books/27f481ed-0592-4bb5-a814-116627030e53",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "mixed-strategies-rationalisability-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "mixed-strategies-rationalisability-p2-c1",
+     "section": "answer",
+     "criterion": "Best response to empirical frequencies implemented",
+     "points": 25,
+     "guidance": "Best response to empirical frequencies implemented"
+    },
+    {
+     "id": "mixed-strategies-rationalisability-p2-c2",
+     "section": "answer",
+     "criterion": "Ties broken by a stated rule",
+     "points": 25,
+     "guidance": "Ties broken by a stated rule"
+    },
+    {
+     "id": "mixed-strategies-rationalisability-p2-c3",
+     "section": "answer",
+     "criterion": "Frequencies reported for both games",
+     "points": 25,
+     "guidance": "Frequencies reported for both games"
+    },
+    {
+     "id": "mixed-strategies-rationalisability-p2-c4",
+     "section": "answer",
+     "criterion": "Convergence behaviour interpreted, not just printed",
+     "points": 25,
+     "guidance": "Convergence behaviour interpreted, not just printed"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Track rival action counts, best-respond each round, update frequencies; matching pennies frequencies approach half-half, coordination typically locks in."
+   },
+   "sources": [
+    {
+     "title": "An Introduction to Game Theory",
+     "url": "https://www.oup.com.au/books/higher-education/economics-finance/9780195128956",
+     "kind": "textbook"
+    },
+    {
+     "title": "Models in Microeconomic Theory",
+     "url": "https://thoth.pub/books/27f481ed-0592-4bb5-a814-116627030e53",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "extensive-games-spne-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "extensive-games-spne-p1-c1",
+     "section": "answer",
+     "criterion": "Tree with players, actions, payoffs complete",
+     "points": 25,
+     "guidance": "Tree with players, actions, payoffs complete"
+    },
+    {
+     "id": "extensive-games-spne-p1-c2",
+     "section": "answer",
+     "criterion": "Backward induction steps shown node by node",
+     "points": 25,
+     "guidance": "Backward induction steps shown node by node"
+    },
+    {
+     "id": "extensive-games-spne-p1-c3",
+     "section": "answer",
+     "criterion": "Nash versus subgame perfect distinguished",
+     "points": 25,
+     "guidance": "Nash versus subgame perfect distinguished"
+    },
+    {
+     "id": "extensive-games-spne-p1-c4",
+     "section": "answer",
+     "criterion": "Commitment device that changes outcome assessed",
+     "points": 25,
+     "guidance": "Commitment device that changes outcome assessed"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Build tree, optimise terminal decisions, fold back, then compare with normal-form equilibria resting on threats."
+   },
+   "sources": [
+    {
+     "title": "An Introduction to Game Theory",
+     "url": "https://www.oup.com.au/books/higher-education/economics-finance/9780195128956",
+     "kind": "textbook"
+    },
+    {
+     "title": "Models in Microeconomic Theory",
+     "url": "https://thoth.pub/books/27f481ed-0592-4bb5-a814-116627030e53",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "extensive-games-spne-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "extensive-games-spne-p2-c1",
+     "section": "answer",
+     "criterion": "Follower reaction function q2=(100-q1)/2 derived",
+     "points": 25,
+     "guidance": "Follower reaction function q2=(100-q1)/2 derived"
+    },
+    {
+     "id": "extensive-games-spne-p2-c2",
+     "section": "answer",
+     "criterion": "Leader optimisation internalises the reaction, giving Stackelberg quantities q1=50, q2=25, price 25, profits 1250 and 625",
+     "points": 25,
+     "guidance": "Leader optimisation internalises the reaction, giving Stackelberg quantities q1=50, q2=25, price 25, profits 1250 and 625"
+    },
+    {
+     "id": "extensive-games-spne-p2-c3",
+     "section": "answer",
+     "criterion": "Cournot comparison: q=33.3 each, price 33.3, profit about 1111 each",
+     "points": 25,
+     "guidance": "Cournot comparison: q=33.3 each, price 33.3, profit about 1111 each"
+    },
+    {
+     "id": "extensive-games-spne-p2-c4",
+     "section": "answer",
+     "criterion": "First-mover advantage interpreted: the leader gains (1250>1111) and the follower loses relative to Cournot",
+     "points": 25,
+     "guidance": "First-mover advantage interpreted: the leader gains (1250>1111) and the follower loses relative to Cournot"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Follower: q2=(100-q1)/2; leader maximises (100-q1-q2)q1 giving q1=50, q2=25, P=25 versus Cournot q=33.3 each."
+   },
+   "sources": [
+    {
+     "title": "An Introduction to Game Theory",
+     "url": "https://www.oup.com.au/books/higher-education/economics-finance/9780195128956",
+     "kind": "textbook"
+    },
+    {
+     "title": "Models in Microeconomic Theory",
+     "url": "https://thoth.pub/books/27f481ed-0592-4bb5-a814-116627030e53",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "repeated-games-cooperation-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "repeated-games-cooperation-p1-c1",
+     "section": "answer",
+     "criterion": "Critical delta for one-period detection is (10-7)/(10-3)=3/7, about 0.43",
+     "points": 34,
+     "guidance": "Critical delta for one-period detection is (10-7)/(10-3)=3/7, about 0.43"
+    },
+    {
+     "id": "repeated-games-cooperation-p1-c2",
+     "section": "answer",
+     "criterion": "With two profitable deviation periods the threshold rises to delta at least sqrt(3/7), about 0.65",
+     "points": 33,
+     "guidance": "With two profitable deviation periods the threshold rises to delta at least sqrt(3/7), about 0.65"
+    },
+    {
+     "id": "repeated-games-cooperation-p1-c3",
+     "section": "answer",
+     "criterion": "Interpretation links slower detection to weaker collusion: deviation gains last longer before punishment",
+     "points": 33,
+     "guidance": "Interpretation links slower detection to weaker collusion: deviation gains last longer before punishment"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "One period: (T-R)/(T-P)=3/7≈0.43. Two deviation periods: cooperation 7/(1-delta) must beat 10+10delta+3delta^2/(1-delta), giving 7delta^2>=3, delta>=0.65. Detection lags destabilise collusion."
+   },
+   "sources": [
+    {
+     "title": "An Introduction to Game Theory",
+     "url": "https://www.oup.com.au/books/higher-education/economics-finance/9780195128956",
+     "kind": "textbook"
+    },
+    {
+     "title": "Models in Microeconomic Theory",
+     "url": "https://thoth.pub/books/27f481ed-0592-4bb5-a814-116627030e53",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "repeated-games-cooperation-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "repeated-games-cooperation-p2-c1",
+     "section": "answer",
+     "criterion": "Noise implemented as action flips with stated probability",
+     "points": 25,
+     "guidance": "Noise implemented as action flips with stated probability"
+    },
+    {
+     "id": "repeated-games-cooperation-p2-c2",
+     "section": "answer",
+     "criterion": "Strategies implemented as history-dependent rules",
+     "points": 25,
+     "guidance": "Strategies implemented as history-dependent rules"
+    },
+    {
+     "id": "repeated-games-cooperation-p2-c3",
+     "section": "answer",
+     "criterion": "Averages over many rounds reported",
+     "points": 25,
+     "guidance": "Averages over many rounds reported"
+    },
+    {
+     "id": "repeated-games-cooperation-p2-c4",
+     "section": "answer",
+     "criterion": "Error-echo effect discussed from output",
+     "points": 25,
+     "guidance": "Error-echo effect discussed from output"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Loop rounds, apply intended actions, flip with small probability, accumulate payoffs; tit-for-tat suffers feuds under noise."
+   },
+   "sources": [
+    {
+     "title": "An Introduction to Game Theory",
+     "url": "https://www.oup.com.au/books/higher-education/economics-finance/9780195128956",
+     "kind": "textbook"
+    },
+    {
+     "title": "Models in Microeconomic Theory",
+     "url": "https://thoth.pub/books/27f481ed-0592-4bb5-a814-116627030e53",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "bayesian-games-information-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "bayesian-games-information-p1-c1",
+     "section": "answer",
+     "criterion": "Types and prior stated: firm 2 cost 10 or 30, each with probability 1/2; firm 1 cost 10",
+     "points": 25,
+     "guidance": "Types and prior stated: firm 2 cost 10 or 30, each with probability 1/2; firm 1 cost 10"
+    },
+    {
+     "id": "bayesian-games-information-p1-c2",
+     "section": "answer",
+     "criterion": "Firm 1 best-responds to expected rival output E[q2]; type-contingent reactions are q2=(90-q1)/2 if low cost and q2=(70-q1)/2 if high cost",
+     "points": 25,
+     "guidance": "Firm 1 best-responds to expected rival output E[q2]; type-contingent reactions are q2=(90-q1)/2 if low cost and q2=(70-q1)/2 if high cost"
+    },
+    {
+     "id": "bayesian-games-information-p1-c3",
+     "section": "answer",
+     "criterion": "Equilibrium quantities: q1=33.3, q2=28.3 if low cost and 18.3 if high cost",
+     "points": 25,
+     "guidance": "Equilibrium quantities: q1=33.3, q2=28.3 if low cost and 18.3 if high cost"
+    },
+    {
+     "id": "bayesian-games-information-p1-c4",
+     "section": "answer",
+     "criterion": "Interpretation: firm 1 produces against average rival output, so it over-produces against a high-cost rival and under-produces against a low-cost one",
+     "points": 25,
+     "guidance": "Interpretation: firm 1 produces against average rival output, so it over-produces against a high-cost rival and under-produces against a low-cost one"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "E[q2]=40-0.5q1 from averaging the two type reactions; firm 1 reaction q1=(90-E[q2])/2 gives q1=33.3, hence q2=28.3 (low cost) or 18.3 (high cost)."
+   },
+   "sources": [
+    {
+     "title": "An Introduction to Game Theory",
+     "url": "https://www.oup.com.au/books/higher-education/economics-finance/9780195128956",
+     "kind": "textbook"
+    },
+    {
+     "title": "Models in Microeconomic Theory",
+     "url": "https://thoth.pub/books/27f481ed-0592-4bb5-a814-116627030e53",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "bayesian-games-information-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "bayesian-games-information-p2-c1",
+     "section": "answer",
+     "criterion": "Informed and uninformed parties identified",
+     "points": 25,
+     "guidance": "Informed and uninformed parties identified"
+    },
+    {
+     "id": "bayesian-games-information-p2-c2",
+     "section": "answer",
+     "criterion": "Type-dependent costs or valuations shown",
+     "points": 25,
+     "guidance": "Type-dependent costs or valuations shown"
+    },
+    {
+     "id": "bayesian-games-information-p2-c3",
+     "section": "answer",
+     "criterion": "Equilibrium type classified with incentive checks",
+     "points": 25,
+     "guidance": "Equilibrium type classified with incentive checks"
+    },
+    {
+     "id": "bayesian-games-information-p2-c4",
+     "section": "answer",
+     "criterion": "Welfare cost of information asymmetry assessed",
+     "points": 25,
+     "guidance": "Welfare cost of information asymmetry assessed"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Specify types and timing, check each type's incentive and participation constraints, classify separating or pooling."
+   },
+   "sources": [
+    {
+     "title": "An Introduction to Game Theory",
+     "url": "https://www.oup.com.au/books/higher-education/economics-finance/9780195128956",
+     "kind": "textbook"
+    },
+    {
+     "title": "Models in Microeconomic Theory",
+     "url": "https://thoth.pub/books/27f481ed-0592-4bb5-a814-116627030e53",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "bargaining-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "bargaining-p1-c1",
+     "section": "answer",
+     "criterion": "Surplus over disagreement is 100-20-10=70",
+     "points": 25,
+     "guidance": "Surplus over disagreement is 100-20-10=70"
+    },
+    {
+     "id": "bargaining-p1-c2",
+     "section": "answer",
+     "criterion": "Weighted gains are 42 (weight 0.6) and 28 (weight 0.4), proportional to weights",
+     "points": 25,
+     "guidance": "Weighted gains are 42 (weight 0.6) and 28 (weight 0.4), proportional to weights"
+    },
+    {
+     "id": "bargaining-p1-c3",
+     "section": "answer",
+     "criterion": "Totals are 62 and 38; equal weights would give gains of 35 each and totals 55 and 45",
+     "points": 25,
+     "guidance": "Totals are 62 and 38; equal weights would give gains of 35 each and totals 55 and 45"
+    },
+    {
+     "id": "bargaining-p1-c4",
+     "section": "answer",
+     "criterion": "Weight interpretation: higher weight captures more of the surplus, not of the whole pie",
+     "points": 25,
+     "guidance": "Weight interpretation: higher weight captures more of the surplus, not of the whole pie"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Surplus 70; gains 42 and 28; totals 62 and 38. Equal weights give gains 35 each, totals 55 and 45."
+   },
+   "sources": [
+    {
+     "title": "An Introduction to Game Theory",
+     "url": "https://www.oup.com.au/books/higher-education/economics-finance/9780195128956",
+     "kind": "textbook"
+    },
+    {
+     "title": "Models in Microeconomic Theory",
+     "url": "https://thoth.pub/books/27f481ed-0592-4bb5-a814-116627030e53",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "bargaining-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "bargaining-p2-c1",
+     "section": "answer",
+     "criterion": "First-proposer share is (1-0.8)/(1-0.9x0.8)=0.20/0.28, about 0.714",
+     "points": 34,
+     "guidance": "First-proposer share is (1-0.8)/(1-0.9x0.8)=0.20/0.28, about 0.714"
+    },
+    {
+     "id": "bargaining-p2-c2",
+     "section": "answer",
+     "criterion": "With both deltas 0.99 the share is 0.01/(1-0.9801), about 0.503",
+     "points": 33,
+     "guidance": "With both deltas 0.99 the share is 0.01/(1-0.9801), about 0.503"
+    },
+    {
+     "id": "bargaining-p2-c3",
+     "section": "answer",
+     "criterion": "Interpretation: frequent offers and patience shrink first-mover advantage toward an equal split",
+     "points": 33,
+     "guidance": "Interpretation: frequent offers and patience shrink first-mover advantage toward an equal split"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Share (1-0.8)/(1-0.72)=0.714. With both 0.99, share (0.01)/(1-0.9801)=0.503, advantage nearly vanishes."
+   },
+   "sources": [
+    {
+     "title": "An Introduction to Game Theory",
+     "url": "https://www.oup.com.au/books/higher-education/economics-finance/9780195128956",
+     "kind": "textbook"
+    },
+    {
+     "title": "Models in Microeconomic Theory",
+     "url": "https://thoth.pub/books/27f481ed-0592-4bb5-a814-116627030e53",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "auctions-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "auctions-p1-c1",
+     "section": "answer",
+     "criterion": "Bid function b(v)=v/2 derived from the win-probability first-order condition, not asserted",
+     "points": 25,
+     "guidance": "Bid function b(v)=v/2 derived from the win-probability first-order condition, not asserted"
+    },
+    {
+     "id": "auctions-p1-c2",
+     "section": "answer",
+     "criterion": "Expected highest of two uniform[0,100] values is 66.7, so first-price expected revenue is half of that, 33.3",
+     "points": 25,
+     "guidance": "Expected highest of two uniform[0,100] values is 66.7, so first-price expected revenue is half of that, 33.3"
+    },
+    {
+     "id": "auctions-p1-c3",
+     "section": "answer",
+     "criterion": "Second-price expected revenue is the expected lower value, also 33.3; equivalence verified numerically",
+     "points": 25,
+     "guidance": "Second-price expected revenue is the expected lower value, also 33.3; equivalence verified numerically"
+    },
+    {
+     "id": "auctions-p1-c4",
+     "section": "answer",
+     "criterion": "Conditions stated: independent private values, symmetric risk-neutral bidders, highest value wins, lowest type gets zero",
+     "points": 25,
+     "guidance": "Conditions stated: independent private values, symmetric risk-neutral bidders, highest value wins, lowest type gets zero"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Bid v/2; expected highest value 66.7, first-price expected payment half of that, 33.3; second-price pays lower value, expected 33.3."
+   },
+   "sources": [
+    {
+     "title": "An Introduction to Game Theory",
+     "url": "https://www.oup.com.au/books/higher-education/economics-finance/9780195128956",
+     "kind": "textbook"
+    },
+    {
+     "title": "Models in Microeconomic Theory",
+     "url": "https://thoth.pub/books/27f481ed-0592-4bb5-a814-116627030e53",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "auctions-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "auctions-p2-c1",
+     "section": "answer",
+     "criterion": "Equilibrium bid functions implemented",
+     "points": 25,
+     "guidance": "Equilibrium bid functions implemented"
+    },
+    {
+     "id": "auctions-p2-c2",
+     "section": "answer",
+     "criterion": "Many trials with fixed seed",
+     "points": 25,
+     "guidance": "Many trials with fixed seed"
+    },
+    {
+     "id": "auctions-p2-c3",
+     "section": "answer",
+     "criterion": "Revenue compared across formats and n",
+     "points": 25,
+     "guidance": "Revenue compared across formats and n"
+    },
+    {
+     "id": "auctions-p2-c4",
+     "section": "answer",
+     "criterion": "Simulation noise acknowledged in conclusion",
+     "points": 25,
+     "guidance": "Simulation noise acknowledged in conclusion"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Draw values, compute payments under both rules, average; revenues match within noise and rise with n."
+   },
+   "sources": [
+    {
+     "title": "An Introduction to Game Theory",
+     "url": "https://www.oup.com.au/books/higher-education/economics-finance/9780195128956",
+     "kind": "textbook"
+    },
+    {
+     "title": "Models in Microeconomic Theory",
+     "url": "https://thoth.pub/books/27f481ed-0592-4bb5-a814-116627030e53",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "mechanism-design-matching-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "mechanism-design-matching-p1-c1",
+     "section": "answer",
+     "criterion": "Types and private information identified",
+     "points": 25,
+     "guidance": "Types and private information identified"
+    },
+    {
+     "id": "mechanism-design-matching-p1-c2",
+     "section": "answer",
+     "criterion": "Incentive compatibility argued, not asserted",
+     "points": 25,
+     "guidance": "Incentive compatibility argued, not asserted"
+    },
+    {
+     "id": "mechanism-design-matching-p1-c3",
+     "section": "answer",
+     "criterion": "Participation and budget constraints addressed",
+     "points": 25,
+     "guidance": "Participation and budget constraints addressed"
+    },
+    {
+     "id": "mechanism-design-matching-p1-c4",
+     "section": "answer",
+     "criterion": "Tradeoff among design goals made explicit",
+     "points": 25,
+     "guidance": "Tradeoff among design goals made explicit"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Specify direct mechanism, check misreport gains and outside options, name sacrificed goal."
+   },
+   "sources": [
+    {
+     "title": "Models in Microeconomic Theory",
+     "url": "https://thoth.pub/books/27f481ed-0592-4bb5-a814-116627030e53",
+     "kind": "textbook"
+    },
+    {
+     "title": "An Introduction to Game Theory",
+     "url": "https://www.oup.com.au/books/higher-education/economics-finance/9780195128956",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "mechanism-design-matching-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "mechanism-design-matching-p2-c1",
+     "section": "answer",
+     "criterion": "Proposal and rejection loop correct",
+     "points": 25,
+     "guidance": "Proposal and rejection loop correct"
+    },
+    {
+     "id": "mechanism-design-matching-p2-c2",
+     "section": "answer",
+     "criterion": "Termination with complete matching shown",
+     "points": 25,
+     "guidance": "Termination with complete matching shown"
+    },
+    {
+     "id": "mechanism-design-matching-p2-c3",
+     "section": "answer",
+     "criterion": "Blocking-pair check implemented separately",
+     "points": 25,
+     "guidance": "Blocking-pair check implemented separately"
+    },
+    {
+     "id": "mechanism-design-matching-p2-c4",
+     "section": "answer",
+     "criterion": "Proposer-optimality interpreted",
+     "points": 25,
+     "guidance": "Proposer-optimality interpreted"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Track next proposal per proposer and current hold per receiver; loop until no rejections; brute-force stability check."
+   },
+   "sources": [
+    {
+     "title": "Models in Microeconomic Theory",
+     "url": "https://thoth.pub/books/27f481ed-0592-4bb5-a814-116627030e53",
+     "kind": "textbook"
+    },
+    {
+     "title": "An Introduction to Game Theory",
+     "url": "https://www.oup.com.au/books/higher-education/economics-finance/9780195128956",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "evolutionary-learning-dynamics-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "evolutionary-learning-dynamics-p1-c1",
+     "section": "answer",
+     "criterion": "Expected payoffs derived: A earns 4x, B earns x+3(1-x)=3-2x at A-share x",
+     "points": 25,
+     "guidance": "Expected payoffs derived: A earns 4x, B earns x+3(1-x)=3-2x at A-share x"
+    },
+    {
+     "id": "evolutionary-learning-dynamics-p1-c2",
+     "section": "answer",
+     "criterion": "Interior rest point solves 4x=3-2x, so x=0.5",
+     "points": 25,
+     "guidance": "Interior rest point solves 4x=3-2x, so x=0.5"
+    },
+    {
+     "id": "evolutionary-learning-dynamics-p1-c3",
+     "section": "answer",
+     "criterion": "Stability and basins: shares above 0.5 flow to all-A, shares below 0.5 flow to all-B; the rest point is unstable",
+     "points": 25,
+     "guidance": "Stability and basins: shares above 0.5 flow to all-A, shares below 0.5 flow to all-B; the rest point is unstable"
+    },
+    {
+     "id": "evolutionary-learning-dynamics-p1-c4",
+     "section": "answer",
+     "criterion": "Risk dominance related to basin size: equal basins here, so neither equilibrium is risk-dominant",
+     "points": 25,
+     "guidance": "Risk dominance related to basin size: equal basins here, so neither equilibrium is risk-dominant"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Payoff A=4x, B=x+3(1-x)=3-2x; equality at x=0.5; shares above flow to A, below to B."
+   },
+   "sources": [
+    {
+     "title": "An Introduction to Game Theory",
+     "url": "https://www.oup.com.au/books/higher-education/economics-finance/9780195128956",
+     "kind": "textbook"
+    },
+    {
+     "title": "Models in Microeconomic Theory",
+     "url": "https://thoth.pub/books/27f481ed-0592-4bb5-a814-116627030e53",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "evolutionary-learning-dynamics-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "evolutionary-learning-dynamics-p2-c1",
+     "section": "answer",
+     "criterion": "Dynamics update implemented from payoff gap",
+     "points": 25,
+     "guidance": "Dynamics update implemented from payoff gap"
+    },
+    {
+     "id": "evolutionary-learning-dynamics-p2-c2",
+     "section": "answer",
+     "criterion": "Multiple initial shares tested",
+     "points": 25,
+     "guidance": "Multiple initial shares tested"
+    },
+    {
+     "id": "evolutionary-learning-dynamics-p2-c3",
+     "section": "answer",
+     "criterion": "Convergence to 0.5 reported",
+     "points": 25,
+     "guidance": "Convergence to 0.5 reported"
+    },
+    {
+     "id": "evolutionary-learning-dynamics-p2-c4",
+     "section": "answer",
+     "criterion": "Step-size stability noted",
+     "points": 25,
+     "guidance": "Step-size stability noted"
+    }
+   ],
+   "modelAnswer": {
+    "answer": "Euler steps on dx=x(1-x)(uH-uD); shares converge to 0.5 from interior starts."
+   },
+   "sources": [
+    {
+     "title": "An Introduction to Game Theory",
+     "url": "https://www.oup.com.au/books/higher-education/economics-finance/9780195128956",
+     "kind": "textbook"
+    },
+    {
+     "title": "Models in Microeconomic Theory",
+     "url": "https://thoth.pub/books/27f481ed-0592-4bb5-a814-116627030e53",
+     "kind": "textbook"
+    }
+   ]
+  }
+ ]
+}

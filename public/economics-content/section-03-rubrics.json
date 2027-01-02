@@ -1,0 +1,1423 @@
+{
+ "section": 3,
+ "RUBRICS": [
+  {
+   "promptId": "data-measurement-research-design-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "data-measurement-research-design-p1-c1",
+     "section": "answer",
+     "criterion": "Uses only the standard library and a fixed seed for reproducibility.",
+     "points": 34,
+     "guidance": "Uses only the standard library and a fixed seed for reproducibility."
+    },
+    {
+     "id": "data-measurement-research-design-p1-c2",
+     "section": "answer",
+     "criterion": "Reports both slopes and the theoretical attenuated value.",
+     "points": 33,
+     "guidance": "Reports both slopes and the theoretical attenuated value."
+    },
+    {
+     "id": "data-measurement-research-design-p1-c3",
+     "section": "answer",
+     "criterion": "Varies error variance and shows attenuation worsening.",
+     "points": 33,
+     "guidance": "Varies error variance and shows attenuation worsening."
+    }
+   ],
+   "modelAnswer": {
+    "answer": [
+     "Generate true x and y = 0.4x + noise; form observed x by adding classical error.",
+     "Compute the OLS slope by covariance over variance for true and observed x.",
+     "Repeat across error variances and compare with 0.4 x reliability ratio."
+    ]
+   },
+   "sources": [
+    {
+     "title": "Introductory Econometrics: A Modern Approach",
+     "url": "https://www.cengageasia.com/TitleDetails/isbn/9781337558860",
+     "kind": "textbook"
+    },
+    {
+     "title": "Introduction to Econometrics",
+     "url": "https://www.pearson.com/en-us/subject-catalog/p/Stock-Introduction-to-Econometrics-4th-Edition/P200000006421/9780134461991",
+     "kind": "textbook"
+    },
+    {
+     "title": "Mostly Harmless Econometrics",
+     "url": "https://press.princeton.edu/books/ebook/9781400829828/mostly-harmless-econometrics-1",
+     "kind": "textbook"
+    },
+    {
+     "title": "Causal Inference: The Mixtape",
+     "url": "https://yalebooks.yale.edu/book/9780300251685/causal-inference",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "data-measurement-research-design-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "data-measurement-research-design-p2-c1",
+     "section": "answer",
+     "criterion": "Names the data structure and the variation it supplies.",
+     "points": 25,
+     "guidance": "Names the data structure and the variation it supplies."
+    },
+    {
+     "id": "data-measurement-research-design-p2-c2",
+     "section": "answer",
+     "criterion": "Identifies who is missing and why that matters for the estimand.",
+     "points": 25,
+     "guidance": "Identifies who is missing and why that matters for the estimand."
+    },
+    {
+     "id": "data-measurement-research-design-p2-c3",
+     "section": "answer",
+     "criterion": "Distinguishes classical from plausibly non-classical measurement error.",
+     "points": 25,
+     "guidance": "Distinguishes classical from plausibly non-classical measurement error."
+    },
+    {
+     "id": "data-measurement-research-design-p2-c4",
+     "section": "answer",
+     "criterion": "Pre-commitment is specific enough to be checked later.",
+     "points": 25,
+     "guidance": "Pre-commitment is specific enough to be checked later."
+    }
+   ],
+   "modelAnswer": {
+    "answer": [
+     "Classify structure and units; state target versus covered population.",
+     "Argue the error process for the key regressor and outcome.",
+     "Write one falsifiable pre-commitment (outcome, subgroup, specification)."
+    ]
+   },
+   "sources": [
+    {
+     "title": "Introductory Econometrics: A Modern Approach",
+     "url": "https://www.cengageasia.com/TitleDetails/isbn/9781337558860",
+     "kind": "textbook"
+    },
+    {
+     "title": "Introduction to Econometrics",
+     "url": "https://www.pearson.com/en-us/subject-catalog/p/Stock-Introduction-to-Econometrics-4th-Edition/P200000006421/9780134461991",
+     "kind": "textbook"
+    },
+    {
+     "title": "Mostly Harmless Econometrics",
+     "url": "https://press.princeton.edu/books/ebook/9781400829828/mostly-harmless-econometrics-1",
+     "kind": "textbook"
+    },
+    {
+     "title": "Causal Inference: The Mixtape",
+     "url": "https://yalebooks.yale.edu/book/9780300251685/causal-inference",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "probability-statistics-refresher-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "probability-statistics-refresher-p1-c1",
+     "section": "answer",
+     "criterion": "Fixed seed; many replications (at least 2,000 per n).",
+     "points": 34,
+     "guidance": "Fixed seed; many replications (at least 2,000 per n)."
+    },
+    {
+     "id": "probability-statistics-refresher-p1-c2",
+     "section": "answer",
+     "criterion": "Compares simulated spread with sigma/sqrt(n).",
+     "points": 33,
+     "guidance": "Compares simulated spread with sigma/sqrt(n)."
+    },
+    {
+     "id": "probability-statistics-refresher-p1-c3",
+     "section": "answer",
+     "criterion": "Reports empirical coverage of the nominal 95 percent interval.",
+     "points": 33,
+     "guidance": "Reports empirical coverage of the nominal 95 percent interval."
+    }
+   ],
+   "modelAnswer": {
+    "answer": [
+     "For each n, repeat sampling and store means.",
+     "Compute spread and coverage; compare with theory.",
+     "Note where normality is visibly poor at small n."
+    ]
+   },
+   "sources": [
+    {
+     "title": "Introduction to Econometrics",
+     "url": "https://www.pearson.com/en-us/subject-catalog/p/Stock-Introduction-to-Econometrics-4th-Edition/P200000006421/9780134461991",
+     "kind": "textbook"
+    },
+    {
+     "title": "Introductory Econometrics: A Modern Approach",
+     "url": "https://www.cengageasia.com/TitleDetails/isbn/9781337558860",
+     "kind": "textbook"
+    },
+    {
+     "title": "Mostly Harmless Econometrics",
+     "url": "https://press.princeton.edu/books/ebook/9781400829828/mostly-harmless-econometrics-1",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "probability-statistics-refresher-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "probability-statistics-refresher-p2-c1",
+     "section": "answer",
+     "criterion": "t = -2.0 and interval about [-0.356, -0.004].",
+     "points": 34,
+     "guidance": "t = -2.0 and interval about [-0.356, -0.004]."
+    },
+    {
+     "id": "probability-statistics-refresher-p2-c2",
+     "section": "answer",
+     "criterion": "Interpretation mentions plausible magnitudes, not just rejection.",
+     "points": 33,
+     "guidance": "Interpretation mentions plausible magnitudes, not just rejection."
+    },
+    {
+     "id": "probability-statistics-refresher-p2-c3",
+     "section": "answer",
+     "criterion": "Explicitly denies that non-rejection or rejection settles importance.",
+     "points": 33,
+     "guidance": "Explicitly denies that non-rejection or rejection settles importance."
+    }
+   ],
+   "modelAnswer": {
+    "answer": [
+     "Divide estimate by SE; add and subtract 1.96 SE.",
+     "Read the interval as the set of values not rejected at 5 percent."
+    ]
+   },
+   "sources": [
+    {
+     "title": "Introduction to Econometrics",
+     "url": "https://www.pearson.com/en-us/subject-catalog/p/Stock-Introduction-to-Econometrics-4th-Edition/P200000006421/9780134461991",
+     "kind": "textbook"
+    },
+    {
+     "title": "Introductory Econometrics: A Modern Approach",
+     "url": "https://www.cengageasia.com/TitleDetails/isbn/9781337558860",
+     "kind": "textbook"
+    },
+    {
+     "title": "Mostly Harmless Econometrics",
+     "url": "https://press.princeton.edu/books/ebook/9781400829828/mostly-harmless-econometrics-1",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "regression-estimation-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "regression-estimation-p1-c1",
+     "section": "answer",
+     "criterion": "No third-party imports; fixed seed.",
+     "points": 34,
+     "guidance": "No third-party imports; fixed seed."
+    },
+    {
+     "id": "regression-estimation-p1-c2",
+     "section": "answer",
+     "criterion": "Reports included- and omitted-variable estimates against true values.",
+     "points": 33,
+     "guidance": "Reports included- and omitted-variable estimates against true values."
+    },
+    {
+     "id": "regression-estimation-p1-c3",
+     "section": "answer",
+     "criterion": "Varies the x1-x2 correlation and shows bias growing with it.",
+     "points": 33,
+     "guidance": "Varies the x1-x2 correlation and shows bias growing with it."
+    }
+   ],
+   "modelAnswer": {
+    "answer": [
+     "Generate correlated regressors via a shared component.",
+     "Estimate both specifications by covariance formulas or matrix solve.",
+     "Compare with the analytic bias beta2 Cov/Var."
+    ]
+   },
+   "sources": [
+    {
+     "title": "Introductory Econometrics: A Modern Approach",
+     "url": "https://www.cengageasia.com/TitleDetails/isbn/9781337558860",
+     "kind": "textbook"
+    },
+    {
+     "title": "Introduction to Econometrics",
+     "url": "https://www.pearson.com/en-us/subject-catalog/p/Stock-Introduction-to-Econometrics-4th-Edition/P200000006421/9780134461991",
+     "kind": "textbook"
+    },
+    {
+     "title": "Mostly Harmless Econometrics",
+     "url": "https://press.princeton.edu/books/ebook/9781400829828/mostly-harmless-econometrics-1",
+     "kind": "textbook"
+    },
+    {
+     "title": "Causal Inference: The Mixtape",
+     "url": "https://yalebooks.yale.edu/book/9780300251685/causal-inference",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "regression-estimation-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "regression-estimation-p2-c1",
+     "section": "answer",
+     "criterion": "First case: 2 + 4 x 0.25 = 3.0.",
+     "points": 34,
+     "guidance": "First case: 2 + 4 x 0.25 = 3.0."
+    },
+    {
+     "id": "regression-estimation-p2-c2",
+     "section": "answer",
+     "criterion": "Second case: 2 - 1.0 = 1.0, with sign reasoning stated.",
+     "points": 33,
+     "guidance": "Second case: 2 - 1.0 = 1.0, with sign reasoning stated."
+    },
+    {
+     "id": "regression-estimation-p2-c3",
+     "section": "answer",
+     "criterion": "Notes the formula needs both the omitted effect and association.",
+     "points": 33,
+     "guidance": "Notes the formula needs both the omitted effect and association."
+    }
+   ],
+   "modelAnswer": {
+    "answer": [
+     "Apply plim = beta1 + beta2 x delta where delta is the auxiliary slope."
+    ]
+   },
+   "sources": [
+    {
+     "title": "Introductory Econometrics: A Modern Approach",
+     "url": "https://www.cengageasia.com/TitleDetails/isbn/9781337558860",
+     "kind": "textbook"
+    },
+    {
+     "title": "Introduction to Econometrics",
+     "url": "https://www.pearson.com/en-us/subject-catalog/p/Stock-Introduction-to-Econometrics-4th-Edition/P200000006421/9780134461991",
+     "kind": "textbook"
+    },
+    {
+     "title": "Mostly Harmless Econometrics",
+     "url": "https://press.princeton.edu/books/ebook/9781400829828/mostly-harmless-econometrics-1",
+     "kind": "textbook"
+    },
+    {
+     "title": "Causal Inference: The Mixtape",
+     "url": "https://yalebooks.yale.edu/book/9780300251685/causal-inference",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "regression-inference-diagnostics-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "regression-inference-diagnostics-p1-c1",
+     "section": "answer",
+     "criterion": "Fixed seed; at least 1,000 replications under a true null effect.",
+     "points": 34,
+     "guidance": "Fixed seed; at least 1,000 replications under a true null effect."
+    },
+    {
+     "id": "regression-inference-diagnostics-p1-c2",
+     "section": "answer",
+     "criterion": "Shows naive rejection far above 5 percent and cluster-level near 5 percent.",
+     "points": 33,
+     "guidance": "Shows naive rejection far above 5 percent and cluster-level near 5 percent."
+    },
+    {
+     "id": "regression-inference-diagnostics-p1-c3",
+     "section": "answer",
+     "criterion": "States the assignment level and why it drives inference.",
+     "points": 33,
+     "guidance": "States the assignment level and why it drives inference."
+    }
+   ],
+   "modelAnswer": {
+    "answer": [
+     "Generate cluster effects plus individual noise; assign treatment by cluster.",
+     "Compute coefficient and both standard errors (cluster means give a clean benchmark).",
+     "Tabulate rejection rates at the 5 percent level."
+    ]
+   },
+   "sources": [
+    {
+     "title": "Introductory Econometrics: A Modern Approach",
+     "url": "https://www.cengageasia.com/TitleDetails/isbn/9781337558860",
+     "kind": "textbook"
+    },
+    {
+     "title": "Introduction to Econometrics",
+     "url": "https://www.pearson.com/en-us/subject-catalog/p/Stock-Introduction-to-Econometrics-4th-Edition/P200000006421/9780134461991",
+     "kind": "textbook"
+    },
+    {
+     "title": "Mostly Harmless Econometrics",
+     "url": "https://press.princeton.edu/books/ebook/9781400829828/mostly-harmless-econometrics-1",
+     "kind": "textbook"
+    },
+    {
+     "title": "Causal Inference: The Mixtape",
+     "url": "https://yalebooks.yale.edu/book/9780300251685/causal-inference",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "regression-inference-diagnostics-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "regression-inference-diagnostics-p2-c1",
+     "section": "answer",
+     "criterion": "Clusters at or above assignment level with justification.",
+     "points": 34,
+     "guidance": "Clusters at or above assignment level with justification."
+    },
+    {
+     "id": "regression-inference-diagnostics-p2-c2",
+     "section": "answer",
+     "criterion": "Separates bias threats from inference threats.",
+     "points": 33,
+     "guidance": "Separates bias threats from inference threats."
+    },
+    {
+     "id": "regression-inference-diagnostics-p2-c3",
+     "section": "answer",
+     "criterion": "Diagnostics reported as sensitivity, not silent deletion.",
+     "points": 33,
+     "guidance": "Diagnostics reported as sensitivity, not silent deletion."
+    }
+   ],
+   "modelAnswer": {
+    "answer": [
+     "Map design features to SE choice; list F-tests for grouped hypotheses.",
+     "Specify influence checks and how results with/without points are reported."
+    ]
+   },
+   "sources": [
+    {
+     "title": "Introductory Econometrics: A Modern Approach",
+     "url": "https://www.cengageasia.com/TitleDetails/isbn/9781337558860",
+     "kind": "textbook"
+    },
+    {
+     "title": "Introduction to Econometrics",
+     "url": "https://www.pearson.com/en-us/subject-catalog/p/Stock-Introduction-to-Econometrics-4th-Edition/P200000006421/9780134461991",
+     "kind": "textbook"
+    },
+    {
+     "title": "Mostly Harmless Econometrics",
+     "url": "https://press.princeton.edu/books/ebook/9781400829828/mostly-harmless-econometrics-1",
+     "kind": "textbook"
+    },
+    {
+     "title": "Causal Inference: The Mixtape",
+     "url": "https://yalebooks.yale.edu/book/9780300251685/causal-inference",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "potential-outcomes-causal-question-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "potential-outcomes-causal-question-p1-c1",
+     "section": "answer",
+     "criterion": "Fixed seed; potential outcomes generated before assignment.",
+     "points": 34,
+     "guidance": "Fixed seed; potential outcomes generated before assignment."
+    },
+    {
+     "id": "potential-outcomes-causal-question-p1-c2",
+     "section": "answer",
+     "criterion": "Reports naive, ATT, and bias components that sum correctly.",
+     "points": 33,
+     "guidance": "Reports naive, ATT, and bias components that sum correctly."
+    },
+    {
+     "id": "potential-outcomes-causal-question-p1-c3",
+     "section": "answer",
+     "criterion": "Random-assignment version shows bias near zero.",
+     "points": 33,
+     "guidance": "Random-assignment version shows bias near zero."
+    }
+   ],
+   "modelAnswer": {
+    "answer": [
+     "Draw Y0, effect, and Y1=Y0+effect; assign D by Y0 threshold plus noise.",
+     "Compute means and decomposition from potential outcomes.",
+     "Repeat with coin-flip assignment and compare."
+    ]
+   },
+   "sources": [
+    {
+     "title": "Mostly Harmless Econometrics",
+     "url": "https://press.princeton.edu/books/ebook/9781400829828/mostly-harmless-econometrics-1",
+     "kind": "textbook"
+    },
+    {
+     "title": "Causal Inference: The Mixtape",
+     "url": "https://yalebooks.yale.edu/book/9780300251685/causal-inference",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "potential-outcomes-causal-question-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "potential-outcomes-causal-question-p2-c1",
+     "section": "answer",
+     "criterion": "Treatment is defined precisely enough to have versions assessed.",
+     "points": 34,
+     "guidance": "Treatment is defined precisely enough to have versions assessed."
+    },
+    {
+     "id": "potential-outcomes-causal-question-p2-c2",
+     "section": "answer",
+     "criterion": "Estimand named (ATE/ATT/local) with population stated.",
+     "points": 33,
+     "guidance": "Estimand named (ATE/ATT/local) with population stated."
+    },
+    {
+     "id": "potential-outcomes-causal-question-p2-c3",
+     "section": "answer",
+     "criterion": "Selection and interference threats are concrete, not generic.",
+     "points": 33,
+     "guidance": "Selection and interference threats are concrete, not generic."
+    }
+   ],
+   "modelAnswer": {
+    "answer": [
+     "Define Y1, Y0, D; choose estimand; list who selects in and why.",
+     "Name spillover channels and how a design might handle them."
+    ]
+   },
+   "sources": [
+    {
+     "title": "Mostly Harmless Econometrics",
+     "url": "https://press.princeton.edu/books/ebook/9781400829828/mostly-harmless-econometrics-1",
+     "kind": "textbook"
+    },
+    {
+     "title": "Causal Inference: The Mixtape",
+     "url": "https://yalebooks.yale.edu/book/9780300251685/causal-inference",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "randomised-experiments-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "randomised-experiments-p1-c1",
+     "section": "answer",
+     "criterion": "Fixed seed; assignment independent of potential outcomes.",
+     "points": 34,
+     "guidance": "Fixed seed; assignment independent of potential outcomes."
+    },
+    {
+     "id": "randomised-experiments-p1-c2",
+     "section": "answer",
+     "criterion": "Reports ITT, compliance rate, and implied complier effect ratio.",
+     "points": 33,
+     "guidance": "Reports ITT, compliance rate, and implied complier effect ratio."
+    },
+    {
+     "id": "randomised-experiments-p1-c3",
+     "section": "answer",
+     "criterion": "Covariate is pre-treatment and prognostic.",
+     "points": 33,
+     "guidance": "Covariate is pre-treatment and prognostic."
+    }
+   ],
+   "modelAnswer": {
+    "answer": [
+     "Draw covariate, potential outcomes, assignment, and take-up.",
+     "Compute difference in means with and without covariate adjustment (residualisation).",
+     "Compare ITT with the true effect among compliers."
+    ]
+   },
+   "sources": [
+    {
+     "title": "Mostly Harmless Econometrics",
+     "url": "https://press.princeton.edu/books/ebook/9781400829828/mostly-harmless-econometrics-1",
+     "kind": "textbook"
+    },
+    {
+     "title": "Causal Inference: The Mixtape",
+     "url": "https://yalebooks.yale.edu/book/9780300251685/causal-inference",
+     "kind": "textbook"
+    },
+    {
+     "title": "Introduction to Econometrics",
+     "url": "https://www.pearson.com/en-us/subject-catalog/p/Stock-Introduction-to-Econometrics-4th-Edition/P200000006421/9780134461991",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "randomised-experiments-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "randomised-experiments-p2-c1",
+     "section": "answer",
+     "criterion": "SE needed = 2/2.8 about 0.714; n per arm about 392.",
+     "points": 34,
+     "guidance": "SE needed = 2/2.8 about 0.714; n per arm about 392."
+    },
+    {
+     "id": "randomised-experiments-p2-c2",
+     "section": "answer",
+     "criterion": "Design effect 1+24x0.05=2.2, so individuals roughly multiply by 2.2.",
+     "points": 33,
+     "guidance": "Design effect 1+24x0.05=2.2, so individuals roughly multiply by 2.2."
+    },
+    {
+     "id": "randomised-experiments-p2-c3",
+     "section": "answer",
+     "criterion": "Notes clusters, not just individuals, must increase.",
+     "points": 33,
+     "guidance": "Notes clusters, not just individuals, must increase."
+    }
+   ],
+   "modelAnswer": {
+    "answer": [
+     "Solve MDE formula for n; apply design effect for clustering."
+    ]
+   },
+   "sources": [
+    {
+     "title": "Mostly Harmless Econometrics",
+     "url": "https://press.princeton.edu/books/ebook/9781400829828/mostly-harmless-econometrics-1",
+     "kind": "textbook"
+    },
+    {
+     "title": "Causal Inference: The Mixtape",
+     "url": "https://yalebooks.yale.edu/book/9780300251685/causal-inference",
+     "kind": "textbook"
+    },
+    {
+     "title": "Introduction to Econometrics",
+     "url": "https://www.pearson.com/en-us/subject-catalog/p/Stock-Introduction-to-Econometrics-4th-Edition/P200000006421/9780134461991",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "selection-on-observables-dags-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "selection-on-observables-dags-p1-c1",
+     "section": "answer",
+     "criterion": "Fixed seed; assignment probability is a known function of X.",
+     "points": 34,
+     "guidance": "Fixed seed; assignment probability is a known function of X."
+    },
+    {
+     "id": "selection-on-observables-dags-p1-c2",
+     "section": "answer",
+     "criterion": "Reports naive, stratified, and IPW estimates against truth.",
+     "points": 33,
+     "guidance": "Reports naive, stratified, and IPW estimates against truth."
+    },
+    {
+     "id": "selection-on-observables-dags-p1-c3",
+     "section": "answer",
+     "criterion": "Shows weight distribution and any extreme weights.",
+     "points": 33,
+     "guidance": "Shows weight distribution and any extreme weights."
+    }
+   ],
+   "modelAnswer": {
+    "answer": [
+     "Draw X, treatment by e(X), potential outcomes with known effect.",
+     "Compute naive difference, within-stratum standardisation, IPW.",
+     "Inspect weights as overlap worsens by steepening e(X)."
+    ]
+   },
+   "sources": [
+    {
+     "title": "Mostly Harmless Econometrics",
+     "url": "https://press.princeton.edu/books/ebook/9781400829828/mostly-harmless-econometrics-1",
+     "kind": "textbook"
+    },
+    {
+     "title": "Causal Inference: The Mixtape",
+     "url": "https://yalebooks.yale.edu/book/9780300251685/causal-inference",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "selection-on-observables-dags-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "selection-on-observables-dags-p2-c1",
+     "section": "answer",
+     "criterion": "Arrows encode stated assumptions, not correlations.",
+     "points": 34,
+     "guidance": "Arrows encode stated assumptions, not correlations."
+    },
+    {
+     "id": "selection-on-observables-dags-p2-c2",
+     "section": "answer",
+     "criterion": "Control set blocks back-door paths without conditioning on mediator/collider.",
+     "points": 33,
+     "guidance": "Control set blocks back-door paths without conditioning on mediator/collider."
+    },
+    {
+     "id": "selection-on-observables-dags-p2-c3",
+     "section": "answer",
+     "criterion": "Sensitivity statement quantifies how strong hidden bias must be.",
+     "points": 33,
+     "guidance": "Sensitivity statement quantifies how strong hidden bias must be."
+    }
+   ],
+   "modelAnswer": {
+    "answer": [
+     "List nodes and arrows; classify each candidate control.",
+     "Apply back-door reasoning; write the sensitivity question."
+    ]
+   },
+   "sources": [
+    {
+     "title": "Mostly Harmless Econometrics",
+     "url": "https://press.princeton.edu/books/ebook/9781400829828/mostly-harmless-econometrics-1",
+     "kind": "textbook"
+    },
+    {
+     "title": "Causal Inference: The Mixtape",
+     "url": "https://yalebooks.yale.edu/book/9780300251685/causal-inference",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "instrumental-variables-late-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "instrumental-variables-late-p1-c1",
+     "section": "answer",
+     "criterion": "Fixed seed; compliers identifiable in simulation for truth comparison.",
+     "points": 34,
+     "guidance": "Fixed seed; compliers identifiable in simulation for truth comparison."
+    },
+    {
+     "id": "instrumental-variables-late-p1-c2",
+     "section": "answer",
+     "criterion": "Reports OLS bias and IV recovery under a strong instrument.",
+     "points": 33,
+     "guidance": "Reports OLS bias and IV recovery under a strong instrument."
+    },
+    {
+     "id": "instrumental-variables-late-p1-c3",
+     "section": "answer",
+     "criterion": "Weak-instrument version shows drift toward OLS across replications.",
+     "points": 33,
+     "guidance": "Weak-instrument version shows drift toward OLS across replications."
+    }
+   ],
+   "modelAnswer": {
+    "answer": [
+     "Draw Z, unobserved U, treatment via threshold model, outcome.",
+     "Compute OLS slope, first stage, reduced form, Wald ratio.",
+     "Repeat with small instrument coefficient over many replications."
+    ]
+   },
+   "sources": [
+    {
+     "title": "Mostly Harmless Econometrics",
+     "url": "https://press.princeton.edu/books/ebook/9781400829828/mostly-harmless-econometrics-1",
+     "kind": "textbook"
+    },
+    {
+     "title": "Causal Inference: The Mixtape",
+     "url": "https://yalebooks.yale.edu/book/9780300251685/causal-inference",
+     "kind": "textbook"
+    },
+    {
+     "title": "Introductory Econometrics: A Modern Approach",
+     "url": "https://www.cengageasia.com/TitleDetails/isbn/9781337558860",
+     "kind": "textbook"
+    },
+    {
+     "title": "Introduction to Econometrics",
+     "url": "https://www.pearson.com/en-us/subject-catalog/p/Stock-Introduction-to-Econometrics-4th-Edition/P200000006421/9780134461991",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "instrumental-variables-late-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "instrumental-variables-late-p2-c1",
+     "section": "answer",
+     "criterion": "Each assumption argued from institutional detail, not asserted.",
+     "points": 34,
+     "guidance": "Each assumption argued from institutional detail, not asserted."
+    },
+    {
+     "id": "instrumental-variables-late-p2-c2",
+     "section": "answer",
+     "criterion": "Complier population characterised and policy relevance judged.",
+     "points": 33,
+     "guidance": "Complier population characterised and policy relevance judged."
+    },
+    {
+     "id": "instrumental-variables-late-p2-c3",
+     "section": "answer",
+     "criterion": "Violation discussion is specific with a feasible check.",
+     "points": 33,
+     "guidance": "Violation discussion is specific with a feasible check."
+    }
+   ],
+   "modelAnswer": {
+    "answer": [
+     "State Z, D, Y; walk the four assumptions; characterise compliers.",
+     "Propose balance/placebo checks and exclusion sensitivity."
+    ]
+   },
+   "sources": [
+    {
+     "title": "Mostly Harmless Econometrics",
+     "url": "https://press.princeton.edu/books/ebook/9781400829828/mostly-harmless-econometrics-1",
+     "kind": "textbook"
+    },
+    {
+     "title": "Causal Inference: The Mixtape",
+     "url": "https://yalebooks.yale.edu/book/9780300251685/causal-inference",
+     "kind": "textbook"
+    },
+    {
+     "title": "Introductory Econometrics: A Modern Approach",
+     "url": "https://www.cengageasia.com/TitleDetails/isbn/9781337558860",
+     "kind": "textbook"
+    },
+    {
+     "title": "Introduction to Econometrics",
+     "url": "https://www.pearson.com/en-us/subject-catalog/p/Stock-Introduction-to-Econometrics-4th-Edition/P200000006421/9780134461991",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "difference-in-differences-event-studies-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "difference-in-differences-event-studies-p1-c1",
+     "section": "answer",
+     "criterion": "Fixed seed; parallel untreated trends by construction.",
+     "points": 34,
+     "guidance": "Fixed seed; parallel untreated trends by construction."
+    },
+    {
+     "id": "difference-in-differences-event-studies-p1-c2",
+     "section": "answer",
+     "criterion": "Shows TWFE bias under dynamic effects and clean estimator closer to truth.",
+     "points": 33,
+     "guidance": "Shows TWFE bias under dynamic effects and clean estimator closer to truth."
+    },
+    {
+     "id": "difference-in-differences-event-studies-p1-c3",
+     "section": "answer",
+     "criterion": "Reports cohort timing and effect path used.",
+     "points": 33,
+     "guidance": "Reports cohort timing and effect path used."
+    }
+   ],
+   "modelAnswer": {
+    "answer": [
+     "Generate panel with unit/time effects and cohort-specific adoption.",
+     "Implement TWFE via within transformation or explicit dummies with a small solver.",
+     "Compute clean 2x2 comparisons against not-yet-treated and aggregate."
+    ]
+   },
+   "sources": [
+    {
+     "title": "Mostly Harmless Econometrics",
+     "url": "https://press.princeton.edu/books/ebook/9781400829828/mostly-harmless-econometrics-1",
+     "kind": "textbook"
+    },
+    {
+     "title": "Causal Inference: The Mixtape",
+     "url": "https://yalebooks.yale.edu/book/9780300251685/causal-inference",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "difference-in-differences-event-studies-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "difference-in-differences-event-studies-p2-c1",
+     "section": "answer",
+     "criterion": "Baseline period 2: (30-22)-(16-13)=5.",
+     "points": 34,
+     "guidance": "Baseline period 2: (30-22)-(16-13)=5."
+    },
+    {
+     "id": "difference-in-differences-event-studies-p2-c2",
+     "section": "answer",
+     "criterion": "Baseline period 1: (30-20)-(16-10)=4.",
+     "points": 33,
+     "guidance": "Baseline period 1: (30-20)-(16-10)=4."
+    },
+    {
+     "id": "difference-in-differences-event-studies-p2-c3",
+     "section": "answer",
+     "criterion": "Pre-changes +2 versus +3 warn trends may differ; estimates are assumption-sensitive.",
+     "points": 33,
+     "guidance": "Pre-changes +2 versus +3 warn trends may differ; estimates are assumption-sensitive."
+    }
+   ],
+   "modelAnswer": {
+    "answer": [
+     "Apply double difference for each baseline; compare pre-trends."
+    ]
+   },
+   "sources": [
+    {
+     "title": "Mostly Harmless Econometrics",
+     "url": "https://press.princeton.edu/books/ebook/9781400829828/mostly-harmless-econometrics-1",
+     "kind": "textbook"
+    },
+    {
+     "title": "Causal Inference: The Mixtape",
+     "url": "https://yalebooks.yale.edu/book/9780300251685/causal-inference",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "regression-discontinuity-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "regression-discontinuity-p1-c1",
+     "section": "answer",
+     "criterion": "Fixed seed; true effect at cutoff known.",
+     "points": 34,
+     "guidance": "Fixed seed; true effect at cutoff known."
+    },
+    {
+     "id": "regression-discontinuity-p1-c2",
+     "section": "answer",
+     "criterion": "Reports estimates across at least three bandwidths with sample sizes.",
+     "points": 33,
+     "guidance": "Reports estimates across at least three bandwidths with sample sizes."
+    },
+    {
+     "id": "regression-discontinuity-p1-c3",
+     "section": "answer",
+     "criterion": "Includes a binned-means table for visual inspection.",
+     "points": 33,
+     "guidance": "Includes a binned-means table for visual inspection."
+    }
+   ],
+   "modelAnswer": {
+    "answer": [
+     "Draw X, assign D by cutoff, generate Y with smooth X terms plus effect.",
+     "Fit local linear by least squares (small matrix solver) each side.",
+     "Vary bandwidth and discuss bias-variance pattern."
+    ]
+   },
+   "sources": [
+    {
+     "title": "Mostly Harmless Econometrics",
+     "url": "https://press.princeton.edu/books/ebook/9781400829828/mostly-harmless-econometrics-1",
+     "kind": "textbook"
+    },
+    {
+     "title": "Causal Inference: The Mixtape",
+     "url": "https://yalebooks.yale.edu/book/9780300251685/causal-inference",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "regression-discontinuity-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "regression-discontinuity-p2-c1",
+     "section": "answer",
+     "criterion": "Manipulation channels are concrete to the setting.",
+     "points": 34,
+     "guidance": "Manipulation channels are concrete to the setting."
+    },
+    {
+     "id": "regression-discontinuity-p2-c2",
+     "section": "answer",
+     "criterion": "Checks include density, covariate smoothness, and placebos.",
+     "points": 33,
+     "guidance": "Checks include density, covariate smoothness, and placebos."
+    },
+    {
+     "id": "regression-discontinuity-p2-c3",
+     "section": "answer",
+     "criterion": "Local interpretation stated without population overreach.",
+     "points": 33,
+     "guidance": "Local interpretation stated without population overreach."
+    }
+   ],
+   "modelAnswer": {
+    "answer": [
+     "State design type (sharp/fuzzy) and estimand.",
+     "Plan estimation and checks before seeing outcome jumps."
+    ]
+   },
+   "sources": [
+    {
+     "title": "Mostly Harmless Econometrics",
+     "url": "https://press.princeton.edu/books/ebook/9781400829828/mostly-harmless-econometrics-1",
+     "kind": "textbook"
+    },
+    {
+     "title": "Causal Inference: The Mixtape",
+     "url": "https://yalebooks.yale.edu/book/9780300251685/causal-inference",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "panel-data-fixed-effects-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "panel-data-fixed-effects-p1-c1",
+     "section": "answer",
+     "criterion": "Fixed seed; alpha correlated with x by construction.",
+     "points": 34,
+     "guidance": "Fixed seed; alpha correlated with x by construction."
+    },
+    {
+     "id": "panel-data-fixed-effects-p1-c2",
+     "section": "answer",
+     "criterion": "Pooled OLS biased, FE/FD close to truth in static model.",
+     "points": 33,
+     "guidance": "Pooled OLS biased, FE/FD close to truth in static model."
+    },
+    {
+     "id": "panel-data-fixed-effects-p1-c3",
+     "section": "answer",
+     "criterion": "Dynamic variant shows bias shrinking as T grows.",
+     "points": 33,
+     "guidance": "Dynamic variant shows bias shrinking as T grows."
+    }
+   ],
+   "modelAnswer": {
+    "answer": [
+     "Generate units x periods with alpha_i, x_it depending on alpha_i.",
+     "Demean and difference; compute slopes by covariance formulas.",
+     "Repeat dynamic model for T=4 and T=20."
+    ]
+   },
+   "sources": [
+    {
+     "title": "Introductory Econometrics: A Modern Approach",
+     "url": "https://www.cengageasia.com/TitleDetails/isbn/9781337558860",
+     "kind": "textbook"
+    },
+    {
+     "title": "Causal Inference: The Mixtape",
+     "url": "https://yalebooks.yale.edu/book/9780300251685/causal-inference",
+     "kind": "textbook"
+    },
+    {
+     "title": "Mostly Harmless Econometrics",
+     "url": "https://press.princeton.edu/books/ebook/9781400829828/mostly-harmless-econometrics-1",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "panel-data-fixed-effects-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "panel-data-fixed-effects-p2-c1",
+     "section": "answer",
+     "criterion": "Within: dx,dy = (2,4),(1,2) giving slope 2.",
+     "points": 34,
+     "guidance": "Within: dx,dy = (2,4),(1,2) giving slope 2."
+    },
+    {
+     "id": "panel-data-fixed-effects-p2-c2",
+     "section": "answer",
+     "criterion": "Pooled slope ignoring firm identity is about 3.90 (covariance 57.5 over variance 14.75), pulled up by the between-firm level gap",
+     "points": 33,
+     "guidance": "Pooled slope ignoring firm identity is about 3.90 (covariance 57.5 over variance 14.75), pulled up by the between-firm level gap"
+    },
+    {
+     "id": "panel-data-fixed-effects-p2-c3",
+     "section": "answer",
+     "criterion": "Explanation names time-invariant confounding removed by demeaning.",
+     "points": 33,
+     "guidance": "Explanation names time-invariant confounding removed by demeaning."
+    }
+   ],
+   "modelAnswer": {
+    "answer": [
+     "Demean by firm or use changes for FE slope 2.",
+     "Pooled OLS on the four points: slope = 57.5/14.75, about 3.90.",
+     "The gap between 3.90 and 2 is between-firm level differences that fixed effects remove."
+    ]
+   },
+   "sources": [
+    {
+     "title": "Introductory Econometrics: A Modern Approach",
+     "url": "https://www.cengageasia.com/TitleDetails/isbn/9781337558860",
+     "kind": "textbook"
+    },
+    {
+     "title": "Causal Inference: The Mixtape",
+     "url": "https://yalebooks.yale.edu/book/9780300251685/causal-inference",
+     "kind": "textbook"
+    },
+    {
+     "title": "Mostly Harmless Econometrics",
+     "url": "https://press.princeton.edu/books/ebook/9781400829828/mostly-harmless-econometrics-1",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "time-series-forecasting-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "time-series-forecasting-p1-c1",
+     "section": "answer",
+     "criterion": "Fixed seed; at least 500 replications.",
+     "points": 34,
+     "guidance": "Fixed seed; at least 500 replications."
+    },
+    {
+     "id": "time-series-forecasting-p1-c2",
+     "section": "answer",
+     "criterion": "Levels regression shows frequent large |t|; differenced does not.",
+     "points": 33,
+     "guidance": "Levels regression shows frequent large |t|; differenced does not."
+    },
+    {
+     "id": "time-series-forecasting-p1-c3",
+     "section": "answer",
+     "criterion": "Reports share of |t| above 2 in each case.",
+     "points": 33,
+     "guidance": "Reports share of |t| above 2 in each case."
+    }
+   ],
+   "modelAnswer": {
+    "answer": [
+     "Generate random walks; OLS slope and classical t each replication.",
+     "Repeat on first differences.",
+     "Compare rejection shares with nominal 5 percent."
+    ]
+   },
+   "sources": [
+    {
+     "title": "Introduction to Econometrics",
+     "url": "https://www.pearson.com/en-us/subject-catalog/p/Stock-Introduction-to-Econometrics-4th-Edition/P200000006421/9780134461991",
+     "kind": "textbook"
+    },
+    {
+     "title": "Introductory Econometrics: A Modern Approach",
+     "url": "https://www.cengageasia.com/TitleDetails/isbn/9781337558860",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "time-series-forecasting-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "time-series-forecasting-p2-c1",
+     "section": "answer",
+     "criterion": "Mean 1/(1-0.6)=2.5; deviation 4.",
+     "points": 34,
+     "guidance": "Mean 1/(1-0.6)=2.5; deviation 4."
+    },
+    {
+     "id": "time-series-forecasting-p2-c2",
+     "section": "answer",
+     "criterion": "1-step 2.5+0.6x4=4.9; 3-step 2.5+0.216x4 about 3.36.",
+     "points": 33,
+     "guidance": "1-step 2.5+0.6x4=4.9; 3-step 2.5+0.216x4 about 3.36."
+    },
+    {
+     "id": "time-series-forecasting-p2-c3",
+     "section": "answer",
+     "criterion": "Half-life ln(0.5)/ln(0.6) about 1.36 periods.",
+     "points": 33,
+     "guidance": "Half-life ln(0.5)/ln(0.6) about 1.36 periods."
+    }
+   ],
+   "modelAnswer": {
+    "answer": [
+     "Use mean formula and geometric decay of deviation."
+    ]
+   },
+   "sources": [
+    {
+     "title": "Introduction to Econometrics",
+     "url": "https://www.pearson.com/en-us/subject-catalog/p/Stock-Introduction-to-Econometrics-4th-Edition/P200000006421/9780134461991",
+     "kind": "textbook"
+    },
+    {
+     "title": "Introductory Econometrics: A Modern Approach",
+     "url": "https://www.cengageasia.com/TitleDetails/isbn/9781337558860",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "limited-dependent-quantile-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "limited-dependent-quantile-p1-c1",
+     "section": "answer",
+     "criterion": "Fixed seed; true index coefficients stated.",
+     "points": 34,
+     "guidance": "Fixed seed; true index coefficients stated."
+    },
+    {
+     "id": "limited-dependent-quantile-p1-c2",
+     "section": "answer",
+     "criterion": "LPM and logit AMEs compared on probability scale.",
+     "points": 33,
+     "guidance": "LPM and logit AMEs compared on probability scale."
+    },
+    {
+     "id": "limited-dependent-quantile-p1-c3",
+     "section": "answer",
+     "criterion": "Notes prediction range of LPM versus logit.",
+     "points": 33,
+     "guidance": "Notes prediction range of LPM versus logit."
+    }
+   ],
+   "modelAnswer": {
+    "answer": [
+     "Draw X, index, probability, binary y.",
+     "OLS for LPM; iterative logit via gradient ascent on log-likelihood.",
+     "Compute AMEs and compare with simulated truth."
+    ]
+   },
+   "sources": [
+    {
+     "title": "Introductory Econometrics: A Modern Approach",
+     "url": "https://www.cengageasia.com/TitleDetails/isbn/9781337558860",
+     "kind": "textbook"
+    },
+    {
+     "title": "Introduction to Econometrics",
+     "url": "https://www.pearson.com/en-us/subject-catalog/p/Stock-Introduction-to-Econometrics-4th-Edition/P200000006421/9780134461991",
+     "kind": "textbook"
+    },
+    {
+     "title": "Mostly Harmless Econometrics",
+     "url": "https://press.princeton.edu/books/ebook/9781400829828/mostly-harmless-econometrics-1",
+     "kind": "textbook"
+    },
+    {
+     "title": "Causal Inference: The Mixtape",
+     "url": "https://yalebooks.yale.edu/book/9780300251685/causal-inference",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "limited-dependent-quantile-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "limited-dependent-quantile-p2-c1",
+     "section": "answer",
+     "criterion": "Baseline -1: p about 0.269; with training -0.5: p about 0.378; effect about 0.109.",
+     "points": 34,
+     "guidance": "Baseline -1: p about 0.269; with training -0.5: p about 0.378; effect about 0.109."
+    },
+    {
+     "id": "limited-dependent-quantile-p2-c2",
+     "section": "answer",
+     "criterion": "Baseline 2: p about 0.881; 2.5: p about 0.924; effect about 0.043.",
+     "points": 33,
+     "guidance": "Baseline 2: p about 0.881; 2.5: p about 0.924; effect about 0.043."
+    },
+    {
+     "id": "limited-dependent-quantile-p2-c3",
+     "section": "answer",
+     "criterion": "Explanation: density/effect shrinks near probability extremes.",
+     "points": 33,
+     "guidance": "Explanation: density/effect shrinks near probability extremes."
+    }
+   ],
+   "modelAnswer": {
+    "answer": [
+     "Apply logistic CDF at each index; difference the probabilities."
+    ]
+   },
+   "sources": [
+    {
+     "title": "Introductory Econometrics: A Modern Approach",
+     "url": "https://www.cengageasia.com/TitleDetails/isbn/9781337558860",
+     "kind": "textbook"
+    },
+    {
+     "title": "Introduction to Econometrics",
+     "url": "https://www.pearson.com/en-us/subject-catalog/p/Stock-Introduction-to-Econometrics-4th-Edition/P200000006421/9780134461991",
+     "kind": "textbook"
+    },
+    {
+     "title": "Mostly Harmless Econometrics",
+     "url": "https://press.princeton.edu/books/ebook/9781400829828/mostly-harmless-econometrics-1",
+     "kind": "textbook"
+    },
+    {
+     "title": "Causal Inference: The Mixtape",
+     "url": "https://yalebooks.yale.edu/book/9780300251685/causal-inference",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "replication-credibility-p1",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "replication-credibility-p1-c1",
+     "section": "answer",
+     "criterion": "Fixed seed; true effect zero throughout.",
+     "points": 34,
+     "guidance": "Fixed seed; true effect zero throughout."
+    },
+    {
+     "id": "replication-credibility-p1-c2",
+     "section": "answer",
+     "criterion": "Shows min-p false-positive rate above 5 percent, by an amount that grows with the number of tests and shrinks with their dependence; distinguishes the independent-null simulation from repeated specifications on the same data.",
+     "points": 33,
+     "guidance": "Shows min-p false-positive rate above 5 percent, by an amount that grows with the number of tests and shrinks with their dependence; distinguishes the independent-null simulation from repeated specifications on the same data."
+    },
+    {
+     "id": "replication-credibility-p1-c3",
+     "section": "answer",
+     "criterion": "Bonferroni restores approximate family-wise control.",
+     "points": 33,
+     "guidance": "Bonferroni restores approximate family-wise control."
+    }
+   ],
+   "modelAnswer": {
+    "answer": [
+     "For each replication, run m independent null tests via normal draws.",
+     "Record min p and any-significant indicators.",
+     "Compare uncorrected and Bonferroni rejection rates."
+    ]
+   },
+   "sources": [
+    {
+     "title": "Causal Inference: The Mixtape",
+     "url": "https://yalebooks.yale.edu/book/9780300251685/causal-inference",
+     "kind": "textbook"
+    },
+    {
+     "title": "Introduction to Econometrics",
+     "url": "https://www.pearson.com/en-us/subject-catalog/p/Stock-Introduction-to-Econometrics-4th-Edition/P200000006421/9780134461991",
+     "kind": "textbook"
+    },
+    {
+     "title": "Introductory Econometrics: A Modern Approach",
+     "url": "https://www.cengageasia.com/TitleDetails/isbn/9781337558860",
+     "kind": "textbook"
+    }
+   ]
+  },
+  {
+   "promptId": "replication-credibility-p2",
+   "totalPoints": 100,
+   "criteria": [
+    {
+     "id": "replication-credibility-p2-c1",
+     "section": "answer",
+     "criterion": "Search space enumerated concretely (outcomes, specs, subgroups).",
+     "points": 34,
+     "guidance": "Search space enumerated concretely (outcomes, specs, subgroups)."
+    },
+    {
+     "id": "replication-credibility-p2-c2",
+     "section": "answer",
+     "criterion": "Power/plausibility reasoning uses magnitudes, not stars.",
+     "points": 33,
+     "guidance": "Power/plausibility reasoning uses magnitudes, not stars."
+    },
+    {
+     "id": "replication-credibility-p2-c3",
+     "section": "answer",
+     "criterion": "Credence update conditions are stated in advance.",
+     "points": 33,
+     "guidance": "Credence update conditions are stated in advance."
+    }
+   ],
+   "modelAnswer": {
+    "answer": [
+     "Reconstruct likely analytic flexibility; assess precision versus plausible effects.",
+     "Specify replication or robustness evidence that would persuade."
+    ]
+   },
+   "sources": [
+    {
+     "title": "Causal Inference: The Mixtape",
+     "url": "https://yalebooks.yale.edu/book/9780300251685/causal-inference",
+     "kind": "textbook"
+    },
+    {
+     "title": "Introduction to Econometrics",
+     "url": "https://www.pearson.com/en-us/subject-catalog/p/Stock-Introduction-to-Econometrics-4th-Edition/P200000006421/9780134461991",
+     "kind": "textbook"
+    },
+    {
+     "title": "Introductory Econometrics: A Modern Approach",
+     "url": "https://www.cengageasia.com/TitleDetails/isbn/9781337558860",
+     "kind": "textbook"
+    }
+   ]
+  }
+ ]
+}

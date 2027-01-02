@@ -1,12 +1,10 @@
 /**
- * Economics & Finance section registry (Wave 1 launch, Dec 31 2026).
+ * Economics & Finance section registry (Wave 1 launch, Dec 31 2026;
+ * Waves 2–3 integrated Jan 1, 2027 — all 16 sections live).
  *
  * The surface's 16-section structure is fixed by the approved plan
- * (16 sections, waves 56/72/79 units). Only Wave 1 sections
- * (1, 2, 11, 16) are live; later-wave sections are registry entries
- * so the hub can list the full structure with honest wave labels —
- * they have no route content and render no links until their wave
- * ships (`live: false`).
+ * (16 sections, waves 56/72/79 units, 207 total). Every section is
+ * live; `wave` records the shipping wave it arrived in.
  *
  * This module is deliberately dependency-free: shared platform code
  * (state handler, lecture whitelist, draft kinds) imports it to
@@ -48,7 +46,7 @@ function def(
     slug,
     label,
     wave,
-    live: wave === 1,
+    live: true,
     lectureSectionId: id,
     blurb,
   }
@@ -185,12 +183,24 @@ export const ECONOMICS_SECTIONS: EconomicsSectionDef[] = [
   ),
 ]
 
-// Live Wave 1 section ids (literal union so AssessmentSection stays
-// a real union, not string). Extend per wave as sections go live.
+// Live section ids (literal union so AssessmentSection stays
+// a real union, not string).
 export type EconomicsSection =
   | 'econ-micro-theory'
   | 'econ-macroeconomics'
+  | 'econ-econometrics'
+  | 'econ-game-theory'
+  | 'econ-behavioral'
+  | 'econ-firms-competition-law'
+  | 'econ-labor-health-education'
+  | 'econ-public-finance-environment'
+  | 'econ-trade-development'
+  | 'econ-history-systems-cities'
   | 'econ-money-banking'
+  | 'econ-corporate-finance'
+  | 'econ-investments'
+  | 'econ-fixed-income-derivatives'
+  | 'econ-institutions-regulation'
   | 'econ-personal-finance'
 
 export const LIVE_ECONOMICS_SECTIONS = ECONOMICS_SECTIONS.filter(

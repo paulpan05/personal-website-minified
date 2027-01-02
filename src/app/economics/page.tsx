@@ -10,7 +10,7 @@ export async function generateMetadata(): Promise<Metadata> {
   return studyMetadata({
     title: 'Economics & Finance',
     description:
-      'Economics and finance from first principles: micro and macro theory, money and banking, and personal finance, with plain-language entries, cited study layers, flashcards, quiz, and practice.',
+      'Economics and finance from first principles: micro and macro theory, econometrics, game theory, public finance, trade, corporate finance, investments, derivatives, and personal finance, with plain-language entries, cited study layers, flashcards, quiz, and practice.',
     path: '/',
   })
 }
