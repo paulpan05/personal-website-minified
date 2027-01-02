@@ -12,6 +12,7 @@ import type {
 } from '@/components/Study/StudySection'
 import type { PracticePrompt, PromptRubric } from '@/lib/study/types'
 import type { PhysicsPlan } from '@/lib/physics/types'
+import { SectionUnitsDetails } from '@/components/StudyForm/HomeUnits'
 
 /**
  * Physics client islands. Routes stay per-unit (cards / quiz /
@@ -175,6 +176,10 @@ export function PhysicsHubClient({
                 {' · '}
                 {sectionDone} done
               </p>
+              <SectionUnitsDetails
+                label={`Units in ${section.title}`}
+                count={units.length}
+              >
               <ul className="physics-unit-list">
                 {units.map((unit) => {
                   const status = statusOf(state?.topics, unit.id)
@@ -199,6 +204,7 @@ export function PhysicsHubClient({
                   )
                 })}
               </ul>
+              </SectionUnitsDetails>
             </li>
           )
         })}

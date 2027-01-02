@@ -26,6 +26,7 @@ import type {
 } from '@/lib/earth-astronomy/types'
 import { DiagramFigure } from './DiagramFigure'
 import { HubSearch, SectionUnitList, UnitInteractive } from './Interactive'
+import { SectionUnitsDetails } from '@/components/StudyForm/HomeUnits'
 import { RichText } from './RichText'
 
 /**
@@ -78,18 +79,23 @@ function SectionCard({
       <h3>
         <Link href={`${basePath}/${section.id}`}>{section.title}</Link>
       </h3>
-      <ul className="ea-unit-list">
-        {section.units.map((u) => (
-          <li key={u.id}>
-            <Link href={`${basePath}/${section.id}/${u.slug}`}>
-              {u.id} · {u.title}
-            </Link>{' '}
-            <span className="ea-meta">
-              {formatHours(u.hours)}h{u.accelerated ? ' · accelerated' : ''}
-            </span>
-          </li>
-        ))}
-      </ul>
+      <SectionUnitsDetails
+        label={`Units in ${section.title}`}
+        count={section.units.length}
+      >
+        <ul className="ea-unit-list">
+          {section.units.map((u) => (
+            <li key={u.id}>
+              <Link href={`${basePath}/${section.id}/${u.slug}`}>
+                {u.id} · {u.title}
+              </Link>{' '}
+              <span className="ea-meta">
+                {formatHours(u.hours)}h{u.accelerated ? ' · accelerated' : ''}
+              </span>
+            </li>
+          ))}
+        </ul>
+      </SectionUnitsDetails>
     </article>
   )
 }

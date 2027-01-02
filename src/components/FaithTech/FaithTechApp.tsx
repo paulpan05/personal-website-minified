@@ -8,6 +8,7 @@ import {
   SharedLecturePlayer,
 } from '@/components/shared/LecturePlayer'
 import { FlashcardDeck, ModulePanel, ModuleTabs, PracticePanel, QuizPanel } from '@/components/StudyForm/StudyForm'
+import { SectionUnitsDetails } from '@/components/StudyForm/HomeUnits'
 import type { SectionState } from '@/components/Study/StudySection'
 import { applyLocalAction, loadLocalState } from '@/lib/study/local-state'
 import type { FaithTechBlock, FaithTechSection, FaithTechSource, FaithTechUnit, UnitSummary } from '@/lib/faithtech/types'
@@ -55,9 +56,9 @@ function useFaithTechState() {
 const statusOf = (state: SectionState | null, id: string) =>
   state?.topics.find((t) => t.topic_id === id)?.status ?? 'not-started'
 
-function UnitList({ units, state }: { units: UnitSummary[]; state: SectionState | null }) {
+function UnitList({ units, state, start }: { units: UnitSummary[]; state: SectionState | null; start?: number }) {
   return (
-    <ol className="faithtech-unit-list">
+    <ol className="faithtech-unit-list" start={start}>
       {units.map((u) => (
         <li key={u.id}>
           <Link href={unitHref(u)}>{u.title}</Link>{' '}
@@ -99,16 +100,48 @@ export function FaithTechHome({ homeHref, sections, units, rolePaths }: {
         <Link className="sf-pill" href="/faithtech/glossary">Glossary</Link>
         <Link className="sf-pill" href="/faithtech/sources">Sources</Link>
       </nav>
-      {view === 'normal' ? sections.map((s) => (
+      {view === 'normal' ? sections.map((s) => {
+        const sectionUnits = units.filter((u) => u.section === s.number)
+        return (
         <section key={s.slug} aria-labelledby={`sec-${s.slug}`}>
           <h2 id={`sec-${s.slug}`}><Link href={`/faithtech/${s.slug}`}>{s.number}. {s.title}</Link></h2>
-          <UnitList units={units.filter((u) => u.section === s.number)} state={state} />
+          <SectionUnitsDetails label={`Units in ${s.title}`} count={sectionUnits.length}>
+            <UnitList units={sectionUnits} state={state} />
+          </SectionUnitsDetails>
         </section>
-      )) : (
+        )
+      }) : (
         <section>
           <h2>{view === 'accelerated' ? 'Accelerated plan' : rolePaths.find((r) => r.id === view)?.label}</h2>
           <p>{view === 'accelerated' ? 'The spine of the curriculum, in order.' : rolePaths.find((r) => r.id === view)?.blurb}</p>
-          <UnitList units={shown} state={state} />
+          {/* Plan/path order preserved; consecutive units fold by section. */}
+          {shown
+            .reduce<Array<{ section: number; start: number; units: UnitSummary[] }>>(
+              (groups, unit, i) => {
+                const last = groups[groups.length - 1]
+                if (last && last.section === unit.section) {
+                  last.units.push(unit)
+                } else {
+                  groups.push({ section: unit.section, start: i, units: [unit] })
+                }
+                return groups
+              },
+              [],
+            )
+            .map((group) => {
+              const title =
+                sections.find((s) => s.number === group.section)?.title ??
+                `section ${group.section}`
+              return (
+                <SectionUnitsDetails
+                  key={`${group.section}-${group.start}`}
+                  label={`Units in ${title}`}
+                  count={group.units.length}
+                >
+                  <UnitList units={group.units} state={state} start={group.start + 1} />
+                </SectionUnitsDetails>
+              )
+            })}
         </section>
       )}
       <p><Link href={homeHref}>Faith Tech home</Link></p>

@@ -26,6 +26,7 @@ import type {
   GeographyPractice,
   GeographyQuizItem,
 } from '@/lib/geography/types'
+import { SectionUnitsDetails } from '@/components/StudyForm/HomeUnits'
 
 /**
  * Geography progress under the stable /api/state section key
@@ -193,21 +194,45 @@ export function PlanList({ units }: { units: PlanUnit[] }) {
         {shown.filter((u) => statusOf(u.id) === 'done').length} completed
       </p>
       <SyncNotice error={error} signedOut={signedOut && state !== null} />
-      <ol className="geo-plan-list">
-        {shown.map((unit) => (
-          <li key={unit.id}>
-            <Link href={unit.href}>{unit.title}</Link>{' '}
-            <span className="geo-meta">
-              {unit.sectionTitle} ·{' '}
-              {statusOf(unit.id) === 'done'
-                ? 'completed'
-                : statusOf(unit.id) === 'in-progress'
-                  ? 'in progress'
-                  : 'not started'}
-            </span>
-          </li>
+      {/* Plan order preserved; consecutive units fold by section so
+          the home is section cards, not the whole plan expanded.
+          Numbering continues across sections via `start`. */}
+      {shown
+        .reduce<Array<{ sectionTitle: string; start: number; units: PlanUnit[] }>>(
+          (groups, unit, i) => {
+            const last = groups[groups.length - 1]
+            if (last && last.sectionTitle === unit.sectionTitle) {
+              last.units.push(unit)
+            } else {
+              groups.push({ sectionTitle: unit.sectionTitle, start: i, units: [unit] })
+            }
+            return groups
+          },
+          [],
+        )
+        .map((group) => (
+          <SectionUnitsDetails
+            key={`${group.sectionTitle}-${group.start}`}
+            label={`Units in ${group.sectionTitle}`}
+            count={group.units.length}
+          >
+            <ol className="geo-plan-list" start={group.start + 1}>
+              {group.units.map((unit) => (
+                <li key={unit.id}>
+                  <Link href={unit.href}>{unit.title}</Link>{' '}
+                  <span className="geo-meta">
+                    {unit.sectionTitle} ·{' '}
+                    {statusOf(unit.id) === 'done'
+                      ? 'completed'
+                      : statusOf(unit.id) === 'in-progress'
+                        ? 'in progress'
+                        : 'not started'}
+                  </span>
+                </li>
+              ))}
+            </ol>
+          </SectionUnitsDetails>
         ))}
-      </ol>
     </section>
   )
 }
