@@ -11,7 +11,9 @@ import { gradeCardSm2 } from '@/lib/study/polish-logic'
 import type { SectionState } from '@/components/Study/StudySection'
 import { ArtLecturePlayer } from './ArtLecturePlayer'
 import { readerText } from './readerText'
-import { diagramAlt, diagramStructure } from '@/lib/art/diagram-spec'
+import { stripProductionPhrases } from '@/lib/art/diagram-spec'
+import { buildDiagram, type Prim } from '@/lib/art/diagram-draw'
+import { matchArtImages } from '@/lib/art/figure-counts'
 
 /**
  * Art unit page: plain-English entry, cited study layer, visuals
@@ -141,95 +143,97 @@ function CitationLine({
 }
 
 /**
- * Original diagram, drawn from the visual's own authored spec:
- * labelled panels, an ordered step sequence, or a single labelled
- * description panel (see diagram-spec.ts). No generic stock
- * drawing is substituted, and the accessible name lists the same
- * labels the panels show. The caption states the teaching point.
+ * Original diagram, drawn from the visual's own authored spec by
+ * the schematic engine in diagram-draw.ts: the drawing shows the
+ * subject the spec names (perspective construction, colour
+ * solid, plan, timeline, …) with the spec's own labels. A spec
+ * that is only a checklist renders as a labelled study outline
+ * and is not counted as a diagram anywhere.
  */
-function DiagramGlyph({ label }: { label: string }) {
-  const t = label.toLowerCase()
-  const kind = /circle|sphere|wheel|round|ellipse|oval|disc|disk/.test(t)
-    ? 'circle'
-    : /layer|stack|strata|band|level|tier|ground|support|varnish|glaze/.test(t)
-      ? 'layers'
-      : /grid|weave|warp|weft|tile|mosaic|checker|draft/.test(t)
-        ? 'grid'
-        : /line|hatch|stroke|contour|edge|axis|path|route|flow|arrow/.test(t)
-          ? 'path'
-          : /plan|room|gallery|building|temple|church|city|house|tomb|frame|window|door|panel|screen/.test(t)
-            ? 'frame'
-            : /scale|bar|chart|graph|curve|value|tone|proportion|ratio/.test(t)
-              ? 'bars'
-              : 'mark'
-  return (
-    <svg className="art-diagram-glyph" viewBox="0 0 48 36" aria-hidden="true">
-      {kind === 'circle' && <circle cx={24} cy={18} r={13} className="art-diagram-shape" />}
-      {kind === 'layers' &&
-        [0, 1, 2].map((i) => (
-          <rect key={i} x={6} y={5 + i * 10} width={36} height={7} className="art-diagram-shape" />
-        ))}
-      {kind === 'grid' &&
-        [0, 1, 2].map((r) =>
-          [0, 1, 2].map((c) => (
-            <rect key={`${r}-${c}`} x={9 + c * 11} y={4 + r * 10} width={9} height={8} className="art-diagram-shape" />
-          )),
-        )}
-      {kind === 'path' && (
-        <>
-          <path d="M4 30 C16 8, 30 28, 42 8" className="art-diagram-stroke" fill="none" />
-          <circle cx={4} cy={30} r={3} className="art-diagram-dot" />
-          <circle cx={42} cy={8} r={3} className="art-diagram-dot" />
-        </>
-      )}
-      {kind === 'frame' && (
-        <>
-          <rect x={6} y={4} width={36} height={28} className="art-diagram-shape" />
-          <rect x={18} y={14} width={12} height={18} className="art-diagram-shape" />
-        </>
-      )}
-      {kind === 'bars' &&
-        [8, 16, 24].map((h, i) => (
-          <rect key={i} x={8 + i * 12} y={32 - h} width={8} height={h} className="art-diagram-shape" />
-        ))}
-      {kind === 'mark' && (
-        <>
-          <circle cx={16} cy={14} r={8} className="art-diagram-shape" />
-          <rect x={26} y={18} width={16} height={12} className="art-diagram-shape" />
-        </>
-      )}
-    </svg>
-  )
+function DiagramPrim({ prim }: { prim: Prim }) {
+  const common = {
+    className: prim.cls,
+    fill:
+      prim.fill ??
+      (prim.t === 'text' ||
+      (prim.cls ?? '').includes('art-svg-fill') ||
+      (prim.cls ?? '').includes('art-svg-soft')
+        ? undefined
+        : 'none'),
+    stroke: prim.stroke,
+    strokeWidth: prim.sw,
+    strokeDasharray: prim.dash,
+    opacity: prim.opacity,
+    transform: prim.rotate
+      ? `rotate(${prim.rotate} ${prim.cx ?? (prim.x ?? 0) + (prim.w ?? 0) / 2} ${prim.cy ?? (prim.y ?? 0) + (prim.h ?? 0) / 2})`
+      : undefined,
+  }
+  switch (prim.t) {
+    case 'rect':
+      return <rect x={prim.x} y={prim.y} width={prim.w} height={prim.h} rx={prim.round} {...common} />
+    case 'circle':
+      return <circle cx={prim.cx} cy={prim.cy} r={prim.r} {...common} />
+    case 'ellipse':
+      return <ellipse cx={prim.cx} cy={prim.cy} rx={prim.rx} ry={prim.ry} {...common} />
+    case 'line':
+      return <line x1={prim.x1} y1={prim.y1} x2={prim.x2} y2={prim.y2} {...common} />
+    case 'path':
+      return <path d={prim.d} {...common} />
+    case 'polygon':
+      return <polygon points={prim.points} {...common} />
+    case 'polyline':
+      return <polyline points={prim.points} {...common} fill="none" />
+    case 'text':
+      return (
+        <text
+          x={prim.x}
+          y={prim.y}
+          fontSize={prim.size ?? 13}
+          fontWeight={prim.weight}
+          textAnchor={prim.anchor ?? 'middle'}
+          {...common}
+        >
+          {prim.text}
+        </text>
+      )
+  }
 }
 
 function ArtDiagram({ visual }: { visual: ArtVisual }) {
-  const structure = diagramStructure(visual.spec)
-  const items = structure.items.map((item) => readerText(item)).filter(Boolean)
-  const alt = diagramAlt({ layout: structure.layout, items })
+  const built = buildDiagram(visual.spec)
+  const caption = stripProductionPhrases(readerText(visual.captionDraft))
+  const role = stripProductionPhrases(readerText(visual.role))
+  if (!built.drawn) {
+    return (
+      <figure className="art-figure art-figure-outline" data-diagram-kind="outline">
+        <p className="art-eyebrow">Study outline</p>
+        <ul className="art-outline-list">
+          {built.labels.map((label, i) => (
+            <li key={`${i}-${label}`}>{readerText(label)}</li>
+          ))}
+        </ul>
+        <figcaption>
+          {role && <span className="art-figure-role">{role}. </span>}
+          {caption}
+        </figcaption>
+      </figure>
+    )
+  }
   return (
-    <figure className="art-figure">
-      <div
-        className={`art-diagram art-diagram-${structure.layout}`}
+    <figure className="art-figure" data-diagram-kind={built.kind}>
+      <svg
+        className="art-diagram-svg"
+        viewBox={`0 0 ${built.width} ${built.height}`}
         role="img"
-        aria-label={alt}
+        aria-label={built.alt}
       >
-        {items.map((item, i) => (
-          <div className="art-diagram-panel" key={`${i}-${item}`}>
-            <DiagramGlyph label={item} />
-            <span className="art-diagram-panel-label">
-              {structure.layout === 'sequence' && (
-                <span className="art-diagram-step">{i + 1}. </span>
-              )}
-              {item}
-            </span>
-          </div>
+        {built.prims.map((prim, i) => (
+          <DiagramPrim key={i} prim={prim} />
         ))}
-      </div>
+      </svg>
       <figcaption>
-        <span className="art-figure-role">
-          {readerText(visual.role)}.
-        </span>{' '}
-        {readerText(visual.captionDraft)}
+        {role && <span className="art-figure-role">{role}. </span>}
+        {caption}
       </figcaption>
     </figure>
   )
@@ -246,6 +250,23 @@ function ArtImageFigure({ record }: { record: ArtImageRecord }) {
   const [failed, setFailed] = useState(false)
   const [zoomFailed, setZoomFailed] = useState(false)
   const [zoom, setZoom] = useState(false)
+  const frameRef = useRef<HTMLDivElement>(null)
+  const panRef = useRef<{ x: number; y: number; left: number; top: number } | null>(null)
+  const startPan = (e: React.PointerEvent) => {
+    const frame = frameRef.current
+    if (!frame) return
+    panRef.current = { x: e.clientX, y: e.clientY, left: frame.scrollLeft, top: frame.scrollTop }
+  }
+  const movePan = (e: React.PointerEvent) => {
+    const frame = frameRef.current
+    const pan = panRef.current
+    if (!frame || !pan) return
+    frame.scrollLeft = pan.left - (e.clientX - pan.x)
+    frame.scrollTop = pan.top - (e.clientY - pan.y)
+  }
+  const endPan = () => {
+    panRef.current = null
+  }
   const { work } = record
   return (
     <figure className="art-figure">
@@ -268,14 +289,26 @@ function ArtImageFigure({ record }: { record: ArtImageRecord }) {
       ) : (
         // Plain <img>: derivatives are served by /api/art-image from
         // private R2; next/image optimization is not used for them.
-        // eslint-disable-next-line @next/next/no-img-element
-        <img
-          className="art-image"
-          src={artImageUrl(record.id, zoom ? 'zoom' : 'display')}
-          alt={readerText(record.text.altText)}
-          loading="lazy"
-          onError={() => (zoom ? setZoomFailed(true) : setFailed(true))}
-        />
+        // Zoom renders the larger derivative at 200% inside a
+        // scrollable, drag-to-pan frame so it visibly enlarges.
+        <div
+          className={zoom ? 'art-image-frame art-image-frame-zoomed' : 'art-image-frame'}
+          ref={frameRef}
+          onPointerDown={zoom ? startPan : undefined}
+          onPointerMove={zoom ? movePan : undefined}
+          onPointerUp={zoom ? endPan : undefined}
+          onPointerLeave={zoom ? endPan : undefined}
+        >
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            className={zoom ? 'art-image art-image-zoomed' : 'art-image'}
+            src={artImageUrl(record.id, zoom ? 'zoom' : 'display')}
+            alt={readerText(record.text.altText)}
+            loading="lazy"
+            draggable={false}
+            onError={() => (zoom ? setZoomFailed(true) : setFailed(true))}
+          />
+        </div>
       )}
       {zoomFailed && (
         <p className="art-meta">The larger view could not be loaded.</p>
@@ -693,24 +726,10 @@ export function ArtUnitPage(props: ArtUnitPageProps) {
   // surviving record in a removed record's slot. Records matching
   // no visual render after the visuals; unmatched image visuals
   // render their text-only panel.
-  const normalizeCaption = (text: string) =>
-    text.toLowerCase().replace(/\s+/g, ' ').trim().replace(/\.$/, '')
-  const imageByVisual = new Map<number, ArtImageRecord>()
-  const unassignedImages: ArtImageRecord[] = []
-  for (const record of images) {
-    const caption = normalizeCaption(record.text.caption)
-    const visualIndex = unit.visuals.findIndex(
-      (visual, i) =>
-        visual.kind === 'image' &&
-        !imageByVisual.has(i) &&
-        caption.length > 0 &&
-        normalizeCaption(visual.captionDraft).length > 0 &&
-        (normalizeCaption(visual.captionDraft).includes(caption) ||
-          caption.includes(normalizeCaption(visual.captionDraft))),
-    )
-    if (visualIndex >= 0) imageByVisual.set(visualIndex, record)
-    else unassignedImages.push(record)
-  }
+  const { imageByVisual, unassigned: unassignedImages } = matchArtImages(
+    unit.visuals,
+    images,
+  )
 
   return (
     <main className="art-page">

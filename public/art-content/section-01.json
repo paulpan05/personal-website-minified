@@ -344,7 +344,7 @@
      "Judgment states its criteria explicitly",
      "Unsettled questions name the outside evidence that would be needed"
     ],
-    "modelAnswer": "Model outline: inventory by region (edges, center, ground); relational notes (repeats, contrasts, eye path); two inferences each tied to named observations; one judgment with criteria stated; three open questions with evidence types (document, material test, context)."
+    "modelAnswer": "Worked example — one acceptable response, not the only one. It meets the outcome: sustain a 10-minute looking protocol and separate observation, inference, and judgment in writing. It answers the task as set: Run the full ten-minute protocol on the work reproduced in this unit's visuals: Katsushika Hokusai, Under the Wave off Kanagawa (The Great Wave), 1830/33, colour woodblock print, Art Institute of Chicago, linked in the materials below.\n\nOn why first impressions mislead: Viewers form a gist of a scene very fast, then sample details selectively; a timed protocol counteracts that sampling bias by forcing coverage of edges, ground, and minor passages. On the ten-minute protocol: Minutes 0-3, inventory: list visible elements (line, shape, color, value, texture, scale relations) with locations, using no meaning words such as sad, holy, or primitive. On observation, inference, judgment: Observation: a statement another viewer can verify by pointing (the figure's hand overlaps the frame edge). Inference: a claim drawn from observations (the overlap suggests the figure presses toward the viewer).\n\nThe response itself runs in this order: inventory by region (edges, center, ground); relational notes (repeats, contrasts, eye path); two inferences each tied to named observations; one judgment with criteria stated; three open questions with evidence types (document, material test, context). Each claim is tied to something named in the materials or observed in the work, and inference is labelled as inference where it goes beyond observation.\n\nChecked against the rubric, it shows: (1) observation column contains only pointable statements, checked line by line; (2) edges, ground, and minor passages are covered, not only the center; (3) every inference cites the observation(s) it rests on; (4) judgment states its criteria explicitly; (5) unsettled questions name the outside evidence that would be needed. It closes by naming one limit — what the supplied evidence cannot settle — and the next evidence that would be needed. A response that only lists headings, without the observations and checks above, does not yet meet the rubric."
    },
    "lecture": {
     "shortBeats": [
@@ -1136,10 +1136,10 @@
     },
     {
      "kind": "image",
-     "spec": "One example per region: East Asian ink work, Islamic calligraphic panel, West African incised carving.",
-     "role": "Compares line systems globally",
-     "altDraft": "Three artworks side by side: ink painting, calligraphic panel, and incised carving.",
-     "captionDraft": "Same element, three systems: brush, writing, and groove.",
+     "spec": "Mitsui Shinna, Chinese Poems and Calligraphy, 1779, six-panel folding screen, ink on paper, Metropolitan Museum of Art 2020.171. One calligraphic work.",
+     "role": "line systems compared in text; calligraphy pictured",
+     "altDraft": "Six-panel folding screen covered in bold black calligraphy columns of varying size on pale paper.",
+     "captionDraft": "One line system pictured: Mitsui Shinna, Chinese Poems and Calligraphy (1779) — brush line as writing. Incised groove and other systems are compared in the study text, not pictured here.",
      "imageQuery": "Met Open Access ink painting calligraphy carved wood",
      "rightsNote": "Show only a public-domain or CC0 image of this subject (One example per region: East Asian ink work, Islamic calligraphic panel, West African incised carving) whose holder record confirms that status; a cleared license does not by itself settle sacred, restricted, or contested-provenance questions.",
      "auditNotes": "Selection: holder-verified CC0/public-domain image only; verify license per image before publication. Protocol/provenance screen required; if no image clears both license and protocol, omit it or use a diagram or describe-and-link treatment with a new caption. This subject can involve sacred, royal, funerary, or contested-provenance material: specific community guidance and provenance govern, and provenance belongs in the caption where relevant."
@@ -1340,7 +1340,7 @@
      "No system is called advanced, crude, or primitive",
      "One sentence per work states what its line system optimizes"
     ],
-    "modelAnswer": "Model outline: ink work (calligraphic + contour, brush loading visible in dry passages); calligraphic panel (line as text and ornament, scale rhythm); carving (incised pattern, light in grooves, identity marks); closing comparison of purposes."
+    "modelAnswer": "Worked example — one acceptable response, not the only one. It meets the outcome: identify line functions (contour, hatching, calligraphic, implied) across drawing, painting, and carving. It answers the task as set: Take the three described works in the materials below.\n\nOn four line functions: Contour defines boundaries; a contour that varies in weight can also suggest turning form, weight, and emphasis. On line by medium: Brush and ink (East Asia): a loaded brush makes line width, dryness, and texture vary within one stroke; Xie He's 'bone method' in using the brush made line quality a criterion of painting itself. On gesture and the trace of making: Gesture line prioritizes movement and energy over closed contour; Arnheim treats such dynamics as perceived forces, not decoration.\n\nThe response itself runs in this order: ink work (calligraphic + contour, brush loading visible in dry passages); calligraphic panel (line as text and ornament, scale rhythm); carving (incised pattern, light in grooves, identity marks); closing comparison of purposes. Each claim is tied to something named in the materials or observed in the work, and inference is labelled as inference where it goes beyond observation.\n\nChecked against the rubric, it shows: (1) each analysis names at least two line functions with locations; (2) medium/tool is stated and tied to a visible effect; (3) descriptors are precise (swelling, dense, broken), not vague (nice, rough style); (4) no system is called advanced, crude, or primitive; (5) one sentence per work states what its line system optimizes. It closes by naming one limit — what the supplied evidence cannot settle — and the next evidence that would be needed. A response that only lists headings, without the observations and checks above, does not yet meet the rubric."
    },
    "lecture": {
     "shortBeats": [
@@ -1968,7 +1968,7 @@
    "section": 1,
    "title": "Shape, Form, Volume, Mass, Negative Space",
    "hours": 3,
-   "accelerated": false,
+   "accelerated": true,
    "prerequisites": [
     "slow-looking"
    ],
@@ -2350,7 +2350,7 @@
      "Viewing conditions stated and used in at least one claim",
      "No tradition treated as the norm for the others"
     ],
-    "modelAnswer": "Model outline: screen (flat shapes, emptiness as form-carrier); tile panel (all-over pattern, dissolved hierarchy); bronze head (real form, cast mass, frontal viewing); comparison of what 'form' means in each."
+    "modelAnswer": "Worked example — one acceptable response, not the only one. It meets the outcome: analyze 2D shape versus 3D form and figure/ground reversal in flat and sculptural work. It answers the task as set: Using the three described works in the materials below, map each work's flat shapes, mark which stand for form and by what cues, sketch the negative shapes, and note viewing conditions (still/moving, inside/outside, scale).\n\nOn shape versus form: Shape is a bounded two-dimensional area; form is three-dimensional volume, real in sculpture and architecture, suggested in painting and print. On volume, mass, and light: Volume is occupied or enclosed space; mass is perceived solidity and weight, which materials and surface can exaggerate or undercut. On negative space and figure-ground: Figure-ground organization is a basic perceptual act: the visual system assigns some areas as object and others as background, and artists can make that assignment unstable.\n\nThe response itself runs in this order: screen (flat shapes, emptiness as form-carrier); tile panel (all-over pattern, dissolved hierarchy); bronze head (real form, cast mass, frontal viewing); comparison of what 'form' means in each. Each claim is tied to something named in the materials or observed in the work, and inference is labelled as inference where it goes beyond observation.\n\nChecked against the rubric, it shows: (1) shape map and negative-shape sketch included for each work; (2) form cues named per work (modeling, casting, pattern, emptiness); (3) mass claims tied to material, not size alone; (4) viewing conditions stated and used in at least one claim; (5) no tradition treated as the norm for the others. It closes by naming one limit — what the supplied evidence cannot settle — and the next evidence that would be needed. A response that only lists headings, without the observations and checks above, does not yet meet the rubric."
    },
    "lecture": {
     "shortBeats": [
@@ -3183,10 +3183,10 @@
     },
     {
      "kind": "image",
-     "spec": "Baroque tenebrist painting, Japanese woodblock print, Persian/Mughal miniature.",
-     "role": "Regional system comparison",
-     "altDraft": "A dark Baroque painting, a flat-color woodblock print, and a miniature painting.",
-     "captionDraft": "Value systems across Europe, East Asia, and West/South Asia.",
+     "spec": "Rembrandt van Rijn, Self-Portrait, 1660, oil on canvas, Metropolitan Museum of Art 14.40.618. One tenebrist painting.",
+     "role": "value systems compared in text; tenebrism pictured",
+     "altDraft": "Older man in a dark beret and brown coat emerges from deep shadow, face lit from one side.",
+     "captionDraft": "One value system pictured: Rembrandt, Self-Portrait (1660) — tenebrist modelling, face lit out of deep shadow. East Asian and West/South Asian value systems are compared in the study text, not pictured here.",
      "imageQuery": "Met Open Access Caravaggio follower woodblock print miniature painting",
      "rightsNote": "Show only a public-domain or CC0 image of this subject (Baroque tenebrist painting, Japanese woodblock print, Persian/Mughal miniature) whose holder record confirms that status; a cleared license does not by itself settle sacred, restricted, or contested-provenance questions.",
      "auditNotes": "Selection: holder-verified CC0/public-domain image only; verify license per image before publication. Protocol/provenance screen required; if no image clears both license and protocol, omit it or use a diagram or describe-and-link treatment with a new caption. This subject can involve sacred, royal, funerary, or contested-provenance material: specific community guidance and provenance govern, and provenance belongs in the caption where relevant."
@@ -3382,7 +3382,7 @@
      "System named per work before any judgment",
      "Attention argument cites map evidence, not taste"
     ],
-    "modelAnswer": "Model outline: tenebrist map (dark dominant, lit accent at narrative point); print map (balanced flat masses, edge separation); miniature map (even mid-values, legibility); comparison of attention paths."
+    "modelAnswer": "Worked example — one acceptable response, not the only one. It meets the outcome: map a work's value structure and distinguish chiaroscuro, tenebrism, and flat-value systems. It answers the task as set: Make 3-tone value maps of the three described works in the materials below.\n\nOn value as structure: Value is lightness independent of hue; Arnheim treats light-dark organization as a primary carrier of balance, depth, and expression. On chiaroscuro and tenebrism: Chiaroscuro models volume through graded light-to-shadow transitions under an implied light source, developed in Renaissance and Baroque European painting. On flat-value systems: Japanese woodblock prints (East Asia) use flat, even tone areas with sharp boundaries; value separates shapes rather than modeling roundness.\n\nThe response itself runs in this order: tenebrist map (dark dominant, lit accent at narrative point); print map (balanced flat masses, edge separation); miniature map (even mid-values, legibility); comparison of attention paths. Each claim is tied to something named in the materials or observed in the work, and inference is labelled as inference where it goes beyond observation.\n\nChecked against the rubric, it shows: (1) maps use only 3 tones with legend and proportions estimated; (2) extremes located precisely (not 'in the middle' without reference); (3) transition type (gradual/abrupt) evidenced from the image; (4) system named per work before any judgment; (5) attention argument cites map evidence, not taste. It closes by naming one limit — what the supplied evidence cannot settle — and the next evidence that would be needed. A response that only lists headings, without the observations and checks above, does not yet meet the rubric."
    },
    "lecture": {
     "shortBeats": [
@@ -4052,13 +4052,13 @@
     "value-and-light"
    ],
    "outcome": "Use Munsell/CIE vocabulary precisely and explain why artist wheels differ from color science.",
-   "entry": "Color words in everyday speech are loose. Red can mean a pale pink, a deep maroon, or a blazing scarlet, and those behave very differently in a picture. Precise color talk separates three qualities. Hue is the family name: red, yellow, green, blue, purple. Value, which you met in the last unit, is lightness: how pale or dark the color is. Chroma, also called saturation or intensity, is purity: how vivid the color is compared with a gray of the same lightness. A scarlet and a brick red may share a hue, but they differ in chroma. A pink and a maroon may share a hue, but they differ in value. With those three terms you can describe any color exactly enough for another person to find it. Systems organize these qualities. The Munsell system, built from careful visual matching, arranges color chips by hue, value, and chroma in a three-dimensional solid; a notation like 5R 4/14 names one specific color. Modern color science goes further: CIE systems measure color from light itself, so colors can be specified for screens, printing, and lighting in ways that hold across devices. Artist color wheels are different tools. The familiar red-yellow-blue wheel is a teaching device for mixing paint, rooted in older theory. It is useful in the studio and wrong as physics: light mixes differently from pigment, and no three paints mix every color. Knowing which system a claim belongs to prevents a common confusion: treating a studio rule of thumb as a law of vision.",
+   "entry": "Color words in everyday speech are loose. Red can mean a pale pink, a deep maroon, or a blazing scarlet, and those behave very differently in a picture. Precise color talk separates three qualities. Hue is the family name: red, yellow, green, blue, purple. Value, which you met in the last unit, is lightness: how pale or dark the color is. Chroma is purity measured against a gray of the same lightness: how far the color stands from that gray. Saturation is a related but different quantity — vividness judged against the brightness of a similarly illuminated white — and intensity is loose studio speech for either; the three words are not interchangeable in precise work. A scarlet and a brick red may share a hue, but they differ in chroma. A pink and a maroon may share a hue, but they differ in value. With those three terms you can describe any color exactly enough for another person to find it. Systems organize these qualities. The Munsell system, built from careful visual matching, arranges color chips by hue, value, and chroma in a three-dimensional solid; a notation like 5R 4/14 names one specific color. Modern color science goes further: CIE systems measure color from light itself, so colors can be specified for screens, printing, and lighting in ways that hold across devices. Artist color wheels are different tools. The familiar red-yellow-blue wheel is a teaching device for mixing paint, rooted in older theory. It is useful in the studio and wrong as physics: light mixes differently from pigment, and no three paints mix every color. Knowing which system a claim belongs to prevents a common confusion: treating a studio rule of thumb as a law of vision.",
    "study": [
     {
      "heading": "Three qualities of color",
      "bullets": [
       {
-       "text": "Hue, value (lightness), and chroma (purity/saturation) are independent dimensions; changing one need not change the others.",
+       "text": "Hue, value (lightness), and chroma (distance from a gray of the same lightness; saturation, judged against white, is a different quantity) are independent dimensions; changing one need not change the others.",
        "sourceRefs": [
         {
          "source": "fairchild-2013",
@@ -4317,7 +4317,7 @@
      "options": [
       "Hue family",
       "Value, or lightness",
-      "Chroma, or saturation",
+      "Chroma, or distance from gray",
       "Warm-cool temperature balance"
      ],
      "answerIndex": 1,
@@ -4425,7 +4425,7 @@
      "At least one metamerism or screen-gamut caution applied concretely",
      "No studio-wheel rule presented as a law of vision"
     ],
-    "modelAnswer": "Model outline: six entries in a table; one high-chroma blue (material note), one low-value red, one near-neutral; closing note on screen limits and naming ambiguity."
+    "modelAnswer": "Worked example — one acceptable response, not the only one. It meets the outcome: use Munsell/CIE vocabulary precisely and explain why artist wheels differ from color science. It answers the task as set: Pick the six colors listed in the materials below.\n\nOn three qualities of color: Hue, value (lightness), and chroma (distance from a gray of the same lightness; saturation, judged against white, is a different quantity) are independent dimensions; changing one need not change the others. On munsell: color as an ordered solid: Munsell notation (hue value/chroma, e.g. 5R 4/14) locates a color in a perceptually ordered solid built from visual matching experiments. On cIE: color measured from light: CIE colorimetry specifies color from measured light and standard observer functions, enabling device-independent specification for screens and print.\n\nThe response itself runs in this order: six entries in a table; one high-chroma blue (material note), one low-value red, one near-neutral; closing note on screen limits and naming ambiguity. Each claim is tied to something named in the materials or observed in the work, and inference is labelled as inference where it goes beyond observation.\n\nChecked against the rubric, it shows: (1) hue, value, and chroma stated separately for all six colors; (2) notation format correct (hue value/chroma); (3) material claims labeled as known, probable, or unknown; (4) at least one metamerism or screen-gamut caution applied concretely; (5) no studio-wheel rule presented as a law of vision. It closes by naming one limit — what the supplied evidence cannot settle — and the next evidence that would be needed. A response that only lists headings, without the observations and checks above, does not yet meet the rubric."
    },
    "lecture": {
     "shortBeats": [
@@ -4465,7 +4465,7 @@
     "deepScript": [
      {
       "beat": "Slide: loose color words; why precision matters.",
-      "narration": "Begin with loose color words. By the end of this unit you should be able to use Munsell or CIE vocabulary precisely and explain why artist wheels differ from color science. Color words in everyday speech are loose. Hue, value (lightness), and chroma (purity or saturation) are independent dimensions; changing one need not change the others. Chroma, also called saturation or intensity, is purity: how vivid the color is compared with a gray of the same lightness. Test yourself: Read Munsell notation 5R 4/14. Hue 5R, value 4, chroma 14: one located color in the ordered solid. Red can mean a pale pink, a deep maroon, or a blazing scarlet, and those behave very differently in a picture.",
+      "narration": "Begin with loose color words. By the end of this unit you should be able to use Munsell or CIE vocabulary precisely and explain why artist wheels differ from color science. Color words in everyday speech are loose. Hue, value (lightness), and chroma (purity or saturation) are independent dimensions; changing one need not change the others. Chroma is purity measured against a gray of the same lightness; saturation, judged against white, is a different quantity, and intensity is loose studio speech for either. Test yourself: Read Munsell notation 5R 4/14. Hue 5R, value 4, chroma 14: one located color in the ordered solid. Red can mean a pale pink, a deep maroon, or a blazing scarlet, and those behave very differently in a picture.",
       "slideTitle": "Loose Color Words",
       "slideBullets": [
        "Hue, value (lightness), and chroma (purity or saturation) are independent dimensions; changing one…",
@@ -4903,7 +4903,7 @@
     "shortScript": [
      {
       "beat": "Slide: three qualities; separate hue, value, chroma.",
-      "narration": "Give three qualities a full minute of attention. By the end of this unit you should be able to use Munsell or CIE vocabulary precisely and explain why artist wheels differ from color science. Color words in everyday speech are loose. Hue, value (lightness), and chroma (purity or saturation) are independent dimensions; changing one need not change the others. Chroma, also called saturation or intensity, is purity: how vivid the color is compared with a gray of the same lightness. Look at the image: hue around, value vertical, chroma outward: the Munsell solid. Precise color talk separates three qualities. Test yourself: Name color's three qualities. Hue (family), value (lightness), chroma (purity versus gray of same lightness). Keep the claim and the evidence for three qualities side by side.",
+      "narration": "Give three qualities a full minute of attention. By the end of this unit you should be able to use Munsell or CIE vocabulary precisely and explain why artist wheels differ from color science. Color words in everyday speech are loose. Hue, value (lightness), and chroma (purity or saturation) are independent dimensions; changing one need not change the others. Chroma is purity measured against a gray of the same lightness; saturation, judged against white, is a different quantity, and intensity is loose studio speech for either. Look at the image: hue around, value vertical, chroma outward: the Munsell solid. Precise color talk separates three qualities. Test yourself: Name color's three qualities. Hue (family), value (lightness), chroma (purity versus gray of same lightness). Keep the claim and the evidence for three qualities side by side.",
       "slideTitle": "Three Qualities",
       "slideBullets": [
        "Hue, value (lightness), and chroma (purity or saturation) are independent dimensions; changing one…",
@@ -5077,7 +5077,7 @@
    "section": 1,
    "title": "Color II: Interaction, Harmony, Optical Effect",
    "hours": 3,
-   "accelerated": false,
+   "accelerated": true,
    "prerequisites": [
     "color-systems"
    ],
@@ -5250,10 +5250,10 @@
     },
     {
      "kind": "image",
-     "spec": "Divisionist painting detail, Islamic tile panel, Asante kente cloth.",
-     "role": "Optical mixture and convention across regions",
-     "altDraft": "A dotted painting detail, a tile panel, and a woven cloth with bold color bands.",
-     "captionDraft": "Optical blending and conventional palettes in three traditions.",
+     "spec": "Georges Seurat, Gray Weather, Grande Jatte, ca. 1886-88, oil on canvas, Metropolitan Museum of Art 2002.62.3. One divisionist painting.",
+     "role": "optical mixture pictured; conventions compared in text",
+     "altDraft": "Riverbank with moored boats and trees rendered in small separate dots of muted color under gray light.",
+     "captionDraft": "One tradition pictured: Seurat, Gray Weather, Grande Jatte (ca. 1886-88) — optical blending from separate touches. Conventional palettes in other traditions are compared in the study text, not pictured here.",
      "imageQuery": "Met Open Access Divisionist painting tile panel kente cloth",
      "rightsNote": "Show only a public-domain or CC0 image of this subject (Divisionist painting detail, Islamic tile panel, Asante kente cloth) whose holder record confirms that status; a cleared license does not by itself settle sacred, restricted, or contested-provenance questions.",
      "auditNotes": "Selection: holder-verified CC0/public-domain image only; verify license per image before publication. Protocol/provenance screen required; if no image clears both license and protocol, omit it or use a diagram or describe-and-link treatment with a new caption. This subject can involve sacred, royal, funerary, or contested-provenance material: specific community guidance and provenance govern, and provenance belongs in the caption where relevant."
@@ -5435,7 +5435,7 @@
      "Harmony claims labeled tendency or convention, not law",
      "Screen/print limits stated for the actual viewing conditions"
     ],
-    "modelAnswer": "Model outline: gray-on-ground prediction; complement adjacency in tile or cloth; optical mixture at two distances; limits note (uncalibrated screen, gamut, lighting)."
+    "modelAnswer": "Worked example — one acceptable response, not the only one. It meets the outcome: predict simultaneous-contrast/relativity effects (Albers) and state screen-reproduction limits. It answers the task as set: Using the three adjacency tests in the materials below, predict each interaction effect before reading the observed result: cover the right-hand column, state the adjacency and your predicted shift, then check.\n\nOn relativity: Albers' core claim: Albers' Interaction of Color demonstrates that color appearance is relative to surround, size, and adjacency; identical samples can look different and different samples can match. On harmony as convention: Complementary adjacency intensifies both colors; analogous adjacency unifies; these are reliable tendencies, not guarantees of quality. On optical mixture and vibration: Optical mixture: small separate touches blend at viewing distance, exploited by Divisionist painters (Europe), mosaicists (Byzantium, Islamic world), and textile weavers using shot color (South and West Asia).\n\nThe response itself runs in this order: gray-on-ground prediction; complement adjacency in tile or cloth; optical mixture at two distances; limits note (uncalibrated screen, gamut, lighting). Each claim is tied to something named in the materials or observed in the work, and inference is labelled as inference where it goes beyond observation.\n\nChecked against the rubric, it shows: (1) three predictions written before observation, each naming adjacency pair; (2) predicted direction of shift stated (lighter/darker, hue lean); (3) observed result compared honestly, including failed predictions; (4) harmony claims labeled tendency or convention, not law; (5) screen/print limits stated for the actual viewing conditions. It closes by naming one limit — what the supplied evidence cannot settle — and the next evidence that would be needed. A response that only lists headings, without the observations and checks above, does not yet meet the rubric."
    },
    "lecture": {
     "shortBeats": [
@@ -6070,7 +6070,7 @@
    "section": 1,
    "title": "Texture, Pattern, Ornament, Repetition",
    "hours": 3,
-   "accelerated": false,
+   "accelerated": true,
    "prerequisites": [
     "line-mark-contour-gesture"
    ],
@@ -6247,10 +6247,10 @@
     },
     {
      "kind": "image",
-     "spec": "Islamic geometric tile panel, Chinese bronze with taotie, Andean textile.",
-     "role": "Pattern systems across regions",
-     "altDraft": "A star-pattern tile panel, a patterned bronze vessel, and a stepped-motif textile.",
-     "captionDraft": "Geometry, cast motif, and woven structure: three pattern logics.",
+     "spec": "Spanish Tile, Geometric Design, 16th century, earthenware and glaze, Metropolitan Museum of Art 32.64.59d. One glazed tile.",
+     "role": "pattern logics compared in text; geometric tile pictured",
+     "altDraft": "Square glazed tile with a blue and ochre floral medallion inside a worn circular border.",
+     "captionDraft": "One pattern logic pictured: a Spanish geometric tile (16th century) — geometry repeated in glaze. Cast motif and woven structure are compared in the study text, not pictured here.",
      "imageQuery": "Met Open Access Islamic tile bronze vessel Andean textile",
      "rightsNote": "Show only a public-domain or CC0 image of this subject (Islamic geometric tile panel, Chinese bronze with taotie, Andean textile) whose holder record confirms that status; a cleared license does not by itself settle sacred, restricted, or contested-provenance questions.",
      "auditNotes": "Selection: holder-verified CC0/public-domain image only; verify license per image before publication. Protocol/provenance screen required; if no image clears both license and protocol, omit it or use a diagram or describe-and-link treatment with a new caption. This subject can involve sacred, royal, funerary, or contested-provenance material: specific community guidance and provenance govern, and provenance belongs in the caption where relevant."
@@ -6431,7 +6431,7 @@
      "Function claim (unify/identify/monumentalize) argued, not asserted",
      "No 'mere decoration' or ranking language"
     ],
-    "modelAnswer": "Model outline: tile (rotation/reflection star system, corner cuts); bronze (mirrored taotie, cast actual texture); textile (stepped translation, loom constraint); comparison of pattern logics."
+    "modelAnswer": "Worked example — one acceptable response, not the only one. It meets the outcome: distinguish actual versus depicted texture and analyze pattern systems including Islamic geometric ornament. It answers the task as set: Analyze pattern in the three described works in the materials below: sketch the motif unit, name repeat operations, describe edge/corner behavior, classify texture as actual or depicted, and state one job repetition does in each work.\n\nOn actual versus depicted texture: Actual texture is the material's real surface (rough stone, woven fiber, cast bronze skin); depicted texture imitates a surface in another medium. On pattern systems: unit and rule: Pattern analysis identifies the motif unit, the repeat operations (translation, rotation, reflection, glide), and edge/corner solutions. On ornament and the modern argument: Gonzalez argues Islamic ornament is a mode of aesthetic and theological thought, not filler where images are absent; aniconism itself varies by region, period, and setting.\n\nThe response itself runs in this order: tile (rotation/reflection star system, corner cuts); bronze (mirrored taotie, cast actual texture); textile (stepped translation, loom constraint); comparison of pattern logics. Each claim is tied to something named in the materials or observed in the work, and inference is labelled as inference where it goes beyond observation.\n\nChecked against the rubric, it shows: (1) motif unit sketch and repeat operations named per work; (2) edge/corner behavior described from the image; (3) texture classified with material evidence; (4) function claim (unify/identify/monumentalize) argued, not asserted; (5) no 'mere decoration' or ranking language. It closes by naming one limit — what the supplied evidence cannot settle — and the next evidence that would be needed. A response that only lists headings, without the observations and checks above, does not yet meet the rubric."
    },
    "lecture": {
     "shortBeats": [
@@ -7407,7 +7407,7 @@
      "Proportion judged against the work's own canon where known",
      "Meaning argument corroborated by convention/context, not geometry alone"
     ],
-    "modelAnswer": "Model outline: relief (axial symmetry, hierarchical scale, frontal address); screen (offset cluster versus emptiness, diagonal eye path); comparison of stability versus movement."
+    "modelAnswer": "Worked example — one acceptable response, not the only one. It meets the outcome: diagram a composition's armature and argue how scale/proportion produce meaning. It answers the task as set: Diagram the armature of the two described works in the materials below (one symmetrical/hierarchical, one asymmetrical).\n\nOn balance and visual weight: Arnheim treats balance as distribution of perceived forces around a center; weight depends on size, value, color intensity, and position, not area alone. On rhythm and movement: Rhythm is patterned repetition that creates tempo for the eye; architecture achieves it with bays, arches, and columns in sequence. On scale and hierarchy: Hierarchical scale sizes figures by importance rather than optical consistency, as in Egyptian royal figures, medieval donor portraits, and Mughal court scenes.\n\nThe response itself runs in this order: relief (axial symmetry, hierarchical scale, frontal address); screen (offset cluster versus emptiness, diagonal eye path); comparison of stability versus movement. Each claim is tied to something named in the materials or observed in the work, and inference is labelled as inference where it goes beyond observation.\n\nChecked against the rubric, it shows: (1) armature tracings abstract and legible, with axes/diagonals labeled; (2) eye entry/rest/exit marked and justified by salience; (3) scale reference stated for every scale claim; (4) proportion judged against the work's own canon where known; (5) meaning argument corroborated by convention/context, not geometry alone. It closes by naming one limit — what the supplied evidence cannot settle — and the next evidence that would be needed. A response that only lists headings, without the observations and checks above, does not yet meet the rubric."
    },
    "lecture": {
     "shortBeats": [
@@ -8169,10 +8169,10 @@
     },
     {
      "kind": "image",
-     "spec": "Renaissance perspective interior, Chinese landscape handscroll section, Egyptian register painting.",
-     "role": "Regional exemplars",
-     "altDraft": "A perspective interior, a misty landscape scroll section, and a banded register painting.",
-     "captionDraft": "Window, journey, and register: three viewer positions.",
+     "spec": "Huang Yue, River and Landscape, handscroll, ink on paper, Metropolitan Museum of Art. One handscroll landscape.",
+     "role": "viewer positions compared in text; handscroll pictured",
+     "altDraft": "Very wide ink handscroll landscape of river, banks, and distant hills in fine monochrome line.",
+     "captionDraft": "One viewer position pictured: Huang Yue, River and Landscape, a handscroll unrolled in sequence — the journey position. Window perspective and stacked registers are compared in the study text, not pictured here.",
      "imageQuery": "Met Open Access Renaissance interior Chinese landscape Egyptian painting",
      "rightsNote": "Show only a public-domain or CC0 image of this subject (Renaissance perspective interior, Chinese landscape handscroll section, Egyptian register painting) whose holder record confirms that status; a cleared license does not by itself settle sacred, restricted, or contested-provenance questions.",
      "auditNotes": "Selection: holder-verified CC0/public-domain image only; verify license per image before publication. Protocol/provenance screen required; if no image clears both license and protocol, omit it or use a diagram or describe-and-link treatment with a new caption. This subject can involve sacred, royal, funerary, or contested-provenance material: specific community guidance and provenance govern, and provenance belongs in the caption where relevant."
@@ -8359,7 +8359,7 @@
      "Gain and sacrifice stated per system",
      "No progress/ranking language; mixtures noted where present"
     ],
-    "modelAnswer": "Model outline: interior (fixed viewpoint, measurable recession, single-moment sacrifice); scroll (traveling viewpoint, sequential legibility); registers (rank/order legibility, optical depth sacrificed); comparison of viewer roles."
+    "modelAnswer": "Worked example — one acceptable response, not the only one. It meets the outcome: compare linear, atmospheric, isometric/axonometric, stacked-register, and handscroll space without ranking them as progress. It answers the task as set: Take the three described works in the materials below.\n\nOn linear perspective: Linear perspective constructs measurable recession from a single stationary viewpoint, demonstrated by Brunelleschi and codified in writing by Alberti in fifteenth-century Italy. On atmospheric and ink space: Atmospheric perspective grades color, contrast, and detail with distance; Chinese shan shui landscape uses ink tonality and mist voids to structure vast space. On parallel projection and registers: Isometric/axonometric projection preserves parallel lines and constant scale, suiting architectural drawing and East Asian depictions of buildings and cities.\n\nThe response itself runs in this order: interior (fixed viewpoint, measurable recession, single-moment sacrifice); scroll (traveling viewpoint, sequential legibility); registers (rank/order legibility, optical depth sacrificed); comparison of viewer roles. Each claim is tied to something named in the materials or observed in the work, and inference is labelled as inference where it goes beyond observation.\n\nChecked against the rubric, it shows: (1) system named with construction evidence (convergence, bands, mist, sequence); (2) implied viewer position stated per work; (3) abstract construction diagram included; (4) gain and sacrifice stated per system; (5) no progress/ranking language; mixtures noted where present. It closes by naming one limit — what the supplied evidence cannot settle — and the next evidence that would be needed. A response that only lists headings, without the observations and checks above, does not yet meet the rubric."
    },
    "lecture": {
     "shortBeats": [
@@ -9018,7 +9018,7 @@
    "section": 1,
    "title": "Figure, Portrait, Body, Gaze",
    "hours": 3,
-   "accelerated": false,
+   "accelerated": true,
    "prerequisites": [
     "slow-looking"
    ],
@@ -9189,10 +9189,10 @@
     },
     {
      "kind": "image",
-     "spec": "Roman veristic portrait, Byzantine icon, Chinese ancestor portrait or Benin head.",
-     "role": "Likeness versus idealization across regions",
-     "altDraft": "A wrinkled Roman portrait bust, a frontal icon, and a formal ancestor portrait.",
-     "captionDraft": "Specific age, sacred frontality, lineage formality: three portrait logics.",
+     "spec": "Ancient Egyptian, Head of an Official, Middle Kingdom, Dynasty 13 (about 1773-1650 BCE), granite, Art Institute of Chicago. One portrait head.",
+     "role": "likeness versus idealization: one portrait head pictured",
+     "altDraft": "Dark granite head wearing a striped nemes headdress, calm symmetrical face, against a pale ground.",
+     "captionDraft": "One portrait logic pictured: an Ancient Egyptian granite Head of an Official (Dynasty 13), specific age held inside formal, symmetrical presentation. Sacred frontality and lineage formality are compared in the study text, not pictured here.",
      "imageQuery": "Met Open Access Roman portrait Byzantine icon ancestor portrait",
      "rightsNote": "Show only a public-domain or CC0 image of this subject (Roman veristic portrait, Byzantine icon, Chinese ancestor portrait or Benin head) whose holder record confirms that status; a cleared license does not by itself settle sacred, restricted, or contested-provenance questions.",
      "auditNotes": "Selection: holder-verified CC0/public-domain image only; verify license per image before publication. Protocol/provenance screen required; if no image clears both license and protocol, omit it or use a diagram or describe-and-link treatment with a new caption. This subject can involve sacred, royal, funerary, or contested-provenance material: specific community guidance and provenance govern, and provenance belongs in the caption where relevant."
@@ -9378,7 +9378,7 @@
      "Attributed frameworks (Berger, gaze criticism) labeled as such",
      "Misreading paragraph identifies the imported assumption"
     ],
-    "modelAnswer": "Model outline: icon (frontal demand gaze, idealization as theology); ancestor portrait (formal likeness, lineage context) or Roman bust (verism); misreading analysis; conclusion on convention."
+    "modelAnswer": "Worked example — one acceptable response, not the only one. It meets the outcome: analyze pose, likeness, idealization, and who looks at whom in figural work across traditions. It answers the task as set: Analyze the two described figural works in the materials below: pose, likeness/idealization, gaze-vector diagram, body conventions, and context.\n\nOn pose as convention: Frontal, symmetrical pose commonly signals authority/sacred presence (Byzantine icons, Egyptian statues, Benin royal heads); profile and movement signal narrative action. On likeness and idealization: Roman veristic portraiture presents aged, specific features as virtue; imperial portraiture later idealizes toward timeless youth, showing likeness is a choice. On the gaze: who looks at whom: Direct outward gaze confronts or invites the viewer; inward gaze vectors build narrative and direct attention within the scene.\n\nThe response itself runs in this order: icon (frontal demand gaze, idealization as theology); ancestor portrait (formal likeness, lineage context) or Roman bust (verism); misreading analysis; conclusion on convention. Each claim is tied to something named in the materials or observed in the work, and inference is labelled as inference where it goes beyond observation.\n\nChecked against the rubric, it shows: (1) pose and gaze described with vector diagram; (2) likeness/idealization judged against the work's own purpose; (3) body conventions named before any evaluation; (4) attributed frameworks (Berger, gaze criticism) labeled as such; (5) misreading paragraph identifies the imported assumption. It closes by naming one limit — what the supplied evidence cannot settle — and the next evidence that would be needed. A response that only lists headings, without the observations and checks above, does not yet meet the rubric."
    },
    "lecture": {
     "shortBeats": [
@@ -10152,10 +10152,10 @@
     },
     {
      "kind": "image",
-     "spec": "Saint with attribute, Krishna image, Guanyin figure.",
-     "role": "Attributes across traditions",
-     "altDraft": "A saint holding a wheel, a blue flute-playing figure, and a vase-holding bodhisattva figure.",
-     "captionDraft": "Attributes identify: wheel, flute, vase.",
+     "spec": "Greek, Boeotian (or Attic), Red-figure calyx-krater, ca. 360-350 BCE, terracotta, Metropolitan Museum of Art 2024.319.5. One painted vase.",
+     "role": "attributes compared in text; Greek krater pictured",
+     "altDraft": "Tall two-handled terracotta krater painted with orange-red figures of women around its belly.",
+     "captionDraft": "One attribute system pictured: a Greek red-figure calyx-krater (ca. 360-350 BCE), figures identified by dress, gesture, and objects. Wheel, flute, and vase attributes across traditions are compared in the study text; only this vase is pictured.",
      "imageQuery": "Met Open Access saint attribute Krishna Guanyin",
      "rightsNote": "Show only a public-domain or CC0 image of this subject (Saint with attribute, Krishna image, Guanyin figure) whose holder record confirms that status; a cleared license does not by itself settle sacred, restricted, or contested-provenance questions.",
      "auditNotes": "Selection: holder-verified CC0/public-domain image only; verify license per image before publication. Protocol/provenance screen required; if no image clears both license and protocol, omit it or use a diagram or describe-and-link treatment with a new caption. This subject can involve sacred, royal, funerary, or contested-provenance material: specific community guidance and provenance govern, and provenance belongs in the caption where relevant."
@@ -10341,7 +10341,7 @@
      "Unidentified elements listed honestly with source to consult",
      "No meaning transferred from another culture by resemblance"
     ],
-    "modelAnswer": "Model outline: description of figure/objects/action; identification via two attributes plus placement; worldview hypothesis with two corroborating evidence types; open questions list."
+    "modelAnswer": "Worked example — one acceptable response, not the only one. It meets the outcome: apply Panofsky's levels and identify when iconographic reading needs textual/cultural evidence. It answers the task as set: Take the described image in the materials below.\n\nOn panofsky's three levels: Level 1, pre-iconographic description: identify forms and actions in plain terms, without naming subjects. On attributes and identification: Attributes are identifying objects/features: Catherine's wheel (Christian Europe), Krishna's flute and blue skin (South Asia), Guanyin's vase and willow (East Asia). On symbols travel and change: Lotus symbolism differs across Egyptian rebirth, Indian purity/enlightenment, and Chinese Buddhist contexts; resemblance does not transfer meaning.\n\nThe response itself runs in this order: description of figure/objects/action; identification via two attributes plus placement; worldview hypothesis with two corroborating evidence types; open questions list. Each claim is tied to something named in the materials or observed in the work, and inference is labelled as inference where it goes beyond observation.\n\nChecked against the rubric, it shows: (1) level 1 contains no subject names or symbol claims; (2) level 2 identification cites attributes/context/inscription evidence; (3) level 3 labeled hypothesis with corroboration path; (4) unidentified elements listed honestly with source to consult; (5) no meaning transferred from another culture by resemblance. It closes by naming one limit — what the supplied evidence cannot settle — and the next evidence that would be needed. A response that only lists headings, without the observations and checks above, does not yet meet the rubric."
    },
    "lecture": {
     "shortBeats": [
@@ -11256,7 +11256,7 @@
      "Contextual/iconographic claims cited; hypotheses labeled",
      "Judgment criteria stated explicitly"
     ],
-    "modelAnswer": "Model outline: paired descriptions; matrix comparison (line, value, space, figure, symbol); medium/function explanation; own-aims judgment per work; wider criteria if claimed; open questions and sources."
+    "modelAnswer": "Worked example — one acceptable response, not the only one. It meets the outcome: write a comparative formal analysis of two works from different traditions, evidence-cited. It answers the task as set: Write a 700-900 word comparative formal analysis of the two described works in the materials below: description of each, like-with-like comparison across at least five elements, explanation by medium/function/convention, judgment by own-tradition aims first, sources cited, open questions listed.\n\nOn formal analysis as argument: Formal analysis argues from described relations; every interpretive claim should trace to an observation a reader can verify. On style: pattern of choices: Style names recurring choices at levels of maker, workshop, period, region, or culture; state the level claimed. On medium constrains form: Medium (ink on silk, bronze casting, oil on panel, woven fiber) enables and limits line, color, texture, and scale; formal choices are partly material decisions.\n\nThe response itself runs in this order: paired descriptions; matrix comparison (line, value, space, figure, symbol); medium/function explanation; own-aims judgment per work; wider criteria if claimed; open questions and sources. Each claim is tied to something named in the materials or observed in the work, and inference is labelled as inference where it goes beyond observation.\n\nChecked against the rubric, it shows: (1) descriptions accurate and checkable against the images; (2) at least five elements compared like-with-like with evidence; (3) differences explained by medium/function/convention before taste; (4) neither tradition used as the universal standard; (5) contextual/iconographic claims cited; hypotheses labeled; (6) judgment criteria stated explicitly. It closes by naming one limit — what the supplied evidence cannot settle — and the next evidence that would be needed. A response that only lists headings, without the observations and checks above, does not yet meet the rubric."
    },
    "lecture": {
     "shortBeats": [

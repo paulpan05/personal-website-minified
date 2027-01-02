@@ -31,6 +31,9 @@ import {
 } from "../src/lib/art/validate";
 import { loadArtRubrics } from "../src/lib/art/rubrics";
 import { quizCueErrors } from "../src/lib/study/quiz-cue-logic";
+import { classifyDiagram } from "../src/lib/art/diagram-spec";
+import { buildDiagram, textWidth } from "../src/lib/art/diagram-draw";
+import { artFigureCounts, matchArtImages } from "../src/lib/art/figure-counts";
 import {
 	artHomeHref,
 	artHostForMainHost,
@@ -632,4 +635,112 @@ test("hub, section, and pilot unit render clean at 390px", async ({ page }) => {
 	await expect(page.getByRole("button", { name: "Got it" })).toBeVisible();
 	await page.getByRole("button", { name: "Check answers" }).click();
 	await expect(page.getByText(/Score: \d+ of \d+/)).toBeVisible();
+});
+
+test("diagrams draw their subjects; outlines excluded from counts", async () => {
+	const units = await loadAllArtUnits();
+	const records = await loadArtImageRecords();
+	let total = 0;
+	let drawn = 0;
+	for (const unit of units) {
+		for (const visual of unit.visuals) {
+			if (visual.kind !== "diagram") continue;
+			total++;
+			const built = buildDiagram(visual.spec);
+			if (built.drawn) {
+				drawn++;
+				const shapes = built.prims.filter((p) => p.t !== "text");
+				expect(shapes.length, `${unit.id} ${built.kind} shapes`).toBeGreaterThanOrEqual(4);
+				for (const prim of built.prims) {
+					if (prim.t !== "text") continue;
+					const w = textWidth(prim.text ?? "", prim.size ?? 13);
+					const x0 =
+						prim.anchor === "middle"
+							? (prim.x ?? 0) - w / 2
+							: prim.anchor === "end"
+								? (prim.x ?? 0) - w
+								: (prim.x ?? 0);
+					expect(x0, `${unit.id} label "${prim.text}" left`).toBeGreaterThanOrEqual(-2);
+					expect(x0 + w, `${unit.id} label "${prim.text}" right`).toBeLessThanOrEqual(
+						built.width + 2,
+					);
+					expect(prim.text ?? "", `${unit.id} truncated label`).not.toMatch(
+						/^[b-hj-z]\s[a-z]/,
+					);
+					expect(prim.text ?? "", `${unit.id} production wording`).not.toMatch(
+						/own linework|not traced|labelled schematic/i,
+					);
+				}
+			} else {
+				expect(built.prims, `${unit.id} outline prims`).toEqual([]);
+			}
+		}
+	}
+	// Classification reconciles with the figure counts the hub shows.
+	const counts = artFigureCounts(units, records);
+	expect(counts.diagrams).toBe(drawn);
+	expect(counts.diagrams + counts.outlines).toBe(total);
+	expect(counts.hosted).toBe(records.length);
+	// Text-only = image visuals the unit-page matching leaves
+	// unmatched, recomputed independently here.
+	let textOnly = 0;
+	for (const unit of units) {
+		const { imageByVisual } = matchArtImages(
+			unit.visuals,
+			records.filter((r) => r.unitIds.includes(unit.id)),
+		);
+		unit.visuals.forEach((visual, i) => {
+			if (visual.kind === "image" && !imageByVisual.has(i)) textOnly++;
+		});
+	}
+	expect(counts.textOnly).toBe(textOnly);
+	// Known-bad: a checklist is an outline, never a diagram.
+	expect(
+		classifyDiagram(
+			"Original diagram: consent checklist card (take, share, caption, reuse, metadata, risk) as a printable-style panel.",
+		).drawn,
+	).toBe(false);
+	// Known-bad: truncated possessive label must not appear.
+	const kant = buildDiagram(
+		"Original diagram: Kant's agreeable / beautiful / good as three columns with disinterest marked.",
+	);
+	expect(kant.labels.some((l) => /^s agreeable/.test(l))).toBe(false);
+});
+
+test("hub counts agree with unit pages; diagram svg and zoom render", async ({
+	page,
+}) => {
+	const units = await loadAllArtUnits();
+	const records = await loadArtImageRecords();
+	const counts = artFigureCounts(units, records);
+	await page.goto(`${ORIGIN}/art`);
+	await expect(
+		page.getByText(
+			new RegExp(
+				`${counts.diagrams} original diagrams · ${counts.outlines} study outlines · ${counts.hosted} hosted images · ${counts.textOnly} text-only`,
+			),
+		),
+	).toBeVisible();
+
+	// Colour solid unit: a drawn SVG with an alt naming the subject.
+	await page.goto(`${ORIGIN}/art/seeing-visual-language/color-systems`);
+	const solid = page.locator('[data-diagram-kind="color-solid"] svg');
+	await expect(solid).toBeVisible();
+	await expect(solid).toHaveAttribute("aria-label", /Colour solid/);
+	expect(await solid.locator("path").count()).toBeGreaterThanOrEqual(12);
+
+	// Zoom visibly enlarges the rendered image where a hosted
+	// derivative loads; otherwise the honest fallback shows.
+	await page.goto(`${ORIGIN}/art/seeing-visual-language/slow-looking`);
+	const zoomButton = page.getByRole("button", { name: "Zoom" });
+	if ((await zoomButton.count()) > 0) {
+		const img = page.locator("img.art-image").first();
+		const before = await img.evaluate((el) => el.getBoundingClientRect().width);
+		await zoomButton.click();
+		const after = await img.evaluate((el) => el.getBoundingClientRect().width);
+		expect(after).toBeGreaterThan(before * 1.5);
+		await expect(page.locator(".art-image-frame-zoomed")).toBeVisible();
+	} else {
+		await expect(page.locator(".art-image-fallback")).toBeVisible();
+	}
 });

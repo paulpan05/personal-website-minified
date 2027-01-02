@@ -12,7 +12,7 @@
     "section-1"
    ],
    "outcome": "Distinguish dating evidence from interpretation in early imagery across Africa, Europe, Asia, and Australia.",
-   "entry": "Start with a hand. In caves and on rock shelters on several continents, people pressed a hand to stone and blew pigment around it, leaving a pale outline. The mark is simple, but it is not simple evidence. It tells you a body was there. It does not by itself tell you the date, the meaning, or whether the act was ritual, play, teaching, or signing a place. This unit teaches you to separate those questions. First, what was made, and from what? Pigment, engraved line, carved bone, shaped stone, and shell beads each survive differently, so the record you see is already filtered. Second, how is it dated? A layer above or below, a crust over pigment, or charcoal in the paint can give a range. Style alone is weaker, because later makers can copy older forms. Third, what may it have meant? Here you must slow down. A painted animal is not automatically a hunting charm, and a small carved figure is not automatically a goddess. Those older readings are now treated by many specialists as claims needing evidence, not as facts. You will compare African ochre and engraved pieces, European cave painting, Asian cave and portable art, and Aboriginal Australian rock traditions. The last are not a closed chapter. They belong to living cultures with their own rules about who may see, copy, or explain certain images. Learning when not to reproduce an image is part of learning to look. Chronology: Blombos engraved ochre about 77,000 years ago; Sulawesi figurative painting at least 45,500 years old; Chauvet about 36,000 years old; Aboriginal traditions continue today.",
+   "entry": "Start with a hand. In caves and on rock shelters on several continents, people pressed a hand to stone and blew pigment around it, leaving a pale outline. The mark is simple, but it is not simple evidence. It tells you a body was there. It does not by itself tell you the date, the meaning, or whether the act was ritual, play, teaching, or signing a place. This unit teaches you to separate those questions. First, what was made, and from what? Pigment, engraved line, carved bone, shaped stone, and shell beads each survive differently, so the record you see is already filtered. Second, how is it dated? A layer above or below, a crust over pigment, or charcoal in the paint can give a range. Style alone is weaker, because later makers can copy older forms. Third, what may it have meant? Here you must slow down. A painted animal is not automatically a hunting charm, and a small carved figure is not automatically a goddess. Those older readings are now treated by many specialists as claims needing evidence, not as facts. You will compare African ochre and engraved pieces, European cave painting, Asian cave and portable art, and Aboriginal Australian rock traditions. The last are not a closed chapter. They belong to living cultures with their own rules about who may see, copy, or explain certain images. Learning when not to reproduce an image is part of learning to look. Chronology: Blombos engraved ochre about 77,000 years ago; Sulawesi figurative painting at least 51,200 years old for a painted scene at Leang Karampuang, and a hand stencil on Muna island dated to at least 67,800 years ago; Chauvet about 36,000 years old; Aboriginal traditions continue today.",
    "study": [
     {
      "heading": "Evidence before meaning",
@@ -63,11 +63,15 @@
        ]
       },
       {
-       "text": "Early imagery in Sulawesi and elsewhere in Asia is dated by mineral deposits over pigment; specialists debate how far such dates revise older Europe-centred chronologies.",
+       "text": "Early imagery in Sulawesi is dated by mineral crusts over pigment, giving minimum ages: a painted scene at Leang Karampuang at least 51,200 years old, and a hand stencil on Muna island at least 67,800 years old. Specialists debate how far such dates revise older Europe-centred chronologies.",
        "sourceRefs": [
         {
-         "source": "met-heilbrunn",
-         "locator": "early art and chronology"
+         "source": "oktaviana-2024",
+         "locator": "Nature 631 (2024), Leang Karampuang minimum age 51,200 years"
+        },
+        {
+         "source": "oktaviana-2026",
+         "locator": "Nature 650 (2026), Muna hand stencil minimum age 67,800 years"
         }
        ]
       }
@@ -159,7 +163,7 @@
     },
     {
      "kind": "image",
-     "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
+     "spec": "Text-only image study — no image is reproduced on this page. Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "technique and presence",
      "altDraft": "No image is shown for this study. Pale hand outline surrounded by sprayed red pigment on stone.",
      "captionDraft": "Text-only study: Hand stencil: presence is secure, meaning is argued.",
@@ -206,11 +210,15 @@
     },
     {
      "front": "How are Sulawesi cave images dated?",
-     "back": "By mineral deposits formed over the pigment, giving a minimum age range.",
+     "back": "By uranium-series dating of mineral crusts formed over the pigment, giving a minimum age: 51,200 years for the Leang Karampuang painted scene, 67,800 years for the Muna hand stencil.",
      "sourceRefs": [
       {
-       "source": "met-heilbrunn",
-       "locator": "early art essays"
+       "source": "oktaviana-2024",
+       "locator": "minimum-age method and Leang Karampuang date"
+      },
+      {
+       "source": "oktaviana-2026",
+       "locator": "Muna hand stencil minimum age"
       }
      ]
     },
@@ -358,7 +366,7 @@
      "Interpretation is attributed or framed as a testable claim",
      "Protocol status of the image is stated"
     ],
-    "modelAnswer": "Model outline: observed features list; dating method with uncertainty; two rival readings with the evidence each needs; closing sentence on what remains unknown."
+    "modelAnswer": "Worked example — one acceptable response, not the only one. It meets the outcome: distinguish dating evidence from interpretation in early imagery across Africa, Europe, Asia, and Australia. It answers the task as set: Take the portable object reproduced in this unit's visuals — the Vinca Idol, fired clay with paint, ca.\n\nOn evidence before meaning: Pigment, engraving, portable carving, and beads survive at different rates, so absence in the record is not proof of absence in life. On africa, Europe, Asia: no single origin story: Engraved ochre and shell beads from southern African sites show symbolic marking well before European cave painting became the textbook image of early art. On interpretation and its limits: Hunting-magic and fertility readings of animal and figure imagery are attributed interpretations from earlier scholarship, not observations; many current specialists require contextual evidence for either.\n\nThe response itself runs in this order: observed features list; dating method with uncertainty; two rival readings with the evidence each needs; closing sentence on what remains unknown. Each claim is tied to something named in the materials or observed in the work, and inference is labelled as inference where it goes beyond observation.\n\nChecked against the rubric, it shows: (1) observation names material, scale, and surface without meaning claims; (2) dating states method and range, not a single year; (3) interpretation is attributed or framed as a testable claim; (4) protocol status of the image is stated. It closes by naming one limit — what the supplied evidence cannot settle — and the next evidence that would be needed. A response that only lists headings, without the observations and checks above, does not yet meet the rubric."
    },
    "lecture": {
     "shortBeats": [
@@ -526,7 +534,7 @@
      },
      {
       "beat": "Slide: Portable carved figure or engraved ochre piece, museum photograph, scale visible — spoken point: Hand stencils record presence and technique securely; claims about the maker's sex, age, or intent from hand size alone are disputed and must be stated as such.",
-      "narration": "Chronology: Blombos engraved ochre about 77,000 years ago; Sulawesi figurative painting at least 45,500 years old; Chauvet about 36,000 years old; Aboriginal traditions continue today. Hand stencils record presence and technique securely; claims about the maker's sex, age, or intent from hand size alone are disputed and must be stated as such. Hunting-magic and fertility readings of animal and figure imagery are attributed interpretations from earlier scholarship, not observations; many current specialists require contextual evidence for either. Read scale socially as well as physically: who could approach this closely, who saw it only from afar, and who was not meant to see it at all? Relative order of images on a panel, not calendar dates.",
+      "narration": "Chronology: Blombos engraved ochre about 77,000 years ago; Sulawesi figurative painting at least 51,200 years old for a painted scene at Leang Karampuang, and a hand stencil on Muna island dated to at least 67,800 years ago; Chauvet about 36,000 years old; Aboriginal traditions continue today. Hand stencils record presence and technique securely; claims about the maker's sex, age, or intent from hand size alone are disputed and must be stated as such. Hunting-magic and fertility readings of animal and figure imagery are attributed interpretations from earlier scholarship, not observations; many current specialists require contextual evidence for either. Read scale socially as well as physically: who could approach this closely, who saw it only from afar, and who was not meant to see it at all? Relative order of images on a panel, not calendar dates.",
       "slideTitle": "Interpretation and its limits",
       "slideBullets": [
        "Hand stencils record presence and technique securely; claims about the maker's sex, age, or intent from…",
@@ -626,7 +634,7 @@
      },
      {
       "beat": "Slide: Layered diagram of paint, crust, and uncertainty bars — a minimum age, a relative order, and a resemblance carry different strengths",
-      "narration": "Imagine a mineral crust has formed over a painting, and the crust is dated. The crust grew after the paint went on, so its age tells you the painting is at least that old. It could be older, and the date alone will not say by how much. That is why the Sulawesi figurative painting is given as at least 45,500 years old, and why you should never trim away 'at least.' Compare a panel where one animal overlaps another. You learn which was painted first. You do not learn whether a week or many generations passed between them. And if two figures simply look alike, resemblance is weaker still, because a later maker may have copied an older form. Three kinds of clue, three different strengths.",
+      "narration": "Imagine a mineral crust has formed over a painting, and the crust is dated. The crust grew after the paint went on, so its age tells you the painting is at least that old. It could be older, and the date alone will not say by how much. That is why the Sulawesi figurative painting is given as at least 51,200 years old for a painted scene at Leang Karampuang, and a hand stencil on Muna island dated to at least 67,800 years ago, and why you should never trim away 'at least.' Compare a panel where one animal overlaps another. You learn which was painted first. You do not learn whether a week or many generations passed between them. And if two figures simply look alike, resemblance is weaker still, because a later maker may have copied an older form. Three kinds of clue, three different strengths.",
       "slideTitle": "What 'at least' is doing",
       "slideBullets": [
        "Crust over paint gives a minimum age",
@@ -686,7 +694,7 @@
      },
      {
       "beat": "Slide: Regional map with date ranges and no arrows — side-by-side dates do not make a line of descent",
-      "narration": "Look at how the regional map is built, because its design is an argument. It marks several areas with early imagery and gives each a range of dates, and it draws no arrow from one to another. Read the figures side by side: engraved ochre at Blombos about 77,000 years ago, Sulawesi painting at least 45,500, Chauvet about 36,000. A list like that cannot be read as a relay race, with one region handing a skill to the next. The gaps between entries may reflect what survived and what has been dated as much as what people did. Australia belongs on the map too, but its traditions are not a finished entry with an end date. They continue, and the people who hold them have a say in what you are shown.",
+      "narration": "Look at how the regional map is built, because its design is an argument. It marks several areas with early imagery and gives each a range of dates, and it draws no arrow from one to another. Read the figures side by side: engraved ochre at Blombos about 77,000 years ago, Sulawesi painted scene at least 51,200, hand stencil at least 67,800, Chauvet about 36,000. A list like that cannot be read as a relay race, with one region handing a skill to the next. The gaps between entries may reflect what survived and what has been dated as much as what people did. Australia belongs on the map too, but its traditions are not a finished entry with an end date. They continue, and the people who hold them have a say in what you are shown.",
       "slideTitle": "A map without arrows",
       "slideBullets": [
        "Dates side by side do not show transmission",
@@ -1312,7 +1320,7 @@
      "Dating method and range are stated for both objects",
      "Belief claims are attributed or marked as inference"
     ],
-    "modelAnswer": "Model outline: object-by-object evidence table in prose; shared conclusion; explicit unknown for each object."
+    "modelAnswer": "Worked example — one acceptable response, not the only one. It meets the outcome: explain how sedentism and surplus changed scale, permanence, and symbolism in early farming societies. It answers the task as set: Compare one stone monument and one ceramic or jade object.\n\nOn many beginnings, not one ladder: Farming was adopted or developed independently in several world regions at different dates, so monument building has no single global timetable. On settlements, shrines, and the dead: At early farming towns such as Çatalhöyük, wall painting, relief, and burials under floors are excavated facts; whether particular rooms were shrines is an attributed, debated interpretation. On ceramics and jade as evidence: Ceramic shape and decoration change through stratified layers, which is why pottery helps date contexts even when individual pots are fragmentary.\n\nThe response itself runs in this order: object-by-object evidence table in prose; shared conclusion; explicit unknown for each object. Each claim is tied to something named in the materials or observed in the work, and inference is labelled as inference where it goes beyond observation.\n\nChecked against the rubric, it shows: (1) labour claims are separated from political claims; (2) survival bias is named for at least one material; (3) dating method and range are stated for both objects; (4) belief claims are attributed or marked as inference. It closes by naming one limit — what the supplied evidence cannot settle — and the next evidence that would be needed. A response that only lists headings, without the observations and checks above, does not yet meet the rubric."
    },
    "lecture": {
     "shortBeats": [
@@ -2280,7 +2288,7 @@
      "Period names are used with their scholarly or local status stated",
      "A limit of the evidence is stated for each object"
     ],
-    "modelAnswer": "Model outline: seal as hand-scale administration; relief as room-scale staging; contrast of audiences; limits."
+    "modelAnswer": "Worked example — one acceptable response, not the only one. It meets the outcome: read cylinder seals and palace relief as administrative and royal media in Mesopotamia and Iran. It answers the task as set: Choose a seal impression and a palace relief.\n\nOn seals: image as signature: Cylinder seals were rolled over clay to seal jars, doors, and tablets; the impression identified an owner or office and deterred tampering. On stelae and public claims: The stele of Hammurabi pairs a carved scene of king before a god with inscribed laws; the pairing presents law as divinely sanctioned royal order. On palace relief and glazed brick: Assyrian palace reliefs arrange tribute, battle, and hunt scenes in registers that make royal power appear ordered; placement in audience rooms shaped who saw which message.\n\nThe response itself runs in this order: seal as hand-scale administration; relief as room-scale staging; contrast of audiences; limits. Each claim is tied to something named in the materials or observed in the work, and inference is labelled as inference where it goes beyond observation.\n\nChecked against the rubric, it shows: (1) audience and placement are specific, not 'the public'; (2) claims are distinguished from verified events; (3) period names are used with their scholarly or local status stated; (4) a limit of the evidence is stated for each object. It closes by naming one limit — what the supplied evidence cannot settle — and the next evidence that would be needed. A response that only lists headings, without the observations and checks above, does not yet meet the rubric."
    },
    "lecture": {
     "shortBeats": [
@@ -3253,7 +3261,7 @@
      "Kush treated as peer with its own choices",
      "Colour/context loss noted where relevant"
     ],
-    "modelAnswer": "Model outline: object, date evidence, setting, audience, peer comparison, limits."
+    "modelAnswer": "Worked example — one acceptable response, not the only one. It meets the outcome: use proportion canon and tomb/temple programmes to date and interpret works, treating Kush as a peer, not a copy. It answers the task as set: Compare the two royal images supplied in this unit's visuals: the granite statue of Hatshepsut (ca.\n\nOn canon and workshop practice: Grids and proportion canons governed figure drawing in many periods, producing consistency that reflects workshop training and expectations of correct form. On tomb programmes: Tomb painting and equipment were made for the afterlife of a named person; scenes of work and feasting present an ideal provision, not documentary record. On temple programmes: Temple relief programmes place the king making offerings to gods along processional routes, staging mediation between divine and human worlds.\n\nThe response itself runs in this order: object, date evidence, setting, audience, peer comparison, limits. Each claim is tied to something named in the materials or observed in the work, and inference is labelled as inference where it goes beyond observation.\n\nChecked against the rubric, it shows: (1) two dating evidence types per object; (2) setting and audience specified; (3) kush treated as peer with its own choices; (4) colour/context loss noted where relevant. It closes by naming one limit — what the supplied evidence cannot settle — and the next evidence that would be needed. A response that only lists headings, without the observations and checks above, does not yet meet the rubric."
    },
    "lecture": {
     "shortBeats": [
@@ -3880,7 +3888,7 @@
    "section": 3,
    "title": "Levant, Anatolia, and the Aegean: Art Between Empires",
    "hours": 5,
-   "accelerated": false,
+   "accelerated": true,
    "prerequisites": [
     "mesopotamia-iran-seals-relief-city",
     "egypt-nubia-canon-tomb-temple"
@@ -4243,7 +4251,7 @@
      "Local transformation is described",
      "Missing evidence is stated if concluding contact only"
     ],
-    "modelAnswer": "Model outline: motif description; dates; material/workshop evidence; mechanism; local change; verdict with limits."
+    "modelAnswer": "Worked example — one acceptable response, not the only one. It meets the outcome: trace motif transfer among Hittite, Phoenician, Minoan, and Mycenaean makers without assuming one source. It answers the task as set: Take one motif found in two regions.\n\nOn contact is not a direction: Shared motifs across the Levant, Anatolia, and Aegean evidence contact; direction and mechanism require dates, materials, and workshop evidence beyond resemblance. On hittite and Phoenician makers: Hittite rock reliefs and gate sculpture stage kingship and gods at capital and sanctuary thresholds in Anatolia. On minoan Crete: Minoan palace painting at Knossos and elsewhere uses procession, bull, and marine imagery; reconstruction of fragmentary frescoes must be labelled as reconstruction.\n\nThe response itself runs in this order: motif description; dates; material/workshop evidence; mechanism; local change; verdict with limits. Each claim is tied to something named in the materials or observed in the work, and inference is labelled as inference where it goes beyond observation.\n\nChecked against the rubric, it shows: (1) direction is argued from dates/materials, not resemblance; (2) mechanism is named (object, maker, or motif); (3) local transformation is described; (4) missing evidence is stated if concluding contact only. It closes by naming one limit — what the supplied evidence cannot settle — and the next evidence that would be needed. A response that only lists headings, without the observations and checks above, does not yet meet the rubric."
    },
    "lecture": {
     "shortBeats": [
@@ -5236,7 +5244,7 @@
      "Patronage is not assumed royal by default",
      "A test or missing evidence is named"
     ],
-    "modelAnswer": "Model outline: Indus evidence and limits; stupa evidence and patronage; comparison; open questions."
+    "modelAnswer": "Worked example — one acceptable response, not the only one. It meets the outcome: argue from seals, urban form, and stupa sculpture about religion and kingship in early South Asia. It answers the task as set: Argue what one Indus object and one stupa relief can each show about belief or power.\n\nOn indus cities and seals: Indus seals combine animal imagery with undeciphered signs; claims to have read the script are disputed and no decipherment commands specialist agreement. On ashoka and imperial media: Ashokan pillars of polished stone carry pillar edicts in Prakrit written in Brahmi script, making royal moral instruction a permanent public medium; Kharosthi, Greek, and Aramaic appear on other Ashokan inscriptions, mainly in the northwest. On stupa sculpture and story: Stupa railings and gateways at Sanchi and Bharhut carve Jataka tales and the Buddha's life in crowded narrative relief for circumambulating devotees.\n\nThe response itself runs in this order: indus evidence and limits; stupa evidence and patronage; comparison; open questions. Each claim is tied to something named in the materials or observed in the work, and inference is labelled as inference where it goes beyond observation.\n\nChecked against the rubric, it shows: (1) claims are tied to object, context, and inscriptions where present; (2) disputed claims are attributed, not asserted; (3) patronage is not assumed royal by default; (4) a test or missing evidence is named. It closes by naming one limit — what the supplied evidence cannot settle — and the next evidence that would be needed. A response that only lists headings, without the observations and checks above, does not yet meet the rubric."
    },
    "lecture": {
     "shortBeats": [
@@ -5994,7 +6002,8 @@
      "imageQuery": "Met Open Access Chinese ritual bronze vessel ding",
      "auditNotes": "Caption production note removed: CC0 candidate.",
      "rightsNote": "CC0/PD/CC BY candidate only; verify per-image rights record before use",
-     "holderUrl": "https://www.metmuseum.org/art/collection/search/61239"
+     "holderUrl": "https://www.metmuseum.org/art/collection/search/61239",
+     "holderName": "The Metropolitan Museum of Art"
     },
     {
      "kind": "image",
@@ -6215,7 +6224,7 @@
      "Dynastic period names are used correctly",
      "Provenance/context limits are stated"
     ],
-    "modelAnswer": "Model outline: vessel; model; shared ancestor/household logic; differences; limits."
+    "modelAnswer": "Worked example — one acceptable response, not the only one. It meets the outcome: explain ritual bronzes, jade, and tomb art as ancestor and state media from Neolithic China to Han. It answers the task as set: Compare a bronze vessel and a Han tomb model: ritual/tomb function, inscription or its absence, labour, and what excavation context adds.\n\nOn jade and Neolithic value: Neolithic jade working used abrasion over long periods on hard stone, making finished bi and cong objects stores of labour as well as ritual forms. On bronze, inscription, ancestors: Shang and Zhou ritual bronzes were piece-mould cast and used in ancestor offerings; vessel types map to foods, wines, and ritual roles. On tomb as provision and statement: Han tombs contain pottery models of houses, farms, stoves, and attendants, equipping the dead for a continued household existence.\n\nThe response itself runs in this order: vessel; model; shared ancestor/household logic; differences; limits. Each claim is tied to something named in the materials or observed in the work, and inference is labelled as inference where it goes beyond observation.\n\nChecked against the rubric, it shows: (1) function is specific to rite or tomb provision; (2) labour/organisation is argued from making; (3) dynastic period names are used correctly; (4) provenance/context limits are stated. It closes by naming one limit — what the supplied evidence cannot settle — and the next evidence that would be needed. A response that only lists headings, without the observations and checks above, does not yet meet the rubric."
    },
    "lecture": {
     "shortBeats": [
@@ -6822,7 +6831,7 @@
    "section": 3,
    "title": "Korea and Japan I: Jōmon to the Three Kingdoms and Kofun",
    "hours": 5,
-   "accelerated": false,
+   "accelerated": true,
    "prerequisites": [
     "china-jade-bronze-tomb"
    ],
@@ -6967,10 +6976,10 @@
     },
     {
      "kind": "image",
-     "spec": "Silla gold crown or crown ornament, museum CC0 photograph",
-     "role": "goldworking and funerary display",
-     "altDraft": "Gold crown with branching upright ornaments and pendants.",
-     "captionDraft": "Silla crown: tomb display and workshop access.",
+     "spec": "Korea, Three Kingdoms period, Comma-shaped Jade (gogok), 400s CE, jade, Cleveland Museum of Art 1917.1060. One comma-shaped jade of crown-pendant type, shown alone.",
+     "role": "goldworking and funerary display: comma-shaped jade of crown-pendant type",
+     "altDraft": "Polished green comma-shaped jade with a drilled hole near its rounded head.",
+     "captionDraft": "One comma-shaped jade (gogok), Korea, Three Kingdoms period, 400s CE — a crown-pendant type shown alone; no crown is pictured. Silla crowns themselves are treated in the study text.",
      "protocolScreen": "funerary goods: context stated",
      "imageQuery": "Cleveland Museum Open Access Silla gold crown Korea",
      "auditNotes": "Caption production note removed: CC0 candidate.",
@@ -6986,7 +6995,8 @@
      "imageQuery": "Art Institute Chicago public domain haniwa figure",
      "auditNotes": "Caption production note removed: CC0 candidate.",
      "rightsNote": "CC0/PD/CC BY candidate only; verify per-image rights record before use",
-     "holderUrl": "https://clevelandart.org/art/1957.27"
+     "holderUrl": "https://clevelandart.org/art/1957.27",
+     "holderName": "The Cleveland Museum of Art"
     },
     {
      "kind": "diagram",
@@ -7180,14 +7190,14 @@
     }
    ],
    "practice": {
-    "prompt": "Compare a Jōmon vessel, a Silla crown, and a haniwa: material, making, context, and one claim each cannot support. 350 words.",
+    "prompt": "Compare a Jōmon vessel, a comma-shaped jade of crown-pendant type, and a haniwa: material, making, context, and one claim each cannot support. 350 words.",
     "rubric": [
      "Region-specific period names used for both regions, scholarly labels identified",
      "Tomb display separated from daily use",
      "Exchange mechanism argued or left open with reason",
      "One unsupported claim named per object"
     ],
-    "modelAnswer": "Model outline: three object paragraphs; strait comparison; limits."
+    "modelAnswer": "Worked example — one acceptable response, not the only one. It meets the outcome: compare cord-marked pottery, mirrors, crowns, and tomb goods across the Korea Strait in region-specific period terms, with scholarly labels identified as such. It answers the task as set: Compare a Jōmon vessel, a comma-shaped jade of crown-pendant type, and a haniwa: material, making, context, and one claim each cannot support.\n\nOn jōmon and Yayoi Japan: Jōmon pottery, among the earliest in the world, includes cord-marked and elaborate flame-rimmed vessels made by hunter-gatherer-fisher communities. On three Kingdoms Korea: Silla gold crowns with branching and antler-like ornaments come from elite tombs and evidence goldworking access and funerary display. On kofun Japan: Keyhole-shaped kofun mounds with haniwa clay figures staged elite burial in the landscape; haniwa forms include houses, animals, and people.\n\nThe response itself runs in this order: three object paragraphs; strait comparison; limits. Each claim is tied to something named in the materials or observed in the work, and inference is labelled as inference where it goes beyond observation.\n\nChecked against the rubric, it shows: (1) region-specific period names used for both regions, scholarly labels identified; (2) tomb display separated from daily use; (3) exchange mechanism argued or left open with reason; (4) one unsupported claim named per object. It closes by naming one limit — what the supplied evidence cannot settle — and the next evidence that would be needed. A response that only lists headings, without the observations and checks above, does not yet meet the rubric."
    },
    "lecture": {
     "shortBeats": [
@@ -7247,7 +7257,7 @@
       "slideTitle": "Jōmon and Yayoi Japan",
       "slideBullets": [
        "Dogū clay figures vary widely in form and context; fertility or ritual readings are attributed…",
-       "Silla crown: tomb display and workshop access",
+       "Comma-shaped jade: crown-pendant type, shown alone",
        "Date: range and basis"
       ],
       "sourceRefs": [
@@ -7311,7 +7321,7 @@
       "slideTitle": "Three Kingdoms Korea",
       "slideBullets": [
        "Korean bronze mirrors, daggers, and ceramics developed regional styles within peninsular exchange and…",
-       "Silla crown: tomb display and workshop access",
+       "Comma-shaped jade: crown-pendant type, shown alone",
        "Date: range and basis"
       ],
       "sourceRefs": [
@@ -7375,7 +7385,7 @@
       "slideTitle": "Across the strait",
       "slideBullets": [
        "Mirrors, beads, iron, and techniques crossed between Korea and Japan through trade, gift, migration, and…",
-       "Silla crown: tomb display and workshop access",
+       "Comma-shaped jade: crown-pendant type, shown alone",
        "Date: range and basis"
       ],
       "sourceRefs": [
@@ -7631,7 +7641,7 @@
       "slideTitle": "Synthesis: what the evidence can show",
       "slideBullets": [
        "Dogū clay figures vary widely in form and context; fertility or ritual readings are attributed…",
-       "Silla crown: tomb display and workshop access",
+       "Comma-shaped jade: crown-pendant type, shown alone",
        "Date: range and basis"
       ],
       "sourceRefs": [
@@ -7665,7 +7675,7 @@
       "slideTitle": "Three Kingdoms Korea",
       "slideBullets": [
        "Silla gold crowns with branching and antler-like ornaments come from elite tombs and evidence…",
-       "Silla crown: tomb display and workshop access",
+       "Comma-shaped jade: crown-pendant type, shown alone",
        "Observe, date, compare, attribute"
       ],
       "sourceRefs": [
@@ -7729,7 +7739,7 @@
       "slideTitle": "Three Kingdoms Korea",
       "slideBullets": [
        "Goguryeo tomb murals paint processions, hunts, and cosmology on chamber walls, pairing image with burial…",
-       "Silla crown: tomb display and workshop access",
+       "Comma-shaped jade: crown-pendant type, shown alone",
        "Observe, date, compare, attribute"
       ],
       "sourceRefs": [
@@ -8160,7 +8170,7 @@
      "Regional workshop considered, not Athens by default",
      "Framing critique is specific to the object"
     ],
-    "modelAnswer": "Model outline: object; dating traits; setting; frame critique; limits."
+    "modelAnswer": "Worked example — one acceptable response, not the only one. It meets the outcome: date Greek sculpture and vases by style and context, and critique the later 'classical ideal' framing. It answers the task as set: Date and interpret one of the two works reproduced in this unit's visuals — the black-figure belly-amphora by the Painter of Tarquinia RC 3984 (550–540 BCE, Art Institute of Chicago) or the marble Torso of a Kouros (c.\n\nOn dating the figure: Kouros and kore figures change in stance, hair, drapery, and anatomy across the Archaic period; dating uses those traits with context and inscription, not one trait alone. On temple as painted, used building: Greek temples carried painted architectural sculpture in pediments, metopes, and friezes; colour reconstruction rests on pigment traces and must be labelled. On vase painting and use: Black-figure technique paints silhouettes with incised detail; red-figure reserves the figure in clay colour and paints detail with a brush, enabling new anatomy and drapery.\n\nThe response itself runs in this order: object; dating traits; setting; frame critique; limits. Each claim is tied to something named in the materials or observed in the work, and inference is labelled as inference where it goes beyond observation.\n\nChecked against the rubric, it shows: (1) three dating traits named with context; (2) original colour/setting addressed; (3) regional workshop considered, not Athens by default; (4) framing critique is specific to the object. It closes by naming one limit — what the supplied evidence cannot settle — and the next evidence that would be needed. A response that only lists headings, without the observations and checks above, does not yet meet the rubric."
    },
    "lecture": {
     "shortBeats": [
@@ -8750,7 +8760,7 @@
    "section": 3,
    "title": "Hellenistic Worlds, Central Asia, and Gandhara",
    "hours": 5,
-   "accelerated": false,
+   "accelerated": true,
    "prerequisites": [
     "south-asia-indus-stupa-temple",
     "greece-temple-vase-figure"
@@ -8889,7 +8899,8 @@
      "imageQuery": "Met Open Access Gandhara Buddha schist",
      "auditNotes": "Caption production note removed: CC0 candidate.",
      "rightsNote": "CC0/PD/CC BY candidate only; verify per-image rights record before use",
-     "holderUrl": "https://www.metmuseum.org/art/collection/search/38820"
+     "holderUrl": "https://www.metmuseum.org/art/collection/search/38820",
+     "holderName": "The Metropolitan Museum of Art"
     },
     {
      "kind": "image",
@@ -9105,7 +9116,7 @@
      "Debated claims attributed",
      "Provenance/context limits stated"
     ],
-    "modelAnswer": "Model outline: object; strand by strand; supported claim; unsupported claim; limits."
+    "modelAnswer": "Worked example — one acceptable response, not the only one. It meets the outcome: show how Greek, Iranian, and South Asian forms were recombined locally in Hellenistic, Central Asian, and Gandharan art. It answers the task as set: Take one Gandharan or Bactrian object.\n\nOn hellenistic cities, local continuities: Hellenistic ruler and philosopher portraits use aged, individualised features as claims about character and authority, distinct from Classical civic ideals. On bactria and coins as bilingual objects: Bactrian and Indo-Greek coins pair Greek legends and ruler portraits with local scripts and deities, addressing multiple audiences at once. On gandharan Buddhist sculpture: Gandharan Buddha images combine Buddhist gestures, marks, and narrative settings with drapery and framing motifs from Iranian and Greek-speaking workshop traditions.\n\nThe response itself runs in this order: object; strand by strand; supported claim; unsupported claim; limits. Each claim is tied to something named in the materials or observed in the work, and inference is labelled as inference where it goes beyond observation.\n\nChecked against the rubric, it shows: (1) five strands separated before any influence claim; (2) local transformation described; (3) debated claims attributed; (4) provenance/context limits stated. It closes by naming one limit — what the supplied evidence cannot settle — and the next evidence that would be needed. A response that only lists headings, without the observations and checks above, does not yet meet the rubric."
    },
    "lecture": {
     "shortBeats": [
@@ -10075,7 +10086,7 @@
      "Dating by combination",
      "Official-version caution applied to relief/portrait claims"
     ],
-    "modelAnswer": "Model outline: imperial object; provincial object; shared formats; local changes; limits."
+    "modelAnswer": "Worked example — one acceptable response, not the only one. It meets the outcome: read Roman portraiture, historical relief, and domestic painting as social evidence across an empire. It answers the task as set: Compare an imperial portrait and a provincial monument: patron, setting, audience, local adaptation, and dating evidence.\n\nOn portrait as social claim: Republican veristic portraiture emphasises age lines and individual features as claims of experience and ancestral virtue. On historical relief and official story: Triumphal arches and columns carve campaign and ceremony sequences that present an official version for urban viewers. On wall painting and the house: Pompeian wall painting creates fictive architecture, garden views, and myth panels scaled to room function and viewing position.\n\nThe response itself runs in this order: imperial object; provincial object; shared formats; local changes; limits. Each claim is tied to something named in the materials or observed in the work, and inference is labelled as inference where it goes beyond observation.\n\nChecked against the rubric, it shows: (1) patron and audience specified for both; (2) local adaptation described, not assumed copying; (3) dating by combination; (4) official-version caution applied to relief/portrait claims. It closes by naming one limit — what the supplied evidence cannot settle — and the next evidence that would be needed. A response that only lists headings, without the observations and checks above, does not yet meet the rubric."
    },
    "lecture": {
     "shortBeats": [
@@ -10686,7 +10697,7 @@
    "section": 3,
    "title": "Africa I: Beyond Egypt — Nok, Aksum, and Rock-Art Traditions",
    "hours": 5,
-   "accelerated": false,
+   "accelerated": true,
    "prerequisites": [
     "first-marks-rock-art",
     "egypt-nubia-canon-tomb-temple"
@@ -10826,7 +10837,8 @@
      "imageQuery": "Met Open Access Nok terracotta head",
      "auditNotes": "Caption production note removed: CC0 candidate.",
      "rightsNote": "CC0/PD/CC BY candidate only; verify per-image rights record before use",
-     "holderUrl": "https://clevelandart.org/art/1995.21"
+     "holderUrl": "https://clevelandart.org/art/1995.21",
+     "holderName": "The Cleveland Museum of Art"
     },
     {
      "kind": "image",
@@ -11042,7 +11054,7 @@
      "Protocol stated for rock art",
      "Unsupported claim named per tradition"
     ],
-    "modelAnswer": "Model outline: three traditions in turn; chronology comparison; limits."
+    "modelAnswer": "Worked example — one acceptable response, not the only one. It meets the outcome: place Nok terracotta, Aksumite stelae and coinage, and southern African rock art in their own chronologies. It answers the task as set: Place Nok, Aksum, and one rock-painting tradition on separate chronology bars.\n\nOn nok terracotta and lost context: Nok terracotta heads and figures show modelled eyes, hairstyles, and ornaments, with thermoluminescence and associated finds supporting early dates in excavated cases. On aksum: stelae, coins, inscriptions: Aksumite stelae carve multi-storey false architecture in single stone shafts, marking elite burial areas at Aksum. On southern African rock painting: San rock painting depicts animals, human figures, and scenes whose interpretation draws on ethnography, archaeology, and descendant knowledge, with meanings debated case by case.\n\nThe response itself runs in this order: three traditions in turn; chronology comparison; limits. Each claim is tied to something named in the materials or observed in the work, and inference is labelled as inference where it goes beyond observation.\n\nChecked against the rubric, it shows: (1) separate chronologies, no continental style claim; (2) context quality graded honestly, looting named where relevant; (3) protocol stated for rock art; (4) unsupported claim named per tradition. It closes by naming one limit — what the supplied evidence cannot settle — and the next evidence that would be needed. A response that only lists headings, without the observations and checks above, does not yet meet the rubric."
    },
    "lecture": {
     "shortBeats": [
@@ -11632,7 +11644,7 @@
    "section": 3,
    "title": "Americas I: Formative Mesoamerica and the Andes",
    "hours": 5,
-   "accelerated": false,
+   "accelerated": true,
    "prerequisites": [
     "section-1"
    ],
@@ -11769,7 +11781,8 @@
      "imageQuery": "Met Open Access Olmec jade figure",
      "auditNotes": "Caption production note removed: CC0 candidate.",
      "rightsNote": "CC0/PD/CC BY candidate only; verify per-image rights record before use",
-     "holderUrl": "https://www.metmuseum.org/art/collection/search/316288"
+     "holderUrl": "https://www.metmuseum.org/art/collection/search/316288",
+     "holderName": "The Metropolitan Museum of Art"
     },
     {
      "kind": "image",
@@ -11781,7 +11794,8 @@
      "imageQuery": "Art Institute Chicago public domain stirrup spout vessel Andes",
      "auditNotes": "Caption production note removed: CC0 candidate.",
      "rightsNote": "CC0/PD/CC BY candidate only; verify per-image rights record before use",
-     "holderUrl": "https://www.artic.edu/artworks/155964"
+     "holderUrl": "https://www.artic.edu/artworks/155964",
+     "holderName": "The Art Institute of Chicago"
     },
     {
      "kind": "diagram",
@@ -11981,7 +11995,7 @@
      "Origin labels attributed or refused with reason",
      "Regional period names used, with Norte Chico placed in the Late Preceramic"
     ],
-    "modelAnswer": "Model outline: Olmec case; Andean case; comparison; refused claim and why."
+    "modelAnswer": "Worked example — one acceptable response, not the only one. It meets the outcome: compare Olmec and Chavín/Norte Chico monumentality without a single 'mother culture' claim. It answers the task as set: Compare one Olmec and one Andean monument: labour, material, setting, audience, and what origin claim you will not make.\n\nOn olmec centres and colossal heads: Olmec colossal heads are carved basalt portraits, likely of rulers, transported from distant quarries to centres such as San Lorenzo and La Venta. On norte Chico and Chavín: Norte Chico platform mounds and sunken circular courts evidence organised labour and gathering in early Andean coastal towns. On against single-origin labels: The 'mother culture' label for the Olmec is debated; interaction among Formative peers is an alternative specialist model.\n\nThe response itself runs in this order: olmec case; Andean case; comparison; refused claim and why. Each claim is tied to something named in the materials or observed in the work, and inference is labelled as inference where it goes beyond observation.\n\nChecked against the rubric, it shows: (1) labour argued from material and transport; (2) audience/setting specific; (3) origin labels attributed or refused with reason; (4) regional period names used, with Norte Chico placed in the Late Preceramic. It closes by naming one limit — what the supplied evidence cannot settle — and the next evidence that would be needed. A response that only lists headings, without the observations and checks above, does not yet meet the rubric."
    },
    "lecture": {
     "shortBeats": [
@@ -12731,7 +12745,8 @@
      "imageQuery": "Met Open Access Maya stela carved limestone",
      "auditNotes": "Caption production note removed: CC0 candidate.",
      "rightsNote": "CC0/PD/CC BY candidate only; verify per-image rights record before use",
-     "holderUrl": "https://www.artic.edu/artworks/75645"
+     "holderUrl": "https://www.artic.edu/artworks/75645",
+     "holderName": "The Art Institute of Chicago"
     },
     {
      "kind": "image",
@@ -12743,7 +12758,8 @@
      "imageQuery": "Art Institute Chicago public domain Moche portrait vessel",
      "auditNotes": "Caption production note removed: CC0 candidate.",
      "rightsNote": "CC0/PD/CC BY candidate only; verify per-image rights record before use",
-     "holderUrl": "https://clevelandart.org/art/1930.627"
+     "holderUrl": "https://clevelandart.org/art/1930.627",
+     "holderName": "The Cleveland Museum of Art"
     },
     {
      "kind": "diagram",
@@ -12958,7 +12974,7 @@
      "Debated claims attributed",
      "Regional period labels used correctly"
     ],
-    "modelAnswer": "Model outline: stela; vessel; comparison of argument modes; limits."
+    "modelAnswer": "Worked example — one acceptable response, not the only one. It meets the outcome: use iconography, writing, and urban planning as visual argument in Classic Maya, Teotihuacan, Moche, and Nazca art. It answers the task as set: Read one Maya stela and one Moche vessel: image, text or its absence, setting, audience, and one debated claim for each.\n\nOn maya stelae: image and writing: Classic Maya stelae pair royal portraiture with hieroglyphic dates and names, making dynastic argument in carved stone. On teotihuacan: plan without portraits: Teotihuacan's avenue, pyramids, and apartment compounds evidence city-scale planning and corporate organisation. On moche vessels and pyramids: Moche portrait vessels model individualised faces; whether they portray specific rulers or types is debated among specialists.\n\nThe response itself runs in this order: stela; vessel; comparison of argument modes; limits. Each claim is tied to something named in the materials or observed in the work, and inference is labelled as inference where it goes beyond observation.\n\nChecked against the rubric, it shows: (1) image and writing read together where present; (2) setting/audience specified; (3) debated claims attributed; (4) regional period labels used correctly. It closes by naming one limit — what the supplied evidence cannot settle — and the next evidence that would be needed. A response that only lists headings, without the observations and checks above, does not yet meet the rubric."
    },
    "lecture": {
     "shortBeats": [
@@ -13711,11 +13727,12 @@
      "imageQuery": "Met Open Access Ancestral Pueblo black on white pottery",
      "auditNotes": "Caption production note removed: CC0 candidate, protocol check required.",
      "rightsNote": "CC0/PD/CC BY candidate only; verify per-image rights record before use",
-     "holderUrl": "https://www.metmuseum.org/art/collection/search/717563"
+     "holderUrl": "https://www.metmuseum.org/art/collection/search/717563",
+     "holderName": "The Metropolitan Museum of Art"
     },
     {
      "kind": "image",
-     "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
+     "spec": "Text-only image study — no image is reproduced on this page. Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "exchange materials, specialised making",
      "altDraft": "No image is shown for this study. Thin copper cutout in animal or geometric form.",
      "captionDraft": "Text-only study: Hopewell cutout: distant material, ceremonial making.",
@@ -13913,7 +13930,7 @@
      "Distinct nations/traditions not merged",
      "Protocol and repatriation context stated"
     ],
-    "modelAnswer": "Model outline: earthwork; great house; comparison; protocol; limits."
+    "modelAnswer": "Worked example — one acceptable response, not the only one. It meets the outcome: interpret earthworks, effigy mounds, and Ancestral Pueblo architecture and ceramics as designed landscapes. It answers the task as set: Interpret one earthwork and one great house as designed landscapes: plan, ground experience, labour, dating, and descendant-community protocol.\n\nOn earthworks as designed landscape: Poverty Point's concentric ridges and mounds form a planned geometric landscape built by hunter-gatherer-fisher communities with organised labour. On hopewell exchange and making: Hopewell exchange moved copper, mica, shell, obsidian, and other materials across eastern North America into burial and ceremonial contexts. On ancestral Pueblo great houses: Ancestral Pueblo great houses organise multi-storey room blocks, plazas, and kivas as social and ceremonial architecture in the Southwest.\n\nThe response itself runs in this order: earthwork; great house; comparison; protocol; limits. Each claim is tied to something named in the materials or observed in the work, and inference is labelled as inference where it goes beyond observation.\n\nChecked against the rubric, it shows: (1) plan and ground views both argued; (2) labour and dating evidence named; (3) distinct nations/traditions not merged; (4) protocol and repatriation context stated. It closes by naming one limit — what the supplied evidence cannot settle — and the next evidence that would be needed. A response that only lists headings, without the observations and checks above, does not yet meet the rubric."
    },
    "lecture": {
     "shortBeats": [
@@ -14653,7 +14670,7 @@
     },
     {
      "kind": "image",
-     "spec": "Text-only image study — no image is reproduced on this page. Inspect the work at the holder record linked below.  This work comes from an Indigenous community: use the community and maker names in the holder record, and do not treat the object as a generic type.",
+     "spec": "Text-only image study — no image is reproduced on this page. Inspect the work at the holder record linked below. This work comes from an Indigenous community: use the community and maker names in the holder record, and do not treat the object as a generic type.",
      "role": "voyaging knowledge in form",
      "altDraft": "Dark carved wooden canoe prow in the form of a tattooed head with shell-inlaid eyes, on a stand.",
      "captionDraft": "Polynesia, New Zealand, Maori people, 19th century, Fishing Canoe Prow (1800s), wood with haliotis (pearl) shell inlay. Canoe carving: navigation and identity in form.",
@@ -14661,7 +14678,8 @@
      "imageQuery": "Cleveland Museum Open Access Pacific canoe prow carving",
      "auditNotes": "Caption production note removed: Substitute if not cleared.",
      "rightsNote": "CC0/PD/CC BY candidate only; verify per-image rights record before use",
-     "holderUrl": "https://clevelandart.org/art/1967.231"
+     "holderUrl": "https://clevelandart.org/art/1967.231",
+     "holderName": "The Cleveland Museum of Art"
     },
     {
      "kind": "diagram",
@@ -14866,7 +14884,7 @@
      "Protocol decision justified, not treated as missing content",
      "Survival bias named for perishable media"
     ],
-    "modelAnswer": "Model outline: Lapita case; second art; comparison; protocol decision; limits."
+    "modelAnswer": "Worked example — one acceptable response, not the only one. It meets the outcome: explain Lapita pottery and voyaging arts, treating Aboriginal Australian traditions as living, protocol-governed heritage. It answers the task as set: Compare Lapita pottery design travel with one voyaging or fibre art: material, pattern system, identity claim, and protocol governing images.\n\nOn lapita pottery and voyaging: Lapita dentate-stamped pottery distributes from the Bismarcks to western Polynesia, mapping voyaging settlement across the Pacific. On voyaging arts and knowledge: Voyaging canoes, carved prows, and sail forms encode navigation, genealogy, and community identity in Pacific traditions. On aboriginal Australian continuing traditions: Aboriginal rock painting and engraving traditions extend over tens of thousands of years and continue under community custodianship today.\n\nThe response itself runs in this order: lapita case; second art; comparison; protocol decision; limits. Each claim is tied to something named in the materials or observed in the work, and inference is labelled as inference where it goes beyond observation.\n\nChecked against the rubric, it shows: (1) local tradition names used; (2) design travel mechanism stated; (3) protocol decision justified, not treated as missing content; (4) survival bias named for perishable media. It closes by naming one limit — what the supplied evidence cannot settle — and the next evidence that would be needed. A response that only lists headings, without the observations and checks above, does not yet meet the rubric."
    },
    "lecture": {
     "shortBeats": [

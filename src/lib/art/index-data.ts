@@ -41,7 +41,7 @@ export const ART_UNIT_INDEX: ArtUnitMeta[] = [
   "section": 1,
   "title": "Shape, Form, Volume, Mass, Negative Space",
   "hours": 3,
-  "accelerated": false,
+  "accelerated": true,
   "prerequisites": [
    "slow-looking"
   ],
@@ -89,7 +89,7 @@ export const ART_UNIT_INDEX: ArtUnitMeta[] = [
   "section": 1,
   "title": "Color II: Interaction, Harmony, Optical Effect",
   "hours": 3,
-  "accelerated": false,
+  "accelerated": true,
   "prerequisites": [
    "color-systems"
   ],
@@ -105,7 +105,7 @@ export const ART_UNIT_INDEX: ArtUnitMeta[] = [
   "section": 1,
   "title": "Texture, Pattern, Ornament, Repetition",
   "hours": 3,
-  "accelerated": false,
+  "accelerated": true,
   "prerequisites": [
    "line-mark-contour-gesture"
   ],
@@ -153,7 +153,7 @@ export const ART_UNIT_INDEX: ArtUnitMeta[] = [
   "section": 1,
   "title": "Figure, Portrait, Body, Gaze",
   "hours": 3,
-  "accelerated": false,
+  "accelerated": true,
   "prerequisites": [
    "slow-looking"
   ],
@@ -475,7 +475,7 @@ export const ART_UNIT_INDEX: ArtUnitMeta[] = [
   "section": 3,
   "title": "Levant, Anatolia, and the Aegean: Art Between Empires",
   "hours": 5,
-  "accelerated": false,
+  "accelerated": true,
   "prerequisites": [
    "mesopotamia-iran-seals-relief-city",
    "egypt-nubia-canon-tomb-temple"
@@ -528,7 +528,7 @@ export const ART_UNIT_INDEX: ArtUnitMeta[] = [
   "section": 3,
   "title": "Korea and Japan I: Jōmon to the Three Kingdoms and Kofun",
   "hours": 5,
-  "accelerated": false,
+  "accelerated": true,
   "prerequisites": [
    "china-jade-bronze-tomb"
   ],
@@ -562,7 +562,7 @@ export const ART_UNIT_INDEX: ArtUnitMeta[] = [
   "section": 3,
   "title": "Hellenistic Worlds, Central Asia, and Gandhara",
   "hours": 5,
-  "accelerated": false,
+  "accelerated": true,
   "prerequisites": [
    "south-asia-indus-stupa-temple",
    "greece-temple-vase-figure"
@@ -597,7 +597,7 @@ export const ART_UNIT_INDEX: ArtUnitMeta[] = [
   "section": 3,
   "title": "Africa I: Beyond Egypt — Nok, Aksum, and Rock-Art Traditions",
   "hours": 5,
-  "accelerated": false,
+  "accelerated": true,
   "prerequisites": [
    "first-marks-rock-art",
    "egypt-nubia-canon-tomb-temple"
@@ -615,7 +615,7 @@ export const ART_UNIT_INDEX: ArtUnitMeta[] = [
   "section": 3,
   "title": "Americas I: Formative Mesoamerica and the Andes",
   "hours": 5,
-  "accelerated": false,
+  "accelerated": true,
   "prerequisites": [
    "section-1"
   ],
@@ -684,7 +684,7 @@ export const ART_UNIT_INDEX: ArtUnitMeta[] = [
   "section": 4,
   "title": "Late Antiquity: Roman, Jewish, Christian, and Sasanian Visual Worlds",
   "hours": 5,
-  "accelerated": false,
+  "accelerated": true,
   "prerequisites": [
    "hellenistic-central-asia-gandhara",
    "rome-provinces-portrait-relief-wall-city"
@@ -737,7 +737,7 @@ export const ART_UNIT_INDEX: ArtUnitMeta[] = [
   "section": 4,
   "title": "Islamic Worlds II: Regional Courts and Exchange (c. 1000-1500)",
   "hours": 5,
-  "accelerated": false,
+  "accelerated": true,
   "prerequisites": [
    "islamic-worlds-early"
   ],
@@ -824,7 +824,7 @@ export const ART_UNIT_INDEX: ArtUnitMeta[] = [
   "section": 4,
   "title": "Central Asia, Tibet, and the Mongol Exchange",
   "hours": 5,
-  "accelerated": false,
+  "accelerated": true,
   "prerequisites": [
    "hellenistic-central-asia-gandhara",
    "islamic-worlds-early",
@@ -894,7 +894,7 @@ export const ART_UNIT_INDEX: ArtUnitMeta[] = [
   "section": 4,
   "title": "Europe I: Insular, Carolingian-Ottonian, Viking, Romanesque",
   "hours": 5,
-  "accelerated": false,
+  "accelerated": true,
   "prerequisites": [
    "late-antiquity-visual-worlds",
    "byzantium-orthodox-worlds"
@@ -1007,7 +1007,7 @@ export const ART_UNIT_INDEX: ArtUnitMeta[] = [
   "section": 5,
   "title": "Northern Renaissance and the Print Revolution",
   "hours": 2.25,
-  "accelerated": false,
+  "accelerated": true,
   "prerequisites": [
    "connected-world-art-moved"
   ],
@@ -1077,7 +1077,7 @@ export const ART_UNIT_INDEX: ArtUnitMeta[] = [
   "section": 5,
   "title": "Joseon Korea and Muromachi-Momoyama Japan: Ink, Ceramics, Screens",
   "hours": 2.25,
-  "accelerated": false,
+  "accelerated": true,
   "prerequisites": [
    "ming-china-literati-porcelain"
   ],
@@ -1203,7 +1203,7 @@ export const ART_UNIT_INDEX: ArtUnitMeta[] = [
   "section": 5,
   "title": "The Dutch Republic: Market, Genre, Still Life, Global Commodities",
   "hours": 2.25,
-  "accelerated": false,
+  "accelerated": true,
   "prerequisites": [
    "northern-renaissance-print"
   ],
@@ -1291,7 +1291,7 @@ export const ART_UNIT_INDEX: ArtUnitMeta[] = [
   "section": 6,
   "title": "Realism: Labor, Poverty, Social Critique",
   "hours": 2.25,
-  "accelerated": false,
+  "accelerated": true,
   "prerequisites": [
    "romanticism-landscape-nation-empire"
   ],
@@ -1326,7 +1326,7 @@ export const ART_UNIT_INDEX: ArtUnitMeta[] = [
   "section": 6,
   "title": "Arts and Crafts, Art Nouveau, Design Reform",
   "hours": 2.25,
-  "accelerated": false,
+  "accelerated": true,
   "prerequisites": [
    "section-1",
    "section-2"
@@ -1379,7 +1379,7 @@ export const ART_UNIT_INDEX: ArtUnitMeta[] = [
   "section": 6,
   "title": "Abstraction's Many Origins",
   "hours": 2.25,
-  "accelerated": false,
+  "accelerated": true,
   "prerequisites": [
    "fauvism-cubism-futurism-manifesto-avant-gardes"
   ],
@@ -1396,7 +1396,7 @@ export const ART_UNIT_INDEX: ArtUnitMeta[] = [
   "section": 6,
   "title": "Dada and Surrealism: Anti-Art, Dream, Exile",
   "hours": 2.25,
-  "accelerated": false,
+  "accelerated": true,
   "prerequisites": [
    "fauvism-cubism-futurism-manifesto-avant-gardes"
   ],
@@ -1413,7 +1413,7 @@ export const ART_UNIT_INDEX: ArtUnitMeta[] = [
   "section": 6,
   "title": "Bauhaus, De Stijl, Constructivism: Art, Design, State",
   "hours": 2.25,
-  "accelerated": false,
+  "accelerated": true,
   "prerequisites": [
    "arts-crafts-art-nouveau-design-reform",
    "abstraction-many-origins"
@@ -1503,7 +1503,7 @@ export const ART_UNIT_INDEX: ArtUnitMeta[] = [
   "section": 6,
   "title": "Photography, Film, Photomontage, Mass Media 1918-45",
   "hours": 2.25,
-  "accelerated": false,
+  "accelerated": true,
   "prerequisites": [
    "photography-invention-global-portrait-studio",
    "dada-surrealism-anti-art-dream-exile"
@@ -1748,7 +1748,7 @@ export const ART_UNIT_INDEX: ArtUnitMeta[] = [
   "section": 7,
   "title": "Photography, Video, Installation, Social Practice 1980-2000",
   "hours": 2.25,
-  "accelerated": false,
+  "accelerated": true,
   "prerequisites": [
    "minimalism-conceptual-institutional-critique",
    "performance-body-feminist-art"
@@ -1766,7 +1766,7 @@ export const ART_UNIT_INDEX: ArtUnitMeta[] = [
   "section": 7,
   "title": "Memory, Trauma, History after 1989",
   "hours": 2.25,
-  "accelerated": false,
+  "accelerated": true,
   "prerequisites": [
    "photography-video-installation-social-practice"
   ],
@@ -1849,7 +1849,7 @@ export const ART_UNIT_INDEX: ArtUnitMeta[] = [
   "section": 8,
   "title": "Early Cities and Sacred Architecture",
   "hours": 3.5,
-  "accelerated": false,
+  "accelerated": true,
   "prerequisites": [
    "reading-buildings-plan-section-elevation"
   ],
@@ -1865,7 +1865,7 @@ export const ART_UNIT_INDEX: ArtUnitMeta[] = [
   "section": 8,
   "title": "Classical Mediterranean and Its Afterlives",
   "hours": 3.5,
-  "accelerated": false,
+  "accelerated": true,
   "prerequisites": [
    "early-cities-sacred-architecture"
   ],
@@ -1929,7 +1929,7 @@ export const ART_UNIT_INDEX: ArtUnitMeta[] = [
   "section": 8,
   "title": "Byzantine and Medieval European Architecture",
   "hours": 3.5,
-  "accelerated": false,
+  "accelerated": true,
   "prerequisites": [
    "classical-mediterranean-afterlives"
   ],
@@ -1961,7 +1961,7 @@ export const ART_UNIT_INDEX: ArtUnitMeta[] = [
   "section": 8,
   "title": "Early Modern Empires: Renaissance to Mughal and Ottoman",
   "hours": 3.5,
-  "accelerated": false,
+  "accelerated": true,
   "prerequisites": [
    "islamic-architecture-cities",
    "byzantine-medieval-european-architecture"
@@ -1978,7 +1978,7 @@ export const ART_UNIT_INDEX: ArtUnitMeta[] = [
   "section": 8,
   "title": "Industrialization, Colonial Cities and the 19th Century",
   "hours": 3.5,
-  "accelerated": false,
+  "accelerated": true,
   "prerequisites": [
    "early-modern-empires-renaissance-mughal-ottoman"
   ],
@@ -2010,7 +2010,7 @@ export const ART_UNIT_INDEX: ArtUnitMeta[] = [
   "section": 8,
   "title": "Postwar to Contemporary Architecture",
   "hours": 3.5,
-  "accelerated": false,
+  "accelerated": true,
   "prerequisites": [
    "modernism-mass-housing-globally"
   ],
@@ -2378,7 +2378,7 @@ export const ART_UNIT_INDEX: ArtUnitMeta[] = [
   "section": 10,
   "title": "Still life: sustained observation",
   "hours": 7,
-  "accelerated": false,
+  "accelerated": true,
   "prerequisites": [
    "value-light-form",
    "composition-design-drawing"
@@ -2395,7 +2395,7 @@ export const ART_UNIT_INDEX: ArtUnitMeta[] = [
   "section": 10,
   "title": "Portrait & head construction",
   "hours": 7,
-  "accelerated": false,
+  "accelerated": true,
   "prerequisites": [
    "proportion-measurement",
    "value-light-form"
@@ -2478,7 +2478,7 @@ export const ART_UNIT_INDEX: ArtUnitMeta[] = [
   "section": 10,
   "title": "Watercolor & gouache",
   "hours": 7,
-  "accelerated": false,
+  "accelerated": true,
   "prerequisites": [
    "color-perception-pigment-mixing"
   ],
@@ -2771,7 +2771,7 @@ export const ART_UNIT_INDEX: ArtUnitMeta[] = [
   "section": 12,
   "title": "Plato and Aristotle: Mimesis, Catharsis, Craft",
   "hours": 3,
-  "accelerated": false,
+  "accelerated": true,
   "prerequisites": [
    "what-is-art-definitions"
   ],
@@ -2883,7 +2883,7 @@ export const ART_UNIT_INDEX: ArtUnitMeta[] = [
   "section": 12,
   "title": "Expression and Formalism: Romanticism to Greenberg",
   "hours": 3,
-  "accelerated": false,
+  "accelerated": true,
   "prerequisites": [
    "hume-kant-taste-sublime"
   ],
@@ -3109,7 +3109,7 @@ export const ART_UNIT_INDEX: ArtUnitMeta[] = [
 /** Content pin for public/art-content/*.json (see content-store.ts). */
 export const ART_CONTENT_PIN: ContentPin = {
  "surface": "art",
- "version": "c82e1a888f927a7e",
+ "version": "7ef8381663be17fd",
  "counts": {
   "sections": 13,
   "units": 184,
@@ -3118,83 +3118,83 @@ export const ART_CONTENT_PIN: ContentPin = {
  },
  "sections": {
   "section-01": {
-   "sha256": "cea35bfd92467e3beffa233d5e56f50f6bf52876a36e77bdfdf8e8d72eb38de5",
-   "bytes": 718103,
+   "sha256": "dac4716212f1d329eded3900988fb3e7eb672d78854db151d3c75f470b3c63b6",
+   "bytes": 740351,
    "units": 12
   },
   "section-02": {
-   "sha256": "819a2ccca61536d823a5d4aea278f9aa5d2ef6edb429322bae51de66034dc22b",
-   "bytes": 820201,
+   "sha256": "a846daa844a68b914e4f693701348827c8533d2b5e9f25148154ad7c3fb22f18",
+   "bytes": 839670,
    "units": 12
   },
   "section-03": {
-   "sha256": "5c9f6bd3566c89c590a7ef493695eec9c8e89636b13f8ce95068d979f2b050da",
-   "bytes": 1028117,
+   "sha256": "e4ef87ea764614344f1f155379628687ca3b2b9b8bda14af937ceeab3871f7f3",
+   "bytes": 1054299,
    "units": 16
   },
   "section-04": {
-   "sha256": "ca0d024bc6d4e8ec4e1bab7855744a4aa9459c5968658b2aa1bf31af88ac720a",
-   "bytes": 1088964,
+   "sha256": "f2d59913bbf8617f9614aada61ae5b589b10d8b1fda03f2696851e74b2530eb8",
+   "bytes": 1113289,
    "units": 16
   },
   "section-05": {
-   "sha256": "397827faae61cd6a5100527efd662f2f055b1b3816f6b08a85737c4194594f10",
-   "bytes": 882393,
+   "sha256": "b83276b54baaedbef90290012f4a8a65bfdcca74d7aa227c9c9d4af1b6316a2b",
+   "bytes": 856176,
    "units": 16
   },
   "section-06": {
-   "sha256": "b477d4a5e9bb7dec35db7f2b3a94d95d4c41e74d75fb790639ab091af9fbf1d0",
-   "bytes": 903904,
+   "sha256": "a6285327f8f95c13284c2e94f716893bcb1fb222e561ab618c828c01783d137d",
+   "bytes": 880896,
    "units": 16
   },
   "section-07": {
-   "sha256": "eeb4a7ed2e9157046c2b8716ce6f6dc8b11a4939fcaeee3e924c1db20f60bcfe",
-   "bytes": 860640,
+   "sha256": "f2be6f72ad68531c228978c7badcdafcb89323eff9dbe5a2715344bbab5b843e",
+   "bytes": 883912,
    "units": 16
   },
   "section-08": {
-   "sha256": "c08f95c52cf661e28a1124a9b747465cf3380ed4d944a7d1ae645bb76d55e9ef",
-   "bytes": 923717,
+   "sha256": "0ab17da33471b7d21b7283abcad261f4e7af290f18410af81b123f7e9742d62e",
+   "bytes": 945154,
    "units": 14
   },
   "section-09": {
-   "sha256": "75cbd1ab47cd937c476096c5aca56975703b6b48d86af47e99608bfbef527842",
-   "bytes": 846411,
+   "sha256": "02fb475dae3314d633412473acfef115e1be4404576e998de892d039a80554cc",
+   "bytes": 868968,
    "units": 14
   },
   "section-10": {
-   "sha256": "f813f25f43530ddfa35900104ac6bd364bc4436c080d3de8a5fd613b155b5929",
-   "bytes": 994246,
+   "sha256": "3fe7a289ab1ccb760a54e157ff075bacffb92d5d00867214509d33cbe1495c54",
+   "bytes": 1033720,
    "units": 16
   },
   "section-11": {
-   "sha256": "72a3a2c1db48b524fcbf43398af23347592fb05c04c5a74a60fba365de1d0ac3",
-   "bytes": 924314,
+   "sha256": "51c15cb5a2a04172e28fa2dabea5e8074be577043ddef789fe1d46e15c72c2bd",
+   "bytes": 958618,
    "units": 14
   },
   "section-12": {
-   "sha256": "93528fd9d4010e62308a57df2d7451fb58776bb395e21e69b55134ab917ee2ae",
-   "bytes": 731700,
+   "sha256": "7ccc1abc1abdb18c8ed17d6e568d759a4d81aa1cbc53d94f0c47256623ae7afb",
+   "bytes": 751649,
    "units": 12
   },
   "section-13": {
-   "sha256": "a391fd2c050be1a1406f484a22ae2e61086aba26520f3c64bab2ae4ec0a31dca",
-   "bytes": 606961,
+   "sha256": "63b06f97a928dd25a53c7e3d6ee8cf6a127a3d429d5ddeb31655efaa4af56be9",
+   "bytes": 623963,
    "units": 10
   },
   "sources": {
-   "sha256": "b6c895e036834d0ac9a961b30bc021d30d47c0d1cb7ab6eb8705b0987c7f3f4b",
-   "bytes": 112866,
-   "units": 394
+   "sha256": "05d78339d98ed750f117df24617f087563546f600af624ee0bf56469fee92712",
+   "bytes": 113724,
+   "units": 397
   },
   "rubrics": {
-   "sha256": "1260f93c077a6a539f64b50007ee29ee48e087039bb41c36647ca36af766b2ba",
-   "bytes": 284772,
+   "sha256": "8c3c1ad939cb3c06a0e610f6ae02cac1c8aae58dd55be6a7f8223fceb4499b28",
+   "bytes": 596679,
    "units": 184
   },
   "image-records": {
-   "sha256": "8b053ab5592f1040ee3beec8eeadf61a947acfbe1f6473f29de4c9ba2dff51d6",
-   "bytes": 429480,
+   "sha256": "2845ed58233dca0a51052ac3ce0f253dbe223e06281629bd85e1ddc5a60437d2",
+   "bytes": 434773,
    "units": 118
   }
  }

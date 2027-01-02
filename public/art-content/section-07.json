@@ -389,7 +389,7 @@
      "Avoids center-and-copy language or justifies it",
      "Names holder, date, and medium for both works"
     ],
-    "modelAnswer": "Open with tombstone data; describe surfaces; cite Rosenberg, Greenberg, Yoshihara, or Tiampo as apt; close with what description alone could not settle."
+    "modelAnswer": "Worked example — one acceptable response, not the only one. It meets the outcome: compare Abstract Expressionism, Art Informel, and Gutai without treating one city as the origin and the others as copies. It answers the task as set: Compare Jackson Pollock, Autumn Rhythm: Number 30, 1950 (Metropolitan Museum of Art: http://www.metmuseum.org/art/collection/search/488978) with Shiraga Kazuo, Challenging Mud, 1955 (Smarthistory: https://smarthistory.org/shiraga-kazuo-challenging-mud/).\n\nOn three places, three arguments: Harold Rosenberg, writing in 1952, described the New York canvas as an arena in which the painter acts, a framing that made gesture and decision central to Abstract Expressionism. On what the surface records: Drip, stain, scrape, and impasto are evidence: each implies a tool, a distance from the canvas, a speed, and a decision about control. On institutions and the Cold War: Museums, magazines, and touring exhibitions carried postwar abstraction across borders; who showed where, and who paid, shaped which version of abstraction became famous.\n\nThe response itself runs in this order: opens with tombstone data; describe surfaces; cite Rosenberg, Greenberg, Yoshihara, or Tiampo as apt; close with what description alone could not settle. Each claim is tied to something named in the materials or observed in the work, and inference is labelled as inference where it goes beyond observation.\n\nChecked against the rubric, it shows: (1) describes scale, edge, and surface from looking; (2) states each scene's problem with a cited source; (3) avoids center-and-copy language or justifies it; (4) names holder, date, and medium for both works. It closes by naming one limit — what the supplied evidence cannot settle — and the next evidence that would be needed. A response that only lists headings, without the observations and checks above, does not yet meet the rubric."
    },
    "lecture": {
     "shortBeats": [
@@ -408,7 +408,7 @@
       "sourceRefs": [
        {
         "source": "tiampo-2011",
-        "locator": "topic: comparing international abstraction"
+        "locator": "on comparing international abstraction"
        }
       ],
       "slideTitle": "Postwar Abstraction: New York, Paris, Gutai"
@@ -419,15 +419,15 @@
       "sourceRefs": [
        {
         "source": "rosenberg-1952",
-        "locator": "topic: canvas as arena"
+        "locator": "on canvas as arena"
        },
        {
         "source": "greenberg-1960",
-        "locator": "topic: flatness and medium"
+        "locator": "on flatness and medium"
        },
        {
         "source": "met-heilbrunn",
-        "locator": "topic: scale in New York painting"
+        "locator": "on scale in New York painting"
        }
       ],
       "slideTitle": "Three places, three arguments: New York"
@@ -438,15 +438,15 @@
       "sourceRefs": [
        {
         "source": "foster-2016",
-        "locator": "topic: Art Informel as tendency"
+        "locator": "on Art Informel as tendency"
        },
        {
         "source": "yoshihara-1956",
-        "locator": "topic: letting matter live"
+        "locator": "on letting matter live"
        },
        {
         "source": "tiampo-2011",
-        "locator": "topic: Gutai international dialogue"
+        "locator": "on Gutai international dialogue"
        }
       ],
       "slideTitle": "Three places, three arguments: Paris"
@@ -457,11 +457,11 @@
       "sourceRefs": [
        {
         "source": "tiampo-2011",
-        "locator": "topic: Shiraga and Gutai action"
+        "locator": "on Shiraga and Gutai action"
        },
        {
         "source": "tomii-2016",
-        "locator": "topic: distinguishing later performance"
+        "locator": "on distinguishing later performance"
        }
       ],
       "slideTitle": "Three places, three arguments: Gutai"
@@ -472,15 +472,15 @@
       "sourceRefs": [
        {
         "source": "tomii-2016",
-        "locator": "topic: center and publishing power"
+        "locator": "on center and publishing power"
        },
        {
         "source": "munroe-1994",
-        "locator": "topic: postwar Japanese art context"
+        "locator": "on postwar Japanese art context"
        },
        {
         "source": "tiampo-2011",
-        "locator": "topic: circulation and institutions"
+        "locator": "on circulation and institutions"
        }
       ],
       "slideTitle": "Institutions and the Cold War"
@@ -491,11 +491,11 @@
       "sourceRefs": [
        {
         "source": "met-open-access",
-        "locator": "topic: public domain releases"
+        "locator": "on public domain releases"
        },
        {
         "source": "us-copyright-office",
-        "locator": "topic: layered artwork and photograph rights"
+        "locator": "on layered artwork and photograph rights"
        }
       ],
       "slideTitle": "Rights and looking in this section"
@@ -506,11 +506,11 @@
       "sourceRefs": [
        {
         "source": "tiampo-2011",
-        "locator": "topic: comparison without a center"
+        "locator": "on comparison without a center"
        },
        {
         "source": "foster-2016",
-        "locator": "topic: distinct postwar practices"
+        "locator": "on distinct postwar practices"
        }
       ],
       "slideTitle": "Looking exercise: surface before story"
@@ -551,7 +551,7 @@
       "sourceRefs": [
        {
         "source": "tiampo-2011",
-        "locator": "topic: comparing international abstraction"
+        "locator": "on comparing international abstraction"
        }
       ]
      },
@@ -567,11 +567,11 @@
       "sourceRefs": [
        {
         "source": "rosenberg-1952",
-        "locator": "topic: canvas as arena"
+        "locator": "on canvas as arena"
        },
        {
         "source": "greenberg-1960",
-        "locator": "topic: flatness and medium"
+        "locator": "on flatness and medium"
        }
       ]
      },
@@ -587,7 +587,7 @@
       "sourceRefs": [
        {
         "source": "foster-2016",
-        "locator": "topic: Art Informel internal differences"
+        "locator": "on Art Informel internal differences"
        }
       ]
      },
@@ -603,7 +603,7 @@
       "sourceRefs": [
        {
         "source": "tiampo-2011",
-        "locator": "topic: Gutai in international dialogue"
+        "locator": "on Gutai in international dialogue"
        }
       ]
      },
@@ -619,7 +619,7 @@
       "sourceRefs": [
        {
         "source": "foster-2016",
-        "locator": "topic: gesture and matter in abstraction"
+        "locator": "on gesture and matter in abstraction"
        }
       ]
      },
@@ -635,7 +635,7 @@
       "sourceRefs": [
        {
         "source": "yoshihara-1956",
-        "locator": "topic: matter and spirit"
+        "locator": "on matter and spirit"
        }
       ]
      },
@@ -651,7 +651,7 @@
       "sourceRefs": [
        {
         "source": "met-heilbrunn",
-        "locator": "topic: scale in New York painting"
+        "locator": "on scale in New York painting"
        }
       ]
      },
@@ -667,11 +667,11 @@
       "sourceRefs": [
        {
         "source": "tiampo-2011",
-        "locator": "topic: Shiraga and Gutai action"
+        "locator": "on Shiraga and Gutai action"
        },
        {
         "source": "tomii-2016",
-        "locator": "topic: distinguishing 1950s and 1960s practice"
+        "locator": "on distinguishing 1950s and 1960s practice"
        }
       ]
      },
@@ -687,7 +687,7 @@
       "sourceRefs": [
        {
         "source": "tiampo-2011",
-        "locator": "topic: circulation through exhibitions and magazines"
+        "locator": "on circulation through exhibitions and magazines"
        }
       ]
      },
@@ -703,11 +703,11 @@
       "sourceRefs": [
        {
         "source": "tomii-2016",
-        "locator": "topic: center and periphery"
+        "locator": "on center and periphery"
        },
        {
         "source": "munroe-1994",
-        "locator": "topic: postwar Japanese art in context"
+        "locator": "on postwar Japanese art in context"
        }
       ]
      },
@@ -723,11 +723,11 @@
       "sourceRefs": [
        {
         "source": "met-open-access",
-        "locator": "topic: open access and public domain"
+        "locator": "on open access and public domain"
        },
        {
         "source": "us-copyright-office",
-        "locator": "topic: artwork and photograph rights"
+        "locator": "on artwork and photograph rights"
        }
       ]
      },
@@ -743,7 +743,7 @@
       "sourceRefs": [
        {
         "source": "met-heilbrunn",
-        "locator": "topic: close looking at postwar painting"
+        "locator": "on close looking at postwar painting"
        }
       ]
      },
@@ -759,11 +759,11 @@
       "sourceRefs": [
        {
         "source": "foster-2016",
-        "locator": "topic: differences within postwar abstraction"
+        "locator": "on differences within postwar abstraction"
        },
        {
         "source": "tiampo-2011",
-        "locator": "topic: comparison without a center"
+        "locator": "on comparison without a center"
        }
       ]
      },
@@ -899,11 +899,11 @@
       "sourceRefs": [
        {
         "source": "tiampo-2011",
-        "locator": "topic: comparing on local terms"
+        "locator": "on comparing on local terms"
        },
        {
         "source": "met-heilbrunn",
-        "locator": "topic: scale and viewing"
+        "locator": "on scale and viewing"
        }
       ]
      }
@@ -1353,7 +1353,7 @@
      "Explains local market or political setting with citation",
      "States rights status and why description replaces reproduction"
     ],
-    "modelAnswer": "Open with tombstone data; follow source to procedure to setting; compare meanings; close on rights layers."
+    "modelAnswer": "Worked example — one acceptable response, not the only one. It meets the outcome: compare United States and British Pop with Nouveau Réalisme and variants in Japan, Brazil, and elsewhere. It answers the task as set: Compare Andy Warhol, Campbell's Soup Cans, 1962 (Museum of Modern Art: https://www.moma.org/collection/works/79809) with César, Three Compressions, 1968 (Tate: https://www.tate.org.uk/art/artworks/cesar-three-compressions-t01052).\n\nOn where Pop started, and where it did not: British Pop emerged in the 1950s around the Independent Group's interest in mass culture, before the better-known New York moment of the early 1960s. On repetition, print, and the absent hand: Screenprinting let an image repeat with small variations in ink and registration, making sameness and difference visible at once. On pop beyond the United States and Britain: Japanese artists of the 1960s quoted consumer goods, manga, and American imports inside a rapidly changing domestic market, a context Tomii reconstructs in detail.\n\nThe response itself runs in this order: opens with tombstone data; follow source to procedure to setting; compare meanings; close on rights layers. Each claim is tied to something named in the materials or observed in the work, and inference is labelled as inference where it goes beyond observation.\n\nChecked against the rubric, it shows: (1) identifies source image or object for both works; (2) describes procedure: repetition, scale, or accumulation; (3) explains local market or political setting with citation; (4) states rights status and why description replaces reproduction. It closes by naming one limit — what the supplied evidence cannot settle — and the next evidence that would be needed. A response that only lists headings, without the observations and checks above, does not yet meet the rubric."
    },
    "lecture": {
     "shortBeats": [
@@ -1372,11 +1372,11 @@
       "sourceRefs": [
        {
         "source": "crow-1996",
-        "locator": "topic: consumer imagery and method"
+        "locator": "on consumer imagery and method"
        },
        {
         "source": "foster-2016",
-        "locator": "topic: appropriation and objects"
+        "locator": "on appropriation and objects"
        }
       ],
       "slideTitle": "Pop and Nouveau Réalisme: The Consumer Image Worldwide"
@@ -1387,11 +1387,11 @@
       "sourceRefs": [
        {
         "source": "alloway-1969",
-        "locator": "topic: seriousness of popular culture"
+        "locator": "on seriousness of popular culture"
        },
        {
         "source": "crow-1996",
-        "locator": "topic: British Pop and consumer capitalism"
+        "locator": "on British Pop and consumer capitalism"
        }
       ],
       "slideTitle": "Where Pop started, and where it did not"
@@ -1402,7 +1402,7 @@
       "sourceRefs": [
        {
         "source": "foster-2016",
-        "locator": "topic: Restany, Arman, and César"
+        "locator": "on Restany, Arman, and César"
        }
       ],
       "slideTitle": "Nouveau Réalisme: real objects, urban debris"
@@ -1413,11 +1413,11 @@
       "sourceRefs": [
        {
         "source": "stokstad-cothren-2025",
-        "locator": "topic: screenprint repetition"
+        "locator": "on screenprint repetition"
        },
        {
         "source": "foster-1996",
-        "locator": "topic: repetition and trauma"
+        "locator": "on repetition and trauma"
        }
       ],
       "slideTitle": "Repetition, print, and the absent hand"
@@ -1428,15 +1428,15 @@
       "sourceRefs": [
        {
         "source": "tomii-2016",
-        "locator": "topic: Japanese consumer and manga imagery"
+        "locator": "on Japanese consumer and manga imagery"
        },
        {
         "source": "ramirez-olea-2004",
-        "locator": "topic: Brazilian politics and media"
+        "locator": "on Brazilian politics and media"
        },
        {
         "source": "giunta-2007",
-        "locator": "topic: Argentine international visibility"
+        "locator": "on Argentine international visibility"
        }
       ],
       "slideTitle": "Pop beyond the United States and Britain"
@@ -1447,7 +1447,7 @@
       "sourceRefs": [
        {
         "source": "us-copyright-office",
-        "locator": "topic: fair use and quoted sources"
+        "locator": "on fair use and quoted sources"
        }
       ],
       "slideTitle": "Rights inside the work"
@@ -1458,11 +1458,11 @@
       "sourceRefs": [
        {
         "source": "crow-1996",
-        "locator": "topic: historical recognition"
+        "locator": "on historical recognition"
        },
        {
         "source": "giunta-2007",
-        "locator": "topic: avoiding center-based accounts"
+        "locator": "on avoiding center-based accounts"
        }
       ],
       "slideTitle": "Looking exercise: trace the source"
@@ -1503,7 +1503,7 @@
       "sourceRefs": [
        {
         "source": "crow-1996",
-        "locator": "topic: consumer imagery in art"
+        "locator": "on consumer imagery in art"
        }
       ]
      },
@@ -1519,11 +1519,11 @@
       "sourceRefs": [
        {
         "source": "crow-1996",
-        "locator": "topic: British Pop before New York"
+        "locator": "on British Pop before New York"
        },
        {
         "source": "alloway-1969",
-        "locator": "topic: popular culture as serious field"
+        "locator": "on popular culture as serious field"
        }
       ]
      },
@@ -1539,11 +1539,11 @@
       "sourceRefs": [
        {
         "source": "crow-1996",
-        "locator": "topic: consumer capitalism and dissent"
+        "locator": "on consumer capitalism and dissent"
        },
        {
         "source": "alloway-1969",
-        "locator": "topic: affirmative view of popular culture"
+        "locator": "on affirmative view of popular culture"
        }
       ]
      },
@@ -1559,7 +1559,7 @@
       "sourceRefs": [
        {
         "source": "foster-2016",
-        "locator": "topic: Nouveau Réalisme, Arman and César"
+        "locator": "on Nouveau Réalisme, Arman and César"
        }
       ]
      },
@@ -1575,7 +1575,7 @@
       "sourceRefs": [
        {
         "source": "foster-2016",
-        "locator": "topic: César's compressions"
+        "locator": "on César's compressions"
        }
       ]
      },
@@ -1591,7 +1591,7 @@
       "sourceRefs": [
        {
         "source": "stokstad-cothren-2025",
-        "locator": "topic: screenprinting and repetition"
+        "locator": "on screenprinting and repetition"
        }
       ]
      },
@@ -1607,11 +1607,11 @@
       "sourceRefs": [
        {
         "source": "foster-1996",
-        "locator": "topic: repetition and trauma"
+        "locator": "on repetition and trauma"
        },
        {
         "source": "alloway-1969",
-        "locator": "topic: affirmative account of Pop"
+        "locator": "on affirmative account of Pop"
        }
       ]
      },
@@ -1627,7 +1627,7 @@
       "sourceRefs": [
        {
         "source": "tomii-2016",
-        "locator": "topic: 1960s Japanese consumer imagery"
+        "locator": "on 1960s Japanese consumer imagery"
        }
       ]
      },
@@ -1643,7 +1643,7 @@
       "sourceRefs": [
        {
         "source": "ramirez-olea-2004",
-        "locator": "topic: Brazilian art, media, and politics"
+        "locator": "on Brazilian art, media, and politics"
        }
       ]
      },
@@ -1659,7 +1659,7 @@
       "sourceRefs": [
        {
         "source": "giunta-2007",
-        "locator": "topic: Argentine art and internationalism"
+        "locator": "on Argentine art and internationalism"
        }
       ]
      },
@@ -1675,7 +1675,7 @@
       "sourceRefs": [
        {
         "source": "us-copyright-office",
-        "locator": "topic: fair use and layered rights"
+        "locator": "on fair use and layered rights"
        }
       ]
      },
@@ -1691,7 +1691,7 @@
       "sourceRefs": [
        {
         "source": "crow-1996",
-        "locator": "topic: historical recognition of consumer images"
+        "locator": "on historical recognition of consumer images"
        }
       ]
      },
@@ -1707,11 +1707,11 @@
       "sourceRefs": [
        {
         "source": "foster-2016",
-        "locator": "topic: Pop and Nouveau Réalisme"
+        "locator": "on Pop and Nouveau Réalisme"
        },
        {
         "source": "giunta-2007",
-        "locator": "topic: limits of center-based accounts"
+        "locator": "on limits of center-based accounts"
        }
       ]
      },
@@ -1839,11 +1839,11 @@
       "sourceRefs": [
        {
         "source": "crow-1996",
-        "locator": "topic: reading consumer imagery"
+        "locator": "on reading consumer imagery"
        },
        {
         "source": "foster-2016",
-        "locator": "topic: procedures compared"
+        "locator": "on procedures compared"
        }
       ]
      }
@@ -2323,7 +2323,7 @@
      "Explains certificate or fabrication role",
      "Notes rights status for reproduction"
     ],
-    "modelAnswer": "Open with tombstone data; ask what the work is; test object against idea against system; close with the deciding evidence."
+    "modelAnswer": "Worked example — one acceptable response, not the only one. It meets the outcome: explain the move from object to idea and system, and the critics who challenged each step. It answers the task as set: Compare Donald Judd, Untitled, 1967 (Museum of Modern Art: https://www.moma.org/collection/works/81324) with Sol LeWitt, Wall Drawing 46, 1970 (MASS MoCA: https://massmoca.org/event/walldrawing46/).\n\nOn minimalism: the object in the room: Donald Judd's 1965 essay Specific Objects rejected painting and sculpture categories in favor of whole, literal things in real space. On conceptual art: idea, language, documentation: Sol LeWitt wrote in 1967 that the idea becomes a machine that makes the art, with execution a perfunctory affair. On institutional critique: Institutional critique examines museums, galleries, and funding as conditions that shape meaning, not neutral containers.\n\nThe response itself runs in this order: opens with tombstone data; ask what the work is; test object against idea against system; close with the deciding evidence. Each claim is tied to something named in the materials or observed in the work, and inference is labelled as inference where it goes beyond observation.\n\nChecked against the rubric, it shows: (1) identifies object, instruction, or documentation status; (2) cites Judd, LeWitt, Kosuth, or Alberro accurately; (3) explains certificate or fabrication role; (4) notes rights status for reproduction. It closes by naming one limit — what the supplied evidence cannot settle — and the next evidence that would be needed. A response that only lists headings, without the observations and checks above, does not yet meet the rubric."
    },
    "lecture": {
     "shortBeats": [
@@ -2342,11 +2342,11 @@
       "sourceRefs": [
        {
         "source": "foster-2016",
-        "locator": "topic: Minimalism and viewer"
+        "locator": "on Minimalism and viewer"
        },
        {
         "source": "kwon-2002",
-        "locator": "topic: room and institution"
+        "locator": "on room and institution"
        }
       ]
      },
@@ -2356,15 +2356,15 @@
       "sourceRefs": [
        {
         "source": "judd-1965",
-        "locator": "topic: specific objects"
+        "locator": "on specific objects"
        },
        {
         "source": "foster-1996",
-        "locator": "topic: theatricality debate"
+        "locator": "on theatricality debate"
        },
        {
         "source": "buskirk-2003",
-        "locator": "topic: fabrication and authorship"
+        "locator": "on fabrication and authorship"
        }
       ]
      },
@@ -2374,15 +2374,15 @@
       "sourceRefs": [
        {
         "source": "harrison-wood-2003",
-        "locator": "topic: LeWitt on the idea"
+        "locator": "on LeWitt on the idea"
        },
        {
         "source": "kosuth-1969",
-        "locator": "topic: art as concept"
+        "locator": "on art as concept"
        },
        {
         "source": "alberro-2003",
-        "locator": "topic: publicity and markets"
+        "locator": "on publicity and markets"
        }
       ]
      },
@@ -2392,15 +2392,15 @@
       "sourceRefs": [
        {
         "source": "kwon-2002",
-        "locator": "topic: three kinds of site"
+        "locator": "on three kinds of site"
        },
        {
         "source": "robertson-mcdaniel-2021",
-        "locator": "topic: Haacke and Fraser"
+        "locator": "on Haacke and Fraser"
        },
        {
         "source": "bishop-2012",
-        "locator": "topic: absorbed critique"
+        "locator": "on absorbed critique"
        }
       ]
      },
@@ -2410,11 +2410,11 @@
       "sourceRefs": [
        {
         "source": "buskirk-2003",
-        "locator": "topic: realization, copy, documentation"
+        "locator": "on realization, copy, documentation"
        },
        {
         "source": "us-copyright-office",
-        "locator": "topic: copyright and ownership"
+        "locator": "on copyright and ownership"
        }
       ]
      },
@@ -2424,15 +2424,15 @@
       "sourceRefs": [
        {
         "source": "foster-2016",
-        "locator": "topic: object to system"
+        "locator": "on object to system"
        },
        {
         "source": "alberro-2003",
-        "locator": "topic: distribution systems"
+        "locator": "on distribution systems"
        },
        {
         "source": "bishop-2012",
-        "locator": "topic: limits of critique"
+        "locator": "on limits of critique"
        }
       ]
      },
@@ -2442,11 +2442,11 @@
       "sourceRefs": [
        {
         "source": "kwon-2002",
-        "locator": "topic: surroundings and site"
+        "locator": "on surroundings and site"
        },
        {
         "source": "buskirk-2003",
-        "locator": "topic: certificate and instruction"
+        "locator": "on certificate and instruction"
        }
       ]
      }
@@ -2486,11 +2486,11 @@
       "sourceRefs": [
        {
         "source": "foster-2016",
-        "locator": "topic: Minimalism and the viewer"
+        "locator": "on Minimalism and the viewer"
        },
        {
         "source": "lippard-1973",
-        "locator": "topic: texts and instructions as works"
+        "locator": "on texts and instructions as works"
        }
       ]
      },
@@ -2506,7 +2506,7 @@
       "sourceRefs": [
        {
         "source": "judd-1965",
-        "locator": "topic: literal objects in real space"
+        "locator": "on literal objects in real space"
        }
       ]
      },
@@ -2522,11 +2522,11 @@
       "sourceRefs": [
        {
         "source": "judd-1965",
-        "locator": "topic: whole objects and real space"
+        "locator": "on whole objects and real space"
        },
        {
         "source": "foster-2016",
-        "locator": "topic: repeated units and bodily scale"
+        "locator": "on repeated units and bodily scale"
        }
       ]
      },
@@ -2542,11 +2542,11 @@
       "sourceRefs": [
        {
         "source": "foster-1996",
-        "locator": "topic: theatricality debate"
+        "locator": "on theatricality debate"
        },
        {
         "source": "foster-2016",
-        "locator": "topic: viewer movement and scale"
+        "locator": "on viewer movement and scale"
        }
       ]
      },
@@ -2562,7 +2562,7 @@
       "sourceRefs": [
        {
         "source": "buskirk-2003",
-        "locator": "topic: fabrication and authorship"
+        "locator": "on fabrication and authorship"
        }
       ]
      },
@@ -2578,7 +2578,7 @@
       "sourceRefs": [
        {
         "source": "harrison-wood-2003",
-        "locator": "topic: LeWitt on idea and execution"
+        "locator": "on LeWitt on idea and execution"
        }
       ]
      },
@@ -2594,11 +2594,11 @@
       "sourceRefs": [
        {
         "source": "harrison-wood-2003",
-        "locator": "topic: instruction and execution"
+        "locator": "on instruction and execution"
        },
        {
         "source": "buskirk-2003",
-        "locator": "topic: certificates and later realizations"
+        "locator": "on certificates and later realizations"
        }
       ]
      },
@@ -2614,11 +2614,11 @@
       "sourceRefs": [
        {
         "source": "kosuth-1969",
-        "locator": "topic: art after philosophy"
+        "locator": "on art after philosophy"
        },
        {
         "source": "lippard-1973",
-        "locator": "topic: dematerialization 1966 to 1972"
+        "locator": "on dematerialization 1966 to 1972"
        }
       ]
      },
@@ -2634,7 +2634,7 @@
       "sourceRefs": [
        {
         "source": "alberro-2003",
-        "locator": "topic: publicity and distribution"
+        "locator": "on publicity and distribution"
        }
       ]
      },
@@ -2650,11 +2650,11 @@
       "sourceRefs": [
        {
         "source": "kwon-2002",
-        "locator": "topic: institutions as conditions"
+        "locator": "on institutions as conditions"
        },
        {
         "source": "robertson-mcdaniel-2021",
-        "locator": "topic: Haacke and Fraser"
+        "locator": "on Haacke and Fraser"
        }
       ]
      },
@@ -2670,7 +2670,7 @@
       "sourceRefs": [
        {
         "source": "kwon-2002",
-        "locator": "topic: physical, institutional, discursive site"
+        "locator": "on physical, institutional, discursive site"
        }
       ]
      },
@@ -2686,11 +2686,11 @@
       "sourceRefs": [
        {
         "source": "bishop-2012",
-        "locator": "topic: absorption of critique"
+        "locator": "on absorption of critique"
        },
        {
         "source": "us-copyright-office",
-        "locator": "topic: ownership versus reproduction rights"
+        "locator": "on ownership versus reproduction rights"
        }
       ]
      },
@@ -2706,11 +2706,11 @@
       "sourceRefs": [
        {
         "source": "foster-2016",
-        "locator": "topic: Minimalism and after"
+        "locator": "on Minimalism and after"
        },
        {
         "source": "buskirk-2003",
-        "locator": "topic: decisions, fabrication, realization"
+        "locator": "on decisions, fabrication, realization"
        }
       ]
      },
@@ -2842,11 +2842,11 @@
       "sourceRefs": [
        {
         "source": "kwon-2002",
-        "locator": "topic: site and surroundings"
+        "locator": "on site and surroundings"
        },
        {
         "source": "buskirk-2003",
-        "locator": "topic: certificates and instructions"
+        "locator": "on certificates and instructions"
        }
       ]
      }
@@ -3306,7 +3306,7 @@
      "Cites Nochlin, Pollock, Jones, or Phelan accurately",
      "Names photographer or documenter where known"
     ],
-    "modelAnswer": "Open with tombstone data; describe event then remainder; connect to institutional critique; close on what documentation cannot show."
+    "modelAnswer": "Worked example — one acceptable response, not the only one. It meets the outcome: state feminist art's institutional critique from primary texts and analyze performance documentation honestly. It answers the task as set: Choose one work.\n\nOn the feminist critique of institutions: Linda Nochlin argued in 1971 that the absence of recognized women artists reflected institutional barriers in training and patronage, not lack of talent. On body as material, audience as condition: Amelia Jones reads body art through the performing subject, where artist and artwork coincide and spectatorship becomes unstable. On labor, maintenance, and the everyday: Feminist practices made maintenance and care visible as labor: Mierle Laderman Ukeles's Maintenance Art manifesto of 1969 named cleaning and care as art, challenging the heroic model of production.\n\nThe response itself runs in this order: opens with tombstone data; describe event then remainder; connect to institutional critique; close on what documentation cannot show. Each claim is tied to something named in the materials or observed in the work, and inference is labelled as inference where it goes beyond observation.\n\nChecked against the rubric, it shows: (1) separates live event from documentation; (2) states audience rules and duration; (3) cites Nochlin, Pollock, Jones, or Phelan accurately; (4) names photographer or documenter where known. It closes by naming one limit — what the supplied evidence cannot settle — and the next evidence that would be needed. A response that only lists headings, without the observations and checks above, does not yet meet the rubric."
    },
    "lecture": {
     "shortBeats": [
@@ -3325,11 +3325,11 @@
       "sourceRefs": [
        {
         "source": "nochlin-1971",
-        "locator": "topic: institutional critique"
+        "locator": "on institutional critique"
        },
        {
         "source": "phelan-1993",
-        "locator": "topic: limits of documentation"
+        "locator": "on limits of documentation"
        }
       ]
      },
@@ -3339,15 +3339,15 @@
       "sourceRefs": [
        {
         "source": "nochlin-1971",
-        "locator": "topic: training and patronage barriers"
+        "locator": "on training and patronage barriers"
        },
        {
         "source": "pollock-1988",
-        "locator": "topic: changing the canon"
+        "locator": "on changing the canon"
        },
        {
         "source": "smarthistory",
-        "locator": "topic: protests and alternative spaces"
+        "locator": "on protests and alternative spaces"
        }
       ]
      },
@@ -3357,11 +3357,11 @@
       "sourceRefs": [
        {
         "source": "jones-1998",
-        "locator": "topic: performing subject"
+        "locator": "on performing subject"
        },
        {
         "source": "phelan-1993",
-        "locator": "topic: event and record"
+        "locator": "on event and record"
        }
       ]
      },
@@ -3371,15 +3371,15 @@
       "sourceRefs": [
        {
         "source": "pollock-1988",
-        "locator": "topic: maintenance and production"
+        "locator": "on maintenance and production"
        },
        {
         "source": "robertson-mcdaniel-2021",
-        "locator": "topic: everyday formats"
+        "locator": "on everyday formats"
        },
        {
         "source": "jones-1998",
-        "locator": "topic: The Dinner Party collaboration"
+        "locator": "on The Dinner Party collaboration"
        }
       ]
      },
@@ -3389,11 +3389,11 @@
       "sourceRefs": [
        {
         "source": "phelan-1993",
-        "locator": "topic: documentation and reenactment"
+        "locator": "on documentation and reenactment"
        },
        {
         "source": "cotton-2020",
-        "locator": "topic: photograph as made image"
+        "locator": "on photograph as made image"
        }
       ]
      },
@@ -3403,11 +3403,11 @@
       "sourceRefs": [
        {
         "source": "jones-1998",
-        "locator": "topic: performance and collaboration"
+        "locator": "on performance and collaboration"
        },
        {
         "source": "pollock-1988",
-        "locator": "topic: canon and memory"
+        "locator": "on canon and memory"
        }
       ]
      },
@@ -3417,15 +3417,15 @@
       "sourceRefs": [
        {
         "source": "phelan-1993",
-        "locator": "topic: event and remainder"
+        "locator": "on event and remainder"
        },
        {
         "source": "cotton-2020",
-        "locator": "topic: documenter and framing"
+        "locator": "on documenter and framing"
        },
        {
         "source": "nochlin-1971",
-        "locator": "topic: institutional demand"
+        "locator": "on institutional demand"
        }
       ]
      }
@@ -3465,11 +3465,11 @@
       "sourceRefs": [
        {
         "source": "jones-1998",
-        "locator": "topic: body as artistic material"
+        "locator": "on body as artistic material"
        },
        {
         "source": "nochlin-1971",
-        "locator": "topic: absence of women artists"
+        "locator": "on absence of women artists"
        }
       ]
      },
@@ -3485,7 +3485,7 @@
       "sourceRefs": [
        {
         "source": "nochlin-1971",
-        "locator": "topic: barriers in training and patronage"
+        "locator": "on barriers in training and patronage"
        }
       ]
      },
@@ -3501,11 +3501,11 @@
       "sourceRefs": [
        {
         "source": "pollock-1988",
-        "locator": "topic: canon and categories"
+        "locator": "on canon and categories"
        },
        {
         "source": "nochlin-1971",
-        "locator": "topic: institutional conditions"
+        "locator": "on institutional conditions"
        }
       ]
      },
@@ -3521,7 +3521,7 @@
       "sourceRefs": [
        {
         "source": "smarthistory",
-        "locator": "topic: 1970s feminist organizing"
+        "locator": "on 1970s feminist organizing"
        }
       ]
      },
@@ -3537,7 +3537,7 @@
       "sourceRefs": [
        {
         "source": "jones-1998",
-        "locator": "topic: performing subject and spectatorship"
+        "locator": "on performing subject and spectatorship"
        }
       ]
      },
@@ -3553,11 +3553,11 @@
       "sourceRefs": [
        {
         "source": "jones-1998",
-        "locator": "topic: body art and audience"
+        "locator": "on body art and audience"
        },
        {
         "source": "phelan-1993",
-        "locator": "topic: live event and record"
+        "locator": "on live event and record"
        }
       ]
      },
@@ -3573,7 +3573,7 @@
       "sourceRefs": [
        {
         "source": "phelan-1993",
-        "locator": "topic: performance resists reproduction"
+        "locator": "on performance resists reproduction"
        }
       ]
      },
@@ -3589,7 +3589,7 @@
       "sourceRefs": [
        {
         "source": "cotton-2020",
-        "locator": "topic: photograph as made image"
+        "locator": "on photograph as made image"
        }
       ]
      },
@@ -3605,7 +3605,7 @@
       "sourceRefs": [
        {
         "source": "pollock-1988",
-        "locator": "topic: labor and models of production"
+        "locator": "on labor and models of production"
        }
       ]
      },
@@ -3621,7 +3621,7 @@
       "sourceRefs": [
        {
         "source": "robertson-mcdaniel-2021",
-        "locator": "topic: text and everyday formats"
+        "locator": "on text and everyday formats"
        }
       ]
      },
@@ -3637,11 +3637,11 @@
       "sourceRefs": [
        {
         "source": "jones-1998",
-        "locator": "topic: The Dinner Party and collaboration"
+        "locator": "on The Dinner Party and collaboration"
        },
        {
         "source": "buskirk-2003",
-        "locator": "topic: collective attribution"
+        "locator": "on collective attribution"
        }
       ]
      },
@@ -3657,11 +3657,11 @@
       "sourceRefs": [
        {
         "source": "jones-1998",
-        "locator": "topic: body art and collaboration"
+        "locator": "on body art and collaboration"
        },
        {
         "source": "pollock-1988",
-        "locator": "topic: critique of canon"
+        "locator": "on critique of canon"
        }
       ]
      },
@@ -3677,11 +3677,11 @@
       "sourceRefs": [
        {
         "source": "phelan-1993",
-        "locator": "topic: reenactment and difference"
+        "locator": "on reenactment and difference"
        },
        {
         "source": "cotton-2020",
-        "locator": "topic: documentary photography"
+        "locator": "on documentary photography"
        }
       ]
      },
@@ -3813,15 +3813,15 @@
       "sourceRefs": [
        {
         "source": "phelan-1993",
-        "locator": "topic: event versus documentation"
+        "locator": "on event versus documentation"
        },
        {
         "source": "cotton-2020",
-        "locator": "topic: framing choices"
+        "locator": "on framing choices"
        },
        {
         "source": "nochlin-1971",
-        "locator": "topic: institutional demand"
+        "locator": "on institutional demand"
        }
       ]
      }
@@ -4281,7 +4281,7 @@
      "Separates site from documentation",
      "Addresses conservation or stewardship"
     ],
-    "modelAnswer": "Open with tombstone data; follow material and site; interrogate the photograph; close on care and change."
+    "modelAnswer": "Worked example — one acceptable response, not the only one. It meets the outcome: compare land and process practices across the United States, Italy, and Japan, including site, material, and decay. It answers the task as set: Compare Robert Smithson, Spiral Jetty, 1970 (Dia Art Foundation: https://diaart.org/visit/visit-our-locations-sites/robert-smithson-spiral-jetty) with Michelangelo Pistoletto, Venus of the Rags, 1967, 1974 (Tate: https://www.tate.org.uk/art/artworks/pistoletto-venus-of-the-rags-t12200).\n\nOn leaving the gallery, keeping the gallery: Robert Smithson wrote of site and nonsite: the outdoor location and the indoor container of maps and samples that represents it. On arte Povera: poor materials, rich associations: Germano Celant named Arte Povera in 1967 for Italian artists using humble, industrial, or natural materials against polished consumer objects. On mono-ha: things in relation: Mono-ha artists in Japan around 1968-75 placed steel, stone, cotton, wood, and glass in relations that let materials show their properties.\n\nThe response itself runs in this order: opens with tombstone data; follow material and site; interrogate the photograph; close on care and change. Each claim is tied to something named in the materials or observed in the work, and inference is labelled as inference where it goes beyond observation.\n\nChecked against the rubric, it shows: (1) states material behavior over time; (2) gives body scale, not only dimensions; (3) separates site from documentation; (4) addresses conservation or stewardship. It closes by naming one limit — what the supplied evidence cannot settle — and the next evidence that would be needed. A response that only lists headings, without the observations and checks above, does not yet meet the rubric."
    },
    "lecture": {
     "shortBeats": [
@@ -4300,11 +4300,11 @@
       "sourceRefs": [
        {
         "source": "kastner-2010",
-        "locator": "topic: land art and its mediation"
+        "locator": "on land art and its mediation"
        },
        {
         "source": "foster-2016",
-        "locator": "topic: process practices"
+        "locator": "on process practices"
        }
       ]
      },
@@ -4314,11 +4314,11 @@
       "sourceRefs": [
        {
         "source": "smithson-1996",
-        "locator": "topic: site, nonsite, Spiral Jetty"
+        "locator": "on site, nonsite, Spiral Jetty"
        },
        {
         "source": "foster-2016",
-        "locator": "topic: remote siting and dependence"
+        "locator": "on remote siting and dependence"
        }
       ]
      },
@@ -4328,11 +4328,11 @@
       "sourceRefs": [
        {
         "source": "celant-1969",
-        "locator": "topic: Arte Povera and materials"
+        "locator": "on Arte Povera and materials"
        },
        {
         "source": "robertson-mcdaniel-2021",
-        "locator": "topic: transformation as work"
+        "locator": "on transformation as work"
        }
       ]
      },
@@ -4342,11 +4342,11 @@
       "sourceRefs": [
        {
         "source": "yoshitake-2012",
-        "locator": "topic: Mono-ha context and materials"
+        "locator": "on Mono-ha context and materials"
        },
        {
         "source": "tomii-2016",
-        "locator": "topic: relational arrangement"
+        "locator": "on relational arrangement"
        }
       ]
      },
@@ -4356,11 +4356,11 @@
       "sourceRefs": [
        {
         "source": "buskirk-2003",
-        "locator": "topic: conservation choices"
+        "locator": "on conservation choices"
        },
        {
         "source": "kastner-2010",
-        "locator": "topic: land use and stewardship"
+        "locator": "on land use and stewardship"
        }
       ]
      },
@@ -4370,11 +4370,11 @@
       "sourceRefs": [
        {
         "source": "us-copyright-office",
-        "locator": "topic: photograph and work rights"
+        "locator": "on photograph and work rights"
        },
        {
         "source": "kastner-2010",
-        "locator": "topic: photographic mediation"
+        "locator": "on photographic mediation"
        }
       ]
      },
@@ -4384,11 +4384,11 @@
       "sourceRefs": [
        {
         "source": "foster-2016",
-        "locator": "topic: comparison across practices"
+        "locator": "on comparison across practices"
        },
        {
         "source": "buskirk-2003",
-        "locator": "topic: who decides care"
+        "locator": "on who decides care"
        }
       ]
      }
@@ -4428,11 +4428,11 @@
       "sourceRefs": [
        {
         "source": "kastner-2010",
-        "locator": "topic: land art scope and mediation"
+        "locator": "on land art scope and mediation"
        },
        {
         "source": "foster-2016",
-        "locator": "topic: process practices overview"
+        "locator": "on process practices overview"
        }
       ]
      },
@@ -4448,7 +4448,7 @@
       "sourceRefs": [
        {
         "source": "smithson-1996",
-        "locator": "topic: site and nonsite"
+        "locator": "on site and nonsite"
        }
       ]
      },
@@ -4464,11 +4464,11 @@
       "sourceRefs": [
        {
         "source": "kastner-2010",
-        "locator": "topic: mediation through photography and film"
+        "locator": "on mediation through photography and film"
        },
        {
         "source": "foster-2016",
-        "locator": "topic: market critique and dependence"
+        "locator": "on market critique and dependence"
        }
       ]
      },
@@ -4484,11 +4484,11 @@
       "sourceRefs": [
        {
         "source": "smithson-1996",
-        "locator": "topic: Spiral Jetty and its site"
+        "locator": "on Spiral Jetty and its site"
        },
        {
         "source": "kastner-2010",
-        "locator": "topic: scale and aerial photography"
+        "locator": "on scale and aerial photography"
        }
       ]
      },
@@ -4504,7 +4504,7 @@
       "sourceRefs": [
        {
         "source": "celant-1969",
-        "locator": "topic: naming Arte Povera and materials"
+        "locator": "on naming Arte Povera and materials"
        }
       ]
      },
@@ -4520,11 +4520,11 @@
       "sourceRefs": [
        {
         "source": "celant-1969",
-        "locator": "topic: Pistoletto and poor materials"
+        "locator": "on Pistoletto and poor materials"
        },
        {
         "source": "foster-2016",
-        "locator": "topic: classical form against everyday matter"
+        "locator": "on classical form against everyday matter"
        }
       ]
      },
@@ -4540,11 +4540,11 @@
       "sourceRefs": [
        {
         "source": "foster-2016",
-        "locator": "topic: natural process and industrial energy"
+        "locator": "on natural process and industrial energy"
        },
        {
         "source": "robertson-mcdaniel-2021",
-        "locator": "topic: process and transformation as work"
+        "locator": "on process and transformation as work"
        }
       ]
      },
@@ -4560,7 +4560,7 @@
       "sourceRefs": [
        {
         "source": "yoshitake-2012",
-        "locator": "topic: Mono-ha materials and context"
+        "locator": "on Mono-ha materials and context"
        }
       ]
      },
@@ -4576,11 +4576,11 @@
       "sourceRefs": [
        {
         "source": "tomii-2016",
-        "locator": "topic: arrangement and relational attention"
+        "locator": "on arrangement and relational attention"
        },
        {
         "source": "yoshitake-2012",
-        "locator": "topic: distinction from Minimalism"
+        "locator": "on distinction from Minimalism"
        }
       ]
      },
@@ -4596,7 +4596,7 @@
       "sourceRefs": [
        {
         "source": "buskirk-2003",
-        "locator": "topic: conservation, instruction, and remaking"
+        "locator": "on conservation, instruction, and remaking"
        }
       ]
      },
@@ -4612,7 +4612,7 @@
       "sourceRefs": [
        {
         "source": "kastner-2010",
-        "locator": "topic: environment, land use, and stewardship"
+        "locator": "on environment, land use, and stewardship"
        }
       ]
      },
@@ -4628,11 +4628,11 @@
       "sourceRefs": [
        {
         "source": "us-copyright-office",
-        "locator": "topic: separate rights in photographs"
+        "locator": "on separate rights in photographs"
        },
        {
         "source": "kastner-2010",
-        "locator": "topic: photography shaping reception"
+        "locator": "on photography shaping reception"
        }
       ]
      },
@@ -4648,11 +4648,11 @@
       "sourceRefs": [
        {
         "source": "foster-2016",
-        "locator": "topic: cross-regional comparison"
+        "locator": "on cross-regional comparison"
        },
        {
         "source": "yoshitake-2012",
-        "locator": "topic: Mono-ha in international context"
+        "locator": "on Mono-ha in international context"
        }
       ]
      },
@@ -4788,11 +4788,11 @@
       "sourceRefs": [
        {
         "source": "buskirk-2003",
-        "locator": "topic: deciding conservation"
+        "locator": "on deciding conservation"
        },
        {
         "source": "kastner-2010",
-        "locator": "topic: scale and photographs"
+        "locator": "on scale and photographs"
        }
       ]
      }
@@ -5258,7 +5258,7 @@
      "Analyzes one formal choice closely",
      "Addresses maintenance, removal, or rights"
     ],
-    "modelAnswer": "Open with tombstone data; locate the work; read form and text together; close on stewardship."
+    "modelAnswer": "Worked example — one acceptable response, not the only one. It meets the outcome: place United States movement art in its organizing contexts without reducing works to slogans. It answers the task as set: Choose one work.\n\nOn organizing as an art practice: Kellie Jones documents Black artists building institutions, exhibitions, and criticism alongside making work, as part of the practice itself. On chicano, Indigenous, Asian American scenes: Tomás Ybarra-Frausto theorized rasquachismo, a Chicano sensibility of making do with available materials, as resourcefulness under constraint. On murals, posters, print: Murals address passersby at architectural scale and weather in public; maintenance and removal are political facts about the work.\n\nThe response itself runs in this order: opens with tombstone data; locate the work; read form and text together; close on stewardship. Each claim is tied to something named in the materials or observed in the work, and inference is labelled as inference where it goes beyond observation.\n\nChecked against the rubric, it shows: (1) identifies site and intended audience; (2) names makers including collective labor; (3) analyzes one formal choice closely; (4) addresses maintenance, removal, or rights. It closes by naming one limit — what the supplied evidence cannot settle — and the next evidence that would be needed. A response that only lists headings, without the observations and checks above, does not yet meet the rubric."
    },
    "lecture": {
     "shortBeats": [
@@ -5277,11 +5277,11 @@
       "sourceRefs": [
        {
         "source": "jones-kellie-2011",
-        "locator": "topic: artists and organizing"
+        "locator": "on artists and organizing"
        },
        {
         "source": "goldman-1994",
-        "locator": "topic: art and social change"
+        "locator": "on art and social change"
        }
       ]
      },
@@ -5291,15 +5291,15 @@
       "sourceRefs": [
        {
         "source": "jones-kellie-2011",
-        "locator": "topic: Black institution building"
+        "locator": "on Black institution building"
        },
        {
         "source": "english-2007",
-        "locator": "topic: form beyond protest"
+        "locator": "on form beyond protest"
        },
        {
         "source": "copeland-2013",
-        "locator": "topic: staging and seeing Blackness"
+        "locator": "on staging and seeing Blackness"
        }
       ]
      },
@@ -5309,15 +5309,15 @@
       "sourceRefs": [
        {
         "source": "ybarra-frausto-1989",
-        "locator": "topic: rasquachismo"
+        "locator": "on rasquachismo"
        },
        {
         "source": "machida-2008",
-        "locator": "topic: visibility and community address"
+        "locator": "on visibility and community address"
        },
        {
         "source": "berlo-phillips-2015",
-        "locator": "topic: Native sovereignty context"
+        "locator": "on Native sovereignty context"
        }
       ]
      },
@@ -5327,11 +5327,11 @@
       "sourceRefs": [
        {
         "source": "goldman-1994",
-        "locator": "topic: murals and public stewardship"
+        "locator": "on murals and public stewardship"
        },
        {
         "source": "jones-kellie-2011",
-        "locator": "topic: collective artistic labor"
+        "locator": "on collective artistic labor"
        }
       ]
      },
@@ -5341,11 +5341,11 @@
       "sourceRefs": [
        {
         "source": "jones-kellie-2011",
-        "locator": "topic: print and organizing reach"
+        "locator": "on print and organizing reach"
        },
        {
         "source": "goldman-1994",
-        "locator": "topic: graphics and movement audiences"
+        "locator": "on graphics and movement audiences"
        }
       ]
      },
@@ -5355,15 +5355,15 @@
       "sourceRefs": [
        {
         "source": "machida-2008",
-        "locator": "topic: community institutions"
+        "locator": "on community institutions"
        },
        {
         "source": "english-2007",
-        "locator": "topic: inclusion and framing"
+        "locator": "on inclusion and framing"
        },
        {
         "source": "us-copyright-office",
-        "locator": "topic: rights holders"
+        "locator": "on rights holders"
        }
       ]
      },
@@ -5373,15 +5373,15 @@
       "sourceRefs": [
        {
         "source": "jones-kellie-2011",
-        "locator": "topic: collective labor and context"
+        "locator": "on collective labor and context"
        },
        {
         "source": "english-2007",
-        "locator": "topic: formal choice beyond slogans"
+        "locator": "on formal choice beyond slogans"
        },
        {
         "source": "berlo-phillips-2015",
-        "locator": "topic: preserving distinct histories"
+        "locator": "on preserving distinct histories"
        }
       ]
      }
@@ -5421,11 +5421,11 @@
       "sourceRefs": [
        {
         "source": "jones-kellie-2011",
-        "locator": "topic: artists organizing in the period"
+        "locator": "on artists organizing in the period"
        },
        {
         "source": "goldman-1994",
-        "locator": "topic: art and social change"
+        "locator": "on art and social change"
        }
       ]
      },
@@ -5441,7 +5441,7 @@
       "sourceRefs": [
        {
         "source": "jones-kellie-2011",
-        "locator": "topic: Black artists building institutions"
+        "locator": "on Black artists building institutions"
        }
       ]
      },
@@ -5457,11 +5457,11 @@
       "sourceRefs": [
        {
         "source": "english-2007",
-        "locator": "topic: abstraction and formal claims"
+        "locator": "on abstraction and formal claims"
        },
        {
         "source": "copeland-2013",
-        "locator": "topic: staging and seeing Blackness"
+        "locator": "on staging and seeing Blackness"
        }
       ]
      },
@@ -5477,11 +5477,11 @@
       "sourceRefs": [
        {
         "source": "jones-kellie-2011",
-        "locator": "topic: Black artists in civil rights years"
+        "locator": "on Black artists in civil rights years"
        },
        {
         "source": "english-2007",
-        "locator": "topic: formal choices carry meaning"
+        "locator": "on formal choices carry meaning"
        }
       ]
      },
@@ -5497,11 +5497,11 @@
       "sourceRefs": [
        {
         "source": "ybarra-frausto-1989",
-        "locator": "topic: rasquachismo"
+        "locator": "on rasquachismo"
        },
        {
         "source": "goldman-1994",
-        "locator": "topic: Americas-wide social change frame"
+        "locator": "on Americas-wide social change frame"
        }
       ]
      },
@@ -5517,11 +5517,11 @@
       "sourceRefs": [
        {
         "source": "machida-2008",
-        "locator": "topic: Asian American visibility and address"
+        "locator": "on Asian American visibility and address"
        },
        {
         "source": "berlo-phillips-2015",
-        "locator": "topic: sovereignty and tribal nations"
+        "locator": "on sovereignty and tribal nations"
        }
       ]
      },
@@ -5537,7 +5537,7 @@
       "sourceRefs": [
        {
         "source": "goldman-1994",
-        "locator": "topic: murals, public address, and care"
+        "locator": "on murals, public address, and care"
        }
       ]
      },
@@ -5553,11 +5553,11 @@
       "sourceRefs": [
        {
         "source": "goldman-1994",
-        "locator": "topic: community mural practice"
+        "locator": "on community mural practice"
        },
        {
         "source": "jones-kellie-2011",
-        "locator": "topic: collective labor as practice"
+        "locator": "on collective labor as practice"
        }
       ]
      },
@@ -5573,11 +5573,11 @@
       "sourceRefs": [
        {
         "source": "jones-kellie-2011",
-        "locator": "topic: print circulation and organizing"
+        "locator": "on print circulation and organizing"
        },
        {
         "source": "goldman-1994",
-        "locator": "topic: graphics and social movements"
+        "locator": "on graphics and social movements"
        }
       ]
      },
@@ -5593,11 +5593,11 @@
       "sourceRefs": [
        {
         "source": "machida-2008",
-        "locator": "topic: community and alternative spaces"
+        "locator": "on community and alternative spaces"
        },
        {
         "source": "english-2007",
-        "locator": "topic: museum framing tensions"
+        "locator": "on museum framing tensions"
        }
       ]
      },
@@ -5613,7 +5613,7 @@
       "sourceRefs": [
        {
         "source": "us-copyright-office",
-        "locator": "topic: rights holders and photographs"
+        "locator": "on rights holders and photographs"
        }
       ]
      },
@@ -5629,11 +5629,11 @@
       "sourceRefs": [
        {
         "source": "goldman-1994",
-        "locator": "topic: public address at scale"
+        "locator": "on public address at scale"
        },
        {
         "source": "english-2007",
-        "locator": "topic: close formal looking"
+        "locator": "on close formal looking"
        }
       ]
      },
@@ -5649,11 +5649,11 @@
       "sourceRefs": [
        {
         "source": "berlo-phillips-2015",
-        "locator": "topic: limits of minority framing"
+        "locator": "on limits of minority framing"
        },
        {
         "source": "jones-kellie-2011",
-        "locator": "topic: comparing organizing contexts"
+        "locator": "on comparing organizing contexts"
        }
       ]
      },
@@ -5781,11 +5781,11 @@
       "sourceRefs": [
        {
         "source": "jones-kellie-2011",
-        "locator": "topic: collective labor"
+        "locator": "on collective labor"
        },
        {
         "source": "english-2007",
-        "locator": "topic: form beyond slogans"
+        "locator": "on form beyond slogans"
        }
       ]
      }
@@ -6261,7 +6261,7 @@
      "Names institution and audience for each",
      "Avoids modern-equals-Western and untouched-tradition readings"
     ],
-    "modelAnswer": "Open with tombstone data; compare quotation and transformation; locate institutions; close on distinct stakes."
+    "modelAnswer": "Worked example — one acceptable response, not the only one. It meets the outcome: compare the Progressive Artists' Group, Zaria and Nsukka, Saqqakhaneh, and Arab modernism as distinct negotiations. It answers the task as set: Compare Francis Newton Souza, Crucifixion, 1959 (Tate: https://www.tate.org.uk/visit/tate-britain/display/modern-and-contemporary-british-art/19401965) with Uche Okeke, Ana Mmuo (Land of the Dead), 1961 (National Museum of African Art: https://www.si.edu/object/ana-mmuo-land-dead:nmafa_97-3-1).\n\nOn bombay: the Progressive Artists' Group: The Progressive Artists' Group formed in Bombay in 1947, the year of Indian independence, rejecting both academic naturalism and revivalist nationalism. On nigeria: Zaria, Nsukka, natural synthesis: Chika Okeke-Agulu reconstructs Nigerian postcolonial modernism around Zaria's Art Society and its natural synthesis proposal. On iran: Saqqakhaneh and after: Saqqakhaneh artists in 1960s Tehran drew on popular Shi'a devotional objects, calligraphy, and folk imagery within modern painting.\n\nThe response itself runs in this order: opens with tombstone data; compare quotation and transformation; locate institutions; close on distinct stakes. Each claim is tied to something named in the materials or observed in the work, and inference is labelled as inference where it goes beyond observation.\n\nChecked against the rubric, it shows: (1) identifies quoted source in both works; (2) describes transformation, not only motif; (3) names institution and audience for each; (4) avoids modern-equals-Western and untouched-tradition readings. It closes by naming one limit — what the supplied evidence cannot settle — and the next evidence that would be needed. A response that only lists headings, without the observations and checks above, does not yet meet the rubric."
    },
    "lecture": {
     "shortBeats": [
@@ -6280,11 +6280,11 @@
       "sourceRefs": [
        {
         "source": "kapur-2000",
-        "locator": "topic: locally negotiated modernism"
+        "locator": "on locally negotiated modernism"
        },
        {
         "source": "dadi-2010",
-        "locator": "topic: modernism and nation"
+        "locator": "on modernism and nation"
        }
       ]
      },
@@ -6294,15 +6294,15 @@
       "sourceRefs": [
        {
         "source": "mitter-2007",
-        "locator": "topic: Progressives and longer history"
+        "locator": "on Progressives and longer history"
        },
        {
         "source": "kapur-2000",
-        "locator": "topic: when modernism happened"
+        "locator": "on when modernism happened"
        },
        {
         "source": "dadi-2010",
-        "locator": "topic: Muslim South Asian artists"
+        "locator": "on Muslim South Asian artists"
        }
       ]
      },
@@ -6312,11 +6312,11 @@
       "sourceRefs": [
        {
         "source": "okeke-agulu-2015",
-        "locator": "topic: natural synthesis at Zaria"
+        "locator": "on natural synthesis at Zaria"
        },
        {
         "source": "visona-2008",
-        "locator": "topic: Nsukka and uli"
+        "locator": "on Nsukka and uli"
        }
       ]
      },
@@ -6326,7 +6326,7 @@
       "sourceRefs": [
        {
         "source": "keshmirshekan-2013",
-        "locator": "topic: Saqqakhaneh and state patronage"
+        "locator": "on Saqqakhaneh and state patronage"
        }
       ]
      },
@@ -6336,11 +6336,11 @@
       "sourceRefs": [
        {
         "source": "shabout-2007",
-        "locator": "topic: Arab identity debates"
+        "locator": "on Arab identity debates"
        },
        {
         "source": "rogers-lenssen-shabout-2018",
-        "locator": "topic: artists' own statements"
+        "locator": "on artists' own statements"
        }
       ]
      },
@@ -6350,11 +6350,11 @@
       "sourceRefs": [
        {
         "source": "okeke-agulu-2015",
-        "locator": "topic: institutions and audiences"
+        "locator": "on institutions and audiences"
        },
        {
         "source": "keshmirshekan-2013",
-        "locator": "topic: promotion and survival"
+        "locator": "on promotion and survival"
        }
       ]
      },
@@ -6364,15 +6364,15 @@
       "sourceRefs": [
        {
         "source": "kapur-2000",
-        "locator": "topic: meanings of modern and local"
+        "locator": "on meanings of modern and local"
        },
        {
         "source": "okeke-agulu-2015",
-        "locator": "topic: Zaria comparison"
+        "locator": "on Zaria comparison"
        },
        {
         "source": "shabout-2007",
-        "locator": "topic: Arab modernism"
+        "locator": "on Arab modernism"
        }
       ]
      }
@@ -6412,11 +6412,11 @@
       "sourceRefs": [
        {
         "source": "kapur-2000",
-        "locator": "topic: locally negotiated modernism"
+        "locator": "on locally negotiated modernism"
        },
        {
         "source": "dadi-2010",
-        "locator": "topic: modernism and nation"
+        "locator": "on modernism and nation"
        }
       ]
      },
@@ -6432,7 +6432,7 @@
       "sourceRefs": [
        {
         "source": "mitter-2007",
-        "locator": "topic: Progressives and avant-garde history"
+        "locator": "on Progressives and avant-garde history"
        }
       ]
      },
@@ -6448,15 +6448,15 @@
       "sourceRefs": [
        {
         "source": "mitter-2007",
-        "locator": "topic: Progressive Artists' Group painters"
+        "locator": "on Progressive Artists' Group painters"
        },
        {
         "source": "kapur-2000",
-        "locator": "topic: when modernism happened"
+        "locator": "on when modernism happened"
        },
        {
         "source": "dadi-2010",
-        "locator": "topic: Muslim South Asian artists"
+        "locator": "on Muslim South Asian artists"
        }
       ]
      },
@@ -6472,7 +6472,7 @@
       "sourceRefs": [
        {
         "source": "okeke-agulu-2015",
-        "locator": "topic: Zaria Art Society"
+        "locator": "on Zaria Art Society"
        }
       ]
      },
@@ -6488,7 +6488,7 @@
       "sourceRefs": [
        {
         "source": "okeke-agulu-2015",
-        "locator": "topic: Okeke, uli, and networks"
+        "locator": "on Okeke, uli, and networks"
        }
       ]
      },
@@ -6504,11 +6504,11 @@
       "sourceRefs": [
        {
         "source": "visona-2008",
-        "locator": "topic: Nsukka and uli"
+        "locator": "on Nsukka and uli"
        },
        {
         "source": "okeke-agulu-2015",
-        "locator": "topic: Zaria comparison"
+        "locator": "on Zaria comparison"
        }
       ]
      },
@@ -6524,7 +6524,7 @@
       "sourceRefs": [
        {
         "source": "keshmirshekan-2013",
-        "locator": "topic: Saqqakhaneh sources"
+        "locator": "on Saqqakhaneh sources"
        }
       ]
      },
@@ -6540,7 +6540,7 @@
       "sourceRefs": [
        {
         "source": "keshmirshekan-2013",
-        "locator": "topic: patronage and institutions"
+        "locator": "on patronage and institutions"
        }
       ]
      },
@@ -6556,7 +6556,7 @@
       "sourceRefs": [
        {
         "source": "shabout-2007",
-        "locator": "topic: modern Arab art and identity"
+        "locator": "on modern Arab art and identity"
        }
       ]
      },
@@ -6572,11 +6572,11 @@
       "sourceRefs": [
        {
         "source": "rogers-lenssen-shabout-2018",
-        "locator": "topic: artists' and critics' statements"
+        "locator": "on artists' and critics' statements"
        },
        {
         "source": "shabout-2007",
-        "locator": "topic: Iraqi and Egyptian debates"
+        "locator": "on Iraqi and Egyptian debates"
        }
       ]
      },
@@ -6592,11 +6592,11 @@
       "sourceRefs": [
        {
         "source": "okeke-agulu-2015",
-        "locator": "topic: transformation of sources"
+        "locator": "on transformation of sources"
        },
        {
         "source": "mitter-2007",
-        "locator": "topic: Progressive painting"
+        "locator": "on Progressive painting"
        }
       ]
      },
@@ -6612,11 +6612,11 @@
       "sourceRefs": [
        {
         "source": "okeke-agulu-2015",
-        "locator": "topic: institutions and networks"
+        "locator": "on institutions and networks"
        },
        {
         "source": "keshmirshekan-2013",
-        "locator": "topic: state promotion"
+        "locator": "on state promotion"
        }
       ]
      },
@@ -6632,15 +6632,15 @@
       "sourceRefs": [
        {
         "source": "kapur-2000",
-        "locator": "topic: local terms of modernism"
+        "locator": "on local terms of modernism"
        },
        {
         "source": "okeke-agulu-2015",
-        "locator": "topic: distinct postcolonial networks"
+        "locator": "on distinct postcolonial networks"
        },
        {
         "source": "shabout-2007",
-        "locator": "topic: Arab heritage debates"
+        "locator": "on Arab heritage debates"
        }
       ]
      },
@@ -6772,11 +6772,11 @@
       "sourceRefs": [
        {
         "source": "kapur-2000",
-        "locator": "topic: defining modern and local"
+        "locator": "on defining modern and local"
        },
        {
         "source": "okeke-agulu-2015",
-        "locator": "topic: context and audience"
+        "locator": "on context and audience"
        }
       ]
      }
@@ -7226,7 +7226,7 @@
      "Separates action from documentation",
      "States rights holder where known"
     ],
-    "modelAnswer": "Open with tombstone data; describe behavior; trace circulation; close on documentation limits."
+    "modelAnswer": "Worked example — one acceptable response, not the only one. It meets the outcome: trace geometric abstraction to Southern Cone conceptual resistance under dictatorship. It answers the task as set: Compare Lygia Clark, Creature-Maquette (320), 1964 (Tate: https://www.tate.org.uk/art/artists/lygia-clark-7714) with Jesús Rafael Soto, Pénétrable BBL Jaune, 1999 (Serpentine Galleries: https://www.serpentinegalleries.org/whats-on/jesus-rafael-soto-penetrable-bbl-jaune/).\n\nOn concretism and neoconcretism in Brazil: Brazilian concretism in the 1950s pursued rational, geometric construction linked to industrial modernization and design. On kinetic art and movement: Kinetic artists in Venezuela, Argentina, and Europe-based Latin American circles made movement and optical instability the medium. On conceptualism under dictatorship: Luis Camnitzer argues Latin American conceptualism grew from didactics and liberation politics, not only from North American conceptual art.\n\nThe response itself runs in this order: opens with tombstone data; describe behavior; trace circulation; close on documentation limits. Each claim is tied to something named in the materials or observed in the work, and inference is labelled as inference where it goes beyond observation.\n\nChecked against the rubric, it shows: (1) specifies participation or movement precisely; (2) explains circulation route and audience; (3) separates action from documentation; (4) states rights holder where known. It closes by naming one limit — what the supplied evidence cannot settle — and the next evidence that would be needed. A response that only lists headings, without the observations and checks above, does not yet meet the rubric."
    },
    "lecture": {
     "shortBeats": [
@@ -7245,11 +7245,11 @@
       "sourceRefs": [
        {
         "source": "ramirez-olea-2004",
-        "locator": "topic: postwar avant-gardes"
+        "locator": "on postwar avant-gardes"
        },
        {
         "source": "camnitzer-2007",
-        "locator": "topic: politics and conceptualism"
+        "locator": "on politics and conceptualism"
        }
       ]
      },
@@ -7259,11 +7259,11 @@
       "sourceRefs": [
        {
         "source": "ramirez-olea-2004",
-        "locator": "topic: concretism and neoconcretism"
+        "locator": "on concretism and neoconcretism"
        },
        {
         "source": "buskirk-2003",
-        "locator": "topic: replicas and originals"
+        "locator": "on replicas and originals"
        }
       ]
      },
@@ -7273,15 +7273,15 @@
       "sourceRefs": [
        {
         "source": "giunta-2007",
-        "locator": "topic: internationalization and kinetic tendencies"
+        "locator": "on internationalization and kinetic tendencies"
        },
        {
         "source": "ramirez-olea-2004",
-        "locator": "topic: industrial materials"
+        "locator": "on industrial materials"
        },
        {
         "source": "buskirk-2003",
-        "locator": "topic: editions and installations"
+        "locator": "on editions and installations"
        }
       ]
      },
@@ -7291,7 +7291,7 @@
       "sourceRefs": [
        {
         "source": "camnitzer-2007",
-        "locator": "topic: conceptualism under dictatorship"
+        "locator": "on conceptualism under dictatorship"
        }
       ]
      },
@@ -7301,11 +7301,11 @@
       "sourceRefs": [
        {
         "source": "buskirk-2003",
-        "locator": "topic: documentation and refabrication"
+        "locator": "on documentation and refabrication"
        },
        {
         "source": "camnitzer-2007",
-        "locator": "topic: political ephemeral actions"
+        "locator": "on political ephemeral actions"
        }
       ]
      },
@@ -7315,11 +7315,11 @@
       "sourceRefs": [
        {
         "source": "camnitzer-2007",
-        "locator": "topic: mail circulation and archives"
+        "locator": "on mail circulation and archives"
        },
        {
         "source": "us-copyright-office",
-        "locator": "topic: reproduction rights"
+        "locator": "on reproduction rights"
        }
       ]
      },
@@ -7329,15 +7329,15 @@
       "sourceRefs": [
        {
         "source": "ramirez-olea-2004",
-        "locator": "topic: geometry and participation"
+        "locator": "on geometry and participation"
        },
        {
         "source": "camnitzer-2007",
-        "locator": "topic: circulation and resistance"
+        "locator": "on circulation and resistance"
        },
        {
         "source": "buskirk-2003",
-        "locator": "topic: evidence limits"
+        "locator": "on evidence limits"
        }
       ]
      }
@@ -7377,11 +7377,11 @@
       "sourceRefs": [
        {
         "source": "ramirez-olea-2004",
-        "locator": "topic: postwar geometric avant-gardes"
+        "locator": "on postwar geometric avant-gardes"
        },
        {
         "source": "camnitzer-2007",
-        "locator": "topic: conceptualism and politics"
+        "locator": "on conceptualism and politics"
        }
       ]
      },
@@ -7397,7 +7397,7 @@
       "sourceRefs": [
        {
         "source": "ramirez-olea-2004",
-        "locator": "topic: concretism and inverted utopias"
+        "locator": "on concretism and inverted utopias"
        }
       ]
      },
@@ -7413,11 +7413,11 @@
       "sourceRefs": [
        {
         "source": "ramirez-olea-2004",
-        "locator": "topic: neoconcrete participation"
+        "locator": "on neoconcrete participation"
        },
        {
         "source": "buskirk-2003",
-        "locator": "topic: originals and replicas"
+        "locator": "on originals and replicas"
        }
       ]
      },
@@ -7433,7 +7433,7 @@
       "sourceRefs": [
        {
         "source": "ramirez-olea-2004",
-        "locator": "topic: participation and the body"
+        "locator": "on participation and the body"
        }
       ]
      },
@@ -7449,11 +7449,11 @@
       "sourceRefs": [
        {
         "source": "giunta-2007",
-        "locator": "topic: kinetic and international tendencies"
+        "locator": "on kinetic and international tendencies"
        },
        {
         "source": "buskirk-2003",
-        "locator": "topic: editions of installations"
+        "locator": "on editions of installations"
        }
       ]
      },
@@ -7469,11 +7469,11 @@
       "sourceRefs": [
        {
         "source": "giunta-2007",
-        "locator": "topic: Argentine internationalization"
+        "locator": "on Argentine internationalization"
        },
        {
         "source": "ramirez-olea-2004",
-        "locator": "topic: industrial materials and modernization"
+        "locator": "on industrial materials and modernization"
        }
       ]
      },
@@ -7489,7 +7489,7 @@
       "sourceRefs": [
        {
         "source": "camnitzer-2007",
-        "locator": "topic: didactics and liberation politics"
+        "locator": "on didactics and liberation politics"
        }
       ]
      },
@@ -7505,7 +7505,7 @@
       "sourceRefs": [
        {
         "source": "camnitzer-2007",
-        "locator": "topic: tactics under dictatorship"
+        "locator": "on tactics under dictatorship"
        }
       ]
      },
@@ -7521,7 +7521,7 @@
       "sourceRefs": [
        {
         "source": "camnitzer-2007",
-        "locator": "topic: communication under repression"
+        "locator": "on communication under repression"
        }
       ]
      },
@@ -7537,7 +7537,7 @@
       "sourceRefs": [
        {
         "source": "buskirk-2003",
-        "locator": "topic: documentation and refabrication"
+        "locator": "on documentation and refabrication"
        }
       ]
      },
@@ -7553,11 +7553,11 @@
       "sourceRefs": [
        {
         "source": "camnitzer-2007",
-        "locator": "topic: mail networks and archives"
+        "locator": "on mail networks and archives"
        },
        {
         "source": "us-copyright-office",
-        "locator": "topic: copyright ownership and reproduction"
+        "locator": "on copyright ownership and reproduction"
        }
       ]
      },
@@ -7573,11 +7573,11 @@
       "sourceRefs": [
        {
         "source": "camnitzer-2007",
-        "locator": "topic: circulation and risk"
+        "locator": "on circulation and risk"
        },
        {
         "source": "buskirk-2003",
-        "locator": "topic: limits of documentation"
+        "locator": "on limits of documentation"
        }
       ]
      },
@@ -7593,15 +7593,15 @@
       "sourceRefs": [
        {
         "source": "ramirez-olea-2004",
-        "locator": "topic: abstraction to participation"
+        "locator": "on abstraction to participation"
        },
        {
         "source": "giunta-2007",
-        "locator": "topic: national and institutional contexts"
+        "locator": "on national and institutional contexts"
        },
        {
         "source": "camnitzer-2007",
-        "locator": "topic: conceptualism and repression"
+        "locator": "on conceptualism and repression"
        }
       ]
      },
@@ -7733,11 +7733,11 @@
       "sourceRefs": [
        {
         "source": "camnitzer-2007",
-        "locator": "topic: circulation from maker to museum"
+        "locator": "on circulation from maker to museum"
        },
        {
         "source": "ramirez-olea-2004",
-        "locator": "topic: geometry and participation"
+        "locator": "on geometry and participation"
        }
       ]
      }
@@ -8207,7 +8207,7 @@
      "Explains later visibility without equating price and importance",
      "Keeps scenes distinct rather than merging regional style"
     ],
-    "modelAnswer": "Open with tombstone data; compare source and address; trace visibility; close on distortion risks."
+    "modelAnswer": "Worked example — one acceptable response, not the only one. It meets the outcome: compare post-1979 Chinese avant-garde, Korean Dansaekhwa and minjung, and Indonesian, Thai, and Vietnamese scenes. It answers the task as set: Compare Wang Guangyi, Great Criticism: Coca-Cola, early 1990s (Museum of Modern Art post: https://post.moma.org/producing-and-exhibiting-contemporary-chinese-art-in-1993/) with Park Seo-bo, Writing 59-74-77, 1974/1977 (Museum of Modern Art: https://www.moma.org/collection/works/196042).\n\nOn china after 1979: avant-garde and market: Gao Minglu traces twentieth-century Chinese avant-garde movements through revolution, reform, and market opening, not a single post-1989 break. On korea: Dansaekhwa and minjung: Joan Kee analyzes Dansaekhwa (spelled Tansaekhwa in her book's title), monochrome painting from the mid-1960s, through material process and its promotion in Seoul, Tokyo, and Paris. On indonesia, Thailand, Vietnam: Astri Wright examines Indonesian painters negotiating soul, spirit, and mountain imagery within modern practice and religious life.\n\nThe response itself runs in this order: opens with tombstone data; compare source and address; trace visibility; close on distortion risks. Each claim is tied to something named in the materials or observed in the work, and inference is labelled as inference where it goes beyond observation.\n\nChecked against the rubric, it shows: (1) identifies quoted source in both works; (2) states original audience and conditions; (3) explains later visibility without equating price and importance; (4) keeps scenes distinct rather than merging regional style. It closes by naming one limit — what the supplied evidence cannot settle — and the next evidence that would be needed. A response that only lists headings, without the observations and checks above, does not yet meet the rubric."
    },
    "lecture": {
     "shortBeats": [
@@ -8226,11 +8226,11 @@
       "sourceRefs": [
        {
         "source": "gao-2011",
-        "locator": "topic: reform-era China"
+        "locator": "on reform-era China"
        },
        {
         "source": "kee-2013",
-        "locator": "topic: Korean contexts"
+        "locator": "on Korean contexts"
        }
       ]
      },
@@ -8240,11 +8240,11 @@
       "sourceRefs": [
        {
         "source": "gao-2011",
-        "locator": "topic: avant-garde and unofficial exhibitions"
+        "locator": "on avant-garde and unofficial exhibitions"
        },
        {
         "source": "stallabrass-2004",
-        "locator": "topic: export demand"
+        "locator": "on export demand"
        }
       ]
      },
@@ -8254,7 +8254,7 @@
       "sourceRefs": [
        {
         "source": "kee-2013",
-        "locator": "topic: Tansaekhwa process, promotion, minjung"
+        "locator": "on Tansaekhwa process, promotion, minjung"
        }
       ]
      },
@@ -8264,15 +8264,15 @@
       "sourceRefs": [
        {
         "source": "wright-1994",
-        "locator": "topic: Indonesian painters and spirit"
+        "locator": "on Indonesian painters and spirit"
        },
        {
         "source": "poshyananda-1992",
-        "locator": "topic: Thai patronage"
+        "locator": "on Thai patronage"
        },
        {
         "source": "taylor-2004",
-        "locator": "topic: Hanoi painters"
+        "locator": "on Hanoi painters"
        }
       ]
      },
@@ -8282,15 +8282,15 @@
       "sourceRefs": [
        {
         "source": "smith-terry-2009",
-        "locator": "topic: fairs and biennales"
+        "locator": "on fairs and biennales"
        },
        {
         "source": "velthuis-2005",
-        "locator": "topic: meaning of price"
+        "locator": "on meaning of price"
        },
        {
         "source": "us-copyright-office",
-        "locator": "topic: collective works"
+        "locator": "on collective works"
        }
       ]
      },
@@ -8300,11 +8300,11 @@
       "sourceRefs": [
        {
         "source": "kee-2013",
-        "locator": "topic: process and protest"
+        "locator": "on process and protest"
        },
        {
         "source": "stallabrass-2004",
-        "locator": "topic: visibility distortion"
+        "locator": "on visibility distortion"
        }
       ]
      },
@@ -8314,11 +8314,11 @@
       "sourceRefs": [
        {
         "source": "kee-2013",
-        "locator": "topic: finish and audience comparison"
+        "locator": "on finish and audience comparison"
        },
        {
         "source": "stallabrass-2004",
-        "locator": "topic: local versus export significance"
+        "locator": "on local versus export significance"
        }
       ]
      }
@@ -8358,11 +8358,11 @@
       "sourceRefs": [
        {
         "source": "gao-2011",
-        "locator": "topic: post-1979 Chinese conditions"
+        "locator": "on post-1979 Chinese conditions"
        },
        {
         "source": "kee-2013",
-        "locator": "topic: Korean contemporary context"
+        "locator": "on Korean contemporary context"
        }
       ]
      },
@@ -8378,7 +8378,7 @@
       "sourceRefs": [
        {
         "source": "gao-2011",
-        "locator": "topic: century-long avant-garde movements"
+        "locator": "on century-long avant-garde movements"
        }
       ]
      },
@@ -8394,7 +8394,7 @@
       "sourceRefs": [
        {
         "source": "gao-2011",
-        "locator": "topic: unofficial exhibitions and absorption"
+        "locator": "on unofficial exhibitions and absorption"
        }
       ]
      },
@@ -8410,11 +8410,11 @@
       "sourceRefs": [
        {
         "source": "gao-2011",
-        "locator": "topic: avant-garde and market opening"
+        "locator": "on avant-garde and market opening"
        },
        {
         "source": "stallabrass-2004",
-        "locator": "topic: market visibility of Chinese art"
+        "locator": "on market visibility of Chinese art"
        }
       ]
      },
@@ -8430,11 +8430,11 @@
       "sourceRefs": [
        {
         "source": "stallabrass-2004",
-        "locator": "topic: export demand and visibility"
+        "locator": "on export demand and visibility"
        },
        {
         "source": "gao-2011",
-        "locator": "topic: market opening and artists"
+        "locator": "on market opening and artists"
        }
       ]
      },
@@ -8450,7 +8450,7 @@
       "sourceRefs": [
        {
         "source": "kee-2013",
-        "locator": "topic: material process in Tansaekhwa"
+        "locator": "on material process in Tansaekhwa"
        }
       ]
      },
@@ -8466,7 +8466,7 @@
       "sourceRefs": [
        {
         "source": "kee-2013",
-        "locator": "topic: promotion and international networks"
+        "locator": "on promotion and international networks"
        }
       ]
      },
@@ -8482,7 +8482,7 @@
       "sourceRefs": [
        {
         "source": "kee-2013",
-        "locator": "topic: minjung and Dansaekhwa contrast"
+        "locator": "on minjung and Dansaekhwa contrast"
        }
       ]
      },
@@ -8498,7 +8498,7 @@
       "sourceRefs": [
        {
         "source": "wright-1994",
-        "locator": "topic: soul, spirit, mountain imagery"
+        "locator": "on soul, spirit, mountain imagery"
        }
       ]
      },
@@ -8514,11 +8514,11 @@
       "sourceRefs": [
        {
         "source": "poshyananda-1992",
-        "locator": "topic: Thai institutions and patronage"
+        "locator": "on Thai institutions and patronage"
        },
        {
         "source": "taylor-2004",
-        "locator": "topic: Hanoi painters under pressure"
+        "locator": "on Hanoi painters under pressure"
        }
       ]
      },
@@ -8534,11 +8534,11 @@
       "sourceRefs": [
        {
         "source": "smith-terry-2009",
-        "locator": "topic: biennale and fair amplification"
+        "locator": "on biennale and fair amplification"
        },
        {
         "source": "velthuis-2005",
-        "locator": "topic: price, demand, promotion"
+        "locator": "on price, demand, promotion"
        }
       ]
      },
@@ -8554,11 +8554,11 @@
       "sourceRefs": [
        {
         "source": "us-copyright-office",
-        "locator": "topic: collective and anonymous works"
+        "locator": "on collective and anonymous works"
        },
        {
         "source": "smith-terry-2009",
-        "locator": "topic: circuits of visibility"
+        "locator": "on circuits of visibility"
        }
       ]
      },
@@ -8574,11 +8574,11 @@
       "sourceRefs": [
        {
         "source": "stallabrass-2004",
-        "locator": "topic: uneven global visibility"
+        "locator": "on uneven global visibility"
        },
        {
         "source": "kee-2013",
-        "locator": "topic: competing Korean practices"
+        "locator": "on competing Korean practices"
        }
       ]
      },
@@ -8714,11 +8714,11 @@
       "sourceRefs": [
        {
         "source": "kee-2013",
-        "locator": "topic: process versus protest comparison"
+        "locator": "on process versus protest comparison"
        },
        {
         "source": "stallabrass-2004",
-        "locator": "topic: local versus export visibility"
+        "locator": "on local versus export visibility"
        }
       ]
      }
@@ -9174,7 +9174,7 @@
      "Traces travel and mediation",
      "Separates sitter, maker, and holder rights where relevant"
     ],
-    "modelAnswer": "Open with tombstone data; compare address; follow circuits; close on labeling precision."
+    "modelAnswer": "Worked example — one acceptable response, not the only one. It meets the outcome: analyze studio photography, sculpture, and biennale circuits without a single African contemporary label. It answers the task as set: Compare Seydou Keïta, Untitled, #313 [Woman Seated on Chair], 1956-57 (Metropolitan Museum of Art: https://www.metmuseum.org/art/collection/search/515777) with El Anatsui, Dusasa II, 2007 (Metropolitan Museum of Art: https://www.metmuseum.org/art/collection/search/495553).\n\nOn against a single label: Sidney Kasfir surveys contemporary African art as plural practices across regions and media, not one style or theme. On studio photography and portraiture: Enwezor's Snap Judgments presented contemporary African photography beyond documentary stereotypes, including staged and studio practices. On sculpture, installation, local markets: Elizabeth Harney shows Senegalese avant-garde art negotiating state patronage under Senghor and its aftermath.\n\nThe response itself runs in this order: opens with tombstone data; compare address; follow circuits; close on labeling precision. Each claim is tied to something named in the materials or observed in the work, and inference is labelled as inference where it goes beyond observation.\n\nChecked against the rubric, it shows: (1) names city, institution, and audience for both; (2) describes staging or material choices; (3) traces travel and mediation; (4) separates sitter, maker, and holder rights where relevant. It closes by naming one limit — what the supplied evidence cannot settle — and the next evidence that would be needed. A response that only lists headings, without the observations and checks above, does not yet meet the rubric."
    },
    "lecture": {
     "shortBeats": [
@@ -9193,7 +9193,7 @@
       "sourceRefs": [
        {
         "source": "kasfir-1999",
-        "locator": "topic: plural practices and publics"
+        "locator": "on plural practices and publics"
        }
       ]
      },
@@ -9203,15 +9203,15 @@
       "sourceRefs": [
        {
         "source": "enwezor-2001",
-        "locator": "topic: liberation movements"
+        "locator": "on liberation movements"
        },
        {
         "source": "enwezor-2006",
-        "locator": "topic: studio and staged photography"
+        "locator": "on studio and staged photography"
        },
        {
         "source": "copeland-2013",
-        "locator": "topic: diaspora negotiation"
+        "locator": "on diaspora negotiation"
        }
       ]
      },
@@ -9221,11 +9221,11 @@
       "sourceRefs": [
        {
         "source": "kasfir-1999",
-        "locator": "topic: studio portraits for sitters"
+        "locator": "on studio portraits for sitters"
        },
        {
         "source": "us-copyright-office",
-        "locator": "topic: photographer rights"
+        "locator": "on photographer rights"
        }
       ]
      },
@@ -9235,11 +9235,11 @@
       "sourceRefs": [
        {
         "source": "harney-2004",
-        "locator": "topic: Senegalese state patronage"
+        "locator": "on Senegalese state patronage"
        },
        {
         "source": "visona-2008",
-        "locator": "topic: local patronage"
+        "locator": "on local patronage"
        }
       ]
      },
@@ -9249,15 +9249,15 @@
       "sourceRefs": [
        {
         "source": "smith-terry-2009",
-        "locator": "topic: biennale formats"
+        "locator": "on biennale formats"
        },
        {
         "source": "harney-2004",
-        "locator": "topic: Dakar platform"
+        "locator": "on Dakar platform"
        },
        {
         "source": "hicks-2020",
-        "locator": "topic: museums and provenance"
+        "locator": "on museums and provenance"
        }
       ]
      },
@@ -9267,11 +9267,11 @@
       "sourceRefs": [
        {
         "source": "kasfir-1999",
-        "locator": "topic: differing audiences and materials"
+        "locator": "on differing audiences and materials"
        },
        {
         "source": "visona-2008",
-        "locator": "topic: locally rooted practices"
+        "locator": "on locally rooted practices"
        }
       ]
      },
@@ -9281,11 +9281,11 @@
       "sourceRefs": [
        {
         "source": "kasfir-1999",
-        "locator": "topic: patrons and sitters"
+        "locator": "on patrons and sitters"
        },
        {
         "source": "harney-2004",
-        "locator": "topic: circulation and mediation"
+        "locator": "on circulation and mediation"
        }
       ]
      }
@@ -9325,11 +9325,11 @@
       "sourceRefs": [
        {
         "source": "kasfir-1999",
-        "locator": "topic: plural contemporary practices"
+        "locator": "on plural contemporary practices"
        },
        {
         "source": "visona-2008",
-        "locator": "topic: varied local patronage"
+        "locator": "on varied local patronage"
        }
       ]
      },
@@ -9345,7 +9345,7 @@
       "sourceRefs": [
        {
         "source": "kasfir-1999",
-        "locator": "topic: regions, media, training"
+        "locator": "on regions, media, training"
        }
       ]
      },
@@ -9361,11 +9361,11 @@
       "sourceRefs": [
        {
         "source": "enwezor-2001",
-        "locator": "topic: independence and liberation, 1945-94"
+        "locator": "on independence and liberation, 1945-94"
        },
        {
         "source": "copeland-2013",
-        "locator": "topic: diaspora heritage negotiation"
+        "locator": "on diaspora heritage negotiation"
        }
       ]
      },
@@ -9381,15 +9381,15 @@
       "sourceRefs": [
        {
         "source": "kasfir-1999",
-        "locator": "topic: studio portraiture and sitters"
+        "locator": "on studio portraiture and sitters"
        },
        {
         "source": "enwezor-2006",
-        "locator": "topic: beyond documentary stereotypes"
+        "locator": "on beyond documentary stereotypes"
        },
        {
         "source": "cotton-2020",
-        "locator": "topic: staged photography"
+        "locator": "on staged photography"
        }
       ]
      },
@@ -9405,11 +9405,11 @@
       "sourceRefs": [
        {
         "source": "enwezor-2006",
-        "locator": "topic: studio photographic practices"
+        "locator": "on studio photographic practices"
        },
        {
         "source": "kasfir-1999",
-        "locator": "topic: sitters as first audience"
+        "locator": "on sitters as first audience"
        }
       ]
      },
@@ -9425,7 +9425,7 @@
       "sourceRefs": [
        {
         "source": "us-copyright-office",
-        "locator": "topic: photographer rights and ownership"
+        "locator": "on photographer rights and ownership"
        }
       ]
      },
@@ -9441,7 +9441,7 @@
       "sourceRefs": [
        {
         "source": "harney-2004",
-        "locator": "topic: patronage under Senghor and after"
+        "locator": "on patronage under Senghor and after"
        }
       ]
      },
@@ -9457,11 +9457,11 @@
       "sourceRefs": [
        {
         "source": "visona-2008",
-        "locator": "topic: local patronage"
+        "locator": "on local patronage"
        },
        {
         "source": "kasfir-1999",
-        "locator": "topic: patrons and purposes"
+        "locator": "on patrons and purposes"
        }
       ]
      },
@@ -9477,11 +9477,11 @@
       "sourceRefs": [
        {
         "source": "kasfir-1999",
-        "locator": "topic: materials and formal invention"
+        "locator": "on materials and formal invention"
        },
        {
         "source": "smith-terry-2009",
-        "locator": "topic: large installation formats"
+        "locator": "on large installation formats"
        }
       ]
      },
@@ -9497,7 +9497,7 @@
       "sourceRefs": [
        {
         "source": "smith-terry-2009",
-        "locator": "topic: biennales and installation visibility"
+        "locator": "on biennales and installation visibility"
        }
       ]
      },
@@ -9513,7 +9513,7 @@
       "sourceRefs": [
        {
         "source": "harney-2004",
-        "locator": "topic: Dakar biennale and mediation"
+        "locator": "on Dakar biennale and mediation"
        }
       ]
      },
@@ -9529,7 +9529,7 @@
       "sourceRefs": [
        {
         "source": "hicks-2020",
-        "locator": "topic: looting, museums, and power"
+        "locator": "on looting, museums, and power"
        }
       ]
      },
@@ -9545,11 +9545,11 @@
       "sourceRefs": [
        {
         "source": "enwezor-2006",
-        "locator": "topic: studio photography circulation"
+        "locator": "on studio photography circulation"
        },
        {
         "source": "visona-2008",
-        "locator": "topic: practices beyond museums"
+        "locator": "on practices beyond museums"
        }
       ]
      },
@@ -9685,11 +9685,11 @@
       "sourceRefs": [
        {
         "source": "kasfir-1999",
-        "locator": "topic: patrons and sitters first"
+        "locator": "on patrons and sitters first"
        },
        {
         "source": "harney-2004",
-        "locator": "topic: circuits and mediation"
+        "locator": "on circuits and mediation"
        }
       ]
      }
@@ -10145,7 +10145,7 @@
      "Describes gaps without inventing contents",
      "Locates artist and audience geographically"
     ],
-    "modelAnswer": "Open with tombstone data; read script and archive; map audiences; close on evidence limits."
+    "modelAnswer": "Worked example — one acceptable response, not the only one. It meets the outcome: read calligraphic modernism through to archive-based practice in West Asia and North Africa. It answers the task as set: Compare Etel Adnan, untitled leporello, 1970 (Tate: https://www.tate.org.uk/visit/tate-modern/display/in-the-studio/the-shape-of-words) with Walid Raad and The Atlas Group, My neck is thinner than a hair: Engines, 1996-2001 (Museum of Modern Art: https://www.moma.org/collection/works/91530).\n\nOn calligraphic modernism and its heirs: Shabout traces Arab modernists arguing heritage and calligraphy inside new national cultures, not outside modernity. On archive as material: Archive-based practice uses photographs, documents, and records to question official history and recover suppressed memory. On war, occupation, displacement: Keshmirshekan traces Iranian art through revolution, war, and diaspora, with changing state and market conditions.\n\nThe response itself runs in this order: opens with tombstone data; read script and archive; map audiences; close on evidence limits. Each claim is tied to something named in the materials or observed in the work, and inference is labelled as inference where it goes beyond observation.\n\nChecked against the rubric, it shows: (1) identifies languages and who can read them; (2) separates document, artwork, and holder claims; (3) describes gaps without inventing contents; (4) locates artist and audience geographically. It closes by naming one limit — what the supplied evidence cannot settle — and the next evidence that would be needed. A response that only lists headings, without the observations and checks above, does not yet meet the rubric."
    },
    "lecture": {
     "shortBeats": [
@@ -10164,11 +10164,11 @@
       "sourceRefs": [
        {
         "source": "shabout-2007",
-        "locator": "topic: modernism and nationhood"
+        "locator": "on modernism and nationhood"
        },
        {
         "source": "robertson-mcdaniel-2021",
-        "locator": "topic: art questioning history"
+        "locator": "on art questioning history"
        }
       ],
       "slideTitle": "West Asia and North Africa Contemporary: Archive, War, Diaspora"
@@ -10179,15 +10179,15 @@
       "sourceRefs": [
        {
         "source": "shabout-2007",
-        "locator": "topic: calligraphy and heritage debates"
+        "locator": "on calligraphy and heritage debates"
        },
        {
         "source": "rogers-lenssen-shabout-2018",
-        "locator": "topic: artists' own statements"
+        "locator": "on artists' own statements"
        },
        {
         "source": "daftari-2006",
-        "locator": "topic: refusing identity labels"
+        "locator": "on refusing identity labels"
        }
       ],
       "slideTitle": "Calligraphic modernism and its heirs"
@@ -10198,11 +10198,11 @@
       "sourceRefs": [
        {
         "source": "rogers-lenssen-shabout-2018",
-        "locator": "topic: language and modern art"
+        "locator": "on language and modern art"
        },
        {
         "source": "daftari-2006",
-        "locator": "topic: script and audiences"
+        "locator": "on script and audiences"
        }
       ],
       "slideTitle": "Calligraphic modernism and its heirs: Etel Adnan"
@@ -10213,11 +10213,11 @@
       "sourceRefs": [
        {
         "source": "robertson-mcdaniel-2021",
-        "locator": "topic: archive-based art"
+        "locator": "on archive-based art"
        },
        {
         "source": "macdonald-2013",
-        "locator": "topic: memory and institutions"
+        "locator": "on memory and institutions"
        }
       ],
       "slideTitle": "Archive as material"
@@ -10228,15 +10228,15 @@
       "sourceRefs": [
        {
         "source": "keshmirshekan-2013",
-        "locator": "topic: war, revolution, and diaspora"
+        "locator": "on war, revolution, and diaspora"
        },
        {
         "source": "us-copyright-office",
-        "locator": "topic: rights in photographs"
+        "locator": "on rights in photographs"
        },
        {
         "source": "daftari-2006",
-        "locator": "topic: diaspora publics"
+        "locator": "on diaspora publics"
        }
       ],
       "slideTitle": "War, occupation, displacement"
@@ -10247,15 +10247,15 @@
       "sourceRefs": [
        {
         "source": "stallabrass-2004",
-        "locator": "topic: institutions and global visibility"
+        "locator": "on institutions and global visibility"
        },
        {
         "source": "sarr-savoy-2018",
-        "locator": "topic: provenance and restitution"
+        "locator": "on provenance and restitution"
        },
        {
         "source": "daftari-2006",
-        "locator": "topic: exhibition framing"
+        "locator": "on exhibition framing"
        }
       ],
       "slideTitle": "Institutions and visibility"
@@ -10266,11 +10266,11 @@
       "sourceRefs": [
        {
         "source": "robertson-mcdaniel-2021",
-        "locator": "topic: analyzing archive works"
+        "locator": "on analyzing archive works"
        },
        {
         "source": "daftari-2006",
-        "locator": "topic: mapping audience and displacement"
+        "locator": "on mapping audience and displacement"
        }
       ],
       "slideTitle": "Looking exercise: language and evidence"
@@ -10311,11 +10311,11 @@
       "sourceRefs": [
        {
         "source": "shabout-2007",
-        "locator": "topic: modern Arab art and nationhood"
+        "locator": "on modern Arab art and nationhood"
        },
        {
         "source": "keshmirshekan-2013",
-        "locator": "topic: revolution, war, and diaspora"
+        "locator": "on revolution, war, and diaspora"
        }
       ]
      },
@@ -10331,7 +10331,7 @@
       "sourceRefs": [
        {
         "source": "shabout-2007",
-        "locator": "topic: heritage and calligraphy in modern Arab art"
+        "locator": "on heritage and calligraphy in modern Arab art"
        }
       ]
      },
@@ -10347,11 +10347,11 @@
       "sourceRefs": [
        {
         "source": "rogers-lenssen-shabout-2018",
-        "locator": "topic: artists' statements on tradition and modernity"
+        "locator": "on artists' statements on tradition and modernity"
        },
        {
         "source": "daftari-2006",
-        "locator": "topic: refusing single identity labels"
+        "locator": "on refusing single identity labels"
        }
       ]
      },
@@ -10367,11 +10367,11 @@
       "sourceRefs": [
        {
         "source": "rogers-lenssen-shabout-2018",
-        "locator": "topic: Arab artists, language and modernity"
+        "locator": "on Arab artists, language and modernity"
        },
        {
         "source": "daftari-2006",
-        "locator": "topic: script and art across boundaries"
+        "locator": "on script and art across boundaries"
        }
       ]
      },
@@ -10387,11 +10387,11 @@
       "sourceRefs": [
        {
         "source": "robertson-mcdaniel-2021",
-        "locator": "topic: archive-based practice"
+        "locator": "on archive-based practice"
        },
        {
         "source": "macdonald-2013",
-        "locator": "topic: memory made in present institutions"
+        "locator": "on memory made in present institutions"
        }
       ]
      },
@@ -10407,7 +10407,7 @@
       "sourceRefs": [
        {
         "source": "robertson-mcdaniel-2021",
-        "locator": "topic: documents, fiction, and official history"
+        "locator": "on documents, fiction, and official history"
        }
       ]
      },
@@ -10423,11 +10423,11 @@
       "sourceRefs": [
        {
         "source": "us-copyright-office",
-        "locator": "topic: ownership of photographs"
+        "locator": "on ownership of photographs"
        },
        {
         "source": "macdonald-2013",
-        "locator": "topic: institutions shaping memory"
+        "locator": "on institutions shaping memory"
        }
       ]
      },
@@ -10443,11 +10443,11 @@
       "sourceRefs": [
        {
         "source": "keshmirshekan-2013",
-        "locator": "topic: Iranian art through revolution and diaspora"
+        "locator": "on Iranian art through revolution and diaspora"
        },
        {
         "source": "daftari-2006",
-        "locator": "topic: home and host audiences"
+        "locator": "on home and host audiences"
        }
       ]
      },
@@ -10463,11 +10463,11 @@
       "sourceRefs": [
        {
         "source": "daftari-2006",
-        "locator": "topic: audiences and identity in diaspora"
+        "locator": "on audiences and identity in diaspora"
        },
        {
         "source": "keshmirshekan-2013",
-        "locator": "topic: range of subjects amid upheaval"
+        "locator": "on range of subjects amid upheaval"
        }
       ]
      },
@@ -10483,11 +10483,11 @@
       "sourceRefs": [
        {
         "source": "stallabrass-2004",
-        "locator": "topic: global contemporary art institutions"
+        "locator": "on global contemporary art institutions"
        },
        {
         "source": "daftari-2006",
-        "locator": "topic: exhibition framing and identity"
+        "locator": "on exhibition framing and identity"
        }
       ]
      },
@@ -10503,11 +10503,11 @@
       "sourceRefs": [
        {
         "source": "sarr-savoy-2018",
-        "locator": "topic: restitution and provenance"
+        "locator": "on restitution and provenance"
        },
        {
         "source": "us-copyright-office",
-        "locator": "topic: copyright in artworks and photographs"
+        "locator": "on copyright in artworks and photographs"
        }
       ]
      },
@@ -10523,11 +10523,11 @@
       "sourceRefs": [
        {
         "source": "daftari-2006",
-        "locator": "topic: script, language, and viewers"
+        "locator": "on script, language, and viewers"
        },
        {
         "source": "rogers-lenssen-shabout-2018",
-        "locator": "topic: artists' terms and translation"
+        "locator": "on artists' terms and translation"
        }
       ]
      },
@@ -10543,11 +10543,11 @@
       "sourceRefs": [
        {
         "source": "robertson-mcdaniel-2021",
-        "locator": "topic: comparing contemporary strategies"
+        "locator": "on comparing contemporary strategies"
        },
        {
         "source": "daftari-2006",
-        "locator": "topic: limits of regional labels"
+        "locator": "on limits of regional labels"
        }
       ]
      },
@@ -10679,11 +10679,11 @@
       "sourceRefs": [
        {
         "source": "robertson-mcdaniel-2021",
-        "locator": "topic: analyzing archive-based work"
+        "locator": "on analyzing archive-based work"
        },
        {
         "source": "daftari-2006",
-        "locator": "topic: displacement and audience"
+        "locator": "on displacement and audience"
        }
       ]
      }
@@ -11108,7 +11108,7 @@
      "Traces market and benefit chain",
      "States withholding limits explicitly"
     ],
-    "modelAnswer": "Open with tombstone data; locate sovereignty and protocol; trace market; close on limits of looking."
+    "modelAnswer": "Worked example — one acceptable response, not the only one. It meets the outcome: explain market, protocol, and sovereignty issues in Aboriginal, Māori, Pacific, and Native practice. It answers the task as set: Choose one work as its holder presents it publicly.\n\nOn sovereignty and protocol: Berlo and Phillips present Native North American art within continuing tribal nations, sovereignty, and self-determination. On market, income, and distortion: Art markets have funded Indigenous communities while rewarding repeatable formats and stripping context for distant buyers. On contemporary media, continuing law: Photography, video, and installation by Indigenous artists address land, language, and archive from inside continuing communities.\n\nThe response itself runs in this order: opens with tombstone data; locate sovereignty and protocol; trace market; close on limits of looking. Each claim is tied to something named in the materials or observed in the work, and inference is labelled as inference where it goes beyond observation.\n\nChecked against the rubric, it shows: (1) names specific nation or community, not a generic label; (2) explains authorization and protocol at public level; (3) traces market and benefit chain; (4) states withholding limits explicitly. It closes by naming one limit — what the supplied evidence cannot settle — and the next evidence that would be needed. A response that only lists headings, without the observations and checks above, does not yet meet the rubric."
    },
    "lecture": {
     "shortBeats": [
@@ -11127,11 +11127,11 @@
       "sourceRefs": [
        {
         "source": "berlo-phillips-2015",
-        "locator": "topic: sovereignty and continuing nations"
+        "locator": "on sovereignty and continuing nations"
        },
        {
         "source": "morphy-1998",
-        "locator": "topic: art, country, and kinship"
+        "locator": "on art, country, and kinship"
        }
       ]
      },
@@ -11141,15 +11141,15 @@
       "sourceRefs": [
        {
         "source": "berlo-phillips-2015",
-        "locator": "topic: tribal nations"
+        "locator": "on tribal nations"
        },
        {
         "source": "morphy-1998",
-        "locator": "topic: law and design"
+        "locator": "on law and design"
        },
        {
         "source": "thomas-1995",
-        "locator": "topic: exchange and genealogy"
+        "locator": "on exchange and genealogy"
        }
       ]
      },
@@ -11159,11 +11159,11 @@
       "sourceRefs": [
        {
         "source": "morphy-1998",
-        "locator": "topic: market and context"
+        "locator": "on market and context"
        },
        {
         "source": "rushing-1999",
-        "locator": "topic: contesting categories"
+        "locator": "on contesting categories"
        }
       ]
      },
@@ -11173,7 +11173,7 @@
       "sourceRefs": [
        {
         "source": "morphy-1998",
-        "locator": "topic: painting and restricted knowledge"
+        "locator": "on painting and restricted knowledge"
        }
       ]
      },
@@ -11183,11 +11183,11 @@
       "sourceRefs": [
        {
         "source": "thomas-1995",
-        "locator": "topic: Pacific encounter"
+        "locator": "on Pacific encounter"
        },
        {
         "source": "berlo-phillips-2015",
-        "locator": "topic: contemporary media"
+        "locator": "on contemporary media"
        }
       ]
      },
@@ -11197,11 +11197,11 @@
       "sourceRefs": [
        {
         "source": "hicks-2020",
-        "locator": "topic: repatriation claims"
+        "locator": "on repatriation claims"
        },
        {
         "source": "met-open-access",
-        "locator": "topic: open access and sensitivity"
+        "locator": "on open access and sensitivity"
        }
       ]
      },
@@ -11211,15 +11211,15 @@
       "sourceRefs": [
        {
         "source": "morphy-1998",
-        "locator": "topic: protocol and market context"
+        "locator": "on protocol and market context"
        },
        {
         "source": "berlo-phillips-2015",
-        "locator": "topic: sovereignty"
+        "locator": "on sovereignty"
        },
        {
         "source": "thomas-1995",
-        "locator": "topic: distinct Pacific histories"
+        "locator": "on distinct Pacific histories"
        }
       ]
      }
@@ -11259,11 +11259,11 @@
       "sourceRefs": [
        {
         "source": "berlo-phillips-2015",
-        "locator": "topic: sovereignty and Native nations"
+        "locator": "on sovereignty and Native nations"
        },
        {
         "source": "morphy-1998",
-        "locator": "topic: art within Aboriginal law"
+        "locator": "on art within Aboriginal law"
        }
       ]
      },
@@ -11279,7 +11279,7 @@
       "sourceRefs": [
        {
         "source": "berlo-phillips-2015",
-        "locator": "topic: continuing nations and self-determination"
+        "locator": "on continuing nations and self-determination"
        }
       ]
      },
@@ -11295,7 +11295,7 @@
       "sourceRefs": [
        {
         "source": "morphy-1998",
-        "locator": "topic: law, kinship, and country"
+        "locator": "on law, kinship, and country"
        }
       ]
      },
@@ -11311,7 +11311,7 @@
       "sourceRefs": [
        {
         "source": "thomas-1995",
-        "locator": "topic: exchange, genealogy, encounter"
+        "locator": "on exchange, genealogy, encounter"
        }
       ]
      },
@@ -11327,7 +11327,7 @@
       "sourceRefs": [
        {
         "source": "morphy-1998",
-        "locator": "topic: art market and context"
+        "locator": "on art market and context"
        }
       ]
      },
@@ -11343,11 +11343,11 @@
       "sourceRefs": [
        {
         "source": "rushing-1999",
-        "locator": "topic: contesting market and museum categories"
+        "locator": "on contesting market and museum categories"
        },
        {
         "source": "morphy-1998",
-        "locator": "topic: attribution and market"
+        "locator": "on attribution and market"
        }
       ]
      },
@@ -11363,7 +11363,7 @@
       "sourceRefs": [
        {
         "source": "morphy-1998",
-        "locator": "topic: painting, country, and ceremony"
+        "locator": "on painting, country, and ceremony"
        }
       ]
      },
@@ -11379,7 +11379,7 @@
       "sourceRefs": [
        {
         "source": "berlo-phillips-2015",
-        "locator": "topic: contemporary media in Native art"
+        "locator": "on contemporary media in Native art"
        }
       ]
      },
@@ -11395,7 +11395,7 @@
       "sourceRefs": [
        {
         "source": "thomas-1995",
-        "locator": "topic: Pacific encounter and agency"
+        "locator": "on Pacific encounter and agency"
        }
       ]
      },
@@ -11411,11 +11411,11 @@
       "sourceRefs": [
        {
         "source": "thomas-1995",
-        "locator": "topic: customary forms and contemporary life"
+        "locator": "on customary forms and contemporary life"
        },
        {
         "source": "hicks-2020",
-        "locator": "topic: repatriation and museums"
+        "locator": "on repatriation and museums"
        }
       ]
      },
@@ -11431,7 +11431,7 @@
       "sourceRefs": [
        {
         "source": "met-open-access",
-        "locator": "topic: public-domain release and sensitivity"
+        "locator": "on public-domain release and sensitivity"
        }
       ]
      },
@@ -11447,11 +11447,11 @@
       "sourceRefs": [
        {
         "source": "met-open-access",
-        "locator": "topic: screening sensitive material"
+        "locator": "on screening sensitive material"
        },
        {
         "source": "morphy-1998",
-        "locator": "topic: restricted knowledge and authority"
+        "locator": "on restricted knowledge and authority"
        }
       ]
      },
@@ -11467,15 +11467,15 @@
       "sourceRefs": [
        {
         "source": "morphy-1998",
-        "locator": "topic: local Aboriginal frameworks"
+        "locator": "on local Aboriginal frameworks"
        },
        {
         "source": "thomas-1995",
-        "locator": "topic: distinct Pacific histories"
+        "locator": "on distinct Pacific histories"
        },
        {
         "source": "berlo-phillips-2015",
-        "locator": "topic: sovereignty of distinct nations"
+        "locator": "on sovereignty of distinct nations"
        }
       ]
      },
@@ -11607,11 +11607,11 @@
       "sourceRefs": [
        {
         "source": "morphy-1998",
-        "locator": "topic: context through the market"
+        "locator": "on context through the market"
        },
        {
         "source": "berlo-phillips-2015",
-        "locator": "topic: sovereignty and self-determination"
+        "locator": "on sovereignty and self-determination"
        }
       ]
      }
@@ -11675,7 +11675,7 @@
    "section": 7,
    "title": "Photography, Video, Installation, Social Practice 1980-2000",
    "hours": 2.25,
-   "accelerated": false,
+   "accelerated": true,
    "prerequisites": [
     "minimalism-conceptual-institutional-critique",
     "performance-body-feminist-art"
@@ -12085,7 +12085,7 @@
      "Identifies remainder and documentation maker",
      "Applies Cotton, Kwon, Bishop, or Kester accurately"
     ],
-    "modelAnswer": "Open with tombstone data; describe format; interrogate audience; close with critical challenge."
+    "modelAnswer": "Worked example — one acceptable response, not the only one. It meets the outcome: compare staged photography, video installation, and relational or social practice and their critics. It answers the task as set: Compare Cindy Sherman, Untitled Film Still #21, 1978 (Museum of Modern Art: https://www.moma.org/collection/works/56618) with Bill Viola, Five Angels for the Millennium, 2001 (Tate: https://www.tate.org.uk/press/press-releases/bill-viola-five-angels-millennium).\n\nOn staged photography: Charlotte Cotton distinguishes staged photography, constructed for the camera, from documentary claims to catch unposed life. On video and installation: Michael Rush surveys video and new media art as time-based practices entering museums built for objects. On relational and social practice: Nicolas Bourriaud theorized relational aesthetics, art taking human relations and their social context as its horizon.\n\nThe response itself runs in this order: opens with tombstone data; describe format; interrogate audience; close with critical challenge. Each claim is tied to something named in the materials or observed in the work, and inference is labelled as inference where it goes beyond observation.\n\nChecked against the rubric, it shows: (1) specifies staging, duration, or participation precisely; (2) states audience role and who benefits; (3) identifies remainder and documentation maker; (4) applies Cotton, Kwon, Bishop, or Kester accurately. It closes by naming one limit — what the supplied evidence cannot settle — and the next evidence that would be needed. A response that only lists headings, without the observations and checks above, does not yet meet the rubric."
    },
    "lecture": {
     "shortBeats": [
@@ -12104,11 +12104,11 @@
       "sourceRefs": [
        {
         "source": "cotton-2020",
-        "locator": "topic: photography as gallery art"
+        "locator": "on photography as gallery art"
        },
        {
         "source": "rush-2005",
-        "locator": "topic: new media formats"
+        "locator": "on new media formats"
        }
       ]
      },
@@ -12118,11 +12118,11 @@
       "sourceRefs": [
        {
         "source": "cotton-2020",
-        "locator": "topic: staged and large-scale photography"
+        "locator": "on staged and large-scale photography"
        },
        {
         "source": "foster-1996",
-        "locator": "topic: return of Pop strategies"
+        "locator": "on return of Pop strategies"
        }
       ]
      },
@@ -12132,11 +12132,11 @@
       "sourceRefs": [
        {
         "source": "rush-2005",
-        "locator": "topic: video and duration"
+        "locator": "on video and duration"
        },
        {
         "source": "kwon-2002",
-        "locator": "topic: installation and site"
+        "locator": "on installation and site"
        }
       ]
      },
@@ -12146,15 +12146,15 @@
       "sourceRefs": [
        {
         "source": "bourriaud-2002",
-        "locator": "topic: relational aesthetics"
+        "locator": "on relational aesthetics"
        },
        {
         "source": "bishop-2012",
-        "locator": "topic: critique of participation"
+        "locator": "on critique of participation"
        },
        {
         "source": "kester-2004",
-        "locator": "topic: dialogical practice"
+        "locator": "on dialogical practice"
        }
       ]
      },
@@ -12164,11 +12164,11 @@
       "sourceRefs": [
        {
         "source": "buskirk-2003",
-        "locator": "topic: what counts as the work"
+        "locator": "on what counts as the work"
        },
        {
         "source": "us-copyright-office",
-        "locator": "topic: copyright and participant claims"
+        "locator": "on copyright and participant claims"
        }
       ]
      },
@@ -12178,15 +12178,15 @@
       "sourceRefs": [
        {
         "source": "cotton-2020",
-        "locator": "topic: constructed image"
+        "locator": "on constructed image"
        },
        {
         "source": "kwon-2002",
-        "locator": "topic: institution and site"
+        "locator": "on institution and site"
        },
        {
         "source": "bishop-2012",
-        "locator": "topic: control and benefit"
+        "locator": "on control and benefit"
        }
       ]
      },
@@ -12196,11 +12196,11 @@
       "sourceRefs": [
        {
         "source": "bishop-2012",
-        "locator": "topic: participants and beneficiaries"
+        "locator": "on participants and beneficiaries"
        },
        {
         "source": "kester-2004",
-        "locator": "topic: testing critical claims"
+        "locator": "on testing critical claims"
        }
       ]
      }
@@ -12240,11 +12240,11 @@
       "sourceRefs": [
        {
         "source": "cotton-2020",
-        "locator": "topic: photography in gallery art"
+        "locator": "on photography in gallery art"
        },
        {
         "source": "rush-2005",
-        "locator": "topic: time-based media in museums"
+        "locator": "on time-based media in museums"
        }
       ]
      },
@@ -12260,7 +12260,7 @@
       "sourceRefs": [
        {
         "source": "cotton-2020",
-        "locator": "topic: staged versus documentary photography"
+        "locator": "on staged versus documentary photography"
        }
       ]
      },
@@ -12276,11 +12276,11 @@
       "sourceRefs": [
        {
         "source": "cotton-2020",
-        "locator": "topic: constructed scenes and performance"
+        "locator": "on constructed scenes and performance"
        },
        {
         "source": "foster-1996",
-        "locator": "topic: media imagery and identity"
+        "locator": "on media imagery and identity"
        }
       ]
      },
@@ -12296,7 +12296,7 @@
       "sourceRefs": [
        {
         "source": "cotton-2020",
-        "locator": "topic: large-format color photography"
+        "locator": "on large-format color photography"
        }
       ]
      },
@@ -12312,7 +12312,7 @@
       "sourceRefs": [
        {
         "source": "foster-1996",
-        "locator": "topic: return of earlier strategies"
+        "locator": "on return of earlier strategies"
        }
       ]
      },
@@ -12328,7 +12328,7 @@
       "sourceRefs": [
        {
         "source": "rush-2005",
-        "locator": "topic: video entering museum contexts"
+        "locator": "on video entering museum contexts"
        }
       ]
      },
@@ -12344,7 +12344,7 @@
       "sourceRefs": [
        {
         "source": "rush-2005",
-        "locator": "topic: video installation and time"
+        "locator": "on video installation and time"
        }
       ]
      },
@@ -12360,7 +12360,7 @@
       "sourceRefs": [
        {
         "source": "kwon-2002",
-        "locator": "topic: site-specificity and institution"
+        "locator": "on site-specificity and institution"
        }
       ]
      },
@@ -12376,7 +12376,7 @@
       "sourceRefs": [
        {
         "source": "bourriaud-2002",
-        "locator": "topic: definition of relational aesthetics"
+        "locator": "on definition of relational aesthetics"
        }
       ]
      },
@@ -12392,15 +12392,15 @@
       "sourceRefs": [
        {
         "source": "bishop-2004",
-        "locator": "topic: antagonism and relational work"
+        "locator": "on antagonism and relational work"
        },
        {
         "source": "bishop-2012",
-        "locator": "topic: critique of participation"
+        "locator": "on critique of participation"
        },
        {
         "source": "kester-2004",
-        "locator": "topic: dialogical aesthetics"
+        "locator": "on dialogical aesthetics"
        }
       ]
      },
@@ -12416,7 +12416,7 @@
       "sourceRefs": [
        {
         "source": "buskirk-2003",
-        "locator": "topic: refabrication, editions, and authorship"
+        "locator": "on refabrication, editions, and authorship"
        }
       ]
      },
@@ -12432,11 +12432,11 @@
       "sourceRefs": [
        {
         "source": "us-copyright-office",
-        "locator": "topic: copyright scope and other claims"
+        "locator": "on copyright scope and other claims"
        },
        {
         "source": "rush-2005",
-        "locator": "topic: stills and time-based works"
+        "locator": "on stills and time-based works"
        }
       ]
      },
@@ -12452,15 +12452,15 @@
       "sourceRefs": [
        {
         "source": "cotton-2020",
-        "locator": "topic: constructed photographic image"
+        "locator": "on constructed photographic image"
        },
        {
         "source": "kwon-2002",
-        "locator": "topic: installation and place"
+        "locator": "on installation and place"
        },
        {
         "source": "bishop-2012",
-        "locator": "topic: participation and control"
+        "locator": "on participation and control"
        }
       ]
      },
@@ -12596,11 +12596,11 @@
       "sourceRefs": [
        {
         "source": "bishop-2012",
-        "locator": "topic: who participates and benefits"
+        "locator": "on who participates and benefits"
        },
        {
         "source": "kester-2004",
-        "locator": "topic: assessing dialogical practice"
+        "locator": "on assessing dialogical practice"
        }
       ]
      }
@@ -12664,7 +12664,7 @@
    "section": 7,
    "title": "Memory, Trauma, History after 1989",
    "hours": 2.25,
-   "accelerated": false,
+   "accelerated": true,
    "prerequisites": [
     "photography-video-installation-social-practice"
    ],
@@ -13060,7 +13060,7 @@
      "Addresses testimony consent and absence",
      "Describes present use, not only original intent"
     ],
-    "modelAnswer": "Open with tombstone data; read form; map testimony; close on stewardship and use."
+    "modelAnswer": "Worked example — one acceptable response, not the only one. It meets the outcome: compare post-Soviet and Eastern European, post-apartheid South African, and other memory practices. It answers the task as set: Choose one site.\n\nOn eastern Europe after 1989: Piotr Piotrowski reconstructs Eastern European avant-gardes under state socialism from 1945 to 1989, against a single Western timeline; his book ends at 1989, so post-1989 memory needs other sources. On south Africa after apartheid: Annie Coombes examines visual culture and public memory in democratic South Africa, including museums and monuments. On holocaust memory and counter-monuments: James Young analyzes counter-monuments that invite participation, disappearance, or reflection instead of heroic permanence.\n\nThe response itself runs in this order: opens with tombstone data; read form; map testimony; close on stewardship and use. Each claim is tied to something named in the materials or observed in the work, and inference is labelled as inference where it goes beyond observation.\n\nChecked against the rubric, it shows: (1) identifies commissioner and steward; (2) analyzes form: names, void, monument, or archive; (3) addresses testimony consent and absence; (4) describes present use, not only original intent. It closes by naming one limit — what the supplied evidence cannot settle — and the next evidence that would be needed. A response that only lists headings, without the observations and checks above, does not yet meet the rubric."
    },
    "lecture": {
     "shortBeats": [
@@ -13079,11 +13079,11 @@
       "sourceRefs": [
        {
         "source": "young-2000",
-        "locator": "topic: memorial forms"
+        "locator": "on memorial forms"
        },
        {
         "source": "macdonald-2013",
-        "locator": "topic: public memory debates"
+        "locator": "on public memory debates"
        }
       ]
      },
@@ -13093,11 +13093,11 @@
       "sourceRefs": [
        {
         "source": "piotrowski-2009",
-        "locator": "topic: Eastern European avant-gardes"
+        "locator": "on Eastern European avant-gardes"
        },
        {
         "source": "macdonald-2013",
-        "locator": "topic: difficult heritage"
+        "locator": "on difficult heritage"
        }
       ]
      },
@@ -13107,7 +13107,7 @@
       "sourceRefs": [
        {
         "source": "coombes-2003",
-        "locator": "topic: post-apartheid public memory"
+        "locator": "on post-apartheid public memory"
        }
       ]
      },
@@ -13117,7 +13117,7 @@
       "sourceRefs": [
        {
         "source": "young-2000",
-        "locator": "topic: counter-monuments"
+        "locator": "on counter-monuments"
        }
       ]
      },
@@ -13127,7 +13127,7 @@
       "sourceRefs": [
        {
         "source": "young-2000",
-        "locator": "topic: mediated and generational memory"
+        "locator": "on mediated and generational memory"
        }
       ]
      },
@@ -13137,11 +13137,11 @@
       "sourceRefs": [
        {
         "source": "macdonald-2013",
-        "locator": "topic: heritage, tourism, and identity"
+        "locator": "on heritage, tourism, and identity"
        },
        {
         "source": "coombes-2003",
-        "locator": "topic: comparative public memory"
+        "locator": "on comparative public memory"
        }
       ]
      },
@@ -13151,15 +13151,15 @@
       "sourceRefs": [
        {
         "source": "young-2000",
-        "locator": "topic: reading memorial form"
+        "locator": "on reading memorial form"
        },
        {
         "source": "coombes-2003",
-        "locator": "topic: names and testimony"
+        "locator": "on names and testimony"
        },
        {
         "source": "macdonald-2013",
-        "locator": "topic: site use"
+        "locator": "on site use"
        }
       ]
      }
@@ -13199,11 +13199,11 @@
       "sourceRefs": [
        {
         "source": "young-2000",
-        "locator": "topic: memorial form and memory"
+        "locator": "on memorial form and memory"
        },
        {
         "source": "macdonald-2013",
-        "locator": "topic: memory debates in Europe"
+        "locator": "on memory debates in Europe"
        }
       ]
      },
@@ -13219,7 +13219,7 @@
       "sourceRefs": [
        {
         "source": "piotrowski-2009",
-        "locator": "topic: avant-gardes under state socialism"
+        "locator": "on avant-gardes under state socialism"
        }
       ]
      },
@@ -13235,11 +13235,11 @@
       "sourceRefs": [
        {
         "source": "macdonald-2013",
-        "locator": "topic: heritage and difficult pasts"
+        "locator": "on heritage and difficult pasts"
        },
        {
         "source": "piotrowski-2009",
-        "locator": "topic: socialist-era background"
+        "locator": "on socialist-era background"
        }
       ]
      },
@@ -13255,7 +13255,7 @@
       "sourceRefs": [
        {
         "source": "coombes-2003",
-        "locator": "topic: public memory after apartheid"
+        "locator": "on public memory after apartheid"
        }
       ]
      },
@@ -13271,7 +13271,7 @@
       "sourceRefs": [
        {
         "source": "coombes-2003",
-        "locator": "topic: testimony and reconciliation"
+        "locator": "on testimony and reconciliation"
        }
       ]
      },
@@ -13287,7 +13287,7 @@
       "sourceRefs": [
        {
         "source": "coombes-2003",
-        "locator": "topic: heritage sites and democracy"
+        "locator": "on heritage sites and democracy"
        }
       ]
      },
@@ -13303,7 +13303,7 @@
       "sourceRefs": [
        {
         "source": "young-2000",
-        "locator": "topic: counter-monuments and form"
+        "locator": "on counter-monuments and form"
        }
       ]
      },
@@ -13319,7 +13319,7 @@
       "sourceRefs": [
        {
         "source": "young-2000",
-        "locator": "topic: Harburg counter-monument"
+        "locator": "on Harburg counter-monument"
        }
       ]
      },
@@ -13335,7 +13335,7 @@
       "sourceRefs": [
        {
         "source": "young-2000",
-        "locator": "topic: generational memory and mediation"
+        "locator": "on generational memory and mediation"
        }
       ]
      },
@@ -13351,7 +13351,7 @@
       "sourceRefs": [
        {
         "source": "macdonald-2013",
-        "locator": "topic: institutions, tourism, and identity"
+        "locator": "on institutions, tourism, and identity"
        }
       ]
      },
@@ -13367,11 +13367,11 @@
       "sourceRefs": [
        {
         "source": "macdonald-2013",
-        "locator": "topic: presentation of heritage sites"
+        "locator": "on presentation of heritage sites"
        },
        {
         "source": "young-2000",
-        "locator": "topic: memorial and its representation"
+        "locator": "on memorial and its representation"
        }
       ]
      },
@@ -13387,7 +13387,7 @@
       "sourceRefs": [
        {
         "source": "macdonald-2013",
-        "locator": "topic: present use of memory sites"
+        "locator": "on present use of memory sites"
        }
       ]
      },
@@ -13403,15 +13403,15 @@
       "sourceRefs": [
        {
         "source": "piotrowski-2009",
-        "locator": "topic: chronological limit at 1989"
+        "locator": "on chronological limit at 1989"
        },
        {
         "source": "coombes-2003",
-        "locator": "topic: South African context"
+        "locator": "on South African context"
        },
        {
         "source": "young-2000",
-        "locator": "topic: Holocaust memorial forms"
+        "locator": "on Holocaust memorial forms"
        }
       ]
      },
@@ -13531,15 +13531,15 @@
       "sourceRefs": [
        {
         "source": "young-2000",
-        "locator": "topic: how form shapes memory"
+        "locator": "on how form shapes memory"
        },
        {
         "source": "coombes-2003",
-        "locator": "topic: whose memory appears"
+        "locator": "on whose memory appears"
        },
        {
         "source": "macdonald-2013",
-        "locator": "topic: present site use"
+        "locator": "on present site use"
        }
       ]
      }
@@ -14020,7 +14020,7 @@
      "States image rights basis precisely",
      "Attributes restitution positions to holders"
     ],
-    "modelAnswer": "Open with the page and holder; trace circuit; read labels; close on what the system hides."
+    "modelAnswer": "Worked example — one acceptable response, not the only one. It meets the outcome: explain how global exhibition, market, and museum systems and restitution claims shape what is seen. It answers the task as set: Audit the British Museum's object page for the Benin plaque Af1898,0115.26 (https://www.britishmuseum.org/collection/object/E_Af1898-0115-26) together with the museum's contested-objects page on the Benin Bronzes.\n\nOn biennales and the global circuit: Terry Smith analyzes contemporary art through global circuits of biennales, museums, and markets rather than national schools alone. On markets and price: Olav Velthuis shows prices on the contemporary art market carry symbolic meanings constructed by galleries, collectors, and critics. On museums, provenance, restitution: Dan Hicks argues Benin Bronzes in Western museums are inseparable from colonial violence and that restitution addresses that history.\n\nThe response itself runs in this order: opens with the page and holder; trace circuit; read labels; close on what the system hides. Each claim is tied to something named in the materials or observed in the work, and inference is labelled as inference where it goes beyond observation.\n\nChecked against the rubric, it shows: (1) identifies selection and funding; (2) quotes and analyzes provenance verbs; (3) states image rights basis precisely; (4) attributes restitution positions to holders. It closes by naming one limit — what the supplied evidence cannot settle — and the next evidence that would be needed. A response that only lists headings, without the observations and checks above, does not yet meet the rubric."
    },
    "lecture": {
     "shortBeats": [
@@ -14039,7 +14039,7 @@
       "sourceRefs": [
        {
         "source": "smith-terry-2009",
-        "locator": "topic: global circuits of contemporary art"
+        "locator": "on global circuits of contemporary art"
        }
       ]
      },
@@ -14049,11 +14049,11 @@
       "sourceRefs": [
        {
         "source": "stallabrass-2004",
-        "locator": "topic: sponsorship and circuit filters"
+        "locator": "on sponsorship and circuit filters"
        },
        {
         "source": "wu-2002",
-        "locator": "topic: corporate intervention since the 1980s"
+        "locator": "on corporate intervention since the 1980s"
        }
       ]
      },
@@ -14063,11 +14063,11 @@
       "sourceRefs": [
        {
         "source": "velthuis-2005",
-        "locator": "topic: price as symbolic meaning"
+        "locator": "on price as symbolic meaning"
        },
        {
         "source": "stallabrass-2004",
-        "locator": "topic: career pathways and formats"
+        "locator": "on career pathways and formats"
        }
       ]
      },
@@ -14077,11 +14077,11 @@
       "sourceRefs": [
        {
         "source": "hicks-2020",
-        "locator": "topic: Benin Bronzes and restitution"
+        "locator": "on Benin Bronzes and restitution"
        },
        {
         "source": "sarr-savoy-2018",
-        "locator": "topic: restitution frameworks in France"
+        "locator": "on restitution frameworks in France"
        }
       ]
      },
@@ -14091,7 +14091,7 @@
       "sourceRefs": [
        {
         "source": "hicks-2020",
-        "locator": "topic: provenance gaps and euphemisms"
+        "locator": "on provenance gaps and euphemisms"
        }
       ]
      },
@@ -14101,11 +14101,11 @@
       "sourceRefs": [
        {
         "source": "met-open-access",
-        "locator": "topic: public-domain open access"
+        "locator": "on public-domain open access"
        },
        {
         "source": "us-copyright-office",
-        "locator": "topic: permission, licensing, and fair use"
+        "locator": "on permission, licensing, and fair use"
        }
       ]
      },
@@ -14115,15 +14115,15 @@
       "sourceRefs": [
        {
         "source": "stallabrass-2004",
-        "locator": "topic: auditing exhibition conditions"
+        "locator": "on auditing exhibition conditions"
        },
        {
         "source": "hicks-2020",
-        "locator": "topic: honest provenance verbs"
+        "locator": "on honest provenance verbs"
        },
        {
         "source": "smith-terry-2009",
-        "locator": "topic: works filtered from circuits"
+        "locator": "on works filtered from circuits"
        }
       ]
      }
@@ -14163,7 +14163,7 @@
       "sourceRefs": [
        {
         "source": "smith-terry-2009",
-        "locator": "topic: global circuits of contemporary art"
+        "locator": "on global circuits of contemporary art"
        }
       ]
      },
@@ -14179,7 +14179,7 @@
       "sourceRefs": [
        {
         "source": "smith-terry-2009",
-        "locator": "topic: circuits versus national schools"
+        "locator": "on circuits versus national schools"
        }
       ]
      },
@@ -14195,7 +14195,7 @@
       "sourceRefs": [
        {
         "source": "stallabrass-2004",
-        "locator": "topic: conditions filtering global visibility"
+        "locator": "on conditions filtering global visibility"
        }
       ]
      },
@@ -14211,11 +14211,11 @@
       "sourceRefs": [
        {
         "source": "stallabrass-2004",
-        "locator": "topic: corporate and state sponsorship"
+        "locator": "on corporate and state sponsorship"
        },
        {
         "source": "wu-2002",
-        "locator": "topic: corporate intervention in art"
+        "locator": "on corporate intervention in art"
        }
       ]
      },
@@ -14231,7 +14231,7 @@
       "sourceRefs": [
        {
         "source": "velthuis-2005",
-        "locator": "topic: symbolic meanings of price"
+        "locator": "on symbolic meanings of price"
        }
       ]
      },
@@ -14247,11 +14247,11 @@
       "sourceRefs": [
        {
         "source": "stallabrass-2004",
-        "locator": "topic: gallery, fair, and museum pathways"
+        "locator": "on gallery, fair, and museum pathways"
        },
        {
         "source": "velthuis-2005",
-        "locator": "topic: promotion and speculative demand"
+        "locator": "on promotion and speculative demand"
        }
       ]
      },
@@ -14267,7 +14267,7 @@
       "sourceRefs": [
        {
         "source": "hicks-2020",
-        "locator": "topic: Benin Bronzes and colonial violence"
+        "locator": "on Benin Bronzes and colonial violence"
        }
       ]
      },
@@ -14283,7 +14283,7 @@
       "sourceRefs": [
        {
         "source": "sarr-savoy-2018",
-        "locator": "topic: restitution of African heritage in France"
+        "locator": "on restitution of African heritage in France"
        }
       ]
      },
@@ -14299,7 +14299,7 @@
       "sourceRefs": [
        {
         "source": "hicks-2020",
-        "locator": "topic: provenance language and omissions"
+        "locator": "on provenance language and omissions"
        }
       ]
      },
@@ -14315,11 +14315,11 @@
       "sourceRefs": [
        {
         "source": "met-open-access",
-        "locator": "topic: open access and public domain"
+        "locator": "on open access and public domain"
        },
        {
         "source": "us-copyright-office",
-        "locator": "topic: licensing and fair use limits"
+        "locator": "on licensing and fair use limits"
        }
       ]
      },
@@ -14335,11 +14335,11 @@
       "sourceRefs": [
        {
         "source": "hicks-2020",
-        "locator": "topic: contested Benin objects"
+        "locator": "on contested Benin objects"
        },
        {
         "source": "us-copyright-office",
-        "locator": "topic: copyright and reproductions"
+        "locator": "on copyright and reproductions"
        }
       ]
      },
@@ -14355,7 +14355,7 @@
       "sourceRefs": [
        {
         "source": "stallabrass-2004",
-        "locator": "topic: sponsorship and exhibition conditions"
+        "locator": "on sponsorship and exhibition conditions"
        }
       ]
      },
@@ -14371,11 +14371,11 @@
       "sourceRefs": [
        {
         "source": "smith-terry-2009",
-        "locator": "topic: global comparison across circuits"
+        "locator": "on global comparison across circuits"
        },
        {
         "source": "velthuis-2005",
-        "locator": "topic: limits of price as evidence"
+        "locator": "on limits of price as evidence"
        }
       ]
      },
@@ -14503,11 +14503,11 @@
       "sourceRefs": [
        {
         "source": "hicks-2020",
-        "locator": "topic: rewriting provenance labels"
+        "locator": "on rewriting provenance labels"
        },
        {
         "source": "smith-terry-2009",
-        "locator": "topic: what circuits filter out"
+        "locator": "on what circuits filter out"
        }
       ]
      }
@@ -14977,7 +14977,7 @@
      "Distinguishes token, output, and copyright where relevant",
      "Tests one claim against evidence"
     ],
-    "modelAnswer": "Open with tombstone data; trace the system; assign credits and costs; close on preservation and rights."
+    "modelAnswer": "Worked example — one acceptable response, not the only one. It meets the outcome: assess generative and AI art and ecological practice from artist texts and scholarship, including NFT market episodes as history. It answers the task as set: Compare Rafael Lozano-Hemmer, Pulse Room, 2006 (artist site: https://www.lozano-hemmer.com/pulse_room.php) with Refik Anadol, Unsupervised, 2022-23 (Museum of Modern Art: https://www.moma.org/calendar/exhibitions/5535).\n\nOn digital and network art: Lev Manovich analyzed new media through database, interface, and software operations reshaping cultural forms. On generative systems and machine learning: Sofian Audry examines machine-learning art as practice with learning systems, connecting it to cybernetic and evolutionary art histories. On nFTs and market episodes as history: NFTs are blockchain certificates linked to digital files or claims; owning a token is not automatically owning copyright.\n\nThe response itself runs in this order: opens with tombstone data; trace the system; assign credits and costs; close on preservation and rights. Each claim is tied to something named in the materials or observed in the work, and inference is labelled as inference where it goes beyond observation.\n\nChecked against the rubric, it shows: (1) names data or material sources; (2) states labor, energy, and maintenance; (3) distinguishes token, output, and copyright where relevant; (4) tests one claim against evidence. It closes by naming one limit — what the supplied evidence cannot settle — and the next evidence that would be needed. A response that only lists headings, without the observations and checks above, does not yet meet the rubric."
    },
    "lecture": {
     "shortBeats": [
@@ -14996,11 +14996,11 @@
       "sourceRefs": [
        {
         "source": "paul-2015",
-        "locator": "topic: range of digital practices"
+        "locator": "on range of digital practices"
        },
        {
         "source": "crawford-2021",
-        "locator": "topic: costs of technical systems"
+        "locator": "on costs of technical systems"
        }
       ],
       "slideTitle": "Digital, Network, AI, and Ecological Art Now"
@@ -15011,15 +15011,15 @@
       "sourceRefs": [
        {
         "source": "paul-2015",
-        "locator": "topic: digital art and preservation"
+        "locator": "on digital art and preservation"
        },
        {
         "source": "manovich-2001",
-        "locator": "topic: database, interface, software"
+        "locator": "on database, interface, software"
        },
        {
         "source": "shanken-2009",
-        "locator": "topic: systems thinking in media art"
+        "locator": "on systems thinking in media art"
        }
       ],
       "slideTitle": "Digital and network art"
@@ -15030,15 +15030,15 @@
       "sourceRefs": [
        {
         "source": "audry-2021",
-        "locator": "topic: machine-learning art practice"
+        "locator": "on machine-learning art practice"
        },
        {
         "source": "zylinska-2020",
-        "locator": "topic: machine vision and creativity"
+        "locator": "on machine vision and creativity"
        },
        {
         "source": "crawford-2021",
-        "locator": "topic: material dependencies"
+        "locator": "on material dependencies"
        }
       ],
       "slideTitle": "Generative systems and machine learning"
@@ -15049,11 +15049,11 @@
       "sourceRefs": [
        {
         "source": "audry-2021",
-        "locator": "topic: distributed authorship"
+        "locator": "on distributed authorship"
        },
        {
         "source": "us-copyright-office",
-        "locator": "topic: rights in protected works"
+        "locator": "on rights in protected works"
        }
       ],
       "slideTitle": "Authorship with a model"
@@ -15064,15 +15064,15 @@
       "sourceRefs": [
        {
         "source": "us-copyright-office",
-        "locator": "topic: tokens and copyright"
+        "locator": "on tokens and copyright"
        },
        {
         "source": "velthuis-2005",
-        "locator": "topic: symbolic meaning of price"
+        "locator": "on symbolic meaning of price"
        },
        {
         "source": "crawford-2021",
-        "locator": "topic: energy and infrastructure"
+        "locator": "on energy and infrastructure"
        }
       ],
       "slideTitle": "NFTs and market episodes as history"
@@ -15083,15 +15083,15 @@
       "sourceRefs": [
        {
         "source": "demos-2016",
-        "locator": "topic: ecology and decolonization"
+        "locator": "on ecology and decolonization"
        },
        {
         "source": "boetzkes-2019",
-        "locator": "topic: plastic and waste"
+        "locator": "on plastic and waste"
        },
        {
         "source": "davis-2022",
-        "locator": "topic: plastic and extraction"
+        "locator": "on plastic and extraction"
        }
       ],
       "slideTitle": "Ecological practice and its checks"
@@ -15102,11 +15102,11 @@
       "sourceRefs": [
        {
         "source": "crawford-2021",
-        "locator": "topic: diagramming system costs"
+        "locator": "on diagramming system costs"
        },
        {
         "source": "audry-2021",
-        "locator": "topic: assigning authorship credits"
+        "locator": "on assigning authorship credits"
        }
       ],
       "slideTitle": "Looking exercise: diagram the system"
@@ -15147,11 +15147,11 @@
       "sourceRefs": [
        {
         "source": "crawford-2021",
-        "locator": "topic: material costs of computational systems"
+        "locator": "on material costs of computational systems"
        },
        {
         "source": "paul-2015",
-        "locator": "topic: range of digital practices"
+        "locator": "on range of digital practices"
        }
       ]
      },
@@ -15167,11 +15167,11 @@
       "sourceRefs": [
        {
         "source": "manovich-2001",
-        "locator": "topic: database, interface, software"
+        "locator": "on database, interface, software"
        },
        {
         "source": "paul-2015",
-        "locator": "topic: history of digital art practices"
+        "locator": "on history of digital art practices"
        }
       ]
      },
@@ -15187,11 +15187,11 @@
       "sourceRefs": [
        {
         "source": "shanken-2009",
-        "locator": "topic: electronic art and systems thinking"
+        "locator": "on electronic art and systems thinking"
        },
        {
         "source": "paul-2015",
-        "locator": "topic: preservation of network work"
+        "locator": "on preservation of network work"
        }
       ]
      },
@@ -15207,11 +15207,11 @@
       "sourceRefs": [
        {
         "source": "paul-2015",
-        "locator": "topic: interactive installation and preservation"
+        "locator": "on interactive installation and preservation"
        },
        {
         "source": "shanken-2009",
-        "locator": "topic: systems and process in art"
+        "locator": "on systems and process in art"
        }
       ]
      },
@@ -15227,7 +15227,7 @@
       "sourceRefs": [
        {
         "source": "audry-2021",
-        "locator": "topic: machine-learning art and its histories"
+        "locator": "on machine-learning art and its histories"
        }
       ]
      },
@@ -15243,7 +15243,7 @@
       "sourceRefs": [
        {
         "source": "zylinska-2020",
-        "locator": "topic: machine vision and creativity claims"
+        "locator": "on machine vision and creativity claims"
        }
       ]
      },
@@ -15259,11 +15259,11 @@
       "sourceRefs": [
        {
         "source": "crawford-2021",
-        "locator": "topic: material and labor costs"
+        "locator": "on material and labor costs"
        },
        {
         "source": "audry-2021",
-        "locator": "topic: authorship in learning systems"
+        "locator": "on authorship in learning systems"
        }
       ]
      },
@@ -15279,7 +15279,7 @@
       "sourceRefs": [
        {
         "source": "us-copyright-office",
-        "locator": "topic: tokens and copyright ownership"
+        "locator": "on tokens and copyright ownership"
        }
       ]
      },
@@ -15295,11 +15295,11 @@
       "sourceRefs": [
        {
         "source": "velthuis-2005",
-        "locator": "topic: price and speculative meaning"
+        "locator": "on price and speculative meaning"
        },
        {
         "source": "crawford-2021",
-        "locator": "topic: energy and infrastructure costs"
+        "locator": "on energy and infrastructure costs"
        }
       ]
      },
@@ -15315,7 +15315,7 @@
       "sourceRefs": [
        {
         "source": "demos-2016",
-        "locator": "topic: ecological art and colonial histories"
+        "locator": "on ecological art and colonial histories"
        }
       ]
      },
@@ -15331,11 +15331,11 @@
       "sourceRefs": [
        {
         "source": "boetzkes-2019",
-        "locator": "topic: plastic and waste capitalism"
+        "locator": "on plastic and waste capitalism"
        },
        {
         "source": "davis-2022",
-        "locator": "topic: plastic matter and extraction"
+        "locator": "on plastic matter and extraction"
        }
       ]
      },
@@ -15351,11 +15351,11 @@
       "sourceRefs": [
        {
         "source": "crawford-2021",
-        "locator": "topic: system components and costs"
+        "locator": "on system components and costs"
        },
        {
         "source": "audry-2021",
-        "locator": "topic: authorship credits"
+        "locator": "on authorship credits"
        }
       ]
      },
@@ -15371,11 +15371,11 @@
       "sourceRefs": [
        {
         "source": "shanken-2009",
-        "locator": "topic: systems comparison across media"
+        "locator": "on systems comparison across media"
        },
        {
         "source": "demos-2016",
-        "locator": "topic: critical lenses on ecological claims"
+        "locator": "on critical lenses on ecological claims"
        }
       ]
      },
@@ -15503,11 +15503,11 @@
       "sourceRefs": [
        {
         "source": "paul-2015",
-        "locator": "topic: documentation of digital work"
+        "locator": "on documentation of digital work"
        },
        {
         "source": "crawford-2021",
-        "locator": "topic: diagramming hidden costs"
+        "locator": "on diagramming hidden costs"
        }
       ]
      }

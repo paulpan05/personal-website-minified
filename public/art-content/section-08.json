@@ -381,7 +381,7 @@
      "Three limits named, such as height, sound, or time of use",
      "Scale and north arrow checked before any size claim"
     ],
-    "modelAnswer": "Model outline: entrance at street edge, public room first, private rooms behind a threshold, service yard at rear; limits include ceiling height, materials above the cut, and seasonal use.",
+    "modelAnswer": "Worked example — one acceptable response, not the only one. It meets the outcome: decode plan, section, elevation, and axonometric drawings and infer use and movement from them. It answers the task as set: Use the schematic market-hall plan described in the materials below — no other plan is supplied, and the elevation drawing in the visuals is a different kind of drawing.\n\nOn the four basic views: A plan is a horizontal cut viewed from above; wall thickness, openings, and room adjacency are its main evidence, while height must be supplied by another view. On scale, orientation, and conventions: A scale bar or stated ratio converts page distance to building distance; without it, a drawing supports claims about proportion and adjacency, not absolute size. On inferring use and movement: Circulation diagrams trace paths between entrance, public rooms, private rooms, and service areas; bottlenecks and dead ends reveal control and privacy gradients.\n\nThe response itself runs in this order: entrance at street edge, public room first, private rooms behind a threshold, service yard at rear; limits include ceiling height, materials above the cut, and seasonal use. Each claim is tied to something named in the materials or observed in the work, and inference is labelled as inference where it goes beyond observation.\n\nChecked against the rubric, it shows: (1) zones labelled with a reason tied to size, position, or openings; (2) two distinct paths traced without crossing walls; (3) three limits named, such as height, sound, or time of use; (4) scale and north arrow checked before any size claim. It closes by naming one limit — what the supplied evidence cannot settle — and the next evidence that would be needed. A response that only lists headings, without the observations and checks above, does not yet meet the rubric.",
     "materials": "Schematic plan to sketch (invented for this exercise; dimensions in metres). The hall is a rectangle 24 m east–west by 14 m north–south; north is at the top of your page. Street runs along the south side. A 4 m-wide entrance opening is centred in the south wall. Inside, two rows of market stalls (each stall 3 m × 2 m) run east–west, leaving a central aisle 4 m wide from the entrance to the north wall, and side aisles 2 m wide. A locked storage room 6 m × 4 m occupies the north-west corner, with one door opening into the west side aisle. An office 4 m × 3 m occupies the north-east corner, with a door into the east side aisle and a window in the north wall. Toilets 4 m × 3 m sit against the north wall between storage and office, entered from the central aisle. A service door 2 m wide in the north wall, beside the storage room, opens to a walled service yard behind the hall; the yard has a vehicle gate in its north wall. Windows: high windows in the east and west walls; no windows in the south wall except the entrance. The roof is not shown. Nothing in this description tells you materials, heights, or who owns the stalls — that is part of the exercise."
    },
    "lecture": {
@@ -1394,7 +1394,7 @@
      "Social claim tied to thresholds, room order, or shared space",
      "No trespass and no photographing people without consent"
     ],
-    "modelAnswer": "Model outline: deep eaves plus shaded veranda support a solar-gain claim; separate guest entrance supports a privacy claim; both need checking against season and household account."
+    "modelAnswer": "Worked example — one acceptable response, not the only one. It meets the outcome: explain how climate, materials, and household structure shape dwellings across regions. It answers the task as set: Document one dwelling or street you may legally access, or use lecture images.\n\nOn materials set the possible: Earth building, from adobe to rammed earth, uses local soil and low fuel, but needs protection from driving rain through plinths, overhangs, and regular replastering. On climate as a design force: Thermal mass in thick earth or stone walls delays heat flow, flattening daily temperature swings in hot arid regions with cool nights. On household and social structure: Compound and courtyard houses organise extended families around shared open space, balancing privacy between units with collective cooking, work, and ceremony.\n\nThe response itself runs in this order: deep eaves plus shaded veranda support a solar-gain claim; separate guest entrance supports a privacy claim; both need checking against season and household account. Each claim is tied to something named in the materials or observed in the work, and inference is labelled as inference where it goes beyond observation.\n\nChecked against the rubric, it shows: (1) materials and roof form recorded from observation, not guessed; (2) climate claim tied to a visible feature such as eaves or wall thickness; (3) social claim tied to thresholds, room order, or shared space; (4) no trespass and no photographing people without consent. It closes by naming one limit — what the supplied evidence cannot settle — and the next evidence that would be needed. A response that only lists headings, without the observations and checks above, does not yet meet the rubric."
    },
    "lecture": {
     "shortBeats": [
@@ -2034,7 +2034,7 @@
    "section": 8,
    "title": "Early Cities and Sacred Architecture",
    "hours": 3.5,
-   "accelerated": false,
+   "accelerated": true,
    "prerequisites": [
     "reading-buildings-plan-section-elevation"
    ],
@@ -2412,7 +2412,7 @@
      "Housing or streets included for each settlement",
      "Missing evidence named with its effect on conclusions"
     ],
-    "modelAnswer": "Model outline: Mohenjo-daro drains and wells versus Egyptian temple granaries and workers' rows; mud-brick loss limits house reconstruction in both."
+    "modelAnswer": "Worked example — one acceptable response, not the only one. It meets the outcome: compare Mesopotamian, Egyptian, Indus, early Chinese, and early Mesoamerican city and sacred forms. It answers the task as set: Compare two early settlements from different regions using schematic plans.\n\nOn water, food, and administration: Indus cities such as Mohenjo-daro combined standardised baked brick, wells, covered drains, and bathing structures, indicating coordinated municipal provision. On sacred form in each region: The ziggurat is a stepped mud-brick platform with a shrine above, elevating ritual space over the flat alluvial city rather than enclosing a congregation. On the non-monumental city: Workers' villages near Egyptian royal projects, with rows of small houses, show planned housing for labour alongside monumental construction.\n\nThe response itself runs in this order: mohenjo-daro drains and wells versus Egyptian temple granaries and workers' rows; mud-brick loss limits house reconstruction in both. Each claim is tied to something named in the materials or observed in the work, and inference is labelled as inference where it goes beyond observation.\n\nChecked against the rubric, it shows: (1) both regions covered, not two sites from one region; (2) water and storage identified, not only sacred form; (3) housing or streets included for each settlement; (4) missing evidence named with its effect on conclusions. It closes by naming one limit — what the supplied evidence cannot settle — and the next evidence that would be needed. A response that only lists headings, without the observations and checks above, does not yet meet the rubric."
    },
    "lecture": {
     "shortBeats": [
@@ -3071,7 +3071,7 @@
    "section": 8,
    "title": "Classical Mediterranean and Its Afterlives",
    "hours": 3.5,
-   "accelerated": false,
+   "accelerated": true,
    "prerequisites": [
     "early-cities-sacred-architecture"
    ],
@@ -3459,7 +3459,7 @@
      "Claim about authority or identity argued from building type and setting",
      "No assumption that classical form means ancient date"
     ],
-    "modelAnswer": "Model outline: pediment and columns copied; timber and veranda adapt to climate and budget; courthouse setting claims legal permanence."
+    "modelAnswer": "Worked example — one acceptable response, not the only one. It meets the outcome: trace Greek and Roman orders, concrete, and civic types and their later revivals and adaptations. It answers the task as set: Choose one classical-looking building in lecture images or your area.\n\nOn orders and proportion: The classical orders, Doric, Ionic, and Corinthian, codify column proportions and capital forms; later writers systematised rules that Greek practice had varied by place. On roman concrete and interior space: Roman concrete with pozzolanic aggregate could set under water and span large vaults, enabling baths, basilicas, and the Pantheon's dome. On civic and domestic types: The agora and forum joined market, assembly, and ceremony in open space edged by stoas or porticoes that shaded circulation.\n\nThe response itself runs in this order: pediment and columns copied; timber and veranda adapt to climate and budget; courthouse setting claims legal permanence. Each claim is tied to something named in the materials or observed in the work, and inference is labelled as inference where it goes beyond observation.\n\nChecked against the rubric, it shows: (1) at least two copied elements named precisely; (2) material or climate adaptation identified with evidence; (3) claim about authority or identity argued from building type and setting; (4) no assumption that classical form means ancient date. It closes by naming one limit — what the supplied evidence cannot settle — and the next evidence that would be needed. A response that only lists headings, without the observations and checks above, does not yet meet the rubric."
    },
    "lecture": {
     "shortBeats": [
@@ -4303,7 +4303,7 @@
     },
     {
      "kind": "image",
-     "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
+     "spec": "Text-only image study — no image is reproduced on this page. Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "evidence",
      "altDraft": "No image is shown for this study.",
      "captionDraft": "Text-only study for South and Southeast Asian Architecture: described in the lesson, no image shown.",
@@ -4311,7 +4311,7 @@
     },
     {
      "kind": "image",
-     "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
+     "spec": "Text-only image study — no image is reproduced on this page. Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "evidence",
      "altDraft": "No image is shown for this study.",
      "captionDraft": "Text-only study for South and Southeast Asian Architecture: described in the lesson, no image shown.",
@@ -4507,7 +4507,7 @@
      "Water feature identified and its practical role stated",
      "Interpretation tied to plan evidence, not generalities"
     ],
-    "modelAnswer": "Model outline: causeway crosses moat, galleries narrow access, towers rise as centre; water is boundary, symbol, and reservoir at once."
+    "modelAnswer": "Worked example — one acceptable response, not the only one. It meets the outcome: analyse Hindu, Buddhist, and Jain temple and city forms, such as Angkor and Borobudur, as cosmology in plan, and dwelling and market types. It answers the task as set: Trace a pilgrim or visitor path on a schematic temple plan.\n\nOn cosmology in plan: Borobudur's terraced ascent, relief sequences, and perforated stupas stage a Buddhist path from desire through form toward formlessness, read by walking. On city, water, and landscape: Stepwells in western India, such as those of Gujarat, descend by stairs to groundwater, combining water storage, cool resting space, and carved sacred imagery in one structure. On dwelling and market types: Haveli courtyard houses organise extended families, guests, and business around courts that manage shade, privacy, and monsoon rain.\n\nThe response itself runs in this order: causeway crosses moat, galleries narrow access, towers rise as centre; water is boundary, symbol, and reservoir at once. Each claim is tied to something named in the materials or observed in the work, and inference is labelled as inference where it goes beyond observation.\n\nChecked against the rubric, it shows: (1) path traced in correct ritual direction with thresholds marked; (2) restricted and public zones distinguished; (3) water feature identified and its practical role stated; (4) interpretation tied to plan evidence, not generalities. It closes by naming one limit — what the supplied evidence cannot settle — and the next evidence that would be needed. A response that only lists headings, without the observations and checks above, does not yet meet the rubric."
    },
    "lecture": {
     "shortBeats": [
@@ -5339,7 +5339,7 @@
     },
     {
      "kind": "image",
-     "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
+     "spec": "Text-only image study — no image is reproduced on this page. Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "evidence",
      "altDraft": "No image is shown for this study.",
      "captionDraft": "Text-only study for East Asian Architecture and Gardens: described in the lesson, no image shown.",
@@ -5535,7 +5535,7 @@
      "Seasonal response named for at least one house type",
      "Shared logic and local difference both argued from plans"
     ],
-    "modelAnswer": "Model outline: all three use courts for light and privacy; ondol, south-facing main hall, and shop-front depth are local answers."
+    "modelAnswer": "Worked example — one acceptable response, not the only one. It meets the outcome: explain timber-frame construction, courtyard planning, and garden design in China, Korea, and Japan. It answers the task as set: Compare schematic plans of a siheyuan, hanok, or machiya with a garden plan.\n\nOn timber frame and roof: East Asian timber framing separates load-bearing posts and beams from non-structural walls, allowing flexible partitions and repair of infill without rebuilding. On courtyard planning and household: The siheyuan places main hall, side rooms, and gate around a court, mapping generational seniority and guest access onto orientation and position. On gardens as built environment: Suzhou scholar gardens arrange rock, water, pavilions, and winding paths for sequential views, compressing landscape ideals into walled urban plots.\n\nThe response itself runs in this order: all three use courts for light and privacy; ondol, south-facing main hall, and shop-front depth are local answers. Each claim is tied to something named in the materials or observed in the work, and inference is labelled as inference where it goes beyond observation.\n\nChecked against the rubric, it shows: (1) frame versus wall roles correctly identified; (2) court and gate sequence traced; (3) seasonal response named for at least one house type; (4) shared logic and local difference both argued from plans. It closes by naming one limit — what the supplied evidence cannot settle — and the next evidence that would be needed. A response that only lists headings, without the observations and checks above, does not yet meet the rubric."
    },
    "lecture": {
     "shortBeats": [
@@ -6366,7 +6366,7 @@
     },
     {
      "kind": "image",
-     "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
+     "spec": "Text-only image study — no image is reproduced on this page. Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "evidence",
      "altDraft": "No image is shown for this study.",
      "captionDraft": "Text-only study for Islamic Architecture and Cities: described in the lesson, no image shown.",
@@ -6562,7 +6562,7 @@
      "Water role identified in at least two examples",
      "Regional difference tied to material or climate evidence"
     ],
-    "modelAnswer": "Model outline: all three use courts and thresholds; hypostyle expansion versus domed centralisation is a regional structural choice."
+    "modelAnswer": "Worked example — one acceptable response, not the only one. It meets the outcome: analyse mosque, madrasa, palace, and urban forms across West Asia, North Africa, Iberia, and South Asia. It answers the task as set: Using schematic plans, compare a mosque, madrasa, and courtyard house.\n\nOn mosque types and orientation: The mihrab marks qibla direction toward Mecca and the minbar serves preaching; orientation, not a fixed plan shape, is the mosque's constant. On institutions of the city: Madrasas organise student cells, teaching iwans or halls, and a court, making education a residential institution with endowed funding through waqf. On house, court, and climate: Courtyard houses in hot regions shade interior walls, channel breezes, and protect family privacy behind restrained street facades.\n\nThe response itself runs in this order: all three use courts and thresholds; hypostyle expansion versus domed centralisation is a regional structural choice. Each claim is tied to something named in the materials or observed in the work, and inference is labelled as inference where it goes beyond observation.\n\nChecked against the rubric, it shows: (1) qibla orientation marked only where relevant; (2) court functions distinguished by building type; (3) water role identified in at least two examples; (4) regional difference tied to material or climate evidence. It closes by naming one limit — what the supplied evidence cannot settle — and the next evidence that would be needed. A response that only lists headings, without the observations and checks above, does not yet meet the rubric."
    },
    "lecture": {
     "shortBeats": [
@@ -7208,7 +7208,7 @@
    "section": 8,
    "title": "Byzantine and Medieval European Architecture",
    "hours": 3.5,
-   "accelerated": false,
+   "accelerated": true,
    "prerequisites": [
     "classical-mediterranean-afterlives"
    ],
@@ -7395,7 +7395,7 @@
     },
     {
      "kind": "image",
-     "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
+     "spec": "Text-only image study — no image is reproduced on this page. Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "evidence",
      "altDraft": "No image is shown for this study.",
      "captionDraft": "Text-only study for Byzantine and Medieval European Architecture: described in the lesson, no image shown.",
@@ -7596,7 +7596,7 @@
      "Pilgrim or processional movement noted",
      "One non-cathedral medieval type included in conclusion"
     ],
-    "modelAnswer": "Model outline: barrel vault thrust demands thick walls; rib vault plus flyer externalises thrust, opening walls to glass."
+    "modelAnswer": "Worked example — one acceptable response, not the only one. It meets the outcome: explain structural and liturgical logic from Hagia Sophia through Romanesque and Gothic, and towns, housing, and work buildings. It answers the task as set: Compare schematic sections of a Romanesque nave and a Gothic bay.\n\nOn byzantine dome and liturgy: Pendentives transfer Hagia Sophia's dome load from a circular base to four piers over a square bay, a geometric solution to a structural problem. On romanesque structure and pilgrimage: Romanesque barrel vaults exert continuous outward thrust, requiring thick walls and small openings, especially in stone-vaulted naves. On gothic structure and light: Pointed arches and rib vaults concentrate thrust at points, which flying buttresses carry outside, freeing walls for large glazed openings.\n\nThe response itself runs in this order: barrel vault thrust demands thick walls; rib vault plus flyer externalises thrust, opening walls to glass. Each claim is tied to something named in the materials or observed in the work, and inference is labelled as inference where it goes beyond observation.\n\nChecked against the rubric, it shows: (1) thrust paths drawn to walls or buttresses correctly; (2) window difference explained structurally, not as taste; (3) pilgrim or processional movement noted; (4) one non-cathedral medieval type included in conclusion. It closes by naming one limit — what the supplied evidence cannot settle — and the next evidence that would be needed. A response that only lists headings, without the observations and checks above, does not yet meet the rubric."
    },
    "lecture": {
     "shortBeats": [
@@ -8412,10 +8412,10 @@
    "visuals": [
     {
      "kind": "diagram",
-     "spec": "Original redrawn schematic plans, not traced: Pueblo plaza block, Great Zimbabwe enclosures, marae and meeting house, labelled schematic not to scale, protocol-screened",
+     "spec": "Original redrawn schematic plans, not traced: Pueblo plaza block, Great Zimbabwe enclosures, marae and meeting house, labelled schematic not to scale,",
      "role": "teach",
-     "altDraft": "Plans: Pueblo plaza block, Great Zimbabwe enclosures, marae and meeting house, protocol-screened.",
-     "captionDraft": "Original redrawn schematic plans, not traced: Pueblo plaza block, Great Zimbabwe enclosures, marae and meeting house, labelled schematic not to scale, protocol-screened Original redrawn schematic, not traced; schematic, not to scale."
+     "altDraft": "Plans: Pueblo plaza block, Great Zimbabwe enclosures, marae and meeting house,.",
+     "captionDraft": "Original redrawn schematic plans, not traced: Pueblo plaza block, Great Zimbabwe enclosures, marae and meeting house, labelled schematic not to scale, Original redrawn schematic, not traced; schematic, not to scale."
     },
     {
      "kind": "diagram",
@@ -8426,7 +8426,7 @@
     },
     {
      "kind": "image",
-     "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
+     "spec": "Text-only image study — no image is reproduced on this page. Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "evidence",
      "altDraft": "No image is shown for this study.",
      "captionDraft": "Text-only study for Indigenous Americas, Africa and Oceania: described in the lesson, no image shown.",
@@ -8434,7 +8434,7 @@
     },
     {
      "kind": "image",
-     "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
+     "spec": "Text-only image study — no image is reproduced on this page. Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "evidence",
      "altDraft": "No image is shown for this study.",
      "captionDraft": "Text-only study for Indigenous Americas, Africa and Oceania: described in the lesson, no image shown.",
@@ -8635,7 +8635,7 @@
      "Ceremonial and domestic space both addressed",
      "Descendant-community authority or protocol named"
     ],
-    "modelAnswer": "Model outline: Pueblo plaza and kiva beside marae and wharenui; both join kinship and ceremony, under different protocols."
+    "modelAnswer": "Worked example — one acceptable response, not the only one. It meets the outcome: compare Pueblo, Inca, Great Zimbabwe, West African, and Pacific built environments on their own terms. It answers the task as set: Compare two traditions from different continents using schematic plans.\n\nOn americas: Pueblo and Inca systems: Pueblo room blocks aggregate households around plazas, with kivas, roof entry, and shared walls answering defence, climate, and ceremonial life. On africa: Zimbabwe and West African towns: Great Zimbabwe's dry-stone enclosures, passages, and conical tower belonged to a city of houses and trade, not an isolated monument in empty land. On oceania: meeting house, marae, landscape: Maori meeting houses embody genealogy through carved ancestors, ridge, posts, and woven panels, with the marae courtyard governing formal encounter.\n\nThe response itself runs in this order: pueblo plaza and kiva beside marae and wharenui; both join kinship and ceremony, under different protocols. Each claim is tied to something named in the materials or observed in the work, and inference is labelled as inference where it goes beyond observation.\n\nChecked against the rubric, it shows: (1) local concepts used before outside categories; (2) storage or landscape system identified for each; (3) ceremonial and domestic space both addressed; (4) descendant-community authority or protocol named. It closes by naming one limit — what the supplied evidence cannot settle — and the next evidence that would be needed. A response that only lists headings, without the observations and checks above, does not yet meet the rubric."
    },
    "lecture": {
     "shortBeats": [
@@ -8650,15 +8650,15 @@
     "deepBeats": [
      "Slide: Original redrawn schematic plans, not traced: Pueblo plaza block, Great Zimbabwe enclosures, marae and meeting. Say: Pueblo room blocks aggregate households around plazas, with kivas, roof entry, and shared walls answering defence, climate, and ceremonial life.",
      "Slide: Original schematic section of Inca terrace, storehouse, and road on a slope with frost and drainage arrows. Say: Inca ashlar masonry fits stones tightly without mortar, while terraces and storehouses manage slope, frost, and food security at altitude.",
-     "Slide: Pueblo architecture archival photograph, protocol-screened candidate. Say: Inca roads, suspension bridges, and way stations formed imperial infrastructure maintained by labour obligations, linking coast, highlands, and forest edge.",
+     "Slide: Pueblo architecture archival photograph, architecture studied from description. Say: Inca roads, suspension bridges, and way stations formed imperial infrastructure maintained by labour obligations, linking coast, highlands, and forest edge.",
      "Slide: Great Zimbabwe stone enclosure photograph, CC candidate with licence record. Say: Indigenous American building continued and adapted after colonisation; adobe, mission, and town forms often record negotiation and resistance, not simple replacement.",
      "Slide: Original redrawn schematic plans, not traced: Pueblo plaza block, Great Zimbabwe enclosures, marae and meeting. Say: Great Zimbabwe's dry-stone enclosures, passages, and conical tower belonged to a city of houses and trade, not an isolated monument in empty land.",
      "Slide: Original schematic section of Inca terrace, storehouse, and road on a slope with frost and drainage arrows. Say: Colonial-era denial of African authorship at Great Zimbabwe was refuted by archaeology; attribution history itself is evidence about bias in scholarship.",
-     "Slide: Pueblo architecture archival photograph, protocol-screened candidate. Say: The Great Mosque of Djenne is mud brick and palm timber, replastered in an annual collective festival that maintains both fabric and community.",
+     "Slide: Pueblo architecture archival photograph, architecture studied from description. Say: The Great Mosque of Djenne is mud brick and palm timber, replastered in an annual collective festival that maintains both fabric and community.",
      "Slide: Great Zimbabwe stone enclosure photograph, CC candidate with licence record. Say: West African compound houses and markets organise extended families, craft production, and trade, with mosques and palaces as civic anchors.",
      "Slide: Original redrawn schematic plans, not traced: Pueblo plaza block, Great Zimbabwe enclosures, marae and meeting. Say: Maori meeting houses embody genealogy through carved ancestors, ridge, posts, and woven panels, with the marae courtyard governing formal encounter.",
      "Slide: Original schematic section of Inca terrace, storehouse, and road on a slope with frost and drainage arrows. Say: Pacific fale and canoe houses use post-and-beam frames and woven screens tuned to climate, gathering, and voyaging culture.",
-     "Slide: Pueblo architecture archival photograph, protocol-screened candidate. Say: Aboriginal Australian shelters, windbreaks, and fire-managed landscapes show building knowledge distributed across Country, season, and ceremony.",
+     "Slide: Pueblo architecture archival photograph, architecture studied from description. Say: Aboriginal Australian shelters, windbreaks, and fire-managed landscapes show building knowledge distributed across Country, season, and ceremony.",
      "Slide: Great Zimbabwe stone enclosure photograph, CC candidate with licence record. Say: Contemporary Indigenous architects in Oceania and elsewhere reclaim materials, protocols, and authorship within modern building programmes.",
      "Slide: Original redrawn schematic plans, not traced: Pueblo plaza block, Great Zimbabwe enclosures, marae and meeting. Say: Descendant communities hold cultural protocols for sacred, funerary, and ceremonial places; some knowledge and imagery should not be published or visited.",
      "Slide: Three schematic plans side by side, Pueblo plaza block, Great Zimbabwe enclosures, marae and meeting house — trace how each plan organises approach and gathering.",
@@ -8706,7 +8706,7 @@
       ]
      },
      {
-      "beat": "Slide: Pueblo architecture archival photograph, protocol-screened candidate. Say: Inca roads, suspension bridges, and way stations formed imperial infrastructure maintained by labour obligations, linking coast, highlands, and forest edge.",
+      "beat": "Slide: Pueblo architecture archival photograph, architecture studied from description. Say: Inca roads, suspension bridges, and way stations formed imperial infrastructure maintained by labour obligations, linking coast, highlands, and forest edge.",
       "narration": "Stay with Americas: Pueblo and Inca systems for a moment. Inca ashlar masonry fits stones tightly without mortar, while terraces and storehouses manage slope, frost, and food security at altitude. Keep one term precise: Great Zimbabwe — Dry-stone enclosures in a trading city, African-built. One more check to keep in mind: Aggregation answers social and environmental needs. Read the building in plan and in section together, since either view alone will happily mislead you about movement and light. Hold that claim up against the example in front of you, and name the exact feature that supports it before you move on. A quick self-test on Kiva: explain it to someone who has never seen this unit, using one example and one non-example.",
       "slideTitle": "Americas: Pueblo and Inca systems",
       "slideBullets": [
@@ -8770,7 +8770,7 @@
       ]
      },
      {
-      "beat": "Slide: Pueblo architecture archival photograph, protocol-screened candidate. Say: The Great Mosque of Djenne is mud brick and palm timber, replastered in an annual collective festival that maintains both fabric and community.",
+      "beat": "Slide: Pueblo architecture archival photograph, architecture studied from description. Say: The Great Mosque of Djenne is mud brick and palm timber, replastered in an annual collective festival that maintains both fabric and community.",
       "narration": "Stay with Africa: Zimbabwe and West African towns for a moment. West African compound houses and markets organise extended families, craft production, and trade, with mosques and palaces as civic anchors. Keep one term precise: Fale — Samoan open post-and-beam house with woven screens. Ask what a sceptic would demand next, and whether the material in this unit can supply it or honestly cannot. Say it back in plain words, without the technical term, and check that the meaning survives the translation. A quick self-test on Great Zimbabwe: explain it to someone who has never seen this unit, using one example and one non-example.",
       "slideTitle": "Africa: Zimbabwe and West African towns",
       "slideBullets": [
@@ -8834,7 +8834,7 @@
       ]
      },
      {
-      "beat": "Slide: Pueblo architecture archival photograph, protocol-screened candidate. Say: Aboriginal Australian shelters, windbreaks, and fire-managed landscapes show building knowledge distributed across Country, season, and ceremony.",
+      "beat": "Slide: Pueblo architecture archival photograph, architecture studied from description. Say: Aboriginal Australian shelters, windbreaks, and fire-managed landscapes show building knowledge distributed across Country, season, and ceremony.",
       "narration": "Stay with Method: own terms, living authority for a moment. Descendant communities hold cultural protocols for sacred, funerary, and ceremonial places; some knowledge and imagery should not be published or visited. Revisit the opening question with this point in hand, and see whether your first answer still stands. Notice what this leaves out, and whether the omission is a gap in the evidence or a choice made by the maker.",
       "slideTitle": "Method: own terms, living authority",
       "slideBullets": [
@@ -9277,7 +9277,7 @@
    "section": 8,
    "title": "Early Modern Empires: Renaissance to Mughal and Ottoman",
    "hours": 3.5,
-   "accelerated": false,
+   "accelerated": true,
    "prerequisites": [
     "islamic-architecture-cities",
     "byzantine-medieval-european-architecture"
@@ -9452,7 +9452,7 @@
     },
     {
      "kind": "image",
-     "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
+     "spec": "Text-only image study — no image is reproduced on this page. Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "evidence",
      "altDraft": "No image is shown for this study.",
      "captionDraft": "Text-only study for Early Modern Empires: Renaissance to Mughal and Ottoman: described in the lesson, no image shown.",
@@ -9656,7 +9656,7 @@
      "Cross-regional exchange or local adaptation noted",
      "Evidence limits stated for labour claims"
     ],
-    "modelAnswer": "Model outline: kulliye kitchen and madrasa beside Mughal bazaar and garden tomb; both stage power through institutions."
+    "modelAnswer": "Worked example — one acceptable response, not the only one. It meets the outcome: compare Renaissance and Baroque, Ottoman, Safavid, and Mughal court architecture and city planning, and colonial cities and exchange. It answers the task as set: Compare two court complexes from different empires.\n\nOn renaissance and Baroque Europe: Renaissance palazzi organise family, business, and display around courtyards behind ordered facades that claim classical learning and civic standing. On ottoman and Safavid capitals: Ottoman imperial mosque complexes, kulliyes, bundle mosque, madrasa, kitchen, hospital, baths, and shops into endowed urban institutions. On mughal court and city: Mughal tombs set in chahar bagh gardens join Persian planning, local stone craft, and dynastic memory, culminating in the Taj Mahal complex.\n\nThe response itself runs in this order: kulliye kitchen and madrasa beside Mughal bazaar and garden tomb; both stage power through institutions. Each claim is tied to something named in the materials or observed in the work, and inference is labelled as inference where it goes beyond observation.\n\nChecked against the rubric, it shows: (1) at least four functions mapped per complex; (2) payment and labour addressed, not only patron taste; (3) cross-regional exchange or local adaptation noted; (4) evidence limits stated for labour claims. It closes by naming one limit — what the supplied evidence cannot settle — and the next evidence that would be needed. A response that only lists headings, without the observations and checks above, does not yet meet the rubric."
    },
    "lecture": {
     "shortBeats": [
@@ -10303,7 +10303,7 @@
    "section": 8,
    "title": "Industrialization, Colonial Cities and the 19th Century",
    "hours": 3.5,
-   "accelerated": false,
+   "accelerated": true,
    "prerequisites": [
     "early-modern-empires-renaissance-mughal-ottoman"
    ],
@@ -10485,7 +10485,7 @@
     },
     {
      "kind": "image",
-     "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
+     "spec": "Text-only image study — no image is reproduced on this page. Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "evidence",
      "altDraft": "No image is shown for this study.",
      "captionDraft": "Text-only study for Industrialization, Colonial Cities and the 19th Century: described in the lesson, no image shown.",
@@ -10686,7 +10686,7 @@
      "Displacement or segregation addressed where relevant",
      "Adaptation or resistance included, not only official intent"
     ],
-    "modelAnswer": "Model outline: bylaw terrace improves privy and ventilation; rent excludes casual labourers; lodgers and self-built additions adapt the plan."
+    "modelAnswer": "Worked example — one acceptable response, not the only one. It meets the outcome: explain iron and glass, sanitation, housing reform, and colonial urban planning and its resistance. It answers the task as set: Audit one nineteenth-century type, station, terrace, baths, or colonial quarter, using lecture diagrams.\n\nOn iron, glass, and new types: Iron framing and large glass panes enabled train sheds, market halls, arcades, and exhibition buildings with spans and daylight masonry could not achieve. On sanitation and housing reform: Cholera epidemics and sanitary investigations drove sewerage, water supply, and nuisance regulation, though provision lagged in poor districts. On colonial planning and segregation: Cantonments, civil lines, and hill stations in British India spatially separated colonial rulers, soldiers, and servants from Indian cities.\n\nThe response itself runs in this order: bylaw terrace improves privy and ventilation; rent excludes casual labourers; lodgers and self-built additions adapt the plan. Each claim is tied to something named in the materials or observed in the work, and inference is labelled as inference where it goes beyond observation.\n\nChecked against the rubric, it shows: (1) structure and services both identified; (2) served and excluded groups named with evidence; (3) displacement or segregation addressed where relevant; (4) adaptation or resistance included, not only official intent. It closes by naming one limit — what the supplied evidence cannot settle — and the next evidence that would be needed. A response that only lists headings, without the observations and checks above, does not yet meet the rubric."
    },
    "lecture": {
     "shortBeats": [
@@ -11513,7 +11513,7 @@
     },
     {
      "kind": "image",
-     "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
+     "spec": "Text-only image study — no image is reproduced on this page. Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "evidence",
      "altDraft": "No image is shown for this study.",
      "captionDraft": "Text-only study for Modernism and Mass Housing, Globally: described in the lesson, no image shown.",
@@ -11521,7 +11521,7 @@
     },
     {
      "kind": "image",
-     "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
+     "spec": "Text-only image study — no image is reproduced on this page. Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "evidence",
      "altDraft": "No image is shown for this study.",
      "captionDraft": "Text-only study for Modernism and Mass Housing, Globally: described in the lesson, no image shown.",
@@ -11722,7 +11722,7 @@
      "Resident adaptation or maintenance evidence included",
      "Judgement distinguishes design faults from funding and stigma"
     ],
-    "modelAnswer": "Model outline: screens and ventilation succeed climatically; small units and rent rules limit extended families; enclosures adapt plans."
+    "modelAnswer": "Worked example — one acceptable response, not the only one. It meets the outcome: evaluate modernist housing and planning in Europe, the Americas, Africa, and Asia, including tropical modernism. It answers the task as set: Evaluate one modern housing or school example.\n\nOn modernist housing ideas: European social housing combined standardised plans, balconies, communal green space, and services to deliver light, air, and hygiene at scale. On tropical and regional modernisms: Tropical modernism in West Africa used brise-soleil, verandas, cross-ventilation, and shaded courts to adapt modern construction to heat and rain. On state, colony, independence: Late-colonial governments used modern schools, hospitals, and housing to legitimise rule, which independence governments then repurposed for nation building.\n\nThe response itself runs in this order: screens and ventilation succeed climatically; small units and rent rules limit extended families; enclosures adapt plans. Each claim is tied to something named in the materials or observed in the work, and inference is labelled as inference where it goes beyond observation.\n\nChecked against the rubric, it shows: (1) climate devices identified and explained; (2) access or tenure addressed, not only design intent; (3) resident adaptation or maintenance evidence included; (4) judgement distinguishes design faults from funding and stigma. It closes by naming one limit — what the supplied evidence cannot settle — and the next evidence that would be needed. A response that only lists headings, without the observations and checks above, does not yet meet the rubric."
    },
    "lecture": {
     "shortBeats": [
@@ -12362,7 +12362,7 @@
    "section": 8,
    "title": "Postwar to Contemporary Architecture",
    "hours": 3.5,
-   "accelerated": false,
+   "accelerated": true,
    "prerequisites": [
     "modernism-mass-housing-globally"
    ],
@@ -12526,7 +12526,7 @@
     },
     {
      "kind": "image",
-     "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
+     "spec": "Text-only image study — no image is reproduced on this page. Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "evidence",
      "altDraft": "No image is shown for this study.",
      "captionDraft": "Text-only study for Postwar to Contemporary Architecture: described in the lesson, no image shown.",
@@ -12534,10 +12534,10 @@
     },
     {
      "kind": "image",
-     "spec": "Text-only image study — no image is reproduced on this page. HABS or archival photograph of postwar housing or university building Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
+     "spec": "Text-only image study — no image is reproduced on this page. Postwar housing or university building, studied from description Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "evidence",
-     "altDraft": "No image is shown for this study. HABS or archival photograph of postwar housing or university building.",
-     "captionDraft": "HABS or archival photograph of postwar housing or university building.",
+     "altDraft": "No image is shown for this study. Postwar housing or university building, studied from description.",
+     "captionDraft": "Postwar housing or university building, studied from description.",
      "imageQuery": "Library of Congress postwar housing university photograph"
     }
    ],
@@ -12730,7 +12730,7 @@
      "Maintenance and adaptability addressed",
      "Judgement separates fame from public benefit"
     ],
-    "modelAnswer": "Model outline: museum wins civic symbol; shaded earth school serves daily users with lower running cost and local repair."
+    "modelAnswer": "Worked example — one acceptable response, not the only one. It meets the outcome: distinguish megastructure, postmodern, high-tech, and contemporary plural practices with named examples. It answers the task as set: Compare one landmark and one everyday contemporary building, school, clinic, market, or housing.\n\nOn megastructure and systems: Megastructure proposals joined permanent frames to replaceable units, aiming to manage growth, density, and technological change over decades. On postmodern and high-tech turns: Postmodern architecture quoted classical, vernacular, and pop forms to restore ornament, symbolism, and street frontage against modernist abstraction. On contemporary plural practices: Digital modelling enables complex geometry and environmental simulation, but form-making capacity does not by itself guarantee low-carbon or equitable building.\n\nThe response itself runs in this order: museum wins civic symbol; shaded earth school serves daily users with lower running cost and local repair. Each claim is tied to something named in the materials or observed in the work, and inference is labelled as inference where it goes beyond observation.\n\nChecked against the rubric, it shows: (1) everyday building given equal analytical weight; (2) performance criteria evidenced, not asserted from images; (3) maintenance and adaptability addressed; (4) judgement separates fame from public benefit. It closes by naming one limit — what the supplied evidence cannot settle — and the next evidence that would be needed. A response that only lists headings, without the observations and checks above, does not yet meet the rubric."
    },
    "lecture": {
     "shortBeats": [
@@ -12746,15 +12746,15 @@
      "Slide: Original redrawn schematic diagrams, not traced: megastructure frame and units, high-tech exposed services sec. Say: Megastructure proposals joined permanent frames to replaceable units, aiming to manage growth, density, and technological change over decades.",
      "Slide: Original performance diagram comparing landmark museum and school on users, carbon, heat, and adaptability wit. Say: Japanese metabolism treated cities as growing organisms, with capsule housing and infrastructural spines as built and unbuilt experiments.",
      "Slide: Contemporary school or library photograph, CC candidate only with licence, attribution, and freedom-of-panoram. Say: Systems building in schools and hospitals standardised components for speed and cost, with mixed results for flexibility and maintenance.",
-     "Slide: HABS or archival photograph of postwar housing or university building. Say: Large frames often proved expensive and rigid in practice, so few megastructures were completed as their designers intended.",
+     "Slide: Postwar housing or university building, studied from description. Say: Large frames often proved expensive and rigid in practice, so few megastructures were completed as their designers intended.",
      "Slide: Original redrawn schematic diagrams, not traced: megastructure frame and units, high-tech exposed services sec. Say: Postmodern architecture quoted classical, vernacular, and pop forms to restore ornament, symbolism, and street frontage against modernist abstraction.",
      "Slide: Original performance diagram comparing landmark museum and school on users, carbon, heat, and adaptability wit. Say: High-tech design exposes structure, ducts, and circulation, using prefabricated steel and glass in cultural, transport, and industrial buildings.",
      "Slide: Contemporary school or library photograph, CC candidate only with licence, attribution, and freedom-of-panoram. Say: Both turns could serve corporate or state branding, so formal novelty must be separated from public benefit in evaluation.",
-     "Slide: HABS or archival photograph of postwar housing or university building. Say: Adaptive reuse of industrial buildings into museums, housing, and workplaces grew as cities valued embodied carbon and urban memory.",
+     "Slide: Postwar housing or university building, studied from description. Say: Adaptive reuse of industrial buildings into museums, housing, and workplaces grew as cities valued embodied carbon and urban memory.",
      "Slide: Original redrawn schematic diagrams, not traced: megastructure frame and units, high-tech exposed services sec. Say: Digital modelling enables complex geometry and environmental simulation, but form-making capacity does not by itself guarantee low-carbon or equitable building.",
      "Slide: Original performance diagram comparing landmark museum and school on users, carbon, heat, and adaptability wit. Say: Earth, timber, and brick contemporary schools and clinics in Africa and Asia combine local material, passive cooling, and community labour or training.",
      "Slide: Contemporary school or library photograph, CC candidate only with licence, attribution, and freedom-of-panoram. Say: Incremental housing in Latin America provides serviced cores and structural frames families extend over time, formalising self-building support.",
-     "Slide: HABS or archival photograph of postwar housing or university building. Say: Indigenous-led contemporary architecture in Oceania and the Americas reclaims protocol, language, and material within public building programmes.",
+     "Slide: Postwar housing or university building, studied from description. Say: Indigenous-led contemporary architecture in Oceania and the Americas reclaims protocol, language, and material within public building programmes.",
      "Slide: Original redrawn schematic diagrams, not traced: megastructure frame and units, high-tech exposed services sec. Say: Operational energy, embodied carbon, heat resilience, and flood risk are now central design criteria alongside space, light, and form.",
      "Slide: Three schematics side by side, frame with units, exposed services section, and housing growth stages — sorting them by what stays fixed, what shows, and what changes",
      "Slide: Labelled contrast of quoted ornament, exposed steel services, and digital curves — showing that a striking look does not prove a public or climate benefit",
@@ -12817,8 +12817,8 @@
       ]
      },
      {
-      "beat": "Slide: HABS or archival photograph of postwar housing or university building. Say: Large frames often proved expensive and rigid in practice, so few megastructures were completed as their designers intended.",
-      "narration": "The next step is Megastructure and systems. Large frames often proved expensive and rigid in practice, so few megastructures were completed as their designers intended. Keep one term precise: High-tech — Exposed structure and services, prefabricated steel and glass. From the late twentieth century, plural practices multiplied: digital design produced complex curved forms, while other architects returned to earth, timber, brick, and local craft. Look at the image on screen: HABS or archival photograph of postwar housing or university building; describe what you actually see before you interpret it. Separate what is observed from what is inferred; the observation can be checked by anyone, while the inference has to earn its keep. Distinguish a surviving example from a typical one; survival is itself a filter, and it is rarely neutral. When you meet Metabolism in a new example, identify it from evidence first and name it second, not the other way round.",
+      "beat": "Slide: Postwar housing or university building, studied from description. Say: Large frames often proved expensive and rigid in practice, so few megastructures were completed as their designers intended.",
+      "narration": "The next step is Megastructure and systems. Large frames often proved expensive and rigid in practice, so few megastructures were completed as their designers intended. Keep one term precise: High-tech — Exposed structure and services, prefabricated steel and glass. From the late twentieth century, plural practices multiplied: digital design produced complex curved forms, while other architects returned to earth, timber, brick, and local craft. Look at the image on screen: Postwar housing or university building, studied from description; describe what you actually see before you interpret it. Separate what is observed from what is inferred; the observation can be checked by anyone, while the inference has to earn its keep. Distinguish a surviving example from a typical one; survival is itself a filter, and it is rarely neutral. When you meet Metabolism in a new example, identify it from evidence first and name it second, not the other way round.",
       "slideTitle": "Megastructure and systems",
       "slideBullets": [
        "Large frames often proved expensive and rigid in practice, so few",
@@ -12881,7 +12881,7 @@
       ]
      },
      {
-      "beat": "Slide: HABS or archival photograph of postwar housing or university building. Say: Adaptive reuse of industrial buildings into museums, housing, and workplaces grew as cities valued embodied carbon and urban memory.",
+      "beat": "Slide: Postwar housing or university building, studied from description. Say: Adaptive reuse of industrial buildings into museums, housing, and workplaces grew as cities valued embodied carbon and urban memory.",
       "narration": "The next step is Contemporary plural practices. Adaptive reuse of industrial buildings into museums, housing, and workplaces grew as cities valued embodied carbon and urban memory. Keep one term precise: Adaptive reuse — Converting existing buildings to new uses, retaining fabric. Test the claim at a different scale: what reads clearly from across the room may dissolve, or reverse, at arm's length. Follow the money, the labour, and the maintenance, because all three leave traces that formal analysis alone will miss. A quick self-test on Postmodernism: explain it to someone who has never seen this unit, using one example and one non-example.",
       "slideTitle": "Contemporary plural practices",
       "slideBullets": [
@@ -12945,7 +12945,7 @@
       ]
      },
      {
-      "beat": "Slide: HABS or archival photograph of postwar housing or university building. Say: Indigenous-led contemporary architecture in Oceania and the Americas reclaims protocol, language, and material within public building programmes.",
+      "beat": "Slide: Postwar housing or university building, studied from description. Say: Indigenous-led contemporary architecture in Oceania and the Americas reclaims protocol, language, and material within public building programmes.",
       "narration": "The next step is Performance over image. Photogenic form can conceal poor acoustics, overheating, inaccessible routes, or unaffordable maintenance; post-occupancy evidence tests claims. Contemporary building must answer carbon, heat, flood, and housing shortage, not only image. One more check to keep in mind: Core plus growth formalises adaptation. Watch how the parts are joined, literally or figuratively, since joins are where intentions meet resistance. The useful question is not whether this sounds plausible, but what you would expect to see if it were true, and what would count against it.",
       "slideTitle": "Performance over image",
       "slideBullets": [
@@ -13188,7 +13188,7 @@
      },
      {
       "beat": "Slide: entry example, megastructure housing and university. Say: start by looking at use, movement, and material before style.",
-      "narration": "First, Megastructure and systems. Megastructure proposals joined permanent frames to replaceable units, aiming to manage growth, density, and technological change over decades. Japanese metabolism treated cities as growing organisms, with capsule housing and infrastructural spines as built and unbuilt experiments. Keep one term precise: Megastructure — Huge permanent frame holding replaceable units. High-tech design exposed structure and services, celebrating steel, glass, and prefabrication in cultural centres, airports, and factories. Trace one person's route through the space, from threshold to destination, and note every point where the building speeds, slows, or stops them. Look at the image on screen: HABS or archival photograph of postwar housing or university building; describe what you actually see before you interpret it. Consider the audience this was made for, and what that audience already knew, feared, or wanted to be told.",
+      "narration": "First, Megastructure and systems. Megastructure proposals joined permanent frames to replaceable units, aiming to manage growth, density, and technological change over decades. Japanese metabolism treated cities as growing organisms, with capsule housing and infrastructural spines as built and unbuilt experiments. Keep one term precise: Megastructure — Huge permanent frame holding replaceable units. High-tech design exposed structure and services, celebrating steel, glass, and prefabrication in cultural centres, airports, and factories. Trace one person's route through the space, from threshold to destination, and note every point where the building speeds, slows, or stops them. Look at the image on screen: Postwar housing or university building, studied from description; describe what you actually see before you interpret it. Consider the audience this was made for, and what that audience already knew, feared, or wanted to be told.",
       "slideTitle": "Megastructure and systems",
       "slideBullets": [
        "Megastructure proposals joined permanent frames to replaceable units, aiming to manage",
@@ -13553,7 +13553,7 @@
     },
     {
      "kind": "image",
-     "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
+     "spec": "Text-only image study — no image is reproduced on this page. Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "evidence",
      "altDraft": "No image is shown for this study.",
      "captionDraft": "Text-only study for Conservation, Adaptive Reuse and Sustainable Cities: described in the lesson, no image shown.",
@@ -13561,7 +13561,7 @@
     },
     {
      "kind": "image",
-     "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
+     "spec": "Text-only image study — no image is reproduced on this page. Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "evidence",
      "altDraft": "No image is shown for this study.",
      "captionDraft": "Text-only study for Conservation, Adaptive Reuse and Sustainable Cities: described in the lesson, no image shown.",
@@ -13752,7 +13752,7 @@
      "Carbon claim tied to retained or new material",
      "Climate performance evidenced for heat or flood"
     ],
-    "modelAnswer": "Model outline: warehouse reuse retains frame and street life; affordable workspace conditions prevent displacement; shading and drainage cut heat and flood risk."
+    "modelAnswer": "Worked example — one acceptable response, not the only one. It meets the outcome: apply heritage and conservation principles and assess informal settlement, reuse, and climate adaptation. It answers the task as set: Assess one reuse, upgrading, or adaptation proposal from lecture material.\n\nOn significance and charters: The Venice Charter (1964) emphasised authentic historic fabric, documentation, and distinguishable new additions in conservation practice. On adaptive reuse and displacement: Adaptive reuse retains structure and embodied carbon while inserting new services and uses, often outperforming demolition and new build on lifecycle emissions under stated assumptions about refurbishment, operating energy, grid intensity, and assessment period. On informal settlement and upgrading: UN-Habitat estimates a large share of urban residents live in informal settlements lacking secure tenure, water, sanitation, or durable housing.\n\nThe response itself runs in this order: warehouse reuse retains frame and street life; affordable workspace conditions prevent displacement; shading and drainage cut heat and flood risk. Each claim is tied to something named in the materials or observed in the work, and inference is labelled as inference where it goes beyond observation.\n\nChecked against the rubric, it shows: (1) significance attributed to named communities or users; (2) displacement and tenure addressed explicitly; (3) carbon claim tied to retained or new material; (4) climate performance evidenced for heat or flood. It closes by naming one limit — what the supplied evidence cannot settle — and the next evidence that would be needed. A response that only lists headings, without the observations and checks above, does not yet meet the rubric."
    },
    "lecture": {
     "shortBeats": [

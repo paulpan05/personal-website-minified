@@ -157,7 +157,7 @@
    "visuals": [
     {
      "kind": "diagram",
-     "spec": "Numbered step-sequence diagram panels (original diagrams of hands, tool angle, and material state at each decision point; diagrams, not photographs): Draw the subject from front, side, and top with three measurements each -> Bend the main axis in wire and finish every cut end -> Add limb or support wires and fix the armature to a cardboard base -> Bulk the large volumes with foil, smaller than the final surface -> Check height, width, and depth ratios against the drawings -> Photograph four viewpoints and mark one correction. Motion and pressure are inferred from the stages plus practice feedback.",
+     "spec": "Numbered step-sequence diagram panels (original diagrams of hands, tool angle, and material state at each decision point; diagrams, not photographs): Draw the subject from front, side, and top with three measurements each -> Bend the main axis in wire and finish every cut end -> Add limb or support wires and fix the armature to a cardboard base -> Bulk the large volumes with foil, smaller than the final surface -> Check height, width, and depth ratios against the drawings -> Photograph four viewpoints and mark one correction. Motion and pressure are inferred from the stages plus practice feedback; a missing intermediate stage is a.",
      "role": "demonstration step sequence",
      "altDraft": "Numbered stages showing: Draw the subject from front, side, and top with three measurements each; Bend the main axis in wire and finish every cut end; Add limb or support wires and fix the armature to a cardboard base; Bulk the large volumes with foil, smaller than the final surface; Check height, width, and depth ratios against the drawings; Photograph four viewpoints and mark one correction.",
      "captionDraft": "Step sequence for Sculpture thinking: mass, space, armature. Follow the stages in order and compare your material state at each stage.",
@@ -165,11 +165,11 @@
     },
     {
      "kind": "image",
-     "spec": "Public-domain sculpture photographed from several viewpoints, or a museum open-access maquette with visible armature.",
+     "spec": "Auguste Rodin, A Burgher of Calais (Jean d’Aire), modeled 1889, plaster, Art Institute of Chicago. The figure looks ahead and grips a large key low in both hands.",
      "imageQuery": "Met Open Access public domain sculpture maquette",
      "role": "exemplar",
-     "altDraft": "Sculpture photographed from several viewpoints, or a museum open-access maquette with visible armature.",
-     "captionDraft": "Study the exemplar against the unit criteria before starting the practice.",
+     "altDraft": "A dark standing figure in a heavy belted robe grips a large key low in both hands, head up, looking ahead.",
+     "captionDraft": "Rodin, Jean d’Aire (modeled 1889): mass held in a heavy robed column, the key gripped low, head up and looking ahead. Study where the weight sits and how the silhouette reads from front, side, and top before starting the practice.",
      "synthesis": "Selection criteria for this unit; any hosted image must carry a complete CC0, public-domain, or CC BY rights record and a cultural-protocol screen before use; sacred or funerary material is described rather than copied, and historical figure exemplars are presented in a sober academic frame."
     },
     {
@@ -392,7 +392,7 @@
      "Stability check: stands unaided 60 seconds; any tip direction recorded.",
      "Viewpoint count: four dated photographs (front, side, back, three-quarter) exist."
     ],
-    "modelAnswer": "Three-view measured drawing with ratios\n\nArmature and foil maquette on a base\n\nFour viewpoint photographs with one named correction",
+    "modelAnswer": "Worked example, part 1 of 3 — Three-view measured drawing with ratios. It meets the outcome: analyze form in the round and build a wire and foil armature to a measured maquette. Stages shown: Draw the subject from front, side, and top with three measurements each; Bulk the large volumes with foil, smaller than the final surface. Self-check recorded: Ratio check: measured height:width:depth recorded and compared with the drawing ratio; error stated as a percent. Against the rubric it is judged on: axis: the main directional line is visible in all four viewpoint photographs — secure when that evidence is visible in the work or stage record; if it is not, revise one named variable and record the change. A dated record, measurements where the task asks for them, and one named fault with the revision it caused are kept with the work, so a reader can check the result without trusting the maker's summary.\n\nWorked example, part 2 of 3 — Armature and foil maquette on a base. Stages shown: Bend the main axis in wire and finish every cut end; Check height, width, and depth ratios against the drawings. Self-check recorded: Stability check: stands unaided 60 seconds; any tip direction recorded. Against the rubric it is judged on: proportion: height, width, and depth ratios match the drawing within 10 percent — secure when that evidence is visible in the work or stage record; if it is not, revise one named variable and record the change. A dated record, measurements where the task asks for them, and one named fault with the revision it caused are kept with the work, so a reader can check the result without trusting the maker's summary.\n\nWorked example, part 3 of 3 — Four viewpoint photographs with one named correction. Stages shown: Add limb or support wires and fix the armature to a cardboard base; Photograph four viewpoints and mark one correction. Self-check recorded: Viewpoint count: four dated photographs (front, side, back, three-quarter) exist. Against the rubric it is judged on: balance: the maquette stands unaided for one minute on a level table — secure when that evidence is visible in the work or stage record; if it is not, revise one named variable and record the change. A dated record, measurements where the task asks for them, and one named fault with the revision it caused are kept with the work, so a reader can check the result without trusting the maker's summary.",
     "safety": "Substitution first: foil and soft wire instead of welded steel or power tools. Wear suitable eye protection, use appropriate wire cutters, control offcuts so they cannot fly toward eyes or bystanders, bend or tape every cut wire end immediately, and cut away from the body; pre-cut soft wire is the lower-risk alternative. Keeping work below eye level does not by itself protect the eyes. Wash hands after handling wire and foil. Safety gate: pass the marked safety quiz item before starting the practice.",
     "safetyGate": true
    },
@@ -1225,7 +1225,7 @@
    "visuals": [
     {
      "kind": "diagram",
-     "spec": "Numbered step-sequence diagram panels (original diagrams of hands, tool angle, and material state at each decision point; diagrams, not photographs): Make a full-size drawing and number regions by intended level -> Roll or press an even background slab on a board -> Add the farthest layer first, keeping edges sloped -> Build nearer layers in order, checking overlaps against the drawing -> Model detail only after all levels exist -> Check with raking light from both sides and measure three depths. Motion and pressure are inferred from the stages plus practice feedback.",
+     "spec": "Numbered step-sequence diagram panels (original diagrams of hands, tool angle, and material state at each decision point; diagrams, not photographs): Make a full-size drawing and number regions by intended level -> Roll or press an even background slab on a board -> Add the farthest layer first, keeping edges sloped -> Build nearer layers in order, checking overlaps against the drawing -> Model detail only after all levels exist -> Check with raking light from both sides and measure three depths. Motion and pressure are inferred from the stages plus practice feedback; a missing intermediate stage is a.",
      "role": "demonstration step sequence",
      "altDraft": "Numbered stages showing: Make a full-size drawing and number regions by intended level; Roll or press an even background slab on a board; Add the farthest layer first, keeping edges sloped; Build nearer layers in order, checking overlaps against the drawing; Model detail only after all levels exist; Check with raking light from both sides and measure three depths.",
      "captionDraft": "Step sequence for Clay modeling I: relief. Follow the stages in order and compare your material state at each stage.",
@@ -1233,11 +1233,11 @@
     },
     {
      "kind": "image",
-     "spec": "Public-domain relief panel with clear layered depth, shown in raking light if available.",
+     "spec": "Relief of a Falling Warrior, marble relief slab. Layered depth in a shallow field.",
      "imageQuery": "Met Open Access public domain relief sculpture",
      "role": "exemplar",
-     "altDraft": "Relief panel with clear layered depth, shown in raking light if available.",
-     "captionDraft": "Study the exemplar against the unit criteria before starting the practice.",
+     "altDraft": "A broken marble relief slab shows a bearded warrior reclining behind a large round shield.",
+     "captionDraft": "Relief of a Falling Warrior: a bearded warrior reclines behind a large round shield in shallow, layered depth. Study how few levels carry the figure before starting the practice.",
      "synthesis": "Selection criteria for this unit; any hosted image must carry a complete CC0, public-domain, or CC BY rights record and a cultural-protocol screen before use; sacred or funerary material is described rather than copied, and historical figure exemplars are presented in a sober academic frame."
     },
     {
@@ -1455,7 +1455,7 @@
      "Light check: raking-light photographs from left and right both exist.",
      "Thickness check: slab thickness measured at four corners; range stated in mm."
     ],
-    "modelAnswer": "Full-size drawing with numbered level map\n\nFinished relief photographed in raking light\n\nThree depth measurements beside planned levels",
+    "modelAnswer": "Worked example, part 1 of 3 — Full-size drawing with numbered level map. It meets the outcome: model a relief with controlled depth compression from a drawing. Stages shown: Make a full-size drawing and number regions by intended level; Build nearer layers in order, checking overlaps against the drawing. Self-check recorded: Depth check: three pin measurements in mm recorded against planned levels. Against the rubric it is judged on: level order: nearer forms overlap farther forms everywhere, matching the drawing — secure when that evidence is visible in the work or stage record; if it is not, revise one named variable and record the change. A dated record, measurements where the task asks for them, and one named fault with the revision it caused are kept with the work, so a reader can check the result without trusting the maker's summary.\n\nWorked example, part 2 of 3 — Finished relief photographed in raking light. Stages shown: Roll or press an even background slab on a board; Model detail only after all levels exist. Self-check recorded: Light check: raking-light photographs from left and right both exist. Against the rubric it is judged on: depth control: measured heights at three points match the level map within 2 mm — secure when that evidence is visible in the work or stage record; if it is not, revise one named variable and record the change. A dated record, measurements where the task asks for them, and one named fault with the revision it caused are kept with the work, so a reader can check the result without trusting the maker's summary.\n\nWorked example, part 3 of 3 — Three depth measurements beside planned levels. Stages shown: Add the farthest layer first, keeping edges sloped; Check with raking light from both sides and measure three depths. Self-check recorded: Thickness check: slab thickness measured at four corners; range stated in mm. Against the rubric it is judged on: background: the deepest plane is flat and unbroken behind the forms — secure when that evidence is visible in the work or stage record; if it is not, revise one named variable and record the change. A dated record, measurements where the task asks for them, and one named fault with the revision it caused are kept with the work, so a reader can check the result without trusting the maker's summary.",
     "safety": "Substitution first: pre-mixed modeling or air-dry clay, never dry clay powder. Wet-wipe all clay residue; never dry-sweep, blow, or sand dry clay. Air-dry clay is a non-ceramic substitute, not waterproof or food-safe. Wash hands after work and keep clay away from food areas. Safety gate: pass the marked safety quiz item before starting the practice.",
     "safetyGate": true
    },
@@ -2289,7 +2289,7 @@
    "visuals": [
     {
      "kind": "diagram",
-     "spec": "Numbered step-sequence diagram panels (original diagrams of hands, tool angle, and material state at each decision point; diagrams, not photographs): Block cranium and face wedge, or pelvis and rib cage, at measured size -> Mark brow, cheek, jaw, and chin landmarks with small clay pellets -> Check front, profile, back, and top views before adding features -> Add nose, eye sockets, and mouth onto the structure in that order -> Turn a quarter turn after each addition and correct the silhouette -> Unify surfaces and photograph four viewpoints with measurements. Motion and pressure are inferred from the stages plus practice feedback.",
+     "spec": "Numbered step-sequence diagram panels (original diagrams of hands, tool angle, and material state at each decision point; diagrams, not photographs): Block cranium and face wedge, or pelvis and rib cage, at measured size -> Mark brow, cheek, jaw, and chin landmarks with small clay pellets -> Check front, profile, back, and top views before adding features -> Add nose, eye sockets, and mouth onto the structure in that order -> Turn a quarter turn after each addition and correct the silhouette -> Unify surfaces and photograph four viewpoints with measurements. Motion and pressure are inferred from the stages plus practice feedback; a missing intermediate stage is a.",
      "role": "demonstration step sequence",
      "altDraft": "Numbered stages showing: Block cranium and face wedge, or pelvis and rib cage, at measured size; Mark brow, cheek, jaw, and chin landmarks with small clay pellets; Check front, profile, back, and top views before adding features; Add nose, eye sockets, and mouth onto the structure in that order; Turn a quarter turn after each addition and correct the silhouette; Unify surfaces and photograph four viewpoints with measurements.",
      "captionDraft": "Step sequence for Clay modeling II: head & figure. Follow the stages in order and compare your material state at each stage.",
@@ -2297,11 +2297,11 @@
     },
     {
      "kind": "image",
-     "spec": "Public-domain sculpted head or figure study with clear planes, museum open access.",
+     "spec": "Bust of a Woman, terracotta. Head planes and a turned socle.",
      "imageQuery": "Met Open Access public domain sculpted head",
      "role": "exemplar",
-     "altDraft": "Sculpted head or figure study with clear planes, museum open access.",
-     "captionDraft": "Study the exemplar against the unit criteria before starting the practice.",
+     "altDraft": "A dark terracotta bust of a woman with short curled hair and bare shoulders sits on a small turned socle.",
+     "captionDraft": "Bust of a Woman in terracotta: cranium, face wedge, and shoulder mass blocked as clear planes. Study the landmarks before starting the practice.",
      "synthesis": "Selection criteria for this unit; any hosted image must carry a complete CC0, public-domain, or CC BY rights record and a cultural-protocol screen before use; sacred or funerary material is described rather than copied, and historical figure exemplars are presented in a sober academic frame."
     },
     {
@@ -2534,7 +2534,7 @@
      "Profile check: head depth divided by head height recorded as a ratio.",
      "Viewpoint count: four dated photographs exist before surface finishing."
     ],
-    "modelAnswer": "Blocked masses with landmark pellets\n\nFinished head or figure in four views\n\nLandmark measurement table in millimetres",
+    "modelAnswer": "Worked example, part 1 of 3 — Blocked masses with landmark pellets. It meets the outcome: model a head or figure additively with landmark checks from multiple viewpoints. Stages shown: Block cranium and face wedge, or pelvis and rib cage, at measured size; Add nose, eye sockets, and mouth onto the structure in that order. Self-check recorded: Symmetry check: three paired landmark distances recorded in mm, left and right. Against the rubric it is judged on: volume: cranium and face wedge, or trunk masses, read correctly in profile — secure when that evidence is visible in the work or stage record; if it is not, revise one named variable and record the change. A dated record, measurements where the task asks for them, and one named fault with the revision it caused are kept with the work, so a reader can check the result without trusting the maker's summary.\n\nWorked example, part 2 of 3 — Finished head or figure in four views. Stages shown: Mark brow, cheek, jaw, and chin landmarks with small clay pellets; Turn a quarter turn after each addition and correct the silhouette. Self-check recorded: Profile check: head depth divided by head height recorded as a ratio. Against the rubric it is judged on: landmarks: paired measurements differ by no more than 3 mm left to right — secure when that evidence is visible in the work or stage record; if it is not, revise one named variable and record the change. A dated record, measurements where the task asks for them, and one named fault with the revision it caused are kept with the work, so a reader can check the result without trusting the maker's summary.\n\nWorked example, part 3 of 3 — Landmark measurement table in millimetres. Stages shown: Check front, profile, back, and top views before adding features; Unify surfaces and photograph four viewpoints with measurements. Self-check recorded: Viewpoint count: four dated photographs exist before surface finishing. Against the rubric it is judged on: features: eyes recessed, nose projected, mouth wrapped, each visible in three-quarter view — secure when that evidence is visible in the work or stage record; if it is not, revise one named variable and record the change. A dated record, measurements where the task asks for them, and one named fault with the revision it caused are kept with the work, so a reader can check the result without trusting the maker's summary.",
     "safety": "Substitution first: pre-mixed modeling clay only, no dry powder, no plaster life-casting. Keep clay off food surfaces, wet-wipe crumbs, wash hands after work. Reference images are public-domain or open-access museum works in an academic frame. Safety gate: pass the marked safety quiz item before starting the practice.",
     "safetyGate": true
    },
@@ -3369,7 +3369,7 @@
    "visuals": [
     {
      "kind": "diagram",
-     "spec": "Numbered step-sequence diagram panels (original diagrams of hands, tool angle, and material state at each decision point; diagrams, not photographs): Choose a shallow relief with sloped sides and no undercuts -> Build a container wall and seal every seam against leaks -> Measure water, sift in plaster wearing a fitted respirator, slake, mix briefly -> Pour a thin detail coat, then fill the mold body -> Wait through the heat peak and full set before release -> Cast, release, and clean everything wet into a lined bucket. Motion and pressure are inferred from the stages plus practice feedback.",
+     "spec": "Numbered step-sequence diagram panels (original diagrams of hands, tool angle, and material state at each decision point; diagrams, not photographs): Choose a shallow relief with sloped sides and no undercuts -> Build a container wall and seal every seam against leaks -> Measure water, sift in plaster wearing a fitted respirator, slake, mix briefly -> Pour a thin detail coat, then fill the mold body -> Wait through the heat peak and full set before release -> Cast, release, and clean everything wet into a lined bucket. Motion and pressure are inferred from the stages plus practice feedback; a missing intermediate stage is a.",
      "role": "demonstration step sequence",
      "altDraft": "Numbered stages showing: Choose a shallow relief with sloped sides and no undercuts; Build a container wall and seal every seam against leaks; Measure water, sift in plaster wearing a fitted respirator, slake, mix briefly; Pour a thin detail coat, then fill the mold body; Wait through the heat peak and full set before release; Cast, release, and clean everything wet into a lined bucket.",
      "captionDraft": "Step sequence for Mold-making & casting basics. Follow the stages in order and compare your material state at each stage.",
@@ -3377,11 +3377,11 @@
     },
     {
      "kind": "image",
-     "spec": "Public-domain plaster cast or mold-making exemplar from a museum collection.",
+     "spec": "Flagellator, bronze standing figure with arms raised overhead holding a whip. A cast figure with projecting arms.",
      "imageQuery": "Met Open Access public domain plaster cast",
      "role": "exemplar",
-     "altDraft": "Plaster cast or mold-making exemplar from a museum collection.",
-     "captionDraft": "Study the exemplar against the unit criteria before starting the practice.",
+     "altDraft": "A bronze standing man raises both arms overhead holding a whip, wearing only a cloth around his waist.",
+     "captionDraft": "Flagellator in bronze: raised arms and whip make the undercut problem visible. Study which projections a one-piece mold could not release before starting the practice.",
      "synthesis": "Selection criteria for this unit; any hosted image must carry a complete CC0, public-domain, or CC BY rights record and a cultural-protocol screen before use; sacred or funerary material is described rather than copied, and historical figure exemplars are presented in a sober academic frame."
     },
     {
@@ -3619,7 +3619,7 @@
      "Timing check: mix, pour, heat-peak, and release times logged in minutes.",
      "Fault count: bubble pits on the cast face counted and located on a sketch."
     ],
-    "modelAnswer": "Original relief, plaster mold, and finished cast\n\nMix log with ratio and stage timings\n\nFault sketch counting bubble pits",
+    "modelAnswer": "Worked example, part 1 of 3 — Original relief, plaster mold, and finished cast. It meets the outcome: make a one-piece plaster mold and cast in plaster under a full dust and heat safety protocol. Stages shown: Choose a shallow relief with sloped sides and no undercuts; Pour a thin detail coat, then fill the mold body. Self-check recorded: Ratio check: water and plaster amounts recorded; ratio computed and compared with product data. Against the rubric it is judged on: release: original and cast both leave the mold without prying or breakage — secure when that evidence is visible in the work or stage record; if it is not, revise one named variable and record the change. A dated record, measurements where the task asks for them, and one named fault with the revision it caused are kept with the work, so a reader can check the result without trusting the maker's summary.\n\nWorked example, part 2 of 3 — Mix log with ratio and stage timings. Stages shown: Build a container wall and seal every seam against leaks; Wait through the heat peak and full set before release. Self-check recorded: Timing check: mix, pour, heat-peak, and release times logged in minutes. Against the rubric it is judged on: detail: the cast reproduces the finest intended line of the original — secure when that evidence is visible in the work or stage record; if it is not, revise one named variable and record the change. A dated record, measurements where the task asks for them, and one named fault with the revision it caused are kept with the work, so a reader can check the result without trusting the maker's summary.\n\nWorked example, part 3 of 3 — Fault sketch counting bubble pits. Stages shown: Measure water, sift in plaster wearing a fitted respirator, slake, mix briefly; Cast, release, and clean everything wet into a lined bucket. Self-check recorded: Fault count: bubble pits on the cast face counted and located on a sketch. Against the rubric it is judged on: thickness: cast thickness measured at three points varies by no more than 3 mm — secure when that evidence is visible in the work or stage record; if it is not, revise one named variable and record the change. A dated record, measurements where the task asks for them, and one named fault with the revision it caused are kept with the work, so a reader can check the result without trusting the maker's summary.",
     "safety": "Substitution first: small one-piece mold, pre-measured plaster, no body casting ever. Setting plaster releases heat that can burn in thick masses; never encase hands or skin. Mix with ventilation and a fitted N95 or P100 respirator, wet-wipe spills, never dry-sweep, and never pour plaster into drains. Mold rubber only by its SDS with gloves. Safety gate: pass the marked safety quiz item before starting the practice.",
     "safetyGate": true
    },
@@ -4448,7 +4448,7 @@
    "visuals": [
     {
      "kind": "diagram",
-     "spec": "Numbered step-sequence diagram panels (original diagrams of hands, tool angle, and material state at each decision point; diagrams, not photographs): Draw front and side profiles on the block faces -> Clamp the block or set it on a bench hook; glove the holding hand -> Rough out the largest unwanted volumes, cutting away from the body -> Check profiles and thinnest remaining section with a ruler -> Refine planes, then cut detail last -> Wet-wipe dust, cap blades, and photograph the result. Motion and pressure are inferred from the stages plus practice feedback.",
+     "spec": "Numbered step-sequence diagram panels (original diagrams of hands, tool angle, and material state at each decision point; diagrams, not photographs): Draw front and side profiles on the block faces -> Clamp the block or set it on a bench hook; glove the holding hand -> Rough out the largest unwanted volumes, cutting away from the body -> Check profiles and thinnest remaining section with a ruler -> Refine planes, then cut detail last -> Wet-wipe dust, cap blades, and photograph the result. Motion and pressure are inferred from the stages plus practice feedback; a missing intermediate stage is a.",
      "role": "demonstration step sequence",
      "altDraft": "Numbered stages showing: Draw front and side profiles on the block faces; Clamp the block or set it on a bench hook; glove the holding hand; Rough out the largest unwanted volumes, cutting away from the body; Check profiles and thinnest remaining section with a ruler; Refine planes, then cut detail last; Wet-wipe dust, cap blades, and photograph the result.",
      "captionDraft": "Step sequence for Carving: subtractive form. Follow the stages in order and compare your material state at each stage.",
@@ -4456,11 +4456,11 @@
     },
     {
      "kind": "image",
-     "spec": "Public-domain carved wood or stone object with visible tool facets.",
+     "spec": "Carved Wooden Panel with dense interlacing vegetal scrollwork in low relief.",
      "imageQuery": "Met Open Access public domain wood carving",
      "role": "exemplar",
-     "altDraft": "Carved wood or stone object with visible tool facets.",
-     "captionDraft": "Study the exemplar against the unit criteria before starting the practice.",
+     "altDraft": "A long horizontal wooden panel is carved with dense interlacing vegetal scrollwork in low relief.",
+     "captionDraft": "Carved wooden panel: interlacing scrollwork cut in low relief, every form left by removal. Study grain direction and facet marks before starting the practice.",
      "synthesis": "Selection criteria for this unit; any hosted image must carry a complete CC0, public-domain, or CC BY rights record and a cultural-protocol screen before use; sacred or funerary material is described rather than copied, and historical figure exemplars are presented in a sober academic frame."
     },
     {
@@ -4683,7 +4683,7 @@
      "Fault count: splits or tear-outs longer than 5 mm counted; target zero.",
      "Stage count: at least three dated stage photographs from block to finish."
     ],
-    "modelAnswer": "Block with drawn profiles\n\nFinished carving with measurement note\n\nStage photographs showing planes before detail",
+    "modelAnswer": "Worked example, part 1 of 3 — Block with drawn profiles. It meets the outcome: carve a small form in soap or foam, or wood or soapstone, with grain and tool control and cut safety. Stages shown: Draw front and side profiles on the block faces; Check profiles and thinnest remaining section with a ruler. Self-check recorded: Dimension check: three finished measurements in mm beside planned measurements. Against the rubric it is judged on: plan fidelity: finished height, width, and depth within 5 mm of the profile map — secure when that evidence is visible in the work or stage record; if it is not, revise one named variable and record the change. A dated record, measurements where the task asks for them, and one named fault with the revision it caused are kept with the work, so a reader can check the result without trusting the maker's summary.\n\nWorked example, part 2 of 3 — Finished carving with measurement note. Stages shown: Clamp the block or set it on a bench hook; glove the holding hand; Refine planes, then cut detail last. Self-check recorded: Fault count: splits or tear-outs longer than 5 mm counted; target zero. Against the rubric it is judged on: grain control: no split or torn run longer than 5 mm on the finished surface — secure when that evidence is visible in the work or stage record; if it is not, revise one named variable and record the change. A dated record, measurements where the task asks for them, and one named fault with the revision it caused are kept with the work, so a reader can check the result without trusting the maker's summary.\n\nWorked example, part 3 of 3 — Stage photographs showing planes before detail. Stages shown: Rough out the largest unwanted volumes, cutting away from the body; Wet-wipe dust, cap blades, and photograph the result. Self-check recorded: Stage count: at least three dated stage photographs from block to finish. Against the rubric it is judged on: cut safety: every cut observed or logged traveled away from the holding hand — secure when that evidence is visible in the work or stage record; if it is not, revise one named variable and record the change. A dated record, measurements where the task asks for them, and one named fault with the revision it caused are kept with the work, so a reader can check the result without trusting the maker's summary.",
     "safety": "Substitution first: soap or foam before wood or stone, and a no-blade foam or clay route always available. Cut away from the body, holding hand behind the edge, work clamped or on a bench hook, glove on the holding hand. Wet-wipe dust; unidentified or suspect stone excluded (some soapstone may contain asbestos); stone work only with reliably characterized material under appropriate facility controls, with soap and blade-free substitutes retained for the home exercise. Cap blades; rigid sharps container; dressing within reach. Safety gate: pass the marked safety quiz item before starting the practice.",
     "safetyGate": true
    },
@@ -5480,7 +5480,7 @@
    "visuals": [
     {
      "kind": "diagram",
-     "spec": "Numbered step-sequence diagram panels (original diagrams of hands, tool angle, and material state at each decision point; diagrams, not photographs): Screen, wash, and photograph candidate found materials -> Sketch the composition and trace the load path to the base -> Dry-fit parts and test balance before any permanent join -> Join mechanically first, adhesive second, and let cures finish -> Decide surface treatment part by part and record the reasons -> Run tilt and nudge tests and photograph four viewpoints. Motion and pressure are inferred from the stages plus practice feedback.",
+     "spec": "Numbered step-sequence diagram panels (original diagrams of hands, tool angle, and material state at each decision point; diagrams, not photographs): Screen, wash, and photograph candidate found materials -> Sketch the composition and trace the load path to the base -> Dry-fit parts and test balance before any permanent join -> Join mechanically first, adhesive second, and let cures finish -> Decide surface treatment part by part and record the reasons -> Run tilt and nudge tests and photograph four viewpoints. Motion and pressure are inferred from the stages plus practice feedback; a missing intermediate stage is a.",
      "role": "demonstration step sequence",
      "altDraft": "Numbered stages showing: Screen, wash, and photograph candidate found materials; Sketch the composition and trace the load path to the base; Dry-fit parts and test balance before any permanent join; Join mechanically first, adhesive second, and let cures finish; Decide surface treatment part by part and record the reasons; Run tilt and nudge tests and photograph four viewpoints.",
      "captionDraft": "Step sequence for Assemblage & mixed media. Follow the stages in order and compare your material state at each stage.",
@@ -5488,11 +5488,11 @@
     },
     {
      "kind": "image",
-     "spec": "Public-domain or open-access assemblage or constructed sculpture exemplar.",
+     "spec": "Civil War Collage: dozens of small oval portrait photographs collaged in rows and clusters on a pale sheet.",
      "imageQuery": "Met Open Access assemblage sculpture",
      "role": "exemplar",
-     "altDraft": "Or open-access assemblage or constructed sculpture exemplar.",
-     "captionDraft": "Study the exemplar against the unit criteria before starting the practice.",
+     "altDraft": "Dozens of small oval portrait photographs are collaged in rows and clusters on a pale sheet.",
+     "captionDraft": "Civil War Collage: small portrait photographs assembled into rows and clusters on one sheet. Study how joining, spacing, and load path hold the parts before starting the practice.",
      "synthesis": "Selection criteria for this unit; any hosted image must carry a complete CC0, public-domain, or CC BY rights record and a cultural-protocol screen before use; sacred or funerary material is described rather than copied, and historical figure exemplars are presented in a sober academic frame."
     },
     {
@@ -5685,7 +5685,7 @@
      "Joint count: load-bearing joints listed, each marked mechanical or adhesive.",
      "Viewpoint count: four dated photographs of the finished assemblage."
     ],
-    "modelAnswer": "Parts inventory photograph and list\n\nLoad-path sketch with joinery marked\n\nFinished assemblage in four views with stability result",
+    "modelAnswer": "Worked example, part 1 of 3 — Parts inventory photograph and list. It meets the outcome: build a stable assemblage from found or recycled material with joinery and surface decisions documented. Stages shown: Screen, wash, and photograph candidate found materials; Join mechanically first, adhesive second, and let cures finish. Self-check recorded: Stability check: 60-second stand plus nudge test result recorded. Against the rubric it is judged on: stability: stands unaided, survives a gentle nudge with no joint movement — secure when that evidence is visible in the work or stage record; if it is not, revise one named variable and record the change. A dated record, measurements where the task asks for them, and one named fault with the revision it caused are kept with the work, so a reader can check the result without trusting the maker's summary.\n\nWorked example, part 2 of 3 — Load-path sketch with joinery marked. Stages shown: Sketch the composition and trace the load path to the base; Decide surface treatment part by part and record the reasons. Self-check recorded: Joint count: load-bearing joints listed, each marked mechanical or adhesive. Against the rubric it is judged on: joinery: every load-bearing joint is mechanical, not adhesive alone — secure when that evidence is visible in the work or stage record; if it is not, revise one named variable and record the change. A dated record, measurements where the task asks for them, and one named fault with the revision it caused are kept with the work, so a reader can check the result without trusting the maker's summary.\n\nWorked example, part 3 of 3 — Finished assemblage in four views with stability result. Stages shown: Dry-fit parts and test balance before any permanent join; Run tilt and nudge tests and photograph four viewpoints. Self-check recorded: Viewpoint count: four dated photographs of the finished assemblage. Against the rubric it is judged on: composition: mass, repetition, and texture decisions can be pointed out — secure when that evidence is visible in the work or stage record; if it is not, revise one named variable and record the change. A dated record, measurements where the task asks for them, and one named fault with the revision it caused are kept with the work, so a reader can check the result without trusting the maker's summary.",
     "safety": "Substitution first: clean recycled material over unknown found hazards. Screen out lead-painted, treated, battery-bearing, and chemical items; never sand old paint; enclose sharp edges; wash found material and hands. Water-based brushed coatings only, no indoor spraying. Safety gate: pass the marked safety quiz item before starting the practice.",
     "safetyGate": true
    },
@@ -6516,7 +6516,7 @@
    "visuals": [
     {
      "kind": "diagram",
-     "spec": "Numbered step-sequence diagram panels (original diagrams of hands, tool angle, and material state at each decision point; diagrams, not photographs): Draw the design mirrored, planning white lines and black fields -> Transfer to the block and cut away from the holding hand on a bench hook -> Pull a proof and mark faults directly on the proof -> Correct the block, then ink thinly with a brayer -> Register each sheet against stops and hand-burnish evenly -> Number the edition, label proofs, and measure registration offsets. Motion and pressure are inferred from the stages plus practice feedback.",
+     "spec": "Numbered step-sequence diagram panels (original diagrams of hands, tool angle, and material state at each decision point; diagrams, not photographs): Draw the design mirrored, planning white lines and black fields -> Transfer to the block and cut away from the holding hand on a bench hook -> Pull a proof and mark faults directly on the proof -> Correct the block, then ink thinly with a brayer -> Register each sheet against stops and hand-burnish evenly -> Number the edition, label proofs, and measure registration offsets. Motion and pressure are inferred from the stages plus practice feedback; a missing intermediate stage is a.",
      "role": "demonstration step sequence",
      "altDraft": "Numbered stages showing: Draw the design mirrored, planning white lines and black fields; Transfer to the block and cut away from the holding hand on a bench hook; Pull a proof and mark faults directly on the proof; Correct the block, then ink thinly with a brayer; Register each sheet against stops and hand-burnish evenly; Number the edition, label proofs, and measure registration offsets.",
      "captionDraft": "Step sequence for Relief print: linocut & woodcut. Follow the stages in order and compare your material state at each stage.",
@@ -6524,11 +6524,11 @@
     },
     {
      "kind": "image",
-     "spec": "Public-domain woodcut or linocut print with strong white-line carving.",
+     "spec": "Samuel Joseph Brown, Jr., Fireplug, ca. 1940, linocut, Metropolitan Museum of Art 43.46.128. People cooling off under a makeshift sprinkler at a street hydrant.",
      "imageQuery": "Met Open Access public domain woodcut print",
      "role": "exemplar",
-     "altDraft": "Woodcut or linocut print with strong white-line carving.",
-     "captionDraft": "Study the exemplar against the unit criteria before starting the practice.",
+     "altDraft": "A bold black-and-white linocut shows people cooling off under a fanning spray of water from a street hydrant.",
+     "captionDraft": "Samuel Joseph Brown, Jr., Fireplug (ca. 1940), linocut: people cooling off under a fanning spray from a street hydrant, cut as bold black and white shapes. Study which areas were cut away before starting the practice.",
      "synthesis": "Selection criteria for this unit; any hosted image must carry a complete CC0, public-domain, or CC BY rights record and a cultural-protocol screen before use; sacred or funerary material is described rather than copied, and historical figure exemplars are presented in a sober academic frame."
     },
     {
@@ -6761,7 +6761,7 @@
      "Edition count: matching impressions counted against the declared edition size.",
      "Proof count: at least one marked proof exists before the edition."
     ],
-    "modelAnswer": "Mirrored design drawing and cut block\n\nMarked proof with corrections\n\nNumbered edition with registration measurements",
+    "modelAnswer": "Worked example, part 1 of 3 — Mirrored design drawing and cut block. It meets the outcome: design for reversal, cut, and hand-burnish an editioned relief print with registration. Stages shown: Draw the design mirrored, planning white lines and black fields; Correct the block, then ink thinly with a brayer. Self-check recorded: Registration check: corner offsets in mm for every impression; range stated. Against the rubric it is judged on: reversal: any text or handed motif reads correctly in the print — secure when that evidence is visible in the work or stage record; if it is not, revise one named variable and record the change. A dated record, measurements where the task asks for them, and one named fault with the revision it caused are kept with the work, so a reader can check the result without trusting the maker's summary.\n\nWorked example, part 2 of 3 — Marked proof with corrections. Stages shown: Transfer to the block and cut away from the holding hand on a bench hook; Register each sheet against stops and hand-burnish evenly. Self-check recorded: Edition count: matching impressions counted against the declared edition size. Against the rubric it is judged on: cut control: carved lines are clean, with no unintended ridge printing in white areas — secure when that evidence is visible in the work or stage record; if it is not, revise one named variable and record the change. A dated record, measurements where the task asks for them, and one named fault with the revision it caused are kept with the work, so a reader can check the result without trusting the maker's summary.\n\nWorked example, part 3 of 3 — Numbered edition with registration measurements. Stages shown: Pull a proof and mark faults directly on the proof; Number the edition, label proofs, and measure registration offsets. Self-check recorded: Proof count: at least one marked proof exists before the edition. Against the rubric it is judged on: inking: blacks are even, neither flooded into lines nor gray and broken — secure when that evidence is visible in the work or stage record; if it is not, revise one named variable and record the change. A dated record, measurements where the task asks for them, and one named fault with the revision it caused are kept with the work, so a reader can check the result without trusting the maker's summary.",
     "safety": "Substitution first: foam or eraser block and water-based ink before linoleum and cutters; no solvent cleanup. Cut away from the holding hand on a bench hook, cap or sheath blades, rigid sharps container for broken tips. Read pigment labels; no lead or cadmium inks. Safety gate: pass the marked safety quiz item before starting the practice.",
     "safetyGate": true
    },
@@ -7599,7 +7599,7 @@
    "visuals": [
     {
      "kind": "diagram",
-     "spec": "Numbered step-sequence diagram panels (original diagrams of hands, tool angle, and material state at each decision point; diagrams, not photographs): Paint a planned image on acetate, wiping lights from a dark field -> Register damp paper and burnish evenly with a spoon -> Pull the monotype and a ghost impression; label both -> Glue textured materials to a collagraph plate and seal it -> Ink the collagraph, wipe recesses, roll the surface, and print -> Compare unique and repeatable results and record plate wear. Motion and pressure are inferred from the stages plus practice feedback.",
+     "spec": "Numbered step-sequence diagram panels (original diagrams of hands, tool angle, and material state at each decision point; diagrams, not photographs): Paint a planned image on acetate, wiping lights from a dark field -> Register damp paper and burnish evenly with a spoon -> Pull the monotype and a ghost impression; label both -> Glue textured materials to a collagraph plate and seal it -> Ink the collagraph, wipe recesses, roll the surface, and print -> Compare unique and repeatable results and record plate wear. Motion and pressure are inferred from the stages plus practice feedback; a missing intermediate stage is a.",
      "role": "demonstration step sequence",
      "altDraft": "Numbered stages showing: Paint a planned image on acetate, wiping lights from a dark field; Register damp paper and burnish evenly with a spoon; Pull the monotype and a ghost impression; label both; Glue textured materials to a collagraph plate and seal it; Ink the collagraph, wipe recesses, roll the surface, and print; Compare unique and repeatable results and record plate wear.",
      "captionDraft": "Step sequence for Monotype & collagraph. Follow the stages in order and compare your material state at each stage.",
@@ -7607,11 +7607,11 @@
     },
     {
      "kind": "image",
-     "spec": "Public-domain monotype print with visible painterly transfer marks.",
+     "spec": "Landscape, monotype. Painterly transfer marks in muted green and blue.",
      "imageQuery": "Met Open Access public domain monotype",
      "role": "exemplar",
-     "altDraft": "Monotype print with visible painterly transfer marks.",
-     "captionDraft": "Study the exemplar against the unit criteria before starting the practice.",
+     "altDraft": "A soft painterly monotype landscape shows muted green and blue hills with a pale winding path.",
+     "captionDraft": "Landscape monotype: muted hills and a pale path transferred in one painterly impression. Study wipe marks and plate tone before starting the practice.",
      "synthesis": "Selection criteria for this unit; any hosted image must carry a complete CC0, public-domain, or CC BY rights record and a cultural-protocol screen before use; sacred or funerary material is described rather than copied, and historical figure exemplars are presented in a sober academic frame."
     },
     {
@@ -7839,7 +7839,7 @@
      "Tone count: distinct printed texture tones on the collagraph counted; target four or more.",
      "Wear check: collagraph plate photographed after printing; shed areas marked."
     ],
-    "modelAnswer": "Monotype and ghost, labeled\n\nSealed collagraph plate with texture map\n\nCollagraph prints with wear note",
+    "modelAnswer": "Worked example, part 1 of 3 — Monotype and ghost, labeled. It meets the outcome: produce painterly monotypes and a collagraph plate, and explain unique versus editioned prints. Stages shown: Paint a planned image on acetate, wiping lights from a dark field; Glue textured materials to a collagraph plate and seal it. Self-check recorded: Impression count: monotype, ghost, and collagraph impressions each counted and labeled. Against the rubric it is judged on: transfer: the monotype shows deliberate brush and wipe marks, not accidental smearing — secure when that evidence is visible in the work or stage record; if it is not, revise one named variable and record the change. A dated record, measurements where the task asks for them, and one named fault with the revision it caused are kept with the work, so a reader can check the result without trusting the maker's summary.\n\nWorked example, part 2 of 3 — Sealed collagraph plate with texture map. Stages shown: Register damp paper and burnish evenly with a spoon; Ink the collagraph, wipe recesses, roll the surface, and print. Self-check recorded: Tone count: distinct printed texture tones on the collagraph counted; target four or more. Against the rubric it is judged on: reversal: handed elements read as planned after mirror transfer — secure when that evidence is visible in the work or stage record; if it is not, revise one named variable and record the change. A dated record, measurements where the task asks for them, and one named fault with the revision it caused are kept with the work, so a reader can check the result without trusting the maker's summary.\n\nWorked example, part 3 of 3 — Collagraph prints with wear note. Stages shown: Pull the monotype and a ghost impression; label both; Compare unique and repeatable results and record plate wear. Self-check recorded: Wear check: collagraph plate photographed after printing; shed areas marked. Against the rubric it is judged on: collagraph tone: at least four distinct texture tones print from the plate — secure when that evidence is visible in the work or stage record; if it is not, revise one named variable and record the change. A dated record, measurements where the task asks for them, and one named fault with the revision it caused are kept with the work, so a reader can check the result without trusting the maker's summary.",
     "safety": "Substitution first: acrylic or water-based ink on acetate, no oil-and-solvent monotype at home. Glass plates have taped or ground edges, or acetate replaces glass. Glued collagraph materials are screened for sharp or chemical hazards and sealed before inking. Safety gate: pass the marked safety quiz item before starting the practice.",
     "safetyGate": true
    },
@@ -8682,7 +8682,7 @@
    "visuals": [
     {
      "kind": "diagram",
-     "spec": "Numbered step-sequence diagram panels (original diagrams of hands, tool angle, and material state at each decision point; diagrams, not photographs): Incise test lines at varied angle and pressure on a plate corner -> Draw the image in reverse and incise main lines, raising burr -> Ink the plate, forcing ink into lines, then wipe to chosen tone -> Lay damp paper, register, and burnish firmly and evenly -> Pull impressions in numbered order and compare line richness -> Clean with water-based methods and cap the needle. Motion and pressure are inferred from the stages plus practice feedback.",
+     "spec": "Numbered step-sequence diagram panels (original diagrams of hands, tool angle, and material state at each decision point; diagrams, not photographs): Incise test lines at varied angle and pressure on a plate corner -> Draw the image in reverse and incise main lines, raising burr -> Ink the plate, forcing ink into lines, then wipe to chosen tone -> Lay damp paper, register, and burnish firmly and evenly -> Pull impressions in numbered order and compare line richness -> Clean with water-based methods and cap the needle. Motion and pressure are inferred from the stages plus practice feedback; a missing intermediate stage is a.",
      "role": "demonstration step sequence",
      "altDraft": "Numbered stages showing: Incise test lines at varied angle and pressure on a plate corner; Draw the image in reverse and incise main lines, raising burr; Ink the plate, forcing ink into lines, then wipe to chosen tone; Lay damp paper, register, and burnish firmly and evenly; Pull impressions in numbered order and compare line richness; Clean with water-based methods and cap the needle.",
      "captionDraft": "Step sequence for Intaglio without acid: drypoint. Follow the stages in order and compare your material state at each stage.",
@@ -8690,11 +8690,11 @@
     },
     {
      "kind": "image",
-     "spec": "Public-domain drypoint print with velvety burr lines, such as a museum open-access impression.",
+     "spec": "Early Morning, Battersea (Battersea Dawn) (Cadogan Pier), drypoint/etching impression with velvety burr lines.",
      "imageQuery": "Met Open Access public domain drypoint",
      "role": "exemplar",
-     "altDraft": "Drypoint print with velvety burr lines, such as a museum open-access impression.",
-     "captionDraft": "Study the exemplar against the unit criteria before starting the practice.",
+     "altDraft": "A hazy etched river scene shows moored boats and a rowing boat in the foreground under a streaked sky.",
+     "captionDraft": "Early Morning, Battersea: moored boats under a streaked sky, line held in the plate. Study burr-softened edges before starting the practice.",
      "synthesis": "Selection criteria for this unit; any hosted image must carry a complete CC0, public-domain, or CC BY rights record and a cultural-protocol screen before use; sacred or funerary material is described rather than copied, and historical figure exemplars are presented in a sober academic frame."
     },
     {
@@ -8937,7 +8937,7 @@
      "Tone check: plate tone described as none, light, or heavy for each pull.",
      "Test-line record: angle and pressure trials kept with the plate."
     ],
-    "modelAnswer": "Incised plate with test lines\n\nNumbered drypoint impressions in pull order\n\nWiping and burr-wear notes",
+    "modelAnswer": "Worked example, part 1 of 3 — Incised plate with test lines. It meets the outcome: incise, ink, wipe, and hand-print a drypoint, with acid etching explained but not performed at home. Stages shown: Incise test lines at varied angle and pressure on a plate corner; Lay damp paper, register, and burnish firmly and evenly. Self-check recorded: Impression count: pulls numbered in order; richest and weakest identified. Against the rubric it is judged on: burr line: printed lines show soft velvety edges, not only clean scratches — secure when that evidence is visible in the work or stage record; if it is not, revise one named variable and record the change. A dated record, measurements where the task asks for them, and one named fault with the revision it caused are kept with the work, so a reader can check the result without trusting the maker's summary.\n\nWorked example, part 2 of 3 — Numbered drypoint impressions in pull order. Stages shown: Draw the image in reverse and incise main lines, raising burr; Pull impressions in numbered order and compare line richness. Self-check recorded: Tone check: plate tone described as none, light, or heavy for each pull. Against the rubric it is judged on: wiping: surface is clean except for deliberate, even plate tone — secure when that evidence is visible in the work or stage record; if it is not, revise one named variable and record the change. A dated record, measurements where the task asks for them, and one named fault with the revision it caused are kept with the work, so a reader can check the result without trusting the maker's summary.\n\nWorked example, part 3 of 3 — Wiping and burr-wear notes. Stages shown: Ink the plate, forcing ink into lines, then wipe to chosen tone; Clean with water-based methods and cap the needle. Self-check recorded: Test-line record: angle and pressure trials kept with the plate. Against the rubric it is judged on: reversal: the image reads as planned after mirror transfer — secure when that evidence is visible in the work or stage record; if it is not, revise one named variable and record the change. A dated record, measurements where the task asks for them, and one named fault with the revision it caused are kept with the work, so a reader can check the result without trusting the maker's summary.",
     "safety": "Substitution first and absolute here: no acid etching is performed at home; etching is studied in prints and text only. Drypoint needle capped when idle, cuts away from the holding hand, rigid storage. Water-based ink and cleanup; no solvents. Safety gate: pass the marked safety quiz item before starting the practice.",
     "safetyGate": true
    },
@@ -9779,7 +9779,7 @@
    "visuals": [
     {
      "kind": "diagram",
-     "spec": "Numbered step-sequence diagram panels (original diagrams of hands, tool angle, and material state at each decision point; diagrams, not photographs): Separate the image into two color layers with bridges planned -> Cut paper or film stencils and attach them to the screen -> Set registration marks and stops for identical sheet placement -> Print color one, dry fully, then register and print color two -> Clean the screen promptly before ink dries, in a dedicated non-food wash area after removing excess ink, capturing residues and wash water where required for disposal under product and local wastewater rules -> Measure corner offsets and count full-coverage impressions. Motion and pressure are inferred from the stages plus practice feedback.",
+     "spec": "Numbered step-sequence diagram panels (original diagrams of hands, tool angle, and material state at each decision point; diagrams, not photographs): Separate the image into two color layers with bridges planned -> Cut paper or film stencils and attach them to the screen -> Set registration marks and stops for identical sheet placement -> Print color one, dry fully, then register and print color two -> Clean the screen promptly before ink dries, in a dedicated non-food wash area after removing excess ink, capturing residues and wash water where required for disposal under product and local wastewater rules -> Measure corner offsets and count full-coverage impressions. Motion and pressure are inferred from the stages plus practice feedback; a missing intermediate stage is a.",
      "role": "demonstration step sequence",
      "altDraft": "Numbered stages showing: Separate the image into two color layers with bridges planned; Cut paper or film stencils and attach them to the screen; Set registration marks and stops for identical sheet placement; Print color one, dry fully, then register and print color two; Clean the screen promptly before ink dries, in a dedicated non-food wash area after removing excess ink, capturing residues and wash water where required for disposal under product and local wastewater rules; Measure corner offsets and count full-coverage impressions.",
      "captionDraft": "Step sequence for Screenprint & stencil. Follow the stages in order and compare your material state at each stage.",
@@ -9787,11 +9787,11 @@
     },
     {
      "kind": "image",
-     "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
+     "spec": "Text-only image study — no image is reproduced on this page. Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "imageQuery": "Met Open Access public domain screenprint",
      "role": "exemplar",
      "altDraft": "No image is shown for this study. Screenprint or stencil print with flat layered color.",
-     "captionDraft": "Text-only study: Study the exemplar against the unit criteria before starting the practice.",
+     "captionDraft": "Text-only study: a screenprint or stencil print with flat layered colour. Study layer order, bridges, and registration against the unit criteria before starting the practice.",
      "synthesis": "Selection criteria for this unit; any hosted image must carry a complete CC0, public-domain, or CC BY rights record and a cultural-protocol screen before use; sacred or funerary material is described rather than copied, and historical figure exemplars are presented in a sober academic frame."
     },
     {
@@ -10019,7 +10019,7 @@
      "Yield count: full-coverage impressions divided by total pulls, as a percent.",
      "Layer record: separation drawings for both colors kept with the prints."
     ],
-    "modelAnswer": "Two layer separation drawings\n\nCut stencils and registered two-color prints\n\nOffset measurements and yield count",
+    "modelAnswer": "Worked example, part 1 of 3 — Two layer separation drawings. It meets the outcome: build a paper or film stencil screen and print a two-color registered image with water-based ink. Stages shown: Separate the image into two color layers with bridges planned; Print color one, dry fully, then register and print color two. Self-check recorded: Offset check: two corner measurements in mm per impression; maximum stated. Against the rubric it is judged on: layers: each color reads as a planned flat shape with deliberate overlaps or gaps — secure when that evidence is visible in the work or stage record; if it is not, revise one named variable and record the change. A dated record, measurements where the task asks for them, and one named fault with the revision it caused are kept with the work, so a reader can check the result without trusting the maker's summary.\n\nWorked example, part 2 of 3 — Cut stencils and registered two-color prints. Stages shown: Cut paper or film stencils and attach them to the screen; Clean the screen promptly before ink dries, in a dedicated non-food wash area after removing excess ink, capturing residues and wash water where required for disposal under product and local wastewater rules. Self-check recorded: Yield count: full-coverage impressions divided by total pulls, as a percent. Against the rubric it is judged on: registration: layer offset at two corners is 2 mm or less across the edition — secure when that evidence is visible in the work or stage record; if it is not, revise one named variable and record the change. A dated record, measurements where the task asks for them, and one named fault with the revision it caused are kept with the work, so a reader can check the result without trusting the maker's summary.\n\nWorked example, part 3 of 3 — Offset measurements and yield count. Stages shown: Set registration marks and stops for identical sheet placement; Measure corner offsets and count full-coverage impressions. Self-check recorded: Layer record: separation drawings for both colors kept with the prints. Against the rubric it is judged on: coverage: color areas are full and even, without starved or flooded patches — secure when that evidence is visible in the work or stage record; if it is not, revise one named variable and record the change. A dated record, measurements where the task asks for them, and one named fault with the revision it caused are kept with the work, so a reader can check the result without trusting the maker's summary.",
     "safety": "Substitution first: water-based ink, paper or film stencils, no solvent inks and no photo-emulsion chemicals at home. Read pigment labels and exclude lead and cadmium colors. Cut stencils away from the holding hand; wash mesh immediately with water. Safety gate: pass the marked safety quiz item before starting the practice.",
     "safetyGate": true
    },
@@ -10824,7 +10824,7 @@
    "visuals": [
     {
      "kind": "diagram",
-     "spec": "Numbered step-sequence diagram panels (original diagrams of hands, tool angle, and material state at each decision point; diagrams, not photographs): Warp a cardboard or frame loom at a measured sett -> Weave plain-weave rows, checking edges against draw-in -> Build a tapestry color area with discontinuous weft -> Read a supplied draft and predict its interlacement grid -> Stitch a sampler of running, back, and satin stitch -> Measure sett, beat, and finished dimensions; record draw-in. Motion and pressure are inferred from the stages plus practice feedback.",
+     "spec": "Numbered step-sequence diagram panels (original diagrams of hands, tool angle, and material state at each decision point; diagrams, not photographs): Warp a cardboard or frame loom at a measured sett -> Weave plain-weave rows, checking edges against draw-in -> Build a tapestry color area with discontinuous weft -> Read a supplied draft and predict its interlacement grid -> Stitch a sampler of running, back, and satin stitch -> Measure sett, beat, and finished dimensions; record draw-in. Motion and pressure are inferred from the stages plus practice feedback; a missing intermediate stage is a.",
      "role": "demonstration step sequence",
      "altDraft": "Numbered stages showing: Warp a cardboard or frame loom at a measured sett; Weave plain-weave rows, checking edges against draw-in; Build a tapestry color area with discontinuous weft; Read a supplied draft and predict its interlacement grid; Stitch a sampler of running, back, and satin stitch; Measure sett, beat, and finished dimensions; record draw-in.",
      "captionDraft": "Step sequence for Fiber & textile studio. Follow the stages in order and compare your material state at each stage.",
@@ -10832,11 +10832,11 @@
     },
     {
      "kind": "image",
-     "spec": "Public-domain woven textile with visible structure, museum open access, protocol-screened.",
+     "spec": "Loom Width with Floral and Tiger-stripe Design, red silk textile with gold floral and tiger-stripe motifs in woven rows.",
      "imageQuery": "Met Open Access public domain woven textile",
      "role": "exemplar",
-     "altDraft": "Woven textile with visible structure.",
-     "captionDraft": "Study the exemplar against the unit criteria before starting the practice.",
+     "altDraft": "A vertical red silk loom-width textile repeats gold floral and tiger-stripe motifs in woven rows.",
+     "captionDraft": "Loom-width silk textile: gold floral and tiger-stripe motifs repeat in woven rows across the full width. Study sett, repeat, and edge behaviour before starting the practice.",
      "synthesis": "Selection criteria for this unit; any hosted image must carry a complete CC0, public-domain, or CC BY rights record and a cultural-protocol screen before use; sacred or funerary material is described rather than copied, and historical figure exemplars are presented in a sober academic frame."
     },
     {
@@ -11069,7 +11069,7 @@
      "Draw-in check: warp width minus cloth width recorded in mm.",
      "Draft check: ten predicted crossings verified against the draft; errors counted."
     ],
-    "modelAnswer": "Woven sample with tapestry area\n\nStitch sampler with labeled stitches\n\nDraft prediction grid with measurements",
+    "modelAnswer": "Worked example, part 1 of 3 — Woven sample with tapestry area. It meets the outcome: weave a small tapestry or structure sample, stitch with household materials, and read a weave draft. Stages shown: Warp a cardboard or frame loom at a measured sett; Read a supplied draft and predict its interlacement grid. Self-check recorded: Sett check: warp threads per centimetre counted at three places. Against the rubric it is judged on: structure: plain weave alternation is correct across the whole sample — secure when that evidence is visible in the work or stage record; if it is not, revise one named variable and record the change. A dated record, measurements where the task asks for them, and one named fault with the revision it caused are kept with the work, so a reader can check the result without trusting the maker's summary.\n\nWorked example, part 2 of 3 — Stitch sampler with labeled stitches. Stages shown: Weave plain-weave rows, checking edges against draw-in; Stitch a sampler of running, back, and satin stitch. Self-check recorded: Draw-in check: warp width minus cloth width recorded in mm. Against the rubric it is judged on: edges: width variation from draw-in is measured and stays within 5 mm — secure when that evidence is visible in the work or stage record; if it is not, revise one named variable and record the change. A dated record, measurements where the task asks for them, and one named fault with the revision it caused are kept with the work, so a reader can check the result without trusting the maker's summary.\n\nWorked example, part 3 of 3 — Draft prediction grid with measurements. Stages shown: Build a tapestry color area with discontinuous weft; Measure sett, beat, and finished dimensions; record draw-in. Self-check recorded: Draft check: ten predicted crossings verified against the draft; errors counted. Against the rubric it is judged on: tapestry: color areas meet without unintended slits or overlaps — secure when that evidence is visible in the work or stage record; if it is not, revise one named variable and record the change. A dated record, measurements where the task asks for them, and one named fault with the revision it caused are kept with the work, so a reader can check the result without trusting the maker's summary.",
     "safety": "Substitution first: pre-dyed yarn and scraps instead of home dyeing; no mordants, no dye pots near food. Needles parked and counted, scissors cut away from the holding hand. Community and sacred motifs are studied with attribution, not copied as decoration. Safety gate: pass the marked safety quiz item before starting the practice.",
     "safetyGate": true
    },
@@ -11077,7 +11077,7 @@
     "shortBeats": [
      "Slide: unit title and finished exemplar. Spoken point: Weave a small tapestry or structure sample, stitch with household materials, and read a weave draft.",
      "Slide: materials in Minimal and Standard tiers. Spoken point: substitution-first setup, with the safety note for this unit.",
-     "Slide: exemplar image. Spoken point: Public-domain woven textile with visible structure, museum open access, protocol-screened.",
+     "Slide: exemplar image. Spoken point: Public-domain woven textile with visible structure, museum open access.",
      "Slide: diagram for warp, weft, and interlacement. Spoken point: Pre-dyed yarn and fabric scraps substitute for home dyeing; mordant dye processes are explained, not run in food areas or food pots.",
      "Slide: diagram for weave structures. Spoken point: Twill shifts the over-under pattern each row, producing diagonal lines and a more draping cloth.",
      "Slide: diagram for draft reading. Spoken point: A weave draft is a grid score of threading, treadling, and interlacement from which cloth can be predicted crossing by crossing.",
@@ -11087,7 +11087,7 @@
     "deepBeats": [
      "Slide: unit title and outcome. Spoken point: Weave a small tapestry or structure sample, stitch with household materials, and read a weave draft.",
      "Slide: workspace and materials tiers. Spoken point: safe setup by substitution first, then the Standard-tier option.",
-     "Slide: exemplar image. Spoken point: Public-domain woven textile with visible structure, museum open access, protocol-screened.",
+     "Slide: exemplar image. Spoken point: Public-domain woven textile with visible structure, museum open access.",
      "Slide: Warp, weft, and interlacement diagram. Spoken point: Pre-dyed yarn and fabric scraps substitute for home dyeing; mordant dye processes are explained, not run in food areas or food pots.",
      "Slide: worked example for warp, weft, and interlacement. Spoken point: Warp threads run lengthwise under tension on the loom; weft threads pass crosswise over and under them.",
      "Slide: Weave structures diagram. Spoken point: Twill shifts the over-under pattern each row, producing diagonal lines and a more draping cloth.",
@@ -11143,7 +11143,7 @@
       ]
      },
      {
-      "beat": "Slide: exemplar image. Spoken point: Public-domain woven textile with visible structure, museum open access, protocol-screened.",
+      "beat": "Slide: exemplar image. Spoken point: Public-domain woven textile with visible structure, museum open access.",
       "narration": "Stay with Warp, weft, and interlacement for a moment. Warp and weft: Warp threads run lengthwise under tension on the loom; weft threads pass crosswise over and under them. One check to keep in mind: What is interlacement? Each crossing records which thread is on top; the pattern of a cloth is the sum of those decisions. One more check to keep in mind: Pre-dyed yarn and fabric scraps substitute for home dyeing; mordant dye processes are explained, not run in food areas or food pots. Walk around the form, or turn it, before judging it; a single viewpoint is a photograph, not a sculpture.",
       "slideTitle": "Warp, weft, and interlacement",
       "slideBullets": [
@@ -11549,7 +11549,7 @@
       ]
      },
      {
-      "beat": "Slide: exemplar image. Spoken point: Public-domain woven textile with visible structure, museum open access, protocol-screened.",
+      "beat": "Slide: exemplar image. Spoken point: Public-domain woven textile with visible structure, museum open access.",
       "narration": "Next, Warp, weft, and interlacement. Interlacement: Each crossing records which thread is on top; the pattern of a cloth is the sum of those decisions. Plain weave: Plain weave alternates weft over and under successive warp threads, reversing the order each row. One check to keep in mind: What is warp and weft? Warp threads run lengthwise under tension on the loom; weft threads pass crosswise over and under them. Hold that claim up against the example in front of you, and name the exact feature that supports it before you move on.",
       "slideTitle": "Warp, weft, and interlacement",
       "slideBullets": [
@@ -11922,7 +11922,7 @@
    "visuals": [
     {
      "kind": "diagram",
-     "spec": "Numbered step-sequence diagram panels (original diagrams of hands, tool angle, and material state at each decision point; diagrams, not photographs): Make a shrinkage test bar marked at 100 mm while wet -> Pinch a small bowl, checking wall thickness by touch and gauge -> Coil a vessel ring by ring, blending every join inside and out -> Slab-build a small box or cylinder with scored, slipped joins -> Cover all work for slow, even drying -> Measure test bar, wall variance, and finished dimensions. Motion and pressure are inferred from the stages plus practice feedback.",
+     "spec": "Numbered step-sequence diagram panels (original diagrams of hands, tool angle, and material state at each decision point; diagrams, not photographs): Make a shrinkage test bar marked at 100 mm while wet -> Pinch a small bowl, checking wall thickness by touch and gauge -> Coil a vessel ring by ring, blending every join inside and out -> Slab-build a small box or cylinder with scored, slipped joins -> Cover all work for slow, even drying -> Measure test bar, wall variance, and finished dimensions. Motion and pressure are inferred from the stages plus practice feedback; a missing intermediate stage is a.",
      "role": "demonstration step sequence",
      "altDraft": "Numbered stages showing: Make a shrinkage test bar marked at 100 mm while wet; Pinch a small bowl, checking wall thickness by touch and gauge; Coil a vessel ring by ring, blending every join inside and out; Slab-build a small box or cylinder with scored, slipped joins; Cover all work for slow, even drying; Measure test bar, wall variance, and finished dimensions.",
      "captionDraft": "Step sequence for Ceramics I: handbuilding. Follow the stages in order and compare your material state at each stage.",
@@ -11930,11 +11930,11 @@
     },
     {
      "kind": "image",
-     "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
+     "spec": "Text-only image study — no image is reproduced on this page. Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "imageQuery": "Met Open Access public domain coil pottery",
      "role": "exemplar",
      "altDraft": "No image is shown for this study. Handbuilt ceramic vessel showing coil or pinch construction.",
-     "captionDraft": "Text-only study: Study the exemplar against the unit criteria before starting the practice.",
+     "captionDraft": "Text-only study: a handbuilt ceramic vessel showing coil or pinch construction. Study wall thickness, joins, and shrinkage evidence against the unit criteria before starting the practice.",
      "synthesis": "Selection criteria for this unit; any hosted image must carry a complete CC0, public-domain, or CC BY rights record and a cultural-protocol screen before use; sacred or funerary material is described rather than copied, and historical figure exemplars are presented in a sober academic frame."
     },
     {
@@ -12177,7 +12177,7 @@
      "Wall check: eight thickness measurements per vessel; range in mm recorded.",
      "Join count: every coil and slab join inspected and marked sound or failed."
     ],
-    "modelAnswer": "Pinched bowl, coiled vessel, slab form\n\nShrinkage test bar with measurements\n\nWall-thickness table for each vessel",
+    "modelAnswer": "Worked example, part 1 of 3 — Pinched bowl, coiled vessel, slab form. It meets the outcome: pinch, coil, and slab-build vessels with even walls, sound joins, and measured shrinkage. Stages shown: Make a shrinkage test bar marked at 100 mm while wet; Slab-build a small box or cylinder with scored, slipped joins. Self-check recorded: Shrinkage check: 100 mm wet mark remeasured dry; percent shrinkage stated. Against the rubric it is judged on: walls: thickness range across eight points is 2 mm or less on each vessel — secure when that evidence is visible in the work or stage record; if it is not, revise one named variable and record the change. A dated record, measurements where the task asks for them, and one named fault with the revision it caused are kept with the work, so a reader can check the result without trusting the maker's summary.\n\nWorked example, part 2 of 3 — Shrinkage test bar with measurements. Stages shown: Pinch a small bowl, checking wall thickness by touch and gauge; Cover all work for slow, even drying. Self-check recorded: Wall check: eight thickness measurements per vessel; range in mm recorded. Against the rubric it is judged on: joins: no seam opens, cracks, or separates during drying — secure when that evidence is visible in the work or stage record; if it is not, revise one named variable and record the change. A dated record, measurements where the task asks for them, and one named fault with the revision it caused are kept with the work, so a reader can check the result without trusting the maker's summary.\n\nWorked example, part 3 of 3 — Wall-thickness table for each vessel. Stages shown: Coil a vessel ring by ring, blending every join inside and out; Measure test bar, wall variance, and finished dimensions. Self-check recorded: Join count: every coil and slab join inspected and marked sound or failed. Against the rubric it is judged on: profile: coiled vessel follows the planned silhouette without slumping — secure when that evidence is visible in the work or stage record; if it is not, revise one named variable and record the change. A dated record, measurements where the task asks for them, and one named fault with the revision it caused are kept with the work, so a reader can check the result without trusting the maker's summary.",
     "safety": "Substitution first: pre-mixed wet clay only, never dry clay powder mixing. Wet-wipe all residue; never dry-sweep, blow, or sand dry clay or greenware. Air-dry clay is a non-ceramic substitute, not waterproof or food-safe. Wash hands; keep clay away from food areas. Safety gate: pass the marked safety quiz item before starting the practice.",
     "safetyGate": true
    },
@@ -13015,7 +13015,7 @@
    "visuals": [
     {
      "kind": "diagram",
-     "spec": "Numbered step-sequence diagram panels (original diagrams of hands, tool angle, and material state at each decision point; diagrams, not photographs): Study the staged centering and pulling sequence before touching clay -> At a community wheel, center, open, and pull a straight cylinder -> Or coil-build the same cylinder profile as the labeled substitute -> Compress the rim and dry covered to leather-hard -> Trim a foot and refine the profile against a template -> Apply slip or carved surface decoration at the correct clay state. Motion and pressure are inferred from the stages plus practice feedback.",
+     "spec": "Numbered step-sequence diagram panels (original diagrams of hands, tool angle, and material state at each decision point; diagrams, not photographs): Study the staged centering and pulling sequence before touching clay -> At a community wheel, center, open, and pull a straight cylinder -> Or coil-build the same cylinder profile as the labeled substitute -> Compress the rim and dry covered to leather-hard -> Trim a foot and refine the profile against a template -> Apply slip or carved surface decoration at the correct clay state. Motion and pressure are inferred from the stages plus practice feedback; a missing intermediate stage is a.",
      "role": "demonstration step sequence",
      "altDraft": "Numbered stages showing: Study the staged centering and pulling sequence before touching clay; At a community wheel, center, open, and pull a straight cylinder; Or coil-build the same cylinder profile as the labeled substitute; Compress the rim and dry covered to leather-hard; Trim a foot and refine the profile against a template; Apply slip or carved surface decoration at the correct clay state.",
      "captionDraft": "Step sequence for Ceramics II: wheel, trimming & surface. Follow the stages in order and compare your material state at each stage.",
@@ -13023,11 +13023,11 @@
     },
     {
      "kind": "image",
-     "spec": "Public-domain wheel-thrown vessel with visible throwing lines and trimmed foot.",
+     "spec": "Vase (Maebyong) with Stylized Floral Sprays, cream stoneware with celadon glaze.",
      "imageQuery": "Met Open Access public domain thrown pottery",
      "role": "exemplar",
-     "altDraft": "Wheel-thrown vessel with visible throwing lines and trimmed foot.",
-     "captionDraft": "Study the exemplar against the unit criteria before starting the practice.",
+     "altDraft": "A cream stoneware maebyeong vase is painted with sweeping dark floral sprays under a celadon glaze.",
+     "captionDraft": "Maebyeong vase: sweeping floral sprays under celadon glaze on a thrown, trimmed form. Study foot, shoulder, and throwing lines before starting the practice.",
      "synthesis": "Selection criteria for this unit; any hosted image must carry a complete CC0, public-domain, or CC BY rights record and a cultural-protocol screen before use; sacred or funerary material is described rather than copied, and historical figure exemplars are presented in a sober academic frame."
     },
     {
@@ -13260,7 +13260,7 @@
      "Rock check: finished piece on a flat surface shows no rocking; result recorded.",
      "Profile check: diameter at base, middle, and rim measured against template."
     ],
-    "modelAnswer": "Thrown or coil-built cylinder and bowl\n\nSectioned practice piece with measurements\n\nSurface-decorated piece with process notes",
+    "modelAnswer": "Worked example, part 1 of 3 — Thrown or coil-built cylinder and bowl. It meets the outcome: center, throw, and trim a cylinder or bowl at a community wheel or through a labeled substitute study, and apply surface decoration. Stages shown: Study the staged centering and pulling sequence before touching clay; Compress the rim and dry covered to leather-hard. Self-check recorded: Wall check: sectioned cylinder wall and base measured in mm at four points. Against the rubric it is judged on: centering or substitute honesty: wobble-free start recorded, or substitute scope stated in writing — secure when that evidence is visible in the work or stage record; if it is not, revise one named variable and record the change. A dated record, measurements where the task asks for them, and one named fault with the revision it caused are kept with the work, so a reader can check the result without trusting the maker's summary.\n\nWorked example, part 2 of 3 — Sectioned practice piece with measurements. Stages shown: At a community wheel, center, open, and pull a straight cylinder; Trim a foot and refine the profile against a template. Self-check recorded: Rock check: finished piece on a flat surface shows no rocking; result recorded. Against the rubric it is judged on: walls: sectioned practice piece shows wall range of 2 mm or less — secure when that evidence is visible in the work or stage record; if it is not, revise one named variable and record the change. A dated record, measurements where the task asks for them, and one named fault with the revision it caused are kept with the work, so a reader can check the result without trusting the maker's summary.\n\nWorked example, part 3 of 3 — Surface-decorated piece with process notes. Stages shown: Or coil-build the same cylinder profile as the labeled substitute; Apply slip or carved surface decoration at the correct clay state. Self-check recorded: Profile check: diameter at base, middle, and rim measured against template. Against the rubric it is judged on: profile: silhouette matches the template within 3 mm at three heights — secure when that evidence is visible in the work or stage record; if it is not, revise one named variable and record the change. A dated record, measurements where the task asks for them, and one named fault with the revision it caused are kept with the work, so a reader can check the result without trusting the maker's summary.",
     "safety": "Substitution first: community wheel under studio rules, or the labeled coil-built substitute; no home wheel purchase assumed. Wet-clean all splash and trimmings, never dry-sweep clay dust, wash hands, and follow the host studio's silica and kiln rules. Safety gate: pass the marked safety quiz item before starting the practice.",
     "safetyGate": true
    },
@@ -13957,7 +13957,7 @@
    ],
    "prerequisiteNote": "Wheel path also assumes ceramics-wheel-trimming-surface (11.13).",
    "outcome": "Read a glaze recipe and test-tile log, plan a community-kiln firing, assess fired results, and complete a capstone object in any Section 11 medium with portfolio documentation.",
-   "entry": "Firing turns clay into ceramic. Heat drives out remaining water, burns away carbon, and bonds clay particles through sintering into a hard ceramic body; vitrification is the further development of a glassy phase that reduces porosity, and porous earthenware is ceramic without being fully vitrified that no drying can imitate. Glaze is a thin glass coating melted onto that body in the same fire. A glaze recipe lists mineral ingredients by weight, and small changes in silica, fluxes, and alumina decide whether it melts glossy, matte, runny, or crazed with a network of fine cracks. Potters therefore test on tiles before trusting a vessel, recording clay, glaze, thickness, kiln, and firing schedule for every result. Kilns reach temperatures far beyond any oven, and their fumes, electrical load, and stored heat make firing a community-kiln activity in this course, run by the facility's operator under its rules. Lead glazes, once common and still present on some old ware, are excluded entirely: home work uses commercial lead-free glaze, and food safety depends on correct glaze, correct firing, and an uncrazed surface together. The capstone gathers the section: one object, in any medium studied, planned, made, assessed against evidence, and documented as a portfolio. Treat every firing as an experiment with a record. Clay, glaze, thickness, placement, and schedule together produce the result, and the potter who writes them down can repeat a success, while the potter who trusts memory repeats only the surprise.",
+   "entry": "Firing turns clay into ceramic. Heat drives out remaining water, burns away carbon, and bonds clay particles through sintering into a hard ceramic body; vitrification is the further development of a glassy phase that reduces porosity. Porous earthenware is ceramic without being fully vitrified — a fired hardness and permanence that no amount of drying can imitate. Glaze is a thin glass coating melted onto that body in the same fire. A glaze recipe lists mineral ingredients by weight, and small changes in silica, fluxes, and alumina decide whether it melts glossy, matte, runny, or crazed with a network of fine cracks. Potters therefore test on tiles before trusting a vessel, recording clay, glaze, thickness, kiln, and firing schedule for every result. Kilns reach temperatures far beyond any oven, and their fumes, electrical load, and stored heat make firing a community-kiln activity in this course, run by the facility's operator under its rules. Lead glazes, once common and still present on some old ware, are excluded entirely: home work uses commercial lead-free glaze, and food safety depends on correct glaze, correct firing, and an uncrazed surface together. The capstone gathers the section: one object, in any medium studied, planned, made, assessed against evidence, and documented as a portfolio. Treat every firing as an experiment with a record. Clay, glaze, thickness, placement, and schedule together produce the result, and the potter who writes them down can repeat a success, while the potter who trusts memory repeats only the surprise.",
    "study": [
     {
      "heading": "Firing and vitrification",
@@ -14111,7 +14111,7 @@
    "visuals": [
     {
      "kind": "diagram",
-     "spec": "Numbered step-sequence diagram panels (original diagrams of hands, tool angle, and material state at each decision point; diagrams, not photographs): Read a glaze recipe and test-tile log. Motion and pressure are inferred from the stages plus practice feedback.",
+     "spec": "Numbered step-sequence diagram panels (original diagrams of hands, tool angle, and material state at each decision point; diagrams, not photographs): Read a glaze recipe and test-tile log. Motion and pressure are inferred from the stages plus practice feedback; a missing intermediate stage is a.",
      "role": "demonstration step sequence",
      "altDraft": "Numbered stages showing: Read a glaze recipe and test-tile log; Write the capstone brief with medium, form, and success criteria; Make the capstone object with staged photographs and measurements; Glaze ceramic work with commercial lead-free glaze, or finish the chosen medium; Plan the community-kiln firing: ware list, schedule, cost, collection; Assess fired or finished results against the log and complete the portfolio.",
      "captionDraft": "Step sequence for Glaze, firing & craft capstone. Follow the stages in order and compare your material state at each stage.",
@@ -14119,11 +14119,11 @@
     },
     {
      "kind": "image",
-     "spec": "Public-domain glazed ceramic vessel with test-tile or kiln context from a museum collection.",
+     "spec": "Celadon-glazed lotus vase (shoudaier huluping), pale blue-green glazed porcelain, double-gourd body with two curved handles.",
      "imageQuery": "Met Open Access public domain glazed ceramic",
      "role": "exemplar",
-     "altDraft": "Glazed ceramic vessel with test-tile or kiln context from a museum collection.",
-     "captionDraft": "Study the exemplar against the unit criteria before starting the practice.",
+     "altDraft": "A pale blue-green glazed porcelain vase with a double-gourd body and two curved handles stands on white.",
+     "captionDraft": "Celadon-glazed lotus vase: pale blue-green glaze over a double-gourd porcelain body. Study glaze fit, pooling, and surface before starting the practice.",
      "synthesis": "Selection criteria for this unit; any hosted image must carry a complete CC0, public-domain, or CC BY rights record and a cultural-protocol screen before use; sacred or funerary material is described rather than copied, and historical figure exemplars are presented in a sober academic frame."
     },
     {
@@ -14366,7 +14366,7 @@
      "Test-tile count: tiles logged with clay, glaze, thickness, and schedule; count stated.",
      "Brief check: capstone measured against its stated size and criteria, item by item."
     ],
-    "modelAnswer": "Annotated glaze recipe and test-tile log\n\nCapstone object with staged photographs\n\nFiring plan and result assessment in the portfolio",
+    "modelAnswer": "Worked example, part 1 of 3 — Annotated glaze recipe and test-tile log. It meets the outcome: read a glaze recipe and test-tile log, plan a community-kiln firing, assess fired results, and complete a capstone object in any Section 11 medium with portfolio documentation. Stages shown: Read a glaze recipe and test-tile log; verify ingredient totals; Glaze ceramic work with commercial lead-free glaze, or finish the chosen medium. Self-check recorded: Recipe check: normalized base ingredients summed to 100, with colorants and other additives stated separately as additions to that base where the recipe does so. Against the rubric it is judged on: glaze reading: recipe totals verified and ingredient roles named correctly — secure when that evidence is visible in the work or stage record; if it is not, revise one named variable and record the change. A dated record, measurements where the task asks for them, and one named fault with the revision it caused are kept with the work, so a reader can check the result without trusting the maker's summary.\n\nWorked example, part 2 of 3 — Capstone object with staged photographs. Stages shown: Write the capstone brief with medium, form, and success criteria; Plan the community-kiln firing: ware list, schedule, cost, collection. Self-check recorded: Test-tile count: tiles logged with clay, glaze, thickness, and schedule; count stated. Against the rubric it is judged on: firing plan: facility, schedule, ware list, cost, and collection date stated — secure when that evidence is visible in the work or stage record; if it is not, revise one named variable and record the change. A dated record, measurements where the task asks for them, and one named fault with the revision it caused are kept with the work, so a reader can check the result without trusting the maker's summary.\n\nWorked example, part 3 of 3 — Firing plan and result assessment in the portfolio. Stages shown: Make the capstone object with staged photographs and measurements; Assess fired or finished results against the log and complete the portfolio. Self-check recorded: Brief check: capstone measured against its stated size and criteria, item by item. Against the rubric it is judged on: safety: lead-free commercial glaze only, no dry mixing, operator-run kiln — secure when that evidence is visible in the work or stage record; if it is not, revise one named variable and record the change. A dated record, measurements where the task asks for them, and one named fault with the revision it caused are kept with the work, so a reader can check the result without trusting the maker's summary.",
     "safety": "Substitution first: commercial wet lead-free glaze instead of dry glaze mixing, community kiln run by its operator instead of any home firing. Never open a hot kiln, follow facility ventilation and loading rules, wet-wipe glaze residue, and keep crazed or underfired ware out of food use. Safety gate: pass the marked safety quiz item before starting the practice.",
     "safetyGate": true
    },

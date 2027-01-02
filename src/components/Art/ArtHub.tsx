@@ -6,7 +6,11 @@ import {
   artSectionHref,
   artUnitHref,
   artUnitsInSection,
+  loadAllArtUnits,
+  loadArtSectionUnits,
 } from '@/lib/art/content'
+import { artFigureCounts } from '@/lib/art/figure-counts'
+import type { ArtUnit } from '@/lib/art/types'
 import { loadArtImageRecords } from '@/lib/art/image-data'
 import type { ArtImageRecord } from '@/lib/art/images'
 import {
@@ -28,38 +32,20 @@ function hoursLabel(hours: number): string {
 }
 
 /**
- * Figure counts as actually rendered, derived from the unit index
- * plus the hosted-image records: original diagrams, hosted images
- * (one figure per rights-recorded image), and text-only image
- * studies (image visuals with no hosted image — the work is
- * described, no image shown). A unit's first image visual is
- * replaced by its hosted figure when it has one, so text-only is
- * image visuals minus units with both a record and an image
- * visual; extra records render as additional figures.
+ * Figure counts as actually rendered, derived from the full unit
+ * bodies plus the hosted-image records through the same matching
+ * and diagram classification the unit pages render with
+ * (figure-counts.ts): drawn diagrams, study outlines (checklist
+ * visuals, not counted as diagrams), hosted images, and text-only
+ * image studies. Counting from the metadata index alone cannot
+ * know which image visuals a record replaces or which diagram
+ * specs are drawn, and previously disagreed with unit pages.
  */
-function figureCounts(units: typeof ART_UNIT_INDEX, records: ArtImageRecord[]) {
-  const unitIds = new Set(units.map((u) => u.id))
-  const hosted = records.filter((r) =>
-    r.unitIds.some((id) => unitIds.has(id)),
-  ).length
-  const hostedUnitIds = new Set(
-    records.flatMap((r) => r.unitIds),
-  )
-  const replaced = units.filter(
-    (u) => u.imageCount > 0 && hostedUnitIds.has(u.id),
-  ).length
-  const counts = artCounts(units)
-  return {
-    diagrams: counts.diagrams,
-    hosted,
-    textOnly: counts.images - replaced,
-  }
-}
-
-function figureLabel(units: typeof ART_UNIT_INDEX, records: ArtImageRecord[]): string {
-  const figures = figureCounts(units, records)
+function figureLabel(units: ArtUnit[], records: ArtImageRecord[]): string {
+  const figures = artFigureCounts(units, records)
   return (
     `${figures.diagrams} original diagrams · ` +
+    (figures.outlines > 0 ? `${figures.outlines} study outlines · ` : '') +
     `${figures.hosted} hosted images · ` +
     `${figures.textOnly} text-only image studies (no image shown)`
   )
@@ -89,7 +75,10 @@ function rightsBasisLabel(records: ArtImageRecord[]): string {
 }
 
 export async function ArtHub({ homeHref }: { homeHref: string }) {
-  const records = await loadArtImageRecords()
+  const [records, allUnits] = await Promise.all([
+    loadArtImageRecords(),
+    loadAllArtUnits(),
+  ])
   const counts = artCounts()
   const firstUnit = ART_UNIT_INDEX[0]
   return (
@@ -109,7 +98,7 @@ export async function ArtHub({ homeHref }: { homeHref: string }) {
         <p className="art-meta">
           {counts.sections} sections · {counts.units} units ·{' '}
           {counts.cards} flashcards · {counts.quiz} quiz questions ·{' '}
-          {figureLabel(ART_UNIT_INDEX, records)}
+          {figureLabel(allUnits, records)}
         </p>
         {firstUnit && (
           <p className="art-actions">
@@ -228,8 +217,12 @@ export async function ArtSectionPage({
   section: ArtSectionDef
   homeHref: string
 }) {
-  const records = await loadArtImageRecords()
+  const [records, fullUnits] = await Promise.all([
+    loadArtImageRecords(),
+    loadArtSectionUnits(section.number),
+  ])
   const units = artUnitsInSection(section.number)
+  const fullById = new Map(fullUnits.map((u) => [u.id, u]))
   const counts = artCounts(units)
   return (
     <main className="art-page">
@@ -247,7 +240,7 @@ export async function ArtSectionPage({
           · Accelerated {counts.acceleratedUnits} units,{' '}
           {hoursLabel(counts.acceleratedHours)} · {counts.cards}{' '}
           flashcards · {counts.quiz} quiz questions ·{' '}
-          {figureLabel(units, records)}
+          {figureLabel(fullUnits, records)}
         </p>
       </header>
       <ol className="art-unit-list">
@@ -264,7 +257,7 @@ export async function ArtSectionPage({
             <p>{unit.outcome}</p>
             <p className="art-meta">
               {unit.cardCount} flashcards · {unit.quizCount} quiz ·{' '}
-              {figureLabel([unit], records)}
+              {figureLabel(fullById.has(unit.id) ? [fullById.get(unit.id)!] : [], records)}
             </p>
           </li>
         ))}
