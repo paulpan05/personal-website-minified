@@ -5000,7 +5000,7 @@
     "steps": [
      "A bank pledges securities with market value 100; haircut 10% gives maximum borrowing of 90.",
      "If those securities are valued at par 110 instead, borrowing capacity rises to 99 at the same haircut.",
-     "The extra 9 of borrowing capacity is precisely the policy choice: more containment now, with any subsidy to prior rate risk depending on pricing, credit risk and recourse."
+     "The extra 9 of borrowing capacity is precisely the policy choice: potentially greater containment of forced selling, with any subsidy to prior rate risk depending on pricing, credit risk and recourse."
     ],
     "result": "Collateral valuation is where doctrine meets distributional choice."
    },
@@ -8357,7 +8357,7 @@
     "A fiscal/resolution decision, not liquidity support"
    ],
    "correct": 3,
-   "explanation": "Solvency support allocates losses to the public and belongs to fiscal authorities and resolution.",
+   "explanation": "Solvency support involves loss allocation and may expose public funds; it belongs within fiscal and resolution decisions, where shareholders and creditors can also bear losses.",
    "sourceRefs": [
     {
      "sourceId": "mishkin",

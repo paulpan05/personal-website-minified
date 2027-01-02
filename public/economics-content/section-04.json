@@ -1153,7 +1153,7 @@
    "accelerated": true,
    "entry": {
     "why": "Penalty kicks, audits and inspections are unpredictable by design; pure strategies cannot capture equilibrium when being predictable is exploited.",
-    "plainAnswer": "A mixed strategy randomises over pure strategies, and rationalisability keeps only strategies that survive iterated elimination of those never a best response to any belief about opponents. In a mixed equilibrium each player mixes so the opponent is indifferent among the pure strategies they use, which, in non-degenerate games, pins down the mixing probabilities (degenerate games can leave a range of mixing probabilities consistent with indifference).",
+    "plainAnswer": "A mixed strategy randomises over pure strategies, and rationalisability keeps only strategies that survive iterated elimination of those never a best response to any belief about opponents. In a mixed equilibrium each player mixes so the opponent is indifferent among the pure strategies they use, which, in a non-degenerate fully mixed two-by-two equilibrium, pins down the mixing probabilities (degenerate games can leave a range of mixing probabilities consistent with indifference).",
     "canSay": [
      "I can compute mixed equilibria of two-by-two games using indifference.",
      "I can explain rationalisability as iterated elimination of never-best-responses.",
@@ -1221,7 +1221,7 @@
        ]
       },
       {
-       "text": "Consequently your equilibrium mixture depends on the opponent's payoff gaps: raise the opponent's gain from one action and your mixture shifts to offset it.",
+       "text": "Consequently your equilibrium mixture depends on the opponent's payoff gaps: raise the opponent's gain from one action and, while the fully mixed equilibrium survives, your mixture shifts to offset it.",
        "synthesis": {
         "justification": "Derived from the definitions and numerical example developed in this unit."
        }
@@ -1417,7 +1417,7 @@
      ]
     },
     {
-     "text": "Consequently your equilibrium mixture depends on the opponent's payoff gaps: raise the opponent's gain from one action and your mixture shifts to offset it.",
+     "text": "Consequently your equilibrium mixture depends on the opponent's payoff gaps: raise the opponent's gain from one action and, while the fully mixed equilibrium survives, your mixture shifts to offset it.",
      "synthesis": {
       "justification": "Derived from the definitions and numerical example developed in this unit."
      }
@@ -1557,7 +1557,7 @@
      }
     },
     {
-     "text": "Rationalisability assumes less (no correct beliefs) and therefore predicts less.",
+     "text": "Rationalisability does not require correct beliefs and can yield a larger prediction set.",
      "synthesis": {
       "justification": "Original synthesis of the trade-offs in unit 4.3 (Mixed strategies & rationalisability), drawn from its cited reading."
      }
@@ -1638,7 +1638,7 @@
      "Raising the penalty lowers the audit probability needed for indifference, while the cheating rate responds to audit cost.",
      "With numbers: evasion gains 10 if undetected and costs 30 net if caught, so the taxpayer is indifferent when the audit probability p satisfies (1-p)10 - 30p = 0, giving p = 0.25. If an audit costs 8 and recovers 40 from a cheater, the auditor is indifferent when the cheating probability q satisfies 40q = 8, giving q = 0.20. A higher fine lowers the audit probability needed; if the auditor keeps the fine, it can also lower cheating itself."
     ],
-    "result": "Equilibrium mixing probabilities are determined by the opponent's indifference, giving comparative statics opposite to naive intuition."
+    "result": "In this fully mixed equilibrium, mixing probabilities are determined by the opponent's indifference, giving comparative statics opposite to naive intuition while that equilibrium survives."
    },
    "datedFacts": [],
    "coverage": [
@@ -7052,7 +7052,7 @@
   {
    "id": "mixed-strategies-rationalisability-q2",
    "unitId": "mixed-strategies-rationalisability",
-   "question": "Raising the fine for cheating, other payoffs fixed, changes equilibrium audit probability by:",
+   "question": "In the worked audit game, while the equilibrium remains fully mixed, raising the fine for cheating, other payoffs fixed, changes equilibrium audit probability by:",
    "options": [
     "Making audits a dominant strategy",
     "Lowering it, via taxpayer indifference",
@@ -7095,7 +7095,7 @@
     "Played with probability one half"
    ],
    "correct": 0,
-   "explanation": "Never-best-responses are exactly what rationalisability eliminates. They appear in no equilibrium, are not dominant, and have no fixed probability.",
+   "explanation": "Never-best-responses are exactly what rationalisability eliminates. They are never best responses and receive probability zero in every Nash equilibrium.",
    "sourceRefs": [
     {
      "sourceId": "dixit-skeath-reiley-2015",
@@ -7456,7 +7456,7 @@
    "options": [
     "Every type chooses the same contract",
     "Each type prefers its intended contract",
-    "The designer earns zero profit in general",
+    "The designer earns zero profit",
     "No type participates in the market"
    ],
    "correct": 1,
@@ -7654,7 +7654,7 @@
     "Absence of any disagreement point",
     "Arithmetic errors by all subjects",
     "Fairness norms alongside incentives",
-    "Discount factors above one in general"
+    "Discount factors above one"
    ],
    "correct": 2,
    "explanation": "Fairness preferences supplement strategic incentives. Systematic arithmetic error, delta above one and missing disagreement points do not explain the pattern.",
@@ -7927,7 +7927,7 @@
     "Positive in absolute terms only",
     "Below the population average payoff",
     "Above the population average payoff",
-    "Equal to the maximum payoff in general"
+    "Equal to the maximum payoff"
    ],
    "correct": 2,
    "explanation": "Relative success drives growth for a strategy already present; a strategy with zero share stays absent in mutation-free replicator dynamics. Positive-but-below-average payoffs still lose share; below-average shrinks; maximum is sufficient, not necessary.",
@@ -7944,8 +7944,8 @@
    "question": "An evolutionarily stable strategy must first be:",
    "options": [
     "A pure strategy in every game",
-    "A strictly dominant strategy in general",
-    "The unique efficient outcome in general",
+    "A strictly dominant strategy",
+    "The unique efficient outcome",
     "A symmetric Nash equilibrium strategy"
    ],
    "correct": 3,
@@ -8017,7 +8017,7 @@
    "question": "No-regret learning by all players guarantees approach to:",
    "options": [
     "Pure Nash equilibrium in every game",
-    "Evolutionarily stable strategies in general",
+    "Evolutionarily stable strategies",
     "Subgame perfect equilibrium play",
     "Coarse correlated equilibrium frequencies"
    ],

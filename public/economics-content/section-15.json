@@ -5976,7 +5976,7 @@
      "heading": "Financial literacy evidence, attributed",
      "bullets": [
       {
-       "text": "Reviews of financial-education interventions disagree: Fernandes, Lynch and Netemeyer (2014), meta-analysing earlier studies, found small average effects decaying over time, while Kaiser, Lusardi, Menkhoff and Urban (2022), meta-analysing randomised trials, report larger effects without rapid decay; just-in-time prompts perform better in both accounts; default design is a separate intervention class, not evaluated as education in either meta-analysis.",
+       "text": "Reviews of financial-education interventions disagree: Fernandes, Lynch and Netemeyer (2014), meta-analysing earlier studies, found small average effects decaying over time, while Kaiser, Lusardi, Menkhoff and Urban (2022), meta-analysing randomised trials, report larger effects without rapid decay; the two accounts disagree on effect size and decay; defaults are a separate intervention class; default design is a separate intervention class, not evaluated as education in either meta-analysis.",
        "sourceRefs": [
         {
          "sourceId": "bodie13",
@@ -6159,7 +6159,7 @@
      }
     },
     {
-     "text": "Reviews of financial-education interventions disagree: Fernandes, Lynch and Netemeyer (2014), meta-analysing earlier studies, found small average effects decaying over time, while Kaiser, Lusardi, Menkhoff and Urban (2022), meta-analysing randomised trials, report larger effects without rapid decay; just-in-time prompts perform better in both accounts; default design is a separate intervention class, not evaluated as education in either meta-analysis.",
+     "text": "Reviews of financial-education interventions disagree: Fernandes, Lynch and Netemeyer (2014), meta-analysing earlier studies, found small average effects decaying over time, while Kaiser, Lusardi, Menkhoff and Urban (2022), meta-analysing randomised trials, report larger effects without rapid decay; the two accounts disagree on effect size and decay; defaults are a separate intervention class; default design is a separate intervention class, not evaluated as education in either meta-analysis.",
      "sourceRefs": [
       {
        "sourceId": "bodie13",
@@ -6383,7 +6383,7 @@
      "assessedBy": "q2"
     },
     {
-     "claim": "Financial literacy programmes, on review evidence, typically show:",
+     "claim": "Fernandes, Lynch and Netemeyer (2014), reviewing financial-literacy programmes, found:",
      "assessedBy": "q3"
     },
     {
@@ -6403,7 +6403,7 @@
      "assessedBy": "q7"
     },
     {
-     "claim": "Product sold to 80,000 customers; 15% were unsuitable with average harm $900. Compute expected redress and the provision if legal costs add 20%.",
+     "claim": "Product sold to 80,000 customers; 15% were unsuitable with average harm $900. Compute expected redress and the modelled total cost under full redress if legal costs add 20%.",
      "assessedBy": "p1"
     },
     {
@@ -8835,7 +8835,7 @@
    "id": "consumer-protection-conduct-c6",
    "unitId": "consumer-protection-conduct",
    "front": "Literacy intervention evidence?",
-   "back": "Fernandes, Lynch and Netemeyer (2014) found small average behaviour effects decaying over time; Kaiser et al. (2022), meta-analysing randomised trials, report larger effects without rapid decay. Just-in-time prompts do better in both; defaults are a separate intervention class.",
+   "back": "Fernandes, Lynch and Netemeyer (2014) found small average behaviour effects decaying over time; Kaiser et al. (2022), meta-analysing randomised trials, report larger effects without rapid decay. Defaults are a separate intervention class from education.",
    "sourceRefs": [
     {
      "sourceId": "bodie13",
@@ -9139,7 +9139,7 @@
    "question": "A firm promises investors cash at par tomorrow while holding illiquid loans. Its core fragility is:",
    "options": [
     "Excess disclosure to investors",
-    "Too little maturity transformation in this setting",
+    "Too little maturity transformation",
     "Guaranteed profits for borrowers",
     "Run risk from liquidity transformation"
    ],
@@ -9537,7 +9537,7 @@
    "unitId": "trading-execution",
    "question": "Zero-commission trading still costs the investor through:",
    "options": [
-    "Nothing, execution is free in this setting",
+    "Nothing, execution is free",
     "Only exchange listing fees",
     "Only taxes on dividends",
     "Spread, impact and delay costs"
@@ -9937,7 +9937,7 @@
    "question": "SEC registration of an offering means:",
    "options": [
     "The SEC guarantees the returns",
-    "The product is safe for retirees in this setting",
+    "The product is safe for retirees",
     "Disclosure filed, not merit approved",
     "Fraud claims are barred forever"
    ],
@@ -10070,7 +10070,7 @@
    "question": "A crisis centred on runnable funding of illiquid bank assets is primarily:",
    "options": [
     "A currency board collapse only",
-    "An ordinary business-cycle recession in this setting",
+    "An ordinary business-cycle recession",
     "A banking crisis with liquidity amplification",
     "A sovereign debt restructuring"
    ],
@@ -10379,7 +10379,7 @@
     "No effect in any study ever run"
    ],
    "correct": 0,
-   "explanation": "That meta-analysis found small, decaying average effects; a later meta-analysis of randomised trials (Kaiser, Lusardi, Menkhoff and Urban, 2022) reports larger effects and does not support rapid decay, so the finding is attributed, not settled. The two meta-analyses disagree on size and decay; just-in-time prompts help, and defaults are a separate intervention class.",
+   "explanation": "That meta-analysis found small, decaying average effects; a later meta-analysis of randomised trials (Kaiser, Lusardi, Menkhoff and Urban, 2022) reports larger effects and does not support rapid decay, so the finding is attributed, not settled. The two meta-analyses disagree on size and decay; defaults are a separate intervention class, so the finding is attributed, not settled.",
    "sourceRefs": [
     {
      "sourceId": "bodie13",
@@ -10470,7 +10470,7 @@
    "options": [
     "All three, each at or above 25 percent",
     "Only the 40 percent owner counts",
-    "None, since no one holds a majority in this setting",
+    "None, since no one holds a majority",
     "Only owners above 50 percent count"
    ],
    "correct": 0,
@@ -11733,7 +11733,7 @@
    "synthesis": {
     "justification": "Original calculation practice problem applying unit 15.10 (Consumer protection & conduct); rubric criteria trace to the unit's cited reading."
    },
-   "promptText": "Product sold to 80,000 customers; 15% were unsuitable with average harm $900. Compute expected redress and the provision if legal costs add 20%."
+   "promptText": "Product sold to 80,000 customers; 15% were unsuitable with average harm $900. Compute expected redress and the modelled total cost under full redress if legal costs add 20%."
   },
   {
    "id": "consumer-protection-conduct-p2",

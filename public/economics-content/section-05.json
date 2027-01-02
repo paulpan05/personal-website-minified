@@ -3816,7 +3816,7 @@
    "figure": {
     "kind": "bar",
     "description": "Illustrative ultimatum offer distribution (simulated teaching data, not a cited study).",
-    "alt": "Bar chart of simulated ultimatum offers: most proposers (60 of 100) offer 30-50% of the pie, 20 offer 10-30%, 15 offer 50% or more, 5 offer under 10%.",
+    "alt": "Bar chart of simulated ultimatum offers: most proposers (60 of 100) offer 30% to under 50% of the pie, 20 offer 10% to under 30%, 15 offer 50% or more, 5 offer under 10%.",
     "dataTable": [
      [
       "Offer share",
@@ -3864,7 +3864,7 @@
      "assessedBy": "card c3"
     },
     {
-     "claim": "Costly punishment sustains what in experiments?",
+     "claim": "Costly punishment can sustain what in experiments?",
      "assessedBy": "card c4"
     },
     {
@@ -3884,7 +3884,7 @@
      "assessedBy": "quiz q2"
     },
     {
-     "claim": "Contributions declining over repeated public-goods rounds is consistent with:",
+     "claim": "Which option most directly explains declining contributions over repeated public-goods rounds through conditional cooperation?",
      "assessedBy": "quiz q3"
     },
     {
@@ -7133,10 +7133,10 @@
   {
    "id": "social-preferences-fairness-reciprocity-altruism-c4",
    "unitId": "social-preferences-fairness-reciprocity-altruism",
-   "front": "Costly punishment sustains what in experiments?",
+   "front": "Costly punishment can sustain what in experiments?",
    "back": "Higher contributions to the public good.",
    "synthesis": {
-    "justification": "Derived in this unit from its stated definitions and worked example, applied to: Costly punishment sustains what in experiments?"
+    "justification": "Derived in this unit from its stated definitions and worked example, applied to: Costly punishment can sustain what in experiments?"
    }
   },
   {
@@ -8234,7 +8234,7 @@
    "options": [
     "Demand a locked savings account voluntarily",
     "Reject every commitment device offered as a general rule",
-    "Choose only immediate rewards in general",
+    "Choose only immediate rewards",
     "Expect future selves to save unaided"
    ],
    "correct": 0,
@@ -8360,7 +8360,7 @@
   {
    "id": "social-preferences-fairness-reciprocity-altruism-q3",
    "unitId": "social-preferences-fairness-reciprocity-altruism",
-   "question": "Contributions declining over repeated public-goods rounds is consistent with:",
+   "question": "Which option most directly explains declining contributions over repeated public-goods rounds through conditional cooperation?",
    "options": [
     "Exponential discounting of future payoffs",
     "Learning that others free ride, reducing own contribution",
@@ -8397,13 +8397,13 @@
    "unitId": "social-preferences-fairness-reciprocity-altruism",
    "question": "A critic citing experimenter demand argues that:",
    "options": [
-    "Rejection is always payoff-maximising behaviour",
-    "Stakes never affect experimental behaviour",
-    "Culture determines all offers completely",
+    "Rejection reflects confusion about the payoff rules",
+    "Higher stakes remove fairness concerns from choices",
+    "Offers mainly reflect anchoring on the pie size",
     "Giving may please the experimenter, not reveal preference"
    ],
    "correct": 3,
-   "explanation": "Demand effects threaten preference interpretation. The other options assert extremes the critique does not need.",
+   "explanation": "Experimenter demand threatens preference interpretation: giving may please the experimenter rather than reveal social preference. Confusion, stakes and anchoring are separate critiques.",
    "sourceRefs": [
     {
      "sourceId": "wilkinson-klaes-2017",
@@ -8441,7 +8441,7 @@
     "A universal fairness parameter value"
    ],
    "correct": 2,
-   "explanation": "Researchers attribute variation to norms and integration, with debate continuing. Identical norms and universal parameters contradict the variation.",
+   "explanation": "Researchers attribute variation to norms and integration, with debate continuing. Observed variation motivates investigation of differing norms and market integration, although variation alone does not identify its cause or rule out common preference parameters.",
    "sourceRefs": [
     {
      "sourceId": "wilkinson-klaes-2017",
@@ -8527,7 +8527,7 @@
    "unitId": "behavioral-game-theory",
    "question": "Play moving toward Nash over repeated rounds with feedback suggests:",
    "options": [
-    "Noise parameters must equal zero in general",
+    "Noise parameters must equal zero",
     "Learning matters; first rounds are not the long run",
     "Focal points cannot affect coordination",
     "Players were at equilibrium from the start"

@@ -5948,7 +5948,7 @@
        ]
       },
       {
-       "text": "Persistent predictors whose innovations correlate with return errors bias conventional significance tests (the Stambaugh bias), overstating predictability evidence.",
+       "text": "Persistence combined with correlation between predictor innovations and return errors can bias finite-sample slope estimates and distort conventional significance tests (the Stambaugh bias), sometimes overstating predictability.",
        "sourceRefs": [
         {
          "sourceId": "bkm",
@@ -6098,7 +6098,7 @@
      ]
     },
     {
-     "text": "Persistent predictors whose innovations correlate with return errors bias conventional significance tests (the Stambaugh bias), overstating predictability evidence.",
+     "text": "Persistence combined with correlation between predictor innovations and return errors can bias finite-sample slope estimates and distort conventional significance tests (the Stambaugh bias), sometimes overstating predictability.",
      "sourceRefs": [
       {
        "sourceId": "bkm",
@@ -6306,7 +6306,7 @@
      "assessedBy": "q6"
     },
     {
-     "claim": "Calculation: one-year forward rates for years 1-3 are 3%, 4%, 5%; a hypothetical expected short-rate path is 3%, 3.5%, 4%. Compute implied forward premiums by year (0, 0.5, 1.0 points; matching yield term premiums are about 0, 0.25, 0.5) and state model-dependence caveats.",
+     "claim": "Calculation: one-year forward rates for years 1-3 are 3%, 4%, 5%; a hypothetical expected short-rate path is 3%, 3.5%, 4%. Compute implied forward premiums by year and the matching yield term premiums, and state model-dependence caveats.",
      "assessedBy": "p1"
     },
     {
@@ -8452,7 +8452,7 @@
    "id": "term-structure-risk-premia-c5",
    "unitId": "term-structure-risk-premia",
    "front": "Why do persistent predictors bias tests?",
-   "back": "When a persistent predictor’s innovations correlate with return errors, t-statistics are inflated (Stambaugh bias).",
+   "back": "Persistence plus innovation correlation can bias slope estimates and distort t-statistics, sometimes overstating predictability (Stambaugh bias).",
    "sourceRefs": [
     {
      "sourceId": "bkm",
@@ -9920,12 +9920,12 @@
    "question": "An upward-sloping yield curve by itself establishes that:",
    "options": [
     "Bond prices will fall over the coming year",
-    "The sum of expected-rate changes and term premium is positive",
+    "Expected average short rates relative to today's short rate, plus the long yield's term premium, sum to a positive amount",
     "The expectations hypothesis holds exactly",
     "Short rates are certain to rise in future years"
    ],
    "correct": 1,
-   "explanation": "An upward slope pins down only the sum: expected future short rates plus term premium. Either component alone could be negative if the other is larger; the slope by itself does not identify each part.",
+   "explanation": "Against today's short rate, an upward slope pins down only the sum of expected average short rates relative to today's rate plus the term premium. Either component alone could be negative if the other is larger; the slope by itself does not identify each part.",
    "sourceRefs": [
     {
      "sourceId": "bkm",
@@ -9944,7 +9944,7 @@
     "The forward premium for that specific forward is zero"
    ],
    "correct": 3,
-   "explanation": "Forwards embed term premium; equality needs that premium to vanish.",
+   "explanation": "A forward embeds its own forward premium; equality with the expected spot rate needs that forward's premium to vanish.",
    "sourceRefs": [
     {
      "sourceId": "bkm",
@@ -9963,7 +9963,7 @@
     "Persistent predictors cannot be observed in real time"
    ],
    "correct": 0,
-   "explanation": "Stambaugh-type bias inflates predictive-regression significance.",
+   "explanation": "Stambaugh-type bias can distort predictive-regression inference, sometimes overstating significance; direction depends on the covariance structure.",
    "sourceRefs": [
     {
      "sourceId": "bkm",
@@ -11065,7 +11065,7 @@
    "difficulty": "calculation",
    "clarifying": [],
    "outline": [
-    "Term premiums by year from forwards 3%/4%/5% versus expected path 3%/3.5%/4%",
+    "Forward premiums by year from forwards 3%/4%/5% versus expected path 3%/3.5%/4%, reported separately from yield term premiums",
     "Forward-minus-expected-short-rate decomposition shown",
     "Model-dependence caveat stated: premiums are not directly observed"
    ],
@@ -11092,7 +11092,7 @@
    "synthesis": {
     "justification": "Original calculation practice problem applying unit 13.12 (Term-structure & risk premia in equities/bonds); rubric criteria trace to the unit's cited reading."
    },
-   "promptText": "Calculation: one-year forward rates for years 1-3 are 3%, 4%, 5%; a hypothetical expected short-rate path is 3%, 3.5%, 4%. Compute implied forward premiums by year (0, 0.5, 1.0 points; matching yield term premiums are about 0, 0.25, 0.5) and state model-dependence caveats."
+   "promptText": "Calculation: one-year forward rates for years 1-3 are 3%, 4%, 5%; a hypothetical expected short-rate path is 3%, 3.5%, 4%. Compute implied forward premiums by year and the matching yield term premiums, and state model-dependence caveats."
   },
   {
    "id": "term-structure-risk-premia-p2",

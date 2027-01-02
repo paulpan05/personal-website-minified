@@ -1163,9 +1163,9 @@
     {
      "id": "exhaustible-renewable-resources-p1-c2",
      "section": "answer",
-     "criterion": "20 years: 40*1.05^20, about 106.1",
+     "criterion": "20 years uncapped: 40*1.05^20, about 106.1; with the 90 backstop the price is capped at 90 once reached (about year 16.6)",
      "points": 25,
-     "guidance": "20 years: 40*1.05^20, about 106.1"
+     "guidance": "20 years uncapped: 40*1.05^20, about 106.1; with the 90 backstop the price is capped at 90 once reached (about year 16.6)"
     },
     {
      "id": "exhaustible-renewable-resources-p1-c3",
@@ -1183,7 +1183,7 @@
     }
    ],
    "modelAnswer": {
-    "answer": "About 65 at 10 years, 106 at 20, backstop reached near year 17."
+    "answer": "About 65 at 10 years; 106 at 20 years is the uncapped path, while the 90 backstop caps price from about year 16.6."
    },
    "sources": [
     {

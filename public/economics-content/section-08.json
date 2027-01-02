@@ -5259,7 +5259,7 @@
      "heading": "Hotelling rule for exhaustible resources",
      "bullets": [
       {
-       "text": "The owner of a finite stock compares selling a unit now and investing proceeds at the interest rate against selling later; equilibrium requires the net price (price minus extraction cost) to rise at the interest rate.",
+       "text": "The owner of a finite stock compares selling a unit now and investing proceeds at the interest rate against selling later; in the basic competitive model with interior extraction and stock-independent marginal extraction cost, equilibrium requires the net price (price minus marginal extraction cost) to rise at the interest rate.",
        "sourceRefs": [
         {
          "sourceId": "gruber-2022",
@@ -5268,7 +5268,7 @@
        ]
       },
       {
-       "text": "Scarcity rent is the gap between price and extraction cost; it is the opportunity cost of using the stock today.",
+       "text": "Scarcity rent is the gap between price and marginal extraction cost in the basic competitive model; it is the opportunity cost of using the stock today.",
        "sourceRefs": [
         {
          "sourceId": "core-economy",
@@ -5410,7 +5410,7 @@
    ],
    "notes": [
     {
-     "text": "The owner of a finite stock compares selling a unit now and investing proceeds at the interest rate against selling later; equilibrium requires the net price (price minus extraction cost) to rise at the interest rate.",
+     "text": "The owner of a finite stock compares selling a unit now and investing proceeds at the interest rate against selling later; in the basic competitive model with interior extraction and stock-independent marginal extraction cost, equilibrium requires the net price (price minus marginal extraction cost) to rise at the interest rate.",
      "sourceRefs": [
       {
        "sourceId": "gruber-2022",
@@ -5419,7 +5419,7 @@
      ]
     },
     {
-     "text": "Scarcity rent is the gap between price and extraction cost; it is the opportunity cost of using the stock today.",
+     "text": "Scarcity rent is the gap between price and marginal extraction cost in the basic competitive model; it is the opportunity cost of using the stock today.",
      "sourceRefs": [
       {
        "sourceId": "core-economy",
@@ -5586,7 +5586,7 @@
     {
      "tex": "\\frac{\\dot p^{net}}{p^{net}}=r",
      "spoken": "net price, price minus extraction cost, grows at the interest rate",
-     "meaning": "Hotelling rule: net price (scarcity rent) grows at the interest rate; with zero extraction cost this is the price itself."
+     "meaning": "Hotelling rule (basic competitive model): net price, price minus marginal extraction cost, grows at the interest rate; under monopoly the condition concerns net marginal revenue instead."
     },
     {
      "tex": "\\dot S=G(S)-H",
@@ -7179,7 +7179,7 @@
    "id": "exhaustible-renewable-resources-c1",
    "unitId": "exhaustible-renewable-resources",
    "front": "Hotelling rule statement?",
-   "back": "Net price of an exhaustible resource rises at the interest rate in equilibrium.",
+   "back": "In the basic competitive Hotelling model, net price rises at the interest rate in equilibrium.",
    "sourceRefs": [
     {
      "sourceId": "gruber-2022",
@@ -7191,7 +7191,7 @@
    "id": "exhaustible-renewable-resources-c2",
    "unitId": "exhaustible-renewable-resources",
    "front": "Scarcity rent definition?",
-   "back": "Price minus extraction cost: opportunity cost of using stock today.",
+   "back": "Price minus marginal extraction cost: opportunity cost of using stock today in the basic competitive model.",
    "sourceRefs": [
     {
      "sourceId": "core-economy",
@@ -7224,7 +7224,7 @@
    "id": "exhaustible-renewable-resources-c5",
    "unitId": "exhaustible-renewable-resources",
    "front": "Open-access fishery outcome?",
-   "back": "Entry dissipates rents; stock driven below economic optimum.",
+   "back": "In an active open-access fishery, entry dissipates rents and typically drives stock below the economic optimum.",
    "sourceRefs": [
     {
      "sourceId": "gruber-2022",
@@ -8279,7 +8279,7 @@
    "options": [
     "Identical, because expectation and median coincide under risk",
     "Higher, because low-probability large damages weigh heavily",
-    "Undefined, because fat tails make all moments infinite in general",
+    "Undefined, because fat tails make all moments infinite",
     "Lower, because extreme outcomes are discounted most heavily"
    ],
    "correct": 1,
@@ -9511,7 +9511,7 @@
    "clarifying": [],
    "outline": [
     "10 years: 40*1.05^10, about 65.2",
-    "20 years: 40*1.05^20, about 106.1",
+    "20 years uncapped: 40*1.05^20, about 106.1; with the 90 backstop the price is capped at 90 once reached (about year 16.6)",
     "Reach 90 when 1.05^t=2.25, t about 16.6 years",
     "Notes backstop caps price thereafter in simple model"
    ],

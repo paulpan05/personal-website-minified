@@ -712,9 +712,9 @@
     {
      "id": "business-cycles-facts-measurement-p1-c1",
      "section": "answer",
-     "criterion": "Endpoint uncertainty: two-sided filters need future data to separate trend from cycle; one-sided real-time procedures exist but estimate the current gap with more uncertainty and revision, so the latest gap revises as data arrive",
+     "criterion": "Endpoint uncertainty: two-sided filters need future data to separate trend from cycle; one-sided real-time procedures exist but estimate the current gap with more uncertainty; revisions come from new observations, parameter re-estimation, and revisions to the original data",
      "points": 34,
-     "guidance": "Endpoint uncertainty: two-sided filters need future data to separate trend from cycle; one-sided real-time procedures exist but estimate the current gap with more uncertainty and revision, so the latest gap revises as data arrive"
+     "guidance": "Endpoint uncertainty: two-sided filters need future data to separate trend from cycle; one-sided real-time procedures exist but estimate the current gap with more uncertainty; revisions come from new observations, parameter re-estimation, and revisions to the original data"
     },
     {
      "id": "business-cycles-facts-measurement-p1-c2",

@@ -4051,7 +4051,7 @@
     "plainAnswer": "A platform intermediates between groups whose value from joining depends on the other group. Pricing balances both sides, often subsidizing one; network effects can tip a market without proving that outcome inefficient or permanent.",
     "canSay": [
      "The price structure across sides matters, not only the total price level.",
-     "Network effects are a demand feature; tipping also needs low multihoming and weak differentiation.",
+     "Network effects are a demand feature; tipping is more likely with low multihoming and weak differentiation.",
      "Self-preferencing claims need a counterfactual: integration efficiencies versus foreclosure of rivals on the platform."
     ],
     "shouldNotClaim": [
@@ -4116,7 +4116,7 @@
      "heading": "Network effects and tipping",
      "bullets": [
       {
-       "text": "Direct network effects raise value with same-side participation; indirect effects operate through the other side's participation.",
+       "text": "Direct network effects make value depend on same-side participation, positively or negatively (for example through congestion); indirect effects operate through the other side's participation.",
        "sourceRefs": [
         {
          "sourceId": "belleflamme-peitz-platforms-2021",
@@ -4149,7 +4149,7 @@
        ]
       },
       {
-       "text": "Switching costs and data portability determine whether an early lead is durable or contestable.",
+       "text": "Switching costs and data portability help determine whether an early lead is durable or contestable.",
        "synthesis": {
         "justification": "Unit synthesis under 'Network effects and tipping': durability factors linking to unit 6.4 entry logic — stated as a standard implication of the models cited in 6.7, not as a separate empirical finding, so no source is cited for this step."
        }
@@ -4312,7 +4312,7 @@
      ]
     },
     {
-     "text": "Direct network effects raise value with same-side participation; indirect effects operate through the other side's participation.",
+     "text": "Direct network effects make value depend on same-side participation, positively or negatively (for example through congestion); indirect effects operate through the other side's participation.",
      "sourceRefs": [
       {
        "sourceId": "belleflamme-peitz-platforms-2021",
@@ -4345,7 +4345,7 @@
      ]
     },
     {
-     "text": "Switching costs and data portability determine whether an early lead is durable or contestable.",
+     "text": "Switching costs and data portability help determine whether an early lead is durable or contestable.",
      "synthesis": {
       "justification": "Unit synthesis under 'Network effects and tipping': durability factors linking to unit 6.4 entry logic — stated as a standard implication of the models cited in 6.7, not as a separate empirical finding, so no source is cited for this step."
      }
@@ -4452,7 +4452,7 @@
      }
     },
     {
-     "text": "Subsidies grow both sides yet can entrench a platform before rivals reach scale.",
+     "text": "Subsidies can grow participation where cross-side effects are positive, yet can entrench a platform before rivals reach scale.",
      "synthesis": {
       "justification": "Original synthesis of the trade-offs in unit 6.7 (Platforms & network effects), drawn from its cited reading."
      }
@@ -4538,7 +4538,7 @@
     "title": "Subsidizing one side",
     "steps": [
      "A platform charges sellers a 15 percent take rate and users zero.",
-     "User price can go below zero: sign-up credits, cashback and rewards are negative prices. Each added user here generates 200 of sales; at a 15% take rate that is 30 in fees, so a 20 sign-up credit leaves 10 per user before other costs.",
+     "User price can go below zero: sign-up credits, cashback and rewards can produce a negative effective price when their value exceeds the relevant charges. Each added user here generates 200 of sales; at a 15% take rate that is 30 in fees, so a 20 sign-up credit leaves 10 per user before other costs.",
      "Each additional user raises seller willingness to pay by raising expected transactions.",
      "The subsidy is profitable if the incremental seller-side contribution per acquired user, after added servicing and quality costs over the same horizon, exceeds the acquisition cost per user."
     ],
@@ -8471,7 +8471,7 @@
    "id": "platforms-network-effects-c5",
    "unitId": "platforms-network-effects",
    "front": "Why does multihoming brake platform power?",
-   "back": "Users and sellers reachable through rival platforms cannot be locked in or taxed as heavily.",
+   "back": "A side that multihomes is harder to lock in or tax heavily; a single-homing side can still face substantial platform power.",
    "synthesis": {
     "justification": "Derived in this unit from its stated definitions and worked example, applied to: Why does multihoming brake platform power?"
    }
@@ -8480,7 +8480,7 @@
    "id": "platforms-network-effects-c6",
    "unitId": "platforms-network-effects",
    "front": "Why can subsidizing one side be profitable?",
-   "back": "That side's participation raises the other side's willingness to pay by more than the subsidy.",
+   "back": "The incremental contribution the platform captures from additional participation, net of additional costs, exceeds the subsidy.",
    "sourceRefs": [
     {
      "sourceId": "belleflamme-peitz-platforms-2021",
@@ -11093,7 +11093,7 @@
    "synthesis": {
     "justification": "Original calculation practice problem applying unit 6.7 (Platforms & network effects); rubric criteria trace to the unit's cited reading."
    },
-   "promptText": "A platform has 10,000 sellers each paying 100 per month. A user-acquisition program costing 50,000 per month raises seller willingness to pay by 8 per seller and adds 2,000 users. Is it profitable on seller revenue alone? What else matters?"
+   "promptText": "A platform has 10,000 sellers each paying 100 per month. A user-acquisition program costing 50,000 per month raises seller-fee revenue by 8 per seller (captured by the platform) and adds 2,000 users. Is it profitable on seller revenue alone? What else matters?"
   },
   {
    "id": "platforms-network-effects-p2",

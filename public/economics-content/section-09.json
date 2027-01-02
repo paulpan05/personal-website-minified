@@ -7934,7 +7934,7 @@
    "accelerated": true,
    "entry": {
     "why": "Structural transformation — changing what an economy produces and where people work — is one component of development, alongside within-sector productivity, health, education and institutions: labor leaves agriculture, cities grow, firms upgrade. Whether governments can accelerate that process with industrial policy — and at what failure rate — is the section's closing question.",
-    "plainAnswer": "Productivity gaps between sectors make reallocation a growth engine. Industrial policy can in principle address coordination and learning failures; whether it does so in practice is disputed between named positions in the reading. Comparative accounts associate East Asian episodes with export discipline and import-substitution failures with its absence, but attribution is debated because initial conditions differed too — design and discipline are hypotheses to test case by case, not a settled verdict.",
+    "plainAnswer": "Productivity gaps between sectors mean reallocation can raise average productivity when movers generate more output in their new activities; it can also lower it. Industrial policy can in principle address coordination and learning failures; whether it does so in practice remains disputed. Comparative accounts associate East Asian episodes with export discipline and import-substitution failures with its absence, but attribution is debated because initial conditions differed too — design and discipline are hypotheses to test case by case, not a settled verdict.",
     "canSay": [
      "Structural transformation reallocates labor from low- to high-productivity activities.",
      "Coordination failures and learning externalities are the coherent rationales for industrial policy.",
@@ -8410,7 +8410,7 @@
    "figure": {
     "kind": "table",
     "description": "Illustrative sector productivity and employment shares (illustrative values).",
-    "alt": "Table of illustrative sector shares: agriculture 50% of employment at productivity index 0.4, manufacturing 15% at 1.6, services 35% at 1.1 — moving workers toward higher-index sectors raises average productivity.",
+    "alt": "Table of illustrative sector shares: agriculture 50% of employment at productivity index 0.4, manufacturing 15% at 1.6, services 35% at 1.1 — holding sector productivities fixed, moving workers toward higher-index sectors raises average productivity if movers achieve receiving-sector productivity.",
     "dataTable": [
      [
       "sector",
@@ -8442,7 +8442,7 @@
      "This assumes movers achieve the receiving sector's average productivity (average equals marginal productivity for the movers) and that sector productivities do not fall as labor arrives; congestion, capital dilution, or skill mismatch would shrink the gain.",
      "The gain is a one-off level effect unless receiving sectors keep raising productivity."
     ],
-    "result": "Transformation buys level gains; sustained growth needs within-sector progress too."
+    "result": "Reallocation toward higher-productivity activities buys level gains under the stated assumptions; sustained growth needs within-sector progress too."
    },
    "datedFacts": [
     {
@@ -8506,7 +8506,7 @@
      "assessedBy": "q5"
     },
     {
-     "claim": "A subsidized plant reports 500 jobs. Which evaluation question can that count alone not answer?",
+     "claim": "A subsidized plant reports 500 jobs. Which question directly tests the subsidy’s cost-effectiveness in creating additional employment?",
      "assessedBy": "q6"
     },
     {
@@ -9801,7 +9801,7 @@
    "id": "structural-transformation-industrial-policy-c2",
    "unitId": "structural-transformation-industrial-policy",
    "front": "Structural transformation defined?",
-   "back": "Reallocation of labor and capital in the composition of activities and places; productivity rises only if resources move to higher-productivity uses.",
+   "back": "Reallocation of labor and capital in the composition of activities and places; the reallocation contribution to productivity is positive only if resources move to higher-productivity uses and movers achieve that productivity.",
    "sourceRefs": [
     {
      "sourceId": "todaro",
@@ -11387,7 +11387,7 @@
   {
    "id": "structural-transformation-industrial-policy-q2",
    "unitId": "structural-transformation-industrial-policy",
-   "question": "Reallocation from agriculture to services raises average productivity when:",
+   "question": "Holding sector productivities fixed, reallocation from agriculture to services raises average productivity when:",
    "options": [
     "farm-gate prices rise faster than service prices",
     "services productivity exceeds agriculture's level",
@@ -11395,7 +11395,7 @@
     "employment shares remain completely unchanged"
    ],
    "correct": 1,
-   "explanation": "Shift-share gains require moving workers to higher-productivity activities. Identical productivity or fixed shares give no reallocation term.",
+   "explanation": "Shift-share gains require movers to generate more output in the receiving activity than in agriculture, holding sector productivities fixed. Identical productivity or fixed shares give no reallocation term.",
    "sourceRefs": [
     {
      "sourceId": "todaro",

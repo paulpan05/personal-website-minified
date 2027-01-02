@@ -932,9 +932,9 @@
     {
      "id": "term-structure-risk-premia-p1-c1",
      "section": "answer",
-     "criterion": "Term premiums by year from forwards 3%/4%/5% versus expected path 3%/3.5%/4%",
+     "criterion": "Forward premiums by year from forwards 3%/4%/5% versus expected path 3%/3.5%/4%, reported separately from yield term premiums",
      "points": 34,
-     "guidance": "Term premiums by year from forwards 3%/4%/5% versus expected path 3%/3.5%/4%"
+     "guidance": "Forward premiums by year from forwards 3%/4%/5% versus expected path 3%/3.5%/4%, reported separately from yield term premiums"
     },
     {
      "id": "term-structure-risk-premia-p1-c2",
@@ -952,7 +952,7 @@
     }
    ],
    "modelAnswer": {
-    "answer": "Implied term premiums = forward minus expected short rate: year 1: 0%, year 2: 0.5%, year 3: 1.0%. Caveat: the expected path is unobserved in practice, so any premium estimate is model-dependent; another expectations model splits the same curve differently."
+    "answer": "Implied forward premiums = forward minus expected short rate: year 1: 0%, year 2: 0.5%, year 3: 1.0%. Caveat: the expected path is unobserved in practice, so any premium estimate is model-dependent; another expectations model splits the same curve differently."
    },
    "sources": [
     {

@@ -4683,7 +4683,7 @@
        ]
       },
       {
-       "text": "Housing supply elasticity decides how much adjustment falls on rents versus population.",
+       "text": "Housing supply elasticity influences how adjustment divides between rents and population, holding other determinants fixed; both margins can move.",
        "sourceRefs": [
         {
          "sourceId": "borjas",
@@ -4715,7 +4715,7 @@
        ]
       },
       {
-       "text": "Long run, capital accumulates and the capital-labor ratio recovers, muting average wage effects while relative skill effects persist.",
+       "text": "Long run, capital accumulation can mute average wage effects and, under full adjustment, restores the capital-labor ratio, while relative skill effects persist; product-mix adjustment is a separate absorption mechanism.",
        "sourceRefs": [
         {
          "sourceId": "borjas",
@@ -4882,7 +4882,7 @@
      ]
     },
     {
-     "text": "Housing supply elasticity decides how much adjustment falls on rents versus population.",
+     "text": "Housing supply elasticity influences how adjustment divides between rents and population, holding other determinants fixed; both margins can move.",
      "sourceRefs": [
       {
        "sourceId": "borjas",
@@ -4909,7 +4909,7 @@
      ]
     },
     {
-     "text": "Long run, capital accumulates and the capital-labor ratio recovers, muting average wage effects while relative skill effects persist.",
+     "text": "Long run, capital accumulation can mute average wage effects and, under full adjustment, restores the capital-labor ratio, while relative skill effects persist; product-mix adjustment is a separate absorption mechanism.",
      "sourceRefs": [
       {
        "sourceId": "borjas",
@@ -5057,7 +5057,7 @@
    "formulas": [
     {
      "tex": "\\Delta \\ln w_{cell}\\approx -\\frac{1}{\\sigma}\\Delta \\ln L_{cell}",
-     "spoken": "cell wage change falls with cell supply growth over substitution elasticity",
+     "spoken": "relative cell wage change falls with relative cell supply growth over substitution elasticity, holding aggregates constant",
      "meaning": "Relative skill-cell supply logic (relative wages, aggregates held constant)."
     },
     {
@@ -5067,7 +5067,7 @@
     },
     {
      "tex": "K/L \\to (K/L)^{*} \\text{ only under full capital adjustment}",
-     "spoken": "capital-labor ratio recovers in the long run",
+     "spoken": "capital-labor ratio recovers only under full capital adjustment",
      "meaning": "Why average wage effects mute over time."
     }
    ],
@@ -5101,29 +5101,33 @@
      "Approximate relative wage change is -10/2 = -5 percent, holding aggregates constant (relative supply up 10%, elasticity 2).",
      "Capital adjustment can restore the average wage level over time; it does not erase this relative skill-cell term, which is why relative effects can persist."
     ],
-    "result": "The -5 percent is a short-run, within-cell, fixed-capital figure, not a national average effect."
+    "result": "The -5 percent is a relative-wage figure holding aggregates constant, not a national average wage effect; capital adjustment can restore the average level without erasing this relative term."
    },
    "datedFacts": [],
    "coverage": [
     {
      "claim": "Skill cells and complementarity",
-     "assessedBy": "quiz q1 and card c1"
+     "assessedBy": "quiz q1 and card c1, card c2"
     },
     {
      "claim": "Spatial equilibrium and mobility",
-     "assessedBy": "quiz q2 and card c2"
+     "assessedBy": "quiz q2 and card c3"
+    },
+    {
+     "claim": "Relative wage elasticity, aggregates held constant",
+     "assessedBy": "quiz q3 and practice p1"
     },
     {
      "claim": "Capital adjustment and horizon",
-     "assessedBy": "quiz q3 and card c3"
+     "assessedBy": "quiz q4 and card c5, card c6"
     },
     {
      "claim": "Fiscal and price effects",
-     "assessedBy": "quiz q4 and card c4"
+     "assessedBy": "quiz q5 and card c7, card c8"
     },
     {
      "claim": "Evidence weighting",
-     "assessedBy": "practice p2"
+     "assessedBy": "quiz q6, quiz q7 and practice p2"
     }
    ],
    "prerequisites": [
@@ -8400,7 +8404,7 @@
   {
    "id": "immigration-mobility-local-labor-markets-c3",
    "unitId": "immigration-mobility-local-labor-markets",
-   "front": "Why do local estimates understate national supply effects?",
+   "front": "Why can local estimates understate national supply effects when mobility spreads the shock?",
    "back": "Native mobility spreads the shock across places.",
    "sourceRefs": [
     {
@@ -8425,7 +8429,7 @@
    "id": "immigration-mobility-local-labor-markets-c5",
    "unitId": "immigration-mobility-local-labor-markets",
    "front": "Long-run capital adjustment does what to average wages?",
-   "back": "Restores capital-labor ratio, muting average effects.",
+   "back": "Under full adjustment, restores the capital-labor ratio, muting average effects.",
    "sourceRefs": [
     {
      "sourceId": "borjas",
@@ -9513,7 +9517,7 @@
    "question": "Under monopsony, floor between monopsony and competitive wages can do what?",
    "options": [
     "Raise pay and employment together",
-    "Raise pay and cut employment in general",
+    "Raise pay and cut employment",
     "Cut pay and raise employment",
     "Leave both fully unchanged"
    ],
@@ -9745,7 +9749,7 @@
    "question": "Customer discrimination predicts firms may do what?",
    "options": [
     "Hire only the disfavored group",
-    "Pay above marginal product in general",
+    "Pay above marginal product",
     "Ignore customer preferences fully",
     "Segregate customer-facing roles"
    ],
@@ -9972,7 +9976,7 @@
    "unitId": "unemployment-search-matching",
    "question": "An outward Beveridge shift at given vacancies means unemployment is what?",
    "options": [
-    "Unchanged by construction in general",
+    "Unchanged by construction",
     "Equal to the vacancy rate",
     "Lower for that vacancy level",
     "Higher for that vacancy level"
@@ -10087,9 +10091,9 @@
    "question": "Holding aggregates constant, a 10 percent relative cell supply rise with substitution elasticity 2 implies the relative wage does what?",
    "options": [
     "Fall about 5 percent relative to other cells",
-    "Fall about 20 percent in that cell",
-    "Rise about 5 percent in that cell",
-    "Stay exactly unchanged in that cell"
+    "Fall about 20 percent relative to other cells",
+    "Rise about 5 percent relative to other cells",
+    "Stay unchanged relative to other cells"
    ],
    "correct": 0,
    "explanation": "In the CES skill-cell model, the relative wage change between two cells is minus their relative supply change over the elasticity of substitution, holding aggregates constant: 10 percent over 2 is about a 5 percent fall. Twenty percent multiplies instead of dividing, and a rise gets the sign wrong.",
@@ -10111,7 +10115,7 @@
     "Capital stock and product mix"
    ],
    "correct": 3,
-   "explanation": "Long-run effects mute because capital stock and product mix adjust, restoring capital per worker. Immigrant skills do not disappear, natives need not leave, and rents do not fall to zero.",
+   "explanation": "Long-run average effects can mute as capital accumulates toward full adjustment; product-mix adjustment absorbs labour separately. Immigrant skills do not disappear, natives need not leave, and rents do not fall to zero.",
    "sourceRefs": [
     {
      "sourceId": "borjas",
@@ -10125,9 +10129,9 @@
    "question": "Fiscal effects should be stated separately by what?",
    "options": [
     "Level of government and arrival age",
-    "Only by gateway city rents",
-    "Only by immigrant origin country",
-    "Only by national average wage"
+    "Gateway-city rents and housing tenure",
+    "Immigrant origin country and language",
+    "National average wage and employment rate"
    ],
    "correct": 0,
    "explanation": "Fiscal effects differ by level of government and arrival age, since taxes and spending sit in different budgets across the lifecycle. National average wage, gateway rents, or origin alone do not capture that.",
@@ -10141,7 +10145,7 @@
   {
    "id": "immigration-mobility-local-labor-markets-q6",
    "unitId": "immigration-mobility-local-labor-markets",
-   "question": "A refugee inflow natural experiment identifies effects for what?",
+   "question": "A credibly identified refugee-inflow natural experiment identifies effects for what?",
    "options": [
     "All immigration in all countries",
     "Only fiscal balances nationally",
@@ -10507,7 +10511,7 @@
     "Administered rather than negotiated",
     "Freely negotiated by each insurer",
     "Set by hospitals without constraint",
-    "Equal to marginal cost in general"
+    "Equal to marginal cost"
    ],
    "correct": 0,
    "explanation": "Hospital competition improves quality most plausibly when prices are administered, making quality the competitive margin. Freely negotiated or unconstrained prices let competition run through price instead.",

@@ -4162,7 +4162,7 @@
      "heading": "Productivity cyclicality; Inflation and cycle",
      "bullets": [
       {
-       "text": "Measured labour productivity was mildly procyclical in postwar US data, a pattern that weakened or vanished after the mid-1980s as measured productivity became less cyclical, partly through labour hoarding and utilisation.",
+       "text": "Measured labour productivity was mildly procyclical in postwar US data, a pattern that weakened or vanished after the mid-1980s as measured productivity became less cyclical, partly through labour hoarding and utilisation; the later weakening is a separate fact needing its own explanation.",
        "sourceRefs": [
         {
          "sourceId": "mankiw-macro-9e",
@@ -4221,7 +4221,7 @@
        ]
       },
       {
-       "text": "Endpoint problems mean recent cycle estimates revise heavily as new data arrive.",
+       "text": "Endpoint estimates, especially from two-sided filters, can revise substantially as new data arrive; one-sided real-time procedures revise less mechanically but estimate the current gap with more uncertainty.",
        "sourceRefs": [
         {
          "sourceId": "mankiw-macro-9e",
@@ -4392,7 +4392,7 @@
      ]
     },
     {
-     "text": "Measured labour productivity was mildly procyclical in postwar US data, a pattern that weakened or vanished after the mid-1980s as measured productivity became less cyclical, partly through labour hoarding and utilisation.",
+     "text": "Measured labour productivity was mildly procyclical in postwar US data, a pattern that weakened or vanished after the mid-1980s as measured productivity became less cyclical, partly through labour hoarding and utilisation; the later weakening is a separate fact needing its own explanation.",
      "sourceRefs": [
       {
        "sourceId": "mankiw-macro-9e",
@@ -4446,7 +4446,7 @@
      ]
     },
     {
-     "text": "Endpoint problems mean recent cycle estimates revise heavily as new data arrive.",
+     "text": "Endpoint estimates, especially from two-sided filters, can revise substantially as new data arrive; one-sided real-time procedures revise less mechanically but estimate the current gap with more uncertainty.",
      "sourceRefs": [
       {
        "sourceId": "mankiw-macro-9e",
@@ -4627,7 +4627,7 @@
      "assessedBy": "card c1"
     },
     {
-     "claim": "Answer correctly: Recession dating committees such as the NBER weigh (assessed in quiz q3)",
+     "claim": "Recession-dating criteria and why the two-quarter shorthand is not the criterion",
      "assessedBy": "card c2 and quiz q2, quiz q3"
     },
     {
@@ -4639,7 +4639,7 @@
      "assessedBy": "card c4"
     },
     {
-     "claim": "Measured labour productivity was mildly procyclical in postwar US data, a pattern that weakened or vanished after the mid-1980s as measured productivity became less cyclical, partly through labour hoarding and utilisation.",
+     "claim": "Measured labour productivity was mildly procyclical in postwar US data, a pattern that weakened or vanished after the mid-1980s as measured productivity became less cyclical, partly through labour hoarding and utilisation; the later weakening is a separate fact needing its own explanation.",
      "assessedBy": "card c5"
     },
     {
@@ -4647,7 +4647,7 @@
      "assessedBy": "card c6"
     },
     {
-     "claim": "Compare detrending methods and their assumptions",
+     "claim": "Trend-cycle separation methods and their assumptions",
      "assessedBy": "card c7 and quiz q5"
     },
     {
@@ -4659,7 +4659,7 @@
      "assessedBy": "card c9"
     },
     {
-     "claim": "Choose appropriate data vintages for real-time analysis",
+     "claim": "Using the data release available at the time for real-time analysis",
      "assessedBy": "card c10 and quiz q6"
     },
     {
@@ -11465,7 +11465,7 @@
    "id": "business-cycles-facts-measurement-c5",
    "unitId": "business-cycles-facts-measurement",
    "front": "2.7 · Productivity cyclicality: what is it and why does it matter?",
-   "back": "Measured labour productivity was mildly procyclical in postwar US data, a pattern that weakened or vanished after the mid-1980s as measured productivity became less cyclical, partly through labour hoarding and utilisation. Cyclical productivity movements do not by themselves prove technology shocks caused the cycle.",
+   "back": "Measured labour productivity was mildly procyclical in postwar US data, a pattern that weakened or vanished after the mid-1980s as measured productivity became less cyclical, partly through labour hoarding and utilisation; the later weakening is a separate fact needing its own explanation. Cyclical productivity movements do not by themselves prove technology shocks caused the cycle.",
    "sourceRefs": [
     {
      "sourceId": "mankiw-macro-9e",
@@ -11489,7 +11489,7 @@
    "id": "business-cycles-facts-measurement-c7",
    "unitId": "business-cycles-facts-measurement",
    "front": "2.7 · Detrending: what is it and why does it matter?",
-   "back": "Detrending separates trend from cycle using filters or production-function methods, each imposing assumptions. Endpoint problems mean recent cycle estimates revise heavily as new data arrive.",
+   "back": "Detrending separates trend from cycle using filters or production-function methods, each imposing assumptions. Endpoint estimates, especially from two-sided filters, can revise substantially as new data arrive; one-sided real-time procedures revise less mechanically but estimate the current gap with more uncertainty.",
    "sourceRefs": [
     {
      "sourceId": "romer-advanced-5e",
@@ -13450,7 +13450,7 @@
   {
    "id": "business-cycles-facts-measurement-q2",
    "unitId": "business-cycles-facts-measurement",
-   "question": "A committee weighs depth, diffusion and duration across many series before declaring that a contraction began in a given month. Which practice is this?",
+   "question": "A committee reviews many monthly series before declaring that a contraction began in a given month. Which practice is this?",
    "options": [
     "Recession dating",
     "Business cycle",
@@ -13471,8 +13471,8 @@
    "unitId": "business-cycles-facts-measurement",
    "question": "Recession dating committees such as the NBER weigh:",
    "options": [
-    "Two consecutive quarters of falling GDP and nothing else",
-    "The unemployment rate alone against a fixed threshold",
+    "Two consecutive quarters of falling real GDP",
+    "The unemployment rate crossing a fixed threshold",
     "Stock-market declines over a single quarter",
     "Depth, diffusion, and duration across many indicators"
    ],
@@ -13507,7 +13507,7 @@
   {
    "id": "business-cycles-facts-measurement-q5",
    "unitId": "business-cycles-facts-measurement",
-   "question": "An analyst removes a smooth trend from output to isolate fluctuations, knowing the end of the sample will revise heavily. Which operation is this?",
+   "question": "An analyst removes a smooth trend from output to isolate fluctuations, knowing end-of-sample estimates can revise substantially. Which operation is this?",
    "options": [
     "Business cycle",
     "Recession dating",
@@ -15336,7 +15336,7 @@
    "difficulty": "rubric",
    "clarifying": [],
    "outline": [
-    "Endpoint uncertainty: two-sided filters need future data to separate trend from cycle; one-sided real-time procedures exist but estimate the current gap with more uncertainty and revision, so the latest gap revises as data arrive",
+    "Endpoint uncertainty: two-sided filters need future data to separate trend from cycle; one-sided real-time procedures exist but estimate the current gap with more uncertainty; revisions come from new observations, parameter re-estimation, and revisions to the original data",
     "Data revision: first GDP releases are preliminary and seasonal factors are re-estimated, moving both actual and trend",
     "States assumptions and what would change the answer"
    ],

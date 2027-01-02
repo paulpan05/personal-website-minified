@@ -4542,7 +4542,7 @@
     "plainAnswer": "A blockchain is a replicated ledger whose entries are ordered by a consensus process; controlling the private key normally controls the asset, with exceptions: multisignature arrangements split control, smart contracts can freeze or redirect, custodians hold keys for clients, and recovery mechanisms can override a single key. Cryptographic control is also not the same as legal ownership, which courts and contracts decide. Exchanges and custodians reintroduce counterparty risk, prices are volatile, and regulators document extensive fraud — none of which is deposit-insured.",
     "canSay": [
      "Control usually follows the private key: whoever holds it can move the asset, with no chargeback — subject to multisig, contract, and custody arrangements.",
-     "Custody by an exchange is a claim on that firm, not direct possession of the asset.",
+     "Exchange custody commonly gives a contractual claim against the firm; whether assets remain customer property depends on custody terms, segregation and applicable law.",
      "Volatility and fraud typologies are documented by regulators; return promises are a warning sign."
     ],
     "shouldNotClaim": [
@@ -4677,7 +4677,7 @@
        }
       },
       {
-       "text": "Mechanism claims (how a ledger works) are verifiable; monetary claims (store of value, inflation hedge) are empirical, with named disagreements in the reading, and should be weighted by evidence, not adoption anecdotes.",
+       "text": "Mechanism claims (how a ledger works) are verifiable; monetary claims (store of value, inflation hedge) are empirical, and should be weighted by evidence, not adoption anecdotes.",
        "synthesis": {
         "justification": "Evidence-weighting distinction from the plan."
        }
@@ -4801,7 +4801,7 @@
      }
     },
     {
-     "text": "Mechanism claims (how a ledger works) are verifiable; monetary claims (store of value, inflation hedge) are empirical, with named disagreements in the reading, and should be weighted by evidence, not adoption anecdotes.",
+     "text": "Mechanism claims (how a ledger works) are verifiable; monetary claims (store of value, inflation hedge) are empirical, and should be weighted by evidence, not adoption anecdotes.",
      "synthesis": {
       "justification": "Evidence-weighting distinction from the plan."
      }
@@ -4838,7 +4838,7 @@
    ],
    "pitfalls": [
     {
-     "text": "Treating an exchange balance as possession of the asset rather than a claim on a firm.",
+     "text": "Assuming an exchange balance establishes direct control or a particular legal status without checking custody terms and segregation.",
      "synthesis": {
       "justification": "Original synthesis of the pitfalls in unit 16.9 (Crypto mechanism & market structure), drawn from its cited reading."
      }
@@ -4912,7 +4912,7 @@
      "To return to 10,000 it must then rise 100%, not 50%.",
      "With 5× leverage, a 20% price fall approximately wipes out the margin posted."
     ],
-    "result": "Percentage losses and gains are asymmetric, and leverage multiplies the asymmetry. Hypothetical figures."
+    "result": "Percentage losses and recovery gains are asymmetric; leverage magnifies returns and losses relative to initial equity and can exhaust that equity. Hypothetical figures."
    },
    "datedFacts": [
     {
@@ -6372,7 +6372,7 @@
    "id": "crypto-mechanism-market-structure-c8",
    "unitId": "crypto-mechanism-market-structure",
    "front": "Mechanism claims versus monetary claims?",
-   "back": "Mechanism is verifiable; store-of-value claims are empirical, with named disagreements in the reading.",
+   "back": "Mechanism is verifiable; store-of-value claims are empirical.",
    "synthesis": {
     "justification": "Definition or arithmetic from the 16.9 reading; no external empirical claim."
    }

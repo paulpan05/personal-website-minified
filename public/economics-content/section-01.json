@@ -1920,7 +1920,7 @@
     "canSay": [
      "State completeness, transitivity, monotonicity, and convexity and what each buys",
      "Compute MRS and interpret it as a willingness-to-trade rate",
-     "Explain why monotone transformations preserve choice but change marginal utility",
+     "Explain why strictly increasing transformations preserve choice and can change marginal utility",
      "Recognise perfect substitutes, perfect complements, and Cobb-Douglas shapes"
     ],
     "shouldNotClaim": [
@@ -1962,7 +1962,7 @@
        ]
       },
       {
-       "text": "Convexity of preferences means mixtures of two equally preferred bundles are at least as good as either bundle, giving bowed-in indifference curves and diminishing MRS.",
+       "text": "Convexity of preferences means mixtures of two equally preferred bundles are at least as good as either bundle, giving weakly bowed-in indifference curves and, under smoothness and monotonicity, non-increasing MRS (strict convexity gives strictly diminishing MRS).",
        "sourceRefs": [
         {
          "sourceId": "varian-intermediate-9e",
@@ -2012,7 +2012,7 @@
        ]
       },
       {
-       "text": "Diminishing MRS along a curve is the convexity property; it is about trade-off rates, not about utility levels.",
+       "text": "Non-increasing MRS along a curve is the convexity property under smoothness and monotonicity; strictly diminishing MRS needs strict convexity. It is about trade-off rates, not utility levels.",
        "sourceRefs": [
         {
          "sourceId": "varian-intermediate-9e",
@@ -2044,7 +2044,7 @@
        ]
       },
       {
-       "text": "Marginal utility magnitudes and 'diminishing marginal utility' change under such transformations, so they carry no ordinal meaning alone.",
+       "text": "Marginal utility magnitudes and 'diminishing marginal utility' can change under strictly increasing transformations, so they carry no ordinal meaning alone.",
        "synthesis": {
         "justification": "Non-invariance of marginal utility under monotone transforms"
        }
@@ -2106,7 +2106,7 @@
        ]
       },
       {
-       "text": "Quasilinear utility u=v(x)+y removes income effects for x at an interior optimum (y>0, income enough to afford the unconstrained x), which simplifies welfare measurement later in this section; at a corner with y=0, demand for x does rise with income.",
+       "text": "Quasilinear utility u=v(x)+y removes income effects for x at an interior optimum (y>0, income enough to afford the unconstrained x), which simplifies welfare measurement later in this section; at a corner with y=0, demand for x does rise with income while the corner remains binding.",
        "sourceRefs": [
         {
          "sourceId": "varian-intermediate-9e",
@@ -2196,7 +2196,7 @@
      ]
     },
     {
-     "text": "Convexity of preferences means mixtures of two equally preferred bundles are at least as good as either bundle, giving bowed-in indifference curves and diminishing MRS.",
+     "text": "Convexity of preferences means mixtures of two equally preferred bundles are at least as good as either bundle, giving weakly bowed-in indifference curves and, under smoothness and monotonicity, non-increasing MRS (strict convexity gives strictly diminishing MRS).",
      "sourceRefs": [
       {
        "sourceId": "varian-intermediate-9e",
@@ -2241,7 +2241,7 @@
      ]
     },
     {
-     "text": "Diminishing MRS along a curve is the convexity property; it is about trade-off rates, not about utility levels.",
+     "text": "Non-increasing MRS along a curve is the convexity property under smoothness and monotonicity; strictly diminishing MRS needs strict convexity. It is about trade-off rates, not utility levels.",
      "sourceRefs": [
       {
        "sourceId": "varian-intermediate-9e",
@@ -2268,7 +2268,7 @@
      ]
     },
     {
-     "text": "Marginal utility magnitudes and 'diminishing marginal utility' change under such transformations, so they carry no ordinal meaning alone.",
+     "text": "Marginal utility magnitudes and 'diminishing marginal utility' can change under strictly increasing transformations, so they carry no ordinal meaning alone.",
      "synthesis": {
       "justification": "Non-invariance of marginal utility under monotone transforms"
      }
@@ -2325,7 +2325,7 @@
      ]
     },
     {
-     "text": "Quasilinear utility u=v(x)+y removes income effects for x at an interior optimum (y>0, income enough to afford the unconstrained x), which simplifies welfare measurement later in this section; at a corner with y=0, demand for x does rise with income.",
+     "text": "Quasilinear utility u=v(x)+y removes income effects for x at an interior optimum (y>0, income enough to afford the unconstrained x), which simplifies welfare measurement later in this section; at a corner with y=0, demand for x does rise with income while the corner remains binding.",
      "sourceRefs": [
       {
        "sourceId": "varian-intermediate-9e",
@@ -11346,7 +11346,7 @@
    "id": "preferences-utility-c2",
    "unitId": "preferences-utility",
    "front": "MRS definition?",
-   "back": "Amount of y given up for one more x holding utility constant; equals MUx/MUy.",
+   "back": "Marginal rate: amount of y given up per unit of x, holding utility constant; equals MUx/MUy.",
    "sourceRefs": [
     {
      "sourceId": "varian-intermediate-9e",
@@ -11358,7 +11358,7 @@
    "id": "preferences-utility-c3",
    "unitId": "preferences-utility",
    "front": "Effect of a monotone transform of utility?",
-   "back": "Same preferences and choices; marginal utility magnitudes change, MRS does not.",
+   "back": "Same preferences and choices; marginal utility magnitudes can change, MRS does not.",
    "sourceRefs": [
     {
      "sourceId": "varian-intermediate-9e",
@@ -11370,7 +11370,7 @@
    "id": "preferences-utility-c4",
    "unitId": "preferences-utility",
    "front": "Convex preferences imply what curve shape?",
-   "back": "Indifference curves bowed toward the origin with diminishing MRS.",
+   "back": "Indifference curves weakly bowed toward the origin with non-increasing MRS; strictly diminishing under strict convexity.",
    "sourceRefs": [
     {
      "sourceId": "varian-intermediate-9e",
@@ -13150,7 +13150,7 @@
    "unitId": "models-optimisation-equilibrium",
    "question": "Comparative statics after a tax is introduced establishes:",
    "options": [
-    "That welfare must have fallen in this setting",
+    "That welfare must have fallen",
     "That quantity cannot change",
     "The new equilibrium vs the old",
     "How fast prices adjust daily"
@@ -13169,7 +13169,7 @@
    "unitId": "models-optimisation-equilibrium",
    "question": "CORE and Varian differ mainly in this unit's material by:",
    "options": [
-    "Varian rejecting optimisation ideas in this setting",
+    "Varian rejecting optimisation ideas",
     "Sequencing and framing of the same template",
     "CORE using no models at all",
     "CORE rejecting equilibrium ideas"
@@ -13189,7 +13189,7 @@
    "question": "At an interior optimum with a smooth objective, a small reallocation must have:",
    "options": [
     "Marginal gain equal to marginal cost",
-    "Marginal gain above marginal cost in this setting",
+    "Marginal gain above marginal cost",
     "Marginal gain below marginal cost",
     "Zero total gain from the choice"
    ],
@@ -13208,7 +13208,7 @@
    "question": "Demand is Q=100-10P. At P=8, own-price elasticity equals:",
    "options": [
     "Minus a quarter there",
-    "Minus one at that point in this setting",
+    "Minus one at that point",
     "Minus ten at that point",
     "Minus four at that point"
    ],
@@ -13299,7 +13299,7 @@
    "unitId": "math-toolkit-functions-logs-elasticity",
    "question": "Which claim about an estimated elasticity is safest?",
    "options": [
-    "It needs no identification assumptions in this setting",
+    "It needs no identification assumptions",
     "It holds for any population studied",
     "It applies at the studied point, population and horizon",
     "It is a fixed trait of the good"
@@ -13371,7 +13371,7 @@
    "options": [
     "Strictly positive in value",
     "Equal to one in value",
-    "Negative in value in general",
+    "Negative in value",
     "Equal to zero in value"
    ],
    "correct": 3,
@@ -13407,7 +13407,7 @@
    "unitId": "math-toolkit-constrained-optimisation",
    "question": "The envelope theorem lets you ignore, when differentiating optimised value:",
    "options": [
-    "The constraint's shadow price in this setting",
+    "The constraint's shadow price",
     "Units of the value function",
     "Re-optimisation of choice variables",
     "The direct parameter effect"
@@ -13447,7 +13447,7 @@
    "options": [
     "Marginal abatement cost at the cap",
     "Total cost of the whole cap",
-    "Average damage from all emissions in this setting",
+    "Average damage from all emissions",
     "Price of carbon in any market"
    ],
    "correct": 0,
@@ -13486,7 +13486,7 @@
     "Marginal utility magnitudes"
    ],
    "correct": 3,
-   "explanation": "Monotone transforms preserve ranking, MRS, and choice, but rescale marginal utilities. That is why marginal utility size alone has no ordinal meaning.",
+   "explanation": "Strictly increasing transforms preserve ranking, MRS, and choice, but can rescale marginal utilities. That is why marginal utility size alone has no ordinal meaning.",
    "sourceRefs": [
     {
      "sourceId": "varian-intermediate-9e",
@@ -13543,7 +13543,7 @@
     "Income effects being exactly zero"
    ],
    "correct": 2,
-   "explanation": "Convexity bows curves inward and lowers MRS as x rises. Diminishing marginal utility is transform-dependent and not required.",
+   "explanation": "Convexity bows curves weakly inward and MRS does not rise as x rises; strict convexity makes it fall. Diminishing marginal utility is transform-dependent and not required.",
    "sourceRefs": [
     {
      "sourceId": "varian-intermediate-9e",
@@ -13578,7 +13578,7 @@
     "It makes MRS constant everywhere"
    ],
    "correct": 2,
-   "explanation": "Demand for x is independent of income at an interior optimum in the numeraire, simplifying surplus measures. MRS varies with x; it is not complements and budgets still bind.",
+   "explanation": "Demand for x is independent of income at an interior optimum in the numeraire, simplifying surplus measures. MRS is v'(x) and generally varies with x; it is not complements and budgets still bind.",
    "sourceRefs": [
     {
      "sourceId": "varian-intermediate-9e",
@@ -13645,7 +13645,7 @@
    "unitId": "consumer-choice-demand",
    "question": "Roy's identity recovers demand from derivatives of:",
    "options": [
-    "The expenditure function in this setting",
+    "The expenditure function",
     "The production function",
     "The budget line equation",
     "The indirect utility function"
@@ -13666,7 +13666,7 @@
    "options": [
     "An inferior good with strong income effect",
     "A normal good with weak substitution",
-    "A luxury good with high income elasticity in this setting",
+    "A luxury good with high income elasticity",
     "A complement with negative cross effect"
    ],
    "correct": 0,
@@ -13684,7 +13684,7 @@
    "question": "Shephard's lemma states Hicksian demand equals:",
    "options": [
     "Ratio of marginal utilities only",
-    "Income derivative of indirect utility in this setting",
+    "Income derivative of indirect utility",
     "Price derivative of expenditure function",
     "Slope of the budget line itself"
    ],
@@ -13704,7 +13704,7 @@
    "options": [
     "Aggregation across different consumers can break them",
     "Income effects vanish in aggregate always",
-    "Prices differ across consumers in one market in this setting",
+    "Prices differ across consumers in one market",
     "Demand curves slope upward in aggregate"
    ],
    "correct": 0,
@@ -13737,7 +13737,7 @@
    "unitId": "income-substitution-welfare",
    "question": "Compensating variation for a price rise answers:",
    "options": [
-    "Income change before change equal in utility terms in this setting",
+    "Income change before change equal in utility terms",
     "Income needed after change to restore original utility",
     "Area under Marshallian demand above new price",
     "Revenue collected by sellers after the change"
@@ -13758,7 +13758,7 @@
    "options": [
     "Income effects are absent (quasilinear)",
     "Budget shares are very large",
-    "Demand is perfectly inelastic always in this setting",
+    "Demand is perfectly inelastic always",
     "Prices change by large amounts"
    ],
    "correct": 0,
@@ -13832,7 +13832,7 @@
     "Prices stop changing over time",
     "Budget shares fall to zero then",
     "Substitution options expand over time",
-    "Income effects disappear over time in this setting"
+    "Income effects disappear over time"
    ],
    "correct": 2,
    "explanation": "More time allows finding substitutes and adjusting habits/capital, raising responsiveness. Income effects do not vanish in general.",
@@ -13866,7 +13866,7 @@
    "options": [
     "Understates true cost-of-living rise",
     "Measures quantity change instead",
-    "Equals true index exactly in general",
+    "Equals true index exactly",
     "Overstates true cost-of-living rise"
    ],
    "correct": 3,
@@ -13941,7 +13941,7 @@
    "question": "One national CPI may mismeasure a retiree household's inflation because:",
    "options": [
     "Inflation is identical for all",
-    "Indexes cannot include services in this setting",
+    "Indexes cannot include services",
     "Retirees face no prices at all",
     "Baskets differ across households"
    ],
@@ -13959,7 +13959,7 @@
    "unitId": "revealed-preference-index-numbers",
    "question": "Hedonic adjustment in a price index attempts to:",
    "options": [
-    "Convert prices to quantities directly in this setting",
+    "Convert prices to quantities directly",
     "Remove substitution from the basket",
     "Remove quality change from price change",
     "Freeze the basket forever in time"
@@ -14049,7 +14049,7 @@
    "question": "The independence axiom is challenged when:",
    "options": [
     "Lotteries have many outcomes",
-    "Probabilities fail to sum to one in this setting",
+    "Probabilities fail to sum to one",
     "Utility is concave over wealth",
     "Common mixture components flip rankings"
    ],
@@ -14070,7 +14070,7 @@
     "Agents are risk loving in wealth",
     "Any distribution of returns holds",
     "Returns are normal or utility quadratic",
-    "Probabilities are unknown to agents in this setting"
+    "Probabilities are unknown to agents"
    ],
    "correct": 2,
    "explanation": "Quadratic utility or normality makes mean and variance sufficient; otherwise higher moments matter.",
@@ -14084,7 +14084,7 @@
    "question": "Diversification reduces portfolio variance provided asset risks are:",
    "options": [
     "Identical in expected return",
-    "Perfectly positively correlated in this setting",
+    "Perfectly positively correlated",
     "Free of any systematic risk",
     "Imperfectly correlated with each other"
    ],
@@ -14120,7 +14120,7 @@
    "options": [
     "Where fixed cost is zero",
     "Maximum average total cost",
-    "Zero output level in general",
+    "Zero output level",
     "Minimum average total cost"
    ],
    "correct": 3,
@@ -14153,10 +14153,10 @@
    "unitId": "production-costs",
    "question": "Constant returns to scale with fixed setup cost implies average cost:",
    "options": [
-    "Rises with output in general",
+    "Rises with output",
     "Is independent of output",
     "Falls as fixed cost spreads",
-    "Equals marginal cost in general"
+    "Equals marginal cost"
    ],
    "correct": 2,
    "explanation": "Fixed-cost spreading lowers AC even though technology has constant returns; AC exceeds MC until setup cost vanishes per unit.",
@@ -14191,7 +14191,7 @@
     "Depreciation schedules for tax",
     "Opportunity cost of owner resources",
     "Revenue from selling output",
-    "Only cash expenses actually paid in this setting"
+    "Only cash expenses actually paid"
    ],
    "correct": 1,
    "explanation": "Economic cost counts forgone alternatives for owner time/capital; accounting cost records explicit expenses.",
@@ -14239,7 +14239,7 @@
    "unitId": "firm-supply-profit-maximisation",
    "question": "A firm shuts down in the short run when price is below:",
    "options": [
-    "Marginal cost at zero output in this setting",
+    "Marginal cost at zero output",
     "Average fixed cost level",
     "Minimum average variable cost",
     "Minimum average total cost"
@@ -14258,7 +14258,7 @@
    "unitId": "firm-supply-profit-maximisation",
    "question": "Producer surplus in the worked example equals:",
    "options": [
-    "240, equal to total revenue in this setting",
+    "240, equal to total revenue",
     "90, covering most fixed cost",
     "100, equal to fixed cost",
     "-10, equal to profit level"
@@ -14296,7 +14296,7 @@
    "unitId": "firm-supply-profit-maximisation",
    "question": "Increasing-cost industry long-run supply slopes up because expansion:",
    "options": [
-    "Lowers marginal product in general",
+    "Lowers marginal product",
     "Reduces demand for the product",
     "Raises fixed costs per firm",
     "Bids up specialised input prices"
@@ -14674,7 +14674,7 @@
     "Restricted quantity, DWL triangle",
     "Efficient quantity, surplus to firm",
     "Consumer surplus maximised fully",
-    "Price equal marginal cost in general"
+    "Price equal marginal cost"
    ],
    "correct": 1,
    "explanation": "Charging each buyer willingness to pay serves all units valued above MC, eliminating DWL but transferring all surplus.",
@@ -15036,7 +15036,7 @@
    "unitId": "asymmetric-information",
    "question": "Optimal contract with unobservable effort generally features:",
    "options": [
-    "Full insurance, flat pay in general",
+    "Full insurance, flat pay",
     "Pay partly tied to outcomes",
     "No participation constraint",
     "Zero risk for the agent"
@@ -15166,7 +15166,7 @@
     "Free of any frictions",
     "Monopsonistic within a range",
     "Perfectly elastic supply",
-    "Perfectly competitive in general"
+    "Perfectly competitive"
    ],
    "correct": 1,
    "explanation": "Under monopsony a floor up to competitive wage raises both pay and hiring; competitive model predicts employment fall.",
@@ -15316,7 +15316,7 @@
    "unitId": "general-equilibrium-arrow-debreu",
    "question": "Contract curve in Edgeworth box contains allocations that are:",
    "options": [
-    "Equal in both goods in general",
+    "Equal in both goods",
     "Endowment points only here",
     "Price-taking equilibria only",
     "Pareto optimal for two agents"
@@ -15614,7 +15614,7 @@
    "clarifying": [],
    "outline": [
     "Ordinal representations do not support gap comparisons",
-    "Monotone transforms change gaps without changing choice",
+    "Strictly increasing transforms can change gaps without changing choice",
     "Cardinal structure (e.g. expected utility) plus interpersonal criterion needed"
    ],
    "sources": [

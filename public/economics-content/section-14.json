@@ -657,7 +657,7 @@
      "One-year spot rate is 3.00% and two-year spot rate is 4.00%, annual compounding.",
      "No-arbitrage: (1.04)^2 = (1.03)(1+f), so 1+f = 1.0816/1.03 = 1.0501.",
      "The implied one-year forward rate for year two is about 5.01%.",
-     "Interpretation: 5.01% is the break-even future one-year rate, not a guaranteed forecast; it embeds any term premium."
+     "Interpretation: The 5.01% forward is the break-even future one-year rate, not a guaranteed forecast; its difference from the expected future one-year spot rate is that forward's own premium."
     ],
     "result": "Forward rate f ≈ 5.01%."
    },
@@ -10204,7 +10204,7 @@
     "That long bonds are riskless to hold"
    ],
    "correct": 0,
-   "explanation": "If forwards embed compensation for duration risk, they sit above expected future spot rates. Pure expectations predicts unbiased forwards.",
+   "explanation": "A positive forward premium places the forward above the expected future spot rate; persistent overprediction supports that interpretation, subject to expectation errors and sample uncertainty. Pure expectations predicts unbiased forwards.",
    "sourceRefs": [
     {
      "sourceId": "fabozzi9",
@@ -10242,7 +10242,7 @@
     "A forecast of the bond's holding return"
    ],
    "correct": 2,
-   "explanation": "Yield to maturity is defined from that bond's own price; using it to discount different cash flows misprices them when the curve is not flat.",
+   "explanation": "Yield to maturity is defined from that bond's own price; using it to discount different cash flows can misprice them when the curve is not flat.",
    "sourceRefs": [
     {
      "sourceId": "fabozzi9",

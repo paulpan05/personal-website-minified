@@ -4434,7 +4434,7 @@
    "accelerated": false,
    "entry": {
     "why": "Eligibility cutoffs — test scores, income thresholds, age rules — create near-experiments: units just above and below a cutoff are comparable except for treatment IF potential outcomes evolve continuously through the cutoff and nothing else changes there — comparability is an assumption to defend, not a gift of the cutoff.",
-    "plainAnswer": "Regression discontinuity uses a cutoff (a test score, an income threshold) that determines treatment: IF units just either side are comparable (potential outcomes continuous through the cutoff, nothing else changing there), a jump in outcomes at the cutoff, beyond any smooth trend, is attributed to treatment locally.",
+    "plainAnswer": "Regression discontinuity uses a cutoff (a test score, an income threshold) that determines eligibility: IF units just either side are comparable (potential outcomes continuous through the cutoff, nothing else changing there), a jump in outcomes at the cutoff, beyond any smooth trend, is attributed to treatment locally.",
     "canSay": [
      "State the continuity assumption and the local estimand of an RDD.",
      "Distinguish sharp from fuzzy designs and their estimators.",
@@ -4451,7 +4451,7 @@
      "heading": "Design and identification",
      "bullets": [
       {
-       "text": "A running variable X with cutoff c assigns treatment when X crosses c; units just either side are assumed comparable in potential outcomes.",
+       "text": "A running variable X with cutoff c assigns eligibility Z=1{X>=c} when X crosses c (in a sharp design treatment D equals Z; in a fuzzy design receipt differs); units just either side are assumed comparable in potential outcomes.",
        "sourceRefs": [
         {
          "sourceId": "angrist-pischke-2009",
@@ -4478,7 +4478,7 @@
        ]
       },
       {
-       "text": "Manipulation — units precisely sorting around the cutoff, such as retaking tests or misreporting income — breaks comparability and is the central design threat.",
+       "text": "Manipulation — units precisely sorting around the cutoff, such as retaking tests or misreporting income — can break comparability and is a central design threat to investigate.",
        "sourceRefs": [
         {
          "sourceId": "cunningham-2021",
@@ -4492,7 +4492,7 @@
      "heading": "Sharp and fuzzy designs",
      "bullets": [
       {
-       "text": "Sharp RDD: treatment probability jumps from 0 to 1 at c; the effect is the outcome jump at the cutoff.",
+       "text": "Sharp RDD: treatment probability jumps from 0 to 1 at c; under continuity of potential outcomes and nothing else changing at c, the effect at the cutoff is the outcome jump there.",
        "sourceRefs": [
         {
          "sourceId": "angrist-pischke-2009",
@@ -4501,7 +4501,7 @@
        ]
       },
       {
-       "text": "Fuzzy RDD: treatment probability jumps by less than one; the effect is the outcome jump divided by the treatment-probability jump, an IV/Wald estimand for compliers at the cutoff.",
+       "text": "Fuzzy RDD: treatment probability jumps by less than one; under continuity, exclusion, monotonicity and a nonzero first stage, the outcome jump divided by the treatment-probability jump is an IV/Wald estimand for compliers at the cutoff.",
        "sourceRefs": [
         {
          "sourceId": "cunningham-2021",
@@ -4601,7 +4601,7 @@
        ]
       },
       {
-       "text": "Multiple cutoffs or running variables generalise the design, but each margin identifies its own local effect for its own marginal population.",
+       "text": "Multiple cutoffs or running variables generalise the design, but each margin, under its identification assumptions, identifies its own local effect for its own marginal population.",
        "synthesis": {
         "justification": "Synthesis: extension noted for completeness; core design follows Angrist and Pischke and Cunningham chapters cited above."
        }
@@ -4611,7 +4611,7 @@
    ],
    "notes": [
     {
-     "text": "A running variable X with cutoff c assigns treatment when X crosses c; units just either side are assumed comparable in potential outcomes.",
+     "text": "A running variable X with cutoff c assigns eligibility Z=1{X>=c} when X crosses c (in a sharp design treatment D equals Z; in a fuzzy design receipt differs); units just either side are assumed comparable in potential outcomes.",
      "sourceRefs": [
       {
        "sourceId": "angrist-pischke-2009",
@@ -4638,7 +4638,7 @@
      ]
     },
     {
-     "text": "Manipulation — units precisely sorting around the cutoff, such as retaking tests or misreporting income — breaks comparability and is the central design threat.",
+     "text": "Manipulation — units precisely sorting around the cutoff, such as retaking tests or misreporting income — can break comparability and is a central design threat to investigate.",
      "sourceRefs": [
       {
        "sourceId": "cunningham-2021",
@@ -4647,7 +4647,7 @@
      ]
     },
     {
-     "text": "Sharp RDD: treatment probability jumps from 0 to 1 at c; the effect is the outcome jump at the cutoff.",
+     "text": "Sharp RDD: treatment probability jumps from 0 to 1 at c; under continuity of potential outcomes and nothing else changing at c, the effect at the cutoff is the outcome jump there.",
      "sourceRefs": [
       {
        "sourceId": "angrist-pischke-2009",
@@ -4656,7 +4656,7 @@
      ]
     },
     {
-     "text": "Fuzzy RDD: treatment probability jumps by less than one; the effect is the outcome jump divided by the treatment-probability jump, an IV/Wald estimand for compliers at the cutoff.",
+     "text": "Fuzzy RDD: treatment probability jumps by less than one; under continuity, exclusion, monotonicity and a nonzero first stage, the outcome jump divided by the treatment-probability jump is an IV/Wald estimand for compliers at the cutoff.",
      "sourceRefs": [
       {
        "sourceId": "cunningham-2021",
@@ -4746,7 +4746,7 @@
      ]
     },
     {
-     "text": "Multiple cutoffs or running variables generalise the design, but each margin identifies its own local effect for its own marginal population.",
+     "text": "Multiple cutoffs or running variables generalise the design, but each margin, under its identification assumptions, identifies its own local effect for its own marginal population.",
      "synthesis": {
       "justification": "Synthesis: extension noted for completeness; core design follows Angrist and Pischke and Cunningham chapters cited above."
      }
@@ -4760,7 +4760,7 @@
      }
     },
     {
-     "text": "Local effects are credible and may be exactly the policy margin, or may miss the population of interest.",
+     "text": "Valid RDDs can provide credible local effects that may be exactly the policy margin, or may miss the population of interest.",
      "synthesis": {
       "justification": "Original synthesis of the trade-offs in unit 3.10 (Regression discontinuity), drawn from its cited reading."
      }
@@ -4812,7 +4812,7 @@
     {
      "tex": "Y_i=\\alpha+\\tau D_i+\\beta_1(X_i-c)+\\beta_2D_i(X_i-c)+\\varepsilon_i,\\quad |X_i-c|<h",
      "spoken": "y equals alpha plus tau D plus separate slopes in centred X either side, within bandwidth h",
-     "meaning": "Local linear specification."
+     "meaning": "Local linear specification in cutoff-side assignment Z (D=Z in the sharp case; fuzzy designs estimate outcome and treatment jumps separately or use local IV)."
     }
    ],
    "figure": {
@@ -4863,7 +4863,7 @@
      "At an income cutoff, programme take-up jumps from 10 to 60 percent: first-stage jump 0.50.",
      "Mean outcomes jump by 1.5 units at the cutoff.",
      "Fuzzy estimate = 1.5 / 0.50 = 3.0 units.",
-     "Interpretation: effect for compliers at the cutoff induced into the programme by eligibility."
+     "Interpretation: under continuity, exclusion, monotonicity and a nonzero first stage, the effect for compliers at the cutoff induced into the programme by eligibility."
     ],
     "result": "Fuzzy RDD is IV at a threshold: scale the outcome jump by the take-up jump, and keep the local interpretation."
    },
@@ -7730,7 +7730,7 @@
    "id": "regression-discontinuity-c5",
    "unitId": "regression-discontinuity",
    "front": "Density test checks what?",
-   "back": "Bunching or gaps in the running variable at the cutoff, signalling precise manipulation.",
+   "back": "Bunching or gaps in the running variable at the cutoff, suggesting possible precise manipulation, warranting investigation.",
    "sourceRefs": [
     {
      "sourceId": "angrist-pischke-2009",
@@ -7742,7 +7742,7 @@
    "id": "regression-discontinuity-c6",
    "unitId": "regression-discontinuity",
    "front": "Bandwidth trade-off?",
-   "back": "Narrower: less bias, more variance. Wider: reverse, with stronger functional-form reliance.",
+   "back": "Narrower: generally less bias, more variance. Wider: reverse, with stronger functional-form reliance.",
    "sourceRefs": [
     {
      "sourceId": "cunningham-2021",
@@ -7754,7 +7754,7 @@
    "id": "regression-discontinuity-c7",
    "unitId": "regression-discontinuity",
    "front": "Covariate smoothness checks show what?",
-   "back": "Predetermined covariates jumping at c signal sorting or bundled policies.",
+   "back": "Predetermined covariates jumping at c signal composition change or sorting; a simultaneous policy can threaten exclusion even with smooth covariates.",
    "sourceRefs": [
     {
      "sourceId": "cunningham-2021",
@@ -9200,7 +9200,7 @@
     "0.8, the product of the two jumps"
    ],
    "correct": 1,
-   "explanation": "Fuzzy RDD divides outcome jump by take-up jump: 2.0/0.40=5.0, a complier effect at the cutoff.",
+   "explanation": "Fuzzy RDD divides outcome jump by take-up jump: 2.0/0.40=5.0, which under continuity, exclusion, monotonicity and a nonzero first stage is a complier effect at the cutoff.",
    "sourceRefs": [
     {
      "sourceId": "cunningham-2021",
@@ -9230,7 +9230,7 @@
   {
    "id": "regression-discontinuity-q3",
    "unitId": "regression-discontinuity",
-   "question": "An RDD estimate at a scholarship test-score cutoff describes, without more assumptions:",
+   "question": "In a valid sharp RDD at a scholarship test-score cutoff, the identified effect, without additional extrapolation assumptions, is:",
    "options": [
     "average effects among scholarship holders",
     "effects for all students in the system",
@@ -9460,7 +9460,7 @@
    "unitId": "time-series-forecasting",
    "question": "Failing to reject a Dickey-Fuller unit-root null establishes that:",
    "options": [
-    "the series is trend-stationary for sure",
+    "the series is trend-stationary",
     "evidence is weak; near-unit roots fit too",
     "differencing is certainly unnecessary now",
     "the series definitely has a unit root"

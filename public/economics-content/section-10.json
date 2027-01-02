@@ -4503,7 +4503,7 @@
    "accelerated": true,
    "entry": {
     "why": "Housing is the largest expense for many households, and in high-demand cities limited building can restrict growth; in low-demand or shrinking cities it does not bind in the same way. Land economics, zoning incidence and rent-control evidence by design are where spatial equilibrium meets policy most consequentially.",
-    "plainAnswer": "Land near productive centers is valuable because access is valuable, so in the simplified single-centre city model, rents fall with distance to compensate households for rising transport costs (multiple centres and amenities can change the gradient), until bid rent reaches the agricultural rent at the city fringe. Restricting building where demand is high raises prices and transfers wealth to incumbent owners. Rent control protects sitting tenants and, depending on design, discourages maintenance and new supply; the design details decide the size of each effect.",
+    "plainAnswer": "Land near productive centers is valuable because access is valuable, so in the simplified single-centre city model, rents fall with distance to compensate households for rising transport costs (multiple centres and amenities can change the gradient), until bid rent reaches the agricultural rent at the city fringe. Restricting building where demand is high raises prices and can raise the scarcity value of existing housing while reducing some development rights. Rent control protects sitting tenants and, depending on design, discourages maintenance and new supply; the design details decide the size of each effect.",
     "canSay": [
      "Derive the bid-rent gradient from commuting costs and land substitution.",
      "Trace zoning incidence: who gains and who loses when supply is restricted in high-demand places.",
@@ -4571,7 +4571,7 @@
        ]
       },
       {
-       "text": "Restricting supply in high-productivity places imposes costs beyond the city: workers who would move to higher-productivity jobs cannot, lowering aggregate output as well as raising local rents. The excluded households are invisible in local politics.",
+       "text": "Restricting supply in high-productivity places imposes costs beyond the city: workers who would be more productive in those jobs cannot move, which can lower aggregate output as well as raising local rents. The excluded households are invisible in local politics.",
        "sourceRefs": [
         {
          "sourceId": "osullivan-urban-economics-9e",
@@ -4644,7 +4644,7 @@
      "heading": "Housing policy margins compared",
      "bullets": [
       {
-       "text": "Supply expansion, demand subsidies and tenant protection act on different margins: building lowers market rents broadly but slowly, subsidies help recipients and partly capitalize into rents where supply is inelastic, protection helps incumbents at entrants' expense.",
+       "text": "Supply expansion, demand subsidies and tenant protection act on different margins: building lowers market rents broadly but slowly, subsidies help recipients and partly capitalize into rents where supply is inelastic, protection can benefit covered incumbents while imposing costs on entrants, depending on design and supply responses.",
        "sourceRefs": [
         {
          "sourceId": "osullivan-urban-economics-9e",
@@ -4729,7 +4729,7 @@
      ]
     },
     {
-     "text": "Restricting supply in high-productivity places imposes costs beyond the city: workers who would move to higher-productivity jobs cannot, lowering aggregate output as well as raising local rents. The excluded households are invisible in local politics.",
+     "text": "Restricting supply in high-productivity places imposes costs beyond the city: workers who would be more productive in those jobs cannot move, which can lower aggregate output as well as raising local rents. The excluded households are invisible in local politics.",
      "sourceRefs": [
       {
        "sourceId": "osullivan-urban-economics-9e",
@@ -4792,7 +4792,7 @@
      ]
     },
     {
-     "text": "Supply expansion, demand subsidies and tenant protection act on different margins: building lowers market rents broadly but slowly, subsidies help recipients and partly capitalize into rents where supply is inelastic, protection helps incumbents at entrants' expense.",
+     "text": "Supply expansion, demand subsidies and tenant protection act on different margins: building lowers market rents broadly but slowly, subsidies help recipients and partly capitalize into rents where supply is inelastic, protection can benefit covered incumbents while imposing costs on entrants, depending on design and supply responses.",
      "sourceRefs": [
       {
        "sourceId": "osullivan-urban-economics-9e",
@@ -4888,7 +4888,7 @@
     {
      "tex": "\\text{Excess demand at ceiling}=D(\\bar r)-S(\\bar r)>0",
      "spoken": "demand minus supply at the controlled rent",
-     "meaning": "Queues and misallocation scale with the gap between ceiling and market rent."
+     "meaning": "A binding ceiling creates excess demand in the model; queues, misallocation and maintenance responses depend on rationing, regulation and enforcement."
     }
    ],
    "figure": {
@@ -4996,7 +4996,7 @@
      "assessedBy": "10.9-quiz-3"
     },
     {
-     "claim": "Restricting housing in high-productivity cities lowers aggregate output by:",
+     "claim": "Restricting housing in high-productivity cities can lower aggregate output through which mechanism?",
      "assessedBy": "10.9-quiz-4"
     },
     {
@@ -6888,7 +6888,7 @@
    "id": "housing-land-zoning-rent-control-10.9-card-4",
    "unitId": "housing-land-zoning-rent-control",
    "front": "Who gains and loses from supply restriction in productive places?",
-   "back": "Incumbent owners gain scarcity value; renters, entrants and aggregate productivity lose.",
+   "back": "Owners of existing housing can gain scarcity value, some development rights lose value, and renters and entrants lose.",
    "sourceRefs": [
     {
      "sourceId": "osullivan-urban-economics-9e",
@@ -6912,7 +6912,7 @@
    "id": "housing-land-zoning-rent-control-10.9-card-6",
    "unitId": "housing-land-zoning-rent-control",
    "front": "What evidence pattern matches rent-control design logic?",
-   "back": "Sitting tenants gain stability, mobility falls, and supply or maintenance effects grow with coverage and horizon.",
+   "back": "In the cited San Francisco study, covered tenants gained stability and mobility fell; supply and maintenance responses depend on coverage, vacancy rules, exemptions, enforcement and horizon.",
    "sourceRefs": [
     {
      "sourceId": "osullivan-urban-economics-9e",
@@ -8033,11 +8033,11 @@
    "options": [
     "Excess supply of rental units at the ceiling",
     "Immediate construction of many new units",
-    "Excess demand, queues and maintenance pressure",
+    "Excess demand, potentially producing queues and maintenance pressure",
     "Perfect allocation to highest-value tenants"
    ],
    "correct": 2,
-   "explanation": "Price ceilings create shortages and quality margins.",
+   "explanation": "A binding price ceiling creates excess demand; rationing and quality responses depend on design and enforcement.",
    "sourceRefs": [
     {
      "sourceId": "osullivan-urban-economics-9e",
@@ -8086,15 +8086,15 @@
   {
    "id": "housing-land-zoning-rent-control-10.9-quiz-4",
    "unitId": "housing-land-zoning-rent-control",
-   "question": "Restricting housing in high-productivity cities lowers aggregate output by:",
+   "question": "Restricting housing in high-productivity cities can lower aggregate output through which mechanism?",
    "options": [
-    "Forcing workers into lower-productivity places",
+    "Preventing workers from accessing jobs where they would be more productive",
     "Raising measured GDP through higher rents",
     "Increasing labor mobility between regions",
     "Reducing congestion everywhere at once"
    ],
    "correct": 0,
-   "explanation": "Excluded workers cannot take higher-productivity jobs.",
+   "explanation": "Excluded workers cannot access jobs where they would be more productive; the net effect also depends on congestion, externalities and alternative employment.",
    "sourceRefs": [
     {
      "sourceId": "osullivan-urban-economics-9e",

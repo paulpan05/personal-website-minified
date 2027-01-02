@@ -4670,7 +4670,7 @@
      "assessedBy": "12.9-q1"
     },
     {
-     "claim": "Buyback EPS accretion proves value creation only if:",
+     "claim": "Ignoring taxes and frictions, a buyback raises per-share value for continuing shareholders when:",
      "assessedBy": "12.9-q2"
     },
     {
@@ -4678,7 +4678,7 @@
      "assessedBy": "12.9-q3"
     },
     {
-     "claim": "Taxable investors often prefer buybacks where:",
+     "claim": "Taxable investors often prefer buybacks, other tax conditions equal, where:",
      "assessedBy": "12.9-q4"
     },
     {
@@ -9658,12 +9658,12 @@
   {
    "id": "payout-policy-12.9-q4",
    "unitId": "payout-policy",
-   "question": "Taxable investors often prefer buybacks where:",
+   "question": "Taxable investors often prefer buybacks, other tax conditions equal, where:",
    "options": [
     "Their tax status makes payout form irrelevant",
     "Dividends are tax-exempt and gains are taxed heavily",
     "Capital gains taxed later than dividends",
-    "Buybacks are legally required to be tax-free"
+    "Realised capital gains face higher effective taxation than dividends"
    ],
    "correct": 2,
    "explanation": "Relative tax timing/rates drive the preference; regime must be stated.",
