@@ -183,7 +183,7 @@
      "spec": "Text-only image study — no image is reproduced on this page. HABS measured drawing set for a dwelling, plan and section on one sheet Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "evidence",
      "altDraft": "No image is shown for this study. HABS measured drawing set for a dwelling, plan and section on one sheet.",
-     "captionDraft": "",
+     "captionDraft": "HABS measured drawing set for a dwelling, plan and section on one sheet.",
      "imageQuery": "Library of Congress HABS dwelling measured drawing plan section"
     },
     {
@@ -1193,7 +1193,7 @@
      "spec": "Text-only image study — no image is reproduced on this page. Historic photograph of adobe or earth dwellings with replastered walls Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "evidence",
      "altDraft": "No image is shown for this study. Historic photograph of adobe or earth dwellings with replastered walls.",
-     "captionDraft": "",
+     "captionDraft": "Historic photograph of adobe or earth dwellings with replastered walls.",
      "imageQuery": "Library of Congress adobe dwelling photograph public domain"
     },
     {
@@ -1201,7 +1201,7 @@
      "spec": "Text-only image study — no image is reproduced on this page. Met Open Access photograph or screen element from a Pacific house Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "evidence",
      "altDraft": "No image is shown for this study. Met Open Access photograph or screen element from a Pacific house.",
-     "captionDraft": "",
+     "captionDraft": "Met Open Access photograph or screen element from a Pacific house.",
      "imageQuery": "Met Museum open access Samoa fale screen"
     }
    ],
@@ -2216,7 +2216,7 @@
      "spec": "Text-only image study — no image is reproduced on this page. Excavated street and drains at an Indus site, archival photograph Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "evidence",
      "altDraft": "No image is shown for this study. Excavated street and drains at an Indus site, archival photograph.",
-     "captionDraft": "",
+     "captionDraft": "Excavated street and drains at an Indus site, archival photograph.",
      "imageQuery": "Met Museum open access Indus Mohenjo-daro photograph"
     },
     {
@@ -2224,7 +2224,7 @@
      "spec": "Text-only image study — no image is reproduced on this page. Egyptian workers' village houses or temple court, archival photograph Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "evidence",
      "altDraft": "No image is shown for this study. Egyptian workers' village houses or temple court, archival photograph.",
-     "captionDraft": "",
+     "captionDraft": "Egyptian workers' village houses or temple court, archival photograph.",
      "imageQuery": "Library of Congress Egypt temple workers village photograph"
     }
    ],
@@ -4306,7 +4306,7 @@
      "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "evidence",
      "altDraft": "No image is shown for this study.",
-     "captionDraft": "",
+     "captionDraft": "Text-only study for South and Southeast Asian Architecture: described in the lesson, no image shown.",
      "imageQuery": "Met Museum open access Angkor Borobudur photograph"
     },
     {
@@ -4314,7 +4314,7 @@
      "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "evidence",
      "altDraft": "No image is shown for this study.",
-     "captionDraft": "",
+     "captionDraft": "Text-only study for South and Southeast Asian Architecture: described in the lesson, no image shown.",
      "imageQuery": "stepwell Gujarat photograph creative commons"
     }
    ],
@@ -5342,7 +5342,7 @@
      "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "evidence",
      "altDraft": "No image is shown for this study.",
-     "captionDraft": "",
+     "captionDraft": "Text-only study for East Asian Architecture and Gardens: described in the lesson, no image shown.",
      "imageQuery": "dougong bracket temple photograph creative commons"
     }
    ],
@@ -6369,7 +6369,7 @@
      "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "evidence",
      "altDraft": "No image is shown for this study.",
-     "captionDraft": "",
+     "captionDraft": "Text-only study for Islamic Architecture and Cities: described in the lesson, no image shown.",
      "imageQuery": "suq market street photograph creative commons"
     }
    ],
@@ -7398,7 +7398,7 @@
      "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "evidence",
      "altDraft": "No image is shown for this study.",
-     "captionDraft": "",
+     "captionDraft": "Text-only study for Byzantine and Medieval European Architecture: described in the lesson, no image shown.",
      "imageQuery": "medieval timber framed houses photograph creative commons"
     }
    ],
@@ -8429,7 +8429,7 @@
      "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "evidence",
      "altDraft": "No image is shown for this study.",
-     "captionDraft": "",
+     "captionDraft": "Text-only study for Indigenous Americas, Africa and Oceania: described in the lesson, no image shown.",
      "imageQuery": "Library of Congress Pueblo architecture photograph"
     },
     {
@@ -8437,7 +8437,7 @@
      "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "evidence",
      "altDraft": "No image is shown for this study.",
-     "captionDraft": "",
+     "captionDraft": "Text-only study for Indigenous Americas, Africa and Oceania: described in the lesson, no image shown.",
      "imageQuery": "Great Zimbabwe stone enclosure photograph creative commons"
     }
    ],
@@ -9455,7 +9455,7 @@
      "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "evidence",
      "altDraft": "No image is shown for this study.",
-     "captionDraft": "",
+     "captionDraft": "Text-only study for Early Modern Empires: Renaissance to Mughal and Ottoman: described in the lesson, no image shown.",
      "imageQuery": "Met Museum open access Isfahan Ottoman architecture"
     },
     {
@@ -10488,7 +10488,7 @@
      "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "evidence",
      "altDraft": "No image is shown for this study.",
-     "captionDraft": "",
+     "captionDraft": "Text-only study for Industrialization, Colonial Cities and the 19th Century: described in the lesson, no image shown.",
      "imageQuery": "public baths market hall nineteenth century photograph archive"
     }
    ],
@@ -11516,7 +11516,7 @@
      "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "evidence",
      "altDraft": "No image is shown for this study.",
-     "captionDraft": "",
+     "captionDraft": "Text-only study for Modernism and Mass Housing, Globally: described in the lesson, no image shown.",
      "imageQuery": "Library of Congress public housing estate photograph"
     },
     {
@@ -11524,7 +11524,7 @@
      "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "evidence",
      "altDraft": "No image is shown for this study.",
-     "captionDraft": "",
+     "captionDraft": "Text-only study for Modernism and Mass Housing, Globally: described in the lesson, no image shown.",
      "imageQuery": "tropical modernism school West Africa photograph creative commons"
     }
    ],
@@ -12529,7 +12529,7 @@
      "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "evidence",
      "altDraft": "No image is shown for this study.",
-     "captionDraft": "",
+     "captionDraft": "Text-only study for Postwar to Contemporary Architecture: described in the lesson, no image shown.",
      "imageQuery": "contemporary earth school architecture photograph creative commons"
     },
     {
@@ -12537,7 +12537,7 @@
      "spec": "Text-only image study — no image is reproduced on this page. HABS or archival photograph of postwar housing or university building Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "evidence",
      "altDraft": "No image is shown for this study. HABS or archival photograph of postwar housing or university building.",
-     "captionDraft": "",
+     "captionDraft": "HABS or archival photograph of postwar housing or university building.",
      "imageQuery": "Library of Congress postwar housing university photograph"
     }
    ],
@@ -13556,7 +13556,7 @@
      "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "evidence",
      "altDraft": "No image is shown for this study.",
-     "captionDraft": "",
+     "captionDraft": "Text-only study for Conservation, Adaptive Reuse and Sustainable Cities: described in the lesson, no image shown.",
      "imageQuery": "adaptive reuse warehouse housing photograph creative commons"
     },
     {
@@ -13564,7 +13564,7 @@
      "spec": "Text-only image study — no image is reproduced on this page.  Use this description with the study text. If you look the subject up, use a museum or holder record, name the specific work, maker, date, and holder you found, and do not treat a generic web image as the work described here.",
      "role": "evidence",
      "altDraft": "No image is shown for this study.",
-     "captionDraft": "",
+     "captionDraft": "Text-only study for Conservation, Adaptive Reuse and Sustainable Cities: described in the lesson, no image shown.",
      "imageQuery": "earth building replastering heritage photograph archive"
     }
    ],

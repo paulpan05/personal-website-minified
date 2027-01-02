@@ -15993,7 +15993,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
  {
   "unitId": "reading-buildings-plan-section-elevation",
   "sectionSlug": "architecture-built-environment",
-  "sourceHash": "62923b831d88be163d698731d87b6235",
+  "sourceHash": "feee0223c5e81a61cc456c1f6841e15b",
   "tiers": {
    "short": {
     "durationSec": 312,
@@ -16152,7 +16152,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
  {
   "unitId": "vernacular-building-climate-materials",
   "sectionSlug": "architecture-built-environment",
-  "sourceHash": "45ae212314139462977ae9dc30e0c836",
+  "sourceHash": "2737c447bf1b0dd2665b26259f24014f",
   "tiers": {
    "short": {
     "durationSec": 322,
@@ -16311,7 +16311,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
  {
   "unitId": "early-cities-sacred-architecture",
   "sectionSlug": "architecture-built-environment",
-  "sourceHash": "aa72442dc524754cf9cd236013d2e542",
+  "sourceHash": "1f9cd47f0465c24f90d616f9c515d501",
   "tiers": {
    "short": {
     "durationSec": 336,
@@ -16633,7 +16633,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
  {
   "unitId": "south-southeast-asian-architecture",
   "sectionSlug": "architecture-built-environment",
-  "sourceHash": "85e511dbd316d0414d0130dadd94c334",
+  "sourceHash": "15f7206714874af66cc127d69666926a",
   "tiers": {
    "short": {
     "durationSec": 336,
@@ -16792,7 +16792,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
  {
   "unitId": "east-asian-architecture-gardens",
   "sectionSlug": "architecture-built-environment",
-  "sourceHash": "88f2d9ce974b0b12a72ee2d66c78444a",
+  "sourceHash": "ac262f1dc3ef1e0cd4f35d5d64cac680",
   "tiers": {
    "short": {
     "durationSec": 323,
@@ -16951,7 +16951,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
  {
   "unitId": "islamic-architecture-cities",
   "sectionSlug": "architecture-built-environment",
-  "sourceHash": "7eeb5cea83c6ebe5bab72fd1af244559",
+  "sourceHash": "988dc2e098a8d402ca8f70b8281bff0f",
   "tiers": {
    "short": {
     "durationSec": 343,
@@ -17110,7 +17110,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
  {
   "unitId": "byzantine-medieval-european-architecture",
   "sectionSlug": "architecture-built-environment",
-  "sourceHash": "54c861b2322635b3e276766b608cbdd6",
+  "sourceHash": "1de54c2f02c98902005cd919b883b902",
   "tiers": {
    "short": {
     "durationSec": 355,
@@ -17269,7 +17269,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
  {
   "unitId": "indigenous-americas-africa-oceania",
   "sectionSlug": "architecture-built-environment",
-  "sourceHash": "37fbbf20e4a550d9e8f80996b27471e6",
+  "sourceHash": "07d1bbc9b9c59d31d7e1e27663279c85",
   "tiers": {
    "short": {
     "durationSec": 350,
@@ -17428,7 +17428,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
  {
   "unitId": "early-modern-empires-renaissance-mughal-ottoman",
   "sectionSlug": "architecture-built-environment",
-  "sourceHash": "28a32620f2509518384d320d4351ee7a",
+  "sourceHash": "ab630e317764c138b3a70bbc35741f7a",
   "tiers": {
    "short": {
     "durationSec": 349,
@@ -17587,7 +17587,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
  {
   "unitId": "industrialization-colonial-cities-19th-century",
   "sectionSlug": "architecture-built-environment",
-  "sourceHash": "0974ff68fcf002b6f7d3f1ca6467bc4c",
+  "sourceHash": "183eee02da6324463cbe97bc521dc900",
   "tiers": {
    "short": {
     "durationSec": 332,
@@ -17746,7 +17746,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
  {
   "unitId": "modernism-mass-housing-globally",
   "sectionSlug": "architecture-built-environment",
-  "sourceHash": "c709e0040f6353294204c166087ea169",
+  "sourceHash": "ea457ca21a84f30c44f5db5150042bd8",
   "tiers": {
    "short": {
     "durationSec": 337,
@@ -17905,7 +17905,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
  {
   "unitId": "postwar-contemporary-architecture",
   "sectionSlug": "architecture-built-environment",
-  "sourceHash": "cccdcea586335bac28cf147d0816c87c",
+  "sourceHash": "c3ffa9c3ea83f043d532f8d5efc0bb0b",
   "tiers": {
    "short": {
     "durationSec": 338,
@@ -18064,7 +18064,7 @@ export const ART_LECTURE_MANIFEST_DATA: ArtLectureEntry[] = [
  {
   "unitId": "conservation-adaptive-reuse-sustainable-cities",
   "sectionSlug": "architecture-built-environment",
-  "sourceHash": "ede74117639366f3679da64928cd0832",
+  "sourceHash": "8a7c38047ac0c4a89f95a056333e0fc7",
   "tiers": {
    "short": {
     "durationSec": 336,

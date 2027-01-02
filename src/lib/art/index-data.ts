@@ -3109,7 +3109,7 @@ export const ART_UNIT_INDEX: ArtUnitMeta[] = [
 /** Content pin for public/art-content/*.json (see content-store.ts). */
 export const ART_CONTENT_PIN: ContentPin = {
  "surface": "art",
- "version": "111b507ba864130f",
+ "version": "c82e1a888f927a7e",
  "counts": {
   "sections": 13,
   "units": 184,
@@ -3153,8 +3153,8 @@ export const ART_CONTENT_PIN: ContentPin = {
    "units": 16
   },
   "section-08": {
-   "sha256": "ec88622521e4c65baceb77c116cd603101b283a8b82619bb9eee84358e37f398",
-   "bytes": 921850,
+   "sha256": "c08f95c52cf661e28a1124a9b747465cf3380ed4d944a7d1ae645bb76d55e9ef",
+   "bytes": 923717,
    "units": 14
   },
   "section-09": {
