@@ -14,7 +14,7 @@
    "entry": {
     "invitation": "Before criticism had schools, theorists in Greece, Rome, India, and China asked what poems and plays do to the people who hear them.",
     "whyItMatters": "These earliest accounts still supply the vocabulary later theory argues with: imitation, emotion, taste, and pattern. Seeing them side by side prevents any one tradition from looking like the natural definition of literature.",
-    "shortAnswer": "Aristotle treats tragedy as mimesis, an imitation of an action, whose plot arouses pity and fear and clarifies them, an effect often called catharsis. Horace asks poetry to teach and delight together, while Longinus praises the sublime, language that lifts a reader beyond ordinary feeling. Bharata's Natyasastra, a Sanskrit treatise on theatre, instead analyses rasa: the tasted emotional flavour a performance produces in a prepared spectator through gesture, situation, and expression. Liu Xie, writing in China, grounds writing in wen, pattern, linking literary form to patterns in nature and to moral and cosmic order. None is simply an early version of another. Each notices a different thing: plot structure, social use, transport, cultivated feeling, or patterned form. Comparing them shows that 'effect on an audience' can mean instruction, release, ecstasy, savouring, or attunement, depending on the theory.",
+    "shortAnswer": "Aristotle treats tragedy as mimesis, an imitation of an action, whose plot works through pity and fear to an effect Aristotle calls catharsis — rendered 'proper purgation' by Butcher, but also read as purification or clarification, with no settled equivalent. Horace asks poetry to teach and delight together, while Longinus praises the sublime, language that lifts a reader beyond ordinary feeling. Bharata's Natyasastra, a Sanskrit treatise on theatre, instead analyses rasa: the tasted emotional flavour a performance produces in a prepared spectator through gesture, situation, and expression. Liu Xie, writing in China, grounds writing in wen, pattern, linking literary form to patterns in nature and to moral and cosmic order. None is simply an early version of another. Each notices a different thing: plot structure, social use, transport, cultivated feeling, or patterned form. Comparing them shows that 'effect on an audience' can mean instruction, release, ecstasy, savouring, or attunement, depending on the theory.",
     "canSay": [
      "Aristotle makes plot, not character or verse, tragedy's organising principle.",
      "Rasa names an aesthetic flavour tasted by spectators, not a character's raw emotion.",
@@ -27,15 +27,15 @@
     "sixtySeconds": "Aristotle asks how a plot imitates action and moves pity and fear. Bharata asks how performance lets a spectator taste rasa, a refined emotional flavour. Liu Xie asks how writing's pattern, wen, answers pattern in the world."
    },
    "primary": {
-    "work": "Aristotle, Poetics (trans. S. H. Butcher, 1895); Horace, Ars Poetica (trans. Christopher Smart, 1757); Longinus, On the Sublime (trans. William Smith, 1739); Bharata, Natyasastra ch. 6 on rasa, as excerpted and translated in Sheldon Pollock, ed., A Rasa Reader (in copyright, assigned not reproduced), with Manomohan Ghosh's full translation for reference; Liu Xie, Wenxin diaolong (trans. Vincent Yu-chung Shih, in copyright, assigned not reproduced)",
-    "edition": "Butcher's Poetics (1895), Smart's Horace, and Smith's Longinus, all public domain; Ghosh's Natyasastra and Shih's Wenxin diaolong (Chinese University Press), assigned not reproduced",
-    "translator": "S. H. Butcher (Aristotle); Christopher Smart (Horace); William Smith (Longinus); Sheldon Pollock, ed. and trans. excerpts, and Manomohan Ghosh (Bharata); Vincent Yu-chung Shih (Liu Xie)",
+    "work": "Aristotle, Poetics (trans. S. H. Butcher, 1895); Horace, Ars Poetica (trans. Christopher Smart, 1757); Longinus, On the Sublime (trans. H. L. Havell, Project Gutenberg edition); Bharata, Natyasastra ch. 6 on rasa, as excerpted and translated in Sheldon Pollock, ed., A Rasa Reader (in copyright, assigned not reproduced), with Manomohan Ghosh's full translation for reference; Liu Xie, Wenxin diaolong (trans. Vincent Yu-chung Shih, in copyright, assigned not reproduced)",
+    "edition": "Butcher's Poetics (1895), Smart's Horace and Havell's Longinus (the Project Gutenberg edition), all public domain; Ghosh's Natyasastra and Shih's Wenxin diaolong (Chinese University Press), assigned not reproduced",
+    "translator": "S. H. Butcher (Aristotle); Christopher Smart (Horace); H. L. Havell (Longinus); Sheldon Pollock, ed. and trans. excerpts, and Manomohan Ghosh (Bharata); Vincent Yu-chung Shih (Liu Xie)",
     "rights": "in-copyright-brief-quote",
     "excerpt": {
      "text": "Tragedy, then, is an imitation of an action that is serious, complete, and of a certain magnitude; in language embellished with each kind of artistic ornament, the several kinds being found in separate parts of the play; in the form of action, not of narrative; through pity and fear effecting the proper purgation of these emotions.",
      "attribution": "Aristotle, Poetics, ch. 6, trans. S. H. Butcher (1895)"
     },
-    "readingNote": "Read the Aristotle excerpt first, then Poetics chapters 1-15 in Butcher (openly available through Project Gutenberg and Perseus). Smart's Horace and Smith's Longinus are public-domain translations, dated in diction. Pollock's Rasa Reader, Ghosh's Natyasastra, and Shih's Liu Xie are in copyright: read the rasa and Liu Xie excerpts through a library, quote only briefly, and name the translator whenever you cite their wording."
+    "readingNote": "Read the Aristotle excerpt first, then Poetics chapters 1-15 in Butcher (openly available through Project Gutenberg and Perseus). Smart's Horace and Havell's Longinus (the Project Gutenberg edition) are public-domain translations, dated in diction. Pollock's Rasa Reader, Ghosh's Natyasastra, and Shih's Liu Xie are in copyright: read the rasa and Liu Xie excerpts through a library, quote only briefly, and name the translator whenever you cite their wording."
    },
    "sections": [
     {
@@ -76,11 +76,15 @@
      "title": "Close reading",
      "bullets": [
       {
-       "text": "Test Aristotle on Oedipus Rex: in the recognition scene reversal and recognition coincide, so pity and fear arise from plot structure itself, not from spectacle or speeches added afterwards, exactly as Poetics ch. 11 predicts.",
+       "text": "Test Aristotle on Oedipus Rex: in the recognition scene reversal and recognition coincide, as Poetics ch. 11 describes, so pity and fear arise from the arrangement of incidents itself. Chapter 14 adds the preference behind that test: the tragic effect should arise from the plot's structure rather than from spectacle, though Aristotle allows that spectacle can produce it too.",
        "sourceRefs": [
         {
          "sourceId": "aristotle-poetics-butcher",
-         "locator": "ch. 11"
+         "locator": "ch. 11 (reversal and recognition)"
+        },
+        {
+         "sourceId": "aristotle-poetics-butcher",
+         "locator": "ch. 14 (plot structure preferred to spectacle)"
         }
        ]
       },
@@ -116,7 +120,7 @@
          "locator": "ch. 11"
         },
         {
-         "sourceId": "horace-longinus",
+         "sourceId": "horace-smart",
          "locator": "Horace, Ars Poetica, lines 333–346"
         }
        ]
@@ -125,11 +129,11 @@
        "text": "Longinus locates form in elevation: great conception, strong emotion, and figured language combine to produce transport, an effect that breaks rules a Horatian account would enforce.",
        "sourceRefs": [
         {
-         "sourceId": "horace-longinus",
+         "sourceId": "longinus-havell",
          "locator": "Longinus, On the Sublime, ch. 1"
         },
         {
-         "sourceId": "horace-longinus",
+         "sourceId": "longinus-havell",
          "locator": "Longinus, On the Sublime, ch. 8"
         }
        ]
@@ -154,7 +158,7 @@
      "title": "How it has been read",
      "bullets": [
       {
-       "text": "Stephen Halliwell reads Aristotle's catharsis as clarification of emotion rather than medical purgation, a reading that makes tragedy cognitive as well as affective.",
+       "text": "Catharsis remains disputed. Stephen Halliwell stresses the difficulty of finding an adequate English equivalent for katharsis and criticises influential clarification accounts, particularly Leon Golden's; purgation, purification, and clarification all have scholarly defenders, and none should be presented as Aristotle's settled meaning.",
        "sourceRefs": [
         {
          "sourceId": "halliwell-aristotle-poetics",
@@ -222,7 +226,7 @@
     "items": [
      {
       "label": "Mimesis / catharsis",
-      "detail": "Aristotle: plot imitates action; pity and fear are clarified through structure."
+      "detail": "Aristotle: plot imitates action; through pity and fear it effects catharsis, whose sense — purgation, purification, or clarification — remains disputed."
      },
      {
       "label": "Teach and delight",
@@ -272,9 +276,16 @@
      "kind": "primary-text"
     },
     {
-     "id": "horace-longinus",
-     "title": "Horace, Ars Poetica, trans. Christopher Smart (1757); Longinus, On the Sublime, trans. William Smith (1739)",
-     "author": "Horace; Longinus (attributed)",
+     "id": "horace-smart",
+     "title": "Ars Poetica, trans. Christopher Smart (1757)",
+     "author": "Horace",
+     "publisher": "Project Gutenberg (open)",
+     "kind": "primary-text"
+    },
+    {
+     "id": "longinus-havell",
+     "title": "On the Sublime, trans. H. L. Havell",
+     "author": "Longinus (attributed)",
      "publisher": "Project Gutenberg (open)",
      "kind": "primary-text"
     }
@@ -294,7 +305,7 @@
     {
      "id": "LT1-C2",
      "front": "What does catharsis mean, cautiously?",
-     "back": "The effect of pity and fear in tragedy; Halliwell reads it as clarification, others as purgation or purification.",
+     "back": "The effect of pity and fear in tragedy. Its sense is disputed — purgation, purification, and clarification all have defenders; Halliwell warns against any single equivalent and criticises Golden's clarification account.",
      "sourceRefs": [
       {
        "sourceId": "halliwell-aristotle-poetics",
@@ -330,12 +341,12 @@
      "back": "Horace: teaching joined to delight and decorum. Longinus: the sublime, language that transports.",
      "sourceRefs": [
       {
-       "sourceId": "horace-longinus",
-       "locator": "Longinus, On the Sublime, ch. 1"
+       "sourceId": "horace-smart",
+       "locator": "Horace, Ars Poetica, lines 333–346"
       },
       {
-       "sourceId": "horace-longinus",
-       "locator": "Longinus, On the Sublime, ch. 8"
+       "sourceId": "longinus-havell",
+       "locator": "Longinus, On the Sublime, ch. 1"
       }
      ]
     },
@@ -419,7 +430,7 @@
      "explanation": "Horace joins instruction to pleasure: poetry should be useful and sweet.",
      "sourceRefs": [
       {
-       "sourceId": "horace-longinus",
+       "sourceId": "horace-smart",
        "locator": "Horace, Ars Poetica, lines 333–346"
       }
      ]
@@ -437,11 +448,11 @@
      "explanation": "Longinus ties sublimity to great conception, emotion, and figured, elevated language.",
      "sourceRefs": [
       {
-       "sourceId": "horace-longinus",
+       "sourceId": "longinus-havell",
        "locator": "Longinus, On the Sublime, ch. 1"
       },
       {
-       "sourceId": "horace-longinus",
+       "sourceId": "longinus-havell",
        "locator": "Longinus, On the Sublime, ch. 8"
       }
      ]
@@ -456,7 +467,7 @@
       "It was invented by Roman critics"
      ],
      "correct": 2,
-     "explanation": "Purgation, purification, and clarification readings all have scholarly defenders.",
+     "explanation": "Purgation, purification, and clarification readings all have scholarly defenders; Halliwell stresses the difficulty of any single equivalent and criticises Golden's clarification account.",
      "sourceRefs": [
       {
        "sourceId": "halliwell-aristotle-poetics",
@@ -508,13 +519,13 @@
     ],
     "modelAnswer": {
      "claim": "Aristotle explains the recognition scene in Oedipus Rex best as plot: reversal and recognition coincide, so pity and fear arise from structure. Rasa theory explains its performed flavour, and Liu Xie's wen its patterned language; each answers a different question.",
-     "evidence": "Aristotle (Poetics, ch. 11, trans. S. H. Butcher): Oedipus’s inquiry produces the opposite of its aim when the Corinthian messenger’s news, completed by the shepherd’s testimony, identifies him, exactly the coincidence of reversal and recognition chapter 11 describes. Rasa (Bharata, Natyasastra, ch. 6, as excerpted in Pollock’s A Rasa Reader): a performance builds pathos through determinants, consequents, and transitory states for spectators prepared to taste it — a claim about staging, not about Jebb’s page. Wen (Liu Xie, Wenxin diaolong, ch. 1, trans. Vincent Yu-chung Shih): applied to this scene it can only be an analogy, since the paired phrasing a reader finds in Jebb’s English is the translator’s patterning, not Sophocles’ Greek; what wen notices here is the temptation to mistake translated balance for the original’s order, which is itself a useful check.",
+     "evidence": "Aristotle (Poetics, ch. 11 on reversal and recognition and ch. 14 on plot over spectacle, trans. S. H. Butcher): Oedipus’s inquiry produces the opposite of its aim when the Corinthian messenger’s news, completed by the shepherd’s testimony, identifies him, exactly the coincidence of reversal and recognition chapter 11 describes. Rasa (Bharata, Natyasastra, ch. 6, as excerpted in Pollock’s A Rasa Reader): a performance builds pathos through determinants, consequents, and transitory states for spectators prepared to taste it — a claim about staging, not about Jebb’s page. Wen (Liu Xie, Wenxin diaolong, ch. 1, trans. Vincent Yu-chung Shih): applied to this scene it can only be an analogy, since the paired phrasing a reader finds in Jebb’s English is the translator’s patterning, not Sophocles’ Greek; what wen notices here is the temptation to mistake translated balance for the original’s order, which is itself a useful check.",
      "counter": "A rasa reading could claim Aristotle misses what an audience actually feels in performance. That is right about performance, but it does not explain why this sequence of disclosures, in this order, produces the feeling; the claim should be scoped by question, not awarded to one theory outright."
     },
     "sourceRefs": [
      {
       "sourceId": "aristotle-poetics-butcher",
-      "locator": "ch. 11"
+      "locator": "chs. 11 and 14"
      },
      {
       "sourceId": "pollock-rasa-reader",
