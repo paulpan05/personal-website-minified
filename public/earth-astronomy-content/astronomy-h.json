@@ -5641,7 +5641,7 @@
    "summary": "The microwave background, interpreted inside LambdaCDM, infers H0 near 67 km/s/Mpc, while the local distance ladder measures near 73. Both chains are laid out with their leading error terms, and neither is declared the winner.",
    "entry": {
     "invitation": "Two careful ways of measuring how fast the universe expands give answers about 8 percent apart, each claiming precision near 1 percent. That mismatch is one of the sharpest open problems in cosmology.",
-    "whyItMatters": "H0 sets the age and size scales of the universe and anchors every extragalactic distance. If the gap is a systematic error, finding it sharpens all of cosmology; if it is new physics, it points to something missing in the standard model.",
+    "whyItMatters": "H0 sets the age and size scales inferred inside a cosmological model and converts cosmological redshifts into distances under that model; geometric maser and eclipsing-binary distances and gravitational-wave luminosity distances are independent measurements that determine or test it, not distances it anchors. If the gap is a systematic error, finding it sharpens all of cosmology; if it is new physics, it points to something missing in the standard model.",
     "shortAnswer": "The two numbers are not measured the same way. The Planck satellite mapped microwave-background fluctuations whose angular scale depends on the sound horizon at recombination and the distance to that epoch; fitting flat LambdaCDM to those maps infers H0 equals 67.4 plus or minus 0.5 kilometres per second per megaparsec. That is a model-dependent inference, not a direct local measurement. The local chain instead calibrates Cepheid variable stars with geometric parallaxes and eclipsing binaries, uses them to fix Type Ia supernova luminosities in nearby galaxies, then reads H0 from supernovae in the smooth Hubble flow; the SH0ES team reported 73.0 plus or minus 1.0 in 2022. The difference is about five times the combined uncertainty if both error budgets are complete and Gaussian. Independent routes such as tip-of-the-red-giant-branch distances, gravitational-wave sirens, and time-delay lenses land in between or scatter; DESI baryon acoustic oscillations with nucleosynthesis calibration land near the early value, while JWST near-infrared Cepheid photometry cross-checks the local crowding corrections without removing the gap, so neither side has yet been adjudicated away. Proposed resolutions range from unrecognised calibration systematics to early dark energy or extra radiation, each of which must also fit the rest of the cosmological data.",
     "canSay": [
      "Planck infers 67.4 ± 0.5 km/s/Mpc inside flat ΛCDM; it is not a direct local reading.",
@@ -5785,14 +5785,18 @@
        ]
       },
       {
-       "text": "Subtracting gives 5.6 kilometres per second per megaparsec against a combined uncertainty near 1.15, about 4.9 standard deviations if errors are Gaussian and complete. That arithmetic is only as trustworthy as the budgets: a single underestimated systematic at the few-percent level in either chain would dissolve the formal significance.",
+       "text": "Subtracting the Planck inference (67.4 ± 0.5, Planck 2018 results published 2020) from the SH0ES measurement (73.04 ± 1.04, Riess et al. 2022) gives 5.64 kilometres per second per megaparsec against a combined uncertainty near 1.15 — about 4.9 standard deviations by this course calculation, if errors are Gaussian, independent and complete. That arithmetic is only as trustworthy as the budgets: a single underestimated systematic at the few-percent level in either chain would dissolve the formal significance.",
        "claimIds": [
         "C03"
        ],
        "sourceRefs": [
         {
-         "sourceId": "ryden-cosmology-2e",
-         "locator": "ch. on measuring H0"
+         "sourceId": "planck-2018-vi",
+         "locator": "Planck 2018 results VI (2020): H0 = 67.4 ± 0.5 km/s/Mpc"
+        },
+        {
+         "sourceId": "riess-2022-shoes",
+         "locator": "ApJ 934, L7 (2022): H0 = 73.04 ± 1.04 km/s/Mpc"
         }
        ]
       },
@@ -5815,7 +5819,7 @@
      "title": "Where the leverage sits",
      "bullets": [
       {
-       "text": "The acoustic angle is measured to about 0.03 percent. In the illustrative scaling where everything else in the late-time expansion history is held fixed, raising the early inference from 67.4 to 73 at fixed angle requires shrinking the sound horizon by roughly 8 percent, about 12 megaparsecs: fixing the angle forces the sound horizon and the distance to recombination to change in proportion, and that distance also depends on the expansion history and other cosmological parameters, so the proportionality is conditional, not a law. Any early-universe fix must remove that much sound travel without spoiling the peak-height ratios that fix baryon and matter densities.",
+       "text": "The acoustic angle is measured to about 0.03 percent. In the illustrative scaling where everything else in the late-time expansion history is held fixed, raising the early inference from 67.4 to 73 at fixed angle requires shrinking the sound horizon by roughly 8 percent, about 12 megaparsecs: fixing the angle forces the sound horizon and the distance to recombination to change in proportion, and that distance also depends on the expansion history and other cosmological parameters, so the proportionality is conditional, not a law. A candidate early-universe fix must reproduce the measured acoustic angle together with the peak-height ratios that fix baryon and matter densities and the rest of the cosmological data; the roughly 8 percent sound-horizon reduction is the illustrative target under the fixed-expansion-history scaling, not a universal requirement on every model.",
        "claimIds": [
         "C04"
        ],
@@ -5839,7 +5843,7 @@
        ]
       },
       {
-       "text": "The inverse distance ladder combines BAO distances, including DESI measurements released from 2024, with a sound-horizon calibration from big-bang nucleosynthesis baryon density instead of the microwave background. Turning that baryon density into a BAO ruler still assumes standard early-universe physics — the radiation content and expansion rate before recombination that set the drag-epoch sound horizon — so it is independent of the local ladder, not assumption-free. DESI BAO with that calibration gives H nought near 68.5, close to the Planck value, which means the disagreement is between the local ladder and the sound-horizon scale generally, not with one satellite's analysis choices.",
+       "text": "The inverse distance ladder combines BAO distances, including DESI measurements released from 2024, with a sound-horizon calibration from big-bang nucleosynthesis baryon density instead of the microwave background. Turning that baryon density into a BAO ruler still assumes standard early-universe physics — the radiation content and expansion rate before recombination that set the drag-epoch sound horizon — so it is independent of the local ladder, not assumption-free. The DESI 2024 first-year BAO measurements combined with that BBN baryon-density prior in flat LambdaCDM — without any microwave-background acoustic-angle constraint — give H nought near 68.5 plus or minus 0.8, close to the Planck value, which means the disagreement is between the local ladder and the sound-horizon scale generally, not with one satellite's analysis choices.",
        "claimIds": [
         "C09"
        ],
@@ -5959,20 +5963,20 @@
    },
    "practice": {
     "title": "Quantify the tension",
-    "prompt": "Given early inference 67.4 ± 0.5 km/s/Mpc and local measurement 73.04 ± 1.04 km/s/Mpc, assuming independent Gaussian errors, compute the significance of the difference in standard deviations. State the assumption that makes this number meaningful.",
+    "prompt": "Given an early-universe inference of 67.4 ± 0.5 km/s/Mpc and an independent local route measuring 70.0 ± 1.5 km/s/Mpc, compute the significance of the difference in standard deviations, and state the assumptions that make this number meaningful.",
     "checker": {
      "type": "numeric",
-     "expected": 4.89,
+     "expected": 1.64,
      "tolerance": 0.15,
      "unit": "sigma"
     },
     "rubric": [
-     "Difference is 5.64 km/s/Mpc",
-     "Errors combined in quadrature, about 1.15 km/s/Mpc",
-     "Significance near 4.9 sigma",
-     "Notes validity requires complete, Gaussian error budgets"
+     "Difference is 2.6 km/s/Mpc",
+     "Errors combined in quadrature, about 1.58 km/s/Mpc",
+     "Significance near 1.6 sigma",
+     "States independent, Gaussian, complete error budgets as the assumption"
     ],
-    "solution": "Difference 73.04-67.4=5.64; combined error sqrt(0.5^2+1.04^2)=1.15; ratio 4.9 sigma. This is meaningful only if both budgets include all systematics and errors are near-Gaussian; an unrecognised few-percent systematic would reduce it."
+    "solution": "Difference 70.0-67.4=2.6; combined error sqrt(0.5^2+1.5^2)=1.58; ratio about 1.6 sigma. This is meaningful only if the two errors are independent and near-Gaussian and both budgets include all systematics; a shared or unrecognised systematic would change it."
    },
    "cards": [
     {
@@ -6006,14 +6010,18 @@
     {
      "id": "k3",
      "front": "Formal significance of the gap?",
-     "back": "About 4.9σ if both error budgets are complete and Gaussian.",
+     "back": "About 4.9σ by the course calculation from Planck 67.4 ± 0.5 (2020) and SH0ES 73.04 ± 1.04 (2022), if both error budgets are complete and Gaussian.",
      "claimIds": [
       "C03"
      ],
      "sourceRefs": [
       {
-       "sourceId": "ryden-cosmology-2e",
-       "locator": "ch. on measuring H0"
+       "sourceId": "planck-2018-vi",
+       "locator": "Planck 2018 results VI (2020): H0 = 67.4 ± 0.5"
+      },
+      {
+       "sourceId": "riess-2022-shoes",
+       "locator": "ApJ 934, L7 (2022): H0 = 73.04 ± 1.04"
       }
      ]
     },
@@ -6393,7 +6401,7 @@
     },
     {
      "sourceId": "ryden-cosmology-2e",
-     "note": "Accessible treatment of the tension arithmetic."
+     "note": "Accessible background treatment of expansion-rate measurement."
     },
     {
      "sourceId": "riess-2022-shoes",

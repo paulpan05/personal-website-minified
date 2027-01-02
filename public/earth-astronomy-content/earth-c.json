@@ -9558,9 +9558,9 @@
    "question": "How does the solid mantle flow, drive plates, and occasionally send plumes of hot rock upward?",
    "summary": "The mantle convects as a very viscous fluid heated from within and below, with plates as its cold upper boundary layer. Slab pull, ridge push, and mantle drag partition driving forces, while plumes, delamination, and dynamic topography record deeper upwellings and lithospheric instability.",
    "entry": {
-    "invitation": "Solid rock can flow if you wait long enough. The mantle does, at centimetres per year, carrying continents like rafts on an extremely slow river.",
+    "invitation": "Solid rock can flow if you wait long enough. The mantle does, at centimetres per year, and its cold upper layer sinks back into it as subducting slabs, pulling the plates behind them.",
     "whyItMatters": "Convection is the engine linking internal heat loss to plate tectonics, volcanism away from plate boundaries, and long-wavelength surface uplift and subsidence. Its parameters, especially viscosity structure, are inferred, not measured directly, so uncertainty handling is central.",
-    "shortAnswer": "Mantle rock at high temperature creeps by solid-state diffusion and dislocation motion, behaving as a fluid with viscosity near ten to the twenty-first pascal-seconds in the upper mantle, about twenty orders of magnitude more viscous than water. Heated by radioactivity and by the core below, and cooled from above by subducting slabs, the mantle convects with Rayleigh number of order ten to the seventh to ten to the eighth, far above the critical value for convection. Plates are the cold thermal boundary layer of this system: slab pull from dense sinking lithosphere is generally the largest driving force, ridge push smaller, and basal drag can drive or resist depending on relative motion. Hot upwellings called plumes may rise from deep thermal boundary layers, producing hotspot volcanism, uplift, and large igneous provinces, though plume geometry and depth of origin are debated for individual hotspots. The lithosphere itself can thicken, delaminate, or be eroded from below, changing elevation and magmatism. Dynamic topography, surface deflection from mantle flow stresses of hundreds of metres over thousands of kilometres, must be separated from isostatic elevation in sea-level and basin studies.",
+    "shortAnswer": "Mantle rock at high temperature creeps by solid-state diffusion and dislocation motion, behaving as a fluid with viscosity near ten to the twenty-first pascal-seconds in the upper mantle, about twenty-four orders of magnitude more viscous than water (ten to the twenty-first divided by water near ten to the minus third pascal-seconds is ten to the twenty-fourth). Heated by radioactivity and by the core below, and cooled from above by subducting slabs, the mantle convects with Rayleigh number of order ten to the seventh to ten to the eighth, far above the critical value for convection. Plates are the cold thermal boundary layer of this system: slab pull from dense sinking lithosphere is generally the largest driving force, ridge push smaller, and basal drag can drive or resist depending on relative motion. Hot upwellings called plumes may rise from deep thermal boundary layers, producing hotspot volcanism, uplift, and large igneous provinces, though plume geometry and depth of origin are debated for individual hotspots. The lithosphere itself can thicken, delaminate, or be eroded from below, changing elevation and magmatism. Dynamic topography, surface deflection from mantle flow stresses of hundreds of metres over thousands of kilometres, must be separated from isostatic elevation in sea-level and basin studies.",
     "canSay": [
      "Plates are the cold upper boundary layer of mantle convection, not passengers on it.",
      "Slab pull is generally the largest plate-driving force; drag can resist or drive.",
@@ -9576,7 +9576,7 @@
    "claims": [
     {
      "id": "C01",
-     "claim": "Mantle rock creeps as a viscous fluid with viscosity around 10^21 pascal-seconds in the upper mantle."
+     "claim": "Mantle rock creeps as a viscous fluid with viscosity around 10^21 pascal-seconds in the upper mantle, about 10^24 times the viscosity of water (near 10^-3 pascal-seconds)."
     },
     {
      "id": "C02",
@@ -10147,7 +10147,7 @@
       "Converging tomographic, geochemical, and uplift evidence",
       "Absence of earthquakes near the hotspot",
       "A single volcanic island with basaltic lava flows",
-      "Warm weather recorded above the hotspot region"
+      "Linear age progression along one hotspot track alone"
      ],
      "answerIndex": 0,
      "explanation": "Individual plume origins need multiple independent tests.",

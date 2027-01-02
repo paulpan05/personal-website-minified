@@ -774,7 +774,7 @@
    "datedFacts": [
     {
      "fact": "Gaia DR3 white dwarf census used for luminosity-function context",
-     "asOf": "2026-12-31",
+     "asOf": "2022-06-13 (Gaia DR3 release)",
      "sourceId": "esa-gaia-dr3"
     }
    ],
@@ -800,7 +800,7 @@
     "whyItMatters": "These explosions are visible across the universe and, once standardised, revealed cosmic acceleration. Understanding what explodes, and whether explosions change over cosmic time, decides how far that conclusion can be pushed.",
     "shortAnswer": "A Type Ia supernova is the thermonuclear disruption of a carbon-oxygen white dwarf, leaving no compact remnant in normal events; peculiar Type Iax events may leave a bound remnant. Because the exploding mass and fuel are similar from event to event, peak luminosities cluster near absolute magnitude minus 19.3, about 5 billion solar luminosities. They are not identical: brighter events decline more slowly, a width-luminosity relation that lets observers standardise each event to roughly 0.1 magnitude precision using light-curve shape and colour. Radioactive nickel-56 decay powers the light curve, so peak brightness tracks nickel mass. Two progenitor channels compete: accretion from a non-degenerate companion, and merger of two white dwarfs. Both channels appear to contribute, in proportions still argued over. Standardised Type Ia distances, compared with redshift, showed distant supernovae fainter than a decelerating universe predicts, evidence for accelerated expansion now cross-checked by other probes. Peculiar subtypes, overluminous and subluminous, are excluded or modelled separately so they do not bias the standardised sample used for cosmology in practice.",
     "canSay": [
-     "Type Ia events are thermonuclear white dwarf explosions with no compact remnant.",
+     "Normal Type Ia events are fully disruptive thermonuclear white dwarf explosions with no compact remnant; peculiar Type Iax events may leave a bound remnant.",
      "Peak luminosity correlates with light-curve width, enabling standardisation to about 0.1 mag.",
      "Nickel-56 decay powers the light curve; peak brightness tracks nickel yield.",
      "Both single-degenerate and double-degenerate progenitor channels likely contribute."
@@ -956,7 +956,7 @@
        ]
       },
       {
-       "text": "Sub-Chandrasekhar models add a third route: a helium shell detonation triggers core detonation in a dwarf below the limit. These reproduce normal light curves with less total mass, which would mean peak brightness tracks nickel fraction more than total mass. Early light-curve behaviour in the first days, where a helium-shell signature might appear, is one observational test of shell involvement.",
+       "text": "Sub-Chandrasekhar double detonation is an explosion mechanism, not a third progenitor channel on the same axis: single- and double-degenerate describe the binary progenitor, while a helium shell detonation triggering core detonation in a dwarf below the limit describes how it explodes, and can overlap those progenitor classifications. These models reproduce normal light curves with less total mass; the absolute nickel-56 yield remains central to peak luminosity either way, since nickel decay powers the peak. Early light-curve behaviour in the first days, where a helium-shell signature might appear, is one observational test of shell involvement.",
        "claimIds": [
         "C07"
        ],
@@ -1107,12 +1107,12 @@
      "title": "Hubble diagram schematic",
      "kind": "plot",
      "spec": "Plot: x = redshift 0.01 to 1.5 (log scale), y = distance modulus 33 to 45 mag. Curves for a flat matter-only decelerating model (matter density parameter 1), an open matter-only model (0.3), and a flat accelerating model with dark energy (matter 0.3, dark energy 0.7); the accelerating curve lies about 0.40 mag above the flat matter-only curve and about 0.22 mag above the open curve at z = 0.5; synthetic standardised points with 0.15 mag error bars following the accelerating curve.",
-     "caption": "Distant Type Ia supernovae are fainter than a named matter-only decelerating model predicts, the acceleration signature. Schematic figure with illustrative values, not a measured dataset.",
-     "alt": "Schematic plot figure — Hubble diagram schematic: Distant Type Ia supernovae are fainter than a named matter-only decelerating model predicts, the acceleration signature.",
+     "caption": "Distant Type Ia supernovae are fainter than named matter-only decelerating models predict — flat with matter density parameter one, and open with 0.3 — the acceleration signature. Schematic figure with illustrative values, not a measured dataset.",
+     "alt": "Schematic plot figure — Hubble diagram schematic: Distant Type Ia supernovae are fainter than named matter-only decelerating models predict — flat with matter density parameter one, and open with 0.3 — the acceleration signature.",
      "labels": {
       "x": "Redshift (log scale)",
       "y": "Distance modulus (magnitudes)",
-      "series": "Matter-only decelerating models against the accelerating model; supernova points"
+      "series": "Flat matter-only (1.0), open matter-only (0.3), accelerating (0.3 matter, 0.7 dark energy); supernova points"
      }
     }
    ],
@@ -1280,15 +1280,15 @@
    "quiz": [
     {
      "id": "q1",
-     "question": "A Type Ia supernova leaves behind:",
+     "question": "A normal, fully disruptive Type Ia supernova leaves behind:",
      "options": [
       "a neutron star spinning very rapidly",
       "a black hole of a few solar masses",
       "no compact remnant at all",
-      "a white dwarf slightly less massive"
+      "a bound white dwarf remnant, as in Type Iax"
      ],
      "answerIndex": 2,
-     "explanation": "Thermonuclear disruption unbinds the entire white dwarf in a normal event, leaving no compact remnant.",
+     "explanation": "Thermonuclear disruption unbinds the entire white dwarf in a normal event, leaving no compact remnant; peculiar Type Iax events are the exception and may leave a bound remnant.",
      "claimIds": [
       "C01"
      ],
@@ -1385,15 +1385,15 @@
     },
     {
      "id": "q6",
-     "question": "At redshift 0.5, acceleration makes Type Ia events appear:",
+     "question": "At redshift 0.5, acceleration makes Type Ia events appear, relative to a flat matter-only decelerating model with matter density parameter one:",
      "options": [
-      "brighter than a decelerating model predicts",
-      "exactly as a static universe predicts",
-      "at the same distance as nearby events",
-      "fainter than a decelerating model predicts"
+      "brighter than that decelerating model predicts",
+      "exactly as that decelerating model predicts",
+      "at the same luminosity distance as nearby events",
+      "fainter than that decelerating model predicts"
      ],
      "answerIndex": 3,
-     "explanation": "Acceleration increases luminosity distance at fixed redshift relative to a named matter-only model, by about 0.40 mag at z = 0.5 against flat matter-only.",
+     "explanation": "Acceleration increases luminosity distance at fixed redshift relative to the named flat matter-only model (matter density parameter one), by about 0.40 mag at z = 0.5; against an open matter-only model (0.3) the offset is about 0.22 mag.",
      "claimIds": [
       "C10"
      ],
@@ -2348,7 +2348,7 @@
    "datedFacts": [
     {
      "fact": "Supernova 1987A neutrino burst detected in 1987",
-     "asOf": "2026-12-31",
+     "asOf": "2017",
      "sourceId": "carroll-ostlie-2e"
     }
    ],
@@ -3118,7 +3118,7 @@
    "datedFacts": [
     {
      "fact": "Crab supernova recorded in 1054; Tycho 1572 and Kepler 1604 anchor remnant ages",
-     "asOf": "2026-12-31",
+     "asOf": "2017",
      "sourceId": "carroll-ostlie-2e"
     }
    ],
@@ -3887,7 +3887,7 @@
    "datedFacts": [
     {
      "fact": "Binary black hole mergers detected since 2015; ringdown consistency stated without event counts",
-     "asOf": "2026-12-31",
+     "asOf": "2017",
      "sourceId": "carroll-ostlie-2e"
     }
    ],
@@ -3917,7 +3917,7 @@
      "Soft states are disk-dominated; hard states are corona- and jet-dominated.",
      "Hardness-intensity diagrams trace hysteresis loops during outbursts.",
      "QPO frequencies plausibly track orbital or precession motion at inner-disk radii.",
-     "State behaviour scales with mass, linking stellar and supermassive accretors."
+     "Accretion-state behaviour scales with mass, linking stellar and supermassive accretors."
     ],
     "shouldNotClaim": [
      "Do not identify every QPO mechanism as settled; competing models fit similar frequencies.",
@@ -4654,7 +4654,7 @@
    "datedFacts": [
     {
      "fact": "Hardness-intensity hysteresis and compact hard-state jets as established phenomenology",
-     "asOf": "2026-12-31",
+     "asOf": "2011",
      "sourceId": "longair-high-energy-3e"
     }
    ],
@@ -4950,7 +4950,7 @@
        ]
       },
       {
-       "text": "Duration alone does not fix the progenitor. Ultra-long bursts, lasting thousands of seconds, stretch the collapsar model toward blue-supergiant progenitors or magnetar engines, a magnetar being a highly magnetised neutron star whose spin-down can power prompt emission and X-ray plateaus. Conversely, the long-duration bursts GRB 211211A (2021) and GRB 230307A (2023) showed kilonova evidence for a merger origin despite lasting tens of seconds, so classification needs hosts, supernova or kilonova signatures, and offsets, not duration alone.",
+       "text": "Duration alone does not fix the progenitor. Ultra-long bursts, lasting thousands of seconds, stretch the collapsar model toward blue-supergiant progenitors or magnetar engines, a magnetar being a highly magnetised neutron star whose spin-down can power prompt emission and X-ray plateaus. Conversely, the long-duration burst GRB 211211A (2021) showed kilonova evidence for a merger origin despite lasting tens of seconds, so classification needs hosts, supernova or kilonova signatures, and offsets, not duration alone.",
        "claimIds": [
         "C11",
         "C02"
@@ -5190,7 +5190,7 @@
     {
      "id": "k11",
      "front": "Why is duration alone not a progenitor classification?",
-     "back": "Ultra-long bursts stretch collapsar models, and long-duration GRB 211211A and GRB 230307A showed kilonova merger signatures; high-redshift bursts beyond z = 8 probe the early universe.",
+     "back": "Ultra-long bursts stretch collapsar models, and long-duration GRB 211211A showed a kilonova merger signature; high-redshift bursts beyond z = 8 probe the early universe.",
      "claimIds": [
       "C11"
      ],
@@ -6286,7 +6286,7 @@
    "datedFacts": [
     {
      "fact": "Knee near 3 x 10^15 eV and ankle near 10^18.5 eV as established spectrum features; diffuse Galactic neutrinos stated as prediction",
-     "asOf": "2026-12-31",
+     "asOf": "2011",
      "sourceId": "longair-high-energy-3e"
     }
    ],

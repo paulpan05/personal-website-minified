@@ -18,7 +18,7 @@
     "whyItMatters": "That picture turns vague talk about interconnection into accounting: how much is stored, how fast it moves, and what happens when one flow changes. It is the organizing frame for every later unit, from magma to climate.",
     "shortAnswer": "Earth can be described as reservoirs — the atmosphere, oceans, ice, land surface, soils, groundwater, crust, and mantle — linked by fluxes of water, carbon, sediment, and energy. A reservoir changes only when inputs and outputs differ, so the central questions are how large it is and how fast material passes through it. Their ratio gives a residence time. Water vapour stays in air for roughly nine days, deep ocean water is ventilated (mixed back to the surface) on a roughly thousand-year timescale while the whole ocean replaced by river input alone would take about 37,000 years, and carbon in rocks cycles over hundreds of millions of years, which is why the same disturbance can vanish quickly in one reservoir and persist in another. Coupling also creates feedbacks: warming melts reflective ice, exposing darker surfaces that absorb more sunlight and warm further, while rock weathering draws down carbon dioxide faster in a warmer, wetter climate and pushes back over long times. No single timescale describes the planet. Weather, ocean circulation, ice sheets, plate tectonics, and mantle convection operate from days to hundreds of millions of years, and a good explanation states which scale it addresses and which reservoirs it holds fixed.",
     "canSay": [
-     "Name the reservoir, its size, and the fluxes in and out before explaining a change.",
+     "Explaining a change starts from the reservoir, its size, and the fluxes in and out.",
      "A residence time is reservoir size divided by throughput, with units stated.",
      "Feedbacks can amplify or damp a change, and their sign depends on mechanism and timescale.",
      "Fast and slow reservoirs respond differently to the same disturbance."
@@ -780,8 +780,8 @@
    ],
    "datedFacts": [
     {
-     "fact": "Atmospheric carbon inventory is roughly 870-900 GtC (about 410-425 ppm CO2) in the early 2020s and rising; the 900 Gt figure used here is that early-2020s value, not a constant",
-     "asOf": "2021-2024",
+     "fact": "Atmospheric carbon inventory is roughly 870 GtC (about 410 ppm CO2 in 2019) as assessed in IPCC AR6 and rising; the 900 Gt figure used here is a rounded early-2020s-scale value, not a constant",
+     "asOf": "2021 (IPCC AR6 WG1)",
      "sourceId": "ipcc-ar6"
     }
    ]
@@ -805,10 +805,10 @@
     "whyItMatters": "Maps and satellite images are primary evidence in Earth science, not illustrations. Misreading their geometry produces wrong areas, wrong rates of change, and false patterns, while reading them well lets a single image test a hypothesis about ice, land, or ocean.",
     "shortAnswer": "A map projection converts latitude and longitude on a curved Earth into flat coordinates, and no projection preserves area, shape, distance, and direction all at once. Conformal projections such as Mercator preserve local angles and shapes, which suits navigation, but inflate high-latitude areas enormously: Greenland appears comparable to Africa although Africa is about fourteen times larger. Equal-area projections preserve relative size for comparing ice loss or deforestation, at the cost of distorted shapes. Coordinates must also name a datum (the reference frame that fixes a model ellipsoid to the Earth), because latitude and longitude measured against different reference ellipsoids can differ by hundreds of metres. Remote sensing extends mapping through time: sensors record reflected or emitted radiation in spectral bands, and converting counts to physical quantities requires calibration, atmospheric correction, and knowledge of pixel size and revisit interval. A thirty-metre Landsat pixel, a ten-metre Sentinel pixel, and a five-hundred-metre MODIS pixel answer different questions, and apparent change between images can reflect season, sun angle, clouds, or sensor differences rather than change on the ground. Good practice states projection, datum, scale, date, and uncertainty with every spatial claim.",
     "canSay": [
-     "Name what a projection preserves and what it distorts before using a map quantitatively.",
-     "State datum, scale, and north direction; a map without them is a picture, not evidence.",
-     "Match pixel size and revisit time to the process being measured.",
-     "Check season, clouds, and sensor changes before claiming surface change."
+     "Quantitative map use starts from what the projection preserves and what it distorts.",
+     "Datum, scale, and north direction make a map evidence; without them it is a picture.",
+     "Pixel size and revisit time must match the process being measured.",
+     "Season, clouds, and sensor changes can mimic surface change and belong in any claim of it."
     ],
     "shouldNotClaim": [
      "Do not compare areas on a Mercator map at different latitudes.",
@@ -1592,10 +1592,10 @@
     "whyItMatters": "Rates decide whether a process matters: millimetres per year of sea-level rise, centimetres per year of plate motion, gigatonnes per year of carbon. Handling units and error correctly is what lets measurements from different methods confirm or refute each other.",
     "shortAnswer": "Quantitative Earth science begins with units. A rate is an amount divided by a time interval, and converting between millimetres per year, metres per thousand years, and kilometres per million years is often the whole problem: plate motion of five centimetres per year equals fifty kilometres per million years, fast enough to open an ocean basin. Budgets add a second discipline, requiring every term in the same units over the same area and interval before inputs and outputs can be compared. Uncertainty is the third discipline. Measurements carry random error, which averages down with repetition, and systematic error, which does not; a miscalibrated gauge stays wrong however many readings are taken. When quantities combine, uncertainties propagate: adding independent measurements adds their variances (variance is the square of the standard uncertainty), while multiplying adds relative variances. Significant figures then report only the precision the data support, so a shoreline retreat of 3.2 plus or minus 1.5 metres per year must not be quoted to three decimal places. Finally, averages hide variability, and extremes, trends, and return periods (average intervals between events of a given size) each need their own statistics rather than a single mean.",
     "canSay": [
-     "Convert every term to common units and a common interval before comparing.",
-     "State uncertainty with every rate, and say whether it is random or systematic.",
-     "Propagate errors through the actual formula used, not by guesswork.",
-     "Report significant figures the measurement precision can support."
+     "Comparison requires every term in common units over a common interval.",
+     "Every rate carries an uncertainty, random or systematic, and the kind matters.",
+     "Errors propagate through the actual formula used, not by guesswork.",
+     "Significant figures are limited to what measurement precision can support."
     ],
     "shouldNotClaim": [
      "Do not compare rates averaged over different intervals without noting it.",
@@ -3178,10 +3178,10 @@
    "entry": {
     "invitation": "Some atoms are clocks: they transform into other atoms at a rate no furnace or pressure can change.",
     "whyItMatters": "Radiometric dating supplies the numbers that relative dating cannot, from the 4.54-billion-year age of Earth to ash beds that pin fossil boundaries. Understanding its assumptions is what separates a date from a guess.",
-    "shortAnswer": "Radioactive parent isotopes decay to daughter isotopes with a constant probability per unit time, characterized by a half-life: after one half-life half the parent remains, after two a quarter, and so on exponentially. Measuring parent and daughter amounts therefore gives elapsed time, provided the system stayed closed and initial daughter is accounted for. Different systems suit different ages and materials: carbon-14, half-life about 5,730 years, dates once-living material to roughly fifty thousand years; potassium-argon and argon-argon date volcanic rocks over millions to billions of years; uranium-lead in zircon, with half-lives of 704 million and 4.47 billion years, reaches Earth's earliest history. The isochron method estimates the unknown initial daughter-isotope ratio instead of assuming it, by plotting several minerals from one rock: closed-system samples of one age that shared one initial composition fall on a straight line whose slope gives the age and whose intercept gives that shared initial composition, while disturbed samples scatter and warn the analyst — though mixing two components can also fake a straight line. Concordance between independent decay systems in the same rock is the strongest check. Dated ash beds and intrusions bracketing fossil zones calibrate the geologic timescale maintained by the IUGS; each boundary age and its uncertainty come from the dating studies behind that boundary and shrink as methods improve.",
+    "shortAnswer": "Radioactive parent isotopes decay to daughter isotopes with a constant probability per unit time, characterized by a half-life: after one half-life half the parent remains, after two a quarter, and so on exponentially. Measuring parent and daughter amounts therefore gives elapsed time, provided the system stayed closed and initial daughter is accounted for. Different systems suit different ages and materials: carbon-14, half-life about 5,730 years, dates once-living material to roughly fifty thousand years; potassium-argon and argon-argon date volcanic rocks over millions to billions of years; uranium-lead in zircon, with half-lives of 704 million and 4.47 billion years, reaches Earth's earliest history. The isochron method estimates the unknown initial daughter-isotope ratio instead of assuming it, by plotting several minerals from one rock: closed-system samples of one age that shared one initial composition fall on a straight line whose slope gives the age and whose intercept gives that shared initial composition, while disturbed samples scatter and warn the analyst — though mixing two components can also fake a straight line. Concordance between independent decay systems in the same rock is the strongest check. Dated ash beds and intrusions bracketing fossil zones calibrate the geologic timescale maintained by the IUGS; some boundaries are defined numerically, while others are defined at reference sections and dated by bracketing horizons; revised dating can move a boundary age in either direction, and better methods can reduce its uncertainty without guaranteeing that every revision does so.",
     "canSay": [
      "Age follows from parent-daughter ratio and half-life through exponential decay.",
-     "Match the decay system to the age range and material being dated.",
+     "Decay-system choice must match the age range and material being dated.",
      "Isochron linearity tests closed-system behaviour given a shared initial ratio; scatter warns of disturbance, and mixing can mimic a line.",
      "Chemically distinct systems agreeing is the strongest confirmation of an age."
     ],
@@ -3329,7 +3329,7 @@
        ]
       },
       {
-       "text": "Concordance is the decisive test, with a distinction. The uranium-238 and uranium-235 clocks in one zircon are isotopically distinct but not chemically independent: both are uranium decaying through alpha and beta steps to lead in the same crystal, so shared disturbance, and especially complete resetting, can move both together and yield concordant ages for the resetting event. Argon-argon and uranium-lead ages on one ash bed involve different elements, chemistry, and decay modes, so their agreement within uncertainty is exceedingly unlikely if either system was disturbed. That is why concordant ages from chemically distinct systems anchor timescale boundaries and extinction horizons.",
+       "text": "Concordance is the decisive test, with a distinction. The uranium-238 and uranium-235 clocks in one zircon are isotopically distinct but not chemically independent: both are uranium decaying through alpha and beta steps to lead in the same crystal, so shared disturbance, and especially complete resetting, can move both together and yield concordant ages for the resetting event. Argon-argon and uranium-lead ages on one ash bed involve different elements, chemistry, and decay modes, so their agreement within uncertainty is strong evidence against disturbance — not proof: common resetting, disturbance smaller than analytical uncertainty, and shared calibration dependencies can all preserve agreement. That is why concordant ages from chemically distinct systems anchor timescale boundaries and extinction horizons.",
        "claimIds": [
         "C07"
        ],
@@ -3360,7 +3360,7 @@
      "title": "Timescale construction and Earth's age",
      "bullets": [
       {
-       "text": "The geologic timescale merges relative order with numerical calibration. Boundaries are defined at reference sections by fossil or magnetic markers, then dated by bracketing ash beds and intrusions with radiometric ages. The IUGS International Chronostratigraphic Chart lists the resulting boundary ages, but not every entry carries an explicit uncertainty: some boundaries are defined numerically and others at reference sections, and the uncertainty lives in the dating studies behind each age. For example, argon-argon and uranium-lead dating put the Cretaceous-Paleogene boundary at 66.043 million years with an uncertainty of about 43,000 years.",
+       "text": "The geologic timescale merges relative order with numerical calibration. Boundaries are defined at reference sections by fossil or magnetic markers, then dated by bracketing ash beds and intrusions with radiometric ages. The IUGS International Chronostratigraphic Chart lists the resulting boundary ages, but not every entry carries an explicit uncertainty: some boundaries are defined numerically and others at reference sections, and the uncertainty lives in the dating studies behind each age. For example, the argon-argon chronology of Renne and colleagues (2013) put the Cretaceous-Paleogene boundary at 66.043 million years with an uncertainty of about 43,000 years including systematic terms; independent uranium-lead determinations are a separate cross-check, not part of that joint estimate.",
        "claimIds": [
         "C10"
        ],
@@ -3376,7 +3376,7 @@
        ]
       },
       {
-       "text": "Earth's age comes from meteorites, because Earth's oldest rocks have been recycled. Lead-lead dating compares lead isotope ratios across meteorites: troilite in the Canyon Diablo iron meteorite, nearly free of uranium, preserves the primitive lead composition the Solar System started with, and other meteorites plus terrestrial lead fall on the isochron defined from that starting point, giving about 4.54 billion years for Earth and the meteorites as one system. That is younger than the earliest dated Solar System solids, calcium-aluminium-rich inclusions in primitive meteorites at about 4.567 billion years: Earth finished accreting tens of millions of years after the first solids formed. Oldest terrestrial zircons near 4.4 billion years and lunar rocks near 4.5 billion years corroborate the scale.",
+       "text": "Earth's age comes from meteorites, because Earth's oldest rocks have been recycled. Lead-lead dating compares lead isotope ratios across meteorites: troilite in the Canyon Diablo iron meteorite, nearly free of uranium, preserves the primitive lead composition the Solar System started with, and other meteorites plus terrestrial lead fall on the isochron defined from that starting point, giving about 4.54 billion years for Earth and the meteorites as one system. That is younger than the earliest dated Solar System solids, calcium-aluminium-rich inclusions in primitive meteorites at about 4.567 billion years: That offset does not by itself date the end of accretion: Earth grew over an extended interval, the 4.54-billion-year lead-isotope model age carries substantial uncertainty, and accretion and core-formation duration are constrained separately by chronometers such as hafnium-tungsten. Oldest terrestrial zircons near 4.4 billion years and lunar rocks near 4.5 billion years corroborate the scale.",
        "claimIds": [
         "C11"
        ],
@@ -3482,12 +3482,12 @@
      "title": "Decay curves for three systems",
      "kind": "plot",
      "spec": "Semilog y parent fraction 1 to 0.001, x time scaled in half-lives 0-10; annotate carbon-14 half-life 5730 yr, potassium-40 1.25 Gyr, uranium-238 4.47 Gyr; shade measurable window 0.1-10 half-lives.",
-     "caption": "Decay curves: after about ten half-lives only a thousandth of the parent remains, a rule-of-thumb range limit set by measurement sensitivity.",
-     "alt": "Schematic plot figure — Decay curves for three systems: Decay curves: after about ten half-lives only a thousandth of the parent remains, a rule-of-thumb range limit set by measurement sensitivity.",
+     "caption": "On a half-life axis all three normalized decay curves coincide; their labels give the very different absolute half-lives. After about ten half-lives only a thousandth of the parent remains, a rule-of-thumb range limit set by measurement sensitivity.",
+     "alt": "Schematic plot figure — Decay curves for three systems: On a half-life axis all three normalized decay curves coincide; their labels give the very different absolute half-lives. After about ten half-lives only a thousandth of the parent remains, a rule-of-thumb range limit set by measurement sensitivity.",
      "labels": {
       "x": "Time (half-lives)",
       "y": "Parent fraction remaining (log scale)",
-      "series": "Carbon-14, potassium-40 and uranium-238 decay; measurable window shaded"
+      "series": "All three systems on one normalized curve (half-lives 5,730 years, 1.25 and 4.47 billion years); measurable window shaded"
      }
     },
     {
@@ -3714,7 +3714,7 @@
     },
     {
      "id": "q3",
-     "question": "Points scattering off an isochron most directly indicate:",
+     "question": "Points scattering off an isochron beyond analytical uncertainty most directly indicate:",
      "options": [
       "The decay constant has changed",
       "The minerals share one exact age",
@@ -3722,7 +3722,7 @@
       "Open-system disturbance or mixing"
      ],
      "answerIndex": 3,
-     "explanation": "Disturbance moves points off the closed-system line.",
+     "explanation": "Ordinary analytical uncertainty scatters points about the line; excess scatter beyond it means disturbance or mixing moved points off the closed-system line.",
      "claimIds": [
       "C06"
      ],
@@ -3956,7 +3956,7 @@
     },
     {
      "sourceId": "renne-2013-kpg",
-     "note": "Argon-argon and uranium-lead age of the Cretaceous-Paleogene boundary, 66.043 ± 0.043 Ma."
+     "note": "Argon-argon age of the Cretaceous-Paleogene boundary, 66.043 ± 0.043 Ma including systematic uncertainty."
     },
     {
      "sourceId": "connelly-2012-cai",
@@ -3965,7 +3965,7 @@
    ],
    "datedFacts": [
     {
-     "fact": "Boundary ages quoted are those of the current IUGS International Chronostratigraphic Chart and are revised as dating improves; the Cretaceous-Paleogene age 66.043 ± 0.043 Ma and its uncertainty come from the dating study cited, not from a universal chart uncertainty",
+     "fact": "Boundary ages quoted are those of the current IUGS International Chronostratigraphic Chart and are revised as dating improves; the Cretaceous-Paleogene age 66.043 ± 0.043 Ma and its uncertainty come from the cited argon-argon study (Renne et al. 2013), not from a universal chart uncertainty",
      "asOf": "2026",
      "sourceId": "iugs-timescale"
     }

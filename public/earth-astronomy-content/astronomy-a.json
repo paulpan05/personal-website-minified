@@ -248,7 +248,7 @@
      "title": "Limits, epochs, and error bars",
      "bullets": [
       {
-       "text": "Coordinates are epoch-dependent. Precession swings Earth's axis in a cone with a period near twenty-five thousand eight hundred years, moving the equinox about fifty point three arcseconds per year. A J2000 position used uncorrected in 2026 is off by roughly twenty-two arcminutes in longitude terms, far larger than modern telescope pointing tolerances of arcseconds.",
+       "text": "Coordinates are epoch-dependent. Precession swings Earth's axis in a cone with a period near twenty-five thousand eight hundred years, moving the equinox about fifty point three arcseconds per year. A J2000 position used uncorrected twenty-six years later is off by roughly twenty-two arcminutes in longitude terms, far larger than modern telescope pointing tolerances of arcseconds.",
        "claimIds": [
         "C08"
        ],
@@ -4012,9 +4012,9 @@
    ],
    "datedFacts": [
     {
-     "fact": "Solar-abundance/opacity tension and 3D/non-LTE atmosphere modelling status as surveyed in Kippenhahn et al. 2e; frontier transmission-spectroscopy cases as of Ryden & Peterson",
-     "asOf": "2012 / 2020",
-     "sourceId": "kippenhahn-stellar-2e"
+     "fact": "Frontier transmission-spectroscopy cases as surveyed in Ryden & Peterson (2020); solar-abundance/opacity tension and 3D/non-LTE atmosphere modelling status as surveyed in Kippenhahn et al. 2e (2012)",
+     "asOf": "2020",
+     "sourceId": "ryden-peterson"
     }
    ],
    "code": {
@@ -4836,7 +4836,7 @@
    ],
    "datedFacts": [
     {
-     "fact": "Neutrino evidence discriminating hadronic from leptonic gamma-ray models described as sparse and source-dependent in Longair 3e; later detections must be dated when quoted",
+     "fact": "Neutrino evidence discriminating hadronic from leptonic gamma-ray models was sparse and source-dependent in the Longair 3e assessment (2011)",
      "asOf": "2011",
      "sourceId": "longair-high-energy-3e"
     }
@@ -6633,7 +6633,7 @@
        ]
       },
       {
-       "text": "Photometric calibration chains reach millimagnitude repeatability in surveys using overlapping fields, standard stars, and atmospheric monitoring. Residual zero-point errors of one to two percent, zero point zero one to zero point zero two magnitudes, often dominate bright-star error budgets, while faint end is photon and sky noise from previous unit's budget.",
+       "text": "Photometric calibration chains reach millimagnitude repeatability in surveys using overlapping fields, standard stars, and atmospheric monitoring. Residual zero-point errors of one to two percent, zero point zero one to zero point zero two magnitudes, often dominate bright-star error budgets, while the faint end is photon and sky noise from the noise budget of AS07.",
        "claimIds": [
         "C07"
        ],
@@ -8368,7 +8368,7 @@
        ]
       },
       {
-       "text": "Future releases extend baseline, improving parallax and proper motion roughly as time span powers, and add epoch astrometry. Each Gaia release recalibrates the reference frame and parallax zero-point, so numbers from different releases are not interchangeable: mixing releases without noting frame and zero-point changes creates spurious motions, and catalogue values must be cited with their release just as counts must be dated. Release-dependent calibration applies to catalogues as much as counts.",
+       "text": "Future releases extend baseline, improving parallax and proper motion roughly as time span powers, and add epoch astrometry. Each Gaia release recalibrates the reference frame and parallax zero-point, so numbers from different releases are not interchangeable: mixing releases without noting frame and zero-point changes creates spurious motions, and a catalogue value without its release is incomplete, just as an archive count without its snapshot date is. Release-dependent calibration applies to catalogues as much as counts.",
        "claimIds": [
         "C03"
        ],
@@ -8914,7 +8914,7 @@
    "entry": {
     "invitation": "No single method reaches from nearby stars to distant galaxies. Astronomers build a ladder, each rung calibrated by the one below.",
     "whyItMatters": "Distance errors propagate into luminosities, masses, ages, and expansion rate. Ladder logic and selection bias are where cosmology succeeds or quietly fails.",
-    "shortAnswer": "Parallax anchors nearby stars geometrically. Those calibrate main-sequence fitting for clusters, RR Lyrae and Cepheid period-luminosity relations, and the tip of the red giant branch. Cepheids and red-giant tip in nearby galaxies calibrate Type Ia supernova peak luminosity, whose standardized brightness reaches hundreds of megaparsecs into smooth Hubble flow. Each rung adds random scatter and, more dangerously, systematic offsets: metallicity dependence, crowding, extinction law, photometric zero points. Errors add in quadrature for independent terms but systematics shared across rungs do not average away. Selection bias compounds this: flux-limited samples preferentially include intrinsically brighter objects at larger distances, Malmquist bias, inflating mean luminosity and underestimating distances if uncorrected. Modern ladders therefore publish full error budgets, cross-check independent rungs such as masers and eclipsing binaries, and model selection functions. Disagreement between ladder expansion rate and early-universe inference is evaluated through these budgets, chain by chain, rather than by headline numbers. Keeping those links explicit is what allows disagreement to be investigated productively instead of traded as competing headline values without shared evidence.",
+    "shortAnswer": "Parallax anchors nearby stars geometrically. Those calibrate main-sequence fitting for clusters, RR Lyrae and Cepheid period-luminosity relations, and the tip of the red giant branch. Cepheids and red-giant tip in nearby galaxies calibrate Type Ia supernova peak luminosity, whose standardized brightness reaches hundreds of megaparsecs into smooth Hubble flow. Each rung adds random scatter and, more dangerously, systematic offsets: metallicity dependence, crowding, extinction law, photometric zero points. Errors add in quadrature for independent terms but systematics shared across rungs do not average away. Selection bias compounds this: flux-limited samples preferentially include intrinsically brighter objects at larger distances, Malmquist bias, inflating mean luminosity; distances are then biased, with sign depending on which population the biased mean is applied to, if uncorrected. Modern ladders therefore publish full error budgets, cross-check independent rungs such as masers and eclipsing binaries, and model selection functions. Disagreement between ladder expansion rate and early-universe inference is evaluated through these budgets, chain by chain, rather than by headline numbers. Keeping those links explicit is what allows disagreement to be investigated productively instead of traded as competing headline values without shared evidence.",
     "canSay": [
      "Parallax anchors the ladder geometrically at the base.",
      "Cepheids and red-giant tip calibrate supernova luminosities.",
@@ -8947,7 +8947,7 @@
     },
     {
      "id": "C05",
-     "claim": "Error propagation: fractional distance error about 0.46 times modulus error; systematics add linearly if correlated."
+     "claim": "Error propagation: fractional distance error about 0.46 times modulus error; correlated systematics propagate through their covariance; linear addition is the perfectly positively correlated, same-direction special case."
     },
     {
      "id": "C06",
@@ -8963,7 +8963,7 @@
     },
     {
      "id": "C09",
-     "claim": "Hubble constant from ladder chains near 73 km/s/Mpc versus Planck model inference near 67.4 km/s/Mpc, as reported through 2020-era literature and Planck 2018 (2020); tension under scrutiny."
+     "claim": "Hubble constant from the SH0ES ladder chain 73.04 ± 1.04 km/s/Mpc (Riess et al. 2022) versus Planck model inference near 67.4 km/s/Mpc (Planck 2018 results, 2020); tension under scrutiny."
     },
     {
      "id": "C10",
@@ -9038,14 +9038,14 @@
      "title": "Evidence: two chains and the expansion rate",
      "bullets": [
       {
-       "text": "Local ladder chains reported through 2020-era literature give a Hubble constant near 73 kilometres per second per megaparsec with uncertainty near 1, while Planck cosmic microwave background inference under the standard model gives 67.4 plus or minus 0.5, as of Planck 2018 results published in 2020. Gap exceeds combined formal errors, motivating scrutiny of both chains.",
+       "text": "The SH0ES local ladder chain reported in 2022 gives a Hubble constant of 73.04 plus or minus 1.04 kilometres per second per megaparsec (Riess et al. 2022, using Gaia-era parallaxes among its geometric anchors), while Planck cosmic microwave background inference under the standard model gives 67.4 plus or minus 0.5, as of Planck 2018 results published in 2020. Gap exceeds combined formal errors, motivating scrutiny of both chains.",
        "claimIds": [
         "C09"
        ],
        "sourceRefs": [
         {
-         "sourceId": "ryden-peterson",
-         "locator": "distance scale, ladder systematics and selection bias"
+         "sourceId": "riess-2022-shoes",
+         "locator": "ApJ 934, L7 (2022): H0 = 73.04 ± 1.04 km/s/Mpc"
         },
         {
          "sourceId": "planck-2018-vi",
@@ -9054,15 +9054,15 @@
        ]
       },
       {
-       "text": "Discriminating evidence is rung-by-rung: Gaia parallaxes recalibrated Cepheid zero point; TRGB and maser anchors give intermediate to similar local values depending sample; gravitational-wave standard sirens, independent of ladder, remain less precise but consistent within larger errors. No single overlooked error of the required size had been established in the analyses surveyed in those sources, stated as of 2020; later chains must be dated when quoted.",
+       "text": "Discriminating evidence is rung-by-rung: Gaia DR3 parallaxes (released 2022-06-13) recalibrated the Cepheid zero point; TRGB and maser anchors give intermediate to similar local values depending on sample; gravitational-wave standard sirens, independent of the ladder, remain less precise but consistent within larger errors. In the analyses surveyed here, through the 2022 SH0ES measurement and Gaia DR3, no single overlooked error of the required size had been established; each later chain carries its own date and calibration.",
        "claimIds": [
         "C09",
         "C08"
        ],
        "sourceRefs": [
         {
-         "sourceId": "ryden-peterson",
-         "locator": "distance scale, ladder systematics and selection bias"
+         "sourceId": "riess-2022-shoes",
+         "locator": "ApJ 934, L7 (2022): ladder anchors and systematics tests"
         },
         {
          "sourceId": "esa-gaia-dr3",
@@ -9083,7 +9083,7 @@
        ]
       },
       {
-       "text": "Historical caution: Hubble original distance scale erred by factor near seven from confusing stellar populations and Cepheid types. Modern budgets guard known traps, population, metallicity, crowding, but history argues for independent rungs and blinded analyses where feasible, practices now adopted in several ladder programmes.",
+       "text": "Historical caution: Hubble original distance scale erred by a factor near seven from several compounding errors: confusing stellar populations and Cepheid types, misidentifying luminous nebular regions in distant galaxies as individual bright stars, and calibration errors in the secondary indicators. Modern budgets guard known traps, population, metallicity, crowding, but history argues for independent rungs and blinded analyses where feasible, practices now adopted in several ladder programmes.",
        "claimIds": [
         "C01"
        ],
@@ -9114,7 +9114,7 @@
        ]
       },
       {
-       "text": "Two-rung propagation example: parallax zero point two percent, Cepheid relation scatter averaged to one percent, supernova standardization one point five percent, peculiar velocity correction one percent: quadrature total near two point one percent if independent. Correlated photometric zero point across rungs must add linearly for that component, raising total and dominating careful budgets.",
+       "text": "Two-rung propagation example: parallax zero point 0.2 percent, Cepheid relation scatter averaged to 1.0 percent, supernova standardization 1.5 percent, peculiar velocity correction 1.0 percent: quadrature total near 2.1 percent if independent. A photometric zero point shared across rungs is correlated, so its contribution propagates through the covariance between rungs: perfectly positively correlated contributions acting in the same direction add linearly, other correlations give intermediate totals, and a shared offset can partly cancel in differences between rungs. Careful budgets therefore carry the covariance, not a blanket linear-addition rule.",
        "claimIds": [
         "C05"
        ],
@@ -9126,7 +9126,7 @@
        ]
       },
       {
-       "text": "Malmquist bias quantification: Gaussian luminosity function scatter sigma_M in flux-limited sample shifts mean absolute magnitude brightward by about one point three eight sigma_M squared magnitudes for uniform density. Scatter zero point five magnitudes gives bias near zero point three five magnitudes, distance underestimated near fifteen percent if sample mean treated as population mean.",
+       "text": "Malmquist bias quantification: Gaussian luminosity function scatter sigma_M in flux-limited sample shifts mean absolute magnitude brightward by about one point three eight sigma_M squared magnitudes for uniform density. Scatter zero point five magnitudes gives bias near zero point three five magnitudes. Which population is calibrated decides the sign: assigning the unbiased population mean luminosity to preferentially bright detections underestimates their distances by about fifteen percent, while using the biased bright sample mean to calibrate ordinary population members overestimates their distances by about seventeen percent.",
        "claimIds": [
         "C06"
        ],
@@ -9233,7 +9233,7 @@
      "caption": "Flux limits select brighter objects at larger distances, biasing means.",
      "alt": "Schematic plot figure — Malmquist bias in flux-limited sample: Flux limits select brighter objects at larger distances, biasing means.",
      "labels": {
-      "x": "Distance",
+      "x": "Distance (Mpc, log scale)",
       "y": "Absolute magnitude",
       "series": "Detection limit; detected stars skewed bright at large distance"
      }
@@ -9346,7 +9346,7 @@
     {
      "id": "k7",
      "front": "Correlated systematics handling?",
-     "back": "Add linearly for shared component; quadrature only for independent terms.",
+     "back": "Propagate shared components through their covariance — linear addition only for perfect positive correlation in the same direction; quadrature only for independent terms.",
      "claimIds": [
       "C05"
      ],
@@ -9388,14 +9388,18 @@
     {
      "id": "k10",
      "front": "H0 tension values, dated?",
-     "back": "Ladder near 73 versus Planck model 67.4 km/s/Mpc, as of Planck 2018 (2020) and ladder chains reported through 2020.",
+     "back": "Ladder near SH0ES 73.04 ± 1.04 km/s/Mpc (Riess et al. 2022) versus Planck model 67.4 ± 0.5 km/s/Mpc (Planck 2018 results, 2020).",
      "claimIds": [
       "C09"
      ],
      "sourceRefs": [
       {
-       "sourceId": "ryden-peterson",
-       "locator": "distance scale, ladder systematics and selection bias"
+       "sourceId": "riess-2022-shoes",
+       "locator": "ApJ 934, L7 (2022): H0 = 73.04 ± 1.04 km/s/Mpc"
+      },
+      {
+       "sourceId": "planck-2018-vi",
+       "locator": "Planck 2018 results VI (2020): base-model H0"
       }
      ]
     }
@@ -9488,7 +9492,7 @@
     },
     {
      "id": "q5",
-     "question": "Correlated systematic across rungs should be:",
+     "question": "A systematic shared across rungs with perfect positive correlation, acting in the same direction on the total, should be:",
      "options": [
       "Subtracted from total",
       "Added linearly for that component",
@@ -9496,7 +9500,7 @@
       "Ignored after averaging"
      ],
      "answerIndex": 1,
-     "explanation": "Shared errors do not average away.",
+     "explanation": "Perfectly positively correlated, same-direction contributions add linearly; general correlations propagate through covariance, and shared offsets can cancel in differences.",
      "claimIds": [
       "C05"
      ],
@@ -9683,6 +9687,10 @@
     {
      "sourceId": "planck-2018-vi",
      "note": "Early-universe H0 inference chain."
+    },
+    {
+     "sourceId": "riess-2022-shoes",
+     "note": "SH0ES ladder measurement H0 = 73.04 ± 1.04 km/s/Mpc (2022)."
     }
    ],
    "datedFacts": [
@@ -9692,9 +9700,9 @@
      "sourceId": "planck-2018-vi"
     },
     {
-     "fact": "Local ladder H0 near 73 km/s/Mpc as reported in ladder literature surveyed through 2020; later chains must be dated and sourced when quoted",
-     "asOf": "2020",
-     "sourceId": "ryden-peterson"
+     "fact": "SH0ES local ladder H0 = 73.04 ± 1.04 km/s/Mpc (Riess et al. 2022), with Gaia DR3 parallaxes released 2022-06-13 among the geometric anchors",
+     "asOf": "2022",
+     "sourceId": "riess-2022-shoes"
     }
    ],
    "code": {

@@ -4810,7 +4810,7 @@
        ]
       },
       {
-       "text": "Modern opacity tables compute millions of spectral lines for stated mixtures. In Kippenhahn et al. (2012), remaining uncertainties of five to ten percent in key layers affected solar-model sound speeds and pulsation predictions, and the solar abundance–opacity tension was actively investigated with laboratory measurements; that status is dated 2012 in the source cited here, so it should not be quoted as current without a post-2012 source.",
+       "text": "Modern opacity tables compute millions of spectral lines for stated mixtures. In Kippenhahn et al. (2012), remaining uncertainties of five to ten percent in key layers affected solar-model sound speeds and pulsation predictions, and the solar abundance–opacity tension was actively investigated with laboratory measurements; that status is the 2012 assessment in the source cited here, not a current-status claim.",
        "claimIds": [
         "C04"
        ],
@@ -11568,7 +11568,7 @@
    "datedFacts": [
     {
      "fact": "Gaia DR3 astrometry used as parallax zero-point source",
-     "asOf": "2026-12-31",
+     "asOf": "2022-06-13 (Gaia DR3 release)",
      "sourceId": "esa-gaia-dr3"
     }
    ],

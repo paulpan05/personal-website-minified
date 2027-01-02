@@ -47,6 +47,23 @@
  *   deployed lecture metadata/manifest fingerprint must match the
  *   current reading source fingerprint; missing metadata or missing
  *   fingerprint fails as alignment-unproven
+ * - citation chronology: a dated claim (dated-fact year/as-of, or a
+ *   year stated in a cited bullet/card/quiz) later than every cited
+ *   source's publication year fires, as does a post-assessment claim
+ *   cited only to that assessment, and a historical cutoff ("stated
+ *   as of YYYY") supported by a source released after the cutoff.
+ *   Future projection years and living-archive sources (no year in
+ *   the citation) are exempt: a projection is assessed, not observed.
+ * - editorial residue: imperative editorial instructions in student
+ *   text fire ("refresh against later surveys", "must be dated when
+ *   quoted", "should not be quoted as current"), as do bare-
+ *   imperative items under the rendered "You can say" / "Be careful
+ *   not to claim" headings, which invert into instructions to do the
+ *   wrong thing or read as learning objectives, not statements.
+ * - cross-unit references: "previous/next unit" topic references and
+ *   explicit unit-id references must match the registry neighbour /
+ *   named unit's topic; a topic matching a different unit's title
+ *   while matching the referenced unit not at all fires.
  *
  * --self-test proves every gate can fail on known-bad fixtures; it must
  * pass before trusting a green run.
@@ -371,6 +388,325 @@ export function diagramLabelErrors(units) {
         errors.push(
           `${u.id}/${d.id}: diagram title needs ${lines.length} lines at ${DIAGRAM_TITLE_WRAP} chars (max ${DIAGRAM_TITLE_MAX_LINES}); shorten it instead of truncating: ${d.title}`,
         )
+    }
+  }
+  return errors
+}
+
+
+// ---------------------------------------------------------------------------
+// Citation-chronology, editorial-residue, and cross-unit reference gates.
+// Added in fix loop 5 after re-audit 4 found the classes live: a 2022
+// catalogue cited as evidence for a "stated as of 2020" survey, a
+// 4.9-sigma figure from 2020+2022 results attached to a 2017 textbook,
+// a post-AR6 claim cited only to AR6 (2021), an exposed "refresh
+// against later surveys" editorial instruction, imperative items
+// under "Be careful not to claim", and a mass-function reference to
+// "the previous unit" when mass functions belong two units back.
+// ---------------------------------------------------------------------------
+
+/** Latest year named in a citation, or null for living archives. */
+export function sourceYear(cite) {
+  const years = [...String(cite ?? '').matchAll(/\b(19\d\d|20\d\d)\b/g)].map(
+    (m) => Number(m[1]),
+  )
+  return years.length ? Math.max(...years) : null
+}
+
+// Claim years are observed/assessed years up to the present corpus
+// vintage; later years are projections a source may legitimately
+// assess (e.g. 2081-2100 warming assessed in IPCC AR6, 2021).
+const CLAIM_YEAR_MAX = 2026
+function claimYears(text) {
+  return [...String(text ?? '').matchAll(/\b(19\d\d|20\d\d)\b/g)]
+    .map((m) => Number(m[1]))
+    .filter((y) => y <= CLAIM_YEAR_MAX)
+}
+
+export function citationChronologyErrors(units, sources) {
+  const errors = []
+  const citeById = new Map(sources.map((s) => [s.id, s.cite]))
+  const yearOf = (id) => sourceYear(citeById.get(id))
+  const checkCitedText = (where, text, refs) => {
+    const allRefYears = (refs ?? []).map((r) => yearOf(r.sourceId))
+    // A living archive (no publication year) can carry a current
+    // dated claim alongside an older textbook citation.
+    if (allRefYears.includes(null)) return
+    const refYears = allRefYears.filter((y) => y !== null)
+    if (!refYears.length) return
+    const latestSource = Math.max(...refYears)
+    const years = claimYears(text)
+    if (years.length && Math.max(...years) > latestSource)
+      errors.push(
+        `${where}: dated claim year ${Math.max(...years)} is later than cited source year ${latestSource} (${(refs ?? []).map((r) => r.sourceId).join(', ')})`,
+      )
+    // Post-assessment claim cited only to that assessment or older.
+    const postYear = String(text).match(/\bpost-(20\d\d)\b/)
+    if (postYear && Number(postYear[1]) >= latestSource)
+      errors.push(
+        `${where}: post-${postYear[1]} claim cited only to source(s) from ${latestSource} or earlier`,
+      )
+    if (/\bpost-AR6\b/.test(text) && latestSource <= 2021)
+      errors.push(
+        `${where}: post-AR6 claim cited only to IPCC AR6 (2021) or earlier`,
+      )
+    // Historical cutoff supported by a source released after it:
+    // the cited evidence was not available to the purported survey.
+    const cutoff = String(text).match(
+      /\b(?:stated as of|surveyed through|reported through) (20\d\d)\b/,
+    )
+    if (cutoff && latestSource > Number(cutoff[1]))
+      errors.push(
+        `${where}: stated as of ${cutoff[1]} but cited source released ${latestSource}, after the cutoff`,
+      )
+  }
+  for (const u of units) {
+    for (const [i, fact] of (u.datedFacts ?? []).entries()) {
+      const y = yearOf(fact.sourceId)
+      if (y === null) continue
+      const years = [
+        ...claimYears(fact.fact),
+        ...claimYears(fact.asOf),
+      ]
+      if (years.length && Math.max(...years) > y)
+        errors.push(
+          `${u.id}.datedFacts[${i}]: dated claim/as-of year ${Math.max(...years)} is later than cited source ${fact.sourceId} (${y})`,
+        )
+      checkCitedText(`${u.id}.datedFacts[${i}]`, fact.fact, [
+        { sourceId: fact.sourceId },
+      ])
+    }
+    for (const section of u.sections ?? [])
+      for (const [i, bullet] of (section.bullets ?? []).entries())
+        checkCitedText(
+          `${u.id}.sections.${section.id}.bullets[${i}]`,
+          bullet.text,
+          bullet.sourceRefs,
+        )
+    for (const card of u.cards ?? [])
+      checkCitedText(
+        `${u.id}.cards.${card.id}`,
+        `${card.front} ${card.back}`,
+        card.sourceRefs,
+      )
+    for (const q of u.quiz ?? [])
+      checkCitedText(
+        `${u.id}.quiz.${q.id}`,
+        `${q.question} ${(q.options ?? []).join(' ')} ${q.explanation ?? ''}`,
+        q.sourceRefs,
+      )
+  }
+  return errors
+}
+
+const EDITORIAL_PATTERNS = [
+  [/\brefresh against\b/i, 'editorial refresh instruction'],
+  [/\bupdate against later\b/i, 'editorial update instruction'],
+  [/\bmust be dated\b/i, 'editorial dating instruction (must be dated when used/quoted)'],
+  [/\bwhen quoted\b/i, 'editorial quoting instruction'],
+  [/\bshould not be quoted as current\b/i, 'editorial currency instruction'],
+  [/\bneed(s)? periodic refresh\b/i, 'editorial refresh instruction'],
+  [/\bto be (updated|checked|verified) against\b/i, 'editorial update instruction'],
+]
+
+// Bare-imperative first words. Under "Be careful not to claim" these
+// read as instructions to make the mistake; under "You can say" they
+// read as learning objectives instead of statements a student can
+// say. Proposition items ("That ...", "Do not ...", noun-phrase
+// claims) pass. Noun-ambiguous openers (Map, Group, Survey, Read)
+// are deliberately excluded; State is included because every live
+// use was an imperative except one, reworded in loop 5.
+const IMPERATIVE_OPENERS = new Set([
+  'Add', 'Apply', 'Assume', 'Attribute', 'Average', 'Avoid', 'Base',
+  'Blame', 'Borrow', 'Calculate', 'Call', 'Check', 'Cite', 'Claim',
+  'Combine', 'Compare', 'Confuse', 'Construct', 'Convert',
+  'Correlate', 'Credit', 'Date', 'Describe', 'Distinguish', 'Divide',
+  'Estimate', 'Explain', 'Expect', 'Extrapolate', 'Fit',
+  'Generalize', 'Give', 'Identify', 'Ignore', 'Infer', 'Interpret',
+  'Judge', 'Keep', 'Label', 'List', 'Match', 'Measure', 'Mention',
+  'Mix', 'Model', 'Multiply', 'Name', 'Note', 'Observe', 'Predict',
+  'Present', 'Project', 'Propagate', 'Prove', 'Put', 'Quote', 'Rank',
+  'Record', 'Refresh', 'Remember', 'Remove', 'Replace', 'Report',
+  'Revise', 'Scale', 'Separate', 'Set', 'Show', 'Solve', 'State',
+  'Subtract', 'Sum', 'Take', 'Tell', 'Test', 'Transfer', 'Treat',
+  'Trust', 'Update', 'Use', 'Verify', 'Write',
+])
+
+export function editorialResidueErrors(units) {
+  const errors = []
+  for (const u of units) {
+    // Student-facing strings only: the diagram spec is internal
+    // compose data and source notes are provenance, not lesson text.
+    const walk = (value, path) => {
+      if (typeof value === 'string') {
+        for (const [pattern, label] of EDITORIAL_PATTERNS)
+          if (pattern.test(value))
+            errors.push(`${path}: ${label} (${pattern})`)
+      } else if (Array.isArray(value))
+        value.forEach((v, i) => walk(v, `${path}[${i}]`))
+      else if (value && typeof value === 'object')
+        for (const [k, v] of Object.entries(value)) {
+          if (k === 'spec') continue
+          walk(v, `${path}.${k}`)
+        }
+    }
+    const { sources: _sources, ...studentFacing } = u
+    walk(studentFacing, u.id)
+    for (const field of ['canSay', 'shouldNotClaim'])
+      for (const item of u.entry?.[field] ?? []) {
+        const first = String(item).match(/[A-Za-z']+/)?.[0]
+        if (first && IMPERATIVE_OPENERS.has(first))
+          errors.push(
+            `${u.id}.entry.${field}: bare-imperative item under rendered heading inverts into an instruction: "${item}"`,
+          )
+      }
+  }
+  return errors
+}
+
+const TOPIC_STOPWORDS = new Set(
+  ('the a an and or of to in on for with from by as at is are was were be been ' +
+    'that this these those it its their they them then than so such into over ' +
+    'under between within without about after before during through per via ' +
+    'unit units previous next earlier later following preceding subject ' +
+    'treated develops developed develop discussion covered covers cover ' +
+    'where which what when how why who whom whose one two first second ' +
+    'also more most other others same each every any all not no nor but if ' +
+    'because while although however therefore thus hence instead rather ' +
+    'often many much few several various given using used use uses make ' +
+    'makes made take takes get gets set sets way ways part parts form forms ' +
+    'near far high low large small long short strong weak full')
+    .split(' '),
+)
+
+function topicWords(text) {
+  return new Set(
+    String(text ?? '')
+      .toLowerCase()
+      .replace(/[^a-z0-9\s-]/g, ' ')
+      .split(/[\s-]+/)
+      .filter((w) => w.length >= 3 && !TOPIC_STOPWORDS.has(w))
+      .map((w) => w.replace(/(ing|edly|edly|ed|es|s)$/, '')),
+  )
+}
+
+export function crossUnitReferenceErrors(units) {
+  const errors = []
+  const ordered = [...units].sort((a, b) => {
+    const rank = (u) => (u.id.startsWith('AS') ? 1 : 0)
+    const num = (u) => Number(u.id.replace(/\D/g, ''))
+    return rank(a) - rank(b) || num(a) - num(b)
+  })
+  const byId = new Map(ordered.map((u) => [u.id, u]))
+  const indexOf = new Map(ordered.map((u, i) => [u.id, i]))
+  const titleWords = new Map(
+    ordered.map((u) => [u.id, topicWords(u.title)]),
+  )
+  const bodyWords = new Map(
+    ordered.map((u) => [
+      u.id,
+      topicWords(
+        `${u.title} ${u.summary ?? ''} ${u.question ?? ''} ` +
+          (u.claims ?? []).map((c) => c.claim).join(' '),
+      ),
+    ]),
+  )
+  const overlap = (words, set) =>
+    [...words].filter((w) => set.has(w)).length
+  // A reference is wrong when its topic phrase matches a different
+  // unit's title in at least two words and matches the referenced
+  // unit's title less well (the AS71 mass-function case: previous
+  // unit AS70 disk dynamics, mass functions in AS69's title).
+  // The topic phrase is extracted syntactically around the
+  // reference ("mass function of the previous unit", "next unit on
+  // perturbations", "Model atmospheres, the next unit's subject"),
+  // not from the whole sentence, so incidental mentions elsewhere
+  // in the sentence do not fire. Vague references with no strong
+  // title match elsewhere pass.
+  const checkReference = (where, phrase, target) => {
+    if (!target) {
+      errors.push(`${where}: cross-unit reference has no registry target`)
+      return
+    }
+    const words = topicWords(phrase)
+    const targetTitleOverlap = overlap(words, titleWords.get(target.id))
+    for (const other of ordered) {
+      if (other.id === target.id) continue
+      const otherOverlap = overlap(words, titleWords.get(other.id))
+      if (otherOverlap >= 2 && otherOverlap > targetTitleOverlap) {
+        errors.push(
+          `${where}: topic reference "${phrase.trim()}" matches ${other.id} (${other.title}), not referenced ${target.id} (${target.title})`,
+        )
+        return
+      }
+    }
+  }
+  const lastWords = (text, n) =>
+    String(text).trim().split(/\s+/).slice(-n).join(' ')
+  const topicPhrase = (sentence) => {
+    let m
+    if ((m = sentence.match(/\b(?:previous|next) unit on ([^,.;]+)/i)))
+      return m[1]
+    if ((m = sentence.match(/([^,.;]+), the (?:previous|next) unit's subject/i)))
+      return lastWords(m[1], 4)
+    if ((m = sentence.match(/([^,.;]+), treated (?:in the )?(?:previous|next) unit/i)))
+      return m[1].split(/\b(?:are|is|was|were)\b/i)[0]
+    if ((m = sentence.match(/([^,.;]+) (?:of|in|from) the (?:previous|next) unit\b/i)))
+      return lastWords(m[1], 5)
+    if ((m = sentence.match(/([^,.;]+) (?:previous|next) unit's (\w+)/i)))
+      return `${lastWords(m[1], 4)} ${m[2]}`
+    if ((m = sentence.match(/([^,.;]+) (?:previous|next) unit\b/i)))
+      return lastWords(m[1], 5)
+    return sentence
+  }
+  const idTopicPhrase = (sentence, id) => {
+    const m = sentence.match(
+      new RegExp(`([^,.;:]+) (?:in|of|from) ${id}\\b`),
+    )
+    if (m) return lastWords(m[1], 5)
+    const idx = sentence.indexOf(id)
+    return lastWords(sentence.slice(0, idx), 6)
+  }
+  for (const u of ordered) {
+    const strings = []
+    const walk = (value, path) => {
+      if (typeof value === 'string') strings.push([path, value])
+      else if (Array.isArray(value))
+        value.forEach((v, i) => walk(v, `${path}[${i}]`))
+      else if (value && typeof value === 'object')
+        for (const [k, v] of Object.entries(value)) {
+          // Internal compose data and provenance notes are not
+          // student-facing topic references.
+          if (k === 'spec' || k === 'sources' || k === 'prereqs') continue
+          walk(v, `${path}.${k}`)
+        }
+    }
+    walk(u, u.id)
+    for (const [path, text] of strings) {
+      for (const sentence of String(text).split(/(?<=[.!?])\s+/)) {
+        const rel = sentence.match(
+          /\b(previous|preceding|next|following) unit\b/i,
+        )
+        if (rel) {
+          const delta = /previous|preceding/i.test(rel[1]) ? -1 : 1
+          checkReference(
+            path,
+            topicPhrase(sentence),
+            ordered[indexOf.get(u.id) + delta],
+          )
+        }
+        for (const m of sentence.matchAll(/\b(E\d{2}|AS\d{2})\b/g)) {
+          if (m[1] === u.id) continue
+          if (!byId.has(m[1]))
+            errors.push(`${path}: reference to unknown unit ${m[1]}`)
+          else
+            checkReference(
+              path,
+              idTopicPhrase(sentence, m[1]),
+              byId.get(m[1]),
+            )
+        }
+      }
     }
   }
   return errors
@@ -736,6 +1072,96 @@ function selfTest() {
   expect('lecture alignment edited reading fires against old stamp',
     lectureAlignmentErrors(new Map([['E01', unitSourceFingerprint(unitText.replace('Sample', 'Corrected'))]]),
       { E01: { sourceFingerprint: fp } }), 1)
+
+  // Citation chronology: dated claim after source, post-assessment
+  // claim on the assessment alone, and a cutoff predating its source
+  // must all fire; a projection year and a living archive must pass.
+  const chronSources = [
+    { id: 'old-book', cite: 'Old, Textbook (Cambridge 2017)' },
+    { id: 'ar6', cite: 'IPCC AR6 Working Group I (2021)' },
+    { id: 'gaia', cite: 'ESA Gaia DR3 (released 2022-06-13)' },
+    { id: 'archive', cite: 'Living data archive (agency)' },
+  ]
+  const chronUnit = (over) => ({
+    id: 'E01', title: 'Sample', summary: '', question: '', claims: [],
+    entry: { canSay: [], shouldNotClaim: [] }, sections: [], cards: [],
+    quiz: [], datedFacts: [], ...over,
+  })
+  expect('chronology dated fact after source fires',
+    citationChronologyErrors([chronUnit({
+      datedFacts: [{ fact: 'Modern value measured in 2024', asOf: '2024', sourceId: 'old-book' }],
+    })], chronSources), 1)
+  expect('chronology post-AR6 claim on AR6 alone fires',
+    citationChronologyErrors([chronUnit({
+      sections: [{ id: 's', bullets: [{ text: 'Some post-AR6 analyses find higher ratios.', sourceRefs: [{ sourceId: 'ar6' }] }] }],
+    })], chronSources), 1)
+  expect('chronology cutoff before source release fires',
+    citationChronologyErrors([chronUnit({
+      sections: [{ id: 's', bullets: [{ text: 'No error established, stated as of 2020.', sourceRefs: [{ sourceId: 'gaia' }] }] }],
+    })], chronSources), 1)
+  expect('chronology bullet year after source fires',
+    citationChronologyErrors([chronUnit({
+      sections: [{ id: 's', bullets: [{ text: 'The 2022 measurement gives 73.0.', sourceRefs: [{ sourceId: 'old-book' }] }] }],
+    })], chronSources), 1)
+  expect('chronology living archive alongside textbook passes',
+    citationChronologyErrors([chronUnit({
+      sections: [{ id: 's', bullets: [{ text: 'Present-day air exceeded 420 ppm as of 2025.', sourceRefs: [{ sourceId: 'old-book' }, { sourceId: 'archive' }] }] }],
+    })], chronSources), 0)
+  expect('chronology projection and living archive pass',
+    citationChronologyErrors([chronUnit({
+      datedFacts: [
+        { fact: 'Assessed 2081-2100 warming medians', asOf: '2021', sourceId: 'ar6' },
+        { fact: 'Record through 2024', asOf: '2024', sourceId: 'archive' },
+      ],
+    })], chronSources), 0)
+  // Editorial residue: refresh/dating instructions and imperative
+  // heading items fire; proposition items pass.
+  expect('editorial refresh instruction fires',
+    editorialResidueErrors([chronUnit({
+      datedFacts: [{ fact: 'Peak as assessed in Mo et al. (2010); refresh against later surveys', asOf: '2010', sourceId: 'old-book' }],
+    })]), 1)
+  expect('editorial must-be-dated instruction fires',
+    editorialResidueErrors([chronUnit({
+      datedFacts: [{ fact: 'Later detections must be dated when quoted', asOf: '2017', sourceId: 'old-book' }],
+    })]), 1)
+  expect('editorial imperative shouldNotClaim inversion fires',
+    editorialResidueErrors([chronUnit({
+      entry: { canSay: [], shouldNotClaim: ['Apply a global mean rate as the local rate.'] },
+    })]), 1)
+  expect('editorial imperative canSay objective fires',
+    editorialResidueErrors([chronUnit({
+      entry: { canSay: ['Construct a sediment budget and predict shoreline trend.'], shouldNotClaim: [] },
+    })]), 1)
+  expect('editorial proposition items pass',
+    editorialResidueErrors([chronUnit({
+      entry: {
+        canSay: ['Plates are the cold upper boundary layer.'],
+        shouldNotClaim: ['That plates float on liquid magma.', 'Do not apply a global rate locally.'],
+      },
+    })]), 0)
+  // Cross-unit references: mass-function topic pointing at the
+  // previous unit fires when mass functions are two units back;
+  // the corrected explicit reference and a correct next-unit
+  // reference pass.
+  const xrefUnits = [
+    { id: 'AS69', title: 'Galaxy types, scaling relations, mass functions', summary: 'Scaling relations link mass and light.', question: '', claims: [], entry: { canSay: [], shouldNotClaim: [] }, sections: [], cards: [], quiz: [], datedFacts: [] },
+    { id: 'AS70', title: 'Disk and elliptical dynamics; dark-matter halos', summary: 'Rotation curves require halos.', question: '', claims: [], entry: { canSay: [], shouldNotClaim: [] }, sections: [], cards: [], quiz: [], datedFacts: [] },
+    { id: 'AS71', title: 'Star formation in galaxies', summary: 'Gas cycles set star formation.', question: '', claims: [], entry: { canSay: [], shouldNotClaim: [] },
+      sections: [{ id: 's', bullets: [{ text: 'A consistency check linking surveys with the local mass function of the previous unit.', sourceRefs: [] }] }],
+      cards: [], quiz: [], datedFacts: [] },
+  ]
+  expect('cross-unit previous-unit topic mismatch fires',
+    crossUnitReferenceErrors(xrefUnits), 1)
+  const xrefFixed = JSON.parse(JSON.stringify(xrefUnits))
+  xrefFixed[2].sections[0].bullets[0].text =
+    'A consistency check linking surveys with the local mass function of AS69.'
+  expect('cross-unit explicit correct reference passes',
+    crossUnitReferenceErrors(xrefFixed), 0)
+  const xrefNext = JSON.parse(JSON.stringify(xrefUnits))
+  xrefNext[1].sections = [{ id: 's', bullets: [{ text: 'Star formation in galaxies is treated in the next unit.', sourceRefs: [] }] }]
+  xrefNext[2].sections = []
+  expect('cross-unit next-unit topic match passes',
+    crossUnitReferenceErrors(xrefNext), 0)
   for (const [name, errors, min] of extra) {
     const ok = min === 0 ? errors.length === 0 : errors.length >= min
     if (!ok) { failed++; console.error(`self-test FAIL: ${name}: ${errors.join('; ') || 'no errors'}`) }
@@ -764,6 +1190,9 @@ if (isMain) {
     ...earthAstronomyGateErrors(units, sources),
     ...componentGateErrors(components),
     ...diagramLabelErrors(units),
+    ...citationChronologyErrors(units, sources),
+    ...editorialResidueErrors(units),
+    ...crossUnitReferenceErrors(units),
     ...(metaArg >= 0
       ? lectureAlignmentErrors(fingerprintByUnit, loadLectureMetadata(resolve(process.argv[metaArg + 1])))
       : []),
