@@ -5,7 +5,7 @@
    "code": "ER1",
    "slug": "rise-of-novel",
    "title": "The Rise of the Novel: Defoe, Richardson, Fielding",
-   "question": "What formal inventions let prose fiction claim to tell the truth about ordinary life?",
+   "question": "What formal adaptations and innovations let prose fiction claim to tell the truth about ordinary life?",
    "prereqs": [
     "MR11"
    ],
@@ -13,21 +13,21 @@
    "accelerated": true,
    "entry": {
     "invitation": "Three early novels ask you to believe invented people as if they were real neighbours.",
-    "whyItMatters": "These books set the habits later fiction still uses: dated detail, private letters, and a narrator who argues with you. Seeing the machinery being invented makes later realism easier to judge.",
-    "shortAnswer": "In the early eighteenth century, prose fiction learned to imitate evidence. Defoe's Robinson Crusoe (1719) piles up dates, tools, and supplies until a made-up life feels documented. Richardson's Pamela (1740) is told in letters written close to the events, so readers seem to watch a servant girl think and resist in real time. Fielding answers both in Tom Jones (1749): his narrator openly arranges the story, jokes with the reader, and claims truth not from documents but from a probable picture of human nature. None of these books simply copies life. Each invents a form — journal, letter, comic history — that makes invention feel credible, and each form quietly decides whose inner life counts as worth recording. Reading them together shows realism being argued into existence, not simply discovered.",
+    "whyItMatters": "These books set the habits later fiction still uses: dated detail, private letters, and a narrator who argues with you. Seeing that machinery being assembled from older forms makes later realism easier to judge.",
+    "shortAnswer": "In the early eighteenth century, prose fiction learned to imitate evidence. Defoe's Robinson Crusoe (1719) piles up dates, tools, and supplies until a made-up life feels documented. Richardson's Pamela (1740) is told mainly in Pamela's letters and later journal, with replies from her parents and other correspondents, much of it written close to the events, so readers seem to watch a servant girl think and resist in real time. Fielding answers both in Tom Jones (1749): his narrator openly arranges the story, jokes with the reader, and claims truth not from documents but from a probable picture of human nature. None of these books simply copies life. None invents its form from nothing — English epistolary fiction predates Richardson by decades, including work associated with Aphra Behn in 1684 — but each adapts journal, letter, or comic history so that invention feels credible, and each form quietly decides whose inner life counts as worth recording. Reading them together shows realism being argued into existence, not simply discovered.",
     "canSay": [
      "Defoe, Richardson, and Fielding offer three rival truth-effects: record, letter, and comic history.",
-     "Pamela's letters create immediacy by seeming written before outcomes are known.",
+     "Pamela's mainly letter-and-journal narration, punctuated by other correspondents, creates immediacy by seeming written before outcomes are known.",
      "Fielding parodies Pamela in Shamela before writing his own large comic novels."
     ],
     "shouldNotClaim": [
-     "The novel was invented in England from nothing in 1719.",
+     "The novel, or epistolary fiction, was invented in England from nothing in 1719 or 1740.",
      "Realistic detail guarantees that a narrator is telling the truth."
     ],
-    "sixtySeconds": "Defoe makes fiction look like a documented record of survival. Richardson makes it feel like private letters overheard as events unfold. Fielding exposes the arranging hand and asks to be trusted for probability and judgment instead."
+    "sixtySeconds": "Defoe makes fiction look like a documented record of survival. Richardson makes it feel like mainly Pamela's letters and journal, answered by her parents and others, overheard as events unfold. Fielding exposes the arranging hand and asks to be trusted for probability and judgment instead."
    },
    "primary": {
-    "work": "Daniel Defoe, Robinson Crusoe (opening chapter and island journal); Samuel Richardson, Pamela (opening letters to her parents); Henry Fielding, Tom Jones (Book I, chapter 1 and narrator prefatory chapters)",
+    "work": "Daniel Defoe, Robinson Crusoe (opening chapter and island journal); Samuel Richardson, Pamela (opening exchange: Pamela's first letter and her father's reply, Letter II); Henry Fielding, Tom Jones (Book I, chapter 1 and narrator prefatory chapters)",
     "edition": "Public-domain texts via Project Gutenberg / Standard Ebooks",
     "translator": null,
     "rights": "public-domain",
@@ -35,7 +35,7 @@
      "text": "I was born in the year 1632, in the city of York, of a good family, though not of that country, my father being a foreigner of Bremen, who settled first at Hull.",
      "attribution": "Daniel Defoe, Robinson Crusoe (1719), opening"
     },
-    "readingNote": "Read the excerpt first, then the Robinson Crusoe opening chapter and island journal, the opening Pamela letters to her parents, and Tom Jones Book I, chapter 1 with a later narrator prefatory chapter. Full public-domain texts are openly available at Project Gutenberg and Standard Ebooks."
+    "readingNote": "Read the excerpt first, then the Robinson Crusoe opening chapter and island journal, the opening Pamela exchange, including her father's reply in Letter II, and Tom Jones Book I, chapter 1 with a later narrator prefatory chapter. Full public-domain texts are openly available at Project Gutenberg and Standard Ebooks."
    },
    "sections": [
     {
@@ -85,11 +85,11 @@
        ]
       },
       {
-       "text": "Pamela writes to her parents under pressure, so each letter mixes report, self-defence, and suspense about what she cannot yet know.",
+       "text": "Pamela writes chiefly to her parents under pressure — her father's Letter II already answers her — so her letters mix report, self-defence, and suspense about what she cannot yet know.",
        "sourceRefs": [
         {
          "sourceId": "defoe-richardson-fielding-texts",
-         "locator": "Pamela, opening letters to her parents"
+         "locator": "Pamela, opening exchange (Letters I–II, including her father's reply)"
         }
        ]
       },
@@ -118,11 +118,11 @@
        ]
       },
       {
-       "text": "Epistolary narration (Pamela) restricts knowledge to the moment of writing and to Pamela's single, interested viewpoint.",
+       "text": "Epistolary and journal narration (Pamela) is dominated by Pamela's interested viewpoint and by writing close to events, but it is not hers alone: her father's Letter II replies at the outset, other correspondents write, and substantial journal material follows.",
        "sourceRefs": [
         {
          "sourceId": "defoe-richardson-fielding-texts",
-         "locator": "Pamela, opening letters to her parents"
+         "locator": "Pamela, opening exchange (Letters I–II, including her father's reply)"
         }
        ]
       },
@@ -188,7 +188,7 @@
        ]
       },
       {
-       "text": "Calling these books the first novels erases earlier prose fiction in other languages and traditions.",
+       "text": "Calling these books the first novels erases earlier English epistolary fiction, including work associated with Aphra Behn in 1684, as well as earlier prose fiction in other languages and traditions.",
        "sourceRefs": [
         {
          "sourceId": "cambridge-eighteenth-century-novel",
@@ -210,7 +210,7 @@
      },
      {
       "label": "Richardson: letter",
-      "detail": "Writing close to events imitates unguarded private feeling."
+      "detail": "Mainly Pamela's letters and journal, answered by others, imitate unguarded private feeling."
      },
      {
       "label": "Fielding: comic history",
@@ -274,11 +274,11 @@
     {
      "id": "ER1-C2",
      "front": "How does Pamela create suspense?",
-     "back": "Letters are written before outcomes are known, so writer and reader share uncertainty about Mr B.'s next move.",
+     "back": "Most of Pamela's letters and journal entries are written before outcomes are known — though her parents and others also write — so Pamela and the reader often share uncertainty about Mr B.'s next move.",
      "sourceRefs": [
       {
        "sourceId": "defoe-richardson-fielding-texts",
-       "locator": "Pamela, opening letters to her parents"
+       "locator": "Pamela, opening exchange (Letters I–II, including her father's reply)"
       }
      ]
     },
@@ -338,11 +338,11 @@
       "A retrospective narrator who knows the ending"
      ],
      "correct": 0,
-     "explanation": "Pamela is epistolary: immediacy and partial knowledge come from letters.",
+     "explanation": "Pamela is mainly epistolary and journal-based, with other correspondents: immediacy and partial knowledge come from writing close to events, not from a single voice alone.",
      "sourceRefs": [
       {
        "sourceId": "defoe-richardson-fielding-texts",
-       "locator": "Pamela, opening letters to her parents"
+       "locator": "Pamela, opening exchange (Letters I–II, including her father's reply)"
       }
      ]
     },
@@ -422,7 +422,7 @@
      "id": "ER1-Q6",
      "question": "A fair limit on calling Crusoe the first novel is:",
      "options": [
-      "Defoe invented the journal form for this book",
+      "Defoe's journal is a verbatim ship's log",
       "Earlier prose fiction existed in other traditions",
       "Crusoe was the first long prose fiction printed in England",
       "Pamela and Tom Jones copied Crusoe's plot"
@@ -480,7 +480,7 @@
     ],
     "modelAnswer": {
      "claim": "Defoe and Richardson both hide artifice, but in opposite directions: Defoe hides it behind documentation, Richardson behind immediacy. Each asks the reader to trust a record whose maker controls what survives.",
-     "evidence": "Crusoe's dated journal and inventories convert chance into accountable labour; Pamela's letters, written under threat and before outcomes, convert performance for her parents into apparent unguarded feeling. In both, the reader is discouraged from asking who selected the record.",
+     "evidence": "Crusoe's dated journal and inventories convert chance into accountable labour; Pamela's letters and journal, written under threat and often before outcomes — and answered by her parents and others — convert performance for her parents into apparent unguarded feeling. In both, the reader is discouraged from asking who selected the record.",
      "counter": "A rival reading says both records are equally theatrical: Crusoe arranges providence retrospectively, and Pamela writes knowing her letters may be read. That is right about performance, but the claim survives as a claim about where each book asks the reader to place trust."
     },
     "sourceRefs": [
@@ -490,7 +490,7 @@
      },
      {
       "sourceId": "defoe-richardson-fielding-texts",
-      "locator": "Pamela, opening letters to her parents"
+      "locator": "Pamela, opening exchange (Letters I–II, including her father's reply)"
      }
     ]
    }
