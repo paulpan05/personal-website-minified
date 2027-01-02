@@ -25,12 +25,18 @@ async function textBoxes(page: Page): Promise<Box[]> {
 		document.querySelectorAll("svg").forEach((svg, si) => {
 			const vb = (svg as SVGSVGElement).viewBox.baseVal;
 			if (!vb.width) return;
+			const svgRect = svg.getBoundingClientRect();
+			const sx = vb.width / svgRect.width;
+			const sy = vb.height / svgRect.height;
 			svg.querySelectorAll("text").forEach((el) => {
-				const r = (el as SVGGraphicsElement).getBBox();
+				// Client rect accounts for transforms (rotated axis
+				// labels); getBBox does not.
+				const r = el.getBoundingClientRect();
 				if (!r.width || !r.height) return;
 				out.push({
 					text: (el.textContent ?? "").slice(0, 60),
-					x: r.x, y: r.y, w: r.width, h: r.height,
+					x: (r.x - svgRect.x) * sx, y: (r.y - svgRect.y) * sy,
+					w: r.width * sx, h: r.height * sy,
 					vbW: vb.width, vbH: vb.height, svg: si,
 				});
 			});
