@@ -2580,7 +2580,7 @@
        ]
       },
       {
-       "text": "Doppler shifts measure radial velocities from metres per second for exoplanet hosts to large fractions of light speed for quasars. A shift of 1 nm at 500 nm means 600 km/s. Because the fractional shift delta lambda / lambda is the same for every line, the shift in nanometres grows with wavelength. Binary star orbits and galaxy rotation enter through this relation — the relativistic form at high speed — because they are peculiar velocities, motion through space. Cosmological redshift is different: it is not a velocity through space but the stretching of wavelength by expansion, 1+z = a_observed/a_emitted, the ratio of cosmic scale factors between emission and observation; the two add for a galaxy with both recession and peculiar motion, and only at low redshift does the cosmological part approximate a Doppler shift.",
+       "text": "Doppler shifts measure radial velocities from metres per second for exoplanet hosts to large fractions of light speed for relativistic quasar outflows and jets — not for the systemic redshift of quasars themselves, which is cosmological. A shift of 1 nm at 500 nm means 600 km/s. Because the fractional shift delta lambda / lambda is the same for every line, the shift in nanometres grows with wavelength. Binary star orbits and galaxy rotation enter through this relation — the relativistic form at high speed — because they are peculiar velocities, motion through space. Cosmological redshift is different: it is not a velocity through space but the stretching of wavelength by expansion, 1+z = a_observed/a_emitted, the ratio of cosmic scale factors between emission and observation; for a galaxy with both cosmological redshift and peculiar motion the factors multiply, 1+z_observed = (1+z_cosmological)(1+z_peculiar); simple addition of the two redshifts neglects the cross term and is only an approximation when both shifts are small. Only at low redshift does the cosmological part approximate a Doppler shift.",
        "claimIds": [
         "C06",
         "C07"
@@ -2984,7 +2984,7 @@
     },
     {
      "id": "q4",
-     "question": "A line shifted from 500 to 501 nm implies velocity near:",
+     "question": "A purely kinematic (Doppler) line shift from 500 to 501 nm implies velocity near:",
      "options": [
       "600 km/s",
       "60 km/s",
@@ -3047,7 +3047,7 @@
     },
     {
      "id": "q7",
-     "question": "A compact radio source shows brightness temperature above 1e11 K, far above any plausible thermal gas temperature in it. This indicates:",
+     "question": "A compact radio source shows brightness temperature above 1e11 K. Comparing brightness temperature with plausible kinetic temperatures, this indicates:",
      "options": [
       "Cold dust cloud emission",
       "A perfect blackbody source",

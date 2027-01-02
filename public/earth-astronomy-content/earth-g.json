@@ -2459,7 +2459,7 @@
      "title": "Ekman transport and the spiral",
      "bullets": [
       {
-       "text": "In the steady Ekman balance, wind stress divergence with depth balances the Coriolis force. Integrating through the layer, the net transport per unit width equals wind stress divided by density times the Coriolis parameter f, directed ninety degrees to the right of the wind in the Northern Hemisphere and left in the Southern.",
+       "text": "In the steady Ekman balance, the vertical gradient of turbulent shear stress within the ocean balances the Coriolis force; the applied surface wind stress is the boundary condition at the top, not itself the balancing term at each depth. The classical spiral shape further assumes constant eddy viscosity, whereas the integrated transport relation needs only the surface stress, density and Coriolis parameter under steady, unbounded conditions. Integrating through the layer, the net transport per unit width equals wind stress divided by density times the Coriolis parameter f, directed ninety degrees to the right of the wind in the Northern Hemisphere and left in the Southern.",
        "claimIds": [
         "C01",
         "C02"

@@ -6401,16 +6401,16 @@
    "accelerated": true,
    "hours": 3,
    "question": "How do tropical cyclones draw energy from the ocean, what steers them, and which hazards kill?",
-   "summary": "Tropical cyclones are heat engines powered by ocean evaporation and condensation, requiring warm water, moist air, weak shear, and planetary rotation. Potential-intensity theory bounds their winds, steering currents and beta drift guide tracks, and surge plus inland flooding dominate mortality.",
+   "summary": "Tropical cyclones are heat engines powered by ocean evaporation and condensation, requiring warm water, moist air, weak shear, and planetary rotation. Potential-intensity theory bounds their winds, steering currents and beta drift guide tracks, and surge plus inland flooding have dominated recorded tropical-cyclone mortality in studied basins such as the Atlantic United States.",
    "entry": {
     "invitation": "A hurricane is the ocean's heat made visible as a spinning vortex hundreds of kilometres wide, calm at its very centre.",
-    "whyItMatters": "Tropical cyclones drive storm surge, destructive wind, and catastrophic inland flooding on every warm-water coastline. Their physics explains both seasonal outlooks and why intensity forecasts remain harder than track forecasts.",
-    "shortAnswer": "Tropical cyclones form over warm oceans, generally where sea surface temperature exceeds about 26 to 27 degrees Celsius through a deep layer, the air is moist, vertical wind shear is weak, and Earth's rotation provides enough Coriolis deflection, which is why they rarely form within about 5 degrees of the equator. Evaporation from the ocean loads inflowing air with water vapour; condensation in the eyewall releases latent heat, warming the core, lowering surface pressure, and drawing in more air in a self-sustaining heat engine. Potential-intensity theory sets an upper bound on winds from sea surface temperature and outflow temperature aloft, with the strongest storms reaching sustained winds above 70 metres per second. Steering by surrounding winds, plus a self-induced beta drift, determines tracks, which models now forecast well several days ahead. Intensity changes, especially rapid intensification over warm eddies, remain harder. Hazards extend beyond the wind category: storm surge and rainfall flooding far inland cause most deaths; tornadoes are a smaller but real additional hazard.",
+    "whyItMatters": "Tropical cyclones drive storm surge, destructive wind, and catastrophic inland flooding on warm-water coastlines worldwide. Their physics explains both seasonal outlooks and why intensity forecasts remain harder than track forecasts.",
+    "shortAnswer": "Tropical cyclones form over warm oceans, generally where sea surface temperature exceeds about 26 to 27 degrees Celsius through a deep layer, the air is moist, vertical wind shear is weak, and Earth's rotation provides enough Coriolis deflection, which is why they rarely form within about 5 degrees of the equator. Evaporation from the ocean loads inflowing air with water vapour; condensation in the eyewall releases latent heat, warming the core, lowering surface pressure, and drawing in more air in a self-sustaining heat engine. Potential-intensity theory sets an upper bound on winds from sea surface temperature and outflow temperature aloft, with the strongest storms reaching sustained winds above 70 metres per second. Steering by surrounding winds, plus a self-induced beta drift, determines tracks, which models now forecast well several days ahead. Intensity changes, especially rapid intensification over warm eddies, remain harder. Hazards extend beyond the wind category: storm surge and rainfall flooding far inland have caused most recorded deaths in studied Atlantic landfalls; tornadoes are a smaller but real additional hazard.",
     "canSay": [
      "Formation needs warm deep ocean water, moist air, weak shear, and sufficient Coriolis effect.",
      "Latent heat release in the eyewall powers the warm core and pressure fall.",
      "Potential intensity bounds maximum winds from ocean and outflow temperatures.",
-     "Surge and inland rainfall flooding, not wind category alone, drive mortality."
+     "Surge and inland rainfall flooding, not wind category alone, have driven recorded mortality in studied basins."
     ],
     "shouldNotClaim": [
      "That wind category describes total hazard from a tropical cyclone.",
@@ -6434,7 +6434,7 @@
     },
     {
      "id": "C04",
-     "claim": "Angular momentum conservation concentrates inflowing air into the eyewall radius of maximum wind."
+     "claim": "Approximate angular-momentum conservation above the surface friction layer spins inflowing air faster toward the eyewall."
     },
     {
      "id": "C05",
@@ -6495,7 +6495,7 @@
        ]
       },
       {
-       "text": "Air spiralling inward conserves angular momentum, so tangential wind grows as radius shrinks toward the eyewall, typically 20 to 60 kilometres from centre. Inside the eye, subsiding air warms and clears skies, while the strongest winds and heaviest rain ring the eye in the eyewall.",
+       "text": "Air spiralling inward above the friction-dominated surface layer approximately conserves angular momentum, so tangential wind grows as radius shrinks toward the eyewall, typically 20 to 60 kilometres from centre. Inside the eye, subsiding air warms and clears skies, while the strongest winds and heaviest rain ring the eye in the eyewall.",
        "claimIds": [
         "C04"
        ],
@@ -6571,7 +6571,7 @@
        "sourceRefs": [
         {
          "sourceId": "noaa-ncei",
-         "locator": "NOAA National Hurricane Center forecast verification against best tracks (HURDAT2)"
+         "locator": "NOAA National Hurricane Center forecast verification against best tracks (HURDAT2), official forecast-error statistics table for the 2021-2025 five-year average"
         }
        ]
       }
@@ -6582,7 +6582,7 @@
      "title": "Quantitative treatment: intensity, steering, surge",
      "bullets": [
       {
-       "text": "A simplified potential-intensity estimate scales maximum wind with the square root of efficiency times enthalpy disequilibrium. Warming sea surface by 1 kelvin, other factors fixed, raises the theoretical ceiling by roughly 3 to 5 percent, though actual storms also depend on shear, moisture, and ocean depth.",
+       "text": "A simplified potential-intensity estimate scales maximum wind with the square root of efficiency times enthalpy disequilibrium: V squared is proportional to (Ck/CD) times ((Ts-To)/To) times (k0*-k), with Ts the sea-surface temperature, To the outflow temperature, and k0*-k the air-sea enthalpy disequilibrium. Holding enthalpy disequilibrium, outflow temperature and exchange coefficients fixed, warming the sea surface by 1 kelvin raises the efficiency factor only slightly — with Ts-To near 100 kelvin the ceiling rises by roughly 0.5 percent per kelvin. Larger sensitivities quoted for warming climates come from the enthalpy disequilibrium itself growing as saturation humidity rises with temperature, partly offset if the outflow layer also warms; the number therefore depends on which quantities are allowed to change. Actual storms also depend on shear, moisture, and ocean depth.",
        "claimIds": [
         "C03"
        ],
@@ -6606,7 +6606,7 @@
        ]
       },
       {
-       "text": "Storm surge height scales with wind stress over shallow water and inverse barometer effect near 1 centimetre per hectopascal of pressure deficit. Large storms approaching gently sloping coasts at high tide produce the worst surges, exceeding 6 metres in historic landfalls, independent of category alone.",
+       "text": "Storm surge height scales with wind stress over shallow water and inverse barometer effect near 1 centimetre per hectopascal of pressure deficit. Storm surge is the meteorological water-level anomaly above the predicted astronomical tide; storm tide is surge plus that tide. Large storms approaching gently sloping coasts produce the largest surges, exceeding 6 metres in historic landfalls, and when landfall coincides with high tide the total storm tide and inundation are generally worst, with possible nonlinear tide-surge interaction — none of which category alone determines.",
        "claimIds": [
         "C07",
         "C09"
@@ -6650,7 +6650,7 @@
        ]
       },
       {
-       "text": "The Saffir–Simpson scale rates only sustained wind, from Category 1 at 33 metres per second to Category 5 above 70. Surge, rainfall, storm size, and forward speed vary independently, so two storms of equal category can produce vastly different impacts on different coastlines.",
+       "text": "The Saffir–Simpson scale rates only sustained wind, from Category 1 at 33 metres per second to Category 5 above 70. Wind category alone cannot determine surge, rainfall, storm size, or forward speed — and those quantities are not independent of each other: storm size affects surge, and forward speed affects rainfall accumulation. Two storms of equal category can therefore produce vastly different impacts on different coastlines.",
        "claimIds": [
         "C09",
         "C07"
@@ -6659,6 +6659,10 @@
         {
          "sourceId": "wallace-hobbs-2e",
          "locator": "chapters on tropical cyclones: structure, genesis, and hazards"
+        },
+        {
+         "sourceId": "nhc-saffir-simpson",
+         "locator": "wind-only scale, operational since 2010"
         }
        ]
       },
@@ -6952,15 +6956,15 @@
     },
     {
      "id": "q4",
-     "question": "Maximum winds occur at the eyewall because inflowing air:",
+     "question": "Maximum winds occur at the eyewall mainly because:",
      "options": [
       "air is heated directly by ocean friction there",
-      "inflow conserves angular momentum inward",
+      "inflowing air roughly conserves angular momentum as radius shrinks",
       "air descends from the tropopause at that radius",
       "wind moves fastest where pressure is highest"
      ],
      "answerIndex": 1,
-     "explanation": "Shrinking radius spins air faster, peaking at radius of maximum wind.",
+     "explanation": "Above the friction-dominated surface layer, inflowing air approximately conserves angular momentum, so tangential wind grows as radius shrinks; surface friction removes angular momentum, and conservation alone does not fix the radius of maximum wind.",
      "claimIds": [
       "C04"
      ],
@@ -6994,15 +6998,15 @@
     },
     {
      "id": "q6",
-     "question": "Storm surge is worst when a large storm approaches:",
+     "question": "Total coastal water level (storm tide and inundation) is generally worst when a large storm approaches:",
      "options": [
       "steep coasts at low tide, moving very quickly",
       "deep water with a small wind-field area",
-      "gently sloping coasts near high tide, large storm",
+      "gently sloping coast near high tide, large storm",
       "land already dried by a preceding drought"
      ],
      "answerIndex": 2,
-     "explanation": "Shallow bathymetry, size, angle, and tide amplify surge height.",
+     "explanation": "Shallow bathymetry, size and angle set the surge anomaly; arriving near high tide adds the astronomical tide on top, giving the highest storm tide and inundation.",
      "claimIds": [
       "C07"
      ],
@@ -7023,7 +7027,7 @@
       "storm surge and rainfall flooding inland"
      ],
      "answerIndex": 3,
-     "explanation": "Category rates wind only; water hazards vary independently.",
+     "explanation": "Category rates wind only; surge and rainfall are not determined by category and depend on size, speed, coast and tide.",
      "claimIds": [
       "C08"
      ],
@@ -7169,6 +7173,14 @@
     {
      "sourceId": "nasa-earthdata",
      "note": "Satellite imagery and ocean surface wind products for cyclone monitoring."
+    },
+    {
+     "sourceId": "rappaport-2014-mortality",
+     "note": "United States Atlantic tropical-cyclone fatalities by cause: water hazards dominate direct deaths in that record"
+    },
+    {
+     "sourceId": "nhc-saffir-simpson",
+     "note": "Operational wind-only Saffir-Simpson Hurricane Wind Scale"
     }
    ],
    "datedFacts": [

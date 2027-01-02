@@ -4240,7 +4240,7 @@
        ]
       },
       {
-       "text": "Stratospheric cooling of roughly half a degree per decade in the lower stratosphere over recent decades — the rate varies substantially by altitude layer, period, and dataset — alongside tropospheric warming, is observed by radiosondes and satellites. This vertical pattern matches greenhouse gas increase and ozone changes, and differs from solar-driven warming, which would warm both layers.",
+       "text": "Stratospheric cooling alongside tropospheric warming is observed by radiosondes and satellites, with the rate depending strongly on layer, period and dataset: over 1979-2018, radiosonde-based global lower-stratospheric trends are about 0.26 to 0.39 degrees Celsius cooling per decade, while mid-to-upper stratospheric cooling is stronger, about 0.52 to 0.68 degrees per decade, and lower-stratospheric cooling was weaker during parts of the later record after ozone-depleting substances levelled off. This vertical pattern matches greenhouse gas increase and ozone changes, and differs from solar-driven warming, which would warm both layers.",
        "claimIds": [
         "C10"
        ],
@@ -4248,6 +4248,10 @@
         {
          "sourceId": "ipcc-ar6",
          "locator": "WG1 Ch.2 (changing state of the climate system), observed change"
+        },
+        {
+         "sourceId": "steiner-2020-stratosphere",
+         "locator": "1979-2018 lower-stratosphere and mid-upper-stratosphere trend ranges"
         }
        ]
       },
@@ -4285,11 +4289,11 @@
      "title": "Global temperature and sea-level records",
      "kind": "plot",
      "spec": "Two panels 1850-2020 (IPCC AR6 assessed values): surface temperature anomaly vs 1850-1900 reaching +1.1 C in 2011-2020 mean with uncertainty band; sea level 1900-2018 rising 0.20 m by 2018 with rate annotations 1.3, 1.9, 3.7 mm/yr for successive periods. Sources NOAA/IPCC AR6 stated.",
-     "caption": "Temperature and sea level both rise with acceleration in recent decades, within quantified uncertainty bands.",
-     "alt": "Schematic plot figure — Global temperature and sea-level records: Temperature and sea level both rise with acceleration in recent decades, within quantified uncertainty bands.",
+     "caption": "Temperature anomaly (degrees Celsius, left scale) and sea-level rise (metres, right scale) are separate series on separate scales; sea-level rise accelerates in recent decades in tide-gauge plus altimetry records, and surface warming since the 1970s proceeds near 0.2 degrees per decade in station and sea-surface records, each within quantified uncertainty bands.",
+     "alt": "Schematic plot figure — Global temperature and sea-level records: Temperature anomaly (degrees Celsius, left scale) and sea-level rise (metres, right scale) are separate series on separate scales; sea-level rise accelerates in recent decades in tide-gauge plus altimetry records, and surface warming since the 1970s proceeds near 0.2 degrees per decade in station and sea-surface records, each within quantified uncertainty bands.",
      "labels": {
       "x": "Year",
-      "y": "Temperature anomaly (°C) and sea-level rise (m)",
+      "y": "Temperature anomaly (°C, left scale) and sea-level rise (m, right scale)",
       "series": "Surface warming and accelerating sea-level rise with uncertainty bands"
      }
     },
@@ -4755,6 +4759,10 @@
     {
      "sourceId": "argo",
      "note": "Profiling-float ocean temperature and salinity records since the mid-2000s."
+    },
+    {
+     "sourceId": "steiner-2020-stratosphere",
+     "note": "Observed troposphere/stratosphere temperature trends 1979-2018 by layer and observing system"
     }
    ],
    "datedFacts": [
