@@ -19,7 +19,7 @@
    "study": [
     {
      "heading": "Three things a coloured polygon merges",
-     "text": "A state polygon on a map quietly asserts three separate facts. First, a claim: a government says this territory is ours, in a constitution, treaty, or official map. Second, control: its officials, courts, police, and tax collectors actually operate there. Third, recognition: other states treat it as a state, exchange ambassadors, and admit it to international bodies. Tax collection provides evidence about administration. A recognition statement is evidence about the foreign policy of its issuer. These documents may describe the same territory quite differently. Where they diverge, geography gets interesting and consequential. In 2024 Taiwan was governed from Taipei, while Beijing claimed it as part of China. Somaliland declared independence in 1991 and established its own government. Israel recognised it on 26 December 2025. Somalia rejected that decision. In Western Sahara, the US recognition decision of 2020 and the UN’s description of deployments along the berm in 2025 answer different questions. Resolution 2797 extended the MINURSO mandate through 31 October 2026. The UN subsequently announced its end. A mission’s mandate is separate from the status of the territory.",
+     "text": "A state polygon on a map quietly asserts three separate facts. First, a claim: a government says this territory is ours, in a constitution, treaty, or official map. Second, control: its officials, courts, police, and tax collectors actually operate there. Third, recognition: other states treat it as a state, exchange ambassadors, and admit it to international bodies. Tax collection provides evidence about administration. A recognition statement is evidence about the foreign policy of its issuer. These documents may describe the same territory quite differently. Where they diverge, geography gets interesting and consequential. In 2024 Taiwan was governed from Taipei, while Beijing claimed it as part of China. Somaliland declared independence in 1991 and established its own government. Israel recognised it on 26 December 2025. Somalia rejected that decision. In Western Sahara, the US recognition decision of 2020 and the UN’s description of deployments along the berm in 2025 answer different questions. Resolution 2797 extended the MINURSO mandate through 31 October 2026. The mandate then ended in October 2026, as the UN announced. A mission’s mandate is separate from the status of the territory.",
      "takeaway": "Claim, control, and recognition are different facts; a single polygon can hide their divergence.",
      "sourceRefs": [
       "flint-taylor-2025",
@@ -50,7 +50,7 @@
     },
     {
      "heading": "What counts as a state",
-     "text": "The 1933 Montevideo Convention, signed by American states and widely quoted since, lists four criteria: a permanent population, a defined territory, a government, and capacity to enter relations with other states. Practice is messier than the list. Microstates such as Nauru and Tuvalu meet the criteria with tiny populations and rely on larger partners for some functions, yet hold UN seats and votes equal in the General Assembly to China's or India's. Conversely, entities with population, territory, and government have waited decades for wide recognition. Geographers therefore treat statehood as a bundle that can be partial: legal recognition, administrative capacity, and territorial control vary independently. That distinction matters for data. UN statistical codes can include territories outside the membership roster. Nauru and Tuvalu appear on the roster despite occupying very little map space. Counting members gives each state the same weight. Comparing their mapped areas would answer a different question.",
+     "text": "The 1933 Montevideo Convention, signed by American states and widely quoted since, lists four criteria: a permanent population, a defined territory, a government, and capacity to enter relations with other states. Practice is messier than the list. Microstates such as Nauru and Tuvalu meet the criteria with tiny populations and rely on larger partners for some functions, yet hold UN seats and votes equal in the General Assembly to China's or India's (Charter Article 18 gives each member one vote in the Assembly; Articles 1–2 state the general sovereign-equality principle, a separate provision). Conversely, entities with population, territory, and government have waited decades for wide recognition. Geographers therefore treat statehood as a bundle that can be partial: legal recognition, administrative capacity, and territorial control vary independently. That distinction matters for data. UN statistical codes can include territories outside the membership roster. Nauru and Tuvalu appear on the roster despite occupying very little map space. Counting members gives each state the same weight. Comparing their mapped areas would answer a different question.",
      "takeaway": "Montevideo lists a permanent population, defined territory, government and capacity for foreign relations. Recognition is a separate question.",
      "sourceRefs": [
       "montevideo-1933",
@@ -73,7 +73,7 @@
     },
     {
      "heading": "Sovereignty is layered, not absolute",
-     "text": "Even recognised states rarely exercise every sovereign power alone. Members of the European Union pool trade and much regulatory authority; members of the East African Community coordinate customs; Pacific states contract policing, currency, or defence functions to partners; and all UN members accept Charter limits, including Security Council decisions. Meanwhile authority inside states is layered downward to provinces, municipalities, and in some countries constitutionally recognised Indigenous governments, whose leaders state that their authority predates the state around them. John Agnew's critique of the 'territorial trap' warns against assuming that power sits neatly inside one container at one scale: a finance ministry, a port authority, a diaspora remittance network, and a regional bloc can each govern part of the same place's life. For map-reading, the lesson is to ask which function is being mapped. A map of UN membership, a map of customs unions, and a map of who polices a street can legitimately show three different geographies of the same territory.",
+     "text": "Even recognised states rarely exercise every sovereign power alone. Members of the European Union pool trade and much regulatory authority; members of the East African Community coordinate customs; Pacific states contract policing, currency, or defence functions to partners; and all UN members accept Charter limits, including Security Council decisions. Meanwhile authority inside states is layered downward to provinces, municipalities, and in some countries constitutionally recognised Indigenous governments, whose authority is understood by those governments to predate the state around them. John Agnew's critique of the 'territorial trap' warns against assuming that power sits neatly inside one container at one scale: a finance ministry, a port authority, a diaspora remittance network, and a regional bloc can each govern part of the same place's life. For map-reading, the lesson is to ask which function is being mapped. A map of UN membership, a map of customs unions, and a map of who polices a street can legitimately show three different geographies of the same territory.",
      "takeaway": "Sovereignty is pooled upward, delegated downward, and exercised through networks as well as territory.",
      "sourceRefs": [
       "agnew-1994",
@@ -165,7 +165,7 @@
      "title": "State-system case locator: Nigeria, Indonesia and India highlighted; Nauru and Tuvalu point-marked",
      "kind": "locator",
      "dataSource": "UN membership and non-member observer state lists (2026).",
-     "license": "Natural Earth public domain (base geometry); original diagram of cited published values; course-drawn schematic overlay (dashed claim/control lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
+     "license": "Natural Earth public domain (base geometry); original diagram of cited published values; course-drawn schematic overlay (dash-dot Line of Control, dashed claim lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
      "attribution": "UN membership and non-member observer state lists (2026). Made with Natural Earth (public domain). The course supplies the schematic claim and control lines, hatching and Crimea fill override.",
      "projection": "Equal Earth (equal-area), centred on 10°E",
      "normalization": "The counts refer to states in two UN categories. Country highlights locate examples independently of those counts. Marker positions are approximate. Nauru (166.92°E, 0.52°S). Tuvalu (179.20°E, 8.52°S).",
@@ -214,7 +214,7 @@
      "projection": "Schematic diagram — no geographic projection",
      "normalization": "Four cases with separate statements on claims, control and recognition. Dates refer to different events and observations.",
      "classBreaks": "No classes; four cases by three criteria.",
-     "claim": "A territorial claim, evidence of administration and recognition answer different questions; each recognition cell gives a dated extent first and labels any single-state act as an example, so the four cases are not compared by one act each.",
+     "claim": "A territorial claim, evidence of administration and recognition answer different questions. The four recognition cells are not comparable measures of one quantity: Taiwan's cell gives a diplomatic-relations count (2024), Somaliland's a single dated act, Palestine's an announcement count over two days in September 2025 (not a total), and Western Sahara's an institutional membership. They cannot be ranked against each other as extents of recognition.",
      "highlightRegions": [],
      "chartData": [
       {
@@ -267,7 +267,7 @@
       },
       {
        "label": "Palestine — recognition",
-       "value": "Extent (September 2025): Palestine remained a UN non-member observer state, and ten governments announced recognition on 21–22 September 2025 alone, so no single announcement measures total recognition. Example: the UK recognised the State of Palestine in September 2025.",
+       "value": "Extent (September 2025): Palestine remained a UN non-member observer state, and ten governments announced recognition or, in Belgium's case, a conditional intention to recognise on 21–22 September 2025 alone, so that announcement count is not a total-recognition count and no single announcement measures total recognition. Example: the UK recognised the State of Palestine in September 2025.",
        "unit": "statement",
        "sourceRef": "palestine-recognitions-2025"
       },
@@ -287,13 +287,13 @@
        "label": "Western Sahara — recognition",
        "value": "Extent: the Sahrawi Arab Democratic Republic is listed among the African Union's 55 member states (2026 roster), while Morocco also sits in the AU and disputes its status; recognition of Moroccan sovereignty is a separate, opposing position. Example: the United States recognised Moroccan sovereignty in December 2020.",
        "unit": "statement",
-       "sourceRef": "us-ws-recognition-2020"
+       "sourceRef": "au-member-states"
       }
      ],
      "sourceRef": "taiwan-2024",
      "pointMarkers": [],
      "boundaryNote": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
-     "altText": "Taiwan. Taipei asserts authority over Taiwan. Beijing claims Taiwan as part of the People’s Republic of China (2024). Taiwan is governed from Taipei (2024). Extent (2024): 12 countries had formal diplomatic relations with Taiwan, and the UK was not among them. Example of the majority position: the UK recognised the government in Beijing as the government of China under the 1972 arrangements; recognising a government of China is not recognising Taiwan as a state, and the two questions must not be merged. Somaliland. Somaliland declared independence from Somalia in 1991. Somaliland had its own government in Hargeisa in 2023. Extent at the dated act: Israel's recognition on 26 December 2025 was a single-state act; it did not by itself confer UN membership or settle Somaliland's status for other states. Example: Israel recognised Somaliland on that date. Palestine. The Palestine National Council proclaimed a state with Jerusalem as capital in 1988. The ICJ described the West Bank as under Israeli occupation in July 2024. Extent (September 2025): Palestine remained a UN non-member observer state, and ten governments announced recognition on 21–22 September 2025 alone, so no single announcement measures total recognition. Example: the UK recognised the State of Palestine in September 2025. Western Sahara. Morocco claims sovereignty. The Polisario Front seeks a self-determination referendum. The 2025 UN report describes Moroccan military positions along the berm and Polisario activity to its east. Extent: the Sahrawi Arab Democratic Republic is listed among the African Union's 55 member states (2026 roster), while Morocco also sits in the AU and disputes its status; recognition of Moroccan sovereignty is a separate, opposing position. Example: the United States recognised Moroccan sovereignty in December 2020.",
+     "altText": "Taiwan. Taipei asserts authority over Taiwan. Beijing claims Taiwan as part of the People’s Republic of China (2024). Taiwan is governed from Taipei (2024). Extent (2024): 12 countries had formal diplomatic relations with Taiwan, and the UK was not among them. Example of the majority position: the UK recognised the government in Beijing as the government of China under the 1972 arrangements; recognising a government of China is not recognising Taiwan as a state, and the two questions must not be merged. Somaliland. Somaliland declared independence from Somalia in 1991. Somaliland had its own government in Hargeisa in 2023. Extent at the dated act: Israel's recognition on 26 December 2025 was a single-state act; it did not by itself confer UN membership or settle Somaliland's status for other states. Example: Israel recognised Somaliland on that date. Palestine. The Palestine National Council proclaimed a state with Jerusalem as capital in 1988. The ICJ described the West Bank as under Israeli occupation in July 2024. Extent (September 2025): Palestine remained a UN non-member observer state, and ten governments announced recognition or, in Belgium's case, a conditional intention to recognise on 21–22 September 2025 alone, so that announcement count is not a total-recognition count and no single announcement measures total recognition. Example: the UK recognised the State of Palestine in September 2025. Western Sahara. Morocco claims sovereignty. The Polisario Front seeks a self-determination referendum. The 2025 UN report describes Moroccan military positions along the berm and Polisario activity to its east. Extent: the Sahrawi Arab Democratic Republic is listed among the African Union's 55 member states (2026 roster), while Morocco also sits in the AU and disputes its status; recognition of Moroccan sovereignty is a separate, opposing position. Example: the United States recognised Moroccan sovereignty in December 2020.",
      "sourceRefs": [
       "taiwan-2024",
       "somaliland-2023",
@@ -385,12 +385,12 @@
     {
      "question": "A government collects taxes in a territory few states recognise as its state. This shows:",
      "options": [
-      "Recognition despite weak administration",
-      "Inherited boundaries after independence",
       "Control despite limited recognition",
+      "Inherited boundaries after independence",
+      "Recognition despite weak administration",
       "Authority pooled in a regional bloc"
      ],
-     "answerIndex": 2,
+     "answerIndex": 0,
      "explanation": "Administration on the ground is control; recognition is a separate fact granted by others.",
      "claimRef": "territory-sovereignty-state-system:three-things-a-coloured-polygon-merges",
      "sourceRefs": [
@@ -402,11 +402,11 @@
      "question": "The Montevideo Convention list of statehood criteria includes:",
      "options": [
       "A single language and a shared religion",
-      "A standing army and a central bank",
+      "A permanent population and a government",
       "A coastline and a minimum land area",
-      "A permanent population and a government"
+      "A standing army and a central bank"
      ],
-     "answerIndex": 3,
+     "answerIndex": 1,
      "explanation": "The 1933 list is population, territory, government, and capacity for foreign relations.",
      "claimRef": "territory-sovereignty-state-system:what-counts-as-a-state",
      "mapRef": null,
@@ -517,10 +517,10 @@
    ],
    "practice": [
     {
-     "prompt": "Two official maps show the same region with different boundary lines. Write a legend and caption that follow the boundary specification stated in the boundary note (the boundary convention: Natural Earth 110m Admin 0 Countries, public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, following that dataset’s de facto depiction with no separate United Nations map geometry, contested-status polygons dashed and hatched, a dashed schematic Kashmir Line of Control (a line of control, not a claim line) and a dashed schematic separation of Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in 2022) inside Ukraine’s recognised boundary), attributing each position, and add two sentences on what neither map shows.",
+     "prompt": "Two official maps show the same region with different boundary lines. Write a legend and caption that follow the boundary specification stated in the boundary note (the boundary convention: Natural Earth 110m Admin 0 Countries, public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, following that dataset’s de facto depiction with no separate United Nations map geometry, contested-status polygons dashed and hatched, a dash-dot schematic Kashmir Line of Control (a line of control, not a claim line) and a dashed schematic separation of Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in 2022) inside Ukraine’s recognised boundary), attributing each position, and add two sentences on what neither map shows.",
      "kind": "rubric",
-     "rubric": "Legend states the boundary note and its sources (Natural Earth 110m Admin 0 Countries, public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, following that dataset’s de facto depiction with no separate United Nations map geometry), marks contested-status polygons dashed and hatched and the dashed schematic Kashmir Line of Control and the dashed schematic separation inside Ukraine with positions attributed to their holders, dates both sources, and notes that administration, services, and residents' documents cannot be read from either line.",
-     "modelAnswer": "Legend states the boundary note and its sources (Natural Earth 110m Admin 0 Countries, public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, following that dataset’s de facto depiction with no separate United Nations map geometry), marks contested-status polygons dashed and hatched and the dashed schematic Kashmir Line of Control and the dashed schematic separation inside Ukraine with positions attributed to their holders, dates both sources, and notes that administration, services, and residents' documents cannot be read from either line.",
+     "rubric": "Legend states the boundary note and its sources (Natural Earth 110m Admin 0 Countries, public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, following that dataset’s de facto depiction with no separate United Nations map geometry), marks contested-status polygons dashed and hatched and the dash-dot schematic Kashmir Line of Control and the dashed schematic separation inside Ukraine with positions attributed to their holders, dates both sources, and notes that administration, services, and residents' documents cannot be read from either line.",
+     "modelAnswer": "Legend states the boundary note and its sources (Natural Earth 110m Admin 0 Countries, public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, following that dataset’s de facto depiction with no separate United Nations map geometry), marks contested-status polygons dashed and hatched and the dash-dot schematic Kashmir Line of Control and the dashed schematic separation inside Ukraine with positions attributed to their holders, dates both sources, and notes that administration, services, and residents' documents cannot be read from either line.",
      "sourceRefs": [
       "naturalearth",
       "flint-taylor-2025"
@@ -543,13 +543,13 @@
     {
      "id": "flint-taylor-2025",
      "citation": "Flint, C. and Taylor, P.J. Political Geography: World-Economy, Nation-State and Locality, 8th ed., Routledge, 2025.",
-     "locator": "Ch. 4, cited for this unit's treatment of territory sovereignty state system; no chapter title is recorded in this source record.",
+     "locator": "Ch. 4.",
      "vintage": "2025"
     },
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain.",
-     "locator": "De facto country geometry. Join by country name or alias. The course adds schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the mean of the vertices of its largest polygon. Overlay vertices in longitude, latitude order in degrees: kashmir-loc (74.0, 32.9), (74.1, 33.8), (74.0, 34.1), (74.5, 34.6), (76.1, 34.6), (77.0, 35.4). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (36.7, 47.9), (37.0, 48.7), (37.6, 49.0), (38.4, 49.3), (39.0, 49.9). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status (long-dash-dot Line of Control, short-dashed Crimea separation, dotted Donetsk/Luhansk oblast-limit approximation) and each must be labelled in the legend. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap file SHA-256 5610dbc67dd82912be7bb631b06a1398903704308ff0fad647b995e7b25322ed (course boundary specification).",
+     "locator": "De facto country geometry, with course-added schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the centre of its largest basemap ring (circular-mean longitude and mean latitude of that ring's vertices). Overlay vertices in longitude, latitude order in degrees: kashmir-loc (73.85, 33.35), (74.05, 33.95), (74.45, 34.35), (75.3, 34.55), (76.15, 34.65), (76.85, 35.05). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (38.05, 49.95), (37.6, 48.95), (37.0, 48.35), (36.95, 47.7), (37.35, 47.05). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status: a dash-dot Line of Control and dashed Crimea and Donetsk/Luhansk claim lines; the map caption lists each in-frame line by name. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap canonical-JSON SHA-256 5ed87dae679ccd7b3a292163532fef9d6d7968f50c62ff87cfcf9077663fc27d (course boundary specification). Historical events named in the boundary note are documented in UN General Assembly resolution 68/262 (27 March 2014, Crimea) and resolution ES-11/4 (12 October 2022, Donetsk, Kherson, Luhansk and Zaporizhzhia). The absence of a separate line for Kherson and Zaporizhzhia does not distinguish their claim status from Donetsk and Luhansk: all four oblasts were claimed in the same September 2022 acts, lie inside Ukraine's recognised boundary and take its fill; the Donbas line is the registry's schematic separation for Donetsk/Luhansk only and must not be read as a ranking of claims.",
      "vintage": "Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022; basemap identified by SHA-256 in locator"
     },
     {
@@ -573,7 +573,7 @@
     {
      "id": "un-charter-1945",
      "citation": "Charter of the United Nations, signed 1945, Articles 1–2.",
-     "locator": "Primary text on sovereign equality and territorial integrity.",
+     "locator": "Primary text on sovereign equality and territorial integrity. Article 18: each member has one vote in the General Assembly. Articles 1–2 state sovereign equality generally.",
      "vintage": "1945"
     },
     {
@@ -596,14 +596,14 @@
     },
     {
      "id": "palestine-recognitions-2025",
-     "citation": "Government announcements recognising the State of Palestine, 21–22 September 2025 (United Kingdom, Canada, Australia and Portugal on 21 September; France, Belgium, Luxembourg, Malta, Monaco and Andorra on 22 September), at the UN General Assembly.",
-     "locator": "Recognition announcements and dates; Palestine remains a UN non-member observer state.",
+     "citation": "Government announcements recognising the State of Palestine, 21–22 September 2025 (United Kingdom, Canada, Australia and Portugal on 21 September; France, Luxembourg, Malta, Monaco and Andorra on 22 September, with Belgium announcing a conditional intention to recognise), at the UN General Assembly.",
+     "locator": "Recognition announcements and dates (Belgium's announcement was conditional, so the ten announcements are not ten unconditional recognitions); Palestine remains a UN non-member observer state.",
      "vintage": "September 2025"
     },
     {
      "id": "course-boundary-convention",
      "citation": "Course boundary convention (this unit’s map boundary note): Natural Earth 110m Admin 0 Countries, pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, de facto depiction.",
-     "locator": "Dashed outlines with hatching for contested-status polygons; dashed schematic Kashmir Line of Control (not a claim line) and dashed schematic separation inside Ukraine; Crimea and the four claimed oblasts take Ukraine’s fill. Schematic lines are course annotations, not a separate geometry dataset.",
+     "locator": "Dashed outlines with hatching for contested-status polygons; dash-dot schematic Kashmir Line of Control (not a claim line) and dashed schematic claim lines separating Crimea and Donetsk and Luhansk oblasts inside Ukraine’s recognised boundary; a course-drawn fill override gives Crimea Ukraine’s fill and highlight and never Russia’s, while the four claimed oblasts lie in the basemap’s Ukraine polygon. Schematic lines are course annotations, not a separate geometry dataset.",
      "vintage": "pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022"
     },
     {
@@ -1069,11 +1069,11 @@
      "question": "Agreeing boundary coordinates in a treaty is called:",
      "options": [
       "Demarcation of the boundary line",
-      "Administration of a border regime",
+      "Delimitation of the boundary line",
       "Externalisation of border checks",
-      "Delimitation of the boundary line"
+      "Administration of a border regime"
      ],
-     "answerIndex": 3,
+     "answerIndex": 1,
      "explanation": "Delimitation fixes location on paper; demarcation marks it on the ground.",
      "claimRef": "borders-and-borderlands:delimitation-demarcation-administration",
      "mapRef": null,
@@ -1084,12 +1084,12 @@
     {
      "question": "The 2015 India–Bangladesh exchange mainly resolved:",
      "options": [
-      "Fishing rights in the Sundarbans delta",
-      "Rail transit through West Bengal state",
       "Enclaves surrounded by the other state",
+      "Rail transit through West Bengal state",
+      "Fishing rights in the Sundarbans delta",
       "River water sharing in the dry season"
      ],
-     "answerIndex": 2,
+     "answerIndex": 0,
      "explanation": "111 Indian and 51 Bangladeshi enclaves changed sovereignty, with citizenship choice.",
      "claimRef": "borders-and-borderlands:delimitation-demarcation-administration",
      "sourceRefs": [
@@ -1223,13 +1223,13 @@
     {
      "id": "flint-taylor-2025",
      "citation": "Flint, C. and Taylor, P.J. Political Geography: World-Economy, Nation-State and Locality, 8th ed., Routledge, 2025.",
-     "locator": "Ch. 4, cited for this unit's treatment of borders and borderlands; no chapter title is recorded in this source record.",
+     "locator": "Ch. 4.",
      "vintage": "2025"
     },
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain.",
-     "locator": "De facto country geometry. Join by country name or alias. The course adds schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the mean of the vertices of its largest polygon. Overlay vertices in longitude, latitude order in degrees: kashmir-loc (74.0, 32.9), (74.1, 33.8), (74.0, 34.1), (74.5, 34.6), (76.1, 34.6), (77.0, 35.4). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (36.7, 47.9), (37.0, 48.7), (37.6, 49.0), (38.4, 49.3), (39.0, 49.9). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status (long-dash-dot Line of Control, short-dashed Crimea separation, dotted Donetsk/Luhansk oblast-limit approximation) and each must be labelled in the legend. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap file SHA-256 5610dbc67dd82912be7bb631b06a1398903704308ff0fad647b995e7b25322ed (course boundary specification).",
+     "locator": "De facto country geometry, with course-added schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the centre of its largest basemap ring (circular-mean longitude and mean latitude of that ring's vertices). Overlay vertices in longitude, latitude order in degrees: kashmir-loc (73.85, 33.35), (74.05, 33.95), (74.45, 34.35), (75.3, 34.55), (76.15, 34.65), (76.85, 35.05). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (38.05, 49.95), (37.6, 48.95), (37.0, 48.35), (36.95, 47.7), (37.35, 47.05). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status: a dash-dot Line of Control and dashed Crimea and Donetsk/Luhansk claim lines; the map caption lists each in-frame line by name. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap canonical-JSON SHA-256 5ed87dae679ccd7b3a292163532fef9d6d7968f50c62ff87cfcf9077663fc27d (course boundary specification). Historical events named in the boundary note are documented in UN General Assembly resolution 68/262 (27 March 2014, Crimea) and resolution ES-11/4 (12 October 2022, Donetsk, Kherson, Luhansk and Zaporizhzhia). The absence of a separate line for Kherson and Zaporizhzhia does not distinguish their claim status from Donetsk and Luhansk: all four oblasts were claimed in the same September 2022 acts, lie inside Ukraine's recognised boundary and take its fill; the Donbas line is the registry's schematic separation for Donetsk/Luhansk only and must not be read as a ranking of claims.",
      "vintage": "Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022; basemap identified by SHA-256 in locator"
     },
     {
@@ -1408,7 +1408,7 @@
     },
     {
      "heading": "Why heartland claims keep returning",
-     "text": "Heartland language resurfaces whenever Eurasian land connections grow: transcontinental rail freight between China and Europe, pipelines across Central Asia, or wars in Eastern Europe prompt commentators to revive Mackinder. The revival is evidence about rhetoric as much as about freight. Rail and shipping shares of China–Europe trade differ by measure (tonnes, value, containers) and period, so any share claim needs a dated freight source stating its unit; pipelines can create dependence in both directions — buyer on supplier and supplier on buyer — which is an analytical proposition to test against flows, contracts and alternatives, not a quotation: attributing it to any government requires that government's dated statement. A geographic test asks for flows and capacities: tonnage, transit times, chokepoints, insurance costs, and alternatives if a route closes. By those measures, maritime chokepoints such as Malacca, Suez, and Bab el-Mandeb, and the ports and canals behind them, remain central to trade geography, while land corridors matter regionally and for specific goods. Neither observation crowns a permanent winner; both replace a slogan with quantities that can change.",
+     "text": "Heartland language resurfaces whenever Eurasian land connections grow: transcontinental rail freight between China and Europe, pipelines across Central Asia, or wars in Eastern Europe prompt commentators to revive Mackinder. The revival is evidence about rhetoric as much as about freight. Rail and shipping shares of China–Europe trade differ by measure (tonnes, value, containers) and period, so any share claim needs a dated freight source stating its unit; pipelines can create dependence in both directions — buyer on supplier and supplier on buyer — which is an analytical proposition to test against flows, contracts and alternatives, not a statement by any government. A geographic test asks for flows and capacities: tonnage, transit times, chokepoints, insurance costs, and alternatives if a route closes. By those measures, maritime chokepoints such as Malacca, Suez, and Bab el-Mandeb, and the ports and canals behind them, remain central to trade geography, while land corridors matter regionally and for specific goods. Neither observation crowns a permanent winner; both replace a slogan with quantities that can change.",
      "takeaway": "Test heartland rhetoric against measured flows, capacities, and alternatives.",
      "sourceRefs": [
       "flint-taylor-2025",
@@ -1418,11 +1418,12 @@
     },
     {
      "heading": "Critical geopolitics as method",
-     "text": "Critical geopolitics, developed by Gearóid Ó Tuathail, Simon Dalby, and others from the late 1980s, studies geopolitical reasoning itself. Its method has repeatable steps. Identify the text or map and its author and audience. Extract its spatial story: which places are named as threats, allies, interiors, or frontiers, and at what scale. Note what is omitted: peoples without states, trade flows, climate, or the author's own bases and alliances. Ask what action the story makes seem necessary, such as intervention, containment, or corridor-building. Then compare with other accounts, including those of people who live in the places described. Applied to a strategy document that calls Southeast Asia a 'rimland' to be held, the method asks who benefits from that description and how ASEAN governments, which state their own preference for centrality and non-alignment in various forms, describe their region instead. The output is not a rival slogan but an audit of claims, evidence, and silences.",
+     "text": "Critical geopolitics, developed by Gearóid Ó Tuathail, Simon Dalby, and others from the late 1980s, studies geopolitical reasoning itself. Its method has repeatable steps. Identify the text or map and its author and audience. Extract its spatial story: which places are named as threats, allies, interiors, or frontiers, and at what scale. Note what is omitted: peoples without states, trade flows, climate, or the author's own bases and alliances. Ask what action the story makes seem necessary, such as intervention, containment, or corridor-building. Then compare with other accounts, including those of people who live in the places described. Applied to a strategy document that calls Southeast Asia a 'rimland' to be held, the method asks who benefits from that description and how ASEAN governments, which state their own preference for centrality and non-alignment in various forms (a generalisation to test against each government's own dated statements; ASEAN's collective centrality claim is documented in the ASEAN Outlook on the Indo-Pacific, 2019, cited in this unit), describe their region instead. The output is not a rival slogan but an audit of claims, evidence, and silences.",
      "takeaway": "Critical geopolitics audits who maps, what story is told, and what action it licenses.",
      "sourceRefs": [
       "otuathail-1996",
-      "dodds-2019"
+      "dodds-2019",
+      "asean-outlook-2019"
      ]
     },
     {
@@ -1537,25 +1538,25 @@
      "chartData": [
       {
        "label": "Mackinder pivot area",
-       "value": "1904",
+       "value": 1904,
        "unit": "year of publication",
        "sourceRef": "mackinder-1904"
       },
       {
        "label": "Mackinder Heartland formulation",
-       "value": "1919",
+       "value": 1919,
        "unit": "year of publication",
        "sourceRef": "mackinder-1919"
       },
       {
        "label": "Spykman, America’s Strategy in World Politics",
-       "value": "1942",
+       "value": 1942,
        "unit": "year of publication",
        "sourceRef": "spykman-1942"
       },
       {
        "label": "Spykman, The Geography of the Peace",
-       "value": "1944",
+       "value": 1944,
        "unit": "year of publication",
        "sourceRef": "spykman-1944"
       }
@@ -1696,11 +1697,11 @@
      "question": "Critical geopolitics primarily studies:",
      "options": [
       "The exact tonnage through each canal",
-      "Where boundary pillars should be placed",
       "How geopolitical stories are constructed",
+      "Where boundary pillars should be placed",
       "Which state will win the next major war"
      ],
-     "answerIndex": 2,
+     "answerIndex": 1,
      "explanation": "It audits authorship, spatial stories, omissions, and licensed actions.",
      "claimRef": "geopolitics-classical-and-critical:critical-geopolitics-as-method",
      "mapRef": null,
@@ -1771,7 +1772,8 @@
      "claimRef": "geopolitics-classical-and-critical:critical-geopolitics-as-method",
      "mapRef": null,
      "sourceRefs": [
-      "dodds-2019"
+      "dodds-2019",
+      "asean-outlook-2019"
      ]
     },
     {
@@ -1835,13 +1837,13 @@
     {
      "id": "flint-taylor-2025",
      "citation": "Flint, C. and Taylor, P.J. Political Geography: World-Economy, Nation-State and Locality, 8th ed., Routledge, 2025.",
-     "locator": "Ch. 2, cited for this unit's treatment of geopolitics classical and critical; no chapter title is recorded in this source record.",
+     "locator": "Ch. 2.",
      "vintage": "2025"
     },
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain.",
-     "locator": "De facto country geometry. Join by country name or alias. The course adds schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the mean of the vertices of its largest polygon. Overlay vertices in longitude, latitude order in degrees: kashmir-loc (74.0, 32.9), (74.1, 33.8), (74.0, 34.1), (74.5, 34.6), (76.1, 34.6), (77.0, 35.4). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (36.7, 47.9), (37.0, 48.7), (37.6, 49.0), (38.4, 49.3), (39.0, 49.9). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status (long-dash-dot Line of Control, short-dashed Crimea separation, dotted Donetsk/Luhansk oblast-limit approximation) and each must be labelled in the legend. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap file SHA-256 5610dbc67dd82912be7bb631b06a1398903704308ff0fad647b995e7b25322ed (course boundary specification).",
+     "locator": "De facto country geometry, with course-added schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the centre of its largest basemap ring (circular-mean longitude and mean latitude of that ring's vertices). Overlay vertices in longitude, latitude order in degrees: kashmir-loc (73.85, 33.35), (74.05, 33.95), (74.45, 34.35), (75.3, 34.55), (76.15, 34.65), (76.85, 35.05). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (38.05, 49.95), (37.6, 48.95), (37.0, 48.35), (36.95, 47.7), (37.35, 47.05). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status: a dash-dot Line of Control and dashed Crimea and Donetsk/Luhansk claim lines; the map caption lists each in-frame line by name. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap canonical-JSON SHA-256 5ed87dae679ccd7b3a292163532fef9d6d7968f50c62ff87cfcf9077663fc27d (course boundary specification). Historical events named in the boundary note are documented in UN General Assembly resolution 68/262 (27 March 2014, Crimea) and resolution ES-11/4 (12 October 2022, Donetsk, Kherson, Luhansk and Zaporizhzhia). The absence of a separate line for Kherson and Zaporizhzhia does not distinguish their claim status from Donetsk and Luhansk: all four oblasts were claimed in the same September 2022 acts, lie inside Ukraine's recognised boundary and take its fill; the Donbas line is the registry's schematic separation for Donetsk/Luhansk only and must not be read as a ranking of claims.",
      "vintage": "Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022; basemap identified by SHA-256 in locator"
     },
     {
@@ -1897,6 +1899,12 @@
      "citation": "Spykman, N.J. The Geography of the Peace. Harcourt, Brace, 1944.",
      "locator": "Rimland formulation developed from the argument of America's Strategy in World Politics (1942).",
      "vintage": "1944"
+    },
+    {
+     "id": "asean-outlook-2019",
+     "citation": "ASEAN (2019) ASEAN Outlook on the Indo-Pacific, adopted 23 June 2019.",
+     "locator": "ASEAN's collective statement of ASEAN centrality in the regional architecture. It documents the collective position, not each member government's individual position.",
+     "vintage": "2019"
     }
    ],
    "commonErrors": [
@@ -2361,11 +2369,11 @@
      "question": "Under list proportional representation with unchanged allocation rules and no legal threshold, what is a typical effect of larger districts?",
      "options": [
       "Reduce the number of parties winning seats",
-      "Improve correspondence of votes and seats",
+      "Increase the seat bonus for large parties",
       "Raise the effective threshold for entry",
-      "Increase the seat bonus for large parties"
+      "Improve correspondence of votes and seats"
      ],
-     "answerIndex": 1,
+     "answerIndex": 3,
      "explanation": "More seats per district lower the effective threshold and usually improve proportionality, other rules held constant.",
      "claimRef": "electoral-geography-and-gerrymandering:why-district-lines-matter",
      "mapRef": null,
@@ -2441,13 +2449,13 @@
     {
      "id": "flint-taylor-2025",
      "citation": "Flint, C. and Taylor, P.J. Political Geography: World-Economy, Nation-State and Locality, 8th ed., Routledge, 2025.",
-     "locator": "Ch. 6, cited for this unit's treatment of electoral geography and gerrymandering; no chapter title is recorded in this source record.",
+     "locator": "Ch. 6.",
      "vintage": "2025"
     },
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain.",
-     "locator": "De facto country geometry. Join by country name or alias. The course adds schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the mean of the vertices of its largest polygon. Overlay vertices in longitude, latitude order in degrees: kashmir-loc (74.0, 32.9), (74.1, 33.8), (74.0, 34.1), (74.5, 34.6), (76.1, 34.6), (77.0, 35.4). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (36.7, 47.9), (37.0, 48.7), (37.6, 49.0), (38.4, 49.3), (39.0, 49.9). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status (long-dash-dot Line of Control, short-dashed Crimea separation, dotted Donetsk/Luhansk oblast-limit approximation) and each must be labelled in the legend. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap file SHA-256 5610dbc67dd82912be7bb631b06a1398903704308ff0fad647b995e7b25322ed (course boundary specification).",
+     "locator": "De facto country geometry, with course-added schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the centre of its largest basemap ring (circular-mean longitude and mean latitude of that ring's vertices). Overlay vertices in longitude, latitude order in degrees: kashmir-loc (73.85, 33.35), (74.05, 33.95), (74.45, 34.35), (75.3, 34.55), (76.15, 34.65), (76.85, 35.05). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (38.05, 49.95), (37.6, 48.95), (37.0, 48.35), (36.95, 47.7), (37.35, 47.05). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status: a dash-dot Line of Control and dashed Crimea and Donetsk/Luhansk claim lines; the map caption lists each in-frame line by name. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap canonical-JSON SHA-256 5ed87dae679ccd7b3a292163532fef9d6d7968f50c62ff87cfcf9077663fc27d (course boundary specification). Historical events named in the boundary note are documented in UN General Assembly resolution 68/262 (27 March 2014, Crimea) and resolution ES-11/4 (12 October 2022, Donetsk, Kherson, Luhansk and Zaporizhzhia). The absence of a separate line for Kherson and Zaporizhzhia does not distinguish their claim status from Donetsk and Luhansk: all four oblasts were claimed in the same September 2022 acts, lie inside Ukraine's recognised boundary and take its fill; the Donbas line is the registry's schematic separation for Donetsk/Luhansk only and must not be read as a ranking of claims.",
      "vintage": "Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022; basemap identified by SHA-256 in locator"
     },
     {
@@ -2641,7 +2649,7 @@
     },
     {
      "heading": "Partitioned and divided cities",
-     "text": "Cities concentrate the mismatch. Nicosia was first divided by the Green Line ceasefire line drawn on 30 December 1963 after intercommunal violence; the island-wide division hardened in 1974, when the August ceasefire line became the UN-patrolled buffer zone between the Republic of Cyprus, internationally recognised, and Turkish Cypriot authorities whose state is recognised by Türkiye. Crossings opened in 2003 changed daily life without resolving status. Israel’s 1980 Basic Law declares Jerusalem its capital. The Palestine National Council’s 1988 declaration names Jerusalem as the capital of the State of Palestine. Security Council resolution 478 addressed the Israeli law and called for withdrawal of diplomatic missions from the city. Belfast's peace walls, built during the Troubles, still separate some neighbourhoods, and their removal is debated by residents and authorities in different terms. For Mostar, ask how a traveller would reach a school, workplace or public office across a divided urban area. Urban geography adds what national maps miss: bus routes that stop at a line, water and power networks split or shared, property records for displaced owners, and markets that either side's residents use. Partition is therefore a service and mobility geography, not only a line.",
+     "text": "Cities concentrate the mismatch. Nicosia was first divided by the Green Line ceasefire line drawn on 30 December 1963 after intercommunal violence; the island-wide division hardened in 1974, when the August ceasefire line became the UN-patrolled buffer zone between the Republic of Cyprus, internationally recognised, and Turkish Cypriot authorities whose state is recognised by Türkiye. Crossings opened in 2003 changed daily life without resolving status. Israel’s 1980 Basic Law declares Jerusalem its capital. The Palestine National Council’s 1988 declaration names Jerusalem as the capital of the State of Palestine. Security Council resolution 478 (1980) decided not to recognise the Basic Law and called for withdrawal of diplomatic missions from the city. Belfast's peace walls, built during the Troubles, still separate some neighbourhoods, and their removal is debated by residents and authorities in different terms. For Mostar, ask how a traveller would reach a school, workplace or public office across a divided urban area. Urban geography adds what national maps miss: bus routes that stop at a line, water and power networks split or shared, property records for displaced owners, and markets that either side's residents use. Partition is therefore a service and mobility geography, not only a line.",
      "takeaway": "Partitioned cities divide services, documents, and movement, not only territory.",
      "sourceRefs": [
       "flint-taylor-2025",
@@ -2656,11 +2664,12 @@
     },
     {
      "heading": "When diversity does not produce war",
-     "text": "Fearon and Laitin's cross-national study found that ethnic diversity alone did not predict civil war onset once income and state capacity were considered; insurgency feasibility, rough terrain, weak local policing, and finance predicted better. That finding disciplines loose claims that mixed societies are doomed. Institutional design matters in the record: federalism in India accommodated linguistic states after 1956 reorganisation; South Africa's post-1994 settlement protected language rights while rejecting ethnic partition; Tanzania built national identity across many groups, a project its leaders explicitly pursued. None is a template to copy, and each has critics inside the country whose arguments should be attributed. The geographic pattern is conditional: concentrated settlement plus exclusion from power plus a neighbouring kin-state or rough-terrain refuge raises risk; dispersed settlement, shared institutions, and credible minority protection lower it. Maps of settlement alone cannot predict conflict; they must be joined to institutions and livelihoods. Fine-scale mapping of settlement, services, and documents is what lets a reader check those attributions instead of taking any claimant's word for the whole territory.",
-     "takeaway": "Diversity alone does not predict war; institutions, terrain, and exclusion condition the risk.",
+     "text": "Fearon and Laitin's cross-national study found that ethnic diversity alone did not predict civil war onset once income and state capacity were considered; insurgency feasibility, rough terrain, weak local policing, and finance predicted better. That finding disciplines loose claims that mixed societies are doomed. Institutional design matters in the record: federalism in India accommodated linguistic states after the 1956 reorganisation (States Reorganisation Act 1956, cited in this unit); South Africa's post-1994 settlement and Tanzania's nation-building project are further cases, each with critics inside the country. None is a template to copy. The geographic pattern in this evidence is conditional: insurgency feasibility — rough terrain, weak local policing, finance — predicts onset better than diversity or grievance measures, which Fearon and Laitin found did not explain onset well. Concentrated settlement, exclusion from power and a neighbouring kin-state are often proposed as risk factors, but they are not established by the study cited here and should not be read off a settlement map as settled findings. Maps of settlement alone cannot predict conflict; they must be joined to institutions and livelihoods. Fine-scale mapping of settlement, services, and documents is what lets a reader check those attributions instead of taking any claimant's word for the whole territory.",
+     "takeaway": "Diversity alone does not predict war; feasibility and institutions condition the risk.",
      "sourceRefs": [
       "fearon-laitin-2003",
-      "brubaker-1996"
+      "brubaker-1996",
+      "india-sra-1956"
      ]
     },
     {
@@ -2748,9 +2757,9 @@
      "id": "secession-cases-compared",
      "title": "Secession outcomes compared: consent, war, and limited recognition (case locator; no thematic shading drawn)",
      "kind": "locator",
-     "dataSource": "UN records on South Sudan, Eritrea and Bangladesh, US historical records on Biafra and Israel’s recognition statement on Somaliland.",
-     "license": "Natural Earth public domain (base geometry); original diagram of cited published values; course-drawn schematic overlay (dashed claim/control lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
-     "attribution": "UN records on South Sudan, Eritrea and Bangladesh, US historical records on Biafra and Israel’s recognition statement on Somaliland. Made with Natural Earth (public domain). The course supplies the schematic claim and control lines, hatching and Crimea fill override.",
+     "dataSource": "UN records on South Sudan and Eritrea, the Proclamation of Independence of Bangladesh (Mujibnagar, 10 April 1971), US historical records on Biafra and Israel’s recognition statement on Somaliland.",
+     "license": "Natural Earth public domain (base geometry); original diagram of cited published values; course-drawn schematic overlay (dash-dot Line of Control, dashed claim lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
+     "attribution": "UN records on South Sudan and Eritrea, the Proclamation of Independence of Bangladesh (Mujibnagar, 10 April 1971), US historical records on Biafra and Israel’s recognition statement on Somaliland. Made with Natural Earth (public domain). The course supplies the schematic claim and control lines, hatching and Crimea fill override.",
      "projection": "Equal Earth (equal-area), centred on 10°E",
      "normalization": "The labels give event years. Each event concerns a different case and neither area nor marker size encodes a date.",
      "classBreaks": "Individually labelled facts without a shared quantitative scale.",
@@ -2801,10 +2810,10 @@
      "title": "Partitioned and divided cities: Nicosia, Jerusalem, Belfast, Mostar (country locator; city points and dividing lines not drawn)",
      "kind": "locator",
      "dataSource": "UNFICYP and UN document S/2004/756 on Cyprus, Calame and Charlesworth on divided cities, Israeli Basic Law and Palestinian declaration on Jerusalem.",
-     "license": "Natural Earth public domain (base geometry); original diagram of cited published values; course-drawn schematic overlay (dashed claim/control lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
+     "license": "Natural Earth public domain (base geometry); original diagram of cited published values; course-drawn schematic overlay (dash-dot Line of Control, dashed claim lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
      "attribution": "UNFICYP and UN document S/2004/756 on Cyprus, Calame and Charlesworth on divided cities, Israeli Basic Law and Palestinian declaration on Jerusalem. Made with Natural Earth (public domain). The course supplies the schematic claim and control lines, hatching and Crimea fill override.",
      "projection": "Equal Earth (equal-area), centred on 10°E",
-     "normalization": "The dates refer to the Nicosia ceasefire line and the opening of crossings in Cyprus. They are separate historical events. Marker positions are approximate. Palestine, Cyprus — average of the vertices of each largest basemap polygon.",
+     "normalization": "The dates refer to the Nicosia ceasefire line and the opening of crossings in Cyprus. They are separate historical events. Marker positions are approximate. Palestine, Cyprus — centre of its largest basemap ring (circular-mean longitude, mean latitude).",
      "classBreaks": "Individually labelled facts without a shared quantitative scale.",
      "claim": "Divided cities split services and documents at street scale, which national maps cannot show. Divided-city claim/control lines are not drawn at this scale. Highlighted countries are case locators; no thematic shading is drawn.",
      "highlightRegions": [
@@ -2829,7 +2838,7 @@
      ],
      "sourceRef": "unficyp-buffer-zone",
      "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, geometry reproduced from that commit), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Schematic lines drawn for this course, not taken from a separate geometry dataset, mark the Kashmir Line of Control with a dash-dot line (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary with dashed claim lines; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed or dash-dot lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
-     "altText": "Cyprus, Israel, the United Kingdom and Bosnia and Herzegovina are highlighted for Nicosia, Jerusalem, Belfast and Mostar. Northern Cyprus follows Cyprus under hatching. Cyprus and Palestine have point markers. City locations and divisions are not drawn. The Nicosia Green Line dates to 1963. Crossings opened in 2003.",
+     "altText": "Cyprus, Israel, the United Kingdom and Bosnia and Herzegovina are highlighted for Nicosia, Jerusalem, Belfast and Mostar. Northern Cyprus follows Cyprus under hatching. Point markers locate Cyprus and Palestine, which are too small or contested in status to read from country highlights alone; the markers do not mark a divided city. City locations and divisions are not drawn. The Nicosia Green Line dates to 1963. Crossings opened in 2003.",
      "sourceRefs": [
       "unficyp-buffer-zone",
       "cyprus-crossings",
@@ -2927,7 +2936,7 @@
       "Censuses should avoid asking about language"
      ],
      "answerIndex": 2,
-     "explanation": "Groupness is claimed and differing, not a fixed bloc property.",
+     "explanation": "Claims to speak for a group are political acts; groupness is claimed and contested, not a fixed bloc property.",
      "claimRef": "nationalism-ethnicity-territorial-conflict:nation-ethnicity-and-the-mismatch",
      "mapRef": null,
      "sourceRefs": [
@@ -3044,7 +3053,7 @@
       "Treaty dates and national recognition lists"
      ],
      "answerIndex": 1,
-     "explanation": "Split services, documents, routes and property records show how daily government and mobility are fragmented; symbols show identity claims, a different dimension.",
+     "explanation": "Split services, documents, routes and property records show how daily government and mobility are fragmented in practice.",
      "claimRef": "nationalism-ethnicity-territorial-conflict:partitioned-and-divided-cities",
      "mapRef": null,
      "sourceRefs": [
@@ -3056,8 +3065,8 @@
     {
      "prompt": "Two governments claim one region, citing different censuses. Write a caption and two paragraphs that attribute both claims, state each census's coverage limits, and identify one fact evidence establishes.",
      "kind": "rubric",
-     "rubric": "Caption states the boundary convention (Natural Earth 110m Admin 0 Countries, public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, following that dataset’s de facto depiction with no separate United Nations map geometry, contested-status polygons dashed and hatched, a dashed schematic Kashmir Line of Control (a line of control, not a claim line) and a dashed schematic separation of Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in 2022) inside Ukraine’s recognised boundary, claims attributed); paragraphs separate residence evidence from sovereignty conclusions and name an established fact such as who administers schools or clinics.",
-     "modelAnswer": "Caption states the boundary convention (Natural Earth 110m Admin 0 Countries, public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, following that dataset’s de facto depiction with no separate United Nations map geometry, contested-status polygons dashed and hatched, a dashed schematic Kashmir Line of Control (a line of control, not a claim line) and a dashed schematic separation of Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in 2022) inside Ukraine’s recognised boundary, claims attributed); paragraphs separate residence evidence from sovereignty conclusions and name an established fact such as who administers schools or clinics.",
+     "rubric": "Caption states the boundary convention (Natural Earth 110m Admin 0 Countries, public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, following that dataset’s de facto depiction with no separate United Nations map geometry, contested-status polygons dashed and hatched, a dash-dot schematic Kashmir Line of Control (a line of control, not a claim line) and a dashed schematic separation of Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in 2022) inside Ukraine’s recognised boundary, claims attributed); paragraphs separate residence evidence from sovereignty conclusions and name an established fact such as who administers schools or clinics.",
+     "modelAnswer": "Caption states the boundary convention (Natural Earth 110m Admin 0 Countries, public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, following that dataset’s de facto depiction with no separate United Nations map geometry, contested-status polygons dashed and hatched, a dash-dot schematic Kashmir Line of Control (a line of control, not a claim line) and a dashed schematic separation of Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in 2022) inside Ukraine’s recognised boundary, claims attributed); paragraphs separate residence evidence from sovereignty conclusions and name an established fact such as who administers schools or clinics.",
      "sourceRefs": [
       "naturalearth",
       "brubaker-1996"
@@ -3080,13 +3089,13 @@
     {
      "id": "flint-taylor-2025",
      "citation": "Flint, C. and Taylor, P.J. Political Geography: World-Economy, Nation-State and Locality, 8th ed., Routledge, 2025.",
-     "locator": "Ch. 5, cited for this unit's treatment of nationalism ethnicity territorial conflict; no chapter title is recorded in this source record.",
+     "locator": "Ch. 5.",
      "vintage": "2025"
     },
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain.",
-     "locator": "De facto country geometry. Join by country name or alias. The course adds schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the mean of the vertices of its largest polygon. Overlay vertices in longitude, latitude order in degrees: kashmir-loc (74.0, 32.9), (74.1, 33.8), (74.0, 34.1), (74.5, 34.6), (76.1, 34.6), (77.0, 35.4). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (36.7, 47.9), (37.0, 48.7), (37.6, 49.0), (38.4, 49.3), (39.0, 49.9). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status (long-dash-dot Line of Control, short-dashed Crimea separation, dotted Donetsk/Luhansk oblast-limit approximation) and each must be labelled in the legend. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap file SHA-256 5610dbc67dd82912be7bb631b06a1398903704308ff0fad647b995e7b25322ed (course boundary specification).",
+     "locator": "De facto country geometry, with course-added schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the centre of its largest basemap ring (circular-mean longitude and mean latitude of that ring's vertices). Overlay vertices in longitude, latitude order in degrees: kashmir-loc (73.85, 33.35), (74.05, 33.95), (74.45, 34.35), (75.3, 34.55), (76.15, 34.65), (76.85, 35.05). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (38.05, 49.95), (37.6, 48.95), (37.0, 48.35), (36.95, 47.7), (37.35, 47.05). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status: a dash-dot Line of Control and dashed Crimea and Donetsk/Luhansk claim lines; the map caption lists each in-frame line by name. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap canonical-JSON SHA-256 5ed87dae679ccd7b3a292163532fef9d6d7968f50c62ff87cfcf9077663fc27d (course boundary specification). Historical events named in the boundary note are documented in UN General Assembly resolution 68/262 (27 March 2014, Crimea) and resolution ES-11/4 (12 October 2022, Donetsk, Kherson, Luhansk and Zaporizhzhia). The absence of a separate line for Kherson and Zaporizhzhia does not distinguish their claim status from Donetsk and Luhansk: all four oblasts were claimed in the same September 2022 acts, lie inside Ukraine's recognised boundary and take its fill; the Donbas line is the registry's schematic separation for Donetsk/Luhansk only and must not be read as a ranking of claims.",
      "vintage": "Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022; basemap identified by SHA-256 in locator"
     },
     {
@@ -3134,7 +3143,7 @@
     {
      "id": "course-boundary-convention",
      "citation": "Course boundary convention (this unit’s map boundary note): Natural Earth 110m Admin 0 Countries, pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, de facto depiction.",
-     "locator": "Dashed outlines with hatching for contested-status polygons; dashed schematic Kashmir Line of Control (not a claim line) and dashed schematic separation inside Ukraine; Crimea and the four claimed oblasts take Ukraine’s fill. Schematic lines are course annotations, not a separate geometry dataset.",
+     "locator": "Dashed outlines with hatching for contested-status polygons; dash-dot schematic Kashmir Line of Control (not a claim line) and dashed schematic claim lines separating Crimea and Donetsk and Luhansk oblasts inside Ukraine’s recognised boundary; a course-drawn fill override gives Crimea Ukraine’s fill and highlight and never Russia’s, while the four claimed oblasts lie in the basemap’s Ukraine polygon. Schematic lines are course annotations, not a separate geometry dataset.",
      "vintage": "pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022"
     },
     {
@@ -3176,7 +3185,7 @@
     {
      "id": "calame-2009",
      "citation": "Calame, J. and Charlesworth, E., Divided Cities: Belfast, Beirut, Jerusalem, Mostar, and Nicosia, University of Pennsylvania Press, 2009",
-     "locator": "Chapters on Belfast, Beirut, Jerusalem, Mostar and Nicosia (the divided cities named in the title); cite the chapter for the city discussed",
+     "locator": "Chapters on Belfast, Beirut, Jerusalem, Mostar and Nicosia (the divided cities named in the title)",
      "vintage": "2009"
     },
     {
@@ -3260,7 +3269,7 @@
       {
        "heading": "When diversity does not produce war",
        "bullets": [
-        "Diversity alone does not predict war; institutions, terrain, and exclusion condition the risk."
+        "Diversity alone does not predict war; feasibility and institutions condition the risk."
        ],
        "mapRef": null
       }
@@ -3300,7 +3309,7 @@
       {
        "heading": "When diversity does not produce war",
        "bullets": [
-        "Diversity alone does not predict war; institutions, terrain, and exclusion condition the risk."
+        "Diversity alone does not predict war; feasibility and institutions condition the risk."
        ],
        "mapRef": null
       },
@@ -3344,7 +3353,7 @@
     },
     {
      "heading": "The European Union: deep pooling, uneven edges",
-     "text": "The EU is the deepest pooling experiment: a single market, common external tariff, free movement of citizens, a parliament and court whose rulings bind members, and a shared currency for a subset. Its geography is uneven by design: euro and Schengen memberships differ from EU membership, overseas territories have varied statuses, and enlargement has repeatedly redrawn the bloc's edge, with candidate states in the Balkans and Eastern Europe at different stages of the accession process. Brexit showed pooling is reversible, at negotiating cost both sides documented. An evaluation can weigh the benefits of coordinating market rules against the difficulty of holding decision makers accountable across several levels of government. These questions require different evidence, from compliance costs to the procedures for challenging a decision. The geographic facts are the layered memberships and the regulatory reach into neighbouring states that adopt EU rules for market access without a vote on them.",
+     "text": "The EU is the deepest pooling experiment: a single market, common external tariff, free movement of citizens, a parliament and court whose rulings bind members, and a shared currency for a subset. Its geography is uneven by design: euro and Schengen memberships differ from EU membership, overseas territories have varied statuses, and enlargement has repeatedly redrawn the bloc's edge, with candidate states in the Balkans and Eastern Europe at different stages of the accession process. Brexit showed pooling is reversible, at negotiating cost that named negotiators on each side would need dated statements to document. An evaluation can weigh the benefits of coordinating market rules against the difficulty of holding decision makers accountable across several levels of government. These questions require different evidence, from compliance costs to the procedures for challenging a decision. The geographic facts are the layered memberships and the regulatory reach into neighbouring states that adopt EU rules for market access without a vote on them.",
      "takeaway": "Membership of the EU, the euro area and the Schengen area involves different commitments.",
      "sourceRefs": [
       "flint-taylor-2025",
@@ -3365,7 +3374,7 @@
     },
     {
      "heading": "Mercosur and the Americas' thinner regionalism",
-     "text": "Mercosur, founded by Argentina, Brazil, Paraguay, and Uruguay in 1991 and joined by Bolivia as a full member in 2024 (five full members), with Venezuela suspended since 2016, aims at a common market but retains exceptions, bilateral disputes, and periodic summit-driven relaunches. Its geography is dominated by the Brazil–Argentina axis and by landlocked Paraguay's and Bolivia's transit needs. Wider Americas regionalism is thinner: no hemisphere-wide trade bloc emerged, and states belong to overlapping Pacific Alliance, Andean, Caribbean, and North American arrangements. Scholars of comparative regionalism note that presidential diplomacy and commodity cycles make Latin American blocs expand and stall with electoral change, a pattern that can be read either as defence of sovereignty or as unreliability — readings that need a named government and a dated statement before either is attributed to anyone. For map-reading, overlapping memberships are the norm worldwide, so a single-colour bloc map always hides rival or complementary memberships; honest maps list memberships per state or use small multiples.",
+     "text": "Mercosur, founded by Argentina, Brazil, Paraguay, and Uruguay in 1991 and joined by Bolivia as a full member in 2024 (five full members), with Venezuela suspended since 2016, aims at a common market but retains exceptions, bilateral disputes, and periodic summit-driven relaunches. Its geography is dominated by the Brazil–Argentina axis and by landlocked Paraguay's and Bolivia's transit needs. Wider Americas regionalism is thinner: no hemisphere-wide trade bloc emerged, and states belong to overlapping Pacific Alliance, Andean, Caribbean, and North American arrangements. Scholars of comparative regionalism note that presidential diplomacy and commodity cycles make Latin American blocs expand and stall with electoral change, a pattern that observers read in rival ways — as defence of sovereignty or as unreliability. Those are interpretations of the pattern, not positions this unit attributes to any particular government. For map-reading, overlapping memberships are the norm worldwide, so a single-colour bloc map always hides rival or complementary memberships; honest maps list memberships per state or use small multiples.",
      "takeaway": "Overlapping memberships are normal; single-colour bloc maps hide them.",
      "sourceRefs": [
       "borzel-risse-2016",
@@ -3375,7 +3384,7 @@
     },
     {
      "heading": "Functional geographies: rivers, health, cables",
-     "text": "Much governance is functional rather than territorial. The Mekong River Commission coordinates data among lower-basin states while upstream dams in China are governed through separate arrangements, a mismatch downstream governments and fishers describe in concrete livelihood terms. The WHO's regional offices, disease-surveillance networks, and vaccine procurement pool health functions unevenly. Undersea cable consortia, satellite-navigation systems, and aviation safety audits create technical geographies with strategic consequences, as the geopolitics unit noted. These bodies rarely make bloc maps, yet they decide whether a dam's data is shared, a vaccine arrives, or a flight route is certified. A complete governance geography therefore includes functional reach: which states report data, accept inspections, or fund the secretariat. Where a state does not participate, the gap on the map is information, not blank space. Membership lists must be dated for the same reason: enlargements, suspensions, and withdrawals change a bloc's geography faster than its founding treaty text changes.",
+     "text": "Much governance is functional rather than territorial. The Mekong River Commission coordinates data among lower-basin states while upstream dams in China are governed through separate arrangements, a mismatch downstream governments and fishers would need dated, named statements to describe in concrete livelihood terms — treat that as evidence to collect, not a position this unit has documented. The WHO's regional offices, disease-surveillance networks, and vaccine procurement pool health functions unevenly. Undersea cable consortia, satellite-navigation systems, and aviation safety audits create technical geographies with strategic consequences, as the geopolitics unit noted. These bodies rarely make bloc maps, yet they decide whether a dam's data is shared, a vaccine arrives, or a flight route is certified. A complete governance geography therefore includes functional reach: which states report data, accept inspections, or fund the secretariat. Where a state does not participate, the gap on the map is information, not blank space. Membership lists must be dated for the same reason: enlargements, suspensions, and withdrawals change a bloc's geography faster than its founding treaty text changes.",
      "takeaway": "Functional bodies govern rivers, health, and cables; non-participation gaps are information.",
      "sourceRefs": [
       "flint-taylor-2025",
@@ -3468,8 +3477,8 @@
      "title": "Regional-organization case locator with membership counts: Germany, Indonesia, Nigeria, Brazil, Argentina and Ethiopia",
      "kind": "locator",
      "dataSource": "Natural Earth 110m base; dated organisation membership rosters (AU, EU, ASEAN, Mercosur) as cited, membership as documented in the cited rosters (ASEAN count from Timor-Leste's accession on 26 October 2025)",
-     "license": "Natural Earth public domain (base geometry); original diagram of cited published values; course-drawn schematic overlay (dashed claim/control lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
-     "attribution": "Base geometry: Natural Earth (public domain). Membership counts: African Union, European Union, ASEAN Secretariat and Mercosur rosters as cited; ASEAN count dated by Timor-Leste's accession on 26 October 2025. Made with Natural Earth (public domain). The course supplies the schematic claim and control lines, hatching and Crimea fill override.",
+     "license": "Natural Earth public domain (base geometry); original diagram of cited published values; course-drawn schematic overlay (dash-dot Line of Control, dashed claim lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
+     "attribution": "Membership counts: African Union, European Union, ASEAN Secretariat and Mercosur rosters as cited; ASEAN count dated by Timor-Leste's accession on 26 October 2025. Made with Natural Earth (public domain). The course supplies the schematic claim and control lines, hatching and Crimea fill override.",
      "projection": "Equal Earth (equal-area), centred on 10°E",
      "normalization": "Locator plus counts. No membership shading by organization is drawn.",
      "classBreaks": "No choropleth classes; highlighted countries are case locators and direct labels carry any chart values.",
@@ -3504,7 +3513,7 @@
       {
        "label": "Mercosur full members incl. Bolivia",
        "value": 5,
-       "unit": "member states, 2026 roster excluding suspended Venezuela",
+       "unit": "member states, 2026 roster excluding suspended Venezuela — note the totals in this chart use different participation conventions: suspended AU members remain member states in the AU count, while this Mercosur count excludes suspended Venezuela, so the totals are not like-for-like",
        "sourceRef": "mercosur-member-states"
       }
      ],
@@ -3559,7 +3568,7 @@
      ],
      "sourceRef": "asean-member-states",
      "boundaryNote": "Not applicable: this is a diagram or chart with no map panel, so no geographic boundaries are drawn.",
-     "altText": "Diagram of four governance layers for Thailand: United Nations, ASEAN, World Trade Organization and Mekong River Commission, each membership credited to its own roster. China and Myanmar are not among the four Mekong River Commission member countries listed in the source; any other participation status needs its own institutional record.",
+     "altText": "Diagram of four governance layers for Thailand: United Nations, ASEAN, World Trade Organization and Mekong River Commission, each membership credited to its own roster. China and Myanmar are not among the four Mekong River Commission member countries listed in the source; no other participation status is shown for them here.",
      "sourceRefs": [
       "asean-member-states",
       "un-member-states",
@@ -3806,7 +3815,7 @@
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain.",
-     "locator": "De facto country geometry. Join by country name or alias. The course adds schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the mean of the vertices of its largest polygon. Overlay vertices in longitude, latitude order in degrees: kashmir-loc (74.0, 32.9), (74.1, 33.8), (74.0, 34.1), (74.5, 34.6), (76.1, 34.6), (77.0, 35.4). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (36.7, 47.9), (37.0, 48.7), (37.6, 49.0), (38.4, 49.3), (39.0, 49.9). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status (long-dash-dot Line of Control, short-dashed Crimea separation, dotted Donetsk/Luhansk oblast-limit approximation) and each must be labelled in the legend. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap file SHA-256 5610dbc67dd82912be7bb631b06a1398903704308ff0fad647b995e7b25322ed (course boundary specification).",
+     "locator": "De facto country geometry, with course-added schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the centre of its largest basemap ring (circular-mean longitude and mean latitude of that ring's vertices). Overlay vertices in longitude, latitude order in degrees: kashmir-loc (73.85, 33.35), (74.05, 33.95), (74.45, 34.35), (75.3, 34.55), (76.15, 34.65), (76.85, 35.05). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (38.05, 49.95), (37.6, 48.95), (37.0, 48.35), (36.95, 47.7), (37.35, 47.05). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status: a dash-dot Line of Control and dashed Crimea and Donetsk/Luhansk claim lines; the map caption lists each in-frame line by name. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap canonical-JSON SHA-256 5ed87dae679ccd7b3a292163532fef9d6d7968f50c62ff87cfcf9077663fc27d (course boundary specification). Historical events named in the boundary note are documented in UN General Assembly resolution 68/262 (27 March 2014, Crimea) and resolution ES-11/4 (12 October 2022, Donetsk, Kherson, Luhansk and Zaporizhzhia). The absence of a separate line for Kherson and Zaporizhzhia does not distinguish their claim status from Donetsk and Luhansk: all four oblasts were claimed in the same September 2022 acts, lie inside Ukraine's recognised boundary and take its fill; the Donbas line is the registry's schematic separation for Donetsk/Luhansk only and must not be read as a ranking of claims.",
      "vintage": "Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022; basemap identified by SHA-256 in locator"
     },
     {
@@ -4010,7 +4019,7 @@
     },
     {
      "heading": "EEZs and island states",
-     "text": "EEZs redistribute ocean space toward coasts and islands. Kiribati earns revenue by licensing distant-water fleets to fish in its EEZ. For a tuna boat, access to fish and freedom to navigate are different matters. Compare the location of Kiribati, Tuvalu and the Marshall Islands with the land visible on a world map. A point symbol tells us little about the sea area under a state’s jurisdiction. Where neighbouring coasts face each other, drawing circles at the maximum distance can produce overlapping entitlements. The location of an agreed boundary then matters to fleets seeking permission to fish. Rising seas raise another question. What happens to jurisdiction as coasts change? Questions of continuity of maritime rights and statehood under sea-level rise are legal questions for treaty texts and court opinions, read in their own terms; a locator map states no legal position on them. An advisory opinion also differs from a judgment settling a boundary dispute between two parties.",
+     "text": "EEZs redistribute ocean space toward coasts and islands. Kiribati earns revenue by licensing distant-water fleets to fish in its EEZ. For a tuna boat, access to fish and freedom to navigate are different matters. Compare the location of Kiribati, Tuvalu and the Marshall Islands with the land visible on a world map. A point symbol tells us little about the sea area under a state’s jurisdiction. Where neighbouring coasts face each other, drawing circles at the maximum distance can produce overlapping entitlements. The location of an agreed boundary then matters to fleets seeking permission to fish. Rising seas raise another question. What happens to jurisdiction as coasts change? Questions of continuity of maritime rights and statehood under sea-level rise are legal questions for treaty texts and court opinions — the ICJ's 2025 climate advisory opinion addresses sea-level rise, maritime zones and statehood (paras. 362–363) — read in their own terms; a locator map states no legal position on them, and this unit does not summarise the opinion's conclusions. An advisory opinion also differs from a judgment settling a boundary dispute between two parties.",
      "takeaway": "Island states administer vast EEZs; sea-level rise puts baseline persistence in legal debate.",
      "sourceRefs": [
       "unclos-1982",
@@ -4021,11 +4030,12 @@
     },
     {
      "heading": "Chokepoints and sea lanes",
-     "text": "Trade geography concentrates at chokepoints: Malacca between Malaysia, Indonesia, and Singapore; Suez and Bab el-Mandeb on the Europe–Asia route; Hormuz for Gulf energy exports; Panama for inter-ocean shipping; and the Danish straits and Turkish straits under specific regimes. Each has a governing arrangement, littoral-state sovereignty, canal authority rules, or treaty passage rights, and each has alternatives with costs: rerouting around the Cape of Good Hope adds days and fuel, which shipping data during Red Sea disruptions made measurable. Chokepoint analysis needs flows, vessel counts, tonnage, cargo shares from sources such as UNCTAD's maritime reviews, not adjectives. It also needs the littoral view: the littoral states’ sovereignty over the strait limits what outside navies may do there, and coastal communities bear pollution and piracy risks that distant consumers do not. The geopolitics unit's discipline applies: measured flows first, attributed strategic claims second.",
+     "text": "Trade geography concentrates at chokepoints: Malacca between Malaysia, Indonesia, and Singapore; Suez and Bab el-Mandeb on the Europe–Asia route; Hormuz for Gulf energy exports; Panama for inter-ocean shipping; and the Danish straits and Turkish straits under specific regimes. Each has a governing arrangement, littoral-state sovereignty, canal authority rules, or treaty passage rights, and each has alternatives with costs: rerouting around the Cape of Good Hope adds days and fuel, which shipping data during Red Sea disruptions made measurable. Chokepoint analysis needs flows, vessel counts, tonnage, cargo shares from sources such as UNCTAD's maritime reviews, not adjectives. It also needs the littoral view: coastal communities bear pollution and piracy risks that distant consumers do not. Sovereignty over a strait is not unlimited, however: in straits used for international navigation, the law of the sea provides a right of transit passage that the coastal state may not suspend, so what outside navies and merchant ships may do there is set by that regime as well as by littoral sovereignty. Canal and treaty regimes (Suez, Panama, the Turkish straits) differ again, which is why each chokepoint's governing arrangement has to be named rather than assumed. The geopolitics unit's discipline applies: measured flows first, attributed strategic claims second.",
      "takeaway": "Chokepoints concentrate flows; measure tonnage and alternatives before strategic adjectives.",
      "sourceRefs": [
       "flint-taylor-2025",
-      "unctad-maritime"
+      "unctad-maritime",
+      "unclos-1982"
      ]
     },
     {
@@ -4042,7 +4052,7 @@
     },
     {
      "heading": "The Arctic: ocean, homelands, and shelf claims",
-     "text": "The Arctic is an ocean surrounded by states, Canada, Denmark through Greenland, Iceland, Norway, Russia, Sweden, Finland, and the United States in the Arctic Council, and by Indigenous peoples whose organisations sit as permanent participants and whose leaders state that these are homelands, not empty frontiers. Seven Arctic states paused participation in March 2022. Virtual working-group meetings involving all eight resumed from 2024. A working group meeting does not imply agreement over maritime boundaries. Date any claim about Arctic governance accordingly. Sea-ice decline, measured by satellite records, is lengthening navigation seasons on the Northern Sea Route along Russia's coast and the Northwest Passage through Canada's archipelago, where Canada’s stated position treats the waters as internal waters and the United States’ stated position treats the passage as an international strait.\n\nCoastal states have submitted continental-shelf data to the Commission on the Limits of the Continental Shelf to establish outer limits beyond 200 nautical miles where the Article 76 criteria are met; entitlement itself does not depend on filing, and submissions overlap in places, notably around the Lomonosov Ridge, and are handled through the convention's procedures. Svalbard's 1920 treaty gives Norway sovereignty with other signatories' economic rights, a layered arrangement. Resource estimates for Arctic oil and gas are modelled assessments with wide uncertainty, to be cited as such, not as reserves in hand. Zone widths, claim attribution, and measured flows together keep maritime argument checkable, whether the subject is tuna, shipping, or polar research.",
+     "text": "The Arctic is an ocean surrounded by states, Canada, Denmark through Greenland, Iceland, Norway, Russia, Sweden, Finland, and the United States in the Arctic Council, and by Indigenous peoples whose organisations sit as permanent participants; for them these are homelands, not empty frontiers. Seven Arctic states paused participation in March 2022. Virtual working-group meetings involving all eight resumed from 2024. A working group meeting does not imply agreement over maritime boundaries. Date any claim about Arctic governance accordingly. Sea-ice decline, measured by satellite records, is lengthening navigation seasons on the Northern Sea Route along Russia's coast and the Northwest Passage through Canada's archipelago, where Canada’s stated position treats the waters as internal waters and the United States’ stated position treats the passage as an international strait.\n\nCoastal states have submitted continental-shelf data to the Commission on the Limits of the Continental Shelf to establish outer limits beyond 200 nautical miles where the Article 76 criteria are met; entitlement itself does not depend on filing, and submissions overlap in places, notably around the Lomonosov Ridge, and are handled through the convention's procedures. Svalbard's 1920 treaty gives Norway sovereignty with other signatories' economic rights, a layered arrangement. Resource estimates for Arctic oil and gas are modelled assessments with wide uncertainty, to be cited as such, not as reserves in hand. Zone widths, claim attribution, and measured flows together keep maritime argument checkable, whether the subject is tuna, shipping, or polar research.",
      "takeaway": "The Arctic joins state jurisdiction, Indigenous homelands, shelf science, and measured ice change.",
      "sourceRefs": [
       "unclos-1982",
@@ -4053,12 +4063,13 @@
     },
     {
      "heading": "Antarctica: claims frozen by treaty",
-     "text": "Antarctica inverts the Arctic pattern: a continent surrounded by ocean, no permanent population, and seven claimant states, Argentina, Australia, Chile, France, New Zealand, Norway, and the United Kingdom, whose claims the 1959 Antarctic Treaty neither recognises nor denies: Article IV preserves each party's prior position, including existing recognition or non-recognition, and bars new or enlarged claims while the treaty is in force. The treaty reserves the continent for peaceful purposes, prohibits measures of a military nature while permitting military personnel and equipment for scientific research and other peaceful purposes (Article I), and, under its 1991 environmental protocol, prohibits mineral-resource activities except scientific research. Governance runs through consultative parties, research stations, and inspection rights; tourism and fishing in surrounding waters are regulated through associated agreements, with the Southern Ocean's marine protected areas adopted or blocked by consensus among treaty parties. The legal-geography preview is the contrast: jurisdiction can be layered, frozen, or pooled by treaty rather than resolved by partition, and a map showing claim sectors must attribute them as claims whose prior positions Article IV preserves, with new or enlarged claims barred while the treaty is in force — not as claims the treaty has extinguished. The absence of sector boundaries on the polar locator tells us how the map is designed. It does not mean that the governments have withdrawn their claims. Dated positions matter here too, because shelf submissions, patrol patterns, and treaty memberships all change while the ocean itself stays in place.",
+     "text": "Antarctica inverts the Arctic pattern: a continent surrounded by ocean, no permanent population, and seven claimant states, Argentina, Australia, Chile, France, New Zealand, Norway, and the United Kingdom, whose claims the 1959 Antarctic Treaty neither recognises nor denies: Article IV preserves each party's prior position, including existing recognition or non-recognition, and bars new or enlarged claims while the treaty is in force. The treaty reserves the continent for peaceful purposes, prohibits measures of a military nature while permitting military personnel and equipment for scientific research and other peaceful purposes (Article I), and, under its 1991 environmental protocol, prohibits mineral-resource activities except scientific research. Governance runs through consultative parties, research stations, and inspection rights; tourism and fishing in surrounding waters are regulated through associated agreements, with the Southern Ocean's marine protected areas adopted or blocked by consensus in CCAMLR, the Commission for the Conservation of Antarctic Marine Living Resources — a body distinct from the full set of Antarctic Treaty parties, whose Commission membership and consensus rule govern those decisions. The legal-geography preview is the contrast: jurisdiction can be layered, frozen, or pooled by treaty rather than resolved by partition, and a map showing claim sectors must attribute them as claims whose prior positions Article IV preserves, with new or enlarged claims barred while the treaty is in force — not as claims the treaty has extinguished. The absence of sector boundaries on the polar locator tells us how the map is designed. It does not mean that the governments have withdrawn their claims. Dated positions matter here too, because shelf submissions, patrol patterns, and treaty memberships all change while the ocean itself stays in place.",
      "takeaway": "The Antarctic Treaty freezes claims and reserves the continent for science and peace.",
      "sourceRefs": [
       "antarctic-treaty-1959",
       "steinberg-2001",
-      "antarctic-claims"
+      "antarctic-claims",
+      "ccamlr"
      ]
     }
    ],
@@ -4133,8 +4144,8 @@
      "title": "Maritime-zone case locator: Indonesia and Philippines highlighted; Kiribati, Tuvalu and Marshall Islands point-marked (EEZ areas not shaded)",
      "kind": "locator",
      "dataSource": "UNCLOS Articles 3, 33 and 55–58. Distances are maximum outer limits from the baseline.",
-     "license": "Natural Earth public domain (base geometry); original diagram of cited published values; course-drawn schematic overlay (dashed claim/control lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
-     "attribution": "Base geometry: Natural Earth (public domain). Data: United Nations Convention on the Law of the Sea, adopted 1982, in force 1994, Parts II, V, and XI. Made with Natural Earth (public domain). The course supplies the schematic claim and control lines, hatching and Crimea fill override.",
+     "license": "Natural Earth public domain (base geometry); original diagram of cited published values; course-drawn schematic overlay (dash-dot Line of Control, dashed claim lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
+     "attribution": "Data: United Nations Convention on the Law of the Sea, adopted 1982, in force 1994, Parts II, V, and XI. Made with Natural Earth (public domain). The course supplies the schematic claim and control lines, hatching and Crimea fill override.",
      "projection": "Equal Earth (equal-area), centred on 150°E so the Pacific island cases are not split by the map seam",
      "normalization": "Locator only; no EEZ area, land area or ratio is encoded in shading or symbol size. Marker positions are approximate. Kiribati (172.97°E, 1.43°N). Tuvalu (179.20°E, 8.52°S). Marshall Islands (171.27°E, 7.12°N).",
      "classBreaks": "No choropleth classes; highlighted countries are case locators and direct labels carry any chart values. Overlapping maritime zone claim lines are not drawn; zone claims are attributed in prose.",
@@ -4186,7 +4197,7 @@
      "projection": "Paired azimuthal equidistant locator panels centred on the North Pole and South Pole respectively, showing highlighted countries only; claim sectors and shelf submissions are not drawn, and panel extents are the full polar-facing hemisphere in each case",
      "normalization": "Separate facts about two polar regions, with a signature year and two institutional counts. They use different units.",
      "classBreaks": "Individually labelled facts without a shared quantitative scale.",
-     "claim": "Highlighted states locate Arctic and Antarctic cases; Antarctic claim sectors, Arctic continental-shelf submissions and maritime boundaries are not drawn. Highlighted countries are case locators; no thematic shading is drawn. Only the six highlighted states are shown; provisions of the shared boundary note concerning other polygons and lines apply only to geometry visible in these panels, and no claim sectors are drawn.",
+     "claim": "Highlighted states locate Arctic and Antarctic cases; Antarctic claim sectors, Arctic continental-shelf submissions and maritime boundaries are not drawn. Highlighted countries are case locators; no thematic shading is drawn. Only the six highlighted states are shown, so Antarctica itself does not appear in the southern panel; provisions of the shared boundary note concerning other polygons and lines apply only to geometry visible in these panels, and no claim sectors are drawn.",
      "highlightRegions": [
       "Canada",
       "Russia",
@@ -4198,19 +4209,19 @@
      "chartData": [
       {
        "label": "Antarctic claimant states",
-       "value": "7",
+       "value": 7,
        "unit": "claimant states",
        "sourceRef": "antarctic-claims"
       },
       {
        "label": "Year Antarctic Treaty signed",
-       "value": "1959",
+       "value": 1959,
        "unit": "year",
        "sourceRef": "antarctic-treaty-1959"
       },
       {
        "label": "Arctic Council member states",
-       "value": "8",
+       "value": 8,
        "unit": "states",
        "sourceRef": "arctic-council-members"
       }
@@ -4324,11 +4335,11 @@
      "question": "Inside an EEZ, other states retain:",
      "options": [
       "Authority to draw the coastal baseline",
-      "Navigation and overflight freedoms",
       "Rights to license foreign fishing fleets",
+      "Navigation and overflight freedoms",
       "Jurisdiction over offshore extraction"
      ],
-     "answerIndex": 1,
+     "answerIndex": 2,
      "explanation": "Resource rights are the coastal state's; navigation freedoms remain.",
      "claimRef": "maritime-and-polar-geographies:zones-of-the-sea",
      "mapRef": null,
@@ -4410,12 +4421,13 @@
       "An international strait and internal waters"
      ],
      "answerIndex": 1,
-     "explanation": "Canada treats the waters as internal (1970 Act; 1985 straight baselines); the United States treats the passage as an international strait. The 1988 Arctic Cooperation Agreement records cooperation without settling the disagreement.",
+     "explanation": "Canada treats the waters as internal (1985 straight baselines; the 1970 Arctic Waters Pollution Prevention Act asserted pollution-control jurisdiction, a different claim from internal-waters status); the United States' position, preserved without settlement by the 1988 bilateral agreement, treats the passage as an international strait. The 1988 Arctic Cooperation Agreement records cooperation without settling the disagreement.",
      "claimRef": "maritime-and-polar-geographies:the-arctic-ocean-homelands-and-shelf-claims",
      "mapRef": null,
      "sourceRefs": [
       "flint-taylor-2025",
-      "canada-us-nwp-1988"
+      "canada-us-nwp-1988",
+      "us-northwest-passage-position"
      ]
     },
     {
@@ -4470,7 +4482,7 @@
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain.",
-     "locator": "De facto country geometry. Join by country name or alias. The course adds schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the mean of the vertices of its largest polygon. Overlay vertices in longitude, latitude order in degrees: kashmir-loc (74.0, 32.9), (74.1, 33.8), (74.0, 34.1), (74.5, 34.6), (76.1, 34.6), (77.0, 35.4). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (36.7, 47.9), (37.0, 48.7), (37.6, 49.0), (38.4, 49.3), (39.0, 49.9). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status (long-dash-dot Line of Control, short-dashed Crimea separation, dotted Donetsk/Luhansk oblast-limit approximation) and each must be labelled in the legend. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap file SHA-256 5610dbc67dd82912be7bb631b06a1398903704308ff0fad647b995e7b25322ed (course boundary specification).",
+     "locator": "De facto country geometry, with course-added schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the centre of its largest basemap ring (circular-mean longitude and mean latitude of that ring's vertices). Overlay vertices in longitude, latitude order in degrees: kashmir-loc (73.85, 33.35), (74.05, 33.95), (74.45, 34.35), (75.3, 34.55), (76.15, 34.65), (76.85, 35.05). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (38.05, 49.95), (37.6, 48.95), (37.0, 48.35), (36.95, 47.7), (37.35, 47.05). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status: a dash-dot Line of Control and dashed Crimea and Donetsk/Luhansk claim lines; the map caption lists each in-frame line by name. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap canonical-JSON SHA-256 5ed87dae679ccd7b3a292163532fef9d6d7968f50c62ff87cfcf9077663fc27d (course boundary specification). Historical events named in the boundary note are documented in UN General Assembly resolution 68/262 (27 March 2014, Crimea) and resolution ES-11/4 (12 October 2022, Donetsk, Kherson, Luhansk and Zaporizhzhia). The absence of a separate line for Kherson and Zaporizhzhia does not distinguish their claim status from Donetsk and Luhansk: all four oblasts were claimed in the same September 2022 acts, lie inside Ukraine's recognised boundary and take its fill; the Donbas line is the registry's schematic separation for Donetsk/Luhansk only and must not be read as a ranking of claims.",
      "vintage": "Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022; basemap identified by SHA-256 in locator"
     },
     {
@@ -4530,7 +4542,7 @@
     {
      "id": "course-boundary-convention",
      "citation": "Course boundary convention (this unit’s map boundary note): Natural Earth 110m Admin 0 Countries, pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, de facto depiction.",
-     "locator": "Dashed outlines with hatching for contested-status polygons; dashed schematic Kashmir Line of Control (not a claim line) and dashed schematic separation inside Ukraine; Crimea and the four claimed oblasts take Ukraine’s fill. Schematic lines are course annotations, not a separate geometry dataset.",
+     "locator": "Dashed outlines with hatching for contested-status polygons; dash-dot schematic Kashmir Line of Control (not a claim line) and dashed schematic claim lines separating Crimea and Donetsk and Luhansk oblasts inside Ukraine’s recognised boundary; a course-drawn fill override gives Crimea Ukraine’s fill and highlight and never Russia’s, while the four claimed oblasts lie in the basemap’s Ukraine polygon. Schematic lines are course annotations, not a separate geometry dataset.",
      "vintage": "pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022"
     },
     {
@@ -4556,6 +4568,18 @@
      "citation": "Kiribati Ministry of Finance and Economic Development, Fishing License Revenues in Kiribati, mfed.gov.ki/node/176.",
      "locator": "Revenue from licences for distant-water fleets in the Kiribati EEZ.",
      "vintage": "Report overview"
+    },
+    {
+     "id": "us-northwest-passage-position",
+     "citation": "United States position on the Northwest Passage as an international strait, preserved in the 1988 Canada–United States Arctic Cooperation Agreement.",
+     "locator": "The 1988 agreement provides for US icebreaker navigation with Canadian consent without settling the legal disagreement; Canada's internal-waters claim rests on the 1985 straight baselines, while the 1970 Arctic Waters Pollution Prevention Act asserted pollution-control jurisdiction.",
+     "vintage": "1988 agreement"
+    },
+    {
+     "id": "ccamlr",
+     "citation": "Commission for the Conservation of Antarctic Marine Living Resources (CCAMLR) (2024) Conservation measures and marine protected areas.",
+     "locator": "CCAMLR Commission decisions, taken by consensus among Commission members, govern Southern Ocean marine protected areas (including the Ross Sea region MPA); Commission membership is distinct from the full set of Antarctic Treaty parties.",
+     "vintage": "2024 measures"
     }
    ],
    "commonErrors": [

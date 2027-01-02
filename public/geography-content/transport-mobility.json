@@ -75,7 +75,7 @@
     },
     {
      "heading": "Common errors",
-     "body": "First, equating more infrastructure with more access: a motorway through a neighbourhood can raise regional mobility while severing local walking links. Second, reading centrality as importance in general, rather than the specific kind each index measures. Third, comparing accessibility scores computed with different thresholds, modes, or decay functions as if they were one quantity. Fourth, treating unmapped informal transport as absent transport, which systematically understates access in much of Africa and South and Southeast Asia. Fifth, reporting averages that hide distribution: mean access can rise while the worst-served quintile loses ground. A motorway that speeds regional trips while blocking local footpaths imposes severance: a barrier effect on local movement from through-infrastructure.",
+     "body": "First, equating more infrastructure with more access: a motorway through a neighbourhood can raise regional mobility while severing local walking links. Second, reading centrality as importance in general, rather than the specific kind each index measures. Third, comparing accessibility scores computed with different thresholds, modes, or decay functions as if they were one quantity. Fourth, treating unmapped informal transport as absent transport can understate measured access where it is missing from the data — a risk to check locally in African and South and Southeast Asian cities rather than a measured prevalence this unit establishes. Fifth, reporting averages that hide distribution: mean access can rise while the worst-served quintile loses ground. A motorway that speeds regional trips while blocking local footpaths imposes severance: a barrier effect on local movement from through-infrastructure.",
      "sourceRefs": [
       "geurs2004",
       "behrens2016"
@@ -269,7 +269,7 @@
     {
      "question": "A rural road network loses its only bridge and three villages are cut off. Which property failed?",
      "options": [
-      "Degree centrality of the largest town node in it",
+      "Degree centrality of the largest town node",
       "Cumulative access within a time threshold",
       "Gravity decay between the villages and town",
       "Redundancy of alternative paths in the network"
@@ -401,13 +401,13 @@
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain.",
-     "locator": "De facto country geometry. Join by country name or alias. The course adds schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the mean of the vertices of its largest polygon. Overlay vertices in longitude, latitude order in degrees: kashmir-loc (74.0, 32.9), (74.1, 33.8), (74.0, 34.1), (74.5, 34.6), (76.1, 34.6), (77.0, 35.4). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (36.7, 47.9), (37.0, 48.7), (37.6, 49.0), (38.4, 49.3), (39.0, 49.9). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status (long-dash-dot Line of Control, short-dashed Crimea separation, dotted Donetsk/Luhansk oblast-limit approximation) and each must be labelled in the legend. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap file SHA-256 5610dbc67dd82912be7bb631b06a1398903704308ff0fad647b995e7b25322ed (course boundary specification).",
+     "locator": "De facto country geometry, with course-added schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the centre of its largest basemap ring (circular-mean longitude and mean latitude of that ring's vertices). Overlay vertices in longitude, latitude order in degrees: kashmir-loc (73.85, 33.35), (74.05, 33.95), (74.45, 34.35), (75.3, 34.55), (76.15, 34.65), (76.85, 35.05). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (38.05, 49.95), (37.6, 48.95), (37.0, 48.35), (36.95, 47.7), (37.35, 47.05). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status: a dash-dot Line of Control and dashed Crimea and Donetsk/Luhansk claim lines; the map caption lists each in-frame line by name. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap canonical-JSON SHA-256 5ed87dae679ccd7b3a292163532fef9d6d7968f50c62ff87cfcf9077663fc27d (course boundary specification). Historical events named in the boundary note are documented in UN General Assembly resolution 68/262 (27 March 2014, Crimea) and resolution ES-11/4 (12 October 2022, Donetsk, Kherson, Luhansk and Zaporizhzhia). The absence of a separate line for Kherson and Zaporizhzhia does not distinguish their claim status from Donetsk and Luhansk: all four oblasts were claimed in the same September 2022 acts, lie inside Ukraine's recognised boundary and take its fill; the Donbas line is the registry's schematic separation for Donetsk/Luhansk only and must not be read as a ranking of claims.",
      "vintage": "Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022; basemap identified by SHA-256 in locator"
     },
     {
      "id": "osm",
      "citation": "OpenStreetMap contributors, ODbL 1.0.",
-     "locator": "Road and transit network extracts; completeness biased to wealthy/urban areas",
+     "locator": "Road and transit network extracts; completeness completeness varies by place and must be checked locally; treat any wealthy/urban bias as a hypothesis for the city under study, not a measured constant",
      "vintage": "accessed 2026"
     },
     {
@@ -1033,7 +1033,7 @@
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain.",
-     "locator": "De facto country geometry. Join by country name or alias. The course adds schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the mean of the vertices of its largest polygon. Overlay vertices in longitude, latitude order in degrees: kashmir-loc (74.0, 32.9), (74.1, 33.8), (74.0, 34.1), (74.5, 34.6), (76.1, 34.6), (77.0, 35.4). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (36.7, 47.9), (37.0, 48.7), (37.6, 49.0), (38.4, 49.3), (39.0, 49.9). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status (long-dash-dot Line of Control, short-dashed Crimea separation, dotted Donetsk/Luhansk oblast-limit approximation) and each must be labelled in the legend. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap file SHA-256 5610dbc67dd82912be7bb631b06a1398903704308ff0fad647b995e7b25322ed (course boundary specification).",
+     "locator": "De facto country geometry, with course-added schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the centre of its largest basemap ring (circular-mean longitude and mean latitude of that ring's vertices). Overlay vertices in longitude, latitude order in degrees: kashmir-loc (73.85, 33.35), (74.05, 33.95), (74.45, 34.35), (75.3, 34.55), (76.15, 34.65), (76.85, 35.05). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (38.05, 49.95), (37.6, 48.95), (37.0, 48.35), (36.95, 47.7), (37.35, 47.05). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status: a dash-dot Line of Control and dashed Crimea and Donetsk/Luhansk claim lines; the map caption lists each in-frame line by name. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap canonical-JSON SHA-256 5ed87dae679ccd7b3a292163532fef9d6d7968f50c62ff87cfcf9077663fc27d (course boundary specification). Historical events named in the boundary note are documented in UN General Assembly resolution 68/262 (27 March 2014, Crimea) and resolution ES-11/4 (12 October 2022, Donetsk, Kherson, Luhansk and Zaporizhzhia). The absence of a separate line for Kherson and Zaporizhzhia does not distinguish their claim status from Donetsk and Luhansk: all four oblasts were claimed in the same September 2022 acts, lie inside Ukraine's recognised boundary and take its fill; the Donbas line is the registry's schematic separation for Donetsk/Luhansk only and must not be read as a ranking of claims.",
      "vintage": "Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022; basemap identified by SHA-256 in locator"
     },
     {
@@ -1299,7 +1299,7 @@
     },
     {
      "heading": "Japan: density and the corridor city",
-     "body": "The Tokaido Shinkansen linked Tokyo, Nagoya, and Osaka, among the world's densest intercity corridors, and extensions now reach most of Honshu and into Hokkaido and Kyushu. For a JR service, frequency and integration with local transport determine how much of a line’s speed advantage passengers retain. The geography is linear: a Pacific-belt chain of large cities at spacings ideal for rail, with mountains pushing settlement to the coast. Effects included strengthened primacy of Tokyo, growth around major stations, and relative bypassing of places off the line, whose conventional services sometimes thinned. Japan shows high-speed rail as an amplifier of an existing corridor urban system rather than a creator of one from nothing.",
+     "body": "The Tokaido Shinkansen linked Tokyo, Nagoya, and Osaka, among the world's densest intercity corridors, and extensions now reach most of Honshu and into Hokkaido and Kyushu. For a JR service, frequency and integration with local transport determine how much of a line’s speed advantage passengers retain. The geography is linear: a Pacific-belt chain of large cities at spacings ideal for rail, with mountains pushing settlement to the coast. Effects to test with Japan-specific evidence include strengthened primacy of Tokyo and growth around major stations, and relative bypassing of places off the line, whose conventional services sometimes thinned. Japan shows high-speed rail as an amplifier of an existing corridor urban system rather than a creator of one from nothing.",
      "sourceRefs": [
       "givoni2006",
       "rodrigue2024"
@@ -1308,7 +1308,7 @@
     },
     {
      "heading": "China: state capacity at continental scale",
-     "body": "China's network, built from the late 2000s, reached 47,803 km of high-speed lines in operation at 31 December 2024 in the UIC High-Speed Atlas 2025, far ahead of Spain (3,993 km), Japan (3,272 km), France (2,760 km) and Germany (1,941 km) in the same table; a comparison with the whole rest of the world needs the full country table, not only these five countries. The Chinese network connects Beijing, Shanghai, Guangzhou, Chengdu, Wuhan, and most provincial capitals. Construction drew on state land assembly, domestic manufacturing, and large-scale borrowing by the railway corporation, whose debt sustainability is debated by analysts. Stations were often built on urban edges, sometimes far from centres, weakening door-to-door advantage and spawning new districts of uneven success. Ridership is enormous in aggregate and strong on eastern corridors, thinner on some western lines built partly for regional integration. The case separates engineering delivery, which was rapid, from financial and land-use outcomes, which vary sharply by corridor.",
+     "body": "China's network, built from the late 2000s, reached 47,803 km of high-speed lines in operation at 31 December 2024 in the UIC High-Speed Atlas 2025, far ahead of Spain (3,993 km), Japan (3,272 km), France (2,760 km) and Germany (1,941 km) in the same table; these five countries alone do not rank the whole world; other networks are outside this comparison. The Chinese network connects Beijing, Shanghai, Guangzhou, Chengdu, Wuhan, and most provincial capitals. Construction drew on state land assembly, domestic manufacturing, and large-scale borrowing by the railway corporation, whose debt sustainability is debated by analysts. Stations were often built on urban edges, sometimes far from centres, weakening door-to-door advantage and spawning new districts of uneven success. Ridership is enormous in aggregate and strong on eastern corridors, thinner on some western lines built partly for regional integration. The case separates engineering delivery, which was rapid, from financial and land-use outcomes, which vary sharply by corridor.",
      "sourceRefs": [
       "rodrigue2024",
       "worldbank2019",
@@ -1325,7 +1325,7 @@
       "uic2023",
       "rodrigue2024"
      ],
-     "takeaway": "European networks follow settlement pattern and state structure as much as technology, from French radials to Spain's extensive, debated AVE."
+     "takeaway": "European networks follow settlement pattern and state structure as much as technology, from French radials to Spain's extensive AVE network."
     },
     {
      "heading": "Effects: substitution, generation, and distribution",
@@ -1366,7 +1366,7 @@
     },
     {
      "term": "Competitive window",
-     "definition": "The journey-time range, roughly one to four hours, where rail typically beats air and road door to door.",
+     "definition": "The journey-time range, roughly one to four hours of train time is the window often cited for rail competing with air on total door-to-door journey time, subject to fares, station access and frequency; competition with road follows different conditions and distances.",
      "sourceRefs": [
       "givoni2006"
      ]
@@ -1420,7 +1420,7 @@
      "title": "High-speed rail networks in operation, end-2024 (UIC route-km; countries highlighted, lines not drawn)",
      "kind": "locator",
      "dataSource": "Natural Earth 110m Admin 0 Countries basemap for country highlights; route-kilometre totals from UIC High-Speed Atlas 2025 (lines in operation at 31 December 2024). Individual lines are not drawn.",
-     "license": "Natural Earth public domain (base geometry); UIC route-kilometre totals cited as published values with attribution; course-drawn schematic overlay (dashed claim/control lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
+     "license": "Natural Earth public domain (base geometry); UIC route-kilometre totals cited as published values with attribution; course-drawn schematic overlay (dash-dot Line of Control, dashed claim lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
      "attribution": "Base geometry: Natural Earth 110m Admin 0 Countries (public domain). Data: UIC High-Speed Atlas 2025, route-kilometres in operation at 31 December 2024. Made with Natural Earth (public domain). The course supplies the schematic claim and control lines, hatching and Crimea fill override.",
      "projection": "Equal Earth (equal-area), centred on 10°E",
      "normalization": "Route-kilometres in operation at 31 December 2024 from UIC High-Speed Atlas 2025; definitions follow UIC coverage.",
@@ -1471,7 +1471,7 @@
      ],
      "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, geometry reproduced from that commit), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Schematic lines drawn for this course, not taken from a separate geometry dataset, mark the Kashmir Line of Control with a dash-dot line (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary with dashed claim lines; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed or dash-dot lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
      "altText": "Locator highlighting China, Spain, Japan, France and Germany. High-speed line in operation at end-2024: China 47,803 km, Spain 3,993 km, Japan 3,272 km, France 2,760 km and Germany 1,941 km. Individual lines are not drawn.",
-     "chartNote": "Chart note: the chart reports national route-kilometre totals (Japan's corridor, China's grid, Europe's national systems) and omits international passenger flows and individual cross-border routes, so individual routes are not plotted; national totals do not mean the networks themselves are purely domestic. Chart values are UIC route-kilometres in operation at end-2024: China 47,803; Spain 3,993; Japan 3,272; France 2,760; Germany 1,941."
+     "chartNote": "The chart reports national route-kilometre totals (Japan's corridor, China's grid, Europe's national systems) and omits international passenger flows and individual cross-border routes, so individual routes are not plotted; national totals do not mean the networks themselves are purely domestic. Chart values are UIC route-kilometres in operation at end-2024: China 47,803; Spain 3,993; Japan 3,272; France 2,760; Germany 1,941."
     },
     {
      "id": "u3-station-location",
@@ -1662,10 +1662,10 @@
       "It rises with the regional average",
       "It falls despite unchanged travel times",
       "It rises with local job growth",
-      "It remains at its previous relative level"
+      "Its ratio to the neighbours’ mean is unchanged"
      ],
      "answerIndex": 1,
-     "explanation": "Under the stated decay-weighted index, the town's own value is unchanged while neighbours' values rise, so its relative position falls. A threshold count of jobs within a fixed time could instead be unchanged, which is why the index must be specified.",
+     "explanation": "The town's own index is unchanged while neighbouring values rise, so its ratio to the neighbours' mean falls even though its rank could stay first. Relative here means that ratio, not ordinal position.",
      "claimRef": "intercity-high-speed-rail:effects-substitution-generation-and-distribution",
      "mapRef": null,
      "sourceRefs": [
@@ -1701,19 +1701,19 @@
     {
      "id": "rodrigue2024",
      "citation": "Rodrigue, J.-P. (2024) The Geography of Transport Systems, 6th ed. Routledge.",
-     "locator": "Ch. 5 and 6, modes and terminals. Chapter-level locator for concepts and methods; it does not pinpoint the named cases in this unit, whose observations need case sources where asserted.",
+     "locator": "Ch. 5 and 6, modes and terminals. Chapter-level locator for concepts and methods.",
      "vintage": "2024"
     },
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain.",
-     "locator": "De facto country geometry. Join by country name or alias. The course adds schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the mean of the vertices of its largest polygon. Overlay vertices in longitude, latitude order in degrees: kashmir-loc (74.0, 32.9), (74.1, 33.8), (74.0, 34.1), (74.5, 34.6), (76.1, 34.6), (77.0, 35.4). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (36.7, 47.9), (37.0, 48.7), (37.6, 49.0), (38.4, 49.3), (39.0, 49.9). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status (long-dash-dot Line of Control, short-dashed Crimea separation, dotted Donetsk/Luhansk oblast-limit approximation) and each must be labelled in the legend. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap file SHA-256 5610dbc67dd82912be7bb631b06a1398903704308ff0fad647b995e7b25322ed (course boundary specification).",
+     "locator": "De facto country geometry, with course-added schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the centre of its largest basemap ring (circular-mean longitude and mean latitude of that ring's vertices). Overlay vertices in longitude, latitude order in degrees: kashmir-loc (73.85, 33.35), (74.05, 33.95), (74.45, 34.35), (75.3, 34.55), (76.15, 34.65), (76.85, 35.05). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (38.05, 49.95), (37.6, 48.95), (37.0, 48.35), (36.95, 47.7), (37.35, 47.05). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status: a dash-dot Line of Control and dashed Crimea and Donetsk/Luhansk claim lines; the map caption lists each in-frame line by name. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap canonical-JSON SHA-256 5ed87dae679ccd7b3a292163532fef9d6d7968f50c62ff87cfcf9077663fc27d (course boundary specification). Historical events named in the boundary note are documented in UN General Assembly resolution 68/262 (27 March 2014, Crimea) and resolution ES-11/4 (12 October 2022, Donetsk, Kherson, Luhansk and Zaporizhzhia). The absence of a separate line for Kherson and Zaporizhzhia does not distinguish their claim status from Donetsk and Luhansk: all four oblasts were claimed in the same September 2022 acts, lie inside Ukraine's recognised boundary and take its fill; the Donbas line is the registry's schematic separation for Donetsk/Luhansk only and must not be read as a ranking of claims.",
      "vintage": "Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022; basemap identified by SHA-256 in locator"
     },
     {
      "id": "worked-examples",
      "citation": "Illustrative teaching values constructed for the worked examples, chosen to show the calculations.",
-     "locator": "Practice 1, constructed rail and air journey times.",
+     "locator": "Constructed values in the first practice exercise: constructed rail and air journey times.",
      "vintage": "Illustrative values, no observation year"
     },
     {
@@ -1790,7 +1790,7 @@
       {
        "heading": "Europe: one continent, several rail geographies",
        "bullets": [
-        "European networks follow settlement pattern and state structure as much as technology, from French radials to Spain's extensive, debated AVE."
+        "European networks follow settlement pattern and state structure as much as technology, from French radials to Spain's extensive AVE network."
        ],
        "sourceRefs": [
         "givoni2006",
@@ -1881,7 +1881,7 @@
       {
        "heading": "Europe: one continent, several rail geographies",
        "bullets": [
-        "European networks follow settlement pattern and state structure as much as technology, from French radials to Spain's extensive, debated AVE.",
+        "European networks follow settlement pattern and state structure as much as technology, from French radials to Spain's extensive AVE network.",
         "Germany's ICE runs on a polycentric network of medium cities, mixing high-speed and upgraded lines, with through-running that sacrifices top speed for coverage."
        ],
        "sourceRefs": [
@@ -2088,7 +2088,7 @@
      "license": "Natural Earth public domain (base geometry). Course-drawn schematic overlay including claim and control lines, hatching and Crimea fill override is original course work.",
      "attribution": "Made with Natural Earth (public domain). The course supplies the schematic claim and control lines, hatching and Crimea fill override. Case selection by the course.",
      "projection": "Equal Earth (equal-area), centred on 10°E",
-     "normalization": "Countries locate the examples. No quantity is encoded. Marker positions are approximate. Singapore (103.85°E, 1.29°N). Qatar — average of the vertices of each largest basemap polygon.",
+     "normalization": "Countries locate the examples. No quantity is encoded. Marker positions are approximate. Singapore (103.85°E, 1.29°N). Qatar — centre of its largest basemap ring (circular-mean longitude, mean latitude).",
      "classBreaks": "Location highlights without thematic classes.",
      "claim": "Singapore and Qatar have point markers. Country highlights provide regional context. Airport locations and routes are omitted.",
      "highlightRegions": [
@@ -2123,7 +2123,7 @@
      "license": "Natural Earth public domain (base geometry). Course-drawn schematic overlay including claim and control lines, hatching and Crimea fill override is original course work.",
      "attribution": "Made with Natural Earth (public domain). The course supplies the schematic claim and control lines, hatching and Crimea fill override. Case selection by the course.",
      "projection": "Equal Earth (equal-area), centred on 10°E",
-     "normalization": "Countries locate the examples. No quantity is encoded. Marker positions are approximate. Djibouti — average of the vertices of each largest basemap polygon.",
+     "normalization": "Countries locate the examples. No quantity is encoded. Marker positions are approximate. Djibouti — centre of its largest basemap ring (circular-mean longitude, mean latitude).",
      "classBreaks": "Location highlights without thematic classes.",
      "claim": "Selected coastal states locate the discussion of maritime chokepoints. The passages themselves are not marked.",
      "highlightRegions": [
@@ -2210,12 +2210,12 @@
     {
      "question": "An airline routes two spoke cities through its hub despite a longer path. The gain it seeks is?",
      "options": [
-      "Avoiding weather along the direct route",
       "Pooling passengers to fill aircraft profitably",
+      "Avoiding weather along the direct route",
       "Escaping bilateral air-service agreements",
       "Shortening distance through great-circle paths"
      ],
-     "answerIndex": 1,
+     "answerIndex": 0,
      "explanation": "Hubbing pools demand across city pairs at the cost of detours.",
      "claimRef": "aviation-maritime-networks:hub-and-spoke-logic-in-the-air",
      "mapRef": null,
@@ -2340,13 +2340,13 @@
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain.",
-     "locator": "De facto country geometry. Join by country name or alias. The course adds schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the mean of the vertices of its largest polygon. Overlay vertices in longitude, latitude order in degrees: kashmir-loc (74.0, 32.9), (74.1, 33.8), (74.0, 34.1), (74.5, 34.6), (76.1, 34.6), (77.0, 35.4). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (36.7, 47.9), (37.0, 48.7), (37.6, 49.0), (38.4, 49.3), (39.0, 49.9). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status (long-dash-dot Line of Control, short-dashed Crimea separation, dotted Donetsk/Luhansk oblast-limit approximation) and each must be labelled in the legend. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap file SHA-256 5610dbc67dd82912be7bb631b06a1398903704308ff0fad647b995e7b25322ed (course boundary specification).",
+     "locator": "De facto country geometry, with course-added schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the centre of its largest basemap ring (circular-mean longitude and mean latitude of that ring's vertices). Overlay vertices in longitude, latitude order in degrees: kashmir-loc (73.85, 33.35), (74.05, 33.95), (74.45, 34.35), (75.3, 34.55), (76.15, 34.65), (76.85, 35.05). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (38.05, 49.95), (37.6, 48.95), (37.0, 48.35), (36.95, 47.7), (37.35, 47.05). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status: a dash-dot Line of Control and dashed Crimea and Donetsk/Luhansk claim lines; the map caption lists each in-frame line by name. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap canonical-JSON SHA-256 5ed87dae679ccd7b3a292163532fef9d6d7968f50c62ff87cfcf9077663fc27d (course boundary specification). Historical events named in the boundary note are documented in UN General Assembly resolution 68/262 (27 March 2014, Crimea) and resolution ES-11/4 (12 October 2022, Donetsk, Kherson, Luhansk and Zaporizhzhia). The absence of a separate line for Kherson and Zaporizhzhia does not distinguish their claim status from Donetsk and Luhansk: all four oblasts were claimed in the same September 2022 acts, lie inside Ukraine's recognised boundary and take its fill; the Donbas line is the registry's schematic separation for Donetsk/Luhansk only and must not be read as a ranking of claims.",
      "vintage": "Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022; basemap identified by SHA-256 in locator"
     },
     {
      "id": "worked-examples",
      "citation": "Illustrative teaching values constructed for the worked examples, chosen to show the calculations.",
-     "locator": "Practice 1, illustrative shipment weights, tariffs and inventory costs.",
+     "locator": "Constructed values in the first practice exercise: illustrative shipment weights, tariffs and inventory costs.",
      "vintage": "Illustrative values, no observation year"
     },
     {
@@ -2612,7 +2612,7 @@
     },
     {
      "heading": "Dry ports and inland terminals",
-     "body": "A dry port is an inland terminal where containers clear customs and transfer between rail, road, and storage, functionally extending the seaport inland. Ethiopia's Modjo dry port, linked by rail to Djibouti, handles much of a landlocked country's trade; Kazakhstan's Khorgos, on the Chinese border, is a gauge-change and consolidation hub for Eurasian trains. Dry ports cut truck congestion at seaports, let customs work away from the quay, and anchor logistics clusters, but only where rail service is reliable and customs authority actually delegates clearance inland. Without those institutions, a dry port is a fenced yard. The geography lesson repeats: infrastructure performs through the organizations operating it.",
+     "body": "A dry port is an inland terminal where containers clear customs and transfer between rail, road, and storage, functionally extending the seaport inland. Ethiopia's Modjo dry port, linked by rail to Djibouti, handles much of a landlocked country's trade; Kazakhstan's Khorgos, on the Chinese border, is a gauge-change and consolidation hub for Eurasian trains. Dry ports cut truck congestion at seaports, let customs work away from the quay, and anchor logistics clusters, but for the rail-connected dry ports examined here, where rail service is reliable and customs authority actually delegates clearance inland; other inland terminals operate under different arrangements. Without those institutions, a dry port is a fenced yard. The geography lesson repeats: infrastructure performs through the organizations operating it.",
      "sourceRefs": [
       "rodrigue2024",
       "unctad2024",
@@ -2640,7 +2640,7 @@
     },
     {
      "heading": "Resilience, rerouting, and supply-chain redesign",
-     "body": "Pandemic disruption, canal blockages, and Red Sea diversions taught firms to price resilience alongside cost. Responses include dual sourcing, nearer-shoring of some production, larger inventories for critical inputs, and route diversification across corridors. Each has geography: nearer-shoring to Mexico for US markets, Vietnam and India as additional electronics and garment bases, and European firms adding North African and Turkish capacity. Coe and Yeung's global production networks framework warns against reading these shifts as simple deglobalization: networks reconfigure, with value capture and risk redistributed among places, rather than collapsing into national self-sufficiency. Freight data, from customs records to container tracking, let geographers watch reconfiguration, subject to confidentiality and coverage limits.",
+     "body": "Pandemic disruption, canal blockages, and Red Sea diversions taught firms to price resilience alongside cost. Responses include dual sourcing, nearer-shoring of some production, larger inventories for critical inputs, and route diversification across corridors. Each has geography: nearer-shoring to Mexico for US markets, Vietnam and India as additional electronics and garment bases, and European firms adding North African and Turkish capacity. Read through Coe and Yeung's global production networks framework, these shifts are not simple deglobalization: networks reconfigure, with value capture and risk redistributed among places, rather than collapsing into national self-sufficiency. Freight data, from customs records to container tracking, let geographers watch reconfiguration, subject to confidentiality and coverage limits.",
      "sourceRefs": [
       "coe2020",
       "unctad2024",
@@ -2731,11 +2731,11 @@
      "id": "u5-corridors",
      "title": "Schematic freight links in East Africa and between China and Europe",
      "kind": "flow",
-     "dataSource": "Natural Earth 110m base; named corridor cases after Rodrigue (2024) and World Bank (2023), equal-width schematic routes with no volumes encoded",
+     "dataSource": "Natural Earth 110m base; schematic corridor links for teaching after Rodrigue (2024) and World Bank (2023) concepts, equal-width routes with no volumes encoded; each named link is a case to document with corridor-specific evidence, not a measured flow",
      "license": "Natural Earth public domain (base geometry). Course-drawn schematic overlay including claim and control lines, hatching and Crimea fill override is original course work. Route selection and schematic connections are original course illustrations.",
-     "attribution": "Base geometry: Natural Earth (public domain). Corridors named after Rodrigue (2024) and World Bank (2023) Connecting to Compete (Logistics Performance Index); widths do not encode volume. Made with Natural Earth (public domain). The course supplies the schematic claim and control lines, hatching and Crimea fill override.",
+     "attribution": "Corridors named after Rodrigue (2024) and World Bank (2023) Connecting to Compete (Logistics Performance Index); widths do not encode volume. Made with Natural Earth (public domain). The course supplies the schematic claim and control lines, hatching and Crimea fill override.",
      "projection": "Equal Earth (equal-area), centred on 10°E",
-     "normalization": "Equal-width arcs identify selected pairs. Width carries no quantity. Arc endpoints use the mean of the vertices of the largest country polygon, or an approximate course point where there is no polygon. They do not trace actual journeys. Marker positions are approximate. Rwanda, Djibouti — average of the vertices of each largest basemap polygon.",
+     "normalization": "Equal-width arcs identify selected pairs. Width carries no quantity. Arc endpoints use the centre of the largest basemap ring (circular-mean longitude and mean latitude of that ring's vertices), or an approximate course point where there is no polygon. They do not trace actual journeys. Marker positions are approximate. Rwanda, Djibouti — centre of its largest basemap ring (circular-mean longitude, mean latitude).",
      "classBreaks": "Equal-width schematic arcs; labels identify endpoints only and no stock values are displayed.",
      "claim": "Corridor performance is institutional as much as physical: borders, dwell time and gauge breaks decide cost. Routes are schematic and carry no volume or performance scaling.",
      "highlightRegions": [
@@ -2899,15 +2899,15 @@
      "mapRef": null
     },
     {
-     "question": "A dry port has adequate cranes and yard capacity and nearby cargo demand, but containers cannot clear customs inland and rail departures are unreliable. Which missing element best explains the little cargo it attracts?",
+     "question": "Two inland terminals have similar cranes, yard capacity and nearby cargo demand. One attracts regular container traffic; the other attracts little. Which difference between them would best explain the contrast?",
      "options": [
-      "Delegated customs clearance and reliable rail service",
-      "A coastal site with deep-water berths and breakwaters",
-      "Direct flights for high-value emergency cargo",
-      "Larger yards, taller cranes and more reach stackers"
+      "One offers inland customs clearance and scheduled, reliable trains; the other does not",
+      "One has taller cranes and a larger yard than the other",
+      "One is closer to a coastal deep-water berth than the other",
+      "One handles more high-value air cargo than the other"
      ],
      "answerIndex": 0,
-     "explanation": "Institutions and service reliability make inland terminals function; equipment alone does not attract cargo.",
+     "explanation": "With equipment and demand held similar, institutions and service reliability — where containers can clear customs and whether trains run to schedule — explain which terminal shippers actually use.",
      "claimRef": "freight-logistics-supply-chains:dry-ports-and-inland-terminals",
      "mapRef": null,
      "sourceRefs": [
@@ -2951,12 +2951,12 @@
      "question": "A firm retains Chinese production while adding plants in Vietnam and Mexico for the same product. What changes?",
      "options": [
       "Production moves back to the home market",
-      "The supplier network diversifies geographically",
+      "Production capacity diversifies geographically",
       "The firm integrates its suppliers vertically",
       "Production shifts to one regional cluster"
      ],
      "answerIndex": 1,
-     "explanation": "The new sites spread capacity across countries while existing production continues.",
+     "explanation": "The new sites spread production capacity across countries while existing production continues. Supplier diversification would need further facts about sourcing or contracting; the firm could operate all three plants itself.",
      "claimRef": "freight-logistics-supply-chains:resilience-rerouting-and-supply-chain-redesign",
      "mapRef": null,
      "sourceRefs": [
@@ -3009,19 +3009,19 @@
     {
      "id": "rodrigue2024",
      "citation": "Rodrigue, J.-P. (2024) The Geography of Transport Systems, 6th ed. Routledge.",
-     "locator": "Ch. 7, logistics and freight distribution. Chapter-level locator for concepts and methods; it does not pinpoint the named cases in this unit, whose observations need case sources where asserted.",
+     "locator": "Ch. 7, logistics and freight distribution. Chapter-level locator for concepts and methods.",
      "vintage": "2024"
     },
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain.",
-     "locator": "De facto country geometry. Join by country name or alias. The course adds schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the mean of the vertices of its largest polygon. Overlay vertices in longitude, latitude order in degrees: kashmir-loc (74.0, 32.9), (74.1, 33.8), (74.0, 34.1), (74.5, 34.6), (76.1, 34.6), (77.0, 35.4). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (36.7, 47.9), (37.0, 48.7), (37.6, 49.0), (38.4, 49.3), (39.0, 49.9). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status (long-dash-dot Line of Control, short-dashed Crimea separation, dotted Donetsk/Luhansk oblast-limit approximation) and each must be labelled in the legend. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap file SHA-256 5610dbc67dd82912be7bb631b06a1398903704308ff0fad647b995e7b25322ed (course boundary specification).",
+     "locator": "De facto country geometry, with course-added schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the centre of its largest basemap ring (circular-mean longitude and mean latitude of that ring's vertices). Overlay vertices in longitude, latitude order in degrees: kashmir-loc (73.85, 33.35), (74.05, 33.95), (74.45, 34.35), (75.3, 34.55), (76.15, 34.65), (76.85, 35.05). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (38.05, 49.95), (37.6, 48.95), (37.0, 48.35), (36.95, 47.7), (37.35, 47.05). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status: a dash-dot Line of Control and dashed Crimea and Donetsk/Luhansk claim lines; the map caption lists each in-frame line by name. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap canonical-JSON SHA-256 5ed87dae679ccd7b3a292163532fef9d6d7968f50c62ff87cfcf9077663fc27d (course boundary specification). Historical events named in the boundary note are documented in UN General Assembly resolution 68/262 (27 March 2014, Crimea) and resolution ES-11/4 (12 October 2022, Donetsk, Kherson, Luhansk and Zaporizhzhia). The absence of a separate line for Kherson and Zaporizhzhia does not distinguish their claim status from Donetsk and Luhansk: all four oblasts were claimed in the same September 2022 acts, lie inside Ukraine's recognised boundary and take its fill; the Donbas line is the registry's schematic separation for Donetsk/Luhansk only and must not be read as a ranking of claims.",
      "vintage": "Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022; basemap identified by SHA-256 in locator"
     },
     {
      "id": "worked-examples",
      "citation": "Illustrative teaching values constructed for the worked examples, chosen to show the calculations.",
-     "locator": "Practice 1, illustrative corridor travel and waiting times.",
+     "locator": "Constructed values in the first practice exercise: illustrative corridor travel and waiting times.",
      "vintage": "Illustrative values, no observation year"
     },
     {
@@ -3271,7 +3271,7 @@
     },
     {
      "heading": "Activity spaces and the geography of routine",
-     "body": "An activity space summarizes where a person's routine activities occur, often mapped as an ellipse or convex hull (the smallest convex polygon enclosing all visited points, which overstates reach by including unvisited space inside it) around visited places, or as a network of nodes and paths. Studies using travel diaries and GPS find activity spaces vary systematically: car owners range wider; low-income residents may travel far for work yet have narrow discretionary spaces; recent migrants' spaces expand as language, networks, and knowledge grow. In cities such as Dhaka, Jakarta, and Lagos, long commutes from peripheral housing stretch paths thin, leaving little prism volume (the volume of the space-time prism, summarising how much space-time is reachable between anchors) for anything but work and sleep. Measuring activity space raises ethics: location traces reveal home, worship, clinic, and protest, so consent, aggregation, and data sovereignty are method requirements, not afterthoughts.",
+     "body": "An activity space summarizes where a person's routine activities occur, often mapped as an ellipse or convex hull (the smallest convex polygon enclosing all visited points, which overstates reach by including unvisited space inside it) around visited places, or as a network of nodes and paths. Studies using travel diaries and GPS find activity spaces vary systematically: car owners range wider; low-income residents may travel far for work yet have narrow discretionary spaces; Whether recent migrants' spaces expand as language, networks, and knowledge grow is a mechanism to test in each setting. In cities such as Dhaka, Jakarta, and Lagos (named settings for testing, not documented results here), long commutes from peripheral housing stretch paths thin, leaving little prism volume (the volume of the space-time prism, summarising how much space-time is reachable between anchors) for anything but work and sleep. Measuring activity space raises ethics: location traces reveal home, worship, clinic, and protest, so consent, aggregation, and data sovereignty are method requirements, not afterthoughts.",
      "sourceRefs": [
       "kwan1999",
       "schwanen2008",
@@ -3309,13 +3309,13 @@
     },
     {
      "heading": "Reading diaries, traces, and maps of a day",
-     "body": "Evidence for everyday mobility comes from travel diaries, interviews, GPS traces, transit smart cards, and mobile-phone records, each with a characteristic blindness. Diaries capture purpose and companions but burden respondents and miss short walks. GPS gives precise paths without purposes, and samples skew toward smartphone owners. Smart cards see formal transit only, erasing walking and paratransit, the dominant modes in many cities. Phone records scale to whole populations but locate towers, not activities, and raise consent problems when repurposed from billing. Strong studies triangulate: diary plus trace, counts plus interviews, and they report who is missing. Mapping a day also has representational choices: an activity-space ellipse suggests continuous territory, while the lived pattern may be three nodes and a corridor; a prism diagram clarifies feasibility but can look like freedom where obligation binds. The craft is matching evidence and representation to the claim, and saying plainly what the data cannot show.\n\nChildren, older people, and disabled travellers expose the limits of the standard commuter model most clearly. A child's independent mobility, the licence to travel alone, has shrunk in many car-oriented cities; whether traffic danger rose or fell over the same period is a separate dated measurement, and perceived danger, traffic volume and casualty rates must not be merged. Older travellers may drive less, walk slower, and need seating, shade, toilets, and step-free routes; their prisms shrink unless design compensates. Disabled people's capability constraints are often manufactured by stairs, gaps, broken lifts, and information in one format only. Designing for these travellers, level boarding, frequent service, safe crossings, clear information, improves the system for carers with prams, workers with luggage, and anyone injured or tired. Universal design is thus not a niche addition but a test of whether accessibility claims are serious.",
+     "body": "Evidence for everyday mobility comes from travel diaries, interviews, GPS traces, transit smart cards, and mobile-phone records, each with a characteristic blindness. Diaries capture purpose and companions but burden respondents and miss short walks. GPS gives precise paths without purposes, and samples skew toward smartphone owners. Smart cards see formal transit only, erasing walking and paratransit, the dominant modes in many cities. Phone records scale to whole populations but locate towers, not activities, and raise consent problems when repurposed from billing. Strong studies triangulate: diary plus trace, counts plus interviews, and they report who is missing. Mapping a day also has representational choices: an activity-space ellipse suggests continuous territory, while the lived pattern may be three nodes and a corridor; a prism diagram clarifies feasibility but can look like freedom where obligation binds. The craft is matching evidence and representation to the claim, and saying plainly what the data cannot show.\n\nChildren, older people, and disabled travellers expose the limits of the standard commuter model most clearly. A child's independent mobility — the licence to travel alone — is a measurable quantity that varies by city and period; any claim that it has shrunk needs dated, place-specific measurement, and perceived danger, traffic volume and casualty rates must not be merged into one trend. Older travellers may drive less, walk slower, and need seating, shade, toilets, and step-free routes; their prisms shrink unless design compensates. Disabled people's capability constraints are often manufactured by stairs, gaps, broken lifts, and information in one format only. Designing for these travellers, level boarding, frequent service, safe crossings, clear information, improves the system for carers with prams, workers with luggage, and anyone injured or tired. Universal design is thus not a niche addition but a test of whether accessibility claims are serious.",
      "sourceRefs": [
       "kwan1999",
       "schwanen2008",
       "hagerstrand1970"
      ],
-     "takeaway": "Diaries and traces reveal home, worship, clinic and protest, so consent, aggregation and universal design test whether accessibility claims are serious."
+     "takeaway": "Diaries, traces and smart-card records each see part of a day and miss the rest; matching evidence and representation to the claim, and saying what the data cannot show, is the craft."
     },
     {
      "heading": "Common errors",
@@ -3408,19 +3408,19 @@
      "chartData": [
       {
        "label": "Home-to-work distance",
-       "value": "12",
+       "value": 12,
        "unit": "km, illustrative",
        "sourceRef": "teaching-values"
       },
       {
        "label": "Time available",
-       "value": "2",
+       "value": 2,
        "unit": "hours, illustrative",
        "sourceRef": "teaching-values"
       },
       {
        "label": "Maximum speed",
-       "value": "20",
+       "value": 20,
        "unit": "km/h, illustrative",
        "sourceRef": "teaching-values"
       }
@@ -3595,7 +3595,7 @@
      ]
     },
     {
-     "question": "A migrant’s activity space expands over years while transport provision and fares stay constant. Which explanation is consistent with that observation?",
+     "question": "A migrant’s activity space expands over years while transport provision and fares stay constant. Which explanation is consistent with that observation, given unchanged home and work anchors and obligations, under the account cited in this unit?",
      "options": [
       "Shrinking prism volume between daily anchors",
       "Cheaper fares, faster buses and new road links",
@@ -3655,13 +3655,13 @@
     {
      "id": "rodrigue2024",
      "citation": "Rodrigue, J.-P. (2024) The Geography of Transport Systems, 6th ed. Routledge.",
-     "locator": "Ch. 8, urban transportation. Chapter-level locator for concepts and methods; it does not pinpoint the named cases in this unit, whose observations need case sources where asserted.",
+     "locator": "Ch. 8, urban transportation. Chapter-level locator for concepts and methods.",
      "vintage": "2024"
     },
     {
      "id": "worked-examples",
      "citation": "Illustrative teaching values constructed for the worked examples, chosen to show the calculations.",
-     "locator": "Practice 1, times and distances for the market stop.",
+     "locator": "Constructed values in the first practice exercise: times and distances for the market stop.",
      "vintage": "Illustrative values, no observation year"
     },
     {
@@ -3771,7 +3771,7 @@
       {
        "heading": "Reading diaries, traces, and maps of a day",
        "bullets": [
-        "Diaries and traces reveal home, worship, clinic and protest, so consent, aggregation and universal design test whether accessibility claims are serious."
+        "Diaries, traces and smart-card records each see part of a day and miss the rest; matching evidence and representation to the claim, and saying what the data cannot show, is the craft."
        ],
        "sourceRefs": [
         "kwan1999",
@@ -3862,7 +3862,7 @@
       {
        "heading": "Reading diaries, traces, and maps of a day",
        "bullets": [
-        "Diaries and traces reveal home, worship, clinic and protest, so consent, aggregation and universal design test whether accessibility claims are serious.",
+        "Diaries, traces and smart-card records each see part of a day and miss the rest; matching evidence and representation to the claim, and saying what the data cannot show, is the craft.",
         "Diaries capture purpose and companions but burden respondents and miss short walks.",
         "GPS gives precise paths without purposes, and samples skew toward smartphone owners."
        ],
@@ -3920,7 +3920,7 @@
    "study": [
     {
      "heading": "Accessibility poverty and social exclusion",
-     "body": "Lucas defines transport-related social exclusion as the process by which people are prevented from participating in society by inadequate mobility and access. It operates through geography (peripheral housing, rural distance), cost (fares against low incomes), time (slow, infrequent services), physical barriers, safety fears, and information gaps. Martens argues transport justice should be judged by accessibility distribution, a sufficient level for all, rather than by aggregate speed or vehicle throughput. Measurement follows unit 1: cumulative opportunities by mode and group, fare burden as income share, and access to specific essentials, not only jobs. In rural sub-Saharan Africa and South Asia, the binding constraint may be any all-weather road and affordable vehicle at all; in wealthy cities, it is often fare, frequency, and housing location. Brazilian and South African peripheral settlement, with its long commutes and fare burden, and Kenyan and Indian informal-transit access show the same exclusion through different institutions.",
+     "body": "Lucas defines transport-related social exclusion as the process by which people are prevented from participating in society by inadequate mobility and access. It operates through geography (peripheral housing, rural distance), cost (fares against low incomes), time (slow, infrequent services), physical barriers, safety fears, and information gaps. Martens argues transport justice should be judged by accessibility distribution, a sufficient level for all, rather than by aggregate speed or vehicle throughput. Measurement follows the transport-network and accessibility unit: cumulative opportunities by mode and group, fare burden as income share, and access to specific essentials, not only jobs. In rural sub-Saharan Africa and South Asia, the binding constraint may be any all-weather road and affordable vehicle at all; in wealthy cities, it is often fare, frequency, and housing location. Brazilian and South African peripheral settlement and Kenyan and Indian informal-transit access are cases for investigating whether the same exclusion operates through different institutions, with long commutes and fare burden as the measures to compare.",
      "sourceRefs": [
       "lucas2012",
       "martens2017",
@@ -3971,7 +3971,7 @@
     },
     {
      "heading": "Adaptation: transport under climate stress",
-     "body": "Equity and environment also meet in adaptation. Floods close the roads and rail lines that low-income districts depend on; heat makes walking, waiting, and informal-transit work dangerous; storms disrupt ports and the food and fuel supplies of island states. Dhaka's monsoon waterlogging, Lagos coastal flooding, and Caribbean hurricane damage to ports and airports show transport vulnerability following the same gradients as poverty: fragile housing, peripheral location, and thin services fail first and recover last. Adaptation investment, raised and drained corridors, shaded and sheltered stops, resilient port and airport design, early-warning and rerouting systems, therefore belongs in the same appraisal as mitigation and access, not as an engineering afterthought. A system that cuts emissions while leaving its poorest users stranded by predictable flooding has not met the standard this unit sets: access for all, exposure gaps narrowing, emissions falling, and services that keep working under the climate already arriving.\n\nRoad danger belongs inside this unit's ledger alongside emissions and access. WHO reporting distinguishes road deaths by mode and national income group. A death count describes burden. To measure risk per journey, match it to journeys made by that group in the same geography and period. Speed management, separated infrastructure, safe vehicles, and post-crash care, the Safe System approach, treat deaths as system failures rather than individual errors. Equity runs through every element: wealthy districts gain traffic calming while arterial roads through poor districts keep high speeds; enforcement can protect or can extract fines from those least able to pay. A transport system cannot be called just or sustainable while its routine operation kills the people with the fewest alternatives, which is why the dashboard proposed here counts deaths and injuries by group and place, not only in aggregate.",
+     "body": "Equity and environment also meet in adaptation. Floods close the roads and rail lines that low-income districts depend on; heat makes walking, waiting, and informal-transit work dangerous; storms disrupt ports and the food and fuel supplies of island states. Dhaka's monsoon waterlogging, Lagos coastal flooding, and Caribbean hurricane damage to ports and airports are cases for testing a hypothesis: that transport vulnerability follows the same gradients as poverty, with fragile housing, peripheral location, and thin services failing first and recovering last. Comparative disruption-and-recovery records for each setting are needed before treating that gradient as shown. Adaptation investment, raised and drained corridors, shaded and sheltered stops, resilient port and airport design, early-warning and rerouting systems, therefore belongs in the same appraisal as mitigation and access, not as an engineering afterthought. A system that cuts emissions while leaving its poorest users stranded by predictable flooding has not met the standard this unit sets: access for all, exposure gaps narrowing, emissions falling, and services that keep working under the climate already arriving.\n\nRoad danger belongs inside this unit's ledger alongside emissions and access. WHO reporting distinguishes road deaths by mode and national income group. A death count describes burden. To measure risk per journey, match it to journeys made by that group in the same geography and period. Speed management, separated infrastructure, safe vehicles, and post-crash care, the Safe System approach, treat deaths as system failures rather than individual errors. Equity runs through every element: wealthy districts gain traffic calming while arterial roads through poor districts keep high speeds; enforcement can protect or can extract fines from those least able to pay. A transport system cannot be called just or sustainable while its routine operation kills the people with the fewest alternatives, which is why the dashboard proposed here counts deaths and injuries by group and place, not only in aggregate.",
      "sourceRefs": [
       "ipcc2022",
       "unhabitat2022",
@@ -4164,15 +4164,15 @@
    ],
    "quiz": [
     {
-     "question": "A scheme raises average traffic speed but cuts bus frequency in poor districts, and measured access scores fall for those residents while rising for drivers. By transport-justice criteria it:",
+     "question": "A scheme raises average traffic speed but cuts bus frequency in poor districts, and measured access scores fall for those residents while rising for drivers. Judged by a sufficiency criterion — everyone should reach a sufficient level of access, as Martens argues — what else must be known before calling the scheme just?",
      "options": [
-      "Fails, since road capacity was left unused",
-      "Succeeds, since average traffic speed rose",
-      "Fails a no-group-loses-access criterion",
-      "Succeeds, since emissions per vehicle fell"
+      "Whether average traffic speed rose further after the change",
+      "Whether emissions per vehicle fell across the whole fleet",
+      "Whether the affected residents remain below a sufficient access level",
+      "Whether road capacity was fully used at peak hours"
      ],
      "answerIndex": 2,
-     "explanation": "Under a criterion that no group's access should fall, the scheme fails: measured access fell for poor-district residents. That verdict does not by itself rank the resulting distribution, which would need initial and final scores for each group; aggregate vehicle speed settles neither question.",
+     "explanation": "Martens' sufficiency criterion asks whether everyone reaches a sufficient level of accessibility, not whether no group loses access or whether averages rise. Falling access for poor-district residents matters under that criterion if it leaves or pushes them below the sufficient level, which needs their access scores against that threshold; aggregate vehicle speed and emissions settle neither question.",
      "claimRef": "transport-equity-environment:accessibility-poverty-and-social-exclusion",
      "mapRef": null,
      "sourceRefs": [
@@ -4182,13 +4182,13 @@
     {
      "question": "Two districts have similar incomes. One beside a freight route records twice the nitrogen dioxide of the other, while car ownership is lower there. What does the comparison establish?",
      "options": [
-      "Exposure is higher where car ownership is lower",
-      "Income explains the exposure difference",
-      "Freight routes raise local car ownership",
-      "Lower car use causes higher exposure"
+      "Measured nitrogen dioxide is higher beside the freight route because incomes there are lower",
+      "Measured nitrogen dioxide is higher beside the freight route, where car ownership is lower",
+      "Car ownership beside the freight route is higher because the route attracts drivers",
+      "Lower car use beside the freight route causes the higher measured nitrogen dioxide"
      ],
-     "answerIndex": 0,
-     "explanation": "The paired observations establish an exposure–ownership mismatch between the districts. Similar incomes rule out the income explanation as stated, and the comparison alone does not show causation in either direction.",
+     "answerIndex": 1,
+     "explanation": "The stem establishes a measured ambient-concentration difference alongside lower car ownership. It does not establish personal exposure, which needs time-activity information, and similar incomes alone do not rule out an income explanation or show causation.",
      "claimRef": "transport-equity-environment:emissions-geography-who-emits-who-breathes",
      "sourceRefs": [
       "ipcc2022",
@@ -4215,15 +4215,15 @@
      ]
     },
     {
-     "question": "A suburb replaces its petrol cars with battery cars, keeping roads, housing and bus routes unchanged. Which outcome is unchanged by the switch itself?",
+     "question": "A suburb replaces its petrol cars with battery cars, keeping roads, housing and bus routes unchanged. Which outcome falls as a direct result of the switch itself?",
      "options": [
-      "Carbon dioxide from burning petrol in the fleet",
-      "Nitrogen oxides from exhausts on local streets",
-      "Time to walk from homes to the nearest bus stop",
-      "Petrol bought at filling stations in the suburb"
+      "Carbon dioxide from burning petrol in the suburb's fleet",
+      "Carbon dioxide embodied in manufacturing the replacement cars",
+      "Nitrogen oxides from the suburb's unchanged gas boilers",
+      "Particulate matter from tyre and road wear on unchanged roads"
      ],
-     "answerIndex": 2,
-     "explanation": "Propulsion changes fuel use and tailpipe emissions. Walking time to a stop depends on paths and stop locations, which the switch does not alter.",
+     "answerIndex": 0,
+     "explanation": "Switching propulsion removes petrol combustion in the fleet, so tailpipe carbon dioxide from burning petrol falls. Manufacturing emissions, boiler emissions and tyre/road-wear particles are separate sources the switch itself does not remove.",
      "claimRef": "transport-equity-environment:policy-instruments-and-their-distributional-footprints",
      "mapRef": null,
      "sourceRefs": [
@@ -4295,19 +4295,19 @@
     {
      "id": "rodrigue2024",
      "citation": "Rodrigue, J.-P. (2024) The Geography of Transport Systems, 6th ed. Routledge.",
-     "locator": "Ch. 4 and 9, environment and transport policy. Chapter-level locator for concepts and methods; it does not pinpoint the named cases in this unit, whose observations need case sources where asserted.",
+     "locator": "Ch. 4 and 9, environment and transport policy. Chapter-level locator for concepts and methods.",
      "vintage": "2024"
     },
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain.",
-     "locator": "De facto country geometry. Join by country name or alias. The course adds schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the mean of the vertices of its largest polygon. Overlay vertices in longitude, latitude order in degrees: kashmir-loc (74.0, 32.9), (74.1, 33.8), (74.0, 34.1), (74.5, 34.6), (76.1, 34.6), (77.0, 35.4). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (36.7, 47.9), (37.0, 48.7), (37.6, 49.0), (38.4, 49.3), (39.0, 49.9). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status (long-dash-dot Line of Control, short-dashed Crimea separation, dotted Donetsk/Luhansk oblast-limit approximation) and each must be labelled in the legend. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap file SHA-256 5610dbc67dd82912be7bb631b06a1398903704308ff0fad647b995e7b25322ed (course boundary specification).",
+     "locator": "De facto country geometry, with course-added schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the centre of its largest basemap ring (circular-mean longitude and mean latitude of that ring's vertices). Overlay vertices in longitude, latitude order in degrees: kashmir-loc (73.85, 33.35), (74.05, 33.95), (74.45, 34.35), (75.3, 34.55), (76.15, 34.65), (76.85, 35.05). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (38.05, 49.95), (37.6, 48.95), (37.0, 48.35), (36.95, 47.7), (37.35, 47.05). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status: a dash-dot Line of Control and dashed Crimea and Donetsk/Luhansk claim lines; the map caption lists each in-frame line by name. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap canonical-JSON SHA-256 5ed87dae679ccd7b3a292163532fef9d6d7968f50c62ff87cfcf9077663fc27d (course boundary specification). Historical events named in the boundary note are documented in UN General Assembly resolution 68/262 (27 March 2014, Crimea) and resolution ES-11/4 (12 October 2022, Donetsk, Kherson, Luhansk and Zaporizhzhia). The absence of a separate line for Kherson and Zaporizhzhia does not distinguish their claim status from Donetsk and Luhansk: all four oblasts were claimed in the same September 2022 acts, lie inside Ukraine's recognised boundary and take its fill; the Donbas line is the registry's schematic separation for Donetsk/Luhansk only and must not be read as a ranking of claims.",
      "vintage": "Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022; basemap identified by SHA-256 in locator"
     },
     {
      "id": "worked-examples",
      "citation": "Illustrative teaching values constructed for the worked examples, chosen to show the calculations.",
-     "locator": "Practice 1, illustrative income, boardings and fare assumptions.",
+     "locator": "Constructed values in the first practice exercise: illustrative income, boardings and fare assumptions.",
      "vintage": "Illustrative values, no observation year"
     },
     {

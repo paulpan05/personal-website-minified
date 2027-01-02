@@ -66,7 +66,7 @@
     },
     {
      "heading": "Sequencing a whole study on one page",
-     "body": "A one-page design summary disciplines every later choice. It states the question, the mechanism, the cases and selection rule, the methods sequence, the evidence expected from each strand, the consent and governance arrangements, and the observations that would change the explanation. For a study of market access in Accra and Lima, that page might pair trader interviews about what access means with counts of travel time and stall turnover, chosen most-similar on market size and differing on transport investment. Writing the page before funding or travel exposes mismatches while they are cheap: a question about change with no baseline, a comparison with no shared dimensions, a survey whose categories no participant would recognise. Revisions are dated, so the final report can show how the design learned without pretending it sprang complete from the first idea. Reviewers, partners, and participants can all challenge the same visible plan.",
+     "body": "A one-page design summary disciplines every later choice. It states the question, the mechanism, the cases and selection rule, the methods sequence, the evidence expected from each strand, the consent and governance arrangements, and the observations that would change the explanation. For a study of market access in Accra and Lima, that page might pair trader interviews about what access means with counts of travel time and stall turnover, matched on market size and differing on transport investment — matched on one dimension, not yet a most-similar design: that stronger label would also need defensible matching on the other dimensions that plausibly drive access, such as trader composition, municipal market governance and income levels, stated and checked on the page. Writing the page before funding or travel exposes mismatches while they are cheap: a question about change with no baseline, a comparison with no shared dimensions, a survey whose categories no participant would recognise. Revisions are dated, so the final report can show how the design learned without pretending it sprang complete from the first idea. Reviewers, partners, and participants can all challenge the same visible plan.",
      "sourceRefs": [
       "clifford-2016",
       "johnson-onwuegbuzie-2004"
@@ -148,11 +148,11 @@
      "title": "Example countries for research design: Mozambique, Peru (locator)",
      "kind": "locator",
      "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022). Locator only: no city, corridor, territory, flow or measured values are plotted. The caption and alt text list the highlighted countries.",
-     "license": "Public domain (Natural Earth) basemap; dashed overlay lines and Crimea fill override are course-drawn original schematic geometry carrying no third-party licence and no open licence, so reuse beyond this course requires the publisher's permission",
+     "license": "Public domain (Natural Earth) basemap; the dash-dot Kashmir Line of Control, the dashed Crimea and Donetsk/Luhansk claim lines, and the Crimea fill override are course-drawn original schematic geometry carrying no third-party licence and no open licence, so reuse beyond this course requires the publisher's permission; contested-status polygon geometry is the basemap's de facto polygon (public domain) with a course-applied dashed outline and hatching",
      "attribution": "Made with Natural Earth (public domain). Schematic boundary overlays drawn for this course. Boundaries and names shown do not imply official endorsement or acceptance.",
      "projection": "Equal Earth (equal-area)",
      "normalization": "Not applicable: locator highlight, no rates mapped",
-     "classBreaks": "No class breaks: highlighted countries form a single highlight class; other countries are unhighlighted basemap.",
+     "classBreaks": "No class breaks: highlighted countries form a single highlight class; other countries are unhighlighted basemap. Overlay legend: dash-dot line = Kashmir Line of Control (a line of control, not a claim line); dashed line = schematic claim line (Crimea; Donetsk and Luhansk oblasts); dashed outline with hatching = contested-status polygon drawn from the basemap de facto polygon.",
      "claim": "The locator shows Mozambique and Peru for the examples in the text.",
      "highlightRegions": [
       "Mozambique",
@@ -290,7 +290,7 @@
       "How did income recovery vary with flood exposure across settlements in Dhaka?"
      ],
      "answerIndex": 2,
-     "explanation": "Only the third option asks why two equally exposed Dhaka settlements differed in income recovery after one flood, naming the outcome, the matched comparison and the single event; the others describe recovery, report outcomes without the income measure, or vary exposure instead of matching on it.",
+     "explanation": "The defensible question asks why two equally exposed Dhaka settlements differed in income recovery after one flood, naming the outcome, the matched comparison and the single event; the others describe recovery, report outcomes without the income measure, or vary exposure instead of matching on it.",
      "claimRef": "research-design-questions-cases-mixed-methods:from-topic-to-answerable-question",
      "sourceRefs": [
       "clifford-2016"
@@ -492,7 +492,7 @@
     {
      "id": "natural-earth",
      "citation": "Natural Earth. Admin 0 – Countries, 110m (ne_110m_admin_0_countries; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022). naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
-     "locator": "Natural Earth 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain. Course copy: simplified (Douglas-Peucker 0.05 degrees, coordinates rounded to 2 decimal places, 177 country features) from the Natural Earth vector GeoJSON (raw.githubusercontent.com/nvkelso/natural-earth-vector, master branch, unpinned), so no dataset release version is recorded and none may be cited. Names in highlightRegions and pointMarkers join to basemap features by name or by the alias table reproduced in the course-boundary-policy source record of representation-and-power-maps-categories-data, which also reproduces the point table. Places with no polygon use approximate course point coordinates (longitude, latitude in degrees; locator markers only, never boundaries); for a country polygon, a point marker uses the mean of the vertices of its largest polygon. Course overlay vertices (longitude, latitude in degrees): kashmir-loc (74.0, 32.9), (74.2, 33.6), (74.8, 34.1), (75.7, 34.4), (76.8, 35.0); crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85); donbas-claim (36.9, 49.9), (37.6, 48.9), (38.4, 48.2), (39.6, 47.9); crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line; that omission has no legal meaning.",
+     "locator": "Natural Earth 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain. Course copy: simplified (Douglas-Peucker 0.05 degrees, coordinates rounded to 2 decimal places, 177 country features) from the Natural Earth vector GeoJSON at the pinned nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, so that commit is the dataset version to cite. Names in highlightRegions and pointMarkers join to basemap features by name or by the alias table reproduced in the course-boundary-policy reference entry of representation-and-power-maps-categories-data, which also reproduces the point table. Places with no polygon use approximate course point coordinates (longitude, latitude in degrees; locator markers only, never boundaries); for a country polygon, a point marker uses the circular mean of the longitudes and the mean of the latitudes of the vertices of its largest polygon ring (circular mean so a polygon crossing the antimeridian, such as Fiji, is not averaged across the map). Course overlay vertices (longitude, latitude in degrees): kashmir-loc (73.85, 33.35), (74.05, 33.95), (74.45, 34.35), (75.3, 34.55), (76.15, 34.65), (76.85, 35.05) (dash-dot line of control, not a claim line); crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85); donbas-claim (38.05, 49.95), (37.6, 48.95), (37.0, 48.35), (36.95, 47.7), (37.35, 47.05) (one combined schematic dashed claim line: its northern segment follows the western limit of Luhansk oblast and its southern segment the western limit of Donetsk oblast, ending at the Sea of Azov coast; it is not two surveyed oblast boundaries); crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62), drawn after the basemap fills and before outlines and labels and clipped to basemap land so its closing edge does not paint the sea. The overlay shows selected separations only — Crimea and the combined Donetsk/Luhansk oblast limit; Kherson and Zaporizhzhia have no separate line, and that omission has no legal meaning. The boundary note's dates are documented independently of the June 2022 basemap geometry: Crimea's 2014 annexation by Russia is addressed in UN General Assembly resolution 68/262 (27 March 2014), and Russia's September 2022 claimed annexation of Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts is condemned in UN General Assembly resolution ES-11/4 (12 October 2022).",
      "vintage": "Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022 (110m Admin 0 basemap)"
     }
    ],
@@ -612,7 +612,7 @@
        "bullets": [
         "A one-page design summary disciplines every later choice.",
         "It states the question, the mechanism, the cases and selection rule, the methods sequence, the evidence expected from each strand, the consent and governance arrangements, and the observations that would change the explanation.",
-        "For a study of market access in Accra and Lima, that page might pair trader interviews about what access means with counts of travel time and stall turnover, chosen most-similar on market size and differing on transport investment."
+        "For a study of market access in Accra and Lima, that page might pair trader interviews about what access means with counts of travel time and stall turnover, matched on market size and differing on transport investment — matched on one dimension, not yet a most-similar design: that stronger label would also need defensible matching on the other dimensions that plausibly drive access, such as trader composition, municipal market governance and income levels, stated and checked on the page."
        ]
       },
       {
@@ -690,7 +690,7 @@
     },
     {
      "heading": "GPS and photographs as evidence, with limits",
-     "body": "GPS tracks and geotagged photographs anchor observations in space and time, and they also create precise records of where people live, worship, or seek care. Consumer GPS accuracy varies with canopy, buildings, and device, so a track through dense settlement lanes in Dhaka or forest paths in Indonesia carries error that must be stated, not hidden by decimal places. Photographs need the same discipline: a fixed photo point, direction, and repeat schedule turns snapshots into change evidence, as in rephotographing a shoreline in Kiribati or a market frontage in Accra across seasons. Consent governs both tools. A photograph of a person, a home interior, or a sacred place requires permission appropriate to its use, and location data that could identify vulnerable people must be generalised or withheld, however useful precision would be.",
+     "body": "GPS tracks and geotagged photographs anchor observations in space and time, and they also create precise records of where people live, worship, or seek care. Consumer GPS accuracy varies with canopy, buildings, and device, so a track through dense settlement lanes in Dhaka or forest paths in Indonesia carries error that must be stated, not hidden by decimal places. Photographs need the same discipline: a fixed photo point, direction, and repeat schedule, with comparable tide or water level, camera geometry and focal length, and a consistent shoreline indicator, turns snapshots into change evidence, as in rephotographing a shoreline in Kiribati or a market frontage in Accra across seasons. Consent governs both tools. A photograph of a person, a home interior, or a sacred place requires permission appropriate to its use, and location data that could identify vulnerable people must be generalised or withheld, however useful precision would be.",
      "sourceRefs": [
       "clifford-2016"
      ]
@@ -750,7 +750,7 @@
     },
     {
      "term": "Photo point",
-     "definition": "A fixed location, direction, and repeat schedule for photographs, turning snapshots into change evidence.",
+     "definition": "A fixed location, direction, and repeat schedule for photographs, with comparable tide/water level and camera geometry, turning snapshots into change evidence.",
      "sourceRefs": [
       "clifford-2016"
      ]
@@ -790,11 +790,11 @@
      "title": "Example countries for fieldwork: Nepal, Tanzania, Indonesia, Kiribati (locator)",
      "kind": "locator",
      "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022). Locator only: no city, corridor, territory, flow or measured values are plotted. The caption and alt text list the highlighted countries. Kiribati, absent as a polygon at this scale, is marked by a course-compiled approximate point at 172.97°E, 1.43°N (longitude, latitude in degrees), near Tarawa.",
-     "license": "Public domain (Natural Earth) basemap; dashed overlay lines and Crimea fill override are course-drawn original schematic geometry carrying no third-party licence and no open licence, so reuse beyond this course requires the publisher's permission; the Kiribati point marker is course-compiled original geometry carrying no third-party licence and no open licence, so reuse beyond this course requires the publisher’s permission",
+     "license": "Public domain (Natural Earth) basemap; the dash-dot Kashmir Line of Control, the dashed Crimea and Donetsk/Luhansk claim lines, and the Crimea fill override are course-drawn original schematic geometry carrying no third-party licence and no open licence, so reuse beyond this course requires the publisher's permission; contested-status polygon geometry is the basemap's de facto polygon (public domain) with a course-applied dashed outline and hatching; the Kiribati point marker is course-compiled original geometry carrying no third-party licence and no open licence, so reuse beyond this course requires the publisher’s permission",
      "attribution": "Made with Natural Earth (public domain). Schematic boundary overlays drawn for this course. Boundaries and names shown do not imply official endorsement or acceptance. Kiribati point (172.97°E, 1.43°N, near Tarawa) compiled for this course.",
      "projection": "Equal Earth (equal-area)",
      "normalization": "Not applicable: locator highlight, no rates mapped",
-     "classBreaks": "One locator class for the highlighted polygons and a point for Kiribati.",
+     "classBreaks": "One locator class for the highlighted polygons and a point for Kiribati. Overlay legend: dash-dot line = Kashmir Line of Control (a line of control, not a claim line); dashed line = schematic claim line (Crimea; Donetsk and Luhansk oblasts); dashed outline with hatching = contested-status polygon drawn from the basemap de facto polygon.",
      "claim": "Nepal, Tanzania and Indonesia are highlighted. A point near Tarawa (about 172.97°E, 1.43°N) marks Kiribati. These are settings for fieldwork examples.",
      "highlightRegions": [
       "Nepal",
@@ -863,7 +863,7 @@
      "sourceRefs": [
       "clifford-2016"
      ],
-     "altText": "Elements of a fieldwork protocol. A usable protocol specifies sampling, categories, recording rules, consent, safety controls, and revision logging before arrival. Chart values: Sampling of times and places: 1 element; Category definitions: 1 element; Recording rules: 1 element; Consent and location care: 1 element; Safety controls and stop rules: 1 element; Revision log: 1 element.",
+     "altText": "Elements of a fieldwork protocol. A usable protocol specifies sampling, categories, recording rules, consent, safety controls, and revision logging before arrival. Checklist: Sampling of times and places; Category definitions; Recording rules; Consent and location care; Safety controls and stop rules; Revision log.",
      "accessibility": "All chart values are labelled directly in the alt text; no information is carried by colour alone. Where units differ, values are shown in separate labelled panels and bar lengths are not comparable."
     }
    ],
@@ -898,7 +898,7 @@
     },
     {
      "front": "What makes photographs change evidence?",
-     "back": "A fixed photo point with direction and repeat schedule, plus consent appropriate to the actual use of each image.",
+     "back": "A fixed photo point with direction and repeat schedule, comparable tide/water level, camera geometry and a consistent shoreline indicator, plus consent appropriate to the actual use of each image.",
      "sourceRefs": [
       "clifford-2016"
      ]
@@ -1003,13 +1003,13 @@
     {
      "question": "Repeat photographs become evidence of shoreline change when they use:",
      "options": [
-      "Captions written after seeing both images",
+      "Captions written after seeing both images, describing the change from memory",
       "The clearest available image from each visit",
       "Viewpoints adjusted to each season's access",
-      "A fixed photo point, direction, and schedule"
+      "A fixed photo point, direction, schedule, and comparable tide or water level"
      ],
      "answerIndex": 3,
-     "explanation": "Fixed point, direction, and schedule make images comparable across time.",
+     "explanation": "Fixed point, direction and schedule, with comparable tide or water level, camera geometry and shoreline indicator, make images comparable across time; a different tide alone can mimic shoreline change.",
      "claimRef": "fieldwork-observation-transects-gps-photo:gps-and-photographs-as-evidence-with-limits",
      "sourceRefs": [
       "clifford-2016"
@@ -1031,7 +1031,7 @@
      ]
     },
     {
-     "question": "Which publication choice reduces the risk of identifying participants in a study of informal livelihoods?",
+     "question": "Which publication choice best reduces the combined risk of identifying participants in a study of informal livelihoods?",
      "options": [
       "Replace names but keep exact addresses",
       "Publish the raw interview transcripts in full",
@@ -1039,7 +1039,7 @@
       "Name the settlement in every table heading"
      ],
      "answerIndex": 2,
-     "explanation": "Rare roles and detailed locations can identify people even after names are removed. Check the combined risk before release.",
+     "explanation": "Rare roles and detailed locations can identify people even after names are removed, so replacing names while keeping exact addresses reduces only part of the risk. Grouping locations and suppressing rare roles best reduces the combined identification risk; check that combined risk before release.",
      "claimRef": "fieldwork-observation-transects-gps-photo:safety-and-ethics-are-design-inputs",
      "sourceRefs": [
       "clifford-2016"
@@ -1126,7 +1126,7 @@
     {
      "id": "natural-earth",
      "citation": "Natural Earth. Admin 0 – Countries, 110m (ne_110m_admin_0_countries; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022). naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
-     "locator": "Natural Earth 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain. Course copy: simplified (Douglas-Peucker 0.05 degrees, coordinates rounded to 2 decimal places, 177 country features) from the Natural Earth vector GeoJSON (raw.githubusercontent.com/nvkelso/natural-earth-vector, master branch, unpinned), so no dataset release version is recorded and none may be cited. Names in highlightRegions and pointMarkers join to basemap features by name or by the alias table reproduced in the course-boundary-policy source record of representation-and-power-maps-categories-data, which also reproduces the point table. Places with no polygon use approximate course point coordinates (longitude, latitude in degrees; locator markers only, never boundaries); for a country polygon, a point marker uses the mean of the vertices of its largest polygon. Course overlay vertices (longitude, latitude in degrees): kashmir-loc (74.0, 32.9), (74.2, 33.6), (74.8, 34.1), (75.7, 34.4), (76.8, 35.0); crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85); donbas-claim (36.9, 49.9), (37.6, 48.9), (38.4, 48.2), (39.6, 47.9); crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line; that omission has no legal meaning.",
+     "locator": "Natural Earth 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain. Course copy: simplified (Douglas-Peucker 0.05 degrees, coordinates rounded to 2 decimal places, 177 country features) from the Natural Earth vector GeoJSON at the pinned nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, so that commit is the dataset version to cite. Names in highlightRegions and pointMarkers join to basemap features by name or by the alias table reproduced in the course-boundary-policy reference entry of representation-and-power-maps-categories-data, which also reproduces the point table. Places with no polygon use approximate course point coordinates (longitude, latitude in degrees; locator markers only, never boundaries); for a country polygon, a point marker uses the circular mean of the longitudes and the mean of the latitudes of the vertices of its largest polygon ring (circular mean so a polygon crossing the antimeridian, such as Fiji, is not averaged across the map). Course overlay vertices (longitude, latitude in degrees): kashmir-loc (73.85, 33.35), (74.05, 33.95), (74.45, 34.35), (75.3, 34.55), (76.15, 34.65), (76.85, 35.05) (dash-dot line of control, not a claim line); crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85); donbas-claim (38.05, 49.95), (37.6, 48.95), (37.0, 48.35), (36.95, 47.7), (37.35, 47.05) (one combined schematic dashed claim line: its northern segment follows the western limit of Luhansk oblast and its southern segment the western limit of Donetsk oblast, ending at the Sea of Azov coast; it is not two surveyed oblast boundaries); crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62), drawn after the basemap fills and before outlines and labels and clipped to basemap land so its closing edge does not paint the sea. The overlay shows selected separations only — Crimea and the combined Donetsk/Luhansk oblast limit; Kherson and Zaporizhzhia have no separate line, and that omission has no legal meaning. The boundary note's dates are documented independently of the June 2022 basemap geometry: Crimea's 2014 annexation by Russia is addressed in UN General Assembly resolution 68/262 (27 March 2014), and Russia's September 2022 claimed annexation of Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts is condemned in UN General Assembly resolution ES-11/4 (12 October 2022).",
      "vintage": "Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022 (110m Admin 0 basemap)"
     }
    ],
@@ -1184,7 +1184,7 @@
         "Observation protocol: A pre-written rule for what is recorded, where, when, and in what categories, so observations can be compared.",
         "Go-along: Walking with participants through their routines while they comment, surfacing how place is experienced in motion.",
         "Transect: A deliberate line across a landscape with observations at set intervals or at every change along it.",
-        "Photo point: A fixed location, direction, and repeat schedule for photographs, turning snapshots into change evidence."
+        "Photo point: A fixed location, direction, and repeat schedule for photographs, with comparable tide/water level and camera geometry, turning snapshots into change evidence."
        ]
       }
      ]
@@ -1224,7 +1224,7 @@
        "bullets": [
         "GPS tracks and geotagged photographs anchor observations in space and time, and they also create precise records of where people live, worship, or seek care.",
         "Consumer GPS accuracy varies with canopy, buildings, and device, so a track through dense settlement lanes in Dhaka or forest paths in Indonesia carries error that must be stated, not hidden by decimal places.",
-        "Photographs need the same discipline: a fixed photo point, direction, and repeat schedule turns snapshots into change evidence, as in rephotographing a shoreline in Kiribati or a market frontage in Accra across seasons."
+        "Photographs need the same discipline: a fixed photo point, direction, and repeat schedule, with comparable tide or water level, camera geometry and focal length, and a consistent shoreline indicator, turns snapshots into change evidence, as in rephotographing a shoreline in Kiribati or a market frontage in Accra across seasons."
        ]
       },
       {
@@ -1265,7 +1265,7 @@
         "Observation protocol: A pre-written rule for what is recorded, where, when, and in what categories, so observations can be compared.",
         "Go-along: Walking with participants through their routines while they comment, surfacing how place is experienced in motion.",
         "Transect: A deliberate line across a landscape with observations at set intervals or at every change along it.",
-        "Photo point: A fixed location, direction, and repeat schedule for photographs, turning snapshots into change evidence.",
+        "Photo point: A fixed location, direction, and repeat schedule for photographs, with comparable tide/water level and camera geometry, turning snapshots into change evidence.",
         "Positional accuracy: How close a recorded coordinate is to the true location, distinct from the number of decimal places displayed.",
         "Field note: A same-day record separating observation, reported speech, and inference, with date, place, and protocol version.",
         "Risk assessment: Pre-fieldwork identification of harms to researcher, participants, and bystanders, with controls and stop rules.",
@@ -1330,7 +1330,7 @@
     },
     {
      "heading": "Focus groups: interaction is the data",
-     "body": "A focus group is not several interviews at once; its evidence is the interaction, agreement, correction, humour, and silence between participants. That strength is also its risk. Dominant speakers, status differences, and fear of being reported can suppress exactly the views the study needs, so group composition is a design choice: women traders may speak differently without market officials present, and tenants differently without landlords. Moderation protects turn-taking, invites dissent explicitly, and records who did not speak. Group consensus reached under social pressure must never be reported as if it were privately held belief. Used well, as in discussing seasonal flood calendars or shared grazing rules, groups let the researcher observe collective norms being stated, contested, and negotiated in interaction, which individual interviews can report but cannot show happening.",
+     "body": "A focus group is not several interviews at once; its evidence is the interaction, agreement, correction, humour, and silence between participants. That strength is also its risk. Dominant speakers, status differences, and fear of being reported can suppress exactly the views the study needs, so group composition is a design choice: women traders may speak differently without market officials present, and tenants differently without landlords. Moderation protects turn-taking, invites dissent explicitly, and records who did not speak. Group consensus reached under social pressure must never be reported as if it were privately held belief. One limit must be stated before anyone speaks: the researcher cannot guarantee that other participants will keep what is said confidential. Ground rules can ask for discretion, but they do not bind the room, so consent for a focus group must name that limit plainly and sensitive topics belong in individual interviews instead. Used well, as in discussing seasonal flood calendars or shared grazing rules, groups let the researcher observe collective norms being stated, contested, and negotiated in interaction, which individual interviews can report but cannot show happening.",
      "sourceRefs": [
       "clifford-2016"
      ]
@@ -1345,7 +1345,7 @@
     },
     {
      "heading": "Consent as a continuing relationship",
-     "body": "Consent is informed, specific, and revisitable, not a signature harvested at the door. Participants should understand the purpose, what participation involves, how recordings and maps will be used and stored, what anonymity can and cannot promise in a small community, and that refusal or withdrawal carries no penalty. Consent for an interview is not consent for a photograph, a quotation by name, or a location on a published map; each use needs its own agreement, especially where mapping could affect land, livelihood, or safety. Where literacy, language, or power differences make written forms a barrier or a threat, witnessed verbal consent with a clear record may protect participants better. Community-level permission from leaders does not replace individual consent, and individual consent does not resolve collective rights over shared knowledge.",
+     "body": "Consent is informed, specific, and revisitable, not a signature harvested at the door. Participants should understand the purpose, what participation involves, how recordings and maps will be used and stored, what anonymity can and cannot promise in a small community, and that refusal or withdrawal carries no penalty. Consent for an interview is not consent for a photograph, a quotation by name, or a location on a published map; each use needs its own agreement, especially where mapping could affect land, livelihood, or safety. Where literacy, language, or power differences make written forms a barrier or a threat, witnessed verbal consent with a clear record may protect participants better. Community-level permission from leaders does not replace individual consent, and individual consent does not resolve collective rights over shared knowledge. In group settings consent must also state what the researcher cannot promise: other participants' confidentiality cannot be guaranteed, however clearly ground rules are set.",
      "sourceRefs": [
       "clifford-2016",
       "elwood-2006"
@@ -1433,11 +1433,11 @@
      "title": "Example countries for interviews: Bangladesh, Tanzania (locator)",
      "kind": "locator",
      "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022). Locator only: no city, corridor, territory, flow or measured values are plotted. The caption and alt text list the highlighted countries.",
-     "license": "Public domain (Natural Earth) basemap; dashed overlay lines and Crimea fill override are course-drawn original schematic geometry carrying no third-party licence and no open licence, so reuse beyond this course requires the publisher's permission",
+     "license": "Public domain (Natural Earth) basemap; the dash-dot Kashmir Line of Control, the dashed Crimea and Donetsk/Luhansk claim lines, and the Crimea fill override are course-drawn original schematic geometry carrying no third-party licence and no open licence, so reuse beyond this course requires the publisher's permission; contested-status polygon geometry is the basemap's de facto polygon (public domain) with a course-applied dashed outline and hatching",
      "attribution": "Made with Natural Earth (public domain). Schematic boundary overlays drawn for this course. Boundaries and names shown do not imply official endorsement or acceptance.",
      "projection": "Equal Earth (equal-area)",
      "normalization": "Not applicable: locator highlight, no rates mapped",
-     "classBreaks": "No class breaks: highlighted countries form a single highlight class; other countries are unhighlighted basemap.",
+     "classBreaks": "No class breaks: highlighted countries form a single highlight class; other countries are unhighlighted basemap. Overlay legend: dash-dot line = Kashmir Line of Control (a line of control, not a claim line); dashed line = schematic claim line (Crimea; Donetsk and Luhansk oblasts); dashed outline with hatching = contested-status polygon drawn from the basemap de facto polygon.",
      "claim": "The locator shows Bangladesh and Tanzania for the examples in the text.",
      "highlightRegions": [
       "Bangladesh",
@@ -1496,7 +1496,7 @@
      "sourceRefs": [
       "clifford-2016"
      ],
-     "altText": "Separate consent for separate uses. Agreement to be interviewed does not by itself cover recording, named quotation, photographs, or published locations. Chart values: Interview participation: 1 agreement; Audio recording: 1 agreement; Named quotation: 1 agreement; Photograph use: 1 agreement; Published location: 1 agreement.",
+     "altText": "Separate consent for separate uses. Agreement to be interviewed does not by itself cover recording, named quotation, photographs, or published locations. Checklist: Interview participation; Audio recording; Named quotation; Photograph use; Published location.",
      "accessibility": "All chart values are labelled directly in the alt text; no information is carried by colour alone. Where units differ, values are shown in separate labelled panels and bar lengths are not comparable."
     }
    ],
@@ -1762,7 +1762,7 @@
     {
      "id": "natural-earth",
      "citation": "Natural Earth. Admin 0 – Countries, 110m (ne_110m_admin_0_countries; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022). naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
-     "locator": "Natural Earth 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain. Course copy: simplified (Douglas-Peucker 0.05 degrees, coordinates rounded to 2 decimal places, 177 country features) from the Natural Earth vector GeoJSON (raw.githubusercontent.com/nvkelso/natural-earth-vector, master branch, unpinned), so no dataset release version is recorded and none may be cited. Names in highlightRegions and pointMarkers join to basemap features by name or by the alias table reproduced in the course-boundary-policy source record of representation-and-power-maps-categories-data, which also reproduces the point table. Places with no polygon use approximate course point coordinates (longitude, latitude in degrees; locator markers only, never boundaries); for a country polygon, a point marker uses the mean of the vertices of its largest polygon. Course overlay vertices (longitude, latitude in degrees): kashmir-loc (74.0, 32.9), (74.2, 33.6), (74.8, 34.1), (75.7, 34.4), (76.8, 35.0); crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85); donbas-claim (36.9, 49.9), (37.6, 48.9), (38.4, 48.2), (39.6, 47.9); crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line; that omission has no legal meaning.",
+     "locator": "Natural Earth 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain. Course copy: simplified (Douglas-Peucker 0.05 degrees, coordinates rounded to 2 decimal places, 177 country features) from the Natural Earth vector GeoJSON at the pinned nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, so that commit is the dataset version to cite. Names in highlightRegions and pointMarkers join to basemap features by name or by the alias table reproduced in the course-boundary-policy reference entry of representation-and-power-maps-categories-data, which also reproduces the point table. Places with no polygon use approximate course point coordinates (longitude, latitude in degrees; locator markers only, never boundaries); for a country polygon, a point marker uses the circular mean of the longitudes and the mean of the latitudes of the vertices of its largest polygon ring (circular mean so a polygon crossing the antimeridian, such as Fiji, is not averaged across the map). Course overlay vertices (longitude, latitude in degrees): kashmir-loc (73.85, 33.35), (74.05, 33.95), (74.45, 34.35), (75.3, 34.55), (76.15, 34.65), (76.85, 35.05) (dash-dot line of control, not a claim line); crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85); donbas-claim (38.05, 49.95), (37.6, 48.95), (37.0, 48.35), (36.95, 47.7), (37.35, 47.05) (one combined schematic dashed claim line: its northern segment follows the western limit of Luhansk oblast and its southern segment the western limit of Donetsk oblast, ending at the Sea of Azov coast; it is not two surveyed oblast boundaries); crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62), drawn after the basemap fills and before outlines and labels and clipped to basemap land so its closing edge does not paint the sea. The overlay shows selected separations only — Crimea and the combined Donetsk/Luhansk oblast limit; Kherson and Zaporizhzhia have no separate line, and that omission has no legal meaning. The boundary note's dates are documented independently of the June 2022 basemap geometry: Crimea's 2014 annexation by Russia is addressed in UN General Assembly resolution 68/262 (27 March 2014), and Russia's September 2022 claimed annexation of Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts is condemned in UN General Assembly resolution ES-11/4 (12 October 2022).",
      "vintage": "Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022 (110m Admin 0 basemap)"
     }
    ],
@@ -2066,11 +2066,11 @@
      "title": "Example countries for qualitative analysis: Tanzania, Peru (locator)",
      "kind": "locator",
      "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022). Locator only: no city, corridor, territory, flow or measured values are plotted. The caption and alt text list the highlighted countries.",
-     "license": "Public domain (Natural Earth) basemap; dashed overlay lines and Crimea fill override are course-drawn original schematic geometry carrying no third-party licence and no open licence, so reuse beyond this course requires the publisher's permission",
+     "license": "Public domain (Natural Earth) basemap; the dash-dot Kashmir Line of Control, the dashed Crimea and Donetsk/Luhansk claim lines, and the Crimea fill override are course-drawn original schematic geometry carrying no third-party licence and no open licence, so reuse beyond this course requires the publisher's permission; contested-status polygon geometry is the basemap's de facto polygon (public domain) with a course-applied dashed outline and hatching",
      "attribution": "Made with Natural Earth (public domain). Schematic boundary overlays drawn for this course. Boundaries and names shown do not imply official endorsement or acceptance.",
      "projection": "Equal Earth (equal-area)",
      "normalization": "Not applicable: locator highlight, no rates mapped",
-     "classBreaks": "No class breaks: highlighted countries form a single highlight class; other countries are unhighlighted basemap.",
+     "classBreaks": "No class breaks: highlighted countries form a single highlight class; other countries are unhighlighted basemap. Overlay legend: dash-dot line = Kashmir Line of Control (a line of control, not a claim line); dashed line = schematic claim line (Crimea; Donetsk and Luhansk oblasts); dashed outline with hatching = contested-status polygon drawn from the basemap de facto polygon.",
      "claim": "The locator shows Tanzania and Peru for the examples in the text.",
      "highlightRegions": [
       "Tanzania",
@@ -2412,7 +2412,7 @@
     {
      "id": "natural-earth",
      "citation": "Natural Earth. Admin 0 – Countries, 110m (ne_110m_admin_0_countries; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022). naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
-     "locator": "Natural Earth 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain. Course copy: simplified (Douglas-Peucker 0.05 degrees, coordinates rounded to 2 decimal places, 177 country features) from the Natural Earth vector GeoJSON (raw.githubusercontent.com/nvkelso/natural-earth-vector, master branch, unpinned), so no dataset release version is recorded and none may be cited. Names in highlightRegions and pointMarkers join to basemap features by name or by the alias table reproduced in the course-boundary-policy source record of representation-and-power-maps-categories-data, which also reproduces the point table. Places with no polygon use approximate course point coordinates (longitude, latitude in degrees; locator markers only, never boundaries); for a country polygon, a point marker uses the mean of the vertices of its largest polygon. Course overlay vertices (longitude, latitude in degrees): kashmir-loc (74.0, 32.9), (74.2, 33.6), (74.8, 34.1), (75.7, 34.4), (76.8, 35.0); crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85); donbas-claim (36.9, 49.9), (37.6, 48.9), (38.4, 48.2), (39.6, 47.9); crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line; that omission has no legal meaning.",
+     "locator": "Natural Earth 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain. Course copy: simplified (Douglas-Peucker 0.05 degrees, coordinates rounded to 2 decimal places, 177 country features) from the Natural Earth vector GeoJSON at the pinned nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, so that commit is the dataset version to cite. Names in highlightRegions and pointMarkers join to basemap features by name or by the alias table reproduced in the course-boundary-policy reference entry of representation-and-power-maps-categories-data, which also reproduces the point table. Places with no polygon use approximate course point coordinates (longitude, latitude in degrees; locator markers only, never boundaries); for a country polygon, a point marker uses the circular mean of the longitudes and the mean of the latitudes of the vertices of its largest polygon ring (circular mean so a polygon crossing the antimeridian, such as Fiji, is not averaged across the map). Course overlay vertices (longitude, latitude in degrees): kashmir-loc (73.85, 33.35), (74.05, 33.95), (74.45, 34.35), (75.3, 34.55), (76.15, 34.65), (76.85, 35.05) (dash-dot line of control, not a claim line); crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85); donbas-claim (38.05, 49.95), (37.6, 48.95), (37.0, 48.35), (36.95, 47.7), (37.35, 47.05) (one combined schematic dashed claim line: its northern segment follows the western limit of Luhansk oblast and its southern segment the western limit of Donetsk oblast, ending at the Sea of Azov coast; it is not two surveyed oblast boundaries); crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62), drawn after the basemap fills and before outlines and labels and clipped to basemap land so its closing edge does not paint the sea. The overlay shows selected separations only — Crimea and the combined Donetsk/Luhansk oblast limit; Kherson and Zaporizhzhia have no separate line, and that omission has no legal meaning. The boundary note's dates are documented independently of the June 2022 basemap geometry: Crimea's 2014 annexation by Russia is addressed in UN General Assembly resolution 68/262 (27 March 2014), and Russia's September 2022 claimed annexation of Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts is condemned in UN General Assembly resolution ES-11/4 (12 October 2022).",
      "vintage": "Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022 (110m Admin 0 basemap)"
     }
    ],
@@ -2614,12 +2614,13 @@
     },
     {
      "heading": "Indigenous data sovereignty and the CARE Principles",
-     "body": "Indigenous data sovereignty is the right of Indigenous peoples to govern the collection, ownership, access, and use of data about their peoples, territories, and knowledge. It is grounded in self-determination, recognised in the UN Declaration on the Rights of Indigenous Peoples, including rights to maintain and protect cultural heritage and traditional knowledge. The CARE Principles, articulated by Carroll and colleagues, state that data governance should serve Collective benefit, Authority to control, Responsibility, and Ethics, alongside principles for finding and reusing data. In practice this means Indigenous governance over whether research happens, what is asked, how data are stored and accessed, who benefits, and how findings return. Kukutai and Taylor's edited work shows these claims arising from Māori, First Nations, Native American and Aboriginal contexts, and Siri and colleagues document Sámi data governance in Sápmi across Norway, Sweden, Finland and Russia; each context has its own laws and protocols that researchers must learn rather than assume.",
+     "body": "Indigenous data sovereignty is the right of Indigenous peoples to govern the collection, ownership, access, and use of data about their peoples, territories, and knowledge. It is grounded in self-determination, recognised in the UN Declaration on the Rights of Indigenous Peoples, including rights to maintain and protect cultural heritage and traditional knowledge. The CARE Principles, articulated by Carroll and colleagues, state that data governance should serve Collective benefit, Authority to control, Responsibility, and Ethics, alongside principles for finding and reusing data. In practice this means Indigenous governance over whether research happens, what is asked, how data are stored and accessed, who benefits, and how findings return. Kukutai and Taylor's edited work shows these claims arising from Māori, First Nations, Native American and Aboriginal contexts, and Siri and colleagues document Sámi data governance in Sápmi across Norway, Sweden, Finland and Russia; each context has its own laws and protocols that researchers must learn rather than assume. Other Indigenous peoples state their own frameworks rather than adopting OCAP or CARE wholesale: Te Mana Raraunga's Māori Data Sovereignty Principles (2018) in Aotearoa New Zealand, and the Maiam nayri Wingara Aboriginal and Torres Strait Islander data sovereignty principles (2018) in Australia, each asserting Indigenous authority over data about their peoples in their own terms.",
      "sourceRefs": [
       "carroll-2020",
       "kukutai-taylor-2016",
       "undrip-2007",
-      "siri-etal-2026-sami"
+      "siri-etal-2026-sami",
+      "te-mana-raraunga-2018"
      ]
     },
     {
@@ -2646,7 +2647,8 @@
       "carroll-2020",
       "smith-2012",
       "kukutai-taylor-2016",
-      "siri-etal-2026-sami"
+      "siri-etal-2026-sami",
+      "maiam-nayri-wingara-2018"
      ]
     },
     {
@@ -2725,11 +2727,11 @@
      "title": "Example countries for Indigenous data governance: New Zealand, Canada, Australia, Norway, Sweden, Finland, Russia (locator)",
      "kind": "locator",
      "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022). Locator only: no city, corridor, territory, flow or measured values are plotted. The caption and alt text list the highlighted countries.",
-     "license": "Public domain (Natural Earth) basemap; dashed overlay lines and Crimea fill override are course-drawn original schematic geometry carrying no third-party licence and no open licence, so reuse beyond this course requires the publisher's permission",
+     "license": "Public domain (Natural Earth) basemap; the dash-dot Kashmir Line of Control, the dashed Crimea and Donetsk/Luhansk claim lines, and the Crimea fill override are course-drawn original schematic geometry carrying no third-party licence and no open licence, so reuse beyond this course requires the publisher's permission; contested-status polygon geometry is the basemap's de facto polygon (public domain) with a course-applied dashed outline and hatching",
      "attribution": "Made with Natural Earth (public domain). Schematic boundary overlays drawn for this course. Boundaries and names shown do not imply official endorsement or acceptance.",
      "projection": "Equal Earth (equal-area)",
      "normalization": "Not applicable: locator highlight, no rates mapped",
-     "classBreaks": "No class breaks: highlighted countries form a single highlight class; other countries are unhighlighted basemap.",
+     "classBreaks": "No class breaks: highlighted countries form a single highlight class; other countries are unhighlighted basemap. Overlay legend: dash-dot line = Kashmir Line of Control (a line of control, not a claim line); dashed line = schematic claim line (Crimea; Donetsk and Luhansk oblasts); dashed outline with hatching = contested-status polygon drawn from the basemap de facto polygon.",
      "claim": "New Zealand, Canada and Australia locate the Māori, First Nations and Australian examples. Norway, Sweden, Finland and Russia locate the discussion of Sápmi. The map shows countries without delineating Indigenous lands.",
      "highlightRegions": [
       "New Zealand",
@@ -2955,7 +2957,8 @@
      "explanation": "OCAP names ownership, control, access, and possession in the First Nations context in Canada.",
      "claimRef": "ethics-positionality-data-sovereignty:decolonising-method-not-just-adding-consultation",
      "sourceRefs": [
-      "kukutai-taylor-2016"
+      "kukutai-taylor-2016",
+      "fnigc-ocap"
      ]
     },
     {
@@ -3087,13 +3090,23 @@
     {
      "id": "natural-earth",
      "citation": "Natural Earth. Admin 0 – Countries, 110m (ne_110m_admin_0_countries; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022). naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
-     "locator": "Natural Earth 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain. Course copy: simplified (Douglas-Peucker 0.05 degrees, coordinates rounded to 2 decimal places, 177 country features) from the Natural Earth vector GeoJSON (raw.githubusercontent.com/nvkelso/natural-earth-vector, master branch, unpinned), so no dataset release version is recorded and none may be cited. Names in highlightRegions and pointMarkers join to basemap features by name or by the alias table reproduced in the course-boundary-policy source record of representation-and-power-maps-categories-data, which also reproduces the point table. Places with no polygon use approximate course point coordinates (longitude, latitude in degrees; locator markers only, never boundaries); for a country polygon, a point marker uses the mean of the vertices of its largest polygon. Course overlay vertices (longitude, latitude in degrees): kashmir-loc (74.0, 32.9), (74.2, 33.6), (74.8, 34.1), (75.7, 34.4), (76.8, 35.0); crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85); donbas-claim (36.9, 49.9), (37.6, 48.9), (38.4, 48.2), (39.6, 47.9); crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line; that omission has no legal meaning.",
+     "locator": "Natural Earth 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain. Course copy: simplified (Douglas-Peucker 0.05 degrees, coordinates rounded to 2 decimal places, 177 country features) from the Natural Earth vector GeoJSON at the pinned nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, so that commit is the dataset version to cite. Names in highlightRegions and pointMarkers join to basemap features by name or by the alias table reproduced in the course-boundary-policy reference entry of representation-and-power-maps-categories-data, which also reproduces the point table. Places with no polygon use approximate course point coordinates (longitude, latitude in degrees; locator markers only, never boundaries); for a country polygon, a point marker uses the circular mean of the longitudes and the mean of the latitudes of the vertices of its largest polygon ring (circular mean so a polygon crossing the antimeridian, such as Fiji, is not averaged across the map). Course overlay vertices (longitude, latitude in degrees): kashmir-loc (73.85, 33.35), (74.05, 33.95), (74.45, 34.35), (75.3, 34.55), (76.15, 34.65), (76.85, 35.05) (dash-dot line of control, not a claim line); crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85); donbas-claim (38.05, 49.95), (37.6, 48.95), (37.0, 48.35), (36.95, 47.7), (37.35, 47.05) (one combined schematic dashed claim line: its northern segment follows the western limit of Luhansk oblast and its southern segment the western limit of Donetsk oblast, ending at the Sea of Azov coast; it is not two surveyed oblast boundaries); crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62), drawn after the basemap fills and before outlines and labels and clipped to basemap land so its closing edge does not paint the sea. The overlay shows selected separations only — Crimea and the combined Donetsk/Luhansk oblast limit; Kherson and Zaporizhzhia have no separate line, and that omission has no legal meaning. The boundary note's dates are documented independently of the June 2022 basemap geometry: Crimea's 2014 annexation by Russia is addressed in UN General Assembly resolution 68/262 (27 March 2014), and Russia's September 2022 claimed annexation of Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts is condemned in UN General Assembly resolution ES-11/4 (12 October 2022).",
      "vintage": "Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022 (110m Admin 0 basemap)"
     },
     {
      "id": "fnigc-ocap",
      "citation": "First Nations Information Governance Centre. The First Nations Principles of OCAP®. https://fnigc.ca/publication/the-first-nations-principles-of-ocap/ (accessed 1 January 2027).",
      "locator": "OCAP® registered trademark granted August 2015, held by FNIGC; principles of Ownership, Control, Access, and Possession."
+    },
+    {
+     "id": "te-mana-raraunga-2018",
+     "citation": "Te Mana Raraunga – Māori Data Sovereignty Network (2018) Principles of Māori Data Sovereignty, Brief #1.",
+     "locator": "Māori data sovereignty principles (rangatiratanga/authority, whakapapa, whanaungatanga, kotahitanga/collective benefit, manaakitanga, kaitiakitanga/guardianship) as a Māori-governed framework distinct from OCAP and CARE."
+    },
+    {
+     "id": "maiam-nayri-wingara-2018",
+     "citation": "Maiam nayri Wingara Aboriginal and Torres Strait Islander Data Sovereignty Collective (2018) Indigenous Data Sovereignty Communiqué / principles.",
+     "locator": "Aboriginal and Torres Strait Islander data sovereignty: rights to control the data ecosystem, to contextual and disaggregated data, to data relevant to self-determination, to accountability, and to protection."
     }
    ],
    "lecture": {
@@ -3282,7 +3295,7 @@
    "study": [
     {
      "heading": "Choosing a question small enough to finish",
-     "body": "Capstone questions are scoped to available time, access, and governing permissions, then stated with relationship, place, and period as in the design unit. Feasible examples include how queueing and price vary across water points in one neighbourhood, how land use changes along one transect from a road into farmland, how traders describe access before and after a market move, or how flood memory mapped with residents compares with an official hazard outline. Each combines a spatial pattern with an account of mechanism, and each can fail informatively. Scope discipline means naming exclusions in advance: populations not reached, seasons not observed, archives not opened. A finished small study with stated limits outranks an unfinished grand one, because its claims can actually be defended.",
+     "body": "Capstone questions are scoped to available time, access, and governing permissions, then stated with relationship, place, and period as in the design unit. Feasible examples, each stated as pattern plus candidate mechanism with evidence that could discriminate, include: how queueing and price vary across water points in one neighbourhood, testing whether supply reliability and distance — not price alone — drive the queues; how land use changes along one transect from a road into farmland, testing road access against land rent as the gradient's driver; how traders' access and costs change before and after a market move, testing whether relocation severed customer and supplier links; or how flood memory mapped with residents compares with an official hazard outline, testing drainage and maintenance history where memory and outline disagree. Stated that way each combines a spatial pattern with an account of mechanism, and each can fail informatively; a pattern alone, without the mechanism and its discriminating evidence, is a starting point, not yet a capstone design. Scope discipline means naming exclusions in advance: populations not reached, seasons not observed, archives not opened. A finished small study with stated limits outranks an unfinished grand one, because its claims can actually be defended.",
      "sourceRefs": [
       "clifford-2016"
      ]
@@ -3332,7 +3345,7 @@
     },
     {
      "heading": "Common errors",
-     "body": "Capstone failures are usually design failures discovered late: a question too large for access or season; cases chosen by convenience and defended as representative; consent treated as a form while map circulation goes ungoverned; analysis with no audit trail, so claims rest on memory; a map with raw counts over unequal populations, unstated projection, or locations precise enough to identify households; and writing that promotes one vivid account into a general cause. Defence-specific errors include answering criticism by expanding the claim, treating limitations as confession rather than scope, and being unable to say what evidence would change the explanation. Every one of these is checkable in the design package, which is why the rubric gates artefacts and records, not intentions.",
+     "body": "Capstone failures are usually design failures discovered late: a question too large for access or season; cases chosen by convenience and defended as representative; consent treated as a form while map circulation goes ungoverned; analysis with no audit trail, so claims rest on memory; a choropleth shading raw counts over unequal populations as if they were rates or risk (proportional symbols for totals at places can be legitimate), unstated projection, or locations precise enough to identify households; and writing that promotes one vivid account into a general cause. Defence-specific errors include answering criticism by expanding the claim, treating limitations as confession rather than scope, and being unable to say what evidence would change the explanation. Every one of these is checkable in the design package, which is why the rubric gates artefacts and records, not intentions.",
      "sourceRefs": [
       "clifford-2016",
       "carroll-2020"
@@ -3407,11 +3420,11 @@
      "title": "Possible capstone settings: Kenya, Tanzania, Ghana, Bangladesh, Peru (locator)",
      "kind": "locator",
      "dataSource": "Natural Earth 110m Admin 0 Countries, public domain (pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022). Locator only: no city, corridor, territory, flow or measured values are plotted. The caption and alt text list the highlighted countries.",
-     "license": "Public domain (Natural Earth) basemap; dashed overlay lines and Crimea fill override are course-drawn original schematic geometry carrying no third-party licence and no open licence, so reuse beyond this course requires the publisher's permission",
+     "license": "Public domain (Natural Earth) basemap; the dash-dot Kashmir Line of Control, the dashed Crimea and Donetsk/Luhansk claim lines, and the Crimea fill override are course-drawn original schematic geometry carrying no third-party licence and no open licence, so reuse beyond this course requires the publisher's permission; contested-status polygon geometry is the basemap's de facto polygon (public domain) with a course-applied dashed outline and hatching",
      "attribution": "Made with Natural Earth (public domain). Schematic boundary overlays drawn for this course. Boundaries and names shown do not imply official endorsement or acceptance.",
      "projection": "Equal Earth (equal-area)",
      "normalization": "Not applicable: locator highlight, no rates mapped",
-     "classBreaks": "No class breaks: highlighted countries form a single highlight class; other countries are unhighlighted basemap.",
+     "classBreaks": "No class breaks: highlighted countries form a single highlight class; other countries are unhighlighted basemap. Overlay legend: dash-dot line = Kashmir Line of Control (a line of control, not a claim line); dashed line = schematic claim line (Crimea; Donetsk and Luhansk oblasts); dashed outline with hatching = contested-status polygon drawn from the basemap de facto polygon.",
      "claim": "Kenya, Tanzania, Ghana, Bangladesh and Peru are possible settings for a small capstone project. Students choose their own question and site.",
      "highlightRegions": [
       "Kenya",
@@ -3484,7 +3497,7 @@
       "course-capstone-rubric",
       "clifford-2016"
      ],
-     "altText": "Fixed rubric gates for the capstone. Design package (including contingency plan), consent and governance, audit trail, map integrity where a map is submitted, script rerun where computation is used (otherwise traceable stored records), negative-case treatment, and claim sizing are gated criteria checked against submitted artefacts; recorded justified non-applicability passes, a silently missing gate does not. Chart values: Design package complete: 1 gate; Consent and governance records: 1 gate; Audit-trail links: 1 gate; Map-integrity fields: 1 gate; Script rerun matches: 1 gate; Claims sized to evidence: 1 gate; Negative-case treatment: 1 gate.",
+     "altText": "Fixed rubric gates for the capstone. Design package (including contingency plan), consent and governance, audit trail, map integrity where a map is submitted, script rerun where computation is used (otherwise traceable stored records), negative-case treatment, and claim sizing are gated criteria checked against submitted artefacts; recorded justified non-applicability passes, a silently missing gate does not. Checklist: Design package complete; Consent and governance records; Audit-trail links; Map-integrity fields; Script rerun matches; Claims sized to evidence; Negative-case treatment.",
      "accessibility": "All chart values are labelled directly in the alt text; no information is carried by colour alone. Where units differ, values are shown in separate labelled panels and bar lengths are not comparable."
     }
    ],
@@ -3767,7 +3780,7 @@
     {
      "id": "natural-earth",
      "citation": "Natural Earth. Admin 0 – Countries, 110m (ne_110m_admin_0_countries; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022). naturalearthdata.com; terms at naturalearthdata.com/about/terms-of-use (public domain).",
-     "locator": "Natural Earth 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain. Course copy: simplified (Douglas-Peucker 0.05 degrees, coordinates rounded to 2 decimal places, 177 country features) from the Natural Earth vector GeoJSON (raw.githubusercontent.com/nvkelso/natural-earth-vector, master branch, unpinned), so no dataset release version is recorded and none may be cited. Names in highlightRegions and pointMarkers join to basemap features by name or by the alias table reproduced in the course-boundary-policy source record of representation-and-power-maps-categories-data, which also reproduces the point table. Places with no polygon use approximate course point coordinates (longitude, latitude in degrees; locator markers only, never boundaries); for a country polygon, a point marker uses the mean of the vertices of its largest polygon. Course overlay vertices (longitude, latitude in degrees): kashmir-loc (74.0, 32.9), (74.2, 33.6), (74.8, 34.1), (75.7, 34.4), (76.8, 35.0); crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85); donbas-claim (36.9, 49.9), (37.6, 48.9), (38.4, 48.2), (39.6, 47.9); crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line; that omission has no legal meaning.",
+     "locator": "Natural Earth 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain. Course copy: simplified (Douglas-Peucker 0.05 degrees, coordinates rounded to 2 decimal places, 177 country features) from the Natural Earth vector GeoJSON at the pinned nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, so that commit is the dataset version to cite. Names in highlightRegions and pointMarkers join to basemap features by name or by the alias table reproduced in the course-boundary-policy reference entry of representation-and-power-maps-categories-data, which also reproduces the point table. Places with no polygon use approximate course point coordinates (longitude, latitude in degrees; locator markers only, never boundaries); for a country polygon, a point marker uses the circular mean of the longitudes and the mean of the latitudes of the vertices of its largest polygon ring (circular mean so a polygon crossing the antimeridian, such as Fiji, is not averaged across the map). Course overlay vertices (longitude, latitude in degrees): kashmir-loc (73.85, 33.35), (74.05, 33.95), (74.45, 34.35), (75.3, 34.55), (76.15, 34.65), (76.85, 35.05) (dash-dot line of control, not a claim line); crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85); donbas-claim (38.05, 49.95), (37.6, 48.95), (37.0, 48.35), (36.95, 47.7), (37.35, 47.05) (one combined schematic dashed claim line: its northern segment follows the western limit of Luhansk oblast and its southern segment the western limit of Donetsk oblast, ending at the Sea of Azov coast; it is not two surveyed oblast boundaries); crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62), drawn after the basemap fills and before outlines and labels and clipped to basemap land so its closing edge does not paint the sea. The overlay shows selected separations only — Crimea and the combined Donetsk/Luhansk oblast limit; Kherson and Zaporizhzhia have no separate line, and that omission has no legal meaning. The boundary note's dates are documented independently of the June 2022 basemap geometry: Crimea's 2014 annexation by Russia is addressed in UN General Assembly resolution 68/262 (27 March 2014), and Russia's September 2022 claimed annexation of Donetsk, Kherson, Luhansk and Zaporizhzhia oblasts is condemned in UN General Assembly resolution ES-11/4 (12 October 2022).",
      "vintage": "Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022 (110m Admin 0 basemap)"
     },
     {
@@ -3903,7 +3916,7 @@
       {
        "heading": "Common errors",
        "bullets": [
-        "Capstone failures are usually design failures discovered late: a question too large for access or season; cases chosen by convenience and defended as representative; consent treated as a form while map circulation goes ungoverned; analysis with no audit trail, so claims rest on memory; a map with raw counts over unequal populations, unstated projection, or locations precise enough to identify households; and writing that promotes one vivid account into a general cause.",
+        "Capstone failures are usually design failures discovered late: a question too large for access or season; cases chosen by convenience and defended as representative; consent treated as a form while map circulation goes ungoverned; analysis with no audit trail, so claims rest on memory; a choropleth shading raw counts over unequal populations as if they were rates or risk (proportional symbols for totals at places can be legitimate), unstated projection, or locations precise enough to identify households; and writing that promotes one vivid account into a general cause.",
         "Defence-specific errors include answering criticism by expanding the claim, treating limitations as confession rather than scope, and being unable to say what evidence would change the explanation.",
         "Every one of these is checkable in the design package, which is why the rubric gates artefacts and records, not intentions."
        ]

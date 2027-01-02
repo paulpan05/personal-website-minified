@@ -8,7 +8,7 @@
   "hoursNormal": 40,
   "hoursAccelerated": 14.8,
   "acceleratedNote": "Accelerated subset = units 1, 2, 4, 7, 8 at reduced depth (0.65x their Normal hours: unit 1 2.6h, unit 2 2.9h, unit 4 3.2h, unit 7 2.9h, unit 8 3.2h), totalling 14.8h (37.0% of the 40h Normal section); units outside the subset are not in the accelerated path.",
-  "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, basemap file identified by SHA-256 in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Schematic lines, drawn for this course and not taken from a separate geometry dataset, use a different style for each status, and the legend must label each style by name: a long-dashed line marks the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line); a short-dashed line separates Crimea (Russia announced its annexation in 2014, a status Ukraine rejects) inside Ukraine's recognised boundary; and a dotted line approximates the western and northern administrative limits of Donetsk and Luhansk oblasts (Russia claimed their annexation in September 2022, a status Ukraine rejects). These are selected separations, not an exhaustive inventory of claims: Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022 and likewise rejected by Ukraine, have no separate line drawn, and the absence of a line does not mean the absence of a claim. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
+  "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, geometry reproduced from that commit), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Schematic lines drawn for this course, not taken from a separate geometry dataset, mark the Kashmir Line of Control with a dash-dot line (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary with dashed claim lines; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed or dash-dot lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
   "sourceNote": "Agriculture/food units sourced from FAO (FAOSTAT, SOFI 2024) plus peer-reviewed literature (Ramankutty et al. 2018; Pretty et al. 2011; Cummins and Macintyre 2002; Clapp 2020), per the named textbook gap in plan section 4; Woods used for rural concepts only. Spatial economy only; economic theory and market mechanics excluded."
  },
  "units": [
@@ -307,11 +307,11 @@
      "question": "A sugar refinery locates beside cane fields rather than the port city. The Weberian reason is:",
      "options": [
       "Ports refuse industrial uses near docks",
-      "Consumers prefer rural-made sugar",
+      "Refining sheds much of the cane's weight",
       "Cane fields offer cheaper managers",
-      "Refining sheds much of the cane's weight"
+      "Consumers prefer rural-made sugar"
      ],
-     "answerIndex": 3,
+     "answerIndex": 1,
      "explanation": "Weight-losing production is pulled toward raw materials.",
      "claimRef": "location-theory:weber-least-cost-location-and-its-pulls",
      "mapRef": null,
@@ -390,7 +390,7 @@
      "question": "An old steel town keeps its plant decades after ore and coal run out. Best interpretation?",
      "options": [
       "Transport costs have fallen to zero",
-      "The site is still the least-cost location overall",
+      "The site remains the least-cost location",
       "Path dependence and sunk assets sustain it",
       "Central-place hierarchy protects steel"
      ],
@@ -497,7 +497,7 @@
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain.",
-     "locator": "De facto country geometry. Join by country name or alias. The course adds schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the mean of the vertices of its largest polygon. Overlay vertices in longitude, latitude order in degrees: kashmir-loc (74.0, 32.9), (74.1, 33.8), (74.0, 34.1), (74.5, 34.6), (76.1, 34.6), (77.0, 35.4). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (36.7, 47.9), (37.0, 48.7), (37.6, 49.0), (38.4, 49.3), (39.0, 49.9). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status (long-dash-dot Line of Control, short-dashed Crimea separation, dotted Donetsk/Luhansk oblast-limit approximation) and each must be labelled in the legend. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap file SHA-256 5610dbc67dd82912be7bb631b06a1398903704308ff0fad647b995e7b25322ed (course boundary specification).",
+     "locator": "De facto country geometry, with course-added schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the centre of its largest basemap ring (circular-mean longitude and mean latitude of that ring's vertices). Overlay vertices in longitude, latitude order in degrees: kashmir-loc (73.85, 33.35), (74.05, 33.95), (74.45, 34.35), (75.3, 34.55), (76.15, 34.65), (76.85, 35.05). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (38.05, 49.95), (37.6, 48.95), (37.0, 48.35), (36.95, 47.7), (37.35, 47.05). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status: a dash-dot Line of Control and dashed Crimea and Donetsk/Luhansk claim lines; the map caption lists each in-frame line by name. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap canonical-JSON SHA-256 5ed87dae679ccd7b3a292163532fef9d6d7968f50c62ff87cfcf9077663fc27d (course boundary specification). Historical events named in the boundary note are documented in UN General Assembly resolution 68/262 (27 March 2014, Crimea) and resolution ES-11/4 (12 October 2022, Donetsk, Kherson, Luhansk and Zaporizhzhia). The absence of a separate line for Kherson and Zaporizhzhia does not distinguish their claim status from Donetsk and Luhansk: all four oblasts were claimed in the same September 2022 acts, lie inside Ukraine's recognised boundary and take its fill; the Donbas line is the registry's schematic separation for Donetsk/Luhansk only and must not be read as a ranking of claims.",
      "vintage": "Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022; basemap identified by SHA-256 in locator"
     },
     {
@@ -1028,12 +1028,12 @@
     {
      "question": "Shenzhen component markets letting assemblers source parts within hours illustrate:",
      "options": [
-      "Weight loss in raw-material processing",
-      "Urbanization economies of city size",
       "Input sharing among clustered firms",
+      "Urbanization economies of city size",
+      "Weight loss in raw-material processing",
       "Central-place threshold and range"
      ],
-     "answerIndex": 2,
+     "answerIndex": 0,
      "explanation": "Shared specialized suppliers are Marshallian input sharing.",
      "claimRef": "agglomeration-clusters:marshall-s-three-mechanisms-still-the-checklist",
      "sourceRefs": [
@@ -1221,7 +1221,7 @@
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain.",
-     "locator": "De facto country geometry. Join by country name or alias. The course adds schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the mean of the vertices of its largest polygon. Overlay vertices in longitude, latitude order in degrees: kashmir-loc (74.0, 32.9), (74.1, 33.8), (74.0, 34.1), (74.5, 34.6), (76.1, 34.6), (77.0, 35.4). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (36.7, 47.9), (37.0, 48.7), (37.6, 49.0), (38.4, 49.3), (39.0, 49.9). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status (long-dash-dot Line of Control, short-dashed Crimea separation, dotted Donetsk/Luhansk oblast-limit approximation) and each must be labelled in the legend. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap file SHA-256 5610dbc67dd82912be7bb631b06a1398903704308ff0fad647b995e7b25322ed (course boundary specification).",
+     "locator": "De facto country geometry, with course-added schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the centre of its largest basemap ring (circular-mean longitude and mean latitude of that ring's vertices). Overlay vertices in longitude, latitude order in degrees: kashmir-loc (73.85, 33.35), (74.05, 33.95), (74.45, 34.35), (75.3, 34.55), (76.15, 34.65), (76.85, 35.05). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (38.05, 49.95), (37.6, 48.95), (37.0, 48.35), (36.95, 47.7), (37.35, 47.05). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status: a dash-dot Line of Control and dashed Crimea and Donetsk/Luhansk claim lines; the map caption lists each in-frame line by name. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap canonical-JSON SHA-256 5ed87dae679ccd7b3a292163532fef9d6d7968f50c62ff87cfcf9077663fc27d (course boundary specification). Historical events named in the boundary note are documented in UN General Assembly resolution 68/262 (27 March 2014, Crimea) and resolution ES-11/4 (12 October 2022, Donetsk, Kherson, Luhansk and Zaporizhzhia). The absence of a separate line for Kherson and Zaporizhzhia does not distinguish their claim status from Donetsk and Luhansk: all four oblasts were claimed in the same September 2022 acts, lie inside Ukraine's recognised boundary and take its fill; the Donbas line is the registry's schematic separation for Donetsk/Luhansk only and must not be read as a ranking of claims.",
      "vintage": "Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022; basemap identified by SHA-256 in locator"
     },
     {
@@ -1484,7 +1484,7 @@
     },
     {
      "heading": "What replaces manufacturing, and for whom",
-     "body": "Replacement work is usually services, but which services decides living standards: logistics warehouses along motorways, hospitals and universities as anchor employers, tourism and heritage in converted mills, or informal trade where formal jobs vanished. Gender patterns flip: male manufacturing jobs disappear while female service and care jobs grow, changing household bargaining and local politics. Skills transfer imperfectly; a steelworker's wage premium often does not survive a move into warehousing. Regional policy options — place-based investment, mobility support, wage insurance, anchor-institution strategies — trade off helping places against helping people move. One-off subsidies to footloose plants carry a known risk: the plant may leave when incentives expire. Earlier, longer and locally governed investment aims to avoid that, but its results need evaluation in each region.",
+     "body": "Replacement work is usually services, but which services decides living standards: logistics warehouses along motorways, hospitals and universities as anchor employers, tourism and heritage in converted mills, or informal trade where formal jobs vanished. Gender patterns can differ, and in some cases reverse, between settings — a comparison to document rather than assume: male manufacturing jobs disappear while female service and care jobs grow, changing household bargaining and local politics. Skills transfer imperfectly; a steelworker's wage premium often does not survive a move into warehousing. Regional policy options — place-based investment, mobility support, wage insurance, anchor-institution strategies — trade off helping places against helping people move. One-off subsidies to footloose plants carry a known risk: the plant may leave when incentives expire. Earlier, longer and locally governed investment aims to avoid that, but its results need evaluation in each region.",
      "sourceRefs": [
       "coe2020",
       "ilo2024"
@@ -1502,7 +1502,7 @@
     },
     {
      "heading": "Evidence, limits and comparing regions honestly",
-     "body": "Comparing restructuring regions requires matching on the shock before crediting institutions or culture. A coal region losing its only employer in five years faces a different problem from a diversified manufacturing city shedding jobs over thirty, and national welfare systems change what job loss means for households. Longitudinal data that follow workers, not just places, can show scarring. Using Pennsylvania records from the 1970s and 1980s, Jacobson, LaLonde and Sullivan found that long-tenured displaced workers still had earnings about a quarter below the comparison level reported in the study more than five years after losing their jobs; quote the comparison basis from the study itself rather than reading the figure as a simple before-and-after change for each worker. That result describes one US state and should not be assumed elsewhere. Place-based statistics can mislead when commuters, students or retirees change composition; a recovering employment rate may reflect out-migration of the unemployed rather than new opportunity. Honest comparison states the initial industrial structure, speed of loss, demographic and racial composition, fiscal arrangements and replacement wages, then attributes outcomes cautiously. It also counts informal work where surveys capture it, since Kanpur or Witwatersrand livelihoods after closure are invisible in formal employment series alone.\n\nWorker-level evidence also changes policy design. If displaced steelworkers in the Ruhr, textile workers in Ahmedabad and miners in the Witwatersrand mostly remain in place, then mobility vouchers alone cannot carry adjustment; local demand, public employment, care and remediation work, and pension bridging matter more. If younger workers leave, schools and clinics lose users and per-capita costs rise, a fiscal geography that national programmes often miss. Replacement-job counts must therefore be reported with wages, hours, contract security and gender, and compared with the jobs lost, not celebrated as gross totals. Regions that report only new firm registrations or subsidized plant openings, without survival after incentives end, are measuring announcements. The discipline is the same as elsewhere in this section: levels and shares, gross and net, place and people, each stated explicitly before any verdict on recovery.",
+     "body": "Comparing restructuring regions requires matching on the shock before crediting institutions or culture. A coal region losing its only employer in five years faces a different problem from a diversified manufacturing city shedding jobs over thirty, and national welfare systems change what job loss means for households. Longitudinal data that follow workers, not just places, can show scarring. Using Pennsylvania records from the 1970s and 1980s, Jacobson, LaLonde and Sullivan found that long-tenured displaced workers still had earnings about a quarter below the comparison level reported in the study more than five years after losing their jobs; the figure compares them with the study's comparison level, so it is not a simple before-and-after change for each worker. That result describes one US state and should not be assumed elsewhere. Place-based statistics can mislead when commuters, students or retirees change composition; a recovering employment rate may reflect out-migration of the unemployed rather than new opportunity. Honest comparison states the initial industrial structure, speed of loss, demographic and racial composition, fiscal arrangements and replacement wages, then attributes outcomes cautiously. It also counts informal work where surveys capture it, since Kanpur or Witwatersrand livelihoods after closure are invisible in formal employment series alone.\n\nWorker-level evidence also changes policy design. If displaced steelworkers in the Ruhr, textile workers in Ahmedabad and miners in the Witwatersrand mostly remain in place, then mobility vouchers alone cannot carry adjustment; local demand, public employment, care and remediation work, and pension bridging matter more. If younger workers leave, schools and clinics lose users and per-capita costs rise, a fiscal geography that national programmes often miss. Replacement-job counts must therefore be reported with wages, hours, contract security and gender, and compared with the jobs lost, not celebrated as gross totals. Regions that report only new firm registrations or subsidized plant openings, without survival after incentives end, are measuring announcements. The discipline is the same as elsewhere in this section: levels and shares, gross and net, place and people, each stated explicitly before any verdict on recovery.",
      "sourceRefs": [
       "coe2020",
       "rodrik2016",
@@ -1610,7 +1610,7 @@
     },
     {
      "id": "deind-share",
-     "title": "Restructuring and manufacturing-share case locator: India, Indonesia, South Africa, China and Germany (no shading drawn)",
+     "title": "Restructuring case locator: India, Indonesia, South Africa, China and Germany (no shading drawn)",
      "kind": "locator",
      "dataSource": "Natural Earth 110m Admin 0 Countries. Course selection of locations for the named examples.",
      "license": "Natural Earth public domain (base geometry). Course-drawn schematic overlay including claim and control lines, hatching and Crimea fill override is original course work.",
@@ -1618,7 +1618,7 @@
      "projection": "Equal Earth (equal-area), centred on 10°E",
      "normalization": "Countries locate the examples. No quantity is encoded.",
      "classBreaks": "Location highlights without thematic classes.",
-     "claim": "Highlighted countries locate contrasting cases discussed in the text. No country manufacturing shares or peak dates are drawn.",
+     "claim": "Highlighted countries locate contrasting cases discussed in the text, including coal-region closure pressures in Indonesia. No country manufacturing shares or peak dates are drawn, and Indonesia is not presented here as a manufacturing-share case.",
      "highlightRegions": [
       "India",
       "Indonesia",
@@ -1631,7 +1631,7 @@
       "rodrik2016"
      ],
      "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, geometry reproduced from that commit), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Schematic lines drawn for this course, not taken from a separate geometry dataset, mark the Kashmir Line of Control with a dash-dot line (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary with dashed claim lines; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed or dash-dot lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
-     "altText": "Country locator. Highlights: India, Indonesia, South Africa, China, Germany. Highlighted countries locate contrasting cases discussed in the text.",
+     "altText": "Country locator. Highlights: India, Indonesia, South Africa, China, Germany. Highlighted countries locate contrasting cases discussed in the text, including coal-region closure pressures in Indonesia.",
      "chartNote": "The selection locates examples at country scale. City boundaries and routes are omitted."
     }
    ],
@@ -1729,11 +1729,11 @@
      "question": "Premature deindustrialization in Rodrik's sense means that manufacturing's share of employment:",
      "options": [
       "Peaks at a higher income than in pioneers",
-      "Peaks at a lower level and lower income",
       "Falls because of import competition",
+      "Peaks at a lower level and lower income",
       "Falls while the number of factory jobs rises"
      ],
-     "answerIndex": 1,
+     "answerIndex": 2,
      "explanation": "Later developers peak at lower incomes and shares.",
      "claimRef": "deindustrialization-restructuring:definitions-shares-levels-and-what-is-actually-lost",
      "sourceRefs": [
@@ -1742,7 +1742,7 @@
      "mapRef": null
     },
     {
-     "question": "Detroit's spiral differed from the Ruhr's path mainly through:",
+     "question": "Which factors should a matched comparison investigate to explain how Detroit's path differed from the Ruhr's? The study proposes investigating:",
      "options": [
       "Fiscal stress, segregation and out-migration",
       "Few factory closures in the city itself",
@@ -1750,7 +1750,7 @@
       "A managed transition that kept its plants open"
      ],
      "answerIndex": 0,
-     "explanation": "Institutions and prior inequality mediated the shock.",
+     "explanation": "Comparison requires matching on the shock before drawing institutional conclusions, and Detroit (a city) and the Ruhr (a larger industrial region) differ in scale. The question therefore asks which factors to investigate, not which cause is established.",
      "claimRef": "deindustrialization-restructuring:regional-restructuring-ruhr-rust-belt-and-analogues",
      "sourceRefs": [
       "coe2020"
@@ -1907,7 +1907,7 @@
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain.",
-     "locator": "De facto country geometry. Join by country name or alias. The course adds schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the mean of the vertices of its largest polygon. Overlay vertices in longitude, latitude order in degrees: kashmir-loc (74.0, 32.9), (74.1, 33.8), (74.0, 34.1), (74.5, 34.6), (76.1, 34.6), (77.0, 35.4). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (36.7, 47.9), (37.0, 48.7), (37.6, 49.0), (38.4, 49.3), (39.0, 49.9). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status (long-dash-dot Line of Control, short-dashed Crimea separation, dotted Donetsk/Luhansk oblast-limit approximation) and each must be labelled in the legend. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap file SHA-256 5610dbc67dd82912be7bb631b06a1398903704308ff0fad647b995e7b25322ed (course boundary specification).",
+     "locator": "De facto country geometry, with course-added schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the centre of its largest basemap ring (circular-mean longitude and mean latitude of that ring's vertices). Overlay vertices in longitude, latitude order in degrees: kashmir-loc (73.85, 33.35), (74.05, 33.95), (74.45, 34.35), (75.3, 34.55), (76.15, 34.65), (76.85, 35.05). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (38.05, 49.95), (37.6, 48.95), (37.0, 48.35), (36.95, 47.7), (37.35, 47.05). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status: a dash-dot Line of Control and dashed Crimea and Donetsk/Luhansk claim lines; the map caption lists each in-frame line by name. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap canonical-JSON SHA-256 5ed87dae679ccd7b3a292163532fef9d6d7968f50c62ff87cfcf9077663fc27d (course boundary specification). Historical events named in the boundary note are documented in UN General Assembly resolution 68/262 (27 March 2014, Crimea) and resolution ES-11/4 (12 October 2022, Donetsk, Kherson, Luhansk and Zaporizhzhia). The absence of a separate line for Kherson and Zaporizhzhia does not distinguish their claim status from Donetsk and Luhansk: all four oblasts were claimed in the same September 2022 acts, lie inside Ukraine's recognised boundary and take its fill; the Donbas line is the registry's schematic separation for Donetsk/Luhansk only and must not be read as a ranking of claims.",
      "vintage": "Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022; basemap identified by SHA-256 in locator"
     },
     {
@@ -2071,7 +2071,7 @@
        "heading": "What replaces manufacturing, and for whom",
        "bullets": [
         "Replacement work differs in wages and security, and one-off subsidies to footloose branch plants carry the risk that the plant leaves when incentives expire.",
-        "Gender patterns flip: male manufacturing jobs disappear while female service and care jobs grow, changing household bargaining and local politics.",
+        "Gender patterns can differ, and in some cases reverse, between settings — a comparison to document rather than assume: male manufacturing jobs disappear while female service and care jobs grow, changing household bargaining and local politics.",
         "Skills transfer imperfectly; a steelworker's wage premium often does not survive a move into warehousing."
        ],
        "sourceRefs": [
@@ -2277,9 +2277,9 @@
      "kind": "flow",
      "dataSource": "Natural Earth 110m Admin-0 geometry; the origin and market countries are the garment-chain cases named in the text. No trade values are shown.",
      "license": "Natural Earth public domain (base geometry). Course-drawn schematic overlay including claim and control lines, hatching and Crimea fill override is original course work. Route selection and schematic connections are original course illustrations.",
-     "attribution": "Base geometry: Natural Earth (public domain). Routes are the garment-export origins and example markets named in the unit. Made with Natural Earth (public domain). The course supplies the schematic claim and control lines, hatching and Crimea fill override.",
+     "attribution": "Routes are the garment-export origins and example markets named in the unit. Made with Natural Earth (public domain). The course supplies the schematic claim and control lines, hatching and Crimea fill override.",
      "projection": "Equal Earth (equal-area), centred on 10°E",
-     "normalization": "Equal-width arcs identify selected pairs. Width carries no quantity. Arc endpoints use the mean of the vertices of the largest country polygon, or an approximate course point where there is no polygon. They do not trace actual journeys.",
+     "normalization": "Equal-width arcs identify selected pairs. Width carries no quantity. Arc endpoints use the centre of the largest basemap ring (circular-mean longitude and mean latitude of that ring's vertices), or an approximate course point where there is no polygon. They do not trace actual journeys.",
      "classBreaks": "Equal-width schematic arcs; labels identify endpoints only and no stock values are displayed.",
      "claim": "Buyer-governed garment chains link Bangladeshi and Vietnamese factories to North American and European markets; the equal-width arcs name the corridors only and carry no export magnitudes.",
      "highlightRegions": [
@@ -2341,9 +2341,9 @@
      "kind": "flow",
      "dataSource": "Natural Earth 110m Admin-0 geometry; the producing countries are cases named in the text. China's refining role follows the International Energy Agency (2021). No trade values are shown.",
      "license": "Natural Earth public domain (base geometry). Course-drawn schematic overlay including claim and control lines, hatching and Crimea fill override is original course work. Route selection and schematic connections are original course illustrations.",
-     "attribution": "Base geometry: Natural Earth (public domain). Case selection follows the text; refining role after IEA (2021). Made with Natural Earth (public domain). The course supplies the schematic claim and control lines, hatching and Crimea fill override.",
+     "attribution": "Case selection follows the text; refining role after IEA (2021). Made with Natural Earth (public domain). The course supplies the schematic claim and control lines, hatching and Crimea fill override.",
      "projection": "Equal Earth (equal-area), centred on 10°E",
-     "normalization": "Equal-width arcs identify selected pairs. Width carries no quantity. Arc endpoints use the mean of the vertices of the largest country polygon, or an approximate course point where there is no polygon. They do not trace actual journeys.",
+     "normalization": "Equal-width arcs identify selected pairs. Width carries no quantity. Arc endpoints use the centre of the largest basemap ring (circular-mean longitude and mean latitude of that ring's vertices), or an approximate course point where there is no polygon. They do not trace actual journeys.",
      "classBreaks": "Equal-width schematic arcs; labels identify endpoints only and no stock values are displayed.",
      "claim": "The country pairs illustrate possible links between mining and refining. The lines give neither shipment volumes nor market shares.",
      "highlightRegions": [
@@ -2486,10 +2486,10 @@
      "options": [
       "Modular",
       "Relational",
-      "Captive",
-      "Market"
+      "Market",
+      "Captive"
      ],
-     "answerIndex": 2,
+     "answerIndex": 3,
      "explanation": "Captive governance describes small suppliers that depend on a large buyer under close control. A capable full-package supplier serving several brands would sit closer to relational or modular governance, so the label follows the supplier's position and not the garment industry as such.",
      "claimRef": "global-production-networks:governance-who-sets-the-rules-in-the-chain",
      "sourceRefs": [
@@ -2676,7 +2676,7 @@
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain.",
-     "locator": "De facto country geometry. Join by country name or alias. The course adds schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the mean of the vertices of its largest polygon. Overlay vertices in longitude, latitude order in degrees: kashmir-loc (74.0, 32.9), (74.1, 33.8), (74.0, 34.1), (74.5, 34.6), (76.1, 34.6), (77.0, 35.4). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (36.7, 47.9), (37.0, 48.7), (37.6, 49.0), (38.4, 49.3), (39.0, 49.9). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status (long-dash-dot Line of Control, short-dashed Crimea separation, dotted Donetsk/Luhansk oblast-limit approximation) and each must be labelled in the legend. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap file SHA-256 5610dbc67dd82912be7bb631b06a1398903704308ff0fad647b995e7b25322ed (course boundary specification).",
+     "locator": "De facto country geometry, with course-added schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the centre of its largest basemap ring (circular-mean longitude and mean latitude of that ring's vertices). Overlay vertices in longitude, latitude order in degrees: kashmir-loc (73.85, 33.35), (74.05, 33.95), (74.45, 34.35), (75.3, 34.55), (76.15, 34.65), (76.85, 35.05). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (38.05, 49.95), (37.6, 48.95), (37.0, 48.35), (36.95, 47.7), (37.35, 47.05). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status: a dash-dot Line of Control and dashed Crimea and Donetsk/Luhansk claim lines; the map caption lists each in-frame line by name. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap canonical-JSON SHA-256 5ed87dae679ccd7b3a292163532fef9d6d7968f50c62ff87cfcf9077663fc27d (course boundary specification). Historical events named in the boundary note are documented in UN General Assembly resolution 68/262 (27 March 2014, Crimea) and resolution ES-11/4 (12 October 2022, Donetsk, Kherson, Luhansk and Zaporizhzhia). The absence of a separate line for Kherson and Zaporizhzhia does not distinguish their claim status from Donetsk and Luhansk: all four oblasts were claimed in the same September 2022 acts, lie inside Ukraine's recognised boundary and take its fill; the Donbas line is the registry's schematic separation for Donetsk/Luhansk only and must not be read as a ranking of claims.",
      "vintage": "Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022; basemap identified by SHA-256 in locator"
     },
     {
@@ -2913,7 +2913,7 @@
    "accelerated": false,
    "hoursNormal": 4.5,
    "hoursAccelerated": 0,
-   "entry": "Services span most of the jobs learners will meet, from street retail to global finance — a claim about employment that needs employment-by-sector data, not the value-added share quoted below — yet services differ enormously in pay, tradability and geography. Some services must be produced where customers use them. Others travel through cables. Software, design, finance and back-office work can link clients and workers in different cities. London and New York are the standard examples, but Singapore, Dubai, São Paulo and Johannesburg also serve wide regions, and the hierarchy is a network, not a league table. This unit separates service types, examines how world-city status is measured, and asks what command functions do to housing, inequality and the cities that host them. Rankings measure connectivity, not liveability, and keeping those apart is a central skill of this unit.",
+   "entry": "Services span a large part of economic life in many economies, from street retail to global finance. A share of GDP (value added) is not a share of employment: the two measure different things, and neither by itself describes any individual learner's job prospects. Services also differ enormously in pay, tradability and geography. Some services must be produced where customers use them. Others travel through cables. Software, design, finance and back-office work can link clients and workers in different cities. London and New York are the standard examples, but Singapore, Dubai, São Paulo and Johannesburg also serve wide regions, and the hierarchy is a network, not a league table. This unit separates service types, examines how world-city status is measured, and asks what command functions do to housing, inequality and the cities that host them. Rankings measure connectivity, not liveability, and keeping those apart is a central skill of this unit.",
    "study": [
     {
      "heading": "Services are not one sector",
@@ -2936,7 +2936,7 @@
     },
     {
      "heading": "Finance geographies: centres, offshore and inclusion",
-     "body": "Financial centres cluster for liquidity, information, law and time-zone coverage: Singapore and Hong Kong cover Asian trading hours, Dubai bridges them to Europe, São Paulo serves Brazilian and regional markets. Offshore centres — from Caribbean islands to Mauritius and Labuan — specialize in incorporation, tax and regulatory arbitrage, with real employment small relative to assets booked. Financialization reaches beyond centres through mortgage markets, pension funds and mobile money: Kenya's M-Pesa and India's UPI show payment infrastructure leapfrogging bank branches, while rural areas in many countries remain cash-dependent and credit-constrained. Geography connects the dealing floor to the village agent: the same systems that move capital instantly can exclude places lacking identification, connectivity or collateral.",
+     "body": "Financial centres cluster for liquidity, information, law and time-zone coverage: Singapore and Hong Kong cover Asian trading hours, Dubai bridges them to Europe, São Paulo serves Brazilian and regional markets. Offshore centres — from Caribbean islands to Mauritius and Labuan — specialize in incorporation, tax and regulatory arbitrage, with real employment small relative to assets booked. Financialization reaches beyond centres through mortgage markets, pension funds and new payment systems: Kenya's M-Pesa (mobile money) and India's UPI (an instant bank-account payment system, not mobile money) show payment infrastructure extending beyond bank branches, while rural areas in many countries remain cash-dependent and credit-constrained. Geography connects the dealing floor to the village agent: the same systems that move capital instantly can exclude places lacking identification, connectivity or collateral.",
      "sourceRefs": [
       "coe2020",
       "wdi",
@@ -2956,7 +2956,7 @@
     },
     {
      "heading": "World-city costs: housing, polarization and dependence",
-     "body": "Command functions bid up land and housing, producing Sassen's polarization: high-paid professionals and low-paid service workers serving them, with middle-income households squeezed. Singapore manages this through public housing and state land control; Dubai through migrant labour regimes and freehold zones; São Paulo and Johannesburg through stark spatial segregation inherited and renewed. Dependence is the other cost: cities specialized in finance, tourism or headquarters suffer when those sectors contract, as Dubai in 2009 and tourism cities in 2020 showed. A balanced account weighs connectivity gains against housing access, job quality across the service spectrum, and exposure to external shocks — for residents, not only for firms choosing locations.",
+     "body": "Command functions bid up land and housing, producing Sassen's polarization: high-paid professionals and low-paid service workers serving them, with middle-income households squeezed. Singapore manages this through public housing and state land control; Dubai through migrant labour regimes and freehold zones; São Paulo and Johannesburg through stark spatial segregation inherited and renewed. Dependence is the other cost: cities specialized in finance, tourism or headquarters are exposed when those sectors contract. A balanced account weighs connectivity gains against housing access, job quality across the service spectrum, and exposure to external shocks — for residents, not only for firms choosing locations.",
      "sourceRefs": [
       "sassen2001",
       "coe2020"
@@ -3052,7 +3052,7 @@
      "projection": "Equal Earth (equal-area), centred on 10°E",
      "normalization": "Countries locate the examples. No quantity is encoded. Marker positions are approximate. Singapore (103.85°E, 1.29°N).",
      "classBreaks": "Location highlights without thematic classes.",
-     "claim": "Singapore has a marker. Country highlights locate the examples of Dubai, São Paulo, Johannesburg, London and New York.",
+     "claim": "Country highlights locate the examples of Dubai, São Paulo, Johannesburg, London and New York.",
      "highlightRegions": [
       "Singapore",
       "United Arab Emirates",
@@ -3069,7 +3069,7 @@
       "Singapore"
      ],
      "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, geometry reproduced from that commit), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Schematic lines drawn for this course, not taken from a separate geometry dataset, mark the Kashmir Line of Control with a dash-dot line (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary with dashed claim lines; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed or dash-dot lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
-     "altText": "Country locator. Highlights: United Arab Emirates, Brazil, South Africa, United Kingdom, United States. Point markers: Singapore. Singapore has a marker.",
+     "altText": "Country locator. Highlights: United Arab Emirates, Brazil, South Africa, United Kingdom, United States. Point markers: Singapore.",
      "chartNote": "The selection locates examples at country scale. City boundaries and routes are omitted."
     },
     {
@@ -3077,8 +3077,8 @@
      "title": "Services value added as share of GDP by country, 2023 (WDI NV.SRV.TOTL.ZS)",
      "kind": "choropleth",
      "dataSource": "Natural Earth 110m Admin-0 geometry joined on ISO3 to World Bank World Development Indicators series NV.SRV.TOTL.ZS (services value added, % of GDP), reference year 2023, WDI vintage last updated 2026-12-16, fetched from the World Bank API 2026-12-31. Only the highlighted countries (plus Singapore as a point marker) carry values in this figure; all other countries are unshaded (no value shown, not zero).",
-     "license": "Natural Earth public domain (base geometry); data values: World Bank, World Development Indicators, CC BY 4.0 (The World Bank: World Development Indicators: data source as named in attribution); original rendering; course-drawn schematic overlay (dashed claim/control lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
-     "attribution": "Base geometry: Natural Earth (public domain). Data: The World Bank: World Development Indicators: World Bank and OECD national accounts data (series NV.SRV.TOTL.ZS), CC BY 4.0. Made with Natural Earth (public domain). The course supplies the schematic claim and control lines, hatching and Crimea fill override.",
+     "license": "Natural Earth public domain (base geometry); data values: World Bank, World Development Indicators, CC BY 4.0 (The World Bank: World Development Indicators: data source as named in attribution); original rendering; course-drawn schematic overlay (dash-dot Line of Control, dashed claim lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
+     "attribution": "Data: The World Bank: World Development Indicators: World Bank and OECD national accounts data (series NV.SRV.TOTL.ZS), CC BY 4.0. Made with Natural Earth (public domain). The course supplies the schematic claim and control lines, hatching and Crimea fill override.",
      "projection": "Equal Earth (equal-area), centred on 10°E",
      "normalization": "Services value added as a percentage of GDP, 2023; a share, never a raw count. Values rounded to one decimal place. Marker positions are approximate. Singapore (103.85°E, 1.29°N).",
      "classBreaks": "Fixed reading classes: under 40, 40 to under 55, 55 to under 65, 65 to under 75, 75 percent and over. Rendered fill opacity is continuous (darker means larger); the fixed classes are reading classes, each class includes its lower bound and excludes its upper bound except the top class, which is open-ended. Unhighlighted countries are outside the labelled comparison and are unshaded for that reason; a highlighted country with no observation is labelled no data, never zero. Direct labels carry the values, so identification does not rest on colour alone.",
@@ -3283,7 +3283,7 @@
      "question": "In Kenya, people send and store money by phone through local agents. This mainly shows that:",
      "options": [
       "Payments concentrate in financial districts",
-      "Cash use ends wherever agents operate",
+      "Cash use ends wherever agent networks operate",
       "Agents operate outside payment regulation",
       "Payments extend beyond bank branches"
      ],
@@ -3316,9 +3316,9 @@
      "question": "A call-centre operator replaces routine calls with AI systems owned and trained abroad, while a small local team handles escalations. The central geographic change is:",
      "options": [
       "System ownership sits abroad; escalations stay local",
-      "Routine calls move to a larger local centre",
-      "Service exports rise in step with local wages",
-      "Local staff take over training the system"
+      "System ownership and escalations both move abroad",
+      "Escalations move abroad; system ownership stays local",
+      "Ownership and escalations are both held locally"
      ],
      "answerIndex": 0,
      "explanation": "The stem establishes where the system is owned and trained and where escalation work remains. It does not establish how the economic value is divided: licence fees, contract terms and retained savings decide that, and none are given.",
@@ -3421,7 +3421,7 @@
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain.",
-     "locator": "De facto country geometry. Join by country name or alias. The course adds schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the mean of the vertices of its largest polygon. Overlay vertices in longitude, latitude order in degrees: kashmir-loc (74.0, 32.9), (74.1, 33.8), (74.0, 34.1), (74.5, 34.6), (76.1, 34.6), (77.0, 35.4). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (36.7, 47.9), (37.0, 48.7), (37.6, 49.0), (38.4, 49.3), (39.0, 49.9). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status (long-dash-dot Line of Control, short-dashed Crimea separation, dotted Donetsk/Luhansk oblast-limit approximation) and each must be labelled in the legend. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap file SHA-256 5610dbc67dd82912be7bb631b06a1398903704308ff0fad647b995e7b25322ed (course boundary specification).",
+     "locator": "De facto country geometry, with course-added schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the centre of its largest basemap ring (circular-mean longitude and mean latitude of that ring's vertices). Overlay vertices in longitude, latitude order in degrees: kashmir-loc (73.85, 33.35), (74.05, 33.95), (74.45, 34.35), (75.3, 34.55), (76.15, 34.65), (76.85, 35.05). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (38.05, 49.95), (37.6, 48.95), (37.0, 48.35), (36.95, 47.7), (37.35, 47.05). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status: a dash-dot Line of Control and dashed Crimea and Donetsk/Luhansk claim lines; the map caption lists each in-frame line by name. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap canonical-JSON SHA-256 5ed87dae679ccd7b3a292163532fef9d6d7968f50c62ff87cfcf9077663fc27d (course boundary specification). Historical events named in the boundary note are documented in UN General Assembly resolution 68/262 (27 March 2014, Crimea) and resolution ES-11/4 (12 October 2022, Donetsk, Kherson, Luhansk and Zaporizhzhia). The absence of a separate line for Kherson and Zaporizhzhia does not distinguish their claim status from Donetsk and Luhansk: all four oblasts were claimed in the same September 2022 acts, lie inside Ukraine's recognised boundary and take its fill; the Donbas line is the registry's schematic separation for Donetsk/Luhansk only and must not be read as a ranking of claims.",
      "vintage": "Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022; basemap identified by SHA-256 in locator"
     },
     {
@@ -3583,7 +3583,7 @@
        "bullets": [
         "World-city connectivity bids up housing and polarizes service work, so gains must be weighed against housing access, job quality and shock exposure for residents.",
         "Singapore manages this through public housing and state land control; Dubai through migrant labour regimes and freehold zones; São Paulo and Johannesburg through stark spatial segregation inherited and renewed.",
-        "Dependence is the other cost: cities specialized in finance, tourism or headquarters suffer when those sectors contract, as Dubai in 2009 and tourism cities in 2020 showed."
+        "Dependence is the other cost: cities specialized in finance, tourism or headquarters are exposed when those sectors contract."
        ],
        "sourceRefs": [
         "sassen2001",
@@ -3662,7 +3662,7 @@
     },
     {
      "heading": "Gig and platform work: new form, old questions",
-     "body": "Platforms mediate delivery, ride-hailing, care and online freelancing from Lagos to London, classifying workers as independent contractors while controlling prices, allocation and discipline through algorithms. Geographically, platforms need dense demand, smartphone and payment infrastructure, and a supply of workers with vehicles or skills but few alternatives; they therefore flourish in large cities of every income level and extract commissions to headquarters elsewhere. Evidence on earnings must start from gross trip payments, deduct monetary costs such as fuel and vehicle depreciation, and divide by total working time including waiting time; injury risk, borne by the rider, belongs in the assessment too. Regulation diverges: some jurisdictions reclassify riders as employees, others create intermediate categories, and enforcement varies. The analytic continuity matters: piece rates, subcontracting and putting-out systems long predate apps; what is new is algorithmic management at scale and data extraction.",
+     "body": "Platforms mediate delivery, ride-hailing, care and online freelancing from Lagos to London, classifying workers as independent contractors in some platform types and jurisdictions, a classification other jurisdictions contest or reverse while controlling prices, allocation and discipline through algorithms. Geographically, platforms need dense demand, smartphone and payment infrastructure, and a supply of workers with vehicles or skills but few alternatives; they therefore flourish in large cities of every income level and extract commissions to headquarters elsewhere. Evidence on earnings must start from gross trip payments, deduct monetary costs such as fuel and vehicle depreciation, and divide by total working time including waiting time; injury risk, borne by the rider, belongs in the assessment too. Regulation diverges: some jurisdictions reclassify riders as employees, others create intermediate categories, and enforcement varies. The analytic continuity matters: piece rates, subcontracting and putting-out systems long predate apps; what is new is algorithmic management at scale and data extraction.",
      "sourceRefs": [
       "ilo-platform-work-2021",
       "coe2020"
@@ -3693,7 +3693,7 @@
     },
     {
      "heading": "Evidence, limits and measuring work that hides",
-     "body": "A labour survey can miss workers whose jobs fall outside the sampling frame or the survey definition of employment. Household surveys undercount seasonal migrants, live-in domestic workers, children and people in informal settlements; establishment surveys miss unregistered firms entirely. Platform companies hold detailed earnings and hours data but release selectively, so independent rider surveys and regulatory disclosure battles shape what is known. Time-use surveys that would value unpaid care are infrequent and absent in many countries, biasing policy toward paid employment alone. ILO harmonization improves comparability but cannot erase definition differences in what counts as employment, informality or even work. Qualitative evidence — worker diaries, association records, court cases — often reveals mechanisms, such as debt tying home-based workers to intermediaries in Delhi or recruitment fees binding Gulf migrants, that surveys miss. Combine ILO magnitudes with stated uncertainty, gender and migration disaggregation, and place-based evidence on protection, workspace and organizing rights.\n\nDisaggregation changes conclusions at every step: the sex gap in informal employment varies in direction and size between regions, so a global figure does not describe a named place. Platform work likewise splits between high-earning online freelancers in Nairobi or Manila and low-earning delivery riders in the same cities, so averages mislead. Wage data must be paired with hours, payment regularity, injury and social-protection coverage before job quality can be judged. Organizing evidence adds the final layer: where associations, unions or legal reforms have raised floors, as with domestic-worker legislation in several Latin American and Asian states, outcomes differ from places with identical informality shares. Labour geography is therefore comparative in institutions and place, not only in percentages.",
+     "body": "A labour survey can miss workers whose jobs fall outside the sampling frame or the survey definition of employment. Household surveys undercount seasonal migrants, live-in domestic workers, children and people in informal settlements; establishment surveys built on business registers miss firms absent from those registers. Platform companies hold detailed earnings and hours data but release selectively, so independent rider surveys and regulatory disclosure battles shape what is known. Time-use surveys that would value unpaid care are infrequent and absent in many countries, biasing policy toward paid employment alone. ILO harmonization improves comparability but cannot erase definition differences in what counts as employment, informality or even work. Qualitative evidence — worker diaries, association records, court cases — often reveals mechanisms, such as debt tying home-based workers to intermediaries in Delhi or recruitment fees binding Gulf migrants, that surveys miss. Combine ILO magnitudes with stated uncertainty, gender and migration disaggregation, and place-based evidence on protection, workspace and organizing rights.\n\nDisaggregation changes conclusions at every step: the sex gap in informal employment varies in direction and size between regions, so a global figure does not describe a named place. Platform work likewise splits between high-earning online freelancers in Nairobi or Manila and low-earning delivery riders in the same cities, so averages mislead. Wage data must be paired with hours, payment regularity, injury and social-protection coverage before job quality can be judged. Organizing evidence adds the final layer: where associations, unions or legal reforms have raised floors, as with domestic-worker legislation in several Latin American and Asian states, outcomes differ from places with identical informality shares. Labour geography is therefore comparative in institutions and place, not only in percentages.",
      "sourceRefs": [
       "ilo2024",
       "chen2012",
@@ -3807,7 +3807,7 @@
      "license": "Natural Earth public domain (base geometry). Course-drawn schematic overlay including claim and control lines, hatching and Crimea fill override is original course work.",
      "attribution": "Made with Natural Earth (public domain). The course supplies the schematic claim and control lines, hatching and Crimea fill override. Case selection by the course.",
      "projection": "Equal Earth (equal-area), centred on 10°E",
-     "normalization": "Countries locate the examples. No quantity is encoded. Marker positions are approximate. Qatar — average of the vertices of each largest basemap polygon.",
+     "normalization": "Countries locate the examples. No quantity is encoded. Marker positions are approximate. Qatar — centre of its largest basemap ring (circular-mean longitude, mean latitude).",
      "classBreaks": "Location highlights without thematic classes.",
      "claim": "Cases span West and East Africa, South Asia, the Gulf and Latin America.",
      "highlightRegions": [
@@ -3905,15 +3905,15 @@
    ],
    "quiz": [
     {
-     "question": "A delivery rider is classified as an independent contractor, the app sets prices and discipline, and the rider has no employer social-security contributions, paid leave or dismissal protection. Under ILO statistical definitions this job is best described as:",
+     "question": "A delivery rider is labelled an independent contractor, but the statistical assessment establishes dependent employment: the platform sets prices, allocates work and can deactivate the rider, who has no employer contributions, paid leave or dismissal protection. Under ILO statistical definitions this job is best described as:",
      "options": [
-      "Formal employment with full protection",
-      "Informal sector enterprise ownership",
       "Informal employment in platform form",
+      "Informal sector enterprise ownership",
+      "Formal employment with full protection",
       "Unpaid care work for a household"
      ],
-     "answerIndex": 2,
-     "explanation": "Informal employment is defined by the job lacking social protection and employment benefits in law or practice; contractor label and app control alone do not settle it, the missing protections do.",
+     "answerIndex": 0,
+     "explanation": "The stem establishes dependent employment in substance despite the contractor label, and the missing protections then classify the job as informal employment. Missing benefits alone would not classify a genuinely independent worker; enterprise formality is a separate question.",
      "claimRef": "labour-geographies:defining-informal-work-without-romanticizing-or-dismissing-it",
      "mapRef": null,
      "sourceRefs": [
@@ -4074,7 +4074,7 @@
     {
      "id": "coe2020",
      "citation": "Coe, N.M., Kelly, P.F. and Yeung, H.W.-c. Economic Geography: A Contemporary Introduction, 3rd ed., Wiley-Blackwell, 2020.",
-     "locator": "Ch. 6, cited for this unit's treatment of labour geographies; no chapter title is recorded in this source record.",
+     "locator": "Ch. 6.",
      "vintage": "2020"
     },
     {
@@ -4098,7 +4098,7 @@
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain.",
-     "locator": "De facto country geometry. Join by country name or alias. The course adds schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the mean of the vertices of its largest polygon. Overlay vertices in longitude, latitude order in degrees: kashmir-loc (74.0, 32.9), (74.1, 33.8), (74.0, 34.1), (74.5, 34.6), (76.1, 34.6), (77.0, 35.4). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (36.7, 47.9), (37.0, 48.7), (37.6, 49.0), (38.4, 49.3), (39.0, 49.9). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status (long-dash-dot Line of Control, short-dashed Crimea separation, dotted Donetsk/Luhansk oblast-limit approximation) and each must be labelled in the legend. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap file SHA-256 5610dbc67dd82912be7bb631b06a1398903704308ff0fad647b995e7b25322ed (course boundary specification).",
+     "locator": "De facto country geometry, with course-added schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the centre of its largest basemap ring (circular-mean longitude and mean latitude of that ring's vertices). Overlay vertices in longitude, latitude order in degrees: kashmir-loc (73.85, 33.35), (74.05, 33.95), (74.45, 34.35), (75.3, 34.55), (76.15, 34.65), (76.85, 35.05). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (38.05, 49.95), (37.6, 48.95), (37.0, 48.35), (36.95, 47.7), (37.35, 47.05). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status: a dash-dot Line of Control and dashed Crimea and Donetsk/Luhansk claim lines; the map caption lists each in-frame line by name. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap canonical-JSON SHA-256 5ed87dae679ccd7b3a292163532fef9d6d7968f50c62ff87cfcf9077663fc27d (course boundary specification). Historical events named in the boundary note are documented in UN General Assembly resolution 68/262 (27 March 2014, Crimea) and resolution ES-11/4 (12 October 2022, Donetsk, Kherson, Luhansk and Zaporizhzhia). The absence of a separate line for Kherson and Zaporizhzhia does not distinguish their claim status from Donetsk and Luhansk: all four oblasts were claimed in the same September 2022 acts, lie inside Ukraine's recognised boundary and take its fill; the Donbas line is the registry's schematic separation for Donetsk/Luhansk only and must not be read as a ranking of claims.",
      "vintage": "Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022; basemap identified by SHA-256 in locator"
     },
     {
@@ -4298,7 +4298,7 @@
        "heading": "Evidence, limits and measuring work that hides",
        "bullets": [
         "Check how a survey reaches workers in insecure jobs and use local records to investigate possible gaps.",
-        "Household surveys undercount seasonal migrants, live-in domestic workers, children and people in informal settlements; establishment surveys miss unregistered firms entirely.",
+        "Household surveys undercount seasonal migrants, live-in domestic workers, children and people in informal settlements; establishment surveys built on business registers miss firms absent from those registers.",
         "Platform companies hold detailed earnings and hours data but release selectively, so independent rider surveys and regulatory disclosure battles shape what is known."
        ],
        "sourceRefs": [
@@ -4358,7 +4358,7 @@
     },
     {
      "heading": "Smallholder systems: the global majority of farms",
-     "body": "Family-operated holdings differ in area, tenure, labour arrangements and market access. Define the size threshold and whether the count covers holdings or land before describing the importance of small farms. Lowder and colleagues estimate, from the national farm censuses and surveys available to their study, that farms under two hectares are about 84 percent of all farms, work about 12 percent of farmland and produce about 35 percent of the world's food. Those are study estimates built from observations of different years and national definitions, and the food share depends on how production is measured; quote them with that basis, not as a single-year world census. Punjab and Mekong Delta smallholders intensified with irrigation, fertilizer and high-yielding-variety (HYV) seed under state support; rainfed smallholders in the Sahel and East Africa manage risk through intercropping, livestock, off-farm income and drought-tolerant varieties. Pretty and colleagues document sustainable intensification in African agriculture — agroforestry, conservation agriculture, integrated pest management — raising yields where extension, credit and markets align. Constraints are structural: insecure tenure discourages investment, women farm without equal land or credit rights, and climate variability raises risk. Yield gaps between actual and attainable production reflect these constraints, not farmer ignorance.",
+     "body": "Family-operated holdings differ in area, tenure, labour arrangements and market access. Define the size threshold and whether the count covers holdings or land before describing the importance of small farms. Lowder and colleagues estimate, from the national farm censuses and surveys available to their study, that farms under two hectares are about 84 percent of all farms by count — an area-threshold statistic (Lowder et al., cited here); a family-farm or smallholder classification by management and labour can give a different share, since area, family management and labour organisation are different dimensions, work about 12 percent of farmland and produce about 35 percent of the world's food. Those are study estimates built from observations of different years and national definitions, and the food share depends on how production is measured; quote them with that basis, not as a single-year world census. Punjab and Mekong Delta smallholders intensified with irrigation, fertilizer and high-yielding-variety (HYV) seed under state support; rainfed smallholders in the Sahel and East Africa manage risk through intercropping, livestock, off-farm income and drought-tolerant varieties. Pretty and colleagues document sustainable intensification in African agriculture — agroforestry, conservation agriculture, integrated pest management — raising yields where extension, credit and markets align. Constraints are structural: insecure tenure discourages investment, women farm without equal land or credit rights, and climate variability raises risk. Yield gaps between actual and attainable production reflect these constraints, not farmer ignorance.",
      "sourceRefs": [
       "pretty2011",
       "faostat",
@@ -4509,8 +4509,8 @@
      "title": "Agricultural land share by country, 2023 (highlighted countries shaded)",
      "kind": "choropleth",
      "dataSource": "Natural Earth 110m Admin-0 geometry joined on ISO3 to World Bank World Development Indicators series AG.LND.AGRI.ZS (agricultural land, % of land area; underlying FAO electronic files / FAOSTAT land use), reference year 2023, WDI vintage last updated 2026-12-16, fetched from the World Bank API 2026-12-31. Only the six highlighted countries are shaded.",
-     "license": "Natural Earth public domain (base geometry); data values: World Bank, World Development Indicators, CC BY 4.0 (The World Bank: World Development Indicators: data source as named in attribution); original rendering; course-drawn schematic overlay (dashed claim/control lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
-     "attribution": "Base geometry: Natural Earth (public domain). Data: The World Bank: World Development Indicators: Food and Agriculture Organization of the United Nations (series AG.LND.AGRI.ZS), CC BY 4.0. Made with Natural Earth (public domain). The course supplies the schematic claim and control lines, hatching and Crimea fill override.",
+     "license": "Natural Earth public domain (base geometry); data values: World Bank, World Development Indicators, CC BY 4.0 (The World Bank: World Development Indicators: data source as named in attribution); original rendering; course-drawn schematic overlay (dash-dot Line of Control, dashed claim lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
+     "attribution": "Data: The World Bank: World Development Indicators: Food and Agriculture Organization of the United Nations (series AG.LND.AGRI.ZS), CC BY 4.0. Made with Natural Earth (public domain). The course supplies the schematic claim and control lines, hatching and Crimea fill override.",
      "projection": "Equal Earth (equal-area), centred on 10°E",
      "normalization": "Agricultural land (arable, permanent crops and permanent pasture) as a percentage of land area, 2023; a share, never a raw count. Values rounded to one decimal place.",
      "classBreaks": "Fixed reading classes: under 30, 30 to under 45, 45 to under 60, 60 percent and over. Rendered fill opacity is continuous (darker means larger); the fixed classes are reading classes, each class includes its lower bound and excludes its upper bound except the top class, which is open-ended. Unhighlighted countries are outside the labelled comparison and are unshaded for that reason; a highlighted country with no observation is labelled no data, never zero. Direct labels carry the values, so identification does not rest on colour alone.",
@@ -4666,12 +4666,12 @@
     {
      "question": "Smallholder yield gaps in rainfed Africa mainly reflect:",
      "options": [
-      "Credit, tenure, water and risk constraints",
       "Excess irrigation and fertilizer use",
+      "Credit, tenure, water and risk constraints",
       "Farmers' ignorance of modern methods",
       "Distance from coastal export ports"
      ],
-     "answerIndex": 0,
+     "answerIndex": 1,
      "explanation": "Structural constraints, not knowledge alone, limit yields.",
      "claimRef": "agricultural-systems-land-use:smallholder-systems-the-global-majority-of-farms",
      "mapRef": null,
@@ -4837,7 +4837,7 @@
     {
      "id": "woods2011",
      "citation": "Woods, M. Rural. Routledge (Key Ideas in Geography), 2011; and Rural Geography, Sage, 2005.",
-     "locator": "Rural restructuring concepts; advanced-economy centred, supplemented by FAO and peer literature for smallholder/pastoralist systems.",
+     "locator": "Rural restructuring concepts, with an advanced-economy centre of gravity; smallholder and pastoralist systems are covered through the FAO and peer-reviewed sources cited alongside it.",
      "vintage": "2011 / 2005"
     },
     {
@@ -4849,7 +4849,7 @@
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain.",
-     "locator": "De facto country geometry. Join by country name or alias. The course adds schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the mean of the vertices of its largest polygon. Overlay vertices in longitude, latitude order in degrees: kashmir-loc (74.0, 32.9), (74.1, 33.8), (74.0, 34.1), (74.5, 34.6), (76.1, 34.6), (77.0, 35.4). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (36.7, 47.9), (37.0, 48.7), (37.6, 49.0), (38.4, 49.3), (39.0, 49.9). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status (long-dash-dot Line of Control, short-dashed Crimea separation, dotted Donetsk/Luhansk oblast-limit approximation) and each must be labelled in the legend. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap file SHA-256 5610dbc67dd82912be7bb631b06a1398903704308ff0fad647b995e7b25322ed (course boundary specification).",
+     "locator": "De facto country geometry, with course-added schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the centre of its largest basemap ring (circular-mean longitude and mean latitude of that ring's vertices). Overlay vertices in longitude, latitude order in degrees: kashmir-loc (73.85, 33.35), (74.05, 33.95), (74.45, 34.35), (75.3, 34.55), (76.15, 34.65), (76.85, 35.05). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (38.05, 49.95), (37.6, 48.95), (37.0, 48.35), (36.95, 47.7), (37.35, 47.05). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status: a dash-dot Line of Control and dashed Crimea and Donetsk/Luhansk claim lines; the map caption lists each in-frame line by name. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap canonical-JSON SHA-256 5ed87dae679ccd7b3a292163532fef9d6d7968f50c62ff87cfcf9077663fc27d (course boundary specification). Historical events named in the boundary note are documented in UN General Assembly resolution 68/262 (27 March 2014, Crimea) and resolution ES-11/4 (12 October 2022, Donetsk, Kherson, Luhansk and Zaporizhzhia). The absence of a separate line for Kherson and Zaporizhzhia does not distinguish their claim status from Donetsk and Luhansk: all four oblasts were claimed in the same September 2022 acts, lie inside Ukraine's recognised boundary and take its fill; the Donbas line is the registry's schematic separation for Donetsk/Luhansk only and must not be read as a ranking of claims.",
      "vintage": "Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022; basemap identified by SHA-256 in locator"
     },
     {
@@ -5098,11 +5098,12 @@
    "study": [
     {
      "heading": "Four dimensions: availability, access, utilization, stability",
-     "body": "Availability is food supply from production, stocks and trade. Access is whether households can obtain it, through income, prices, transport and social entitlements; Sen showed that famines can occur without a large fall in food supply, when people lose the means to obtain it; war and blockade can cut supply and access together. Utilization covers nutrition, health, water and sanitation: diarrhoeal illness can impair nutrient absorption and increase nutrient losses, so food eaten is not all food used. Stability is resilience over time to drought, price and conflict shocks. Import-dependent states — Gulf countries, Caribbean islands, Singapore — secure availability through trade and reserves, exposing access to shipping and price risk; landlocked Sahelian regions face production and transport risk together. Policy that raises production without incomes, roads, storage or safety nets repeatedly fails the access test, which is why food security is a systems concept, not a harvest statistic.",
+     "body": "Availability is food supply from production, stocks and trade. Access is whether households can obtain it, through income, prices, transport and social entitlements; Sen showed that famines can occur without a large fall in food supply, when people lose the means to obtain it; war and blockade can cut supply and access together. Utilization covers nutrition, health, water and sanitation: diarrhoeal illness can impair nutrient absorption and increase nutrient losses (WHO diarrhoeal-disease guidance, cited in this unit), so food eaten is not all food used. Stability is resilience over time to drought, price and conflict shocks. Import-dependent states — Gulf countries, Caribbean islands, Singapore — secure availability through trade and reserves, exposing access to shipping and price risk; landlocked Sahelian regions face production and transport risk together. Policy that raises production without incomes, roads, storage or safety nets repeatedly fails the access test, which is why food security is a systems concept, not a harvest statistic.",
      "sourceRefs": [
       "fao-sofi2024",
       "clapp2020",
-      "sen-1981"
+      "sen-1981",
+      "who-diarrhoeal-disease"
      ],
      "takeaway": "Availability, access, utilization and stability fail independently, so production gains without incomes, roads, storage or safety nets fail the access test."
     },
@@ -5235,11 +5236,11 @@
    "maps": [
     {
      "id": "food-undernourishment",
-     "title": "Undernourishment in five countries, three-year averages labelled 2024",
+     "title": "Undernourishment in five countries, three-year averages labelled by their end year (2024) — always report the component years of the averaging window from the series metadata alongside the label, since a three-year average is not a single-year observation",
      "kind": "choropleth",
      "dataSource": "Natural Earth 110m country polygons joined on ISO3 to World Bank World Development Indicators series SN.ITK.DEFC.ZS (prevalence of undernourishment, % of population; underlying source FAO), reference year 2024, WDI vintage last updated 2026-12-16. No Yemen value is available for the selected 2024 label in this extract and is highlighted but unshaded (no data, not zero).",
-     "license": "Natural Earth public domain (base geometry); data values: World Bank, World Development Indicators, CC BY 4.0; original rendering; course-drawn schematic overlay (dashed claim/control lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
-     "attribution": "Base geometry: Natural Earth (public domain). Data: The World Bank: World Development Indicators: Food and Agriculture Organization of the United Nations (series SN.ITK.DEFC.ZS), CC BY 4.0. Made with Natural Earth (public domain). The course supplies the schematic claim and control lines, hatching and Crimea fill override.",
+     "license": "Natural Earth public domain (base geometry); data values: World Bank, World Development Indicators, CC BY 4.0; original rendering; course-drawn schematic overlay (dash-dot Line of Control, dashed claim lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
+     "attribution": "Data: The World Bank: World Development Indicators: Food and Agriculture Organization of the United Nations (series SN.ITK.DEFC.ZS), CC BY 4.0. Made with Natural Earth (public domain). The course supplies the schematic claim and control lines, hatching and Crimea fill override.",
      "projection": "Equal Earth (equal-area), centred on 10°E",
      "normalization": "Modelled share of residents whose habitual dietary energy intake falls below requirements. The WDI year 2024 labels a three-year moving average.",
      "classBreaks": "Continuous shading: darker means a larger share; no discrete classes are drawn. Values are read from the direct labels. A highlighted country with no observation is labelled no data, never zero.",
@@ -5443,12 +5444,12 @@
     {
      "question": "Dense informal markets but unaffordable food in a poor city show:",
      "options": [
-      "Physical access without economic access",
-      "Adequate income but few retail outlets",
       "A breakdown in transport to local shops",
+      "Adequate income but few retail outlets",
+      "Physical access without economic access",
       "Poor utilisation despite adequate diets"
      ],
-     "answerIndex": 0,
+     "answerIndex": 2,
      "explanation": "Proximity does not guarantee affordability or diet quality.",
      "claimRef": "food-systems-security:food-deserts-food-oases-and-retail-geography",
      "mapRef": null,
@@ -5592,7 +5593,7 @@
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain.",
-     "locator": "De facto country geometry. Join by country name or alias. The course adds schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the mean of the vertices of its largest polygon. Overlay vertices in longitude, latitude order in degrees: kashmir-loc (74.0, 32.9), (74.1, 33.8), (74.0, 34.1), (74.5, 34.6), (76.1, 34.6), (77.0, 35.4). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (36.7, 47.9), (37.0, 48.7), (37.6, 49.0), (38.4, 49.3), (39.0, 49.9). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status (long-dash-dot Line of Control, short-dashed Crimea separation, dotted Donetsk/Luhansk oblast-limit approximation) and each must be labelled in the legend. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap file SHA-256 5610dbc67dd82912be7bb631b06a1398903704308ff0fad647b995e7b25322ed (course boundary specification).",
+     "locator": "De facto country geometry, with course-added schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the centre of its largest basemap ring (circular-mean longitude and mean latitude of that ring's vertices). Overlay vertices in longitude, latitude order in degrees: kashmir-loc (73.85, 33.35), (74.05, 33.95), (74.45, 34.35), (75.3, 34.55), (76.15, 34.65), (76.85, 35.05). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (38.05, 49.95), (37.6, 48.95), (37.0, 48.35), (36.95, 47.7), (37.35, 47.05). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status: a dash-dot Line of Control and dashed Crimea and Donetsk/Luhansk claim lines; the map caption lists each in-frame line by name. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap canonical-JSON SHA-256 5ed87dae679ccd7b3a292163532fef9d6d7968f50c62ff87cfcf9077663fc27d (course boundary specification). Historical events named in the boundary note are documented in UN General Assembly resolution 68/262 (27 March 2014, Crimea) and resolution ES-11/4 (12 October 2022, Donetsk, Kherson, Luhansk and Zaporizhzhia). The absence of a separate line for Kherson and Zaporizhzhia does not distinguish their claim status from Donetsk and Luhansk: all four oblasts were claimed in the same September 2022 acts, lie inside Ukraine's recognised boundary and take its fill; the Donbas line is the registry's schematic separation for Donetsk/Luhansk only and must not be read as a ranking of claims.",
      "vintage": "Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022; basemap identified by SHA-256 in locator"
     },
     {
@@ -5618,6 +5619,12 @@
      "citation": "FAO, IFAD, UNICEF, WFP and WHO. The State of Food Security and Nutrition in the World 2026. FAO, Rome, 2026.",
      "locator": "Global undernourishment (central estimate and range) and food insecurity (FIES) for 2025; numbers for Africa and Asia.",
      "vintage": "2026 edition, estimates for 2025"
+    },
+    {
+     "id": "who-diarrhoeal-disease",
+     "citation": "World Health Organization. “Diarrhoeal disease.” Fact sheet.",
+     "locator": "Diarrhoea causes loss of water and electrolytes and, especially when persistent, malnutrition through reduced nutrient absorption and increased nutrient losses.",
+     "vintage": "fact sheet, updated periodically"
     }
    ],
    "commonErrors": [
@@ -5721,7 +5728,7 @@
        "heading": "Four dimensions: availability, access, utilization, stability",
        "bullets": [
         "Availability, access, utilization and stability fail independently, so production gains without incomes, roads, storage or safety nets fail the access test.",
-        "Utilization covers nutrition, health, water and sanitation: diarrhoeal illness can impair nutrient absorption and increase nutrient losses, so food eaten is not all food used."
+        "Utilization covers nutrition, health, water and sanitation: diarrhoeal illness can impair nutrient absorption and increase nutrient losses (WHO diarrhoeal-disease guidance, cited in this unit), so food eaten is not all food used."
        ],
        "sourceRefs": [
         "fao-sofi2024",
@@ -6128,12 +6135,12 @@
     {
      "question": "Lithium from the Atacama salars supplies low-carbon technology. Which local effect must be assessed at the extraction site?",
      "options": [
-      "Battery recycling rates in vehicle markets",
       "Water use and effects on nearby communities",
+      "Battery recycling rates in vehicle markets",
       "Exchange-rate gains for vehicle makers",
       "Grid capacity near battery factories"
      ],
-     "answerIndex": 1,
+     "answerIndex": 0,
      "explanation": "Transition minerals carry local environmental and rights costs.",
      "claimRef": "resource-energy-geographies:transition-minerals-and-the-new-extraction-geography",
      "sourceRefs": [
@@ -6310,7 +6317,7 @@
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain.",
-     "locator": "De facto country geometry. Join by country name or alias. The course adds schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the mean of the vertices of its largest polygon. Overlay vertices in longitude, latitude order in degrees: kashmir-loc (74.0, 32.9), (74.1, 33.8), (74.0, 34.1), (74.5, 34.6), (76.1, 34.6), (77.0, 35.4). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (36.7, 47.9), (37.0, 48.7), (37.6, 49.0), (38.4, 49.3), (39.0, 49.9). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status (long-dash-dot Line of Control, short-dashed Crimea separation, dotted Donetsk/Luhansk oblast-limit approximation) and each must be labelled in the legend. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap file SHA-256 5610dbc67dd82912be7bb631b06a1398903704308ff0fad647b995e7b25322ed (course boundary specification).",
+     "locator": "De facto country geometry, with course-added schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the centre of its largest basemap ring (circular-mean longitude and mean latitude of that ring's vertices). Overlay vertices in longitude, latitude order in degrees: kashmir-loc (73.85, 33.35), (74.05, 33.95), (74.45, 34.35), (75.3, 34.55), (76.15, 34.65), (76.85, 35.05). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (38.05, 49.95), (37.6, 48.95), (37.0, 48.35), (36.95, 47.7), (37.35, 47.05). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status: a dash-dot Line of Control and dashed Crimea and Donetsk/Luhansk claim lines; the map caption lists each in-frame line by name. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap canonical-JSON SHA-256 5ed87dae679ccd7b3a292163532fef9d6d7968f50c62ff87cfcf9077663fc27d (course boundary specification). Historical events named in the boundary note are documented in UN General Assembly resolution 68/262 (27 March 2014, Crimea) and resolution ES-11/4 (12 October 2022, Donetsk, Kherson, Luhansk and Zaporizhzhia). The absence of a separate line for Kherson and Zaporizhzhia does not distinguish their claim status from Donetsk and Luhansk: all four oblasts were claimed in the same September 2022 acts, lie inside Ukraine's recognised boundary and take its fill; the Donbas line is the registry's schematic separation for Donetsk/Luhansk only and must not be read as a ranking of claims.",
      "vintage": "Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022; basemap identified by SHA-256 in locator"
     },
     {

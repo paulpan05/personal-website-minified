@@ -8,7 +8,7 @@
   "hoursNormal": 32,
   "hoursAccelerated": 10.4,
   "acceleratedNote": "Accelerated subset = units 1, 2, 4, 6 at reduced depth (0.65x their Normal hours, 2.6h each), totalling 10.4h (32.5% of the 32h Normal section); units outside the subset are not in the accelerated path.",
-  "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, basemap file identified by SHA-256 in the source record), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Schematic lines, drawn for this course and not taken from a separate geometry dataset, use a different style for each status, and the legend must label each style by name: a long-dashed line marks the Kashmir Line of Control (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line); a short-dashed line separates Crimea (Russia announced its annexation in 2014, a status Ukraine rejects) inside Ukraine's recognised boundary; and a dotted line approximates the western and northern administrative limits of Donetsk and Luhansk oblasts (Russia claimed their annexation in September 2022, a status Ukraine rejects). These are selected separations, not an exhaustive inventory of claims: Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022 and likewise rejected by Ukraine, have no separate line drawn, and the absence of a line does not mean the absence of a claim. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position."
+  "boundaryPolicy": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, geometry reproduced from that commit), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Schematic lines drawn for this course, not taken from a separate geometry dataset, mark the Kashmir Line of Control with a dash-dot line (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary with dashed claim lines; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed or dash-dot lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position."
  },
  "units": [
   {
@@ -155,8 +155,8 @@
      "title": "Population density in seven labelled countries, 2024 (people per km² of land, log-scaled shading)",
      "kind": "choropleth",
      "dataSource": "Natural Earth 110m base, joined on country name as labelled; UN DESA WPP 2024 population divided by land area (inland water excluded), 2024 medium-variant projection",
-     "license": "Natural Earth public domain (base geometry); original chart/diagram of cited published values — no agency artwork or bulk dataset reproduced; course-drawn schematic overlay (dashed claim/control lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
-     "attribution": "Base geometry: Natural Earth (public domain). Data: UN DESA Population Division. World Population Prospects 2024: Summary of Results and database (estimates 1950–2023, projections to 2100; built from censuses, vital registration and surveys, modelled where registration is weak). Made with Natural Earth (public domain). The course supplies the schematic claim and control lines, hatching and Crimea fill override.",
+     "license": "Natural Earth public domain (base geometry); original chart/diagram of cited published values — no agency artwork or bulk dataset reproduced; course-drawn schematic overlay (dash-dot Line of Control, dashed claim lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
+     "attribution": "Data: UN DESA Population Division. World Population Prospects 2024: Summary of Results and database (estimates 1950–2023, projections to 2100; built from censuses, vital registration and surveys, modelled where registration is weak). Made with Natural Earth (public domain). The course supplies the schematic claim and control lines, hatching and Crimea fill override.",
      "projection": "Equal Earth (equal-area), centred on 10°E",
      "normalization": "People per km² of land area for every country shown; total area including inland water would give lower figures, notably for Bangladesh and the Netherlands. Shading is log-scaled because the values are highly skewed.",
      "classBreaks": "Continuous log-scaled shading: darker means denser; no discrete classes are drawn. Values are read from the direct labels. Unhighlighted countries are outside the labelled comparison; a missing value would be labelled no data, never zero.",
@@ -226,8 +226,8 @@
      "title": "Population of seven labelled countries, 2024 (proportional symbols)",
      "kind": "diagram",
      "dataSource": "Natural Earth 110m base; UN DESA WPP 2024 population, 2024 medium-variant projection",
-     "license": "Natural Earth public domain (base geometry); original chart/diagram of cited published values — no agency artwork or bulk dataset reproduced; course-drawn schematic overlay (dashed claim/control lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
-     "attribution": "Base geometry: Natural Earth (public domain). Data: UN DESA Population Division. World Population Prospects 2024: Summary of Results and database (estimates 1950–2023, projections to 2100; built from censuses, vital registration and surveys, modelled where registration is weak). Made with Natural Earth (public domain). The course supplies the schematic claim and control lines, hatching and Crimea fill override.",
+     "license": "Natural Earth public domain (base geometry); original chart/diagram of cited published values — no agency artwork or bulk dataset reproduced; course-drawn schematic overlay (dash-dot Line of Control, dashed claim lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
+     "attribution": "Data: UN DESA Population Division. World Population Prospects 2024: Summary of Results and database (estimates 1950–2023, projections to 2100; built from censuses, vital registration and surveys, modelled where registration is weak). Made with Natural Earth (public domain). The course supplies the schematic claim and control lines, hatching and Crimea fill override.",
      "projection": "Schematic diagram — no geographic projection",
      "normalization": "Proportional symbols: circle area is proportional to the population count. Territory is not rescaled, so this is a companion to the cartogram idea in the text, not a cartogram.",
      "classBreaks": "Continuous scaling, no classes; values are read from the direct labels.",
@@ -386,11 +386,11 @@
      "question": "Egypt's modest national density mainly reflects:",
      "options": [
       "Emigration of working-age Egyptians abroad",
-      "A denominator dominated by near-empty desert",
+      "Undercounting of Cairo's informal districts",
       "Low fertility across the Nile valley and delta",
-      "Undercounting of Cairo's informal districts"
+      "A denominator dominated by near-empty desert"
      ],
-     "answerIndex": 1,
+     "answerIndex": 3,
      "explanation": "Nearly all Egyptians live in the valley/delta; the desert denominator dilutes the average.",
      "claimRef": "population-distribution-density:why-national-averages-mislead-egypt-and-mongolia",
      "mapRef": null,
@@ -544,7 +544,7 @@
     {
      "id": "weeks-2020",
      "citation": "Weeks, J.R. Population: An Introduction to Concepts and Issues, 13th ed., Cengage, 2020 (©2021).",
-     "locator": "Ch. 2, cited for this unit's treatment of population distribution density; no chapter title is recorded in this source record.",
+     "locator": "Ch. 2.",
      "vintage": "2020"
     },
     {
@@ -574,7 +574,7 @@
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain.",
-     "locator": "De facto country geometry. Join by country name or alias. The course adds schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the mean of the vertices of its largest polygon. Overlay vertices in longitude, latitude order in degrees: kashmir-loc (74.0, 32.9), (74.1, 33.8), (74.0, 34.1), (74.5, 34.6), (76.1, 34.6), (77.0, 35.4). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (36.7, 47.9), (37.0, 48.7), (37.6, 49.0), (38.4, 49.3), (39.0, 49.9). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status (long-dash-dot Line of Control, short-dashed Crimea separation, dotted Donetsk/Luhansk oblast-limit approximation) and each must be labelled in the legend. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap file SHA-256 5610dbc67dd82912be7bb631b06a1398903704308ff0fad647b995e7b25322ed (course boundary specification).",
+     "locator": "De facto country geometry, with course-added schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the centre of its largest basemap ring (circular-mean longitude and mean latitude of that ring's vertices). Overlay vertices in longitude, latitude order in degrees: kashmir-loc (73.85, 33.35), (74.05, 33.95), (74.45, 34.35), (75.3, 34.55), (76.15, 34.65), (76.85, 35.05). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (38.05, 49.95), (37.6, 48.95), (37.0, 48.35), (36.95, 47.7), (37.35, 47.05). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status: a dash-dot Line of Control and dashed Crimea and Donetsk/Luhansk claim lines; the map caption lists each in-frame line by name. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap canonical-JSON SHA-256 5ed87dae679ccd7b3a292163532fef9d6d7968f50c62ff87cfcf9077663fc27d (course boundary specification). Historical events named in the boundary note are documented in UN General Assembly resolution 68/262 (27 March 2014, Crimea) and resolution ES-11/4 (12 October 2022, Donetsk, Kherson, Luhansk and Zaporizhzhia). The absence of a separate line for Kherson and Zaporizhzhia does not distinguish their claim status from Donetsk and Luhansk: all four oblasts were claimed in the same September 2022 acts, lie inside Ukraine's recognised boundary and take its fill; the Donbas line is the registry's schematic separation for Donetsk/Luhansk only and must not be read as a ranking of claims.",
      "vintage": "Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022; basemap identified by SHA-256 in locator"
     }
    ],
@@ -833,8 +833,8 @@
      "title": "Total fertility rate in seven labelled countries, 2024 (births per woman)",
      "kind": "choropleth",
      "dataSource": "Natural Earth 110m base, joined on country name as labelled; UN DESA WPP 2024 total fertility rate, 2024 medium-variant projection",
-     "license": "Natural Earth public domain (base geometry); original chart/diagram of cited published values — no agency artwork or bulk dataset reproduced; course-drawn schematic overlay (dashed claim/control lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
-     "attribution": "Base geometry: Natural Earth (public domain). Data: UN DESA Population Division. World Population Prospects 2024: Summary of Results and database (estimates 1950–2023, projections to 2100; built from censuses, vital registration and surveys, modelled where registration is weak). Made with Natural Earth (public domain). The course supplies the schematic claim and control lines, hatching and Crimea fill override.",
+     "license": "Natural Earth public domain (base geometry); original chart/diagram of cited published values — no agency artwork or bulk dataset reproduced; course-drawn schematic overlay (dash-dot Line of Control, dashed claim lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
+     "attribution": "Data: UN DESA Population Division. World Population Prospects 2024: Summary of Results and database (estimates 1950–2023, projections to 2100; built from censuses, vital registration and surveys, modelled where registration is weak). Made with Natural Earth (public domain). The course supplies the schematic claim and control lines, hatching and Crimea fill override.",
      "projection": "Equal Earth (equal-area), centred on 10°E",
      "normalization": "births per woman (period TFR)",
      "classBreaks": "Continuous shading: darker means higher fertility; no discrete classes are drawn. Reading thresholds are 1.4 (ultra-low) and about 2.1 (replacement at low mortality), applied to the direct labels. Unhighlighted countries are outside the labelled comparison; a missing value would be labelled no data, never zero.",
@@ -1010,10 +1010,10 @@
      "options": [
       "A sudden rise in recorded child mortality rates",
       "Emigration of women of reproductive age",
-      "Postponement shifting births to later ages",
-      "A change in census residence definitions"
+      "A change in census residence definitions",
+      "Postponement shifting births to later ages"
      ],
-     "answerIndex": 2,
+     "answerIndex": 3,
      "explanation": "Tempo effects depress period TFR when timing shifts, without completed size changing.",
      "claimRef": "fertility-transitions-measurement:tempo-postponement-and-the-recuperation-question",
      "mapRef": null,
@@ -1181,7 +1181,7 @@
     {
      "id": "weeks-2020",
      "citation": "Weeks, J.R. Population: An Introduction to Concepts and Issues, 13th ed., Cengage, 2020 (©2021).",
-     "locator": "Ch. 5, cited for this unit's treatment of fertility transitions measurement; no chapter title is recorded in this source record.",
+     "locator": "Ch. 5.",
      "vintage": "2020"
     },
     {
@@ -1205,7 +1205,7 @@
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain.",
-     "locator": "De facto country geometry. Join by country name or alias. The course adds schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the mean of the vertices of its largest polygon. Overlay vertices in longitude, latitude order in degrees: kashmir-loc (74.0, 32.9), (74.1, 33.8), (74.0, 34.1), (74.5, 34.6), (76.1, 34.6), (77.0, 35.4). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (36.7, 47.9), (37.0, 48.7), (37.6, 49.0), (38.4, 49.3), (39.0, 49.9). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status (long-dash-dot Line of Control, short-dashed Crimea separation, dotted Donetsk/Luhansk oblast-limit approximation) and each must be labelled in the legend. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap file SHA-256 5610dbc67dd82912be7bb631b06a1398903704308ff0fad647b995e7b25322ed (course boundary specification).",
+     "locator": "De facto country geometry, with course-added schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the centre of its largest basemap ring (circular-mean longitude and mean latitude of that ring's vertices). Overlay vertices in longitude, latitude order in degrees: kashmir-loc (73.85, 33.35), (74.05, 33.95), (74.45, 34.35), (75.3, 34.55), (76.15, 34.65), (76.85, 35.05). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (38.05, 49.95), (37.6, 48.95), (37.0, 48.35), (36.95, 47.7), (37.35, 47.05). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status: a dash-dot Line of Control and dashed Crimea and Donetsk/Luhansk claim lines; the map caption lists each in-frame line by name. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap canonical-JSON SHA-256 5ed87dae679ccd7b3a292163532fef9d6d7968f50c62ff87cfcf9077663fc27d (course boundary specification). Historical events named in the boundary note are documented in UN General Assembly resolution 68/262 (27 March 2014, Crimea) and resolution ES-11/4 (12 October 2022, Donetsk, Kherson, Luhansk and Zaporizhzhia). The absence of a separate line for Kherson and Zaporizhzhia does not distinguish their claim status from Donetsk and Luhansk: all four oblasts were claimed in the same September 2022 acts, lie inside Ukraine's recognised boundary and take its fill; the Donbas line is the registry's schematic separation for Donetsk/Luhansk only and must not be read as a ranking of claims.",
      "vintage": "Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022; basemap identified by SHA-256 in locator"
     },
     {
@@ -1471,8 +1471,8 @@
      "title": "Life expectancy at birth in six labelled countries, 2024 (years)",
      "kind": "choropleth",
      "dataSource": "Natural Earth 110m base, joined on country name as labelled; UN DESA WPP 2024 life expectancy at birth, 2024 medium-variant projection",
-     "license": "Natural Earth public domain (base geometry); original chart/diagram of cited published values — no agency artwork or bulk dataset reproduced; course-drawn schematic overlay (dashed claim/control lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
-     "attribution": "Base geometry: Natural Earth (public domain). Data: UN DESA Population Division. World Population Prospects 2024: Summary of Results and database (estimates 1950–2023, projections to 2100; built from censuses, vital registration and surveys, modelled where registration is weak). Made with Natural Earth (public domain). The course supplies the schematic claim and control lines, hatching and Crimea fill override.",
+     "license": "Natural Earth public domain (base geometry); original chart/diagram of cited published values — no agency artwork or bulk dataset reproduced; course-drawn schematic overlay (dash-dot Line of Control, dashed claim lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
+     "attribution": "Data: UN DESA Population Division. World Population Prospects 2024: Summary of Results and database (estimates 1950–2023, projections to 2100; built from censuses, vital registration and surveys, modelled where registration is weak). Made with Natural Earth (public domain). The course supplies the schematic claim and control lines, hatching and Crimea fill override.",
      "projection": "Equal Earth (equal-area), centred on 10°E",
      "normalization": "years of life expectancy at birth (period)",
      "classBreaks": "Continuous shading: darker means longer life expectancy; no discrete classes are drawn. Values are read from the direct labels. Unhighlighted countries are outside the labelled comparison; a missing value would be labelled no data, never zero.",
@@ -1817,7 +1817,7 @@
     {
      "id": "weeks-2020",
      "citation": "Weeks, J.R. Population: An Introduction to Concepts and Issues, 13th ed., Cengage, 2020 (©2021).",
-     "locator": "Ch. 4, cited for this unit's treatment of mortality life expectancy; no chapter title is recorded in this source record.",
+     "locator": "Ch. 4.",
      "vintage": "2020"
     },
     {
@@ -1847,7 +1847,7 @@
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain.",
-     "locator": "De facto country geometry. Join by country name or alias. The course adds schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the mean of the vertices of its largest polygon. Overlay vertices in longitude, latitude order in degrees: kashmir-loc (74.0, 32.9), (74.1, 33.8), (74.0, 34.1), (74.5, 34.6), (76.1, 34.6), (77.0, 35.4). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (36.7, 47.9), (37.0, 48.7), (37.6, 49.0), (38.4, 49.3), (39.0, 49.9). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status (long-dash-dot Line of Control, short-dashed Crimea separation, dotted Donetsk/Luhansk oblast-limit approximation) and each must be labelled in the legend. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap file SHA-256 5610dbc67dd82912be7bb631b06a1398903704308ff0fad647b995e7b25322ed (course boundary specification).",
+     "locator": "De facto country geometry, with course-added schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the centre of its largest basemap ring (circular-mean longitude and mean latitude of that ring's vertices). Overlay vertices in longitude, latitude order in degrees: kashmir-loc (73.85, 33.35), (74.05, 33.95), (74.45, 34.35), (75.3, 34.55), (76.15, 34.65), (76.85, 35.05). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (38.05, 49.95), (37.6, 48.95), (37.0, 48.35), (36.95, 47.7), (37.35, 47.05). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status: a dash-dot Line of Control and dashed Crimea and Donetsk/Luhansk claim lines; the map caption lists each in-frame line by name. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap canonical-JSON SHA-256 5ed87dae679ccd7b3a292163532fef9d6d7968f50c62ff87cfcf9077663fc27d (course boundary specification). Historical events named in the boundary note are documented in UN General Assembly resolution 68/262 (27 March 2014, Crimea) and resolution ES-11/4 (12 October 2022, Donetsk, Kherson, Luhansk and Zaporizhzhia). The absence of a separate line for Kherson and Zaporizhzhia does not distinguish their claim status from Donetsk and Luhansk: all four oblasts were claimed in the same September 2022 acts, lie inside Ukraine's recognised boundary and take its fill; the Donbas line is the registry's schematic separation for Donetsk/Luhansk only and must not be read as a ranking of claims.",
      "vintage": "Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022; basemap identified by SHA-256 in locator"
     }
    ],
@@ -1969,7 +1969,7 @@
    "hoursNormal": 4,
    "hoursAccelerated": 2.6,
    "title": "Age structure and dependency: pyramids, ageing in East Asia and Europe, youth bulges in sub-Saharan Africa",
-   "entry": "Two populations of the same size can face opposite problems. One has many children and needs schools and first jobs. The other has many retirees and needs care workers and pension funding. Age structure describes how a population is spread across ages. It records past fertility, mortality and migration. It also helps us anticipate demand for services. Median age runs from about 15 in Niger to about 49 in Japan. You will read population pyramids and calculate dependency ratios. Compare Japan and Nigeria, then ask when a large working-age population can generate a demographic dividend. Jobs and participation both matter. A working-age adult may be looking for work or studying. A retired neighbour may still earn income and provide care at home.",
+   "entry": "Two populations of the same size can face opposite problems. One has many children and needs schools and first jobs. The other has many retirees and needs care workers and pension funding. Age structure describes how a population is spread across ages. It records past fertility, mortality and migration. It also helps us anticipate demand for services. Among the seven countries compared here, median age runs from about 15 in Niger to about 49 in Japan. You will read population pyramids and calculate dependency ratios. Compare Japan and Nigeria, then ask when a large working-age population can generate a demographic dividend. Jobs and participation both matter. A working-age adult may be looking for work or studying. A retired neighbour may still earn income and provide care at home.",
    "study": [
     {
      "heading": "Reading pyramids as history",
@@ -1982,7 +1982,7 @@
     },
     {
      "heading": "Dependency ratios and what they omit",
-     "text": "The conventional dependency ratio divides children (0–14) plus older people (65+) by working-age people (15–64). It usefully contrasts Niger's youth-heavy burden with Japan's old-age burden, and the 'sandwich' structures emerging in China and South Korea as both tails grow relative to a shrinking middle. But the ratio assumes everyone 15–64 works and nobody outside does — false where youth unemployment is high, female participation is constrained, informal work extends past 65, or students stay in education into their twenties. National Transfer Accounts research (Lee and Mason) instead measures age profiles of production and consumption, showing support ratios that depend on actual labour income and spending by age. The geographic point stands either way: dependency is spatially uneven, because internal migration leaves children and grandparents in sending villages in China, the Philippines and Mexico while working-age adults concentrate in cities and abroad. Worked example using the broad age shares in the age-share chart: Niger has about 46.6% aged 0–14, 50.8% aged 15–64 and 2.6% aged 65+, so total dependency is (46.6+2.6)/50.8×100 ≈ 97 dependants per 100 working-age people, almost all child dependency. Japan has about 11.4% aged 0–14, 58.8% aged 15–64 and 29.8% aged 65+, giving (11.4+29.8)/58.8×100 ≈ 70 per 100, dominated by old-age dependency. Brazil, at about 19.7% / 69.3% / 11.0%, gives about 44 per 100. The same total can therefore imply schools and child health in one place and pensions and long-term care in another.",
+     "text": "The conventional dependency ratio divides children (0–14) plus older people (65+) by working-age people (15–64). It usefully contrasts Niger's youth-heavy burden with Japan's old-age burden, and the 'sandwich' structures emerging in China and South Korea as both tails grow relative to a shrinking middle. But the ratio assumes everyone 15–64 works and nobody outside does — false where youth unemployment is high, female participation is constrained, informal work extends past 65, or students stay in education into their twenties. National Transfer Accounts research (Lee and Mason) instead measures age profiles of production and consumption, showing support ratios that depend on actual labour income and spending by age. The geographic point stands either way: dependency is spatially uneven, because internal migration can leave children and grandparents in sending villages while working-age adults concentrate in cities in the same country, and international labour migration can produce a similar split across a border; the two flows are measured separately. Worked example using the broad age shares in the age-share chart: Niger has about 46.6% aged 0–14, 50.8% aged 15–64 and 2.6% aged 65+, so total dependency is (46.6+2.6)/50.8×100 ≈ 97 dependants per 100 working-age people, almost all child dependency. Japan has about 11.4% aged 0–14, 58.8% aged 15–64 and 29.8% aged 65+, giving (11.4+29.8)/58.8×100 ≈ 70 per 100, dominated by old-age dependency. Brazil, at about 19.7% / 69.3% / 11.0%, gives about 44 per 100. The same total can therefore imply schools and child health in one place and pensions and long-term care in another.",
      "takeaway": "Dependency ratios are a first approximation; actual support depends on work and consumption by age.",
      "sourceRefs": [
       "lee-mason-2011",
@@ -1992,7 +1992,7 @@
     },
     {
      "heading": "Ageing in East Asia and Europe",
-     "text": "Among the countries compared in this unit, Japan has the highest median age, near 49, with roughly three in ten people aged 65 or over; South Korea's median age is lower, and whether it is ageing faster depends on the measure and period chosen, which the seven-country comparison here does not establish, China is ageing at lower income than Japan or Europe did ('growing old before growing rich' in the common phrase, a characterization of association, not a measurement of any one country's risk), and Italy, Spain, Portugal, Greece and much of Eastern Europe combine low fertility with youth emigration. Consequences are geographic: shrinking towns and school closures in rural Japan, Korea and interior Spain; rising care demand concentrated where elderly people live alone; pension and health financing pressure; and labour shortages that governments variously answer with automation, later retirement, higher female participation or immigration — each with different evidence and political contention, each with different distributional consequences. Ageing is not decline by definition: healthy life expectancy, productivity and participation mediate how an older structure performs.",
+     "text": "Among the countries compared in this unit, Japan has the highest median age, near 49, with roughly three in ten people aged 65 or over; South Korea's median age is lower, and whether it is ageing faster depends on the measure and period chosen, which the seven-country comparison here does not establish. China's ageing is often described as 'growing old before growing rich', a characterization of association, not a measurement of any one country's risk, and Italy, Spain, Portugal, Greece and much of Eastern Europe combine low fertility with youth emigration. Consequences are geographic: shrinking towns and school closures in rural Japan, Korea and interior Spain; rising care demand concentrated where elderly people live alone; pension and health financing pressure; and labour shortages that governments variously answer with automation, later retirement, higher female participation or immigration — each with different evidence and political contention, each with different distributional consequences. Ageing is not decline by definition: healthy life expectancy, productivity and participation mediate how an older structure performs.",
      "takeaway": "Ageing strains care, pensions and shrinking places; outcomes depend on health and participation.",
      "sourceRefs": [
       "un-desa-wpp-2024",
@@ -2110,7 +2110,7 @@
      "title": "Median age in seven labelled countries, 2024 (years)",
      "kind": "choropleth",
      "dataSource": "Natural Earth 110m base, joined on country name as labelled; UN DESA WPP 2024 median age (2024 values are medium-variant projections in that revision, whose estimates run 1950–2023)",
-     "license": "Natural Earth public domain (base geometry); UN DESA World Population Prospects 2024 CC BY 3.0 IGO with attribution; original chart of the cited values; course-drawn schematic overlay (dashed claim/control lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
+     "license": "Natural Earth public domain (base geometry); UN DESA World Population Prospects 2024 CC BY 3.0 IGO with attribution; original chart of the cited values; course-drawn schematic overlay (dash-dot Line of Control, dashed claim lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
      "attribution": "Base geometry: Natural Earth 110m Admin 0 Countries (public domain). Data: UN DESA Population Division, World Population Prospects 2024 (CC BY 3.0 IGO), median age 2024 as labelled. Made with Natural Earth (public domain). The course supplies the schematic claim and control lines, hatching and Crimea fill override.",
      "projection": "Equal Earth (equal-area), centred on 10°E",
      "normalization": "median age in years",
@@ -2129,43 +2129,43 @@
       {
        "label": "Niger",
        "value": 15,
-       "unit": "years, 2024 (medium-variant projection; nearest year)",
+       "unit": "years, 2024 (medium-variant projection)",
        "sourceRef": "un-desa-wpp-2024"
       },
       {
        "label": "Nigeria",
        "value": 18,
-       "unit": "years, 2024 (medium-variant projection; nearest year)",
+       "unit": "years, 2024 (medium-variant projection)",
        "sourceRef": "un-desa-wpp-2024"
       },
       {
        "label": "India",
        "value": 28,
-       "unit": "years, 2024 (medium-variant projection; nearest year)",
+       "unit": "years, 2024 (medium-variant projection)",
        "sourceRef": "un-desa-wpp-2024"
       },
       {
        "label": "Brazil",
        "value": 34,
-       "unit": "years, 2024 (medium-variant projection; nearest year)",
+       "unit": "years, 2024 (medium-variant projection)",
        "sourceRef": "un-desa-wpp-2024"
       },
       {
        "label": "China",
        "value": 39.6,
-       "unit": "years, 2024 (medium-variant projection; one decimal)",
+       "unit": "years, 2024 (medium-variant projection)",
        "sourceRef": "un-desa-wpp-2024"
       },
       {
        "label": "Japan",
        "value": 49,
-       "unit": "years, 2024 (medium-variant projection; nearest year)",
+       "unit": "years, 2024 (medium-variant projection)",
        "sourceRef": "un-desa-wpp-2024"
       },
       {
        "label": "Italy",
        "value": 47.8,
-       "unit": "years, 2024 (medium-variant projection; one decimal)",
+       "unit": "years, 2024 (medium-variant projection)",
        "sourceRef": "un-desa-wpp-2024"
       }
      ],
@@ -2504,7 +2504,7 @@
     {
      "id": "weeks-2020",
      "citation": "Weeks, J.R. Population: An Introduction to Concepts and Issues, 13th ed., Cengage, 2020 (©2021).",
-     "locator": "Ch. 8, cited for this unit's treatment of age structure dependency; no chapter title is recorded in this source record.",
+     "locator": "Ch. 8.",
      "vintage": "2020"
     },
     {
@@ -2540,7 +2540,7 @@
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain.",
-     "locator": "De facto country geometry. Join by country name or alias. The course adds schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the mean of the vertices of its largest polygon. Overlay vertices in longitude, latitude order in degrees: kashmir-loc (74.0, 32.9), (74.1, 33.8), (74.0, 34.1), (74.5, 34.6), (76.1, 34.6), (77.0, 35.4). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (36.7, 47.9), (37.0, 48.7), (37.6, 49.0), (38.4, 49.3), (39.0, 49.9). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status (long-dash-dot Line of Control, short-dashed Crimea separation, dotted Donetsk/Luhansk oblast-limit approximation) and each must be labelled in the legend. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap file SHA-256 5610dbc67dd82912be7bb631b06a1398903704308ff0fad647b995e7b25322ed (course boundary specification).",
+     "locator": "De facto country geometry, with course-added schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the centre of its largest basemap ring (circular-mean longitude and mean latitude of that ring's vertices). Overlay vertices in longitude, latitude order in degrees: kashmir-loc (73.85, 33.35), (74.05, 33.95), (74.45, 34.35), (75.3, 34.55), (76.15, 34.65), (76.85, 35.05). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (38.05, 49.95), (37.6, 48.95), (37.0, 48.35), (36.95, 47.7), (37.35, 47.05). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status: a dash-dot Line of Control and dashed Crimea and Donetsk/Luhansk claim lines; the map caption lists each in-frame line by name. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap canonical-JSON SHA-256 5ed87dae679ccd7b3a292163532fef9d6d7968f50c62ff87cfcf9077663fc27d (course boundary specification). Historical events named in the boundary note are documented in UN General Assembly resolution 68/262 (27 March 2014, Crimea) and resolution ES-11/4 (12 October 2022, Donetsk, Kherson, Luhansk and Zaporizhzhia). The absence of a separate line for Kherson and Zaporizhzhia does not distinguish their claim status from Donetsk and Luhansk: all four oblasts were claimed in the same September 2022 acts, lie inside Ukraine's recognised boundary and take its fill; the Donbas line is the registry's schematic separation for Donetsk/Luhansk only and must not be read as a ranking of claims.",
      "vintage": "Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022; basemap identified by SHA-256 in locator"
     },
     {
@@ -2985,12 +2985,12 @@
     {
      "question": "In India's 2011 census stock of migrants by place of last residence, the largest reason-for-migration category was:",
      "options": [
-      "Work or employment",
+      "Marriage",
       "Education",
       "Business",
-      "Marriage"
+      "Work or employment"
      ],
-     "answerIndex": 3,
+     "answerIndex": 0,
      "explanation": "Marriage ranked first among the reasons recorded for migrants by place of last residence in the 2011 census. Ranking first does not require a share above half.",
      "claimRef": "internal-migration-urbanization-flows:india-marriage-work-and-circularity",
      "mapRef": null,
@@ -3051,11 +3051,11 @@
      ]
     },
     {
-     "question": "In the examples from China and India, what separates working adults from children and older relatives who stay at home?",
+     "question": "In the China and India examples in this unit, which pair of mechanisms separates working adults from children and older relatives who stay at home?",
      "options": [
-      "Urban reclassification of peri-urban villages",
-      "Declining fertility in destination cities",
-      "Rising school enrolment in origin areas",
+      "Urban reclassification in China and census undercounting in India",
+      "Falling fertility in China and rising enrolment in India",
+      "Coastal wage growth in China and remittance receipt in India",
       "Split households under hukou and circular migration"
      ],
      "answerIndex": 3,
@@ -3183,7 +3183,7 @@
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain.",
-     "locator": "De facto country geometry. Join by country name or alias. The course adds schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the mean of the vertices of its largest polygon. Overlay vertices in longitude, latitude order in degrees: kashmir-loc (74.0, 32.9), (74.1, 33.8), (74.0, 34.1), (74.5, 34.6), (76.1, 34.6), (77.0, 35.4). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (36.7, 47.9), (37.0, 48.7), (37.6, 49.0), (38.4, 49.3), (39.0, 49.9). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status (long-dash-dot Line of Control, short-dashed Crimea separation, dotted Donetsk/Luhansk oblast-limit approximation) and each must be labelled in the legend. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap file SHA-256 5610dbc67dd82912be7bb631b06a1398903704308ff0fad647b995e7b25322ed (course boundary specification).",
+     "locator": "De facto country geometry, with course-added schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the centre of its largest basemap ring (circular-mean longitude and mean latitude of that ring's vertices). Overlay vertices in longitude, latitude order in degrees: kashmir-loc (73.85, 33.35), (74.05, 33.95), (74.45, 34.35), (75.3, 34.55), (76.15, 34.65), (76.85, 35.05). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (38.05, 49.95), (37.6, 48.95), (37.0, 48.35), (36.95, 47.7), (37.35, 47.05). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status: a dash-dot Line of Control and dashed Crimea and Donetsk/Luhansk claim lines; the map caption lists each in-frame line by name. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap canonical-JSON SHA-256 5ed87dae679ccd7b3a292163532fef9d6d7968f50c62ff87cfcf9077663fc27d (course boundary specification). Historical events named in the boundary note are documented in UN General Assembly resolution 68/262 (27 March 2014, Crimea) and resolution ES-11/4 (12 October 2022, Donetsk, Kherson, Luhansk and Zaporizhzhia). The absence of a separate line for Kherson and Zaporizhzhia does not distinguish their claim status from Donetsk and Luhansk: all four oblasts were claimed in the same September 2022 acts, lie inside Ukraine's recognised boundary and take its fill; the Donbas line is the registry's schematic separation for Donetsk/Luhansk only and must not be read as a ranking of claims.",
      "vintage": "Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022; basemap identified by SHA-256 in locator"
     },
     {
@@ -3378,7 +3378,7 @@
     {
      "heading": "Effects at origin and destination by segment",
      "text": "Wage and fiscal effects at destination should be estimated by segment rather than assumed uniform: prior immigrants and workers in the same skill segment are the relevant comparison groups, a single average across segments can conceal opposed effects, and fiscal balances should be reported by migrants' age, skills and legal status before any aggregate claim is made; employers and consumers may gain where added labour supply lowers costs, which has to be shown for a named market and period. Origin effects include remittances, return skills and diaspora networks against care and skill losses, with the loss of health workers a commonly raised concern. Each effect claim needs its population, skill segment and period named, with corridor-level evidence preferred over global averages. 'Brain drain' and 'brain gain' can both occur in one system at different skill levels. What geography adds is place specificity: the same flow that relieves a labour-surplus district can hollow out a hospital's staffing in another.",
-     "takeaway": "Effects are segment- and place-specific; attribute claims and check them by corridor.",
+     "takeaway": "Estimate effects by segment and place; attribute claims and check them by corridor.",
      "sourceRefs": [
       "massey-1993",
       "weeks-2020"
@@ -3386,7 +3386,7 @@
     },
     {
      "heading": "Common errors",
-     "text": "Four errors recur. First, confusing migrant stocks with annual flows: 304 million people living outside their country of birth (or counted by citizenship proxy where birthplace is unrecorded) accumulated over decades. Second, inferring a global pattern from selected corridors. Movement from Mali to Côte d’Ivoire stays within West Africa. That pair represents one corridor. Its stock cannot establish what share of migrants live within their region of origin. Third, counting remittances as government development finance: they are private transfers to households, with different uses and volatility. Fourth, applying settler-integration frameworks to temporary Gulf labour, where residence is sponsorship-governed and rarely leads to citizenship. Name the corridor, the legal category, the date and the source.",
+     "text": "Four errors recur. First, confusing migrant stocks with annual flows: 304 million people living outside their country of birth (or counted by citizenship proxy where birthplace is unrecorded) accumulated over decades. Second, inferring a global pattern from selected corridors. Movement from Mali to Côte d’Ivoire stays within West Africa. That pair represents one corridor. Its stock cannot establish what share of migrants live within their region of origin. Third, counting remittances as government development finance: they are private transfers to households, with different uses and volatility. Fourth, applying settler-integration frameworks to temporary labour without checking the residence and citizenship rules in force in the country concerned; in Qatar, the documented case here, residence is tied to sponsorship and long residence does not by itself confer citizenship. Name the corridor, the legal category, the date and the source.",
      "takeaway": "Stocks, flows and corridors are different objects; check each region's stock before assuming South-to-North movement.",
      "sourceRefs": [
       "weeks-2020",
@@ -3465,10 +3465,10 @@
      "title": "International migrants as share of population, 2024",
      "kind": "choropleth",
      "dataSource": "Natural Earth 110m base; UN DESA International Migrant Stock 2024 dataset (destination table, mid-2024), joined on ISO3 country code",
-     "license": "Natural Earth public domain (base geometry); UN DESA International Migrant Stock 2024 figures CC BY 3.0 IGO with citation; original rendering; course-drawn schematic overlay (dashed claim/control lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
-     "attribution": "Base geometry: Natural Earth (public domain). Data: UN DESA Population Division. International Migrant Stock 2024: Key Facts and Figures (304 million international migrants, 3.7% of world population, mid-2024). Made with Natural Earth (public domain). The course supplies the schematic claim and control lines, hatching and Crimea fill override.",
+     "license": "Natural Earth public domain (base geometry); UN DESA International Migrant Stock 2024 figures CC BY 3.0 IGO with citation; original rendering; course-drawn schematic overlay (dash-dot Line of Control, dashed claim lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
+     "attribution": "Data: UN DESA Population Division. International Migrant Stock 2024: Key Facts and Figures (304 million international migrants, 3.7% of world population, mid-2024). Made with Natural Earth (public domain). The course supplies the schematic claim and control lines, hatching and Crimea fill override.",
      "projection": "Equal Earth (equal-area), centred on 10°E",
-     "normalization": "International migrants as a percentage of destination population, mid-2024 (stock, not annual flow). Marker positions are approximate. Qatar, Kuwait — average of the vertices of each largest basemap polygon.",
+     "normalization": "International migrants as a percentage of destination population, mid-2024 (stock, not annual flow). Marker positions are approximate. Qatar, Kuwait — centre of its largest basemap ring (circular-mean longitude, mean latitude).",
      "classBreaks": "Continuous shading: darker means a higher migrant share; no discrete classes are drawn. Values are read from the direct labels. Unhighlighted countries are outside the labelled comparison; a missing value would be labelled no data, never zero.",
      "claim": "Among the seven destinations labelled, the Gulf states shown (Qatar, the United Arab Emirates, Kuwait and Saudi Arabia) have the highest migrant shares in 2024; Canada (22.2%) and Germany (19.8%) are lower, and South Africa (4.1%) lower still. Seven selected countries do not establish a global ranking, and a share map alone does not show where migrants came from.",
      "highlightRegions": [
@@ -3484,43 +3484,43 @@
       {
        "label": "Qatar",
        "value": 76.7,
-       "unit": "migrants as % of population, 2024",
+       "unit": "migrants as % of destination population, mid-2024",
        "sourceRef": "un-desa-migrant-stock-2024"
       },
       {
        "label": "United Arab Emirates",
        "value": 74,
-       "unit": "migrants as % of population, 2024",
+       "unit": "migrants as % of destination population, mid-2024",
        "sourceRef": "un-desa-migrant-stock-2024"
       },
       {
        "label": "Kuwait",
        "value": 67.3,
-       "unit": "migrants as % of population, 2024",
+       "unit": "migrants as % of destination population, mid-2024",
        "sourceRef": "un-desa-migrant-stock-2024"
       },
       {
        "label": "Canada",
        "value": 22.2,
-       "unit": "migrants as % of population, 2024",
+       "unit": "migrants as % of destination population, mid-2024",
        "sourceRef": "un-desa-migrant-stock-2024"
       },
       {
        "label": "Saudi Arabia",
        "value": 40.3,
-       "unit": "percent of destination population, mid-2024",
+       "unit": "migrants as % of destination population, mid-2024",
        "sourceRef": "un-desa-migrant-stock-2024"
       },
       {
        "label": "Germany",
        "value": 19.8,
-       "unit": "percent of destination population, mid-2024",
+       "unit": "migrants as % of destination population, mid-2024",
        "sourceRef": "un-desa-migrant-stock-2024"
       },
       {
        "label": "South Africa",
        "value": 4.1,
-       "unit": "percent of destination population, mid-2024",
+       "unit": "migrants as % of destination population, mid-2024",
        "sourceRef": "un-desa-migrant-stock-2024"
       }
      ],
@@ -3540,10 +3540,10 @@
      "title": "Seven selected migration corridors by mid-2024 resident stock",
      "kind": "flow",
      "dataSource": "Natural Earth 110m base; UN DESA International Migrant Stock 2024, bilateral origin-destination matrix (POP/DB/MIG/Stock/Rev.2024, table 1): migrants by recorded origin (birthplace where available, citizenship where not) resident in the destination at mid-2024, for the seven pairs drawn",
-     "license": "Natural Earth public domain (base geometry); UN DESA International Migrant Stock 2024 CC BY 3.0 IGO with attribution (bilateral stocks rounded to two decimals in millions); course-drawn schematic overlay (dashed claim/control lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
-     "attribution": "Base geometry: Natural Earth (public domain). Data: UN DESA Population Division. International Migrant Stock 2024: Key Facts and Figures and bilateral origin-destination matrix (304 million international migrants, 3.7% of world population, mid-2024), CC BY 3.0 IGO. Made with Natural Earth (public domain). The course supplies the schematic claim and control lines, hatching and Crimea fill override.",
+     "license": "Natural Earth public domain (base geometry); UN DESA International Migrant Stock 2024 CC BY 3.0 IGO with attribution (bilateral stocks rounded to two decimals in millions); course-drawn schematic overlay (dash-dot Line of Control, dashed claim lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
+     "attribution": "Data: UN DESA Population Division. International Migrant Stock 2024: Key Facts and Figures and bilateral origin-destination matrix (304 million international migrants, 3.7% of world population, mid-2024), CC BY 3.0 IGO. Made with Natural Earth (public domain). The course supplies the schematic claim and control lines, hatching and Crimea fill override.",
      "projection": "Equal Earth (equal-area), centred on 10°E",
-     "normalization": "Bilateral migrant stock at mid-2024 (recorded in destination; birthplace-based where available, nationality or citizenship proxies where not), in millions, for seven selected pairs from the named corridor systems: Mexico to United States; India, Bangladesh, Pakistan and Philippines to Gulf states (United Arab Emirates and Saudi Arabia drawn; Qatar pairs not drawn); Burkina Faso and Mali to Côte d'Ivoire (Niger, Ghana and Nigeria pairs not drawn). Stocks are people resident at mid-2024 however long ago they moved, not annual flows. Arc width is schematic and does not encode the stock; magnitudes are in the chart values. Arc endpoints use the mean of the vertices of the largest country polygon, or an approximate course point where there is no polygon. They do not trace actual journeys.",
+     "normalization": "Bilateral migrant stock at mid-2024 (recorded in destination; birthplace-based where available, nationality or citizenship proxies where not), in millions, for seven selected pairs from the named corridor systems: Mexico to United States; India, Bangladesh, Pakistan and Philippines to Gulf states (United Arab Emirates and Saudi Arabia drawn; Qatar pairs not drawn); Burkina Faso and Mali to Côte d'Ivoire (Niger, Ghana and Nigeria pairs not drawn). Stocks are people resident at mid-2024 however long ago they moved, not annual flows. Arc width is schematic and does not encode the stock; magnitudes are in the chart values. Arc endpoints use the centre of the largest basemap ring (circular-mean longitude and mean latitude of that ring's vertices), or an approximate course point where there is no polygon. They do not trace actual journeys.",
      "classBreaks": "Equal-width arcs. Arc widths do not encode volume; each arc is a quadratic Bézier curve from origin endpoint to destination endpoint with its control point offset perpendicular to the chord by one quarter of the chord length, drawn on the side that keeps it clear of the chord midpoint label; arcs are schematic connectors, not routes, and where arcs would collide the offset side alternates by corridor order in the data table.",
      "claim": "The Mali and Burkina Faso links to Côte d’Ivoire illustrate migration within West Africa. The displayed pairs are selected examples.",
      "highlightRegions": [
@@ -3603,9 +3603,9 @@
        "sourceRef": "un-desa-migrant-stock-2024"
       }
      ],
-     "chartNote": "Seven arcs are drawn, one or more per named corridor system; this is a selection, not every pair in those systems (for example India to Qatar and Niger to Nigeria/Ghana are not drawn). Values are mid-2024 bilateral stocks in millions (UN DESA International Migrant Stock 2024, CC BY 3.0 IGO): Mexico to United States 11.28, India to United Arab Emirates 3.25, Bangladesh to Saudi Arabia 2.36, Pakistan to Saudi Arabia 1.94, Burkina Faso to Côte d'Ivoire 1.82, Philippines to Saudi Arabia 0.76, Mali to Côte d'Ivoire 0.40. Arc width is schematic and equal; do not read magnitude from width. World migrant stock was 304 million in mid-2024. Stocks count people by recorded origin and residence, so some pairs include people who never crossed a border as migrants in the usual sense. Direction means recorded origin to residence, not a travelled route. Each endpoint uses the mean of the vertices of the country’s largest polygon.",
+     "chartNote": "Seven arcs are drawn, one or more per named corridor system; this is a selection, not every pair in those systems (for example India to Qatar and Niger to Nigeria/Ghana are not drawn). Values are mid-2024 bilateral stocks in millions (UN DESA International Migrant Stock 2024, CC BY 3.0 IGO): Mexico to United States 11.28, India to United Arab Emirates 3.25, Bangladesh to Saudi Arabia 2.36, Pakistan to Saudi Arabia 1.94, Burkina Faso to Côte d'Ivoire 1.82, Philippines to Saudi Arabia 0.76, Mali to Côte d'Ivoire 0.40. Arc width is schematic and equal; do not read magnitude from width. World migrant stock was 304 million in mid-2024. Stocks count people by recorded origin and residence, so some pairs include people who never crossed a border as migrants in the usual sense. Direction means recorded origin to residence, not a travelled route. Each endpoint uses the centre of the country’s largest basemap ring (circular-mean longitude and mean latitude of that ring's vertices).",
      "boundaryNote": "Basemap: Natural Earth 110m Admin 0 Countries (public domain; pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022, geometry reproduced from that commit), a de facto depiction; no United Nations map geometry is used and no specific United Nations map is cited, and the depiction is not a statement of legal status. Contested-status polygons (Western Sahara, Somaliland, Northern Cyprus, Palestine, Taiwan, Kosovo) are dashed and hatched and never inherit a highlight, except Somaliland and Northern Cyprus, whose highlights follow Somalia and Cyprus with hatching retained; the hatched polygon is the basemap's de facto polygon, which for Western Sahara covers the eastern part of the territory while the coastal strip lies in the Morocco polygon. Schematic lines drawn for this course, not taken from a separate geometry dataset, mark the Kashmir Line of Control with a dash-dot line (a line of control, not a claim line; highlight fill follows the basemap polygons and is not clipped by the line) and separate Crimea (annexed by Russia in 2014) and Donetsk and Luhansk oblasts (claimed by Russia in September 2022) inside Ukraine's recognised boundary with dashed claim lines; Kherson and Zaporizhzhia oblasts, also claimed by Russia in September 2022, have no separate line drawn. Crimea lies in the basemap's Russia polygon; a course-drawn schematic fill override gives it Ukraine's fill and highlight and never Russia's, while the four claimed oblasts lie in the basemap's Ukraine polygon and take its fill. No dashed or dash-dot lines are drawn for Aksai Chin or Transnistria; administered status is stated in prose where taught. Antarctic claim sectors are not drawn. Claim and control positions are attributed to their named holders in prose where taught; a locator highlight alone attributes no position.",
-     "altText": "Major migration corridors, drawn as schematic equal-width arcs from recorded origin to residence; widths do not encode volume. Mid-2024 bilateral stocks in millions (UN DESA International Migrant Stock 2024, CC BY 3.0 IGO): Mexico to United States 11.28, India to United Arab Emirates 3.25, Bangladesh to Saudi Arabia 2.36, Pakistan to Saudi Arabia 1.94, Burkina Faso to Côte d'Ivoire 1.82, Philippines to Saudi Arabia 0.76, Mali to Côte d'Ivoire 0.40. Only these seven selected pairs are drawn. World migrant stock was 304 million in mid-2024. Stocks are not annual flows.",
+     "altText": "Seven selected migration corridors, drawn as schematic equal-width arcs from recorded origin to residence; widths do not encode volume. Mid-2024 bilateral stocks in millions (UN DESA International Migrant Stock 2024, CC BY 3.0 IGO): Mexico to United States 11.28, India to United Arab Emirates 3.25, Bangladesh to Saudi Arabia 2.36, Pakistan to Saudi Arabia 1.94, Burkina Faso to Côte d'Ivoire 1.82, Philippines to Saudi Arabia 0.76, Mali to Côte d'Ivoire 0.40. Only these seven selected pairs are drawn. World migrant stock was 304 million in mid-2024. Stocks are not annual flows.",
      "sourceRefs": [
       "un-desa-migrant-stock-2024",
       "naturalearth"
@@ -3689,12 +3689,12 @@
     {
      "question": "Which quantity does UN DESA’s estimate of 304 million international migrants in 2024 describe?",
      "options": [
-      "Migrants resident abroad at midyear",
-      "Applications for work visas filed that year",
       "People newly displaced by conflict that year",
+      "Applications for work visas filed that year",
+      "Migrants resident abroad at midyear",
       "Border crossings during the calendar year"
      ],
-     "answerIndex": 0,
+     "answerIndex": 2,
      "explanation": "UN DESA stock at mid-2024, about 3.7% of world population, birthplace-based where available and using nationality or citizenship proxies where not.",
      "claimRef": "international-migration-systems:stocks-flows-and-corridors",
      "mapRef": null,
@@ -3703,7 +3703,7 @@
      ]
     },
     {
-     "question": "What distinguishes the Gulf contract labour model from permanent settlement programmes?",
+     "question": "In Qatar, the documented case in this unit, what distinguishes contract labour from permanent settlement programmes?",
      "options": [
       "Migrants obtain residence by buying land",
       "Family reunion grants permanent residence",
@@ -3711,7 +3711,7 @@
       "Residence is tied to temporary employment"
      ],
      "answerIndex": 3,
-     "explanation": "Sponsorship-governed temporary labour with restricted routes to citizenship, documented for Qatar in the cited ILO summary; working-age population bulges result. Rules differ by Gulf state and change over time.",
+     "explanation": "In Qatar, residence is tied to sponsorship and temporary employment, and long residence does not by itself confer citizenship; the cited ILO summary documents the sponsorship reforms and remaining implementation gaps. Rules differ by Gulf state and change over time, so check the country and date.",
      "claimRef": "international-migration-systems:the-gulf-system-temporary-labour-at-scale",
      "mapRef": null,
      "sourceRefs": [
@@ -3739,11 +3739,11 @@
      "question": "De Haas's migration transition predicts emigration may rise when:",
      "options": [
       "Borders are closed by destination states",
-      "Incomes and education first increase capability",
+      "Wage gaps with destinations disappear",
       "Fertility falls below replacement level",
-      "Wage gaps with destinations disappear"
+      "Incomes and education first increase capability"
      ],
-     "answerIndex": 1,
+     "answerIndex": 3,
      "explanation": "Capability and aspiration grow before development later reduces pressure.",
      "claimRef": "international-migration-systems:west-africa-and-intra-regional-systems",
      "mapRef": null,
@@ -3792,7 +3792,7 @@
       "Generalise one outcome across destinations"
      ],
      "answerIndex": 2,
-     "explanation": "Segment- and place-specific evidence separates effects that a global average mixes together.",
+     "explanation": "Estimating by segment and place separates effects that a global average mixes together.",
      "claimRef": "international-migration-systems:effects-at-origin-and-destination-by-segment",
      "mapRef": null,
      "sourceRefs": [
@@ -3818,7 +3818,7 @@
    ],
    "practice": [
     {
-     "prompt": "A country receives US$12bn remittances; GDP is US$60bn; recorded flows exclude informal channels estimated at 25% of the true total. Compute recorded share of GDP and the implied true total.",
+     "prompt": "A country receives US$12bn remittances; GDP is US$60bn; recorded flows may miss informal channels, so official totals can understate transfers estimated at 25% of the true total. Compute recorded share of GDP and the implied true total.",
      "kind": "deterministic",
      "checkerSpec": {
       "type": "numeric",
@@ -3867,7 +3867,7 @@
     {
      "id": "weeks-2020",
      "citation": "Weeks, J.R. Population: An Introduction to Concepts and Issues, 13th ed., Cengage, 2020 (©2021).",
-     "locator": "Ch. 6, cited for this unit's treatment of international migration systems; no chapter title is recorded in this source record.",
+     "locator": "Ch. 6.",
      "vintage": "2020"
     },
     {
@@ -3909,7 +3909,7 @@
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain.",
-     "locator": "De facto country geometry. Join by country name or alias. The course adds schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the mean of the vertices of its largest polygon. Overlay vertices in longitude, latitude order in degrees: kashmir-loc (74.0, 32.9), (74.1, 33.8), (74.0, 34.1), (74.5, 34.6), (76.1, 34.6), (77.0, 35.4). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (36.7, 47.9), (37.0, 48.7), (37.6, 49.0), (38.4, 49.3), (39.0, 49.9). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status (long-dash-dot Line of Control, short-dashed Crimea separation, dotted Donetsk/Luhansk oblast-limit approximation) and each must be labelled in the legend. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap file SHA-256 5610dbc67dd82912be7bb631b06a1398903704308ff0fad647b995e7b25322ed (course boundary specification).",
+     "locator": "De facto country geometry, with course-added schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the centre of its largest basemap ring (circular-mean longitude and mean latitude of that ring's vertices). Overlay vertices in longitude, latitude order in degrees: kashmir-loc (73.85, 33.35), (74.05, 33.95), (74.45, 34.35), (75.3, 34.55), (76.15, 34.65), (76.85, 35.05). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (38.05, 49.95), (37.6, 48.95), (37.0, 48.35), (36.95, 47.7), (37.35, 47.05). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status: a dash-dot Line of Control and dashed Crimea and Donetsk/Luhansk claim lines; the map caption lists each in-frame line by name. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap canonical-JSON SHA-256 5ed87dae679ccd7b3a292163532fef9d6d7968f50c62ff87cfcf9077663fc27d (course boundary specification). Historical events named in the boundary note are documented in UN General Assembly resolution 68/262 (27 March 2014, Crimea) and resolution ES-11/4 (12 October 2022, Donetsk, Kherson, Luhansk and Zaporizhzhia). The absence of a separate line for Kherson and Zaporizhzhia does not distinguish their claim status from Donetsk and Luhansk: all four oblasts were claimed in the same September 2022 acts, lie inside Ukraine's recognised boundary and take its fill; the Donbas line is the registry's schematic separation for Donetsk/Luhansk only and must not be read as a ranking of claims.",
      "vintage": "Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022; basemap identified by SHA-256 in locator"
     },
     {
@@ -4016,7 +4016,7 @@
       {
        "heading": "Effects at origin and destination by segment",
        "bullets": [
-        "Effects are segment- and place-specific; attribute claims and check them by corridor."
+        "Estimate effects by segment and place; attribute claims and check them by corridor."
        ],
        "mapRef": null
       },
@@ -4179,13 +4179,13 @@
    "maps": [
     {
      "id": "forced-displacement-2024",
-     "title": "Forcibly displaced people present in selected countries, end-2024 by country",
+     "title": "Forcibly displaced people present in selected countries at end-2024",
      "kind": "diagram",
      "dataSource": "Natural Earth 110m base; UNHCR Refugee Population Statistics Database (the database behind Global Trends: Forced Displacement in 2024), end-2024 country-of-asylum records accessed December 2026; IDMC GRID 2025 for the global internally displaced total stated in the chart note (73.5 million conflict/violence IDPs at end-2024)",
-     "license": "Natural Earth public domain (base geometry); UNHCR Refugee Population Statistics Database CC BY 4.0 with attribution to UNHCR and changes indicated (country values here are sums of the published categories, as stated in the normalization); IDMC GRID 2025 global total cited as a published factual value; course-drawn schematic overlay (dashed claim/control lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
-     "attribution": "Base geometry: Natural Earth (public domain). Data: UNHCR Refugee Population Statistics Database, end-2024 (CC BY 4.0; attribution: UNHCR; changes: refugee, asylum-seeker, other-people-in-need-of-international-protection and IDP-of-concern categories summed per country of presence and rounded to two decimals in millions). Global totals: UNHCR. Global Trends: Forced Displacement in 2024 (June 2025; 123.2 million forcibly displaced at end-2024; registration-based, unregistered displacement undercounted).; Internal Displacement Monitoring Centre. Global Report on Internal Displacement 2025 (2024 data; conflict/violence and disaster displacement, stock and movements distinguished). Made with Natural Earth (public domain). The course supplies the schematic claim and control lines, hatching and Crimea fill override.",
+     "license": "Natural Earth public domain (base geometry); UNHCR Refugee Population Statistics Database CC BY 4.0 with attribution to UNHCR and changes indicated (country values here are sums of the published categories, as stated in the normalization); IDMC GRID 2025 global total cited as a published factual value; course-drawn schematic overlay (dash-dot Line of Control, dashed claim lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
+     "attribution": "Data: UNHCR Refugee Population Statistics Database, end-2024 (CC BY 4.0; attribution: UNHCR; changes: refugee, asylum-seeker, other-people-in-need-of-international-protection and IDP-of-concern categories summed per country of presence and rounded to two decimals in millions, except the Democratic Republic of the Congo, an approximate one-decimal reconstruction (about 6.9 million conflict IDPs plus about 0.5 million refugees and asylum-seekers)). Global totals: UNHCR. Global Trends: Forced Displacement in 2024 (June 2025; 123.2 million forcibly displaced at end-2024; registration-based, unregistered displacement undercounted).; Internal Displacement Monitoring Centre. Global Report on Internal Displacement 2025 (2024 data; conflict/violence and disaster displacement, stock and movements distinguished). Made with Natural Earth (public domain). The course supplies the schematic claim and control lines, hatching and Crimea fill override.",
      "projection": "Equal Earth (equal-area), centred on 10°E",
-     "normalization": "Symbol area proportional to people present at end-2024. Only the Democratic Republic of the Congo label separates internally displaced people (about 6.9 million) from refugees and asylum-seekers (about 0.5 million); the other labels combine the published categories and must not be read as either group alone. Symbol size is not a share of national population. Marker positions are approximate. Lebanon — average of the vertices of each largest basemap polygon.",
+     "normalization": "Symbol area proportional to people present at end-2024. Only the Democratic Republic of the Congo label separates internally displaced people (about 6.9 million) from refugees and asylum-seekers (about 0.5 million); the other labels combine the published categories and must not be read as either group alone. Symbol size is not a share of national population. Marker positions are approximate. Lebanon — centre of its largest basemap ring (circular-mean longitude, mean latitude).",
      "classBreaks": "No choropleth classes. Circle area is proportional to the count, and every selected country is directly labelled.",
      "claim": "Absolute numbers present at end-2024 are shown by proportional symbols and direct labels. The internal-versus-cross-border split is stated only for the Democratic Republic of the Congo, the one selected country whose published categories are separated here; for the other countries the label is the combined total present, and country area does not encode the count.",
      "highlightRegions": [
@@ -4251,7 +4251,7 @@
       {
        "label": "Dem. Rep. Congo",
        "value": 7.4,
-       "unit": "million forcibly displaced people present, end-2024 approx. (about 6.9m conflict IDPs plus about 0.5m refugees/asylum-seekers)",
+       "unit": "million forcibly displaced people present, end-2024 (approximate)",
        "sourceRef": "unhcr-rps-database-2024"
       }
      ],
@@ -4277,10 +4277,10 @@
      "title": "Selected displaced populations by origin and recorded host country, end-2024",
      "kind": "flow",
      "dataSource": "Natural Earth 110m base; UNHCR Refugee Population Statistics Database (the database behind Global Trends: Forced Displacement in 2024), end-2024 country-of-origin by country-of-asylum records accessed December 2026, for the ten origin-host pairs drawn here",
-     "license": "Natural Earth public domain (base geometry); UNHCR Refugee Population Statistics Database CC BY 4.0 with attribution to UNHCR and changes indicated (pair values here sum the published refugee, asylum-seeker and other-people-in-need-of-international-protection categories); course-drawn schematic overlay (dashed claim/control lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
-     "attribution": "Base geometry: Natural Earth (public domain). Data: UNHCR Refugee Population Statistics Database, end-2024 (CC BY 4.0; attribution: UNHCR; changes: categories summed per origin-host pair and rounded to two decimals in millions); UNHCR. Global Trends: Forced Displacement in 2024 (June 2025; 123.2 million forcibly displaced at end-2024; registration-based, unregistered displacement undercounted). Made with Natural Earth (public domain). The course supplies the schematic claim and control lines, hatching and Crimea fill override.",
+     "license": "Natural Earth public domain (base geometry); UNHCR Refugee Population Statistics Database CC BY 4.0 with attribution to UNHCR and changes indicated (pair values here sum the published refugee, asylum-seeker and other-people-in-need-of-international-protection categories); course-drawn schematic overlay (dash-dot Line of Control, dashed claim lines, hatching and Crimea fill override) is original work for this course, not taken from a separate geometry dataset.",
+     "attribution": "Data: UNHCR Refugee Population Statistics Database, end-2024 (CC BY 4.0; attribution: UNHCR; changes: categories summed per origin-host pair and rounded to two decimals in millions); UNHCR. Global Trends: Forced Displacement in 2024 (June 2025; 123.2 million forcibly displaced at end-2024; registration-based, unregistered displacement undercounted). Made with Natural Earth (public domain). The course supplies the schematic claim and control lines, hatching and Crimea fill override.",
      "projection": "Equal Earth (equal-area), centred on 10°E",
-     "normalization": "Displaced stock by origin and recorded host country at end-2024, in millions: refugees + asylum-seekers + other people in need of international protection from the origin country recorded in the country of presence. Two selected hosts are drawn per origin; this is a selection, not every host, and internally displaced people (who have not crossed a border) are not in these arcs. Stocks present at end-2024, not annual flows. Arc width is schematic and does not encode the stock; magnitudes are in the chart values. Arc endpoints use the mean of the vertices of the largest country polygon, or an approximate course point where there is no polygon. They do not trace actual journeys. Marker positions are approximate. Lebanon — average of the vertices of each largest basemap polygon.",
+     "normalization": "Displaced stock by origin and recorded host country at end-2024, in millions: refugees + asylum-seekers + other people in need of international protection from the origin country recorded in the country of presence. Two selected hosts are drawn per origin; this is a selection, not every host, and internally displaced people (who have not crossed a border) are not in these arcs. Stocks present at end-2024, not annual flows. Arc width is schematic and does not encode the stock; magnitudes are in the chart values. Arc endpoints use the centre of the largest basemap ring (circular-mean longitude and mean latitude of that ring's vertices), or an approximate course point where there is no polygon. They do not trace actual journeys. Marker positions are approximate. Lebanon — centre of its largest basemap ring (circular-mean longitude, mean latitude).",
      "classBreaks": "Equal-width arcs. Arc widths do not encode volume; each arc is a quadratic Bézier curve from origin endpoint to destination endpoint with its control point offset perpendicular to the chord by one quarter of the chord length, drawn on the side that keeps it clear of the chord midpoint label; arcs are schematic connectors, not routes, and where arcs would collide the offset side alternates by corridor order in the data table.",
      "claim": "Sudanese, Syrian, Afghan, Ukrainian and Venezuelan arcs show the two selected hosts per origin at end-2024; this selection does not by itself give the share of each origin’s displaced people in neighbouring states.",
      "highlightRegions": [
@@ -4487,12 +4487,12 @@
     {
      "question": "An IDP differs from a refugee because the IDP:",
      "options": [
-      "Has remained in the same home district",
       "Remains inside the country of displacement",
+      "Has remained in the same home district",
       "Has lost legal citizenship on departure",
       "Is awaiting a decision on an asylum claim"
      ],
-     "answerIndex": 1,
+     "answerIndex": 0,
      "explanation": "Border crossing is the legal-geographic dividing line.",
      "claimRef": "forced-displacement-refugees:categories-are-legal-geographies",
      "mapRef": null,
@@ -4630,13 +4630,13 @@
     {
      "id": "weeks-2020",
      "citation": "Weeks, J.R. Population: An Introduction to Concepts and Issues, 13th ed., Cengage, 2020 (©2021).",
-     "locator": "Ch. 6, cited for this unit's treatment of forced displacement refugees; no chapter title is recorded in this source record.",
+     "locator": "Ch. 6.",
      "vintage": "2020"
     },
     {
      "id": "unhcr-global-trends-2024",
      "citation": "UNHCR. Global Trends: Forced Displacement in 2024 (June 2025; 123.2 million forcibly displaced at end-2024; registration-based, unregistered displacement undercounted).",
-     "locator": "Trends at a Glance; chapters on IDPs (at least 42 percent in urban areas, with the note that the actual share is probably higher), refugees, asylum-seekers, resettlement and returns.",
+     "locator": "Trends at a Glance: components of 31.0 million refugees under UNHCR's mandate, 5.9 million Palestine refugees under UNRWA's mandate and 5.9 million other people in need of international protection; 73 percent of refugees and other people in need of international protection hosted in low- and middle-income countries (note 6) and 67 percent living in neighbouring countries. Chapters on IDPs (at least 42 percent in urban areas, with the note that the actual share is probably higher), refugees, asylum-seekers, resettlement and returns.",
      "vintage": "2024 (published 2025)"
     },
     {
@@ -4654,13 +4654,13 @@
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain.",
-     "locator": "De facto country geometry. Join by country name or alias. The course adds schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the mean of the vertices of its largest polygon. Overlay vertices in longitude, latitude order in degrees: kashmir-loc (74.0, 32.9), (74.1, 33.8), (74.0, 34.1), (74.5, 34.6), (76.1, 34.6), (77.0, 35.4). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (36.7, 47.9), (37.0, 48.7), (37.6, 49.0), (38.4, 49.3), (39.0, 49.9). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status (long-dash-dot Line of Control, short-dashed Crimea separation, dotted Donetsk/Luhansk oblast-limit approximation) and each must be labelled in the legend. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap file SHA-256 5610dbc67dd82912be7bb631b06a1398903704308ff0fad647b995e7b25322ed (course boundary specification).",
+     "locator": "De facto country geometry, with course-added schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the centre of its largest basemap ring (circular-mean longitude and mean latitude of that ring's vertices). Overlay vertices in longitude, latitude order in degrees: kashmir-loc (73.85, 33.35), (74.05, 33.95), (74.45, 34.35), (75.3, 34.55), (76.15, 34.65), (76.85, 35.05). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (38.05, 49.95), (37.6, 48.95), (37.0, 48.35), (36.95, 47.7), (37.35, 47.05). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status: a dash-dot Line of Control and dashed Crimea and Donetsk/Luhansk claim lines; the map caption lists each in-frame line by name. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap canonical-JSON SHA-256 5ed87dae679ccd7b3a292163532fef9d6d7968f50c62ff87cfcf9077663fc27d (course boundary specification). Historical events named in the boundary note are documented in UN General Assembly resolution 68/262 (27 March 2014, Crimea) and resolution ES-11/4 (12 October 2022, Donetsk, Kherson, Luhansk and Zaporizhzhia). The absence of a separate line for Kherson and Zaporizhzhia does not distinguish their claim status from Donetsk and Luhansk: all four oblasts were claimed in the same September 2022 acts, lie inside Ukraine's recognised boundary and take its fill; the Donbas line is the registry's schematic separation for Donetsk/Luhansk only and must not be read as a ranking of claims.",
      "vintage": "Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022; basemap identified by SHA-256 in locator"
     },
     {
      "id": "unhcr-rps-database-2024",
      "citation": "UNHCR. Refugee Population Statistics Database, end-2024 records (accessed December 2026), CC BY 4.0 with attribution to UNHCR.",
-     "locator": "Country-of-asylum and country-of-origin by country-of-asylum records at end-2024. Country totals sum refugees, asylum-seekers, other people in need of international protection and IDPs of concern where stated; origin–host pairs sum refugees, asylum-seekers and other people in need of international protection. Values rounded to two decimals in millions; missing or unregistered displacement is not imputed.",
+     "locator": "Country-of-asylum and country-of-origin by country-of-asylum records at end-2024. Country totals sum refugees, asylum-seekers, other people in need of international protection and IDPs of concern where stated; origin–host pairs sum refugees, asylum-seekers and other people in need of international protection. Values rounded to two decimals in millions, except the Democratic Republic of the Congo total, an approximate one-decimal reconstruction from its IDP and refugee/asylum-seeker components; missing or unregistered displacement is not imputed.",
      "vintage": "end-2024"
     },
     {
@@ -4806,7 +4806,7 @@
    "hoursNormal": 4,
    "hoursAccelerated": 0,
    "title": "Population projections and policy: UN DESA variants, pronatalist/antinatalist policy geography *(first-year-grad preview: cohort-component method)*",
-   "entry": "Will world population peak this century? UN DESA’s 2024 medium variant says yes: from 8.2 billion in 2024 to about 10.3 billion in the mid-2080s, then a slow decline to about 10.2 billion by 2100. UN DESA's probabilistic projection, as summarized in the 2024 release, puts the chance of a peak this century at about 80 percent; that is a model-based probability under its assumptions, not a property of the medium variant. A prediction interval for population in 2100 answers a different question. Each projection rests on assumptions about fertility, mortality and migration. Changing one assumption helps reveal how it shapes the result. We follow age groups forward using the cohort-component method. The chart shows the medium path at three dates. A locator supports an exercise on six countries. We also examine policies intended to encourage births and ask how to assess consent and access in family planning.",
+   "entry": "Will world population peak this century? UN DESA’s 2024 medium variant says yes: from 8.2 billion in 2024 to about 10.3 billion in the mid-2080s, then a slow decline to about 10.2 billion by 2100. UN DESA's probabilistic projection, as summarized in the 2024 release, puts the chance of a peak this century at about 80 percent; that is a model-based probability under its assumptions, not a property of the medium variant. A prediction interval for population in 2100 answers a different question. Each projection rests on assumptions about fertility, mortality and migration. Changing one assumption helps reveal how it shapes the result. We follow age groups forward using the cohort-component method. The chart shows the medium path at three dates. A locator supports an exercise on six countries. We also examine policies intended to encourage births, policies intended to reduce them, and how to assess consent and access in family planning.",
    "study": [
     {
      "heading": "Cohort-component method (preview)",
@@ -4847,7 +4847,7 @@
     },
     {
      "heading": "Family planning, coercion and pronatalist policy",
-     "text": "Fertility declined in countries such as Bangladesh, Iran, Rwanda and Ethiopia during periods when contraceptive supply, maternal and child health services and girls' education were expanding; describing each national effort as a voluntary programme, and crediting it with the decline, requires country programme evidence beyond the demographic series cited here. That timing does not measure how much of each decline the programme caused; a comparison group or a programme evaluation is needed. Health and rights reasons for offering services are a separate question from fertility effects. To investigate coercion, distinguish voluntary access from pressure to meet numerical targets. Check records of informed consent, refusal and sanctions. A decline in births does not show whether people could freely choose. The geographic standard is to distinguish voluntary services from coercion in every case, attribute claims about effects, and report who bore costs. Present-day policy debates in high-fertility settings centre on unmet need for contraception, adolescent childbearing (4.7 million babies born to mothers under 18 in 2024, per UN DESA) and service reach in rural and conflict-affected areas, not on numerical targets imposed from outside.",
+     "text": "Fertility declined in countries such as Bangladesh, Iran, Rwanda and Ethiopia during periods when contraceptive supply, maternal and child health services and girls' education were expanding; describing each national effort as a voluntary programme, and crediting it with the decline, requires country programme evidence beyond the demographic series cited here. That timing does not measure how much of each decline the programme caused; a comparison group or a programme evaluation is needed. Health and rights reasons for offering services are a separate question from fertility effects. To investigate coercion, distinguish voluntary access from pressure to meet numerical targets. Check records of informed consent, refusal and sanctions. A decline in births does not show whether people could freely choose. The geographic standard is to distinguish voluntary services from coercion in every case, attribute claims about effects, and report who bore costs. Present-day policy debates in high-fertility settings centre on unmet need for contraception, adolescent childbearing (4.7 million babies born to mothers under 18 in 2024, per UN DESA) and service reach in rural and conflict-affected areas, not on numerical targets imposed from outside. An antinatalist policy, as the term is used here, is one whose stated objective is to reduce fertility or population growth; a pronatalist policy's stated objective is to raise births. Voluntary family planning is neither by itself: its objective may be health, rights or birth spacing, whatever its effect on fertility. A numerical birth target backed by sanctions is antinatalist in objective and coercive in instrument; contraceptive access offered without a target is not made antinatalist by a falling birth rate. Compare the two directions by objective, instrument, consent and measured effect, stated separately for each case.",
      "takeaway": "Check consent, freedom to refuse and any penalties separately from the effect on fertility.",
      "sourceRefs": [
       "weeks-2020",
@@ -4856,7 +4856,7 @@
     },
     {
      "heading": "Using projections well",
-     "text": "Four rules. First, match horizon to certainty. Pension cohorts for the next fifteen years are already born. School entrants are already born only about five years ahead; later intakes depend on future births. Totals for 2100 are scenario illustrations. Second, always show variants or intervals, and state which assumption drives the spread. Third, update by vintage: WPP revisions have moved peaks and totals materially, so last edition's number is not this edition's. Fourth, separate projection from advocacy: governments, agencies, researchers and commentators use the same UN DESA tables to argue for migration openness or restriction, pronatalism or family planning, growth or degrowth; the tables constrain those arguments arithmetically but do not settle their values. A geographer's contribution is to make assumptions, geography and uncertainty explicit — which regions, which cohorts, which margins — so that policy debate argues about real quantities.",
+     "text": "Four rules. First, match horizon to certainty. Pension cohorts for the next fifteen years are already born. School entrants are already born only about five years ahead; later intakes depend on future births. Totals for 2100 are scenario illustrations. Second, show variants or intervals where the source publishes them; where only a central path is shown, say so and name the uncertainty that is omitted, and state which assumption drives any spread you do show. Third, update by vintage: WPP revisions have moved peaks and totals materially, so last edition's number is not this edition's. Fourth, separate projection from advocacy: governments, agencies, researchers and commentators use the same UN DESA tables to argue for migration openness or restriction, pronatalism or family planning, growth or degrowth; the tables constrain those arguments arithmetically but do not settle their values. A geographer's contribution is to make assumptions, geography and uncertainty explicit — which regions, which cohorts, which margins — so that policy debate argues about real quantities.",
      "takeaway": "Horizon, variants, vintage, and separation of arithmetic from advocacy.",
      "sourceRefs": [
       "un-desa-wpp-2024",
@@ -4865,8 +4865,8 @@
     },
     {
      "heading": "Common errors",
-     "text": "Four errors recur. First, citing projections as predictions without variant or vintage: editions and assumptions move the 2100 total by billions. Second, ignoring momentum in school and pension planning: pension cohorts twenty years ahead are largely already born, while most children who will need classrooms in twenty years are not yet born. Third, merging voluntary family planning with coercive programmes: their mechanisms, ethics and consent conditions differ. Fourth, reporting pronatalist aims as measured effects: a stated target is not an estimated effect, and timing and completed family size must be measured separately. State the variant, the vintage, the assumption that does the work and the uncertainty interval.",
-     "takeaway": "A projection is arithmetic under assumptions; cite variant, vintage and interval, or do not cite the number.",
+     "text": "Four errors recur. First, citing projections as predictions without variant or vintage: editions and assumptions move the 2100 total by billions. Second, ignoring momentum in school and pension planning: pension cohorts twenty years ahead are largely already born, while most children who will need classrooms in twenty years are not yet born. Third, merging voluntary family planning with coercive programmes: their mechanisms, ethics and consent conditions differ. Fourth, reporting pronatalist aims as measured effects: a stated target is not an estimated effect, and timing and completed family size must be measured separately. State the variant, the vintage, the assumption that does the work, and whether an uncertainty interval is shown or omitted.",
+     "takeaway": "A projection is arithmetic under assumptions; cite variant and vintage, and state what uncertainty is shown or omitted.",
      "sourceRefs": [
       "weeks-2020",
       "un-desa-wpp-2024",
@@ -5087,11 +5087,11 @@
      "question": "A population projection is best described as:",
      "options": [
       "A census extended by simple trend",
-      "Arithmetic under explicit assumptions",
       "A prediction of the certain future",
+      "Arithmetic under explicit assumptions",
       "A government target for population size"
      ],
-     "answerIndex": 1,
+     "answerIndex": 2,
      "explanation": "Variants show what assumptions imply; they are not forecasts of fate.",
      "claimRef": "population-projections-policy:using-projections-well",
      "mapRef": null,
@@ -5104,7 +5104,7 @@
      "options": [
       "Fertility falls below replacement in more regions as momentum fades",
       "Mortality rises sharply enough to offset births in most regions",
-      "Net international migration turns negative for the world as a whole",
+      "Net international migration turns negative worldwide",
       "The base population is revised down by several billion people"
      ],
      "answerIndex": 0,
@@ -5284,7 +5284,7 @@
     {
      "id": "naturalearth",
      "citation": "Natural Earth, 110m Admin 0 Countries (ne_110m_admin_0_countries), public domain.",
-     "locator": "De facto country geometry. Join by country name or alias. The course adds schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the mean of the vertices of its largest polygon. Overlay vertices in longitude, latitude order in degrees: kashmir-loc (74.0, 32.9), (74.1, 33.8), (74.0, 34.1), (74.5, 34.6), (76.1, 34.6), (77.0, 35.4). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (36.7, 47.9), (37.0, 48.7), (37.6, 49.0), (38.4, 49.3), (39.0, 49.9). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status (long-dash-dot Line of Control, short-dashed Crimea separation, dotted Donetsk/Luhansk oblast-limit approximation) and each must be labelled in the legend. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap file SHA-256 5610dbc67dd82912be7bb631b06a1398903704308ff0fad647b995e7b25322ed (course boundary specification).",
+     "locator": "De facto country geometry, with course-added schematic lines, hatching and the Crimea fill override. Point-only places use approximate course coordinates. For a country polygon, a point marker or arc endpoint uses the centre of its largest basemap ring (circular-mean longitude and mean latitude of that ring's vertices). Overlay vertices in longitude, latitude order in degrees: kashmir-loc (73.85, 33.35), (74.05, 33.95), (74.45, 34.35), (75.3, 34.55), (76.15, 34.65), (76.85, 35.05). crimea-claim (33.3, 46.15), (34.0, 45.95), (34.7, 45.85). donbas-claim (38.05, 49.95), (37.6, 48.95), (37.0, 48.35), (36.95, 47.7), (37.35, 47.05). crimea-fill (32.45, 45.35), (33.3, 46.15), (34.0, 45.95), (34.7, 45.85), (36.6, 45.4), (35.9, 44.95), (34.6, 44.42), (33.5, 44.62). Kherson and Zaporizhzhia have no separate line: the overlay shows selected separations only and is not an exhaustive inventory of claims, so absence of a line does not mean absence of a claim and has no legal meaning. Line styles differ by status: a dash-dot Line of Control and dashed Crimea and Donetsk/Luhansk claim lines; the map caption lists each in-frame line by name. Vertices are a generalized schematic approximation for a 110m basemap, not a surveyed boundary; do not read positions from them at local scale. Basemap canonical-JSON SHA-256 5ed87dae679ccd7b3a292163532fef9d6d7968f50c62ff87cfcf9077663fc27d (course boundary specification). Historical events named in the boundary note are documented in UN General Assembly resolution 68/262 (27 March 2014, Crimea) and resolution ES-11/4 (12 October 2022, Donetsk, Kherson, Luhansk and Zaporizhzhia). The absence of a separate line for Kherson and Zaporizhzhia does not distinguish their claim status from Donetsk and Luhansk: all four oblasts were claimed in the same September 2022 acts, lie inside Ukraine's recognised boundary and take its fill; the Donbas line is the registry's schematic separation for Donetsk/Luhansk only and must not be read as a ranking of claims.",
      "vintage": "Pinned to nvkelso/natural-earth-vector commit ca96624a of 2 June 2022; basemap identified by SHA-256 in locator"
     },
     {
@@ -5396,7 +5396,7 @@
       {
        "heading": "Common errors",
        "bullets": [
-        "A projection is arithmetic under assumptions; cite variant, vintage and interval, or do not cite the number."
+        "A projection is arithmetic under assumptions; cite variant and vintage, and state what uncertainty is shown or omitted."
        ],
        "mapRef": null
       }
