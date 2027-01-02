@@ -45,33 +45,66 @@ so existing sessions restore.
   cards/quiz panels (citations via footer slots; quiz storage
   shape unchanged), practice/status controls into pill classes.
 - **Literature** — module tabs on shared `ModuleTabs`, labels
-  standardized to Learn/Cards/Quiz/Practice/Lecture (tab ids
-  unchanged, deep links keep working); SM2 grade pills, quiz
-  option pills, primary reveal/retake/next pills.
+  standardized to Learn/Cards/Quiz/Practice, lecture player
+  inside Learn after the entry (legacy `?tab=lecture` maps to
+  Learn/`read`); SM2 grade pills, quiz option pills, primary
+  reveal/retake/next pills.
+- **Art** — unit Learn/Cards/Quiz/Practice tabs (lecture, study,
+  visuals, references inside Learn), SM-2 cards on `SrsDeck`
+  (Again/Hard/Good/Easy; gradeCard payload and card ids unchanged),
+  shared quiz/practice panels (recordQuiz / saveRubricAttempt
+  payloads unchanged; materials/safety/steps/self-checks in the
+  practice extras slot, citations in footer slots).
 - **History** — home search/Path/Plan/hours inputs into pill
   inputs/selects (was raw unstyled), unit Cards/Quiz/Practice
   route links + status buttons as pills, SRS grade pills
   (Again/Hard/Good/Easy), quiz option pills with semantic states.
+- **Earth & Astronomy, Geography** — unit Learn/Cards/Quiz/
+  Practice tabs (lecture, diagrams/maps inside Learn), shared
+  cards/quiz/practice panels. Synced settings keep their legacy
+  shapes through QuizPanel storage adapters (Earth
+  `quiz.answers` record + `quiz.recorded` fingerprint,
+  `cards.index`, `practice.checked`; Geography
+  `geography.quiz.<unit>` `{a, done}`, practice draft keys);
+  checkers preserved (Earth numeric + staged rubric, Geography
+  deterministic numeric/text with model answer only after a
+  correct check, rubric + self-rating). Orphan per-surface
+  panel/button CSS deleted.
+- **Math** — unit Learn/Cards/Quiz/Practice tabs (lecture inside
+  Learn), shared cards/quiz panels and one `PracticePanel` per
+  problem (KaTeX HTML injected into the shared panels); quiz
+  drafts keep the legacy `math:quiz:<section>:<unit>` key and
+  `{answers, submitted, recorded}` shape via a storage adapter,
+  gradeCard / recordQuiz / savePractice payloads unchanged.
+- **Physics, Apologetics** — per-unit routes kept (separate
+  pages, SRS queues, rubric prompt lists), cards on the shared
+  SM-2 `SrsDeck`, quizzes on `QuizPanel`, practice on
+  `RubricAttemptView` / `RubricPractice`, remaining controls in
+  the `sf-pill` / `sf-input` / `sf-select` system; payloads,
+  section keys, and routes unchanged.
 - **Study + Economics** — already the standard (`StudySection`).
 
 ## Residual (named, not migrated here)
 
-- **Literature Lecture tab** — transitional extra tab; standard is
-  lecture inside Learn. Moving it touches the lecture player
-  placement (separate leg).
 - **Biology Practice panel** — bespoke (code starter/checker,
   save separate from reveal); controls are pill classes, panel is
   not `PracticePanel`.
-- **Art, Math, Geography, Earth & Astronomy** — bespoke inline
-  cards/quiz/practice with surface semantics (Art SM2 quality +
-  visuals and radio-fieldset quiz, Math KaTeX + graded-set cards,
-  Geography setting-persisted quiz answers, Earth numeric-check
-  practice placed before cards). Their primary buttons are already
-  pill-styled per-surface (`*-button`); panel migration needs
-  per-surface behavior decisions, not a mechanical swap.
-- **Physics, Apologetics** — route-based cards/quiz/practice
-  (separate pages, SRS queues, rubric prompt lists); History got
-  pill controls for its routes, these two still use their own
-  button classes.
 - **Etch** — intentional microlearning variant (card lessons,
   daily quiz), not a Study-form module surface.
+
+## Home depth (Jan 2, 2027)
+
+Surface homes are Study-hub-style section cards, not every unit
+expanded down the page: each section/track/plan unit list folds
+into a closed native `<details>` (`SectionUnitsDetails`,
+`src/components/StudyForm/HomeUnits.tsx`, pill summary in
+`_study-form.scss`) naming its section and unit count. The full
+list stays in the DOM (find-in-page expands it); search, plan
+controls, and continue/start links stay outside the disclosure.
+Migrated: Physics, Geography (plan grouped by section), Earth &
+Astronomy, Literature, Apologetics (tracks; Start here and the
+objection finder stay open), FaithTech (normal sections and
+plan/role views grouped by section), Biology (plan preview;
+section/path cards already Study-form), History (schedule and
+section lists; search results stay expanded). Covered by
+`tests/home-depth.spec.ts`.

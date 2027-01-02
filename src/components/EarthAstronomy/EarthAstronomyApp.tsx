@@ -26,6 +26,7 @@ import type {
 } from '@/lib/earth-astronomy/types'
 import { DiagramFigure } from './DiagramFigure'
 import { HubSearch, SectionUnitList, UnitInteractive } from './Interactive'
+import { SectionUnitsDetails } from '@/components/StudyForm/HomeUnits'
 import { RichText } from './RichText'
 
 /**
@@ -78,18 +79,23 @@ function SectionCard({
       <h3>
         <Link href={`${basePath}/${section.id}`}>{section.title}</Link>
       </h3>
-      <ul className="ea-unit-list">
-        {section.units.map((u) => (
-          <li key={u.id}>
-            <Link href={`${basePath}/${section.id}/${u.slug}`}>
-              {u.id} · {u.title}
-            </Link>{' '}
-            <span className="ea-meta">
-              {formatHours(u.hours)}h{u.accelerated ? ' · accelerated' : ''}
-            </span>
-          </li>
-        ))}
-      </ul>
+      <SectionUnitsDetails
+        label={`Units in ${section.title}`}
+        count={section.units.length}
+      >
+        <ul className="ea-unit-list">
+          {section.units.map((u) => (
+            <li key={u.id}>
+              <Link href={`${basePath}/${section.id}/${u.slug}`}>
+                {u.id} · {u.title}
+              </Link>{' '}
+              <span className="ea-meta">
+                {formatHours(u.hours)}h{u.accelerated ? ' · accelerated' : ''}
+              </span>
+            </li>
+          ))}
+        </ul>
+      </SectionUnitsDetails>
     </article>
   )
 }
@@ -278,6 +284,18 @@ export async function EarthAstronomyUnitPage({
         )}
       </header>
 
+      <UnitInteractive
+        unit={{
+          id: unit.id,
+          slug: unit.slug,
+          sectionId: unitSectionId(unit),
+          title: unit.title,
+          practice: unit.practice,
+          cards: unit.cards,
+          quiz: unit.quiz,
+        }}
+        lectureOutline={unit.sections.map((s) => s.title)}
+        entry={
       <section className="ea-card" aria-label="Start here">
         <p className="ea-eyebrow">Start here</p>
         <p className="ea-invitation">{entry.invitation}</p>
@@ -310,18 +328,7 @@ export async function EarthAstronomyUnitPage({
           <RichText text={entry.whereThisLands} />
         </p>
       </section>
-
-      <UnitInteractive
-        unit={{
-          id: unit.id,
-          slug: unit.slug,
-          sectionId: unitSectionId(unit),
-          title: unit.title,
-          practice: unit.practice,
-          cards: unit.cards,
-          quiz: unit.quiz,
-        }}
-        lectureOutline={unit.sections.map((s) => s.title)}
+        }
       >
         <section aria-label="Study layer">
           <h2 className="ea-section-title">Go deeper</h2>
@@ -404,10 +411,10 @@ export async function EarthAstronomyUnitPage({
           <p>This is the final unit in the course.</p>
         )}
         <p className="ea-actions">
-          <Link href={homeHref(basePath)} className="ea-button ea-button-ghost">
+          <Link href={homeHref(basePath)} className="sf-pill">
             Back to hub
           </Link>
-          <a href={sitesHubHref} className="ea-button ea-button-ghost">
+          <a href={sitesHubHref} className="sf-pill">
             Sites Hub ↗
           </a>
         </p>

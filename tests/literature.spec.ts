@@ -161,7 +161,15 @@ test.describe('literature routes (preview host)', () => {
     await expect(page.getByText(`Question 1 of ${m.quiz.length}`)).toBeVisible()
     await page.getByRole('tab', { name: 'Practice' }).click()
     await expect(page.getByText(m.practice.title)).toBeVisible()
-    await page.getByRole('tab', { name: 'Lecture' }).click()
+    // Lecture lives inside Learn, never its own tab; the legacy
+    // ?tab=lecture deep link maps to Learn (read).
+    await expect(page.getByRole('tab', { name: 'Lecture' })).toHaveCount(0)
+    await page.getByRole('tab', { name: 'Learn' }).click()
+    await expect(
+      page.getByText(/No lecture is published|Short ·/),
+    ).toBeVisible()
+    await page.goto(`/literature/${section.slug}/${m.slug}?tab=lecture`)
+    await expect(page.getByText('Start here')).toBeVisible()
     await expect(
       page.getByText(/No lecture is published|Short ·/),
     ).toBeVisible()

@@ -18,9 +18,14 @@ import {
 } from "../src/lib/study/hosts";
 import { googleCredentialsForHost } from "../src/lib/study/google-credentials";
 import { publicSurfacesForHost } from "../src/lib/surfaces";
-import { createElement } from "react";
+import { createElement, createElement as h } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import MapFigure from "../src/components/Geography/MapFigure";
+import {
+	UnitShell,
+	geoQuizSessionRaw,
+	geoQuizSettingFromSession,
+} from "../src/components/Geography/GeographyProgress";
 import type {
 	GeographyMapData,
 	GeographyMapSpec,
@@ -195,8 +200,11 @@ test("geography unit page renders entry, maps, cards, quiz, practice, sources", 
 	const html = await res.text();
 	expect(html).toContain("The short version");
 	expect(html).toContain(firstUnit.title);
-	expect(html).toContain("Flashcards");
-	expect(html).toContain("Quiz");
+	// Study-form unit tab shell: Learn/Cards/Quiz/Practice tabs
+	// render server-side; panels mount per tab on the client.
+	expect(html).toContain("Learn");
+	expect(html).toContain(`Cards (${firstUnit.cards})`);
+	expect(html).toContain(`Quiz (${firstUnit.quiz})`);
 	expect(html).toContain("Practice");
 	expect(html).toContain("Sources");
 	expect(html).toContain("Geography hub");
@@ -259,35 +267,141 @@ test("geography robots/sitemap: noindex surface pattern", async ({ request }) =>
 	expect(await apexSitemap.text()).not.toContain("geography");
 });
 
+test("quiz storage adapter round-trips the synced setting shape", () => {
+	// Legacy partial session resumes at the first unanswered question.
+	expect(
+		JSON.parse(
+			geoQuizSessionRaw(
+				{ "geography.quiz.u1": JSON.stringify({ a: [2, null, 0], done: false }) },
+				"u1",
+				3,
+			) ?? "{}",
+		),
+	).toEqual({ answers: [2, null, 0], position: 1, recorded: false });
+	// Legacy complete + done: finished and recorded.
+	expect(
+		JSON.parse(
+			geoQuizSessionRaw(
+				{ "geography.quiz.u1": JSON.stringify({ a: [2, 1, 0], done: true }) },
+				"u1",
+				3,
+			) ?? "{}",
+		),
+	).toEqual({ answers: [2, 1, 0], position: 3, recorded: true });
+	// Complete but not done (answered last, never finished):
+	// finished position, unrecorded, so completion still records.
+	expect(
+		JSON.parse(
+			geoQuizSessionRaw(
+				{ "geography.quiz.u1": JSON.stringify({ a: [2, 1, 0], done: false }) },
+				"u1",
+				3,
+			) ?? "{}",
+		).recorded,
+	).toBe(false);
+	// Saving writes the exact legacy {a, done} setting back;
+	// done follows recorded, never mere completion.
+	expect(
+		geoQuizSettingFromSession(
+			JSON.stringify({ answers: [2, 1, 0], position: 3, recorded: false }),
+			3,
+		),
+	).toBe(JSON.stringify({ a: [2, 1, 0], done: false }));
+	expect(
+		geoQuizSettingFromSession(
+			JSON.stringify({ answers: [null, null, null], position: 0, recorded: false }),
+			3,
+		),
+	).toBe(JSON.stringify({ a: [null, null, null], done: false }));
+	// Corrupt / empty settings start fresh.
+	expect(geoQuizSessionRaw({}, "u1", 3)).toBeNull();
+	expect(
+		geoQuizSessionRaw({ "geography.quiz.u1": "not json" }, "u1", 3),
+	).toBeNull();
+});
+
+test("unit tab shell renders Learn with the reading layer", () => {
+	const html = renderToStaticMarkup(
+		h(
+			UnitShell,
+			{
+				unitId: firstUnit.id,
+				cards: [{ front: "F", back: "B" }],
+				quiz: [
+					{
+						question: "Q?",
+						options: ["a", "b"],
+						answerIndex: 0,
+						explanation: "Because.",
+					},
+				],
+				practice: [{ id: "practice-1", prompt: "Do it.", kind: "rubric" }],
+				children: h("p", null, "Reading layer"),
+			},
+		),
+	);
+	expect(html).toContain('role="tablist"');
+	expect(html).toContain("Learn");
+	expect(html).toContain("Cards (1)");
+	expect(html).toContain("Quiz (1)");
+	expect(html).toContain("Practice");
+	expect(html).toContain("Reading layer");
+	expect(html).toContain("Mark unit complete");
+});
+
 test("quiz answers and card flips survive refresh (signed out)", async ({
 	page,
 }) => {
-	// Three full navigations of a map-heavy unit page (goto, reload,
+	// Full navigations of a map-heavy unit page (goto, reload,
 	// hub + Back) plus hydration/state restore each time. The save
 	// itself is synchronous localStorage; what flakes under parallel
 	// suite load is page load/hydration time, so the budget matches
-	// the 180s heavy tests in this file instead of the 30s default
-	// (a passing run measured 23.1s of that 30s). Assertions stay
-	// condition-based with explicit waits, never sleeps.
+	// the 180s heavy tests in this file instead of the 30s default.
+	// Assertions stay condition-based with explicit waits.
 	test.setTimeout(180_000);
 	const wait = { timeout: 30_000 };
 	await page.goto(`${ORIGIN}${geographyUnitHref(firstUnit)}`);
-	const firstOption = page.locator(".geo-quiz-option input").first();
+	// Learn is the default tab (entry, lecture, maps, study).
+	await expect(page.getByRole("tab", { name: "Learn" })).toHaveAttribute(
+		"aria-selected",
+		"true",
+		wait,
+	);
+	await page.getByRole("tab", { name: /Quiz/ }).click();
+	const firstOption = page.locator(".sf-quiz-option").first();
 	await expect(firstOption).toBeEnabled(wait);
-	await firstOption.check();
-	await expect(page.locator(".geo-quiz-explanation").first()).toBeVisible(wait);
+	await firstOption.click();
+	await expect(page.locator(".sf-feedback").first()).toBeVisible(wait);
 	await page.reload();
-	await expect(page.locator(".geo-quiz-option input").first()).toBeChecked(wait);
-	await expect(page.locator(".geo-quiz-explanation").first()).toBeVisible(wait);
-	// Card flip by keyboard.
-	const card = page.locator(".geo-flashcard");
-	await card.focus();
+	// Session resumes at the first unanswered question.
+	await page.getByRole("tab", { name: /Quiz/ }).click();
+	await expect(
+		page.getByText(`Question 2 of ${firstUnit.quiz}`),
+	).toBeVisible(wait);
+	// Finish the quiz: score shows and the recorded session
+	// survives Back navigation.
+	for (let i = 1; i < firstUnit.quiz; i++) {
+		await page.locator(".sf-quiz-option").first().click();
+		await page
+			.getByRole("button", { name: /Next question|Finish quiz/ })
+			.click();
+	}
+	await expect(
+		page.getByText(new RegExp(`Score: \\d+ of ${firstUnit.quiz}`)),
+	).toBeVisible(wait);
+	// Card reveal by keyboard on the Cards tab.
+	await page.getByRole("tab", { name: /Cards/ }).click();
+	const reveal = page.getByRole("button", { name: "Reveal answer" });
+	await reveal.focus();
 	await page.keyboard.press("Enter");
-	await expect(card).toHaveAttribute("aria-pressed", "true", wait);
-	// Back navigation keeps the quiz session.
+	await expect(page.getByRole("button", { name: "Known" })).toBeVisible(wait);
+	// Back navigation keeps the recorded quiz session.
 	await page.goto(`${ORIGIN}/geography`);
 	await page.goBack();
-	await expect(page.locator(".geo-quiz-option input").first()).toBeChecked(wait);
+	await page.getByRole("tab", { name: /Quiz/ }).click();
+	await expect(
+		page.getByText(new RegExp(`Score: \\d+ of ${firstUnit.quiz}`)),
+	).toBeVisible(wait);
 });
 
 test("geography hub and unit have no horizontal overflow at 390px", async ({

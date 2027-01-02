@@ -58,10 +58,12 @@ Study-form surface (not a Study section, not a Sciences conglomerate).
   compose data, never rendered; the finished `caption` field renders
   and `alt` is the accessible description — code, sources);
   `$...$` math spans render server-side via KaTeX
-  (`htmlAndMathml`, strict). Client islands handle search, progress,
-  lecture, practice (numeric checker; rubric with expected values
-  hidden behind a staged reveal, worked solution separately revealed,
-  matching Study), flashcards, and quiz. Only slim summaries and the
+  (`htmlAndMathml`, strict). Client islands handle search and the
+  unit Study-form tab shell (Learn / Cards / Quiz / Practice,
+  lecture inside Learn) over the shared StudyForm panels: practice
+  (numeric checker; rubric with expected values hidden behind a
+  staged reveal, worked solution separately revealed, matching
+  Study), flashcards, and quiz. Only slim summaries and the
   interactive slice (practice/cards/quiz) cross to the client.
 
 ## Progress and auth

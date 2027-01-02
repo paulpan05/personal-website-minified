@@ -1,11 +1,21 @@
 'use client'
 
-import { useCallback, useEffect, useState } from 'react'
+import { useCallback, useEffect, useMemo, useState, type ReactNode } from 'react'
+import {
+  FlashcardDeck,
+  ModulePanel,
+  ModuleTabs,
+  PracticePanel,
+  QuizPanel,
+  type QuizStorageAdapter,
+} from '@/components/StudyForm/StudyForm'
 import type { SectionState } from '@/components/Study/StudySection'
 import { applyLocalAction, loadLocalState } from '@/lib/study/local-state'
 
 /**
- * Math progress + assessment islands. Progress reuses the shared
+ * Math progress + assessment islands on the shared Study-form
+ * panels (ModuleTabs shell, FlashcardDeck, QuizPanel, multi-item
+ * PracticePanel). Progress reuses the shared
  * section-keyed state engine under section `math`: signed out it
  * lives in localStorage, signed in it syncs via /api/state, and
  * the sign-in merge prompt folds local progress into the account.
@@ -125,12 +135,12 @@ export function MathUnitStatus({ unitId }: { unitId: string }) {
   const ctx = useMathState()
   const status = ctx.state?.topics.find((t) => t.topic_id === unitId)?.status
   return (
-    <div className="math-unit-status">
+    <div>
       <SyncNote ctx={ctx} />
-      <div className="math-actions" role="group" aria-label="Unit progress">
+      <div className="sf-controls" role="group" aria-label="Unit progress">
         <button
           type="button"
-          className={status === 'in-progress' ? 'math-button' : 'math-button math-button-ghost'}
+          className={status === 'in-progress' ? 'sf-pill sf-pill-primary' : 'sf-pill'}
           aria-pressed={status === 'in-progress'}
           onClick={() =>
             void ctx.post({
@@ -144,7 +154,7 @@ export function MathUnitStatus({ unitId }: { unitId: string }) {
         </button>
         <button
           type="button"
-          className={status === 'complete' ? 'math-button' : 'math-button math-button-ghost'}
+          className={status === 'complete' ? 'sf-pill sf-pill-primary' : 'sf-pill'}
           aria-pressed={status === 'complete'}
           onClick={() =>
             void ctx.post({
@@ -161,10 +171,82 @@ export function MathUnitStatus({ unitId }: { unitId: string }) {
   )
 }
 
+type MathTab = 'learn' | 'cards' | 'quiz' | 'practice'
+
+/**
+ * Unit shell (Study form): Learn / Cards / Quiz / Practice pill
+ * tabs, lecture inside Learn. The slots arrive server-rendered
+ * (KaTeX HTML, diagrams, lecture island) from MathApp; only the
+ * active panel mounts, as on the other migrated surfaces. Drafts
+ * survive tab switches via the panels' storage keys.
+ */
+export function MathUnitShell({
+  cardCount,
+  quizCount,
+  practiceCount,
+  learn,
+  cards,
+  quiz,
+  practice,
+}: {
+  cardCount: number
+  quizCount: number
+  practiceCount: number
+  learn: ReactNode
+  cards: ReactNode
+  quiz: ReactNode
+  practice: ReactNode
+}) {
+  const [tab, setTab] = useState<MathTab>('learn')
+  return (
+    <>
+      <ModuleTabs
+        ariaLabel="Unit"
+        idPrefix="math-unit"
+        tabs={[
+          { id: 'learn', label: 'Learn' },
+          { id: 'cards', label: `Cards (${cardCount})` },
+          { id: 'quiz', label: `Quiz (${quizCount})` },
+          { id: 'practice', label: `Practice (${practiceCount})` },
+        ]}
+        value={tab}
+        onChange={setTab}
+      />
+      {tab === 'learn' ? (
+        <ModulePanel idPrefix="math-unit" tab="learn">
+          {learn}
+        </ModulePanel>
+      ) : null}
+      {tab === 'cards' ? (
+        <ModulePanel idPrefix="math-unit" tab="cards">
+          {cards}
+        </ModulePanel>
+      ) : null}
+      {tab === 'quiz' ? (
+        <ModulePanel idPrefix="math-unit" tab="quiz">
+          {quiz}
+        </ModulePanel>
+      ) : null}
+      {tab === 'practice' ? (
+        <ModulePanel idPrefix="math-unit" tab="practice">
+          {practice}
+        </ModulePanel>
+      ) : null}
+    </>
+  )
+}
+
 export interface RenderedCard {
   frontHtml: string
   backHtml: string
   sourceHtml: string
+}
+
+/** KaTeX HTML from the server, injected verbatim into shared panels. */
+function Html({ html, className }: { html: string; className?: string }) {
+  return (
+    <span className={className} dangerouslySetInnerHTML={{ __html: html }} />
+  )
 }
 
 export function MathCards({
@@ -175,82 +257,26 @@ export function MathCards({
   cards: RenderedCard[]
 }) {
   const ctx = useMathState()
-  const [index, setIndex] = useState(0)
-  const [flipped, setFlipped] = useState(false)
-  const card = cards[index]
-  const graded = new Set(ctx.state?.cards.map((c) => c.card_id) ?? [])
-  const grade = (known: boolean) => {
-    void ctx.post({
-      type: 'gradeCard',
-      cardId: `${unitId}:${index}`,
-      ease: known ? 2.6 : 1.8,
-      intervalDays: known ? 3 : 0,
-      repetitions: known ? 1 : 0,
-      dueAt: new Date(
-        Date.now() + (known ? 3 : 0) * 24 * 60 * 60 * 1000,
-      ).toISOString(),
-    })
-    setFlipped(false)
-    setIndex((i) => Math.min(cards.length - 1, i + 1))
-  }
   return (
-    <div className="math-cards">
-      <p className="math-meta">
-        Card {index + 1} of {cards.length}
-        {graded.size ? ` · ${graded.size} graded in this unit` : ''}
-      </p>
-      <button
-        type="button"
-        className="math-flashcard"
-        aria-label={flipped ? 'Flashcard back; activate to flip to front' : 'Flashcard front; activate to reveal back'}
-        onClick={() => setFlipped((f) => !f)}
-      >
-        <span
-          dangerouslySetInnerHTML={{
-            __html: flipped ? card.backHtml : card.frontHtml,
-          }}
-        />
-        <span className="math-meta">{flipped ? 'Back — tap to flip' : 'Tap to reveal'}</span>
-      </button>
-      <p
-        className="math-meta"
-        dangerouslySetInnerHTML={{ __html: card.sourceHtml }}
-      />
-      <div className="math-actions">
-        <button
-          type="button"
-          className="math-button math-button-ghost"
-          disabled={index === 0}
-          onClick={() => {
-            setFlipped(false)
-            setIndex((i) => Math.max(0, i - 1))
-          }}
-        >
-          Previous
-        </button>
-        <button
-          type="button"
-          className="math-button math-button-ghost"
-          onClick={() => grade(false)}
-        >
-          Still learning
-        </button>
-        <button type="button" className="math-button" onClick={() => grade(true)}>
-          I know this
-        </button>
-        <button
-          type="button"
-          className="math-button math-button-ghost"
-          disabled={index >= cards.length - 1}
-          onClick={() => {
-            setFlipped(false)
-            setIndex((i) => Math.min(cards.length - 1, i + 1))
-          }}
-        >
-          Next
-        </button>
-      </div>
-    </div>
+    <FlashcardDeck
+      cards={cards.map((card) => ({
+        front: <Html html={card.frontHtml} />,
+        back: <Html html={card.backHtml} />,
+        footer: <Html html={card.sourceHtml} className="math-meta" />,
+      }))}
+      onGrade={(index, known) =>
+        void ctx.post({
+          type: 'gradeCard',
+          cardId: `${unitId}:${index}`,
+          ease: known ? 2.6 : 1.8,
+          intervalDays: known ? 3 : 0,
+          repetitions: known ? 1 : 0,
+          dueAt: new Date(
+            Date.now() + (known ? 3 : 0) * 24 * 60 * 60 * 1000,
+          ).toISOString(),
+        })
+      }
+    />
   )
 }
 
@@ -262,10 +288,70 @@ export interface RenderedQuizItem {
   sourceHtml: string
 }
 
-interface QuizDraft {
-  answers: Array<number | null>
-  submitted: boolean
-  recorded: boolean
+/**
+ * Quiz session storage bridge. The legacy Math draft under
+ * `math:quiz:<section>:<unit>` is {answers, submitted, recorded};
+ * QuizPanel speaks {answers, position, recorded}. The adapter
+ * translates both ways so an in-progress or submitted legacy
+ * session restores exactly (submitted = finished position) and
+ * new writes keep the legacy `submitted` flag alongside
+ * `position` — same key, same answers, no orphaned drafts.
+ */
+export function mathQuizLoadValue(
+  raw: string | null,
+  total: number,
+): string | null {
+  if (!raw) return null
+  try {
+    const saved = JSON.parse(raw) as {
+      answers?: unknown
+      submitted?: unknown
+      position?: unknown
+      recorded?: unknown
+    } | null
+    if (!saved || !Array.isArray(saved.answers)) return raw
+    // Unsubmitted legacy drafts resume at the first open question
+    // (or the last one when all are answered) — never auto-finish,
+    // so opening the tab cannot record an unsubmitted quiz.
+    const answers = saved.answers as unknown[]
+    const firstOpen = answers.findIndex((a) => typeof a !== 'number')
+    const position =
+      typeof saved.position === 'number'
+        ? saved.position
+        : saved.submitted
+          ? total
+          : firstOpen >= 0
+            ? firstOpen
+            : answers.length < total
+              ? answers.length
+              : Math.max(total - 1, 0)
+    return JSON.stringify({
+      answers: saved.answers,
+      position,
+      recorded: Boolean(saved.recorded),
+    })
+  } catch {
+    return raw
+  }
+}
+
+export function mathQuizSaveValue(value: string, total: number): string {
+  try {
+    const saved = JSON.parse(value) as {
+      answers?: unknown
+      position?: unknown
+      recorded?: unknown
+    }
+    return JSON.stringify({
+      answers: saved.answers,
+      submitted:
+        typeof saved.position === 'number' && saved.position >= total,
+      recorded: Boolean(saved.recorded),
+      position: saved.position,
+    })
+  } catch {
+    return value
+  }
 }
 
 export function MathQuiz({
@@ -279,151 +365,58 @@ export function MathQuiz({
 }) {
   const ctx = useMathState()
   const storageKey = `math:quiz:${sectionId}:${unitId}`
-  const [draft, setDraft] = useState<QuizDraft>({
-    answers: items.map(() => null),
-    submitted: false,
-    recorded: false,
-  })
-  const [restored, setRestored] = useState(false)
-
-  // Restore in-progress answers so refresh/Back keeps quiz state.
-  useEffect(() => {
-    try {
-      const raw = window.localStorage.getItem(storageKey)
-      if (raw) {
-        const parsed = JSON.parse(raw) as Partial<QuizDraft>
-        if (Array.isArray(parsed.answers)) {
-          setDraft({
-            answers: items.map((_, i) =>
-              typeof parsed.answers?.[i] === 'number'
-                ? (parsed.answers[i] as number)
-                : null,
-            ),
-            submitted: Boolean(parsed.submitted),
-            recorded: Boolean(parsed.recorded),
-          })
+  const storage = useMemo<QuizStorageAdapter>(
+    () => ({
+      load: () => {
+        try {
+          return mathQuizLoadValue(
+            window.localStorage.getItem(storageKey),
+            items.length,
+          )
+        } catch {
+          return null
         }
-      }
-    } catch {
-      // Corrupt draft: start fresh.
-    }
-    setRestored(true)
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [storageKey])
-
-  const save = (next: QuizDraft) => {
-    setDraft(next)
-    try {
-      window.localStorage.setItem(storageKey, JSON.stringify(next))
-    } catch {
-      // Storage blocked: quiz still works for this view.
-    }
-  }
-
-  const score = items.reduce(
-    (sum, item, i) => sum + (draft.answers[i] === item.answer ? 1 : 0),
-    0,
+      },
+      save: (value) => {
+        try {
+          window.localStorage.setItem(
+            storageKey,
+            mathQuizSaveValue(value, items.length),
+          )
+        } catch {
+          /* storage blocked: session lives in memory */
+        }
+      },
+    }),
+    [storageKey, items.length],
   )
-  const answered = draft.answers.filter((a) => a !== null).length
-
-  const submit = () => {
-    const next = { ...draft, submitted: true, recorded: true }
-    save(next)
-    if (!draft.recorded) {
-      void ctx.post({
-        type: 'recordQuiz',
-        scope: `${sectionId}:${unitId}`,
-        score,
-        total: items.length,
-      })
-    }
-  }
-
   return (
-    <div className="math-quiz">
-      <p className="math-meta">
-        {answered} of {items.length} answered
-        {draft.submitted ? ` · score ${score}/${items.length}` : ''}
-        {restored && answered > 0 && !draft.submitted
-          ? ' · restored from this browser'
-          : ''}
-      </p>
-      {items.map((item, i) => (
-        <fieldset key={i} className="math-quiz-item">
-          <legend>
-            <span dangerouslySetInnerHTML={{ __html: item.qHtml }} />
-          </legend>
-          {item.optionsHtml.map((optionHtml, j) => {
-            const chosen = draft.answers[i] === j
-            const correct = item.answer === j
-            return (
-              <label
-                key={j}
-                className={
-                  draft.submitted && correct
-                    ? 'math-quiz-option math-quiz-correct'
-                    : draft.submitted && chosen
-                      ? 'math-quiz-option math-quiz-wrong'
-                      : 'math-quiz-option'
-                }
-              >
-                <input
-                  type="radio"
-                  name={`${unitId}-quiz-${i}`}
-                  checked={chosen}
-                  disabled={draft.submitted}
-                  onChange={() => {
-                    const answers = [...draft.answers]
-                    answers[i] = j
-                    save({ ...draft, answers })
-                  }}
-                />
-                <span dangerouslySetInnerHTML={{ __html: optionHtml }} />
-                {draft.submitted && correct ? <span aria-hidden="true"> ✓</span> : null}
-                {draft.submitted && chosen && !correct ? (
-                  <span aria-hidden="true"> ✗</span>
-                ) : null}
-              </label>
-            )
-          })}
-          {draft.submitted ? (
-            <p className="math-quiz-explanation">
-              <span dangerouslySetInnerHTML={{ __html: item.explanationHtml }} />{' '}
-              <span
-                className="math-meta"
-                dangerouslySetInnerHTML={{ __html: item.sourceHtml }}
-              />
-            </p>
-          ) : null}
-        </fieldset>
-      ))}
-      <div className="math-actions">
-        {!draft.submitted ? (
-          <button
-            type="button"
-            className="math-button"
-            disabled={answered < items.length}
-            onClick={submit}
-          >
-            Submit quiz
-          </button>
-        ) : (
-          <button
-            type="button"
-            className="math-button math-button-ghost"
-            onClick={() =>
-              save({
-                answers: items.map(() => null),
-                submitted: false,
-                recorded: false,
-              })
-            }
-          >
-            Retake quiz
-          </button>
-        )}
-      </div>
-    </div>
+    <QuizPanel
+      storage={storage}
+      // Legacy Math let a pick change before submitting.
+      allowChange
+      questions={items.map((item) => ({
+        question: <Html html={item.qHtml} />,
+        options: item.optionsHtml.map((html, oi) => (
+          <Html key={oi} html={html} />
+        )),
+        answer: item.answer,
+        why: <Html html={item.explanationHtml} />,
+        footer: (
+          <p>
+            <Html html={item.sourceHtml} className="math-meta" />
+          </p>
+        ),
+      }))}
+      onComplete={(score, total) =>
+        void ctx.post({
+          type: 'recordQuiz',
+          scope: `${sectionId}:${unitId}`,
+          score,
+          total,
+        })
+      }
+    />
   )
 }
 
@@ -435,6 +428,13 @@ export interface RenderedPracticeItem {
   sourceHtml: string
 }
 
+/**
+ * Multi-item practice: one extended PracticePanel per problem
+ * (attempt draft under `math:practice:<unit>:<i>`, KaTeX rubric
+ * criteria, model solution, 1–5 self-rating). Rating posts the
+ * exact legacy savePractice payload; reveal alone posts nothing,
+ * as before.
+ */
 export function MathPractice({
   unitId,
   items,
@@ -443,97 +443,48 @@ export function MathPractice({
   items: RenderedPracticeItem[]
 }) {
   const ctx = useMathState()
-  const [revealed, setRevealed] = useState<Record<number, 'rubric' | 'solution'>>({})
-  const [ratings, setRatings] = useState<Record<number, number>>({})
   return (
-    <div className="math-practice">
+    <div>
       <p className="math-meta">
         Work each problem first, then check yourself against the rubric and
         model solution. Self-judged — no automated grading.
       </p>
       {items.map((item, i) => (
         <article key={i} className="math-practice-item">
-          <p className="math-eyebrow">
-            {item.kind} · problem {i + 1}
-          </p>
-          <p dangerouslySetInnerHTML={{ __html: item.promptHtml }} />
-          <div className="math-actions">
-            <button
-              type="button"
-              className="math-button math-button-ghost"
-              aria-expanded={Boolean(revealed[i])}
-              onClick={() =>
-                setRevealed((r) => ({ ...r, [i]: r[i] ? r[i] : 'rubric' }))
-              }
-            >
-              Show rubric
-            </button>
-            {revealed[i] ? (
-              <button
-                type="button"
-                className="math-button math-button-ghost"
-                aria-expanded={revealed[i] === 'solution'}
-                onClick={() =>
-                  setRevealed((r) => ({ ...r, [i]: 'solution' }))
-                }
-              >
-                Show model solution
-              </button>
-            ) : null}
-          </div>
-          {revealed[i] ? (
-            <>
-              <h4>Rubric</h4>
-              <ul>
-                {item.rubricHtml.map((html, j) => (
-                  <li key={j} dangerouslySetInnerHTML={{ __html: html }} />
-                ))}
-              </ul>
-            </>
-          ) : null}
-          {revealed[i] === 'solution' ? (
-            <>
-              <h4>Model solution</h4>
-              <div
-                className="math-solution"
-                dangerouslySetInnerHTML={{ __html: item.solutionHtml }}
-              />
-              <p
-                className="math-meta"
-                dangerouslySetInnerHTML={{ __html: item.sourceHtml }}
-              />
-              <div
-                className="math-actions"
-                role="group"
-                aria-label={`Self-rating for problem ${i + 1}`}
-              >
-                <span className="math-meta">Self-rating:</span>
-                {[1, 2, 3, 4, 5].map((rating) => (
-                  <button
-                    key={rating}
-                    type="button"
-                    className={
-                      ratings[i] === rating
-                        ? 'math-button'
-                        : 'math-button math-button-ghost'
-                    }
-                    aria-pressed={ratings[i] === rating}
-                    onClick={() => {
-                      setRatings((r) => ({ ...r, [i]: rating }))
-                      void ctx.post({
-                        type: 'savePractice',
-                        questionId: `${unitId}:${i}`,
-                        rating,
-                        durationSec: 0,
-                      })
-                    }}
-                  >
-                    {rating}
-                  </button>
-                ))}
-              </div>
-            </>
-          ) : null}
+          <PracticePanel
+            title={`${item.kind} · problem ${i + 1}`}
+            prompt={
+              <p>
+                <Html html={item.promptHtml} />
+              </p>
+            }
+            rubric={item.rubricHtml.map((html, ri) => (
+              <Html key={ri} html={html} />
+            ))}
+            model={
+              <>
+                <div
+                  className="math-solution"
+                  dangerouslySetInnerHTML={{ __html: item.solutionHtml }}
+                />
+                <p>
+                  <Html html={item.sourceHtml} className="math-meta" />
+                </p>
+              </>
+            }
+            modelLabel="Show model solution"
+            modelHeading="Model solution"
+            storageKey={`math:practice:${unitId}:${i}`}
+            rating
+            onRating={(rating) =>
+              void ctx.post({
+                type: 'savePractice',
+                questionId: `${unitId}:${i}`,
+                rating,
+                durationSec: 0,
+              })
+            }
+          />
         </article>
       ))}
     </div>

@@ -132,20 +132,6 @@
   color: $on-accent;
 }
 
-.art-button-ghost {
-  background-color: $surface;
-  color: $accent;
-}
-
-.art-button-ghost:visited {
-  color: $accent;
-}
-
-.art-button:disabled {
-  opacity: 0.55;
-  cursor: default;
-}
-
 .art-back {
   font-family: $font-meta;
   font-size: 0.875rem;
@@ -253,78 +239,6 @@
 
 .art-diagram-step {
   font-weight: 700;
-}
-
-.art-card-front {
-  font-size: 1.125rem;
-  font-weight: 600;
-}
-
-.art-quiz-item {
-  border: 1px solid $border;
-  border-radius: $radius-sm;
-  margin: 0 0 1rem;
-  padding: 0.875rem 1rem;
-  min-width: 0;
-
-  legend {
-    font-weight: 600;
-    padding: 0 0.25rem;
-  }
-}
-
-.art-quiz-option {
-  display: block;
-  padding: 0.375rem 0.5rem;
-  border-radius: $radius-sm;
-  cursor: pointer;
-}
-
-.art-quiz-correct {
-  background-color: $teal-bg;
-}
-
-.art-quiz-wrong {
-  background-color: $red-bg;
-}
-
-.art-response-label {
-  display: block;
-  font-weight: 600;
-  margin-top: 1rem;
-}
-
-.art-response {
-  width: 100%;
-  max-width: 100%;
-  box-sizing: border-box;
-  font: inherit;
-  color: $text;
-  background-color: $surface;
-  border: 1px solid $border;
-  border-radius: $radius-sm;
-  padding: 0.625rem 0.75rem;
-}
-
-.art-video {
-  display: block;
-  width: 100%;
-  max-width: 100%;
-  border-radius: $radius-sm;
-  background-color: $surface2;
-}
-
-.art-chapters {
-  margin: 0.5rem 0;
-  padding-inline-start: 1.25rem;
-}
-
-.art-chapter {
-  background: none;
-  border: none;
-  color: $accent;
-  text-align: start;
-  padding: 0.25rem 0;
 }
 
 .art-prev-next {

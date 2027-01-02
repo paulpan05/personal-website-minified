@@ -6,6 +6,10 @@ import type {
   SectionState,
 } from '@/components/Study/StudySection'
 import { applyLocalAction, loadLocalState } from '@/lib/study/local-state'
+import {
+  parseQuizSession,
+  serializeQuizSession,
+} from '@/components/StudyForm/StudyForm'
 
 /**
  * Earth/Astronomy progress under the stable section key
@@ -111,4 +115,65 @@ export function unitStatus(
  * position/speed/completed, practice checks). */
 export function unitSettingKey(unitId: string, name: string): string {
   return `${SECTION}.${unitId}.${name}`
+}
+
+/**
+ * Quiz storage adapter conversions (UI convergence): the synced
+ * settings keep their exact legacy shape — `quiz.answers` is a
+ * {questionId: optionIndex} record and `quiz.recorded` the
+ * answers fingerprint of the recorded attempt ('' when none) —
+ * while QuizPanel persists {answers, position, recorded}. A
+ * legacy session resumes at the first unanswered question; a
+ * complete one lands on the score, recorded only when the
+ * fingerprint still matches (a mismatch re-records once).
+ */
+export function earthQuizSessionRaw(
+  settings: Record<string, string>,
+  unitId: string,
+  quizIds: readonly string[],
+): string | null {
+  const raw = settings[unitSettingKey(unitId, 'quiz.answers')]
+  if (!raw) return null
+  let record: Record<string, unknown>
+  try {
+    record = JSON.parse(raw) as Record<string, unknown>
+  } catch {
+    return null
+  }
+  if (!record || typeof record !== 'object' || Array.isArray(record))
+    return null
+  const answers = quizIds.map((id) => {
+    const value = record[id]
+    return typeof value === 'number' &&
+      Number.isInteger(value) &&
+      value >= 0
+      ? value
+      : null
+  })
+  if (answers.every((a) => a === null)) return null
+  const firstOpen = answers.findIndex((a) => a === null)
+  const complete = firstOpen === -1
+  return serializeQuizSession({
+    answers,
+    position: complete ? quizIds.length : firstOpen,
+    recorded:
+      complete &&
+      settings[unitSettingKey(unitId, 'quiz.recorded')] === answers.join(','),
+  })
+}
+
+export function earthQuizSettingsFromSession(
+  raw: string,
+  quizIds: readonly string[],
+): { answers: string; recorded: string } | null {
+  const session = parseQuizSession(raw, quizIds.length)
+  if (!session) return null
+  const record: Record<string, number> = {}
+  session.answers.forEach((answer, i) => {
+    if (answer !== null) record[quizIds[i]] = answer
+  })
+  return {
+    answers: JSON.stringify(record),
+    recorded: session.recorded ? session.answers.join(',') : '',
+  }
 }

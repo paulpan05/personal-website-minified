@@ -95,42 +95,6 @@
   margin: 0.75rem 0;
 }
 
-.geo-button {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-  background-color: $accent;
-  color: $on-accent;
-  border: 1px solid $accent;
-  border-radius: $pill;
-  padding: 0.5rem 1rem;
-  font-weight: 700;
-  text-decoration: none;
-  overflow-wrap: anywhere;
-
-  &:visited {
-    color: $on-accent;
-  }
-
-  &:disabled {
-    opacity: 0.5;
-    cursor: not-allowed;
-  }
-
-  &:active {
-    transform: translateY(1px);
-  }
-}
-
-.geo-button-ghost {
-  background-color: $surface;
-  color: $accent;
-
-  &:visited {
-    color: $accent;
-  }
-}
-
 .geo-section-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(16rem, 100%), 1fr));
@@ -333,124 +297,9 @@
   max-width: 100%;
 }
 
-.geo-flashcard {
-  display: grid;
-  gap: 0.5rem;
-  width: 100%;
-  min-height: 8rem;
-  text-align: left;
-  background-color: $surface2;
-  color: $text;
-  border: 1px solid $accent;
-  border-radius: $radius;
-  padding: $card-pad;
-  overflow-wrap: anywhere;
-
-  &:active {
-    transform: translateY(1px);
-  }
-}
-
-.geo-flashcard-side {
-  font-family: $font-meta;
-  font-size: 0.8rem;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  color: $dim;
-}
-
-.geo-quiz-item {
-  border: 1px solid $border;
-  border-radius: $radius-sm;
-  padding: 1rem;
-  margin: 0 0 1rem;
-  min-width: 0;
-
-  legend {
-    font-weight: 700;
-    padding: 0 0.25rem;
-    overflow-wrap: anywhere;
-  }
-}
-
-.geo-quiz-option {
-  display: flex;
-  gap: 0.5rem;
-  align-items: flex-start;
-  min-height: 44px;
-  padding: 0.5rem;
-  border-radius: $radius-sm;
-  cursor: pointer;
-  overflow-wrap: anywhere;
-
-  input {
-    margin-top: 0.3rem;
-    flex: none;
-  }
-}
-
-.geo-correct {
-  background-color: $teal-bg;
-}
-
-.geo-wrong {
-  background-color: $red-bg;
-}
-
-.geo-quiz-explanation {
-  max-width: 72ch;
-}
-
 .geo-practice-item {
   border-top: 1px solid $border;
   padding: 1rem 0;
-}
-
-.geo-practice-label {
-  display: grid;
-  gap: 0.4rem;
-  font-weight: 700;
-}
-
-.geo-input {
-  font: inherit;
-  color: $text;
-  background-color: $surface;
-  border: 1px solid $border;
-  border-radius: $radius-sm;
-  padding: 0.6rem 0.75rem;
-  width: 100%;
-  max-width: 100%;
-  box-sizing: border-box;
-}
-
-.geo-speed {
-  width: auto;
-  min-height: 44px;
-}
-
-.geo-video {
-  display: block;
-  width: 100%;
-  max-width: 100%;
-  border-radius: $radius-sm;
-  background-color: $surface2;
-}
-
-.geo-chapters {
-  display: grid;
-  gap: 0.25rem;
-  padding-left: 1.25rem;
-}
-
-.geo-chapter {
-  min-height: 44px;
-  background: none;
-  border: none;
-  color: $accent;
-  text-align: left;
-  padding: 0.4rem 0.5rem;
-  overflow-wrap: anywhere;
 }
 
 .geo-sources {

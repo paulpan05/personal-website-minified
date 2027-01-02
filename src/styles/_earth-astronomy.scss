@@ -105,27 +105,6 @@
   align-items: center;
 }
 
-.ea-button {
-  display: inline-block;
-  border: 1px solid $accent;
-  border-radius: $pill;
-  background-color: $accent;
-  color: $on-accent;
-  padding: 0.45rem 1rem;
-  text-decoration: none;
-  font-weight: 600;
-
-  &:disabled {
-    opacity: 0.55;
-    cursor: default;
-  }
-}
-
-.ea-button-ghost {
-  background-color: transparent;
-  color: $accent;
-}
-
 .ea-back {
   font-family: $font-meta;
   font-size: 0.875rem;
@@ -184,8 +163,7 @@
 }
 
 .ea-bullets,
-.ea-sources,
-.ea-rubric {
+.ea-sources {
   margin: 0.5rem 0;
   padding-left: 1.25rem;
 
@@ -193,11 +171,6 @@
     margin-bottom: 0.5rem;
     max-width: 72ch;
   }
-}
-
-.ea-rubric {
-  list-style: none;
-  padding-left: 0;
 }
 
 .ea-citation {
@@ -236,84 +209,6 @@
   font-family: $font-meta;
   font-size: 0.875rem;
   line-height: 1.5;
-}
-
-.ea-video {
-  width: 100%;
-  max-width: 100%;
-  height: auto;
-  aspect-ratio: 16 / 9;
-  display: block;
-  margin-top: 0.5rem;
-  background-color: $surface2;
-}
-
-.ea-chapters {
-  margin: 0.75rem 0 0;
-  padding-left: 1.25rem;
-
-  li {
-    margin-bottom: 0.25rem;
-  }
-}
-
-.ea-chapter {
-  background: none;
-  border: none;
-  padding: 0;
-  color: $accent;
-  text-align: left;
-}
-
-.ea-flashcard {
-  border: 1px solid $border;
-  border-radius: $radius-sm;
-  background-color: $surface2;
-  padding: $card-pad;
-  margin-bottom: 0.75rem;
-}
-
-.ea-flashcard-text {
-  font-size: 1.125rem;
-  max-width: 72ch;
-}
-
-.ea-quiz-item {
-  border-top: 1px solid $border;
-  padding-top: 0.75rem;
-  margin-top: 0.75rem;
-}
-
-.ea-options {
-  display: flex;
-  flex-direction: column;
-  gap: 0.5rem;
-  margin: 0.5rem 0;
-}
-
-.ea-option {
-  text-align: left;
-  border: 1px solid $border;
-  border-radius: $radius-sm;
-  background-color: $surface;
-  color: $text;
-  padding: 0.625rem 0.875rem;
-  max-width: 100%;
-  overflow-wrap: anywhere;
-}
-
-.ea-option-correct {
-  border-color: $teal;
-  background-color: $teal-bg;
-}
-
-.ea-option-wrong {
-  border-color: $red;
-  background-color: $red-bg;
-}
-
-.ea-explanation {
-  max-width: 72ch;
 }
 
 .ea-math {
