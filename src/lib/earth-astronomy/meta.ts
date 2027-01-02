@@ -8,7 +8,7 @@ import type { EarthAstronomyUnitMeta } from './types'
 
 export const EARTH_ASTRONOMY_CONTENT_PIN: ContentPin = {
  "surface": "earth-astronomy",
- "version": "608b9117b270dce5",
+ "version": "77d0edabd549379a",
  "counts": {
   "sections": 19,
   "units": 185,
@@ -17,33 +17,33 @@ export const EARTH_ASTRONOMY_CONTENT_PIN: ContentPin = {
  },
  "sections": {
   "astronomy-a": {
-   "sha256": "e529904933a9679f3841fac80661b16551f349525e9867b8df9f6639e89bf87e",
-   "bytes": 347244,
+   "sha256": "76165d159149c1bc963b3725af1e196667a83579080b708b7f5f21055b416f08",
+   "bytes": 348019,
    "units": 12
   },
   "astronomy-b": {
-   "sha256": "727c1f8d59ee0c8534be48669b1fa3c38e34efabdf8ab12f71d652b8fd752379",
-   "bytes": 425436,
+   "sha256": "036a163957ffaa1f32c16d80f06bfa7539b3103bcb00d337e87ddadbc0b3c4be",
+   "bytes": 425822,
    "units": 14
   },
   "astronomy-c": {
-   "sha256": "7dbe27672bfaaa28315bb872087d2525c0c9f052d4af42c8c86ea5d82f8f0e7c",
-   "bytes": 243884,
+   "sha256": "27b142403b74d53991323454e265c443a066c93a09c5129f47f2d6aff0e131a1",
+   "bytes": 244331,
    "units": 8
   },
   "astronomy-d": {
-   "sha256": "b13e559465a0dffaf9bd86d1255fbfca47ddfe573230eaaa72d4f6ffeb99806a",
-   "bytes": 475001,
+   "sha256": "99e13cb17a7b7f59e4960f12d5cd020e027281b98a7c4c293a400010438541d4",
+   "bytes": 475808,
    "units": 16
   },
   "astronomy-e": {
-   "sha256": "985f08677c4fb9e90dad81b6efc07c141c9bbf0f619548776d2401bd955ecf2f",
-   "bytes": 229226,
+   "sha256": "f1f6491cda67bd1d624accf2b3f009a3018aa494c8f6d615bd7e51e5553bf9a8",
+   "bytes": 229300,
    "units": 8
   },
   "astronomy-f": {
-   "sha256": "5070c4568d40bedde5057685d159c8b4777de2756ce9ea1148857f87a7690262",
-   "bytes": 285280,
+   "sha256": "8ffc30f46dc9d42396e26bf045d88010fd793239993c9f4920454402b07e97f7",
+   "bytes": 287070,
    "units": 10
   },
   "astronomy-g": {
@@ -52,8 +52,8 @@ export const EARTH_ASTRONOMY_CONTENT_PIN: ContentPin = {
    "units": 10
   },
   "astronomy-h": {
-   "sha256": "7ba453f820c04feac2242f9b224a8138562980e44134d04e08b63d18f3978928",
-   "bytes": 292824,
+   "sha256": "9acfd616cf3e3907e18a76b73b688c6453c73de5bbbe07080f4af7d491bd3bf4",
+   "bytes": 293660,
    "units": 10
   },
   "astronomy-i": {
@@ -67,13 +67,13 @@ export const EARTH_ASTRONOMY_CONTENT_PIN: ContentPin = {
    "units": 8
   },
   "earth-b": {
-   "sha256": "c85faa787caf22cc78f8f96ee3740f259700c6dfb171c568b00ee2fe63144757",
-   "bytes": 278367,
+   "sha256": "426f62df566e75f91c78c8d6ad067ab15071186c9ec4fa897ad19937d3ce85e2",
+   "bytes": 279376,
    "units": 10
   },
   "earth-c": {
-   "sha256": "681806fa0261bb4e00a6264ba3a56411c7b17b7bcbcd7394bc9df72ae273549a",
-   "bytes": 396262,
+   "sha256": "5a0b3b23a7da5b040d1f9f04aee0f384de6c2c71236eb9ea0aa91fe2dd6be250",
+   "bytes": 396869,
    "units": 14
   },
   "earth-d": {
@@ -87,8 +87,8 @@ export const EARTH_ASTRONOMY_CONTENT_PIN: ContentPin = {
    "units": 10
   },
   "earth-f": {
-   "sha256": "dcf93d1d4708889cea6ff45d073e6f3ca4a1cdb994c27851576b8d996dfa0357",
-   "bytes": 300349,
+   "sha256": "90f4cb9e692b65a4b261990688148f3c6b7e7d360bf56a7c05cf7bdd60dd6509",
+   "bytes": 301495,
    "units": 10
   },
   "earth-g": {
@@ -97,8 +97,8 @@ export const EARTH_ASTRONOMY_CONTENT_PIN: ContentPin = {
    "units": 10
   },
   "earth-h": {
-   "sha256": "fb668b31d4115bb93dfa2c99e09904dcfcca5a71d1d47d7fe6ffd833a76385f1",
-   "bytes": 295577,
+   "sha256": "8ec20e59bdc81bf3895f8ad74dc23f3d27d3891eaa5686e9911c69fd156f00e1",
+   "bytes": 296768,
    "units": 10
   },
   "earth-i": {
@@ -107,14 +107,14 @@ export const EARTH_ASTRONOMY_CONTENT_PIN: ContentPin = {
    "units": 8
   },
   "earth-j": {
-   "sha256": "860545ca291cdec3e78643004aa7a2f04b764a00a105c74e29d932bda9063f52",
-   "bytes": 167648,
+   "sha256": "8ba0e0964c7f733a59e73d1a839d9946a8af0f8adb2e9a7d7f9f92148bf288fc",
+   "bytes": 168715,
    "units": 5
   },
   "sources": {
-   "sha256": "20f6645cd684bb5c304caeeffbd515b5ec99e6a6b5a7b651ab9be14ec9db4cac",
-   "bytes": 18623,
-   "units": 108
+   "sha256": "97a55ce18790bdaf2516d225f08d58512eff1e2a236ab6d182686a4286565620",
+   "bytes": 19598,
+   "units": 113
   }
  }
 }
@@ -1340,7 +1340,7 @@ export const EARTH_ASTRONOMY_UNIT_META: EarthAstronomyUnitMeta[] = [
   ],
   "accelerated": true,
   "hours": 3.5,
-  "question": "Why is Earth's surface about 33 degrees warmer than a bare rock receiving the same sunlight, and how is that budget measured?",
+  "question": "Why is Earth's mean surface temperature about 33 K above the effective emission temperature calculated from absorbed sunlight at Earth's present planetary albedo, and how is that budget measured?",
   "summary": "Earth absorbs about 240 watts per square metre of solar radiation and must emit the same to space, implying an effective temperature near 255 kelvin. Greenhouse gases absorb outgoing infrared and re-emit, raising surface temperature to about 288 kelvin while emission to space comes from colder air aloft.",
   "cardCount": 10,
   "quizCount": 8

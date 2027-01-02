@@ -807,7 +807,7 @@
    ],
    "accelerated": true,
    "hours": 3.5,
-   "question": "Why is Earth's surface about 33 degrees warmer than a bare rock receiving the same sunlight, and how is that budget measured?",
+   "question": "Why is Earth's mean surface temperature about 33 K above the effective emission temperature calculated from absorbed sunlight at Earth's present planetary albedo, and how is that budget measured?",
    "summary": "Earth absorbs about 240 watts per square metre of solar radiation and must emit the same to space, implying an effective temperature near 255 kelvin. Greenhouse gases absorb outgoing infrared and re-emit, raising surface temperature to about 288 kelvin while emission to space comes from colder air aloft.",
    "entry": {
     "invitation": "Sunlight in, infrared out: Earth's temperature is set by balancing the two. The atmosphere is largely transparent to incoming sunlight but partly opaque to outgoing heat radiation, and that asymmetry warms the surface.",
@@ -816,7 +816,7 @@
     "canSay": [
      "Absorbed solar about 240 W/m2 implies effective temperature near 255 K.",
      "Greenhouse gases absorb infrared, emission to space from colder air aloft.",
-     "Surface near 288 K, about 33 K warmer, is the natural greenhouse effect."
+     "Surface near 288 K, about 33 K above the 255 K effective emission temperature at present albedo, is the natural greenhouse effect; an atmosphere-free planet would reflect and redistribute differently, so 255 K is not a bare-rock prediction."
     ],
     "shouldNotClaim": [
      "That greenhouse gases create energy or block all heat escape.",
@@ -903,7 +903,7 @@
        ]
       },
       {
-       "text": "Molecular vibration and rotation make water vapour, carbon dioxide, methane, and ozone infrared-active, while nitrogen and oxygen, symmetric diatomic molecules, are largely transparent. Carbon dioxide absorbs strongly near 15 micrometres, near peak terrestrial emission, so even parts-per-million abundance saturates band centres while wings keep absorbing as concentration rises.",
+       "text": "Molecular vibration and rotation make water vapour, carbon dioxide, methane, and ozone infrared-active, while nitrogen and oxygen are largely transparent: symmetric molecules such as carbon dioxide do have infrared-active vibrations, but ordinary vibrations of the homonuclear diatomics N2 and O2 produce no changing electric dipole, so they absorb infrared only very weakly. Carbon dioxide absorbs strongly near 15 micrometres, near peak terrestrial emission, so even parts-per-million abundance saturates band centres while wings keep absorbing as concentration rises.",
        "claimIds": [
         "C04",
         "C05"
@@ -1344,13 +1344,13 @@
      "id": "q3",
      "question": "Nitrogen and oxygen are weak greenhouse gases because what? ",
      "options": [
-      "Symmetric molecules lack infrared modes",
+      "Homonuclear diatomic vibrations make no changing dipole",
       "They are too abundant to absorb infrared",
       "They absorb only visible light from the Sun",
       "They condense out at surface"
      ],
      "answerIndex": 0,
-     "explanation": "Symmetric diatomic molecules are largely infrared transparent.",
+     "explanation": "Homonuclear diatomics are largely infrared transparent because their vibrations create no changing dipole.",
      "claimIds": [
       "C04"
      ],
@@ -6450,7 +6450,7 @@
     },
     {
      "id": "C08",
-     "claim": "Rainfall flooding inland is a leading cause of tropical cyclone deaths away from coasts."
+     "claim": "In the US Atlantic record, rainfall flooding is the leading cause of direct tropical-cyclone deaths (Rappaport 2014)."
     },
     {
      "id": "C09",
@@ -6538,7 +6538,7 @@
        ]
       },
       {
-       "text": "Aircraft dropsondes and flight-level winds in some basins measure central pressure and maximum winds directly, anchoring satellite estimates. Best-track archives such as HURDAT2 compile six-hourly position and intensity after each season, enabling climatology, forecast verification, and accumulated cyclone energy statistics.",
+       "text": "In some basins aircraft sample the storm directly: dropsondes measure pressure, temperature and wind along their fall, including near the centre, and flight-level winds are measured at altitude. Neither is the maximum sustained surface wind itself — flight-level winds must be converted down to the surface, and individual observations sample only part of the circulation — so the analysed maximum is an estimate anchored by those direct measurements, not a direct reading. Best-track archives such as HURDAT2 compile six-hourly position and intensity after each season, enabling climatology, forecast verification, and accumulated cyclone energy statistics.",
        "claimIds": [
         "C10"
        ],
@@ -6637,15 +6637,19 @@
      "title": "Limits: hazards, change, and communication",
      "bullets": [
       {
-       "text": "Rainfall flooding is now a leading killer in many landfalls, as slow storms drop 500 millimetres or more over days far inland. Hurricane Harvey in 2017 and similar events show that weakening wind category after landfall does not end the water hazard, a key communication challenge.",
+       "text": "In the United States Atlantic record analysed by Rappaport (2014), rainfall flooding was the leading cause of direct tropical-cyclone deaths, ahead of storm surge, as slow storms drop 500 millimetres or more over days far inland; that ranking is for that basin, period and direct-death definition, not a universal landfall statistic. Hurricane Harvey in 2017 and similar events show that weakening wind category after landfall does not end the water hazard, a key communication challenge.",
        "claimIds": [
         "C08",
         "C09"
        ],
        "sourceRefs": [
         {
+         "sourceId": "rappaport-2014-mortality",
+         "locator": "US Atlantic direct fatalities by cause; rainfall flooding leading"
+        },
+        {
          "sourceId": "ipcc-ar6",
-         "locator": "WG1 Ch.11 (weather and climate extreme events), tropical cyclone rainfall and flooding"
+         "locator": "WG1 ch. 11, tropical cyclone rainfall extremes"
         }
        ]
       },
@@ -6998,12 +7002,12 @@
     },
     {
      "id": "q6",
-     "question": "Total coastal water level (storm tide and inundation) is generally worst when a large storm approaches:",
+     "question": "For storms of the same size, total coastal water level (storm tide and inundation) is generally worst when the storm approaches:",
      "options": [
-      "steep coasts at low tide, moving very quickly",
-      "deep water with a small wind-field area",
-      "gently sloping coast near high tide, large storm",
-      "land already dried by a preceding drought"
+      "steep coast at low tide, moving very quickly",
+      "deep offshore water, arriving at low tide",
+      "gently sloping coast near high tide",
+      "steep coast near high tide, moving slowly"
      ],
      "answerIndex": 2,
      "explanation": "Shallow bathymetry, size and angle set the surge anomaly; arriving near high tide adds the astronomical tide on top, giving the highest storm tide and inundation.",

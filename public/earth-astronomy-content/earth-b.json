@@ -1686,7 +1686,7 @@
        ]
       },
       {
-       "text": "Silica content organizes chemistry: felsic rocks exceed about sixty-five weight percent silica, intermediate rocks span fifty-two to sixty-five, mafic rocks forty-five to fifty-two, and ultramafic rocks below forty-five. Silica governs melt viscosity and mineralogy together, linking classification to eruption behaviour examined in later units.",
+       "text": "Silica content organizes chemistry into approximate teaching categories: felsic rocks exceed about sixty-five weight percent silica, intermediate rocks span fifty-two to sixty-five, mafic rocks forty-five to fifty-two, and ultrabasic rocks fall below forty-five. That chemical scale is not the same as modal mineral classification: ultramafic names a rock dominated by olivine and pyroxene with little feldspar, whatever its exact silica percentage, so an ultramafic rock need not be ultrabasic and the two labels must not be interchanged. Silica governs melt viscosity and mineralogy together, linking classification to eruption behaviour examined in later units.",
        "claimIds": [
         "C04"
        ],
@@ -1755,7 +1755,7 @@
        ]
       },
       {
-       "text": "Columnar joints polygonally fracture cooling lava flows and shallow intrusions as contraction stresses organize into hexagonal columns perpendicular to cooling surfaces, spectacularly at the Giant's Causeway and Devils Tower. Column diameter correlates with cooling rate, narrower where cooling was faster, giving a field-measurable thermal indicator.",
+       "text": "Columnar joints polygonally fracture cooling lava flows and shallow intrusions as contraction stresses organize into hexagonal columns whose axes lie perpendicular to cooling surfaces, the longitudinal joint planes running along each column, spectacularly at the Giant's Causeway and Devils Tower. Column diameter correlates with cooling rate, narrower where cooling was faster, giving a field-measurable thermal indicator.",
        "claimIds": [
         "C09"
        ],
@@ -1767,7 +1767,7 @@
        ]
       },
       {
-       "text": "Contacts order events and conditions: chilled fine margins against baked, recrystallized host rock prove intrusion into cooler solid rock, xenoliths sample wall rock and deeper levels, and contact aureoles of metamorphosed host map the thermal footprint. Flow tops, by contrast, oxidize, vesiculate, and weather before burial by the next flow.",
+       "text": "Contacts order events and conditions: chilled fine margins against baked, recrystallized host rock show emplacement against cooler solid material, but alone they do not prove intrusion — a lava flow can chill against and bake the substrate beneath it. Intrusion is established by the contact geometry as a whole: cross-cutting relations, chilled and baked margins above as well as below the body, xenoliths sampling wall rock and deeper levels, and contact aureoles of metamorphosed host mapping the thermal footprint. Flow tops, by contrast, oxidize, vesiculate, and weather before burial by the next flow.",
        "claimIds": [
         "C10"
        ],
@@ -1869,14 +1869,14 @@
    "code": null,
    "practice": {
     "title": "Name the rocks",
-    "prompt": "Specimen A: coarse crystals of quartz, pink feldspar, and biotite, grains 5 mm. Specimen B: black, fine-grained, olivine and pyroxene phenocrysts, vesicles. Specimen C: large plagioclase phenocrysts in fine grey groundmass. Name each, give intrusive or volcanic, and justify.",
+    "prompt": "Specimen A: coarse crystals of quartz, pink feldspar, and biotite, grains 5 mm. Specimen B: black, fine-grained, olivine and pyroxene phenocrysts, vesicles. Specimen C: large plagioclase phenocrysts in fine grey groundmass. Name each as far as the evidence allows, give intrusive or volcanic, justify, and state what extra evidence would firm up any tentative name.",
     "checker": {
      "type": "rubric"
     },
     "rubric": [
      "Names A granite, plutonic, from coarse felsic mineralogy.",
      "Names B basalt, volcanic, from mafic phenocrysts, fine grain, vesicles.",
-     "Names C porphyritic andesite, two-stage cooling.",
+     "Names C porphyritic, two-stage cooling; andesite only tentative from texture and plagioclase alone — mineral proportions or chemistry needed to distinguish it from porphyritic basalt or dacite.",
      "Uses texture plus mineralogy, not colour alone."
     ],
     "solution": "A is granite: phaneritic texture and quartz-feldspar-biotite mineralogy, slow subsurface cooling. B is basalt: aphanitic mafic lava with olivine-pyroxene phenocrysts and vesicles. C is porphyritic andesite: phenocrysts grew at depth, groundmass froze rapidly after eruption."
@@ -1997,7 +1997,7 @@
     {
      "id": "k9",
      "front": "Columnar joints form by what?",
-     "back": "Contraction fracturing perpendicular to cooling surfaces in flows and sills.",
+     "back": "Contraction fracturing in flows and sills; column axes perpendicular to cooling surfaces, joint planes along the columns.",
      "claimIds": [
       "C09"
      ],
@@ -2091,13 +2091,13 @@
      "id": "q4",
      "question": "A tabular intrusion parallel to bedding is a:",
      "options": [
-      "Dike cutting across strata",
-      "Volcanic neck conduit",
-      "Sill parallel to bedding",
-      "Batholith composite pluton"
+      "Dike",
+      "Volcanic neck",
+      "Sill",
+      "Batholith"
      ],
      "answerIndex": 2,
-     "explanation": "Sills spread along layering planes.",
+     "explanation": "A sill is the tabular intrusion emplaced parallel to bedding; dikes cut across layering.",
      "claimIds": [
       "C06"
      ],
@@ -2131,7 +2131,7 @@
     },
     {
      "id": "q6",
-     "question": "Columnar joints orient perpendicular to:",
+     "question": "Column axes in columnar jointing generally orient perpendicular to:",
      "options": [
       "Regional stress direction",
       "Bedding in host strata",
@@ -2139,7 +2139,7 @@
       "Cooling surfaces of flows"
      ],
      "answerIndex": 3,
-     "explanation": "Contraction columns grow from cooling surfaces.",
+     "explanation": "Column axes grow perpendicular to cooling surfaces; the longitudinal joint planes run along the columns.",
      "claimIds": [
       "C09"
      ],

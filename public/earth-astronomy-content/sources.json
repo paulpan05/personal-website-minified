@@ -539,6 +539,31 @@
    "id": "neo-km-hazard-2023",
    "half": "astronomy",
    "cite": "The Hazardous km-sized NEOs of the Next Thousands of Years, Astron. J. (2023): km-sized catalog about 95% complete as of 2023-02-08, none an impact threat over the next 100 years in monitoring analyses"
+  },
+  {
+   "id": "antoja-2018-phase-spiral",
+   "half": "astronomy",
+   "cite": "Antoja et al., A dynamically young and perturbed Milky Way disk, Nature 561, 360-362 (2018)"
+  },
+  {
+   "id": "laporte-2019-sagittarius",
+   "half": "astronomy",
+   "cite": "Laporte et al., Footprints of the Sagittarius dwarf galaxy in the Gaia data set, MNRAS 485, 3134-3152 (2019)"
+  },
+  {
+   "id": "osterbrock-ferland-2006",
+   "half": "astronomy",
+   "cite": "Osterbrock & Ferland, Astrophysics of Gaseous Nebulae and Active Galactic Nuclei 2nd ed. (2006)"
+  },
+  {
+   "id": "pdg-neutron-lifetime",
+   "half": "astronomy",
+   "cite": "Particle Data Group, neutron listing: mean life about 878 s (half-life about 10.2 minutes)"
+  },
+  {
+   "id": "nsidc-antarctic-2025",
+   "half": "earth",
+   "cite": "NSIDC, Antarctic Sea Ice Minimum Hits a Near-Record Low, Again (6 March 2025): 2022-2025 minima the four lowest in the satellite record, record low 1.79 million km2 on 21 February 2023"
   }
  ]
 }

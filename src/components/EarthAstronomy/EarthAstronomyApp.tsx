@@ -382,7 +382,7 @@ export async function EarthAstronomyUnitPage({
                   <li key={i}>
                     {fact.fact}{' '}
                     <span className="ea-meta">
-                      (as of {fact.asOf}; {sourceCite(sources, fact.sourceId)})
+                      ({fact.asOf}; {sourceCite(sources, fact.sourceId)})
                     </span>
                   </li>
                 ))}

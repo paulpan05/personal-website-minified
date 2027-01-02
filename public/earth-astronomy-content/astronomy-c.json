@@ -1004,7 +1004,7 @@
        ]
       },
       {
-       "text": "Coronagraphs mask the stellar core and adaptive optics correct atmospheric wavefront errors, but residual speckles from imperfect optics mimic faint companions. Angular and spectral differential imaging exploit planet motion and molecular absorption to separate real sources, and common-proper-motion follow-up confirms companionship against background stars.",
+       "text": "Coronagraphs mask the stellar core and adaptive optics correct atmospheric wavefront errors, but residual speckles from imperfect optics mimic faint companions. Angular differential imaging exploits field rotation: the sky rotates relative to the instrument, so a real companion moves on the detector while quasi-static speckles stay fixed, and spectral differential imaging exploits molecular absorption bands where the planet dims relative to the star; neither relies on the planet's orbital motion during an observation, and common-proper-motion follow-up confirms companionship against background stars.",
        "claimIds": [
         "C10"
        ],
@@ -1132,8 +1132,8 @@
    "code": {
     "language": "python",
     "title": "Radial-velocity semi-amplitude scaling",
-    "code": "def K(m_earth, period_days, m_star=1.0):\n    # normalised to Earth-Sun: 0.09 m/s at 365 d\n    return 0.09 * m_earth * (period_days/365.0)**(-1/3) * m_star**(-2/3)\nfor name,m,p in [('Earth',1,365),('Neptune',17,60190),('Jupiter',318,4333),('hot Jupiter',318,3)]:\n    print(name, f'K={K(m,p):.2f} m/s')\n",
-    "explanation": "Scales semi-amplitude from the Earth-Sun anchor with mass, period, and stellar mass dependences."
+    "code": "def K(m_earth, period_days, m_star=1.0):\n    # normalised to Earth-Sun: 0.09 m/s at 365 d; circular orbit, m_earth = m sin i\n    return 0.09 * m_earth * (period_days/365.0)**(-1/3) * m_star**(-2/3)\nfor name,m,p in [('Earth',1,365),('Neptune',17,60190),('Jupiter',318,4333),('hot Jupiter',318,3)]:\n    print(name, f'K={K(m,p):.2f} m/s')\n",
+    "explanation": "Scales semi-amplitude from the Earth-Sun anchor with mass, period, and stellar mass dependences, assuming a circular orbit and reading the mass as the projected mass m sin i (true mass only for edge-on geometry); eccentricity would multiply K by 1/sqrt(1-e²)."
    },
    "practice": {
     "title": "Semi-amplitude and minimum-mass reasoning",
